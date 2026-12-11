@@ -1,702 +1,394 @@
 export const id = 293;
 export const ids = [293];
 export const modules = {
-  42334: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => af,
-      g: () => Ef
+  40409: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => ox,
+      f: () => Bx,
+      j: () => rx
     });
-    var bf = If(4147),
-      ef = If(1379),
-      Lf = If(40035),
-      nf = If(1474);
-
-    function Ef(ff) {
-      return `AchievementDifficulty-${ff}`
-    }
-
-    function af(ff) {
-      let {
-        difficulty: tf,
-        labelShown: If = !0
-      } = ff;
-      const {
-        t: af
-      } = (0, ef.B)(), df = bf.h.indexOf(tf) + 1;
-      return (0, nf.jsxs)("span", {
-        className: `AchievementDifficultyPips ${Ef(tf)}`,
-        children: [(0, nf.jsx)("span", {
-          className: "AchievementDifficultyPipRow",
-          "aria-hidden": !0,
-          children: bf.h.map(((ff, tf) => (0, nf.jsx)("span", {
-            className: tf < df ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, ff)))
-        }), (0, nf.jsx)("span", {
-          className: If ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, Lf.j)(af, tf)
-        })]
-      })
-    }
-  },
-  42354: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Ef
-    });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1379),
-      nf = If(1474);
-
-    function Ef(ff) {
-      let {
-        value: tf,
-        target: If,
-        compact: bf = !1
-      } = ff;
-      const {
-        t: Ef,
-        selectedLanguage: af
-      } = (0, Lf.B)(), df = Ef("achievements:progress", {
-        value: tf.toLocaleString(af.code),
-        target: If.toLocaleString(af.code)
-      });
-      return (0, nf.jsxs)("div", {
-        className: ef()("AchievementProgress", {
-          Compact: bf
-        }),
-        children: [(0, nf.jsx)("div", {
-          className: "AchievementProgressBar",
-          role: "progressbar",
-          "aria-valuemin": 0,
-          "aria-valuemax": If,
-          "aria-valuenow": tf,
-          "aria-valuetext": df,
-          children: (0, nf.jsx)("div", {
-            className: "AchievementProgressBarFill",
-            style: {
-              width: `${Math.min(100,100*tf/If)}%`
+    const Kx = 1024,
+      rx = 16,
+      vx = 36e4;
+    class Bx {
+      constructor(xx) {
+        this.boneCount = xx, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * xx), this.position = new Float64Array(3 * xx), this.scale = new Float64Array(3 * xx).fill(1), this.touched = new Uint8Array(xx)
+      }
+      clampToLimits() {
+        for (let xx = 0; xx < this.boneCount; xx++)
+          if (0 !== this.touched[xx])
+            for (let Ex = 3 * xx; Ex < 3 * xx + 3; Ex++) {
+              const xx = this.rotation[Ex],
+                Hx = this.position[Ex],
+                Bx = this.scale[Ex];
+              xx >= -36e4 && xx <= vx || (this.rotation[Ex] = fx(xx, vx)), Hx >= -1024 && Hx <= Kx || (this.position[Ex] = fx(Hx, Kx)), Bx >= -rx && Bx <= rx || (this.scale[Ex] = fx(Bx, rx, 1))
             }
-          })
-        }), (0, nf.jsx)("span", {
-          className: "AchievementProgressLabel",
-          children: df
-        })]
-      })
+      }
+      reset() {
+        for (let xx = 0; xx < this.boneCount; xx++)
+          if (0 !== this.touched[xx]) {
+            this.touched[xx] = 0;
+            for (let Ex = 3 * xx; Ex < 3 * xx + 3; Ex++) this.rotation[Ex] = 0, this.position[Ex] = 0, this.scale[Ex] = 1
+          }
+      }
+    }
+    class ox {
+      constructor(xx) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * xx), this.position = new Float64Array(3 * xx), this.scaleDelta = new Float64Array(3 * xx), this.boneWeight = new Float64Array(xx), this.touched = new Uint8Array(xx), this.overrides = new Uint8Array(xx), this.touchedBones = new Int32Array(xx)
+      }
+      touch(xx, Ex, Hx) {
+        0 === this.touched[xx] && (this.touched[xx] = 1, this.touchedBones[this.touchedCount++] = xx), this.boneWeight[xx] += Ex, Hx && (this.overrides[xx] = 1)
+      }
+      applyTo(xx, Ex, Hx) {
+        let Kx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let rx = 0; rx < this.touchedCount; rx++) {
+          const vx = this.touchedBones[rx],
+            Bx = this.boneWeight[vx];
+          if (Hx || 1 === this.overrides[vx]) {
+            const Hx = Ex * Math.min(1, Bx);
+            for (let Ex = 3 * vx; Ex < 3 * vx + 3; Ex++) xx.rotation[Ex] += (this.rotation[Ex] / Bx - xx.rotation[Ex]) * Hx, xx.position[Ex] += (this.position[Ex] / Bx - xx.position[Ex]) * Hx, xx.scale[Ex] += (1 + this.scaleDelta[Ex] / Bx - xx.scale[Ex]) * Hx
+          } else {
+            const Hx = Kx && Bx > 1 ? Ex / Bx : Ex;
+            for (let Ex = 3 * vx; Ex < 3 * vx + 3; Ex++) xx.rotation[Ex] += this.rotation[Ex] * Hx, xx.position[Ex] += this.position[Ex] * Hx, xx.scale[Ex] *= 1 + this.scaleDelta[Ex] * Hx
+          }
+          xx.touched[vx] = 1
+        }
+      }
+      clear() {
+        for (let xx = 0; xx < this.touchedCount; xx++) {
+          const Ex = this.touchedBones[xx];
+          this.touched[Ex] = 0, this.overrides[Ex] = 0, this.boneWeight[Ex] = 0;
+          for (let xx = 3 * Ex; xx < 3 * Ex + 3; xx++) this.rotation[xx] = 0, this.position[xx] = 0, this.scaleDelta[xx] = 0
+        }
+        this.touchedCount = 0
+      }
+    }
+
+    function fx(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(xx) ? Hx : Math.min(Ex, Math.max(-Ex, xx))
     }
   },
-  42358: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => df
+  40402: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => fx,
+      f: () => ox
     });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1379),
-      nf = If(1686),
-      Ef = If(40035),
-      af = If(1474);
+    var Kx = Hx(40411),
+      rx = Hx(468),
+      vx = Hx(2391),
+      Bx = Hx(40409);
 
-    function df(ff) {
-      let {
-        rarity: tf,
-        className: If
-      } = ff;
-      const {
-        t: bf,
-        selectedLanguage: df
-      } = (0, Lf.B)();
-      return (0, af.jsxs)("span", {
-        className: ef()("AchievementRarityLabel", `AchievementRarity-${tf.tier}`, If),
-        children: [(0, af.jsx)(nf.b, {
-          name: "gem"
-        }), (0, Ef.s)(bf, df.code, tf)]
-      })
-    }
-  },
-  42319: (ff, tf, If) => {
-    If.d(tf, {
-      C: () => df,
-      E: () => Xf,
-      I: () => sf,
-      e: () => uf,
-      h: () => Df,
-      k: () => Cf,
-      o: () => Ef,
-      p: () => zf,
-      s: () => wf,
-      v: () => Uf,
-      z: () => of
-    });
-    var bf = If(4147),
-      ef = If(42282),
-      Lf = If(42328);
-
-    function nf(ff) {
-      var tf, If;
-      const bf = ff.filter((ff => null !== ff.unlockedAt)),
-        ef = null !== (tf = bf.at(-1)) && void 0 !== tf ? tf : ff[0],
-        Lf = null !== (If = ff.slice(null === ef.unlockedAt ? 0 : ff.indexOf(ef) + 1).find((ff => null === ff.unlockedAt))) && void 0 !== If ? If : null,
-        nf = bf.filter((ff => ff.toClaim));
-      return {
-        key: ff[0].key,
-        tiers: ff,
-        face: ef,
-        next: Lf,
-        toClaim: nf
-      }
+    function ox(xx) {
+      if ("Vr" in xx) return bx.createAnimationScript(xx);
+      return new Tx(xx).createAnimationScript()
     }
 
-    function Ef(ff) {
-      if (0 === ff.toClaim.length) return null;
-      const tf = ff.toClaim.filter((ff => ff.claimableHere)),
-        If = tf.length > 0 ? tf : ff.toClaim;
-      let bf = 0;
-      for (const ef of If) bf += ef.xp;
-      return {
-        keys: tf.map((ff => ff.key)),
-        xp: bf,
-        rewards: (0, ef.k)(If.map((ff => ff.reward))),
-        here: tf.length > 0
-      }
+    function fx(xx, Ex, Hx, rx) {
+      const vx = xx.Vr <= 0 ? 1 : Ex + Hx * Math.max(0, rx) / xx.Vr;
+      return xx.Ir === Kx.j.LoopOnLastFrame ? vx % 1 : xx.Ir === Kx.j.NoLoop && vx >= 1 ? null : Math.min(1, vx)
     }
-
-    function af(ff) {
-      let tf = null;
-      for (const If of ff.toClaim) If.claimableHere && (null === tf || If.unlockedAt > tf) && (tf = If.unlockedAt);
-      return tf
-    }
-
-    function df(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Df((0, Lf.l)(ff, tf, If).filter((ff => !(0, bf.fb)(ff.definition, If))), (0, bf.Z)(tf))
-    }
-
-    function sf(ff, tf) {
-      return (0, bf.ab)(ff, tf).length > 0
-    }
-
-    function Df(ff, tf) {
-      const If = new Map(ff.map((ff => [ff.id, ff]))),
-        bf = new Map;
-      for (const Lf of tf) {
-        const ff = Lf.ids.flatMap((ff => {
-          var tf;
-          return null !== (tf = If.get(ff)) && void 0 !== tf ? tf : []
-        }));
-        for (const tf of Lf.ids) bf.set(tf, ff)
-      }
-      const ef = [];
-      for (const Lf of ff) {
-        const ff = bf.get(Lf.id);
-        ff ? ff[0] === Lf && ef.push(nf(ff)) : ef.push(nf([Lf]))
-      }
-      return ef
-    }
-
-    function zf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const If = ff.scopes.filter((ff => ff !== bf.bb)),
-        ef = ff => {
-          if (ff.scope === bf.bb) return If.length;
-          const tf = If.indexOf(ff.scope);
-          return -1 === tf ? If.length + 1 : tf
-        };
-      return ff.shown.sets.filter((ff => sf(ff, tf))).sort(((ff, tf) => ef(ff) - ef(tf)))
-    }
-
-    function uf(ff, tf) {
-      return ff.tiers.some((ff => ff.key === tf))
-    }
-
-    function Xf(ff, tf) {
-      var If;
-      return null !== (If = ff.tiers.find((ff => ff.key === tf))) && void 0 !== If ? If : ff.face
-    }
-
-    function of(ff, tf) {
-      return ff.tiers.filter((ff => ff !== tf))
-    }
-
-    function Cf(ff, tf) {
-      var If;
-      return null !== (If = ff.find((ff => uf(ff, tf)))) && void 0 !== If ? If : null
-    }
-
-    function wf(ff) {
-      var tf, If;
-      let bf = null;
-      for (const nf of ff) {
-        var ef;
+    class cx {
+      createAnimationScript(xx) {
         const {
-          next: ff
-        } = nf;
-        if (!ff || !(0, Lf.o)(ff)) continue;
-        const tf = null === (ef = bf) || void 0 === ef ? void 0 : ef.next;
-        (!tf || (0, Lf.f)(ff, tf) < 0) && (bf = nf)
-      }
-      return null !== (tf = null === (If = bf) || void 0 === If ? void 0 : If.key) && void 0 !== tf ? tf : null
-    }
-
-    function Uf(ff, tf) {
-      var If, bf, ef, nf, Ef;
-      let df = null;
-      for (const Lf of tf) {
-        const ff = af(Lf);
-        null !== ff && (null === df || ff > df.at) && (df = {
-          key: Lf.key,
-          at: ff
-        })
-      }
-      if (df) return df.key;
-      const sf = null === (If = tf[0]) || void 0 === If ? void 0 : If.face.scope,
-        Df = void 0 !== sf && ff.scopes.includes(sf) ? wf(tf) : null;
-      if (null !== Df) return Df;
-      const zf = null !== (bf = null !== (ef = null !== (nf = tf.find((ff => {
-        let {
-          next: tf
-        } = ff;
-        return null !== tf && (0, Lf.o)(tf)
-      }))) && void 0 !== nf ? nf : tf.find((ff => {
-        let {
-          next: tf
-        } = ff;
-        return null !== tf && !tf.hidden
-      }))) && void 0 !== ef ? ef : tf.find((ff => {
-        let {
-          next: tf
-        } = ff;
-        return null !== tf
-      }))) && void 0 !== bf ? bf : tf[0];
-      return null !== (Ef = null === zf || void 0 === zf ? void 0 : zf.key) && void 0 !== Ef ? Ef : null
-    }
-  },
-  42309: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Df,
-      f: () => df,
-      g: () => uf
-    });
-    var bf = If(77),
-      ef = If(42280);
-
-    function Lf(ff) {
-      let {
-        achRarities: tf
-      } = ff;
-      return new Map(Object.entries(tf).map((ff => {
-        let [tf, {
-          achPercent: If,
-          achTier: bf
-        }] = ff;
-        return [tf, {
-          percent: If,
-          tier: bf
-        }]
-      })))
-    }
-    var nf = If(1827),
-      Ef = If(1303),
-      af = If(22);
-
-    function df() {
-      const [ff, tf] = (0, bf.useState)((() => ef.achievementClientState.getSnapshot()));
-      return (0, bf.useEffect)((() => (tf(ef.achievementClientState.getSnapshot()), ef.achievementClientState.subscribe((() => {
-        tf(ef.achievementClientState.getSnapshot())
-      })))), []), ff
-    }
-    const sf = new class {
-      constructor(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = ff, this.now = tf, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
-      }
-      get() {
-        return this.rarities
-      }
-      subscribe(ff) {
-        return this.listeners.add(ff), () => {
-          this.listeners.delete(ff)
+          Vr: Ex,
+          loop: Hx,
+          lr: Kx
+        } = xx;
+        return {
+          Vr: Math.round(Ex),
+          Ir: this.createLoopMode(null !== Hx && void 0 !== Hx && Hx),
+          lr: this.createNodeSkeletonAnimationScript(null !== Kx && void 0 !== Kx ? Kx : null)
         }
       }
-      load() {
-        const ff = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && ff - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ff, this.fetchRarities().then((ff => {
-          this.mocked || this.set(Lf(ff))
-        }), (ff => {
-          console.error("Failed to load achievement rarities", ff)
-        })).finally((() => {
-          this.fetching = !1
-        })))
-      }
-      setMock(ff) {
-        this.mocked = !0, this.set(Lf(ff))
-      }
-      set(ff) {
-        this.rarities = ff;
-        for (const tf of this.listeners) tf()
-      }
-    }((async () => nf.d.makeSocialApiRequest("/social/get-achievement-rarity", await Ef.userContextManager.getCurrentUserContext())));
-
-    function Df() {
-      const [ff, tf] = (0, bf.useState)((() => sf.get()));
-      return (0, bf.useEffect)((() => (sf.load(), tf(sf.get()), sf.subscribe((() => {
-        tf(sf.get())
-      })))), []), ff
-    }
-    const zf = (0, bf.createContext)(null);
-
-    function uf() {
-      const ff = (0, bf.useContext)(zf),
-        {
-          gameState: tf
-        } = (0, af.m)(["gameState"]),
-        {
-          hasRecord: If
-        } = df();
-      return null !== ff && void 0 !== ff ? ff : "inGame" === tf && If
-    }
-  },
-  42346: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Df,
-      e: () => of,
-      f: () => rf,
-      j: () => Uf,
-      n: () => wf,
-      q: () => Cf,
-      s: () => Tf
-    });
-    var bf = If(77),
-      ef = If(4147),
-      Lf = If(42319),
-      nf = If(40035),
-      Ef = If(42328);
-    const af = 6e4,
-      df = 60 * af,
-      sf = 24 * df;
-
-    function Df(ff, tf) {
-      const If = ff - tf;
-      return If <= 0 ? null : If >= sf ? {
-        unit: "days",
-        count: Math.floor(If / sf)
-      } : If >= df ? {
-        unit: "hours",
-        count: Math.floor(If / df)
-      } : {
-        unit: "minutes",
-        count: Math.max(1, Math.floor(If / af))
-      }
-    }
-
-    function zf(ff) {
-      let {
-        retiresAt: tf
-      } = ff;
-      return void 0 === tf ? null : Date.parse(tf)
-    }
-
-    function uf(ff) {
-      return ff.hidesCountdown ? null : zf(ff)
-    }
-
-    function Xf(ff, tf) {
-      return (0, ef.fb)(ff, tf) ? null : uf(ff)
-    }
-
-    function of(ff, tf) {
-      let If = null;
-      for (const bf of ff.tiers) {
-        const ff = null === bf.unlockedAt ? Xf(bf.definition, tf) : null;
-        null !== ff && (null === If || ff < If) && (If = ff)
-      }
-      return If
-    }
-
-    function Cf(ff) {
-      const tf = Object.values(ff.achievements).map((ff => {
-        var tf;
-        return null !== (tf = uf(ff)) && void 0 !== tf ? tf : Number.NaN
-      }));
-      return tf.length > 0 && !Number.isNaN(tf[0]) && tf.every((ff => ff === tf[0])) ? tf[0] : null
-    }
-
-    function wf(ff) {
-      if (void 0 === ff.retiresAt) return null;
-      const tf = void 0 === ff.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(ff.addedAt);
-      return Math.max(tf, Date.parse(ff.retiresAt) - sf)
-    }
-
-    function Uf(ff, tf, If, bf) {
-      let {
-        definition: Lf,
-        unlockedAt: Ef
-      } = If;
-      const af = null === Ef ? Xf(Lf, bf) : null,
-        df = null === af ? null : Df(af, bf);
-      if (null !== df) return (0, nf.n)(ff, tf, df);
-      if (!(0, ef.fb)(Lf, bf)) return null;
-      const sf = wf(Lf);
-      return null === sf ? ff("achievements:limitedTime") : ff("achievements:limitedTimeOn", {
-        date: (0, nf.d)(tf, sf)
-      })
-    }
-
-    function Jf(ff, tf, If) {
-      const bf = Object.keys(tf.achievements).filter((ff => (0, ef.fb)(tf.achievements[ff], If))).map((If => (0, Ef.i)(ff, tf, If))).filter((ff => null !== ff.unlockedAt)),
-        nf = Object.keys(tf.counters).map((ff => ({
-          counter: ff,
-          ids: (0, ef.Q)(tf, ff)
-        })));
-      return (0, Lf.h)(bf, nf)
-    }
-
-    function rf(ff, tf) {
-      const If = [],
-        bf = [];
-      for (const ef of ff.shown.sets) {
-        const nf = Jf(ff, ef, tf);
-        0 !== nf.length && ((0, Lf.I)(ef, tf) ? If.push(...nf) : bf.push({
-          set: ef,
-          badges: nf
-        }))
-      }
-      return If.length > 0 ? [{
-        set: null,
-        badges: If
-      }, ...bf] : bf
-    }
-
-    function Tf(ff) {
-      const [tf, If] = (0, bf.useState)(Date.now);
-      let Lf = Number.POSITIVE_INFINITY;
-      for (const bf of ff)
-        for (const ff of Object.values(bf.achievements)) {
-          const If = (0, ef.fb)(ff, tf) ? null : zf(ff);
-          Lf = Math.min(Lf, null !== If && void 0 !== If ? If : Number.POSITIVE_INFINITY)
+      createLoopMode(xx) {
+        switch (xx) {
+          case !1:
+            return Kx.j.NoLoop;
+          case !0:
+            return Kx.j.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return Kx.j.HoldOnLastFrame
         }
-      return (0, bf.useEffect)((() => {
-        if (Lf === Number.POSITIVE_INFINITY) return;
-        const ff = setTimeout((() => {
-          If(Date.now())
-        }), Math.min(af, Lf - tf));
-        return () => {
-          clearTimeout(ff)
+        throw new Error(`Invalid loop mode schema: ${xx}`)
+      }
+      createNodeSkeletonAnimationScript(xx) {
+        if (null === xx) return null;
+        const Ex = {};
+        for (const Hx in xx) {
+          const Kx = xx[Hx];
+          Ex[Hx] = this.createNodeAnimationScript(Kx)
         }
-      }), [tf, Lf]), tf
-    }
-  },
-  42328: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Xf,
-      f: () => kf,
-      h: () => wf,
-      i: () => uf,
-      k: () => Cf,
-      l: () => Jf,
-      m: () => of,
-      o: () => Of,
-      s: () => rf,
-      u: () => lf
-    });
-    var bf = If(125),
-      ef = If(4147),
-      Lf = If(4145),
-      nf = If(40019),
-      Ef = If(42293),
-      af = If(40063),
-      df = If(4134);
-    const sf = new Map;
-
-    function Df(ff) {
-      let tf = sf.get(ff);
-      if (!tf) {
-        tf = new Map;
-        for (const If of (0, ef.Z)(ff)) If.ids.forEach(((ff, bf) => {
-          tf.set(ff, {
-            index: bf + 1,
-            count: If.ids.length
+        return Ex
+      }
+      createNodeAnimationScript(xx) {
+        const {
+          timeline: Ex
+        } = xx, Hx = Ex.filter((xx => Number.isFinite(xx.timeFraction)));
+        return Hx.sort(((xx, Ex) => xx.timeFraction - Ex.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(Hx, "rotation", Px),
+          position: this.createTimelineFromKeyframes(Hx, "position", jx),
+          scale: this.createTimelineFromKeyframes(Hx, "scale", jx, Sx)
+        }
+      }
+      createTimelineFromKeyframes(xx, Ex, Hx) {
+        let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : xx => xx;
+        const rx = [];
+        for (const cx of xx) {
+          const xx = cx[Ex];
+          if (xx) {
+            const Ex = this.createAnimationFrameWithoutPrecomputes(cx.timeFraction, xx, Kx);
+            px(Ex) && rx.push(Ex)
+          }
+        }
+        const vx = [];
+        for (let cx = 0; cx < rx.length; cx++) {
+          var Bx, ox, fx;
+          const xx = rx[cx],
+            Ex = null !== (Bx = rx[cx - 1]) && void 0 !== Bx ? Bx : xx,
+            Kx = null !== (ox = rx[cx + 1]) && void 0 !== ox ? ox : xx,
+            Tx = null !== (fx = rx[cx + 2]) && void 0 !== fx ? fx : Kx;
+          vx.push({
+            ...xx,
+            ...Hx(Ex.post, Ex.timeFraction, xx.post, xx.timeFraction, Kx.pre, Kx.timeFraction, Tx.pre, Tx.timeFraction)
           })
-        }));
-        sf.set(ff, tf)
+        }
+        return vx
       }
-      return tf
-    }
-
-    function zf(ff, tf) {
-      var If;
-      const bf = null === (If = tf.progress) || void 0 === If ? void 0 : If.counter;
-      return ff.scope === ef.bb && void 0 !== bf && ef.C.includes(bf)
-    }
-
-    function uf(ff, tf, If) {
-      var Ef, af, df, sf;
-      const uf = tf.achievements[If],
-        Xf = (0, Lf.i)(tf.scope, If),
-        of = Object.hasOwn(ff.unlocks, Xf) ? ff.unlocks[Xf] : null,
-        Cf = null !== of && !Object.hasOwn(ff.claims, Xf),
-        wf = null !== (Ef = null === (af = uf.progress) || void 0 === af ? void 0 : af.target) && void 0 !== Ef ? Ef : 0,
-        Uf = uf.progress && (0, Lf.i)(tf.scope, uf.progress.counter),
-        Jf = Uf && Object.hasOwn(ff.counters, Uf) ? ff.counters[Uf] : 0,
-        rf = void 0 !== ff.otherPlayer,
-        Tf = !rf && null === of && void 0 !== uf.progress && wf > 1;
-      return {
-        key: Xf,
-        scope: tf.scope,
-        id: If,
-        definition: uf,
-        difficulty: (0, ef.M)(uf),
-        xp: (0, ef.$)(uf),
-        unlockedAt: of,
-        undated: rf && null !== of,
-        toClaim: Cf,
-        claimableHere: Cf && nf.g.isClaimableIn(Xf, ff.rewardScopes),
-        reward: nf.g.getReward(Xf),
-        progress: Tf ? {
-          value: Math.min(Jf, wf),
-          target: wf
-        } : null,
-        tier: null !== (df = Df(tf).get(If)) && void 0 !== df ? df : null,
-        hidden: null === of && !0 === uf.secret,
-        meta: zf(tf, uf),
-        progressLimit: (0, ef.R)(tf, uf),
-        companion: null === of ? null : null !== (sf = (0, bf.c)(ff.companions, Xf)) && void 0 !== sf ? sf : null,
-        countsIn: (0, ef.I)(tf, If),
-        countsInMaxPerMinute: (0, ef.T)(tf, uf)
-      }
-    }
-
-    function Xf(ff, tf, If) {
-      var ef, Lf;
-      const df = (0, bf.j)();
-      for (const bf of tf.achUnlocked) df[bf] = 0;
-      return {
-        hasRecord: !0,
-        releasedScopes: If,
-        shown: (0, Ef.d)(nf.g, If).shown,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: df,
-        claims: df,
-        counters: (0, bf.j)(),
-        xp: null !== (ef = ff.achXp) && void 0 !== ef ? ef : 0,
-        level: (0, af.f)(null !== (Lf = ff.achXp) && void 0 !== Lf ? Lf : 0),
-        unclaimed: [],
-        claimable: [],
-        showcase: ff.achShowcase,
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, bf.j)(),
-        otherPlayer: {
-          secrets: tf.achSecrets
+      createAnimationFrameWithoutPrecomputes(xx, Ex, Hx) {
+        let Kx, rx, vx = null;
+        var Bx;
+        if ("object" === typeof Ex && "point" in Ex) vx = null !== (Bx = Ex.kr) && void 0 !== Bx ? Bx : null, Kx = Ex.point, rx = Ex.point;
+        else if ("object" === typeof Ex && "pre" in Ex) {
+          var ox;
+          vx = null !== (ox = Ex.kr) && void 0 !== ox ? ox : null, Kx = Ex.pre, rx = Ex.post
+        } else Kx = Ex, rx = Ex;
+        return {
+          timeFraction: xx,
+          kr: this.createLerpMode(vx),
+          pre: Hx(Kx),
+          post: Hx(rx)
         }
       }
+      createLerpMode(xx) {
+        return null === xx ? Kx.i.Linear : cx.LERP_MODE_SCHEMA_MAPPING[xx]
+      }
     }
-
-    function of(ff, tf) {
-      var If, ef, Lf;
-      return null !== (If = (0, bf.c)(null !== (ef = null === (Lf = ff.otherPlayer) || void 0 === Lf ? void 0 : Lf.secrets) && void 0 !== ef ? ef : {}, tf)) && void 0 !== If ? If : 0
-    }
-
-    function Cf(ff) {
-      const tf = new Map;
-      for (const {
-          definition: bf
+    cx.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Kx.i.Linear,
+      "catmull-rom-spline": Kx.i.CatmullRomSpline
+    };
+    class Tx {
+      constructor(xx) {
+        this.animationSchema = xx
+      }
+      createAnimationScript() {
+        const {
+          animation_length: xx,
+          loop: Ex,
+          bones: Hx
+        } = this.animationSchema;
+        return {
+          Vr: Math.round(1e3 * xx),
+          Ir: this.createLoopMode(null !== Ex && void 0 !== Ex && Ex),
+          lr: this.createNodeSkeletonAnimationScript(null !== Hx && void 0 !== Hx ? Hx : null)
         }
-        of ff) {
-        var If;
-        if (bf.hint) tf.set(bf.hint, (null !== (If = tf.get(bf.hint)) && void 0 !== If ? If : 0) + 1)
       }
-      return [...tf]
-    }
-
-    function wf(ff, tf) {
-      const If = (0, Lf.o)(tf),
-        bf = If && ff.shown.getAchievementSet(If.scope);
-      return bf && Object.hasOwn(bf.achievements, If.name) ? uf(ff, bf, If.name) : null
-    }
-
-    function Uf(ff, tf) {
-      return (0, df.h)(tf) || Object.hasOwn(ff.unlocks, tf)
-    }
-
-    function Jf(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(tf.achievements).map((If => uf(ff, tf, If))).filter((tf => Uf(ff, tf.key) && (!(0, ef.fb)(tf.definition, If) || null !== tf.unlockedAt)))
-    }
-
-    function rf(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        bf = 0,
-        nf = 0,
-        Ef = 0;
-      const af = [];
-      for (const df of (0, ef.ab)(tf, If)) {
-        const If = (0, Lf.i)(tf.scope, df);
-        if (!Uf(ff, If)) continue;
-        af.push(df);
-        const sf = (0, ef.$)(tf.achievements[df]);
-        Ef += sf, Object.hasOwn(ff.unlocks, If) && (bf++, nf += Object.hasOwn(ff.claims, If) ? sf : 0)
+      createLoopMode(xx) {
+        switch (xx) {
+          case !1:
+            return Kx.j.NoLoop;
+          case !0:
+            return Kx.j.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return Kx.j.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${xx}`)
       }
-      return bf = Math.min(af.length, bf + of(ff, tf.scope)), {
-        scope: tf.scope,
-        unlocked: bf,
-        total: af.length,
-        toClaim: ff.unclaimed.filter((ff => {
-          const If = (0, Lf.o)(ff);
-          return (null === If || void 0 === If ? void 0 : If.scope) === tf.scope && af.includes(If.name)
-        })).length,
-        earnedXp: nf,
-        totalXp: Ef,
-        fraction: 0 === af.length ? 0 : bf / af.length,
-        mastered: af.length > 0 && bf === af.length
+      createNodeSkeletonAnimationScript(xx) {
+        if (null === xx) return null;
+        const Ex = {};
+        for (const Hx in xx) {
+          const Kx = xx[Hx];
+          Ex[Hx] = this.createNodeAnimationScript(Kx)
+        }
+        return Ex
+      }
+      createNodeAnimationScript(xx) {
+        const {
+          rotation: Ex,
+          position: Hx,
+          scale: Kx
+        } = xx;
+        return {
+          rotation: this.createAnimationTimeline(null !== Ex && void 0 !== Ex ? Ex : null, Gx, Px, !0),
+          position: this.createAnimationTimeline(null !== Hx && void 0 !== Hx ? Hx : null, ax, jx, !1),
+          scale: this.createAnimationTimeline(null !== Kx && void 0 !== Kx ? Kx : null, Yx, jx, !1)
+        }
+      }
+      createAnimationTimeline(xx, Ex, Hx, Kx) {
+        if (null === xx) return [];
+        (Array.isArray(xx) || "number" === typeof xx) && (xx = {
+          "0.0": xx
+        });
+        const rx = Object.entries(xx).map((xx => {
+          let [Hx, Kx] = xx;
+          const rx = Number(Hx) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(rx, Kx, Ex)
+        })).filter(px);
+        rx.sort(((xx, Ex) => xx.timeFraction - Ex.timeFraction)), Kx && function(xx) {
+          for (let Ex = 1; Ex < xx.length; Ex++) {
+            const Hx = xx[Ex - 1].post,
+              Kx = xx[Ex],
+              rx = Rx(Kx.pre),
+              vx = Rx(Kx.post),
+              Bx = Ax(Hx, Kx.pre);
+            Ax(Hx, rx) < Bx && (xx[Ex] = {
+              ...Kx,
+              pre: rx,
+              post: vx
+            })
+          }
+        }(rx);
+        const vx = [];
+        for (let cx = 0; cx < rx.length; cx++) {
+          var Bx, ox, fx;
+          const xx = rx[cx],
+            Ex = null !== (Bx = rx[cx - 1]) && void 0 !== Bx ? Bx : xx,
+            Kx = null !== (ox = rx[cx + 1]) && void 0 !== ox ? ox : xx,
+            Tx = null !== (fx = rx[cx + 2]) && void 0 !== fx ? fx : Kx;
+          vx.push({
+            ...xx,
+            ...Hx(Ex.post, Ex.timeFraction, xx.post, xx.timeFraction, Kx.pre, Kx.timeFraction, Tx.pre, Tx.timeFraction)
+          })
+        }
+        return vx
+      }
+      createAnimationFrameWithoutPrecomputes(xx, Ex, Hx) {
+        let Kx, rx, vx = null;
+        if ("object" === typeof Ex && "post" in Ex) {
+          var Bx;
+          vx = null !== (Bx = Ex.lerp_mode) && void 0 !== Bx ? Bx : null, rx = Hx(Ex.post), Kx = void 0 !== Ex.pre ? Hx(Ex.pre) : rx
+        } else {
+          const xx = Hx(Ex);
+          rx = xx, Kx = xx
+        }
+        return {
+          timeFraction: xx,
+          kr: this.createLerpMode(vx),
+          pre: Kx,
+          post: rx
+        }
+      }
+      createLerpMode(xx) {
+        return null === xx ? Kx.i.Linear : Tx.LERP_MODE_SCHEMA_MAPPING[xx]
       }
     }
 
-    function Tf(ff) {
-      return null === ff.progress ? 0 : ff.progress.value / ff.progress.target
+    function px(xx) {
+      return Number.isFinite(xx.timeFraction) && hx(xx.pre) && hx(xx.post)
     }
 
-    function Of(ff) {
-      return null === ff.unlockedAt && !ff.hidden && !(0, ef.fb)(ff.definition) && null !== ff.progress && ff.progress.value > 0
+    function hx(xx) {
+      return Number.isFinite(xx[0]) && Number.isFinite(xx[1]) && Number.isFinite(xx[2])
     }
 
-    function kf(ff, tf) {
-      return Tf(tf) - Tf(ff) || ff.xp - tf.xp
+    function Px(xx, Ex, Hx, Kx, rx, vx, Bx, ox) {
+      const fx = vx - Ex,
+        cx = vx - Kx,
+        Tx = ox - Kx,
+        px = [null, null, null];
+      for (let hx = 0; hx < px.length; hx++) px[hx] = Zx(xx[hx], Hx[hx], rx[hx], Bx[hx], fx, Tx);
+      return {
+        Mr: cx,
+        Jr: px
+      }
     }
-    const Kf = [
-      [10, "X"],
-      [9, "IX"],
-      [5, "V"],
-      [4, "IV"],
-      [1, "I"]
-    ];
 
-    function lf(ff) {
-      let tf = ff,
-        If = "";
-      for (const [bf, ef] of Kf)
-        for (; tf >= bf;) If += ef, tf -= bf;
-      return If
+    function Zx(xx, Ex, Hx, Kx, vx, Bx) {
+      return {
+        mr: rx.e.computeShortestRotation(xx, Hx) / vx,
+        Lr: rx.e.computeShortestRotation(Ex, Kx) / Bx,
+        delta: rx.e.computeShortestRotation(Ex, Hx)
+      }
     }
+
+    function jx(xx, Ex, Hx, Kx, rx, vx, Bx, ox) {
+      const fx = vx - Ex,
+        cx = vx - Kx,
+        Tx = ox - Kx,
+        px = [null, null, null];
+      for (let hx = 0; hx < px.length; hx++) px[hx] = {
+        mr: (rx[hx] - xx[hx]) / fx,
+        Lr: (Bx[hx] - Hx[hx]) / Tx,
+        delta: rx[hx] - Hx[hx]
+      };
+      return {
+        Mr: cx,
+        Jr: px
+      }
+    }
+
+    function Yx(xx) {
+      return Sx("number" === typeof xx ? [xx, xx, xx] : xx)
+    }
+
+    function Sx(xx) {
+      return [dx(xx[0]), dx(xx[1]), dx(xx[2])]
+    }
+
+    function dx(xx) {
+      return Number.isFinite(xx) ? Math.min(Bx.j, Math.max(-Bx.j, xx)) : xx
+    }
+
+    function Gx(xx) {
+      const [Ex, Hx, Kx] = xx, Bx = -(0, vx.l)(Ex), ox = -(0, vx.l)(Hx), fx = (0, vx.l)(Kx), cx = rx.e.quaternionFromEulerZYX(Bx, ox, fx);
+      return rx.e.eulerYXZFromQuaternion(cx)
+    }
+    Tx.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Kx.i.Linear,
+      catmullrom: Kx.i.CatmullRomSpline
+    };
+    const ux = 1 / 16;
+
+    function ax(xx) {
+      return [-xx[0] * ux, xx[1] * ux, xx[2] * ux]
+    }
+
+    function Rx(xx) {
+      const [Ex, Hx, Kx] = xx;
+      return [Ex >= 0 ? Math.PI - Ex : -Math.PI - Ex, tx(Hx + Math.PI), tx(Kx + Math.PI)]
+    }
+
+    function tx(xx) {
+      return rx.e.mod(xx + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function Ax(xx, Ex) {
+      return Math.abs(rx.e.computeShortestRotation(xx[0], Ex[0])) + Math.abs(rx.e.computeShortestRotation(xx[1], Ex[1])) + Math.abs(rx.e.computeShortestRotation(xx[2], Ex[2]))
+    }
+    const bx = new cx
   },
-  40655: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => ef,
-      e: () => bf,
-      g: () => Ef
+  40411: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx,
+      e: () => vx,
+      i: () => Kx,
+      j: () => rx
     });
-    const bf = "Plugin|Achievements",
-      ef = 8,
-      Lf = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
-
-    function nf(ff) {
-      return "object" === typeof ff && null !== ff && !Array.isArray(ff)
-    }
-
-    function Ef(ff) {
-      return nf(ff) && Lf.includes(ff.achKind) ? ff : (console.warn("Ignored a malformed achievements message"), null)
-    }
-  },
-  42374: () => {}
+    let Kx = function(xx) {
+        return xx[xx.Linear = 0] = "Linear", xx[xx.CatmullRomSpline = 1] = "CatmullRomSpline", xx
+      }({}),
+      rx = function(xx) {
+        return xx[xx.NoLoop = 0] = "NoLoop", xx[xx.LoopOnLastFrame = 1] = "LoopOnLastFrame", xx[xx.HoldOnLastFrame = 2] = "HoldOnLastFrame", xx
+      }({}),
+      vx = function(xx) {
+        return xx[xx.Movement = 0] = "Movement", xx[xx.Action = 1] = "Action", xx[xx.Emote = 2] = "Emote", xx[xx.Custom = 3] = "Custom", xx
+      }({}),
+      Bx = function(xx) {
+        return xx[xx.Start = 0] = "Start", xx[xx.Stop = 1] = "Stop", xx
+      }({})
+  }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

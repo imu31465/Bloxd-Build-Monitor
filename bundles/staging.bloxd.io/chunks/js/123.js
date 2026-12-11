@@ -1,276 +1,280 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  42026: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Lf,
-      h: () => nf
+  42217: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      h: () => Bx
     });
-    var bf = If(28);
-    let ef = !1;
+    var Kx = Hx(30);
+    let rx = !1;
 
-    function Lf() {
-      return ef
+    function vx() {
+      return rx
     }
 
-    function nf(ff) {
-      ef !== ff && (ef = ff, bf.f.Os("replayViewer|videoExportChanged"))
+    function Bx(xx) {
+      rx !== xx && (rx = xx, Kx.l.ap("replayViewer|videoExportChanged"))
     }
   },
-  37548: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Ef,
-      i: () => Lf,
-      m: () => ef
+  37661: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox,
+      c: () => vx,
+      f: () => rx
     });
-    let bf = "/";
+    let Kx = "/";
 
-    function ef(ff) {
-      bf = ff
+    function rx(xx) {
+      Kx = xx
     }
 
-    function Lf() {
-      return bf
+    function vx() {
+      return Kx
     }
-    let nf = !1;
-    async function Ef(ff, tf) {
-      if (!nf) {
-        nf = !0;
+    let Bx = !1;
+    async function ox(xx, Ex) {
+      if (!Bx) {
+        Bx = !0;
         try {
           const [{
-            reloadBloxd: bf
+            reloadBloxd: Kx
           }, {
-            NotificationProvider: ef
-          }] = await Promise.all([Promise.resolve().then((() => If(2142))), Promise.resolve().then((() => If(1641)))]);
-          if (!ff || !0 === await ef.showPromptPopup({
+            NotificationProvider: rx
+          }] = await Promise.all([Promise.resolve().then((() => Hx(2185))), Promise.resolve().then((() => Hx(1662)))]);
+          if (!xx || !0 === await rx.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void bf(tf)
-        } catch (bf) {
-          console.error("Leaving the replay failed", bf)
+            }).getResult()) return void Kx(Ex)
+        } catch (Kx) {
+          console.error("Leaving the replay failed", Kx)
         }
-        nf = !1
+        Bx = !1
       }
     }
   },
-  40265: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => zf,
-      c: () => sf,
-      d: () => uf,
-      h: () => Df
+  40441: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => hx,
+      g: () => Tx,
+      j: () => Px,
+      n: () => px
     });
-    var bf = If(452),
-      ef = If(1119),
-      Lf = If(1200),
-      nf = If(36);
-    const Ef = {
+    var Kx = Hx(468),
+      rx = Hx(1105),
+      vx = Hx(1176),
+      Bx = Hx(42);
+    const ox = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      af = "playSessionGameNameWithVariation",
-      df = "wasMatchmakePlayer";
+      fx = "playSessionGameNameWithVariation",
+      cx = "wasMatchmakePlayer";
 
-    function sf() {
-      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m;
-      (0, Lf.g)(ff, Ef)
+    function Tx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
+      (0, vx.h)(xx, ox)
     }
 
-    function Df() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).setItem(df, !0)
+    function px() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).setItem(cx, !0)
     }
 
-    function zf() {
-      let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m;
-      return (0, Lf.e)(ff, Ef)
+    function hx() {
+      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
+      return (0, vx.e)(xx, ox)
     }
 
-    function uf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nf.m;
-      const If = (0, Lf.e)(tf, Ef),
-        sf = function(ff) {
-          const tf = ff.getItem(af);
-          return "string" !== typeof tf ? null : tf
-        }(tf),
-        Df = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).getItem(df)
-        }(tf);
-      let zf;
-      return zf = null !== If && null !== sf && (0, Lf.f)(tf, Ef) && function(ff, tf, If) {
-          const ef = (0, bf.Tb)(ff),
-            Lf = (0, bf.Tb)(tf),
-            nf = (0, bf.Pb)(ff),
-            Ef = (0, bf.Pb)(tf);
-          return !(ef !== Lf || !If) || ef === Lf && nf === Ef
-        }(sf, ff, Df) ? If : (0, ef.h)(), (0, Lf.k)(tf, Ef, zf), tf.setItem(af, ff),
+    function Px(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx.m;
+      const Hx = (0, vx.e)(Ex, ox),
+        Tx = function(xx) {
+          const Ex = xx.getItem(fx);
+          return "string" !== typeof Ex ? null : Ex
+        }(Ex),
+        px = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).getItem(cx)
+        }(Ex);
+      let hx;
+      return hx = null !== Hx && null !== Tx && (0, vx.g)(Ex, ox) && function(xx, Ex, Hx) {
+          const rx = (0, Kx.Vb)(xx),
+            vx = (0, Kx.Vb)(Ex),
+            Bx = (0, Kx.Qb)(xx),
+            ox = (0, Kx.Qb)(Ex);
+          return !(rx !== vx || !Hx) || rx === vx && Bx === ox
+        }(Tx, xx, px) ? Hx : (0, rx.g)(), (0, vx.l)(Ex, ox, hx), Ex.setItem(fx, xx),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nf.m).removeItem(df)
-        }(tf), zf
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).removeItem(cx)
+        }(Ex), hx
     }
   },
-  42091: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => sf,
-      h: () => nf,
-      l: () => af,
-      n: () => Lf,
-      r: () => Ef,
-      v: () => df
+  42278: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => hx,
+      f: () => ox,
+      i: () => Tx,
+      k: () => Bx,
+      o: () => fx,
+      q: () => px
     });
-    let bf = null,
-      ef = null;
+    var Kx = Hx(5356);
+    let rx = null,
+      vx = null;
 
-    function Lf(ff, tf) {
-      return bf = ff, ef = null, Ef(tf), () => {
-        bf === ff && (bf = null, ef = null)
+    function Bx(xx, Ex) {
+      return rx = xx, vx = null, fx(Ex), () => {
+        rx === xx && (rx = null, vx = null)
       }
     }
 
-    function nf() {
-      return null === ef ? null : {
-        ...ef
+    function ox() {
+      return null === vx ? null : {
+        ...vx
       }
     }
 
-    function Ef(ff) {
-      var tf;
-      null !== (tf = bf) && void 0 !== tf && tf(ff) && (ef = {
-        ...ff
+    function fx(xx) {
+      var Ex;
+      null !== (Ex = rx) && void 0 !== Ex && Ex(xx) && (vx = {
+        ...xx
       })
     }
+    const cx = 1;
 
-    function af() {
-      return "undefined" === typeof location ? null : function(ff) {
-        const tf = new URLSearchParams(ff).get("renderDistanceMax");
-        if (null === tf || !/^\d{1,2}$/.test(tf)) return null;
-        const If = Number(tf);
-        return If >= 1 && If <= 64 ? If : null
-      }(location.search)
+    function Tx() {
+      return function(xx, Ex) {
+        return null === xx ? Ex : null === Ex ? xx : Math.min(xx, Ex)
+      }("undefined" === typeof location ? null : function(xx) {
+        const Ex = new URLSearchParams(xx).get("renderDistanceMax");
+        if (null === Ex || !/^\d{1,2}$/.test(Ex)) return null;
+        const Hx = Number(Ex);
+        return Hx >= 1 && Hx <= 64 ? Hx : null
+      }(location.search), (0, Kx.k)() ? cx : null)
     }
 
-    function df(ff, tf) {
-      return null === tf ? ff : {
-        horizontal: Math.min(ff.horizontal, tf),
-        vertical: ff.vertical
+    function px(xx, Ex) {
+      return null === Ex ? xx : {
+        horizontal: Math.min(xx.horizontal, Ex),
+        vertical: xx.vertical
       }
     }
 
-    function sf(ff, tf) {
-      return null === tf ? ff : df(null !== ff && void 0 !== ff ? ff : {
+    function hx(xx, Ex) {
+      return null === Ex ? xx : px(null !== xx && void 0 !== xx ? xx : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, tf)
+      }, Ex)
     }
   },
-  6968: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => af,
-      c: () => Lf,
-      e: () => Ef
+  7160: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => fx,
+      d: () => vx,
+      f: () => ox
     });
-    var bf = If(3924),
-      ef = If(6972);
+    var Kx = Hx(3998),
+      rx = Hx(7162);
 
-    function Lf(ff) {
+    function vx(xx) {
       let {
-        action: tf,
-        flags: If
-      } = ff;
-      return "mid-fire" === tf && 0 !== (If & bf.d.AltLeftClick)
+        action: Ex,
+        flags: Hx
+      } = xx;
+      return "mid-fire" === Ex && 0 !== (Hx & Kx.d.AltLeftClick)
     }
-    const nf = new Set;
+    const Bx = new Set;
 
-    function Ef(ff) {
-      return nf.add(ff), () => {
-        nf.delete(ff)
+    function ox(xx) {
+      return Bx.add(xx), () => {
+        Bx.delete(xx)
       }
     }
 
-    function af(ff) {
-      const tf = ef.b[255 & ff];
-      if (void 0 === tf) return;
-      const If = ff >>> 8 & 255,
-        Lf = {
-          action: tf,
-          down: 0 !== (If & bf.d.Down),
-          flags: If,
-          press: ff >>> 16
+    function fx(xx) {
+      const Ex = rx.e[255 & xx];
+      if (void 0 === Ex) return;
+      const Hx = xx >>> 8 & 255,
+        vx = {
+          action: Ex,
+          down: 0 !== (Hx & Kx.d.Down),
+          flags: Hx,
+          press: xx >>> 16
         };
-      for (const bf of nf) bf(Lf)
+      for (const Kx of Bx) Kx(vx)
     }
   },
-  42106: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => ef,
-      h: () => Lf
+  42294: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx,
+      f: () => vx
     });
-    let bf = null;
+    let Kx = null;
 
-    function ef(ff, tf) {
-      bf = {
-        conn: ff,
-        reason: tf
+    function rx(xx, Ex) {
+      Kx = {
+        conn: xx,
+        reason: Ex
       }
     }
 
-    function Lf(ff) {
-      var tf;
-      const If = (null === (tf = bf) || void 0 === tf ? void 0 : tf.conn) === ff ? bf.reason : null;
-      return bf = null, If
+    function vx(xx) {
+      var Ex;
+      const Hx = (null === (Ex = Kx) || void 0 === Ex ? void 0 : Ex.conn) === xx ? Kx.reason : null;
+      return Kx = null, Hx
     }
   },
-  39699: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => sf,
-      e: () => af,
-      g: () => Ef,
-      h: () => df
+  39900: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Tx,
+      g: () => fx,
+      k: () => ox,
+      l: () => cx
     });
-    var bf = If(2426);
-    let ef = null,
-      Lf = 0;
-    const nf = new Set;
+    var Kx = Hx(2442);
+    let rx = null,
+      vx = 0;
+    const Bx = new Set;
 
-    function Ef() {
-      return ef
+    function ox() {
+      return rx
     }
 
-    function af() {
-      return Lf
+    function fx() {
+      return vx
     }
 
-    function df(ff) {
-      ef = ff, Lf++, (0, bf.c)();
-      for (const tf of nf) tf()
+    function cx(xx) {
+      rx = xx, vx++, (0, Kx.b)();
+      for (const Ex of Bx) Ex()
     }
 
-    function sf(ff) {
-      nf.add(ff)
+    function Tx(xx) {
+      Bx.add(xx)
     }
   },
-  42175: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Lf,
-      h: () => ef
+  42370: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      e: () => rx
     });
-    let bf = {
+    let Kx = {
       fire: () => {},
       close: () => {}
     };
 
-    function ef(ff) {
-      bf = ff
+    function rx(xx) {
+      Kx = xx
     }
 
-    function Lf() {
-      return bf
+    function vx() {
+      return Kx
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

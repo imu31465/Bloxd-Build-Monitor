@@ -33,7 +33,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .DamageFeedback .DamageFeedbackShade {
-  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 34%, rgba(204, 20, 20, .16) 46%, rgba(204, 20, 20, .34) 56%, rgba(128, 12, 12, .56) 72%, rgba(128, 12, 12, .76) 86%, rgba(49, 12, 0, .88) 100%)
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 34%, rgba(208, 44, 44, .16) 46%, rgba(208, 44, 44, .34) 56%, rgba(116, 25, 25, .56) 72%, rgba(116, 25, 25, .76) 86%, rgba(46, 10, 10, .88) 100%)
 }
 
 .DamageFeedback .DamageFeedbackFlash {
@@ -41,13 +41,13 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow {
-  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(204, 20, 20, .9) 0, rgba(204, 20, 20, .62) 18%, rgba(204, 20, 20, .3) 42%, rgba(204, 20, 20, .1) 70%, rgba(204, 20, 20, 0) 100%);
+  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(208, 44, 44, .9) 0, rgba(208, 44, 44, .62) 18%, rgba(208, 44, 44, .3) 42%, rgba(208, 44, 44, .1) 70%, rgba(208, 44, 44, 0) 100%);
   inset: 0;
   position: absolute
 }
 
 .DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow.Everywhere {
-  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 55%, rgba(204, 20, 20, .3) 75%, rgba(204, 20, 20, .62) 90%, rgba(204, 20, 20, .9) 100%)
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 55%, rgba(208, 44, 44, .3) 75%, rgba(208, 44, 44, .62) 90%, rgba(208, 44, 44, .9) 100%)
 }
 
 .DamageFeedback .DamageFeedbackArcs {
@@ -128,24 +128,24 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Owner-Red {
-  --ownerColour: #fc6464
+  --ownerColour: #ee6f6f
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Owner-Blue {
-  --ownerColour: #4f94f1
+  --ownerColour: #5899f1
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Leader-Red .FrontlinePointFill {
-  background: #fc6464
+  background: #ee6f6f
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Leader-Blue .FrontlinePointFill {
-  background: #4f94f1
+  background: #5899f1
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile.Contested:after {
   animation: FrontlinePointContested .8s steps(2, jump-none) infinite;
-  border: 2px solid #fcd373;
+  border: 2px solid #ffd572;
   content: "";
   inset: -2px;
   position: absolute
@@ -154,7 +154,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter {
   color: var(--ownerColour);
   font: 800 1.25rem Jetbrains Mono, monospace;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter .svg-inline--fa,
@@ -164,14 +164,14 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter .svg-inline--fa path:only-of-type,
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointLetter.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerTile .FrontlinePointFill {
-  background: #cfcfcf;
+  background: #d2d2d2;
   bottom: 0;
   height: .25rem;
   left: 0;
@@ -213,11 +213,11 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerHomeTurf.Team-Red {
-  color: #fc6464
+  color: #ee6f6f
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerHomeTurf.Team-Blue {
-  color: #4f94f1
+  color: #5899f1
 }
 
 .FrontlinePointMarkers .FrontlinePointMarker .FrontlinePointMarkerDistance {
@@ -270,7 +270,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 .FrontlineReticle svg path {
   stroke: #fff;
   stroke-linecap: square;
-  filter: drop-shadow(0 0 1px #0f0f0f) drop-shadow(0 0 1px #0f0f0f)
+  filter: drop-shadow(0 0 1px #101010) drop-shadow(0 0 1px #101010)
 }
 
 .FrontlineReticle svg circle.Ring {
@@ -278,13 +278,13 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineReticle svg circle.Ring.Outline {
-  stroke: #0f0f0f
+  stroke: #101010
 }
 
 .FrontlineReticle svg .Fill {
   fill: #fff;
   stroke: none;
-  filter: drop-shadow(0 0 1px #0f0f0f)
+  filter: drop-shadow(0 0 1px #101010)
 }
 
 .FrontlineReticle svg .Label {
@@ -293,7 +293,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlinePlate {
   --toneColour: #fff;
-  --leaderColour: #cfcfcf;
+  --leaderColour: #d2d2d2;
   background: linear-gradient(180deg, hsla(0, 0%, 6%, .8), hsla(0, 0%, 6%, .6));
   box-sizing: border-box;
   clip-path: polygon(.875rem 0, 100% 0, 100% calc(100% - .875rem), calc(100% - .875rem) 100%, 0 100%, 0 .875rem);
@@ -337,7 +337,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlinePlate .FrontlineBar i {
-  background: hsla(0, 0%, 95%, .1);
+  background: hsla(0, 0%, 96%, .1);
   flex: 1 1;
   height: .4375rem;
   transform: skewX(-25deg)
@@ -356,11 +356,11 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlinePlate.Status-capturing {
-  --toneColour: #36e785
+  --toneColour: #4ad98a
 }
 
 .FrontlinePlate.Status-contesting {
-  --toneColour: #fcd373
+  --toneColour: #ffd572
 }
 
 .FrontlinePlate.Status-defending {
@@ -368,11 +368,11 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlinePlate.Leader-Red {
-  --leaderColour: #fc6464
+  --leaderColour: #ee6f6f
 }
 
 .FrontlinePlate.Leader-Blue {
-  --leaderColour: #4f94f1
+  --leaderColour: #5899f1
 }
 
 .FrontlinePlate .FrontlinePlateRow {
@@ -401,7 +401,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlinePlate .FrontlinePlateRow .FrontlinePercent small {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: .875rem
 }
 
@@ -411,7 +411,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
   font-weight: 800;
   letter-spacing: .12em;
   line-height: 1.05;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010;
   text-transform: uppercase
 }
 
@@ -422,7 +422,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlinePlate .FrontlinePlateStatus .svg-inline--fa path:only-of-type,
 .FrontlinePlate .FrontlinePlateStatus.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -442,15 +442,15 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlinePlate.FrontlineAlert.Tone-good {
-  --toneColour: #36e785
+  --toneColour: #4ad98a
 }
 
 .FrontlinePlate.FrontlineAlert.Tone-bad {
-  --toneColour: #fc6464
+  --toneColour: #ee6f6f
 }
 
 .FrontlinePlate.FrontlineAlert.Tone-neutral {
-  --toneColour: #fcd373
+  --toneColour: #ffd572
 }
 
 .FrontlineScoreboardContainer {
@@ -471,7 +471,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineScoreboardContainer .FrontlineScoreboard {
   --toneColour: #fff;
-  --leaderColour: #cfcfcf;
+  --leaderColour: #d2d2d2;
   background: linear-gradient(180deg, hsla(0, 0%, 6%, .8), hsla(0, 0%, 6%, .6));
   box-sizing: border-box;
   clip-path: polygon(.875rem 0, 100% 0, 100% calc(100% - .875rem), calc(100% - .875rem) 100%, 0 100%, 0 .875rem);
@@ -515,7 +515,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineBar i {
-  background: hsla(0, 0%, 95%, .1);
+  background: hsla(0, 0%, 96%, .1);
   flex: 1 1;
   height: .4375rem;
   transform: skewX(-25deg)
@@ -540,11 +540,11 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Team-Red {
-  --leaderColour: #fc6464
+  --leaderColour: #ee6f6f
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Team-Blue {
-  --leaderColour: #4f94f1
+  --leaderColour: #5899f1
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore.Enemy {
@@ -563,7 +563,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
   color: var(--leaderColour);
   font: 800 2.25rem Jetbrains Mono, monospace;
   line-height: 1;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets .svg-inline--fa,
@@ -573,14 +573,14 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets .svg-inline--fa path:only-of-type,
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTickets .Lead {
-  color: #a4a4a4
+  color: #adadad
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlineTeamScore .FrontlineTeamTrack {
@@ -615,24 +615,24 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Owner-Red {
-  --ownerColour: #fc6464
+  --ownerColour: #ee6f6f
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Owner-Blue {
-  --ownerColour: #4f94f1
+  --ownerColour: #5899f1
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Leader-Red .FrontlinePointFill {
-  background: #fc6464
+  background: #ee6f6f
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Leader-Blue .FrontlinePointFill {
-  background: #4f94f1
+  background: #5899f1
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint.Contested:after {
   animation: FrontlinePointContested .8s steps(2, jump-none) infinite;
-  border: 2px solid #fcd373;
+  border: 2px solid #ffd572;
   content: "";
   inset: -2px;
   position: absolute
@@ -641,7 +641,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter {
   color: var(--ownerColour);
   font: 800 1.25rem Jetbrains Mono, monospace;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter .svg-inline--fa,
@@ -651,14 +651,14 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter .svg-inline--fa path:only-of-type,
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointLetter.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
 }
 
 .FrontlineScoreboardContainer .FrontlineScoreboard .FrontlinePoint .FrontlinePointFill {
-  background: #cfcfcf;
+  background: #d2d2d2;
   bottom: 0;
   height: .25rem;
   left: 0;
@@ -692,7 +692,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 .FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock {
   font: 800 1.5rem Jetbrains Mono, monospace;
   line-height: 1;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
 }
 
 .FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock .svg-inline--fa,
@@ -702,18 +702,18 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock .svg-inline--fa path:only-of-type,
 .FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
 }
 
 .FrontlineScoreboardContainer .FrontlineClockTab .FrontlineClock.Urgent {
-  color: #fcd373
+  color: #ffd572
 }
 
 .FrontlineScoreboardContainer .FrontlineClockTab .FrontlinePlateMeta {
-  color: #a4a4a4;
+  color: #adadad;
   font: 800 .6875rem Jetbrains Mono, monospace;
   letter-spacing: .25em;
   text-transform: uppercase
@@ -829,7 +829,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd {
-  --resultColour: #fcd373;
+  --resultColour: #ffd572;
   --resultGlow: rgba(255, 185, 20, .6);
   color: #fff;
   font-family: Jetbrains Mono, monospace;
@@ -841,18 +841,18 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd.Result-defeat {
-  --resultColour: #fc6464;
-  --resultGlow: hsla(0, 96%, 69%, .55)
+  --resultColour: #ee6f6f;
+  --resultGlow: hsla(0, 79%, 68%, .55)
 }
 
 .FrontlineRoundEnd.Result-draw {
-  --resultColour: #cfcfcf;
-  --resultGlow: hsla(0, 0%, 81%, .4)
+  --resultColour: #d2d2d2;
+  --resultGlow: hsla(0, 0%, 82%, .4)
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndVeil {
   animation: FrontlineRoundEndFadeIn .25s ease-out both;
-  background: repeating-linear-gradient(180deg, hsla(0, 0%, 95%, .1) 0 1px, transparent 1px 4px), radial-gradient(ellipse at center, hsla(0, 0%, 6%, .92), hsla(0, 0%, 6%, .99));
+  background: repeating-linear-gradient(180deg, hsla(0, 0%, 96%, .1) 0 1px, transparent 1px 4px), radial-gradient(ellipse at center, hsla(0, 0%, 6%, .92), hsla(0, 0%, 6%, .99));
   inset: 0;
   position: absolute
 }
@@ -904,7 +904,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
   line-height: 1;
   padding: .5rem 2rem;
   position: relative;
-  text-shadow: -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f;
+  text-shadow: -2px -2px 0 #101010, -2px -1px 0 #101010, -2px 0 0 #101010, -2px 1px 0 #101010, -2px 2px 0 #101010, -1px -2px 0 #101010, -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, -1px 2px 0 #101010, 0 -2px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 0 2px 0 #101010, 1px -2px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010, 1px 2px 0 #101010, 2px -2px 0 #101010, 2px -1px 0 #101010, 2px 0 0 #101010, 2px 1px 0 #101010, 2px 2px 0 #101010;
   text-transform: uppercase
 }
 
@@ -915,7 +915,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineRoundEnd .FrontlineRoundEndResult .svg-inline--fa path:only-of-type,
 .FrontlineRoundEnd .FrontlineRoundEndResult.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 4px;
   stroke-linejoin: round
@@ -963,7 +963,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndComeback {
   background: var(--resultColour);
-  color: #0f0f0f;
+  color: #101010;
   font: 800 .6875rem Jetbrains Mono, monospace;
   letter-spacing: .25em;
   padding: .25rem .6rem;
@@ -973,7 +973,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 .FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets {
   font-size: 1.75rem;
   font-weight: 800;
-  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .svg-inline--fa,
@@ -983,7 +983,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 
 .FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .svg-inline--fa path:only-of-type,
 .FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -994,7 +994,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndScore .FrontlineRoundEndTickets .Enemy {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps {
@@ -1015,8 +1015,8 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard {
-  --placeColour: #fcd373;
-  --teamColour: #fc6464;
+  --placeColour: #ffd572;
+  --teamColour: #ee6f6f;
   --toneColour: var(--placeColour);
   align-self: start;
   animation: FrontlineMvpCardIn .45s cubic-bezier(.2, .8, .2, 1) var(--revealMs) both;
@@ -1070,7 +1070,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-2 {
-  --placeColour: #cfcfcf
+  --placeColour: #d2d2d2
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Place-3 {
@@ -1078,7 +1078,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard.Team-Blue {
-  --teamColour: #4f94f1
+  --teamColour: #5899f1
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineMvpPlace {
@@ -1102,7 +1102,7 @@ body.FrontlineCustomCrosshair .GunCrosshairWrapper {
 }
 
 .FrontlineRoundEnd .FrontlineRoundEndMvps .FrontlineMvpCard .FrontlineMvpKit {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font: 800 .6875rem Jetbrains Mono, monospace;
   letter-spacing: .25em;
   margin-top: .4rem;

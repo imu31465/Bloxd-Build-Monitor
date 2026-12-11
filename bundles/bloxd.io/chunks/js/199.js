@@ -1,538 +1,590 @@
 export const id = 199;
-export const ids = [199, 260];
+export const ids = [199];
 export const modules = {
-  40005: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Cf,
-      f: () => uf,
-      g: () => of
+  40687: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Yx,
+      g: () => dx,
+      h: () => Px,
+      i: () => ux,
+      l: () => hx,
+      n: () => Gx,
+      p: () => Sx
     });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(4145),
-      nf = If(40019),
-      Ef = If(40044),
-      af = If(1379),
-      df = If(40014),
-      sf = If(40035),
-      Df = If(1474);
+    var Kx = Hx(37471),
+      rx = Hx(4058),
+      vx = Hx(4066),
+      Bx = Hx(11376),
+      ox = Hx(1766),
+      fx = Hx(40256),
+      cx = Hx(76),
+      Tx = Hx(89),
+      px = Hx(1482);
 
-    function zf(ff) {
-      let {
-        achievementKey: tf,
-        unlockedAt: If
-      } = ff;
-      const {
-        t: bf,
-        selectedLanguage: ef
-      } = (0, af.B)(), Ef = (0, Lf.o)(tf), zf = nf.g.getDefinition(tf);
-      if (!Ef || !zf) return null;
-      const uf = null === If ? zf.title : `${zf.title}\n${bf("achievements:unlockedOn",{date:(0,sf.c)(ef.code,If)})}`;
-      return (0, Df.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: uf,
-        children: (0, Df.jsx)(df.e, {
-          scope: Ef.scope,
-          id: Ef.name,
-          locked: !1
-        })
+    function hx() {
+      var xx;
+      return (0, ox.j)(rx.i, (0, rx.C)()), (0, px.jsx)(px.Fragment, {
+        children: null === (xx = (0, rx.C)()) || void 0 === xx ? void 0 : xx.content
       })
     }
 
-    function uf(ff) {
-      var tf;
+    function Px(xx) {
+      var Ex;
       let {
-        unlock: If,
-        onPick: bf
-      } = ff;
-      const {
-        t: ef
-      } = (0, af.B)(), Lf = null === If.achKey ? null : nf.g.getDefinition(If.achKey);
-      if (null !== If.achKey && !Lf) return null;
-      const Ef = null !== If.achKey ? (0, Df.jsx)(zf, {
-        achievementKey: If.achKey,
-        unlockedAt: If.achUnlockedAt
-      }) : (0, Df.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: ef("achievements:secretTitle"),
-        children: (0, Df.jsx)(Xf, {
-          scope: If.achScope
-        })
-      });
-      return bf ? (0, Df.jsx)("button", {
-        type: "button",
-        className: "RecentAchievementButton",
-        "aria-label": null !== (tf = null === Lf || void 0 === Lf ? void 0 : Lf.title) && void 0 !== tf ? tf : ef("achievements:secretTitle"),
-        onClick: bf,
-        children: Ef
-      }) : Ef
-    }
-
-    function Xf(ff) {
-      let {
-        scope: tf
-      } = ff;
-      return (0, Df.jsx)(df.e, {
-        scope: tf,
-        id: "",
-        locked: !1,
-        hidden: !0
+        show: Hx
+      } = xx;
+      (0, ox.j)(rx.i, (0, rx.C)());
+      const fx = null === (Ex = (0, rx.C)()) || void 0 === Ex ? void 0 : Ex.menu;
+      return (0, cx.useEffect)((() => {
+        var xx;
+        Hx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, vx.s)())
+      }), [Hx, fx]), (0, cx.useEffect)((() => Hx ? (0, Bx.f)(vx.z, vx.f) : void 0), [Hx]), (0, px.jsx)(Kx.b, {
+        showing: Hx,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === fx || void 0 === fx ? void 0 : fx.content
       })
     }
+    const Zx = new Map;
 
-    function of(ff) {
-      return nf.g.getKnownKeys(ff)
+    function jx(xx) {
+      let Ex = Zx.get(xx);
+      return Ex || (Ex = new fx.e, Zx.set(xx, Ex)), Ex
     }
 
-    function Cf(ff) {
+    function Yx(xx) {
       let {
-        showcase: tf,
-        compact: If = !1,
-        showsEmptySlots: bf = !1,
-        onPick: Lf
-      } = ff;
-      const af = of(tf);
-      return (0, Df.jsx)("div", {
-        className: ef()("AchievementShowcaseBanner", {
-          Compact: If
-        }),
-        children: Array.from({
-          length: bf ? Ef.e : af.length
-        }, ((ff, tf) => {
-          const bf = tf < af.length ? af[tf] : null,
-            Ef = null === bf ? null : nf.g.getDefinition(bf),
-            df = (0, Df.jsxs)(Df.Fragment, {
-              children: [null !== bf && (0, Df.jsx)(zf, {
-                achievementKey: bf,
-                unlockedAt: null
-              }), !If && Ef && (0, Df.jsx)("span", {
-                className: "AchievementShowcaseSlotTitle",
-                children: Ef.title
-              })]
-            });
-          return Lf && null !== bf && Ef ? (0, Df.jsx)("button", {
-            type: "button",
-            className: "AchievementShowcaseSlot Pickable",
-            "aria-label": Ef.title,
-            onClick: () => {
-              Lf(bf)
-            },
-            children: df
-          }, bf) : (0, Df.jsx)("div", {
-            className: ef()("AchievementShowcaseSlot", {
-              Empty: null === Ef
-            }),
-            children: df
-          }, null !== bf && void 0 !== bf ? bf : `empty${tf}`)
-        }))
-      })
-    }
-  },
-  53199: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      PlayerProfileAchievements: () => Kf,
-      default: () => kf
-    });
-    If(40001);
-    var bf = If(77),
-      ef = If(40063),
-      Lf = If(1379),
-      nf = If(42387),
-      Ef = If(42402),
-      af = If(42393),
-      df = If(1641),
-      sf = If(42309),
-      Df = If(42312),
-      zf = If(40050),
-      uf = If(1474);
-
-    function Xf(ff) {
-      let {
-        player: tf,
-        own: If,
-        openOnKey: bf
-      } = ff;
-      const ef = (0, zf.i)({
-        ...(0, zf.e)(tf),
-        achAll: !0
-      });
-      return (0, uf.jsx)(of, {
-        name: tf.name,
-        state: ef,
-        own: If,
-        openOnKey: bf
-      })
-    }
-
-    function of(ff) {
-      let {
-        name: tf,
-        state: If,
-        own: bf = null,
-        openOnKey: ef = null
-      } = ff;
-      const {
-        t: Ef
-      } = (0, Lf.B)(), df = (0, sf.b)(), zf = "loaded" === If.status ? If.response : null, Xf = (0, af.f)(zf, bf), {
-        snapshot: of
-      } = Xf, Cf = {
-        claims: Xf.claims,
-        saveShowcase: Xf.saveShowcase,
-        rarities: df,
-        friends: null
-      };
-      return (0, uf.jsxs)("div", {
-        className: "PlayerAchievementsCabinet",
-        children: [(0, uf.jsxs)("div", {
-          className: "PlayerAchievementsCabinetHeader",
-          children: [(0, uf.jsx)("span", {
-            className: "PlayerAchievementsCabinetTitle",
-            children: Ef("achievements:playerAchievements", {
-              name: tf
-            })
-          }), of && (0, uf.jsx)(nf.c, {
-            level: of.level
-          })]
-        }), "loading" === If.status && (0, uf.jsx)("div", {
-          className: "PlayerAchievementsCabinetLoading"
-        }), ("failed" === If.status || zf && !of) && (0, uf.jsx)("div", {
-          className: "PlayerAchievementsCabinetNote",
-          children: Ef("achievements:loadFailed")
-        }), of && (0, uf.jsx)(Df.c, {
-          snapshot: of,
-          context: Cf,
-          openOnKey: ef
-        })]
-      })
-    }
-    var Cf = If(42354),
-      wf = If(40005),
-      Uf = If(40035),
-      Jf = If(40055),
-      rf = If(1768),
-      Tf = If(42332);
-
-    function Of(ff) {
-      let {
-        claim: tf,
-        onClaim: If
-      } = ff;
-      const {
-        t: bf,
-        selectedLanguage: ef
-      } = (0, Lf.B)(), nf = ef.code, Ef = (0, Tf.g)(tf.keys.join()), af = tf.keys.length, df = af > 0, sf = (0, Uf.M)(bf, nf, tf.xp);
-      let Df = null;
-      if (tf.inGames > 0) {
-        const ff = {
-          count: tf.inGames.toLocaleString(nf)
-        };
-        Df = null === tf.inGameScope ? bf(df ? "achievements:profileClaimMoreInGames" : "achievements:profileClaimInGames", ff) : bf(df ? "achievements:profileClaimMoreInGame" : "achievements:profileClaimInGame", {
-          ...ff,
-          game: (0, Uf.u)(bf, tf.inGameScope)
-        })
-      }
-      return (0, uf.jsxs)("div", {
-        className: "PlayerProfileAchievementsClaim",
-        children: [af > 0 && (0, uf.jsx)(rf.q, {
-          className: "PlayerProfileAchievementsClaimButton",
-          disabled: Ef.claiming,
-          onClick: () => {
-            Ef.send((() => If(tf.keys)))
-          },
-          children: [1 === af ? bf("achievements:profileClaimOne") : bf("achievements:profileClaimMany", {
-            count: af.toLocaleString(nf)
-          }), ...null === sf ? [] : [sf]].join(" \xb7 ")
-        }), Ef.failed && (0, uf.jsx)("span", {
-          className: "PlayerProfileAchievementsNote",
-          children: bf("achievements:claimFailed")
-        }), null !== Df && (0, uf.jsx)("span", {
-          className: "PlayerProfileAchievementsNote",
-          children: Df
-        })]
-      })
-    }
-
-    function kf(ff) {
-      let {
-        player: tf,
-        isOwnProfile: If
-      } = ff;
-      const bf = (0, zf.i)((0, zf.e)(tf));
-      return (0, uf.jsx)(Kf, {
-        state: bf,
-        isOwnProfile: If,
-        onClaim: Ef.e,
-        onSeeAll: ff => {
-          ! function(ff, tf) {
-            let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-            df.NotificationProvider.showCustomPopup({
-              body: (0, uf.jsx)(Xf, {
-                player: ff,
-                own: tf,
-                openOnKey: If
-              }),
-              middleScreenPopupClassName: "PlayerAchievementsCabinetPopup"
-            })
-          }(tf, If ? af.c : null, ff)
+        placement: Ex = "bottom"
+      } = xx;
+      const Hx = (0, cx.useRef)(null);
+      return (0, cx.useLayoutEffect)((() => jx(Ex).claim(Hx.current)), [Ex]), (0, px.jsx)("div", {
+        ref: Hx,
+        id: `clientGameHud-${Ex}`,
+        style: {
+          display: "contents"
         }
       })
     }
 
-    function Kf(ff) {
-      var tf;
-      let {
-        state: If,
-        isOwnProfile: bf,
-        onClaim: ef,
-        onSeeAll: nf
-      } = ff;
-      const {
-        t: Ef
-      } = (0, Lf.B)(), af = "loaded" === If.status ? If.response.achView : void 0;
-      if (null === af || af && !(0, Jf.q)(af, bf)) return null;
-      const df = "loaded" === If.status && bf ? If.response.achOwnClaimable : null;
-      return (0, uf.jsxs)("section", {
-        className: "PlayerProfileAchievements",
-        children: [(0, uf.jsx)("h2", {
-          className: "PlayerProfileAchievementsTitle SmallTextBold",
-          children: Ef("achievements:tab")
-        }), "loading" === If.status && (0, uf.jsx)("div", {
-          className: "PlayerProfileAchievementsLoading"
-        }), "failed" === If.status && (0, uf.jsx)("div", {
-          className: "PlayerProfileAchievementsNote",
-          children: Ef("achievements:loadFailed")
-        }), af && ((null !== (tf = af.achXp) && void 0 !== tf ? tf : 0) > 0 || (0, Jf.p)(af) ? (0, uf.jsx)(lf, {
-          view: af,
-          isOwnProfile: bf,
-          claim: df && (0, Jf.h)(df),
-          onClaim: ef,
-          onSeeAll: nf
-        }) : (0, uf.jsx)("div", {
-          className: "PlayerProfileAchievementsNote",
-          children: Ef("achievements:noRecordYet")
-        }))]
-      })
+    function Sx(xx) {
+      return (0, fx.i)(jx(xx))
     }
 
-    function lf(ff) {
-      var tf;
+    function dx(xx) {
       let {
-        view: If,
-        isOwnProfile: Ef,
-        claim: af,
-        onClaim: df,
-        onSeeAll: sf
-      } = ff;
-      const {
-        t: Df,
-        selectedLanguage: zf
-      } = (0, Lf.B)(), [Xf, of] = (0, bf.useState)(!1), rf = (0, wf.g)(If.achShowcase), Tf = (0, Jf.o)(If), kf = (0, Jf.k)(Tf.length), Kf = (0, Jf.d)(If);
-      return (0, uf.jsxs)("div", {
-        className: "PlayerProfileAchievementsBody",
-        children: [ef.d && (0, uf.jsx)(nf.c, {
-          level: (0, ef.f)(null !== (tf = If.achXp) && void 0 !== tf ? tf : 0),
-          totalXp: Ef ? If.achXp : void 0
-        }), af && (0, uf.jsx)(Of, {
-          claim: af,
-          onClaim: df
-        }), (rf.length > 0 || Ef) && (0, uf.jsxs)("div", {
-          className: "PlayerProfileAchievementsPennant",
-          children: [(0, uf.jsx)(wf.d, {
-            showcase: rf,
-            showsEmptySlots: Ef,
-            onPick: sf
-          }), Ef && 0 === rf.length && (0, uf.jsx)("div", {
-            className: "PlayerProfileAchievementsNote",
-            children: Df("achievements:showcaseHint")
-          })]
-        }), Tf.length > 0 && (0, uf.jsx)("div", {
-          className: "PlayerProfileAchievementsSets",
-          children: (Xf ? Tf : Tf.slice(0, kf)).map((ff => (0, uf.jsxs)("div", {
-            className: "PlayerProfileAchievementsSet",
-            children: [(0, uf.jsx)("span", {
-              className: "PlayerProfileAchievementsSetName",
-              children: (0, Uf.u)(Df, ff.achScope)
-            }), (0, uf.jsx)(Cf.b, {
-              value: ff.achUnlocked,
-              target: ff.achTotal,
-              compact: !0
-            })]
-          }, ff.achScope)))
-        }), kf < Tf.length && (0, uf.jsx)("button", {
-          type: "button",
-          className: "PlayerProfileAchievementsMore",
-          "aria-expanded": Xf,
-          onClick: () => {
-            of(!Xf)
-          },
-          children: Xf ? Df("achievements:showLess") : Df("achievements:moreGames", {
-            count: (Tf.length - kf).toLocaleString(zf.code)
-          })
-        }), Kf.length > 0 && (0, uf.jsxs)("div", {
-          className: "PlayerProfileAchievementsRecent",
-          children: [(0, uf.jsx)("span", {
-            className: "PlayerProfileAchievementsRecentLabel SmallTextLight",
-            children: Df("achievements:latest")
-          }), Kf.map(((ff, tf) => {
-            var If;
-            return (0, uf.jsx)(wf.f, {
-              unlock: ff,
-              onPick: () => {
-                sf(ff.achKey)
-              }
-            }, null !== (If = ff.achKey) && void 0 !== If ? If : `secret${tf}`)
-          }))]
-        }), (0, uf.jsx)("button", {
-          type: "button",
-          className: "PlayerProfileAchievementsSeeAll",
-          onClick: () => {
-            sf(null)
-          },
-          children: Df("achievements:seeAll")
-        })]
+        children: Ex,
+        placement: Hx = "bottom"
+      } = xx;
+      const Kx = Sx(Hx);
+      return Kx ? (0, Tx.createPortal)(Ex, Kx) : null
+    }
+    const Gx = new fx.e;
+
+    function ux() {
+      const xx = (0, fx.i)(Gx);
+      return (0, px.jsx)("div", {
+        className: "ClientGameTopCentre",
+        style: null === xx ? void 0 : {
+          "--top-hud-floor": `${xx}px`
+        },
+        children: (0, px.jsx)(Yx, {
+          placement: "topCentre"
+        })
       })
     }
   },
-  40055: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => zf,
-      h: () => af,
-      k: () => Df,
-      o: () => df,
-      p: () => nf,
-      q: () => Ef
+  37471: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx
     });
-    var bf = If(40019),
-      ef = If(4147),
-      Lf = If(4145);
+    var Kx = Hx(6418),
+      rx = Hx(6404);
 
-    function nf(ff) {
-      return ff.achRecent.length > 0 || ff.achSets.some((ff => ff.achUnlocked > 0))
-    }
-
-    function Ef(ff, tf) {
-      var If;
-      return tf || (null !== (If = ff.achXp) && void 0 !== If ? If : 0) > 0 || nf(ff)
-    }
-
-    function af(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bf.g;
-      const If = [],
-        nf = [];
-      let Ef = 0;
-      for (const bf of ff) {
-        const ff = tf.getDefinition(bf);
-        ff && (tf.isClaimableIn(bf, []) ? (If.push(bf), Ef += (0, ef.$)(ff)) : nf.push((0, Lf.o)(bf).scope))
-      }
-      if (0 === If.length && 0 === nf.length) return null;
-      const af = new Set(nf);
-      return {
-        keys: If,
-        xp: Ef,
-        inGames: nf.length,
-        inGameScope: 1 === af.size ? [...af][0] : null
-      }
-    }
-
-    function df(ff) {
-      return ff.achSets.filter((ff => ff.achScope !== ef.bb && ff.achUnlocked > 0)).sort(((ff, tf) => tf.achUnlocked - ff.achUnlocked || tf.achUnlocked / tf.achTotal - ff.achUnlocked / ff.achTotal))
-    }
-    const sf = 4;
-
-    function Df(ff) {
-      return ff > sf + 1 ? sf : ff
-    }
-
-    function zf(ff) {
-      return ff.achRecent.filter((tf => null === tf.achKey || !ff.achShowcase.includes(tf.achKey)))
+    function vx(xx) {
+      let {
+        children: Ex,
+        showing: Hx,
+        globallyUniqueKey: vx,
+        alwaysMountChildren: Bx = !1,
+        doGameplayStartStopOnShow: ox = !0,
+        keepsMovement: fx = !1
+      } = xx;
+      return (0, rx.b)(!0, Hx, vx, fx), (0, Kx.e)(ox, Hx), Hx || Bx ? Ex : null
     }
   },
-  11398: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Ef,
-      e: () => af
+  37679: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      B: () => bx,
+      c: () => dx,
+      f: () => Sx,
+      g: () => jx,
+      h: () => Yx,
+      j: () => fx,
+      m: () => cx,
+      o: () => Tx,
+      q: () => px,
+      t: () => Gx,
+      u: () => ux,
+      v: () => ax,
+      z: () => hx
     });
-    var bf = If(22),
-      ef = If(1628),
-      Lf = If(99);
-    const nf = {
-      blockMined: {
-        pattern: [18],
-        priority: 1,
-        minGapMs: 120
-      },
-      hitLanded: {
-        pattern: [20],
-        priority: 2,
-        minGapMs: 80
-      },
-      damageTaken: {
-        pattern: [45],
-        priority: 3,
-        minGapMs: 250
-      },
-      fishBite: {
-        pattern: null,
-        priority: 3,
-        minGapMs: 0
-      },
-      death: {
-        pattern: [60, 70, 120],
-        priority: 4,
-        minGapMs: 0
-      },
-      lockReady: {
-        pattern: [8],
-        priority: 2,
-        minGapMs: 0
-      },
-      lockLocked: {
-        pattern: [15, 50, 15],
-        priority: 2,
-        minGapMs: 0
-      },
-      autorunLedgeStop: {
-        pattern: [40],
-        priority: 3,
-        minGapMs: 0
-      },
-      badgePickedUp: {
-        pattern: [10],
-        priority: 1,
-        minGapMs: 0
-      }
+    var Kx = Hx(76),
+      rx = Hx(4629),
+      vx = Hx(4149),
+      Bx = Hx(30),
+      ox = Hx(6116);
+    const fx = 8,
+      cx = "InGameHeaderContainer",
+      Tx = "TopRightElements",
+      px = "TopRightAlerts";
+
+    function hx(xx) {
+      const [Ex] = (0, rx.d)(), [Hx, vx] = (0, Kx.useState)(!1);
+      return (0, Kx.useLayoutEffect)((() => {
+        if (!xx) return;
+        const Ex = document.querySelector(`.${cx}`),
+          Hx = document.querySelector(`.${Tx}`),
+          Kx = () => {
+            const Kx = xx.getBoundingClientRect(),
+              rx = Ex ? Ex.getBoundingClientRect().right : 0,
+              Bx = Hx ? Hx.getBoundingClientRect().left : window.innerWidth,
+              ox = Kx.left < rx + fx,
+              cx = Kx.right > Bx - fx;
+            vx(ox || cx)
+          };
+        Kx();
+        const rx = new ResizeObserver(Kx);
+        return rx.observe(xx), Ex && rx.observe(Ex), Hx && rx.observe(Hx), () => {
+          rx.disconnect()
+        }
+      }), [xx, Ex]), Hx
+    }
+    const Px = `.InGameUi .${cx}`,
+      Zx = [Px, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      jx = `.InGameUi .${Tx}`,
+      Yx = `${jx} .${ox.d}`,
+      Sx = "cornerPushed",
+      dx = 1e3;
+
+    function Gx(xx, Ex, Hx) {
+      for (const Kx of Hx) Ex.includes(Kx) || xx.observe(Kx);
+      for (const Kx of Ex) Hx.includes(Kx) || xx.unobserve(Kx);
+      return Hx
+    }
+
+    function ux(xx, Ex) {
+      return Rx(xx).some((xx => tx(xx, Ex)))
+    }
+
+    function ax(xx, Ex) {
+      return Rx(xx).some((xx => {
+        var Hx;
+        return xx.getBoundingClientRect().bottom > Ex.top && 0 !== (null === (Hx = xx.closest(`.${ox.h}-exit`)) || void 0 === Hx ? void 0 : Hx.getBoundingClientRect().height) && tx(xx, Ex)
+      }))
+    }
+
+    function Rx(xx) {
+      return Array.from(xx.querySelectorAll(`:scope > .${ox.h} .NotificationToast`))
+    }
+
+    function tx(xx, Ex) {
+      const Hx = xx.getBoundingClientRect(),
+        Kx = new DOMMatrixReadOnly(getComputedStyle(xx).transform).m41;
+      return Hx.width > 0 && Ex.left < Hx.right - Kx + fx && Ex.right > Hx.left - Kx - fx
+    }
+    const Ax = {
+      top: null,
+      bottom: null,
+      belowToasts: null
     };
 
-    function Ef() {
-      return (0, Lf.isMobile)() && "function" === typeof navigator.vibrate
+    function bx(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
+        Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        rx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [ox, cx] = (0, Kx.useState)(Ax), Tx = (0, Kx.useRef)(null);
+      return (0, Kx.useLayoutEffect)((() => {
+        if (!xx) return;
+        const Kx = new ResizeObserver((() => {
+          Rx()
+        }));
+        Kx.observe(xx), Ex && Ex !== xx && Kx.observe(Ex);
+        let ox = [],
+          hx = null;
+
+        function Sx(xx, Ex, Hx) {
+          cx((Kx => Kx.top === xx && Kx.bottom === Ex && Kx.belowToasts === Hx ? Kx : {
+            top: xx,
+            bottom: Ex,
+            belowToasts: Hx
+          }))
+        }
+
+        function ax(xx) {
+          var Hx, Kx;
+          const rx = null !== (Hx = null === Ex || void 0 === Ex || null === (Kx = Ex.offsetParent) || void 0 === Kx ? void 0 : Kx.getBoundingClientRect().top) && void 0 !== Hx ? Hx : 0;
+          return Math.ceil(xx + fx / 2) - Math.round(rx)
+        }
+
+        function Rx() {
+          var Ex;
+          const vx = xx.getBoundingClientRect(),
+            Bx = Math.ceil(vx.bottom),
+            cx = function() {
+              var xx, Ex;
+              const Hx = Zx.map((xx => document.querySelector(xx))).filter((xx => null !== xx));
+              hx = rx ? document.querySelector(Yx) : null;
+              const vx = null === (xx = hx) || void 0 === xx ? void 0 : xx.closest(jx),
+                Bx = null === (Ex = hx) || void 0 === Ex ? void 0 : Ex.closest(`.${px}`);
+              return ox = Gx(Kx, ox, hx && vx && Bx ? [...Hx, hx, vx, Bx] : Hx), Hx
+            }(),
+            Tx = function(xx) {
+              if (!hx) return null;
+              const Ex = hx.getBoundingClientRect();
+              return Ex.height <= 0 ? null : ux(hx, xx) ? ax(Ex.bottom) : null
+            }(vx),
+            dx = cx.filter((xx => {
+              const Ex = xx.getBoundingClientRect();
+              return Ex.width > 0 && Ex.height > 0 && vx.left < Ex.right + fx && vx.right > Ex.left - fx
+            }));
+          if (0 === dx.length && !Hx) return void Sx(null, Bx, Tx);
+          const Rx = cx.find((xx => xx.matches(Px)));
+          Sx(ax(Math.max(null !== (Ex = null === Rx || void 0 === Rx ? void 0 : Rx.getBoundingClientRect().bottom) && void 0 !== Ex ? Ex : 0, ...dx.map((xx => xx.getBoundingClientRect().bottom)))), Bx, Tx)
+        }
+        Tx.current = Rx;
+        const tx = setInterval(Rx, dx);
+        Rx(), window.addEventListener("resize", Rx);
+        const Ax = (0, Bx.p)(vx.h, Rx);
+        return () => {
+          Tx.current = null, Kx.disconnect(), clearInterval(tx), window.removeEventListener("resize", Rx), Ax()
+        }
+      }), [xx, Ex, Hx, rx]), (0, Kx.useLayoutEffect)((() => {
+        var xx;
+        null === (xx = Tx.current) || void 0 === xx || xx.call(Tx)
+      }), [ox.top, ox.belowToasts]), ox
     }
-    const af = new class {
-      constructor(ff) {
-        this.deps = ff, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
-      }
-      play(ff, tf) {
-        var If;
-        if (!this.deps.enabled()) return;
-        const bf = nf[ff],
-          ef = null !== tf && void 0 !== tf ? tf : bf.pattern;
-        if (null === ef) return void console.warn("No vibration pattern for", ff);
-        const Lf = this.deps.now();
-        Lf - this.lastAnyAt < 40 && bf.priority < this.playingPriority || Lf - (null !== (If = this.lastAt.get(ff)) && void 0 !== If ? If : -1 / 0) < bf.minGapMs || Lf < this.playingUntil && bf.priority < this.playingPriority || (this.lastAt.set(ff, Lf), this.lastAnyAt = Lf, this.playingUntil = Lf + ef.reduce(((ff, tf) => ff + tf), 0), this.playingPriority = bf.priority, this.deps.vibrate(ef))
-      }
-    }({
-      vibrate: ff => {
-        navigator.vibrate([...ff])
-      },
-      now: () => performance.now(),
-      enabled: () => Ef() && bf.c.get("isTouchScreen") && bf.c.get("clientEscMenuOptions").vibration && !(0, ef.g)()
-    })
   },
-  37492: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => bf
+  40722: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      f: () => rx,
+      i: () => vx
     });
-    const bf = 10
+    var Kx = Hx(76);
+
+    function rx(xx) {
+      return ox(xx, fx)
+    }
+
+    function vx(xx) {
+      return ox(xx, cx)
+    }
+
+    function Bx(xx) {
+      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
+    }
+
+    function ox(xx, Ex) {
+      const [, Hx] = (0, Kx.useState)(null);
+      return (0, Kx.useEffect)((() => {
+        if (0 === xx) return;
+        const Kx = window.setInterval((() => {
+          const Kx = Ex(xx);
+          Hx((Ex => (null === Ex || void 0 === Ex ? void 0 : Ex.endsAt) === xx && Ex.value === Kx ? Ex : {
+            endsAt: xx,
+            value: Kx
+          }))
+        }), 250);
+        return () => {
+          window.clearInterval(Kx)
+        }
+      }), [xx, Ex]), Ex(xx)
+    }
+
+    function fx(xx) {
+      return (xx - performance.now()) / 1e3
+    }
+
+    function cx(xx) {
+      return Math.max(0, Math.ceil(fx(xx)))
+    }
+  },
+  11376: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx,
+      f: () => rx
+    });
+    let Kx = null;
+    const rx = function(xx) {
+        const Ex = {
+          cycle: xx,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return Kx = Ex, () => {
+          Kx === Ex && (Kx = null)
+        }
+      },
+      vx = () => {
+        var xx;
+        return null !== (xx = Kx) && void 0 !== xx && xx.canCycle() ? Kx.cycle : null
+      }
+  },
+  64128: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx,
+      c: () => vx
+    });
+    const Kx = 1 / .6,
+      rx = {
+        kind: "smokePuff"
+      };
+    class vx {
+      constructor(xx, Ex, Hx) {
+        this.style = xx, this.capacity = Ex, this.half = Hx, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+      }
+      emit(xx, Ex, Hx) {
+        var Kx;
+        let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Hx === this.lastFrame) return !1;
+        if (this.lastFrame = Hx, this.hidden) return !0;
+        this.particles && !this.particles.isLive() && this.dispose();
+        const vx = null !== (Kx = this.particles) && void 0 !== Kx ? Kx : this.make(xx, Ex, Hx);
+        return vx && (vx.moveTo(Ex, this.half), vx.emit(rx)), !0
+      }
+      make(xx, Ex, Hx) {
+        if (Hx - this.failedFrame < this.retryFrames && Hx >= this.failedFrame) return null;
+        const vx = xx.createParticles(function(xx, Ex) {
+          var Hx;
+          const [
+            [vx, Bx, ox],
+            [fx, cx, Tx]
+          ] = xx.colours, [px, hx] = "number" === typeof xx.alpha ? [xx.alpha, xx.alpha] : xx.alpha;
+          return {
+            texture: null !== (Hx = xx.texture) && void 0 !== Hx ? Hx : xx.soft ? rx : "square_particle",
+            capacity: Ex,
+            minLifeTime: xx.life[0] / Kx,
+            maxLifeTime: xx.life[1] / Kx,
+            minEmitPower: xx.power[0] * Kx,
+            maxEmitPower: xx.power[1] * Kx,
+            minSize: xx.size[0],
+            maxSize: xx.size[1],
+            emitRate: 0,
+            gravity: [0, xx.lift * Kx * Kx, 0],
+            dir1: [-xx.spread, 1, -xx.spread],
+            dir2: [xx.spread, 1, xx.spread],
+            colorGradients: [{
+              timeFraction: 0,
+              minColor: [vx, Bx, ox, px],
+              maxColor: [fx, cx, Tx, hx]
+            }, {
+              timeFraction: 1,
+              minColor: [vx, Bx, ox, 0],
+              maxColor: [fx, cx, Tx, 0]
+            }],
+            blendMode: xx.blendMode
+          }
+        }(this.style, this.capacity), {
+          pos: Ex,
+          half: this.half
+        });
+        return vx.isLive() ? (this.retryFrames = 0, this.particles = vx, vx) : (vx.dispose(), this.failedFrame = Hx, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+      }
+      hide() {
+        this.hidden = !0, this.dispose()
+      }
+      dispose() {
+        var xx;
+        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null, this.retryFrames = 0
+      }
+    }
+  },
+  64599: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => rx
+    });
+    var Kx = Hx(113);
+    class rx {
+      constructor(xx, Ex) {
+        this.api = xx, this.style = Ex, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Kx.isMobile)() ? Ex.touch : Ex.desktop;
+        const {
+          half: Hx,
+          low: rx,
+          high: vx
+        } = Ex.box;
+        this.boxHalfExtents = [Hx, (vx - rx) / 2, Hx]
+      }
+      onAfterRender(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const Hx = performance.now(),
+          Kx = 0 === this.lastMs ? 0 : Math.min(Hx - this.lastMs, 250) / 1e3;
+        this.lastMs = Hx;
+        const {
+          half: rx,
+          low: vx,
+          high: Bx
+        } = this.style.box, ox = Math.hypot(xx[0] - this.last[0], xx[1] - this.last[1], xx[2] - this.last[2]) > rx;
+        if (this.last[0] = xx[0], this.last[1] = xx[1], this.last[2] = xx[2], ox && this.dispose(), (ox || Hx >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Hx + 250, this.roofed = this.hasRoof(xx)), !this.api.particlesEnabled()) return void this.dispose();
+        const fx = this.tier.perS * Ex;
+        if (this.roofed || fx <= 0) return void(this.budget = 0);
+        const cx = this.at;
+        let Tx;
+        cx[0] = xx[0], cx[1] = xx[1] + (vx + Bx) / 2, cx[2] = xx[2], this.system ? (this.budget = Math.min(this.budget + fx * Kx, fx / 4), Tx = Math.floor(this.budget), this.budget -= Tx) : (this.system = this.api.createParticles({
+          ...this.style.particles,
+          capacity: this.tier.capacity,
+          emitRate: 0
+        }, {
+          pos: cx,
+          half: this.boxHalfExtents
+        }), Tx = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Tx > 0 && (this.system.moveTo(cx, this.boxHalfExtents), this.system.emit(Tx))
+      }
+      isRoofed() {
+        return this.roofed
+      }
+      dispose() {
+        var xx;
+        null === (xx = this.system) || void 0 === xx || xx.dispose(), this.system = null
+      }
+      hasRoof(xx) {
+        let [Ex, Hx, Kx] = xx;
+        const rx = Math.floor(Ex),
+          vx = Math.floor(Kx);
+        let Bx = 0;
+        for (let ox = Math.floor(Hx) + 1; ox <= Math.floor(Hx) + this.style.box.high; ox++)
+          if (Bx = this.api.isSolidToPlayerBlockId(this.api.getBlockId(rx, ox, vx)) ? Bx + 1 : 0, Bx >= this.style.roofThickness) return !0;
+        return !1
+      }
+    }
+  },
+  64604: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => px,
+      d: () => fx
+    });
+    var Kx = Hx(3722),
+      rx = Hx(64128);
+
+    function vx(xx, Ex, Hx, Kx) {
+      let [rx, vx, Bx] = xx;
+      return [{
+        timeFraction: 0,
+        minColor: [rx, vx, Bx, 0]
+      }, {
+        timeFraction: Hx,
+        minColor: [rx, vx, Bx, Ex]
+      }, {
+        timeFraction: Kx,
+        minColor: [rx, vx, Bx, Ex]
+      }, {
+        timeFraction: 1,
+        minColor: [rx, vx, Bx, 0]
+      }]
+    }
+    const Bx = [8, 12],
+      ox = .3,
+      fx = {
+        box: {
+          half: 20,
+          low: -2,
+          high: 16
+        },
+        desktop: {
+          capacity: 900,
+          perS: 80
+        },
+        touch: {
+          capacity: 360,
+          perS: 34
+        },
+        particles: {
+          texture: {
+            kind: "smokePuff"
+          },
+          minLifeTime: Bx[0] / rx.b,
+          maxLifeTime: Bx[1] / rx.b,
+          minEmitPower: 1.1 * rx.b * .8,
+          maxEmitPower: 1.1 * rx.b * 1.2,
+          minSize: .05,
+          maxSize: .13,
+          gravity: [0, 0, 0],
+          dir1: [-.3, -1, -.3],
+          dir2: [ox, -1, ox],
+          colorGradients: vx([245, 250, 255], .9, .12, .85),
+          blendMode: Kx.f.Standard
+        },
+        prefill: !0,
+        roofThickness: 4
+      },
+      cx = [.9, 1.2],
+      Tx = [.04, .1],
+      px = {
+        box: {
+          half: 16,
+          low: -2,
+          high: 14
+        },
+        desktop: {
+          capacity: 1200,
+          perS: 900
+        },
+        touch: {
+          capacity: 480,
+          perS: 360
+        },
+        particles: {
+          texture: "square_particle",
+          minLifeTime: cx[0] / rx.b,
+          maxLifeTime: cx[1] / rx.b,
+          minEmitPower: 14 * rx.b * .9,
+          maxEmitPower: 14 * rx.b * 1.1,
+          minSize: .04,
+          maxSize: .07,
+          gravity: [0, 0, 0],
+          dir1: [Tx[0], -1, Tx[0]],
+          dir2: [Tx[1], -1, Tx[1]],
+          colorGradients: vx([190, 210, 235], .6, .08, .9),
+          blendMode: Kx.f.Standard
+        },
+        prefill: !1,
+        roofThickness: 1
+      }
+  },
+  40256: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => rx,
+      i: () => vx
+    });
+    var Kx = Hx(76);
+    class rx {
+      constructor() {
+        this.value = null, this.listeners = new Set
+      }
+      set(xx) {
+        if (xx !== this.value) {
+          this.value = xx;
+          for (const xx of this.listeners) xx()
+        }
+      }
+      claim(xx) {
+        return this.set(xx), () => {
+          this.value === xx && this.set(null)
+        }
+      }
+      get() {
+        return this.value
+      }
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
+        }
+      }
+    }
+
+    function vx(xx) {
+      const [Ex, Hx] = (0, Kx.useState)((() => xx.get()));
+      return (0, Kx.useEffect)((() => (Hx(xx.get()), xx.subscribe((() => {
+        Hx(xx.get())
+      })))), [xx]), Ex
+    }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

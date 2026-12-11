@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ff = __webpack_require__.u,
-        tf = __webpack_require__.e,
-        If = {},
-        bf = {};
-      __webpack_require__.u = function(tf) {
-        return ff(tf) + (If.hasOwnProperty(tf) ? "?" + If[tf] : "")
-      }, __webpack_require__.e = function(ef) {
-        return tf(ef).catch((function(tf) {
-          var Lf = bf.hasOwnProperty(ef) ? bf[ef] : 4;
-          if (Lf < 1) {
-            var nf = ff(ef);
-            if (tf.message = "Loading chunk " + ef + " failed after 4 retries.\n(" + nf + ")", tf.request = nf, If[ef] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete bf[ef]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === tf.code) {
-              var Ef = __webpack_require__.miniCssF(ef);
-              tf.message = tf.message.replace("Loading chunk", "Loading CSS chunk").replace(nf, Ef), tf.request = Ef, "function" === typeof reportError ? reportError(tf) : console.error(tf);
-              var af = [];
-              return __webpack_require__.f.j(ef, af), Promise.all(af)
+      var xx = __webpack_require__.u,
+        Ex = __webpack_require__.e,
+        Hx = {},
+        Kx = {};
+      __webpack_require__.u = function(Ex) {
+        return xx(Ex) + (Hx.hasOwnProperty(Ex) ? "?" + Hx[Ex] : "")
+      }, __webpack_require__.e = function(rx) {
+        return Ex(rx).catch((function(Ex) {
+          var vx = Kx.hasOwnProperty(rx) ? Kx[rx] : 4;
+          if (vx < 1) {
+            var Bx = xx(rx);
+            if (Ex.message = "Loading chunk " + rx + " failed after 4 retries.\n(" + Bx + ")", Ex.request = Bx, Hx[rx] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Kx[rx]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Ex.code) {
+              var ox = __webpack_require__.miniCssF(rx);
+              Ex.message = Ex.message.replace("Loading chunk", "Loading CSS chunk").replace(Bx, ox), Ex.request = ox, "function" === typeof reportError ? reportError(Ex) : console.error(Ex);
+              var fx = [];
+              return __webpack_require__.f.j(rx, fx), Promise.all(fx)
             }
-            throw tf
+            throw Ex
           }
-          return new Promise((function(ff) {
-            var tf = 4 - Lf + 1;
+          return new Promise((function(xx) {
+            var Ex = 4 - vx + 1;
             setTimeout((function() {
-              var tf = "cache-bust=" + Date.now();
-              If[ef] = tf, bf[ef] = Lf - 1, ff(__webpack_require__.e(ef))
-            }), function(ff) {
-              return 500 * Math.pow(2, ff)
-            }(tf))
+              var Ex = "cache-bust=" + Date.now();
+              Hx[rx] = Ex, Kx[rx] = vx - 1, xx(__webpack_require__.e(rx))
+            }), function(xx) {
+              return 500 * Math.pow(2, xx)
+            }(Ex))
           }))
         }))
       }
     }
   })();
 
-  function ff(ff) {
-    return ff instanceof Error ? ff.message : String(ff)
+  function xx(xx) {
+    return xx instanceof Error ? xx.message : String(xx)
   }
-  const tf = ArrayBuffer,
-    If = Uint8Array,
-    bf = Uint16Array,
-    ef = Int16Array,
-    Lf = Int32Array,
-    nf = (ff, tf, bf) => {
-      if (If.prototype.slice) return If.prototype.slice.call(ff, tf, bf);
-      (null == tf || tf < 0) && (tf = 0), (null == bf || bf > ff.length) && (bf = ff.length);
-      const ef = new If(bf - tf);
-      return ef.set(ff.subarray(tf, bf)), ef
+  const Ex = ArrayBuffer,
+    Hx = Uint8Array,
+    Kx = Uint16Array,
+    rx = Int16Array,
+    vx = Int32Array,
+    Bx = (xx, Ex, Kx) => {
+      if (Hx.prototype.slice) return Hx.prototype.slice.call(xx, Ex, Kx);
+      (null == Ex || Ex < 0) && (Ex = 0), (null == Kx || Kx > xx.length) && (Kx = xx.length);
+      const rx = new Hx(Kx - Ex);
+      return rx.set(xx.subarray(Ex, Kx)), rx
     },
-    Ef = (ff, tf, bf, ef) => {
-      if (If.prototype.fill) return If.prototype.fill.call(ff, tf, bf, ef);
-      for ((null == bf || bf < 0) && (bf = 0), (null == ef || ef > ff.length) && (ef = ff.length); bf < ef; ++bf) ff[bf] = tf;
-      return ff
+    ox = (xx, Ex, Kx, rx) => {
+      if (Hx.prototype.fill) return Hx.prototype.fill.call(xx, Ex, Kx, rx);
+      for ((null == Kx || Kx < 0) && (Kx = 0), (null == rx || rx > xx.length) && (rx = xx.length); Kx < rx; ++Kx) xx[Kx] = Ex;
+      return xx
     },
-    af = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    df = (ff, tf, If) => {
-      const bf = new Error(tf || af[ff]);
-      if (bf.code = ff, Error.captureStackTrace && Error.captureStackTrace(bf, df), !If) throw bf;
-      return bf
+    fx = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    cx = (xx, Ex, Hx) => {
+      const Kx = new Error(Ex || fx[xx]);
+      if (Kx.code = xx, Error.captureStackTrace && Error.captureStackTrace(Kx, cx), !Hx) throw Kx;
+      return Kx
     },
-    sf = (ff, tf, If) => {
-      let bf = 0,
-        ef = 0;
-      for (; bf < If; ++bf) ef |= ff[tf++] << (bf << 3);
-      return ef
+    Tx = (xx, Ex, Hx) => {
+      let Kx = 0,
+        rx = 0;
+      for (; Kx < Hx; ++Kx) rx |= xx[Ex++] << (Kx << 3);
+      return rx
     },
-    Df = (ff, tf) => {
-      const bf = ff[0] | ff[1] << 8 | ff[2] << 16;
-      if (3126568 == bf && 253 == ff[3]) {
-        const bf = ff[4],
-          ef = bf >> 5 & 1,
-          nf = bf >> 2 & 1,
-          Ef = 3 & bf,
-          af = bf >> 6;
-        8 & bf && df(0);
-        let Df = 6 - ef;
-        const zf = 3 == Ef ? 4 : Ef,
-          uf = sf(ff, Df, zf);
-        Df += zf;
-        const Xf = af ? 1 << af : ef,
-          of = sf(ff, Df, Xf) + (1 == af && 256);
-        let Cf = of;
-        if (!ef) {
-          const tf = 1 << 10 + (ff[5] >> 3);
-          Cf = tf + (tf >> 3) * (7 & ff[5])
+    px = (xx, Ex) => {
+      const Kx = xx[0] | xx[1] << 8 | xx[2] << 16;
+      if (3126568 == Kx && 253 == xx[3]) {
+        const Kx = xx[4],
+          rx = Kx >> 5 & 1,
+          Bx = Kx >> 2 & 1,
+          ox = 3 & Kx,
+          fx = Kx >> 6;
+        8 & Kx && cx(0);
+        let px = 6 - rx;
+        const hx = 3 == ox ? 4 : ox,
+          Px = Tx(xx, px, hx);
+        px += hx;
+        const Zx = fx ? 1 << fx : rx,
+          jx = Tx(xx, px, Zx) + (1 == fx && 256);
+        let Yx = jx;
+        if (!rx) {
+          const Ex = 1 << 10 + (xx[5] >> 3);
+          Yx = Ex + (Ex >> 3) * (7 & xx[5])
         }
-        Cf > 2145386496 && df(1);
-        const wf = new If((1 == tf ? of || Cf : tf ? 0 : Cf) + 12);
-        return wf[0] = 1, wf[4] = 4, wf[8] = 8, {
-          b: Df + Xf,
+        Yx > 2145386496 && cx(1);
+        const Sx = new Hx((1 == Ex ? jx || Yx : Ex ? 0 : Yx) + 12);
+        return Sx[0] = 1, Sx[4] = 4, Sx[8] = 8, {
+          b: px + Zx,
           y: 0,
           l: 0,
-          d: uf,
-          w: tf && 1 != tf ? tf : wf.subarray(12),
-          e: Cf,
-          o: new Lf(wf.buffer, 0, 3),
-          u: of,
-          c: nf,
-          m: Math.min(131072, Cf)
+          d: Px,
+          w: Ex && 1 != Ex ? Ex : Sx.subarray(12),
+          e: Yx,
+          o: new vx(Sx.buffer, 0, 3),
+          u: jx,
+          c: Bx,
+          m: Math.min(131072, Yx)
         }
       }
-      if (25481893 == (bf >> 4 | ff[3] << 20)) return 8 + (((ef = ff)[nf = 4] | ef[nf + 1] << 8 | ef[nf + 2] << 16 | ef[nf + 3] << 24) >>> 0);
-      var ef, nf;
-      df(0)
+      if (25481893 == (Kx >> 4 | xx[3] << 20)) return 8 + (((rx = xx)[Bx = 4] | rx[Bx + 1] << 8 | rx[Bx + 2] << 16 | rx[Bx + 3] << 24) >>> 0);
+      var rx, Bx;
+      cx(0)
     },
-    zf = ff => {
-      let tf = 0;
-      for (; 1 << tf <= ff; ++tf);
-      return tf - 1
+    hx = xx => {
+      let Ex = 0;
+      for (; 1 << Ex <= xx; ++Ex);
+      return Ex - 1
     },
-    uf = (ff, Lf, nf) => {
-      let Ef = 4 + (Lf << 3);
-      const af = 5 + (15 & ff[Lf]);
-      af > nf && df(3);
-      const sf = 1 << af;
-      let Df = sf,
-        uf = -1,
-        Xf = -1,
-        of = -1,
-        Cf = sf;
-      const wf = new tf(512 + (sf << 2)),
-        Uf = new ef(wf, 0, 256),
-        Jf = new bf(wf, 0, 256),
-        rf = new bf(wf, 512, sf),
-        Tf = 512 + (sf << 1),
-        Of = new If(wf, Tf, sf),
-        kf = new If(wf, Tf + sf);
-      for (; uf < 255 && Df > 0;) {
-        const tf = zf(Df + 1),
-          If = Ef >> 3,
-          bf = (1 << tf + 1) - 1;
-        let ef = (ff[If] | ff[If + 1] << 8 | ff[If + 2] << 16) >> (7 & Ef) & bf;
-        const Lf = (1 << tf) - 1,
-          nf = bf - Df - 1,
-          af = ef & Lf;
-        if (af < nf ? (Ef += tf, ef = af) : (Ef += tf + 1, ef > Lf && (ef -= nf)), Uf[++uf] = --ef, -1 == ef ? (Df += ef, Of[--Cf] = uf) : Df -= ef, !ef)
+    Px = (xx, vx, Bx) => {
+      let ox = 4 + (vx << 3);
+      const fx = 5 + (15 & xx[vx]);
+      fx > Bx && cx(3);
+      const Tx = 1 << fx;
+      let px = Tx,
+        Px = -1,
+        Zx = -1,
+        jx = -1,
+        Yx = Tx;
+      const Sx = new Ex(512 + (Tx << 2)),
+        dx = new rx(Sx, 0, 256),
+        Gx = new Kx(Sx, 0, 256),
+        ux = new Kx(Sx, 512, Tx),
+        ax = 512 + (Tx << 1),
+        Rx = new Hx(Sx, ax, Tx),
+        tx = new Hx(Sx, ax + Tx);
+      for (; Px < 255 && px > 0;) {
+        const Ex = hx(px + 1),
+          Hx = ox >> 3,
+          Kx = (1 << Ex + 1) - 1;
+        let rx = (xx[Hx] | xx[Hx + 1] << 8 | xx[Hx + 2] << 16) >> (7 & ox) & Kx;
+        const vx = (1 << Ex) - 1,
+          Bx = Kx - px - 1,
+          fx = rx & vx;
+        if (fx < Bx ? (ox += Ex, rx = fx) : (ox += Ex + 1, rx > vx && (rx -= Bx)), dx[++Px] = --rx, -1 == rx ? (px += rx, Rx[--Yx] = Px) : px -= rx, !rx)
           do {
-            const tf = Ef >> 3;
-            Xf = (ff[tf] | ff[tf + 1] << 8) >> (7 & Ef) & 3, Ef += 2, uf += Xf
-          } while (3 == Xf)
-      }(uf > 255 || Df) && df(0);
-      let Kf = 0;
-      const lf = (sf >> 1) + (sf >> 3) + 3,
-        Bf = sf - 1;
-      for (let tf = 0; tf <= uf; ++tf) {
-        const ff = Uf[tf];
-        if (ff < 1) Jf[tf] = -ff;
+            const Ex = ox >> 3;
+            Zx = (xx[Ex] | xx[Ex + 1] << 8) >> (7 & ox) & 3, ox += 2, Px += Zx
+          } while (3 == Zx)
+      }(Px > 255 || px) && cx(0);
+      let Ax = 0;
+      const bx = (Tx >> 1) + (Tx >> 3) + 3,
+        Qx = Tx - 1;
+      for (let Ex = 0; Ex <= Px; ++Ex) {
+        const xx = dx[Ex];
+        if (xx < 1) Gx[Ex] = -xx;
         else
-          for (of = 0; of < ff; ++of) {
-            Of[Kf] = tf;
+          for (jx = 0; jx < xx; ++jx) {
+            Rx[Ax] = Ex;
             do {
-              Kf = Kf + lf & Bf
-            } while (Kf >= Cf)
+              Ax = Ax + bx & Qx
+            } while (Ax >= Yx)
           }
       }
-      for (Kf && df(0), of = 0; of < sf; ++of) {
-        const ff = Jf[Of[of]]++,
-          tf = kf[of] = af - zf(ff);
-        rf[of] = (ff << tf) - sf
+      for (Ax && cx(0), jx = 0; jx < Tx; ++jx) {
+        const xx = Gx[Rx[jx]]++,
+          Ex = tx[jx] = fx - hx(xx);
+        ux[jx] = (xx << Ex) - Tx
       }
-      return [Ef + 7 >> 3, {
-        b: af,
-        s: Of,
-        n: kf,
-        t: rf
+      return [ox + 7 >> 3, {
+        b: fx,
+        s: Rx,
+        n: tx,
+        t: ux
       }]
     },
-    Xf = uf(new If([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    of = uf(new If([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Cf = uf(new If([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    wf = (ff, tf) => {
-      const If = ff.length,
-        bf = new Lf(If);
-      for (let ef = 0; ef < If; ++ef) bf[ef] = tf, tf += 1 << ff[ef];
-      return bf
+    Zx = Px(new Hx([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    jx = Px(new Hx([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Yx = Px(new Hx([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    Sx = (xx, Ex) => {
+      const Hx = xx.length,
+        Kx = new vx(Hx);
+      for (let rx = 0; rx < Hx; ++rx) Kx[rx] = Ex, Ex += 1 << xx[rx];
+      return Kx
     },
-    Uf = new If(new Lf([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    Jf = wf(Uf, 0),
-    rf = new If(new Lf([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    Tf = wf(rf, 3),
-    Of = (ff, tf, If) => {
-      const bf = ff.length,
-        ef = tf.length,
-        Lf = ff[bf - 1],
-        nf = (1 << If.b) - 1,
-        Ef = -If.b;
-      Lf || df(0);
-      let af = 0,
-        sf = If.b,
-        Df = (bf << 3) - 8 + zf(Lf) - sf,
-        uf = -1;
-      for (; Df > Ef && uf < ef;) {
-        const bf = Df >> 3;
-        af = (af << sf | (ff[bf] | ff[bf + 1] << 8 | ff[bf + 2] << 16) >> (7 & Df)) & nf, tf[++uf] = If.s[af], Df -= sf = If.n[af]
+    dx = new Hx(new vx([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    Gx = Sx(dx, 0),
+    ux = new Hx(new vx([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    ax = Sx(ux, 3),
+    Rx = (xx, Ex, Hx) => {
+      const Kx = xx.length,
+        rx = Ex.length,
+        vx = xx[Kx - 1],
+        Bx = (1 << Hx.b) - 1,
+        ox = -Hx.b;
+      vx || cx(0);
+      let fx = 0,
+        Tx = Hx.b,
+        px = (Kx << 3) - 8 + hx(vx) - Tx,
+        Px = -1;
+      for (; px > ox && Px < rx;) {
+        const Kx = px >> 3;
+        fx = (fx << Tx | (xx[Kx] | xx[Kx + 1] << 8 | xx[Kx + 2] << 16) >> (7 & px)) & Bx, Ex[++Px] = Hx.s[fx], px -= Tx = Hx.n[fx]
       }
-      Df == Ef && uf + 1 == ef || df(0)
+      px == ox && Px + 1 == rx || cx(0)
     },
-    kf = (ff, tf, If) => {
-      let bf = 6;
-      const ef = tf.length + 3 >> 2,
-        Lf = ef << 1,
-        nf = ef + Lf;
-      Of(ff.subarray(bf, bf += ff[0] | ff[1] << 8), tf.subarray(0, ef), If), Of(ff.subarray(bf, bf += ff[2] | ff[3] << 8), tf.subarray(ef, Lf), If), Of(ff.subarray(bf, bf += ff[4] | ff[5] << 8), tf.subarray(Lf, nf), If), Of(ff.subarray(bf), tf.subarray(nf), If)
+    tx = (xx, Ex, Hx) => {
+      let Kx = 6;
+      const rx = Ex.length + 3 >> 2,
+        vx = rx << 1,
+        Bx = rx + vx;
+      Rx(xx.subarray(Kx, Kx += xx[0] | xx[1] << 8), Ex.subarray(0, rx), Hx), Rx(xx.subarray(Kx, Kx += xx[2] | xx[3] << 8), Ex.subarray(rx, vx), Hx), Rx(xx.subarray(Kx, Kx += xx[4] | xx[5] << 8), Ex.subarray(vx, Bx), Hx), Rx(xx.subarray(Kx), Ex.subarray(Bx), Hx)
     },
-    Kf = (ff, tf, ef) => {
-      let Lf = tf.b;
-      const af = ff[Lf],
-        sf = af >> 1 & 3;
-      tf.l = 1 & af;
-      const Df = af >> 3 | ff[Lf + 1] << 5 | ff[Lf + 2] << 13,
-        wf = (Lf += 3) + Df;
-      if (1 == sf) {
-        if (Lf >= ff.length) return;
-        return tf.b = Lf + 1, ef ? (Ef(ef, ff[Lf], tf.y, tf.y += Df), ef) : Ef(new If(Df), ff[Lf])
+    Ax = (xx, Ex, rx) => {
+      let vx = Ex.b;
+      const fx = xx[vx],
+        Tx = fx >> 1 & 3;
+      Ex.l = 1 & fx;
+      const px = fx >> 3 | xx[vx + 1] << 5 | xx[vx + 2] << 13,
+        Sx = (vx += 3) + px;
+      if (1 == Tx) {
+        if (vx >= xx.length) return;
+        return Ex.b = vx + 1, rx ? (ox(rx, xx[vx], Ex.y, Ex.y += px), rx) : ox(new Hx(px), xx[vx])
       }
-      if (!(wf > ff.length)) {
-        if (0 == sf) return tf.b = wf, ef ? (ef.set(ff.subarray(Lf, wf), tf.y), tf.y += Df, ef) : nf(ff, Lf, wf);
-        if (2 == sf) {
-          const af = ff[Lf],
-            sf = 3 & af,
-            Df = af >> 2 & 3;
-          let Kf = af >> 4,
-            lf = 0,
-            Bf = 0;
-          sf < 2 ? 1 & Df ? Kf |= ff[++Lf] << 4 | (2 & Df && ff[++Lf] << 12) : Kf = af >> 3 : (Bf = Df, Df < 2 ? (Kf |= (63 & ff[++Lf]) << 4, lf = ff[Lf] >> 6 | ff[++Lf] << 2) : 2 == Df ? (Kf |= ff[++Lf] << 4 | (3 & ff[++Lf]) << 12, lf = ff[Lf] >> 2 | ff[++Lf] << 6) : (Kf |= ff[++Lf] << 4 | (63 & ff[++Lf]) << 12, lf = ff[Lf] >> 6 | ff[++Lf] << 2 | ff[++Lf] << 10)), ++Lf;
-          let Qf = ef ? ef.subarray(tf.y, tf.y + tf.m) : new If(tf.m),
-            Yf = Qf.length - Kf;
-          if (Yf < 0 && df(0), 0 == sf) Qf.set(ff.subarray(Lf, Lf += Kf), Yf);
-          else if (1 == sf) Ef(Qf, ff[Lf++], Yf);
+      if (!(Sx > xx.length)) {
+        if (0 == Tx) return Ex.b = Sx, rx ? (rx.set(xx.subarray(vx, Sx), Ex.y), Ex.y += px, rx) : Bx(xx, vx, Sx);
+        if (2 == Tx) {
+          const fx = xx[vx],
+            Tx = 3 & fx,
+            px = fx >> 2 & 3;
+          let Ax = fx >> 4,
+            bx = 0,
+            Qx = 0;
+          Tx < 2 ? 1 & px ? Ax |= xx[++vx] << 4 | (2 & px && xx[++vx] << 12) : Ax = fx >> 3 : (Qx = px, px < 2 ? (Ax |= (63 & xx[++vx]) << 4, bx = xx[vx] >> 6 | xx[++vx] << 2) : 2 == px ? (Ax |= xx[++vx] << 4 | (3 & xx[++vx]) << 12, bx = xx[vx] >> 2 | xx[++vx] << 6) : (Ax |= xx[++vx] << 4 | (63 & xx[++vx]) << 12, bx = xx[vx] >> 6 | xx[++vx] << 2 | xx[++vx] << 10)), ++vx;
+          let nx = rx ? rx.subarray(Ex.y, Ex.y + Ex.m) : new Hx(Ex.m),
+            wx = nx.length - Ax;
+          if (wx < 0 && cx(0), 0 == Tx) nx.set(xx.subarray(vx, vx += Ax), wx);
+          else if (1 == Tx) ox(nx, xx[vx++], wx);
           else {
-            let ef = tf.h;
-            if (2 == sf) {
-              const nf = ((ff, tf) => {
-                let ef = 0,
-                  Lf = -1;
-                const nf = new If(292),
-                  af = ff[tf],
-                  sf = nf.subarray(0, 256),
-                  Df = nf.subarray(256, 268),
-                  Xf = new bf(nf.buffer, 268);
-                if (af < 128) {
-                  const [If, bf] = uf(ff, tf + 1, 6), ef = If << 3, nf = ff[tf += af];
-                  nf || df(0);
-                  let Ef = 0,
-                    Df = 0,
-                    Xf = bf.b,
-                    of = Xf,
-                    Cf = (++tf << 3) - 8 + zf(nf);
-                  for (; Lf > 254 && df(0), Cf -= Xf, !(Cf < ef);) {
-                    let tf = Cf >> 3;
-                    if (Ef += (ff[tf] | ff[tf + 1] << 8) >> (7 & Cf) & (1 << Xf) - 1, sf[++Lf] = bf.s[Ef], Cf -= of, Cf < ef) break;
-                    tf = Cf >> 3, Df += (ff[tf] | ff[tf + 1] << 8) >> (7 & Cf) & (1 << of) - 1, sf[++Lf] = bf.s[Df], Xf = bf.n[Ef], Ef = bf.t[Ef], of = bf.n[Df], Df = bf.t[Df]
-                  }++Lf > 255 && df(0)
+            let rx = Ex.h;
+            if (2 == Tx) {
+              const Bx = ((xx, Ex) => {
+                let rx = 0,
+                  vx = -1;
+                const Bx = new Hx(292),
+                  fx = xx[Ex],
+                  Tx = Bx.subarray(0, 256),
+                  px = Bx.subarray(256, 268),
+                  Zx = new Kx(Bx.buffer, 268);
+                if (fx < 128) {
+                  const [Hx, Kx] = Px(xx, Ex + 1, 6), rx = Hx << 3, Bx = xx[Ex += fx];
+                  Bx || cx(0);
+                  let ox = 0,
+                    px = 0,
+                    Zx = Kx.b,
+                    jx = Zx,
+                    Yx = (++Ex << 3) - 8 + hx(Bx);
+                  for (; vx > 254 && cx(0), Yx -= Zx, !(Yx < rx);) {
+                    let Ex = Yx >> 3;
+                    if (ox += (xx[Ex] | xx[Ex + 1] << 8) >> (7 & Yx) & (1 << Zx) - 1, Tx[++vx] = Kx.s[ox], Yx -= jx, Yx < rx) break;
+                    Ex = Yx >> 3, px += (xx[Ex] | xx[Ex + 1] << 8) >> (7 & Yx) & (1 << jx) - 1, Tx[++vx] = Kx.s[px], Zx = Kx.n[ox], ox = Kx.t[ox], jx = Kx.n[px], px = Kx.t[px]
+                  }++vx > 255 && cx(0)
                 } else {
-                  for (Lf = af - 127; ef < Lf; ef += 2) {
-                    const If = ff[++tf];
-                    sf[ef] = If >> 4, sf[ef + 1] = 15 & If
-                  }++tf
+                  for (vx = fx - 127; rx < vx; rx += 2) {
+                    const Hx = xx[++Ex];
+                    Tx[rx] = Hx >> 4, Tx[rx + 1] = 15 & Hx
+                  }++Ex
                 }
-                let of = 0;
-                for (ef = 0; ef < Lf; ++ef) {
-                  const ff = sf[ef];
-                  ff > 11 && df(0), of += ff && 1 << ff - 1
+                let jx = 0;
+                for (rx = 0; rx < vx; ++rx) {
+                  const xx = Tx[rx];
+                  xx > 11 && cx(0), jx += xx && 1 << xx - 1
                 }
-                const Cf = zf(of) + 1,
-                  wf = 1 << Cf,
-                  Uf = wf - of;
-                for (Uf & Uf - 1 && df(0), sf[Lf++] = zf(Uf) + 1, ef = 0; ef < Lf; ++ef) {
-                  const ff = sf[ef];
-                  ++Df[sf[ef] = ff && Cf + 1 - ff]
+                const Yx = hx(jx) + 1,
+                  Sx = 1 << Yx,
+                  dx = Sx - jx;
+                for (dx & dx - 1 && cx(0), Tx[vx++] = hx(dx) + 1, rx = 0; rx < vx; ++rx) {
+                  const xx = Tx[rx];
+                  ++px[Tx[rx] = xx && Yx + 1 - xx]
                 }
-                const Jf = new If(wf << 1),
-                  rf = Jf.subarray(0, wf),
-                  Tf = Jf.subarray(wf);
-                for (Xf[Cf] = 0, ef = Cf; ef > 0; --ef) {
-                  const ff = Xf[ef];
-                  Ef(Tf, ef, ff, Xf[ef - 1] = ff + Df[ef] * (1 << Cf - ef))
+                const Gx = new Hx(Sx << 1),
+                  ux = Gx.subarray(0, Sx),
+                  ax = Gx.subarray(Sx);
+                for (Zx[Yx] = 0, rx = Yx; rx > 0; --rx) {
+                  const xx = Zx[rx];
+                  ox(ax, rx, xx, Zx[rx - 1] = xx + px[rx] * (1 << Yx - rx))
                 }
-                for (Xf[0] != wf && df(0), ef = 0; ef < Lf; ++ef) {
-                  const ff = sf[ef];
-                  if (ff) {
-                    const tf = Xf[ff];
-                    Ef(rf, ef, tf, Xf[ff] = tf + (1 << Cf - ff))
+                for (Zx[0] != Sx && cx(0), rx = 0; rx < vx; ++rx) {
+                  const xx = Tx[rx];
+                  if (xx) {
+                    const Ex = Zx[xx];
+                    ox(ux, rx, Ex, Zx[xx] = Ex + (1 << Yx - xx))
                   }
                 }
-                return [tf, {
-                  n: Tf,
-                  b: Cf,
-                  s: rf
+                return [Ex, {
+                  n: ax,
+                  b: Yx,
+                  s: ux
                 }]
-              })(ff, Lf);
-              lf += Lf - (Lf = nf[0]), tf.h = ef = nf[1]
-            } else ef || df(0);
-            (Bf ? kf : Of)(ff.subarray(Lf, Lf += lf), Qf.subarray(Yf), ef)
+              })(xx, vx);
+              bx += vx - (vx = Bx[0]), Ex.h = rx = Bx[1]
+            } else rx || cx(0);
+            (Qx ? tx : Rx)(xx.subarray(vx, vx += bx), nx.subarray(wx), rx)
           }
-          let Af = ff[Lf++];
-          if (Af) {
-            255 == Af ? Af = 32512 + (ff[Lf++] | ff[Lf++] << 8) : Af > 127 && (Af = Af - 128 << 8 | ff[Lf++]);
-            const Ef = ff[Lf++];
-            3 & Ef && df(0);
-            const af = [of, Cf, Xf];
-            for (let ef = 2; ef > -1; --ef) {
-              const nf = Ef >> 2 + (ef << 1) & 3;
-              if (1 == nf) {
-                const tf = new If([0, 0, ff[Lf++]]);
-                af[ef] = {
-                  s: tf.subarray(2, 3),
-                  n: tf.subarray(0, 1),
-                  t: new bf(tf.buffer, 0, 1),
+          let Dx = xx[vx++];
+          if (Dx) {
+            255 == Dx ? Dx = 32512 + (xx[vx++] | xx[vx++] << 8) : Dx > 127 && (Dx = Dx - 128 << 8 | xx[vx++]);
+            const ox = xx[vx++];
+            3 & ox && cx(0);
+            const fx = [jx, Yx, Zx];
+            for (let rx = 2; rx > -1; --rx) {
+              const Bx = ox >> 2 + (rx << 1) & 3;
+              if (1 == Bx) {
+                const Ex = new Hx([0, 0, xx[vx++]]);
+                fx[rx] = {
+                  s: Ex.subarray(2, 3),
+                  n: Ex.subarray(0, 1),
+                  t: new Kx(Ex.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == nf ? [Lf, af[ef]] = uf(ff, Lf, 9 - (1 & ef)) : 3 == nf && (tf.t || df(0), af[ef] = tf.t[ef])
+              } else 2 == Bx ? [vx, fx[rx]] = Px(xx, vx, 9 - (1 & rx)) : 3 == Bx && (Ex.t || cx(0), fx[rx] = Ex.t[rx])
             }
-            const [sf, Df, Of] = tf.t = af, kf = ff[wf - 1];
-            kf || df(0);
-            let Kf = (wf << 3) - 8 + zf(kf) - Of.b,
-              lf = Kf >> 3,
-              Bf = 0,
-              Sf = (ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Of.b) - 1;
-            lf = (Kf -= Df.b) >> 3;
-            let Vf = (ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Df.b) - 1;
-            lf = (Kf -= sf.b) >> 3;
-            let jf = (ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << sf.b) - 1;
-            for (++Af; --Af;) {
-              const If = Of.s[Sf],
-                bf = Of.n[Sf],
-                ef = sf.s[jf],
-                Lf = sf.n[jf],
-                nf = Df.s[Vf],
-                Ef = Df.n[Vf];
-              lf = (Kf -= nf) >> 3;
-              const af = 1 << nf;
-              let zf = af + ((ff[lf] | ff[lf + 1] << 8 | ff[lf + 2] << 16 | ff[lf + 3] << 24) >>> (7 & Kf) & af - 1);
-              lf = (Kf -= rf[ef]) >> 3;
-              let uf = Tf[ef] + ((ff[lf] | ff[lf + 1] << 8 | ff[lf + 2] << 16) >> (7 & Kf) & (1 << rf[ef]) - 1);
-              lf = (Kf -= Uf[If]) >> 3;
-              const Xf = Jf[If] + ((ff[lf] | ff[lf + 1] << 8 | ff[lf + 2] << 16) >> (7 & Kf) & (1 << Uf[If]) - 1);
-              if ((Kf < 0 || Yf + Xf > Qf.length || Bf + Xf + uf > Qf.length) && df(0), lf = (Kf -= bf) >> 3, Sf = Of.t[Sf] + ((ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << bf) - 1), lf = (Kf -= Lf) >> 3, jf = sf.t[jf] + ((ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Lf) - 1), lf = (Kf -= Ef) >> 3, Vf = Df.t[Vf] + ((ff[lf] | ff[lf + 1] << 8) >> (7 & Kf) & (1 << Ef) - 1), zf > 3) tf.o[2] = tf.o[1], tf.o[1] = tf.o[0], tf.o[0] = zf -= 3;
+            const [Tx, px, Rx] = Ex.t = fx, tx = xx[Sx - 1];
+            tx || cx(0);
+            let Ax = (Sx << 3) - 8 + hx(tx) - Rx.b,
+              bx = Ax >> 3,
+              Qx = 0,
+              Fx = (xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << Rx.b) - 1;
+            bx = (Ax -= px.b) >> 3;
+            let Xx = (xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << px.b) - 1;
+            bx = (Ax -= Tx.b) >> 3;
+            let qx = (xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << Tx.b) - 1;
+            for (++Dx; --Dx;) {
+              const Hx = Rx.s[Fx],
+                Kx = Rx.n[Fx],
+                rx = Tx.s[qx],
+                vx = Tx.n[qx],
+                Bx = px.s[Xx],
+                ox = px.n[Xx];
+              bx = (Ax -= Bx) >> 3;
+              const fx = 1 << Bx;
+              let hx = fx + ((xx[bx] | xx[bx + 1] << 8 | xx[bx + 2] << 16 | xx[bx + 3] << 24) >>> (7 & Ax) & fx - 1);
+              bx = (Ax -= ux[rx]) >> 3;
+              let Px = ax[rx] + ((xx[bx] | xx[bx + 1] << 8 | xx[bx + 2] << 16) >> (7 & Ax) & (1 << ux[rx]) - 1);
+              bx = (Ax -= dx[Hx]) >> 3;
+              const Zx = Gx[Hx] + ((xx[bx] | xx[bx + 1] << 8 | xx[bx + 2] << 16) >> (7 & Ax) & (1 << dx[Hx]) - 1);
+              if ((Ax < 0 || wx + Zx > nx.length || Qx + Zx + Px > nx.length) && cx(0), bx = (Ax -= Kx) >> 3, Fx = Rx.t[Fx] + ((xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << Kx) - 1), bx = (Ax -= vx) >> 3, qx = Tx.t[qx] + ((xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << vx) - 1), bx = (Ax -= ox) >> 3, Xx = px.t[Xx] + ((xx[bx] | xx[bx + 1] << 8) >> (7 & Ax) & (1 << ox) - 1), hx > 3) Ex.o[2] = Ex.o[1], Ex.o[1] = Ex.o[0], Ex.o[0] = hx -= 3;
               else {
-                const ff = zf - (0 != Xf);
-                ff ? (zf = 3 == ff ? tf.o[0] - 1 : tf.o[ff], ff > 1 && (tf.o[2] = tf.o[1]), tf.o[1] = tf.o[0], tf.o[0] = zf) : zf = tf.o[0]
+                const xx = hx - (0 != Zx);
+                xx ? (hx = 3 == xx ? Ex.o[0] - 1 : Ex.o[xx], xx > 1 && (Ex.o[2] = Ex.o[1]), Ex.o[1] = Ex.o[0], Ex.o[0] = hx) : hx = Ex.o[0]
               }
-              for (let ff = 0; ff < Xf; ++ff) Qf[Bf + ff] = Qf[Yf + ff];
-              Bf += Xf, Yf += Xf;
-              let of = Bf - zf;
-              if (of < 0) {
-                let ff = -of;
-                const If = tf.e + of;
-                If < 0 && df(4), ff > uf && (ff = uf);
-                for (let bf = 0; bf < ff; ++bf) Qf[Bf + bf] = tf.w[If + bf];
-                Bf += ff, uf -= ff, of = 0
+              for (let xx = 0; xx < Zx; ++xx) nx[Qx + xx] = nx[wx + xx];
+              Qx += Zx, wx += Zx;
+              let jx = Qx - hx;
+              if (jx < 0) {
+                let xx = -jx;
+                const Hx = Ex.e + jx;
+                Hx < 0 && cx(4), xx > Px && (xx = Px);
+                for (let Kx = 0; Kx < xx; ++Kx) nx[Qx + Kx] = Ex.w[Hx + Kx];
+                Qx += xx, Px -= xx, jx = 0
               }
-              for (let ff = 0; ff < uf; ++ff) Qf[Bf + ff] = Qf[of + ff];
-              Bf += uf
+              for (let xx = 0; xx < Px; ++xx) nx[Qx + xx] = nx[jx + xx];
+              Qx += Px
             }
-            if (Bf != Yf)
-              for (; Yf < Qf.length;) Qf[Bf++] = Qf[Yf++];
-            else Bf = Qf.length;
-            ef ? tf.y += Bf : Qf = nf(Qf, 0, Bf)
-          } else if (ef) {
-            if (tf.y += Kf, Yf)
-              for (let ff = 0; ff < Kf; ++ff) Qf[ff] = Qf[Yf + ff]
-          } else Yf && (Qf = nf(Qf, Yf));
-          return tf.b = wf, Qf
+            if (Qx != wx)
+              for (; wx < nx.length;) nx[Qx++] = nx[wx++];
+            else Qx = nx.length;
+            rx ? Ex.y += Qx : nx = Bx(nx, 0, Qx)
+          } else if (rx) {
+            if (Ex.y += Ax, wx)
+              for (let xx = 0; xx < Ax; ++xx) nx[xx] = nx[wx + xx]
+          } else wx && (nx = Bx(nx, wx));
+          return Ex.b = Sx, nx
         }
-        df(2)
+        cx(2)
       }
     };
-  class lf {
+  class bx {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ff) {
-      this.size = ff
+    constructor(xx) {
+      this.size = xx
     }
-    push(ff) {
+    push(xx) {
       if (this.done) return;
-      if (this.parts.push(ff), this.held += ff.length, this.held < this.needed) return;
-      const tf = ((ff, tf) => {
-        if (1 == ff.length) return ff[0];
-        const bf = new If(tf);
-        for (let If = 0, ef = 0; If < ff.length; ++If) {
-          const tf = ff[If];
-          bf.set(tf, ef), ef += tf.length
+      if (this.parts.push(xx), this.held += xx.length, this.held < this.needed) return;
+      const Ex = ((xx, Ex) => {
+        if (1 == xx.length) return xx[0];
+        const Kx = new Hx(Ex);
+        for (let Hx = 0, rx = 0; Hx < xx.length; ++Hx) {
+          const Ex = xx[Hx];
+          Kx.set(Ex, rx), rx += Ex.length
         }
-        return bf
+        return Kx
       })(this.parts, this.held);
-      let bf = this.st;
-      if (!bf) {
-        const ff = Df(tf, new If(0));
-        "number" != typeof ff && ff.u === this.size || df(0, `not a zstd frame of ${this.size} bytes`), bf = this.st = Df(tf, 1), bf.e = 0, this.output = bf.w
+      let Kx = this.st;
+      if (!Kx) {
+        const xx = px(Ex, new Hx(0));
+        "number" != typeof xx && xx.u === this.size || cx(0, `not a zstd frame of ${this.size} bytes`), Kx = this.st = px(Ex, 1), Kx.e = 0, this.output = Kx.w
       }
       for (;;) {
-        const ff = tf.length - bf.b;
-        if (ff < 3) {
+        const xx = Ex.length - Kx.b;
+        if (xx < 3) {
           this.needed = 3;
           break
         }
-        const If = tf[bf.b],
-          ef = If >> 1 & 3;
-        3 == ef && df(2);
-        const Lf = If >> 3 | tf[bf.b + 1] << 5 | tf[bf.b + 2] << 13;
-        Lf > bf.m && df(0), 0 == ef && bf.y + Lf > bf.u && df(0);
-        const nf = 1 == ef ? 4 : 3 + Lf;
-        if (ff < nf) {
-          this.needed = nf;
+        const Hx = Ex[Kx.b],
+          rx = Hx >> 1 & 3;
+        3 == rx && cx(2);
+        const vx = Hx >> 3 | Ex[Kx.b + 1] << 5 | Ex[Kx.b + 2] << 13;
+        vx > Kx.m && cx(0), 0 == rx && Kx.y + vx > Kx.u && cx(0);
+        const Bx = 1 == rx ? 4 : 3 + vx;
+        if (xx < Bx) {
+          this.needed = Bx;
           break
         }
-        if (Kf(tf, bf, bf.w) || df(5), bf.e = bf.y, (bf.y > bf.u || bf.l && bf.y != bf.u) && df(0), bf.l) {
+        if (Ax(Ex, Kx, Kx.w) || cx(5), Kx.e = Kx.y, (Kx.y > Kx.u || Kx.l && Kx.y != Kx.u) && cx(0), Kx.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = bf.y;
-      const ef = tf.subarray(bf.b);
-      this.parts = ef.length ? [ef] : [], this.held = ef.length, bf.b = 0
+      this.decoded = Kx.y;
+      const rx = Ex.subarray(Kx.b);
+      this.parts = rx.length ? [rx] : [], this.held = rx.length, Kx.b = 0
     }
   }
-  class Bf {
+  class Qx {
     post;
     href = "";
-    Rs = null;
+    Fp = null;
     given = 0;
     stopped = !1;
-    constructor(ff) {
-      this.post = ff
+    constructor(xx) {
+      this.post = xx
     }
-    take(tf) {
+    take(Ex) {
       if (!this.stopped) try {
-        this.answer(tf)
-      } catch (If) {
-        this.stop(If instanceof RangeError ? `out of memory decoding ${this.href}: ${ff(If)}` : `${this.href} did not decode: ${ff(If)}`)
+        this.answer(Ex)
+      } catch (Hx) {
+        this.stop(Hx instanceof RangeError ? `out of memory decoding ${this.href}: ${xx(Hx)}` : `${this.href} did not decode: ${xx(Hx)}`)
       }
     }
-    answer(ff) {
-      if (null === this.Rs) {
-        const [tf, If] = ff;
-        return this.href = tf, void(this.Rs = new lf(If))
+    answer(xx) {
+      if (null === this.Fp) {
+        const [Ex, Hx] = xx;
+        return this.href = Ex, void(this.Fp = new bx(Hx))
       }
-      if (null === ff) return void this.stop(`${this.href} ended before its module did`);
-      const tf = this.Rs;
-      tf.push(ff);
+      if (null === xx) return void this.stop(`${this.href} ended before its module did`);
+      const Ex = this.Fp;
+      Ex.push(xx);
       const {
-        output: If,
-        decoded: bf
-      } = tf;
-      if (null !== If && bf > this.given) {
-        const ff = If.slice(this.given, bf).buffer;
-        this.given = bf, this.post(ff, [ff])
+        output: Hx,
+        decoded: Kx
+      } = Ex;
+      if (null !== Hx && Kx > this.given) {
+        const xx = Hx.slice(this.given, Kx).buffer;
+        this.given = Kx, this.post(xx, [xx])
       }
-      tf.done && this.stop(!0)
+      Ex.done && this.stop(!0)
     }
-    stop(ff) {
-      this.stopped = !0, this.post(ff)
+    stop(xx) {
+      this.stopped = !0, this.post(xx)
     }
   }
-  const Qf = globalThis.WorkerGlobalScope;
-  if (void 0 !== Qf && globalThis instanceof Qf) {
-    const ff = globalThis,
-      tf = new Bf((function(tf) {
-        let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ff.postMessage(tf, If)
+  const nx = globalThis.WorkerGlobalScope;
+  if (void 0 !== nx && globalThis instanceof nx) {
+    const xx = globalThis,
+      Ex = new Qx((function(Ex) {
+        let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        xx.postMessage(Ex, Hx)
       }));
-    ff.addEventListener("message", (ff => {
+    xx.addEventListener("message", (xx => {
       let {
-        data: If
-      } = ff;
-      tf.take(If)
+        data: Hx
+      } = xx;
+      Ex.take(Hx)
     }))
   }
 })();

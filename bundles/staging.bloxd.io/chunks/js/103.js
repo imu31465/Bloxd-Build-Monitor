@@ -1,30 +1,30 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  6804: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => sf
+  6980: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Tx
     });
-    var bf = If(22),
-      ef = If(28),
-      Lf = If(1480),
-      nf = If(2847);
-    const Ef = 3e4,
-      af = 1e3;
+    var Kx = Hx(25),
+      rx = Hx(30),
+      vx = Hx(1513),
+      Bx = Hx(2888);
+    const ox = 3e4,
+      fx = 1e3;
 
-    function df() {
-      return "visible" === document.visibilityState && "inGame" === bf.c.get("gameState") && (0, Lf.s)()
+    function cx() {
+      return "visible" === document.visibilityState && "inGame" === Kx.d.get("gameState") && (0, vx.r)()
     }
 
-    function sf(ff, tf) {
-      (0, nf.r)() || function(ff, tf, If) {
-        let bf = 0;
-        const ef = setInterval((() => {
-          tf() && (bf += af, bf >= ff && (clearInterval(ef), If()))
-        }), af)
-      }(Ef, df, (() => {
-        tf().then((() => {
-          ff(`saved for the player after ${Ef/1e3} s of play`), (0, nf.D)(), ef.f.Os("chat", {
+    function Tx(xx, Ex) {
+      (0, Bx.s)() || function(xx, Ex, Hx) {
+        let Kx = 0;
+        const rx = setInterval((() => {
+          Ex() && (Kx += fx, Kx >= xx && (clearInterval(rx), Hx()))
+        }), fx)
+      }(ox, cx, (() => {
+        Ex().then((() => {
+          xx(`saved for the player after ${ox/1e3} s of play`), (0, Bx.G)(), rx.l.ap("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,391 +36,391 @@ export const modules = {
       }))
     }
   },
-  42185: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => of,
-      e: () => Cf,
-      g: () => Kf,
-      j: () => kf
+  42384: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => jx,
+      d: () => Yx,
+      f: () => Ax,
+      g: () => tx
     });
-    var bf = If(6804),
-      ef = If(11335),
-      Lf = If(2847),
-      nf = If(6964);
-    const Ef = {
+    var Kx = Hx(6980),
+      rx = Hx(11533),
+      vx = Hx(2888),
+      Bx = Hx(7158);
+    const ox = {
       Empty: "all air",
       OldGeneration: "an older store's mesh",
       Waiting: "a newer mesh waiting",
       KeptLast: "its last job failed"
     };
 
-    function af(ff) {
-      return Math.round(ff / 100) / 10
+    function fx(xx) {
+      return Math.round(xx / 100) / 10
     }
 
-    function df(ff) {
-      return ff === nf._b.Waiting ? 3e4 : 5e3
+    function cx(xx) {
+      return xx === Bx.Lb.Waiting ? 3e4 : 5e3
     }
-    class sf {
-      constructor(ff, tf) {
-        this.line = ff, this.maxLines = tf, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
+    class Tx {
+      constructor(xx, Ex) {
+        this.line = xx, this.maxLines = Ex, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
       }
       recordsLost() {
         this.lost = !0
       }
-      staleLine(ff) {
-        this.lines < this.maxLines && (this.lines++, this.line(ff))
+      staleLine(xx) {
+        this.lines < this.maxLines && (this.lines++, this.line(xx))
       }
-      jobSent(ff, tf, If) {
-        if (this.lastJobs.delete(ff), this.lastJobs.set(ff, {
-            jobId: tf,
-            sentAt: If,
+      jobSent(xx, Ex, Hx) {
+        if (this.lastJobs.delete(xx), this.lastJobs.set(xx, {
+            jobId: Ex,
+            sentAt: Hx,
             receivedAt: 0,
             endedAt: 0,
             end: null
           }), this.lastJobs.size > 4096)
-          for (const bf of this.lastJobs.keys())
-            if (!this.staleChunks.has(bf)) {
-              this.lastJobs.delete(bf);
+          for (const Kx of this.lastJobs.keys())
+            if (!this.staleChunks.has(Kx)) {
+              this.lastJobs.delete(Kx);
               break
             }
       }
-      emptied(ff, tf) {
-        const If = this.staleChunks.get(ff);
-        void 0 !== If && (If.emptiedAt = tf)
+      emptied(xx, Ex) {
+        const Hx = this.staleChunks.get(xx);
+        void 0 !== Hx && (Hx.emptiedAt = Ex)
       }
-      jobBack(ff, tf, If) {
-        const bf = this.lastJobs.get(ff);
-        (null === bf || void 0 === bf ? void 0 : bf.jobId) === tf && (bf.receivedAt = If)
+      jobBack(xx, Ex, Hx) {
+        const Kx = this.lastJobs.get(xx);
+        (null === Kx || void 0 === Kx ? void 0 : Kx.jobId) === Ex && (Kx.receivedAt = Hx)
       }
-      jobEnded(ff, tf, If, bf) {
-        const ef = this.lastJobs.get(ff);
-        (null === ef || void 0 === ef ? void 0 : ef.jobId) === tf && (ef.end = If, ef.endedAt = bf)
+      jobEnded(xx, Ex, Hx, Kx) {
+        const rx = this.lastJobs.get(xx);
+        (null === rx || void 0 === rx ? void 0 : rx.jobId) === Ex && (rx.end = Hx, rx.endedAt = Kx)
       }
-      stale(ff, tf, If, bf, ef) {
+      stale(xx, Ex, Hx, Kx, rx) {
         this.staleSeen++;
-        const Lf = this.staleChunks.get(ff);
-        if (void 0 !== Lf && Lf.version === tf) return Lf.shown = If, Lf.flags = bf, Lf.audit = this.audits, void(Lf.leftAt = 0);
-        void 0 === Lf && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(ff, {
-          version: tf,
-          shown: If,
-          flags: bf,
-          since: ef,
+        const vx = this.staleChunks.get(xx);
+        if (void 0 !== vx && vx.version === Ex) return vx.shown = Hx, vx.flags = Kx, vx.audit = this.audits, void(vx.leftAt = 0);
+        void 0 === vx && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(xx, {
+          version: Ex,
+          shown: Hx,
+          flags: Kx,
+          since: rx,
           audit: this.audits,
           reported: !1,
           leftAt: 0,
           emptiedAt: 0
         })
       }
-      audited(ff, tf, If, bf) {
+      audited(xx, Ex, Hx, Kx) {
         this.lastAudit = {
-          checked: ff,
-          stale: tf,
-          due: If
+          checked: xx,
+          stale: Ex,
+          due: Hx
         }, this.lastLeftOut = this.leftOut, this.leftOut = 0;
-        const ef = this.staleSeen === tf && !this.lost;
+        const rx = this.staleSeen === Ex && !this.lost;
         this.staleSeen = 0, this.lost = !1;
-        let Lf = 0;
-        for (const [nf, Ef] of this.staleChunks) Ef.audit === this.audits ? Ef.reported || bf - Ef.since < df(Ef.flags) || Lf >= 5 || (Lf++, Ef.reported = !0, this.staleLine(this.foundLine(nf, Ef, bf))) : ef && this.left(nf, Ef, bf);
+        let vx = 0;
+        for (const [Bx, ox] of this.staleChunks) ox.audit === this.audits ? ox.reported || Kx - ox.since < cx(ox.flags) || vx >= 5 || (vx++, ox.reported = !0, this.staleLine(this.foundLine(Bx, ox, Kx))) : rx && this.left(Bx, ox, Kx);
         this.audits++
       }
-      left(ff, tf, If) {
-        if (!tf.reported) return void this.staleChunks.delete(ff);
-        const bf = this.lastJobs.get(ff);
-        return "shown" === (null === bf || void 0 === bf ? void 0 : bf.end) && bf.endedAt >= tf.since ? (this.staleChunks.delete(ff), void this.staleLine(`stale mesh (${ff}) fixed after ${af(If-tf.since)} s: job ${bf.jobId} shown`)) : tf.emptiedAt > 0 ? (this.staleChunks.delete(ff), void this.staleLine(`stale mesh (${ff}) fixed after ${af(If-tf.since)} s: its old mesh went (all air)`)) : (0 === tf.leftAt && (tf.leftAt = If), void(If - tf.leftAt >= 1e4 && (this.staleChunks.delete(ff), this.staleLine(`stale mesh (${ff}) no longer audited for ${af(If-tf.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${af(If-tf.since)} s ago`))))
+      left(xx, Ex, Hx) {
+        if (!Ex.reported) return void this.staleChunks.delete(xx);
+        const Kx = this.lastJobs.get(xx);
+        return "shown" === (null === Kx || void 0 === Kx ? void 0 : Kx.end) && Kx.endedAt >= Ex.since ? (this.staleChunks.delete(xx), void this.staleLine(`stale mesh (${xx}) fixed after ${fx(Hx-Ex.since)} s: job ${Kx.jobId} shown`)) : Ex.emptiedAt > 0 ? (this.staleChunks.delete(xx), void this.staleLine(`stale mesh (${xx}) fixed after ${fx(Hx-Ex.since)} s: its old mesh went (all air)`)) : (0 === Ex.leftAt && (Ex.leftAt = Hx), void(Hx - Ex.leftAt >= 1e4 && (this.staleChunks.delete(xx), this.staleLine(`stale mesh (${xx}) no longer audited for ${fx(Hx-Ex.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${fx(Hx-Ex.since)} s ago`))))
       }
       makeRoom() {
-        let ff = null,
-          tf = 1 / 0;
-        for (const [If, bf] of this.staleChunks) {
-          if (bf.audit === this.audits) continue;
-          const ef = bf.audit + (bf.reported ? 30 : 0);
-          ef < tf && (ff = If, tf = ef)
+        let xx = null,
+          Ex = 1 / 0;
+        for (const [Hx, Kx] of this.staleChunks) {
+          if (Kx.audit === this.audits) continue;
+          const rx = Kx.audit + (Kx.reported ? 30 : 0);
+          rx < Ex && (xx = Hx, Ex = rx)
         }
-        return null !== ff && (this.staleChunks.delete(ff), !0)
+        return null !== xx && (this.staleChunks.delete(xx), !0)
       }
       anyStale() {
         return null !== this.lastAudit && this.lastAudit.stale > 0
       }
-      summary(ff) {
-        const tf = this.lastAudit;
-        if (null === tf) return "";
-        let If = 0;
-        for (const ef of this.staleChunks.values()) !ef.reported && ff - ef.since >= df(ef.flags) && If++;
-        const bf = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
-        return ` | audit: ${tf.stale} stale, ${tf.due} due of ${tf.checked} chunks${If>0?`, ${If} stale unlisted`:""}${bf}`
+      summary(xx) {
+        const Ex = this.lastAudit;
+        if (null === Ex) return "";
+        let Hx = 0;
+        for (const rx of this.staleChunks.values()) !rx.reported && xx - rx.since >= cx(rx.flags) && Hx++;
+        const Kx = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
+        return ` | audit: ${Ex.stale} stale, ${Ex.due} due of ${Ex.checked} chunks${Hx>0?`, ${Hx} stale unlisted`:""}${Kx}`
       }
-      foundLine(ff, tf, If) {
-        const bf = Object.keys(Ef).filter((ff => 0 !== (tf.flags & nf._b[ff]))).map((ff => `, ${Ef[ff]}`)),
-          ef = tf.shown < 0 ? "no mesh on screen" : `mesh on screen v${tf.shown}`,
-          Lf = this.lastJobs.get(ff),
-          df = ff => `${af(If-ff)} s ago`,
-          sf = void 0 === Lf ? "no job seen" : `last job ${Lf.jobId} sent ${df(Lf.sentAt)}` + (Lf.receivedAt > 0 ? `, back ${df(Lf.receivedAt)}` : ", not back") + (null !== Lf.end ? `, ${Lf.end} ${df(Lf.endedAt)}` : "");
-        return `stale mesh (${ff}) for ${af(If-tf.since)} s: voxels v${tf.version}, ${ef}${bf.join("")} | ${sf}`
+      foundLine(xx, Ex, Hx) {
+        const Kx = Object.keys(ox).filter((xx => 0 !== (Ex.flags & Bx.Lb[xx]))).map((xx => `, ${ox[xx]}`)),
+          rx = Ex.shown < 0 ? "no mesh on screen" : `mesh on screen v${Ex.shown}`,
+          vx = this.lastJobs.get(xx),
+          cx = xx => `${fx(Hx-xx)} s ago`,
+          Tx = void 0 === vx ? "no job seen" : `last job ${vx.jobId} sent ${cx(vx.sentAt)}` + (vx.receivedAt > 0 ? `, back ${cx(vx.receivedAt)}` : ", not back") + (null !== vx.end ? `, ${vx.end} ${cx(vx.endedAt)}` : "");
+        return `stale mesh (${xx}) for ${fx(Hx-Ex.since)} s: voxels v${Ex.version}, ${rx}${Kx.join("")} | ${Tx}`
       }
     }
-    const Df = 20,
-      zf = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
-    let uf = 0;
+    const px = 20,
+      hx = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
+    let Px = 0;
 
-    function Xf(ff) {
-      return [...ff].sort(((ff, tf) => ff - tf))
+    function Zx(xx) {
+      return [...xx].sort(((xx, Ex) => xx - Ex))
     }
-    const of = [];
+    const jx = [];
 
-    function Cf(ff, tf, If) {
-      return `${ff},${tf},${If}`
+    function Yx(xx, Ex, Hx) {
+      return `${xx},${Ex},${Hx}`
     }
-    class wf {
+    class Sx {
       constructor() {
-        this.remote = (0, Lf.r)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new sf((ff => {
-          this.line(ff)
+        this.remote = (0, vx.s)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new Tx((xx => {
+          this.line(xx)
         }), this.remote ? 120 : Number.POSITIVE_INFINITY), this.pending = new Map, this.jobs = new Map, this.edits = [], this.nextEdit = 0, this.reported = 0, this.windowStart = performance.now(), this.frames = 0, this.lastFrameAt = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
-      edit(ff, tf) {
-        var If;
-        const bf = null !== (If = this.pending.get(ff)) && void 0 !== If ? If : [];
-        bf.push({
-          editAt: tf,
+      edit(xx, Ex) {
+        var Hx;
+        const Kx = null !== (Hx = this.pending.get(xx)) && void 0 !== Hx ? Hx : [];
+        Kx.push({
+          editAt: Ex,
           meshJobId: 0
-        }), this.pending.set(ff, bf)
+        }), this.pending.set(xx, Kx)
       }
-      frame(ff) {
-        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, ff - this.lastFrameAt)), this.lastFrameAt = ff, this.frames++, ff - this.windowStart >= this.summaryMs && this.summarise(ff)
+      frame(xx) {
+        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, xx - this.lastFrameAt)), this.lastFrameAt = xx, this.frames++, xx - this.windowStart >= this.summaryMs && this.summarise(xx)
       }
-      sent(ff, tf, If, bf, ef, Lf, nf) {
-        this.jobs.set(tf, {
-          key: ff,
-          sentAt: nf,
+      sent(xx, Ex, Hx, Kx, rx, vx, Bx) {
+        this.jobs.set(Ex, {
+          key: xx,
+          sentAt: Bx,
           receivedAt: 0,
-          ahead: If,
-          inFlight: bf,
-          capacity: ef,
+          ahead: Hx,
+          inFlight: Kx,
+          capacity: rx,
           jobMs: 0
-        }), this.staleMeshes.jobSent(ff, tf, nf), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, If), this.maxCapacity = Math.max(this.maxCapacity, ef);
-        for (const af of null !== (Ef = this.pending.get(ff)) && void 0 !== Ef ? Ef : []) {
-          var Ef;
-          Lf.includes(af.meshJobId) || (af.meshJobId = tf)
+        }), this.staleMeshes.jobSent(xx, Ex, Bx), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, Hx), this.maxCapacity = Math.max(this.maxCapacity, rx);
+        for (const fx of null !== (ox = this.pending.get(xx)) && void 0 !== ox ? ox : []) {
+          var ox;
+          vx.includes(fx.meshJobId) || (fx.meshJobId = Ex)
         }
       }
-      received(ff, tf, If) {
-        const bf = this.jobs.get(ff);
-        void 0 !== bf && (this.roundTrips.push(If - bf.sentAt), bf.receivedAt = If, bf.jobMs = tf, this.staleMeshes.jobBack(bf.key, ff, If))
+      received(xx, Ex, Hx) {
+        const Kx = this.jobs.get(xx);
+        void 0 !== Kx && (this.roundTrips.push(Hx - Kx.sentAt), Kx.receivedAt = Hx, Kx.jobMs = Ex, this.staleMeshes.jobBack(Kx.key, xx, Hx))
       }
-      failed(ff, tf) {
-        const If = this.jobs.get(ff);
-        void 0 !== If && this.staleMeshes.jobEnded(If.key, ff, "failed", tf), this.jobs.delete(ff)
+      failed(xx, Ex) {
+        const Hx = this.jobs.get(xx);
+        void 0 !== Hx && this.staleMeshes.jobEnded(Hx.key, xx, "failed", Ex), this.jobs.delete(xx)
       }
-      reassign(ff, tf, If, bf) {
-        this.staleMeshes.jobEnded(ff, tf, "replaced", bf), this.jobs.delete(tf);
-        for (const Lf of null !== (ef = this.pending.get(ff)) && void 0 !== ef ? ef : []) {
-          var ef;
-          Lf.meshJobId === tf && (Lf.meshJobId = If)
+      reassign(xx, Ex, Hx, Kx) {
+        this.staleMeshes.jobEnded(xx, Ex, "replaced", Kx), this.jobs.delete(Ex);
+        for (const vx of null !== (rx = this.pending.get(xx)) && void 0 !== rx ? rx : []) {
+          var rx;
+          vx.meshJobId === Ex && (vx.meshJobId = Hx)
         }
       }
-      applied(ff, tf, If) {
-        this.staleMeshes.jobEnded(ff, tf, "shown", If);
-        const bf = this.jobs.get(tf);
-        this.jobs.delete(tf), void 0 !== bf && this.show(ff, bf, If, (ff => ff.meshJobId === tf))
+      applied(xx, Ex, Hx) {
+        this.staleMeshes.jobEnded(xx, Ex, "shown", Hx);
+        const Kx = this.jobs.get(Ex);
+        this.jobs.delete(Ex), void 0 !== Kx && this.show(xx, Kx, Hx, (xx => xx.meshJobId === Ex))
       }
-      emptied(ff, tf, If) {
-        if (this.staleMeshes.emptied(ff, If), !tf) return;
-        const bf = {
-          key: ff,
-          sentAt: If,
-          receivedAt: If,
+      emptied(xx, Ex, Hx) {
+        if (this.staleMeshes.emptied(xx, Hx), !Ex) return;
+        const Kx = {
+          key: xx,
+          sentAt: Hx,
+          receivedAt: Hx,
           ahead: 0,
           inFlight: 0,
           capacity: 0,
           jobMs: 0
         };
-        this.show(ff, bf, If, (() => !0))
+        this.show(xx, Kx, Hx, (() => !0))
       }
-      stale(ff, tf, If, bf, ef) {
-        this.staleMeshes.stale(ff, tf, If, bf, ef)
+      stale(xx, Ex, Hx, Kx, rx) {
+        this.staleMeshes.stale(xx, Ex, Hx, Kx, rx)
       }
-      audited(ff, tf, If, bf) {
-        this.staleMeshes.audited(ff, tf, If, bf)
+      audited(xx, Ex, Hx, Kx) {
+        this.staleMeshes.audited(xx, Ex, Hx, Kx)
       }
-      recordsLost(ff) {
-        this.staleMeshes.recordsLost(), this.line(`${ff} core records lost to a full log`)
+      recordsLost(xx) {
+        this.staleMeshes.recordsLost(), this.line(`${xx} core records lost to a full log`)
       }
-      line(ff) {
+      line(xx) {
         if (this.remote) {
-          if (200 === uf && (uf++, (0, Lf.i)("remesh", "line cap (200) reached: no more remesh lines this page")), uf > 200) return;
-          uf++
-        }(0, Lf.i)("remesh", ff)
+          if (200 === Px && (Px++, (0, vx.m)("remesh", "line cap (200) reached: no more remesh lines this page")), Px > 200) return;
+          Px++
+        }(0, vx.m)("remesh", xx)
       }
-      show(ff, tf, If, bf) {
-        const ef = this.pending.get(ff);
-        if (!ef) return;
-        const Lf = ef.filter((ef => !bf(ef) || (this.record(ff, ef.editAt, tf, If), !1)));
-        Lf.length > 0 ? this.pending.set(ff, Lf) : this.pending.delete(ff)
+      show(xx, Ex, Hx, Kx) {
+        const rx = this.pending.get(xx);
+        if (!rx) return;
+        const vx = rx.filter((rx => !Kx(rx) || (this.record(xx, rx.editAt, Ex, Hx), !1)));
+        vx.length > 0 ? this.pending.set(xx, vx) : this.pending.delete(xx)
       }
-      Vs(ff) {
-        this.reported += ff, this === Uf && this.reported >= Df && null !== Jf && (Jf(), Jf = null)
+      Dp(xx) {
+        this.reported += xx, this === dx && this.reported >= px && null !== Gx && (Gx(), Gx = null)
       }
-      record(ff, tf, If, bf) {
-        const ef = {
-          totalMs: bf - tf,
-          slotMs: If.sentAt - tf,
-          workerMs: If.receivedAt - If.sentAt,
-          applyMs: bf - If.receivedAt,
-          ahead: If.ahead,
-          inFlight: If.inFlight,
-          capacity: If.capacity,
-          jobMs: If.jobMs
+      record(xx, Ex, Hx, Kx) {
+        const rx = {
+          totalMs: Kx - Ex,
+          slotMs: Hx.sentAt - Ex,
+          workerMs: Hx.receivedAt - Hx.sentAt,
+          applyMs: Kx - Hx.receivedAt,
+          ahead: Hx.ahead,
+          inFlight: Hx.inFlight,
+          capacity: Hx.capacity,
+          jobMs: Hx.jobMs
         };
-        if (this.edits[this.nextEdit] = ef, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(ef.totalMs), this.Vs(1), ef.totalMs < this.outlierMs || ++this.outliers > 5) return;
-        const Lf = ff => Math.round(ff);
-        this.line(`slow edit (${ff}) shown in ${Lf(ef.totalMs)} ms: slot ${Lf(ef.slotMs)}, worker ${Lf(ef.workerMs)} (${ef.ahead} ahead, ${ef.inFlight}/${ef.capacity} in flight; job ${Lf(ef.jobMs)}), apply ${Lf(ef.applyMs)}`)
+        if (this.edits[this.nextEdit] = rx, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(rx.totalMs), this.Dp(1), rx.totalMs < this.outlierMs || ++this.outliers > 5) return;
+        const vx = xx => Math.round(xx);
+        this.line(`slow edit (${xx}) shown in ${vx(rx.totalMs)} ms: slot ${vx(rx.slotMs)}, worker ${vx(rx.workerMs)} (${rx.ahead} ahead, ${rx.inFlight}/${rx.capacity} in flight; job ${vx(rx.jobMs)}), apply ${vx(rx.applyMs)}`)
       }
-      summarise(ff) {
-        const tf = (ff - this.windowStart) / 1e3;
-        for (const [If, bf] of this.pending) {
-          const tf = bf.filter((tf => ff - tf.editAt <= 1e4));
-          this.gaveUp += bf.length - tf.length, this.Vs(bf.length - tf.length), tf.length > 0 ? this.pending.set(If, tf) : this.pending.delete(If)
+      summarise(xx) {
+        const Ex = (xx - this.windowStart) / 1e3;
+        for (const [Hx, Kx] of this.pending) {
+          const Ex = Kx.filter((Ex => xx - Ex.editAt <= 1e4));
+          this.gaveUp += Kx.length - Ex.length, this.Dp(Kx.length - Ex.length), Ex.length > 0 ? this.pending.set(Hx, Ex) : this.pending.delete(Hx)
         }
-        for (const [If, bf] of this.jobs) ff - bf.sentAt > (bf.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(If);
+        for (const [Hx, Kx] of this.jobs) xx - Kx.sentAt > (Kx.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(Hx);
         if (this.jobsSent > 0 || this.roundTrips.length > 0 || this.windowEdits.length > 0 || this.gaveUp > 0 || this.staleMeshes.anyStale()) {
-          const If = Xf(this.roundTrips),
-            bf = Xf(this.windowEdits),
-            Lf = Math.max(0, this.outliers - 5);
-          this.line(`${Math.round(this.frames/tf)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,ef.c)(If,.5))} max ${Math.round((0,ef.c)(If,1))} ms | ${bf.length} edits shown, p50 ${Math.round((0,ef.c)(bf,.5))} max ${Math.round((0,ef.c)(bf,1))} ms${Lf>0?`, ${Lf} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(ff)}`)
+          const Hx = Zx(this.roundTrips),
+            Kx = Zx(this.windowEdits),
+            vx = Math.max(0, this.outliers - 5);
+          this.line(`${Math.round(this.frames/Ex)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,rx.f)(Hx,.5))} max ${Math.round((0,rx.f)(Hx,1))} ms | ${Kx.length} edits shown, p50 ${Math.round((0,rx.f)(Kx,.5))} max ${Math.round((0,rx.f)(Kx,1))} ms${vx>0?`, ${vx} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(xx)}`)
         }
-        this.windowStart = ff, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
+        this.windowStart = xx, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
       stats() {
-        const ff = zf.map((ff => {
-          const tf = Xf(this.edits.map((tf => tf[ff])));
-          return `${ff}: p50 ${Math.round((0,ef.c)(tf,.5))} p90 ${Math.round((0,ef.c)(tf,.9))} max ${Math.round((0,ef.c)(tf,1))}`
+        const xx = hx.map((xx => {
+          const Ex = Zx(this.edits.map((Ex => Ex[xx])));
+          return `${xx}: p50 ${Math.round((0,rx.f)(Ex,.5))} p90 ${Math.round((0,rx.f)(Ex,.9))} max ${Math.round((0,rx.f)(Ex,1))}`
         }));
-        return [`${this.edits.length} edits`, ...ff].join("\n")
+        return [`${this.edits.length} edits`, ...xx].join("\n")
       }
       dump() {
-        const ff = this.edits.map((ff => zf.map((tf => Math.round(10 * ff[tf]) / 10)).join(",")));
-        return [this.stats(), zf.join(","), ...ff].join("\n")
+        const xx = this.edits.map((xx => hx.map((Ex => Math.round(10 * xx[Ex]) / 10)).join(",")));
+        return [this.stats(), hx.join(","), ...xx].join("\n")
       }
     }
-    let Uf = null,
-      Jf = null,
-      rf = !1,
-      Tf = null;
+    let dx = null,
+      Gx = null,
+      ux = !1,
+      ax = null;
 
-    function Of() {
-      return new Promise((ff => {
-        null !== Uf && Uf.reported >= Df ? ff() : Jf = ff
+    function Rx() {
+      return new Promise((xx => {
+        null !== dx && dx.reported >= px ? xx() : Gx = xx
       }))
     }
 
-    function kf() {
-      const ff = new wf;
-      return Uf = ff, (0, Lf.r)() || ((0, Lf.f)("remesh", (() => ff.dump())), (0, Lf.c)("remeshStats", (() => {
-        console.log(ff.stats())
-      })), rf || (rf = !0, (0, bf.e)((tf => {
-        ff.line(tf)
-      }), Of))), ff
+    function tx() {
+      const xx = new Sx;
+      return dx = xx, (0, vx.s)() || ((0, vx.i)("remesh", (() => xx.dump())), (0, vx.d)("remeshStats", (() => {
+        console.log(xx.stats())
+      })), ux || (ux = !0, (0, Kx.c)((Ex => {
+        xx.line(Ex)
+      }), Rx))), xx
     }
 
-    function Kf(ff, tf, If) {
-      var bf;
-      null === (bf = Tf) || void 0 === bf || bf.edit(ff, tf, If)
+    function Ax(xx, Ex, Hx) {
+      var Kx;
+      null === (Kx = ax) || void 0 === Kx || Kx.edit(xx, Ex, Hx)
     }
   },
-  42202: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => jf,
-      g: () => Rf,
-      j: () => Qf,
-      k: () => Pf,
-      l: () => hf,
-      n: () => vf,
-      o: () => Bf
+  42390: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => qx,
+      e: () => gx,
+      f: () => nx,
+      j: () => Vx,
+      n: () => yx,
+      p: () => Ux,
+      r: () => Qx
     });
-    var bf = If(42205),
-      ef = If(59),
-      Lf = If(6);
+    var Kx = Hx(42396),
+      rx = Hx(63),
+      vx = Hx(16);
 
-    function nf(ff, tf) {
-      for (let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; If + tf.length <= ff.length; If++) {
-        let bf = 0;
-        for (; bf < tf.length && ff[If + bf] === tf[bf];) bf++;
-        if (bf === tf.length) return If
+    function Bx(xx, Ex) {
+      for (let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; Hx + Ex.length <= xx.length; Hx++) {
+        let Kx = 0;
+        for (; Kx < Ex.length && xx[Hx + Kx] === Ex[Kx];) Kx++;
+        if (Kx === Ex.length) return Hx
       }
       return -1
     }
-    const Ef = ["chrome-extension", "extension"],
-      af = ["http", "https", "ws", "wss", "ftp"],
-      df = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
-      sf = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
+    const ox = ["chrome-extension", "extension"],
+      fx = ["http", "https", "ws", "wss", "ftp"],
+      cx = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
+      Tx = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
 
-    function Df(ff) {
-      const tf = nf("ABCDEFGHIJKLMNOPQRSTUVWXYZ", ff);
-      return -1 === tf ? ff : "abcdefghijklmnopqrstuvwxyz" [tf]
+    function px(xx) {
+      const Ex = Bx("ABCDEFGHIJKLMNOPQRSTUVWXYZ", xx);
+      return -1 === Ex ? xx : "abcdefghijklmnopqrstuvwxyz" [Ex]
     }
 
-    function zf(ff, tf, If, bf) {
-      for (let ef = 0; ef < bf.length; ef++)
-        if (If - tf === bf[ef].length && nf(ff, bf[ef], tf) === tf) return !0;
+    function hx(xx, Ex, Hx, Kx) {
+      for (let rx = 0; rx < Kx.length; rx++)
+        if (Hx - Ex === Kx[rx].length && Bx(xx, Kx[rx], Ex) === Ex) return !0;
       return !1
     }
 
-    function uf(ff, tf) {
-      const If = nf(ff, "://");
-      if (-1 === If) return ff;
-      let bf = "";
-      for (let nf = 0; nf < If; nf++) bf += Df(ff[nf]);
-      const ef = bf + "://";
-      let Lf = "";
-      for (let nf = If + 3; nf < ff.length && (":" !== ff[nf] || "[" === Lf[0]); nf++) Lf += Df(ff[nf]);
-      if ("" === Lf) return ef;
-      if (function(ff, tf) {
-          for (let If = nf(ff, tf); - 1 !== If; If = nf(ff, tf, If + 1))
-            for (let bf = If + tf.length; bf < ff.length; bf++) {
-              const tf = ff[bf];
-              if ("@" === tf) return !0;
-              if ("/" === tf || "\n" === tf || " " === tf || "?" === tf || "#" === tf) break
+    function Px(xx, Ex) {
+      const Hx = Bx(xx, "://");
+      if (-1 === Hx) return xx;
+      let Kx = "";
+      for (let Bx = 0; Bx < Hx; Bx++) Kx += px(xx[Bx]);
+      const rx = Kx + "://";
+      let vx = "";
+      for (let Bx = Hx + 3; Bx < xx.length && (":" !== xx[Bx] || "[" === vx[0]); Bx++) vx += px(xx[Bx]);
+      if ("" === vx) return rx;
+      if (function(xx, Ex) {
+          for (let Hx = Bx(xx, Ex); - 1 !== Hx; Hx = Bx(xx, Ex, Hx + 1))
+            for (let Kx = Hx + Ex.length; Kx < xx.length; Kx++) {
+              const Ex = xx[Kx];
+              if ("@" === Ex) return !0;
+              if ("/" === Ex || "\n" === Ex || " " === Ex || "?" === Ex || "#" === Ex) break
             }
           return !1
-        }(tf, ff)) return ef + "-";
-      const uf = zf(bf, 0, bf.length, af);
-      if (uf && "[" === Lf[0]) return ef + "ip";
-      for (let nf = 0; nf < Lf.length; nf++)
-        if (!((Xf = Lf[nf]) >= "a" && Xf <= "z" || Xf >= "0" && Xf <= "9" || "." === Xf || "-" === Xf || "_" === Xf)) return ef + "-";
-      var Xf;
-      return zf(bf, 0, bf.length, Ef) ? ef + Lf : ef + (uf ? function(ff) {
-        let tf = ff.length;
-        tf > 0 && "." === ff[tf - 1] && tf--;
-        let If = 0,
-          bf = -1,
-          ef = -1;
-        for (let Ef = 0; Ef < tf; Ef++) "." === ff[Ef] && (ef = bf, bf = If, If = Ef + 1);
-        let Lf = If < tf;
-        for (let Ef = If; Ef < tf; Ef++) Lf = Lf && ff[Ef] >= "0" && ff[Ef] <= "9";
-        if (Lf || tf - If > 2 && "0" === ff[If] && "x" === ff[If + 1]) return "ip";
-        if (-1 === bf || zf(ff, If, tf, df)) return "local";
-        let nf = "";
-        for (let Ef = tf - If === 2 && zf(ff, bf, If - 1, sf) && -1 !== ef ? ef : bf; Ef < tf; Ef++) nf += ff[Ef];
-        return nf
-      }(Lf) : "-")
+        }(Ex, xx)) return rx + "-";
+      const Px = hx(Kx, 0, Kx.length, fx);
+      if (Px && "[" === vx[0]) return rx + "ip";
+      for (let Bx = 0; Bx < vx.length; Bx++)
+        if (!((Zx = vx[Bx]) >= "a" && Zx <= "z" || Zx >= "0" && Zx <= "9" || "." === Zx || "-" === Zx || "_" === Zx)) return rx + "-";
+      var Zx;
+      return hx(Kx, 0, Kx.length, ox) ? rx + vx : rx + (Px ? function(xx) {
+        let Ex = xx.length;
+        Ex > 0 && "." === xx[Ex - 1] && Ex--;
+        let Hx = 0,
+          Kx = -1,
+          rx = -1;
+        for (let ox = 0; ox < Ex; ox++) "." === xx[ox] && (rx = Kx, Kx = Hx, Hx = ox + 1);
+        let vx = Hx < Ex;
+        for (let ox = Hx; ox < Ex; ox++) vx = vx && xx[ox] >= "0" && xx[ox] <= "9";
+        if (vx || Ex - Hx > 2 && "0" === xx[Hx] && "x" === xx[Hx + 1]) return "ip";
+        if (-1 === Kx || hx(xx, Hx, Ex, cx)) return "local";
+        let Bx = "";
+        for (let ox = Ex - Hx === 2 && hx(xx, Kx, Hx - 1, Tx) && -1 !== rx ? rx : Kx; ox < Ex; ox++) Bx += xx[ox];
+        return Bx
+      }(vx) : "-")
     }
-    const Xf = /[(@\s]([^\s(@]+)$/,
-      of = /:\d/;
+    const Zx = /[(@\s]([^\s(@]+)$/,
+      jx = /:\d/;
 
-    function Cf(ff) {
-      return "(" === ff || ")" === ff || "@" === ff || "," === ff || " " === ff || "\t" === ff
+    function Yx(xx) {
+      return "(" === xx || ")" === xx || "@" === xx || "," === xx || " " === xx || "\t" === xx
     }
 
-    function wf(ff, tf) {
-      let If = tf;
-      for (; If > 0 && !Cf(ff[If - 1]);) If--;
-      let bf = tf;
-      for (; bf < ff.length && !Cf(ff[bf]);) bf++;
-      let ef = "";
-      for (let Lf = If; Lf < bf; Lf++) ef += ff[Lf];
-      return ef
+    function Sx(xx, Ex) {
+      let Hx = Ex;
+      for (; Hx > 0 && !Yx(xx[Hx - 1]);) Hx--;
+      let Kx = Ex;
+      for (; Kx < xx.length && !Yx(xx[Kx]);) Kx++;
+      let rx = "";
+      for (let vx = Hx; vx < Kx; vx++) rx += xx[vx];
+      return rx
     }
-    const Uf = [{
+    const dx = [{
         origin: "chrome-extension://dhdgffkkebhmkfjojejmpbldmpobfkfo",
         tag: "TM"
       }, {
@@ -430,367 +430,367 @@ export const modules = {
         origin: "chrome-extension://gcalenpjmijncebpfijmoaglllgpjagf",
         tag: "TM-Beta"
       }],
-      Jf = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
-      rf = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
-      Tf = ".user.js";
-    const Of = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
+      Gx = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
+      ux = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
+      ax = ".user.js";
+    const Rx = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
 
-    function kf(ff, tf) {
-      let If = "";
-      for (let bf = tf.index + tf[0].length; bf < ff.length; bf++) If += ff[bf];
-      return If
+    function tx(xx, Ex) {
+      let Hx = "";
+      for (let Kx = Ex.index + Ex[0].length; Kx < xx.length; Kx++) Hx += xx[Kx];
+      return Hx
     }
 
-    function Kf(ff, tf) {
-      return 0 === nf(tf[0], ef.b) ? function(ff, tf) {
-        if (function(ff, tf) {
-            const If = "blob:",
-              bf = tf.index - 5;
-            let ef = 0;
-            for (; bf >= 0 && ef < 5 && ff[bf + ef] === If[ef];) ef++;
-            return 5 === ef
-          }(ff, tf)) return "blob:" + ef.b;
-        const If = (0, Lf.j)(Lf.Z, Of, [kf(ff, tf)]);
-        return ef.b + (null === If ? "" : If[1])
-      }(ff, tf) : uf(tf[0], ff)
+    function Ax(xx, Ex) {
+      return 0 === Bx(Ex[0], rx.c) ? function(xx, Ex) {
+        if (function(xx, Ex) {
+            const Hx = "blob:",
+              Kx = Ex.index - 5;
+            let rx = 0;
+            for (; Kx >= 0 && rx < 5 && xx[Kx + rx] === Hx[rx];) rx++;
+            return 5 === rx
+          }(xx, Ex)) return "blob:" + rx.c;
+        const Hx = (0, vx.m)(vx.Z, Rx, [tx(xx, Ex)]);
+        return rx.c + (null === Hx ? "" : Hx[1])
+      }(xx, Ex) : Px(Ex[0], xx)
     }
 
-    function lf(ff, tf) {
-      let If = 0;
-      for (; If < Uf.length && Uf[If].origin !== tf[0];) If++;
-      if (If === Uf.length) return Kf(ff, tf);
-      const bf = (0, Lf.j)(Lf.Z, Jf, [kf(ff, tf)]),
-        ef = null === bf ? "" : function(ff) {
-          let tf = ff.length,
-            If = 0;
-          for (; If < Tf.length && tf > Tf.length && ff[tf - Tf.length + If] === Tf[If];) If++;
-          If === Tf.length && (tf -= Tf.length);
-          let bf = "",
-            ef = !1;
-          for (let Lf = 0; Lf < tf; Lf++) {
-            let tf = ff[Lf];
-            "+" === tf ? tf = " " : "%" === tf && (tf = "2" === ff[Lf + 1] && "0" === ff[Lf + 2] ? " " : "_", Lf += 2), -1 !== nf(rf, tf) ? (bf += tf, ef = !1) : ef || (bf += "_", ef = !0)
+    function bx(xx, Ex) {
+      let Hx = 0;
+      for (; Hx < dx.length && dx[Hx].origin !== Ex[0];) Hx++;
+      if (Hx === dx.length) return Ax(xx, Ex);
+      const Kx = (0, vx.m)(vx.Z, Gx, [tx(xx, Ex)]),
+        rx = null === Kx ? "" : function(xx) {
+          let Ex = xx.length,
+            Hx = 0;
+          for (; Hx < ax.length && Ex > ax.length && xx[Ex - ax.length + Hx] === ax[Hx];) Hx++;
+          Hx === ax.length && (Ex -= ax.length);
+          let Kx = "",
+            rx = !1;
+          for (let vx = 0; vx < Ex; vx++) {
+            let Ex = xx[vx];
+            "+" === Ex ? Ex = " " : "%" === Ex && (Ex = "2" === xx[vx + 1] && "0" === xx[vx + 2] ? " " : "_", vx += 2), -1 !== Bx(ux, Ex) ? (Kx += Ex, rx = !1) : rx || (Kx += "_", rx = !0)
           }
-          return bf
-        }(bf[1]);
-      return "" === ef ? tf[0] : Uf[If].tag + " " + ef
+          return Kx
+        }(Kx[1]);
+      return "" === rx ? Ex[0] : dx[Hx].tag + " " + rx
     }
 
-    function Bf(ff, tf) {
-      return (0, bf.D)(Yf(ff, tf))
+    function Qx(xx, Ex) {
+      return (0, Kx.C)(wx(xx, Ex))
     }
 
-    function Qf(ff, tf, If) {
-      const Lf = (0, ef.c)(ff);
-      let Ef = 0;
-      for (; Ef < If && -1 === nf(Lf, tf[Ef]);) Ef++;
-      return (0, bf.g)(Yf(Lf, Ef < If ? tf[Ef] : null))
+    function nx(xx, Ex, Hx) {
+      const vx = (0, rx.e)(xx);
+      let ox = 0;
+      for (; ox < Hx && -1 === Bx(vx, Ex[ox]);) ox++;
+      return (0, Kx.k)(wx(vx, ox < Hx ? Ex[ox] : null))
     }
 
-    function Yf(ff, tf) {
-      var If;
-      const bf = /[^\n]+/g,
-        ef = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
-        Ef = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
-      let af = null,
-        df = null,
-        sf = (0, Lf.j)(Lf.Z, bf, [ff]);
-      for (; null !== sf;) {
-        const If = (0, Lf.j)(Lf.Z, ef, [sf[0]]),
-          Df = null === tf ? -1 : nf(sf[0], tf);
-        if (-1 !== Df) {
-          if (null !== If) return lf(sf[0], If);
-          const ff = wf(sf[0], Df),
-            tf = (0, Lf.j)(Lf.Z, Xf, [sf[0]]),
-            bf = null !== (0, Lf.j)(Lf.Z, of, [ff]) ? ff : null === tf ? null : tf[1],
-            ef = null === bf ? null : (0, Lf.j)(Lf.Z, Ef, [bf]);
-          if (null !== ef && "" !== ef[1]) return ef[1]
+    function wx(xx, Ex) {
+      var Hx;
+      const Kx = /[^\n]+/g,
+        rx = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
+        ox = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
+      let fx = null,
+        cx = null,
+        Tx = (0, vx.m)(vx.Z, Kx, [xx]);
+      for (; null !== Tx;) {
+        const Hx = (0, vx.m)(vx.Z, rx, [Tx[0]]),
+          px = null === Ex ? -1 : Bx(Tx[0], Ex);
+        if (-1 !== px) {
+          if (null !== Hx) return bx(Tx[0], Hx);
+          const xx = Sx(Tx[0], px),
+            Ex = (0, vx.m)(vx.Z, Zx, [Tx[0]]),
+            Kx = null !== (0, vx.m)(vx.Z, jx, [xx]) ? xx : null === Ex ? null : Ex[1],
+            rx = null === Kx ? null : (0, vx.m)(vx.Z, ox, [Kx]);
+          if (null !== rx && "" !== rx[1]) return rx[1]
         }
-        null !== If && (null === af ? af = If[0] : null === df && If[0] !== af && (df = Kf(sf[0], If))), sf = (0, Lf.j)(Lf.Z, bf, [ff])
+        null !== Hx && (null === fx ? fx = Hx[0] : null === cx && Hx[0] !== fx && (cx = Ax(Tx[0], Hx))), Tx = (0, vx.m)(vx.Z, Kx, [xx])
       }
-      return null !== (If = df) && void 0 !== If ? If : null === af ? "none" : "own"
+      return null !== (Hx = cx) && void 0 !== Hx ? Hx : null === fx ? "none" : "own"
     }
-    const Af = /:(\d+):(\d+)\)?$/;
+    const Dx = /:(\d+):(\d+)\)?$/;
 
-    function Sf(ff, tf) {
-      const If = (0, Lf.j)(Lf.Z, Af, [tf]);
-      return null === If ? ff : ff + ":" + If[1] + ":" + If[2]
+    function Fx(xx, Ex) {
+      const Hx = (0, vx.m)(vx.Z, Dx, [Ex]);
+      return null === Hx ? xx : xx + ":" + Hx[1] + ":" + Hx[2]
     }
 
-    function Vf(ff) {
-      const tf = /[^\n]+/g,
-        If = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
-      let bf = null,
-        ef = "",
-        Ef = !1,
-        af = (0, Lf.j)(Lf.Z, tf, [ff]);
-      for (; null !== af;) {
-        const df = (0, Lf.j)(Lf.Z, If, [af[0]]),
-          sf = null === df ? (0, Lf.j)(Lf.Z, Xf, [af[0]]) : null,
-          Df = null !== sf && null !== (0, Lf.j)(Lf.Z, of, [sf[1]]) && 0 !== nf(sf[1], "wasm:") ? sf[1] : null;
-        if (null === bf) null !== df ? (bf = df[2], ef = df[4]) : null !== Df && (bf = "");
-        else if (null !== df) {
-          if (Ef = !0, "" !== df[1]) return {
+    function Xx(xx) {
+      const Ex = /[^\n]+/g,
+        Hx = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
+      let Kx = null,
+        rx = "",
+        ox = !1,
+        fx = (0, vx.m)(vx.Z, Ex, [xx]);
+      for (; null !== fx;) {
+        const cx = (0, vx.m)(vx.Z, Hx, [fx[0]]),
+          Tx = null === cx ? (0, vx.m)(vx.Z, Zx, [fx[0]]) : null,
+          px = null !== Tx && null !== (0, vx.m)(vx.Z, jx, [Tx[1]]) && 0 !== Bx(Tx[1], "wasm:") ? Tx[1] : null;
+        if (null === Kx) null !== cx ? (Kx = cx[2], rx = cx[4]) : null !== px && (Kx = "");
+        else if (null !== cx) {
+          if (ox = !0, "" !== cx[1]) return {
             reader: "inline",
-            frame: Sf("blob", af[0])
+            frame: Fx("blob", fx[0])
           };
-          if (df[2] !== bf) {
-            const ff = "moz-extension" === df[3] || "safari-web-extension" === df[3];
-            let tf = "";
-            for (let If = 0; If < df[5].length && If < 20; If++) tf += df[5][If];
+          if (cx[2] !== Kx) {
+            const xx = "moz-extension" === cx[3] || "safari-web-extension" === cx[3];
+            let Ex = "";
+            for (let Hx = 0; Hx < cx[5].length && Hx < 20; Hx++) Ex += cx[5][Hx];
             return {
-              reader: ff ? df[3] : df[2],
-              frame: Sf("" === tf ? "-" : tf, af[0])
+              reader: xx ? cx[3] : cx[2],
+              frame: Fx("" === Ex ? "-" : Ex, fx[0])
             }
           }
-          if (df[4] !== ef) return {
+          if (cx[4] !== rx) return {
             reader: "inline",
-            frame: Sf("inline", af[0])
+            frame: Fx("inline", fx[0])
           }
-        } else if (null !== Df) {
-          const ff = -1 !== nf(af[0], "userscript") || -1 !== nf(af[0], ".user.js");
+        } else if (null !== px) {
+          const xx = -1 !== Bx(fx[0], "userscript") || -1 !== Bx(fx[0], ".user.js");
           return {
-            reader: ff ? "userscript" : "inline",
-            frame: Sf(ff ? "userscript" : "eval", af[0])
+            reader: xx ? "userscript" : "inline",
+            frame: Fx(xx ? "userscript" : "eval", fx[0])
           }
         }
-        af = (0, Lf.j)(Lf.Z, tf, [ff])
+        fx = (0, vx.m)(vx.Z, Ex, [xx])
       }
-      const df = Ef ? "own" : "unknown";
+      const cx = ox ? "own" : "unknown";
       return {
-        reader: df,
-        frame: df
+        reader: cx,
+        frame: cx
       }
     }
 
-    function jf(ff) {
-      return (0, bf.e)(uf(Vf(ff).reader, ff))
+    function qx(xx) {
+      return (0, Kx.g)(Px(Xx(xx).reader, xx))
     }
 
-    function Rf(ff, tf) {
-      return (0, bf.d)(Nf(tf), Vf(ff).frame)
+    function gx(xx, Ex) {
+      return (0, Kx.e)(kx(Ex), Xx(xx).frame)
     }
 
-    function Pf(ff, tf) {
-      if (null === ff) return null;
-      let If = "";
-      for (let bf = nf(ff, "://") + 3; bf < ff.length && "/" !== ff[bf]; bf++) If += ff[bf];
-      return (0, bf.k)(If, tf)
+    function Vx(xx, Ex) {
+      if (null === xx) return null;
+      let Hx = "";
+      for (let Kx = Bx(xx, "://") + 3; Kx < xx.length && "/" !== xx[Kx]; Kx++) Hx += xx[Kx];
+      return (0, Kx.m)(Hx, Ex)
     }
-    const yf = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
+    const Ix = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
 
-    function mf(ff) {
-      let tf = "",
-        If = 0,
-        bf = 0;
-      for (let ef = 0; ef <= ff.length; ef++)
-        if (ef === ff.length || "\n" === ff[ef]) {
-          let Ef = "";
-          for (let tf = bf; tf < ef; tf++) Ef += ff[tf];
-          if (1 === If && null !== (0, Lf.j)(Lf.Z, yf, [Ef])) {
-            bf = ef + 1;
+    function lx(xx) {
+      let Ex = "",
+        Hx = 0,
+        Kx = 0;
+      for (let rx = 0; rx <= xx.length; rx++)
+        if (rx === xx.length || "\n" === xx[rx]) {
+          let ox = "";
+          for (let Ex = Kx; Ex < rx; Ex++) ox += xx[Ex];
+          if (1 === Hx && null !== (0, vx.m)(vx.Z, Ix, [ox])) {
+            Kx = rx + 1;
             continue
           }
-          1 === If ? If = 2 : 0 === If && -1 !== nf(Ef, "://") && (If = 1), tf += Ef + "\n", bf = ef + 1
-        } return tf
+          1 === Hx ? Hx = 2 : 0 === Hx && -1 !== Bx(ox, "://") && (Hx = 1), Ex += ox + "\n", Kx = rx + 1
+        } return Ex
     }
 
-    function hf(ff) {
-      const tf = mf(ff);
-      return (0, bf.x)(uf(Vf(tf).reader, tf))
+    function yx(xx) {
+      const Ex = lx(xx);
+      return (0, Kx.y)(Px(Xx(Ex).reader, Ex))
     }
 
-    function vf(ff, tf) {
-      return (0, bf.v)(Nf(tf), Vf(mf(ff)).frame)
+    function Ux(xx, Ex) {
+      return (0, Kx.u)(kx(Ex), Xx(lx(xx)).frame)
     }
 
-    function Nf(ff) {
-      if ("string" !== typeof ff || 0 === ff.length) return "-";
-      let tf = 2166136261;
-      const If = ff.length < 4096 ? ff.length : 4096;
-      for (let ef = 0; ef <= If; ef++) tf ^= ef === If ? ff.length : (0, Lf.j)(Lf.jb, ff, [ef]), tf = tf + (tf << 1) + (tf << 4) + (tf << 7) + (tf << 8) + (tf << 24) >>> 0;
-      let bf = "";
-      for (let ef = 28; ef >= 0; ef -= 4) bf += "0123456789abcdef" [tf >>> ef & 15];
-      return bf
+    function kx(xx) {
+      if ("string" !== typeof xx || 0 === xx.length) return "-";
+      let Ex = 2166136261;
+      const Hx = xx.length < 4096 ? xx.length : 4096;
+      for (let rx = 0; rx <= Hx; rx++) Ex ^= rx === Hx ? xx.length : (0, vx.m)(vx.gb, xx, [rx]), Ex = Ex + (Ex << 1) + (Ex << 4) + (Ex << 7) + (Ex << 8) + (Ex << 24) >>> 0;
+      let Kx = "";
+      for (let rx = 28; rx >= 0; rx -= 4) Kx += "0123456789abcdef" [Ex >>> rx & 15];
+      return Kx
     }
   },
-  42205: (ff, tf, If) => {
-    function bf(ff) {
-      return "string" !== typeof ff || 2 !== ff.length && ":" !== ff[2] ? null : ff[0] + ff[1]
+  42396: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      return "string" !== typeof xx || 2 !== xx.length && ":" !== xx[2] ? null : xx[0] + xx[1]
     }
-    If.d(tf, {
-      D: () => Jf,
-      G: () => wf,
-      c: () => Uf,
-      d: () => Yf,
-      e: () => Bf,
-      g: () => Sf,
-      k: () => jf,
-      n: () => Ef,
-      o: () => nf,
-      s: () => Lf,
-      v: () => Af,
-      x: () => Qf,
-      z: () => af
+    Hx.d(Ex, {
+      C: () => Gx,
+      E: () => Sx,
+      d: () => dx,
+      e: () => wx,
+      g: () => Qx,
+      k: () => Fx,
+      m: () => qx,
+      o: () => ox,
+      q: () => Bx,
+      t: () => vx,
+      u: () => Dx,
+      y: () => nx,
+      z: () => fx
     });
-    const ef = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
+    const rx = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
 
-    function Lf(ff) {
-      if (function(ff) {
-          for (let tf = 0; tf < ef.length; tf++)
-            if (ff === ef[tf]) return !0;
+    function vx(xx) {
+      if (function(xx) {
+          for (let Ex = 0; Ex < rx.length; Ex++)
+            if (xx === rx[Ex]) return !0;
           return !1
-        }(ff)) return !1;
-      const tf = bf(ff);
-      return "op" === tf || "ep" === tf || "wi" === tf || "pp" === tf || "fp:call" === ff || "fp:t" === ff
+        }(xx)) return !1;
+      const Ex = Kx(xx);
+      return "op" === Ex || "ep" === Ex || "wi" === Ex || "pp" === Ex || "fp:call" === xx || "fp:t" === xx
     }
 
-    function nf(ff) {
-      return "fp" === bf(ff) && !Lf(ff)
+    function Bx(xx) {
+      return "fp" === Kx(xx) && !vx(xx)
     }
 
-    function Ef(ff) {
-      if ("string" !== typeof ff) return !1;
-      return "o" === ff[0] && "p" === ff[1] && (2 === ff.length || ":" === ff[2]) || "fp:call" === ff || "2" === ff || "t" === ff || "a" === ff
+    function ox(xx) {
+      if ("string" !== typeof xx) return !1;
+      return "o" === xx[0] && "p" === xx[1] && (2 === xx.length || ":" === xx[2]) || "fp:call" === xx || "2" === xx || "t" === xx || "a" === xx
     }
 
-    function af(ff, tf) {
-      return `~${function(ff){return ff.length<2?ff:":"===ff[1]?ff[0]:ff[0]+ff[1]}(tf)}~${ff}`
+    function fx(xx, Ex) {
+      return `~${function(xx){return xx.length<2?xx:":"===xx[1]?xx[0]:xx[0]+xx[1]}(Ex)}~${xx}`
     }
-    const df = 200;
+    const cx = 200;
 
-    function sf(ff) {
-      let tf = ff.length - 1;
-      for (let If = 0; If < 2; If++) {
-        const If = tf;
-        for (; tf >= 0 && ff[tf] >= "0" && ff[tf] <= "9";) tf--;
-        if (tf < 0 || tf === If || ":" !== ff[tf]) return -1;
-        tf--
+    function Tx(xx) {
+      let Ex = xx.length - 1;
+      for (let Hx = 0; Hx < 2; Hx++) {
+        const Hx = Ex;
+        for (; Ex >= 0 && xx[Ex] >= "0" && xx[Ex] <= "9";) Ex--;
+        if (Ex < 0 || Ex === Hx || ":" !== xx[Ex]) return -1;
+        Ex--
       }
-      return tf + 1
+      return Ex + 1
     }
 
-    function Df(ff) {
-      return "unknown" === ff || sf(ff) >= 0
+    function px(xx) {
+      return "unknown" === xx || Tx(xx) >= 0
     }
 
-    function zf(ff, tf) {
-      return ff[tf] >= "\ud800" && ff[tf] <= "\udbff" && tf + 1 < ff.length && ff[tf + 1] >= "\udc00" && ff[tf + 1] <= "\udfff" ? 2 : 1
+    function hx(xx, Ex) {
+      return xx[Ex] >= "\ud800" && xx[Ex] <= "\udbff" && Ex + 1 < xx.length && xx[Ex + 1] >= "\udc00" && xx[Ex + 1] <= "\udfff" ? 2 : 1
     }
 
-    function uf(ff, tf, If) {
-      return 2 === If ? 4 : ff[tf] <= "\x7f" ? 1 : ff[tf] <= "\u07ff" ? 2 : 3
+    function Px(xx, Ex, Hx) {
+      return 2 === Hx ? 4 : xx[Ex] <= "\x7f" ? 1 : xx[Ex] <= "\u07ff" ? 2 : 3
     }
 
-    function Xf(ff, tf, If) {
-      let bf = 0;
-      for (; bf < tf;) {
-        const tf = zf(ff, bf),
-          ef = uf(ff, bf, tf);
-        if (ef > If) break;
-        If -= ef, bf += tf
+    function Zx(xx, Ex, Hx) {
+      let Kx = 0;
+      for (; Kx < Ex;) {
+        const Ex = hx(xx, Kx),
+          rx = Px(xx, Kx, Ex);
+        if (rx > Hx) break;
+        Hx -= rx, Kx += Ex
       }
-      return bf
+      return Kx
     }
 
-    function of(ff, tf) {
-      let If = tf + 8;
-      if (tf < ff.length && "-" === ff[tf]) If = tf + 1;
+    function jx(xx, Ex) {
+      let Hx = Ex + 8;
+      if (Ex < xx.length && "-" === xx[Ex]) Hx = Ex + 1;
       else
-        for (let bf = tf; bf < If; bf++)
-          if (bf >= ff.length || !(ff[bf] >= "0" && ff[bf] <= "9" || ff[bf] >= "a" && ff[bf] <= "f")) return -1;
-      return If < ff.length && " " === ff[If] ? If + 1 : -1
+        for (let Kx = Ex; Kx < Hx; Kx++)
+          if (Kx >= xx.length || !(xx[Kx] >= "0" && xx[Kx] <= "9" || xx[Kx] >= "a" && xx[Kx] <= "f")) return -1;
+      return Hx < xx.length && " " === xx[Hx] ? Hx + 1 : -1
     }
 
-    function Cf(ff, tf) {
-      const If = of(ff, tf),
-        bf = If < 0 ? -1 : of(ff, If);
-      return bf < 0 ? null : {
-        script: If,
-        where: bf
+    function Yx(xx, Ex) {
+      const Hx = jx(xx, Ex),
+        Kx = Hx < 0 ? -1 : jx(xx, Hx);
+      return Kx < 0 ? null : {
+        script: Hx,
+        where: Kx
       }
     }
 
-    function wf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
-      if ("string" !== typeof ff) return "t";
-      const If = Cf(ff, 0);
-      if (null === If || ff.length - If.where > df) return "t";
-      let bf = "";
-      for (let df = If.where; df < ff.length; df++) bf += ff[df];
-      if (!Df(bf)) return "t";
-      let ef = 2;
-      for (let df = 0; df < ff.length;) {
-        const tf = zf(ff, df);
-        ef += uf(ff, df, tf), df += tf
+    function Sx(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
+      if ("string" !== typeof xx) return "t";
+      const Hx = Yx(xx, 0);
+      if (null === Hx || xx.length - Hx.where > cx) return "t";
+      let Kx = "";
+      for (let cx = Hx.where; cx < xx.length; cx++) Kx += xx[cx];
+      if (!px(Kx)) return "t";
+      let rx = 2;
+      for (let cx = 0; cx < xx.length;) {
+        const Ex = hx(xx, cx);
+        rx += Px(xx, cx, Ex), cx += Ex
       }
-      if (ef <= tf) return `t ${ff}`;
-      const Lf = sf(ff),
-        nf = tf - 2 - (ff.length - Lf);
-      if (nf < If.where) return "t";
-      const Ef = Xf(ff, Lf, nf);
-      let af = "t ";
-      for (let df = 0; df < Ef; df++) af += ff[df];
-      for (let df = Lf; df < ff.length; df++) af += ff[df];
-      return af
+      if (rx <= Ex) return `t ${xx}`;
+      const vx = Tx(xx),
+        Bx = Ex - 2 - (xx.length - vx);
+      if (Bx < Hx.where) return "t";
+      const ox = Zx(xx, vx, Bx);
+      let fx = "t ";
+      for (let cx = 0; cx < ox; cx++) fx += xx[cx];
+      for (let cx = vx; cx < xx.length; cx++) fx += xx[cx];
+      return fx
     }
-    const Uf = 62;
+    const dx = 62;
 
-    function Jf(ff) {
-      let tf = "so:";
-      const If = Xf(ff, ff.length, Uf - tf.length);
-      for (let bf = 0; bf < If; bf++) tf += ff[bf];
-      return tf
+    function Gx(xx) {
+      let Ex = "so:";
+      const Hx = Zx(xx, xx.length, dx - Ex.length);
+      for (let Kx = 0; Kx < Hx; Kx++) Ex += xx[Kx];
+      return Ex
     }
-    const rf = "BABYLON ",
-      Tf = "DECODE ",
-      Of = "BABYLON@ ",
-      kf = "BABYLON~ ",
-      Kf = "BABYLON~@ ",
-      lf = "BABYLON+ ";
+    const ux = "BABYLON ",
+      ax = "DECODE ",
+      Rx = "BABYLON@ ",
+      tx = "BABYLON~ ",
+      Ax = "BABYLON~@ ",
+      bx = "BABYLON+ ";
 
-    function Bf(ff) {
-      return Jf(rf + ff)
-    }
-
-    function Qf(ff) {
-      return Jf(kf + ff)
+    function Qx(xx) {
+      return Gx(ux + xx)
     }
 
-    function Yf(ff, tf) {
-      return Jf(Of + ff + " " + tf)
+    function nx(xx) {
+      return Gx(tx + xx)
     }
 
-    function Af(ff, tf) {
-      return Jf(Kf + ff + " " + tf)
+    function wx(xx, Ex) {
+      return Gx(Rx + xx + " " + Ex)
     }
 
-    function Sf(ff) {
-      return Jf(Tf + ff)
+    function Dx(xx, Ex) {
+      return Gx(Ax + xx + " " + Ex)
     }
-    const Vf = ["1", "2+", "10+", "100+", "1000+"];
 
-    function jf(ff, tf) {
-      return Jf(lf + ff + " " + function(ff) {
-        return Vf[ff >= 1e3 ? 4 : ff >= 100 ? 3 : ff >= 10 ? 2 : ff >= 2 ? 1 : 0]
-      }(tf))
+    function Fx(xx) {
+      return Gx(ax + xx)
+    }
+    const Xx = ["1", "2+", "10+", "100+", "1000+"];
+
+    function qx(xx, Ex) {
+      return Gx(bx + xx + " " + function(xx) {
+        return Xx[xx >= 1e3 ? 4 : xx >= 100 ? 3 : xx >= 10 ? 2 : xx >= 2 ? 1 : 0]
+      }(Ex))
     }
   },
-  42161: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  42350: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  42138: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  42335: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  42147: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  42343: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  42131: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  42326: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  42154: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  42345: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,413 +1,413 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  64135: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/bloxd_wasm_replay_bg.ed5cc7d5b08261e02ab1.wasm"
+  64154: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/bloxd_wasm_replay_bg.c5d0ccaac044e9a4030e.wasm"
   },
-  8754: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => nf
+  9044: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx
     });
-    var bf = If(3091);
-    const ef = {
-      bloxd_wasm: () => "42efe12087543225680282b7381b29361ba139b681d4fbe5ff47d8191db287a3",
-      bloxd_wasm_client: () => "49c3ec4dce4952cff658cdc4bf616bd5d3b4f4e713a3667fa598897ed366ebc4",
-      bloxd_wasm_workers: () => "eb64b18c163debb3cf64864c45cbb7bc645d5149074702526944a86b2a222a34",
-      bloxd_wasm_models: () => "c159119937ad5c92a089ac4aaff49085e17bad73fe563891a87f266f10b9577c",
-      bloxd_wasm_webgpu: () => "3de38877f89aaa9c2b623f3d63385f2b5d55eb296183cb3185295cf413330cc6",
-      bloxd_wasm_webgl: () => "90386e8b168c15dcd9213cb470f9ea27575e6a662b3b4656cd4cd34bd2664ad4",
-      bloxd_wasm_webgl1: () => "65218dad76e6aee51c0163041636b2354646515f06c297192f1474cfd2c4a0c2",
-      bloxd_wasm_replay: () => "c32a7f1c92d2ff0dec3132aaaeca6055ec7d70a45ba509d48da6d33a8d79d1f4",
-      bloxd_wasm_recorder: () => "b74096220506ae75770573e56410cbff435e71f14e930b185a28a395cae9c68a",
-      bloxd_wasm_anim: () => "14d6533a7b5453d9c25ee8ae114b8c0c4eeb30c6c22a6e660af3b595a0e5ee16",
-      bloxd_wasm_textures: () => "a696d858432541acb68125e21c4e68826e7d7cc96f271ee7677d0eba33096dae",
-      bloxd_wasm_shader_pack: () => "a3e8dcd68d77d94d4753dba7a7145e9c5dc74c54a40986ab068ffd49dc237c51"
+    var Kx = Hx(3148);
+    const rx = {
+      bloxd_wasm: () => "d5510041a48281a46df011292188a65a9b590e28e63f87de7b6b6f96e9565500",
+      bloxd_wasm_client: () => "fac9f9890e3419944485994f0821fb87d764c70334d2a936d92ab5afd0ef0210",
+      bloxd_wasm_workers: () => "9671855d883b8b50171732c7639f1cdb51bde92abbc67f920dd79f5f55f0fa4f",
+      bloxd_wasm_models: () => "459a0e622d21277cae11c2eeb0c78b2e6281842adb1f47966ba12b22bba472d9",
+      bloxd_wasm_webgpu: () => "361e8edd310721edeefebcdb6a42de88bd74c53745af66eb38a93e4874b16a9f",
+      bloxd_wasm_webgl: () => "11a6b556e93ae57e204068f47f28edc6fea5efc73bc013698d63610334aade11",
+      bloxd_wasm_webgl1: () => "5b1c71d2395485582ffa8ee9fbbd0194a5b97e09e1ff64623d0f404db1dc9916",
+      bloxd_wasm_replay: () => "83f9905c9f19e878599908fe5dc21545ec1bd26e22957df1f80a21e5d3c0a431",
+      bloxd_wasm_recorder: () => "d64e5a78f9b2c81b57ada475d3e7c9b7ebbafc9e7031265b7ec0504e1f37ebfe",
+      bloxd_wasm_anim: () => "cdc5cd89112831feb345af2ac1036772afda83fef0c2a512a84a7f466bd4942e",
+      bloxd_wasm_textures: () => "ca6b12ba1b3f1edeba9623081bad8bf127e934187b14c1df5092e84ff6d7ae60",
+      bloxd_wasm_shader_pack: () => "5d13031b094f4cbfdb801b28c69db37565d439a5787b23fb871668197095f040"
     };
-    var Lf = If(6818);
+    var vx = Hx(6999);
 
-    function nf(ff, tf) {
-      const If = Object.prototype.hasOwnProperty.call(ef, ff) ? ef[ff]() : void 0;
-      if (void 0 !== If) return {
-        sha256: If,
+    function Bx(xx, Ex) {
+      const Hx = Object.prototype.hasOwnProperty.call(rx, xx) ? rx[xx]() : void 0;
+      if (void 0 !== Hx) return {
+        sha256: Hx,
         onMismatch: () => {
-          (0, Lf.j)(ff, tf)
+          (0, vx.k)(xx, Ex)
         },
         onReloaded: () => {
-          (0, Lf.j)(ff, "reload")
+          (0, vx.k)(xx, "reload")
         }
       };
-      throw new bf.k(`${ff} has no release digest, so this build refuses it`)
+      throw new Kx.i(`${xx} has no release digest, so this build refuses it`)
     }
   },
-  64126: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      BloxdReplayWasmError: () => mf,
-      loadReplayModule: () => Mf,
-      markReplayTrapped: () => gf,
-      replayMemoryBytes: () => qf,
-      unloadReplayModule: () => Wf
+  64151: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      BloxdReplayWasmError: () => lx,
+      loadReplayModule: () => mx,
+      markReplayTrapped: () => Wx,
+      replayMemoryBytes: () => Ox,
+      unloadReplayModule: () => Lx
     });
-    var bf = {};
-    If.r(bf), If.d(bf, {
-      atf: () => ef,
-      mD: () => Rf,
-      xf: () => Lf,
-      default: () => jf,
-      initSync: () => Vf,
-      It: () => nf,
-      R_: () => Ef,
-      dtf: () => af
+    var Kx = {};
+    Hx.r(Kx), Hx.d(Kx, {
+      LEx: () => rx,
+      gh: () => gx,
+      sx: () => vx,
+      default: () => qx,
+      initSync: () => Xx,
+      HE: () => Bx,
+      bxx: () => ox,
+      OEx: () => fx
     });
-    class ef {
+    class rx {
       __destroy_into_raw() {
-        this.__wbg_generation !== sf && zf("atf");
-        const ff = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, uf.unregister(this), ff
+        this.__wbg_generation !== Tx && hx("LEx");
+        const xx = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Px.unregister(this), xx
       }
       free() {
-        if (this.__wbg_generation !== sf) return void(this.__wbg_ptr = 0);
-        const ff = this.__destroy_into_raw();
-        Yf.WrMw(ff, 0)
+        if (this.__wbg_generation !== Tx) return void(this.__wbg_ptr = 0);
+        const xx = this.__destroy_into_raw();
+        wx.SJYZ(xx, 0)
       }
-      Dtf(ff, tf, If, bf, ef, Lf) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.qPbq(this.__wbg_ptr, ff, tf, If, bf, ef, Lf)
+      iEx(xx, Ex, Hx, Kx, rx, vx) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.UbGs(this.__wbg_ptr, xx, Ex, Hx, Kx, rx, vx)
       }
       close() {
-        this.__wbg_generation !== sf && zf("atf"), Yf.cgmT(this.__wbg_ptr)
+        this.__wbg_generation !== Tx && hx("LEx"), wx.ztF3(this.__wbg_ptr)
       }
-      crop(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.BtX1(this.__wbg_ptr, ff, tf)
+      crop(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.aTMK(this.__wbg_ptr, xx, Ex)
       }
-      Ctf(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.vC04(this.__wbg_ptr, ff, tf)
+      CEx(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.SdlN(this.__wbg_ptr, xx, Ex)
       }
-      Jtf() {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.KKdf(this.__wbg_ptr) >>> 0
+      xHx() {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.Zz1d(this.__wbg_ptr) >>> 0
       }
-      Utf() {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.ke4L(this.__wbg_ptr) >>> 0
+      sEx() {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.F5n9(this.__wbg_ptr) >>> 0
       }
-      Otf() {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.a9jb(this.__wbg_ptr) >>> 0
+      EHx() {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.pRfc(this.__wbg_ptr) >>> 0
       }
-      ktf() {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.Gd5o(this.__wbg_ptr) >>> 0
+      HHx() {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.UZbl(this.__wbg_ptr) >>> 0
       }
-      Xtf(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.deOS(this.__wbg_ptr, ff, tf)
+      NEx(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.umkC(this.__wbg_ptr, xx, Ex)
       }
       constructor() {
-        const ff = Yf.jwTf();
-        return this.__wbg_ptr = ff, this.__wbg_generation = sf, uf.register(this, this.__wbg_ptr, this), this
+        const xx = wx.aoYc();
+        return this.__wbg_ptr = xx, this.__wbg_generation = Tx, Px.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        this.__wbg_generation !== sf && zf("atf"), Yf.IRjt(this.__wbg_ptr)
+        this.__wbg_generation !== Tx && hx("LEx"), wx.UNIC(this.__wbg_ptr)
       }
-      etf() {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.bdT2(this.__wbg_ptr) >>> 0
+      MEx() {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.SDRy(this.__wbg_ptr) >>> 0
       }
       pause() {
-        this.__wbg_generation !== sf && zf("atf"), Yf.haa2(this.__wbg_ptr)
+        this.__wbg_generation !== Tx && hx("LEx"), wx.WKwd(this.__wbg_ptr)
       }
       play() {
-        this.__wbg_generation !== sf && zf("atf"), Yf.SUg7(this.__wbg_ptr)
+        this.__wbg_generation !== Tx && hx("LEx"), wx.ZG6I(this.__wbg_ptr)
       }
       save() {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.eAXS(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.hbE8(this.__wbg_ptr) >>> 0
       }
-      Ktf() {
-        this.__wbg_generation !== sf && zf("atf"), Yf.Had3(this.__wbg_ptr)
+      rHx() {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.uPLj(this.__wbg_ptr)
       }
-      seek(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.g2Im(this.__wbg_ptr, ff, tf)
+      seek(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.WtwE(this.__wbg_ptr, xx, Ex)
       }
-      Btf(ff) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.psvJ(this.__wbg_ptr, ff)
+      BHx(xx) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.YEiS(this.__wbg_ptr, xx)
       }
-      ztf(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf");
-        const If = function(ff, tf) {
-            const If = tf(8 * ff.length, 8) >>> 0;
+      zEx(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx");
+        const Hx = function(xx, Ex) {
+            const Hx = Ex(8 * xx.length, 8) >>> 0;
             return function() {
-              null !== of && 0 !== of.byteLength || (of = new Float64Array(Yf.memory.buffer));
-              return of
-            }().set(ff, If / 8), Af = ff.length, If
-          }(tf, Yf.fkE4),
-          bf = Af;
-        Yf.x1rk(this.__wbg_ptr, ff, If, bf)
+              null !== jx && 0 !== jx.byteLength || (jx = new Float64Array(wx.memory.buffer));
+              return jx
+            }().set(xx, Hx / 8), Dx = xx.length, Hx
+          }(Ex, wx.Rzvp),
+          Kx = Dx;
+        wx.f8yw(this.__wbg_ptr, xx, Hx, Kx)
       }
-      stf(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.oL97(this.__wbg_ptr, ff, tf)
+      WEx(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.ZtkL(this.__wbg_ptr, xx, Ex)
       }
-      ltf(ff) {
-        this.__wbg_generation !== sf && zf("atf"), Yf.J21D(this.__wbg_ptr, ff)
+      vHx(xx) {
+        this.__wbg_generation !== Tx && hx("LEx"), wx.x9R8(this.__wbg_ptr, xx)
       }
-      stage(ff) {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.M8gV(this.__wbg_ptr, ff) >>> 0
+      stage(xx) {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.fHj1(this.__wbg_ptr, xx) >>> 0
       }
-      step(ff, tf) {
-        this.__wbg_generation !== sf && zf("atf");
-        return Yf.Iw9v(this.__wbg_ptr, ff, tf) >>> 0
+      step(xx, Ex) {
+        this.__wbg_generation !== Tx && hx("LEx");
+        return wx.Xghh(this.__wbg_ptr, xx, Ex) >>> 0
       }
     }
 
-    function Lf(ff, tf) {
-      const If = function(ff, tf, If) {
-          if (void 0 === If) {
-            const If = lf.encode(ff),
-              bf = tf(If.length, 1) >>> 0;
-            return Uf().subarray(bf, bf + If.length).set(If), Af = If.length, bf
+    function vx(xx, Ex) {
+      const Hx = function(xx, Ex, Hx) {
+          if (void 0 === Hx) {
+            const Hx = bx.encode(xx),
+              Kx = Ex(Hx.length, 1) >>> 0;
+            return dx().subarray(Kx, Kx + Hx.length).set(Hx), Dx = Hx.length, Kx
           }
-          let bf = ff.length,
-            ef = tf(bf, 1) >>> 0;
-          const Lf = Uf();
-          let nf = 0;
-          for (; nf < bf; nf++) {
-            const tf = ff.charCodeAt(nf);
-            if (tf > 127) break;
-            Lf[ef + nf] = tf
+          let Kx = xx.length,
+            rx = Ex(Kx, 1) >>> 0;
+          const vx = dx();
+          let Bx = 0;
+          for (; Bx < Kx; Bx++) {
+            const Ex = xx.charCodeAt(Bx);
+            if (Ex > 127) break;
+            vx[rx + Bx] = Ex
           }
-          if (nf !== bf) {
-            0 !== nf && (ff = ff.slice(nf)), ef = If(ef, bf, bf = nf + 3 * ff.length, 1) >>> 0;
-            const tf = Uf().subarray(ef + nf, ef + bf);
-            nf += lf.encodeInto(ff, tf).written, ef = If(ef, bf, nf, 1) >>> 0
+          if (Bx !== Kx) {
+            0 !== Bx && (xx = xx.slice(Bx)), rx = Hx(rx, Kx, Kx = Bx + 3 * xx.length, 1) >>> 0;
+            const Ex = dx().subarray(rx + Bx, rx + Kx);
+            Bx += bx.encodeInto(xx, Ex).written, rx = Hx(rx, Kx, Bx, 1) >>> 0
           }
-          return Af = nf, ef
-        }(ff, Yf.fkE4, Yf.wJRa),
-        bf = Af,
-        ef = Yf.sygB(If, bf, tf);
-      if (ef[1]) throw Tf(ef[0])
+          return Dx = Bx, rx
+        }(xx, wx.Rzvp, wx.qI1t),
+        Kx = Dx,
+        rx = wx.nO56(Hx, Kx, Ex);
+      if (rx[1]) throw ax(rx[0])
     }
 
-    function nf() {
-      Yf.Muuz()
+    function Bx() {
+      wx.CT9R()
     }
 
-    function Ef() {
-      return Yf.Hy7j() >>> 0
+    function ox() {
+      return wx.jCYk() >>> 0
     }
 
-    function af() {
-      return Tf(Yf.RM8P())
+    function fx() {
+      return ax(wx.MK2U())
     }
 
-    function df() {
+    function cx() {
       return {
         __proto__: null,
-        LKvA: {
+        VKFi: {
           __proto__: null,
-          MXCG: function(ff, tf) {
-            return Xf(Error(Cf(ff, tf)))
+          quB6: function(xx, Ex) {
+            return Zx(Error(Yx(xx, Ex)))
           },
-          zOjl: function() {
-            return Xf(Yf.memory)
+          bGGt: function() {
+            return Zx(wx.memory)
           },
-          yoF9: function(ff, tf) {
-            throw new Error(Cf(ff, tf))
+          emM9: function(xx, Ex) {
+            throw new Error(Yx(xx, Ex))
           },
-          fj6f: function(ff, tf) {
-            console.error(Cf(ff, tf))
+          vnfG: function(xx, Ex) {
+            console.error(Yx(xx, Ex))
           },
-          XDhm: function() {
+          pkI4: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (ef.prototype[Symbol.dispose] = ef.prototype.free);
-    let sf = 0;
+    Symbol.dispose && (rx.prototype[Symbol.dispose] = rx.prototype.free);
+    let Tx = 0;
 
-    function Df(ff) {
+    function px(xx) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const tf = sf;
-      return new FinalizationRegistry((If => {
-        tf === sf && void 0 !== Yf && ff(If)
+      const Ex = Tx;
+      return new FinalizationRegistry((Hx => {
+        Ex === Tx && void 0 !== wx && xx(Hx)
       }))
     }
 
-    function zf(ff) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_replay's ${ff} was used after its instance was recycled (__wbg_reset)`)
+    function hx(xx) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_replay's ${xx} was used after its instance was recycled (__wbg_reset)`)
     }
-    let uf = Df((ff => Yf.WrMw(ff, 1)));
+    let Px = px((xx => wx.SJYZ(xx, 1)));
 
-    function Xf(ff) {
-      rf === Jf.length && Jf.push(Jf.length + 1);
-      const tf = rf;
-      return rf = Jf[tf], Jf[tf] = ff, tf
+    function Zx(xx) {
+      ux === Gx.length && Gx.push(Gx.length + 1);
+      const Ex = ux;
+      return ux = Gx[Ex], Gx[Ex] = xx, Ex
     }
-    let of = null;
+    let jx = null;
 
-    function Cf(ff, tf) {
-      return function(ff, tf) {
-        Kf += tf, Kf >= kf && (Of = new TextDecoder("utf-8", {
+    function Yx(xx, Ex) {
+      return function(xx, Ex) {
+        Ax += Ex, Ax >= tx && (Rx = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Of.decode(), Kf = tf);
-        return Of.decode(Uf().subarray(ff, ff + tf))
-      }(ff >>> 0, tf)
+        }), Rx.decode(), Ax = Ex);
+        return Rx.decode(dx().subarray(xx, xx + Ex))
+      }(xx >>> 0, Ex)
     }
-    let wf = null;
+    let Sx = null;
 
-    function Uf() {
-      return null !== wf && 0 !== wf.byteLength || (wf = new Uint8Array(Yf.memory.buffer)), wf
+    function dx() {
+      return null !== Sx && 0 !== Sx.byteLength || (Sx = new Uint8Array(wx.memory.buffer)), Sx
     }
-    let Jf = new Array(1024).fill(void 0);
-    Jf.push(void 0, null, !0, !1);
-    let rf = Jf.length;
+    let Gx = new Array(1024).fill(void 0);
+    Gx.push(void 0, null, !0, !1);
+    let ux = Gx.length;
 
-    function Tf(ff) {
-      const tf = function(ff) {
-        return Jf[ff]
-      }(ff);
-      return function(ff) {
-        ff < 1028 || (Jf[ff] = rf, rf = ff)
-      }(ff), tf
+    function ax(xx) {
+      const Ex = function(xx) {
+        return Gx[xx]
+      }(xx);
+      return function(xx) {
+        xx < 1028 || (Gx[xx] = ux, ux = xx)
+      }(xx), Ex
     }
-    let Of = new TextDecoder("utf-8", {
+    let Rx = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Of.decode();
-    const kf = 2146435072;
-    let Kf = 0;
-    const lf = new TextEncoder;
-    "encodeInto" in lf || (lf.encodeInto = function(ff, tf) {
-      const If = lf.encode(ff);
-      return tf.set(If), {
-        read: ff.length,
-        written: If.length
+    Rx.decode();
+    const tx = 2146435072;
+    let Ax = 0;
+    const bx = new TextEncoder;
+    "encodeInto" in bx || (bx.encodeInto = function(xx, Ex) {
+      const Hx = bx.encode(xx);
+      return Ex.set(Hx), {
+        read: xx.length,
+        written: Hx.length
       }
     });
-    let Bf, Qf, Yf, Af = 0;
+    let Qx, nx, wx, Dx = 0;
 
-    function Sf(ff, tf) {
-      return Qf = ff, Yf = ff.exports, Bf = tf, of = null, wf = null, Yf.c3Y8(), Yf
+    function Fx(xx, Ex) {
+      return nx = xx, wx = xx.exports, Qx = Ex, jx = null, Sx = null, wx.luSC(), wx
     }
 
-    function Vf(ff) {
-      if (void 0 !== Yf) return Yf;
-      void 0 !== ff && (Object.getPrototypeOf(ff) === Object.prototype ? ({
-        module: ff
-      } = ff) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const tf = df();
-      ff instanceof WebAssembly.Module || (ff = new WebAssembly.Module(ff));
-      return Sf(new WebAssembly.Instance(ff, tf), ff)
+    function Xx(xx) {
+      if (void 0 !== wx) return wx;
+      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
+        module: xx
+      } = xx) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const Ex = cx();
+      xx instanceof WebAssembly.Module || (xx = new WebAssembly.Module(xx));
+      return Fx(new WebAssembly.Instance(xx, Ex), xx)
     }
-    async function jf(ff) {
-      if (void 0 !== Yf) return Yf;
-      void 0 !== ff && (Object.getPrototypeOf(ff) === Object.prototype ? ({
-        module_or_path: ff
-      } = ff) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const tf = df();
-      ("string" === typeof ff || "function" === typeof Request && ff instanceof Request || "function" === typeof URL && ff instanceof URL) && (ff = fetch(ff));
+    async function qx(xx) {
+      if (void 0 !== wx) return wx;
+      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
+        module_or_path: xx
+      } = xx) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const Ex = cx();
+      ("string" === typeof xx || "function" === typeof Request && xx instanceof Request || "function" === typeof URL && xx instanceof URL) && (xx = fetch(xx));
       const {
-        instance: If,
-        module: bf
-      } = await async function(ff, tf) {
-        if ("function" === typeof Response && ff instanceof Response) {
-          if (!ff.ok) throw new Error(`failed to fetch Wasm: ${ff.status} ${ff.statusText} fetching '${ff.url}'`);
+        instance: Hx,
+        module: Kx
+      } = await async function(xx, Ex) {
+        if ("function" === typeof Response && xx instanceof Response) {
+          if (!xx.ok) throw new Error(`failed to fetch Wasm: ${xx.status} ${xx.statusText} fetching '${xx.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(ff, tf)
-          } catch (If) {
-            if (! function(ff) {
-                switch (ff) {
+            return await WebAssembly.instantiateStreaming(xx, Ex)
+          } catch (Hx) {
+            if (! function(xx) {
+                switch (xx) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(ff.type) || "application/wasm" === ff.headers.get("Content-Type")) throw If;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", If)
+              }(xx.type) || "application/wasm" === xx.headers.get("Content-Type")) throw Hx;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Hx)
           }
-          const bf = await ff.arrayBuffer();
-          return await WebAssembly.instantiate(bf, tf)
+          const Kx = await xx.arrayBuffer();
+          return await WebAssembly.instantiate(Kx, Ex)
         } {
-          const If = await WebAssembly.instantiate(ff, tf);
-          return If instanceof WebAssembly.Instance ? {
-            instance: If,
-            module: ff
-          } : If
+          const Hx = await WebAssembly.instantiate(xx, Ex);
+          return Hx instanceof WebAssembly.Instance ? {
+            instance: Hx,
+            module: xx
+          } : Hx
         }
-      }(await ff, tf);
-      return Sf(If, bf)
+      }(await xx, Ex);
+      return Fx(Hx, Kx)
     }
 
-    function Rf() {
-      Yf = void 0, Qf = void 0, of = null, wf = null, Jf = new Array(1024).fill(void 0), Jf.push(void 0, null, !0, !1), rf = Jf.length, sf++, uf = Df((ff => Yf.WrMw(ff, 1)))
+    function gx() {
+      wx = void 0, nx = void 0, jx = null, Sx = null, Gx = new Array(1024).fill(void 0), Gx.push(void 0, null, !0, !1), ux = Gx.length, Tx++, Px = px((xx => wx.SJYZ(xx, 1)))
     }
-    var Pf = If(3091),
-      yf = If(8754);
-    class mf extends Error {
+    var Vx = Hx(3148),
+      Ix = Hx(9044);
+    class lx extends Error {
       stage;
-      constructor(ff, tf) {
-        super((0, Pf.y)(ff, tf), {
-          cause: tf
-        }), this.name = "BloxdReplayWasmError", this.stage = ff
+      constructor(xx, Ex) {
+        super((0, Vx.A)(xx, Ex), {
+          cause: Ex
+        }), this.name = "BloxdReplayWasmError", this.stage = xx
       }
     }
-    let hf = null,
-      vf = null,
-      Nf = Promise.resolve(),
-      Gf = 0,
-      Zf = null,
-      xf = null;
+    let yx = null,
+      Ux = null,
+      kx = Promise.resolve(),
+      Mx = 0,
+      Jx = null,
+      ex = null;
 
-    function Mf() {
-      if (xf) return Promise.reject(xf);
-      if (vf) return vf;
-      const ff = Gf,
-        tf = Nf,
-        ef = (async () => {
-          let ef;
-          await tf, hf ??= (0, Pf.C)(new If.U(If(64135)), (0, yf.e)("bloxd_wasm_replay", "optional"));
+    function mx() {
+      if (ex) return Promise.reject(ex);
+      if (Ux) return Ux;
+      const xx = Mx,
+        Ex = kx,
+        rx = (async () => {
+          let rx;
+          await Ex, yx ??= (0, Vx.E)(new Hx.U(Hx(64154)), (0, Ix.b)("bloxd_wasm_replay", "optional"));
           try {
-            ef = await hf
-          } catch (Lf) {
-            throw hf = null, new mf((0, Pf.G)(Lf), Lf)
+            rx = await yx
+          } catch (vx) {
+            throw yx = null, new lx((0, Vx.I)(vx), vx)
           }
-          if (ff !== Gf) throw new mf("instantiate", new Error("unloaded while loading"));
+          if (xx !== Mx) throw new lx("instantiate", new Error("unloaded while loading"));
           try {
-            await jf({
-              module_or_path: ef
+            await qx({
+              module_or_path: rx
             })
-          } catch (Lf) {
-            throw Rf(), new mf("instantiate", Lf)
+          } catch (vx) {
+            throw gx(), new lx("instantiate", vx)
           }
-          if (ff !== Gf) throw Rf(), new mf("instantiate", new Error("unloaded while loading"));
-          return Zf = af(), bf
+          if (xx !== Mx) throw gx(), new lx("instantiate", new Error("unloaded while loading"));
+          return Jx = fx(), Kx
         })();
-      return vf = ef, Nf = ef.catch((() => {})), ef.catch((() => {
-        vf === ef && (vf = null)
-      })), ef
+      return Ux = rx, kx = rx.catch((() => {})), rx.catch((() => {
+        Ux === rx && (Ux = null)
+      })), rx
     }
 
-    function Wf() {
-      xf || pf()
+    function Lx() {
+      ex || ix()
     }
 
-    function qf() {
-      return Zf?.buffer.byteLength ?? 0
+    function Ox() {
+      return Jx?.buffer.byteLength ?? 0
     }
 
-    function gf(ff) {
-      return xf || (xf = new mf("call", ff), pf()), xf
+    function Wx(xx) {
+      return ex || (ex = new lx("call", xx), ix()), ex
     }
 
-    function pf() {
-      Gf++, Rf(), vf = null, Zf = null
+    function ix() {
+      Mx++, gx(), Ux = null, Jx = null
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

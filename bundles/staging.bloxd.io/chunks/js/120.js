@@ -1,62 +1,62 @@
 export const id = 120;
 export const ids = [120];
 export const modules = {
-  6964: (ff, tf, If) => {
-    If.d(tf, {
-      $: () => sf,
-      A: () => lf,
-      Ac: () => pf,
-      B: () => Kf,
-      Db: () => yf,
-      Ec: () => ef,
-      F: () => nf,
-      Gb: () => gf,
-      H: () => Ef,
-      I: () => bf,
-      Ic: () => tt,
-      Jb: () => Wf,
-      K: () => Lf,
-      Lb: () => Zf,
-      N: () => Of,
-      Ob: () => mf,
-      Q: () => It,
-      Rb: () => Nf,
-      T: () => zf,
-      Ub: () => hf,
-      X: () => uf,
-      Xb: () => wf,
-      _: () => Df,
-      _b: () => Uf,
-      ac: () => Sf,
-      cb: () => af,
-      d: () => rf,
-      eb: () => kf,
-      ec: () => Af,
-      g: () => Jf,
-      h: () => ft,
-      ib: () => df,
-      ic: () => vf,
-      jb: () => Cf,
-      l: () => Tf,
-      mb: () => of,
-      mc: () => qf,
-      nb: () => Vf,
-      nc: () => Gf,
-      p: () => Hf,
-      qc: () => xf,
-      r: () => Xf,
-      rb: () => Rf,
-      sc: () => Mf,
-      v: () => Bf,
-      vb: () => Pf,
-      vc: () => Qf,
-      y: () => Ff,
-      zb: () => jf,
-      zc: () => Yf
+  7158: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      $: () => fx,
+      $b: () => nx,
+      A: () => ox,
+      Bb: () => Jx,
+      Db: () => lx,
+      E: () => Kx,
+      Eb: () => kx,
+      Fb: () => yx,
+      Hb: () => Sx,
+      I: () => vx,
+      L: () => Rx,
+      Lb: () => dx,
+      Mb: () => Fx,
+      N: () => xE,
+      Nb: () => Dx,
+      R: () => hx,
+      Rb: () => Ux,
+      S: () => Px,
+      T: () => px,
+      Tb: () => Ox,
+      Wb: () => Mx,
+      X: () => Tx,
+      Xb: () => ex,
+      _b: () => mx,
+      bc: () => wx,
+      c: () => ux,
+      d: () => Gx,
+      db: () => tx,
+      dc: () => ix,
+      ec: () => rx,
+      fb: () => cx,
+      g: () => Cx,
+      gb: () => Yx,
+      hb: () => jx,
+      ic: () => sx,
+      j: () => ax,
+      lb: () => Xx,
+      m: () => Nx,
+      mb: () => gx,
+      o: () => Zx,
+      ob: () => Vx,
+      q: () => Qx,
+      qb: () => qx,
+      s: () => zx,
+      u: () => bx,
+      ub: () => Ix,
+      vb: () => Wx,
+      w: () => Ax,
+      x: () => Bx,
+      yb: () => Lx
     });
-    const bf = 32,
-      ef = 33.333333333333336,
-      Lf = {
+    const Kx = 32,
+      rx = 33.333333333333336,
+      vx = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -90,30 +90,30 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      nf = {
+      Bx = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      Ef = {
+      ox = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      af = {
+      fx = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      df = {
+      cx = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      sf = {
+      Tx = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -122,12 +122,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      Df = {
+      px = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      zf = 14,
-      uf = {
+      hx = 14,
+      Px = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -143,14 +143,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      Xf = {
+      Zx = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      of = 8,
-      Cf = 1,
-      wf = {
+      jx = 8,
+      Yx = 1,
+      Sx = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -161,22 +161,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      Uf = {
+      dx = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      Jf = 6,
-      rf = 1,
-      Tf = {
+      Gx = 6,
+      ux = 1,
+      ax = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      Of = {
+      Rx = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -204,12 +204,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      kf = {
+      tx = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      Kf = {
+      Ax = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -263,7 +263,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      lf = {
+      bx = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -273,10 +273,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      Bf = 4,
-      Qf = 4,
-      Yf = 65535,
-      Af = {
+      Qx = 4,
+      nx = 4,
+      wx = 65535,
+      Dx = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -289,7 +289,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Sf = {
+      Fx = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -297,12 +297,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      Vf = 88,
-      jf = 0,
-      Rf = 24,
-      Pf = 48,
-      yf = 80,
-      mf = {
+      Xx = 88,
+      qx = 0,
+      gx = 24,
+      Vx = 48,
+      Ix = 80,
+      lx = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -313,18 +313,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      hf = {
+      yx = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      vf = {
+      Ux = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Nf = {
+      kx = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -342,34 +342,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Gf = {
+      Mx = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      Zf = 65535,
-      xf = {
+      Jx = 65535,
+      ex = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      Mf = {
+      mx = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      Wf = 2,
-      qf = {
+      Lx = 2,
+      Ox = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      gf = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      pf = {
+      Wx = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      ix = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -383,7 +383,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Ff = {
+      zx = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -410,7 +410,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Hf = {
+      Nx = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -568,8 +568,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      ft = 8,
-      tt = {
+      Cx = 8,
+      sx = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -595,8 +595,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      It = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      xE = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

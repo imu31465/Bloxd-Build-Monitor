@@ -1,2040 +1,1841 @@
 export const id = 158;
-export const ids = [158, 159];
+export const ids = [158];
 export const modules = {
-  8660: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => ef
+  40180: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => ux
     });
-    var bf = If(1474);
+    var Kx = Hx(1475),
+      rx = Hx(1299),
+      vx = Hx(1311),
+      Bx = Hx.n(vx),
+      ox = Hx(76),
+      fx = Hx(1834),
+      cx = Hx(4617),
+      Tx = Hx(1391),
+      px = Hx(3806),
+      hx = Hx(1781),
+      Px = Hx(4559),
+      Zx = Hx(4338),
+      jx = Hx(4667),
+      Yx = Hx(1326),
+      Sx = Hx(1482);
+    const dx = 15e3,
+      Gx = 2500;
 
-    function ef(ff) {
+    function ux(xx) {
+      var Ex;
       let {
-        href: tf,
-        children: If
-      } = ff;
-      return (0, bf.jsxs)("a", {
-        className: "WorldCodeAiExternalLink",
-        href: tf,
-        target: "_blank",
-        rel: "noreferrer noopener",
-        children: [If, " ", (0, bf.jsx)("span", {
-          "aria-hidden": "true",
-          children: "\u2197"
-        })]
-      })
-    }
-  },
-  8651: (ff, tf, If) => {
-    If.d(tf, {
-      WorldCodeAiChatGptNotice: () => uf,
-      WorldCodeAiDeepSeekNotice: () => zf,
-      WorldCodeAiMistralNotice: () => Df,
-      b: () => nf,
-      f: () => sf,
-      j: () => df,
-      m: () => af,
-      o: () => Ef
-    });
-    var bf = If(1379),
-      ef = If(8660),
-      Lf = If(1474);
-    const nf = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      Ef = "https://openai.com/policies/terms-of-use/",
-      af = "https://openai.com/policies/privacy-policy/",
-      df = "https://openai.com/enterprise-privacy/",
-      sf = "https://legal.mistral.ai/terms/privacy-policy";
-
-    function Df() {
+        eventName: Hx,
+        inPlace: vx = !1,
+        children: ux
+      } = xx;
       const {
-        t: ff
-      } = (0, bf.B)();
-      return (0, Lf.jsxs)(Lf.Fragment, {
-        children: [ff("aiHelperSafetyCheck:notice"), " ", (0, Lf.jsx)(ef.d, {
-          href: df,
-          children: ff("aiHelperSafetyCheck:openAiPrivacy")
-        }), " ", (0, Lf.jsx)(ef.d, {
-          href: sf,
-          children: ff("aiHelperSafetyCheck:privacyPolicy")
-        })]
-      })
-    }
-
-    function zf() {
-      const {
-        t: ff
-      } = (0, bf.B)();
-      return (0, Lf.jsxs)(Lf.Fragment, {
-        children: [ff("superBotXd:deepSeekNotice"), " ", (0, Lf.jsx)(ef.d, {
-          href: nf,
-          children: ff("superBotXd:deepSeekPrivacyPolicy")
-        })]
-      })
-    }
-
-    function uf() {
-      const {
-        t: ff
-      } = (0, bf.B)();
-      return (0, Lf.jsxs)(Lf.Fragment, {
-        children: [ff("aiHelperChatGpt:notice"), " ", (0, Lf.jsx)(ef.d, {
-          href: Ef,
-          children: ff("aiHelperChatGpt:terms")
-        }), " ", (0, Lf.jsx)(ef.d, {
-          href: af,
-          children: ff("aiHelperChatGpt:privacyPolicy")
-        })]
-      })
-    }
-  },
-  8646: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      default: () => jf
-    });
-    const bf = 36;
-    var ef = If(77),
-      Lf = If(1379),
-      nf = If(799),
-      Ef = If(879),
-      af = If(1768),
-      df = If(1622),
-      sf = If(22),
-      Df = If(2078),
-      zf = If(5101),
-      uf = If(5110),
-      Xf = If(5405),
-      of = If(1474);
-
-    function Cf(ff) {
-      let {
-        allowsPersonalizedAds: tf
-      } = ff;
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h2", {
-          children: "4. Cookies and Tracking Technologies"
-        }), (0, of.jsx)("h3", {
-          children: "4.1 What Are Cookies?"
-        }), (0, of.jsx)("p", {
-          children: "Cookies are small data files stored on your device that help identify you when you visit a website. They allow the site to remember your preferences and provide a smoother experience."
-        }), (0, of.jsx)("h3", {
-          children: "4.2 Types of Cookies We Use"
-        }), (0, of.jsx)("p", {
-          children: "We use different types of cookies to enhance your experience and ensure that Bloxd.io\xa0functions properly. Here\u2019s what each type of cookie does:"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Type of Cookie"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Purpose"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Example"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Functional Cookies"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Ensure the website works properly by enabling basic functions like navigation and settings."
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Remembering your game settings, progress or language preferences."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Analytical Cookies"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Help us understand how players use the site by collecting anonymized data (e.g., pages visited)."
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Tracking the number of visitors or identifying popular game features."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Ad Cookies"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", tf ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", tf ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Notice Acceptance Cookies"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Record whether you have acknowledged or accepted notices, such as our cookie policy."
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Storing your acceptance of our cookie banner or other notifications."
-              })
-            })]
-          }), uf.e && (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Session Recording Storage (only until a recording is sent)"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Store, on your device, parts of a recording that haven\u2019t been sent to us yet, and a small helper that finishes sending them after you close the page. They hold no ID that links them to you or your device."
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Session recordings (section 2.5)."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("h3", {
-          children: "4.3 Managing Cookies"
-        }), (0, of.jsx)("p", {
-          children: "You can control cookie settings through your browser. Below are links to guides on how to manage cookies for common browsers:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Google Chrome: Go to Settings > Privacy and Security > Clear browsing data > Cookies and other site data."
-          }), (0, of.jsx)("li", {
-            children: "Mozilla Firefox: Go to Options > Privacy & Security > Cookies and Site Data > Clear Data."
-          }), (0, of.jsx)("li", {
-            children: "Safari: Go to Preferences > Privacy > Manage Website Data > Remove All."
-          }), (0, of.jsx)("li", {
-            children: "Microsoft Edge: Go to Settings > Cookies and site permissions > Manage and delete cookies and site data."
-          })]
-        })]
-      })
-    }
-
-    function wf(ff) {
-      let {
-        allowsPersonalizedAds: tf
-      } = ff;
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h2", {
-          children: "2. Information We Collect, Why We Collect It, and How It Is Used"
-        }), (0, of.jsx)("h3", {
-          children: "2.1 Visitors"
-        }), (0, of.jsx)("h4", {
-          children: "2.1.1 Data Collection and Usage"
-        }), (0, of.jsxs)("p", {
-          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", uf.e && " In some places we also record some visits and, to spot shared networks, note details of each visit's internet connection (section 2.5).", " ", "The following types of information may be collected:", " "]
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "IP address, browser type, device type, screen resolution, language selection"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To ensure the website functions correctly and displays in your preferred language."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Pages visited, time spent on pages, clicks, and interactions"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To analyze how the website is used and to improve player experience."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Cookie Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Cookies that store settings, advert frequency, fraud prevention", tf ? ", and with your consent, enable personalized advertising" : ""]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", tf ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Moderation Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Anonymized IP address, Chat logs, username, reports"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To maintain a safe environment in chat rooms and enforce community guidelines."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("p", {
-          children: "Visitors can also buy from the store without logging in; section 2.3.3 describes what is collected when they do."
-        }), (0, of.jsx)("p", {
-          children: "On our mobile apps, your phone keeps your guest login in its own backup (the iPhone Keychain, or Google's Block Store on Android, end-to-end encrypted where your phone supports it), so reinstalling or moving to a new phone usually keeps your account. Deleting your account in the app removes it from that phone's backup."
-        }), (0, of.jsxs)("p", {
-          children: ["Data Retention:\xa0Data related to visitors is retained as long as the account is active, or ", bf, " months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, of.jsx)("h3", {
-          children: "2.2 Chat Rooms"
-        }), (0, of.jsx)("p", {
-          children: "Bloxd.io includes online social features, such as chat rooms, where players can interact. We implement several measures to ensure chat safety:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Automated Moderation: Tools are used to automatically detect and filter inappropriate content."
-          }), (0, of.jsx)("li", {
-            children: "Manual Moderation: Human moderators review flagged content to ensure compliance with our chat safety rules."
-          }), (0, of.jsx)("li", {
-            children: "User Reports: players can report content they believe violates guidelines, and it will be reviewed by moderators."
-          })]
-        }), uf.e && (0, of.jsxs)(of.Fragment, {
-          children: [(0, of.jsx)("p", {
-            children: "We keep chat logs for moderation because it is in our legitimate interest, and our players', to keep chat safe."
-          }), (0, of.jsx)("p", {
-            children: "Chat you send, including private messages, may appear in other players\u2019 session recordings, watched only by Bloxd staff, sometimes with the help of AI tools, to fix problems in the game, and staff watching one may read the chat sent in its games from these logs (section 2.5). Chat logs are kept 30 days."
-          })]
-        }), (0, of.jsx)("p", {
-          children: "Before participating in chat rooms, players and their guardians are encouraged to review our Community Conduct."
-        }), (0, of.jsx)("h3", {
-          children: "2.3 Registered Players and Store Purchases"
-        }), (0, of.jsx)("h4", {
-          children: "2.3.1 Age Requirements and Parental Consent"
-        }), (0, of.jsxs)("p", {
-          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. The same applies to store purchases, whether or not you are logged in. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, of.jsx)("a", {
-            href: "https://families.google.com/familylink/privacy/child-policy",
-            children: "Google\u2019s Child Privacy Policy"
-          }), "."]
-        }), (0, of.jsx)("h4", {
-          children: "2.3.2 Data Collection for Registered Players"
-        }), (0, of.jsx)("p", {
-          children: "When creating an account, the following data is collected to provide personalized services and enhance user experience:"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Username, email address"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To create and manage user accounts."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Profile Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Optional profile details (e.g., avatar)"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To personalize the user experience."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "IP address, device type, browser type"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To improve the user experience and offer tailored features."
-              })
-            })]
-          })]
-        }), (0, of.jsxs)("p", {
-          children: ["Data Retention: Data related to registered players is retained for as long as the account is active, ", bf, " months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."]
-        }), (0, of.jsx)("h4", {
-          children: "2.3.3 Data Collection for Store Purchases"
-        }), (0, of.jsx)("p", {
-          children: "When making a store purchase, whether or not you are logged in, the following data is collected by us or our payment partners listed in section 3.3 to provide a compliant checkout experience and access to your purchase:"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Account Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "User ID, email address"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To attach any purchase made to your account."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Transaction ID, IP address, device type, browser type"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Combat fraud and reporting."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Pages visited, site interactions, purchase history"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: uf.e ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Usage Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Pages visited, site interactions"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To improve the user experience and offer tailored features after purchase."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Payment Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Payment Information, Billing address "
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To complete and validate your purchase"
-              })
-            })]
-          })]
-        }), (0, of.jsx)("p", {
-          children: "Our payment providers securely collect payment information and handle it according to the required security & law: Xsolla, our merchant of record, and Apple and Google, which process payments for purchases made in our iOS and Android apps. Payment information is not shared with or processed by bloxd."
-        }), (0, of.jsx)("p", {
-          children: "When you buy without logging in, we keep a protected, one-way form of one detail, so we can help you get back into your account and its purchases if you lose access to it: on our website, the email address your receipt went to, and in our iOS app, your Apple Account's ID for our app. In our Android app we keep nothing extra, as your phone's backup of your guest login (section 2.1) can bring your account back. We delete it when you delete your account. When you ask for a sign-in code, we use the email you type only to find your account and send the code, keeping a one-way form of it briefly to limit how many codes are sent and tried."
-        }), (0, of.jsx)("p", {
-          children: "Data Retention: Data related to purchases can be stored for up to 5 years after fulfilling the purposes for which the data were collected to combat fraud and for reporting purposes."
-        }), (0, of.jsx)("h3", {
-          children: "2.4 When You Contact Us"
-        }), (0, of.jsx)("p", {
-          children: "When you reach out to us, we collect information to help us respond to you effectively:"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Type of Information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What We Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Why We Collect It"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Contact Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Your email address or phone number"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To get back to you about your questions or concerns."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Message Content"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What you say in your message"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "To understand and address your issue or feedback."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Technical Info"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Date, time, and details of how you contacted us"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "For security and to ensure we respond appropriately."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("p", {
-          children: "Data Retention:\xa0We will retain the personal data collected from your inquiries for up to\xa0three months after your query is resolved or closed. This extended period allows us to ensure that any follow-up questions can be addressed. If the inquiry is from a child under the age of 13, any data collected will be deleted as soon as possible."
-        })]
-      })
-    }
-    var Uf = If(8651);
-
-    function Jf(ff) {
-      let {
-        allowsPersonalizedAds: tf
-      } = ff;
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h3", {
-          children: "3.3 Service Providers"
-        }), (0, of.jsx)("p", {
-          children: "We work with trusted third-party service providers to help operate the website and apps and deliver services effectively. These providers only receive the data necessary to perform their functions and are required to maintain the confidentiality and security of your information. The key service providers we work with are categorized as follows:"
-        }), (0, of.jsx)("h4", {
-          children: "Hosting and Data Storage"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "AWS Cloud"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Hosts our servers and stores backup, data securely."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Digital Ocean"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Data storage and processing"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Hosts our servers and stores data securely."
-              })
-            })]
-          }), uf.e && (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Hetzner"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Session recordings and analytics data (sections 2.5 and 2.6)"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Runs, in Finland, the tool our staff use to watch session recordings and search our analytics data. It processes and plays back session recordings, which Amazon Web Services stores, and stores the tool\u2019s own staff accounts, saved charts and their results, notes and view log."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Google Firebase"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Email, User data, app usage data, device information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Provides backend services including database for registered users"
-              })
-            })]
-          })]
-        }), uf.e && (0, of.jsxs)(of.Fragment, {
-          children: [(0, of.jsx)("h4", {
-            children: "Staff AI Tools"
-          }), (0, of.jsxs)("table", {
-            children: [(0, of.jsxs)("tr", {
-              children: [(0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "Service Provider"
-                })
-              }), (0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "What They Collect"
-                })
-              }), (0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "What They Do"
-                })
-              })]
-            }), (0, of.jsxs)("tr", {
-              children: [(0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: (0, of.jsx)("a", {
-                    href: "https://www.anthropic.com/legal/commercial-terms",
-                    children: "Anthropic"
-                  })
-                })
-              }), (0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "What our staff\u2019s AI tools read from session recordings (section 2.5) and shared AI Helper chats (section 2.7)"
-                })
-              }), (0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "Runs AI models our staff use to find and fix problems in the game and to improve the AI Helper."
-                })
-              })]
-            }), (0, of.jsxs)("tr", {
-              children: [(0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: (0, of.jsx)("a", {
-                    href: Uf.j,
-                    children: "OpenAI"
-                  })
-                })
-              }), (0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "What our staff\u2019s AI tools read from session recordings (section 2.5) and shared AI Helper chats (section 2.7)"
-                })
-              }), (0, of.jsx)("td", {
-                children: (0, of.jsx)("p", {
-                  children: "Runs AI models our staff use to find and fix problems in the game and to improve the AI Helper."
-                })
-              })]
-            })]
-          })]
-        }), (0, of.jsx)("h4", {
-          children: "Website Security and Performance"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://www.cloudflare.com/en-gb/privacypolicy/",
-                  children: "Cloudflare"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Provides\xa0website security, performance optimization, and protection against malicious attacks."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google reCAPTCHA"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "IP addresses, browser types, device information"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Protection against malicious attacks."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("h4", {
-          children: "Advertising Management"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://adinplay.com/privacy-policy",
-                  children: "Adinplay"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", tf ? ", personalized with your consent" : ""]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://aditude.com/privacy",
-                  children: "Aditude"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", tf ? ", personalized with your consent" : ""]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Manages and delivers in-game advertisements on our website."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google Ads Manager"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Advertiser data, ad performance data", tf ? ", personalized with your consent" : ""]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Manages and optimizes the display of advertisements on our website."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google AdMob"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["Device advertising identifier, IP address, app usage and ad interaction data", tf ? ", personalized with your consent" : ""]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Delivers banner, interstitial, and rewarded ads within our iOS and Android mobile apps."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("h4", {
-          children: "Analytics"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://policies.google.com/technologies/partner-sites",
-                  children: "Google Analytics"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Usage data, pages visited, interactions on the site"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://docs.bytebrew.io/BBSettings/privacypolicy",
-                  children: "ByteBrew"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Usage data, device data, interactions on the site"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("h4", {
-          children: "Content Moderation"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://www.lassomoderation.com/privacy-policy/",
-                  children: "Lasso Moderation"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Anonymized IP addresses, chat logs, usernames, reports, custom lobby metadata, custom game metadata, thumbnail uploads"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Provides automated and manual moderation services to ensure chat safety and compliance with guidelines."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://www.purgomalum.com/",
-                  children: "PurgoMalum"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Chat logs"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Provides profanity filtering for moderating chat messages."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("h4", {
-          children: "Payment Providers"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://xsolla.com/privacypolicy",
-                  children: "Xsolla"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "User ID, Email Address, IP addresses, Purchase History, Purchase Request"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Act as our merchant of record, handling all our secure payment protection insurance and checkout experience to complete your purchase and handle payment support."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://www.apple.com/legal/privacy/",
-                  children: "Apple"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Apple Account, payment information, purchase history"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our iOS app."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "https://policies.google.com/privacy",
-                  children: "Google"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Google Account, payment information, purchase history"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Processes payments, refunds and payment support for purchases made in our Android app."
-              })
-            })]
-          })]
-        }), (0, of.jsx)("h4", {
-          children: "Platform Integrations"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Information Processed"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: "http://www.google.com/policies/privacy",
-                  children: "YouTube API Services"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Public YouTube channel identifiers submitted by creators"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Retrieves and displays publicly available YouTube content."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-    const rf = {
-        CA: {
-          name: "Canada",
-          status: "bySubdivision"
-        },
-        US: {
-          name: "the United States",
-          status: "bySubdivision"
-        },
-        AT: {
-          name: "Austria",
-          status: "off"
-        },
-        AX: {
-          name: "\xc5land",
-          status: "off"
-        },
-        BE: {
-          name: "Belgium",
-          status: "off"
-        },
-        BG: {
-          name: "Bulgaria",
-          status: "off"
-        },
-        CY: {
-          name: "Cyprus",
-          status: "off"
-        },
-        CZ: {
-          name: "Czechia",
-          status: "off"
-        },
-        DE: {
-          name: "Germany",
-          status: "off"
-        },
-        DK: {
-          name: "Denmark",
-          status: "off"
-        },
-        EE: {
-          name: "Estonia",
-          status: "off"
-        },
-        ES: {
-          name: "Spain",
-          status: "off"
-        },
-        FI: {
-          name: "Finland",
-          status: "off"
-        },
-        FR: {
-          name: "France",
-          status: "off"
-        },
-        GB: {
-          name: "the United Kingdom",
-          status: "off"
-        },
-        GF: {
-          name: "French Guiana",
-          status: "off"
-        },
-        GG: {
-          name: "Guernsey",
-          status: "off"
-        },
-        GI: {
-          name: "Gibraltar",
-          status: "off"
-        },
-        GP: {
-          name: "Guadeloupe",
-          status: "off"
-        },
-        GR: {
-          name: "Greece",
-          status: "off"
-        },
-        HR: {
-          name: "Croatia",
-          status: "off"
-        },
-        HU: {
-          name: "Hungary",
-          status: "off"
-        },
-        IE: {
-          name: "Ireland",
-          status: "off"
-        },
-        IM: {
-          name: "the Isle of Man",
-          status: "off"
-        },
-        IS: {
-          name: "Iceland",
-          status: "off"
-        },
-        IT: {
-          name: "Italy",
-          status: "off"
-        },
-        JE: {
-          name: "Jersey",
-          status: "off"
-        },
-        LI: {
-          name: "Liechtenstein",
-          status: "off"
-        },
-        LT: {
-          name: "Lithuania",
-          status: "off"
-        },
-        LU: {
-          name: "Luxembourg",
-          status: "off"
-        },
-        LV: {
-          name: "Latvia",
-          status: "off"
-        },
-        MF: {
-          name: "Saint Martin",
-          status: "off"
-        },
-        MQ: {
-          name: "Martinique",
-          status: "off"
-        },
-        MT: {
-          name: "Malta",
-          status: "off"
-        },
-        NL: {
-          name: "the Netherlands",
-          status: "off"
-        },
-        NO: {
-          name: "Norway",
-          status: "off"
-        },
-        PL: {
-          name: "Poland",
-          status: "off"
-        },
-        PT: {
-          name: "Portugal",
-          status: "off"
-        },
-        RE: {
-          name: "R\xe9union",
-          status: "off"
-        },
-        RO: {
-          name: "Romania",
-          status: "off"
-        },
-        SE: {
-          name: "Sweden",
-          status: "off"
-        },
-        SI: {
-          name: "Slovenia",
-          status: "off"
-        },
-        SK: {
-          name: "Slovakia",
-          status: "off"
-        },
-        YT: {
-          name: "Mayotte",
-          status: "off"
-        }
-      },
-      Tf = {
-        "CA-QC": {
-          name: "Quebec",
-          status: "linked"
-        },
-        "CA-AB": {
-          name: "Alberta",
-          status: "linked"
-        },
-        "CA-BC": {
-          name: "British Columbia",
-          status: "linked"
-        },
-        "CA-MB": {
-          name: "Manitoba",
-          status: "linked"
-        },
-        "CA-NB": {
-          name: "New Brunswick",
-          status: "linked"
-        },
-        "CA-NL": {
-          name: "Newfoundland and Labrador",
-          status: "linked"
-        },
-        "CA-NS": {
-          name: "Nova Scotia",
-          status: "linked"
-        },
-        "CA-NT": {
-          name: "the Northwest Territories",
-          status: "linked"
-        },
-        "CA-NU": {
-          name: "Nunavut",
-          status: "linked"
-        },
-        "CA-ON": {
-          name: "Ontario",
-          status: "linked"
-        },
-        "CA-PE": {
-          name: "Prince Edward Island",
-          status: "linked"
-        },
-        "CA-SK": {
-          name: "Saskatchewan",
-          status: "linked"
-        },
-        "CA-YT": {
-          name: "Yukon",
-          status: "linked"
-        },
-        "US-AK": {
-          name: "Alaska",
-          status: "linked"
-        },
-        "US-AL": {
-          name: "Alabama",
-          status: "linked"
-        },
-        "US-AR": {
-          name: "Arkansas",
-          status: "linked"
-        },
-        "US-AZ": {
-          name: "Arizona",
-          status: "linked"
-        },
-        "US-CA": {
-          name: "California",
-          status: "linked"
-        },
-        "US-CO": {
-          name: "Colorado",
-          status: "linked"
-        },
-        "US-CT": {
-          name: "Connecticut",
-          status: "linked"
-        },
-        "US-DC": {
-          name: "the District of Columbia (Washington, DC)",
-          status: "linked"
-        },
-        "US-DE": {
-          name: "Delaware",
-          status: "linked"
-        },
-        "US-FL": {
-          name: "Florida",
-          status: "linked"
-        },
-        "US-GA": {
-          name: "Georgia",
-          status: "linked"
-        },
-        "US-HI": {
-          name: "Hawaii",
-          status: "linked"
-        },
-        "US-IA": {
-          name: "Iowa",
-          status: "linked"
-        },
-        "US-ID": {
-          name: "Idaho",
-          status: "linked"
-        },
-        "US-IL": {
-          name: "Illinois",
-          status: "linked"
-        },
-        "US-IN": {
-          name: "Indiana",
-          status: "linked"
-        },
-        "US-KS": {
-          name: "Kansas",
-          status: "linked"
-        },
-        "US-KY": {
-          name: "Kentucky",
-          status: "linked"
-        },
-        "US-LA": {
-          name: "Louisiana",
-          status: "linked"
-        },
-        "US-MA": {
-          name: "Massachusetts",
-          status: "linked"
-        },
-        "US-MD": {
-          name: "Maryland",
-          status: "linked"
-        },
-        "US-ME": {
-          name: "Maine",
-          status: "linked"
-        },
-        "US-MI": {
-          name: "Michigan",
-          status: "linked"
-        },
-        "US-MN": {
-          name: "Minnesota",
-          status: "linked"
-        },
-        "US-MO": {
-          name: "Missouri",
-          status: "linked"
-        },
-        "US-MS": {
-          name: "Mississippi",
-          status: "linked"
-        },
-        "US-MT": {
-          name: "Montana",
-          status: "linked"
-        },
-        "US-NC": {
-          name: "North Carolina",
-          status: "linked"
-        },
-        "US-ND": {
-          name: "North Dakota",
-          status: "linked"
-        },
-        "US-NE": {
-          name: "Nebraska",
-          status: "linked"
-        },
-        "US-NH": {
-          name: "New Hampshire",
-          status: "linked"
-        },
-        "US-NJ": {
-          name: "New Jersey",
-          status: "linked"
-        },
-        "US-NM": {
-          name: "New Mexico",
-          status: "linked"
-        },
-        "US-NV": {
-          name: "Nevada",
-          status: "linked"
-        },
-        "US-NY": {
-          name: "New York",
-          status: "linked"
-        },
-        "US-OH": {
-          name: "Ohio",
-          status: "linked"
-        },
-        "US-OK": {
-          name: "Oklahoma",
-          status: "linked"
-        },
-        "US-OR": {
-          name: "Oregon",
-          status: "linked"
-        },
-        "US-PA": {
-          name: "Pennsylvania",
-          status: "linked"
-        },
-        "US-RI": {
-          name: "Rhode Island",
-          status: "linked"
-        },
-        "US-SC": {
-          name: "South Carolina",
-          status: "off"
-        },
-        "US-SD": {
-          name: "South Dakota",
-          status: "linked"
-        },
-        "US-TN": {
-          name: "Tennessee",
-          status: "linked"
-        },
-        "US-TX": {
-          name: "Texas",
-          status: "linked"
-        },
-        "US-UT": {
-          name: "Utah",
-          status: "linked"
-        },
-        "US-VA": {
-          name: "Virginia",
-          status: "linked"
-        },
-        "US-VT": {
-          name: "Vermont",
-          status: "linked"
-        },
-        "US-WA": {
-          name: "Washington",
-          status: "linked"
-        },
-        "US-WI": {
-          name: "Wisconsin",
-          status: "linked"
-        },
-        "US-WV": {
-          name: "West Virginia",
-          status: "linked"
-        },
-        "US-WY": {
-          name: "Wyoming",
-          status: "linked"
-        }
-      };
-    new Set;
-
-    function Of(ff, tf) {
-      return ff.replace(/^the /, "").localeCompare(tf.replace(/^the /, ""))
-    }
-    const kf = new Intl.ListFormat("en-GB", {
-      type: "conjunction"
-    });
-
-    function Kf() {
-      const {
-        countries: ff,
-        subdivisions: tf
-      } = function(ff) {
-        const tf = [],
-          If = [];
-        for (const [bf, ef] of Object.entries(rf))
-          if ("bySubdivision" === ef.status) {
-            const tf = Object.entries(Tf).filter((tf => {
-              let [If, ef] = tf;
-              return If.startsWith(`${bf}-`) && ff(ef)
-            })).map((ff => {
-              let [, tf] = ff;
-              return tf.name
-            }));
-            tf.length > 0 && If.push({
-              country: ef.name,
-              names: tf.sort(Of)
-            })
-          } else ff({
-            ...ef,
-            status: ef.status
-          }) && tf.push(ef.name);
-        return {
-          countries: tf.sort(Of),
-          subdivisions: If.sort(((ff, tf) => Of(ff.country, tf.country)))
-        }
-      }((ff => {
-        let {
-          status: tf
-        } = ff;
-        return "off" === tf
-      }));
-      return (0, of.jsxs)("ul", {
-        children: [(0, of.jsxs)("li", {
-          children: ["Countries and territories: ", kf.format(ff), "."]
-        }), tf.map((ff => {
-          let {
-            country: tf,
-            names: If
-          } = ff;
-          return (0, of.jsxs)("li", {
-            children: ["In ", tf, ": ", kf.format(If), "."]
-          }, tf)
-        }))]
-      })
-    }
-
-    function lf() {
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h3", {
-          id: "session-recordings",
-          children: "2.5 Session Recordings"
-        }), (0, of.jsx)("p", {
-          children: "To fix problems in the game, we pick some players at random when they join Bloxd, players of any age and guests too, and record every visit they make for the next 90 days, once they have agreed to Bloxd\u2019s privacy popup. We record on bloxd.io in a web browser and in our Android and iOS apps, never in our desktop apps or on other websites and platforms that host Bloxd, such as Discord or CrazyGames."
-        }), (0, of.jsx)("p", {
-          children: "What we record: your screen in the game and on Bloxd\u2019s pages as you see them, including chat, usernames, other players\u2019 characters and builds; where you move, click, tap and scroll, and which keys and buttons you press; which pages, games and menus you open and what happens in them, such as dying, changing a setting or starting a purchase; how smoothly the game runs (frame rate, loading times, connection and error messages), the kind of device and browser you use, your country, and when the recording was made. Text typed into input fields, such as the chat box, is hidden, as is chat you are still typing on a controller\u2019s on-screen keyboard. Everything else on screen is recorded, including the Code Editor and the World Code you write in it, the AI Helper\u2019s answers, signs, name tags, party codes, lobby names, and text a page shows back as you type, such as search hints and previews. We never record sound, your camera or microphone, payment pages or adverts. Chat you send, including private messages, can appear in other players\u2019 recordings, and staff may also read the chat sent in a recorded game from the chat logs we keep for moderation (section 2.2)."
-        }), (0, of.jsx)("p", {
-          children: "Each recording is linked to your player ID: your account\u2019s when you are logged in, else your guest ID, so our staff can watch a picked player\u2019s recordings together. It also keeps scrambled codes made from your internet (IP) address, never the address itself."
-        }), (0, of.jsx)("p", {
-          children: "Why: to fix problems in the game, which is in our legitimate interest. Recording the same player for 90 days shows us bugs that only appear over time, such as lost progress, and whether our fixes work. Only Bloxd staff can watch recordings, sometimes with the help of AI tools (below), and we never use one to make decisions about anyone, such as bans. If a recording shows a bug, our staff may look at your other recordings, and may keep recording every game you play for up to 14 days to find and fix it. We use your player ID in recordings only to keep Bloxd working: to find, fix and check bugs. We never use it to contact you, to show you adverts or for anything else."
-        }), (0, of.jsx)("p", {
-          children: "AI tools: our staff may use AI tools to view and analyse recordings, only to find and fix problems in the game, never to make decisions about individual players or to show adverts. A tool reads what it needs for the task staff give it, such as pictures or short video clips of the screen, the text on it, what was clicked or pressed and details of the recording, such as the device, country and player ID. These tools run on AI models from Anthropic and OpenAI, companies in the United States, and our staff use them only under these companies\u2019 business terms, which bar them from training their AI on what the tools read. Anthropic and OpenAI keep that data only for a limited time, as those terms set, to provide the service and check for misuse. Copies made while staff use AI tools might be kept for a limited time in those tools and by the AI provider, and might not be removed by a deletion request."
-        }), (0, of.jsx)("p", {
-          children: "Where we never record: we only record when your IP address shows which country you\u2019re in and your device\u2019s time zone is in the same country, never when your IP address belongs to a VPN, proxy or hosting service, and never in these places:"
-        }), (0, of.jsx)(Kf, {}), (0, of.jsx)("p", {
-          children: "Shared networks: so our staff can tell which recordings may come from a network that many people use at the same times, such as one a group or large organisation provides, we note details of the internet connection of every visit to Bloxd, on any website or app, that the IP address and time zone checks above place where we record, whether or not the visit is recorded. We keep them with the visit\u2019s other details (section 2.1): a scrambled code made from your IP address, another made from the group of nearby addresses it belongs to (never the addresses themselves), the number of the company that runs your network (your network operator), and whether that company is one we list as providing networks to groups. From these we work out, for each group of addresses, how many devices use it at once, what kinds of device and at what times of day, and tag recordings made from it with how likely it is to be a group\u2019s network. We never use this to choose who is recorded, to find out who you are or to show you adverts. Why: to understand recordings and fix problems in the game, which is in our legitimate interest. How long: we delete these details 90 days after each visit, and work out the figures for each group of addresses again every night from the last 28 days."
-        }), (0, of.jsx)("p", {
-          children: "Where they\u2019re kept: recordings are stored with Amazon Web Services, and their events in our analytics database at DigitalOcean, both in the United States. Our staff tool at Hetzner in Finland processes them and lets staff watch them (section 2.6). Section 6 explains how we protect data stored in other countries."
-        }), (0, of.jsx)("p", {
-          children: "How long: we delete each recording 90 days after it is made. If our staff keep a recording to fix a bug, for example one that may come back in next year\u2019s Halloween or Christmas event, we keep that copy until the bug is fixed, and never more than a year after it was made. Chat logs, which staff may see beside a recording, are kept 30 days."
-        }), (0, of.jsxs)("p", {
-          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, of.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username (guests have one too), and from your next visit we never record you under your player ID."]
-        }), (0, of.jsxs)("p", {
-          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, of.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), " with your username. To get a copy, email us from the email address linked to your account, or we\u2019ll ask you to show the account is yours another way; parents first show they are the child\u2019s parent (section 8.2). We can\u2019t confirm who a guest is, so we can\u2019t send guests copies, but we will stop recording them and delete their recordings. We reply within 30 days (section 8)."]
-        })]
-      })
-    }
-
-    function Bf() {
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h3", {
-          children: "2.6 Our Staff Analytics Tool"
-        }), (0, of.jsx)("p", {
-          children: "Bloxd staff use a tool we run ourselves, PostHog, on servers at Hetzner in Finland, to watch session recordings (section 2.5), which Amazon Web Services stores in the United States, and to search our analytics data. Through it, staff can see how players use Bloxd, store purchases (what was bought, when and for how much, but never card or bank details), and AI Helper questions and answers that players chose to share with us, which we keep for 30 days."
-        }), (0, of.jsx)("p", {
-          children: "Only Bloxd staff can use it; section 2.5 says when they use AI tools to look at recordings. We use each kind of data only for the reasons this policy gives for collecting it: for example, shared AI Helper conversations only to improve the AI Helper. Besides parts of session recordings, the tool keeps staff accounts, saved charts and their results, notes and a log of what staff viewed, for the times in section 7."
-        })]
-      })
-    }
-
-    function Qf() {
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h2", {
-          children: "8. Your Rights"
-        }), (0, of.jsx)("h3", {
-          children: "8.1 Your Choices and Control"
-        }), (0, of.jsx)("p", {
-          children: "As a user of Bloxd.io, you have the right to:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Access Your Data: Request a copy of the personal information we hold about you."
-          }), (0, of.jsx)("li", {
-            children: "Correct Your Data: Ask us to correct any inaccurate or incomplete information."
-          }), (0, of.jsx)("li", {
-            children: "Delete Your Data: Request the deletion of your personal information when it is no longer needed."
-          }), (0, of.jsx)("li", {
-            children: "Limit Data Collection: Request that we limit the collection or use of your data."
-          }), (0, of.jsx)("li", {
-            children: "Object to Data Processing: Object to certain types of data processing, such as for marketing purposes."
-          }), (0, of.jsxs)("li", {
-            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", uf.e ? " 2.7" : " 2.5", "."]
-          }), uf.e && (0, of.jsx)("li", {
-            children: "Session Recordings: you can object to being recorded, or ask to see or delete recordings of your play (section 2.5)."
-          })]
-        }), (0, of.jsx)("h3", {
-          children: "8.2 Parental Choices and Control "
-        }), (0, of.jsx)("p", {
-          children: "As a verified parent or guardian of a child using Bloxd.io, you have the right to:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Access Your Child\u2019s Data: Request a copy of the personal information we\u2019ve collected about your child, including details like username, email address, and chat logs."
-          }), (0, of.jsx)("li", {
-            children: "Correct Your Child\u2019s Data: Ask us to correct any inaccurate or incomplete information about your child."
-          }), (0, of.jsx)("li", {
-            children: "Delete Your Child\u2019s Data: Request the deletion of your child\u2019s account and all associated data. Once verified, we will delete this data promptly, typically within 30 days. This will also remove any saved progress in the game."
-          }), (0, of.jsx)("li", {
-            children: "Limit Data Collection for Your Child: Request that we limit the collection or use of certain types of data, such as usage information, from your child."
-          })]
-        }), uf.e && (0, of.jsx)("p", {
-          children: "For session recordings, you can also object to your child being recorded, or ask to see or delete recordings of their play; section 2.5 says which copies a deletion request might not remove."
-        }), (0, of.jsx)("h3", {
-          children: "8.3 How to Exercise Your Rights"
-        }), (0, of.jsx)("p", {
-          children: "To exercise any of these rights, contact us using the information provided below. We may require proof of identity before proceeding with your request. Responses will typically be provided within 30 days."
-        }), (0, of.jsx)("h3", {
-          children: "8.4 Your California Privacy Rights"
-        }), (0, of.jsx)("p", {
-          children: "If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act (together, the \u201cCCPA\u201d), gives you the rights below. This section supplements the rest of this Privacy Policy."
-        }), (0, of.jsx)("p", {
-          children: "Personal Information We Collect: In the past 12 months we have collected the following categories of personal information, from you, from your device, and from the service providers listed in section 3.3, for the purposes described in sections 2 and 3:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Identifiers, such as your username, email address, user ID, IP address and device advertising identifiers."
-          }), (0, of.jsx)("li", {
-            children: "Internet or other electronic network activity information, such as pages visited, interactions with our website and ad interactions."
-          }), (0, of.jsx)("li", {
-            children: "Commercial information, such as your purchase history."
-          })]
-        }), (0, of.jsx)("p", {
-          children: "Sale and Sharing of Personal Information: Our advertising partners listed in section 3.3 may collect identifiers and internet or other electronic network activity information through cookies and similar technologies on our website to deliver and measure ads. This may be considered a \u201csale\u201d or \u201csharing\u201d of personal information under the CCPA."
-        }), (0, of.jsx)("p", {
-          children: "Under the CCPA, you have the right to:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Know: Request the categories and specific pieces of personal information we have collected about you, and how we use and disclose it."
-          }), (0, of.jsx)("li", {
-            children: "Delete: Request the deletion of personal information we have collected from you."
-          }), (0, of.jsx)("li", {
-            children: "Correct: Ask us to correct inaccurate personal information we hold about you."
-          }), (0, of.jsx)("li", {
-            children: "Opt Out of Sale or Sharing: Opt out of the sale or sharing of your personal information."
-          }), (0, of.jsx)("li", {
-            children: "Non-Discrimination: Exercise any of these rights without being treated differently by us."
-          })]
-        }), (0, of.jsxs)("p", {
-          children: ["To opt out of the sale or sharing of your personal information, use the \u201cDo Not Sell My Personal Information\u201d link shown to California visitors in the footer of our home page and at the top of this Privacy Policy, or email us at", " ", (0, of.jsx)("a", {
-            href: "mailto:privacy@bloxd.io",
-            children: "privacy@bloxd.io"
-          }), ". To exercise your other rights, contact us as described in section 8.3. You may also ask an authorized agent to make a request on your behalf; we may ask the agent for proof of your permission and ask you to verify your identity with us."]
-        })]
-      })
-    }
-
-    function Yf(ff) {
-      let {
-        section: tf
-      } = ff;
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsxs)("h3", {
-          children: [tf, " The AI Helper in the Code Editor"]
-        }), (0, of.jsx)("p", {
-          children: "The Code Editor\u2019s AI Helper answers questions about the code of games made in Bloxd.io. To answer, the AI is sent your question, your game\u2019s code, the recent messages in that chat, errors your game showed and the AI notes you kept. When the AI looks it up, it is also sent what is in your game: its blocks, your position, health and inventory, and the names and positions of players near you. Where this goes depends on the AI you use:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsxs)("li", {
-            children: ["Bot.xd: our game servers send them to OpenAI, a company in the United States, whose AI model answers, with a code made from your account ID that doesn\u2019t say who you are, so OpenAI can spot misuse. OpenAI doesn\u2019t train its AI on them and keeps them for up to 30 days to detect abuse, as its ", (0, of.jsx)("a", {
-              href: Uf.j,
-              children: "business privacy terms"
-            }), " say."]
-          }), (0, of.jsx)("li", {
-            children: "Super Bot.xd: our game servers send them to DeepSeek, a company in China, or to OVHcloud when Super Bot.xd runs on its models. We ask for your consent before you first use DeepSeek."
-          }), (0, of.jsxs)("li", {
-            children: ["ChatGPT: when Bot.xd isn\u2019t working on our website, or you turned the safety check off, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, of.jsx)("a", {
-              href: Uf.o,
-              children: "terms"
-            }), " and", " ", (0, of.jsx)("a", {
-              href: Uf.m,
-              children: "privacy policy"
-            }), " apply. If you paste its answer back, the code it puts in your files goes with your later questions as part of your files; its words don\u2019t, except to your own keys while their safety check is off. We count how many answers are pasted."]
-          }), (0, of.jsx)("li", {
-            children: "Your own API key: if you add a key from another AI company, your browser sends your questions straight to that company, and its terms and privacy policy apply. Your key is kept only in your browser."
-          })]
-        }), (0, of.jsxs)("p", {
-          children: ["Safety check: Bot.xd\u2019s and Super Bot.xd\u2019s questions, the code sent with them and their answers are also sent to Mistral AI, a company in France, whose moderation model checks them for harmful content. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. We ask for your consent before the first question it would check. If you say no, or turn it off later in the Code Editor\u2019s More options, nothing is sent to Mistral AI, and Bot.xd, Super Bot.xd and your keys with their safety check on can\u2019t be used. Mistral AI checks this data for us, and may also use it to detect misuse of its service, as its ", (0, of.jsx)("a", {
-            href: Uf.f,
-            children: "privacy policy"
-          }), " says. Where we ask for your consent, that consent is our basis for sending this data; otherwise our basis is providing the AI Helper you asked to use."]
-        }), (0, of.jsx)("p", {
-          children: "If you agree when asked, we keep what the AI was sent for each question, as listed above, and its answers, linked to your account or guest account, to improve the AI Helper. To do so, our staff read these chats, sometimes with the help of AI tools that run on AI models from Anthropic and OpenAI, companies in the United States, under these companies\u2019 business terms, which bar them from training their AI on what the tools read. Copies made while staff use AI tools might be kept for a limited time in those tools and by the AI provider, and might not be removed by a deletion request. To test changes to the AI Helper, staff may also send these questions again, with the code and chat before them, to OVHcloud\u2019s AI models. You can change your choice in the AI Helper\u2019s AI settings. To stop sending anything to DeepSeek or ChatGPT, stop using Super Bot.xd or ChatGPT; to Mistral AI, turn off the AI Helper safety check in More options."
-        }), (0, of.jsx)("p", {
-          children: "Data Retention: AI Helper chats you agreed to share are deleted after 30 days, apart from copies in staff AI tools (above)."
-        }), (0, of.jsx)("p", {
-          children: "Studio\u2019s AI overview: to write a game\u2019s overview, our game servers send OpenAI the game\u2019s analytics data, name, description, a summary of its World Code and its custom event names, with the same code made from your account ID, under the same terms as Bot.xd."
-        })]
-      })
-    }
-
-    function Af(ff) {
-      let {
-        section: tf
-      } = ff;
-      return (0, of.jsxs)(of.Fragment, {
-        children: [(0, of.jsx)("h4", {
-          children: "AI Helper"
-        }), (0, of.jsxs)("table", {
-          children: [(0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Service Provider"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Collect"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "What They Do"
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "OVHcloud"
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", tf, " describes"]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Runs the AI models that answer some Super Bot.xd questions, and that staff use to test changes to the AI Helper."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: Uf.j,
-                  children: "OpenAI"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", tf, " describes"]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Runs the AI model that answers Bot.xd and writes Studio\u2019s AI overviews."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: Uf.f,
-                  children: "Mistral AI"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["AI Helper questions, game code and answers, as section ", tf, " describes"]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Runs the safety check, with your consent."
-              })
-            })]
-          }), (0, of.jsxs)("tr", {
-            children: [(0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: (0, of.jsx)("a", {
-                  href: Uf.b,
-                  children: "DeepSeek"
-                })
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsxs)("p", {
-                children: ["AI Helper questions, game code and chats, as section ", tf, " describes"]
-              })
-            }), (0, of.jsx)("td", {
-              children: (0, of.jsx)("p", {
-                children: "Runs the AI model that answers Super Bot.xd questions."
-              })
-            })]
-          })]
-        })]
-      })
-    }
-
-    function Sf() {
-      const {
-        t: ff
-      } = (0, Lf.B)(), tf = !(0, Ef.shouldUseUkPrivacyPolicy)(), If = uf.e ? "2.7" : "2.5";
-      return (0, of.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, of.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: ff("homePage:privacyPolicy")
-        }), (0, of.jsx)("p", {
-          children: (0, of.jsxs)("em", {
-            children: ["Last updated: ", zf.j.toLocaleDateString()]
-          })
-        }), (0, of.jsx)("p", {
-          children: "This Privacy Policy outlines how Bloxd LTD collects, uses, and protects your information when you visit and interact with Bloxd.io. This document is intended to provide clarity on our practices and your rights concerning your data."
-        }), (0, of.jsx)("h2", {
-          children: "1. Who We Are"
-        }), (0, of.jsx)("p", {
-          children: "At Bloxd.io, we take your privacy\u2014and the privacy of your children\u2014very seriously. This Privacy Policy explains how we collect, use, and protect the information of both you and your child when you use our website. Our goal is to make sure you understand what information we collect, why we collect it, and how we keep it safe. We also want to ensure that you know your rights and how you can exercise them."
-        }), (0, of.jsx)("p", {
-          children: "Whether you\u2019re a parent, guardian, or player, this document is designed to provide you with clear and straightforward information about our privacy practices. We\u2019re committed to providing a safe and enjoyable environment for our younger players while respecting the privacy and concerns of parents and guardians."
-        }), (0, of.jsx)(wf, {
-          allowsPersonalizedAds: tf
-        }), uf.e && (0, of.jsxs)(of.Fragment, {
-          children: [(0, of.jsx)(lf, {}), (0, of.jsx)(Bf, {})]
-        }), (0, of.jsx)(Yf, {
-          section: If
-        }), (0, of.jsx)("h2", {
-          children: "3. Third-Party Data Use"
-        }), (0, of.jsx)("h3", {
-          children: "3.1 Scope of This Privacy Policy"
-        }), (0, of.jsxs)("p", {
-          children: ["This Privacy Policy applies only to the Bloxd.io game and its related services when accessed through the official Bloxd.io website or our mobile apps (such as those on iOS and Android).", " "]
-        }), (0, of.jsx)("p", {
-          children: "If you use Bloxd.io through a third-party platform or website, this Privacy Policy does not cover those environments. We recommend checking the privacy policies of those sites or platforms and making sure you understand how your data is used before engaging with them."
-        }), (0, of.jsx)("p", {
-          children: "We may also work with third-party services for some features in our game. These third parties have their own privacy policies, which apply in addition to ours. We encourage you to review those policies as well."
-        }), (0, of.jsx)("h3", {
-          children: "3.2 Advertisers"
-        }), (0, of.jsx)("p", {
-          children: "Bloxd.io displays ads from selected partners. On our website, ads are managed and delivered by our web advertising partners; within our mobile apps (available on iOS and Android), ads are delivered through Google AdMob."
-        }), tf && (0, of.jsx)("p", {
-          children: "With your consent, we may display personalized ads tailored to your interests based on information such as your browsing history, device information, your device\u2019s advertising identifier, and your interactions with our site and apps. Where you do not provide consent, you will only be shown non-personalized ads."
-        }), !tf && (0, of.jsx)("p", {
-          children: "These ads are non-personalized, meaning they are not based on your personal data or browsing behavior, but rather on general context. We do not collect personal data from children under 13 for advertising purposes."
-        }), (0, of.jsx)("p", {
-          children: "Where the EU or UK General Data Protection Regulation (GDPR) applies, our website asks for your advertising and cookie choices through a consent prompt registered with the IAB Transparency and Consent Framework when you first visit. You can review, change or withdraw your consent at any time through the consent settings link shown in the footer of our home page and at the top of this Privacy Policy, or by contacting us. Withdrawing consent does not affect processing carried out before you withdrew it."
-        }), (0, of.jsx)(Jf, {
-          allowsPersonalizedAds: tf
-        }), (0, of.jsx)(Af, {
-          section: If
-        }), (0, of.jsx)("h3", {
-          children: "3.4 YouTube API Services"
-        }), (0, of.jsxs)("p", {
-          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, of.jsx)("a", {
-            href: "https://www.youtube.com/t/terms",
-            children: "YouTube Terms of Service"
-          }), "."]
-        }), (0, of.jsxs)("p", {
-          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, of.jsx)("a", {
-            href: "http://www.google.com/policies/privacy",
-            children: "http://www.google.com/policies/privacy"
-          }), "."]
-        }), (0, of.jsx)("p", {
-          children: "We only retrieve publicly available YouTube data: video titles, thumbnails, publish dates, view and live viewer counts and live status, and the channel ID for a YouTube handle a creator adds to their profile. We do not ask you to sign in with YouTube or Google for these features, and we do not access your YouTube account. Creators can remove their linked YouTube handle from their profile, or contact us to remove it, at any time; this deletes the stored channel ID straight away, and deleting an account removes it too."
-        }), (0, of.jsx)(Cf, {
-          allowsPersonalizedAds: tf
-        }), (0, of.jsx)("h2", {
-          children: "5. Security Measures"
-        }), (0, of.jsx)("p", {
-          children: "We take the security of your data seriously. We implement various measures to ensure your personal information is protected and manage it according to applicable data protection laws."
-        }), (0, of.jsx)("h3", {
-          children: "5.1 Technologies and Procedures"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "We use encryption\xa0and other security technologies to safeguard your personal information during transmission and storage."
-          }), (0, of.jsx)("li", {
-            children: "Our servers are hosted by trusted partners who apply high security standards to protect the data we store."
-          }), (0, of.jsx)("li", {
-            children: "We regularly monitor our systems for potential vulnerabilities and use firewalls and anti-virus software to prevent unauthorized access."
-          })]
-        }), (0, of.jsx)("h3", {
-          children: "5.2 Staff Training and Compliance"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "Our team is trained to manage your data securely and in accordance with data protection laws like GDPR\xa0and COPPA."
-          }), (0, of.jsx)("li", {
-            children: "Internal procedures are in place to ensure that only authorized personnel can access sensitive data."
-          })]
-        }), (0, of.jsx)("h3", {
-          children: "5.3 Data Breach Notification"
-        }), (0, of.jsx)("p", {
-          children: "In the unlikely event of a data breach that affects your personal information:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "We will promptly notify\xa0affected users, as required by law."
-          }), (0, of.jsx)("li", {
-            children: "The notification will include:"
-          })]
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsx)("li", {
-            children: "What data was compromised."
-          }), (0, of.jsx)("li", {
-            children: "The steps we are taking to resolve the issue and protect your data."
-          }), (0, of.jsx)("li", {
-            children: "Recommendations for what you can do to protect yourself (e.g., change passwords)."
-          })]
-        }), (0, of.jsx)("p", {
-          children: "We take all necessary steps to ensure that breaches are addressed swiftly to minimize any potential harm."
-        }), (0, of.jsx)("h2", {
-          children: "6. International Data Transfers"
-        }), (0, of.jsxs)("p", {
-          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", uf.e && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States. What our staff's AI tools read from recordings goes to Anthropic and OpenAI, companies in the United States (section 2.5).", " ", "The AI Helper sends data to France, China and the United States, and ChatGPT, Studio\u2019s AI overview and our staff\u2019s AI tools reading shared AI Helper chats to the United States, as section ", If, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
-        }), (0, of.jsx)("h2", {
-          children: "7. Data Retention"
-        }), (0, of.jsx)("p", {
-          children: "We retain your data only for as long as necessary to fulfil the purposes outlined in this policy:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsxs)("li", {
-            children: ["Technical and Usage Data:\xa0Retained for ", bf, " months after your last visit to the site or until you request removal and the removal is verified."]
-          }), (0, of.jsx)("li", {
-            children: "Personal Data for Registered players and players who buy without logging in:\xa0Retained for as long as the account is active. Upon request for account deletion, data will be removed promptly, typically within 30 days after the request is processed."
-          }), (0, of.jsx)("li", {
-            children: "Contact Information:\xa0Retained for three months after the query is resolved or closed. If personal data from children is collected, it will be deleted as soon as possible."
-          }), (0, of.jsx)("li", {
-            children: "Cookies:\xa0Cookies are retained for varying periods, depending on their purpose. Functional cookies are typically retained for as long as they are needed to operate the site, while analytical cookies may be retained for a shorter period to analyze site performance."
-          }), (0, of.jsx)("li", {
-            children: "YouTube API Data:\xa0Public video metadata retrieved from YouTube API Services is refreshed every hour and is never kept for more than 24 hours. Creator-linked YouTube handles and channel IDs are retained while the link remains on the account and deleted as soon as it is removed."
-          }), uf.e && (0, of.jsxs)(of.Fragment, {
-            children: [(0, of.jsx)("li", {
-              children: "Session Recordings:\xa0Retained for 90 days after each recording, or up to one year if kept to fix a bug (section 2.5)."
-            }), (0, of.jsx)("li", {
-              children: "Shared Network Details:\xa0Retained for 90 days after each visit (section 2.5)."
-            }), (0, of.jsx)("li", {
-              children: "Staff Analytics Tool:\xa0staff notes on a recording are deleted with it; the log of what staff viewed is kept for one year; saved charts are reviewed every year and deleted once unused for a year, and their results are refreshed or deleted within 7 days; staff accounts are deleted within 30 days of a staff member leaving (section 2.6). The tool\u2019s backups, which hold copies of all of these, are kept for 30 days."
-            })]
-          }), (0, of.jsxs)("li", {
-            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", uf.e && " (section 2.7)", "."]
-          })]
-        }), (0, of.jsx)("p", {
-          children: "If we collect personal data beyond what is outlined above, we will remove it as soon as possible once it is no longer needed."
-        }), (0, of.jsx)(Qf, {}), (0, of.jsx)("h2", {
-          children: "9. Contact Us"
-        }), (0, of.jsx)("p", {
-          children: "Got questions or concerns? We\u2019re here to help. Reach out to us at:"
-        }), (0, of.jsxs)("ul", {
-          children: [(0, of.jsxs)("li", {
-            children: ["Email: ", (0, of.jsx)("a", {
-              href: "mailto:privacy@bloxd.io",
-              children: "privacy@bloxd.io"
-            })]
-          }), (0, of.jsx)("li", {
-            children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-          })]
-        }), (0, of.jsx)("h2", {
-          children: "10. Updates to This Policy"
-        }), (0, of.jsx)("p", {
-          children: "We may update this policy occasionally to reflect changes in our practices or the law. When we do, we\u2019ll update the \u201cLast updated\u201d date at the top. Please check back occasionally to stay informed."
-        })]
-      })
-    }
-
-    function Vf() {
-      const {
-        adMobPrivacyOptionsRequired: ff
-      } = (0, sf.m)(["adMobPrivacyOptionsRequired"]);
-      if (!ff) return null;
-      return (0, of.jsx)(af.i, {
-        className: "PrivacyChoicesButton",
-        onClick: () => {
-          (async () => {
-            try {
-              await Df.appBridge.request("ads.showPrivacyOptions", {})
-            } catch (ff) {
-              console.error("Failed to open AdMob privacy options:", ff)
+        t: Rx
+      } = (0, Tx.J)(), tx = rx.i[Hx], [Ax, bx] = (0, ox.useState)((() => Date.now() >= tx.endsAt.getTime())), [Qx, nx] = (0, ox.useState)("overall"), wx = function(xx, Ex) {
+        const {
+          userContext: Hx,
+          isUserContextUpdating: Kx
+        } = (0, Yx.c)(), rx = `${xx}:${Ex}`, [vx, Bx] = (0, ox.useState)({
+          requestKey: rx,
+          leaderboard: {
+            status: "loading"
+          }
+        });
+        return (0, ox.useEffect)((() => {
+          if (Kx) return;
+          let vx, ox = !1;
+          const cx = async () => {
+            if ("visible" === document.visibilityState) try {
+              const Kx = await fx.d.getGameEventLeaderboard(Hx, {
+                event: xx,
+                scope: Ex
+              });
+              ox || Bx({
+                requestKey: rx,
+                leaderboard: {
+                  status: "loaded",
+                  leaderboard: Kx
+                }
+              })
+            } catch {
+              ox || Bx((xx => xx.requestKey === rx && "loaded" === xx.leaderboard.status ? xx : {
+                requestKey: rx,
+                leaderboard: {
+                  status: "unavailable"
+                }
+              }))
             }
-          })()
-        },
-        children: "Manage Privacy Choices"
+            ox || (vx = setTimeout(cx, dx))
+          };
+          return cx(), () => {
+            ox = !0, clearTimeout(vx)
+          }
+        }), [xx, Ex, rx, Hx, Kx]), vx.requestKey === rx ? vx.leaderboard : {
+          status: "loading"
+        }
+      }(Hx, Qx), Dx = function(xx) {
+        const Ex = (0, ox.useRef)(null),
+          Hx = (0, ox.useRef)(0),
+          Kx = (0, ox.useRef)(),
+          [rx, vx] = (0, ox.useState)({});
+        return (0, ox.useEffect)((() => {
+          const rx = null === xx || void 0 === xx ? void 0 : xx.entries;
+          if (!rx) return;
+          const Bx = new Map(rx.map((xx => [xx.player.name, xx.value]))),
+            ox = Ex.current;
+          if (Ex.current = Bx, null === ox) return;
+          const fx = {};
+          for (const [xx, Ex] of Bx) {
+            const Kx = ox.get(xx);
+            void 0 !== Kx && Ex > Kx && (fx[xx] = {
+              amount: Ex - Kx,
+              key: Hx.current++
+            })
+          }
+          0 !== Object.keys(fx).length && (vx(fx), clearTimeout(Kx.current), Kx.current = setTimeout((() => {
+            vx({})
+          }), Gx))
+        }), [xx]), (0, ox.useEffect)((() => () => {
+          clearTimeout(Kx.current)
+        }), []), rx
+      }("loaded" === wx.status ? wx.leaderboard : null), Fx = function(xx) {
+        const [Ex, Hx] = (0, ox.useState)(null), Kx = "loaded" === xx.status ? xx.leaderboard.goalProgress : void 0;
+        return (0, ox.useEffect)((() => {
+          Kx && Hx(Kx)
+        }), [Kx]), Ex
+      }(wx), Xx = px.g[`profileEffect_${tx.prizePack}`], qx = Xx ? null : (0, cx.e)(tx.prizePack);
+      if (Ax) return null;
+      const gx = "loaded" === wx.status ? wx.leaderboard : null,
+        Vx = null !== (Ex = null === gx || void 0 === gx ? void 0 : gx.entries) && void 0 !== Ex ? Ex : null,
+        Ix = null !== gx && void 0 !== gx && gx.own && null !== Vx && !Vx.some((xx => xx.isOwn)) ? gx.own : null;
+      return (0, Sx.jsx)("section", {
+        className: Bx()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: vx
+        }),
+        children: (0, Sx.jsxs)(Kx.b, {
+          level: 3,
+          size: "medium",
+          className: "GameEventPanelCard",
+          children: [(0, Sx.jsxs)("div", {
+            className: "GameEventPanelInfo",
+            children: [(0, Sx.jsxs)("div", {
+              className: "GameEventPanelStatus",
+              children: [(0, Sx.jsxs)("span", {
+                className: "GameEventPanelLive",
+                children: [(0, Sx.jsx)("span", {
+                  className: "GameEventPanelLiveDot"
+                }), Rx("gameEvents:live")]
+              }), (0, Sx.jsxs)("span", {
+                className: "GameEventPanelEndsIn",
+                children: [Rx("gameEvents:endsIn"), (0, Sx.jsx)(Zx.d, {
+                  toTime: tx.endsAt,
+                  onReachEndOfCountdown: () => {
+                    bx(!0)
+                  }
+                })]
+              })]
+            }), (0, Sx.jsx)("h2", {
+              className: "GameEventPanelTitle",
+              children: Rx(tx.titleKey)
+            }), tx.descriptionKey && (0, Sx.jsx)("p", {
+              className: "GameEventPanelDescription",
+              children: Rx(tx.descriptionKey)
+            }), (0, Sx.jsxs)("div", {
+              className: "GameEventPanelPrize",
+              children: [(0, Sx.jsxs)("div", {
+                className: "GameEventPanelPrizeSummary",
+                children: [(Xx || qx) && (0, Sx.jsxs)("div", {
+                  className: "GameEventPanelPrizePreview",
+                  children: [Xx && (0, Sx.jsx)(Xx, {}), qx && (0, Sx.jsx)("img", {
+                    className: "GameEventPanelPrizeImage",
+                    src: qx,
+                    alt: ""
+                  })]
+                }), (0, Sx.jsxs)("div", {
+                  className: "GameEventPanelPrizeText",
+                  children: [(0, Sx.jsx)("div", {
+                    className: "GameEventPanelPrizeLabel",
+                    children: Rx("gameEvents:prize")
+                  }), (0, Sx.jsx)("div", {
+                    className: "GameEventPanelPrizeName",
+                    children: Rx(tx.prizeNameKey)
+                  })]
+                })]
+              }), (0, Sx.jsx)(ax, {
+                event: tx,
+                progress: Fx
+              })]
+            })]
+          }), (0, Sx.jsxs)("div", {
+            className: "GameEventPanelLeaderboard",
+            children: [(0, Sx.jsxs)("div", {
+              className: "GameEventPanelLeaderboardHeader",
+              children: [(0, Sx.jsx)("h3", {
+                className: "GameEventPanelLeaderboardTitle",
+                children: Rx(tx.leaderboard.titleKey)
+              }), (0, Sx.jsx)(jx.d, {
+                ariaLabel: Rx("gameEvents:leaderboardScope"),
+                options: rx.e.map((xx => ({
+                  value: xx,
+                  label: Rx(`gameEvents:${xx}Scope`)
+                }))),
+                value: Qx,
+                onChange: nx
+              })]
+            }), "loading" === wx.status && (0, Sx.jsx)("div", {
+              className: "GameEventPanelLeaderboardLoader AnimFadeIn",
+              children: (0, Sx.jsx)(hx.d, {})
+            }), ("unavailable" === wx.status || "loaded" === wx.status && null === Vx) && (0, Sx.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: Rx("gameEvents:leaderboardUnavailable")
+            }), null !== Vx && 0 === Vx.length && (0, Sx.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: Rx("friends" === Qx ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== Vx && Vx.length > 0 && (0, Sx.jsx)("ol", {
+              className: "GameEventPanelRows",
+              children: Vx.map((xx => {
+                const Ex = Dx[xx.player.name];
+                return (0, Sx.jsxs)("li", {
+                  className: Bx()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: xx.isOwn,
+                    GameEventPanelRowTop: xx.rank <= 3
+                  }),
+                  children: [(0, Sx.jsxs)("span", {
+                    className: "GameEventPanelRank",
+                    children: ["#", xx.rank]
+                  }), (0, Sx.jsx)("div", {
+                    className: "GameEventPanelPlayer",
+                    children: (0, Sx.jsx)(Px.d, {
+                      playerSocialPreview: {
+                        ...xx.player,
+                        location: {
+                          status: "offline"
+                        }
+                      },
+                      showLocation: !1
+                    })
+                  }), void 0 !== Ex && (0, Sx.jsxs)("span", {
+                    className: "GameEventPanelGain",
+                    children: ["+", Ex.amount.toLocaleString()]
+                  }, Ex.key), (0, Sx.jsx)("span", {
+                    className: "GameEventPanelScore",
+                    children: xx.value.toLocaleString()
+                  })]
+                }, xx.player.name)
+              }))
+            }), Ix && (0, Sx.jsxs)("div", {
+              className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
+              children: [(0, Sx.jsxs)("span", {
+                className: "GameEventPanelRank",
+                children: ["#", Ix.rank.toLocaleString()]
+              }), (0, Sx.jsx)("span", {
+                className: "GameEventPanelPlayer",
+                children: Rx("gameEvents:yourPlace")
+              }), (0, Sx.jsx)("span", {
+                className: "GameEventPanelScore",
+                children: Ix.value.toLocaleString()
+              })]
+            })]
+          }), ux]
+        })
       })
     }
 
-    function jf() {
-      return (0, ef.useEffect)((() => {
-        const ff = window.location.hash.slice(1);
-        var tf;
-        "" !== ff && (null === (tf = document.getElementById(ff)) || void 0 === tf || tf.scrollIntoView())
-      }), []), (0, of.jsxs)(of.Fragment, {
-        children: [(0, nf.isDiscordClient)() && (0, of.jsx)(of.Fragment, {
-          children: (0, of.jsx)(af.i, {
-            className: "PrivacyChoicesButton",
-            onClick: () => {
-              (0, df.r)()
-            },
-            children: "Adjust Discord Privacy Choices"
-          })
-        }), (0, of.jsx)(Vf, {}), (0, of.jsx)(Xf.c, {
-          className: "PrivacyPolicyLinks"
-        }), (0, of.jsx)(Sf, {})]
+    function ax(xx) {
+      let {
+        event: Ex,
+        progress: Hx
+      } = xx;
+      const {
+        t: Kx
+      } = (0, Tx.J)(), rx = null !== Hx && Ex.prizeGoals.some(((xx, Ex) => Hx[Ex] >= xx.target));
+      let vx = 1 === Ex.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return rx && (vx = "gameEvents:prizeEarned"), (0, Sx.jsxs)("div", {
+        className: "GameEventPanelGoals",
+        children: [(0, Sx.jsx)("div", {
+          className: "GameEventPanelGoalsHeading",
+          children: Kx(vx)
+        }), (0, Sx.jsx)("div", {
+          className: "GameEventPanelGoalRow",
+          children: Ex.prizeGoals.map(((xx, Ex) => {
+            const rx = null === Hx ? null : Math.min(Hx[Ex], xx.target);
+            return (0, Sx.jsxs)(ox.Fragment, {
+              children: [Ex > 0 && (0, Sx.jsx)("div", {
+                className: "GameEventPanelGoalsOr",
+                children: Kx("gameEvents:goalsOr")
+              }), (0, Sx.jsxs)("div", {
+                className: Bx()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: rx === xx.target
+                }),
+                children: [(0, Sx.jsx)("span", {
+                  className: "GameEventPanelGoalLabel",
+                  children: Kx(xx.labelKey)
+                }), (0, Sx.jsxs)("div", {
+                  className: "GameEventPanelGoalBar",
+                  children: [(0, Sx.jsx)("div", {
+                    className: "GameEventPanelGoalBarFill",
+                    style: {
+                      width: (null !== rx && void 0 !== rx ? rx : 0) / xx.target * 100 + "%"
+                    }
+                  }), null !== rx && (0, Sx.jsxs)("span", {
+                    className: "GameEventPanelGoalCount",
+                    children: [rx.toLocaleString(), " / ", xx.target.toLocaleString()]
+                  })]
+                })]
+              })]
+            }, xx.board)
+          }))
+        })]
       })
     }
+  },
+  40171: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => lE
+    });
+    var Kx = Hx(1475),
+      rx = Hx(452),
+      vx = Hx(4761),
+      Bx = Hx(4718),
+      ox = Hx(4775),
+      fx = Hx(6012),
+      cx = Hx(1391),
+      Tx = Hx(42),
+      px = Hx(2185),
+      hx = Hx(1670),
+      Px = Hx(1772),
+      Zx = Hx(1311),
+      jx = Hx.n(Zx),
+      Yx = Hx(2105),
+      Sx = Hx(76),
+      dx = Hx(89),
+      Gx = Hx(2855),
+      ux = Hx(136),
+      ax = Hx(1957),
+      Rx = Hx(1326),
+      tx = Hx(5873),
+      Ax = Hx(6449),
+      bx = Hx(4338),
+      Qx = Hx(2395),
+      nx = Hx(5991),
+      wx = Hx(40180),
+      Dx = Hx(1873),
+      Fx = Hx(1935),
+      Xx = Hx(1287),
+      qx = Hx(1190),
+      gx = Hx(5980),
+      Vx = Hx(1482);
+
+    function Ix(xx) {
+      let {
+        gameNameWithVariation: Ex
+      } = xx;
+      const Hx = (0, Dx.w)(Ex),
+        [Kx, rx] = (0, Sx.useState)(null);
+      if ((0, Sx.useEffect)((() => {
+          if (!Hx) return;
+          let xx = !0;
+          return (0, Fx.k)(Hx).then((Ex => {
+            xx && rx(Ex)
+          })).catch((xx => {
+            console.error(`Failed to load the page copy for ${Hx.name}`, xx)
+          })), () => {
+            xx = !1
+          }
+        }), [Hx]), !Hx || !Kx || Kx.name !== Hx.name) return null;
+      const vx = (0, Fx.i)(Kx),
+        Bx = new Set((0, Xx.c)((0, qx.o)()).map((xx => (0, Dx.p)(xx)))),
+        ox = Kx.similarGames.filter((xx => Bx.has((0, Dx.p)(xx))));
+      return (0, Vx.jsx)("div", {
+        className: "GamePageContent",
+        children: (0, Vx.jsxs)("div", {
+          className: "GamePageContentColumns",
+          children: [(0, Vx.jsxs)("section", {
+            className: "GamePageContentSection",
+            children: [(0, Vx.jsx)("h2", {
+              children: vx.whatIs
+            }), Kx.whatIs.map((xx => (0, Vx.jsx)("p", {
+              children: xx
+            }, xx)))]
+          }), (0, Vx.jsxs)("section", {
+            className: "GamePageContentSection",
+            children: [(0, Vx.jsx)("h2", {
+              children: vx.howToPlay
+            }), Kx.howToPlay.map((xx => (0, Vx.jsx)("p", {
+              children: xx
+            }, xx)))]
+          }), (0, Vx.jsxs)("section", {
+            className: "GamePageContentSection",
+            children: [(0, Vx.jsx)("h2", {
+              children: vx.features
+            }), (0, Vx.jsx)("ul", {
+              children: Kx.features.map((xx => (0, Vx.jsx)("li", {
+                children: xx
+              }, xx)))
+            })]
+          }), (0, Vx.jsxs)("aside", {
+            className: "GamePageContentSection",
+            children: [(0, Vx.jsx)("h2", {
+              children: vx.tips
+            }), (0, Vx.jsx)("ul", {
+              children: Kx.tips.map((xx => (0, Vx.jsx)("li", {
+                children: xx
+              }, xx)))
+            })]
+          }), (0, Vx.jsxs)("section", {
+            className: "GamePageContentSection GamePageContentFaq",
+            children: [(0, Vx.jsx)("h2", {
+              children: vx.faq
+            }), Kx.faq.map((xx => {
+              let {
+                question: Ex,
+                answer: Hx
+              } = xx;
+              return (0, Vx.jsxs)("div", {
+                className: "GamePageContentFaqItem",
+                children: [(0, Vx.jsx)("h3", {
+                  children: Ex
+                }), (0, Vx.jsx)("p", {
+                  children: Hx
+                })]
+              }, Ex)
+            }))]
+          }), ox.length > 0 && (0, Vx.jsxs)("nav", {
+            className: "GamePageContentSection GamePageContentSimilarGamesSection",
+            children: [(0, Vx.jsx)("h2", {
+              children: vx.similarGames
+            }), (0, Vx.jsx)("ul", {
+              className: "GamePageContentSimilarGames",
+              children: ox.map((xx => (0, Vx.jsx)("li", {
+                children: (0, Vx.jsx)(gx.d, {
+                  source: {
+                    type: "game",
+                    gameNameWithVariation: xx
+                  },
+                  entrySource: "other",
+                  gameWidth: "100%",
+                  useLongRatio: !0
+                })
+              }, xx)))
+            })]
+          })]
+        })
+      })
+    }
+    var lx = Hx(1781),
+      yx = Hx(1700),
+      Ux = Hx(113),
+      kx = Hx(1834),
+      Mx = Hx(1331),
+      Jx = Hx(37576),
+      ex = Hx(2041),
+      mx = Hx(1857),
+      Lx = Hx(1845),
+      Ox = Hx(1953),
+      Wx = Hx(1798),
+      ix = Hx(1662),
+      zx = Hx(2824),
+      Nx = Hx(4559),
+      Cx = Hx(751),
+      sx = Hx(742),
+      xE = Hx(468),
+      EE = Hx(1273),
+      HE = Hx(1870),
+      KE = Hx(1153),
+      rE = Hx(1149),
+      vE = Hx(25),
+      BE = Hx(4235),
+      oE = Hx(139),
+      fE = Hx(4211),
+      cE = Hx(444),
+      TE = Hx(8882),
+      pE = Hx(2764),
+      hE = Hx(1505);
+
+    function PE(xx) {
+      let {
+        preview: Ex,
+        isBroken: Hx
+      } = xx;
+      const Kx = null === Ex ? null : (0, Bx.g)(Ex, "small"),
+        rx = (0, vx.g)(null !== Kx && void 0 !== Kx ? Kx : Bx.o);
+      return null === Ex ? (0, Vx.jsx)("div", {
+        className: jx()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
+          FeaturedGamesPopupSlotThumbnailBroken: Hx
+        }),
+        children: (0, Vx.jsx)(yx.c, {
+          name: Hx ? "triangle-exclamation" : "star"
+        })
+      }) : (0, Vx.jsx)("div", {
+        className: jx()("FeaturedGamesPopupSlotThumbnail", fx.f),
+        style: (0, fx.d)(rx),
+        role: "img",
+        "aria-label": Ex.name,
+        children: (0, Vx.jsx)(fx.b, {
+          image: rx
+        })
+      })
+    }
+
+    function ZE(xx) {
+      let {
+        schematicId: Ex,
+        gameName: Hx
+      } = xx;
+      const {
+        userContext: Kx
+      } = (0, Rx.c)(), vx = (0, pE.b)(), [Bx, ox] = (0, Sx.useState)(null), [fx, cx] = (0, Sx.useState)(null), [Tx, px] = (0, Sx.useState)(!1), hx = (0, Sx.useCallback)((() => {
+        cx(null), kx.d.getFeaturedGames(Kx).then((xx => {
+          vx.current && ox(xx.slots)
+        })).catch((xx => {
+          console.error("Failed to get featured games", xx), vx.current && cx("Failed to load featured games")
+        }))
+      }), [Kx, vx]);
+      (0, Sx.useEffect)((() => {
+        hx()
+      }), [hx]);
+      const Zx = (xx, Ex) => {
+        Tx || (px(!0), kx.d.setFeaturedGame(Kx, xx, Ex).then((() => {
+          vx.current && hx()
+        })).catch((xx => {
+          console.error("Failed to set featured game", xx), vx.current && cx("Failed to update the featured slot")
+        })).finally((() => {
+          vx.current && px(!1)
+        })))
+      };
+      return (0, Vx.jsxs)("div", {
+        className: "FeaturedGamesPopupBody",
+        children: [(0, Vx.jsx)(hE.e, {
+          role: "heading",
+          "aria-level": 1,
+          children: "Featured Games"
+        }), !Bx && !fx && (0, Vx.jsx)("div", {
+          className: "FeaturedGamesPopupLoader",
+          children: (0, Vx.jsx)(lx.d, {})
+        }), fx && (0, Vx.jsx)("div", {
+          className: "FeaturedGamesPopupError",
+          children: fx
+        }), Bx && (0, Vx.jsxs)(Vx.Fragment, {
+          children: [(0, Vx.jsx)("div", {
+            className: "FeaturedGamesPopupSlots",
+            children: Bx.map((xx => {
+              const Hx = xx.schematicId === Ex,
+                Kx = null === xx.schematicId,
+                {
+                  categoryGroup: vx
+                } = rx.O[xx.slotId];
+              return (0, Vx.jsxs)("div", {
+                className: "FeaturedGamesPopupSlot",
+                children: [(0, Vx.jsx)(PE, {
+                  preview: xx.preview,
+                  isBroken: !Kx
+                }), (0, Vx.jsxs)("div", {
+                  className: "FeaturedGamesPopupSlotText",
+                  children: [(0, Vx.jsxs)("div", {
+                    className: "FeaturedGamesPopupSlotLabel",
+                    children: [(0, rx.kb)(vx), " \xb7 position", " ", (0, rx.S)(xx.slotId, rx.Pb) + 1, " of", " ", (0, rx.Nb)(vx, rx.Pb)]
+                  }), Kx && (0, Vx.jsx)("div", {
+                    className: "FeaturedGamesPopupSlotEmpty",
+                    children: "Empty"
+                  }), !Kx && null !== xx.preview && (0, Vx.jsx)("div", {
+                    className: "FeaturedGamesPopupSlotGame",
+                    children: xx.preview.name
+                  }), !Kx && null === xx.preview && (0, Vx.jsxs)("div", {
+                    className: "FeaturedGamesPopupSlotMissing",
+                    children: [(0, Vx.jsx)(yx.c, {
+                      name: "triangle-exclamation"
+                    }), " Pinned game is no longer published"]
+                  })]
+                }), (0, Vx.jsxs)("div", {
+                  className: "FeaturedGamesPopupSlotActions",
+                  children: [Kx && (0, Vx.jsxs)(Px.u, {
+                    className: "FeaturedGamesPopupSlotButton",
+                    onClick: () => {
+                      Zx(xx.slotId, Ex)
+                    },
+                    disabled: Tx,
+                    children: [(0, Vx.jsx)(yx.c, {
+                      name: "star"
+                    }), " Feature here"]
+                  }), !Kx && !Hx && (0, Vx.jsxs)(Px.ab, {
+                    className: "FeaturedGamesPopupSlotButton",
+                    onClick: () => {
+                      Zx(xx.slotId, Ex)
+                    },
+                    disabled: Tx,
+                    children: [(0, Vx.jsx)(yx.c, {
+                      name: "star"
+                    }), " Replace"]
+                  }), !Kx && (0, Vx.jsxs)(Px.W, {
+                    className: "FeaturedGamesPopupSlotButton",
+                    onClick: () => {
+                      Zx(xx.slotId, null)
+                    },
+                    disabled: Tx,
+                    children: [(0, Vx.jsx)(yx.c, {
+                      name: "xmark"
+                    }), " Clear"]
+                  })]
+                })]
+              }, xx.slotId)
+            }))
+          }), (0, Vx.jsx)("p", {
+            className: "FeaturedGamesPopupHint",
+            children: "A game leaves its slot once it ranks higher on its own."
+          })]
+        })]
+      })
+    }
+    var jE = Hx(6708),
+      YE = Hx(6489),
+      SE = Hx(5896);
+    const dE = 8,
+      GE = 12;
+
+    function uE(xx) {
+      let {
+        customLobbies: Ex,
+        favouriteLobbies: Hx,
+        toggleLikeLobby: Kx,
+        showReport: rx
+      } = xx;
+      const [vx, Bx] = (0, Sx.useState)(dE);
+      return (0, Sx.useEffect)((() => {
+        if (vx >= Ex.length) return;
+        let xx = !0;
+        return (0, SE.d)().then((() => {
+          xx && Bx(vx + GE)
+        })), () => {
+          xx = !1
+        }
+      }), [vx, Ex.length]), (0, Vx.jsx)(Vx.Fragment, {
+        children: Ex.slice(0, vx).map((xx => (0, Vx.jsx)(YE.f, {
+          customLobby: xx,
+          favouriteLobbies: Hx,
+          toggleLikeLobby: Kx,
+          showReport: rx
+        }, xx.name)))
+      })
+    }
+    var aE = Hx(6494),
+      RE = Hx(6512),
+      tE = Hx(6467),
+      AE = Hx(6048),
+      bE = Hx(6646),
+      QE = Hx(2847),
+      nE = Hx(2003);
+    var wE = Hx(11695);
+    var DE = Hx(420);
+    const FE = {
+      skyblock: [Hx(40183).b]
+    };
+    var XE = Hx(735);
+    const qE = {
+      listedVariations: null,
+      backgroundImage: Bx.o,
+      badges: [],
+      category: null,
+      title: null,
+      variationTitle: null,
+      description: null,
+      ownerSocialPreviewWithoutLocation: null,
+      ccu: null,
+      favourites: null,
+      isFavourite: null,
+      useRejoinLastLobbyButton: null,
+      showWorldsInsteadOfCustomLobbies: null,
+      canCreateCustomLobbies: null,
+      countdownInformation: null
+    };
+
+    function gE(xx, Ex) {
+      const Hx = oE.l[xx.schematicId];
+      return {
+        listedVariations: [],
+        backgroundImage: (0, Bx.g)(xx, "large"),
+        badges: [],
+        category: xx.gameCategory,
+        title: void 0 !== (null === Hx || void 0 === Hx ? void 0 : Hx.title) ? Ex(Hx.title) : xx.name,
+        variationTitle: null,
+        description: void 0 !== (null === Hx || void 0 === Hx ? void 0 : Hx.description) ? Ex(Hx.description) : xx.description,
+        ownerSocialPreviewWithoutLocation: "owner" in xx ? xx.owner : null,
+        ccu: xx.ccu,
+        favourites: xx.favourites,
+        isFavourite: null,
+        useRejoinLastLobbyButton: "persistWorld" in xx ? xx.persistWorld : null,
+        showWorldsInsteadOfCustomLobbies: !1,
+        canCreateCustomLobbies: !0,
+        countdownInformation: null
+      }
+    }
+
+    function VE(xx) {
+      var Ex, Hx, Kx;
+      return null !== (Ex = null !== (Hx = (0, DE.n)() ? function(xx) {
+        for (const [Ex, Hx] of Object.entries(FE)) {
+          const Kx = [Ex, ...Hx.map((xx => (0, xE.Rb)(Ex, xx)))];
+          if (Kx.includes(xx)) return Kx
+        }
+        return null
+      }(xx) : null) && void 0 !== Hx ? Hx : null === (Kx = oE.d[xx]) || void 0 === Kx ? void 0 : Kx.listedVariations) && void 0 !== Ex ? Ex : null
+    }
+    const IE = (0, fE.c)() ? (0, Sx.lazy)((() => Promise.all([Hx.e(288), Hx.e(318), Hx.e(287), Hx.e(299), Hx.e(270)]).then((() => Hx(53027))))) : null;
+
+    function lE() {
+      const {
+        gameNameWithVariation: xx
+      } = (0, mx.w)();
+      if ((0, Sx.useEffect)(AE.q, []), xx && (0, Cx.t)(xx)) return (0, Vx.jsx)(yE, {
+        urlId: xx
+      }, xx);
+      const Ex = xx && (0, sx.l)(xx) ? xx : "firstParty";
+      return (0, Vx.jsx)(kE, {}, Ex)
+    }
+
+    function yE(xx) {
+      let {
+        urlId: Ex
+      } = xx;
+      const {
+        t: Hx
+      } = (0, cx.J)(), {
+        userContext: Kx,
+        isUserContextUpdating: rx
+      } = (0, Rx.c)(), vx = (0, Sx.useMemo)((() => (0, ex.i)(Ex)), [Ex]);
+      (0, Sx.useMemo)((() => {
+        if (null === vx) return;
+        const xx = Mx.userContextManager.peekCurrentUserContext();
+        (null !== xx ? kx.d.getGame(xx, vx.schematicId) : Mx.userContextManager.getCurrentUserContext().then((xx => kx.d.getGame(xx, vx.schematicId)))).catch((xx => {
+          null === (0, kx.k)(xx) && console.error(`Failed to get the custom game ${vx.schematicId}`, xx), (0, ex.f)(Ex)
+        }))
+      }), [vx, Ex]);
+      const [Bx, ox] = (0, Sx.useState)(null), fx = (0, Jx.c)();
+      (0, Sx.useEffect)((() => {
+        if (null !== vx || rx) return;
+        let xx = !0;
+        return kx.d.getGameByUrlId(Kx, Ex).then((Kx => {
+          xx && (Kx.takenDown ? UE(Hx, Kx) : ox({
+            urlId: Ex,
+            game: Kx
+          }))
+        })).catch((Kx => {
+          const rx = null !== (0, kx.k)(Kx);
+          rx || console.error(`Failed to find the custom game with urlId ${Ex}`, Kx), xx && (rx ? UE(Hx, null) : (0, Lx.navigateToHomePage)())
+        })), () => {
+          xx = !1
+        }
+      }), [Ex, vx, rx, Kx, Hx]);
+      const Tx = null !== vx && void 0 !== vx ? vx : (null === Bx || void 0 === Bx ? void 0 : Bx.urlId) === Ex ? Bx.game : null;
+      return null === Tx ? (0, Vx.jsx)(lx.d, {}) : fx ? (0, Vx.jsx)(kE, {
+        gameNameWithVariation: (0, sx.t)(Tx.schematicId),
+        knownCustomGame: Tx
+      }, Tx.schematicId) : null
+    }
+
+    function UE(xx, Ex) {
+      (0, Lx.navigateToHomePage)(), (0, wE.h)(xx, Ex)
+    }
+
+    function kE(xx) {
+      var Ex, Hx, ox, Zx, Fx, Xx, qx, gx;
+      let {
+        gameNameWithVariation: lx,
+        knownCustomGame: Mx = null
+      } = xx;
+      const {
+        t: Jx
+      } = (0, cx.J)();
+      (0, BE.i)();
+      const ex = (0, BE.o)(),
+        {
+          userContext: Wx,
+          isUserContextUpdating: Cx
+        } = (0, Rx.c)(),
+        fE = (0, tE.e)(),
+        pE = (0, Lx.useNavigatePreserveSearch)(),
+        hE = (0, mx.w)(),
+        PE = (0, Sx.useMemo)((() => lx ? {
+          gameNameWithVariation: lx
+        } : hE), [lx, hE]),
+        SE = (0, KE.l)(PE),
+        dE = (0, Sx.useMemo)((() => {
+          const xx = function(xx) {
+            var Ex, Hx;
+            const Kx = VE(xx);
+            if (!Kx || 0 === Kx.length || Kx.includes(xx)) return xx;
+            const rx = Tx.j.getItem((0, Gx.j)(xx));
+            if (rx && Kx.includes(rx)) return rx;
+            return null !== (Ex = null === (Hx = oE.d[xx]) || void 0 === Hx ? void 0 : Hx.defaultListedVariation) && void 0 !== Ex ? Ex : Kx[0]
+          }(SE.gameNameWithVariation);
+          return xx === SE.gameNameWithVariation ? SE : {
+            ...SE,
+            gameNameWithVariation: xx
+          }
+        }), [SE]);
+      (0, Sx.useEffect)((() => {
+        const xx = SE.gameNameWithVariation;
+        dE.gameNameWithVariation !== xx && xx !== (0, xE.Vb)(xx) && pE((0, Dx.r)(dE.gameNameWithVariation), {
+          replace: !0
+        })
+      }), [dE.gameNameWithVariation, SE.gameNameWithVariation, pE]);
+      const GE = (0, QE.n)({
+        kind: "play",
+        gameNameWithVariation: dE.gameNameWithVariation,
+        lobbyName: null
+      });
+      var AE;
+      AE = SE.gameNameWithVariation, (0, Sx.useEffect)((() => (nE.c.setViewingGame(AE), () => {
+        nE.c.setViewingGame(null)
+      })), [AE]);
+      const [wE, DE] = (0, Sx.useState)(""), FE = Sx.useRef(null), [lE, yE] = (0, Sx.useState)(), kE = (0, sx.l)(dE.gameNameWithVariation), JE = (0, Sx.useMemo)((() => kE ? null : function(xx, Ex, Hx) {
+        var Kx, rx;
+        const vx = oE.d[xx];
+        return (0, XE.F)(vx) ? null : {
+          listedVariations: VE(xx),
+          backgroundImage: (0, Bx.l)(xx, (0, Bx.d)(vx)),
+          badges: (0, px.filterBadges)(vx.badges),
+          category: vx.type,
+          title: Hx(vx.title),
+          variationTitle: vx.variationTitle ? Hx(vx.variationTitle) : null,
+          description: Hx(vx.description),
+          ownerSocialPreviewWithoutLocation: null,
+          ccu: null !== Ex ? null !== (Kx = Ex[xx]) && void 0 !== Kx ? Kx : 0 : null,
+          favourites: null,
+          isFavourite: null,
+          useRejoinLastLobbyButton: vx.useRejoinLastLobbyButton,
+          showWorldsInsteadOfCustomLobbies: vx.showWorldsInsteadOfCustomLobbies,
+          canCreateCustomLobbies: null === (rx = vx.canCreateCustomLobbies) || void 0 === rx || rx,
+          countdownInformation: (0, Gx.g)(xx)
+        }
+      }(dE.gameNameWithVariation, ex, Jx)), [kE, dE.gameNameWithVariation, ex, Jx]), [eE, mE] = (0, Sx.useState)(!1), [LE, OE] = (0, Sx.useState)(null), [WE, iE] = (0, Sx.useState)((() => Mx ? gE(Mx, Jx) : qE)), zE = null !== JE && void 0 !== JE ? JE : WE, [NE] = (0, Sx.useState)(zE === qE), CE = (0, vx.g)(zE.backgroundImage, {
+        keepPrevious: !0,
+        decode: !0
+      }), {
+        recentlyPlayedPublicLobbies: sE,
+        recentlyPlayedCustomLobbies: xH
+      } = (0, Sx.useMemo)((() => function(xx, Ex, Hx, Kx) {
+        var rx;
+        const vx = xx => {
+            const Hx = (0, sx.p)(xx),
+              Kx = Ex.find((Ex => "custom" === Ex.type ? Ex.schematicId === Hx : Ex.gameNameWithVariation === xx));
+            return Kx ? [...Kx.recentLobbies] : []
+          },
+          Bx = (0, px.getRecentGameNameWithVariationLobbiesKey)(xx),
+          ox = null !== (rx = Tx.j.getItem(Bx)) && void 0 !== rx ? rx : [],
+          fx = [...vx(xx), ...ox],
+          cx = [];
+        for (const Tx of fx)(0, cE.D)(Tx) && !cx.includes(Tx) && cx.push(Tx);
+        let hx = fx;
+        if (Hx) {
+          const xx = vx("classic_worlds"),
+            Ex = fx.filter((Ex => !xx.includes(Ex)));
+          hx = [...xx, ...Ex]
+        }
+        const Px = [],
+          Zx = !1 === Kx ? [] : hx;
+        for (const Tx of Zx)(0, cE.D)(Tx) || Px.includes(Tx) || Px.push(Tx);
+        return {
+          recentlyPlayedPublicLobbies: cx,
+          recentlyPlayedCustomLobbies: Px
+        }
+      }(dE.gameNameWithVariation, fE, zE.showWorldsInsteadOfCustomLobbies, zE.canCreateCustomLobbies)), [dE.gameNameWithVariation, fE, zE.showWorldsInsteadOfCustomLobbies, zE.canCreateCustomLobbies]), [EH, HH] = (0, Sx.useState)(!0), [KH, rH] = (0, Sx.useState)([]), [vH, BH] = (0, Sx.useState)(null), [oH, fH] = (0, Sx.useState)("explore"), cH = (0, Sx.useRef)(!1), TH = (0, Sx.useCallback)((xx => {
+        (0, dx.unstable_batchedUpdates)((() => {
+          yE(xx), iE((Ex => ({
+            ...gE(xx, Jx),
+            isFavourite: Ex.isFavourite
+          })))
+        }))
+      }), [Jx]);
+      (0, Sx.useEffect)((() => {
+        null === vE.d.get("gameEntrySource") && (0, vE.i)("gameInformationPageDirect")
+      }), []);
+      const pH = (0, Sx.useRef)(null);
+      (0, Sx.useEffect)((() => {
+        const xx = xx => {
+            pH.current = xx.target instanceof Element ? xx.target.closest("a, button") : null
+          },
+          Ex = xx => {
+            "Tab" === xx.key && (pH.current = null)
+          };
+        return document.addEventListener("pointerdown", xx, !0), document.addEventListener("keydown", Ex, !0), () => {
+          document.removeEventListener("pointerdown", xx, !0), document.removeEventListener("keydown", Ex, !0)
+        }
+      }), []), (0, tx.c)("Enter", (xx => {
+        const Ex = xx.target instanceof Element ? xx.target : null;
+        if (xx.defaultPrevented || null !== Ex && void 0 !== Ex && Ex.closest("input, textarea, select")) return;
+        const Hx = null === Ex || void 0 === Ex ? void 0 : Ex.closest("a, button");
+        Hx && Hx !== pH.current || (xx.preventDefault(), RH())
+      })), (0, Ax.e)(Lx.navigateToHomePage);
+      const hH = sE.length > 0 || xH.length > 0,
+        PH = sE[0],
+        ZH = GE.asksLeader || !zE.useRejoinLastLobbyButton || 0 === sE.length,
+        jH = kE && null === zE.ownerSocialPreviewWithoutLocation,
+        YH = Wx.getPlayerName() === (null === lE || void 0 === lE || null === (Ex = lE.owner) || void 0 === Ex ? void 0 : Ex.name),
+        SH = null !== (Hx = null === (ox = zE.badges.find((xx => "event" === xx.type))) || void 0 === ox ? void 0 : ox.event) && void 0 !== Hx ? Hx : null,
+        dH = ZH ? Px.m : Px.f,
+        GH = function(xx, Ex, Hx, Kx) {
+          const rx = void 0 === Ex || Hx ? null : Kx("homePage:rejoinLobbyNumber", {
+            number: Ex
+          });
+          return xx.length > 0 ? {
+            target: xx,
+            label: Kx("general:join"),
+            reserveLabel: rx
+          } : {
+            target: Ex,
+            label: null !== rx && void 0 !== rx ? rx : Kx("general:join"),
+            reserveLabel: null
+          }
+        }(wE, PH, !ZH, Jx),
+        uH = (0, Vx.jsx)(hx.g, {
+          tooltipInner: (0, Vx.jsx)("div", {
+            children: Jx("homePage:quickPlayInfo")
+          }),
+          hoverOnly: !0,
+          children: (0, Vx.jsx)(dH, {
+            className: "GameInformationButton",
+            padDefaultFocus: ZH,
+            disabled: GE.requested,
+            onClick: () => {
+              RH()
+            },
+            children: (0, Vx.jsxs)("div", {
+              className: "GameInformationButtonInner",
+              children: [ZH && !GE.requested && (0, Vx.jsxs)(Vx.Fragment, {
+                children: [(0, Vx.jsx)(yx.c, {
+                  name: "play"
+                }), " "]
+              }), (0, QE.e)(Jx, GE, "homePage:quickPlay")]
+            })
+          })
+        });
+      (0, Sx.useEffect)((() => {
+        if (!kE || Cx) return;
+        let xx = !0;
+        const Ex = (0, sx.p)(dE.gameNameWithVariation);
+        return kx.d.getGame(Wx, Ex).then((Ex => {
+          xx && (Ex.takenDown ? OE({
+            ownGame: Ex
+          }) : TH(Ex))
+        })).catch((Ex => {
+          const Hx = null !== (0, kx.k)(Ex);
+          Hx || console.error("Failed to get Custom Game information", Ex), xx && (Hx ? OE({
+            ownGame: null
+          }) : (0, Lx.navigateToHomePage)())
+        })), kx.d.getFavouriteGames(Wx).then((Hx => {
+          xx && iE((xx => ({
+            ...xx,
+            isFavourite: Hx.includes(Ex)
+          })))
+        })).catch((Ex => {
+          console.error("Failed to get favourite games", Ex), xx && mE(!0)
+        })), () => {
+          xx = !1
+        }
+      }), [kE, Cx, dE.gameNameWithVariation, TH, Wx]), (0, Sx.useEffect)((() => {
+        null !== LE && UE(Jx, LE.ownGame)
+      }), [LE, Jx]);
+      const aH = !kE && null === JE;
+
+      function RH(xx) {
+        (0, QE.k)(dE.gameNameWithVariation, null !== xx && void 0 !== xx ? xx : null, "game_page", void 0 !== xx) || function(xx) {
+          (0, bE.e)();
+          const Ex = void 0 === xx ? (0, rE.f)() : null;
+          pE(null !== Ex && void 0 !== Ex ? Ex : (0, ux.b)(dE.gameNameWithVariation, xx))
+        }(xx)
+      }(0, Sx.useEffect)((() => {
+        aH && (0, Lx.navigateToHomePage)()
+      }), [aH]), (0, Sx.useEffect)((() => {
+        if (!1 === zE.canCreateCustomLobbies) return;
+        let xx = !0;
+        return null !== zE.showWorldsInsteadOfCustomLobbies && !1 === Cx && (HH(!0), kx.d.getFavouriteLobbies(Wx).then((xx => {
+          BH(xx)
+        })), kx.d.getOpenCustomLobbies(Wx, {
+          gameNameWithVariation: zE.showWorldsInsteadOfCustomLobbies ? "classic" : dE.gameNameWithVariation,
+          onlyOwnedLobbies: "owned" === oH,
+          onlyFavouriteLobbies: "favourite" === oH
+        }).then((Ex => {
+          xx && (0, dx.unstable_batchedUpdates)((() => {
+            rH(Ex), HH(!1)
+          }))
+        })).catch((Ex => {
+          console.error("Failed to get open custom lobbies", Ex), xx && HH(!1)
+        }))), () => {
+          xx = !1
+        }
+      }), [Cx, dE, oH, zE.showWorldsInsteadOfCustomLobbies, zE.canCreateCustomLobbies, Wx]);
+      const tH = (0, Sx.useCallback)((async xx => {
+          try {
+            if (!vH) return;
+            vH.includes(xx) ? (kx.d.unfavouriteLobby(Wx, xx), BH(vH.filter((Ex => Ex !== xx)))) : (kx.d.favouriteLobby(Wx, xx).catch((xx => {
+              console.error("Failed to favourite lobby", xx)
+            })), BH([...vH, xx]))
+          } catch (Ex) {
+            console.error("Failed to like lobby", Ex)
+          }
+        }), [Wx, vH]),
+        AH = (null === lE || void 0 === lE ? void 0 : lE.schematicId) === (0, sx.p)(SE.gameNameWithVariation) ? lE : null,
+        bH = AH && (0, Dx.y)(SE.gameNameWithVariation, (xx => Jx(xx)), AH);
+      (0, Ox.i)(AH && (0, Dx.r)(SE.gameNameWithVariation, AH));
+      const QH = Ux.featureFlags.canUseCustomLobbies && !0 === zE.canCreateCustomLobbies;
+      (0, Sx.useEffect)((() => {
+        QH && (0, zx.h)()
+      }), [QH]);
+      const nH = (0, Vx.jsx)("div", {
+        className: "GameInformationPageContentAnchor",
+        children: (0, Vx.jsx)(Ix, {
+          gameNameWithVariation: dE.gameNameWithVariation
+        })
+      });
+      return (0, Vx.jsx)(Vx.Fragment, {
+        children: (0, Vx.jsxs)("article", {
+          className: jx()("GameInformation", {
+            GameInformationFadeIn: NE,
+            GameInformationReleaseCountdown: "releaseCountdown" === (null === (Zx = zE.countdownInformation) || void 0 === Zx ? void 0 : Zx.type)
+          }),
+          children: [bH && (0, Vx.jsx)(ax.b, {
+            meta: bH
+          }), (0, Vx.jsxs)("div", {
+            className: "GameInformationInner",
+            children: [(0, Vx.jsxs)("div", {
+              className: "GameInformationTop",
+              children: [(0, Vx.jsxs)("div", {
+                className: "GameInformationTopBackgroundContainer",
+                children: [(0, Vx.jsx)("div", {
+                  className: "GameInformationTopBackgroundColor"
+                }), (0, Vx.jsx)("div", {
+                  className: jx()("GameInformationTopBackgroundImage", fx.f),
+                  style: (0, fx.d)(CE),
+                  children: (0, Vx.jsx)(fx.b, {
+                    image: CE
+                  })
+                })]
+              }), (0, Vx.jsxs)("div", {
+                className: "GameInformationTopLeft",
+                children: [(0, Vx.jsx)(jE.b, {}), (0, Vx.jsxs)("div", {
+                  className: "GameInformationTopLeftBody",
+                  children: [(0, Vx.jsxs)("div", {
+                    className: "GameInformationHeader",
+                    children: [(0, Vx.jsxs)("div", {
+                      className: jx()("GameInformationHeaderTagList", {
+                        GameInformationHeaderTagListPending: jH
+                      }),
+                      children: [zE.badges.map((xx => (0, Vx.jsx)(Kx.b, {
+                        level: 3,
+                        surface: "page",
+                        className: `GameInformationHeaderTag AnimFadeInScaleUp ${xx.type}`,
+                        children: (0, Vx.jsx)(nx.c, {
+                          badge: xx
+                        })
+                      }, xx.type))), kE && (0, Vx.jsx)(Kx.b, {
+                        level: 3,
+                        surface: "page",
+                        className: "GameInformationHeaderTag playerCrafted AnimFadeInScaleUp",
+                        children: (0, Vx.jsx)(Qx.c, {
+                          text: (0, rx.fb)({
+                            type: "playerCrafted"
+                          })
+                        })
+                      }), zE.category && (0, Vx.jsx)(Kx.b, {
+                        level: 3,
+                        surface: "page",
+                        className: "GameInformationHeaderTag CustomGameCategory AnimFadeInScaleUp",
+                        children: (0, Vx.jsx)(Qx.c, {
+                          text: [{
+                            str: (0, rx.gb)(zE.category).toUpperCase()
+                          }]
+                        })
+                      }), null !== zE.ccu && (0, Vx.jsxs)(Kx.b, {
+                        level: 3,
+                        surface: "raised",
+                        className: "CustomGameChip CustomGameChipCcu AnimFadeIn",
+                        children: [(0, Vx.jsx)(yx.c, {
+                          name: "user"
+                        }), (0, cE.L)(zE.ccu), " online"]
+                      }), null !== zE.ownerSocialPreviewWithoutLocation && (0, Vx.jsxs)(Kx.b, {
+                        level: 3,
+                        surface: "raised",
+                        className: "CustomGameChip CustomGameChipOwner AnimFadeIn",
+                        children: [(0, Vx.jsx)("span", {
+                          children: "Made by"
+                        }), (0, Vx.jsx)(Nx.d, {
+                          playerSocialPreview: {
+                            ...zE.ownerSocialPreviewWithoutLocation,
+                            location: {
+                              status: "offline"
+                            }
+                          },
+                          showLocation: !1,
+                          linkToProfile: !0
+                        })]
+                      }), jH && (0, Vx.jsxs)(Kx.b, {
+                        level: 3,
+                        surface: "raised",
+                        className: "CustomGameChip CustomGameChipOwner",
+                        children: [(0, Vx.jsx)("span", {
+                          children: "Made by"
+                        }), (0, Vx.jsx)("div", {
+                          className: "CustomGameChipOwnerPlaceholder"
+                        })]
+                      }), null !== zE.favourites && (null !== zE.isFavourite || kE && !eE) && (0, Vx.jsx)(Px.C, {
+                        onClick: () => {
+                          ! function() {
+                            if (!0 !== cH.current && (cH.current = !0, null !== zE.isFavourite)) {
+                              const xx = (0, sx.p)(dE.gameNameWithVariation);
+                              let Ex;
+                              zE.isFavourite ? (Ex = -1, kx.d.unfavouriteGame(Wx, xx).catch((xx => {
+                                console.error("Failed to get unfavourite game", xx)
+                              })).finally((() => {
+                                cH.current = !1
+                              }))) : (Ex = 1, kx.d.favouriteGame(Wx, xx).catch((xx => {
+                                console.error("Failed to get favourite game", xx)
+                              })).finally((() => {
+                                cH.current = !1
+                              }))), iE((xx => ({
+                                ...xx,
+                                isFavourite: !xx.isFavourite
+                              }))), iE((xx => ({
+                                ...xx,
+                                favourites: xx.favourites + Ex
+                              })))
+                            }
+                          }()
+                        },
+                        isLiked: null !== (Fx = zE.isFavourite) && void 0 !== Fx && Fx,
+                        disabled: null === zE.isFavourite,
+                        className: jx()("CustomGameChip AnimFadeIn", {
+                          CustomGameChipPending: null === zE.isFavourite
+                        })
+                      }, null === zE.isFavourite ? "pending" : "known"), kE && !jH && Ux.featureFlags.useSocialFeatures && !YH && (0, Vx.jsx)(aE.b, {
+                        targetType: "customGame",
+                        targetId: (0, sx.p)(dE.gameNameWithVariation),
+                        className: "CustomGameChip AnimFadeIn"
+                      }), (Wx.playerHasRank("developer") || Wx.playerHasRank("admin") && YH) && (0, Vx.jsxs)(Px.m, {
+                        className: "CustomGameChip AnimFadeIn",
+                        onClick: () => {
+                          pE((0, HE.p)((0, EE.h)(dE.gameNameWithVariation, !0)))
+                        },
+                        children: [(0, Vx.jsx)(yx.c, {
+                          name: "star-christmas"
+                        }), " ", Jx("studio:viewInStudio")]
+                      }), kE && Wx.playerHasRank("developer") && (0, Vx.jsxs)(Px.f, {
+                        className: "CustomGameChip AnimFadeIn",
+                        onClick: () => {
+                          (0, TE.d)({
+                            schematicId: (0, sx.p)(dE.gameNameWithVariation),
+                            canOverride: !0
+                          })
+                        },
+                        children: [(0, Vx.jsx)(yx.c, {
+                          name: "circle-info"
+                        }), " Approval Info"]
+                      }), kE && Wx.playerHasRank("developer") && (0, Vx.jsxs)(Px.f, {
+                        className: "CustomGameChip AnimFadeIn",
+                        onClick: () => {
+                          ix.NotificationProvider.showCustomPopup({
+                            body: () => (0, Vx.jsx)(ZE, {
+                              schematicId: (0, sx.p)(dE.gameNameWithVariation),
+                              gameName: zE.title
+                            }),
+                            middleScreenPopupClassName: "FeaturedGamesPopup",
+                            onClose: () => {},
+                            unlockPointerKey: "featuredGamesPopup"
+                          })
+                        },
+                        children: [(0, Vx.jsx)(yx.c, {
+                          name: "star"
+                        }), " Featured Games"]
+                      }), "updateCountdown" === (null === (Xx = zE.countdownInformation) || void 0 === Xx ? void 0 : Xx.type) && (0, Vx.jsxs)(Kx.b, {
+                        level: 3,
+                        className: "CustomGameChip GameChipUpdateCountdown AnimFadeIn",
+                        children: [(0, Vx.jsxs)("div", {
+                          className: "GameChipUpdateCountdownTop",
+                          children: ["Update in ", (0, Vx.jsx)(bx.d, {
+                            toTime: zE.countdownInformation.countdownToTime
+                          })]
+                        }), (0, Vx.jsx)("div", {
+                          className: "GameChipUpdateCountdownBottom",
+                          children: zE.countdownInformation.previewText
+                        })]
+                      })]
+                    }, jH ? "pending" : "shown"), (0, Vx.jsxs)("header", {
+                      className: "GameInformationTitle",
+                      children: [(0, Vx.jsx)("div", {
+                        className: "GameInformationTitleAndChips",
+                        children: (0, Vx.jsxs)("h1", {
+                          className: "GameInformationTitleText FullyFancyText",
+                          children: [zE.title, " ", zE.variationTitle && (null === (qx = oE.d[dE.gameNameWithVariation]) || void 0 === qx ? void 0 : qx.variationThumbnailUseBigRatio) && (0, Vx.jsx)("span", {
+                            className: "GameInformationTitleVariation",
+                            children: zE.variationTitle
+                          })]
+                        })
+                      }), zE.listedVariations && zE.listedVariations.length > 1 && (0, Vx.jsx)("div", {
+                        className: jx()("GameInformationVariationList", {
+                          GameInformationVariationListBig: null === (gx = oE.d[dE.gameNameWithVariation]) || void 0 === gx ? void 0 : gx.variationThumbnailUseBigRatio
+                        }),
+                        children: zE.listedVariations.map((xx => {
+                          var Ex, Hx;
+                          return (0, Vx.jsxs)(ME, {
+                            variation: xx,
+                            isSelected: dE.gameNameWithVariation === xx,
+                            children: [null !== ex && (0, Vx.jsx)("div", {
+                              className: "GameInformationVariationCCU AnimFadeIn",
+                              children: (0, Vx.jsxs)("div", {
+                                className: "GameInformationVariationCCUInner",
+                                children: [(0, Vx.jsx)(yx.c, {
+                                  name: "user"
+                                }), " ", (0, cE.L)(null !== (Ex = ex[xx]) && void 0 !== Ex ? Ex : 0)]
+                              })
+                            }), (0, Vx.jsx)("div", {
+                              className: "GameInformationVariationTitle SmallTextBold",
+                              children: Jx(null !== (Hx = oE.d[xx].variationTitle) && void 0 !== Hx ? Hx : oE.d[xx].title)
+                            }), (0, Vx.jsx)("div", {
+                              className: "ThumbnailBadgesContainer",
+                              children: (0, px.filterBadges)(oE.d[xx].badges).map((xx => (0, Vx.jsx)("div", {
+                                className: "ThumbnailBadgeContainer " + xx.type,
+                                children: (0, Vx.jsx)("div", {
+                                  className: "ThumbnailBadgeMain",
+                                  children: (0, Vx.jsx)(nx.c, {
+                                    badge: xx
+                                  })
+                                })
+                              }, xx.type)))
+                            })]
+                          }, xx)
+                        }))
+                      })]
+                    }), zE.description && (0, Vx.jsx)("p", {
+                      className: "GameInformationDescription",
+                      children: zE.description
+                    })]
+                  }), (0, Vx.jsxs)("div", {
+                    className: "GameInformationButtonRows",
+                    children: [(0, Vx.jsxs)("div", {
+                      className: "GameInformationButtonRow GameInformationButtonRowPrimary",
+                      children: [!ZH && (0, Vx.jsx)(hx.g, {
+                        tooltipInner: (0, Vx.jsx)("div", {
+                          children: Jx("homePage:rejoinLobbyNumberInfo")
+                        }),
+                        hoverOnly: !0,
+                        children: (0, Vx.jsx)(Px.m, {
+                          className: "GameInformationButton",
+                          padDefaultFocus: !0,
+                          onClick: () => {
+                            RH(PH)
+                          },
+                          children: (0, Vx.jsxs)("div", {
+                            className: "GameInformationButtonInner",
+                            children: [(0, Vx.jsx)(yx.c, {
+                              name: "play"
+                            }), " ", Jx("homePage:rejoinLobbyNumber", {
+                              number: PH
+                            })]
+                          })
+                        })
+                      }), ZH && uH]
+                    }), (0, Vx.jsxs)("div", {
+                      className: "GameInformationButtonRow GameInformationButtonRowSecondary",
+                      children: [!ZH && uH, (0, Vx.jsxs)("div", {
+                        className: "JoinLobbyContainer",
+                        children: [(0, Vx.jsx)(yx.c, {
+                          name: "magnifying-glass",
+                          className: "JoinLobbyInputIcon"
+                        }), (0, Vx.jsx)(Yx.b, {
+                          className: "JoinLobbyInput",
+                          placeholderText: Jx("homePage:lobbyName"),
+                          maxLength: cE.J,
+                          domRef: FE,
+                          onValueChange: xx => {
+                            xx = (0, cE.ib)(xx), DE(xx)
+                          },
+                          onEnter: () => {
+                            RH(GH.target)
+                          }
+                        }), (0, Vx.jsx)(Px.f, {
+                          className: "JoinLobbyButton",
+                          onClick: () => {
+                            RH(GH.target)
+                          },
+                          children: (0, Vx.jsxs)("span", {
+                            className: "JoinLobbyButtonLabels",
+                            children: [(0, Vx.jsx)("span", {
+                              children: GH.label
+                            }), null !== GH.reserveLabel && (0, Vx.jsx)("span", {
+                              className: "JoinLobbyButtonLabelReserve",
+                              "aria-hidden": "true",
+                              children: GH.reserveLabel
+                            })]
+                          })
+                        })]
+                      })]
+                    }), (0, Vx.jsxs)("section", {
+                      className: jx()("LobbyCollection RecentLobbyCollection", {
+                        LobbyCollectionHidden: !hH
+                      }),
+                      children: [(0, Vx.jsx)("div", {
+                        className: "LobbyCollectionHeader RecentLobbyCollectionHeader",
+                        children: (0, Vx.jsxs)("div", {
+                          className: "LobbyCollectionTitle",
+                          children: [(0, Vx.jsx)(yx.c, {
+                            name: "clock-rotate-left"
+                          }), hH && (0, Vx.jsx)("h2", {
+                            className: "VisuallyHidden",
+                            children: Jx("homePage:recentlyPlayedLobbies")
+                          })]
+                        })
+                      }), (0, Vx.jsx)(RE.d, {
+                        lobbyGroups: [sE, xH],
+                        onLobbyClick: xx => {
+                          RH(xx)
+                        },
+                        keyPrefix: dE.gameNameWithVariation
+                      })]
+                    })]
+                  })]
+                })]
+              }), null !== SH && (0, Vx.jsx)(wx.c, {
+                eventName: SH,
+                children: IE && !kE && (0, Vx.jsx)(Sx.Suspense, {
+                  fallback: null,
+                  children: (0, Vx.jsx)(IE, {
+                    gameNameWithVariation: dE.gameNameWithVariation,
+                    inEventPanel: !0
+                  })
+                })
+              }), zE.description && (0, Vx.jsx)("p", {
+                className: "GameInformationDescription GameInformationDescriptionBelow",
+                children: zE.description
+              }), IE && null === SH && !kE && (0, Vx.jsx)(Sx.Suspense, {
+                fallback: null,
+                children: (0, Vx.jsx)(IE, {
+                  gameNameWithVariation: dE.gameNameWithVariation,
+                  inEventPanel: !1
+                })
+              })]
+            }), QH && (0, Vx.jsx)("div", {
+              className: "GameInformationBottom",
+              children: (0, Vx.jsxs)("section", {
+                className: "LobbyCollection",
+                children: [(0, Vx.jsxs)("div", {
+                  className: jx()("LobbyCollectionHeader", {
+                    SandboxWorldsLobbyCollectionHeader: !0 === zE.showWorldsInsteadOfCustomLobbies
+                  }),
+                  children: [!0 === zE.showWorldsInsteadOfCustomLobbies && (0, Vx.jsxs)("h2", {
+                    className: "LobbyCollectionTitle",
+                    children: [(0, Vx.jsx)(yx.c, {
+                      name: "planet-ringed",
+                      kit: "duotone"
+                    }), (0, Vx.jsxs)("div", {
+                      className: "LobbyCollectionTitleText",
+                      children: [(0, Vx.jsx)("div", {
+                        className: "LobbyCollectionTitleTextBackground"
+                      }), Jx("game:worlds")]
+                    })]
+                  }), !1 === zE.showWorldsInsteadOfCustomLobbies && (0, Vx.jsxs)("h2", {
+                    className: "LobbyCollectionTitle",
+                    children: [(0, Vx.jsx)(yx.c, {
+                      name: "joystick"
+                    }), (0, Vx.jsxs)("div", {
+                      className: "LobbyCollectionTitleText",
+                      children: [(0, Vx.jsx)("div", {
+                        className: "LobbyCollectionTitleTextBackground"
+                      }), Jx("homePage:customLobbies")]
+                    })]
+                  }), (0, Vx.jsx)(Px.ab, {
+                    onClick: () => {
+                      fH("explore")
+                    },
+                    active: "explore" === oH,
+                    children: Jx("general:explore")
+                  }), (0, Vx.jsx)(Px.ab, {
+                    onClick: () => {
+                      fH("favourite")
+                    },
+                    active: "favourite" === oH,
+                    children: Jx("homePage:favouriteLobbies")
+                  }), (0, Vx.jsx)(Px.ab, {
+                    onClick: () => {
+                      fH("owned")
+                    },
+                    active: "owned" === oH,
+                    children: Jx("homePage:ownedLobbies")
+                  })]
+                }), (0, Vx.jsxs)("div", {
+                  className: "CustomLobbyList",
+                  children: [(0, Vx.jsxs)("div", {
+                    className: "CustomLobbyListInner",
+                    children: [(0, Vx.jsx)(YE.c, {
+                      label: "Create",
+                      gameNameWithVariation: dE.gameNameWithVariation,
+                      onClick: () => {
+                        (0, zx.f)(dE.gameNameWithVariation)
+                      }
+                    }), !0 === EH && (0, Vx.jsx)(YE.i, {}), !1 === EH && (0, Vx.jsx)(uE, {
+                      customLobbies: KH,
+                      favouriteLobbies: vH,
+                      toggleLikeLobby: tH,
+                      showReport: Ux.featureFlags.useSocialFeatures && "owned" !== oH
+                    })]
+                  }), nH]
+                })]
+              })
+            })]
+          }), !QH && nH]
+        })
+      })
+    }
+
+    function ME(xx) {
+      let {
+        variation: Ex,
+        isSelected: Hx,
+        children: rx
+      } = xx;
+      const cx = oE.d[Ex],
+        px = (0, Bx.l)(Ex, (0, Bx.n)(cx)),
+        hx = (0, vx.g)(px),
+        Px = (0, ox.e)([(0, Bx.h)(Ex, (0, Bx.d)(cx))]);
+      return (0, Vx.jsxs)(Kx.b, {
+        as: Lx.LinkPreserveSearch,
+        level: 3,
+        surface: "raised",
+        to: (0, Dx.r)(Ex),
+        replace: !0,
+        className: jx()("GameInformationVariation", fx.f, {
+          SelectedGameInformationVariation: Hx
+        }),
+        onClick: xx => {
+          if (!(0, Wx.b)(xx)) return;
+          const Hx = (0, Gx.j)(Ex);
+          Tx.j.setItem(Hx, Ex)
+        },
+        onMouseEnter: Px.start,
+        onMouseLeave: Px.cancel,
+        onFocus: Px.start,
+        onBlur: Px.cancel,
+        style: null !== hx.src ? {
+          "--variation-art": `url(${hx.src})`
+        } : void 0,
+        children: [(0, Vx.jsx)(fx.b, {
+          image: hx
+        }), rx]
+      })
+    }
+  },
+  8882: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Gx
+    });
+    var Kx = Hx(76),
+      rx = Hx(1772),
+      vx = Hx(1834),
+      Bx = Hx(2764),
+      ox = Hx(1326),
+      fx = Hx(1781),
+      cx = Hx(1670),
+      Tx = Hx(1700),
+      px = Hx(1311),
+      hx = Hx.n(px),
+      Px = Hx(8878),
+      Zx = Hx(1482);
+
+    function jx(xx) {
+      let {
+        info: Ex,
+        className: Hx
+      } = xx;
+      const {
+        statusText: Kx,
+        rowText: rx
+      } = (0, Px.i)();
+      return (0, Zx.jsxs)("div", {
+        className: hx()("GameApprovalInfoDetails", Hx),
+        children: [(0, Zx.jsxs)("div", {
+          className: hx()("GameApprovalInfoSummary", Ex.overallPassed ? "Passed" : "Failed"),
+          children: [(0, Zx.jsx)(Tx.c, {
+            name: Ex.overallPassed ? "circle-check" : "circle-xmark"
+          }), (0, Zx.jsx)("span", {
+            children: Kx(Ex.status)
+          })]
+        }), Ex.rows.length > 0 && (0, Zx.jsx)("div", {
+          className: "GameApprovalInfoRows",
+          children: Ex.rows.map((xx => {
+            const {
+              label: Ex,
+              value: Hx
+            } = rx(xx);
+            return (0, Zx.jsxs)("div", {
+              className: hx()("GameApprovalInfoRow", xx.passed ? "Passed" : "Failed"),
+              children: [(0, Zx.jsx)(Tx.c, {
+                name: xx.passed ? "check" : "xmark"
+              }), (0, Zx.jsxs)("div", {
+                className: "GameApprovalInfoRowText",
+                children: [(0, Zx.jsx)("div", {
+                  className: "GameApprovalInfoRowLabel",
+                  children: Ex
+                }), null !== Hx && (0, Zx.jsx)("div", {
+                  className: "GameApprovalInfoRowValue",
+                  children: Hx
+                })]
+              })]
+            }, xx.kind)
+          }))
+        })]
+      })
+    }
+    var Yx = Hx(1391),
+      Sx = Hx(1662),
+      dx = Hx(1505);
+
+    function Gx(xx) {
+      Sx.NotificationProvider.showCustomPopup({
+        body: () => (0, Zx.jsx)(ux, {
+          ...xx
+        }),
+        middleScreenPopupClassName: "ApprovalInfoPopup",
+        onClose: () => {},
+        unlockPointerKey: "approvalInfoPopup"
+      })
+    }
+
+    function ux(xx) {
+      let {
+        schematicId: Ex,
+        canOverride: Hx,
+        onApprovalChanged: px
+      } = xx;
+      const {
+        t: hx
+      } = (0, Yx.J)(), {
+        userContext: Px
+      } = (0, ox.c)(), Sx = (0, Bx.b)(), [Gx, ux] = (0, Kx.useState)(null), [ax, Rx] = (0, Kx.useState)(null), [tx, Ax] = (0, Kx.useState)(!1), bx = (0, Kx.useCallback)((() => {
+        Rx(null), vx.d.getGameApprovalInfo(Px, Ex).then((xx => {
+          Sx.current && ux(xx)
+        })).catch((xx => {
+          console.error("Failed to get game approval info", xx), Sx.current && Rx(hx("studio:approvalLoadFailed"))
+        }))
+      }), [Px, Ex, Sx, hx]);
+      (0, Kx.useEffect)((() => {
+        bx()
+      }), [bx]);
+      const Qx = xx => {
+        tx || (Ax(!0), vx.d.setGameApproval(Px, Ex, xx).then((() => {
+          null === px || void 0 === px || px(), Sx.current && bx()
+        })).catch((xx => {
+          console.error("Failed to set game approval", xx)
+        })).finally((() => {
+          Sx.current && Ax(!1)
+        })))
+      };
+      return (0, Zx.jsxs)("div", {
+        className: "ApprovalInfoPopupBody",
+        children: [(0, Zx.jsx)(dx.e, {
+          role: "heading",
+          "aria-level": 1,
+          children: hx("studio:approvalTitle")
+        }), !Gx && !ax && (0, Zx.jsx)("div", {
+          className: "ApprovalInfoPopupLoader",
+          children: (0, Zx.jsx)(fx.d, {})
+        }), ax && (0, Zx.jsx)("div", {
+          className: "ApprovalInfoPopupError",
+          children: ax
+        }), Gx && (0, Zx.jsxs)(Zx.Fragment, {
+          children: [(0, Zx.jsx)(jx, {
+            info: Gx
+          }), Hx && (0, Zx.jsxs)("div", {
+            className: "ApprovalInfoPopupActions",
+            children: [!0 !== Gx.manualOverride && (0, Zx.jsx)(cx.g, {
+              tooltipInner: (0, Zx.jsx)("div", {
+                children: hx("studio:approvalApproveTooltip")
+              }),
+              children: (0, Zx.jsxs)(rx.m, {
+                className: "ApprovalInfoPopupActionButton",
+                onClick: () => {
+                  Qx(!0)
+                },
+                disabled: tx,
+                children: [(0, Zx.jsx)(Tx.c, {
+                  name: "check"
+                }), " ", hx("studio:approvalApprove")]
+              })
+            }), !1 !== Gx.manualOverride && (0, Zx.jsx)(cx.g, {
+              tooltipInner: (0, Zx.jsx)("div", {
+                children: hx("studio:approvalDenyTooltip")
+              }),
+              children: (0, Zx.jsxs)(rx.W, {
+                className: "ApprovalInfoPopupActionButton",
+                onClick: () => {
+                  Qx(!1)
+                },
+                disabled: tx,
+                children: [(0, Zx.jsx)(Tx.c, {
+                  name: "xmark"
+                }), " ", hx("studio:approvalDeny")]
+              })
+            }), null !== Gx.manualOverride && (0, Zx.jsx)(cx.g, {
+              tooltipInner: (0, Zx.jsx)("div", {
+                children: hx("studio:approvalClearOverrideTooltip")
+              }),
+              children: (0, Zx.jsxs)(rx.f, {
+                className: "ApprovalInfoPopupActionButton",
+                onClick: () => {
+                  Qx(null)
+                },
+                disabled: tx,
+                children: [(0, Zx.jsx)(Tx.c, {
+                  name: "arrows-rotate"
+                }), " ", hx("studio:approvalClearOverride")]
+              })
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  8878: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => ox,
+      i: () => Bx
+    });
+    var Kx = Hx(468),
+      rx = Hx(1391);
+    const vx = {
+      manuallyApproved: "studio:approvalStatusManuallyApproved",
+      manuallyAndAutoApproved: "studio:approvalStatusManuallyAndAutoApproved",
+      manuallyDenied: "studio:approvalStatusManuallyDenied",
+      autoApproved: "studio:approvalStatusAutoApproved",
+      notApproved: "studio:approvalStatusNotApproved",
+      notIndexed: "studio:approvalStatusNotIndexed"
+    };
+
+    function Bx() {
+      const {
+        t: xx,
+        selectedLanguage: Ex
+      } = (0, rx.J)();
+      return {
+        statusText: Ex => xx(vx[Ex]),
+        rowText: Hx => {
+          const vx = (xx, Hx) => (0, Kx.cb)((0, rx.r)(Ex.code, xx), 0, Hx),
+            Bx = (Ex, Hx) => null === Hx ? Ex : xx("studio:approvalWithMinDays", {
+              value: Ex,
+              days: Hx
+            });
+          switch (Hx.kind) {
+            case "ownerAccountAge": {
+              const Ex = Hx.ownerIsLoggedIn ? "studio:approvalAccountAgeLoggedIn" : "studio:approvalAccountAgeNotLoggedIn";
+              return {
+                label: xx("studio:approvalAccountAgeLabel"),
+                value: Bx(xx(Ex, {
+                  age: vx(Ex, Hx.accountAgeMs)
+                }), Hx.minAccountAgeDays)
+              }
+            }
+            case "sinceUnbannedOrUnmuted":
+              return {
+                label: xx("studio:approvalSinceUnbannedLabel"), value: Bx(vx("studio:approvalSinceUnbannedLabel", Hx.sinceMs), Hx.minDays)
+              };
+            case "reportHold": {
+              const {
+                detail: Ex
+              } = Hx;
+              if (null === Ex) return {
+                label: xx("studio:approvalUnderInvestigation"),
+                value: null
+              };
+              const Kx = Ex.weightedReporters.toFixed(1),
+                rx = Ex.threshold.toFixed(1),
+                Bx = xx("studio:approvalReportHoldLabel", {
+                  hours: Ex.windowHours
+                });
+              if (null === Ex.heldUntil) return {
+                label: Bx,
+                value: xx("studio:approvalReportHoldValue", {
+                  weightedReporters: Kx,
+                  threshold: rx
+                })
+              };
+              const ox = "studio:approvalReportHoldValueHeld";
+              return {
+                label: Bx,
+                value: xx(ox, {
+                  weightedReporters: Kx,
+                  threshold: rx,
+                  time: vx(ox, Ex.heldUntil - Date.now())
+                })
+              }
+            }
+          }
+        }
+      }
+    }
+
+    function ox(xx) {
+      return null === xx.manualOverride && xx.rows.some((xx => "reportHold" === xx.kind && !xx.passed))
+    }
+  },
+  37576: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx
+    });
+    var Kx = Hx(76),
+      rx = Hx(5896);
+
+    function vx() {
+      const [xx, Ex] = (0, Kx.useState)(!1);
+      return (0, Kx.useLayoutEffect)((() => {
+        let xx = !0;
+        return (0, rx.d)().then((() => {
+          xx && Ex(!0)
+        })), () => {
+          xx = !1
+        }
+      }), []), xx
+    }
+  },
+  11695: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Yx,
+      h: () => Sx
+    });
+    var Kx = Hx(727),
+      rx = Hx(873),
+      vx = Hx(742),
+      Bx = Hx(1273),
+      ox = Hx(444),
+      fx = Hx(2437),
+      cx = Hx(2855),
+      Tx = Hx(1834),
+      px = Hx(1662),
+      hx = Hx(1331),
+      Px = Hx(11689),
+      Zx = Hx(1845),
+      jx = Hx(1870);
+
+    function Yx(xx, Ex) {
+      const Hx = !0 === Ex.debugResult.gameRefused,
+        vx = Hx || Ex.code === Kx.q.REQUEST_TO_MATCHMAKING ? (0, Px.q)(Ex.message) : null;
+      if (null !== vx) return ax(xx, xx((0, Px.v)(vx)), xx(Px.t[vx])), !0;
+      if (Hx) return async function(xx) {
+        const {
+          gameNameWithVariation: Ex,
+          lobbyName: Hx,
+          shownLobbyName: Kx
+        } = fx.gameBridge.latest("connectedGame"), rx = "classic" === Ex && (0, ox.x)(Hx) ? Kx : await (0, cx.f)(xx, Ex, Hx);
+        return "" !== rx ? xx("general:cantJoinGame", {
+          game: rx
+        }) : xx("general:cantJoinThisGame")
+      }(xx).then((Hx => {
+        ax(xx, Hx, Ex.message)
+      })), !0;
+      const {
+        joinFailure: Bx
+      } = Ex.debugResult, Tx = "refused" === (null === Bx || void 0 === Bx ? void 0 : Bx.at) ? Bx.code : null;
+      return Tx === rx.e.reviewLobbyEmpty.code ? (ax(xx, xx("general:cantJoinThisGame"), rx.e.reviewLobbyEmpty.text), !0) : Tx === rx.e.schematicNotPublished.code ? (async function(xx, Ex) {
+        const Hx = dx(),
+          Kx = await ux(Hx);
+        if (null === Kx || Kx.gamePublished || !await async function(xx) {
+            const Ex = await hx.userContextManager.getCurrentUserContext();
+            return !Ex.playerHasRank("developer") || Ex.getPlayerName() === xx.owner.name
+          }(Kx)) return void ax(xx, xx("general:cantJoinThisGame"), Ex);
+        await Gx(xx, "rocket-launch", xx("studio:gameNotPublishedTitle", {
+          game: Kx.name
+        }), xx("studio:publishInStudio"), Hx)
+      }(xx, Ex.message), !0) : (Tx === rx.e.schematicBanned.code || Tx === rx.e.customGameTakenDown.code) && (ux(dx()).then((Ex => {
+        Sx(xx, Ex)
+      })), !0)
+    }
+
+    function Sx(xx, Ex) {
+      !0 !== (null === Ex || void 0 === Ex ? void 0 : Ex.takenDown) ? ax(xx, xx("general:cantJoinThisGame"), rx.e.customGameTakenDown.text) : Gx(xx, "lock", xx("studio:gameTakenDownTitle", {
+        game: Ex.name
+      }), xx("studio:viewInStudio"), Ex.schematicId)
+    }
+
+    function dx() {
+      return (0, vx.p)(fx.gameBridge.latest("connectedGame").gameNameWithVariation)
+    }
+    async function Gx(xx, Ex, Hx, Kx, rx) {
+      !0 === await px.NotificationProvider.showPromptPopup({
+        icon: Ex,
+        title: Hx,
+        confirmText: Kx,
+        cancelText: xx("general:cancel")
+      }).getResult() && (0, Zx.navigatePreserveSearch)((0, jx.p)((0, Bx.e)(rx), "manage"))
+    }
+    async function ux(xx) {
+      try {
+        return await Tx.d.getGame(await hx.userContextManager.getCurrentUserContext(), xx, !0)
+      } catch (Ex) {
+        return (0, Tx.h)(Ex) || console.error(`Failed to get game ${xx}`, Ex), null
+      }
+    }
+
+    function ax(xx, Ex, Hx) {
+      px.NotificationProvider.showPromptPopup({
+        icon: "lock",
+        title: Ex,
+        subtitle: Hx,
+        confirmText: xx("general:ok"),
+        cancelText: ""
+      })
+    }
+  },
+  11689: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => vx,
+      f: () => fx,
+      j: () => Bx,
+      m: () => Tx,
+      q: () => px,
+      t: () => Px,
+      v: () => hx
+    });
+    var Kx = Hx(873),
+      rx = Hx(6524);
+
+    function vx(xx) {
+      return Bx(xx) === Kx.e.gameOrPluginOnPlayerAuthRejected.code
+    }
+
+    function Bx(xx) {
+      return "object" === typeof xx && null !== xx ? xx.code : void 0
+    }
+    const ox = new Set([Kx.e.failedConnectionArgs.code, Kx.e.failedConnectionArgs2.code, Kx.e.failedConnectionArgs4.code, Kx.e.failedConnectionArgs5.code]);
+
+    function fx(xx) {
+      return "refused" === (null === xx || void 0 === xx ? void 0 : xx.at) && ox.has(xx.code)
+    }
+    let cx = 0;
+
+    function Tx() {
+      return cx++, 1 === cx ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
+    }
+
+    function px(xx) {
+      var Ex;
+      return null !== (Ex = Object.keys(rx.c).find((Ex => rx.c[Ex] === xx))) && void 0 !== Ex ? Ex : null
+    }
+
+    function hx(xx) {
+      return "notWhitelisted" === xx ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    }
+    const Px = {
+      private: "customLobby:cantJoinPrivate",
+      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
+      banned: "customLobby:cantJoinBanned",
+      adminLocked: "customLobby:cantJoinAdminLocked"
+    }
+  },
+  40183: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx,
+      d: () => Kx
+    });
+    const Kx = "skyblockSkills",
+      rx = "skills_test_gym"
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -1,303 +1,311 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  63953: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      drawBlockIcon: () => Jf,
-      drawBlockIconUrl: () => rf,
-      getDrawnBlockIcon: () => Uf,
-      resetBlockIconDrawingForTests: () => of
+  64012: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      drawBlockIcon: () => Gx,
+      drawBlockIconUrl: () => ux,
+      getDrawnBlockIcon: () => dx,
+      resetBlockIconDrawingForTests: () => jx
     });
-    var bf = If(53633);
-    const ef = {
+    var Kx = Hx(53820);
+    const rx = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      Lf = {
+      vx = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      nf = {
+      Bx = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const Ef = 1e-6;
+    const ox = 1e-6;
 
-    function af(ff, tf, If, bf) {
+    function fx(xx, Ex, Hx, Kx) {
       let {
-        origin: ef,
-        across: Lf,
-        down: nf,
-        texture: af,
-        rect: [df, sf, Df, zf],
-        shade: uf
-      } = bf;
-      const Xf = Lf.x * nf.y - Lf.y * nf.x;
-      if (Math.abs(Xf) < 1e-9) return;
-      const of = [ef.x, ef.x + Lf.x, ef.x + nf.x, ef.x + Lf.x + nf.x], Cf = [ef.y, ef.y + Lf.y, ef.y + nf.y, ef.y + Lf.y + nf.y], wf = Math.max(0, Math.floor(Math.min(...of))), Uf = Math.min(If - 1, Math.ceil(Math.max(...of))), Jf = Math.max(0, Math.floor(Math.min(...Cf))), rf = Math.min(If - 1, Math.ceil(Math.max(...Cf)));
-      for (let Tf = Jf; Tf <= rf; Tf++)
-        for (let bf = wf; bf <= Uf; bf++) {
-          const of = bf + .5 - ef.x, Cf = Tf + .5 - ef.y, wf = (of * nf.y - Cf * nf.x) / Xf, Uf = (Lf.x * Cf - Lf.y * of) / Xf;
-          if (wf < -Ef || wf > 1 + Ef || Uf < -Ef || Uf > 1 + Ef) continue;
-          const Jf = Tf * If + bf;
-          tf[Jf] = 1;
-          const rf = df + Math.min(Math.max(wf, 0), 1) * (Df - df),
-            Of = sf + Math.min(Math.max(Uf, 0), 1) * (zf - sf),
-            kf = Math.min(af.width - 1, Math.floor(rf * af.width)),
-            Kf = 4 * (Math.min(af.height - 1, Math.floor(Of * af.height)) * af.width + kf),
-            lf = af.pixels[Kf + 3] / 255;
-          if (0 === lf) continue;
-          const Bf = 4 * Jf,
-            Qf = ff[Bf + 3] / 255 * (1 - lf),
-            Yf = lf + Qf;
-          for (let tf = 0; tf < 3; tf++) ff[Bf + tf] = (af.pixels[Kf + tf] * uf * lf + ff[Bf + tf] * Qf) / Yf;
-          ff[Bf + 3] = 255 * Yf
+        origin: rx,
+        across: vx,
+        down: Bx,
+        texture: fx,
+        rect: [cx, Tx, px, hx],
+        shade: Px
+      } = Kx;
+      const Zx = vx.x * Bx.y - vx.y * Bx.x;
+      if (Math.abs(Zx) < 1e-9) return;
+      const jx = [rx.x, rx.x + vx.x, rx.x + Bx.x, rx.x + vx.x + Bx.x],
+        Yx = [rx.y, rx.y + vx.y, rx.y + Bx.y, rx.y + vx.y + Bx.y],
+        Sx = Math.max(0, Math.floor(Math.min(...jx))),
+        dx = Math.min(Hx - 1, Math.ceil(Math.max(...jx))),
+        Gx = Math.max(0, Math.floor(Math.min(...Yx))),
+        ux = Math.min(Hx - 1, Math.ceil(Math.max(...Yx)));
+      for (let ax = Gx; ax <= ux; ax++)
+        for (let Kx = Sx; Kx <= dx; Kx++) {
+          const jx = Kx + .5 - rx.x,
+            Yx = ax + .5 - rx.y,
+            Sx = (jx * Bx.y - Yx * Bx.x) / Zx,
+            dx = (vx.x * Yx - vx.y * jx) / Zx;
+          if (Sx < -ox || Sx > 1 + ox || dx < -ox || dx > 1 + ox) continue;
+          const Gx = ax * Hx + Kx;
+          Ex[Gx] = 1;
+          const ux = cx + Math.min(Math.max(Sx, 0), 1) * (px - cx),
+            Rx = Tx + Math.min(Math.max(dx, 0), 1) * (hx - Tx),
+            tx = Math.min(fx.width - 1, Math.floor(ux * fx.width)),
+            Ax = 4 * (Math.min(fx.height - 1, Math.floor(Rx * fx.height)) * fx.width + tx),
+            bx = fx.pixels[Ax + 3] / 255;
+          if (0 === bx) continue;
+          const Qx = 4 * Gx,
+            nx = xx[Qx + 3] / 255 * (1 - bx),
+            wx = bx + nx;
+          for (let Ex = 0; Ex < 3; Ex++) xx[Qx + Ex] = (fx.pixels[Ax + Ex] * Px * bx + xx[Qx + Ex] * nx) / wx;
+          xx[Qx + 3] = 255 * wx
         }
     }
-    var df = If(42249),
-      sf = If(37194);
-    const Df = new Map,
-      zf = new Map,
-      uf = new Map,
-      Xf = new Map;
+    var cx = Hx(42432),
+      Tx = Hx(37288);
+    const px = new Map,
+      hx = new Map,
+      Px = new Map,
+      Zx = new Map;
 
-    function of() {
-      Df.clear(), zf.clear(), uf.clear(), Xf.clear()
+    function jx() {
+      px.clear(), hx.clear(), Px.clear(), Zx.clear()
     }
 
-    function Cf(ff, tf, If) {
-      return `${tf}|${If}|${ff}`
+    function Yx(xx, Ex, Hx) {
+      return `${Ex}|${Hx}|${xx}`
     }
 
-    function wf(ff, tf, If) {
-      let bf = ff.get(tf);
-      return void 0 === bf && (bf = If().catch((If => {
-        throw ff.delete(tf), If
-      })), ff.set(tf, bf)), bf
+    function Sx(xx, Ex, Hx) {
+      let Kx = xx.get(Ex);
+      return void 0 === Kx && (Kx = Hx().catch((Hx => {
+        throw xx.delete(Ex), Hx
+      })), xx.set(Ex, Kx)), Kx
     }
 
-    function Uf(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return zf.get(Cf(ff, tf, If))
+    function dx(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return hx.get(Yx(xx, Ex, Hx))
     }
 
-    function Jf(ff, tf, If, bf) {
-      const ef = Cf(ff, tf, If);
-      return wf(Df, ef, (async () => {
-        const Lf = await Tf(bf(ff), tf, If);
-        return zf.set(ef, Lf), Lf
+    function Gx(xx, Ex, Hx, Kx) {
+      const rx = Yx(xx, Ex, Hx);
+      return Sx(px, rx, (async () => {
+        const vx = await ax(Kx(xx), Ex, Hx);
+        return hx.set(rx, vx), vx
       }))
     }
 
-    function rf(ff, tf, If, bf) {
-      return wf(uf, Cf(ff, tf, If), (async () => {
-        const ef = bf(ff),
-          Lf = await (0, df.b)(ef, tf, If);
-        if (null !== Lf) return Lf;
-        const nf = await Tf(ef, tf, If);
-        return (0, sf.x)("encodeMs", (() => nf.toDataURL()))
+    function ux(xx, Ex, Hx, Kx) {
+      return Sx(Px, Yx(xx, Ex, Hx), (async () => {
+        const rx = Kx(xx),
+          vx = await (0, cx.e)(rx, Ex, Hx);
+        if (null !== vx) return vx;
+        const Bx = await ax(rx, Ex, Hx);
+        return (0, Tx.m)("encodeMs", (() => Bx.toDataURL()))
       }))
     }
-    async function Tf(ff, tf, If) {
+    async function ax(xx, Ex, Hx) {
       let {
-        top: Ef,
-        left: df,
-        right: Df,
-        itemType: zf
-      } = ff;
-      const [uf, Xf, of] = await Promise.all([Of(Ef), Of(df), Of(Df)]);
-      return (0, sf.q)(!1), (0, sf.x)("rasterMs", (() => {
-        const ff = function(ff, tf, If, ef) {
-            const Lf = (0, bf.e)(If, ef),
-              nf = Lf * bf.c.across,
-              Ef = Lf * bf.c.down,
-              df = Lf * bf.c.up,
-              sf = Math.max(...tf.boxes.map((ff => ff[4]))),
-              Df = If / 2,
-              zf = Ef + (If - Ef - Ef - sf * df) / 2,
-              uf = (ff, tf, If) => ({
-                x: Df + (ff - If) * nf,
-                y: zf - Ef + (ff + If) * Ef + (sf - tf) * df
+        top: ox,
+        left: cx,
+        right: px,
+        itemType: hx
+      } = xx;
+      const [Px, Zx, jx] = await Promise.all([Rx(ox), Rx(cx), Rx(px)]);
+      return (0, Tx.i)(!1), (0, Tx.m)("rasterMs", (() => {
+        const xx = function(xx, Ex, Hx, rx) {
+            const vx = (0, Kx.h)(Hx, rx),
+              Bx = vx * Kx.c.across,
+              ox = vx * Kx.c.down,
+              cx = vx * Kx.c.up,
+              Tx = Math.max(...Ex.boxes.map((xx => xx[4]))),
+              px = Hx / 2,
+              hx = ox + (Hx - ox - ox - Tx * cx) / 2,
+              Px = (xx, Ex, Hx) => ({
+                x: px + (xx - Hx) * Bx,
+                y: hx - ox + (xx + Hx) * ox + (Tx - Ex) * cx
               }),
-              Xf = (ff, If, bf, ef, Lf, nf) => ({
-                origin: ff,
+              Zx = (xx, Hx, Kx, rx, vx, Bx) => ({
+                origin: xx,
                 across: {
-                  x: If.x - ff.x,
-                  y: If.y - ff.y
+                  x: Hx.x - xx.x,
+                  y: Hx.y - xx.y
                 },
                 down: {
-                  x: bf.x - ff.x,
-                  y: bf.y - ff.y
+                  x: Kx.x - xx.x,
+                  y: Kx.y - xx.y
                 },
-                texture: ef,
-                rect: tf.cropFaces ? Lf : [0, 0, 1, 1],
-                shade: nf
+                texture: rx,
+                rect: Ex.cropFaces ? vx : [0, 0, 1, 1],
+                shade: Bx
               }),
-              of = new Uint8ClampedArray(If * If * 4),
-              Cf = new Uint8Array(If * If),
-              wf = bf.d;
-            for (const [bf, Uf, Jf, rf, Tf, Of] of tf.boxes) {
-              const tf = Xf(uf(rf, Tf, Of), uf(rf, Tf, Jf), uf(rf, Uf, Of), ff.right, [1 - Of, 1 - Tf, 1 - Jf, 1 - Uf], wf.right),
-                ef = Xf(uf(bf, Tf, Of), uf(rf, Tf, Of), uf(bf, Uf, Of), ff.left, [bf, 1 - Tf, rf, 1 - Uf], wf.left),
-                Lf = Xf(uf(bf, Tf, Jf), uf(rf, Tf, Jf), uf(bf, Tf, Of), ff.top, [bf, Jf, rf, Of], wf.top);
-              for (const ff of [tf, ef, Lf]) af(of, Cf, If, ff)
+              jx = new Uint8ClampedArray(Hx * Hx * 4),
+              Yx = new Uint8Array(Hx * Hx),
+              Sx = Kx.e;
+            for (const [Kx, dx, Gx, ux, ax, Rx] of Ex.boxes) {
+              const Ex = Zx(Px(ux, ax, Rx), Px(ux, ax, Gx), Px(ux, dx, Rx), xx.right, [1 - Rx, 1 - ax, 1 - Gx, 1 - dx], Sx.right),
+                rx = Zx(Px(Kx, ax, Rx), Px(ux, ax, Rx), Px(Kx, dx, Rx), xx.left, [Kx, 1 - ax, ux, 1 - dx], Sx.left),
+                vx = Zx(Px(Kx, ax, Gx), Px(ux, ax, Gx), Px(Kx, ax, Rx), xx.top, [Kx, Gx, ux, Rx], Sx.top);
+              for (const xx of [Ex, rx, vx]) fx(jx, Yx, Hx, xx)
             }
-            return (0, bf.i)(of, If, ef, (ff => 1 === Cf[ff])), of
+            return (0, Kx.k)(jx, Hx, rx, (xx => 1 === Yx[xx])), jx
           }({
-            top: uf,
-            left: Xf,
-            right: of
-          }, function(ff) {
-            return "SlabBlock" === ff ? Lf : "StairsBlock" === ff ? nf : ef
-          }(zf), tf, If),
-          Ef = document.createElement("canvas");
-        Ef.width = tf, Ef.height = tf;
-        const df = Ef.getContext("2d", {
+            top: Px,
+            left: Zx,
+            right: jx
+          }, function(xx) {
+            return "SlabBlock" === xx ? vx : "StairsBlock" === xx ? Bx : rx
+          }(hx), Ex, Hx),
+          ox = document.createElement("canvas");
+        ox.width = Ex, ox.height = Ex;
+        const cx = ox.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!df) throw new Error("Failed to get 2D context");
-        return df.putImageData(new ImageData(ff, tf, tf), 0, 0), Ef
+        if (!cx) throw new Error("Failed to get 2D context");
+        return cx.putImageData(new ImageData(xx, Ex, Ex), 0, 0), ox
       }))
     }
 
-    function Of(ff) {
-      return wf(Xf, ff, (async () => {
-        const tf = await (0, df.e)(ff);
-        return (0, sf.x)("textureMs", (() => {
-          const ff = document.createElement("canvas");
-          ff.width = tf.width, ff.height = tf.height;
-          const If = ff.getContext("2d", {
+    function Rx(xx) {
+      return Sx(Zx, xx, (async () => {
+        const Ex = await (0, cx.i)(xx);
+        return (0, Tx.m)("textureMs", (() => {
+          const xx = document.createElement("canvas");
+          xx.width = Ex.width, xx.height = Ex.height;
+          const Hx = xx.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!If) throw new Error("Failed to get 2D context");
-          return If.drawImage(tf, 0, 0), {
-            width: tf.width,
-            height: tf.height,
-            pixels: If.getImageData(0, 0, tf.width, tf.height).data
+          if (!Hx) throw new Error("Failed to get 2D context");
+          return Hx.drawImage(Ex, 0, 0), {
+            width: Ex.width,
+            height: Ex.height,
+            pixels: Hx.getImageData(0, 0, Ex.width, Ex.height).data
           }
         }))
       }))
     }
   },
-  53633: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => bf,
-      d: () => af,
-      e: () => nf,
-      i: () => zf,
-      m: () => df
+  53820: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Kx,
+      e: () => fx,
+      h: () => Bx,
+      k: () => hx,
+      o: () => cx
     });
-    const bf = {
+    const Kx = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      ef = .6,
-      Lf = {
-        width: 2 * bf.across,
-        height: 2 * bf.down + bf.up
+      rx = .6,
+      vx = {
+        width: 2 * Kx.across,
+        height: 2 * Kx.down + Kx.up
       };
 
-    function nf(ff, tf) {
-      const If = tf > 0 ? tf + 1 : 0,
-        nf = ff * ef - tf / bf.across;
-      return Math.max(0, Math.min(nf, (ff - 2 * If) / Lf.height))
+    function Bx(xx, Ex) {
+      const Hx = Ex > 0 ? Ex + 1 : 0,
+        Bx = xx * rx - Ex / Kx.across;
+      return Math.max(0, Math.min(Bx, (xx - 2 * Hx) / vx.height))
     }
-    const Ef = [15, 15, 15],
-      af = {
+    const ox = [15, 15, 15],
+      fx = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function df(ff, tf, If, bf) {
+    function cx(xx, Ex, Hx, Kx) {
       const {
-        vertices: ef,
-        uvs: Ef,
-        indices: af,
-        shades: df
-      } = ff, sf = function(ff, tf) {
-        const If = nf(ff, tf),
-          bf = Lf.width * If,
-          ef = Lf.height * If;
+        vertices: rx,
+        uvs: ox,
+        indices: fx,
+        shades: cx
+      } = xx, Tx = function(xx, Ex) {
+        const Hx = Bx(xx, Ex),
+          Kx = vx.width * Hx,
+          rx = vx.height * Hx;
         return {
-          left: (ff - bf) / 2,
-          top: (ff - ef) / 2,
-          width: bf,
-          height: ef
+          left: (xx - Kx) / 2,
+          top: (xx - rx) / 2,
+          width: Kx,
+          height: rx
         }
-      }(If, bf), Df = new Float32Array(ef.length);
-      for (let Lf = 0; Lf < ef.length; Lf += 3) Df[Lf] = sf.left + ef[Lf] * sf.width, Df[Lf + 1] = sf.top + ef[Lf + 1] * sf.height, Df[Lf + 2] = ef[Lf + 2];
-      const uf = new Float32Array(If * If).fill(-1 / 0),
-        Xf = new Uint8ClampedArray(If * If * 4),
-        of = 255 * ff.alphaCutoff;
-      for (let Lf = 0; Lf < af.length; Lf += 3) {
-        const [ff, bf, ef] = [af[Lf], af[Lf + 1], af[Lf + 2]], [nf, sf, zf] = [3 * ff, 3 * bf, 3 * ef], [Cf, wf, Uf, Jf, rf, Tf] = [Df[nf], Df[nf + 1], Df[sf], Df[sf + 1], Df[zf], Df[zf + 1]], Of = (Uf - Cf) * (Tf - wf) - (rf - Cf) * (Jf - wf);
-        if (Math.abs(Of) < 1e-9) continue;
-        const kf = df[Lf / 3],
-          [Kf, lf, Bf, Qf, Yf, Af] = [Ef[2 * ff], Ef[2 * ff + 1], Ef[2 * bf], Ef[2 * bf + 1], Ef[2 * ef], Ef[2 * ef + 1]],
-          Sf = Math.max(0, Math.floor(Math.min(Cf, Uf, rf))),
-          Vf = Math.min(If - 1, Math.ceil(Math.max(Cf, Uf, rf))),
-          jf = Math.max(0, Math.floor(Math.min(wf, Jf, Tf))),
-          Rf = Math.min(If - 1, Math.ceil(Math.max(wf, Jf, Tf)));
-        for (let Lf = jf; Lf <= Rf; Lf++)
-          for (let ff = Sf; ff <= Vf; ff++) {
-            const [bf, ef] = [ff + .5, Lf + .5], Ef = ((bf - Cf) * (Tf - wf) - (rf - Cf) * (ef - wf)) / Of, af = ((Uf - Cf) * (ef - wf) - (bf - Cf) * (Jf - wf)) / Of, df = 1 - Ef - af;
-            if (df < 0 || Ef < 0 || af < 0) continue;
-            const Sf = df * Df[nf + 2] + Ef * Df[sf + 2] + af * Df[zf + 2],
-              Vf = Lf * If + ff;
-            if (Sf <= uf[Vf]) continue;
-            const jf = Math.max(0, Math.min(tf.width - 1, Math.floor((df * Kf + Ef * Bf + af * Yf) * tf.width))),
-              Rf = 4 * (Math.max(0, Math.min(tf.height - 1, Math.floor((df * lf + Ef * Qf + af * Af) * tf.height))) * tf.width + jf);
-            tf.pixels[Rf + 3] < of || (uf[Vf] = Sf, Xf[4 * Vf] = tf.pixels[Rf] * kf, Xf[4 * Vf + 1] = tf.pixels[Rf + 1] * kf, Xf[4 * Vf + 2] = tf.pixels[Rf + 2] * kf, Xf[4 * Vf + 3] = 255)
+      }(Hx, Kx), px = new Float32Array(rx.length);
+      for (let vx = 0; vx < rx.length; vx += 3) px[vx] = Tx.left + rx[vx] * Tx.width, px[vx + 1] = Tx.top + rx[vx + 1] * Tx.height, px[vx + 2] = rx[vx + 2];
+      const Px = new Float32Array(Hx * Hx).fill(-1 / 0),
+        Zx = new Uint8ClampedArray(Hx * Hx * 4),
+        jx = 255 * xx.alphaCutoff;
+      for (let vx = 0; vx < fx.length; vx += 3) {
+        const [xx, Kx, rx] = [fx[vx], fx[vx + 1], fx[vx + 2]], [Bx, Tx, hx] = [3 * xx, 3 * Kx, 3 * rx], [Yx, Sx, dx, Gx, ux, ax] = [px[Bx], px[Bx + 1], px[Tx], px[Tx + 1], px[hx], px[hx + 1]], Rx = (dx - Yx) * (ax - Sx) - (ux - Yx) * (Gx - Sx);
+        if (Math.abs(Rx) < 1e-9) continue;
+        const tx = cx[vx / 3],
+          [Ax, bx, Qx, nx, wx, Dx] = [ox[2 * xx], ox[2 * xx + 1], ox[2 * Kx], ox[2 * Kx + 1], ox[2 * rx], ox[2 * rx + 1]],
+          Fx = Math.max(0, Math.floor(Math.min(Yx, dx, ux))),
+          Xx = Math.min(Hx - 1, Math.ceil(Math.max(Yx, dx, ux))),
+          qx = Math.max(0, Math.floor(Math.min(Sx, Gx, ax))),
+          gx = Math.min(Hx - 1, Math.ceil(Math.max(Sx, Gx, ax)));
+        for (let vx = qx; vx <= gx; vx++)
+          for (let xx = Fx; xx <= Xx; xx++) {
+            const [Kx, rx] = [xx + .5, vx + .5], ox = ((Kx - Yx) * (ax - Sx) - (ux - Yx) * (rx - Sx)) / Rx, fx = ((dx - Yx) * (rx - Sx) - (Kx - Yx) * (Gx - Sx)) / Rx, cx = 1 - ox - fx;
+            if (cx < 0 || ox < 0 || fx < 0) continue;
+            const Fx = cx * px[Bx + 2] + ox * px[Tx + 2] + fx * px[hx + 2],
+              Xx = vx * Hx + xx;
+            if (Fx <= Px[Xx]) continue;
+            const qx = Math.max(0, Math.min(Ex.width - 1, Math.floor((cx * Ax + ox * Qx + fx * wx) * Ex.width))),
+              gx = 4 * (Math.max(0, Math.min(Ex.height - 1, Math.floor((cx * bx + ox * nx + fx * Dx) * Ex.height))) * Ex.width + qx);
+            Ex.pixels[gx + 3] < jx || (Px[Xx] = Fx, Zx[4 * Xx] = Ex.pixels[gx] * tx, Zx[4 * Xx + 1] = Ex.pixels[gx + 1] * tx, Zx[4 * Xx + 2] = Ex.pixels[gx + 2] * tx, Zx[4 * Xx + 3] = 255)
           }
       }
-      return zf(Xf, If, bf), Xf
+      return hx(Zx, Hx, Kx), Zx
     }
-    let sf = NaN,
-      Df = new Int32Array(0);
+    let Tx = NaN,
+      px = new Int32Array(0);
 
-    function zf(ff, tf, If) {
-      let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : tf => 0 !== ff[4 * tf + 3];
-      const ef = new Uint8Array(tf * tf);
-      for (let Ef = 0; Ef < tf * tf; Ef++) ef[Ef] = bf(Ef) ? 1 : 0;
-      const Lf = (ff, If) => ff >= 0 && If >= 0 && ff < tf && If < tf && 0 === ef[If * tf + ff],
-        nf = new Float32Array(tf * tf).fill(1 / 0),
-        af = function(ff) {
-          if (ff !== sf) {
-            const tf = Math.ceil(ff + 1),
-              If = [];
-            for (let bf = -tf; bf <= tf; bf++)
-              for (let ef = -tf; ef <= tf; ef++) {
-                const tf = ef * ef + bf * bf;
-                tf > 0 && tf < (ff + 1) ** 2 && If.push(ef, bf, tf)
+    function hx(xx, Ex, Hx) {
+      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ex => 0 !== xx[4 * Ex + 3];
+      const rx = new Uint8Array(Ex * Ex);
+      for (let ox = 0; ox < Ex * Ex; ox++) rx[ox] = Kx(ox) ? 1 : 0;
+      const vx = (xx, Hx) => xx >= 0 && Hx >= 0 && xx < Ex && Hx < Ex && 0 === rx[Hx * Ex + xx],
+        Bx = new Float32Array(Ex * Ex).fill(1 / 0),
+        fx = function(xx) {
+          if (xx !== Tx) {
+            const Ex = Math.ceil(xx + 1),
+              Hx = [];
+            for (let Kx = -Ex; Kx <= Ex; Kx++)
+              for (let rx = -Ex; rx <= Ex; rx++) {
+                const Ex = rx * rx + Kx * Kx;
+                Ex > 0 && Ex < (xx + 1) ** 2 && Hx.push(rx, Kx, Ex)
               }
-            sf = ff, Df = Int32Array.from(If)
+            Tx = xx, px = Int32Array.from(Hx)
           }
-          return Df
-        }(If);
-      for (let Ef = 0; Ef < tf; Ef++)
-        for (let ff = 0; ff < tf; ff++) {
-          if (1 === ef[Ef * tf + ff] && (Lf(ff - 1, Ef) || Lf(ff + 1, Ef) || Lf(ff, Ef - 1) || Lf(ff, Ef + 1)))
-            for (let If = 0; If < af.length; If += 3) {
-              const bf = ff + af[If],
-                ef = Ef + af[If + 1];
-              if (bf >= 0 && ef >= 0 && bf < tf && ef < tf) {
-                const ff = ef * tf + bf;
-                nf[ff] = Math.min(nf[ff], af[If + 2])
+          return px
+        }(Hx);
+      for (let ox = 0; ox < Ex; ox++)
+        for (let xx = 0; xx < Ex; xx++) {
+          if (1 === rx[ox * Ex + xx] && (vx(xx - 1, ox) || vx(xx + 1, ox) || vx(xx, ox - 1) || vx(xx, ox + 1)))
+            for (let Hx = 0; Hx < fx.length; Hx += 3) {
+              const Kx = xx + fx[Hx],
+                rx = ox + fx[Hx + 1];
+              if (Kx >= 0 && rx >= 0 && Kx < Ex && rx < Ex) {
+                const xx = rx * Ex + Kx;
+                Bx[xx] = Math.min(Bx[xx], fx[Hx + 2])
               }
             }
         }
-      for (let df = 0; df < tf * tf; df++) 1 !== ef[df] && nf[df] !== 1 / 0 && (ff.set(Ef, 4 * df), ff[4 * df + 3] = Math.round(255 * Math.min(1, If + 1 - Math.sqrt(nf[df]))))
+      for (let cx = 0; cx < Ex * Ex; cx++) 1 !== rx[cx] && Bx[cx] !== 1 / 0 && (xx.set(ox, 4 * cx), xx[4 * cx + 3] = Math.round(255 * Math.min(1, Hx + 1 - Math.sqrt(Bx[cx]))))
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

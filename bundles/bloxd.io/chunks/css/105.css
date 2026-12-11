@@ -1,0 +1,992 @@
+.SettingsMenu {
+  color: #fff;
+  display: flex;
+  flex: 1 0 1rem;
+  overflow: hidden;
+  pointer-events: all;
+  position: relative;
+  width: 100%;
+  z-index: 2
+}
+
+.SettingsMenu .SettingsMenuRight {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  overflow-y: scroll
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: .5rem;
+  max-width: 60rem;
+  padding: 2rem;
+  width: 100%
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox {
+  --boxEdgeWidth: var(--oldUiEdge, 1px);
+  --boxRimWidth: var(--oldUiFlat, 0.15rem);
+  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
+  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxSink: min(0.15rem, var(--boxStripDepth));
+  --boxEdgeColour: #101010;
+  --boxRimColour: hsla(0, 0%, 96%, .12);
+  --boxStripColour: #1d2540;
+  --boxOffset: 0px;
+  --boxArt: none;
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  background-color: #2e3a66;
+  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
+  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
+  background-position: left 0 bottom calc(var(--boxOffset) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
+  background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
+  border: var(--boxEdgeWidth) solid transparent;
+  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  opacity: 1;
+  padding: 1rem
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox.SettingBoxFeatured,
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox.SettingBoxWarning {
+  --boxEdgeColour: #ffb914
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox.SettingBoxDisabled {
+  opacity: .5;
+  pointer-events: none
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox {
+  box-shadow: inset var(--oldUiFlat, .15rem) 0 0 0 hsla(0, 0%, 96%, .12), inset calc(var(--oldUiFlat, .15rem)*-1) 0 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:first-of-type {
+  box-shadow: inset var(--oldUiFlat, .15rem) 0 0 0 hsla(0, 0%, 96%, .12), inset calc(var(--oldUiFlat, .15rem)*-1) 0 0 0 hsla(0, 0%, 96%, .12), inset 0 var(--oldUiFlat, .15rem) 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:last-of-type {
+  box-shadow: inset var(--oldUiFlat, .15rem) 0 0 0 hsla(0, 0%, 96%, .12), inset calc(var(--oldUiFlat, .15rem)*-1) 0 0 0 hsla(0, 0%, 96%, .12), inset 0 calc(var(--oldUiFlat, .15rem)*-1) 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:only-of-type {
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent)
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:not(:last-of-type) {
+  border-bottom: none
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:not(:first-of-type) {
+  border-top: none
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .VerticalChunkLoadSlider .rangeslider {
+  width: 35%
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingsBoxWarning {
+  background-color: #ffb914;
+  border: 1px solid #ffb914;
+  color: #000;
+  font-size: 1rem;
+  padding: .4rem .5rem;
+  text-shadow: 0 0 0 #000
+}
+
+.SettingsMenu .SettingsMenuRight .SettingsMenuRightFooter {
+  border-top: 2px solid hsla(0, 0%, 96%, .1);
+  box-sizing: border-box;
+  display: flex;
+  justify-content: flex-end;
+  padding: .5rem 1rem;
+  width: 100%
+}
+
+.SettingBoxWithButton {
+  gap: .5rem 1rem
+}
+
+.SegmentedSettingRow,
+.SettingBoxWithButton {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between
+}
+
+.SegmentedSettingRow {
+  gap: .75rem
+}
+
+.CheckboxContainer {
+  color: #fff;
+  cursor: pointer
+}
+
+.CheckboxContainer .CheckboxInputAndText {
+  align-items: center;
+  display: flex
+}
+
+.CheckboxContainer .CheckboxInputAndText .CheckboxText {
+  font-size: 1.25rem;
+  margin-left: 1rem;
+  text-align: left
+}
+
+.CheckboxContainer .CheckboxInputAndText .CheckboxDescription {
+  color: #d2d2d2;
+  font-size: .9rem;
+  margin-left: 1rem;
+  text-align: left
+}
+
+.SettingsTextDiv {
+  font-size: 1.25rem;
+  margin-top: .7rem
+}
+
+.SettingsTextInputCircleInfo {
+  margin-left: .7rem
+}
+
+.SettingsTextInput {
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  padding: .8rem;
+  text-align: start;
+  width: 25rem
+}
+
+.SliderText {
+  color: #fff
+}
+
+.SettingsSlider {
+  margin: auto
+}
+
+.SliderHeader {
+  align-items: center;
+  display: flex;
+  gap: .75rem;
+  justify-content: space-between;
+  min-height: 2rem
+}
+
+@media(pointer:coarse) {
+  .SliderHeader {
+    min-height: 44px
+  }
+}
+
+.SliderHeader .SliderText {
+  min-width: 0
+}
+
+.SliderHeader .SecondaryButton {
+  flex-shrink: 0;
+  font-size: 1rem
+}
+
+@media(pointer:coarse) {
+  .SliderHeader .SecondaryButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SliderDiv {
+  margin: auto
+}
+
+.SliderCapped .rangeslider {
+  background-image: linear-gradient(to right, transparent calc(16px + (100% - 32px)*var(--slider-selectable)), hsla(0, 0%, 51%, .5) calc(16px + (100% - 32px)*var(--slider-selectable)))
+}
+
+.SettingNote {
+  color: #d2d2d2;
+  font-size: 1rem
+}
+
+.CheckboxContainer .SettingNote {
+  margin-top: .4rem
+}
+
+.rangeslider {
+  background: #171d33;
+  border-radius: 0;
+  margin: 20px 0;
+  position: relative;
+  touch-action: none
+}
+
+.rangeslider,
+.rangeslider .rangeslider__fill {
+  border-radius: 0;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .4);
+  display: block
+}
+
+.rangeslider .rangeslider__handle {
+  background: #f6f6f6;
+  border: 1px solid #101010;
+  border-radius: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .4), 0 -1px 3px rgba(0, 0, 0, .4);
+  cursor: pointer;
+  display: inline-block;
+  position: absolute
+}
+
+@media(pointer:coarse) {
+  .rangeslider .rangeslider__handle:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.rangeslider .rangeslider__handle .rangeslider__active {
+  opacity: 1
+}
+
+.rangeslider .rangeslider__handle-tooltip {
+  background-color: #394980;
+  color: #fff;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 400;
+  height: 40px;
+  left: 50%;
+  position: absolute;
+  text-align: center;
+  transform: translate3d(-50%, 0, 0);
+  width: 40px
+}
+
+.rangeslider .rangeslider__handle-tooltip span {
+  display: inline-block;
+  line-height: 100%;
+  margin-top: 12px
+}
+
+.rangeslider .rangeslider__handle-tooltip:after {
+  content: " ";
+  height: 0;
+  position: absolute;
+  width: 0
+}
+
+.rangeslider-horizontal {
+  height: 12px
+}
+
+.rangeslider-horizontal .rangeslider__fill {
+  background-color: #2e80ee;
+  height: 100%;
+  top: 0
+}
+
+.rangeslider-horizontal .rangeslider__handle {
+  height: 30px;
+  top: 50%;
+  transform: translate3d(-50%, -50%, 0);
+  width: 30px
+}
+
+.rangeslider-horizontal .rangeslider__handle:after {
+  background-color: #d2d2d2;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, .4), inset 0 -1px 3px rgba(0, 0, 0, .4);
+  content: " ";
+  height: 16px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 16px
+}
+
+.rangeslider-horizontal .rangeslider__handle-tooltip {
+  top: -55px
+}
+
+.rangeslider-horizontal .rangeslider__handle-tooltip:after {
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-top: 8px solid #394980;
+  bottom: -8px;
+  left: 50%;
+  transform: translate3d(-50%, 0, 0)
+}
+
+.rangeslider-vertical {
+  background-color: transparent;
+  height: 150px;
+  margin: 20px auto;
+  max-width: 10px
+}
+
+.rangeslider-vertical .rangeslider__fill,
+.rangeslider-vertical .rangeslider__handle {
+  position: absolute
+}
+
+.rangeslider-vertical .rangeslider__fill {
+  background-color: #2e80ee;
+  bottom: 0;
+  box-shadow: none;
+  width: 100%
+}
+
+.rangeslider-vertical .rangeslider__handle {
+  box-shadow: none;
+  height: 10px;
+  left: -10px;
+  width: 30px
+}
+
+.rangeslider-vertical .rangeslider__handle-tooltip {
+  left: -100%;
+  top: 50%;
+  transform: translate3d(-50%, -50%, 0)
+}
+
+.rangeslider-vertical .rangeslider__handle-tooltip:after {
+  border-bottom: 8px solid transparent;
+  border-left: 8px solid #394980;
+  border-top: 8px solid transparent;
+  left: 100%;
+  top: 12px
+}
+
+.rangeslider-reverse.rangeslider-horizontal .rangeslider__fill {
+  right: 0
+}
+
+.rangeslider-reverse.rangeslider-vertical .rangeslider__fill {
+  bottom: inherit;
+  top: 0
+}
+
+.rangeslider__labels {
+  position: relative
+}
+
+.rangeslider-vertical .rangeslider__labels {
+  height: 100%;
+  left: 10px;
+  list-style-type: none;
+  margin: 0 0 0 24px;
+  padding: 0;
+  position: relative;
+  text-align: left;
+  width: 250px
+}
+
+.rangeslider-vertical .rangeslider__labels .rangeslider__label-item {
+  position: absolute;
+  transform: translate3d(0, -50%, 0)
+}
+
+.rangeslider-vertical .rangeslider__labels .rangeslider__label-item:before {
+  background: #000;
+  content: "";
+  height: 2px;
+  left: -14px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  z-index: -1
+}
+
+.rangeslider__labels .rangeslider__label-item {
+  cursor: pointer;
+  display: inline-block;
+  font-size: 14px;
+  position: absolute;
+  top: 10px;
+  transform: translate3d(-50%, 0, 0)
+}
+
+.AlternativeDomainsTitle {
+  color: #f6f6f6;
+  font-size: 1.4rem;
+  margin-bottom: 1rem
+}
+
+.AlternativeDomainsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem
+}
+
+@media(forced-colors:active) {
+  .rangeslider {
+    border: 1px solid CanvasText
+  }
+
+  .rangeslider .rangeslider__fill {
+    background-color: Highlight;
+    forced-color-adjust: none
+  }
+
+  .rangeslider .rangeslider__handle {
+    background: ButtonText;
+    border-color: Canvas;
+    forced-color-adjust: none
+  }
+}
+
+.GameBackgroundScreen.InviteLinkBoxBackgroundScreen {
+  z-index: 7
+}
+
+.InviteLinkBox {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  max-width: 75vw;
+  padding: 2rem
+}
+
+.InviteLinkBoxHeader {
+  font-size: 2rem;
+  margin-bottom: 2.5rem
+}
+
+.InviteLinkBoxDescription {
+  font-size: 1.25rem;
+  line-height: 1.5em;
+  text-align: center
+}
+
+.InviteLinkBoxSubheader {
+  font-size: 1.75rem;
+  margin-bottom: .75rem
+}
+
+.CopyTextRow {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  max-width: 100%
+}
+
+.CopyTextRow .CopyTextRowText {
+  background-color: #394980;
+  border-color: #1a2139 #6578ba #6578ba #1a2139;
+  border-style: solid;
+  border-width: .2rem;
+  font-size: 1rem;
+  margin-right: 1.5rem;
+  overflow-x: auto;
+  padding: .5rem;
+  -webkit-user-select: all;
+  user-select: all;
+  white-space: nowrap
+}
+
+.CopyTextRow .CopyTextRowButton {
+  flex-shrink: 0
+}
+
+@media(pointer:coarse) {
+  .CopyTextRow .CopyTextRowButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.Crosshair {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: 1.3rem;
+  font-weight: 900;
+  justify-content: center;
+  left: 50%;
+  line-height: 1;
+  margin-top: -2px;
+  pointer-events: none;
+  position: fixed;
+  text-shadow: -1.2px 0 #000, 0 1.2px #000, 1.2px 0 #000, 0 -1.2px #000;
+  top: 50%;
+  translate: -50% -50%;
+  z-index: 1
+}
+
+.Crosshair.Touch {
+  font-size: max(1.3rem, 18px)
+}
+
+.GunCrosshairWrapper {
+  transition: opacity .2s
+}
+
+.GunCrosshair {
+  background-color: #fff;
+  border: 1px solid #000;
+  position: fixed;
+  transition: transform .2s ease-out;
+  z-index: 1
+}
+
+.GunCrosshairOverlayWrapper {
+  height: 104vh;
+  height: 104dvh;
+  left: 50%;
+  pointer-events: none;
+  position: fixed;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transition: filter .3s;
+  width: 104vw;
+  width: 104dvw;
+  z-index: 2
+}
+
+.GunCrosshairOverlayWrapper .GunCrosshairOverlay {
+  background-color: #000;
+  height: 100%;
+  left: 0;
+  -webkit-mask-image: radial-gradient(circle, transparent 40%, #000 41%);
+  mask-image: radial-gradient(circle, transparent 40%, #000 41%);
+  position: absolute;
+  top: 0;
+  width: 100%
+}
+
+.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1,
+.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
+  position: absolute
+}
+
+.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine1 {
+  border-top: 1px dashed #000;
+  height: 1px;
+  left: 0;
+  top: 50%;
+  translate: 0 -25%;
+  width: 100%
+}
+
+.GunCrosshairOverlayWrapper .GunCrosshairOverlayLine2 {
+  border-left: 1px dashed #000;
+  height: 100%;
+  left: 50%;
+  top: 0;
+  translate: -25% 0;
+  width: 1px
+}
+
+.GunCrosshairOverlayWrapper .GunCrosshairOverlayDot {
+  border: 1px solid rgba(208, 44, 44, .5);
+  border-radius: 50%;
+  box-sizing: border-box;
+  height: 5px;
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  translate: -50% -50%;
+  width: 5px
+}
+
+.Crosshair.CrosshairInPreview {
+  position: absolute
+}
+
+.CrosshairShapes {
+  inset: 0;
+  pointer-events: none;
+  position: fixed;
+  z-index: 1
+}
+
+.CrosshairShapes.CrosshairInPreview {
+  position: absolute;
+  z-index: auto
+}
+
+.CrosshairShapes .CrosshairPart,
+.CrosshairShapes .CrosshairRing,
+.CrosshairShapes .CrosshairShapesOrigin,
+.CrosshairShapes .CrosshairShapesPress {
+  position: absolute
+}
+
+.CrosshairShapes .CrosshairShapesPress {
+  left: 0;
+  top: 0
+}
+
+.CrosshairShapes.CrosshairSpreads [data-arm] {
+  transition: left .2s ease-out, top .2s ease-out
+}
+
+.CrosshairShapes .CrosshairRing {
+  border-radius: 50%;
+  border-style: solid;
+  box-sizing: border-box
+}
+
+.SeasonPassTierNode {
+  --tier-node-size: 2.75rem;
+  --tier-node-font-size: 1.25rem;
+  --tier-node-fill: #171d33;
+  align-items: center;
+  background-color: var(--tier-node-fill);
+  border: 2px solid #101010;
+  box-sizing: border-box;
+  color: #d2d2d2;
+  display: flex;
+  font-size: var(--tier-node-font-size);
+  font-weight: 900;
+  height: var(--tier-node-size);
+  justify-content: center;
+  position: relative;
+  width: var(--tier-node-size)
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall {
+  --tier-node-size: 1.6rem;
+  --tier-node-font-size: 0.7rem;
+  --tier-node-fill: #222c4d
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeReached {
+  background-color: #ffb914;
+  color: #171d33
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge {
+  border: 1px solid #101010
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached {
+  box-shadow: inset 0 .2rem 0 #ffce5b, inset 0 -.25rem 0 #b3820e;
+  color: #fff;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached .svg-inline--fa,
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached .svg-inline--fa path:only-of-type,
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeEarning {
+  border: 3px solid #ffb914;
+  color: #fff
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning {
+  background-color: transparent;
+  border: none;
+  color: #171d33;
+  font-size: 1.05rem;
+  height: 3.5rem;
+  width: 3.5rem
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRing {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingEdge {
+  fill: #101010
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingFill,
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingTrack {
+  fill: none;
+  stroke-width: 7
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingTrack {
+  stroke: var(--tier-node-fill)
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingFill {
+  stroke: #ffb914
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeRingCore {
+  fill: #ffb914
+}
+
+.SeasonPassTierNode.SeasonPassTierNodeSmall.SeasonPassTierNodeEarning .SeasonPassTierNodeNumber {
+  position: relative
+}
+
+.RecordingIndicator {
+  align-items: center;
+  background: #e94646;
+  color: #f6f6f6;
+  display: flex;
+  font-size: 1.5rem;
+  font-weight: 700;
+  gap: .4rem;
+  margin-right: -1rem;
+  margin-top: 1rem;
+  padding: .25rem .6rem
+}
+
+.RecordingIndicator .RecordingIndicatorDot {
+  animation: RecordingIndicatorPulse 1.5s ease-in-out infinite;
+  background: #fff;
+  height: .6rem;
+  width: .6rem
+}
+
+.RecordingIndicator .RecordingIndicatorLabel {
+  color: #fff;
+  letter-spacing: .05em
+}
+
+@keyframes RecordingIndicatorPulse {
+
+  0%,
+  to {
+    opacity: 1
+  }
+
+  50% {
+    opacity: .3
+  }
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.MatchReplayCard {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .75rem;
+  padding: .4rem .6rem .4rem 1rem;
+  pointer-events: auto
+}
+
+.MatchReplayCard .MatchReplayCardText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.MatchReplayCard .MatchReplayCardText .MatchReplayCardTitle {
+  color: #ffce5b;
+  font-size: 1.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.MatchReplayCard .MatchReplayCardText .MatchReplayCardPlay {
+  color: #d2d2d2;
+  font-size: 1.3rem
+}
+
+.MatchReplayCard .MatchReplayCardClose {
+  margin: -.4rem -.6rem -.4rem 0
+}
+
+.MatchReplayCard .MatchReplayCardWatch {
+  flex-shrink: 0;
+  font-size: 1.7rem
+}
+
+@media(pointer:coarse) {
+  .MatchReplayCard .MatchReplayCardWatch {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.MatchReplayCard .MatchReplayCardWatch .ButtonBody {
+  padding: .5rem 1.2rem
+}
+
+.MatchReplayCard .MatchReplayCardWatch .MatchReplayCardKey {
+  font-size: 1rem;
+  margin-right: .5rem
+}
+
+.MatchReplayCardStandalone {
+  left: 50%;
+  max-width: min(100% - 2rem, 50%);
+  pointer-events: none;
+  position: absolute;
+  top: max(18%, var(--below-hud, 0px));
+  transform: translateX(-50%);
+  z-index: 8
+}
+
+.MatchReplayCardStandalone[data-hidden-under-hud] {
+  visibility: hidden
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .MatchReplayCardStandalone {
+    left: 1rem;
+    max-width: none;
+    right: 1rem;
+    top: max(27%, var(--below-hud, 0px));
+    transform: none
+  }
+
+  .MatchReplayCardStandalone .MatchReplayCard {
+    flex-wrap: wrap;
+    gap: .5rem .75rem;
+    padding: .6rem .8rem
+  }
+
+  .MatchReplayCardStandalone .MatchReplayCardText {
+    flex-basis: 100%
+  }
+
+  .MatchReplayCardStandalone .MatchReplayCardWatch {
+    flex-grow: 1
+  }
+}
+
+.MatchReplayMenuRow {
+  background-color: #1d2540;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  padding: .5rem 1rem 2rem;
+  width: 100%
+}
+
+.MatchReplayMenuRow .MatchReplayCard {
+  box-sizing: border-box;
+  max-width: 100%
+}

@@ -1,181 +1,245 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  37142: (ff, tf, If) => {
-    If.d(tf, {
-      startHarnessShaderPack: () => Df
+  8955: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => vx
     });
-    var bf = If(8693),
-      ef = If(5184),
-      Lf = If(8776),
-      nf = If(8747),
-      Ef = If(5179),
-      af = If(5163),
-      df = If(5205),
-      sf = If(8783);
-    async function Df(ff, tf) {
+    var Kx = Hx(1391),
+      rx = Hx(1482);
+
+    function vx() {
       const {
-        stored: If,
-        info: Df
-      } = await async function(ff, tf) {
-        const If = await async function(ff) {
-          const tf = await fetch(ff);
-          if (!tf.ok) throw new Error(`Couldn't fetch the shader pack at ${ff}: HTTP ${tf.status}`);
-          const If = await tf.json();
-          if (!(0, bf.m)(If)) throw new Error(`The shader pack at ${ff} isn't a shader pack listing source`);
-          return If
-        }(ff);
-        if (!(0, Ef.g)(If.apiVersion)) throw new Error(`The pack is for shader pack API version ${If.apiVersion}; this build runs version ${Ef.c}`);
-        const af = {
-            manifest: {
-              apiVersion: If.apiVersion,
-              name: If.name,
-              author: If.author,
-              description: null,
-              keepCircleShadows: !0 === If.keepCircleShadows
-            },
-            files: If.files,
-            validation: null
-          },
-          Df = {
-            url: ff,
-            name: If.name,
-            features: [],
-            errors: [],
-            runsInMode: !1,
-            programsInMode: []
-          },
-          zf = (0, ef.v)(If.files);
-        if ("string" === typeof zf) return Df.errors = [{
-          file: null,
-          line: 0,
-          message: zf
-        }], {
-          stored: af,
-          info: Df
-        };
-        const uf = await (0, nf.loadPageShaderPackCompiler)();
-        if (!uf) throw new Error("The shader pack compiler couldn't load");
-        const Xf = await (0, sf.i)(uf, zf, !1);
-        if (!Xf) throw new Error("No WebGPU device could validate the shader pack");
-        if (Df.errors = [...Xf.errors], Xf.ok) {
-          const ff = uf.rR(zf, (0, df.shaderPackTextures)());
-          Df.features = (0, ef.r)(ff), Df.runsInMode = (0, Lf.p)(ff.variants, tf), Df.programsInMode = Lf.c.filter((If => (0, Lf.p)(ff.variants.filter((ff => ff.key.program === If)), tf)))
-        }
-        return {
-          stored: {
-            ...af,
-            validation: Xf
-          },
-          info: Df
-        }
-      }(ff, tf), [zf] = Df.errors;
-      if (zf) {
-        const ff = null === zf.file ? "" : `${zf.file}:${zf.line}: `,
-          tf = Df.errors.length > 1 ? ` (${Df.errors.length-1} more)` : "";
-        return {
-          info: Df,
-          problem: `The shader pack doesn't compile: ${ff}${zf.message}${tf}`
-        }
-      }
-      return Df.runsInMode ? ((0, af.setHarnessUrlShaderPack)(If, tf), {
-        info: Df,
-        problem: null
-      }) : {
-        info: Df,
-        problem: `The shader pack runs nothing in ${tf} mode`
-      }
-    }
-  },
-  8693: (ff, tf, If) => {
-    If.d(tf, {
-      C: () => ef,
-      F: () => Of,
-      G: () => Lf,
-      H: () => Ef,
-      J: () => nf,
-      L: () => bf,
-      N: () => zf,
-      Q: () => sf,
-      S: () => Tf,
-      V: () => Df,
-      Z: () => df,
-      c: () => of,
-      g: () => wf,
-      j: () => Cf,
-      m: () => uf,
-      q: () => rf,
-      u: () => Xf,
-      w: () => kf,
-      y: () => af
-    });
-    const bf = ["forest", "desert", "water", "night", "cave"];
-    const ef = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
-        }
-      },
-      Lf = ["popular", "updated", "newest"],
-      nf = 3,
-      Ef = 32,
-      af = 300;
-
-    function df(ff, tf) {
-      return ff.slice(0, tf).replace(/[\uD800-\uDBFF]$/, "")
-    }
-    const sf = 64,
-      Df = 512,
-      zf = 18e5;
-
-    function uf(ff) {
-      const tf = ff,
-        If = null === tf || void 0 === tf ? void 0 : tf.files;
-      return "number" === typeof(null === tf || void 0 === tf ? void 0 : tf.apiVersion) && "string" === typeof tf.name && (null === tf.author || "string" === typeof tf.author) && (void 0 === tf.keepCircleShadows || "boolean" === typeof tf.keepCircleShadows) && "object" === typeof If && null !== If && Object.values(If).every((ff => "string" === typeof ff))
-    }
-
-    function Xf(ff, tf) {
-      return {
-        apiVersion: tf.apiVersion,
-        name: ff.name,
-        author: ff.ownerName,
-        description: ff.description || null,
-        keepCircleShadows: !0 === tf.keepCircleShadows
-      }
-    }
-    const of = "Bloxdhub", Cf = "https://bloxdhub.com/shaders";
-
-    function wf(ff) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(ff)}`
-    }
-    const Uf = "Screenshot generation failed.",
-      Jf = "Its screenshots couldn't be generated:";
-
-    function rf(ff) {
-      var tf;
-      return ff === Uf || null !== (tf = null === ff || void 0 === ff ? void 0 : ff.startsWith(Jf)) && void 0 !== tf && tf
-    }
-
-    function Tf(ff, tf) {
-      return `shaderPacks/${ff}/${tf}.json`
-    }
-
-    function Of(ff, tf, If, bf) {
-      return null === tf.renderId ? kf(ff, tf.baselineVersion, If, bf) : `${ff}/${function(ff,tf,If,bf){return`shaderPacks/${ff}/${tf}/${If}-${bf}.webp`}(tf.packId,tf.renderId,If,bf)}`
-    }
-
-    function kf(ff, tf, If, bf) {
-      return `${ff}/${function(ff,tf,If){return`shaderPacks/baseline/${ff}/${tf}-${If}.webp`}(tf,If,bf)}`
+        t: xx
+      } = (0, Kx.J)();
+      return (0, rx.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, rx.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: xx("homePage:termsOfService")
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsx)("em", {
+            children: "Last updated: December 1, 2026"
+          })
+        }), (0, rx.jsx)("p", {
+          children: 'These Terms of Service ("Terms") govern your access to and use of the Bloxd.io website, apps and services (the "Services"). These Terms form a legally binding agreement between you and Bloxd LTD ("we," "us" or "our"). By using our Services, you agree to these Terms in full. If you do not agree, you may not access or use our Services.'
+        }), (0, rx.jsx)("h3", {
+          children: "1. General Information"
+        }), (0, rx.jsx)("p", {
+          children: "We may update these Terms at any time. When we do, we\u2019ll post the revised version on our website with the new effective date. Your continued use of Bloxd.io after the changes take effect means you accept the updated Terms. If you do not agree to the changes, you must stop using the Services."
+        }), (0, rx.jsx)("h3", {
+          children: "2. Definitions"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: '"Account" means the account you create to access the Services.'
+            }), (0, rx.jsx)("li", {
+              children: '"Company" refers to Bloxd LTD and its affiliates, subsidiaries, and associated entities.'
+            }), (0, rx.jsx)("li", {
+              children: '"Services" includes the Bloxd.io website, our iOS and Android apps, games, content, and related services provided by us.'
+            }), (0, rx.jsx)("li", {
+              children: '"User", "you", or "your" refers to anyone using the Services.'
+            }), (0, rx.jsx)("li", {
+              children: '"Content" means all text, graphics, logos, images, software, and other material found in the Services.'
+            }), (0, rx.jsx)("li", {
+              children: '"Virtual Goods" refers to virtual items available for purchase within the Services, such as game items and in-game currency.'
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "3. Age Requirements"
+        }), (0, rx.jsx)("p", {
+          children: "To use Bloxd.io, you must be at least 13 years old. If you are under 13, you need permission from a parent or guardian. By using our Services, you confirm that you meet this age or permission requirement."
+        }), (0, rx.jsx)("h3", {
+          children: "4. Account Creation and Security"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Account Information: You agree to provide accurate and complete information when creating your account. You are responsible for keeping your account information secure and confidential."
+            }), (0, rx.jsx)("li", {
+              children: "Account Security: Notify us immediately if you suspect unauthorized access to your account. We are not liable for any loss or damage arising from your failure to secure your account."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "5. User Conduct and Community Guidelines"
+        }), (0, rx.jsx)("p", {
+          children: "We are committed to creating a fun, safe, and inclusive environment for everyone. By using Bloxd.io, you agree to follow our Community Conduct Guidelines and adhere to the following rules:"
+        }), (0, rx.jsx)("h4", {
+          children: "Expected Behavior"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Show Respect: Treat others with kindness and consideration in all interactions."
+            }), (0, rx.jsx)("li", {
+              children: "Promote Positivity: Engage in activities that contribute to a positive community experience."
+            }), (0, rx.jsx)("li", {
+              children: "Play Fairly: Participate honestly and with integrity, respecting the rules and spirit of the game."
+            })]
+          })
+        }), (0, rx.jsx)("h4", {
+          children: "Prohibited Behavior"
+        }), (0, rx.jsxs)("p", {
+          children: ["To maintain a safe and welcoming environment, the following actions are strictly prohibited:", (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Harassment and Threats: Any form of bullying, stalking, or harassment, including making threats or inciting violence."
+            }), (0, rx.jsx)("li", {
+              children: "Discrimination and Hate Speech: Discriminating against or mocking others based on age, race, ethnicity, gender, sexual orientation, religion, disability, or any other protected characteristic."
+            }), (0, rx.jsx)("li", {
+              children: "Inappropriate Content and Behavior: Sharing or promoting content that is sexually explicit, violent, or otherwise inappropriate."
+            }), (0, rx.jsx)("li", {
+              children: "Impersonation: Impersonating other players, staff, or developers with the intent to deceive or harm."
+            }), (0, rx.jsx)("li", {
+              children: "Account Security and Privacy: Sharing, selling, or trading accounts, or using someone else's account without permission."
+            }), (0, rx.jsx)("li", {
+              children: "Spam and Advertising: Spamming chat, boards, or other communication channels with repetitive or irrelevant messages."
+            }), (0, rx.jsx)("li", {
+              children: "Inappropriate World Creation: Creating worlds or lobbies with inappropriate or offensive themes or content."
+            })]
+          })]
+        }), (0, rx.jsx)("h4", {
+          children: "Cheating and Unfair Play"
+        }), (0, rx.jsxs)("p", {
+          children: ["You may not make, use, share, or promote any cheats, hacks, bots, scripts, or other tools that change how the game works or give players an unfair advantage.", (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "This includes trying to bypass any form of security - including, but not limited to, protections related to client integrity or gameplay action security."
+            }), (0, rx.jsx)("li", {
+              children: "It also includes trying to reverse engineer our game's code in any way, or trying to gain unauthorised access to our systems."
+            }), (0, rx.jsx)("li", {
+              children: "If you do any of these things, we may suspend or ban your account, and we reserve the right to take civil and/or criminal legal action for your actions harming our game, our players, and our business."
+            }), (0, rx.jsx)("li", {
+              children: "If you break these rules - like hacking, cheating, or trying to mess with our game or servers - you agree to pay us \xa325,000 for each violation. This is because it's hard to measure exactly how much damage those actions cause, and this amount is a fair estimate of the harm they can do. This doesn't stop us from taking other legal steps if needed, like our right to seek injunctive relief or any other remedy available at law or in equity."
+            }), (0, rx.jsx)("li", {
+              children: "These rules apply to everyone, whether or not you have a game account, and even if you used a bot or other automated tool to do it."
+            })]
+          })]
+        }), (0, rx.jsx)("h3", {
+          children: "6. Software License and IP Restrictions"
+        }), (0, rx.jsxs)("ul", {
+          children: [(0, rx.jsx)("li", {
+            children: "License Grant: We grant you a limited, non-exclusive, non-transferable right to download and run the Bloxd game client solely to access and play our Services."
+          }), (0, rx.jsx)("li", {
+            children: "What You Can't Do: You may not copy, modify, distribute, or create derivative works of the game client, or attempt to reverse-engineer, decompile, disassemble, hack, bypass security, inject cheats, bots, scripts, or any unauthorized tools. Any such action automatically terminates your license and may lead to legal remedies. For the avoidance of doubt, any use of hacks and cheats including but not limited to killaura, fly exploits, and speed exploits automatically terminates your license and may lead to legal remedies."
+          }), (0, rx.jsx)("li", {
+            children: "Our Ownership: All intellectual property rights in the game client and Services stay with Bloxd LTD. You get no ownership or other rights here beyond this limited license."
+          })]
+        }), (0, rx.jsx)("h3", {
+          children: "7. Virtual Goods and In-Game Purchases"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsxs)("li", {
+              children: ["Purchases and refunds: Virtual Goods can be purchased within the Services. All purchases are final unless required by law. Refund requests for purchases made on Bloxd.io must be submitted through", " ", (0, rx.jsx)("a", {
+                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
+                target: "_blank",
+                rel: "noreferrer",
+                children: "Xsolla Support"
+              }), "; for purchases made in our iOS or Android app, contact the App Store or Google Play."]
+            }), (0, rx.jsxs)("li", {
+              children: ["Payment disputes: If you believe a payment was unauthorised or something went wrong with a purchase, contact", " ", (0, rx.jsx)("a", {
+                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
+                target: "_blank",
+                rel: "noreferrer",
+                children: "Xsolla Support"
+              }), " ", "first (for App Store or Google Play purchases, contact that store). Accounts involved in chargeback action through a bank will be permanently banned. This does not affect your statutory rights."]
+            }), (0, rx.jsxs)("li", {
+              children: ["Subscriptions: Subscriptions, such as Hyper Rank, renew automatically each month until you cancel; once cancelled, one stays active until the end of the month you have paid for. Cancel one bought in our iOS or Android app in your App Store or Google Play subscription settings, and one bought on Bloxd.io in your account settings there. On iOS, Apple's", " ", (0, rx.jsx)("a", {
+                href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+                target: "_blank",
+                rel: "noreferrer",
+                children: "standard End User License Agreement"
+              }), " ", "also applies."]
+            }), (0, rx.jsx)("li", {
+              children: "License: When you purchase Virtual Goods, you receive a limited, non-transferable license to use them within the Services."
+            }), (0, rx.jsx)("li", {
+              children: "Termination: We may terminate your access to Virtual Goods if you violate these Terms or our Community Conduct Guidelines."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "8. Modifications and Updates"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Service Changes: We may update or modify the Services at any time without prior notice. We are not liable for any changes, suspensions, or discontinuations of the Services."
+            }), (0, rx.jsx)("li", {
+              children: "Terms Updates: These Terms may be updated periodically. We will notify you of significant changes, and your continued use of the Services constitutes your acceptance of the new Terms."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "9. Termination"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Termination by You: You can terminate your account at any time by contacting us."
+            }), (0, rx.jsx)("li", {
+              children: "Termination by Us: We reserve the right to terminate or suspend your account if you violate these Terms, the Community Conduct Guidelines, or engage in harmful behavior."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "10. Reporting and Consequences"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Reporting Violations: If you encounter behavior that violates these Terms or the Community Conduct Guidelines, report it using the in-game tools. Your reports help us maintain a high-quality, enjoyable experience for everyone."
+            }), (0, rx.jsx)("li", {
+              children: "Consequences for Violations: Breaking these guidelines can result in penalties ranging from temporary suspensions to permanent bans. Players who demonstrate positive behavior over time may see a reduction in penalties."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "11. Disclaimer of Warranties"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: 'As-Is Basis: The Services are provided "as is" and "as available", without any warranties, either express or implied.'
+            }), (0, rx.jsx)("li", {
+              children: "No Warranty: We do not guarantee that the Services will be uninterrupted or error-free."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "12. Limitation of Liability"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "No Liability: To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages arising from your use of the Services."
+            }), (0, rx.jsx)("li", {
+              children: "Total Liability: Our total liability to you for any claims related to the Services is limited to the amount you paid us in the past 12 months."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "13. Governing Law and Dispute Resolution"
+        }), (0, rx.jsx)("p", {
+          children: (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Governing Law: These Terms are governed by the laws of England and Wales."
+            }), (0, rx.jsx)("li", {
+              children: "Small-Claims Court Option: If you or we seek only money damages up to the small-claims track limit set by the Civil Procedure Rules (currently \xa310,000), you may choose to bring that claim in the County Court small-claims track in England and Wales. This does not cover any other kinds of relief (like injunctions), nor can you split one dispute into several small claims to get around this limit."
+            }), (0, rx.jsx)("li", {
+              children: "Dispute Resolution: Any other disputes arising from these Terms will be resolved through binding arbitration in London, United Kingdom. You waive any right to participate in a class action or jury trial."
+            }), (0, rx.jsx)("li", {
+              children: "Equitable Relief for Bloxd: Even though we agree to arbitrate all other non-small claim disputes, only Bloxd LTD (not you) may go to an English or Welsh court for urgent orders - like injunctions or specific-performance - to protect our IP, confidential data, account security, gameplay experience, or the integrity of our service. Asking a court for such relief won't count as breaking our arbitration agreement."
+            }), (0, rx.jsx)("li", {
+              children: "Identity Verification: If the arbitrator issues any award against you (including for hacks, cheats, or other breaches), you agree that upon request you will promptly provide your full legal name, current address, relevant IP logs, and a copy of a government-issued photo ID to confirm your identity and enable enforcement of the award (including collection of any monetary damages)."
+            })]
+          })
+        }), (0, rx.jsx)("h3", {
+          children: "14. Severability"
+        }), (0, rx.jsx)("p", {
+          children: "If any part of these Terms is found to be unenforceable, the remaining provisions will continue to be in full force and effect."
+        }), (0, rx.jsx)("h3", {
+          children: "15. Contact Information"
+        }), (0, rx.jsxs)("p", {
+          children: ["If you have any questions about these Terms, please contact us at:", (0, rx.jsxs)("ul", {
+            children: [(0, rx.jsx)("li", {
+              children: "Email: privacy@bloxd.io"
+            }), (0, rx.jsx)("li", {
+              children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
+            })]
+          })]
+        }), (0, rx.jsx)("h3", {
+          children: "16. Entire Agreement"
+        }), (0, rx.jsx)("p", {
+          children: "These Terms, together with our Privacy Policy and Community Conduct Guidelines, constitute the entire agreement between you and Bloxd LTD regarding your use of the Services. They supersede any prior agreements or communications."
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

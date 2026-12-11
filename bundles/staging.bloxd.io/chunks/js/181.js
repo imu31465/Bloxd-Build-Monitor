@@ -1,394 +1,196 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  8879: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      BloxdDiscordActivitySdk: () => kf
+  42008: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => hx,
+      installListedShaderPack: () => px
     });
-    var bf = If(8881),
-      ef = If(433),
-      Lf = If(730),
-      nf = If(2142),
-      Ef = If(1628),
-      af = If(22),
-      df = If(1395),
-      sf = If(120),
-      Df = If(1379),
-      zf = If(1431),
-      uf = If(2819);
-    const Xf = {
-        Minigames: "Playing",
-        Puzzle: "Solving",
-        Escape: "Escaping",
-        Parkour: "Parkouring",
-        "Cool Parkour": "Parkouring",
-        "Two Player Parkour": "Parkouring",
-        "Clutch Parkour": "Parkouring",
-        "Challenging Parkour": "Parkouring",
-        "Progressive Parkour": "Parkouring",
-        "Themed Parkour": "Parkouring",
-        Obby: "Parkouring",
-        Tower: "Climbing",
-        Roleplay: "Roleplaying",
-        Arena: "Battling",
-        Duels: "Duelling",
-        Shooting: "Shooting",
-        Survival: "Surviving",
-        Simulator: "Grinding",
-        Tycoon: "Building",
-        Clicker: "Clicking",
-        PvE: "Battling",
-        Building: "Building",
-        Horror: "Surviving",
-        "Lucky Block": "Battling",
-        Racing: "Racing",
-        Driving: "Driving",
-        "Cool Build": "Building",
-        Holiday: "Celebrating",
-        Adventure: "Adventuring",
-        Other: "Being mischievous"
-      },
-      of = {
-        goalRush: "Playing",
-        heroesvbrainrots: "Battling",
-        hideseek: "Playing",
-        bingo: "Playing"
+    var Kx = Hx(8978),
+      rx = Hx(5315),
+      vx = Hx(1404),
+      Bx = Hx(9037),
+      ox = Hx(5312),
+      fx = Hx(5307),
+      cx = Hx(9076),
+      Tx = Hx(9060);
+    async function px(xx) {
+      const Ex = await (0, Bx.loadPageShaderPackCompiler)();
+      if (null === Ex) return {
+        kind: "failed",
+        reason: "compiler"
       };
-    async function Cf() {
-      const ff = (0, Ef.c)(),
-        {
-          verb: tf,
-          title: If
-        } = await async function(ff) {
-          var tf;
-          const If = "Playing";
-          if ((0, Lf.D)(ff)) return {
-            verb: If,
-            title: "Bloxd"
-          };
-          const bf = (0, sf.p)(ff);
-          var ef;
-          if (null !== bf) return {
-            verb: null !== (ef = of [ff]) && void 0 !== ef ? ef : Xf[bf.type],
-            title: await (0, Df.z)(zf.d.ENGLISH, bf.title)
-          };
-          const nf = await (0, uf.d)(ff);
-          return {
-            verb: null !== (tf = nf && Xf[nf.gameCategory]) && void 0 !== tf ? tf : If,
-            title: (null === nf || void 0 === nf ? void 0 : nf.name) || "a Custom World"
-          }
-        }(ff.requestedGameNameWithVariation);
-      if ((0, Ef.i)(ff)) return {
-        primary: `${tf} in a Discord World`
-      };
-      const bf = `${tf} in ${If}`;
-      return (0, Lf.D)(ff.lobbyName) ? {
-        primary: bf
-      } : {
-        primary: bf,
-        secondary: `Lobby ${ff.lobbyName}`
+      const Hx = await hx(xx, Ex);
+      return "failed" === Hx.kind ? Hx : await (0, cx.saveShaderPack)(Hx.stored, Ex) ? ((0, fx.i)(), Hx) : {
+        kind: "failed",
+        reason: "save"
       }
     }
-    var wf = If(254);
-    class Uf {
-      constructor(ff, tf, If) {
-        this.fetchCount = ff, this.subscribeToCount = tf, this.onChange = If, this.count = null
-      }
-      async start() {
-        this.subscribeToCount((ff => {
-          this.set(ff)
-        })).catch((ff => {
-          console.error("Failed to follow the Discord Activity's participants:", ff)
-        }));
+    async function hx(xx, Ex) {
+      const Hx = await async function(xx) {
+        let {
+          packId: Ex,
+          sourceHash: Hx
+        } = xx;
         try {
-          const ff = await this.fetchCount();
-          null === this.count && (this.count = ff)
-        } catch (ff) {
-          console.error("Failed to get the Discord Activity's participants:", ff)
-        }
-      }
-      getCount() {
-        return this.count
-      }
-      set(ff) {
-        ff !== this.count && (this.count = ff, this.onChange())
-      }
-    }
-    var Jf = If(2313);
-    class rf {
-      constructor(ff) {
-        this.discordSdk = ff
-      }
-      async getSkus() {
-        const {
-          skus: ff
-        } = await (0, Jf.d)("getSkus", this.discordSdk.commands.getSkus()), tf = zf.f.get().getCurrentLanguageCode();
-        return ff.map((ff => {
-          let {
-            id: If,
-            price: ef
-          } = ff;
-          return {
-            id: If,
-            displayPrice: bf.h.formatPrice(ef, tf)
-          }
-        }))
-      }
-      async getEntitlements() {
-        return (await (0, Jf.d)("getEntitlements", this.discordSdk.commands.getEntitlements())).entitlements
-      }
-      startPurchase(ff) {
-        return (0, Jf.d)("startPurchase", this.discordSdk.commands.startPurchase({
-          sku_id: ff
-        }))
-      }
-      async onEntitlementCreated(ff) {
-        const tf = tf => {
-          let {
-            entitlement: If
-          } = tf;
-          ff(If)
-        };
-        return await (0, Jf.d)("subscribe", this.discordSdk.subscribe("ENTITLEMENT_CREATE", tf)), () => {
-          (0, Jf.d)("unsubscribe", this.discordSdk.unsubscribe("ENTITLEMENT_CREATE", tf)).catch((ff => {
-            console.error("Billing: unsubscribing from Discord's ENTITLEMENT_CREATE failed:", ff)
-          }))
-        }
-      }
-    }
-    var Tf = function(ff) {
-        return ff.APPLICATION_COMMANDS = "applications.commands", ff.IDENTIFY = "identify", ff.GUILDS = "guilds", ff.READ_DM_CHANNELS = "dm_channels.read", ff.WRITE_ACTIVITIES = "rpc.activities.write", ff
-      }(Tf || {}),
-      Of = function(ff) {
-        return ff[ff.PLAYING = 0] = "PLAYING", ff
-      }(Of || {});
-    class kf {
-      constructor(ff) {
-        this.discordSdk = ff, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0, this.authenticatedAccessToken = null, this.presence = null, this.participants = new Uf((async () => {
-          const {
-            participants: ff
-          } = await (0, Jf.d)("getActivityInstanceConnectedParticipants", this.discordSdk.commands.getActivityInstanceConnectedParticipants());
-          return ff.length
-        }), (ff => (0, Jf.d)("subscribe", this.discordSdk.subscribe("ACTIVITY_INSTANCE_PARTICIPANTS_UPDATE", (tf => {
-          let {
-            participants: If
-          } = tf;
-          ff(If.length)
-        })))), (() => {
-          null !== this.presence && null !== this.presence.partyCap && this.sendPresence()
-        })), this.store = void 0, this.store = new rf(ff)
-      }
-      static async setup() {
-        console.log("Setting up Discord SDK with client id", df.e.discordClientID);
-        const ff = new bf.b(df.e.discordClientID, {
-          disableConsoleLogOverride: !0
-        });
-        let tf = !1;
-        setTimeout((() => {
-          tf || (console.warn("Discord SDK took too long to initialize"), (0, nf.reloadBloxd)())
-        }), 15e3), await ff.ready(), tf = !0;
-        const If = new kf(ff);
-        return If.isMobilePlatform() ? (If.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
-          If.applyDiscordSafeAreaNotch()
-        }))) : await If.encourageHardwareAcceleration(), If
-      }
-      async encourageHardwareAcceleration() {
-        try {
-          const {
-            enabled: ff
-          } = await (0, Jf.d)("encourageHardwareAcceleration", this.discordSdk.commands.encourageHardwareAcceleration());
-          ff || console.warn("Hardware acceleration not enabled in the Discord client")
-        } catch (ff) {
-          console.error("Failed to encourage hardware acceleration in the Discord client", ff)
-        }
-      }
-      async updateActivityDescription(ff) {
-        const tf = ++this.activityUpdateId,
-          {
-            primary: If,
-            secondary: bf
-          } = "homePage" === ff ? {
-            primary: "Chilling in the Main Menu",
-            secondary: void 0
-          } : await Cf();
-        var ef, Lf;
-        tf === this.activityUpdateId && (this.presence = {
-          details: If,
-          state: bf,
-          partyCap: (ef = "homePage" === ff, Lf = (0, Ef.i)((0, Ef.c)()), ef || Lf ? wf.e : null)
-        }, await this.sendPresence())
-      }
-      async sendPresence() {
-        if (null === this.authenticatedAccessToken || null === this.presence) return;
-        const {
-          details: ff,
-          state: tf,
-          partyCap: If
-        } = this.presence, bf = (ef = this.participants.getCount(), Lf = If, null === ef || null === Lf ? null : [Math.min(ef, Lf), Lf]);
-        var ef, Lf;
-        await (0, Jf.d)("setActivity", this.discordSdk.commands.setActivity({
-          activity: {
-            type: Of.PLAYING,
-            details: ff,
-            state: tf,
-            assets: {
-              large_image: "icon",
-              large_text: ff
-            },
-            timestamps: {
-              start: this.startTime
-            },
-            party: null === bf ? void 0 : {
-              size: bf
+          const xx = await fetch(`${vx.clientSideServerUrls.s3Url}/${(0,Kx.R)(Ex,Hx)}`, {
+            headers: {
+              Accept: "application/json"
             }
-          }
-        })).catch((tf => {
-          console.error(`Failed to update Discord activity rich presence with description="${ff}":`, tf)
-        }))
+          });
+          if (!xx.ok) return console.error(`Failed to download shader pack ${Ex} (${xx.status})`), null;
+          const rx = await xx.json();
+          return "object" !== typeof rx || null === rx ? (console.error(`Shader pack ${Ex}'s source isn't an object`), null) : rx
+        } catch (rx) {
+          return console.error(`Failed to download shader pack ${Ex}`, rx), null
+        }
+      }(xx);
+      if (null === Hx) return {
+        kind: "failed",
+        reason: "download"
+      };
+      const {
+        apiVersion: Bx,
+        keepCircleShadows: fx
+      } = Hx;
+      if (!(0, ox.f)(Bx)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const px = (0, rx.y)(Hx.files);
+      if ("string" === typeof px) return console.error(`A listed shader pack breaks the pack rules: ${px}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const hx = await (0, Tx.g)(Ex, px);
+      if (!1 === (null === hx || void 0 === hx ? void 0 : hx.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const Px = {
+        manifest: (0, Kx.q)(xx, {
+          apiVersion: Bx,
+          keepCircleShadows: fx
+        }),
+        files: px
+      };
+      return {
+        kind: "loaded",
+        stored: (0, cx.toStoredShaderPack)(Px, hx, {
+          packId: xx.packId,
+          sourceHash: xx.sourceHash
+        })
       }
-      async invite(ff, tf) {
+    }
+  },
+  9060: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Tx,
+      c: () => Px,
+      g: () => px
+    });
+    var Kx = Hx(5283),
+      rx = Hx(9069),
+      vx = Hx(9076),
+      Bx = Hx(5339),
+      ox = Hx(776);
+    const fx = 100,
+      cx = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+
+    function Tx(xx) {
+      var Ex;
+      const Hx = null !== (Ex = xx.warnings) && void 0 !== Ex ? Ex : [],
+        Kx = xx.errors.length > 0 && 0 === xx.moreErrors && xx.errors.every((xx => null !== xx.file && cx.some((Ex => xx.message.includes(Ex))) && Hx.some((Ex => Ex.file === xx.file && Ex.line === xx.line))));
+      return Kx ? {
+        forWarnings: Kx,
+        errors: Hx,
+        warnings: []
+      } : {
+        forWarnings: Kx,
+        errors: xx.errors,
+        warnings: Hx
+      }
+    }
+
+    function px(xx, Ex, Hx) {
+      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ox.z)();
+      return hx(xx, xx.Zk(Ex, (0, Bx.shaderPackTextures)()), Hx, Kx)
+    }
+    async function hx(xx, Ex, Hx, rx) {
+      if (Ex.errors.length > 0) return Zx(xx, Ex.errors, Ex);
+      const vx = await
+      function(xx) {
+        return (0, ox.e)(xx, "validate the shader pack")
+      }(rx);
+      if (!vx) return null;
+      if (void 0 !== Hx && (0, Kx.n)(Hx)) return Zx(xx, [], Ex);
+      const Bx = await async function(xx) {
         try {
-          return await (0, Jf.d)("openInviteDialog", this.discordSdk.commands.openInviteDialog()), "dialog"
-        } catch (bf) {
-          console.log("Discord's invite dialog didn't open, so sharing a link instead:", bf)
+          return await xx.requestDevice()
+        } catch (Ex) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Ex), null
         }
-        const {
-          success: If
-        } = await (0, Jf.d)("shareLink", this.discordSdk.commands.shareLink({
-          message: tf,
-          custom_id: null !== ff && void 0 !== ff ? ff : void 0
-        }));
-        return If ? "share_link" : "share_link_closed"
+      }(vx);
+      if (!Bx) return null;
+      let fx = !1;
+      Bx.lost.then((() => {
+        fx = !0
+      }));
+      try {
+        const Hx = await Promise.all(Ex.validationModules.map((Ex => async function(xx, Ex, Hx) {
+          Ex.pushErrorScope("validation");
+          const Kx = Ex.createShaderModule({
+              code: Hx.code
+            }),
+            rx = Ex.popErrorScope(),
+            {
+              messages: vx
+            } = await Kx.getCompilationInfo(),
+            Bx = vx.filter((xx => "error" === xx.type)).map((Ex => xx.mapValidationMessage(Hx, Ex))),
+            ox = await rx;
+          ox && 0 === Bx.length && Bx.push({
+            file: null,
+            line: 0,
+            message: ox.message,
+            variants: [Hx.key]
+          });
+          return Bx
+        }(xx, Bx, Ex))));
+        return fx ? null : Zx(xx, xx.Yk(Hx.flat()), Ex)
+      } catch (cx) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", cx), null
+      } finally {
+        Bx.destroy()
       }
-      getLaunchCustomId() {
-        return this.discordSdk.customId
-      }
-      getCurrentChannelType() {
-        const {
-          channelId: ff,
-          guildId: tf
-        } = this.getCurrentChannelAndGuild();
-        return null !== tf ? ef.c.GUILD : null !== ff ? ef.c.DM : null
-      }
-      getRequiredScopeForCurrentChannel() {
-        const ff = this.getCurrentChannelType(),
-          tf = [Tf.APPLICATION_COMMANDS, Tf.IDENTIFY, Tf.GUILDS, Tf.WRITE_ACTIVITIES];
-        switch (ff) {
-          case ef.c.DM:
-          case ef.c.GUILD:
-            return [...tf];
-          default:
-            throw new Error(`Unknown Discord channel type: ${ff}`)
-        }
-      }
-      getCurrentChannelAndGuild() {
-        const {
-          channelId: ff,
-          guildId: tf
-        } = this.discordSdk;
-        return {
-          channelId: null !== ff && void 0 !== ff ? ff : null,
-          guildId: null !== tf && void 0 !== tf ? tf : null
-        }
-      }
-      async askDiscordUserForAuthorization() {
-        const ff = this.getRequiredScopeForCurrentChannel(),
-          {
-            code: tf
-          } = await (0, Jf.d)("authorize", this.discordSdk.commands.authorize({
-            client_id: df.e.discordClientID,
-            response_type: "code",
-            state: "",
-            prompt: "none",
-            scope: ff
-          }));
-        return tf
-      }
-      getCachedAccessToken() {
-        return this.cachedAccessToken
-      }
-      setCachedAccessToken(ff) {
-        this.cachedAccessToken = ff
-      }
-      isAuthenticatedWith(ff) {
-        return this.authenticatedAccessToken === ff
-      }
-      registerGuild(ff, tf) {
-        this.guildNameCache[ff] = tf
-      }
-      async authenticate(ff) {
-        await (0, Jf.d)("authenticate", this.discordSdk.commands.authenticate({
-          access_token: ff
-        }));
-        const tf = null === this.authenticatedAccessToken;
-        this.authenticatedAccessToken = ff, tf && this.participants.start().then((() => this.sendPresence()))
-      }
-      async getUserLocale() {
-        try {
-          const {
-            locale: ff
-          } = await (0, Jf.d)("userSettingsGetLocale", this.discordSdk.commands.userSettingsGetLocale());
-          return ff
-        } catch (ff) {
-          return console.error("Failed to get user locale from Discord:", ff), null
-        }
-      }
-      async getChannelName(ff) {
-        return (0, Jf.d)("getChannel", this.discordSdk.commands.getChannel({
-          channel_id: ff
-        })).then((ff => ff.name)).catch((() => "Your Current Discord Chat"))
-      }
-      async getDiscordContextFromChannelId(ff) {
-        const tf = await this.getChannelName(ff);
-        return ef.g.from({
-          type: ef.c.DM,
-          channelId: ff,
-          channelName: tf
-        })
-      }
-      getDiscordContextFromGuildId(ff) {
-        const tf = this.guildNameCache[ff];
-        return (0, Lf.D)(tf) ? null : ef.e.from({
-          type: ef.c.GUILD,
-          guildId: ff,
-          guildName: tf
-        })
-      }
-      async getCurrentDiscordContext() {
-        const {
-          channelId: ff,
-          guildId: tf
-        } = this.getCurrentChannelAndGuild();
-        return null !== tf ? this.getDiscordContextFromGuildId(tf) : null !== ff ? this.getDiscordContextFromChannelId(ff) : null
-      }
-      async openExternalLink(ff) {
-        await (0, Jf.d)("openExternalLink", this.discordSdk.commands.openExternalLink({
-          url: ff
-        }))
-      }
-      exit(ff) {
-        console.log("Exiting Discord Activity:", ff), this.discordSdk.close(bf.j.CLOSE_NORMAL, ff)
-      }
-      isMobilePlatform() {
-        return this.discordSdk.platform === bf.d.MOBILE
-      }
-      applyDiscordSafeAreaNotch() {
-        const ff = getComputedStyle(document.documentElement),
-          tf = (tf, If) => {
-            const bf = parseFloat(ff.getPropertyValue(`--discord-safe-area-inset-${tf}`));
-            return isNaN(bf) || 0 === If ? 0 : bf / If * 100
-          };
-        af.c.set({
-          notchSize: {
-            top: tf("top", window.innerHeight),
-            right: Math.max(tf("right", window.innerWidth), 7),
-            bottom: 0,
-            left: tf("left", window.innerWidth)
+    }
+    async function Px(xx, Ex) {
+      var Hx, Kx;
+      let fx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Ex.Zk((0, vx.storedShaderPackFiles)(xx), (0, Bx.shaderPackTextures)());
+      if (!(0, vx.shaderPackNeedsCheck)(xx, Ex) || (0, vx.isOtherApiVersion)(xx) || null !== (Hx = xx.validation) && void 0 !== Hx && Hx.failedInGame) return xx;
+      const cx = await hx(Ex, fx(), (0, rx.shippedPresetOf)(xx), (0, ox.z)());
+      if (!cx) return xx;
+      const Tx = !1 === (null === (Kx = xx.validation) || void 0 === Kx ? void 0 : Kx.ok) && !xx.validation.fromRecheck,
+        px = {
+          ...xx,
+          validation: Tx ? cx : {
+            ...cx,
+            fromRecheck: !0
           }
-        })
+        };
+      return await (0, vx.replaceShaderPack)(xx, px, Ex) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), px
+    }
+
+    function Zx(xx, Ex, Hx) {
+      return {
+        headerVersion: (0, vx.pageShaderPackValidationVersion)(xx),
+        ok: 0 === Ex.length,
+        errors: Ex.slice(0, fx),
+        moreErrors: Math.max(0, Ex.length - fx),
+        offInStrict: Hx.offInStrict,
+        warnings: Hx.warnings
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

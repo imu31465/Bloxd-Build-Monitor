@@ -38,9 +38,6 @@
 
 .StudioGamePage .StudioGamePageHeader {
   align-items: stretch;
-  background-color: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
@@ -52,7 +49,6 @@
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageThumbnail {
   aspect-ratio: 3/2;
-  border-radius: 0;
   flex-shrink: 0;
   height: 8rem;
   overflow: hidden;
@@ -98,7 +94,7 @@
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu {
   align-items: center;
   background-color: #394980;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-shrink: 0;
   font-size: .85rem;
@@ -115,7 +111,7 @@
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu.StudioGamePageLiveCcuUnknown {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageLiveCcu.StudioGamePageLiveCcuUnknown .StudioGamePageLiveCcuDot {
@@ -134,7 +130,7 @@
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageStatusChips .StudioGamePageStatusChip {
   background-color: #394980;
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em;
   font-weight: 800;
   padding: .15rem .6rem;
@@ -147,15 +143,15 @@
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageStatusChips .StudioGamePageStatusChip.StudioGamePageStatusChipTakenDown {
-  background-color: hsla(0, 96%, 69%, .15);
-  color: #ff8a80
+  background-color: hsla(0, 79%, 68%, .15);
+  color: #f39898
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageTitleRow .StudioGamePageStatusChips .StudioGamePageApprovalChip {
   align-items: center;
-  background-color: hsla(0, 96%, 69%, .15);
+  background-color: hsla(0, 79%, 68%, .15);
   border: none;
-  color: #ff8a80;
+  color: #f39898;
   cursor: pointer;
   display: flex;
   font-family: inherit;
@@ -202,7 +198,7 @@
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageHeaderMeta .StudioGamePageCategory {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageHeaderMeta .StudioGamePageCategory span {
@@ -212,7 +208,7 @@
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageHeaderMeta .StudioGamePagePublishedAt,
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageHeaderMeta .StudioGamePageUpdatedAt {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageHeaderMeta .StudioGamePageFavourites {
@@ -222,7 +218,7 @@
 }
 
 .StudioGamePage .StudioGamePageHeader .StudioGamePageHeaderInfo .StudioGamePageHeaderMeta .StudioGamePageFavourites .svg-inline--fa {
-  color: #fc6464;
+  color: #ee6f6f;
   margin-right: .35rem
 }
 
@@ -247,9 +243,6 @@
 }
 
 .StudioGamePage .StudioGamePageContent {
-  background-color: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   box-sizing: border-box;
   width: 100%
 }
@@ -325,7 +318,7 @@
 }
 
 .StudioTakedownBanner .StudioTakedownBannerError {
-  color: #ff8a80
+  color: #f39898
 }
 
 .StudioMetricsTab {
@@ -341,14 +334,14 @@
 }
 
 .StudioMetricsTab .StudioMetricsSection .StudioMetricsSectionTitle {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: 1.4rem;
   font-weight: 800;
   margin: 0
 }
 
 .StudioMetricsTab .StudioMetricsSection .StudioMetricsSectionNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   margin: 0
 }
@@ -374,9 +367,6 @@
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard {
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   flex-direction: column
 }
@@ -414,7 +404,7 @@
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard .StudioMetricCardBody .StudioMetricCardText .StudioMetricCardLabel {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: .85rem;
   gap: .35rem
@@ -430,7 +420,7 @@
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard .StudioMetricCardBody .StudioMetricCardText .StudioMetricCardChange {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: .75rem;
   gap: .25rem;
@@ -443,13 +433,13 @@
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard .StudioMetricCardBody .StudioMetricCardText .StudioMetricCardChange.StudioMetricCardChangeDown {
-  color: #ff8a80
+  color: #f39898
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard .StudioMetricCardComparison {
   align-items: center;
   background-color: hsla(0, 0%, 64%, .15);
-  color: #a4a4a4;
+  color: #adadad;
   display: flex;
   font-size: .75rem;
   gap: .25rem;
@@ -464,7 +454,7 @@
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard .StudioMetricCardComparison.StudioMetricCardComparisonBehind {
-  color: #ff8a80
+  color: #f39898
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard.StudioMetricCardTopRank {
@@ -484,11 +474,11 @@
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard.StudioMetricCardTopRank.StudioMetricCardTopRank3 {
-  --studioTopRankColour: #cfcfcf
+  --studioTopRankColour: #d2d2d2
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard.StudioMetricCardPlaceholder .StudioMetricCardIcon {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard.StudioMetricCardPlaceholder .StudioMetricCardValue {
@@ -515,12 +505,12 @@
 }
 
 .StudioMetricsTab .StudioMetricsBannerError {
-  background-color: rgba(227, 79, 79, .12);
-  border-left-color: #e34f4f
+  background-color: rgba(233, 70, 70, .12);
+  border-left-color: #e94646
 }
 
 .StudioMetricsTab .StudioMetricsBannerError svg {
-  color: #e34f4f
+  color: #e94646
 }
 
 .StudioMetricsTab .StudioMetricsRangeTabs {
@@ -557,7 +547,7 @@
 }
 
 .StudioStatsBarChartFilters .StudioStatsBarChartFiltersHint {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex-basis: 100%;
   font-size: .8rem;
   text-align: left
@@ -607,9 +597,6 @@
 }
 
 .StudioStatsChart {
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   flex-direction: column;
   gap: .75rem;
@@ -644,7 +631,7 @@
 }
 
 .StudioStatsChart .StudioStatsChartHeader .StudioStatsChartHeaderActions .StudioStatsChartSampleSize {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioStatsChart .StudioStatsChartFilters {
@@ -702,7 +689,7 @@
 
 .StudioStatsChart .StudioStatsChartLegend .StudioStatsChartLegendEntry .StudioStatsChartLegendRemove {
   align-items: center;
-  color: #a4a4a4;
+  color: #adadad;
   cursor: pointer;
   display: flex;
   font-size: .65rem;
@@ -748,15 +735,11 @@
 }
 
 .StudioStatsChart .StudioStatsChartTooltip {
-  background-color: #394980;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   padding: .4rem .6rem
 }
 
 .StudioStatsChart .StudioStatsChartTooltip .StudioStatsChartTooltipTitle {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .75rem
 }
 
@@ -766,7 +749,7 @@
 }
 
 .StudioStatsChart .StudioStatsChartTooltip .StudioStatsChartTooltipSub {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .75rem
 }
 
@@ -822,7 +805,7 @@
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphEmptyMessage {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-style: italic;
   height: 100%;
@@ -856,14 +839,14 @@
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdgeDraft {
   fill: none;
-  stroke: #f2f2f2;
+  stroke: #f6f6f6;
   stroke-width: 2;
   stroke-dasharray: 6 4;
   pointer-events: none
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdgeDraft.StudioEventGraphEdgeDraftInvalid {
-  stroke: #e34f4f
+  stroke: #e94646
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdge {
@@ -890,11 +873,11 @@
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdge.StudioEventGraphEdgeHighlighted .StudioEventGraphEdgeLine {
-  stroke: #ad50e3
+  stroke: #a54dd9
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdge.StudioEventGraphEdgeHighlighted .StudioEventGraphEdgeArrow {
-  fill: #ad50e3
+  fill: #a54dd9
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdge.StudioEventGraphEdgeDimmed {
@@ -906,17 +889,17 @@
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdgeLabel rect {
-  fill: #22283b;
+  fill: #1d2540;
   stroke: #2e80ee;
   stroke-width: 1
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdgeLabel text {
-  fill: #f2f2f2
+  fill: #f6f6f6
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdgeLabel.StudioEventGraphEdgeLabelHighlighted rect {
-  stroke: #ad50e3
+  stroke: #a54dd9
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphEdgeLabel.StudioEventGraphEdgeLabelDimmed {
@@ -928,18 +911,18 @@
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode rect {
-  fill: #22283b;
+  fill: #1d2540;
   stroke: #2e80ee;
   stroke-width: 1.5
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode .StudioEventGraphNodeName {
-  fill: #f2f2f2
+  fill: #f6f6f6
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode .StudioEventGraphNodeDetail,
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode .StudioEventGraphNodeValue {
-  fill: #cfcfcf
+  fill: #d2d2d2
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode.StudioEventGraphNodePending .StudioEventGraphNodeValue {
@@ -947,7 +930,7 @@
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode.StudioEventGraphNodeDraftSource rect {
-  stroke: #f2f2f2
+  stroke: #f6f6f6
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode.StudioEventGraphNodeOpened rect {
@@ -956,8 +939,8 @@
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode.StudioEventGraphNodeHighlighted rect {
-  fill: #453265;
-  stroke: #ad50e3
+  fill: #3f2f66;
+  stroke: #a54dd9
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode.StudioEventGraphNodeDropTarget rect {
@@ -965,7 +948,7 @@
 }
 
 .StudioEventGraph .StudioEventGraphViewport .StudioEventGraphSvg .StudioEventGraphNode.StudioEventGraphNodeDropTargetInvalid rect {
-  stroke: #e34f4f
+  stroke: #e94646
 }
 
 .StudioEventValues {
@@ -994,10 +977,7 @@
 
 .StudioEventValues .StudioEventValuesMessage {
   align-items: center;
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-style: italic;
   justify-content: center;
@@ -1015,14 +995,14 @@
 }
 
 .StudioEventValues .StudioEventValuesWorthALook .StudioEventValuesWorthALookLabel {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioEventValues .StudioEventValuesWorthALook .StudioEventValuesFlag {
   align-items: center;
   background-color: rgba(255, 185, 20, .12);
   border: 1px solid rgba(255, 185, 20, .4);
-  color: #fcd373;
+  color: #ffce5b;
   cursor: pointer;
   display: inline-flex;
   gap: .35rem;
@@ -1050,7 +1030,7 @@
 }
 
 .StudioEventValues .StudioEventValuesBasis {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: .8rem
 }
 
@@ -1063,7 +1043,7 @@
 
 .StudioEventValues .StudioEventValuesWarnings .StudioEventValuesWarning {
   align-items: baseline;
-  color: #fcd373;
+  color: #ffce5b;
   display: flex;
   font-size: .85rem;
   gap: .5rem
@@ -1127,12 +1107,12 @@
 }
 
 .StudioEventValues .StudioEventValuesChart .StudioEventValuesFooter .StudioEventValuesChartNote {
-  color: #a4a4a4;
+  color: #adadad;
   font-style: italic
 }
 
 .StudioEventValues .StudioEventValuesChart .StudioEventValuesReading {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem;
   line-height: 1.35
 }
@@ -1205,7 +1185,7 @@
 }
 
 .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapMore:after {
-  border-color: #f2f2f2 transparent transparent;
+  border-color: #f6f6f6 transparent transparent;
   border-style: solid;
   border-width: 5px 5px 0;
   content: "";
@@ -1218,10 +1198,6 @@
 
 .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapMore .StudioHeatmapMoreSelect {
   appearance: none;
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   cursor: pointer;
   font-family: inherit;
@@ -1255,7 +1231,7 @@
 }
 
 .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapLayerLine .StudioHeatmapValueChips .StudioHeatmapValueChipsType {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .72rem;
   margin-right: .15rem
 }
@@ -1277,27 +1253,27 @@
 }
 
 .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapLayerLine .StudioHeatmapValueChips .StudioHeatmapChip:not(.ActiveSecondaryButton) {
-  border-color: hsla(0, 0%, 81%, .5)
+  border-color: hsla(0, 0%, 82%, .5)
 }
 
 @media(hover:hover) {
   .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapLayerLine .StudioHeatmapValueChips .StudioHeatmapChip:not(.ActiveSecondaryButton):hover {
-    border-color: #b6830e
+    border-color: #b3820e
   }
 }
 
 .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapLayerLine .StudioHeatmapValueChips .StudioHeatmapChip:not(.ActiveSecondaryButton).pad-focused {
-  border-color: #b6830e
+  border-color: #b3820e
 }
 
 @media(hover:none) {
   .StudioHeatmap .StudioHeatmapLayerBar .StudioHeatmapLayerLine .StudioHeatmapValueChips .StudioHeatmapChip:not(.ActiveSecondaryButton):active {
-    border-color: #b6830e
+    border-color: #b3820e
   }
 }
 
 .StudioHeatmap .StudioHeatmapPeriod {
-  color: #cfcfcf;
+  color: #d2d2d2;
   white-space: nowrap
 }
 
@@ -1360,7 +1336,7 @@
 
 .StudioHeatmap .StudioHeatmapOverview .StudioHeatmapTile .StudioHeatmapTileMap {
   aspect-ratio: 1;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   position: relative
 }
@@ -1465,12 +1441,6 @@
   pointer-events: auto
 }
 
-.StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedMap .StudioHeatmapExpandedKey .StudioHeatmapPerPositionToggle input {
-  accent-color: #ffb914;
-  cursor: pointer;
-  margin: 0
-}
-
 .StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedMap .StudioHeatmapMapReadout {
   bottom: auto;
   top: calc(18px + .5rem)
@@ -1504,12 +1474,12 @@
 }
 
 .StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedTimeline .StudioHeatmapExpandedTime .StudioHeatmapExpandedTimeCount {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .7rem
 }
 
 .StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedTimeline .StudioHeatmapExpandedTimelineStatus {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex-shrink: 0;
   white-space: nowrap
 }
@@ -1548,7 +1518,7 @@
 }
 
 .StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedTimeline .StudioHeatmapTimeAxis .StudioHeatmapTimeAxisTrack .StudioHeatmapTimeAxisLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .7rem;
   position: absolute;
   top: calc(var(--time-axis-top) + .5rem);
@@ -1568,7 +1538,7 @@
 
 .StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedTimeline .StudioHeatmapTimeAxis .StudioHeatmapTimeAxisTrack .StudioHeatmapTimeAxisPoint {
   background-color: #ffb914;
-  border: 2px solid #22283b;
+  border: 2px solid #1d2540;
   border-radius: 50%;
   box-sizing: border-box;
   height: 12px;
@@ -1579,7 +1549,7 @@
 }
 
 .StudioHeatmap .StudioHeatmapExpanded .StudioHeatmapExpandedTimeline .StudioHeatmapTimeAxis .StudioHeatmapTimeAxisTrack .StudioHeatmapTimeAxisPoint.StudioHeatmapTimeAxisPointIdle {
-  background-color: #22283b;
+  background-color: #1d2540;
   border-color: #ffb914
 }
 
@@ -1687,24 +1657,24 @@
 }
 
 .StudioHeatmapMap .StudioHeatmapMapControls .SecondaryButton {
-  background-color: rgba(26, 31, 46, .9);
+  background-color: rgba(23, 29, 51, .9);
   border-color: hsla(0, 0%, 100%, .35);
   color: #fff
 }
 
 @media(hover:hover) {
   .StudioHeatmapMap .StudioHeatmapMapControls .SecondaryButton:hover {
-    border-color: #b6830e
+    border-color: #b3820e
   }
 }
 
 .StudioHeatmapMap .StudioHeatmapMapControls .SecondaryButton.pad-focused {
-  border-color: #b6830e
+  border-color: #b3820e
 }
 
 @media(hover:none) {
   .StudioHeatmapMap .StudioHeatmapMapControls .SecondaryButton:active {
-    border-color: #b6830e
+    border-color: #b3820e
   }
 }
 
@@ -1770,7 +1740,7 @@
 }
 
 .StudioAiAnswerText code {
-  background-color: #303a59;
+  background-color: #2e3a66;
   overflow-wrap: anywhere;
   padding: 0 .2rem
 }
@@ -1781,7 +1751,7 @@
 
 .StudioAiAnswerText table td,
 .StudioAiAnswerText table th {
-  border: 1px solid #303a59;
+  border: 1px solid #2e3a66;
   padding: .2rem .5rem
 }
 
@@ -1813,11 +1783,11 @@
 }
 
 .StudioAiAnswerSection-fixFirst h3 svg {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiAnswerSection-tryNext h3 svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiNextChange {
@@ -1848,8 +1818,8 @@
 }
 
 .StudioAiNextChangeProgress {
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  color: #cfcfcf;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #d2d2d2;
   font-size: .9rem;
   font-weight: 700;
   margin-left: auto;
@@ -1877,23 +1847,18 @@
   gap: .6rem
 }
 
-.StudioAiNextChangeStep input {
-  accent-color: #1dd06d;
-  cursor: pointer;
-  flex-shrink: 0;
-  height: 1.15rem;
-  margin: .2rem 0 0;
-  width: 1.15rem
+.StudioAiNextChangeStep {
+  --checkbox-colour: #1dd06d
 }
 
-.StudioAiNextChangeStep.StudioAiNextChangeStepDone>label>span {
-  color: #a4a4a4;
+.StudioAiNextChangeStep.StudioAiNextChangeStepDone .StudioAiNextChangeStepText {
+  color: #adadad;
   text-decoration: line-through
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeTarget {
   align-items: baseline;
-  border-top: 1px solid hsla(0, 0%, 95%, .1);
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
   display: flex;
   gap: .6rem;
   margin-top: .5rem;
@@ -1913,18 +1878,18 @@
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeThen svg {
-  color: #85baff;
+  color: #82b3f5;
   flex-shrink: 0
 }
 
 .StudioAiNextChange .StudioAiNextChangeCode {
-  background-color: #303a59;
+  background-color: #2e3a66;
   margin: .5rem 0
 }
 
 .StudioAiNextChange .StudioAiNextChangeCode .StudioAiTrackLineHeader>span {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: inline-flex;
   gap: .4rem
 }
@@ -1941,7 +1906,7 @@
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeCodeCheck {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeCodeCheck.StudioAiNextChangeCodeAdd {
@@ -1949,7 +1914,7 @@
 }
 
 .StudioAiNextChangeCode p.StudioAiNextChangeWhere {
-  border-top: 1px dashed hsla(0, 0%, 95%, .1);
+  border-top: 1px dashed hsla(0, 0%, 96%, .1);
   padding-top: .35rem
 }
 
@@ -1959,13 +1924,13 @@
 }
 
 .StudioAiNextChangeBasis {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   white-space: normal
 }
 
 .StudioAiCheckPlan {
-  border: 1px dashed hsla(0, 0%, 95%, .1);
+  border: 1px dashed hsla(0, 0%, 96%, .1);
   margin-top: .5rem;
   padding: .45rem .75rem
 }
@@ -1997,13 +1962,13 @@
 }
 
 .StudioAiCheckPlan p.StudioAiCheckPlanUndo {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95em
 }
 
 .StudioAiAnswerText .StudioAiDataFacts {
   background-color: rgba(57, 73, 128, .4);
-  border-left: .3rem solid #85baff;
+  border-left: .3rem solid #82b3f5;
   margin: .6rem 0;
   padding: .45rem .75rem
 }
@@ -2017,7 +1982,7 @@
 }
 
 .StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiAnswerText .StudioAiDataFacts ul {
@@ -2035,17 +2000,17 @@
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData {
   background-color: transparent;
-  border-left-color: hsla(0, 0%, 95%, .1);
+  border-left-color: hsla(0, 0%, 96%, .1);
   margin-top: -.3rem
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData p.StudioAiDataFactsTitle svg {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents {
   background-color: transparent;
-  border-left-color: hsla(0, 0%, 95%, .1)
+  border-left-color: hsla(0, 0%, 96%, .1)
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle {
@@ -2062,7 +2027,7 @@
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg.StudioAiYourEventsCaret {
@@ -2070,7 +2035,7 @@
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents p.StudioAiYourEventsHint {
-  color: #cfcfcf;
+  color: #d2d2d2;
   margin: .2rem 0 0
 }
 
@@ -2080,7 +2045,7 @@
 
 .StudioAiAnswerText .StudioAiMeasureFirst {
   background-color: rgba(57, 73, 128, .4);
-  border-left: .3rem solid #fcd373;
+  border-left: .3rem solid #ffd572;
   margin: .6rem 0;
   padding: .45rem .75rem
 }
@@ -2097,11 +2062,11 @@
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle svg {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstHint {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst>details>summary {
@@ -2119,7 +2084,7 @@
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst>details>summary svg.StudioAiMeasureFirstCaret {
-  color: #cfcfcf;
+  color: #d2d2d2;
   transition: transform .15s
 }
 
@@ -2132,11 +2097,11 @@
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite {
-  border-left-color: #85baff
+  border-left-color: #82b3f5
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite p.StudioAiMeasureFirstTitle svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiAnswerText p.StudioAiEffectSize {
@@ -2153,18 +2118,18 @@
 }
 
 .StudioAiGuessMark {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em;
   font-style: italic
 }
 
 .StudioAiGuessMark svg {
-  color: #fcd373;
+  color: #ffd572;
   margin-right: .3em
 }
 
 .StudioAiBranchNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: block;
   font-size: .9em;
   margin-top: .2rem
@@ -2175,7 +2140,7 @@
 }
 
 .StudioAiConstantCheck {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: help;
   display: block;
   font-size: .9em;
@@ -2187,7 +2152,7 @@
 }
 
 .StudioAiConstantCheckDirection svg {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiNextChangePeek {
@@ -2228,8 +2193,8 @@
 
 .StudioAiJourneyStep {
   background-color: rgba(57, 73, 128, .4);
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  border-left: .3rem solid #a4a4a4;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  border-left: .3rem solid #adadad;
   display: flex;
   flex-direction: column;
   gap: .4rem;
@@ -2242,7 +2207,7 @@
 }
 
 .StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:focus-visible) {
-  outline: 2px solid #85baff
+  outline: 2px solid #82b3f5
 }
 
 .StudioAiJourneyStep-good {
@@ -2250,11 +2215,11 @@
 }
 
 .StudioAiJourneyStep-okay {
-  border-left-color: #85baff
+  border-left-color: #82b3f5
 }
 
 .StudioAiJourneyStep-weak {
-  border-left-color: #fcd373
+  border-left-color: #ffd572
 }
 
 .StudioAiJourneyStepOpen {
@@ -2298,7 +2263,7 @@ button.StudioAiJourneyStepOpen:after {
 }
 
 .StudioAiJourneyStepTypical {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   line-height: 1.35
 }
@@ -2338,20 +2303,20 @@ button.StudioAiJourneyStepOpen:after {
 }
 
 .StudioAiJourneyVerdict-okay {
-  background-color: rgba(133, 186, 255, .15);
-  color: #85baff
+  background-color: rgba(130, 179, 245, .15);
+  color: #82b3f5
 }
 
 .StudioAiJourneyVerdict-weak {
-  background-color: hsla(42, 96%, 72%, .15);
-  color: #fcd373
+  background-color: rgba(255, 213, 114, .15);
+  color: #ffd572
 }
 
 .StudioAiStatChip {
   align-items: center;
   background-color: rgba(57, 73, 128, .4);
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  color: #85baff;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #82b3f5;
   display: inline-flex;
   flex-wrap: wrap;
   font: inherit;
@@ -2370,7 +2335,7 @@ button.StudioAiJourneyStepOpen:after {
 }
 
 .StudioAiStatChipName {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em
 }
 
@@ -2385,7 +2350,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiAnswerSection-trackNext h3 svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiTrackItems>li {
@@ -2394,7 +2359,7 @@ button.StudioAiStatChip:hover {
 
 .StudioAiTrackLine {
   background-color: rgba(57, 73, 128, .4);
-  border: 1px solid hsla(0, 0%, 95%, .1);
+  border: 1px solid hsla(0, 0%, 96%, .1);
   margin: .3rem 0;
   padding: .5rem .75rem
 }
@@ -2427,8 +2392,8 @@ button.StudioAiStatChip:hover {
 .StudioAiTrackLineCopy {
   align-items: center;
   background-color: transparent;
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  color: #85baff;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #82b3f5;
   cursor: pointer;
   display: inline-flex;
   flex-shrink: 0;
@@ -2447,8 +2412,8 @@ button.StudioAiStatChip:hover {
 
 .StudioAiUnknownCodeName {
   cursor: help;
-  -webkit-text-decoration: underline dotted #fcd373;
-  text-decoration: underline dotted #fcd373;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
   text-decoration-thickness: 2px;
   text-underline-offset: .2em
 }
@@ -2456,18 +2421,18 @@ button.StudioAiStatChip:hover {
 .StudioAiOverstatement,
 .StudioAiUncheckedNumber {
   cursor: help;
-  -webkit-text-decoration: underline dotted #fcd373;
-  text-decoration: underline dotted #fcd373;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
   text-decoration-thickness: 1px;
   text-underline-offset: .2em
 }
 
 .StudioAiConstantNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: help;
   font-size: .9em;
-  -webkit-text-decoration: underline dotted #cfcfcf;
-  text-decoration: underline dotted #cfcfcf;
+  -webkit-text-decoration: underline dotted #d2d2d2;
+  text-decoration: underline dotted #d2d2d2;
   text-underline-offset: .2em;
   white-space: nowrap
 }
@@ -2479,15 +2444,15 @@ button.StudioAiStatChip:hover {
 
 .StudioAiUnknownItem {
   cursor: help;
-  -webkit-text-decoration: underline dotted #fcd373;
-  text-decoration: underline dotted #fcd373;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
   text-decoration-thickness: 2px;
   text-underline-offset: .2em
 }
 
 .StudioAiAnswerText p.StudioAiLeftOut,
 .StudioAiAnswerText p.StudioAiNumbersChecked {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   margin-top: .8rem
 }
@@ -2499,13 +2464,13 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiNextChange .StudioAiSetupLines {
-  background-color: #303a59;
+  background-color: #2e3a66;
   border-left: 3px solid #1dd06d;
   margin: .5rem 0
 }
 
 .StudioAiNextChange .StudioAiSetupLines .StudioAiTrackLineHeader {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiNextChange .StudioAiSetupLines pre+.StudioAiTrackLineHeader {
@@ -2513,19 +2478,19 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiCodeInPlace {
-  border-top: 1px dashed hsla(0, 0%, 95%, .1);
+  border-top: 1px dashed hsla(0, 0%, 96%, .1);
   font-size: .95em;
   margin: .4rem 0 0;
   padding-top: .35rem
 }
 
 .StudioAiCodeInPlace summary {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer
 }
 
 .StudioAiCodeInPlace pre {
-  background-color: #1a1f2e;
+  background-color: #171d33;
   padding: .3rem 0
 }
 
@@ -2534,7 +2499,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiCodeInPlaceGutter {
-  color: #a4a4a4;
+  color: #adadad;
   flex: 0 0 3.2em;
   padding-right: .6em;
   text-align: right;
@@ -2558,15 +2523,15 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiCodeInPlaceMore {
-  color: #a4a4a4;
+  color: #adadad;
   font-style: italic;
   -webkit-user-select: none;
   user-select: none
 }
 
 .StudioAiCodeInPlaceRemoved {
-  background-color: hsla(5, 100%, 75%, .1);
-  color: #ff8a80
+  background-color: hsla(0, 79%, 77%, .1);
+  color: #f39898
 }
 
 .StudioAiCodeInPlaceRemoved .StudioAiCodeInPlaceText {
@@ -2576,18 +2541,18 @@ button.StudioAiStatChip:hover {
 .StudioAiAlreadyGiven,
 .StudioAiMissingCommand,
 .StudioAiSetupInline {
-  color: #fcd373;
+  color: #ffd572;
   font-size: .9em;
   overflow-wrap: anywhere
 }
 
 .StudioAiSetupInline {
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: block
 }
 
 .StudioAiInventedName {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9em;
   overflow-wrap: anywhere
 }
@@ -2598,7 +2563,7 @@ button.StudioAiStatChip:hover {
 
 .StudioAiKidMore>summary {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   display: inline-flex;
   font-weight: 700;
@@ -2619,18 +2584,15 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiBumpNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: help;
   font-size: .9em;
-  -webkit-text-decoration: underline dotted #cfcfcf;
-  text-decoration: underline dotted #cfcfcf;
+  -webkit-text-decoration: underline dotted #d2d2d2;
+  text-decoration: underline dotted #d2d2d2;
   text-underline-offset: .2em
 }
 
 .StudioTextLoading {
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   flex-direction: column;
   gap: .5rem;
@@ -2645,7 +2607,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioTextLoading .StudioTextLoadingTitle {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: 1.4rem;
   font-weight: 800;
   margin: 0
@@ -2663,7 +2625,7 @@ button.StudioAiStatChip:hover {
 
 .StudioTextLoading .StudioTextLoadingStatus {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: 1.1rem;
   gap: .75rem;
@@ -2672,7 +2634,7 @@ button.StudioAiStatChip:hover {
 
 .StudioTextLoading .StudioTextLoadingSpinner {
   animation: StudioTextLoadingSpin .9s linear infinite;
-  border: .25rem solid hsla(0, 0%, 95%, .2);
+  border: .25rem solid hsla(0, 0%, 96%, .2);
   border-radius: 50%;
   border-top-color: #ffb914;
   box-sizing: border-box;
@@ -2756,7 +2718,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioTextLoading .StudioTextLoadingNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem
 }
 
@@ -2765,7 +2727,7 @@ button.StudioAiStatChip:hover {
   align-self: flex-start;
   background: none;
   border: none;
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   display: flex;
   font: inherit;
@@ -2775,7 +2737,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioTextLoading .StudioTextLoadingToggle:hover {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 @keyframes StudioTextLoadingSpin {
@@ -2794,7 +2756,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioComparisonBar .StudioComparisonBarLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8rem
 }
 
@@ -2805,7 +2767,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioComparisonBar .StudioComparisonBarUnavailable {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8rem;
   font-style: italic
 }
@@ -2826,9 +2788,6 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioComparisonPicker .StudioComparisonPickerPanel {
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   flex-direction: column;
   gap: .4rem;
@@ -2843,7 +2802,7 @@ button.StudioAiStatChip:hover {
 
 .StudioComparisonPicker .StudioComparisonPickerPanel .StudioComparisonPickerSearch {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   gap: .4rem;
   padding: 0 .3rem
@@ -2932,171 +2891,6 @@ button.StudioAiStatChip:hover {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
-}
-
-.StudioTable {
-  background-color: #3c4b68;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-sizing: border-box;
-  text-align: left
-}
-
-.StudioTable thead {
-  background-color: #394980
-}
-
-.StudioTable thead th {
-  color: #a4a4a4;
-  font-size: .85em;
-  font-weight: 800;
-  padding: .75rem 1rem;
-  text-transform: uppercase
-}
-
-.StudioTable tbody tr {
-  border-top: 1px solid hsla(0, 0%, 95%, .1);
-  cursor: pointer
-}
-
-@media(hover:hover) {
-  .StudioTable tbody tr:hover {
-    background-color: #394980
-  }
-}
-
-.StudioTable tbody tr.pad-focused {
-  background-color: #394980
-}
-
-@media(hover:none) {
-  .StudioTable tbody tr:active {
-    background-color: #394980
-  }
-}
-
-.StudioTable tbody tr td {
-  padding: .6rem 1rem
-}
-
-.StudioTable .StudioTableGameCell {
-  align-items: center;
-  display: flex;
-  gap: .75rem
-}
-
-.StudioTable .StudioTableGameCell .StudioTableThumbnail {
-  aspect-ratio: 3/2;
-  border-radius: 0;
-  flex-shrink: 0;
-  height: 3rem;
-  overflow: hidden;
-  position: relative
-}
-
-.StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailImage {
-  height: 100%;
-  object-fit: cover;
-  width: 100%
-}
-
-.StudioTable .StudioTableGameCell .StudioTableGameName {
-  font-weight: 800
-}
-
-.StudioGameBoost {
-  align-items: center;
-  background-color: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-sizing: border-box;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  justify-content: space-between;
-  margin-bottom: 1rem;
-  padding: .75rem 1rem
-}
-
-.StudioGameBoost.StudioGameBoostActive {
-  border-color: #ffb914
-}
-
-.StudioGameBoost .StudioGameBoostInfo {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  gap: .15rem;
-  min-width: 12rem
-}
-
-.StudioGameBoost .StudioGameBoostInfo .StudioGameBoostTitle {
-  align-items: center;
-  display: flex;
-  font-size: 1.1rem;
-  font-weight: 800;
-  gap: .4rem
-}
-
-.StudioGameBoost .StudioGameBoostInfo .StudioGameBoostTitle .svg-inline--fa {
-  color: #ffb914
-}
-
-.StudioGameBoost .StudioGameBoostInfo .StudioGameBoostDetail {
-  color: #cfcfcf;
-  font-size: .9rem
-}
-
-.StudioGameBoost .StudioGameBoostStat {
-  align-items: center;
-  background-color: #394980;
-  display: flex;
-  flex-direction: column;
-  gap: .1rem;
-  padding: .35rem .9rem
-}
-
-.StudioGameBoost .StudioGameBoostStat .StudioGameBoostStatValue {
-  color: #ffb914;
-  font-size: 1.4rem;
-  font-weight: 800;
-  line-height: 1;
-  white-space: nowrap
-}
-
-.StudioGameBoost .StudioGameBoostStat .StudioGameBoostStatLabel {
-  color: #cfcfcf;
-  font-size: .7rem;
-  letter-spacing: .03em;
-  text-transform: uppercase
-}
-
-.StudioGameBoost .StudioGameBoostSkeletonBar {
-  animation: StudioGameBoostSkeletonPulse 1.2s ease-in-out infinite;
-  background-color: #cfcfcf;
-  display: inline-block;
-  height: 1em;
-  line-height: 1;
-  width: 2.4rem
-}
-
-.StudioGameBoostApprovalTooltip {
-  display: flex;
-  flex-direction: column;
-  gap: .25rem;
-  max-width: 20rem
-}
-
-@keyframes StudioGameBoostSkeletonPulse {
-
-  0%,
-  to {
-    opacity: .2
-  }
-
-  50% {
-    opacity: .45
-  }
 }
 
 @keyframes rainbowShimmer {
@@ -3198,6 +2992,166 @@ button.StudioAiStatChip:hover {
   }
 }
 
+.StudioTable {
+  background-color: #3c4b68;
+  border: 1px solid #101010;
+  box-sizing: border-box;
+  text-align: left
+}
+
+.StudioTable thead {
+  background-color: #394980
+}
+
+.StudioTable thead th {
+  color: #adadad;
+  font-size: .85em;
+  font-weight: 800;
+  padding: .75rem 1rem;
+  text-transform: uppercase
+}
+
+.StudioTable tbody tr {
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
+  cursor: pointer
+}
+
+@media(hover:hover) {
+  .StudioTable tbody tr:hover {
+    background-color: #394980
+  }
+}
+
+.StudioTable tbody tr.pad-focused {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .StudioTable tbody tr:active {
+    background-color: #394980
+  }
+}
+
+.StudioTable tbody tr td {
+  padding: .6rem 1rem
+}
+
+.StudioTable .StudioTableGameCell {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.StudioTable .StudioTableGameCell .StudioTableThumbnail {
+  aspect-ratio: 3/2;
+  flex-shrink: 0;
+  height: 3rem;
+  overflow: hidden;
+  position: relative
+}
+
+.StudioTable .StudioTableGameCell .StudioTableThumbnail .StudioTableThumbnailImage {
+  height: 100%;
+  object-fit: cover;
+  width: 100%
+}
+
+.StudioTable .StudioTableGameCell .StudioTableGameName {
+  font-weight: 800
+}
+
+.StudioGameBoost {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding: .75rem 1rem
+}
+
+.StudioGameBoost.StudioGameBoostActive {
+  --boxEdgeColour: #ffb914
+}
+
+.StudioGameBoost .StudioGameBoostInfo {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 12rem
+}
+
+.StudioGameBoost .StudioGameBoostInfo .StudioGameBoostTitle {
+  align-items: center;
+  display: flex;
+  font-size: 1.1rem;
+  font-weight: 800;
+  gap: .4rem
+}
+
+.StudioGameBoost .StudioGameBoostInfo .StudioGameBoostTitle .svg-inline--fa {
+  color: #ffb914
+}
+
+.StudioGameBoost .StudioGameBoostInfo .StudioGameBoostDetail {
+  color: #d2d2d2;
+  font-size: .9rem
+}
+
+.StudioGameBoost .StudioGameBoostStat {
+  align-items: center;
+  background-color: #394980;
+  display: flex;
+  flex-direction: column;
+  gap: .1rem;
+  padding: .35rem .9rem
+}
+
+.StudioGameBoost .StudioGameBoostStat .StudioGameBoostStatValue {
+  color: #ffb914;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap
+}
+
+.StudioGameBoost .StudioGameBoostStat .StudioGameBoostStatLabel {
+  color: #d2d2d2;
+  font-size: .7rem;
+  letter-spacing: .03em;
+  text-transform: uppercase
+}
+
+.StudioGameBoost .StudioGameBoostSkeletonBar {
+  animation: StudioGameBoostSkeletonPulse 1.2s ease-in-out infinite;
+  background-color: #d2d2d2;
+  display: inline-block;
+  height: 1em;
+  line-height: 1;
+  width: 2.4rem
+}
+
+.StudioGameBoostApprovalTooltip {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  max-width: 20rem
+}
+
+@keyframes StudioGameBoostSkeletonPulse {
+
+  0%,
+  to {
+    opacity: .2
+  }
+
+  50% {
+    opacity: .45
+  }
+}
+
 .MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody {
   align-items: stretch;
   display: flex;
@@ -3208,14 +3162,6 @@ button.StudioAiStatChip:hover {
   width: 30rem
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupTitle {
-  font-size: 1.75rem;
-  margin: 0;
-  overflow-wrap: anywhere;
-  padding-inline: 5rem;
-  text-align: center
-}
-
 .MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupLoader {
   align-items: center;
   display: flex;
@@ -3224,7 +3170,7 @@ button.StudioAiStatChip:hover {
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.ApprovalInfoPopup .ApprovalInfoPopupBody .ApprovalInfoPopupError {
-  color: #ff8a80;
+  color: #f39898;
   font-weight: 700;
   padding: 1rem;
   text-align: center
@@ -3264,7 +3210,7 @@ button.StudioAiStatChip:hover {
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoSummary.Passed {
-  background-color: rgba(7, 148, 14, .25)
+  background-color: rgba(20, 146, 76, .25)
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoSummary.Passed .svg-inline--fa {
@@ -3272,11 +3218,11 @@ button.StudioAiStatChip:hover {
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoSummary.Failed {
-  background-color: rgba(204, 20, 20, .25)
+  background-color: rgba(208, 44, 44, .25)
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoSummary.Failed .svg-inline--fa {
-  color: #ff8a80
+  color: #f39898
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoRows {
@@ -3305,7 +3251,7 @@ button.StudioAiStatChip:hover {
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow.Failed .svg-inline--fa {
-  color: #ff8a80
+  color: #f39898
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow .GameApprovalInfoRowText {
@@ -3322,6 +3268,6 @@ button.StudioAiStatChip:hover {
 }
 
 .GameApprovalInfoDetails .GameApprovalInfoRows .GameApprovalInfoRow .GameApprovalInfoRowText .GameApprovalInfoRowValue {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8rem
 }

@@ -1,311 +1,353 @@
 export const id = 18;
 export const ids = [18];
 export const modules = {
-  37438: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => nf
-    });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1474);
+  64338: (xx, Ex, Hx) => {
+    var Kx = {
+      "./breach-zero-uncaught.webp": 64347,
+      "./breach-zero.webp": 64349,
+      "./brood-father-uncaught.webp": 64358,
+      "./brood-father.webp": 64364,
+      "./carousel-uncaught.webp": 64370,
+      "./carousel.webp": 64378,
+      "./deadlock-uncaught.webp": 64381,
+      "./deadlock.webp": 64388,
+      "./doom-warlord-uncaught.webp": 64393,
+      "./doom-warlord.webp": 64396,
+      "./frost-revenant-uncaught.webp": 64402,
+      "./frost-revenant.webp": 64409,
+      "./hollow-choir-uncaught.webp": 64418,
+      "./hollow-choir.webp": 64421,
+      "./magma-warden-uncaught.webp": 64423,
+      "./magma-warden.webp": 64427,
+      "./patient-zero-uncaught.webp": 64432,
+      "./patient-zero.webp": 64440,
+      "./siege-engine-uncaught.webp": 64449,
+      "./siege-engine.webp": 64457,
+      "./warp-stalker-uncaught.webp": 64461,
+      "./warp-stalker.webp": 64464
+    };
 
-    function nf(ff) {
+    function rx(xx) {
+      var Ex = vx(xx);
+      return Hx(Ex)
+    }
+
+    function vx(xx) {
+      if (!Hx.o(Kx, xx)) {
+        var Ex = new Error("Cannot find module '" + xx + "'");
+        throw Ex.code = "MODULE_NOT_FOUND", Ex
+      }
+      return Kx[xx]
+    }
+    rx.keys = function() {
+      return Object.keys(Kx)
+    }, rx.resolve = vx, xx.exports = rx, rx.id = 64338
+  },
+  37526: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx
+    });
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(1482);
+
+    function Bx(xx) {
       let {
-        owned: tf,
-        total: If
-      } = ff;
-      return If <= 1 ? null : (0, Lf.jsx)("span", {
+        owned: Ex,
+        total: Hx
+      } = xx;
+      return Hx <= 1 ? null : (0, vx.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: If
-        }, ((ff, If) => (0, Lf.jsx)("span", {
-          className: ef()("TierPip", {
-            Filled: If < tf
+          length: Hx
+        }, ((xx, Hx) => (0, vx.jsx)("span", {
+          className: rx()("TierPip", {
+            Filled: Hx < Ex
           })
-        }, If)))
+        }, Hx)))
       })
     }
   },
-  40724: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Kf,
-      d: () => Of,
-      f: () => kf,
-      h: () => Xf
+  37310: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Ax,
+      f: () => Rx,
+      j: () => tx,
+      l: () => Zx
     });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(77),
-      nf = If(88),
-      Ef = If(1659),
-      af = If(1768),
-      df = If(1651),
-      sf = If(1460),
-      Df = If(1379),
-      zf = If(40728),
-      uf = If(1474);
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(76),
+      Bx = Hx(89),
+      ox = Hx(1676),
+      fx = Hx(1772),
+      cx = Hx(1670),
+      Tx = Hx(1497),
+      px = Hx(1391),
+      hx = Hx(37319),
+      Px = Hx(1482);
 
-    function Xf(ff) {
-      const [tf, If] = (0, Lf.useState)((() => (0, zf.m)(ff)));
-      return (0, Lf.useEffect)((() => (If((0, zf.m)(ff)), (0, zf.G)((() => {
-        If((0, zf.m)(ff))
-      })))), [ff]), tf
+    function Zx(xx) {
+      const [Ex, Hx] = (0, vx.useState)((() => (0, hx.l)(xx)));
+      return (0, vx.useEffect)((() => (Hx((0, hx.l)(xx)), (0, hx.D)((() => {
+        Hx((0, hx.l)(xx))
+      })))), [xx]), Ex
     }
 
-    function of(ff, tf) {
-      "function" === typeof ff ? ff(tf) : ff && (ff.current = tf)
+    function jx(xx, Ex) {
+      "function" === typeof xx ? xx(Ex) : xx && (xx.current = Ex)
     }
 
-    function Cf(ff) {
+    function Yx(xx) {
       let {
-        tutorial: tf,
-        step: If,
-        enabled: bf = !0
-      } = ff;
-      const ef = Xf(tf);
-      return bf && ef === If
+        tutorial: Ex,
+        step: Hx,
+        enabled: Kx = !0
+      } = xx;
+      const rx = Zx(Ex);
+      return Kx && rx === Hx
     }
 
-    function wf(ff, tf) {
-      const If = (0, zf.o)(ff),
-        bf = If.indexOf(tf);
-      return !If.slice(bf + 1).some((tf => (0, zf.w)(ff, tf)))
+    function Sx(xx, Ex) {
+      const Hx = (0, hx.o)(xx),
+        Kx = Hx.indexOf(Ex);
+      return !Hx.slice(Kx + 1).some((Ex => (0, hx.r)(xx, Ex)))
     }
 
-    function Uf(ff, tf, If, bf) {
+    function dx(xx, Ex, Hx, Kx) {
       let {
-        tutorial: ef,
-        step: Lf,
-        waitForClick: nf = !1,
-        onPrevious: Ef
-      } = ff;
-      const af = tf && (0, zf.v)(ef, Lf),
-        df = tf && !wf(ef, Lf),
-        Df = nf ? bf : If;
-      let uf = null;
-      af ? uf = () => {
-        null === Ef || void 0 === Ef || Ef(), (0, zf.r)(ef, Lf)
-      } : df && (uf = () => {
-        (0, zf.i)(ef)
-      }), (0, sf.r)("popup", null !== Df && void 0 !== Df ? Df : If, uf, tf && null !== Df, null, af ? void 0 : "controller:menusSkipTutorial")
+        tutorial: rx,
+        step: vx,
+        waitForClick: Bx = !1,
+        onPrevious: ox
+      } = xx;
+      const fx = Ex && (0, hx.q)(rx, vx),
+        cx = Ex && !Sx(rx, vx),
+        px = Bx ? Kx : Hx;
+      let Px = null;
+      fx ? Px = () => {
+        null === ox || void 0 === ox || ox(), (0, hx.p)(rx, vx)
+      } : cx && (Px = () => {
+        (0, hx.j)(rx)
+      }), (0, Tx.t)("popup", null !== px && void 0 !== px ? px : Hx, Px, Ex && null !== px, null, fx ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Jf(ff) {
+    function Gx(xx) {
       let {
-        tutorial: tf,
-        step: If,
-        text: bf,
-        waitForClick: ef = !1,
-        onPrevious: Lf
-      } = ff;
+        tutorial: Ex,
+        step: Hx,
+        text: Kx,
+        waitForClick: rx = !1,
+        onPrevious: vx
+      } = xx;
       const {
-        t: nf
-      } = (0, Df.B)(), Ef = wf(tf, If);
-      return (0, uf.jsxs)(uf.Fragment, {
-        children: [(0, uf.jsx)("div", {
+        t: Bx
+      } = (0, px.J)(), ox = Sx(Ex, Hx);
+      return (0, Px.jsxs)(Px.Fragment, {
+        children: [(0, Px.jsx)("div", {
           className: "TutorialStepText",
-          children: bf
-        }), (0, uf.jsxs)("div", {
+          children: Kx
+        }), (0, Px.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, zf.v)(tf, If) && (0, uf.jsx)(af.k, {
+          children: [(0, hx.q)(Ex, Hx) && (0, Px.jsx)(fx.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Lf || void 0 === Lf || Lf(), (0, zf.r)(tf, If)
+              null === vx || void 0 === vx || vx(), (0, hx.p)(Ex, Hx)
             },
-            children: nf("tutorial:back")
-          }), !ef && (0, uf.jsx)(af.i, {
+            children: Bx("tutorial:back")
+          }), !rx && (0, Px.jsx)(fx.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, zf.g)(If)
+              (0, hx.e)(Hx)
             },
             padDefaultFocus: !0,
-            children: nf(Ef ? "tutorial:done" : "tutorial:next")
-          }), !Ef && (0, uf.jsx)(af.k, {
+            children: Bx(ox ? "tutorial:done" : "tutorial:next")
+          }), !ox && (0, Px.jsx)(fx.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, zf.i)(tf)
+              (0, hx.j)(Ex)
             },
-            children: nf("tutorial:skip")
+            children: Bx("tutorial:skip")
           })]
         })]
       })
     }
-    const rf = 6;
+    const ux = 6;
 
-    function Tf(ff) {
+    function ax(xx) {
       let {
-        rect: tf,
-        margin: If
-      } = ff;
-      const bf = Math.max(0, tf.top - If),
-        ef = tf.bottom + If,
-        Lf = Math.max(0, tf.left - If),
-        nf = tf.right + If;
-      return (0, uf.jsxs)(uf.Fragment, {
-        children: [(0, uf.jsx)("div", {
+        rect: Ex,
+        margin: Hx
+      } = xx;
+      const Kx = Math.max(0, Ex.top - Hx),
+        rx = Ex.bottom + Hx,
+        vx = Math.max(0, Ex.left - Hx),
+        Bx = Ex.right + Hx;
+      return (0, Px.jsxs)(Px.Fragment, {
+        children: [(0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: bf
+            height: Kx
           }
-        }), (0, uf.jsx)("div", {
+        }), (0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: ef,
+            top: rx,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, uf.jsx)("div", {
+        }), (0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: bf,
+            top: Kx,
             left: 0,
-            width: Lf,
-            height: ef - bf
+            width: vx,
+            height: rx - Kx
           }
-        }), (0, uf.jsx)("div", {
+        }), (0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: bf,
-            left: nf,
+            top: Kx,
+            left: Bx,
             right: 0,
-            height: ef - bf
+            height: rx - Kx
           }
         })]
       })
     }
 
-    function Of(ff) {
+    function Rx(xx) {
       let {
-        target: tf,
-        placement: If,
-        boxRef: bf,
-        className: af,
-        spotlight: sf = !0,
-        spotlightMargin: Df = rf,
-        children: zf
-      } = ff;
+        target: Ex,
+        placement: Hx,
+        boxRef: Kx,
+        className: fx,
+        spotlight: Tx = !0,
+        spotlightMargin: px = ux,
+        children: hx
+      } = xx;
       const {
-        getArrowProps: Xf,
-        getTooltipProps: of,
-        setTooltipRef: Cf,
-        setTriggerRef: wf,
-        update: Uf
-      } = (0, Ef.d)({
-        placement: If,
+        getArrowProps: Zx,
+        getTooltipProps: jx,
+        setTooltipRef: Yx,
+        setTriggerRef: Sx,
+        update: dx
+      } = (0, ox.c)({
+        placement: Hx,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, Df]
+        offset: [0, px]
       });
-      (0, Lf.useLayoutEffect)((() => {
-        wf(tf)
-      }), [tf, wf]);
-      const Jf = function(ff, tf) {
-        const [If, bf] = (0, Lf.useState)(null);
-        return (0, Lf.useEffect)((() => {
-          if (!tf || !ff) return void bf(null);
-          let If = 0,
-            ef = null;
-          const Lf = () => {
-            const tf = ff.getBoundingClientRect();
-            ef && tf.left === ef.left && tf.top === ef.top && tf.width === ef.width && tf.height === ef.height || (ef = tf, bf(tf)), If = requestAnimationFrame(Lf)
+      (0, vx.useLayoutEffect)((() => {
+        Sx(Ex)
+      }), [Ex, Sx]);
+      const Gx = function(xx, Ex) {
+        const [Hx, Kx] = (0, vx.useState)(null);
+        return (0, vx.useEffect)((() => {
+          if (!Ex || !xx) return void Kx(null);
+          let Hx = 0,
+            rx = null;
+          const vx = () => {
+            const Ex = xx.getBoundingClientRect();
+            rx && Ex.left === rx.left && Ex.top === rx.top && Ex.width === rx.width && Ex.height === rx.height || (rx = Ex, Kx(Ex)), Hx = requestAnimationFrame(vx)
           };
-          return Lf(), () => {
-            cancelAnimationFrame(If)
+          return vx(), () => {
+            cancelAnimationFrame(Hx)
           }
-        }), [ff, tf]), If
-      }(tf, sf);
-      (0, Lf.useEffect)((() => {
-        null === Uf || void 0 === Uf || Uf()
-      }), [Jf, Uf]), (0, Lf.useEffect)((() => {
-        if (sf || !tf || !Uf) return;
-        const ff = new ResizeObserver((() => {
-          Uf()
+        }), [xx, Ex]), Hx
+      }(Ex, Tx);
+      (0, vx.useEffect)((() => {
+        null === dx || void 0 === dx || dx()
+      }), [Gx, dx]), (0, vx.useEffect)((() => {
+        if (Tx || !Ex || !dx) return;
+        const xx = new ResizeObserver((() => {
+          dx()
         }));
-        return ff.observe(tf), tf.parentElement && ff.observe(tf.parentElement), () => {
-          ff.disconnect()
+        return xx.observe(Ex), Ex.parentElement && xx.observe(Ex.parentElement), () => {
+          xx.disconnect()
         }
-      }), [tf, sf, Uf]), (0, Lf.useEffect)((() => {
-        sf && (null === tf || void 0 === tf || tf.scrollIntoView({
+      }), [Ex, Tx, dx]), (0, vx.useEffect)((() => {
+        Tx && (null === Ex || void 0 === Ex || Ex.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [tf, sf]);
-      const Of = (0, Lf.useCallback)((ff => {
-        Cf(ff), bf && (bf.current = ff)
-      }), [Cf, bf]);
-      return (0, nf.createPortal)((0, uf.jsxs)(uf.Fragment, {
-        children: [Jf && (0, uf.jsx)(Tf, {
-          rect: Jf,
-          margin: Df
-        }), (0, uf.jsxs)("div", {
-          ref: Of,
-          ...of({
-            className: ef()("tooltip-container SmallTextLight TutorialStep", af)
+      }), [Ex, Tx]);
+      const Rx = (0, vx.useCallback)((xx => {
+        Yx(xx), Kx && (Kx.current = xx)
+      }), [Yx, Kx]);
+      return (0, Bx.createPortal)((0, Px.jsxs)(Px.Fragment, {
+        children: [Gx && (0, Px.jsx)(ax, {
+          rect: Gx,
+          margin: px
+        }), (0, Px.jsxs)("div", {
+          ref: Rx,
+          ...jx({
+            className: rx()("tooltip-container SmallTextLight TutorialStep", fx)
           }),
-          children: [zf, (0, uf.jsx)("div", {
-            ...Xf({
+          children: [hx, (0, Px.jsx)("div", {
+            ...Zx({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, df.g)())
+      }), (0, cx.l)())
     }
-    const kf = (0, Lf.forwardRef)((function(ff, tf) {
+    const tx = (0, vx.forwardRef)((function(xx, Ex) {
       let {
-        placement: If = "right",
-        children: bf,
-        ...ef
-      } = ff;
-      const nf = Cf(ef),
-        Ef = (0, Lf.useRef)(null),
-        af = (0, Lf.useRef)(null);
-      Uf(ef, nf, Ef, af);
-      const [df, sf] = (0, Lf.useState)(null), Df = bf.ref, zf = (0, Lf.useCallback)((ff => {
-        af.current = ff, sf(ff), of(tf, ff), of(Df, ff)
-      }), [tf, Df]);
-      return (0, uf.jsxs)(uf.Fragment, {
-        children: [(0, Lf.cloneElement)(bf, {
-          ref: zf
-        }), nf && (0, uf.jsx)(Of, {
-          target: df,
-          placement: If,
-          boxRef: Ef,
-          children: (0, uf.jsx)(Jf, {
-            ...ef
+        placement: Hx = "right",
+        children: Kx,
+        ...rx
+      } = xx;
+      const Bx = Yx(rx),
+        ox = (0, vx.useRef)(null),
+        fx = (0, vx.useRef)(null);
+      dx(rx, Bx, ox, fx);
+      const [cx, Tx] = (0, vx.useState)(null), px = Kx.ref, hx = (0, vx.useCallback)((xx => {
+        fx.current = xx, Tx(xx), jx(Ex, xx), jx(px, xx)
+      }), [Ex, px]);
+      return (0, Px.jsxs)(Px.Fragment, {
+        children: [(0, vx.cloneElement)(Kx, {
+          ref: hx
+        }), Bx && (0, Px.jsx)(Rx, {
+          target: cx,
+          placement: Hx,
+          boxRef: ox,
+          children: (0, Px.jsx)(Gx, {
+            ...rx
           })
         })]
       })
     }));
 
-    function Kf(ff) {
-      const tf = Cf(ff),
-        If = (0, Lf.useRef)(null);
-      return Uf(ff, tf, If, null), tf ? (0, nf.createPortal)((0, uf.jsx)("div", {
+    function Ax(xx) {
+      const Ex = Yx(xx),
+        Hx = (0, vx.useRef)(null);
+      return dx(xx, Ex, Hx, null), Ex ? (0, Bx.createPortal)((0, Px.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, uf.jsx)("div", {
-          ref: If,
+        children: (0, Px.jsx)("div", {
+          ref: Hx,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, uf.jsx)(Jf, {
-            ...ff
+          children: (0, Px.jsx)(Gx, {
+            ...xx
           })
         })
-      }), (0, df.g)()) : null
+      }), (0, cx.l)()) : null
     }
   },
-  64479: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => bf
+  64467: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Kx
     });
-    class bf {
-      constructor(ff, tf, If) {
-        this.Os = ff, this.beforeOpen = tf, this.afterClose = If, this.open = !1, this.Cz = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.Cz && (this.open = !0, this.beforeOpen(this), this.emit())
+    class Kx {
+      constructor(xx, Ex, Hx) {
+        this.ap = xx, this.beforeOpen = Ex, this.afterClose = Hx, this.open = !1, this.hP = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.hP && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -318,234 +360,234 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(ff) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(ff)
+      closePanel(xx) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(xx)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.Cz = !0
+        this.open = !1, this.emit(), this.hP = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.Cz || (this.snapshot = this.buildSnapshot(), this.Os(this.snapshot))
+        this.hP || (this.snapshot = this.buildSnapshot(), this.ap(this.snapshot))
       }
     }
   },
-  64344: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      default: () => zI
+  64329: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => TH
     });
-    var bf = If(77);
-    var ef = If(22),
-      Lf = If(2528),
-      nf = If(28),
-      Ef = If(3982),
-      af = If(1293),
-      df = If.n(af),
-      sf = If(1761),
-      Df = If(1379),
-      zf = If(6271),
-      uf = If(1782),
-      Xf = If(1768),
-      of = If(2535),
-      Cf = If(1651),
-      wf = If(2373),
-      Uf = If(2455),
-      Jf = If(125);
-    const rf = If(64346),
-      Tf = Object.fromEntries(rf.keys().map((ff => [ff.replace(/^\.\/(.*)\.webp$/, "$1"), rf(ff)]))),
-      Of = new Set;
+    var Kx = Hx(76);
+    var rx = Hx(25),
+      vx = Hx(2548),
+      Bx = Hx(30),
+      ox = Hx(4058),
+      fx = Hx(1311),
+      cx = Hx.n(fx),
+      Tx = Hx(1766),
+      px = Hx(1391),
+      hx = Hx(6412),
+      Px = Hx(1790),
+      Zx = Hx(1772),
+      jx = Hx(2557),
+      Yx = Hx(1670),
+      Sx = Hx(2395),
+      dx = Hx(2487),
+      Gx = Hx(142);
+    const ux = Hx(64338),
+      ax = Object.fromEntries(ux.keys().map((xx => [xx.replace(/^\.\/(.*)\.webp$/, "$1"), ux(xx)]))),
+      Rx = new Set;
 
-    function kf(ff, tf) {
-      const If = tf ? ff : `${ff}-uncaught`,
-        bf = (0, Jf.c)(Tf, If);
-      return void 0 !== bf || Of.has(If) || (Of.add(If), console.warn(`Containment Breach has no mugshot ${If}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), bf
+    function tx(xx, Ex) {
+      const Hx = Ex ? xx : `${xx}-uncaught`,
+        Kx = (0, Gx.b)(ax, Hx);
+      return void 0 !== Kx || Rx.has(Hx) || (Rx.add(Hx), console.warn(`Containment Breach has no mugshot ${Hx}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), Kx
     }
-    var Kf = If(1474);
-    const lf = "containmentBreach",
-      Bf = "Gold Coin";
+    var Ax = Hx(1482);
+    const bx = "containmentBreach",
+      Qx = "Gold Coin";
 
-    function Qf(ff) {
+    function nx(xx) {
       let {
-        open: tf,
-        onDismiss: If,
-        title: bf,
-        className: ef,
-        decor: Lf,
-        headerExtra: nf,
-        status: Ef,
-        statusRefused: af = !1,
-        children: sf
-      } = ff;
-      const Df = `${ef}Title`;
-      return (0, Kf.jsx)(zf.e, {
-        show: tf,
-        close: If,
+        open: Ex,
+        onDismiss: Hx,
+        title: Kx,
+        className: rx,
+        decor: vx,
+        headerExtra: Bx,
+        status: ox,
+        statusRefused: fx = !1,
+        children: Tx
+      } = xx;
+      const px = `${rx}Title`;
+      return (0, Ax.jsx)(hx.b, {
+        show: Ex,
+        close: Hx,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, Kf.jsxs)("section", {
-          className: df()("ContainmentBoardPanel", ef),
+        children: (0, Ax.jsxs)("section", {
+          className: cx()("ContainmentBoardPanel", rx),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": Df,
-          children: [Lf && (0, Kf.jsx)("div", {
+          "aria-labelledby": px,
+          children: [vx && (0, Ax.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: Lf
-          }), (0, Kf.jsxs)("header", {
+            children: vx
+          }), (0, Ax.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, Kf.jsx)("h2", {
-              id: Df,
+            children: [(0, Ax.jsx)("h2", {
+              id: px,
               className: "VisuallyHidden",
-              children: bf
-            }), nf, (0, Kf.jsx)(Xf.o, {
-              onClick: If
+              children: Kx
+            }), Bx, (0, Ax.jsx)(Zx.k, {
+              onClick: Hx
             })]
-          }), (0, Kf.jsx)("div", {
+          }), (0, Ax.jsx)("div", {
             className: "BoardBody",
-            children: sf
-          }), void 0 !== Ef && (0, Kf.jsx)("footer", {
-            className: df()("BoardStatus", {
-              Refused: af
+            children: Tx
+          }), void 0 !== ox && (0, Ax.jsx)("footer", {
+            className: cx()("BoardStatus", {
+              Refused: fx
             }),
-            children: Ef
+            children: ox
           })]
         })
       })
     }
 
-    function Yf(ff) {
+    function wx(xx) {
       let {
-        itemName: tf
-      } = ff;
-      return (0, Kf.jsx)(of.c, {
-        itemName: tf,
+        itemName: Ex
+      } = xx;
+      return (0, Ax.jsx)(jx.e, {
+        itemName: Ex,
         amount: 0
       })
     }
 
-    function Af(ff) {
+    function Dx(xx) {
       let {
-        anomalyId: tf,
-        caught: If
-      } = ff;
-      const ef = (0, bf.useRef)(null);
-      return (0, uf.b)(ef, !If), (0, Kf.jsx)("span", {
-        ref: ef,
-        className: df()("BoardMugshot", {
-          Uncaught: !If
+        anomalyId: Ex,
+        caught: Hx
+      } = xx;
+      const rx = (0, Kx.useRef)(null);
+      return (0, Px.b)(rx, !Hx), (0, Ax.jsx)("span", {
+        ref: rx,
+        className: cx()("BoardMugshot", {
+          Uncaught: !Hx
         }),
-        children: (0, Kf.jsx)("img", {
-          src: kf(tf, If),
+        children: (0, Ax.jsx)("img", {
+          src: tx(Ex, Hx),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function Sf(ff) {
+    function Fx(xx) {
       let {
-        itemName: tf,
-        amount: If,
-        held: bf,
-        inTile: ef = !1
-      } = ff;
-      return (0, Kf.jsx)(Cf.c, {
+        itemName: Ex,
+        amount: Hx,
+        held: Kx,
+        inTile: rx = !1
+      } = xx;
+      return (0, Ax.jsx)(Yx.g, {
         delayShow: 200,
-        hoverOnly: ef,
+        hoverOnly: rx,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, Kf.jsx)(jf, {
-          itemName: tf,
-          amount: If,
-          held: bf
+        tooltipInner: (0, Ax.jsx)(qx, {
+          itemName: Ex,
+          amount: Hx,
+          held: Kx
         }),
-        children: (0, Kf.jsxs)("span", {
-          className: df()("BoardChip", {
-            Short: void 0 !== bf && bf < If
+        children: (0, Ax.jsxs)("span", {
+          className: cx()("BoardChip", {
+            Short: void 0 !== Kx && Kx < Hx
           }),
-          children: [(0, Kf.jsx)("span", {
+          children: [(0, Ax.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, Kf.jsx)(Yf, {
-              itemName: tf
+            children: (0, Ax.jsx)(wx, {
+              itemName: Ex
             })
-          }), If.toLocaleString()]
+          }), Hx.toLocaleString()]
         })
       })
     }
-    const Vf = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const Xx = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function jf(ff) {
-      var tf;
+    function qx(xx) {
+      var Ex;
       let {
-        itemName: If,
-        amount: bf,
-        held: ef
-      } = ff;
+        itemName: Hx,
+        amount: Kx,
+        held: rx
+      } = xx;
       const {
-        t: Lf
-      } = (0, Df.B)(), nf = (0, Uf.g)("itemInfo", (ff => ff[If])), {
-        lore: Ef,
-        droppedBy: af
-      } = function(ff) {
-        if ("string" !== typeof ff) return {
-          lore: ff,
+        t: vx
+      } = (0, px.J)(), Bx = (0, dx.l)("itemInfo", (xx => xx[Hx])), {
+        lore: ox,
+        droppedBy: fx
+      } = function(xx) {
+        if ("string" !== typeof xx) return {
+          lore: xx,
           droppedBy: null
         };
-        const tf = Vf.exec(ff);
-        return null === tf ? {
-          lore: ff,
+        const Ex = Xx.exec(xx);
+        return null === Ex ? {
+          lore: xx,
           droppedBy: null
         } : {
-          lore: "" === tf[1] ? void 0 : tf[1],
-          droppedBy: tf[2]
+          lore: "" === Ex[1] ? void 0 : Ex[1],
+          droppedBy: Ex[2]
         }
-      }(null === nf || void 0 === nf ? void 0 : nf.description);
-      return (0, Kf.jsxs)("div", {
+      }(null === Bx || void 0 === Bx ? void 0 : Bx.description);
+      return (0, Ax.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, Kf.jsxs)("div", {
+        children: [(0, Ax.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, Kf.jsx)("span", {
+          children: [(0, Ax.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, Kf.jsx)(Yf, {
-              itemName: If
+            children: (0, Ax.jsx)(wx, {
+              itemName: Hx
             })
-          }), (0, Kf.jsx)(wf.d, {
-            text: null !== (tf = null === nf || void 0 === nf ? void 0 : nf.displayName) && void 0 !== tf ? tf : If,
+          }), (0, Ax.jsx)(Sx.c, {
+            text: null !== (Ex = null === Bx || void 0 === Bx ? void 0 : Bx.displayName) && void 0 !== Ex ? Ex : Hx,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== Ef || null !== af) && (0, Kf.jsxs)("div", {
+        }), (void 0 !== ox || null !== fx) && (0, Ax.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== Ef && (0, Kf.jsx)(wf.d, {
-            text: Ef,
+          children: [void 0 !== ox && (0, Ax.jsx)(Sx.c, {
+            text: ox,
             className: "BoardChipTooltipDescription"
-          }), null !== af && (0, Kf.jsxs)("span", {
+          }), null !== fx && (0, Ax.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, Kf.jsx)("span", {
+            children: [(0, Ax.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: Lf(`${lf}:chipDroppedBy`)
-            }), af]
+              children: vx(`${bx}:chipDroppedBy`)
+            }), fx]
           })]
-        }), void 0 !== ef && (0, Kf.jsxs)("div", {
-          className: df()("BoardChipTooltipHeld", {
-            Short: ef < bf
+        }), void 0 !== rx && (0, Ax.jsxs)("div", {
+          className: cx()("BoardChipTooltipHeld", {
+            Short: rx < Kx
           }),
-          children: [(0, Kf.jsx)("span", {
+          children: [(0, Ax.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: Lf(`${lf}:chipYouHave`)
-          }), (0, Kf.jsxs)("span", {
+            children: vx(`${bx}:chipYouHave`)
+          }), (0, Ax.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, Kf.jsx)("span", {
+            children: [(0, Ax.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: ef.toLocaleString()
-            }), ` / ${bf.toLocaleString()}`]
-          }), (0, Kf.jsx)("span", {
+              children: rx.toLocaleString()
+            }), ` / ${Kx.toLocaleString()}`]
+          }), (0, Ax.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, Kf.jsx)("span", {
+            children: (0, Ax.jsx)("span", {
               style: {
-                width: (bf > 0 ? 100 * Math.min(1, ef / bf) : 100) + "%"
+                width: (Kx > 0 ? 100 * Math.min(1, rx / Kx) : 100) + "%"
               }
             })
           })]
@@ -553,81 +595,81 @@ export const modules = {
       })
     }
 
-    function Rf(ff) {
+    function gx(xx) {
       let {
-        icon: tf,
-        name: If,
-        selected: bf,
-        locked: ef,
-        className: Lf,
-        buttonRef: nf,
-        onSelect: Ef,
-        children: af
-      } = ff;
-      return (0, Kf.jsxs)("button", {
-        ref: nf,
+        icon: Ex,
+        name: Hx,
+        selected: Kx,
+        locked: rx,
+        className: vx,
+        buttonRef: Bx,
+        onSelect: ox,
+        children: fx
+      } = xx;
+      return (0, Ax.jsxs)("button", {
+        ref: Bx,
         type: "button",
-        className: df()("BoardTile", Lf, {
-          Selected: bf,
-          Locked: ef
+        className: cx()("BoardTile", vx, {
+          Selected: Kx,
+          Locked: rx
         }),
-        onClick: Ef,
-        children: [(0, Kf.jsx)("span", {
+        onClick: ox,
+        children: [(0, Ax.jsx)("span", {
           className: "BoardTileIcon",
-          children: tf
-        }), (0, Kf.jsx)("span", {
+          children: Ex
+        }), (0, Ax.jsx)("span", {
           className: "BoardTileName",
-          children: If
-        }), af]
+          children: Hx
+        }), fx]
       })
     }
 
-    function Pf(ff) {
+    function Vx(xx) {
       let {
-        icon: tf,
-        name: If,
-        children: bf
-      } = ff;
-      return (0, Kf.jsxs)("header", {
+        icon: Ex,
+        name: Hx,
+        children: Kx
+      } = xx;
+      return (0, Ax.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, Kf.jsx)("span", {
+        children: [(0, Ax.jsx)("span", {
           className: "BoardDetailIcon",
-          children: tf
-        }), (0, Kf.jsxs)("div", {
+          children: Ex
+        }), (0, Ax.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, Kf.jsx)("h3", {
-            children: If
-          }), (0, Kf.jsx)("span", {
+          children: [(0, Ax.jsx)("h3", {
+            children: Hx
+          }), (0, Ax.jsx)("span", {
             className: "BoardDetailStatus",
-            children: bf
+            children: Kx
           })]
         })]
       })
     }
 
-    function yf(ff) {
+    function Ix(xx) {
       let {
-        coins: tf,
-        children: If
-      } = ff;
-      return (0, Kf.jsxs)("div", {
+        coins: Ex,
+        children: Hx
+      } = xx;
+      return (0, Ax.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, Kf.jsx)(Sf, {
-          itemName: Bf,
-          amount: tf
-        }), If]
+        children: [(0, Ax.jsx)(Fx, {
+          itemName: Qx,
+          amount: Ex
+        }), Hx]
       })
     }
-    var mf = If(64479);
-    const hf = "containmentCodexView";
-    class vf extends mf.c {
+    var lx = Hx(64467);
+    const yx = "containmentCodexView";
+    class Ux extends lx.c {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = ff => {
-          this.selectedId = ff, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = xx => {
+          this.selectedId = xx, this.emit()
         }
       }
-      Fs(ff) {
-        this.entries = ff.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      Lp(xx) {
+        this.entries = xx.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -637,55 +679,55 @@ export const modules = {
         }
       }
     }
-    const Nf = {
-        codexAnyDifficulty: `${lf}:codexNeedsAny`,
-        codexNormalOnly: `${lf}:codexNeedsNormal`,
-        codexHardOnly: `${lf}:codexNeedsHard`
+    const kx = {
+        codexAnyDifficulty: `${bx}:codexNeedsAny`,
+        codexNormalOnly: `${bx}:codexNeedsNormal`,
+        codexHardOnly: `${bx}:codexNeedsHard`
       },
-      Gf = {
+      Mx = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      Zf = {
-        codexContained: `${lf}:codexContainedBadge`,
-        codexEncountered: `${lf}:codexEncounteredBadge`,
-        codexUnidentified: `${lf}:codexUnidentifiedBadge`
+      Jx = {
+        codexContained: `${bx}:codexContainedBadge`,
+        codexEncountered: `${bx}:codexEncounteredBadge`,
+        codexUnidentified: `${bx}:codexUnidentifiedBadge`
       },
-      xf = ["94%", "81%", "88%", "46%", "72%"];
+      ex = ["94%", "81%", "88%", "46%", "72%"];
 
-    function Mf(ff) {
+    function mx(xx) {
       let {
-        entry: tf
-      } = ff;
+        entry: Ex
+      } = xx;
       const {
-        t: If
-      } = (0, Df.B)();
-      return (0, Kf.jsx)("span", {
-        className: df()("BoardBadge", Gf[tf.codexEntryState]),
-        children: If(Zf[tf.codexEntryState])
+        t: Hx
+      } = (0, px.J)();
+      return (0, Ax.jsx)("span", {
+        className: cx()("BoardBadge", Mx[Ex.codexEntryState]),
+        children: Hx(Jx[Ex.codexEntryState])
       })
     }
 
-    function Wf(ff) {
+    function Lx(xx) {
       const {
-        t: tf
-      } = (0, Df.B)();
-      return "codexUnidentified" === ff.codexEntryState ? tf(`${lf}:codexUnidentifiedName`) : ff.codexEntryName
+        t: Ex
+      } = (0, px.J)();
+      return "codexUnidentified" === xx.codexEntryState ? Ex(`${bx}:codexUnidentifiedName`) : xx.codexEntryName
     }
 
-    function qf(ff) {
+    function Ox(xx) {
       let {
-        entry: tf
-      } = ff;
-      return "codexUnidentified" === tf.codexEntryState ? (0, Kf.jsx)(Yf, {
+        entry: Ex
+      } = xx;
+      return "codexUnidentified" === Ex.codexEntryState ? (0, Ax.jsx)(wx, {
         itemName: "Book"
-      }) : (0, Kf.jsxs)("span", {
+      }) : (0, Ax.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, Kf.jsx)(Af, {
-          anomalyId: tf.codexEntryId,
-          caught: "codexContained" === tf.codexEntryState
-        }), (0, Kf.jsx)("img", {
+        children: [(0, Ax.jsx)(Dx, {
+          anomalyId: Ex.codexEntryId,
+          caught: "codexContained" === Ex.codexEntryState
+        }), (0, Ax.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -694,27 +736,27 @@ export const modules = {
       })
     }
 
-    function gf(ff) {
+    function Wx(xx) {
       let {
-        entry: tf,
-        selected: If,
-        onSelect: bf
-      } = ff;
-      const ef = "codexUnidentified" === tf.codexEntryState;
-      return (0, Kf.jsxs)(Rf, {
-        icon: (0, Kf.jsx)(qf, {
-          entry: tf
+        entry: Ex,
+        selected: Hx,
+        onSelect: Kx
+      } = xx;
+      const rx = "codexUnidentified" === Ex.codexEntryState;
+      return (0, Ax.jsxs)(gx, {
+        icon: (0, Ax.jsx)(Ox, {
+          entry: Ex
         }),
-        name: Wf(tf),
-        selected: If,
-        locked: ef,
-        className: df()("CodexFolder", Gf[tf.codexEntryState]),
+        name: Lx(Ex),
+        selected: Hx,
+        locked: rx,
+        className: cx()("CodexFolder", Mx[Ex.codexEntryState]),
         onSelect: () => {
-          bf(tf.codexEntryId)
+          Kx(Ex.codexEntryId)
         },
-        children: [!ef && (0, Kf.jsx)(Mf, {
-          entry: tf
-        }), ef && (0, Kf.jsx)("img", {
+        children: [!rx && (0, Ax.jsx)(mx, {
+          entry: Ex
+        }), rx && (0, Ax.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -723,179 +765,179 @@ export const modules = {
       })
     }
 
-    function pf(ff) {
+    function ix(xx) {
       let {
-        count: tf
-      } = ff;
-      const If = [];
-      for (let bf = Math.min(tf, 25); bf > 0; bf -= 5) If.push(Math.min(bf, 5));
-      return (0, Kf.jsx)("span", {
+        count: Ex
+      } = xx;
+      const Hx = [];
+      for (let Kx = Math.min(Ex, 25); Kx > 0; Kx -= 5) Hx.push(Math.min(Kx, 5));
+      return (0, Ax.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: If.map(((ff, tf) => (0, Kf.jsx)("span", {
-          className: df()("CodexTallyGroup", {
-            Gate: 5 === ff
+        children: Hx.map(((xx, Ex) => (0, Ax.jsx)("span", {
+          className: cx()("CodexTallyGroup", {
+            Gate: 5 === xx
           }),
           children: Array.from({
-            length: Math.min(ff, 4)
-          }, ((ff, tf) => (0, Kf.jsx)("span", {
+            length: Math.min(xx, 4)
+          }, ((xx, Ex) => (0, Ax.jsx)("span", {
             className: "CodexTallyMark"
-          }, tf)))
-        }, tf)))
+          }, Ex)))
+        }, Ex)))
       })
     }
 
-    function Ff(ff) {
+    function zx(xx) {
       let {
-        contained: tf,
-        total: If
-      } = ff;
+        contained: Ex,
+        total: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, Df.B)();
-      return (0, Kf.jsxs)("div", {
+        t: Kx
+      } = (0, px.J)();
+      return (0, Ax.jsxs)("div", {
         className: "CodexProgress",
-        children: [bf(`${lf}:codexProgress`, {
-          contained: String(tf),
-          total: String(If)
-        }), (0, Kf.jsx)("span", {
+        children: [Kx(`${bx}:codexProgress`, {
+          contained: String(Ex),
+          total: String(Hx)
+        }), (0, Ax.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, Kf.jsx)("span", {
+          children: (0, Ax.jsx)("span", {
             style: {
-              width: tf / If * 100 + "%"
+              width: Ex / Hx * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function Hf(ff) {
+    function Nx(xx) {
       let {
-        entry: tf,
-        fileNumber: If
-      } = ff;
+        entry: Ex,
+        fileNumber: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, Df.B)(), ef = "codexContained" === tf.codexEntryState;
-      return (0, Kf.jsx)("section", {
+        t: Kx
+      } = (0, px.J)(), rx = "codexContained" === Ex.codexEntryState;
+      return (0, Ax.jsx)("section", {
         className: "BoardDetail",
-        children: (0, Kf.jsxs)("article", {
-          className: df()("CodexDossier", Gf[tf.codexEntryState]),
-          children: [(0, Kf.jsx)("span", {
+        children: (0, Ax.jsxs)("article", {
+          className: cx()("CodexDossier", Mx[Ex.codexEntryState]),
+          children: [(0, Ax.jsx)("span", {
             className: "CodexFileNumber",
-            children: bf(`${lf}:codexFileNumber`, {
-              number: String(If).padStart(3, "0")
+            children: Kx(`${bx}:codexFileNumber`, {
+              number: String(Hx).padStart(3, "0")
             })
-          }), (0, Kf.jsx)(Pf, {
-            icon: (0, Kf.jsx)(qf, {
-              entry: tf
+          }), (0, Ax.jsx)(Vx, {
+            icon: (0, Ax.jsx)(Ox, {
+              entry: Ex
             }),
-            name: Wf(tf),
-            children: (0, Kf.jsx)(Mf, {
-              entry: tf
+            name: Lx(Ex),
+            children: (0, Ax.jsx)(mx, {
+              entry: Ex
             })
-          }), ef && (0, Kf.jsxs)(Kf.Fragment, {
-            children: [(0, Kf.jsx)("p", {
+          }), rx && (0, Ax.jsxs)(Ax.Fragment, {
+            children: [(0, Ax.jsx)("p", {
               className: "BoardDescription",
-              children: tf.codexEntryLore
-            }), (0, Kf.jsxs)("p", {
+              children: Ex.codexEntryLore
+            }), (0, Ax.jsxs)("p", {
               className: "CodexTally",
-              children: [bf(`${lf}:codexContainments`, {
-                count: String(tf.codexEntryContainedCount)
-              }), (0, Kf.jsx)(pf, {
-                count: tf.codexEntryContainedCount
+              children: [Kx(`${bx}:codexContainments`, {
+                count: String(Ex.codexEntryContainedCount)
+              }), (0, Ax.jsx)(ix, {
+                count: Ex.codexEntryContainedCount
               })]
-            }), (0, Kf.jsx)("span", {
+            }), (0, Ax.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: bf(`${lf}:codexContainedBadge`)
+              children: Kx(`${bx}:codexContainedBadge`)
             })]
-          }), !ef && (0, Kf.jsxs)(Kf.Fragment, {
-            children: [(0, Kf.jsxs)("div", {
+          }), !rx && (0, Ax.jsxs)(Ax.Fragment, {
+            children: [(0, Ax.jsxs)("div", {
               className: "CodexRedaction",
-              children: [xf.map((ff => (0, Kf.jsx)("span", {
+              children: [ex.map((xx => (0, Ax.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: ff
+                  width: xx
                 }
-              }, ff))), (0, Kf.jsx)("p", {
+              }, xx))), (0, Ax.jsx)("p", {
                 className: "CodexRedacted",
-                children: bf(`${lf}:codexRedacted`)
+                children: Kx(`${bx}:codexRedacted`)
               })]
-            }), "" !== tf.codexEntryHint && (0, Kf.jsxs)("aside", {
+            }), "" !== Ex.codexEntryHint && (0, Ax.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, Kf.jsx)("h4", {
-                children: bf(`${lf}:codexHintLabel`)
-              }), (0, Kf.jsx)("p", {
-                children: tf.codexEntryHint
+              children: [(0, Ax.jsx)("h4", {
+                children: Kx(`${bx}:codexHintLabel`)
+              }), (0, Ax.jsx)("p", {
+                children: Ex.codexEntryHint
               })]
-            }), (0, Kf.jsx)("p", {
+            }), (0, Ax.jsx)("p", {
               className: "CodexClearance",
-              children: bf(Nf[tf.codexEntryDifficulty])
+              children: Kx(kx[Ex.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function ft(ff) {
+    function Cx(xx) {
       let {
-        controller: tf
-      } = ff;
-      const If = (0, sf.f)(hf, tf.getSnapshot()),
+        controller: Ex
+      } = xx;
+      const Hx = (0, Tx.j)(yx, Ex.getSnapshot()),
         {
-          t: bf
-        } = (0, Df.B)();
-      if (0 === If.entries.length) return null;
-      const ef = If.entries.find((ff => ff.codexEntryId === If.selectedId)),
-        Lf = If.entries.filter((ff => "codexContained" === ff.codexEntryState)).length,
-        nf = If.entries.map((ff => ff.codexEntryId)).sort().indexOf(ef.codexEntryId) + 1;
-      return (0, Kf.jsxs)(Qf, {
-        open: If.open,
-        onDismiss: tf.dismiss,
-        title: bf(`${lf}:codexTitle`),
+          t: Kx
+        } = (0, px.J)();
+      if (0 === Hx.entries.length) return null;
+      const rx = Hx.entries.find((xx => xx.codexEntryId === Hx.selectedId)),
+        vx = Hx.entries.filter((xx => "codexContained" === xx.codexEntryState)).length,
+        Bx = Hx.entries.map((xx => xx.codexEntryId)).sort().indexOf(rx.codexEntryId) + 1;
+      return (0, Ax.jsxs)(nx, {
+        open: Hx.open,
+        onDismiss: Ex.dismiss,
+        title: Kx(`${bx}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, Kf.jsx)(Ff, {
-          contained: Lf,
-          total: If.entries.length
+        headerExtra: (0, Ax.jsx)(zx, {
+          contained: vx,
+          total: Hx.entries.length
         }),
-        children: [(0, Kf.jsx)("div", {
+        children: [(0, Ax.jsx)("div", {
           className: "BoardTiles",
-          children: If.entries.map((ff => (0, Kf.jsx)(gf, {
-            entry: ff,
-            selected: ff === ef,
-            onSelect: tf.select
-          }, ff.codexEntryId)))
-        }), (0, Kf.jsx)(Hf, {
-          entry: ef,
-          fileNumber: nf
+          children: Hx.entries.map((xx => (0, Ax.jsx)(Wx, {
+            entry: xx,
+            selected: xx === rx,
+            onSelect: Ex.select
+          }, xx.codexEntryId)))
+        }), (0, Ax.jsx)(Nx, {
+          entry: rx,
+          fileNumber: Bx
         })]
       })
     }
-    var tt = If(452),
-      It = If(37438);
-    class bt extends mf.c {
-      constructor(ff, tf, If, bf, ef, Lf) {
-        super(ff, tf, If), this.requests = bf, this.toRequest = ef, this.predict = Lf, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = ff => {
-          this.selectedId = ff, this.emit()
-        }, this.act = (ff, tf) => {
-          if (!this.open || null === this.board || !this.requests.send(this.toRequest(ff, tf), this.rollBack)) return;
-          const If = this.predict(this.board, ff, tf);
-          null !== If && (this.board = If.board, this.notice = If.notice, this.emit())
+    var sx = Hx(468),
+      xE = Hx(37526);
+    class EE extends lx.c {
+      constructor(xx, Ex, Hx, Kx, rx, vx) {
+        super(xx, Ex, Hx), this.requests = Kx, this.toRequest = rx, this.predict = vx, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribeRequests = void 0, this.select = xx => {
+          this.selectedId = xx, this.emit()
+        }, this.act = (xx, Ex) => {
+          if (!this.open || null === this.board || !this.requests.send(this.toRequest(xx, Ex), this.rollBack)) return;
+          const Hx = this.predict(this.board, xx, Ex);
+          null !== Hx && (this.board = Hx.board, this.notice = Hx.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribeRequests = bf.subscribe((() => {
+        }, this.unsubscribeRequests = Kx.subscribe((() => {
           this.emit()
         }))
       }
-      Fs(ff) {
-        const tf = this.messageOpens(ff);
-        if (tf && this.open) return this.board === this.confirmed && (this.board = ff), this.confirmed = ff, void this.emit();
-        this.board = ff, this.confirmed = ff;
-        const If = this.requests.settle();
-        if (tf) return this.notice = null, this.selectedId = this.openingSelection(ff), void this.show();
-        const bf = this.messageNotice(ff);
-        (null !== bf || If) && (this.notice = bf), this.emit()
+      Lp(xx) {
+        const Ex = this.messageOpens(xx);
+        if (Ex && this.open) return this.board === this.confirmed && (this.board = xx), this.confirmed = xx, void this.emit();
+        this.board = xx, this.confirmed = xx;
+        const Hx = this.requests.settle();
+        if (Ex) return this.notice = null, this.selectedId = this.openingSelection(xx), void this.show();
+        const Kx = this.messageNotice(xx);
+        (null !== Kx || Hx) && (this.notice = Kx), this.emit()
       }
       dispose() {
         this.unsubscribeRequests(), super.dispose()
@@ -905,159 +947,159 @@ export const modules = {
       }
     }
 
-    function et(ff, tf) {
-      return ff.loadoutCoins >= tf.loadoutCostCoins && tf.loadoutCostParts.every((tf => function(ff, tf) {
-        return Lt(ff, tf).loadoutHeldPartAmount
-      }(ff, tf.loadoutPartCurrency) >= tf.loadoutPartAmount))
+    function HE(xx, Ex) {
+      return xx.loadoutCoins >= Ex.loadoutCostCoins && Ex.loadoutCostParts.every((Ex => function(xx, Ex) {
+        return KE(xx, Ex).loadoutHeldPartAmount
+      }(xx, Ex.loadoutPartCurrency) >= Ex.loadoutPartAmount))
     }
 
-    function Lt(ff, tf) {
-      return ff.loadoutHeldParts.find((ff => ff.loadoutHeldPartCurrency === tf))
+    function KE(xx, Ex) {
+      return xx.loadoutHeldParts.find((xx => xx.loadoutHeldPartCurrency === Ex))
     }
 
-    function nt(ff, tf) {
-      return ff.loadoutSlots.find((ff => ff.loadoutSlotKind === tf))
+    function rE(xx, Ex) {
+      return xx.loadoutSlots.find((xx => xx.loadoutSlotKind === Ex))
     }
 
-    function Et(ff) {
-      return ff.loadoutPerks.filter((ff => ff.loadoutPerkEquipped)).length >= ff.loadoutMaxPerks
+    function vE(xx) {
+      return xx.loadoutPerks.filter((xx => xx.loadoutPerkEquipped)).length >= xx.loadoutMaxPerks
     }
 
-    function dt(ff, tf, If) {
-      for (const ef of ff.loadoutSlots) {
-        const bf = ef.loadoutSlotOptions.find((ff => ff.loadoutOptionId === If));
-        if (bf) return "loadoutArmour" === ef.loadoutSlotKind ? st(ff, ef, bf, tf) : ct(ff, ef, bf, tf)
+    function BE(xx, Ex, Hx) {
+      for (const rx of xx.loadoutSlots) {
+        const Kx = rx.loadoutSlotOptions.find((xx => xx.loadoutOptionId === Hx));
+        if (Kx) return "loadoutArmour" === rx.loadoutSlotKind ? fE(xx, rx, Kx, Ex) : oE(xx, rx, Kx, Ex)
       }
-      const bf = ff.loadoutPerks.find((ff => ff.loadoutPerkId === If));
-      return bf ? function(ff, tf, If) {
-        const bf = tf.loadoutPerkOwned,
-          ef = tf.loadoutPerkEquipped,
-          Lf = tf.loadoutPerkName,
-          nf = Et(ff);
-        if ("loadoutUnlock" === If) {
-          if (bf || !et(ff, tf.loadoutPerkCost)) return null;
-          const If = {
-            ...tf,
+      const Kx = xx.loadoutPerks.find((xx => xx.loadoutPerkId === Hx));
+      return Kx ? function(xx, Ex, Hx) {
+        const Kx = Ex.loadoutPerkOwned,
+          rx = Ex.loadoutPerkEquipped,
+          vx = Ex.loadoutPerkName,
+          Bx = vE(xx);
+        if ("loadoutUnlock" === Hx) {
+          if (Kx || !HE(xx, Ex.loadoutPerkCost)) return null;
+          const Hx = {
+            ...Ex,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !nf
+            loadoutPerkEquipped: !Bx
           };
           return {
-            board: zt(ut(ff, tf.loadoutPerkCost), If),
-            notice: Xt(nf ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", Lf)
+            board: TE(pE(xx, Ex.loadoutPerkCost), Hx),
+            notice: hE(Bx ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", vx)
           }
         }
-        if ("loadoutUpgrade" === If || !bf || "loadoutEquip" === If === ef || !ef && nf) return null;
+        if ("loadoutUpgrade" === Hx || !Kx || "loadoutEquip" === Hx === rx || !rx && Bx) return null;
         return {
-          board: zt(ff, {
-            ...tf,
-            loadoutPerkEquipped: !ef
+          board: TE(xx, {
+            ...Ex,
+            loadoutPerkEquipped: !rx
           }),
-          notice: Xt(ef ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", Lf)
+          notice: hE(rx ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", vx)
         }
-      }(ff, bf, tf) : null
+      }(xx, Kx, Ex) : null
     }
 
-    function ct(ff, tf, If, bf) {
-      const ef = If.loadoutOptionOwnedTier,
-        Lf = If.loadoutOptionName;
-      if ("loadoutEquip" === bf) return 0 === ef ? null : {
-        board: Dt(ff, tf, If.loadoutOptionId, null),
-        notice: Xt("loadoutNoticeEquipped", Lf)
+    function oE(xx, Ex, Hx, Kx) {
+      const rx = Hx.loadoutOptionOwnedTier,
+        vx = Hx.loadoutOptionName;
+      if ("loadoutEquip" === Kx) return 0 === rx ? null : {
+        board: cE(xx, Ex, Hx.loadoutOptionId, null),
+        notice: hE("loadoutNoticeEquipped", vx)
       };
-      const nf = "loadoutUnlock" === bf;
-      if (nf && 0 !== ef || "loadoutUpgrade" === bf && (0 === ef || ef >= If.loadoutOptionTiers.length) || "loadoutUnequip" === bf) return null;
-      const Ef = If.loadoutOptionTiers[ef].loadoutTierCost;
-      if (!et(ff, Ef)) return null;
-      const af = {
-          ...If,
-          loadoutOptionOwnedTier: ef + 1
+      const Bx = "loadoutUnlock" === Kx;
+      if (Bx && 0 !== rx || "loadoutUpgrade" === Kx && (0 === rx || rx >= Hx.loadoutOptionTiers.length) || "loadoutUnequip" === Kx) return null;
+      const ox = Hx.loadoutOptionTiers[rx].loadoutTierCost;
+      if (!HE(xx, ox)) return null;
+      const fx = {
+          ...Hx,
+          loadoutOptionOwnedTier: rx + 1
         },
-        df = nf ? If.loadoutOptionId : tf.loadoutSlotEquippedId;
+        cx = Bx ? Hx.loadoutOptionId : Ex.loadoutSlotEquippedId;
       return {
-        board: Dt(ut(ff, Ef), tf, df, af),
-        notice: nf ? Xt("loadoutNoticeUnlocked", Lf) : Xt("loadoutNoticeUpgraded", Lf, ef + 1)
+        board: cE(pE(xx, ox), Ex, cx, fx),
+        notice: Bx ? hE("loadoutNoticeUnlocked", vx) : hE("loadoutNoticeUpgraded", vx, rx + 1)
       }
     }
 
-    function st(ff, tf, If, bf) {
-      const ef = If.loadoutOptionOwnedTier > 0,
-        Lf = If.loadoutOptionName;
-      if ("loadoutEquip" === bf && ef) return {
-        board: Dt(ff, tf, If.loadoutOptionId, null),
-        notice: Xt("loadoutNoticeEquipped", Lf)
+    function fE(xx, Ex, Hx, Kx) {
+      const rx = Hx.loadoutOptionOwnedTier > 0,
+        vx = Hx.loadoutOptionName;
+      if ("loadoutEquip" === Kx && rx) return {
+        board: cE(xx, Ex, Hx.loadoutOptionId, null),
+        notice: hE("loadoutNoticeEquipped", vx)
       };
-      const nf = If.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== bf || ef || !et(ff, nf) ? null : {
-        board: Dt(ut(ff, nf), tf, If.loadoutOptionId, {
-          ...If,
+      const Bx = Hx.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== Kx || rx || !HE(xx, Bx) ? null : {
+        board: cE(pE(xx, Bx), Ex, Hx.loadoutOptionId, {
+          ...Hx,
           loadoutOptionOwnedTier: 1
         }),
-        notice: Xt("loadoutNoticeUnlocked", Lf)
+        notice: hE("loadoutNoticeUnlocked", vx)
       }
     }
 
-    function Dt(ff, tf, If, bf) {
-      const ef = {
-        ...tf,
-        loadoutSlotEquippedId: If,
-        loadoutSlotOptions: tf.loadoutSlotOptions.map((ff => null !== bf && ff.loadoutOptionId === bf.loadoutOptionId ? bf : ff))
+    function cE(xx, Ex, Hx, Kx) {
+      const rx = {
+        ...Ex,
+        loadoutSlotEquippedId: Hx,
+        loadoutSlotOptions: Ex.loadoutSlotOptions.map((xx => null !== Kx && xx.loadoutOptionId === Kx.loadoutOptionId ? Kx : xx))
       };
       return {
-        ...ff,
-        loadoutSlots: ff.loadoutSlots.map((ff => ff === tf ? ef : ff))
+        ...xx,
+        loadoutSlots: xx.loadoutSlots.map((xx => xx === Ex ? rx : xx))
       }
     }
 
-    function zt(ff, tf) {
+    function TE(xx, Ex) {
       return {
-        ...ff,
-        loadoutPerks: ff.loadoutPerks.map((ff => ff.loadoutPerkId === tf.loadoutPerkId ? tf : ff))
+        ...xx,
+        loadoutPerks: xx.loadoutPerks.map((xx => xx.loadoutPerkId === Ex.loadoutPerkId ? Ex : xx))
       }
     }
 
-    function ut(ff, tf) {
+    function pE(xx, Ex) {
       return {
-        ...ff,
-        loadoutCoins: ff.loadoutCoins - tf.loadoutCostCoins,
-        loadoutHeldParts: ff.loadoutHeldParts.map((ff => {
-          const If = tf.loadoutCostParts.find((tf => tf.loadoutPartCurrency === ff.loadoutHeldPartCurrency));
-          return If ? {
-            ...ff,
-            loadoutHeldPartAmount: ff.loadoutHeldPartAmount - If.loadoutPartAmount
-          } : ff
+        ...xx,
+        loadoutCoins: xx.loadoutCoins - Ex.loadoutCostCoins,
+        loadoutHeldParts: xx.loadoutHeldParts.map((xx => {
+          const Hx = Ex.loadoutCostParts.find((Ex => Ex.loadoutPartCurrency === xx.loadoutHeldPartCurrency));
+          return Hx ? {
+            ...xx,
+            loadoutHeldPartAmount: xx.loadoutHeldPartAmount - Hx.loadoutPartAmount
+          } : xx
         }))
       }
     }
 
-    function Xt(ff, tf) {
+    function hE(xx, Ex) {
       return {
-        loadoutNoticeKey: ff,
+        loadoutNoticeKey: xx,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: tf,
+        loadoutNoticeName: Ex,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const ot = "containmentLoadoutView";
-    class Ct extends bt {
-      constructor(ff, tf, If, bf) {
-        super(ff, tf, If, bf, ((ff, tf) => ({
+    const PE = "containmentLoadoutView";
+    class ZE extends EE {
+      constructor(xx, Ex, Hx, Kx) {
+        super(xx, Ex, Hx, Kx, ((xx, Ex) => ({
           messageType: "containmentLoadoutAction",
           data: {
-            loadoutAction: ff,
-            loadoutOptionId: tf
+            loadoutAction: xx,
+            loadoutOptionId: Ex
           }
-        })), dt), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = ff => {
-          this.slot = ff, this.selectedId = wt(this.board, ff), this.emit()
+        })), BE), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = xx => {
+          this.slot = xx, this.selectedId = jE(this.board, xx), this.emit()
         }
       }
-      messageOpens(ff) {
-        return ff.loadoutMessageOpens
+      messageOpens(xx) {
+        return xx.loadoutMessageOpens
       }
-      messageNotice(ff) {
-        return ff.loadoutNotice
+      messageNotice(xx) {
+        return xx.loadoutNotice
       }
-      openingSelection(ff) {
-        return wt(ff, this.slot)
+      openingSelection(xx) {
+        return jE(xx, this.slot)
       }
       buildSnapshot() {
         return {
@@ -1071,754 +1113,754 @@ export const modules = {
       }
     }
 
-    function wt(ff, tf) {
-      if ("loadoutPerks" === tf) {
-        var If;
-        const tf = ff.loadoutPerks;
-        return (null !== (If = tf.find((ff => ff.loadoutPerkEquipped))) && void 0 !== If ? If : tf[0]).loadoutPerkId
+    function jE(xx, Ex) {
+      if ("loadoutPerks" === Ex) {
+        var Hx;
+        const Ex = xx.loadoutPerks;
+        return (null !== (Hx = Ex.find((xx => xx.loadoutPerkEquipped))) && void 0 !== Hx ? Hx : Ex[0]).loadoutPerkId
       }
-      return nt(ff, tf).loadoutSlotEquippedId
+      return rE(xx, Ex).loadoutSlotEquippedId
     }
-    const Ut = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var Jt = If(40724),
-      rt = If(1460);
-    const Tt = {
-        loadoutPrimary: `${lf}:loadoutSlotPrimary`,
-        loadoutSecondary: `${lf}:loadoutSlotSecondary`,
-        loadoutOffensive: `${lf}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${lf}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${lf}:loadoutSlotArmour`,
-        loadoutPerks: `${lf}:loadoutSlotPerks`
+    const YE = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var SE = Hx(37310),
+      dE = Hx(1497);
+    const GE = {
+        loadoutPrimary: `${bx}:loadoutSlotPrimary`,
+        loadoutSecondary: `${bx}:loadoutSlotSecondary`,
+        loadoutOffensive: `${bx}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${bx}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${bx}:loadoutSlotArmour`,
+        loadoutPerks: `${bx}:loadoutSlotPerks`
       },
-      Ot = {
+      uE = {
         section: "right",
-        wz: "bottom",
+        PP: "bottom",
         act: "top"
       },
-      kt = (0, bf.createContext)({
+      aE = (0, Kx.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function Kt() {
+    function RE() {
       const {
-        step: ff,
-        targetRef: tf
-      } = (0, bf.useContext)(kt);
-      return (If, bf) => (null === ff || void 0 === ff ? void 0 : ff.kind) === If && ff.id === bf ? tf : void 0
+        step: xx,
+        targetRef: Ex
+      } = (0, Kx.useContext)(aE);
+      return (Hx, Kx) => (null === xx || void 0 === xx ? void 0 : xx.kind) === Hx && xx.id === Kx ? Ex : void 0
     }
 
-    function lt(ff, tf) {
-      const If = tf.loadoutTargetId;
-      if ("loadoutPerks" === tf.loadoutTargetSection) {
-        const tf = ff.loadoutPerks.find((ff => ff.loadoutPerkId === If));
+    function tE(xx, Ex) {
+      const Hx = Ex.loadoutTargetId;
+      if ("loadoutPerks" === Ex.loadoutTargetSection) {
+        const Ex = xx.loadoutPerks.find((xx => xx.loadoutPerkId === Hx));
         return {
-          name: tf.loadoutPerkName,
-          owned: tf.loadoutPerkOwned,
-          equipped: tf.loadoutPerkEquipped
+          name: Ex.loadoutPerkName,
+          owned: Ex.loadoutPerkOwned,
+          equipped: Ex.loadoutPerkEquipped
         }
       }
-      const bf = nt(ff, tf.loadoutTargetSection),
-        ef = bf.loadoutSlotOptions.find((ff => ff.loadoutOptionId === If));
+      const Kx = rE(xx, Ex.loadoutTargetSection),
+        rx = Kx.loadoutSlotOptions.find((xx => xx.loadoutOptionId === Hx));
       return {
-        name: ef.loadoutOptionName,
-        owned: ef.loadoutOptionOwnedTier > 0,
-        equipped: bf.loadoutSlotEquippedId === If
+        name: rx.loadoutOptionName,
+        owned: rx.loadoutOptionOwnedTier > 0,
+        equipped: Kx.loadoutSlotEquippedId === Hx
       }
     }
 
-    function Bt(ff, tf, If, bf) {
-      const [ef, Lf] = ff(`${lf}:${tf}`, {
-        [If]: "\x01"
+    function AE(xx, Ex, Hx, Kx) {
+      const [rx, vx] = xx(`${bx}:${Ex}`, {
+        [Hx]: "\x01"
       }).split("\x01");
-      return (0, Kf.jsxs)(Kf.Fragment, {
-        children: [ef, (0, Kf.jsx)("span", {
+      return (0, Ax.jsxs)(Ax.Fragment, {
+        children: [rx, (0, Ax.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: bf
-        }), Lf]
+          children: Kx
+        }), vx]
       })
     }
 
-    function Qt(ff) {
+    function bE(xx) {
       let {
-        view: tf,
-        onDismiss: If,
-        children: ef
-      } = ff;
+        view: Ex,
+        onDismiss: Hx,
+        children: rx
+      } = xx;
       const {
-        t: Lf
-      } = (0, Df.B)(), nf = tf.loadout, Ef = tf.open ? nf.loadoutWalkthrough.map((ff => ({
-        target: ff,
-        info: lt(nf, ff)
-      }))).find((ff => {
+        t: vx
+      } = (0, px.J)(), Bx = Ex.loadout, ox = Ex.open ? Bx.loadoutWalkthrough.map((xx => ({
+        target: xx,
+        info: tE(Bx, xx)
+      }))).find((xx => {
         let {
-          info: tf
-        } = ff;
-        return !tf.equipped
+          info: Ex
+        } = xx;
+        return !Ex.equipped
       })) : void 0;
-      let af = null,
-        df = null;
-      if (void 0 !== Ef) {
+      let fx = null,
+        cx = null;
+      if (void 0 !== ox) {
         const {
-          target: ff,
-          info: If
-        } = Ef;
-        tf.slot !== ff.loadoutTargetSection ? (af = {
+          target: xx,
+          info: Hx
+        } = ox;
+        Ex.slot !== xx.loadoutTargetSection ? (fx = {
           kind: "section",
-          id: ff.loadoutTargetSection
-        }, df = Bt(Lf, "loadoutWalkthroughSection", "section", Lf(Tt[ff.loadoutTargetSection]))) : tf.selectedId !== ff.loadoutTargetId ? (af = {
-          kind: "wz",
-          id: ff.loadoutTargetId
-        }, df = Bt(Lf, "loadoutWalkthroughPick", "name", If.name)) : (af = {
+          id: xx.loadoutTargetSection
+        }, cx = AE(vx, "loadoutWalkthroughSection", "section", vx(GE[xx.loadoutTargetSection]))) : Ex.selectedId !== xx.loadoutTargetId ? (fx = {
+          kind: "PP",
+          id: xx.loadoutTargetId
+        }, cx = AE(vx, "loadoutWalkthroughPick", "name", Hx.name)) : (fx = {
           kind: "act",
-          id: ff.loadoutTargetId
-        }, df = Bt(Lf, If.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", If.name))
+          id: xx.loadoutTargetId
+        }, cx = AE(vx, Hx.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", Hx.name))
       }
-      const sf = null === af ? null : function(ff) {
-          return `${ff.kind}:${ff.id}`
-        }(af),
-        [zf, uf] = (0, bf.useState)(null),
-        Xf = (0, bf.useCallback)((ff => {
-          uf((tf => null !== ff ? {
-            key: sf,
-            node: ff
-          } : (null === tf || void 0 === tf ? void 0 : tf.key) === sf ? null : tf))
-        }), [sf]),
-        of = null !== sf && (null === zf || void 0 === zf ? void 0 : zf.key) === sf ? zf.node : null;
-      return (0, Kf.jsxs)(kt.Provider, {
+      const Tx = null === fx ? null : function(xx) {
+          return `${xx.kind}:${xx.id}`
+        }(fx),
+        [hx, Px] = (0, Kx.useState)(null),
+        Zx = (0, Kx.useCallback)((xx => {
+          Px((Ex => null !== xx ? {
+            key: Tx,
+            node: xx
+          } : (null === Ex || void 0 === Ex ? void 0 : Ex.key) === Tx ? null : Ex))
+        }), [Tx]),
+        jx = null !== Tx && (null === hx || void 0 === hx ? void 0 : hx.key) === Tx ? hx.node : null;
+      return (0, Ax.jsxs)(aE.Provider, {
         value: {
-          step: af,
-          targetRef: Xf
+          step: fx,
+          targetRef: Zx
         },
-        children: [ef, null !== af && null !== of && (0, Kf.jsx)(Yt, {
-          target: of,
-          placement: Ot[af.kind],
-          onDismiss: If,
-          children: df
-        }, sf)]
+        children: [rx, null !== fx && null !== jx && (0, Ax.jsx)(QE, {
+          target: jx,
+          placement: uE[fx.kind],
+          onDismiss: Hx,
+          children: cx
+        }, Tx)]
       })
     }
 
-    function Yt(ff) {
+    function QE(xx) {
       let {
-        target: tf,
-        placement: If,
-        onDismiss: ef,
-        children: Lf
-      } = ff;
+        target: Ex,
+        placement: Hx,
+        onDismiss: rx,
+        children: vx
+      } = xx;
       const {
-        t: nf
-      } = (0, Df.B)(), Ef = (0, bf.useRef)(tf);
-      return Ef.current = tf, (0, rt.r)("popup", Ef, ef), (0, Kf.jsxs)(Jt.d, {
-        target: tf,
-        placement: If,
+        t: Bx
+      } = (0, px.J)(), ox = (0, Kx.useRef)(Ex);
+      return ox.current = Ex, (0, dE.t)("popup", ox, rx), (0, Ax.jsxs)(SE.f, {
+        target: Ex,
+        placement: Hx,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, Kf.jsxs)("div", {
+        children: [(0, Ax.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, Kf.jsx)("img", {
+          children: [(0, Ax.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: Ut,
+            src: YE,
             alt: "",
             draggable: !1
-          }), (0, Kf.jsx)("span", {
+          }), (0, Ax.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: nf(`${lf}:operatorName`)
-          }), (0, Kf.jsx)(Xf.o, {
-            onClick: ef,
-            ariaLabel: nf(`${lf}:loadoutWalkthroughClose`),
+            children: Bx(`${bx}:operatorName`)
+          }), (0, Ax.jsx)(Zx.k, {
+            onClick: rx,
+            ariaLabel: Bx(`${bx}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, Kf.jsx)("p", {
+        }), (0, Ax.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: Lf
+          children: vx
         })]
       })
     }
-    const At = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const nE = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function St(ff) {
+    function wE(xx) {
       let {
-        cost: tf,
-        loadout: If
-      } = ff;
+        cost: Ex,
+        loadout: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, Df.B)();
-      return tf.loadoutCostCoins <= 0 && 0 === tf.loadoutCostParts.length ? (0, Kf.jsx)("span", {
+        t: Kx
+      } = (0, px.J)();
+      return Ex.loadoutCostCoins <= 0 && 0 === Ex.loadoutCostParts.length ? (0, Ax.jsx)("span", {
         className: "LoadoutCost",
-        children: bf(`${lf}:loadoutFree`)
-      }) : (0, Kf.jsxs)("span", {
+        children: Kx(`${bx}:loadoutFree`)
+      }) : (0, Ax.jsxs)("span", {
         className: "LoadoutCost",
-        children: [tf.loadoutCostCoins > 0 && (0, Kf.jsx)(Sf, {
-          itemName: Bf,
-          amount: tf.loadoutCostCoins,
-          held: If.loadoutCoins
-        }), tf.loadoutCostParts.map((ff => {
-          const tf = Lt(If, ff.loadoutPartCurrency);
-          return (0, Kf.jsx)(Sf, {
-            itemName: tf.loadoutHeldPartItem,
-            amount: ff.loadoutPartAmount,
-            held: tf.loadoutHeldPartAmount
-          }, ff.loadoutPartCurrency)
+        children: [Ex.loadoutCostCoins > 0 && (0, Ax.jsx)(Fx, {
+          itemName: Qx,
+          amount: Ex.loadoutCostCoins,
+          held: Hx.loadoutCoins
+        }), Ex.loadoutCostParts.map((xx => {
+          const Ex = KE(Hx, xx.loadoutPartCurrency);
+          return (0, Ax.jsx)(Fx, {
+            itemName: Ex.loadoutHeldPartItem,
+            amount: xx.loadoutPartAmount,
+            held: Ex.loadoutHeldPartAmount
+          }, xx.loadoutPartCurrency)
         }))]
       })
     }
-    const Vt = {
-      loadoutStatFireRate: `${lf}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${lf}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${lf}:loadoutUnitSeconds`
+    const DE = {
+      loadoutStatFireRate: `${bx}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${bx}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${bx}:loadoutUnitSeconds`
     };
 
-    function jt(ff) {
-      return "loadoutStatPotency" === ff.loadoutStatKind ? (0, tt.L)(ff.loadoutStatValue) : String(ff.loadoutStatValue)
+    function FE(xx) {
+      return "loadoutStatPotency" === xx.loadoutStatKind ? (0, sx.K)(xx.loadoutStatValue) : String(xx.loadoutStatValue)
     }
 
-    function Rt(ff) {
-      var tf;
+    function XE(xx) {
+      var Ex;
       let {
-        option: If
-      } = ff;
+        option: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, Df.B)(), ef = If.loadoutOptionTiers, Lf = null === (tf = ef[0]) || void 0 === tf ? void 0 : tf.loadoutTierStats.map((ff => ff.loadoutStatKind));
-      if (!Lf || 0 === Lf.length) return null;
-      const nf = If.loadoutOptionOwnedTier,
-        Ef = (ff, tf) => {
-          var If;
-          return null === (If = ef[ff]) || void 0 === If ? void 0 : If.loadoutTierStats.find((ff => ff.loadoutStatKind === tf))
+        t: Kx
+      } = (0, px.J)(), rx = Hx.loadoutOptionTiers, vx = null === (Ex = rx[0]) || void 0 === Ex ? void 0 : Ex.loadoutTierStats.map((xx => xx.loadoutStatKind));
+      if (!vx || 0 === vx.length) return null;
+      const Bx = Hx.loadoutOptionOwnedTier,
+        ox = (xx, Ex) => {
+          var Hx;
+          return null === (Hx = rx[xx]) || void 0 === Hx ? void 0 : Hx.loadoutTierStats.find((xx => xx.loadoutStatKind === Ex))
         };
-      return (0, Kf.jsxs)("table", {
+      return (0, Ax.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, Kf.jsx)("thead", {
-          children: (0, Kf.jsxs)("tr", {
-            children: [(0, Kf.jsx)("th", {}), ef.map(((ff, tf) => (0, Kf.jsx)("th", {
-              className: df()({
-                Current: tf + 1 === nf,
-                Next: tf === nf
+        children: [(0, Ax.jsx)("thead", {
+          children: (0, Ax.jsxs)("tr", {
+            children: [(0, Ax.jsx)("th", {}), rx.map(((xx, Ex) => (0, Ax.jsx)("th", {
+              className: cx()({
+                Current: Ex + 1 === Bx,
+                Next: Ex === Bx
               }),
-              children: bf(`${lf}:loadoutTier`, {
-                tier: (0, tt.L)(tf + 1)
+              children: Kx(`${bx}:loadoutTier`, {
+                tier: (0, sx.K)(Ex + 1)
               })
-            }, tf)))]
+            }, Ex)))]
           })
-        }), (0, Kf.jsx)("tbody", {
-          children: Lf.map((ff => {
-            const tf = Vt[ff];
-            return (0, Kf.jsxs)("tr", {
-              children: [(0, Kf.jsxs)("th", {
+        }), (0, Ax.jsx)("tbody", {
+          children: vx.map((xx => {
+            const Ex = DE[xx];
+            return (0, Ax.jsxs)("tr", {
+              children: [(0, Ax.jsxs)("th", {
                 scope: "row",
-                children: [bf(`${lf}:${ff}`), tf && (0, Kf.jsx)("span", {
+                children: [Kx(`${bx}:${xx}`), Ex && (0, Ax.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: bf(tf)
+                  children: Kx(Ex)
                 })]
-              }), ef.map(((tf, If) => {
-                const bf = Ef(If, ff),
-                  ef = If > 0 ? Ef(If - 1, ff) : void 0,
-                  Lf = bf && ef ? bf.loadoutStatValue - ef.loadoutStatValue : 0,
-                  af = At.has(ff) ? Lf < 0 : Lf > 0,
-                  sf = If === nf;
-                return (0, Kf.jsxs)("td", {
-                  className: df()({
-                    Current: If + 1 === nf,
-                    Next: sf,
-                    Gain: af,
-                    Owned: If < nf
+              }), rx.map(((Ex, Hx) => {
+                const Kx = ox(Hx, xx),
+                  rx = Hx > 0 ? ox(Hx - 1, xx) : void 0,
+                  vx = Kx && rx ? Kx.loadoutStatValue - rx.loadoutStatValue : 0,
+                  fx = nE.has(xx) ? vx < 0 : vx > 0,
+                  Tx = Hx === Bx;
+                return (0, Ax.jsxs)("td", {
+                  className: cx()({
+                    Current: Hx + 1 === Bx,
+                    Next: Tx,
+                    Gain: fx,
+                    Owned: Hx < Bx
                   }),
-                  children: [sf && af && (0, Kf.jsx)("span", {
+                  children: [Tx && fx && (0, Ax.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: Lf < 0 ? "\u25bc" : "\u25b2"
-                  }), bf ? jt(bf) : "-"]
-                }, If)
+                    children: vx < 0 ? "\u25bc" : "\u25b2"
+                  }), Kx ? FE(Kx) : "-"]
+                }, Hx)
               }))]
-            }, ff)
+            }, xx)
           }))
         })]
       })
     }
 
-    function Pt(ff) {
+    function qE(xx) {
       let {
-        view: tf,
-        controller: If,
-        slot: bf,
-        option: ef
-      } = ff;
+        view: Ex,
+        controller: Hx,
+        slot: Kx,
+        option: rx
+      } = xx;
       const {
-        t: Lf
-      } = (0, Df.B)(), nf = tf.loadout, Ef = ef.loadoutOptionOwnedTier, af = ef.loadoutOptionTiers.length, df = bf.loadoutSlotEquippedId === ef.loadoutOptionId, sf = Ef < af ? ef.loadoutOptionTiers[Ef].loadoutTierCost : null, zf = null !== sf && et(nf, sf), uf = ef.loadoutOptionId, of = Kt();
-      return (0, Kf.jsxs)(Kf.Fragment, {
-        children: [(0, Kf.jsx)(mt, {
-          icon: ef.loadoutOptionIcon,
-          name: ef.loadoutOptionName,
-          status: 0 === Ef ? Lf(`${lf}:loadoutLocked`) : af > 1 ? Lf(`${lf}:loadoutTier`, {
-            tier: (0, tt.L)(Ef)
+        t: vx
+      } = (0, px.J)(), Bx = Ex.loadout, ox = rx.loadoutOptionOwnedTier, fx = rx.loadoutOptionTiers.length, cx = Kx.loadoutSlotEquippedId === rx.loadoutOptionId, Tx = ox < fx ? rx.loadoutOptionTiers[ox].loadoutTierCost : null, hx = null !== Tx && HE(Bx, Tx), Px = rx.loadoutOptionId, jx = RE();
+      return (0, Ax.jsxs)(Ax.Fragment, {
+        children: [(0, Ax.jsx)(VE, {
+          icon: rx.loadoutOptionIcon,
+          name: rx.loadoutOptionName,
+          status: 0 === ox ? vx(`${bx}:loadoutLocked`) : fx > 1 ? vx(`${bx}:loadoutTier`, {
+            tier: (0, sx.K)(ox)
           }) : null,
-          locked: 0 === Ef,
-          equipped: df
-        }), (0, Kf.jsx)("p", {
+          locked: 0 === ox,
+          equipped: cx
+        }), (0, Ax.jsx)("p", {
           className: "BoardDescription",
-          children: ef.loadoutOptionDescription
-        }), (0, Kf.jsx)(Rt, {
-          option: ef
-        }), (0, Kf.jsxs)("div", {
-          ref: of("act", uf),
+          children: rx.loadoutOptionDescription
+        }), (0, Ax.jsx)(XE, {
+          option: rx
+        }), (0, Ax.jsxs)("div", {
+          ref: jx("act", Px),
           className: "BoardActions",
-          children: [null !== sf && (0, Kf.jsxs)("div", {
+          children: [null !== Tx && (0, Ax.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, Kf.jsx)(St, {
-              cost: sf,
-              loadout: nf
-            }), (0, Kf.jsx)(Xf.q, {
-              disabled: !zf || tf.pending,
+            children: [(0, Ax.jsx)(wE, {
+              cost: Tx,
+              loadout: Bx
+            }), (0, Ax.jsx)(Zx.m, {
+              disabled: !hx || Ex.pending,
               onClick: () => {
-                If.act(0 === Ef ? "loadoutUnlock" : "loadoutUpgrade", uf)
+                Hx.act(0 === ox ? "loadoutUnlock" : "loadoutUpgrade", Px)
               },
-              children: 0 === Ef ? Lf(`${lf}:loadoutUnlock`) : Lf(`${lf}:loadoutUpgrade`, {
-                tier: (0, tt.L)(Ef + 1)
+              children: 0 === ox ? vx(`${bx}:loadoutUnlock`) : vx(`${bx}:loadoutUpgrade`, {
+                tier: (0, sx.K)(ox + 1)
               })
             })]
-          }), null === sf && af > 1 && (0, Kf.jsx)("span", {
+          }), null === Tx && fx > 1 && (0, Ax.jsx)("span", {
             className: "BoardHint",
-            children: Lf(`${lf}:loadoutMaxed`)
-          }), Ef > 0 && !df && (0, Kf.jsx)(Xf.i, {
-            disabled: tf.pending,
+            children: vx(`${bx}:loadoutMaxed`)
+          }), ox > 0 && !cx && (0, Ax.jsx)(Zx.f, {
+            disabled: Ex.pending,
             onClick: () => {
-              If.act("loadoutEquip", uf)
+              Hx.act("loadoutEquip", Px)
             },
-            children: Lf(`${lf}:loadoutEquip`)
+            children: vx(`${bx}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function yt(ff) {
+    function gE(xx) {
       let {
-        view: tf,
-        controller: If,
-        perk: bf
-      } = ff;
+        view: Ex,
+        controller: Hx,
+        perk: Kx
+      } = xx;
       const {
-        t: ef
-      } = (0, Df.B)(), Lf = tf.loadout, nf = Et(Lf), Ef = bf.loadoutPerkId, af = Kt();
-      return (0, Kf.jsxs)(Kf.Fragment, {
-        children: [(0, Kf.jsx)(mt, {
-          icon: bf.loadoutPerkIcon,
-          name: bf.loadoutPerkName,
-          status: bf.loadoutPerkOwned ? null : ef(`${lf}:loadoutLocked`),
-          locked: !bf.loadoutPerkOwned,
-          equipped: bf.loadoutPerkEquipped
-        }), (0, Kf.jsx)("p", {
+        t: rx
+      } = (0, px.J)(), vx = Ex.loadout, Bx = vE(vx), ox = Kx.loadoutPerkId, fx = RE();
+      return (0, Ax.jsxs)(Ax.Fragment, {
+        children: [(0, Ax.jsx)(VE, {
+          icon: Kx.loadoutPerkIcon,
+          name: Kx.loadoutPerkName,
+          status: Kx.loadoutPerkOwned ? null : rx(`${bx}:loadoutLocked`),
+          locked: !Kx.loadoutPerkOwned,
+          equipped: Kx.loadoutPerkEquipped
+        }), (0, Ax.jsx)("p", {
           className: "BoardDescription",
-          children: bf.loadoutPerkDescription
-        }), (0, Kf.jsxs)("div", {
-          ref: af("act", Ef),
+          children: Kx.loadoutPerkDescription
+        }), (0, Ax.jsxs)("div", {
+          ref: fx("act", ox),
           className: "BoardActions",
-          children: [!bf.loadoutPerkOwned && (0, Kf.jsxs)("div", {
+          children: [!Kx.loadoutPerkOwned && (0, Ax.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, Kf.jsx)(St, {
-              cost: bf.loadoutPerkCost,
-              loadout: Lf
-            }), (0, Kf.jsx)(Xf.q, {
-              disabled: !et(Lf, bf.loadoutPerkCost) || tf.pending,
+            children: [(0, Ax.jsx)(wE, {
+              cost: Kx.loadoutPerkCost,
+              loadout: vx
+            }), (0, Ax.jsx)(Zx.m, {
+              disabled: !HE(vx, Kx.loadoutPerkCost) || Ex.pending,
               onClick: () => {
-                If.act("loadoutUnlock", Ef)
+                Hx.act("loadoutUnlock", ox)
               },
-              children: ef(`${lf}:loadoutUnlock`)
+              children: rx(`${bx}:loadoutUnlock`)
             })]
-          }), bf.loadoutPerkOwned && !bf.loadoutPerkEquipped && (0, Kf.jsx)(Xf.i, {
-            disabled: nf || tf.pending,
+          }), Kx.loadoutPerkOwned && !Kx.loadoutPerkEquipped && (0, Ax.jsx)(Zx.f, {
+            disabled: Bx || Ex.pending,
             onClick: () => {
-              If.act("loadoutEquip", Ef)
+              Hx.act("loadoutEquip", ox)
             },
-            children: ef(`${lf}:loadoutEquip`)
-          }), bf.loadoutPerkOwned && !bf.loadoutPerkEquipped && nf && (0, Kf.jsx)("span", {
+            children: rx(`${bx}:loadoutEquip`)
+          }), Kx.loadoutPerkOwned && !Kx.loadoutPerkEquipped && Bx && (0, Ax.jsx)("span", {
             className: "BoardHint",
-            children: ef(`${lf}:loadoutSocketsFullHint`)
-          }), bf.loadoutPerkEquipped && (0, Kf.jsx)(Xf.db, {
-            disabled: tf.pending,
+            children: rx(`${bx}:loadoutSocketsFullHint`)
+          }), Kx.loadoutPerkEquipped && (0, Ax.jsx)(Zx.ab, {
+            disabled: Ex.pending,
             onClick: () => {
-              If.act("loadoutUnequip", Ef)
+              Hx.act("loadoutUnequip", ox)
             },
-            children: ef(`${lf}:loadoutUnequip`)
+            children: rx(`${bx}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function mt(ff) {
+    function VE(xx) {
       let {
-        icon: tf,
-        name: If,
-        status: bf,
-        locked: ef,
-        equipped: Lf
-      } = ff;
+        icon: Ex,
+        name: Hx,
+        status: Kx,
+        locked: rx,
+        equipped: vx
+      } = xx;
       const {
-        t: nf
-      } = (0, Df.B)();
-      return (0, Kf.jsxs)(Pf, {
-        icon: (0, Kf.jsx)(Yf, {
-          itemName: tf
+        t: Bx
+      } = (0, px.J)();
+      return (0, Ax.jsxs)(Vx, {
+        icon: (0, Ax.jsx)(wx, {
+          itemName: Ex
         }),
-        name: If,
-        children: [null !== bf && (0, Kf.jsx)("span", {
-          className: df()("LoadoutStatusText", {
-            Locked: ef
+        name: Hx,
+        children: [null !== Kx && (0, Ax.jsx)("span", {
+          className: cx()("LoadoutStatusText", {
+            Locked: rx
           }),
-          children: bf
-        }), Lf && (0, Kf.jsx)("span", {
+          children: Kx
+        }), vx && (0, Ax.jsx)("span", {
           className: "BoardBadge",
-          children: nf(`${lf}:loadoutEquippedBadge`)
+          children: Bx(`${bx}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function ht(ff) {
+    function IE(xx) {
       let {
-        view: tf,
-        controller: If
-      } = ff;
-      const bf = tf.loadout;
-      if ("loadoutPerks" === tf.slot) {
-        const ff = bf.loadoutPerks.find((ff => ff.loadoutPerkId === tf.selectedId));
-        return (0, Kf.jsx)("section", {
+        view: Ex,
+        controller: Hx
+      } = xx;
+      const Kx = Ex.loadout;
+      if ("loadoutPerks" === Ex.slot) {
+        const xx = Kx.loadoutPerks.find((xx => xx.loadoutPerkId === Ex.selectedId));
+        return (0, Ax.jsx)("section", {
           className: "BoardDetail",
-          children: ff && (0, Kf.jsx)(yt, {
-            view: tf,
-            controller: If,
-            perk: ff
+          children: xx && (0, Ax.jsx)(gE, {
+            view: Ex,
+            controller: Hx,
+            perk: xx
           })
         })
       }
-      const ef = nt(bf, tf.slot),
-        Lf = ef.loadoutSlotOptions.find((ff => ff.loadoutOptionId === tf.selectedId));
-      return (0, Kf.jsx)("section", {
+      const rx = rE(Kx, Ex.slot),
+        vx = rx.loadoutSlotOptions.find((xx => xx.loadoutOptionId === Ex.selectedId));
+      return (0, Ax.jsx)("section", {
         className: "BoardDetail",
-        children: Lf && (0, Kf.jsx)(Pt, {
-          view: tf,
-          controller: If,
-          slot: ef,
-          option: Lf
+        children: vx && (0, Ax.jsx)(qE, {
+          view: Ex,
+          controller: Hx,
+          slot: rx,
+          option: vx
         })
       })
     }
 
-    function vt(ff) {
+    function lE(xx) {
       let {
-        view: tf,
-        controller: If
-      } = ff;
+        view: Ex,
+        controller: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, Df.B)(), ef = tf.loadout, Lf = Kt();
-      return (0, Kf.jsxs)("nav", {
+        t: Kx
+      } = (0, px.J)(), rx = Ex.loadout, vx = RE();
+      return (0, Ax.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": bf(`${lf}:loadoutKit`),
-        children: [ef.loadoutSlots.map((ff => {
-          const ef = ff.loadoutSlotOptions.find((tf => tf.loadoutOptionId === ff.loadoutSlotEquippedId));
-          return (0, Kf.jsxs)("button", {
-            ref: Lf("section", ff.loadoutSlotKind),
+        "aria-label": Kx(`${bx}:loadoutKit`),
+        children: [rx.loadoutSlots.map((xx => {
+          const rx = xx.loadoutSlotOptions.find((Ex => Ex.loadoutOptionId === xx.loadoutSlotEquippedId));
+          return (0, Ax.jsxs)("button", {
+            ref: vx("section", xx.loadoutSlotKind),
             type: "button",
-            className: df()("LoadoutKitSlot", {
-              Selected: tf.slot === ff.loadoutSlotKind
+            className: cx()("LoadoutKitSlot", {
+              Selected: Ex.slot === xx.loadoutSlotKind
             }),
             onClick: () => {
-              If.selectSlot(ff.loadoutSlotKind)
+              Hx.selectSlot(xx.loadoutSlotKind)
             },
-            children: [(0, Kf.jsx)("span", {
+            children: [(0, Ax.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: ef && (0, Kf.jsx)(Yf, {
-                itemName: ef.loadoutOptionIcon
+              children: rx && (0, Ax.jsx)(wx, {
+                itemName: rx.loadoutOptionIcon
               })
-            }), (0, Kf.jsxs)("span", {
+            }), (0, Ax.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, Kf.jsxs)("span", {
+              children: [(0, Ax.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, Kf.jsx)("span", {
+                children: [(0, Ax.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: bf(Tt[ff.loadoutSlotKind])
-                }), ef && (0, Kf.jsx)(It.b, {
-                  owned: ef.loadoutOptionOwnedTier,
-                  total: ef.loadoutOptionTiers.length
+                  children: Kx(GE[xx.loadoutSlotKind])
+                }), rx && (0, Ax.jsx)(xE.c, {
+                  owned: rx.loadoutOptionOwnedTier,
+                  total: rx.loadoutOptionTiers.length
                 })]
-              }), (0, Kf.jsx)("span", {
+              }), (0, Ax.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === ef || void 0 === ef ? void 0 : ef.loadoutOptionName
+                children: null === rx || void 0 === rx ? void 0 : rx.loadoutOptionName
               })]
             })]
-          }, ff.loadoutSlotKind)
-        })), (0, Kf.jsx)(Nt, {
-          view: tf,
-          controller: If
+          }, xx.loadoutSlotKind)
+        })), (0, Ax.jsx)(yE, {
+          view: Ex,
+          controller: Hx
         })]
       })
     }
 
-    function Nt(ff) {
+    function yE(xx) {
       let {
-        view: tf,
-        controller: If
-      } = ff;
+        view: Ex,
+        controller: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, Df.B)(), ef = tf.loadout, Lf = ef.loadoutPerks.filter((ff => ff.loadoutPerkEquipped)), nf = Kt();
-      return (0, Kf.jsxs)("button", {
-        ref: nf("section", "loadoutPerks"),
+        t: Kx
+      } = (0, px.J)(), rx = Ex.loadout, vx = rx.loadoutPerks.filter((xx => xx.loadoutPerkEquipped)), Bx = RE();
+      return (0, Ax.jsxs)("button", {
+        ref: Bx("section", "loadoutPerks"),
         type: "button",
-        className: df()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === tf.slot
+        className: cx()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === Ex.slot
         }),
         onClick: () => {
-          If.selectSlot("loadoutPerks")
+          Hx.selectSlot("loadoutPerks")
         },
-        children: [(0, Kf.jsxs)("span", {
+        children: [(0, Ax.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, Kf.jsx)("span", {
+          children: [(0, Ax.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: bf(Tt.loadoutPerks)
-          }), (0, Kf.jsx)("span", {
+            children: Kx(GE.loadoutPerks)
+          }), (0, Ax.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: bf(`${lf}:loadoutPerkCount`, {
-              equipped: String(Lf.length),
-              max: String(ef.loadoutMaxPerks)
+            children: Kx(`${bx}:loadoutPerkCount`, {
+              equipped: String(vx.length),
+              max: String(rx.loadoutMaxPerks)
             })
           })]
-        }), (0, Kf.jsx)("span", {
+        }), (0, Ax.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: ef.loadoutMaxPerks
-          }, ((ff, tf) => {
-            const If = Lf[tf];
-            return (0, Kf.jsxs)("span", {
-              className: df()("LoadoutSocket", {
-                Filled: If,
-                Empty: !If
+            length: rx.loadoutMaxPerks
+          }, ((xx, Ex) => {
+            const Hx = vx[Ex];
+            return (0, Ax.jsxs)("span", {
+              className: cx()("LoadoutSocket", {
+                Filled: Hx,
+                Empty: !Hx
               }),
-              children: [(0, Kf.jsx)("span", {
+              children: [(0, Ax.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: If && (0, Kf.jsx)(Yf, {
-                  itemName: If.loadoutPerkIcon
+                children: Hx && (0, Ax.jsx)(wx, {
+                  itemName: Hx.loadoutPerkIcon
                 })
-              }), (0, Kf.jsx)("span", {
+              }), (0, Ax.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: If ? If.loadoutPerkName : bf(`${lf}:loadoutPerkSocketEmpty`)
+                children: Hx ? Hx.loadoutPerkName : Kx(`${bx}:loadoutPerkSocketEmpty`)
               })]
-            }, tf)
+            }, Ex)
           }))
         })]
       })
     }
 
-    function Gt(ff) {
+    function UE(xx) {
       let {
-        icon: tf,
-        name: If,
-        selected: bf,
-        equipped: ef,
-        locked: Lf,
-        ownedTier: nf,
-        tiers: Ef,
-        buttonRef: af,
-        onSelect: df
-      } = ff;
+        icon: Ex,
+        name: Hx,
+        selected: Kx,
+        equipped: rx,
+        locked: vx,
+        ownedTier: Bx,
+        tiers: ox,
+        buttonRef: fx,
+        onSelect: cx
+      } = xx;
       const {
-        t: sf
-      } = (0, Df.B)();
-      return (0, Kf.jsxs)(Rf, {
-        icon: (0, Kf.jsx)(Yf, {
-          itemName: tf
+        t: Tx
+      } = (0, px.J)();
+      return (0, Ax.jsxs)(gx, {
+        icon: (0, Ax.jsx)(wx, {
+          itemName: Ex
         }),
-        name: If,
-        selected: bf,
-        locked: Lf,
-        buttonRef: af,
-        onSelect: df,
-        children: [ef && (0, Kf.jsx)("span", {
+        name: Hx,
+        selected: Kx,
+        locked: vx,
+        buttonRef: fx,
+        onSelect: cx,
+        children: [rx && (0, Ax.jsx)("span", {
           className: "BoardBadge",
-          children: sf(`${lf}:loadoutEquippedBadge`)
-        }), Lf && (0, Kf.jsx)("span", {
+          children: Tx(`${bx}:loadoutEquippedBadge`)
+        }), vx && (0, Ax.jsx)("span", {
           className: "BoardBadge Muted",
-          children: sf(`${lf}:loadoutLocked`)
-        }), !Lf && (0, Kf.jsx)(It.b, {
-          owned: nf,
-          total: Ef
+          children: Tx(`${bx}:loadoutLocked`)
+        }), !vx && (0, Ax.jsx)(xE.c, {
+          owned: Bx,
+          total: ox
         })]
       })
     }
 
-    function Zt(ff) {
+    function kE(xx) {
       let {
-        view: tf,
-        controller: If
-      } = ff;
-      const bf = tf.loadout,
-        ef = Kt();
-      if ("loadoutPerks" === tf.slot) return (0, Kf.jsx)("div", {
+        view: Ex,
+        controller: Hx
+      } = xx;
+      const Kx = Ex.loadout,
+        rx = RE();
+      if ("loadoutPerks" === Ex.slot) return (0, Ax.jsx)("div", {
         className: "BoardTiles",
-        children: bf.loadoutPerks.map((ff => (0, Kf.jsx)(Gt, {
-          icon: ff.loadoutPerkIcon,
-          name: ff.loadoutPerkName,
-          selected: tf.selectedId === ff.loadoutPerkId,
-          equipped: ff.loadoutPerkEquipped,
-          locked: !ff.loadoutPerkOwned,
+        children: Kx.loadoutPerks.map((xx => (0, Ax.jsx)(UE, {
+          icon: xx.loadoutPerkIcon,
+          name: xx.loadoutPerkName,
+          selected: Ex.selectedId === xx.loadoutPerkId,
+          equipped: xx.loadoutPerkEquipped,
+          locked: !xx.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: ef("wz", ff.loadoutPerkId),
+          buttonRef: rx("PP", xx.loadoutPerkId),
           onSelect: () => {
-            If.select(ff.loadoutPerkId)
+            Hx.select(xx.loadoutPerkId)
           }
-        }, ff.loadoutPerkId)))
+        }, xx.loadoutPerkId)))
       });
-      const Lf = nt(bf, tf.slot);
-      return (0, Kf.jsx)("div", {
+      const vx = rE(Kx, Ex.slot);
+      return (0, Ax.jsx)("div", {
         className: "BoardTiles",
-        children: Lf.loadoutSlotOptions.map((ff => (0, Kf.jsx)(Gt, {
-          icon: ff.loadoutOptionIcon,
-          name: ff.loadoutOptionName,
-          selected: tf.selectedId === ff.loadoutOptionId,
-          equipped: Lf.loadoutSlotEquippedId === ff.loadoutOptionId,
-          locked: 0 === ff.loadoutOptionOwnedTier,
-          ownedTier: ff.loadoutOptionOwnedTier,
-          tiers: ff.loadoutOptionTiers.length,
-          buttonRef: ef("wz", ff.loadoutOptionId),
+        children: vx.loadoutSlotOptions.map((xx => (0, Ax.jsx)(UE, {
+          icon: xx.loadoutOptionIcon,
+          name: xx.loadoutOptionName,
+          selected: Ex.selectedId === xx.loadoutOptionId,
+          equipped: vx.loadoutSlotEquippedId === xx.loadoutOptionId,
+          locked: 0 === xx.loadoutOptionOwnedTier,
+          ownedTier: xx.loadoutOptionOwnedTier,
+          tiers: xx.loadoutOptionTiers.length,
+          buttonRef: rx("PP", xx.loadoutOptionId),
           onSelect: () => {
-            If.select(ff.loadoutOptionId)
+            Hx.select(xx.loadoutOptionId)
           }
-        }, ff.loadoutOptionId)))
+        }, xx.loadoutOptionId)))
       })
     }
 
-    function xt(ff) {
+    function ME(xx) {
       let {
-        loadout: tf
-      } = ff;
-      return (0, Kf.jsx)(yf, {
-        coins: tf.loadoutCoins,
-        children: tf.loadoutHeldParts.filter((ff => ff.loadoutHeldPartAmount > 0)).map((ff => (0, Kf.jsx)(Sf, {
-          itemName: ff.loadoutHeldPartItem,
-          amount: ff.loadoutHeldPartAmount
-        }, ff.loadoutHeldPartCurrency)))
+        loadout: Ex
+      } = xx;
+      return (0, Ax.jsx)(Ix, {
+        coins: Ex.loadoutCoins,
+        children: Ex.loadoutHeldParts.filter((xx => xx.loadoutHeldPartAmount > 0)).map((xx => (0, Ax.jsx)(Fx, {
+          itemName: xx.loadoutHeldPartItem,
+          amount: xx.loadoutHeldPartAmount
+        }, xx.loadoutHeldPartCurrency)))
       })
     }
 
-    function it(ff) {
+    function JE(xx) {
       let {
-        controller: tf
-      } = ff;
-      const If = (0, sf.f)(ot, tf.getSnapshot()),
+        controller: Ex
+      } = xx;
+      const Hx = (0, Tx.j)(PE, Ex.getSnapshot()),
         {
-          t: bf
-        } = (0, Df.B)();
-      if (null === If.loadout) return null;
-      const ef = If.notice;
-      return (0, Kf.jsx)(Qt, {
-        view: If,
-        onDismiss: tf.dismiss,
-        children: (0, Kf.jsxs)(Qf, {
-          open: If.open,
-          onDismiss: tf.dismiss,
-          title: bf(`${lf}:loadoutTitle`),
+          t: Kx
+        } = (0, px.J)();
+      if (null === Hx.loadout) return null;
+      const rx = Hx.notice;
+      return (0, Ax.jsx)(bE, {
+        view: Hx,
+        onDismiss: Ex.dismiss,
+        children: (0, Ax.jsxs)(nx, {
+          open: Hx.open,
+          onDismiss: Ex.dismiss,
+          title: Kx(`${bx}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, Kf.jsx)(xt, {
-            loadout: If.loadout
+          headerExtra: (0, Ax.jsx)(ME, {
+            loadout: Hx.loadout
           }),
-          statusRefused: null === ef || void 0 === ef ? void 0 : ef.loadoutNoticeRefused,
-          status: (0, Kf.jsxs)(Kf.Fragment, {
-            children: [(0, Kf.jsx)("span", {
+          statusRefused: null === rx || void 0 === rx ? void 0 : rx.loadoutNoticeRefused,
+          status: (0, Ax.jsxs)(Ax.Fragment, {
+            children: [(0, Ax.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: bf(`${lf}:loadoutRadioBadge`)
-            }), null !== ef && bf(`${lf}:${ef.loadoutNoticeKey}`, {
-              name: ef.loadoutNoticeName,
-              tier: (0, tt.L)(ef.loadoutNoticeTier),
-              max: String(If.loadout.loadoutMaxPerks)
+              children: Kx(`${bx}:loadoutRadioBadge`)
+            }), null !== rx && Kx(`${bx}:${rx.loadoutNoticeKey}`, {
+              name: rx.loadoutNoticeName,
+              tier: (0, sx.K)(rx.loadoutNoticeTier),
+              max: String(Hx.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, Kf.jsx)(vt, {
-            view: If,
-            controller: tf
-          }), (0, Kf.jsx)(Zt, {
-            view: If,
-            controller: tf
-          }), (0, Kf.jsx)(ht, {
-            view: If,
-            controller: tf
+          children: [(0, Ax.jsx)(lE, {
+            view: Hx,
+            controller: Ex
+          }), (0, Ax.jsx)(kE, {
+            view: Hx,
+            controller: Ex
+          }), (0, Ax.jsx)(IE, {
+            view: Hx,
+            controller: Ex
           })]
         })
       })
     }
 
-    function Mt(ff, tf, If) {
-      const bf = ff.locatorEntries.find((ff => ff.locatorEntryId === If));
-      if (!bf) return null;
-      const ef = bf.locatorEntryName;
-      if ("locatorDisarm" === tf) return bf.locatorEntryArmed ? {
-        board: Wt(ff, null),
-        notice: qt("locatorNoticeDisarmed", ef)
+    function eE(xx, Ex, Hx) {
+      const Kx = xx.locatorEntries.find((xx => xx.locatorEntryId === Hx));
+      if (!Kx) return null;
+      const rx = Kx.locatorEntryName;
+      if ("locatorDisarm" === Ex) return Kx.locatorEntryArmed ? {
+        board: mE(xx, null),
+        notice: LE("locatorNoticeDisarmed", rx)
       } : null;
-      if ("locatorArm" === tf) return bf.locatorEntryOwned && !bf.locatorEntryArmed ? {
-        board: Wt(ff, If),
-        notice: qt("locatorNoticeArmed", ef)
+      if ("locatorArm" === Ex) return Kx.locatorEntryOwned && !Kx.locatorEntryArmed ? {
+        board: mE(xx, Hx),
+        notice: LE("locatorNoticeArmed", rx)
       } : null;
-      if (bf.locatorEntryOwned || ff.locatorCoins < bf.locatorEntryPrice) return null;
-      const Lf = Wt({
-        ...ff,
-        locatorCoins: ff.locatorCoins - bf.locatorEntryPrice
-      }, If);
+      if (Kx.locatorEntryOwned || xx.locatorCoins < Kx.locatorEntryPrice) return null;
+      const vx = mE({
+        ...xx,
+        locatorCoins: xx.locatorCoins - Kx.locatorEntryPrice
+      }, Hx);
       return {
         board: {
-          ...Lf,
-          locatorEntries: Lf.locatorEntries.map((ff => ff.locatorEntryId === If ? {
-            ...ff,
+          ...vx,
+          locatorEntries: vx.locatorEntries.map((xx => xx.locatorEntryId === Hx ? {
+            ...xx,
             locatorEntryOwned: !0
-          } : ff))
+          } : xx))
         },
-        notice: qt("locatorNoticeBought", ef)
+        notice: LE("locatorNoticeBought", rx)
       }
     }
 
-    function Wt(ff, tf) {
+    function mE(xx, Ex) {
       return {
-        ...ff,
-        locatorEntries: ff.locatorEntries.map((ff => {
-          const If = ff.locatorEntryId === tf;
-          return ff.locatorEntryArmed === If ? ff : {
-            ...ff,
-            locatorEntryArmed: If
+        ...xx,
+        locatorEntries: xx.locatorEntries.map((xx => {
+          const Hx = xx.locatorEntryId === Ex;
+          return xx.locatorEntryArmed === Hx ? xx : {
+            ...xx,
+            locatorEntryArmed: Hx
           }
         }))
       }
     }
 
-    function qt(ff, tf) {
+    function LE(xx, Ex) {
       return {
-        locatorNoticeKey: ff,
+        locatorNoticeKey: xx,
         locatorNoticeRefused: !1,
-        locatorNoticeName: tf
+        locatorNoticeName: Ex
       }
     }
-    const gt = "containmentLocatorView";
-    class pt extends bt {
-      constructor(ff, tf, If, bf) {
-        super(ff, tf, If, bf, ((ff, tf) => ({
+    const OE = "containmentLocatorView";
+    class WE extends EE {
+      constructor(xx, Ex, Hx, Kx) {
+        super(xx, Ex, Hx, Kx, ((xx, Ex) => ({
           messageType: "containmentLocatorAction",
           data: {
-            locatorAction: ff,
-            locatorAnomalyId: tf
+            locatorAction: xx,
+            locatorAnomalyId: Ex
           }
-        })), Mt), this.snapshot = this.buildSnapshot()
+        })), eE), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(ff) {
-        return ff.locatorMessageOpens
+      messageOpens(xx) {
+        return xx.locatorMessageOpens
       }
-      messageNotice(ff) {
-        return ff.locatorNotice
+      messageNotice(xx) {
+        return xx.locatorNotice
       }
-      openingSelection(ff) {
-        var tf;
-        const If = ff.locatorEntries;
-        return (null !== (tf = If.find((ff => ff.locatorEntryArmed))) && void 0 !== tf ? tf : If[0]).locatorEntryId
+      openingSelection(xx) {
+        var Ex;
+        const Hx = xx.locatorEntries;
+        return (null !== (Ex = Hx.find((xx => xx.locatorEntryArmed))) && void 0 !== Ex ? Ex : Hx[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1830,605 +1872,563 @@ export const modules = {
         }
       }
     }
-    const Ft = {
-        locatorContained: `${lf}:locatorFlavourContained`,
-        locatorEncountered: `${lf}:locatorFlavourEncountered`,
-        locatorUnseen: `${lf}:locatorFlavourUnseen`
+    const iE = {
+        locatorContained: `${bx}:locatorFlavourContained`,
+        locatorEncountered: `${bx}:locatorFlavourEncountered`,
+        locatorUnseen: `${bx}:locatorFlavourUnseen`
       },
-      Ht = {
+      zE = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${lf}:locatorAttunedNormal`,
-        codexHardOnly: `${lf}:locatorAttunedHard`
+        codexNormalOnly: `${bx}:locatorAttunedNormal`,
+        codexHardOnly: `${bx}:locatorAttunedHard`
       };
 
-    function fI() {
-      return (0, Kf.jsx)(Kf.Fragment, {
+    function NE() {
+      return (0, Ax.jsx)(Ax.Fragment, {
         children: Array.from({
           length: 5
-        }, ((ff, tf) => (0, Kf.jsx)("span", {
+        }, ((xx, Ex) => (0, Ax.jsx)("span", {
           className: "LocatorFly",
-          children: (0, Kf.jsx)("img", {
+          children: (0, Ax.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, tf)))
+        }, Ex)))
       })
     }
 
-    function tI(ff) {
+    function CE(xx) {
       let {
-        entry: tf
-      } = ff;
+        entry: Ex
+      } = xx;
       const {
-        t: If
-      } = (0, Df.B)();
-      return tf.locatorEntryArmed ? (0, Kf.jsx)("span", {
+        t: Hx
+      } = (0, px.J)();
+      return Ex.locatorEntryArmed ? (0, Ax.jsx)("span", {
         className: "BoardBadge Armed",
-        children: If(`${lf}:locatorArmedBadge`)
-      }) : tf.locatorEntryOwned ? (0, Kf.jsx)("span", {
+        children: Hx(`${bx}:locatorArmedBadge`)
+      }) : Ex.locatorEntryOwned ? (0, Ax.jsx)("span", {
         className: "BoardBadge",
-        children: If(`${lf}:locatorOwnedBadge`)
+        children: Hx(`${bx}:locatorOwnedBadge`)
       }) : null
     }
 
-    function II(ff) {
+    function sE(xx) {
       let {
-        entry: tf,
-        coins: If,
-        inTile: bf = !1
-      } = ff;
-      return (0, Kf.jsx)(Sf, {
-        itemName: Bf,
-        amount: tf.locatorEntryPrice,
-        held: If,
-        inTile: bf
+        entry: Ex,
+        coins: Hx,
+        inTile: Kx = !1
+      } = xx;
+      return (0, Ax.jsx)(Fx, {
+        itemName: Qx,
+        amount: Ex.locatorEntryPrice,
+        held: Hx,
+        inTile: Kx
       })
     }
 
-    function bI(ff) {
+    function xH(xx) {
       let {
-        view: tf,
-        controller: If,
-        entry: bf
-      } = ff;
+        view: Ex,
+        controller: Hx,
+        entry: Kx
+      } = xx;
       const {
-        t: ef
-      } = (0, Df.B)(), Lf = bf.locatorEntryId, nf = tf.locators.locatorEntries.find((ff => ff.locatorEntryArmed && ff !== bf));
-      return (0, Kf.jsxs)("div", {
+        t: rx
+      } = (0, px.J)(), vx = Kx.locatorEntryId, Bx = Ex.locators.locatorEntries.find((xx => xx.locatorEntryArmed && xx !== Kx));
+      return (0, Ax.jsxs)("div", {
         className: "BoardActions",
-        children: [bf.locatorEntryArmed && (0, Kf.jsx)(Xf.db, {
-          disabled: tf.pending,
+        children: [Kx.locatorEntryArmed && (0, Ax.jsx)(Zx.ab, {
+          disabled: Ex.pending,
           onClick: () => {
-            If.act("locatorDisarm", Lf)
+            Hx.act("locatorDisarm", vx)
           },
-          children: ef(`${lf}:locatorDisarm`)
-        }), bf.locatorEntryOwned && !bf.locatorEntryArmed && (0, Kf.jsx)(Xf.i, {
-          disabled: tf.pending,
+          children: rx(`${bx}:locatorDisarm`)
+        }), Kx.locatorEntryOwned && !Kx.locatorEntryArmed && (0, Ax.jsx)(Zx.f, {
+          disabled: Ex.pending,
           onClick: () => {
-            If.act("locatorArm", Lf)
+            Hx.act("locatorArm", vx)
           },
-          children: ef(`${lf}:locatorArm`)
-        }), !bf.locatorEntryOwned && (0, Kf.jsxs)("div", {
+          children: rx(`${bx}:locatorArm`)
+        }), !Kx.locatorEntryOwned && (0, Ax.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, Kf.jsx)(II, {
-            entry: bf,
-            coins: tf.locators.locatorCoins
-          }), (0, Kf.jsx)(Xf.q, {
-            disabled: tf.locators.locatorCoins < bf.locatorEntryPrice || tf.pending,
+          children: [(0, Ax.jsx)(sE, {
+            entry: Kx,
+            coins: Ex.locators.locatorCoins
+          }), (0, Ax.jsx)(Zx.m, {
+            disabled: Ex.locators.locatorCoins < Kx.locatorEntryPrice || Ex.pending,
             onClick: () => {
-              If.act("locatorBuy", Lf)
+              Hx.act("locatorBuy", vx)
             },
-            children: ef(`${lf}:locatorBuy`)
+            children: rx(`${bx}:locatorBuy`)
           })]
-        }), nf && !bf.locatorEntryArmed && (0, Kf.jsx)("span", {
+        }), Bx && !Kx.locatorEntryArmed && (0, Ax.jsx)("span", {
           className: "BoardHint",
-          children: ef(`${lf}:locatorReplacesHint`, {
-            name: nf.locatorEntryName
+          children: rx(`${bx}:locatorReplacesHint`, {
+            name: Bx.locatorEntryName
           })
         })]
       })
     }
 
-    function eI(ff) {
+    function EH(xx) {
       let {
-        entry: tf
-      } = ff;
-      return "locatorUnseen" === tf.locatorEntryStanding ? (0, Kf.jsx)(Yf, {
+        entry: Ex
+      } = xx;
+      return "locatorUnseen" === Ex.locatorEntryStanding ? (0, Ax.jsx)(wx, {
         itemName: "Compass"
-      }) : (0, Kf.jsx)(Af, {
-        anomalyId: tf.locatorEntryId,
-        caught: "locatorContained" === tf.locatorEntryStanding
+      }) : (0, Ax.jsx)(Dx, {
+        anomalyId: Ex.locatorEntryId,
+        caught: "locatorContained" === Ex.locatorEntryStanding
       })
     }
 
-    function LI(ff) {
+    function HH(xx) {
       let {
-        view: tf,
-        controller: If,
-        entry: bf
-      } = ff;
+        view: Ex,
+        controller: Hx,
+        entry: Kx
+      } = xx;
       const {
-        t: ef
-      } = (0, Df.B)(), Lf = Ht[bf.locatorEntryDifficulty];
-      return (0, Kf.jsxs)("section", {
+        t: rx
+      } = (0, px.J)(), vx = zE[Kx.locatorEntryDifficulty];
+      return (0, Ax.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, Kf.jsxs)("div", {
-          className: df()("LocatorLabel", {
-            Armed: bf.locatorEntryArmed
+        children: [(0, Ax.jsxs)("div", {
+          className: cx()("LocatorLabel", {
+            Armed: Kx.locatorEntryArmed
           }),
-          children: [(0, Kf.jsx)(Pf, {
-            icon: (0, Kf.jsx)(eI, {
-              entry: bf
+          children: [(0, Ax.jsx)(Vx, {
+            icon: (0, Ax.jsx)(EH, {
+              entry: Kx
             }),
-            name: ef(`${lf}:locatorName`, {
-              name: bf.locatorEntryName
+            name: rx(`${bx}:locatorName`, {
+              name: Kx.locatorEntryName
             }),
-            children: (0, Kf.jsx)(tI, {
-              entry: bf
+            children: (0, Ax.jsx)(CE, {
+              entry: Kx
             })
-          }), (0, Kf.jsx)("p", {
+          }), (0, Ax.jsx)("p", {
             className: "BoardDescription",
-            children: ef(bf.locatorEntryArmed ? `${lf}:locatorFlavourArmed` : Ft[bf.locatorEntryStanding])
-          }), null !== Lf && (0, Kf.jsx)("p", {
+            children: rx(Kx.locatorEntryArmed ? `${bx}:locatorFlavourArmed` : iE[Kx.locatorEntryStanding])
+          }), null !== vx && (0, Ax.jsx)("p", {
             className: "LocatorAttuned",
-            children: ef(Lf)
-          }), (0, Kf.jsx)("p", {
+            children: rx(vx)
+          }), (0, Ax.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: ef(`${lf}:locatorUsage`)
+            children: rx(`${bx}:locatorUsage`)
           })]
-        }), (0, Kf.jsx)(bI, {
-          view: tf,
-          controller: If,
-          entry: bf
+        }), (0, Ax.jsx)(xH, {
+          view: Ex,
+          controller: Hx,
+          entry: Kx
         })]
       })
     }
 
-    function nI(ff) {
+    function KH(xx) {
       let {
-        controller: tf
-      } = ff;
-      const If = (0, sf.f)(gt, tf.getSnapshot()),
+        controller: Ex
+      } = xx;
+      const Hx = (0, Tx.j)(OE, Ex.getSnapshot()),
         {
-          t: bf
-        } = (0, Df.B)(),
-        ef = If.locators;
-      if (null === ef) return null;
-      const Lf = ef.locatorEntries.find((ff => ff.locatorEntryId === If.selectedId)),
-        nf = If.notice;
-      return (0, Kf.jsxs)(Qf, {
-        open: If.open,
-        onDismiss: tf.dismiss,
-        title: bf(`${lf}:locatorTitle`),
+          t: Kx
+        } = (0, px.J)(),
+        rx = Hx.locators;
+      if (null === rx) return null;
+      const vx = rx.locatorEntries.find((xx => xx.locatorEntryId === Hx.selectedId)),
+        Bx = Hx.notice;
+      return (0, Ax.jsxs)(nx, {
+        open: Hx.open,
+        onDismiss: Ex.dismiss,
+        title: Kx(`${bx}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, Kf.jsx)(fI, {}),
-        headerExtra: (0, Kf.jsx)(yf, {
-          coins: ef.locatorCoins
+        decor: (0, Ax.jsx)(NE, {}),
+        headerExtra: (0, Ax.jsx)(Ix, {
+          coins: rx.locatorCoins
         }),
-        statusRefused: null === nf || void 0 === nf ? void 0 : nf.locatorNoticeRefused,
-        status: (0, Kf.jsxs)(Kf.Fragment, {
-          children: [(0, Kf.jsx)("span", {
+        statusRefused: null === Bx || void 0 === Bx ? void 0 : Bx.locatorNoticeRefused,
+        status: (0, Ax.jsxs)(Ax.Fragment, {
+          children: [(0, Ax.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: bf(`${lf}:locatorKeeperName`)
-          }), null !== nf && bf(`${lf}:${nf.locatorNoticeKey}`, {
-            name: nf.locatorNoticeName
+            children: Kx(`${bx}:locatorKeeperName`)
+          }), null !== Bx && Kx(`${bx}:${Bx.locatorNoticeKey}`, {
+            name: Bx.locatorNoticeName
           })]
         }),
-        children: [(0, Kf.jsx)("div", {
+        children: [(0, Ax.jsx)("div", {
           className: "BoardTiles",
-          children: ef.locatorEntries.map((ff => (0, Kf.jsxs)(Rf, {
-            icon: (0, Kf.jsx)(eI, {
-              entry: ff
+          children: rx.locatorEntries.map((xx => (0, Ax.jsxs)(gx, {
+            icon: (0, Ax.jsx)(EH, {
+              entry: xx
             }),
-            name: ff.locatorEntryName,
-            selected: ff === Lf,
+            name: xx.locatorEntryName,
+            selected: xx === vx,
             locked: !1,
-            className: df()("LocatorTag", {
-              Armed: ff.locatorEntryArmed
+            className: cx()("LocatorTag", {
+              Armed: xx.locatorEntryArmed
             }),
             onSelect: () => {
-              tf.select(ff.locatorEntryId)
+              Ex.select(xx.locatorEntryId)
             },
-            children: [(0, Kf.jsx)(tI, {
-              entry: ff
-            }), !ff.locatorEntryOwned && (0, Kf.jsx)(II, {
-              entry: ff,
-              coins: ef.locatorCoins,
+            children: [(0, Ax.jsx)(CE, {
+              entry: xx
+            }), !xx.locatorEntryOwned && (0, Ax.jsx)(sE, {
+              entry: xx,
+              coins: rx.locatorCoins,
               inTile: !0
             })]
-          }, ff.locatorEntryId)))
-        }), (0, Kf.jsx)(LI, {
-          view: If,
-          controller: tf,
-          entry: Lf
+          }, xx.locatorEntryId)))
+        }), (0, Ax.jsx)(HH, {
+          view: Hx,
+          controller: Ex,
+          entry: vx
         })]
       })
     }
 
-    function EI(ff) {
+    function rH(xx) {
       let {
-        loadout: tf,
-        codex: If,
-        locator: bf
-      } = ff;
-      return (0, Kf.jsxs)(Kf.Fragment, {
-        children: [(0, Kf.jsx)(it, {
-          controller: tf
-        }), (0, Kf.jsx)(ft, {
-          controller: If
-        }), (0, Kf.jsx)(nI, {
-          controller: bf
+        loadout: Ex,
+        codex: Hx,
+        locator: Kx
+      } = xx;
+      return (0, Ax.jsxs)(Ax.Fragment, {
+        children: [(0, Ax.jsx)(JE, {
+          controller: Ex
+        }), (0, Ax.jsx)(Cx, {
+          controller: Hx
+        }), (0, Ax.jsx)(KH, {
+          controller: Kx
         })]
       })
     }
-    var aI = If(44205);
-    class dI {
-      constructor(ff) {
-        this.sendMessageToServer = ff, this.replyTimer = null, this.listeners = new Set
+    var vH = Hx(44395);
+    class BH {
+      constructor(xx) {
+        this.sendMessageToServer = xx, this.replyTimer = null, this.listeners = new Set
       }
       isPending() {
         return null !== this.replyTimer
       }
-      send(ff, tf) {
+      send(xx, Ex) {
         return !this.isPending() && (this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, tf(), this.notify()
-        }), aI.e), this.sendMessageToServer(ff), this.notify(), !0)
+          this.replyTimer = null, Ex(), this.notify()
+        }), vH.c), this.sendMessageToServer(xx), this.notify(), !0)
       }
       settle() {
         return null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null, !0)
       }
-      subscribe(ff) {
-        return this.listeners.add(ff), () => {
-          this.listeners.delete(ff)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       dispose() {
         this.settle(), this.listeners.clear()
       }
       notify() {
-        for (const ff of this.listeners) ff()
+        for (const xx of this.listeners) xx()
       }
     }
-    var cI = If(64485);
-    const sI = new Map([
-      ["npc_general", Ut],
-      ["npc_tentacle_guy", cI]
+    var oH = Hx(64472);
+    const fH = new Map([
+      ["npc_general", YE],
+      ["npc_tentacle_guy", oH]
     ]);
 
-    function DI(ff) {
-      const tf = sI.get(ff);
-      if (void 0 === tf) return null;
-      const If = document.createElement("img");
-      return If.src = tf, If.alt = "", If.draggable = !1, If.style.imageRendering = "pixelated", If
+    function cH(xx) {
+      const Ex = fH.get(xx);
+      if (void 0 === Ex) return null;
+      const Hx = document.createElement("img");
+      return Hx.src = Ex, Hx.alt = "", Hx.draggable = !1, Hx.style.imageRendering = "pixelated", Hx
     }
-    const zI = function() {
-      let ff, tf = !1,
-        If = null,
-        af = null;
-      const df = [],
-        sf = ff => {
-          for (const tf of df) tf !== ff && tf.close();
-          (0, Ef.F)()
+    const TH = function() {
+      let xx, Ex = !1,
+        Hx = null,
+        fx = null;
+      const cx = [],
+        Tx = xx => {
+          for (const Ex of cx) Ex !== xx && Ex.close();
+          (0, ox.D)()
         },
-        Df = ff => {
-          ff && (0, Ef.r)()
+        px = xx => {
+          xx && (0, ox.r)()
         },
-        zf = new dI((tf => {
-          ff.sendMessageToServer(tf.messageType, tf.data)
+        hx = new BH((Ex => {
+          xx.sendMessageToServer(Ex.messageType, Ex.data)
         })),
-        uf = new Ct((ff => {
-          nf.f.Os(ot, ff, !0)
-        }), sf, Df, zf),
-        Xf = new vf((ff => {
-          nf.f.Os(hf, ff, !0)
-        }), sf, Df),
-        of = new pt((ff => {
-          nf.f.Os(gt, ff, !0)
-        }), sf, Df, zf);
-      df.push(uf, Xf, of);
+        Px = new ZE((xx => {
+          Bx.l.ap(PE, xx, !0)
+        }), Tx, px, hx),
+        Zx = new Ux((xx => {
+          Bx.l.ap(yx, xx, !0)
+        }), Tx, px),
+        jx = new WE((xx => {
+          Bx.l.ap(OE, xx, !0)
+        }), Tx, px, hx);
+      cx.push(Px, Zx, jx);
       return {
-        onCreate: tf => {
-          ff = tf, If = (0, Ef.R)(null, {
-            content: (0, bf.createElement)(EI, {
-              loadout: uf,
-              codex: Xf,
-              locator: of
+        onCreate: Ex => {
+          xx = Ex, Hx = (0, ox.O)(null, {
+            content: (0, Kx.createElement)(rH, {
+              loadout: Px,
+              codex: Zx,
+              locator: jx
             }),
             onClose: () => {
-              for (const ff of df) ff.close()
+              for (const xx of cx) xx.close()
             }
-          }), af = (0, Lf.e)(DI)
+          }), fx = (0, vx.g)(cH)
         },
-        onReceivedMessageFromServer: (ff, tf) => {
-          "containmentLoadout" === ff ? uf.Fs(tf) : "containmentLoadoutClose" === ff ? uf.isOpen() && (uf.close(), (0, Ef.o)()) : "containmentCodex" === ff ? Xf.Fs(tf) : "containmentLocator" === ff && of.Fs(tf)
+        onReceivedMessageFromServer: (xx, Ex) => {
+          "containmentLoadout" === xx ? Px.Lp(Ex) : "containmentLoadoutClose" === xx ? Px.isOpen() && (Px.close(), (0, ox.n)()) : "containmentCodex" === xx ? Zx.Lp(Ex) : "containmentLocator" === xx && jx.Lp(Ex)
         },
-        tD: () => {
-          tf || ef.c.get("loadingOverlayVisible") || (tf = !0, ff.sendMessageToServer("containmentEntered", null))
+        zp: () => {
+          Ex || rx.d.get("loadingOverlayVisible") || (Ex = !0, xx.sendMessageToServer("containmentEntered", null))
         },
         onClose: () => {
-          var ff, tf;
-          null === (ff = If) || void 0 === ff || ff(), If = null, null === (tf = af) || void 0 === tf || tf(), af = null;
-          for (const If of df) If.dispose();
-          zf.dispose()
+          var xx, Ex;
+          null === (xx = Hx) || void 0 === xx || xx(), Hx = null, null === (Ex = fx) || void 0 === Ex || Ex(), fx = null;
+          for (const Hx of cx) Hx.dispose();
+          hx.dispose()
         }
       }
     }
   },
-  40728: (ff, tf, If) => {
-    If.d(tf, {
-      B: () => mf,
-      F: () => Rf,
-      G: () => hf,
-      d: () => af,
-      g: () => Yf,
-      h: () => Ef,
-      i: () => jf,
-      m: () => Bf,
-      o: () => Of,
-      r: () => Vf,
-      v: () => Sf,
-      w: () => lf,
-      x: () => Pf,
-      y: () => yf
+  37319: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      B: () => gx,
+      D: () => yx,
+      d: () => fx,
+      e: () => wx,
+      f: () => ox,
+      j: () => qx,
+      l: () => Qx,
+      o: () => Rx,
+      p: () => Xx,
+      q: () => Fx,
+      r: () => bx,
+      v: () => Vx,
+      x: () => Ix,
+      y: () => lx
     });
-    var bf = If(36);
-    const ef = {
+    var Kx = Hx(42);
+    const rx = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Lf = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      nf = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Ef = Lf.filter((ff => "docsButton" !== ff)),
-      af = nf.filter((ff => "aiHelperButton" !== ff)),
-      df = "codeEditorTutorials",
-      sf = {
+      vx = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Bx = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      ox = vx.filter((xx => "docsButton" !== xx)),
+      fx = Bx.filter((xx => "aiHelperButton" !== xx)),
+      cx = "codeEditorTutorials",
+      Tx = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      Df = {
+      px = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let zf = null,
-      uf = null;
-    const Xf = new Set,
-      of = new Set;
-    let Cf = null;
-    const wf = new Set,
-      Uf = new Set;
+    let hx = null,
+      Px = null;
+    const Zx = new Set,
+      jx = new Set;
+    let Yx = null;
+    const Sx = new Set,
+      dx = new Set;
 
-    function Jf() {
-      Uf.forEach((ff => {
-        ff()
+    function Gx() {
+      dx.forEach((xx => {
+        xx()
       }))
     }
 
-    function rf() {
-      if (!zf) {
-        const ff = bf.l.getItem(df);
-        zf = {
+    function ux() {
+      if (!hx) {
+        const xx = Kx.j.getItem(cx);
+        hx = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof ff && null !== ff ? ff : {}
+          ..."object" === typeof xx && null !== xx ? xx : {}
         }
       }
-      return zf
+      return hx
     }
 
-    function Tf(ff) {
-      const tf = rf();
-      tf[ff] || (zf = {
-        ...tf,
-        [ff]: !0
-      }, bf.l.setItem(df, zf))
+    function ax(xx) {
+      const Ex = ux();
+      Ex[xx] || (hx = {
+        ...Ex,
+        [xx]: !0
+      }, Kx.j.setItem(cx, hx))
     }
 
-    function Of(ff) {
-      return "docsOverview" === ff ? Lf : "aiHelperOverview" === ff ? nf : uf ? ef[uf] : []
+    function Rx(xx) {
+      return "docsOverview" === xx ? vx : "aiHelperOverview" === xx ? Bx : Px ? rx[Px] : []
     }
 
-    function kf(ff) {
-      return ("worldCodeButton" !== ff || !rf().worldCodeIntroShown) && !wf.has(ff)
+    function tx(xx) {
+      return ("worldCodeButton" !== xx || !ux().worldCodeIntroShown) && !Sx.has(xx)
     }
 
-    function Kf(ff) {
-      var tf;
-      return (null === (tf = Cf) || void 0 === tf ? void 0 : tf.name) === ff ? Cf.stepsDone : Xf
+    function Ax(xx) {
+      var Ex;
+      return (null === (Ex = Yx) || void 0 === Ex ? void 0 : Ex.name) === xx ? Yx.stepsDone : Zx
     }
 
-    function lf(ff, tf) {
-      if (! function(ff) {
-          return Cf ? Cf.name === ff : "welcome" === ff
-        }(ff) || !kf(tf) || Kf(ff).has(tf)) return !1;
-      if (Cf) return !0;
-      const If = sf[tf];
-      return If ? !rf()[If] || of.has(tf) : !rf()[Df[ff]]
+    function bx(xx, Ex) {
+      if (! function(xx) {
+          return Yx ? Yx.name === xx : "welcome" === xx
+        }(xx) || !tx(Ex) || Ax(xx).has(Ex)) return !1;
+      if (Yx) return !0;
+      const Hx = Tx[Ex];
+      return Hx ? !ux()[Hx] || jx.has(Ex) : !ux()[px[xx]]
     }
 
-    function Bf(ff) {
-      var tf;
-      return null !== (tf = Of(ff).find((tf => lf(ff, tf)))) && void 0 !== tf ? tf : null
+    function Qx(xx) {
+      var Ex;
+      return null !== (Ex = Rx(xx).find((Ex => bx(xx, Ex)))) && void 0 !== Ex ? Ex : null
     }
 
-    function Qf(ff) {
-      var tf;
-      Tf(Df[ff]), (null === (tf = Cf) || void 0 === tf ? void 0 : tf.name) === ff && (Cf = null)
+    function nx(xx) {
+      var Ex;
+      ax(px[xx]), (null === (Ex = Yx) || void 0 === Ex ? void 0 : Ex.name) === xx && (Yx = null)
     }
 
-    function Yf(ff) {
-      const tf = (Cf ? [Cf.name] : ["welcome", "docsOverview"]).find((tf => Bf(tf) === ff));
-      if (!tf) return;
-      Kf(tf).add(ff);
-      const If = sf[ff];
-      If && (Tf(If), Cf || of.add(ff)), null === Bf(tf) && Qf(tf), Jf()
+    function wx(xx) {
+      const Ex = (Yx ? [Yx.name] : ["welcome", "docsOverview"]).find((Ex => Qx(Ex) === xx));
+      if (!Ex) return;
+      Ax(Ex).add(xx);
+      const Hx = Tx[xx];
+      Hx && (ax(Hx), Yx || jx.add(xx)), null === Qx(Ex) && nx(Ex), Gx()
     }
 
-    function Af(ff, tf) {
-      const If = Of(ff),
-        bf = Kf(ff);
-      for (let ef = If.indexOf(tf) - 1; ef >= 0; ef--)
-        if (bf.has(If[ef]) && kf(If[ef])) return If[ef];
+    function Dx(xx, Ex) {
+      const Hx = Rx(xx),
+        Kx = Ax(xx);
+      for (let rx = Hx.indexOf(Ex) - 1; rx >= 0; rx--)
+        if (Kx.has(Hx[rx]) && tx(Hx[rx])) return Hx[rx];
       return null
     }
 
-    function Sf(ff, tf) {
-      return null !== Af(ff, tf)
+    function Fx(xx, Ex) {
+      return null !== Dx(xx, Ex)
     }
 
-    function Vf(ff, tf) {
-      const If = Af(ff, tf);
-      If && (Kf(ff).delete(If), Jf())
+    function Xx(xx, Ex) {
+      const Hx = Dx(xx, Ex);
+      Hx && (Ax(xx).delete(Hx), Gx())
     }
 
-    function jf(ff) {
-      Qf(ff), "welcome" === ff && Of("welcome").forEach((ff => {
-        const tf = sf[ff];
-        tf && Tf(tf)
-      })), Jf()
+    function qx(xx) {
+      nx(xx), "welcome" === xx && Rx("welcome").forEach((xx => {
+        const Ex = Tx[xx];
+        Ex && ax(Ex)
+      })), Gx()
     }
 
-    function Rf(ff) {
-      Cf = {
-        name: ff,
+    function gx(xx) {
+      Yx = {
+        name: xx,
         stepsDone: new Set
-      }, Jf()
+      }, Gx()
     }
 
-    function Pf() {
-      (Cf || 0 !== Xf.size || 0 !== of.size) && (Cf = null, Xf.clear(), of.clear(), Jf())
+    function Vx() {
+      (Yx || 0 !== Zx.size || 0 !== jx.size) && (Yx = null, Zx.clear(), jx.clear(), Gx())
     }
 
-    function yf(ff, tf) {
-      const If = tf ? ff : uf === ff ? null : uf;
-      If !== uf && (uf = If, Jf())
+    function Ix(xx, Ex) {
+      const Hx = Ex ? xx : Px === xx ? null : Px;
+      Hx !== Px && (Px = Hx, Gx())
     }
 
-    function mf(ff, tf) {
-      wf.has(ff) === tf && (tf ? wf.delete(ff) : wf.add(ff), Jf())
+    function lx(xx, Ex) {
+      Sx.has(xx) === Ex && (Ex ? Sx.delete(xx) : Sx.add(xx), Gx())
     }
 
-    function hf(ff) {
-      return Uf.add(ff), () => {
-        Uf.delete(ff)
+    function yx(xx) {
+      return dx.add(xx), () => {
+        dx.delete(xx)
       }
     }
   },
-  64346: (ff, tf, If) => {
-    var bf = {
-      "./breach-zero-uncaught.webp": 64352,
-      "./breach-zero.webp": 64358,
-      "./brood-father-uncaught.webp": 64364,
-      "./brood-father.webp": 64369,
-      "./carousel-uncaught.webp": 64371,
-      "./carousel.webp": 64377,
-      "./deadlock-uncaught.webp": 64383,
-      "./deadlock.webp": 64385,
-      "./doom-warlord-uncaught.webp": 64392,
-      "./doom-warlord.webp": 64400,
-      "./frost-revenant-uncaught.webp": 64407,
-      "./frost-revenant.webp": 64416,
-      "./hollow-choir-uncaught.webp": 64422,
-      "./hollow-choir.webp": 64424,
-      "./magma-warden-uncaught.webp": 64427,
-      "./magma-warden.webp": 64432,
-      "./patient-zero-uncaught.webp": 64441,
-      "./patient-zero.webp": 64449,
-      "./siege-engine-uncaught.webp": 64458,
-      "./siege-engine.webp": 64465,
-      "./warp-stalker-uncaught.webp": 64469,
-      "./warp-stalker.webp": 64477
-    };
-
-    function ef(ff) {
-      var tf = Lf(ff);
-      return If(tf)
-    }
-
-    function Lf(ff) {
-      if (!If.o(bf, ff)) {
-        var tf = new Error("Cannot find module '" + ff + "'");
-        throw tf.code = "MODULE_NOT_FOUND", tf
-      }
-      return bf[ff]
-    }
-    ef.keys = function() {
-      return Object.keys(bf)
-    }, ef.resolve = Lf, ff.exports = ef, ef.id = 64346
+  64347: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  64352: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  64349: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  64358: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  64358: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  64364: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  64364: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  64369: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  64370: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  64371: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  64378: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  64377: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  64381: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  64383: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  64388: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  64385: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  64393: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  64392: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  64396: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  64400: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  64402: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  64407: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  64409: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  64416: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  64418: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  64422: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  64421: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  64424: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  64423: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  64427: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  64427: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  64432: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  64432: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  64441: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  64440: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  64449: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  64449: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  64458: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  64457: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  64465: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  64461: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
   },
-  64469: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  64464: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   },
-  64477: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
-  },
-  64485: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  64472: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

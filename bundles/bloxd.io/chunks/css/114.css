@@ -30,7 +30,7 @@
 }
 
 .StudioAiAnswerText code {
-  background-color: #303a59;
+  background-color: #2e3a66;
   overflow-wrap: anywhere;
   padding: 0 .2rem
 }
@@ -41,7 +41,7 @@
 
 .StudioAiAnswerText table td,
 .StudioAiAnswerText table th {
-  border: 1px solid #303a59;
+  border: 1px solid #2e3a66;
   padding: .2rem .5rem
 }
 
@@ -73,11 +73,11 @@
 }
 
 .StudioAiAnswerSection-fixFirst h3 svg {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiAnswerSection-tryNext h3 svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiNextChange {
@@ -108,8 +108,8 @@
 }
 
 .StudioAiNextChangeProgress {
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  color: #cfcfcf;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #d2d2d2;
   font-size: .9rem;
   font-weight: 700;
   margin-left: auto;
@@ -137,23 +137,18 @@
   gap: .6rem
 }
 
-.StudioAiNextChangeStep input {
-  accent-color: #1dd06d;
-  cursor: pointer;
-  flex-shrink: 0;
-  height: 1.15rem;
-  margin: .2rem 0 0;
-  width: 1.15rem
+.StudioAiNextChangeStep {
+  --checkbox-colour: #1dd06d
 }
 
-.StudioAiNextChangeStep.StudioAiNextChangeStepDone>label>span {
-  color: #a4a4a4;
+.StudioAiNextChangeStep.StudioAiNextChangeStepDone .StudioAiNextChangeStepText {
+  color: #adadad;
   text-decoration: line-through
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeTarget {
   align-items: baseline;
-  border-top: 1px solid hsla(0, 0%, 95%, .1);
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
   display: flex;
   gap: .6rem;
   margin-top: .5rem;
@@ -173,18 +168,18 @@
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeThen svg {
-  color: #85baff;
+  color: #82b3f5;
   flex-shrink: 0
 }
 
 .StudioAiNextChange .StudioAiNextChangeCode {
-  background-color: #303a59;
+  background-color: #2e3a66;
   margin: .5rem 0
 }
 
 .StudioAiNextChange .StudioAiNextChangeCode .StudioAiTrackLineHeader>span {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: inline-flex;
   gap: .4rem
 }
@@ -201,7 +196,7 @@
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeCodeCheck {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiAnswerText p.StudioAiNextChangeCodeCheck.StudioAiNextChangeCodeAdd {
@@ -209,7 +204,7 @@
 }
 
 .StudioAiNextChangeCode p.StudioAiNextChangeWhere {
-  border-top: 1px dashed hsla(0, 0%, 95%, .1);
+  border-top: 1px dashed hsla(0, 0%, 96%, .1);
   padding-top: .35rem
 }
 
@@ -219,13 +214,13 @@
 }
 
 .StudioAiNextChangeBasis {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   white-space: normal
 }
 
 .StudioAiCheckPlan {
-  border: 1px dashed hsla(0, 0%, 95%, .1);
+  border: 1px dashed hsla(0, 0%, 96%, .1);
   margin-top: .5rem;
   padding: .45rem .75rem
 }
@@ -257,13 +252,13 @@
 }
 
 .StudioAiCheckPlan p.StudioAiCheckPlanUndo {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95em
 }
 
 .StudioAiAnswerText .StudioAiDataFacts {
   background-color: rgba(57, 73, 128, .4);
-  border-left: .3rem solid #85baff;
+  border-left: .3rem solid #82b3f5;
   margin: .6rem 0;
   padding: .45rem .75rem
 }
@@ -277,7 +272,7 @@
 }
 
 .StudioAiAnswerText .StudioAiDataFacts p.StudioAiDataFactsTitle svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiAnswerText .StudioAiDataFacts ul {
@@ -295,17 +290,17 @@
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData {
   background-color: transparent;
-  border-left-color: hsla(0, 0%, 95%, .1);
+  border-left-color: hsla(0, 0%, 96%, .1);
   margin-top: -.3rem
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiAlsoInData p.StudioAiDataFactsTitle svg {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents {
   background-color: transparent;
-  border-left-color: hsla(0, 0%, 95%, .1)
+  border-left-color: hsla(0, 0%, 96%, .1)
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle {
@@ -322,7 +317,7 @@
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents>summary.StudioAiDataFactsTitle svg.StudioAiYourEventsCaret {
@@ -330,7 +325,7 @@
 }
 
 .StudioAiAnswerText .StudioAiDataFacts.StudioAiYourEvents p.StudioAiYourEventsHint {
-  color: #cfcfcf;
+  color: #d2d2d2;
   margin: .2rem 0 0
 }
 
@@ -340,7 +335,7 @@
 
 .StudioAiAnswerText .StudioAiMeasureFirst {
   background-color: rgba(57, 73, 128, .4);
-  border-left: .3rem solid #fcd373;
+  border-left: .3rem solid #ffd572;
   margin: .6rem 0;
   padding: .45rem .75rem
 }
@@ -357,11 +352,11 @@
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstTitle svg {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst p.StudioAiMeasureFirstHint {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst>details>summary {
@@ -379,7 +374,7 @@
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst>details>summary svg.StudioAiMeasureFirstCaret {
-  color: #cfcfcf;
+  color: #d2d2d2;
   transition: transform .15s
 }
 
@@ -392,11 +387,11 @@
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite {
-  border-left-color: #85baff
+  border-left-color: #82b3f5
 }
 
 .StudioAiAnswerText .StudioAiMeasureFirst.StudioAiMeasureFirstInvite p.StudioAiMeasureFirstTitle svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiAnswerText p.StudioAiEffectSize {
@@ -413,18 +408,18 @@
 }
 
 .StudioAiGuessMark {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em;
   font-style: italic
 }
 
 .StudioAiGuessMark svg {
-  color: #fcd373;
+  color: #ffd572;
   margin-right: .3em
 }
 
 .StudioAiBranchNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: block;
   font-size: .9em;
   margin-top: .2rem
@@ -435,7 +430,7 @@
 }
 
 .StudioAiConstantCheck {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: help;
   display: block;
   font-size: .9em;
@@ -447,7 +442,7 @@
 }
 
 .StudioAiConstantCheckDirection svg {
-  color: #fcd373
+  color: #ffd572
 }
 
 .StudioAiNextChangePeek {
@@ -488,8 +483,8 @@
 
 .StudioAiJourneyStep {
   background-color: rgba(57, 73, 128, .4);
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  border-left: .3rem solid #a4a4a4;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  border-left: .3rem solid #adadad;
   display: flex;
   flex-direction: column;
   gap: .4rem;
@@ -502,7 +497,7 @@
 }
 
 .StudioAiJourneyStep:has(>button.StudioAiJourneyStepOpen:focus-visible) {
-  outline: 2px solid #85baff
+  outline: 2px solid #82b3f5
 }
 
 .StudioAiJourneyStep-good {
@@ -510,11 +505,11 @@
 }
 
 .StudioAiJourneyStep-okay {
-  border-left-color: #85baff
+  border-left-color: #82b3f5
 }
 
 .StudioAiJourneyStep-weak {
-  border-left-color: #fcd373
+  border-left-color: #ffd572
 }
 
 .StudioAiJourneyStepOpen {
@@ -558,7 +553,7 @@ button.StudioAiJourneyStepOpen:after {
 }
 
 .StudioAiJourneyStepTypical {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   line-height: 1.35
 }
@@ -598,20 +593,20 @@ button.StudioAiJourneyStepOpen:after {
 }
 
 .StudioAiJourneyVerdict-okay {
-  background-color: rgba(133, 186, 255, .15);
-  color: #85baff
+  background-color: rgba(130, 179, 245, .15);
+  color: #82b3f5
 }
 
 .StudioAiJourneyVerdict-weak {
-  background-color: hsla(42, 96%, 72%, .15);
-  color: #fcd373
+  background-color: rgba(255, 213, 114, .15);
+  color: #ffd572
 }
 
 .StudioAiStatChip {
   align-items: center;
   background-color: rgba(57, 73, 128, .4);
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  color: #85baff;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #82b3f5;
   display: inline-flex;
   flex-wrap: wrap;
   font: inherit;
@@ -630,7 +625,7 @@ button.StudioAiJourneyStepOpen:after {
 }
 
 .StudioAiStatChipName {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em
 }
 
@@ -645,7 +640,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiAnswerSection-trackNext h3 svg {
-  color: #85baff
+  color: #82b3f5
 }
 
 .StudioAiTrackItems>li {
@@ -654,7 +649,7 @@ button.StudioAiStatChip:hover {
 
 .StudioAiTrackLine {
   background-color: rgba(57, 73, 128, .4);
-  border: 1px solid hsla(0, 0%, 95%, .1);
+  border: 1px solid hsla(0, 0%, 96%, .1);
   margin: .3rem 0;
   padding: .5rem .75rem
 }
@@ -687,8 +682,8 @@ button.StudioAiStatChip:hover {
 .StudioAiTrackLineCopy {
   align-items: center;
   background-color: transparent;
-  border: 1px solid hsla(0, 0%, 95%, .1);
-  color: #85baff;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #82b3f5;
   cursor: pointer;
   display: inline-flex;
   flex-shrink: 0;
@@ -707,8 +702,8 @@ button.StudioAiStatChip:hover {
 
 .StudioAiUnknownCodeName {
   cursor: help;
-  -webkit-text-decoration: underline dotted #fcd373;
-  text-decoration: underline dotted #fcd373;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
   text-decoration-thickness: 2px;
   text-underline-offset: .2em
 }
@@ -716,18 +711,18 @@ button.StudioAiStatChip:hover {
 .StudioAiOverstatement,
 .StudioAiUncheckedNumber {
   cursor: help;
-  -webkit-text-decoration: underline dotted #fcd373;
-  text-decoration: underline dotted #fcd373;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
   text-decoration-thickness: 1px;
   text-underline-offset: .2em
 }
 
 .StudioAiConstantNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: help;
   font-size: .9em;
-  -webkit-text-decoration: underline dotted #cfcfcf;
-  text-decoration: underline dotted #cfcfcf;
+  -webkit-text-decoration: underline dotted #d2d2d2;
+  text-decoration: underline dotted #d2d2d2;
   text-underline-offset: .2em;
   white-space: nowrap
 }
@@ -739,15 +734,15 @@ button.StudioAiStatChip:hover {
 
 .StudioAiUnknownItem {
   cursor: help;
-  -webkit-text-decoration: underline dotted #fcd373;
-  text-decoration: underline dotted #fcd373;
+  -webkit-text-decoration: underline dotted #ffd572;
+  text-decoration: underline dotted #ffd572;
   text-decoration-thickness: 2px;
   text-underline-offset: .2em
 }
 
 .StudioAiAnswerText p.StudioAiLeftOut,
 .StudioAiAnswerText p.StudioAiNumbersChecked {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   margin-top: .8rem
 }
@@ -759,13 +754,13 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiNextChange .StudioAiSetupLines {
-  background-color: #303a59;
+  background-color: #2e3a66;
   border-left: 3px solid #1dd06d;
   margin: .5rem 0
 }
 
 .StudioAiNextChange .StudioAiSetupLines .StudioAiTrackLineHeader {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .StudioAiNextChange .StudioAiSetupLines pre+.StudioAiTrackLineHeader {
@@ -773,19 +768,19 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiCodeInPlace {
-  border-top: 1px dashed hsla(0, 0%, 95%, .1);
+  border-top: 1px dashed hsla(0, 0%, 96%, .1);
   font-size: .95em;
   margin: .4rem 0 0;
   padding-top: .35rem
 }
 
 .StudioAiCodeInPlace summary {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer
 }
 
 .StudioAiCodeInPlace pre {
-  background-color: #1a1f2e;
+  background-color: #171d33;
   padding: .3rem 0
 }
 
@@ -794,7 +789,7 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiCodeInPlaceGutter {
-  color: #a4a4a4;
+  color: #adadad;
   flex: 0 0 3.2em;
   padding-right: .6em;
   text-align: right;
@@ -818,15 +813,15 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiCodeInPlaceMore {
-  color: #a4a4a4;
+  color: #adadad;
   font-style: italic;
   -webkit-user-select: none;
   user-select: none
 }
 
 .StudioAiCodeInPlaceRemoved {
-  background-color: hsla(5, 100%, 75%, .1);
-  color: #ff8a80
+  background-color: hsla(0, 79%, 77%, .1);
+  color: #f39898
 }
 
 .StudioAiCodeInPlaceRemoved .StudioAiCodeInPlaceText {
@@ -836,18 +831,18 @@ button.StudioAiStatChip:hover {
 .StudioAiAlreadyGiven,
 .StudioAiMissingCommand,
 .StudioAiSetupInline {
-  color: #fcd373;
+  color: #ffd572;
   font-size: .9em;
   overflow-wrap: anywhere
 }
 
 .StudioAiSetupInline {
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: block
 }
 
 .StudioAiInventedName {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9em;
   overflow-wrap: anywhere
 }
@@ -858,7 +853,7 @@ button.StudioAiStatChip:hover {
 
 .StudioAiKidMore>summary {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   display: inline-flex;
   font-weight: 700;
@@ -879,11 +874,11 @@ button.StudioAiStatChip:hover {
 }
 
 .StudioAiBumpNote {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: help;
   font-size: .9em;
-  -webkit-text-decoration: underline dotted #cfcfcf;
-  text-decoration: underline dotted #cfcfcf;
+  -webkit-text-decoration: underline dotted #d2d2d2;
+  text-decoration: underline dotted #d2d2d2;
   text-underline-offset: .2em
 }
 
@@ -951,54 +946,14 @@ button.StudioAiStatChip:hover {
   gap: .5rem
 }
 
-.WorldCodeAiSettingSwitch input {
-  appearance: none;
-  background-color: rgb(var(--wcai-panel-border));
-  border: 1px solid rgb(var(--wcai-panel-muted));
-  border-radius: 0;
-  cursor: pointer;
-  flex: none;
-  height: 1.2em;
-  margin: .1rem 0 0;
-  position: relative;
-  transition: background-color .15s;
-  width: 2.2em
-}
-
-.WorldCodeAiSettingSwitch input:before {
-  background-color: rgb(var(--wcai-switch-knob));
-  content: "";
-  height: calc(.9em - 2px);
-  left: .15em;
-  position: absolute;
-  top: .15em;
-  transition: transform .15s;
-  width: calc(.9em - 2px)
-}
-
-.WorldCodeAiSettingSwitch input:checked {
-  background-color: rgb(var(--wcai-accent));
-  border-color: rgb(var(--wcai-accent))
-}
-
-.WorldCodeAiSettingSwitch input:checked:before {
-  transform: translateX(1em)
-}
-
-.WorldCodeAiSettingSwitch input:focus-visible {
-  outline: 2px solid rgb(var(--wcai-accent));
-  outline-offset: 2px
-}
-
-.WorldCodeAiSettingSwitch>span {
+.WorldCodeAiModelList,
+.WorldCodeAiSettingSwitch .WorldCodeAiSettingSwitchText {
   display: flex;
   flex-direction: column
 }
 
 .WorldCodeAiModelList {
   align-self: stretch;
-  display: flex;
-  flex-direction: column;
   gap: .4rem
 }
 
@@ -1670,6 +1625,11 @@ select.WorldCodeAiAddKeyInput {
   --wcai-diff-bg: 17, 17, 27;
   --wcai-on-accent: 17, 17, 27;
   --wcai-switch-knob: 205, 214, 244;
+  --checkbox-colour: rgb(var(--wcai-accent));
+  --switch-track: rgb(var(--wcai-panel-border));
+  --switch-edge: rgb(var(--wcai-outline));
+  --switch-knob: rgb(var(--wcai-switch-knob));
+  --switch-knob-on: rgb(var(--wcai-switch-knob));
   background-color: rgb(var(--wcai-panel-bg));
   color: rgb(var(--wcai-panel-text));
   display: flex;
@@ -2042,12 +2002,12 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiStop {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   color: #fff;
   margin-left: auto;
   padding: .4em .8em;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   transition: transform .2s
 }
 
@@ -2058,30 +2018,30 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiStop .svg-inline--fa path:only-of-type,
 .WorldCodeAiStop.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
+  stroke: #2e3a66;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
 }
 
 .WorldCodeAiStop {
-  background-color: #e34f4f;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #fc6464, inset 0 -.21em 0 #cc1414
+  background-color: #e94646;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ee6f6f, inset 0 -.21em 0 #d02c2c
 }
 
 @media(hover:hover) {
   .WorldCodeAiStop:hover {
-    background-color: #fc6464
+    background-color: #ee6f6f
   }
 }
 
 .WorldCodeAiStop.pad-focused {
-  background-color: #fc6464
+  background-color: #ee6f6f
 }
 
 @media(hover:none) {
   .WorldCodeAiStop:active {
-    background-color: #fc6464
+    background-color: #ee6f6f
   }
 }
 
@@ -2113,7 +2073,7 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiStop:disabled {
   background-color: #a4a4a4;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #cfcfcf, inset 0 -.21em 0 #838383;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
   cursor: default;
   filter: none;
   opacity: .6;
@@ -2216,13 +2176,6 @@ select.WorldCodeAiAddKeyInput {
   display: flex;
   gap: .5rem;
   min-height: 2.2rem
-}
-
-.WorldCodeAiHunks input {
-  accent-color: rgb(var(--wcai-accent));
-  flex: none;
-  height: 1.2rem;
-  width: 1.2rem
 }
 
 .WorldCodeAiHunks .WorldCodeAiHunkDetail {
@@ -2460,11 +2413,11 @@ select.WorldCodeAiAddKeyInput {
 .WorldCodeAiChip,
 .WorldCodeAiLinkButton,
 .WorldCodeAiSecondaryButton {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   color: #fff;
   padding: .4em .8em;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   transition: transform .2s
 }
 
@@ -2483,7 +2436,7 @@ select.WorldCodeAiAddKeyInput {
 .WorldCodeAiLinkButton.svg-inline--fa path:only-of-type,
 .WorldCodeAiSecondaryButton .svg-inline--fa path:only-of-type,
 .WorldCodeAiSecondaryButton.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
+  stroke: #2e3a66;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -2493,7 +2446,7 @@ select.WorldCodeAiAddKeyInput {
 .WorldCodeAiLinkButton,
 .WorldCodeAiSecondaryButton {
   background-color: #2e80ee;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #4f94f1, inset 0 -.21em 0 #2671d7
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #5899f1, inset 0 -.21em 0 #2973d6
 }
 
 @media(hover:hover) {
@@ -2501,14 +2454,14 @@ select.WorldCodeAiAddKeyInput {
   .WorldCodeAiChip:hover,
   .WorldCodeAiLinkButton:hover,
   .WorldCodeAiSecondaryButton:hover {
-    background-color: #4f94f1
+    background-color: #5899f1
   }
 }
 
 .WorldCodeAiChip.pad-focused,
 .WorldCodeAiLinkButton.pad-focused,
 .WorldCodeAiSecondaryButton.pad-focused {
-  background-color: #4f94f1
+  background-color: #5899f1
 }
 
 @media(hover:none) {
@@ -2516,7 +2469,7 @@ select.WorldCodeAiAddKeyInput {
   .WorldCodeAiChip:active,
   .WorldCodeAiLinkButton:active,
   .WorldCodeAiSecondaryButton:active {
-    background-color: #4f94f1
+    background-color: #5899f1
   }
 }
 
@@ -2562,7 +2515,7 @@ select.WorldCodeAiAddKeyInput {
 .WorldCodeAiLinkButton:disabled,
 .WorldCodeAiSecondaryButton:disabled {
   background-color: #a4a4a4;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #cfcfcf, inset 0 -.21em 0 #838383;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
   cursor: default;
   filter: none;
   opacity: .6;
@@ -2570,11 +2523,11 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiPrimaryButton {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   color: #fff;
   padding: .4em .8em;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   transition: transform .2s
 }
 
@@ -2585,7 +2538,7 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiPrimaryButton .svg-inline--fa path:only-of-type,
 .WorldCodeAiPrimaryButton.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
+  stroke: #2e3a66;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -2593,22 +2546,22 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiPrimaryButton {
   background-color: #ffb914;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #fcd373, inset 0 -.21em 0 #b6830e
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ffce5b, inset 0 -.21em 0 #b3820e
 }
 
 @media(hover:hover) {
   .WorldCodeAiPrimaryButton:hover {
-    background-color: #fcd373
+    background-color: #ffce5b
   }
 }
 
 .WorldCodeAiPrimaryButton.pad-focused {
-  background-color: #fcd373
+  background-color: #ffce5b
 }
 
 @media(hover:none) {
   .WorldCodeAiPrimaryButton:active {
-    background-color: #fcd373
+    background-color: #ffce5b
   }
 }
 
@@ -2640,7 +2593,7 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiPrimaryButton:disabled {
   background-color: #a4a4a4;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #cfcfcf, inset 0 -.21em 0 #838383;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
   cursor: default;
   filter: none;
   opacity: .6;
@@ -2649,22 +2602,22 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active {
   background-color: #ffb914;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #fcd373, inset 0 -.21em 0 #b6830e
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #ffce5b, inset 0 -.21em 0 #b3820e
 }
 
 @media(hover:hover) {
   .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active:hover {
-    background-color: #fcd373
+    background-color: #ffce5b
   }
 }
 
 .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active.pad-focused {
-  background-color: #fcd373
+  background-color: #ffce5b
 }
 
 @media(hover:none) {
   .WorldCodeAiLinkButton.WorldCodeAiLinkButton-active:active {
-    background-color: #fcd373
+    background-color: #ffce5b
   }
 }
 
@@ -2887,11 +2840,11 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   color: #fff;
   padding: .4em .8em;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   transition: transform .2s
 }
 
@@ -2902,7 +2855,7 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiLimit .WorldCodeAiModelChip .svg-inline--fa path:only-of-type,
 .WorldCodeAiLimit .WorldCodeAiModelChip.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
+  stroke: #2e3a66;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -2910,22 +2863,22 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiLimit .WorldCodeAiModelChip {
   background-color: #2e80ee;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #4f94f1, inset 0 -.21em 0 #2671d7
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #5899f1, inset 0 -.21em 0 #2973d6
 }
 
 @media(hover:hover) {
   .WorldCodeAiLimit .WorldCodeAiModelChip:hover {
-    background-color: #4f94f1
+    background-color: #5899f1
   }
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip.pad-focused {
-  background-color: #4f94f1
+  background-color: #5899f1
 }
 
 @media(hover:none) {
   .WorldCodeAiLimit .WorldCodeAiModelChip:active {
-    background-color: #4f94f1
+    background-color: #5899f1
   }
 }
 
@@ -2957,7 +2910,7 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiLimit .WorldCodeAiModelChip:disabled {
   background-color: #a4a4a4;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #cfcfcf, inset 0 -.21em 0 #838383;
+  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), inset 0 .21em 0 #d2d2d2, inset 0 -.21em 0 #838383;
   cursor: default;
   filter: none;
   opacity: .6;
@@ -2970,7 +2923,7 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip.Open {
-  background-color: #4f94f1
+  background-color: #5899f1
 }
 
 .WorldCodeAiLimit .WorldCodeAiModelChip .WorldCodeAiModelChipCaret {
@@ -2979,10 +2932,6 @@ select.WorldCodeAiAddKeyInput {
 
 .WorldCodeAiAsk {
   align-items: stretch;
-  background-color: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   display: flex;
   flex: 1 1;
   min-width: 0
@@ -3003,7 +2952,7 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiAsk .WorldCodeAiAskInput::placeholder {
-  color: #838383
+  color: #949494
 }
 
 @media(max-height:520px) {
@@ -3013,7 +2962,6 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .WorldCodeAiAsk .WorldCodeAiSend {
-  box-shadow: none;
   flex-shrink: 0;
   font-size: 1.4rem
 }
@@ -3302,12 +3250,6 @@ select.WorldCodeAiAddKeyInput {
   min-height: 2.5rem
 }
 
-.WorldCodeAiSettings .WorldCodeAiSwitch input {
-  accent-color: rgb(var(--wcai-accent));
-  height: 1.4rem;
-  width: 1.4rem
-}
-
 [data-asks-ai]:after {
   content: " ✨";
   font-size: .85em
@@ -3385,8 +3327,8 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiAsk {
-  background-color: #fafafa;
-  border-color: rgb(var(--wcai-outline))
+  --boxEdgeColour: rgb(var(--wcai-outline));
+  background-color: #fafafa
 }
 
 .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiAsk .WorldCodeAiAskInput {
@@ -3408,7 +3350,7 @@ select.WorldCodeAiAddKeyInput {
 }
 
 .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiModelMenu {
-  box-shadow: 0 .3rem 1.2rem rgba(34, 40, 59, .25)
+  box-shadow: 0 .3rem 1.2rem rgba(29, 37, 64, .25)
 }
 
 .CodeEditorLight .WorldCodeAiPanel .WorldCodeAiHistory .WorldCodeAiSnapshotCompare:after {

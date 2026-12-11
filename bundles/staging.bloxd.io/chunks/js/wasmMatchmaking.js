@@ -1,21 +1,23 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  40803: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      InGameUi: () => ef.c,
-      LobbyLeaderboard: () => Lf.d,
-      loadCharacterCustomisationUI: () => bf.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => bf.loadCharacterPreview,
-      loadGameAheadOfCode: () => bf.loadGameAheadOfCode,
-      matchmakeAndPlay: () => bf.matchmakeAndPlay,
-      matchmakeForAhead: () => bf.matchmakeForAhead,
-      setUpGame: () => bf.setUpGame
+  40999: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      InGameUi: () => rx.d,
+      JoinWaitPrewarm: () => vx.e,
+      LobbyLeaderboard: () => Bx.d,
+      loadCharacterCustomisationUI: () => Kx.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => Kx.loadCharacterPreview,
+      loadGameAheadOfCode: () => Kx.loadGameAheadOfCode,
+      matchmakeAndPlay: () => Kx.matchmakeAndPlay,
+      matchmakeForAhead: () => Kx.matchmakeForAhead,
+      setUpGame: () => Kx.setUpGame
     });
-    var bf = If(40250),
-      ef = If(40305),
-      Lf = If(40795)
+    var Kx = Hx(40429),
+      rx = Hx(40488),
+      vx = Hx(40996),
+      Bx = Hx(40985)
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

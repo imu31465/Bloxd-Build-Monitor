@@ -1,459 +1,199 @@
 export const id = 252;
 export const ids = [252];
 export const modules = {
-  37375: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Lf
+  37228: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      RENDERER_STORAGE_KEY: () => fx,
+      checkShaderPackPreset: () => Zx,
+      parseHarnessParams: () => Tx,
+      parseShaderPack: () => Yx,
+      sceneWithWorldParams: () => Gx
     });
-    var bf = If(6279),
-      ef = If(6282);
+    const Kx = 72e4,
+      rx = {
+        dawn: 675,
+        sunrise: 697.5,
+        day: 0,
+        midday: 195,
+        afternoon: 195,
+        evening: 390,
+        sunset: 412.5,
+        dusk: 390,
+        night: 435,
+        midnight: 555
+      };
 
-    function Lf(ff) {
-      let {
-        children: tf,
-        showing: If,
-        globallyUniqueKey: Lf,
-        alwaysMountChildren: nf = !1,
-        doGameplayStartStopOnShow: Ef = !0,
-        keepsMovement: af = !1
-      } = ff;
-      return (0, ef.d)(!0, If, Lf, af), (0, bf.b)(Ef, If), If || nf ? tf : null
-    }
-  },
-  37571: (ff, tf, If) => {
-    If.d(tf, {
-      D: () => zf,
-      G: () => lf,
-      e: () => Uf,
-      g: () => wf,
-      k: () => of,
-      l: () => Cf,
-      m: () => af,
-      n: () => df,
-      q: () => sf,
-      r: () => Df,
-      s: () => Jf,
-      v: () => rf,
-      z: () => Tf
-    });
-    var bf = If(77),
-      ef = If(4531),
-      Lf = If(4089),
-      nf = If(28),
-      Ef = If(5975);
-    const af = 8,
-      df = "InGameHeaderContainer",
-      sf = "TopRightElements",
-      Df = "TopRightAlerts";
-
-    function zf(ff) {
-      const [tf] = (0, ef.b)(), [If, Lf] = (0, bf.useState)(!1);
-      return (0, bf.useLayoutEffect)((() => {
-        if (!ff) return;
-        const tf = document.querySelector(`.${df}`),
-          If = document.querySelector(`.${sf}`),
-          bf = () => {
-            const bf = ff.getBoundingClientRect(),
-              ef = tf ? tf.getBoundingClientRect().right : 0,
-              nf = If ? If.getBoundingClientRect().left : window.innerWidth,
-              Ef = bf.left < ef + af,
-              df = bf.right > nf - af;
-            Lf(Ef || df)
-          };
-        bf();
-        const ef = new ResizeObserver(bf);
-        return ef.observe(ff), tf && ef.observe(tf), If && ef.observe(If), () => {
-          ef.disconnect()
-        }
-      }), [ff, tf]), If
-    }
-    const uf = `.InGameUi .${df}`,
-      Xf = [uf, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      of = `.InGameUi .${sf}`,
-      Cf = `${of} .${Ef.d}`,
-      wf = "cornerPushed",
-      Uf = 1e3;
-
-    function Jf(ff, tf, If) {
-      for (const bf of If) tf.includes(bf) || ff.observe(bf);
-      for (const bf of tf) If.includes(bf) || ff.unobserve(bf);
-      return If
+    function vx(xx) {
+      if (null === xx) return null;
+      const Ex = xx.trim().toLowerCase();
+      if (Object.hasOwn(rx, Ex)) return rx[Ex];
+      const Hx = Number(Ex);
+      if ("" === Ex || !Number.isFinite(Hx)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(rx).join(", ")}, got "${xx}"`);
+      const vx = Kx / 1e3;
+      return (Hx % vx + vx) % vx
     }
 
-    function rf(ff, tf) {
-      return Of(ff).some((ff => kf(ff, tf)))
+    function Bx(xx) {
+      const Ex = xx.get("skyTimePerFrame");
+      if (null === Ex) return null;
+      const Hx = Number(Ex);
+      if ("" === Ex || !Number.isFinite(Hx) || Hx <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${Ex}"`);
+      if (!xx.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (xx.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return Hx
+    }
+    var ox = Hx(5277);
+    const fx = "bloxdRenderer";
+
+    function cx(xx) {
+      return "babylon" !== xx
     }
 
-    function Tf(ff, tf) {
-      return Of(ff).some((ff => {
-        var If;
-        return ff.getBoundingClientRect().bottom > tf.top && 0 !== (null === (If = ff.closest(`.${Ef.g}-exit`)) || void 0 === If ? void 0 : If.getBoundingClientRect().height) && kf(ff, tf)
-      }))
-    }
-
-    function Of(ff) {
-      return Array.from(ff.querySelectorAll(`:scope > .${Ef.g} .NotificationToast`))
-    }
-
-    function kf(ff, tf) {
-      const If = ff.getBoundingClientRect(),
-        bf = new DOMMatrixReadOnly(getComputedStyle(ff).transform).m41;
-      return If.width > 0 && tf.left < If.right - bf + af && tf.right > If.left - bf - af
-    }
-    const Kf = {
-      top: null,
-      bottom: null,
-      belowToasts: null
-    };
-
-    function lf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ff,
-        If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        ef = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Ef, df] = (0, bf.useState)(Kf), sf = (0, bf.useRef)(null);
-      return (0, bf.useLayoutEffect)((() => {
-        if (!ff) return;
-        const bf = new ResizeObserver((() => {
-          Of()
-        }));
-        bf.observe(ff), tf && tf !== ff && bf.observe(tf);
-        let Ef = [],
-          zf = null;
-
-        function wf(ff, tf, If) {
-          df((bf => bf.top === ff && bf.bottom === tf && bf.belowToasts === If ? bf : {
-            top: ff,
-            bottom: tf,
-            belowToasts: If
-          }))
-        }
-
-        function Tf(ff) {
-          var If, bf;
-          const ef = null !== (If = null === tf || void 0 === tf || null === (bf = tf.offsetParent) || void 0 === bf ? void 0 : bf.getBoundingClientRect().top) && void 0 !== If ? If : 0;
-          return Math.ceil(ff + af / 2) - Math.round(ef)
-        }
-
-        function Of() {
-          var tf;
-          const Lf = ff.getBoundingClientRect(),
-            nf = Math.ceil(Lf.bottom),
-            df = function() {
-              var ff, tf;
-              const If = Xf.map((ff => document.querySelector(ff))).filter((ff => null !== ff));
-              zf = ef ? document.querySelector(Cf) : null;
-              const Lf = null === (ff = zf) || void 0 === ff ? void 0 : ff.closest(of),
-                nf = null === (tf = zf) || void 0 === tf ? void 0 : tf.closest(`.${Df}`);
-              return Ef = Jf(bf, Ef, zf && Lf && nf ? [...If, zf, Lf, nf] : If), If
-            }(),
-            sf = function(ff) {
-              if (!zf) return null;
-              const tf = zf.getBoundingClientRect();
-              return tf.height <= 0 ? null : rf(zf, ff) ? Tf(tf.bottom) : null
-            }(Lf),
-            Uf = df.filter((ff => {
-              const tf = ff.getBoundingClientRect();
-              return tf.width > 0 && tf.height > 0 && Lf.left < tf.right + af && Lf.right > tf.left - af
-            }));
-          if (0 === Uf.length && !If) return void wf(null, nf, sf);
-          const Of = df.find((ff => ff.matches(uf)));
-          wf(Tf(Math.max(null !== (tf = null === Of || void 0 === Of ? void 0 : Of.getBoundingClientRect().bottom) && void 0 !== tf ? tf : 0, ...Uf.map((ff => ff.getBoundingClientRect().bottom)))), nf, sf)
-        }
-        sf.current = Of;
-        const kf = setInterval(Of, Uf);
-        Of(), window.addEventListener("resize", Of);
-        const Kf = (0, nf.g)(Lf.i, Of);
-        return () => {
-          sf.current = null, bf.disconnect(), clearInterval(kf), window.removeEventListener("resize", Of), Kf()
-        }
-      }), [ff, tf, If, ef]), (0, bf.useLayoutEffect)((() => {
-        var ff;
-        null === (ff = sf.current) || void 0 === ff || ff.call(sf)
-      }), [Ef.top, Ef.belowToasts]), Ef
-    }
-  },
-  64523: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Lf
-    });
-    var bf = If(77),
-      ef = If(1474);
-    const Lf = (0, bf.memo)((function(ff) {
-      let {
-        controller: tf
-      } = ff;
-      return (0, ef.jsxs)("div", {
-        className: "DamageFeedback",
-        ref: tf.bindElement,
-        children: [(0, ef.jsx)("div", {
-          className: "DamageFeedbackLow",
-          children: (0, ef.jsx)("div", {
-            className: "DamageFeedbackShade"
-          })
-        }), (0, ef.jsx)("div", {
-          className: "DamageFeedbackArcs"
-        })]
-      })
-    }))
-  },
-  64515: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => af
-    });
-    var bf = If(3959),
-      ef = If(28);
-    const Lf = "DamageFeedbackArcsShown",
-      nf = .45,
-      Ef = .2;
-    class af {
-      constructor(ff, tf) {
-        let {
-          arcs: If = !0,
-          edgeGlow: bf = !0,
-          lowHealthShade: Lf = !0,
-          enabled: nf = !0
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = ff, this.localPlayerId = tf, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, this.maxHealth = null, this.Ie = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = ff => {
-          var tf, If;
-          this.clearHits(), this.root = ff, this.lowLayer = null !== (tf = null === ff || void 0 === ff ? void 0 : ff.querySelector(".DamageFeedbackLow")) && void 0 !== tf ? tf : null, this.arcLayer = null !== (If = null === ff || void 0 === ff ? void 0 : ff.querySelector(".DamageFeedbackArcs")) && void 0 !== If ? If : null, this.showRoot(), this.drawLow()
-        }, this.parts = {
-          arcs: If,
-          edgeGlow: bf,
-          lowHealthShade: Lf
-        }, this.enabled = nf, this.token = ef.f.subscribe("damagedByOtherPlayer", (ff => {
-          let {
-            direction: tf,
-            fe: If
-          } = ff;
-          this.onHurt(tf, If)
-        })), this.syncHealth(), this.showCustomDamage()
-      }
-      XT(ff) {
-        ff !== this.enabled && (this.enabled = ff, this.showCustomDamage(), ff || this.clearHits(), this.showRoot())
-      }
-      frame(ff) {
-        this.syncHealth(), this.cameraHeading = ff;
-        for (const tf of this.arcs) this.drawArcAngle(tf)
-      }
-      dispose() {
-        ef.f.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(Lf)
-      }
-      showCustomDamage() {
-        document.body.classList.toggle(Lf, this.enabled && this.parts.arcs)
-      }
-      showRoot() {
-        this.root && (this.root.style.display = this.enabled ? "" : "none")
-      }
-      syncHealth() {
-        var ff;
-        const tf = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          If = null !== (ff = null === tf || void 0 === tf ? void 0 : tf.watchingId) && void 0 !== ff ? ff : null;
-        If !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, this.clearHits()), this.readWatching = If);
-        const ef = (0, bf.i)(tf, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          Lf = (0, bf.i)(tf, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          nf = (0, bf.i)(tf, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(ef, this.readHealth) && Object.is(Lf, this.readShield) && Object.is(nf, this.readMaxHealth)) return;
-        if (this.readHealth = ef, this.readShield = Lf, this.readMaxHealth = nf, null === ef || void 0 === ef || !nf) return this.lastHealthPool = null, this.maxHealth = null, this.Ie = 1, this.dead = !1, void this.drawLow();
-        const Ef = ef + (null !== Lf && void 0 !== Lf ? Lf : 0);
-        if (null !== this.lastHealthPool && Ef < this.lastHealthPool) {
-          const ff = performance.now(),
-            tf = (this.lastHealthPool - Ef) / nf;
-          this.lastDrop = ff - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + tf,
-            at: this.lastDrop.at
-          } : {
-            frac: tf,
-            at: ff
+    function Tx(xx) {
+      var Ex, Hx, Kx, rx, ox, Tx;
+      const Zx = new URLSearchParams(xx);
+      if (Zx.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const jx = Zx.get("renderer"),
+        Sx = null !== jx && void 0 !== jx ? jx : "babylon";
+      if ("babylon" !== Sx && "lite" !== Sx) throw new Error(`Unknown renderer "${Sx}" - use babylon or lite`);
+      const dx = null !== (Ex = Zx.get("backend")) && void 0 !== Ex ? Ex : cx(Sx) ? "webgpu" : "webgl";
+      if ("webgl" !== dx && "webgpu" !== dx) throw new Error(`Unknown backend "${dx}" - use webgl or webgpu`);
+      if (cx(Sx) && "webgpu" !== dx) throw new Error(`renderer=${Sx} is WebGPU only: drop backend=${dx} or use backend=webgpu`);
+      if ("babylon" === Sx && "webgl" !== dx) throw new Error(`Babylon draws only on WebGL: drop backend=${dx}, or use renderer=lite for WebGPU`);
+      const Gx = {};
+      for (const [vx, Bx] of Zx)
+        if (vx.startsWith("ls.")) {
+          if (vx.slice(3) === fx) throw new Error(`ls.${fx} is not allowed: use renderer=babylon|lite`);
+          try {
+            Gx[vx.slice(3)] = JSON.parse(Bx)
+          } catch {
+            Gx[vx.slice(3)] = Bx
           }
-        }
-        this.dead = ef <= 0, this.dead && this.clearHits(), this.lastHealthPool = Ef, this.maxHealth = nf, this.Ie = ef > 0 ? ef / nf : 1, this.drawLow()
-      }
-      onHurt(ff, tf) {
-        if (this.syncHealth(), this.dead || !this.enabled) return;
-        const If = Math.min(1, this.takeDamageFrac(tf) / .3);
-        null !== ff && this.parts.arcs && this.showArc(ff, If), this.parts.edgeGlow && this.flashEdge(null === ff ? null : ff - this.cameraHeading, .4 + .6 * If)
-      }
-      takeDamageFrac(ff) {
-        if (void 0 !== ff && this.maxHealth) return ff / this.maxHealth;
-        if (performance.now() - this.lastDrop.at >= 300) return .12;
-        const {
-          frac: tf
-        } = this.lastDrop;
-        return this.lastDrop = {
-          frac: 0,
-          at: -1 / 0
-        }, tf
-      }
-      drawLow() {
-        if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const ff = sf((nf - this.Ie) / .25),
-          tf = sf((Ef - this.Ie) / .15000000000000002),
-          If = this.Ie < nf;
-        this.lowLayer.classList.toggle("Active", If), this.lowLayer.classList.toggle("Critical", this.Ie < Ef), this.lowLayer.style.opacity = String(If ? .55 + .3 * ff + .15 * tf : 0)
-      }
-      showArc(ff, tf) {
-        var If, bf;
-        if (!this.arcLayer) return;
-        let ef = this.arcs.find((tf => df(tf.direction, ff) < .6));
-        if (!ef) {
-          const tf = document.createElement("div");
-          tf.className = "DamageFeedbackArc", tf.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(tf), ef = {
-            element: tf,
-            direction: ff,
-            drawnAngle: null,
-            fade: null,
-            pop: null
-          }, this.arcs.push(ef)
-        }
-        ef.direction = ff, this.drawArcAngle(ef);
-        const Lf = ef.fade ? Number(getComputedStyle(ef.element).opacity) : 0;
-        null === (If = ef.fade) || void 0 === If || If.cancel(), null === (bf = ef.pop) || void 0 === bf || bf.cancel(), ef.element.style.opacity = "1";
-        const nf = ef.element.animate([{
-          opacity: Lf
-        }, {
-          opacity: 1
-        }], 144);
-        ef.fade = nf, ef.pop = ef.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * tf
-        }, {
-          scale: 1
-        }], {
-          duration: 160,
-          easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
-        });
-        const Ef = ef;
-        nf.onfinish = () => {
-          if (Ef.fade !== nf) return;
-          const ff = Ef.element.animate([{
-            opacity: 1
-          }, {
-            opacity: 0
-          }], {
-            delay: 936,
-            duration: 864,
-            easing: "cubic-bezier(0.4, 0, 0.7, 1)",
-            fill: "forwards"
-          });
-          ff.startTime = nf.startTime, Ef.fade = ff, ff.onfinish = () => {
-            Ef.fade === ff && (Ef.element.remove(), Df(this.arcs, Ef))
-          }
-        }
-      }
-      drawArcAngle(ff) {
-        const tf = ff.direction - this.cameraHeading;
-        (null === ff.drawnAngle || Math.abs(tf - ff.drawnAngle) > .005) && (ff.drawnAngle = tf, ff.element.style.rotate = `${tf}rad`)
-      }
-      flashEdge(ff, tf) {
-        var If, bf, ef;
-        if (!this.root) return;
-        let Lf = this.flashes.find((tf => null === tf.angle || null === ff ? tf.angle === ff : df(tf.angle, ff) < .5));
-        if (!Lf) {
-          const tf = document.createElement("div");
-          tf.className = "DamageFeedbackFlash";
-          const If = tf.appendChild(document.createElement("div"));
-          If.className = "DamageFeedbackFlashGlow", this.root.insertBefore(tf, this.arcLayer), Lf = {
-            element: tf,
-            glow: If,
-            angle: ff,
-            level: 0,
-            animation: null
-          }, this.flashes.push(Lf)
-        }
-        const nf = null === (If = Lf.animation) || void 0 === If || null === (bf = If.effect) || void 0 === bf ? void 0 : bf.getComputedTiming().progress,
-          Ef = null === nf || void 0 === nf ? 0 : Lf.level * (1 - nf);
-        Lf.level = Math.min(1, Math.max(tf, Ef + .6 * tf)), Lf.angle = ff;
-        const {
-          x: af,
-          y: sf,
-          rx: zf,
-          ry: uf
-        } = function(ff, tf) {
-          const If = window.innerWidth,
-            bf = window.innerHeight;
-          if (null === ff) return {
-            x: If / 2,
-            y: bf / 2,
-            rx: 0,
-            ry: 0
-          };
-          const ef = Math.sin(ff),
-            Lf = -Math.cos(ff),
-            nf = If / 2 / Math.max(1e-6, Math.abs(ef)),
-            Ef = bf / 2 / Math.max(1e-6, Math.abs(Lf)),
-            af = Math.min(nf, Ef),
-            df = Math.round(If / 2 + ef * af),
-            sf = Math.round(bf / 2 + Lf * af),
-            Df = bf / 100 * (.85 + .25 * tf),
-            zf = nf <= Ef,
-            uf = Math.round((zf ? 30 : 74) * Df),
-            Xf = Math.round((zf ? 58 : 26) * Df);
-          return {
-            x: df,
-            y: sf,
-            rx: uf,
-            ry: Xf
-          }
-        }(ff, Lf.level), {
-          style: Xf
-        } = Lf.glow;
-        Lf.glow.classList.toggle("Everywhere", null === ff), Xf.setProperty("--glowX", `${af}px`), Xf.setProperty("--glowY", `${sf}px`), Xf.setProperty("--glowRx", `${zf}px`), Xf.setProperty("--glowRy", `${uf}px`), Lf.element.style.transformOrigin = `${af}px ${sf}px`, null === (ef = Lf.animation) || void 0 === ef || ef.cancel();
-        const of = Lf.element.animate([{
-          opacity: 0,
-          scale: .82,
-          easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
-        }, {
-          opacity: Lf.level,
-          scale: 1,
-          offset: .12,
-          easing: "linear"
-        }, {
-          opacity: .8 * Lf.level,
-          offset: .38,
-          easing: "cubic-bezier(0.4, 0, 0.7, 1)"
-        }, {
-          opacity: 0,
-          scale: .92
-        }], {
-          duration: 520 + 180 * Lf.level
-        });
-        Lf.animation = of;
-        const Cf = Lf;
-        of.onfinish = () => {
-          Cf.animation === of && (Cf.element.remove(), Df(this.flashes, Cf))
-        }
-      }
-      clearHits() {
-        for (const bf of this.arcs) {
-          var ff, tf;
-          null === (ff = bf.fade) || void 0 === ff || ff.cancel(), bf.fade = null, null === (tf = bf.pop) || void 0 === tf || tf.cancel(), bf.element.remove()
-        }
-        this.arcs.length = 0;
-        for (const bf of this.flashes) {
-          var If;
-          null === (If = bf.animation) || void 0 === If || If.cancel(), bf.element.remove()
-        }
-        this.flashes.length = 0
+        } return {
+        xx: null !== (Hx = Zx.get("xx")) && void 0 !== Hx ? Hx : "smoke",
+        backend: dx,
+        renderer: Sx,
+        width: ux(Zx.get("w")),
+        height: ux(Zx.get("h")),
+        Vk: tx(Zx.get("aa")),
+        freeRun: null !== (Kx = tx(Zx.get("freeRun"))) && void 0 !== Kx && Kx,
+        rigOverlay: null !== (rx = tx(Zx.get("rigOverlay"))) && void 0 !== rx && rx,
+        meshWorkers: null !== (ox = ux(Zx.get("meshWorkers"))) && void 0 !== ox ? ox : 1,
+        worldSeed: Zx.get("worldSeed"),
+        worldCenter: ax(Zx.get("worldCenter")),
+        worldDistance: Rx(Zx.get("worldDistance")),
+        storageOverrides: Gx,
+        qh: Yx(Zx),
+        packSeconds: hx(Zx, "packSeconds", Sx),
+        packSecondsPerFrame: Px(Zx, Sx),
+        sunDegreesPerFrame: px(Zx.get("sunDegreesPerFrame")),
+        skyTime: vx(Zx.get("skyTime")),
+        skyTimePerFrame: Bx(Zx),
+        skyCellsBench: null !== (Tx = tx(Zx.get("skyCellsBench"))) && void 0 !== Tx && Tx
       }
     }
 
-    function df(ff, tf) {
-      return Math.abs(Math.atan2(Math.sin(ff - tf), Math.cos(ff - tf)))
+    function px(xx) {
+      if (null === xx) return null;
+      const Ex = Number(xx);
+      if ("" === xx || !Number.isFinite(Ex) || Ex <= 0 || Ex > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${xx}"`);
+      return Ex
     }
 
-    function sf(ff) {
-      return Math.max(0, Math.min(1, ff))
+    function hx(xx, Ex, Hx) {
+      const Kx = xx.get(Ex);
+      if (null === Kx) return null;
+      if ("lite" !== Hx) throw new Error(`${Ex}= needs renderer=lite: shader packs run on Lite only`);
+      const rx = Number(Kx);
+      if ("" === Kx || !Number.isFinite(rx) || rx < 0) throw new Error(`Expected ${Ex}= in seconds, 0 or more, got "${Kx}"`);
+      return rx
     }
 
-    function Df(ff, tf) {
-      const If = ff.indexOf(tf); - 1 !== If && ff.splice(If, 1)
+    function Px(xx, Ex) {
+      const Hx = hx(xx, "packSecondsPerFrame", Ex);
+      if (null !== Hx && !xx.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return Hx
+    }
+
+    function Zx(xx) {
+      if (!xx.has("shaderPackPreset")) return;
+      if (null === (0, ox.j)(xx)) throw new Error(`Unknown shaderPackPreset "${xx.get("shaderPackPreset")}" - use ${ox.e.join(", ")}`);
+      const Ex = jx(xx);
+      if (xx.has("shaderPackUrl") || void 0 !== Ex) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === Ex ? "shaderPackUrl=" : `variants=${Ex.trim()}`))
+    }
+
+    function jx(xx) {
+      var Ex;
+      return (null !== (Ex = xx.get("variants")) && void 0 !== Ex ? Ex : "").split(",").find((xx => xx.trim().startsWith("liteShaderPack")))
+    }
+
+    function Yx(xx) {
+      var Ex;
+      const Hx = xx.get("shaderPackUrl"),
+        Kx = null !== (Ex = xx.get("shaderPackMode")) && void 0 !== Ex ? Ex : "strict";
+      if (null === Hx) {
+        if (xx.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+        return null
+      }
+      if ("lite" !== xx.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(xx) {
+          return "strict" === xx || "allow" === xx
+        }(Kx)) throw new Error(`Unknown shaderPackMode "${Kx}" - use strict or allow`);
+      const rx = jx(xx);
+      if (void 0 !== rx) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${rx.trim()}`);
+      return {
+        url: Hx,
+        mode: Kx
+      }
+    }
+    const Sx = [2, 10],
+      dx = [2, 3];
+
+    function Gx(xx, Ex) {
+      var Hx, Kx, rx, vx;
+      const Bx = Ex.worldDistance;
+      if (null !== Bx) {
+        if ("worldgen" !== xx.xh.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${xx.name}'s world is ${xx.xh.type}`);
+        const [Ex, Hx] = Bx, [Kx, rx] = Sx, [vx, ox] = dx;
+        if (Ex < Kx || Ex > rx || Hx < vx || Hx > ox) throw new Error(`worldDistance=${Ex},${Hx} is outside the client's clamp (horizontal ${Kx}-${rx}, vertical ${vx}-${ox})`)
+      }
+      return "worldgen" !== xx.xh.type || null === Ex.worldSeed && null === Ex.worldCenter && null === Bx ? xx : {
+        ...xx,
+        xh: {
+          ...xx.xh,
+          seed: null !== (Hx = Ex.worldSeed) && void 0 !== Hx ? Hx : xx.xh.seed,
+          center: null !== (Kx = Ex.worldCenter) && void 0 !== Kx ? Kx : xx.xh.center,
+          horizontalDistance: null !== (rx = null === Bx || void 0 === Bx ? void 0 : Bx[0]) && void 0 !== rx ? rx : xx.xh.horizontalDistance,
+          verticalDistance: null !== (vx = null === Bx || void 0 === Bx ? void 0 : Bx[1]) && void 0 !== vx ? vx : xx.xh.verticalDistance
+        }
+      }
+    }
+
+    function ux(xx) {
+      if (null === xx) return null;
+      const Ex = Number(xx);
+      if (!Number.isInteger(Ex) || Ex <= 0) throw new Error(`Expected a positive integer, got "${xx}"`);
+      return Ex
+    }
+
+    function ax(xx) {
+      if (null === xx) return null;
+      const Ex = xx.split(",").map(Number);
+      if (3 !== Ex.length || Ex.some((xx => !Number.isFinite(xx)))) throw new Error(`Expected x,y,z, got "${xx}"`);
+      return [Ex[0], Ex[1], Ex[2]]
+    }
+
+    function Rx(xx) {
+      if (null === xx) return null;
+      const Ex = xx.split(",").map(Number);
+      if (2 !== Ex.length || Ex.some((xx => !Number.isInteger(xx) || xx <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${xx}"`);
+      return [Ex[0], Ex[1]]
+    }
+
+    function tx(xx) {
+      return null === xx || "" === xx ? null : "0" !== xx && "false" !== xx
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

@@ -19,7 +19,7 @@
   color: #ffb914;
   font-size: 2.6rem;
   font-weight: 900;
-  text-shadow: -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f
+  text-shadow: -2px -2px 0 #101010, -2px -1px 0 #101010, -2px 0 0 #101010, -2px 1px 0 #101010, -2px 2px 0 #101010, -1px -2px 0 #101010, -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, -1px 2px 0 #101010, 0 -2px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 0 2px 0 #101010, 1px -2px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010, 1px 2px 0 #101010, 2px -2px 0 #101010, 2px -1px 0 #101010, 2px 0 0 #101010, 2px 1px 0 #101010, 2px 2px 0 #101010
 }
 
 .OBBlockPops .OBBlockPop .OBBlockPopPlus .svg-inline--fa,
@@ -29,7 +29,7 @@
 
 .OBBlockPops .OBBlockPop .OBBlockPopPlus .svg-inline--fa path:only-of-type,
 .OBBlockPops .OBBlockPop .OBBlockPopPlus.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 4px;
   stroke-linejoin: round
@@ -67,27 +67,27 @@
 }
 
 .OBPhaseParty .OBPhasePartyConfetti span:nth-child(6n+3) {
-  background: #4f94f1
+  background: #5899f1
 }
 
 .OBPhaseParty .OBPhasePartyConfetti span:nth-child(6n+4) {
-  background: #fc6464
+  background: #ee6f6f
 }
 
 .OBPhaseParty .OBPhasePartyConfetti span:nth-child(6n+5) {
-  background: #fcd373
+  background: #ffd572
 }
 
 .OBPhaseParty .OBPhasePartyConfetti span:nth-child(6n+6) {
-  background: #ad50e3
+  background: #a54dd9
 }
 
 .OBPhaseParty .OBPhasePartyPanel {
   --ob-phase-colour: #1dd06d;
   align-items: center;
   animation: OBPhasePartyIn 5.2s cubic-bezier(.3, 1.5, .5, 1) forwards;
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   border-top: .5rem solid var(--ob-phase-colour);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
@@ -110,7 +110,7 @@
   font-weight: 900;
   letter-spacing: .08em;
   line-height: 1.1;
-  text-shadow: -3px -3px 0 #0f0f0f, -3px -2px 0 #0f0f0f, -3px -1px 0 #0f0f0f, -3px 0 0 #0f0f0f, -3px 1px 0 #0f0f0f, -3px 2px 0 #0f0f0f, -3px 3px 0 #0f0f0f, -2px -3px 0 #0f0f0f, -2px -2px 0 #0f0f0f, -2px -1px 0 #0f0f0f, -2px 0 0 #0f0f0f, -2px 1px 0 #0f0f0f, -2px 2px 0 #0f0f0f, -2px 3px 0 #0f0f0f, -1px -3px 0 #0f0f0f, -1px -2px 0 #0f0f0f, -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, -1px 2px 0 #0f0f0f, -1px 3px 0 #0f0f0f, 0 -3px 0 #0f0f0f, 0 -2px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 0 2px 0 #0f0f0f, 0 3px 0 #0f0f0f, 1px -3px 0 #0f0f0f, 1px -2px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f, 1px 2px 0 #0f0f0f, 1px 3px 0 #0f0f0f, 2px -3px 0 #0f0f0f, 2px -2px 0 #0f0f0f, 2px -1px 0 #0f0f0f, 2px 0 0 #0f0f0f, 2px 1px 0 #0f0f0f, 2px 2px 0 #0f0f0f, 2px 3px 0 #0f0f0f, 3px -3px 0 #0f0f0f, 3px -2px 0 #0f0f0f, 3px -1px 0 #0f0f0f, 3px 0 0 #0f0f0f, 3px 1px 0 #0f0f0f, 3px 2px 0 #0f0f0f, 3px 3px 0 #0f0f0f;
+  text-shadow: -3px -3px 0 #101010, -3px -2px 0 #101010, -3px -1px 0 #101010, -3px 0 0 #101010, -3px 1px 0 #101010, -3px 2px 0 #101010, -3px 3px 0 #101010, -2px -3px 0 #101010, -2px -2px 0 #101010, -2px -1px 0 #101010, -2px 0 0 #101010, -2px 1px 0 #101010, -2px 2px 0 #101010, -2px 3px 0 #101010, -1px -3px 0 #101010, -1px -2px 0 #101010, -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, -1px 2px 0 #101010, -1px 3px 0 #101010, 0 -3px 0 #101010, 0 -2px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 0 2px 0 #101010, 0 3px 0 #101010, 1px -3px 0 #101010, 1px -2px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010, 1px 2px 0 #101010, 1px 3px 0 #101010, 2px -3px 0 #101010, 2px -2px 0 #101010, 2px -1px 0 #101010, 2px 0 0 #101010, 2px 1px 0 #101010, 2px 2px 0 #101010, 2px 3px 0 #101010, 3px -3px 0 #101010, 3px -2px 0 #101010, 3px -1px 0 #101010, 3px 0 0 #101010, 3px 1px 0 #101010, 3px 2px 0 #101010, 3px 3px 0 #101010;
   text-transform: uppercase
 }
 
@@ -121,7 +121,7 @@
 
 .OBPhaseParty .OBPhasePartyPanel .OBPhasePartyTitle .svg-inline--fa path:only-of-type,
 .OBPhaseParty .OBPhasePartyPanel .OBPhasePartyTitle.svg-inline--fa path:only-of-type {
-  stroke: #0f0f0f;
+  stroke: #101010;
   vector-effect: non-scaling-stroke;
   stroke-width: 6px;
   stroke-linejoin: round
@@ -142,18 +142,18 @@
 }
 
 .OBPhaseParty .OBPhasePartyPanel .OBPhasePartyNewLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   margin-right: .3rem
 }
 
 .OBPhaseParty .OBPhasePartyPanel .OBPhasePartyGift {
-  color: #fcd373
+  color: #ffce5b
 }
 
 .OBPhaseParty .OBPhasePartyPanel .OBPhasePartyBlock {
   align-items: center;
   background: rgba(57, 73, 128, .4);
-  border: .15rem solid #0f0f0f;
+  border: .15rem solid #101010;
   display: flex;
   font-size: 2.4rem;
   height: 3rem;
@@ -379,8 +379,8 @@
   --ob-card-line-size: 1.6rem;
   --ob-card-icon-size: 3.6rem;
   animation: OBQuestCardIn .38s cubic-bezier(.3, 1.4, .5, 1);
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   border-left: .4rem solid var(--ob-card-accent);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
@@ -399,7 +399,7 @@
 
 .OBQuestCard .OBQuestCardIcon {
   background: rgba(57, 73, 128, .4);
-  border: .15rem solid #0f0f0f;
+  border: .15rem solid #101010;
   flex-shrink: 0;
   font-size: calc(var(--ob-card-icon-size)*.8);
   height: var(--ob-card-icon-size);
@@ -410,7 +410,7 @@
 .OBQuestCard .OBQuestCardIcon .OBQuestCardTick {
   animation: OBQuestCardTickIn .42s cubic-bezier(.3, 1.8, .5, 1);
   background: #1dd06d;
-  border: .15rem solid #0f0f0f;
+  border: .15rem solid #101010;
   bottom: -.6rem;
   height: 1.8rem;
   position: absolute;
@@ -466,7 +466,7 @@
 }
 
 .OBQuestCard.Short .OBQuestCardBody .OBQuestCardLine {
-  color: #fcd373
+  color: #ffce5b
 }
 
 .OBQuestCard.Completed {
@@ -495,7 +495,7 @@
 
 .OBQuestCardBar .OBQuestCardBarTrack {
   background: rgba(57, 73, 128, .4);
-  border: .1rem solid #0f0f0f;
+  border: .1rem solid #101010;
   flex: 1 1;
   height: .8rem;
   min-width: 4rem;

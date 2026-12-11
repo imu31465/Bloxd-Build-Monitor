@@ -1,19 +1,19 @@
 export const id = 375;
 export const ids = [375];
 export const modules = {
-  64941: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      passPixelShader: () => nf
+  64923: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      lodPixelShader: () => Bx
     });
-    var bf = If(41197);
-    const ef = "passPixelShader",
-      Lf = "varying vec2 vUV;uniform sampler2D textureSampler;\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=texture2D(textureSampler,vUV);}";
-    bf.b.ShadersStore[ef] || (bf.b.ShadersStore[ef] = Lf);
-    const nf = {
-      name: ef,
-      shader: Lf
+    var Kx = Hx(41401);
+    const rx = "lodPixelShader",
+      vx = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    Kx.d.ShadersStore[rx] || (Kx.d.ShadersStore[rx] = vx);
+    const Bx = {
+      name: rx,
+      shader: vx
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

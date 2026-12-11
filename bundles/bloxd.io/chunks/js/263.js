@@ -1,262 +1,331 @@
 export const id = 263;
-export const ids = [260, 263];
+export const ids = [263];
 export const modules = {
-  52854: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      GameAchievementsPanel: () => Af,
-      default: () => Yf
+  66742: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      MobPreview: () => px
     });
-    If(40001);
-    var bf = If(77),
-      ef = If(1293),
-      Lf = If.n(ef),
-      nf = If(1273),
-      Ef = If(40019),
-      af = If(42297),
-      df = If(1379),
-      sf = If(42284),
-      Df = If(1768),
-      zf = If(1686),
-      uf = If(42309),
-      Xf = If(42354),
-      of = (If(42374), If(4147)),
-      Cf = If(40014),
-      wf = If(42334),
-      Uf = If(42346),
-      Jf = If(42358),
-      rf = If(40035),
-      Tf = If(1474);
+    var Kx = Hx(76),
+      rx = Hx(1311),
+      vx = Hx.n(rx),
+      Bx = Hx(40418),
+      ox = Hx(37555),
+      fx = Hx(40395),
+      cx = Hx(1482);
 
-    function Of(ff) {
-      let {
-        view: tf,
-        className: If
-      } = ff;
-      const {
-        t: bf
-      } = (0, df.B)(), ef = (0, rf.r)(bf, tf);
-      return null !== ef && (0, Tf.jsx)("span", {
-        className: Lf()("AchievementProgressNote", If),
-        title: bf("achievements:progressLimitDetail"),
-        children: ef
-      })
+    function Tx(xx) {
+      return ox.k.openMob(xx)
     }
-    var kf = If(42328);
-
-    function Kf(ff) {
+    const px = (0, Kx.memo)((function(xx) {
       let {
-        view: tf,
-        context: If
-      } = ff;
-      const {
-        t: bf,
-        selectedLanguage: ef
-      } = (0, df.B)(), nf = null === tf.unlockedAt, Ef = (0, rf.h)(bf, tf), af = nf || tf.toClaim ? (0, rf.M)(bf, ef.code, tf.xp) : null, sf = If.rarities.get(tf.key), Df = (0, Uf.j)(bf, ef.code, tf, Date.now()), uf = null === If.claims && tf.scope !== of.bb ? bf("achievements:claimIn", {
-        game: (0, rf.u)(bf, tf.scope)
-      }) : bf("achievements:toClaimTag");
-      return (0, Tf.jsxs)("div", {
-        className: Lf()("AchievementRow", (0, wf.g)(tf.difficulty), {
-          Locked: nf
-        }),
-        children: [(0, Tf.jsx)(Cf.e, {
-          className: "AchievementRowIcon",
-          scope: tf.scope,
-          id: tf.id,
-          locked: nf,
-          hidden: tf.hidden
-        }), (0, Tf.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Tf.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, Tf.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, rf.B)(bf, tf), tf.tier && (0, Tf.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, rf.x)(bf, tf.tier),
-                children: `${(0,kf.u)(tf.tier.index)}/${(0,kf.u)(tf.tier.count)}`
-              })]
-            }), null !== af && (0, Tf.jsx)("span", {
-              className: "AchievementRowXp",
-              children: af
-            }), (0, Tf.jsx)(wf.e, {
-              difficulty: tf.difficulty
-            })]
-          }), Ef && (0, Tf.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: Ef
-          }), (0, Tf.jsx)(Of, {
-            view: tf
-          }), (0, Tf.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [tf.progress && (0, Tf.jsx)(Xf.b, {
-              value: tf.progress.value,
-              target: tf.progress.target
-            }), !nf && (0, Tf.jsx)("span", {
-              children: bf("achievements:unlockedOn", {
-                date: (0, rf.c)(ef.code, tf.unlockedAt)
-              })
-            }), tf.toClaim && (0, Tf.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: uf
-            }), null !== Df && (0, Tf.jsx)("span", {
-              children: Df
-            }), sf && (0, Tf.jsx)(Jf.d, {
-              rarity: sf
-            }), null !== tf.companion && (0, Tf.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, Tf.jsx)(zf.b, {
-                name: "user-group"
-              }), bf("achievements:earnedWith", {
-                name: tf.companion
-              })]
-            })]
-          })]
-        })]
+        mobType: Ex,
+        variation: Hx = null,
+        animation: rx = fx.g,
+        className: ox
+      } = xx;
+      const px = (0, Kx.useRef)(null),
+        hx = (0, Kx.useMemo)((() => ({
+          mobType: Ex,
+          variation: Hx,
+          animation: rx
+        })), [Ex, Hx, rx]);
+      return (0, Bx.c)(px, Tx, hx), (0, cx.jsx)("div", {
+        className: vx()("MobPreview", ox),
+        ref: px
       })
-    }
+    }))
+  },
+  40418: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx
+    });
+    var Kx = Hx(76),
+      rx = Hx(5231);
 
-    function lf(ff) {
-      let {
-        secrets: tf
-      } = ff;
-      const {
-        t: If,
-        selectedLanguage: bf
-      } = (0, df.B)();
-      return (0, Tf.jsxs)("div", {
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Tf.jsx)(Cf.e, {
-          className: "AchievementRowIcon",
-          scope: tf[0].scope,
-          id: tf[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, Tf.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, Tf.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === tf.length ? If("achievements:secretCountOne") : If("achievements:secretCountMany", {
-              count: tf.length.toLocaleString(bf.code)
-            })
-          }), (0, kf.k)(tf).map((ff => {
-            let [tf, ef] = ff;
-            return (0, Tf.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === ef ? If("achievements:secretHint", {
-                hint: tf
-              }) : If("achievements:secretHintShared", {
-                hint: tf,
-                count: ef.toLocaleString(bf.code)
-              })
-            }, tf)
-          }))]
-        })]
-      })
-    }
-    var Bf = If(40050);
-    const Qf = 6;
-
-    function Yf(ff) {
-      var tf;
-      let {
-        gameNameWithVariation: If,
-        inEventPanel: bf
-      } = ff;
-      const ef = function(ff) {
-          var tf;
-          return null !== (tf = Ef.g.getAchievementSetsForGame((0, nf.h)(ff, !0))[0]) && void 0 !== tf ? tf : null
-        }(If),
-        Lf = (0, Bf.i)(ef && {
-          achScope: ef.scope
-        }),
-        df = "loaded" === Lf.status ? Lf.response : null;
-      return ef && null !== (null === df || void 0 === df ? void 0 : df.achView) && (0, af.h)(null !== (tf = null === df || void 0 === df ? void 0 : df.achReleasedScopes) && void 0 !== tf ? tf : af.c.releasedSets, ef.scope) ? (0, Tf.jsx)(Af, {
-        set: ef,
-        response: df,
-        inEventPanel: bf
-      }) : null
-    }
-
-    function Af(ff) {
-      let {
-        set: tf,
-        response: If,
-        inEventPanel: ef
-      } = ff;
-      const {
-        t: nf,
-        selectedLanguage: Ef
-      } = (0, df.B)(), [of, Cf] = (0, bf.useState)(!1), wf = (0, bf.useMemo)((() => function(ff) {
-        var tf, If, bf, ef, Lf, nf, Ef, df;
-        return (0, sf.e)({
-          hasRecord: null !== ff,
-          releasedScopes: null !== (tf = null === ff || void 0 === ff ? void 0 : ff.achReleasedScopes) && void 0 !== tf ? tf : af.c.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (If = null === ff || void 0 === ff || null === (bf = ff.achOwnSet) || void 0 === bf ? void 0 : bf.achUnlocks) && void 0 !== If ? If : {},
-          claims: null !== (ef = null === ff || void 0 === ff || null === (Lf = ff.achOwnSet) || void 0 === Lf ? void 0 : Lf.achClaims) && void 0 !== ef ? ef : {},
-          counters: null !== (nf = null === ff || void 0 === ff || null === (Ef = ff.achOwnSet) || void 0 === Ef ? void 0 : Ef.achCounters) && void 0 !== nf ? nf : {},
-          showcase: null !== (df = null === ff || void 0 === ff ? void 0 : ff.achView.achShowcase) && void 0 !== df ? df : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
-        })
-      }(If)), [If]), Uf = (0, kf.l)(wf, tf), Jf = Uf.filter((ff => !ff.hidden)), rf = Uf.filter((ff => ff.hidden)), Of = (0, kf.s)(wf, tf), Bf = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, uf.b)(),
-        friends: null
-      }, Yf = Jf.length > Qf || rf.length > 0;
-      return 0 === Uf.length ? null : (0, Tf.jsx)("section", {
-        className: Lf()("GameAchievementsPanel", {
-          InEventPanel: ef
-        }),
-        children: (0, Tf.jsxs)("div", {
-          className: "GameAchievementsPanelCard",
-          children: [(0, Tf.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, Tf.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, Tf.jsx)(zf.b, {
-                name: "trophy"
-              }), nf("achievements:tab")]
-            }), null !== If && Of.total > 0 && (0, Tf.jsx)(Xf.b, {
-              value: Of.unlocked,
-              target: Of.total,
-              compact: !0
-            }), null === If && Of.total > 0 && (0, Tf.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: nf("achievements:gameToEarn", {
-                count: Of.total.toLocaleString(Ef.code)
-              })
-            })]
-          }), (0, Tf.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(of ? Jf : Jf.slice(0, Qf)).map((ff => (0, Tf.jsx)(Kf, {
-              view: ff,
-              context: Bf
-            }, ff.key))), of && rf.length > 0 && (0, Tf.jsx)(lf, {
-              secrets: rf
-            })]
-          }), Yf && (0, Tf.jsx)(Df.db, {
-            className: "GameAchievementsPanelMore SmallTextLight",
-            onClick: () => {
-              Cf(!of)
-            },
-            children: of ? nf("achievements:showLess") : nf("achievements:showAll", {
-              count: Uf.length.toLocaleString(Ef.code)
-            })
-          })]
-        })
-      })
+    function vx(xx, Ex, Hx) {
+      const vx = (0, Kx.useRef)(null),
+        {
+          width: Bx,
+          height: ox
+        } = (0, rx.d)(xx);
+      (0, Kx.useEffect)((() => {
+        const Hx = Ex(xx.current);
+        return vx.current = Hx, () => {
+          Hx.close(), vx.current = null
+        }
+      }), [xx, Ex]), (0, Kx.useEffect)((() => {
+        Bx <= 0 || ox <= 0 || vx.current.resize(Bx, ox)
+      }), [Bx, ox]), (0, Kx.useEffect)((() => {
+        vx.current.show(Hx)
+      }), [Hx])
     }
   },
-  37492: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => bf
+  40395: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => hx,
+      c: () => px,
+      g: () => fx
     });
-    const bf = 10
+    var Kx = Hx(40402),
+      rx = Hx(40397);
+
+    function vx(xx, Ex) {
+      let [Hx, Kx, rx] = xx;
+      return [0, .5, 1].map((xx => ({
+        timeFraction: xx,
+        rotation: {
+          kr: "catmull-rom-spline",
+          point: [Hx, Kx, rx + (.5 === xx ? Ex : 0)]
+        }
+      })))
+    }
+
+    function Bx(xx, Ex, Hx) {
+      return {
+        Vr: 3200,
+        loop: !0,
+        lr: {
+          Root: {
+            timeline: [0, .5, 1].map((xx => ({
+              timeFraction: xx,
+              position: {
+                kr: "catmull-rom-spline",
+                point: [0, .5 === xx ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((xx => ({
+              timeFraction: xx,
+              rotation: {
+                kr: "catmull-rom-spline",
+                point: [0, .25 === xx ? .12 : .75 === xx ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: vx(xx, Hx)
+          },
+          ArmRightMesh: {
+            timeline: vx(Ex, -Hx)
+          }
+        }
+      }
+    }
+    const ox = Bx([0, 0, 0], [0, 0, 0], .07),
+      fx = (0, rx.d)((0, Kx.f)(ox), "mobIdle"),
+      cx = Bx([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Tx = Bx([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      px = (0, rx.d)((0, Kx.f)(cx), "gunReady"),
+      hx = (0, rx.d)((0, Kx.f)(Tx), "gunAimed")
+  },
+  37567: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx
+    });
+    const Kx = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      rx = {
+        ...Kx,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      vx = {
+        player: Kx,
+        store: rx,
+        showcase: {
+          ...rx,
+          target: [0, 1.9, 0]
+        }
+      }
+  },
+  37564: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      f: () => cx
+    });
+    var Kx = Hx(1891),
+      rx = Hx(37567);
+
+    function vx(xx) {
+      var Ex;
+      return {
+        ...rx.c.store,
+        yaw: rx.c.store.yaw + (null !== (Ex = Kx.b[xx].previewYaw) && void 0 !== Ex ? Ex : 0)
+      }
+    }
+
+    function Bx(xx, Ex) {
+      xx instanceof Promise ? xx.then(Ex).catch((xx => {
+        console.error("Couldn't open the preview", xx)
+      })) : Ex(xx)
+    }
+    class ox {
+      constructor(xx) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Bx(xx, (xx => {
+          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(this.size.width, this.size.height), null !== this.view && xx.show(this.view))
+        }))
+      }
+      show(xx) {
+        var Ex;
+        this.view = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.show(xx)
+      }
+      resize(xx, Ex) {
+        var Hx;
+        this.size = {
+          width: xx,
+          height: Ex
+        }, null === (Hx = this.opened) || void 0 === Hx || Hx.resize(xx, Ex)
+      }
+      close() {
+        var xx;
+        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+      }
+    }
+    class fx {
+      constructor(xx) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(xx).then((xx => xx.ready)), Bx(xx, (xx => {
+          if (this.closed) xx.close();
+          else {
+            this.opened = xx, null !== this.size && xx.resize(...this.size);
+            for (const [Ex, Hx] of this.cosmetics) xx.setCosmetic(Ex, Hx);
+            null !== this.armour && xx.setArmour(this.armour), this.still && xx.setStill(!0), this.parked && xx.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var xx, Ex;
+        return null !== (xx = null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.isReady()) && void 0 !== xx && xx
+      }
+      setCosmetic(xx, Ex) {
+        var Hx;
+        this.cosmetics.set(xx, Ex), null === (Hx = this.opened) || void 0 === Hx || Hx.setCosmetic(xx, Ex)
+      }
+      setNametag(xx) {
+        var Ex;
+        null === (Ex = this.opened) || void 0 === Ex || Ex.setNametag(xx)
+      }
+      playEmote(xx) {
+        var Ex;
+        null === (Ex = this.opened) || void 0 === Ex || Ex.playEmote(xx)
+      }
+      setArmour(xx) {
+        var Ex;
+        this.armour = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setArmour(xx)
+      }
+      setParked(xx) {
+        var Ex;
+        this.parked = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setParked(xx)
+      }
+      setStill(xx) {
+        var Ex;
+        this.still = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setStill(xx)
+      }
+      setOrbit(xx) {
+        var Ex;
+        null === (Ex = this.opened) || void 0 === Ex || Ex.setOrbit(xx)
+      }
+      resetCamera() {
+        var xx;
+        null === (xx = this.opened) || void 0 === xx || xx.resetCamera()
+      }
+      async untilDrawn(xx) {
+        var Ex;
+        await this.ready, await (null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.untilDrawn(xx))
+      }
+      resize() {
+        for (var xx, Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
+        this.size = Hx, null === (xx = this.opened) || void 0 === xx || xx.resize(...Hx)
+      }
+      close() {
+        var xx;
+        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+      }
+    }
+    const cx = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(xx) {
+        this.host = xx
+      }
+      setDefaultHost(xx) {
+        this.makeDefault = xx
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(xx) {
+        return new ox(this.current().openMob(xx))
+      }
+      openPet(xx) {
+        return new ox(this.current().openPet(xx))
+      }
+      openMobLineup(xx) {
+        return new ox(this.current().openMobLineup(xx))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(xx, Ex) {
+        return new fx(this.current().openCharacter(xx, Ex))
+      }
+    }
+  },
+  37555: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Kx.c,
+      g: () => Bx,
+      k: () => Kx.f
+    });
+    var Kx = Hx(37564);
+    class rx {
+      constructor(xx) {
+        this.load = xx, this.loaded = null, this.loading = null
+      }
+      run(xx) {
+        return null !== this.loaded ? xx(this.loaded) : (this.loading ??= this.load().then((xx => (this.loaded = xx, xx)), (xx => {
+          throw this.loading = null, xx
+        })), this.loading.then(xx))
+      }
+    }
+    class vx {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(130), Hx.e(293), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(284)]).then((() => Hx(42630))))), this.characterScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(196), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(260), Hx.e(130), Hx.e(293), Hx.e(125), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(203)]).then((() => Hx(43617)))))
+      }
+      openMob(xx) {
+        return this.mobScene.run((Ex => Ex.openMobPreview(xx)))
+      }
+      openPet(xx) {
+        return this.mobScene.run((Ex => Ex.openPetPreview(xx)))
+      }
+      openMobLineup(xx) {
+        return this.mobScene.run((Ex => Ex.openMobLineupPreview(xx)))
+      }
+      openCharacter(xx, Ex) {
+        return this.characterScene.run((Hx => Hx.openCharacterPreview(xx, Ex)))
+      }
+    }
+
+    function Bx(xx) {
+      return Kx.f.openMobLineup(xx)
+    }
+    Kx.f.setDefaultHost((() => new vx))
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

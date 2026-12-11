@@ -1,22 +1,22 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  64264: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      default: () => bf
+  64263: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => Kx
     });
-    const bf = function(ff, tf, If) {
-      let bf;
+    const Kx = function(xx, Ex, Hx) {
+      let Kx;
       return {
-        onCreate: ff => {
-          bf = ff
+        onCreate: xx => {
+          Kx = xx
         },
-        onPlayerAltAction: (ff, tf, If, ef, Lf, nf) => {
-          nf && "Mesh" === bf.getEntityType(nf) && ("Permanent Upgrades" === bf.getEntityName(nf) ? bf.openShop(ff, !1, "Upgrades") : "Items" === bf.getEntityName(nf) ? bf.openShop(ff, !1, "Items") : "Prestige" === bf.getEntityName(nf) && bf.openShop(ff, !1, "Prestige"))
+        onPlayerAltAction: (xx, Ex, Hx, rx, vx, Bx) => {
+          Bx && "Mesh" === Kx.getEntityType(Bx) && ("Permanent Upgrades" === Kx.getEntityName(Bx) ? Kx.openShop(xx, !1, "Upgrades") : "Items" === Kx.getEntityName(Bx) ? Kx.openShop(xx, !1, "Items") : "Prestige" === Kx.getEntityName(Bx) && Kx.openShop(xx, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

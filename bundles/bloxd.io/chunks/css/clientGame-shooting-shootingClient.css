@@ -33,7 +33,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .DamageFeedback .DamageFeedbackShade {
-  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 34%, rgba(204, 20, 20, .16) 46%, rgba(204, 20, 20, .34) 56%, rgba(128, 12, 12, .56) 72%, rgba(128, 12, 12, .76) 86%, rgba(49, 12, 0, .88) 100%)
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 34%, rgba(208, 44, 44, .16) 46%, rgba(208, 44, 44, .34) 56%, rgba(116, 25, 25, .56) 72%, rgba(116, 25, 25, .76) 86%, rgba(46, 10, 10, .88) 100%)
 }
 
 .DamageFeedback .DamageFeedbackFlash {
@@ -41,13 +41,13 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow {
-  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(204, 20, 20, .9) 0, rgba(204, 20, 20, .62) 18%, rgba(204, 20, 20, .3) 42%, rgba(204, 20, 20, .1) 70%, rgba(204, 20, 20, 0) 100%);
+  background: radial-gradient(ellipse var(--glowRx) var(--glowRy) at var(--glowX) var(--glowY), rgba(208, 44, 44, .9) 0, rgba(208, 44, 44, .62) 18%, rgba(208, 44, 44, .3) 42%, rgba(208, 44, 44, .1) 70%, rgba(208, 44, 44, 0) 100%);
   inset: 0;
   position: absolute
 }
 
 .DamageFeedback .DamageFeedbackFlash .DamageFeedbackFlashGlow.Everywhere {
-  background: radial-gradient(ellipse at 50% 50%, rgba(204, 20, 20, 0) 55%, rgba(204, 20, 20, .3) 75%, rgba(204, 20, 20, .62) 90%, rgba(204, 20, 20, .9) 100%)
+  background: radial-gradient(ellipse at 50% 50%, rgba(208, 44, 44, 0) 55%, rgba(208, 44, 44, .3) 75%, rgba(208, 44, 44, .62) 90%, rgba(208, 44, 44, .9) 100%)
 }
 
 .DamageFeedback .DamageFeedbackArcs {
@@ -106,7 +106,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace {
-  color: #a4a4a4;
+  color: #adadad;
   flex: none;
   text-align: center;
   width: 1.4em
@@ -117,7 +117,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place2 {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .MatchBoardOverlay .MatchBoard.ShootingBoardFfa .ShootingBoardPlace.Place3 {
@@ -150,8 +150,8 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 .CubeWarfareScoreBarContainer .CubeWarfareSide {
   --team: #a4a4a4;
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background-color: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   color: #fff;
   display: flex;
   gap: .6rem;
@@ -172,12 +172,12 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 .CubeWarfareScoreBarContainer .CubeWarfareSide.Ffa.Mine,
 .CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Blue,
 .CubeWarfareScoreBarContainer .CubeWarfareSide.Team-Red {
-  background-color: color-mix(in srgb, var(--team) 70%, #1a1f2e)
+  background-color: color-mix(in srgb, var(--team) 70%, #171d33)
 }
 
 .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareYouTag {
   background-color: #fff;
-  color: #1a1f2e;
+  color: #171d33;
   font-size: max(.6rem, 8px);
   font-weight: 900;
   letter-spacing: .1em;
@@ -261,7 +261,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip.Progress {
-  background-color: rgba(26, 31, 46, .6)
+  background-color: rgba(23, 29, 51, .6)
 }
 
 .CubeWarfareScoreBarContainer .CubeWarfareSide .CubeWarfareStrip i {
@@ -281,8 +281,8 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .CubeWarfareScoreBarContainer .CubeWarfareClock {
   align-items: center;
-  background-color: #22283b;
-  border: 1px solid #0f0f0f;
+  background-color: #1d2540;
+  border: 1px solid #101010;
   color: #fff;
   display: flex;
   flex-direction: column;
@@ -300,11 +300,11 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockTime.Urgent {
-  color: #fcd373
+  color: #ffd572
 }
 
 .CubeWarfareScoreBarContainer .CubeWarfareClock .CubeWarfareClockLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: max(.65rem, 8px);
   font-weight: 800;
   letter-spacing: .1em;
@@ -316,7 +316,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .CubeWarfareScoreBarContainer .CubeWarfareScoreLine {
   align-items: center;
-  background-color: rgba(26, 31, 46, .85);
+  background-color: rgba(23, 29, 51, .85);
   color: #fff;
   display: flex;
   font-size: .9rem;
@@ -403,11 +403,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkTile {
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #a4a4a4;
+  color: #adadad;
   display: grid;
   flex: none;
   font-size: 1.25rem;
@@ -435,9 +431,9 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfarePerkColumn .CubeWarfarePerk.Reached .CubeWarfarePerkTile {
-  background-color: #ffb914;
-  border-color: #fff;
-  color: #1a1f2e
+  --boxEdgeColour: #fff;
+  --boxBackground: #ffb914;
+  color: #171d33
 }
 
 .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText {
@@ -449,7 +445,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfarePerkColumn .CubeWarfarePerk .CubeWarfarePerkText small {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: max(.75rem, 9px)
 }
 
@@ -504,7 +500,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareKillPop .CubeWarfareMultiKill {
-  color: #fcd373;
+  color: #ffd572;
   font-size: 1rem;
   font-weight: 900;
   letter-spacing: .06em;
@@ -513,10 +509,6 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .CubeWarfareKillPop .CubeWarfareKillLine {
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   display: flex;
   font-size: 1.35rem;
   font-weight: 900;
@@ -526,7 +518,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareKillPop .CubeWarfareKillLine .CubeWarfareKillTag {
-  color: #ff8a80;
+  color: #f39898;
   font-size: max(.8rem, 9px);
   letter-spacing: .1em;
   text-transform: uppercase
@@ -545,7 +537,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward {
   align-items: center;
-  background-color: rgba(26, 31, 46, .6);
+  background-color: rgba(23, 29, 51, .6);
   display: flex;
   font-size: 1rem;
   font-weight: 900;
@@ -554,7 +546,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Gold {
-  color: #fcd373
+  color: #ffd572
 }
 
 .CubeWarfareKillPop .CubeWarfareKillRewards .CubeWarfareReward.Headshot {
@@ -562,13 +554,10 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareTierBanner {
+  --boxEdgeColour: #ffb914;
   align-items: center;
   animation: CubeWarfarePop .4s cubic-bezier(.2, .8, .2, 1.2) both;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #ffb914;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32);
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
   color: #fff;
   display: flex;
   gap: .7rem;
@@ -577,10 +566,8 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareTierBanner .CubeWarfareTierIcon {
-  background-color: #ffb914;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  color: #1a1f2e;
+  --boxBackground: #ffb914;
+  color: #171d33;
   display: grid;
   font-size: 1.4rem;
   height: 2.6rem;
@@ -589,7 +576,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareTierBanner .CubeWarfareTierTitle {
-  color: #fcd373;
+  color: #ffd572;
   font-size: max(.75rem, 9px);
   font-weight: 900;
   letter-spacing: .1em;
@@ -620,10 +607,6 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 .CubeWarfareWallet {
   font-feature-settings: "tnum";
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
   font-size: 1.2rem;
@@ -641,17 +624,14 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 @keyframes CubeWarfareBump {
   30% {
-    color: #fcd373;
+    color: #ffd572;
     transform: scale(1.15)
   }
 }
 
 .CubeWarfareProtection {
+  --boxEdgeColour: #3fd2f2;
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #3fd2f2;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
   gap: .8rem;
@@ -676,7 +656,7 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareProtection .CubeWarfareProtectionText small {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: max(.9rem, 9px);
   font-weight: 700
 }
@@ -725,10 +705,6 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 
 .CubeWarfareAmmo {
   align-items: center;
-  background-color: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   display: flex;
   gap: .6rem;
@@ -749,12 +725,12 @@ body.DamageFeedbackArcsShown .InGameUi:not([data-replay-ui-active]) .Directional
 }
 
 .CubeWarfareAmmo .CubeWarfareAmmoClip {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem
 }
 
 .CubeWarfareAmmo.Low .CubeWarfareAmmoMag {
-  color: #ff8a80
+  color: #f39898
 }
 
 .CubeWarfareAmmo .CubeWarfareAmmoReloading {
@@ -814,10 +790,29 @@ body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed {
 }
 
 body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper {
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  --boxEdgeWidth: var(--oldUiEdge, 1px);
+  --boxRimWidth: var(--oldUiFlat, 0.15rem);
+  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
+  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxSink: min(0.15rem, var(--boxStripDepth));
+  --boxEdgeColour: #101010;
+  --boxRimColour: hsla(0, 0%, 96%, .12);
+  --boxStripColour: #1d2540;
+  --boxOffset: 0px;
+  --boxArt: none;
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  background: rgba(40, 51, 90, .85);
+  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
+  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
+  background-position: left 0 bottom calc(var(--boxOffset) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
+  background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
+  border: var(--boxEdgeWidth) solid transparent;
+  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
   font-weight: 800;
   gap: .45rem;
   margin: 0;
@@ -826,8 +821,8 @@ body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualK
 }
 
 body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper.Local {
-  border-color: #ffb914;
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), .2rem .25rem 0 rgba(0, 0, 0, .32)
+  --boxEdgeColour: #ffb914;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent)
 }
 
 body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName,
@@ -847,7 +842,7 @@ body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualK
 
 body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillstreak {
   background-color: #ffb914;
-  color: #1a1f2e;
+  color: #171d33;
   font-size: .7em;
   font-weight: 900;
   padding: 0 .25rem;
@@ -877,7 +872,7 @@ body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualK
 }
 
 body.CubeWarfareUi .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedHeadshotIcon {
-  color: #fcd373;
+  color: #ffd572;
   font-size: .95rem
 }
 
@@ -888,7 +883,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 
 body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedDeadName:before,
 body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfeed .IndividualKillWrapper .KillfeedKillerName:before {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   content: "";
   display: inline-block;
   height: .7em;
@@ -917,7 +912,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingDeathCard .MatchDeathDetail .ShootingDeathHeadshot {
-  color: #fcd373
+  color: #ffd572
 }
 
 .ShootingDeathCard .ShootingDeathLife {
@@ -926,7 +921,6 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingDeathCard .ShootingDeathLife .MatchStat {
-  background: #3c4b68;
   flex: 1 1
 }
 
@@ -1062,7 +1056,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
   --result: #ffb914;
   align-items: center;
   animation: fadeIn .25s ease-out both;
-  background: rgba(26, 31, 46, .85);
+  background: rgba(23, 29, 51, .85);
   box-sizing: border-box;
   color: #fff;
   display: flex;
@@ -1077,7 +1071,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingResults.Lost {
-  --result: #fc6464
+  --result: #ee6f6f
 }
 
 .ShootingResults .ShootingResultsScore {
@@ -1094,11 +1088,11 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 
 .ShootingResults .ShootingResultsScore .ShootingResultsDash,
 .ShootingResults .ShootingResultsScore .ShootingResultsTeam {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .ShootingResults .ShootingResultsWhy {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem;
   margin-top: -.6rem
 }
@@ -1111,12 +1105,8 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingResults .ShootingResultsPodium .ShootingPodiumCard {
-  --place: #cfcfcf;
+  --place: #d2d2d2;
   align-items: center;
-  background: #22283b;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -1136,7 +1126,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingResults .ShootingResultsPodium .ShootingPodiumCard.Mine {
-  background: #303a59;
+  --boxBackground: #2e3a66;
   outline: 2px solid #ffb914;
   outline-offset: -2px
 }
@@ -1180,7 +1170,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingResults .ShootingResultsPodium .ShootingPodiumCard .ShootingPodiumStats {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85rem
 }
 
@@ -1190,7 +1180,6 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 }
 
 .ShootingResults .ShootingResultsYou .MatchStat {
-  background: rgba(38, 52, 93, .85);
   min-width: 6.5rem;
   padding: .4rem .6rem
 }
@@ -1201,14 +1190,14 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 
 .ShootingResults .ShootingResultsNext {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: 1rem;
   gap: .6rem
 }
 
 .ShootingResults .ShootingResultsNext .ShootingResultsBar {
-  background: #1a1f2e;
+  background: #171d33;
   height: .4rem;
   position: relative;
   width: 10rem
@@ -1216,7 +1205,7 @@ body.CubeWarfareUi.CubeWarfareFfa .InGameUi:not([data-replay-ui-active]) .Killfe
 
 .ShootingResults .ShootingResultsNext .ShootingResultsBar i {
   animation: ShootingResultsDrain var(--lobbyMs) linear calc(var(--lobbyElapsedMs)*-1) both;
-  background: #f2f2f2;
+  background: #f6f6f6;
   inset: 0;
   position: absolute;
   transform-origin: left

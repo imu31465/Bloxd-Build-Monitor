@@ -86,7 +86,7 @@ html.PadLargePointer {
 
 .SmallTextBold .ControllerGlyph,
 .SmallTextLight .ControllerGlyph {
-  filter: drop-shadow(0 0 1px #303a59)
+  filter: drop-shadow(0 0 1px #2e3a66)
 }
 
 @keyframes dropStackFillGrow {
@@ -100,8 +100,8 @@ html.PadLargePointer {
 }
 
 .DropStackFillTrack {
-  background: rgba(26, 31, 46, .6);
-  border: 1px solid #303a59;
+  background: rgba(23, 29, 51, .6);
+  border: 1px solid #2e3a66;
   height: .4rem;
   overflow: hidden;
   width: 7rem
@@ -160,7 +160,7 @@ html.PadLargePointer .PadAttackLatchedHint {
 }
 
 .PadAttackLatchedHint {
-  background: rgba(34, 40, 59, .85);
+  background: rgba(29, 37, 64, .85);
   border-radius: 0;
   color: #fff;
   opacity: 1;
@@ -232,7 +232,7 @@ html.PadLargePointer .InventorySlotCursorHints {
 
 .InventorySlotCursorHints .InventorySlotCursorHint {
   align-items: center;
-  background-color: rgba(26, 31, 46, .6);
+  background-color: rgba(23, 29, 51, .6);
   display: flex;
   gap: .3em;
   padding: .15em .5em .15em .3em;
@@ -276,12 +276,9 @@ html.PadLargePointer .InventorySlotCursorHints {
 .PadKeyboard {
   --pad-keyboard-chrome: 4.6rem;
   --pad-keyboard-min-key: 26px;
-  background: rgba(34, 40, 59, .94);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
+  --boxBackground: rgba(29, 37, 64, .94);
   box-sizing: border-box;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .3rem;
@@ -310,17 +307,15 @@ html.PadLargePointer .InventorySlotCursorHints {
 }
 
 .PadKeyboard .PadKeyboardPreview {
+  --boxBackground: #222c4d;
   align-items: center;
-  background: #2b3249;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   display: flex;
   gap: .6rem;
   padding: .3rem .6rem
 }
 
 .PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewLabel {
-  color: #fcd373;
+  color: #ffce5b;
   flex-shrink: 0;
   font-size: 1.1rem;
   max-width: 25%;
@@ -383,7 +378,7 @@ html.PadLargePointer .InventorySlotCursorHints {
 }
 
 .PadKeyboard .PadKeyboardPreview .PadKeyboardPreviewPlaceholder {
-  color: #a4a4a4
+  color: #adadad
 }
 
 .PadKeyboard .PadKeyboardRows {
@@ -407,10 +402,8 @@ html.PadLargePointer .InventorySlotCursorHints {
 }
 
 .PadKeyboard .PadKeyboardKey {
+  --boxBackground: #394980;
   align-items: center;
-  background: #394980;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   cursor: pointer;
   display: flex;
   font-size: 1.4rem;
@@ -424,27 +417,27 @@ html.PadLargePointer .InventorySlotCursorHints {
 
 @media(hover:hover) {
   .PadKeyboard .PadKeyboardKey:hover {
-    background: #495da3
+    --boxBackground: #495da3
   }
 }
 
 .PadKeyboard .PadKeyboardKey.pad-focused {
-  background: #495da3
+  --boxBackground: #495da3
 }
 
 @media(hover:none) {
   .PadKeyboard .PadKeyboardKey:active {
-    background: #495da3
+    --boxBackground: #495da3
   }
 }
 
 .PadKeyboard .PadKeyboardKey.PadKeyboardKeyCommand {
-  background: #303a59;
+  --boxBackground: #2e3a66;
   font-size: 1.2rem
 }
 
 .PadKeyboard .PadKeyboardKey.PadKeyboardKeyPhrase {
-  background: #394980;
+  --boxBackground: #394980;
   font-size: 1.1rem
 }
 
@@ -467,12 +460,12 @@ html.PadLargePointer .InventorySlotCursorHints {
 }
 
 .PadKeyboard .PadKeyboardKey.PadKeyboardKeySubmit {
-  background: #07940e
+  --boxBackground: #14924c
 }
 
 .PadKeyboard .PadKeyboardKey.PadKeyboardKeyFocused {
-  background: #ffb914;
-  color: #22283b
+  --boxBackground: #ffb914;
+  color: #1d2540
 }
 
 @media(forced-colors:active) {
@@ -493,7 +486,7 @@ html.PadLargePointer .InventorySlotCursorHints {
 }
 
 .PadButtonHintBar {
-  background: rgba(34, 40, 59, .85);
+  background: rgba(29, 37, 64, .85);
   border-radius: 0;
   bottom: max(.5rem, env(safe-area-inset-bottom));
   color: #fff;
@@ -632,8 +625,8 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .EmoteWheelOverlay .EmoteWheelWedge {
-  fill: rgba(48, 58, 89, .9);
-  stroke: #b6830e;
+  fill: rgba(46, 58, 102, .9);
+  stroke: #b3820e;
   stroke-width: .6;
   cursor: pointer;
   transition: fill .1s ease
@@ -668,23 +661,23 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled {
-  fill: rgba(34, 40, 59, .9);
+  fill: rgba(29, 37, 64, .9);
   cursor: not-allowed
 }
 
 @media(hover:hover) {
   .EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled:hover {
-    fill: rgba(34, 40, 59, .9)
+    fill: rgba(29, 37, 64, .9)
   }
 }
 
 .EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled.pad-focused {
-  fill: rgba(34, 40, 59, .9)
+  fill: rgba(29, 37, 64, .9)
 }
 
 @media(hover:none) {
   .EmoteWheelOverlay .EmoteWheelWedge.EmoteWheelWedgeDisabled:active {
-    fill: rgba(34, 40, 59, .9)
+    fill: rgba(29, 37, 64, .9)
   }
 }
 
@@ -710,7 +703,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .EmoteWheelOverlay .EmoteWheelInnerRing {
-  fill: rgba(34, 40, 59, .95);
+  fill: rgba(29, 37, 64, .95);
   stroke: #ffb914;
   stroke-width: 1.5;
   pointer-events: none
@@ -744,7 +737,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .EmoteWheelOverlay .EmoteWheelHint {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1.6rem;
   left: 50%;
   max-width: 5rem;
@@ -799,13 +792,17 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
   transition: none
 }
 
+.EmoteWheelOverlay.EmoteWheelOverlayJoinWait {
+  z-index: 19 !important
+}
+
 .EmoteWheelOverlay.PadRadialWheel {
   pointer-events: none;
   z-index: 9
 }
 
 .EmoteWheelOverlay.PadRadialWheel .PadRadialWheelSlot {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1.5rem;
   pointer-events: none;
   position: absolute;
@@ -844,7 +841,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 
 .PadSneakChip {
   align-items: center;
-  background: rgba(34, 40, 59, .85);
+  background: rgba(29, 37, 64, .85);
   border-radius: 0;
   color: #fff;
   display: flex;
@@ -978,7 +975,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerSettingsHeading {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1.2rem;
   margin-top: 1.5rem;
   padding: 0 .2rem
@@ -1007,7 +1004,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerSettingsHint {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   padding: 0 .2rem
 }
@@ -1092,35 +1089,35 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 
   .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding:hover,
   .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset:hover {
-    border: 1px solid #4f94f1
+    border: 1px solid #5899f1
   }
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding.pad-focused,
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset.pad-focused {
-  border: 1px solid #4f94f1
+  border: 1px solid #5899f1
 }
 
 @media(hover:none) {
 
   .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBinding:active,
   .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset:active {
-    border: 1px solid #4f94f1
+    border: 1px solid #5899f1
   }
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .ControlBinding.PadBindingReset {
-  color: #fcd373;
+  color: #ffce5b;
   min-width: 1.8rem
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureBox {
   align-items: center;
-  background-color: #22283b;
-  border: 1px solid #2671d7;
+  background-color: #1d2540;
+  border: 1px solid #2973d6;
   border-radius: 0;
   box-sizing: border-box;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   height: 1.8rem;
   overflow: hidden;
@@ -1134,7 +1131,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureHoldFill {
-  background-color: rgba(79, 148, 241, .45);
+  background-color: rgba(88, 153, 241, .45);
   bottom: 0;
   height: 100%;
   left: 0;
@@ -1148,7 +1145,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow .PadCaptureHint {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .95rem
 }
 
@@ -1160,7 +1157,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
   animation-fill-mode: forwards;
   animation-name: PadCaptureTimer;
   animation-timing-function: linear;
-  background-color: #4f94f1;
+  background-color: #5899f1;
   bottom: 0;
   height: 5px;
   left: 0;
@@ -1169,11 +1166,11 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow.Capturing {
-  border: 1px solid #2671d7
+  border: 1px solid #2973d6
 }
 
 .ControllerCategory .PadControlsContainer .ControlRow.PadControlRow.PadControlRowFixed .ControlBinding.PadBinding {
-  color: #a4a4a4;
+  color: #adadad;
   cursor: default;
   pointer-events: none
 }
@@ -1185,7 +1182,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester.Testing {
-  outline: 2px solid #4f94f1;
+  outline: 2px solid #5899f1;
   outline-offset: -2px
 }
 
@@ -1205,7 +1202,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterHeader .ControllerTesterInfo .ControllerTesterPadId {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: .8rem;
   word-break: break-all
 }
@@ -1215,7 +1212,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBanner {
-  background-color: #22283b;
+  background-color: #1d2540;
   border-radius: 0;
   overflow: hidden;
   padding: .5rem .8rem;
@@ -1227,7 +1224,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBanner .ControllerTesterExitFill {
-  background-color: #4f94f1;
+  background-color: #5899f1;
   bottom: 0;
   height: 3px;
   left: 0;
@@ -1251,7 +1248,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle {
-  background-color: #22283b;
+  background-color: #1d2540;
   border: 2px solid #3c4b68;
   border-radius: 50%;
   height: 6rem;
@@ -1261,11 +1258,11 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle.Active {
-  border-color: #4f94f1
+  border-color: #5899f1
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle .ControllerTesterDeadzone {
-  border: 1px dashed #fcd373;
+  border: 1px dashed #ffce5b;
   border-radius: 50%;
   box-sizing: border-box;
   left: 50%;
@@ -1275,7 +1272,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickCircle .ControllerTesterDot {
-  background-color: #4f94f1;
+  background-color: #5899f1;
   border-radius: 50%;
   height: .9rem;
   left: 50%;
@@ -1286,7 +1283,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterStick .ControllerTesterStickLabel {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem
 }
 
@@ -1299,11 +1296,9 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton {
   --trigger-fill: 0%;
+  --boxBackground: #1d2540;
   align-items: center;
-  background-color: #22283b;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
-  color: #a4a4a4;
+  color: #adadad;
   display: flex;
   height: 2.6rem;
   justify-content: center;
@@ -1317,7 +1312,7 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton.ControllerTesterTrigger:before {
-  background-color: #2671d7;
+  background-color: #2973d6;
   bottom: 0;
   content: "";
   height: var(--trigger-fill);
@@ -1327,8 +1322,8 @@ html.PadLargePointer .PadCursorView .PadCursorGlyph {
 }
 
 .ControllerCategory .ControllerTester .ControllerTesterBody .ControllerTesterButtons .ControllerTesterButton.Pressed {
-  background-color: #2671d7;
-  border-color: #4f94f1;
+  --boxBackground: #2973d6;
+  --boxEdgeColour: #5899f1;
   color: #fff
 }
 

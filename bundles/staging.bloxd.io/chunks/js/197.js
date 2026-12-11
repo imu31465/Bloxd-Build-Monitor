@@ -1,1120 +1,1228 @@
 export const id = 197;
 export const ids = [197];
 export const modules = {
-  43475: (ff, tf, If) => {
-    function bf(ff) {
-      return void 0 === ff ? void 0 : [ff[0], ff[1], ff[2]]
-    }
-
-    function ef(ff) {
-      const tf = ff.particles;
-      return {
-        opts: {
-          texture: tf.texture,
-          capacity: tf.capacity,
-          minLifeTime: tf.minLifeTime,
-          maxLifeTime: tf.maxLifeTime,
-          minSize: tf.minSize,
-          maxSize: tf.maxSize,
-          minEmitPower: tf.minEmitPower,
-          maxEmitPower: tf.maxEmitPower,
-          emitRate: tf.emitRate,
-          gravity: bf(tf.gravity),
-          dir1: bf(tf.dir1),
-          dir2: bf(tf.dir2),
-          colorGradients: tf.colorGradients,
-          blendMode: tf.blendMode
-        },
-        half: [tf.width / 2, tf.height / 2, tf.depth / 2]
-      }
-    }
-    If.d(tf, {
-      e: () => ef
-    })
-  },
-  43472: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => ef,
-      h: () => bf
+  11474: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Sx,
+      f: () => jx,
+      i: () => Yx,
+      k: () => Zx,
+      l: () => Px,
+      m: () => hx
     });
-    const bf = 130,
-      ef = {
-        hat: {
-          hat_0_0: 141,
-          hat_0_1: 141,
-          hat_0_2: 141,
-          hat_0_3: 141,
-          hat_0_4: 141,
-          hat_0_5: 141,
-          hat_0_6: 141,
-          hat_13_0: 148,
-          hat_13_1: 148,
-          hat_13_2: 148,
-          hat_13_3: 148,
-          hat_13_4: 148,
-          hat_13_5: 148,
-          hat_13_6: 148,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 137,
-          hat_15_1: 137,
-          hat_15_2: 137,
-          hat_15_3: 137,
-          hat_15_4: 137,
-          hat_15_5: 137,
-          hat_15_6: 137,
-          hat_16_0: 138,
-          hat_16_1: 138,
-          hat_16_2: 138,
-          hat_16_3: 138,
-          hat_16_4: 138,
-          hat_16_5: 138,
-          hat_17_0: 164,
-          hat_17_1: 164,
-          hat_17_2: 164,
-          hat_17_3: 164,
-          hat_17_4: 164,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_19_0: 150,
-          hat_19_1: 150,
-          hat_19_2: 150,
-          hat_19_3: 150,
-          hat_19_4: 150,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 139,
-          hat_22_1: 139,
-          hat_22_2: 139,
-          hat_22_3: 139,
-          hat_22_4: 139,
-          hat_22_5: 139,
-          hat_22_6: 139,
-          hat_22_7: 139,
-          hat_23_0: 160,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 147,
-          hat_27_0: 199,
-          hat_27_1: 199,
-          hat_27_2: 199,
-          hat_27_3: 199,
-          hat_27_4: 199,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 161,
-          hat_29_1: 161,
-          hat_29_2: 161,
-          hat_29_3: 161,
-          hat_2_0: 134,
-          hat_2_1: 134,
-          hat_2_2: 134,
-          hat_2_3: 134,
-          hat_2_4: 134,
-          hat_2_5: 134,
-          hat_2_6: 134,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 142,
-          hat_32: 154,
-          hat_33: 154,
-          hat_34: 153,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 151,
-          hat_38: 168,
-          hat_39: 172,
-          hat_40: 141,
-          hat_41: 144,
-          hat_42: 162
-        },
-        head: {
-          head_10_0: 139,
-          head_10_1: 139,
-          head_10_2: 139,
-          head_10_3: 139,
-          head_10_4: 139,
-          head_10_5: 139,
-          head_10_6: 139,
-          head_11_0: 156,
-          head_11_1: 156,
-          head_11_2: 156,
-          head_11_3: 156,
-          head_11_4: 156,
-          head_11_5: 156,
-          head_11_6: 156,
-          head_14_0: 141,
-          head_14_1: 141,
-          head_14_2: 141,
-          head_14_3: 141,
-          head_14_4: 141,
-          head_14_5: 141,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131,
-          head_26: 137
-        },
-        back: {
-          back_11: 135
-        }
-      }
-  },
-  43465: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => af,
-      e: () => sf,
-      g: () => df,
-      h: () => zf
-    });
-    var bf = If(125),
-      ef = If(3019),
-      Lf = If(43472);
-    const nf = {
-        hat: {
-          hat_0_0: 132,
-          hat_0_1: 132,
-          hat_0_2: 132,
-          hat_0_3: 132,
-          hat_0_4: 132,
-          hat_0_5: 132,
-          hat_0_6: 132,
-          hat_13_0: 147,
-          hat_13_1: 147,
-          hat_13_2: 147,
-          hat_13_3: 147,
-          hat_13_4: 147,
-          hat_13_5: 147,
-          hat_13_6: 147,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 135,
-          hat_15_1: 135,
-          hat_15_2: 135,
-          hat_15_3: 135,
-          hat_15_4: 135,
-          hat_15_5: 135,
-          hat_15_6: 135,
-          hat_17_0: 148,
-          hat_17_1: 148,
-          hat_17_2: 148,
-          hat_17_3: 148,
-          hat_17_4: 148,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 138,
-          hat_22_1: 138,
-          hat_22_2: 138,
-          hat_22_3: 138,
-          hat_22_4: 138,
-          hat_22_5: 138,
-          hat_22_6: 138,
-          hat_22_7: 138,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 140,
-          hat_27_0: 183,
-          hat_27_1: 183,
-          hat_27_2: 183,
-          hat_27_3: 183,
-          hat_27_4: 183,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 155,
-          hat_29_1: 155,
-          hat_29_2: 155,
-          hat_29_3: 155,
-          hat_2_0: 133,
-          hat_2_1: 133,
-          hat_2_2: 133,
-          hat_2_3: 133,
-          hat_2_4: 133,
-          hat_2_5: 133,
-          hat_2_6: 133,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 132,
-          hat_32: 142,
-          hat_33: 147,
-          hat_34: 135,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 150,
-          hat_38: 168,
-          hat_39: 164,
-          hat_41: 144,
-          hat_42: 162
-        },
-        head: {
-          head_11_0: 140,
-          head_11_1: 140,
-          head_11_2: 140,
-          head_11_3: 140,
-          head_11_4: 140,
-          head_11_5: 140,
-          head_11_6: 140,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131
-        }
-      },
-      Ef = ["hat", "head"];
-    class af {
-      constructor() {
-        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = ff, this.pose = {
-          pos: [0, 0, 0],
-          yaw: 0,
-          mode: "flying",
-          seated: !1,
-          moving: !1,
-          clip: void 0
-        }, this.uo = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
-      }
-      step(ff) {
-        var tf;
-        const {
-          feet: If,
-          heading: bf,
-          tuning: ef
-        } = ff, Lf = Math.min(Math.max(ff.dt, 0), .1), {
-          pose: nf,
-          uo: Ef,
-          target: af
-        } = this;
-        if (this.started && Lf > 0) {
-          const ff = Math.hypot(If[0] - this.lastFeet[0], If[1] - this.lastFeet[1], If[2] - this.lastFeet[2]);
-          this.speed += (ff / Lf - this.speed) * Math.min(Lf / .15, 1)
-        }
-        this.lastFeet[0] = If[0], this.lastFeet[1] = If[1], this.lastFeet[2] = If[2];
-        const sf = this.speed > .3;
-        this.stillS = sf ? 0 : this.stillS + Lf;
-        const Df = this.stillS >= .6 && !this.tricking(ef) ? "perched" : "flying";
-        "flying" === Df && "perched" === nf.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += Lf, this.stepTrick(ef, "flying" === Df && sf && this.sinceTakeOffS >= .4, Lf), nf.mode = Df, nf.moving = sf;
-        const uf = Math.sin(bf),
-          Xf = Math.cos(bf);
-        "perched" === Df ? (zf(af, If, ef.perchOffset, uf, Xf), af[1] += ff.headTopY - If[1]) : (zf(af, If, ef.followOffset, uf, Xf), af[1] += df(ef, ff.timeS));
-        const {
-          pos: of
-        } = nf, Cf = Math.hypot(af[0] - of [0], af[1] - of [1], af[2] - of [2]);
-        if (!this.started || Cf > 8 || "perched" === Df && (this.perchLocked || Cf < .05)) this.perchLocked = this.started && "perched" === Df, of [0] = af[0], of [1] = af[1], of [2] = af[2], Ef[0] = Ef[1] = Ef[2] = 0;
-        else {
-          const ff = ef.followStiffness;
-          for (let tf = 0; tf < 3; tf++) Ef[tf] += (ff * ff * (af[tf] - of [tf]) - 2 * ff * Ef[tf]) * Lf, of [tf] += Ef[tf] * Lf
-        }
-        const wf = bf + ef.yawOffset;
-        var Uf;
-        return this.started ? nf.yaw += ((Uf = wf - nf.yaw) - 2 * Math.PI * Math.round(Uf / (2 * Math.PI))) * Math.min(8 * Lf, 1) : nf.yaw = wf, this.started = !0, nf.seated = "perched" === Df && this.perchLocked, nf.clip = null === (tf = ef.clips) || void 0 === tf ? void 0 : tf[this.gL(Df, ef)], nf
-      }
-      reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
-      }
-      tricking(ff) {
-        return void 0 !== ff.trick && this.trickS < ff.trick.lengthS
-      }
-      stepTrick(ff, tf, If) {
-        var bf;
-        this.trickS += If;
-        const {
-          trick: ef
-        } = ff;
-        ef && void 0 !== (null === (bf = ff.clips) || void 0 === bf ? void 0 : bf.trick) && tf && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(ef)), this.untilTrickS -= If, this.untilTrickS <= 0 && !this.tricking(ff) && (this.trickS = 0, this.untilTrickS = this.trickGap(ef)))
-      }
-      trickGap(ff) {
-        let {
-          minGapS: tf,
-          maxGapS: If
-        } = ff;
-        return tf + (If - tf) * this.random()
-      }
-      gL(ff, tf) {
-        return "perched" === ff ? this.perchLocked ? "perch" : "land" : this.tricking(tf) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
-      }
+    Hx(76);
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(759),
+      Bx = Hx(3066),
+      ox = Hx(1391),
+      fx = Hx(4617),
+      cx = Hx(11483),
+      Tx = Hx(1482);
+
+    function px(xx) {
+      return (0, cx.x)(xx, vx.k, cx.f, cx.h, cx.i)
     }
 
-    function df(ff, tf) {
-      return ff.bobAmplitude * Math.sin(2 * Math.PI * ff.bobHz * tf)
-    }
-
-    function sf(ff, tf) {
-      let If = Lf.h;
-      for (const Lf of Ef) {
-        const Ef = ff[Lf];
-        if (void 0 === Ef) continue;
-        const af = (0, bf.c)(nf[Lf], Ef);
-        void 0 !== af && af > If && !Df((0, bf.c)(ef.e[Lf], Ef), tf) && (If = af)
+    function hx(xx) {
+      const Ex = [];
+      for (let Kx = 0; Kx < vx.k; Kx++) {
+        var Hx;
+        Ex.push(null !== (Hx = xx[Kx]) && void 0 !== Hx ? Hx : null)
       }
-      return (If - Lf.h) / 64
+      return Ex
     }
 
-    function Df(ff, tf) {
-      var If;
-      const bf = null !== (If = null === ff || void 0 === ff ? void 0 : ff.attachments) && void 0 !== If ? If : [];
-      return bf.length > 0 && bf.every((ff => {
-        var If, bf;
-        return null !== (If = null === (bf = ff.hideOnArmourPartsEquip) || void 0 === bf ? void 0 : bf.some(tf)) && void 0 !== If && If
+    function Px(xx) {
+      return xx.findIndex((xx => null !== xx))
+    }
+
+    function Zx(xx) {
+      let {
+        closed: Ex,
+        closedDrawing: Hx,
+        closedHighlight: Kx,
+        pad: vx = !1
+      } = xx;
+      return rx()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+        EmoteWheelOverlayPad: vx,
+        EmoteWheelOverlayClosed: Ex,
+        EmoteWheelOverlayClosedDrawing: Ex && Hx,
+        EmoteWheelOverlayClosedHighlight: Ex && Kx
+      })
+    }
+
+    function jx(xx) {
+      return xx.flatMap((xx => {
+        const Ex = null !== xx ? (0, fx.f)("emote", xx) : null;
+        return null !== Ex ? [Ex] : []
       }))
     }
 
-    function zf(ff, tf, If, bf, ef) {
-      const [Lf, nf, Ef] = If;
-      ff[0] = tf[0] + Lf * ef + Ef * bf, ff[1] = tf[1] + nf, ff[2] = tf[2] - Lf * bf + Ef * ef
+    function Yx(xx, Ex, Hx) {
+      const Kx = null !== Ex ? xx[Ex] : null;
+      return null !== Kx ? (0, Bx.i)(Kx).displayName : Hx("emotes:pickEmote")
     }
-  },
-  42257: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => ef,
-      c: () => nf
-    });
-    var bf = If(6993);
-    const ef = "particle-",
-      Lf = new Set(bf.b);
 
-    function nf(ff) {
-      return Lf.has(ff)
+    function Sx(xx) {
+      let {
+        slots: Ex,
+        highlightedSlotIdx: Hx,
+        centreLabel: Kx,
+        onSelect: hx
+      } = xx;
+      const {
+        t: Px
+      } = (0, ox.J)();
+      return (0, Tx.jsxs)("div", {
+        className: "EmoteWheel",
+        style: {
+          width: 2 * cx.u + "rem",
+          height: 2 * cx.u + "rem"
+        },
+        children: [(0, Tx.jsxs)("svg", {
+          className: "EmoteWheelSvg",
+          viewBox: `0 0 ${cx.m} ${cx.m}`,
+          children: [Ex.map(((xx, Ex) => (0, Tx.jsx)("path", {
+            d: px(Ex),
+            className: rx()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: Ex === Hx,
+              EmoteWheelWedgeDisabled: null === xx
+            }),
+            onClick: Ex => {
+              Ex.stopPropagation(), null !== xx && (null === hx || void 0 === hx || hx(xx))
+            },
+            "aria-label": null !== xx ? (0, Bx.i)(xx).displayName : Px("emotes:emptySlot")
+          }, Ex))), (0, Tx.jsx)("circle", {
+            className: "EmoteWheelOuterRing",
+            cx: cx.f,
+            cy: cx.f,
+            r: cx.i
+          }), (0, Tx.jsx)("circle", {
+            className: "EmoteWheelInnerRing",
+            cx: cx.f,
+            cy: cx.f,
+            r: cx.h
+          }), null !== Hx && (0, Tx.jsx)("path", {
+            className: "EmoteWheelWedgeOutline",
+            d: px(Hx)
+          })]
+        }), Ex.map(((xx, Ex) => {
+          const Kx = (0, cx.C)(Ex, vx.k),
+            Bx = cx.c * Math.cos(Kx),
+            ox = cx.c * Math.sin(Kx);
+          return (0, Tx.jsx)("div", {
+            className: rx()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: Ex === Hx,
+              EmoteWheelSlotIconDisabled: null === xx
+            }),
+            style: {
+              left: `calc(50% + ${Bx}rem)`,
+              top: `calc(50% + ${ox}rem)`,
+              backgroundImage: null !== xx ? `url(${(0,fx.f)("emote",xx)})` : void 0
+            },
+            "aria-hidden": !0
+          }, Ex)
+        })), (0, Tx.jsx)("div", {
+          className: "EmoteWheelHint SmallTextBold",
+          children: Kx
+        })]
+      })
     }
   },
-  11342: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => nf,
-      f: () => af,
-      j: () => Ef
+  11469: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Dx,
+      d: () => Qx,
+      f: () => nx
     });
-    If(28);
-    var bf = If(2408),
-      ef = If(1720),
-      Lf = If(1708);
-    const nf = ff => {
-        var tf, If;
-        return (0, Lf.i)() && null !== (tf = null === (If = (0, ef.d)()) || void 0 === If ? void 0 : If.getGlyphForNoaAction(ff)) && void 0 !== tf ? tf : null
-      },
-      Ef = "controllerGlyph:",
-      af = ff => ff.startsWith(Ef);
-    Lf.c, bf.i, bf.e
-  },
-  43457: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      openCharacterPreview: () => jt
-    });
-    var bf = If(42509),
-      ef = If(3082),
-      Lf = If(716),
-      nf = If(40228),
-      Ef = If(3025),
-      af = If(40236),
-      df = If(41153),
-      sf = If(41432),
-      Df = If(42449),
-      zf = If(41730),
-      uf = If(41605),
-      Xf = If(41721),
-      of = If(41610),
-      Cf = If(43402),
-      wf = If(42467),
-      Uf = If(43367),
-      Jf = If(42459),
-      rf = If(42588);
-    If(5152), If(5154);
-    new Set;
-    If(22), If(37291), If(5262);
-    If(109), If(99), If(36), If(987), If(775);
+    var Kx = Hx(76),
+      rx = Hx(6404),
+      vx = Hx(1326),
+      Bx = Hx(1766),
+      ox = Hx(30),
+      fx = Hx(5884),
+      cx = Hx(3066),
+      Tx = Hx(759),
+      px = Hx(2437),
+      hx = Hx(2487),
+      Px = Hx(1391),
+      Zx = Hx(25),
+      jx = Hx(1987),
+      Yx = Hx(11474),
+      Sx = Hx(11486),
+      dx = Hx(11483),
+      Gx = Hx(11493),
+      ux = Hx(11370),
+      ax = Hx(11499),
+      Rx = Hx(4278),
+      tx = Hx(11508),
+      Ax = (Hx(11545), Hx(1482));
+    let bx = null;
 
-    function Tf() {
-      return Promise.all([If.e(300), If.e(362), If.e(0)]).then((() => If(63992)))
+    function Qx() {
+      return null !== bx
     }
-    var Of = If(42592),
-      kf = If(43465),
-      Kf = If(43475),
-      lf = If(42914);
-    var Bf = If(5463),
-      Qf = If(42791);
-    const Yf = [0, 1, 0];
-    class Af {
-      constructor(ff) {
-        this.node = ff, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const tf of ff.getChildTransformNodes()) this.nodesByName.set(tf.name, tf), this.rests.set(tf.name, (0, Qf.g)(tf))
-      }
-      play(ff, tf) {
-        const If = this.clip(ff);
-        If && (If.pose.pose(tf), (0, Qf.o)(If.pose, If.nodes))
-      }
-      clip(ff) {
-        let tf = this.clips.get(ff);
-        if (void 0 === tf) {
-          const If = (0, Qf.j)(ff, (ff => {
-            var tf;
-            return null !== (tf = this.rests.get(ff)) && void 0 !== tf ? tf : null
-          }));
-          tf = If && {
-            pose: If,
-            nodes: If.boneNames.map((ff => this.nodesByName.get(ff)))
-          }, this.clips.set(ff, tf)
+
+    function nx() {
+      return "pad" === bx
+    }
+
+    function wx() {
+      return "inGame" === Zx.d.get("gameState") && !(0, jx.r)()
+    }
+    const Dx = (0, Kx.memo)((function() {
+      const {
+        t: xx
+      } = (0, Px.J)(), {
+        userContext: Ex
+      } = (0, vx.c)(), [Hx, Zx] = (0, Kx.useState)(null), [nx, Dx] = (0, Kx.useState)(null), Fx = (0, Kx.useRef)(null), Xx = (0, Kx.useCallback)((xx => {
+        Fx.current = xx, Dx(xx)
+      }), []), qx = (0, Kx.useRef)(0), gx = (0, Kx.useRef)(null), Vx = (0, Kx.useRef)({
+        x: 0,
+        y: 0
+      }), Ix = (0, Kx.useRef)(null), [lx, yx] = (0, Kx.useState)(0), Ux = (0, Kx.useMemo)((() => {
+        const xx = (0, Rx.s)(Ex);
+        return (0, Yx.m)(xx)
+      }), [Ex, lx, Ex.getOwnedCosmeticPacks(), Ex.dailyDrop]), {
+        keptInPlace: kx,
+        closedDrawing: Mx,
+        closedHighlightSlotIdx: Jx,
+        faceKey: ex,
+        noteOpen: mx
+      } = (0, tx.i)(Ux, Qx);
+      (0, hx.d)("cosmeticsUpdated", (xx => {
+        xx.some((xx => xx.local && "emote" === xx.nH)) && yx((xx => xx + 1))
+      }));
+      const Lx = (0, Kx.useRef)(!1),
+        Ox = (0, Kx.useCallback)((function(xx) {
+          let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === xx && (0, Gx.f)(), Lx.current = Ex, mx(), Vx.current = {
+            x: 0,
+            y: 0
+          }, Xx(null), Zx(xx)
+        }), [Xx, mx]),
+        Wx = (0, Kx.useCallback)((() => {
+          Zx(null), Xx(null), Vx.current = {
+            x: 0,
+            y: 0
+          }
+        }), [Xx]),
+        ix = (0, Kx.useCallback)((xx => {
+          if (Date.now() < qx.current) return;
+          const Ex = (0, cx.i)(xx),
+            Hx = !!Ex.holdUntilMove,
+            Kx = Hx ? 600 : Math.ceil(1e3 * Ex.animation.animation_length / cx.d) + 200;
+          qx.current = Date.now() + Kx, gx.current = xx, px.gameBridge.send("playEmote", xx), px.gameBridge.send("applyTemporaryThirdPerson", Hx ? {} : {
+            durationMs: Kx
+          })
+        }), []);
+      (0, Bx.g)("requestToggleEmoteWheel", (() => {
+        null === Hx ? wx() && Ox("click") : Wx()
+      })), (0, Bx.g)("requestEmoteWheelHoldOpen", (() => {
+        null === Hx && wx() && Ox((0, Sx.b)() ? "hold" : "click")
+      })), (0, Bx.g)("requestEmoteWheelPadOpen", (xx => {
+        null !== Hx || !wx() || (0, ux.b)() || (0, ax.m)() || Ox("pad", xx)
+      })), (0, Bx.g)("requestEmoteRepeatLast", (() => {
+        if (null !== Hx || !wx() || (0, ux.b)() || (0, ax.m)()) return;
+        const xx = gx.current;
+        null !== xx && Ux.includes(xx) ? ix(xx) : Ox("pad", !0)
+      }));
+      const zx = () => {
+        const xx = Fx.current,
+          Ex = null !== xx ? Ux[xx] : null;
+        null !== Ex && "pad" === Hx && Date.now() < qx.current || (Wx(), null !== Ex && ix(Ex))
+      };
+      (0, Bx.g)("emoteWheelPadAim", (xx => {
+        if ("pad" !== Hx) return;
+        const Ex = (0, dx.G)(xx, Tx.k, Fx.current);
+        Xx(null !== Ex && null !== Ux[Ex] ? Ex : null)
+      })), (0, Bx.g)("requestEmoteWheelPadCommit", (xx => {
+        "pad" !== Hx || xx && Lx.current || zx()
+      })), (0, Bx.g)("appManagerUpdated|activeInputDevice", (xx => {
+        null !== Hx && "pad" === Hx !== ("gamepad" === xx) && Wx()
+      })), (0, Kx.useLayoutEffect)((() => (bx = Hx, (0, fx.t)("emoteWheel", "pad" === Hx), ox.l.ap(fx.k), () => {
+        bx = null, (0, fx.t)("emoteWheel", !1), ox.l.ap(fx.k)
+      })), [Hx]), (0, Bx.g)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === Hx && zx()
+      })), (0, Bx.g)("requestEmoteWheelClose", (() => {
+        null !== Hx && Wx()
+      })), (0, Bx.g)("appManagerUpdated|gameState", (xx => {
+        "inGame" !== xx && Wx()
+      }));
+      const Nx = () => {
+        (0, jx.r)() && Wx()
+      };
+      (0, Bx.g)("appManagerUpdated|openEverythingMenuName", Nx), (0, Bx.g)("appManagerUpdated|openInGameMenuName", Nx), (0, Bx.g)("pointerLockUpdate", (xx => {
+        xx || "hold" !== Hx || Wx()
+      })), (0, Kx.useEffect)((() => {
+        if (null === Hx) return;
+        const xx = xx => {
+          "Escape" === xx.key && (xx.stopImmediatePropagation(), xx.preventDefault(), Wx())
+        };
+        return document.addEventListener("keydown", xx, !0), () => {
+          document.removeEventListener("keydown", xx, !0)
         }
-        return tf
-      }
-    }
-
-    function Sf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new zf.n(ff[0] * tf, ff[1] * tf, ff[2] * tf)
-    }
-    class Vf {
-      constructor(ff, tf) {
-        this.ED = ff, this.scale = tf, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
-      }
-      async setPet(ff) {
-        var tf;
-        this.petName = ff, null === (tf = this.shownPet) || void 0 === tf || tf.node.XT(!1), this.shownPet = null;
-        const If = (0, Of.f)(ff);
-        if (!If) return;
-        let bf;
-        try {
-          bf = await this.petNode(If.model)
-        } catch {
-          return
+      }), [Hx, Wx]), (0, rx.b)(!0, "click" === Hx, "EmoteWheelOverlay"), (0, Kx.useEffect)((() => {
+        if ("hold" === Hx) return px.gameBridge.send("holdEmoteWheel", !0), () => {
+          px.gameBridge.send("holdEmoteWheel", !1)
         }
-        this.petName === ff && (bf.node.XT(!0), this.shownPet = bf)
-      }
-      setAura(ff) {
-        const tf = (0, Of.e)(ff);
-        return ff === this.auraName && tf === this.auraTuning || (this.auraName = ff, this.auraTuning = tf, this.auraDrawn = this.showAura(ff, tf)), this.auraDrawn
-      }
-      async showAura(ff, tf) {
-        var If, bf, ef;
-        const Lf = ++this.auraSeq;
-        if (null === (If = this.aura) || void 0 === If || If.dispose(!1), this.aura = null, !tf) return;
-        const nf = await async function() {
-          return (await Tf()).createSceneParticleSystem
-        }().catch((tf => (console.error(`Couldn't load the preview's particles for ${ff}:`, tf), null)));
-        if (!nf || Lf !== this.auraSeq) return;
-        const {
-          scale: Ef
-        } = this, {
-          opts: af,
-          half: df
-        } = (0, Kf.e)(tf), sf = nf(this.ED, `aura|${ff}`, af.capacity), Df = this.particleTexture(tf.particles.texture);
-        sf.texture = Df,
-          function(ff, tf) {
-            var If;
-            ff.blendMode = tf.blendMode, ff.minLifeTime = tf.minLifeTime, ff.maxLifeTime = tf.maxLifeTime, ff.minSize = tf.minSize, ff.maxSize = tf.maxSize, ff.minEmitPower = tf.minEmitPower, ff.maxEmitPower = tf.maxEmitPower;
-            const bf = null !== (If = tf.gravity) && void 0 !== If ? If : [0, 0, 0];
-            ff.gravity = new zf.n(bf[0], bf[1], bf[2]);
-            for (const ef of tf.colorGradients) ff.addColorGradient(ef.timeFraction, (0, lf.i)(ef.minColor), ef.maxColor ? (0, lf.i)(ef.maxColor) : void 0)
-          }(sf, {
-            ...af,
-            minSize: af.minSize * Ef,
-            maxSize: af.maxSize * Ef,
-            minEmitPower: af.minEmitPower * Ef,
-            maxEmitPower: af.maxEmitPower * Ef,
-            gravity: af.gravity && [af.gravity[0] * Ef, af.gravity[1] * Ef, af.gravity[2] * Ef]
-          }), sf.emitRate = af.emitRate, sf.createBoxEmitter(Sf(null !== (bf = af.dir1) && void 0 !== bf ? bf : Yf), Sf(null !== (ef = af.dir2) && void 0 !== ef ? ef : Yf), Sf(df, -Ef), Sf(df, Ef));
-        const [uf, Xf, of] = tf.offset;
-        sf.emitter = new zf.n(uf * Ef, (Xf - 1) * Ef, of * Ef), sf.start(), this.aura = sf;
-        const Cf = Df.mirror;
-        Cf.isReady() || Cf.loadingError || await new Promise((tf => {
-          Cf.onLoadObservable.addOnce((() => {
-            tf()
-          })), Cf.getInternalTexture().onErrorObservable.addOnce((If => {
-            let {
-              message: bf
-            } = If;
-            console.error(`Preview aura ${ff}'s texture failed to load: ${bf}`), tf()
-          }))
+      }), [Hx]), (0, Kx.useEffect)((() => {
+        if ("hold" !== Hx) return;
+        const xx = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          Ex = dx.u * xx,
+          Kx = dx.q * xx,
+          rx = xx => {
+            let Hx = Vx.current.x + xx.movementX,
+              rx = Vx.current.y + xx.movementY;
+            const vx = Math.hypot(Hx, rx);
+            if (vx > Ex) {
+              const xx = Ex / vx;
+              Hx *= xx, rx *= xx
+            }
+            Vx.current = {
+              x: Hx,
+              y: rx
+            }, Xx(function(xx, Ex, Hx, Kx) {
+              if (Math.hypot(xx, Ex) < Hx) return null;
+              const rx = (0, dx.y)(xx, Ex, Tx.k);
+              return null === Kx[rx] ? null : rx
+            }(Hx, rx, Kx, Ux))
+          };
+        return document.addEventListener("mousemove", rx), () => {
+          document.removeEventListener("mousemove", rx)
+        }
+      }), [Hx, Ux, Xx]);
+      const Cx = null === Hx,
+        sx = !Cx || kx;
+      if ((0, Kx.useLayoutEffect)((() => {
+          var xx;
+          null === (xx = Ix.current) || void 0 === xx || xx.toggleAttribute("inert", Cx)
+        }), [Cx, sx]), !sx) return null;
+      const xE = Cx ? Jx : "hold" === Hx || "pad" === Hx ? nx : null,
+        EE = (0, Yx.i)(Ux, Cx ? Jx : nx, xx);
+      return (0, Ax.jsx)("div", {
+        ref: Ix,
+        className: (0, Yx.k)({
+          closed: Cx,
+          closedDrawing: Mx,
+          closedHighlight: null !== Jx,
+          pad: "pad" === Hx
+        }),
+        "aria-hidden": !!Cx || void 0,
+        onMouseDown: Cx ? void 0 : xx => {
+          xx.target === xx.currentTarget && Wx()
+        },
+        children: (0, Ax.jsx)(Yx.d, {
+          slots: Ux,
+          highlightedSlotIdx: xE,
+          centreLabel: EE,
+          onSelect: Cx ? void 0 : xx => {
+            Wx(), ix(xx)
+          }
+        }, ex)
+      })
+    }))
+  },
+  11421: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Bx,
+      f: () => vx
+    });
+    var Kx = Hx(2413);
+    const rx = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      vx = xx => "string" === typeof xx.icon && "" !== xx.icon && "string" === typeof xx.keycode && rx.test(xx.keycode),
+      Bx = xx => "Space" === xx ? "_" : Kx.j[xx]
+  },
+  11486: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx
+    });
+    var Kx = Hx(25);
+
+    function rx() {
+      return !Kx.d.get("isTouchScreen") && null !== document.pointerLockElement
+    }
+  },
+  11517: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => px,
+      g: () => jx,
+      h: () => Zx,
+      l: () => Gx,
+      m: () => Yx,
+      q: () => dx,
+      s: () => Sx
+    });
+    var Kx = Hx(76),
+      rx = Hx(4036),
+      vx = Hx(30),
+      Bx = Hx(25),
+      ox = Hx(11524),
+      fx = Hx(11511),
+      cx = Hx(891),
+      Tx = Hx(11540);
+    const px = 2e3,
+      hx = 2,
+      Px = 8;
+
+    function Zx(xx, Ex) {
+      let {
+        lowPriority: Hx = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Kx = xx.map((xx => {
+        const Ex = new Image;
+        return Hx && (Ex.fetchPriority = "low"), Ex.src = xx, Ex.decode().catch((() => {}))
+      }));
+      return new Promise((xx => {
+        const Hx = setTimeout((() => {
+          xx("timed out")
+        }), Ex);
+        Promise.all(Kx).then((() => {
+          clearTimeout(Hx), xx("decoded")
         }))
-      }
-      writePose(ff) {
-        var tf;
-        if (!this.shownPet) return;
-        const If = (0, Of.f)(this.petName),
-          {
-            scale: bf
-          } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, If);
-        const [ef, Lf, nf] = If.followOffset, {
-          node: Ef
-        } = this.shownPet;
-        Ef.position.set(ef * bf, (Lf + (0, kf.g)(If, ff) - 1) * bf, nf * bf), Ef.rotation.y = If.yawOffset, Ef.ps.YM(If.scale * bf), null !== (tf = If.clips) && void 0 !== tf && tf.fly && this.shownPet.play(If.clips.fly, ff)
-      }
-      isolatePet() {
-        this.petIsolated = !0
-      }
-      writeIsolatedPose(ff, tf) {
-        var If, bf, ef;
-        const {
-          node: Lf
-        } = ff;
-        Lf.position.YM(0), Lf.rotation.y = tf.yawOffset, Lf.ps.YM(1);
-        const nf = null !== (If = null === (bf = tf.clips) || void 0 === bf ? void 0 : bf.perch) && void 0 !== If ? If : null === (ef = tf.clips) || void 0 === ef ? void 0 : ef.fly;
-        nf && ff.play(nf, 0);
-        const {
-          min: Ef,
-          max: af
-        } = Lf.getHierarchyBoundingVectors(!0), df = 2 * this.scale / (af.y - Ef.y);
-        Lf.ps.YM(df), Lf.position.set(-(Ef.x + af.x) / 2 * df, -(Ef.y + af.y) / 2 * df, -(Ef.z + af.z) / 2 * df)
-      }
-      petNode(ff) {
-        let tf = this.petNodes.get(ff);
-        return tf || (tf = (0, Uf.c)(this.ED, ff, void 0, {
-          keepTransforms: !0,
-          backFaceCulling: !0
-        }).then((tf => {
-          const If = new Jf.e(`pet|${ff}`, this.ED);
-          If.XT(!1);
-          for (const ff of tf.rootNodes) ff.parent = If, (0, Uf.f)(ff, !0);
-          return new Af(If)
-        }), (tf => {
-          throw this.petNodes.delete(ff), console.error(`Failed to load preview pet ${ff}:`, tf), tf
-        })), this.petNodes.set(ff, tf)), tf
-      }
-      particleTexture(ff) {
-        let tf = this.particleTextures.get(ff);
-        return tf || (tf = (0, rf.i)(this.ED, (0, Bf.f)(ff)), this.particleTextures.set(ff, tf)), tf
-      }
-    }
-    var jf = If(41739),
-      Rf = If(41748),
-      Pf = If(41766);
-
-    function yf(ff) {
-      const tf = [],
-        If = [],
-        bf = [],
-        ef = [],
-        Lf = void 0 !== ff.width ? ff.width : void 0 !== ff.size ? ff.size : 1,
-        nf = void 0 !== ff.height ? ff.height : void 0 !== ff.size ? ff.size : 1,
-        Ef = 0 === ff.sideOrientation ? 0 : ff.sideOrientation || Rf.e.DEFAULTSIDE,
-        af = Lf / 2,
-        df = nf / 2;
-      If.push(-af, -df, 0), bf.push(0, 0, -1), ef.push(0, Pf.e ? 1 : 0), If.push(af, -df, 0), bf.push(0, 0, -1), ef.push(1, Pf.e ? 1 : 0), If.push(af, df, 0), bf.push(0, 0, -1), ef.push(1, Pf.e ? 0 : 1), If.push(-af, df, 0), bf.push(0, 0, -1), ef.push(0, Pf.e ? 0 : 1), tf.push(0), tf.push(1), tf.push(2), tf.push(0), tf.push(2), tf.push(3), Rf.e._ComputeSides(Ef, If, tf, bf, ef, ff.frontUVs, ff.backUVs);
-      const sf = new Rf.e;
-      return sf.indices = tf, sf.positions = If, sf.normals = bf, sf.uvs = ef, sf
-    }
-
-    function mf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const bf = new jf.d(ff, If);
-      tf.sideOrientation = jf.d._GetDefaultSideOrientation(tf.sideOrientation), bf._originalBuilderSideOrientation = tf.sideOrientation;
-      return yf(tf).applyToMesh(bf, tf.updatable), tf.sourcePlane && (bf.translate(tf.sourcePlane.normal, -tf.sourcePlane.d), bf.setDirection(tf.sourcePlane.normal.scale(-1))), bf
-    }
-    let hf = !1;
-    hf || (hf = !0, Rf.e.CreatePlane = yf, jf.d.CreatePlane = (ff, tf, If, bf, ef) => mf(ff, {
-      size: tf,
-      width: tf,
-      height: tf,
-      sideOrientation: ef,
-      updatable: bf
-    }, If));
-    var vf = If(43440),
-      Nf = If(43428),
-      Gf = If(39628),
-      Zf = If(39646),
-      xf = If(39697);
-    If(1379), If(1431), If(2560), If(1701), If(459);
-    new WeakMap;
-    If(43059), If(43449);
-    If(42569), If(1440), If(2421), If(5470), If(2387), If(11342);
-    If(42257);
-    If(39640), If(39649);
-    Object.create(null), Object.create(null);
-    const Mf = .2 / 64;
-    class Wf {
-      constructor(ff, tf) {
-        this.scale = tf, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new vf.b("previewNametag", this.canvas, ff, !1, Cf.c.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const If = new of.b("previewNametag", ff);
-        If.diffuseTexture = this.texture, If.useAlphaFromDiffuseTexture = !0, If.emissiveColor = Xf.e.White(), If.disableLighting = !0, this.plane = mf("previewNametag", {
-          size: 1
-        }, ff), this.plane.material = If, this.plane.billboardMode = Nf.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.Uy = !1, this.plane.XT(!1)
-      }
-      set(ff) {
-        var tf;
-        if (ff !== this.shown) {
-          if (this.shown = ff, null === (tf = this.stopRedrawing) || void 0 === tf || tf.call(this), this.stopRedrawing = null, null === ff || void 0 === ff || !ff.name) return this.heightPx = 0, void this.plane.XT(!1);
-          xf.j.untilLoadedFor(ff.name).then((() => {
-            this.shown === ff && (this.draw(ff), this.stopRedrawing = (0, xf.f)((() => {
-              this.draw(ff)
-            })))
-          }))
-        }
-      }
-      update(ff, tf) {
-        if (0 === this.heightPx) return;
-        const If = -this.scale,
-          bf = 2.2 + tf,
-          ef = bf * this.scale + If,
-          Lf = ff.position,
-          nf = Math.hypot(Lf.x, Lf.y - ef, Lf.z) / this.scale,
-          Ef = 2 * nf * Math.tan(ff.fov / 2) * ff.mC().getAspectRatio(ff),
-          af = Math.min(function(ff) {
-            let tf = 0;
-            return ff > 5 && (tf = .12 * Math.min(ff - 5, 15), ff > 20 && (tf += .01 * (ff - 20))), 1.4 + tf
-          }(nf), .9 * Ef / (Mf * this.widthPx)),
-          df = af * Mf * this.heightPx;
-        this.plane.position.set(0, If + (bf + .5 * df - .05) * this.scale, 0);
-        const sf = af * Mf * this.scale;
-        this.plane.ps.set(sf * this.widthPx, sf * this.heightPx, 1)
-      }
-      draw(ff) {
-        const tf = (0, Gf.d)(this.canvas),
-          If = (0, Zf.d)({
-            name: ff.name,
-            ranks: ff.ranks,
-            colour: ff.nameColour,
-            mesh: !0
-          }, tf, xf.p);
-        if (null === If) return this.heightPx = 0, void this.plane.XT(!1);
-        this.texture.scaleTo(Math.ceil(2 * If.width), Math.ceil(2 * If.height)), tf.scale(2, 2), If.draw(tf), this.texture.update(), this.widthPx = If.width, this.heightPx = If.height, this.plane.XT(!0)
-      }
-    }
-    var qf = If(125),
-      gf = If(43472);
-    const pf = 2.2 - .05;
-    class Ff {
-      constructor(ff, tf, If) {
-        this.camera = ff, this.scale = tf, this.pitch = If, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
-      }
-      get rise() {
-        return this.nametagRise
-      }
-      wear(ff, tf) {
-        this.worn.set(ff, tf), this.raise()
-      }
-      setFits(ff) {
-        this.fits = ff, this.raise()
-      }
-      orbit(ff) {
-        this.raiseTo(0), ff(), this.raise()
-      }
-      raise() {
-        let ff = 0;
-        for (const [If, bf] of this.worn) {
-          var tf;
-          ff = Math.max(ff, null !== (tf = (0, qf.c)(gf.e[If], bf)) && void 0 !== tf ? tf : 0)
-        }
-        this.nametagRise = this.fits ? Math.max(0, ff / 64 + .1 - pf) : 0, this.raiseTo(this.nametagRise * this.scale)
-      }
-      raiseTo(ff) {
-        const {
-          fov: tf
-        } = this.camera, If = this.pitch, bf = ff => Math.cos(If) + Math.sin(If) * Math.tan(If - Math.PI / 2 + ff), ef = (ff - this.applied) / (bf(tf / 2) - bf(-tf / 2));
-        this.camera.radius += ef, this.camera.target.y -= ef * bf(-tf / 2), this.applied = ff
-      }
-    }
-    var Hf = If(43348);
-    const ft = (tt = 4, It = Hf.m, tt / (8 * It));
-    var tt, It;
-    class bt {
-      constructor(ff, tf) {
-        this.animator = ff, this.attachments = tf, this.walk = null, this.cycle = 0, this.shown = !1
-      }
-      set(ff) {
-        ff !== this.walk && (this.release(), this.walk = ff, this.cycle = 0)
-      }
-      write(ff) {
-        const {
-          walk: tf,
-          animator: If
-        } = this;
-        null !== tf && (If.isAnimationPlaying(af.g.Emote) ? this.release() : (this.cycle = (this.cycle + ff * ft) % 1, tf.bodyPose(If).apply(If, tf.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(tf, this.cycle, 1), this.shown = !0))
-      }
-      release() {
-        null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
-      }
-    }
-    var et = If(42935),
-      Lt = If(43364),
-      nt = (If(43376), If(41785), If(43381), If(37471)),
-      Et = If(39589),
-      dt = If(43483);
-    let ct, st, Dt, zt, ut, Xt, ot, Ct, wt, Ut, Jt, rt, Tt, Ot;
-    const kt = 8.33,
-      Kt = document.createElement("canvas");
-    async function lt() {
-      await new Promise((ff => {
-        setTimeout((() => {
-          ff()
-        }), 100)
       }))
     }
-    Kt.classList.add("CharCustomisationPreviewCanvas");
-    const Bt = {};
 
-    function Qt(ff, tf) {
-      if (!zt) return;
-      const nf = (0, ef.i)();
-      if (nf.rV(!1), bf.c.Player.meshApi.updatePlayerCosmetic(nf.Iy, ot, ff, tf, !0), rt.wear(ff, tf), "cape" === ff)
-        if (tf === Lf.h) ut.XT(!1);
-        else {
-          ut.XT(!0);
-          ut.material.diffuseTexture = new Cf.c(If(43489)(`./cape_${tf}.png`), ut.pW(), {
-            invertY: !1,
-            samplingMode: Cf.c.NEAREST_NEAREST_MIPLINEAR
+    function jx(xx) {
+      let Ex = 0,
+        Hx = 0;
+      const Kx = () => {
+        Ex++, Ex > hx ? xx() : Hx = requestAnimationFrame(Kx)
+      };
+      return Hx = requestAnimationFrame(Kx), () => {
+        cancelAnimationFrame(Hx)
+      }
+    }
+
+    function Yx(xx) {
+      let Ex = () => {};
+      const Hx = () => {
+        Ex = (0, cx.e)((Ex => {
+          Ex.timeRemaining() < Px ? Hx() : xx()
+        }))
+      };
+      return Hx(), () => {
+        Ex()
+      }
+    }
+
+    function Sx(xx, Ex) {
+      let Hx = () => {},
+        Kx = null;
+      const rx = () => {
+        Hx = xx((() => {
+          const xx = (0, Tx.e)();
+          null !== xx ? (Kx = xx, Ex(xx)) : Hx = (0, Tx.o)(rx)
+        }))
+      };
+      return rx(), () => {
+        var xx;
+        Hx(), null === (xx = Kx) || void 0 === xx || xx()
+      }
+    }
+
+    function dx(xx, Ex) {
+      return Sx((Ex => function(xx, Ex) {
+        let Hx, Kx = !1,
+          rx = () => {};
+        const vx = () => {
+          if (Kx) return;
+          const Bx = xx.pollMsUntilIdle();
+          Bx > 0 ? Hx = setTimeout(vx, Bx) : rx = (0, cx.e)((Hx => {
+            Kx || (Hx.timeRemaining() < Px || xx.pollMsUntilIdle() > 0 ? vx() : Ex())
+          }))
+        };
+        return vx(), () => {
+          Kx = !0, clearTimeout(Hx), rx()
+        }
+      }(xx, Ex)), Ex)
+    }
+
+    function Gx(xx, Ex) {
+      let {
+        drawsOnShow: Hx = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const cx = (0, rx.j)(),
+        [Tx, px] = (0, Kx.useState)((() => cx.shown || !Hx && Bx.d.get("isAppSkipped")));
+      return (0, Kx.useEffect)((() => {
+        if (Tx) return;
+        let Kx, rx = !1,
+          hx = () => {},
+          Px = performance.now(),
+          Zx = () => {},
+          Yx = !Hx,
+          Sx = null,
+          Gx = null,
+          ux = () => {};
+        const ax = () => {
+            var xx;
+            ux(), null === (xx = Gx) || void 0 === xx || xx.stop(), Gx = null
+          },
+          Rx = Ex => {
+            rx || (rx = !0, ax(), px(!0), (0, ox.s)(xx, Ex, performance.now() - Px))
+          },
+          tx = Hx ? () => {} : cx.whenShown((() => {
+            Rx("cut short as the in-game UI showed")
+          })),
+          Ax = vx.l.subscribe("appManagerUpdated|isAppSkipped", (xx => {
+            if (xx && Yx) Rx("cut short by a full-screen prompt");
+            else if (!xx && null !== Sx) {
+              const xx = Sx;
+              Sx = null, xx()
+            }
+          }));
+        return Yx && Bx.d.get("isAppSkipped") && Rx("cut short by a full-screen prompt"), rx || Ex({
+          over: () => rx,
+          afterFrames: xx => {
+            hx = jx((() => {
+              rx || xx()
+            }))
+          },
+          whenShown: xx => {
+            const Ex = () => {
+              rx || (Yx = !0, Px = performance.now(), xx())
+            };
+            Zx = cx.whenShown((() => {
+              Bx.d.get("isAppSkipped") ? Sx = Ex : Ex()
+            }))
+          },
+          whenIdle: xx => {
+            ux = dx(Gx ??= (0, fx.b)(), (Ex => {
+              rx ? Ex() : xx(Ex)
+            }))
+          },
+          after: (xx, Ex) => {
+            Kx = setTimeout((() => {
+              rx || Ex()
+            }), xx)
+          },
+          finish: Rx
+        }), () => {
+          rx = !0, clearTimeout(Kx), hx(), ax(), tx(), Zx(), vx.l.unsubscribe(Ax)
+        }
+      }), []), !Tx
+    }
+  },
+  11540: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => cx,
+      e: () => Tx,
+      i: () => hx,
+      l: () => fx,
+      m: () => ox,
+      o: () => px
+    });
+    const Kx = new Set;
+    let rx = 0,
+      vx = null;
+    const Bx = new Set;
+
+    function ox(xx) {
+      const Ex = rx;
+      return () => {
+        rx === Ex && function(xx) {
+          Kx.add(xx)
+        }(xx)
+      }
+    }
+
+    function fx(xx) {
+      return Kx.has(xx)
+    }
+
+    function cx(xx) {
+      return `chat effect ${xx}`
+    }
+
+    function Tx() {
+      if (null !== vx) return null;
+      const xx = Symbol("prewarm look");
+      return vx = xx, () => {
+        if (vx === xx) {
+          vx = null;
+          for (const xx of [...Bx]) Bx.delete(xx), xx()
+        }
+      }
+    }
+
+    function px(xx) {
+      const Ex = () => {
+        xx()
+      };
+      return Bx.add(Ex), () => {
+        Bx.delete(Ex)
+      }
+    }
+
+    function hx() {
+      Kx.clear(), rx++
+    }
+  },
+  11483: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      C: () => Tx,
+      F: () => hx,
+      G: () => Px,
+      c: () => vx,
+      f: () => ox,
+      h: () => cx,
+      i: () => fx,
+      m: () => Bx,
+      q: () => rx,
+      u: () => Kx,
+      x: () => Zx,
+      y: () => px
+    });
+    const Kx = 14,
+      rx = 6,
+      vx = (Kx + rx) / 2,
+      Bx = 200,
+      ox = Bx / 2,
+      fx = Bx / 2 - 1,
+      cx = rx / Kx * (Bx / 2),
+      Tx = (xx, Ex) => -Math.PI / 2 + 2 * xx * Math.PI / Ex,
+      px = (xx, Ex, Hx) => {
+        const Kx = 2 * Math.PI / Hx;
+        return (Math.round((Math.atan2(Ex, xx) + Math.PI / 2) / Kx) % Hx + Hx) % Hx
+      },
+      hx = .5,
+      Px = (xx, Ex, Hx) => Math.hypot(xx.x, xx.y) < hx ? Hx : px(xx.x, xx.y, Ex),
+      Zx = (xx, Ex, Hx, Kx, rx) => {
+        const vx = Math.PI / Ex,
+          Bx = Tx(xx, Ex),
+          ox = Bx - vx,
+          fx = Bx + vx,
+          cx = (xx, Ex) => `${Hx+xx*Math.cos(Ex)} ${Hx+xx*Math.sin(Ex)}`;
+        return [`M ${cx(Kx,ox)}`, `L ${cx(rx,ox)}`, `A ${rx} ${rx} 0 0 1 ${cx(rx,fx)}`, `L ${cx(Kx,fx)}`, `A ${Kx} ${Kx} 0 0 0 ${cx(Kx,ox)}`, "Z"].join(" ")
+      }
+  },
+  11508: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => px,
+      f: () => Px,
+      i: () => Zx
+    });
+    var Kx = Hx(76),
+      rx = Hx(25),
+      vx = Hx(11511),
+      Bx = Hx(11517),
+      ox = Hx(11540),
+      fx = Hx(11474),
+      cx = Hx(11524),
+      Tx = Hx(2888);
+    const px = 150,
+      hx = 1e3;
+
+    function Px() {
+      const xx = (0, Tx.p)("wheelClosedDraw");
+      return "zero" === xx || "off" === xx ? xx : "nearZero"
+    }
+
+    function Zx(xx, Ex) {
+      const [Hx, Tx] = (0, Kx.useState)(!1), [Zx, jx] = (0, Kx.useState)(!1), [Yx, Sx] = (0, Kx.useState)(null), [dx, Gx] = (0, Kx.useState)(0), ux = (0, Kx.useRef)(null), ax = (0, Kx.useRef)(xx);
+      ax.current = xx;
+      const Rx = (0, Kx.useRef)(Ex);
+      Rx.current = Ex;
+      const tx = (0, Kx.useCallback)((() => {
+        const xx = ux.current;
+        null !== xx && (xx(), Gx((xx => xx + 1))), Tx(!0)
+      }), []);
+      return (0, Kx.useEffect)((() => {
+        const xx = Px();
+        if ("off" === xx) return void(0, cx.d)();
+        const Ex = "nearZero" === xx,
+          Hx = (0, vx.b)(),
+          Kx = performance.now();
+        let Zx, Yx = !1,
+          dx = () => {},
+          Gx = () => {};
+        const tx = () => {
+            dx(), Gx(), clearTimeout(Zx)
+          },
+          Ax = xx => {
+            Yx = !0, Hx.stop(), (0, cx.h)(xx, performance.now() - Kx, Ex ? .004 : 0)
+          },
+          bx = xx => {
+            dx = (0, Bx.q)(Hx, (Ex => {
+              if (Rx.current() || rx.d.get("isAppSkipped")) return Ex(), void(Zx = setTimeout((() => {
+                bx(xx)
+              }), hx));
+              xx(Ex)
+            }))
+          },
+          Qx = () => {
+            bx((xx => {
+              if ((0, ox.l)("emote wheel highlight")) return xx(), void Ax("its highlight drawn in the join's waits");
+              const Hx = (0, fx.l)(ax.current);
+              if (Hx < 0) return xx(), void Ax("with no emote to highlight");
+              const Kx = () => {
+                ux.current = null, Sx(null), jx(!1)
+              };
+              ux.current = () => {
+                tx(), Kx(), Qx()
+              }, jx(Ex), Sx(Hx);
+              const rx = (0, ox.m)("emote wheel highlight");
+              Gx = (0, Bx.g)((() => {
+                Zx = setTimeout((() => {
+                  Kx(), Ex && rx(), xx(), Ax("with its highlight")
+                }), px)
+              }))
+            }))
+          };
+        return bx((xx => {
+          Tx(!0), jx(Ex);
+          const Hx = (0, ox.m)("emote wheel closed");
+          Gx = (0, Bx.g)((() => {
+            jx(!1), Ex && Hx(), xx(), (0, ox.l)("emote wheel highlight") ? Ax("its highlight drawn in the join's waits") : (0, Bx.h)((0, fx.f)(ax.current), Bx.d).then((() => {
+              Yx || Qx()
+            }))
+          }))
+        })), () => {
+          Yx = !0, tx(), Hx.stop(), ux.current = null
+        }
+      }), []), {
+        keptInPlace: Hx,
+        closedDrawing: Zx,
+        closedHighlightSlotIdx: Yx,
+        faceKey: dx,
+        noteOpen: tx
+      }
+    }
+  },
+  11565: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx
+    });
+    var Kx = Hx(76),
+      rx = Hx(11451),
+      vx = Hx(4028);
+
+    function Bx() {
+      const xx = (0, vx.l)("shopInfo"),
+        [, Ex] = (0, Kx.useState)((() => (0, rx.e)(xx)));
+      return (0, vx.i)("shopInfo", (xx => {
+        Ex((0, rx.e)(xx))
+      })), !(0, rx.e)(xx)
+    }
+  },
+  11415: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      d: () => Bx,
+      g: () => ox,
+      h: () => rx
+    });
+    var Kx = Hx(11421);
+    const rx = xx => {
+        const Ex = [];
+        xx.holdingGun && Ex.push({
+          kind: "reload"
+        }), xx.touchscreenActionButton && Ex.push({
+          kind: "touchButton",
+          label: xx.touchscreenActionButton
+        });
+        for (const vx of null !== (Hx = null === (rx = xx.customButtons) || void 0 === rx ? void 0 : rx.filter(Kx.f)) && void 0 !== Hx ? Hx : []) {
+          var Hx, rx;
+          Ex.push({
+            kind: "customButton",
+            id: vx.id,
+            icon: vx.icon,
+            description: vx.description
           })
         }
-      "walk" !== ff ? "pet" === ff ? Bt.pet = Ut.setPet(tf) : "aura" === ff ? Bt.aura = Ut.setAura(tf) : Bt[ff] = wt.update(ff, tf) : Ot.set((0, et.b)(tf))
-    }
-
-    function Yt(ff, tf) {
-      const [If, bf] = (0, Et.f)(ff, tf, window.devicePixelRatio);
-      ct.setSize(Math.max(If, Math.floor(ff)), Math.max(bf, Math.floor(tf)))
-    }
-    let At = 0;
-    class St {
-      constructor(ff, tf) {
-        var If;
-        this.framing = tf, this.ready = Tt, this.dev = {
-          canvas: () => Kt,
-          captureFrame: ff => (0, dt.e)((() => this.closed ? null : Kt), (ff => {
-            const tf = Dt.onAfterRenderObservable.addOnce(ff);
-            return () => {
-              Dt.onAfterRenderObservable.remove(tf)
-            }
-          }), ff),
-          isolateHead(ff) {
-            const tf = Xt.getNodeNames(ot);
-            for (let If = 0; If < tf.length; If++) "HeadMesh" !== tf[If] && "__root__" !== tf[If] && "TorsoNode" !== tf[If] && Xt.setNodeEnabled(ot, If, !1);
-            if (ff) {
-              const ff = Xt.getNamedNode(ot, "HeadMesh");
-              Xt.setNodeDisableColorWrite(ot, ff, !0, (ff => {
-                const tf = new of.b(`${ff.name}_depthOnly`, ff.pW());
-                return tf.disableColorWrite = !0, tf
-              }))
-            }
-            Xt.setPosition(ot, 0, -12, 0), Jt.set(null), Qt("pet", "pet_none"), Qt("aura", "aura_none"), Qt("walk", "walk_none")
-          },
-          fitOutfit: ff => {
-            rt.setFits(ff && "player" === this.framing)
-          },
-          isolatePet() {
-            const ff = Xt.getNodeNames(ot).length;
-            for (let tf = 0; tf < ff; tf++) Xt.setNodeEnabled(ot, tf, !1);
-            ut.XT(!1), Qt("aura", "aura_none"), Jt.set(null), Ut.isolatePet()
-          }
-        }, this.closed = !1, this.resetCamera(), null === (If = Jt) || void 0 === If || If.set(null);
-        const bf = ff.getBoundingClientRect();
-        Yt(bf.width, bf.height), At++, ct.stopRenderLoop(), ct.runRenderLoop((() => {
-          var ff, tf, If, bf, ef;
-          const Lf = ct.getDeltaTime();
-          null === (ff = Ot) || void 0 === ff || ff.write(Lf), null === (tf = Ct) || void 0 === tf || tf.render(Lf);
-          const nf = performance.now() / 1e3;
-          null === (If = wt) || void 0 === If || If.writePoses(nf), null === (bf = Ut) || void 0 === bf || bf.writePose(nf), null === (ef = Jt) || void 0 === ef || ef.update(st, rt.rise), Dt.render()
-        }))
-      }
-      isReady() {
-        return !!zt
-      }
-      setCosmetic(ff, tf) {
-        Qt(ff, tf)
-      }
-      setArmour(ff) {}
-      setParked(ff) {}
-      setStill(ff) {}
-      setNametag(ff) {
-        var tf;
-        null === (tf = Jt) || void 0 === tf || tf.set(ff)
-      }
-      playEmote(ff) {
-        if (!Ct) return;
-        if (!ff) return void Ct.stopAnimation(af.g.Emote);
-        const tf = (0, nf.e)((0, Ef.g)(ff).animation);
-        Ct.startAnimation(tf, af.g.Emote, 0, Ef.d)
-      }
-      async untilDrawn(ff) {
-        if (await lt(), "cape" === ff && ut) {
-          const ff = ut.material,
-            tf = null === ff || void 0 === ff ? void 0 : ff.diffuseTexture;
-          tf && !tf.isReady() && (await new Promise((ff => {
-            tf.onLoadObservable.addOnce((() => {
-              ff()
-            }))
-          })), await lt())
+        return Ex
+      },
+      vx = xx => xx.length >= 2,
+      Bx = xx => "specialAction" !== xx.kind,
+      ox = (xx, Ex) => {
+        if (null === xx || null === Ex) return xx === Ex;
+        if (xx.kind !== Ex.kind) return !1;
+        switch (xx.kind) {
+          case "reload":
+            return !0;
+          case "specialAction":
+            return xx.action === Ex.action;
+          case "customButton":
+            return xx.id === Ex.id && xx.icon === Ex.icon;
+          case "touchButton":
+            return xx.label === Ex.label
         }
-        Bt[ff] && (await Bt[ff], await lt()), await Dt.whenReadyAsync(), await new Promise((ff => {
-          Dt.onAfterRenderObservable.addOnce((() => {
-            ff()
-          }))
-        }))
       }
-      setOrbit(ff) {
-        Vt(ff)
+  },
+  11406: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Tx,
+      g: () => Px,
+      j: () => px,
+      n: () => Zx
+    });
+    var Kx = Hx(76),
+      rx = Hx(30),
+      vx = Hx(1766),
+      Bx = Hx(11415),
+      ox = Hx(11428);
+    let fx = null;
+    const cx = () => fx,
+      Tx = xx => {
+        (0, Bx.g)(fx, xx) || (fx = xx, rx.l.ap(ox.e, fx))
+      },
+      px = () => {
+        const [xx, Ex] = (0, Kx.useState)(cx);
+        return (0, vx.g)(ox.e, Ex), xx
+      };
+    let hx = !1;
+    const Px = xx => {
+        xx !== hx && (hx = xx, rx.l.ap(ox.f, xx))
+      },
+      Zx = () => {
+        const [xx, Ex] = (0, Kx.useState)(hx);
+        return (0, vx.g)(ox.f, Ex), xx
       }
-      resetCamera() {
-        st.inertialAlphaOffset = 0, st.inertialBetaOffset = 0, st.inertialRadiusOffset = 0, rt.setFits("player" === this.framing), Vt(nt.e[this.framing])
+  },
+  11428: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      e: () => Kx,
+      f: () => rx,
+      h: () => ox,
+      i: () => fx,
+      k: () => cx,
+      l: () => Bx
+    });
+    const Kx = "controllerActionHintChanged",
+      rx = "controllerActionWheelHintChanged",
+      vx = "controllerOpenChat",
+      Bx = "controllerSneakToggledChanged",
+      ox = "controllerAttackLatchedChanged",
+      fx = "controllerDropStackHoldChanged",
+      cx = "controllerPickBlockHintChanged"
+  },
+  11349: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      h: () => vx,
+      i: () => fx,
+      j: () => ox
+    });
+    var Kx = Hx(1766),
+      rx = Hx(1729);
+    const vx = "controllerInventoryCursorChanged",
+      Bx = {
+        showing: !1,
+        kind: null,
+        holding: !1,
+        slotHasItem: !1,
+        pressHints: null,
+        hasCategories: !1,
+        hasList: !1,
+        openButtonCloses: !1,
+        steppingSlots: !1,
+        quickMoveToHotbar: !1,
+        dropStackHold: null,
+        hotbarPicking: !1
+      },
+      ox = () => {
+        var xx, Ex;
+        return (0, Kx.j)(vx, null !== (xx = null === (Ex = (0, rx.g)()) || void 0 === Ex ? void 0 : Ex.getInventoryCursorState()) && void 0 !== xx ? xx : Bx)
+      },
+      fx = () => {
+        var xx, Ex;
+        return null !== (xx = null === (Ex = (0, rx.g)()) || void 0 === Ex ? void 0 : Ex.isPadSteppingSlots()) && void 0 !== xx && xx
       }
-      resize(ff, tf) {
-        Yt(ff, tf)
+  },
+  11342: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => hx,
+      g: () => ox,
+      j: () => fx,
+      k: () => Bx,
+      o: () => vx,
+      r: () => Tx,
+      u: () => px
+    });
+    let Kx = null;
+    const rx = new Set,
+      vx = xx => (Kx = xx, () => {
+        if (Kx === xx) {
+          Kx = null;
+          for (const xx of rx) xx()
+        }
+      }),
+      Bx = xx => (rx.add(xx), () => {
+        rx.delete(xx)
+      }),
+      ox = () => Kx,
+      fx = () => null !== Kx;
+    let cx = null;
+    const Tx = xx => {
+        cx = xx
+      },
+      px = () => {
+        const xx = cx;
+        return cx = null, xx
+      },
+      hx = (xx, Ex) => {
+        var Hx, Kx;
+        return null !== (Hx = null !== (Kx = xx.find((xx => xx.element === Ex))) && void 0 !== Kx ? Kx : xx.find((xx => xx.element.contains(Ex)))) && void 0 !== Hx ? Hx : null
       }
-      close() {
-        var ff;
-        this.closed || (this.closed = !0, At--, 0 === At && (ct.stopRenderLoop(), null === (ff = Jt) || void 0 === ff || ff.set(null)))
+  },
+  11352: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => vx,
+      d: () => Bx
+    });
+    var Kx = Hx(76);
+    const rx = new WeakMap,
+      vx = xx => {
+        var Ex, Hx;
+        return null !== (Ex = null === (Hx = rx.get(xx)) || void 0 === Hx ? void 0 : Hx.current) && void 0 !== Ex ? Ex : null
+      },
+      Bx = (xx, Ex) => {
+        const Hx = (0, Kx.useRef)(Ex);
+        Hx.current = Ex;
+        const vx = (0, Kx.useRef)(null);
+        (0, Kx.useEffect)((() => {
+          const Ex = xx.current,
+            Kx = vx.current;
+          Ex !== Kx && (Kx && rx.get(Kx) === Hx && rx.delete(Kx), vx.current = Ex, Ex && rx.set(Ex, Hx))
+        })), (0, Kx.useEffect)((() => () => {
+          const xx = vx.current;
+          xx && rx.get(xx) === Hx && rx.delete(xx), vx.current = null
+        }), [])
+      }
+  },
+  11554: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      g: () => fx,
+      i: () => ox
+    });
+    Hx(30);
+    var Kx = Hx(2433),
+      rx = Hx(1729),
+      vx = Hx(1722);
+    const Bx = xx => {
+        var Ex, Hx;
+        return (0, vx.k)() && null !== (Ex = null === (Hx = (0, rx.g)()) || void 0 === Hx ? void 0 : Hx.getGlyphForNoaAction(xx)) && void 0 !== Ex ? Ex : null
+      },
+      ox = "controllerGlyph:",
+      fx = xx => xx.startsWith(ox);
+    vx.d, Kx.g, Kx.d
+  },
+  10838: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx,
+      f: () => fx,
+      h: () => vx
+    });
+    const Kx = (xx, Ex) => {
+        var Hx, Kx;
+        return null !== (Hx = xx && (null === (Kx = Object.getOwnPropertyDescriptor(xx, Ex)) || void 0 === Kx ? void 0 : Kx.get)) && void 0 !== Hx ? Hx : null
+      },
+      rx = xx => {
+        const Ex = xx.vendorName;
+        return "string" === typeof Ex ? Ex : void 0
+      },
+      vx = xx => {
+        const Ex = xx;
+        return {
+          index: Ex.index,
+          id: Ex.id,
+          connected: Ex.connected,
+          mapping: Ex.mapping,
+          buttons: Array.from(Ex.buttons, (xx => ({
+            pressed: xx.pressed,
+            value: xx.value
+          }))),
+          axes: Array.from(Ex.axes),
+          vendorName: rx(xx)
+        }
+      },
+      Bx = ((xx, Ex) => {
+        const Hx = Kx(xx, "index"),
+          vx = Kx(xx, "id"),
+          Bx = Kx(xx, "connected"),
+          ox = Kx(xx, "mapping"),
+          fx = Kx(xx, "buttons"),
+          cx = Kx(xx, "axes"),
+          Tx = Kx(Ex, "pressed"),
+          px = Kx(Ex, "value");
+        return Hx && vx && Bx && ox && fx && cx && Tx && px ? xx => {
+          const Ex = fx.call(xx),
+            Kx = cx.call(xx),
+            hx = {
+              index: Number(Hx.call(xx)),
+              id: String(vx.call(xx)),
+              connected: !0 === Bx.call(xx),
+              mapping: String(ox.call(xx)),
+              buttons: [],
+              axes: [],
+              vendorName: rx(xx)
+            };
+          for (let Hx = 0; Hx < Ex.length; Hx++) hx.buttons.push({
+            pressed: !0 === Tx.call(Ex[Hx]),
+            value: Number(px.call(Ex[Hx]))
+          });
+          for (let Hx = 0; Hx < Kx.length; Hx++) hx.axes.push(Number(Kx[Hx]));
+          return hx
+        } : null
+      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
+      ox = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      fx = () => ox ? ox.call(navigator) : []
+  },
+  10844: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => rx
+    });
+    const Kx = xx => ({
+        pressed: xx,
+        value: xx ? 1 : 0
+      }),
+      rx = xx => {
+        const Ex = Ex => {
+            var Hx;
+            return null !== (Hx = xx.buttons[Ex]) && void 0 !== Hx ? Hx : Kx(!1)
+          },
+          Hx = Ex => {
+            var Hx;
+            return null !== (Hx = xx.axes[Ex]) && void 0 !== Hx ? Hx : 0
+          },
+          rx = xx.axes.length > 9,
+          vx = rx ? (xx => {
+            const Ex = 0 !== xx;
+            return {
+              up: Ex && (xx >= -1 && xx < -.7 || xx >= .95 && xx <= 1),
+              right: Ex && xx >= -.75 && xx < -.1,
+              down: Ex && xx >= -.2 && xx < .45,
+              left: Ex && xx >= .4 && xx <= 1
+            }
+          })(Hx(9)) : {
+            up: Hx(5) < -.5,
+            down: Hx(5) > .5,
+            left: Hx(4) < -.5,
+            right: Hx(4) > .5
+          };
+        return {
+          ...xx,
+          mapping: "standard",
+          buttons: [Ex(1), Ex(2), Ex(0), Ex(3), Ex(4), Ex(5), Ex(6), Ex(7), Ex(8), Ex(9), Ex(10), Ex(11), Kx(vx.up), Kx(vx.down), Kx(vx.left), Kx(vx.right), Ex(12)],
+          axes: [Hx(0), Hx(1), Hx(2), Hx(rx ? 5 : 3)]
+        }
+      }
+  },
+  11376: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx,
+      f: () => rx
+    });
+    let Kx = null;
+    const rx = function(xx) {
+        const Ex = {
+          cycle: xx,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return Kx = Ex, () => {
+          Kx === Ex && (Kx = null)
+        }
+      },
+      vx = () => {
+        var xx;
+        return null !== (xx = Kx) && void 0 !== xx && xx.canCycle() ? Kx.cycle : null
+      }
+  },
+  11499: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx,
+      d: () => Bx,
+      f: () => vx,
+      h: () => Kx,
+      j: () => ox,
+      m: () => cx,
+      o: () => Tx
+    });
+    const Kx = "controllerActionWheelOpen",
+      rx = "controllerActionWheelAim",
+      vx = "controllerActionWheelCommit",
+      Bx = "controllerActionWheelClose",
+      ox = "controllerActionWheelPick";
+    let fx = !1;
+    const cx = () => fx,
+      Tx = xx => {
+        fx = xx
+      }
+  },
+  11493: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => vx,
+      f: () => rx
+    });
+    let Kx = 0;
+    const rx = () => {
+        Kx++
+      },
+      vx = () => Kx
+  },
+  11370: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => fx,
+      d: () => rx,
+      g: () => Bx,
+      i: () => vx,
+      k: () => Kx,
+      n: () => cx
+    });
+    const Kx = "controllerQuickChatWheelOpen",
+      rx = "controllerQuickChatWheelAim",
+      vx = "controllerQuickChatWheelCommit",
+      Bx = "controllerQuickChatWheelClose";
+    let ox = !1;
+    const fx = () => ox,
+      cx = xx => {
+        ox = xx
+      }
+  },
+  11524: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => jx,
+      h: () => hx,
+      l: () => Px,
+      o: () => Zx,
+      s: () => px,
+      u: () => Tx
+    });
+    var Kx = Hx(30),
+      rx = Hx(11533),
+      vx = Hx(2888);
+    const Bx = 40;
+    let ox = !1,
+      fx = 0;
+
+    function cx() {
+      let xx = 0;
+      return Ex => {
+        xx >= Bx || (xx++, (0, vx.m)("frame", `${Ex} at ${(0,rx.c)(performance.now())} ms${xx===Bx?" (last of these lines)":""}`))
       }
     }
 
-    function Vt(ff) {
-      let {
-        yaw: tf,
-        pitch: If,
-        radius: bf,
-        target: ef
-      } = ff;
-      rt.orbit((() => {
-        st.alpha = tf, st.beta = If, bf && (st.radius = bf), ef && st.target.set(ef[0], ef[1], ef[2])
+    function Tx() {
+      if (fx = 0, ox) return;
+      ox = !0;
+      const xx = cx();
+      Kx.l.subscribe("cameraZoomSet", (Ex => {
+        0 === fx && Ex > 0 ? xx(`zoom left first person (to ${Ex.toFixed(1)})`) : fx > 0 && 0 === Ex && xx("zoom back to first person"), fx = Ex
+      }));
+      const Ex = cx(),
+        Hx = {
+          requestEmoteWheelHoldOpen: "held key",
+          requestToggleEmoteWheel: "toggle",
+          requestEmoteWheelPadOpen: "pad",
+          requestEmoteRepeatLast: "pad tap, or the last emote"
+        };
+      for (const [rx, vx] of Object.entries(Hx)) Kx.l.subscribe(rx, (() => {
+        Ex(`emote wheel asked for (${vx})`)
       }))
     }
 
-    function jt(ff, tf) {
-      return ff.appendChild(Kt), ct || function() {
-        ct = new df.d(Kt, !0, {
-          preserveDrawingBuffer: !0
-        });
-        const ff = (0, ef.i)();
-        ct.Kx = ff.Hs.engine.Kx, Dt = new sf.d(ct), Dt.clearColor = new Xf.g(0, 0, 0, 0), Dt.ambientColor = new Xf.e(1, 1, 1), st = new Df.b("Lz", 0, 0, 1, zf.n.Zero(), Dt), st.attachControl(Kt, !0), st.panningSensibility = 0, rt = new Ff(st, kt, nt.e.player.pitch), Tt = (0, bf.m)("Player", Dt, !0).then((tf => {
-          zt = tf.meshApi, ut = tf.capeMesh, Xt = ff.Hs.Cx, ot = (0, bf.g)("Player", kt, !0, !0), Xt.setPosition(ot, 0, -kt, 0);
-          const If = Xt.getNamedNode(ot, "BodyMesh");
-          Xt.attachTransformNode(ut, ot, If), Xt.set(ot, "aOpacity", 1), Xt.Fq(ot, "aOpacity", 1), wt = new Uf.b(Dt, Xt, ot), Ut = new Vf(Dt, kt), Jt = new Wf(Dt, kt), Ct = new wf.b, Ct.FD = ff, Ct.thinInstMgr = Xt, Ct.Ix = ot, Ct.vx = Xt.Ey(ot, 0), Ct.modelLifeformType = "Player", Ct.nodeNameAliases = (0, Lt.d)("Player").nodeNameAliases, Ot = new bt(Ct, wt);
-          const ef = ut.FW().boundingBox;
-          ut.position.y = ((24 - ef.maximum.y + ef.minimum.y) / 2 - 1 / 32) / kt, ut.position.z = -1 / kt, ut.rotationQuaternion = null;
-          const Lf = Math.PI / 18,
-            nf = ef.maximum.y / kt;
-          ut.rotation.x = Lf;
-          const Ef = Math.cos(Lf),
-            af = Math.sin(Lf);
-          ut.position.y += nf * (1 - Ef) + 0 * af, ut.position.z -= nf * af + 0 * (1 - Ef);
-          const df = new of.b("capeMaterial", ut.pW());
-          ut.material = df;
-          const sf = new Xf.e(1, 1, 1);
-          df.diffuseColor = new Xf.e, df.specularColor = new Xf.e, df.emissiveColor = new Xf.e, df.ambientColor = new Xf.e, sf.scaleToRef(.43, df.diffuseColor), sf.scaleToRef(1.75, df.ambientColor), df.freeze();
-          const Df = new uf.c("light", new zf.n(-.1, 1, -.3), Dt);
-          Df.diffuse = new Xf.e(1, 1, 1), Df.specular = new Xf.e(1, 1, 1), Df.groundColor = new Xf.e(.5, .5, .5)
-        }))
-      }(), new St(ff, tf)
+    function px(xx, Ex, Hx) {
+      (0, vx.q)("frame") && (0, vx.m)("frame", `${xx} prewarm ${Ex} after ${Math.round(Hx)} ms, at ${(0,rx.c)(performance.now())} ms`)
+    }
+
+    function hx(xx, Ex, Hx) {
+      (0, vx.q)("frame") && (0, vx.m)("frame", `emote wheel drawn closed (opacity ${Hx}) ${xx} after ${Math.round(Ex)} ms, at ${(0,rx.c)(performance.now())} ms`)
+    }
+
+    function Px(xx, Ex, Hx) {
+      (0, vx.q)("frame") && (0, vx.m)("frame", `join wait prewarm ${xx} ${Ex} after ${Math.round(Hx)} ms, at ${(0,rx.c)(performance.now())} ms`)
+    }
+
+    function Zx(xx) {
+      (0, vx.q)("frame") && (0, vx.m)("frame", `join wait prewarm off (${xx}), at ${(0,rx.c)(performance.now())} ms`)
+    }
+
+    function jx() {
+      (0, vx.q)("frame") && (0, vx.m)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,rx.c)(performance.now())} ms`)
     }
   },
-  37291: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Lf
+  11511: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => hx
     });
-    var bf = If(1494);
+    var Kx = Hx(1513),
+      rx = Hx(2192),
+      vx = Hx(10838),
+      Bx = Hx(1740),
+      ox = Hx(10844);
+    const fx = 2e3,
+      cx = 300,
+      Tx = .25,
+      px = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
 
-    function ef() {
-      var ff, tf;
-      return null !== (ff = null === (tf = screen.orientation) || void 0 === tf ? void 0 : tf.type) && void 0 !== ff ? ff : innerWidth > innerHeight ? "landscape" : "portrait"
-    }
-    const Lf = new class {
-      constructor() {
-        this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
-          document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
-        }
-      }
-      isHeld() {
-        return this.holding && ef() !== this.heldOrientation && (this.holding = !1), this.holding
-      }
-      hold() {
-        this.heldOrientation = ef(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, bf.mw)(new Error("Game view size held for 60 s"))
-        }), 6e4)
-      }
-      release() {
-        clearTimeout(this.longHoldTimer), this.releaseTimer = setTimeout((() => {
-          if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
-          else {
-            this.holding = !1;
-            for (const ff of this.resizers) ff()
-          }
-        }), 1e3)
-      }
-      heldSizer(ff) {
-        let tf = !1;
-        return () => {
-          if (tf && this.isHeld()) return null;
-          const If = ff();
-          return tf ||= null !== If, If
-        }
-      }
-      onRelease(ff) {
-        return this.resizers.add(ff), () => {
-          this.resizers.delete(ff)
+    function hx() {
+      let xx = performance.now();
+      const Ex = new Set,
+        Hx = new Set,
+        hx = Kx => {
+          xx = performance.now(), Kx instanceof KeyboardEvent ? "keyup" === Kx.type ? ("Meta" === Kx.key && Ex.clear(), Ex.delete(Kx.code)) : Kx.metaKey || Ex.add(Kx.code) : "pointerdown" === Kx.type ? Hx.add(Kx.pointerId) : "pointerup" !== Kx.type && "pointercancel" !== Kx.type || Hx.delete(Kx.pointerId)
+        },
+        Px = () => {
+          Ex.clear(), Hx.clear()
+        };
+      for (const Kx of px) window.addEventListener(Kx, hx, {
+        capture: !0,
+        passive: !0
+      });
+      return window.addEventListener("blur", Px), {
+        pollMsUntilIdle: () => {
+          const px = performance.now();
+          return (Ex.size > 0 || Hx.size > 0 || "visible" !== document.visibilityState || (0, rx.d)(document.activeElement) || function() {
+            let xx = [];
+            try {
+              xx = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+            } catch {
+              return !1
+            }
+            for (const Ex of xx) {
+              if (!Ex) continue;
+              const xx = (0, vx.h)(Ex),
+                Hx = (0, Bx.d)(xx) ? (0, ox.d)(xx) : xx,
+                Kx = "standard" === Hx.mapping ? Hx.axes.slice(0, 4) : [];
+              if (Hx.buttons.some((xx => xx.pressed)) || Kx.some((xx => Math.abs(xx) > Tx))) return !0
+            }
+            return !1
+          }()) && (xx = px), Math.max(0, xx + ((0, Kx.e)() ? cx : fx) - px)
+        },
+        stop: () => {
+          for (const xx of px) window.removeEventListener(xx, hx, {
+            capture: !0
+          });
+          window.removeEventListener("blur", Px)
         }
       }
     }
   },
-  39628: (ff, tf, If) => {
-    function bf(ff, tf, If) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ff, tf).getContext("2d", If);
-      const bf = document.createElement("canvas");
-      return bf.width = ff, bf.height = tf, bf.getContext("2d", If)
-    }
-
-    function ef(ff, tf) {
-      return ff.getContext("2d", tf)
-    }
-    If.d(tf, {
-      d: () => ef,
-      f: () => bf
-    })
-  },
-  43483: (ff, tf, If) => {
-    function bf(ff, tf, If) {
-      return new Promise((bf => {
-        const ef = setTimeout((() => {
-            Lf(), bf(null)
-          }), If),
-          Lf = tf((() => {
-            clearTimeout(ef);
-            const tf = ff();
-            bf(null === tf ? null : function(ff) {
-              if (0 === ff.width || 0 === ff.height) return null;
-              const tf = document.createElement("canvas");
-              tf.width = ff.width, tf.height = ff.height;
-              const If = tf.getContext("2d");
-              return If ? (If.drawImage(ff, 0, 0), tf) : null
-            }(tf))
-          }))
-      }))
-    }
-    If.d(tf, {
-      e: () => bf
-    })
-  },
-  39589: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => bf,
-      f: () => Lf
+  11451: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Bx
     });
-    const bf = 4e5,
-      ef = 2;
+    var Kx = Hx(11457),
+      rx = Hx(735),
+      vx = Hx(799);
 
-    function Lf(ff, tf, If) {
-      let [Lf, nf] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ff, tf], Ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : bf, af = Math.min(Number.isFinite(If) && If > 0 ? If : 1, ef);
-      const df = Math.max(0, Lf, ff) * Math.max(0, nf, tf) * af * af;
-      return df > Ef && (af *= Math.sqrt(Ef / df)), [Math.max(1, Math.floor(Math.max(0, ff) * af)), Math.max(1, Math.floor(Math.max(0, tf) * af))]
-    }
-  },
-  39705: (ff, tf, If) => {
-    function bf() {
-      return If(39714)
-    }
-
-    function ef() {
-      return If(39723)
-    }
-
-    function Lf(ff) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ff)
-    }
-    If.d(tf, {
-      d: () => Lf,
-      h: () => bf,
-      l: () => ef
-    })
-  },
-  43489: (ff, tf, If) => {
-    var bf = {
-      "./cape_cow_cream.png": 30669,
-      "./cape_cow_normal.png": 30678,
-      "./cape_creator_level1.png": 30683,
-      "./cape_creator_level2.png": 30687,
-      "./cape_creator_level3.png": 30692,
-      "./cape_gift.png": 30700,
-      "./cape_none.png": 30708,
-      "./cape_pig.png": 30716,
-      "./cape_sheep.png": 30720,
-      "./cape_super.png": 30729,
-      "./cape_super_inverted.png": 30734,
-      "./cape_youtuber.png": 30742
-    };
-
-    function ef(ff) {
-      var tf = Lf(ff);
-      return If(tf)
-    }
-
-    function Lf(ff) {
-      if (!If.o(bf, ff)) {
-        var tf = new Error("Cannot find module '" + ff + "'");
-        throw tf.code = "MODULE_NOT_FOUND", tf
+    function Bx(xx) {
+      var Ex, Hx;
+      if ((0, rx.F)(xx)) return !0;
+      const Bx = null !== (Ex = null === (Hx = vx.siteUsedData[vx.siteUsed]) || void 0 === Hx ? void 0 : Hx.adConfig.showRewardedAds) && void 0 !== Ex && Ex;
+      for (const rx in xx) {
+        const Ex = xx[rx];
+        if (null !== Ex && void 0 !== Ex && Ex.items)
+          for (const xx in Ex.items)
+            if ((0, Kx.m)(Ex.items[xx], Bx)) return !1
       }
-      return bf[ff]
+      return !0
     }
-    ef.keys = function() {
-      return Object.keys(bf)
-    }, ef.resolve = Lf, ff.exports = ef, ef.id = 43489
   },
-  39714: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
-  },
-  39723: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
-  }
+  11545: () => {}
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

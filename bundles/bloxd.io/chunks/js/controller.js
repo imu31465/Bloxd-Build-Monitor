@@ -1,64 +1,160 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  11218: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Ef,
-      d: () => Lf,
-      h: () => nf,
-      l: () => af
+  10901: (xx, Ex, Hx) => {
+    var Kx = {
+      "./nintendo/A.svg": 10904,
+      "./nintendo/B.svg": 10909,
+      "./nintendo/Down.svg": 10911,
+      "./nintendo/Home.svg": 10915,
+      "./nintendo/LB.svg": 10919,
+      "./nintendo/LS.svg": 10928,
+      "./nintendo/LT.svg": 10930,
+      "./nintendo/Left.svg": 10932,
+      "./nintendo/LeftStick.svg": 10935,
+      "./nintendo/Menu.svg": 10944,
+      "./nintendo/RB.svg": 10950,
+      "./nintendo/RS.svg": 10955,
+      "./nintendo/RT.svg": 10963,
+      "./nintendo/Right.svg": 10969,
+      "./nintendo/RightStick.svg": 10973,
+      "./nintendo/Up.svg": 10975,
+      "./nintendo/View.svg": 10981,
+      "./nintendo/X.svg": 10984,
+      "./nintendo/Y.svg": 10990,
+      "./playstation/A.svg": 10998,
+      "./playstation/B.svg": 11002,
+      "./playstation/Down.svg": 11008,
+      "./playstation/Home.svg": 11015,
+      "./playstation/LB.svg": 11021,
+      "./playstation/LS.svg": 11024,
+      "./playstation/LT.svg": 11029,
+      "./playstation/Left.svg": 11035,
+      "./playstation/LeftStick.svg": 11037,
+      "./playstation/Menu.svg": 11043,
+      "./playstation/RB.svg": 11048,
+      "./playstation/RS.svg": 11054,
+      "./playstation/RT.svg": 11057,
+      "./playstation/Right.svg": 11060,
+      "./playstation/RightStick.svg": 11062,
+      "./playstation/Up.svg": 11064,
+      "./playstation/View.svg": 11066,
+      "./playstation/X.svg": 11073,
+      "./playstation/Y.svg": 11079,
+      "./steamdeck/A.svg": 11084,
+      "./steamdeck/B.svg": 11091,
+      "./steamdeck/Down.svg": 11094,
+      "./steamdeck/Home.svg": 11102,
+      "./steamdeck/LB.svg": 11106,
+      "./steamdeck/LS.svg": 11109,
+      "./steamdeck/LT.svg": 11114,
+      "./steamdeck/Left.svg": 11121,
+      "./steamdeck/LeftStick.svg": 11129,
+      "./steamdeck/Menu.svg": 11137,
+      "./steamdeck/RB.svg": 11143,
+      "./steamdeck/RS.svg": 11145,
+      "./steamdeck/RT.svg": 11149,
+      "./steamdeck/Right.svg": 11151,
+      "./steamdeck/RightStick.svg": 11159,
+      "./steamdeck/Up.svg": 11165,
+      "./steamdeck/View.svg": 11169,
+      "./steamdeck/X.svg": 11177,
+      "./steamdeck/Y.svg": 11183,
+      "./xbox/A.svg": 11189,
+      "./xbox/B.svg": 11197,
+      "./xbox/Down.svg": 11204,
+      "./xbox/Home.svg": 11213,
+      "./xbox/LB.svg": 11217,
+      "./xbox/LS.svg": 11219,
+      "./xbox/LT.svg": 11228,
+      "./xbox/Left.svg": 11232,
+      "./xbox/LeftStick.svg": 11234,
+      "./xbox/Menu.svg": 11242,
+      "./xbox/RB.svg": 11251,
+      "./xbox/RS.svg": 11258,
+      "./xbox/RT.svg": 11263,
+      "./xbox/Right.svg": 11267,
+      "./xbox/RightStick.svg": 11269,
+      "./xbox/Up.svg": 11275,
+      "./xbox/View.svg": 11279,
+      "./xbox/X.svg": 11286,
+      "./xbox/Y.svg": 11294
+    };
+
+    function rx(xx) {
+      var Ex = vx(xx);
+      return Hx(Ex)
+    }
+
+    function vx(xx) {
+      if (!Hx.o(Kx, xx)) {
+        var Ex = new Error("Cannot find module '" + xx + "'");
+        throw Ex.code = "MODULE_NOT_FOUND", Ex
+      }
+      return Kx[xx]
+    }
+    rx.keys = function() {
+      return Object.keys(Kx)
+    }, rx.resolve = vx, xx.exports = rx, rx.id = 10901
+  },
+  11394: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => ox,
+      d: () => vx,
+      f: () => Bx,
+      j: () => fx
     });
-    var bf = If(2439);
+    var Kx = Hx(2460);
 
-    function ef() {
-      var ff, tf;
-      return null !== (ff = null === (tf = bf.d.get("_spectatorHud")) || void 0 === tf ? void 0 : tf.watchingId) && void 0 !== ff ? ff : null
+    function rx() {
+      var xx, Ex;
+      return null !== (xx = null === (Ex = Kx.d.get("_spectatorHud")) || void 0 === Ex ? void 0 : Ex.watchingId) && void 0 !== xx ? xx : null
     }
 
-    function Lf() {
-      return null !== ef()
+    function vx() {
+      return null !== rx()
     }
 
-    function nf(ff) {
+    function Bx(xx) {
       return function() {
-        Lf() || ff(...arguments)
+        vx() || xx(...arguments)
       }
     }
 
-    function Ef(ff, tf) {
-      if (null === ff || void 0 === ff) return !1;
-      const If = ef();
-      return null === If ? tf(ff) : `${ff}` === `${If}`
+    function ox(xx, Ex) {
+      if (null === xx || void 0 === xx) return !1;
+      const Hx = rx();
+      return null === Hx ? Ex(xx) : `${xx}` === `${Hx}`
     }
 
-    function af(ff) {
-      let tf = ef();
-      return bf.d.subscribe("_spectatorHud", (() => {
-        const If = ef();
-        If !== tf && (tf = If, ff(If))
+    function fx(xx) {
+      let Ex = rx();
+      return Kx.d.subscribe("_spectatorHud", (() => {
+        const Hx = rx();
+        Hx !== Ex && (Ex = Hx, xx(Hx))
       }))
     }
   },
-  10676: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => nf,
-      h: () => ef,
-      i: () => Lf,
-      m: () => zf,
-      o: () => Df,
-      p: () => df,
-      s: () => Ef,
-      u: () => bf,
-      x: () => uf,
-      z: () => Xf
+  10854: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Bx,
+      g: () => rx,
+      i: () => vx,
+      j: () => hx,
+      m: () => px,
+      q: () => cx,
+      u: () => ox,
+      v: () => Kx,
+      x: () => Px,
+      z: () => Zx
     });
-    const bf = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
-      ef = [{
+    const Kx = ["menuConfirm", "menuBack", "menuTabPrevious", "menuTabNext", "menuPageUp", "menuPageDown", "menuSecondary", "menuToggleCursor"],
+      rx = [{
         group: "gameplay",
         actions: ["jump", "sneak", "sneakToggle", "zoom", "sprint", "attack", "use", "hotbarPrevious", "hotbarNext", "inventory", "actionButton", "perspective", "pickBlock", "drop", "emoteWheel", "chat", "pause", "leaderboard"]
       }, {
         group: "menu",
-        actions: bf
+        actions: Kx
       }, {
         group: "inventory",
         actions: ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryClose", "inventoryPanelPrevious", "inventoryPanelNext", "inventoryDrop", "inventoryHotbarSwap"]
@@ -66,7 +162,7 @@ export const modules = {
         group: "keyboard",
         actions: ["keyboardType", "keyboardBackspace", "keyboardSpace", "keyboardCaretLeft", "keyboardCaretRight", "keyboardShift", "keyboardSymbols", "keyboardSubmit", "keyboardClose", "keyboardChannel"]
       }],
-      Lf = {
+      vx = {
         jump: "A",
         sneak: "B",
         sneakToggle: "RS",
@@ -112,35 +208,35 @@ export const modules = {
         keyboardClose: "B",
         keyboardChannel: "View"
       },
-      nf = [
+      Bx = [
         ["pickBlock", "perspective"],
         ["zoom", "sneakToggle"]
       ],
-      Ef = ff => {
-        var tf;
-        return null !== (tf = nf.find((tf => tf.includes(ff)))) && void 0 !== tf ? tf : [ff]
+      ox = xx => {
+        var Ex;
+        return null !== (Ex = Bx.find((Ex => Ex.includes(xx)))) && void 0 !== Ex ? Ex : [xx]
       },
-      af = Object.fromEntries(ef.flatMap((ff => {
+      fx = Object.fromEntries(rx.flatMap((xx => {
         let {
-          group: tf,
-          actions: If
-        } = ff;
-        return If.map((ff => [ff, tf]))
+          group: Ex,
+          actions: Hx
+        } = xx;
+        return Hx.map((xx => [xx, Ex]))
       }))),
-      df = ff => af[ff],
-      sf = {
+      cx = xx => fx[xx],
+      Tx = {
         pause: ["menu"],
         leaderboard: ["menu"],
         inventory: ["menu"],
         menuPageUp: ["inventory"],
         menuPageDown: ["inventory"]
       },
-      Df = ff => {
-        var tf;
-        return [df(ff), ...null !== (tf = sf[ff]) && void 0 !== tf ? tf : []]
+      px = xx => {
+        var Ex;
+        return [cx(xx), ...null !== (Ex = Tx[xx]) && void 0 !== Ex ? Ex : []]
       },
-      zf = new Set(["menu", "inventory", "keyboard"]),
-      uf = {
+      hx = new Set(["menu", "inventory", "keyboard"]),
+      Px = {
         jump: "jump",
         crouch: "sneak",
         sprint: "sprint",
@@ -159,98 +255,98 @@ export const modules = {
         OpenShop: "leaderboard",
         OpenEmoteWheel: "emoteWheel"
       },
-      Xf = new Set(["forward", "backward", "left", "right"])
+      Zx = new Set(["forward", "backward", "left", "right"])
   },
-  10670: (ff, tf, If) => {
-    If.d(tf, {
-      A: () => Bf,
-      E: () => sf,
-      H: () => lf,
-      J: () => Af,
-      c: () => Uf,
-      g: () => Tf,
-      h: () => zf,
-      j: () => uf,
-      l: () => Vf,
-      m: () => Yf,
-      n: () => Qf,
-      r: () => rf,
-      s: () => Sf,
-      t: () => Kf,
-      x: () => Jf
+  10850: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      C: () => Tx,
+      D: () => bx,
+      H: () => Dx,
+      b: () => dx,
+      f: () => ax,
+      j: () => hx,
+      k: () => Px,
+      l: () => Xx,
+      m: () => wx,
+      n: () => nx,
+      o: () => ux,
+      q: () => Fx,
+      r: () => Ax,
+      v: () => Gx,
+      y: () => Qx
     });
-    var bf = If(10676),
-      ef = If(10678),
-      Lf = If(10652),
-      nf = If(10697);
-    const Ef = ff => {
-        var tf, If;
-        return null !== (tf = null === (If = bf.d.find((tf => {
-          let [If] = tf;
-          return If === ff
-        }))) || void 0 === If ? void 0 : If[1]) && void 0 !== tf ? tf : ff
+    var Kx = Hx(10854),
+      rx = Hx(10859),
+      vx = Hx(10825),
+      Bx = Hx(10873);
+    const ox = xx => {
+        var Ex, Hx;
+        return null !== (Ex = null === (Hx = Kx.e.find((Ex => {
+          let [Hx] = Ex;
+          return Hx === xx
+        }))) || void 0 === Hx ? void 0 : Hx[1]) && void 0 !== Ex ? Ex : xx
       },
-      af = (ff, tf) => {
-        var If;
-        const ef = Ef(tf);
-        return null !== (If = ff[ef]) && void 0 !== If ? If : bf.i[ef]
+      fx = (xx, Ex) => {
+        var Hx;
+        const rx = ox(Ex);
+        return null !== (Hx = xx[rx]) && void 0 !== Hx ? Hx : Kx.i[rx]
       },
-      df = new Map([
+      cx = new Map([
         ["menuConfirm", "menuBack"],
         ["inventoryPrimary", "inventoryClose"],
         ["keyboardType", "keyboardClose"]
-      ].flatMap((ff => {
-        let [tf, If] = ff;
+      ].flatMap((xx => {
+        let [Ex, Hx] = xx;
         return [
-          [tf, If],
-          [If, tf]
+          [Ex, Hx],
+          [Hx, Ex]
         ]
       }))),
-      sf = (ff, tf) => null !== ff && void 0 !== ff ? ff : "nintendo" === tf,
-      Df = ff => sf((0, ef.g)().swapConfirmBack, (0, ef.k)()) && df.get(ff) || ff,
-      zf = ff => af((0, ef.g)().bindings, Df(ff)),
-      uf = ff => bf.i[Ef(Df(ff))],
-      Xf = Object.keys(bf.i),
-      of = ff => "gameplay" === (0, bf.p)(ff) ? ["gameplay"] : (0, bf.o)(ff),
-      Cf = (ff, tf) => {
-        const If = of(tf);
-        return of(ff).some((ff => If.includes(ff)))
+      Tx = (xx, Ex) => null !== xx && void 0 !== xx ? xx : "nintendo" === Ex,
+      px = xx => Tx((0, rx.g)().swapConfirmBack, (0, rx.i)()) && cx.get(xx) || xx,
+      hx = xx => fx((0, rx.g)().bindings, px(xx)),
+      Px = xx => Kx.i[ox(px(xx))],
+      Zx = Object.keys(Kx.i),
+      jx = xx => "gameplay" === (0, Kx.q)(xx) ? ["gameplay"] : (0, Kx.m)(xx),
+      Yx = (xx, Ex) => {
+        const Hx = jx(Ex);
+        return jx(xx).some((xx => Hx.includes(xx)))
       },
-      wf = (ff, tf, If) => {
-        const ef = af(ff, tf),
-          nf = new Set((0, bf.s)(tf)),
-          df = [...nf];
-        for (let bf = df.pop(); bf; bf = df.pop())
-          for (const tf of Xf) {
-            const Lf = af(ff, tf);
-            nf.has(tf) || Lf !== If && Lf !== ef || !Cf(bf, tf) || (nf.add(tf), df.push(tf))
+      Sx = (xx, Ex, Hx) => {
+        const rx = fx(xx, Ex),
+          Bx = new Set((0, Kx.u)(Ex)),
+          cx = [...Bx];
+        for (let Kx = cx.pop(); Kx; Kx = cx.pop())
+          for (const Ex of Zx) {
+            const vx = fx(xx, Ex);
+            Bx.has(Ex) || vx !== Hx && vx !== rx || !Yx(Kx, Ex) || (Bx.add(Ex), cx.push(Ex))
           }
-        const sf = {
-          ...ff
+        const Tx = {
+          ...xx
         };
-        for (const Df of nf) {
-          const tf = af(ff, Df) === ef ? If : ef,
-            nf = (0, bf.o)(Df).some((ff => bf.m.has(ff)));
-          if ((0, Lf.L)(tf) && nf) return null;
-          sf[Ef(Df)] = tf
+        for (const px of Bx) {
+          const Ex = fx(xx, px) === rx ? Hx : rx,
+            Bx = (0, Kx.m)(px).some((xx => Kx.j.has(xx)));
+          if ((0, vx.D)(Ex) && Bx) return null;
+          Tx[ox(px)] = Ex
         }
-        for (const Lf of Object.keys(sf)) sf[Lf] === bf.i[Lf] && delete sf[Lf];
-        return sf
+        for (const vx of Object.keys(Tx)) Tx[vx] === Kx.i[vx] && delete Tx[vx];
+        return Tx
       },
-      Uf = (ff, tf) => null !== wf((0, ef.g)().bindings, Df(ff), tf),
-      Jf = (ff, tf) => {
-        if (zf(ff) === tf) return !0;
-        const If = wf((0, ef.g)().bindings, Df(ff), tf);
-        return !!If && ((0, ef.m)({
-          bindings: If
+      dx = (xx, Ex) => null !== Sx((0, rx.g)().bindings, px(xx), Ex),
+      Gx = (xx, Ex) => {
+        if (hx(xx) === Ex) return !0;
+        const Hx = Sx((0, rx.g)().bindings, px(xx), Ex);
+        return !!Hx && ((0, rx.l)({
+          bindings: Hx
         }), !0)
       },
-      rf = (ff, tf) => {
-        const If = (0, bf.s)(tf);
-        return Xf.filter((tf => Ef(tf) === tf && !If.includes(tf) && af(ff, Df(tf)) !== zf(tf)))
+      ux = (xx, Ex) => {
+        const Hx = (0, Kx.u)(Ex);
+        return Zx.filter((Ex => ox(Ex) === Ex && !Hx.includes(Ex) && fx(xx, px(Ex)) !== hx(Ex)))
       },
-      Tf = ["southpaw", "triggersSwapped"],
-      Of = {
+      ax = ["southpaw", "triggersSwapped"],
+      Rx = {
         southpaw: {
           sprint: "RS",
           sneakToggle: "LS"
@@ -260,580 +356,580 @@ export const modules = {
           use: "RT"
         }
       },
-      kf = ff => Object.keys(Of[ff]),
-      Kf = (ff, tf) => "southpaw" === ff ? tf.swapSticks : kf(ff).every((If => af(tf.bindings, If) === Of[ff][If])),
-      lf = (ff, tf) => {
-        const If = (0, ef.g)();
-        let Lf = If.bindings;
-        for (const ef of kf(ff)) {
-          const If = tf ? Of[ff][ef] : bf.i[ef];
-          if (Lf = wf(Lf, ef, If), !Lf) return !1
+      tx = xx => Object.keys(Rx[xx]),
+      Ax = (xx, Ex) => "southpaw" === xx ? Ex.swapSticks : tx(xx).every((Hx => fx(Ex.bindings, Hx) === Rx[xx][Hx])),
+      bx = (xx, Ex) => {
+        const Hx = (0, rx.g)();
+        let vx = Hx.bindings;
+        for (const rx of tx(xx)) {
+          const Hx = Ex ? Rx[xx][rx] : Kx.i[rx];
+          if (vx = Sx(vx, rx, Hx), !vx) return !1
         }
-        return (0, ef.m)({
-          swapSticks: "southpaw" === ff ? tf : If.swapSticks,
-          bindings: Lf
+        return (0, rx.l)({
+          swapSticks: "southpaw" === xx ? Ex : Hx.swapSticks,
+          bindings: vx
         }), !0
       },
-      Bf = () => {
-        (0, ef.m)({
+      Qx = () => {
+        (0, rx.l)({
           swapSticks: !1,
           bindings: {}
         })
       },
-      Qf = () => (0, ef.g)().swapSticks ? "RightStick" : "LeftStick",
-      Yf = () => (0, ef.g)().swapSticks ? "LeftStick" : "RightStick",
-      Af = ff => (0, ef.g)().swapSticks && (0, Lf.L)(ff),
-      Sf = ff => Af(ff) ? Qf() : Yf(),
-      Vf = ff => {
-        if (bf.z.has(ff)) return Qf();
-        const tf = bf.x[ff];
-        return tf && ("leaderboard" !== tf || (0, nf.e)(ff, (0, nf.b)())) ? zf(tf) : null
+      nx = () => (0, rx.g)().swapSticks ? "RightStick" : "LeftStick",
+      wx = () => (0, rx.g)().swapSticks ? "LeftStick" : "RightStick",
+      Dx = xx => (0, rx.g)().swapSticks && (0, vx.D)(xx),
+      Fx = xx => Dx(xx) ? nx() : wx(),
+      Xx = xx => {
+        if (Kx.z.has(xx)) return nx();
+        const Ex = Kx.x[xx];
+        return Ex && ("leaderboard" !== Ex || (0, Bx.d)(xx, (0, Bx.b)())) ? hx(Ex) : null
       }
   },
-  10638: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      ControllerCategory: () => KE,
-      ControllerGlyph: () => Ke,
-      ControllerRoot: () => Tn,
-      PadLobbyShortcuts: () => Nn,
-      PadSneakChip: () => An,
-      PadTooltip: () => Vn,
-      attachPressToContinue: () => pn,
-      getBoundButton: () => sf.h,
-      getControllerSettings: () => zf.g,
-      getGlyphForNoaAction: () => sf.l,
-      getInventoryCursorState: () => BE,
-      getMenuShortcutButton: () => WI,
-      getPadGlyphIconName: () => Bn,
-      getPadGlyphIconUrl: () => Qn,
-      getPadRepeatTiming: () => of.d,
-      handOverPadFocus: () => YE,
-      hasActivePad: () => lE,
-      isPadSteppingSlots: () => QE
+  10808: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      ControllerCategory: () => po,
+      ControllerGlyph: () => Pr,
+      ControllerRoot: () => TB,
+      PadLobbyShortcuts: () => nB,
+      PadSneakChip: () => SB,
+      PadTooltip: () => GB,
+      attachPressToContinue: () => IB,
+      getBoundButton: () => Tx.j,
+      getControllerSettings: () => hx.g,
+      getGlyphForNoaAction: () => Tx.l,
+      getInventoryCursorState: () => Po,
+      getMenuShortcutButton: () => mH,
+      getPadGlyphIconName: () => ZB,
+      getPadGlyphIconUrl: () => jB,
+      getPadRepeatTiming: () => jx.f,
+      handOverPadFocus: () => jo,
+      hasActivePad: () => ho,
+      isPadSteppingSlots: () => Zo
     });
-    const bf = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusSettings":"Settings","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
-    var ef = If(1379),
-      Lf = If(1720),
-      nf = If(10646),
-      Ef = If(88),
-      af = If(22),
-      df = If(28),
-      sf = If(10670),
-      Df = If(10702),
-      zf = If(10678),
-      uf = If(10709),
-      Xf = If(10652),
-      of = If(11154),
-      Cf = If(11158),
-      wf = If(2047);
-    const Uf = (ff, tf, If) => Math.max(tf, Math.min(If, ff)),
-      Jf = ff => Math.min(ff.width, ff.height) / 720,
-      rf = ff => Math.max(.15, ff);
-    class Tf {
+    const Kx = JSON.parse('{"controller":{"inventoryTake":"Take","inventoryTakeHalf":"Take half","inventoryPlace":"Place","inventoryPlaceOne":"Place one","inventoryQuickMove":"Quick move","inventoryToHotbar":"To hotbar","inventoryPutBack":"Put back","inventoryHotbarSwap":"Swap with hotbar","inventorySwapHere":"Swap here","inventoryCancel":"Cancel","inventoryClose":"Close","inventoryDrop":"Drop (hold: stack)","inventorySelect":"Select","inventoryCraft":"Craft (hold to repeat)","inventoryCraftAll":"Craft all","inventoryChooseRecipe":"Choose","inventoryBackToRecipes":"Back to recipes","inventoryType":"Type","inventoryPanels":"Switch panel","inventoryCategory":"Category","inventoryPage":"Page","disconnected":"Controller disconnected","gameplayReload":"Reload","gameplayActionWheelHint":"(hold for more)","gameplaySneaking":"Sneaking","gameplayLoadFailedTitle":"Controller unavailable","gameplayLoadFailedSubtitle":"Reload the page to play with your controller.","gameplayDropStack":"Keep holding to drop the stack","gameplayAttackLatched":"Attacking","gameplayPickBlock":"Pick block","padButtonView":"View","padButtonMenu":"Menu","padButtonHome":"Home","padButtonCreate":"Create","padButtonOptions":"Options","padButtonDpadUp":"D-pad \u2191","padButtonDpadDown":"D-pad \u2193","padButtonDpadLeft":"D-pad \u2190","padButtonDpadRight":"D-pad \u2192","padButtonLeftStick":"L Stick","padButtonRightStick":"R Stick","settingsLook":"Look","settingsLookSensitivityX":"Look sensitivity (horizontal)","settingsLookSensitivityY":"Look sensitivity (vertical)","settingsAimLookSensitivity":"Look sensitivity while aiming (use held)","settingsInvertLookX":"Invert horizontal look","settingsInvertLookY":"Invert vertical look","settingsLookCurve":"Look curve","settingsLookCurveHint":"Steep gives finer aim near the centre, Linear turns at an even rate, and Boost turns faster when you hold the stick all the way.","settingsCurveExponential":"Steep","settingsCurveLinear":"Linear","settingsCurveBoost":"Boost","settingsLookDeadzone":"Look deadzone","settingsGyro":"Gyro aiming","settingsGyroToggle":"Aim by moving the controller","settingsGyroToggleInfo":"Turn and tilt the controller to aim, on top of the right stick.","settingsGyroTogglePhone":"Aim by moving your phone or tablet","settingsGyroToggleInfoPhone":"Turn and tilt your phone or tablet to aim, on top of the right stick.","settingsGyroUnsupported":"Gyro aiming needs Chrome or Edge.","settingsGyroBlocked":"Gyro aiming isn\'t available on this site.","settingsGyroPhoneNeedsController":"Connect a controller to aim by moving your phone or tablet.","settingsGyroSteamHint":"If Steam already turns your gyro into mouse movement, leave this off.","settingsGyroConnect":"Connect motion controller","settingsGyroConnectHint":"Works with DualSense, DualShock 4 and Switch controllers.","settingsGyroConnectNeedsClick":"Click Connect with your mouse: the browser asks before sharing a controller.","settingsGyroOpenFailed":"Another app is using the controller. Close apps such as Steam or DS4Windows, then try again.","settingsGyroConnected":"Aiming with {{name}}.","settingsGyroAllowMotion":"Allow motion sensor","settingsGyroAllowNeedsTap":"Tap Allow motion sensor on your screen to turn it on.","settingsGyroPhoneOn":"Aiming with this device\'s motion sensor.","settingsGyroPhoneWaiting":"Waiting for this device\'s motion sensor\u2026","settingsGyroPhoneNoSensor":"No motion sensor found on this device.","settingsGyroPhoneDenied":"Motion access is blocked. Allow it in your browser settings.","settingsGyroSensitivity":"Gyro sensitivity","settingsGyroActivation":"Gyro turns on","settingsGyroAlways":"Always","settingsGyroWhileAiming":"While aiming","settingsGyroWhileButton":"While holding a button","settingsGyroAimingHint":"Hold {{button}} to aim with motion.","settingsGyroButton":"Gyro button","settingsGyroButtonHint":"While gyro aiming is on, this button only turns the gyro on in game, so pick one you rarely use.","settingsMovement":"Movement","settingsMoveDeadzone":"Move deadzone","settingsAutoSprint":"Sprint at full tilt","settingsAutoSprintInfo":"Push the movement stick all the way to sprint.","settingsSneak":"Sneak","settingsSneakHold":"Hold","settingsSneakToggle":"Toggle","settingsButtons":"Buttons","settingsPromptFamily":"Button prompts","settingsPromptAuto":"Match my controller","settingsPromptXbox":"Xbox","settingsPromptPlayStation":"PlayStation","settingsPromptNintendo":"Nintendo","settingsPromptSteamDeck":"Steam Deck","settingsPromptGeneric":"Generic","settingsHideButtonHints":"Hide button hints","settingsVibration":"Vibration","settingsCursorSpeed":"Virtual cursor speed","settingsCursorMagnetism":"Cursor snaps onto buttons","settingsMenuBackToCategories":"Back returns to the category list first","settingsAccessibility":"Accessibility","settingsSwapConfirmBack":"Swap confirm and back","settingsSwapToast":"Select and Back have swapped buttons.","settingsLayoutRefusedToast":"This layout doesn\'t fit your current buttons. Reset them to use it.","settingsSwapConfirmBackInfo":"Select with the right face button and go back with the bottom one, in menus, the inventory and the on-screen keyboard. On by default for Nintendo controllers.","settingsButtonRepeat":"Button repeat","settingsButtonRepeatHint":"How a held button repeats in menus, sliders, the on-screen keyboard and crafting. Off acts once per press, and holding drop in game drops just one item.","settingsButtonRepeatDefault":"Default","settingsButtonRepeatSlow":"Slow (0.8 s, then 4 a second)","settingsButtonRepeatOff":"Off (once per press)","settingsTapHoldTime":"Tap/hold time","settingsTapHoldTimeHint":"How long to hold the chat, emote or action button to open its wheel, or the view button to change view where a tap picks a block. Dropping a whole stack takes 0.8, 1 or 1.3 s.","settingsTapHoldShort":"Short (0.25 s)","settingsTapHoldMedium":"Medium (0.5 s)","settingsTapHoldLong":"Long (0.8 s)","settingsEmoteButton":"Emote button","settingsEmoteButtonTapHoldHint":"Tap to repeat your last emote, or hold to open the emote wheel.","settingsEmoteButtonWheelHint":"Any press opens the emote wheel, with no hold to time. Pick with the stick, then select.","settingsEmoteButtonTapHold":"Tap repeats, hold opens wheel","settingsEmoteButtonWheel":"Opens the wheel","settingsAttackMode":"Attack / mine","settingsAttackHoldHint":"Hold attack to keep attacking or mining.","settingsAttackToggleHint":"Press attack once to keep attacking or mining, and again to stop.","settingsAttackHold":"Hold","settingsAttackToggle":"Toggle","settingsLargePointer":"Large pointer and focus","settingsLargePointerInfo":"A bigger menu cursor, thicker selection brackets and bigger button hints.","settingsRemap":"Remap buttons","settingsRemapHint":"Select an action, then press a button. If that button is taken, the two swap.","settingsLayoutSouthpaw":"Southpaw (move with the right stick)","settingsLayoutTriggersSwapped":"Triggers swapped (attack with the left trigger)","settingsCapturePrompt":"Press a button","settingsCaptureCancelHint":"Press {{button}} to cancel","settingsCaptureCancelOrBindHint":"Tap {{button}} to cancel, or hold it to choose it","settingsReset":"Reset","settingsSwapNotice":"{{action}} moved to {{button}}","settingsResetAll":"Reset all buttons and sticks","settingsGroupGameplay":"Movement & gameplay","settingsGroupMenus":"Menus","settingsGroupInventory":"Inventory","settingsGroupKeyboard":"On-screen keyboard","settingsActionMove":"Move","settingsActionLook":"Look around","settingsActionJump":"Jump","settingsActionSneak":"Sneak","settingsActionSneakToggle":"Toggle sneak","settingsActionZoom":"Zoom (hold)","settingsActionSprint":"Sprint","settingsActionAttack":"Attack / mine","settingsActionUse":"Use / place","settingsActionHotbarPrevious":"Previous hotbar slot","settingsActionHotbarNext":"Next hotbar slot","settingsActionInventory":"Inventory","settingsActionActionButton":"Game action","settingsActionPerspective":"Change view","settingsActionPickBlock":"Pick block (creative)","settingsActionDrop":"Drop item","settingsActionEmoteWheel":"Emotes","settingsActionChat":"Chat","settingsActionPause":"Pause menu","settingsActionLeaderboard":"Shop / leaderboard","settingsActionMenuConfirm":"Select","settingsActionMenuBack":"Back","settingsActionMenuTabPrevious":"Previous tab","settingsActionMenuTabNext":"Next tab","settingsActionMenuPageUp":"Page up","settingsActionMenuPageDown":"Page down","settingsActionMenuSecondary":"Secondary action","settingsActionMenuToggleCursor":"Switch to virtual cursor","settingsActionInventoryPrimary":"Pick up / place","settingsActionInventorySecondary":"Pick up half / place one","settingsActionInventoryQuickMove":"Quick move","settingsActionInventoryHotbarSwap":"Swap with hotbar slot","settingsActionInventoryClose":"Close","settingsActionInventoryPanelPrevious":"Previous panel","settingsActionInventoryPanelNext":"Next panel","settingsActionInventoryDrop":"Drop item","settingsActionKeyboardType":"Type key","settingsActionKeyboardBackspace":"Backspace","settingsActionKeyboardSpace":"Space","settingsActionKeyboardCaretLeft":"Move cursor left","settingsActionKeyboardCaretRight":"Move cursor right","settingsActionKeyboardShift":"Shift","settingsActionKeyboardSymbols":"Accents and symbols","settingsActionKeyboardSubmit":"Send","settingsActionKeyboardClose":"Close keyboard","settingsActionKeyboardChannel":"Chat channel","settingsAlternatives":"Try alternatives","settingsAlternativesHint":"Try each way of playing and keep the one that feels best.","settingsMenuNavigation":"Menu navigation","settingsMenuNavigationHint":"Steer a cursor with the stick and jump between buttons with the D-pad, or use just one.","settingsNavHybrid":"Cursor and D-pad","settingsMenuNavFocus":"Jump between buttons","settingsVirtualCursor":"Virtual cursor","settingsInventoryNavigation":"Inventory","settingsInventoryNavigationHint":"Steer a cursor with the stick and step slot by slot with the D-pad, or use just one.","settingsInventoryNavSlot":"Slot by slot","settingsQuickChat":"Hold chat button","settingsQuickChatHint":"Hold the chat button to pick a quick phrase. Tapping it still opens chat.","settingsQuickChatWheel":"Quick chat wheel","settingsQuickChatOff":"Off","settingsLeaderboardButton":"Shop / leaderboard button","settingsLeaderboardButtonHint":"Open the shop in one press in games that have one. The lobby leaderboard is still in the pause menu.","settingsLeaderboardButtonShop":"Shop, in games with one","settingsLeaderboardButtonLeaderboard":"Always the leaderboard","settingsTester":"Gamepad tester","settingsTesterNoPad":"Connect a gamepad and press any button to test it.","settingsTesterFamily":"Detected: {{family}}","settingsTesterHint":"Start a test to try every button and stick without moving through the menu.","settingsTesterStart":"Start test","settingsTesterStop":"Stop test","settingsTesterTesting":"Press anything to see it light up. To stop, hold {{button}} or press it three times.","settingsControlsNote":"Playing with a gamepad? Change its buttons and feel in Gamepad settings.","settingsOpenController":"Gamepad settings","keyboardSpace":"Space","keyboardSend":"Send","keyboardDone":"Done","keyboardTargetChat":"Chat","keyboardTargetSign":"Sign","keyboardTargetNameTag":"Name tag","keyboardTargetBook":"Book page","keyboardTargetBookTitle":"Book title","keyboardTargetText":"Text","quickChatPick":"Pick a phrase","actionWheelPick":"Pick an action","wheelReleaseToPick":"Release to pick","wheelClose":"Close","wheelChoose":"Choose","menusSelect":"Select","menusBack":"Back","menusClose":"Close","menusQuickChat":"Quick chat (hold)","menusSkipTutorial":"Skip tutorial","menusTabs":"Tabs","menusRows":"Rows","menusCursorMode":"Cursor","menusFocusMode":"Focus","menusClick":"Click","menusRightClick":"Right-click","menusScroll":"Scroll","menusFriends":"Friends","menusSearch":"Search","menusSettings":"Settings","menusLeaveGameTitle":"Leave the game?","menusLeaveGameLeave":"Leave","menusLeaveGameStay":"Stay","menusNotifications":"Notifications","menusLobby":"Lobby","menusShop":"Shop","menusTasks":"Tasks & leaderboards","menusInvite":"Invite friends","menusAdjust":"Adjust","menusFavourite":"Favourite","screensPressToContinue":"Press {{button}} to continue","screensPressToEnterGame":"Press {{button}} to enter game","screensEnterGame":"Enter game","screensBackToGames":"Back to games","tutorialMine":"Mine","tutorialPlace":"Place / Use","tutorialInventory":"Inventory","tutorialPause":"Pause","menusUseMouse":"Use a mouse or touch here"}}');
+    var rx = Hx(1391),
+      vx = Hx(1729),
+      Bx = Hx(10817),
+      ox = Hx(89),
+      fx = Hx(25),
+      cx = Hx(30),
+      Tx = Hx(10850),
+      px = Hx(10876),
+      hx = Hx(10859),
+      Px = Hx(10879),
+      Zx = Hx(10825),
+      jx = Hx(11310),
+      Yx = Hx(11319),
+      Sx = Hx(2090);
+    const dx = (xx, Ex, Hx) => Math.max(Ex, Math.min(Hx, xx)),
+      Gx = xx => Math.min(xx.width, xx.height) / 720,
+      ux = xx => Math.max(.15, xx);
+    class ax {
       constructor() {
         this.locked = !1
       }
       lock() {
         this.locked = !0
       }
-      update(ff, tf) {
-        const If = Math.hypot(ff.x, ff.y) >= (ff => Math.max(.3, ff))(tf);
-        return this.locked ? (this.locked = If, !1) : If
+      update(xx, Ex) {
+        const Hx = Math.hypot(xx.x, xx.y) >= (xx => Math.max(.3, xx))(Ex);
+        return this.locked ? (this.locked = Hx, !1) : Hx
       }
     }
-    const Of = (ff, tf) => {
-        const If = Uf(tf.dtMs, 0, 100),
-          bf = If / 1e3,
-          ef = Jf(tf.viewport) * (tf.cursorSpeedPercent / 100),
-          Lf = (0, Xf.j)(tf.stick, rf(tf.moveDeadzone)),
-          nf = Math.hypot(Lf.x, Lf.y),
-          Ef = ((ff, tf, If) => {
-            if (tf < .3) return 0;
-            const bf = If / 350;
-            return tf >= .85 ? Math.min(1, ff + bf) : Math.max(0, ff - bf)
-          })(ff.speedRamp, nf, If);
-        let af = ff.x,
-          df = ff.y;
-        if (nf > 0) {
-          const ff = .45 + .55 * Ef,
-            If = tf.context.overInteractive ? .45 : 1,
-            sf = 1400 * (ff => {
-              const tf = Uf(ff, 0, 1);
-              return .3 * tf + .7 * tf * tf
-            })(nf) * ef * ff * If;
-          af += Lf.x / nf * sf * bf, df += Lf.y / nf * sf * bf
+    const Rx = (xx, Ex) => {
+        const Hx = dx(Ex.dtMs, 0, 100),
+          Kx = Hx / 1e3,
+          rx = Gx(Ex.viewport) * (Ex.cursorSpeedPercent / 100),
+          vx = (0, Zx.k)(Ex.stick, ux(Ex.moveDeadzone)),
+          Bx = Math.hypot(vx.x, vx.y),
+          ox = ((xx, Ex, Hx) => {
+            if (Ex < .3) return 0;
+            const Kx = Hx / 350;
+            return Ex >= .85 ? Math.min(1, xx + Kx) : Math.max(0, xx - Kx)
+          })(xx.speedRamp, Bx, Hx);
+        let fx = xx.x,
+          cx = xx.y;
+        if (Bx > 0) {
+          const xx = .45 + .55 * ox,
+            Hx = Ex.context.overInteractive ? .45 : 1,
+            Tx = 1400 * (xx => {
+              const Ex = dx(xx, 0, 1);
+              return .3 * Ex + .7 * Ex * Ex
+            })(Bx) * rx * xx * Hx;
+          fx += vx.x / Bx * Tx * Kx, cx += vx.y / Bx * Tx * Kx
         }
-        const sf = Math.hypot(tf.dpad.x, tf.dpad.y);
-        if (sf > 0) {
-          const ff = 500 * ef;
-          af += tf.dpad.x / sf * ff * bf, df += tf.dpad.y / sf * ff * bf
+        const Tx = Math.hypot(Ex.dpad.x, Ex.dpad.y);
+        if (Tx > 0) {
+          const xx = 500 * rx;
+          fx += Ex.dpad.x / Tx * xx * Kx, cx += Ex.dpad.y / Tx * xx * Kx
         }
-        const Df = tf.context.magnetTarget;
-        if (Df && nf < .3 && 0 === sf) {
-          const ff = ((ff, tf, If, bf, ef) => {
-            const Lf = tf.x - ff.x,
-              nf = tf.y - ff.y,
-              Ef = Math.hypot(Lf, nf);
-            if (0 === Ef) return {
+        const px = Ex.context.magnetTarget;
+        if (px && Bx < .3 && 0 === Tx) {
+          const xx = ((xx, Ex, Hx, Kx, rx) => {
+            const vx = Ex.x - xx.x,
+              Bx = Ex.y - xx.y,
+              ox = Math.hypot(vx, Bx);
+            if (0 === ox) return {
               x: 0,
               y: 0
             };
-            const af = Math.min(Ef, ef * (1 - bf / .3));
-            let df = Lf / Ef * af,
-              sf = nf / Ef * af;
-            if (bf > 0) {
-              const ff = If.x / bf,
-                tf = If.y / bf,
-                ef = df * ff + sf * tf;
-              ef < 0 && (df -= ef * ff, sf -= ef * tf)
+            const fx = Math.min(ox, rx * (1 - Kx / .3));
+            let cx = vx / ox * fx,
+              Tx = Bx / ox * fx;
+            if (Kx > 0) {
+              const xx = Hx.x / Kx,
+                Ex = Hx.y / Kx,
+                rx = cx * xx + Tx * Ex;
+              rx < 0 && (cx -= rx * xx, Tx -= rx * Ex)
             }
             return {
-              x: df,
-              y: sf
+              x: cx,
+              y: Tx
             }
           })({
-            x: af,
-            y: df
-          }, Df, Lf, nf, 120 * Jf(tf.viewport) * bf);
-          af += ff.x, df += ff.y
+            x: fx,
+            y: cx
+          }, px, vx, Bx, 120 * Gx(Ex.viewport) * Kx);
+          fx += xx.x, cx += xx.y
         }
         return {
-          x: Uf(af, 0, Math.max(0, tf.viewport.width - 1)),
-          y: Uf(df, 0, Math.max(0, tf.viewport.height - 1)),
-          speedRamp: Ef
+          x: dx(fx, 0, Math.max(0, Ex.viewport.width - 1)),
+          y: dx(cx, 0, Math.max(0, Ex.viewport.height - 1)),
+          speedRamp: ox
         }
       },
-      kf = ff => {
-        const tf = (0, Xf.j)(ff, .2);
-        return 0 !== tf.x || 0 !== tf.y
+      tx = xx => {
+        const Ex = (0, Zx.k)(xx, .2);
+        return 0 !== Ex.x || 0 !== Ex.y
       },
-      Kf = (ff, tf) => {
-        const If = (0, Xf.j)(ff, .2),
-          bf = Math.hypot(If.x, If.y);
-        if (0 === bf) return {
+      Ax = (xx, Ex) => {
+        const Hx = (0, Zx.k)(xx, .2),
+          Kx = Math.hypot(Hx.x, Hx.y);
+        if (0 === Kx) return {
           x: 0,
           y: 0
         };
-        const ef = bf * bf * 1600,
-          Lf = Uf(tf, 0, 100) / 1e3;
+        const rx = Kx * Kx * 1600,
+          vx = dx(Ex, 0, 100) / 1e3;
         return {
-          x: If.x / bf * ef * Lf,
-          y: If.y / bf * ef * Lf
+          x: Hx.x / Kx * rx * vx,
+          y: Hx.y / Kx * rx * vx
         }
       },
-      lf = (ff, tf) => "y" === tf ? ff.scrollHeight > ff.clientHeight + 1 : ff.scrollWidth > ff.clientWidth + 1,
-      Bf = (ff, tf) => {
-        if (!lf(ff, tf)) return !1;
-        const If = getComputedStyle(ff),
-          bf = "y" === tf ? If.overflowY : If.overflowX;
-        return "auto" === bf || "scroll" === bf
+      bx = (xx, Ex) => "y" === Ex ? xx.scrollHeight > xx.clientHeight + 1 : xx.scrollWidth > xx.clientWidth + 1,
+      Qx = (xx, Ex) => {
+        if (!bx(xx, Ex)) return !1;
+        const Hx = getComputedStyle(xx),
+          Kx = "y" === Ex ? Hx.overflowY : Hx.overflowX;
+        return "auto" === Kx || "scroll" === Kx
       },
-      Qf = (ff, tf, If) => {
-        for (let Lf = ff instanceof HTMLElement ? ff : null !== (bf = null === ff || void 0 === ff ? void 0 : ff.parentElement) && void 0 !== bf ? bf : null; Lf; Lf = Lf.parentElement) {
-          var bf;
-          if (Bf(Lf, tf)) return Lf;
-          if (Lf === If) return null
+      nx = (xx, Ex, Hx) => {
+        for (let vx = xx instanceof HTMLElement ? xx : null !== (Kx = null === xx || void 0 === xx ? void 0 : xx.parentElement) && void 0 !== Kx ? Kx : null; vx; vx = vx.parentElement) {
+          var Kx;
+          if (Qx(vx, Ex)) return vx;
+          if (vx === Hx) return null
         }
-        if (If) return null;
-        const ef = document.scrollingElement;
-        return ef instanceof HTMLElement && lf(ef, tf) ? ef : null
+        if (Hx) return null;
+        const rx = document.scrollingElement;
+        return rx instanceof HTMLElement && bx(rx, Ex) ? rx : null
       },
-      Yf = new WeakMap,
-      Af = (ff, tf) => {
-        const If = performance.now(),
-          bf = Yf.get(ff);
-        if (bf && bf.axis === tf && If - bf.atMs < 500 && (!bf.container || bf.container.isConnected)) return bf.container;
-        const ef = Sf(ff, tf);
-        return Yf.set(ff, {
-          axis: tf,
-          atMs: If,
-          container: ef
-        }), ef
+      wx = new WeakMap,
+      Dx = (xx, Ex) => {
+        const Hx = performance.now(),
+          Kx = wx.get(xx);
+        if (Kx && Kx.axis === Ex && Hx - Kx.atMs < 500 && (!Kx.container || Kx.container.isConnected)) return Kx.container;
+        const rx = Fx(xx, Ex);
+        return wx.set(xx, {
+          axis: Ex,
+          atMs: Hx,
+          container: rx
+        }), rx
       },
-      Sf = (ff, tf) => {
-        let If = Bf(ff, tf) ? ff : null,
-          bf = If ? If.clientWidth * If.clientHeight : 0;
-        for (const ef of ff.querySelectorAll("*")) {
-          const ff = ef.clientWidth * ef.clientHeight;
-          ff > bf && Bf(ef, tf) && (If = ef, bf = ff)
+      Fx = (xx, Ex) => {
+        let Hx = Qx(xx, Ex) ? xx : null,
+          Kx = Hx ? Hx.clientWidth * Hx.clientHeight : 0;
+        for (const rx of xx.querySelectorAll("*")) {
+          const xx = rx.clientWidth * rx.clientHeight;
+          xx > Kx && Qx(rx, Ex) && (Hx = rx, Kx = xx)
         }
-        return If
+        return Hx
       },
-      Vf = (ff, tf, If) => "y" === tf ? If < 0 ? ff.scrollTop > 0 : ff.scrollTop + ff.clientHeight < ff.scrollHeight - 1 : If < 0 ? ff.scrollLeft > 0 : ff.scrollLeft + ff.clientWidth < ff.scrollWidth - 1,
-      jf = (ff, tf, If) => {
-        "y" === tf ? ff.scrollBy({
-          top: If,
+      Xx = (xx, Ex, Hx) => "y" === Ex ? Hx < 0 ? xx.scrollTop > 0 : xx.scrollTop + xx.clientHeight < xx.scrollHeight - 1 : Hx < 0 ? xx.scrollLeft > 0 : xx.scrollLeft + xx.clientWidth < xx.scrollWidth - 1,
+      qx = (xx, Ex, Hx) => {
+        "y" === Ex ? xx.scrollBy({
+          top: Hx,
           behavior: "instant"
-        }) : ff.scrollBy({
-          left: If,
+        }) : xx.scrollBy({
+          left: Hx,
           behavior: "instant"
         })
       },
-      Rf = ff => {
-        if (!ff || ff === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
-        const tf = ff.getBoundingClientRect(),
-          If = Math.max(0, tf.left),
-          bf = Math.max(0, tf.top);
-        return new DOMRect(If, bf, Math.min(window.innerWidth, tf.right) - If, Math.min(window.innerHeight, tf.bottom) - bf)
+      gx = xx => {
+        if (!xx || xx === document.scrollingElement) return new DOMRect(0, 0, window.innerWidth, window.innerHeight);
+        const Ex = xx.getBoundingClientRect(),
+          Hx = Math.max(0, Ex.left),
+          Kx = Math.max(0, Ex.top);
+        return new DOMRect(Hx, Kx, Math.min(window.innerWidth, Ex.right) - Hx, Math.min(window.innerHeight, Ex.bottom) - Kx)
       },
-      Pf = (ff, tf) => ff.left < tf.right && tf.left < ff.right && ff.top < tf.bottom && tf.top < ff.bottom;
-    var yf = If(77),
-      mf = If(1293),
-      hf = If.n(mf),
-      vf = If(1474);
-    let Nf = 0,
-      Gf = !1;
-    class Zf {
+      Vx = (xx, Ex) => xx.left < Ex.right && Ex.left < xx.right && xx.top < Ex.bottom && Ex.top < xx.bottom;
+    var Ix = Hx(76),
+      lx = Hx(1311),
+      yx = Hx.n(lx),
+      Ux = Hx(1482);
+    let kx = 0,
+      Mx = !1;
+    class Jx {
       constructor() {
         this.element = null, this.shownKey = "", this.gap = null
       }
-      setElement(ff) {
-        this.element = ff, this.shownKey = "", this.gap = null
+      setElement(xx) {
+        this.element = xx, this.shownKey = "", this.gap = null
       }
-      show(ff) {
-        const tf = this.element;
-        if (!tf) return;
-        const If = ff ? this.keepOnScreen(tf, ff) : null,
-          bf = If ? `${If.left},${If.top},${If.width},${If.height}` : "";
-        if (bf === this.shownKey) return;
-        const ef = "" === this.shownKey;
-        this.shownKey = bf, tf.classList.toggle("Visible", null !== If), If && (tf.classList.toggle("Snap", ef), tf.style.width = `${If.width}px`, tf.style.height = `${If.height}px`, tf.style.transform = `translate(${If.left}px, ${If.top}px)`, ef && (tf.offsetWidth, tf.classList.remove("Snap")))
+      show(xx) {
+        const Ex = this.element;
+        if (!Ex) return;
+        const Hx = xx ? this.keepOnScreen(Ex, xx) : null,
+          Kx = Hx ? `${Hx.left},${Hx.top},${Hx.width},${Hx.height}` : "";
+        if (Kx === this.shownKey) return;
+        const rx = "" === this.shownKey;
+        this.shownKey = Kx, Ex.classList.toggle("Visible", null !== Hx), Hx && (Ex.classList.toggle("Snap", rx), Ex.style.width = `${Hx.width}px`, Ex.style.height = `${Hx.height}px`, Ex.style.transform = `translate(${Hx.left}px, ${Hx.top}px)`, rx && (Ex.offsetWidth, Ex.classList.remove("Snap")))
       }
       hide() {
         this.show(null)
       }
-      keepOnScreen(ff, tf) {
-        var If;
-        const bf = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!Gf){Gf=!0;const ff=document.createElement("div");ff.setAttribute("aria-hidden","true"),ff.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(ff),new ResizeObserver((()=>{Nf++})).observe(ff)}return String(Nf)})()}`;
-        (null === (If = this.gap) || void 0 === If ? void 0 : If.key) !== bf && (this.gap = {
-          px: parseFloat(getComputedStyle(ff).paddingLeft) || 0,
-          key: bf
+      keepOnScreen(xx, Ex) {
+        var Hx;
+        const Kx = `${window.innerWidth}x${window.innerHeight}@${(()=>{if("undefined"===typeof ResizeObserver)return getComputedStyle(document.documentElement).fontSize;if(!Mx){Mx=!0;const xx=document.createElement("div");xx.setAttribute("aria-hidden","true"),xx.style.cssText="position: fixed; top: 0; left: 0; width: 1rem; height: 0; visibility: hidden; pointer-events: none",document.body.appendChild(xx),new ResizeObserver((()=>{kx++})).observe(xx)}return String(kx)})()}`;
+        (null === (Hx = this.gap) || void 0 === Hx ? void 0 : Hx.key) !== Kx && (this.gap = {
+          px: parseFloat(getComputedStyle(xx).paddingLeft) || 0,
+          key: Kx
         });
-        const ef = this.gap.px + 2,
-          Lf = Math.max(tf.left, ef),
-          nf = Math.max(tf.top, ef),
-          Ef = Math.min(tf.left + tf.width, window.innerWidth - ef),
-          af = Math.min(tf.top + tf.height, window.innerHeight - ef);
-        return Ef <= Lf || af <= nf ? tf : {
-          left: Lf,
-          top: nf,
-          width: Ef - Lf,
-          height: af - nf
+        const rx = this.gap.px + 2,
+          vx = Math.max(Ex.left, rx),
+          Bx = Math.max(Ex.top, rx),
+          ox = Math.min(Ex.left + Ex.width, window.innerWidth - rx),
+          fx = Math.min(Ex.top + Ex.height, window.innerHeight - rx);
+        return ox <= vx || fx <= Bx ? Ex : {
+          left: vx,
+          top: Bx,
+          width: ox - vx,
+          height: fx - Bx
         }
       }
     }
-    const xf = ff => {
+    const ex = xx => {
       let {
-        placer: tf,
-        className: If
-      } = ff;
-      const bf = (0, yf.useCallback)((ff => {
-        tf.setElement(ff)
-      }), [tf]);
-      return (0, vf.jsx)("div", {
-        ref: bf,
-        className: hf()("PadReticle", If),
+        placer: Ex,
+        className: Hx
+      } = xx;
+      const Kx = (0, Ix.useCallback)((xx => {
+        Ex.setElement(xx)
+      }), [Ex]);
+      return (0, Ux.jsx)("div", {
+        ref: Kx,
+        className: yx()("PadReticle", Hx),
         "aria-hidden": !0
       })
     };
-    var Mf = If(11161);
-    const Wf = {
+    var mx = Hx(11321);
+    const Lx = {
       x: 0,
       y: 0,
       visible: !1,
       pressed: !1
     };
-    const qf = new class {
+    const Ox = new class {
       constructor() {
-        this.state = Wf, this.listeners = new Set
+        this.state = Lx, this.listeners = new Set
       }
       get() {
         return this.state
       }
-      set(ff) {
-        if (tf = this.state, If = ff, (tf.visible || If.visible) && (tf.visible !== If.visible || tf.x !== If.x || tf.y !== If.y || tf.pressed !== If.pressed)) {
-          var tf, If;
-          this.state = ff;
-          for (const tf of this.listeners) tf(ff)
+      set(xx) {
+        if (Ex = this.state, Hx = xx, (Ex.visible || Hx.visible) && (Ex.visible !== Hx.visible || Ex.x !== Hx.x || Ex.y !== Hx.y || Ex.pressed !== Hx.pressed)) {
+          var Ex, Hx;
+          this.state = xx;
+          for (const Ex of this.listeners) Ex(xx)
         }
       }
       hide() {
-        this.set(Wf)
+        this.set(Lx)
       }
-      subscribe(ff) {
-        return this.listeners.add(ff), () => {
-          this.listeners.delete(ff)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
     };
-    var gf = If(11174);
-    const pf = (ff, tf) => {
+    var Wx = Hx(11333);
+    const ix = (xx, Ex) => {
         let {
-          kind: If,
-          holding: bf,
-          hasPress: ef,
-          hasBack: Lf,
-          slotHasItem: nf
-        } = tf;
-        switch (ff) {
+          kind: Hx,
+          holding: Kx,
+          hasPress: rx,
+          hasBack: vx,
+          slotHasItem: Bx
+        } = Ex;
+        switch (xx) {
           case "primary":
-            return "slot" === If ? "slotPrimary" : "recipe" === If || "button" === If ? ef ? "pressPrimary" : "click" : "textField" === If ? "openKeyboard" : null;
+            return "slot" === Hx ? "slotPrimary" : "recipe" === Hx || "button" === Hx ? rx ? "pressPrimary" : "click" : "textField" === Hx ? "openKeyboard" : null;
           case "secondary":
-            return "slot" === If ? "slotSecondary" : "button" !== If && "recipe" !== If || !ef ? null : "pressSecondary";
+            return "slot" === Hx ? "slotSecondary" : "button" !== Hx && "recipe" !== Hx || !rx ? null : "pressSecondary";
           case "quickMove":
-            return "slot" === If && nf ? "slotQuickMove" : null;
+            return "slot" === Hx && Bx ? "slotQuickMove" : null;
           case "hotbarSwap":
-            return "slot" === If && nf && !bf ? "hotbarPick" : null;
+            return "slot" === Hx && Bx && !Kx ? "hotbarPick" : null;
           case "openButton":
             return "close";
           case "back":
-            return bf ? "cancel" : Lf ? "pressBack" : "close"
+            return Kx ? "cancel" : vx ? "pressBack" : "close"
         }
       },
-      Ff = ff => {
-        const tf = [];
-        if (ff.hotbarPicking) return tf.push({
+      zx = xx => {
+        const Ex = [];
+        if (xx.hotbarPicking) return Ex.push({
           actions: ["inventoryPrimary", "inventoryHotbarSwap"],
           labelKey: "inventorySwapHere"
-        }), tf.push({
+        }), Ex.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryCancel"
-        }), tf;
-        if (ff.holding) "slot" === ff.kind ? (tf.push({
+        }), Ex;
+        if (xx.holding) "slot" === xx.kind ? (Ex.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryPlace"
-        }), tf.push({
+        }), Ex.push({
           actions: ["inventorySecondary"],
           labelKey: "inventoryPlaceOne"
-        })) : "textField" === ff.kind && tf.push({
+        })) : "textField" === xx.kind && Ex.push({
           actions: ["inventoryPrimary"],
           labelKey: "inventoryType"
-        }), tf.push({
+        }), Ex.push({
           actions: ["inventoryClose"],
           labelKey: "inventoryPutBack"
-        }), tf.push({
+        }), Ex.push({
           actions: ["inventoryDrop"],
           labelKey: "inventoryDrop"
-        }), ff.openButtonCloses && tf.push({
+        }), xx.openButtonCloses && Ex.push({
           actions: ["inventory"],
           labelKey: "inventoryClose"
         });
         else {
-          var If;
-          "slot" === ff.kind && ff.slotHasItem ? (tf.push({
+          var Hx;
+          "slot" === xx.kind && xx.slotHasItem ? (Ex.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryTake"
-          }), tf.push({
+          }), Ex.push({
             actions: ["inventorySecondary"],
             labelKey: "inventoryTakeHalf"
-          }), tf.push({
+          }), Ex.push({
             actions: ["inventoryQuickMove"],
-            labelKey: ff.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
-          }), tf.push({
+            labelKey: xx.quickMoveToHotbar ? "inventoryToHotbar" : "inventoryQuickMove"
+          }), Ex.push({
             actions: ["inventoryHotbarSwap"],
             labelKey: "inventoryHotbarSwap"
-          }), tf.push({
+          }), Ex.push({
             actions: ["inventoryDrop"],
             labelKey: "inventoryDrop"
-          })) : "button" !== ff.kind && "recipe" !== ff.kind || !ff.pressHints ? "button" === ff.kind || "recipe" === ff.kind ? tf.push({
+          })) : "button" !== xx.kind && "recipe" !== xx.kind || !xx.pressHints ? "button" === xx.kind || "recipe" === xx.kind ? Ex.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventorySelect"
-          }) : "textField" === ff.kind && tf.push({
+          }) : "textField" === xx.kind && Ex.push({
             actions: ["inventoryPrimary"],
             labelKey: "inventoryType"
-          }) : (ff.pressHints.primary && tf.push({
+          }) : (xx.pressHints.primary && Ex.push({
             actions: ["inventoryPrimary"],
-            labelKey: ff.pressHints.primary
-          }), ff.pressHints.secondary && tf.push({
+            labelKey: xx.pressHints.primary
+          }), xx.pressHints.secondary && Ex.push({
             actions: ["inventorySecondary"],
-            labelKey: ff.pressHints.secondary
+            labelKey: xx.pressHints.secondary
           }));
-          const bf = null === (If = ff.pressHints) || void 0 === If ? void 0 : If.back;
-          bf && tf.push({
+          const Kx = null === (Hx = xx.pressHints) || void 0 === Hx ? void 0 : Hx.back;
+          Kx && Ex.push({
             actions: ["inventoryClose"],
-            labelKey: bf
+            labelKey: Kx
           });
-          const ef = [];
-          ff.openButtonCloses && ef.push("inventory"), bf || ef.push("inventoryClose"), ef.length > 0 && tf.push({
-            actions: ef,
+          const rx = [];
+          xx.openButtonCloses && rx.push("inventory"), Kx || rx.push("inventoryClose"), rx.length > 0 && Ex.push({
+            actions: rx,
             labelKey: "inventoryClose"
           })
         }
-        return tf.push({
+        return Ex.push({
           actions: ["inventoryPanelPrevious", "inventoryPanelNext"],
           labelKey: "inventoryPanels"
-        }), ff.hasCategories ? tf.push({
+        }), xx.hasCategories ? Ex.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryCategory"
-        }) : ff.hasList && tf.push({
+        }) : xx.hasList && Ex.push({
           actions: ["menuPageUp", "menuPageDown"],
           labelKey: "inventoryPage"
-        }), tf
+        }), Ex
       };
-    var Hf = If(11176),
-      ft = If(2884);
-    class tt {
-      constructor(ff) {
-        this.probes = ff, this.byContainer = new Map, this.byParent = new Map
+    var Nx = Hx(11342),
+      Cx = Hx(2922);
+    class sx {
+      constructor(xx) {
+        this.probes = xx, this.byContainer = new Map, this.byParent = new Map
       }
-      find(ff, tf) {
-        const If = Qf(ff, "y", tf);
-        if (!If) return null;
-        let bf = this.byContainer.get(If);
-        return bf || (this.probes.push({
-          element: If,
-          rect: Lt(If.getBoundingClientRect())
-        }), bf = {
-          container: If,
-          box: Rf(If),
-          group: et(If)
-        }, this.byContainer.set(If, bf)), bf
+      find(xx, Ex) {
+        const Hx = nx(xx, "y", Ex);
+        if (!Hx) return null;
+        let Kx = this.byContainer.get(Hx);
+        return Kx || (this.probes.push({
+          element: Hx,
+          rect: KE(Hx.getBoundingClientRect())
+        }), Kx = {
+          container: Hx,
+          box: gx(Hx),
+          group: HE(Hx)
+        }, this.byContainer.set(Hx, Kx)), Kx
       }
-      findForParent(ff, tf) {
-        let If = this.byParent.get(ff);
-        return void 0 === If && (If = this.find(ff, tf), this.byParent.set(ff, If)), If
+      findForParent(xx, Ex) {
+        let Hx = this.byParent.get(xx);
+        return void 0 === Hx && (Hx = this.find(xx, Ex), this.byParent.set(xx, Hx)), Hx
       }
     }
-    const It = new WeakMap;
-    let bt = 0;
-    const et = ff => {
-        let tf = It.get(ff);
-        return tf || (tf = "el:" + bt++, It.set(ff, tf)), tf
+    const xE = new WeakMap;
+    let EE = 0;
+    const HE = xx => {
+        let Ex = xE.get(xx);
+        return Ex || (Ex = "el:" + EE++, xE.set(xx, Ex)), Ex
       },
-      Lt = ff => ({
-        left: ff.left,
-        top: ff.top,
-        width: ff.width,
-        height: ff.height
+      KE = xx => ({
+        left: xx.left,
+        top: xx.top,
+        width: xx.width,
+        height: xx.height
       }),
-      nt = ff => ff.width > 0 && ff.height > 0,
-      Et = (ff, tf) => nt(ff) && ff.left + ff.width > 0 && ff.top + ff.height > 0 && ff.left < tf.width && ff.top < tf.height,
-      dt = (ff, tf, If) => {
-        const bf = ff.top + ff.height / 2;
-        return Et(ff, tf) && (!If || bf >= If.top && bf <= If.bottom)
+      rE = xx => xx.width > 0 && xx.height > 0,
+      vE = (xx, Ex) => rE(xx) && xx.left + xx.width > 0 && xx.top + xx.height > 0 && xx.left < Ex.width && xx.top < Ex.height,
+      BE = (xx, Ex, Hx) => {
+        const Kx = xx.top + xx.height / 2;
+        return vE(xx, Ex) && (!Hx || Kx >= Hx.top && Kx <= Hx.bottom)
       },
-      ct = ff => ({
-        x: ff.left + ff.width / 2,
-        y: ff.top + ff.height / 2
+      oE = xx => ({
+        x: xx.left + xx.width / 2,
+        y: xx.top + xx.height / 2
       }),
-      st = (ff, tf, If) => ff < 0 ? If >= 0 ? 0 : tf - 1 : ((ff + If) % tf + tf) % tf,
-      Dt = ff => "Left" === ff || "Right" === ff,
-      zt = (ff, tf, If) => {
-        const bf = Dt(If),
-          ef = bf ? ff.top : ff.left,
-          Lf = bf ? ff.height : ff.width,
-          nf = bf ? tf.top : tf.left,
-          Ef = bf ? tf.height : tf.width,
-          af = Math.max(0, Math.max(nf - (ef + Lf), ef - (nf + Ef)));
-        return Lf > 1.5 * Ef ? {
-          gap: af,
-          offset: Math.max(0, nf - ef) + .1 * Math.max(0, ef - nf)
+      fE = (xx, Ex, Hx) => xx < 0 ? Hx >= 0 ? 0 : Ex - 1 : ((xx + Hx) % Ex + Ex) % Ex,
+      cE = xx => "Left" === xx || "Right" === xx,
+      TE = (xx, Ex, Hx) => {
+        const Kx = cE(Hx),
+          rx = Kx ? xx.top : xx.left,
+          vx = Kx ? xx.height : xx.width,
+          Bx = Kx ? Ex.top : Ex.left,
+          ox = Kx ? Ex.height : Ex.width,
+          fx = Math.max(0, Math.max(Bx - (rx + vx), rx - (Bx + ox)));
+        return vx > 1.5 * ox ? {
+          gap: fx,
+          offset: Math.max(0, Bx - rx) + .1 * Math.max(0, rx - Bx)
         } : {
-          gap: af,
-          offset: Math.abs(nf + Ef / 2 - (ef + Lf / 2))
+          gap: fx,
+          offset: Math.abs(Bx + ox / 2 - (rx + vx / 2))
         }
       },
-      ut = (ff, tf, If) => {
-        const bf = ((ff, tf, If) => {
-          const bf = ct(ff),
-            ef = ct(tf),
-            Lf = Dt(If) ? Math.min(ff.width, tf.width) / 4 : Math.min(ff.height, tf.height) / 4;
-          switch (If) {
+      pE = (xx, Ex, Hx) => {
+        const Kx = ((xx, Ex, Hx) => {
+          const Kx = oE(xx),
+            rx = oE(Ex),
+            vx = cE(Hx) ? Math.min(xx.width, Ex.width) / 4 : Math.min(xx.height, Ex.height) / 4;
+          switch (Hx) {
             case "Right":
-              return ef.x - bf.x >= Lf ? Math.max(0, tf.left - (ff.left + ff.width)) : null;
+              return rx.x - Kx.x >= vx ? Math.max(0, Ex.left - (xx.left + xx.width)) : null;
             case "Left":
-              return bf.x - ef.x >= Lf ? Math.max(0, ff.left - (tf.left + tf.width)) : null;
+              return Kx.x - rx.x >= vx ? Math.max(0, xx.left - (Ex.left + Ex.width)) : null;
             case "Down":
-              return ef.y - bf.y >= Lf ? Math.max(0, tf.top - (ff.top + ff.height)) : null;
+              return rx.y - Kx.y >= vx ? Math.max(0, Ex.top - (xx.top + xx.height)) : null;
             case "Up":
-              return bf.y - ef.y >= Lf ? Math.max(0, ff.top - (tf.top + tf.height)) : null
+              return Kx.y - rx.y >= vx ? Math.max(0, xx.top - (Ex.top + Ex.height)) : null
           }
-        })(ff, tf, If);
-        if (null === bf) return null;
-        const ef = zt(ff, tf, If);
-        return bf + 3 * ef.gap + .5 * ef.offset
+        })(xx, Ex, Hx);
+        if (null === Kx) return null;
+        const rx = TE(xx, Ex, Hx);
+        return Kx + 3 * rx.gap + .5 * rx.offset
       },
-      Xt = (ff, tf) => tf.visible || null !== tf.scrollGroup && tf.scrollGroup === ff.scrollGroup,
-      ot = (ff, tf, If, bf) => {
-        let ef = null,
-          Lf = 1 / 0;
-        for (const nf of tf) {
-          if (nf.key === ff.key || !Xt(ff, nf) || !bf(nf)) continue;
-          const tf = ut(ff.rect, nf.rect, If);
-          null !== tf && tf < Lf && (ef = nf, Lf = tf)
+      hE = (xx, Ex) => Ex.visible || null !== Ex.scrollGroup && Ex.scrollGroup === xx.scrollGroup,
+      PE = (xx, Ex, Hx, Kx) => {
+        let rx = null,
+          vx = 1 / 0;
+        for (const Bx of Ex) {
+          if (Bx.key === xx.key || !hE(xx, Bx) || !Kx(Bx)) continue;
+          const Ex = pE(xx.rect, Bx.rect, Hx);
+          null !== Ex && Ex < vx && (rx = Bx, vx = Ex)
         }
-        return ef
+        return rx
       },
-      Ct = (ff, tf, If) => {
-        const bf = ot(ff, tf, If, (() => !0));
-        if (!bf || Dt(If) || null === ff.scrollGroup || bf.scrollGroup === ff.scrollGroup) return bf;
-        const ef = ot(ff, tf, If, (tf => 0 === zt(ff.rect, tf.rect, If).gap));
-        return null !== ef && void 0 !== ef ? ef : bf
+      ZE = (xx, Ex, Hx) => {
+        const Kx = PE(xx, Ex, Hx, (() => !0));
+        if (!Kx || cE(Hx) || null === xx.scrollGroup || Kx.scrollGroup === xx.scrollGroup) return Kx;
+        const rx = PE(xx, Ex, Hx, (Ex => 0 === TE(xx.rect, Ex.rect, Hx).gap));
+        return null !== rx && void 0 !== rx ? rx : Kx
       },
-      wt = (ff, tf, If) => {
-        let bf = null,
-          ef = 1 / 0;
-        for (const Lf of tf) {
-          if (!Lf.visible || If && !If(Lf)) continue;
-          const tf = ct(Lf.rect),
-            nf = Math.hypot(tf.x - ff.x, tf.y - ff.y);
-          nf < ef && (bf = Lf, ef = nf)
+      jE = (xx, Ex, Hx) => {
+        let Kx = null,
+          rx = 1 / 0;
+        for (const vx of Ex) {
+          if (!vx.visible || Hx && !Hx(vx)) continue;
+          const Ex = oE(vx.rect),
+            Bx = Math.hypot(Ex.x - xx.x, Ex.y - xx.y);
+          Bx < rx && (Kx = vx, rx = Bx)
         }
-        return bf
+        return Kx
       },
-      Ut = ff => {
+      YE = xx => {
         const {
-          rect: tf,
-          clip: If
-        } = ff;
-        if (!If) return tf;
-        const bf = Math.max(tf.left, If.left),
-          ef = Math.max(tf.top, If.top);
+          rect: Ex,
+          clip: Hx
+        } = xx;
+        if (!Hx) return Ex;
+        const Kx = Math.max(Ex.left, Hx.left),
+          rx = Math.max(Ex.top, Hx.top);
         return {
-          left: bf,
-          top: ef,
-          width: Math.min(tf.left + tf.width, If.left + If.width) - bf,
-          height: Math.min(tf.top + tf.height, If.top + If.height) - ef
+          left: Kx,
+          top: rx,
+          width: Math.min(Ex.left + Ex.width, Hx.left + Hx.width) - Kx,
+          height: Math.min(Ex.top + Ex.height, Hx.top + Hx.height) - rx
         }
       },
-      Jt = (ff, tf) => tf.x >= ff.left && tf.x < ff.left + ff.width && tf.y >= ff.top && tf.y < ff.top + ff.height,
-      rt = (ff, tf) => {
-        let If = null,
-          bf = 1 / 0;
-        for (const ef of tf) {
-          const tf = Ut(ef);
-          (ef.visible || ef.clip) && Jt(tf, ff) && (tf.width * tf.height < bf && (If = ef, bf = tf.width * tf.height))
+      SE = (xx, Ex) => Ex.x >= xx.left && Ex.x < xx.left + xx.width && Ex.y >= xx.top && Ex.y < xx.top + xx.height,
+      dE = (xx, Ex) => {
+        let Hx = null,
+          Kx = 1 / 0;
+        for (const rx of Ex) {
+          const Ex = YE(rx);
+          (rx.visible || rx.clip) && SE(Ex, xx) && (Ex.width * Ex.height < Kx && (Hx = rx, Kx = Ex.width * Ex.height))
         }
-        return If
+        return Hx
       },
-      Tt = ff => {
-        let tf = null;
-        for (const If of ff) {
-          if (!If.visible) continue;
-          if (!tf) {
-            tf = If;
+      GE = xx => {
+        let Ex = null;
+        for (const Hx of xx) {
+          if (!Hx.visible) continue;
+          if (!Ex) {
+            Ex = Hx;
             continue
           }
-          const ff = Math.min(tf.rect.height, If.rect.height) / 2,
-            bf = If.rect.top - tf.rect.top;
-          (bf < -ff || Math.abs(bf) <= ff && If.rect.left < tf.rect.left) && (tf = If)
+          const xx = Math.min(Ex.rect.height, Hx.rect.height) / 2,
+            Kx = Hx.rect.top - Ex.rect.top;
+          (Kx < -xx || Math.abs(Kx) <= xx && Hx.rect.left < Ex.rect.left) && (Ex = Hx)
         }
-        return tf
+        return Ex
       },
-      Ot = (ff, tf, If, bf, ef) => {
-        const Lf = ef % tf,
-          nf = Math.floor(ef / tf);
+      uE = (xx, Ex, Hx, Kx, rx) => {
+        const vx = rx % Ex,
+          Bx = Math.floor(rx / Ex);
         return {
-          left: ff.left + Lf * If,
-          top: ff.top + nf * bf,
-          width: ff.width,
-          height: ff.height
+          left: xx.left + vx * Hx,
+          top: xx.top + Bx * Kx,
+          width: xx.width,
+          height: xx.height
         }
       },
-      kt = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
-      Kt = ".LazyLoadedItemWrapper",
-      lt = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
-      Bt = [
+      aE = ".EntireInventoryWrapper .Inventory, .HotBarGameItemsContainer",
+      RE = ".LazyLoadedItemWrapper",
+      tE = ["[data-inven-idx]", "[data-recipe-key]", "[role=button]", "button", "input:not([type=hidden])", "textarea", ".CreativeCategoryTab", ".CreativeCategoryDropdownButton", ".CreativeCategoryDropdownOption", "[data-craft-ingredient]"].join(","),
+      AE = [
         ["hotbar", ".HotBarGameItemsContainer"],
         ["gameButtons", ".ClientGameInventoryButtons"],
         ["categories", ".CreativeCategoryRail"],
@@ -842,219 +938,219 @@ export const modules = {
         ["main", ".InvenBodyRight"],
         ["left", ".InvenLeftSide"]
       ],
-      Qt = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
-      Yt = ff => ff.hasAttribute("data-inven-idx") ? "slot" : ff.hasAttribute("data-recipe-key") ? "recipe" : ff.hasAttribute("data-craft-ingredient") || (0, ft.u)(ff) ? "info" : (0, Mf.O)(ff) ? "textField" : "button",
-      At = (ff, tf) => "slot" === tf ? Number(ff.getAttribute("data-inven-idx")) : null,
-      St = ff => ff.matches(Kt) ? ff.querySelector(lt) : ff,
-      Vt = ff => {
-        var tf, If;
+      bE = ["gameButtons", "categories", "left", "recipe", "armour", "main", "hotbar"],
+      QE = xx => xx.hasAttribute("data-inven-idx") ? "slot" : xx.hasAttribute("data-recipe-key") ? "recipe" : xx.hasAttribute("data-craft-ingredient") || (0, Cx.x)(xx) ? "info" : (0, mx.M)(xx) ? "textField" : "button",
+      nE = (xx, Ex) => "slot" === Ex ? Number(xx.getAttribute("data-inven-idx")) : null,
+      wE = xx => xx.matches(RE) ? xx.querySelector(tE) : xx,
+      DE = xx => {
+        var Ex, Hx;
         return {
-          element: ff,
-          recipe: null !== (tf = ff && (null === (If = St(ff)) || void 0 === If ? void 0 : If.getAttribute("data-recipe-key"))) && void 0 !== tf ? tf : null
+          element: xx,
+          recipe: null !== (Ex = xx && (null === (Hx = wE(xx)) || void 0 === Hx ? void 0 : Hx.getAttribute("data-recipe-key"))) && void 0 !== Ex ? Ex : null
         }
       },
-      jt = ff => {
-        const tf = St(ff);
-        if (!tf) return {
+      FE = xx => {
+        const Ex = wE(xx);
+        if (!Ex) return {
           kind: "pending",
           idx: null
         };
-        const If = Yt(tf);
+        const Hx = QE(Ex);
         return {
-          kind: If,
-          idx: At(tf, If)
+          kind: Hx,
+          idx: nE(Ex, Hx)
         }
       },
-      Rt = ff => {
-        const tf = [];
-        for (const [If, bf] of Bt) {
-          ff.matches(bf) && tf.push([If, ff]);
-          for (const ef of ff.querySelectorAll(bf)) tf.push([If, ef])
+      XE = xx => {
+        const Ex = [];
+        for (const [Hx, Kx] of AE) {
+          xx.matches(Kx) && Ex.push([Hx, xx]);
+          for (const rx of xx.querySelectorAll(Kx)) Ex.push([Hx, rx])
         }
-        return tf
+        return Ex
       },
-      Pt = (ff, tf) => {
-        for (const [If, bf] of ff)
-          if (bf.contains(tf)) return If;
+      qE = (xx, Ex) => {
+        for (const [Hx, Kx] of xx)
+          if (Kx.contains(Ex)) return Hx;
         return "other"
       },
-      yt = (ff, tf, If, bf, ef, Lf, nf, Ef) => {
-        var af;
-        const df = ff.children,
-          sf = Lt(df[0].getBoundingClientRect()),
-          Df = [{
-            element: df[0],
-            rect: sf
+      gE = (xx, Ex, Hx, Kx, rx, vx, Bx, ox) => {
+        var fx;
+        const cx = xx.children,
+          Tx = KE(cx[0].getBoundingClientRect()),
+          px = [{
+            element: cx[0],
+            rect: Tx
           }];
-        if (Lf.push(Df[0]), 0 === sf.width || 0 === sf.height) return;
-        let zf = 1;
-        for (; zf < df.length && Math.abs(df[zf].getBoundingClientRect().top - sf.top) < 1;) zf++;
-        const uf = ff => {
-            const tf = {
-              element: df[ff],
-              rect: Lt(df[ff].getBoundingClientRect())
+        if (vx.push(px[0]), 0 === Tx.width || 0 === Tx.height) return;
+        let hx = 1;
+        for (; hx < cx.length && Math.abs(cx[hx].getBoundingClientRect().top - Tx.top) < 1;) hx++;
+        const Px = xx => {
+            const Ex = {
+              element: cx[xx],
+              rect: KE(cx[xx].getBoundingClientRect())
             };
-            return Lf.push(tf), Df.push(tf), tf.rect
+            return vx.push(Ex), px.push(Ex), Ex.rect
           },
-          Xf = zf > 1 ? uf(1).left - sf.left : sf.width,
-          of = df.length > zf ? uf(zf).top - sf.top : sf.height,
-          Cf = nf.find(ff, tf);
-        let wf = null;
-        if (Cf) {
-          var Uf;
+          Zx = hx > 1 ? Px(1).left - Tx.left : Tx.width,
+          jx = cx.length > hx ? Px(hx).top - Tx.top : Tx.height,
+          Yx = Bx.find(xx, Ex);
+        let Sx = null;
+        if (Yx) {
+          var dx;
           const {
-            container: ff,
-            box: tf
-          } = Cf;
-          wf = null !== (Uf = Ef.get(ff)) && void 0 !== Uf ? Uf : null, wf || (wf = {
-            top: ff.scrollTop,
-            left: ff.scrollLeft,
-            box: tf,
-            viewport: bf,
+            container: xx,
+            box: Ex
+          } = Yx;
+          Sx = null !== (dx = ox.get(xx)) && void 0 !== dx ? dx : null, Sx || (Sx = {
+            top: xx.scrollTop,
+            left: xx.scrollLeft,
+            box: Ex,
+            viewport: Kx,
             targets: [],
             probes: [],
             holdsOthers: !1
-          }, Ef.set(ff, wf)), wf.probes.push(...Df)
+          }, ox.set(xx, Sx)), Sx.probes.push(...px)
         }
-        const Jf = ef.length;
-        for (let kf = 0; kf < df.length; kf++) {
-          var rf, Tf, Of;
-          const ff = df[kf],
-            tf = Ot(sf, zf, Xf, of, kf),
-            Lf = ff.firstElementChild ? ff.querySelector(lt) : null,
-            nf = Lf ? Yt(Lf) : "pending";
-          ef.push({
-            key: et(ff),
-            rect: tf,
-            panel: If,
-            scrollGroup: null !== (rf = null === Cf || void 0 === Cf ? void 0 : Cf.group) && void 0 !== rf ? rf : null,
-            visible: dt(tf, bf, null === Cf || void 0 === Cf ? void 0 : Cf.box),
-            clip: null !== (Tf = null === Cf || void 0 === Cf ? void 0 : Cf.box) && void 0 !== Tf ? Tf : null,
-            element: ff,
-            kind: nf,
-            idx: Lf ? At(Lf, nf) : null,
-            scrollContainer: null !== (Of = null === Cf || void 0 === Cf ? void 0 : Cf.container) && void 0 !== Of ? Of : null
+        const Gx = rx.length;
+        for (let tx = 0; tx < cx.length; tx++) {
+          var ux, ax, Rx;
+          const xx = cx[tx],
+            Ex = uE(Tx, hx, Zx, jx, tx),
+            vx = xx.firstElementChild ? xx.querySelector(tE) : null,
+            Bx = vx ? QE(vx) : "pending";
+          rx.push({
+            key: HE(xx),
+            rect: Ex,
+            panel: Hx,
+            scrollGroup: null !== (ux = null === Yx || void 0 === Yx ? void 0 : Yx.group) && void 0 !== ux ? ux : null,
+            visible: BE(Ex, Kx, null === Yx || void 0 === Yx ? void 0 : Yx.box),
+            clip: null !== (ax = null === Yx || void 0 === Yx ? void 0 : Yx.box) && void 0 !== ax ? ax : null,
+            element: xx,
+            kind: Bx,
+            idx: vx ? nE(vx, Bx) : null,
+            scrollContainer: null !== (Rx = null === Yx || void 0 === Yx ? void 0 : Yx.container) && void 0 !== Rx ? Rx : null
           })
         }
-        null === (af = wf) || void 0 === af || af.targets.push(...ef.slice(Jf))
+        null === (fx = Sx) || void 0 === fx || fx.targets.push(...rx.slice(Gx))
       },
-      mt = ff => ff instanceof Element && null !== ff.closest(Kt),
-      ht = ff => null !== ff.scrollContainer && mt(ff.element);
-    class vt {
+      VE = xx => xx instanceof Element && null !== xx.closest(RE),
+      IE = xx => null !== xx.scrollContainer && VE(xx.element);
+    class lE {
       constructor() {
         this.latched = null, this.presses = 0
       }
-      press(ff, tf, If, bf) {
+      press(xx, Ex, Hx, Kx) {
         this.latched = {
-          source: ff,
-          focusKey: tf,
-          sinceMs: If,
+          source: xx,
+          focusKey: Ex,
+          sinceMs: Hx,
           hold: {
             id: ++this.presses,
-            holdMs: bf
+            holdMs: Kx
           }
         }
       }
-      update(ff, tf, If) {
-        const bf = this.latched;
-        return bf ? ff && tf === bf.focusKey ? If - bf.sinceMs < bf.hold.holdMs ? null : (this.latched = null, bf.source) : (this.latched = null, null) : null
+      update(xx, Ex, Hx) {
+        const Kx = this.latched;
+        return Kx ? xx && Ex === Kx.focusKey ? Hx - Kx.sinceMs < Kx.hold.holdMs ? null : (this.latched = null, Kx.source) : (this.latched = null, null) : null
       }
       getHold() {
-        var ff, tf;
-        return null !== (ff = null === (tf = this.latched) || void 0 === tf ? void 0 : tf.hold) && void 0 !== ff ? ff : null
+        var xx, Ex;
+        return null !== (xx = null === (Ex = this.latched) || void 0 === Ex ? void 0 : Ex.hold) && void 0 !== xx ? xx : null
       }
       reset() {
         this.latched = null
       }
     }
-    var Nt = If(11178);
-    const Gt = {
+    var yE = Hx(11349);
+    const UE = {
         kind: "none"
       },
-      Zt = ff => ({
-        x: ff.clientX,
-        y: ff.clientY
+      kE = xx => ({
+        x: xx.clientX,
+        y: xx.clientY
       }),
-      xt = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
-    class it {
+      ME = () => 2 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16);
+    class JE {
       constructor() {
-        this.hovered = Gt, this.signature = "", this.holding = !1, this.lastPoint = {
+        this.hovered = UE, this.signature = "", this.holding = !1, this.lastPoint = {
           clientX: 0,
           clientY: 0
         }
       }
-      sync(ff, tf, If, bf, ef) {
-        const Lf = null !== tf ? {
+      sync(xx, Ex, Hx, Kx, rx) {
+        const vx = null !== Ex ? {
             kind: "slot",
-            idx: tf
-          } : If ? {
+            idx: Ex
+          } : Hx ? {
             kind: "element",
-            element: If
-          } : Gt,
-          nf = `${ef}|${Math.round(bf.clientX)},${Math.round(bf.clientY)}`,
-          Ef = (af = this.hovered, df = Lf, "slot" === af.kind && "slot" === df.kind ? af.idx === df.idx : "element" === af.kind && "element" === df.kind ? af.element === df.element : af.kind === df.kind);
-        var af, df;
-        if (Ef && nf === this.signature) return;
-        const sf = !Ef || ef !== this.holding || "" === this.signature;
-        this.signature = nf, this.holding = ef, this.lastPoint = bf;
-        const Df = this.hovered;
-        if (this.hovered = Lf, "slot" === Lf.kind) return this.leaveElement(Df, null, bf), void(sf ? ff.hover(Lf.idx, bf) : ff.moveTo(bf));
-        if (Ef) return void("element" === Lf.kind ? (0, Mf.s)(Lf.element, Lf.element, Zt(bf)) : ff.hover(null, bf));
-        ff.hover(null, bf);
-        const zf = "element" === Lf.kind ? Lf.element : null;
-        "element" === Df.kind ? (0, Mf.s)(Df.element, zf, Zt(bf)) : zf && (0, Mf.s)(null, zf, Zt(bf))
+            element: Hx
+          } : UE,
+          Bx = `${rx}|${Math.round(Kx.clientX)},${Math.round(Kx.clientY)}`,
+          ox = (fx = this.hovered, cx = vx, "slot" === fx.kind && "slot" === cx.kind ? fx.idx === cx.idx : "element" === fx.kind && "element" === cx.kind ? fx.element === cx.element : fx.kind === cx.kind);
+        var fx, cx;
+        if (ox && Bx === this.signature) return;
+        const Tx = !ox || rx !== this.holding || "" === this.signature;
+        this.signature = Bx, this.holding = rx, this.lastPoint = Kx;
+        const px = this.hovered;
+        if (this.hovered = vx, "slot" === vx.kind) return this.leaveElement(px, null, Kx), void(Tx ? xx.hover(vx.idx, Kx) : xx.moveTo(Kx));
+        if (ox) return void("element" === vx.kind ? (0, mx.o)(vx.element, vx.element, kE(Kx)) : xx.hover(null, Kx));
+        xx.hover(null, Kx);
+        const hx = "element" === vx.kind ? vx.element : null;
+        "element" === px.kind ? (0, mx.o)(px.element, hx, kE(Kx)) : hx && (0, mx.o)(null, hx, kE(Kx))
       }
       invalidate() {
         this.signature = ""
       }
-      clear(ff) {
-        const tf = this.hovered;
-        this.hovered = Gt, this.signature = "", "none" !== tf.kind && (this.leaveElement(tf, null, this.lastPoint), ff && "slot" === tf.kind && ff.hover(null, this.lastPoint))
+      clear(xx) {
+        const Ex = this.hovered;
+        this.hovered = UE, this.signature = "", "none" !== Ex.kind && (this.leaveElement(Ex, null, this.lastPoint), xx && "slot" === Ex.kind && xx.hover(null, this.lastPoint))
       }
-      leaveElement(ff, tf, If) {
-        "element" === ff.kind && (0, Mf.s)(ff.element, tf, Zt(If))
+      leaveElement(xx, Ex, Hx) {
+        "element" === xx.kind && (0, mx.o)(xx.element, Ex, kE(Hx))
       }
     }
-    class Mt {
+    class eE {
       constructor() {
         this.lastTiltedMs = -1 / 0
       }
-      update(ff, tf) {
-        kf(ff) && (this.lastTiltedMs = tf)
+      update(xx, Ex) {
+        tx(xx) && (this.lastTiltedMs = Ex)
       }
-      allowsClick(ff) {
-        return ff - this.lastTiltedMs > 150
+      allowsClick(xx) {
+        return xx - this.lastTiltedMs > 150
       }
     }
-    class Wt {
+    class mE {
       constructor() {
         this.remainder = 0, this.container = null
       }
-      isScrolling(ff) {
-        return 0 !== (0, Xf.j)(ff, .2).y
+      isScrolling(xx) {
+        return 0 !== (0, Zx.k)(xx, .2).y
       }
-      step(ff, tf, If) {
-        ff !== this.container && (this.container = ff, this.remainder = 0);
-        const bf = Kf(tf, If).y;
-        if (0 === bf) return this.remainder = 0, !1;
-        const ef = this.remainder + bf,
-          Lf = Math.trunc(ef);
-        if (this.remainder = ef - Lf, 0 === Lf) return !1;
-        const nf = ff.scrollTop;
-        return ff.scrollTop = nf + Lf, ff.scrollTop !== nf
+      step(xx, Ex, Hx) {
+        xx !== this.container && (this.container = xx, this.remainder = 0);
+        const Kx = Ax(Ex, Hx).y;
+        if (0 === Kx) return this.remainder = 0, !1;
+        const rx = this.remainder + Kx,
+          vx = Math.trunc(rx);
+        if (this.remainder = rx - vx, 0 === vx) return !1;
+        const Bx = xx.scrollTop;
+        return xx.scrollTop = Bx + vx, xx.scrollTop !== Bx
       }
       current() {
-        var ff;
-        return null !== (ff = this.container) && void 0 !== ff && ff.isConnected ? this.container : null
+        var xx;
+        return null !== (xx = this.container) && void 0 !== xx && xx.isConnected ? this.container : null
       }
       reset() {
         this.remainder = 0, this.container = null
       }
     }
-    var qt = If(11183);
-    const gt = "[data-pad-inventory-default]",
-      pt = ".HotBarGameItemsContainer .InvenItem.Selected",
-      Ft = {
+    var LE = Hx(11352);
+    const OE = "[data-pad-inventory-default]",
+      WE = ".HotBarGameItemsContainer .InvenItem.Selected",
+      iE = {
         Up: {
           x: 0,
           y: -1
@@ -1072,7 +1168,7 @@ export const modules = {
           y: 0
         }
       },
-      Ht = [
+      zE = [
         ["primary", "inventoryPrimary"],
         ["secondary", "inventorySecondary"],
         ["quickMove", "inventoryQuickMove"],
@@ -1080,102 +1176,102 @@ export const modules = {
         ["back", "inventoryClose"],
         ["openButton", "inventory"]
       ],
-      fI = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
-      tI = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
-      II = [...fI, ...tI],
-      bI = () => {
-        return ff = (0, sf.h)("inventory"), !II.map(sf.h).includes(ff) && !(0, Xf.L)(ff);
-        var ff
+      NE = ["inventoryPrimary", "inventorySecondary", "inventoryQuickMove", "inventoryHotbarSwap", "inventoryClose", "inventoryDrop"],
+      CE = ["inventoryPanelPrevious", "inventoryPanelNext", "menuPageUp", "menuPageDown"],
+      sE = [...NE, ...CE],
+      xH = () => {
+        return xx = (0, Tx.j)("inventory"), !sE.map(Tx.j).includes(xx) && !(0, Zx.D)(xx);
+        var xx
       },
-      eI = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
-      LI = (ff, tf) => {
-        const If = !(null === tf || void 0 === tf || !tf.isHolding());
-        return function(ff, tf) {
-          const If = ff.find((ff => ff.visible && tf(ff)));
-          if (If) return If;
-          for (var bf = arguments.length, ef = new Array(bf > 2 ? bf - 2 : 0), Lf = 2; Lf < bf; Lf++) ef[Lf - 2] = arguments[Lf];
-          for (const nf of ef) {
-            const tf = Tt(ff.filter(nf));
-            if (tf) return tf
+      EH = new Set(["slotPrimary", "slotSecondary", "slotQuickMove", "pressPrimary", "pressSecondary", "openKeyboard"]),
+      HH = (xx, Ex) => {
+        const Hx = !(null === Ex || void 0 === Ex || !Ex.isHolding());
+        return function(xx, Ex) {
+          const Hx = xx.find((xx => xx.visible && Ex(xx)));
+          if (Hx) return Hx;
+          for (var Kx = arguments.length, rx = new Array(Kx > 2 ? Kx - 2 : 0), vx = 2; vx < Kx; vx++) rx[vx - 2] = arguments[vx];
+          for (const Bx of rx) {
+            const Ex = GE(xx.filter(Bx));
+            if (Ex) return Ex
           }
-          return Tt(ff)
-        }(ff, (ff => {
+          return GE(xx)
+        }(xx, (xx => {
           const {
-            element: tf
-          } = ff;
-          return tf.matches(gt) || null !== tf.querySelector(gt) || tf.matches(pt)
-        }), (ff => "slot" === ff.kind ? If || null !== ff.idx && !(null === tf || void 0 === tf || !tf.hasItemAt(ff.idx)) : "recipe" === ff.kind || "pending" === ff.kind), (ff => "slot" === ff.kind || "button" === ff.kind))
+            element: Ex
+          } = xx;
+          return Ex.matches(OE) || null !== Ex.querySelector(OE) || Ex.matches(WE)
+        }), (xx => "slot" === xx.kind ? Hx || null !== xx.idx && !(null === Ex || void 0 === Ex || !Ex.hasItemAt(xx.idx)) : "recipe" === xx.kind || "pending" === xx.kind), (xx => "slot" === xx.kind || "button" === xx.kind))
       };
-    class nI {
+    class KH {
       constructor() {
-        this.set = null, this.observer = new MutationObserver((ff => {
-          ff.some((ff => !mt(ff.target))) && (this.set = null)
+        this.set = null, this.observer = new MutationObserver((xx => {
+          xx.some((xx => !VE(xx.target))) && (this.set = null)
         })), this.invalidate = () => {
           this.set = null
-        }, this.onScroll = ff => {
-          this.scrolled(ff.target)
+        }, this.onScroll = xx => {
+          this.scrolled(xx.target)
         }
       }
       get() {
         if (!this.set) {
           this.set = (() => {
-            const ff = [],
-              tf = [];
-            let If = !1;
-            const bf = {
+            const xx = [],
+              Ex = [];
+            let Hx = !1;
+            const Kx = {
                 width: window.innerWidth,
                 height: window.innerHeight
               },
-              ef = new Map,
-              Lf = new tt(tf);
-            for (const Df of document.querySelectorAll(kt)) {
-              const sf = Rt(Df);
-              If ||= null !== Df.querySelector(".CreativeCategoryTab");
-              for (const If of Df.querySelectorAll(`${Kt}:first-child`)) {
-                const nf = If.parentElement;
-                yt(nf, Df, Pt(sf, nf), bf, ff, tf, Lf, ef)
+              rx = new Map,
+              vx = new sx(Ex);
+            for (const px of document.querySelectorAll(aE)) {
+              const Tx = XE(px);
+              Hx ||= null !== px.querySelector(".CreativeCategoryTab");
+              for (const Hx of px.querySelectorAll(`${RE}:first-child`)) {
+                const Bx = Hx.parentElement;
+                gE(Bx, px, qE(Tx, Bx), Kx, xx, Ex, vx, rx)
               }
-              for (const If of Df.querySelectorAll(lt)) {
-                var nf, Ef, af, df;
-                if (If.closest(Kt) || If.closest("[data-pad-ignore]")) continue;
-                const zf = null === (nf = If.parentElement) || void 0 === nf ? void 0 : nf.closest(lt);
-                if (zf && Df.contains(zf)) continue;
-                const uf = Yt(If),
-                  Xf = At(If, uf);
-                if (-1 === Xf) continue;
-                const of = Lt(If.getBoundingClientRect());
-                tf.push({
-                  element: If,
-                  rect: of
+              for (const Hx of px.querySelectorAll(tE)) {
+                var Bx, ox, fx, cx;
+                if (Hx.closest(RE) || Hx.closest("[data-pad-ignore]")) continue;
+                const hx = null === (Bx = Hx.parentElement) || void 0 === Bx ? void 0 : Bx.closest(tE);
+                if (hx && px.contains(hx)) continue;
+                const Px = QE(Hx),
+                  Zx = nE(Hx, Px);
+                if (-1 === Zx) continue;
+                const jx = KE(Hx.getBoundingClientRect());
+                Ex.push({
+                  element: Hx,
+                  rect: jx
                 });
-                const Cf = Lf.findForParent(If.parentElement, Df),
-                  wf = Cf && !ef.has(Cf.container) ? Cf : null;
-                (wf ? nt(of) : Et(of, bf)) && ff.push({
-                  key: et(If),
-                  rect: of,
-                  panel: Pt(sf, If),
-                  scrollGroup: null !== (Ef = null === wf || void 0 === wf ? void 0 : wf.group) && void 0 !== Ef ? Ef : null,
-                  visible: dt(of, bf, null === wf || void 0 === wf ? void 0 : wf.box),
-                  clip: null !== (af = null === wf || void 0 === wf ? void 0 : wf.box) && void 0 !== af ? af : null,
-                  element: If,
-                  kind: uf,
-                  idx: Xf,
-                  scrollContainer: null !== (df = null === wf || void 0 === wf ? void 0 : wf.container) && void 0 !== df ? df : null
+                const Yx = vx.findForParent(Hx.parentElement, px),
+                  Sx = Yx && !rx.has(Yx.container) ? Yx : null;
+                (Sx ? rE(jx) : vE(jx, Kx)) && xx.push({
+                  key: HE(Hx),
+                  rect: jx,
+                  panel: qE(Tx, Hx),
+                  scrollGroup: null !== (ox = null === Sx || void 0 === Sx ? void 0 : Sx.group) && void 0 !== ox ? ox : null,
+                  visible: BE(jx, Kx, null === Sx || void 0 === Sx ? void 0 : Sx.box),
+                  clip: null !== (fx = null === Sx || void 0 === Sx ? void 0 : Sx.box) && void 0 !== fx ? fx : null,
+                  element: Hx,
+                  kind: Px,
+                  idx: Zx,
+                  scrollContainer: null !== (cx = null === Sx || void 0 === Sx ? void 0 : Sx.container) && void 0 !== cx ? cx : null
                 })
               }
             }
-            for (const [Df, zf] of ef) zf.holdsOthers = tf.some((ff => ff.element !== Df && Df.contains(ff.element) && !ff.element.closest(Kt)));
-            const sf = new Map;
-            for (const Df of ff) sf.set(Df.element, Df);
+            for (const [px, hx] of rx) hx.holdsOthers = Ex.some((xx => xx.element !== px && px.contains(xx.element) && !xx.element.closest(RE)));
+            const Tx = new Map;
+            for (const px of xx) Tx.set(px.element, px);
             return {
-              targets: ff,
-              byElement: sf,
-              hasCategories: If,
-              probes: tf,
-              scrollers: ef
+              targets: xx,
+              byElement: Tx,
+              hasCategories: Hx,
+              probes: Ex,
+              scrollers: rx
             }
           })(), this.observer.disconnect();
-          for (const ff of document.querySelectorAll(kt)) this.observer.observe(ff, {
+          for (const xx of document.querySelectorAll(aE)) this.observer.observe(xx, {
             childList: !0,
             subtree: !0,
             attributes: !0,
@@ -1184,242 +1280,242 @@ export const modules = {
         }
         return this.set
       }
-      scrolled(ff) {
-        !this.set || ff instanceof Element && ((ff, tf) => {
-          const If = ff.scrollers.get(tf);
-          if (!If || If.holdsOthers || tf.scrollLeft !== If.left) return !1;
-          const bf = tf.scrollTop - If.top;
-          if (0 === bf) return !0;
-          If.top = tf.scrollTop;
-          for (const ef of If.probes) ef.rect.top -= bf;
-          for (const ef of If.targets) ef.rect.top -= bf, ef.visible = dt(ef.rect, If.viewport, If.box);
+      scrolled(xx) {
+        !this.set || xx instanceof Element && ((xx, Ex) => {
+          const Hx = xx.scrollers.get(Ex);
+          if (!Hx || Hx.holdsOthers || Ex.scrollLeft !== Hx.left) return !1;
+          const Kx = Ex.scrollTop - Hx.top;
+          if (0 === Kx) return !0;
+          Hx.top = Ex.scrollTop;
+          for (const rx of Hx.probes) rx.rect.top -= Kx;
+          for (const rx of Hx.targets) rx.rect.top -= Kx, rx.visible = BE(rx.rect, Hx.viewport, Hx.box);
           return !0
-        })(this.set, ff) || (this.set = null)
+        })(this.set, xx) || (this.set = null)
       }
       revalidate() {
-        this.set && this.set.probes.some((ff => {
-          return tf = ff.rect, If = ff.element.getBoundingClientRect(), !(tf.left === If.left && tf.top === If.top && tf.width === If.width && tf.height === If.height);
-          var tf, If
+        this.set && this.set.probes.some((xx => {
+          return Ex = xx.rect, Hx = xx.element.getBoundingClientRect(), !(Ex.left === Hx.left && Ex.top === Hx.top && Ex.width === Hx.width && Ex.height === Hx.height);
+          var Ex, Hx
         })) && (this.set = null)
       }
       disconnect() {
         this.observer.disconnect(), this.set = null
       }
     }
-    const EI = new class {
+    const rH = new class {
         constructor() {
-          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(Xf.F.map((ff => [ff, (0, of.c)(Xf.H)]))), this.stickRepeat = new Xf.b((0, of.c)(Xf.kb)), this.pageUpTimer = (0, of.c)(Xf.fb), this.pageDownTimer = (0, of.c)(Xf.fb), this.stickGate = new Tf, this.pointer = null, this.activePress = null, this.dropLatch = new vt, this.scroller = new Wt, this.scrollStickClick = new Mt, this.hover = new it, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new Zf, this.targets = new nI, this.hasCategories = !1, this.wasShowing = !1, this.state = Nt.e, this.isActive = () => (0, Hf.j)(), this.isShowing = () => "inventory" === Df.c.getActiveConsumerName() && (0, uf.j)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
-            this.endInteraction((0, Hf.g)()), (0, Hf.j)() || this.forgetSurface()
+          this.focused = null, this.focusTarget = null, this.lastRect = null, this.panelMemory = new Map, this.reopenSlotIdx = null, this.dpadTimers = new Map(Zx.x.map((xx => [xx, (0, jx.e)(Zx.B)]))), this.stickRepeat = new Zx.c((0, jx.e)(Zx.eb)), this.pageUpTimer = (0, jx.e)(Zx.Z), this.pageDownTimer = (0, jx.e)(Zx.Z), this.stickGate = new ax, this.pointer = null, this.activePress = null, this.dropLatch = new lE, this.scroller = new mE, this.scrollStickClick = new eE, this.hover = new JE, this.lastRealPointer = null, this.placeAfterCategory = null, this.hotbarPick = null, this.ring = new Jx, this.targets = new KH, this.hasCategories = !1, this.wasShowing = !1, this.state = yE.d, this.isActive = () => (0, Nx.j)(), this.isShowing = () => "inventory" === px.e.getActiveConsumerName() && (0, Px.l)(), this.getState = () => this.state, this.isSteppingSlots = () => this.isShowing() && null === this.pointer, this.onDeactivate = () => {
+            this.endInteraction((0, Nx.g)()), (0, Nx.j)() || this.forgetSurface()
           }, this.forgetSurface = () => {
-            var ff;
-            this.reopenSlotIdx = null !== (ff = this.focused ? jt(this.focused).idx : null) && void 0 !== ff ? ff : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, Hf.t)(), this.panelMemory.clear(), this.targets.disconnect()
-          }, this.onFrame = ff => {
-            (0, Ef.unstable_batchedUpdates)((() => {
-              this.frame(ff)
+            var xx;
+            this.reopenSlotIdx = null !== (xx = this.focused ? FE(this.focused).idx : null) && void 0 !== xx ? xx : this.reopenSlotIdx, this.focused = null, this.focusTarget = null, this.lastRect = null, this.placeAfterCategory = null, (0, Nx.u)(), this.panelMemory.clear(), this.targets.disconnect()
+          }, this.onFrame = xx => {
+            (0, ox.unstable_batchedUpdates)((() => {
+              this.frame(xx)
             }))
-          }, this.shouldBlockRealPointer = ff => ff.isTrusted && !(0, wf.p)(ff) && this.isShowing(), this.noteRealPointer = ff => {
-            ff instanceof MouseEvent && ff.isTrusted && !(0, wf.p)(ff) && (this.lastRealPointer ??= {
+          }, this.shouldBlockRealPointer = xx => xx.isTrusted && !(0, Sx.q)(xx) && this.isShowing(), this.noteRealPointer = xx => {
+            xx instanceof MouseEvent && xx.isTrusted && !(0, Sx.q)(xx) && (this.lastRealPointer ??= {
               x: 0,
               y: 0
-            }, this.lastRealPointer.x = ff.clientX, this.lastRealPointer.y = ff.clientY)
-          }, this.wakePressActs = ff => {
-            var tf;
-            return ff === (0, sf.h)("inventoryClose") ? !(null !== (tf = (0, Hf.g)()) && void 0 !== tf && tf.isHolding()) : !(ff !== (0, sf.h)("inventory") || !bI()) || ((0, Xf.L)(ff) ? this.isNavButton(ff) : tI.some((tf => (0, sf.h)(tf) === ff)))
+            }, this.lastRealPointer.x = xx.clientX, this.lastRealPointer.y = xx.clientY)
+          }, this.wakePressActs = xx => {
+            var Ex;
+            return xx === (0, Tx.j)("inventoryClose") ? !(null !== (Ex = (0, Nx.g)()) && void 0 !== Ex && Ex.isHolding()) : !(xx !== (0, Tx.j)("inventory") || !xH()) || ((0, Zx.D)(xx) ? this.isNavButton(xx) : CE.some((Ex => (0, Tx.j)(Ex) === xx)))
           }
         }
-        frame(ff) {
-          var tf, If, bf, ef, Lf;
-          const nf = (0, Hf.g)();
-          if (!(0, uf.j)()) return void(this.wasShowing && (this.endInteraction(nf), this.rehoverRealPointer()));
-          this.wasShowing = !0, this.applyFocusRequest(), ff.wokeDevice && this.focusWakePointer(!(null === nf || void 0 === nf || !nf.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, zf.g)().inventoryNavigation || this.pointer || this.engagePointer();
-          const Ef = performance.now();
-          this.handleNavigation(ff, Ef), this.handlePanels(ff), this.handlePaging(ff, Ef), this.handleScroll(ff), this.handleButtons(ff, Ef, nf), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
-          const af = this.ensureFocus(),
-            df = this.focusContext(nf);
-          this.ring.show(af);
-          const Df = "slot" === df.kind ? df.idx : null,
-            Xf = null !== (tf = null === (If = df.actionElement) || void 0 === If ? void 0 : If.querySelector(".DoCraftItem")) && void 0 !== tf ? tf : df.actionElement;
-          this.pointer ? (this.hover.sync(nf, Df, Xf, ((ff, tf) => {
-            const If = tf ? xt() : 0;
+        frame(xx) {
+          var Ex, Hx, Kx, rx, vx;
+          const Bx = (0, Nx.g)();
+          if (!(0, Px.l)()) return void(this.wasShowing && (this.endInteraction(Bx), this.rehoverRealPointer()));
+          this.wasShowing = !0, this.applyFocusRequest(), xx.wokeDevice && this.focusWakePointer(!(null === Bx || void 0 === Bx || !Bx.isHolding())), this.applyCategoryPlace(), this.ensureFocus(), "cursor" !== (0, hx.g)().inventoryNavigation || this.pointer || this.engagePointer();
+          const ox = performance.now();
+          this.handleNavigation(xx, ox), this.handlePanels(xx), this.handlePaging(xx, ox), this.handleScroll(xx), this.handleButtons(xx, ox, Bx), this.applyFocusRequest(), this.pointer && this.hoverAtPointer();
+          const fx = this.ensureFocus(),
+            cx = this.focusContext(Bx);
+          this.ring.show(fx);
+          const px = "slot" === cx.kind ? cx.idx : null,
+            Zx = null !== (Ex = null === (Hx = cx.actionElement) || void 0 === Hx ? void 0 : Hx.querySelector(".DoCraftItem")) && void 0 !== Ex ? Ex : cx.actionElement;
+          this.pointer ? (this.hover.sync(Bx, px, Zx, ((xx, Ex) => {
+            const Hx = Ex ? ME() : 0;
             return {
-              clientX: ff.x - If,
-              clientY: ff.y - If
+              clientX: xx.x - Hx,
+              clientY: xx.y - Hx
             }
-          })(this.pointer, df.holding), df.holding), qf.set({
+          })(this.pointer, cx.holding), cx.holding), Ox.set({
             x: this.pointer.x,
             y: this.pointer.y,
             visible: !0,
-            pressed: ff.isHeld((0, sf.h)("inventoryPrimary"))
-          })) : af && this.focused && this.hover.sync(nf, Df, Xf, ((ff, tf) => {
-            if (!tf) return {
-              clientX: ff.left + ff.width - 10,
-              clientY: ff.top + ff.height / 2 - 10
+            pressed: xx.isHeld((0, Tx.j)("inventoryPrimary"))
+          })) : fx && this.focused && this.hover.sync(Bx, px, Zx, ((xx, Ex) => {
+            if (!Ex) return {
+              clientX: xx.left + xx.width - 10,
+              clientY: xx.top + xx.height / 2 - 10
             };
-            const If = xt();
+            const Hx = ME();
             return {
-              clientX: ff.left + ff.width / 2 - If,
-              clientY: ff.top + ff.height / 2 - If
+              clientX: xx.left + xx.width / 2 - Hx,
+              clientY: xx.top + xx.height / 2 - Hx
             }
-          })(af, df.holding), df.holding), this.publishState({
+          })(fx, cx.holding), cx.holding), this.publishState({
             showing: !0,
-            kind: df.kind,
-            holding: df.holding,
-            slotHasItem: df.slotHasItem,
-            pressHints: null !== (bf = null === (ef = df.press) || void 0 === ef ? void 0 : ef.hints) && void 0 !== bf ? bf : null,
+            kind: cx.kind,
+            holding: cx.holding,
+            slotHasItem: cx.slotHasItem,
+            pressHints: null !== (Kx = null === (rx = cx.press) || void 0 === rx ? void 0 : rx.hints) && void 0 !== Kx ? Kx : null,
             hasCategories: this.hasCategories,
-            hasList: !!this.focusTarget && ht(this.focusTarget),
-            openButtonCloses: bI(),
+            hasList: !!this.focusTarget && IE(this.focusTarget),
+            openButtonCloses: xH(),
             steppingSlots: null === this.pointer,
-            quickMoveToHotbar: "slot" === df.kind && !(null === (Lf = df.actionElement) || void 0 === Lf || !Lf.closest(".CreativeItemSlots")),
+            quickMoveToHotbar: "slot" === cx.kind && !(null === (vx = cx.actionElement) || void 0 === vx || !vx.closest(".CreativeItemSlots")),
             dropStackHold: this.dropLatch.getHold(),
             hotbarPicking: null !== this.hotbarPick
           })
         }
-        focusWakePointer(ff) {
-          var tf;
-          const If = (0, uf.e)();
-          if (!If) return;
+        focusWakePointer(xx) {
+          var Ex;
+          const Hx = (0, Px.c)();
+          if (!Hx) return;
           this.targets.revalidate();
-          const bf = this.getTargets().targets;
-          this.setFocus(null !== (tf = rt(If, bf)) && void 0 !== tf ? tf : ff ? wt(If, bf, (ff => {
+          const Kx = this.getTargets().targets;
+          this.setFocus(null !== (Ex = dE(Hx, Kx)) && void 0 !== Ex ? Ex : xx ? jE(Hx, Kx, (xx => {
             let {
-              rect: tf
-            } = ff;
-            const bf = Math.max(tf.left - If.x, 0, If.x - (tf.left + tf.width)),
-              ef = Math.max(tf.top - If.y, 0, If.y - (tf.top + tf.height));
-            return Math.hypot(bf, ef) <= Math.min(tf.width, tf.height) / 2
-          })) : null, !1), "cursor" === (0, zf.g)().inventoryNavigation && (this.pointer = {
-            x: If.x,
-            y: If.y,
+              rect: Ex
+            } = xx;
+            const Kx = Math.max(Ex.left - Hx.x, 0, Hx.x - (Ex.left + Ex.width)),
+              rx = Math.max(Ex.top - Hx.y, 0, Hx.y - (Ex.top + Ex.height));
+            return Math.hypot(Kx, rx) <= Math.min(Ex.width, Ex.height) / 2
+          })) : null, !1), "cursor" === (0, hx.g)().inventoryNavigation && (this.pointer = {
+            x: Hx.x,
+            y: Hx.y,
             speedRamp: 0
           })
         }
         rehoverRealPointer() {
-          const ff = this.lastRealPointer;
-          if (!ff || "keyboardMouse" !== af.c.get("activeInputDevice")) return;
-          const tf = document.elementFromPoint(ff.x, ff.y);
-          tf && (0, Mf.s)(null, tf, ff)
+          const xx = this.lastRealPointer;
+          if (!xx || "keyboardMouse" !== fx.d.get("activeInputDevice")) return;
+          const Ex = document.elementFromPoint(xx.x, xx.y);
+          Ex && (0, mx.o)(null, Ex, xx)
         }
-        endInteraction(ff) {
+        endInteraction(xx) {
           this.wasShowing = !1, this.hotbarPick = null, this.releasePress(), this.dropLatch.reset(), this.scroller.reset();
-          for (const tf of this.dpadTimers.values()) tf.reset();
-          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(ff), this.ring.hide(), this.releasePointer(), this.publishState(Nt.e)
+          for (const Ex of this.dpadTimers.values()) Ex.reset();
+          this.stickRepeat.reset(), this.pageUpTimer.reset(), this.pageDownTimer.reset(), this.hover.clear(xx), this.ring.hide(), this.releasePointer(), this.publishState(yE.d)
         }
         getTargets() {
-          const ff = this.targets.get();
-          return this.hasCategories = ff.hasCategories, ff
+          const xx = this.targets.get();
+          return this.hasCategories = xx.hasCategories, xx
         }
         currentTarget() {
-          var ff;
-          return this.focused && null !== (ff = this.getTargets().byElement.get(this.focused)) && void 0 !== ff ? ff : null
+          var xx;
+          return this.focused && null !== (xx = this.getTargets().byElement.get(this.focused)) && void 0 !== xx ? xx : null
         }
         readFocusRect() {
-          const ff = this.focused;
-          if (null === ff || void 0 === ff || !ff.isConnected || !ff.closest(kt)) return null;
-          const tf = ff.getBoundingClientRect();
-          return tf.width > 0 && tf.height > 0 ? {
-            left: tf.left,
-            top: tf.top,
-            width: tf.width,
-            height: tf.height
+          const xx = this.focused;
+          if (null === xx || void 0 === xx || !xx.isConnected || !xx.closest(aE)) return null;
+          const Ex = xx.getBoundingClientRect();
+          return Ex.width > 0 && Ex.height > 0 ? {
+            left: Ex.left,
+            top: Ex.top,
+            width: Ex.width,
+            height: Ex.height
           } : null
         }
         ensureFocus() {
-          const ff = this.readFocusRect();
-          if (ff || this.pointer) return ff;
+          const xx = this.readFocusRect();
+          if (xx || this.pointer) return xx;
           const {
-            targets: tf,
-            byElement: If
+            targets: Ex,
+            byElement: Hx
           } = this.getTargets();
-          let bf = null,
-            ef = !1;
-          if (this.lastRect) bf = wt(ct(this.lastRect), tf);
+          let Kx = null,
+            rx = !1;
+          if (this.lastRect) Kx = jE(oE(this.lastRect), Ex);
           else {
-            var Lf, nf;
-            const ff = ((ff, tf) => {
-                const If = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
-                return If ? LI(ff.filter((ff => If.contains(ff.element))), tf) : null
-              })(tf, (0, Hf.g)()),
-              Ef = tf.find((ff => null !== ff.idx && ff.idx === this.reopenSlotIdx)),
-              af = document.querySelector(pt);
-            ef = null !== ff || void 0 !== Ef, bf = null !== (Lf = null !== (nf = null !== ff && void 0 !== ff ? ff : Ef) && void 0 !== nf ? nf : af && If.get(af)) && void 0 !== Lf ? Lf : Tt(tf)
+            var vx, Bx;
+            const xx = ((xx, Ex) => {
+                const Hx = document.querySelector(".EntireInventoryWrapper [data-pad-inventory-start]");
+                return Hx ? HH(xx.filter((xx => Hx.contains(xx.element))), Ex) : null
+              })(Ex, (0, Nx.g)()),
+              ox = Ex.find((xx => null !== xx.idx && xx.idx === this.reopenSlotIdx)),
+              fx = document.querySelector(WE);
+            rx = null !== xx || void 0 !== ox, Kx = null !== (vx = null !== (Bx = null !== xx && void 0 !== xx ? xx : ox) && void 0 !== Bx ? Bx : fx && Hx.get(fx)) && void 0 !== vx ? vx : GE(Ex)
           }
-          return this.setFocus(bf, ef), this.lastRect
+          return this.setFocus(Kx, rx), this.lastRect
         }
-        setFocus(ff) {
-          let tf = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          ff && (this.focused = ff.element, this.focusTarget = ff, this.panelMemory.set(ff.panel, ff.element), tf && ff.scrollContainer && ((ff, tf) => {
-            const If = ff.getBoundingClientRect(),
-              bf = Rf(tf),
-              ef = tf.scrollTop;
-            return If.top < bf.top ? tf.scrollTop -= bf.top - If.top : If.bottom > bf.bottom && (tf.scrollTop += If.bottom - bf.bottom), tf.scrollTop !== ef
-          })(ff.element, ff.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
+        setFocus(xx) {
+          let Ex = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+          xx && (this.focused = xx.element, this.focusTarget = xx, this.panelMemory.set(xx.panel, xx.element), Ex && xx.scrollContainer && ((xx, Ex) => {
+            const Hx = xx.getBoundingClientRect(),
+              Kx = gx(Ex),
+              rx = Ex.scrollTop;
+            return Hx.top < Kx.top ? Ex.scrollTop -= Kx.top - Hx.top : Hx.bottom > Kx.bottom && (Ex.scrollTop += Hx.bottom - Kx.bottom), Ex.scrollTop !== rx
+          })(xx.element, xx.scrollContainer) && this.targets.invalidate(), this.lastRect = this.readFocusRect(), this.followFocusJump())
         }
         followFocusJump() {
           if (this.pointer)
-            if ("cursor" === (0, zf.g)().inventoryNavigation) {
+            if ("cursor" === (0, hx.g)().inventoryNavigation) {
               if (this.lastRect) {
-                const ff = ct(this.lastRect);
+                const xx = oE(this.lastRect);
                 this.pointer = {
-                  x: ff.x,
-                  y: ff.y,
+                  x: xx.x,
+                  y: xx.y,
                   speedRamp: 0
                 }
               }
             } else this.releasePointer()
         }
         engagePointer() {
-          const ff = this.lastRect ? ct(this.lastRect) : {
+          const xx = this.lastRect ? oE(this.lastRect) : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
           };
           this.pointer = {
-            x: ff.x,
-            y: ff.y,
+            x: xx.x,
+            y: xx.y,
             speedRamp: 0
           }
         }
         releasePointer() {
-          this.pointer = null, qf.hide()
+          this.pointer = null, Ox.hide()
         }
         hoverAtPointer() {
-          var ff;
-          const tf = rt(this.pointer, this.getTargets().targets);
-          this.focusTarget = tf, (null === tf || void 0 === tf ? void 0 : tf.element) !== this.focused && (this.focused = null !== (ff = null === tf || void 0 === tf ? void 0 : tf.element) && void 0 !== ff ? ff : null, tf && (this.panelMemory.set(tf.panel, tf.element), this.lastRect = this.readFocusRect()))
+          var xx;
+          const Ex = dE(this.pointer, this.getTargets().targets);
+          this.focusTarget = Ex, (null === Ex || void 0 === Ex ? void 0 : Ex.element) !== this.focused && (this.focused = null !== (xx = null === Ex || void 0 === Ex ? void 0 : Ex.element) && void 0 !== xx ? xx : null, Ex && (this.panelMemory.set(Ex.panel, Ex.element), this.lastRect = this.readFocusRect()))
         }
-        moveCursor(ff, tf) {
-          const If = this.focusTarget,
-            bf = If && (0, zf.g)().cursorMagnetism ? ct(Ut(If)) : null;
-          this.pointer = Of(this.pointer, {
-            stick: ff.leftStick,
-            moveDeadzone: (0, zf.g)().moveDeadzone,
-            dpad: tf,
-            dtMs: ff.dtMs,
-            cursorSpeedPercent: (0, zf.g)().cursorSpeed,
+        moveCursor(xx, Ex) {
+          const Hx = this.focusTarget,
+            Kx = Hx && (0, hx.g)().cursorMagnetism ? oE(YE(Hx)) : null;
+          this.pointer = Rx(this.pointer, {
+            stick: xx.leftStick,
+            moveDeadzone: (0, hx.g)().moveDeadzone,
+            dpad: Ex,
+            dtMs: xx.dtMs,
+            cursorSpeedPercent: (0, hx.g)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: {
               overInteractive: !1,
-              magnetTarget: bf
+              magnetTarget: Kx
             }
           })
         }
-        move(ff) {
+        move(xx) {
           this.targets.revalidate();
-          const tf = this.currentTarget();
-          tf && this.setFocus(Ct(tf, this.getTargets().targets, ff))
+          const Ex = this.currentTarget();
+          Ex && this.setFocus(ZE(Ex, this.getTargets().targets, xx))
         }
-        step(ff) {
-          const tf = this.pointer;
-          if (tf && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((ff, tf, If) => {
-            var bf;
-            const ef = {
+        step(xx) {
+          const Ex = this.pointer;
+          if (Ex && (this.releasePointer(), !this.focused)) return this.targets.revalidate(), void this.setFocus(((xx, Ex, Hx) => {
+            var Kx;
+            const rx = {
               key: "",
               rect: {
-                left: ff.x,
-                top: ff.y,
+                left: xx.x,
+                top: xx.y,
                 width: 0,
                 height: 0
               },
@@ -1428,982 +1524,922 @@ export const modules = {
               visible: !0,
               clip: null
             };
-            return null !== (bf = Ct(ef, tf, If)) && void 0 !== bf ? bf : wt(ff, tf)
-          })(tf, this.getTargets().targets, ff));
-          this.move(ff)
+            return null !== (Kx = ZE(rx, Ex, Hx)) && void 0 !== Kx ? Kx : jE(xx, Ex)
+          })(Ex, this.getTargets().targets, xx));
+          this.move(xx)
         }
-        isNavButton(ff) {
-          return !fI.some((tf => (0, sf.h)(tf) === ff)) && !(ff === (0, sf.h)("inventory") && bI())
+        isNavButton(xx) {
+          return !NE.some((Ex => (0, Tx.j)(Ex) === xx)) && !(xx === (0, Tx.j)("inventory") && xH())
         }
-        handleNavigation(ff, tf) {
-          const If = (0, zf.g)().inventoryNavigation,
-            bf = {
+        handleNavigation(xx, Ex) {
+          const Hx = (0, hx.g)().inventoryNavigation,
+            Kx = {
               x: 0,
               y: 0
             };
-          let ef = null;
-          for (const af of Xf.F) {
-            const Lf = this.isNavButton(af) && ff.isHeld(af);
-            Lf && (bf.x += Ft[af].x, bf.y += Ft[af].y), this.dpadTimers.get(af).update(Lf, tf) && "cursor" !== If && (ef ??= af)
+          let rx = null;
+          for (const fx of Zx.x) {
+            const vx = this.isNavButton(fx) && xx.isHeld(fx);
+            vx && (Kx.x += iE[fx].x, Kx.y += iE[fx].y), this.dpadTimers.get(fx).update(vx, Ex) && "cursor" !== Hx && (rx ??= fx)
           }
-          const Lf = this.stickGate.update(ff.leftStick, (0, zf.g)().moveDeadzone);
-          if (ef && (this.step(ef), this.stickGate.lock()), "slot" !== If) {
-            const tf = ((ff, tf, If, bf) => "hybrid" !== ff ? "cursor" === ff : !bf && (tf || If))(If, null !== this.pointer, Lf, null !== ef);
-            return tf && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(ff, "cursor" === If ? bf : {
+          const vx = this.stickGate.update(xx.leftStick, (0, hx.g)().moveDeadzone);
+          if (rx && (this.step(rx), this.stickGate.lock()), "slot" !== Hx) {
+            const Ex = ((xx, Ex, Hx, Kx) => "hybrid" !== xx ? "cursor" === xx : !Kx && (Ex || Hx))(Hx, null !== this.pointer, vx, null !== rx);
+            return Ex && !this.pointer && this.engagePointer(), void(this.pointer && this.moveCursor(xx, "cursor" === Hx ? Kx : {
               x: 0,
               y: 0
             }))
           }
-          const nf = (0, Xf.j)(ff.leftStick, (0, zf.g)().moveDeadzone),
-            Ef = this.stickRepeat.update(Lf ? (0, Xf.ob)(nf) : null, tf);
-          Ef && this.move(Ef)
+          const Bx = (0, Zx.k)(xx.leftStick, (0, hx.g)().moveDeadzone),
+            ox = this.stickRepeat.update(vx ? (0, Zx.ib)(Bx) : null, Ex);
+          ox && this.move(ox)
         }
         applyCategoryPlace() {
-          const ff = this.placeAfterCategory;
-          if (!ff) return;
+          const xx = this.placeAfterCategory;
+          if (!xx) return;
           this.placeAfterCategory = null, this.targets.invalidate();
-          const tf = wt(ct(ff.rect), this.getTargets().targets, (tf => tf.scrollGroup === ff.scrollGroup));
-          this.setFocus(tf, !1)
+          const Ex = jE(oE(xx.rect), this.getTargets().targets, (Ex => Ex.scrollGroup === xx.scrollGroup));
+          this.setFocus(Ex, !1)
         }
         applyFocusRequest() {
-          const ff = (0, Hf.t)();
-          ff && (this.targets.invalidate(), this.setFocus((0, Hf.d)(this.getTargets().targets, ff)))
+          const xx = (0, Nx.u)();
+          xx && (this.targets.invalidate(), this.setFocus((0, Nx.d)(this.getTargets().targets, xx)))
         }
-        handlePanels(ff) {
-          var tf, If, bf;
-          const ef = ff.wasPressed((0, sf.h)("inventoryPanelPrevious")),
-            Lf = ff.wasPressed((0, sf.h)("inventoryPanelNext"));
-          if (!ef && !Lf) return;
+        handlePanels(xx) {
+          var Ex, Hx, Kx;
+          const rx = xx.wasPressed((0, Tx.j)("inventoryPanelPrevious")),
+            vx = xx.wasPressed((0, Tx.j)("inventoryPanelNext"));
+          if (!rx && !vx) return;
           const {
-            targets: nf
-          } = this.getTargets(), Ef = (af = ((ff, tf) => {
-            const If = [];
-            for (const ef of ff) ef.visible && !If.includes(ef.panel) && If.push(ef.panel);
-            const bf = ff => {
-              const bf = tf.indexOf(ff);
-              return -1 === bf ? tf.length + If.indexOf(ff) : bf
+            targets: Bx
+          } = this.getTargets(), ox = (fx = ((xx, Ex) => {
+            const Hx = [];
+            for (const rx of xx) rx.visible && !Hx.includes(rx.panel) && Hx.push(rx.panel);
+            const Kx = xx => {
+              const Kx = Ex.indexOf(xx);
+              return -1 === Kx ? Ex.length + Hx.indexOf(xx) : Kx
             };
-            return If.sort(((ff, tf) => bf(ff) - bf(tf)))
-          })(nf, Qt), df = null !== (tf = null === (If = this.focusTarget) || void 0 === If ? void 0 : If.panel) && void 0 !== tf ? tf : null, Df = Lf ? 1 : -1, 0 === af.length ? null : af[st(null === df ? -1 : af.indexOf(df), af.length, Df)]);
-          var af, df, Df;
-          if (null === Ef) return;
-          const zf = this.panelMemory.get(Ef),
-            uf = nf.filter((ff => ff.panel === Ef)),
-            Xf = null !== (bf = uf.find((ff => ff.element === zf && ff.visible))) && void 0 !== bf ? bf : LI(uf, (0, Hf.g)());
-          this.setFocus(Xf)
+            return Hx.sort(((xx, Ex) => Kx(xx) - Kx(Ex)))
+          })(Bx, bE), cx = null !== (Ex = null === (Hx = this.focusTarget) || void 0 === Hx ? void 0 : Hx.panel) && void 0 !== Ex ? Ex : null, px = vx ? 1 : -1, 0 === fx.length ? null : fx[fE(null === cx ? -1 : fx.indexOf(cx), fx.length, px)]);
+          var fx, cx, px;
+          if (null === ox) return;
+          const hx = this.panelMemory.get(ox),
+            Px = Bx.filter((xx => xx.panel === ox)),
+            Zx = null !== (Kx = Px.find((xx => xx.element === hx && xx.visible))) && void 0 !== Kx ? Kx : HH(Px, (0, Nx.g)());
+          this.setFocus(Zx)
         }
-        handlePaging(ff, tf) {
-          const If = (0, sf.h)("menuPageUp"),
-            bf = (0, sf.h)("menuPageDown"),
-            ef = this.pageUpTimer.update(ff.isHeld(If), tf),
-            Lf = this.pageDownTimer.update(ff.isHeld(bf), tf);
-          if (!ef && !Lf) return;
-          const nf = Lf ? 1 : -1;
-          if (!ff.wasPressed(Lf ? bf : If) && this.hasCategories) return;
-          if ((ff => {
-              const tf = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
-              if (0 === tf.length) return !1;
-              const If = tf.findIndex((ff => ff.classList.contains("Selected"))),
-                bf = tf[st(If, tf.length, ff)];
-              return (0, Mf.r)(bf, (0, Mf.B)(bf)), !0
-            })(nf)) {
-            var Ef, af;
+        handlePaging(xx, Ex) {
+          const Hx = (0, Tx.j)("menuPageUp"),
+            Kx = (0, Tx.j)("menuPageDown"),
+            rx = this.pageUpTimer.update(xx.isHeld(Hx), Ex),
+            vx = this.pageDownTimer.update(xx.isHeld(Kx), Ex);
+          if (!rx && !vx) return;
+          const Bx = vx ? 1 : -1;
+          if (!xx.wasPressed(vx ? Kx : Hx) && this.hasCategories) return;
+          if ((xx => {
+              const Ex = Array.from(document.querySelectorAll(".EntireInventoryWrapper .CreativeCategoryTab"));
+              if (0 === Ex.length) return !1;
+              const Hx = Ex.findIndex((xx => xx.classList.contains("Selected"))),
+                Kx = Ex[fE(Hx, Ex.length, xx)];
+              return (0, mx.l)(Kx, (0, mx.A)(Kx)), !0
+            })(Bx)) {
+            var ox, fx;
             this.targets.invalidate();
-            const ff = null !== (Ef = null === (af = this.focusTarget) || void 0 === af ? void 0 : af.scrollGroup) && void 0 !== Ef ? Ef : null,
-              tf = this.readFocusRect();
-            return void(this.placeAfterCategory = null !== ff && tf && !this.pointer ? {
-              rect: tf,
-              scrollGroup: ff
+            const xx = null !== (ox = null === (fx = this.focusTarget) || void 0 === fx ? void 0 : fx.scrollGroup) && void 0 !== ox ? ox : null,
+              Ex = this.readFocusRect();
+            return void(this.placeAfterCategory = null !== xx && Ex && !this.pointer ? {
+              rect: Ex,
+              scrollGroup: xx
             } : null)
           }
           const {
-            targets: df
-          } = this.getTargets(), Df = this.currentTarget(), zf = Df && ht(Df) ? Df : df.find((ff => ht(ff) && ff.visible));
-          if (!zf) return;
-          const uf = ((ff, tf, If, bf) => {
-            if (null === ff.scrollGroup) return null;
-            const ef = ct(ff.rect),
-              Lf = ef.x,
-              nf = ef.y + ("Down" === If ? bf : -bf);
-            let Ef = null,
-              af = 1 / 0;
-            for (const df of tf) {
-              if (df.scrollGroup !== ff.scrollGroup || df.key === ff.key) continue;
-              const tf = ct(df.rect);
-              if ("Down" === If ? tf.y <= ef.y : tf.y >= ef.y) continue;
-              const bf = Math.hypot(tf.x - Lf, tf.y - nf);
-              bf < af && (Ef = df, af = bf)
+            targets: cx
+          } = this.getTargets(), px = this.currentTarget(), hx = px && IE(px) ? px : cx.find((xx => IE(xx) && xx.visible));
+          if (!hx) return;
+          const Px = ((xx, Ex, Hx, Kx) => {
+            if (null === xx.scrollGroup) return null;
+            const rx = oE(xx.rect),
+              vx = rx.x,
+              Bx = rx.y + ("Down" === Hx ? Kx : -Kx);
+            let ox = null,
+              fx = 1 / 0;
+            for (const cx of Ex) {
+              if (cx.scrollGroup !== xx.scrollGroup || cx.key === xx.key) continue;
+              const Ex = oE(cx.rect);
+              if ("Down" === Hx ? Ex.y <= rx.y : Ex.y >= rx.y) continue;
+              const Kx = Math.hypot(Ex.x - vx, Ex.y - Bx);
+              Kx < fx && (ox = cx, fx = Kx)
             }
-            return Ef
-          })(zf, df, nf > 0 ? "Down" : "Up", zf.scrollContainer.clientHeight);
-          this.setFocus(null !== uf && void 0 !== uf ? uf : zf)
+            return ox
+          })(hx, cx, Bx > 0 ? "Down" : "Up", hx.scrollContainer.clientHeight);
+          this.setFocus(null !== Px && void 0 !== Px ? Px : hx)
         }
-        handleScroll(ff) {
-          var tf, If, bf, ef, Lf, nf;
-          if (!this.scroller.isScrolling(ff.rightStick)) return void this.scroller.reset();
+        handleScroll(xx) {
+          var Ex, Hx, Kx, rx, vx, Bx;
+          if (!this.scroller.isScrolling(xx.rightStick)) return void this.scroller.reset();
           const {
-            targets: Ef
-          } = this.getTargets(), af = this.pointer, df = !af && this.focusTarget && ht(this.focusTarget) ? this.focusTarget.scrollContainer : null, sf = af && (null === (tf = Ef.find((ff => ff.clip && Jt(ff.clip, af)))) || void 0 === tf ? void 0 : tf.scrollContainer), Df = null !== (If = null !== (bf = null !== (ef = this.scroller.current()) && void 0 !== ef ? ef : sf) && void 0 !== bf ? bf : df) && void 0 !== If ? If : null === (Lf = Ef.find(ht)) || void 0 === Lf ? void 0 : Lf.scrollContainer;
-          if (!Df || !this.scroller.step(Df, ff.rightStick, ff.dtMs)) return;
-          this.targets.scrolled(Df);
-          const zf = af || (null === (nf = this.focusTarget) || void 0 === nf ? void 0 : nf.scrollContainer) !== Df ? null : this.readFocusRect();
-          if (!zf) return;
-          const uf = Rf(Df),
-            Xf = ct(zf);
-          if (Xf.y < uf.top || Xf.y > uf.bottom) {
-            const ff = this.focusTarget.scrollGroup,
-              tf = wt(Xf, this.getTargets().targets, (tf => tf.scrollGroup === ff));
-            this.setFocus(tf, !1)
+            targets: ox
+          } = this.getTargets(), fx = this.pointer, cx = !fx && this.focusTarget && IE(this.focusTarget) ? this.focusTarget.scrollContainer : null, Tx = fx && (null === (Ex = ox.find((xx => xx.clip && SE(xx.clip, fx)))) || void 0 === Ex ? void 0 : Ex.scrollContainer), px = null !== (Hx = null !== (Kx = null !== (rx = this.scroller.current()) && void 0 !== rx ? rx : Tx) && void 0 !== Kx ? Kx : cx) && void 0 !== Hx ? Hx : null === (vx = ox.find(IE)) || void 0 === vx ? void 0 : vx.scrollContainer;
+          if (!px || !this.scroller.step(px, xx.rightStick, xx.dtMs)) return;
+          this.targets.scrolled(px);
+          const hx = fx || (null === (Bx = this.focusTarget) || void 0 === Bx ? void 0 : Bx.scrollContainer) !== px ? null : this.readFocusRect();
+          if (!hx) return;
+          const Px = gx(px),
+            Zx = oE(hx);
+          if (Zx.y < Px.top || Zx.y > Px.bottom) {
+            const xx = this.focusTarget.scrollGroup,
+              Ex = jE(Zx, this.getTargets().targets, (Ex => Ex.scrollGroup === xx));
+            this.setFocus(Ex, !1)
           }
         }
-        focusContext(ff) {
+        focusContext(xx) {
           const {
-            kind: tf,
-            idx: If
-          } = this.focused ? jt(this.focused) : {
+            kind: Ex,
+            idx: Hx
+          } = this.focused ? FE(this.focused) : {
             kind: null,
             idx: null
-          }, bf = this.focused ? St(this.focused) : null, ef = bf ? (0, qt.c)(bf) : null;
+          }, Kx = this.focused ? wE(this.focused) : null, rx = Kx ? (0, LE.c)(Kx) : null;
           return {
-            kind: tf,
-            idx: If,
-            actionElement: bf,
-            press: ef,
-            hasPress: null !== ef,
-            hasBack: !(null === ef || void 0 === ef || !ef.back),
-            holding: ff.isHolding(),
-            slotHasItem: null !== If && ff.hasItemAt(If)
+            kind: Ex,
+            idx: Hx,
+            actionElement: Kx,
+            press: rx,
+            hasPress: null !== rx,
+            hasBack: !(null === rx || void 0 === rx || !rx.back),
+            holding: xx.isHolding(),
+            slotHasItem: null !== Hx && xx.hasItemAt(Hx)
           }
         }
-        handleButtons(ff, tf, If) {
-          var bf, ef;
-          if (!this.activePress || ff.isHeld(this.activePress.button) && (bf = this.activePress.target, ef = this.focused, null !== bf.recipe ? Vt(ef).recipe === bf.recipe : ef === bf.element) || this.releasePress(), this.scrollStickClick.update(ff.rightStick, tf), !this.handleHotbarPick(ff, If)) {
-            for (const [bf, ef] of Ht) {
-              const Lf = (0, sf.h)(ef);
-              if (!ff.wasPressed(Lf) || "openButton" === bf && !bI()) continue;
-              if ("RS" === Lf && !this.scrollStickClick.allowsClick(tf)) continue;
-              const nf = this.focusContext(If),
-                Ef = pf(bf, nf);
-              Ef && this.runIntent(Ef, nf, Lf, If)
+        handleButtons(xx, Ex, Hx) {
+          var Kx, rx;
+          if (!this.activePress || xx.isHeld(this.activePress.button) && (Kx = this.activePress.target, rx = this.focused, null !== Kx.recipe ? DE(rx).recipe === Kx.recipe : rx === Kx.element) || this.releasePress(), this.scrollStickClick.update(xx.rightStick, Ex), !this.handleHotbarPick(xx, Hx)) {
+            for (const [Kx, rx] of zE) {
+              const vx = (0, Tx.j)(rx);
+              if (!xx.wasPressed(vx) || "openButton" === Kx && !xH()) continue;
+              if ("RS" === vx && !this.scrollStickClick.allowsClick(Ex)) continue;
+              const Bx = this.focusContext(Hx),
+                ox = ix(Kx, Bx);
+              ox && this.runIntent(ox, Bx, vx, Hx)
             }
-            this.handleDrop(ff, tf, If)
+            this.handleDrop(xx, Ex, Hx)
           }
         }
-        handleHotbarPick(ff, tf) {
-          const If = this.hotbarPick;
-          if (!If) return !1;
-          const bf = ff.wasPressed((0, sf.h)("inventoryPrimary")) || ff.wasPressed((0, sf.h)("inventoryHotbarSwap"));
-          if (!bf && !ff.wasPressed((0, sf.h)("inventoryClose")) && !tf.isHolding()) return !(ff.wasPressed((0, sf.h)("inventory")) && bI());
-          const ef = this.focusTarget;
-          bf && "hotbar" === (null === ef || void 0 === ef ? void 0 : ef.panel) && null !== ef.idx && ef.idx !== If.idx && (tf.swapWithHotbar(ef.idx, If.idx), this.afterAction()), this.hotbarPick = null;
-          const Lf = If.element.isConnected ? this.getTargets().byElement.get(If.element) : void 0;
-          return Lf && this.setFocus(Lf), !0
+        handleHotbarPick(xx, Ex) {
+          const Hx = this.hotbarPick;
+          if (!Hx) return !1;
+          const Kx = xx.wasPressed((0, Tx.j)("inventoryPrimary")) || xx.wasPressed((0, Tx.j)("inventoryHotbarSwap"));
+          if (!Kx && !xx.wasPressed((0, Tx.j)("inventoryClose")) && !Ex.isHolding()) return !(xx.wasPressed((0, Tx.j)("inventory")) && xH());
+          const rx = this.focusTarget;
+          Kx && "hotbar" === (null === rx || void 0 === rx ? void 0 : rx.panel) && null !== rx.idx && rx.idx !== Hx.idx && (Ex.swapWithHotbar(rx.idx, Hx.idx), this.afterAction()), this.hotbarPick = null;
+          const vx = Hx.element.isConnected ? this.getTargets().byElement.get(Hx.element) : void 0;
+          return vx && this.setFocus(vx), !0
         }
-        startHotbarPick(ff) {
-          var tf;
+        startHotbarPick(xx) {
+          var Ex;
           const {
-            targets: If,
-            byElement: bf
-          } = this.getTargets(), ef = document.querySelector(pt), Lf = null !== (tf = ef && bf.get(ef)) && void 0 !== tf ? tf : If.find((ff => "hotbar" === ff.panel));
-          Lf && this.focused && (this.hotbarPick = {
-            idx: ff,
+            targets: Hx,
+            byElement: Kx
+          } = this.getTargets(), rx = document.querySelector(WE), vx = null !== (Ex = rx && Kx.get(rx)) && void 0 !== Ex ? Ex : Hx.find((xx => "hotbar" === xx.panel));
+          vx && this.focused && (this.hotbarPick = {
+            idx: xx,
             element: this.focused
-          }, this.setFocus(Lf))
+          }, this.setFocus(vx))
         }
         focusKey() {
-          return this.focused ? et(this.focused) : null
+          return this.focused ? HE(this.focused) : null
         }
-        handleDrop(ff, tf, If) {
-          const bf = (0, sf.h)("inventoryDrop");
-          if (ff.wasPressed(bf)) {
-            const ff = (ef = this.focusContext(If)).holding ? {
+        handleDrop(xx, Ex, Hx) {
+          const Kx = (0, Tx.j)("inventoryDrop");
+          if (xx.wasPressed(Kx)) {
+            const xx = (rx = this.focusContext(Hx)).holding ? {
               kind: "held"
-            } : "slot" === ef.kind && ef.slotHasItem && null !== ef.idx ? {
+            } : "slot" === rx.kind && rx.slotHasItem && null !== rx.idx ? {
               kind: "slot",
-              idx: ef.idx
+              idx: rx.idx
             } : null;
-            return void(ff && (this.dropFrom(ff, !1, If), this.dropLatch.press(ff, this.focusKey(), tf, Cf.b[(0, zf.g)().tapHoldTime].dropStackMs), this.afterAction()))
+            return void(xx && (this.dropFrom(xx, !1, Hx), this.dropLatch.press(xx, this.focusKey(), Ex, Yx.b[(0, hx.g)().tapHoldTime].dropStackMs), this.afterAction()))
           }
-          var ef;
-          const Lf = this.dropLatch.update(ff.isHeld(bf), this.focusKey(), tf);
-          Lf && ((ff, tf, If) => "held" === ff.kind ? tf : !tf && If(ff.idx))(Lf, If.isHolding(), If.hasItemAt) && (this.dropFrom(Lf, !0, If), this.afterAction())
+          var rx;
+          const vx = this.dropLatch.update(xx.isHeld(Kx), this.focusKey(), Ex);
+          vx && ((xx, Ex, Hx) => "held" === xx.kind ? Ex : !Ex && Hx(xx.idx))(vx, Hx.isHolding(), Hx.hasItemAt) && (this.dropFrom(vx, !0, Hx), this.afterAction())
         }
-        dropFrom(ff, tf, If) {
-          "held" === ff.kind ? If.dropHeld(tf, this.slotPoint()) : If.dropSlot(ff.idx, tf)
+        dropFrom(xx, Ex, Hx) {
+          "held" === xx.kind ? Hx.dropHeld(Ex, this.slotPoint()) : Hx.dropSlot(xx.idx, Ex)
         }
         slotPoint() {
           return this.pointer ? {
             clientX: this.pointer.x,
             clientY: this.pointer.y
-          } : this.lastRect ? (ff => {
-            const tf = ct(ff);
+          } : this.lastRect ? (xx => {
+            const Ex = oE(xx);
             return {
-              clientX: tf.x,
-              clientY: tf.y
+              clientX: Ex.x,
+              clientY: Ex.y
             }
           })(this.lastRect) : {
             clientX: 0,
             clientY: 0
           }
         }
-        runIntent(ff, tf, If, bf) {
-          const ef = tf.idx,
-            Lf = tf.actionElement;
-          switch (Lf && eI.has(ff) && (0, wf.w)(Lf), ff) {
+        runIntent(xx, Ex, Hx, Kx) {
+          const rx = Ex.idx,
+            vx = Ex.actionElement;
+          switch (vx && EH.has(xx) && (0, Sx.s)(vx), xx) {
             case "slotPrimary":
-              bf.primary(ef, this.slotPoint());
+              Kx.primary(rx, this.slotPoint());
               break;
             case "slotSecondary":
-              bf.secondary(ef, this.slotPoint());
+              Kx.secondary(rx, this.slotPoint());
               break;
             case "slotQuickMove":
-              bf.quickMove(ef, this.slotPoint());
+              Kx.quickMove(rx, this.slotPoint());
               break;
             case "hotbarPick":
-              this.startHotbarPick(ef);
+              this.startHotbarPick(rx);
               break;
             case "pressPrimary":
             case "pressSecondary":
-              this.startPress(tf.press, "pressPrimary" === ff ? "primary" : "secondary", If);
+              this.startPress(Ex.press, "pressPrimary" === xx ? "primary" : "secondary", Hx);
               break;
             case "click":
-              (0, Mf.r)(Lf, (0, Mf.B)(Lf));
+              (0, mx.l)(vx, (0, mx.A)(vx));
               break;
             case "openKeyboard":
-              (0, Mf.O)(Lf) && (0, Mf.K)(Lf);
+              (0, mx.M)(vx) && (0, mx.J)(vx);
               break;
             case "pressBack":
-              tf.press.back();
+              Ex.press.back();
               break;
             case "cancel":
-              bf.cancel();
+              Kx.cancel();
               break;
             case "close":
-              return this.releasePress(), void bf.close()
+              return this.releasePress(), void Kx.close()
           }
           this.afterAction()
         }
-        startPress(ff, tf, If) {
-          this.releasePress(), ff.press(tf) && (this.activePress = {
-            handlers: ff,
-            button: If,
-            target: Vt(this.focused)
+        startPress(xx, Ex, Hx) {
+          this.releasePress(), xx.press(Ex) && (this.activePress = {
+            handlers: xx,
+            button: Hx,
+            target: DE(this.focused)
           })
         }
         releasePress() {
-          var ff, tf, If;
-          null === (ff = this.activePress) || void 0 === ff || null === (tf = (If = ff.handlers).release) || void 0 === tf || tf.call(If), this.activePress = null
+          var xx, Ex, Hx;
+          null === (xx = this.activePress) || void 0 === xx || null === (Ex = (Hx = xx.handlers).release) || void 0 === Ex || Ex.call(Hx), this.activePress = null
         }
         afterAction() {
           this.targets.invalidate(), this.hover.invalidate()
         }
-        publishState(ff) {
-          ((ff, tf) => {
-            var If, bf, ef, Lf, nf, Ef;
-            return ff.showing === tf.showing && ff.kind === tf.kind && ff.holding === tf.holding && ff.slotHasItem === tf.slotHasItem && (null === (If = ff.pressHints) || void 0 === If ? void 0 : If.primary) === (null === (bf = tf.pressHints) || void 0 === bf ? void 0 : bf.primary) && (null === (ef = ff.pressHints) || void 0 === ef ? void 0 : ef.secondary) === (null === (Lf = tf.pressHints) || void 0 === Lf ? void 0 : Lf.secondary) && (null === (nf = ff.pressHints) || void 0 === nf ? void 0 : nf.back) === (null === (Ef = tf.pressHints) || void 0 === Ef ? void 0 : Ef.back) && ff.hasCategories === tf.hasCategories && ff.hasList === tf.hasList && ff.openButtonCloses === tf.openButtonCloses && ff.steppingSlots === tf.steppingSlots && ff.hotbarPicking === tf.hotbarPicking && ff.quickMoveToHotbar === tf.quickMoveToHotbar && ff.dropStackHold === tf.dropStackHold
-          })(ff, this.state) || (this.state = ff, df.f.Os(Nt.g, ff))
+        publishState(xx) {
+          ((xx, Ex) => {
+            var Hx, Kx, rx, vx, Bx, ox;
+            return xx.showing === Ex.showing && xx.kind === Ex.kind && xx.holding === Ex.holding && xx.slotHasItem === Ex.slotHasItem && (null === (Hx = xx.pressHints) || void 0 === Hx ? void 0 : Hx.primary) === (null === (Kx = Ex.pressHints) || void 0 === Kx ? void 0 : Kx.primary) && (null === (rx = xx.pressHints) || void 0 === rx ? void 0 : rx.secondary) === (null === (vx = Ex.pressHints) || void 0 === vx ? void 0 : vx.secondary) && (null === (Bx = xx.pressHints) || void 0 === Bx ? void 0 : Bx.back) === (null === (ox = Ex.pressHints) || void 0 === ox ? void 0 : ox.back) && xx.hasCategories === Ex.hasCategories && xx.hasList === Ex.hasList && xx.openButtonCloses === Ex.openButtonCloses && xx.steppingSlots === Ex.steppingSlots && xx.hotbarPicking === Ex.hotbarPicking && xx.quickMoveToHotbar === Ex.quickMoveToHotbar && xx.dropStackHold === Ex.dropStackHold
+          })(xx, this.state) || (this.state = xx, cx.l.ap(yE.h, xx))
         }
       },
-      aI = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
-    var dI = If(11190),
-      cI = If(440),
-      sI = If(1975),
-      DI = If(10676);
-    const zI = "[data-pad-secondary]",
-      uI = ff => ff instanceof HTMLElement && (0, ft.n)(ff) && !(0, ft.u)(ff),
-      XI = ff => {
-        const tf = ff.querySelector(zI);
-        if (tf && uI(tf)) return tf;
-        for (const ef of null !== (If = null === (bf = ff.parentElement) || void 0 === bf ? void 0 : bf.children) && void 0 !== If ? If : []) {
-          var If, bf;
-          if (ef !== ff && ef.matches(zI) && uI(ef)) return ef
+      vH = ["pointermove", "pointerover", "pointerout", "mouseover", "mouseout"];
+    var BH = Hx(11360),
+      oH = Hx(452),
+      fH = Hx(1987),
+      cH = Hx(10854);
+    const TH = "[data-pad-secondary]",
+      pH = xx => xx instanceof HTMLElement && (0, Cx.r)(xx) && !(0, Cx.x)(xx),
+      hH = xx => {
+        const Ex = xx.querySelector(TH);
+        if (Ex && pH(Ex)) return Ex;
+        for (const rx of null !== (Hx = null === (Kx = xx.parentElement) || void 0 === Kx ? void 0 : Kx.children) && void 0 !== Hx ? Hx : []) {
+          var Hx, Kx;
+          if (rx !== xx && rx.matches(TH) && pH(rx)) return rx
         }
         return null
       },
-      oI = (ff, tf, If, bf) => Math.max(0, Math.max(ff, If) - Math.min(tf, bf)),
-      CI = (ff, tf, If, bf) => Math.max(0, Math.min(tf, bf) - Math.max(ff, If)),
-      wI = (ff, tf, If) => {
-        const bf = (ff.left + ff.right) / 2,
-          ef = (ff.top + ff.bottom) / 2,
-          Lf = (tf.left + tf.right) / 2,
-          nf = (tf.top + tf.bottom) / 2;
-        if ("Left" === If || "Right" === If) {
-          const Ef = "Right" === If ? 1 : -1;
+      PH = (xx, Ex, Hx, Kx) => Math.max(0, Math.max(xx, Hx) - Math.min(Ex, Kx)),
+      ZH = (xx, Ex, Hx, Kx) => Math.max(0, Math.min(Ex, Kx) - Math.max(xx, Hx)),
+      jH = (xx, Ex, Hx) => {
+        const Kx = (xx.left + xx.right) / 2,
+          rx = (xx.top + xx.bottom) / 2,
+          vx = (Ex.left + Ex.right) / 2,
+          Bx = (Ex.top + Ex.bottom) / 2;
+        if ("Left" === Hx || "Right" === Hx) {
+          const ox = "Right" === Hx ? 1 : -1;
           return {
-            forwardGap: "Right" === If ? tf.left - ff.right : ff.left - tf.right,
-            centreForward: (Lf - bf) * Ef,
-            sidewaysGap: oI(ff.top, ff.bottom, tf.top, tf.bottom),
-            sidewaysOverlap: CI(ff.top, ff.bottom, tf.top, tf.bottom),
-            centreSideways: Math.abs(nf - ef),
-            startSideways: Math.abs(tf.top - ff.top),
-            fromSidewaysSize: ff.bottom - ff.top,
-            toSidewaysSize: tf.bottom - tf.top,
-            toLength: tf.right - tf.left
+            forwardGap: "Right" === Hx ? Ex.left - xx.right : xx.left - Ex.right,
+            centreForward: (vx - Kx) * ox,
+            sidewaysGap: PH(xx.top, xx.bottom, Ex.top, Ex.bottom),
+            sidewaysOverlap: ZH(xx.top, xx.bottom, Ex.top, Ex.bottom),
+            centreSideways: Math.abs(Bx - rx),
+            startSideways: Math.abs(Ex.top - xx.top),
+            fromSidewaysSize: xx.bottom - xx.top,
+            toSidewaysSize: Ex.bottom - Ex.top,
+            toLength: Ex.right - Ex.left
           }
         }
-        const Ef = "Down" === If ? 1 : -1;
+        const ox = "Down" === Hx ? 1 : -1;
         return {
-          forwardGap: "Down" === If ? tf.top - ff.bottom : ff.top - tf.bottom,
-          centreForward: (nf - ef) * Ef,
-          sidewaysGap: oI(ff.left, ff.right, tf.left, tf.right),
-          sidewaysOverlap: CI(ff.left, ff.right, tf.left, tf.right),
-          centreSideways: Math.abs(Lf - bf),
-          startSideways: Math.abs(tf.left - ff.left),
-          fromSidewaysSize: ff.right - ff.left,
-          toSidewaysSize: tf.right - tf.left,
-          toLength: tf.bottom - tf.top
+          forwardGap: "Down" === Hx ? Ex.top - xx.bottom : xx.top - Ex.bottom,
+          centreForward: (Bx - rx) * ox,
+          sidewaysGap: PH(xx.left, xx.right, Ex.left, Ex.right),
+          sidewaysOverlap: ZH(xx.left, xx.right, Ex.left, Ex.right),
+          centreSideways: Math.abs(vx - Kx),
+          startSideways: Math.abs(Ex.left - xx.left),
+          fromSidewaysSize: xx.right - xx.left,
+          toSidewaysSize: Ex.right - Ex.left,
+          toLength: Ex.bottom - Ex.top
         }
       },
-      UI = ff => ff.centreForward > .5 && ff.forwardGap >= -ff.toLength / 2,
-      JI = ff => {
-        const tf = ff.sidewaysOverlap > 0 ? 0 : 2 * ff.fromSidewaysSize,
-          If = ff.fromSidewaysSize > 1.5 * ff.toSidewaysSize ? ff.startSideways : ff.centreSideways;
-        return Math.max(0, ff.forwardGap) + 3 * ff.sidewaysGap + tf + .1 * If
+      YH = xx => xx.centreForward > .5 && xx.forwardGap >= -xx.toLength / 2,
+      SH = xx => {
+        const Ex = xx.sidewaysOverlap > 0 ? 0 : 2 * xx.fromSidewaysSize,
+          Hx = xx.fromSidewaysSize > 1.5 * xx.toSidewaysSize ? xx.startSideways : xx.centreSideways;
+        return Math.max(0, xx.forwardGap) + 3 * xx.sidewaysGap + Ex + .1 * Hx
       },
-      rI = (ff, tf) => CI(ff.top, ff.bottom, tf.top, tf.bottom) > 0 || tf.bottom - tf.top > tf.right - tf.left,
-      TI = (ff, tf, If, bf, ef, Lf) => {
-        const nf = ef ? kI(ff, tf, If, ef) : new Set,
-          Ef = lI(ff, tf, If, nf);
-        return Ef < 0 && nf.size > 0 && Lf ? OI(ff, tf, If, Lf) : bf && Ef >= 0 ? KI(ff, tf, If, bf, Ef, nf) : Ef
+      dH = (xx, Ex) => ZH(xx.top, xx.bottom, Ex.top, Ex.bottom) > 0 || Ex.bottom - Ex.top > Ex.right - Ex.left,
+      GH = (xx, Ex, Hx, Kx, rx, vx) => {
+        const Bx = rx ? aH(xx, Ex, Hx, rx) : new Set,
+          ox = tH(xx, Ex, Hx, Bx);
+        return ox < 0 && Bx.size > 0 && vx ? uH(xx, Ex, Hx, vx) : Kx && ox >= 0 ? RH(xx, Ex, Hx, Kx, ox, Bx) : ox
       },
-      OI = (ff, tf, If, bf) => {
-        const ef = new Set,
-          Lf = lI(ff, tf, "Up", ef) >= 0,
-          nf = lI(ff, tf, "Down", ef) >= 0,
-          Ef = new Set;
-        return tf.forEach(((tf, If) => {
-          const ef = tf.top + tf.bottom < ff.top + ff.bottom;
-          bf[If] && !(ef ? Lf : nf) || Ef.add(If)
-        })), lI(ff, tf, If, Ef)
+      uH = (xx, Ex, Hx, Kx) => {
+        const rx = new Set,
+          vx = tH(xx, Ex, "Up", rx) >= 0,
+          Bx = tH(xx, Ex, "Down", rx) >= 0,
+          ox = new Set;
+        return Ex.forEach(((Ex, Hx) => {
+          const rx = Ex.top + Ex.bottom < xx.top + xx.bottom;
+          Kx[Hx] && !(rx ? vx : Bx) || ox.add(Hx)
+        })), tH(xx, Ex, Hx, ox)
       },
-      kI = (ff, tf, If, bf) => {
-        const ef = new Set;
-        return "Left" !== If && "Right" !== If || tf.forEach(((tf, If) => {
-          bf[If] && CI(ff.top, ff.bottom, tf.top, tf.bottom) <= 0 && ef.add(If)
-        })), ef
+      aH = (xx, Ex, Hx, Kx) => {
+        const rx = new Set;
+        return "Left" !== Hx && "Right" !== Hx || Ex.forEach(((Ex, Hx) => {
+          Kx[Hx] && ZH(xx.top, xx.bottom, Ex.top, Ex.bottom) <= 0 && rx.add(Hx)
+        })), rx
       },
-      KI = (ff, tf, If, bf, ef, Lf) => {
-        const nf = wI(ff, tf[ef], If).forwardGap;
-        let Ef = ef,
-          af = bf[ef],
-          df = 1 / 0;
-        return tf.forEach(((tf, sf) => {
-          const Df = bf[sf];
-          if (Lf.has(sf) || Df < af || Df === af && Ef === ef) return;
-          const zf = wI(ff, tf, If);
-          if (!UI(zf) || zf.forwardGap < 0 || zf.forwardGap >= nf) return;
-          const uf = JI(zf);
-          (Df > af || uf < df) && (Ef = sf, af = Df, df = uf)
-        })), Ef
+      RH = (xx, Ex, Hx, Kx, rx, vx) => {
+        const Bx = jH(xx, Ex[rx], Hx).forwardGap;
+        let ox = rx,
+          fx = Kx[rx],
+          cx = 1 / 0;
+        return Ex.forEach(((Ex, Tx) => {
+          const px = Kx[Tx];
+          if (vx.has(Tx) || px < fx || px === fx && ox === rx) return;
+          const hx = jH(xx, Ex, Hx);
+          if (!YH(hx) || hx.forwardGap < 0 || hx.forwardGap >= Bx) return;
+          const Px = SH(hx);
+          (px > fx || Px < cx) && (ox = Tx, fx = px, cx = Px)
+        })), ox
       },
-      lI = (ff, tf, If, bf) => {
-        let ef = -1,
-          Lf = 1 / 0;
-        if (tf.forEach(((tf, nf) => {
-            const Ef = ((ff, tf, If) => {
-              const bf = wI(ff, tf, If);
-              if (!UI(bf)) return null;
-              const ef = Math.max(0, bf.forwardGap);
-              return bf.sidewaysOverlap <= 0 && bf.sidewaysGap > 2 * (ef + 1) ? null : JI(bf)
-            })(ff, tf, If);
-            null !== Ef && Ef < Lf && !bf.has(nf) && (Lf = Ef, ef = nf)
-          })), ef < 0) return -1;
-        const nf = tf[ef],
-          Ef = wI(ff, nf, If).forwardGap;
-        let af = Ef,
-          df = ef;
-        return tf.forEach(((tf, Lf) => {
-          if (Lf === ef || bf.has(Lf) || !((ff, tf, If) => {
-              const bf = "Left" === If || "Right" === If,
-                ef = bf ? CI(ff.top, ff.bottom, tf.top, tf.bottom) : CI(ff.left, ff.right, tf.left, tf.right),
-                Lf = bf ? Math.min(ff.bottom - ff.top, tf.bottom - tf.top) : Math.min(ff.right - ff.left, tf.right - tf.left);
-              return ef > 0 && ef >= Lf / 2
-            })(tf, nf, If)) return;
-          const sf = wI(ff, tf, If);
-          UI(sf) && sf.forwardGap + sf.toLength <= Ef + 1 && sf.forwardGap < af && (af = sf.forwardGap, df = Lf)
-        })), df
+      tH = (xx, Ex, Hx, Kx) => {
+        let rx = -1,
+          vx = 1 / 0;
+        if (Ex.forEach(((Ex, Bx) => {
+            const ox = ((xx, Ex, Hx) => {
+              const Kx = jH(xx, Ex, Hx);
+              if (!YH(Kx)) return null;
+              const rx = Math.max(0, Kx.forwardGap);
+              return Kx.sidewaysOverlap <= 0 && Kx.sidewaysGap > 2 * (rx + 1) ? null : SH(Kx)
+            })(xx, Ex, Hx);
+            null !== ox && ox < vx && !Kx.has(Bx) && (vx = ox, rx = Bx)
+          })), rx < 0) return -1;
+        const Bx = Ex[rx],
+          ox = jH(xx, Bx, Hx).forwardGap;
+        let fx = ox,
+          cx = rx;
+        return Ex.forEach(((Ex, vx) => {
+          if (vx === rx || Kx.has(vx) || !((xx, Ex, Hx) => {
+              const Kx = "Left" === Hx || "Right" === Hx,
+                rx = Kx ? ZH(xx.top, xx.bottom, Ex.top, Ex.bottom) : ZH(xx.left, xx.right, Ex.left, Ex.right),
+                vx = Kx ? Math.min(xx.bottom - xx.top, Ex.bottom - Ex.top) : Math.min(xx.right - xx.left, Ex.right - Ex.left);
+              return rx > 0 && rx >= vx / 2
+            })(Ex, Bx, Hx)) return;
+          const Tx = jH(xx, Ex, Hx);
+          YH(Tx) && Tx.forwardGap + Tx.toLength <= ox + 1 && Tx.forwardGap < fx && (fx = Tx.forwardGap, cx = vx)
+        })), cx
       },
-      BI = (ff, tf) => {
-        let If = -1,
-          bf = 1 / 0;
-        return tf.forEach(((tf, ef) => {
-          const Lf = Math.max(tf.left - ff.x, 0, ff.x - tf.right),
-            nf = Math.max(tf.top - ff.y, 0, ff.y - tf.bottom),
-            Ef = Math.hypot(Lf, nf);
-          Ef < bf && (bf = Ef, If = ef)
-        })), If
+      AH = (xx, Ex) => {
+        let Hx = -1,
+          Kx = 1 / 0;
+        return Ex.forEach(((Ex, rx) => {
+          const vx = Math.max(Ex.left - xx.x, 0, xx.x - Ex.right),
+            Bx = Math.max(Ex.top - xx.y, 0, xx.y - Ex.bottom),
+            ox = Math.hypot(vx, Bx);
+          ox < Kx && (Kx = ox, Hx = rx)
+        })), Hx
       },
-      QI = (ff, tf) => {
-        const If = Math.min(ff.bottom - ff.top, tf.bottom - tf.top) / 2;
-        return Math.abs(ff.top - tf.top) > If ? ff.top - tf.top : ff.left - tf.left
+      bH = (xx, Ex) => {
+        const Hx = Math.min(xx.bottom - xx.top, Ex.bottom - Ex.top) / 2;
+        return Math.abs(xx.top - Ex.top) > Hx ? xx.top - Ex.top : xx.left - Ex.left
       },
-      YI = ff => {
-        let tf = -1;
-        for (let If = 0; If < ff.length; If++)(tf < 0 || QI(ff[If], ff[tf]) < 0) && (tf = If);
-        return tf
+      QH = xx => {
+        let Ex = -1;
+        for (let Hx = 0; Hx < xx.length; Hx++)(Ex < 0 || bH(xx[Hx], xx[Ex]) < 0) && (Ex = Hx);
+        return Ex
       };
-    var AI = If(2069),
-      SI = If(11197),
-      VI = If(11206);
-    const jI = ff => {
-        if ("death" !== ff || "inGame" !== af.c.get("gameState") || "off" === (0, zf.g)().quickChat || null === (0, AI.b)()) return !1;
-        const tf = (0, sf.h)("chat");
-        return tf !== (0, sf.h)("menuConfirm") && tf !== (0, sf.h)("menuBack")
+    var nH = Hx(2111),
+      wH = Hx(11363),
+      DH = Hx(11370);
+    const FH = xx => {
+        if ("death" !== xx || "inGame" !== fx.d.get("gameState") || "off" === (0, hx.g)().quickChat || null === (0, nH.d)()) return !1;
+        const Ex = (0, Tx.j)("chat");
+        return Ex !== (0, Tx.j)("menuConfirm") && Ex !== (0, Tx.j)("menuBack")
       },
-      RI = new SI.d;
-    var PI = If(5966),
-      yI = If(11211),
-      mI = If(11214);
-    const hI = ff => {
-        let tf = null;
-        for (const If of ff.querySelectorAll("[data-pad-tabs]"))(0, ft.n)(If) && (!tf || Number(If.dataset.padTabs) < Number(tf.dataset.padTabs)) && (tf = If);
-        return tf
+      XH = new wH.d;
+    var qH = Hx(6111),
+      gH = Hx(11376),
+      VH = Hx(11380);
+    const IH = xx => {
+        let Ex = null;
+        for (const Hx of xx.querySelectorAll("[data-pad-tabs]"))(0, Cx.r)(Hx) && (!Ex || Number(Hx.dataset.padTabs) < Number(Ex.dataset.padTabs)) && (Ex = Hx);
+        return Ex
       },
-      vI = (ff, tf, If, bf) => {
-        ff.focusWhenFound((() => {
-          const ef = ff.pickInitial(tf);
-          if (ef && !If.has(ef) && (null === bf || void 0 === bf || !bf.contains(ef))) return ef;
-          const Lf = ((ff, tf) => {
-              const If = tf => ff.getEnabledCandidates(tf).filter((ff => !ff.closest("[data-pad-tabs]")));
-              for (const bf of (0, ft.h)(tf)) {
-                const ff = If(bf);
-                if (ff.length > 0) return ff
+      lH = (xx, Ex, Hx, Kx) => {
+        xx.focusWhenFound((() => {
+          const rx = xx.pickInitial(Ex);
+          if (rx && !Hx.has(rx) && (null === Kx || void 0 === Kx || !Kx.contains(rx))) return rx;
+          const vx = ((xx, Ex) => {
+              const Hx = Ex => xx.getEnabledCandidates(Ex).filter((xx => !xx.closest("[data-pad-tabs]")));
+              for (const Kx of (0, Cx.g)(Ex)) {
+                const xx = Hx(Kx);
+                if (xx.length > 0) return xx
               }
-              return If(tf)
-            })(ff, tf).filter((ff => !If.has(ff))),
-            nf = YI(Lf.map((ff => ff.getBoundingClientRect())));
-          return nf >= 0 ? Lf[nf] : null
+              return Hx(Ex)
+            })(xx, Ex).filter((xx => !Hx.has(xx))),
+            Bx = QH(vx.map((xx => xx.getBoundingClientRect())));
+          return Bx >= 0 ? vx[Bx] : null
         }), 3e3)
       },
-      NI = (ff, tf, If, bf) => {
-        var ef;
-        const Lf = ((ff, tf) => {
-          if (0 === ff.length) return null;
-          const If = ff.findIndex((ff => "true" === ff.dataset.padSelected));
-          return If < 0 ? tf > 0 ? ff[0] : ff[ff.length - 1] : ff[(If + tf + ff.length) % ff.length]
-        })([...If.querySelectorAll("[data-pad-tab]")].filter((ff => (0, ft.n)(ff) && !(0, ft.u)(ff))), bf);
-        if (!Lf) return;
-        const nf = null !== (ef = null === ff || void 0 === ff ? void 0 : ff.getFocused()) && void 0 !== ef ? ef : null,
-          Ef = !(null === nf || void 0 === nf || !nf.isConnected) && If.contains(nf),
-          af = ff && !Ef ? new Set(ff.getEnabledCandidates(tf)) : null;
-        (0, Mf.b)(Lf), ff && (af ? vI(ff, tf, af, If) : ff.setFocus(Lf, {
+      yH = (xx, Ex, Hx, Kx) => {
+        var rx;
+        const vx = ((xx, Ex) => {
+          if (0 === xx.length) return null;
+          const Hx = xx.findIndex((xx => "true" === xx.dataset.padSelected));
+          return Hx < 0 ? Ex > 0 ? xx[0] : xx[xx.length - 1] : xx[(Hx + Ex + xx.length) % xx.length]
+        })([...Hx.querySelectorAll("[data-pad-tab]")].filter((xx => (0, Cx.r)(xx) && !(0, Cx.x)(xx))), Kx);
+        if (!vx) return;
+        const Bx = null !== (rx = null === xx || void 0 === xx ? void 0 : xx.getFocused()) && void 0 !== rx ? rx : null,
+          ox = !(null === Bx || void 0 === Bx || !Bx.isConnected) && Hx.contains(Bx),
+          fx = xx && !ox ? new Set(xx.getEnabledCandidates(Ex)) : null;
+        (0, mx.b)(vx), xx && (fx ? lH(xx, Ex, fx, Hx) : xx.setFocus(vx, {
           byUser: !0
         }))
       },
-      GI = ff => {
-        var tf;
-        const If = Rf(null !== (tf = Qf(ff, "x")) && void 0 !== tf ? tf : ff),
-          bf = (0, ft.e)(ff).filter((ff => !(0, ft.u)(ff))),
-          ef = bf.filter((ff => Pf(ff.getBoundingClientRect(), If)));
-        return (ef.length > 0 ? ef : bf).sort(((ff, tf) => QI(ff.getBoundingClientRect(), tf.getBoundingClientRect())))
+      UH = xx => {
+        var Ex;
+        const Hx = gx(null !== (Ex = nx(xx, "x")) && void 0 !== Ex ? Ex : xx),
+          Kx = (0, Cx.f)(xx).filter((xx => !(0, Cx.x)(xx))),
+          rx = Kx.filter((xx => Vx(xx.getBoundingClientRect(), Hx)));
+        return (rx.length > 0 ? rx : Kx).sort(((xx, Ex) => bH(xx.getBoundingClientRect(), Ex.getBoundingClientRect())))
       },
-      ZI = (ff, tf, If) => {
-        const bf = [...tf.querySelectorAll("[data-pad-row]")].filter(ft.n),
-          ef = ff.getFocused(),
-          Lf = ef ? bf.findIndex((ff => ff.contains(ef))) : -1;
-        let nf = 0,
-          Ef = If > 0 ? 0 : bf.length - 1;
-        if (Lf >= 0 && ef) nf = Math.max(0, GI(bf[Lf]).indexOf(ef)), Ef = Lf + If;
-        else if (ef) {
-          const ff = ef.getBoundingClientRect(),
-            tf = bf.map((tf => {
-              const bf = tf.getBoundingClientRect();
-              return If > 0 ? bf.top >= ff.top : bf.bottom <= ff.bottom
+      kH = (xx, Ex, Hx) => {
+        const Kx = [...Ex.querySelectorAll("[data-pad-row]")].filter(Cx.r),
+          rx = xx.getFocused(),
+          vx = rx ? Kx.findIndex((xx => xx.contains(rx))) : -1;
+        let Bx = 0,
+          ox = Hx > 0 ? 0 : Kx.length - 1;
+        if (vx >= 0 && rx) Bx = Math.max(0, UH(Kx[vx]).indexOf(rx)), ox = vx + Hx;
+        else if (rx) {
+          const xx = rx.getBoundingClientRect(),
+            Ex = Kx.map((Ex => {
+              const Kx = Ex.getBoundingClientRect();
+              return Hx > 0 ? Kx.top >= xx.top : Kx.bottom <= xx.bottom
             }));
-          Ef = If > 0 ? tf.indexOf(!0) : tf.lastIndexOf(!0)
+          ox = Hx > 0 ? Ex.indexOf(!0) : Ex.lastIndexOf(!0)
         }
-        for (let af = Ef; af >= 0 && af < bf.length; af += If) {
-          const tf = GI(bf[af]);
-          if (tf.length > 0) return void ff.setFocus(tf[Math.min(nf, tf.length - 1)], {
+        for (let fx = ox; fx >= 0 && fx < Kx.length; fx += Hx) {
+          const Ex = UH(Kx[fx]);
+          if (Ex.length > 0) return void xx.setFocus(Ex[Math.min(Bx, Ex.length - 1)], {
             byUser: !0
           })
         }
       },
-      xI = (ff, tf, If) => {
-        var bf, ef;
-        const Lf = null !== (bf = null === ff || void 0 === ff ? void 0 : ff.getFocused()) && void 0 !== bf ? bf : null,
-          nf = null !== Lf && void 0 !== Lf && Lf.closest("[data-pad-row]") ? "x" : "y",
-          Ef = null !== (ef = Lf ? Qf(Lf, nf, tf) : null) && void 0 !== ef ? ef : Af(tf, nf);
-        if (!Ef) return;
-        const af = Lf ? (0, Mf.B)(Lf) : null;
-        if (jf(Ef, nf, If * ("y" === nf ? Ef.clientHeight : Ef.clientWidth) * .85), !ff || !af) return;
-        const df = Rf(Ef),
-          sf = ff.getEnabledCandidates(tf).filter((ff => Ef.contains(ff) && Pf(ff.getBoundingClientRect(), df))),
-          Df = BI(af, sf.map((ff => ff.getBoundingClientRect())));
-        Df >= 0 && ff.setFocus(sf[Df], {
+      MH = (xx, Ex, Hx) => {
+        var Kx, rx;
+        const vx = null !== (Kx = null === xx || void 0 === xx ? void 0 : xx.getFocused()) && void 0 !== Kx ? Kx : null,
+          Bx = null !== vx && void 0 !== vx && vx.closest("[data-pad-row]") ? "x" : "y",
+          ox = null !== (rx = vx ? nx(vx, Bx, Ex) : null) && void 0 !== rx ? rx : Dx(Ex, Bx);
+        if (!ox) return;
+        const fx = vx ? (0, mx.A)(vx) : null;
+        if (qx(ox, Bx, Hx * ("y" === Bx ? ox.clientHeight : ox.clientWidth) * .85), !xx || !fx) return;
+        const cx = gx(ox),
+          Tx = xx.getEnabledCandidates(Ex).filter((xx => ox.contains(xx) && Vx(xx.getBoundingClientRect(), cx))),
+          px = AH(fx, Tx.map((xx => xx.getBoundingClientRect())));
+        px >= 0 && xx.setFocus(Tx[px], {
           scroll: !1,
           byUser: !0
         })
       };
-    let iI = null;
-    const MI = (ff, tf) => {
-        var If, bf;
-        const ef = tf.querySelector("[data-pad-friends-column]"),
-          Lf = ff.getFocused();
-        if (!ef || !Lf || !ef.contains(Lf)) return !1;
-        const nf = ff.getEnabledCandidates(tf).filter((ff => !ef.contains(ff))),
-          Ef = BI((0, Mf.B)(Lf), nf.map((ff => ff.getBoundingClientRect()))),
-          af = null === (If = iI) || void 0 === If ? void 0 : If.deref();
-        return ff.setFocus(null !== af && void 0 !== af && af.isConnected ? af : null !== (bf = nf[Ef]) && void 0 !== bf ? bf : null, {
+    let JH = null;
+    const eH = (xx, Ex) => {
+        var Hx, Kx;
+        const rx = Ex.querySelector("[data-pad-friends-column]"),
+          vx = xx.getFocused();
+        if (!rx || !vx || !rx.contains(vx)) return !1;
+        const Bx = xx.getEnabledCandidates(Ex).filter((xx => !rx.contains(xx))),
+          ox = AH((0, mx.A)(vx), Bx.map((xx => xx.getBoundingClientRect()))),
+          fx = null === (Hx = JH) || void 0 === Hx ? void 0 : Hx.deref();
+        return xx.setFocus(null !== fx && void 0 !== fx && fx.isConnected ? fx : null !== (Kx = Bx[ox]) && void 0 !== Kx ? Kx : null, {
           byUser: !0
         }), !0
       },
-      WI = ff => {
-        const tf = (0, sf.h)(ff);
-        return (0, Xf.L)(tf) || DI.u.some((ff => (0, sf.h)(ff) === tf)) ? null : tf
+      mH = xx => {
+        const Ex = (0, Tx.j)(xx);
+        return (0, Zx.D)(Ex) || cH.v.some((xx => (0, Tx.j)(xx) === Ex)) ? null : Ex
       },
-      qI = (ff, tf) => {
-        const If = WI(tf);
-        return null !== If && ff.wasPressed(If)
+      LH = (xx, Ex) => {
+        const Hx = mH(Ex);
+        return null !== Hx && xx.wasPressed(Hx)
       },
-      gI = function(ff, tf, If) {
-        let bf = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const ef = (ff => {
-            var tf, If;
-            return null !== (tf = null === (If = hI(ff)) || void 0 === If ? void 0 : If.querySelector("[data-pad-tab][data-pad-selected='true']")) && void 0 !== tf ? tf : null
-          })(tf),
-          Lf = ff && ef ? new Set(ff.getEnabledCandidates(tf)) : null;
-        (0, dI.c)(), If === cI.r.SETTINGS && (0, sI.i)(af.c.get("openEverythingMenuName")) ? af.c.set({
-          openEverythingMenuName: If
-        }) : (0, sI.L)((0, mI.d)("padMenuShortcut"), If, bf), ff && Lf && ef && vI(ff, tf, Lf, ef.closest("[data-pad-tabs]"))
+      OH = function(xx, Ex, Hx) {
+        let Kx = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const rx = (xx => {
+            var Ex, Hx;
+            return null !== (Ex = null === (Hx = IH(xx)) || void 0 === Hx ? void 0 : Hx.querySelector("[data-pad-tab][data-pad-selected='true']")) && void 0 !== Ex ? Ex : null
+          })(Ex),
+          vx = xx && rx ? new Set(xx.getEnabledCandidates(Ex)) : null;
+        (0, BH.b)(), Hx === oH.l.SETTINGS && (0, fH.p)(fx.d.get("openEverythingMenuName")) ? fx.d.set({
+          openEverythingMenuName: Hx
+        }) : (0, fH.M)((0, VH.b)("padMenuShortcut"), Hx, Kx), xx && vx && rx && lH(xx, Ex, vx, rx.closest("[data-pad-tabs]"))
       },
-      pI = ff => null !== ff.closest(".Dropdown-root") || null !== ff.querySelector(".Dropdown-root.is-open"),
-      FI = ff => null !== (0, yI.d)() && "popup" !== ff.layer.kind && !hI(ff.root) && !pI(ff.root),
-      HI = (0, of.c)(Xf.fb),
-      fb = (0, of.c)(Xf.fb),
-      tb = (ff, tf, If) => {
-        if (((ff, tf) => {
-            const If = (0, sf.h)("chat");
-            return jI(tf) && ff.isHeld(If) ? "hold" === RI.update(ff.wasPressed(If), ff.isHeld(If), performance.now(), Cf.b[(0, zf.g)().tapHoldTime].wheelMs) && (Df.c.consumeButton(If), df.f.Os(VI.m), !0) : (RI.release(), !1)
-          })(tf, If.layer.kind)) return !0;
-        const bf = If.root;
-        for (const [nf, Ef] of [
+      WH = xx => null !== xx.closest(".Dropdown-root") || null !== xx.querySelector(".Dropdown-root.is-open"),
+      iH = xx => null !== (0, gH.b)() && "popup" !== xx.layer.kind && !IH(xx.root) && !WH(xx.root),
+      zH = (0, jx.e)(Zx.Z),
+      NH = (0, jx.e)(Zx.Z),
+      CH = (xx, Ex, Hx) => {
+        if (((xx, Ex) => {
+            const Hx = (0, Tx.j)("chat");
+            return FH(Ex) && xx.isHeld(Hx) ? "hold" === XH.update(xx.wasPressed(Hx), xx.isHeld(Hx), performance.now(), Yx.b[(0, hx.g)().tapHoldTime].wheelMs) && (px.e.consumeButton(Hx), cx.l.ap(DH.k), !0) : (XH.release(), !1)
+          })(Ex, Hx.layer.kind)) return !0;
+        const Kx = Hx.root;
+        for (const [Bx, ox] of [
             ["menuTabPrevious", -1],
             ["menuTabNext", 1]
           ])
-          if (tf.wasPressed((0, sf.h)(nf))) {
-            const tf = pI(bf) ? null : hI(bf);
-            if (tf) NI(ff, bf, tf, Ef);
-            else if (FI(If)) {
-              var ef;
-              const tf = ff ? new Set(ff.getEnabledCandidates(bf)) : null;
-              null !== (ef = (0, yI.d)()) && void 0 !== ef && ef(Ef) && ff && tf && vI(ff, bf, tf, null)
-            } else ff && ZI(ff, bf, Ef);
+          if (Ex.wasPressed((0, Tx.j)(Bx))) {
+            const Ex = WH(Kx) ? null : IH(Kx);
+            if (Ex) yH(xx, Kx, Ex, ox);
+            else if (iH(Hx)) {
+              var rx;
+              const Ex = xx ? new Set(xx.getEnabledCandidates(Kx)) : null;
+              null !== (rx = (0, gH.b)()) && void 0 !== rx && rx(ox) && xx && Ex && lH(xx, Kx, Ex, null)
+            } else xx && kH(xx, Kx, ox);
             return !0
-          } for (const [nf, Ef, af] of [
-            ["menuPageUp", -1, HI],
-            ["menuPageDown", 1, fb]
+          } for (const [Bx, ox, fx] of [
+            ["menuPageUp", -1, zH],
+            ["menuPageDown", 1, NH]
           ]) {
-          const If = (0, sf.h)(nf);
-          if (tf.wasPressed(If) && af.reset(), af.update(tf.isHeld(If), performance.now())) return xI(ff, bf, Ef), !0
+          const Hx = (0, Tx.j)(Bx);
+          if (Ex.wasPressed(Hx) && fx.reset(), fx.update(Ex.isHeld(Hx), performance.now())) return MH(xx, Kx, ox), !0
         }
-        const Lf = "popup" === If.layer.kind;
-        return qI(tf, "pause") ? (Lf || (0, sI.n)() && "menu" !== If.layer.kind || gI(ff, bf, (0, sI.n)() ? cI.r.SETTINGS : (0, PI.d)()), !0) : !!qI(tf, "leaderboard") && ("home" === If.layer.kind ? (ff => {
-          const tf = [...ff.querySelectorAll("[data-pad-notifications]")].find(ft.n);
-          tf && (0, Mf.b)(tf)
-        })(bf) : Lf || gI(ff, bf, cI.r.LOBBY_LEADERBOARD, "inGame" === af.c.get("gameState")), !0)
+        const vx = "popup" === Hx.layer.kind;
+        return LH(Ex, "pause") ? (vx || (0, fH.u)() && "menu" !== Hx.layer.kind || OH(xx, Kx, (0, fH.u)() ? oH.l.SETTINGS : (0, qH.d)()), !0) : !!LH(Ex, "leaderboard") && ("home" === Hx.layer.kind ? (xx => {
+          const Ex = [...xx.querySelectorAll("[data-pad-notifications]")].find(Cx.r);
+          Ex && (0, mx.b)(Ex)
+        })(Kx) : vx || OH(xx, Kx, oH.l.LOBBY_LEADERBOARD, "inGame" === fx.d.get("gameState")), !0)
       },
-      Ib = (ff, tf, If) => {
-        if (tb(ff, tf, If)) return !0;
-        const bf = "home" === If.layer.kind;
-        if (tf.wasPressed((0, sf.h)("menuSecondary"))) {
-          const tf = ff.getFocused(),
-            ef = tf ? XI(tf) : null;
-          if (ef) return (0, Mf.b)(ef), !0;
-          if (bf) {
-            const tf = If.root.querySelector("[data-pad-search] input");
-            return tf && (0, ft.q)(tf, If.root) ? (ff.setFocus(tf, {
+      sH = (xx, Ex, Hx) => {
+        if (CH(xx, Ex, Hx)) return !0;
+        const Kx = "home" === Hx.layer.kind;
+        if (Ex.wasPressed((0, Tx.j)("menuSecondary"))) {
+          const Ex = xx.getFocused(),
+            rx = Ex ? hH(Ex) : null;
+          if (rx) return (0, mx.b)(rx), !0;
+          if (Kx) {
+            const Ex = Hx.root.querySelector("[data-pad-search] input");
+            return Ex && (0, Cx.t)(Ex, Hx.root) ? (xx.setFocus(Ex, {
               byUser: !0
-            }), (0, Mf.b)(tf)) : af.c.set({
+            }), (0, mx.b)(Ex)) : fx.d.set({
               searchOpen: !0
             }), !0
           }
         }
-        return !(!bf || !qI(tf, "inventory")) && (((ff, tf) => {
-          var If, bf;
-          const ef = tf.querySelector("[data-pad-friends-column]");
-          if (!ef || !(0, ft.n)(ef)) return void(0, sI.L)((0, mI.d)("padMenuShortcut"), cI.r.SOCIAL);
-          if (MI(ff, tf)) return;
-          const Lf = null !== (If = null === (bf = ef.querySelector("[data-pad-friends-start]")) || void 0 === bf ? void 0 : bf.getBoundingClientRect().top) && void 0 !== If ? If : -1 / 0,
-            nf = ff.getEnabledCandidates(ef),
-            Ef = nf.filter((ff => ff.getBoundingClientRect().top >= Lf)),
-            af = Ef.length > 0 ? Ef : nf,
-            df = YI(af.map((ff => ff.getBoundingClientRect())));
-          ff.setFocus(df >= 0 ? af[df] : null, {
+        return !(!Kx || !LH(Ex, "inventory")) && (((xx, Ex) => {
+          var Hx, Kx;
+          const rx = Ex.querySelector("[data-pad-friends-column]");
+          if (!rx || !(0, Cx.r)(rx)) return void(0, fH.M)((0, VH.b)("padMenuShortcut"), oH.l.SOCIAL);
+          if (eH(xx, Ex)) return;
+          const vx = null !== (Hx = null === (Kx = rx.querySelector("[data-pad-friends-start]")) || void 0 === Kx ? void 0 : Kx.getBoundingClientRect().top) && void 0 !== Hx ? Hx : -1 / 0,
+            Bx = xx.getEnabledCandidates(rx),
+            ox = Bx.filter((xx => xx.getBoundingClientRect().top >= vx)),
+            fx = ox.length > 0 ? ox : Bx,
+            cx = QH(fx.map((xx => xx.getBoundingClientRect())));
+          xx.setFocus(cx >= 0 ? fx[cx] : null, {
             byUser: !0
           })
-        })(ff, If.root), !0)
+        })(xx, Hx.root), !0)
       },
-      bb = ff => {
-        var tf, If, bf;
-        const ef = (0, Mf.E)(ff);
-        if (null !== ef) return ef;
-        const Lf = (null !== (tf = null !== (If = null !== (bf = ff.getAttribute("aria-label")) && void 0 !== bf ? bf : ff.getAttribute("title")) && void 0 !== If ? If : ff.textContent) && void 0 !== tf ? tf : "").replace(/\s+/g, " ").trim();
-        return Lf ? `${ff.tagName}:${Lf.slice(0,100)}` : null
+      xK = xx => {
+        var Ex, Hx, Kx;
+        const rx = (0, mx.E)(xx);
+        if (null !== rx) return rx;
+        const vx = (null !== (Ex = null !== (Hx = null !== (Kx = xx.getAttribute("aria-label")) && void 0 !== Kx ? Kx : xx.getAttribute("title")) && void 0 !== Hx ? Hx : xx.textContent) && void 0 !== Ex ? Ex : "").replace(/\s+/g, " ").trim();
+        return vx ? `${xx.tagName}:${vx.slice(0,100)}` : null
       };
-    class eb {
+    class EK {
       constructor() {
         this.remembered = new Map, this.history = []
       }
-      enter(ff) {
-        const tf = this.history.indexOf(ff);
-        if (tf >= 0) {
-          for (const ff of this.history.splice(tf + 1)) this.remembered.delete(ff);
+      enter(xx) {
+        const Ex = this.history.indexOf(xx);
+        if (Ex >= 0) {
+          for (const xx of this.history.splice(Ex + 1)) this.remembered.delete(xx);
           return !0
         }
-        return this.remembered.delete(ff), this.history.push(ff), this.history.length > 32 && this.forget(this.history[0]), !1
+        return this.remembered.delete(xx), this.history.push(xx), this.history.length > 32 && this.forget(this.history[0]), !1
       }
-      forget(ff) {
-        this.remembered.delete(ff);
-        const tf = this.history.indexOf(ff);
-        tf >= 0 && this.history.splice(tf, 1)
+      forget(xx) {
+        this.remembered.delete(xx);
+        const Ex = this.history.indexOf(xx);
+        Ex >= 0 && this.history.splice(Ex, 1)
       }
-      remember(ff, tf, If, bf) {
-        const ef = bb(tf),
-          Lf = (0, Mf.E)(tf),
-          nf = null !== Lf && ((ff, tf) => {
-            let If = 0;
-            for (const bf of ff.querySelectorAll("[data-pad-key], [href]"))
-              if ((bf.getAttribute("data-pad-key") === tf || bf.getAttribute("href") === tf) && (If++, If > 1)) return !0;
+      remember(xx, Ex, Hx, Kx) {
+        const rx = xK(Ex),
+          vx = (0, mx.E)(Ex),
+          Bx = null !== vx && ((xx, Ex) => {
+            let Hx = 0;
+            for (const Kx of xx.querySelectorAll("[data-pad-key], [href]"))
+              if ((Kx.getAttribute("data-pad-key") === Ex || Kx.getAttribute("href") === Ex) && (Hx++, Hx > 1)) return !0;
             return !1
-          })(If, Lf) ? Math.max(0, this.twins(bf(), Lf).indexOf(tf)) : 0;
-        this.remembered.set(ff, {
-          element: new WeakRef(tf),
-          identity: ef,
-          ordinal: nf
+          })(Hx, vx) ? Math.max(0, this.twins(Kx(), vx).indexOf(Ex)) : 0;
+        this.remembered.set(xx, {
+          element: new WeakRef(Ex),
+          identity: rx,
+          ordinal: Bx
         })
       }
-      has(ff) {
-        return this.remembered.has(ff)
+      has(xx) {
+        return this.remembered.has(xx)
       }
-      recall(ff, tf) {
-        var If, bf;
-        const ef = this.remembered.get(ff);
-        if (!ef) return null;
-        const Lf = ef.element.deref();
-        if (Lf && tf.includes(Lf)) return Lf;
-        if (null === ef.identity) return null;
-        const nf = this.twins(tf, ef.identity);
-        return null !== (If = null !== (bf = nf[ef.ordinal]) && void 0 !== bf ? bf : nf[0]) && void 0 !== If ? If : null
+      recall(xx, Ex) {
+        var Hx, Kx;
+        const rx = this.remembered.get(xx);
+        if (!rx) return null;
+        const vx = rx.element.deref();
+        if (vx && Ex.includes(vx)) return vx;
+        if (null === rx.identity) return null;
+        const Bx = this.twins(Ex, rx.identity);
+        return null !== (Hx = null !== (Kx = Bx[rx.ordinal]) && void 0 !== Kx ? Kx : Bx[0]) && void 0 !== Hx ? Hx : null
       }
-      twins(ff, tf) {
-        return ff.filter((ff => bb(ff) === tf))
+      twins(xx, Ex) {
+        return xx.filter((xx => xK(xx) === Ex))
       }
     }
-    var Lb = If(1460);
-    const nb = ff => {
-        const tf = [];
-        let If = ff;
-        for (; If && If !== document.body;) {
-          const ff = getComputedStyle(If).zIndex;
-          "auto" !== ff && tf.push(Number(ff) || 0), If = If.parentElement
-        }
-        return tf.reverse()
+    var HK = Hx(11386);
+    const KK = () => {
+        var xx, Ex;
+        return null !== (xx = null === (Ex = (0, HK.f)()) || void 0 === Ex ? void 0 : Ex.root) && void 0 !== xx ? xx : null
       },
-      Eb = (ff, tf) => {
-        const If = ((ff, tf) => {
-          const If = Math.max(ff.length, tf.length);
-          for (let Lf = 0; Lf < If; Lf++) {
-            var bf, ef;
-            const If = (null !== (bf = ff[Lf]) && void 0 !== bf ? bf : 0) - (null !== (ef = tf[Lf]) && void 0 !== ef ? ef : 0);
-            if (0 !== If) return If
-          }
-          return 0
-        })(nb(ff), nb(tf));
-        if (0 !== If) return If > 0;
-        if (ff.contains(tf)) return !1;
-        if (tf.contains(ff)) return !0;
-        const bf = ff.compareDocumentPosition(tf);
-        return !!(bf & Node.DOCUMENT_POSITION_PRECEDING) || !(bf & Node.DOCUMENT_POSITION_FOLLOWING) && null
-      },
-      ab = (ff, tf) => {
-        var If;
-        return null !== (If = Eb(ff.root, tf.root)) && void 0 !== If ? If : ff.order > tf.order
-      },
-      db = (ff, tf) => tf.some((tf => !tf.contains(ff) && !ff.contains(tf) && !0 === Eb(tf, ff)));
-    let cb = null,
-      sb = null,
-      Db = -1;
-    const zb = () => {
-        var ff;
-        const tf = null === (ff = document.timeline) || void 0 === ff ? void 0 : ff.currentTime,
-          If = "number" === typeof tf ? tf : null;
-        if (null !== If && If === sb && Db === (0, Lb.b)()) return cb;
-        let bf = null;
-        const ef = [],
-          Lf = [...document.querySelectorAll("[data-pad-covers]")].filter(ft.n);
-        for (const nf of (0, Lb.d)()) {
-          const ff = nf.getRoot(),
-            tf = !!ff && (0, ft.n)(ff) && !db(ff, Lf);
-          if (nf.shown && !tf && ef.push(nf), nf.shown = tf, !ff || !tf) continue;
-          const If = {
-            layer: nf,
-            root: ff,
-            order: nf.order
-          };
-          bf && !ab(If, bf) || (bf = If)
-        }
-        cb = bf, sb = If, Db = (0, Lb.b)();
-        for (const nf of ef)(0, Lb.h)(nf);
-        return cb
-      },
-      ub = () => {
-        const ff = zb();
-        return !(null === ff || void 0 === ff || !ff.layer.close) && (ff.layer.close(), sb = null, !0)
-      },
-      Xb = () => {
-        var ff, tf;
-        return null !== (ff = null === (tf = zb()) || void 0 === tf ? void 0 : tf.root) && void 0 !== ff ? ff : null
-      },
-      ob = ff => ff ? {
-        ...ff,
-        root: Xb()
+      rK = xx => xx ? {
+        ...xx,
+        root: KK()
       } : null;
-    let Cb = null,
-      wb = null,
-      Ub = (0, zf.g)().menuNavigation,
-      Jb = null;
-    const rb = new Tf;
-    let Tb = null;
-    df.f.subscribe(zf.d, (() => {
-      const ff = (0, zf.g)().menuNavigation;
-      ff !== Ub && (Ub = ff, Cb = null, wb = null)
+    let vK = null,
+      BK = null,
+      oK = (0, hx.g)().menuNavigation,
+      fK = null;
+    const cK = new ax;
+    let TK = null;
+    cx.l.subscribe(hx.f, (() => {
+      const xx = (0, hx.g)().menuNavigation;
+      xx !== oK && (oK = xx, vK = null, BK = null)
     }));
-    const Ob = () => {
-        var ff;
-        return null !== (ff = Cb) && void 0 !== ff ? ff : (0, zf.g)().menuNavigation
+    const pK = () => {
+        var xx;
+        return null !== (xx = vK) && void 0 !== xx ? xx : (0, hx.g)().menuNavigation
       },
-      kb = ff => {
-        if (Qb()) {
-          if (Jb = ob(ff), "hybrid" === Ob()) return rb.lock(), void(wb = wb ? null : Xb());
-          Cb = "focus" === Ob() ? "cursor" : "focus"
+      hK = xx => {
+        if (YK()) {
+          if (fK = rK(xx), "hybrid" === pK()) return cK.lock(), void(BK = BK ? null : KK());
+          vK = "focus" === pK() ? "cursor" : "focus"
         }
       },
-      Kb = () => {
-        const ff = Jb;
-        return Jb = null, ff
+      PK = () => {
+        const xx = fK;
+        return fK = null, xx
       };
-    let lb = {
+    let ZK = {
       root: null,
       firstSeenMs: -1 / 0,
       atMs: -1 / 0,
       has: !1
     };
-    const Bb = function(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        const If = lb.root === ff,
-          bf = If ? lb.firstSeenMs : tf,
-          ef = lb.has || tf - bf > 1e3;
-        return (!If || !ef || tf - lb.atMs > 250) && (lb = {
-          root: ff,
-          firstSeenMs: bf,
-          atMs: tf,
-          has: (0, ft.j)(ff)
-        }), lb.has
+    const jK = function(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        const Hx = ZK.root === xx,
+          Kx = Hx ? ZK.firstSeenMs : Ex,
+          rx = ZK.has || Ex - Kx > 1e3;
+        return (!Hx || !rx || Ex - ZK.atMs > 250) && (ZK = {
+          root: xx,
+          firstSeenMs: Kx,
+          atMs: Ex,
+          has: (0, Cx.k)(xx)
+        }), ZK.has
       },
-      Qb = () => {
-        const ff = Xb();
-        return null !== ff && Bb(ff)
+      YK = () => {
+        const xx = KK();
+        return null !== xx && jK(xx)
       },
-      Yb = () => {
-        const ff = zb();
-        return wb && (null === ff || void 0 === ff ? void 0 : ff.root) !== wb && (wb = null), (ff => {
+      SK = () => {
+        const xx = (0, HK.f)();
+        return BK && (null === xx || void 0 === xx ? void 0 : xx.root) !== BK && (BK = null), (xx => {
           let {
-            mode: tf,
-            hasLayer: If,
-            hasCandidates: bf,
-            hybridCursorEngaged: ef
-          } = ff;
-          return If ? "cursor" !== tf && bf() ? "hybrid" === tf && ef ? "cursor" : "focus" : "cursor" : null
+            mode: Ex,
+            hasLayer: Hx,
+            hasCandidates: Kx,
+            hybridCursorEngaged: rx
+          } = xx;
+          return Hx ? "cursor" !== Ex && Kx() ? "hybrid" === Ex && rx ? "cursor" : "focus" : "cursor" : null
         })({
-          mode: Ob(),
-          hasLayer: null !== ff,
-          hasCandidates: () => null !== ff && Bb(ff.root),
-          hybridCursorEngaged: null !== wb
+          mode: pK(),
+          hasLayer: null !== xx,
+          hasCandidates: () => null !== xx && jK(xx.root),
+          hybridCursorEngaged: null !== BK
         })
       },
-      Ab = () => "hybrid" === Ob() && Qb(),
-      Sb = "pad-focused";
-    var Vb = If(6287),
-      jb = If(8808);
-    const Rb = "[data-pad-destructive]",
-      Pb = `${Rb}, [data-pad-back]`,
-      yb = ff => ({
-        rect: ff.getBoundingClientRect(),
-        destructive: ff.matches(Rb),
-        closes: null !== ff.closest("[data-pad-close-button]"),
-        unavailable: ff.matches("[data-pad-unavailable]")
+      dK = () => "hybrid" === pK() && YK(),
+      GK = "pad-focused";
+    var uK = Hx(6423),
+      aK = Hx(9095);
+    const RK = "[data-pad-destructive]",
+      tK = `${RK}, [data-pad-back]`,
+      AK = xx => ({
+        rect: xx.getBoundingClientRect(),
+        destructive: xx.matches(RK),
+        closes: null !== xx.closest("[data-pad-close-button]"),
+        unavailable: xx.matches("[data-pad-unavailable]")
       }),
-      mb = ff => {
+      bK = xx => {
         let {
-          destructive: tf,
-          closes: If,
-          unavailable: bf
-        } = ff;
-        return tf ? If ? 2 : 3 : bf ? 1 : 0
+          destructive: Ex,
+          closes: Hx,
+          unavailable: Kx
+        } = xx;
+        return Ex ? Hx ? 2 : 3 : Kx ? 1 : 0
       },
-      hb = ff => {
-        let tf = -1;
-        for (let If = 0; If < ff.length; If++) {
-          if (tf < 0) {
-            tf = If;
+      QK = xx => {
+        let Ex = -1;
+        for (let Hx = 0; Hx < xx.length; Hx++) {
+          if (Ex < 0) {
+            Ex = Hx;
             continue
           }
-          const bf = ff[If],
-            ef = ff[tf];
-          mb(bf) === mb(ef) ? QI(bf.rect, ef.rect) < 0 && (tf = If) : mb(bf) < mb(ef) && (tf = If)
+          const Kx = xx[Hx],
+            rx = xx[Ex];
+          bK(Kx) === bK(rx) ? bH(Kx.rect, rx.rect) < 0 && (Ex = Hx) : bK(Kx) < bK(rx) && (Ex = Hx)
         }
-        return tf
+        return Ex
       },
-      vb = "[data-pad-tabs]",
-      Nb = "[data-pad-tab]",
-      Gb = (ff, tf) => {
-        const If = ff.querySelector(`${Nb}[data-pad-selected='true']`);
-        return If && tf.includes(If) ? If : null
+      nK = "[data-pad-tabs]",
+      wK = "[data-pad-tab]",
+      DK = (xx, Ex) => {
+        const Hx = xx.querySelector(`${wK}[data-pad-selected='true']`);
+        return Hx && Ex.includes(Hx) ? Hx : null
       },
-      Zb = (ff, tf) => {
-        let If = tf;
-        for (let bf = tf.parentElement; bf && !bf.contains(ff); bf = bf.parentElement) If = bf;
-        return If
+      FK = (xx, Ex) => {
+        let Hx = Ex;
+        for (let Kx = Ex.parentElement; Kx && !Kx.contains(xx); Kx = Kx.parentElement) Hx = Kx;
+        return Hx
       };
-    class xb {
+    class XK {
       constructor() {
         this.contentReturn = null
       }
-      redirect(ff, tf, If, bf) {
-        var ef, Lf;
-        const nf = ff.closest(vb),
-          Ef = tf.closest(vb);
-        var af;
-        if (Ef && Ef !== nf) return nf || (this.contentReturn = new WeakRef(ff)), null !== (af = Gb(Ef, If)) && void 0 !== af ? af : tf;
-        if (!nf || Ef) return tf;
-        const df = Zb(ff, tf),
-          sf = null === (ef = this.contentReturn) || void 0 === ef ? void 0 : ef.deref();
-        return sf && df.contains(sf) && If.includes(sf) ? sf : null !== (Lf = this.pickRegionStart(df, Qf(tf, "y", bf), If)) && void 0 !== Lf ? Lf : tf
+      redirect(xx, Ex, Hx, Kx) {
+        var rx, vx;
+        const Bx = xx.closest(nK),
+          ox = Ex.closest(nK);
+        var fx;
+        if (ox && ox !== Bx) return Bx || (this.contentReturn = new WeakRef(xx)), null !== (fx = DK(ox, Hx)) && void 0 !== fx ? fx : Ex;
+        if (!Bx || ox) return Ex;
+        const cx = FK(xx, Ex),
+          Tx = null === (rx = this.contentReturn) || void 0 === rx ? void 0 : rx.deref();
+        return Tx && cx.contains(Tx) && Hx.includes(Tx) ? Tx : null !== (vx = this.pickRegionStart(cx, nx(Ex, "y", Kx), Hx)) && void 0 !== vx ? vx : Ex
       }
-      findTabContent(ff, tf, If) {
-        const bf = ff.closest(vb);
-        if (!bf || !ff.matches(Nb) || bf.contains(tf)) return null;
-        const ef = tf.closest(vb);
-        if (ef && Number(ef.dataset.padTabs) <= Number(bf.dataset.padTabs)) return null;
-        const Lf = Zb(ff, tf);
-        return If.some((ff => Lf.contains(ff) && !ff.closest(Pb))) || !tf.closest(Pb) ? Lf : null
+      findTabContent(xx, Ex, Hx) {
+        const Kx = xx.closest(nK);
+        if (!Kx || !xx.matches(wK) || Kx.contains(Ex)) return null;
+        const rx = Ex.closest(nK);
+        if (rx && Number(rx.dataset.padTabs) <= Number(Kx.dataset.padTabs)) return null;
+        const vx = FK(xx, Ex);
+        return Hx.some((xx => vx.contains(xx) && !xx.closest(tK))) || !Ex.closest(tK) ? vx : null
       }
-      pickContentStart(ff, tf, If) {
-        return this.contentReturn = null, this.pickRegionStart(ff, Qf(ff, "y", If), tf)
+      pickContentStart(xx, Ex, Hx) {
+        return this.contentReturn = null, this.pickRegionStart(xx, nx(xx, "y", Hx), Ex)
       }
-      pickReplacedContentStart(ff, tf, If, bf) {
-        if (!tf.contains(ff)) return null;
-        const ef = Zb(tf, ff),
-          Lf = If.filter((ff => tf.contains(ff) && !ef.contains(ff) && !ff.closest(Pb)));
-        return 0 === Lf.length ? null : (this.contentReturn = null, this.pickRegionStart(tf, Qf(Lf[0], "y", bf), Lf))
+      pickReplacedContentStart(xx, Ex, Hx, Kx) {
+        if (!Ex.contains(xx)) return null;
+        const rx = FK(Ex, xx),
+          vx = Hx.filter((xx => Ex.contains(xx) && !rx.contains(xx) && !xx.closest(tK)));
+        return 0 === vx.length ? null : (this.contentReturn = null, this.pickRegionStart(Ex, nx(vx[0], "y", Kx), vx))
       }
-      backToStrip(ff, tf, If) {
-        if (ff.closest(vb)) return null;
-        const bf = hI(If);
-        for (const ef of If.querySelectorAll(vb)) {
-          if (Number(ef.dataset.padTabs) <= 1 || ef === bf) continue;
-          const Lf = Gb(ef, tf),
-            nf = Lf ? Zb(ff, ef).parentElement : null;
-          if (Lf && nf && nf !== If && If.contains(nf)) return this.contentReturn = new WeakRef(ff), Lf
+      backToStrip(xx, Ex, Hx) {
+        if (xx.closest(nK)) return null;
+        const Kx = IH(Hx);
+        for (const rx of Hx.querySelectorAll(nK)) {
+          if (Number(rx.dataset.padTabs) <= 1 || rx === Kx) continue;
+          const vx = DK(rx, Ex),
+            Bx = vx ? FK(xx, rx).parentElement : null;
+          if (vx && Bx && Bx !== Hx && Hx.contains(Bx)) return this.contentReturn = new WeakRef(xx), vx
         }
         return null
       }
-      pickRegionStart(ff, tf, If) {
-        const bf = Rf(tf),
-          ef = ff => {
-            const tf = If.filter((tf => ff.contains(tf) && !tf.closest(vb) && Pf(tf.getBoundingClientRect(), bf))),
-              ef = hb(tf.map(yb));
-            return ef >= 0 ? tf[ef] : null
+      pickRegionStart(xx, Ex, Hx) {
+        const Kx = gx(Ex),
+          rx = xx => {
+            const Ex = Hx.filter((Ex => xx.contains(Ex) && !Ex.closest(nK) && Vx(Ex.getBoundingClientRect(), Kx))),
+              rx = QK(Ex.map(AK));
+            return rx >= 0 ? Ex[rx] : null
           };
-        for (const Lf of (0, ft.h)(ff)) {
-          const ff = ef(Lf);
-          if (ff) return ff
+        for (const vx of (0, Cx.g)(xx)) {
+          const xx = rx(vx);
+          if (xx) return xx
         }
-        for (const Lf of ff.querySelectorAll(vb)) {
-          const ff = Gb(Lf, If);
-          if (ff) return ff
+        for (const vx of xx.querySelectorAll(nK)) {
+          const xx = DK(vx, Hx);
+          if (xx) return xx
         }
-        return ef(ff)
+        return rx(xx)
       }
     }
-    const ib = "[data-pad-default-focus], .Dropdown-option.is-selected",
-      Mb = ".Dropdown-root.is-open > .Dropdown-menu",
-      Wb = "[data-pad-no-step-in]",
-      qb = "[data-pad-tabs]",
-      gb = "[data-pad-press-area]",
-      pb = ff => {
-        let tf = ff;
-        for (let If = 0; tf && If <= 4; If++, tf = tf.parentElement) {
-          const If = tf.querySelector(".CircleInfo");
-          if (If) return tf === ff || tf.querySelectorAll(ft.c).length <= 1 ? If : null;
-          if (tf !== ff && tf.querySelectorAll(ft.c).length > 1) return null
+    const qK = "[data-pad-default-focus], .Dropdown-option.is-selected",
+      gK = ".Dropdown-root.is-open > .Dropdown-menu",
+      VK = "[data-pad-no-step-in]",
+      IK = "[data-pad-tabs]",
+      lK = "[data-pad-press-area]",
+      yK = xx => {
+        let Ex = xx;
+        for (let Hx = 0; Ex && Hx <= 4; Hx++, Ex = Ex.parentElement) {
+          const Hx = Ex.querySelector(".CircleInfo");
+          if (Hx) return Ex === xx || Ex.querySelectorAll(Cx.d).length <= 1 ? Hx : null;
+          if (Ex !== xx && Ex.querySelectorAll(Cx.d).length > 1) return null
         }
         return null
       },
-      Fb = (ff, tf, If) => {
-        (0, Mf.s)(ff, tf, If);
-        const bf = null !== ff && void 0 !== ff && ff.isConnected ? pb(ff) : null,
-          ef = pb(tf);
-        bf !== ef && (0, Mf.s)(bf, ef, ef ? (0, Mf.B)(ef) : If, {
-          leaveBelow: ff,
-          enterBelow: tf
+      UK = (xx, Ex, Hx) => {
+        (0, mx.o)(xx, Ex, Hx);
+        const Kx = null !== xx && void 0 !== xx && xx.isConnected ? yK(xx) : null,
+          rx = yK(Ex);
+        Kx !== rx && (0, mx.o)(Kx, rx, rx ? (0, mx.A)(rx) : Hx, {
+          leaveBelow: xx,
+          enterBelow: Ex
         })
       },
-      Hb = ff => ff.getBoundingClientRect(),
-      fe = (ff, tf, If) => {
-        const bf = new Set(If);
-        for (let ef = ff; ef; ef = ef === tf ? null : ef.parentElement)
-          if (bf.has(ef)) return ef;
+      kK = xx => xx.getBoundingClientRect(),
+      MK = (xx, Ex, Hx) => {
+        const Kx = new Set(Hx);
+        for (let rx = xx; rx; rx = rx === Ex ? null : rx.parentElement)
+          if (Kx.has(rx)) return rx;
         return null
       },
-      te = (ff, tf) => !ff.root || ff.root === tf || tf.matches(Mb) && ff.root.contains(tf);
-    const Ie = new class {
+      JK = (xx, Ex) => !xx.root || xx.root === Ex || Ex.matches(gK) && xx.root.contains(Ex);
+    const eK = new class {
       constructor() {
-        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new eb, this.tabStripNav = new xb, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, of.c)(Xf.w), this.dpadRepeats = new Map(Xf.F.map((ff => [ff, (0, of.c)(Xf.H)]))), this.stickRepeat = new Xf.b((0, of.c)(Xf.kb)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
+        this.focused = null, this.layerKey = null, this.layerRoot = null, this.memory = new EK, this.tabStripNav = new XK, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.confirmPressedOn = null, this.confirmRepeatKey = null, this.confirmRepeated = !1, this.confirmRepeat = (0, jx.e)(Zx.p), this.dpadRepeats = new Map(Zx.x.map((xx => [xx, (0, jx.e)(Zx.B)]))), this.stickRepeat = new Zx.c((0, jx.e)(Zx.eb)), this.lastRefocusCheckMs = -1 / 0, this.enteredLayerAtMs = 0, this.lastFocusedCentre = null, this.lastActivatedKey = null, this.lastActivated = null, this.lastActivatedAtMs = -1 / 0, this.pendingFocus = null, this.tabOpenWait = null, this.retryMove = null, this.scrollRemainder = {
           x: 0,
           y: 0
         }, this.wasActive = !1, this.layerKind = null, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.listeners = new Set, this.dropdownLayers = new WeakMap, this.dropdownLayerCounter = 0
       }
       install() {
-        const ff = Df.c.register({
+        const xx = px.e.register({
             name: "focus",
-            isActive: () => (0, uf.j)() && "focus" === Yb(),
-            onFrame: ff => {
-              this.onFrame(ff)
+            isActive: () => (0, Px.l)() && "focus" === SK(),
+            onFrame: xx => {
+              this.onFrame(xx)
             },
             onDeactivate: () => {
               this.deactivate()
             },
-            wakePressActs: ff => (0, Df.g)(ff) || ff === (0, sf.h)("menuConfirm") && (0, Mf.H)((0, uf.e)())
+            wakePressActs: xx => (0, px.i)(xx) || xx === (0, Tx.j)("menuConfirm") && (0, mx.H)((0, Px.c)())
           }),
-          tf = (0, Lb.i)((ff => {
-            const tf = (0, Lb.o)(ff);
-            null === ff.memoryKey && this.memory.forget(tf), tf === this.layerKey && (this.layerKey = null)
+          Ex = (0, HK.i)((xx => {
+            const Ex = (0, HK.p)(xx);
+            null === xx.memoryKey && this.memory.forget(Ex), Ex === this.layerKey && (this.layerKey = null)
           }));
-        let If = -1 / 0;
-        const bf = nf.h.onFrame((ff => {
-            (0, uf.j)() || ff.timestampMs - If < 100 || (If = ff.timestampMs, zb())
+        let Hx = -1 / 0;
+        const Kx = Bx.g.onFrame((xx => {
+            (0, Px.l)() || xx.timestampMs - Hx < 100 || (Hx = xx.timestampMs, (0, HK.f)())
           })),
-          ef = ff => {
-            ff.isTrusted && ff.target instanceof Element && nf.h.getActivePad() && this.noteChosenStop(ff.target)
+          rx = xx => {
+            xx.isTrusted && xx.target instanceof Element && Bx.g.getActivePad() && this.noteChosenStop(xx.target)
           };
-        return document.addEventListener("click", ef, !0), () => {
-          ff(), tf(), bf(), document.removeEventListener("click", ef, !0), this.deactivate()
+        return document.addEventListener("click", rx, !0), () => {
+          xx(), Ex(), Kx(), document.removeEventListener("click", rx, !0), this.deactivate()
         }
       }
-      noteChosenStop(ff) {
-        var tf, If;
-        const bf = zb();
-        if (!bf || !bf.root.contains(ff)) return;
-        const ef = null !== (tf = null === (If = ff.closest(".Dropdown-root")) || void 0 === If ? void 0 : If.querySelector(".Dropdown-control")) && void 0 !== tf ? tf : ff,
-          Lf = fe(ef, bf.root, this.getEnabledCandidates(bf.root));
-        if (!Lf) return;
-        const nf = (0, Lb.o)(bf.layer);
-        nf === this.layerKey && bf.root === this.layerRoot || this.beginLayer(bf, nf), this.wasActive ? this.setFocus(Lf, {
+      noteChosenStop(xx) {
+        var Ex, Hx;
+        const Kx = (0, HK.f)();
+        if (!Kx || !Kx.root.contains(xx)) return;
+        const rx = null !== (Ex = null === (Hx = xx.closest(".Dropdown-root")) || void 0 === Hx ? void 0 : Hx.querySelector(".Dropdown-control")) && void 0 !== Ex ? Ex : xx,
+          vx = MK(rx, Kx.root, this.getEnabledCandidates(Kx.root));
+        if (!vx) return;
+        const Bx = (0, HK.p)(Kx.layer);
+        Bx === this.layerKey && Kx.root === this.layerRoot || this.beginLayer(Kx, Bx), this.wasActive ? this.setFocus(vx, {
           scroll: !1,
           byUser: !0
-        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = Lf, this.lastFocusedCentre = (0, Mf.B)(Lf), this.rememberFocus(Lf), this.notify())
+        }) : (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1, this.focused = vx, this.lastFocusedCentre = (0, mx.A)(vx), this.rememberFocus(vx), this.notify())
       }
       getFocused() {
         return this.focused
@@ -2411,514 +2447,514 @@ export const modules = {
       isActive() {
         return this.wasActive
       }
-      onChange(ff) {
-        return this.listeners.add(ff), () => {
-          this.listeners.delete(ff)
+      onChange(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       notify() {
-        for (const ff of this.listeners) ff()
+        for (const xx of this.listeners) xx()
       }
       deactivate() {
-        var ff;
+        var xx;
         if (this.wasActive) {
           this.wasActive = !1, this.layerKind = null, this.confirmPressedOn = null, this.retryMove = null, this.pendingFocus = null;
-          for (const ff of this.dpadRepeats.values()) ff.reset();
-          this.stickRepeat.reset(), null !== (ff = this.focused) && void 0 !== ff && ff.isConnected && Fb(this.focused, null, (0, Mf.B)(this.focused)), this.notify()
+          for (const xx of this.dpadRepeats.values()) xx.reset();
+          this.stickRepeat.reset(), null !== (xx = this.focused) && void 0 !== xx && xx.isConnected && UK(this.focused, null, (0, mx.A)(this.focused)), this.notify()
         }
       }
-      setFocus(ff) {
-        var tf;
+      setFocus(xx) {
+        var Ex;
         let {
-          scroll: If = !0,
-          byUser: bf = !1
+          scroll: Hx = !0,
+          byUser: Kx = !1
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (bf && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), ff === this.focused) return;
-        const ef = null !== (tf = this.focused) && void 0 !== tf && tf.isConnected ? this.focused : null;
-        if (this.focused = ff, ff) {
-          If && (ff.classList.add(Sb), ff.scrollIntoView({
+        if (Kx && (this.pendingFocus = null, this.movedInLayer = !0, this.restoredFromMemory = !1, this.restoreOnFocusLoss = !1), xx === this.focused) return;
+        const rx = null !== (Ex = this.focused) && void 0 !== Ex && Ex.isConnected ? this.focused : null;
+        if (this.focused = xx, xx) {
+          Hx && (xx.classList.add(GK), xx.scrollIntoView({
             block: "nearest",
             inline: "nearest",
             behavior: "instant"
-          })), bf && ((ff, tf) => {
-            const If = tf.closest("[data-pad-friends-column]");
-            If && ff && !If.contains(ff) && (iI = new WeakRef(ff))
-          })(ef, ff);
-          const tf = (0, Mf.B)(ff);
-          this.lastFocusedCentre = tf, this.movedInLayer && this.rememberFocus(ff), Fb(ef, ff, tf), "false" === ff.getAttribute("aria-pressed") && ff.closest("[data-pad-select-on-focus]") && (0, Mf.b)(ff)
-        } else ef && Fb(ef, null, (0, Mf.B)(ef));
+          })), Kx && ((xx, Ex) => {
+            const Hx = Ex.closest("[data-pad-friends-column]");
+            Hx && xx && !Hx.contains(xx) && (JH = new WeakRef(xx))
+          })(rx, xx);
+          const Ex = (0, mx.A)(xx);
+          this.lastFocusedCentre = Ex, this.movedInLayer && this.rememberFocus(xx), UK(rx, xx, Ex), "false" === xx.getAttribute("aria-pressed") && xx.closest("[data-pad-select-on-focus]") && (0, mx.b)(xx)
+        } else rx && UK(rx, null, (0, mx.A)(rx));
         this.notify()
       }
-      rememberFocus(ff) {
-        const tf = this.layerRoot;
-        this.layerKey && tf && this.memory.remember(this.layerKey, ff, tf, (() => this.getEnabledCandidates(tf)))
+      rememberFocus(xx) {
+        const Ex = this.layerRoot;
+        this.layerKey && Ex && this.memory.remember(this.layerKey, xx, Ex, (() => this.getEnabledCandidates(Ex)))
       }
-      noteCursorActivation(ff) {
-        const tf = zb();
-        if (!tf || !tf.root.contains(ff)) return;
-        const If = this.getEnabledCandidates(tf.root),
-          bf = new Set(If);
-        let ef = ff;
-        for (; ef && !bf.has(ef);) ef = ef === tf.root ? null : ef.parentElement;
-        if (!(ef instanceof HTMLElement)) return;
-        const Lf = (0, Lb.o)(tf.layer);
-        this.memory.enter(Lf), this.memory.remember(Lf, ef, tf.root, (() => If))
+      noteCursorActivation(xx) {
+        const Ex = (0, HK.f)();
+        if (!Ex || !Ex.root.contains(xx)) return;
+        const Hx = this.getEnabledCandidates(Ex.root),
+          Kx = new Set(Hx);
+        let rx = xx;
+        for (; rx && !Kx.has(rx);) rx = rx === Ex.root ? null : rx.parentElement;
+        if (!(rx instanceof HTMLElement)) return;
+        const vx = (0, HK.p)(Ex.layer);
+        this.memory.enter(vx), this.memory.remember(vx, rx, Ex.root, (() => Hx))
       }
-      notePageEnteredByCursor(ff) {
-        return this.memory.enter(ff)
+      notePageEnteredByCursor(xx) {
+        return this.memory.enter(xx)
       }
-      recallStop(ff, tf) {
-        return this.findRemembered(ff, tf)
+      recallStop(xx, Ex) {
+        return this.findRemembered(xx, Ex)
       }
-      focusWhenFound(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
-          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      focusWhenFound(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500,
+          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         this.pendingFocus = {
-          find: ff,
-          untilMs: performance.now() + tf,
-          holdWhile: If
+          find: xx,
+          untilMs: performance.now() + Ex,
+          holdWhile: Hx
         }
       }
-      getEnabledCandidates(ff) {
-        return (0, ft.e)(ff).filter((ff => !(0, ft.u)(ff)))
+      getEnabledCandidates(xx) {
+        return (0, Cx.f)(xx).filter((xx => !(0, Cx.x)(xx)))
       }
-      onFrame(ff) {
-        var tf;
-        const If = zb();
-        if (!If) return;
-        const bf = null !== (tf = this.findOpenDropdown(If)) && void 0 !== tf ? tf : If,
-          ef = performance.now(),
-          Lf = (0, Lb.o)(bf.layer);
-        if (Lf !== this.layerKey || bf.root !== this.layerRoot) {
-          const tf = this.focused;
-          if (null !== this.layerKey && bf.root === this.layerRoot && tf && (0, ft.q)(tf, bf.root)) this.continueLayer(Lf, tf), this.wasActive || this.resume(bf.root, ef);
+      onFrame(xx) {
+        var Ex;
+        const Hx = (0, HK.f)();
+        if (!Hx) return;
+        const Kx = null !== (Ex = this.findOpenDropdown(Hx)) && void 0 !== Ex ? Ex : Hx,
+          rx = performance.now(),
+          vx = (0, HK.p)(Kx.layer);
+        if (vx !== this.layerKey || Kx.root !== this.layerRoot) {
+          const Ex = this.focused;
+          if (null !== this.layerKey && Kx.root === this.layerRoot && Ex && (0, Cx.t)(Ex, Kx.root)) this.continueLayer(vx, Ex), this.wasActive || this.resume(Kx.root, rx);
           else {
-            const tf = !this.wasActive && !ff.wokeDevice,
-              nf = "death" === this.layerKind || tf,
-              Ef = this.enterLayer(bf, Lf);
-            "popup" !== bf.layer.kind || bf !== If || Ef ? "menu" === bf.layer.kind && nf && "inGame" === af.c.get("gameState") && !(0, dI.e)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = ef + Vb.d) : (this.pressGuardExtends = tf, this.pressGuardUntilMs = ef + (tf ? Vb.d : nf ? 500 : 250))
+            const Ex = !this.wasActive && !xx.wokeDevice,
+              Bx = "death" === this.layerKind || Ex,
+              ox = this.enterLayer(Kx, vx);
+            "popup" !== Kx.layer.kind || Kx !== Hx || ox ? "menu" === Kx.layer.kind && Bx && "inGame" === fx.d.get("gameState") && !(0, BH.e)(3e3) && (this.pressGuardExtends = !0, this.pressGuardUntilMs = rx + uK.b) : (this.pressGuardExtends = Ex, this.pressGuardUntilMs = rx + (Ex ? uK.b : Bx ? 500 : 250))
           }
-        } else this.wasActive || this.resume(bf.root, ef);
-        if (this.layerKind = bf.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), ff.wokeDevice && this.focusPointedStop(bf.root), this.validateFocus(bf, ef), ef < this.pressGuardUntilMs && this.pressGuardExtends && (ff.wasPressed((0, sf.h)("menuConfirm")) || ff.wasPressed((0, sf.h)("menuBack"))) && (this.pressGuardUntilMs = ef + Vb.d), ef >= this.pressGuardUntilMs && this.handleButtons(ff, bf)) return;
-        const nf = "hybrid" === Ob();
-        if (nf && (ff => {
-            const tf = Xb();
-            return tf !== Tb && (Tb = tf, rb.lock()), rb.update(ff, (0, zf.g)().moveDeadzone)
-          })(ff.leftStick)) return Ef = this.getHandoff(), Jb = ob(Ef), wb = Xb(), void Df.c.handOffHeldInput();
-        var Ef;
-        this.handleDirections(ff, bf, ef, !nf), this.handleScroll(ff, bf)
+        } else this.wasActive || this.resume(Kx.root, rx);
+        if (this.layerKind = Kx.layer.kind, this.wasActive || (this.wasActive = !0, this.notify()), xx.wokeDevice && this.focusPointedStop(Kx.root), this.validateFocus(Kx, rx), rx < this.pressGuardUntilMs && this.pressGuardExtends && (xx.wasPressed((0, Tx.j)("menuConfirm")) || xx.wasPressed((0, Tx.j)("menuBack"))) && (this.pressGuardUntilMs = rx + uK.b), rx >= this.pressGuardUntilMs && this.handleButtons(xx, Kx)) return;
+        const Bx = "hybrid" === pK();
+        if (Bx && (xx => {
+            const Ex = KK();
+            return Ex !== TK && (TK = Ex, cK.lock()), cK.update(xx, (0, hx.g)().moveDeadzone)
+          })(xx.leftStick)) return ox = this.getHandoff(), fK = rK(ox), BK = KK(), void px.e.handOffHeldInput();
+        var ox;
+        this.handleDirections(xx, Kx, rx, !Bx), this.handleScroll(xx, Kx)
       }
-      findOpenDropdown(ff) {
-        const tf = ff.root.querySelector(Mb);
-        if (!tf || !(0, ft.n)(tf)) return null;
-        let If = this.dropdownLayers.get(tf);
-        return If || (this.dropdownLayerCounter++, If = {
+      findOpenDropdown(xx) {
+        const Ex = xx.root.querySelector(gK);
+        if (!Ex || !(0, Cx.r)(Ex)) return null;
+        let Hx = this.dropdownLayers.get(Ex);
+        return Hx || (this.dropdownLayerCounter++, Hx = {
           id: `dropdown-${this.dropdownLayerCounter}`,
-          kind: ff.layer.kind,
-          getRoot: () => tf,
+          kind: xx.layer.kind,
+          getRoot: () => Ex,
           close: () => {
-            (0, Mf.n)(tf)
+            (0, mx.j)(Ex)
           },
           memoryKey: null
-        }, this.dropdownLayers.set(tf, If)), {
-          layer: If,
-          root: tf,
-          order: ff.order
+        }, this.dropdownLayers.set(Ex, Hx)), {
+          layer: Hx,
+          root: Ex,
+          order: xx.order
         }
       }
-      focusPointedStop(ff) {
-        const tf = (0, uf.e)(),
-          If = tf ? document.elementFromPoint(tf.x, tf.y) : null;
-        if (!If || !ff.contains(If)) return;
-        const bf = fe(If, ff, this.getEnabledCandidates(ff));
-        bf && this.setFocus(bf, {
+      focusPointedStop(xx) {
+        const Ex = (0, Px.c)(),
+          Hx = Ex ? document.elementFromPoint(Ex.x, Ex.y) : null;
+        if (!Hx || !xx.contains(Hx)) return;
+        const Kx = MK(Hx, xx, this.getEnabledCandidates(xx));
+        Kx && this.setFocus(Kx, {
           scroll: !1,
           byUser: !0
         })
       }
-      enterLayer(ff, tf) {
-        const If = this.beginLayer(ff, tf),
-          bf = Kb();
-        return bf && te(bf, ff.root) ? (this.takeOver(ff.root, bf, this.enteredLayerAtMs), If) : (this.restoreLayerFocus(ff.root, If), If)
+      enterLayer(xx, Ex) {
+        const Hx = this.beginLayer(xx, Ex),
+          Kx = PK();
+        return Kx && JK(Kx, xx.root) ? (this.takeOver(xx.root, Kx, this.enteredLayerAtMs), Hx) : (this.restoreLayerFocus(xx.root, Hx), Hx)
       }
-      beginLayer(ff, tf) {
-        return this.layerKey = tf, this.layerRoot = ff.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(tf)
+      beginLayer(xx, Ex) {
+        return this.layerKey = Ex, this.layerRoot = xx.root, this.lastActivatedKey = null, this.movedInLayer = !1, this.scrolledInLayer = !1, this.restoreOnFocusLoss = !1, this.retryMove = null, this.pendingFocus = null, this.confirmPressedOn = null, this.lastRefocusCheckMs = -1 / 0, this.pressGuardUntilMs = -1 / 0, this.pressGuardExtends = !1, this.enteredLayerAtMs = performance.now(), this.lastFocusedCentre = null, this.memory.enter(Ex)
       }
-      restoreLayerFocus(ff, tf) {
-        const If = tf && this.layerKey ? this.findRemembered(ff, this.layerKey) : null;
-        this.restoredFromMemory = null !== If, this.setFocus(null !== If && void 0 !== If ? If : this.pickInitial(ff, {
+      restoreLayerFocus(xx, Ex) {
+        const Hx = Ex && this.layerKey ? this.findRemembered(xx, this.layerKey) : null;
+        this.restoredFromMemory = null !== Hx, this.setFocus(null !== Hx && void 0 !== Hx ? Hx : this.pickInitial(xx, {
           waitForContent: !0
         }))
       }
-      continueLayer(ff, tf) {
-        this.layerKey = ff;
-        const If = this.memory.enter(ff);
-        this.restoreOnFocusLoss = If, this.movedInLayer && !If && this.rememberFocus(tf)
+      continueLayer(xx, Ex) {
+        this.layerKey = xx;
+        const Hx = this.memory.enter(xx);
+        this.restoreOnFocusLoss = Hx, this.movedInLayer && !Hx && this.rememberFocus(Ex)
       }
-      resume(ff, tf) {
-        var If;
-        const bf = Kb();
-        bf && te(bf, ff) ? this.takeOver(ff, bf, tf) : null !== (If = this.focused) && void 0 !== If && If.isConnected && Fb(null, this.focused, (0, Mf.B)(this.focused))
+      resume(xx, Ex) {
+        var Hx;
+        const Kx = PK();
+        Kx && JK(Kx, xx) ? this.takeOver(xx, Kx, Ex) : null !== (Hx = this.focused) && void 0 !== Hx && Hx.isConnected && UK(null, this.focused, (0, mx.A)(this.focused))
       }
-      pickPreferred(ff) {
-        var tf;
-        return null !== (tf = this.layerKey ? this.findRemembered(ff, this.layerKey) : null) && void 0 !== tf ? tf : this.pickInitial(ff, {
+      pickPreferred(xx) {
+        var Ex;
+        return null !== (Ex = this.layerKey ? this.findRemembered(xx, this.layerKey) : null) && void 0 !== Ex ? Ex : this.pickInitial(xx, {
           waitForContent: !0
         })
       }
-      findRemembered(ff, tf) {
-        return this.memory.has(tf) ? this.memory.recall(tf, this.getEnabledCandidates(ff)) : null
+      findRemembered(xx, Ex) {
+        return this.memory.has(Ex) ? this.memory.recall(Ex, this.getEnabledCandidates(xx)) : null
       }
       getHandoff() {
-        var ff, tf, If;
-        const bf = null !== (ff = this.focused) && void 0 !== ff && ff.isConnected ? this.focused : null,
-          ef = null !== (tf = this.layerRoot) && void 0 !== tf && tf.isConnected ? this.layerRoot : null;
+        var xx, Ex, Hx;
+        const Kx = null !== (xx = this.focused) && void 0 !== xx && xx.isConnected ? this.focused : null,
+          rx = null !== (Ex = this.layerRoot) && void 0 !== Ex && Ex.isConnected ? this.layerRoot : null;
         return {
-          point: bf ? (0, Mf.B)(bf) : null !== (If = this.lastFocusedCentre) && void 0 !== If ? If : this.getLayerStartPoint(ef),
-          element: bf,
+          point: Kx ? (0, mx.A)(Kx) : null !== (Hx = this.lastFocusedCentre) && void 0 !== Hx ? Hx : this.getLayerStartPoint(rx),
+          element: Kx,
           direction: null
         }
       }
-      getLayerStartPoint(ff) {
-        if (!ff) return {
+      getLayerStartPoint(xx) {
+        if (!xx) return {
           x: window.innerWidth / 2,
           y: window.innerHeight / 2
         };
-        const tf = this.pickInitial(ff, {
+        const Ex = this.pickInitial(xx, {
           includeDisabled: !0
         });
-        return (0, Mf.B)(null !== tf && void 0 !== tf ? tf : ff)
+        return (0, mx.A)(null !== Ex && void 0 !== Ex ? Ex : xx)
       }
-      takeOver(ff, tf, If) {
+      takeOver(xx, Ex, Hx) {
         const {
-          element: bf,
-          direction: ef,
-          point: Lf
-        } = tf, nf = bf instanceof HTMLElement && (0, ft.q)(bf, ff) ? bf : null;
-        if (!ef) {
-          const tf = this.focused;
-          return nf ? this.setFocus(nf, {
+          element: Kx,
+          direction: rx,
+          point: vx
+        } = Ex, Bx = Kx instanceof HTMLElement && (0, Cx.t)(Kx, xx) ? Kx : null;
+        if (!rx) {
+          const Ex = this.focused;
+          return Bx ? this.setFocus(Bx, {
             scroll: !1,
             byUser: !0
-          }) : this.focusNearest(ff, Lf), void(this.focused && this.focused === tf && this.focused.isConnected && Fb(null, this.focused, (0, Mf.B)(this.focused)))
+          }) : this.focusNearest(xx, vx), void(this.focused && this.focused === Ex && this.focused.isConnected && UK(null, this.focused, (0, mx.A)(this.focused)))
         }
-        if (this.dpadRepeats.get(ef).update(!0, If), nf) return this.setFocus(nf, {
+        if (this.dpadRepeats.get(rx).update(!0, Hx), Bx) return this.setFocus(Bx, {
           scroll: !1,
           byUser: !0
-        }), void this.move(ff, ef, If, !0);
-        const Ef = this.getEnabledCandidates(ff),
-          af = Ef.map(Hb),
-          df = TI(new DOMRect(Lf.x, Lf.y, 0, 0), af, ef),
-          sf = df >= 0 ? df : BI(Lf, af);
-        this.setFocus(sf >= 0 ? Ef[sf] : this.pickInitial(ff), {
+        }), void this.move(xx, rx, Hx, !0);
+        const ox = this.getEnabledCandidates(xx),
+          fx = ox.map(kK),
+          cx = GH(new DOMRect(vx.x, vx.y, 0, 0), fx, rx),
+          Tx = cx >= 0 ? cx : AH(vx, fx);
+        this.setFocus(Tx >= 0 ? ox[Tx] : this.pickInitial(xx), {
           byUser: !0
         })
       }
-      focusNearest(ff, tf) {
-        const If = this.getEnabledCandidates(ff),
-          bf = BI(tf, If.map(Hb));
-        this.setFocus(bf >= 0 ? If[bf] : this.pickInitial(ff), {
+      focusNearest(xx, Ex) {
+        const Hx = this.getEnabledCandidates(xx),
+          Kx = AH(Ex, Hx.map(kK));
+        this.setFocus(Kx >= 0 ? Hx[Kx] : this.pickInitial(xx), {
           byUser: !0
         })
       }
-      pickDefault(ff) {
+      pickDefault(xx) {
         let {
-          includeDisabled: tf = !1,
-          exclude: If = null
+          includeDisabled: Ex = !1,
+          exclude: Hx = null
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const bf = [...ff.querySelectorAll(ib)].filter((bf => (null === If || void 0 === If || !If.has(bf)) && (tf ? (0, ft.w)(bf, ff) : (0, ft.q)(bf, ff)))),
-          ef = hb(bf.map(yb));
-        return ef >= 0 ? bf[ef] : null
+        const Kx = [...xx.querySelectorAll(qK)].filter((Kx => (null === Hx || void 0 === Hx || !Hx.has(Kx)) && (Ex ? (0, Cx.B)(Kx, xx) : (0, Cx.t)(Kx, xx)))),
+          rx = QK(Kx.map(AK));
+        return rx >= 0 ? Kx[rx] : null
       }
-      pickNewAreaStart(ff, tf) {
-        const If = [...ff.querySelectorAll(gb)].filter(ft.n);
-        for (const bf of [...(0, ft.h)(ff), ...If]) {
-          if (tf.has(bf)) continue;
-          const ff = this.getEnabledCandidates(bf),
-            If = hb(ff.map(yb));
-          if (If >= 0) return ff[If]
+      pickNewAreaStart(xx, Ex) {
+        const Hx = [...xx.querySelectorAll(lK)].filter(Cx.r);
+        for (const Kx of [...(0, Cx.g)(xx), ...Hx]) {
+          if (Ex.has(Kx)) continue;
+          const xx = this.getEnabledCandidates(Kx),
+            Hx = QK(xx.map(AK));
+          if (Hx >= 0) return xx[Hx]
         }
         return null
       }
-      pickInitial(ff) {
+      pickInitial(xx) {
         let {
-          includeDisabled: tf = !1,
-          waitForContent: If = !1,
-          enteredAtMs: bf = this.enteredLayerAtMs
+          includeDisabled: Ex = !1,
+          waitForContent: Hx = !1,
+          enteredAtMs: Kx = this.enteredLayerAtMs
         } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const ef = this.pickDefault(ff, {
-          includeDisabled: tf
+        const rx = this.pickDefault(xx, {
+          includeDisabled: Ex
         });
-        if (ef) return ef;
-        const Lf = ff => tf ? (0, ft.e)(ff) : this.getEnabledCandidates(ff);
-        let nf = [];
-        for (const zf of (0, ft.h)(ff))
-          if (nf = Lf(zf), nf.length > 0) break;
-        if (0 === nf.length) {
-          if (If && performance.now() - bf < 1e4 && (0, ft.m)(ff)) return null;
-          nf = Lf(ff)
+        if (rx) return rx;
+        const vx = xx => Ex ? (0, Cx.f)(xx) : this.getEnabledCandidates(xx);
+        let Bx = [];
+        for (const hx of (0, Cx.g)(xx))
+          if (Bx = vx(hx), Bx.length > 0) break;
+        if (0 === Bx.length) {
+          if (Hx && performance.now() - Kx < 1e4 && (0, Cx.o)(xx)) return null;
+          Bx = vx(xx)
         }
-        const Ef = nf.map(Hb),
-          af = Rf(null),
-          df = nf.filter(((ff, tf) => Pf(Ef[tf], af))),
-          sf = df.length > 0 ? df : nf,
-          Df = hb(sf.map(yb));
-        return Df >= 0 ? sf[Df] : null
+        const ox = Bx.map(kK),
+          fx = gx(null),
+          cx = Bx.filter(((xx, Ex) => Vx(ox[Ex], fx))),
+          Tx = cx.length > 0 ? cx : Bx,
+          px = QK(Tx.map(AK));
+        return px >= 0 ? Tx[px] : null
       }
-      validateFocus(ff, tf) {
+      validateFocus(xx, Ex) {
         if (this.pendingFocus) {
-          var If, bf;
-          const ef = this.pendingFocus.find();
-          if (ef && (0, ft.q)(ef, ff.root)) return this.pendingFocus = null, void this.setFocus(ef, {
+          var Hx, Kx;
+          const rx = this.pendingFocus.find();
+          if (rx && (0, Cx.t)(rx, xx.root)) return this.pendingFocus = null, void this.setFocus(rx, {
             byUser: !0
           });
-          tf > this.pendingFocus.untilMs && (null === (If = (bf = this.pendingFocus).holdWhile) || void 0 === If || !If.call(bf)) && (this.pendingFocus = null)
+          Ex > this.pendingFocus.untilMs && (null === (Hx = (Kx = this.pendingFocus).holdWhile) || void 0 === Hx || !Hx.call(Kx)) && (this.pendingFocus = null)
         }
-        const ef = this.focused,
-          Lf = !!ef && (0, ft.q)(ef, ff.root);
-        if (!(!Lf && ef && ef === this.lastActivated && tf - this.lastActivatedAtMs < 5e3 && ff.root.contains(ef) && (0, ft.n)(ef) && (0, ft.u)(ef))) {
-          if (!Lf && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = tf, void this.restoreLayerFocus(ff.root, !0);
-          if ((!Lf || !this.movedInLayer && !this.scrolledInLayer) && !(tf - this.lastRefocusCheckMs < (Lf ? 200 : 50)))
-            if (this.lastRefocusCheckMs = tf, Lf) {
-              const If = tf - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(ff.root) : null,
-                bf = null !== If && void 0 !== If ? If : this.restoredFromMemory ? null : this.pickDefault(ff.root);
-              bf && bf !== ef && this.setFocus(bf)
+        const rx = this.focused,
+          vx = !!rx && (0, Cx.t)(rx, xx.root);
+        if (!(!vx && rx && rx === this.lastActivated && Ex - this.lastActivatedAtMs < 5e3 && xx.root.contains(rx) && (0, Cx.r)(rx) && (0, Cx.x)(rx))) {
+          if (!vx && this.restoreOnFocusLoss && this.layerKey) return this.restoreOnFocusLoss = !1, this.movedInLayer = !1, this.scrolledInLayer = !1, this.enteredLayerAtMs = Ex, void this.restoreLayerFocus(xx.root, !0);
+          if ((!vx || !this.movedInLayer && !this.scrolledInLayer) && !(Ex - this.lastRefocusCheckMs < (vx ? 200 : 50)))
+            if (this.lastRefocusCheckMs = Ex, vx) {
+              const Hx = Ex - this.enteredLayerAtMs < 15e3 ? this.pickPreferred(xx.root) : null,
+                Kx = null !== Hx && void 0 !== Hx ? Hx : this.restoredFromMemory ? null : this.pickDefault(xx.root);
+              Kx && Kx !== rx && this.setFocus(Kx)
             } else {
               if (this.lastFocusedCentre && this.movedInLayer) {
-                const tf = this.pendingFocus;
-                return this.focusNearest(ff.root, this.lastFocusedCentre), void(this.pendingFocus = tf)
+                const Ex = this.pendingFocus;
+                return this.focusNearest(xx.root, this.lastFocusedCentre), void(this.pendingFocus = Ex)
               }
-              this.setFocus(this.pickPreferred(ff.root))
+              this.setFocus(this.pickPreferred(xx.root))
             }
         }
       }
-      handleButtons(ff, tf) {
-        if (ff.wasPressed((0, sf.h)("menuToggleCursor"))) return kb(this.getHandoff()), !0;
-        if (ff.wasPressed((0, sf.h)("menuBack"))) {
-          const ff = (0, Mf.n)(tf.root);
-          return ff ? this.setFocus(ff, {
+      handleButtons(xx, Ex) {
+        if (xx.wasPressed((0, Tx.j)("menuToggleCursor"))) return hK(this.getHandoff()), !0;
+        if (xx.wasPressed((0, Tx.j)("menuBack"))) {
+          const xx = (0, mx.j)(Ex.root);
+          return xx ? this.setFocus(xx, {
             byUser: !0
-          }) : MI(this, tf.root) || ((0, Mf.f)(tf.root) ? this.returnToOpener(tf.root) : this.backToStrip(tf.root) || ub()), !0
+          }) : eH(this, Ex.root) || ((0, mx.d)(Ex.root) ? this.returnToOpener(Ex.root) : this.backToStrip(Ex.root) || (0, HK.d)()), !0
         }
-        const If = (0, sf.h)("menuConfirm");
-        var bf, ef;
-        ff.wasPressed(If) && (this.confirmPressedOn = this.focused, this.confirmRepeatKey = null !== (bf = null === (ef = this.focused) || void 0 === ef ? void 0 : ef.getAttribute("data-pad-repeat")) && void 0 !== bf ? bf : null, this.confirmRepeated = ff.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
-        if (ff.wasReleased(If)) {
-          const ff = this.confirmPressedOn;
-          if (this.confirmPressedOn = null, ff && !this.confirmRepeated && ff === this.focused && ff.isConnected && !(0, ft.u)(ff)) {
-            const If = ff.matches("[data-pad-tab]") ? ff.closest(qb) : null;
-            If ? this.enterTab(ff, If, tf.root, performance.now()) : this.activate(ff)
+        const Hx = (0, Tx.j)("menuConfirm");
+        var Kx, rx;
+        xx.wasPressed(Hx) && (this.confirmPressedOn = this.focused, this.confirmRepeatKey = null !== (Kx = null === (rx = this.focused) || void 0 === rx ? void 0 : rx.getAttribute("data-pad-repeat")) && void 0 !== Kx ? Kx : null, this.confirmRepeated = xx.wokeDevice, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now()));
+        if (xx.wasReleased(Hx)) {
+          const xx = this.confirmPressedOn;
+          if (this.confirmPressedOn = null, xx && !this.confirmRepeated && xx === this.focused && xx.isConnected && !(0, Cx.x)(xx)) {
+            const Hx = xx.matches("[data-pad-tab]") ? xx.closest(IK) : null;
+            Hx ? this.enterTab(xx, Hx, Ex.root, performance.now()) : this.activate(xx)
           }
           return !0
         }
-        return this.repeatConfirm(ff, If), Ib(this, ff, tf)
+        return this.repeatConfirm(xx, Hx), sH(this, xx, Ex)
       }
-      repeatConfirm(ff, tf) {
-        const If = this.confirmPressedOn;
-        If && null !== this.confirmRepeatKey && ff.isHeld(tf) && (If === this.focused && If.isConnected && !(0, ft.u)(If) && If.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? If.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(If)) : this.confirmRepeatKey = null)
+      repeatConfirm(xx, Ex) {
+        const Hx = this.confirmPressedOn;
+        Hx && null !== this.confirmRepeatKey && xx.isHeld(Ex) && (Hx === this.focused && Hx.isConnected && !(0, Cx.x)(Hx) && Hx.getAttribute("data-pad-repeat") === this.confirmRepeatKey ? Hx.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.confirmRepeated = !0, this.activate(Hx)) : this.confirmRepeatKey = null)
       }
-      backToStrip(ff) {
-        const tf = this.focused;
-        if (!(0, zf.g)().menuBackToCategories) return !1;
-        const If = null !== tf && void 0 !== tf && tf.isConnected ? this.tabStripNav.backToStrip(tf, this.getEnabledCandidates(ff), ff) : null;
-        return If && this.setFocus(If, {
+      backToStrip(xx) {
+        const Ex = this.focused;
+        if (!(0, hx.g)().menuBackToCategories) return !1;
+        const Hx = null !== Ex && void 0 !== Ex && Ex.isConnected ? this.tabStripNav.backToStrip(Ex, this.getEnabledCandidates(xx), xx) : null;
+        return Hx && this.setFocus(Hx, {
           byUser: !0
-        }), null !== If
+        }), null !== Hx
       }
-      returnToOpener(ff) {
-        const tf = this.lastActivatedKey;
-        tf && (this.lastActivatedKey = null, this.focusWhenFound((() => {
-          var If;
-          return null !== (If = this.getEnabledCandidates(ff).find((ff => (0, Mf.E)(ff) === tf))) && void 0 !== If ? If : null
+      returnToOpener(xx) {
+        const Ex = this.lastActivatedKey;
+        Ex && (this.lastActivatedKey = null, this.focusWhenFound((() => {
+          var Hx;
+          return null !== (Hx = this.getEnabledCandidates(xx).find((xx => (0, mx.E)(xx) === Ex))) && void 0 !== Hx ? Hx : null
         })))
       }
-      activate(ff) {
-        var tf;
-        if ((0, jb.b)(ff) || (0, Mf.G)(ff)) return;
-        this.lastActivatedKey = null !== (tf = (0, Mf.E)(ff)) && void 0 !== tf ? tf : this.lastActivatedKey, this.lastActivated = ff, this.lastActivatedAtMs = performance.now(), this.rememberFocus(ff);
-        const If = this.layerRoot;
-        if (If) {
-          const tf = new Set(If.querySelectorAll(ib)),
-            bf = new Set(If.querySelectorAll(`[data-pad-initial-area], ${gb}`)),
-            ef = this.lastActivatedAtMs;
+      activate(xx) {
+        var Ex;
+        if ((0, aK.e)(xx) || (0, mx.F)(xx)) return;
+        this.lastActivatedKey = null !== (Ex = (0, mx.E)(xx)) && void 0 !== Ex ? Ex : this.lastActivatedKey, this.lastActivated = xx, this.lastActivatedAtMs = performance.now(), this.rememberFocus(xx);
+        const Hx = this.layerRoot;
+        if (Hx) {
+          const Ex = new Set(Hx.querySelectorAll(qK)),
+            Kx = new Set(Hx.querySelectorAll(`[data-pad-initial-area], ${lK}`)),
+            rx = this.lastActivatedAtMs;
           this.focusWhenFound((() => {
-            var ef;
-            return (0, ft.q)(ff, If) ? null : null !== (ef = this.pickDefault(If, {
-              exclude: tf
-            })) && void 0 !== ef ? ef : this.pickNewAreaStart(If, bf)
-          }), 5e3, (() => ff.isConnected && (0, ft.u)(ff) && performance.now() - ef < 6e4))
-        }(0, Mf.b)(ff), (0, Mf.j)(ff)
+            var rx;
+            return (0, Cx.t)(xx, Hx) ? null : null !== (rx = this.pickDefault(Hx, {
+              exclude: Ex
+            })) && void 0 !== rx ? rx : this.pickNewAreaStart(Hx, Kx)
+          }), 5e3, (() => xx.isConnected && (0, Cx.x)(xx) && performance.now() - rx < 6e4))
+        }(0, mx.b)(xx), (0, mx.f)(xx)
       }
-      handleDirections(ff, tf, If, bf) {
-        const ef = jI(tf.layer.kind) ? (0, sf.h)("chat") : null;
-        for (const Ef of Xf.F) {
-          this.dpadRepeats.get(Ef).update(ff.isHeld(Ef), If) && (Ef !== ef || ff.wasPressed(Ef)) && this.move(tf.root, Ef, If, !0)
+      handleDirections(xx, Ex, Hx, Kx) {
+        const rx = FH(Ex.layer.kind) ? (0, Tx.j)("chat") : null;
+        for (const ox of Zx.x) {
+          this.dpadRepeats.get(ox).update(xx.isHeld(ox), Hx) && (ox !== rx || xx.wasPressed(ox)) && this.move(Ex.root, ox, Hx, !0)
         }
-        const Lf = bf ? (0, Xf.j)(ff.leftStick, (0, zf.g)().moveDeadzone) : {
+        const vx = Kx ? (0, Zx.k)(xx.leftStick, (0, hx.g)().moveDeadzone) : {
             x: 0,
             y: 0
           },
-          nf = this.stickRepeat.update((0, Xf.ob)(Lf), If);
-        if (nf && this.move(tf.root, nf, If, !0), this.retryMove && If >= this.retryMove.atMs) {
+          Bx = this.stickRepeat.update((0, Zx.ib)(vx), Hx);
+        if (Bx && this.move(Ex.root, Bx, Hx, !0), this.retryMove && Hx >= this.retryMove.atMs) {
           const {
-            direction: ff
+            direction: xx
           } = this.retryMove;
-          this.retryMove = null, this.move(tf.root, ff, If, !1)
+          this.retryMove = null, this.move(Ex.root, xx, Hx, !1)
         }
       }
-      move(ff, tf, If, bf) {
-        var ef;
-        let Lf = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (this.pendingFocus && this.pendingFocus === (null === (ef = this.tabOpenWait) || void 0 === ef ? void 0 : ef.wait) && tf === this.tabOpenWait.direction) return;
+      move(xx, Ex, Hx, Kx) {
+        var rx;
+        let vx = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (this.pendingFocus && this.pendingFocus === (null === (rx = this.tabOpenWait) || void 0 === rx ? void 0 : rx.wait) && Ex === this.tabOpenWait.direction) return;
         this.pendingFocus = null;
-        const nf = this.focused;
-        if (!nf || !nf.isConnected) {
-          const tf = this.pickInitial(ff);
-          return void(tf && this.setFocus(tf, {
+        const Bx = this.focused;
+        if (!Bx || !Bx.isConnected) {
+          const Ex = this.pickInitial(xx);
+          return void(Ex && this.setFocus(Ex, {
             byUser: !0
           }))
         }
-        const Ef = "Left" === tf || "Right" === tf,
-          af = Ef ? (0, jb.b)(nf) : null;
-        if (af) return void af.adjust("Left" === tf ? -1 : 1);
-        const df = ff => null !== ff.closest("[data-pad-friends-column]"),
-          sf = df(nf),
-          Df = Hb(nf),
-          zf = Ef || nf.closest(qb) ? null : (ff => {
-            const tf = new Map;
-            return If => {
-              const bf = If.closest(qb);
-              if (!bf) return !1;
-              let ef = tf.get(bf);
-              if (void 0 === ef) {
-                const If = Hb(bf);
-                ef = rI(ff, If) && (If.right <= ff.left || If.left >= ff.right), tf.set(bf, ef)
+        const ox = "Left" === Ex || "Right" === Ex,
+          fx = ox ? (0, aK.e)(Bx) : null;
+        if (fx) return void fx.adjust("Left" === Ex ? -1 : 1);
+        const cx = xx => null !== xx.closest("[data-pad-friends-column]"),
+          Tx = cx(Bx),
+          px = kK(Bx),
+          hx = ox || Bx.closest(IK) ? null : (xx => {
+            const Ex = new Map;
+            return Hx => {
+              const Kx = Hx.closest(IK);
+              if (!Kx) return !1;
+              let rx = Ex.get(Kx);
+              if (void 0 === rx) {
+                const Hx = kK(Kx);
+                rx = dH(xx, Hx) && (Hx.right <= xx.left || Hx.left >= xx.right), Ex.set(Kx, rx)
               }
-              return ef
+              return rx
             }
-          })(Df),
-          uf = null !== nf.closest(Wb),
-          Xf = this.getEnabledCandidates(ff).filter((ff => ff !== nf && (Ef || df(ff) === sf) && !(null !== zf && void 0 !== zf && zf(ff)) && (uf || !ff.closest(Wb)))),
-          of = Xf.map(Hb),
-          Cf = Qf(nf, "y", ff),
-          wf = Rf(Cf);
-        if (!Lf && !Pf(Df, wf)) {
-          const ff = Xf.filter(((ff, tf) => Pf(of [tf], wf)));
-          if (ff.length > 0) {
-            const tf = {
-              x: wf.left + wf.width / 2,
-              y: wf.top + wf.height / 2
+          })(px),
+          Px = null !== Bx.closest(VK),
+          Zx = this.getEnabledCandidates(xx).filter((xx => xx !== Bx && (ox || cx(xx) === Tx) && !(null !== hx && void 0 !== hx && hx(xx)) && (Px || !xx.closest(VK)))),
+          jx = Zx.map(kK),
+          Yx = nx(Bx, "y", xx),
+          Sx = gx(Yx);
+        if (!vx && !Vx(px, Sx)) {
+          const xx = Zx.filter(((xx, Ex) => Vx(jx[Ex], Sx)));
+          if (xx.length > 0) {
+            const Ex = {
+              x: Sx.left + Sx.width / 2,
+              y: Sx.top + Sx.height / 2
             };
-            return void this.setFocus(ff[BI(tf, ff.map(Hb))], {
+            return void this.setFocus(xx[AH(Ex, xx.map(kK))], {
               byUser: !0
             })
           }
         }
-        const Uf = Ef ? ((ff, tf, If) => {
-            const bf = Hb(ff),
-              ef = ff.closest(qb),
-              Lf = ef ? Hb(ef) : null;
-            return tf.map(((tf, nf) => {
-              const Ef = If[nf];
-              if (Ef.bottom > bf.top && Ef.top < bf.bottom) return !0;
-              const af = tf.closest(qb);
-              if (ef && Lf) return af !== ef && (null !== af || Ef.bottom <= Lf.top || Ef.top >= Lf.bottom);
-              if (af) return !rI(bf, Hb(af));
-              let df = ff;
-              for (let If = ff.parentElement; If && !If.contains(tf); If = If.parentElement) df = If;
-              const sf = Hb(df);
-              return Ef.right > sf.left && Ef.left < sf.right
+        const dx = ox ? ((xx, Ex, Hx) => {
+            const Kx = kK(xx),
+              rx = xx.closest(IK),
+              vx = rx ? kK(rx) : null;
+            return Ex.map(((Ex, Bx) => {
+              const ox = Hx[Bx];
+              if (ox.bottom > Kx.top && ox.top < Kx.bottom) return !0;
+              const fx = Ex.closest(IK);
+              if (rx && vx) return fx !== rx && (null !== fx || ox.bottom <= vx.top || ox.top >= vx.bottom);
+              if (fx) return !dH(Kx, kK(fx));
+              let cx = xx;
+              for (let Hx = xx.parentElement; Hx && !Hx.contains(Ex); Hx = Hx.parentElement) cx = Hx;
+              const Tx = kK(cx);
+              return ox.right > Tx.left && ox.left < Tx.right
             }))
-          })(nf, Xf, of) : void 0,
-          Jf = Ef && !nf.closest(qb) ? (ff => ff.map((ff => !ff.closest(Pb))))(Xf) : void 0,
-          rf = ((ff, tf) => {
-            const If = [];
-            for (let ef = ff; ef; ef = ef.parentElement) If.push(ef);
-            const bf = new Map;
-            return If.forEach(((ff, tf) => {
-              bf.set(ff, If.length - 1 - tf)
-            })), tf.map((ff => {
-              for (let tf = ff; tf; tf = tf.parentElement) {
-                const ff = bf.get(tf);
-                if (void 0 !== ff) return ff
+          })(Bx, Zx, jx) : void 0,
+          Gx = ox && !Bx.closest(IK) ? (xx => xx.map((xx => !xx.closest(tK))))(Zx) : void 0,
+          ux = ((xx, Ex) => {
+            const Hx = [];
+            for (let rx = xx; rx; rx = rx.parentElement) Hx.push(rx);
+            const Kx = new Map;
+            return Hx.forEach(((xx, Ex) => {
+              Kx.set(xx, Hx.length - 1 - Ex)
+            })), Ex.map((xx => {
+              for (let Ex = xx; Ex; Ex = Ex.parentElement) {
+                const xx = Kx.get(Ex);
+                if (void 0 !== xx) return xx
               }
               return -1
             }))
-          })(nf, Xf),
-          Tf = Ef ? "x" : "y",
-          Of = Qf(nf, Tf, ff);
-        let kf = TI(Df, of, tf, rf, Uf, Jf);
-        if (kf >= 0 && Of && !Of.contains(Xf[kf])) {
-          const ff = Xf.flatMap(((ff, tf) => Of.contains(ff) ? [tf] : [])),
-            If = tf => tf && ff.map((ff => tf[ff])),
-            bf = TI(Df, ff.map((ff => of [ff])), tf, ff.map((ff => rf[ff])), If(Uf), If(Jf));
-          kf = bf >= 0 ? ff[bf] : kf
+          })(Bx, Zx),
+          ax = ox ? "x" : "y",
+          Rx = nx(Bx, ax, xx);
+        let tx = GH(px, jx, Ex, ux, dx, Gx);
+        if (tx >= 0 && Rx && !Rx.contains(Zx[tx])) {
+          const xx = Zx.flatMap(((xx, Ex) => Rx.contains(xx) ? [Ex] : [])),
+            Hx = Ex => Ex && xx.map((xx => Ex[xx])),
+            Kx = GH(px, xx.map((xx => jx[xx])), Ex, xx.map((xx => ux[xx])), Hx(dx), Hx(Gx));
+          tx = Kx >= 0 ? xx[Kx] : tx
         }
-        if (kf >= 0) return void this.moveTo(nf, Xf[kf], Xf, ff, tf, Lf);
-        if (!bf) return;
-        const Kf = "Right" === tf || "Down" === tf ? 1 : -1;
-        if (Of && Vf(Of, Tf, Kf)) {
-          const ff = "y" === Tf ? Of.clientHeight : Of.clientWidth;
-          jf(Of, Tf, Kf * ff * .5), this.retryMove = {
-            direction: tf,
-            atMs: If + 80
+        if (tx >= 0) return void this.moveTo(Bx, Zx[tx], Zx, xx, Ex, vx);
+        if (!Kx) return;
+        const Ax = "Right" === Ex || "Down" === Ex ? 1 : -1;
+        if (Rx && Xx(Rx, ax, Ax)) {
+          const xx = "y" === ax ? Rx.clientHeight : Rx.clientWidth;
+          qx(Rx, ax, Ax * xx * .5), this.retryMove = {
+            direction: Ex,
+            atMs: Hx + 80
           }
         }
       }
-      moveTo(ff, tf, If, bf, ef, Lf) {
-        const nf = this.tabStripNav.findTabContent(ff, tf, If);
-        nf && "true" !== ff.dataset.padSelected ? this.openTab(ff, nf, bf, ef) : Lf && !nf || this.setFocus(this.tabStripNav.redirect(ff, tf, If, bf), {
+      moveTo(xx, Ex, Hx, Kx, rx, vx) {
+        const Bx = this.tabStripNav.findTabContent(xx, Ex, Hx);
+        Bx && "true" !== xx.dataset.padSelected ? this.openTab(xx, Bx, Kx, rx) : vx && !Bx || this.setFocus(this.tabStripNav.redirect(xx, Ex, Hx, Kx), {
           byUser: !0
         })
       }
-      openTab(ff, tf, If, bf) {
-        const ef = tf.parentElement;
-        (0, Mf.b)(ff), this.focusWhenFound((() => "true" !== ff.dataset.padSelected ? null : tf.isConnected ? this.tabStripNav.pickContentStart(tf, this.getEnabledCandidates(If), If) : ef ? this.tabStripNav.pickReplacedContentStart(ff, ef, this.getEnabledCandidates(If), If) : null), 3e3), this.tabOpenWait = {
+      openTab(xx, Ex, Hx, Kx) {
+        const rx = Ex.parentElement;
+        (0, mx.b)(xx), this.focusWhenFound((() => "true" !== xx.dataset.padSelected ? null : Ex.isConnected ? this.tabStripNav.pickContentStart(Ex, this.getEnabledCandidates(Hx), Hx) : rx ? this.tabStripNav.pickReplacedContentStart(xx, rx, this.getEnabledCandidates(Hx), Hx) : null), 3e3), this.tabOpenWait = {
           wait: this.pendingFocus,
-          direction: bf
+          direction: Kx
         }
       }
-      enterTab(ff, tf, If, bf) {
-        this.move(If, (ff => {
-          const tf = [...ff.querySelectorAll(Nb)].filter((tf => tf.closest(vb) === ff));
-          if (tf.length >= 2) {
-            const ff = tf[0].getBoundingClientRect(),
-              If = tf[1].getBoundingClientRect();
-            return Math.abs(If.top - ff.top) > Math.abs(If.left - ff.left) ? "Right" : "Down"
+      enterTab(xx, Ex, Hx, Kx) {
+        this.move(Hx, (xx => {
+          const Ex = [...xx.querySelectorAll(wK)].filter((Ex => Ex.closest(nK) === xx));
+          if (Ex.length >= 2) {
+            const xx = Ex[0].getBoundingClientRect(),
+              Hx = Ex[1].getBoundingClientRect();
+            return Math.abs(Hx.top - xx.top) > Math.abs(Hx.left - xx.left) ? "Right" : "Down"
           }
-          const If = ff.getBoundingClientRect();
-          return If.height > If.width ? "Right" : "Down"
-        })(tf), bf, !1, !0), this.focused !== ff || this.pendingFocus || this.activate(ff)
+          const Hx = xx.getBoundingClientRect();
+          return Hx.height > Hx.width ? "Right" : "Down"
+        })(Ex), Kx, !1, !0), this.focused !== xx || this.pendingFocus || this.activate(xx)
       }
-      handleScroll(ff, tf) {
-        const If = (0, Xf.j)(ff.rightStick, .2);
-        if (0 === If.x && 0 === If.y) return void(this.scrollRemainder = {
+      handleScroll(xx, Ex) {
+        const Hx = (0, Zx.k)(xx.rightStick, .2);
+        if (0 === Hx.x && 0 === Hx.y) return void(this.scrollRemainder = {
           x: 0,
           y: 0
         });
-        const bf = ff.dtMs / 1e3;
-        for (const Lf of ["x", "y"]) {
-          var ef;
-          const ff = If[Lf];
-          if (0 === ff) continue;
-          const nf = null !== (ef = Qf(this.focused, Lf, tf.root)) && void 0 !== ef ? ef : Af(tf.root, Lf);
-          if (!nf) continue;
-          const Ef = Math.sign(ff) * ff * ff * 1500 * bf + this.scrollRemainder[Lf],
-            af = Math.trunc(Ef);
-          this.scrollRemainder[Lf] = Ef - af, 0 !== af && (jf(nf, Lf, af), this.scrolledInLayer = !0)
+        const Kx = xx.dtMs / 1e3;
+        for (const vx of ["x", "y"]) {
+          var rx;
+          const xx = Hx[vx];
+          if (0 === xx) continue;
+          const Bx = null !== (rx = nx(this.focused, vx, Ex.root)) && void 0 !== rx ? rx : Dx(Ex.root, vx);
+          if (!Bx) continue;
+          const ox = Math.sign(xx) * xx * xx * 1500 * Kx + this.scrollRemainder[vx],
+            fx = Math.trunc(ox);
+          this.scrollRemainder[vx] = ox - fx, 0 !== fx && (qx(Bx, vx, fx), this.scrolledInLayer = !0)
         }
       }
     };
-    var be = If(10714);
-    var ee = If(11218),
-      Le = If(11223);
-    const ne = {
+    var mK = Hx(10887);
+    var LK = Hx(11394),
+      OK = Hx(11399);
+    const WK = {
         duration: 80,
         strongMagnitude: .2,
         weakMagnitude: .2,
         needsPadInUse: !1
       },
-      Ee = {
+      iK = {
         damage: {
           duration: 120,
           strongMagnitude: .45,
@@ -2941,81 +2977,81 @@ export const modules = {
           needsPadInUse: !0
         },
         connect: {
-          ...ne,
+          ...WK,
           minIntervalMs: 1e3
         },
         preview: {
-          ...ne,
+          ...WK,
           minIntervalMs: 0
         }
       };
-    const ae = new class {
-        constructor(ff) {
-          this.deps = ff, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = ff => {
-            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", ff))
+    const zK = new class {
+        constructor(xx) {
+          this.deps = xx, this.lastPlayedMs = {}, this.loggedFailure = !1, this.logFailure = xx => {
+            this.loggedFailure || (this.loggedFailure = !0, console.warn("Controller vibration failed; further failures are not logged.", xx))
           }
         }
-        play(ff, tf) {
-          const If = Ee[ff];
-          if (!this.deps.isVibrationOn() || If.needsPadInUse && !this.deps.isPadInUse()) return !1;
-          const bf = this.lastPlayedMs[ff];
-          if (void 0 !== bf && tf - bf < If.minIntervalMs) return !1;
-          const ef = this.deps.getActuator();
-          if (!ef) return !1;
-          this.lastPlayedMs[ff] = tf;
+        play(xx, Ex) {
+          const Hx = iK[xx];
+          if (!this.deps.isVibrationOn() || Hx.needsPadInUse && !this.deps.isPadInUse()) return !1;
+          const Kx = this.lastPlayedMs[xx];
+          if (void 0 !== Kx && Ex - Kx < Hx.minIntervalMs) return !1;
+          const rx = this.deps.getActuator();
+          if (!rx) return !1;
+          this.lastPlayedMs[xx] = Ex;
           const {
-            duration: Lf,
-            strongMagnitude: nf,
-            weakMagnitude: Ef
-          } = If;
+            duration: vx,
+            strongMagnitude: Bx,
+            weakMagnitude: ox
+          } = Hx;
           try {
-            ef.playEffect("dual-rumble", {
-              duration: Lf,
-              strongMagnitude: nf,
-              weakMagnitude: Ef
+            rx.playEffect("dual-rumble", {
+              duration: vx,
+              strongMagnitude: Bx,
+              weakMagnitude: ox
             }).catch(this.logFailure)
-          } catch (af) {
-            this.logFailure(af)
+          } catch (fx) {
+            this.logFailure(fx)
           }
           return !0
         }
       }({
-        getActuator: () => (ff => {
-          const tf = null === ff || void 0 === ff ? void 0 : ff.vibrationActuator;
-          return "function" === typeof(null === tf || void 0 === tf ? void 0 : tf.playEffect) ? tf : null
-        })(nf.h.getActiveGamepad()),
-        isVibrationOn: () => (0, zf.g)().vibration,
-        isPadInUse: uf.j
+        getActuator: () => (xx => {
+          const Ex = null === xx || void 0 === xx ? void 0 : xx.vibrationActuator;
+          return "function" === typeof(null === Ex || void 0 === Ex ? void 0 : Ex.playEffect) ? Ex : null
+        })(Bx.g.getActiveGamepad()),
+        isVibrationOn: () => (0, hx.g)().vibration,
+        isPadInUse: Px.l
       }),
-      de = ff => {
-        ae.play(ff, performance.now())
+      NK = xx => {
+        zK.play(xx, performance.now())
       };
-    var ce = If(10721),
-      se = If(5273),
-      De = If(766),
-      ze = If(36),
-      ue = If(1198);
-    class Xe {
-      constructor(ff) {
-        this.deps = ff
+    var CK = Hx(10895),
+      sK = Hx(5417),
+      xr = Hx(771),
+      Er = Hx(42),
+      Hr = Hx(1171);
+    class Kr {
+      constructor(xx) {
+        this.deps = xx
       }
       check() {
-        let ff = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        const tf = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
-        if (!tf) return "skipped";
-        const If = ff ? this.deps.getVisitId() : this.deps.peekVisitId();
-        return null === If || this.deps.readReportedVisitId() === If ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(If), this.deps.Vs(tf, this.deps.getInputType()), "reported") : "notReady"
+        let xx = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        const Ex = this.deps.isPadActive() ? this.deps.getPadFamily() : null;
+        if (!Ex) return "skipped";
+        const Hx = xx ? this.deps.getVisitId() : this.deps.peekVisitId();
+        return null === Hx || this.deps.readReportedVisitId() === Hx ? "skipped" : this.deps.canReport() ? (this.deps.writeReportedVisitId(Hx), this.deps.Dp(Ex, this.deps.getInputType()), "reported") : "notReady"
       }
     }
-    const oe = "controllerUsageReportedVisit";
-    var Ce = If(1641),
-      we = If(2142),
-      Ue = If(1761),
-      Je = If(1431);
-    const re = ff => ({
-        translationKey: `controller:${ff}`
+    const rr = "controllerUsageReportedVisit";
+    var vr = Hx(1662),
+      Br = Hx(2185),
+      or = Hx(1766),
+      fr = Hx(1435);
+    const cr = xx => ({
+        translationKey: `controller:${xx}`
       }),
-      Te = {
+      Tr = {
         A: "A",
         B: "B",
         X: "X",
@@ -3024,19 +3060,19 @@ export const modules = {
         RB: "RB",
         LT: "LT",
         RT: "RT",
-        View: re("padButtonView"),
-        Menu: re("padButtonMenu"),
+        View: cr("padButtonView"),
+        Menu: cr("padButtonMenu"),
         LS: "L3",
         RS: "R3",
-        Up: re("padButtonDpadUp"),
-        Down: re("padButtonDpadDown"),
-        Left: re("padButtonDpadLeft"),
-        Right: re("padButtonDpadRight"),
-        Home: re("padButtonHome"),
-        LeftStick: re("padButtonLeftStick"),
-        RightStick: re("padButtonRightStick")
+        Up: cr("padButtonDpadUp"),
+        Down: cr("padButtonDpadDown"),
+        Left: cr("padButtonDpadLeft"),
+        Right: cr("padButtonDpadRight"),
+        Home: cr("padButtonHome"),
+        LeftStick: cr("padButtonLeftStick"),
+        RightStick: cr("padButtonRightStick")
       },
-      Oe = {
+      pr = {
         xbox: {
           LS: "LS",
           RS: "RS"
@@ -3057,8 +3093,8 @@ export const modules = {
           RB: "R1",
           LT: "L2",
           RT: "R2",
-          View: re("padButtonCreate"),
-          Menu: re("padButtonOptions")
+          View: cr("padButtonCreate"),
+          Menu: cr("padButtonOptions")
         },
         nintendo: {
           A: "B",
@@ -3073,252 +3109,252 @@ export const modules = {
           Menu: "+"
         }
       },
-      ke = (ff, tf) => {
-        var If;
-        const bf = null !== (If = Oe[ff][tf]) && void 0 !== If ? If : Te[tf];
-        return "string" === typeof bf ? bf : (0, ef.w)(Je.f.get().getCurrentLanguageCode(), bf.translationKey)
+      hr = (xx, Ex) => {
+        var Hx;
+        const Kx = null !== (Hx = pr[xx][Ex]) && void 0 !== Hx ? Hx : Tr[Ex];
+        return "string" === typeof Kx ? Kx : (0, rx.E)(fr.c.get().getCurrentLanguageCode(), Kx.translationKey)
       },
-      Ke = ff => {
+      Pr = xx => {
         let {
-          glyph: tf,
-          family: If,
-          className: bf
-        } = ff;
-        const ef = (0, uf.B)(),
-          Lf = null !== If && void 0 !== If ? If : ef,
-          nf = (0, ce.e)(Lf, tf);
-        return (0, vf.jsx)("span", {
-          className: hf()("ControllerGlyph", bf),
+          glyph: Ex,
+          family: Hx,
+          className: Kx
+        } = xx;
+        const rx = (0, Px.z)(),
+          vx = null !== Hx && void 0 !== Hx ? Hx : rx,
+          Bx = (0, CK.h)(vx, Ex);
+        return (0, Ux.jsx)("span", {
+          className: yx()("ControllerGlyph", Kx),
           role: "img",
-          "aria-label": ke(Lf, tf),
+          "aria-label": hr(vx, Ex),
           style: {
-            "--pad-glyph-mask": `url(${nf})`,
-            "--pad-glyph-aspect": (0, ce.c)(Lf, tf)
+            "--pad-glyph-mask": `url(${Bx})`,
+            "--pad-glyph-aspect": (0, CK.d)(vx, Ex)
           }
         })
       };
-    var le = If(2373);
-    const Be = ff => {
+    var Zr = Hx(2395);
+    const jr = xx => {
       let {
-        action: tf
-      } = ff;
+        action: Ex
+      } = xx;
       const {
-        t: If
-      } = (0, ef.B)();
-      switch (tf.kind) {
+        t: Hx
+      } = (0, rx.J)();
+      switch (Ex.kind) {
         case "reload":
-          return (0, vf.jsx)("span", {
-            children: If("controller:gameplayReload")
+          return (0, Ux.jsx)("span", {
+            children: Hx("controller:gameplayReload")
           });
         case "specialAction":
           return null;
         case "customButton":
-          return (0, vf.jsx)(le.d, {
-            text: tf.description ? [{
-              icon: tf.icon
-            }, ` ${tf.description}`] : [{
-              icon: tf.icon
+          return (0, Ux.jsx)(Zr.c, {
+            text: Ex.description ? [{
+              icon: Ex.icon
+            }, ` ${Ex.description}`] : [{
+              icon: Ex.icon
             }]
           });
         case "touchButton":
-          return (0, vf.jsx)(le.d, {
-            text: tf.label
+          return (0, Ux.jsx)(Zr.c, {
+            text: Ex.label
           })
       }
     };
-    var Qe = If(11227);
-    const Ye = ff => {
+    var Yr = Hx(11406);
+    const Sr = xx => {
       let {
-        hold: tf
-      } = ff;
-      return (0, vf.jsx)("div", {
+        hold: Ex
+      } = xx;
+      return (0, Ux.jsx)("div", {
         className: "DropStackFillTrack",
         style: {
-          "--pad-drop-stack-hold": `${tf.holdMs}ms`
+          "--pad-drop-stack-hold": `${Ex.holdMs}ms`
         },
-        children: (0, vf.jsx)("div", {
+        children: (0, Ux.jsx)("div", {
           className: "DropStackFillBar"
         })
-      }, tf.id)
+      }, Ex.id)
     };
-    var Ae = If(11247),
-      Se = If(11251),
-      Ve = If(11259),
-      je = If(11238);
-    const Re = () => {
+    var dr = Hx(11434),
+      Gr = Hx(11437),
+      ur = Hx(11446),
+      ar = Hx(11428);
+    const Rr = () => {
         const {
-          gameState: ff
-        } = (0, af.m)(["gameState"]), tf = (0, uf.y)(), [bf, ef] = (0, yf.useState)(!1), [Lf, nf] = (0, yf.useState)(!1);
-        return (0, yf.useEffect)((() => {
-          "inGame" === ff && ef(!0)
-        }), [ff]), (0, yf.useEffect)((() => {
-          if (!bf) return;
-          let ff = null,
-            tf = !1;
-          return Promise.all([If.e(97), If.e(119), If.e(308), If.e(309), If.e(118), If.e(278), If.e(154)]).then((() => If(41861))).then((ff => ff.startWasmPadGameplay)).then((If => {
-            tf || (ff = If())
-          })).catch((ff => {
-            console.error("Pad gameplay failed to load", ff), tf || nf(!0)
+          gameState: xx
+        } = (0, fx.j)(["gameState"]), Ex = (0, Px.x)(), [Kx, rx] = (0, Ix.useState)(!1), [vx, Bx] = (0, Ix.useState)(!1);
+        return (0, Ix.useEffect)((() => {
+          "inGame" === xx && rx(!0)
+        }), [xx]), (0, Ix.useEffect)((() => {
+          if (!Kx) return;
+          let xx = null,
+            Ex = !1;
+          return Promise.all([Hx.e(97), Hx.e(119), Hx.e(313), Hx.e(314), Hx.e(118), Hx.e(285), Hx.e(155)]).then((() => Hx(42058))).then((xx => xx.startWasmPadGameplay)).then((Hx => {
+            Ex || (xx = Hx())
+          })).catch((xx => {
+            console.error("Pad gameplay failed to load", xx), Ex || Bx(!0)
           })), () => {
-            var If;
-            tf = !0, null === (If = ff) || void 0 === If || If()
+            var Hx;
+            Ex = !0, null === (Hx = xx) || void 0 === Hx || Hx()
           }
-        }), [bf]), (0, yf.useEffect)((() => {
-          Lf && tf && (nf(!1), Ce.NotificationProvider.showPromptPopup({
+        }), [Kx]), (0, Ix.useEffect)((() => {
+          vx && Ex && (Bx(!1), vr.NotificationProvider.showPromptPopup({
             title: "controller:gameplayLoadFailedTitle",
             subtitle: "controller:gameplayLoadFailedSubtitle",
             confirmText: "settingsMenu:reloadPagePopupConfirm",
             confirmTooltip: "",
             cancelText: "general:cancel",
             cancelTooltip: ""
-          }).getResult().then((ff => {
-            !0 === ff && (0, we.reloadBloxd)()
+          }).getResult().then((xx => {
+            !0 === xx && (0, Br.reloadBloxd)()
           })))
-        }), [Lf, tf]), (0, vf.jsxs)(vf.Fragment, {
-          children: [(0, vf.jsx)(Pe, {}), (0, vf.jsx)(ye, {}), (0, vf.jsx)(me, {})]
+        }), [vx, Ex]), (0, Ux.jsxs)(Ux.Fragment, {
+          children: [(0, Ux.jsx)(tr, {}), (0, Ux.jsx)(Ar, {}), (0, Ux.jsx)(br, {})]
         })
       },
-      Pe = () => {
+      tr = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, uf.y)(), {
-          gameState: If,
-          isUiHidden: bf
-        } = (0, af.m)(["gameState", "isUiHidden"]), {
-          hideButtonHints: Lf
-        } = (0, zf.q)(), nf = (0, Qe.g)(), Ef = (0, Qe.h)(), [df, Df] = (0, yf.useState)(Ve.b);
-        return (0, Ue.e)(je.p, Df), !tf || Lf || bf || "inGame" !== If || !nf && !df ? null : (0, vf.jsxs)("div", {
+          t: xx
+        } = (0, rx.J)(), Ex = (0, Px.x)(), {
+          gameState: Hx,
+          isUiHidden: Kx
+        } = (0, fx.j)(["gameState", "isUiHidden"]), {
+          hideButtonHints: vx
+        } = (0, hx.m)(), Bx = (0, Yr.j)(), ox = (0, Yr.n)(), [cx, px] = (0, Ix.useState)(ur.b);
+        return (0, or.g)(ar.k, px), !Ex || vx || Kx || "inGame" !== Hx || !Bx && !cx ? null : (0, Ux.jsxs)("div", {
           className: "PadActionHint SmallTextBold",
-          children: [nf && (0, vf.jsxs)("span", {
+          children: [Bx && (0, Ux.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, vf.jsx)(Ke, {
-              glyph: (0, sf.h)("actionButton")
-            }), (0, vf.jsx)(Be, {
-              action: nf
-            }), Ef && (0, vf.jsx)("span", {
+            children: [(0, Ux.jsx)(Pr, {
+              glyph: (0, Tx.j)("actionButton")
+            }), (0, Ux.jsx)(jr, {
+              action: Bx
+            }), ox && (0, Ux.jsx)("span", {
               className: "PadActionHintMore",
-              children: ff("controller:gameplayActionWheelHint")
+              children: xx("controller:gameplayActionWheelHint")
             })]
-          }), df && (0, vf.jsxs)("span", {
+          }), cx && (0, Ux.jsxs)("span", {
             className: "PadActionHintEntry",
-            children: [(0, vf.jsx)(Ke, {
-              glyph: (0, sf.h)("pickBlock")
-            }), (0, vf.jsx)("span", {
-              children: ff("controller:gameplayPickBlock")
+            children: [(0, Ux.jsx)(Pr, {
+              glyph: (0, Tx.j)("pickBlock")
+            }), (0, Ux.jsx)("span", {
+              children: xx("controller:gameplayPickBlock")
             })]
           })]
         })
       },
-      ye = () => {
+      Ar = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, uf.y)(), {
-          gameState: If,
-          isUiHidden: bf
-        } = (0, af.m)(["gameState", "isUiHidden"]), [Lf, nf] = (0, yf.useState)(Ae.b);
-        return (0, Ue.e)(je.l, nf), tf && !bf && "inGame" === If && Lf ? (0, vf.jsxs)("div", {
+          t: xx
+        } = (0, rx.J)(), Ex = (0, Px.x)(), {
+          gameState: Hx,
+          isUiHidden: Kx
+        } = (0, fx.j)(["gameState", "isUiHidden"]), [vx, Bx] = (0, Ix.useState)(dr.b);
+        return (0, or.g)(ar.i, Bx), Ex && !Kx && "inGame" === Hx && vx ? (0, Ux.jsxs)("div", {
           className: "PadDropStackFill SmallTextBold",
-          children: [(0, vf.jsx)("span", {
-            children: ff("controller:gameplayDropStack")
-          }), (0, vf.jsx)(Ye, {
-            hold: Lf
+          children: [(0, Ux.jsx)("span", {
+            children: xx("controller:gameplayDropStack")
+          }), (0, Ux.jsx)(Sr, {
+            hold: vx
           })]
         }) : null
       },
-      me = () => {
+      br = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, uf.y)(), {
-          gameState: If,
-          isUiHidden: bf
-        } = (0, af.m)(["gameState", "isUiHidden"]), {
-          hideButtonHints: Lf
-        } = (0, zf.q)(), [nf, Ef] = (0, yf.useState)(Se.e);
-        return (0, Ue.e)(je.h, Ef), tf && !bf && "inGame" === If && nf ? (0, vf.jsxs)("div", {
+          t: xx
+        } = (0, rx.J)(), Ex = (0, Px.x)(), {
+          gameState: Hx,
+          isUiHidden: Kx
+        } = (0, fx.j)(["gameState", "isUiHidden"]), {
+          hideButtonHints: vx
+        } = (0, hx.m)(), [Bx, ox] = (0, Ix.useState)(Gr.b);
+        return (0, or.g)(ar.h, ox), Ex && !Kx && "inGame" === Hx && Bx ? (0, Ux.jsxs)("div", {
           className: "PadAttackLatchedHint SmallTextBold",
-          children: [!Lf && (0, vf.jsx)(Ke, {
-            glyph: (0, sf.h)("attack")
-          }), (0, vf.jsx)("span", {
-            children: ff("controller:gameplayAttackLatched")
+          children: [!vx && (0, Ux.jsx)(Pr, {
+            glyph: (0, Tx.j)("attack")
+          }), (0, Ux.jsx)("span", {
+            children: xx("controller:gameplayAttackLatched")
           })]
         }) : null
       };
-    var he = If(11265),
-      ve = If(2439),
-      Ne = If(3952),
-      Ge = If(10697);
-    const Ze = ff => ff && !(0, he.d)(ve.d.get("shopInfo")),
-      xe = () => {
-        const ff = "inGame" === (0, af.m)(["gameState"]).gameState;
-        return (0, Ne.i)("shopInfo", (() => {
-          (0, Ge.h)(Ze(ff))
-        })), (0, yf.useEffect)((() => {
-          (0, Ge.h)(Ze(ff))
-        }), [ff]), null
+    var Qr = Hx(11451),
+      nr = Hx(2460),
+      wr = Hx(4028),
+      Dr = Hx(10873);
+    const Fr = xx => xx && !(0, Qr.e)(nr.d.get("shopInfo")),
+      Xr = () => {
+        const xx = "inGame" === (0, fx.j)(["gameState"]).gameState;
+        return (0, wr.i)("shopInfo", (() => {
+          (0, Dr.f)(Fr(xx))
+        })), (0, Ix.useEffect)((() => {
+          (0, Dr.f)(Fr(xx))
+        }), [xx]), null
       },
-      ie = () => {
+      qr = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), {
-          hideButtonHints: tf
-        } = (0, zf.q)();
-        (0, uf.B)();
-        const If = (0, Nt.j)();
-        return (0, yf.useEffect)((() => (() => {
-          const ff = Df.c.register({
+          t: xx
+        } = (0, rx.J)(), {
+          hideButtonHints: Ex
+        } = (0, hx.m)();
+        (0, Px.z)();
+        const Hx = (0, yE.j)();
+        return (0, Ix.useEffect)((() => (() => {
+          const xx = px.e.register({
               name: "inventory",
-              isActive: EI.isActive,
-              onFrame: EI.onFrame,
-              onDeactivate: EI.onDeactivate,
-              wakePressActs: EI.wakePressActs
+              isActive: rH.isActive,
+              onFrame: rH.onFrame,
+              onDeactivate: rH.onDeactivate,
+              wakePressActs: rH.wakePressActs
             }),
-            tf = ff => {
-              EI.noteRealPointer(ff), EI.shouldBlockRealPointer(ff) && ff.stopPropagation()
+            Ex = xx => {
+              rH.noteRealPointer(xx), rH.shouldBlockRealPointer(xx) && xx.stopPropagation()
             };
-          for (const nf of aI) window.addEventListener(nf, tf, !0);
-          const If = (0, Hf.k)((() => {
-              "inventory" !== Df.c.getActiveConsumerName() && EI.forgetSurface()
+          for (const Bx of vH) window.addEventListener(Bx, Ex, !0);
+          const Hx = (0, Nx.k)((() => {
+              "inventory" !== px.e.getActiveConsumerName() && rH.forgetSurface()
             })),
-            bf = ff => {
-              const tf = ff.target;
-              (0, uf.j)() && (0, gf.j)(tf) && tf.closest(kt) && (0, Hf.j)() && (0, Hf.p)(tf)
+            Kx = xx => {
+              const Ex = xx.target;
+              (0, Px.l)() && (0, Wx.k)(Ex) && Ex.closest(aE) && (0, Nx.j)() && (0, Nx.r)(Ex)
             };
-          document.addEventListener("focusout", bf, !0);
+          document.addEventListener("focusout", Kx, !0);
           const {
-            invalidate: ef,
-            onScroll: Lf
-          } = EI.targets;
-          return document.addEventListener("scroll", Lf, !0), window.addEventListener("resize", ef), () => {
-            ff(), If();
-            for (const ff of aI) window.removeEventListener(ff, tf, !0);
-            document.removeEventListener("scroll", Lf, !0), document.removeEventListener("focusout", bf, !0), window.removeEventListener("resize", ef), EI.targets.disconnect()
+            invalidate: rx,
+            onScroll: vx
+          } = rH.targets;
+          return document.addEventListener("scroll", vx, !0), window.addEventListener("resize", rx), () => {
+            xx(), Hx();
+            for (const xx of vH) window.removeEventListener(xx, Ex, !0);
+            document.removeEventListener("scroll", vx, !0), document.removeEventListener("focusout", Kx, !0), window.removeEventListener("resize", rx), rH.targets.disconnect()
           }
-        })()), []), (0, vf.jsxs)(vf.Fragment, {
-          children: [(0, vf.jsx)(xf, {
-            placer: EI.ring,
+        })()), []), (0, Ux.jsxs)(Ux.Fragment, {
+          children: [(0, Ux.jsx)(ex, {
+            placer: rH.ring,
             className: "InventorySlotCursorRing"
-          }), If.showing && !tf && (0, vf.jsx)("div", {
+          }), Hx.showing && !Ex && (0, Ux.jsx)("div", {
             className: "InventorySlotCursorHints SmallTextBold",
-            children: Ff(If).map((tf => {
+            children: zx(Hx).map((Ex => {
               let {
-                actions: bf,
-                labelKey: ef
-              } = tf;
-              return (0, vf.jsxs)("div", {
+                actions: Kx,
+                labelKey: rx
+              } = Ex;
+              return (0, Ux.jsxs)("div", {
                 className: "InventorySlotCursorHint",
-                children: [bf.map((ff => (0, vf.jsx)(Ke, {
-                  glyph: (0, sf.h)(ff)
-                }, ff))), (0, vf.jsx)("span", {
-                  children: ff(`controller:${ef}`)
-                }), "inventoryDrop" === ef && If.dropStackHold && (0, vf.jsx)(Ye, {
-                  hold: If.dropStackHold
+                children: [Kx.map((xx => (0, Ux.jsx)(Pr, {
+                  glyph: (0, Tx.j)(xx)
+                }, xx))), (0, Ux.jsx)("span", {
+                  children: xx(`controller:${rx}`)
+                }), "inventoryDrop" === rx && Hx.dropStackHold && (0, Ux.jsx)(Sr, {
+                  hold: Hx.dropStackHold
                 })]
-              }, ef)
+              }, rx)
             }))
           })]
         })
       },
-      Me = [{
+      gr = [{
         command: "close",
         action: "keyboardClose",
         repeats: !1
@@ -3355,35 +3391,35 @@ export const modules = {
         action: "keyboardChannel",
         repeats: !1
       }],
-      We = ff => Array.from(ff).map((ff => ({
+      Vr = xx => Array.from(xx).map((xx => ({
         type: "char",
-        char: ff,
+        char: xx,
         width: 1
       }))),
-      qe = function(ff) {
+      Ir = function(xx) {
         return {
           type: "command",
-          command: ff,
+          command: xx,
           width: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1
         }
       },
-      ge = [qe("page", 2), qe("otherPage"), qe("caretLeft"), qe("space", 3), qe("caretRight"), qe("close", 1.5), qe("submit", 1.5)],
-      pe = [qe("page", 2), qe("otherPage"), qe("caretLeft"), qe("space", 2), qe("caretRight"), qe("newline"), qe("close", 1.5), qe("submit", 1.5)],
-      Fe = [
-        [...We("1234567890"), qe("backspace")], We("qwertyuiop/"), We("asdfghjkl'?"), [qe("shift", 2), ...We("zxcvbnm,.")]
+      lr = [Ir("page", 2), Ir("otherPage"), Ir("caretLeft"), Ir("space", 3), Ir("caretRight"), Ir("close", 1.5), Ir("submit", 1.5)],
+      yr = [Ir("page", 2), Ir("otherPage"), Ir("caretLeft"), Ir("space", 2), Ir("caretRight"), Ir("newline"), Ir("close", 1.5), Ir("submit", 1.5)],
+      Ur = [
+        [...Vr("1234567890"), Ir("backspace")], Vr("qwertyuiop/"), Vr("asdfghjkl'?"), [Ir("shift", 2), ...Vr("zxcvbnm,.")]
       ],
-      He = [
-        [...We("1234567890"), qe("backspace")], We("!@#$%^&*()/"), We('-_=+[]{};:"'), We("~`|\\<>'\u20ac\xa3,.")
+      kr = [
+        [...Vr("1234567890"), Ir("backspace")], Vr("!@#$%^&*()/"), Vr('-_=+[]{};:"'), Vr("~`|\\<>'\u20ac\xa3,.")
       ],
-      fL = {
-        letters: Fe,
+      Mr = {
+        letters: Ur,
         accents: [
-          [...We("1234567890"), qe("backspace")], We("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), We("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [qe("shift", 2), ...We("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
+          [...Vr("1234567890"), Ir("backspace")], Vr("\xe1\xe9\xed\xf3\xfa\xe0\xe8\xec\xf2\xf9\xf1"), Vr("\xe2\xea\xee\xf4\xfb\xe4\xeb\xef\xf6\xfc\xe7"), [Ir("shift", 2), ...Vr("\xe3\xf5\xdf\u0153\u011f\u015f\u0131\xbf\xa1")]
         ],
-        symbols: He
+        symbols: kr
       },
-      tL = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
-      IL = (ff, tf) => "letters" === ff ? tf ? {
+      Jr = new Set(["de", "es", "fr", "it", "nl", "pt", "pt-BR", "tr", "vi"]),
+      er = (xx, Ex) => "letters" === xx ? Ex ? {
         page: "accents",
         otherPage: "symbols"
       } : {
@@ -3391,57 +3427,57 @@ export const modules = {
         otherPage: "accents"
       } : {
         page: "letters",
-        otherPage: "accents" === ff ? "symbols" : "accents"
+        otherPage: "accents" === xx ? "symbols" : "accents"
       },
-      bL = function(ff, tf) {
-        const If = ((ff, tf) => [...fL[ff], tf ? pe : ge])(ff, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
-        if (0 === tf) return If;
-        const bf = Math.min(2, eL(If[0]) / tf);
+      mr = function(xx, Ex) {
+        const Hx = ((xx, Ex) => [...Mr[xx], Ex ? yr : lr])(xx, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]);
+        if (0 === Ex) return Hx;
+        const Kx = Math.min(2, Lr(Hx[0]) / Ex);
         return [Array.from({
-          length: tf
-        }, ((ff, tf) => ({
+          length: Ex
+        }, ((xx, Ex) => ({
           type: "phrase",
-          phraseIndex: tf,
-          width: bf
-        }))), ...If]
+          phraseIndex: Ex,
+          width: Kx
+        }))), ...Hx]
       },
-      eL = ff => ff.reduce(((ff, tf) => ff + tf.width), 0),
-      LL = ff => Math.max(...ff.map(eL)),
-      nL = (ff, tf) => {
-        const If = ff[tf.row];
-        let bf = (LL(ff) - eL(If)) / 2;
-        for (let ef = 0; ef < tf.col; ef++) bf += If[ef].width;
-        return bf + If[tf.col].width / 2
+      Lr = xx => xx.reduce(((xx, Ex) => xx + Ex.width), 0),
+      Or = xx => Math.max(...xx.map(Lr)),
+      Wr = (xx, Ex) => {
+        const Hx = xx[Ex.row];
+        let Kx = (Or(xx) - Lr(Hx)) / 2;
+        for (let rx = 0; rx < Ex.col; rx++) Kx += Hx[rx].width;
+        return Kx + Hx[Ex.col].width / 2
       },
-      EL = (ff, tf, If) => {
-        let bf = 0,
-          ef = 1 / 0;
-        for (let Lf = 0; Lf < ff[tf].length; Lf++) {
-          const nf = Math.abs(nL(ff, {
-            row: tf,
-            col: Lf
-          }) - If);
-          nf < ef - 1e-9 && (bf = Lf, ef = nf)
+      ir = (xx, Ex, Hx) => {
+        let Kx = 0,
+          rx = 1 / 0;
+        for (let vx = 0; vx < xx[Ex].length; vx++) {
+          const Bx = Math.abs(Wr(xx, {
+            row: Ex,
+            col: vx
+          }) - Hx);
+          Bx < rx - 1e-9 && (Kx = vx, rx = Bx)
         }
-        return bf
+        return Kx
       },
-      aL = (ff, tf) => {
-        const If = Math.max(0, Math.min(ff.length - 1, tf.row));
+      zr = (xx, Ex) => {
+        const Hx = Math.max(0, Math.min(xx.length - 1, Ex.row));
         return {
-          row: If,
-          col: Math.max(0, Math.min(ff[If].length - 1, tf.col))
+          row: Hx,
+          col: Math.max(0, Math.min(xx[Hx].length - 1, Ex.col))
         }
       },
-      dL = (ff, tf, If) => "once" === ff && tf - If <= 400 ? "caps" : "off" === ff ? "once" : "off",
-      cL = (ff, tf) => "once" === ff && (ff => ff.toLowerCase() !== ff.toUpperCase())(tf) ? "off" : ff,
-      sL = (ff, tf, If) => {
-        if ("symbols" === tf || "off" === If) return ff;
-        const bf = ff.toUpperCase();
-        return 1 === bf.length ? bf : ff
+      Nr = (xx, Ex, Hx) => "once" === xx && Ex - Hx <= 400 ? "caps" : "off" === xx ? "once" : "off",
+      Cr = (xx, Ex) => "once" === xx && (xx => xx.toLowerCase() !== xx.toUpperCase())(Ex) ? "off" : xx,
+      sr = (xx, Ex, Hx) => {
+        if ("symbols" === Ex || "off" === Hx) return xx;
+        const Kx = xx.toUpperCase();
+        return 1 === Kx.length ? Kx : xx
       };
-    var DL = If(11146),
-      zL = If(11276);
-    const uL = {
+    var xv = Hx(11303),
+      Ev = Hx(11460);
+    const Hv = {
         visible: !1,
         target: null,
         kind: null,
@@ -3456,77 +3492,77 @@ export const modules = {
         placement: "bottom",
         maxHeightPx: 0
       },
-      XL = ["bs", "nameTag"],
-      oL = ff => {
-        const tf = ff.target instanceof HTMLTextAreaElement && !XL.includes(ff.kind);
-        return bL(ff.page, "chat" === ff.kind ? zL.f.length : 0, tf)
+      Kv = ["iB", "nameTag"],
+      rv = xx => {
+        const Ex = xx.target instanceof HTMLTextAreaElement && !Kv.includes(xx.kind);
+        return mr(xx.page, "chat" === xx.kind ? Ev.d.length : 0, Ex)
       },
-      CL = ff => {
-        const tf = ff.getBoundingClientRect(),
-          If = window.innerHeight,
-          bf = tf.top + tf.height / 2 < If / 2 ? "bottom" : "top",
-          ef = "bottom" === bf ? If - tf.bottom - 6 : tf.top - 6;
+      vv = xx => {
+        const Ex = xx.getBoundingClientRect(),
+          Hx = window.innerHeight,
+          Kx = Ex.top + Ex.height / 2 < Hx / 2 ? "bottom" : "top",
+          rx = "bottom" === Kx ? Hx - Ex.bottom - 6 : Ex.top - 6;
         return {
-          placement: bf,
-          maxHeightPx: Math.min(.46 * If, Math.max(.3 * If, ef))
+          placement: Kx,
+          maxHeightPx: Math.min(.46 * Hx, Math.max(.3 * Hx, rx))
         }
       },
-      wL = ff => {
-        (0, AI.i)(ff) ? (0, AI.b)().close(): (Ie.noteChosenStop(ff), ff.blur())
+      Bv = xx => {
+        (0, nH.h)(xx) ? (0, nH.d)().close(): (eK.noteChosenStop(xx), xx.blur())
       };
-    class UL {
-      constructor(ff) {
-        this.host = ff, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
+    class ov {
+      constructor(xx) {
+        this.host = xx, this.lastShiftPressMs = -1 / 0, this.phraseTexts = [], this.phrasesFill = !1
       }
-      setPhraseRow(ff, tf) {
-        this.phraseTexts = ff, this.phrasesFill = tf
+      setPhraseRow(xx, Ex) {
+        this.phraseTexts = xx, this.phrasesFill = Ex
       }
-      pressKey(ff) {
-        const tf = this.host.getState(),
-          If = oL(tf),
-          bf = If[ff.row][ff.col];
+      pressKey(xx) {
+        const Ex = this.host.getState(),
+          Hx = rv(Ex),
+          Kx = Hx[xx.row][xx.col];
         this.host.setState({
-          ...tf,
-          focus: ff,
-          preferredX: nL(If, ff)
-        }), "char" === bf.type ? this.typeChar(bf.char) : "command" === bf.type ? this.runCommand(bf.command) : this.sendPhrase(bf.phraseIndex)
+          ...Ex,
+          focus: xx,
+          preferredX: Wr(Hx, xx)
+        }), "char" === Kx.type ? this.typeChar(Kx.char) : "command" === Kx.type ? this.runCommand(Kx.command) : this.sendPhrase(Kx.phraseIndex)
       }
-      runCommand(ff) {
-        const tf = this.host.getState();
-        switch (ff) {
+      runCommand(xx) {
+        const Ex = this.host.getState();
+        switch (xx) {
           case "backspace":
-            (0, gf.e)(tf.target);
+            (0, Wx.d)(Ex.target);
             break;
           case "space":
-            (0, gf.i)(tf.target, " ");
+            (0, Wx.g)(Ex.target, " ");
             break;
           case "newline":
-            (0, gf.i)(tf.target, "\n");
+            (0, Wx.g)(Ex.target, "\n");
             break;
           case "caretLeft":
-            (0, gf.k)(tf.target, -1);
+            (0, Wx.n)(Ex.target, -1);
             break;
           case "caretRight":
-            (0, gf.k)(tf.target, 1);
+            (0, Wx.n)(Ex.target, 1);
             break;
           case "shift": {
-            const ff = performance.now();
+            const xx = performance.now();
             this.host.setState({
-              ...tf,
-              shift: dL(tf.shift, ff, this.lastShiftPressMs)
-            }), this.lastShiftPressMs = ff;
+              ...Ex,
+              shift: Nr(Ex.shift, xx, this.lastShiftPressMs)
+            }), this.lastShiftPressMs = xx;
             break
           }
           case "page":
           case "otherPage": {
-            const If = IL(tf.page, tf.accentsFirst)[ff];
+            const Hx = er(Ex.page, Ex.accentsFirst)[xx];
             this.host.setState({
-              ...tf,
-              page: If,
-              focus: aL(oL({
-                ...tf,
-                page: If
-              }), tf.focus)
+              ...Ex,
+              page: Hx,
+              focus: zr(rv({
+                ...Ex,
+                page: Hx
+              }), Ex.focus)
             });
             break
           }
@@ -3537,738 +3573,745 @@ export const modules = {
             this.close();
             break;
           case "channel":
-            (0, AI.i)(tf.target) && (0, AI.b)().selectNextChannel()
+            (0, nH.h)(Ex.target) && (0, nH.d)().selectNextChannel()
         }
       }
       submit() {
-        var ff, tf;
+        var xx, Ex;
         const {
-          target: If
+          target: Hx
         } = this.host.getState();
-        this.host.hide(), (0, AI.i)(If) ? (0, AI.b)().submit() : (Ie.noteChosenStop(If), null === (ff = (tf = (0, AI.f)(If)).submit) || void 0 === ff || ff.call(tf), document.activeElement === If && If.blur())
+        this.host.hide(), (0, nH.h)(Hx) ? (0, nH.d)().submit() : (eK.noteChosenStop(Hx), null === (xx = (Ex = (0, nH.f)(Hx)).submit) || void 0 === xx || xx.call(Ex), document.activeElement === Hx && Hx.blur())
       }
       close() {
         const {
-          target: ff
+          target: xx
         } = this.host.getState();
-        this.host.hide(), wL(ff)
+        this.host.hide(), Bv(xx)
       }
-      typeChar(ff) {
+      typeChar(xx) {
         const {
-          target: tf,
-          page: If,
-          shift: bf
+          target: Ex,
+          page: Hx,
+          shift: Kx
         } = this.host.getState();
-        (0, gf.i)(tf, sL(ff, If, bf)), this.host.setState({
+        (0, Wx.g)(Ex, sr(xx, Hx, Kx)), this.host.setState({
           ...this.host.getState(),
-          shift: cL(bf, ff)
+          shift: Cr(Kx, xx)
         })
       }
-      sendPhrase(ff) {
+      sendPhrase(xx) {
         if (this.phrasesFill) {
           const {
-            target: tf
-          } = this.host.getState(), If = this.phraseTexts[ff];
-          If && (tf.setSelectionRange(0, tf.value.length), (0, gf.i)(tf, If))
-        } else zL.h.claim(performance.now()) && (this.host.hide(), (0, AI.b)().sendLine(this.phraseTexts[ff]))
+            target: Ex
+          } = this.host.getState(), Hx = this.phraseTexts[xx];
+          Hx && (Ex.setSelectionRange(0, Ex.value.length), (0, Wx.g)(Ex, Hx))
+        } else Ev.g.claim(performance.now()) && (this.host.hide(), (0, nH.d)().sendLine(this.phraseTexts[xx]))
       }
     }
-    var JL = If(11169);
-    const rL = {
+    var fv = Hx(11324);
+    const cv = {
         initialDelayMs: 380,
         intervalMs: 85
       },
-      TL = {
+      Tv = {
         initialDelayMs: 400,
         intervalMs: 55
       };
-    class OL {
-      constructor(ff, tf) {
-        this.host = ff, this.editor = tf, this.lastDirection = null, this.navRepeat = new Xf.b((0, of.c)(rL)), this.commandRepeats = new Map(Me.filter((ff => {
+    class pv {
+      constructor(xx, Ex) {
+        this.host = xx, this.editor = Ex, this.lastDirection = null, this.navRepeat = new Zx.c((0, jx.e)(cv)), this.commandRepeats = new Map(gr.filter((xx => {
           let {
-            repeats: tf
-          } = ff;
-          return tf
-        })).map((ff => {
+            repeats: Ex
+          } = xx;
+          return Ex
+        })).map((xx => {
           let {
-            command: tf
-          } = ff;
-          return [tf, (0, of.c)(TL)]
+            command: Ex
+          } = xx;
+          return [Ex, (0, jx.e)(Tv)]
         })))
       }
       reset() {
         this.navRepeat.reset();
-        for (const ff of this.commandRepeats.values()) ff.reset()
+        for (const xx of this.commandRepeats.values()) xx.reset()
       }
-      onVisibleFrame(ff) {
-        const tf = performance.now();
+      onVisibleFrame(xx) {
+        const Ex = performance.now();
         for (const {
-            command: ef,
-            action: Lf
+            command: rx,
+            action: vx
           }
-          of Me) {
-          const If = (0, sf.h)(Lf),
-            bf = this.commandRepeats.get(ef);
-          if ((bf ? bf.update(ff.isHeld(If), tf) : ff.wasPressed(If)) && (this.editor.runCommand(ef), !this.host.getState().visible)) return
+          of gr) {
+          const Hx = (0, Tx.j)(vx),
+            Kx = this.commandRepeats.get(rx);
+          if ((Kx ? Kx.update(xx.isHeld(Hx), Ex) : xx.wasPressed(Hx)) && (this.editor.runCommand(rx), !this.host.getState().visible)) return
         }
-        if (ff.wasPressed((0, sf.h)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
-        const If = this.readNavDirection(ff);
-        this.lastDirection = If;
-        const bf = this.navRepeat.update(If, tf);
-        bf && this.navigate(bf)
+        if (xx.wasPressed((0, Tx.j)("keyboardType")) && (this.editor.pressKey(this.host.getState().focus), !this.host.getState().visible)) return;
+        const Hx = this.readNavDirection(xx);
+        this.lastDirection = Hx;
+        const Kx = this.navRepeat.update(Hx, Ex);
+        Kx && this.navigate(Kx)
       }
-      onHiddenFrame(ff, tf) {
-        var If;
-        if (ff.wasPressed((0, sf.h)("keyboardClose"))) return void wL(tf);
-        const bf = (0, sf.h)("keyboardType");
-        if (ff.wasPressed(bf)) return Df.c.consumeButton(bf), void this.host.open(tf);
-        const ef = this.readNavDirection(ff),
-          Lf = null !== ef && ef !== this.lastDirection;
-        if (this.lastDirection = ef, !Lf || (0, AI.i)(tf)) return;
-        const nf = (null === (If = zb()) || void 0 === If ? void 0 : If.root.contains(tf)) || null !== tf.closest(".EntireInventoryWrapper");
-        wL(tf), nf && Df.c.handOffHeldInput()
+      onHiddenFrame(xx, Ex) {
+        var Hx;
+        if (xx.wasPressed((0, Tx.j)("keyboardClose"))) return void Bv(Ex);
+        const Kx = (0, Tx.j)("keyboardType");
+        if (xx.wasPressed(Kx)) return px.e.consumeButton(Kx), void this.host.open(Ex);
+        const rx = this.readNavDirection(xx),
+          vx = null !== rx && rx !== this.lastDirection;
+        if (this.lastDirection = rx, !vx || (0, nH.h)(Ex)) return;
+        const Bx = (null === (Hx = (0, HK.f)()) || void 0 === Hx ? void 0 : Hx.root.contains(Ex)) || null !== Ex.closest(".EntireInventoryWrapper");
+        Bv(Ex), Bx && px.e.handOffHeldInput()
       }
-      navigate(ff) {
-        const tf = this.host.getState();
-        if ("Up" === ff && 0 === tf.focus.row && "chat" === tf.kind) return (0, AI.b)().stepHistory(), void this.host.setState({
-          ...tf
+      navigate(xx) {
+        const Ex = this.host.getState();
+        if ("Up" === xx && 0 === Ex.focus.row && "chat" === Ex.kind) return (0, nH.d)().stepHistory(), void this.host.setState({
+          ...Ex
         });
-        const If = ((ff, tf, If, bf) => {
-          if ("Left" === If || "Right" === If) {
-            const bf = ff[tf.row].length,
-              ef = (tf.col + ("Right" === If ? 1 : -1) + bf) % bf,
-              Lf = {
-                row: tf.row,
-                col: ef
+        const Hx = ((xx, Ex, Hx, Kx) => {
+          if ("Left" === Hx || "Right" === Hx) {
+            const Kx = xx[Ex.row].length,
+              rx = (Ex.col + ("Right" === Hx ? 1 : -1) + Kx) % Kx,
+              vx = {
+                row: Ex.row,
+                col: rx
               };
             return {
-              pos: Lf,
-              preferredX: nL(ff, Lf)
+              pos: vx,
+              preferredX: Wr(xx, vx)
             }
           }
-          const ef = (tf.row + ("Down" === If ? 1 : -1) + ff.length) % ff.length;
+          const rx = (Ex.row + ("Down" === Hx ? 1 : -1) + xx.length) % xx.length;
           return {
             pos: {
-              row: ef,
-              col: EL(ff, ef, bf)
+              row: rx,
+              col: ir(xx, rx, Kx)
             },
-            preferredX: bf
+            preferredX: Kx
           }
-        })(oL(tf), tf.focus, ff, tf.preferredX);
+        })(rv(Ex), Ex.focus, xx, Ex.preferredX);
         this.host.setState({
-          ...tf,
-          focus: If.pos,
-          preferredX: If.preferredX
+          ...Ex,
+          focus: Hx.pos,
+          preferredX: Hx.preferredX
         })
       }
-      readNavDirection(ff) {
-        for (const tf of Xf.F)
-          if (ff.isHeld(tf)) return tf;
-        return (0, Xf.ob)((0, Xf.j)(ff.leftStick, (0, zf.g)().moveDeadzone))
+      readNavDirection(xx) {
+        for (const Ex of Zx.x)
+          if (xx.isHeld(Ex)) return Ex;
+        return (0, Zx.ib)((0, Zx.k)(xx.leftStick, (0, hx.g)().moveDeadzone))
       }
     }
-    const kL = ["Up", "Down", "Left", "Right"],
-      KL = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
-    const lL = new class {
+    const hv = ["Up", "Down", "Left", "Right"],
+      Pv = new Set(["CapsLock", "Control", "Fn", "FnLock", "Hyper", "NumLock", "ScrollLock", "Shift", "Super"]);
+    const Zv = new class {
       constructor() {
-        this.state = uL, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new UL(this), this.padInput = new OL(this, this.editor)
+        this.state = Hv, this.listeners = new Set, this.ownedField = null, this.pendingChatInput = null, this.pendingChatTimeout = 0, this.savedInputMode = null, this.editor = new ov(this), this.padInput = new pv(this, this.editor)
       }
       getState() {
         return this.state
       }
-      setState(ff) {
-        const tf = ff.visible !== this.state.visible;
-        this.state = ff;
-        for (const If of this.listeners) If();
-        tf && df.f.Os(JL.d, ff.visible)
+      setState(xx) {
+        const Ex = xx.visible !== this.state.visible;
+        this.state = xx;
+        for (const Hx of this.listeners) Hx();
+        Ex && cx.l.ap(fv.e, xx.visible)
       }
-      subscribe(ff) {
-        return this.listeners.add(ff), () => {
-          this.listeners.delete(ff)
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
         }
       }
       install() {
-        const ff = Df.c.register({
+        const xx = px.e.register({
             name: "keyboard",
-            isActive: () => this.state.visible || (0, gf.j)(document.activeElement),
-            onFrame: ff => {
-              this.onFrame(ff)
+            isActive: () => this.state.visible || (0, Wx.k)(document.activeElement),
+            onFrame: xx => {
+              this.onFrame(xx)
             },
             onDeactivate: () => {
               this.padInput.reset()
             },
-            wakePressActs: ff => kL.includes(ff) || !this.state.visible && ff === (0, sf.h)("keyboardType")
+            wakePressActs: xx => hv.includes(xx) || !this.state.visible && xx === (0, Tx.j)("keyboardType")
           }),
-          tf = ff => {
-            const tf = ff.target;
-            (0, gf.j)(tf) && (tf === this.pendingChatInput || (0, uf.j)() ? this.open(tf) : this.state.visible && tf !== this.state.target && (this.ownedField = null, this.hide()))
+          Ex = xx => {
+            const Ex = xx.target;
+            (0, Wx.k)(Ex) && (Ex === this.pendingChatInput || (0, Px.l)() ? this.open(Ex) : this.state.visible && Ex !== this.state.target && (this.ownedField = null, this.hide()))
           },
-          If = () => {
+          Hx = () => {
             setTimeout((() => {
               this.releaseLostField()
             }), 0)
           },
-          bf = ff => {
-            ff.isTrusted && this.state.visible && (ff => !ff.repeat && !KL.has(ff.key) && !(0, DL.c)(ff.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(ff.key))(ff) && this.hide()
+          Kx = xx => {
+            xx.isTrusted && this.state.visible && (xx => !xx.repeat && !Pv.has(xx.key) && !(0, xv.c)(xx.key) && !/^(Audio|Media|Browser|Launch|Gamepad)/.test(xx.key))(xx) && this.hide()
           },
-          ef = () => {
+          rx = () => {
             this.state.visible && this.setState({
               ...this.state,
-              ...CL(this.state.target)
+              ...vv(this.state.target)
             })
           };
-        document.addEventListener("focusin", tf, !0), document.addEventListener("focusout", If, !0), window.addEventListener("keydown", bf, !0), window.addEventListener("resize", ef);
-        const Lf = df.f.subscribe(je.c, (() => {
+        document.addEventListener("focusin", Ex, !0), document.addEventListener("focusout", Hx, !0), window.addEventListener("keydown", Kx, !0), window.addEventListener("resize", rx);
+        const vx = cx.l.subscribe(ar.d, (() => {
             this.openChat()
           })),
-          nf = df.f.subscribe(JL.f, (ff => {
-            this.openForField(ff)
+          Bx = cx.l.subscribe(fv.h, (xx => {
+            this.openForField(xx)
           }));
         return () => {
-          ff(), document.removeEventListener("focusin", tf, !0), document.removeEventListener("focusout", If, !0), window.removeEventListener("keydown", bf, !0), window.removeEventListener("resize", ef), df.f.unsubscribe(Lf), df.f.unsubscribe(nf), this.clearPendingChat(), this.hide(), this.ownedField = null
+          xx(), document.removeEventListener("focusin", Ex, !0), document.removeEventListener("focusout", Hx, !0), window.removeEventListener("keydown", Kx, !0), window.removeEventListener("resize", rx), cx.l.unsubscribe(vx), cx.l.unsubscribe(Bx), this.clearPendingChat(), this.hide(), this.ownedField = null
         }
       }
       openChat() {
-        const ff = (0, AI.b)();
-        ff ? document.activeElement !== ff.input ? (this.clearPendingChat(), this.pendingChatInput = ff.input, this.pendingChatTimeout = window.setTimeout((() => {
+        const xx = (0, nH.d)();
+        xx ? document.activeElement !== xx.input ? (this.clearPendingChat(), this.pendingChatInput = xx.input, this.pendingChatTimeout = window.setTimeout((() => {
           this.pendingChatInput = null
-        }), 250), ff.open()) : this.open(ff.input) : console.warn("controllerOpenChat with no chat mounted")
+        }), 250), xx.open()) : this.open(xx.input) : console.warn("controllerOpenChat with no chat mounted")
       }
-      openForField(ff) {
-        (0, gf.j)(ff) ? (document.activeElement !== ff && ff.focus(), document.activeElement === ff && this.open(ff)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", ff)
+      openForField(xx) {
+        (0, Wx.k)(xx) ? (document.activeElement !== xx && xx.focus(), document.activeElement === xx && this.open(xx)) : console.warn("controllerOpenKeyboard needs an editable input or textarea", xx)
       }
-      open(ff) {
-        var tf;
-        if (this.clearPendingChat(), this.ownedField = ff, this.state.visible && this.state.target === ff) return;
-        this.restoreInputMode(), (0, gf.o)(ff), this.savedInputMode = ff.getAttribute("inputmode"), ff.setAttribute("inputmode", "none");
-        const If = {
-          ...uL,
+      open(xx) {
+        var Ex;
+        if (this.clearPendingChat(), this.ownedField = xx, this.state.visible && this.state.target === xx) return;
+        this.restoreInputMode(), (0, Wx.p)(xx), this.savedInputMode = xx.getAttribute("inputmode"), xx.setAttribute("inputmode", "none");
+        const Hx = {
+          ...Hv,
           visible: !0,
-          target: ff,
-          kind: (0, AI.i)(ff) ? "chat" : null !== (tf = (0, AI.f)(ff).kind) && void 0 !== tf ? tf : null,
-          accentsFirst: (bf = Je.f.get().getCurrentLanguageCode(), tL.has(bf)),
-          ...CL(ff)
+          target: xx,
+          kind: (0, nH.h)(xx) ? "chat" : null !== (Ex = (0, nH.f)(xx).kind) && void 0 !== Ex ? Ex : null,
+          accentsFirst: (Kx = fr.c.get().getCurrentLanguageCode(), Jr.has(Kx)),
+          ...vv(xx)
         };
-        var bf;
-        const ef = oL(If),
-          Lf = ((ff, tf) => {
-            for (let If = 0; If < ff.length; If++) {
-              const bf = ff[If].findIndex((ff => "char" === ff.type && ff.char === tf));
-              if (-1 !== bf) return {
-                row: If,
-                col: bf
+        var Kx;
+        const rx = rv(Hx),
+          vx = ((xx, Ex) => {
+            for (let Hx = 0; Hx < xx.length; Hx++) {
+              const Kx = xx[Hx].findIndex((xx => "char" === xx.type && xx.char === Ex));
+              if (-1 !== Kx) return {
+                row: Hx,
+                col: Kx
               }
             }
             return null
-          })(ef, "q");
+          })(rx, "q");
         this.padInput.reset(), this.setState({
-          ...If,
-          focus: Lf,
-          preferredX: nL(ef, Lf)
+          ...Hx,
+          focus: vx,
+          preferredX: Wr(rx, vx)
         })
       }
       hide() {
-        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(uL))
+        this.state.visible && (this.restoreInputMode(), this.padInput.reset(), this.setState(Hv))
       }
-      onFrame(ff) {
+      onFrame(xx) {
         if (this.releaseLostField()) return;
-        const tf = document.activeElement;
-        this.state.visible ? this.padInput.onVisibleFrame(ff) : (0, gf.j)(tf) && this.padInput.onHiddenFrame(ff, tf)
+        const Ex = document.activeElement;
+        this.state.visible ? this.padInput.onVisibleFrame(xx) : (0, Wx.k)(Ex) && this.padInput.onHiddenFrame(xx, Ex)
       }
       releaseLostField() {
-        const ff = this.ownedField;
-        return !(null === ff || ff.isConnected && document.activeElement === ff) && (this.ownedField = null, this.hide(), !0)
+        const xx = this.ownedField;
+        return !(null === xx || xx.isConnected && document.activeElement === xx) && (this.ownedField = null, this.hide(), !0)
       }
       clearPendingChat() {
         window.clearTimeout(this.pendingChatTimeout), this.pendingChatInput = null
       }
       restoreInputMode() {
         const {
-          target: ff
+          target: xx
         } = this.state;
-        ff && (null === this.savedInputMode ? ff.removeAttribute("inputmode") : ff.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
+        xx && (null === this.savedInputMode ? xx.removeAttribute("inputmode") : xx.setAttribute("inputmode", this.savedInputMode), this.savedInputMode = null)
       }
     };
-    var BL = If(11282),
-      QL = If(5053);
-    const YL = new Map(Me.map((ff => {
+    var jv = Hx(11464),
+      Yv = Hx(5161),
+      Sv = Hx(1475);
+    const dv = new Map(gr.map((xx => {
         let {
-          command: tf,
-          action: If
-        } = ff;
-        return [tf, If]
+          command: Ex,
+          action: Hx
+        } = xx;
+        return [Ex, Hx]
       }))),
-      AL = {
+      Gv = {
         letters: "ABC",
         accents: "\xe0\xe9",
         symbols: "&123"
       },
-      SL = {
+      uv = {
         chat: "controller:keyboardTargetChat",
         sign: "controller:keyboardTargetSign",
         nameTag: "controller:keyboardTargetNameTag",
         book: "controller:keyboardTargetBook",
-        bs: "controller:keyboardTargetBookTitle"
+        iB: "controller:keyboardTargetBookTitle"
       },
-      VL = ff => {
-        const tf = (() => {
-          const [, ff] = (0, yf.useReducer)((ff => ff + 1), 0);
-          return ff
+      av = xx => {
+        const Ex = (() => {
+          const [, xx] = (0, Ix.useReducer)((xx => xx + 1), 0);
+          return xx
         })();
-        (0, yf.useEffect)((() => {
-          if (!ff) return;
-          const If = ["input", "select", "selectionchange", "keyup", "pointerup"];
-          for (const ef of If) ff.addEventListener(ef, tf);
-          document.addEventListener("selectionchange", tf);
-          const bf = new MutationObserver(tf);
-          return bf.observe(ff, {
+        (0, Ix.useEffect)((() => {
+          if (!xx) return;
+          const Hx = ["input", "select", "selectionchange", "keyup", "pointerup"];
+          for (const rx of Hx) xx.addEventListener(rx, Ex);
+          document.addEventListener("selectionchange", Ex);
+          const Kx = new MutationObserver(Ex);
+          return Kx.observe(xx, {
             attributeFilter: ["placeholder"]
           }), () => {
-            bf.disconnect();
-            for (const bf of If) ff.removeEventListener(bf, tf);
-            document.removeEventListener("selectionchange", tf)
+            Kx.disconnect();
+            for (const Kx of Hx) xx.removeEventListener(Kx, Ex);
+            document.removeEventListener("selectionchange", Ex)
           }
-        }), [ff, tf])
+        }), [xx, Ex])
       },
-      jL = ff => {
-        ff.preventDefault()
+      Rv = xx => {
+        xx.preventDefault()
       },
-      RL = ff => {
-        "mouse" !== ff.pointerType && ff.preventDefault()
+      tv = xx => {
+        "mouse" !== xx.pointerType && xx.preventDefault()
       },
-      PL = () => {
-        var ff;
+      Av = () => {
+        var xx;
         const {
-          t: tf
-        } = (0, ef.B)(), If = (() => {
-          const [ff, tf] = (0, yf.useState)(lL.getState());
-          return (0, yf.useEffect)((() => lL.subscribe((() => {
-            tf(lL.getState())
-          }))), []), ff
-        })(), bf = (0, uf.y)(), Lf = (0, yf.useRef)(null);
-        (0, zf.q)(), (0, uf.B)(), (0, yf.useEffect)((() => {
-          const ff = lL.install(),
-            tf = null;
+          t: Ex
+        } = (0, rx.J)(), Hx = (() => {
+          const [xx, Ex] = (0, Ix.useState)(Zv.getState());
+          return (0, Ix.useEffect)((() => Zv.subscribe((() => {
+            Ex(Zv.getState())
+          }))), []), xx
+        })(), Kx = (0, Px.x)(), vx = (0, Ix.useRef)(null);
+        (0, hx.m)(), (0, Px.z)(), (0, Ix.useEffect)((() => {
+          const xx = Zv.install(),
+            Ex = null;
           return () => {
-            ff(), null === tf || void 0 === tf || tf()
+            xx(), null === Ex || void 0 === Ex || Ex()
           }
         }), []);
-        const nf = (0, BL.q)(),
-          Ef = If.visible && "chat" === If.kind ? If.target : null;
-        VL(Ef);
-        const af = null !== (ff = null === Ef || void 0 === Ef ? void 0 : Ef.value) && void 0 !== ff ? ff : "",
-          df = (0, zL.b)(af, af.startsWith("/") ? (0, QL.e)() : [], zL.f.length),
-          Df = af.startsWith("/"),
-          Xf = Df ? zL.f.map(((ff, tf) => {
-            var If;
-            return null !== (If = df[tf]) && void 0 !== If ? If : ""
-          })) : nf;
-        if ((0, yf.useEffect)((() => {
-            lL.editor.setPhraseRow(Xf, Df)
-          })), (0, yf.useEffect)((() => {
-            const ff = Lf.current;
-            if (ff) return ff.addEventListener("touchstart", jL, {
+        const Bx = (0, jv.u)(),
+          ox = Hx.visible && "chat" === Hx.kind ? Hx.target : null;
+        av(ox);
+        const fx = null !== (xx = null === ox || void 0 === ox ? void 0 : ox.value) && void 0 !== xx ? xx : "",
+          cx = (0, Ev.c)(fx, fx.startsWith("/") ? (0, Yv.d)() : [], Ev.d.length),
+          px = fx.startsWith("/"),
+          Zx = px ? Ev.d.map(((xx, Ex) => {
+            var Hx;
+            return null !== (Hx = cx[Ex]) && void 0 !== Hx ? Hx : ""
+          })) : Bx;
+        if ((0, Ix.useEffect)((() => {
+            Zv.editor.setPhraseRow(Zx, px)
+          })), (0, Ix.useEffect)((() => {
+            const xx = vx.current;
+            if (xx) return xx.addEventListener("touchstart", Rv, {
               passive: !1
             }), () => {
-              ff.removeEventListener("touchstart", jL)
+              xx.removeEventListener("touchstart", Rv)
             }
-          }), [If.visible]), !If.visible) return null;
-        const of = oL(If), Cf = LL(of), wf = ff => "char" === ff.type ? sL(ff.char, If.page, If.shift) : "phrase" === ff.type ? Xf[ff.phraseIndex] : (ff => {
-          switch (ff) {
-            case "backspace":
-              return "\u232b";
-            case "shift":
-              return "caps" === If.shift ? "\u21ea" : "\u21e7";
-            case "page":
-            case "otherPage":
-              return AL[IL(If.page, If.accentsFirst)[ff]];
-            case "space":
-              return tf("controller:keyboardSpace");
-            case "caretLeft":
-              return "\u2190";
-            case "caretRight":
-              return "\u2192";
-            case "newline":
-              return "\u21b5";
-            case "submit":
-              return tf("chat" === If.kind ? "controller:keyboardSend" : "controller:keyboardDone");
-            case "close":
-              return "\u2715";
-            case "channel":
-              return "\u21c4"
-          }
-        })(ff.command), Uf = ff => {
-          lL.editor.pressKey(ff)
-        };
-        return (0, vf.jsxs)("div", {
-          ref: Lf,
-          className: hf()(AI.n, "top" === If.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
-            PadKeyboardMultiline: If.target instanceof HTMLTextAreaElement
+          }), [Hx.visible]), !Hx.visible) return null;
+        const jx = rv(Hx),
+          Yx = Or(jx),
+          Sx = xx => "char" === xx.type ? sr(xx.char, Hx.page, Hx.shift) : "phrase" === xx.type ? Zx[xx.phraseIndex] : (xx => {
+            switch (xx) {
+              case "backspace":
+                return "\u232b";
+              case "shift":
+                return "caps" === Hx.shift ? "\u21ea" : "\u21e7";
+              case "page":
+              case "otherPage":
+                return Gv[er(Hx.page, Hx.accentsFirst)[xx]];
+              case "space":
+                return Ex("controller:keyboardSpace");
+              case "caretLeft":
+                return "\u2190";
+              case "caretRight":
+                return "\u2192";
+              case "newline":
+                return "\u21b5";
+              case "submit":
+                return Ex("chat" === Hx.kind ? "controller:keyboardSend" : "controller:keyboardDone");
+              case "close":
+                return "\u2715";
+              case "channel":
+                return "\u21c4"
+            }
+          })(xx.command),
+          dx = xx => {
+            Zv.editor.pressKey(xx)
+          };
+        return (0, Ux.jsxs)(Sv.b, {
+          level: 3,
+          ref: vx,
+          className: yx()(nH.o, "top" === Hx.placement ? "PadKeyboardTop" : "PadKeyboardBottom", {
+            PadKeyboardMultiline: Hx.target instanceof HTMLTextAreaElement
           }),
           style: {
-            "--pad-keyboard-rows": of.length,
-            "--pad-keyboard-height": `${If.maxHeightPx}px`
+            "--pad-keyboard-rows": jx.length,
+            "--pad-keyboard-height": `${Hx.maxHeightPx}px`
           },
-          onPointerDown: RL,
-          onMouseDown: jL,
-          children: [(0, vf.jsx)(yL, {
-            target: If.target,
-            label: If.kind ? tf(SL[If.kind]) : If.target.placeholder || tf("controller:keyboardTargetText")
-          }), (0, vf.jsx)("div", {
+          onPointerDown: tv,
+          onMouseDown: Rv,
+          children: [(0, Ux.jsx)(bv, {
+            target: Hx.target,
+            label: Hx.kind ? Ex(uv[Hx.kind]) : Hx.target.placeholder || Ex("controller:keyboardTargetText")
+          }), (0, Ux.jsx)("div", {
             className: "PadKeyboardRows",
-            children: of.map(((ff, tf) => (0, vf.jsx)("div", {
-              className: hf()("PadKeyboardRow", {
-                PadKeyboardPhraseRow: "phrase" === ff[0].type
+            children: jx.map(((xx, Ex) => (0, Ux.jsx)("div", {
+              className: yx()("PadKeyboardRow", {
+                PadKeyboardPhraseRow: "phrase" === xx[0].type
               }),
-              children: ff.map(((ff, ef) => {
-                const Lf = bf && If.focus.row === tf && If.focus.col === ef,
-                  nf = "command" === ff.type ? YL.get(ff.command) : void 0;
-                return (0, vf.jsx)("div", {
+              children: xx.map(((xx, rx) => {
+                const vx = Kx && Hx.focus.row === Ex && Hx.focus.col === rx,
+                  Bx = "command" === xx.type ? dv.get(xx.command) : void 0;
+                return (0, Ux.jsx)("div", {
                   className: "PadKeyboardKeySlot",
                   style: {
-                    width: ff.width / Cf * 100 + "%"
+                    width: xx.width / Yx * 100 + "%"
                   },
-                  children: (0, vf.jsxs)("div", {
-                    className: hf()("PadKeyboardKey", {
-                      PadKeyboardKeyFocused: Lf,
-                      PadKeyboardKeyCommand: "command" === ff.type,
-                      PadKeyboardKeyPhrase: "phrase" === ff.type,
-                      PadKeyboardKeyActive: "command" === ff.type && "shift" === ff.command && "off" !== If.shift,
-                      PadKeyboardKeySubmit: "command" === ff.type && "submit" === ff.command
+                  children: (0, Ux.jsxs)(Sv.b, {
+                    level: 2,
+                    className: yx()("PadKeyboardKey", {
+                      PadKeyboardKeyFocused: vx,
+                      PadKeyboardKeyCommand: "command" === xx.type,
+                      PadKeyboardKeyPhrase: "phrase" === xx.type,
+                      PadKeyboardKeyActive: "command" === xx.type && "shift" === xx.command && "off" !== Hx.shift,
+                      PadKeyboardKeySubmit: "command" === xx.type && "submit" === xx.command
                     }),
                     role: "button",
                     onClick: () => {
-                      Uf({
-                        row: tf,
-                        col: ef
+                      dx({
+                        row: Ex,
+                        col: rx
                       })
                     },
-                    onTouchEnd: ff => {
-                      var If, bf;
-                      ff.preventDefault(), If = ff.changedTouches[0], bf = ff.currentTarget.getBoundingClientRect(), If && If.clientX >= bf.left && If.clientX <= bf.right && If.clientY >= bf.top && If.clientY <= bf.bottom && Uf({
-                        row: tf,
-                        col: ef
+                    onTouchEnd: xx => {
+                      var Hx, Kx;
+                      xx.preventDefault(), Hx = xx.changedTouches[0], Kx = xx.currentTarget.getBoundingClientRect(), Hx && Hx.clientX >= Kx.left && Hx.clientX <= Kx.right && Hx.clientY >= Kx.top && Hx.clientY <= Kx.bottom && dx({
+                        row: Ex,
+                        col: rx
                       })
                     },
-                    children: [(0, vf.jsx)("span", {
+                    children: [(0, Ux.jsx)("span", {
                       className: "PadKeyboardKeyLabel",
-                      children: wf(ff)
-                    }), bf && nf && (0, vf.jsx)(Ke, {
+                      children: Sx(xx)
+                    }), Kx && Bx && (0, Ux.jsx)(Pr, {
                       className: "PadKeyboardKeyGlyph",
-                      glyph: (0, sf.h)(nf)
+                      glyph: (0, Tx.j)(Bx)
                     })]
                   })
-                }, ef)
+                }, rx)
               }))
-            }, tf)))
+            }, Ex)))
           })]
         })
       },
-      yL = ff => {
+      bv = xx => {
         let {
-          target: tf,
-          label: If
-        } = ff;
-        VL(tf);
-        const bf = (0, yf.useRef)(null),
-          ef = (0, yf.useRef)(null),
-          Lf = tf instanceof HTMLTextAreaElement;
-        (0, yf.useLayoutEffect)((() => {
-          const ff = bf.current,
-            tf = ef.current;
-          Lf ? ff.scrollTop = tf.offsetTop - ff.clientHeight / 2 : ff.scrollLeft = tf.offsetLeft - ff.clientWidth / 2
+          target: Ex,
+          label: Hx
+        } = xx;
+        av(Ex);
+        const Kx = (0, Ix.useRef)(null),
+          rx = (0, Ix.useRef)(null),
+          vx = Ex instanceof HTMLTextAreaElement;
+        (0, Ix.useLayoutEffect)((() => {
+          const xx = Kx.current,
+            Ex = rx.current;
+          vx ? xx.scrollTop = Ex.offsetTop - xx.clientHeight / 2 : xx.scrollLeft = Ex.offsetLeft - xx.clientWidth / 2
         }));
         const {
-          value: nf,
-          start: Ef,
-          end: af
-        } = (0, gf.q)(tf), df = "password" === tf.type ? "\u2022".repeat(nf.length) : nf;
-        return (0, vf.jsxs)("div", {
+          value: Bx,
+          start: ox,
+          end: fx
+        } = (0, Wx.r)(Ex), cx = "password" === Ex.type ? "\u2022".repeat(Bx.length) : Bx;
+        return (0, Ux.jsxs)(Sv.b, {
+          level: 2,
           className: "PadKeyboardPreview",
-          children: [(0, vf.jsx)("div", {
+          children: [(0, Ux.jsx)("div", {
             className: "PadKeyboardPreviewLabel SmallTextBold",
-            children: If
-          }), (0, vf.jsxs)("div", {
-            ref: bf,
-            className: hf()("PadKeyboardPreviewText", {
-              PadKeyboardPreviewMultiline: Lf
+            children: Hx
+          }), (0, Ux.jsxs)("div", {
+            ref: Kx,
+            className: yx()("PadKeyboardPreviewText", {
+              PadKeyboardPreviewMultiline: vx
             }),
-            children: [(0, vf.jsx)("span", {
-              children: df.slice(0, Ef)
-            }), (0, vf.jsx)("span", {
-              ref: ef,
+            children: [(0, Ux.jsx)("span", {
+              children: cx.slice(0, ox)
+            }), (0, Ux.jsx)("span", {
+              ref: rx,
               className: "PadKeyboardCaret"
-            }), Ef !== af && (0, vf.jsx)("span", {
+            }), ox !== fx && (0, Ux.jsx)("span", {
               className: "PadKeyboardPreviewSelection",
-              children: df.slice(Ef, af)
-            }), (0, vf.jsx)("span", {
-              children: df.slice(af)
-            }), 0 === df.length && tf.placeholder && tf.placeholder !== If && (0, vf.jsx)("span", {
+              children: cx.slice(ox, fx)
+            }), (0, Ux.jsx)("span", {
+              children: cx.slice(fx)
+            }), 0 === cx.length && Ex.placeholder && Ex.placeholder !== Hx && (0, Ux.jsx)("span", {
               className: "PadKeyboardPreviewPlaceholder",
-              children: tf.placeholder
+              children: Ex.placeholder
             })]
           })]
         })
       };
-    var mL = If(1708),
-      hL = If(5734);
-    const vL = function() {
-        for (var ff = arguments.length, tf = new Array(ff), If = 0; If < ff; If++) tf[If] = arguments[If];
-        return tf.map(sf.h)
+    var Qv = Hx(1722),
+      nv = Hx(5884);
+    const wv = function() {
+        for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
+        return Ex.map(Tx.j)
       },
-      NL = (ff, tf) => {
-        const If = WI(ff);
-        return If ? [{
-          glyphs: [If],
-          labelKey: tf
+      Dv = (xx, Ex) => {
+        const Hx = mH(xx);
+        return Hx ? [{
+          glyphs: [Hx],
+          labelKey: Ex
         }] : []
       },
-      GL = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
-      ZL = "--pad-hint-bar-clearance",
-      xL = "[data-pad-hint-bar-avoid]",
-      iL = ff => {
-        const tf = [];
-        for (const If of ff)(0, ft.n)(If) && tf.push(If.getBoundingClientRect());
-        return tf
+      Fv = [".BottomMiddleElements", ".BottomLeftElements > *", ".BottomRightElements > *", ".MiddleTextBottom .MiddleText"],
+      Xv = "--pad-hint-bar-clearance",
+      qv = "[data-pad-hint-bar-avoid]",
+      gv = xx => {
+        const Ex = [];
+        for (const Hx of xx)(0, Cx.r)(Hx) && Ex.push(Hx.getBoundingClientRect());
+        return Ex
       },
-      ML = ff => {
-        if (!ff) return null;
-        const tf = zb(),
-          If = tf ? iL(((ff, tf) => {
-            const If = ff.closest(xL);
-            return If ? [If] : ("popup" === tf ? document : ff).querySelectorAll(xL)
-          })(tf.root, tf.layer.kind)) : [],
-          bf = !tf || tf.root.hasAttribute("data-pad-shows-hud");
-        if (((0, hL.j)(null === tf || void 0 === tf ? void 0 : tf.layer.kind, (0, hL.k)()) || bf) && If.push(...iL(document.querySelectorAll(GL.join(",")))), 0 === If.length) return null;
+      Vv = xx => {
+        if (!xx) return null;
+        const Ex = (0, HK.f)(),
+          Hx = Ex ? gv(((xx, Ex) => {
+            const Hx = xx.closest(qv);
+            return Hx ? [Hx] : ("popup" === Ex ? document : xx).querySelectorAll(qv)
+          })(Ex.root, Ex.layer.kind)) : [],
+          Kx = !Ex || Ex.root.hasAttribute("data-pad-shows-hud");
+        if (((0, nv.h)(null === Ex || void 0 === Ex ? void 0 : Ex.layer.kind, (0, nv.j)()) || Kx) && Hx.push(...gv(document.querySelectorAll(Fv.join(",")))), 0 === Hx.length) return null;
         const {
-          width: ef,
-          height: Lf
-        } = ff.getBoundingClientRect(), nf = window.innerHeight - 8, Ef = (0, hL.p)(nf, {
-          width: ef,
-          height: Lf
-        }, window.innerWidth / 2, If, 8);
-        return Ef === nf ? null : Math.round(window.innerHeight - Ef)
+          width: rx,
+          height: vx
+        } = xx.getBoundingClientRect(), Bx = window.innerHeight - 8, ox = (0, nv.m)(Bx, {
+          width: rx,
+          height: vx
+        }, window.innerWidth / 2, Hx, 8);
+        return ox === Bx ? null : Math.round(window.innerHeight - ox)
       },
-      WL = ff => {
-        const tf = document.documentElement.style,
-          If = ff ? `${Math.round(window.innerHeight-ff.getBoundingClientRect().top)}px` : "";
-        tf.getPropertyValue(ZL) !== If && (If ? tf.setProperty(ZL, If) : tf.removeProperty(ZL))
+      Iv = xx => {
+        const Ex = document.documentElement.style,
+          Hx = xx ? `${Math.round(window.innerHeight-xx.getBoundingClientRect().top)}px` : "";
+        Ex.getPropertyValue(Xv) !== Hx && (Hx ? Ex.setProperty(Xv, Hx) : Ex.removeProperty(Xv))
       },
-      qL = () => {
+      lv = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), {
-          hideButtonHints: tf
-        } = (0, zf.q)(), If = (0, uf.y)(), [bf, Lf] = (0, yf.useState)(!1), [nf, df] = (0, yf.useState)([]), [of, Cf] = (0, yf.useState)(null), wf = (0, yf.useRef)(null), Uf = (0, yf.useRef)(null);
-        (0, Ue.e)(JL.d, (ff => {
-          Lf(ff)
-        })), (0, Ue.e)(hL.l, (() => {
-          var ff;
-          null === (ff = Uf.current) || void 0 === ff || ff.call(Uf)
+          t: xx
+        } = (0, rx.J)(), {
+          hideButtonHints: Ex
+        } = (0, hx.m)(), Hx = (0, Px.x)(), [Kx, vx] = (0, Ix.useState)(!1), [Bx, cx] = (0, Ix.useState)([]), [jx, Yx] = (0, Ix.useState)(null), Sx = (0, Ix.useRef)(null), dx = (0, Ix.useRef)(null);
+        (0, or.g)(fv.e, (xx => {
+          vx(xx)
+        })), (0, or.g)(nv.k, (() => {
+          var xx;
+          null === (xx = dx.current) || void 0 === xx || xx.call(dx)
         }));
-        const Jf = If && !tf && !bf;
-        return (0, yf.useEffect)((() => {
-          if (!Jf) return;
-          let ff = null;
-          const tf = () => {
-            const tf = (() => {
-                var ff;
-                const tf = Df.c.getActiveConsumerName(),
-                  If = (0, hL.i)();
-                if (If) {
-                  const ff = (0, sf.h)(If),
-                    tf = "emoteWheel" === If && "wheel" === (0, zf.g)().emoteButton || !(0, Xf.P)(Df.c.getLastFrame().values, ff) ? {
-                      glyphs: vL("menuConfirm"),
+        const Gx = Hx && !Ex && !Kx;
+        return (0, Ix.useEffect)((() => {
+          if (!Gx) return;
+          let xx = null;
+          const Ex = () => {
+            const Ex = (() => {
+                var xx;
+                const Ex = px.e.getActiveConsumerName(),
+                  Hx = (0, nv.d)();
+                if (Hx) {
+                  const xx = (0, Tx.j)(Hx),
+                    Ex = "emoteWheel" === Hx && "wheel" === (0, hx.g)().emoteButton || !(0, Zx.E)(px.e.getLastFrame().values, xx) ? {
+                      glyphs: wv("menuConfirm"),
                       labelKey: "controller:menusSelect"
                     } : {
-                      glyphs: [ff],
+                      glyphs: [xx],
                       labelKey: "controller:wheelReleaseToPick"
                     };
                   return [{
-                    glyphs: [(0, sf.s)(ff)],
+                    glyphs: [(0, Tx.q)(xx)],
                     labelKey: "controller:wheelChoose"
-                  }, tf, {
-                    glyphs: vL("menuBack"),
+                  }, Ex, {
+                    glyphs: wv("menuBack"),
                     labelKey: "controller:wheelClose"
                   }]
                 }
-                const bf = zb();
-                if (!bf || "focus" !== tf && "cursor" !== tf) return (0, hL.e)(sf.h);
-                const ef = [],
-                  Lf = {
-                    glyphs: vL("menuBack"),
+                const Kx = (0, HK.f)();
+                if (!Kx || "focus" !== Ex && "cursor" !== Ex) return (0, nv.c)(Tx.j);
+                const rx = [],
+                  vx = {
+                    glyphs: wv("menuBack"),
                     labelKey: "controller:menusBack"
                   },
-                  nf = (0, Mf.A)(bf.root),
-                  Ef = nf ? !(0, ft.u)(nf) : Boolean(bf.layer.close),
-                  df = !nf && bf.layer.closeLabelKey ? bf.layer.closeLabelKey : Lf.labelKey,
-                  uf = Ef ? [{
-                    ...Lf,
-                    labelKey: df
+                  Bx = (0, mx.w)(Kx.root),
+                  ox = Bx ? !(0, Cx.x)(Bx) : Boolean(Kx.layer.close),
+                  cx = !Bx && Kx.layer.closeLabelKey ? Kx.layer.closeLabelKey : vx.labelKey,
+                  Px = ox ? [{
+                    ...vx,
+                    labelKey: cx
                   }] : [],
-                  of = jI(bf.layer.kind) ? [{
-                    glyphs: vL("chat"),
+                  jx = FH(Kx.layer.kind) ? [{
+                    glyphs: wv("chat"),
                     labelKey: "controller:menusQuickChat"
                   }] : [];
-                if ("cursor" === tf) return ef.push({
-                  glyphs: vL("menuConfirm"),
+                if ("cursor" === Ex) return rx.push({
+                  glyphs: wv("menuConfirm"),
                   labelKey: "controller:menusClick"
-                }), ef.push({
-                  glyphs: vL("menuSecondary"),
+                }), rx.push({
+                  glyphs: wv("menuSecondary"),
                   labelKey: "controller:menusRightClick"
-                }), ef.push(...uf), ef.push(...of), ef.push({
+                }), rx.push(...Px), rx.push(...jx), rx.push({
                   glyphs: ["RightStick"],
                   labelKey: "controller:menusScroll"
-                }), Qb() && ef.push({
-                  glyphs: vL("menuToggleCursor"),
+                }), YK() && rx.push({
+                  glyphs: wv("menuToggleCursor"),
                   labelKey: "controller:menusFocusMode"
-                }), ef;
-                const Cf = Ie.getFocused();
-                Cf && (0, jb.b)(Cf) ? ef.push({
+                }), rx;
+                const Yx = eK.getFocused();
+                Yx && (0, aK.e)(Yx) ? rx.push({
                   glyphs: ["Left", "Right"],
                   labelKey: "controller:menusAdjust"
-                }) : Cf && (0, Mf.G)(Cf) ? ef.push({
+                }) : Yx && (0, mx.F)(Yx) ? rx.push({
                   glyphs: [],
                   labelKey: "controller:menusUseMouse"
-                }) : ef.push({
-                  glyphs: vL("menuConfirm"),
+                }) : rx.push({
+                  glyphs: wv("menuConfirm"),
                   labelKey: "controller:menusSelect"
                 });
-                const wf = Cf ? null === (ff = XI(Cf)) || void 0 === ff ? void 0 : ff.dataset.padSecondary : void 0;
-                wf && ef.push({
-                  glyphs: vL("menuSecondary"),
-                  labelKey: wf
-                }), ef.push(...null !== Cf && void 0 !== Cf && Cf.closest("[data-pad-friends-column]") ? [Lf] : uf), ef.push(...of);
-                const Uf = "home" === bf.layer.kind;
-                pI(bf.root) || !hI(bf.root) && !FI(bf) ? Uf && ef.push({
-                  glyphs: vL("menuTabPrevious", "menuTabNext"),
+                const Sx = Yx ? null === (xx = hH(Yx)) || void 0 === xx ? void 0 : xx.dataset.padSecondary : void 0;
+                Sx && rx.push({
+                  glyphs: wv("menuSecondary"),
+                  labelKey: Sx
+                }), rx.push(...null !== Yx && void 0 !== Yx && Yx.closest("[data-pad-friends-column]") ? [vx] : Px), rx.push(...jx);
+                const dx = "home" === Kx.layer.kind;
+                WH(Kx.root) || !IH(Kx.root) && !iH(Kx) ? dx && rx.push({
+                  glyphs: wv("menuTabPrevious", "menuTabNext"),
                   labelKey: "controller:menusRows"
-                }) : ef.push({
-                  glyphs: vL("menuTabPrevious", "menuTabNext"),
+                }) : rx.push({
+                  glyphs: wv("menuTabPrevious", "menuTabNext"),
                   labelKey: "controller:menusTabs"
-                }), Uf && (ef.push(...NL("inventory", "controller:menusFriends")), wf || ef.push({
-                  glyphs: vL("menuSecondary"),
+                }), dx && (rx.push(...Dv("inventory", "controller:menusFriends")), Sx || rx.push({
+                  glyphs: wv("menuSecondary"),
                   labelKey: "controller:menusSearch"
-                }), ef.push(...NL("pause", "controller:menusSettings")), ef.push(...NL("leaderboard", "controller:menusNotifications")));
-                const Jf = af.c.get("openEverythingMenuName");
-                return "inGame" === af.c.get("gameState") && "popup" !== bf.layer.kind && null !== Jf && ((0, sI.i)(Jf) ? ef.push(...NL("leaderboard", "controller:menusClose")) : Jf !== cI.r.LOBBY_LEADERBOARD && ef.push(...NL("leaderboard", "controller:menusLobby"))), ef.push({
-                  glyphs: vL("menuToggleCursor"),
+                }), rx.push(...Dv("pause", "controller:menusSettings")), rx.push(...Dv("leaderboard", "controller:menusNotifications")));
+                const Gx = fx.d.get("openEverythingMenuName");
+                return "inGame" === fx.d.get("gameState") && "popup" !== Kx.layer.kind && null !== Gx && ((0, fH.p)(Gx) ? rx.push(...Dv("leaderboard", "controller:menusClose")) : Gx !== oH.l.LOBBY_LEADERBOARD && rx.push(...Dv("leaderboard", "controller:menusLobby"))), rx.push({
+                  glyphs: wv("menuToggleCursor"),
                   labelKey: "controller:menusCursorMode"
-                }), ef
+                }), rx
               })(),
-              If = ML(wf.current),
-              bf = ((ff, tf) => `${ff.map((ff=>`${ff.glyphs.join("+")}:${ff.labelKey}`)).join("|")}@${tf}`)(tf, If);
-            bf !== ff && (ff = bf, (0, Ef.unstable_batchedUpdates)((() => {
-              df(tf), Cf(If)
-            }))), WL(wf.current)
+              Hx = Vv(Sx.current),
+              Kx = ((xx, Ex) => `${xx.map((xx=>`${xx.glyphs.join("+")}:${xx.labelKey}`)).join("|")}@${Ex}`)(Ex, Hx);
+            Kx !== xx && (xx = Kx, (0, ox.unstable_batchedUpdates)((() => {
+              cx(Ex), Yx(Hx)
+            }))), Iv(Sx.current)
           };
-          tf(), Uf.current = tf;
-          const If = requestAnimationFrame(tf),
-            bf = setInterval(tf, 150);
+          Ex(), dx.current = Ex;
+          const Hx = requestAnimationFrame(Ex),
+            Kx = setInterval(Ex, 150);
           return () => {
-            Uf.current = null, cancelAnimationFrame(If), clearInterval(bf), WL(null)
+            dx.current = null, cancelAnimationFrame(Hx), clearInterval(Kx), Iv(null)
           }
-        }), [Jf]), (0, yf.useLayoutEffect)((() => {
-          if (!Jf) return;
-          if (0 === nf.length) return void WL(null);
-          const ff = ML(wf.current);
-          ff === of ? WL(wf.current) : Cf(ff)
-        }), [Jf, nf, of]), Jf && 0 !== nf.length ? (0, vf.jsx)("div", {
-          ref: wf,
+        }), [Gx]), (0, Ix.useLayoutEffect)((() => {
+          if (!Gx) return;
+          if (0 === Bx.length) return void Iv(null);
+          const xx = Vv(Sx.current);
+          xx === jx ? Iv(Sx.current) : Yx(xx)
+        }), [Gx, Bx, jx]), Gx && 0 !== Bx.length ? (0, Ux.jsx)("div", {
+          ref: Sx,
           className: "PadButtonHintBar SmallTextBold",
-          style: null === of ? void 0 : {
-            bottom: of
+          style: null === jx ? void 0 : {
+            bottom: jx
           },
           "aria-hidden": !0,
-          children: nf.map((tf => (0, vf.jsxs)("div", {
+          children: Bx.map((Ex => (0, Ux.jsxs)("div", {
             className: "PadButtonHint",
-            children: [tf.glyphs.map((ff => (0, vf.jsx)(Ke, {
-              glyph: ff,
+            children: [Ex.glyphs.map((xx => (0, Ux.jsx)(Pr, {
+              glyph: xx,
               className: "PadButtonHintGlyph"
-            }, ff))), (0, vf.jsx)("span", {
-              children: ff(tf.labelKey)
+            }, xx))), (0, Ux.jsx)("span", {
+              children: xx(Ex.labelKey)
             })]
-          }, tf.labelKey)))
+          }, Ex.labelKey)))
         }) : null
       };
-    var gL = If(2149);
-    const pL = [ft.c, "label", "[data-pad-slider]"].join(","),
-      FL = "data-pad-cursor-probe",
-      HL = ff => {
-        var tf;
-        const If = (ff => {
-          const tf = [];
-          for (let bf = ff; bf && bf !== document.body && bf !== document.documentElement && (tf.push(bf), !(tf.length > 8)); bf = bf.parentElement);
-          const If = document.documentElement.classList.contains(uf.r) ? tf[tf.length - 1] : void 0;
-          null === If || void 0 === If || If.setAttribute(FL, "");
+    var yv = Hx(2192);
+    const Uv = [Cx.d, "label", "[data-pad-slider]"].join(","),
+      kv = "data-pad-cursor-probe",
+      Mv = xx => {
+        var Ex;
+        const Hx = (xx => {
+          const Ex = [];
+          for (let Kx = xx; Kx && Kx !== document.body && Kx !== document.documentElement && (Ex.push(Kx), !(Ex.length > 8)); Kx = Kx.parentElement);
+          const Hx = document.documentElement.classList.contains(Px.o) ? Ex[Ex.length - 1] : void 0;
+          null === Hx || void 0 === Hx || Hx.setAttribute(kv, "");
           try {
-            return tf.map((ff => ({
-              element: ff,
-              cursor: getComputedStyle(ff).cursor
+            return Ex.map((xx => ({
+              element: xx,
+              cursor: getComputedStyle(xx).cursor
             })))
           } finally {
-            null === If || void 0 === If || If.removeAttribute(FL)
+            null === Hx || void 0 === Hx || Hx.removeAttribute(kv)
           }
-        })(ff);
-        if ("pointer" !== (null === (tf = If[0]) || void 0 === tf ? void 0 : tf.cursor)) return null;
-        let bf = 0;
-        for (; bf + 1 < If.length && "pointer" === If[bf + 1].cursor;) bf++;
-        return If[bf].element
+        })(xx);
+        if ("pointer" !== (null === (Ex = Hx[0]) || void 0 === Ex ? void 0 : Ex.cursor)) return null;
+        let Kx = 0;
+        for (; Kx + 1 < Hx.length && "pointer" === Hx[Kx + 1].cursor;) Kx++;
+        return Hx[Kx].element
       },
-      fn = (ff, tf, If, bf) => {
-        const ef = bf.root.contains(ff) ? bf.root : null;
-        for (let Lf = ff; Lf && Lf !== document.body && Lf !== document.documentElement; Lf = Lf.parentElement) {
-          if (Lf instanceof HTMLElement && Bf(Lf, tf) && Vf(Lf, tf, If)) return Lf;
-          if (Lf === ef) break
+      Jv = (xx, Ex, Hx, Kx) => {
+        const rx = Kx.root.contains(xx) ? Kx.root : null;
+        for (let vx = xx; vx && vx !== document.body && vx !== document.documentElement; vx = vx.parentElement) {
+          if (vx instanceof HTMLElement && Qx(vx, Ex) && Xx(vx, Ex, Hx)) return vx;
+          if (vx === rx) break
         }
-        return "home" === bf.layer.kind || "gamePage" === bf.layer.kind ? ((ff, tf) => {
-          const If = document.scrollingElement;
-          return If instanceof HTMLElement && ![document.documentElement, document.body].some((tf => {
-            const If = getComputedStyle(tf),
-              bf = "y" === ff ? If.overflowY : If.overflowX;
-            return "hidden" === bf || "clip" === bf
-          })) && Vf(If, ff, tf) ? If : null
-        })(tf, If) : null
+        return "home" === Kx.layer.kind || "gamePage" === Kx.layer.kind ? ((xx, Ex) => {
+          const Hx = document.scrollingElement;
+          return Hx instanceof HTMLElement && ![document.documentElement, document.body].some((Ex => {
+            const Hx = getComputedStyle(Ex),
+              Kx = "y" === xx ? Hx.overflowY : Hx.overflowX;
+            return "hidden" === Kx || "clip" === Kx
+          })) && Xx(Hx, xx, Ex) ? Hx : null
+        })(Ex, Hx) : null
       };
-    const tn = new class {
+    const ev = new class {
         constructor() {
           this.state = {
             x: 0,
             y: 0,
             speedRamp: 0
-          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, of.c)(Xf.w), this.secondaryArmed = !1, this.scrollRemainder = {
+          }, this.hasPosition = !1, this.active = !1, this.hidden = !1, this.hit = null, this.interactive = null, this.magnet = null, this.lastHitTestMs = -1 / 0, this.press = null, this.draggedSlider = null, this.repeatStop = null, this.repeatKey = null, this.repeated = !1, this.confirmRepeat = (0, jx.e)(Zx.p), this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
           }, this.layerRoot = null, this.layerOrder = 0, this.layerPoints = new WeakMap, this.page = null, this.pendingPageStart = null
         }
         install() {
-          const ff = Df.c.register({
+          const xx = px.e.register({
               name: "cursor",
-              isActive: () => "cursor" === Yb(),
-              onFrame: ff => {
-                this.onFrame(ff)
+              isActive: () => "cursor" === SK(),
+              onFrame: xx => {
+                this.onFrame(xx)
               },
               onDeactivate: () => {
                 this.deactivate()
               },
-              wakePressActs: ff => (0, Df.g)(ff) || ff === (0, sf.h)("menuConfirm") && (0, Mf.H)((0, uf.e)())
+              wakePressActs: xx => (0, px.i)(xx) || xx === (0, Tx.j)("menuConfirm") && (0, mx.H)((0, Px.c)())
             }),
-            tf = (0, Lb.i)((ff => {
-              const tf = ff.getRoot();
-              tf && this.layerPoints.delete(tf), tf === this.layerRoot && (this.layerRoot = null)
+            Ex = (0, HK.i)((xx => {
+              const Ex = xx.getRoot();
+              Ex && this.layerPoints.delete(Ex), Ex === this.layerRoot && (this.layerRoot = null)
             })),
-            If = df.f.subscribe("appManagerUpdated|activeInputDevice", (ff => {
-              "gamepad" !== ff && this.active && !this.hidden && this.hide()
+            Hx = cx.l.subscribe("appManagerUpdated|activeInputDevice", (xx => {
+              "gamepad" !== xx && this.active && !this.hidden && this.hide()
             }));
           return () => {
-            ff(), tf(), df.f.unsubscribe(If), this.deactivate()
+            xx(), Ex(), cx.l.unsubscribe(Hx), this.deactivate()
           }
         }
         getHighlighted() {
           return this.isVisible() ? this.interactive : null
         }
         isVisible() {
-          return this.active && !this.hidden && (0, uf.j)()
+          return this.active && !this.hidden && (0, Px.l)()
         }
         getPoint() {
           return {
@@ -4277,20 +4320,20 @@ export const modules = {
           }
         }
         hide() {
-          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.Os()
+          this.hidden = !0, this.cancelPress(), this.secondaryArmed = !1, this.clearHover(), this.ap()
         }
-        activate(ff) {
+        activate(xx) {
           this.active = !0, this.hidden = !1;
-          const tf = Kb();
-          !tf || tf.root && tf.root !== ff.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
+          const Ex = PK();
+          !Ex || Ex.root && Ex.root !== xx.root ? this.jumpTo(this.hasPosition ? this.getPoint() : {
             x: window.innerWidth / 2,
             y: window.innerHeight / 2
-          }) : (this.setLayer(ff), this.jumpTo(tf.point))
+          }) : (this.setLayer(xx), this.jumpTo(Ex.point))
         }
-        jumpTo(ff) {
+        jumpTo(xx) {
           this.state = {
-            x: ff.x,
-            y: ff.y,
+            x: xx.x,
+            y: xx.y,
             speedRamp: 0
           }, this.hasPosition = !0, this.lastHitTestMs = -1 / 0
         }
@@ -4298,305 +4341,306 @@ export const modules = {
           this.active && (this.active = !1, this.page = null, this.pendingPageStart = null, this.cancelPress(), this.clearHover(), this.draggedSlider = null, this.secondaryArmed = !1, this.scrollRemainder = {
             x: 0,
             y: 0
-          }, this.Os())
+          }, this.ap())
         }
-        onFrame(ff) {
-          const tf = zb();
-          if (!tf) return;
-          if (this.active || this.activate(tf), this.followPage(tf)) return;
-          this.followLayer(tf);
-          const If = ff.wokeDevice ? (0, uf.e)() : null;
-          if (If && this.jumpTo(If), !(0, uf.j)()) return void this.hide();
-          const bf = (0, sf.h)("menuToggleCursor");
-          if (ff.wasPressed(bf)) return Df.c.consumeButton(bf), void kb(this.getHandoff(null));
-          if (this.handBackToFocus(ff)) return;
-          const ef = (0, sf.h)("menuConfirm"),
-            Lf = (0, sf.h)("menuSecondary");
-          if (ff.wasPressed((0, sf.h)("menuBack"))) return (0, Mf.n)(tf.root) || (0, Mf.f)(tf.root) || ub(), void this.Os();
-          if (tb(null, ff, tf)) return ff.wasReleased(ef) && this.press && (this.updateHit(!1), this.updateConfirm(ff, ef)), void this.Os();
+        onFrame(xx) {
+          const Ex = (0, HK.f)();
+          if (!Ex) return;
+          if (this.active || this.activate(Ex), this.followPage(Ex)) return;
+          this.followLayer(Ex);
+          const Hx = xx.wokeDevice ? (0, Px.c)() : null;
+          if (Hx && this.jumpTo(Hx), !(0, Px.l)()) return void this.hide();
+          const Kx = (0, Tx.j)("menuToggleCursor");
+          if (xx.wasPressed(Kx)) return px.e.consumeButton(Kx), void hK(this.getHandoff(null));
+          if (this.handBackToFocus(xx)) return;
+          const rx = (0, Tx.j)("menuConfirm"),
+            vx = (0, Tx.j)("menuSecondary");
+          if (xx.wasPressed((0, Tx.j)("menuBack"))) return (0, mx.j)(Ex.root) || (0, mx.d)(Ex.root) || (0, HK.d)(), void this.ap();
+          if (CH(null, xx, Ex)) return xx.wasReleased(rx) && this.press && (this.updateHit(!1), this.updateConfirm(xx, rx)), void this.ap();
           if (document.pointerLockElement) return void this.hide();
-          const nf = Ab() ? {
+          const Bx = dK() ? {
               x: 0,
               y: 0
-            } : (ff => {
-              const tf = (ff, tf) => (ff ? 1 : 0) - (tf ? 1 : 0);
+            } : (xx => {
+              const Ex = (xx, Ex) => (xx ? 1 : 0) - (Ex ? 1 : 0);
               return {
-                x: tf(ff.isHeld("Right"), ff.isHeld("Left")),
-                y: tf(ff.isHeld("Down"), ff.isHeld("Up"))
+                x: Ex(xx.isHeld("Right"), xx.isHeld("Left")),
+                y: Ex(xx.isHeld("Down"), xx.isHeld("Up"))
               }
-            })(ff),
-            Ef = (0, zf.g)().moveDeadzone,
-            af = ((ff, tf) => {
-              const If = (0, Xf.j)(ff, rf(tf));
-              return Math.hypot(If.x, If.y)
-            })(ff.leftStick, Ef) > 0 || 0 !== nf.x || 0 !== nf.y;
+            })(xx),
+            ox = (0, hx.g)().moveDeadzone,
+            fx = ((xx, Ex) => {
+              const Hx = (0, Zx.k)(xx, ux(Ex));
+              return Math.hypot(Hx.x, Hx.y)
+            })(xx.leftStick, ox) > 0 || 0 !== Bx.x || 0 !== Bx.y;
           if (this.hidden) {
-            const tf = ff.wasPressed(ef),
-              If = ff.wasPressed(Lf);
-            if (!af && !kf(ff.rightStick) && !tf && !If && !ff.wokeDevice) return void this.Os();
-            if (this.hidden = !1, this.updateHit(!1), tf || If) return tf && (this.press = {
+            const Ex = xx.wasPressed(rx),
+              Hx = xx.wasPressed(vx);
+            if (!fx && !tx(xx.rightStick) && !Ex && !Hx && !xx.wokeDevice) return void this.ap();
+            if (this.hidden = !1, this.updateHit(!1), Ex || Hx) return Ex && (this.press = {
               kind: "ignored"
-            }, ff.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.Os()
+            }, xx.wokeDevice && this.beginRepeat()), this.secondaryArmed = !1, void this.ap()
           }
-          this.movePendingPageStart(af);
-          const df = this.getPoint();
-          this.state = Of(this.state, {
-            stick: ff.leftStick,
-            moveDeadzone: Ef,
-            dpad: nf,
-            dtMs: ff.dtMs,
-            cursorSpeedPercent: (0, zf.g)().cursorSpeed,
+          this.movePendingPageStart(fx);
+          const cx = this.getPoint();
+          this.state = Rx(this.state, {
+            stick: xx.leftStick,
+            moveDeadzone: ox,
+            dpad: Bx,
+            dtMs: xx.dtMs,
+            cursorSpeedPercent: (0, hx.g)().cursorSpeed,
             viewport: {
               width: window.innerWidth,
               height: window.innerHeight
             },
             context: this.getAssistContext()
           });
-          const of = this.state.x !== df.x || this.state.y !== df.y, Cf = [ef, Lf].some((tf => ff.wasPressed(tf) || ff.wasReleased(tf)));
-          (of || Cf || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(of), this.updateConfirm(ff, ef), this.updateSecondary(ff, Lf), this.updateScroll(ff, tf), this.Os()
+          const jx = this.state.x !== cx.x || this.state.y !== cx.y,
+            Yx = [rx, vx].some((Ex => xx.wasPressed(Ex) || xx.wasReleased(Ex)));
+          (jx || Yx || performance.now() - this.lastHitTestMs >= 100) && this.updateHit(jx), this.updateConfirm(xx, rx), this.updateSecondary(xx, vx), this.updateScroll(xx, Ex), this.ap()
         }
-        followPage(ff) {
-          const tf = "home" === ff.layer.kind || "gamePage" === ff.layer.kind,
-            If = this.page;
-          if (this.page = tf ? {
-              key: (0, Lb.o)(ff.layer),
-              root: ff.root
-            } : null, !this.page || !If || If.root !== ff.root || If.key === this.page.key) return !1;
-          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(ff), "hybrid" === Ob()) return Jb = null, wb = null, rb.lock(), !0;
+        followPage(xx) {
+          const Ex = "home" === xx.layer.kind || "gamePage" === xx.layer.kind,
+            Hx = this.page;
+          if (this.page = Ex ? {
+              key: (0, HK.p)(xx.layer),
+              root: xx.root
+            } : null, !this.page || !Hx || Hx.root !== xx.root || Hx.key === this.page.key) return !1;
+          if (this.cancelPress(), this.secondaryArmed = !1, this.setLayer(xx), "hybrid" === pK()) return fK = null, BK = null, cK.lock(), !0;
           const {
-            key: bf
+            key: Kx
           } = this.page;
           return this.pendingPageStart = {
-            root: ff.root,
-            key: bf,
-            returning: Ie.notePageEnteredByCursor(bf),
+            root: xx.root,
+            key: Kx,
+            returning: eK.notePageEnteredByCursor(Kx),
             enteredAtMs: performance.now()
           }, !1
         }
-        movePendingPageStart(ff) {
-          const tf = this.pendingPageStart;
-          if (!tf) return;
-          if (ff || tf.root !== this.layerRoot) return void(this.pendingPageStart = null);
-          const If = tf.returning ? Ie.recallStop(tf.root, tf.key) : null;
-          if (!If && tf.returning && performance.now() - tf.enteredAtMs < 1e3) return;
-          const bf = null !== If && void 0 !== If ? If : Ie.pickInitial(tf.root, {
+        movePendingPageStart(xx) {
+          const Ex = this.pendingPageStart;
+          if (!Ex) return;
+          if (xx || Ex.root !== this.layerRoot) return void(this.pendingPageStart = null);
+          const Hx = Ex.returning ? eK.recallStop(Ex.root, Ex.key) : null;
+          if (!Hx && Ex.returning && performance.now() - Ex.enteredAtMs < 1e3) return;
+          const Kx = null !== Hx && void 0 !== Hx ? Hx : eK.pickInitial(Ex.root, {
             includeDisabled: !0,
             waitForContent: !0,
-            enteredAtMs: tf.enteredAtMs
+            enteredAtMs: Ex.enteredAtMs
           });
-          bf && (this.pendingPageStart = null, this.jumpTo((0, Mf.B)(bf)))
+          Kx && (this.pendingPageStart = null, this.jumpTo((0, mx.A)(Kx)))
         }
-        setLayer(ff) {
-          this.layerRoot = ff.root, this.layerOrder = ff.order
+        setLayer(xx) {
+          this.layerRoot = xx.root, this.layerOrder = xx.order
         }
-        followLayer(ff) {
-          var tf;
-          if (ff.root === this.layerRoot) return;
-          null !== (tf = this.layerRoot) && void 0 !== tf && tf.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
-          const If = this.layerPoints.get(ff.root),
-            bf = If && ff.order <= this.layerOrder ? If : Ie.getLayerStartPoint(ff.root);
-          this.setLayer(ff), this.jumpTo(bf)
+        followLayer(xx) {
+          var Ex;
+          if (xx.root === this.layerRoot) return;
+          null !== (Ex = this.layerRoot) && void 0 !== Ex && Ex.isConnected && this.layerPoints.set(this.layerRoot, this.getPoint()), this.cancelPress(), this.draggedSlider = null, this.secondaryArmed = !1;
+          const Hx = this.layerPoints.get(xx.root),
+            Kx = Hx && xx.order <= this.layerOrder ? Hx : eK.getLayerStartPoint(xx.root);
+          this.setLayer(xx), this.jumpTo(Kx)
         }
-        getHandoff(ff) {
-          var tf;
+        getHandoff(xx) {
+          var Ex;
           return {
             point: this.getPoint(),
-            element: null !== (tf = this.interactive) && void 0 !== tf ? tf : this.findDraggedSliderNearby(),
-            direction: ff
+            element: null !== (Ex = this.interactive) && void 0 !== Ex ? Ex : this.findDraggedSliderNearby(),
+            direction: xx
           }
         }
         findDraggedSliderNearby() {
-          const ff = this.draggedSlider;
-          if (null === ff || void 0 === ff || !ff.isConnected) return null;
-          const tf = ff.getBoundingClientRect(),
+          const xx = this.draggedSlider;
+          if (null === xx || void 0 === xx || !xx.isConnected) return null;
+          const Ex = xx.getBoundingClientRect(),
             {
-              y: If
+              y: Hx
             } = this.getPoint();
-          return If >= tf.top - 40 && If <= tf.bottom + 40 ? ff : null
+          return Hx >= Ex.top - 40 && Hx <= Ex.bottom + 40 ? xx : null
         }
-        handBackToFocus(ff) {
-          if (!Ab()) return !1;
-          const tf = Xf.F.find((tf => ff.wasPressed(tf)));
-          return !!tf && (If = this.getHandoff(tf), Jb = ob(If), wb = null, rb.lock(), Df.c.handOffHeldInput(), !0);
-          var If
+        handBackToFocus(xx) {
+          if (!dK()) return !1;
+          const Ex = Zx.x.find((Ex => xx.wasPressed(Ex)));
+          return !!Ex && (Hx = this.getHandoff(Ex), fK = rK(Hx), BK = null, cK.lock(), px.e.handOffHeldInput(), !0);
+          var Hx
         }
         getAssistContext() {
-          const ff = this.interactive;
-          if (null === ff || void 0 === ff || !ff.isConnected) return {
+          const xx = this.interactive;
+          if (null === xx || void 0 === xx || !xx.isConnected) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const tf = ff.getBoundingClientRect();
-          if (tf.width > .4 * window.innerWidth || tf.height > .4 * window.innerHeight) return {
+          const Ex = xx.getBoundingClientRect();
+          if (Ex.width > .4 * window.innerWidth || Ex.height > .4 * window.innerHeight) return {
             overInteractive: !1,
             magnetTarget: null
           };
-          const If = (0, zf.g)().cursorMagnetism && !(0, gL.e)(ff) && !ff.closest("[data-pad-slider]"),
-            bf = this.magnet && this.magnet !== ff && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : tf;
+          const Hx = (0, hx.g)().cursorMagnetism && !(0, yv.d)(xx) && !xx.closest("[data-pad-slider]"),
+            Kx = this.magnet && this.magnet !== xx && this.magnet.isConnected ? this.magnet.getBoundingClientRect() : Ex;
           return {
             overInteractive: !0,
-            magnetTarget: If ? {
-              x: bf.left + bf.width / 2,
-              y: bf.top + bf.height / 2
+            magnetTarget: Hx ? {
+              x: Kx.left + Kx.width / 2,
+              y: Kx.top + Kx.height / 2
             } : null
           }
         }
-        updateHit(ff) {
+        updateHit(xx) {
           this.lastHitTestMs = performance.now();
-          const tf = this.getPoint(),
-            If = document.elementFromPoint(tf.x, tf.y),
-            bf = If && !(0, wf.m)(If) && (ff => {
-              var tf;
-              const If = zb();
-              return !(If && !If.root.contains(ff) && !ff.closest(".tooltip-container")) || !(null !== (tf = document.getElementById("root")) && void 0 !== tf && tf.contains(ff))
-            })(If) ? If : null;
-          if (bf !== this.hit) return (0, Mf.s)(this.hit, bf, tf), this.hit = bf, void this.setInteractive(bf ? (ff => {
-            const tf = ff.closest(pL);
-            if (tf) {
-              var If, bf;
-              const ff = null !== (If = null === (bf = tf.parentElement) || void 0 === bf ? void 0 : bf.closest("[data-pad-focusable]")) && void 0 !== If ? If : tf;
-              return (0, ft.u)(ff) ? {
+          const Ex = this.getPoint(),
+            Hx = document.elementFromPoint(Ex.x, Ex.y),
+            Kx = Hx && !(0, Sx.o)(Hx) && (xx => {
+              var Ex;
+              const Hx = (0, HK.f)();
+              return !(Hx && !Hx.root.contains(xx) && !xx.closest(".tooltip-container")) || !(null !== (Ex = document.getElementById("root")) && void 0 !== Ex && Ex.contains(xx))
+            })(Hx) ? Hx : null;
+          if (Kx !== this.hit) return (0, mx.o)(this.hit, Kx, Ex), this.hit = Kx, void this.setInteractive(Kx ? (xx => {
+            const Ex = xx.closest(Uv);
+            if (Ex) {
+              var Hx, Kx;
+              const xx = null !== (Hx = null === (Kx = Ex.parentElement) || void 0 === Kx ? void 0 : Kx.closest("[data-pad-focusable]")) && void 0 !== Hx ? Hx : Ex;
+              return (0, Cx.x)(xx) ? {
                 element: null,
                 magnet: null
               } : {
-                element: ff,
-                magnet: tf
+                element: xx,
+                magnet: Ex
               }
             }
-            const ef = HL(ff);
+            const rx = Mv(xx);
             return {
-              element: ef,
-              magnet: ef
+              element: rx,
+              magnet: rx
             }
-          })(bf) : {
+          })(Kx) : {
             element: null,
             magnet: null
           });
-          ff && bf && (0, Mf.s)(bf, bf, tf)
+          xx && Kx && (0, mx.o)(Kx, Kx, Ex)
         }
-        setInteractive(ff) {
+        setInteractive(xx) {
           let {
-            element: tf,
-            magnet: If
-          } = ff;
-          this.interactive = tf, this.magnet = If
+            element: Ex,
+            magnet: Hx
+          } = xx;
+          this.interactive = Ex, this.magnet = Hx
         }
         clearHover() {
-          this.hit && (0, Mf.s)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
+          this.hit && (0, mx.o)(this.hit, null, this.getPoint()), this.hit = null, this.setInteractive({
             element: null,
             magnet: null
           })
         }
         beginPress() {
-          const ff = this.hit;
-          if (!ff || (0, Mf.G)(ff)) return {
+          const xx = this.hit;
+          if (!xx || (0, mx.F)(xx)) return {
             kind: "ignored"
           };
-          const tf = (0, jb.b)(ff),
-            If = ff.closest("[data-pad-slider]");
-          return tf && If ? {
+          const Ex = (0, aK.e)(xx),
+            Hx = xx.closest("[data-pad-slider]");
+          return Ex && Hx ? {
             kind: "slider",
-            slider: If,
-            adjuster: tf
-          } : ((0, Mf.u)(ff, this.getPoint()), {
+            slider: Hx,
+            adjuster: Ex
+          } : ((0, mx.q)(xx, this.getPoint()), {
             kind: "pointer",
-            target: ff
+            target: xx
           })
         }
-        applySliderFraction(ff) {
-          var tf;
-          const If = ff.slider.getBoundingClientRect(),
-            bf = If.height > If.width,
-            ef = null === (tf = ff.slider.querySelector("[data-pad-slider-handle]")) || void 0 === tf ? void 0 : tf.getBoundingClientRect(),
-            Lf = ef ? bf ? ef.height : ef.width : 0,
-            nf = (bf ? If.height : If.width) - Lf;
-          if (nf <= 0) return;
-          const Ef = bf ? If.bottom - Lf / 2 - this.state.y : this.state.x - If.left - Lf / 2;
-          ff.adjuster.setFraction(Math.max(0, Math.min(1, Ef / nf)))
+        applySliderFraction(xx) {
+          var Ex;
+          const Hx = xx.slider.getBoundingClientRect(),
+            Kx = Hx.height > Hx.width,
+            rx = null === (Ex = xx.slider.querySelector("[data-pad-slider-handle]")) || void 0 === Ex ? void 0 : Ex.getBoundingClientRect(),
+            vx = rx ? Kx ? rx.height : rx.width : 0,
+            Bx = (Kx ? Hx.height : Hx.width) - vx;
+          if (Bx <= 0) return;
+          const ox = Kx ? Hx.bottom - vx / 2 - this.state.y : this.state.x - Hx.left - vx / 2;
+          xx.adjuster.setFraction(Math.max(0, Math.min(1, ox / Bx)))
         }
-        updateConfirm(ff, tf) {
-          ff.wasPressed(tf) && (this.press = ff.wokeDevice ? {
+        updateConfirm(xx, Ex) {
+          xx.wasPressed(Ex) && (this.press = xx.wokeDevice ? {
             kind: "ignored"
           } : this.beginPress(), this.draggedSlider = "slider" === this.press.kind ? this.press.slider : null, this.beginRepeat());
-          const If = this.press;
-          if (!If) return;
-          if (ff.isHeld(tf)) return "slider" === If.kind && this.applySliderFraction(If), void this.updateRepeat();
+          const Hx = this.press;
+          if (!Hx) return;
+          if (xx.isHeld(Ex)) return "slider" === Hx.kind && this.applySliderFraction(Hx), void this.updateRepeat();
           this.press = null;
-          const bf = this.repeated;
-          if (this.endRepeat(), !ff.wasReleased(tf)) return void this.endPressWithoutClick(If);
-          const ef = this.getPoint(),
-            Lf = this.hit;
-          if ("slider" === If.kind && If.adjuster.endDrag(), "pointer" === If.kind) {
-            const ff = null !== Lf && void 0 !== Lf ? Lf : If.target.isConnected ? If.target : null;
-            ff && (0, Mf.y)(ff, ef);
-            const tf = Lf && If.target.isConnected && !bf ? ((ff, tf) => {
-              for (let If = ff; If; If = If.parentElement)
-                if (If.contains(tf)) return If;
+          const Kx = this.repeated;
+          if (this.endRepeat(), !xx.wasReleased(Ex)) return void this.endPressWithoutClick(Hx);
+          const rx = this.getPoint(),
+            vx = this.hit;
+          if ("slider" === Hx.kind && Hx.adjuster.endDrag(), "pointer" === Hx.kind) {
+            const xx = null !== vx && void 0 !== vx ? vx : Hx.target.isConnected ? Hx.target : null;
+            xx && (0, mx.s)(xx, rx);
+            const Ex = vx && Hx.target.isConnected && !Kx ? ((xx, Ex) => {
+              for (let Hx = xx; Hx; Hx = Hx.parentElement)
+                if (Hx.contains(Ex)) return Hx;
               return null
-            })(If.target, Lf) : null;
-            tf && (Ie.noteCursorActivation(tf), (0, wf.f)(tf, new MouseEvent("click", (0, Mf.Q)(ef, 0, 0))), (0, Mf.j)(tf), (0, Mf.O)(tf) && (0, Mf.K)(tf))
+            })(Hx.target, vx) : null;
+            Ex && (eK.noteCursorActivation(Ex), (0, Sx.e)(Ex, new MouseEvent("click", (0, mx.P)(rx, 0, 0))), (0, mx.f)(Ex), (0, mx.M)(Ex) && (0, mx.J)(Ex))
           }
         }
         beginRepeat() {
-          var ff, tf, If;
-          const bf = null !== (ff = null === (tf = this.hit) || void 0 === tf ? void 0 : tf.closest("[data-pad-repeat]")) && void 0 !== ff ? ff : null;
-          this.repeatStop = bf, this.repeatKey = null !== (If = null === bf || void 0 === bf ? void 0 : bf.getAttribute("data-pad-repeat")) && void 0 !== If ? If : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
+          var xx, Ex, Hx;
+          const Kx = null !== (xx = null === (Ex = this.hit) || void 0 === Ex ? void 0 : Ex.closest("[data-pad-repeat]")) && void 0 !== xx ? xx : null;
+          this.repeatStop = Kx, this.repeatKey = null !== (Hx = null === Kx || void 0 === Kx ? void 0 : Kx.getAttribute("data-pad-repeat")) && void 0 !== Hx ? Hx : null, this.repeated = !1, this.confirmRepeat.reset(), this.confirmRepeat.update(!0, performance.now())
         }
         updateRepeat() {
-          const ff = this.repeatStop;
-          if (!ff) return;
-          const tf = this.hit;
-          ff.isConnected && !(0, ft.u)(ff) && ff.getAttribute("data-pad-repeat") === this.repeatKey && tf && ff.contains(tf) ? ff.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, Ie.noteCursorActivation(ff), (0, wf.f)(ff, new MouseEvent("click", (0, Mf.Q)(this.getPoint(), 0, 0)))) : this.repeatStop = null
+          const xx = this.repeatStop;
+          if (!xx) return;
+          const Ex = this.hit;
+          xx.isConnected && !(0, Cx.x)(xx) && xx.getAttribute("data-pad-repeat") === this.repeatKey && Ex && xx.contains(Ex) ? xx.hasAttribute("data-pad-repeat-wait") || this.confirmRepeat.update(!0, performance.now()) && (this.repeated = !0, eK.noteCursorActivation(xx), (0, Sx.e)(xx, new MouseEvent("click", (0, mx.P)(this.getPoint(), 0, 0)))) : this.repeatStop = null
         }
         endRepeat() {
           this.repeatStop = null, this.repeated = !1
         }
-        endPressWithoutClick(ff) {
-          "slider" === ff.kind && ff.adjuster.endDrag(), "pointer" === ff.kind && ff.target.isConnected && (0, Mf.y)(ff.target, this.getPoint())
+        endPressWithoutClick(xx) {
+          "slider" === xx.kind && xx.adjuster.endDrag(), "pointer" === xx.kind && xx.target.isConnected && (0, mx.s)(xx.target, this.getPoint())
         }
         cancelPress() {
           this.endRepeat(), this.press && (this.endPressWithoutClick(this.press), this.press = null)
         }
-        updateSecondary(ff, tf) {
-          ff.wasPressed(tf) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !ff.isHeld(tf) && (this.secondaryArmed = !1, ff.wasReleased(tf) && this.hit && (0, Mf.r)(this.hit, this.getPoint(), 2))
+        updateSecondary(xx, Ex) {
+          xx.wasPressed(Ex) && (this.secondaryArmed = null !== this.hit), this.secondaryArmed && !xx.isHeld(Ex) && (this.secondaryArmed = !1, xx.wasReleased(Ex) && this.hit && (0, mx.l)(this.hit, this.getPoint(), 2))
         }
-        updateScroll(ff, tf) {
-          const If = Kf(ff.rightStick, ff.dtMs);
-          if (0 === If.x && 0 === If.y) return void(this.scrollRemainder = {
+        updateScroll(xx, Ex) {
+          const Hx = Ax(xx.rightStick, xx.dtMs);
+          if (0 === Hx.x && 0 === Hx.y) return void(this.scrollRemainder = {
             x: 0,
             y: 0
           });
           this.scrollRemainder = {
-            x: this.scrollRemainder.x + If.x,
-            y: this.scrollRemainder.y + If.y
+            x: this.scrollRemainder.x + Hx.x,
+            y: this.scrollRemainder.y + Hx.y
           };
-          const bf = Math.trunc(this.scrollRemainder.x),
-            ef = Math.trunc(this.scrollRemainder.y);
+          const Kx = Math.trunc(this.scrollRemainder.x),
+            rx = Math.trunc(this.scrollRemainder.y);
           this.scrollRemainder = {
-            x: this.scrollRemainder.x - bf,
-            y: this.scrollRemainder.y - ef
+            x: this.scrollRemainder.x - Kx,
+            y: this.scrollRemainder.y - rx
           };
-          const Lf = this.hit;
-          if (!Lf) return;
-          let nf = !1;
-          if (0 !== ef) {
-            const ff = fn(Lf, "y", ef > 0 ? 1 : -1, tf);
-            ff && (ff.scrollBy({
-              top: ef,
+          const vx = this.hit;
+          if (!vx) return;
+          let Bx = !1;
+          if (0 !== rx) {
+            const xx = Jv(vx, "y", rx > 0 ? 1 : -1, Ex);
+            xx && (xx.scrollBy({
+              top: rx,
               behavior: "instant"
-            }), nf = !0)
+            }), Bx = !0)
           }
-          if (0 !== bf) {
-            const ff = fn(Lf, "x", bf > 0 ? 1 : -1, tf);
-            ff && (ff.scrollBy({
-              left: bf,
+          if (0 !== Kx) {
+            const xx = Jv(vx, "x", Kx > 0 ? 1 : -1, Ex);
+            xx && (xx.scrollBy({
+              left: Kx,
               behavior: "instant"
-            }), nf = !0)
+            }), Bx = !0)
           }
-          nf && (this.lastHitTestMs = -1 / 0)
+          Bx && (this.lastHitTestMs = -1 / 0)
         }
-        Os() {
-          qf.set({
+        ap() {
+          Ox.set({
             x: this.state.x,
             y: this.state.y,
             visible: this.isVisible(),
@@ -4604,494 +4648,494 @@ export const modules = {
           })
         }
       },
-      In = () => {
-        const ff = (0, yf.useMemo)((() => new Zf), []),
-          tf = (0, uf.y)();
-        return (0, yf.useEffect)((() => {
-          if (!tf) return;
-          let If = 0,
-            bf = {
+      mv = () => {
+        const xx = (0, Ix.useMemo)((() => new Jx), []),
+          Ex = (0, Px.x)();
+        return (0, Ix.useEffect)((() => {
+          if (!Ex) return;
+          let Hx = 0,
+            Kx = {
               of: null,
               atMs: 0,
               list: []
             };
-          const ef = document.getElementsByClassName(Sb),
-            Lf = ff => {
-              for (const tf of [...ef]) tf !== ff && tf.classList.remove(Sb)
+          const rx = document.getElementsByClassName(GK),
+            vx = xx => {
+              for (const Ex of [...rx]) Ex !== xx && Ex.classList.remove(GK)
             },
-            nf = () => {
-              var tf;
-              If = requestAnimationFrame(nf);
-              const ef = (() => {
-                const ff = Ie.getFocused();
-                if (Ie.isActive() && null !== ff && void 0 !== ff && ff.isConnected) return ff;
-                const tf = tn.getHighlighted();
-                return null !== tf && void 0 !== tf && tf.isConnected ? tf : null
+            Bx = () => {
+              var Ex;
+              Hx = requestAnimationFrame(Bx);
+              const rx = (() => {
+                const xx = eK.getFocused();
+                if (eK.isActive() && null !== xx && void 0 !== xx && xx.isConnected) return xx;
+                const Ex = ev.getHighlighted();
+                return null !== Ex && void 0 !== Ex && Ex.isConnected ? Ex : null
               })();
-              Lf(ef), ef && !ef.classList.contains(Sb) && ef.classList.add(Sb);
-              const Ef = null !== (tf = null === ef || void 0 === ef ? void 0 : ef.closest("[data-pad-reticle-box]")) && void 0 !== tf ? tf : ef;
-              ff.show(Ef ? ((ff, tf) => {
-                let If = ff.left,
-                  bf = ff.top,
-                  ef = ff.right,
-                  Lf = ff.bottom;
-                for (const nf of tf) {
-                  if (!nf) continue;
-                  const ff = Rf(nf);
-                  If = Math.max(If, ff.left), bf = Math.max(bf, ff.top), ef = Math.min(ef, ff.right), Lf = Math.min(Lf, ff.bottom)
+              vx(rx), rx && !rx.classList.contains(GK) && rx.classList.add(GK);
+              const ox = null !== (Ex = null === rx || void 0 === rx ? void 0 : rx.closest("[data-pad-reticle-box]")) && void 0 !== Ex ? Ex : rx;
+              xx.show(ox ? ((xx, Ex) => {
+                let Hx = xx.left,
+                  Kx = xx.top,
+                  rx = xx.right,
+                  vx = xx.bottom;
+                for (const Bx of Ex) {
+                  if (!Bx) continue;
+                  const xx = gx(Bx);
+                  Hx = Math.max(Hx, xx.left), Kx = Math.max(Kx, xx.top), rx = Math.min(rx, xx.right), vx = Math.min(vx, xx.bottom)
                 }
-                return ef <= If || Lf <= bf ? null : {
-                  left: If,
-                  top: bf,
-                  width: ef - If,
-                  height: Lf - bf
+                return rx <= Hx || vx <= Kx ? null : {
+                  left: Hx,
+                  top: Kx,
+                  width: rx - Hx,
+                  height: vx - Kx
                 }
-              })(Ef.getBoundingClientRect(), (ff => {
-                const tf = performance.now();
-                return (bf.of !== ff || tf - bf.atMs > 500) && (bf = {
-                  of: ff,
-                  atMs: tf,
-                  list: [Qf(ff, "y"), Qf(ff, "x")]
-                }), bf.list
-              })(Ef)) : null)
+              })(ox.getBoundingClientRect(), (xx => {
+                const Ex = performance.now();
+                return (Kx.of !== xx || Ex - Kx.atMs > 500) && (Kx = {
+                  of: xx,
+                  atMs: Ex,
+                  list: [nx(xx, "y"), nx(xx, "x")]
+                }), Kx.list
+              })(ox)) : null)
             };
-          return If = requestAnimationFrame(nf), () => {
-            cancelAnimationFrame(If), Lf(null), ff.hide()
+          return Hx = requestAnimationFrame(Bx), () => {
+            cancelAnimationFrame(Hx), vx(null), xx.hide()
           }
-        }), [tf, ff]), (0, vf.jsx)(xf, {
-          placer: ff,
+        }), [Ex, xx]), (0, Ux.jsx)(ex, {
+          placer: xx,
           className: "PadFocusRing"
         })
       },
-      bn = (ff, tf) => {
-        ff.style.transform = `translate3d(${tf.x}px, ${tf.y}px, 0)`, ff.classList.toggle("Visible", tf.visible), ff.classList.toggle("Pressed", tf.pressed)
+      Lv = (xx, Ex) => {
+        xx.style.transform = `translate3d(${Ex.x}px, ${Ex.y}px, 0)`, xx.classList.toggle("Visible", Ex.visible), xx.classList.toggle("Pressed", Ex.pressed)
       },
-      en = () => {
-        const ff = (0, yf.useRef)(null);
-        return (0, yf.useEffect)((() => {
-          const tf = qf.subscribe((tf => {
-            ff.current && bn(ff.current, tf)
+      Ov = () => {
+        const xx = (0, Ix.useRef)(null);
+        return (0, Ix.useEffect)((() => {
+          const Ex = Ox.subscribe((Ex => {
+            xx.current && Lv(xx.current, Ex)
           }));
-          return ff.current && bn(ff.current, qf.get()), tf
-        }), []), (0, vf.jsx)("div", {
-          ref: ff,
+          return xx.current && Lv(xx.current, Ox.get()), Ex
+        }), []), (0, Ux.jsx)("div", {
+          ref: xx,
           className: "PadCursorView",
           "aria-hidden": "true",
-          children: (0, vf.jsx)("div", {
+          children: (0, Ux.jsx)("div", {
             className: "PadCursorGlyph",
             children: "+"
           })
         })
       },
-      Ln = [{
+      Wv = [{
         id: "google-consent",
         find: () => document.querySelector(".fc-consent-root"),
         startSelectors: [".fc-cta-do-not-consent", ".fc-cta-manage-options"]
       }],
-      nn = "PadOverThirdParty",
-      En = new Set(Ln.map((ff => ff.id))),
-      an = () => {
-        const ff = Ln.map((ff => {
+      iv = "PadOverThirdParty",
+      zv = new Set(Wv.map((xx => xx.id))),
+      Nv = () => {
+        const xx = Wv.map((xx => {
             let {
-              id: tf,
-              find: If,
-              startSelectors: bf
-            } = ff;
-            return (0, Lb.k)({
-              id: tf,
+              id: Ex,
+              find: Hx,
+              startSelectors: Kx
+            } = xx;
+            return (0, HK.m)({
+              id: Ex,
               kind: "popup",
               getRoot: () => {
-                const ff = If(),
-                  tf = ff ? ((ff, tf) => {
-                    var If;
-                    for (const bf of tf) {
-                      const tf = ff.querySelector(bf);
-                      if (tf) return tf
+                const xx = Hx(),
+                  Ex = xx ? ((xx, Ex) => {
+                    var Hx;
+                    for (const Kx of Ex) {
+                      const Ex = xx.querySelector(Kx);
+                      if (Ex) return Ex
                     }
-                    return null !== (If = [...ff.querySelectorAll("button")].find((ff => !ff.matches(".fc-cta-consent")))) && void 0 !== If ? If : null
-                  })(ff, bf) : null;
-                if (ff && tf && !tf.hasAttribute("data-pad-default-focus")) {
-                  for (const tf of ff.querySelectorAll("[data-pad-default-focus]")) tf.removeAttribute("data-pad-default-focus");
-                  for (const tf of ff.querySelectorAll("[data-pad-hint-bar-avoid]")) tf.removeAttribute("data-pad-hint-bar-avoid");
-                  tf.setAttribute("data-pad-default-focus", ""), ((ff, tf) => {
-                    let If = ff;
-                    for (let bf = ff.parentElement; bf && tf.contains(bf) && !(bf.getBoundingClientRect().height >= window.innerHeight / 2); bf = bf.parentElement) If = bf;
-                    return If
-                  })(tf, ff).setAttribute("data-pad-hint-bar-avoid", "")
+                    return null !== (Hx = [...xx.querySelectorAll("button")].find((xx => !xx.matches(".fc-cta-consent")))) && void 0 !== Hx ? Hx : null
+                  })(xx, Kx) : null;
+                if (xx && Ex && !Ex.hasAttribute("data-pad-default-focus")) {
+                  for (const Ex of xx.querySelectorAll("[data-pad-default-focus]")) Ex.removeAttribute("data-pad-default-focus");
+                  for (const Ex of xx.querySelectorAll("[data-pad-hint-bar-avoid]")) Ex.removeAttribute("data-pad-hint-bar-avoid");
+                  Ex.setAttribute("data-pad-default-focus", ""), ((xx, Ex) => {
+                    let Hx = xx;
+                    for (let Kx = xx.parentElement; Kx && Ex.contains(Kx) && !(Kx.getBoundingClientRect().height >= window.innerHeight / 2); Kx = Kx.parentElement) Hx = Kx;
+                    return Hx
+                  })(Ex, xx).setAttribute("data-pad-hint-bar-avoid", "")
                 }
-                return ff
+                return xx
               },
               close: null,
               memoryKey: null
             })
           })),
-          tf = document.documentElement,
-          If = nf.h.onFrame((() => {
-            const ff = (0, uf.j)() ? zb() : null,
-              If = !!ff && (bf = ff.layer, En.has(bf.id));
-            var bf;
-            tf.classList.contains(nn) !== If && tf.classList.toggle(nn, If)
+          Ex = document.documentElement,
+          Hx = Bx.g.onFrame((() => {
+            const xx = (0, Px.l)() ? (0, HK.f)() : null,
+              Hx = !!xx && (Kx = xx.layer, zv.has(Kx.id));
+            var Kx;
+            Ex.classList.contains(iv) !== Hx && Ex.classList.toggle(iv, Hx)
           }));
         return () => {
-          for (const tf of ff) tf();
-          If(), tf.classList.remove(nn)
+          for (const Ex of xx) Ex();
+          Hx(), Ex.classList.remove(iv)
         }
       },
-      dn = "PadLargePointer",
-      cn = () => {
-        (0, yf.useEffect)((() => {
-          const ff = (0, wf.k)(document.body),
-            tf = Ie.install(),
-            If = tn.install(),
-            bf = an();
+      Cv = "PadLargePointer",
+      sv = () => {
+        (0, Ix.useEffect)((() => {
+          const xx = (0, Sx.k)(document.body),
+            Ex = eK.install(),
+            Hx = ev.install(),
+            Kx = Nv();
           return () => {
-            ff(), tf(), If(), bf()
+            xx(), Ex(), Hx(), Kx()
           }
         }), []);
         const {
-          largePointer: ff
-        } = (0, zf.q)(), tf = (0, mL.u)() && ff;
-        return (0, yf.useEffect)((() => {
-          if (tf) return document.documentElement.classList.add(dn), () => {
-            document.documentElement.classList.remove(dn)
+          largePointer: xx
+        } = (0, hx.m)(), Ex = (0, Qv.z)() && xx;
+        return (0, Ix.useEffect)((() => {
+          if (Ex) return document.documentElement.classList.add(Cv), () => {
+            document.documentElement.classList.remove(Cv)
           }
-        }), [tf]), (0, Ef.createPortal)((0, vf.jsxs)(vf.Fragment, {
-          children: [(0, vf.jsx)(qL, {}), (0, vf.jsx)(In, {}), (0, vf.jsx)(en, {})]
+        }), [Ex]), (0, ox.createPortal)((0, Ux.jsxs)(Ux.Fragment, {
+          children: [(0, Ux.jsx)(lv, {}), (0, Ux.jsx)(mv, {}), (0, Ux.jsx)(Ov, {})]
         }), document.body)
       };
-    var sn = If(11290),
-      Dn = If(11318),
-      zn = If(11299);
-    If(11338);
-    const un = (ff, tf) => {
-        const [If, bf] = (0, yf.useState)(!1), [ef, Lf] = (0, yf.useState)(null), nf = (0, yf.useRef)(null), Ef = (0, yf.useCallback)((ff => {
-          nf.current = ff, Lf(ff)
-        }), []), af = (0, yf.useCallback)((() => {
-          bf(!1), Ef(null)
-        }), [Ef]), sf = (0, yf.useCallback)((() => {
-          bf(!0)
-        }), []), Df = (0, yf.useCallback)(((ff, tf) => {
-          Ef((0, zn.D)(ff, tf, nf.current))
-        }), [Ef]);
-        (0, yf.useLayoutEffect)((() => (tf(If), (0, hL.u)(ff, If), df.f.Os(hL.l), () => {
-          tf(!1), (0, hL.u)(ff, !1), df.f.Os(hL.l)
-        })), [If, ff, tf]), (0, Ue.e)("appManagerUpdated|activeInputDevice", (ff => {
-          "gamepad" !== ff && af()
-        })), (0, Ue.e)("appManagerUpdated|gameState", (ff => {
-          "inGame" !== ff && af()
+    var xB = Hx(11469),
+      EB = Hx(11499),
+      HB = Hx(11483);
+    Hx(11545);
+    const KB = (xx, Ex) => {
+        const [Hx, Kx] = (0, Ix.useState)(!1), [rx, vx] = (0, Ix.useState)(null), Bx = (0, Ix.useRef)(null), ox = (0, Ix.useCallback)((xx => {
+          Bx.current = xx, vx(xx)
+        }), []), fx = (0, Ix.useCallback)((() => {
+          Kx(!1), ox(null)
+        }), [ox]), Tx = (0, Ix.useCallback)((() => {
+          Kx(!0)
+        }), []), px = (0, Ix.useCallback)(((xx, Ex) => {
+          ox((0, HB.G)(xx, Ex, Bx.current))
+        }), [ox]);
+        (0, Ix.useLayoutEffect)((() => (Ex(Hx), (0, nv.t)(xx, Hx), cx.l.ap(nv.k), () => {
+          Ex(!1), (0, nv.t)(xx, !1), cx.l.ap(nv.k)
+        })), [Hx, xx, Ex]), (0, or.g)("appManagerUpdated|activeInputDevice", (xx => {
+          "gamepad" !== xx && fx()
+        })), (0, or.g)("appManagerUpdated|gameState", (xx => {
+          "inGame" !== xx && fx()
         }));
-        const zf = () => {
-          (0, sI.l)() && af()
+        const hx = () => {
+          (0, fH.r)() && fx()
         };
-        return (0, Ue.e)("appManagerUpdated|openEverythingMenuName", zf), (0, Ue.e)("appManagerUpdated|openInGameMenuName", zf), {
-          open: If,
-          picked: ef,
-          pickedRef: nf,
-          show: sf,
-          aim: Df,
-          close: af
+        return (0, or.g)("appManagerUpdated|openEverythingMenuName", hx), (0, or.g)("appManagerUpdated|openInGameMenuName", hx), {
+          open: Hx,
+          picked: rx,
+          pickedRef: Bx,
+          show: Tx,
+          aim: px,
+          close: fx
         }
       },
-      Xn = ff => {
+      rB = xx => {
         let {
-          className: tf,
-          slotCount: If,
-          picked: bf,
-          slotLabel: ef,
-          renderSlot: Lf,
-          centre: nf
-        } = ff;
-        const Ef = Array.from({
-          length: If
-        }, ((ff, tf) => tf));
-        return (0, vf.jsx)("div", {
-          className: hf()("EmoteWheelOverlay PadRadialWheel", tf),
-          children: (0, vf.jsxs)("div", {
+          className: Ex,
+          slotCount: Hx,
+          picked: Kx,
+          slotLabel: rx,
+          renderSlot: vx,
+          centre: Bx
+        } = xx;
+        const ox = Array.from({
+          length: Hx
+        }, ((xx, Ex) => Ex));
+        return (0, Ux.jsx)("div", {
+          className: yx()("EmoteWheelOverlay PadRadialWheel", Ex),
+          children: (0, Ux.jsxs)("div", {
             className: "EmoteWheel",
             style: {
-              width: 2 * zn.r + "rem",
-              height: 2 * zn.r + "rem"
+              width: 2 * HB.u + "rem",
+              height: 2 * HB.u + "rem"
             },
-            children: [(0, vf.jsxs)("svg", {
+            children: [(0, Ux.jsxs)("svg", {
               className: "EmoteWheelSvg",
-              viewBox: `0 0 ${zn.m} ${zn.m}`,
-              children: [Ef.map((ff => (0, vf.jsx)("path", {
-                d: (0, zn.u)(ff, If, zn.f, zn.j, zn.l),
-                className: hf()("EmoteWheelWedge", {
-                  EmoteWheelWedgeHighlighted: ff === bf
+              viewBox: `0 0 ${HB.m} ${HB.m}`,
+              children: [ox.map((xx => (0, Ux.jsx)("path", {
+                d: (0, HB.x)(xx, Hx, HB.f, HB.h, HB.i),
+                className: yx()("EmoteWheelWedge", {
+                  EmoteWheelWedgeHighlighted: xx === Kx
                 }),
-                "aria-label": ef(ff)
-              }, ff))), (0, vf.jsx)("circle", {
+                "aria-label": rx(xx)
+              }, xx))), (0, Ux.jsx)("circle", {
                 className: "EmoteWheelOuterRing",
-                cx: zn.f,
-                cy: zn.f,
-                r: zn.l
-              }), (0, vf.jsx)("circle", {
+                cx: HB.f,
+                cy: HB.f,
+                r: HB.i
+              }), (0, Ux.jsx)("circle", {
                 className: "EmoteWheelInnerRing",
-                cx: zn.f,
-                cy: zn.f,
-                r: zn.j
-              }), null !== bf && (0, vf.jsx)("path", {
+                cx: HB.f,
+                cy: HB.f,
+                r: HB.h
+              }), null !== Kx && (0, Ux.jsx)("path", {
                 className: "EmoteWheelWedgeOutline",
-                d: (0, zn.u)(bf, If, zn.f, zn.j, zn.l)
+                d: (0, HB.x)(Kx, Hx, HB.f, HB.h, HB.i)
               })]
-            }), Ef.map((ff => {
-              const tf = (0, zn.x)(ff, If);
-              return (0, vf.jsx)("div", {
-                className: hf()("PadRadialWheelSlot SmallTextBold", {
-                  PadRadialWheelSlotPicked: ff === bf
+            }), ox.map((xx => {
+              const Ex = (0, HB.C)(xx, Hx);
+              return (0, Ux.jsx)("div", {
+                className: yx()("PadRadialWheelSlot SmallTextBold", {
+                  PadRadialWheelSlotPicked: xx === Kx
                 }),
                 style: {
-                  left: `calc(50% + ${zn.e*Math.cos(tf)}rem)`,
-                  top: `calc(50% + ${zn.e*Math.sin(tf)}rem)`
+                  left: `calc(50% + ${HB.c*Math.cos(Ex)}rem)`,
+                  top: `calc(50% + ${HB.c*Math.sin(Ex)}rem)`
                 },
                 "aria-hidden": !0,
-                children: Lf(ff)
-              }, ff)
-            })), (0, vf.jsx)("div", {
+                children: vx(xx)
+              }, xx)
+            })), (0, Ux.jsx)("div", {
               className: "EmoteWheelHint SmallTextBold",
-              children: nf
+              children: Bx
             })]
           })
         })
       },
-      Cn = zL.f.length,
-      wn = () => {
+      vB = Ev.d.length,
+      BB = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = un("chat", VI.q), If = (0, BL.q)();
-        return (0, Ue.e)(VI.m, (() => {
-          tf.open || (0, sn.f)() || (0, Dn.r)() || "inGame" !== af.c.get("gameState") || (0, sI.l)() || !(0, AI.b)() || tf.show()
-        })), (0, Ue.e)(VI.e, (ff => {
-          tf.open && tf.aim(ff, Cn)
-        })), (0, Ue.e)(VI.k, (() => {
-          var ff;
-          if (!tf.open) return;
-          const bf = tf.pickedRef.current;
-          null !== bf ? zL.h.claim(performance.now()) && (tf.close(), null === (ff = (0, AI.b)()) || void 0 === ff || ff.sendLine(If[bf])) : tf.close()
-        })), (0, Ue.e)(VI.i, tf.close), tf.open ? (0, vf.jsx)(Xn, {
+          t: xx
+        } = (0, rx.J)(), Ex = KB("chat", DH.n), Hx = (0, jv.u)();
+        return (0, or.g)(DH.k, (() => {
+          Ex.open || (0, xB.d)() || (0, EB.m)() || "inGame" !== fx.d.get("gameState") || (0, fH.r)() || !(0, nH.d)() || Ex.show()
+        })), (0, or.g)(DH.d, (xx => {
+          Ex.open && Ex.aim(xx, vB)
+        })), (0, or.g)(DH.i, (() => {
+          var xx;
+          if (!Ex.open) return;
+          const Kx = Ex.pickedRef.current;
+          null !== Kx ? Ev.g.claim(performance.now()) && (Ex.close(), null === (xx = (0, nH.d)()) || void 0 === xx || xx.sendLine(Hx[Kx])) : Ex.close()
+        })), (0, or.g)(DH.g, Ex.close), Ex.open ? (0, Ux.jsx)(rB, {
           className: "QuickChatWheel",
-          slotCount: Cn,
-          picked: tf.picked,
-          slotLabel: ff => If[ff],
-          renderSlot: ff => If[ff],
-          centre: null !== tf.picked ? If[tf.picked] : ff("controller:quickChatPick")
+          slotCount: vB,
+          picked: Ex.picked,
+          slotLabel: xx => Hx[xx],
+          renderSlot: xx => Hx[xx],
+          centre: null !== Ex.picked ? Hx[Ex.picked] : xx("controller:quickChatPick")
         }) : null
       },
-      Un = () => {
+      oB = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = un("actionButton", Dn.u), [If, bf] = (0, yf.useState)([]);
-        if ((0, Ue.e)(Dn.m, (ff => {
-            tf.open || (0, sn.f)() || (0, VI.b)() || "inGame" !== af.c.get("gameState") || (0, sI.l)() || (bf(ff), tf.show())
-          })), (0, Ue.e)(Dn.c, (ff => {
-            tf.open && tf.aim(ff, If.length)
-          })), (0, Ue.e)(Dn.j, (() => {
-            if (!tf.open) return;
-            const ff = tf.pickedRef.current;
-            tf.close(), null !== ff && df.f.Os(Dn.p, If[ff])
-          })), (0, Ue.e)(Dn.g, tf.close), !tf.open) return null;
-        const Lf = null !== tf.picked ? If[tf.picked] : null;
-        return (0, vf.jsx)(Xn, {
+          t: xx
+        } = (0, rx.J)(), Ex = KB("actionButton", EB.o), [Hx, Kx] = (0, Ix.useState)([]);
+        if ((0, or.g)(EB.h, (xx => {
+            Ex.open || (0, xB.d)() || (0, DH.b)() || "inGame" !== fx.d.get("gameState") || (0, fH.r)() || (Kx(xx), Ex.show())
+          })), (0, or.g)(EB.b, (xx => {
+            Ex.open && Ex.aim(xx, Hx.length)
+          })), (0, or.g)(EB.f, (() => {
+            if (!Ex.open) return;
+            const xx = Ex.pickedRef.current;
+            Ex.close(), null !== xx && cx.l.ap(EB.j, Hx[xx])
+          })), (0, or.g)(EB.d, Ex.close), !Ex.open) return null;
+        const vx = null !== Ex.picked ? Hx[Ex.picked] : null;
+        return (0, Ux.jsx)(rB, {
           className: "ActionWheel",
-          slotCount: If.length,
-          picked: tf.picked,
-          slotLabel: tf => {
-            const bf = If[tf];
-            return "reload" === bf.kind ? ff("controller:gameplayReload") : "customButton" === bf.kind ? bf.description || bf.icon : "touchButton" === bf.kind && "string" === typeof bf.label ? bf.label : ""
+          slotCount: Hx.length,
+          picked: Ex.picked,
+          slotLabel: Ex => {
+            const Kx = Hx[Ex];
+            return "reload" === Kx.kind ? xx("controller:gameplayReload") : "customButton" === Kx.kind ? Kx.description || Kx.icon : "touchButton" === Kx.kind && "string" === typeof Kx.label ? Kx.label : ""
           },
-          renderSlot: ff => (0, vf.jsx)(Be, {
-            action: If[ff]
+          renderSlot: xx => (0, Ux.jsx)(jr, {
+            action: Hx[xx]
           }),
-          centre: Lf ? (0, vf.jsx)(Be, {
-            action: Lf
-          }) : ff("controller:actionWheelPick")
+          centre: vx ? (0, Ux.jsx)(jr, {
+            action: vx
+          }) : xx("controller:actionWheelPick")
         })
       };
-    var Jn = If(99);
-    const rn = () => ((0, yf.useEffect)((() => {
-        var ff, tf;
-        const If = (0, wf.k)(document.getElementById("root")),
-          bf = (0, uf.f)(),
-          ef = (() => {
-            const ff = [df.f.subscribe(Le.d, (() => {
-                de("blockBreak")
-              })), df.f.subscribe("damagedByOtherPlayer", (0, ee.h)((() => {
-                de("damage")
-              }))), df.f.subscribe("yourAttackHit", (0, ee.h)((ff => {
+    var fB = Hx(113);
+    const cB = () => ((0, Ix.useEffect)((() => {
+        var xx, Ex;
+        const Hx = (0, Sx.k)(document.getElementById("root")),
+          Kx = (0, Px.f)(),
+          rx = (() => {
+            const xx = [cx.l.subscribe(OK.e, (() => {
+                NK("blockBreak")
+              })), cx.l.subscribe("damagedByOtherPlayer", (0, LK.f)((() => {
+                NK("damage")
+              }))), cx.l.subscribe("yourAttackHit", (0, LK.f)((xx => {
                 let {
-                  hitSelf: tf
-                } = ff;
-                tf || de("hit")
+                  hitSelf: Ex
+                } = xx;
+                Ex || NK("hit")
               })))],
-              tf = nf.h.onActivePadChanged((ff => {
-                ff && de("connect")
+              Ex = Bx.g.onActivePadChanged((xx => {
+                xx && NK("connect")
               }));
             return () => {
-              for (const tf of ff) df.f.unsubscribe(tf);
-              tf()
+              for (const Ex of xx) cx.l.unsubscribe(Ex);
+              Ex()
             }
           })(),
-          Lf = (() => {
-            const ff = new Xe({
-              getVisitId: ue.getVisitSessionId,
-              peekVisitId: ue.peekVisitSessionId,
+          vx = (() => {
+            const xx = new Kr({
+              getVisitId: Hr.getVisitSessionId,
+              peekVisitId: Hr.peekVisitSessionId,
               readReportedVisitId: () => {
-                const ff = ze.m.getItem(oe);
-                return "string" === typeof ff ? ff : null
+                const xx = Er.m.getItem(rr);
+                return "string" === typeof xx ? xx : null
               },
-              writeReportedVisitId: ff => {
-                ze.m.setItem(oe, ff)
+              writeReportedVisitId: xx => {
+                Er.m.setItem(rr, xx)
               },
-              isPadActive: uf.j,
+              isPadActive: Px.l,
               getPadFamily: () => {
-                var ff, tf;
-                return null !== (ff = null === (tf = nf.h.getActivePad()) || void 0 === tf ? void 0 : tf.family) && void 0 !== ff ? ff : null
+                var xx, Ex;
+                return null !== (xx = null === (Ex = Bx.g.getActivePad()) || void 0 === Ex ? void 0 : Ex.family) && void 0 !== xx ? xx : null
               },
-              canReport: se.isBloxdGa4Ready,
-              getInputType: De.e,
-              Vs: se.logControllerUsedToGtag
+              canReport: sK.isBloxdGa4Ready,
+              getInputType: xr.e,
+              Dp: sK.logControllerUsedToGtag
             });
-            let tf = 0,
-              If = null;
-            const bf = ef => {
-                null === If && ("notReady" !== ff.check(ef) || null !== If || tf >= 20 || (tf++, If = setTimeout((() => {
-                  If = null, bf(!1)
+            let Ex = 0,
+              Hx = null;
+            const Kx = rx => {
+                null === Hx && ("notReady" !== xx.check(rx) || null !== Hx || Ex >= 20 || (Ex++, Hx = setTimeout((() => {
+                  Hx = null, Kx(!1)
                 }), 3e3)))
               },
-              ef = df.f.subscribe("appManagerUpdated|activeInputDevice", (() => {
-                bf(!0)
+              rx = cx.l.subscribe("appManagerUpdated|activeInputDevice", (() => {
+                Kx(!0)
               })),
-              Lf = (0, ue.onVisitStarted)((() => {
-                tf = 0, bf(!0)
+              vx = (0, Hr.onVisitStarted)((() => {
+                Ex = 0, Kx(!0)
               }));
             return () => {
-              df.f.unsubscribe(ef), Lf(), null !== If && clearTimeout(If)
+              cx.l.unsubscribe(rx), vx(), null !== Hx && clearTimeout(Hx)
             }
           })(),
-          Ef = nf.h.onFrame(((ff, tf, If) => {
-            const bf = (0, uf.n)(ff, If);
-            Df.c.dispatch(ff, tf, bf)
+          ox = Bx.g.onFrame(((xx, Ex, Hx) => {
+            const Kx = (0, Px.n)(xx, Hx);
+            px.e.dispatch(xx, Ex, Kx)
           }));
-        let sf = null !== (ff = null === (tf = nf.h.getActivePad()) || void 0 === tf ? void 0 : tf.family) && void 0 !== ff ? ff : null;
-        const Xf = nf.h.onActivePadChanged((ff => {
-            var tf, If;
-            (Df.c.reset(), (0, uf.s)(), df.f.Os(nf.e, ff), (null !== (tf = null === ff || void 0 === ff ? void 0 : ff.family) && void 0 !== tf ? tf : null) !== sf) && (sf = null !== (If = null === ff || void 0 === ff ? void 0 : ff.family) && void 0 !== If ? If : null, df.f.Os(zf.b, (0, zf.g)()));
-            !ff && (0, uf.j)() && (0, uf.u)(af.c.get("isTouchScreen") ? "touch" : "keyboardMouse")
+        let Tx = null !== (xx = null === (Ex = Bx.g.getActivePad()) || void 0 === Ex ? void 0 : Ex.family) && void 0 !== xx ? xx : null;
+        const Zx = Bx.g.onActivePadChanged((xx => {
+            var Ex, Hx;
+            (px.e.reset(), (0, Px.r)(), cx.l.ap(Bx.e, xx), (null !== (Ex = null === xx || void 0 === xx ? void 0 : xx.family) && void 0 !== Ex ? Ex : null) !== Tx) && (Tx = null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.family) && void 0 !== Hx ? Hx : null, cx.l.ap(hx.c, (0, hx.g)()));
+            !xx && (0, Px.l)() && (0, Px.v)(fx.d.get("isTouchScreen") ? "touch" : "keyboardMouse")
           })),
-          of = () => {
-            "visible" !== document.visibilityState && Df.c.clear()
+          jx = () => {
+            "visible" !== document.visibilityState && px.e.clear()
           },
-          Cf = () => {
-            Df.c.clear()
+          Yx = () => {
+            px.e.clear()
           };
-        document.addEventListener("visibilitychange", of), window.addEventListener("blur", Cf), nf.h.start(), (0, ce.i)();
-        const Uf = null;
+        document.addEventListener("visibilitychange", jx), window.addEventListener("blur", Yx), Bx.g.start(), (0, CK.m)();
+        const dx = null;
         return () => {
-          If(), bf(), ef(), Lf(), Ef(), Xf(), document.removeEventListener("visibilitychange", of), window.removeEventListener("blur", Cf), nf.h.stop(), null === Uf || void 0 === Uf || Uf()
+          Hx(), Kx(), rx(), vx(), ox(), Zx(), document.removeEventListener("visibilitychange", jx), window.removeEventListener("blur", Yx), Bx.g.stop(), null === dx || void 0 === dx || dx()
         }
-      }), []), (0, vf.jsxs)("div", {
+      }), []), (0, Ux.jsxs)("div", {
         className: "ControllerRoot",
-        children: [(0, vf.jsx)(Re, {}), (0, vf.jsx)(xe, {}), (0, vf.jsx)(ie, {}), (0, vf.jsx)(PL, {}), (0, vf.jsx)(cn, {}), (0, vf.jsx)(wn, {}), (0, vf.jsx)(Un, {})]
+        children: [(0, Ux.jsx)(Rr, {}), (0, Ux.jsx)(Xr, {}), (0, Ux.jsx)(qr, {}), (0, Ux.jsx)(Av, {}), (0, Ux.jsx)(sv, {}), (0, Ux.jsx)(BB, {}), (0, Ux.jsx)(oB, {})]
       })),
-      Tn = () => Jn.featureFlags.useControllerSupport ? (0, vf.jsx)(rn, {}) : null;
-    var On = If(10683),
-      kn = If(11342);
-    const Kn = new Set(ce.h),
-      Bn = ff => `${kn.j}${(0,zf.k)()}/${ff}`,
-      Qn = ff => {
-        if (!(0, kn.f)(ff)) return null;
-        const [tf, If] = ff.slice(kn.j.length).split("/");
-        return (0, On.c)(tf) && Kn.has(If) ? (0, ce.e)(tf, If) : null
+      TB = () => fB.featureFlags.useControllerSupport ? (0, Ux.jsx)(cB, {}) : null;
+    var pB = Hx(10861),
+      hB = Hx(11554);
+    const PB = new Set(CK.i),
+      ZB = xx => `${hB.i}${(0,hx.i)()}/${xx}`,
+      jB = xx => {
+        if (!(0, hB.g)(xx)) return null;
+        const [Ex, Hx] = xx.slice(hB.i.length).split("/");
+        return (0, pB.e)(Ex) && PB.has(Hx) ? (0, CK.h)(Ex, Hx) : null
       };
-    var Yn = If(11346);
-    const An = () => {
+    var YB = Hx(11560);
+    const SB = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, uf.y)(), {
-          gameState: If,
-          isUiHidden: bf
-        } = (0, af.m)(["gameState", "isUiHidden"]), {
-          hideButtonHints: Lf,
-          sneakMode: nf
-        } = (0, zf.q)(), [Ef, df] = (0, yf.useState)(Yn.d);
-        return (0, Ue.e)(je.t, df), tf && !bf && "inGame" === If && Ef ? (0, vf.jsxs)("div", {
+          t: xx
+        } = (0, rx.J)(), Ex = (0, Px.x)(), {
+          gameState: Hx,
+          isUiHidden: Kx
+        } = (0, fx.j)(["gameState", "isUiHidden"]), {
+          hideButtonHints: vx,
+          sneakMode: Bx
+        } = (0, hx.m)(), [ox, cx] = (0, Ix.useState)(YB.c);
+        return (0, or.g)(ar.l, cx), Ex && !Kx && "inGame" === Hx && ox ? (0, Ux.jsxs)("div", {
           className: "PadSneakChip SmallTextBold",
-          children: [!Lf && (0, vf.jsx)(Ke, {
-            glyph: (0, sf.h)("toggle" === nf ? "sneak" : "sneakToggle")
-          }), (0, vf.jsx)("span", {
-            children: ff("controller:gameplaySneaking")
+          children: [!vx && (0, Ux.jsx)(Pr, {
+            glyph: (0, Tx.j)("toggle" === Bx ? "sneak" : "sneakToggle")
+          }), (0, Ux.jsx)("span", {
+            children: xx("controller:gameplaySneaking")
           })]
         }) : null
       },
-      Sn = 12,
-      Vn = ff => {
+      dB = 12,
+      GB = xx => {
         let {
-          trigger: tf,
-          className: If,
-          children: bf
-        } = ff;
-        const ef = (0, yf.useRef)(null);
-        return (0, yf.useEffect)((() => {
-          let ff = 0;
-          const If = Qf(tf, "y"),
-            bf = () => {
-              ff = requestAnimationFrame(bf);
-              const Lf = ef.current;
-              if (!Lf || null === tf || void 0 === tf || !tf.isConnected) return;
+          trigger: Ex,
+          className: Hx,
+          children: Kx
+        } = xx;
+        const rx = (0, Ix.useRef)(null);
+        return (0, Ix.useEffect)((() => {
+          let xx = 0;
+          const Hx = nx(Ex, "y"),
+            Kx = () => {
+              xx = requestAnimationFrame(Kx);
+              const vx = rx.current;
+              if (!vx || null === Ex || void 0 === Ex || !Ex.isConnected) return;
               const {
-                left: nf,
-                top: Ef
-              } = function(ff, tf, If) {
-                let bf = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-                  ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const Lf = ff.left + ff.width / 2,
-                  nf = Math.max(Sn, If.width - Sn - tf.width),
-                  Ef = Math.min(Math.max(Lf - tf.width / 2, Sn), nf),
-                  af = If.height - bf;
-                let df = 0,
-                  sf = af;
-                if (ef) {
-                  const ff = Math.max(0, ef.top),
-                    bf = Math.min(af, ef.bottom);
-                  bf - ff >= Math.max(If.height / 2, tf.height + 24) && (df = ff, sf = bf)
+                left: Bx,
+                top: ox
+              } = function(xx, Ex, Hx) {
+                let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+                  rx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const vx = xx.left + xx.width / 2,
+                  Bx = Math.max(dB, Hx.width - dB - Ex.width),
+                  ox = Math.min(Math.max(vx - Ex.width / 2, dB), Bx),
+                  fx = Hx.height - Kx;
+                let cx = 0,
+                  Tx = fx;
+                if (rx) {
+                  const xx = Math.max(0, rx.top),
+                    Kx = Math.min(fx, rx.bottom);
+                  Kx - xx >= Math.max(Hx.height / 2, Ex.height + 24) && (cx = xx, Tx = Kx)
                 }
-                const Df = ff.top + ff.height / 2 < (df + sf) / 2 ? sf - Sn - tf.height : df + Sn;
+                const px = xx.top + xx.height / 2 < (cx + Tx) / 2 ? Tx - dB - Ex.height : cx + dB;
                 return {
-                  left: Ef,
-                  top: Math.max(Sn, Df)
+                  left: ox,
+                  top: Math.max(dB, px)
                 }
-              }(tf.getBoundingClientRect(), {
-                width: Lf.offsetWidth,
-                height: Lf.offsetHeight
+              }(Ex.getBoundingClientRect(), {
+                width: vx.offsetWidth,
+                height: vx.offsetHeight
               }, {
                 width: window.innerWidth,
                 height: window.innerHeight
-              }, parseFloat(document.documentElement.style.getPropertyValue(ZL)) || 0, null !== If && void 0 !== If && If.isConnected ? If.getBoundingClientRect() : null);
-              Lf.style.transform = `translate3d(${Math.round(nf)}px, ${Math.round(Ef)}px, 0)`, Lf.style.visibility = "visible"
+              }, parseFloat(document.documentElement.style.getPropertyValue(Xv)) || 0, null !== Hx && void 0 !== Hx && Hx.isConnected ? Hx.getBoundingClientRect() : null);
+              vx.style.transform = `translate3d(${Math.round(Bx)}px, ${Math.round(ox)}px, 0)`, vx.style.visibility = "visible"
             };
-          return bf(), () => {
-            cancelAnimationFrame(ff)
+          return Kx(), () => {
+            cancelAnimationFrame(xx)
           }
-        }), [tf]), (0, vf.jsx)("div", {
-          ref: ef,
-          className: If,
+        }), [Ex]), (0, Ux.jsx)("div", {
+          ref: rx,
+          className: Hx,
           style: {
             position: "fixed",
             left: 0,
             top: 0,
             visibility: "hidden"
           },
-          children: bf
+          children: Kx
         })
       };
-    var jn = If(1686),
-      Rn = If(11350),
-      Pn = If(1768),
-      yn = If(3990),
-      mn = If(11354),
-      hn = If(11362);
-    const vn = {
+    var uB = Hx(1700),
+      aB = Hx(11565),
+      RB = Hx(1772),
+      tB = Hx(4072),
+      AB = Hx(11570),
+      bB = Hx(11573);
+    const QB = {
         shop: {
           icon: "cart-shopping",
           labelKey: "controller:menusShop"
@@ -5109,539 +5153,541 @@ export const modules = {
           labelKey: "settingsMenu:exitGame"
         }
       },
-      Nn = () => {
+      nB = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, uf.y)(), If = (0, Rn.e)(), bf = (0, Ne.j)("_tasks"), Lf = (0, Ne.j)("_availableLeaderboards");
-        if (!tf) return null;
-        const nf = (ff => {
+          t: xx
+        } = (0, rx.J)(), Ex = (0, Px.x)(), Hx = (0, aB.d)(), Kx = (0, wr.l)("_tasks"), vx = (0, wr.l)("_availableLeaderboards");
+        if (!Ex) return null;
+        const Bx = (xx => {
           let {
-            hasShop: tf,
-            hasTasksOrLeaderboards: If,
-            canInvite: bf
-          } = ff;
-          const ef = [];
-          return tf && ef.push("shop"), If && ef.push("tasks"), bf && ef.push("invite"), ef.push("leave"), ef
+            hasShop: Ex,
+            hasTasksOrLeaderboards: Hx,
+            canInvite: Kx
+          } = xx;
+          const rx = [];
+          return Ex && rx.push("shop"), Hx && rx.push("tasks"), Kx && rx.push("invite"), rx.push("leave"), rx
         })({
-          hasShop: If,
-          hasTasksOrLeaderboards: !(!bf && !Lf),
-          canInvite: (0, yn.e)()
+          hasShop: Hx,
+          hasTasksOrLeaderboards: !(!Kx && !vx),
+          canInvite: (0, tB.b)()
         });
-        return (0, vf.jsx)("div", {
+        return (0, Ux.jsx)("div", {
           className: "PadLobbyShortcuts",
-          children: nf.map((tf => {
+          children: Bx.map((Ex => {
             const {
-              icon: If,
-              labelKey: bf
-            } = vn[tf], ef = "leave" === tf ? Pn.V : Pn.i;
-            return (0, vf.jsx)(ef, {
+              icon: Hx,
+              labelKey: Kx
+            } = QB[Ex], rx = "leave" === Ex ? RB.W : RB.f;
+            return (0, Ux.jsx)(rx, {
               className: "PadLobbyShortcut",
               onClick: () => {
-                (ff => {
-                  switch (ff) {
+                (xx => {
+                  switch (xx) {
                     case "shop":
-                      return df.f.Os(hn.o), void af.c.set({
-                        openEverythingMenuName: cI.r.SHOP
+                      return cx.l.ap(bB.m), void fx.d.set({
+                        openEverythingMenuName: oH.l.SHOP
                       });
                     case "tasks":
-                      return void df.f.Os("toggleMenu", "retentionFeatures");
+                      return void cx.l.ap("toggleMenu", "retentionFeatures");
                     case "invite":
-                      return void(0, yn.k)();
+                      return void(0, tB.e)();
                     case "leave":
-                      (0, mn.e)()
+                      (0, AB.c)()
                   }
-                })(tf)
+                })(Ex)
               },
-              children: (0, vf.jsxs)("div", {
+              children: (0, Ux.jsxs)("div", {
                 className: "PadLobbyShortcutInner",
-                children: [(0, vf.jsx)(jn.b, {
-                  name: If
-                }), (0, vf.jsx)("span", {
-                  children: ff(bf)
+                children: [(0, Ux.jsx)(uB.c, {
+                  name: Hx
+                }), (0, Ux.jsx)("span", {
+                  children: xx(Kx)
                 })]
               })
-            }, tf)
+            }, Ex)
           }))
         })
       };
-    var Gn = If(2387);
-    const Zn = Xf.B,
-      xn = ["forward", "backward", "left", "right", "sprint"],
-      Mn = ff => ff.ctrlKey || ff.altKey || "Alt" === ff.key || "ArrowUp" === ff.key || "ArrowDown" === ff.key || "Tab" === ff.code || "/" === ff.key || "Slash" === ff.code;
-    class Wn {
+    var wB = Hx(2407);
+    const DB = Zx.u,
+      FB = ["forward", "backward", "left", "right", "sprint"],
+      XB = xx => xx.ctrlKey || xx.altKey || "Alt" === xx.key || "ArrowUp" === xx.key || "ArrowDown" === xx.key || "Tab" === xx.code || "/" === xx.key || "Slash" === xx.code;
+    class qB {
       constructor() {
-        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(Xf.cb).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
+        this.armed = !1, this.swallowedKeys = new Set, this.previousHeld = new Array(Zx.R).fill(!1), this.leftStickWasPressed = !1, this.rightStickWasPressed = !1, this.consumeNextFrame = !1, this.consumeAfterContinue = !1
       }
-      setArmed(ff) {
-        this.armed = ff
+      setArmed(xx) {
+        this.armed = xx
       }
       blocksGameplay() {
         return this.armed || this.consumeNextFrame
       }
-      onKeyDown(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        return !this.armed || tf ? !ff.repeat && this.swallowedKeys.delete(ff.code) ? {
+      onKeyDown(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        return !this.armed || Ex ? !xx.repeat && this.swallowedKeys.delete(xx.code) ? {
           swallow: !1,
           continues: !1
         } : {
-          swallow: this.swallowedKeys.has(ff.code),
+          swallow: this.swallowedKeys.has(xx.code),
           continues: !1
-        } : "Escape" === ff.key || ff.repeat && !this.swallowedKeys.has(ff.code) ? {
+        } : "Escape" === xx.key || xx.repeat && !this.swallowedKeys.has(xx.code) ? {
           swallow: !1,
           continues: !1
-        } : If ? {
+        } : Hx ? {
           swallow: !1,
           continues: !0
-        } : (this.swallowedKeys.add(ff.code), {
+        } : (this.swallowedKeys.add(xx.code), {
           swallow: !0,
-          continues: (0, uf.g)(ff)
+          continues: (0, Px.h)(xx)
         })
       }
-      onKeyUp(ff) {
-        return this.swallowedKeys.delete(ff.code)
+      onKeyUp(xx) {
+        return this.swallowedKeys.delete(xx.code)
       }
       forgetKeys() {
         this.swallowedKeys.clear()
       }
-      onPadFrame(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const ef = (0, Xf.t)(ff.values, this.previousHeld),
-          Lf = null === If ? -1 : (0, Xf.n)(If),
-          nf = Lf >= 0 && ef[Lf] && !this.previousHeld[Lf],
-          Ef = ef.some(((ff, tf) => ff && !this.previousHeld[tf] && tf !== Lf)),
-          af = Math.hypot(ff.leftStick.x, ff.leftStick.y) >= Zn,
-          df = Math.hypot(ff.rightStick.x, ff.rightStick.y) >= Zn,
-          sf = af && !this.leftStickWasPressed || df && !this.rightStickWasPressed;
-        this.previousHeld = ef, this.leftStickWasPressed = af, this.rightStickWasPressed = df;
-        let Df = !1;
-        this.consumeNextFrame && (this.consumeNextFrame = !1, Df = !0);
-        const zf = !tf && nf && !bf,
-          uf = !zf && this.armed && !tf && (Ef || sf);
-        return (zf || uf) && (this.consumeNextFrame = !0, this.consumeAfterContinue = uf, Df = !0), {
-          continues: uf,
-          back: zf,
-          consumeHeld: Df
+      onPadFrame(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          Kx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const rx = (0, Zx.o)(xx.values, this.previousHeld),
+          vx = null === Hx ? -1 : (0, Zx.l)(Hx),
+          Bx = vx >= 0 && rx[vx] && !this.previousHeld[vx],
+          ox = rx.some(((xx, Ex) => xx && !this.previousHeld[Ex] && Ex !== vx)),
+          fx = Math.hypot(xx.leftStick.x, xx.leftStick.y) >= DB,
+          cx = Math.hypot(xx.rightStick.x, xx.rightStick.y) >= DB,
+          Tx = fx && !this.leftStickWasPressed || cx && !this.rightStickWasPressed;
+        this.previousHeld = rx, this.leftStickWasPressed = fx, this.rightStickWasPressed = cx;
+        let px = !1;
+        this.consumeNextFrame && (this.consumeNextFrame = !1, px = !0);
+        const hx = !Ex && Bx && !Kx,
+          Px = !hx && this.armed && !Ex && (ox || Tx);
+        return (hx || Px) && (this.consumeNextFrame = !0, this.consumeAfterContinue = Px, px = !0), {
+          continues: Px,
+          back: hx,
+          consumeHeld: px
         }
       }
       consumeLeavesMoveStick() {
         return this.consumeAfterContinue
       }
     }
-    const qn = new Set([...Gn.m, ...Gn.A]),
-      gn = ff => ((ff, tf, If) => {
-        const bf = Object.keys(tf).filter((bf => !If.has(bf) && tf[bf].includes(ff)));
-        return bf.length > 0 && bf.every((ff => xn.includes(ff)))
-      })(ff, Gn.v, qn),
-      pn = (ff, tf, If) => {
-        const bf = new Wn,
-          ef = ff => {
-            if (!ff.isTrusted) return;
+    const gB = new Set([...wB.k, ...wB.E]),
+      VB = xx => ((xx, Ex, Hx) => {
+        const Kx = Object.keys(Ex).filter((Kx => !Hx.has(Kx) && Ex[Kx].includes(xx)));
+        return Kx.length > 0 && Kx.every((xx => FB.includes(xx)))
+      })(xx, wB.v, gB),
+      IB = (xx, Ex, Hx) => {
+        const Kx = new qB,
+          rx = xx => {
+            if (!xx.isTrusted) return;
             const {
-              swallow: If,
-              continues: ef
-            } = bf.onKeyDown(ff, !(0, uf.F)(ff) || (0, be.j)() || (0, sI.l)(), gn(ff.code));
-            If && (ff.stopImmediatePropagation(), Mn(ff) && ff.preventDefault()), ef && ((0, uf.u)("keyboardMouse"), tf())
+              swallow: Hx,
+              continues: rx
+            } = Kx.onKeyDown(xx, !(0, Px.B)(xx) || (0, mK.l)() || (0, fH.r)(), VB(xx.code));
+            Hx && (xx.stopImmediatePropagation(), XB(xx) && xx.preventDefault()), rx && ((0, Px.v)("keyboardMouse"), Ex())
           },
-          Lf = ff => {
-            ff.isTrusted && bf.onKeyUp(ff) && (ff.stopImmediatePropagation(), Mn(ff) && ff.preventDefault())
+          vx = xx => {
+            xx.isTrusted && Kx.onKeyUp(xx) && (xx.stopImmediatePropagation(), XB(xx) && xx.preventDefault())
           },
-          Ef = () => {
-            bf.forgetKeys()
+          ox = () => {
+            Kx.forgetKeys()
           };
-        window.addEventListener("keydown", ef, !0), window.addEventListener("keyup", Lf, !0), window.addEventListener("blur", Ef);
-        const af = nf.h.onFrame((ff => {
-            const ef = Df.c.getActiveConsumerName(),
-              Lf = If(),
-              nf = Lf ? (0, sf.h)("menuBack") : null,
-              Ef = null !== ef && "gameplay" !== ef,
+        window.addEventListener("keydown", rx, !0), window.addEventListener("keyup", vx, !0), window.addEventListener("blur", ox);
+        const fx = Bx.g.onFrame((xx => {
+            const rx = px.e.getActiveConsumerName(),
+              vx = Hx(),
+              Bx = vx ? (0, Tx.j)("menuBack") : null,
+              ox = null !== rx && "gameplay" !== rx,
               {
-                continues: af,
-                back: df,
-                consumeHeld: Xf
-              } = bf.onPadFrame(ff, Ef, nf, (0, uf.k)(ff));
-            if (Xf) {
-              const ff = (0, zf.g)().swapSticks ? "right" : "left";
-              Df.c.consumeAllHeld(bf.consumeLeavesMoveStick() ? ff : null)
+                continues: fx,
+                back: cx,
+                consumeHeld: Zx
+              } = Kx.onPadFrame(xx, ox, Bx, (0, Px.m)(xx));
+            if (Zx) {
+              const xx = (0, hx.g)().swapSticks ? "right" : "left";
+              px.e.consumeAllHeld(Kx.consumeLeavesMoveStick() ? xx : null)
             }
-            df ? null === Lf || void 0 === Lf || Lf() : af && tf()
+            cx ? null === vx || void 0 === vx || vx() : fx && Ex()
           })),
-          df = (0, be.m)(`pressToContinue:${ff}`, (() => bf.blocksGameplay()));
+          cx = (0, mK.n)(`pressToContinue:${xx}`, (() => Kx.blocksGameplay()));
         return {
-          setArmed: ff => {
-            bf.setArmed(ff)
+          setArmed: xx => {
+            Kx.setArmed(xx)
           },
           dispose: () => {
-            window.removeEventListener("keydown", ef, !0), window.removeEventListener("keyup", Lf, !0), window.removeEventListener("blur", Ef), af(), df()
+            window.removeEventListener("keydown", rx, !0), window.removeEventListener("keyup", vx, !0), window.removeEventListener("blur", ox), fx(), cx()
           }
         }
       };
-    var Fn = If(8814),
-      Hn = If(5737),
-      fE = If(5414),
-      tE = If(10689);
-    const IE = ff => {
+    var lB = Hx(9104),
+      yB = Hx(5892),
+      UB = Hx(5038),
+      kB = Hx(10865);
+    const MB = xx => {
         let {
-          text: tf
-        } = ff;
-        return (0, vf.jsx)("div", {
+          text: Ex
+        } = xx;
+        return (0, Ux.jsx)("div", {
           className: "ControllerSettingsHeading",
-          children: tf
+          children: Ex
         })
       },
-      bE = ff => {
+      JB = xx => {
         let {
-          label: tf,
-          hint: If,
-          options: bf,
-          value: Lf,
-          onChange: nf
-        } = ff;
+          label: Ex,
+          hint: Hx,
+          options: Kx,
+          value: vx,
+          onChange: Bx
+        } = xx;
         const {
-          t: Ef
-        } = (0, ef.B)();
-        return (0, vf.jsx)("div", {
+          t: ox
+        } = (0, rx.J)();
+        return (0, Ux.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, vf.jsxs)("div", {
+          children: (0, Ux.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: [(0, vf.jsxs)("div", {
+            children: [(0, Ux.jsxs)("div", {
               className: "ControllerChoiceText",
-              children: [(0, vf.jsx)("div", {
+              children: [(0, Ux.jsx)("div", {
                 className: "SliderText",
-                children: tf
-              }), If && (0, vf.jsx)("div", {
+                children: Ex
+              }), Hx && (0, Ux.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: If
+                children: Hx
               })]
-            }), (0, vf.jsx)(fE.d, {
-              options: bf.map((ff => ({
-                label: "label" in ff ? ff.label : Ef(ff.labelKey),
-                value: ff.value
+            }), (0, Ux.jsx)(UB.d, {
+              options: Kx.map((xx => ({
+                label: "label" in xx ? xx.label : ox(xx.labelKey),
+                value: xx.value
               }))),
-              value: Lf,
-              onChange: ff => {
-                nf(ff.value)
+              value: vx,
+              onChange: xx => {
+                Bx(xx.value)
               }
             })]
           })
         })
       },
-      eE = ff => {
+      eB = xx => {
         let {
-          settingKey: tf,
-          label: If,
-          range: bf,
-          format: ef
-        } = ff;
-        const Lf = (0, zf.q)();
-        return (0, vf.jsx)(Fn.k, {
-          name: If,
-          min: bf.min,
-          max: bf.max,
-          step: bf.step,
-          padStep: bf.step,
-          initValue: Lf[tf],
-          format: ef,
-          onChange: ff => {
-            (0, zf.m)({
-              [tf]: (0, tE.t)(ff, bf)
+          settingKey: Ex,
+          label: Hx,
+          range: Kx,
+          format: rx
+        } = xx;
+        const vx = (0, hx.m)();
+        return (0, Ux.jsx)(lB.i, {
+          name: Hx,
+          min: Kx.min,
+          max: Kx.max,
+          step: Kx.step,
+          padStep: Kx.step,
+          initValue: vx[Ex],
+          format: rx,
+          onChange: xx => {
+            (0, hx.l)({
+              [Ex]: (0, kB.z)(xx, Kx)
             })
           }
         })
       };
-    var LE = If(11364),
-      nE = If(11373);
-    const EE = ff => ff instanceof DOMException && ("SecurityError" === ff.name || "NotAllowedError" === ff.name),
-      aE = ff => {
-        const [tf] = [...ff.controllers].sort(((ff, tf) => nE.v[ff] - nE.v[tf]));
-        return nE.s[tf]
+    var mB = Hx(11579),
+      LB = Hx(11581);
+    const OB = xx => xx instanceof DOMException && ("SecurityError" === xx.name || "NotAllowedError" === xx.name),
+      WB = xx => {
+        const [Ex] = [...xx.controllers].sort(((xx, Ex) => LB.l[xx] - LB.l[Ex]));
+        return LB.k[Ex]
       },
-      dE = ff => {
-        (0, LE.b)().allowPhoneMotion().catch((tf => {
-          ff && EE(tf) ? ff() : console.warn("Could not enable the motion sensor", tf)
+      iB = xx => {
+        (0, mB.c)().allowPhoneMotion().catch((Ex => {
+          xx && OB(Ex) ? xx() : console.warn("Could not enable the motion sensor", Ex)
         }))
       },
-      cE = {
+      zB = {
         waiting: "controller:settingsGyroPhoneWaiting",
         noSensor: "controller:settingsGyroPhoneNoSensor",
         on: "controller:settingsGyroPhoneOn",
         denied: "controller:settingsGyroPhoneDenied"
       },
-      sE = ff => {
+      NB = xx => {
         let {
-          status: tf
-        } = ff;
+          status: Ex
+        } = xx;
         const {
-          t: If
-        } = (0, ef.B)(), [bf, Lf] = (0, yf.useState)(null), nf = `${tf.controllers.join(",")}|${tf.phoneMotion}`;
-        (0, yf.useEffect)((() => {
-          Lf(null)
-        }), [nf]);
-        const Ef = () => {
-          (0, LE.b)().connectController().then((ff => {
-            Lf(ff > 0 ? "openFailed" : null)
-          })).catch((ff => {
-            EE(ff) ? Lf("needsClick") : console.warn("Could not connect motion controller", ff)
+          t: Hx
+        } = (0, rx.J)(), [Kx, vx] = (0, Ix.useState)(null), Bx = `${Ex.controllers.join(",")}|${Ex.phoneMotion}`;
+        (0, Ix.useEffect)((() => {
+          vx(null)
+        }), [Bx]);
+        const ox = () => {
+          (0, mB.c)().connectController().then((xx => {
+            vx(xx > 0 ? "openFailed" : null)
+          })).catch((xx => {
+            OB(xx) ? vx("needsClick") : console.warn("Could not connect motion controller", xx)
           }))
         };
-        if (tf.hidSupported) {
-          let ff = If("controller:settingsGyroConnectHint");
-          return "needsClick" === bf ? ff = If("controller:settingsGyroConnectNeedsClick") : "openFailed" === bf ? ff = If("controller:settingsGyroOpenFailed") : tf.controllers.length > 0 && (ff = If("controller:settingsGyroConnected", {
-            name: aE(tf)
-          })), (0, vf.jsx)("div", {
+        if (Ex.hidSupported) {
+          let xx = Hx("controller:settingsGyroConnectHint");
+          return "needsClick" === Kx ? xx = Hx("controller:settingsGyroConnectNeedsClick") : "openFailed" === Kx ? xx = Hx("controller:settingsGyroOpenFailed") : Ex.controllers.length > 0 && (xx = Hx("controller:settingsGyroConnected", {
+            name: WB(Ex)
+          })), (0, Ux.jsx)("div", {
             className: "SettingBox ControllerChoiceSetting",
-            children: (0, vf.jsxs)("div", {
+            children: (0, Ux.jsxs)("div", {
               className: "ControllerChoiceRow",
-              children: [(0, vf.jsx)("div", {
+              children: [(0, Ux.jsx)("div", {
                 className: "ControllerSettingsHint",
-                children: ff
-              }), (0, vf.jsx)(Pn.i, {
-                onClick: Ef,
-                children: If("controller:settingsGyroConnect")
+                children: xx
+              }), (0, Ux.jsx)(RB.f, {
+                onClick: ox,
+                children: Hx("controller:settingsGyroConnect")
               })]
             })
           })
         }
-        if ("needsPermission" === tf.phoneMotion) return (0, vf.jsx)("div", {
+        if ("needsPermission" === Ex.phoneMotion) return (0, Ux.jsx)("div", {
           className: "SettingBox ControllerChoiceSetting",
-          children: (0, vf.jsxs)("div", {
+          children: (0, Ux.jsxs)("div", {
             className: "ControllerChoiceRow",
-            children: ["needsTap" === bf && (0, vf.jsx)("div", {
+            children: ["needsTap" === Kx && (0, Ux.jsx)("div", {
               className: "ControllerSettingsHint",
-              children: If("controller:settingsGyroAllowNeedsTap")
-            }), (0, vf.jsx)(Pn.i, {
+              children: Hx("controller:settingsGyroAllowNeedsTap")
+            }), (0, Ux.jsx)(RB.f, {
               onClick: () => {
-                dE((() => {
-                  Lf("needsTap")
+                iB((() => {
+                  vx("needsTap")
                 }))
               },
-              children: If("controller:settingsGyroAllowMotion")
+              children: Hx("controller:settingsGyroAllowMotion")
             })]
           })
         });
-        const af = cE[tf.phoneMotion];
-        return af ? (0, vf.jsx)("div", {
+        const fx = zB[Ex.phoneMotion];
+        return fx ? (0, Ux.jsx)("div", {
           className: "ControllerSettingsHint",
-          children: If(af)
+          children: Hx(fx)
         }) : null
       },
-      DE = () => {
+      CB = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, zf.q)(), If = (0, LE.e)(), bf = (0, uf.B)(), Lf = !If.hidSupported && If.phoneSupported && !If.padConnected, nf = (If.hidSupported || If.phoneSupported) && !Lf, Ef = (0, sf.h)("pause");
-        return (0, vf.jsxs)(vf.Fragment, {
-          children: [(0, vf.jsx)(IE, {
-            text: ff("controller:settingsGyro")
-          }), Lf && (0, vf.jsx)("div", {
+          t: xx
+        } = (0, rx.J)(), Ex = (0, hx.m)(), Hx = (0, mB.e)(), Kx = (0, Px.z)(), vx = !Hx.hidSupported && Hx.phoneSupported && !Hx.padConnected, Bx = (Hx.hidSupported || Hx.phoneSupported) && !vx, ox = (0, Tx.j)("pause");
+        return (0, Ux.jsxs)(Ux.Fragment, {
+          children: [(0, Ux.jsx)(MB, {
+            text: xx("controller:settingsGyro")
+          }), vx && (0, Ux.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: ff("controller:settingsGyroPhoneNeedsController")
-          }), !nf && !Lf && (0, vf.jsx)("div", {
+            children: xx("controller:settingsGyroPhoneNeedsController")
+          }), !Bx && !vx && (0, Ux.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: ff(If.hidBlocked || If.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
-          }), nf && (0, vf.jsx)(Fn.e, {
-            label: ff(If.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
-            checked: tf.gyroAiming,
-            onClick: ff => {
-              var tf, If;
-              (0, zf.m)({
-                gyroAiming: ff
+            children: xx(Hx.hidBlocked || Hx.phoneBlocked ? "controller:settingsGyroBlocked" : "controller:settingsGyroUnsupported")
+          }), Bx && (0, Ux.jsx)(lB.d, {
+            label: xx(Hx.hidSupported ? "controller:settingsGyroToggle" : "controller:settingsGyroTogglePhone"),
+            checked: Ex.gyroAiming,
+            onClick: xx => {
+              var Ex, Hx;
+              (0, hx.l)({
+                gyroAiming: xx
               });
-              const bf = null === (tf = null === (If = navigator.userActivation) || void 0 === If ? void 0 : If.isActive) || void 0 === tf || tf;
-              if (!ff || !bf) return;
-              const ef = (0, LE.b)(),
-                Lf = ef.getStatus();
-              Lf.hidSupported ? ef.connectControllerIfNoneGranted().catch((ff => {
-                console.warn("Motion controller picker unavailable", ff)
-              })) : "needsPermission" === Lf.phoneMotion && dE()
+              const Kx = null === (Ex = null === (Hx = navigator.userActivation) || void 0 === Hx ? void 0 : Hx.isActive) || void 0 === Ex || Ex;
+              if (!xx || !Kx) return;
+              const rx = (0, mB.c)(),
+                vx = rx.getStatus();
+              vx.hidSupported ? rx.connectControllerIfNoneGranted().catch((xx => {
+                console.warn("Motion controller picker unavailable", xx)
+              })) : "needsPermission" === vx.phoneMotion && iB()
             },
-            circleInfoText: ff(If.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
-          }), nf && If.hidSupported && (0, vf.jsx)("div", {
+            circleInfoText: xx(Hx.hidSupported ? "controller:settingsGyroToggleInfo" : "controller:settingsGyroToggleInfoPhone")
+          }), Bx && Hx.hidSupported && (0, Ux.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: ff("controller:settingsGyroSteamHint")
-          }), nf && tf.gyroAiming && (0, vf.jsxs)(vf.Fragment, {
-            children: [(0, vf.jsx)(sE, {
-              status: If
-            }), (0, vf.jsx)(eE, {
+            children: xx("controller:settingsGyroSteamHint")
+          }), Bx && Ex.gyroAiming && (0, Ux.jsxs)(Ux.Fragment, {
+            children: [(0, Ux.jsx)(NB, {
+              status: Hx
+            }), (0, Ux.jsx)(eB, {
               settingKey: "gyroSensitivity",
-              label: ff("controller:settingsGyroSensitivity"),
-              range: tE.M,
-              format: tE.H
-            }), (0, vf.jsx)(bE, {
-              label: ff("controller:settingsGyroActivation"),
-              hint: "aiming" === tf.gyroActivation && (0, vf.jsx)(Hn.d, {
-                text: ff("controller:settingsGyroAimingHint", {
-                  button: Hn.h
+              label: xx("controller:settingsGyroSensitivity"),
+              range: kB.W,
+              format: kB.O
+            }), (0, Ux.jsx)(JB, {
+              label: xx("controller:settingsGyroActivation"),
+              hint: "aiming" === Ex.gyroActivation && (0, Ux.jsx)(yB.b, {
+                text: xx("controller:settingsGyroAimingHint", {
+                  button: yB.c
                 }),
-                glyph: (0, sf.h)("use")
+                glyph: (0, Tx.j)("use")
               }),
-              options: tE.L,
-              value: tf.gyroActivation,
-              onChange: ff => {
-                (0, zf.m)({
-                  gyroActivation: ff
+              options: kB.T,
+              value: Ex.gyroActivation,
+              onChange: xx => {
+                (0, hx.l)({
+                  gyroActivation: xx
                 })
               }
-            }), "button" === tf.gyroActivation && (0, vf.jsx)(bE, {
-              label: ff("controller:settingsGyroButton"),
-              hint: ff("controller:settingsGyroButtonHint"),
-              options: tE.r.filter((ff => ff !== Ef || ff === tf.gyroButton)).map((ff => ({
-                label: ke(bf, ff),
-                value: ff
+            }), "button" === Ex.gyroActivation && (0, Ux.jsx)(JB, {
+              label: xx("controller:settingsGyroButton"),
+              hint: xx("controller:settingsGyroButtonHint"),
+              options: kB.u.filter((xx => xx !== ox || xx === Ex.gyroButton)).map((xx => ({
+                label: hr(Kx, xx),
+                value: xx
               }))),
-              value: tf.gyroButton,
-              onChange: ff => {
-                (0, zf.m)({
-                  gyroButton: ff
+              value: Ex.gyroButton,
+              onChange: xx => {
+                (0, hx.l)({
+                  gyroButton: xx
                 })
               }
             })]
           })]
         })
       };
-    var zE = If(1990);
-    const uE = () => {
+    var sB = Hx(2011);
+    const xo = () => {
       const {
-        t: ff
-      } = (0, ef.B)(), tf = (0, zf.q)(), If = (0, uf.B)();
-      return (0, vf.jsxs)(vf.Fragment, {
-        children: [(0, vf.jsx)(IE, {
-          text: ff("controller:settingsAccessibility")
-        }), (0, vf.jsx)(Fn.e, {
-          label: ff("controller:settingsSwapConfirmBack"),
-          checked: (0, sf.E)(tf.swapConfirmBack, If),
-          onClick: ff => {
-            (0, zf.m)({
-              swapConfirmBack: ff === (0, sf.E)(null, If) ? null : ff
-            }), zE.j.showMessage({
+        t: xx
+      } = (0, rx.J)(), Ex = (0, hx.m)(), Hx = (0, Px.z)();
+      return (0, Ux.jsxs)(Ux.Fragment, {
+        children: [(0, Ux.jsx)(MB, {
+          text: xx("controller:settingsAccessibility")
+        }), (0, Ux.jsx)(lB.d, {
+          label: xx("controller:settingsSwapConfirmBack"),
+          checked: (0, Tx.C)(Ex.swapConfirmBack, Hx),
+          onClick: xx => {
+            (0, hx.l)({
+              swapConfirmBack: xx === (0, Tx.C)(null, Hx) ? null : xx
+            }), sB.l.showMessage({
               translationKey: "controller:settingsSwapToast"
             })
           },
-          circleInfoText: ff("controller:settingsSwapConfirmBackInfo")
-        }), (0, vf.jsx)(bE, {
-          label: ff("controller:settingsButtonRepeat"),
-          hint: ff("controller:settingsButtonRepeatHint"),
-          options: tE.p,
-          value: tf.buttonRepeat,
-          onChange: ff => {
-            (0, zf.m)({
-              buttonRepeat: ff
+          circleInfoText: xx("controller:settingsSwapConfirmBackInfo")
+        }), (0, Ux.jsx)(JB, {
+          label: xx("controller:settingsButtonRepeat"),
+          hint: xx("controller:settingsButtonRepeatHint"),
+          options: kB.t,
+          value: Ex.buttonRepeat,
+          onChange: xx => {
+            (0, hx.l)({
+              buttonRepeat: xx
             })
           }
-        }), (0, vf.jsx)(bE, {
-          label: ff("controller:settingsTapHoldTime"),
-          hint: ff("controller:settingsTapHoldTimeHint"),
-          options: tE.jb,
-          value: tf.tapHoldTime,
-          onChange: ff => {
-            (0, zf.m)({
-              tapHoldTime: ff
+        }), (0, Ux.jsx)(JB, {
+          label: xx("controller:settingsTapHoldTime"),
+          hint: xx("controller:settingsTapHoldTimeHint"),
+          options: kB.Ab,
+          value: Ex.tapHoldTime,
+          onChange: xx => {
+            (0, hx.l)({
+              tapHoldTime: xx
             })
           }
-        }), (0, vf.jsx)(bE, {
-          label: ff("controller:settingsEmoteButton"),
-          hint: ff("wheel" === tf.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
-          options: tE.B,
-          value: tf.emoteButton,
-          onChange: ff => {
-            (0, zf.m)({
-              emoteButton: ff
+        }), (0, Ux.jsx)(JB, {
+          label: xx("controller:settingsEmoteButton"),
+          hint: xx("wheel" === Ex.emoteButton ? "controller:settingsEmoteButtonWheelHint" : "controller:settingsEmoteButtonTapHoldHint"),
+          options: kB.I,
+          value: Ex.emoteButton,
+          onChange: xx => {
+            (0, hx.l)({
+              emoteButton: xx
             })
           }
-        }), (0, vf.jsx)(bE, {
-          label: ff("controller:settingsAttackMode"),
-          hint: ff("toggle" === tf.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
-          options: tE.l,
-          value: tf.attackMode,
-          onChange: ff => {
-            (0, zf.m)({
-              attackMode: ff
+        }), (0, Ux.jsx)(JB, {
+          label: xx("controller:settingsAttackMode"),
+          hint: xx("toggle" === Ex.attackMode ? "controller:settingsAttackToggleHint" : "controller:settingsAttackHoldHint"),
+          options: kB.p,
+          value: Ex.attackMode,
+          onChange: xx => {
+            (0, hx.l)({
+              attackMode: xx
             })
           }
-        }), (0, vf.jsx)(Fn.e, {
-          label: ff("controller:settingsLargePointer"),
-          checked: tf.largePointer,
-          onClick: ff => {
-            (0, zf.m)({
-              largePointer: ff
+        }), (0, Ux.jsx)(lB.d, {
+          label: xx("controller:settingsLargePointer"),
+          checked: Ex.largePointer,
+          onClick: xx => {
+            (0, hx.l)({
+              largePointer: xx
             })
           },
-          circleInfoText: ff("controller:settingsLargePointerInfo")
+          circleInfoText: xx("controller:settingsLargePointerInfo")
         })]
       })
     };
-    var XE = If(11375);
-    const oE = new class {
-        constructor(ff) {
-          this.router = ff, this.current = null
+    var Eo = Hx(11583);
+    const Ho = new class {
+        constructor(xx) {
+          this.router = xx, this.current = null
         }
-        claim(ff, tf) {
-          const If = this.current;
-          If && (this.current = null, If.release(), If.onTakenOver());
-          const bf = this.router.register({
-              ...ff,
+        claim(xx, Ex) {
+          const Hx = this.current;
+          Hx && (this.current = null, Hx.release(), Hx.onTakenOver());
+          const Kx = this.router.register({
+              ...xx,
               name: "capture"
             }),
-            ef = {
-              release: bf,
-              onTakenOver: tf
+            rx = {
+              release: Kx,
+              onTakenOver: Ex
             };
-          return this.current = ef, () => {
-            this.current === ef && (this.current = null), bf()
+          return this.current = rx, () => {
+            this.current === rx && (this.current = null), Kx()
           }
         }
-      }(Df.c),
-      CE = ff => {
-        (0, yf.useEffect)((() => {
-          if (!ff) return;
-          const tf = ff();
-          let If = !1;
-          const bf = () => {
-              If || (If = !0, tf.onEnd())
+      }(px.e),
+      Ko = xx => {
+        (0, Ix.useEffect)((() => {
+          if (!xx) return;
+          const Ex = xx();
+          let Hx = !1;
+          const Kx = () => {
+              Hx || (Hx = !0, Ex.onEnd())
             },
-            ef = oE.claim({
-              isActive: () => !If,
-              onFrame: ff => {
-                tf.onFrame(ff, bf)
+            rx = Ho.claim({
+              isActive: () => !Hx,
+              onFrame: xx => {
+                Ex.onFrame(xx, Kx)
               }
-            }, bf),
-            Lf = void 0 === tf.timeoutMs ? void 0 : window.setTimeout(bf, tf.timeoutMs),
-            nf = ff => {
-              "Escape" === ff.key && (ff.preventDefault(), ff.stopPropagation(), bf())
+            }, Kx),
+            vx = void 0 === Ex.timeoutMs ? void 0 : window.setTimeout(Kx, Ex.timeoutMs),
+            Bx = xx => {
+              "Escape" === xx.key && (xx.preventDefault(), xx.stopPropagation(), Kx())
             };
-          return window.addEventListener("keydown", nf, !0), () => {
-            If = !0, ef(), window.clearTimeout(Lf), window.removeEventListener("keydown", nf, !0)
+          return window.addEventListener("keydown", Bx, !0), () => {
+            Hx = !0, rx(), window.clearTimeout(vx), window.removeEventListener("keydown", Bx, !0)
           }
-        }), [ff])
+        }), [xx])
       },
-      wE = ff => {
+      ro = xx => {
         let {
-          row: tf,
-          capturing: If,
-          onCapture: bf,
-          holdFillRef: Lf,
-          onRebind: nf,
-          swapped: Ef
-        } = ff;
+          row: Ex,
+          capturing: Hx,
+          onCapture: Kx,
+          holdFillRef: vx,
+          onRebind: Bx,
+          swapped: ox
+        } = xx;
         const {
-          t: af
-        } = (0, ef.B)();
-        if ("fixed" === tf.kind) return (0, vf.jsx)("div", {
+          t: fx
+        } = (0, rx.J)();
+        if ("fixed" === Ex.kind) return (0, Ux.jsx)(Sv.b, {
+          level: 2,
+          surface: "panel",
           className: "ControlRow PadControlRow PadControlRowFixed",
-          children: (0, vf.jsxs)("div", {
+          children: (0, Ux.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, vf.jsx)("div", {
+            children: [(0, Ux.jsx)("div", {
               className: "ControlName",
-              children: af(tf.labelKey)
-            }), (0, vf.jsx)("div", {
+              children: fx(Ex.labelKey)
+            }), (0, Ux.jsx)("div", {
               className: "ControlBindingsContainer",
-              children: (0, vf.jsx)("div", {
+              children: (0, Ux.jsx)("div", {
                 className: "ControlBindingsList",
-                children: (0, vf.jsx)("div", {
+                children: (0, Ux.jsx)("div", {
                   className: "ControlBinding PadBinding",
-                  children: (0, vf.jsx)(Ke, {
-                    glyph: "move" === tf.stick ? (0, sf.n)() : (0, sf.m)()
+                  children: (0, Ux.jsx)(Pr, {
+                    glyph: "move" === Ex.stick ? (0, Tx.n)() : (0, Tx.m)()
                   })
                 })
               })
@@ -5649,602 +5695,605 @@ export const modules = {
           })
         });
         const {
-          action: df
-        } = tf, Df = (0, sf.h)(df), zf = (0, sf.j)(df), uf = Df !== zf && (0, sf.c)(df, zf);
-        return (0, vf.jsxs)("div", {
-          className: hf()("ControlRow PadControlRow", {
-            Capturing: If
+          action: cx
+        } = Ex, px = (0, Tx.j)(cx), hx = (0, Tx.k)(cx), Px = px !== hx && (0, Tx.b)(cx, hx);
+        return (0, Ux.jsxs)(Sv.b, {
+          level: 2,
+          surface: "panel",
+          className: yx()("ControlRow PadControlRow", {
+            Capturing: Hx
           }),
-          children: [(0, vf.jsxs)("div", {
+          children: [(0, Ux.jsxs)("div", {
             className: "ControlRowInner",
-            children: [(0, vf.jsx)("div", {
+            children: [(0, Ux.jsx)("div", {
               className: "ControlName",
-              children: af(tE.i[df])
-            }), (0, vf.jsxs)("div", {
+              children: fx(kB.j[cx])
+            }), (0, Ux.jsxs)("div", {
               className: "ControlBindingsContainer",
-              children: [!If && (0, vf.jsxs)("div", {
+              children: [!Hx && (0, Ux.jsxs)("div", {
                 className: "ControlBindingsList",
-                children: [(0, vf.jsx)("div", {
+                children: [(0, Ux.jsx)("div", {
                   className: "ControlBinding PadBinding",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    bf(df)
+                    Kx(cx)
                   },
-                  children: (0, vf.jsx)(Ke, {
-                    glyph: Df
+                  children: (0, Ux.jsx)(Pr, {
+                    glyph: px
                   })
-                }), uf && (0, vf.jsx)("div", {
+                }), Px && (0, Ux.jsx)("div", {
                   className: "ControlBinding PadBindingReset",
-                  title: af("controller:settingsReset"),
+                  title: fx("controller:settingsReset"),
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    nf(df, zf)
+                    Bx(cx, hx)
                   },
-                  children: (0, vf.jsx)(jn.b, {
+                  children: (0, Ux.jsx)(uB.c, {
                     name: "arrows-rotate"
                   })
                 })]
-              }), If && (0, vf.jsxs)("div", {
+              }), Hx && (0, Ux.jsxs)("div", {
                 className: "ControlBindingAddInput",
-                children: [(0, vf.jsxs)("div", {
+                children: [(0, Ux.jsxs)("div", {
                   className: "PadCaptureBox",
-                  children: [(0, vf.jsx)("span", {
-                    children: af("controller:settingsCapturePrompt")
-                  }), (0, vf.jsx)("div", {
-                    ref: Lf,
+                  children: [(0, Ux.jsx)("span", {
+                    children: fx("controller:settingsCapturePrompt")
+                  }), (0, Ux.jsx)("div", {
+                    ref: vx,
                     className: "PadCaptureHoldFill"
                   })]
-                }), (0, vf.jsx)("div", {
+                }), (0, Ux.jsx)("div", {
                   className: "ControlBindingAddCancel",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    bf(null)
+                    Kx(null)
                   },
                   children: "\xd7"
                 })]
-              }), If && (0, vf.jsx)("div", {
+              }), Hx && (0, Ux.jsx)("div", {
                 className: "PadCaptureHint",
-                children: (0, vf.jsx)(Hn.d, {
-                  text: af((0, sf.c)(df, (0, sf.h)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
-                    button: Hn.h
+                children: (0, Ux.jsx)(yB.b, {
+                  text: fx((0, Tx.b)(cx, (0, Tx.j)("menuBack")) ? "controller:settingsCaptureCancelOrBindHint" : "controller:settingsCaptureCancelHint", {
+                    button: yB.c
                   }),
-                  glyph: (0, sf.h)("menuBack")
+                  glyph: (0, Tx.j)("menuBack")
                 })
               })]
             })]
-          }), Ef.map((ff => (0, vf.jsx)("div", {
+          }), ox.map((xx => (0, Ux.jsx)("div", {
             className: "ControlRowWarning PadSwapNotice",
-            children: (0, vf.jsx)(Hn.d, {
-              text: af("controller:settingsSwapNotice", {
-                action: af(tE.i[ff]),
-                button: Hn.h
+            children: (0, Ux.jsx)(yB.b, {
+              text: fx("controller:settingsSwapNotice", {
+                action: fx(kB.j[xx]),
+                button: yB.c
               }),
-              glyph: (0, sf.h)(ff)
+              glyph: (0, Tx.j)(xx)
             })
-          }, ff))), If && (0, vf.jsx)("div", {
+          }, xx))), Hx && (0, Ux.jsx)("div", {
             className: "PadCaptureTimer",
             style: {
-              animationDuration: `${tE.s}ms`
+              animationDuration: `${kB.w}ms`
             }
           })]
         })
       },
-      UE = [],
-      JE = ff => {
+      vo = [],
+      Bo = xx => {
         let {
-          layoutSetting: tf
-        } = ff;
+          layoutSetting: Ex
+        } = xx;
         const {
-          t: If
-        } = (0, ef.B)(), bf = (0, zf.q)();
-        (0, uf.B)();
-        const Lf = (0, yf.useRef)(null),
-          [nf, Ef] = (0, yf.useState)(null),
-          af = (0, yf.useCallback)(((ff, tf) => {
-            const If = (0, zf.g)().bindings;
-            (0, sf.x)(ff, tf);
-            const bf = (0, sf.r)(If, ff);
-            Ef(bf.length > 0 ? {
-              action: ff,
-              swapped: bf
+          t: Hx
+        } = (0, rx.J)(), Kx = (0, hx.m)();
+        (0, Px.z)();
+        const vx = (0, Ix.useRef)(null),
+          [Bx, ox] = (0, Ix.useState)(null),
+          fx = (0, Ix.useCallback)(((xx, Ex) => {
+            const Hx = (0, hx.g)().bindings;
+            (0, Tx.v)(xx, Ex);
+            const Kx = (0, Tx.o)(Hx, xx);
+            ox(Kx.length > 0 ? {
+              action: xx,
+              swapped: Kx
             } : null)
           }), []),
-          [df, of] = ((ff, tf) => {
-            const [If, bf] = (0, yf.useState)(null), ef = (0, yf.useMemo)((() => If ? () => {
-              const ef = (0, sf.h)("menuBack"),
-                Lf = new tE.d(ef, (0, sf.h)("menuConfirm"), (ff => (0, sf.c)(If, ff)));
+          [cx, jx] = ((xx, Ex) => {
+            const [Hx, Kx] = (0, Ix.useState)(null), rx = (0, Ix.useMemo)((() => Hx ? () => {
+              const rx = (0, Tx.j)("menuBack"),
+                vx = new kB.e(rx, (0, Tx.j)("menuConfirm"), (xx => (0, Tx.b)(Hx, xx)));
               return {
-                onFrame: (bf, nf) => {
-                  var Ef;
-                  const af = bf.frame.timestampMs,
-                    df = Lf.update({
-                      ...bf,
-                      isDown: ff => (0, Xf.P)(bf.frame.values, ff)
-                    }, af);
-                  null === (Ef = ff.current) || void 0 === Ef || Ef.style.setProperty("width", 100 * Lf.getBindHoldProgress(af) + "%"), df && ("bind" === df.kind ? (Df.c.consumeButton(df.button), tf(If, df.button)) : Df.c.consumeButton(ef), nf())
+                onFrame: (Kx, Bx) => {
+                  var ox;
+                  const fx = Kx.frame.timestampMs,
+                    cx = vx.update({
+                      ...Kx,
+                      isDown: xx => (0, Zx.E)(Kx.frame.values, xx)
+                    }, fx);
+                  null === (ox = xx.current) || void 0 === ox || ox.style.setProperty("width", 100 * vx.getBindHoldProgress(fx) + "%"), cx && ("bind" === cx.kind ? (px.e.consumeButton(cx.button), Ex(Hx, cx.button)) : px.e.consumeButton(rx), Bx())
                 },
                 onEnd: () => {
-                  bf(null)
+                  Kx(null)
                 },
-                timeoutMs: tE.s
+                timeoutMs: kB.w
               }
-            } : null), [If, ff, tf]);
-            return CE(ef), [If, bf]
-          })(Lf, af),
-          Cf = ff => {
-            ff && Ef(null), of(ff)
+            } : null), [Hx, xx, Ex]);
+            return Ko(rx), [Hx, Kx]
+          })(vx, fx),
+          Yx = xx => {
+            xx && ox(null), jx(xx)
           };
-        (0, yf.useEffect)((() => {
-          if (!nf) return;
-          const ff = window.setTimeout((() => {
-            Ef(null)
-          }), tE.fb);
+        (0, Ix.useEffect)((() => {
+          if (!Bx) return;
+          const xx = window.setTimeout((() => {
+            ox(null)
+          }), kB.wb);
           return () => {
-            window.clearTimeout(ff)
+            window.clearTimeout(xx)
           }
-        }), [nf]);
-        const wf = !bf.swapSticks && 0 === Object.keys(bf.bindings).length;
-        return (0, vf.jsxs)("div", {
+        }), [Bx]);
+        const Sx = !Kx.swapSticks && 0 === Object.keys(Kx.bindings).length;
+        return (0, Ux.jsxs)("div", {
           className: "ControlsContainer PadControlsContainer",
-          children: [(0, vf.jsx)("div", {
+          children: [(0, Ux.jsx)("div", {
             className: "SliderText",
-            children: If("controller:settingsRemap")
-          }), (0, vf.jsx)("div", {
+            children: Hx("controller:settingsRemap")
+          }), (0, Ux.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: If("controller:settingsRemapHint")
-          }), (0, vf.jsx)(Pn.V, {
+            children: Hx("controller:settingsRemapHint")
+          }), (0, Ux.jsx)(RB.W, {
             className: "ResetBindingsButton PadResetAllButton",
-            disabled: wf,
+            disabled: Sx,
             onClick: () => {
-              Cf(null), Ef(null), (0, sf.A)()
+              Yx(null), ox(null), (0, Tx.y)()
             },
-            children: If("controller:settingsResetAll")
-          }), tf, tE.ab.map(((ff, tf) => (0, vf.jsx)(XE.e, {
-            title: If(ff.titleKey),
-            defaultOpen: 0 === tf,
-            children: ff.rows.map((ff => (0, vf.jsx)(wE, {
-              row: ff,
-              capturing: "action" === ff.kind && ff.action === df,
-              onCapture: Cf,
-              holdFillRef: Lf,
-              onRebind: af,
-              swapped: "action" === ff.kind && (null === nf || void 0 === nf ? void 0 : nf.action) === ff.action ? nf.swapped : UE
-            }, "action" === ff.kind ? ff.action : ff.labelKey)))
-          }, ff.titleKey)))]
+            children: Hx("controller:settingsResetAll")
+          }), Ex, kB.nb.map(((xx, Ex) => (0, Ux.jsx)(Eo.c, {
+            title: Hx(xx.titleKey),
+            defaultOpen: 0 === Ex,
+            children: xx.rows.map((xx => (0, Ux.jsx)(ro, {
+              row: xx,
+              capturing: "action" === xx.kind && xx.action === cx,
+              onCapture: Yx,
+              holdFillRef: vx,
+              onRebind: fx,
+              swapped: "action" === xx.kind && (null === Bx || void 0 === Bx ? void 0 : Bx.action) === xx.action ? Bx.swapped : vo
+            }, "action" === xx.kind ? xx.action : xx.labelKey)))
+          }, xx.titleKey)))]
         })
       },
-      rE = ff => {
+      oo = xx => {
         let {
-          deadzone: tf,
-          dotRef: If,
-          labelKey: bf
-        } = ff;
+          deadzone: Ex,
+          dotRef: Hx,
+          labelKey: Kx
+        } = xx;
         const {
-          t: Lf
-        } = (0, ef.B)();
-        return (0, vf.jsxs)("div", {
+          t: vx
+        } = (0, rx.J)();
+        return (0, Ux.jsxs)("div", {
           className: "ControllerTesterStick",
-          children: [(0, vf.jsxs)("div", {
+          children: [(0, Ux.jsxs)("div", {
             className: "ControllerTesterStickCircle",
-            children: [(0, vf.jsx)("div", {
+            children: [(0, Ux.jsx)("div", {
               className: "ControllerTesterDeadzone",
               style: {
-                width: 100 * tf + "%",
-                height: 100 * tf + "%"
+                width: 100 * Ex + "%",
+                height: 100 * Ex + "%"
               }
-            }), (0, vf.jsx)("div", {
-              ref: If,
+            }), (0, Ux.jsx)("div", {
+              ref: Hx,
               className: "ControllerTesterDot"
             })]
-          }), (0, vf.jsx)("div", {
+          }), (0, Ux.jsx)("div", {
             className: "ControllerTesterStickLabel",
-            children: Lf(bf)
+            children: vx(Kx)
           })]
         })
       },
-      TE = (ff, tf, If, bf) => {
-        var ef;
-        ff && (ff.style.left = 50 + 50 * Math.max(-1, Math.min(1, tf.x)) + "%", ff.style.top = 50 + 50 * Math.max(-1, Math.min(1, tf.y)) + "%", null === (ef = ff.parentElement) || void 0 === ef || ef.classList.toggle("Active", bf || Math.hypot(tf.x, tf.y) > If))
+      fo = (xx, Ex, Hx, Kx) => {
+        var rx;
+        xx && (xx.style.left = 50 + 50 * Math.max(-1, Math.min(1, Ex.x)) + "%", xx.style.top = 50 + 50 * Math.max(-1, Math.min(1, Ex.y)) + "%", null === (rx = xx.parentElement) || void 0 === rx || rx.classList.toggle("Active", Kx || Math.hypot(Ex.x, Ex.y) > Hx))
       },
-      OE = ff => {
-        const tf = {
-            deadzone: ff.moveDeadzone,
+      co = xx => {
+        const Ex = {
+            deadzone: xx.moveDeadzone,
             labelKey: "controller:settingsActionMove"
           },
-          If = {
-            deadzone: ff.lookDeadzone,
+          Hx = {
+            deadzone: xx.lookDeadzone,
             labelKey: "controller:settingsActionLook"
           };
-        return ff.swapSticks ? {
-          left: If,
-          right: tf
+        return xx.swapSticks ? {
+          left: Hx,
+          right: Ex
         } : {
-          left: tf,
-          right: If
+          left: Ex,
+          right: Hx
         }
       },
-      kE = () => {
+      To = () => {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (() => {
-          const [ff, tf] = (0, yf.useState)((() => nf.h.getActivePad()));
-          return (0, Ue.e)(nf.e, (() => {
-            tf(nf.h.getActivePad())
-          })), ff
-        })(), If = OE((0, zf.q)()), bf = (0, yf.useRef)(null), Lf = (0, yf.useRef)(null), Ef = (0, yf.useRef)([]), af = (0, yf.useRef)(null), df = (0, yf.useRef)(null), [uf, of] = (ff => {
-          const [tf, If] = (0, yf.useState)(!1), bf = (0, yf.useMemo)((() => tf ? () => {
-            const tf = (0, sf.h)("menuBack"),
-              bf = new tE.e;
+          t: xx
+        } = (0, rx.J)(), Ex = (() => {
+          const [xx, Ex] = (0, Ix.useState)((() => Bx.g.getActivePad()));
+          return (0, or.g)(Bx.e, (() => {
+            Ex(Bx.g.getActivePad())
+          })), xx
+        })(), Hx = co((0, hx.m)()), Kx = (0, Ix.useRef)(null), vx = (0, Ix.useRef)(null), ox = (0, Ix.useRef)([]), fx = (0, Ix.useRef)(null), cx = (0, Ix.useRef)(null), [Px, jx] = (xx => {
+          const [Ex, Hx] = (0, Ix.useState)(!1), Kx = (0, Ix.useMemo)((() => Ex ? () => {
+            const Ex = (0, Tx.j)("menuBack"),
+              Kx = new kB.h;
             return {
-              onFrame: (If, ef) => {
-                var Lf;
-                const nf = bf.update({
-                  pressed: If.wasPressed(tf),
-                  held: If.isHeld(tf)
-                }, If.frame.timestampMs);
-                null === (Lf = ff.current) || void 0 === Lf || Lf.style.setProperty("width", 100 * nf + "%"), nf >= 1 && (Df.c.consumeButton(tf), ef())
+              onFrame: (Hx, rx) => {
+                var vx;
+                const Bx = Kx.update({
+                  pressed: Hx.wasPressed(Ex),
+                  held: Hx.isHeld(Ex)
+                }, Hx.frame.timestampMs);
+                null === (vx = xx.current) || void 0 === vx || vx.style.setProperty("width", 100 * Bx + "%"), Bx >= 1 && (px.e.consumeButton(Ex), rx())
               },
               onEnd: () => {
-                If(!1)
+                Hx(!1)
               }
             }
-          } : null), [tf, ff]);
-          return CE(bf), [tf, If]
-        })(Lf);
-        (0, yf.useEffect)((() => {
-          const ff = ff => {
-            for (const If of Xf.db) {
-              const tf = (0, Xf.n)(If),
-                bf = Ef.current[tf];
-              if (!bf) continue;
-              const ef = ff.values[tf];
-              bf.classList.toggle("Pressed", ef >= Xf.B), (0, Xf.T)(tf) && bf.style.setProperty("--trigger-fill", `${Math.round(100*ef)}%`)
+          } : null), [Ex, xx]);
+          return Ko(Kx), [Ex, Hx]
+        })(vx);
+        (0, Ix.useEffect)((() => {
+          const xx = xx => {
+            for (const Hx of Zx.V) {
+              const Ex = (0, Zx.l)(Hx),
+                Kx = ox.current[Ex];
+              if (!Kx) continue;
+              const rx = xx.values[Ex];
+              Kx.classList.toggle("Pressed", rx >= Zx.u), (0, Zx.H)(Ex) && Kx.style.setProperty("--trigger-fill", `${Math.round(100*rx)}%`)
             }
-            const tf = OE((0, zf.g)());
-            TE(af.current, ff.leftStick, tf.left.deadzone, ff.values[(0, Xf.n)("LS")] >= Xf.B), TE(df.current, ff.rightStick, tf.right.deadzone, ff.values[(0, Xf.n)("RS")] >= Xf.B)
+            const Ex = co((0, hx.g)());
+            fo(fx.current, xx.leftStick, Ex.left.deadzone, xx.values[(0, Zx.l)("LS")] >= Zx.u), fo(cx.current, xx.rightStick, Ex.right.deadzone, xx.values[(0, Zx.l)("RS")] >= Zx.u)
           };
-          return tf || ff((0, Xf.x)()), nf.h.onFrame(ff)
-        }), [tf]), (0, yf.useEffect)((() => {
-          tf || of(!1)
-        }), [tf, of]), (0, yf.useEffect)((() => {
-          var ff;
-          uf && (null === (ff = bf.current) || void 0 === ff || ff.scrollIntoView({
+          return Ex || xx((0, Zx.r)()), Bx.g.onFrame(xx)
+        }), [Ex]), (0, Ix.useEffect)((() => {
+          Ex || jx(!1)
+        }), [Ex, jx]), (0, Ix.useEffect)((() => {
+          var xx;
+          Px && (null === (xx = Kx.current) || void 0 === xx || xx.scrollIntoView({
             block: "nearest"
           }))
-        }), [uf]);
-        const Cf = tE.Y.find((ff => ff.value === (null === tf || void 0 === tf ? void 0 : tf.family)));
-        return (0, vf.jsxs)("div", {
-          ref: bf,
-          className: hf()("SettingBox ControllerTester", {
-            Testing: uf
+        }), [Px]);
+        const Yx = kB.ib.find((xx => xx.value === (null === Ex || void 0 === Ex ? void 0 : Ex.family)));
+        return (0, Ux.jsxs)("div", {
+          ref: Kx,
+          className: yx()("SettingBox ControllerTester", {
+            Testing: Px
           }),
-          children: [(0, vf.jsxs)("div", {
+          children: [(0, Ux.jsxs)("div", {
             className: "ControllerTesterHeader",
-            children: [(0, vf.jsxs)("div", {
+            children: [(0, Ux.jsxs)("div", {
               className: "ControllerTesterInfo",
-              children: [tf && (0, vf.jsx)("div", {
-                children: ff("controller:settingsTesterFamily", {
-                  family: Cf ? ff(Cf.labelKey) : tf.family
+              children: [Ex && (0, Ux.jsx)("div", {
+                children: xx("controller:settingsTesterFamily", {
+                  family: Yx ? xx(Yx.labelKey) : Ex.family
                 })
-              }), tf && (0, vf.jsx)("div", {
+              }), Ex && (0, Ux.jsx)("div", {
                 className: "ControllerTesterPadId",
-                children: tf.id
-              }), !tf && (0, vf.jsx)("div", {
-                children: ff("controller:settingsTesterNoPad")
+                children: Ex.id
+              }), !Ex && (0, Ux.jsx)("div", {
+                children: xx("controller:settingsTesterNoPad")
               })]
-            }), (tf || uf) && (0, vf.jsx)(Pn.i, {
+            }), (Ex || Px) && (0, Ux.jsx)(RB.f, {
               className: "ControllerTesterToggle",
               onClick: () => {
-                of(!uf)
+                jx(!Px)
               },
-              children: ff(uf ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
+              children: xx(Px ? "controller:settingsTesterStop" : "controller:settingsTesterStart")
             })]
-          }), tf && !uf && (0, vf.jsx)("div", {
+          }), Ex && !Px && (0, Ux.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: ff("controller:settingsTesterHint")
-          }), uf && (0, vf.jsxs)("div", {
+            children: xx("controller:settingsTesterHint")
+          }), Px && (0, Ux.jsxs)("div", {
             className: "ControllerTesterBanner",
-            children: [(0, vf.jsx)(Hn.d, {
-              text: ff("controller:settingsTesterTesting", {
-                button: Hn.h
+            children: [(0, Ux.jsx)(yB.b, {
+              text: xx("controller:settingsTesterTesting", {
+                button: yB.c
               }),
-              glyph: (0, sf.h)("menuBack")
-            }), (0, vf.jsx)("div", {
-              ref: Lf,
+              glyph: (0, Tx.j)("menuBack")
+            }), (0, Ux.jsx)("div", {
+              ref: vx,
               className: "ControllerTesterExitFill"
             })]
-          }), (0, vf.jsxs)("div", {
+          }), (0, Ux.jsxs)("div", {
             className: "ControllerTesterBody",
-            children: [(0, vf.jsx)(rE, {
-              deadzone: If.left.deadzone,
-              dotRef: af,
-              labelKey: If.left.labelKey
-            }), (0, vf.jsx)("div", {
+            children: [(0, Ux.jsx)(oo, {
+              deadzone: Hx.left.deadzone,
+              dotRef: fx,
+              labelKey: Hx.left.labelKey
+            }), (0, Ux.jsx)("div", {
               className: "ControllerTesterButtons",
-              children: Xf.db.map((ff => {
-                const If = (0, Xf.n)(ff);
-                return (0, vf.jsx)("div", {
-                  ref: ff => {
-                    Ef.current[If] = ff
+              children: Zx.V.map((xx => {
+                const Hx = (0, Zx.l)(xx);
+                return (0, Ux.jsx)(Sv.b, {
+                  level: 2,
+                  ref: xx => {
+                    ox.current[Hx] = xx
                   },
-                  className: (0, Xf.T)(If) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
-                  children: (0, vf.jsx)(Ke, {
-                    glyph: ff,
-                    family: null === tf || void 0 === tf ? void 0 : tf.family
+                  className: (0, Zx.H)(Hx) ? "ControllerTesterButton ControllerTesterTrigger" : "ControllerTesterButton",
+                  children: (0, Ux.jsx)(Pr, {
+                    glyph: xx,
+                    family: null === Ex || void 0 === Ex ? void 0 : Ex.family
                   })
-                }, ff)
+                }, xx)
               }))
-            }), (0, vf.jsx)(rE, {
-              deadzone: If.right.deadzone,
-              dotRef: df,
-              labelKey: If.right.labelKey
+            }), (0, Ux.jsx)(oo, {
+              deadzone: Hx.right.deadzone,
+              dotRef: cx,
+              labelKey: Hx.right.labelKey
             })]
           })]
         })
       },
-      KE = (0, yf.memo)((function() {
+      po = (0, Ix.memo)((function() {
         const {
-          t: ff
-        } = (0, ef.B)(), tf = (0, zf.q)(), [If, bf] = (0, yf.useState)(!1);
-        return (0, yf.useEffect)((() => {
-          if (!If) return;
-          const ff = window.setTimeout((() => {
-            bf(!1)
-          }), tE.fb);
+          t: xx
+        } = (0, rx.J)(), Ex = (0, hx.m)(), [Hx, Kx] = (0, Ix.useState)(!1);
+        return (0, Ix.useEffect)((() => {
+          if (!Hx) return;
+          const xx = window.setTimeout((() => {
+            Kx(!1)
+          }), kB.wb);
           return () => {
-            window.clearTimeout(ff)
+            window.clearTimeout(xx)
           }
-        }), [If]), (0, vf.jsxs)("div", {
+        }), [Hx]), (0, Ux.jsxs)("div", {
           className: "SettingsMenuRightInner ControllerCategory",
-          children: [(0, vf.jsx)(IE, {
-            text: ff("controller:settingsLook")
-          }), (0, vf.jsx)(eE, {
+          children: [(0, Ux.jsx)(MB, {
+            text: xx("controller:settingsLook")
+          }), (0, Ux.jsx)(eB, {
             settingKey: "lookSensitivityX",
-            label: ff("controller:settingsLookSensitivityX"),
-            range: tE.db,
-            format: tE.J
-          }), (0, vf.jsx)(eE, {
+            label: xx("controller:settingsLookSensitivityX"),
+            range: kB.qb,
+            format: kB.Q
+          }), (0, Ux.jsx)(eB, {
             settingKey: "lookSensitivityY",
-            label: ff("controller:settingsLookSensitivityY"),
-            range: tE.db,
-            format: tE.J
-          }), (0, vf.jsx)(eE, {
+            label: xx("controller:settingsLookSensitivityY"),
+            range: kB.qb,
+            format: kB.Q
+          }), (0, Ux.jsx)(eB, {
             settingKey: "aimLookSensitivity",
-            label: ff("controller:settingsAimLookSensitivity"),
-            range: tE.j,
-            format: tE.J
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsLookCurve"),
-            hint: ff("controller:settingsLookCurveHint"),
-            options: tE.W,
-            value: tf.lookCurve,
-            onChange: ff => {
-              (0, zf.m)({
-                lookCurve: ff
+            label: xx("controller:settingsAimLookSensitivity"),
+            range: kB.m,
+            format: kB.Q
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsLookCurve"),
+            hint: xx("controller:settingsLookCurveHint"),
+            options: kB.db,
+            value: Ex.lookCurve,
+            onChange: xx => {
+              (0, hx.l)({
+                lookCurve: xx
               })
             }
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsInvertLookX"),
-            checked: tf.invertLookX,
-            onClick: ff => {
-              (0, zf.m)({
-                invertLookX: ff
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsInvertLookX"),
+            checked: Ex.invertLookX,
+            onClick: xx => {
+              (0, hx.l)({
+                invertLookX: xx
               })
             }
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsInvertLookY"),
-            checked: tf.invertLookY,
-            onClick: ff => {
-              (0, zf.m)({
-                invertLookY: ff
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsInvertLookY"),
+            checked: Ex.invertLookY,
+            onClick: xx => {
+              (0, hx.l)({
+                invertLookY: xx
               })
             }
-          }), (0, vf.jsx)(eE, {
+          }), (0, Ux.jsx)(eB, {
             settingKey: "lookDeadzone",
-            label: ff("controller:settingsLookDeadzone"),
-            range: tE.y,
-            format: tE.F
-          }), (0, vf.jsx)(DE, {}), (0, vf.jsx)(IE, {
-            text: ff("controller:settingsMovement")
-          }), (0, vf.jsx)(eE, {
+            label: xx("controller:settingsLookDeadzone"),
+            range: kB.E,
+            format: kB.M
+          }), (0, Ux.jsx)(CB, {}), (0, Ux.jsx)(MB, {
+            text: xx("controller:settingsMovement")
+          }), (0, Ux.jsx)(eB, {
             settingKey: "moveDeadzone",
-            label: ff("controller:settingsMoveDeadzone"),
-            range: tE.y,
-            format: tE.F
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsAutoSprint"),
-            checked: tf.autoSprint,
-            onClick: ff => {
-              (0, zf.m)({
-                autoSprint: ff
+            label: xx("controller:settingsMoveDeadzone"),
+            range: kB.E,
+            format: kB.M
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsAutoSprint"),
+            checked: Ex.autoSprint,
+            onClick: xx => {
+              (0, hx.l)({
+                autoSprint: xx
               })
             },
-            circleInfoText: ff("controller:settingsAutoSprintInfo")
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsSneak"),
-            options: tE.eb,
-            value: tf.sneakMode,
-            onChange: ff => {
-              (0, zf.m)({
-                sneakMode: ff
+            circleInfoText: xx("controller:settingsAutoSprintInfo")
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsSneak"),
+            options: kB.sb,
+            value: Ex.sneakMode,
+            onChange: xx => {
+              (0, hx.l)({
+                sneakMode: xx
               })
             }
-          }), (0, vf.jsx)(IE, {
-            text: ff("controller:settingsButtons")
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsPromptFamily"),
-            options: tE.Y,
-            value: tf.promptFamily,
-            onChange: ff => {
-              (0, zf.m)({
-                promptFamily: ff
+          }), (0, Ux.jsx)(MB, {
+            text: xx("controller:settingsButtons")
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsPromptFamily"),
+            options: kB.ib,
+            value: Ex.promptFamily,
+            onChange: xx => {
+              (0, hx.l)({
+                promptFamily: xx
               })
             }
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsHideButtonHints"),
-            checked: tf.hideButtonHints,
-            onClick: ff => {
-              (0, zf.m)({
-                hideButtonHints: ff
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsHideButtonHints"),
+            checked: Ex.hideButtonHints,
+            onClick: xx => {
+              (0, hx.l)({
+                hideButtonHints: xx
               })
             }
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsVibration"),
-            checked: tf.vibration,
-            onClick: ff => {
-              (0, zf.m)({
-                vibration: ff
-              }), ff && de("preview")
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsVibration"),
+            checked: Ex.vibration,
+            onClick: xx => {
+              (0, hx.l)({
+                vibration: xx
+              }), xx && NK("preview")
             }
-          }), (0, vf.jsx)(eE, {
+          }), (0, Ux.jsx)(eB, {
             settingKey: "cursorSpeed",
-            label: ff("controller:settingsCursorSpeed"),
-            range: tE.v,
-            format: tE.J
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsCursorMagnetism"),
-            checked: tf.cursorMagnetism,
-            onClick: ff => {
-              (0, zf.m)({
-                cursorMagnetism: ff
+            label: xx("controller:settingsCursorSpeed"),
+            range: kB.D,
+            format: kB.Q
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsCursorMagnetism"),
+            checked: Ex.cursorMagnetism,
+            onClick: xx => {
+              (0, hx.l)({
+                cursorMagnetism: xx
               })
             }
-          }), (0, vf.jsx)(Fn.e, {
-            label: ff("controller:settingsMenuBackToCategories"),
-            checked: tf.menuBackToCategories,
-            onClick: ff => {
-              (0, zf.m)({
-                menuBackToCategories: ff
+          }), (0, Ux.jsx)(lB.d, {
+            label: xx("controller:settingsMenuBackToCategories"),
+            checked: Ex.menuBackToCategories,
+            onClick: xx => {
+              (0, hx.l)({
+                menuBackToCategories: xx
               })
             }
-          }), (0, vf.jsx)(JE, {
-            layoutSetting: (0, vf.jsxs)(vf.Fragment, {
-              children: [sf.g.map((If => (0, vf.jsx)(Fn.e, {
-                label: ff(tE.S[If]),
-                checked: (0, sf.t)(If, tf),
-                onClick: ff => {
-                  bf(!(0, sf.H)(If, ff))
+          }), (0, Ux.jsx)(Bo, {
+            layoutSetting: (0, Ux.jsxs)(Ux.Fragment, {
+              children: [Tx.f.map((Hx => (0, Ux.jsx)(lB.d, {
+                label: xx(kB._[Hx]),
+                checked: (0, Tx.r)(Hx, Ex),
+                onClick: xx => {
+                  Kx(!(0, Tx.D)(Hx, xx))
                 }
-              }, If))), If && (0, vf.jsx)("div", {
+              }, Hx))), Hx && (0, Ux.jsx)("div", {
                 className: "PadLayoutRefusedNotice",
                 role: "status",
-                children: ff("controller:settingsLayoutRefusedToast")
+                children: xx("controller:settingsLayoutRefusedToast")
               })]
             })
-          }), (0, vf.jsx)(uE, {}), (0, vf.jsx)(IE, {
-            text: ff("controller:settingsAlternatives")
-          }), (0, vf.jsx)("div", {
+          }), (0, Ux.jsx)(xo, {}), (0, Ux.jsx)(MB, {
+            text: xx("controller:settingsAlternatives")
+          }), (0, Ux.jsx)("div", {
             className: "ControllerSettingsHint",
-            children: ff("controller:settingsAlternativesHint")
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsMenuNavigation"),
-            hint: ff("controller:settingsMenuNavigationHint"),
-            options: tE.X,
-            value: tf.menuNavigation,
-            onChange: ff => {
-              (0, zf.m)({
-                menuNavigation: ff
+            children: xx("controller:settingsAlternativesHint")
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsMenuNavigation"),
+            hint: xx("controller:settingsMenuNavigationHint"),
+            options: kB.gb,
+            value: Ex.menuNavigation,
+            onChange: xx => {
+              (0, hx.l)({
+                menuNavigation: xx
               })
             }
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsInventoryNavigation"),
-            hint: ff("controller:settingsInventoryNavigationHint"),
-            options: tE.O,
-            value: tf.inventoryNavigation,
-            onChange: ff => {
-              (0, zf.m)({
-                inventoryNavigation: ff
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsInventoryNavigation"),
+            hint: xx("controller:settingsInventoryNavigationHint"),
+            options: kB.Z,
+            value: Ex.inventoryNavigation,
+            onChange: xx => {
+              (0, hx.l)({
+                inventoryNavigation: xx
               })
             }
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsQuickChat"),
-            hint: ff("controller:settingsQuickChatHint"),
-            options: tE.Z,
-            value: tf.quickChat,
-            onChange: ff => {
-              (0, zf.m)({
-                quickChat: ff
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsQuickChat"),
+            hint: xx("controller:settingsQuickChatHint"),
+            options: kB.mb,
+            value: Ex.quickChat,
+            onChange: xx => {
+              (0, hx.l)({
+                quickChat: xx
               })
             }
-          }), (0, vf.jsx)(bE, {
-            label: ff("controller:settingsLeaderboardButton"),
-            hint: ff("controller:settingsLeaderboardButtonHint"),
-            options: tE.T,
-            value: tf.leaderboardButton,
-            onChange: ff => {
-              (0, zf.m)({
-                leaderboardButton: ff
+          }), (0, Ux.jsx)(JB, {
+            label: xx("controller:settingsLeaderboardButton"),
+            hint: xx("controller:settingsLeaderboardButtonHint"),
+            options: kB.bb,
+            value: Ex.leaderboardButton,
+            onChange: xx => {
+              (0, hx.l)({
+                leaderboardButton: xx
               })
             }
-          }), (0, vf.jsx)(IE, {
-            text: ff("controller:settingsTester")
-          }), (0, vf.jsx)(kE, {})]
+          }), (0, Ux.jsx)(MB, {
+            text: xx("controller:settingsTester")
+          }), (0, Ux.jsx)(To, {})]
         })
       }));
-    (0, ef.b)(bf);
-    for (const AE of (0, Lf.l)()) AE.connected ? nf.h.handleConnectionEvent(AE) : nf.h.handleDisconnectionEvent(AE);
-    const lE = () => null !== nf.h.getActivePad(),
-      BE = () => EI.getState(),
-      QE = () => EI.isSteppingSlots(),
-      YE = (ff, tf) => {
-        const If = Ie.getFocused();
-        Ie.isActive() && If && ff.contains(If) && Ie.setFocus(tf, {
+    (0, rx.d)(Kx);
+    for (const Yo of (0, vx.o)()) Yo.connected ? Bx.g.handleConnectionEvent(Yo) : Bx.g.handleDisconnectionEvent(Yo);
+    const ho = () => null !== Bx.g.getActivePad(),
+      Po = () => rH.getState(),
+      Zo = () => rH.isSteppingSlots(),
+      jo = (xx, Ex) => {
+        const Hx = eK.getFocused();
+        eK.isActive() && Hx && xx.contains(Hx) && eK.setFocus(Ex, {
           scroll: !1
         })
       }
   },
-  10657: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => af,
-      g: () => df
+  10830: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => fx,
+      e: () => cx
     });
-    var bf = If(1738),
-      ef = If(1735);
-    const Lf = {
+    var Kx = Hx(1745),
+      rx = Hx(1740);
+    const vx = {
         "054c": "playstation",
         "057e": "nintendo"
       },
-      nf = "28de",
-      Ef = new Set(["1205"]),
-      af = (ff, tf) => {
-        const If = (0, bf.b)(ff);
-        if ((null === If || void 0 === If ? void 0 : If.vendor) === nf) return Ef.has(If.product) ? "steamdeck" : "xbox";
-        if (If && Lf[If.vendor]) return Lf[If.vendor];
-        if ((0, ef.c)(ff)) return "nintendo";
-        const af = `${ff} ${null!==tf&&void 0!==tf?tf:""}`.toLowerCase();
-        return /dualsense|dualshock|playstation|sony/.test(af) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(af) ? "nintendo" : /steam deck/.test(af) ? "steamdeck" : "xbox"
+      Bx = "28de",
+      ox = new Set(["1205"]),
+      fx = (xx, Ex) => {
+        const Hx = (0, Kx.b)(xx);
+        if ((null === Hx || void 0 === Hx ? void 0 : Hx.vendor) === Bx) return ox.has(Hx.product) ? "steamdeck" : "xbox";
+        if (Hx && vx[Hx.vendor]) return vx[Hx.vendor];
+        if ((0, rx.b)(xx)) return "nintendo";
+        const fx = `${xx} ${null!==Ex&&void 0!==Ex?Ex:""}`.toLowerCase();
+        return /dualsense|dualshock|playstation|sony/.test(fx) ? "playstation" : /nintendo|switch|joy-con|pro controller/.test(fx) ? "nintendo" : /steam deck/.test(fx) ? "steamdeck" : "xbox"
       },
-      df = ff => {
-        var tf;
-        return (null === (tf = (0, bf.b)(ff)) || void 0 === tf ? void 0 : tf.vendor) === nf
+      cx = xx => {
+        var Ex;
+        return (null === (Ex = (0, Kx.b)(xx)) || void 0 === Ex ? void 0 : Ex.vendor) === Bx
       }
   },
-  10702: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => df,
-      g: () => Ef
+  10876: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => cx,
+      i: () => ox
     });
-    var bf = If(10652);
-    const ef = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
-      Lf = new Set(["capture", "gameplay"]),
-      nf = ["Up", "Down", "Left", "Right"],
-      Ef = ff => nf.includes(ff),
-      af = .25;
-    const df = new class {
+    var Kx = Hx(10825);
+    const rx = ["capture", "keyboard", "wheel", "inventory", "cursor", "focus", "gameplay"],
+      vx = new Set(["capture", "gameplay"]),
+      Bx = ["Up", "Down", "Left", "Right"],
+      ox = xx => Bx.includes(xx),
+      fx = .25;
+    const cx = new class {
       constructor() {
-        this.consumers = new Map, this.activeName = null, this.held = new Array(bf.cb).fill(!1), this.previousHeld = new Array(bf.cb).fill(!1), this.consumedButtons = new Array(bf.cb).fill(!1), this.suppressedReleases = new Array(bf.cb).fill(!1), this.wakeOwned = new Array(bf.cb).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, bf.x)()
+        this.consumers = new Map, this.activeName = null, this.held = new Array(Kx.R).fill(!1), this.previousHeld = new Array(Kx.R).fill(!1), this.consumedButtons = new Array(Kx.R).fill(!1), this.suppressedReleases = new Array(Kx.R).fill(!1), this.wakeOwned = new Array(Kx.R).fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.peek = null, this.lastFrame = (0, Kx.r)()
       }
-      register(ff) {
-        return this.consumers.has(ff.name) && console.warn(`Controller consumer "${ff.name}" registered twice; the newer one replaces it.`), this.consumers.set(ff.name, ff), () => {
-          var tf;
-          this.consumers.get(ff.name) === ff && (this.activeName === ff.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (tf = this.peek) || void 0 === tf ? void 0 : tf.over) === ff.name && (this.peek = null), this.consumers.delete(ff.name))
+      register(xx) {
+        return this.consumers.has(xx.name) && console.warn(`Controller consumer "${xx.name}" registered twice; the newer one replaces it.`), this.consumers.set(xx.name, xx), () => {
+          var Ex;
+          this.consumers.get(xx.name) === xx && (this.activeName === xx.name ? (this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()) : (null === (Ex = this.peek) || void 0 === Ex ? void 0 : Ex.over) === xx.name && (this.peek = null), this.consumers.delete(xx.name))
         }
       }
       getActiveConsumerName() {
         return this.activeName
       }
-      isButtonHeld(ff) {
-        return this.held[(0, bf.n)(ff)]
+      isButtonHeld(xx) {
+        return this.held[(0, Kx.l)(xx)]
       }
       getLastFrame() {
         return this.lastFrame
@@ -6253,136 +6302,136 @@ export const modules = {
         this.deactivateCurrent(), this.activeName = null, this.consumeAllHeld()
       }
       reset() {
-        this.deactivateCurrent(), this.activeName = null, this.held = new Array(bf.cb).fill(!1), this.previousHeld = new Array(bf.cb).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, bf.x)()
+        this.deactivateCurrent(), this.activeName = null, this.held = new Array(Kx.R).fill(!1), this.previousHeld = new Array(Kx.R).fill(!1), this.consumedButtons.fill(!1), this.suppressedReleases.fill(!1), this.wakeOwned.fill(!1), this.leftStickConsumed = !1, this.rightStickConsumed = !1, this.handOffPending = !1, this.idleResume = null, this.lastFrame = (0, Kx.r)()
       }
-      dispatch(ff, tf) {
-        let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.lastFrame = ff, this.previousHeld = this.held, this.held = (0, bf.t)(ff.values, this.previousHeld);
-        for (let Lf = 0; Lf < bf.cb; Lf++) this.suppressedReleases[Lf] = !this.held[Lf] && this.consumedButtons[Lf], this.held[Lf] || (this.consumedButtons[Lf] = !1), this.wakeOwned[Lf] && (this.held[Lf] ? (this.consumedButtons[Lf] = !0, this.wakeOwned[Lf] = !1) : ff.values[Lf] < bf.ab && (this.wakeOwned[Lf] = !1));
-        Math.hypot(ff.leftStick.x, ff.leftStick.y) < af && (this.leftStickConsumed = !1), Math.hypot(ff.rightStick.x, ff.rightStick.y) < af && (this.rightStickConsumed = !1);
-        const ef = this.pickActive();
-        if ((null === ef || void 0 === ef ? void 0 : ef.name) !== this.activeName) {
-          var nf, Ef, df, sf, Df, zf;
-          const ff = this.activeName,
-            tf = {
+      dispatch(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.lastFrame = xx, this.previousHeld = this.held, this.held = (0, Kx.o)(xx.values, this.previousHeld);
+        for (let vx = 0; vx < Kx.R; vx++) this.suppressedReleases[vx] = !this.held[vx] && this.consumedButtons[vx], this.held[vx] || (this.consumedButtons[vx] = !1), this.wakeOwned[vx] && (this.held[vx] ? (this.consumedButtons[vx] = !0, this.wakeOwned[vx] = !1) : xx.values[vx] < Kx.N && (this.wakeOwned[vx] = !1));
+        Math.hypot(xx.leftStick.x, xx.leftStick.y) < fx && (this.leftStickConsumed = !1), Math.hypot(xx.rightStick.x, xx.rightStick.y) < fx && (this.rightStickConsumed = !1);
+        const rx = this.pickActive();
+        if ((null === rx || void 0 === rx ? void 0 : rx.name) !== this.activeName) {
+          var Bx, ox, cx, Tx, px, hx;
+          const xx = this.activeName,
+            Ex = {
               left: !this.leftStickConsumed,
               right: !this.rightStickConsumed
             },
-            If = null !== (nf = null === ef || void 0 === ef || null === (Ef = ef.peek) || void 0 === Ef ? void 0 : Ef.call(ef)) && void 0 !== nf ? nf : null,
-            Lf = null === ff && !!If && !(null === (df = this.consumers.get(If.over)) || void 0 === df || !df.onPeekFrame),
-            af = If && (If.over === ff || Lf) ? If : null,
-            uf = null !== this.peek && this.peek.over === (null === ef || void 0 === ef ? void 0 : ef.name) ? this.peek : null;
-          this.deactivateCurrent(null !== af, null !== uf), this.activeName = null !== (sf = null === ef || void 0 === ef ? void 0 : ef.name) && void 0 !== sf ? sf : null, null === ff || this.handOffPending || this.consumeAllHeld();
-          const Xf = null === (Df = null !== af && void 0 !== af ? af : uf) || void 0 === Df ? void 0 : Df.stick;
-          "left" === Xf && tf.left ? this.leftStickConsumed = !1 : "right" === Xf && tf.right && (this.rightStickConsumed = !1), this.peek = af, ef || null === ff ? ef && (null === (zf = this.idleResume) || void 0 === zf ? void 0 : zf.name) === ef.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
-            name: ff,
-            left: tf.left && this.leftStickConsumed,
-            right: tf.right && this.rightStickConsumed
-          }, ef && (this.idleResume = null);
-          for (let ef = 0; ef < bf.cb; ef++) this.previousHeld[ef] && !this.held[ef] && (this.suppressedReleases[ef] = !0)
+            Hx = null !== (Bx = null === rx || void 0 === rx || null === (ox = rx.peek) || void 0 === ox ? void 0 : ox.call(rx)) && void 0 !== Bx ? Bx : null,
+            vx = null === xx && !!Hx && !(null === (cx = this.consumers.get(Hx.over)) || void 0 === cx || !cx.onPeekFrame),
+            fx = Hx && (Hx.over === xx || vx) ? Hx : null,
+            Px = null !== this.peek && this.peek.over === (null === rx || void 0 === rx ? void 0 : rx.name) ? this.peek : null;
+          this.deactivateCurrent(null !== fx, null !== Px), this.activeName = null !== (Tx = null === rx || void 0 === rx ? void 0 : rx.name) && void 0 !== Tx ? Tx : null, null === xx || this.handOffPending || this.consumeAllHeld();
+          const Zx = null === (px = null !== fx && void 0 !== fx ? fx : Px) || void 0 === px ? void 0 : px.stick;
+          "left" === Zx && Ex.left ? this.leftStickConsumed = !1 : "right" === Zx && Ex.right && (this.rightStickConsumed = !1), this.peek = fx, rx || null === xx ? rx && (null === (hx = this.idleResume) || void 0 === hx ? void 0 : hx.name) === rx.name && (this.idleResume.left && (this.leftStickConsumed = !1), this.idleResume.right && (this.rightStickConsumed = !1)) : this.idleResume = {
+            name: xx,
+            left: Ex.left && this.leftStickConsumed,
+            right: Ex.right && this.rightStickConsumed
+          }, rx && (this.idleResume = null);
+          for (let rx = 0; rx < Kx.R; rx++) this.previousHeld[rx] && !this.held[rx] && (this.suppressedReleases[rx] = !0)
         }
-        var uf, Xf;
-        (this.handOffPending = !1, ef) && (If && !Lf.has(ef.name) && this.consumeWakePress(ef), ef.onFrame(this.buildInput(ff, tf, If)), this.peek && (null === (uf = this.consumers.get(this.peek.over)) || void 0 === uf || null === (Xf = uf.onPeekFrame) || void 0 === Xf || Xf.call(uf, this.buildInput(ff, tf, !1, this.peek.stick))))
+        var Px, Zx;
+        (this.handOffPending = !1, rx) && (Hx && !vx.has(rx.name) && this.consumeWakePress(rx), rx.onFrame(this.buildInput(xx, Ex, Hx)), this.peek && (null === (Px = this.consumers.get(this.peek.over)) || void 0 === Px || null === (Zx = Px.onPeekFrame) || void 0 === Zx || Zx.call(Px, this.buildInput(xx, Ex, !1, this.peek.stick))))
       }
-      consumeWakePress(ff) {
-        for (let ef = 0; ef < bf.cb; ef++) {
-          var tf, If;
-          const Lf = bf.db[ef];
-          (null !== (tf = null === (If = ff.wakePressActs) || void 0 === If ? void 0 : If.call(ff, Lf)) && void 0 !== tf ? tf : nf.includes(Lf)) || (this.held[ef] ? this.consumedButtons[ef] = !0 : this.lastFrame.values[ef] >= bf.Z && (this.wakeOwned[ef] = !0))
+      consumeWakePress(xx) {
+        for (let rx = 0; rx < Kx.R; rx++) {
+          var Ex, Hx;
+          const vx = Kx.V[rx];
+          (null !== (Ex = null === (Hx = xx.wakePressActs) || void 0 === Hx ? void 0 : Hx.call(xx, vx)) && void 0 !== Ex ? Ex : Bx.includes(vx)) || (this.held[rx] ? this.consumedButtons[rx] = !0 : this.lastFrame.values[rx] >= Kx.J && (this.wakeOwned[rx] = !0))
         }
       }
       pickActive() {
-        for (const ff of ef) {
-          const tf = this.consumers.get(ff);
-          if (tf && tf.isActive()) return tf
+        for (const xx of rx) {
+          const Ex = this.consumers.get(xx);
+          if (Ex && Ex.isActive()) return Ex
         }
         return null
       }
       deactivateCurrent() {
-        let ff = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          tf = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        var If, bf, ef, Lf;
-        this.activeName && (null === (If = this.consumers.get(this.activeName)) || void 0 === If || null === (bf = If.onDeactivate) || void 0 === bf || bf.call(If, ff));
-        this.peek && !tf && (null === (ef = this.consumers.get(this.peek.over)) || void 0 === ef || null === (Lf = ef.onDeactivate) || void 0 === Lf || Lf.call(ef, !1));
+        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        var Hx, Kx, rx, vx;
+        this.activeName && (null === (Hx = this.consumers.get(this.activeName)) || void 0 === Hx || null === (Kx = Hx.onDeactivate) || void 0 === Kx || Kx.call(Hx, xx));
+        this.peek && !Ex && (null === (rx = this.consumers.get(this.peek.over)) || void 0 === rx || null === (vx = rx.onDeactivate) || void 0 === vx || vx.call(rx, !1));
         this.peek = null
       }
       consumeAllHeld() {
-        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         this.idleResume = null;
-        for (let ef = 0; ef < bf.cb; ef++) this.held[ef] && (this.consumedButtons[ef] = !0);
+        for (let rx = 0; rx < Kx.R; rx++) this.held[rx] && (this.consumedButtons[rx] = !0);
         const {
-          leftStick: tf,
-          rightStick: If
+          leftStick: Ex,
+          rightStick: Hx
         } = this.lastFrame;
-        this.leftStickConsumed = "left" !== ff && (this.leftStickConsumed || Math.hypot(tf.x, tf.y) >= af), this.rightStickConsumed = "right" !== ff && (this.rightStickConsumed || Math.hypot(If.x, If.y) >= af)
+        this.leftStickConsumed = "left" !== xx && (this.leftStickConsumed || Math.hypot(Ex.x, Ex.y) >= fx), this.rightStickConsumed = "right" !== xx && (this.rightStickConsumed || Math.hypot(Hx.x, Hx.y) >= fx)
       }
       handOffHeldInput() {
         this.handOffPending = !0
       }
-      consumeButton(ff) {
-        const tf = (0, bf.n)(ff);
-        this.held[tf] && (this.consumedButtons[tf] = !0)
+      consumeButton(xx) {
+        const Ex = (0, Kx.l)(xx);
+        this.held[Ex] && (this.consumedButtons[Ex] = !0)
       }
-      buildInput(ff, tf, If, ef) {
-        const Lf = this.held,
-          nf = this.previousHeld,
-          Ef = ef ? new Array(bf.cb).fill(!0) : [...this.consumedButtons],
-          af = ef ? Ef : [...this.suppressedReleases],
-          df = !this.leftStickConsumed && (!ef || "left" === ef),
-          sf = !this.rightStickConsumed && (!ef || "right" === ef);
+      buildInput(xx, Ex, Hx, rx) {
+        const vx = this.held,
+          Bx = this.previousHeld,
+          ox = rx ? new Array(Kx.R).fill(!0) : [...this.consumedButtons],
+          fx = rx ? ox : [...this.suppressedReleases],
+          cx = !this.leftStickConsumed && (!rx || "left" === rx),
+          Tx = !this.rightStickConsumed && (!rx || "right" === rx);
         return {
-          frame: ff,
-          dtMs: tf,
-          isHeld: ff => {
-            const tf = (0, bf.n)(ff);
-            return Lf[tf] && !Ef[tf]
+          frame: xx,
+          dtMs: Ex,
+          isHeld: xx => {
+            const Ex = (0, Kx.l)(xx);
+            return vx[Ex] && !ox[Ex]
           },
-          wasPressed: ff => {
-            const tf = (0, bf.n)(ff);
-            return Lf[tf] && !nf[tf] && !Ef[tf]
+          wasPressed: xx => {
+            const Ex = (0, Kx.l)(xx);
+            return vx[Ex] && !Bx[Ex] && !ox[Ex]
           },
-          wasReleased: ff => {
-            const tf = (0, bf.n)(ff);
-            return !Lf[tf] && nf[tf] && !af[tf]
+          wasReleased: xx => {
+            const Ex = (0, Kx.l)(xx);
+            return !vx[Ex] && Bx[Ex] && !fx[Ex]
           },
-          value: tf => {
-            const If = (0, bf.n)(tf);
-            return Ef[If] ? 0 : ff.values[If]
+          value: Ex => {
+            const Hx = (0, Kx.l)(Ex);
+            return ox[Hx] ? 0 : xx.values[Hx]
           },
-          leftStick: df ? ff.leftStick : {
+          leftStick: cx ? xx.leftStick : {
             x: 0,
             y: 0
           },
-          rightStick: sf ? ff.rightStick : {
+          rightStick: Tx ? xx.rightStick : {
             x: 0,
             y: 0
           },
-          wokeDevice: If
+          wokeDevice: Hx
         }
       }
     }
   },
-  10678: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => zf.i,
-      d: () => zf.l,
-      g: () => Qf,
-      k: () => Yf,
-      m: () => Af,
-      q: () => Sf
+  10859: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => hx.g,
+      f: () => hx.k,
+      g: () => nx,
+      i: () => wx,
+      l: () => Dx,
+      m: () => Fx
     });
-    var bf = If(77),
-      ef = If(1044),
-      Lf = If(28),
-      nf = If(1761),
-      Ef = If(36),
-      af = If(10683),
-      df = If(10652),
-      sf = If(10676),
-      Df = If(10646),
-      zf = If(2408),
-      uf = If(10689);
-    const Xf = {
+    var Kx = Hx(76),
+      rx = Hx(1039),
+      vx = Hx(30),
+      Bx = Hx(1766),
+      ox = Hx(42),
+      fx = Hx(10861),
+      cx = Hx(10825),
+      Tx = Hx(10854),
+      px = Hx(10817),
+      hx = Hx(2433),
+      Px = Hx(10865);
+    const Zx = {
         lookSensitivityX: 100,
         lookSensitivityY: 100,
         aimLookSensitivity: 100,
@@ -6416,46 +6465,46 @@ export const modules = {
         emoteButton: "tapHold",
         bindings: {}
       },
-      of = "controllerSettings",
-      Cf = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
-      wf = ["auto", ...af.b],
-      Uf = ff => tf => "number" === typeof tf && Number.isFinite(tf) ? (0, uf.t)(tf, ff) : void 0,
-      Jf = ff => "boolean" === typeof ff ? ff : void 0,
-      rf = ff => tf => (0, ef.g)(ff, tf) ? tf : void 0,
-      Tf = {
-        lookSensitivityX: Uf(uf.db),
-        lookSensitivityY: Uf(uf.db),
-        aimLookSensitivity: Uf(uf.j),
-        invertLookX: Jf,
-        invertLookY: Jf,
-        lookCurve: rf(df.X),
-        lookDeadzone: Uf(uf.y),
-        moveDeadzone: Uf(uf.y),
-        swapSticks: Jf,
-        autoSprint: Jf,
-        sneakMode: rf(["toggle", "hold"]),
-        tapHoldTime: rf(["short", "medium", "long"]),
-        attackMode: rf(["hold", "toggle"]),
-        promptFamily: rf(wf),
-        hideButtonHints: Jf,
-        vibration: Jf,
-        cursorSpeed: Uf(uf.v),
-        cursorMagnetism: Jf,
-        buttonRepeat: rf(df.q),
-        largePointer: Jf,
-        menuBackToCategories: Jf,
-        swapConfirmBack: Jf,
-        menuNavigation: rf(["hybrid", "focus", "cursor"]),
-        inventoryNavigation: rf(["hybrid", "slot", "cursor"]),
-        quickChat: rf(["wheel", "off"]),
-        leaderboardButton: rf(["shop", "leaderboard"]),
-        gyroAiming: Jf,
-        gyroSensitivity: Uf(uf.M),
-        gyroActivation: rf(["always", "aiming", "button"]),
-        gyroButton: rf(df.db),
-        emoteButton: rf(["tapHold", "wheel"])
+      jx = "controllerSettings",
+      Yx = ["bindings", "promptFamily", "hideButtonHints", "swapSticks", "swapConfirmBack", "leaderboardButton"],
+      Sx = ["auto", ...fx.b],
+      dx = xx => Ex => "number" === typeof Ex && Number.isFinite(Ex) ? (0, Px.z)(Ex, xx) : void 0,
+      Gx = xx => "boolean" === typeof xx ? xx : void 0,
+      ux = xx => Ex => (0, rx.j)(xx, Ex) ? Ex : void 0,
+      ax = {
+        lookSensitivityX: dx(Px.qb),
+        lookSensitivityY: dx(Px.qb),
+        aimLookSensitivity: dx(Px.m),
+        invertLookX: Gx,
+        invertLookY: Gx,
+        lookCurve: ux(cx.I),
+        lookDeadzone: dx(Px.E),
+        moveDeadzone: dx(Px.E),
+        swapSticks: Gx,
+        autoSprint: Gx,
+        sneakMode: ux(["toggle", "hold"]),
+        tapHoldTime: ux(["short", "medium", "long"]),
+        attackMode: ux(["hold", "toggle"]),
+        promptFamily: ux(Sx),
+        hideButtonHints: Gx,
+        vibration: Gx,
+        cursorSpeed: dx(Px.D),
+        cursorMagnetism: Gx,
+        buttonRepeat: ux(cx.n),
+        largePointer: Gx,
+        menuBackToCategories: Gx,
+        swapConfirmBack: Gx,
+        menuNavigation: ux(["hybrid", "focus", "cursor"]),
+        inventoryNavigation: ux(["hybrid", "slot", "cursor"]),
+        quickChat: ux(["wheel", "off"]),
+        leaderboardButton: ux(["shop", "leaderboard"]),
+        gyroAiming: Gx,
+        gyroSensitivity: dx(Px.W),
+        gyroActivation: ux(["always", "aiming", "button"]),
+        gyroButton: ux(cx.V),
+        emoteButton: ux(["tapHold", "wheel"])
       },
-      Of = [{
+      Rx = [{
         param: "padMenuNav",
         key: "menuNavigation"
       }, {
@@ -6474,155 +6523,155 @@ export const modules = {
         param: "padLeaderboardButton",
         key: "leaderboardButton"
       }],
-      kf = ff => {
-        const tf = {};
-        if ("object" !== typeof ff || null === ff) return tf;
-        for (const [If, bf] of Object.entries(ff)) Object.prototype.hasOwnProperty.call(sf.i, If) && (0, ef.g)(df.db, bf) && (tf[If] = bf);
-        return tf
+      tx = xx => {
+        const Ex = {};
+        if ("object" !== typeof xx || null === xx) return Ex;
+        for (const [Hx, Kx] of Object.entries(xx)) Object.prototype.hasOwnProperty.call(Tx.i, Hx) && (0, rx.j)(cx.V, Kx) && (Ex[Hx] = Kx);
+        return Ex
       },
-      Kf = ff => {
-        const tf = {};
-        for (const If of Object.keys(Xf))("bindings" === If ? Object.keys(ff.bindings).length > 0 : ff[If] !== Xf[If]) && (tf[If] = ff[If]);
-        0 !== Object.keys(tf).length ? Ef.l.setItem(of, tf) : Ef.l.removeItem(of)
+      Ax = xx => {
+        const Ex = {};
+        for (const Hx of Object.keys(Zx))("bindings" === Hx ? Object.keys(xx.bindings).length > 0 : xx[Hx] !== Zx[Hx]) && (Ex[Hx] = xx[Hx]);
+        0 !== Object.keys(Ex).length ? ox.j.setItem(jx, Ex) : ox.j.removeItem(jx)
       };
-    let lf = (() => {
-        const ff = Ef.l.getItem(of),
-          tf = (ff => {
-            const tf = "object" === typeof ff && null !== ff ? ff : {},
-              If = {
-                ...Xf,
-                bindings: kf(tf.bindings)
+    let bx = (() => {
+        const xx = ox.j.getItem(jx),
+          Ex = (xx => {
+            const Ex = "object" === typeof xx && null !== xx ? xx : {},
+              Hx = {
+                ...Zx,
+                bindings: tx(Ex.bindings)
               };
-            for (const ef of Object.keys(Tf)) {
-              const ff = Tf[ef](tf[ef]);
-              void 0 !== ff && (If[ef] = ff)
+            for (const rx of Object.keys(ax)) {
+              const xx = ax[rx](Ex[rx]);
+              void 0 !== xx && (Hx[rx] = xx)
             }
-            const bf = Object.keys(tf).filter((ff => !!Object.prototype.hasOwnProperty.call(Xf, ff) && ("bindings" === ff ? "object" !== typeof tf.bindings || null === tf.bindings || Object.keys(tf.bindings).length !== Object.keys(If.bindings).length : If[ff] !== tf[ff])));
-            return bf.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${bf.join(", ")}`), If
-          })(ff);
-        return null !== ff && void 0 !== ff && Kf(tf), tf
+            const Kx = Object.keys(Ex).filter((xx => !!Object.prototype.hasOwnProperty.call(Zx, xx) && ("bindings" === xx ? "object" !== typeof Ex.bindings || null === Ex.bindings || Object.keys(Ex.bindings).length !== Object.keys(Hx.bindings).length : Hx[xx] !== Ex[xx])));
+            return Kx.length > 0 && console.warn(`Stored controller settings had invalid values, replaced with defaults: ${Kx.join(", ")}`), Hx
+          })(xx);
+        return null !== xx && void 0 !== xx && Ax(Ex), Ex
       })(),
-      Bf = {
-        ...lf,
+      Qx = {
+        ...bx,
         ...(() => {
           if ("undefined" === typeof window) return {};
-          const ff = {},
-            tf = new URLSearchParams(window.location.search);
+          const xx = {},
+            Ex = new URLSearchParams(window.location.search);
           for (const {
-              param: If,
-              key: bf
+              param: Hx,
+              key: Kx
             }
-            of Of) {
-            const ef = Tf[bf](tf.get(If));
-            void 0 !== ef && (ff[bf] = ef)
+            of Rx) {
+            const rx = ax[Kx](Ex.get(Hx));
+            void 0 !== rx && (xx[Kx] = rx)
           }
-          return ff
+          return xx
         })()
       };
-    const Qf = () => Bf,
-      Yf = () => {
-        var ff, tf;
-        const If = Qf().promptFamily;
-        return "auto" !== If ? If : null !== (ff = null === (tf = Df.h.getActivePad()) || void 0 === tf ? void 0 : tf.family) && void 0 !== ff ? ff : "xbox"
+    const nx = () => Qx,
+      wx = () => {
+        var xx, Ex;
+        const Hx = nx().promptFamily;
+        return "auto" !== Hx ? Hx : null !== (xx = null === (Ex = px.g.getActivePad()) || void 0 === Ex ? void 0 : Ex.family) && void 0 !== xx ? xx : "xbox"
       },
-      Af = ff => {
-        const tf = Bf;
-        lf = {
-          ...lf,
-          ...ff
-        }, Kf(lf), Bf = {
-          ...Bf,
-          ...ff
-        }, (ff => {
-          Lf.f.Os(zf.l, Bf), Cf.some((tf => ff[tf] !== Bf[tf])) && Lf.f.Os(zf.i, Bf)
-        })(tf)
+      Dx = xx => {
+        const Ex = Qx;
+        bx = {
+          ...bx,
+          ...xx
+        }, Ax(bx), Qx = {
+          ...Qx,
+          ...xx
+        }, (xx => {
+          vx.l.ap(hx.k, Qx), Yx.some((Ex => xx[Ex] !== Qx[Ex])) && vx.l.ap(hx.g, Qx)
+        })(Ex)
       },
-      Sf = () => {
-        const [ff, tf] = (0, bf.useState)(Bf);
-        return (0, nf.e)(zf.l, tf), ff
+      Fx = () => {
+        const [xx, Ex] = (0, Kx.useState)(Qx);
+        return (0, Bx.g)(hx.k, Ex), xx
       }
   },
-  11146: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => ef
+  11303: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => rx
     });
-    const bf = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
-      ef = ff => bf.has(ff)
+    const Kx = new Set(["Alt", "AltGraph", "Meta", "OS", "AudioVolumeUp", "AudioVolumeDown", "AudioVolumeMute", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaTrackNext", "MediaTrackPrevious", "BrowserBack", "BrowserForward", "BrowserHome", "GoBack", "LaunchApplication1", "LaunchApplication2", "LaunchMail", "PrintScreen", "Unidentified"]),
+      rx = xx => Kx.has(xx)
   },
-  10646: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => zf.e,
-      h: () => Cf
+  10817: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => hx.d,
+      g: () => Yx
     });
-    var bf = If(10652),
-      ef = If(10657);
-    const Lf = .1,
-      nf = .3;
-    class Ef {
+    var Kx = Hx(10825),
+      rx = Hx(10830);
+    const vx = .1,
+      Bx = .3;
+    class ox {
       constructor() {
         this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
       }
-      observe(ff, tf) {
-        const If = null === this.lastMs ? 0 : Math.min(Math.max(0, tf - this.lastMs), 100);
-        this.lastMs = tf;
-        const bf = Math.hypot(ff.x, ff.y);
-        if (bf >= nf) return this.anchor = null, void(this.returning = !0);
-        bf >= Lf || (this.returning = !1);
-        const ef = this.anchor;
-        if (!ef || Math.hypot(ff.x - ef.x, ff.y - ef.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
-          x: ff.x,
-          y: ff.y
+      observe(xx, Ex) {
+        const Hx = null === this.lastMs ? 0 : Math.min(Math.max(0, Ex - this.lastMs), 100);
+        this.lastMs = Ex;
+        const Kx = Math.hypot(xx.x, xx.y);
+        if (Kx >= Bx) return this.anchor = null, void(this.returning = !0);
+        Kx >= vx || (this.returning = !1);
+        const rx = this.anchor;
+        if (!rx || Math.hypot(xx.x - rx.x, xx.y - rx.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
+          x: xx.x,
+          y: xx.y
         }, this.steadyMs = 0, void(this.anchorLearned = !1);
-        if (this.steadyMs += If, this.steadyMs < 1e3) return;
-        const Ef = Math.max(bf, Math.hypot(ef.x, ef.y));
-        Ef < Lf ? this.deadzone = 0 : this.returning && (this.deadzone = Ef + .05, this.anchorLearned = !0)
+        if (this.steadyMs += Hx, this.steadyMs < 1e3) return;
+        const ox = Math.max(Kx, Math.hypot(rx.x, rx.y));
+        ox < vx ? this.deadzone = 0 : this.returning && (this.deadzone = ox + .05, this.anchorLearned = !0)
       }
       getDeadzone() {
         return this.deadzone
       }
-      apply(ff) {
-        return Math.hypot(ff.x, ff.y) < this.deadzone ? {
+      apply(xx) {
+        return Math.hypot(xx.x, xx.y) < this.deadzone ? {
           x: 0,
           y: 0
-        } : ff
+        } : xx
       }
     }
-    var af = If(10661),
-      df = If(1729),
-      sf = If(1735),
-      Df = If(10665),
-      zf = If(2408);
-    const uf = nf,
-      Xf = ff => {
-        const tf = new Array(bf.cb).fill(0);
-        for (let If = 0; If < bf.cb && If < ff.buttons.length; If++) {
-          const ef = ff.buttons[If];
-          tf[If] = ef.pressed && !(0, bf.T)(If) ? Math.max(ef.value, bf.B) : ef.value
+    var fx = Hx(10838),
+      cx = Hx(1734),
+      Tx = Hx(1740),
+      px = Hx(10844),
+      hx = Hx(2433);
+    const Px = Bx,
+      Zx = xx => {
+        const Ex = new Array(Kx.R).fill(0);
+        for (let Hx = 0; Hx < Kx.R && Hx < xx.buttons.length; Hx++) {
+          const rx = xx.buttons[Hx];
+          Ex[Hx] = rx.pressed && !(0, Kx.H)(Hx) ? Math.max(rx.value, Kx.u) : rx.value
         }
-        return tf
+        return Ex
       },
-      of = (ff, tf) => {
-        var If, bf;
+      jx = (xx, Ex) => {
+        var Hx, Kx;
         return {
-          x: null !== (If = ff.axes[tf]) && void 0 !== If ? If : 0,
-          y: null !== (bf = ff.axes[tf + 1]) && void 0 !== bf ? bf : 0
+          x: null !== (Hx = xx.axes[Ex]) && void 0 !== Hx ? Hx : 0,
+          y: null !== (Kx = xx.axes[Ex + 1]) && void 0 !== Kx ? Kx : 0
         }
       };
-    const Cf = new class {
-      constructor(ff, tf) {
-        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : af.c;
-        this.readGamepads = ff, this.requireTrustedPads = tf, this.nativeReader = If, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = ff => {
-          ff.isTrusted && this.trustedIndices.add(ff.gamepad.index), this.wake()
-        }, this.handleDisconnectionEvent = ff => {
-          this.trustedIndices.delete(ff.gamepad.index)
-        }, this.tD = ff => {
+    const Yx = new class {
+      constructor(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fx.c;
+        this.readGamepads = xx, this.requireTrustedPads = Ex, this.nativeReader = Hx, this.running = !1, this.listening = !1, this.rafId = 0, this.lastTimestampMs = 0, this.activeInfo = null, this.slots = [], this.trustedIndices = new Set, this.warnedNonStandardIds = new Set, this.loggedReadError = !1, this.frameListeners = new Set, this.connectionListeners = new Set, this.anyPadConnected = !1, this.connectedListeners = new Set, this.handleConnectionEvent = xx => {
+          xx.isTrusted && this.trustedIndices.add(xx.gamepad.index), this.wake()
+        }, this.handleDisconnectionEvent = xx => {
+          this.trustedIndices.delete(xx.gamepad.index)
+        }, this.zp = xx => {
           if (this.rafId = 0, !this.running) return;
-          const tf = 0 === this.lastTimestampMs ? 16 : Math.min(100, ff - this.lastTimestampMs);
-          this.lastTimestampMs = ff;
+          const Ex = 0 === this.lastTimestampMs ? 16 : Math.min(100, xx - this.lastTimestampMs);
+          this.lastTimestampMs = xx;
           try {
-            this.poll(ff, tf)
+            this.poll(xx, Ex)
           } finally {
-            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.tD))
+            this.anyPadConnected && (this.rafId = requestAnimationFrame(this.zp))
           }
         }
       }
@@ -6635,14 +6684,14 @@ export const modules = {
       listenForConnections() {
         this.listening || "undefined" === typeof window || (this.listening = !0, window.addEventListener("gamepadconnected", this.handleConnectionEvent), window.addEventListener("gamepaddisconnected", this.handleDisconnectionEvent))
       }
-      onFrame(ff) {
-        return this.frameListeners.add(ff), () => {
-          this.frameListeners.delete(ff)
+      onFrame(xx) {
+        return this.frameListeners.add(xx), () => {
+          this.frameListeners.delete(xx)
         }
       }
-      onActivePadChanged(ff) {
-        return this.connectionListeners.add(ff), () => {
-          this.connectionListeners.delete(ff)
+      onActivePadChanged(xx) {
+        return this.connectionListeners.add(xx), () => {
+          this.connectionListeners.delete(xx)
         }
       }
       getActivePad() {
@@ -6651,124 +6700,124 @@ export const modules = {
       hasConnectedPad() {
         return this.anyPadConnected
       }
-      onConnectedPadsChanged(ff) {
-        return this.connectedListeners.add(ff), () => {
-          this.connectedListeners.delete(ff)
+      onConnectedPadsChanged(xx) {
+        return this.connectedListeners.add(xx), () => {
+          this.connectedListeners.delete(xx)
         }
       }
       getActiveGamepad() {
         if (!this.activeInfo) return null;
-        const ff = this.readPads()[this.activeInfo.index],
-          tf = ff ? this.readPad(ff) : null;
-        return tf && tf.id === this.activeInfo.id ? ff : null
+        const xx = this.readPads()[this.activeInfo.index],
+          Ex = xx ? this.readPad(xx) : null;
+        return Ex && Ex.id === this.activeInfo.id ? xx : null
       }
-      poll(ff, tf) {
-        var If, ef;
-        const Lf = this.readPads();
-        let nf = null,
-          af = !1;
-        const df = [],
-          sf = Math.max(Lf.length, this.slots.length);
-        for (let Jf = 0; Jf < sf; Jf++) {
-          var Df;
-          const tf = Jf < Lf.length ? Lf[Jf] : null,
-            If = tf ? this.readPad(tf) : null;
-          if (!If || !If.connected || !this.isUsable(If)) {
-            this.slots[Jf] = null;
+      poll(xx, Ex) {
+        var Hx, rx;
+        const vx = this.readPads();
+        let Bx = null,
+          fx = !1;
+        const cx = [],
+          Tx = Math.max(vx.length, this.slots.length);
+        for (let Gx = 0; Gx < Tx; Gx++) {
+          var px;
+          const Ex = Gx < vx.length ? vx[Gx] : null,
+            Hx = Ex ? this.readPad(Ex) : null;
+          if (!Hx || !Hx.connected || !this.isUsable(Hx)) {
+            this.slots[Gx] = null;
             continue
           }
-          let ef = this.slots[Jf];
-          ef && ef.id === If.id || (ef = {
-            id: If.id,
+          let rx = this.slots[Gx];
+          rx && rx.id === Hx.id || (rx = {
+            id: Hx.id,
             held: [],
             leftSettled: !1,
             rightSettled: !1,
-            leftRest: new Ef,
-            rightRest: new Ef
-          }, this.slots[Jf] = ef);
-          const sf = of(If, 0),
-            zf = of(If, 2);
-          !ef.leftSettled && Math.hypot(sf.x, sf.y) < uf && (ef.leftSettled = !0), !ef.rightSettled && Math.hypot(zf.x, zf.y) < uf && (ef.rightSettled = !0), ef.leftRest.observe(sf, ff), ef.rightRest.observe(zf, ff);
-          const Cf = Xf(If),
-            wf = (0, bf.t)(Cf, ef.held),
-            Uf = ef.held,
-            rf = wf.map(((ff, tf) => ff && !Uf[tf]));
-          ef.held = wf;
-          const Tf = {
-            pad: If,
-            slot: ef,
-            values: Cf
+            leftRest: new ox,
+            rightRest: new ox
+          }, this.slots[Gx] = rx);
+          const Tx = jx(Hx, 0),
+            hx = jx(Hx, 2);
+          !rx.leftSettled && Math.hypot(Tx.x, Tx.y) < Px && (rx.leftSettled = !0), !rx.rightSettled && Math.hypot(hx.x, hx.y) < Px && (rx.rightSettled = !0), rx.leftRest.observe(Tx, xx), rx.rightRest.observe(hx, xx);
+          const Yx = Zx(Hx),
+            Sx = (0, Kx.o)(Yx, rx.held),
+            dx = rx.held,
+            ux = Sx.map(((xx, Ex) => xx && !dx[Ex]));
+          rx.held = Sx;
+          const ax = {
+            pad: Hx,
+            slot: rx,
+            values: Yx
           };
-          Jf === (null === (Df = this.activeInfo) || void 0 === Df ? void 0 : Df.index) && If.id === this.activeInfo.id ? (nf = Tf, af = rf.includes(!0)) : rf.includes(!0) && df.push({
-            polled: Tf,
-            rose: rf
+          Gx === (null === (px = this.activeInfo) || void 0 === px ? void 0 : px.index) && Hx.id === this.activeInfo.id ? (Bx = ax, fx = ux.includes(!0)) : ux.includes(!0) && cx.push({
+            polled: ax,
+            rose: ux
           })
         }
-        const zf = this.slots.some((ff => null !== ff));
-        if (zf !== this.anyPadConnected) {
-          this.anyPadConnected = zf;
-          for (const ff of this.connectedListeners) ff()
+        const hx = this.slots.some((xx => null !== xx));
+        if (hx !== this.anyPadConnected) {
+          this.anyPadConnected = hx;
+          for (const xx of this.connectedListeners) xx()
         }
-        const Cf = null !== (If = null === (ef = nf) || void 0 === ef ? void 0 : ef.slot.held) && void 0 !== If ? If : [],
-          wf = af ? void 0 : df.find((ff => {
+        const Yx = null !== (Hx = null === (rx = Bx) || void 0 === rx ? void 0 : rx.slot.held) && void 0 !== Hx ? Hx : [],
+          Sx = fx ? void 0 : cx.find((xx => {
             let {
-              rose: tf
-            } = ff;
-            return tf.some(((ff, tf) => ff && !Cf[tf]))
+              rose: Ex
+            } = xx;
+            return Ex.some(((xx, Ex) => xx && !Yx[Ex]))
           }));
-        if (wf ? (nf = wf.polled, this.setActive(wf.polled.pad)) : this.activeInfo && !nf && this.setActive(null), !nf || !this.activeInfo) return;
-        const Uf = ((ff, tf) => {
+        if (Sx ? (Bx = Sx.polled, this.setActive(Sx.polled.pad)) : this.activeInfo && !Bx && this.setActive(null), !Bx || !this.activeInfo) return;
+        const dx = ((xx, Ex) => {
           let {
-            pad: If,
-            slot: ef,
-            values: Lf
-          } = ff;
-          const nf = (0, bf.x)(tf);
-          return nf.values = Lf, ef.leftSettled && (nf.leftStick = ef.leftRest.apply(of(If, 0))), ef.rightSettled && (nf.rightStick = ef.rightRest.apply(of(If, 2))), nf
-        })(nf, ff);
-        for (const bf of this.frameListeners) bf(Uf, tf, this.activeInfo)
+            pad: Hx,
+            slot: rx,
+            values: vx
+          } = xx;
+          const Bx = (0, Kx.r)(Ex);
+          return Bx.values = vx, rx.leftSettled && (Bx.leftStick = rx.leftRest.apply(jx(Hx, 0))), rx.rightSettled && (Bx.rightStick = rx.rightRest.apply(jx(Hx, 2))), Bx
+        })(Bx, xx);
+        for (const Kx of this.frameListeners) Kx(dx, Ex, this.activeInfo)
       }
-      readPad(ff) {
-        const tf = this.readSnapshot(ff);
-        return tf && (0, sf.f)(tf) ? (0, Df.c)(tf) : tf
+      readPad(xx) {
+        const Ex = this.readSnapshot(xx);
+        return Ex && (0, Tx.d)(Ex) ? (0, px.d)(Ex) : Ex
       }
-      readSnapshot(ff) {
+      readSnapshot(xx) {
         if (this.nativeReader) try {
-          return this.nativeReader(ff)
+          return this.nativeReader(xx)
         } catch {
           if (this.requireTrustedPads) return null
         }
-        return this.requireTrustedPads ? null : (0, af.f)(ff)
+        return this.requireTrustedPads ? null : (0, fx.h)(xx)
       }
-      isUsable(ff) {
-        return !(0, df.g)(ff.id) && ("standard" !== ff.mapping ? (this.warnedNonStandardIds.has(ff.id) || (this.warnedNonStandardIds.add(ff.id), console.warn(`Controller "${ff.id}" has no standard button mapping, so it is ignored.`)), !1) : !this.requireTrustedPads || this.trustedIndices.has(ff.index))
+      isUsable(xx) {
+        return !(0, cx.h)(xx.id) && ("standard" !== xx.mapping ? (this.warnedNonStandardIds.has(xx.id) || (this.warnedNonStandardIds.add(xx.id), console.warn(`Controller "${xx.id}" has no standard button mapping, so it is ignored.`)), !1) : !this.requireTrustedPads || this.trustedIndices.has(xx.index))
       }
-      setActive(ff) {
-        this.activeInfo = ff ? {
-          index: ff.index,
-          id: ff.id,
-          family: (0, ef.e)(ff.id, ff.vendorName)
+      setActive(xx) {
+        this.activeInfo = xx ? {
+          index: xx.index,
+          id: xx.id,
+          family: (0, rx.d)(xx.id, xx.vendorName)
         } : null;
-        for (const tf of this.connectionListeners) tf(this.activeInfo)
+        for (const Ex of this.connectionListeners) Ex(this.activeInfo)
       }
       readPads() {
         try {
           return this.readGamepads()
-        } catch (ff) {
-          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", ff)), []
+        } catch (xx) {
+          return this.loggedReadError || (this.loggedReadError = !0, console.warn("Reading gamepads failed; controller input is unavailable.", xx)), []
         }
       }
       wake() {
-        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.tD))
+        this.running && 0 === this.rafId && (this.lastTimestampMs = 0, this.rafId = requestAnimationFrame(this.zp))
       }
-    }(af.e, !0);
-    Cf.listenForConnections()
+    }(fx.f, !0);
+    Yx.listenForConnections()
   },
-  11158: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => bf
+  11319: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx
     });
-    const bf = {
+    const Kx = {
       short: {
         wheelMs: 250,
         dropStackMs: 800
@@ -6783,109 +6832,109 @@ export const modules = {
       }
     }
   },
-  11251: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => nf,
-      h: () => Ef
+  11437: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx,
+      d: () => ox
     });
-    var bf = If(28),
-      ef = If(11238);
-    let Lf = !1;
-    const nf = () => Lf,
-      Ef = ff => {
-        ff !== Lf && (Lf = ff, bf.f.Os(ef.h, Lf))
+    var Kx = Hx(30),
+      rx = Hx(11428);
+    let vx = !1;
+    const Bx = () => vx,
+      ox = xx => {
+        xx !== vx && (vx = xx, Kx.l.ap(rx.h, vx))
       }
   },
-  11247: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Ef,
-      c: () => af
+  11434: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox,
+      f: () => fx
     });
-    var bf = If(28),
-      ef = If(11238);
-    let Lf = null,
-      nf = 0;
-    const Ef = () => Lf,
-      af = ff => {
-        null === ff && null === Lf || (Lf = null === ff ? null : {
-          id: ++nf,
-          holdMs: ff
-        }, bf.f.Os(ef.l, Lf))
+    var Kx = Hx(30),
+      rx = Hx(11428);
+    let vx = null,
+      Bx = 0;
+    const ox = () => vx,
+      fx = xx => {
+        null === xx && null === vx || (vx = null === xx ? null : {
+          id: ++Bx,
+          holdMs: xx
+        }, Kx.l.ap(rx.i, vx))
       }
   },
-  11259: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => nf,
-      c: () => Ef
+  11446: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx,
+      f: () => ox
     });
-    var bf = If(28),
-      ef = If(11238);
-    let Lf = !1;
-    const nf = () => Lf,
-      Ef = ff => {
-        ff !== Lf && (Lf = ff, bf.f.Os(ef.p, Lf))
+    var Kx = Hx(30),
+      rx = Hx(11428);
+    let vx = !1;
+    const Bx = () => vx,
+      ox = xx => {
+        xx !== vx && (vx = xx, Kx.l.ap(rx.k, vx))
       }
   },
-  11346: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => nf,
-      h: () => Ef
+  11560: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx,
+      e: () => ox
     });
-    var bf = If(28),
-      ef = If(11238);
-    let Lf = !1;
-    const nf = () => Lf,
-      Ef = ff => {
-        ff !== Lf && (Lf = ff, bf.f.Os(ef.t, Lf))
+    var Kx = Hx(30),
+      rx = Hx(11428);
+    let vx = !1;
+    const Bx = () => vx,
+      ox = xx => {
+        xx !== vx && (vx = xx, Kx.l.ap(rx.l, vx))
       }
   },
-  11197: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => bf
+  11363: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Kx
     });
-    class bf {
+    class Kx {
       constructor() {
         this.downAtMs = null
       }
-      update(ff, tf, If, bf) {
-        if (ff) return this.downAtMs = If, null;
+      update(xx, Ex, Hx, Kx) {
+        if (xx) return this.downAtMs = Hx, null;
         if (null === this.downAtMs) return null;
-        const ef = If - this.downAtMs >= bf;
-        return tf ? ef ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, ef ? "hold" : "tap")
+        const rx = Hx - this.downAtMs >= Kx;
+        return Ex ? rx ? (this.downAtMs = null, "hold") : null : (this.downAtMs = null, rx ? "hold" : "tap")
       }
       release() {
         this.downAtMs = null
       }
     }
   },
-  10721: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Df,
-      e: () => zf,
-      h: () => Ef,
-      i: () => Jf,
-      j: () => Uf
+  10895: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => px,
+      h: () => hx,
+      i: () => ox,
+      m: () => Gx,
+      p: () => dx
     });
-    var bf = If(36),
-      ef = If(10683),
-      Lf = If(10652);
-    const nf = (() => {
+    var Kx = Hx(42),
+      rx = Hx(10861),
+      vx = Hx(10825);
+    const Bx = (() => {
         try {
-          return If(10729)
+          return Hx(10901)
         } catch {
           return null
         }
       })(),
-      Ef = [...Lf.db, "LeftStick", "RightStick"],
-      af = new Map,
-      df = {
+      ox = [...vx.V, "LeftStick", "RightStick"],
+      fx = new Map,
+      cx = {
         xbox: "xbox",
         playstation: "playstation",
         nintendo: "nintendo",
         steamdeck: "steamdeck",
         generic: "xbox"
       },
-      sf = (new Set(Object.values(df)), {
+      Tx = (new Set(Object.values(cx)), {
         xbox: {
           LB: 1.5,
           RB: 1.5
@@ -6896,115 +6945,115 @@ export const modules = {
           View: 2
         }
       }),
-      Df = (ff, tf) => {
-        var If, bf;
-        return null !== (If = null === (bf = sf[df[ff]]) || void 0 === bf ? void 0 : bf[tf]) && void 0 !== If ? If : 1
+      px = (xx, Ex) => {
+        var Hx, Kx;
+        return null !== (Hx = null === (Kx = Tx[cx[xx]]) || void 0 === Kx ? void 0 : Kx[Ex]) && void 0 !== Hx ? Hx : 1
       },
-      zf = (ff, tf) => {
-        const If = `./${df[ff]}/${tf}.svg`;
-        let bf = af.get(If);
-        return void 0 === bf && (bf = nf ? nf(If) : "", af.set(If, bf)), bf
+      hx = (xx, Ex) => {
+        const Hx = `./${cx[xx]}/${Ex}.svg`;
+        let Kx = fx.get(Hx);
+        return void 0 === Kx && (Kx = Bx ? Bx(Hx) : "", fx.set(Hx, Kx)), Kx
       },
-      uf = new Set,
-      Xf = [],
-      of = ff => {
-        if (!uf.has(ff)) {
-          uf.add(ff);
-          for (const tf of Ef) {
-            const If = zf(ff, tf);
-            if (If) {
-              const ff = new Image;
-              ff.crossOrigin = "anonymous", ff.src = If, Xf.push(ff)
+      Px = new Set,
+      Zx = [],
+      jx = xx => {
+        if (!Px.has(xx)) {
+          Px.add(xx);
+          for (const Ex of ox) {
+            const Hx = hx(xx, Ex);
+            if (Hx) {
+              const xx = new Image;
+              xx.crossOrigin = "anonymous", xx.src = Hx, Zx.push(xx)
             }
           }
         }
       },
-      Cf = "controllerGlyphFamily";
-    let wf = null;
-    const Uf = ff => {
-        ff !== wf && (wf = ff, bf.l.setItem(Cf, ff), of(ff))
+      Yx = "controllerGlyphFamily";
+    let Sx = null;
+    const dx = xx => {
+        xx !== Sx && (Sx = xx, Kx.j.setItem(Yx, xx), jx(xx))
       },
-      Jf = () => {
-        const ff = bf.l.getItem(Cf);
-        (0, ef.c)(ff) && ff !== wf && (wf = ff, of(ff))
+      Gx = () => {
+        const xx = Kx.j.getItem(Yx);
+        (0, rx.e)(xx) && xx !== Sx && (Sx = xx, jx(xx))
       }
   },
-  11364: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => hf,
-      e: () => vf
+  11579: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => yx,
+      e: () => Ux
     });
-    var bf = If(77),
-      ef = If(28),
-      Lf = If(1761),
-      nf = If(10670),
-      Ef = If(10646),
-      af = If(10702),
-      df = If(10678);
-    const sf = {
+    var Kx = Hx(76),
+      rx = Hx(30),
+      vx = Hx(1766),
+      Bx = Hx(10850),
+      ox = Hx(10817),
+      fx = Hx(10876),
+      cx = Hx(10859);
+    const Tx = {
         x: 0,
         y: 0,
         z: 0
       },
-      Df = Math.PI / 180,
-      zf = ff => Math.hypot(ff.x, ff.y, ff.z),
-      uf = (ff, tf) => ({
-        x: ff.x * tf,
-        y: ff.y * tf,
-        z: ff.z * tf
+      px = Math.PI / 180,
+      hx = xx => Math.hypot(xx.x, xx.y, xx.z),
+      Px = (xx, Ex) => ({
+        x: xx.x * Ex,
+        y: xx.y * Ex,
+        z: xx.z * Ex
       }),
-      Xf = (ff, tf) => ({
-        x: ff.x + tf.x,
-        y: ff.y + tf.y,
-        z: ff.z + tf.z
+      Zx = (xx, Ex) => ({
+        x: xx.x + Ex.x,
+        y: xx.y + Ex.y,
+        z: xx.z + Ex.z
       }),
-      of = (ff, tf) => ({
-        x: ff.x - tf.x,
-        y: ff.y - tf.y,
-        z: ff.z - tf.z
+      jx = (xx, Ex) => ({
+        x: xx.x - Ex.x,
+        y: xx.y - Ex.y,
+        z: xx.z - Ex.z
       }),
-      Cf = ff => {
-        const tf = zf(ff);
-        return 0 === tf ? sf : uf(ff, 1 / tf)
+      Yx = xx => {
+        const Ex = hx(xx);
+        return 0 === Ex ? Tx : Px(xx, 1 / Ex)
       },
-      wf = ff => ({
+      Sx = xx => ({
         min: {
-          ...ff
+          ...xx
         },
         max: {
-          ...ff
+          ...xx
         }
       }),
-      Uf = (ff, tf) => ({
+      dx = (xx, Ex) => ({
         min: {
-          x: Math.min(ff.min.x, tf.x),
-          y: Math.min(ff.min.y, tf.y),
-          z: Math.min(ff.min.z, tf.z)
+          x: Math.min(xx.min.x, Ex.x),
+          y: Math.min(xx.min.y, Ex.y),
+          z: Math.min(xx.min.z, Ex.z)
         },
         max: {
-          x: Math.max(ff.max.x, tf.x),
-          y: Math.max(ff.max.y, tf.y),
-          z: Math.max(ff.max.z, tf.z)
+          x: Math.max(xx.max.x, Ex.x),
+          y: Math.max(xx.max.y, Ex.y),
+          z: Math.max(xx.max.z, Ex.z)
         }
       }),
-      Jf = (ff, tf) => ff.max.x - ff.min.x <= tf && ff.max.y - ff.min.y <= tf && ff.max.z - ff.min.z <= tf;
-    class rf {
+      Gx = (xx, Ex) => xx.max.x - xx.min.x <= Ex && xx.max.y - xx.min.y <= Ex && xx.max.z - xx.min.z <= Ex;
+    class ux {
       constructor() {
-        this.bias = sf, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = sf, this.windowSec = 0
+        this.bias = Tx, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = Tx, this.windowSec = 0
       }
-      update(ff) {
-        const tf = this.gyroRange ? Uf(this.gyroRange, ff.gyro) : wf(ff.gyro),
-          If = ff.accel ? this.accelRange ? Uf(this.accelRange, ff.accel) : wf(ff.accel) : null;
-        if (!Jf(tf, 1) || If && !Jf(If, .01)) return void this.restartWindow(ff);
-        if (this.gyroRange = tf, this.accelRange = If, this.sum = Xf(this.sum, uf(ff.gyro, ff.dtSec)), this.windowSec += ff.dtSec, this.windowSec < 1) return;
-        const bf = uf(this.sum, 1 / this.windowSec);
-        if (zf(bf) > 5) return;
-        const ef = of(bf, this.bias);
-        let Lf = 0;
-        !this.calibrated || this.windowSec >= 3 ? Lf = 1 : zf(ef) <= 1 && (Lf = Math.min(1, ff.dtSec / 1)), this.bias = Xf(this.bias, uf(ef, Lf)), this.calibrated = this.calibrated || Lf > 0
+      update(xx) {
+        const Ex = this.gyroRange ? dx(this.gyroRange, xx.gyro) : Sx(xx.gyro),
+          Hx = xx.accel ? this.accelRange ? dx(this.accelRange, xx.accel) : Sx(xx.accel) : null;
+        if (!Gx(Ex, 1) || Hx && !Gx(Hx, .01)) return void this.restartWindow(xx);
+        if (this.gyroRange = Ex, this.accelRange = Hx, this.sum = Zx(this.sum, Px(xx.gyro, xx.dtSec)), this.windowSec += xx.dtSec, this.windowSec < 1) return;
+        const Kx = Px(this.sum, 1 / this.windowSec);
+        if (hx(Kx) > 5) return;
+        const rx = jx(Kx, this.bias);
+        let vx = 0;
+        !this.calibrated || this.windowSec >= 3 ? vx = 1 : hx(rx) <= 1 && (vx = Math.min(1, xx.dtSec / 1)), this.bias = Zx(this.bias, Px(rx, vx)), this.calibrated = this.calibrated || vx > 0
       }
-      correct(ff) {
-        return of(ff, this.bias)
+      correct(xx) {
+        return jx(xx, this.bias)
       }
       getBias() {
         return this.bias
@@ -7013,98 +7062,98 @@ export const modules = {
         return this.calibrated
       }
       reset() {
-        this.bias = sf, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = sf, this.windowSec = 0
+        this.bias = Tx, this.calibrated = !1, this.gyroRange = null, this.accelRange = null, this.sum = Tx, this.windowSec = 0
       }
-      restartWindow(ff) {
-        this.gyroRange = wf(ff.gyro), this.accelRange = ff.accel ? wf(ff.accel) : null, this.sum = sf, this.windowSec = 0
+      restartWindow(xx) {
+        this.gyroRange = Sx(xx.gyro), this.accelRange = xx.accel ? Sx(xx.accel) : null, this.sum = Tx, this.windowSec = 0
       }
     }
-    class Tf {
+    class ax {
       constructor() {
         this.down = null
       }
-      update(ff, tf, If) {
-        const bf = Cf(uf(tf, -1));
-        if (!this.down) return this.down = bf, bf;
-        const ef = uf(ff, Df * If),
-          Lf = this.down,
-          nf = {
-            x: Lf.x - (ef.y * Lf.z - ef.z * Lf.y),
-            y: Lf.y - (ef.z * Lf.x - ef.x * Lf.z),
-            z: Lf.z - (ef.x * Lf.y - ef.y * Lf.x)
+      update(xx, Ex, Hx) {
+        const Kx = Yx(Px(Ex, -1));
+        if (!this.down) return this.down = Kx, Kx;
+        const rx = Px(xx, px * Hx),
+          vx = this.down,
+          Bx = {
+            x: vx.x - (rx.y * vx.z - rx.z * vx.y),
+            y: vx.y - (rx.z * vx.x - rx.x * vx.z),
+            z: vx.z - (rx.x * vx.y - rx.y * vx.x)
           },
-          Ef = 0 === zf(bf) ? 0 : Math.min(1, If / .25);
-        var af, df;
-        return this.down = Cf((df = Ef, Xf(af = nf, uf(of(bf, af), df)))), this.down
+          ox = 0 === hx(Kx) ? 0 : Math.min(1, Hx / .25);
+        var fx, cx;
+        return this.down = Yx((cx = ox, Zx(fx = Bx, Px(jx(Kx, fx), cx)))), this.down
       }
       reset() {
         this.down = null
       }
     }
-    class Of {
+    class Rx {
       constructor() {
         this.entries = [], this.windowSec = 0
       }
-      apply(ff, tf, If) {
-        const bf = Math.hypot(ff, tf),
-          ef = Math.max(0, Math.min(1, (bf - 2) / 2)),
-          Lf = {
-            yaw: ff * (1 - ef),
-            pitch: tf * (1 - ef),
-            dtSec: If
+      apply(xx, Ex, Hx) {
+        const Kx = Math.hypot(xx, Ex),
+          rx = Math.max(0, Math.min(1, (Kx - 2) / 2)),
+          vx = {
+            yaw: xx * (1 - rx),
+            pitch: Ex * (1 - rx),
+            dtSec: Hx
           };
-        for (this.entries.push(Lf), this.windowSec += If; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
-        let nf = 0,
-          Ef = 0;
-        for (const df of this.entries) nf += df.yaw * df.dtSec, Ef += df.pitch * df.dtSec;
-        const af = this.windowSec > 0 ? {
-          yaw: nf / this.windowSec,
-          pitch: Ef / this.windowSec
+        for (this.entries.push(vx), this.windowSec += Hx; this.entries.length > 1 && this.windowSec - this.entries[0].dtSec >= .125;) this.windowSec -= this.entries[0].dtSec, this.entries.shift();
+        let Bx = 0,
+          ox = 0;
+        for (const cx of this.entries) Bx += cx.yaw * cx.dtSec, ox += cx.pitch * cx.dtSec;
+        const fx = this.windowSec > 0 ? {
+          yaw: Bx / this.windowSec,
+          pitch: ox / this.windowSec
         } : {
-          yaw: Lf.yaw,
-          pitch: Lf.pitch
+          yaw: vx.yaw,
+          pitch: vx.pitch
         };
         return {
-          yaw: ff * ef + af.yaw,
-          pitch: tf * ef + af.pitch
+          yaw: xx * rx + fx.yaw,
+          pitch: Ex * rx + fx.pitch
         }
       }
       reset() {
         this.entries = [], this.windowSec = 0
       }
     }
-    class kf {
+    class tx {
       constructor() {
-        this.calibrator = new rf, this.gravity = new Tf, this.smoother = new Of
+        this.calibrator = new ux, this.gravity = new ax, this.smoother = new Rx
       }
-      process(ff, tf, If) {
-        const bf = Math.max(0, Math.min(.05, tf));
+      process(xx, Ex, Hx) {
+        const Kx = Math.max(0, Math.min(.05, Ex));
         this.calibrator.update({
-          ...ff,
-          dtSec: bf
+          ...xx,
+          dtSec: Kx
         });
-        const ef = this.calibrator.correct(ff.gyro);
-        let Lf = ef.y;
-        "player" === If && ff.accel && (Lf = ((ff, tf) => {
-          const If = ff.y * tf.y + ff.z * tf.z;
-          return -Math.sign(If) * Math.min(1.41 * Math.abs(If), Math.hypot(ff.y, ff.z))
-        })(ef, this.gravity.update(ef, ff.accel, bf)));
-        const nf = this.smoother.apply(Lf, ef.x, bf),
-          Ef = ((ff, tf) => {
-            const If = Math.hypot(ff, tf);
-            if (If >= 1) return {
-              yaw: ff,
-              pitch: tf
+        const rx = this.calibrator.correct(xx.gyro);
+        let vx = rx.y;
+        "player" === Hx && xx.accel && (vx = ((xx, Ex) => {
+          const Hx = xx.y * Ex.y + xx.z * Ex.z;
+          return -Math.sign(Hx) * Math.min(1.41 * Math.abs(Hx), Math.hypot(xx.y, xx.z))
+        })(rx, this.gravity.update(rx, xx.accel, Kx)));
+        const Bx = this.smoother.apply(vx, rx.x, Kx),
+          ox = ((xx, Ex) => {
+            const Hx = Math.hypot(xx, Ex);
+            if (Hx >= 1) return {
+              yaw: xx,
+              pitch: Ex
             };
-            const bf = If / 1;
+            const Kx = Hx / 1;
             return {
-              yaw: ff * bf,
-              pitch: tf * bf
+              yaw: xx * Kx,
+              pitch: Ex * Kx
             }
-          })(nf.yaw, nf.pitch);
+          })(Bx.yaw, Bx.pitch);
         return {
-          yawDeg: Ef.yaw * bf,
-          pitchDeg: Ef.pitch * bf
+          yawDeg: ox.yaw * Kx,
+          pitchDeg: ox.pitch * Kx
         }
       }
       getCalibration() {
@@ -7117,165 +7166,165 @@ export const modules = {
         this.calibrator.reset(), this.gravity.reset(), this.smoother.reset()
       }
     }
-    const Kf = (ff, tf) => {
-      var If, bf, ef;
-      const Lf = tf * Df,
-        nf = null !== (If = ff.beta) && void 0 !== If ? If : 0,
-        Ef = null !== (bf = ff.gamma) && void 0 !== bf ? bf : 0;
+    const Ax = (xx, Ex) => {
+      var Hx, Kx, rx;
+      const vx = Ex * px,
+        Bx = null !== (Hx = xx.beta) && void 0 !== Hx ? Hx : 0,
+        ox = null !== (Kx = xx.gamma) && void 0 !== Kx ? Kx : 0;
       return {
-        x: nf * Math.cos(Lf) - Ef * Math.sin(Lf),
-        y: nf * Math.sin(Lf) + Ef * Math.cos(Lf),
-        z: null !== (ef = ff.alpha) && void 0 !== ef ? ef : 0
+        x: Bx * Math.cos(vx) - ox * Math.sin(vx),
+        y: Bx * Math.sin(vx) + ox * Math.cos(vx),
+        z: null !== (rx = xx.alpha) && void 0 !== rx ? rx : 0
       }
     };
-    var lf = If(11373);
-    class Bf {
-      constructor(ff, tf, If) {
-        this.hid = ff, this.sink = tf, this.onControllersChanged = If, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = ff => {
-          this.openController(ff.device).catch((ff => {
-            console.warn("Could not open motion controller", ff)
+    var bx = Hx(11581);
+    class Qx {
+      constructor(xx, Ex, Hx) {
+        this.hid = xx, this.sink = Ex, this.onControllersChanged = Hx, this.controllers = new Map, this.running = !1, this.openedCount = 0, this.opening = new Set, this.disconnectedWhileOpening = new Set, this.switchPacketCounter = 0, this.onConnect = xx => {
+          this.openController(xx.device).catch((xx => {
+            console.warn("Could not open motion controller", xx)
           }))
-        }, this.onDisconnect = ff => {
-          this.opening.has(ff.device) && this.disconnectedWhileOpening.add(ff.device);
-          const tf = this.controllers.get(ff.device);
-          tf && (this.forget(tf), this.onControllersChanged())
+        }, this.onDisconnect = xx => {
+          this.opening.has(xx.device) && this.disconnectedWhileOpening.add(xx.device);
+          const Ex = this.controllers.get(xx.device);
+          Ex && (this.forget(Ex), this.onControllersChanged())
         }
       }
       async start() {
         if (this.running) return;
         this.running = !0, this.hid.addEventListener("connect", this.onConnect), this.hid.addEventListener("disconnect", this.onDisconnect);
-        const ff = await this.hid.getDevices();
-        for (const tf of ff) await this.openController(tf).catch((ff => {
-          console.warn("Could not open motion controller", ff)
+        const xx = await this.hid.getDevices();
+        for (const Ex of xx) await this.openController(Ex).catch((xx => {
+          console.warn("Could not open motion controller", xx)
         }))
       }
       stop() {
         this.running = !1, this.hid.removeEventListener("connect", this.onConnect), this.hid.removeEventListener("disconnect", this.onDisconnect);
-        for (const ff of [...this.controllers.values()]) this.forget(ff);
+        for (const xx of [...this.controllers.values()]) this.forget(xx);
         this.onControllersChanged()
       }
       async request() {
-        const ff = await this.hid.requestDevice({
-          filters: lf.o
+        const xx = await this.hid.requestDevice({
+          filters: bx.j
         });
-        let tf = 0;
-        for (const If of ff) await this.openController(If).catch((ff => {
-          console.warn("Could not open motion controller", ff), tf++
+        let Ex = 0;
+        for (const Hx of xx) await this.openController(Hx).catch((xx => {
+          console.warn("Could not open motion controller", xx), Ex++
         }));
-        return tf
+        return Ex
       }
       async hasGrantedController() {
-        return (await this.hid.getDevices()).some((ff => null !== (0, lf.g)(ff.vendorId, ff.productId)))
+        return (await this.hid.getDevices()).some((xx => null !== (0, bx.f)(xx.vendorId, xx.productId)))
       }
       getConnectedKinds() {
-        return [...this.controllers.values()].map((ff => ff.kind))
+        return [...this.controllers.values()].map((xx => xx.kind))
       }
-      forget(ff) {
-        ff.device.removeEventListener("inputreport", ff.onReport), this.controllers.get(ff.device) === ff && this.controllers.delete(ff.device)
+      forget(xx) {
+        xx.device.removeEventListener("inputreport", xx.onReport), this.controllers.get(xx.device) === xx && this.controllers.delete(xx.device)
       }
-      async openController(ff) {
-        const tf = (0, lf.g)(ff.vendorId, ff.productId);
-        if (!tf || !this.running || this.controllers.has(ff) || this.opening.has(ff)) return;
-        this.opening.add(ff);
-        let If = !1;
+      async openController(xx) {
+        const Ex = (0, bx.f)(xx.vendorId, xx.productId);
+        if (!Ex || !this.running || this.controllers.has(xx) || this.opening.has(xx)) return;
+        this.opening.add(xx);
+        let Hx = !1;
         try {
-          ff.opened || await ff.open()
+          xx.opened || await xx.open()
         } finally {
-          this.opening.delete(ff), If = this.disconnectedWhileOpening.delete(ff)
+          this.opening.delete(xx), Hx = this.disconnectedWhileOpening.delete(xx)
         }
-        if (If) return void ff.close().catch((ff => {
-          console.debug("Could not close an unplugged motion controller", ff)
+        if (Hx) return void xx.close().catch((xx => {
+          console.debug("Could not close an unplugged motion controller", xx)
         }));
         if (!this.running) return;
-        const bf = {
-          device: ff,
-          kind: tf,
+        const Kx = {
+          device: xx,
+          kind: Ex,
           lastClock: null,
           lastEventMs: null,
           lastReadingMs: -1 / 0,
           openedOrder: this.openedCount++,
-          onReport: ff => {
-            this.onReport(bf, ff)
+          onReport: xx => {
+            this.onReport(Kx, xx)
           }
         };
-        this.controllers.set(ff, bf), ff.addEventListener("inputreport", bf.onReport), this.onControllersChanged();
+        this.controllers.set(xx, Kx), xx.addEventListener("inputreport", Kx.onReport), this.onControllersChanged();
         try {
-          await this.enableMotion(bf)
-        } catch (ef) {
-          console.warn(`Could not turn on motion for ${tf}`, ef), this.controllers.get(ff) === bf && (this.forget(bf), this.onControllersChanged())
+          await this.enableMotion(Kx)
+        } catch (rx) {
+          console.warn(`Could not turn on motion for ${Ex}`, rx), this.controllers.get(xx) === Kx && (this.forget(Kx), this.onControllersChanged())
         }
       }
-      async enableMotion(ff) {
+      async enableMotion(xx) {
         let {
-          device: tf,
-          kind: If
-        } = ff;
-        if ((0, lf.k)(If))
-          for (const bf of lf.D[If]) await tf.receiveFeatureReport(bf).catch((ff => {
-            console.debug(`Motion controller feature report ${bf} unavailable`, ff)
+          device: Ex,
+          kind: Hx
+        } = xx;
+        if ((0, bx.h)(Hx))
+          for (const Kx of bx.v[Hx]) await Ex.receiveFeatureReport(Kx).catch((xx => {
+            console.debug(`Motion controller feature report ${Kx} unavailable`, xx)
           }));
         else
-          for (let bf = 0; bf < 2; bf++)
+          for (let Kx = 0; Kx < 2; Kx++)
             for (const {
-                subcommand: ff,
-                args: If
+                subcommand: xx,
+                args: Hx
               }
-              of lf.G) await tf.sendReport(lf.K, (0, lf.d)(this.switchPacketCounter++, ff, If)), await new Promise((ff => {
-              setTimeout(ff, 60)
+              of bx.x) await Ex.sendReport(bx.A, (0, bx.d)(this.switchPacketCounter++, xx, Hx)), await new Promise((xx => {
+              setTimeout(xx, 60)
             }))
       }
-      onReport(ff, tf) {
-        const If = (0, lf.z)(ff.kind, tf.reportId, tf.data, ff.device.productId);
-        if (!If) return;
-        const bf = null === ff.lastEventMs ? 0 : (tf.timeStamp - ff.lastEventMs) / 1e3;
-        ff.lastEventMs = tf.timeStamp;
-        let ef = If.dtSec;
-        if (null !== ef && bf > 0 && (ef = Math.max(.001, Math.min(.017, bf / If.readings.length))), null === ef && null !== If.sensorClock && (0, lf.k)(ff.kind)) {
-          const tf = (0, lf.C)(ff.kind, ff.lastClock, If.sensorClock);
-          ff.lastClock = If.sensorClock, ef = 0 === tf ? null : tf
+      onReport(xx, Ex) {
+        const Hx = (0, bx.p)(xx.kind, Ex.reportId, Ex.data, xx.device.productId);
+        if (!Hx) return;
+        const Kx = null === xx.lastEventMs ? 0 : (Ex.timeStamp - xx.lastEventMs) / 1e3;
+        xx.lastEventMs = Ex.timeStamp;
+        let rx = Hx.dtSec;
+        if (null !== rx && Kx > 0 && (rx = Math.max(.001, Math.min(.017, Kx / Hx.readings.length))), null === rx && null !== Hx.sensorClock && (0, bx.h)(xx.kind)) {
+          const Ex = (0, bx.r)(xx.kind, xx.lastClock, Hx.sensorClock);
+          xx.lastClock = Hx.sensorClock, rx = 0 === Ex ? null : Ex
         }
-        if (ff.lastReadingMs = tf.timeStamp, this.isPreferred(ff, tf.timeStamp))
-          for (const nf of If.readings) {
-            var Lf;
-            this.sink(nf, null !== (Lf = ef) && void 0 !== Lf ? Lf : bf, `hid${ff.openedOrder}`)
+        if (xx.lastReadingMs = Ex.timeStamp, this.isPreferred(xx, Ex.timeStamp))
+          for (const Bx of Hx.readings) {
+            var vx;
+            this.sink(Bx, null !== (vx = rx) && void 0 !== vx ? vx : Kx, `hid${xx.openedOrder}`)
           }
       }
-      isPreferred(ff, tf) {
-        const If = ff => 1e6 * lf.v[ff.kind] + ff.openedOrder;
-        for (const bf of this.controllers.values())
-          if (bf !== ff && tf - bf.lastReadingMs < 500 && If(bf) < If(ff)) return !1;
+      isPreferred(xx, Ex) {
+        const Hx = xx => 1e6 * bx.l[xx.kind] + xx.openedOrder;
+        for (const Kx of this.controllers.values())
+          if (Kx !== xx && Ex - Kx.lastReadingMs < 500 && Hx(Kx) < Hx(xx)) return !1;
         return !0
       }
     }
-    var Qf = If(99);
-    const Yf = () => DeviceMotionEvent,
-      Af = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, Qf.isMobile)(),
-      Sf = () => {
-        var ff;
-        const tf = null === (ff = window.screen.orientation) || void 0 === ff ? void 0 : ff.angle;
-        return "number" === typeof tf ? tf : "number" === typeof window.orientation ? window.orientation : 0
+    var nx = Hx(113);
+    const wx = () => DeviceMotionEvent,
+      Dx = () => "undefined" !== typeof window && "undefined" !== typeof DeviceMotionEvent && window.isSecureContext && (0, nx.isMobile)(),
+      Fx = () => {
+        var xx;
+        const Ex = null === (xx = window.screen.orientation) || void 0 === xx ? void 0 : xx.angle;
+        return "number" === typeof Ex ? Ex : "number" === typeof window.orientation ? window.orientation : 0
       };
-    class Vf {
-      constructor(ff, tf) {
-        this.sink = ff, this.onStateChanged = tf, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
-          this.requestPermission().catch((ff => {
-            console.warn("Could not enable the motion sensor", ff)
+    class Xx {
+      constructor(xx, Ex) {
+        this.sink = xx, this.onStateChanged = Ex, this.state = "off", this.lastEventMs = null, this.noSensorTimer = null, this.wanted = !1, this.permissionRequest = null, this.granted = !1, this.onGesture = () => {
+          this.requestPermission().catch((xx => {
+            console.warn("Could not enable the motion sensor", xx)
           }))
-        }, this.onMotion = ff => {
-          const tf = ff.rotationRate;
-          if (!tf || null === tf.alpha && null === tf.beta && null === tf.gamma) return;
-          const If = null === this.lastEventMs ? 0 : (ff.timeStamp - this.lastEventMs) / 1e3;
-          this.lastEventMs = ff.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
-            gyro: Kf(tf, Sf()),
+        }, this.onMotion = xx => {
+          const Ex = xx.rotationRate;
+          if (!Ex || null === Ex.alpha && null === Ex.beta && null === Ex.gamma) return;
+          const Hx = null === this.lastEventMs ? 0 : (xx.timeStamp - this.lastEventMs) / 1e3;
+          this.lastEventMs = xx.timeStamp, this.clearNoSensorTimer(), this.setState("on"), this.sink({
+            gyro: Ax(Ex, Fx()),
             accel: null
-          }, If, "phone")
+          }, Hx, "phone")
         }
       }
       getState() {
         return this.state
       }
       start() {
-        if (this.wanted = !0, "off" === this.state) return "function" !== typeof Yf().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
+        if (this.wanted = !0, "off" === this.state) return "function" !== typeof wx().requestPermission || this.granted ? void this.listen() : (this.setState("needsPermission"), void this.armGestureRequest())
       }
       requestPermission() {
         return this.permissionRequest || (this.permissionRequest = this.askPermission().finally((() => {
@@ -7283,17 +7332,17 @@ export const modules = {
         }))), this.permissionRequest
       }
       async askPermission() {
-        const ff = Yf().requestPermission;
+        const xx = wx().requestPermission;
         if (!this.wanted) return;
-        if ("function" !== typeof ff) return void this.listen();
-        let tf;
+        if ("function" !== typeof xx) return void this.listen();
+        let Ex;
         this.disarmGestureRequest();
         try {
-          tf = await ff.call(DeviceMotionEvent)
-        } catch (If) {
-          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), If
+          Ex = await xx.call(DeviceMotionEvent)
+        } catch (Hx) {
+          throw this.wanted && "needsPermission" === this.state && this.armGestureRequest(), Hx
         }
-        this.wanted && ("granted" === tf ? (this.granted = !0, this.listen()) : this.setState("denied"))
+        this.wanted && ("granted" === Ex ? (this.granted = !0, this.listen()) : this.setState("denied"))
       }
       stop() {
         this.wanted = !1, this.disarmGestureRequest(), window.removeEventListener("devicemotion", this.onMotion), this.clearNoSensorTimer(), this.lastEventMs = null, this.setState("off")
@@ -7312,64 +7361,64 @@ export const modules = {
       clearNoSensorTimer() {
         null !== this.noSensorTimer && (clearTimeout(this.noSensorTimer), this.noSensorTimer = null)
       }
-      setState(ff) {
-        this.state !== ff && (this.state = ff, this.onStateChanged())
+      setState(xx) {
+        this.state !== xx && (this.state = xx, this.onStateChanged())
       }
     }
-    const jf = "controllerGyroStatusChanged",
-      Rf = {
-        jV: 0,
-        RV: 0
+    const qx = "controllerGyroStatusChanged",
+      gx = {
+        Sy: 0,
+        Fy: 0
       },
-      Pf = ff => {
-        var tf, If;
-        return "undefined" === typeof document || (null === (tf = null === (If = document.featurePolicy) || void 0 === If ? void 0 : If.allowsFeature(ff)) || void 0 === tf || tf)
+      Vx = xx => {
+        var Ex, Hx;
+        return "undefined" === typeof document || (null === (Ex = null === (Hx = document.featurePolicy) || void 0 === Hx ? void 0 : Hx.allowsFeature(xx)) || void 0 === Ex || Ex)
       };
-    class yf {
+    class Ix {
       constructor() {
-        this.processor = new kf, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = ff => {
-          const tf = ff.gyroAiming && Ef.h.hasConnectedPad();
-          var If, bf;
-          tf !== this.phoneRunning && (this.phoneRunning = tf, tf ? null === (If = this.phone) || void 0 === If || If.start() : null === (bf = this.phone) || void 0 === bf || bf.stop());
-          if (ff.gyroAiming !== this.running) {
-            var ef, Lf;
-            if (this.running = ff.gyroAiming, this.running) null === (ef = this.hid) || void 0 === ef || ef.start().catch((ff => {
-              console.warn("Could not open motion controllers", ff)
+        this.processor = new tx, this.hid = void 0, this.hidBlocked = void 0, this.phone = void 0, this.phoneBlocked = void 0, this.source = null, this.pendingYawDeg = 0, this.pendingPitchDeg = 0, this.lastDrainMs = -1 / 0, this.lastHidReadingMs = -1 / 0, this.running = !1, this.phoneRunning = !1, this.syncWithSettings = xx => {
+          const Ex = xx.gyroAiming && ox.g.hasConnectedPad();
+          var Hx, Kx;
+          Ex !== this.phoneRunning && (this.phoneRunning = Ex, Ex ? null === (Hx = this.phone) || void 0 === Hx || Hx.start() : null === (Kx = this.phone) || void 0 === Kx || Kx.stop());
+          if (xx.gyroAiming !== this.running) {
+            var rx, vx;
+            if (this.running = xx.gyroAiming, this.running) null === (rx = this.hid) || void 0 === rx || rx.start().catch((xx => {
+              console.warn("Could not open motion controllers", xx)
             }));
-            else null === (Lf = this.hid) || void 0 === Lf || Lf.stop(), this.processor.reset(), this.source = null, this.discardPending();
+            else null === (vx = this.hid) || void 0 === vx || vx.stop(), this.processor.reset(), this.source = null, this.discardPending();
             this.publishStatus()
           }
         }, this.publishStatus = () => {
-          ef.f.Os(jf, this.getStatus())
+          rx.l.ap(qx, this.getStatus())
         };
-        const ff = (() => {
-            var ff;
-            return "undefined" !== typeof navigator && window.isSecureContext && null !== (ff = navigator.hid) && void 0 !== ff ? ff : null
+        const xx = (() => {
+            var xx;
+            return "undefined" !== typeof navigator && window.isSecureContext && null !== (xx = navigator.hid) && void 0 !== xx ? xx : null
           })(),
-          tf = Pf("hid");
-        this.hidBlocked = null !== ff && !tf, this.hid = ff && tf ? new Bf(ff, ((ff, tf, If) => {
-          this.lastHidReadingMs = performance.now(), this.feed(ff, tf, "player", If)
+          Ex = Vx("hid");
+        this.hidBlocked = null !== xx && !Ex, this.hid = xx && Ex ? new Qx(xx, ((xx, Ex, Hx) => {
+          this.lastHidReadingMs = performance.now(), this.feed(xx, Ex, "player", Hx)
         }), this.publishStatus) : null;
-        const If = Pf("accelerometer") && Pf("gyroscope");
-        this.phoneBlocked = Af() && !If, this.phone = Af() && If ? new Vf(((ff, tf, If) => {
-          performance.now() - this.lastHidReadingMs >= 500 && this.feed(ff, tf, "local", If)
-        }), this.publishStatus) : null, ef.f.subscribe(df.d, this.syncWithSettings), Ef.h.onConnectedPadsChanged((() => {
-          this.syncWithSettings((0, df.g)()), this.publishStatus()
-        })), this.syncWithSettings((0, df.g)())
+        const Hx = Vx("accelerometer") && Vx("gyroscope");
+        this.phoneBlocked = Dx() && !Hx, this.phone = Dx() && Hx ? new Xx(((xx, Ex, Hx) => {
+          performance.now() - this.lastHidReadingMs >= 500 && this.feed(xx, Ex, "local", Hx)
+        }), this.publishStatus) : null, rx.l.subscribe(cx.f, this.syncWithSettings), ox.g.onConnectedPadsChanged((() => {
+          this.syncWithSettings((0, cx.g)()), this.publishStatus()
+        })), this.syncWithSettings((0, cx.g)())
       }
       isSupported() {
         return null !== this.hid || null !== this.phone
       }
       getStatus() {
-        var ff, tf, If, bf;
+        var xx, Ex, Hx, Kx;
         return {
           hidSupported: null !== this.hid,
           hidBlocked: this.hidBlocked,
           phoneSupported: null !== this.phone,
           phoneBlocked: this.phoneBlocked,
-          controllers: null !== (ff = null === (tf = this.hid) || void 0 === tf ? void 0 : tf.getConnectedKinds()) && void 0 !== ff ? ff : [],
-          phoneMotion: null !== (If = null === (bf = this.phone) || void 0 === bf ? void 0 : bf.getState()) && void 0 !== If ? If : "off",
-          padConnected: Ef.h.hasConnectedPad()
+          controllers: null !== (xx = null === (Ex = this.hid) || void 0 === Ex ? void 0 : Ex.getConnectedKinds()) && void 0 !== xx ? xx : [],
+          phoneMotion: null !== (Hx = null === (Kx = this.phone) || void 0 === Kx ? void 0 : Kx.getState()) && void 0 !== Hx ? Hx : "off",
+          padConnected: ox.g.hasConnectedPad()
         }
       }
       async connectController() {
@@ -7379,505 +7428,505 @@ export const modules = {
         this.hid && !await this.hid.hasGrantedController() && await this.hid.request()
       }
       async allowPhoneMotion() {
-        var ff;
-        await (null === (ff = this.phone) || void 0 === ff ? void 0 : ff.requestPermission())
+        var xx;
+        await (null === (xx = this.phone) || void 0 === xx ? void 0 : xx.requestPermission())
       }
       drainLookDelta() {
-        const ff = performance.now();
-        ff - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = ff;
-        const tf = {
+        const xx = performance.now();
+        xx - this.lastDrainMs > 500 && this.discardPending(), this.lastDrainMs = xx;
+        const Ex = {
           yawDeg: this.pendingYawDeg,
           pitchDeg: this.pendingPitchDeg
         };
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0;
-        const If = (0, df.g)();
-        return If.gyroAiming && (ff => {
+        const Hx = (0, cx.g)();
+        return Hx.gyroAiming && (xx => {
           let {
-            activation: tf,
-            isHeld: If,
-            useButton: bf,
-            gyroButton: ef
-          } = ff;
-          return "always" === tf || If("aiming" === tf ? bf : ef)
+            activation: Ex,
+            isHeld: Hx,
+            useButton: Kx,
+            gyroButton: rx
+          } = xx;
+          return "always" === Ex || Hx("aiming" === Ex ? Kx : rx)
         })({
-          activation: If.gyroActivation,
-          isHeld: ff => af.c.isButtonHeld(ff),
-          useButton: (0, nf.h)("use"),
-          gyroButton: If.gyroButton
-        }) ? ((ff, tf) => ({
-          jV: -ff.yawDeg * tf * Df,
-          RV: -ff.pitchDeg * tf * Df
-        }))(tf, If.gyroSensitivity) : Rf
+          activation: Hx.gyroActivation,
+          isHeld: xx => fx.e.isButtonHeld(xx),
+          useButton: (0, Bx.j)("use"),
+          gyroButton: Hx.gyroButton
+        }) ? ((xx, Ex) => ({
+          Sy: -xx.yawDeg * Ex * px,
+          Fy: -xx.pitchDeg * Ex * px
+        }))(Ex, Hx.gyroSensitivity) : gx
       }
       discardPending() {
         this.pendingYawDeg = 0, this.pendingPitchDeg = 0
       }
-      injectMotion(ff, tf) {
-        this.feed(ff, tf, "local", "injected")
+      injectMotion(xx, Ex) {
+        this.feed(xx, Ex, "local", "injected")
       }
       getCalibration() {
         return this.processor.getCalibration()
       }
-      feed(ff, tf, If, bf) {
-        this.source !== bf && (this.processor.reset(), this.source = bf);
-        const ef = this.processor.process(ff, tf, If);
-        this.pendingYawDeg += ef.yawDeg, this.pendingPitchDeg += ef.pitchDeg
+      feed(xx, Ex, Hx, Kx) {
+        this.source !== Kx && (this.processor.reset(), this.source = Kx);
+        const rx = this.processor.process(xx, Ex, Hx);
+        this.pendingYawDeg += rx.yawDeg, this.pendingPitchDeg += rx.pitchDeg
       }
     }
-    let mf = null;
-    const hf = () => (mf || (mf = new yf), mf),
-      vf = () => {
-        const [ff, tf] = (0, bf.useState)((() => hf().getStatus()));
-        return (0, Lf.e)(jf, tf), (0, bf.useEffect)((() => {
-          tf(hf().getStatus())
-        }), []), ff
+    let lx = null;
+    const yx = () => (lx || (lx = new Ix), lx),
+      Ux = () => {
+        const [xx, Ex] = (0, Kx.useState)((() => yx().getStatus()));
+        return (0, vx.g)(qx, Ex), (0, Kx.useEffect)((() => {
+          Ex(yx().getStatus())
+        }), []), xx
       }
   },
-  11373: (ff, tf, If) => {
-    If.d(tf, {
-      C: () => Cf,
-      D: () => kf,
-      G: () => Of,
-      K: () => Jf,
-      d: () => Tf,
-      g: () => af,
-      k: () => bf,
-      o: () => Ef,
-      s: () => df,
-      v: () => sf,
-      z: () => Uf
+  11581: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      A: () => Gx,
+      d: () => ax,
+      f: () => fx,
+      h: () => Kx,
+      j: () => ox,
+      k: () => cx,
+      l: () => Tx,
+      p: () => dx,
+      r: () => Yx,
+      v: () => tx,
+      x: () => Rx
     });
-    const bf = ff => "dualShock4" === ff || "dualSense" === ff,
-      ef = 1356,
-      Lf = 1406,
-      nf = [{
-        vendorId: ef,
+    const Kx = xx => "dualShock4" === xx || "dualSense" === xx,
+      rx = 1356,
+      vx = 1406,
+      Bx = [{
+        vendorId: rx,
         productId: 1476,
         kind: "dualShock4"
       }, {
-        vendorId: ef,
+        vendorId: rx,
         productId: 2508,
         kind: "dualShock4"
       }, {
-        vendorId: ef,
+        vendorId: rx,
         productId: 2976,
         kind: "dualShock4"
       }, {
-        vendorId: ef,
+        vendorId: rx,
         productId: 3302,
         kind: "dualSense"
       }, {
-        vendorId: ef,
+        vendorId: rx,
         productId: 3570,
         kind: "dualSense"
       }, {
-        vendorId: Lf,
+        vendorId: vx,
         productId: 8201,
         kind: "switchPro"
       }, {
-        vendorId: Lf,
+        vendorId: vx,
         productId: 8198,
         kind: "joyConLeft"
       }, {
-        vendorId: Lf,
+        vendorId: vx,
         productId: 8199,
         kind: "joyConRight"
       }],
-      Ef = nf.map((ff => {
+      ox = Bx.map((xx => {
         let {
-          vendorId: tf,
-          productId: If
-        } = ff;
+          vendorId: Ex,
+          productId: Hx
+        } = xx;
         return {
-          vendorId: tf,
-          productId: If
+          vendorId: Ex,
+          productId: Hx
         }
       })),
-      af = (ff, tf) => {
-        var If, bf;
-        return null !== (If = null === (bf = nf.find((If => If.vendorId === ff && If.productId === tf))) || void 0 === bf ? void 0 : bf.kind) && void 0 !== If ? If : null
+      fx = (xx, Ex) => {
+        var Hx, Kx;
+        return null !== (Hx = null === (Kx = Bx.find((Hx => Hx.vendorId === xx && Hx.productId === Ex))) || void 0 === Kx ? void 0 : Kx.kind) && void 0 !== Hx ? Hx : null
       },
-      df = {
+      cx = {
         dualShock4: "DualShock 4",
         dualSense: "DualSense",
         switchPro: "Switch Pro Controller",
         joyConLeft: "Joy-Con (L)",
         joyConRight: "Joy-Con (R)"
       },
-      sf = {
+      Tx = {
         dualSense: 0,
         dualShock4: 0,
         switchPro: 0,
         joyConRight: 1,
         joyConLeft: 2
       },
-      Df = 2e3 / 32767,
-      zf = 1 / 8192,
-      uf = 936 / 13371,
-      Xf = (ff, tf, If) => ({
-        x: ff.getInt16(tf, !0) * If,
-        y: ff.getInt16(tf + 2, !0) * If,
-        z: ff.getInt16(tf + 4, !0) * If
+      px = 2e3 / 32767,
+      hx = 1 / 8192,
+      Px = 936 / 13371,
+      Zx = (xx, Ex, Hx) => ({
+        x: xx.getInt16(Ex, !0) * Hx,
+        y: xx.getInt16(Ex + 2, !0) * Hx,
+        z: xx.getInt16(Ex + 4, !0) * Hx
       }),
-      of = ff => 0 === ff.x && 0 === ff.y && 0 === ff.z,
-      Cf = (ff, tf, If) => null === tf ? null : "dualShock4" === ff ? 16 * (If - tf & 65535) / 3 / 1e6 : (If - tf >>> 0) / 3 / 1e6,
-      wf = (ff, tf) => "joyConRight" === tf ? {
-        x: ff.y,
-        y: -ff.z,
-        z: -ff.x
+      jx = xx => 0 === xx.x && 0 === xx.y && 0 === xx.z,
+      Yx = (xx, Ex, Hx) => null === Ex ? null : "dualShock4" === xx ? 16 * (Hx - Ex & 65535) / 3 / 1e6 : (Hx - Ex >>> 0) / 3 / 1e6,
+      Sx = (xx, Ex) => "joyConRight" === Ex ? {
+        x: xx.y,
+        y: -xx.z,
+        z: -xx.x
       } : {
-        x: -ff.y,
-        y: ff.z,
-        z: -ff.x
+        x: -xx.y,
+        y: xx.z,
+        z: -xx.x
       },
-      Uf = (ff, tf, If, ef) => bf(ff) ? ((ff, tf, If, bf) => {
-        const ef = ((ff, tf, If) => "dualShock4" === ff ? 1 === tf && If >= 63 ? 0 : 17 === tf && If >= 65 ? 2 : null : 1 === tf && If >= 62 ? 0 : 49 === tf && If >= 63 ? 1 : null)(ff, tf, If.byteLength);
-        if (null === ef) return null;
-        if (2976 === bf && 1 === tf && 0 !== (4 & If.getUint8(30))) return null;
-        const Lf = ef + ("dualShock4" === ff ? 12 : 15),
-          nf = Xf(If, Lf, Df),
-          Ef = Xf(If, Lf + 6, zf);
-        return of(nf) && of(Ef) ? null : {
+      dx = (xx, Ex, Hx, rx) => Kx(xx) ? ((xx, Ex, Hx, Kx) => {
+        const rx = ((xx, Ex, Hx) => "dualShock4" === xx ? 1 === Ex && Hx >= 63 ? 0 : 17 === Ex && Hx >= 65 ? 2 : null : 1 === Ex && Hx >= 62 ? 0 : 49 === Ex && Hx >= 63 ? 1 : null)(xx, Ex, Hx.byteLength);
+        if (null === rx) return null;
+        if (2976 === Kx && 1 === Ex && 0 !== (4 & Hx.getUint8(30))) return null;
+        const vx = rx + ("dualShock4" === xx ? 12 : 15),
+          Bx = Zx(Hx, vx, px),
+          ox = Zx(Hx, vx + 6, hx);
+        return jx(Bx) && jx(ox) ? null : {
           readings: [{
-            gyro: nf,
-            accel: Ef
+            gyro: Bx,
+            accel: ox
           }],
           dtSec: null,
-          sensorClock: "dualShock4" === ff ? If.getUint16(ef + 9, !0) : If.getUint32(ef + 27, !0)
+          sensorClock: "dualShock4" === xx ? Hx.getUint16(rx + 9, !0) : Hx.getUint32(rx + 27, !0)
         }
-      })(ff, tf, If, ef) : ((ff, tf, If) => {
-        if (48 !== tf && 49 !== tf || If.byteLength < 48) return null;
-        const bf = [];
-        for (let ef = 0; ef < 3; ef++) {
-          const tf = Xf(If, 12 + 12 * ef, 244e-6),
-            Lf = Xf(If, 18 + 12 * ef, uf);
-          if (of(Lf) && of(tf)) return null;
-          bf.push({
-            gyro: wf(Lf, ff),
-            accel: wf(tf, ff)
+      })(xx, Ex, Hx, rx) : ((xx, Ex, Hx) => {
+        if (48 !== Ex && 49 !== Ex || Hx.byteLength < 48) return null;
+        const Kx = [];
+        for (let rx = 0; rx < 3; rx++) {
+          const Ex = Zx(Hx, 12 + 12 * rx, 244e-6),
+            vx = Zx(Hx, 18 + 12 * rx, Px);
+          if (jx(vx) && jx(Ex)) return null;
+          Kx.push({
+            gyro: Sx(vx, xx),
+            accel: Sx(Ex, xx)
           })
         }
         return {
-          readings: bf,
+          readings: Kx,
           dtSec: .005,
           sensorClock: null
         }
-      })(ff, tf, If),
-      Jf = 1,
-      rf = [0, 1, 64, 64, 0, 1, 64, 64],
-      Tf = (ff, tf, If) => new Uint8Array([15 & ff, ...rf, tf, ...If]),
-      Of = [{
+      })(xx, Ex, Hx),
+      Gx = 1,
+      ux = [0, 1, 64, 64, 0, 1, 64, 64],
+      ax = (xx, Ex, Hx) => new Uint8Array([15 & xx, ...ux, Ex, ...Hx]),
+      Rx = [{
         subcommand: 64,
         args: [1]
       }, {
         subcommand: 3,
         args: [48]
       }],
-      kf = {
+      tx = {
         dualShock4: [2, 5],
         dualSense: [5]
       }
   },
-  10709: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => yf,
-      f: () => xf,
-      g: () => Of,
-      j: () => uf.i,
-      k: () => vf,
-      n: () => hf,
-      r: () => kf,
-      s: () => Nf,
-      u: () => uf.q,
-      y: () => uf.u,
-      B: () => Mf,
-      F: () => uf.C,
-      H: () => Vf
+  10879: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Ix,
+      f: () => ex,
+      h: () => Rx,
+      l: () => Px.k,
+      m: () => Ux,
+      n: () => yx,
+      o: () => tx,
+      r: () => kx,
+      v: () => Px.u,
+      x: () => Px.z,
+      z: () => mx,
+      B: () => Px.E,
+      C: () => Xx
     });
-    var bf = If(77),
-      ef = If(22),
-      Lf = If(28),
-      nf = If(1761),
-      Ef = If(1480),
-      af = If(10678),
-      df = If(10714),
-      sf = If(10657),
-      Df = If(10646),
-      zf = If(10721),
-      uf = If(1708),
-      Xf = If(10652),
-      of = If(11146),
-      Cf = If(6126),
-      wf = If(766);
-    class Uf {
-      constructor(ff) {
-        this.deps = ff, this.pads = new Map
+    var Kx = Hx(76),
+      rx = Hx(25),
+      vx = Hx(30),
+      Bx = Hx(1766),
+      ox = Hx(1513),
+      fx = Hx(10859),
+      cx = Hx(10887),
+      Tx = Hx(10830),
+      px = Hx(10817),
+      hx = Hx(10895),
+      Px = Hx(1722),
+      Zx = Hx(10825),
+      jx = Hx(11303),
+      Yx = Hx(6268),
+      Sx = Hx(771);
+    class dx {
+      constructor(xx) {
+        this.deps = xx, this.pads = new Map
       }
-      observe(ff, tf, If) {
+      observe(xx, Ex, Hx) {
         if (!this.deps.touchOnly) return;
-        const bf = this.pads.get(tf.id);
-        "proven" !== bf && If ? (this.pads.set(tf.id, "proven"), void 0 !== bf && this.deps.onReleased(tf, ff, ff.timestampMs - bf)) : void 0 === bf && (this.pads.set(tf.id, ff.timestampMs), this.deps.onHeld(tf, ff)), this.deps.setMayHide("proven" === this.pads.get(tf.id))
+        const Kx = this.pads.get(Ex.id);
+        "proven" !== Kx && Hx ? (this.pads.set(Ex.id, "proven"), void 0 !== Kx && this.deps.onReleased(Ex, xx, xx.timestampMs - Kx)) : void 0 === Kx && (this.pads.set(Ex.id, xx.timestampMs), this.deps.onHeld(Ex, xx)), this.deps.setMayHide("proven" === this.pads.get(Ex.id))
       }
     }
-    const Jf = ff => ff.values.flatMap(((ff, tf) => ff >= Xf.Z ? [String(tf)] : [])).join(",") || "none",
-      rf = (ff, tf, bf, ef, Lf) => {
-        const nf = (0, uf.f)(),
-          Ef = document.visibilityState,
-          af = document.hasFocus(),
-          df = "held" === ff ? "touch HUD pad held" : "touch HUD pad released";
-        Promise.all([Promise.resolve().then((() => If(5273))), Promise.resolve().then((() => If(1494))), Promise.resolve().then((() => If(799)))]).then((If => {
+    const Gx = xx => xx.values.flatMap(((xx, Ex) => xx >= Zx.J ? [String(Ex)] : [])).join(",") || "none",
+      ux = (xx, Ex, Kx, rx, vx) => {
+        const Bx = (0, Px.f)(),
+          ox = document.visibilityState,
+          fx = document.hasFocus(),
+          cx = "held" === xx ? "touch HUD pad held" : "touch HUD pad released";
+        Promise.all([Promise.resolve().then((() => Hx(5417))), Promise.resolve().then((() => Hx(1524))), Promise.resolve().then((() => Hx(799)))]).then((Hx => {
           let [{
-            logControllerHudHoldToGtag: sf
+            logControllerHudHoldToGtag: Tx
           }, {
-            logClientLineFromEveryPage: Df
+            logClientLineFromEveryPage: px
           }, {
-            siteUsed: zf
-          }] = If;
-          sf(ff, tf.family, null === Lf ? void 0 : Math.round(Lf / 1e3)), Df(df, Tf(tf, bf, ef, Lf, nf, Ef, af, zf))
+            siteUsed: hx
+          }] = Hx;
+          Tx(xx, Ex.family, null === vx ? void 0 : Math.round(vx / 1e3)), px(cx, ax(Ex, Kx, rx, vx, Bx, ox, fx, hx))
         }), (() => {}))
       },
-      Tf = (ff, tf, If, bf, ef, Lf, nf, Ef) => {
-        var af;
-        const df = {
-          pad_id: ff.id.slice(0, 120),
-          pad_family: ff.family,
-          pad_mapping: null !== (af = null === If || void 0 === If ? void 0 : If.mapping) && void 0 !== af ? af : "unread",
-          pad_axes: If ? String(If.axes.length) : "unread",
-          pad_buttons: If ? String(If.buttons.length) : "unread",
-          pressed: Jf(tf),
-          ms_since_touch: null === ef ? "none" : String(Math.round(tf.timestampMs - ef)),
-          visibility: Lf,
-          focused: String(nf),
-          site: Ef
+      ax = (xx, Ex, Hx, Kx, rx, vx, Bx, ox) => {
+        var fx;
+        const cx = {
+          pad_id: xx.id.slice(0, 120),
+          pad_family: xx.family,
+          pad_mapping: null !== (fx = null === Hx || void 0 === Hx ? void 0 : Hx.mapping) && void 0 !== fx ? fx : "unread",
+          pad_axes: Hx ? String(Hx.axes.length) : "unread",
+          pad_buttons: Hx ? String(Hx.buttons.length) : "unread",
+          pressed: Gx(Ex),
+          ms_since_touch: null === rx ? "none" : String(Math.round(Ex.timestampMs - rx)),
+          visibility: vx,
+          focused: String(Bx),
+          site: ox
         };
-        return null !== bf && (df.held_ms = String(Math.round(bf))), df
+        return null !== Kx && (cx.held_ms = String(Math.round(Kx))), cx
       };
-    const Of = ff => !ff.repeat && !(0, of.c)(ff.key),
-      kf = "PadHidesCursor";
-    let Kf = !1;
-    const lf = ff => {
-        ff !== Kf && (Kf = ff, document.documentElement.classList.toggle(kf, ff))
+    const Rx = xx => !xx.repeat && !(0, jx.c)(xx.key),
+      tx = "PadHidesCursor";
+    let Ax = !1;
+    const bx = xx => {
+        xx !== Ax && (Ax = xx, document.documentElement.classList.toggle(tx, xx))
       },
-      Bf = new class {
+      Qx = new class {
         constructor() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
-        observe(ff) {
-          let tf = !1,
-            If = !1;
-          ff.values.forEach(((ff, bf) => {
-            const ef = ff >= (this.buttonsDown[bf] ? Xf.ab : Xf.Z);
-            ef && !this.buttonsDown[bf] && (tf = !0, If = !0), this.buttonsDown[bf] = ef
+        observe(xx) {
+          let Ex = !1,
+            Hx = !1;
+          xx.values.forEach(((xx, Kx) => {
+            const rx = xx >= (this.buttonsDown[Kx] ? Zx.N : Zx.J);
+            rx && !this.buttonsDown[Kx] && (Ex = !0, Hx = !0), this.buttonsDown[Kx] = rx
           }));
-          return [ff.leftStick, ff.rightStick].forEach(((ff, bf) => {
-            const ef = this.stickAnchors[bf];
-            Math.hypot(ff.x, ff.y) < (ef ? Xf.ab : .3) ? this.stickAnchors[bf] = null : (!ef || Math.hypot(ff.x - ef.x, ff.y - ef.y) >= .3) && (this.stickAnchors[bf] = {
-              x: ff.x,
-              y: ff.y
-            }, tf = !0, If ||= !ef)
-          })), tf && (this.lastActivityMs = ff.timestampMs), this.onlyMovedOn = tf && !If, tf
+          return [xx.leftStick, xx.rightStick].forEach(((xx, Kx) => {
+            const rx = this.stickAnchors[Kx];
+            Math.hypot(xx.x, xx.y) < (rx ? Zx.N : .3) ? this.stickAnchors[Kx] = null : (!rx || Math.hypot(xx.x - rx.x, xx.y - rx.y) >= .3) && (this.stickAnchors[Kx] = {
+              x: xx.x,
+              y: xx.y
+            }, Ex = !0, Hx ||= !rx)
+          })), Ex && (this.lastActivityMs = xx.timestampMs), this.onlyMovedOn = Ex && !Hx, Ex
         }
         wasOnlyMoveOn() {
           return this.onlyMovedOn
         }
-        isHolding(ff) {
-          return !(ff - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((ff => ff)) || this.stickAnchors.some((ff => null !== ff)))
+        isHolding(xx) {
+          return !(xx - this.lastActivityMs >= 1e3) && (this.buttonsDown.some((xx => xx)) || this.stickAnchors.some((xx => null !== xx)))
         }
         isStickOffRest() {
-          return this.stickAnchors.some((ff => null !== ff))
+          return this.stickAnchors.some((xx => null !== xx))
         }
         reset() {
           this.buttonsDown = [], this.stickAnchors = [null, null], this.lastActivityMs = -1 / 0, this.onlyMovedOn = !1
         }
       },
-      Qf = (Yf = () => Df.h.getActiveGamepad(), new Uf({
-        touchOnly: "touchOnly" === (0, wf.e)(),
-        setMayHide: uf.r,
-        onHeld: (ff, tf) => {
-          rf("held", ff, tf, Yf(), null)
+      nx = (wx = () => px.g.getActiveGamepad(), new dx({
+        touchOnly: "touchOnly" === (0, Sx.e)(),
+        setMayHide: Px.y,
+        onHeld: (xx, Ex) => {
+          ux("held", xx, Ex, wx(), null)
         },
-        onReleased: (ff, tf, If) => {
-          rf("released", ff, tf, Yf(), If)
+        onReleased: (xx, Ex, Hx) => {
+          ux("released", xx, Ex, wx(), Hx)
         }
       }));
-    var Yf;
-    let Af = null,
-      Sf = !1;
-    const Vf = () => Sf;
-    let jf = null,
-      Rf = !1,
-      Pf = null;
-    const yf = () => Pf;
-    let mf = !1;
-    const hf = (ff, tf) => {
-        if (!Bf.observe(ff)) return !1;
-        if (Qf.observe(ff, tf, Bf.isStickOffRest()), mf && Bf.wasOnlyMoveOn() && !(0, uf.i)()) return !1;
-        mf = !1, Sf = !1;
-        const If = !(0, uf.i)();
-        return If && (Af = ff, Pf = !Kf && Rf && jf ? {
-          ...jf
-        } : null), Rf = !1, (0, uf.q)("gamepad"), lf(!0), (0, zf.j)((0, af.k)()), If
+    var wx;
+    let Dx = null,
+      Fx = !1;
+    const Xx = () => Fx;
+    let qx = null,
+      gx = !1,
+      Vx = null;
+    const Ix = () => Vx;
+    let lx = !1;
+    const yx = (xx, Ex) => {
+        if (!Qx.observe(xx)) return !1;
+        if (nx.observe(xx, Ex, Qx.isStickOffRest()), lx && Qx.wasOnlyMoveOn() && !(0, Px.k)()) return !1;
+        lx = !1, Fx = !1;
+        const Hx = !(0, Px.k)();
+        return Hx && (Dx = xx, Vx = !Ax && gx && qx ? {
+          ...qx
+        } : null), gx = !1, (0, Px.u)("gamepad"), bx(!0), (0, hx.p)((0, fx.i)()), Hx
       },
-      vf = ff => !(0, uf.i)() || ff === Af,
-      Nf = () => {
-        Bf.reset()
+      Ux = xx => !(0, Px.k)() || xx === Dx,
+      kx = () => {
+        Qx.reset()
       },
-      Gf = () => {
-        const ff = ef.c.get("activeInputDevice"),
-          tf = "gamepad" === ff ? Df.h.getActivePad() : null;
+      Mx = () => {
+        const xx = rx.d.get("activeInputDevice"),
+          Ex = "gamepad" === xx ? px.g.getActivePad() : null;
         return {
-          device: ff,
-          inGame: (0, Ef.s)(),
-          padMovesMouse: null !== tf && (0, sf.g)(tf.id)
+          device: xx,
+          inGame: (0, ox.r)(),
+          padMovesMouse: null !== Ex && (0, Tx.e)(Ex.id)
         }
       },
-      Zf = ff => {
-        document.pointerLockElement ? jf = null : (jf ??= {
+      Jx = xx => {
+        document.pointerLockElement ? qx = null : (qx ??= {
           x: 0,
           y: 0
-        }, jf.x = ff.clientX, jf.y = ff.clientY)
+        }, qx.x = xx.clientX, qx.y = xx.clientY)
       },
-      xf = () => {
-        const ff = new Cf.d,
-          tf = tf => {
-            ff.reset(), mf = !1, (0, uf.q)(tf)
+      ex = () => {
+        const xx = new Yx.c,
+          Ex = Ex => {
+            xx.reset(), lx = !1, (0, Px.u)(Ex)
           },
-          If = ff => {
-            if (ff.isTrusted) {
-              if (ff instanceof KeyboardEvent) {
-                if ((0, uf.m)(ff), !Of(ff)) return;
-                Sf = !0
+          Hx = xx => {
+            if (xx.isTrusted) {
+              if (xx instanceof KeyboardEvent) {
+                if ((0, Px.s)(xx), !Rx(xx)) return;
+                Fx = !0
               }
-              if (ff instanceof PointerEvent && "touch" === ff.pointerType) return jf = null, void tf("touch");
-              ff instanceof PointerEvent && (Zf(ff), Rf = !0), ("pointerdown" !== ff.type || (ff => {
+              if (xx instanceof PointerEvent && "touch" === xx.pointerType) return qx = null, void Ex("touch");
+              xx instanceof PointerEvent && (Jx(xx), gx = !0), ("pointerdown" !== xx.type || (xx => {
                 let {
-                  device: tf,
-                  inGame: If,
-                  padMovesMouse: bf
-                } = ff;
-                return !("gamepad" === tf && bf && If)
-              })(Gf())) && tf("keyboardMouse")
+                  device: Ex,
+                  inGame: Hx,
+                  padMovesMouse: Kx
+                } = xx;
+                return !("gamepad" === Ex && Kx && Hx)
+              })(Mx())) && Ex("keyboardMouse")
             }
           },
-          bf = ff => {
-            ff.isTrusted && (jf = null, tf("touch"))
+          Kx = xx => {
+            xx.isTrusted && (qx = null, Ex("touch"))
           },
-          nf = ff => {
-            ff.isTrusted && "touch" !== ff.pointerType && !ff.relatedTarget && (jf = null)
+          Bx = xx => {
+            xx.isTrusted && "touch" !== xx.pointerType && !xx.relatedTarget && (qx = null)
           },
-          Ef = If => {
-            if (!If.isTrusted || "touch" === If.pointerType) return;
-            Zf(If);
-            const bf = If.movementX || 0,
-              Lf = If.movementY || 0;
-            if (0 === bf && 0 === Lf) return;
-            if (Rf = !0, lf(!1), "keyboardMouse" === ef.c.get("activeInputDevice")) return;
-            const nf = Bf.isHolding(If.timeStamp),
-              Ef = Gf(),
-              af = (ff => {
+          ox = Hx => {
+            if (!Hx.isTrusted || "touch" === Hx.pointerType) return;
+            Jx(Hx);
+            const Kx = Hx.movementX || 0,
+              vx = Hx.movementY || 0;
+            if (0 === Kx && 0 === vx) return;
+            if (gx = !0, bx(!1), "keyboardMouse" === rx.d.get("activeInputDevice")) return;
+            const Bx = Qx.isHolding(Hx.timeStamp),
+              ox = Mx(),
+              fx = (xx => {
                 let {
-                  device: tf,
-                  inGame: If,
-                  padMovesMouse: bf,
-                  padHolding: ef
-                } = ff;
-                return ("gamepad" !== tf || !bf) && "keyboardMouse" !== tf && (If || !ef)
+                  device: Ex,
+                  inGame: Hx,
+                  padMovesMouse: Kx,
+                  padHolding: rx
+                } = xx;
+                return ("gamepad" !== Ex || !Kx) && "keyboardMouse" !== Ex && (Hx || !rx)
               })({
-                ...Ef,
-                inGame: Ef.inGame && (0, df.i)(),
-                padHolding: nf
+                ...ox,
+                inGame: ox.inGame && (0, cx.h)(),
+                padHolding: Bx
               });
-            af && ff.add(bf, Lf, If.timeStamp) && (tf("keyboardMouse"), mf = Bf.isStickOffRest())
+            fx && xx.add(Kx, vx, Hx.timeStamp) && (Ex("keyboardMouse"), lx = Qx.isStickOffRest())
           },
-          af = ff => {
-            lf("gamepad" === ff)
+          fx = xx => {
+            bx("gamepad" === xx)
           },
-          sf = {
+          Tx = {
             capture: !0,
             passive: !0
           };
-        window.addEventListener("keydown", If, sf), window.addEventListener("pointerdown", If, sf), window.addEventListener("wheel", If, sf), window.addEventListener("touchstart", bf, sf), window.addEventListener("pointermove", Ef, sf), window.addEventListener("pointerout", nf, sf);
-        const Df = Lf.f.subscribe("appManagerUpdated|activeInputDevice", af);
-        return af(ef.c.get("activeInputDevice")), () => {
-          window.removeEventListener("keydown", If, sf), window.removeEventListener("pointerdown", If, sf), window.removeEventListener("wheel", If, sf), window.removeEventListener("touchstart", bf, sf), window.removeEventListener("pointermove", Ef, sf), window.removeEventListener("pointerout", nf, sf), jf = null, Lf.f.unsubscribe(Df), lf(!1)
+        window.addEventListener("keydown", Hx, Tx), window.addEventListener("pointerdown", Hx, Tx), window.addEventListener("wheel", Hx, Tx), window.addEventListener("touchstart", Kx, Tx), window.addEventListener("pointermove", ox, Tx), window.addEventListener("pointerout", Bx, Tx);
+        const px = vx.l.subscribe("appManagerUpdated|activeInputDevice", fx);
+        return fx(rx.d.get("activeInputDevice")), () => {
+          window.removeEventListener("keydown", Hx, Tx), window.removeEventListener("pointerdown", Hx, Tx), window.removeEventListener("wheel", Hx, Tx), window.removeEventListener("touchstart", Kx, Tx), window.removeEventListener("pointermove", ox, Tx), window.removeEventListener("pointerout", Bx, Tx), qx = null, vx.l.unsubscribe(px), bx(!1)
         }
       },
-      Mf = () => {
-        const [ff, tf] = (0, bf.useState)(af.k);
-        return (0, nf.e)(af.b, (() => {
-          tf((0, af.k)())
-        })), (0, nf.e)(Df.e, (() => {
-          tf((0, af.k)())
-        })), ff
+      mx = () => {
+        const [xx, Ex] = (0, Kx.useState)(fx.i);
+        return (0, Bx.g)(fx.c, (() => {
+          Ex((0, fx.i)())
+        })), (0, Bx.g)(px.e, (() => {
+          Ex((0, fx.i)())
+        })), xx
       }
   },
-  10683: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => bf,
-      c: () => ef
+  10861: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx,
+      e: () => rx
     });
-    const bf = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
-      ef = ff => bf.includes(ff)
+    const Kx = ["xbox", "playstation", "nintendo", "steamdeck", "generic"],
+      rx = xx => Kx.includes(xx)
   },
-  10714: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => df,
-      i: () => sf,
-      j: () => af,
-      m: () => Ef
+  10887: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => cx,
+      h: () => Tx,
+      l: () => fx,
+      n: () => ox
     });
-    var bf = If(22),
-      ef = If(1975),
-      Lf = If(2149);
-    const nf = new Map,
-      Ef = (ff, tf) => (nf.has(ff) && console.warn(`Gameplay blocker "${ff}" registered twice; the newer one replaces it.`), nf.set(ff, tf), () => {
-        nf.get(ff) === tf && nf.delete(ff)
+    var Kx = Hx(25),
+      rx = Hx(1987),
+      vx = Hx(2192);
+    const Bx = new Map,
+      ox = (xx, Ex) => (Bx.has(xx) && console.warn(`Gameplay blocker "${xx}" registered twice; the newer one replaces it.`), Bx.set(xx, Ex), () => {
+        Bx.get(xx) === Ex && Bx.delete(xx)
       }),
-      af = () => (0, Lf.e)(document.activeElement),
-      df = function() {
-        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        for (const [tf, If] of nf)
-          if (!ff.includes(tf) && If()) return tf;
+      fx = () => (0, vx.d)(document.activeElement),
+      cx = function() {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        for (const [Ex, Hx] of Bx)
+          if (!xx.includes(Ex) && Hx()) return Ex;
         return null
       },
-      sf = function() {
-        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return "inGame" === bf.c.get("gameState") && (!(0, ef.l)() && (!af() && null === df(ff)))
+      Tx = function() {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return "inGame" === Kx.d.get("gameState") && (!(0, rx.r)() && (!fx() && null === cx(xx)))
       }
   },
-  10652: (ff, tf, If) => {
-    If.d(tf, {
-      B: () => Df,
-      F: () => Jf,
-      H: () => Af,
-      L: () => rf,
-      P: () => wf,
-      T: () => Cf,
-      X: () => df,
-      Z: () => zf,
-      ab: () => uf,
-      b: () => Vf,
-      c: () => Yf,
-      cb: () => ef,
-      db: () => bf,
-      fb: () => Of,
-      g: () => sf,
-      gb: () => Qf,
-      j: () => af,
-      kb: () => Sf,
-      n: () => Ef,
-      ob: () => Tf,
-      q: () => Kf,
-      t: () => Uf,
-      w: () => kf,
-      x: () => Lf
+  10825: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      B: () => Dx,
+      D: () => ux,
+      E: () => Sx,
+      H: () => Yx,
+      I: () => cx,
+      J: () => hx,
+      N: () => Px,
+      R: () => rx,
+      V: () => Kx,
+      Z: () => Rx,
+      ab: () => nx,
+      c: () => Xx,
+      eb: () => Fx,
+      g: () => wx,
+      i: () => Tx,
+      ib: () => ax,
+      k: () => fx,
+      l: () => ox,
+      n: () => Ax,
+      o: () => dx,
+      p: () => tx,
+      r: () => vx,
+      u: () => px,
+      x: () => Gx
     });
-    const bf = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
-      ef = bf.length,
-      Lf = function() {
-        let ff = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+    const Kx = ["A", "B", "X", "Y", "LB", "RB", "LT", "RT", "View", "Menu", "LS", "RS", "Up", "Down", "Left", "Right", "Home"],
+      rx = Kx.length,
+      vx = function() {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
         return {
-          values: new Array(ef).fill(0),
+          values: new Array(rx).fill(0),
           leftStick: {
             x: 0,
             y: 0
@@ -7886,209 +7935,209 @@ export const modules = {
             x: 0,
             y: 0
           },
-          timestampMs: ff
+          timestampMs: xx
         }
       },
-      nf = Object.fromEntries(bf.map(((ff, tf) => [ff, tf]))),
-      Ef = ff => nf[ff],
-      af = function(ff, tf) {
-        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
-        const bf = Math.hypot(ff.x, ff.y);
-        if (bf <= tf) return {
+      Bx = Object.fromEntries(Kx.map(((xx, Ex) => [xx, Ex]))),
+      ox = xx => Bx[xx],
+      fx = function(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .95;
+        const Kx = Math.hypot(xx.x, xx.y);
+        if (Kx <= Ex) return {
           x: 0,
           y: 0
         };
-        const ef = Math.min(1, (bf - tf) / Math.max(1e-4, If - tf));
+        const rx = Math.min(1, (Kx - Ex) / Math.max(1e-4, Hx - Ex));
         return {
-          x: ff.x / bf * ef,
-          y: ff.y / bf * ef
+          x: xx.x / Kx * rx,
+          y: xx.y / Kx * rx
         }
       },
-      df = ["exponential", "linear", "boost"],
-      sf = (ff, tf) => {
-        const If = Math.hypot(ff.x, ff.y);
-        if (0 === If) return {
+      cx = ["exponential", "linear", "boost"],
+      Tx = (xx, Ex) => {
+        const Hx = Math.hypot(xx.x, xx.y);
+        if (0 === Hx) return {
           x: 0,
           y: 0
         };
-        const bf = ((ff, tf) => {
-          const If = Math.max(0, Math.min(1, ff));
-          return "linear" === tf ? If : If * If
-        })(If, tf);
+        const Kx = ((xx, Ex) => {
+          const Hx = Math.max(0, Math.min(1, xx));
+          return "linear" === Ex ? Hx : Hx * Hx
+        })(Hx, Ex);
         return {
-          x: ff.x / If * bf,
-          y: ff.y / If * bf
+          x: xx.x / Hx * Kx,
+          y: xx.y / Hx * Kx
         }
       },
-      Df = .5,
-      zf = .3,
-      uf = .2,
-      Xf = Ef("LT"),
-      of = Ef("RT"),
-      Cf = ff => ff === Xf || ff === of,
-      wf = (ff, tf) => {
-        const If = Ef(tf);
-        return Cf(If) ? ff[If] > .35 : ff[If] >= Df
+      px = .5,
+      hx = .3,
+      Px = .2,
+      Zx = ox("LT"),
+      jx = ox("RT"),
+      Yx = xx => xx === Zx || xx === jx,
+      Sx = (xx, Ex) => {
+        const Hx = ox(Ex);
+        return Yx(Hx) ? xx[Hx] > .35 : xx[Hx] >= px
       },
-      Uf = (ff, tf) => ff.map(((ff, If) => Cf(If) ? tf[If] ? ff > .35 : ff >= .55 : ff >= Df)),
-      Jf = ["Up", "Down", "Left", "Right"],
-      rf = ff => Jf.includes(ff),
-      Tf = function(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
-        return Math.hypot(ff.x, ff.y) < tf ? null : Math.abs(ff.x) > Math.abs(ff.y) ? ff.x > 0 ? "Right" : "Left" : ff.y > 0 ? "Down" : "Up"
+      dx = (xx, Ex) => xx.map(((xx, Hx) => Yx(Hx) ? Ex[Hx] ? xx > .35 : xx >= .55 : xx >= px)),
+      Gx = ["Up", "Down", "Left", "Right"],
+      ux = xx => Gx.includes(xx),
+      ax = function(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : .5;
+        return Math.hypot(xx.x, xx.y) < Ex ? null : Math.abs(xx.x) > Math.abs(xx.y) ? xx.x > 0 ? "Right" : "Left" : xx.y > 0 ? "Down" : "Up"
       },
-      Of = {
+      Rx = {
         initialDelayMs: 350,
         intervalMs: 120
       },
-      kf = {
+      tx = {
         initialDelayMs: 350,
         intervalMs: 150
       },
-      Kf = ["default", "slow", "off"],
-      lf = 800,
-      Bf = 250,
-      Qf = (ff, tf) => "off" === tf ? null : "slow" === tf ? {
-        initialDelayMs: Math.max(ff.initialDelayMs, lf),
-        intervalMs: Math.max(ff.intervalMs, Bf)
-      } : ff;
-    class Yf {
-      constructor(ff) {
-        this.readTiming = ff, this.held = !1, this.timing = null, this.nextFireMs = 0
+      Ax = ["default", "slow", "off"],
+      bx = 800,
+      Qx = 250,
+      nx = (xx, Ex) => "off" === Ex ? null : "slow" === Ex ? {
+        initialDelayMs: Math.max(xx.initialDelayMs, bx),
+        intervalMs: Math.max(xx.intervalMs, Qx)
+      } : xx;
+    class wx {
+      constructor(xx) {
+        this.readTiming = xx, this.held = !1, this.timing = null, this.nextFireMs = 0
       }
-      update(ff, tf) {
-        return ff ? this.held ? !!(this.timing && tf >= this.nextFireMs) && (this.nextFireMs = tf + this.timing.intervalMs, !0) : (this.held = !0, this.timing = this.readTiming(), this.nextFireMs = tf + (null !== (If = null === (bf = this.timing) || void 0 === bf ? void 0 : bf.initialDelayMs) && void 0 !== If ? If : 0), !0) : (this.held = !1, !1);
-        var If, bf
+      update(xx, Ex) {
+        return xx ? this.held ? !!(this.timing && Ex >= this.nextFireMs) && (this.nextFireMs = Ex + this.timing.intervalMs, !0) : (this.held = !0, this.timing = this.readTiming(), this.nextFireMs = Ex + (null !== (Hx = null === (Kx = this.timing) || void 0 === Kx ? void 0 : Kx.initialDelayMs) && void 0 !== Hx ? Hx : 0), !0) : (this.held = !1, !1);
+        var Hx, Kx
       }
       reset() {
         this.held = !1
       }
     }
-    const Af = {
+    const Dx = {
         initialDelayMs: 350,
         intervalMs: 80
       },
-      Sf = {
+      Fx = {
         initialDelayMs: 400,
         intervalMs: 90
       };
-    class Vf {
-      constructor(ff) {
-        this.timer = ff, this.direction = null
+    class Xx {
+      constructor(xx) {
+        this.timer = xx, this.direction = null
       }
-      update(ff, tf) {
-        return ff !== this.direction && (this.timer.reset(), this.direction = ff), this.timer.update(null !== ff, tf) ? ff : null
+      update(xx, Ex) {
+        return xx !== this.direction && (this.timer.reset(), this.direction = xx), this.timer.update(null !== xx, Ex) ? xx : null
       }
       reset() {
         this.timer.reset(), this.direction = null
       }
     }
   },
-  11190: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => ef,
-      e: () => Lf
+  11360: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx,
+      e: () => vx
     });
-    let bf = -1 / 0;
-    const ef = () => {
-        bf = performance.now()
+    let Kx = -1 / 0;
+    const rx = () => {
+        Kx = performance.now()
       },
-      Lf = ff => performance.now() - bf < ff
+      vx = xx => performance.now() - Kx < xx
   },
-  11154: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => nf,
-      d: () => Lf
+  11310: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => Bx,
+      f: () => vx
     });
-    var bf = If(10678),
-      ef = If(10652);
-    const Lf = ff => (0, ef.gb)(ff, (0, bf.g)().buttonRepeat),
-      nf = ff => new ef.c((() => Lf(ff)))
+    var Kx = Hx(10859),
+      rx = Hx(10825);
+    const vx = xx => (0, rx.ab)(xx, (0, Kx.g)().buttonRepeat),
+      Bx = xx => new rx.g((() => vx(xx)))
   },
-  10697: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => af,
-      e: () => Lf,
-      h: () => Ef
+  10873: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => fx,
+      d: () => vx,
+      f: () => ox
     });
-    var bf = If(28),
-      ef = If(10678);
-    const Lf = (ff, tf) => "OpenShop" === ff ? "shop" === tf : "OpenLobbyLeaderboard" !== ff || "leaderboard" === tf;
-    let nf = !1;
-    const Ef = ff => {
-        ff !== nf && (nf = ff, bf.f.Os(ef.b, (0, ef.g)()))
+    var Kx = Hx(30),
+      rx = Hx(10859);
+    const vx = (xx, Ex) => "OpenShop" === xx ? "shop" === Ex : "OpenLobbyLeaderboard" !== xx || "leaderboard" === Ex;
+    let Bx = !1;
+    const ox = xx => {
+        xx !== Bx && (Bx = xx, Kx.l.ap(rx.c, (0, rx.g)()))
       },
-      af = () => ((ff, tf) => "shop" === ff && tf ? "shop" : "leaderboard")((0, ef.g)().leaderboardButton, nf)
+      fx = () => ((xx, Ex) => "shop" === xx && Ex ? "shop" : "leaderboard")((0, rx.g)().leaderboardButton, Bx)
   },
-  10689: (ff, tf, If) => {
-    If.d(tf, {
-      B: () => Tf,
-      F: () => zf,
-      H: () => uf,
-      J: () => Df,
-      L: () => rf,
-      M: () => df,
-      O: () => wf,
-      S: () => Bf,
-      T: () => Jf,
-      W: () => of,
-      X: () => Cf,
-      Y: () => Xf,
-      Z: () => Uf,
-      ab: () => Sf,
-      d: () => Rf,
-      db: () => Lf,
-      e: () => yf,
-      eb: () => Of,
-      fb: () => Pf,
-      i: () => Qf,
-      j: () => nf,
-      jb: () => Kf,
-      l: () => lf,
-      p: () => kf,
-      r: () => Vf,
-      s: () => jf,
-      t: () => sf,
-      v: () => af,
-      y: () => Ef
+  10865: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      Ab: () => Ax,
+      D: () => fx,
+      E: () => ox,
+      I: () => ax,
+      M: () => hx,
+      O: () => Px,
+      Q: () => px,
+      T: () => ux,
+      W: () => cx,
+      Z: () => Sx,
+      _: () => Qx,
+      bb: () => Gx,
+      db: () => jx,
+      e: () => gx,
+      gb: () => Yx,
+      h: () => Ix,
+      ib: () => Zx,
+      j: () => nx,
+      m: () => Bx,
+      mb: () => dx,
+      nb: () => Fx,
+      p: () => bx,
+      qb: () => vx,
+      sb: () => Rx,
+      t: () => tx,
+      u: () => Xx,
+      w: () => qx,
+      wb: () => Vx,
+      z: () => Tx
     });
-    var bf = If(10676),
-      ef = If(10652);
-    const Lf = {
+    var Kx = Hx(10854),
+      rx = Hx(10825);
+    const vx = {
         min: 25,
         max: 500,
         step: 5
       },
-      nf = {
+      Bx = {
         min: 25,
         max: 100,
         step: 5
       },
-      Ef = {
+      ox = {
         min: 0,
         max: .4,
         step: .01
       },
-      af = {
+      fx = {
         min: 25,
         max: 300,
         step: 5
       },
-      df = {
+      cx = {
         min: .5,
         max: 6,
         step: .1
       },
-      sf = (ff, tf) => {
-        if (!Number.isFinite(ff)) return tf.min;
-        const If = tf.min + Math.round((ff - tf.min) / tf.step) * tf.step,
-          bf = Math.min(tf.max, Math.max(tf.min, If));
-        return Math.round(1e3 * bf) / 1e3
+      Tx = (xx, Ex) => {
+        if (!Number.isFinite(xx)) return Ex.min;
+        const Hx = Ex.min + Math.round((xx - Ex.min) / Ex.step) * Ex.step,
+          Kx = Math.min(Ex.max, Math.max(Ex.min, Hx));
+        return Math.round(1e3 * Kx) / 1e3
       },
-      Df = ff => `${Math.round(ff)}%`,
-      zf = ff => Df(100 * ff),
-      uf = ff => `${ff.toFixed(1)}\xd7`,
-      Xf = [{
+      px = xx => `${Math.round(xx)}%`,
+      hx = xx => px(100 * xx),
+      Px = xx => `${xx.toFixed(1)}\xd7`,
+      Zx = [{
         value: "auto",
         labelKey: "controller:settingsPromptAuto"
       }, {
@@ -8107,7 +8156,7 @@ export const modules = {
         value: "generic",
         labelKey: "controller:settingsPromptGeneric"
       }],
-      of = [{
+      jx = [{
         value: "exponential",
         labelKey: "controller:settingsCurveExponential"
       }, {
@@ -8117,7 +8166,7 @@ export const modules = {
         value: "boost",
         labelKey: "controller:settingsCurveBoost"
       }],
-      Cf = [{
+      Yx = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -8127,7 +8176,7 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      wf = [{
+      Sx = [{
         value: "hybrid",
         labelKey: "controller:settingsNavHybrid"
       }, {
@@ -8137,21 +8186,21 @@ export const modules = {
         value: "cursor",
         labelKey: "controller:settingsVirtualCursor"
       }],
-      Uf = [{
+      dx = [{
         value: "wheel",
         labelKey: "controller:settingsQuickChatWheel"
       }, {
         value: "off",
         labelKey: "controller:settingsQuickChatOff"
       }],
-      Jf = [{
+      Gx = [{
         value: "shop",
         labelKey: "controller:settingsLeaderboardButtonShop"
       }, {
         value: "leaderboard",
         labelKey: "controller:settingsLeaderboardButtonLeaderboard"
       }],
-      rf = [{
+      ux = [{
         value: "always",
         labelKey: "controller:settingsGyroAlways"
       }, {
@@ -8161,21 +8210,21 @@ export const modules = {
         value: "button",
         labelKey: "controller:settingsGyroWhileButton"
       }],
-      Tf = [{
+      ax = [{
         value: "tapHold",
         labelKey: "controller:settingsEmoteButtonTapHold"
       }, {
         value: "wheel",
         labelKey: "controller:settingsEmoteButtonWheel"
       }],
-      Of = [{
+      Rx = [{
         value: "toggle",
         labelKey: "controller:settingsSneakToggle"
       }, {
         value: "hold",
         labelKey: "controller:settingsSneakHold"
       }],
-      kf = [{
+      tx = [{
         value: "default",
         labelKey: "controller:settingsButtonRepeatDefault"
       }, {
@@ -8185,7 +8234,7 @@ export const modules = {
         value: "off",
         labelKey: "controller:settingsButtonRepeatOff"
       }],
-      Kf = [{
+      Ax = [{
         value: "short",
         labelKey: "controller:settingsTapHoldShort"
       }, {
@@ -8195,18 +8244,18 @@ export const modules = {
         value: "long",
         labelKey: "controller:settingsTapHoldLong"
       }],
-      lf = [{
+      bx = [{
         value: "hold",
         labelKey: "controller:settingsAttackHold"
       }, {
         value: "toggle",
         labelKey: "controller:settingsAttackToggle"
       }],
-      Bf = {
+      Qx = {
         southpaw: "controller:settingsLayoutSouthpaw",
         triggersSwapped: "controller:settingsLayoutTriggersSwapped"
       },
-      Qf = {
+      nx = {
         jump: "controller:settingsActionJump",
         sneak: "controller:settingsActionSneak",
         sneakToggle: "controller:settingsActionSneakToggle",
@@ -8252,13 +8301,13 @@ export const modules = {
         keyboardClose: "controller:settingsActionKeyboardClose",
         keyboardChannel: "controller:settingsActionKeyboardChannel"
       },
-      Yf = {
+      wx = {
         gameplay: "controller:settingsGroupGameplay",
         menu: "controller:settingsGroupMenus",
         inventory: "controller:settingsGroupInventory",
         keyboard: "controller:settingsGroupKeyboard"
       },
-      Af = [{
+      Dx = [{
         kind: "fixed",
         stick: "move",
         labelKey: "controller:settingsActionMove"
@@ -8267,456 +8316,432 @@ export const modules = {
         stick: "look",
         labelKey: "controller:settingsActionLook"
       }],
-      Sf = bf.h.map((ff => {
+      Fx = Kx.g.map((xx => {
         let {
-          group: tf,
-          actions: If
-        } = ff;
-        const bf = If.map((ff => ({
+          group: Ex,
+          actions: Hx
+        } = xx;
+        const Kx = Hx.map((xx => ({
           kind: "action",
-          action: ff
+          action: xx
         })));
         return {
-          titleKey: Yf[tf],
-          rows: "gameplay" === tf ? [...Af, ...bf] : bf
+          titleKey: wx[Ex],
+          rows: "gameplay" === Ex ? [...Dx, ...Kx] : Kx
         }
       })),
-      Vf = ef.db.filter((ff => "Home" !== ff)),
-      jf = 1e4;
-    class Rf {
-      constructor(ff) {
-        let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-        this.cancelButton = ff, this.openButton = tf, this.accepts = If, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
+      Xx = rx.V.filter((xx => "Home" !== xx)),
+      qx = 1e4;
+    class gx {
+      constructor(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+        this.cancelButton = xx, this.openButton = Ex, this.accepts = Hx, this.startMs = null, this.ignoredUntilMs = new Map, this.cancelDownAtMs = null
       }
-      update(ff, tf) {
-        var If;
-        this.updateIgnored(ff, tf);
-        const bf = tf - (null !== (If = this.startMs) && void 0 !== If ? If : tf) >= 250;
-        for (const ef of Vf)
-          if (ef !== this.cancelButton && bf && !this.ignoredUntilMs.has(ef) && ff.wasPressed(ef) && this.accepts(ef)) return {
+      update(xx, Ex) {
+        var Hx;
+        this.updateIgnored(xx, Ex);
+        const Kx = Ex - (null !== (Hx = this.startMs) && void 0 !== Hx ? Hx : Ex) >= 250;
+        for (const rx of Xx)
+          if (rx !== this.cancelButton && Kx && !this.ignoredUntilMs.has(rx) && xx.wasPressed(rx) && this.accepts(rx)) return {
             kind: "bind",
-            button: ef
+            button: rx
           };
         if (this.ignoredUntilMs.has(this.cancelButton)) return null;
-        if (ff.wasPressed(this.cancelButton)) {
+        if (xx.wasPressed(this.cancelButton)) {
           if (!this.accepts(this.cancelButton)) return {
             kind: "cancel"
           };
-          this.cancelDownAtMs = tf
+          this.cancelDownAtMs = Ex
         }
-        return null === this.cancelDownAtMs ? null : ff.isHeld(this.cancelButton) && tf - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
+        return null === this.cancelDownAtMs ? null : xx.isHeld(this.cancelButton) && Ex - this.cancelDownAtMs >= 700 ? (this.cancelDownAtMs = null, {
           kind: "bind",
           button: this.cancelButton
-        }) : ff.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
+        }) : xx.wasReleased(this.cancelButton) ? (this.cancelDownAtMs = null, {
           kind: "cancel"
         }) : null
       }
-      getBindHoldProgress(ff) {
-        return null === this.cancelDownAtMs ? 0 : Math.min(1, (ff - this.cancelDownAtMs) / 700)
+      getBindHoldProgress(xx) {
+        return null === this.cancelDownAtMs ? 0 : Math.min(1, (xx - this.cancelDownAtMs) / 700)
       }
-      updateIgnored(ff, tf) {
+      updateIgnored(xx, Ex) {
         if (null === this.startMs) {
-          this.startMs = tf;
-          for (const tf of Vf) ff.isDown(tf) && this.ignoredUntilMs.set(tf, 1 / 0);
-          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, tf + 250)
+          this.startMs = Ex;
+          for (const Ex of Xx) xx.isDown(Ex) && this.ignoredUntilMs.set(Ex, 1 / 0);
+          this.openButton && !this.ignoredUntilMs.has(this.openButton) && this.ignoredUntilMs.set(this.openButton, Ex + 250)
         }
-        for (const [If, bf] of this.ignoredUntilMs) {
-          const ef = ff.isDown(If);
-          bf === 1 / 0 ? ef || If !== this.openButton ? ef || this.ignoredUntilMs.delete(If) : this.ignoredUntilMs.set(If, tf + 250) : tf >= bf ? this.ignoredUntilMs.delete(If) : ef && this.ignoredUntilMs.set(If, 1 / 0)
+        for (const [Hx, Kx] of this.ignoredUntilMs) {
+          const rx = xx.isDown(Hx);
+          Kx === 1 / 0 ? rx || Hx !== this.openButton ? rx || this.ignoredUntilMs.delete(Hx) : this.ignoredUntilMs.set(Hx, Ex + 250) : Ex >= Kx ? this.ignoredUntilMs.delete(Hx) : rx && this.ignoredUntilMs.set(Hx, 1 / 0)
         }
       }
     }
-    const Pf = 6e3;
-    class yf {
+    const Vx = 6e3;
+    class Ix {
       constructor() {
         this.downAtMs = null, this.pressesAtMs = []
       }
-      update(ff, tf) {
+      update(xx, Ex) {
         let {
-          pressed: If,
-          held: bf
-        } = ff;
-        if (If) {
-          const ff = this.pressesAtMs.at(-1);
-          if (this.pressesAtMs = void 0 !== ff && tf - ff < 1500 ? [...this.pressesAtMs, tf] : [tf], this.pressesAtMs.length >= 3) return 1
+          pressed: Hx,
+          held: Kx
+        } = xx;
+        if (Hx) {
+          const xx = this.pressesAtMs.at(-1);
+          if (this.pressesAtMs = void 0 !== xx && Ex - xx < 1500 ? [...this.pressesAtMs, Ex] : [Ex], this.pressesAtMs.length >= 3) return 1
         }
-        return bf ? (this.downAtMs ??= tf, Math.min(1, (tf - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
+        return Kx ? (this.downAtMs ??= Ex, Math.min(1, (Ex - this.downAtMs) / 1500)) : (this.downAtMs = null, 0)
       }
     }
   },
-  11335: (ff, tf, If) => {
-    function bf(ff, tf) {
-      return 0 === ff.length ? 0 : ff[Math.min(ff.length - 1, Math.floor(tf * ff.length))]
+  11386: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Px,
+      f: () => hx,
+      i: () => rx.j,
+      m: () => rx.l,
+      p: () => rx.p,
+      s: () => rx.t
+    });
+    var Kx = Hx(2922),
+      rx = Hx(1497);
+    const vx = xx => {
+        const Ex = [];
+        let Hx = xx;
+        for (; Hx && Hx !== document.body;) {
+          const xx = getComputedStyle(Hx).zIndex;
+          "auto" !== xx && Ex.push(Number(xx) || 0), Hx = Hx.parentElement
+        }
+        return Ex.reverse()
+      },
+      Bx = (xx, Ex) => {
+        const Hx = ((xx, Ex) => {
+          const Hx = Math.max(xx.length, Ex.length);
+          for (let vx = 0; vx < Hx; vx++) {
+            var Kx, rx;
+            const Hx = (null !== (Kx = xx[vx]) && void 0 !== Kx ? Kx : 0) - (null !== (rx = Ex[vx]) && void 0 !== rx ? rx : 0);
+            if (0 !== Hx) return Hx
+          }
+          return 0
+        })(vx(xx), vx(Ex));
+        if (0 !== Hx) return Hx > 0;
+        if (xx.contains(Ex)) return !1;
+        if (Ex.contains(xx)) return !0;
+        const Kx = xx.compareDocumentPosition(Ex);
+        return !!(Kx & Node.DOCUMENT_POSITION_PRECEDING) || !(Kx & Node.DOCUMENT_POSITION_FOLLOWING) && null
+      },
+      ox = (xx, Ex) => {
+        var Hx;
+        return null !== (Hx = Bx(xx.root, Ex.root)) && void 0 !== Hx ? Hx : xx.order > Ex.order
+      },
+      fx = (xx, Ex) => Ex.some((Ex => !Ex.contains(xx) && !xx.contains(Ex) && !0 === Bx(Ex, xx)));
+    let cx = null,
+      Tx = null,
+      px = -1;
+    const hx = () => {
+        var xx;
+        const Ex = null === (xx = document.timeline) || void 0 === xx ? void 0 : xx.currentTime,
+          Hx = "number" === typeof Ex ? Ex : null;
+        if (null !== Hx && Hx === Tx && px === (0, rx.e)()) return cx;
+        let vx = null;
+        const Bx = [],
+          hx = [...document.querySelectorAll("[data-pad-covers]")].filter(Kx.r);
+        for (const cx of (0, rx.g)()) {
+          const xx = cx.getRoot(),
+            Ex = !!xx && (0, Kx.r)(xx) && !fx(xx, hx);
+          if (cx.shown && !Ex && Bx.push(cx), cx.shown = Ex, !xx || !Ex) continue;
+          const Hx = {
+            layer: cx,
+            root: xx,
+            order: cx.order
+          };
+          vx && !ox(Hx, vx) || (vx = Hx)
+        }
+        cx = vx, Tx = Hx, px = (0, rx.e)();
+        for (const Kx of Bx)(0, rx.h)(Kx);
+        return cx
+      },
+      Px = () => {
+        const xx = hx();
+        return !(null === xx || void 0 === xx || !xx.layer.close) && (xx.layer.close(), Tx = null, !0)
+      }
+  },
+  11533: (xx, Ex, Hx) => {
+    function Kx(xx, Ex) {
+      return 0 === xx.length ? 0 : xx[Math.min(xx.length - 1, Math.floor(Ex * xx.length))]
     }
 
-    function ef(ff) {
-      return ff.toFixed(1)
+    function rx(xx) {
+      return xx.toFixed(1)
     }
-    If.d(tf, {
-      b: () => ef,
-      c: () => bf
+    Hx.d(Ex, {
+      c: () => rx,
+      f: () => Kx
     })
   },
-  11223: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Lf,
-      d: () => ef
+  11399: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => vx,
+      e: () => rx
     });
-    var bf = If(28);
-    const ef = "localBlockBroken";
+    var Kx = Hx(30);
+    const rx = "localBlockBroken";
 
-    function Lf() {
+    function vx() {
       return {
-        onPlayerChangeBlock(ff, tf, If, Lf, nf, Ef) {
-          "Air" === Ef && bf.f.Os(ef)
+        onPlayerChangeBlock(xx, Ex, Hx, vx, Bx, ox) {
+          "Air" === ox && Kx.l.ap(rx)
         }
       }
     }
   },
-  11214: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => ef
+  11380: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => rx
     });
-    var bf = If(1436);
+    var Kx = Hx(1443);
 
-    function ef(ff, tf) {
-      var If, ef;
+    function rx(xx, Ex) {
+      var Hx, rx;
       try {
-        const If = (0, bf.b)();
-        if ("function" === typeof If) {
-          const bf = new If(ff, tf);
-          if (bf.type === ff) return bf
+        const Hx = (0, Kx.c)();
+        if ("function" === typeof Hx) {
+          const Kx = new Hx(xx, Ex);
+          if (Kx.type === xx) return Kx
         }
       } catch {}
-      const Lf = document.createEvent("Event");
-      return Lf.initEvent(ff, null !== (If = null === tf || void 0 === tf ? void 0 : tf.bubbles) && void 0 !== If && If, null !== (ef = null === tf || void 0 === tf ? void 0 : tf.cancelable) && void 0 !== ef && ef), Lf
+      const vx = document.createEvent("Event");
+      return vx.initEvent(xx, null !== (Hx = null === Ex || void 0 === Ex ? void 0 : Ex.bubbles) && void 0 !== Hx && Hx, null !== (rx = null === Ex || void 0 === Ex ? void 0 : Ex.cancelable) && void 0 !== rx && rx), vx
     }
   },
-  10729: (ff, tf, If) => {
-    var bf = {
-      "./nintendo/A.svg": 10735,
-      "./nintendo/B.svg": 10739,
-      "./nintendo/Down.svg": 10745,
-      "./nintendo/Home.svg": 10748,
-      "./nintendo/LB.svg": 10752,
-      "./nintendo/LS.svg": 10757,
-      "./nintendo/LT.svg": 10764,
-      "./nintendo/Left.svg": 10770,
-      "./nintendo/LeftStick.svg": 10779,
-      "./nintendo/Menu.svg": 10786,
-      "./nintendo/RB.svg": 10791,
-      "./nintendo/RS.svg": 10800,
-      "./nintendo/RT.svg": 10802,
-      "./nintendo/Right.svg": 10810,
-      "./nintendo/RightStick.svg": 10819,
-      "./nintendo/Up.svg": 10828,
-      "./nintendo/View.svg": 10834,
-      "./nintendo/X.svg": 10836,
-      "./nintendo/Y.svg": 10841,
-      "./playstation/A.svg": 10846,
-      "./playstation/B.svg": 10855,
-      "./playstation/Down.svg": 10858,
-      "./playstation/Home.svg": 10864,
-      "./playstation/LB.svg": 10868,
-      "./playstation/LS.svg": 10873,
-      "./playstation/LT.svg": 10876,
-      "./playstation/Left.svg": 10879,
-      "./playstation/LeftStick.svg": 10886,
-      "./playstation/Menu.svg": 10895,
-      "./playstation/RB.svg": 10904,
-      "./playstation/RS.svg": 10913,
-      "./playstation/RT.svg": 10922,
-      "./playstation/Right.svg": 10929,
-      "./playstation/RightStick.svg": 10934,
-      "./playstation/Up.svg": 10938,
-      "./playstation/View.svg": 10945,
-      "./playstation/X.svg": 10950,
-      "./playstation/Y.svg": 10955,
-      "./steamdeck/A.svg": 10962,
-      "./steamdeck/B.svg": 10964,
-      "./steamdeck/Down.svg": 10969,
-      "./steamdeck/Home.svg": 10975,
-      "./steamdeck/LB.svg": 10977,
-      "./steamdeck/LS.svg": 10980,
-      "./steamdeck/LT.svg": 10988,
-      "./steamdeck/Left.svg": 10996,
-      "./steamdeck/LeftStick.svg": 11005,
-      "./steamdeck/Menu.svg": 11007,
-      "./steamdeck/RB.svg": 11013,
-      "./steamdeck/RS.svg": 11018,
-      "./steamdeck/RT.svg": 11021,
-      "./steamdeck/Right.svg": 11024,
-      "./steamdeck/RightStick.svg": 11026,
-      "./steamdeck/Up.svg": 11029,
-      "./steamdeck/View.svg": 11033,
-      "./steamdeck/X.svg": 11036,
-      "./steamdeck/Y.svg": 11043,
-      "./xbox/A.svg": 11046,
-      "./xbox/B.svg": 11054,
-      "./xbox/Down.svg": 11062,
-      "./xbox/Home.svg": 11065,
-      "./xbox/LB.svg": 11074,
-      "./xbox/LS.svg": 11081,
-      "./xbox/LT.svg": 11087,
-      "./xbox/Left.svg": 11090,
-      "./xbox/LeftStick.svg": 11093,
-      "./xbox/Menu.svg": 11101,
-      "./xbox/RB.svg": 11104,
-      "./xbox/RS.svg": 11111,
-      "./xbox/RT.svg": 11115,
-      "./xbox/Right.svg": 11120,
-      "./xbox/RightStick.svg": 11126,
-      "./xbox/Up.svg": 11134,
-      "./xbox/View.svg": 11139,
-      "./xbox/X.svg": 11141,
-      "./xbox/Y.svg": 11144
-    };
-
-    function ef(ff) {
-      var tf = Lf(ff);
-      return If(tf)
-    }
-
-    function Lf(ff) {
-      if (!If.o(bf, ff)) {
-        var tf = new Error("Cannot find module '" + ff + "'");
-        throw tf.code = "MODULE_NOT_FOUND", tf
-      }
-      return bf[ff]
-    }
-    ef.keys = function() {
-      return Object.keys(bf)
-    }, ef.resolve = Lf, ff.exports = ef, ef.id = 10729
-  },
-  10735: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/A.926fb88933484dfbde14.svg"
-  },
-  10739: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/B.9f5ec099f78f84e44427.svg"
+  10904: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/A.926fb88933484dfbde14.svg"
   },
-  10745: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  10909: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/B.9f5ec099f78f84e44427.svg"
   },
-  10748: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  10911: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  10752: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
+  10915: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  10757: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  10919: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LB.3a20b15927b55d5d8b60.svg"
   },
-  10764: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
+  10928: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  10770: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Left.c380211d278e5ad37395.svg"
+  10930: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LT.9fdc5e69011b9d41f50a.svg"
   },
-  10779: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  10932: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  10786: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Menu.c903a662eb685211e52e.svg"
+  10935: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  10791: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RB.bba470ddb76ceec5d168.svg"
+  10944: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Menu.c903a662eb685211e52e.svg"
   },
-  10800: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  10950: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RB.bba470ddb76ceec5d168.svg"
   },
-  10802: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
+  10955: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  10810: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  10963: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RT.e5a9fbcc3c79550111ca.svg"
   },
-  10819: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  10969: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  10828: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Up.0c878a914746e22612b1.svg"
+  10973: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  10834: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/View.0c9378b5d720a636d50d.svg"
+  10975: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  10836: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/X.c9377519af94e6dce1d7.svg"
+  10981: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/View.0c9378b5d720a636d50d.svg"
   },
-  10841: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Y.62d8c17731dd2e172426.svg"
+  10984: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/X.c9377519af94e6dce1d7.svg"
   },
-  10846: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/A.958a6de9474f8d0c9caf.svg"
+  10990: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Y.62d8c17731dd2e172426.svg"
   },
-  10855: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/B.d05958bfa88a1162b47a.svg"
+  10998: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/A.958a6de9474f8d0c9caf.svg"
   },
-  10858: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Down.db68fb3980768eb54671.svg"
+  11002: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/B.d05958bfa88a1162b47a.svg"
   },
-  10864: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
+  11008: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Down.db68fb3980768eb54671.svg"
   },
-  10868: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
+  11015: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Home.4f2ce08049843c0d68cc.svg"
   },
-  10873: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
+  11021: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LB.37a3c5128c958ec2a0c2.svg"
   },
-  10876: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LT.5412ae5222c69f8c833f.svg"
+  11024: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LS.15b0cc5bf3f2fe7bbd8b.svg"
   },
-  10879: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Left.4457b2895ce94a5df32e.svg"
+  11029: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LT.5412ae5222c69f8c833f.svg"
   },
-  10886: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  11035: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Left.4457b2895ce94a5df32e.svg"
   },
-  10895: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
+  11037: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  10904: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RB.c96c4aa2590209e930c7.svg"
+  11043: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Menu.1e8427f8133c9d456c53.svg"
   },
-  10913: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RS.8d70d147cf1ab136e845.svg"
+  11048: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RB.c96c4aa2590209e930c7.svg"
   },
-  10922: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RT.1e4691bb5a7c049693df.svg"
+  11054: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RS.8d70d147cf1ab136e845.svg"
   },
-  10929: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Right.a1e101413040c540b879.svg"
+  11057: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RT.1e4691bb5a7c049693df.svg"
   },
-  10934: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  11060: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Right.a1e101413040c540b879.svg"
   },
-  10938: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Up.7544a65ad4f611a55775.svg"
+  11062: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  10945: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/View.003cae39de89cae0b9d8.svg"
+  11064: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Up.7544a65ad4f611a55775.svg"
   },
-  10950: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
+  11066: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/View.003cae39de89cae0b9d8.svg"
   },
-  10955: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Y.428d3e70775877892f82.svg"
+  11073: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/X.d88b6e62dd8fb4bda32a.svg"
   },
-  10962: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  11079: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Y.428d3e70775877892f82.svg"
   },
-  10964: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/B.926fb88933484dfbde14.svg"
+  11084: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  10969: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  11091: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  10975: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
+  11094: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  10977: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LB.f283d355d22fc107d6d6.svg"
+  11102: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Home.ea8b009cfa9562aa644e.svg"
   },
-  10980: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  11106: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LB.f283d355d22fc107d6d6.svg"
   },
-  10988: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LT.13e66c122e7ee04bb876.svg"
+  11109: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  10996: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Left.c380211d278e5ad37395.svg"
+  11114: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LT.13e66c122e7ee04bb876.svg"
   },
-  11005: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  11121: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  11007: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
+  11129: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  11013: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
+  11137: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Menu.90fc4e918900eb5062a0.svg"
   },
-  11018: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  11143: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RB.918a7f16dc054d96b6f3.svg"
   },
-  11021: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RT.a0523211130959598bed.svg"
+  11145: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  11024: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  11149: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RT.a0523211130959598bed.svg"
   },
-  11026: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  11151: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  11029: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Up.0c878a914746e22612b1.svg"
+  11159: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  11033: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/View.0bc952e292c28c3baac2.svg"
+  11165: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  11036: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/X.62d8c17731dd2e172426.svg"
+  11169: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/View.0bc952e292c28c3baac2.svg"
   },
-  11043: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  11177: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/X.62d8c17731dd2e172426.svg"
   },
-  11046: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/A.9f5ec099f78f84e44427.svg"
+  11183: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   },
-  11054: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/B.926fb88933484dfbde14.svg"
+  11189: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/A.9f5ec099f78f84e44427.svg"
   },
-  11062: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Down.b1852f687e6dd088dc83.svg"
+  11197: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/B.926fb88933484dfbde14.svg"
   },
-  11065: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Home.8898f76b20962fe52ab7.svg"
+  11204: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Down.b1852f687e6dd088dc83.svg"
   },
-  11074: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
+  11213: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Home.8898f76b20962fe52ab7.svg"
   },
-  11081: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
+  11217: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LB.689ba3703ae248f2e4cc.svg"
   },
-  11087: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LT.9c2d10d335ab5c590525.svg"
+  11219: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LS.30b6b373c0d6b7ee1753.svg"
   },
-  11090: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Left.c380211d278e5ad37395.svg"
+  11228: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LT.9c2d10d335ab5c590525.svg"
   },
-  11093: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
+  11232: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Left.c380211d278e5ad37395.svg"
   },
-  11101: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Menu.9e485791ea97009871ca.svg"
+  11234: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/LeftStick.572ef7fe851cd5c7c48d.svg"
   },
-  11104: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
+  11242: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Menu.9e485791ea97009871ca.svg"
   },
-  11111: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RS.faed29b08b9895ac7291.svg"
+  11251: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RB.7ee5ce48dd551f993f80.svg"
   },
-  11115: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
+  11258: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RS.faed29b08b9895ac7291.svg"
   },
-  11120: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Right.01eea634de7e4fea174f.svg"
+  11263: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RT.903ecadc55a9e9e00f07.svg"
   },
-  11126: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
+  11267: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Right.01eea634de7e4fea174f.svg"
   },
-  11134: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Up.0c878a914746e22612b1.svg"
+  11269: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/RightStick.8c455f35f82d8f40b0dc.svg"
   },
-  11139: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
+  11275: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Up.0c878a914746e22612b1.svg"
   },
-  11141: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/X.62d8c17731dd2e172426.svg"
+  11279: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/View.3c5eeb34f0413bde4a65.svg"
   },
-  11144: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/Y.c9377519af94e6dce1d7.svg"
+  11286: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/X.62d8c17731dd2e172426.svg"
+  },
+  11294: (xx, Ex, Hx) => {
+    xx.exports = Hx.p + "static/media/Y.c9377519af94e6dce1d7.svg"
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

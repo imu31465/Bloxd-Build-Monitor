@@ -1,25 +1,25 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  6874: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Ef,
-      d: () => af,
-      f: () => zf,
-      g: () => nf,
-      i: () => uf,
-      l: () => Xf
+  7055: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => ox,
+      f: () => fx,
+      g: () => hx,
+      h: () => Bx,
+      l: () => Px,
+      m: () => Zx
     });
-    var bf = If(1628),
-      ef = If(6878);
-    const Lf = "skyblock_hub";
+    var Kx = Hx(1646),
+      rx = Hx(7062);
+    const vx = "skyblock_hub";
 
-    function nf() {
-      var ff;
-      const tf = (0, bf.c)();
-      return tf.gameNameWithVariation !== Lf || null === tf.websocketUrl ? null : `${tf.websocketUrl} ${null!==(ff=tf.lobbyName)&&void 0!==ff?ff:""}`
+    function Bx() {
+      var xx;
+      const Ex = (0, Kx.c)();
+      return Ex.gameNameWithVariation !== vx || null === Ex.websocketUrl ? null : `${Ex.websocketUrl} ${null!==(xx=Ex.lobbyName)&&void 0!==xx?xx:""}`
     }
-    const Ef = new Map([
+    const ox = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      af = "other",
-      df = new Map;
-    let sf = null,
-      Df = new Map;
+      fx = "other",
+      cx = new Map;
+    let Tx = null,
+      px = new Map;
 
-    function zf() {
-      df.clear(), sf = null
+    function hx() {
+      cx.clear(), Tx = null
     }
 
-    function uf(ff, tf, If, bf) {
-      var Lf, zf;
-      const uf = nf();
-      if (null === uf) return;
-      uf !== sf && (df.clear(), sf = uf);
-      const Xf = (0, ef.o)(ff, {}),
-        of = "string" === typeof Xf.opts ? Xf.opts : null,
-        Cf = "string" === typeof Xf.top ? Xf.top : null,
-        wf = JSON.stringify(null !== (Lf = Xf.around) && void 0 !== Lf ? Lf : null),
-        Uf = function(ff) {
-          var tf;
-          const If = null === (tf = (0, ef.o)(ff, null)) || void 0 === tf ? void 0 : tf.leaderboard;
-          return "string" === typeof If ? If : ""
-        }(of),
-        Jf = null !== (zf = Ef.get(Uf)) && void 0 !== zf ? zf : af;
-      let rf = Df.get(Jf);
-      void 0 === rf && (rf = {
+    function Px(xx, Ex, Hx, Kx) {
+      var vx, hx;
+      const Px = Bx();
+      if (null === Px) return;
+      Px !== Tx && (cx.clear(), Tx = Px);
+      const Zx = (0, rx.g)(xx, {}),
+        jx = "string" === typeof Zx.opts ? Zx.opts : null,
+        Yx = "string" === typeof Zx.top ? Zx.top : null,
+        Sx = JSON.stringify(null !== (vx = Zx.around) && void 0 !== vx ? vx : null),
+        dx = function(xx) {
+          var Ex;
+          const Hx = null === (Ex = (0, rx.g)(xx, null)) || void 0 === Ex ? void 0 : Ex.leaderboard;
+          return "string" === typeof Hx ? Hx : ""
+        }(jx),
+        Gx = null !== (hx = ox.get(dx)) && void 0 !== hx ? hx : fx;
+      let ux = px.get(Gx);
+      void 0 === ux && (ux = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,253 +61,253 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, Df.set(Jf, rf)), rf.rasters++, rf.pixels += tf * If, rf.ms += bf;
-      const Tf = df.get(Uf);
-      void 0 === Tf ? rf.first++ : Tf.text === ff ? rf.same++ : Tf.top !== Cf ? rf.top++ : Tf.around !== wf ? rf.around++ : rf.opts++, df.set(Uf, {
-        text: ff,
-        top: Cf,
-        around: wf
+      }, px.set(Gx, ux)), ux.rasters++, ux.pixels += Ex * Hx, ux.ms += Kx;
+      const ax = cx.get(dx);
+      void 0 === ax ? ux.first++ : ax.text === xx ? ux.same++ : ax.top !== Yx ? ux.top++ : ax.around !== Sx ? ux.around++ : ux.opts++, cx.set(dx, {
+        text: xx,
+        top: Yx,
+        around: Sx
       })
     }
 
-    function Xf() {
-      const ff = Df;
-      return Df = new Map, ff
+    function Zx() {
+      const xx = px;
+      return px = new Map, xx
     }
   },
-  6878: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => of,
-      h: () => Xf,
-      k: () => zf,
-      o: () => sf,
-      q: () => Df
+  7062: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => jx,
+      d: () => Zx,
+      f: () => hx,
+      g: () => Tx,
+      h: () => px
     });
-    var bf = If(3658),
-      ef = If(452);
-    const Lf = 1024,
-      nf = 1536,
-      Ef = 2 * bf.l + 1,
-      af = new Intl.NumberFormat("en", {
+    var Kx = Hx(3722),
+      rx = Hx(468);
+    const vx = 1024,
+      Bx = 1536,
+      ox = 2 * Kx.l + 1,
+      fx = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      df = 1.5;
+      cx = 1.5;
 
-    function sf(ff, tf, If) {
-      if ("string" !== typeof ff) return tf;
+    function Tx(xx, Ex, Hx) {
+      if ("string" !== typeof xx) return Ex;
       try {
-        const If = JSON.parse(ff);
-        return If && "object" === typeof If ? If : tf
-      } catch (bf) {
-        return void 0 !== If && console.error(`Couldn't parse ${If}`, bf), tf
+        const Hx = JSON.parse(xx);
+        return Hx && "object" === typeof Hx ? Hx : Ex
+      } catch (Kx) {
+        return void 0 !== Hx && console.error(`Couldn't parse ${Hx}`, Kx), Ex
       }
     }
 
-    function Df(ff) {
-      return sf(ff, null, "a leaderboard's rows")
+    function px(xx) {
+      return Tx(xx, null, "a leaderboard's rows")
     }
 
-    function zf(ff, tf) {
-      var If, bf;
-      return null !== tf && void 0 !== tf ? tf : {
-        status: null !== (If = ff.status) && void 0 !== If ? If : "loading",
-        entries: null !== (bf = ff.entries) && void 0 !== bf ? bf : []
+    function hx(xx, Ex) {
+      var Hx, Kx;
+      return null !== Ex && void 0 !== Ex ? Ex : {
+        status: null !== (Hx = xx.status) && void 0 !== Hx ? Hx : "loading",
+        entries: null !== (Kx = xx.entries) && void 0 !== Kx ? Kx : []
       }
     }
 
-    function uf(ff, tf) {
-      return "number" === typeof ff && Number.isFinite(ff) && ff > 0 ? ff : tf
+    function Px(xx, Ex) {
+      return "number" === typeof xx && Number.isFinite(xx) && xx > 0 ? xx : Ex
     }
 
-    function Xf(ff, tf) {
-      const If = uf(ff.size, 1);
-      let bf = uf(ff.width, uf(2.5 * If, 2.5)),
-        ef = uf(ff.height, uf(3.75 * If, 3.75));
-      Number.isFinite(Lf * ef / bf) && Number.isFinite(nf * bf / ef) || (bf = 2.5, ef = 3.75);
-      const Ef = ef / bf,
-        af = Math.max(1, Math.min(Lf, tf / Ef));
+    function Zx(xx, Ex) {
+      const Hx = Px(xx.size, 1);
+      let Kx = Px(xx.width, Px(2.5 * Hx, 2.5)),
+        rx = Px(xx.height, Px(3.75 * Hx, 3.75));
+      Number.isFinite(vx * rx / Kx) && Number.isFinite(Bx * Kx / rx) || (Kx = 2.5, rx = 3.75);
+      const ox = rx / Kx,
+        fx = Math.max(1, Math.min(vx, Ex / ox));
       return {
-        width: bf,
-        height: ef,
-        layoutWidth: Math.max(Lf, nf / Ef),
-        layoutHeight: Math.max(nf, Lf * Ef),
-        pixelWidth: Math.round(af),
-        pixelHeight: Math.round(Math.max(1, Math.min(tf, af * Ef)))
+        width: Kx,
+        height: rx,
+        layoutWidth: Math.max(vx, Bx / ox),
+        layoutHeight: Math.max(Bx, vx * ox),
+        pixelWidth: Math.round(fx),
+        pixelHeight: Math.round(Math.max(1, Math.min(Ex, fx * ox)))
       }
     }
 
-    function of(ff, tf, If, nf, sf, Df) {
-      ff.setTransform(1, 0, 0, 1, 0, 0), ff.fillStyle = ef.z.defaultNameTagBackground, ff.fillRect(0, 0, tf, If), ff.scale(tf / nf.layoutWidth, If / nf.layoutHeight), ff.translate((nf.layoutWidth - Lf) / 2, 0),
-        function(ff, tf, If, Lf) {
-          var nf, sf, Df, zf;
+    function jx(xx, Ex, Hx, Bx, Tx, px) {
+      xx.setTransform(1, 0, 0, 1, 0, 0), xx.fillStyle = rx.A.defaultNameTagBackground, xx.fillRect(0, 0, Ex, Hx), xx.scale(Ex / Bx.layoutWidth, Hx / Bx.layoutHeight), xx.translate((Bx.layoutWidth - vx) / 2, 0),
+        function(xx, Ex, Hx, vx) {
+          var Bx, Tx, px, hx;
           const {
-            top: uf,
-            around: Xf,
-            showPlayerText: of,
-            localPlayerDbId: Uf
-          } = If, {
-            whiteUiText: Jf,
-            grayUiText: rf,
-            yellowUiText: Tf
-          } = ef.z;
-          ff.textBaseline = "middle";
-          const Of = function(tf, If, bf, ef, Lf, nf) {
-              let Ef = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ff.font = `bold ${ef}px 'Jetbrains Mono', monospace`, ff.fillStyle = Lf, ff.textAlign = Ef;
-              let af = tf.replace(/[\r\n\t]/g, " ");
-              if (ff.measureText(af).width > nf) {
-                for (; af.length > 0 && ff.measureText(`${af}\u2026`).width > nf;) af = af.slice(0, -1);
-                af += "\u2026"
+            top: Px,
+            around: Zx,
+            showPlayerText: jx,
+            localPlayerDbId: dx
+          } = Hx, {
+            whiteUiText: Gx,
+            grayUiText: ux,
+            yellowUiText: ax
+          } = rx.A;
+          xx.textBaseline = "middle";
+          const Rx = function(Ex, Hx, Kx, rx, vx, Bx) {
+              let ox = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              xx.font = `bold ${rx}px 'Jetbrains Mono', monospace`, xx.fillStyle = vx, xx.textAlign = ox;
+              let fx = Ex.replace(/[\r\n\t]/g, " ");
+              if (xx.measureText(fx).width > Bx) {
+                for (; fx.length > 0 && xx.measureText(`${fx}\u2026`).width > Bx;) fx = fx.slice(0, -1);
+                fx += "\u2026"
               }
-              ff.fillText(af, If, bf)
+              xx.fillText(fx, Hx, Kx)
             },
-            kf = tf => {
-              ff.fillStyle = Jf, ff.globalAlpha = .15, ff.fillRect(24, tf, 976, 2), ff.globalAlpha = 1
+            tx = Ex => {
+              xx.fillStyle = Gx, xx.globalAlpha = .15, xx.fillRect(24, Ex, 976, 2), xx.globalAlpha = 1
             },
-            Kf = null === Uf ? null : (0, ef.rc)(Uf),
-            lf = ff => null !== Kf && ff.playerHash === Kf,
-            Bf = Cf(uf.entries, bf.o),
-            Qf = "ready" === uf.status && Bf.length > 0,
-            Yf = null === Xf ? [] : Cf(Xf.entries, Ef),
-            Af = Bf.some(lf),
-            Sf = null === Xf ? null : function(ff) {
-              const tf = ff;
-              if (!tf || !Number.isFinite(tf.rank) || !Number.isFinite(tf.tied) || !Number.isFinite(tf.total)) return null;
-              return tf
-            }(Xf.standing),
-            Vf = Yf.find(lf),
-            jf = Bf.find(lf),
-            Rf = null === Sf || void 0 === Vf ? null : {
-              value: Vf.value,
-              rank: Sf.rank
+            Ax = null === dx ? null : (0, rx.wc)(dx),
+            bx = xx => null !== Ax && xx.playerHash === Ax,
+            Qx = Yx(Px.entries, Kx.o),
+            nx = "ready" === Px.status && Qx.length > 0,
+            wx = null === Zx ? [] : Yx(Zx.entries, ox),
+            Dx = Qx.some(bx),
+            Fx = null === Zx ? null : function(xx) {
+              const Ex = xx;
+              if (!Ex || !Number.isFinite(Ex.rank) || !Number.isFinite(Ex.tied) || !Number.isFinite(Ex.total)) return null;
+              return Ex
+            }(Zx.standing),
+            Xx = wx.find(bx),
+            qx = Qx.find(bx),
+            gx = null === Fx || void 0 === Xx ? null : {
+              value: Xx.value,
+              rank: Fx.rank
             },
-            Pf = wf(Bf, void 0 === jf || jf.value === (null === Rf || void 0 === Rf ? void 0 : Rf.value) ? Rf : null),
-            yf = wf(Yf, Rf),
-            mf = (ff, tf) => {
-              const If = ff.findIndex(lf);
-              return If >= 0 ? tf[If] : null
+            Vx = Sx(Qx, void 0 === qx || qx.value === (null === gx || void 0 === gx ? void 0 : gx.value) ? gx : null),
+            Ix = Sx(wx, gx),
+            lx = (xx, Ex) => {
+              const Hx = xx.findIndex(bx);
+              return Hx >= 0 ? Ex[Hx] : null
             },
-            hf = null !== (nf = null !== (sf = null === Sf || void 0 === Sf ? void 0 : Sf.rank) && void 0 !== sf ? sf : mf(Yf, yf)) && void 0 !== nf ? nf : mf(Bf, Pf);
-          ff.font = "bold 34px 'Jetbrains Mono', monospace";
-          const vf = [...Qf ? Pf : [], ...Af ? [] : yf],
-            Nf = Math.min(280, Math.max(0, ...vf.map((tf => ff.measureText(af.format(tf)).width)))),
-            Gf = Nf <= 80,
-            Zf = Gf ? 80 : 32 + Nf,
-            xf = Gf ? 148 : Zf + 28,
-            Mf = 660 - xf;
-          Of(`TOP ${bf.o}  /  ALL TIME`, 24, 52, 28, rf, 976), Of(of ? String(null !== (Df = tf.title) && void 0 !== Df ? Df : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Jf, 976), Of("RANK", 32, 174, 28, rf, xf - 40), Of("PLAYER", xf, 174, 28, rf, Mf), Of(of ? String(null !== (zf = tf.scoreLabel) && void 0 !== zf ? zf : "Score").slice(0, 24) : "Score", 992, 174, 28, rf, 304, "right"), kf(202);
-          const Wf = (Lf - 232) / (bf.o + df + Ef),
-            qf = 208 + bf.o * Wf,
-            gf = qf + df * Wf,
-            pf = (tf, If, bf, ef) => {
-              const Lf = lf(tf);
-              ff.fillStyle = Lf ? Tf : Jf, ff.globalAlpha = Lf ? .15 : ef ? .035 : 0, ff.fillRect(24, bf - Wf / 2 + 1, 976, Wf - 2), ff.globalAlpha = 1;
-              const nf = Lf ? Tf : Jf;
-              Of(af.format(If), Zf, bf, 34, nf, Gf ? 80 : Nf, Gf ? "center" : "right"), Of(of ? String(tf.name).slice(0, 64) : "Player", xf, bf, 34, nf, Mf);
-              const Ef = af.format(tf.value);
-              Of(ff.measureText(Ef).width > 304 ? tf.value.toExponential(6) : Ef, 992, bf, 34, nf, 304, "right")
+            yx = null !== (Bx = null !== (Tx = null === Fx || void 0 === Fx ? void 0 : Fx.rank) && void 0 !== Tx ? Tx : lx(wx, Ix)) && void 0 !== Bx ? Bx : lx(Qx, Vx);
+          xx.font = "bold 34px 'Jetbrains Mono', monospace";
+          const Ux = [...nx ? Vx : [], ...Dx ? [] : Ix],
+            kx = Math.min(280, Math.max(0, ...Ux.map((Ex => xx.measureText(fx.format(Ex)).width)))),
+            Mx = kx <= 80,
+            Jx = Mx ? 80 : 32 + kx,
+            ex = Mx ? 148 : Jx + 28,
+            mx = 660 - ex;
+          Rx(`TOP ${Kx.o}  /  ALL TIME`, 24, 52, 28, ux, 976), Rx(jx ? String(null !== (px = Ex.title) && void 0 !== px ? px : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, Gx, 976), Rx("RANK", 32, 174, 28, ux, ex - 40), Rx("PLAYER", ex, 174, 28, ux, mx), Rx(jx ? String(null !== (hx = Ex.scoreLabel) && void 0 !== hx ? hx : "Score").slice(0, 24) : "Score", 992, 174, 28, ux, 304, "right"), tx(202);
+          const Lx = (vx - 232) / (Kx.o + cx + ox),
+            Ox = 208 + Kx.o * Lx,
+            Wx = Ox + cx * Lx,
+            ix = (Ex, Hx, Kx, rx) => {
+              const vx = bx(Ex);
+              xx.fillStyle = vx ? ax : Gx, xx.globalAlpha = vx ? .15 : rx ? .035 : 0, xx.fillRect(24, Kx - Lx / 2 + 1, 976, Lx - 2), xx.globalAlpha = 1;
+              const Bx = vx ? ax : Gx;
+              Rx(fx.format(Hx), Jx, Kx, 34, Bx, Mx ? 80 : kx, Mx ? "center" : "right"), Rx(jx ? String(Ex.name).slice(0, 64) : "Player", ex, Kx, 34, Bx, mx);
+              const ox = fx.format(Ex.value);
+              Rx(xx.measureText(ox).width > 304 ? Ex.value.toExponential(6) : ox, 992, Kx, 34, Bx, 304, "right")
             };
-          if (Qf)
-            for (const [bf, ef] of Bf.entries()) pf(ef, Pf[bf], 208 + (bf + .5) * Wf, bf % 2 === 0);
+          if (nx)
+            for (const [Kx, rx] of Qx.entries()) ix(rx, Vx[Kx], 208 + (Kx + .5) * Lx, Kx % 2 === 0);
           else {
-            const ff = "error" === uf.status,
-              tf = ff ? "Couldn't load leaderboard" : "ready" === uf.status ? "No scores yet" : "Loading leaderboard\u2026",
-              If = ff ? "Trying again shortly" : "ready" === uf.status ? "Be the first on the board!" : "Fetching the top players",
-              bf = (208 + qf) / 2;
-            Of(tf, 512, bf - 28, 40, ff ? ef.z.redUiText : Jf, 960, "center"), Of(If, 512, bf + 27, 30, rf, 960, "center")
+            const xx = "error" === Px.status,
+              Ex = xx ? "Couldn't load leaderboard" : "ready" === Px.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Hx = xx ? "Trying again shortly" : "ready" === Px.status ? "Be the first on the board!" : "Fetching the top players",
+              Kx = (208 + Ox) / 2;
+            Rx(Ex, 512, Kx - 28, 40, xx ? rx.A.redUiText : Gx, 960, "center"), Rx(Hx, 512, Kx + 27, 30, ux, 960, "center")
           }
-          const Ff = qf + df * Wf / 2;
-          if (null === hf) kf(Ff);
+          const zx = Ox + cx * Lx / 2;
+          if (null === yx) tx(zx);
           else {
-            const tf = null === Sf ? 0 : Sf.tied - 1,
-              If = `YOUR RANK #${af.format(hf)}${null===Sf?"":` of ${af.format(Sf.total)}`}`;
-            ff.font = "bold 36px 'Jetbrains Mono', monospace";
-            const bf = Math.max(20, Math.min(36, Math.floor(34560 / ff.measureText(If).width)));
-            Of(If, 512, Ff - (tf > 0 ? 15 : 0), bf, Tf, 960, "center"), tf > 0 && Of(`Tied with ${af.format(tf)} other${1===tf?"":"s"}`, 512, Ff + 24, 24, rf, 960, "center")
+            const Ex = null === Fx ? 0 : Fx.tied - 1,
+              Hx = `YOUR RANK #${fx.format(yx)}${null===Fx?"":` of ${fx.format(Fx.total)}`}`;
+            xx.font = "bold 36px 'Jetbrains Mono', monospace";
+            const Kx = Math.max(20, Math.min(36, Math.floor(34560 / xx.measureText(Hx).width)));
+            Rx(Hx, 512, zx - (Ex > 0 ? 15 : 0), Kx, ax, 960, "center"), Ex > 0 && Rx(`Tied with ${fx.format(Ex)} other${1===Ex?"":"s"}`, 512, zx + 24, 24, ux, 960, "center")
           }
-          if (null === Xf) return;
-          const Hf = gf + Ef * Wf / 2;
-          if (Af) Of(`You're in the top ${bf.o}!`, 512, Hf, 40, Tf, 960, "center");
-          else if (0 === Yf.length) Of("You're not on this board yet", 512, Hf, 34, rf, 960, "center");
+          if (null === Zx) return;
+          const Nx = Wx + ox * Lx / 2;
+          if (Dx) Rx(`You're in the top ${Kx.o}!`, 512, Nx, 40, ax, 960, "center");
+          else if (0 === wx.length) Rx("You're not on this board yet", 512, Nx, 34, ux, 960, "center");
           else
-            for (const [bf, ef] of Yf.entries()) pf(ef, yf[bf], gf + (bf + .5) * Wf, bf % 2 === 0)
-        }(ff, sf, Df, nf.layoutHeight)
+            for (const [Kx, rx] of wx.entries()) ix(rx, Ix[Kx], Wx + (Kx + .5) * Lx, Kx % 2 === 0)
+        }(xx, Tx, px, Bx.layoutHeight)
     }
 
-    function Cf(ff, tf) {
-      return Array.isArray(ff) ? ff.slice(0, tf).filter((ff => ff && Number.isFinite(ff.rank) && Number.isFinite(ff.value))) : []
+    function Yx(xx, Ex) {
+      return Array.isArray(xx) ? xx.slice(0, Ex).filter((xx => xx && Number.isFinite(xx.rank) && Number.isFinite(xx.value))) : []
     }
 
-    function wf(ff, tf) {
-      const If = [];
-      let bf = !1;
-      return ff.forEach(((ef, Lf) => {
-        if (null !== tf && ef.value === tf.value) return void If.push(tf.rank);
-        const nf = Lf > 0 && ef.value === ff[Lf - 1].value;
-        nf || (bf = 0 === Lf && 1 !== ef.rank), If.push(nf && !bf ? If[Lf - 1] : ef.rank)
-      })), If
+    function Sx(xx, Ex) {
+      const Hx = [];
+      let Kx = !1;
+      return xx.forEach(((rx, vx) => {
+        if (null !== Ex && rx.value === Ex.value) return void Hx.push(Ex.rank);
+        const Bx = vx > 0 && rx.value === xx[vx - 1].value;
+        Bx || (Kx = 0 === vx && 1 !== rx.rank), Hx.push(Bx && !Kx ? Hx[vx - 1] : rx.rank)
+      })), Hx
     }
   },
-  39622: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => bf
+  39806: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Kx
     });
-    const bf = {
+    const Kx = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  39625: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Ff,
-      d: () => hf,
-      h: () => Gf
+  39810: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => zx,
+      i: () => yx,
+      k: () => Mx
     });
-    var bf = If(39695),
-      ef = If(6874),
-      Lf = If(2847),
-      nf = If(39628);
-    const Ef = 32;
+    var Kx = Hx(39890),
+      rx = Hx(7055),
+      vx = Hx(2888),
+      Bx = Hx(39819);
+    const ox = 32;
 
-    function af(ff) {
-      return Array.from(ff).length
+    function fx(xx) {
+      return Array.from(xx).length
     }
 
-    function df(ff) {
-      const tf = [""];
-      let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        bf = "";
-      const ef = () => {
-        tf.push(""), If = 0, bf = ""
+    function cx(xx) {
+      const Ex = [""];
+      let Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        Kx = "";
+      const rx = () => {
+        Ex.push(""), Hx = 0, Kx = ""
       };
-      for (const Lf of ff.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(Lf)) ef();
-        else if (/^\s+$/.test(Lf)) bf += Lf;
-      else if (Lf.length > 0) {
-        const ff = Array.from(Lf);
-        If > 0 && If + bf.length + ff.length > Ef && ef(), tf[tf.length - 1] += bf, If += bf.length, bf = "";
-        for (const bf of ff) If >= Ef && ef(), tf[tf.length - 1] += bf, If++
+      for (const vx of xx.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(vx)) rx();
+        else if (/^\s+$/.test(vx)) Kx += vx;
+      else if (vx.length > 0) {
+        const xx = Array.from(vx);
+        Hx > 0 && Hx + Kx.length + xx.length > ox && rx(), Ex[Ex.length - 1] += Kx, Hx += Kx.length, Kx = "";
+        for (const Kx of xx) Hx >= ox && rx(), Ex[Ex.length - 1] += Kx, Hx++
       }
-      return tf[tf.length - 1] += bf, tf
+      return Ex[Ex.length - 1] += Kx, Ex
     }
-    var sf = If(39634);
+    var Tx = Hx(39822);
 
-    function Df(ff, tf, If) {
-      const bf = "object" === typeof ff && null !== ff ? ff : {},
-        ef = function(ff, tf, If) {
-          if (!Array.isArray(ff) || 0 === ff.length) return [];
-          const bf = [{
+    function px(xx, Ex, Hx) {
+      const Kx = "object" === typeof xx && null !== xx ? xx : {},
+        rx = function(xx, Ex, Hx) {
+          if (!Array.isArray(xx) || 0 === xx.length) return [];
+          const Kx = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const Lf of (0, sf.l)(ff, sf.d.DEFAULT_FONT_SIZE, If)) {
-            if ("text" !== Lf.kind) {
-              bf[bf.length - 1].items.push({
-                content: Lf,
+          for (const vx of (0, Tx.d)(xx, Tx.b.DEFAULT_FONT_SIZE, Hx)) {
+            if ("text" !== vx.kind) {
+              Kx[Kx.length - 1].items.push({
+                content: vx,
                 chars: 1,
                 size: {
                   x: 0,
@@ -316,20 +316,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === Lf.text.length) continue;
-            const ff = bf[bf.length - 1].items.reduce(((ff, tf) => ff + ("text" === tf.content.kind ? af(tf.content.text) : tf.chars)), 0);
-            df(Lf.text, ff).forEach(((ff, tf) => {
-              tf > 0 && bf.push({
+            if (0 === vx.text.length) continue;
+            const xx = Kx[Kx.length - 1].items.reduce(((xx, Ex) => xx + ("text" === Ex.content.kind ? fx(Ex.content.text) : Ex.chars)), 0);
+            cx(vx.text, xx).forEach(((xx, Ex) => {
+              Ex > 0 && Kx.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), ff.length > 0 && bf[bf.length - 1].items.push({
+              }), xx.length > 0 && Kx[Kx.length - 1].items.push({
                 content: {
-                  ...Lf,
-                  text: ff
+                  ...vx,
+                  text: xx
                 },
-                chars: ff.length,
+                chars: xx.length,
                 size: {
                   x: 0,
                   width: 0
@@ -337,64 +337,64 @@ export const modules = {
               })
             }))
           }
-          let ef = sf.d.VERTICAL_PADDING / 2;
-          for (const Lf of bf) {
-            if (0 === Lf.items.length) continue;
+          let rx = Tx.b.VERTICAL_PADDING / 2;
+          for (const vx of Kx) {
+            if (0 === vx.items.length) continue;
             const {
-              width: ff,
-              height: bf,
-              sizes: nf
-            } = (0, sf.h)(Lf.items.map((ff => ff.content)), tf, If);
-            Lf.items.forEach(((ff, tf) => {
-              ff.size = nf[tf]
-            })), Lf.width = ff, Lf.height = bf, Lf.y = ef, ef += bf + sf.d.LINE_SPACING
+              width: xx,
+              height: Kx,
+              sizes: Bx
+            } = (0, Tx.c)(vx.items.map((xx => xx.content)), Ex, Hx);
+            vx.items.forEach(((xx, Ex) => {
+              xx.size = Bx[Ex]
+            })), vx.width = xx, vx.height = Kx, vx.y = rx, rx += Kx + Tx.b.LINE_SPACING
           }
-          return bf
-        }(bf.content, tf, If);
-      let Lf = 0,
-        nf = sf.d.VERTICAL_PADDING,
-        Ef = 0;
-      for (const af of ef) {
-        Lf = Math.max(Lf, af.width + 2 * sf.d.HORIZONTAL_PADDING), nf += af.height + sf.d.LINE_SPACING;
-        for (const ff of af.items) Ef += ff.chars
+          return Kx
+        }(Kx.content, Ex, Hx);
+      let vx = 0,
+        Bx = Tx.b.VERTICAL_PADDING,
+        ox = 0;
+      for (const fx of rx) {
+        vx = Math.max(vx, fx.width + 2 * Tx.b.HORIZONTAL_PADDING), Bx += fx.height + Tx.b.LINE_SPACING;
+        for (const xx of fx.items) ox += xx.chars
       }
-      const Df = "string" === typeof bf.backgroundColor ? bf.backgroundColor : "#22283b";
+      const px = "string" === typeof Kx.backgroundColor ? Kx.backgroundColor : "#22283b";
       return {
-        width: Lf,
-        height: nf,
-        chars: Ef,
-        draw: (ff, tf) => {
-          const bf = [];
-          if (ff.fillStyle = Df, ff.fillRect(0, 0, Lf, nf), null === tf)
-            for (const Lf of ef) Lf.items.length > 0 && (0, sf.s)(Lf.items.map((ff => ff.content)), 0, Lf.y, Lf.height, ff, If, bf);
+        width: vx,
+        height: Bx,
+        chars: ox,
+        draw: (xx, Ex) => {
+          const Kx = [];
+          if (xx.fillStyle = px, xx.fillRect(0, 0, vx, Bx), null === Ex)
+            for (const vx of rx) vx.items.length > 0 && (0, Tx.m)(vx.items.map((xx => xx.content)), 0, vx.y, vx.height, xx, Hx, Kx);
           else {
-            let Lf = 0;
-            for (const nf of ef)
-              for (const ef of nf.items) {
-                if (Lf >= tf) break;
-                const Ef = "text" === ef.content.kind ? {
-                  ...ef.content,
-                  text: ef.content.text.substring(0, tf - Lf)
-                } : ef.content;
-                (0, sf.q)(Ef, ef.size.x, nf.y, nf.height, ff, If, bf, ef.size.width), Lf += ef.chars
+            let vx = 0;
+            for (const Bx of rx)
+              for (const rx of Bx.items) {
+                if (vx >= Ex) break;
+                const ox = "text" === rx.content.kind ? {
+                  ...rx.content,
+                  text: rx.content.text.substring(0, Ex - vx)
+                } : rx.content;
+                (0, Tx.j)(ox, rx.size.x, Bx.y, Bx.height, xx, Hx, Kx, rx.size.width), vx += rx.chars
               }
-          }(0, sf.n)(bf, ff)
+          }(0, Tx.g)(Kx, xx)
         }
       }
     }
-    var zf = If(39646),
-      uf = If(429);
+    var hx = Hx(39830),
+      Px = Hx(444);
 
-    function Xf(ff) {
-      const tf = /(\d*\.?\d+)px/.exec(ff);
-      return tf ? Number(tf[1]) : null
+    function Zx(xx) {
+      const Ex = /(\d*\.?\d+)px/.exec(xx);
+      return Ex ? Number(Ex[1]) : null
     }
 
-    function of(ff) {
-      return ff.split(/[\s,]+/).pop()
+    function jx(xx) {
+      return xx.split(/[\s,]+/).pop()
     }
-    let Cf = !1;
-    const wf = {
+    let Yx = !1;
+    const Sx = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -405,365 +405,369 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(ff, tf, bf, ef, Lf, nf) {
-          if (Lf <= 0 || nf <= 0 || this.fontSize <= 0) return {
+        drawText: function(xx, Ex, Kx, rx, vx, Bx) {
+          if (vx <= 0 || Bx <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: Ef,
-            fontVariant: af,
-            fontWeight: df,
-            fontSize: sf,
-            font: Df
-          } = this, zf = [Ef, af, df, `${sf}px`, Df].filter(Boolean).join(" "), uf = [
-            [df, `${sf}px`, of(Df)].filter(Boolean).join(" "), `${sf}px sans-serif`
-          ], wf = ff.font, Uf = function(ff, tf, If) {
-            for (const bf of tf) {
-              ff.font = bf;
-              const tf = Xf(ff.font),
-                ef = of(bf);
-              if (null !== tf && Math.abs(tf - If) <= .5 && ff.font.toLowerCase().includes(ef.toLowerCase())) return bf
+            fontStyle: ox,
+            fontVariant: fx,
+            fontWeight: cx,
+            fontSize: Tx,
+            font: px
+          } = this, hx = [ox, fx, cx, `${Tx}px`, px].filter(Boolean).join(" "), Px = [
+            [cx, `${Tx}px`, jx(px)].filter(Boolean).join(" "), `${Tx}px sans-serif`
+          ], Sx = xx.font, dx = function(xx, Ex, Hx) {
+            for (const Kx of Ex) {
+              xx.font = Kx;
+              const Ex = Zx(xx.font),
+                rx = jx(Kx);
+              if (null !== Ex && Math.abs(Ex - Hx) <= .5 && xx.font.toLowerCase().includes(rx.toLowerCase())) return Kx
             }
             return null
-          }(ff, [zf, ...uf], sf);
-          Uf !== zf && function(ff, tf, bf) {
-            Cf || (Cf = !0, Promise.resolve().then((() => If(1494))).then((If => {
+          }(xx, [hx, ...Px], Tx);
+          dx !== hx && function(xx, Ex, Kx) {
+            Yx || (Yx = !0, Promise.resolve().then((() => Hx(1524))).then((Hx => {
               let {
-                mw: ef
-              } = If;
-              ef(new Error("A canvas didn't take canvasTxt's font"), {
-                font: ff,
-                ls: tf,
-                drawnWith: null !== bf && void 0 !== bf ? bf : "the kept font, scaled"
+                QG: rx
+              } = Hx;
+              rx(new Error("A canvas didn't take canvasTxt's font"), {
+                font: xx,
+                Ap: Ex,
+                drawnWith: null !== Kx && void 0 !== Kx ? Kx : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(zf, wf, Uf);
-          const Jf = Xf(ff.font);
-          if (null === Uf && null !== Jf && Jf > 0) {
-            const If = sf / Jf;
-            ff.save();
+          }(hx, Sx, dx);
+          const Gx = Zx(xx.font);
+          if (null === dx && null !== Gx && Gx > 0) {
+            const Hx = Tx / Gx;
+            xx.save();
             try {
-              return ff.scale(If, If), {
-                height: this.drawLines(ff, tf, bf / If, ef / If, Lf / If, nf / If, Jf).height * If
+              return xx.scale(Hx, Hx), {
+                height: this.drawLines(xx, Ex, Kx / Hx, rx / Hx, vx / Hx, Bx / Hx, Gx).height * Hx
               }
             } finally {
-              ff.restore()
+              xx.restore()
             }
           }
-          return this.drawLines(ff, tf, bf, ef, Lf, nf, sf)
+          return this.drawLines(xx, Ex, Kx, rx, vx, Bx, Tx)
         },
-        drawLines: function(ff, tf, If, bf, ef, Lf, nf) {
-          const Ef = If + ef,
-            af = bf + Lf;
-          let df, sf = bf + Lf / 2 + nf / 2;
-          "right" === this.align ? (df = Ef, ff.textAlign = "right") : "left" === this.align ? (df = If, ff.textAlign = "left") : (df = If + ef / 2, ff.textAlign = "center");
-          for (const uf of tf) {
-            ff.measureText(uf).width >= ef && (tf = tf.replace(uf, ""))
+        drawLines: function(xx, Ex, Hx, Kx, rx, vx, Bx) {
+          const ox = Hx + rx,
+            fx = Kx + vx;
+          let cx, Tx = Kx + vx / 2 + Bx / 2;
+          "right" === this.align ? (cx = ox, xx.textAlign = "right") : "left" === this.align ? (cx = Hx, xx.textAlign = "left") : (cx = Hx + rx / 2, xx.textAlign = "center");
+          for (const Px of Ex) {
+            xx.measureText(Px).width >= rx && (Ex = Ex.replace(Px, ""))
           }
-          tf = (0, uf.H)(tf);
-          const Df = [],
-            zf = tf.split("\n"),
-            Xf = this.justify ? ff.measureText("\u200a").width : 0;
-          zf.forEach((tf => {
-            let If = ff.measureText(tf).width;
-            if (If <= ef) Df.push(tf);
+          Ex = (0, Px.M)(Ex);
+          const px = [],
+            hx = Ex.split("\n"),
+            Zx = this.justify ? xx.measureText("\u200a").width : 0;
+          hx.forEach((Ex => {
+            let Hx = xx.measureText(Ex).width;
+            if (Hx <= rx) px.push(Ex);
             else {
-              let bf = tf;
-              const Lf = ef;
-              let nf, Ef, af;
-              for (If = ff.measureText(bf).width; If > Lf;) {
-                for (nf = 0, Ef = 0, af = ""; Ef < Lf;) nf++, af = bf.substr(0, nf), Ef = ff.measureText(af).width;
-                nf--, af = af.substr(0, nf);
-                const tf = nf;
-                if (" " !== bf.substr(nf, 1)) {
+              let Kx = Ex;
+              const vx = rx;
+              let Bx, ox, fx;
+              for (Hx = xx.measureText(Kx).width; Hx > vx;) {
+                for (Bx = 0, ox = 0, fx = ""; ox < vx;) Bx++, fx = Kx.substr(0, Bx), ox = xx.measureText(fx).width;
+                Bx--, fx = fx.substr(0, Bx);
+                const Ex = Bx;
+                if (" " !== Kx.substr(Bx, 1)) {
                   for (;
-                    " " !== bf.substr(nf, 1) && 0 !== nf;) nf--;
-                  0 === nf && (nf = tf), af = bf.substr(0, nf)
+                    " " !== Kx.substr(Bx, 1) && 0 !== Bx;) Bx--;
+                  0 === Bx && (Bx = Ex), fx = Kx.substr(0, Bx)
                 }
-                af = this.justify ? this.justifyLine(ff, af, Xf, "\u200a", ef) : af, bf = bf.substr(nf), If = ff.measureText(bf).width, Df.push(af)
+                fx = this.justify ? this.justifyLine(xx, fx, Zx, "\u200a", rx) : fx, Kx = Kx.substr(Bx), Hx = xx.measureText(Kx).width, px.push(fx)
               }
-              If > 0 && Df.push(bf)
+              Hx > 0 && px.push(Kx)
             }
           }));
-          const of = this.lineHeight ? this.lineHeight : this.getTextHeight(ff, tf), Cf = of * (Df.length - 1), wf = Cf / 2;
-          let Uf = bf;
-          "top" === this.vAlign ? sf = bf + nf : "bottom" === this.vAlign ? (sf = af - Cf, Uf = af) : (Uf = bf + Lf / 2, sf -= wf), Df.forEach((tf => {
-            tf = tf.trim(), ff.fillText(tf, df, sf), sf += of
-          })), this.debug && (ff.lineWidth = 3, ff.strokeStyle = "#00909e", ff.strokeRect(If, bf, ef, Lf), ff.lineWidth = 2, ff.strokeStyle = "#f6d743", ff.beginPath(), ff.moveTo(df, bf), ff.lineTo(df, af), ff.stroke(), ff.strokeStyle = "#ff6363", ff.beginPath(), ff.moveTo(If, Uf), ff.lineTo(Ef, Uf), ff.stroke());
+          const jx = this.lineHeight ? this.lineHeight : this.getTextHeight(xx, Ex),
+            Yx = jx * (px.length - 1),
+            Sx = Yx / 2;
+          let dx = Kx;
+          "top" === this.vAlign ? Tx = Kx + Bx : "bottom" === this.vAlign ? (Tx = fx - Yx, dx = fx) : (dx = Kx + vx / 2, Tx -= Sx), px.forEach((Ex => {
+            Ex = Ex.trim(), xx.fillText(Ex, cx, Tx), Tx += jx
+          })), this.debug && (xx.lineWidth = 3, xx.strokeStyle = "#00909e", xx.strokeRect(Hx, Kx, rx, vx), xx.lineWidth = 2, xx.strokeStyle = "#f6d743", xx.beginPath(), xx.moveTo(cx, Kx), xx.lineTo(cx, fx), xx.stroke(), xx.strokeStyle = "#ff6363", xx.beginPath(), xx.moveTo(Hx, dx), xx.lineTo(ox, dx), xx.stroke());
           return {
-            height: Cf + of
+            height: Yx + jx
           }
         },
-        getTextHeight: function(ff, tf) {
-          const If = ff.textBaseline;
-          ff.textBaseline = "bottom";
+        getTextHeight: function(xx, Ex) {
+          const Hx = xx.textBaseline;
+          xx.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: bf
-          } = ff.measureText(tf);
-          return ff.textBaseline = If, bf
+            actualBoundingBoxAscent: Kx
+          } = xx.measureText(Ex);
+          return xx.textBaseline = Hx, Kx
         },
-        justifyLine: function(ff, tf, If, bf, ef) {
-          const Lf = tf.trim(),
-            nf = ff.measureText(Lf).width,
-            Ef = Lf.split(/\s+/).length - 1,
-            af = Math.floor((ef - nf) / If);
-          if (Ef <= 0 || af <= 0) return Lf;
-          const df = Math.floor(af / Ef);
-          let sf = af - Ef * df,
-            Df = [];
-          for (let zf = 0; zf < df; zf++) Df.push(bf);
-          Df = Df.join("");
-          return Lf.replace(/\s+/g, (ff => {
-            const tf = sf > 0 ? Df + bf : Df;
-            return sf--, ff + tf
+        justifyLine: function(xx, Ex, Hx, Kx, rx) {
+          const vx = Ex.trim(),
+            Bx = xx.measureText(vx).width,
+            ox = vx.split(/\s+/).length - 1,
+            fx = Math.floor((rx - Bx) / Hx);
+          if (ox <= 0 || fx <= 0) return vx;
+          const cx = Math.floor(fx / ox);
+          let Tx = fx - ox * cx,
+            px = [];
+          for (let hx = 0; hx < cx; hx++) px.push(Kx);
+          px = px.join("");
+          return vx.replace(/\s+/g, (xx => {
+            const Ex = Tx > 0 ? px + Kx : px;
+            return Tx--, xx + Ex
           }))
         }
       },
-      Uf = 256,
-      Jf = 1024,
-      rf = {
+      dx = 256,
+      Gx = 1024,
+      ux = {
         width: 1,
         height: 7 / 8
       };
-    var Tf = If(6878);
-    const Of = {
+    var ax = Hx(7062);
+    const Rx = {
       leaderboard: ""
     };
-    var kf = If(39697),
-      Kf = If(39622);
-    const lf = 2048,
-      Bf = 256,
-      Qf = 10,
-      Yf = 4,
-      Af = 65536,
-      Sf = new TextDecoder;
-    let Vf = kf.p,
-      jf = -1;
-    const Rf = new Map,
-      Pf = new Map;
-    let yf = 0;
-    const mf = new TextEncoder;
+    var tx = Hx(39893),
+      Ax = Hx(39806);
+    const bx = 2048,
+      Qx = 256,
+      nx = 10,
+      wx = 4,
+      Dx = 65536,
+      Fx = new TextDecoder;
+    let Xx = tx.t,
+      qx = -1;
+    const gx = new Map,
+      Vx = new Map;
+    let Ix = 0;
+    const lx = new TextEncoder;
 
-    function hf(ff, tf) {
-      const If = mf.encode(JSON.stringify(tf)),
-        bf = new Uint8Array(If.length + 1);
-      return bf[0] = ff, bf.set(If, 1), bf
+    function yx(xx, Ex) {
+      const Hx = lx.encode(JSON.stringify(Ex)),
+        Kx = new Uint8Array(Hx.length + 1);
+      return Kx[0] = xx, Kx.set(Hx, 1), Kx
     }
-    const vf = {
+    const Ux = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        Od: null,
+        aB: null,
         hideNameSeed: null
       },
-      Nf = [hf(Kf.e.Nametag, vf), hf(Kf.e.Nametag, {
-        ...vf,
+      kx = [yx(Ax.d.Nametag, Ux), yx(Ax.d.Nametag, {
+        ...Ux,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), hf(Kf.e.MultilineText, {
+      }), yx(Ax.d.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...bf.e.map(((ff, tf) => hf(Kf.e.Board, {
+      }), ...Kx.e.map(((xx, Ex) => yx(Ax.d.Board, {
         shared: {
           text: "Ag",
-          textSize: tf
+          textSize: Ex
         },
         w: 0,
         h: 0
       })))];
 
-    function Gf(ff) {
-      kf.j.load().then((() => {
-        if (ff()) return;
-        const tf = "undefined" === typeof document ? (0, nf.f)(1, 1, {
+    function Mx(xx) {
+      tx.j.load().then((() => {
+        if (xx()) return;
+        const Ex = "undefined" === typeof document ? (0, Bx.h)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var If;
-        tf && (If = tf.canvas, Nf.map((ff => Ff(ff, If))))
+        var Hx;
+        Ex && (Hx = Ex.canvas, kx.map((xx => zx(xx, Hx))))
       }))
     }
-    let Zf = kf.v;
+    let Jx = tx.y;
 
-    function xf() {
-      Rf.clear(), Pf.clear()
+    function ex() {
+      gx.clear(), Vx.clear()
     }
 
-    function Mf(ff, tf) {
-      const If = ff.get(tf);
-      return void 0 !== If && (ff.delete(tf), ff.set(tf, If)), If
+    function mx(xx, Ex) {
+      const Hx = xx.get(Ex);
+      return void 0 !== Hx && (xx.delete(Ex), xx.set(Ex, Hx)), Hx
     }
 
-    function Wf(ff, tf, If) {
-      ff.set(tf, If), ff.size > Bf && ff.delete(ff.keys().next().value)
+    function Lx(xx, Ex, Hx) {
+      xx.set(Ex, Hx), xx.size > Qx && xx.delete(xx.keys().next().value)
     }
 
-    function qf(ff, tf, If) {
-      if (ff === Kf.e.Nametag) {
-        let ff = Mf(Rf, tf);
-        return void 0 === ff && (ff = (0, zf.d)(JSON.parse(tf), If, Vf), Wf(Rf, tf, ff)), ff
+    function Ox(xx, Ex, Hx) {
+      if (xx === Ax.d.Nametag) {
+        let xx = mx(gx, Ex);
+        return void 0 === xx && (xx = (0, hx.d)(JSON.parse(Ex), Hx, Xx), Lx(gx, Ex, xx)), xx
       }
-      if (ff === Kf.e.MultilineText) {
-        var ef;
-        const ff = JSON.parse(tf),
-          bf = JSON.stringify(null !== (ef = ff.box) && void 0 !== ef ? ef : null),
-          Lf = "number" === typeof ff.shown ? ff.shown : null;
-        let nf = Mf(Pf, bf);
-        void 0 === nf && (nf = Df(ff.box, If, Vf), Wf(Pf, bf, nf));
-        const Ef = null === Lf ? null : Math.min(Math.max(0, Math.floor(Lf)), nf.chars),
-          af = nf;
+      if (xx === Ax.d.MultilineText) {
+        var rx;
+        const xx = JSON.parse(Ex),
+          Kx = JSON.stringify(null !== (rx = xx.box) && void 0 !== rx ? rx : null),
+          vx = "number" === typeof xx.shown ? xx.shown : null;
+        let Bx = mx(Vx, Kx);
+        void 0 === Bx && (Bx = px(xx.box, Hx, Xx), Lx(Vx, Kx, Bx));
+        const ox = null === vx ? null : Math.min(Math.max(0, Math.floor(vx)), Bx.chars),
+          fx = Bx;
         return {
-          width: af.width,
-          height: af.height,
-          draw: ff => {
-            af.draw(ff, Ef)
+          width: fx.width,
+          height: fx.height,
+          draw: xx => {
+            fx.draw(xx, ox)
           }
         }
       }
-      if (ff === Kf.e.Board) return function(ff, tf) {
-        var If;
-        if (!tf.canSeePlayerWrittenText) return null;
+      if (xx === Ax.d.Board) return function(xx, Ex) {
+        var Hx;
+        if (!Ex.canSeePlayerWrittenText) return null;
         const {
-          shared: ef,
-          w: Lf = 0,
-          h: nf = 0
-        } = ff, Ef = !Lf;
-        let af;
-        if (Ef) {
-          var df, sf;
-          af = null !== (df = null === ef || void 0 === ef || null === (sf = ef.text) || void 0 === sf ? void 0 : sf.toString()) && void 0 !== df ? df : ""
+          shared: rx,
+          w: vx = 0,
+          h: Bx = 0
+        } = xx, ox = !vx;
+        let fx;
+        if (ox) {
+          var cx, Tx;
+          fx = null !== (cx = null === rx || void 0 === rx || null === (Tx = rx.text) || void 0 === Tx ? void 0 : Tx.toString()) && void 0 !== cx ? cx : ""
         } else {
-          if ("string" !== typeof(null === ef || void 0 === ef ? void 0 : ef.text)) return null;
-          af = ef.text
+          if ("string" !== typeof(null === rx || void 0 === rx ? void 0 : rx.text)) return null;
+          fx = rx.text
         }
-        if ("" === af.trim()) return null;
-        const Df = null !== (If = null === ef || void 0 === ef ? void 0 : ef.textSize) && void 0 !== If ? If : 0,
-          zf = bf.e[Df].ingameFontSize;
-        let uf = rf,
-          Xf = Uf;
-        Ef || (af = (0, bf.q)(af, Df, Lf, nf), uf = (0, bf.v)(Lf, nf), Xf = Math.min(Uf, Jf / Math.max(uf.width, uf.height)));
-        const of = Math.round(Xf * uf.width), Cf = Math.round(Xf * uf.height), Tf = Xf / Uf;
+        if ("" === fx.trim()) return null;
+        const px = null !== (Hx = null === rx || void 0 === rx ? void 0 : rx.textSize) && void 0 !== Hx ? Hx : 0,
+          hx = Kx.e[px].ingameFontSize;
+        let Px = ux,
+          Zx = dx;
+        ox || (fx = (0, Kx.r)(fx, px, vx, Bx), Px = (0, Kx.z)(vx, Bx), Zx = Math.min(dx, Gx / Math.max(Px.width, Px.height)));
+        const jx = Math.round(Zx * Px.width),
+          Yx = Math.round(Zx * Px.height),
+          ax = Zx / dx;
         return {
-          width: of,
-          height: Cf,
-          draw: ff => {
-            wf.fontSize = zf * Tf, wf.fontWeight = "bold", wf.font = "'Jetbrains Mono', monospace", wf.drawText(ff, af, 0, (-10 - 7 * Df) * Tf, of, Cf)
+          width: jx,
+          height: Yx,
+          draw: xx => {
+            Sx.fontSize = hx * ax, Sx.fontWeight = "bold", Sx.font = "'Jetbrains Mono', monospace", Sx.drawText(xx, fx, 0, (-10 - 7 * px) * ax, jx, Yx)
           }
         }
-      }(JSON.parse(tf), Vf);
-      if (ff === Kf.e.Leaderboard) return function(ff, tf, If) {
-        var bf;
-        const ef = (0, Tf.o)(ff.opts, Of),
-          Lf = (0, Tf.h)(ef, If),
-          nf = {
-            top: (0, Tf.k)(ef, (0, Tf.q)(ff.top)),
-            around: null !== (bf = ff.around) && void 0 !== bf ? bf : null,
-            showPlayerText: tf.canSeePlayerWrittenText,
-            localPlayerDbId: tf.localPlayerDbId
+      }(JSON.parse(Ex), Xx);
+      if (xx === Ax.d.Leaderboard) return function(xx, Ex, Hx) {
+        var Kx;
+        const rx = (0, ax.g)(xx.opts, Rx),
+          vx = (0, ax.d)(rx, Hx),
+          Bx = {
+            top: (0, ax.f)(rx, (0, ax.h)(xx.top)),
+            around: null !== (Kx = xx.around) && void 0 !== Kx ? Kx : null,
+            showPlayerText: Ex.canSeePlayerWrittenText,
+            localPlayerDbId: Ex.localPlayerDbId
           };
         return {
-          width: Lf.pixelWidth,
-          height: Lf.pixelHeight,
-          draw: ff => {
+          width: vx.pixelWidth,
+          height: vx.pixelHeight,
+          draw: xx => {
             const {
-              a: tf,
-              d: If
-            } = ff.getTransform();
-            (0, Tf.e)(ff, Math.round(Lf.pixelWidth * tf), Math.round(Lf.pixelHeight * If), Lf, ef, nf)
+              a: Ex,
+              d: Hx
+            } = xx.getTransform();
+            (0, ax.b)(xx, Math.round(vx.pixelWidth * Ex), Math.round(vx.pixelHeight * Hx), vx, rx, Bx)
           }
         }
-      }(JSON.parse(tf), Vf, lf);
-      throw new Error(`unknown text plane kind ${ff}`)
+      }(JSON.parse(Ex), Xx, bx);
+      throw new Error(`unknown text plane kind ${xx}`)
     }
 
-    function gf(ff, tf) {
-      yf < Qf && (yf++, console.warn(`[bloxd-wasm-client] ${ff}`, tf))
+    function Wx(xx, Ex) {
+      Ix < nx && (Ix++, console.warn(`[bloxd-wasm-client] ${xx}`, Ex))
     }
-    const pf = 2 ** Math.floor(Math.log2(lf));
+    const ix = 2 ** Math.floor(Math.log2(bx));
 
-    function Ff(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        bf = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function zx(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        Kx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (ff.length < 2) return [0, 0];
-        const af = (0, nf.d)(tf);
-        if (!af) return [0, 0];
-        const df = Zf();
-        df !== jf && (jf = df, xf());
-        const [sf] = ff, Df = Sf.decode(ff.subarray(1));
-        sf !== Kf.e.Board && sf !== Kf.e.Leaderboard || (Vf.boardDrawn(Df, sf === Kf.e.Leaderboard), Vf.canSeePlayerWrittenText && Vf.glyphsShown(Df));
-        const zf = sf === Kf.e.Leaderboard && (0, Lf.n)("boards") ? performance.now() : null;
-        let uf;
-        af.save();
+        if (xx.length < 2) return [0, 0];
+        const fx = (0, Bx.d)(Ex);
+        if (!fx) return [0, 0];
+        const cx = Jx();
+        cx !== qx && (qx = cx, ex());
+        const [Tx] = xx, px = Fx.decode(xx.subarray(1));
+        Tx !== Ax.d.Board && Tx !== Ax.d.Leaderboard || (Xx.boardDrawn(px, Tx === Ax.d.Leaderboard), Xx.canSeePlayerWrittenText && Xx.glyphsShown(px));
+        const hx = Tx === Ax.d.Leaderboard && (0, vx.q)("boards") ? performance.now() : null;
+        let Px;
+        fx.save();
         try {
-          uf = qf(sf, Df, af)
+          Px = Ox(Tx, px, fx)
         } finally {
-          af.restore()
+          fx.restore()
         }
-        if (null === uf || !(uf.width > 0 && uf.height > 0)) return [0, 0];
-        const Xf = Math.min(1, lf / uf.width, lf / uf.height),
-          of = ff => bf ? function(ff) {
-            const tf = 2 ** Math.ceil(Math.log2(ff));
-            return Math.min(pf, tf - ff > ff - tf / 2 ? tf / 2 : tf)
-          }(ff) : Math.min(lf, Math.ceil(ff * Xf)),
-          [Cf, wf] = [of(uf.width), of(uf.height)];
-        ! function(ff, tf, If, bf, ef) {
-          const Lf = Math.max(ff.width, If),
-            nf = Math.max(ff.height, bf),
-            Ef = ef || Lf * nf > Math.max(Yf * If * bf, Af),
-            [af, df] = Ef ? [If, bf] : [Lf, nf];
-          af === ff.width && df === ff.height ? tf.clearRect(0, 0, af, df) : (ff.width = af, ff.height = df)
-        }(tf, af, Cf, wf, If), af.save();
+        if (null === Px || !(Px.width > 0 && Px.height > 0)) return [0, 0];
+        const Zx = Math.min(1, bx / Px.width, bx / Px.height),
+          jx = xx => Kx ? function(xx) {
+            const Ex = 2 ** Math.ceil(Math.log2(xx));
+            return Math.min(ix, Ex - xx > xx - Ex / 2 ? Ex / 2 : Ex)
+          }(xx) : Math.min(bx, Math.ceil(xx * Zx)),
+          [Yx, Sx] = [jx(Px.width), jx(Px.height)];
+        ! function(xx, Ex, Hx, Kx, rx) {
+          const vx = Math.max(xx.width, Hx),
+            Bx = Math.max(xx.height, Kx),
+            ox = rx || vx * Bx > Math.max(wx * Hx * Kx, Dx),
+            [fx, cx] = ox ? [Hx, Kx] : [vx, Bx];
+          fx === xx.width && cx === xx.height ? Ex.clearRect(0, 0, fx, cx) : (xx.width = fx, xx.height = cx)
+        }(Ex, fx, Yx, Sx, Hx), fx.save();
         try {
-          const [ff, tf] = bf ? [Cf / uf.width, wf / uf.height] : [Xf, Xf];
-          1 === ff && 1 === tf || af.scale(ff, tf), uf.draw(af)
+          const [xx, Ex] = Kx ? [Yx / Px.width, Sx / Px.height] : [Zx, Zx];
+          1 === xx && 1 === Ex || fx.scale(xx, Ex), Px.draw(fx)
         } finally {
-          af.restore()
+          fx.restore()
         }
-        if (null !== zf) try {
-          (0, ef.i)(Df, Cf, wf, performance.now() - zf)
-        } catch (Ef) {
-          gf("could not count a leaderboard raster", Ef)
+        if (null !== hx) try {
+          (0, rx.l)(px, Yx, Sx, performance.now() - hx)
+        } catch (ox) {
+          Wx("could not count a leaderboard raster", ox)
         }
-        return [Cf, wf]
-      } catch (Ef) {
-        gf("could not raster a text plane", Ef);
+        return [Yx, Sx]
+      } catch (ox) {
+        Wx("could not raster a text plane", ox);
         try {
-          tf.width = 1
+          Ex.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  39695: (ff, tf, If) => {
-    If.d(tf, {
-      A: () => of,
-      C: () => Cf,
-      D: () => wf,
-      G: () => Jf,
-      e: () => ef,
-      h: () => uf,
-      j: () => nf,
-      k: () => Xf,
-      m: () => Uf,
-      q: () => zf,
-      r: () => rf,
-      t: () => Lf,
-      v: () => sf,
-      y: () => Df
+  39890: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      C: () => px,
+      G: () => Yx,
+      K: () => Sx,
+      M: () => dx,
+      Q: () => ux,
+      e: () => rx,
+      g: () => Zx,
+      i: () => Bx,
+      l: () => jx,
+      n: () => Gx,
+      r: () => hx,
+      v: () => ax,
+      w: () => vx,
+      z: () => Tx
     });
-    var bf = If(2364);
-    const ef = [{
+    var Kx = Hx(2391);
+    const rx = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -780,66 +784,75 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Lf(ff) {
-      return (0, bf.k)(ff.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function vx(xx) {
+      return (0, Kx.p)(xx.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function nf(ff, tf) {
+    function Bx(xx, Ex) {
       const {
-        numLines: If,
-        charsPerLine: bf
-      } = ef[tf];
-      return Tf(ff, If, bf, !1)
+        numLines: Hx,
+        charsPerLine: Kx
+      } = rx[Ex];
+      return Rx(xx, Hx, Kx, !1)
     }
-    const Ef = 7 / 8,
-      af = .25,
-      df = 8;
+    const ox = 7 / 8,
+      fx = .25,
+      cx = 8;
 
-    function sf(ff, tf) {
+    function Tx(xx, Ex) {
       return {
-        width: Math.min(ff, df) - 2 * af,
-        height: Math.min(tf, df) - 2 * af
+        width: Math.min(xx, cx) - 2 * fx,
+        height: Math.min(Ex, cx) - 2 * fx
       }
     }
 
-    function Df(ff, tf, If) {
-      const bf = sf(ff, tf),
+    function px(xx, Ex, Hx) {
+      const Kx = Tx(xx, Ex),
         {
-          numLines: Lf,
-          charsPerLine: nf
-        } = ef[If];
+          numLines: vx,
+          charsPerLine: Bx
+        } = rx[Hx];
       return {
-        numLines: Math.max(1, Math.floor(Lf / Ef * bf.height)),
-        charsPerLine: Math.max(1, Math.floor(nf * bf.width))
+        numLines: Math.max(1, Math.floor(vx / ox * Kx.height)),
+        charsPerLine: Math.max(1, Math.floor(Bx * Kx.width))
       }
     }
 
-    function zf(ff, tf, If, bf) {
+    function hx(xx, Ex, Hx, Kx) {
       const {
-        numLines: ef,
-        charsPerLine: Lf
-      } = Df(If, bf, tf);
-      return Tf(ff, ef, Lf, !1)
+        numLines: rx,
+        charsPerLine: vx
+      } = px(Hx, Kx, Ex);
+      return Rx(xx, rx, vx, !1)
     }
-    const uf = 32e3;
+    const Px = Math.max(...rx.map(((xx, Ex) => {
+        const {
+          numLines: Hx,
+          charsPerLine: Kx
+        } = px(cx, cx, Ex);
+        return Hx * (3 * Kx + 1)
+      }))),
+      Zx = (Math.max(17e3, Px + 1e3), 32e3);
 
-    function Xf(ff) {
-      return ff.slice(0, uf)
+    function jx(xx) {
+      return xx.slice(0, Zx)
     }
-    const of = 512e3, Cf = 64, wf = of;
+    const Yx = 512e3,
+      Sx = 64,
+      dx = Yx;
 
-    function Uf(ff, tf) {
-      const If = Math.max(0, wf - tf),
-        bf = Math.min(of, If);
-      return ff.slice(0, bf)
+    function Gx(xx, Ex) {
+      const Hx = Math.max(0, dx - Ex),
+        Kx = Math.min(Yx, Hx);
+      return xx.slice(0, Kx)
     }
-    const Jf = {
+    const ux = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      bs: {
+      iB: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -851,25 +864,25 @@ export const modules = {
       }
     };
 
-    function rf(ff, tf) {
+    function ax(xx, Ex) {
       const {
-        numLines: If,
-        charsPerLine: bf
-      } = Jf[tf];
-      return Tf(ff, If, bf, !1)
+        numLines: Hx,
+        charsPerLine: Kx
+      } = ux[Ex];
+      return Rx(xx, Hx, Kx, !1)
     }
 
-    function Tf(ff, tf, If, bf, ef) {
-      (ef || bf) && (ff = ff.slice(0, null !== ef && void 0 !== ef ? ef : tf * If));
-      const Lf = ff.split("\n");
-      if (Lf.length > tf && Lf.splice(tf, Lf.length - tf), !bf)
-        for (let nf = 0; nf < Lf.length; nf++) {
-          const ff = Lf[nf];
-          ff.length > If && (Lf[nf] = ff.substring(0, If), Lf.length < tf && Lf.splice(nf + 1, 0, ff.substring(If)))
+    function Rx(xx, Ex, Hx, Kx, rx) {
+      (rx || Kx) && (xx = xx.slice(0, null !== rx && void 0 !== rx ? rx : Ex * Hx));
+      const vx = xx.split("\n");
+      if (vx.length > Ex && vx.splice(Ex, vx.length - Ex), !Kx)
+        for (let Bx = 0; Bx < vx.length; Bx++) {
+          const xx = vx[Bx];
+          xx.length > Hx && (vx[Bx] = xx.substring(0, Hx), vx.length < Ex && vx.splice(Bx + 1, 0, xx.substring(Hx)))
         }
-      return Lf.join("\n")
+      return vx.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

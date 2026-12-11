@@ -1,674 +1,794 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  43275: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Df,
-      e: () => bf,
-      f: () => df,
-      j: () => ef,
-      m: () => nf,
-      q: () => Ef,
-      s: () => af
+  42471: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => vx,
+      f: () => Bx,
+      h: () => rx
     });
-    const bf = 1.001,
-      ef = .501,
-      Lf = .025,
-      nf = .75,
-      Ef = .375,
-      af = 1 - (1 - nf) / (1 - Ef);
-    const df = .08,
-      sf = 4;
+    var Kx = Hx(40244);
 
-    function Df() {
-      const ff = ef,
-        tf = Lf,
-        If = ff - tf / 2,
-        bf = (2 * ff - 2 * tf) / (2 * sf - 1),
-        nf = [];
-      for (const ef of [-If, If])
-        for (const Lf of [-If, If])
-          for (let If = 0; If < sf; If++) {
-            const Ef = -ff + tf + bf * (2 * If + .5);
-            nf.push([bf, tf, tf, Ef, ef, Lf]), nf.push([tf, bf, tf, ef, Ef, Lf]), nf.push([tf, tf, bf, ef, Lf, Ef])
-          }
-      for (const ef of [-If, If])
-        for (const ff of [-If, If])
-          for (const bf of [-If, If]) nf.push([tf, tf, tf, ef, ff, bf]);
-      return nf
-    }
-  },
-  43324: (ff, tf, If) => {
-    If.d(tf, {
-      A: () => zf,
-      C: () => of,
-      D: () => wf,
-      H: () => ef,
-      d: () => sf,
-      e: () => af,
-      g: () => Jf,
-      j: () => df,
-      k: () => Ef,
-      l: () => nf,
-      p: () => Lf,
-      q: () => uf,
-      s: () => Of,
-      v: () => kf,
-      x: () => Tf,
-      y: () => rf
-    });
-    var bf = If(11925);
-
-    function ef(ff) {
-      return Math.floor(ff).toLocaleString("en-US")
-    }
-    const Lf = 2e3,
-      nf = .005,
-      Ef = .001,
-      af = 2,
-      df = "Fluid Tank",
-      sf = "Coolant Mixer",
-      Df = 144;
-
-    function zf(ff) {
-      const tf = ff.split("|")[0];
-      return (0, bf.n)(tf) ? tf === bf.e ? "cryo" : "water" : null
-    }
-    const uf = [
-        [1, 0, 0],
-        [-1, 0, 0],
-        [0, 1, 0],
-        [0, -1, 0],
-        [0, 0, 1],
-        [0, 0, -1]
-      ],
-      Xf = 63;
-
-    function of(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const If = tf ? function(ff, tf, If) {
-        const bf = uf.findIndex((bf => {
-          let [ef, Lf, nf] = bf;
-          return ef === ff && Lf === tf && nf === If
-        }));
-        return bf < 0 ? 0 : 1 << bf
-      }(tf[0], tf[1], tf[2]) : 0;
-      return "maker" === ff ? {
-        kind: ff,
-        faces: If
-      } : "user" === ff ? {
-        kind: ff,
-        faces: Xf & ~If
-      } : {
-        kind: ff,
-        faces: Xf
+    function rx(xx) {
+      const Ex = new Map;
+      for (const Kx of xx) {
+        var Hx;
+        if (Kx) Ex.set(Kx.currency, (null !== (Hx = Ex.get(Kx.currency)) && void 0 !== Hx ? Hx : 0) + Kx.amount)
       }
-    }
-
-    function Cf(ff) {
-      return "pipe" === ff || "tank" === ff || "maker" === ff
-    }
-
-    function wf(ff, tf, If) {
-      return 0 !== (ff.faces & 1 << If) && 0 !== (tf.faces & 1 << (1 ^ If)) && (Cf(ff.kind) || Cf(tf.kind))
-    }
-    const Uf = (ff, tf, If, bf) => ({
-        input: ff,
-        inputAmount: bf,
-        output: tf,
-        outputAmount: If
-      }),
-      Jf = {
-        Condenser: {
-          kind: "Condenser",
-          opMs: 2e3,
-          inputSlot: null,
-          fuelSlot: null,
-          outputSlots: [],
-          recipes: [],
-          powerPerOp: 60,
-          fluidMade: 12,
-          couplable: !0,
-          couplerSlot: 0
-        },
-        Centrifuge: {
-          kind: "Centrifuge",
-          opMs: 12e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [1, 2, 3],
-          recipes: [Uf("Uranium Grit", "Uranium Pellet", 1, 12), Uf("Spent Pellet", "Plutonium Pellet", 1, 4)],
-          powerPerOp: 600,
-          waterPerOp: 24
-        },
-        Synthesizer: {
-          kind: "Synthesizer",
-          opMs: 6e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [1, 2, 3],
-          recipes: [],
-          powerPerOp: 120,
-          waterPerOp: 12,
-          synth: !0
-        },
-        "Coolant Mixer": {
-          kind: "Coolant Mixer",
-          opMs: 12e3,
-          inputSlot: 0,
-          fuelSlot: null,
-          outputSlots: [],
-          recipes: [Uf("Biomass", "", 0, 1)],
-          powerPerOp: 720,
-          waterPerOp: 144,
-          cryoMade: Df,
-          couplable: !0,
-          couplerSlot: 1
-        }
-      };
-
-    function rf(ff, tf) {
-      return 1e3 * (null !== tf && void 0 !== tf ? tf : 0) / ff.opMs
-    }
-
-    function Tf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const If = rf(Jf["Coolant Mixer"], Df) * tf;
-      return ff <= 0 ? 0 : Math.ceil(ff / If - 1e-9)
-    }
-    const Of = "baf2Water",
-      kf = "baf2WaterRequest"
-  },
-  43316: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Pf,
-      d: () => yf
-    });
-    var bf = If(11847),
-      ef = If(11869);
-    const Lf = [
-      [1, 0, 0],
-      [-1, 0, 0],
-      [0, 0, 1],
-      [0, 0, -1],
-      [0, 1, 0],
-      [0, -1, 0]
-    ];
-    var nf = If(11888),
-      Ef = If(43147),
-      af = If(11880);
-    const df = {
-      1: [0, -1],
-      2: [-1, 0],
-      3: [0, 1],
-      4: [1, 0]
-    };
-
-    function sf(ff) {
-      let [tf, If] = ff;
-      return [-If, tf]
-    }
-
-    function Df(ff, tf) {
-      return ff[0] === tf[0] && ff[1] === tf[1]
-    }
-
-    function zf(ff, tf) {
-      return ff[0] * tf[0] + ff[1] * tf[1] === 0
-    }
-    const uf = [
-      [1, 0, 0],
-      [-1, 0, 0],
-      [0, 0, 1],
-      [0, 0, -1]
-    ];
-    var Xf = If(11918);
-
-    function of(ff, tf, If, bf, ef) {
-      return tf < Xf.q || tf >= Xf.q + Xf.s || Math.floor(ff / Xf.y) === Math.floor(bf / Xf.y) && Math.floor(If / Xf.y) === Math.floor(ef / Xf.y)
-    }
-    const Cf = "Splitter",
-      wf = "Sorting Gate",
-      Uf = new Set(Xf.I),
-      Jf = new Set([...Xf.I, "Belt Loader", "Fast Loader", wf]),
-      rf = new Set(Xf.v),
-      Tf = [
-        [1, 0, 0],
-        [-1, 0, 0],
-        [0, 0, 1],
-        [0, 0, -1],
-        [0, 1, 0],
-        [0, -1, 0]
-      ];
-
-    function Of(ff) {
-      var tf, If;
-      return null !== (tf = null === (If = bf.i[ff]) || void 0 === If ? void 0 : If.meta.rootName) && void 0 !== tf ? tf : ""
-    }
-
-    function kf(ff) {
-      return Of(ff) === Xf.j && (0, Xf.S)(bf.i[ff].name)
-    }
-    var Kf = If(11878),
-      lf = If(11900);
-    const Bf = [
-      [1, 0, 0],
-      [-1, 0, 0],
-      [0, 0, 1],
-      [0, 0, -1]
-    ];
-
-    function Qf(ff) {
-      var tf, If;
-      const ef = null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta;
-      return (null === ef || void 0 === ef ? void 0 : ef.rootName) !== lf.l ? null : {
-        rot: null !== (If = ef.rot) && void 0 !== If ? If : 1,
-        half: (0, lf.g)(ef.rootName, ef.metaStr)
-      }
-    }
-
-    function Yf(ff, tf, If, bf) {
-      return Qf(ff(tf, If, bf))
-    }
-
-    function Af(ff, tf) {
-      return null !== tf ? (0, lf.c)(lf.l, ff, tf) : 1 === ff ? lf.l : `${lf.l}|meta|rot${ff}`
-    }
-
-    function Sf(ff, tf, If, bf, ef) {
-      let {
-        rot: Lf,
-        half: nf
-      } = ef;
-      const [Ef, af] = (0, lf.k)(Lf, nf), df = Yf(ff, tf + Ef, If, bf + af);
-      return null !== df && df.rot === Lf && df.half === lf.m[nf]
-    }
-    var Vf = If(11960);
-    var jf = If(43320);
-    const Rf = [new class {
-      constructor() {
-        this.reshapeOffsets = uf
-      }
-      handles(ff) {
-        var tf;
-        return "Stairs" === (null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.model)
-      }
-      affects(ff) {
-        return this.handles(ff)
-      }
-      shape(ff, tf, If, ef, Lf) {
-        const nf = this.stairsOf(Lf),
-          Ef = this.cornerAt(ff, tf, If, ef, nf),
-          df = nf.half === af.b.top ? "top" : "bot";
-        return (0, bf.l)(`${bf.i[Lf].meta.rootName}|meta|rot${nf.rot}|${df}${null===Ef?"":`|${Ef}`}`)
-      }
-      stairsOf(ff) {
-        const {
-          rot: tf,
-          halfblockPlacement: If
-        } = bf.i[ff].meta;
+      return [...Ex].map((xx => {
+        let [Ex, Hx] = xx;
         return {
-          rot: tf,
-          half: If
+          currency: Ex,
+          amount: Hx
         }
-      }
-      stairsAt(ff, tf, If, bf) {
-        const ef = ff(tf, If, bf);
-        return this.handles(ef) ? this.stairsOf(ef) : null
-      }
-      cornerAt(ff, tf, If, bf, ef) {
-        let {
-          rot: Lf,
-          half: nf
-        } = ef;
-        const Ef = df[Lf],
-          af = ef => {
-            let [Ef, af] = ef;
-            const df = this.stairsAt(ff, tf + Ef, If, bf + af);
-            return null !== df && df.rot === Lf && df.half === nf
-          },
-          uf = this.stairsAt(ff, tf + Ef[0], If, bf + Ef[1]);
-        if (null !== uf && uf.half === nf) {
-          const ff = df[uf.rot];
-          if (zf(Ef, ff) && !af([-ff[0], -ff[1]])) return Df(ff, sf(Ef)) ? "outerLeft" : "outerRight"
-        }
-        const Xf = this.stairsAt(ff, tf - Ef[0], If, bf - Ef[1]);
-        if (null !== Xf && Xf.half === nf) {
-          const ff = df[Xf.rot];
-          if (zf(Ef, ff) && !af(ff)) return Df(ff, sf(Ef)) ? "innerLeft" : "innerRight"
-        }
-        return null
-      }
-    }, new class {
-      constructor() {
-        this.reshapeOffsets = Lf, this.rootIds = new Set(ef.h.map((ff => (0, bf.l)(ff))))
-      }
-      handles(ff) {
-        var tf;
-        const If = null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta;
-        return void 0 !== If && this.rootIds.has(If.rootId)
-      }
-      affects(ff) {
-        return this.handles(ff)
-      }
-      placedBy(ff) {
-        return bf.i[ff].meta.rootName === ef.l ? null : ef.l
-      }
-      shape(ff, tf, If, Lf, nf) {
-        const {
-          rootId: Ef,
-          rootName: af,
-          rot: df
-        } = bf.i[nf].meta;
-        let sf = 0;
-        return ef.s[df].forEach(((ef, nf) => {
-          var af;
-          let [Df, zf, uf] = ef;
-          const Xf = null === (af = bf.i[ff(tf + Df, If + zf, Lf + uf)]) || void 0 === af ? void 0 : af.meta;
-          (null === Xf || void 0 === Xf ? void 0 : Xf.rootId) === Ef && Xf.rot === df && (sf |= 1 << nf)
-        })), (0, bf.l)((0, ef.e)(af, df, sf))
-      }
-    }, ...nf.b.map((ff => new Ef.c(ff))), new class {
-      constructor() {
-        this.reshapeOffsets = Tf
-      }
-      handles(ff) {
-        const tf = Of(ff);
-        return Uf.has(tf) || tf === Xf.j
-      }
-      affects(ff) {
-        const tf = Of(ff);
-        return Jf.has(tf) || rf.has(tf) || tf === Cf || tf === Xf.j || void 0 !== Xf.d[tf]
-      }
-      shape(ff, tf, If, ef, Lf, nf) {
-        const {
-          rootName: Ef,
-          rot: af
-        } = bf.i[Lf].meta;
-        return Ef === Xf.j ? nf ? Lf : function(ff, tf, If, ef, Lf) {
-          const [nf, Ef] = Xf.f[Lf - 1];
-          for (let af = 1; af <= Xf.G; af++) {
-            const [df, sf] = [tf - nf * af, ef - Ef * af], Df = ff(df, If, sf);
-            if (Of(Df) === Xf.j && bf.i[Df].meta.rot === Lf && of(tf, If, ef, df, sf)) return (0, bf.l)((0, Xf.Z)(Lf, !kf(Df)))
-          }
-          return (0, bf.l)((0, Xf.Z)(Lf, !1))
-        }(ff, tf, If, ef, af) : (0, bf.l)((0, Xf.J)(Ef, af, function(ff, tf, If, ef, Lf) {
-          const [nf, Ef] = Xf.f[Lf - 1], af = (Lf, nf) => function(ff, tf, If) {
-            var ef;
-            const Lf = null === (ef = bf.i[ff]) || void 0 === ef ? void 0 : ef.meta;
-            if (!Lf) return !1;
-            const nf = Lf.rootName,
-              Ef = Jf.has(nf) || kf(ff);
-            if (!Ef && !rf.has(nf) && nf !== Cf) return !1;
-            const [af, df] = Xf.f[Lf.rot - 1];
-            if (Ef && af === -tf && df === -If) return !0;
-            if (rf.has(nf)) return af === tf && df === If;
-            const sf = bf.i[ff].name;
-            return (nf === Cf ? (0, Xf.X)(sf, af, df) : nf === wf ? [(0, Xf.N)(sf, af, df)] : []).some((ff => {
-              let [bf, ef] = ff;
-              return bf === -tf && ef === -If
-            }))
-          }(ff(tf + Lf, If, ef + nf), Lf, nf), df = ff(tf - nf, If, ef - Ef), sf = Of(df) === Cf && bf.i[df].meta.rot === Lf, Df = 1 === Xf.d[Of(ff(tf, If - 1, ef))] || -1 === Xf.d[Of(ff(tf, If + 1, ef))];
-          if (Df || sf || af(-nf, -Ef)) return null;
-          const zf = af(-Ef, nf),
-            uf = af(Ef, -nf);
-          if (zf === uf) return null;
-          return zf ? "turnLeft" : "turnRight"
-        }(ff, tf, If, ef, af)))
-      }
-    }, new class {
-      constructor() {
-        this.reshapeOffsets = Bf, this.rootId = (0, bf.l)(lf.l)
-      }
-      handles(ff) {
-        var tf;
-        return (null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta.rootId) === this.rootId
-      }
-      affects(ff) {
-        return this.handles(ff)
-      }
-      shape(ff, tf, If, ef, Lf, nf, Ef) {
-        const af = Qf(Lf);
-        return nf ? (0, bf.l)(Af(af.rot, this.reshapedHalf(ff, tf, If, ef, af))) : (0, bf.l)(Af(af.rot, Ef ? null : this.placedHalf(ff, tf, If, ef, af.rot)))
-      }
-      placedHalf(ff, tf, If, bf, ef) {
-        const [Lf, nf] = Kf.e[ef];
-        for (const [Ef, af] of [
-            ["right", 1],
-            ["left", -1]
-          ]) {
-          const df = tf + af * Lf,
-            sf = bf + af * nf,
-            Df = Yf(ff, df, If, sf);
-          if (null !== Df && Df.rot === ef && (null === Df.half || !Sf(ff, df, If, sf, Df))) return Ef
-        }
-        return null
-      }
-      reshapedHalf(ff, tf, If, bf, ef) {
-        if (null !== ef.half && Sf(ff, tf, If, bf, ef)) return ef.half;
-        for (const Lf of ["right", "left"]) {
-          const [nf, Ef] = (0, lf.k)(ef.rot, Lf), af = Yf(ff, tf + nf, If, bf + Ef);
-          if (null !== af && af.rot === ef.rot && af.half === lf.m[Lf]) return Lf
-        }
-        return null
-      }
-    }, new class {
-      constructor() {
-        this.reshapeOffsets = []
-      }
-      handles(ff) {
-        var tf;
-        const If = null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta.rootId;
-        return void 0 !== If && !0 === bf.i[If].connectedTexture
-      }
-      affects() {
-        return !1
-      }
-      shape(ff, tf, If, ef, Lf, nf, Ef) {
-        if (nf) return Lf;
-        const {
-          rootId: af,
-          rootName: df
-        } = bf.i[Lf].meta;
-        return Ef ? (0, bf.l)((0, Vf.g)(df)) : af
-      }
-    }, new jf.d];
-
-    function Pf(ff, tf, If, bf, ef) {
-      let Lf = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        nf = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      for (const Ef of Rf)
-        if (Ef.handles(ef)) return Ef.shape(ff, tf, If, bf, ef, Lf, nf);
-      return ef
+      }))
     }
 
-    function yf(ff) {
-      for (const bf of Rf) {
-        var tf, If;
-        if (bf.handles(ff)) return null !== (tf = null === (If = bf.placedBy) || void 0 === If ? void 0 : If.call(bf, ff)) && void 0 !== tf ? tf : null
-      }
-      return null
-    }
-  },
-  43320: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => lf,
-      h: () => rf,
-      k: () => Jf
-    });
-    var bf = If(11847),
-      ef = If(11860),
-      Lf = If(11925),
-      nf = If(43324),
-      Ef = If(11918);
-    const af = (0, nf.C)("pipe"),
-      df = (0, nf.C)("tank"),
-      sf = (0, nf.C)("port"),
-      Df = "Reactor Port";
-
-    function zf(ff, tf, If) {
-      const bf = new Set([Lf.h, Lf.e, Df, ...tf, ...If, ...ff ? [nf.j] : []]);
+    function vx(xx) {
+      let Ex = 0;
+      for (const Hx of xx.achClaims) Ex += Hx.achXp;
       return {
-        makers: new Set(tf),
-        roots: bf
+        keys: xx.achClaims.map((xx => {
+          let {
+            achKey: Ex
+          } = xx;
+          return Ex
+        })),
+        xp: Ex,
+        rewards: rx(xx.achClaims.map((xx => {
+          let {
+            achReward: Ex
+          } = xx;
+          return Ex && {
+            currency: Ex.achCurrency,
+            amount: Ex.achAmount
+          }
+        }))),
+        newLevel: Kx.e ? xx.achNewLevel : null
       }
-    }
-    const uf = {
-        water: zf(!0, ["Condenser"], ["Centrifuge", "Synthesizer", nf.d]),
-        cryo: zf(!1, [nf.d], [])
-      },
-      Xf = new Set([...uf.water.roots, ...uf.cryo.roots]),
-      of = {
-        nx: [-1, 0, 0],
-        ny: [0, -1, 0],
-        nz: [0, 0, -1],
-        px: [1, 0, 0],
-        py: [0, 1, 0],
-        pz: [0, 0, 1]
-      },
-      Cf = ef.f.map((ff => of [ff])),
-      wf = Cf.map((ff => {
-        let [tf, If, bf] = ff;
-        return nf.q.findIndex((ff => {
-          let [ef, Lf, nf] = ff;
-          return ef === tf && Lf === If && nf === bf
-        }))
-      }));
-
-    function Uf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const If = bf.i[ff],
-        ef = null === If || void 0 === If ? void 0 : If.meta.rootName,
-        zf = uf[tf];
-      if (!ef || !zf.roots.has(ef)) return null;
-      if ((0, Lf.n)(ef)) return (0, nf.A)(If.name) === tf ? af : null;
-      if (ef === nf.j) return df;
-      if (ef === Df) return If.name.endsWith("|Water") ? sf : null;
-      const [Xf, of] = Ef.f[(If.meta.rot || 1) - 1];
-      return (0, nf.C)(zf.makers.has(ef) ? "maker" : "user", [-Xf, 0, -of])
     }
 
-    function Jf(ff, tf, If, ef) {
-      let Lf = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
-      const {
-        makers: Ef
-      } = uf[Lf];
-      return Cf.some(((df, sf) => {
-        var Df, zf;
-        let [uf, Xf, of] = df;
-        const Cf = ff(tf + uf, If + Xf, ef + of),
-          Jf = Uf(Cf, Lf);
-        return null !== Jf && Ef.has(null !== (Df = null === (zf = bf.i[Cf]) || void 0 === zf ? void 0 : zf.meta.rootName) && void 0 !== Df ? Df : "") && !(0, nf.D)(af, Jf, wf[sf])
-      }))
-    }
-
-    function rf(ff) {
-      const tf = bf.i[ff];
-      return tf ? (0, nf.A)(tf.name) : null
-    }
-    let Tf = null;
-
-    function Of(ff) {
-      if (!Tf) {
-        Tf = new Map;
-        for (const ff of ["water", "cryo"])
-          for (let tf = 0; tf < 64; tf++)
-            for (const If of [!1, !0]) Tf.set((0, Lf.p)(ff, tf, If), {
-              sD: ff,
-              mask: tf,
-              full: If
-            })
-      }
-      return Tf.get(ff)
-    }
-    const kf = new Map(Array.from({
-      length: Lf.l + 1
-    }, ((ff, tf) => [(0, Lf.s)(tf), tf])));
-
-    function Kf(ff, tf, If, ef, Lf, nf) {
-      return Cf.some(((Ef, af) => {
-        var df, sf, Df;
-        let [zf, uf, Xf] = Ef;
-        if (0 === (nf >> af & 1)) return !1;
-        const of = null !== (df = null === (sf = bf.i[ff(tf + zf, If + uf, ef + Xf)]) || void 0 === sf ? void 0 : sf.name) && void 0 !== df ? df : "", Cf = Of(of);
-        return Cf ? Cf.sD === Lf && Cf.full : (null !== (Df = function(ff) {
-          var tf;
-          return null !== (tf = kf.get(ff)) && void 0 !== tf ? tf : null
-        }(of)) && void 0 !== Df ? Df : 0) > 0
-      }))
-    }
-    class lf {
-      constructor() {
-        this.reshapeOffsets = Cf
-      }
-      handles(ff) {
-        return null !== rf(ff)
-      }
-      affects(ff) {
-        var tf, If;
-        return Xf.has(null !== (tf = null === (If = bf.i[ff]) || void 0 === If ? void 0 : If.meta.rootName) && void 0 !== tf ? tf : "")
-      }
-      placedBy(ff) {
-        var tf;
-        return (null === (tf = bf.i[ff]) || void 0 === tf ? void 0 : tf.meta.rootName) === Lf.e ? Lf.h : null
-      }
-      shape(ff, tf, If, ef, Ef, df) {
-        var sf, Df, zf;
-        const uf = null !== (sf = null === (Df = bf.i[Ef]) || void 0 === Df ? void 0 : Df.name) && void 0 !== sf ? sf : "",
-          Xf = df || uf !== Lf.h ? null !== (zf = (0, nf.A)(uf)) && void 0 !== zf ? zf : "water" : function(ff, tf, If, bf) {
-            return Cf.some(((ef, Lf) => {
-              let [Ef, df, sf] = ef;
-              const Df = Uf(ff(tf + Ef, If + df, bf + sf), "cryo");
-              return null !== Df && "port" !== Df.kind && (0, nf.D)(af, Df, wf[Lf])
-            })) ? "cryo" : "water"
-          }(ff, tf, If, ef),
-          of = function(ff, tf, If, bf) {
-            let ef = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              Lf = 0;
-            return Cf.forEach(((Ef, df) => {
-              let [sf, Df, zf] = Ef;
-              const uf = Uf(ff(tf + sf, If + Df, bf + zf), ef);
-              uf && (0, nf.D)(af, uf, wf[df]) && (Lf |= 1 << df)
-            })), Lf
-          }(ff, tf, If, ef, Xf),
-          Jf = df ? function(ff) {
-            var tf;
-            return !0 === (null === (tf = Of(ff)) || void 0 === tf ? void 0 : tf.full)
-          }(uf) : Kf(ff, tf, If, ef, Xf, of);
-        return (0, bf.l)((0, Lf.p)(Xf, of, Jf))
+    function Bx(xx, Ex) {
+      const Hx = [xx.newLevel, Ex.newLevel].filter((xx => null !== xx));
+      return {
+        keys: [...xx.keys, ...Ex.keys],
+        xp: xx.xp + Ex.xp,
+        rewards: rx([...xx.rewards, ...Ex.rewards]),
+        newLevel: 0 === Hx.length ? null : Math.max(...Hx)
       }
     }
   },
-  43089: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => bf,
-      e: () => Lf
+  42474: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Zx
     });
-    const bf = ["Chest", "Loot Chest", "Moonstone Chest"],
-      ef = [{
-        name: "Workbench",
-        exactMatch: !0
-      }, {
-        name: "Furnace",
-        exactMatch: !0
-      }, {
-        name: "Artisan Bench",
-        exactMatch: !0
-      }, {
-        name: "Potion Table",
-        exactMatch: !0
-      }, {
-        name: "Salvaging Table",
-        exactMatch: !0
-      }, {
-        name: "Enchanting Table",
-        exactMatch: !1
-      }];
+    var Kx = Hx(4199),
+      rx = Hx(4202),
+      vx = Hx(40217),
+      Bx = Hx(40228),
+      ox = Hx(42480),
+      fx = Hx(37593),
+      cx = Hx(40244),
+      Tx = Hx(42492),
+      px = Hx(4196);
+    class hx {
+      constructor(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
+          Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ox.e)(Ex, "all");
+        this.record = xx, this.Xp = Ex, this.isScopeUnlockable = Hx, this.releaseNow = Kx
+      }
+      get release() {
+        return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
+      }
+      isUnlocked(xx) {
+        return Object.hasOwn(this.record.unlocks, xx)
+      }
+      isClaimed(xx) {
+        return Object.hasOwn(this.record.claims, xx)
+      }
+      isClaimable(xx) {
+        return this.isUnlocked(xx) && !this.isClaimed(xx) && null !== this.Xp.getDefinition(xx) && this.release.isKeyShown(xx)
+      }
+      getClaimableKeys() {
+        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        return Object.keys(this.record.unlocks).filter((Ex => {
+          var Hx;
+          return this.isClaimable(Ex) && (null === xx || (null === (Hx = (0, Kx.i)(Ex)) || void 0 === Hx ? void 0 : Hx.scope) === xx)
+        })).sort(((xx, Ex) => this.record.unlocks[xx] - this.record.unlocks[Ex]))
+      }
+      getCounter(xx, Ex) {
+        var Hx;
+        return xx === rx.eb && rx.z.includes(Ex) ? this.getDerivedCounters()[Ex] : null !== (Hx = this.record.counters[(0, Kx.f)(xx, Ex)]) && void 0 !== Hx ? Hx : 0
+      }
+      getDerivedCounters() {
+        const {
+          shown: xx
+        } = this.release;
+        let Ex = 0;
+        for (const Kx in this.record.unlocks) !Kx.startsWith(`${rx.eb}/`) && xx.getDefinition(Kx) && Ex++;
+        const Hx = xx.sets.filter((Ex => Ex !== xx.globalSet && this.isSetMastered(Ex))).length;
+        return {
+          modes_played: this.record.modesPlayed.length,
+          achievements_unlocked: Ex,
+          achievement_xp: this.getAchievementXp(),
+          games_mastered: Hx
+        }
+      }
+      getShownDerivedCounters() {
+        const xx = this.getDerivedCounters(),
+          Ex = {};
+        for (const Hx of rx.z) {
+          const vx = (0, Kx.f)(rx.eb, Hx);
+          this.release.isCounterShown(vx) && (Ex[vx] = xx[Hx])
+        }
+        return Ex
+      }
+      getAchievementXp() {
+        let xx = 0;
+        for (const Ex in this.record.claims) {
+          const Hx = this.Xp.getDefinition(Ex);
+          Hx && this.isUnlocked(Ex) && (xx += (0, rx._)(Hx))
+        }
+        return xx
+      }
+      getPlayXp() {
+        var xx;
+        return Math.floor(null !== (xx = this.record.counters[Kx.c]) && void 0 !== xx ? xx : 0) * fx.c
+      }
+      getXp() {
+        return this.getPlayXp() + this.getAchievementXp()
+      }
+      getLevel() {
+        return (0, cx.i)(this.getXp())
+      }
+      isSetMastered(xx) {
+        const Ex = (0, rx.bb)(xx);
+        return (0, rx.bb)(xx, Number.POSITIVE_INFINITY).length > 0 && Ex.length > 0 && Ex.every((Ex => this.isUnlocked((0, Kx.f)(xx.scope, Ex))))
+      }
+      applyIncrement(xx, Ex, Hx, Kx) {
+        const rx = this.addToSum(xx, Ex, Hx);
+        return rx ? this.unlockReachedTargets(rx, Ex, Kx) : []
+      }
+      unlockCounterTargets(xx, Ex, Hx) {
+        const Kx = this.getStoredCounterSet(xx, Ex, "sum");
+        return Kx ? this.unlockReachedTargets(Kx, Ex, Hx) : []
+      }
+      applyMax(xx, Ex, Hx, Kx) {
+        return this.raiseCounter(this.getStoredCounterSet(xx, Ex, "max"), xx, Ex, Hx, Kx)
+      }
+      seedCounter(xx, Ex, Hx, Kx) {
+        var rx;
+        return this.raiseCounter(null !== (rx = this.getStoredCounterSet(xx, Ex, "sum")) && void 0 !== rx ? rx : this.getStoredCounterSet(xx, Ex, "max"), xx, Ex, Hx, Kx)
+      }
+      raiseCounter(xx, Ex, Hx, rx, vx) {
+        var Bx;
+        if (!xx || !(Number.isSafeInteger(rx) && rx >= 0)) return console.warn(`Ignored achievement counter ${Ex}/${Hx} raised to ${rx}`), [];
+        const ox = (0, Kx.f)(Ex, Hx);
+        return rx <= (null !== (Bx = this.record.counters[ox]) && void 0 !== Bx ? Bx : 0) ? [] : (this.record.counters[ox] = rx, this.unlockReachedTargets(xx, Hx, vx))
+      }
+      unlock(xx, Ex, Hx) {
+        return this.unlockWithoutMeta(xx, Ex, Hx) ? [(0, Kx.f)(xx, Ex), ...this.evaluateDerivedUnlocks(Hx)] : []
+      }
+      unlockWithoutMeta(xx, Ex, Hx) {
+        const vx = (0, Kx.f)(xx, Ex),
+          Bx = this.Xp.getDefinition(vx);
+        return !Bx || Bx.progress || (0, rx.gb)(Bx, 1e3 * Hx) ? (console.warn(`Ignored direct unlock of achievement ${vx}`), !1) : !(this.isUnlocked(vx) || !this.isScopeUnlockable(xx)) && (this.record.unlocks[vx] = Hx, !0)
+      }
+      takeUnannouncedOutOfGame() {
+        const {
+          announcedOutOfGame: xx
+        } = this.record, Ex = px.c.filter((Ex => this.isUnlocked(Ex) && !xx.includes(Ex)));
+        return this.record.announcedOutOfGame = (0, Bx.p)([...xx, ...Ex]), Ex
+      }
+      markModePlayed(xx, Ex) {
+        const Hx = this.Xp.getModeKey(xx);
+        return !this.record.modesPlayed.includes(Hx) && this.record.modesPlayed.length < Bx.e && this.record.modesPlayed.push(Hx), this.evaluateDerivedUnlocks(Ex)
+      }
+      evaluateDerivedUnlocks(xx) {
+        const Ex = this.release.shown.globalSet,
+          Hx = [];
+        let Kx;
+        do {
+          Kx = Hx.length;
+          const vx = this.getDerivedCounters();
+          for (const Kx of rx.z) Object.hasOwn(Ex.counters, Kx) && Hx.push(...this.unlockTargetsAt(Ex, Kx, vx[Kx], xx))
+        } while (Hx.length > Kx);
+        return Hx
+      }
+      getUnlockSteps(xx) {
+        return xx.map((xx => {
+          const Ex = this.Xp.getDefinition(xx);
+          return {
+            key: xx,
+            unlockedAt: this.record.unlocks[xx],
+            xp: Ex ? (0, rx._)(Ex) : 0
+          }
+        }))
+      }
+      claimWithoutMeta(xx, Ex) {
+        const Hx = (0, Kx.i)(xx);
+        return !!(Hx && this.isClaimable(xx) && this.isScopeUnlockable(Hx.scope)) && (this.record.claims[xx] = Ex, !0)
+      }
+      getClaimSteps(xx) {
+        const Ex = xx.map((xx => {
+          const Ex = this.Xp.getDefinition(xx);
+          return Ex ? (0, rx._)(Ex) : 0
+        }));
+        let Hx = this.getXp();
+        for (const rx of Ex) Hx -= rx;
+        let Kx = (0, cx.i)(Hx).level;
+        return xx.map(((xx, rx) => {
+          Hx += Ex[rx];
+          const vx = (0, cx.i)(Hx).level,
+            Bx = {
+              key: xx,
+              xp: Ex[rx],
+              newLevel: vx > Kx ? vx : null
+            };
+          return Kx = vx, Bx
+        }))
+      }
+      setShowcase(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const Hx = xx.length <= Bx.f && new Set(xx).size === xx.length && xx.every((xx => this.isUnlocked(xx) && null !== this.Xp.getDefinition(xx) && this.release.isKeyShown(xx)));
+        return Hx && (this.record.showcase = [...xx], this.record.showcaseChosenAt = Math.max(Ex, this.record.showcaseChosenAt + 1)), Hx
+      }
+      unlockStoredTargets(xx, Ex) {
+        const Hx = this.Xp.getAchievementSet(xx);
+        return Hx ? Object.keys(Hx.counters).flatMap((xx => "derived" === (0, rx.D)(Hx, xx) ? [] : this.unlockReachedTargets(Hx, xx, Ex))) : []
+      }
+      getStoredCounterSet(xx, Ex, Hx) {
+        const Kx = this.Xp.getAchievementSet(xx);
+        return Kx && Object.hasOwn(Kx.counters, Ex) && (0, rx.D)(Kx, Ex) === Hx ? Kx : null
+      }
+      addToSum(xx, Ex, Hx) {
+        var rx;
+        const vx = this.getStoredCounterSet(xx, Ex, "sum");
+        if (!vx || !(Number.isSafeInteger(Hx) && Hx > 0)) return console.warn(`Ignored achievement increment of ${xx}/${Ex} by ${Hx}`), null;
+        const Bx = (0, Kx.f)(xx, Ex);
+        return this.record.counters[Bx] = (null !== (rx = this.record.counters[Bx]) && void 0 !== rx ? rx : 0) + Hx, vx
+      }
+      unlockReachedTargets(xx, Ex, Hx) {
+        const rx = this.unlockTargetsAt(xx, Ex, this.record.counters[(0, Kx.f)(xx.scope, Ex)], Hx);
+        return rx.length > 0 ? [...rx, ...this.evaluateDerivedUnlocks(Hx)] : []
+      }
+      unlockTargetsAt(xx, Ex, Hx, vx) {
+        const Bx = [];
+        if (!this.isScopeUnlockable(xx.scope)) return Bx;
+        for (const ox of (0, rx.M)(xx, Ex)) {
+          const Ex = (0, Kx.f)(xx.scope, ox),
+            fx = xx.achievements[ox];
+          !(0, rx.gb)(fx, 1e3 * vx) && !this.isUnlocked(Ex) && Hx >= fx.progress.target && (this.record.unlocks[Ex] = vx, this.record.showcase = (0, Tx.b)(this.Xp, Ex, this.record.showcase), Bx.push(Ex))
+        }
+        return Bx
+      }
+    }
+    const Px = (0, Kx.f)(rx.eb, "modes_played");
 
-    function Lf(ff) {
-      return ef.find((tf => tf.exactMatch ? ff === tf.name : ff.includes(tf.name)))
+    function Zx(xx) {
+      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vx.c;
+      const Hx = {
+          ...(0, Bx.h)(),
+          unlocks: {
+            ...xx.unlocks
+          },
+          claims: {
+            ...xx.claims
+          },
+          counters: {
+            ...xx.counters
+          }
+        },
+        Kx = (0, ox.e)(Ex, xx.releasedScopes),
+        rx = new hx(Hx, Ex, void 0, Kx),
+        fx = {
+          ...xx.counters
+        };
+      for (const [vx, Bx] of Object.entries(rx.getShownDerivedCounters())) vx !== Px && (fx[vx] = Bx);
+      const cx = rx.getClaimableKeys();
+      return {
+        hasRecord: xx.hasRecord,
+        releasedScopes: xx.releasedScopes,
+        shown: Kx.shown,
+        scopes: [...xx.scopes],
+        rewardScopes: [...xx.rewardScopes],
+        unlocks: xx.unlocks,
+        claims: xx.claims,
+        counters: fx,
+        xp: rx.getXp(),
+        level: rx.getLevel(),
+        unclaimed: cx,
+        claimable: cx.filter((Hx => Ex.isClaimableIn(Hx, xx.rewardScopes))),
+        showcase: Kx.shown.getKnownKeys(xx.showcase),
+        creatorGames: xx.creatorGames,
+        creatorSet: xx.creatorSet,
+        companions: xx.companions,
+        ...!0 === xx.hidden && {
+          hidden: !0
+        }
+      }
+    }
+  },
+  42469: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      AchievementClientState: () => Sx,
+      achievementClientState: () => ux
+    });
+    var Kx = Hx(142),
+      rx = Hx(30),
+      vx = Hx(40217),
+      Bx = Hx(40840),
+      ox = Hx(40228),
+      fx = Hx(4199),
+      cx = Hx(42492),
+      Tx = Hx(42484),
+      px = Hx(42471),
+      hx = Hx(42474),
+      Px = Hx(2437),
+      Zx = Hx(1646),
+      jx = Hx(1659);
+    class Yx {
+      constructor() {
+        this.listeners = new Set, this.held = []
+      }
+      subscribe(xx) {
+        return this.listeners.add(xx), this.held.length > 0 && queueMicrotask((() => {
+          const xx = this.held;
+          this.held = [];
+          for (const Ex of xx) this.tell(Ex)
+        })), () => {
+          this.listeners.delete(xx)
+        }
+      }
+      emit(xx) {
+        0 === this.listeners.size ? this.held.push(xx) : this.tell(xx)
+      }
+      dropHeld() {
+        this.held = []
+      }
+      tell(xx) {
+        for (const Ex of this.listeners) Ex(xx)
+      }
+    }
+    class Sx {
+      constructor(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vx.c;
+        this.sender = xx, this.Xp = Ex, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new Yx, this.backfills = new Yx, this.claimed = new Yx, this.announced = new Set, this.snapshot = this.buildSnapshot(dx())
+      }
+      getSnapshot() {
+        return this.snapshot
+      }
+      subscribe(xx) {
+        return this.listeners.add(xx), () => {
+          this.listeners.delete(xx)
+        }
+      }
+      onUnlock(xx) {
+        return this.unlocks.subscribe(xx)
+      }
+      onBackfill(xx) {
+        return this.backfills.subscribe(xx)
+      }
+      onClaimed(xx) {
+        return this.claimed.subscribe(xx)
+      }
+      setRequestSender(xx) {
+        const Ex = this.sender;
+        return this.sender = xx, Ex
+      }
+      applyServerMessage(xx) {
+        const Ex = (0, Bx.h)(xx);
+        Ex && this.apply(Ex)
+      }
+      setShowcase(xx) {
+        return xx.length <= ox.f && new Set(xx).size === xx.length && xx.every((xx => Object.hasOwn(this.snapshot.unlocks, xx) && null !== this.snapshot.shown.getDefinition(xx))) && this.sendShown({
+          achKind: "setShowcase",
+          achKeys: [...xx]
+        }, {
+          ...this.snapshot,
+          showcase: [...xx]
+        })
+      }
+      claim(xx) {
+        const Ex = [...new Set(xx)].filter((xx => this.snapshot.claimable.includes(xx)));
+        let Hx = !1;
+        for (let Kx = 0; Kx < Ex.length; Kx += Bx.d) {
+          const xx = Ex.slice(Kx, Kx + Bx.d);
+          if (!this.sendShown({
+              achKind: "claim",
+              achKeys: xx
+            }, this.withClaimed(xx))) break;
+          Hx = !0
+        }
+        return Hx
+      }
+      claimAll(xx) {
+        const Ex = this.snapshot.claimable.filter((Ex => {
+          var Hx;
+          return null === xx || (null === (Hx = (0, fx.i)(Ex)) || void 0 === Hx ? void 0 : Hx.scope) === xx
+        }));
+        return Ex.length > 0 && this.sendShown({
+          achKind: "claimAll",
+          achScope: xx
+        }, this.withClaimed(Ex))
+      }
+      sendShown(xx, Ex) {
+        const Hx = this.snapshot;
+        return this.snapshot = Ex, this.notify(), !!this.sender.send(xx) || (this.snapshot === Ex && (this.snapshot = Hx, this.notify()), !1)
+      }
+      apply(xx) {
+        switch (xx.achKind) {
+          case "snapshot":
+            return void this.applySnapshot(xx);
+          case "unlock":
+            return void this.applyUnlock(xx);
+          case "claimed": {
+            const Ex = (0, px.e)(xx);
+            return this.markClaimed(Ex.keys), this.claimed.emit(Ex), void rx.l.ap("achievementsClaimed")
+          }
+          case "progress":
+            return this.snapshot = this.buildSnapshot({
+              ...this.snapshot,
+              hasRecord: !0,
+              counters: {
+                ...this.snapshot.counters,
+                ...xx.achCounters
+              }
+            }), void this.notify();
+          case "seeded":
+            for (const Ex of xx.achKeys) this.announced.add(Ex);
+            return void this.backfills.emit({
+              scope: xx.achScope,
+              keys: xx.achKeys
+            });
+          case "levelUp":
+            return;
+          case "ui":
+            return void this.applyShown(xx.achShown)
+        }
+      }
+      applyShown(xx) {
+        const Ex = !xx;
+        if (Ex !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
+          if (this.announced.clear(), Ex)
+            for (const xx of [this.unlocks, this.backfills, this.claimed]) xx.dropHeld();
+          this.snapshot = this.buildSnapshot({
+            ...dx(),
+            ...Ex ? {
+              hidden: !0
+            } : {}
+          }), this.notify()
+        }
+      }
+      applySnapshot(xx) {
+        var Ex;
+        const Hx = xx.achCreatorSet;
+        for (const Kx of this.announced) Object.hasOwn(xx.achUnlocks, Kx) || this.announced.delete(Kx);
+        this.snapshot = this.buildSnapshot({
+          hasRecord: !0,
+          releasedScopes: null !== (Ex = xx.achReleasedScopes) && void 0 !== Ex ? Ex : [],
+          scopes: xx.achScopes,
+          rewardScopes: xx.achRewardScopes,
+          unlocks: Gx(xx.achUnlocks),
+          claims: Gx(xx.achClaims),
+          counters: Gx(xx.achCounters),
+          companions: Gx(xx.achCompanions),
+          showcase: xx.achShowcase,
+          creatorGames: xx.achCreatorGames.map((xx => {
+            let {
+              achScope: Ex,
+              achGameName: Hx,
+              achPlayedAt: Kx
+            } = xx;
+            return {
+              scope: Ex,
+              name: Hx,
+              playedAt: Kx
+            }
+          })),
+          creatorSet: Hx && {
+            game: {
+              scope: Hx.achScope,
+              name: Hx.achGameName
+            },
+            achievements: Hx.achAchievements.map((xx => {
+              let {
+                achId: Ex,
+                achTitle: Hx,
+                achDescription: Kx,
+                achTarget: rx
+              } = xx;
+              return {
+                id: Ex,
+                title: Hx,
+                description: Kx,
+                ...null === rx ? {} : {
+                  target: rx
+                }
+              }
+            }))
+          }
+        }), this.notify()
+      }
+      applyUnlock(xx) {
+        const {
+          achKey: Ex
+        } = xx;
+        if (this.announced.has(Ex)) return;
+        this.announced.add(Ex);
+        const Hx = {
+            ...this.snapshot.unlocks,
+            [Ex]: xx.achUnlockedAt
+          },
+          Kx = (0, cx.b)(this.Xp, Ex, this.snapshot.showcase),
+          rx = this.withCreatorGameFirst(Ex, xx.achUnlockedAt),
+          vx = xx.achWith,
+          Bx = null === vx ? this.snapshot.companions : {
+            ...this.snapshot.companions,
+            [Ex]: vx
+          };
+        this.snapshot = this.buildSnapshot({
+          ...this.snapshot,
+          hasRecord: !0,
+          unlocks: Hx,
+          showcase: Kx,
+          creatorGames: rx,
+          companions: Bx
+        }), this.notify(), this.unlocks.emit({
+          key: Ex,
+          unlockedAt: xx.achUnlockedAt,
+          companion: vx
+        })
+      }
+      markClaimed(xx) {
+        const Ex = this.withClaimed(xx);
+        Ex !== this.snapshot && (this.snapshot = Ex, this.notify())
+      }
+      withClaimed(xx) {
+        const Ex = xx.filter((xx => !Object.hasOwn(this.snapshot.claims, xx)));
+        if (0 === Ex.length) return this.snapshot;
+        const Hx = Math.floor(Date.now() / 1e3),
+          Kx = Gx(this.snapshot.claims);
+        for (const rx of Ex) Kx[rx] = Hx;
+        return this.buildSnapshot({
+          ...this.snapshot,
+          claims: Kx
+        })
+      }
+      withCreatorGameFirst(xx, Ex) {
+        var Hx;
+        const {
+          creatorGames: Kx,
+          creatorSet: rx
+        } = this.snapshot, vx = null === (Hx = (0, fx.i)(xx)) || void 0 === Hx ? void 0 : Hx.scope;
+        if (!rx || vx !== rx.game.scope) return Kx;
+        const Bx = Kx.filter((xx => xx.scope !== vx));
+        return [{
+          scope: vx,
+          name: rx.game.name,
+          playedAt: Ex
+        }, ...Bx].slice(0, ox.l)
+      }
+      buildSnapshot(xx) {
+        return (0, hx.b)(xx, this.Xp)
+      }
+      notify() {
+        for (const xx of this.listeners) xx()
+      }
+    }
+
+    function dx() {
+      return {
+        hasRecord: !1,
+        releasedScopes: Tx.c.releasedSets,
+        scopes: [],
+        rewardScopes: [],
+        unlocks: (0, Kx.f)(),
+        claims: (0, Kx.f)(),
+        counters: (0, Kx.f)(),
+        showcase: [],
+        creatorGames: [],
+        creatorSet: null,
+        companions: (0, Kx.f)()
+      }
+    }
+
+    function Gx(xx) {
+      const Ex = (0, Kx.f)();
+      for (const Hx in xx) Ex[Hx] = xx[Hx];
+      return Ex
+    }
+    const ux = new Sx(new class {
+      constructor() {
+        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, jx.c.subscribe("connectedGameChanged", (() => {
+          (0, Zx.c)().websocketUrl !== this.queuedFor && this.dropQueued()
+        }))
+      }
+      send(xx) {
+        if (null === (0, Zx.c)().websocketUrl) return !1;
+        0 === this.queued.length && (this.queuedFor = (0, Zx.c)().websocketUrl), this.queued.push(xx);
+        try {
+          this.flush()
+        } catch (Ex) {
+          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Ex), !1
+        }
+        return !0
+      }
+      dropQueued() {
+        this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
+      }
+      flush() {
+        const xx = Date.now();
+        for (; this.sentAtMs.length > 0 && xx - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
+        for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
+          const Ex = this.queued.shift();
+          Px.gameBridge.send("achievementRequest", Ex), this.sentAtMs.push(xx)
+        }
+        this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
+          this.timer = null;
+          try {
+            this.flush()
+          } catch (xx) {
+            this.dropQueued(), console.warn("Dropped achievement requests", xx)
+          }
+        }), this.sentAtMs[0] + 1e4 - xx))
+      }
+    })
+  },
+  42484: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Tx,
+      g: () => fx,
+      j: () => cx
+    });
+    var Kx = Hx(40221),
+      rx = Hx(4211),
+      vx = Hx(4199),
+      Bx = Hx(4202);
+
+    function ox(xx) {
+      return (0, rx.f)() || Kx.g.includes(xx)
+    }
+
+    function fx(xx, Ex) {
+      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      return (0, rx.f)() || (0, Kx.e)(xx, Ex, Hx)
+    }
+
+    function cx(xx, Ex) {
+      return Ex === Bx.eb || (0, vx.g)(Ex) || ("all" === xx || xx.includes(Ex)) && ox(Ex)
+    }
+    const Tx = {
+      writes: !0,
+      ui: !0,
+      disabledScopes: [],
+      releasedSets: (0, rx.f)() ? "all" : [],
+      reason: "",
+      by: "",
+      changedAtMs: 0
+    };
+    new Set(Object.keys(Tx)), new Set(["rewards", "unreleasedSets", "playXpRates"])
+  },
+  42480: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => jx
+    });
+    var Kx = Hx(142),
+      rx = Hx(42484),
+      vx = Hx(4199),
+      Bx = Hx(40217),
+      ox = Hx(4202);
+
+    function fx(xx) {
+      return (0, ox.bb)(xx, Number.POSITIVE_INFINITY)
+    }
+
+    function cx(xx) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fx(xx)).reduce(((Ex, Hx) => Ex + (0, ox._)(xx.achievements[Hx])), 0)
+    }
+
+    function Tx(xx, Ex, Hx) {
+      return fx(xx).filter((Kx => {
+        const rx = xx.achievements[Kx].progress;
+        return (null === rx || void 0 === rx ? void 0 : rx.counter) === Ex && rx.target > Hx
+      }))
+    }
+
+    function px(xx) {
+      const Ex = Ex => (0, rx.g)(xx.scope, Ex),
+        Hx = Ex => (0, rx.g)(xx.scope, Ex, "counter");
+      return Object.keys(xx.achievements).every(Ex) && Object.keys(xx.counters).every(Hx) ? xx : {
+        ...xx,
+        achievements: (0, Kx.h)(xx.achievements, Ex),
+        counters: (0, Kx.h)(xx.counters, Hx)
+      }
+    }
+    class hx {
+      constructor(xx, Ex) {
+        this.shown = void 0, this.scopes = void 0, this.isScopeShown = xx => (0, vx.g)(xx) || null !== this.shown.getAchievementSet(xx), this.isKeyShown = xx => {
+          var Ex;
+          const Hx = null === (Ex = (0, vx.i)(xx)) || void 0 === Ex ? void 0 : Ex.scope;
+          return void 0 !== Hx && ((0, vx.g)(Hx) || null !== this.shown.getDefinition(xx))
+        }, this.isCounterShown = xx => {
+          const Ex = (0, vx.i)(xx);
+          if (!Ex) return !1;
+          if ((0, vx.g)(Ex.scope)) return !0;
+          const Hx = this.shown.getAchievementSet(Ex.scope);
+          return null !== Hx && Object.hasOwn(Hx.counters, Ex.name)
+        };
+        const Hx = xx.sets.filter((Hx => Hx !== xx.globalSet && (0, rx.j)(Ex, Hx.scope))).map(px),
+          Kx = function(xx, Ex) {
+            const Hx = Ex.reduce(((xx, Ex) => xx + fx(Ex).length), 0),
+              Kx = Ex.filter((xx => fx(xx).length > 0)).length,
+              rx = [...Tx(xx, "achievements_unlocked", Hx), ...Tx(xx, "games_mastered", Kx)],
+              vx = fx(xx).flatMap((Ex => {
+                const Hx = xx.achievements[Ex].progress;
+                return "achievement_xp" === (null === Hx || void 0 === Hx ? void 0 : Hx.counter) ? [{
+                  id: Ex,
+                  target: Hx.target
+                }] : []
+              })).sort(((xx, Ex) => xx.target - Ex.target)),
+              Bx = fx(xx).filter((xx => !rx.includes(xx) && !vx.some((Ex => Ex.id === xx))));
+            let px = cx(xx, Bx) + Ex.reduce(((xx, Ex) => xx + cx(Ex)), 0),
+              hx = 0;
+            for (; hx < vx.length && vx[hx].target <= px;) px += (0, ox._)(xx.achievements[vx[hx].id]), hx++;
+            if (rx.push(...vx.slice(hx).map((xx => xx.id))), 0 === rx.length) return xx;
+            const Px = {
+              ...xx.achievements
+            };
+            for (const ox of rx) delete Px[ox];
+            return {
+              ...xx,
+              achievements: Px
+            }
+          }(px(xx.globalSet), Hx),
+          hx = [Kx, ...Hx],
+          Px = hx.length === xx.sets.length && hx.every((Ex => xx.sets.includes(Ex)));
+        this.shown = Px ? xx : new Bx.b(hx), this.scopes = hx.map((xx => {
+          let {
+            scope: Ex
+          } = xx;
+          return Ex
+        }))
+      }
+    }
+    const Px = new WeakMap,
+      Zx = 16;
+
+    function jx(xx, Ex) {
+      const Hx = "all" === Ex ? "*" : [...Ex].sort().join(",");
+      let Kx = Px.get(xx);
+      Kx || (Kx = new Map, Px.set(xx, Kx));
+      let rx = Kx.get(Hx);
+      return rx || (Kx.size >= Zx && Kx.clear(), rx = new hx(xx, Ex), Kx.set(Hx, rx)), rx
+    }
+  },
+  42492: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox
+    });
+    var Kx = Hx(4199),
+      rx = Hx(4202);
+
+    function vx(xx, Ex) {
+      var Hx, vx;
+      const Bx = (0, Kx.i)(Ex),
+        ox = Bx && xx.getAchievementSet(Bx.scope),
+        fx = null === (Hx = xx.getDefinition(Ex)) || void 0 === Hx || null === (vx = Hx.progress) || void 0 === vx ? void 0 : vx.counter;
+      return ox && void 0 !== fx ? (0, rx.W)(ox, fx).map((xx => (0, Kx.f)(ox.scope, xx))) : []
+    }
+
+    function Bx(xx, Ex, Hx) {
+      const Kx = xx.indexOf(Ex);
+      return Kx >= 0 && Kx < xx.indexOf(Hx) ? Hx : Ex
+    }
+
+    function ox(xx, Ex, Hx) {
+      const Kx = vx(xx, Ex),
+        rx = Hx.map((xx => Bx(Kx, xx, Ex)));
+      return [...new Set(rx)]
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

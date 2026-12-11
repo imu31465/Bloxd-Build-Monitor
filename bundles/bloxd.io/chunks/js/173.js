@@ -1,926 +1,1153 @@
 export const id = 173;
 export const ids = [173];
 export const modules = {
-  41998: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Ef,
-      e: () => af
+  9104: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Zx,
+      h: () => ux,
+      i: () => jx,
+      k: () => Gx
     });
-    var bf = If(39553),
-      ef = If(42e3),
-      Lf = If(5315),
-      nf = If(2850);
+    var Kx = Hx(76),
+      rx = Hx(9112),
+      vx = Hx(6256),
+      Bx = Hx(1670),
+      ox = Hx(4667),
+      fx = Hx(1311),
+      cx = Hx.n(fx),
+      Tx = Hx(1662),
+      px = Hx(2185),
+      hx = Hx(9095),
+      Px = Hx(1482);
 
-    function Ef() {
-      (0, nf.h)() && (0, bf.k)()
-    }
-
-    function af() {
-      (0, Lf.j)() && (0, ef.h)()
-    }
-  },
-  42015: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => df,
-      e: () => sf
-    });
-    var bf = If(42022),
-      ef = If(41984),
-      Lf = If(6172),
-      nf = If(987),
-      Ef = If(39803),
-      af = If(41998);
-    async function df(ff, tf) {
-      return await Promise.all([(0, Lf.h)(void 0, !0), (0, nf.l)()]), (0, af.c)(), (0, af.e)(), (0, bf.r)(ff, ef.h, {
-        ...tf,
-        memoryMaximumBytes: (0, Ef.o)()
+    function Zx(xx) {
+      let {
+        label: Ex,
+        onClick: Hx,
+        checked: Kx,
+        circleInfoText: rx,
+        className: ox,
+        disabled: fx,
+        note: Tx
+      } = xx;
+      return (0, Px.jsxs)("div", {
+        "aria-disabled": fx || void 0,
+        "data-pad-focusable": !0,
+        className: cx()("SettingBox CheckboxContainer", {
+          [ox]: ox,
+          SettingBoxDisabled: fx
+        }),
+        onClick: () => {
+          fx || Hx(!Kx)
+        },
+        children: [(0, Px.jsxs)("div", {
+          className: "CheckboxInputAndText",
+          children: [(0, Px.jsx)("label", {
+            className: "CheckboxClickableLabel",
+            children: (0, Px.jsx)(vx.d, {
+              className: "SettingsCheckbox",
+              checked: Kx,
+              disabled: fx,
+              onChange: () => {}
+            })
+          }), (0, Px.jsxs)("div", {
+            className: "CheckboxText",
+            children: [Ex, rx && (0, Px.jsx)("span", {
+              onClick: xx => xx.stopPropagation(),
+              children: (0, Px.jsx)(Bx.d, {
+                className: "SettingsTextInputCircleInfo",
+                hoverInfo: rx
+              })
+            })]
+          })]
+        }), Tx && (0, Px.jsx)("div", {
+          className: "SettingNote",
+          children: Tx
+        })]
       })
     }
-    async function sf() {
-      return await (0, Lf.h)(void 0, !0), (0, bf.w)((0, Ef.o)())
-    }
-  },
-  41994: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/bloxd_wasm_models_bg.5a5d21654d418cdff383.wasm"
-  },
-  41986: (ff, tf, If) => {
-    ff.exports = If.p + "static/media/bloxd_wasm_workers_bg.1ad83a2f9fc2b5ff1fe7.wasm"
-  },
-  42022: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => wf,
-      h: () => Tf,
-      j: () => lf,
-      l: () => of,
-      o: () => kf,
-      r: () => Cf,
-      s: () => Uf,
-      w: () => rf
-    });
-    var bf = If(3087),
-      ef = If(3101),
-      Lf = If(39553),
-      nf = If(8754),
-      Ef = If(6818),
-      af = If(42e3);
-    let df = null,
-      sf = !1;
-    const Df = new Map,
-      zf = new Map;
-    let uf = null;
 
-    function Xf(ff) {
-      const tf = tf => ff.filter((ff => Df.get(ff)?.state === tf)).length,
-        If = tf("compiled");
-      return If > 0 && If === ff.length ? "compiled" : If + tf("compiling") > 0 ? "compiling" : "none"
+    function jx(xx) {
+      let {
+        name: Ex,
+        onChange: Hx,
+        min: rx,
+        max: vx,
+        step: ox,
+        initValue: fx,
+        circleInfoText: Tx,
+        format: px,
+        formatLabel: hx = px,
+        className: Zx,
+        padStep: jx,
+        disabled: Yx = !1,
+        selectableMax: Sx,
+        cappedNote: Gx,
+        cappedNoteOnPush: ux = !1,
+        note: ax,
+        onChangeComplete: Rx,
+        labelAction: tx
+      } = xx;
+      const [Ax, bx] = (0, Kx.useState)(fx), Qx = (0, Kx.useRef)(fx), [nx, wx] = (0, Kx.useState)(!1);
+      (0, Kx.useEffect)((() => {
+        fx !== Qx.current && wx(!1), Qx.current = fx, bx(fx)
+      }), [fx]), (0, Kx.useEffect)((() => {
+        wx(!1)
+      }), [Sx]);
+      const Dx = void 0 !== Sx && Sx < vx,
+        Fx = Dx ? {
+          "--slider-selectable": (Sx - rx) / (vx - rx)
+        } : void 0,
+        Xx = Dx && Gx && (!ux || nx) ? Gx : ax,
+        qx = (0, Px.jsxs)("div", {
+          className: "SliderText",
+          children: [`${Ex}: ${hx?hx(Ax):Ax}`, Tx && (0, Px.jsx)(Bx.d, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: Tx
+          })]
+        });
+      return (0, Px.jsxs)("div", {
+        className: cx()("SettingBox SettingsSliderDiv", {
+          [Zx]: Zx,
+          SettingBoxDisabled: Yx,
+          SliderCapped: Dx
+        }),
+        style: Fx,
+        children: [void 0 === tx && qx, void 0 !== tx && (0, Px.jsxs)("div", {
+          className: "SliderHeader",
+          children: [qx, tx]
+        }), (0, Px.jsx)("div", {
+          className: "SliderDiv",
+          children: (0, Px.jsx)(dx, {
+            value: Ax,
+            min: rx,
+            max: vx,
+            step: ox,
+            onChange: xx => {
+              if (Dx && xx > Sx && wx(!0), Dx && xx >= Sx && Ax === Sx) return;
+              const Ex = Dx ? Math.min(xx, Sx) : xx;
+              Dx && Ex < Sx && wx(!1), Qx.current = Ex, bx(Ex), Hx(Ex)
+            },
+            onChangeComplete: Rx && (() => {
+              Rx(Qx.current)
+            }),
+            format: px,
+            padStep: jx,
+            disabled: Yx
+          })
+        }), Xx && (0, Px.jsx)("div", {
+          className: "SettingNote",
+          children: Xx
+        })]
+      })
+    }
+    const Yx = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+
+    function Sx(xx) {
+      var Ex;
+      return (null !== (Ex = String(xx).split(".")[1]) && void 0 !== Ex ? Ex : "").length
     }
 
-    function of() {
-      return uf ?? Xf([...Df.keys()])
-    }
-
-    function Cf(ff, tf, If) {
-      if (null === df) df = Of(ff, tf, If?.memoryMaximumBytes);
-      else if (function(ff, tf, If) {
-          tf !== ff.build ? console.warn(`Bloxd wasm: ${tf.name} was asked for after ${ff.build.name} started loading, which this thread keeps`) : If.name !== ff.workers.name && console.warn(`Bloxd wasm: ${If.name} was asked for workers after ${ff.workers.name}, which this thread keeps`)
-        }(df, ff, tf), df.recycled && null !== df.ls.compiled) return df = Jf(df.build, df.workers, df.ls.compiled, If?.memoryMaximumBytes ?? df.memoryMaximumBytes), df.loaded;
-      return If?.reloadFailedDownload && !sf && (0, bf.V)() && (sf = !0, df = Of(df.build, df.workers, df.memoryMaximumBytes)), df.loaded
-    }
-
-    function wf() {
-      return null !== df && !df.recycled && null !== df.ls.compiled && "ready" === (0, bf.t)() && (0, bf.j)() === df.build && "function" === typeof df.build.bindings.mD
-    }
-
-    function Uf() {
-      return !(null === df || !wf()) && (df.build.bindings.mD(), (0, bf.X)(), zf.clear(), df = {
-        ...df,
-        loaded: (0, ef.g)((ff => {
-          ff(!1)
-        })),
-        recycled: !0
-      }, !0)
-    }
-
-    function Jf(ff, tf, If, ef) {
-      const Lf = (0, bf.E)((() => ((0, Ef.n)(), zf.clear(), zf.set(ff.name, {
-        path: "ls",
-        ms: 0
-      }), zf.set(tf.name, {
-        path: "ls",
-        ms: 0
-      }), Promise.resolve(If))), ff, ef);
-      return {
-        build: ff,
-        workers: tf,
-        memoryMaximumBytes: ef,
-        loaded: Lf,
-        ls: {
-          compiled: If
+    function dx(xx) {
+      let {
+        value: Ex,
+        min: Hx,
+        max: vx,
+        step: Bx,
+        onChange: ox,
+        orientation: fx,
+        reverse: cx,
+        setIsChanging: Tx,
+        tooltip: px,
+        labels: Zx,
+        handleLabel: jx,
+        format: dx,
+        onChangeStart: Gx,
+        onChangeComplete: ux,
+        padStep: ax,
+        disabled: Rx = !1
+      } = xx;
+      const tx = (0, Kx.useRef)(null),
+        Ax = (0, Kx.useRef)(null);
+      (0, Kx.useLayoutEffect)((() => {
+        var xx, Ex, Hx;
+        const Kx = null !== (xx = null === (Ex = tx.current) || void 0 === Ex ? void 0 : Ex.querySelector(".rangeslider")) && void 0 !== xx ? xx : null;
+        null === Kx || void 0 === Kx || Kx.setAttribute("data-pad-slider", ""), null === Kx || void 0 === Kx || Kx.setAttribute("data-pad-focusable", ""), null === Kx || void 0 === Kx || null === (Hx = Kx.querySelector(".rangeslider__handle")) || void 0 === Hx || Hx.setAttribute("data-pad-slider-handle", ""), Ax.current = Kx
+      }), []), (0, Kx.useLayoutEffect)((() => {
+        var xx, Ex;
+        Rx ? null === (xx = Ax.current) || void 0 === xx || xx.setAttribute("aria-disabled", "true") : null === (Ex = Ax.current) || void 0 === Ex || Ex.removeAttribute("aria-disabled")
+      }), [Rx]);
+      const bx = Math.max(Sx(Bx), Sx(Hx)),
+        Qx = xx => {
+          if (xx >= vx) return vx;
+          if (xx <= Hx) return Hx;
+          const Ex = Number((Math.round((xx - Hx) / Bx) * Bx + Hx).toFixed(bx));
+          return Math.min(vx, Math.max(Hx, Ex))
         },
-        recycled: !1
-      }
-    }
-
-    function rf(ff) {
-      if (null === df) return (0, ef.g)((ff => {
-        ff(!1)
-      }));
-      if (!df.recycled && (0, bf.U)()) {
-        const {
-          build: tf,
-          workers: If,
-          ls: bf
-        } = df, ef = ff ?? df.memoryMaximumBytes;
-        df = null === bf.compiled ? Of(tf, If, ef) : Jf(tf, If, bf.compiled, ef)
-      }
-      return df.loaded
-    }
-
-    function Tf(ff, tf) {
-      if (null !== df) return (0, ef.e)([]);
-      const If = ff.filter((ff => !Df.has(ff.name))).map((ff => {
-        const If = new AbortController,
-          bf = () => {
-            Ef.downloaded = !1, null !== df && If.abort()
+        nx = (0, Kx.useRef)(ux);
+      nx.current = ux, (0, Kx.useEffect)((() => {
+        const xx = tx.current;
+        if (!xx) return;
+        const Ex = xx => {
+          var Ex;
+          Yx.has(xx.key) && (null === (Ex = nx.current) || void 0 === Ex || Ex.call(nx))
+        };
+        return xx.addEventListener("keyup", Ex), () => {
+          xx.removeEventListener("keyup", Ex)
+        }
+      }), []);
+      const wx = (0, Kx.useRef)(null),
+        Dx = (0, Kx.useRef)((() => {}));
+      Dx.current = () => {
+        null === Tx || void 0 === Tx || Tx(!1), null === ux || void 0 === ux || ux()
+      }, (0, Kx.useLayoutEffect)((() => {
+        const xx = wx.current,
+          Ex = tx.current;
+        let Hx = !1;
+        const Kx = () => {
+            xx.state.active && xx.handleEnd()
           },
-          Ef = {
-            compiled: (0, Lf.e)((() => (0, af.b)(ff, (0, nf.e)(ff.name, "ahead"), {
-              priority: tf,
-              Ht: If.signal,
-              onDownloaded: () => {
-                Ef.downloaded = !0
-              },
-              onRefetch: bf,
-              retries: {
-                onRetry: bf
-              }
-            }))),
-            cancel: If,
-            downloaded: !1,
-            state: "compiling"
+          rx = xx => {
+            Hx = Array.from(xx.touches).some((xx => xx.target instanceof Node && Ex.contains(xx.target))), "touchcancel" !== xx.type || Hx || Kx()
+          },
+          vx = () => {
+            Hx || document.hasFocus() || Kx()
+          },
+          Bx = xx => {
+            Hx || xx.buttons !== 1 << [0, 2, 1][xx.button] || Kx()
           };
-        return Df.set(ff.name, Ef), (0, ef.g)((tf => {
-          (0, ef.s)(Ef.compiled, (() => {
-            Ef.downloaded = !0, Ef.state = "compiled", tf()
-          }), (bf => {
-            Ef.state = "failed", If.signal.aborted || console.warn(`Bloxd wasm: ${ff.name}'s compile ahead of the load failed: the load compiles it afresh`, bf), tf()
+        return Ex.addEventListener("touchstart", rx, !0), Ex.addEventListener("touchend", rx, !0), Ex.addEventListener("touchcancel", rx, !0), window.addEventListener("blur", vx), document.addEventListener("mousedown", Bx, !0), () => {
+          Ex.removeEventListener("touchstart", rx, !0), Ex.removeEventListener("touchend", rx, !0), Ex.removeEventListener("touchcancel", rx, !0), window.removeEventListener("blur", vx), document.removeEventListener("mousedown", Bx, !0), document.removeEventListener("mousemove", xx.handleDrag), document.removeEventListener("mouseup", xx.handleEnd), xx.state.active && Dx.current()
+        }
+      }), []);
+      const Fx = (0, Kx.useRef)(!1);
+      return (0, hx.f)(Ax, {
+        adjust: xx => {
+          if (Rx) return;
+          const Kx = null !== ax && void 0 !== ax ? ax : Math.max(Bx, Math.round((vx - Hx) / 20 / Bx) * Bx),
+            rx = Qx(Ex + xx * Kx * (cx ? -1 : 1));
+          rx !== Ex && (null === Gx || void 0 === Gx || Gx(), ox(rx), null === ux || void 0 === ux || ux())
+        },
+        setFraction: xx => {
+          if (Rx) return;
+          const Kx = Qx(Hx + (cx ? 1 - xx : xx) * (vx - Hx));
+          Kx !== Ex && (Fx.current || (Fx.current = !0, null === Gx || void 0 === Gx || Gx()), ox(Kx))
+        },
+        endDrag: () => {
+          Fx.current && (Fx.current = !1, null === ux || void 0 === ux || ux())
+        }
+      }), (0, Px.jsx)("div", {
+        ref: tx,
+        style: {
+          display: "contents"
+        },
+        children: (0, Px.jsx)(rx.e, {
+          ref: wx,
+          value: Ex,
+          min: Hx,
+          max: vx,
+          step: Bx,
+          onChange: (xx, Ex) => {
+            if ("keydown" !== Ex.type) {
+              if ("mousemove" === Ex.type && 0 === Ex.buttons) return void wx.current.handleEnd();
+              if (wx.current.state.limit <= 0) return
+            }
+            ox(Qx(xx))
+          },
+          orientation: fx,
+          reverse: cx,
+          tooltip: px,
+          labels: Zx,
+          handleLabel: jx,
+          format: dx,
+          onChangeStart: () => {
+            null === Gx || void 0 === Gx || Gx(), null === Tx || void 0 === Tx || Tx(!0)
+          },
+          onChangeComplete: () => {
+            Dx.current()
+          }
+        })
+      })
+    }
+    async function Gx() {
+      const xx = Tx.NotificationProvider.showPromptPopup({
+        title: "settingsMenu:reloadPagePopupTitle",
+        subtitle: "settingsMenu:reloadPagePopupSubtitle",
+        confirmText: "settingsMenu:reloadPagePopupConfirm",
+        confirmTooltip: "",
+        cancelText: "general:cancel",
+        cancelTooltip: ""
+      });
+      !0 === await xx.getResult() && (0, px.reloadBloxd)()
+    }
+
+    function ux(xx) {
+      let {
+        label: Ex,
+        options: Hx,
+        value: Kx,
+        onChange: rx,
+        circleInfoText: vx
+      } = xx;
+      return (0, Px.jsxs)("div", {
+        className: "SettingBox SegmentedSettingRow",
+        children: [(0, Px.jsxs)("div", {
+          className: "SliderText",
+          children: [Ex, vx && (0, Px.jsx)(Bx.d, {
+            className: "SettingsTextInputCircleInfo",
+            hoverInfo: vx
+          })]
+        }), (0, Px.jsx)(ox.d, {
+          ariaLabel: Ex,
+          options: Hx,
+          value: Kx,
+          onChange: rx
+        })]
+      })
+    }
+  },
+  9081: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => sx
+    });
+    var Kx = Hx(76),
+      rx = Hx(1857),
+      vx = Hx(8978),
+      Bx = Hx(444),
+      ox = Hx(468),
+      fx = Hx(1873),
+      cx = Hx(1781),
+      Tx = Hx(1845),
+      px = Hx(1772),
+      hx = Hx(1670),
+      Px = Hx(1957),
+      Zx = Hx(4559),
+      jx = Hx(5129),
+      Yx = Hx(6449),
+      Sx = Hx(1326),
+      dx = Hx(1834),
+      Gx = Hx(113),
+      ux = Hx(1391);
+    const ax = Hx.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var Rx = Hx(1311),
+      tx = Hx.n(Rx),
+      Ax = Hx(1700),
+      bx = Hx(1662),
+      Qx = Hx(8972),
+      nx = Hx(1482);
+    const wx = (0, Kx.lazy)((() => Promise.all([Hx.e(142), Hx.e(104), Hx.e(174), Hx.e(175), Hx.e(151), Hx.e(688)]).then((() => Hx(9013))).then((xx => ({
+      default: xx.ShaderPackPublishForm
+    })))));
+
+    function Dx(xx) {
+      let {
+        details: Ex,
+        owner: Hx,
+        onChanged: rx
+      } = xx;
+      const {
+        t: Bx
+      } = (0, ux.J)(), ox = (0, Tx.useNavigatePreserveSearch)(), {
+        userContext: fx
+      } = (0, Sx.c)(), [hx, Px] = (0, Kx.useState)(!1), [Zx, jx] = (0, Kx.useState)(null), [Yx, Gx] = (0, Kx.useState)(!1), {
+        packId: ax,
+        name: Rx,
+        description: Dx,
+        live: Fx
+      } = Ex;
+      async function Xx(xx) {
+        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rx;
+        Px(!0), jx(null);
+        try {
+          await xx(), Ex()
+        } catch (Hx) {
+          console.error("Failed to change a shader pack", Hx), jx((0, Qx.D)(Hx, Bx, "shaderPackListing:ownerActionFailed"))
+        } finally {
+          Px(!1)
+        }
+      }
+      const qx = (0, Qx.x)(fx);
+      return (0, nx.jsxs)("section", {
+        className: "ShaderPackOwnerPanel",
+        children: [(0, nx.jsx)("h2", {
+          className: "ShaderPackSectionTitle",
+          children: Bx("general:manage")
+        }), (0, Qx.eb)(Hx, !(null === Fx || void 0 === Fx || !Fx.renderId), Date.now(), Bx).map((xx => (0, nx.jsxs)("div", {
+          className: tx()("ShaderPackOwnerNotice", {
+            Warning: "warning" === xx.tone
+          }),
+          children: [(0, nx.jsx)(Ax.c, {
+            name: "warning" === xx.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, nx.jsxs)("div", {
+            children: [xx.text, xx.detail && (0, nx.jsx)("pre", {
+              className: "ShaderPackOwnerNoticeDetail",
+              children: xx.detail
+            })]
+          })]
+        }, xx.text))), Ex.ban && (0, nx.jsxs)("div", {
+          className: "ShaderPackOwnerNotice Warning",
+          children: [(0, nx.jsx)(Ax.c, {
+            name: "ban"
+          }), (0, nx.jsxs)("div", {
+            children: ["Banned by ", Ex.ban.byName, " on ", new Date(Ex.ban.at).toLocaleString()]
+          })]
+        }), Zx && (0, nx.jsx)("div", {
+          className: "ShaderPackOwnerError",
+          children: Zx
+        }), (0, nx.jsxs)("div", {
+          className: "ShaderPackOwnerActions",
+          children: [(0, nx.jsxs)(px.ab, {
+            disabled: hx,
+            onClick: () => {
+              !async function() {
+                const xx = await bx.NotificationProvider.showInputPopup({
+                  title: "shaderPackListing:renameTitle",
+                  initialValue: Rx,
+                  maxLength: vx.D,
+                  submitText: "general:save",
+                  validate: xx => xx.trim().length < vx.G ? Bx("shaderPackListing:nameTooShort", {
+                    min: String(vx.G)
+                  }) : null
+                }).getResult();
+                "notificationTornDown" !== xx && "submit" === (null === xx || void 0 === xx ? void 0 : xx.type) && xx.value.trim() !== Rx && await Xx((() => dx.d.updateShaderPack(fx, {
+                  packId: ax,
+                  name: xx.value.trim()
+                })))
+              }()
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: "pen"
+            }), " ", Bx("shaderPackListing:rename")]
+          }), (0, nx.jsxs)(px.ab, {
+            disabled: hx,
+            onClick: () => {
+              !async function() {
+                const xx = await bx.NotificationProvider.showInputPopup({
+                  title: "shaderPackListing:editDescription",
+                  initialValue: Dx,
+                  maxLength: vx.u,
+                  multiline: !0,
+                  allowEmptySubmit: !0,
+                  submitText: "general:save"
+                }).getResult();
+                "notificationTornDown" !== xx && "submit" === (null === xx || void 0 === xx ? void 0 : xx.type) && xx.value.trim() !== Dx && await Xx((() => dx.d.updateShaderPack(fx, {
+                  packId: ax,
+                  description: xx.value.trim()
+                })))
+              }()
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: "file-lines"
+            }), " ", Bx("shaderPackListing:editDescription")]
+          }), (0, nx.jsxs)(px.ab, {
+            disabled: hx || Hx.isBanned && !Hx.listed,
+            onClick: () => {
+              Xx((() => dx.d.updateShaderPack(fx, {
+                packId: ax,
+                listed: !Hx.listed
+              })))
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: Hx.listed ? "eye-slash" : "eye"
+            }), " ", Bx(Hx.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !Hx.isBanned && (0, nx.jsxs)(px.f, {
+            disabled: hx,
+            onClick: () => {
+              Gx(!Yx)
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: "upload"
+            }), " ", Bx("shaderPackListing:uploadVersion")]
+          }), (0, nx.jsxs)(px._, {
+            disabled: hx || Hx.isBanned,
+            onClick: () => {
+              !async function() {
+                !0 === await bx.NotificationProvider.showPromptPopup({
+                  title: "shaderPackListing:deleteTitle",
+                  subtitle: "shaderPackListing:deleteSubtitle",
+                  confirmText: "general:delete",
+                  cancelText: "general:cancel",
+                  destructive: !0
+                }).getResult() && await Xx((() => dx.d.deleteShaderPack(fx, ax)), (() => {
+                  ox(`${Qx.db}?section=mine`, {
+                    replace: !0
+                  })
+                }))
+              }()
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: "trash-can"
+            }), " ", Bx("general:delete")]
+          }), qx && (0, nx.jsxs)(px._, {
+            disabled: hx,
+            onClick: () => {
+              Xx((() => dx.d.setShaderPackBanned(fx, ax, !Hx.isBanned)))
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: Hx.isBanned ? "circle-check" : "ban"
+            }), " ", Hx.isBanned ? "Unban" : "Ban"]
+          })]
+        }), Yx && (0, nx.jsx)(Kx.Suspense, {
+          fallback: (0, nx.jsx)(cx.d, {}),
+          children: (0, nx.jsx)(wx, {
+            existing: {
+              packId: ax,
+              name: Rx,
+              description: Dx
+            },
+            onPublished: () => {
+              Gx(!1), rx()
+            }
+          })
+        })]
+      })
+    }
+    var Fx = Hx(89),
+      Xx = Hx(2391),
+      qx = Hx(1497),
+      gx = Hx(9095),
+      Vx = Hx(1404),
+      Ix = Hx(8991),
+      lx = Hx(8986),
+      yx = Hx(9e3),
+      Ux = Hx(1475);
+
+    function kx(xx) {
+      let {
+        item: Ex
+      } = xx;
+      const {
+        t: Hx
+      } = (0, ux.J)(), [rx] = (0, Ix.i)(), [Bx, ox] = (0, Kx.useState)(rx), [fx, cx] = (0, Kx.useState)(!1), [Tx, px] = (0, Kx.useState)(!1), {
+        s3Url: hx
+      } = Vx.clientSideServerUrls, {
+        width: Px,
+        height: Zx
+      } = vx.w.large, jx = (0, vx.z)(hx, Ex, Bx, "large"), {
+        renderVersion: Yx
+      } = Ex;
+      return (0, nx.jsxs)("div", {
+        className: "ShaderPackPreviews",
+        children: [(0, nx.jsx)(yx.e, {
+          selected: Bx,
+          onSelect: xx => {
+            ox(xx), cx(!1)
+          },
+          imageUrl: xx => (0, vx.z)(hx, Ex, xx, "thumb")
+        }), (0, nx.jsxs)("div", {
+          className: "ShaderPackPreviewStage",
+          children: [!fx && (0, nx.jsxs)(Ux.b, {
+            as: "button",
+            level: 3,
+            surface: "raised",
+            type: "button",
+            className: "ShaderPackPreviewMain",
+            title: null === Yx ? void 0 : Hx("shaderPackListing:fullSize"),
+            disabled: null === Yx,
+            onClick: () => {
+              px(!0)
+            },
+            children: [(0, nx.jsx)("img", {
+              src: jx,
+              width: Px,
+              height: Zx,
+              alt: Hx(Qx.tb[Bx]),
+              draggable: !1
+            }), (0, nx.jsx)(lx.e, {
+              item: Ex
+            })]
+          }), !fx && null !== Yx && (0, nx.jsxs)(mx, {
+            side: "Right",
+            onClick: () => {
+              cx(!0)
+            },
+            children: [(0, nx.jsx)(Ax.c, {
+              name: "arrows-left-right"
+            }), " ", Hx("shaderPackListing:compare")]
+          }), fx && null !== Yx && (0, nx.jsx)(ex, {
+            item: Ex,
+            packUrl: jx,
+            baselineUrl: (0, vx.s)(hx, Yx, Bx, "large")
+          }), fx && (0, nx.jsx)(mx, {
+            side: "Left",
+            onClick: () => {
+              cx(!1)
+            },
+            children: Hx("shaderPackListing:withPack")
+          }), fx && (0, nx.jsx)(mx, {
+            side: "Right",
+            onClick: () => {
+              cx(!1)
+            },
+            children: Hx("shaderPackListing:withoutPack")
+          })]
+        }), Tx && (0, nx.jsx)(Mx, {
+          fullUrl: (0, vx.z)(hx, Ex, Bx, "full"),
+          largeUrl: jx,
+          alt: Hx(Qx.tb[Bx]),
+          onClose: () => {
+            px(!1)
+          }
+        })]
+      })
+    }
+
+    function Mx(xx) {
+      let {
+        fullUrl: Ex,
+        largeUrl: Hx,
+        alt: rx,
+        onClose: vx
+      } = xx;
+      const Bx = (0, Kx.useRef)(null);
+      return (0, qx.t)("popup", Bx, vx), (0, Kx.useEffect)((() => {
+        function xx(xx) {
+          "Escape" === xx.key && (xx.stopPropagation(), vx())
+        }
+        return window.addEventListener("keydown", xx, !0), () => {
+          window.removeEventListener("keydown", xx, !0)
+        }
+      }), [vx]), (0, Fx.createPortal)((0, nx.jsxs)("div", {
+        ref: Bx,
+        className: "ShaderPackFullSize",
+        onClick: vx,
+        children: [(0, nx.jsx)("img", {
+          className: "ShaderPackFullSizeImage",
+          src: Ex,
+          alt: rx,
+          draggable: !1,
+          style: {
+            backgroundImage: `url(${Hx})`
+          }
+        }), (0, nx.jsx)(px.k, {
+          className: "ShaderPackFullSizeClose",
+          onClick: vx
+        })]
+      }), document.body)
+    }
+    const Jx = 5;
+
+    function ex(xx) {
+      let {
+        item: Ex,
+        packUrl: Hx,
+        baselineUrl: rx
+      } = xx;
+      const {
+        t: Bx
+      } = (0, ux.J)(), [ox, fx] = (0, Kx.useState)(50), cx = (0, Kx.useRef)(!1), Tx = (0, Kx.useRef)(null), {
+        width: px,
+        height: hx
+      } = vx.w.large;
+
+      function Px(xx) {
+        fx((Ex => (0, Xx.g)(Ex + xx, 0, 100)))
+      }
+
+      function Zx(xx) {
+        const Ex = xx.currentTarget.getBoundingClientRect();
+        fx((0, Xx.g)((xx.clientX - Ex.left) / Ex.width * 100, 0, 100))
+      }
+      return (0, gx.f)(Tx, {
+        adjust: xx => {
+          Px(xx * Jx)
+        },
+        setFraction: xx => {
+          fx(100 * xx)
+        },
+        endDrag: () => {}
+      }), (0, nx.jsxs)(Ux.b, {
+        level: 3,
+        surface: "raised",
+        ref: Tx,
+        className: "ShaderPackCompare",
+        "data-pad-slider": "",
+        "data-pad-focusable": "",
+        role: "slider",
+        tabIndex: 0,
+        "aria-label": Bx("shaderPackListing:compare"),
+        "aria-valuemin": 0,
+        "aria-valuemax": 100,
+        "aria-valuenow": Math.round(ox),
+        style: {
+          "--split": `${ox}%`
+        },
+        onKeyDown: function(xx) {
+          const Ex = "ArrowLeft" === xx.key ? -Jx : "ArrowRight" === xx.key ? Jx : 0;
+          0 !== Ex && (xx.preventDefault(), Px(Ex))
+        },
+        onPointerDown: xx => {
+          cx.current = !0, xx.currentTarget.setPointerCapture(xx.pointerId), Zx(xx)
+        },
+        onPointerMove: xx => {
+          cx.current && Zx(xx)
+        },
+        onPointerUp: () => {
+          cx.current = !1
+        },
+        onPointerCancel: () => {
+          cx.current = !1
+        },
+        children: [(0, nx.jsx)("img", {
+          className: "ShaderPackCompareBaseline",
+          src: rx,
+          width: px,
+          height: hx,
+          alt: "",
+          draggable: !1,
+          style: {
+            backgroundImage: `url(${Hx})`
+          }
+        }), (0, nx.jsx)("div", {
+          className: "ShaderPackCompareLine"
+        }), (0, nx.jsx)("img", {
+          className: "ShaderPackComparePack",
+          src: Hx,
+          width: px,
+          height: hx,
+          alt: "",
+          draggable: !1
+        }), (0, nx.jsx)(lx.e, {
+          item: Ex,
+          className: "ShaderPackCompareNotice"
+        })]
+      })
+    }
+
+    function mx(xx) {
+      let {
+        side: Ex,
+        onClick: Hx,
+        children: Kx
+      } = xx;
+      return (0, nx.jsx)("button", {
+        type: "button",
+        className: `ShaderPackStageButton ${Ex}`,
+        onClick: Hx,
+        children: (0, nx.jsx)("span", {
+          className: "ShaderPackStageButtonFace SmallTextBold",
+          children: Kx
+        })
+      })
+    }
+    var Lx = Hx(9104),
+      Ox = Hx(982),
+      Wx = Hx(1046),
+      ix = Hx(5330);
+    const zx = {
+      compiler: "shaderPack:compilerUnavailable",
+      download: "shaderPackListing:useDownloadFailed",
+      apiVersion: "shaderPackListing:useOtherApiVersion",
+      invalid: "shaderPackListing:useInvalid",
+      errors: "shaderPackListing:useFailsHere",
+      save: "shaderPack:saveFailed"
+    };
+
+    function Nx(xx) {
+      const {
+        userContext: Ex
+      } = (0, Sx.c)(), [rx, vx] = (0, Kx.useState)(null), [Bx, ox] = (0, Kx.useState)(!1), [fx, cx] = (0, Kx.useState)(!1), [Tx, px] = (0, Kx.useState)(null), hx = null === xx || void 0 === xx ? void 0 : xx.packId, Px = null === xx || void 0 === xx ? void 0 : xx.sourceHash;
+      return (0, Kx.useEffect)((() => {
+        if (ox(!1), px(null), void 0 === hx) return;
+        let xx = !1;
+        return Promise.all([(0, Gx.hasUsableWebGpuAdapter)(), (0, ix.g)()]).then((Ex => {
+          let [Hx, Kx] = Ex;
+          var rx;
+          xx || (vx(Hx), ox((null === Kx || void 0 === Kx || null === (rx = Kx.listing) || void 0 === rx ? void 0 : rx.packId) === hx && Kx.listing.sourceHash === Px))
+        })).catch((Ex => {
+          console.error("Failed to check whether this shader pack can be used", Ex), xx || vx(!1)
+        })), () => {
+          xx = !0
+        }
+      }), [hx, Px]), {
+        webGpuUsable: rx,
+        inUse: Bx,
+        busy: fx,
+        errorKey: Tx,
+        use: () => {
+          null !== xx && async function(xx) {
+            cx(!0), px(null);
+            try {
+              const {
+                installListedShaderPack: Kx
+              } = await Promise.all([Hx.e(104), Hx.e(174), Hx.e(175), Hx.e(181)]).then((() => Hx(42008))), rx = await Kx({
+                packId: xx.packId,
+                sourceHash: xx.sourceHash,
+                name: xx.name,
+                ownerName: xx.ownerName,
+                description: xx.description
+              });
+              if ("failed" === rx.kind) return void px(zx[rx.reason]);
+              ox(!0), dx.d.recordShaderPackDownload(Ex, xx.packId).catch((xx => {
+                console.error("Failed to count a shader pack's download", xx)
+              })), (0, Lx.k)()
+            } catch (Kx) {
+              console.error("Failed to use the shader pack", Kx), px("shaderPack:unexpectedError")
+            } finally {
+              cx(!1)
+            }
+          }(xx)
+        }
+      }
+    }
+
+    function Cx(xx) {
+      let {
+        packUse: Ex
+      } = xx;
+      const {
+        t: Hx
+      } = (0, ux.J)(), {
+        webGpuUsable: Kx,
+        inUse: rx,
+        busy: vx,
+        errorKey: Bx,
+        use: ox
+      } = Ex, fx = (0, Wx.d)(), cx = rx && !fx;
+      return (0, nx.jsxs)("div", {
+        className: "ShaderPackUse",
+        children: [(0, nx.jsxs)(px.m, {
+          disabled: !0 !== Kx || rx || fx,
+          loading: vx,
+          onClick: ox,
+          children: [(0, nx.jsx)(Ax.c, {
+            name: cx ? "check" : "download"
+          }), " ", Hx(cx ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), fx && (0, nx.jsx)("div", {
+          className: "ShaderPackUseNote",
+          children: Hx("shaderPack:pausedOnIos")
+        }), !fx && !1 === Kx && (0, nx.jsx)("div", {
+          className: "ShaderPackUseNote",
+          children: Hx((0, Ox.l)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), Bx && (0, nx.jsx)("div", {
+          className: "ShaderPackUseNote Error",
+          children: Hx(Bx)
+        })]
+      })
+    }
+
+    function sx() {
+      var xx;
+      const {
+        t: Ex
+      } = (0, ux.J)(), Hx = (0, Tx.useNavigatePreserveSearch)(), {
+        packId: vx
+      } = (0, rx.w)(), {
+        userContext: Bx,
+        isUserContextUpdating: ox
+      } = (0, Sx.c)(), [hx, Zx] = (0, Kx.useState)(null), [jx, Gx] = (0, Kx.useState)(null), [ax, Rx] = (0, Kx.useState)(0), tx = (0, Kx.useRef)(0);
+
+      function Ax() {
+        var xx;
+        null !== (xx = (0, Tx.getPreviousLocation)()) && void 0 !== xx && xx.startsWith(Qx.db) ? Hx(-1) : Hx(Qx.db)
+      }(0, Yx.e)(Ax), (0, Ix.e)(), (0, Kx.useEffect)((() => {
+        if (ox || void 0 === vx) return;
+        const xx = ++tx.current;
+        Gx(null), dx.d.getShaderPack(Bx, vx).then((Ex => {
+          tx.current === xx && Zx(Ex)
+        })).catch((Ex => {
+          tx.current === xx && (console.error("Failed to get the shader pack", Ex), Zx(null), Gx({
+            error: Ex
           }))
         }))
-      }));
-      return (0, ef.e)(If)
-    }
-
-    function Of(ff, tf, If) {
-      uf ??= Xf(tf.name === ff.name ? [ff.name] : [ff.name, tf.name]);
-      const Lf = {
-          compiled: null
+      }), [vx, Bx, ox, ax]);
+      const bx = () => {
+          Rx((xx => xx + 1))
         },
-        nf = (0, bf.E)((async () => {
-          (0, Ef.n)(), zf.clear();
-          const If = Kf(ff),
-            bf = tf.name === ff.name ? If : Kf(tf);
-          for (const {
-              cancel: ff
-            }
-            of Df.values()) ff.abort();
-          Df.clear(), await (0, ef.e)([If, bf]);
-          const nf = await If,
-            af = await bf;
-          return (0, Ef.n)(), Lf.compiled = {
-            module: nf,
-            workerModule: af
-          }, Lf.compiled
-        }), ff, If);
-      return {
-        build: ff,
-        workers: tf,
-        memoryMaximumBytes: If,
-        loaded: nf,
-        ls: Lf,
-        recycled: !1
-      }
+        wx = (null === hx || void 0 === hx ? void 0 : hx.packId) === vx ? hx : null,
+        Fx = (0, Ix.k)(),
+        Xx = Nx(null !== (xx = null === wx || void 0 === wx ? void 0 : wx.live) && void 0 !== xx ? xx : null),
+        qx = null !== wx && void 0 !== wx && wx.live ? (0, nx.jsx)(xE, {
+          item: wx.live,
+          favourites: Fx,
+          packUse: Xx
+        }) : null;
+      return (0, nx.jsxs)("article", {
+        className: "ShaderPackInformation AnimFadeIn",
+        children: [null !== wx && (0, nx.jsx)(Px.b, {
+          meta: (0, fx.P)(wx.name)
+        }), (0, nx.jsx)(px.c, {
+          onClick: Ax,
+          children: Ex("shaderPackListing:backToPacks")
+        }), null === wx && null === jx && (0, nx.jsx)("div", {
+          className: "ShaderPackInformationMessage",
+          children: (0, nx.jsx)(cx.d, {})
+        }), null !== jx && (0, nx.jsxs)("div", {
+          className: "ShaderPackInformationMessage",
+          children: [(0, Qx.D)(jx.error, Ex, "shaderPackListing:loadPackFailed"), (0, nx.jsx)(px.f, {
+            onClick: bx,
+            children: Ex("general:tryAgain")
+          })]
+        }), null !== wx && null === jx && (0, nx.jsxs)("div", {
+          className: "ShaderPackInformationBody",
+          children: [(0, nx.jsxs)("header", {
+            className: "ShaderPackInformationHeader",
+            children: [(0, nx.jsx)("h1", {
+              className: "FullyFancyText",
+              children: wx.name
+            }), qx]
+          }), wx.live && (0, nx.jsx)(kx, {
+            item: wx.live
+          }), wx.live && (0, nx.jsx)(EE, {
+            item: wx.live,
+            ownerPreview: wx.ownerPreview,
+            bloxdhubSlug: wx.bloxdhubSlug,
+            actions: qx
+          }), wx.owner && (0, nx.jsx)(Dx, {
+            details: wx,
+            owner: wx.owner,
+            onChanged: bx
+          })]
+        })]
+      })
     }
 
-    function kf(ff) {
-      return zf.get(ff)
-    }
-
-    function Kf(ff) {
-      let tf = performance.now();
-      const If = Df.get(ff.name);
-      Df.delete(ff.name);
-      const bf = !0 === If?.downloaded ? If : void 0;
-      return void 0 !== If && void 0 === bf && If.cancel.abort(), (0, ef.g)(((If, nf) => {
-        const Ef = (bf, ef) => {
-            zf.set(ff.name, {
-              path: ef,
-              ms: performance.now() - tf
-            }), If(bf)
+    function xE(xx) {
+      let {
+        item: Ex,
+        favourites: Hx,
+        packUse: Kx
+      } = xx;
+      const rx = Hx.isFavourite(Ex.packId);
+      return (0, nx.jsxs)("div", {
+        className: "ShaderPackInformationActions",
+        children: [Gx.featureFlags.settings.canUseShaderPacks && (0, nx.jsx)(Cx, {
+          packUse: Kx
+        }), (0, nx.jsx)(px.C, {
+          className: "ShaderPackInformationLike",
+          onClick: () => {
+            Hx.toggle(Ex.packId)
           },
-          af = () => {
-            (0, ef.s)(Bf(ff, "load", {}, (() => {
-              (0, Lf.j)() && (tf = performance.now())
-            })), (ff => {
-              let {
-                module: tf,
-                path: If
-              } = ff;
-              Ef(tf, If)
-            }), nf)
-          };
-        void 0 === bf ? af() : (0, ef.s)(bf.compiled, (ff => {
-          Ef(ff, "ahead")
-        }), af)
-      }))
+          isLiked: !0 === rx,
+          isLoading: null === rx
+        })]
+      })
     }
-    async function lf(ff, tf) {
+
+    function EE(xx) {
+      let {
+        item: Ex,
+        ownerPreview: Hx,
+        bloxdhubSlug: Kx,
+        actions: rx
+      } = xx;
       const {
-        module: If
-      } = await Bf(ff, "optional", {
-        retries: tf
-      });
-      return If
-    }
-    async function Bf(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        bf = arguments.length > 3 ? arguments[3] : void 0;
-      const ef = () => (bf?.(), (0, af.c)(ff, (0, nf.e)(ff.name, tf), If));
-      return await ("optional" === tf ? (0, Lf.f)(ef) : (0, Lf.e)(ef))
-    }
-  },
-  41984: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => ef,
-      h: () => bf
-    });
-    const bf = {
-      name: "bloxd_wasm_workers",
-      url: function() {
-        return new If.U(If(41986))
-      }
-    };
-    const ef = {
-      name: "bloxd_wasm_models",
-      url: function() {
-        return new If.U(If(41994))
-      }
-    }
-  },
-  39553: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => af,
-      f: () => df,
-      j: () => sf,
-      k: () => Lf
-    });
-    var bf = If(3101);
-    let ef = null;
-
-    function Lf() {
-      if (null === ef) {
-        const ff = (0, bf.g)((ff => {
-          ff()
-        }));
-        ef = {
-          core: ff,
-          optional: ff
-        }
-      }
-    }
-
-    function nf(ff) {
-      return (0, bf.g)((tf => {
-        const If = () => {
-          tf()
-        };
-        (0, bf.s)(ff, If, If)
-      }))
-    }
-
-    function Ef(ff, tf) {
-      return (0, bf.g)(((If, ef) => {
-        const Lf = () => {
-          let ff;
-          try {
-            ff = tf()
-          } catch (Lf) {
-            return void ef(Lf)
-          }(0, bf.s)(ff, If, ef)
-        };
-        (0, bf.s)(ff, Lf, Lf)
-      }))
-    }
-
-    function af(ff) {
-      if (null === ef) return ff();
-      const tf = Ef(ef.core, ff);
-      return ef.core = nf(tf), tf
-    }
-
-    function df(ff) {
-      if (null === ef) return ff();
-      const tf = ef.optional,
-        If = Ef((0, bf.g)((ff => {
-          const If = () => {
-              ff()
-            },
-            Lf = () => {
-              (0, bf.s)((0, bf.g)((ff => {
-                const tf = () => {
-                  const If = ef?.core;
-                  if (void 0 === If) return void ff();
-                  const Lf = () => {
-                    ef?.core === If ? ff() : tf()
-                  };
-                  (0, bf.s)(If, Lf, Lf)
-                };
-                tf()
-              })), If, If)
-            };
-          (0, bf.s)(tf, Lf, Lf)
-        })), ff);
-      return ef.optional = nf(If), If
-    }
-
-    function sf() {
-      return null !== ef
-    }
-  },
-  8754: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => nf
-    });
-    var bf = If(3091);
-    const ef = {
-      bloxd_wasm: () => "42efe12087543225680282b7381b29361ba139b681d4fbe5ff47d8191db287a3",
-      bloxd_wasm_client: () => "49c3ec4dce4952cff658cdc4bf616bd5d3b4f4e713a3667fa598897ed366ebc4",
-      bloxd_wasm_workers: () => "eb64b18c163debb3cf64864c45cbb7bc645d5149074702526944a86b2a222a34",
-      bloxd_wasm_models: () => "c159119937ad5c92a089ac4aaff49085e17bad73fe563891a87f266f10b9577c",
-      bloxd_wasm_webgpu: () => "3de38877f89aaa9c2b623f3d63385f2b5d55eb296183cb3185295cf413330cc6",
-      bloxd_wasm_webgl: () => "90386e8b168c15dcd9213cb470f9ea27575e6a662b3b4656cd4cd34bd2664ad4",
-      bloxd_wasm_webgl1: () => "65218dad76e6aee51c0163041636b2354646515f06c297192f1474cfd2c4a0c2",
-      bloxd_wasm_replay: () => "c32a7f1c92d2ff0dec3132aaaeca6055ec7d70a45ba509d48da6d33a8d79d1f4",
-      bloxd_wasm_recorder: () => "b74096220506ae75770573e56410cbff435e71f14e930b185a28a395cae9c68a",
-      bloxd_wasm_anim: () => "14d6533a7b5453d9c25ee8ae114b8c0c4eeb30c6c22a6e660af3b595a0e5ee16",
-      bloxd_wasm_textures: () => "a696d858432541acb68125e21c4e68826e7d7cc96f271ee7677d0eba33096dae",
-      bloxd_wasm_shader_pack: () => "a3e8dcd68d77d94d4753dba7a7145e9c5dc74c54a40986ab068ffd49dc237c51"
-    };
-    var Lf = If(6818);
-
-    function nf(ff, tf) {
-      const If = Object.prototype.hasOwnProperty.call(ef, ff) ? ef[ff]() : void 0;
-      if (void 0 !== If) return {
-        sha256: If,
-        onMismatch: () => {
-          (0, Lf.j)(ff, tf)
-        },
-        onReloaded: () => {
-          (0, Lf.j)(ff, "reload")
-        }
-      };
-      throw new bf.k(`${ff} has no release digest, so this build refuses it`)
-    }
-  },
-  42005: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => sf,
-      d: () => Df,
-      h: () => df,
-      k: () => af
-    });
-    var bf = If(3097),
-      ef = If(3091),
-      Lf = If(42013);
-    const nf = new Map;
-    let Ef = null;
-
-    function af(ff) {
-      const tf = ff.url();
-      nf.set(tf.href, {
-        url: tf,
-        replace: !0 === nf.get(tf.href)?.replace
-      })
-    }
-
-    function df(ff) {
-      const tf = ff.url();
-      (0, Lf.j)(tf), nf.set(tf.href, {
-        url: tf,
-        replace: !0
-      })
-    }
-
-    function sf() {
-      let ff = 0;
-      for (const {
-          url: tf,
-          replace: If
-        }
-        of nf.values())(0, Lf.h)(tf, If) && ff++;
-      return {
-        due: nf.size - ff,
-        filledBefore: ff
-      }
-    }
-
-    function Df() {
-      return Ef ??= async function() {
-        const ff = {
-          downloaded: 0,
-          failed: 0
-        };
-        for (const [If, {
-            url: Ef,
-            replace: af
-          }] of [...nf])
-          if ((0, Lf.h)(Ef, af)) nf.delete(If);
-          else {
-            try {
-              await (0, ef.D)(Ef, {
-                priority: "low",
-                cache: af ? "reload" : "default",
-                keep: !1
+        t: ox
+      } = (0, ux.J)(), fx = (0, jx.x)(), cx = null === Kx ? null : (0, vx.i)(Kx);
+      return (0, nx.jsxs)("div", {
+        className: "ShaderPackFacts",
+        children: [Ex.description && (0, nx.jsx)("p", {
+          className: "ShaderPackDescription",
+          children: Ex.description
+        }), (0, nx.jsxs)("div", {
+          className: "ShaderPackFeatureList",
+          children: [(null !== Hx || null !== cx) && (0, nx.jsx)("div", {
+            className: "ShaderPackAuthor",
+            children: null !== Hx ? (0, nx.jsxs)(nx.Fragment, {
+              children: [(0, nx.jsx)(Zx.d, {
+                playerSocialPreview: Hx,
+                showLocation: !1,
+                linkToProfile: !0
+              }), null !== cx && (0, nx.jsx)("a", {
+                className: "ShaderPackBloxdhubLogo",
+                href: cx,
+                target: "_blank",
+                rel: "noopener noreferrer",
+                children: (0, nx.jsx)("img", {
+                  src: ax,
+                  alt: vx.e
+                })
+              })]
+            }) : (0, nx.jsxs)("a", {
+              className: "ShaderPackBloxdhubName",
+              href: cx,
+              target: "_blank",
+              rel: "noopener noreferrer",
+              children: [vx.e, (0, nx.jsx)("img", {
+                src: ax,
+                alt: ""
+              })]
+            })
+          }), Qx.G.filter((xx => Ex.features.includes(xx))).map((xx => (0, nx.jsx)(Tx.LinkPreserveSearch, {
+            className: "ShaderPackFeature",
+            to: (0, Qx.V)(xx),
+            children: ox(Qx.Y[xx])
+          }, xx)))]
+        }), rx, (0, nx.jsxs)("dl", {
+          className: "ShaderPackFactList",
+          children: [(0, nx.jsxs)("div", {
+            children: [(0, nx.jsx)("dt", {
+              children: ox("shaderPackListing:downloads")
+            }), (0, nx.jsx)("dd", {
+              children: (0, Bx.L)(Ex.downloads)
+            })]
+          }), (0, nx.jsx)(HE, {
+            label: ox("shaderPackListing:updated"),
+            time: Ex.listedUpdatedAt,
+            now: fx
+          }), (0, nx.jsx)(HE, {
+            label: ox("shaderPackListing:created"),
+            time: Ex.publishedAt,
+            now: fx
+          }), null !== Ex.gpuCost && (0, nx.jsxs)("div", {
+            children: [(0, nx.jsx)("dt", {
+              children: ox("shaderPackListing:lag")
+            }), (0, nx.jsx)("dd", {
+              children: ox("shaderPackListing:lagPercent", {
+                percent: String((0, Qx.$)(Ex.gpuCost))
               })
-            } catch (tf) {
-              console.warn(`Bloxd wasm: ${If} didn't download for the HTTP cache: its next load takes its copy again: ${(0,bf.e)(tf)}`), ff.failed++;
-              continue
-            }
-            nf.delete(If), (0, Lf.p)(Ef, af), ff.downloaded++
-          } return ff
-      }().finally((() => {
-        Ef = null
-      })), Ef
-    }
-  },
-  42013: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Df,
-      h: () => of,
-      j: () => uf,
-      l: () => zf,
-      p: () => Cf
-    });
-    const bf = "bloxd-wasmDownloaded",
-      ef = "bloxd-wasmFilled",
-      Lf = 12;
-
-    function nf(ff) {
-      return ff.pathname.slice(ff.pathname.lastIndexOf("/") + 1)
-    }
-
-    function Ef(ff) {
-      try {
-        if ("undefined" === typeof localStorage) return null;
-        const tf = JSON.parse(localStorage.getItem(ff) ?? "[]");
-        return Array.isArray(tf) ? tf.filter((ff => "string" === typeof ff)) : []
-      } catch (tf) {
-        return console.warn(`Bloxd wasm: the record ${ff} could not be read: taking it as empty`, tf), null
-      }
-    }
-
-    function af(ff, tf, If) {
-      try {
-        localStorage.setItem(ff, JSON.stringify(tf.slice(-Lf)))
-      } catch (bf) {
-        console.warn(`Bloxd wasm: ${If}`, bf)
-      }
-    }
-
-    function df(ff, tf) {
-      return ff.filter((ff => ff !== tf))
-    }
-
-    function sf(ff, tf, If) {
-      const bf = Ef(ff);
-      null !== bf && af(ff, [...df(bf, tf), tf], If)
-    }
-
-    function Df(ff) {
-      return function(ff, tf) {
-        return Ef(ff)?.includes(nf(tf)) ?? !1
-      }(bf, ff)
-    }
-
-    function zf(ff) {
-      sf(bf, nf(ff), `${nf(ff)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
-    }
-
-    function uf(ff) {
-      const tf = Ef(bf),
-        If = nf(ff);
-      !0 === tf?.includes(If) && af(bf, df(tf, If), `${If} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
-    }
-
-    function Xf(ff, tf) {
-      return tf ? `${nf(ff)}#replace` : nf(ff)
-    }
-
-    function of(ff, tf) {
-      return Ef(ef)?.includes(Xf(ff, tf)) ?? !1
-    }
-
-    function Cf(ff, tf) {
-      sf(ef, Xf(ff, tf), `${nf(ff)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), zf(ff)
-    }
-  },
-  42e3: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => mf,
-      b: () => Gf,
-      g: () => hf,
-      h: () => Rf
-    });
-    var bf = If(3097),
-      ef = If(3091),
-      Lf = If(3101),
-      nf = If(42005),
-      Ef = If(42013),
-      af = If(6818);
-    const df = Reflect.apply,
-      sf = "undefined" === typeof Worker ? void 0 : Worker,
-      Df = sf?.prototype.postMessage,
-      zf = sf?.prototype.terminate,
-      uf = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      Xf = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      of = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      Cf = function() {
-        try {
-          return (0, af.d)(sf, "Worker", !0) && (0, af.d)(Df, "postMessage") && (0, af.d)(zf, "terminate") && (0, af.d)(of, "buffer") && void 0 !== uf && void 0 !== Xf
-        } catch {
-          return !1
-        }
-      }();
-    let wf = !1;
-
-    function Uf() {
-      return Cf && !wf
-    }
-    class Jf {
-      worker = null;
-      failed = !1;
-      constructor() {
-        if (Uf()) try {
-          this.worker = Tf(), df(uf, this.worker, ["error", () => {
-            this.failed = !0
-          }])
-        } catch {
-          this.stop()
-        }
-      }
-      take() {
-        const ff = this.worker;
-        if (this.worker = null, null !== ff && this.failed) throw df(zf, ff, []), new Error("it did not run");
-        return ff
-      }
-      stop() {
-        const ff = this.worker;
-        this.worker = null, null !== ff && df(zf, ff, [])
-      }
-    }
-    class rf {
-      decoded;
-      worker;
-      reject;
-      constructor(ff, tf, If, nf, Ef) {
-        try {
-          this.worker = Ef?.take() ?? Tf()
-        } catch (sf) {
-          throw wf = !0, new Error(`The zstd decoder's worker did not start: ${(0,bf.e)(sf)}`)
-        }
-        const af = this.worker;
-        this.decoded = (0, Lf.g)(((tf, Lf) => {
-          this.reject = Lf;
-          const Ef = (ff, tf) => {
-            df(uf, af, [ff, tf])
-          };
-          Ef("message", (ff => {
-            nf();
-            try {
-              const Lf = df(Xf, ff, []);
-              if (!0 === Lf) tf();
-              else {
-                if ("string" === typeof Lf) throw Lf.startsWith(bf.b) && (wf = !0), new Error(Lf);
-                If(Lf, df(ef.q, Lf, []))
-              }
-            } catch (sf) {
-              Lf(sf)
-            }
-          })), Ef("error", (() => {
-            wf = !0, Lf(new Error("The zstd decoder's worker did not run"))
-          })), Ef("messageerror", (() => {
-            Lf(new Error(`${ff}'s decoder sent a piece that could not be read`))
-          }))
-        })), (0, ef.P)(this.decoded), df(Df, af, [
-          [ff, tf]
-        ])
-      }
-      push(ff) {
-        df(Df, this.worker, [ff, [df(of, ff, [])]])
-      }
-      end() {
-        df(Df, this.worker, [null])
-      }
-      markWorkerFailed() {
-        wf = !0
-      }
-      fail(ff) {
-        this.reject(ff), this.terminate()
-      }
-      terminate() {
-        df(zf, this.worker, [])
-      }
-    }
-
-    function Tf() {
-      if (globalThis.Worker !== sf) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(If.p + If.u(92), If.b), {
-        name: "wasmZstdDecoder",
-        type: "module"
+            })]
+          }), (0, nx.jsxs)("div", {
+            children: [(0, nx.jsx)("dt", {
+              children: ox("shaderPackListing:size")
+            }), (0, nx.jsx)("dd", {
+              children: ox("shaderPackListing:sizeValue", {
+                kilobytes: String((0, Qx.Z)(Ex.sourceBytes))
+              })
+            })]
+          }), (0, nx.jsxs)("div", {
+            children: [(0, nx.jsx)("dt", {
+              children: ox("shaderPackListing:files")
+            }), (0, nx.jsx)("dd", {
+              children: Ex.fileCount
+            })]
+          })]
+        })]
       })
     }
-    const Of = Reflect.apply,
-      kf = ArrayBuffer,
-      Kf = "undefined" === typeof Response ? void 0 : Response,
-      lf = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      Bf = function() {
-        let ff;
-        void 0 !== lf && new lf({
-          __proto__: null,
-          start(tf) {
-            const {
-              enqueue: If,
-              close: bf,
-              error: ef
-            } = Object.getPrototypeOf(tf);
-            ff = {
-              enqueue: If,
-              close: bf,
-              error: ef
-            }
-          }
-        }, {
-          __proto__: null
-        });
-        return ff
-      }(),
-      Qf = function() {
-        try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Bf && (0, af.d)(Kf, "Response", !0) && (0, af.d)(lf, "ReadableStream", !0) && (0, af.d)(Bf.enqueue, "enqueue") && (0, af.d)(Bf.close, "close") && (0, af.d)(Bf.error, "error") && (0, af.d)(ef.V, "body") && (0, af.d)(ef.J, "getReader") && (0, af.d)(ef.R, "read")
-        } catch {
-          return !1
-        }
-      }();
-    async function Yf(ff, tf, If, nf, Ef, af, df) {
-      const sf = new kf(tf),
-        {
-          controller: Df,
-          compiled: zf
-        } = function(ff) {
-          try {
-            let ff;
-            const tf = new lf({
-                __proto__: null,
-                start(tf) {
-                  ff = tf
-                }
-              }, {
-                __proto__: null
-              }),
-              If = new Kf(tf, {
-                __proto__: null,
-                headers: {
-                  __proto__: null,
-                  "Content-Type": "application/wasm"
-                }
-              });
-            return {
-              controller: ff,
-              compiled: (0, ef.P)((0, ef.u)((0, ef.$)(If)))
-            }
-          } catch (tf) {
-            throw new Error(`${ff} could not be streamed into a compile: ${(0,bf.e)(tf)}`)
-          }
-        }(ff),
-        {
-          enqueue: uf,
-          close: Xf,
-          error: of
-        } = Bf,
-        Cf = ff => {
-          try {
-            Of(of, Df, [ff])
-          } catch {}
-        };
-      let wf = 0;
-      const Uf = (If, bf) => {
-        if (wf + bf > tf) throw new Error(`${ff} decoded past its module's ${tf} bytes`);
-        Of(ef.W, new ef.l(sf), [new ef.l(If), wf]);
-        try {
-          Of(uf, Df, [new ef.l(sf, wf, bf)])
-        } catch {}
-        wf += bf
-      };
-      let Jf, Tf;
-      try {
-        Jf = new rf(ff, tf, Uf, nf, df)
-      } catch (Vf) {
-        throw Cf(Vf), Vf
+
+    function HE(xx) {
+      let {
+        label: Ex,
+        time: Hx,
+        now: Kx
+      } = xx;
+      const {
+        t: rx,
+        selectedLanguage: vx
+      } = (0, ux.J)(), Bx = new Date(Hx);
+      let fx = Bx.toLocaleDateString();
+      if (Kx - Hx <= 30 * ox.j) {
+        const xx = (0, ux.r)(vx.code, "shaderPackListing:timeAgo");
+        fx = rx("shaderPackListing:timeAgo", {
+          time: (0, ox.cb)(xx, Hx, Kx)
+        })
       }
-      const Qf = ff => {
-        Jf.fail(ff), void 0 !== Tf && Af(Tf)
-      };
-      let Yf = !1;
-      If.addEventListener("abort", (() => {
-        Yf && Jf.markWorkerFailed(), Qf(new Error(`${ff} stalled`))
-      }), {
-        once: !0
-      }), (0, Lf.s)(zf, (() => {}), Qf);
-      try {
-        let af;
-        try {
-          af = await fetch(ff, {
-            signal: If
+      return (0, nx.jsx)(hx.g, {
+        tooltipInner: Bx.toLocaleString(),
+        children: (0, nx.jsxs)("div", {
+          children: [(0, nx.jsx)("dt", {
+            children: Ex
+          }), (0, nx.jsx)("dd", {
+            children: fx
+          })]
+        })
+      })
+    }
+  },
+  8986: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => ox
+    });
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(1391),
+      Bx = Hx(1482);
+
+    function ox(xx) {
+      let {
+        item: Ex,
+        className: Hx
+      } = xx;
+      const {
+        t: Kx
+      } = (0, vx.J)();
+      return null === Ex.renderId || Ex.previewsOutdated ? (0, Bx.jsx)("div", {
+        className: rx()("ShaderPackPreviewsNotice", Hx),
+        children: (0, Bx.jsx)("span", {
+          children: Kx(null === Ex.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        })
+      }) : null
+    }
+  },
+  9e3: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => cx
+    });
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(8978),
+      Bx = Hx(1391),
+      ox = Hx(8972),
+      fx = Hx(1482);
+
+    function cx(xx) {
+      let {
+        selected: Ex,
+        onSelect: Hx,
+        imageUrl: Kx
+      } = xx;
+      const {
+        t: cx
+      } = (0, Bx.J)();
+      return (0, fx.jsx)("div", {
+        className: "ShaderPackViewPicker",
+        children: vx.K.map((xx => {
+          const vx = Kx(xx);
+          return (0, fx.jsxs)("button", {
+            type: "button",
+            "aria-pressed": xx === Ex,
+            className: rx()("ShaderPackViewOption", {
+              Selected: xx === Ex
+            }),
+            onClick: () => {
+              Hx(xx)
+            },
+            children: [null !== vx && (0, fx.jsx)("img", {
+              src: vx,
+              alt: "",
+              loading: "lazy",
+              draggable: !1
+            }), (0, fx.jsx)("span", {
+              className: "SmallTextBold",
+              children: cx(ox.tb[xx])
+            })]
+          }, xx)
+        }))
+      })
+    }
+  },
+  9095: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      e: () => vx,
+      f: () => Bx
+    });
+    var Kx = Hx(76);
+    const rx = new WeakMap,
+      vx = xx => {
+        var Ex;
+        const Hx = xx.closest("[data-pad-slider]");
+        return Hx && null !== (Ex = rx.get(Hx)) && void 0 !== Ex ? Ex : null
+      },
+      Bx = (xx, Ex) => {
+        const Hx = (0, Kx.useRef)(Ex);
+        Hx.current = Ex, (0, Kx.useEffect)((() => {
+          if (xx.current) return ((xx, Ex) => (rx.set(xx, Ex), () => {
+            rx.get(xx) === Ex && rx.delete(xx)
+          }))(xx.current, {
+            adjust: xx => {
+              Hx.current.adjust(xx)
+            },
+            setFraction: xx => {
+              Hx.current.setFraction(xx)
+            },
+            endDrag: () => {
+              Hx.current.endDrag()
+            }
           })
-        } catch (Vf) {
-          throw new Error(`Fetching ${ff} failed: ${(0,bf.e)(Vf)}`)
-        }
-        const {
-          ok: df,
-          status: sf,
-          body: Df
-        } = function(ff, tf) {
-          try {
-            const {
-              ok: ff,
-              status: If
-            } = tf;
-            return {
-              ok: ff,
-              status: If,
-              body: Of(ef.V, tf, [])
-            }
-          } catch {
-            throw new Error(`${ff} came in a response a page script made`)
-          }
-        }(ff, af);
-        if (!df) throw new Error(`Fetching ${ff} failed: HTTP ${sf}`);
-        nf();
-        const zf = Of(ef.J, Df, []);
-        Tf = zf;
-        const uf = () => {
-          Af(zf)
-        };
-        for ((0, Lf.s)(Jf.decoded, uf, uf);;) {
-          let tf;
-          try {
-            tf = await Of(ef.R, zf, [])
-          } catch (Vf) {
-            throw new Error(`Downloading ${ff} failed: ${(0,bf.e)(Vf)}`)
-          }
-          if (tf.done) break;
-          nf(), Jf.push(tf.value)
-        }
-        if (Yf = !0, Jf.end(), await Jf.decoded, Ef(), wf !== tf) throw new Error(`${ff} ended before its module did`)
-      } catch (Vf) {
-        throw Cf(Vf), Qf(Vf), Vf
+        }), [xx])
       }
-      Jf.terminate();
-      try {
-        Of(Xf, Df, [])
-      } catch {}
-      const Sf = await zf;
-      return void 0 !== af && await (0, ef.t)(ff, new ef.l(sf), {
-        sha256: af.sha256,
-        onMismatch: () => {}
-      }), Sf
-    }
-
-    function Af(ff) {
-      try {
-        (0, ef.P)(ff.cancel())
-      } catch {}
-    }
-    const Sf = ".zst.bin",
-      Vf = 1e3;
-    let jf = !1;
-
-    function Rf() {
-      jf = !0
-    }
-    let Pf = null;
-
-    function yf(ff) {
-      return Pf ??= function() {
-        const ff = new Map,
-          tf = "bloxd_wasm_webgpu:5923681,bloxd_wasm_webgl:6353440,bloxd_wasm_webgl1:5200056,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3829330";
-        for (const If of tf?.split(",") ?? []) {
-          const [tf = "", bf] = If.split(":"), ef = Number(bf);
-          Number.isInteger(ef) && ef > 0 && ff.set(tf, ef)
-        }
-        return ff
-      }(), Pf.get(ff)
-    }
-    async function mf(ff, tf) {
-      let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const af = yf(ff.name);
-      if (void 0 === af) return Nf(await Gf(ff, tf, If), "cold-wasm");
-      const df = Qf && !jf ? new Jf : null;
-      let sf;
-      try {
-        if ((0, Ef.d)(ff.url()) && await async function(ff) {
-            const tf = new AbortController;
-            let If;
-            const bf = (0, Lf.g)((ff => {
-              If = setTimeout((() => {
-                tf.abort(), ff(null)
-              }), Vf)
-            }));
-            try {
-              const If = fetch(ff.href, {
-                  cache: "only-if-cached",
-                  mode: "same-origin",
-                  signal: tf.signal
-                }),
-                nf = await (0, Lf.q)([If, bf]);
-              return !!nf?.ok && ((0, ef.P)(nf.body.cancel()), !0)
-            } catch {
-              return !1
-            } finally {
-              clearTimeout(If)
-            }
-          }(ff.url())) return df?.stop(), await async function(ff, tf, If, ef) {
-          let Lf = !1;
-          const Ef = If && {
-            sha256: If.sha256,
-            onMismatch: () => {
-              Lf = !0
-            }
-          };
-          try {
-            return Nf(await Gf(ff, Ef, {
-              ...ef,
-              reloadOnMismatch: !1
-            }), "warm")
-          } catch (af) {
-            const Ef = await Zf(ff, tf, If, null);
-            if (null === Ef) {
-              if (!Lf) throw af;
-              console.warn(`${(0,bf.e)(af)}: downloading it again past the HTTP cache`);
-              const tf = await Gf(ff, If, {
-                ...ef,
-                reload: !0
-              });
-              return If?.onReloaded?.(), Nf(tf, "warm-reloaded")
-            }
-            return console.warn(`${ff.url().href} from the HTTP cache failed: ${(0,bf.e)(af)}: loaded its copy instead`), (0, nf.h)(ff), Nf(Ef, Lf ? "warm-refused" : "warm-broken")
-          }
-        }(ff, af, tf, If);
-        sf = await Zf(ff, af, tf, df)
-      } finally {
-        df?.stop()
-      }
-      return null !== sf ? ((0, nf.k)(ff), Nf(sf, "cold-worker")) : Nf(await Gf(ff, tf, If), "cold-wasm")
-    }
-    async function hf(ff) {
-      const tf = ff.url(),
-        If = void 0 !== yf(ff.name);
-      If && (0, Ef.d)(tf) || await (0, ef.D)((If ? vf(ff) : null) ?? tf, {
-        priority: "low",
-        keep: !1
-      })
-    }
-
-    function vf(ff) {
-      return !jf && Qf && Uf() ? `${ff.url().href}${Sf}` : null
-    }
-
-    function Nf(ff, tf) {
-      return {
-        __proto__: null,
-        module: ff,
-        path: tf
-      }
-    }
-
-    function Gf(ff, tf, If) {
-      return void 0 === yf(ff.name) ? (0, ef.C)(ff.url(), tf, If) : (0, ef.C)(ff.url(), tf, {
-        ...If,
-        hideThen: !0,
-        onDownloaded: () => {
-          (0, Ef.l)(ff.url()), If.onDownloaded?.()
-        }
-      })
-    }
-    async function Zf(ff, tf, If, Lf) {
-      const nf = vf(ff);
-      if (null === nf) return null;
-      try {
-        return await (0, ef.Z)(nf, ((ff, bf, ef) => Yf(nf, tf, ff, bf, ef, If, Lf)))
-      } catch (Ef) {
-        return console.warn(`${(0,bf.e)(Ef)}: loading ${ff.url().href} instead`), null
-      }
-    }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

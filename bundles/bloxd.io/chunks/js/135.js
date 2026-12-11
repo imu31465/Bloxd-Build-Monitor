@@ -1,1730 +1,489 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  40495: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Cf,
-      i: () => Uf,
-      j: () => uf,
-      k: () => rf,
-      o: () => zf,
-      q: () => Jf,
-      s: () => wf
+  7273: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => hx
     });
-    var bf = If(37375),
-      ef = If(3982),
-      Lf = If(3984),
-      nf = If(11211),
-      Ef = If(1761),
-      af = If(40070),
-      df = If(77),
-      sf = If(88),
-      Df = If(1474);
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(1700),
+      Bx = Hx(1781),
+      ox = Hx(4761),
+      fx = Hx(799),
+      cx = Hx(4718),
+      Tx = Hx(6012),
+      px = Hx(1482);
 
-    function zf() {
-      var ff;
-      return (0, Ef.f)(ef.h, (0, ef.D)()), (0, Df.jsx)(Df.Fragment, {
-        children: null === (ff = (0, ef.D)()) || void 0 === ff ? void 0 : ff.content
-      })
-    }
-
-    function uf(ff) {
-      var tf;
+    function hx(xx) {
       let {
-        show: If
-      } = ff;
-      (0, Ef.f)(ef.h, (0, ef.D)());
-      const af = null === (tf = (0, ef.D)()) || void 0 === tf ? void 0 : tf.menu;
-      return (0, df.useEffect)((() => {
-        var ff;
-        If || (null === af || void 0 === af || null === (ff = af.onClose) || void 0 === ff || ff.call(af), (0, Lf.o)())
-      }), [If, af]), (0, df.useEffect)((() => If ? (0, nf.e)(Lf.w, Lf.h) : void 0), [If]), (0, Df.jsx)(bf.c, {
-        showing: If,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === af || void 0 === af ? void 0 : af.content
-      })
-    }
-    const Xf = new Map;
-
-    function of(ff) {
-      let tf = Xf.get(ff);
-      return tf || (tf = new af.d, Xf.set(ff, tf)), tf
-    }
-
-    function Cf(ff) {
-      let {
-        placement: tf = "bottom"
-      } = ff;
-      const If = (0, df.useRef)(null);
-      return (0, df.useLayoutEffect)((() => of(tf).claim(If.current)), [tf]), (0, Df.jsx)("div", {
-        ref: If,
-        id: `clientGameHud-${tf}`,
-        style: {
-          display: "contents"
-        }
-      })
-    }
-
-    function wf(ff) {
-      return (0, af.g)(of(ff))
-    }
-
-    function Uf(ff) {
-      let {
-        children: tf,
-        placement: If = "bottom"
-      } = ff;
-      const bf = wf(If);
-      return bf ? (0, sf.createPortal)(tf, bf) : null
-    }
-    const Jf = new af.d;
-
-    function rf() {
-      const ff = (0, af.g)(Jf);
-      return (0, Df.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === ff ? void 0 : {
-          "--top-hud-floor": `${ff}px`
-        },
-        children: (0, Df.jsx)(Cf, {
-          placement: "topCentre"
-        })
-      })
-    }
-  },
-  7069: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => zf
-    });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1686),
-      nf = If(1776),
-      Ef = If(4680),
-      af = If(799),
-      df = If(4649),
-      sf = If(5861),
-      Df = If(1474);
-
-    function zf(ff) {
-      let {
-        game: tf
-      } = ff;
-      const If = (0, af.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        bf = (0, df.f)(tf, If),
-        zf = (0, Ef.f)(bf),
-        uf = void 0 !== zf.blurhash;
-      return (0, Df.jsxs)("div", {
+        game: Ex
+      } = xx;
+      const Hx = (0, fx.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Kx = (0, cx.g)(Ex, Hx),
+        hx = (0, ox.g)(Kx),
+        Px = void 0 !== hx.blurhash;
+      return (0, px.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [zf.isLoading && !uf && (0, Df.jsx)(nf.d, {
+        children: [hx.isLoading && !Px && (0, px.jsx)(Bx.d, {
           loaderType: "Secondary"
-        }), !zf.failed && (null !== zf.src || uf) && (0, Df.jsx)("div", {
-          className: ef()("SchematicImage", sf.g, {
-            SchematicImageFadeIn: zf.fadeIn && !uf
+        }), !hx.failed && (null !== hx.src || Px) && (0, px.jsx)("div", {
+          className: rx()("SchematicImage", Tx.f, {
+            SchematicImageFadeIn: hx.fadeIn && !Px
           }),
-          style: (0, sf.e)(zf),
-          children: (0, Df.jsx)(sf.b, {
-            image: zf
+          style: (0, Tx.d)(hx),
+          children: (0, px.jsx)(Tx.b, {
+            image: hx
           })
-        }), zf.failed && (0, Df.jsx)("div", {
+        }), hx.failed && (0, px.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, Df.jsx)(Lf.b, {
+          children: (0, px.jsx)(vx.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  37403: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Df
+  8907: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => yx
     });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1799),
-      nf = If(1794),
-      Ef = If(2554),
-      af = If(2373),
-      df = If(1474);
+    Hx(7267);
+    var Kx = Hx(76),
+      rx = Hx(1311),
+      vx = Hx.n(rx),
+      Bx = Hx(452),
+      ox = Hx(1273),
+      fx = Hx(444),
+      cx = Hx(1268),
+      Tx = Hx(1391),
+      px = Hx(1834),
+      hx = Hx(6033),
+      Px = Hx(1326),
+      Zx = Hx(7273),
+      jx = Hx(4559),
+      Yx = Hx(1772),
+      Sx = Hx(6458),
+      dx = Hx(7280),
+      Gx = Hx(1781),
+      ux = Hx(1845),
+      ax = Hx(6455),
+      Rx = Hx(4235),
+      tx = Hx(7288),
+      Ax = Hx(8785),
+      bx = Hx(1870),
+      Qx = Hx(1482);
+    const nx = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      wx = 25,
+      Dx = "scope",
+      Fx = "category",
+      Xx = "customGames";
+    const qx = 7,
+      gx = {
+        playsPerDay: null,
+        avgPlaytimeMinutes: null,
+        retention: null
+      };
 
-    function sf(ff) {
-      return Array.isArray(ff) ? ff.map((ff => "object" === typeof ff && "style" in ff && ff.style ? {
-        ...ff,
-        style: {
-          ...ff.style,
-          colour: void 0,
-          color: void 0
-        }
-      } : ff)) : ff
-    }
-
-    function Df(ff) {
-      var tf, If;
+    function Vx(xx) {
       let {
-        title: bf,
-        buttonText: Df,
-        onClick: zf,
-        analyticsClick: uf,
-        touchPressOn: Xf,
-        compact: of = !1
-      } = ff;
-      return (0, df.jsxs)("div", {
-        className: ef()("ShopHyperOffer", {
-          Compact: of
+        position: Ex
+      } = xx;
+      const Hx = Ax.b[Ex];
+      return (0, Qx.jsxs)("td", {
+        className: vx()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== Hx,
+          [`StudioLeaderboardTopPosition${Ex}`]: void 0 !== Hx
         }),
-        "data-pad-focusable": !0,
-        ...(0, Lf.getAnalyticsClickAttributes)(uf),
-        ...Xf ? (0, nf.d)(zf, Xf) : {
-          onClick: zf
-        },
-        children: [(0, df.jsx)(Ef.c, {
-          className: "ShopHyperOfferLogo"
-        }), (0, df.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, df.jsx)(af.d, {
-            text: null !== (tf = sf(bf)) && void 0 !== tf ? tf : ""
-          })
-        }), !of && void 0 !== Df && (0, df.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, df.jsx)(af.d, {
-            text: null !== (If = sf(Df)) && void 0 !== If ? If : ""
-          })
-        })]
-      })
-    }
-  },
-  7078: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Ef
-    });
-    var bf = If(77),
-      ef = If(1293),
-      Lf = If.n(ef),
-      nf = If(1474);
-
-    function Ef(ff) {
-      let {
-        columns: tf,
-        rows: If,
-        getRowKey: ef,
-        renderRow: Ef,
-        className: af
-      } = ff;
-      return (0, nf.jsxs)("table", {
-        className: Lf()("Table", af),
-        children: [(0, nf.jsx)("thead", {
-          children: (0, nf.jsx)("tr", {
-            children: tf.map((ff => (0, nf.jsx)("th", {
-              children: ff.header
-            }, ff.key)))
-          })
-        }), (0, nf.jsx)("tbody", {
-          children: If.map(((ff, tf) => (0, nf.jsx)(bf.Fragment, {
-            children: Ef(ff, tf)
-          }, ef(ff))))
-        })]
-      })
-    }
-  },
-  40519: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => nf,
-      e: () => ef,
-      f: () => Lf
-    });
-    var bf = If(77);
-
-    function ef(ff) {
-      return Ef(ff, af)
-    }
-
-    function Lf(ff) {
-      return Ef(ff, df)
-    }
-
-    function nf(ff) {
-      return `${Math.floor(ff/60)}:${String(ff%60).padStart(2,"0")}`
-    }
-
-    function Ef(ff, tf) {
-      const [, If] = (0, bf.useState)(null);
-      return (0, bf.useEffect)((() => {
-        if (0 === ff) return;
-        const bf = window.setInterval((() => {
-          const bf = tf(ff);
-          If((tf => (null === tf || void 0 === tf ? void 0 : tf.endsAt) === ff && tf.value === bf ? tf : {
-            endsAt: ff,
-            value: bf
-          }))
-        }), 250);
-        return () => {
-          window.clearInterval(bf)
-        }
-      }), [ff, tf]), tf(ff)
-    }
-
-    function af(ff) {
-      return (ff - performance.now()) / 1e3
-    }
-
-    function df(ff) {
-      return Math.max(0, Math.ceil(af(ff)))
-    }
-  },
-  11211: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Lf,
-      e: () => ef
-    });
-    let bf = null;
-    const ef = function(ff) {
-        const tf = {
-          cycle: ff,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return bf = tf, () => {
-          bf === tf && (bf = null)
-        }
-      },
-      Lf = () => {
-        var ff;
-        return null !== (ff = bf) && void 0 !== ff && ff.canCycle() ? bf.cycle : null
-      }
-  },
-  64191: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => ef
-    });
-    const bf = 1e3;
-
-    function ef(ff, tf) {
-      const If = performance.now() + ff;
-      return 0 !== tf && Math.abs(If - tf) < bf ? tf : If
-    }
-  },
-  40323: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => sf,
-      e: () => Lf,
-      i: () => zf,
-      m: () => Ef,
-      p: () => af,
-      r: () => uf,
-      t: () => df
-    });
-    var bf = If(28),
-      ef = If(1628);
-    const Lf = "clientGameKillfeedChanged";
-    let nf = null;
-
-    function Ef() {
-      return (0, ef.g)() ? null : nf
-    }
-
-    function af() {
-      bf.f.Os(Lf)
-    }
-
-    function df(ff) {
-      return nf = ff, af(), () => {
-        nf === ff && (nf = null, af())
-      }
-    }
-    const sf = "clientGameHeldItemLabelChanged";
-    let Df = null;
-
-    function zf() {
-      return (0, ef.g)() ? null : Df
-    }
-
-    function uf(ff) {
-      return Df = ff, bf.f.Os(sf), () => {
-        Df === ff && (Df = null, bf.f.Os(sf))
-      }
-    }
-  },
-  64185: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => Lf,
-      f: () => nf
-    });
-    var bf = If(28),
-      ef = If(1712);
-    class Lf {
-      constructor(ff, tf) {
-        this.sliceEvent = ff, this.slices = tf, this.seq = 0
-      }
-      get(ff) {
-        return this.slices[ff]
-      }
-      set(ff, tf) {
-        this.slices[ff] = tf, bf.f.Os(this.sliceEvent(ff), tf, !0)
-      }
-      entry(ff) {
-        return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: ff
-        }
-      }
-    }
-
-    function nf(ff, tf) {
-      return (0, ef.e)(ff.sliceEvent(tf), (() => ff.get(tf)))
-    }
-  },
-  64228: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Ef
-    });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(40495),
-      nf = If(1474);
-
-    function Ef(ff) {
-      let {
-        place: tf,
-        hidden: If = !1,
-        children: bf
-      } = ff;
-      return "OverHotbar" !== tf ? (0, nf.jsx)("div", {
-        className: ef()("ClientGameCentreSlot", tf, {
-          Hidden: If
-        }),
-        children: bf
-      }) : (0, nf.jsx)(Lf.i, {
-        children: (0, nf.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, nf.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: bf
-          })
-        })
-      })
-    }
-  },
-  64197: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => nf
-    });
-    var bf = If(2455),
-      ef = If(64183),
-      Lf = If(1474);
-
-    function nf(ff) {
-      let {
-        status: tf,
-        cards: If
-      } = ff;
-      const nf = (0, bf.i)("localPlayerAlive");
-      return (0, ef.p)() ? null : (0, Lf.jsxs)(Lf.Fragment, {
-        children: [tf, nf && If]
-      })
-    }
-  },
-  64206: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => of,
-      i: () => wf,
-      l: () => uf,
-      p: () => Cf
-    });
-    var bf = If(77),
-      ef = If(1293),
-      Lf = If.n(ef),
-      nf = If(1686),
-      Ef = If(37571),
-      af = If(40519),
-      df = If(22),
-      sf = If(1379),
-      Df = If(1474);
-    const zf = 10;
-
-    function uf(ff) {
-      let {
-        waiting: tf,
-        waitingFor: If,
-        startsAt: ef,
-        lead: Lf,
-        children: nf
-      } = ff;
-      const [af, df] = (0, bf.useState)(null), [sf, zf] = (0, bf.useState)(null), {
-        top: uf
-      } = (0, Ef.G)(af, sf);
-      return (0, Df.jsx)("div", {
-        ref: zf,
-        className: "LobbyStatusContainer",
-        style: null === uf ? void 0 : {
-          top: uf
-        },
-        children: (0, Df.jsxs)("div", {
-          ref: df,
-          className: "LobbyStatus",
-          children: [(0, Df.jsx)(Xf, {
-            waiting: tf,
-            waitingFor: If,
-            startsAt: ef,
-            lead: Lf
-          }), void 0 !== nf && (0, Df.jsx)("div", {
-            className: "LobbyStatusRow",
-            children: nf
-          })]
-        })
+        children: [void 0 !== Hx && (0, Qx.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: Hx,
+          alt: ""
+        }), Ex]
       })
     }
 
-    function Xf(ff) {
+    function Ix(xx) {
       let {
-        waiting: tf,
-        waitingFor: If,
-        startsAt: bf,
-        lead: ef
-      } = ff;
+        discoverability: Ex
+      } = xx;
       const {
-        t: nf
-      } = (0, sf.B)(), Ef = (0, af.f)(tf ? 0 : bf);
-      return (0, Df.jsxs)("div", {
-        className: "LobbyCountdown",
-        children: [void 0 !== ef && (0, Df.jsx)("span", {
-          className: "LobbyCountdownLead",
-          children: ef
-        }), tf && (0, Df.jsx)("span", {
-          className: "LobbyCountdownLabel",
-          children: void 0 === If ? nf("clientGameLobby:waiting") : nf(1 === If ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: If
-          })
-        }), !tf && (0, Df.jsxs)(Df.Fragment, {
-          children: [(0, Df.jsx)("span", {
-            className: "LobbyCountdownLabel",
-            children: nf("clientGameLobby:startingIn")
-          }), (0, Df.jsx)("span", {
-            className: Lf()("LobbyCountdownTime", {
-              Soon: Ef < zf
-            }),
-            children: (0, af.b)(Ef)
-          })]
+        playsPerDay: Hx,
+        avgPlaytimeMinutes: rx,
+        retention: vx
+      } = null === Ex ? gx : (0, hx.l)(Ex);
+      return (0, Qx.jsxs)(Kx.Fragment, {
+        children: [(0, Qx.jsx)("td", {
+          children: null !== Hx ? (0, hx.e)(Hx) : "-"
+        }), (0, Qx.jsx)("td", {
+          children: null !== rx ? (0, hx.f)(rx) : "-"
+        }), (0, Qx.jsx)("td", {
+          children: null !== vx ? (0, hx.h)(vx) : "-"
         })]
       })
     }
 
-    function of(ff) {
+    function lx(xx) {
       let {
-        count: tf,
-        cap: If,
-        mine: bf,
-        style: ef,
-        label: nf,
-        className: Ef,
-        title: af
-      } = ff;
-      const {
-        t: df
-      } = (0, sf.B)();
-      return (0, Df.jsxs)("span", {
-        className: Lf()("LobbyPad", Ef, {
-          Mine: bf,
-          Full: tf >= If
-        }),
-        style: ef,
-        title: af,
-        children: [nf, (0, Df.jsx)("span", {
-          className: "LobbyPadCount",
-          children: df("clientGameLobby:teamCount", {
-            count: tf,
-            cap: If
-          })
-        })]
+        discoverability: Ex
+      } = xx;
+      return (0, Qx.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === Ex || void 0 === Ex ? void 0 : Ex.engagementScore) ? (0, fx.L)(Math.round(Ex.engagementScore)) : "-"
       })
     }
 
-    function Cf(ff) {
-      let {
-        onPad: tf
-      } = ff;
+    function yx() {
+      var xx, Ex;
       const {
-        t: If
-      } = (0, sf.B)(), {
-        isTouchScreen: bf
-      } = (0, df.m)(["isTouchScreen"]);
-      return (0, Df.jsx)("span", {
-        className: "LobbyTeamHint",
-        children: If(bf ? "clientGameLobby:teamHintTouch" : tf ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
-      })
-    }
+        t: Hx
+      } = (0, Tx.J)(), rx = (0, ux.useNavigatePreserveSearch)(), {
+        userContext: vx,
+        isUserContextUpdating: Ax
+      } = (0, Px.c)(), gx = (0, Rx.o)(), [yx, Ux] = (0, ax.s)(), kx = (Mx = yx.get(Dx), nx.some((xx => xx.scope === Mx)) ? Mx : Xx);
+      var Mx;
+      const Jx = function(xx) {
+          return Bx.X.includes(xx) ? xx : null
+        }(yx.get(Fx)),
+        ex = (0, ax.i)(yx.get(ax.e)),
+        [mx, Lx] = (0, Kx.useState)(null),
+        [Ox, Wx] = (0, Kx.useState)(!1);
 
-    function wf(ff) {
-      let {
-        count: tf,
-        max: If
-      } = ff;
-      const {
-        t: bf
-      } = (0, sf.B)();
-      return (0, Df.jsxs)("span", {
-        className: "LobbyPlayers",
-        children: [(0, Df.jsx)(nf.b, {
-          name: "user-group"
-        }), bf("clientGameLobby:players", {
-          count: tf,
-          max: If
-        })]
-      })
-    }
-  },
-  64164: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => nf,
-      c: () => af
-    });
-    var bf = If(64173),
-      ef = If(44205),
-      Lf = If(28);
-    const nf = "clientGame:mapVote";
-    class Ef {
-      constructor(ff, tf) {
-        this.Os = ff, this.api = tf, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ff => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: ff
-          }), this.flush()
-        }, this.addMap = (ff, tf) => {
-          this.api.sendMessageToServer(bf.f, {
-            lobbyMapKey: ff,
-            shownPrice: tf
-          })
-        }, this.showAddMap = ff => {
-          this.api.sendMessageToServer(bf.h, {
-            shown: ff
-          })
-        }, this.setHidden = ff => {
-          this.set({
-            ...this.view,
-            hidden: ff
-          })
-        }
-      }
-      getView() {
-        return this.view
-      }
-      onCards(ff) {
-        const tf = ff.map((ff => ff[0])).join("\n");
-        if (tf !== this.cardsKey) return this.cardsKey = tf, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
-        });
-        const If = this.view.pending;
-        if (null === If) return;
-        const bf = ff.find((ff => ff[0] === If));
-        (!bf || bf[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
+      function ix(xx) {
+        Ux((Ex => {
+          (0, ax.m)(Ex, Dx, xx.scope === Xx ? null : xx.scope), (0, ax.m)(Ex, Fx, xx.category), (0, ax.o)(Ex, xx.page)
         }))
       }
-      dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
-      }
-      flush() {
-        const ff = this.view.pending;
-        this.unsent && null !== ff && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(bf.i, {
-          lobbyMapKey: ff
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ff || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), ef.e))
-      }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(ff) {
-        this.view = ff, this.Os(ff)
-      }
-    }
-
-    function af(ff) {
-      return new Ef((ff => {
-        Lf.f.Os(nf, ff, !0)
-      }), ff)
-    }
-  },
-  64208: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Xt
-    });
-    var bf = If(77),
-      ef = If(1293),
-      Lf = If.n(ef),
-      nf = If(64173),
-      Ef = If(40495),
-      af = If(1686),
-      df = If(37403),
-      sf = If(2482),
-      Df = If(2475),
-      zf = If(7069),
-      uf = If(3914),
-      Xf = If(2375),
-      of = If(6282),
-      Cf = If(4828),
-      wf = If(1761),
-      Uf = If(1480),
-      Jf = If(1490),
-      rf = If(22),
-      Tf = If(2455),
-      Of = If(1379),
-      kf = If(1794),
-      Kf = If(64164),
-      lf = If(977),
-      Bf = If(125);
-    const Qf = {
-      [nf.e]: {
-        price: 150,
-        games: ["bedwars", "shooting"],
-        liveFlag: lf.t
-      }
-    };
-    new RegExp("^[A-Za-z0-9_-]{1,64}$");
-
-    function Yf(ff) {
-      var tf;
-      let If = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qf;
-      return null !== (tf = (0, Bf.c)(If, ff)) && void 0 !== tf ? tf : null
-    }
-    var Af = If(44205),
-      Sf = If(2040),
-      Vf = If(4348);
-    var jf = If(3920),
-      Rf = If(2412),
-      Pf = If(1578),
-      yf = If(1440),
-      mf = If(4294),
-      hf = If(1474);
-    const vf = 1e4,
-      Nf = 6e4;
-    let Gf = null;
-
-    function Zf() {
-      var ff, tf;
-      return null !== (ff = null === (tf = Yf(nf.e)) || void 0 === tf ? void 0 : tf.price) && void 0 !== ff ? ff : null
-    }
-
-    function xf(ff, tf, If, ef) {
-      const {
-        t: Lf
-      } = (0, Of.B)(), [Ef, af] = (0, bf.useState)(!1), [df, sf] = (0, bf.useState)(!1), Df = ef && "open" === (null === ff || void 0 === ff ? void 0 : ff[0]) ? ff[1] : null, zf = ef && "pending" === (null === ff || void 0 === ff ? void 0 : ff[0]);
-      (0, bf.useEffect)((() => {
-        if (!ef) return;
-        tf.showAddMap(!0);
-        const ff = setInterval((() => {
-          tf.showAddMap(!0)
-        }), vf);
-        return () => {
-          clearInterval(ff), tf.showAddMap(!1)
+      const zx = !Ax && vx.playerHasRank("developer"),
+        Nx = zx && "allGames" === kx,
+        Cx = zx && "dormantGames" === kx;
+      (0, Kx.useEffect)((() => {
+        if (Ax) return;
+        let xx = !1;
+        return Lx(null), Wx(!1), px.d.getPublishedGamePreviews(vx, {
+          searchQuery: null,
+          pageNumber: ex,
+          pageSize: wx,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== Jx ? [Jx] : [],
+          upAndComing: !1,
+          dormantGames: Cx,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: Nx ? cx.b : void 0,
+          includeOwners: !0
+        }).then((Ex => {
+          xx || Lx(Ex)
+        })).catch((Ex => {
+          console.error("Failed to load the studio leaderboard", Ex), xx || Wx(!0)
+        })), () => {
+          xx = !0
         }
-      }), [ef, tf]), (0, bf.useEffect)((() => {
-        if (!df) return;
-        const ff = setTimeout((() => {
-          sf(!1)
-        }), Af.e);
-        return () => {
-          clearTimeout(ff)
-        }
-      }), [df, ff]);
-      const uf = zf || void 0 !== ff && null !== ff && "open" !== ff[0];
-      (0, bf.useEffect)((() => {
-        uf && df && sf(!1)
-      }), [uf, df]), (0, bf.useEffect)((() => {
-        null === Df && af(!1)
-      }), [Df]);
-      return {
-        maps: Df,
-        adding: zf || df,
-        pickerOpen: Ef && null !== Df,
-        pressAdd: () => {
-          (0, Sf.f)({
-            id: "map_vote.add_map"
-          }), af(!0)
-        },
-        pressBack: () => {
-          (0, Sf.f)({
-            id: "map_vote.add_map_back"
-          }), af(!1)
-        },
-        buy: ff => {
-          const [bf, ef, Ef] = ff;
-          (0, Sf.f)({
-            id: "map_vote.add_map_pick",
-            value: bf
-          });
-          const df = function() {
-            var ff, tf;
-            const If = null !== (ff = null === (tf = mf.premiumCurrencyWalletStore.getState().data) || void 0 === tf ? void 0 : tf.balance) && void 0 !== ff ? ff : null,
-              bf = Zf();
-            if (null === If || null === bf) return null;
-            return If < bf ? "short" : "decline"
-          }();
-          (async function(ff, tf, If) {
-            const bf = Yf(ff);
-            return null === bf ? null : await (0, Vf.o)(tf, If, bf.price, `inGameItem:${ff}`) ? bf.price : null
-          })(nf.e, Lf("mapPick:confirmTitle", {
-            map: ef
-          }), (0, hf.jsx)(Mf, {
-            name: ef,
-            src: `/textures/games/${If}/${Ef}`
-          })).then((ff => {
-            (0, Sf.f)({
-              id: "map_vote.add_map_confirm",
-              value: null !== ff ? "buy" : null !== df && void 0 !== df ? df : "unknown"
-            }), null !== ff && (af(!1), sf(!0), tf.addMap(bf, ff))
-          }))
-        }
-      }
-    }
-
-    function Mf(ff) {
-      let {
-        name: tf,
-        src: If
-      } = ff;
-      const {
-        t: bf
-      } = (0, Of.B)();
-      return (0, hf.jsxs)("div", {
-        className: "MapAddConfirmCard",
-        children: [(0, hf.jsx)("img", {
-          alt: "",
-          src: If
-        }), (0, hf.jsx)("div", {
-          className: "MapAddConfirmName",
-          children: tf
-        }), (0, hf.jsx)("div", {
-          className: "MapAddConfirmText",
-          children: bf("mapPick:confirmText")
-        })]
-      })
-    }
-
-    function Wf(ff) {
-      let {
-        price: tf
-      } = ff;
-      return (0, hf.jsxs)("span", {
-        className: "MapAddPrice",
-        children: [(0, hf.jsx)(jf.c, {}), tf]
-      })
-    }
-
-    function qf(ff) {
-      let {
-        adding: tf,
-        price: If,
-        onOpen: bf
-      } = ff;
-      const {
-        t: ef
-      } = (0, Of.B)();
-      return (0, hf.jsxs)("button", {
-        type: "button",
-        className: "MapAddHeaderButton",
-        disabled: tf,
-        ...(0, kf.d)(bf, "pointerup"),
-        children: [(0, hf.jsx)(af.b, {
-          name: "plus"
-        }), ef(tf ? "mapPick:adding" : "mapPick:addMapShort"), !tf && (0, hf.jsx)(Wf, {
-          price: If
-        })]
-      })
-    }
-
-    function gf(ff) {
-      let {
-        maps: tf,
-        imageDir: If,
-        onPick: bf,
-        onBack: ef
-      } = ff;
-      const {
-        t: Lf
-      } = (0, Of.B)();
-      return (0, hf.jsxs)("div", {
-        className: "MapAddPicker",
-        children: [(0, hf.jsxs)("div", {
-          className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, hf.jsx)("span", {
-            className: "MapVoteTitle",
-            children: Lf("mapPick:pickTitle")
-          }), (0, hf.jsxs)("button", {
-            type: "button",
-            className: "MapVoteHide",
-            ...(0, kf.d)(ef, "pointerup"),
-            children: [(0, hf.jsx)(af.b, {
-              name: "arrow-left"
-            }), Lf("mapPick:back")]
-          })]
-        }), (0, hf.jsx)("div", {
-          className: "MapAddPickerMaps",
-          children: tf.map((ff => {
-            const [tf, ef, Lf] = ff;
-            return (0, hf.jsx)(pf, {
-              name: ef,
-              src: `/textures/games/${If}/${Lf}`,
-              onPick: () => {
-                bf(ff)
-              }
-            }, tf)
-          }))
-        })]
-      })
-    }
-
-    function pf(ff) {
-      let {
-        name: tf,
-        src: If,
-        onPick: ef
-      } = ff;
-      const [Lf, nf] = (0, bf.useState)(!1);
-      return (0, hf.jsxs)("button", {
-        type: "button",
-        className: "MapAddPickerMap",
-        ...(0, kf.d)(ef, "pointerup"),
-        children: [(0, hf.jsx)("span", {
-          className: "MapAddPickerMapImage",
-          children: !Lf && (0, hf.jsx)("img", {
-            alt: "",
-            src: If,
-            onError: () => {
-              nf(!0)
+      }), [Ax, Nx, Cx, Jx, ex, vx]);
+      const sx = null !== (xx = null === mx || void 0 === mx ? void 0 : mx.results) && void 0 !== xx ? xx : null,
+        xE = function(xx, Ex, Hx) {
+          const [rx, vx] = (0, Kx.useState)({}), Bx = Hx ? (null !== xx && void 0 !== xx ? xx : []).flatMap((xx => "firstPartyGame" === xx.type ? [(0, ox.h)(xx.gameNameWithVariation, !0)] : [])).join(",") : "", fx = (0, Kx.useMemo)((() => "" === Bx ? [] : Bx.split(",")), [Bx]);
+          return (0, Kx.useEffect)((() => {
+            if (0 === fx.length) return void vx({});
+            let xx = !1;
+            return px.d.getGamesByAnalyticsIds(Ex, fx).then((Ex => {
+              xx || vx(Ex)
+            })).catch((xx => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", xx)
+            })), () => {
+              xx = !0
             }
-          })
-        }), (0, hf.jsx)("span", {
-          className: "MapAddPickerMapName",
-          children: tf
-        })]
-      })
-    }
-
-    function Ff(ff) {
-      var tf;
-      let {
-        addedBy: If
-      } = ff;
-      const {
-        t: bf
-      } = (0, Of.B)(), ef = null === (tf = (0, Tf.i)("players").byId[If]) || void 0 === tf ? void 0 : tf.name, Lf = ef ? bf("mapPick:addedBy", {
-        player: (0, yf.f)(ef, Rf.gameBridge.latest("hiddenPlayerNames"))
-      }) : bf("mapPick:addedTag");
-      return (0, hf.jsxs)("span", {
-        className: "MapVoteCardAdded",
-        children: [(0, hf.jsx)(af.b, {
-          name: "plus"
-        }), (0, hf.jsx)("span", {
-          className: "MapVoteCardAddedText",
-          children: Lf
-        })]
-      })
-    }
-    var Hf = If(4089),
-      ft = If(2550),
-      tt = If(5711),
-      It = If(1297),
-      bt = If(28);
-    const et = 4,
-      Lt = 1e3,
-      nt = [".LobbyStatus"],
-      Et = [...nt, ".ChatIconWrapper", ".ChatInputWrapper"],
-      dt = [...Et, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      ct = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      st = [...ct, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const Dt = "mapVoteStrip",
-      zt = 8;
-
-    function ut() {
-      const ff = (0, Uf.n)();
-      return 1 === ff.length && ff[0] === Dt && ((0, Uf.o)(Dt), !0)
-    }
-
-    function Xt(ff) {
-      var tf, If, ef, zf, uf;
-      let {
-        maps: Uf,
-        myVoteWeight: Tf,
-        votes: Bf,
-        imageDir: Qf,
-        mutationLabel: Yf,
-        className: Af,
-        mapAdd: Vf
-      } = ff;
-      const {
-        t: jf
-      } = (0, Of.B)(), Rf = Tf > 1, yf = (0, sf.e)(), mf = !Rf && yf, [vf, Mf] = (0, bf.useState)(null), Wf = (0, wf.f)(Kf.b, Bf.getView()), {
-        isTouchScreen: pf,
-        openInGameMenuName: Ff,
-        openEverythingMenuName: zt,
-        loadingOverlayVisible: Xt
-      } = (0, rf.m)(["isTouchScreen", "openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), Ct = function(ff, tf) {
-        const [If, ef] = (0, bf.useState)(null);
-        return (0, bf.useLayoutEffect)((() => {
-          if (!ff) return;
-          const If = () => {
-            const If = ff.getBoundingClientRect(),
-              bf = ff => [...document.querySelectorAll(ff.join(","))].flatMap((ff => {
-                const tf = ff.getBoundingClientRect(),
-                  bf = (tf.left + tf.right) / 2,
-                  ef = (0, ft.e)(ff) && !ff.closest(".HudPreviewStage");
-                return tf.width > 0 && tf.height > 0 && bf > If.left && bf < If.right && ef ? [tf] : []
-              })),
-              Lf = tf && matchMedia("(orientation: portrait)").matches,
-              nf = tf && ((0, It.l)(window.innerWidth, window.innerHeight) || matchMedia(It.h).matches);
-            let Ef = Lf ? Et : nt;
-            nf && (Ef = dt);
-            let af = 0;
-            for (const ff of bf(Ef)) af = Math.max(af, ff.bottom);
-            let df = Lf && !nf ? window.innerHeight / 2 : window.innerHeight;
-            for (const ff of bf(nf ? ct : st)) df = Math.min(df, ff.top);
-            const sf = {
-              top: af + et,
-              bottom: Math.max(af + et, df - et)
-            };
-            ef((ff => (null === ff || void 0 === ff ? void 0 : ff.top) === sf.top && ff.bottom === sf.bottom ? ff : sf))
-          };
-          let bf = 0;
-          const Lf = () => {
-            cancelAnimationFrame(bf), bf = requestAnimationFrame(If)
-          };
-          If();
-          const nf = setInterval(If, Lt);
-          window.addEventListener("resize", Lf);
-          const Ef = [(0, bt.g)(Hf.i, Lf), (0, bt.g)(tt.e, Lf)];
-          return () => {
-            clearInterval(nf), cancelAnimationFrame(bf), window.removeEventListener("resize", Lf);
-            for (const ff of Ef) ff()
-          }
-        }), [ff, tf]), If
-      }(vf, pf), wt = function() {
-        const ff = !1,
-          [tf, If] = (0, bf.useState)(!0 === Gf);
-        return (0, bf.useEffect)((() => {
-          let ff = !0;
-          return (0, Pf.j)(lf.t, {
-            maxAgeMs: Nf
-          }).catch((() => null)).then((tf => {
-            Gf = null !== tf && void 0 !== tf ? tf : Gf, ff && If(!0 === Gf)
-          })), () => {
-            ff = !1
-          }
-        }), [ff]), tf
-      }(), Ut = xf(Vf, Bf, Qf, wt), Jt = Zf(), rt = wt && null !== Jt && (null !== Ut.maps || Ut.adding), Tt = null !== Ff || null !== zt;
-      ! function(ff) {
-        const tf = (0, bf.useRef)(!1);
-        (0, bf.useEffect)((() => {
-          ff && !tf.current && (tf.current = !0, (0, Sf.f)({
-            id: "map_vote.add_map_shown"
+          }), [fx, Ex]), rx
+        }(sx, vx, zx),
+        EE = null !== sx ? function(xx, Ex, Hx, Kx, rx) {
+          return xx.map(((xx, vx) => {
+            var Bx;
+            const fx = Kx + vx + 1;
+            if ("customGame" === xx.type) {
+              const Ex = xx.preview;
+              return {
+                key: Ex.schematicId,
+                position: fx,
+                thumbnail: (0, Qx.jsx)(Zx.c, {
+                  game: Ex
+                }),
+                name: Ex.name,
+                owner: xx.owner,
+                category: Ex.gameCategory,
+                ccu: Ex.ccu,
+                favourites: Ex.favourites,
+                discoverability: (0, hx.o)(Ex) ? Ex : null,
+                url: (0, bx.p)((0, ox.e)(Ex.schematicId))
+              }
+            }
+            const cx = xx.gameNameWithVariation,
+              Tx = (0, ox.h)(cx, !0);
+            return {
+              key: cx,
+              position: fx,
+              thumbnail: (0, Qx.jsx)(tx.c, {
+                game: cx
+              }),
+              name: (0, bx.l)(cx, rx),
+              owner: null,
+              category: (0, bx.h)(cx),
+              ccu: (0, Rx.d)(cx, Ex),
+              favourites: null,
+              discoverability: null !== (Bx = Hx[Tx]) && void 0 !== Bx ? Bx : null,
+              url: (0, bx.p)(Tx)
+            }
           }))
-        }), [ff])
-      }(rt && !Ut.adding && !Wf.hidden && !Xt && !Tt);
-      const Ot = (0, Cf.e)(),
-        kt = !pf && !Wf.hidden && !Tt && !Ot;
-      (0, of.d)(!0, kt, Dt, !0);
-      const Kt = kt && !Xt;
-      (0, bf.useEffect)((() => {
-        if (!Kt) return;
-        const ff = ff => {
-          var tf;
-          ff.isTrusted && "mouse" === ff.pointerType && ff.target === (null === (tf = (0, Jf.R)().gameRender()) || void 0 === tf ? void 0 : tf.canvas) && ut() && Bf.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", ff, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", ff, {
-            capture: !0
+        }(sx, gx, xE, (ex - 1) * wx, Hx) : [],
+        HE = !Ox && null === mx,
+        KE = !HE && !Ox && 0 === EE.length,
+        rE = null !== (Ex = null === mx || void 0 === mx ? void 0 : mx.totalPages) && void 0 !== Ex ? Ex : 1;
+      return (0, Qx.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, Qx.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, Qx.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: Hx("studio:leaderboard")
           })
-        }
-      }), [Kt, Bf]);
-      const lt = mf && !Xt;
-      (0, bf.useEffect)((() => {
-        lt && (0, Df.f)()
-      }), [lt]);
-      const Bt = null !== (tf = null !== (If = Wf.pending) && void 0 !== If ? If : null === (ef = Uf.find((ff => ff[6]))) || void 0 === ef ? void 0 : ef[0]) && void 0 !== tf ? tf : null,
-        Qt = null !== (zf = null === (uf = Uf.find((ff => ff[0] === Bt))) || void 0 === uf ? void 0 : uf[1]) && void 0 !== zf ? zf : null;
-      return Xt ? null : Wf.hidden ? (0, hf.jsx)(Ef.i, {
-        children: (0, hf.jsxs)("button", {
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, kf.d)((() => {
-            Bf.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, hf.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: jf("clientGameLobby:mapVote")
-          }), (0, hf.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== Qt && void 0 !== Qt ? Qt : jf("clientGameLobby:notVoted")
-          }), !pf && (0, hf.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [jf("clientGameLobby:voteInShop"), (0, hf.jsx)(Xf.b, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
-            })]
-          }), (0, hf.jsx)(af.b, {
-            name: "angle-up"
+        }), (0, Qx.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!Cx && (0, Qx.jsx)("div", {
+            children: Hx("studio:leaderboardBanner")
+          }), Cx && (0, Qx.jsx)("div", {
+            children: Hx("studio:leaderboardDormantBanner")
+          }), (0, Qx.jsx)("div", {
+            children: Hx("studio:leaderboardMetricsBanner", {
+              days: qx
+            })
           })]
-        })
-      }) : (0, hf.jsx)("div", {
-        className: Lf()("MapVoteOverlay", {
-          Touch: pf
-        }),
-        style: null === Ct ? void 0 : {
-          top: Ct.top,
-          height: Ct.bottom - Ct.top
-        },
-        children: (0, hf.jsxs)("div", {
-          ref: Mf,
-          className: Lf()("MapVoteStrip", Af, {
-            Touch: pf
-          }),
-          children: [(0, hf.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, hf.jsx)("span", {
-              className: "MapVoteTitle",
-              children: jf("clientGameLobby:voteTitle")
-            }), (0, hf.jsx)("span", {
-              className: "MapVoteHint",
-              children: jf("clientGameLobby:voteHint")
-            }), mf && (0, hf.jsx)(df.e, {
-              title: jf("hyperMapVote:popupTitle"),
-              compact: !0,
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
-              },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, Df.c)()
-              }
-            }), rt && (0, hf.jsx)(qf, {
-              adding: Ut.adding,
-              price: Jt,
-              onOpen: () => {
-                Ut.adding || Ut.pressAdd()
-              }
-            }), (0, hf.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, kf.d)((() => {
-                Bf.setHidden(!0)
-              }), "pointerup"),
-              children: [jf("clientGameLobby:hide"), (0, hf.jsx)(af.b, {
-                name: "angle-down"
-              })]
-            })]
-          }), Rf && (0, hf.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: jf("hyperMapVote:yourVoteCounts")
-          }), Ut.pickerOpen && null !== Ut.maps && (0, hf.jsx)(gf, {
-            maps: Ut.maps,
-            imageDir: Qf,
-            onPick: Ut.buy,
-            onBack: Ut.pressBack
-          }), (0, hf.jsx)("div", {
-            className: "MapVoteCards",
-            hidden: Ut.pickerOpen,
-            style: {
-              "--map-cards": Uf.length
+        }), zx && (0, Qx.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: nx.map((xx => (0, Qx.jsx)(Yx.ab, {
+            active: kx === xx.scope,
+            onClick: () => {
+              ix({
+                scope: xx.scope,
+                category: Jx,
+                page: 1
+              })
             },
-            children: Uf.map(((ff, tf) => (0, hf.jsx)(ot, {
-              map: ff,
-              chance: (0, nf.l)(Uf, tf),
-              mine: Bt === ff[0],
-              onVote: ff => {
-                Bf.vote(ff), ut()
+            children: Hx(xx.title)
+          }, xx.scope)))
+        }), (0, Qx.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, Qx.jsx)(Yx.ab, {
+            active: null === Jx,
+            onClick: () => {
+              ix({
+                scope: kx,
+                category: null,
+                page: 1
+              })
+            },
+            children: Hx("studio:leaderboardAllCategories")
+          }), Bx.X.map((xx => (0, Qx.jsx)(Yx.ab, {
+            active: Jx === xx,
+            onClick: () => {
+              ix({
+                scope: kx,
+                category: xx,
+                page: 1
+              })
+            },
+            children: (0, Bx.gb)(xx)
+          }, xx)))]
+        }), HE && (0, Qx.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, Qx.jsx)(Gx.d, {})
+        }), Ox && (0, Qx.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: Hx("studio:failedToLoadLeaderboard")
+        }), KE && (0, Qx.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: Hx("studio:leaderboardEmpty")
+        }), !HE && !Ox && !KE && (0, Qx.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, Qx.jsx)(dx.b, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: Hx("general:game")
+            }, {
+              key: "owner",
+              header: Hx("general:owner")
+            }, ...null === Jx ? [{
+              key: "category",
+              header: Hx("general:category")
+            }] : [], ...zx ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: Hx("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: Hx("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: Hx("studio:leaderboardSessionsPerPlayer")
+            }, ...Cx ? [] : [{
+              key: "ccu",
+              header: Hx("studio:metricCcu")
+            }], {
+              key: "favourites",
+              header: Hx("general:favourites")
+            }],
+            rows: EE,
+            getRowKey: xx => xx.key,
+            renderRow: xx => (0, Qx.jsxs)("tr", {
+              onClick: () => {
+                rx(xx.url)
               },
-              showHeads: !pf,
-              imageDir: Qf,
-              mutationLabel: Yf(ff[3]),
-              addShown: wt
-            }, ff[0])))
-          })]
-        })
-      })
-    }
-
-    function ot(ff) {
-      let {
-        map: tf,
-        chance: If,
-        mine: ef,
-        onVote: nf,
-        showHeads: Ef,
-        imageDir: df,
-        mutationLabel: sf,
-        addShown: Df
-      } = ff;
-      const {
-        t: uf
-      } = (0, Of.B)(), [Xf, of, Cf, , wf, , , Uf, Jf, rf] = tf, [Tf, Kf] = (0, bf.useState)(!1);
-      return (0, hf.jsxs)("button", {
-        type: "button",
-        className: Lf()("MapVoteCard", {
-          Mine: ef
-        }),
-        "aria-pressed": ef,
-        ...(0, kf.d)((() => {
-          ef || nf(Xf)
-        }), "pointerup"),
-        children: [(0, hf.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== Jf && (0, hf.jsx)(zf.e, {
-            game: {
-              schematicId: Jf
-            }
-          }), null === Jf && !Tf && (0, hf.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${df}/${Cf}`,
-            onError: () => {
-              Kf(!0)
-            }
-          }), wf && (0, hf.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: uf("clientGameLobby:new")
-          }), rf && Df && (0, hf.jsx)(Ff, {
-            addedBy: rf
-          }), null !== sf && (0, hf.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: sf
-          }), !ef && (0, hf.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: uf("clientGameLobby:vote")
-          }), ef && (0, hf.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, hf.jsx)(af.b, {
-              name: "check"
+              children: [(0, Qx.jsx)(Vx, {
+                position: xx.position
+              }), (0, Qx.jsx)("td", {
+                children: (0, Qx.jsx)(tx.e, {
+                  thumbnail: xx.thumbnail,
+                  name: xx.name
+                })
+              }), (0, Qx.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === xx.owner && "-", null !== xx.owner && (0, Qx.jsx)(jx.d, {
+                  playerSocialPreview: xx.owner,
+                  showLocation: !1,
+                  opensProfileCard: !1
+                })]
+              }), null === Jx && (0, Qx.jsx)("td", {
+                children: (0, Bx.gb)(xx.category)
+              }), zx && (0, Qx.jsx)(lx, {
+                discoverability: xx.discoverability
+              }), (0, Qx.jsx)(Ix, {
+                discoverability: xx.discoverability
+              }), !Cx && (0, Qx.jsx)("td", {
+                children: null !== xx.ccu ? (0, fx.L)(xx.ccu) : "-"
+              }), (0, Qx.jsx)("td", {
+                children: null !== xx.favourites ? (0, fx.L)(xx.favourites) : "-"
+              })]
             })
-          })]
-        }), (0, hf.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, hf.jsx)("span", {
-            className: "MapVoteCardName",
-            children: of
-          }), (0, hf.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [Uf.length, (0, hf.jsx)(af.b, {
-              name: "user"
-            })]
-          })]
-        }), (0, hf.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, hf.jsx)("i", {
-            style: {
-              width: `${If}%`
-            }
           })
-        }), (0, hf.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [Ef && (0, hf.jsx)(Ct, {
-            voters: Uf
-          }), (0, hf.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: uf("clientGameLobby:chance", {
-              percent: If
+        }), !Ox && (0, Qx.jsx)(Sx.d, {
+          className: "AnimFadeIn",
+          page: ex,
+          totalPages: rE,
+          onSetPage: xx => {
+            ix({
+              scope: kx,
+              category: Jx,
+              page: xx
             })
-          })]
+          }
+        })]
+      })
+    }
+  },
+  7288: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx,
+      e: () => vx
+    });
+    var Kx = Hx(1870),
+      rx = Hx(1482);
+
+    function vx(xx) {
+      let {
+        thumbnail: Ex,
+        name: Hx
+      } = xx;
+      return (0, rx.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, rx.jsx)("div", {
+          className: "StudioTableThumbnail",
+          children: Ex
+        }), (0, rx.jsx)("span", {
+          className: "StudioTableGameName",
+          children: Hx
         })]
       })
     }
 
-    function Ct(ff) {
+    function Bx(xx) {
       let {
-        voters: tf
-      } = ff;
-      const If = (0, Tf.i)("players");
-      return (0, hf.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: tf.slice(0, zt).map((ff => {
-          var tf;
-          const bf = null === (tf = If.byId[ff]) || void 0 === tf ? void 0 : tf.cosmetics;
-          return bf && (0, hf.jsx)(uf.b, {
-            cosmetics: bf
-          }, ff)
-        }))
+        game: Ex
+      } = xx;
+      return (0, rx.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, Kx.k)(Ex),
+        alt: ""
       })
     }
   },
-  64178: (ff, tf, If) => {
-    If.d(tf, {
-      i: () => zf,
-      d: () => Xf,
-      g: () => uf
+  8785: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx
     });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1686),
-      nf = If(1768),
-      Ef = If(6271),
-      af = If(7078),
-      df = If(3982),
-      sf = If(64183),
-      Df = If(1474);
-
-    function zf(ff) {
-      let {
-        titleId: tf,
-        title: If,
-        meta: bf,
-        leading: af,
-        className: sf,
-        children: zf,
-        footer: uf
-      } = ff;
-      return (0, Df.jsx)(Ef.e, {
-        close: df.r,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, Df.jsxs)("section", {
-          className: ef()("MatchBoard", sf),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": tf,
-          children: [(0, Df.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [af, (0, Df.jsxs)("h2", {
-              id: tf,
-              className: "SmallTextBold",
-              children: [(0, Df.jsx)(Lf.b, {
-                name: "list"
-              }), If]
-            }), (0, Df.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: bf
-            }), (0, Df.jsx)(nf.o, {
-              className: "MatchBoardClose",
-              onClick: df.r
-            })]
-          }), (0, Df.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: zf
-          }), uf && (0, Df.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: uf
-          })]
-        })
-      })
+    const Kx = {
+      1: Hx(8790),
+      2: Hx(8796),
+      3: Hx(8798)
     }
+  },
+  7280: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox
+    });
+    var Kx = Hx(76),
+      rx = Hx(1311),
+      vx = Hx.n(rx),
+      Bx = Hx(1482);
 
-    function uf(ff) {
+    function ox(xx) {
       let {
-        columns: tf,
-        teamStyle: If,
-        rows: bf,
-        getRowKey: Lf,
-        renderRow: nf,
-        className: Ef
-      } = ff;
-      return (0, Df.jsx)("div", {
-        className: ef()("MatchBoardColumn", Ef),
-        style: If,
-        children: (0, Df.jsx)(af.d, {
-          className: ef()("MatchBoardTable", {
-            Team: void 0 !== If
-          }),
-          columns: tf,
-          rows: bf,
-          getRowKey: Lf,
-          renderRow: nf
-        })
-      })
-    }
-
-    function Xf(ff) {
-      let {
-        playerId: tf,
-        name: If,
-        mine: bf,
-        dead: Lf,
-        values: nf,
-        lead: Ef,
-        note: af,
-        style: df
-      } = ff;
-      return (0, Df.jsxs)("tr", {
-        className: ef()({
-          Mine: bf,
-          Dead: Lf
-        }),
-        style: df,
-        children: [(0, Df.jsx)("td", {
-          children: (0, Df.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [Ef, (0, Df.jsx)(sf.e, {
-              playerId: tf
-            }), (0, Df.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: If
-            }), af && (0, Df.jsx)("small", {
-              className: "MatchBoardNote",
-              children: af
-            })]
+        columns: Ex,
+        rows: Hx,
+        getRowKey: rx,
+        renderRow: ox,
+        className: fx
+      } = xx;
+      return (0, Bx.jsxs)("table", {
+        className: vx()("Table", fx),
+        children: [(0, Bx.jsx)("thead", {
+          children: (0, Bx.jsx)("tr", {
+            children: Ex.map((xx => (0, Bx.jsx)("th", {
+              children: xx.header
+            }, xx.key)))
           })
-        }), nf.map(((ff, tf) => (0, Df.jsx)("td", {
-          children: ff
-        }, tf)))]
-      })
-    }
-  },
-  64259: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => df
-    });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(1686),
-      nf = If(1474);
-    const Ef = 19,
-      af = 2 * Math.PI * Ef;
-
-    function df(ff) {
-      let {
-        secondsLeft: tf,
-        totalSeconds: If,
-        done: bf,
-        className: df
-      } = ff;
-      const sf = If > 0 ? Math.min(1, tf / If) : 0;
-      return (0, nf.jsxs)("div", {
-        className: ef()("MatchCountdownRing", df),
-        children: [(0, nf.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, nf.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: Ef
-          }), (0, nf.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: Ef,
-            strokeDasharray: af,
-            strokeDashoffset: af * (1 - (bf ? 0 : sf))
-          })]
-        }), (0, nf.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [bf && (0, nf.jsx)(Lf.b, {
-            name: "check"
-          }), !bf && tf]
+        }), (0, Bx.jsx)("tbody", {
+          children: Hx.map(((xx, Ex) => (0, Bx.jsx)(Kx.Fragment, {
+            children: ox(xx, Ex)
+          }, rx(xx))))
         })]
       })
     }
   },
-  64254: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Ef
-    });
-    var bf = If(1686),
-      ef = If(64259),
-      Lf = If(64183),
-      nf = If(1474);
-
-    function Ef(ff) {
-      let {
-        killerId: tf,
-        eyebrow: If,
-        title: Ef,
-        detail: af,
-        state: df
-      } = ff;
-      return (0, nf.jsxs)("div", {
-        className: "MatchDeathKiller",
-        children: [null !== tf && (0, nf.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, nf.jsx)(Lf.e, {
-            playerId: tf
-          })
-        }), null === tf && (0, nf.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, nf.jsx)(bf.b, {
-            name: "skull"
-          })
-        }), (0, nf.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [If && (0, nf.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: If
-          }), (0, nf.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: Ef
-          }), af && (0, nf.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: af
-          })]
-        }), (0, nf.jsx)(ef.d, {
-          secondsLeft: df.secondsLeft,
-          totalSeconds: df.totalSeconds,
-          done: df.alive || df.secondsLeft <= 0
-        })]
-      })
-    }
+  7267: () => {},
+  8790: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  64183: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Df,
-      h: () => of,
-      k: () => Xf,
-      m: () => zf,
-      p: () => uf,
-      t: () => sf
-    });
-    var bf = If(77),
-      ef = If(1293),
-      Lf = If.n(ef),
-      nf = If(2455),
-      Ef = If(3914),
-      af = If(1440),
-      df = If(1474);
-
-    function sf() {
-      const ff = (0, nf.i)("hiddenPlayerNames");
-      return (0, bf.useCallback)((tf => "" === tf ? "" : (0, af.f)(tf, ff)), [ff])
-    }
-
-    function Df(ff) {
-      var tf;
-      let {
-        playerId: If
-      } = ff;
-      const bf = null === (tf = (0, nf.i)("players").byId[If]) || void 0 === tf ? void 0 : tf.cosmetics;
-      return (0, df.jsx)(Ef.b, {
-        cosmetics: null !== bf && void 0 !== bf ? bf : {}
-      })
-    }
-
-    function zf() {
-      return (0, nf.g)("players", (ff => ff.localId))
-    }
-
-    function uf() {
-      return (0, nf.g)("connectedGame", (ff => ff.replay))
-    }
-
-    function Xf(ff) {
-      let {
-        icon: tf,
-        value: If,
-        label: bf,
-        gold: ef = !1
-      } = ff;
-      return (0, df.jsxs)("div", {
-        className: "MatchStat",
-        children: [(0, df.jsxs)("b", {
-          className: Lf()("FullyFancyText", {
-            Gold: ef
-          }),
-          children: [tf, If]
-        }), (0, df.jsx)("span", {
-          className: "SmallTextBold",
-          children: bf
-        })]
-      })
-    }
-
-    function of(ff) {
-      let {
-        children: tf
-      } = ff;
-      return (0, df.jsx)("div", {
-        className: "MatchResultsTitle FullyFancyText",
-        children: tf
-      })
-    }
+  8796: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  64248: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Lf
-    });
-    var bf = If(77),
-      ef = If(3982);
-
-    function Lf(ff) {
-      (0, bf.useEffect)((() => {
-        if (!ff) return;
-        const tf = (0, ef.L)(ef.F);
-        return () => {
-          tf(), (0, ef.o)()
-        }
-      }), [ff])
-    }
-  },
-  64239: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Lf,
-      g: () => nf
-    });
-    var bf = If(77);
-    const ef = 3e3;
-
-    function Lf(ff, tf) {
-      return ff >= tf - ef
-    }
-
-    function nf(ff, tf) {
-      var If;
-      const ef = (0, bf.useRef)(performance.now()),
-        nf = (0, bf.useRef)(tf);
-      !tf && nf.current && (ef.current = performance.now()), nf.current = tf;
-      const Ef = (0, bf.useRef)(null);
-      return ff && Lf(ff.at, ef.current) && (Ef.current = {
-        diedAt: ef.current,
-        wire: ff.wire
-      }), (null === (If = Ef.current) || void 0 === If ? void 0 : If.diedAt) === ef.current ? Ef.current.wire : null
-    }
-  },
-  64214: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Lf
-    });
-    var bf = If(64222);
-    const ef = {
-      offsetVar: "--clientGameKillfeedOffset",
-      gapRem: .3,
-      find: () => document.querySelector(".InGameUi .Killfeed")
-    };
-
-    function Lf(ff, tf) {
-      (0, bf.d)(null === tf ? null : ff, tf, ef)
-    }
-  },
-  64222: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => Ef
-    });
-    var bf = If(77),
-      ef = If(37571),
-      Lf = If(28),
-      nf = If(2142);
-
-    function Ef(ff, tf, If, Ef) {
-      const af = (0, bf.useRef)(Ef);
-      af.current = Ef, (0, bf.useLayoutEffect)((() => {
-        if (!ff) return;
-        const {
-          offsetVar: tf,
-          gapRem: bf,
-          find: Ef,
-          watch: df
-        } = If, sf = ff => {
-          const If = null === ff ? "" : `${ff}px`;
-          document.body.style.getPropertyValue(tf) !== If && (document.body.style.setProperty(tf, If), Lf.f.Os(ef.g))
-        }, Df = new ResizeObserver((() => {
-          uf()
-        }));
-        Df.observe(ff);
-        let zf = [];
-        const uf = () => {
-          var tf;
-          (() => {
-            const ff = [ef.k, ...void 0 === df ? [] : [df]].map((ff => document.querySelector(ff))).filter((ff => null !== ff));
-            zf = (0, ef.s)(Df, zf, ff)
-          })();
-          const If = ff.getBoundingClientRect(),
-            Lf = Ef(If);
-          if (null === (tf = af.current) || void 0 === tf || tf.call(af, Lf ? {
-              part: Lf,
-              rect: If
-            } : null), !Lf) return void sf(null);
-          const uf = bf * (0, nf.getRemInPx)(),
-            Xf = Lf.getBoundingClientRect().top - parseFloat(getComputedStyle(Lf).marginTop);
-          sf(Math.max(Math.ceil(uf), Math.ceil(If.bottom + ef.m - Xf)))
-        };
-        uf(), window.addEventListener("resize", uf);
-        const Xf = setInterval(uf, ef.e);
-        return () => {
-          var ff;
-          clearInterval(Xf), Df.disconnect(), window.removeEventListener("resize", uf), sf(null), null === (ff = af.current) || void 0 === ff || ff.call(af, null)
-        }
-      }), [ff, tf, If])
-    }
-  },
-  64232: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => ef
-    });
-    var bf = If(77);
-
-    function ef(ff) {
-      const [tf, If] = (0, bf.useReducer)((ff => ff + 1), 0);
-      (0, bf.useEffect)((() => {
-        const tf = ff - performance.now();
-        if (0 === ff || tf <= 0) return;
-        const bf = window.setTimeout(If, Math.ceil(tf));
-        return () => {
-          window.clearTimeout(bf)
-        }
-      }), [ff, tf])
-    }
-  },
-  40070: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => ef,
-      g: () => Lf
-    });
-    var bf = If(77);
-    class ef {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(ff) {
-        if (ff !== this.value) {
-          this.value = ff;
-          for (const ff of this.listeners) ff()
-        }
-      }
-      claim(ff) {
-        return this.set(ff), () => {
-          this.value === ff && this.set(null)
-        }
-      }
-      get() {
-        return this.value
-      }
-      subscribe(ff) {
-        return this.listeners.add(ff), () => {
-          this.listeners.delete(ff)
-        }
-      }
-    }
-
-    function Lf(ff) {
-      const [tf, If] = (0, bf.useState)((() => ff.get()));
-      return (0, bf.useEffect)((() => (If(ff.get()), ff.subscribe((() => {
-        If(ff.get())
-      })))), [ff]), tf
-    }
-  },
-  64173: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Ef,
-      f: () => Lf,
-      h: () => nf,
-      i: () => bf,
-      l: () => ef
-    });
-    const bf = "lobbyMapVote";
-
-    function ef(ff, tf) {
-      const If = ff.reduce(((ff, tf) => ff + tf[5]), 0);
-      return 0 === If ? 0 === ff.length ? 0 : Math.round(100 / ff.length) : Math.round(ff[tf][5] / If * 100)
-    }
-    const Lf = "lobbyMapAdd",
-      nf = "lobbyMapAddShown",
-      Ef = "addMapToVote"
+  8798: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

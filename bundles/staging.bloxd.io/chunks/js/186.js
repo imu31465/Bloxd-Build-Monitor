@@ -1,200 +1,186 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  8897: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      AdMobSdkAdaptor: () => Kf
+  9160: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Bx,
+      f: () => ox
     });
-    var bf = If(1626),
-      ef = If(22),
-      Lf = If(6448),
-      nf = If(2078),
-      Ef = If(2115),
-      af = If(861),
-      df = If(1805),
-      sf = If(1820),
-      Df = If(1811);
+    var Kx = Hx(113);
+    const rx = "AW-16469618203",
+      vx = !(0, Kx.isMobileApp)();
 
-    function zf(ff, tf, If) {
-      try {
-        (0, sf.reportClientAnalyticsEvent)({
-          type: "milestone",
-          milestone: ff,
-          durationMs: (0, Df.c)(tf, af.V),
-          ...void 0 !== If && {
-            elementValue: If
-          },
-          ...(0, df.d)()
-        })
-      } catch (bf) {
-        console.error("App ad milestones failed:", bf)
-      }
-    }
-    const uf = new Set(["busy", "unsupported", "notInApp"]);
-    const Xf = [];
-    let of = !1;
-
-    function Cf(ff) {
-      const tf = Xf.find((tf => tf.requestName === ff));
-      void 0 === tf || tf.opened || (tf.opened = !0, zf("app_ad_opened", performance.now() - tf.requestedAtMs))
+    function Bx() {
+      vx && window.gtag("config", rx)
     }
 
-    function wf(ff, tf, If, bf, ef) {
-      const Lf = performance.now();
-      queueMicrotask((() => {
-        ! function(ff, tf, If, bf, ef, Lf) {
-          zf("app_ad_requested", If, ff), of || (of = !0, (0, nf.observeAppRequestProgress)(Cf));
-          const af = {
-            requestName: tf,
-            requestedAtMs: If,
-            opened: !1
-          };
-          Xf.push(af);
-          let df = !1;
-          const sf = () => {
-            !df && document.hidden && (df = !0, zf("app_ad_hidden_proxy", performance.now() - If))
-          };
-          document.addEventListener("visibilitychange", sf);
-          let Df = "error";
-          bf.then((ff => {
-            Df = Lf(ff), Uf(af, sf)
-          }), (ff => {
-            Df = function(ff) {
-              return ff instanceof Ef.d ? "timeout" === ff.code ? "timeout" : uf.has(ff.code) ? "refused" : "error" : "error"
-            }(ff), Uf(af, sf)
-          })), ef.finally((() => {
-            zf("app_ad_closed", performance.now() - If, Df)
-          }))
-        }(ff, tf, Lf, If, bf, ef)
-      }))
+    function ox() {
+      vx && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${rx}/ipUBCJKWoJUZEJvcqa09`
+      }) : console.error("window.gtag not defined"))
     }
-
-    function Uf(ff, tf) {
-      document.removeEventListener("visibilitychange", tf), Xf.splice(Xf.indexOf(ff), 1)
-    }
-    var Jf = If(799),
-      rf = If(5814),
-      Tf = If(452),
-      Of = If(2129);
-    const kf = {
-      mobileAndroid: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
-          leaderboard_4: "ca-app-pub-5991928098122027/6301601920",
-          leaderboard_5: "ca-app-pub-5991928098122027/7592152779",
-          skyscraper_1: "ca-app-pub-5991928098122027/1026744422",
-          skyscraper_2: "ca-app-pub-5991928098122027/3483866894",
-          square_1: "ca-app-pub-5991928098122027/6381115670"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5726886857",
-        interstitial: "ca-app-pub-5991928098122027/1979213537"
-      },
-      mobileIos: {
-        banners: {
-          leaderboard_1: "ca-app-pub-5991928098122027/4652945503",
-          leaderboard_4: "ca-app-pub-5991928098122027/2921518285",
-          leaderboard_5: "ca-app-pub-5991928098122027/7518781992",
-          skyscraper_1: "ca-app-pub-5991928098122027/8344778507",
-          skyscraper_2: "ca-app-pub-5991928098122027/3781201590",
-          square_1: "ca-app-pub-5991928098122027/2468119924"
-        },
-        rewarded: "ca-app-pub-5991928098122027/5014392212",
-        interstitial: "ca-app-pub-5991928098122027/4405533493"
-      }
+  },
+  9157: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      BloxdFirebaseSdk: () => Px
+    });
+    var Kx = Hx(1382),
+      rx = Hx(5417),
+      vx = Hx(9160),
+      Bx = Hx(127),
+      ox = Hx(113),
+      fx = Hx(2125),
+      cx = Hx(2608);
+    const Tx = {
+      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+      authDomain: "bloxd-ee1aa.firebaseapp.com",
+      projectId: "bloxd-ee1aa",
+      storageBucket: "bloxd-ee1aa.appspot.com",
+      messagingSenderId: "758847442742",
+      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
     };
-    class Kf extends bf.b {
-      constructor(ff) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = kf[ff], nf.appBridge.on("ads.bannerStatus", (ff => {
-          let {
-            placementId: tf,
-            shown: If,
-            error: bf
-          } = ff;
-          const ef = !this.bannerFirstResponseSeen.has(tf);
-          this.bannerFirstResponseSeen.add(tf), ef ? ((0, Of.g)(If), If ? console.log(`AD ${tf}: AdMob banner loaded`) : console.warn(`AD ${tf}: AdMob banner failed to load: ${bf}`)) : If || console.warn(`AD ${tf}: AdMob banner refresh failed: ${bf}`)
-        }))
-      }
+    var px = Hx(2225),
+      hx = Hx(2157);
+    class Px {
+      constructor() {}
       static async setup() {
-        const ff = "mobileIos" === Jf.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${ff}`), new Kf(ff)
+        try {
+          return await Px.setupInternal()
+        } catch (xx) {
+          return console.error("Failed to setup Firebase SDK:", xx), null
+        }
       }
-      muteGameDuring(ff) {
-        return this.fullScreenAdsInFlight++, ef.c.set({
-          soundOnFromAd: !1
-        }), ff.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (ef.c.set({
-            soundOnFromAd: !0
-          }), Lf.d.recoverAudio())
-        }))
-      }
-      playRewarded(ff, tf) {
-        const If = this.adUnitIds.rewarded,
-          bf = nf.appBridge.request("ads.showRewarded", {
-            placementId: If
+      static async setupInternal() {
+        const xx = await Promise.all([Hx.e(310), Hx.e(309)]).then((() => Hx(42013))),
+          Ex = await Promise.all([Hx.e(310), Hx.e(311)]).then((() => Hx(42043))),
+          Zx = await Promise.all([Hx.e(310), Hx.e(312)]).then((() => Hx(42051))),
+          jx = xx.initializeApp({
+            ...Tx,
+            measurementId: rx.bloxdGa4MeasurementId
           });
-        wf("rewarded", "ads.showRewarded", bf, this.muteGameDuring(bf).then((If => {
-          let {
-            rewarded: bf
-          } = If;
-          bf ? ff() : tf()
-        }), (ff => {
-          console.warn(`AD ${If}: AdMob rewarded failed:`, ff), tf()
-        })), (ff => {
-          let {
-            rewarded: tf
-          } = ff;
-          return tf ? "rewarded" : "not_rewarded"
-        }))
-      }
-      playVideoAd(ff, tf) {
-        const If = this.adUnitIds.interstitial,
-          bf = nf.appBridge.request("ads.showInterstitial", {
-            placementId: If
-          });
-        wf(tf, "ads.showInterstitial", bf, this.muteGameDuring(bf).then((() => {
-          ff()
-        }), (tf => {
-          console.warn(`AD ${If}: AdMob interstitial failed:`, tf), ff()
-        })), (ff => {
-          let {
-            shown: tf
-          } = ff;
-          return tf ? "shown" : "not_shown"
-        }))
-      }
-      renderBanner(ff) {
-        const tf = (0, rf.b)(ff),
-          If = this.adUnitIds.banners[tf];
-        if (void 0 === If) return;
-        const bf = document.getElementById(ff.divId);
-        if (!bf) return void console.warn(`AD ${tf}: AdMob renderBanner called but div ${ff.divId} is not in DOM`);
-        const ef = bf.getBoundingClientRect(),
-          Lf = window.innerWidth,
-          Ef = window.innerHeight;
-        if (0 === Lf || 0 === Ef) return void console.warn(`AD ${tf}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
-        const af = {
-          x1: Tf.d.clamp(ef.left / Lf * 100, 0, 100),
-          y1: Tf.d.clamp(ef.top / Ef * 100, 0, 100),
-          x2: Tf.d.clamp(ef.right / Lf * 100, 0, 100),
-          y2: Tf.d.clamp(ef.bottom / Ef * 100, 0, 100)
+        (0, rx.setUpGtag)(), window.gtag("config", rx.bloxdGa4MeasurementId), (0, rx.markBloxdGa4Configured)(), (0, vx.b)();
+        const Yx = Ex.getAnalytics(jx),
+          Sx = {
+            portal: Bx.currentUrl.getSearchParam("portal") || "root",
+            loggedIn: !1
+          };
+        Ex.setUserProperties(Yx, Sx);
+        const dx = Zx.initializeAuth(jx, {
+          persistence: [Zx.indexedDBLocalPersistence, Zx.browserLocalPersistence, Zx.browserSessionPersistence],
+          popupRedirectResolver: (0, ox.isMobileApp)() ? void 0 : Zx.browserPopupRedirectResolver
+        });
+        Zx.useDeviceLanguage(dx);
+        const Gx = new Zx.GoogleAuthProvider;
+        Gx.setCustomParameters({
+          prompt: "select_account"
+        });
+        const ux = new Zx.OAuthProvider(Kx.m[Kx.d.APPLE]),
+          ax = new Zx.OAuthProvider(Kx.m[Kx.d.MICROSOFT]);
+        ax.setCustomParameters({
+          prompt: "select_account",
+          tenant: "consumers"
+        });
+        const Rx = {
+          [Kx.d.GOOGLE]: Gx,
+          [Kx.d.APPLE]: ux,
+          [Kx.d.MICROSOFT]: ax
         };
-        this.bannerPlacementByBloxdId.set(tf, If), console.log(`AD ${tf}: AdMob renderBanner placementId=${If} box=`, af), (0, Of.e)("site_sdk"), nf.appBridge.emit("ads.showBanner", {
-          placementId: If,
-          ...af
-        })
-      }
-      clearBanner(ff) {
-        const tf = (0, rf.b)(ff),
-          If = this.bannerPlacementByBloxdId.get(tf);
-        void 0 !== If && (this.bannerPlacementByBloxdId.delete(tf), this.bannerFirstResponseSeen.delete(If), console.log(`AD ${tf}: AdMob clearBanner placementId=${If}`), nf.appBridge.emit("ads.hideBanner", {
-          placementId: If
-        }))
-      }
-      canShowBloxdAd(ff) {
-        return !1
+        window.gtag("set", {
+          cookie_flags: "SameSite=None;Secure"
+        }), await new Promise((xx => {
+          const Ex = Zx.onIdTokenChanged(dx, (Hx => {
+            Ex(), xx()
+          }))
+        }));
+        class tx extends Px {
+          setUserProperties(xx) {
+            Ex.setUserProperties(Yx, xx)
+          }
+          onIdTokenChanged(xx) {
+            Zx.onIdTokenChanged(dx, xx)
+          }
+          canSignIn() {
+            return !0
+          }
+          async signInWithPopup(xx) {
+            var Ex;
+            const Hx = await Zx.signInWithPopup(dx, Rx[xx]);
+            return null !== (Ex = null === Hx || void 0 === Hx ? void 0 : Hx.user) && void 0 !== Ex ? Ex : null
+          }
+          async getCurrentUser(xx) {
+            const Ex = dx.currentUser;
+            if (!Ex) return null;
+            const {
+              signInProvider: Hx
+            } = await Ex.getIdTokenResult(!1);
+            return Hx === Kx.m[xx] ? Ex : null
+          }
+          async signOut(xx) {
+            null !== await this.getCurrentUser(xx) && await Zx.signOut(dx)
+          }
+        }
+        async function Ax(xx, Ex) {
+          const Hx = await fx.appBridge.request(`${xx}.${Ex}`, {});
+          if (null === Hx) return null;
+          const Kx = "google" === xx ? Zx.GoogleAuthProvider.credential(Hx.idToken) : ux.credential({
+            idToken: Hx.idToken
+          });
+          return (await Zx.signInWithCredential(dx, Kx)).user
+        }
+        class bx extends Px {
+          setUserProperties(xx) {
+            Ex.setUserProperties(Yx, xx)
+          }
+          onIdTokenChanged(xx) {
+            Zx.onIdTokenChanged(dx, xx)
+          }
+          canSignIn(xx) {
+            return null !== (0, cx.d)(xx)
+          }
+          async signInWithPopup(xx) {
+            const Ex = (0, cx.d)(xx);
+            if (null === Ex) return console.warn(`The app can't sign in with ${xx}; check canSignIn first`), null;
+            try {
+              return await Ax(Ex, "signIn")
+            } catch (Hx) {
+              if (Hx instanceof hx.b && "timeout" === Hx.code) return null;
+              throw (0, px.reportClientError)("login_failed", Hx, `app_${Ex}`), Hx
+            }
+          }
+          async getCurrentUser(xx) {
+            const Ex = dx.currentUser;
+            if (Ex) {
+              const {
+                signInProvider: Hx
+              } = await Ex.getIdTokenResult(!1);
+              if (Hx === Kx.m[xx]) return Ex
+            }
+            const Hx = (0, cx.d)(xx);
+            if (null === Hx) return null;
+            try {
+              return await Ax(Hx, "getCurrentUser")
+            } catch (rx) {
+              return console.error(`Failed to get the current ${xx} user from the app:`, rx), null
+            }
+          }
+          async signOut(xx) {
+            const Ex = (0, cx.d)(xx);
+            null !== Ex && fx.appBridge.request(`${Ex}.signOut`, {}).catch((Ex => {
+              console.error(`Failed to sign out of ${xx} in the app:`, Ex)
+            }));
+            const Hx = dx.currentUser;
+            if (Hx) {
+              const {
+                signInProvider: Ex
+              } = await Hx.getIdTokenResult(!1);
+              Ex === Kx.m[xx] && await Zx.signOut(dx)
+            }
+          }
+        }
+        return (0, ox.isMobileApp)() ? (await fx.appBridge.ready, new bx) : new tx
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

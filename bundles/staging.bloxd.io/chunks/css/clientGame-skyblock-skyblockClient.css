@@ -62,8 +62,8 @@
 }
 
 .SkyblockRightHud .SkyblockRightHudCard {
-  background: rgba(34, 40, 59, .94);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .94);
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
   grid-row: 2;
@@ -118,12 +118,12 @@
 }
 
 .SkyblockRightHud .SkyblockHudCoins.Receiving {
-  color: #fcd373
+  color: #ffce5b
 }
 
 .SkyblockRightHud .SkyblockHudCoins.Shine:after {
   animation: SkyblockHudCoinsShine .6s ease-out forwards;
-  background: linear-gradient(100deg, transparent 30%, hsla(0, 0%, 95%, .75) 50%, transparent 70%);
+  background: linear-gradient(100deg, transparent 30%, hsla(0, 0%, 96%, .75) 50%, transparent 70%);
   content: "";
   inset: 0;
   pointer-events: none;
@@ -146,7 +146,7 @@
 }
 
 .SkyblockRightHud .SkyblockHudAddress {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1em;
   margin-top: .75rem;
   text-align: center
@@ -239,7 +239,7 @@
 
 .SkyblockSearchArea .SkyblockSearchAreaShadow {
   fill: rgba(255, 185, 20, .15);
-  stroke: rgba(34, 40, 59, .6);
+  stroke: rgba(29, 37, 64, .6);
   stroke-width: calc(var(--search-area-unit)*.4)
 }
 
@@ -259,8 +259,8 @@
 }
 
 .ClientGameMapZoomControls button {
-  background: rgba(34, 40, 59, .9);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .9);
+  border: 1px solid #101010;
   color: #fff;
   cursor: pointer;
   font: inherit;
@@ -302,8 +302,8 @@
 }
 
 .SkyblockMapTabs {
-  background: #22283b;
-  border: 1px solid #0f0f0f;
+  background: #1d2540;
+  border: 1px solid #101010;
   display: flex;
   gap: .2rem;
   margin-left: auto;
@@ -313,7 +313,7 @@
 .SkyblockMapTabs button {
   background: none;
   border: none;
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   font: inherit;
   padding: .4rem 1rem
@@ -340,7 +340,7 @@
 
 .SkyblockMapTabs button.Selected {
   background: #ffb914;
-  color: #22283b
+  color: #1d2540
 }
 
 .SkyblockMapBody {
@@ -356,8 +356,8 @@
 
 .SkyblockMapCanvas {
   container-type: size;
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   box-sizing: border-box;
   flex-shrink: 0;
   height: 100cqh;
@@ -389,7 +389,7 @@
 }
 
 .SkyblockMapCanvas .SkyblockMapConnections line {
-  stroke: #cfcfcf;
+  stroke: #d2d2d2;
   stroke-width: 2px;
   stroke-dasharray: 6 6;
   vector-effect: non-scaling-stroke
@@ -413,7 +413,7 @@
 .SkyblockMapNode .SkyblockMapHereBadge {
   background: #ffb914;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #22283b;
+  color: #1d2540;
   font-size: .8rem;
   font-weight: 700;
   left: 50%;
@@ -432,17 +432,16 @@
 }
 
 .SkyblockMapPin.BlueButton {
-  background: rgba(34, 40, 59, .94);
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
+  background: rgba(29, 37, 64, .94);
   border: 1px solid rgba(255, 185, 20, .7);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   font-size: .85rem;
   min-height: 44px;
   white-space: normal
-}
-
-.SkyblockMapPin.BlueButton .ButtonBottomBorder,
-.SkyblockMapPin.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockMapPin.BlueButton .ButtonBody {
@@ -477,7 +476,7 @@
 
 .SkyblockMapPin.BlueButton.Unknown {
   border-color: #3c4b68;
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockMapPin.BlueButton.Unknown .SkyblockMapPinSymbol {
@@ -508,7 +507,7 @@
 }
 
 .SkyblockMapCanvas.Overview .SkyblockMapNode .SkyblockMapPin {
-  background: #22283b;
+  background: #1d2540;
   box-sizing: border-box;
   width: 100%
 }
@@ -535,8 +534,8 @@
 }
 
 .SkyblockMapCanvas.Overview .SkyblockMapNode .SkyblockMapZoneThumbnail {
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   box-sizing: border-box;
   height: 4.5rem;
   image-rendering: pixelated;
@@ -606,7 +605,7 @@
 }
 
 .SkyblockMapFeedback {
-  background: rgba(34, 40, 59, .95);
+  background: rgba(29, 37, 64, .95);
   border: 1px solid #ffb914;
   bottom: .75rem;
   box-sizing: border-box;
@@ -628,7 +627,7 @@
 
 .SkyblockMapFooter {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: .85rem;
   gap: 1rem;
@@ -706,8 +705,8 @@
 
 .SkyblockMinimap {
   aspect-ratio: 1;
-  background: rgba(34, 40, 59, .9);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .9);
+  border: 1px solid #101010;
   border-radius: 0;
   color: #fff;
   display: flex;
@@ -796,7 +795,7 @@
 }
 
 .SkyblockCompassTrack {
-  background: linear-gradient(90deg, transparent, rgba(34, 40, 59, .8) 15%, rgba(34, 40, 59, .8) 85%, transparent);
+  background: linear-gradient(90deg, transparent, rgba(29, 37, 64, .8) 15%, rgba(29, 37, 64, .8) 85%, transparent);
   border-bottom: 1px solid #ffb914;
   height: 2.625rem;
   position: relative
@@ -817,7 +816,7 @@
 .SkyblockCompassLabel {
   font-size: 1.275rem;
   min-height: 1.65rem;
-  text-shadow: 0 1px 3px #22283b
+  text-shadow: 0 1px 3px #1d2540
 }
 
 @media(max-height:650px), (max-width:1000px) {
@@ -846,7 +845,7 @@
 
 .SkyblockCompassCardinal {
   bottom: 0;
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.05rem;
   left: 0;
   opacity: .6;
@@ -855,8 +854,8 @@
 }
 
 .SkyblockSkillsHud {
-  background: rgba(34, 40, 59, .94);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .94);
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
   padding: .6rem .9rem;
@@ -885,8 +884,8 @@
 }
 
 .SkillProgressBar {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   height: .5rem;
   margin-top: .45rem;
   overflow: hidden;
@@ -929,7 +928,7 @@
 
 .SkyblockSkillsHudCompact .SkillProgressBar {
   background: linear-gradient(rgba(0, 0, 0, .82), rgba(0, 0, 0, .82)), var(--skill-colour);
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   border-radius: 0;
   box-sizing: border-box;
   height: 100%;
@@ -969,8 +968,8 @@
 }
 
 .SkyblockSkillsPanel {
-  background: #22283b;
-  border: 1px solid #0f0f0f;
+  background: #1d2540;
+  border: 1px solid #101010;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
@@ -992,8 +991,8 @@
 
 .SkyblockSkillsHeader {
   align-items: center;
-  background: #303a59;
-  border-bottom: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border-bottom: 1px solid #101010;
   display: flex;
   gap: 1rem;
   justify-content: space-between;
@@ -1006,13 +1005,8 @@
 }
 
 .SkyblockSkillsHeader p {
-  color: #cfcfcf;
+  color: #d2d2d2;
   margin-top: .25rem
-}
-
-.SkyblockSkillsHeader .ExitButton {
-  flex-shrink: 0;
-  position: static
 }
 
 .SkyblockSkillsBody {
@@ -1032,7 +1026,11 @@
 }
 
 .SkyblockSkillCard.BlueButton {
-  background: #303a59;
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
+  background: #2e3a66;
   border: 2px solid transparent;
   box-sizing: border-box;
   display: flex;
@@ -1051,26 +1049,18 @@
 
 @media(hover:hover) {
   .SkyblockSkillCard.BlueButton:hover {
-    background: #394980;
-    transform: none
+    background: #394980
   }
 }
 
 .SkyblockSkillCard.BlueButton.pad-focused {
-  background: #394980;
-  transform: none
+  background: #394980
 }
 
 @media(hover:none) {
   .SkyblockSkillCard.BlueButton:active {
-    background: #394980;
-    transform: none
+    background: #394980
   }
-}
-
-.SkyblockSkillCard.BlueButton .ButtonBottomBorder,
-.SkyblockSkillCard.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockSkillCard.BlueButton .ButtonBody {
@@ -1104,14 +1094,14 @@
 }
 
 .SkyblockSkillXp {
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: block;
   margin-top: .25rem
 }
 
 .SkyblockSkillDetail {
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   padding: 1.4rem
 }
 
@@ -1121,7 +1111,7 @@
 }
 
 .SkyblockSkillDetail p {
-  color: #cfcfcf;
+  color: #d2d2d2;
   line-height: 1.5;
   margin: .7rem 0
 }
@@ -1437,7 +1427,7 @@
 }
 
 .SkyblockQuestSectionToggle .SkyblockQuestSectionCount {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em
 }
 
@@ -1447,27 +1437,31 @@
 
 @media(hover:hover) {
   .SkyblockQuestSectionToggle:hover {
-    color: #fcd373
+    color: #ffce5b
   }
 }
 
 .SkyblockQuestSectionToggle.pad-focused {
-  color: #fcd373
+  color: #ffce5b
 }
 
 @media(hover:none) {
   .SkyblockQuestSectionToggle:active {
-    color: #fcd373
+    color: #ffce5b
   }
 }
 
 .SkyblockQuestEmpty {
-  color: #cfcfcf;
+  color: #d2d2d2;
   line-height: 1.5
 }
 
 .SkyblockQuestCard.BlueButton {
-  background: #303a59;
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
+  background: #2e3a66;
   border: 2px solid transparent;
   flex-shrink: 0;
   padding: .85rem;
@@ -1494,26 +1488,18 @@
 
 @media(hover:hover) {
   .SkyblockQuestCard.BlueButton:hover {
-    background: #394980;
-    transform: none
+    background: #394980
   }
 }
 
 .SkyblockQuestCard.BlueButton.pad-focused {
-  background: #394980;
-  transform: none
+  background: #394980
 }
 
 @media(hover:none) {
   .SkyblockQuestCard.BlueButton:active {
-    background: #394980;
-    transform: none
+    background: #394980
   }
-}
-
-.SkyblockQuestCard.BlueButton .ButtonBottomBorder,
-.SkyblockQuestCard.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockQuestCard.BlueButton .ButtonBody {
@@ -1541,7 +1527,7 @@
 }
 
 .SkyblockQuestProgress {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   margin-top: .4rem
 }
@@ -1597,7 +1583,7 @@
 }
 
 .SkyblockQuestStepBar .SkyblockQuestStepBarLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex-shrink: 0;
   font-size: .8em
 }
@@ -1614,7 +1600,7 @@
 }
 
 .SkyblockQuestStepStatus {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8em
 }
 
@@ -1627,7 +1613,7 @@
 }
 
 .SkyblockQuestStepTooltip strong {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8em
 }
 
@@ -1648,8 +1634,8 @@
 
 .SkyblockQuestDetail {
   align-self: start;
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   padding: 1.4rem
 }
 
@@ -1732,14 +1718,11 @@
 }
 
 .SkyblockBossPicker .SkyblockBossPickerStage .SkyblockBossPickerTurn.BlueButton {
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
   height: 100%;
   min-width: 0;
   padding: 0
-}
-
-.SkyblockBossPicker .SkyblockBossPickerStage .SkyblockBossPickerTurn.BlueButton .ButtonBottomBorder,
-.SkyblockBossPicker .SkyblockBossPickerStage .SkyblockBossPickerTurn.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockBossPicker .SkyblockBossPickerStage .SkyblockBossPickerTurn.BlueButton .ButtonBody {
@@ -1762,7 +1745,7 @@
 }
 
 .SkyblockBossPicker .SkyblockBossPickerStage .SkyblockBossPickerBoss {
-  background: radial-gradient(circle at 50% 60%, hsla(0, 0%, 100%, .08), rgba(26, 31, 46, .6) 70%);
+  background: radial-gradient(circle at 50% 60%, hsla(0, 0%, 100%, .08), rgba(23, 29, 51, .6) 70%);
   border: 2px solid var(--difficulty-colour);
   border-radius: 0;
   overflow: hidden;
@@ -1780,12 +1763,12 @@
 
 .SkyblockBossPicker .SkyblockBossPickerStage .SkyblockBossPickerBoss .SkyblockBossPickerUnknown {
   align-items: center;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   font-size: 11rem;
   font-weight: 700;
   justify-content: center;
-  text-shadow: 0 .3rem 0 rgba(26, 31, 46, .8), 0 0 2rem hsla(0, 0%, 100%, .35)
+  text-shadow: 0 .3rem 0 rgba(23, 29, 51, .8), 0 0 2rem hsla(0, 0%, 100%, .35)
 }
 
 .SkyblockBossPicker .SkyblockBossPickerCaption {
@@ -1809,12 +1792,12 @@
 
 .SkyblockBossPicker .SkyblockBossPickerCaption .SkyblockBossPickerRecord {
   font-feature-settings: "tnum";
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-variant-numeric: tabular-nums
 }
 
 .SkyblockBossPicker .SkyblockBossPickerCaption .SkyblockBossPickerRecord.Locked {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-weight: 700
 }
 
@@ -1881,7 +1864,11 @@
 }
 
 .SkyblockDungeonList .SkyblockDungeonCard.BlueButton {
-  background: #303a59;
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
+  background: #2e3a66;
   border: 2px solid transparent;
   flex-shrink: 0;
   padding: .85rem;
@@ -1895,26 +1882,18 @@
 
 @media(hover:hover) {
   .SkyblockDungeonList .SkyblockDungeonCard.BlueButton:hover {
-    background: #394980;
-    transform: none
+    background: #394980
   }
 }
 
 .SkyblockDungeonList .SkyblockDungeonCard.BlueButton.pad-focused {
-  background: #394980;
-  transform: none
+  background: #394980
 }
 
 @media(hover:none) {
   .SkyblockDungeonList .SkyblockDungeonCard.BlueButton:active {
-    background: #394980;
-    transform: none
+    background: #394980
   }
-}
-
-.SkyblockDungeonList .SkyblockDungeonCard.BlueButton .ButtonBottomBorder,
-.SkyblockDungeonList .SkyblockDungeonCard.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockDungeonList .SkyblockDungeonCard.BlueButton .ButtonBody {
@@ -1951,14 +1930,14 @@
 }
 
 .SkyblockDungeonList .SkyblockDungeonCard.BlueButton .SkyblockDungeonChip.Beaten {
-  background: rgba(26, 31, 46, .35);
+  background: rgba(23, 29, 51, .35);
   opacity: 1
 }
 
 .SkyblockDungeonDetail {
   align-self: start;
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   padding: 1.4rem
 }
 
@@ -1977,8 +1956,8 @@
 }
 
 .SkyblockDungeonDetail .SkyblockDungeonRecord {
-  background: rgba(26, 31, 46, .25);
-  border: 1px solid #0f0f0f;
+  background: rgba(23, 29, 51, .25);
+  border: 1px solid #101010;
   display: flex;
   flex-wrap: wrap;
   gap: .75rem;
@@ -1992,7 +1971,7 @@
 
 .SkyblockDungeonDetail .SkyblockDungeonRecord .SkyblockDungeonRecordSummary {
   font-feature-settings: "tnum";
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-variant-numeric: tabular-nums
 }
 
@@ -2037,7 +2016,11 @@
 }
 
 .SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton {
-  background: #303a59;
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
+  background: #2e3a66;
   border: 2px solid transparent;
   flex: 1 0 auto;
   padding: .5rem .75rem
@@ -2050,26 +2033,18 @@
 
 @media(hover:hover) {
   .SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton:hover {
-    background: #394980;
-    transform: none
+    background: #394980
   }
 }
 
 .SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton.pad-focused {
-  background: #394980;
-  transform: none
+  background: #394980
 }
 
 @media(hover:none) {
   .SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton:active {
-    background: #394980;
-    transform: none
+    background: #394980
   }
-}
-
-.SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton .ButtonBottomBorder,
-.SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockCollectionCategories .SkyblockCollectionCategory.BlueButton .ButtonBody {
@@ -2093,7 +2068,7 @@
 }
 
 .SkyblockCollectionCategories .SkyblockCollectionCategoryText span {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .75rem
 }
 
@@ -2163,7 +2138,7 @@
 .SkyblockQuestGraphPanel {
   --quest-graph-completed: #1dd06d;
   --quest-graph-active: #ffb914;
-  --quest-graph-available: #4f94f1;
+  --quest-graph-available: #5899f1;
   --quest-graph-locked: #3c4b68
 }
 
@@ -2175,7 +2150,7 @@
 
 .SkyblockQuestGraphPanel .SkyblockQuestGraphLegend {
   align-items: center;
-  border-bottom: 1px solid #0f0f0f;
+  border-bottom: 1px solid #101010;
   display: flex;
   flex-wrap: wrap;
   font-size: .85rem;
@@ -2184,7 +2159,7 @@
 }
 
 .SkyblockQuestGraphPanel .SkyblockQuestGraphLegend .SkyblockQuestGraphLegendState {
-  background: #303a59;
+  background: #2e3a66;
   border-left: .35rem solid var(--quest-graph-state);
   padding: .1rem .5rem
 }
@@ -2222,12 +2197,12 @@
 }
 
 .SkyblockQuestGraphPanel .SkyblockQuestGraphEdge.sends {
-  stroke: #4f94f1;
+  stroke: #5899f1;
   stroke-dasharray: 2 3
 }
 
 .SkyblockQuestGraphPanel .SkyblockQuestGraphEdge.awaits {
-  stroke: #fcd373;
+  stroke: #ffce5b;
   stroke-dasharray: 8 3 2 3
 }
 
@@ -2252,7 +2227,7 @@
 }
 
 .SkyblockQuestGraphPanel .SkyblockQuestGraphCanvas .SkyblockQuestGraphNode {
-  background: #303a59;
+  background: #2e3a66;
   border: 2px solid transparent;
   border-left: .4rem solid var(--quest-graph-state);
   border-radius: 0;
@@ -2362,12 +2337,8 @@
   font-size: 2.25rem
 }
 
-.SkyblockForgePanel .SkyblockSkillsHeader .ExitButton .NewButton .ButtonBody .ExitButtonInner {
-  padding: .2em .45em
-}
-
 .SkyblockForgePanel .SkyblockForgeEmbers {
-  background: radial-gradient(ellipse 80% 45% at 50% 100%, rgba(232, 89, 12, .8), transparent);
+  background: radial-gradient(ellipse 80% 45% at 50% 100%, rgba(204, 117, 34, .8), transparent);
   inset: 0;
   pointer-events: none;
   position: absolute
@@ -2421,7 +2392,7 @@
 }
 
 .SkyblockForgePanel .SkyblockForgeSlots .SkyblockForgeSlot h3 {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem;
   margin: 0 0 .3rem
 }
@@ -2433,7 +2404,7 @@
 }
 
 .SkyblockForgePanel .SkyblockForgeSlots .SkyblockForgePart {
-  background: #1a1f2e;
+  background: #171d33;
   border: 2px solid transparent;
   border-radius: 0;
   cursor: pointer;
@@ -2484,17 +2455,17 @@
 
 @media(hover:hover) {
   .SkyblockForgePanel .SkyblockForgeSlots.Locked .SkyblockForgePart:not(.Selected):hover {
-    background: #1a1f2e
+    background: #171d33
   }
 }
 
 .SkyblockForgePanel .SkyblockForgeSlots.Locked .SkyblockForgePart:not(.Selected).pad-focused {
-  background: #1a1f2e
+  background: #171d33
 }
 
 @media(hover:none) {
   .SkyblockForgePanel .SkyblockForgeSlots.Locked .SkyblockForgePart:not(.Selected):active {
-    background: #1a1f2e
+    background: #171d33
   }
 }
 
@@ -2605,7 +2576,7 @@
   line-height: 2.4rem;
   overflow: hidden;
   text-overflow: ellipsis;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66;
   white-space: nowrap;
   width: 100%
 }
@@ -2617,7 +2588,7 @@
 
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeName .svg-inline--fa path:only-of-type,
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeName.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
+  stroke: #2e3a66;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -2625,7 +2596,7 @@
 
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeName.Waiting {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: 1rem;
   justify-content: center;
@@ -2657,7 +2628,7 @@
 }
 
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeStatus.refused {
-  color: #ff8a80
+  color: #f39898
 }
 
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeButton.GreenButton {
@@ -2688,7 +2659,7 @@
 }
 
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeCost.Short {
-  color: #ff8a80
+  color: #f39898
 }
 
 .SkyblockForgePanel .SkyblockForgeAnvil .SkyblockForgeCoal {
@@ -2810,7 +2781,7 @@
 .SkyblockForgePanel .SkyblockForgeDetails .SkyblockForgeLore {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 4;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: -webkit-box;
   flex-shrink: 0;
   font-size: .95rem;
@@ -2836,7 +2807,7 @@
 }
 
 .SkyblockForgePanel .SkyblockForgeDetails .SkyblockForgeStats .SkyblockForgeStat dt {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockForgePanel .SkyblockForgeDetails .SkyblockForgeStats .SkyblockForgeStat dd {
@@ -2848,11 +2819,11 @@
 }
 
 .SkyblockForgePanel .SkyblockForgeDetails .SkyblockForgeStats .SkyblockForgeStat.Empty dd {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockForgePanel .SkyblockForgeDetails .SkyblockForgeEffects {
-  border-top: 1px solid hsla(0, 0%, 81%, .25);
+  border-top: 1px solid hsla(0, 0%, 82%, .25);
   flex: 1 1;
   font-size: .9rem;
   margin: 0;
@@ -3200,7 +3171,7 @@
 }
 
 .GameBackgroundScreen.SmugglerPackOverlay {
-  background: rgba(26, 31, 46, .6);
+  background: rgba(23, 29, 51, .6);
   box-sizing: border-box;
   padding: 1rem;
   pointer-events: auto;
@@ -3296,10 +3267,6 @@
   gap: .4rem
 }
 
-.SmugglerPackPanel .SmugglerPackFlapActions .ExitButton {
-  display: flex
-}
-
 .SmugglerPackPanel .SmugglerPackWallet {
   display: flex;
   gap: .4rem
@@ -3324,7 +3291,7 @@
 }
 
 .SmugglerPackPanel .SmugglerPackPrice.Short {
-  color: #ff8a80
+  color: #f39898
 }
 
 .SmugglerPackPanel .SmugglerPackPockets {
@@ -3455,7 +3422,7 @@
 }
 
 .SmugglerPackPanel .SmugglerPackPocket .SmugglerPackPrices .SmugglerPackPrice.Short {
-  border-color: #ff8a80
+  border-color: #f39898
 }
 
 .SmugglerPackPanel .SmugglerPackPocket .SmugglerPackBuy.BlueButton {
@@ -3535,7 +3502,7 @@
 }
 
 .SmugglerPackPanel .SmugglerPackBedroll .SmugglerPackStatus.refused {
-  color: #ff8a80
+  color: #f39898
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -3681,7 +3648,7 @@
 }
 
 .SkyblockPassagePanel.SkyblockSkillsPanel {
-  background: linear-gradient(180deg, rgba(42, 31, 92, .98), #1a1f2e);
+  background: linear-gradient(180deg, rgba(42, 31, 92, .98), #171d33);
   border-color: rgba(195, 125, 255, .6);
   box-shadow: 0 0 1.5rem rgba(195, 125, 255, .35), .2rem .25rem 0 rgba(0, 0, 0, .32);
   max-height: 92dvh;
@@ -3713,17 +3680,13 @@
   margin: .1rem 0 0
 }
 
-.SkyblockPassagePanel .SkyblockPassageHeader .ExitButton {
-  flex: none
-}
-
 .SkyblockPassagePanel .SkyblockPassageHeaderMoon {
   height: 3.4rem;
   width: 3.4rem
 }
 
 .SkyblockPassagePanel .SkyblockPassageIntro {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.05rem;
   font-style: italic;
   margin: 0;
@@ -3764,7 +3727,7 @@
 
 .SkyblockPassagePanel .SkyblockPassageFish {
   align-items: center;
-  background: rgba(34, 40, 59, .85);
+  background: rgba(29, 37, 64, .85);
   border: 2px solid rgba(195, 125, 255, .45);
   border-radius: 0;
   display: flex;
@@ -3774,7 +3737,7 @@
 }
 
 .SkyblockPassagePanel .SkyblockPassageFishIcon {
-  background: rgba(26, 31, 46, .8);
+  background: rgba(23, 29, 51, .8);
   border: 2px solid #c37dff;
   box-shadow: 0 0 .5rem rgba(195, 125, 255, .7);
   box-sizing: border-box;
@@ -3797,7 +3760,7 @@
 }
 
 .SkyblockPassagePanel .SkyblockPassageFishWhere {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   line-height: 1.15
 }
@@ -3860,10 +3823,10 @@
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairTab {
   align-items: center;
-  background: rgba(34, 40, 59, .9);
+  background: rgba(29, 37, 64, .9);
   border: 2px solid rgba(57, 73, 128, .9);
   border-radius: 0;
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   display: flex;
   font-size: 1.1rem;
@@ -3901,7 +3864,7 @@
 }
 
 .SkyblockKeepersChairPanel.OnLampLight.SkyblockSkillsPanel {
-  background: linear-gradient(180deg, rgba(28, 22, 64, .98), #1a1f2e);
+  background: linear-gradient(180deg, rgba(28, 22, 64, .98), #171d33);
   border-color: rgba(195, 125, 255, .65);
   box-shadow: 0 0 1.5rem rgba(195, 125, 255, .35), .2rem .25rem 0 rgba(0, 0, 0, .32)
 }
@@ -3960,13 +3923,13 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightSwitch:disabled {
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: default
 }
 
 .SkyblockLampLightTab .SkyblockLampLightSwitch .SkyblockLampLightSwitchTrack {
   background: rgba(57, 73, 128, .9);
-  border: 2px solid #303a59;
+  border: 2px solid #2e3a66;
   height: 2rem;
   position: relative;
   transition: background .2s ease;
@@ -3974,7 +3937,7 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightSwitch .SkyblockLampLightSwitchKnob {
-  background: #cfcfcf;
+  background: #d2d2d2;
   height: 1.7rem;
   left: .15rem;
   position: absolute;
@@ -3995,13 +3958,13 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightHint {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex-basis: 100%;
   font-size: .9rem
 }
 
 .SkyblockLampLightTab .SkyblockLampLightNotice {
-  color: #fcd373;
+  color: #ffd572;
   font-size: 1rem;
   margin: .5rem 0 0
 }
@@ -4015,7 +3978,7 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightOddsFor {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex: 1 1;
   font-size: .9rem;
   min-width: 0
@@ -4029,9 +3992,9 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightSituation {
-  background: rgba(34, 40, 59, .9);
+  background: rgba(29, 37, 64, .9);
   border: none;
-  color: #cfcfcf;
+  color: #d2d2d2;
   cursor: pointer;
   font-size: .95rem;
   min-height: 2.6rem;
@@ -4044,7 +4007,7 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightHoldRod {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem;
   margin: 0 0 .4rem
 }
@@ -4115,7 +4078,7 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightEffect {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   margin: 0
 }
@@ -4138,7 +4101,7 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightOddsLine .Before {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockLampLightTab .SkyblockLampLightOddsLine .Arrow {
@@ -4150,7 +4113,7 @@
 }
 
 .SkyblockLampLightTab .SkyblockLampLightOddsLine.Worse .After {
-  color: #fcd373
+  color: #ffd572
 }
 
 .SkyblockLampLightTab .SkyblockLampLightCharmAction {
@@ -4311,7 +4274,7 @@
 
 .SkyblockLampLightPill .SkyblockLampLightPillStop {
   background: #3ce1c3;
-  color: #1a1f2e;
+  color: #171d33;
   padding: .2rem .7rem;
   white-space: nowrap
 }
@@ -4368,7 +4331,7 @@
 }
 
 .SkyblockKeepersChairPanel.SkyblockSkillsPanel {
-  background: linear-gradient(180deg, rgba(38, 52, 93, .98), #1a1f2e);
+  background: linear-gradient(180deg, rgba(40, 51, 90, .98), #171d33);
   border-color: rgba(60, 225, 195, .6);
   box-shadow: 0 0 1.5rem rgba(60, 225, 195, .35), .2rem .25rem 0 rgba(0, 0, 0, .32);
   max-height: 92dvh;
@@ -4395,14 +4358,10 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairHeader p {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.05rem;
   font-style: italic;
   margin: .2rem 0 0
-}
-
-.SkyblockKeepersChairPanel .SkyblockKeepersChairHeader .ExitButton {
-  flex: none
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIslands {
@@ -4419,7 +4378,7 @@
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland {
   --island-glow: #3ce1c3;
   align-items: center;
-  background: rgba(34, 40, 59, .9);
+  background: rgba(29, 37, 64, .9);
   border: 2px solid rgba(57, 73, 128, .9);
   border-radius: 0;
   display: flex;
@@ -4448,7 +4407,7 @@
   font-size: 1.25rem;
   line-height: 1.1;
   margin: 0;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland h3 .svg-inline--fa,
@@ -4458,7 +4417,7 @@
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland h3 .svg-inline--fa path:only-of-type,
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland h3.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -4475,12 +4434,12 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland .SkyblockKeepersChairNoticeLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85rem
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland .SkyblockKeepersChairFish {
-  background: rgba(26, 31, 46, .8);
+  background: rgba(23, 29, 51, .8);
   border: 2px solid var(--island-glow);
   box-shadow: 0 0 .6rem var(--island-glow);
   box-sizing: border-box;
@@ -4497,7 +4456,7 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland .SkyblockKeepersChairDarkLens {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem
 }
 
@@ -4525,11 +4484,11 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland.Dark {
-  background: rgba(26, 31, 46, .9)
+  background: rgba(23, 29, 51, .9)
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland.Dark h3 {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairIsland.Aimed {
@@ -4582,7 +4541,7 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairAlmanac .SkyblockKeepersChairAlmanacWeek.Next {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairFooter {
@@ -4594,7 +4553,7 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairFooter .SkyblockKeepersChairFavour {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex: 1 1;
   font-size: .95rem;
   min-width: 0
@@ -4615,7 +4574,7 @@
 }
 
 .SkyblockKeepersChairPanel .SkyblockKeepersChairStatus.Refused {
-  color: #ff8a80
+  color: #f39898
 }
 
 @keyframes SkyblockKeepersChairPulse {
@@ -4665,7 +4624,7 @@
 
 .SkyblockReachLogButton {
   align-items: center;
-  background: radial-gradient(circle at 50% 40%, rgba(195, 125, 255, .35), rgba(26, 31, 46, .92) 70%);
+  background: radial-gradient(circle at 50% 40%, rgba(195, 125, 255, .35), rgba(23, 29, 51, .92) 70%);
   border: 1px solid rgba(195, 125, 255, .7);
   border-radius: 0;
   box-sizing: border-box;
@@ -4747,7 +4706,7 @@
   background: #3ce1c3;
   box-shadow: 0 0 .4rem #3ce1c3;
   box-sizing: border-box;
-  color: #1a1f2e;
+  color: #171d33;
   font-size: .95rem;
   height: 1.2rem;
   line-height: 1.2rem;
@@ -4857,7 +4816,7 @@
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsCard {
-  background: radial-gradient(circle at 20% 15%, rgba(38, 26, 78, .95), rgba(26, 31, 46, .95) 80%);
+  background: radial-gradient(circle at 20% 15%, rgba(38, 26, 78, .95), rgba(23, 29, 51, .95) 80%);
   border: 2px solid rgba(57, 73, 128, .9);
   border-radius: 0;
   box-sizing: border-box;
@@ -4903,7 +4862,7 @@
 .SkyblockRegularsPanel .SkyblockRegularsChance,
 .SkyblockRegularsPanel .SkyblockRegularsFish,
 .SkyblockRegularsPanel .SkyblockRegularsLine {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem
 }
 
@@ -4922,7 +4881,7 @@
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsCard.Resting .SkyblockRegularsMeetings {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsGifts {
@@ -4935,9 +4894,9 @@
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsGift {
-  border: 1px solid hsla(0, 0%, 95%, .1);
+  border: 1px solid hsla(0, 0%, 96%, .1);
   border-radius: 0;
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85rem;
   padding: .1rem .4rem
 }
@@ -4948,7 +4907,7 @@
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsHistory {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85rem;
   list-style: none;
   margin: .2rem 0 0;
@@ -4956,7 +4915,7 @@
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsHow {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem;
   margin: 0 0 .2rem
 }
@@ -4970,7 +4929,7 @@
 }
 
 .SkyblockRegularsPanel .SkyblockRegularsCharm {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   min-width: 0
 }
@@ -4981,7 +4940,7 @@
 
 .SkyblockRegularsStrip {
   align-items: center;
-  background: rgba(26, 31, 46, .8);
+  background: rgba(23, 29, 51, .8);
   border: 2px solid rgba(195, 125, 255, .5);
   border-radius: 0;
   color: #fff;
@@ -5232,7 +5191,7 @@
 
 .SkyblockHiddenWatersStrip {
   align-items: center;
-  background: rgba(26, 31, 46, .6);
+  background: rgba(23, 29, 51, .6);
   border: 1px solid rgba(195, 125, 255, .45);
   border-radius: 0;
   box-sizing: border-box;
@@ -5259,7 +5218,7 @@
 
 .SkyblockHiddenWatersStrip .SkyblockHiddenWatersPin {
   fill: #3ce1c3;
-  stroke: #1a1f2e;
+  stroke: #171d33;
   stroke-width: 1px;
   vector-effect: non-scaling-stroke;
   filter: drop-shadow(0 0 3px rgb(60, 225, 195))
@@ -5278,7 +5237,7 @@
 }
 
 .SkyblockHiddenWatersStrip .SkyblockHiddenWatersCount {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem
 }
 
@@ -5295,7 +5254,7 @@
 }
 
 .SkyblockHiddenWatersGlimpses .SkyblockHiddenWatersGlimpsesTitle {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   font-style: italic
 }
@@ -5353,14 +5312,10 @@
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogHeader p {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   font-style: italic;
   margin-top: .15rem
-}
-
-.SkyblockReachLogPanel .SkyblockReachLogHeader .ExitButton {
-  flex: none
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogTabs {
@@ -5374,7 +5329,7 @@
 .SkyblockReachLogPanel .SkyblockReachLogTab {
   --island-glow: #3ce1c3;
   align-items: center;
-  background: rgba(34, 40, 59, .85);
+  background: rgba(29, 37, 64, .85);
   border: 2px solid rgba(57, 73, 128, .9);
   border-radius: 0;
   box-sizing: border-box;
@@ -5439,7 +5394,7 @@
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogTab .SkyblockReachLogTabCount {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem
 }
 
@@ -5450,7 +5405,7 @@
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogTab.Asleep .SkyblockReachLogTabName {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogTab.GoldPage {
@@ -5502,7 +5457,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogAsleep {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: 1.15rem;
   font-style: italic;
@@ -5523,7 +5478,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogCard {
   align-items: center;
-  background: radial-gradient(circle at 50% 25%, rgba(38, 26, 78, .95), rgba(26, 31, 46, .95) 80%);
+  background: radial-gradient(circle at 50% 25%, rgba(38, 26, 78, .95), rgba(23, 29, 51, .95) 80%);
   border: 2px solid rgba(57, 73, 128, .9);
   border-radius: 0;
   box-sizing: border-box;
@@ -5558,7 +5513,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogCard .SkyblockReachLogFishBest,
 .SkyblockReachLogPanel .SkyblockReachLogCard .SkyblockReachLogFishChance {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem;
   line-height: 1.15
 }
@@ -5577,7 +5532,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogCard.Unknown .SkyblockReachLogFishBest,
 .SkyblockReachLogPanel .SkyblockReachLogCard.Unknown .SkyblockReachLogFishName {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogCard.GoldCard {
@@ -5596,7 +5551,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogCard .SkyblockReachLogVisitorTag {
   background: rgba(195, 125, 255, .9);
-  color: #1a1f2e;
+  color: #171d33;
   font-size: .95rem;
   left: .25rem;
   line-height: 1.3;
@@ -5612,7 +5567,7 @@
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogPip {
-  background: rgba(26, 31, 46, .9);
+  background: rgba(23, 29, 51, .9);
   border: 2px solid rgba(57, 73, 128, .9);
   height: .75rem;
   width: .75rem
@@ -5659,7 +5614,7 @@
 }
 
 .SkyblockReachLogPanel .SkyblockReachLogRibbon:after {
-  background: #1a1f2e;
+  background: #171d33;
   clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%);
   content: "";
   inset: 2px 2px 3px;
@@ -5789,7 +5744,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogFooter .SkyblockReachLogLegend {
   align-items: center;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   flex: 1 1 auto;
   flex-wrap: wrap;
@@ -5885,7 +5840,7 @@
 
 .SkyblockReachLogPanel .SkyblockReachLogReturner {
   align-items: center;
-  background: rgba(26, 31, 46, .8);
+  background: rgba(23, 29, 51, .8);
   border: 2px dashed rgba(255, 236, 170, .45);
   border-radius: 0;
   color: #fff;
@@ -5969,8 +5924,8 @@
 }
 
 .Dialogue {
-  background: rgba(38, 52, 93, .85);
-  color: #f2f2f2;
+  background: rgba(40, 51, 90, .85);
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .4em;
@@ -6068,8 +6023,8 @@
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters {
-  background: #2b3249;
-  border-right: 1px solid #0f0f0f;
+  background: #222c4d;
+  border-right: 1px solid #101010;
   display: flex;
   flex-direction: column;
   gap: .4rem;
@@ -6078,18 +6033,17 @@
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton {
-  background: #303a59;
+  --buttonRelief: 0;
+  --boxRimWidth: 0px;
+  --buttonTextColour: #fff;
+  --buttonTextBorderColour: #2e3a66;
+  background: #2e3a66;
   border: 2px solid transparent;
   flex-shrink: 0;
   justify-content: flex-start;
   min-height: 2.75rem;
   padding: .4rem .6rem;
   text-align: left
-}
-
-.SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton .ButtonBottomBorder,
-.SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton .ButtonTopBorder {
-  display: none
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton .TextFromServer {
@@ -6102,26 +6056,23 @@
 
 @media(hover:hover) {
   .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton:hover {
-    background: #394980;
-    transform: none
+    background: #394980
   }
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton.pad-focused {
-  background: #394980;
-  transform: none
+  background: #394980
 }
 
 @media(hover:none) {
   .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton:active {
-    background: #394980;
-    transform: none
+    background: #394980
   }
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueCharacters .SkyblockDialogueCharacter.BlueButton.Selected {
-  background: #2671d7;
-  border-color: #4f94f1
+  background: #2973d6;
+  border-color: #5899f1
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueConversations {
@@ -6140,14 +6091,14 @@
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueConversations .SkyblockDialogueEmpty {
-  color: #cfcfcf;
+  color: #d2d2d2;
   margin: auto;
   text-align: center
 }
 
 .SkyblockDialoguePanel.SkyblockSkillsPanel .SkyblockDialogueBody .SkyblockDialogueConversations .SkyblockDialogueConversation {
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   border-radius: 0;
   display: flex;
   flex-direction: column;
@@ -6233,8 +6184,8 @@
 }
 
 .SkyblockAutographTotal {
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   display: flex;
   flex: 1 1;
   flex-direction: column;
@@ -6249,7 +6200,7 @@
 }
 
 .SkyblockAutographTotal span {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85rem
 }
 
@@ -6258,7 +6209,7 @@
 }
 
 .SkyblockAutographsEmpty {
-  color: #cfcfcf;
+  color: #d2d2d2;
   padding: 1rem 0;
   text-align: center
 }
@@ -6275,7 +6226,7 @@
 .SkyblockAutograph {
   align-items: center;
   background: rgba(57, 73, 128, .4);
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   color: #fff;
   display: flex;
   gap: .6rem;
@@ -6312,7 +6263,7 @@
 }
 
 .SkyblockAutograph .SkyblockAutographDate {
-  color: #cfcfcf;
+  color: #d2d2d2;
   white-space: nowrap
 }
 
@@ -6394,21 +6345,21 @@
 
 .SkyblockQuestWaypoint .SkyblockQuestWaypointDistance,
 .SkyblockQuestWaypoint .SkyblockQuestWaypointLabel {
-  background: rgba(34, 40, 59, .8);
+  background: rgba(29, 37, 64, .8);
   max-width: min(12rem, 40vw);
   overflow-wrap: anywhere;
   padding: 0 .3rem
 }
 
 .SkyblockQuestWaypoint .SkyblockQuestWaypointDistance {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .7rem
 }
 
 .SkyblockQuestWaypoint .SkyblockQuestWaypointHint {
   animation: SkyblockQuestWaypointHintIn .25s ease-out;
   background: #ffb914;
-  color: #22283b;
+  color: #1d2540;
   font-size: .85rem;
   margin-top: .2rem;
   max-width: min(12rem, 40vw);
@@ -6444,14 +6395,14 @@
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification {
-  --quest-notification-accent: #36e785;
+  --quest-notification-accent: #4ad98a;
   align-items: center;
   animation: SkyblockQuestNotificationFade var(--quest-notification-duration) ease both;
-  background: rgba(34, 40, 59, .94);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .94);
+  border: 1px solid #101010;
   border-left: 3px solid var(--quest-notification-accent);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   gap: 1rem;
   padding: 1rem 1.3rem;
@@ -6466,7 +6417,7 @@
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification.started {
-  --quest-notification-accent: #fcd373;
+  --quest-notification-accent: #ffce5b;
   animation-name: SkyblockQuestNotificationNext
 }
 
@@ -6475,12 +6426,12 @@
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification.landmark {
-  --quest-notification-accent: #fcd373;
+  --quest-notification-accent: #ffd572;
   animation-name: SkyblockQuestNotificationCelebrate
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification.npcNote {
-  --quest-notification-accent: #85baff;
+  --quest-notification-accent: #82b3f5;
   animation-name: SkyblockQuestNotificationNext
 }
 
@@ -6499,7 +6450,7 @@
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification.next {
-  --quest-notification-accent: #fcd373;
+  --quest-notification-accent: #ffce5b;
   animation-name: SkyblockQuestNotificationNext;
   padding-right: 2.75rem
 }
@@ -6552,13 +6503,13 @@
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification .SkyblockQuestNotificationText .SkyblockQuestNotificationDescription {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .95rem;
   line-height: 1.35
 }
 
 .SkyblockQuestNotificationAnchor .SkyblockQuestNotification .SkyblockQuestNotificationText .SkyblockQuestNotificationReward {
-  color: #fcd373;
+  color: #ffce5b;
   font-size: 1rem
 }
 
@@ -6719,7 +6670,7 @@
 
 .SkyblockPortalTransit .SkyblockPortalTransitTitle {
   align-items: center;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .15rem;
@@ -6733,7 +6684,7 @@
 }
 
 .SkyblockPortalTransit .SkyblockPortalTransitTitle .SkyblockPortalTransitBand {
-  background: rgba(34, 40, 59, .94);
+  background: rgba(29, 37, 64, .94);
   inset: 0;
   mask-image: linear-gradient(90deg, transparent, #000 28%, #000 72%, transparent);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 28%, #000 72%, transparent);
@@ -6764,7 +6715,7 @@
   font-size: clamp(.65rem, 1.7vmin, .95rem);
   font-weight: 800;
   letter-spacing: .32em;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
   text-transform: uppercase
 }
 
@@ -6775,7 +6726,7 @@
 
 .SkyblockPortalTransit .SkyblockPortalTransitTitle .SkyblockPortalTransitEyebrow .svg-inline--fa path:only-of-type,
 .SkyblockPortalTransit .SkyblockPortalTransitTitle .SkyblockPortalTransitEyebrow.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -6785,7 +6736,7 @@
   font-size: clamp(3rem, 11vmin, 6rem);
   font-weight: 900;
   line-height: 1.1;
-  text-shadow: -2px -2px 0 #1a1f2e, -2px -1px 0 #1a1f2e, -2px 0 0 #1a1f2e, -2px 1px 0 #1a1f2e, -2px 2px 0 #1a1f2e, -1px -2px 0 #1a1f2e, -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, -1px 2px 0 #1a1f2e, 0 -2px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 0 2px 0 #1a1f2e, 1px -2px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e, 1px 2px 0 #1a1f2e, 2px -2px 0 #1a1f2e, 2px -1px 0 #1a1f2e, 2px 0 0 #1a1f2e, 2px 1px 0 #1a1f2e, 2px 2px 0 #1a1f2e
+  text-shadow: -2px -2px 0 #171d33, -2px -1px 0 #171d33, -2px 0 0 #171d33, -2px 1px 0 #171d33, -2px 2px 0 #171d33, -1px -2px 0 #171d33, -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, -1px 2px 0 #171d33, 0 -2px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 0 2px 0 #171d33, 1px -2px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33, 1px 2px 0 #171d33, 2px -2px 0 #171d33, 2px -1px 0 #171d33, 2px 0 0 #171d33, 2px 1px 0 #171d33, 2px 2px 0 #171d33
 }
 
 .SkyblockPortalTransit .SkyblockPortalTransitTitle .SkyblockPortalTransitZone .svg-inline--fa,
@@ -6795,7 +6746,7 @@
 
 .SkyblockPortalTransit .SkyblockPortalTransitTitle .SkyblockPortalTransitZone .svg-inline--fa path:only-of-type,
 .SkyblockPortalTransit .SkyblockPortalTransitTitle .SkyblockPortalTransitZone.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 4px;
   stroke-linejoin: round
@@ -6965,11 +6916,11 @@
 .SkyblockDailyReward .SkyblockDailyRewardCard {
   align-items: center;
   animation: SkyblockDailyRewardCard var(--daily-duration) ease both;
-  background: rgba(34, 40, 59, .94);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .94);
+  border: 1px solid #101010;
   border-top: 3px solid var(--daily-accent);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32), 0 0 1.4rem rgba(255, 185, 20, .25);
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .75rem;
@@ -6996,7 +6947,7 @@
 }
 
 .SkyblockDailyReward .SkyblockDailyRewardCard .SkyblockDailyRewardHeading .SkyblockDailyRewardDay {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem
 }
 
@@ -7047,9 +6998,9 @@
 
 .SkyblockDailyReward .SkyblockDailyRewardCard .SkyblockDailyRewardStrip .SkyblockDailyRewardTile {
   align-items: center;
-  background: rgba(48, 58, 89, .6);
+  background: rgba(46, 58, 102, .6);
   border: 1px solid hsla(0, 0%, 64%, .3);
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   flex: 1 1;
   flex-direction: column;
@@ -7096,18 +7047,18 @@
   animation: SkyblockDailyRewardTomorrow .8s calc(var(--daily-duration)*.32) ease-in-out 2 both;
   background: rgba(255, 185, 20, .18);
   border-color: #ffb914;
-  color: #f2f2f2;
+  color: #f6f6f6;
   opacity: 1
 }
 
 .SkyblockDailyReward .SkyblockDailyRewardCard .SkyblockDailyRewardStrip .SkyblockDailyRewardTile.Jackpot .SkyblockDailyRewardTileCoins {
-  color: #fcd373
+  color: #ffce5b
 }
 
 .SkyblockDailyReward .SkyblockDailyRewardCard .SkyblockDailyRewardFooter {
   align-items: center;
   animation: SkyblockDailyRewardStrip var(--daily-duration) ease both;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   flex-wrap: wrap;
   font-size: .95rem;
@@ -7272,7 +7223,7 @@
   }
 
   to {
-    background: rgba(48, 58, 89, .6);
+    background: rgba(46, 58, 102, .6);
     transform: scale(1)
   }
 }
@@ -7359,11 +7310,11 @@
 
 .SkyblockMailbox .SkyblockMailboxCard {
   animation: SkyblockMailboxCard var(--mail-duration) ease both;
-  background: rgba(38, 52, 93, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
   border-top: 3px solid #e73131;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .6rem;
@@ -7443,8 +7394,8 @@
   animation: SkyblockMailboxLetter .3s var(--letter-land) cubic-bezier(.2, .9, .3, 1.3) both;
   background: #f5ecd6;
   border: .3rem solid transparent;
-  border-image: repeating-linear-gradient(-45deg, #e73131 0 .45rem, #f5ecd6 .45rem .9rem, #2671d7 .9rem 1.35rem, #f5ecd6 1.35rem 1.8rem) 6;
-  color: #22283b;
+  border-image: repeating-linear-gradient(-45deg, #e73131 0 .45rem, #f5ecd6 .45rem .9rem, #2973d6 .9rem 1.35rem, #f5ecd6 1.35rem 1.8rem) 6;
+  color: #1d2540;
   display: flex;
   flex-direction: column;
   gap: .25rem;
@@ -7498,12 +7449,12 @@
 }
 
 .SkyblockMailbox .SkyblockMailboxCard .SkyblockMailboxLetters .SkyblockMailboxLetter .SkyblockMailboxContents .SkyblockMailboxGift.SkyblockMailboxCoins {
-  color: #b6830e
+  color: #b3820e
 }
 
 .SkyblockMailbox .SkyblockMailboxCard .SkyblockMailboxMore {
   animation: SkyblockMailboxLetter .4s var(--more-land) ease-out both;
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85rem;
   text-align: right
 }
@@ -7621,8 +7572,8 @@
 
 .SkyblockMagmawardHud {
   align-items: center;
-  background: linear-gradient(rgba(49, 12, 0, .92), hsla(0, 0%, 6%, .92));
-  border: 1px solid #0f0f0f;
+  background: linear-gradient(rgba(46, 10, 10, .92), hsla(0, 0%, 6%, .92));
+  border: 1px solid #101010;
   border-radius: 0;
   box-sizing: border-box;
   color: #fff;
@@ -7684,7 +7635,7 @@
 
 .SkyblockMagmawardFuel {
   align-items: center;
-  border-left: 1px solid hsla(0, 0%, 95%, .1);
+  border-left: 1px solid hsla(0, 0%, 96%, .1);
   display: flex;
   isolation: isolate;
   padding-left: .4rem;
@@ -7693,7 +7644,7 @@
 
 .SkyblockMagmawardLowGlow {
   animation: SkyblockMagmawardLowGlow .7s ease-in-out infinite alternate;
-  background: radial-gradient(circle, rgba(227, 79, 79, .8), rgba(227, 79, 79, 0) 70%);
+  background: radial-gradient(circle, rgba(233, 70, 70, .8), rgba(233, 70, 70, 0) 70%);
   border-radius: 50%;
   display: none;
   height: 2.5rem;
@@ -7730,7 +7681,7 @@
 }
 
 .SkyblockMagmawardFuelCount {
-  color: #fcd373;
+  color: #ffd572;
   font-size: 1.35rem;
   line-height: 1;
   min-width: 1.4rem;
@@ -7756,7 +7707,7 @@
 
 .SkyblockMagmawardFlare.SkyblockMagmawardFlare-burn {
   animation: SkyblockMagmawardFlare .45s ease-out;
-  box-shadow: 0 0 1.2rem .3rem #ff922b, inset 0 0 .8rem hsla(42, 96%, 72%, .85)
+  box-shadow: 0 0 1.2rem .3rem #ff922b, inset 0 0 .8rem rgba(255, 213, 114, .85)
 }
 
 .SkyblockMagmawardFlare.SkyblockMagmawardFlare-fullSet {
@@ -7781,7 +7732,7 @@
 
 .SkyblockMagmawardCaption.SkyblockMagmawardCaption-empty {
   animation: SkyblockMagmawardWarn 1s ease-in-out infinite alternate;
-  color: #ff8a80
+  color: #f39898
 }
 
 .SkyblockMagmawardHud-armed {
@@ -7789,7 +7740,7 @@
 }
 
 .SkyblockMagmawardHud-low .SkyblockMagmawardFuelCount {
-  color: #ff8a80
+  color: #f39898
 }
 
 .SkyblockMagmawardHud-low .SkyblockMagmawardFuelCounter.SkyblockMagmawardFuelCounter-burn .SkyblockMagmawardFuelCount {
@@ -7801,7 +7752,7 @@
 }
 
 .SkyblockMagmawardHud-empty {
-  border-color: #cc1414
+  border-color: #d02c2c
 }
 
 .SkyblockMagmawardHud-empty .SkyblockMagmawardFuelIcon {
@@ -7809,7 +7760,7 @@
 }
 
 .SkyblockMagmawardHud-empty .SkyblockMagmawardFuelCount {
-  color: #838383
+  color: #949494
 }
 
 .SkyblockMagmawardHud-partial .SkyblockMagmawardFuel {
@@ -7823,7 +7774,7 @@
 
 @keyframes SkyblockMagmawardPieceOn {
   0% {
-    filter: brightness(3) drop-shadow(0 0 .5rem #fcd373);
+    filter: brightness(3) drop-shadow(0 0 .5rem #ffd572);
     transform: scale(.2)
   }
 
@@ -7947,8 +7898,8 @@
 
 .SkyblockGlowtideChip {
   align-items: center;
-  background: rgba(26, 31, 46, .9);
-  border: 1px solid #0f0f0f;
+  background: rgba(23, 29, 51, .9);
+  border: 1px solid #101010;
   border-radius: 0;
   box-sizing: border-box;
   color: #fff;
@@ -8040,8 +7991,8 @@
 
 .SkyblockGlowMeter {
   align-items: center;
-  background: rgba(26, 31, 46, .9);
-  border: 1px solid #0f0f0f;
+  background: rgba(23, 29, 51, .9);
+  border: 1px solid #101010;
   border-radius: 0;
   box-sizing: border-box;
   display: flex;
@@ -8055,7 +8006,7 @@
 }
 
 .SkyblockGlowMeterVial {
-  background: rgba(38, 52, 93, .8);
+  background: rgba(40, 51, 90, .8);
   border: 2px solid rgba(60, 225, 195, .55);
   border-left: .3rem solid #838383;
   box-sizing: border-box;
@@ -8157,7 +8108,7 @@
 .SkyblockGlowMeterReady {
   align-items: center;
   animation: SkyblockGlowMeterReady 2s ease-out forwards;
-  background: rgba(26, 31, 46, .92);
+  background: rgba(23, 29, 51, .92);
   border-radius: 0;
   color: #3ce1c3;
   display: flex;
@@ -8333,7 +8284,7 @@
 
 .SkyblockHushWaitTrack {
   fill: none;
-  stroke: rgba(26, 31, 46, .55);
+  stroke: rgba(23, 29, 51, .55);
   stroke-width: 3
 }
 
@@ -8362,7 +8313,7 @@
 
 .SkyblockHushWaitLine {
   animation: SkyblockHushWaitFadeIn .5s ease-out both;
-  background: rgba(26, 31, 46, .75);
+  background: rgba(23, 29, 51, .75);
   border-radius: 0;
   box-sizing: border-box;
   color: #ebeeff;
@@ -8749,7 +8700,7 @@
 }
 
 .SkyblockTideChartsPanel.SkyblockSkillsPanel {
-  background: linear-gradient(180deg, rgba(42, 31, 92, .98), #1a1f2e);
+  background: linear-gradient(180deg, rgba(42, 31, 92, .98), #171d33);
   border-color: rgba(195, 125, 255, .6);
   box-shadow: 0 0 1.5rem rgba(195, 125, 255, .35), .2rem .25rem 0 rgba(0, 0, 0, .32);
   max-height: 92dvh;
@@ -8775,12 +8726,8 @@
   text-shadow: 0 0 .6rem rgba(195, 125, 255, .7)
 }
 
-.SkyblockTideChartsPanel .SkyblockTideChartsHeader .ExitButton {
-  flex: none
-}
-
 .SkyblockTideChartsPanel .SkyblockTideChartsIntro {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.05rem;
   font-style: italic;
   margin: .1rem 0 0
@@ -8794,7 +8741,7 @@
 }
 
 .SkyblockTideChartsPanel .SkyblockTideChartsTab {
-  background: rgba(34, 40, 59, .85);
+  background: rgba(29, 37, 64, .85);
   border: 2px solid rgba(195, 125, 255, .4);
   border-radius: 0;
   color: #ece8ff;
@@ -8867,7 +8814,7 @@
 }
 
 .SkyblockTideChartsPanel .SkyblockTideChartsPicture {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1.15rem
 }
 
@@ -8880,7 +8827,7 @@
 }
 
 .SkyblockTideChartsPanel .SkyblockTideChartsLegend {
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   flex-wrap: wrap;
   font-size: 1rem;

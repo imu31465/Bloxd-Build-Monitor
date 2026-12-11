@@ -1,112 +1,234 @@
 export const id = 331;
 export const ids = [331];
 export const modules = {
-  53627: (ff, tf, If) => {
-    If.d(tf, {
-      ensureLocalBloxdTypes: () => wf
+  53501: (xx, Ex, Hx) => {
+    function Kx() {
+      return Kx = Object.assign ? Object.assign.bind() : function(xx) {
+        for (var Ex = 1; Ex < arguments.length; Ex++) {
+          var Hx = arguments[Ex];
+          for (var Kx in Hx)({}).hasOwnProperty.call(Hx, Kx) && (xx[Kx] = Hx[Kx])
+        }
+        return xx
+      }, Kx.apply(null, arguments)
+    }
+    Hx.d(Ex, {
+      b: () => hx,
+      e: () => ox
     });
-    var bf = If(6929),
-      ef = If(53332),
-      Lf = If(53323),
-      nf = If(40662),
-      Ef = If(40671),
-      af = If(40676);
-    const df = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
-
-    function sf(ff) {
-      return ff.replace(/^\//, "")
-    }
-
-    function Df(ff) {
-      return sf((0, Ef.z)(ff.name, "")).replace(/\/$/, "")
-    }
-
-    function zf(ff) {
-      return ff.typesVfsPath.slice(ff.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function uf(ff) {
-      return JSON.stringify({
-        name: ff.specifier,
-        types: zf(ff)
-      }, null, "\t") + "\n"
-    }
-    async function Xf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const If = [];
-      for await (const [bf, ef] of ff.entries()) {
-        const ff = tf ? `${tf}/${bf}` : bf;
-        "directory" !== ef.kind ? If.push(ff) : If.push(...await Xf(ef, ff))
-      }
-      return If
-    }
-    async function of(ff, tf, If) {
-      const bf = Df(tf),
-        ef = await (0, af.o)(ff, bf);
-      if (!ef) return;
-      const Lf = new Set([zf(tf), "package.json"]);
-      if (If)
-        for (const af of Object.keys(tf.files)) Lf.add(af);
-      const nf = await Xf(ef),
-        Ef = new Set;
-      for (const Df of nf) {
-        if (Lf.has(Df)) continue;
-        await (0, af.I)(ff, `${bf}/${Df}`);
-        const tf = Df.split("/");
-        for (let ff = 1; ff < tf.length; ff++) Ef.add(tf.slice(0, ff).join("/"))
-      }
-      const df = [...Ef].sort(((ff, tf) => tf.split("/").length - ff.split("/").length));
-      for (const Df of df) try {
-        await (0, af.I)(ff, `${bf}/${Df}`)
-      } catch (sf) {
-        if (sf instanceof DOMException && "InvalidModificationError" === sf.name) continue;
-        throw sf
-      }
-    }
-
-    function Cf(ff) {
-      const tf = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
+    var rx = !1;
+    try {
+      rx = "undefined" !== typeof localStorage
+    } catch (Zx) {}
+    var vx = "undefined" !== typeof process,
+      Bx = rx && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || vx && {
+        NODE_ENV: "production",
+        PUBLIC_URL: "",
+        WDS_SOCKET_HOST: void 0,
+        WDS_SOCKET_PATH: void 0,
+        WDS_SOCKET_PORT: void 0,
+        FAST_REFRESH: !0,
+        REACT_APP_DEV_URLS: "false"
+      }.DEBUG ? console.log : function(xx) {
+        return ""
       };
-      for (const bf of Object.values(nf.d)) tf[bf.specifier] = [`.${bf.typesVfsPath}`];
-      const If = [];
-      for (const bf of ff)
-        for (const ff of Object.keys(bf.files)) If.push(sf((0, Ef.z)(bf.name, ff)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: tf
+
+    function ox(xx, Ex, Hx, rx, vx) {
+      void 0 === rx && (rx = {});
+      var Bx = Kx({}, Tx(Hx), rx),
+        ox = function(xx, Ex, Hx, rx, vx) {
+          var Bx = [].concat(Ex),
+            ox = Px(xx, Hx, rx),
+            fx = ox.compilerHost,
+            cx = ox.updateFile,
+            Tx = ox.deleteFile,
+            px = new Map,
+            hx = 0,
+            Zx = Kx({}, fx, {
+              getProjectVersion: function() {
+                return hx.toString()
+              },
+              getCompilationSettings: function() {
+                return Hx
+              },
+              getCustomTransformers: function() {
+                return vx
+              },
+              getScriptFileNames: function() {
+                return Bx.slice()
+              },
+              getScriptSnapshot: function(Ex) {
+                var Hx = xx.readFile(Ex);
+                if (Hx && "string" === typeof Hx) return rx.ScriptSnapshot.fromString(Hx)
+              },
+              getScriptVersion: function(xx) {
+                return px.get(xx) || "0"
+              },
+              writeFile: xx.writeFile
+            }),
+            jx = {
+              languageServiceHost: Zx,
+              updateFile: function(xx) {
+                hx++, px.set(xx.fileName, hx.toString()), Bx.includes(xx.fileName) || Bx.push(xx.fileName), cx(xx)
+              },
+              deleteFile: function(xx) {
+                hx++, px.set(xx.fileName, hx.toString());
+                var Ex = Bx.indexOf(xx.fileName); - 1 !== Ex && Bx.splice(Ex, 1), Tx(xx)
+              }
+            };
+          return jx
+        }(xx, Ex, Bx, Hx, vx),
+        fx = ox.languageServiceHost,
+        cx = ox.updateFile,
+        px = ox.deleteFile,
+        hx = Hx.createLanguageService(fx),
+        Zx = hx.getCompilerOptionsDiagnostics();
+      if (Zx.length) {
+        var jx = Px(xx, rx, Hx);
+        throw new Error(Hx.formatDiagnostics(Zx, jx.compilerHost))
+      }
+      return {
+        name: "vfs",
+        sys: xx,
+        languageService: hx,
+        getSourceFile: function(xx) {
+          var Ex;
+          return null == (Ex = hx.getProgram()) ? void 0 : Ex.getSourceFile(xx)
         },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...If]
-      }, null, "\t") + "\n"
+        createFile: function(xx, Ex) {
+          cx(Hx.createSourceFile(xx, Ex, Bx.target, !1))
+        },
+        updateFile: function(xx, Ex, Kx) {
+          var rx = hx.getProgram().getSourceFile(xx);
+          if (!rx) throw new Error("Did not find a source file for " + xx);
+          var vx = rx.text,
+            Bx = null != Kx ? Kx : Hx.createTextSpan(0, vx.length),
+            ox = vx.slice(0, Bx.start) + Ex + vx.slice(Bx.start + Bx.length),
+            fx = Hx.updateSourceFile(rx, ox, {
+              span: Bx,
+              newLength: Ex.length
+            });
+          cx(fx)
+        },
+        deleteFile: function(xx) {
+          var Ex = hx.getProgram().getSourceFile(xx);
+          Ex && px(Ex)
+        }
+      }
     }
-    async function wf(ff) {
-      let tf = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const If = new Set(tf.map((ff => ff.name))),
-        zf = Object.values(nf.d).flatMap((tf => {
-          const bf = sf(tf.typesVfsPath),
-            ef = `${Df(tf)}/package.json`;
-          return [...If.has(tf.name) ? Object.entries(tf.files).map((If => {
-            let [bf, ef] = If;
-            return (0, af.Q)(ff, sf((0, Ef.z)(tf.name, bf)), ef)
-          })) : [], (0, af.Q)(ff, bf, tf.types), (0, af.Q)(ff, ef, uf(tf))]
-        }));
-      await Promise.all([(0, af.Q)(ff, "node_modules/@bloxd/index.d.ts", bf.default), (0, af.Q)(ff, "node_modules/@bloxd/globals.d.ts", Lf.d), (0, af.Q)(ff, "node_modules/@bloxd/lib.d.ts", ef.d), (0, af.Q)(ff, "node_modules/@bloxd/package.json", df), (0, af.Q)(ff, "tsconfig.json", Cf(tf)), ...zf]), await Promise.all(Object.values(nf.d).map((tf => of(ff, tf, If.has(tf.name)))))
+
+    function fx(xx) {
+      throw new Error("Method '" + xx + "' is not implemented.")
+    }
+
+    function cx(xx, Ex) {
+      return function() {
+        for (var Hx = arguments.length, Kx = new Array(Hx), rx = 0; rx < Hx; rx++) Kx[rx] = arguments[rx];
+        var vx = Ex.apply(void 0, Kx),
+          ox = "string" === typeof vx ? vx.slice(0, 80) + "..." : vx;
+        return Bx.apply(void 0, ["> " + xx].concat(Kx)), Bx("< " + ox), vx
+      }
+    }
+    var Tx = function(xx) {
+        return Kx({}, xx.getDefaultCompilerOptions(), {
+          jsx: xx.JsxEmit.React,
+          strict: !0,
+          esModuleInterop: !0,
+          module: xx.ModuleKind.ESNext,
+          suppressOutputPathCheck: !0,
+          skipLibCheck: !0,
+          skipDefaultLibCheck: !0
+        }, xx.versionMajorMinor && Number(xx.versionMajorMinor.split(".")[0]) >= 6 ? {
+          ignoreDeprecations: "6.0"
+        } : {
+          moduleResolution: xx.ModuleResolutionKind.NodeJs
+        })
+      },
+      px = function(xx) {
+        return xx.replace("/", "/lib.").toLowerCase()
+      };
+
+    function hx(xx) {
+      return {
+        args: [],
+        createDirectory: function() {
+          return fx("createDirectory")
+        },
+        directoryExists: cx("directoryExists", (function(Ex) {
+          return Array.from(xx.keys()).some((function(xx) {
+            return xx.startsWith(Ex)
+          }))
+        })),
+        exit: function() {
+          return fx("exit")
+        },
+        fileExists: cx("fileExists", (function(Ex) {
+          return xx.has(Ex) || xx.has(px(Ex))
+        })),
+        getCurrentDirectory: function() {
+          return "/"
+        },
+        getDirectories: function() {
+          return []
+        },
+        getExecutingFilePath: function() {
+          return fx("getExecutingFilePath")
+        },
+        readDirectory: cx("readDirectory", (function(Ex) {
+          return "/" === Ex ? Array.from(xx.keys()) : []
+        })),
+        readFile: cx("readFile", (function(Ex) {
+          var Hx;
+          return null != (Hx = xx.get(Ex)) ? Hx : xx.get(px(Ex))
+        })),
+        resolvePath: function(xx) {
+          return xx
+        },
+        newLine: "\n",
+        useCaseSensitiveFileNames: !0,
+        write: function() {
+          return fx("write")
+        },
+        writeFile: function(Ex, Hx) {
+          xx.set(Ex, Hx)
+        },
+        deleteFile: function(Ex) {
+          xx.delete(Ex)
+        }
+      }
+    }
+
+    function Px(xx, Ex, Hx) {
+      var rx = new Map;
+      return {
+        compilerHost: Kx({}, xx, {
+          getCanonicalFileName: function(xx) {
+            return xx
+          },
+          getDefaultLibFileName: function() {
+            return "/" + Hx.getDefaultLibFileName(Ex)
+          },
+          getNewLine: function() {
+            return xx.newLine
+          },
+          getSourceFile: function(Kx, vx) {
+            var Bx, ox;
+            return rx.get(Kx) || (ox = Hx.createSourceFile(Kx, xx.readFile(Kx), null != (Bx = null != vx ? vx : Ex.target) ? Bx : Tx(Hx).target, !1), rx.set(ox.fileName, ox), ox)
+          },
+          useCaseSensitiveFileNames: function() {
+            return xx.useCaseSensitiveFileNames
+          }
+        }),
+        updateFile: function(Ex) {
+          var Hx = rx.has(Ex.fileName);
+          return xx.writeFile(Ex.fileName, Ex.text), rx.set(Ex.fileName, Ex), Hx
+        },
+        deleteFile: function(Ex) {
+          var Hx = rx.has(Ex.fileName);
+          return rx.delete(Ex.fileName), xx.deleteFile(Ex.fileName), Hx
+        }
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

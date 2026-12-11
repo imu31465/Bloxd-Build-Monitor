@@ -8,16 +8,16 @@
   --docs-text-muted: #a3a3a3;
   --docs-text-faint: #6f6f6f;
   --docs-accent: #ffb914;
-  --docs-accent-hover: #fcd373;
-  --docs-accent-bevel-top: #fcd373;
-  --docs-accent-bevel-bottom: #b6830e;
+  --docs-accent-hover: #ffce5b;
+  --docs-accent-bevel-top: #ffce5b;
+  --docs-accent-bevel-bottom: #b3820e;
   --docs-accent-text: #ffb914;
   --docs-accent-soft: rgba(255, 185, 20, .1);
   --docs-on-accent: #141414;
   --docs-link: #ffb914;
-  --docs-code-bg: #0f0f0f;
+  --docs-code-bg: #101010;
   --docs-inline-code-bg: hsla(0, 0%, 100%, .07);
-  --docs-button-border: #0f0f0f;
+  --docs-button-border: #101010;
   --docs-shadow: calc(var(--docs-unit)*0.2) calc(var(--docs-unit)*0.25) 0 rgba(0, 0, 0, .5);
   --docs-topbar-bg: #141414;
   --docs-mark: rgba(255, 185, 20, .3);
@@ -27,7 +27,7 @@
   --docs-code-number: #f78c6c;
   --docs-code-type: #82aaff;
   --docs-code-comment: #6f6f6f;
-  --docs-code-function: #fcd373;
+  --docs-code-function: #ffce5b;
   --docs-code-punctuation: #8f8f8f;
   color-scheme: dark
 }
@@ -42,16 +42,16 @@
   --docs-text-muted: #525252;
   --docs-text-faint: #8a8a8a;
   --docs-accent: #2e80ee;
-  --docs-accent-hover: #4f94f1;
-  --docs-accent-bevel-top: #4f94f1;
-  --docs-accent-bevel-bottom: #2671d7;
-  --docs-accent-text: #2671d7;
+  --docs-accent-hover: #5899f1;
+  --docs-accent-bevel-top: #5899f1;
+  --docs-accent-bevel-bottom: #2973d6;
+  --docs-accent-text: #2973d6;
   --docs-accent-soft: rgba(46, 128, 238, .08);
   --docs-on-accent: #fff;
-  --docs-link: #2671d7;
+  --docs-link: #2973d6;
   --docs-code-bg: #f7f7f7;
   --docs-inline-code-bg: #f0f0f0;
-  --docs-button-border: #2671d7;
+  --docs-button-border: #2973d6;
   --docs-shadow: calc(var(--docs-unit)*0.2) calc(var(--docs-unit)*0.25) 0 rgba(0, 0, 0, .1);
   --docs-topbar-bg: #fff;
   --docs-mark: rgba(46, 128, 238, .18);
@@ -59,7 +59,7 @@
   --docs-code-keyword: #8a3ffc;
   --docs-code-string: #1a7f37;
   --docs-code-number: #b3501b;
-  --docs-code-type: #2671d7;
+  --docs-code-type: #2973d6;
   --docs-code-comment: #8a8a8a;
   --docs-code-function: #9a5b00;
   --docs-code-punctuation: #6b6b6b;
@@ -1305,7 +1305,7 @@
 .DocsCallout {
   background: var(--docs-surface);
   border: 1px solid var(--docs-border);
-  border-left: 3px solid #4f94f1;
+  border-left: 3px solid #5899f1;
   margin: calc(var(--docs-unit)*1.25) 0;
   padding: calc(var(--docs-unit)*.9) calc(var(--docs-unit)*1.1)
 }
@@ -1316,7 +1316,7 @@
 }
 
 .DocsCallout.warning {
-  border-left-color: #e34f4f
+  border-left-color: #e94646
 }
 
 .DocsCallout>:first-child {
@@ -1782,7 +1782,7 @@
 
 .DocsQteStage {
   aspect-ratio: 16/9;
-  background: linear-gradient(rgba(26, 31, 46, .6), rgba(26, 31, 46, .6)), repeating-linear-gradient(45deg, #303a59 0 12px, #26345d 12px 24px);
+  background: linear-gradient(rgba(23, 29, 51, .6), rgba(23, 29, 51, .6)), repeating-linear-gradient(45deg, #2e3a66 0 12px, #28335a 12px 24px);
   border: 1px solid var(--docs-border);
   outline: none;
   overflow: hidden;
@@ -1882,7 +1882,7 @@
 
 .DocsQteResult.Failed .DocsPixelIcon,
 .DocsQteResult.Failed svg {
-  color: #fc6464
+  color: #ee6f6f
 }
 
 .DocsQteCaption {
@@ -1920,8 +1920,8 @@
 
 .QTEProgressBar {
   appearance: none;
-  background-color: #303a59;
-  border: .25rem solid #303a59;
+  background-color: #2e3a66;
+  border: .25rem solid #2e3a66;
   border-radius: 0;
   box-sizing: border-box;
   height: 3rem;
@@ -1929,7 +1929,7 @@
 }
 
 .QTEProgressBar[value]::-webkit-progress-bar {
-  background-color: #303a59
+  background-color: #2e3a66
 }
 
 .QTEProgressBar[value]::-webkit-progress-value {
@@ -1983,7 +1983,7 @@
 }
 
 .QTETimedClickProgressTrack {
-  stroke: rgba(34, 40, 59, .6)
+  stroke: rgba(29, 37, 64, .6)
 }
 
 .QTETimedClickProgressArc {
@@ -2078,8 +2078,8 @@
 
 .QTEGravityBarProgress {
   appearance: none;
-  background-color: #303a59;
-  border: .15rem solid #303a59;
+  background-color: #2e3a66;
+  border: .15rem solid #2e3a66;
   border-radius: 0;
   box-sizing: border-box;
   height: 1rem;
@@ -2087,7 +2087,7 @@
 }
 
 .QTEGravityBarProgress[value]::-webkit-progress-bar {
-  background-color: #303a59;
+  background-color: #2e3a66;
   border-radius: 0
 }
 
@@ -2103,8 +2103,8 @@
 }
 
 .QTEGravityBarTrack {
-  background-color: #303a59;
-  border: .25rem solid rgba(34, 40, 59, .6);
+  background-color: #2e3a66;
+  border: .25rem solid rgba(29, 37, 64, .6);
   border-radius: 0;
   box-sizing: border-box;
   height: 3rem;
@@ -2125,7 +2125,7 @@
 }
 
 .QTEGravityBarCatchZone.catching {
-  background-color: rgba(54, 231, 133, .7)
+  background-color: rgba(74, 217, 138, .7)
 }
 
 .QTEGravityBarMover {
@@ -2158,8 +2158,8 @@
 }
 
 .QTEPrecisionBarTrack {
-  background-color: #303a59;
-  border: .25rem solid #303a59;
+  background-color: #2e3a66;
+  border: .25rem solid #2e3a66;
   border-radius: 0;
   box-sizing: border-box;
   height: 3rem;
@@ -2255,7 +2255,7 @@
 }
 
 .QTERhythmClickOuterCircle--miss {
-  stroke: #e34f4f
+  stroke: #e94646
 }
 
 .QTERhythmClickCenterContent {
@@ -2303,11 +2303,11 @@
 }
 
 .QTERhythmClickDot--miss {
-  background-color: #e34f4f
+  background-color: #e94646
 }
 
 .QTERhythmClickDot--pendingMiss {
-  background-color: #ba7878;
+  background-color: #c06f6f;
   opacity: .35
 }
 
@@ -2816,7 +2816,7 @@
 }
 
 .DocsPlayground .DocsPlaygroundError {
-  color: #ff8a80;
+  color: #f39898;
   font-size: calc(var(--docs-unit)*.85);
   margin: 0
 }
@@ -3098,7 +3098,7 @@
 
 .DocsTextEditorPreview {
   align-items: center;
-  background: linear-gradient(rgba(26, 31, 46, .55), rgba(26, 31, 46, .55)), repeating-linear-gradient(45deg, #303a59 0 12px, #26345d 12px 24px);
+  background: linear-gradient(rgba(23, 29, 51, .55), rgba(23, 29, 51, .55)), repeating-linear-gradient(45deg, #2e3a66 0 12px, #28335a 12px 24px);
   color: #fff;
   display: flex;
   flex-wrap: wrap;
@@ -3239,7 +3239,7 @@
 }
 
 .DocsTextPartPreview {
-  background: linear-gradient(rgba(26, 31, 46, .55), rgba(26, 31, 46, .55)), repeating-linear-gradient(45deg, #303a59 0 12px, #26345d 12px 24px);
+  background: linear-gradient(rgba(23, 29, 51, .55), rgba(23, 29, 51, .55)), repeating-linear-gradient(45deg, #2e3a66 0 12px, #28335a 12px 24px);
   color: #fff;
   flex-shrink: 1;
   font-size: calc(var(--docs-unit)*.85);
@@ -3429,7 +3429,7 @@
   align-items: flex-start;
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
-  background: rgba(26, 31, 46, .6);
+  background: rgba(23, 29, 51, .6);
   display: flex;
   inset: 0;
   justify-content: center;
@@ -3473,7 +3473,7 @@
 
 .DocsTextDialogPreview {
   align-items: center;
-  background: linear-gradient(rgba(26, 31, 46, .55), rgba(26, 31, 46, .55)), repeating-linear-gradient(45deg, #303a59 0 12px, #26345d 12px 24px);
+  background: linear-gradient(rgba(23, 29, 51, .55), rgba(23, 29, 51, .55)), repeating-linear-gradient(45deg, #2e3a66 0 12px, #28335a 12px 24px);
   color: #fff;
   display: flex;
   flex-shrink: 0;
@@ -3562,7 +3562,7 @@
 }
 
 .DocsTextFieldError {
-  color: #ff8a80;
+  color: #f39898;
   font-size: calc(var(--docs-unit)*.8)
 }
 
@@ -3862,20 +3862,20 @@
 
 @media(hover:hover) {
   .DocsTextRemoveButton:hover {
-    border-color: #e34f4f;
-    color: #ff8a80
+    border-color: #e94646;
+    color: #f39898
   }
 }
 
 .DocsTextRemoveButton.pad-focused {
-  border-color: #e34f4f;
-  color: #ff8a80
+  border-color: #e94646;
+  color: #f39898
 }
 
 @media(hover:none) {
   .DocsTextRemoveButton:active {
-    border-color: #e34f4f;
-    color: #ff8a80
+    border-color: #e94646;
+    color: #f39898
   }
 }
 
@@ -3940,7 +3940,7 @@
 
 .DocsVoicePlayground .DocsVoiceStage {
   align-items: center;
-  background: linear-gradient(rgba(26, 31, 46, .55), rgba(26, 31, 46, .55)), repeating-linear-gradient(45deg, #303a59 0 12px, #26345d 12px 24px);
+  background: linear-gradient(rgba(23, 29, 51, .55), rgba(23, 29, 51, .55)), repeating-linear-gradient(45deg, #2e3a66 0 12px, #28335a 12px 24px);
   border: 1px solid var(--docs-border);
   color: #fff;
   display: flex;
@@ -4083,16 +4083,16 @@
 }
 
 .DocsVoicePlayground .DocsVoiceToggle {
+  --checkbox-colour: var(--docs-accent);
+  --switch-track: var(--docs-surface);
+  --switch-edge: var(--docs-border-strong);
+  --switch-knob: var(--docs-text-faint);
+  --switch-knob-on: var(--docs-on-accent);
   align-items: center;
   display: flex;
   font-size: calc(var(--docs-unit)*.8);
   font-weight: 650;
   gap: calc(var(--docs-unit)*.45)
-}
-
-.DocsVoicePlayground .DocsVoiceToggle input {
-  accent-color: var(--docs-accent);
-  margin: 0
 }
 
 .DocsVoicePlayground .DocsCodeBlock {
@@ -4137,8 +4137,8 @@
 }
 
 .Dialogue {
-  background: rgba(38, 52, 93, .85);
-  color: #f2f2f2;
+  background: rgba(40, 51, 90, .85);
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .4em;
@@ -4225,7 +4225,7 @@
   animation: DocsSearchFadeIn .12s ease-out;
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
-  background: rgba(26, 31, 46, .6);
+  background: rgba(23, 29, 51, .6);
   display: flex;
   inset: 0;
   justify-content: center;

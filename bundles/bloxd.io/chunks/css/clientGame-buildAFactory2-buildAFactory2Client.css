@@ -9,8 +9,8 @@
 }
 
 .Baf2Panel {
-  background: #22283b;
-  border: 1px solid #0f0f0f;
+  background: #1d2540;
+  border: 1px solid #101010;
   border-radius: 0;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   color: #fff;
@@ -43,8 +43,8 @@
 
 .Baf2PanelHeader {
   align-items: center;
-  background: #303a59;
-  border-bottom: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border-bottom: 1px solid #101010;
   display: flex;
   gap: 1rem;
   justify-content: space-between;
@@ -58,6 +58,11 @@
 
 .Baf2PanelHeader p {
   margin-top: .25rem
+}
+
+.Baf2PanelHeader .ExitButton {
+  font-size: max(2rem, 16px);
+  margin: -.8rem -.8rem -.8rem 0
 }
 
 .Baf2PanelIcon {
@@ -94,12 +99,6 @@
 
   .Baf2Panel .Baf2PanelHeader h2 {
     font-size: max(1.6rem, 14px)
-  }
-
-  .Baf2Panel .Baf2PanelHeader .ExitButton .NewButton:before {
-    content: "";
-    inset: -6px;
-    position: absolute
   }
 }
 
@@ -226,7 +225,7 @@
 }
 
 .Baf2PowerDetails .Baf2PowerRow .Baf2PowerRowNote {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .8rem;
   white-space: normal
 }
@@ -242,7 +241,7 @@
 }
 
 .Baf2PowerDetails .Baf2PowerEmpty {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem
 }
 
@@ -341,22 +340,22 @@
 
 .Baf2RecipeList .Baf2FarmDrop.Voided .Baf2FarmRate,
 .Baf2RecipeList .Baf2FarmDrop.Voided .Baf2RecipeName {
-  color: #a4a4a4
+  color: #adadad
 }
 
 .Baf2RecipeList .Baf2FarmWarning {
-  color: #fcd373
+  color: #ffd572
 }
 
 .Baf2RecipeList .Baf2FarmRate {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .8rem
 }
 
 .Baf2RecipeList .Baf2FarmToggle {
   background-color: #3c4b68;
   border: none;
-  color: #f2f2f2;
+  color: #f6f6f6;
   cursor: pointer;
   font: inherit;
   font-size: .85rem;
@@ -581,7 +580,7 @@
 }
 
 .Baf2WaterPanel .Baf2WaterRow .Baf2WaterRowNote {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .8rem
 }
 
@@ -599,7 +598,7 @@
 }
 
 .Baf2WaterPanel .Baf2WaterEmpty {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem
 }
 
@@ -652,16 +651,6 @@
     inset: -11px -2px;
     position: absolute;
     z-index: 1
-  }
-
-  .Baf2WaterPanel .Baf2PanelHeader .ExitButton .NewButton {
-    overflow: visible
-  }
-
-  .Baf2WaterPanel .Baf2PanelHeader .ExitButton .NewButton:before {
-    content: "";
-    inset: -13px;
-    position: absolute
   }
 }
 
@@ -731,7 +720,7 @@
 }
 
 .Baf2MachinePane .Baf2UpgradeSocket .Baf2UpgradeNext.Locked {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2MachinePane .Baf2UpgradeSocket.Locked {
@@ -739,7 +728,7 @@
 }
 
 .Baf2MachinePane .Baf2UpgradeSocket.Locked .Baf2UpgradeCaption {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2MachinePane .Baf2UpgradeSocket.Fitted .Baf2UpgradeSlot {
@@ -906,12 +895,12 @@
 }
 
 .Baf2MachinePane .Baf2MachineLabel {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: 1rem
 }
 
 .Baf2MachinePane .Baf2MachineDugNote {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem;
   max-width: 16rem
 }
@@ -947,7 +936,7 @@
 }
 
 .Baf2MachinePane.Baf2BenchPane .Baf2BenchTeachTip {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem;
   white-space: normal
 }
@@ -1010,7 +999,7 @@
 }
 
 .Baf2MachinePane.Baf2BenchPane .Baf2BenchTip {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem;
   max-width: 20rem;
   text-align: center
@@ -1308,7 +1297,7 @@
 .Baf2RecipeList .Baf2RecipeAmount,
 .Baf2RecipeList .Baf2RecipeMore,
 .Baf2RecipeList .Baf2RecipeOr {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .8rem
 }
 
@@ -1324,14 +1313,14 @@
 }
 
 .Baf2RecipeList .Baf2RecipeAlts {
-  color: #f2f2f2;
+  color: #f6f6f6;
   flex-basis: 100%;
   font-size: max(.8rem, 10px);
   order: 1
 }
 
 .Baf2RecipeList .Baf2RecipeArrow {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2RecipeList .Baf2RecipeName {
@@ -1403,205 +1392,222 @@
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneBurnerDrill {
   --InventoryItemColor: #82603f;
-  background-color: #634427;
-  border: 1rem solid #3a2716
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #3a2716;
+  background-color: #634427
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneBurnerDrill {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneElectricDrill {
   --InventoryItemColor: #477380;
-  background-color: #2b525d;
-  border: 1rem solid #183139
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #183139;
+  background-color: #2b525d
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneElectricDrill {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneCrusher {
   --InventoryItemColor: #6c6a66;
-  background-color: #4a4845;
-  border: 1rem solid #2b2a28
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #2b2a28;
+  background-color: #4a4845
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneCrusher {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneSmelter {
   --InventoryItemColor: #9c4f42;
-  background-color: #7c3328;
-  border: 1rem solid #451a14
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #451a14;
+  background-color: #7c3328
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneSmelter {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneAlloyKiln {
   --InventoryItemColor: #6a6484;
-  background-color: #4b4660;
-  border: 1rem solid #2a2638
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #2a2638;
+  background-color: #4b4660
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneAlloyKiln {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneGenerator {
   --InventoryItemColor: #7d6830;
-  background-color: #5a4816;
-  border: 1rem solid #33290b
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #33290b;
+  background-color: #5a4816
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneGenerator {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PanePress {
   --InventoryItemColor: #4d6c99;
-  background-color: #34507a;
-  border: 1rem solid #1d2e47
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #1d2e47;
+  background-color: #34507a
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PanePress {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneWireMill {
   --InventoryItemColor: #92613a;
-  background-color: #6e421d;
-  border: 1rem solid #3e240f
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #3e240f;
+  background-color: #6e421d
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneWireMill {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneAssembler {
   --InventoryItemColor: #4b7656;
-  background-color: #30553a;
-  border: 1rem solid #1a3221
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #1a3221;
+  background-color: #30553a
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneAssembler {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneTreeCutter {
   --InventoryItemColor: #6b773c;
-  background-color: #4f5a24;
-  border: 1rem solid #2c3413
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #2c3413;
+  background-color: #4f5a24
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneTreeCutter {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneVoltEngine {
   --InventoryItemColor: #58488e;
-  background-color: #3d2f6b;
-  border: 1rem solid #221a3d
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #221a3d;
+  background-color: #3d2f6b
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneVoltEngine {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneDeepDrill {
   --InventoryItemColor: #4f4880;
-  background-color: #36305e;
-  border: 1rem solid #1e1a36
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #1e1a36;
+  background-color: #36305e
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneDeepDrill {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneShatterMill {
   --InventoryItemColor: #675a85;
-  background-color: #4a3f63;
-  border: 1rem solid #29233a
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #29233a;
+  background-color: #4a3f63
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneShatterMill {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneSkyTap {
   --InventoryItemColor: #3d6f8c;
-  background-color: #24506a;
-  border: 1rem solid #132d3d
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #132d3d;
+  background-color: #24506a
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneSkyTap {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneCrystalVat {
   --InventoryItemColor: #7a4890;
-  background-color: #5a2f6b;
-  border: 1rem solid #331a3d
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #331a3d;
+  background-color: #5a2f6b
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneCrystalVat {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneRecycler {
   --InventoryItemColor: #4d7243;
-  background-color: #33522c;
-  border: 1rem solid #1c3018
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #1c3018;
+  background-color: #33522c
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneRecycler {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneCropHarvester {
   --InventoryItemColor: #73694a;
-  background-color: #534a2f;
-  border: 1rem solid #2f2a1a
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #2f2a1a;
+  background-color: #534a2f
 }
 
 @media(max-height:420px), (max-width:650px) {
   .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.Baf2Pane.Baf2PaneCropHarvester {
-    border-width: .5rem
+    --boxEdgeWidth: 0.5rem
   }
 }
 
@@ -1643,7 +1649,7 @@
 }
 
 .Baf2ColliderPanel .Soft {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-weight: 400
 }
 
@@ -1660,7 +1666,7 @@
 
 .Baf2ColliderPanel .Baf2ColRate {
   align-items: baseline;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-wrap: wrap;
   font-size: .95rem;
@@ -1721,12 +1727,12 @@
 }
 
 .Baf2ColliderPanel .Baf2ColState.Off {
-  border-left-color: #a4a4a4;
-  color: #cfcfcf
+  border-left-color: #adadad;
+  color: #d2d2d2
 }
 
 .Baf2ColliderPanel .Baf2ColStateFix {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .9rem;
   margin-top: -.4rem;
   padding: 0 .6rem .45rem calc(.6rem + 3px)
@@ -1775,7 +1781,7 @@
 }
 
 .Baf2ColliderPanel .Baf2ColTileName {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem;
   line-height: 1.15;
   min-width: 0
@@ -1786,7 +1792,7 @@
 }
 
 .Baf2ColliderPanel .Baf2ColTileSoft {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8rem
 }
 
@@ -1796,7 +1802,7 @@
   background-color: rgba(0, 0, 0, .35);
   background-image: linear-gradient(hsla(0, 0%, 100%, .05) 1px, transparent 0), linear-gradient(90deg, hsla(0, 0%, 100%, .05) 1px, transparent 0);
   background-size: 14.2857142857% 14.2857142857%;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   flex-shrink: 0;
   position: relative;
   width: max(min(13rem, 28dvh), 110px)
@@ -1874,7 +1880,7 @@
 }
 
 .Baf2ColliderPanel .Baf2ColSlots li span {
-  color: #fcd373
+  color: #ffce5b
 }
 
 .Baf2ColliderPanel .Baf2ColSlots li.firing {
@@ -1895,7 +1901,7 @@
 
 .Baf2ColliderPanel .Baf2ColSlots li.closed b,
 .Baf2ColliderPanel .Baf2ColSlots li.empty b {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .Baf2ColliderPanel .Baf2ColLadder {
@@ -1913,8 +1919,8 @@
 
 .Baf2ColliderPanel .Baf2ColLadder li {
   background: rgba(0, 0, 0, .25);
-  border: 1px solid #0f0f0f;
-  color: #f2f2f2;
+  border: 1px solid #101010;
+  color: #f6f6f6;
   font-size: .8rem;
   padding: .15rem .2rem;
   text-align: center;
@@ -1928,7 +1934,7 @@
 }
 
 .Baf2ColliderPanel .Baf2ColLadderHead {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .8rem
 }
 
@@ -1948,7 +1954,7 @@
 
 .Baf2ColliderPanel .Baf2ColHold .Baf2ColHoldKnob {
   background: rgba(0, 0, 0, .5);
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   box-sizing: border-box;
   flex-shrink: 0;
   height: 24px;
@@ -1958,7 +1964,7 @@
 }
 
 .Baf2ColliderPanel .Baf2ColHold .Baf2ColHoldKnob:after {
-  background: #cfcfcf;
+  background: #d2d2d2;
   content: "";
   height: 18px;
   left: 2px;
@@ -1978,7 +1984,7 @@
 }
 
 .Baf2ColliderPanel .Baf2ColHold .Baf2ColHoldText {
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   font-size: .85rem
@@ -2105,18 +2111,6 @@
   }
 }
 
-@media(pointer:coarse) {
-  .Baf2ColliderPanel .Baf2PanelHeader .ExitButton .NewButton {
-    overflow: visible
-  }
-
-  .Baf2ColliderPanel .Baf2PanelHeader .ExitButton .NewButton:before {
-    content: "";
-    inset: -13px;
-    position: absolute
-  }
-}
-
 .Baf2IslandsOverlay.GameBackgroundScreen {
   align-items: flex-start;
   padding-top: 5dvh
@@ -2157,7 +2151,7 @@
 
 .Baf2IslandCard {
   background: rgba(0, 0, 0, .2);
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   display: flex;
   flex-direction: column;
   gap: .35rem;
@@ -2193,7 +2187,7 @@
 
 .Baf2IslandBadge {
   background: #ffb914;
-  color: #22283b;
+  color: #1d2540;
   font-size: max(.75rem, 10px);
   font-weight: 700;
   padding: .1rem .5rem;
@@ -2210,7 +2204,7 @@
 .Baf2IslandTier .Baf2IslandTierPip {
   align-items: center;
   background: #f2c94c;
-  color: #22283b;
+  color: #1d2540;
   display: flex;
   flex-shrink: 0;
   font-size: max(.8rem, 10px);
@@ -2234,7 +2228,7 @@
 }
 
 .Baf2IslandsNote {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: max(.85rem, 10px);
   margin-bottom: .8rem;
   text-align: center
@@ -2246,7 +2240,7 @@
 }
 
 .Baf2IslandStats {
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-wrap: wrap;
   font-size: max(.85rem, 10px);
@@ -2306,8 +2300,8 @@
 }
 
 .Baf2IslandInput {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   box-sizing: border-box;
   color: #fff;
   font: inherit;
@@ -2322,17 +2316,17 @@
 }
 
 .Baf2IslandFormNote.Quiet {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2IslandBadge.Shared {
   background: #5fd38d;
-  color: #22283b
+  color: #1d2540
 }
 
 .Baf2IslandMembers,
 .Baf2IslandSharedBy {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: max(.85rem, 10px);
   overflow-wrap: anywhere
 }
@@ -2401,7 +2395,7 @@
 }
 
 .Baf2IslandPerson .Baf2IslandPersonTag {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: max(.75rem, 10px);
   white-space: nowrap
 }
@@ -2585,12 +2579,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestBook .Baf2QuestChecklist .Baf2QuestStep.Folded,
 .Baf2QuestTracker .Baf2QuestChecklist .Baf2QuestStep.Folded {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .Baf2QuestBook .Baf2QuestChecklist .Baf2QuestStep.Away,
 .Baf2QuestTracker .Baf2QuestChecklist .Baf2QuestStep.Away {
-  color: #cfcfcf;
+  color: #d2d2d2;
   opacity: .45
 }
 
@@ -2652,7 +2646,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestBook .Baf2QuestStepNote,
 .Baf2QuestTracker .Baf2QuestStepNote {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85em
 }
 
@@ -2669,7 +2663,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   align-items: center;
   background: rgba(0, 0, 0, .35);
   box-shadow: inset 0 0 0 1px hsla(0, 0%, 100%, .14);
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: inline-flex;
   gap: .3rem;
   padding: .15rem .45rem .15rem .2rem
@@ -2702,8 +2696,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestBook .Baf2QuestStepBar .Baf2QuestProgressBar,
 .Baf2QuestTracker .Baf2QuestStepBar .Baf2QuestProgressBar {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   flex: 1 1;
   height: .5rem;
   overflow: hidden;
@@ -2720,7 +2714,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestBook .Baf2QuestStepBar .Baf2QuestStepBarLabel,
 .Baf2QuestTracker .Baf2QuestStepBar .Baf2QuestStepBarLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex-shrink: 0;
   font-size: .8em
 }
@@ -2826,7 +2820,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2BookChapters button.Current {
   background: #f2c94c;
-  color: #22283b
+  color: #1d2540
 }
 
 .Baf2BookChapters button.Selected {
@@ -2850,7 +2844,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2BookEmpty {
-  color: #f2f2f2;
+  color: #f6f6f6;
   margin-bottom: .6rem
 }
 
@@ -2869,15 +2863,15 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2BookChapterHead .Baf2BookProgress {
   align-items: center;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: inline-flex;
   font-size: .85rem;
   gap: .4rem
 }
 
 .Baf2BookChapterHead .Baf2BookProgressBar {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   height: .4rem;
   overflow: hidden;
   width: 6rem
@@ -2891,15 +2885,15 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2BookChapterHead .Baf2QuestCore {
   align-items: center;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: inline-flex;
   font-size: .85rem;
   gap: .3rem
 }
 
 .Baf2BookChapterHead .Baf2QuestCore .Baf2QuestCoreBar {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   height: .4rem;
   overflow: hidden;
   width: 4rem
@@ -2946,7 +2940,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2BookQuest.Upcoming .Baf2BookMark,
 .Baf2BookQuest.Upcoming .Baf2BookTitle {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2BookQuest.Current {
@@ -2968,7 +2962,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2BookEyebrow {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .75rem;
   letter-spacing: .06em;
   text-transform: uppercase
@@ -2980,7 +2974,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2BookGoal {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem
 }
 
@@ -2993,7 +2987,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2BookSide {
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   display: flex;
   flex-direction: column;
   gap: .15rem;
@@ -3006,7 +3000,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2BookSubhead {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem;
   margin: .9rem 0 .35rem
 }
@@ -3134,7 +3128,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2CoreLadder button.Current {
   background: #f2c94c;
-  color: #22283b
+  color: #1d2540
 }
 
 .Baf2CoreLadder button.Selected {
@@ -3154,7 +3148,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreLadder .Baf2CoreLadderLabel {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .75rem;
   letter-spacing: .04em;
   text-transform: uppercase
@@ -3220,7 +3214,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreGains .Baf2CoreStats span {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .8rem
 }
 
@@ -3231,7 +3225,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreGains .Baf2CoreGainLabel {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem;
   margin-bottom: .25rem
 }
@@ -3260,7 +3254,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreGains .Baf2CoreRecipes .Baf2CoreRecipeName {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem;
   margin-top: .3rem;
   min-height: 1.2em
@@ -3332,7 +3326,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreBank .Baf2CoreBankSummary .Baf2CoreBankIcons>span.Paused {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2CoreBank .Baf2CoreBankSummary .Baf2CoreBankIcons>span.Paused .Baf2PanelIcon {
@@ -3369,7 +3363,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreBank .Baf2CoreBankPausedTag {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-style: normal
 }
 
@@ -3382,7 +3376,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2CoreBank .Baf2CoreBankButton {
   background: #f2c94c;
   border: none;
-  color: #22283b;
+  color: #1d2540;
   cursor: pointer;
   font: inherit;
   font-weight: 700;
@@ -3392,7 +3386,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2CoreBank .Baf2CoreBankButton.Secondary {
   background: rgba(0, 0, 0, .35);
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2CoreBank .Baf2CoreBankButton:disabled {
@@ -3489,7 +3483,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2CoreCharge .Baf2CoreChargeToggle {
   background: rgba(0, 0, 0, .35);
   border: none;
-  color: #f2f2f2;
+  color: #f6f6f6;
   cursor: pointer;
   font: inherit;
   font-size: .85rem;
@@ -3501,7 +3495,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2CoreCharge .Baf2CoreChargeToggle.Stopped {
   background: #b39dff;
-  color: #22283b
+  color: #1d2540
 }
 
 @media(max-height:420px), (max-width:650px) {
@@ -3574,7 +3568,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CorePanel .Baf2CoreBody {
-  background: linear-gradient(#22283b 30%, rgba(34, 40, 59, 0)) top/100% 2.5rem no-repeat local, linear-gradient(rgba(34, 40, 59, 0), #22283b 70%) bottom/100% 2.5rem no-repeat local, radial-gradient(farthest-side at 50% 0, rgba(0, 0, 0, .55), transparent) top/100% .9rem no-repeat scroll, radial-gradient(farthest-side at 50% 100%, rgba(0, 0, 0, .55), transparent) bottom/100% .9rem no-repeat scroll;
+  background: linear-gradient(#1d2540 30%, rgba(29, 37, 64, 0)) top/100% 2.5rem no-repeat local, linear-gradient(rgba(29, 37, 64, 0), #1d2540 70%) bottom/100% 2.5rem no-repeat local, radial-gradient(farthest-side at 50% 0, rgba(0, 0, 0, .55), transparent) top/100% .9rem no-repeat scroll, radial-gradient(farthest-side at 50% 100%, rgba(0, 0, 0, .55), transparent) bottom/100% .9rem no-repeat scroll;
   flex: 1 1 auto;
   min-height: 0;
   overflow-y: auto;
@@ -3592,7 +3586,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreLadderCaption {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .9rem;
   padding: .4rem 1.5rem 0;
   text-align: center
@@ -3603,7 +3597,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2CoreLadderCaption .Baf2CoreLockedHint:before {
-  color: #f2f2f2;
+  color: #f6f6f6;
   content: " · "
 }
 
@@ -3713,7 +3707,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2CoreNeeds .Baf2CoreDepositButton {
   background: #8fd3ff;
   border: none;
-  color: #22283b;
+  color: #1d2540;
   cursor: pointer;
   flex-shrink: 0;
   font: inherit;
@@ -3789,7 +3783,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2Panel .Baf2CoreHint {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem;
   margin-top: .9rem
 }
@@ -3808,7 +3802,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   }
 
   .Baf2Panel .Baf2CoreBody {
-    background: linear-gradient(#22283b 30%, rgba(34, 40, 59, 0)) top/100% 36px no-repeat local, linear-gradient(rgba(34, 40, 59, 0), #22283b 70%) bottom/100% 36px no-repeat local, radial-gradient(farthest-side at 50% 0, rgba(0, 0, 0, .9), transparent) top/100% 18px no-repeat scroll, radial-gradient(farthest-side at 50% 100%, rgba(0, 0, 0, .9), transparent) bottom/100% 18px no-repeat scroll;
+    background: linear-gradient(#1d2540 30%, rgba(29, 37, 64, 0)) top/100% 36px no-repeat local, linear-gradient(rgba(29, 37, 64, 0), #1d2540 70%) bottom/100% 36px no-repeat local, radial-gradient(farthest-side at 50% 0, rgba(0, 0, 0, .9), transparent) top/100% 18px no-repeat scroll, radial-gradient(farthest-side at 50% 100%, rgba(0, 0, 0, .9), transparent) bottom/100% 18px no-repeat scroll;
     gap: 10px;
     padding: 8px 10px 10px;
     scrollbar-color: hsla(0, 0%, 100%, .7) transparent;
@@ -3882,14 +3876,14 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2DropMap .Baf2DropRenew {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .85rem;
   padding: .4rem 1.5rem .6rem;
   text-align: center
 }
 
 .Baf2DropMap .Baf2DropSalvage {
-  background: #303a59;
+  background: #2e3a66;
   font-size: .95rem;
   margin: 0 1.5rem 1.2rem;
   padding: .6rem .9rem
@@ -4053,7 +4047,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2TermChips button {
   background: #3c4b68;
   border: none;
-  color: #f2f2f2;
+  color: #f6f6f6;
   cursor: pointer;
   flex-shrink: 0;
   font: inherit;
@@ -4084,8 +4078,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2TermSearch {
-  background: #303a59;
-  border: 1px solid #0f0f0f;
+  background: #2e3a66;
+  border: 1px solid #101010;
   padding: .2rem .6rem;
   width: 10rem
 }
@@ -4130,7 +4124,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2TermRecents>span {
-  color: #a4a4a4;
+  color: #adadad;
   flex-shrink: 0;
   font-size: .85rem
 }
@@ -4208,7 +4202,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2TermName {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: .75rem;
   max-width: 100%;
   overflow: hidden;
@@ -4217,7 +4211,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2TermEmpty {
-  color: #a4a4a4;
+  color: #adadad;
   grid-column: 1/-1;
   padding: 1rem;
   text-align: center
@@ -4225,7 +4219,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2TermActions {
   align-items: center;
-  border-top: 1px solid hsla(0, 0%, 95%, .1);
+  border-top: 1px solid hsla(0, 0%, 96%, .1);
   display: flex;
   gap: .5rem;
   padding-top: .5rem
@@ -4252,7 +4246,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2TermPicked small {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: .8rem;
   font-weight: 400
 }
@@ -4330,7 +4324,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .NxLane {
   background: #3c4b68;
-  border: 1px solid hsla(0, 0%, 95%, .1);
+  border: 1px solid hsla(0, 0%, 96%, .1);
   border-left-width: 3px;
   color: #fff;
   cursor: pointer;
@@ -4393,15 +4387,15 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxLane.Warn .NxLaneNote {
-  color: #fcd373
+  color: #ffd572
 }
 
 .NxLane.Danger {
-  border-color: #fc6464
+  border-color: #ee6f6f
 }
 
 .NxLane.Danger .NxLaneNote {
-  color: #ff8a80
+  color: #f39898
 }
 
 .NxLane .NxLaneFill.Fuel {
@@ -4430,7 +4424,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .NxLaneHead {
   align-items: center;
-  color: #a4a4a4;
+  color: #adadad;
   display: flex;
   font-size: max(.9rem, 10px);
   gap: .35rem;
@@ -4463,7 +4457,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxLaneNote {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: max(.85rem, 10px);
   overflow-wrap: anywhere
 }
@@ -4531,7 +4525,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxPipe.Short:before {
-  color: #fcd373;
+  color: #ffd572;
   content: "!";
   font-size: 10px;
   font-weight: 700;
@@ -4590,7 +4584,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxGaugeTrack {
-  background: #1a1f2e;
+  background: #171d33;
   overflow: visible;
   width: max(.9rem, 10px)
 }
@@ -4623,7 +4617,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxGaugeBand.Empty {
-  background: #1a1f2e
+  background: #171d33
 }
 
 .NxGaugeNow,
@@ -4664,7 +4658,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxGaugeTicks small {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: max(.75rem, 9px);
   left: 6px;
   line-height: 1;
@@ -4675,7 +4669,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .NxStatus {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: -webkit-box;
   font-size: max(.95rem, 10px);
   line-height: 1.3;
@@ -4685,11 +4679,11 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxStatus.bad {
-  color: #ff8a80
+  color: #f39898
 }
 
 .NxStatus.warn {
-  color: #fcd373
+  color: #ffd572
 }
 
 .NxStatus.ok {
@@ -4697,12 +4691,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .NxStatus.Explain {
-  color: #85baff
+  color: #82b3f5
 }
 
 .NxStatusWhy {
-  background: #85baff;
-  color: #22283b;
+  background: #82b3f5;
+  color: #1d2540;
   display: inline-block;
   margin-right: .35em;
   min-width: 1.2em;
@@ -4746,7 +4740,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxHeadActions .Baf2RxNotYet {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .Baf2RxApartWrap {
@@ -4769,11 +4763,11 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxSubtitle.warn {
-  color: #fcd373
+  color: #ffd572
 }
 
 .Baf2RxSubtitle.bad {
-  color: #ff8a80
+  color: #f39898
 }
 
 .Baf2RxSizeButton {
@@ -4809,7 +4803,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxHint {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: max(.85rem, 10px)
 }
 
@@ -4867,7 +4861,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2RxCore {
   background: #3c4b68;
-  border: 2px solid hsla(0, 0%, 95%, .1);
+  border: 2px solid hsla(0, 0%, 96%, .1);
   color: #fff;
   display: flex;
   flex-direction: column;
@@ -4923,7 +4917,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxMapGrid {
-  background: #1a1f2e;
+  background: #171d33;
   cursor: pointer;
   display: block;
   height: max(10rem, 80px);
@@ -4939,12 +4933,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxMapAir {
-  fill: #838383
+  fill: #949494
 }
 
 .Baf2RxLayers {
   align-items: center;
-  color: #a4a4a4;
+  color: #adadad;
   display: flex;
   font-size: max(.8rem, 9px);
   gap: 2px;
@@ -4963,7 +4957,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxLayers button:disabled {
-  color: #838383;
+  color: #949494;
   cursor: default
 }
 
@@ -4990,21 +4984,21 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxSettle {
-  color: #f2f2f2
+  color: #f6f6f6
 }
 
 .Baf2RxDamage,
 .Baf2RxSettle.Bad {
-  color: #ff8a80
+  color: #f39898
 }
 
 .Baf2RxDamage.healing,
 .Baf2RxDamage.holding {
-  color: #fcd373
+  color: #ffd572
 }
 
 .Baf2RxDamage i {
-  background: #1a1f2e;
+  background: #171d33;
   display: block;
   height: 3px;
   margin-top: 2px
@@ -5037,7 +5031,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2RxPerPellet {
   background: none;
   border: 0;
-  color: #f2f2f2;
+  color: #f6f6f6;
   cursor: pointer;
   font: inherit;
   font-size: max(.75rem, 9px);
@@ -5063,12 +5057,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxMostBar small {
-  color: #a4a4a4;
+  color: #adadad;
   font-size: max(.75rem, 9px)
 }
 
 .Baf2RxMostBar i {
-  background: #1a1f2e;
+  background: #171d33;
   display: block;
   height: max(.5rem, 4px);
   overflow: hidden
@@ -5089,7 +5083,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxMostBar.Low small {
-  color: #fcd373;
+  color: #ffce5b;
   font-weight: 700
 }
 
@@ -5138,8 +5132,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxSwitch .Baf2RxKnob {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   height: max(1.4rem, 14px);
   position: relative;
   width: max(2.6rem, 26px)
@@ -5171,7 +5165,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2RxSwitch.Locked,
 .Baf2RxSwitch:disabled {
-  color: #838383;
+  color: #949494;
   cursor: default
 }
 
@@ -5197,7 +5191,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxPendingDot {
-  background: #cfcfcf;
+  background: #d2d2d2;
   display: inline-block;
   height: 6px;
   margin-left: 3px;
@@ -5255,7 +5249,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxChain {
-  color: #a4a4a4;
+  color: #adadad;
   flex-shrink: 0;
   font-size: max(.85rem, 10px);
   line-height: 1.3;
@@ -5266,7 +5260,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxChainWarn {
-  color: #fcd373
+  color: #ffd572
 }
 
 .Baf2RxSteppersWrap {
@@ -5282,8 +5276,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2RxStepper {
   align-items: center;
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   display: flex
 }
 
@@ -5316,7 +5310,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxStepper button:disabled {
-  color: #838383;
+  color: #949494;
   cursor: default
 }
 
@@ -5329,7 +5323,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxStepperValue small {
-  color: #a4a4a4;
+  color: #adadad;
   display: block;
   font-size: max(.75rem, 9px);
   font-weight: 400
@@ -5347,7 +5341,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxPartsSize {
-  color: #a4a4a4
+  color: #adadad
 }
 
 .Baf2RxChip {
@@ -5392,12 +5386,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxShopHave.Short {
-  color: #fcd373
+  color: #ffd572
 }
 
 .Baf2RxConfirm {
   background: #3c4b68;
-  border: 1px solid #0f0f0f;
+  border: 1px solid #101010;
   bottom: .8rem;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   display: flex;
@@ -5437,7 +5431,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2BatText small {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: max(.8rem, 10px)
 }
 
@@ -5547,19 +5541,9 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
     position: absolute
   }
 
-  .Baf2RxPanel .Baf2RxHeadActions .NewButton {
-    overflow: visible
-  }
-
   .Baf2RxPanel .Baf2RxHeadActions .NewButton:after {
     content: "";
     inset: -11px -2px;
-    position: absolute
-  }
-
-  .Baf2RxPanel .Baf2PanelHeader .ExitButton .NewButton:before {
-    content: "";
-    inset: -13px;
     position: absolute
   }
 }
@@ -5669,7 +5653,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestTracker .Baf2QuestDepth {
   font-feature-settings: "tnum";
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-variant-numeric: tabular-nums;
   font-weight: 800;
   margin-top: .15rem;
@@ -5681,7 +5665,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2QuestTracker .Baf2QuestChecklist .Baf2QuestStep.Baf2QuestAlso .Baf2QuestStepMark {
-  color: #cfcfcf
+  color: #d2d2d2
 }
 
 .Baf2QuestTracker .Baf2QuestChecklist .Baf2QuestStep.Baf2QuestAlso .Baf2QuestChips {
@@ -5689,7 +5673,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2QuestTracker .Baf2QuestChecklist .Baf2QuestStep.Baf2QuestAlso .Baf2QuestChipDepth {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: .85em;
   white-space: nowrap
 }
@@ -5738,8 +5722,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestTracker .Baf2QuestTrackerBody {
   align-items: stretch;
-  background: rgba(34, 40, 59, .94);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .94);
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
   display: flex;
@@ -5789,15 +5773,15 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestTracker .Baf2QuestTrackerBody .Baf2QuestCore {
   align-items: center;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: inline-flex;
   gap: .3rem;
   letter-spacing: 0
 }
 
 .Baf2QuestTracker .Baf2QuestTrackerBody .Baf2QuestCore .Baf2QuestCoreBar {
-  background: #1a1f2e;
-  border: 1px solid #0f0f0f;
+  background: #171d33;
+  border: 1px solid #101010;
   height: .35rem;
   overflow: hidden;
   width: 3rem
@@ -5812,9 +5796,9 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2QuestTracker .Baf2QuestTrackerBody .Baf2QuestToggle {
   align-items: center;
-  background: rgba(48, 58, 89, .95);
-  border: 1px solid #0f0f0f;
-  color: #f2f2f2;
+  background: rgba(46, 58, 102, .95);
+  border: 1px solid #101010;
+  color: #f6f6f6;
   cursor: pointer;
   display: flex;
   flex-shrink: 0;
@@ -5886,7 +5870,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2QuestTracker .Baf2QuestTrackerBody:not(.Baf2QuestSideCard) .Baf2QuestChecklist .Baf2QuestStep:not(.Current):not(.Done):not(.Folded):not(.Away):not(.Baf2QuestAlso) strong {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-weight: 400
 }
 
@@ -5900,7 +5884,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2QuestTracker .Baf2QuestTrackerBody:not(.Baf2QuestSideCard) .Baf2QuestChecklist .Baf2QuestStep.Done:not(.JustFinished) strong {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-weight: 400
 }
 
@@ -5924,7 +5908,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2QuestTracker .Baf2QuestTrackerBody .Baf2QuestPlace {
-  color: #f2f2f2;
+  color: #f6f6f6;
   letter-spacing: 0
 }
 
@@ -6007,11 +5991,11 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2Toast {
-  --baf2-toast-accent: #cfcfcf;
+  --baf2-toast-accent: #d2d2d2;
   align-items: center;
   animation: Baf2ToastIn .18s ease-out;
-  background: rgba(34, 40, 59, .9);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .9);
+  border: 1px solid #101010;
   border-left: .35rem solid var(--baf2-toast-accent);
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
@@ -6038,18 +6022,18 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2Toast.Warn {
-  --baf2-toast-accent: #fc6464;
+  --baf2-toast-accent: #ee6f6f;
   color: #ff9d87
 }
 
 .Baf2Toast.Gold {
   --baf2-toast-accent: #ffb914;
-  color: #fcd373
+  color: #ffce5b
 }
 
 .Baf2Toast.Celebrate {
   --baf2-toast-accent: #1dd06d;
-  background: linear-gradient(90deg, rgba(7, 148, 14, .55), rgba(34, 40, 59, .92) 60%);
+  background: linear-gradient(90deg, rgba(20, 146, 76, .55), rgba(29, 37, 64, .92) 60%);
   color: #2eeb82
 }
 
@@ -6175,7 +6159,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   align-items: center;
   animation: Baf2AreaBanner var(--baf2-area-ms) ease-out both;
   box-sizing: border-box;
-  color: #f2f2f2;
+  color: #f6f6f6;
   display: flex;
   flex-direction: column;
   gap: .15rem;
@@ -6192,7 +6176,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2AreaBanner[data-baf2-place=home] {
-  --baf2-area-accent: 252, 211, 115
+  --baf2-area-accent: 255, 206, 91
 }
 
 .Baf2AreaBanner[data-baf2-place=dustFlats] {
@@ -6200,11 +6184,11 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2AreaBanner[data-baf2-place=scorchedMesa] {
-  --baf2-area-accent: 252, 100, 100
+  --baf2-area-accent: 238, 111, 111
 }
 
 .Baf2AreaBanner[data-baf2-place=shatteredHighlands] {
-  --baf2-area-accent: 79, 148, 241
+  --baf2-area-accent: 88, 153, 241
 }
 
 .Baf2AreaBanner[data-baf2-place=ruinFields] {
@@ -6216,12 +6200,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2AreaBanner[data-baf2-place=survivorGrove] {
-  --baf2-area-accent: 54, 231, 133
+  --baf2-area-accent: 74, 217, 138
 }
 
 .Baf2AreaBanner .Baf2AreaBannerBand {
   animation: Baf2AreaBannerBandIn .45s cubic-bezier(.2, .7, .3, 1) both;
-  background: radial-gradient(ellipse 60% 120% at center, rgba(var(--baf2-area-accent), .22), transparent 70%), rgba(34, 40, 59, .78);
+  background: radial-gradient(ellipse 60% 120% at center, rgba(var(--baf2-area-accent), .22), transparent 70%), rgba(29, 37, 64, .78);
   inset: 0;
   mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
@@ -6252,7 +6236,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   font-size: clamp(.8rem, 1.7vmin, 1rem);
   font-weight: 800;
   letter-spacing: .3em;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
   text-transform: uppercase
 }
 
@@ -6263,7 +6247,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2AreaBanner .Baf2AreaBannerHeading .svg-inline--fa path:only-of-type,
 .Baf2AreaBanner .Baf2AreaBannerHeading.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -6273,7 +6257,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   font-size: clamp(2.5rem, 7.5vmin, 4rem);
   font-weight: 900;
   line-height: 1.1;
-  text-shadow: -2px -2px 0 #1a1f2e, -2px -1px 0 #1a1f2e, -2px 0 0 #1a1f2e, -2px 1px 0 #1a1f2e, -2px 2px 0 #1a1f2e, -1px -2px 0 #1a1f2e, -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, -1px 2px 0 #1a1f2e, 0 -2px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 0 2px 0 #1a1f2e, 1px -2px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e, 1px 2px 0 #1a1f2e, 2px -2px 0 #1a1f2e, 2px -1px 0 #1a1f2e, 2px 0 0 #1a1f2e, 2px 1px 0 #1a1f2e, 2px 2px 0 #1a1f2e
+  text-shadow: -2px -2px 0 #171d33, -2px -1px 0 #171d33, -2px 0 0 #171d33, -2px 1px 0 #171d33, -2px 2px 0 #171d33, -1px -2px 0 #171d33, -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, -1px 2px 0 #171d33, 0 -2px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 0 2px 0 #171d33, 1px -2px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33, 1px 2px 0 #171d33, 2px -2px 0 #171d33, 2px -1px 0 #171d33, 2px 0 0 #171d33, 2px 1px 0 #171d33, 2px 2px 0 #171d33
 }
 
 .Baf2AreaBanner .Baf2AreaBannerName .svg-inline--fa,
@@ -6283,7 +6267,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2AreaBanner .Baf2AreaBannerName .svg-inline--fa path:only-of-type,
 .Baf2AreaBanner .Baf2AreaBannerName.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 4px;
   stroke-linejoin: round
@@ -6296,7 +6280,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2AreaBanner .Baf2AreaBannerNote {
   font-size: clamp(1rem, 2.1vmin, 1.25rem);
   line-height: 1.25;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
   white-space: normal
 }
 
@@ -6307,7 +6291,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2AreaBanner .Baf2AreaBannerNote .svg-inline--fa path:only-of-type,
 .Baf2AreaBanner .Baf2AreaBannerNote.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -6319,7 +6303,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   font-weight: 800;
   line-height: 1.25;
   margin-top: .15rem;
-  text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
 }
 
 .Baf2AreaBanner .Baf2AreaBannerReset .svg-inline--fa,
@@ -6329,7 +6313,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2AreaBanner .Baf2AreaBannerReset .svg-inline--fa path:only-of-type,
 .Baf2AreaBanner .Baf2AreaBannerReset.svg-inline--fa path:only-of-type {
-  stroke: #1a1f2e;
+  stroke: #171d33;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
@@ -6444,7 +6428,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2JetArc .Baf2JetArcTrack {
-  stroke: rgba(34, 40, 59, .7)
+  stroke: rgba(29, 37, 64, .7)
 }
 
 .Baf2JetArc .Baf2JetArcFill {
@@ -6459,7 +6443,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2JetArc.Low .Baf2JetArcFill {
-  stroke: #fc6464;
+  stroke: #ee6f6f;
   animation: Baf2JetArcBlink .5s steps(2) infinite
 }
 
@@ -6474,7 +6458,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2JetArc .Baf2JetArcPct {
   left: 50%;
   position: absolute;
-  text-shadow: 1px 1px 0 #22283b, -1px 1px 0 #22283b, 1px -1px 0 #22283b, -1px -1px 0 #22283b
+  text-shadow: 1px 1px 0 #1d2540, -1px 1px 0 #1d2540, 1px -1px 0 #1d2540, -1px -1px 0 #1d2540
 }
 
 .Baf2JetArc .Baf2JetArcLine {
@@ -6491,8 +6475,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2GearPill {
-  background: rgba(34, 40, 59, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .85);
+  border: 1px solid #101010;
   border-left: .3rem solid #3fd2f2;
   box-sizing: border-box;
   color: #fff;
@@ -6504,8 +6488,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2GearPill.NoPower {
-  border-left-color: #fc6464;
-  color: #ff8a80
+  border-left-color: #ee6f6f;
+  color: #f39898
 }
 
 .Baf2IslandLabels {
@@ -6583,7 +6567,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .Baf2RxSiren {
   animation: Baf2RxSiren .8s steps(2) infinite;
-  background: #cc1414;
+  background: #d02c2c;
   color: #fff;
   font-size: max(1.2rem, 12px);
   font-weight: 700;
@@ -6599,7 +6583,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 @keyframes Baf2RxSiren {
   50% {
-    background: #800c0c
+    background: #741919
   }
 }
 
@@ -6618,7 +6602,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2RxCountdown.Docked {
-  background: #cc1414;
+  background: #d02c2c;
   border-radius: 0;
   font-size: max(1.5rem, 16px);
   inset: auto;
@@ -6648,12 +6632,12 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 .Baf2RxSiren.Baf2BombSiren {
   animation-name: Baf2BombSiren;
   background: #ffb914;
-  color: #0f0f0f
+  color: #101010
 }
 
 @keyframes Baf2BombSiren {
   50% {
-    background: #b6830e
+    background: #b3820e
   }
 }
 
@@ -6668,8 +6652,8 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2LookTarget {
-  background: rgba(34, 40, 59, .85);
-  border: 1px solid #0f0f0f;
+  background: rgba(29, 37, 64, .85);
+  border: 1px solid #101010;
   box-shadow: .2rem .25rem 0 rgba(0, 0, 0, .32);
   box-sizing: border-box;
   color: #fff;
@@ -6699,13 +6683,13 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 }
 
 .Baf2LookTarget .Baf2LookTargetDetail {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   margin-top: .1rem
 }
 
 .Baf2LookTarget .Baf2LookTargetDetail.Warning {
-  color: #ff8a80
+  color: #f39898
 }
 
 @media(max-height:420px), (max-width:650px) {
@@ -6844,20 +6828,23 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.InvenLeftSideMachineBench {
   --InventoryItemColor: #8ea2b4;
-  background-color: #56687a;
-  border: 1rem solid #2f3a45
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #2f3a45;
+  background-color: #56687a
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.InvenLeftSidePartsBench {
   --InventoryItemColor: #dd8a45;
-  background-color: #a4501f;
-  border: 1rem solid #5e2a12
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #5e2a12;
+  background-color: #a4501f
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.InvenLeftSideToolBench {
   --InventoryItemColor: #9a7bc6;
-  background-color: #65448f;
-  border: 1rem solid #35234f
+  --boxEdgeWidth: 1rem;
+  --boxEdgeColour: #35234f;
+  background-color: #65448f
 }
 
 .InventoryWrapper .Inventory .InvenBody .InvenLeftSide.InvenLeftSideMachineBench .SelectionReticle,
@@ -6957,7 +6944,7 @@ html.Baf2IslandsOverlayShown .RightElements:has(.UiRequestContainer) {
   @supports(height:1dvh) {
     html:not(.TouchHotbarKeysAbove) .EntireInventoryWrapper:has(.Baf2QuestsButton) .Inventory:has(>.InvenBody>.InvenLeftSideHandCrafting)>.InvenBody>.InvenBodyRight {
       --inven-landscape-room: calc(100dvh - var(--notchTop) - max(calc(6rem + min(3rem, var(--notchBottom))), var(--touch-hotbar-open-keys-reach, 0px) + 0.5rem) - 0px);
-      --inven-item-dim: clamp(1.5rem, min((var(--inven-landscape-room) - 10rem)/6, (var(--inven-landscape-room) - 4.5rem)/7, var(--inven-slot-width-cap, 4.4rem)) - 0.4rem, 4rem)
+      --inven-item-dim: clamp(1.5rem, min((var(--inven-landscape-room) - 10rem - 0.6rem)/6, (var(--inven-landscape-room) - 4.5rem - 0.6rem)/7, var(--inven-slot-width-cap, 4.4rem)) - 0.4rem, 4rem)
     }
   }
 }

@@ -1,433 +1,433 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  40724: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => Kf,
-      d: () => Of,
-      f: () => kf,
-      h: () => Xf
+  37310: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Ax,
+      f: () => Rx,
+      j: () => tx,
+      l: () => Zx
     });
-    var bf = If(1293),
-      ef = If.n(bf),
-      Lf = If(77),
-      nf = If(88),
-      Ef = If(1659),
-      af = If(1768),
-      df = If(1651),
-      sf = If(1460),
-      Df = If(1379),
-      zf = If(40728),
-      uf = If(1474);
+    var Kx = Hx(1311),
+      rx = Hx.n(Kx),
+      vx = Hx(76),
+      Bx = Hx(89),
+      ox = Hx(1676),
+      fx = Hx(1772),
+      cx = Hx(1670),
+      Tx = Hx(1497),
+      px = Hx(1391),
+      hx = Hx(37319),
+      Px = Hx(1482);
 
-    function Xf(ff) {
-      const [tf, If] = (0, Lf.useState)((() => (0, zf.m)(ff)));
-      return (0, Lf.useEffect)((() => (If((0, zf.m)(ff)), (0, zf.G)((() => {
-        If((0, zf.m)(ff))
-      })))), [ff]), tf
+    function Zx(xx) {
+      const [Ex, Hx] = (0, vx.useState)((() => (0, hx.l)(xx)));
+      return (0, vx.useEffect)((() => (Hx((0, hx.l)(xx)), (0, hx.D)((() => {
+        Hx((0, hx.l)(xx))
+      })))), [xx]), Ex
     }
 
-    function of(ff, tf) {
-      "function" === typeof ff ? ff(tf) : ff && (ff.current = tf)
+    function jx(xx, Ex) {
+      "function" === typeof xx ? xx(Ex) : xx && (xx.current = Ex)
     }
 
-    function Cf(ff) {
+    function Yx(xx) {
       let {
-        tutorial: tf,
-        step: If,
-        enabled: bf = !0
-      } = ff;
-      const ef = Xf(tf);
-      return bf && ef === If
+        tutorial: Ex,
+        step: Hx,
+        enabled: Kx = !0
+      } = xx;
+      const rx = Zx(Ex);
+      return Kx && rx === Hx
     }
 
-    function wf(ff, tf) {
-      const If = (0, zf.o)(ff),
-        bf = If.indexOf(tf);
-      return !If.slice(bf + 1).some((tf => (0, zf.w)(ff, tf)))
+    function Sx(xx, Ex) {
+      const Hx = (0, hx.o)(xx),
+        Kx = Hx.indexOf(Ex);
+      return !Hx.slice(Kx + 1).some((Ex => (0, hx.r)(xx, Ex)))
     }
 
-    function Uf(ff, tf, If, bf) {
+    function dx(xx, Ex, Hx, Kx) {
       let {
-        tutorial: ef,
-        step: Lf,
-        waitForClick: nf = !1,
-        onPrevious: Ef
-      } = ff;
-      const af = tf && (0, zf.v)(ef, Lf),
-        df = tf && !wf(ef, Lf),
-        Df = nf ? bf : If;
-      let uf = null;
-      af ? uf = () => {
-        null === Ef || void 0 === Ef || Ef(), (0, zf.r)(ef, Lf)
-      } : df && (uf = () => {
-        (0, zf.i)(ef)
-      }), (0, sf.r)("popup", null !== Df && void 0 !== Df ? Df : If, uf, tf && null !== Df, null, af ? void 0 : "controller:menusSkipTutorial")
+        tutorial: rx,
+        step: vx,
+        waitForClick: Bx = !1,
+        onPrevious: ox
+      } = xx;
+      const fx = Ex && (0, hx.q)(rx, vx),
+        cx = Ex && !Sx(rx, vx),
+        px = Bx ? Kx : Hx;
+      let Px = null;
+      fx ? Px = () => {
+        null === ox || void 0 === ox || ox(), (0, hx.p)(rx, vx)
+      } : cx && (Px = () => {
+        (0, hx.j)(rx)
+      }), (0, Tx.t)("popup", null !== px && void 0 !== px ? px : Hx, Px, Ex && null !== px, null, fx ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Jf(ff) {
+    function Gx(xx) {
       let {
-        tutorial: tf,
-        step: If,
-        text: bf,
-        waitForClick: ef = !1,
-        onPrevious: Lf
-      } = ff;
+        tutorial: Ex,
+        step: Hx,
+        text: Kx,
+        waitForClick: rx = !1,
+        onPrevious: vx
+      } = xx;
       const {
-        t: nf
-      } = (0, Df.B)(), Ef = wf(tf, If);
-      return (0, uf.jsxs)(uf.Fragment, {
-        children: [(0, uf.jsx)("div", {
+        t: Bx
+      } = (0, px.J)(), ox = Sx(Ex, Hx);
+      return (0, Px.jsxs)(Px.Fragment, {
+        children: [(0, Px.jsx)("div", {
           className: "TutorialStepText",
-          children: bf
-        }), (0, uf.jsxs)("div", {
+          children: Kx
+        }), (0, Px.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, zf.v)(tf, If) && (0, uf.jsx)(af.k, {
+          children: [(0, hx.q)(Ex, Hx) && (0, Px.jsx)(fx.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Lf || void 0 === Lf || Lf(), (0, zf.r)(tf, If)
+              null === vx || void 0 === vx || vx(), (0, hx.p)(Ex, Hx)
             },
-            children: nf("tutorial:back")
-          }), !ef && (0, uf.jsx)(af.i, {
+            children: Bx("tutorial:back")
+          }), !rx && (0, Px.jsx)(fx.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, zf.g)(If)
+              (0, hx.e)(Hx)
             },
             padDefaultFocus: !0,
-            children: nf(Ef ? "tutorial:done" : "tutorial:next")
-          }), !Ef && (0, uf.jsx)(af.k, {
+            children: Bx(ox ? "tutorial:done" : "tutorial:next")
+          }), !ox && (0, Px.jsx)(fx.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, zf.i)(tf)
+              (0, hx.j)(Ex)
             },
-            children: nf("tutorial:skip")
+            children: Bx("tutorial:skip")
           })]
         })]
       })
     }
-    const rf = 6;
+    const ux = 6;
 
-    function Tf(ff) {
+    function ax(xx) {
       let {
-        rect: tf,
-        margin: If
-      } = ff;
-      const bf = Math.max(0, tf.top - If),
-        ef = tf.bottom + If,
-        Lf = Math.max(0, tf.left - If),
-        nf = tf.right + If;
-      return (0, uf.jsxs)(uf.Fragment, {
-        children: [(0, uf.jsx)("div", {
+        rect: Ex,
+        margin: Hx
+      } = xx;
+      const Kx = Math.max(0, Ex.top - Hx),
+        rx = Ex.bottom + Hx,
+        vx = Math.max(0, Ex.left - Hx),
+        Bx = Ex.right + Hx;
+      return (0, Px.jsxs)(Px.Fragment, {
+        children: [(0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: bf
+            height: Kx
           }
-        }), (0, uf.jsx)("div", {
+        }), (0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: ef,
+            top: rx,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, uf.jsx)("div", {
+        }), (0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: bf,
+            top: Kx,
             left: 0,
-            width: Lf,
-            height: ef - bf
+            width: vx,
+            height: rx - Kx
           }
-        }), (0, uf.jsx)("div", {
+        }), (0, Px.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: bf,
-            left: nf,
+            top: Kx,
+            left: Bx,
             right: 0,
-            height: ef - bf
+            height: rx - Kx
           }
         })]
       })
     }
 
-    function Of(ff) {
+    function Rx(xx) {
       let {
-        target: tf,
-        placement: If,
-        boxRef: bf,
-        className: af,
-        spotlight: sf = !0,
-        spotlightMargin: Df = rf,
-        children: zf
-      } = ff;
+        target: Ex,
+        placement: Hx,
+        boxRef: Kx,
+        className: fx,
+        spotlight: Tx = !0,
+        spotlightMargin: px = ux,
+        children: hx
+      } = xx;
       const {
-        getArrowProps: Xf,
-        getTooltipProps: of,
-        setTooltipRef: Cf,
-        setTriggerRef: wf,
-        update: Uf
-      } = (0, Ef.d)({
-        placement: If,
+        getArrowProps: Zx,
+        getTooltipProps: jx,
+        setTooltipRef: Yx,
+        setTriggerRef: Sx,
+        update: dx
+      } = (0, ox.c)({
+        placement: Hx,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, Df]
+        offset: [0, px]
       });
-      (0, Lf.useLayoutEffect)((() => {
-        wf(tf)
-      }), [tf, wf]);
-      const Jf = function(ff, tf) {
-        const [If, bf] = (0, Lf.useState)(null);
-        return (0, Lf.useEffect)((() => {
-          if (!tf || !ff) return void bf(null);
-          let If = 0,
-            ef = null;
-          const Lf = () => {
-            const tf = ff.getBoundingClientRect();
-            ef && tf.left === ef.left && tf.top === ef.top && tf.width === ef.width && tf.height === ef.height || (ef = tf, bf(tf)), If = requestAnimationFrame(Lf)
+      (0, vx.useLayoutEffect)((() => {
+        Sx(Ex)
+      }), [Ex, Sx]);
+      const Gx = function(xx, Ex) {
+        const [Hx, Kx] = (0, vx.useState)(null);
+        return (0, vx.useEffect)((() => {
+          if (!Ex || !xx) return void Kx(null);
+          let Hx = 0,
+            rx = null;
+          const vx = () => {
+            const Ex = xx.getBoundingClientRect();
+            rx && Ex.left === rx.left && Ex.top === rx.top && Ex.width === rx.width && Ex.height === rx.height || (rx = Ex, Kx(Ex)), Hx = requestAnimationFrame(vx)
           };
-          return Lf(), () => {
-            cancelAnimationFrame(If)
+          return vx(), () => {
+            cancelAnimationFrame(Hx)
           }
-        }), [ff, tf]), If
-      }(tf, sf);
-      (0, Lf.useEffect)((() => {
-        null === Uf || void 0 === Uf || Uf()
-      }), [Jf, Uf]), (0, Lf.useEffect)((() => {
-        if (sf || !tf || !Uf) return;
-        const ff = new ResizeObserver((() => {
-          Uf()
+        }), [xx, Ex]), Hx
+      }(Ex, Tx);
+      (0, vx.useEffect)((() => {
+        null === dx || void 0 === dx || dx()
+      }), [Gx, dx]), (0, vx.useEffect)((() => {
+        if (Tx || !Ex || !dx) return;
+        const xx = new ResizeObserver((() => {
+          dx()
         }));
-        return ff.observe(tf), tf.parentElement && ff.observe(tf.parentElement), () => {
-          ff.disconnect()
+        return xx.observe(Ex), Ex.parentElement && xx.observe(Ex.parentElement), () => {
+          xx.disconnect()
         }
-      }), [tf, sf, Uf]), (0, Lf.useEffect)((() => {
-        sf && (null === tf || void 0 === tf || tf.scrollIntoView({
+      }), [Ex, Tx, dx]), (0, vx.useEffect)((() => {
+        Tx && (null === Ex || void 0 === Ex || Ex.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [tf, sf]);
-      const Of = (0, Lf.useCallback)((ff => {
-        Cf(ff), bf && (bf.current = ff)
-      }), [Cf, bf]);
-      return (0, nf.createPortal)((0, uf.jsxs)(uf.Fragment, {
-        children: [Jf && (0, uf.jsx)(Tf, {
-          rect: Jf,
-          margin: Df
-        }), (0, uf.jsxs)("div", {
-          ref: Of,
-          ...of({
-            className: ef()("tooltip-container SmallTextLight TutorialStep", af)
+      }), [Ex, Tx]);
+      const Rx = (0, vx.useCallback)((xx => {
+        Yx(xx), Kx && (Kx.current = xx)
+      }), [Yx, Kx]);
+      return (0, Bx.createPortal)((0, Px.jsxs)(Px.Fragment, {
+        children: [Gx && (0, Px.jsx)(ax, {
+          rect: Gx,
+          margin: px
+        }), (0, Px.jsxs)("div", {
+          ref: Rx,
+          ...jx({
+            className: rx()("tooltip-container SmallTextLight TutorialStep", fx)
           }),
-          children: [zf, (0, uf.jsx)("div", {
-            ...Xf({
+          children: [hx, (0, Px.jsx)("div", {
+            ...Zx({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, df.g)())
+      }), (0, cx.l)())
     }
-    const kf = (0, Lf.forwardRef)((function(ff, tf) {
+    const tx = (0, vx.forwardRef)((function(xx, Ex) {
       let {
-        placement: If = "right",
-        children: bf,
-        ...ef
-      } = ff;
-      const nf = Cf(ef),
-        Ef = (0, Lf.useRef)(null),
-        af = (0, Lf.useRef)(null);
-      Uf(ef, nf, Ef, af);
-      const [df, sf] = (0, Lf.useState)(null), Df = bf.ref, zf = (0, Lf.useCallback)((ff => {
-        af.current = ff, sf(ff), of(tf, ff), of(Df, ff)
-      }), [tf, Df]);
-      return (0, uf.jsxs)(uf.Fragment, {
-        children: [(0, Lf.cloneElement)(bf, {
-          ref: zf
-        }), nf && (0, uf.jsx)(Of, {
-          target: df,
-          placement: If,
-          boxRef: Ef,
-          children: (0, uf.jsx)(Jf, {
-            ...ef
+        placement: Hx = "right",
+        children: Kx,
+        ...rx
+      } = xx;
+      const Bx = Yx(rx),
+        ox = (0, vx.useRef)(null),
+        fx = (0, vx.useRef)(null);
+      dx(rx, Bx, ox, fx);
+      const [cx, Tx] = (0, vx.useState)(null), px = Kx.ref, hx = (0, vx.useCallback)((xx => {
+        fx.current = xx, Tx(xx), jx(Ex, xx), jx(px, xx)
+      }), [Ex, px]);
+      return (0, Px.jsxs)(Px.Fragment, {
+        children: [(0, vx.cloneElement)(Kx, {
+          ref: hx
+        }), Bx && (0, Px.jsx)(Rx, {
+          target: cx,
+          placement: Hx,
+          boxRef: ox,
+          children: (0, Px.jsx)(Gx, {
+            ...rx
           })
         })]
       })
     }));
 
-    function Kf(ff) {
-      const tf = Cf(ff),
-        If = (0, Lf.useRef)(null);
-      return Uf(ff, tf, If, null), tf ? (0, nf.createPortal)((0, uf.jsx)("div", {
+    function Ax(xx) {
+      const Ex = Yx(xx),
+        Hx = (0, vx.useRef)(null);
+      return dx(xx, Ex, Hx, null), Ex ? (0, Bx.createPortal)((0, Px.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, uf.jsx)("div", {
-          ref: If,
+        children: (0, Px.jsx)("div", {
+          ref: Hx,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, uf.jsx)(Jf, {
-            ...ff
+          children: (0, Px.jsx)(Gx, {
+            ...xx
           })
         })
-      }), (0, df.g)()) : null
+      }), (0, cx.l)()) : null
     }
   },
-  64636: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => Ef,
-      f: () => af,
-      h: () => nf,
-      k: () => df,
-      l: () => sf
+  64643: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => ox,
+      g: () => fx,
+      i: () => Bx,
+      j: () => cx,
+      l: () => Tx
     });
-    var bf = If(64640),
-      ef = If(64107);
-    const Lf = .35,
-      nf = {
+    var Kx = Hx(64645),
+      rx = Hx(64141);
+    const vx = .35,
+      Bx = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      Ef = {
+      ox = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      af = [.95, .2, .15];
-    class df {
+      fx = [.95, .2, .15];
+    class cx {
       constructor() {
         this.groups = []
       }
-      add(ff, tf, If, ef, Lf) {
-        let nf = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : bf.e;
-        for (const bf of this.groups)
-          if (zf(bf, ef, Lf)) return bf.cells.push(ff, tf, If), void bf.boxes.push(nf);
+      add(xx, Ex, Hx, rx, vx) {
+        let Bx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Kx.d;
+        for (const Kx of this.groups)
+          if (hx(Kx, rx, vx)) return Kx.cells.push(xx, Ex, Hx), void Kx.boxes.push(Bx);
         this.groups.push({
-          rgb: ef,
-          look: Lf,
-          cells: [ff, tf, If],
-          boxes: [nf]
+          rgb: rx,
+          look: vx,
+          cells: [xx, Ex, Hx],
+          boxes: [Bx]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class sf {
-      constructor(ff) {
-        this.api = ff, this.shown = []
+    class Tx {
+      constructor(xx) {
+        this.api = xx, this.shown = []
       }
-      show(ff) {
-        const tf = [];
-        for (const If of ff) {
-          const ff = this.shown.findIndex((ff => {
+      show(xx) {
+        const Ex = [];
+        for (const Hx of xx) {
+          const xx = this.shown.findIndex((xx => {
             let {
-              group: tf
-            } = ff;
-            return zf(tf, If.rgb, If.look) && uf(tf, If)
-          })); - 1 === ff ? tf.push(this.build(If)) : (tf.push(this.shown[ff]), this.shown.splice(ff, 1))
+              group: Ex
+            } = xx;
+            return hx(Ex, Hx.rgb, Hx.look) && Px(Ex, Hx)
+          })); - 1 === xx ? Ex.push(this.build(Hx)) : (Ex.push(this.shown[xx]), this.shown.splice(xx, 1))
         }
-        this.dispose(), this.shown = tf
+        this.dispose(), this.shown = Ex
       }
       dispose() {
         for (const {
-            meshes: ff
+            meshes: xx
           }
           of this.shown)
-          for (const tf of ff) this.api.disposeGameMesh(tf);
+          for (const Ex of xx) this.api.disposeGameMesh(Ex);
         this.shown = []
       }
-      build(ff) {
+      build(xx) {
         const {
-          rgb: tf,
-          look: If,
-          boxes: bf
-        } = ff, nf = [tf[0] + (1 - tf[0]) * Lf, tf[1] + (1 - tf[1]) * Lf, tf[2] + (1 - tf[2]) * Lf], Ef = [this.buildMesh(ff.cells, tf, If.alpha, ((ff, tf, ef, Lf) => {
-          Df(ff, tf, ef, bf[Lf], If.size, !1)
-        })), this.buildMesh(ff.cells, nf, If.alpha, ((ff, tf, ef, Lf) => {
-          Df(ff, tf, ef, bf[Lf], If.size, !0)
+          rgb: Ex,
+          look: Hx,
+          boxes: Kx
+        } = xx, Bx = [Ex[0] + (1 - Ex[0]) * vx, Ex[1] + (1 - Ex[1]) * vx, Ex[2] + (1 - Ex[2]) * vx], ox = [this.buildMesh(xx.cells, Ex, Hx.alpha, ((xx, Ex, rx, vx) => {
+          px(xx, Ex, rx, Kx[vx], Hx.size, !1)
+        })), this.buildMesh(xx.cells, Bx, Hx.alpha, ((xx, Ex, rx, vx) => {
+          px(xx, Ex, rx, Kx[vx], Hx.size, !0)
         }))];
-        return If.crossed && Ef.push(this.buildMesh(ff.cells, tf, .9, ((ff, tf, bf) => {
-          (0, ef.k)(ff, tf, bf, If.size + .01, .12)
+        return Hx.crossed && ox.push(this.buildMesh(xx.cells, Ex, .9, ((xx, Ex, Kx) => {
+          (0, rx.l)(xx, Ex, Kx, Hx.size + .01, .12)
         }))), {
-          group: ff,
-          meshes: Ef
+          group: xx,
+          meshes: ox
         }
       }
-      buildMesh(ff, tf, If, bf) {
-        const ef = [ff[0], ff[1], ff[2]],
-          Lf = [],
-          nf = [];
-        for (let Ef = 0; Ef < ff.length; Ef += 3) bf(Lf, nf, [ff[Ef] - ef[0] + .5, ff[Ef + 1] - ef[1] + .5, ff[Ef + 2] - ef[2] + .5], Ef / 3);
+      buildMesh(xx, Ex, Hx, Kx) {
+        const rx = [xx[0], xx[1], xx[2]],
+          vx = [],
+          Bx = [];
+        for (let ox = 0; ox < xx.length; ox += 3) Kx(vx, Bx, [xx[ox] - rx[0] + .5, xx[ox + 1] - rx[1] + .5, xx[ox + 2] - rx[2] + .5], ox / 3);
         return this.api.createGameMesh({
-          positions: Lf,
-          indices: nf
+          positions: vx,
+          indices: Bx
         }, {
-          rgb: [tf[0], tf[1], tf[2]],
-          alpha: If
-        }, ef)
+          rgb: [Ex[0], Ex[1], Ex[2]],
+          alpha: Hx
+        }, rx)
       }
     }
 
-    function Df(ff, tf, If, bf, Lf, nf) {
-      for (let Ef = 0; Ef < bf.length; Ef += 6) {
-        const af = [0, 0, 0],
-          df = [0, 0, 0];
-        for (let ff = 0; ff < 3; ff++) af[ff] = If[ff] + ((bf[Ef + ff] + bf[Ef + ff + 3]) / 2 - .5) * Lf, df[ff] = (bf[Ef + ff + 3] - bf[Ef + ff]) * Lf;
-        (0, ef.f)(ff, tf, af, df, nf)
+    function px(xx, Ex, Hx, Kx, vx, Bx) {
+      for (let ox = 0; ox < Kx.length; ox += 6) {
+        const fx = [0, 0, 0],
+          cx = [0, 0, 0];
+        for (let xx = 0; xx < 3; xx++) fx[xx] = Hx[xx] + ((Kx[ox + xx] + Kx[ox + xx + 3]) / 2 - .5) * vx, cx[xx] = (Kx[ox + xx + 3] - Kx[ox + xx]) * vx;
+        (0, rx.f)(xx, Ex, fx, cx, Bx)
       }
     }
 
-    function zf(ff, tf, If) {
-      return ff.rgb[0] === tf[0] && ff.rgb[1] === tf[1] && ff.rgb[2] === tf[2] && ff.look === If
+    function hx(xx, Ex, Hx) {
+      return xx.rgb[0] === Ex[0] && xx.rgb[1] === Ex[1] && xx.rgb[2] === Ex[2] && xx.look === Hx
     }
 
-    function uf(ff, tf) {
-      if (ff.cells.length !== tf.cells.length) return !1;
-      for (let If = 0; If < ff.cells.length; If++)
-        if (ff.cells[If] !== tf.cells[If]) return !1;
-      return ff.boxes.every(((ff, If) => ff === tf.boxes[If]))
+    function Px(xx, Ex) {
+      if (xx.cells.length !== Ex.cells.length) return !1;
+      for (let Hx = 0; Hx < xx.cells.length; Hx++)
+        if (xx.cells[Hx] !== Ex.cells[Hx]) return !1;
+      return xx.boxes.every(((xx, Hx) => xx === Ex.boxes[Hx]))
     }
   },
-  64646: (ff, tf, If) => {
-    If.r(tf), If.d(tf, {
-      default: () => Cb
+  64647: (xx, Ex, Hx) => {
+    Hx.r(Ex), Hx.d(Ex, {
+      default: () => ZK
     });
-    const bf = [0, 90, 180, 270],
-      ef = "plotsBlueprintRequest";
-    var Lf = If(77),
-      nf = If(3982),
-      Ef = If(22),
-      af = If(1761),
-      df = If(2387),
-      sf = If(1379),
-      Df = If(1293),
-      zf = If.n(Df),
-      uf = If(1975),
-      Xf = If(40920),
-      of = If(40495),
-      Cf = If(1686),
-      wf = If(2535),
-      Uf = If(2375),
-      Jf = If(5719),
-      rf = If(2142);
+    const Kx = [0, 90, 180, 270],
+      rx = "plotsBlueprintRequest";
+    var vx = Hx(76),
+      Bx = Hx(4058),
+      ox = Hx(25),
+      fx = Hx(1766),
+      cx = Hx(2407),
+      Tx = Hx(1391),
+      px = Hx(1311),
+      hx = Hx.n(px),
+      Px = Hx(1987),
+      Zx = Hx(41114),
+      jx = Hx(40687),
+      Yx = Hx(1700),
+      Sx = Hx(2557),
+      dx = Hx(2398),
+      Gx = Hx(5873),
+      ux = Hx(2185);
 
-    function Tf() {}
-    const Of = (0, Lf.createContext)({
+    function ax() {}
+    const Rx = (0, vx.createContext)({
       hint: null,
-      journalRef: Tf,
-      placementCardRef: Tf,
-      buildRef: Tf
+      journalRef: ax,
+      placementCardRef: ax,
+      buildRef: ax
     });
-    var kf = If(28);
-    const Kf = [
+    var tx = Hx(30);
+    const Ax = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      lf = {
+      bx = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -501,18 +501,18 @@ export const modules = {
           tier: "large"
         }
       },
-      Bf = ["small", "medium", "large"].flatMap((ff => Kf.flat().filter((tf => lf[tf].tier === ff))));
+      Qx = ["small", "medium", "large"].flatMap((xx => Ax.flat().filter((Ex => bx[Ex].tier === xx))));
 
-    function Qf(ff) {
-      return lf[ff]
+    function nx(xx) {
+      return bx[xx]
     }
-    const Yf = new Map(Kf.flatMap((ff => ff.slice(1).map(((tf, If) => [tf, ff[If]])))));
+    const wx = new Map(Ax.flatMap((xx => xx.slice(1).map(((Ex, Hx) => [Ex, xx[Hx]])))));
 
-    function Af(ff) {
-      var tf;
-      return null !== (tf = Yf.get(ff)) && void 0 !== tf ? tf : null
+    function Dx(xx) {
+      var Ex;
+      return null !== (Ex = wx.get(xx)) && void 0 !== Ex ? Ex : null
     }
-    const Sf = {
+    const Fx = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -535,50 +535,50 @@ export const modules = {
       }
     };
 
-    function Vf(ff, tf) {
-      const If = new Set(ff),
-        bf = function(ff) {
-          const tf = new Set(ff);
-          return new Set(Bf.filter((ff => {
-            const If = Af(ff);
-            return null === If || tf.has(If)
+    function Xx(xx, Ex) {
+      const Hx = new Set(xx),
+        Kx = function(xx) {
+          const Ex = new Set(xx);
+          return new Set(Qx.filter((xx => {
+            const Hx = Dx(xx);
+            return null === Hx || Ex.has(Hx)
           })))
-        }(If);
-      return Bf.map((ff => {
-        const ef = ff === tf;
-        if (If.has(ff)) return {
-          id: ff,
-          active: ef,
+        }(Hx);
+      return Qx.map((xx => {
+        const rx = xx === Ex;
+        if (Hx.has(xx)) return {
+          id: xx,
+          active: rx,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const Lf = Sf[ff],
-          nf = void 0 === Lf || Lf.firstBuild && If.size > 0 ? null : Lf.key;
-        return bf.has(ff) ? {
-          id: ff,
-          active: ef,
-          note: nf,
+        const vx = Fx[xx],
+          Bx = void 0 === vx || vx.firstBuild && Hx.size > 0 ? null : vx.key;
+        return Kx.has(xx) ? {
+          id: xx,
+          active: rx,
+          note: Bx,
           state: "open",
           unlockedBy: null
         } : {
-          id: ff,
-          active: ef,
-          note: nf,
+          id: xx,
+          active: rx,
+          note: Bx,
           state: "locked",
-          unlockedBy: Af(ff)
+          unlockedBy: Dx(xx)
         }
       }))
     }
-    const jf = "plotsJournalChanged";
-    class Rf {
-      constructor(ff, tf) {
-        this.api = ff, this.placement = tf, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
-          this.placement.stop(), this.Vs(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = ff => {
-          this.placement.start(ff), (0, nf.o)()
+    const qx = "plotsJournalChanged";
+    class gx {
+      constructor(xx, Ex) {
+        this.api = xx, this.placement = Ex, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+          this.placement.stop(), this.Dp(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
+        }, this.build = xx => {
+          this.placement.start(xx), (0, Bx.n)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(ef, {
+          this.api.sendMessageToServer(rx, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -586,64 +586,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      Fs(ff) {
-        let [, tf, If] = ff;
-        this.pages = Vf(tf, If), kf.f.Os(jf, this.pages, !0)
+      Lp(xx) {
+        let [, Ex, Hx] = xx;
+        this.pages = Xx(Ex, Hx), tx.l.ap(qx, this.pages, !0)
       }
-      openFromServer(ff) {
-        let [, tf] = ff;
-        this.openRequested = tf, this.tD()
+      openFromServer(xx) {
+        let [, Ex] = xx;
+        this.openRequested = Ex, this.zp()
       }
-      tD() {
-        const ff = this.openRequested;
-        null === ff || Ef.c.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, uf.l)() || (0, rf.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = ff, (0, nf.F)()))
+      zp() {
+        const xx = this.openRequested;
+        null === xx || ox.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, Px.r)() || (0, ux.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = xx, (0, Bx.D)()))
       }
-      Vs(ff) {
-        this.reported.has(ff) || (this.reported.add(ff), this.api.sendMessageToServer(ef, {
+      Dp(xx) {
+        this.reported.has(xx) || (this.reported.add(xx), this.api.sendMessageToServer(rx, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: ff
+          plotsReportStep: xx
         }))
       }
     }
-    var Pf = If(1474);
-    const yf = "KeyJ";
+    var Vx = Hx(1482);
+    const Ix = "KeyJ";
 
-    function mf(ff) {
+    function lx(xx) {
       let {
-        journal: tf
-      } = ff;
-      const If = (0, af.f)(jf, tf.getPages()),
+        journal: Ex
+      } = xx;
+      const Hx = (0, fx.j)(qx, Ex.getPages()),
         {
-          isTouchScreen: bf
-        } = (0, Ef.m)(["isTouchScreen"]),
+          isTouchScreen: Kx
+        } = (0, ox.j)(["isTouchScreen"]),
         {
-          t: ef
-        } = (0, sf.B)(),
-        df = (0, Lf.useContext)(Of),
-        Df = null !== If;
-      return (0, Lf.useEffect)((() => Df ? (0, Xf.c)(yf) : void 0), [Df]), (0, Jf.d)((ff => Df && ff.code === yf && !ff.repeat && !(0, rf.isTypingInInput)()), (ff => {
-        (0, uf.S)(ff, !0, nf.F)
-      })), null === If ? null : (0, Pf.jsx)(of.i, {
+          t: rx
+        } = (0, Tx.J)(),
+        cx = (0, vx.useContext)(Rx),
+        px = null !== Hx;
+      return (0, vx.useEffect)((() => px ? (0, Zx.c)(Ix) : void 0), [px]), (0, Gx.c)((xx => px && xx.code === Ix && !xx.repeat && !(0, ux.isTypingInInput)()), (xx => {
+        (0, Px.R)(xx, !0, Bx.D)
+      })), null === Hx ? null : (0, Vx.jsx)(jx.g, {
         placement: "topRight",
-        children: (0, Pf.jsx)("div", {
+        children: (0, Vx.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, Pf.jsxs)("button", {
-            ref: df.journalRef,
+          children: (0, Vx.jsxs)("button", {
+            ref: cx.journalRef,
             type: "button",
-            className: zf()("PlotsJournalButton SmallTextBold", {
-              Touch: bf
+            className: hx()("PlotsJournalButton SmallTextBold", {
+              Touch: Kx
             }),
-            onClick: nf.F,
-            children: [(0, Pf.jsx)("span", {
+            onClick: Bx.D,
+            children: [(0, Vx.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, Pf.jsx)(wf.c, {
+              children: (0, Vx.jsx)(Sx.e, {
                 itemName: "Book",
                 amount: 0
               })
-            }), ef("plotsGame:journalButton"), !bf && (0, Pf.jsx)(Uf.b, {
+            }), rx("plotsGame:journalButton"), !Kx && (0, Vx.jsx)(dx.c, {
               className: "PlotsJournalButtonKey",
-              keyCode: yf
-            }), "openJournal" === df.hint && (0, Pf.jsx)(Cf.b, {
+              keyCode: Ix
+            }), "openJournal" === cx.hint && (0, Vx.jsx)(Yx.c, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -651,114 +651,114 @@ export const modules = {
         })
       })
     }
-    var hf = If(11847);
-    const vf = [0, 90, 180, 270],
-      Nf = /^(meta\|rot\d)\|([lrud]+)$/,
-      Gf = "nesw",
-      Zf = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      xf = function(ff) {
-        const tf = new WeakMap;
-        return (If, bf) => {
-          let ef = tf.get(If);
-          return void 0 === ef && (ef = ff(If, bf), tf.set(If, ef)), ef
+    var yx = Hx(12047);
+    const Ux = [0, 90, 180, 270],
+      kx = /^(meta\|rot\d)\|([lrud]+)$/,
+      Mx = "nesw",
+      Jx = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      ex = function(xx) {
+        const Ex = new WeakMap;
+        return (Hx, Kx) => {
+          let rx = Ex.get(Hx);
+          return void 0 === rx && (rx = xx(Hx, Kx), Ex.set(Hx, rx)), rx
         }
-      }((ff => new Mf(ff)));
-    class Mf {
-      constructor(ff) {
-        this.blockMetadata = ff, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const tf = new Set(Object.keys(ff).map((tf => ff[tf].id)));
-        tf.add(0), this.maxBlockId = Math.max(...tf)
+      }((xx => new mx(xx)));
+    class mx {
+      constructor(xx) {
+        this.blockMetadata = xx, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const Ex = new Set(Object.keys(xx).map((Ex => xx[Ex].id)));
+        Ex.add(0), this.maxBlockId = Math.max(...Ex)
       }
       static
-      for (ff) {
-        return xf(ff)
+      for (xx) {
+        return ex(xx)
       }
-      getBlockIdMapping(ff, tf) {
-        const If = this.getBlockIdMappingKey(ff, tf);
-        let bf = this.blockIdMappings.get(If);
-        return void 0 === bf && vf.includes(ff) && (bf = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, ff, tf), this.blockIdMappings.set(If, bf)), bf
+      getBlockIdMapping(xx, Ex) {
+        const Hx = this.getBlockIdMappingKey(xx, Ex);
+        let Kx = this.blockIdMappings.get(Hx);
+        return void 0 === Kx && Ux.includes(xx) && (Kx = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, xx, Ex), this.blockIdMappings.set(Hx, Kx)), Kx
       }
-      turnBlockId(ff, tf, If) {
-        return this.mapBlockId(this.blockMetadata[ff], tf, this.getRotationMapping(tf, If), If)
+      turnBlockId(xx, Ex, Hx) {
+        return this.mapBlockId(this.blockMetadata[xx], Ex, this.getRotationMapping(Ex, Hx), Hx)
       }
-      getBlockIdMappingKey(ff, tf) {
-        return `r${ff}|m${Number(tf)}`
+      getBlockIdMappingKey(xx, Ex) {
+        return `r${xx}|m${Number(Ex)}`
       }
-      createBlockIdMapping(ff, tf, If, bf) {
-        const ef = new Uint16Array(tf + 1),
-          Lf = this.getRotationMapping(If, bf);
-        for (const nf in ff) {
-          const tf = ff[nf];
-          ef[tf.id] = this.mapBlockId(tf, If, Lf, bf)
+      createBlockIdMapping(xx, Ex, Hx, Kx) {
+        const rx = new Uint16Array(Ex + 1),
+          vx = this.getRotationMapping(Hx, Kx);
+        for (const Bx in xx) {
+          const Ex = xx[Bx];
+          rx[Ex.id] = this.mapBlockId(Ex, Hx, vx, Kx)
         }
-        return ef
+        return rx
       }
-      getRotationMapping(ff, tf) {
-        const If = Math.round(ff / 90),
-          bf = new Uint8Array(4);
-        for (let ef = 0; ef < 4; ef++) bf[ef] = (4 + ef - If) % 4;
-        if (tf) {
-          let ff = bf[0];
-          bf[0] = bf[1], bf[1] = ff, ff = bf[2], bf[2] = bf[3], bf[3] = ff
+      getRotationMapping(xx, Ex) {
+        const Hx = Math.round(xx / 90),
+          Kx = new Uint8Array(4);
+        for (let rx = 0; rx < 4; rx++) Kx[rx] = (4 + rx - Hx) % 4;
+        if (Ex) {
+          let xx = Kx[0];
+          Kx[0] = Kx[1], Kx[1] = xx, xx = Kx[2], Kx[2] = Kx[3], Kx[3] = xx
         }
-        return bf
+        return Kx
       }
-      mapBlockId(ff, tf, If, bf) {
-        var ef;
+      mapBlockId(xx, Ex, Hx, Kx) {
+        var rx;
         const {
-          blockMetadata: Lf
-        } = this, nf = Math.round(tf / 90), {
-          id: Ef,
-          meta: af
-        } = ff, {
-          rot: df,
-          rootName: sf,
-          metaStr: Df
-        } = af;
-        let zf;
-        const [, uf, Xf] = null !== (ef = Zf.exec(Df)) && void 0 !== ef ? ef : [];
-        if (void 0 !== uf) {
-          var of, Cf;
-          zf = null !== (of = null === (Cf = Lf[`${sf}|meta|${[Gf.split("").filter(((ff,tf)=>uf.split("").some((ff=>{const If=Gf.indexOf(ff);return((bf?3-If:If)+nf)%4===tf})))).join(""),Xf].filter(Boolean).join("|")}`]) || void 0 === Cf ? void 0 : Cf.id) && void 0 !== of ? of : Ef
-        } else if (null === df) zf = Ef;
+          blockMetadata: vx
+        } = this, Bx = Math.round(Ex / 90), {
+          id: ox,
+          meta: fx
+        } = xx, {
+          rot: cx,
+          rootName: Tx,
+          metaStr: px
+        } = fx;
+        let hx;
+        const [, Px, Zx] = null !== (rx = Jx.exec(px)) && void 0 !== rx ? rx : [];
+        if (void 0 !== Px) {
+          var jx, Yx;
+          hx = null !== (jx = null === (Yx = vx[`${Tx}|meta|${[Mx.split("").filter(((xx,Ex)=>Px.split("").some((xx=>{const Hx=Mx.indexOf(xx);return((Kx?3-Hx:Hx)+Bx)%4===Ex})))).join(""),Zx].filter(Boolean).join("|")}`]) || void 0 === Yx ? void 0 : Yx.id) && void 0 !== jx ? jx : ox
+        } else if (null === cx) hx = ox;
         else {
-          var wf, Uf;
-          const ff = If[df - 1] + 1;
-          let tf = Df.replace(`rot${df}`, `rot${ff}`);
-          bf && af.stairsCorner && (tf = tf.replace(/(Left|Right)$/, (ff => "Left" === ff ? "Right" : "Left"))), bf && "Chest" === sf && (tf = tf.replace(/\|(left|right)$/, ((ff, tf) => "left" === tf ? "|right" : "|left")));
-          const ef = Nf.exec(tf);
-          if (bf && null !== ef) {
-            const ff = "lrud".split("").filter((ff => ef[2].includes("l" === ff ? "r" : "r" === ff ? "l" : ff)));
-            tf = `${ef[1]}|${ff.join("")}`
+          var Sx, dx;
+          const xx = Hx[cx - 1] + 1;
+          let Ex = px.replace(`rot${cx}`, `rot${xx}`);
+          Kx && fx.stairsCorner && (Ex = Ex.replace(/(Left|Right)$/, (xx => "Left" === xx ? "Right" : "Left"))), Kx && "Chest" === Tx && (Ex = Ex.replace(/\|(left|right)$/, ((xx, Ex) => "left" === Ex ? "|right" : "|left")));
+          const rx = kx.exec(Ex);
+          if (Kx && null !== rx) {
+            const xx = "lrud".split("").filter((xx => rx[2].includes("l" === xx ? "r" : "r" === xx ? "l" : xx)));
+            Ex = `${rx[1]}|${xx.join("")}`
           }
-          const nf = `${sf}|${tf}`;
-          if (zf = null !== (wf = null === (Uf = Lf[nf]) || void 0 === Uf ? void 0 : Uf.id) && void 0 !== wf ? wf : null, null === zf) {
-            const ff = Lf[sf];
-            zf = ff.rootMetaDesc === nf ? ff.id : Ef
+          const Bx = `${Tx}|${Ex}`;
+          if (hx = null !== (Sx = null === (dx = vx[Bx]) || void 0 === dx ? void 0 : dx.id) && void 0 !== Sx ? Sx : null, null === hx) {
+            const xx = vx[Tx];
+            hx = xx.rootMetaDesc === Bx ? xx.id : ox
           }
         }
-        return zf
+        return hx
       }
     }
 
-    function Wf(ff, tf, If) {
+    function Lx(xx, Ex, Hx) {
       let {
-        xRotationMappedOrigin: bf,
-        shouldSwapXZ: ef
-      } = If;
-      const Lf = ef ? tf : ff;
-      return null === bf ? Lf : bf - Lf
+        xRotationMappedOrigin: Kx,
+        shouldSwapXZ: rx
+      } = Hx;
+      const vx = rx ? Ex : xx;
+      return null === Kx ? vx : Kx - vx
     }
 
-    function qf(ff, tf, If) {
+    function Ox(xx, Ex, Hx) {
       let {
-        zRotationMappedOrigin: bf,
-        shouldSwapXZ: ef
-      } = If;
-      const Lf = ef ? ff : tf;
-      return null === bf ? Lf : bf - Lf
+        zRotationMappedOrigin: Kx,
+        shouldSwapXZ: rx
+      } = Hx;
+      const vx = rx ? xx : Ex;
+      return null === Kx ? vx : Kx - vx
     }
-    const gf = {
+    const Wx = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -820,306 +820,306 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      pf = new Map;
+      ix = new Map;
 
-    function Ff(ff, tf) {
-      const If = `${ff}|${tf}`;
-      let bf = pf.get(If);
-      if (void 0 === bf) {
+    function zx(xx, Ex) {
+      const Hx = `${xx}|${Ex}`;
+      let Kx = ix.get(Hx);
+      if (void 0 === Kx) {
         const {
-          size: ef,
-          palette: Lf,
-          layers: nf
-        } = gf[ff], Ef = 90 === tf || 270 === tf, [af, df] = Ef ? [ef[2], ef[0]] : [ef[0], ef[2]], sf = function(ff, tf, If) {
-          let bf = null,
-            ef = null,
-            Lf = !1;
-          switch (ff) {
+          size: rx,
+          palette: vx,
+          layers: Bx
+        } = Wx[xx], ox = 90 === Ex || 270 === Ex, [fx, cx] = ox ? [rx[2], rx[0]] : [rx[0], rx[2]], Tx = function(xx, Ex, Hx) {
+          let Kx = null,
+            rx = null,
+            vx = !1;
+          switch (xx) {
             case 0:
               break;
             case 90:
-              bf = tf - 1, Lf = !0;
+              Kx = Ex - 1, vx = !0;
               break;
             case 180:
-              bf = tf - 1, ef = If - 1;
+              Kx = Ex - 1, rx = Hx - 1;
               break;
             case 270:
-              ef = If - 1, Lf = !0;
+              rx = Hx - 1, vx = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${ff}`)
+              throw new Error(`Invalid rotation: ${xx}`)
           }
           return {
-            xRotationMappedOrigin: bf,
-            zRotationMappedOrigin: ef,
-            shouldSwapXZ: Lf
+            xRotationMappedOrigin: Kx,
+            zRotationMappedOrigin: rx,
+            shouldSwapXZ: vx
           }
-        }(tf, af, df), Df = Mf.for(hf.i), zf = Lf.map((ff => (0, hf.f)(Df.turnBlockId((0, hf.l)(ff), tf, !1)))), uf = [];
-        nf.forEach(((ff, tf) => {
-          ff.split(" ").forEach(((ff, If) => {
-            for (let bf = 0; bf < ff.length; bf++)
-              if ("." !== ff[bf]) {
-                const ef = [Wf(bf, If, sf), tf, qf(bf, If, sf)];
-                uf.push({
-                  offset: ef,
-                  block: zf[ff.charCodeAt(bf) - "a".charCodeAt(0)]
+        }(Ex, fx, cx), px = mx.for(yx.h), hx = vx.map((xx => (0, yx.e)(px.turnBlockId((0, yx.l)(xx), Ex, !1)))), Px = [];
+        Bx.forEach(((xx, Ex) => {
+          xx.split(" ").forEach(((xx, Hx) => {
+            for (let Kx = 0; Kx < xx.length; Kx++)
+              if ("." !== xx[Kx]) {
+                const rx = [Lx(Kx, Hx, Tx), Ex, Ox(Kx, Hx, Tx)];
+                Px.push({
+                  offset: rx,
+                  block: hx[xx.charCodeAt(Kx) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), bf = {
-          size: [af, ef[1], df],
-          cells: uf
-        }, pf.set(If, bf)
+        })), Kx = {
+          size: [fx, rx[1], cx],
+          cells: Px
+        }, ix.set(Hx, Kx)
       }
-      return bf
+      return Kx
     }
-    const Hf = "plotsBuildProgressChanged",
-      ft = new Map;
+    const Nx = "plotsBuildProgressChanged",
+      Cx = new Map;
 
-    function tt(ff, tf, If) {
-      let bf = 0,
-        ef = 0;
-      return function(ff) {
-        let tf = ft.get(ff);
-        if (void 0 === tf) {
-          const bf = [];
+    function sx(xx, Ex, Hx) {
+      let Kx = 0,
+        rx = 0;
+      return function(xx) {
+        let Ex = Cx.get(xx);
+        if (void 0 === Ex) {
+          const Kx = [];
           for (const {
-              offset: tf
+              offset: Ex
             }
-            of Ff(ff, 0).cells) {
-            var If;
-            bf[tf[1]] = (null !== (If = bf[tf[1]]) && void 0 !== If ? If : 0) + 1
+            of zx(xx, 0).cells) {
+            var Hx;
+            Kx[Ex[1]] = (null !== (Hx = Kx[Ex[1]]) && void 0 !== Hx ? Hx : 0) + 1
           }
-          tf = bf, ft.set(ff, tf)
+          Ex = Kx, Cx.set(xx, Ex)
         }
-        return tf
-      }(ff).forEach(((ff, If) => {
-        bf += ff, If > tf && (ef += ff)
+        return Ex
+      }(xx).forEach(((xx, Hx) => {
+        Kx += xx, Hx > Ex && (rx += xx)
       })), {
-        id: ff,
-        filled: bf - ef - If,
-        total: bf
+        id: xx,
+        filled: Kx - rx - Hx,
+        total: Kx
       }
     }
-    class It {
+    class xE {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(ff) {
-        this.shown = ff, this.topOpen = 0, null === ff && this.Os(null)
+      show(xx) {
+        this.shown = xx, this.topOpen = 0, null === xx && this.ap(null)
       }
-      update(ff, tf, If) {
-        const bf = this.shown;
-        null !== bf && (ff >= tf && (this.topOpen = If), this.Os(tt(bf.id, tf - bf.y, ff >= tf ? If : this.topOpen + If)))
+      update(xx, Ex, Hx) {
+        const Kx = this.shown;
+        null !== Kx && (xx >= Ex && (this.topOpen = Hx), this.ap(sx(Kx.id, Ex - Kx.y, xx >= Ex ? Hx : this.topOpen + Hx)))
       }
-      Os(ff) {
-        const tf = this.progress;
-        (null === ff || void 0 === ff ? void 0 : ff.id) === (null === tf || void 0 === tf ? void 0 : tf.id) && (null === ff || void 0 === ff ? void 0 : ff.filled) === (null === tf || void 0 === tf ? void 0 : tf.filled) && (null === ff || void 0 === ff ? void 0 : ff.total) === (null === tf || void 0 === tf ? void 0 : tf.total) || (this.progress = ff, kf.f.Os(Hf, ff, !0))
+      ap(xx) {
+        const Ex = this.progress;
+        (null === xx || void 0 === xx ? void 0 : xx.id) === (null === Ex || void 0 === Ex ? void 0 : Ex.id) && (null === xx || void 0 === xx ? void 0 : xx.filled) === (null === Ex || void 0 === Ex ? void 0 : Ex.filled) && (null === xx || void 0 === xx ? void 0 : xx.total) === (null === Ex || void 0 === Ex ? void 0 : Ex.total) || (this.progress = xx, tx.l.ap(Nx, xx, !0))
       }
     }
-    const bt = "plotsPlotChanged",
-      et = "plotsGuideChanged",
-      Lt = "plotsGuideDone";
-    class nt {
+    const EE = "plotsPlotChanged",
+      HE = "plotsGuideChanged",
+      KE = "plotsGuideDone";
+    class rE {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(ff) {
-        this.plot = ff, kf.f.Os(bt, ff, !0)
+      receivePlot(xx) {
+        this.plot = xx, tx.l.ap(EE, xx, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(ff) {
-        this.guide = ff, kf.f.Os(et, ff, !0)
+      receiveGuide(xx) {
+        this.guide = xx, tx.l.ap(HE, xx, !0)
       }
       receiveGuideDone() {
-        kf.f.Os(Lt, void 0, !0)
+        tx.l.ap(KE, void 0, !0)
       }
     }
-    var Et = If(1460),
-      dt = If(64586),
-      ct = If(40724),
-      st = If(1794);
+    var vE = Hx(1497),
+      BE = Hx(64578),
+      oE = Hx(37310),
+      fE = Hx(1803);
 
-    function Dt(ff) {
+    function cE(xx) {
       let {
-        onSkip: tf,
-        className: If
-      } = ff;
+        onSkip: Ex,
+        className: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, sf.B)();
-      return (0, Pf.jsx)("button", {
+        t: Kx
+      } = (0, Tx.J)();
+      return (0, Vx.jsx)("button", {
         type: "button",
-        className: zf()("PlotsGuideSkipButton", If),
-        ...(0, st.d)(tf, "pointerup"),
-        children: bf("tutorial:skip")
+        className: hx()("PlotsGuideSkipButton", Hx),
+        ...(0, fE.f)(Ex, "pointerup"),
+        children: Kx("tutorial:skip")
       })
     }
 
-    function zt(ff) {
+    function TE(xx) {
       let {
-        target: tf,
-        placement: If,
-        spotlight: bf = null,
-        children: ef
-      } = ff;
+        target: Ex,
+        placement: Hx,
+        spotlight: Kx = null,
+        children: rx
+      } = xx;
       const {
-        t: nf
-      } = (0, sf.B)(), Ef = (0, Lf.useRef)(tf);
-      return Ef.current = tf, (0, Et.r)("popup", Ef, null === bf ? null : bf.onSkip, null !== bf, null, "controller:menusSkipTutorial"), (0, Pf.jsxs)(ct.d, {
-        target: tf,
-        placement: If,
-        className: zf()("PlotsGuideBubble", {
-          Passive: null === bf
+        t: Bx
+      } = (0, Tx.J)(), ox = (0, vx.useRef)(Ex);
+      return ox.current = Ex, (0, vE.t)("popup", ox, null === Kx ? null : Kx.onSkip, null !== Kx, null, "controller:menusSkipTutorial"), (0, Vx.jsxs)(oE.f, {
+        target: Ex,
+        placement: Hx,
+        className: hx()("PlotsGuideBubble", {
+          Passive: null === Kx
         }),
-        spotlight: null !== bf,
+        spotlight: null !== Kx,
         spotlightMargin: 30,
-        children: [(0, Pf.jsxs)("div", {
+        children: [(0, Vx.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, Pf.jsx)("img", {
+          children: [(0, Vx.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: dt,
+            src: BE,
             alt: "",
             draggable: !1
-          }), (0, Pf.jsx)("span", {
+          }), (0, Vx.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: nf("plotsGame:maverickName")
-          }), null !== bf && (0, Pf.jsx)(Dt, {
-            onSkip: bf.onSkip
+            children: Bx("plotsGame:maverickName")
+          }), null !== Kx && (0, Vx.jsx)(cE, {
+            onSkip: Kx.onSkip
           })]
-        }), (0, Pf.jsx)("p", {
+        }), (0, Vx.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: ef
+          children: rx
         })]
       })
     }
 
-    function ut(ff) {
+    function pE(xx) {
       let {
-        className: tf,
-        icon: If,
-        title: bf,
-        children: ef
-      } = ff;
-      return (0, Pf.jsxs)("div", {
-        className: zf()("PlotsCard", tf),
+        className: Ex,
+        icon: Hx,
+        title: Kx,
+        children: rx
+      } = xx;
+      return (0, Vx.jsxs)("div", {
+        className: hx()("PlotsCard", Ex),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, Pf.jsx)("span", {
+        children: [(0, Vx.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, Pf.jsx)(Cf.b, {
-            name: If
+          children: (0, Vx.jsx)(Yx.c, {
+            name: Hx
           })
-        }), (0, Pf.jsxs)("div", {
+        }), (0, Vx.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, Pf.jsx)("div", {
+          children: [(0, Vx.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: bf
-          }), ef]
+            children: Kx
+          }), rx]
         })]
       })
     }
 
-    function Xt(ff) {
+    function hE(xx) {
       let {
-        progress: tf,
-        goal: If
-      } = ff;
-      const bf = Math.min(tf, If);
-      return (0, Pf.jsxs)("div", {
+        progress: Ex,
+        goal: Hx
+      } = xx;
+      const Kx = Math.min(Ex, Hx);
+      return (0, Vx.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, Pf.jsx)("div", {
+        children: [(0, Vx.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": If,
-          "aria-valuenow": bf,
-          children: (0, Pf.jsx)("div", {
+          "aria-valuemax": Hx,
+          "aria-valuenow": Kx,
+          children: (0, Vx.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${bf/If})`
+              transform: `scaleX(${Kx/Hx})`
             }
           })
-        }), (0, Pf.jsxs)("span", {
+        }), (0, Vx.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [bf, "/", If]
+          children: [Kx, "/", Hx]
         })]
       })
     }
 
-    function ot(ff) {
+    function PE(xx) {
       let {
-        progress: tf,
-        guide: If
-      } = ff;
+        progress: Ex,
+        guide: Hx
+      } = xx;
       const {
-        t: bf
-      } = (0, sf.B)(), {
-        isTouchScreen: ef
-      } = (0, Ef.m)(["isTouchScreen"]), Lf = tf.filled < 5;
-      return (0, Pf.jsxs)(Pf.Fragment, {
-        children: [(Lf || tf.total - tf.filled <= 5) && (0, Pf.jsx)("div", {
+        t: Kx
+      } = (0, Tx.J)(), {
+        isTouchScreen: rx
+      } = (0, ox.j)(["isTouchScreen"]), vx = Ex.filled < 5;
+      return (0, Vx.jsxs)(Vx.Fragment, {
+        children: [(vx || Ex.total - Ex.filled <= 5) && (0, Vx.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, Pf.jsx)("div", {
-            ref: If.bindHand,
+          children: (0, Vx.jsx)("div", {
+            ref: Hx.bindHand,
             className: "PlotsGuideHand",
-            children: (0, Pf.jsx)(Cf.b, {
+            children: (0, Vx.jsx)(Yx.c, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, Pf.jsx)(of.i, {
+        }), (0, Vx.jsx)(jx.g, {
           placement: "bottom",
-          children: (0, Pf.jsxs)(ut, {
+          children: (0, Vx.jsxs)(pE, {
             icon: "hammer",
-            title: bf(Qf(tf.id).displayName.translationKey),
-            children: [Lf && (0, Pf.jsx)("div", {
+            title: Kx(nx(Ex.id).displayName.translationKey),
+            children: [vx && (0, Vx.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: ef ? bf("plotsGame:guideBuildTouch") : Ct(bf)
-            }), (0, Pf.jsx)(Xt, {
-              progress: tf.filled,
-              goal: tf.total
+              children: rx ? Kx("plotsGame:guideBuildTouch") : ZE(Kx)
+            }), (0, Vx.jsx)(hE, {
+              progress: Ex.filled,
+              goal: Ex.total
             })]
           })
         })]
       })
     }
 
-    function Ct(ff) {
-      const tf = df.v["alt-fire"][0];
-      return "Mouse3" === tf ? ff("plotsGame:guideBuildRightClick") : ff("plotsGame:guideBuildKeys", {
-        key: (0, df.o)(tf)
+    function ZE(xx) {
+      const Ex = cx.v["alt-fire"][0];
+      return "Mouse3" === Ex ? xx("plotsGame:guideBuildRightClick") : xx("plotsGame:guideBuildKeys", {
+        key: (0, cx.l)(Ex)
       })
     }
 
-    function wt() {
-      return (0, Pf.jsx)("div", {
+    function jE() {
+      return (0, Vx.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, Pf.jsx)(Cf.b, {
+        children: (0, Vx.jsx)(Yx.c, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var Ut = If(1480),
-      Jt = If(4828),
-      rt = If(44205),
-      Tt = If(43316),
-      Ot = If(43089),
-      kt = If(40761),
-      Kt = If(11869),
-      lt = If(11888),
-      Bt = If(452),
-      Qt = If(42988);
-    const Yt = new Map([
+    var YE = Hx(1513),
+      SE = Hx(4921),
+      dE = Hx(44395),
+      GE = Hx(43483),
+      uE = Hx(43255),
+      aE = Hx(40932),
+      RE = Hx(12090),
+      tE = Hx(12104),
+      AE = Hx(468),
+      bE = Hx(43160);
+    const QE = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1139,331 +1139,331 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      At = [...kt.b.blockRemoveActionRoots, ...Ot.c, ...Kt.h, "Board", "Code Block", "Custom Lobby Block"],
-      St = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
-    let Vt = null;
+      nE = [...aE.b.blockRemoveActionRoots, ...uE.d, ...RE.h, "Board", "Code Block", "Custom Lobby Block"],
+      wE = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
+    let DE = null;
 
-    function jt() {
-      return Vt ??= function() {
-        const ff = Rt(),
-          tf = Math.max(...ff.map((ff => hf.i[ff].id))) + 1,
-          If = new Int32Array(tf),
-          bf = new Int32Array(tf),
-          ef = new Uint8Array(tf).fill(1),
-          Lf = new Uint8Array(tf),
-          nf = new Uint8Array(tf),
-          Ef = new Array(tf).fill("Air"),
-          af = new Map,
-          df = ff => {
-            let tf = af.get(ff);
-            return void 0 === tf && (tf = af.size + 1, af.set(ff, tf)), tf
+    function FE() {
+      return DE ??= function() {
+        const xx = XE(),
+          Ex = Math.max(...xx.map((xx => yx.h[xx].id))) + 1,
+          Hx = new Int32Array(Ex),
+          Kx = new Int32Array(Ex),
+          rx = new Uint8Array(Ex).fill(1),
+          vx = new Uint8Array(Ex),
+          Bx = new Uint8Array(Ex),
+          ox = new Array(Ex).fill("Air"),
+          fx = new Map,
+          cx = xx => {
+            let Ex = fx.get(xx);
+            return void 0 === Ex && (Ex = fx.size + 1, fx.set(xx, Ex)), Ex
           },
-          sf = new Set(At);
-        for (const zf of ff) {
-          var Df;
+          Tx = new Set(nE);
+        for (const hx of xx) {
+          var px;
           const {
-            id: ff,
-            meta: tf,
-            altActionable: af,
-            canBePlacedOver: uf
-          } = hf.i[zf];
-          If[ff] = df(Pt(zf));
-          const Xf = tf.stairsCorner;
-          if (null === Xf) bf[ff] = If[ff];
+            id: xx,
+            meta: Ex,
+            altActionable: fx,
+            canBePlacedOver: Px
+          } = yx.h[hx];
+          Hx[xx] = cx(qE(hx));
+          const Zx = Ex.stairsCorner;
+          if (null === Zx) Kx[xx] = Hx[xx];
           else {
-            const If = Xf.endsWith("Right");
-            bf[ff] = df(`${tf.rootName}|rot${If?tf.rot%4+1:tf.rot}|${tf.halfblockPlacement}|${Xf.replace("Right","Left")}`)
+            const Hx = Zx.endsWith("Right");
+            Kx[xx] = cx(`${Ex.rootName}|rot${Hx?Ex.rot%4+1:Ex.rot}|${Ex.halfblockPlacement}|${Zx.replace("Right","Left")}`)
           }
-          ef[ff] = uf ? 1 : 0, Lf[ff] = af || null !== tf.open || zf in Qt.b || sf.has(tf.rootName) || void 0 !== (0, Ot.e)(tf.rootName) ? 1 : 0;
+          rx[xx] = Px ? 1 : 0, vx[xx] = fx || null !== Ex.open || hx in bE.e || Tx.has(Ex.rootName) || void 0 !== (0, uE.e)(Ex.rootName) ? 1 : 0;
           const {
-            rootName: of
-          } = tf;
-          nf[ff] = null !== tf.open || Ot.c.includes(of) || of.includes("Bookshelf") || of.includes("Mailbox") ? 1 : 0, Ef[ff] = null !== (Df = (0, Tt.d)(ff)) && void 0 !== Df ? Df : of
+            rootName: jx
+          } = Ex;
+          Bx[xx] = null !== Ex.open || uE.d.includes(jx) || jx.includes("Bookshelf") || jx.includes("Mailbox") ? 1 : 0, ox[xx] = null !== (px = (0, GE.f)(xx)) && void 0 !== px ? px : jx
         }
         return {
-          kinds: If,
-          shapes: bf,
-          empty: ef,
-          inUse: Lf,
-          ownAltActionMessage: nf,
-          placingItems: Ef
+          kinds: Hx,
+          shapes: Kx,
+          empty: rx,
+          inUse: vx,
+          ownAltActionMessage: Bx,
+          placingItems: ox
         }
-      }(), Vt
+      }(), DE
     }
 
-    function Rt() {
-      return Object.keys(hf.i).filter((ff => hf.i[ff].name === ff))
+    function XE() {
+      return Object.keys(yx.h).filter((xx => yx.h[xx].name === xx))
     }
 
-    function Pt(ff) {
-      var tf;
-      const If = hf.i[ff],
+    function qE(xx) {
+      var Ex;
+      const Hx = yx.h[xx],
         {
-          rootName: bf,
-          rot: ef
-        } = If.meta,
-        [, ...Lf] = (null !== (tf = If.rootMetaDesc) && void 0 !== tf ? tf : ff).split("|"),
-        nf = Lf.filter((ff => !("meta" === ff || St.test(ff) || (0, lt.y)(If) && /^[nesw]+$/.test(ff) || "single" === ff && !0 === hf.i[bf].connectedTexture || Kt.h.includes(bf) && /^[lrud]+$/.test(ff) || Bt.y.includes(bf) && /^(left|right)$/.test(ff))));
-      return [bf, ...nf].map((ff => "fenceGate" === If.model && ff === `rot${ef}` ? "rot" + ((ef - 1) % 2 + 1) : ff)).join("|")
+          rootName: Kx,
+          rot: rx
+        } = Hx.meta,
+        [, ...vx] = (null !== (Ex = Hx.rootMetaDesc) && void 0 !== Ex ? Ex : xx).split("|"),
+        Bx = vx.filter((xx => !("meta" === xx || wE.test(xx) || (0, tE.v)(Hx) && /^[nesw]+$/.test(xx) || "single" === xx && !0 === yx.h[Kx].connectedTexture || RE.h.includes(Kx) && /^[lrud]+$/.test(xx) || AE.y.includes(Kx) && /^(left|right)$/.test(xx))));
+      return [Kx, ...Bx].map((xx => "fenceGate" === Hx.model && xx === `rot${rx}` ? "rot" + ((rx - 1) % 2 + 1) : xx)).join("|")
     }
 
-    function yt(ff, tf) {
+    function gE(xx, Ex) {
       const {
-        kinds: If,
-        shapes: bf
-      } = jt();
-      return If[ff] === If[tf] || bf[ff] === bf[tf]
+        kinds: Hx,
+        shapes: Kx
+      } = FE();
+      return Hx[xx] === Hx[Ex] || Kx[xx] === Kx[Ex]
     }
 
-    function mt(ff) {
-      return 1 === jt().empty[ff]
+    function VE(xx) {
+      return 1 === FE().empty[xx]
     }
 
-    function ht(ff) {
-      return jt().placingItems[ff]
+    function IE(xx) {
+      return FE().placingItems[xx]
     }
 
-    function vt(ff) {
-      return Yt.get(hf.i[ff].meta.rootName)
+    function lE(xx) {
+      return QE.get(yx.h[xx].meta.rootName)
     }
-    var Nt = If(64640),
-      Gt = If(876);
-    class Zt {
-      constructor(ff) {
-        this.api = ff, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var yE = Hx(64645),
+      UE = Hx(873);
+    class kE {
+      constructor(xx) {
+        this.api = xx, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(ff) {
-        const tf = Gt.d.Gs;
+      watch(xx) {
+        const Ex = UE.f.lp;
         this.chunks = [];
-        for (let If = 0; If < ff.length; If += 3) {
-          const bf = Math.floor(ff[If] / tf),
-            ef = Math.floor(ff[If + 1] / tf),
-            Lf = Math.floor(ff[If + 2] / tf);
-          this.watches(bf, ef, Lf) || this.chunks.push(bf, ef, Lf)
+        for (let Hx = 0; Hx < xx.length; Hx += 3) {
+          const Kx = Math.floor(xx[Hx] / Ex),
+            rx = Math.floor(xx[Hx + 1] / Ex),
+            vx = Math.floor(xx[Hx + 2] / Ex);
+          this.watches(Kx, rx, vx) || this.chunks.push(Kx, rx, vx)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const ff = performance.now();
-        if (ff - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = ff;
-        let tf = !1;
-        for (let If = 0; If < this.chunks.length; If += 3) {
-          const ff = this.api.getChunkVersion(this.chunks[If], this.chunks[If + 1], this.chunks[If + 2]);
-          this.versions[If / 3] !== ff && (this.versions[If / 3] = ff, tf = !0)
+        const xx = performance.now();
+        if (xx - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = xx;
+        let Ex = !1;
+        for (let Hx = 0; Hx < this.chunks.length; Hx += 3) {
+          const xx = this.api.getChunkVersion(this.chunks[Hx], this.chunks[Hx + 1], this.chunks[Hx + 2]);
+          this.versions[Hx / 3] !== xx && (this.versions[Hx / 3] = xx, Ex = !0)
         }
-        return tf
+        return Ex
       }
-      watches(ff, tf, If) {
-        for (let bf = 0; bf < this.chunks.length; bf += 3)
-          if (this.chunks[bf] === ff && this.chunks[bf + 1] === tf && this.chunks[bf + 2] === If) return !0;
+      watches(xx, Ex, Hx) {
+        for (let Kx = 0; Kx < this.chunks.length; Kx += 3)
+          if (this.chunks[Kx] === xx && this.chunks[Kx + 1] === Ex && this.chunks[Kx + 2] === Hx) return !0;
         return !1
       }
     }
-    var xt = If(64636);
+    var ME = Hx(64643);
 
-    function it(ff, tf, If, bf, ef) {
-      if (!ff.isBlockInLoadedChunk(tf, bf - 6, If) || !ff.isBlockInLoadedChunk(tf, bf + 6 + ef, If) || !ff.canModifyBlockAt(tf, bf, If)) return NaN;
-      let Lf = bf - 1;
-      if (0 !== ff.getBlockId(tf, Lf, If)) {
-        for (; Lf < bf + 6 && 0 !== ff.getBlockId(tf, Lf + 1, If);) Lf++;
-        return Lf
+    function JE(xx, Ex, Hx, Kx, rx) {
+      if (!xx.isBlockInLoadedChunk(Ex, Kx - 6, Hx) || !xx.isBlockInLoadedChunk(Ex, Kx + 6 + rx, Hx) || !xx.canModifyBlockAt(Ex, Kx, Hx)) return NaN;
+      let vx = Kx - 1;
+      if (0 !== xx.getBlockId(Ex, vx, Hx)) {
+        for (; vx < Kx + 6 && 0 !== xx.getBlockId(Ex, vx + 1, Hx);) vx++;
+        return vx
       }
-      for (; Lf > bf - 6;)
-        if (Lf--, 0 !== ff.getBlockId(tf, Lf, If)) return Lf;
+      for (; vx > Kx - 6;)
+        if (vx--, 0 !== xx.getBlockId(Ex, vx, Hx)) return vx;
       return NaN
     }
 
-    function Mt(ff, tf, If, bf, ef) {
-      let Lf = 0;
-      for (let nf = bf + 1; nf <= bf + ef; nf++) 0 !== ff.getBlockId(tf, nf, If) && Lf++;
-      return Lf
+    function eE(xx, Ex, Hx, Kx, rx) {
+      let vx = 0;
+      for (let Bx = Kx + 1; Bx <= Kx + rx; Bx++) 0 !== xx.getBlockId(Ex, Bx, Hx) && vx++;
+      return vx
     }
 
-    function Wt(ff) {
-      const tf = new Map;
-      for (const nf of ff) {
-        var If;
-        if (Number.isNaN(nf)) return null;
-        tf.set(nf, (null !== (If = tf.get(nf)) && void 0 !== If ? If : 0) + 1)
+    function mE(xx) {
+      const Ex = new Map;
+      for (const Bx of xx) {
+        var Hx;
+        if (Number.isNaN(Bx)) return null;
+        Ex.set(Bx, (null !== (Hx = Ex.get(Bx)) && void 0 !== Hx ? Hx : 0) + 1)
       }
-      let bf = NaN,
-        ef = 0;
-      for (const [nf, Ef] of tf)(Ef > ef || Ef === ef && nf < bf) && (bf = nf, ef = Ef);
-      let Lf = 0;
-      for (const nf of ff) Lf += Math.abs(nf - bf);
-      return Lf
+      let Kx = NaN,
+        rx = 0;
+      for (const [Bx, ox] of Ex)(ox > rx || ox === rx && Bx < Kx) && (Kx = Bx, rx = ox);
+      let vx = 0;
+      for (const Bx of xx) vx += Math.abs(Bx - Kx);
+      return vx
     }
 
-    function qt(ff, tf, If, bf) {
+    function LE(xx, Ex, Hx, Kx) {
       const {
-        eye: ef,
-        forward: Lf,
-        tanHalfFovX: nf,
-        tanHalfFovY: Ef
-      } = ff, [af, df] = function(ff) {
-        let [tf, If, bf] = ff;
-        const ef = Math.hypot(tf, bf),
-          [Lf, nf] = [bf / ef, -tf / ef];
+        eye: rx,
+        forward: vx,
+        tanHalfFovX: Bx,
+        tanHalfFovY: ox
+      } = xx, [fx, cx] = function(xx) {
+        let [Ex, Hx, Kx] = xx;
+        const rx = Math.hypot(Ex, Kx),
+          [vx, Bx] = [Kx / rx, -Ex / rx];
         return [
-          [Lf, 0, nf],
-          [If * nf, bf * Lf - tf * nf, -If * Lf]
+          [vx, 0, Bx],
+          [Hx * Bx, Kx * vx - Ex * Bx, -Hx * vx]
         ]
-      }(Lf), [sf, Df] = [tf * nf, If * Ef], zf = Lf[0] + sf * af[0] + Df * df[0], uf = Lf[1] + Df * df[1], Xf = Lf[2] + sf * af[2] + Df * df[2], of = (bf - ef[1]) / uf;
-      return of > 0 && of < 1 / 0 ? [ef[0] + of * zf, ef[2] + of * Xf] : null
+      }(vx), [Tx, px] = [Ex * Bx, Hx * ox], hx = vx[0] + Tx * fx[0] + px * cx[0], Px = vx[1] + px * cx[1], Zx = vx[2] + Tx * fx[2] + px * cx[2], jx = (Kx - rx[1]) / Px;
+      return jx > 0 && jx < 1 / 0 ? [rx[0] + jx * hx, rx[2] + jx * Zx] : null
     }
-    const gt = "plotsBlueprintPlacementChanged",
-      pt = {
+    const OE = "plotsBlueprintPlacementChanged",
+      WE = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class Ft {
-      constructor(ff, tf) {
-        this.api = ff, this.localPlayerId = tf, this.placing = null, this.view = null, this.camera = {
+    class iE {
+      constructor(xx, Ex) {
+        this.api = xx, this.localPlayerId = Ex, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = ff => {
-          var tf, If, bf, Lf;
-          const nf = null !== (tf = null === (If = this.placing) || void 0 === If ? void 0 : If.rotation) && void 0 !== tf ? tf : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = xx => {
+          var Ex, Hx, Kx, vx;
+          const Bx = null !== (Ex = null === (Hx = this.placing) || void 0 === Hx ? void 0 : Hx.rotation) && void 0 !== Ex ? Ex : 0,
             {
-              size: Ef
-            } = Ff(ff, nf),
-            af = this.api.PU(this.localPlayerId),
-            [df, sf] = null !== (bf = null !== (Lf = function(ff, tf, If, bf) {
-              const [ef, Lf, nf] = tf, [Ef, af, df] = [Math.floor(If[0]), Math.floor(If[1]), Math.floor(If[2])], sf = 6 + Math.max(ef, nf) / 2, [Df, zf] = [Math.ceil(sf + ef / 2), Math.ceil(sf + nf / 2)], [uf, Xf] = [Ef - Df, df - zf], [of, Cf] = [2 * Df + 1, 2 * zf + 1], wf = new Float64Array(of * Cf), Uf = new Uint16Array(of * Cf);
-              for (let kf = 0; kf < of; kf++)
-                for (let tf = 0; tf < Cf; tf++) {
-                  const If = it(ff, uf + kf, Xf + tf, af, Lf);
-                  wf[kf * Cf + tf] = If, Number.isNaN(If) || (Uf[kf * Cf + tf] = Mt(ff, uf + kf, Xf + tf, If, Lf))
+              size: ox
+            } = zx(xx, Bx),
+            fx = this.api.kG(this.localPlayerId),
+            [cx, Tx] = null !== (Kx = null !== (vx = function(xx, Ex, Hx, Kx) {
+              const [rx, vx, Bx] = Ex, [ox, fx, cx] = [Math.floor(Hx[0]), Math.floor(Hx[1]), Math.floor(Hx[2])], Tx = 6 + Math.max(rx, Bx) / 2, [px, hx] = [Math.ceil(Tx + rx / 2), Math.ceil(Tx + Bx / 2)], [Px, Zx] = [ox - px, cx - hx], [jx, Yx] = [2 * px + 1, 2 * hx + 1], Sx = new Float64Array(jx * Yx), dx = new Uint16Array(jx * Yx);
+              for (let tx = 0; tx < jx; tx++)
+                for (let Ex = 0; Ex < Yx; Ex++) {
+                  const Hx = JE(xx, Px + tx, Zx + Ex, fx, vx);
+                  Sx[tx * Yx + Ex] = Hx, Number.isNaN(Hx) || (dx[tx * Yx + Ex] = eE(xx, Px + tx, Zx + Ex, Hx, vx))
                 }
-              const Jf = Math.hypot(bf[0], bf[2]),
-                rf = [];
-              let Tf = null,
-                Of = 1 / 0;
-              for (let kf = 0; kf + ef <= of; kf++)
-                for (let ff = 0; ff + nf <= Cf; ff++) {
-                  const [tf, Lf] = [uf + kf, Xf + ff], [af, Df] = [tf + ef / 2 - If[0], Lf + nf / 2 - If[2]], zf = Math.hypot(af, Df);
-                  if (zf > sf || Ef >= tf - 2 && Ef < tf + ef + 2 && df >= Lf - 2 && df < Lf + nf + 2) continue;
-                  rf.length = 0;
-                  let of = 0;
-                  for (let If = 0; If < ef; If++)
-                    for (let tf = 0; tf < nf; tf++) rf.push(wf[(kf + If) * Cf + ff + tf]), of += Uf[(kf + If) * Cf + ff + tf];
-                  const Kf = Wt(rf);
-                  if (null === Kf) continue;
-                  const lf = zf + 3 * (Kf + of) + (1 - (0 === Jf ? 1 : (af * bf[0] + Df * bf[2]) / (zf * Jf))) / 2 * 6;
-                  lf < Of && (Of = lf, Tf = [tf, Lf])
+              const Gx = Math.hypot(Kx[0], Kx[2]),
+                ux = [];
+              let ax = null,
+                Rx = 1 / 0;
+              for (let tx = 0; tx + rx <= jx; tx++)
+                for (let xx = 0; xx + Bx <= Yx; xx++) {
+                  const [Ex, vx] = [Px + tx, Zx + xx], [fx, px] = [Ex + rx / 2 - Hx[0], vx + Bx / 2 - Hx[2]], hx = Math.hypot(fx, px);
+                  if (hx > Tx || ox >= Ex - 2 && ox < Ex + rx + 2 && cx >= vx - 2 && cx < vx + Bx + 2) continue;
+                  ux.length = 0;
+                  let jx = 0;
+                  for (let Hx = 0; Hx < rx; Hx++)
+                    for (let Ex = 0; Ex < Bx; Ex++) ux.push(Sx[(tx + Hx) * Yx + xx + Ex]), jx += dx[(tx + Hx) * Yx + xx + Ex];
+                  const Ax = mE(ux);
+                  if (null === Ax) continue;
+                  const bx = hx + 3 * (Ax + jx) + (1 - (0 === Gx ? 1 : (fx * Kx[0] + px * Kx[2]) / (hx * Gx))) / 2 * 6;
+                  bx < Rx && (Rx = bx, ax = [Ex, vx])
                 }
-              return Tf
-            }(this.api, Ef, af, this.camera.forward)) && void 0 !== Lf ? Lf : this.cornerOnTarget(Ef)) && void 0 !== bf ? bf : [Math.floor(af[0]) + 2, Math.floor(af[2])];
+              return ax
+            }(this.api, ox, fx, this.camera.forward)) && void 0 !== vx ? vx : this.cornerOnTarget(ox)) && void 0 !== Kx ? Kx : [Math.floor(fx[0]) + 2, Math.floor(fx[2])];
           this.placing = {
-            id: ff,
-            rotation: nf,
-            corner: [df, this.playerLevel(), sf],
+            id: xx,
+            rotation: Bx,
+            corner: [cx, this.playerLevel(), Tx],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(ef, {
+          }, this.update(), this.api.sendMessageToServer(rx, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: ff,
-            rotation: tf,
-            corner: If
-          } = this.placing, ef = bf[(bf.indexOf(tf) + 1) % bf.length], [Lf, , nf] = Ff(ff, tf).size, [Ef, , af] = Ff(ff, ef).size;
-          this.moveTo(If[0] + Math.floor(Lf / 2) - Math.floor(Ef / 2), If[2] + Math.floor(nf / 2) - Math.floor(af / 2), ef)
-        }, this.hoverAt = (ff, tf) => {
-          this.placing.hover = [ff, tf], this.moveCentreTo(this.camera, ff, tf)
+            id: xx,
+            rotation: Ex,
+            corner: Hx
+          } = this.placing, rx = Kx[(Kx.indexOf(Ex) + 1) % Kx.length], [vx, , Bx] = zx(xx, Ex).size, [ox, , fx] = zx(xx, rx).size;
+          this.moveTo(Hx[0] + Math.floor(vx / 2) - Math.floor(ox / 2), Hx[2] + Math.floor(Bx / 2) - Math.floor(fx / 2), rx)
+        }, this.hoverAt = (xx, Ex) => {
+          this.placing.hover = [xx, Ex], this.moveCentreTo(this.camera, xx, Ex)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (ff, tf) => {
-          const If = this.placing,
+        }, this.beginDrag = (xx, Ex) => {
+          const Hx = this.placing,
             {
-              eye: bf,
-              forward: ef,
-              tanHalfFovX: Lf,
-              tanHalfFovY: nf
+              eye: Kx,
+              forward: rx,
+              tanHalfFovX: vx,
+              tanHalfFovY: Bx
             } = this.camera,
-            Ef = {
-              eye: [bf[0], bf[1], bf[2]],
-              forward: [ef[0], ef[1], ef[2]],
-              tanHalfFovX: Lf,
-              tanHalfFovY: nf
+            ox = {
+              eye: [Kx[0], Kx[1], Kx[2]],
+              forward: [rx[0], rx[1], rx[2]],
+              tanHalfFovX: vx,
+              tanHalfFovY: Bx
             },
-            af = If.corner[1],
-            df = qt(Ef, ff, tf, af);
-          If.hover = null, If.drag = df && {
-            view: Ef,
-            ground: df,
-            corner: [If.corner[0], If.corner[2]],
-            level: af
+            fx = Hx.corner[1],
+            cx = LE(ox, xx, Ex, fx);
+          Hx.hover = null, Hx.drag = cx && {
+            view: ox,
+            ground: cx,
+            corner: [Hx.corner[0], Hx.corner[2]],
+            level: fx
           }
-        }, this.dragTo = (ff, tf) => {
-          const If = this.placing.drag,
-            bf = If && qt(If.view, ff, tf, If.level);
-          null !== If && null !== bf && this.moveTo(If.corner[0] + Math.round(bf[0] - If.ground[0]), If.corner[1] + Math.round(bf[1] - If.ground[1]))
+        }, this.dragTo = (xx, Ex) => {
+          const Hx = this.placing.drag,
+            Kx = Hx && LE(Hx.view, xx, Ex, Hx.level);
+          null !== Hx && null !== Kx && this.moveTo(Hx.corner[0] + Math.round(Kx[0] - Hx.ground[0]), Hx.corner[1] + Math.round(Kx[1] - Hx.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const ff = this.view;
-          ff.waiting || (ff.blocked ? this.Os({
-            ...ff,
+          const xx = this.view;
+          xx.waiting || (xx.blocked ? this.ap({
+            ...xx,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const ff = this.placing,
+          const xx = this.placing,
             {
-              id: tf,
-              rotation: If,
-              corner: bf
-            } = ff;
-          this.api.sendMessageToServer(ef, {
+              id: Ex,
+              rotation: Hx,
+              corner: Kx
+            } = xx;
+          this.api.sendMessageToServer(rx, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: tf,
-            plotsCornerX: bf[0],
-            plotsCornerY: bf[1],
-            plotsCornerZ: bf[2],
-            plotsRotation: If
-          }), ff.sent = {
+            plotsBlueprintId: Ex,
+            plotsCornerX: Kx[0],
+            plotsCornerY: Kx[1],
+            plotsCornerZ: Kx[2],
+            plotsRotation: Hx
+          }), xx.sent = {
             atMs: performance.now(),
-            corner: [...bf],
-            rotation: If,
+            corner: [...Kx],
+            rotation: Hx,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(ef, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(rx, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new Zt(ff), this.meshes = new xt.l(ff)
+        }, this.chunkWatch = new kE(xx), this.meshes = new ME.l(xx)
       }
       getView() {
         return this.view
       }
-      tD() {
-        const ff = this.placing;
-        null !== ff && (null !== ff.sent && !ff.sent.timedOut && performance.now() - ff.sent.atMs > rt.e ? (ff.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(ff) || this.chunkWatch.changed() || this.view.settled !== Ht(ff, this.view.blocked)) && this.update())
+      zp() {
+        const xx = this.placing;
+        null !== xx && (null !== xx.sent && !xx.sent.timedOut && performance.now() - xx.sent.atMs > dE.c ? (xx.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(xx) || this.chunkWatch.changed() || this.view.settled !== zE(xx, this.view.blocked)) && this.update())
       }
-      afterRender(ff) {
-        ! function(ff, tf) {
-          for (let If = 0; If < 3; If++) tf.eye[If] = ff.cameraPosition[If], tf.forward[If] = ff.cameraDirection[If];
-          tf.tanHalfFovX = ff.tanHalfFovX, tf.tanHalfFovY = ff.tanHalfFovY
-        }(ff, this.camera);
-        const tf = this.placing;
-        null !== tf && null !== tf.hover && this.moveCentreTo(this.camera, tf.hover[0], tf.hover[1])
+      afterRender(xx) {
+        ! function(xx, Ex) {
+          for (let Hx = 0; Hx < 3; Hx++) Ex.eye[Hx] = xx.cameraPosition[Hx], Ex.forward[Hx] = xx.cameraDirection[Hx];
+          Ex.tanHalfFovX = xx.tanHalfFovX, Ex.tanHalfFovY = xx.tanHalfFovY
+        }(xx, this.camera);
+        const Ex = this.placing;
+        null !== Ex && null !== Ex.hover && this.moveCentreTo(this.camera, Ex.hover[0], Ex.hover[1])
       }
-      Fs(ff) {
-        const tf = this.placing;
-        if (null === tf || null === tf.sent || "active" !== ff[0]) return;
+      Lp(xx) {
+        const Ex = this.placing;
+        if (null === Ex || null === Ex.sent || "active" !== xx[0]) return;
         const {
-          sent: If
-        } = tf, [, bf, ef, Lf, nf, Ef, af] = ff;
-        ef && bf === tf.id && af === If.rotation && Lf === If.corner[0] && nf === If.corner[1] && Ef === If.corner[2] && this.close()
+          sent: Hx
+        } = Ex, [, Kx, rx, vx, Bx, ox, fx] = xx;
+        rx && Kx === Ex.id && fx === Hx.rotation && vx === Hx.corner[0] && Bx === Hx.corner[1] && ox === Hx.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -1471,1234 +1471,1234 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(ff) {
-        let [tf, , If] = ff;
-        const bf = this.api.getTargetedBlock();
-        if (null === bf) return null;
-        const [ef, , Lf] = bf.position;
-        return [ef - Math.floor(tf / 2), Lf - Math.floor(If / 2)]
+      cornerOnTarget(xx) {
+        let [Ex, , Hx] = xx;
+        const Kx = this.api.getTargetedBlock();
+        if (null === Kx) return null;
+        const [rx, , vx] = Kx.position;
+        return [rx - Math.floor(Ex / 2), vx - Math.floor(Hx / 2)]
       }
       playerLevel() {
-        var ff;
-        const [tf, If, bf] = this.api.PU(this.localPlayerId);
-        if (null !== (ff = this.api.getLocalPlayerMovement()) && void 0 !== ff && ff.onGround) return Math.ceil(If - .01);
-        const [ef, Lf, nf] = [Math.floor(tf), Math.floor(If), Math.floor(bf)];
-        for (let Ef = Lf; Ef >= Lf - 2; Ef--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(ef, Ef, nf))) return Ef + 1;
-        return Lf
+        var xx;
+        const [Ex, Hx, Kx] = this.api.kG(this.localPlayerId);
+        if (null !== (xx = this.api.getLocalPlayerMovement()) && void 0 !== xx && xx.onGround) return Math.ceil(Hx - .01);
+        const [rx, vx, Bx] = [Math.floor(Ex), Math.floor(Hx), Math.floor(Kx)];
+        for (let ox = vx; ox >= vx - 2; ox--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(rx, ox, Bx))) return ox + 1;
+        return vx
       }
-      followPlayerLevel(ff) {
-        if (fI(ff)) return !1;
-        const tf = this.playerLevel();
-        return tf !== ff.corner[1] && (ff.corner[1] = tf, !0)
+      followPlayerLevel(xx) {
+        if (NE(xx)) return !1;
+        const Ex = this.playerLevel();
+        return Ex !== xx.corner[1] && (xx.corner[1] = Ex, !0)
       }
-      moveCentreTo(ff, tf, If) {
-        const bf = this.placing,
-          ef = qt(ff, tf, If, bf.corner[1]);
-        if (null !== ef) {
-          const [ff, , tf] = Ff(bf.id, bf.rotation).size;
-          this.moveTo(Math.round(ef[0] - ff / 2), Math.round(ef[1] - tf / 2))
+      moveCentreTo(xx, Ex, Hx) {
+        const Kx = this.placing,
+          rx = LE(xx, Ex, Hx, Kx.corner[1]);
+        if (null !== rx) {
+          const [xx, , Ex] = zx(Kx.id, Kx.rotation).size;
+          this.moveTo(Math.round(rx[0] - xx / 2), Math.round(rx[1] - Ex / 2))
         }
       }
-      moveTo(ff, tf) {
-        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const bf = this.placing;
-        if (fI(bf)) return;
-        const [ef, Lf, nf] = bf.corner;
-        if (this.centreOnPlot(ef, nf) && !this.centreOnPlot(ff, tf, If))
-          if (this.centreOnPlot(ff, nf, If)) tf = nf;
+      moveTo(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const Kx = this.placing;
+        if (NE(Kx)) return;
+        const [rx, vx, Bx] = Kx.corner;
+        if (this.centreOnPlot(rx, Bx) && !this.centreOnPlot(xx, Ex, Hx))
+          if (this.centreOnPlot(xx, Bx, Hx)) Ex = Bx;
           else {
-            if (!this.centreOnPlot(ef, tf, If)) return;
-            ff = ef
-          } ff === ef && tf === nf && If === bf.rotation || (bf.rotation = If, bf.corner = [ff, Lf, tf], bf.moved = !0, bf.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(rx, Ex, Hx)) return;
+            xx = rx
+          } xx === rx && Ex === Bx && Hx === Kx.rotation || (Kx.rotation = Hx, Kx.corner = [xx, vx, Ex], Kx.moved = !0, Kx.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(ff, tf) {
-        let If = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(xx, Ex) {
+        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: bf,
-          corner: ef
-        } = this.placing, [Lf, , nf] = Ff(bf, If).size;
-        return this.api.canModifyBlockAt(ff + Math.floor(Lf / 2), ef[1], tf + Math.floor(nf / 2))
+          id: Kx,
+          corner: rx
+        } = this.placing, [vx, , Bx] = zx(Kx, Hx).size;
+        return this.api.canModifyBlockAt(xx + Math.floor(vx / 2), rx[1], Ex + Math.floor(Bx / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.Os(null)
+        this.placing = null, this.meshes.dispose(), this.ap(null)
       }
       update() {
         const {
-          id: ff,
-          rotation: tf,
-          corner: If,
-          refusals: bf
-        } = this.placing, ef = new xt.k, Lf = [];
-        let nf = !1,
-          Ef = 0;
+          id: xx,
+          rotation: Ex,
+          corner: Hx,
+          refusals: Kx
+        } = this.placing, rx = new ME.j, vx = [];
+        let Bx = !1,
+          ox = 0;
         for (const {
-            offset: Df,
-            block: zf
+            offset: px,
+            block: hx
           }
-          of Ff(ff, tf).cells) {
-          const [ff, tf, bf] = [If[0] + Df[0], If[1] + Df[1], If[2] + Df[2]];
-          Lf.push(ff, tf, bf);
-          const af = !this.api.canModifyBlockAt(ff, tf, bf),
-            df = this.api.getBlockId(ff, tf, bf),
-            sf = !mt(df) && !yt(this.api.blockNameToBlockId(zf), df);
-          nf ||= af, Ef += sf ? 1 : 0, af || sf ? ef.add(ff, tf, bf, xt.f, xt.e) : ef.add(ff, tf, bf, vt(zf), pt, (0, Nt.h)(zf))
+          of zx(xx, Ex).cells) {
+          const [xx, Ex, Kx] = [Hx[0] + px[0], Hx[1] + px[1], Hx[2] + px[2]];
+          vx.push(xx, Ex, Kx);
+          const fx = !this.api.canModifyBlockAt(xx, Ex, Kx),
+            cx = this.api.getBlockId(xx, Ex, Kx),
+            Tx = !VE(cx) && !gE(this.api.blockNameToBlockId(hx), cx);
+          Bx ||= fx, ox += Tx ? 1 : 0, fx || Tx ? rx.add(xx, Ex, Kx, ME.g, ME.d) : rx.add(xx, Ex, Kx, lE(hx), WE, (0, yE.g)(hx))
         }
-        this.chunkWatch.watch(Lf), this.meshes.show(ef.toArray());
-        const af = this.view,
-          df = fI(this.placing),
-          sf = Ht(this.placing, nf);
-        (null === af || void 0 === af ? void 0 : af.id) === ff && af.blocked === nf && af.toClear === Ef && af.waiting === df && af.refusals === bf && af.settled === sf || this.Os({
-          id: ff,
-          blocked: nf,
-          toClear: Ef,
-          waiting: df,
-          refusals: bf,
-          settled: sf
+        this.chunkWatch.watch(vx), this.meshes.show(rx.toArray());
+        const fx = this.view,
+          cx = NE(this.placing),
+          Tx = zE(this.placing, Bx);
+        (null === fx || void 0 === fx ? void 0 : fx.id) === xx && fx.blocked === Bx && fx.toClear === ox && fx.waiting === cx && fx.refusals === Kx && fx.settled === Tx || this.ap({
+          id: xx,
+          blocked: Bx,
+          toClear: ox,
+          waiting: cx,
+          refusals: Kx,
+          settled: Tx
         })
       }
-      Os(ff) {
-        this.view = ff, kf.f.Os(gt, ff, !0)
+      ap(xx) {
+        this.view = xx, tx.l.ap(OE, xx, !0)
       }
     }
 
-    function Ht(ff, tf) {
+    function zE(xx, Ex) {
       let {
-        moved: If,
-        stillSinceMs: bf
-      } = ff;
-      return !tf && performance.now() - bf >= (If ? 1500 : 6e3)
+        moved: Hx,
+        stillSinceMs: Kx
+      } = xx;
+      return !Ex && performance.now() - Kx >= (Hx ? 1500 : 6e3)
     }
 
-    function fI(ff) {
+    function NE(xx) {
       let {
-        sent: tf
-      } = ff;
-      return null !== tf && !tf.timedOut
+        sent: Ex
+      } = xx;
+      return null !== Ex && !Ex.timedOut
     }
-    var tI = If(6282);
-    class II {
-      constructor(ff) {
-        this.placement = ff, this.press = null
+    var CE = Hx(6404);
+    class sE {
+      constructor(xx) {
+        this.placement = xx, this.press = null
       }
-      down(ff) {
+      down(xx) {
         if (null !== this.press) return !1;
         const {
-          id: tf,
-          mouse: If,
-          x: bf,
-          y: ef,
-          atMs: Lf
-        } = ff;
+          id: Ex,
+          mouse: Hx,
+          x: Kx,
+          y: rx,
+          atMs: vx
+        } = xx;
         return this.press = {
-          id: tf,
-          mouse: If,
-          x: bf,
-          y: ef,
-          atMs: Lf,
+          id: Ex,
+          mouse: Hx,
+          x: Kx,
+          y: rx,
+          atMs: vx,
           moved: !1
-        }, If || this.placement.beginDrag(ff.ndcX, ff.ndcY), !0
+        }, Hx || this.placement.beginDrag(xx.ndcX, xx.ndcY), !0
       }
-      move(ff) {
-        const tf = this.press;
-        null !== tf && tf.id === ff.id && (tf.moved ||= Math.hypot(ff.x - tf.x, ff.y - tf.y) > 8), ff.mouse ? this.placement.hoverAt(ff.ndcX, ff.ndcY) : (null === tf || void 0 === tf ? void 0 : tf.id) === ff.id && this.placement.dragTo(ff.ndcX, ff.ndcY)
+      move(xx) {
+        const Ex = this.press;
+        null !== Ex && Ex.id === xx.id && (Ex.moved ||= Math.hypot(xx.x - Ex.x, xx.y - Ex.y) > 8), xx.mouse ? this.placement.hoverAt(xx.ndcX, xx.ndcY) : (null === Ex || void 0 === Ex ? void 0 : Ex.id) === xx.id && this.placement.dragTo(xx.ndcX, xx.ndcY)
       }
-      up(ff) {
-        const tf = this.press;
-        (null === tf || void 0 === tf ? void 0 : tf.id) === ff.id && (this.move(ff), this.end(), !tf.moved && (tf.mouse || ff.atMs - tf.atMs <= 250) && this.placement.tap())
+      up(xx) {
+        const Ex = this.press;
+        (null === Ex || void 0 === Ex ? void 0 : Ex.id) === xx.id && (this.move(xx), this.end(), !Ex.moved && (Ex.mouse || xx.atMs - Ex.atMs <= 250) && this.placement.tap())
       }
-      cancel(ff) {
-        var tf;
-        (null === (tf = this.press) || void 0 === tf ? void 0 : tf.id) === ff && this.end()
+      cancel(xx) {
+        var Ex;
+        (null === (Ex = this.press) || void 0 === Ex ? void 0 : Ex.id) === xx && this.end()
       }
-      leave(ff) {
+      leave(xx) {
         let {
-          id: tf,
-          mouse: If
-        } = ff;
-        If && this.placement.endHover(), this.cancel(tf)
+          id: Ex,
+          mouse: Hx
+        } = xx;
+        Hx && this.placement.endHover(), this.cancel(Ex)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const bI = "PlotsPlacementLayer";
+    const xH = "PlotsPlacementLayer";
 
-    function eI(ff) {
+    function EH(xx) {
       let {
-        placement: tf
-      } = ff;
-      return null === (0, af.f)(gt, tf.getView()) ? null : (0, Pf.jsx)(LI, {
-        placement: tf
+        placement: Ex
+      } = xx;
+      return null === (0, fx.j)(OE, Ex.getView()) ? null : (0, Vx.jsx)(HH, {
+        placement: Ex
       })
     }
 
-    function LI(ff) {
+    function HH(xx) {
       let {
-        placement: tf
-      } = ff;
-      (0, tI.d)(!0, !0, bI);
-      const If = (0, Lf.useMemo)((() => new II(tf)), [tf]);
-      return (0, Pf.jsx)("div", {
+        placement: Ex
+      } = xx;
+      (0, CE.b)(!0, !0, xH);
+      const Hx = (0, vx.useMemo)((() => new sE(Ex)), [Ex]);
+      return (0, Vx.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: ff => {
-          "mouse" === ff.pointerType && 0 !== ff.button || !If.down(nI(ff)) || ff.currentTarget.setPointerCapture(ff.pointerId)
+        onPointerDown: xx => {
+          "mouse" === xx.pointerType && 0 !== xx.button || !Hx.down(KH(xx)) || xx.currentTarget.setPointerCapture(xx.pointerId)
         },
-        onPointerMove: ff => {
-          If.move(nI(ff))
+        onPointerMove: xx => {
+          Hx.move(KH(xx))
         },
-        onPointerUp: ff => {
-          If.up(nI(ff))
+        onPointerUp: xx => {
+          Hx.up(KH(xx))
         },
-        onPointerCancel: ff => {
-          If.cancel(ff.pointerId)
+        onPointerCancel: xx => {
+          Hx.cancel(xx.pointerId)
         },
-        onLostPointerCapture: ff => {
-          If.cancel(ff.pointerId)
+        onLostPointerCapture: xx => {
+          Hx.cancel(xx.pointerId)
         },
-        onPointerLeave: ff => {
-          If.leave(nI(ff))
+        onPointerLeave: xx => {
+          Hx.leave(KH(xx))
         },
         "aria-hidden": !0
       })
     }
 
-    function nI(ff) {
+    function KH(xx) {
       const {
-        left: tf,
-        top: If,
-        width: bf,
-        height: ef
-      } = ff.currentTarget.getBoundingClientRect();
+        left: Ex,
+        top: Hx,
+        width: Kx,
+        height: rx
+      } = xx.currentTarget.getBoundingClientRect();
       return {
-        id: ff.pointerId,
-        mouse: "mouse" === ff.pointerType,
-        x: ff.clientX,
-        y: ff.clientY,
-        ndcX: (ff.clientX - tf) / bf * 2 - 1,
-        ndcY: 1 - (ff.clientY - If) / ef * 2,
-        atMs: ff.timeStamp
+        id: xx.pointerId,
+        mouse: "mouse" === xx.pointerType,
+        x: xx.clientX,
+        y: xx.clientY,
+        ndcX: (xx.clientX - Ex) / Kx * 2 - 1,
+        ndcY: 1 - (xx.clientY - Hx) / rx * 2,
+        atMs: xx.timeStamp
       }
     }
 
-    function EI() {
-      return (0, Ut.n)().some((ff => ff !== Ut.e && ff !== bI))
+    function rH() {
+      return (0, YE.n)().some((xx => xx !== YE.b && xx !== xH))
     }
-    const aI = 2500;
+    const vH = 2500;
 
-    function dI(ff) {
+    function BH(xx) {
       let {
-        hud: tf,
-        guide: If,
-        tracker: bf,
-        placement: ef,
-        children: nf
-      } = ff;
+        hud: Ex,
+        guide: Hx,
+        tracker: Kx,
+        placement: rx,
+        children: Bx
+      } = xx;
       const {
-        t: Df
-      } = (0, sf.B)(), {
-        isTouchScreen: zf
-      } = (0, Ef.m)(["isTouchScreen"]), uf = (0, af.f)(et, tf.getGuide()), Xf = (0, af.f)(bt, tf.getPlot()), of = (0, af.f)(Hf, bf.get()), Cf = function(ff) {
+        t: px
+      } = (0, Tx.J)(), {
+        isTouchScreen: hx
+      } = (0, ox.j)(["isTouchScreen"]), Px = (0, fx.j)(HE, Ex.getGuide()), Zx = (0, fx.j)(EE, Ex.getPlot()), jx = (0, fx.j)(Nx, Kx.get()), Yx = function(xx) {
         const {
-          openInGameMenuName: tf,
-          openEverythingMenuName: If,
-          loadingOverlayVisible: bf
-        } = (0, Ef.m)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), ef = (0, Jt.e)(), [nf, df] = (0, Lf.useState)(EI);
-        (0, Lf.useEffect)((() => {
-          const ff = () => {
-            df(EI())
+          openInGameMenuName: Ex,
+          openEverythingMenuName: Hx,
+          loadingOverlayVisible: Kx
+        } = (0, ox.j)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), rx = (0, SE.b)(), [Bx, cx] = (0, vx.useState)(rH);
+        (0, vx.useEffect)((() => {
+          const xx = () => {
+            cx(rH())
           };
-          ff();
-          const tf = (0, Ut.l)(ff),
-            If = (0, Ut.k)(ff);
+          xx();
+          const Ex = (0, YE.j)(xx),
+            Hx = (0, YE.i)(xx);
           return () => {
-            tf(), If()
+            Ex(), Hx()
           }
         }), []);
-        const sf = (0, af.f)(gt, ff.getView()),
-          Df = "clientGame" === tf;
+        const Tx = (0, fx.j)(OE, xx.getView()),
+          px = "clientGame" === Ex;
         return {
-          hudHidden: ef || bf,
-          journalOpen: Df,
-          covered: nf || null !== If || null !== tf && !Df,
-          placing: null === sf ? null : sf.settled ? "placeBuild" : "placeSpot"
+          hudHidden: rx || Kx,
+          journalOpen: px,
+          covered: Bx || null !== Hx || null !== Ex && !px,
+          placing: null === Tx ? null : Tx.settled ? "placeBuild" : "placeSpot"
         }
-      }(ef), wf = function(ff, tf, If) {
-        return "none" === ff[0] || If.hudHidden || If.journalOpen || If.covered ? null : null !== If.placing ? If.placing : null !== tf ? "build" : "choose" === ff[1] ? "openJournal" : null
-      }(uf, null === of ? null : of.id, Cf), Uf = function() {
-        const [ff, tf] = (0, Lf.useState)(null), [If, bf] = (0, Lf.useState)(!1);
-        return (0, af.e)(Lt, (() => {
-          tf(performance.now())
-        })), (0, Lf.useEffect)((() => {
-          if (null === ff) return;
-          const tf = window.setTimeout((() => {
-              bf(!0)
-            }), aI),
-            If = window.setTimeout((() => {
-              bf(!1)
+      }(rx), Sx = function(xx, Ex, Hx) {
+        return "none" === xx[0] || Hx.hudHidden || Hx.journalOpen || Hx.covered ? null : null !== Hx.placing ? Hx.placing : null !== Ex ? "build" : "choose" === xx[1] ? "openJournal" : null
+      }(Px, null === jx ? null : jx.id, Yx), dx = function() {
+        const [xx, Ex] = (0, vx.useState)(null), [Hx, Kx] = (0, vx.useState)(!1);
+        return (0, fx.g)(KE, (() => {
+          Ex(performance.now())
+        })), (0, vx.useEffect)((() => {
+          if (null === xx) return;
+          const Ex = window.setTimeout((() => {
+              Kx(!0)
+            }), vH),
+            Hx = window.setTimeout((() => {
+              Kx(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(tf), window.clearTimeout(If)
+            window.clearTimeout(Ex), window.clearTimeout(Hx)
           }
-        }), [ff]), If
-      }() && !Cf.hudHidden && !Cf.covered && !Cf.journalOpen && null === Cf.placing, [Jf, rf] = (0, Lf.useState)(!1);
-      (0, Lf.useEffect)((() => {
-        Cf.journalOpen && rf(!0)
-      }), [Cf.journalOpen]);
-      const [Tf, kf] = (0, Lf.useState)(null), [Kf, lf] = (0, Lf.useState)(null), [Bf, Qf] = (0, Lf.useState)(null), Yf = (0, Lf.useMemo)((() => ({
-        hint: wf,
-        journalRef: kf,
-        placementCardRef: lf,
-        buildRef: Qf
-      })), [wf]), Af = "plot" === Xf[0] && "own" === Xf[5], Sf = zf && !Jf && Af ? {
-        onSkip: If.skip
+        }), [xx]), Hx
+      }() && !Yx.hudHidden && !Yx.covered && !Yx.journalOpen && null === Yx.placing, [Gx, ux] = (0, vx.useState)(!1);
+      (0, vx.useEffect)((() => {
+        Yx.journalOpen && ux(!0)
+      }), [Yx.journalOpen]);
+      const [ax, tx] = (0, vx.useState)(null), [Ax, bx] = (0, vx.useState)(null), [Qx, nx] = (0, vx.useState)(null), wx = (0, vx.useMemo)((() => ({
+        hint: Sx,
+        journalRef: tx,
+        placementCardRef: bx,
+        buildRef: nx
+      })), [Sx]), Dx = "plot" === Zx[0] && "own" === Zx[5], Fx = hx && !Gx && Dx ? {
+        onSkip: Hx.skip
       } : null;
-      return (0, Pf.jsxs)(Of.Provider, {
-        value: Yf,
-        children: [nf, "openJournal" === wf && null !== Tf && (0, Pf.jsx)(zt, {
-          target: Tf,
+      return (0, Vx.jsxs)(Rx.Provider, {
+        value: wx,
+        children: [Bx, "openJournal" === Sx && null !== ax && (0, Vx.jsx)(TE, {
+          target: ax,
           placement: "left",
-          spotlight: Sf,
-          children: zf ? Df("plotsGame:guideOpenJournal") : Df("plotsGame:guideOpenJournalKeys", {
-            key: (0, df.o)(yf)
+          spotlight: Fx,
+          children: hx ? px("plotsGame:guideOpenJournal") : px("plotsGame:guideOpenJournalKeys", {
+            key: (0, cx.l)(Ix)
           })
-        }), "placeSpot" === wf && null !== Kf && (0, Pf.jsxs)(Pf.Fragment, {
-          children: [zf && (0, Pf.jsx)(wt, {}), (0, Pf.jsx)(zt, {
-            target: Kf,
+        }), "placeSpot" === Sx && null !== Ax && (0, Vx.jsxs)(Vx.Fragment, {
+          children: [hx && (0, Vx.jsx)(jE, {}), (0, Vx.jsx)(TE, {
+            target: Ax,
             placement: "top",
-            children: Df(zf ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: px(hx ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === wf && null !== Bf && null !== Kf && (0, Pf.jsx)(zt, {
-          target: zf ? Bf : Kf,
+        }), "placeBuild" === Sx && null !== Qx && null !== Ax && (0, Vx.jsx)(TE, {
+          target: hx ? Qx : Ax,
           placement: "top",
-          children: Df(zf ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === wf && null !== of && (0, Pf.jsx)(ot, {
-          progress: of,
-          guide: If
-        }), Uf && null !== Tf && (0, Pf.jsx)(zt, {
-          target: Tf,
+          children: px(hx ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === Sx && null !== jx && (0, Vx.jsx)(PE, {
+          progress: jx,
+          guide: Hx
+        }), dx && null !== ax && (0, Vx.jsx)(TE, {
+          target: ax,
           placement: "left",
-          children: Df("plotsGame:guideMoreBuilds")
+          children: px("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var cI = If(64294),
-      sI = If(64300);
-    class DI {
-      constructor(ff, tf, If) {
-        this.api = ff, this.localPlayerId = tf, this.nextCell = If, this.hand = null, this.skip = () => {
+    var oH = Hx(64284),
+      fH = Hx(64291);
+    class cH {
+      constructor(xx, Ex, Hx) {
+        this.api = xx, this.localPlayerId = Ex, this.nextCell = Hx, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = ff => {
-          this.hand = ff
+        }, this.bindHand = xx => {
+          this.hand = xx
         }
       }
-      afterRender(ff) {
-        const tf = this.hand;
-        if (null === tf) return;
-        const If = this.nextCell.get();
-        if (null === If) return void(0, cI.d)(tf, !0);
-        const bf = (0, sI.c)(tf, ff, this.api.getPositionView(this.localPlayerId), If, 1, 40);
-        null !== bf && (0, cI.b)(tf, Math.round(100 * bf.x) / 100, Math.round(100 * bf.y) / 100)
+      afterRender(xx) {
+        const Ex = this.hand;
+        if (null === Ex) return;
+        const Hx = this.nextCell.get();
+        if (null === Hx) return void(0, oH.d)(Ex, !0);
+        const Kx = (0, fH.c)(Ex, xx, this.api.getPositionView(this.localPlayerId), Hx, 1, 40);
+        null !== Kx && (0, oH.b)(Ex, Math.round(100 * Kx.x) / 100, Math.round(100 * Kx.y) / 100)
       }
     }
-    var zI = If(1768),
-      uI = If(6271),
-      XI = If(1153);
-    const oI = {
-        farm_hut: If.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: If.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: If.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: If.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: If.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: If.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: If.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: If.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: If.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: If.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: If.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: If.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var TH = Hx(1772),
+      pH = Hx(6412),
+      hH = Hx(1124);
+    const PH = {
+        farm_hut: Hx.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: Hx.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: Hx.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: Hx.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: Hx.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: Hx.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: Hx.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: Hx.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: Hx.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: Hx.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: Hx.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: Hx.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      CI = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      wI = ["market_stand", "rusticHome_tent", "farm_hut"].map((ff => ({
-        id: ff,
-        blocks: Ff(ff, 0).cells.length
-      }))).sort(((ff, tf) => ff.blocks - tf.blocks)).map(((ff, tf) => ({
-        ...ff,
-        effortKey: CI[tf]
+      ZH = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      jH = ["market_stand", "rusticHome_tent", "farm_hut"].map((xx => ({
+        id: xx,
+        blocks: zx(xx, 0).cells.length
+      }))).sort(((xx, Ex) => xx.blocks - Ex.blocks)).map(((xx, Ex) => ({
+        ...xx,
+        effortKey: ZH[Ex]
       })));
 
-    function UI(ff) {
+    function YH(xx) {
       let {
-        onBuild: tf
-      } = ff;
+        onBuild: Ex
+      } = xx;
       const {
-        t: If
-      } = (0, sf.B)();
-      return (0, Pf.jsx)("div", {
+        t: Hx
+      } = (0, Tx.J)();
+      return (0, Vx.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, Pf.jsxs)("div", {
+        children: (0, Vx.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, Pf.jsx)("h3", {
+          children: [(0, Vx.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: If("plotsGame:guidePickTitle")
-          }), (0, Pf.jsxs)("p", {
+            children: Hx("plotsGame:guidePickTitle")
+          }), (0, Vx.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, Pf.jsx)("img", {
-              src: dt,
+            children: [(0, Vx.jsx)("img", {
+              src: BE,
               alt: "",
               draggable: !1
-            }), If("plotsGame:guidePickNote")]
-          }), (0, Pf.jsx)("div", {
+            }), Hx("plotsGame:guidePickNote")]
+          }), (0, Vx.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: wI.map((ff => {
+            children: jH.map((xx => {
               let {
-                id: bf,
-                blocks: ef,
-                effortKey: Lf
-              } = ff;
-              return (0, Pf.jsxs)("article", {
+                id: Kx,
+                blocks: rx,
+                effortKey: vx
+              } = xx;
+              return (0, Vx.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, Pf.jsx)("button", {
+                children: [(0, Vx.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    tf(bf)
+                    Ex(Kx)
                   },
-                  children: (0, Pf.jsx)("img", {
-                    src: oI[bf],
+                  children: (0, Vx.jsx)("img", {
+                    src: PH[Kx],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, Pf.jsxs)("div", {
+                }), (0, Vx.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, Pf.jsxs)("span", {
+                  children: [(0, Vx.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, Pf.jsx)("span", {
+                    children: [(0, Vx.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: If(Qf(bf).displayName.translationKey)
-                    }), (0, Pf.jsx)("span", {
+                      children: Hx(nx(Kx).displayName.translationKey)
+                    }), (0, Vx.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: If(Lf)
-                    }), (0, Pf.jsx)("span", {
+                      children: Hx(vx)
+                    }), (0, Vx.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: If("plotsGame:journalBlocks", {
-                        blocks: String(ef)
+                      children: Hx("plotsGame:journalBlocks", {
+                        blocks: String(rx)
                       })
                     })]
-                  }), (0, Pf.jsx)(zI.q, {
+                  }), (0, Vx.jsx)(TH.m, {
                     onClick: () => {
-                      tf(bf)
+                      Ex(Kx)
                     },
-                    children: If("plotsGame:placementBuild")
+                    children: Hx("plotsGame:placementBuild")
                   })]
                 })]
-              }, bf)
+              }, Kx)
             }))
           })]
         })
       })
     }
 
-    function JI(ff) {
+    function SH(xx) {
       let {
-        direction: tf,
-        disabled: If,
-        onTurn: bf
-      } = ff;
+        direction: Ex,
+        disabled: Hx,
+        onTurn: Kx
+      } = xx;
       const {
-        t: ef
-      } = (0, sf.B)();
-      return (0, Pf.jsx)("div", {
-        className: zf()("PlotsJournalArrow", tf),
-        children: (0, Pf.jsx)(zI.i, {
-          disabled: If,
-          ariaLabel: ef("Forward" === tf ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: rx
+      } = (0, Tx.J)();
+      return (0, Vx.jsx)("div", {
+        className: hx()("PlotsJournalArrow", Ex),
+        children: (0, Vx.jsx)(TH.f, {
+          disabled: Hx,
+          ariaLabel: rx("Forward" === Ex ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            bf(tf)
+            Kx(Ex)
           },
-          children: (0, Pf.jsx)(Cf.b, {
+          children: (0, Vx.jsx)(Yx.c, {
             name: "angle-up"
           })
         })
       })
     }
-    var rI = If(5135);
-    const TI = {
+    var dH = Hx(5239);
+    const GH = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function OI(ff) {
+    function uH(xx) {
       let {
-        page: tf,
-        building: If,
-        onBuild: bf,
-        onPutAway: ef
-      } = ff;
+        page: Ex,
+        building: Hx,
+        onBuild: Kx,
+        onPutAway: rx
+      } = xx;
       const {
-        t: Lf
-      } = (0, sf.B)(), {
-        displayName: nf,
-        tier: Ef
-      } = Qf(tf.id), af = Ff(tf.id, 0).cells.length, df = "locked" === tf.state, Df = If ? zI.i : zI.q;
-      return (0, Pf.jsxs)("article", {
-        className: zf()("PlotsJournalPage", {
-          Locked: df
+        t: vx
+      } = (0, Tx.J)(), {
+        displayName: Bx,
+        tier: ox
+      } = nx(Ex.id), fx = zx(Ex.id, 0).cells.length, cx = "locked" === Ex.state, px = Hx ? TH.f : TH.m;
+      return (0, Vx.jsxs)("article", {
+        className: hx()("PlotsJournalPage", {
+          Locked: cx
         }),
-        children: [(0, Pf.jsx)("h3", {
+        children: [(0, Vx.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: Lf(nf.translationKey)
-        }), (0, Pf.jsxs)("div", {
+          children: vx(Bx.translationKey)
+        }), (0, Vx.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [Lf(TI[Ef]), " \xb7 ", Lf("plotsGame:journalBlocks", {
-            blocks: String(af)
+          children: [vx(GH[ox]), " \xb7 ", vx("plotsGame:journalBlocks", {
+            blocks: String(fx)
           })]
-        }), (0, Pf.jsxs)("div", {
+        }), (0, Vx.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [Bf.map((ff => (0, Pf.jsx)("img", {
-            className: zf()({
-              Shown: ff === tf.id
+          children: [Qx.map((xx => (0, Vx.jsx)("img", {
+            className: hx()({
+              Shown: xx === Ex.id
             }),
-            src: oI[ff],
+            src: PH[xx],
             alt: "",
             draggable: !1
-          }, ff))), "completed" === tf.state && (0, Pf.jsx)("span", {
+          }, xx))), "completed" === Ex.state && (0, Vx.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: Lf("plotsGame:journalBuilt")
-          }), df && (0, Pf.jsx)("span", {
+            children: vx("plotsGame:journalBuilt")
+          }), cx && (0, Vx.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, Pf.jsx)(Cf.b, {
+            children: (0, Vx.jsx)(Yx.c, {
               name: "lock"
             })
           })]
-        }), null !== tf.note && (0, Pf.jsx)("p", {
+        }), null !== Ex.note && (0, Vx.jsx)("p", {
           className: "PlotsJournalNote",
-          children: Lf(tf.note)
-        }), (0, Pf.jsxs)("div", {
+          children: vx(Ex.note)
+        }), (0, Vx.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === tf.state && (0, Pf.jsx)("p", {
+          children: ["locked" === Ex.state && (0, Vx.jsx)("p", {
             className: "PlotsJournalHint",
-            children: Lf("plotsGame:journalLocked", {
-              name: Lf(Qf(tf.unlockedBy).displayName.translationKey)
+            children: vx("plotsGame:journalLocked", {
+              name: vx(nx(Ex.unlockedBy).displayName.translationKey)
             })
-          }), tf.active && (0, Pf.jsxs)(Pf.Fragment, {
-            children: [(0, Pf.jsx)("p", {
+          }), Ex.active && (0, Vx.jsxs)(Vx.Fragment, {
+            children: [(0, Vx.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: Lf("plotsGame:journalBuilding")
-            }), (0, Pf.jsx)(zI.k, {
-              onClick: ef,
-              children: Lf("plotsGame:journalPutAway")
+              children: vx("plotsGame:journalBuilding")
+            }), (0, Vx.jsx)(TH.i, {
+              onClick: rx,
+              children: vx("plotsGame:journalPutAway")
             })]
-          }), !df && !tf.active && (0, Pf.jsx)(Df, {
+          }), !cx && !Ex.active && (0, Vx.jsx)(px, {
             onClick: () => {
-              bf(tf.id)
+              Kx(Ex.id)
             },
-            children: Lf("plotsGame:placementBuild")
+            children: vx("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function kI(ff) {
+    function aH(xx) {
       let {
-        className: tf,
-        page: If,
-        hidden: bf,
-        building: ef,
-        journal: nf
-      } = ff;
-      const Ef = (0, Lf.useRef)(null);
-      return (0, rI.d)(Ef, bf), (0, Pf.jsxs)("div", {
-        ref: Ef,
-        className: zf()("PlotsJournalSide", tf),
-        children: [void 0 !== If && (0, Pf.jsx)(OI, {
-          page: If,
-          building: ef,
-          onBuild: nf.build,
-          onPutAway: nf.putAway
-        }), void 0 === If && (0, Pf.jsx)("div", {
+        className: Ex,
+        page: Hx,
+        hidden: Kx,
+        building: rx,
+        journal: Bx
+      } = xx;
+      const ox = (0, vx.useRef)(null);
+      return (0, dH.e)(ox, Kx), (0, Vx.jsxs)("div", {
+        ref: ox,
+        className: hx()("PlotsJournalSide", Ex),
+        children: [void 0 !== Hx && (0, Vx.jsx)(uH, {
+          page: Hx,
+          building: rx,
+          onBuild: Bx.build,
+          onPutAway: Bx.putAway
+        }), void 0 === Hx && (0, Vx.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var KI = If(2364);
+    var RH = Hx(2391);
 
-    function lI(ff) {
-      return Math.cos((0, KI.i)(ff))
+    function tH(xx) {
+      return Math.cos((0, RH.l)(xx))
     }
 
-    function BI(ff) {
-      return (0, KI.u)(Math.acos(Bt.d.clamp(ff, -1, 1)))
+    function AH(xx) {
+      return (0, RH.w)(Math.acos(AE.e.clamp(xx, -1, 1)))
     }
 
-    function QI(ff, tf, If, bf, ef) {
-      const Lf = Math.abs(tf - ff),
-        nf = (0, KI.u)(ef / (If * Math.abs(Math.sin((0, KI.i)(ff))))),
-        Ef = 450 * Math.min(1, Lf / bf),
-        af = nf > 0 ? 3 * Lf / nf : 1 / 0;
-      return Math.round(Math.max(120, Math.min(Ef, af)))
+    function bH(xx, Ex, Hx, Kx, rx) {
+      const vx = Math.abs(Ex - xx),
+        Bx = (0, RH.w)(rx / (Hx * Math.abs(Math.sin((0, RH.l)(xx))))),
+        ox = 450 * Math.min(1, vx / Kx),
+        fx = Bx > 0 ? 3 * vx / Bx : 1 / 0;
+      return Math.round(Math.max(120, Math.min(ox, fx)))
     }
-    class YI {
+    class QH {
       constructor() {
         this.samples = []
       }
-      add(ff, tf) {
+      add(xx, Ex) {
         for (this.samples.push({
-            x: ff,
-            at: tf
-          }); tf - this.samples[0].at > 100;) this.samples.shift()
+            x: xx,
+            at: Ex
+          }); Ex - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const ff = this.samples[0],
-          tf = this.samples[this.samples.length - 1];
-        return tf.at > ff.at ? (tf.x - ff.x) / (tf.at - ff.at) : 0
+        const xx = this.samples[0],
+          Ex = this.samples[this.samples.length - 1];
+        return Ex.at > xx.at ? (Ex.x - xx.x) / (Ex.at - xx.at) : 0
       }
     }
-    var AI = If(4534);
+    var nH = Hx(4631);
 
-    function SI(ff) {
-      return BI(new DOMMatrixReadOnly(getComputedStyle(ff).transform).m11)
+    function wH(xx) {
+      return AH(new DOMMatrixReadOnly(getComputedStyle(xx).transform).m11)
     }
 
-    function VI(ff, tf) {
-      ff.style.transform = `rotateY(${-tf}deg)`, ff.classList.add("Turning")
+    function DH(xx, Ex) {
+      xx.style.transform = `rotateY(${-Ex}deg)`, xx.classList.add("Turning")
     }
 
-    function jI(ff, tf, If) {
-      const [bf, ef] = (0, Lf.useState)(If), nf = (0, Lf.useRef)(null), Ef = (0, Lf.useRef)(null), af = (0, Lf.useRef)({
+    function FH(xx, Ex, Hx) {
+      const [Kx, rx] = (0, vx.useState)(Hx), Bx = (0, vx.useRef)(null), ox = (0, vx.useRef)(null), fx = (0, vx.useRef)({
         Forward: null,
         Back: null
-      }), df = tf ? 2 : 1, sf = tf ? 180 : 90, Df = bf - bf % df, zf = Df > 0, uf = Df + df < ff, Xf = (0, Lf.useCallback)((() => {
-        const ff = Ef.current;
-        return null === ff ? Df : (Ef.current = null, ff.animation.cancel(), (tf = af.current[ff.direction]).style.transform = "", tf.classList.remove("Turning"), null === ff.next ? Df : (ef(ff.next), ff.next));
-        var tf
-      }), [Df]), of = (0, Lf.useCallback)(((ff, tf, If, bf) => {
-        const ef = af.current[ff],
-          Lf = SI(ef),
-          nf = tf === ("Forward" === ff) ? sf : 0;
-        VI(ef, nf);
-        const Df = ef.animate([{
-          transform: `rotateY(${-Lf}deg)`
+      }), cx = Ex ? 2 : 1, Tx = Ex ? 180 : 90, px = Kx - Kx % cx, hx = px > 0, Px = px + cx < xx, Zx = (0, vx.useCallback)((() => {
+        const xx = ox.current;
+        return null === xx ? px : (ox.current = null, xx.animation.cancel(), (Ex = fx.current[xx.direction]).style.transform = "", Ex.classList.remove("Turning"), null === xx.next ? px : (rx(xx.next), xx.next));
+        var Ex
+      }), [px]), jx = (0, vx.useCallback)(((xx, Ex, Hx, Kx) => {
+        const rx = fx.current[xx],
+          vx = wH(rx),
+          Bx = Ex === ("Forward" === xx) ? Tx : 0;
+        DH(rx, Bx);
+        const px = rx.animate([{
+          transform: `rotateY(${-vx}deg)`
         }, {
-          transform: `rotateY(${-nf}deg)`
+          transform: `rotateY(${-Bx}deg)`
         }], {
-          duration: (0, AI.d)() ? 0 : QI(Lf, nf, ef.offsetWidth, sf, nf > Lf ? -If : If),
+          duration: (0, nH.b)() ? 0 : bH(vx, Bx, rx.offsetWidth, Tx, Bx > vx ? -Hx : Hx),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        Ef.current = {
-          direction: ff,
-          animation: Df,
-          next: tf ? bf + ("Forward" === ff ? df : -df) : null
-        }, Df.onfinish = () => {
-          var ff;
-          (null === (ff = Ef.current) || void 0 === ff ? void 0 : ff.animation) === Df && Xf()
+        ox.current = {
+          direction: xx,
+          animation: px,
+          next: Ex ? Kx + ("Forward" === xx ? cx : -cx) : null
+        }, px.onfinish = () => {
+          var xx;
+          (null === (xx = ox.current) || void 0 === xx ? void 0 : xx.animation) === px && Zx()
         }
-      }), [df, sf, Xf]), Cf = (0, Lf.useCallback)((tf => {
-        if (null !== nf.current) return;
-        const If = Xf();
-        ("Forward" === tf ? If + df < ff : If > 0) && of(tf, !0, 0, If)
-      }), [Xf, of, df, ff]);
-      (0, Lf.useEffect)((() => () => {
-        var ff;
-        null === (ff = Ef.current) || void 0 === ff || ff.animation.cancel()
-      }), []), (0, Lf.useEffect)((() => {
-        const ff = ff => {
-          var tf;
-          ff.pointerId !== (null === (tf = nf.current) || void 0 === tf ? void 0 : tf.pointerId) || nf.current.following || (nf.current = null)
+      }), [cx, Tx, Zx]), Yx = (0, vx.useCallback)((Ex => {
+        if (null !== Bx.current) return;
+        const Hx = Zx();
+        ("Forward" === Ex ? Hx + cx < xx : Hx > 0) && jx(Ex, !0, 0, Hx)
+      }), [Zx, jx, cx, xx]);
+      (0, vx.useEffect)((() => () => {
+        var xx;
+        null === (xx = ox.current) || void 0 === xx || xx.animation.cancel()
+      }), []), (0, vx.useEffect)((() => {
+        const xx = xx => {
+          var Ex;
+          xx.pointerId !== (null === (Ex = Bx.current) || void 0 === Ex ? void 0 : Ex.pointerId) || Bx.current.following || (Bx.current = null)
         };
-        return window.addEventListener("pointerup", ff), () => {
-          window.removeEventListener("pointerup", ff)
+        return window.addEventListener("pointerup", xx), () => {
+          window.removeEventListener("pointerup", xx)
         }
       }), []);
-      const wf = (ff, tf, If) => {
-          const bf = function(ff, tf, If, bf) {
-            return (ff < 0 ? If : bf) ? Bt.d.clampAbs(ff, tf) : Math.sign(ff) * tf * (1 - 1 / (.55 * Math.abs(ff) / tf + 1))
-          }(ff.base + If, df * ff.width, uf, zf);
-          return "Forward" === tf ? Math.min(bf, 0) : Math.max(bf, 0)
+      const Sx = (xx, Ex, Hx) => {
+          const Kx = function(xx, Ex, Hx, Kx) {
+            return (xx < 0 ? Hx : Kx) ? AE.e.clampAbs(xx, Ex) : Math.sign(xx) * Ex * (1 - 1 / (.55 * Math.abs(xx) / Ex + 1))
+          }(xx.base + Hx, cx * xx.width, Px, hx);
+          return "Forward" === Ex ? Math.min(Kx, 0) : Math.max(Kx, 0)
         },
-        Uf = (ff, tf) => {
-          const If = nf.current;
-          if (nf.current = null, null === If.direction) return;
-          If.speed.add(ff, tf);
-          const bf = If.speed.get(),
-            ef = wf(If, If.direction, ff - If.x);
-          of(If.direction, null !== function(ff, tf, If, bf, ef) {
-            if (Math.abs(tf) >= .3 ? Math.sign(tf) !== Math.sign(ff) : Math.abs(ff) < .5 * If) return null;
-            const Lf = ff < 0 ? "Forward" : "Back";
-            return ("Forward" === Lf ? bf : ef) ? Lf : null
-          }(ef, bf, df * If.width, uf, zf), bf, Df)
+        dx = (xx, Ex) => {
+          const Hx = Bx.current;
+          if (Bx.current = null, null === Hx.direction) return;
+          Hx.speed.add(xx, Ex);
+          const Kx = Hx.speed.get(),
+            rx = Sx(Hx, Hx.direction, xx - Hx.x);
+          jx(Hx.direction, null !== function(xx, Ex, Hx, Kx, rx) {
+            if (Math.abs(Ex) >= .3 ? Math.sign(Ex) !== Math.sign(xx) : Math.abs(xx) < .5 * Hx) return null;
+            const vx = xx < 0 ? "Forward" : "Back";
+            return ("Forward" === vx ? Kx : rx) ? vx : null
+          }(rx, Kx, cx * Hx.width, Px, hx), Kx, px)
         },
-        Jf = {
-          onPointerDown: ff => {
-            var tf;
-            if (!ff.isPrimary || 0 !== ff.button || null !== Ef.current && null !== ff.target.closest("button")) return;
-            const If = new YI;
-            If.add(ff.clientX, ff.timeStamp);
-            const bf = af.current.Forward.offsetWidth,
-              ef = Ef.current;
-            Ef.current = null;
-            let Lf = 0;
-            if (null !== ef) {
-              const tf = af.current[ef.direction],
-                If = SI(tf);
-              ef.animation.cancel(), VI(tf, If), Lf = function(ff, tf, If, bf) {
-                return (ff < 0 ? If : bf) ? ff : Math.sign(ff) * tf * (1 / (1 - Math.min(Math.abs(ff) / tf, .99)) - 1) / .55
-              }(function(ff, tf, If, bf) {
-                return If * (lI(tf) - lI("Forward" === ff ? 0 : bf))
-              }(ef.direction, If, bf, sf), df * bf, uf, zf), ff.currentTarget.setPointerCapture(ff.pointerId)
+        Gx = {
+          onPointerDown: xx => {
+            var Ex;
+            if (!xx.isPrimary || 0 !== xx.button || null !== ox.current && null !== xx.target.closest("button")) return;
+            const Hx = new QH;
+            Hx.add(xx.clientX, xx.timeStamp);
+            const Kx = fx.current.Forward.offsetWidth,
+              rx = ox.current;
+            ox.current = null;
+            let vx = 0;
+            if (null !== rx) {
+              const Ex = fx.current[rx.direction],
+                Hx = wH(Ex);
+              rx.animation.cancel(), DH(Ex, Hx), vx = function(xx, Ex, Hx, Kx) {
+                return (xx < 0 ? Hx : Kx) ? xx : Math.sign(xx) * Ex * (1 / (1 - Math.min(Math.abs(xx) / Ex, .99)) - 1) / .55
+              }(function(xx, Ex, Hx, Kx) {
+                return Hx * (tH(Ex) - tH("Forward" === xx ? 0 : Kx))
+              }(rx.direction, Hx, Kx, Tx), cx * Kx, Px, hx), xx.currentTarget.setPointerCapture(xx.pointerId)
             }
-            nf.current = {
-              pointerId: ff.pointerId,
-              x: ff.clientX,
-              y: ff.clientY,
-              base: Lf,
-              width: bf,
-              following: null !== ef,
-              direction: null !== (tf = null === ef || void 0 === ef ? void 0 : ef.direction) && void 0 !== tf ? tf : null,
-              speed: If
+            Bx.current = {
+              pointerId: xx.pointerId,
+              x: xx.clientX,
+              y: xx.clientY,
+              base: vx,
+              width: Kx,
+              following: null !== rx,
+              direction: null !== (Ex = null === rx || void 0 === rx ? void 0 : rx.direction) && void 0 !== Ex ? Ex : null,
+              speed: Hx
             }
           },
-          onPointerMove: ff => {
-            const tf = nf.current;
-            if (null === tf || ff.pointerId !== tf.pointerId) return;
-            if (0 === ff.buttons) return void Uf(ff.clientX, ff.timeStamp);
-            const If = ff.clientX - tf.x;
-            !tf.following && function(ff, tf) {
-              return Math.abs(ff) > 8 && Math.abs(ff) > Math.abs(tf)
-            }(If, ff.clientY - tf.y) && (tf.following = !0, tf.direction = If < 0 ? "Forward" : "Back", ff.currentTarget.setPointerCapture(ff.pointerId)), null !== tf.direction && (tf.speed.add(ff.clientX, ff.timeStamp), VI(af.current[tf.direction], function(ff, tf, If, bf) {
-              const ef = If * lI("Forward" === ff ? 0 : bf) + tf;
-              return Bt.d.clamp(BI(ef / If), 0, bf)
-            }(tf.direction, wf(tf, tf.direction, If), tf.width, sf)))
+          onPointerMove: xx => {
+            const Ex = Bx.current;
+            if (null === Ex || xx.pointerId !== Ex.pointerId) return;
+            if (0 === xx.buttons) return void dx(xx.clientX, xx.timeStamp);
+            const Hx = xx.clientX - Ex.x;
+            !Ex.following && function(xx, Ex) {
+              return Math.abs(xx) > 8 && Math.abs(xx) > Math.abs(Ex)
+            }(Hx, xx.clientY - Ex.y) && (Ex.following = !0, Ex.direction = Hx < 0 ? "Forward" : "Back", xx.currentTarget.setPointerCapture(xx.pointerId)), null !== Ex.direction && (Ex.speed.add(xx.clientX, xx.timeStamp), DH(fx.current[Ex.direction], function(xx, Ex, Hx, Kx) {
+              const rx = Hx * tH("Forward" === xx ? 0 : Kx) + Ex;
+              return AE.e.clamp(AH(rx / Hx), 0, Kx)
+            }(Ex.direction, Sx(Ex, Ex.direction, Hx), Ex.width, Tx)))
           },
-          onPointerUp: ff => {
-            var tf;
-            ff.pointerId === (null === (tf = nf.current) || void 0 === tf ? void 0 : tf.pointerId) && Uf(ff.clientX, ff.timeStamp)
+          onPointerUp: xx => {
+            var Ex;
+            xx.pointerId === (null === (Ex = Bx.current) || void 0 === Ex ? void 0 : Ex.pointerId) && dx(xx.clientX, xx.timeStamp)
           },
-          onPointerCancel: ff => {
-            const tf = nf.current;
-            ff.pointerId === (null === tf || void 0 === tf ? void 0 : tf.pointerId) && (nf.current = null, null !== tf.direction && of(tf.direction, !1, 0, Df))
+          onPointerCancel: xx => {
+            const Ex = Bx.current;
+            xx.pointerId === (null === Ex || void 0 === Ex ? void 0 : Ex.pointerId) && (Bx.current = null, null !== Ex.direction && jx(Ex.direction, !1, 0, px))
           }
         };
       return {
-        first: Df,
-        step: df,
-        canGoBack: zf,
-        canGoForward: uf,
-        turnPage: Cf,
-        leaves: af,
-        pagesHandlers: Jf
+        first: px,
+        step: cx,
+        canGoBack: hx,
+        canGoForward: Px,
+        turnPage: Yx,
+        leaves: fx,
+        pagesHandlers: Gx
       }
     }
 
-    function RI(ff, tf) {
-      return ff > tf && ff >= 600
+    function XH(xx, Ex) {
+      return xx > Ex && xx >= 600
     }
 
-    function PI(ff) {
+    function qH(xx) {
       let {
-        journal: tf,
-        hud: If,
-        guide: bf
-      } = ff;
+        journal: Ex,
+        hud: Hx,
+        guide: Kx
+      } = xx;
       const {
-        t: ef
-      } = (0, sf.B)(), Ef = (0, af.f)(jf, tf.getPages()), df = (0, af.f)(et, If.getGuide()), Df = Ef.find((ff => ff.active)), uf = (Xf = df, of = void 0 === Df ? null : Df.id, "active" === Xf[0] && null === of);
-      var Xf, of;
-      const Cf = (0, XI.k)(RI),
+        t: rx
+      } = (0, Tx.J)(), ox = (0, fx.j)(qx, Ex.getPages()), cx = (0, fx.j)(HE, Hx.getGuide()), px = ox.find((xx => xx.active)), Px = (Zx = cx, jx = void 0 === px ? null : px.id, "active" === Zx[0] && null === jx);
+      var Zx, jx;
+      const Yx = (0, hH.o)(XH),
         {
-          first: wf,
-          step: Uf,
-          canGoBack: Tf,
-          canGoForward: Of,
-          turnPage: kf,
-          leaves: Kf,
-          pagesHandlers: lf
-        } = jI(Ef.length, Cf, (() => function(ff) {
-          const tf = ff.findIndex((ff => ff.active));
-          return -1 !== tf ? tf : Math.max(0, ff.findIndex((ff => "open" === ff.state)))
-        }(Ef)));
-      (0, Lf.useEffect)((() => {
-        tf.onOpened()
-      }), [tf]), (0, Jf.d)((ff => !uf && ("ArrowLeft" === ff.code || "ArrowRight" === ff.code) && !(0, rf.isTypingInInput)()), (ff => {
-        ff.stopPropagation(), kf("ArrowLeft" === ff.code ? "Back" : "Forward")
+          first: Sx,
+          step: dx,
+          canGoBack: ax,
+          canGoForward: Rx,
+          turnPage: tx,
+          leaves: Ax,
+          pagesHandlers: bx
+        } = FH(ox.length, Yx, (() => function(xx) {
+          const Ex = xx.findIndex((xx => xx.active));
+          return -1 !== Ex ? Ex : Math.max(0, xx.findIndex((xx => "open" === xx.state)))
+        }(ox)));
+      (0, vx.useEffect)((() => {
+        Ex.onOpened()
+      }), [Ex]), (0, Gx.c)((xx => !Px && ("ArrowLeft" === xx.code || "ArrowRight" === xx.code) && !(0, ux.isTypingInInput)()), (xx => {
+        xx.stopPropagation(), tx("ArrowLeft" === xx.code ? "Back" : "Forward")
       }));
-      const Bf = void 0 !== Df,
-        Qf = (ff, If, bf) => (0, Pf.jsx)(kI, {
-          className: ff,
-          page: If >= 0 && If < Ef.length ? Ef[If] : void 0,
-          hidden: bf,
-          building: Bf,
-          journal: tf
+      const Qx = void 0 !== px,
+        nx = (xx, Hx, Kx) => (0, Vx.jsx)(aH, {
+          className: xx,
+          page: Hx >= 0 && Hx < ox.length ? ox[Hx] : void 0,
+          hidden: Kx,
+          building: Qx,
+          journal: Ex
         });
-      return (0, Pf.jsx)(uI.e, {
-        close: nf.r,
+      return (0, Vx.jsx)(pH.b, {
+        close: Bx.r,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, Pf.jsxs)("section", {
-          className: zf()("PlotsJournal", {
-            Spread: Cf
+        children: (0, Vx.jsxs)("section", {
+          className: hx()("PlotsJournal", {
+            Spread: Yx
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": ef("plotsGame:journalTitle"),
-          children: [(0, Pf.jsx)(zI.o, {
+          "aria-label": rx("plotsGame:journalTitle"),
+          children: [(0, Vx.jsx)(TH.k, {
             className: "PlotsJournalClose",
-            onClick: nf.r
-          }), "active" === df[0] && (0, Pf.jsx)(Dt, {
+            onClick: Bx.r
+          }), "active" === cx[0] && (0, Vx.jsx)(cE, {
             className: "PlotsJournalGuideSkip",
-            onSkip: bf.skip
-          }), uf && (0, Pf.jsx)(UI, {
-            onBuild: tf.build
-          }), !uf && (0, Pf.jsx)(JI, {
+            onSkip: Kx.skip
+          }), Px && (0, Vx.jsx)(YH, {
+            onBuild: Ex.build
+          }), !Px && (0, Vx.jsx)(SH, {
             direction: "Back",
-            disabled: !Tf,
-            onTurn: kf
-          }), (0, Pf.jsx)("div", {
-            hidden: uf,
+            disabled: !ax,
+            onTurn: tx
+          }), (0, Vx.jsx)("div", {
+            hidden: Px,
             className: "PlotsJournalBookPages",
-            ...lf,
-            children: (0, Pf.jsxs)("div", {
+            ...bx,
+            children: (0, Vx.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [Cf && Qf("Left", wf - 2, !0), Qf("Right", wf + 2 * Uf - 1, !0), (0, Pf.jsxs)("div", {
-                ref: ff => {
-                  Kf.current.Back = ff
+              children: [Yx && nx("Left", Sx - 2, !0), nx("Right", Sx + 2 * dx - 1, !0), (0, Vx.jsxs)("div", {
+                ref: xx => {
+                  Ax.current.Back = xx
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [Qf("Recto", wf - 1, !0), Cf && Qf("Verso", wf, !1)]
-              }), (0, Pf.jsxs)("div", {
-                ref: ff => {
-                  Kf.current.Forward = ff
+                children: [nx("Recto", Sx - 1, !0), Yx && nx("Verso", Sx, !1)]
+              }), (0, Vx.jsxs)("div", {
+                ref: xx => {
+                  Ax.current.Forward = xx
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [Qf("Recto", wf + Uf - 1, !1), Cf && Qf("Verso", wf + Uf, !0)]
+                children: [nx("Recto", Sx + dx - 1, !1), Yx && nx("Verso", Sx + dx, !0)]
               })]
             })
-          }), !uf && (0, Pf.jsx)(JI, {
+          }), !Px && (0, Vx.jsx)(SH, {
             direction: "Forward",
-            disabled: !Of,
-            onTurn: kf
+            disabled: !Rx,
+            onTurn: tx
           })]
         })
       })
     }
 
-    function yI(ff, tf, If, bf, ef) {
-      const Lf = Math.hypot(...tf.dir);
-      if (!Number.isFinite(Lf) || 0 === Lf) return -1;
+    function gH(xx, Ex, Hx, Kx, rx) {
+      const vx = Math.hypot(...Ex.dir);
+      if (!Number.isFinite(vx) || 0 === vx) return -1;
       const {
-        from: nf,
-        reach: Ef,
-        solid: af
-      } = tf, df = [tf.dir[0] / Lf, tf.dir[1] / Lf, tf.dir[2] / Lf], sf = null === af ? Ef : Math.min(Ef, function(ff, tf, If) {
-        const bf = mI(ff, tf, If);
-        if (bf !== 1 / 0) return bf;
-        return (If[0] + .5 - ff[0]) * tf[0] + (If[1] + .5 - ff[1]) * tf[1] + (If[2] + .5 - ff[2]) * tf[2]
-      }(nf, df, af) + .75);
-      let Df = -1,
-        zf = 1 / 0,
-        uf = 1 / 0;
-      for (let Xf = 0; Xf < ff.length; Xf += 4) {
-        const tf = [ff[Xf], ff[Xf + 1], ff[Xf + 2]],
-          Lf = ef(Xf) ? Ef : sf;
-        let af = -1,
-          of = mI(nf, df, tf);
-        if (of > Lf) {
-          const ff = [tf[0] + .5 - nf[0], tf[1] + .5 - nf[1], tf[2] + .5 - nf[2]];
-          if (of = ff[0] * df[0] + ff[1] * df[1] + ff[2] * df[2], of <= 0 || of > Lf) continue;
-          if (af = Math.hypot(ff[0] - of * df[0], ff[1] - of * df[1], ff[2] - of * df[2]), af > .7 || !bf(Xf)) continue
-        }(af < zf || af === zf && of < uf) && If(Xf) && (Df = Xf, zf = af, uf = of)
+        from: Bx,
+        reach: ox,
+        solid: fx
+      } = Ex, cx = [Ex.dir[0] / vx, Ex.dir[1] / vx, Ex.dir[2] / vx], Tx = null === fx ? ox : Math.min(ox, function(xx, Ex, Hx) {
+        const Kx = VH(xx, Ex, Hx);
+        if (Kx !== 1 / 0) return Kx;
+        return (Hx[0] + .5 - xx[0]) * Ex[0] + (Hx[1] + .5 - xx[1]) * Ex[1] + (Hx[2] + .5 - xx[2]) * Ex[2]
+      }(Bx, cx, fx) + .75);
+      let px = -1,
+        hx = 1 / 0,
+        Px = 1 / 0;
+      for (let Zx = 0; Zx < xx.length; Zx += 4) {
+        const Ex = [xx[Zx], xx[Zx + 1], xx[Zx + 2]],
+          vx = rx(Zx) ? ox : Tx;
+        let fx = -1,
+          jx = VH(Bx, cx, Ex);
+        if (jx > vx) {
+          const xx = [Ex[0] + .5 - Bx[0], Ex[1] + .5 - Bx[1], Ex[2] + .5 - Bx[2]];
+          if (jx = xx[0] * cx[0] + xx[1] * cx[1] + xx[2] * cx[2], jx <= 0 || jx > vx) continue;
+          if (fx = Math.hypot(xx[0] - jx * cx[0], xx[1] - jx * cx[1], xx[2] - jx * cx[2]), fx > .7 || !Kx(Zx)) continue
+        }(fx < hx || fx === hx && jx < Px) && Hx(Zx) && (px = Zx, hx = fx, Px = jx)
       }
-      return Df
+      return px
     }
 
-    function mI(ff, tf, If) {
-      let bf = 0,
-        ef = 1 / 0;
-      for (let Lf = 0; Lf < 3; Lf++) {
-        const nf = If[Lf] - ff[Lf];
-        if (0 === tf[Lf]) {
-          if (nf > 0 || nf + 1 < 0) return 1 / 0;
+    function VH(xx, Ex, Hx) {
+      let Kx = 0,
+        rx = 1 / 0;
+      for (let vx = 0; vx < 3; vx++) {
+        const Bx = Hx[vx] - xx[vx];
+        if (0 === Ex[vx]) {
+          if (Bx > 0 || Bx + 1 < 0) return 1 / 0;
           continue
         }
-        const Ef = nf / tf[Lf],
-          af = (nf + 1) / tf[Lf];
-        bf = Math.max(bf, Math.min(Ef, af)), ef = Math.min(ef, Math.max(Ef, af))
+        const ox = Bx / Ex[vx],
+          fx = (Bx + 1) / Ex[vx];
+        Kx = Math.max(Kx, Math.min(ox, fx)), rx = Math.min(rx, Math.max(ox, fx))
       }
-      return bf <= ef ? bf : 1 / 0
+      return Kx <= rx ? Kx : 1 / 0
     }
-    var hI = If(40730),
-      vI = If(43275),
-      NI = If(64107);
-    const GI = [1, 1, 1];
-    class ZI {
-      constructor(ff) {
-        this.api = ff, this.meshes = null, this.shown = null
+    var IH = Hx(40909),
+      lH = Hx(43457),
+      yH = Hx(64141);
+    const UH = [1, 1, 1];
+    class kH {
+      constructor(xx) {
+        this.api = xx, this.meshes = null, this.shown = null
       }
-      show(ff) {
-        if (!(0, hI.d)(ff, this.shown))
-          if (this.shown = null === ff ? null : [ff[0], ff[1], ff[2]], null !== this.meshes)
-            for (const tf of this.meshes) this.api.setGameMesh(tf, null === ff ? {
+      show(xx) {
+        if (!(0, IH.i)(xx, this.shown))
+          if (this.shown = null === xx ? null : [xx[0], xx[1], xx[2]], null !== this.meshes)
+            for (const Ex of this.meshes) this.api.setGameMesh(Ex, null === xx ? {
               visible: !1
             } : {
-              anchor: ff,
+              anchor: xx,
               visible: !0
             });
-          else if (null !== ff) {
-          const tf = [vI.e, vI.e, vI.e, 0, 0, 0];
-          this.meshes = [this.build([tf], vI.f, ff), this.build((0, vI.b)(), vI.m, ff)]
+          else if (null !== xx) {
+          const Ex = [lH.f, lH.f, lH.f, 0, 0, 0];
+          this.meshes = [this.build([Ex], lH.j, xx), this.build((0, lH.c)(), lH.o, xx)]
         }
       }
       dispose() {
-        for (const tf of null !== (ff = this.meshes) && void 0 !== ff ? ff : []) {
-          var ff;
-          this.api.disposeGameMesh(tf)
+        for (const Ex of null !== (xx = this.meshes) && void 0 !== xx ? xx : []) {
+          var xx;
+          this.api.disposeGameMesh(Ex)
         }
         this.meshes = null, this.shown = null
       }
-      build(ff, tf, If) {
-        return (0, NI.q)(this.api, ff, {
-          rgb: GI,
-          alpha: tf,
+      build(xx, Ex, Hx) {
+        return (0, yH.n)(this.api, xx, {
+          rgb: UH,
+          alpha: Ex,
           onTop: !0
-        }, If)
+        }, Hx)
       }
     }
 
-    function xI(ff, tf) {
-      const If = Gt.d.sz / 2;
-      return ff[0] < tf[0] + If && ff[0] + 1 > tf[0] - If && ff[1] < tf[1] + Gt.d.Dz && ff[1] + 1 > tf[1] && ff[2] < tf[2] + If && ff[2] + 1 > tf[2] - If
+    function MH(xx, Ex) {
+      const Hx = UE.f.BP / 2;
+      return xx[0] < Ex[0] + Hx && xx[0] + 1 > Ex[0] - Hx && xx[1] < Ex[1] + UE.f.oP && xx[1] + 1 > Ex[1] && xx[2] < Ex[2] + Hx && xx[2] + 1 > Ex[2] - Hx
     }
 
-    function iI(ff, tf) {
-      return ff.getClientOption(tf, "blockReach") + 1
+    function JH(xx, Ex) {
+      return xx.getClientOption(Ex, "blockReach") + 1
     }
-    class MI {
-      constructor(ff, tf, If) {
-        this.api = ff, this.localPlayerId = tf, this.foreseen = If, this.cells = [], this.playerCells = [], this.next = null
+    class eH {
+      constructor(xx, Ex, Hx) {
+        this.api = xx, this.localPlayerId = Ex, this.foreseen = Hx, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(ff) {
-        this.cells = ff
+      setCells(xx) {
+        this.cells = xx
       }
       playerMoved() {
-        return WI(this.api.getPositionView(this.localPlayerId)).some(((ff, tf) => ff !== this.playerCells[tf]))
+        return mH(this.api.getPositionView(this.localPlayerId)).some(((xx, Ex) => xx !== this.playerCells[Ex]))
       }
-      wz(ff) {
-        const tf = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...WI(tf)), this.next = this.pickFrom(null === ff ? [tf[0], tf[1] + 1, tf[2]] : (0, hI.c)(ff), (() => !1)), this.next
+      PP(xx) {
+        const Ex = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...mH(Ex)), this.next = this.pickFrom(null === xx ? [Ex[0], Ex[1] + 1, Ex[2]] : (0, IH.e)(xx), (() => !1)), this.next
       }
-      pickFrom(ff, tf) {
-        const If = this.api.getPositionView(this.localPlayerId),
-          bf = [If[0], If[1] + Gt.d.Dz * Gt.d.playerEyeToHeightRatio, If[2]],
-          ef = iI(this.api, this.localPlayerId),
+      pickFrom(xx, Ex) {
+        const Hx = this.api.getPositionView(this.localPlayerId),
+          Kx = [Hx[0], Hx[1] + UE.f.oP * UE.f.playerEyeToHeightRatio, Hx[2]],
+          rx = JH(this.api, this.localPlayerId),
           {
-            cells: Lf
+            cells: vx
           } = this,
-          nf = ff => [Lf[ff], Lf[ff + 1], Lf[ff + 2]],
-          Ef = function(ff, tf, If, bf, ef, Lf) {
-            let nf = -1,
-              Ef = -1,
-              af = 1 / 0;
-            for (let df = 0; df < ff.length; df += tf) {
-              const tf = (Lf(df) ? 2 : 0) + (bf(df) ? 1 : 0);
-              if (tf < Ef || ef(df)) continue;
-              const sf = (ff[df] + .5 - If[0]) ** 2 + (ff[df + 1] + .5 - If[1]) ** 2 + (ff[df + 2] + .5 - If[2]) ** 2;
-              (tf > Ef || sf < af) && (nf = df, Ef = tf, af = sf)
+          Bx = xx => [vx[xx], vx[xx + 1], vx[xx + 2]],
+          ox = function(xx, Ex, Hx, Kx, rx, vx) {
+            let Bx = -1,
+              ox = -1,
+              fx = 1 / 0;
+            for (let cx = 0; cx < xx.length; cx += Ex) {
+              const Ex = (vx(cx) ? 2 : 0) + (Kx(cx) ? 1 : 0);
+              if (Ex < ox || rx(cx)) continue;
+              const Tx = (xx[cx] + .5 - Hx[0]) ** 2 + (xx[cx + 1] + .5 - Hx[1]) ** 2 + (xx[cx + 2] + .5 - Hx[2]) ** 2;
+              (Ex > ox || Tx < fx) && (Bx = cx, ox = Ex, fx = Tx)
             }
-            return nf
-          }(Lf, 4, ff, (ff => 1 === Lf[ff + 3]), (ff => {
-            const bf = nf(ff);
-            return xI(bf, If) || this.foreseen.has(bf.join()) || tf(bf)
-          }), (ff => function(ff, tf, If) {
-            return (tf[0] + .5 - ff[0]) ** 2 + (tf[1] + .5 - ff[1]) ** 2 + (tf[2] + .5 - ff[2]) ** 2 <= If ** 2
-          }(bf, nf(ff), ef)));
-        return -1 === Ef ? null : nf(Ef)
+            return Bx
+          }(vx, 4, xx, (xx => 1 === vx[xx + 3]), (xx => {
+            const Kx = Bx(xx);
+            return MH(Kx, Hx) || this.foreseen.has(Kx.join()) || Ex(Kx)
+          }), (xx => function(xx, Ex, Hx) {
+            return (Ex[0] + .5 - xx[0]) ** 2 + (Ex[1] + .5 - xx[1]) ** 2 + (Ex[2] + .5 - xx[2]) ** 2 <= Hx ** 2
+          }(Kx, Bx(xx), rx)));
+        return -1 === ox ? null : Bx(ox)
       }
     }
 
-    function WI(ff) {
-      let [tf, If, bf] = ff;
-      const ef = Gt.d.sz / 2;
-      return [Math.floor(tf), Math.floor(If), Math.floor(bf), Math.floor(tf - ef), Math.floor(tf + ef), Math.floor(If + Gt.d.Dz), Math.floor(bf - ef), Math.floor(bf + ef)]
+    function mH(xx) {
+      let [Ex, Hx, Kx] = xx;
+      const rx = UE.f.BP / 2;
+      return [Math.floor(Ex), Math.floor(Hx), Math.floor(Kx), Math.floor(Ex - rx), Math.floor(Ex + rx), Math.floor(Hx + UE.f.oP), Math.floor(Kx - rx), Math.floor(Kx + rx)]
     }
-    class qI {
-      constructor(ff, tf, If) {
-        this.api = ff, this.localPlayerId = tf, this.pickNext = If, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class LH {
+      constructor(xx, Ex, Hx) {
+        this.api = xx, this.localPlayerId = Ex, this.pickNext = Hx, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(ff) {
-        const [tf, , If] = ff.cameraDirection, bf = Math.hypot(tf, If);
-        bf > .001 && (this.heading = [tf / bf, If / bf])
+      look(xx) {
+        const [Ex, , Hx] = xx.cameraDirection, Kx = Math.hypot(Ex, Hx);
+        Kx > .001 && (this.heading = [Ex / Kx, Hx / Kx])
       }
-      tapped(ff, tf, If) {
-        const bf = iI(this.api, this.localPlayerId),
+      tapped(xx, Ex, Hx) {
+        const Kx = JH(this.api, this.localPlayerId),
           {
-            origin: ef,
-            direction: Lf
+            origin: rx,
+            direction: vx
           } = this.api.getActionRay(),
-          nf = [...ef],
-          Ef = [
-            [nf, [nf[0] + Lf[0] * bf, nf[1] + Lf[1] * bf, nf[2] + Lf[2] * bf]]
+          Bx = [...rx],
+          ox = [
+            [Bx, [Bx[0] + vx[0] * Kx, Bx[1] + vx[1] * Kx, Bx[2] + vx[2] * Kx]]
           ];
-        null !== ff && Ef.push([nf, (0, hI.c)(ff)]), this.tap = {
-          lines: Ef,
-          next: tf,
-          ms: If
+        null !== xx && ox.push([Bx, (0, IH.e)(xx)]), this.tap = {
+          lines: ox,
+          next: Ex,
+          ms: Hx
         }
       }
-      filled(ff, tf) {
-        this.tap = null, this.turnFrom(ff, tf), this.retry(tf)
+      filled(xx, Ex) {
+        this.tap = null, this.turnFrom(xx, Ex), this.retry(Ex)
       }
-      arrived(ff, tf) {
+      arrived(xx, Ex) {
         const {
-          tap: If
+          tap: Hx
         } = this;
-        if (null === If || tf - If.ms > 1500) return null;
-        const bf = (0, hI.c)(ff);
-        return (0, hI.d)(If.next, ff) || If.lines.some((ff => {
-          let [tf, If] = ff;
-          return function(ff, tf, If) {
-            const bf = [If[0] - tf[0], If[1] - tf[1], If[2] - tf[2]],
-              ef = [ff[0] - tf[0], ff[1] - tf[1], ff[2] - tf[2]],
-              Lf = bf[0] ** 2 + bf[1] ** 2 + bf[2] ** 2,
-              nf = 0 === Lf ? 0 : Math.min(1, Math.max(0, (ef[0] * bf[0] + ef[1] * bf[1] + ef[2] * bf[2]) / Lf));
-            return Math.hypot(ef[0] - bf[0] * nf, ef[1] - bf[1] * nf, ef[2] - bf[2] * nf)
-          }(bf, tf, If) <= .9
-        })) ? (this.tap = null, this.turnFrom(ff, tf), If.ms) : null
+        if (null === Hx || Ex - Hx.ms > 1500) return null;
+        const Kx = (0, IH.e)(xx);
+        return (0, IH.i)(Hx.next, xx) || Hx.lines.some((xx => {
+          let [Ex, Hx] = xx;
+          return function(xx, Ex, Hx) {
+            const Kx = [Hx[0] - Ex[0], Hx[1] - Ex[1], Hx[2] - Ex[2]],
+              rx = [xx[0] - Ex[0], xx[1] - Ex[1], xx[2] - Ex[2]],
+              vx = Kx[0] ** 2 + Kx[1] ** 2 + Kx[2] ** 2,
+              Bx = 0 === vx ? 0 : Math.min(1, Math.max(0, (rx[0] * Kx[0] + rx[1] * Kx[1] + rx[2] * Kx[2]) / vx));
+            return Math.hypot(rx[0] - Kx[0] * Bx, rx[1] - Kx[1] * Bx, rx[2] - Kx[2] * Bx)
+          }(Kx, Ex, Hx) <= .9
+        })) ? (this.tap = null, this.turnFrom(xx, Ex), Hx.ms) : null
       }
-      turnFrom(ff, tf) {
+      turnFrom(xx, Ex) {
         this.pending = {
-          from: ff,
-          ms: tf,
-          turnMs: Math.max(50, Math.min(250, tf - this.lastFillMs))
-        }, this.lastFillMs = tf
+          from: xx,
+          ms: Ex,
+          turnMs: Math.max(50, Math.min(250, Ex - this.lastFillMs))
+        }, this.lastFillMs = Ex
       }
-      retry(ff) {
+      retry(xx) {
         const {
-          pending: tf
+          pending: Ex
         } = this;
-        if (null === tf) return;
-        if (ff - tf.ms > 1500) return void(this.pending = null);
-        const If = this.pickNext((0, hI.c)(tf.from), (ff => (0, hI.d)(ff, tf.from)));
-        if (null === If) return;
+        if (null === Ex) return;
+        if (xx - Ex.ms > 1500) return void(this.pending = null);
+        const Hx = this.pickNext((0, IH.e)(Ex.from), (xx => (0, IH.i)(xx, Ex.from)));
+        if (null === Hx) return;
         this.pending = null;
         const {
-          turning: bf
+          turning: Kx
         } = this;
-        if (null !== bf && ff < bf.endMs && (0, hI.d)(bf.to, If)) return;
-        const ef = this.api.getActionRay().origin,
-          Lf = [If[0] + .5 - ef[0], If[1] + .5 - ef[1], If[2] + .5 - ef[2]],
-          nf = Math.hypot(Lf[0], Lf[2]);
-        if (nf < .3) {
-          const ff = Math.max(nf, .001);
-          Lf[0] = this.heading[0] * ff, Lf[2] = this.heading[1] * ff
+        if (null !== Kx && xx < Kx.endMs && (0, IH.i)(Kx.to, Hx)) return;
+        const rx = this.api.getActionRay().origin,
+          vx = [Hx[0] + .5 - rx[0], Hx[1] + .5 - rx[1], Hx[2] + .5 - rx[2]],
+          Bx = Math.hypot(vx[0], vx[2]);
+        if (Bx < .3) {
+          const xx = Math.max(Bx, .001);
+          vx[0] = this.heading[0] * xx, vx[2] = this.heading[1] * xx
         }
-        this.api.turnCamera(Lf, tf.turnMs), this.turning = {
-          to: If,
-          endMs: ff + tf.turnMs
+        this.api.turnCamera(vx, Ex.turnMs), this.turning = {
+          to: Hx,
+          endMs: xx + Ex.turnMs
         }
       }
     }
-    class gI {
-      constructor(ff, tf, If, bf) {
-        this.api = ff, this.localPlayerId = tf, this.juice = If, this.tracker = bf, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new Zt(ff), this.meshes = new xt.l(ff), this.outline = new ZI(ff), this.nextCell = new MI(ff, tf, this.foreseen), this.turn = new qI(ff, tf, ((ff, tf) => this.nextCell.pickFrom(ff, tf)))
+    class OH {
+      constructor(xx, Ex, Hx, Kx) {
+        this.api = xx, this.localPlayerId = Ex, this.juice = Hx, this.tracker = Kx, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new kE(xx), this.meshes = new ME.l(xx), this.outline = new kH(xx), this.nextCell = new eH(xx, Ex, this.foreseen), this.turn = new LH(xx, Ex, ((xx, Ex) => this.nextCell.pickFrom(xx, Ex)))
       }
-      Fs(ff) {
-        const tf = "active" === ff[0] ? `${ff[1]}|${ff[3]}|${ff[4]}|${ff[5]}|${ff[6]}` : "";
-        if ("active" !== ff[0]) "built" === ff[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      Lp(xx) {
+        const Ex = "active" === xx[0] ? `${xx[1]}|${xx[3]}|${xx[4]}|${xx[5]}|${xx[6]}` : "";
+        if ("active" !== xx[0]) "built" === xx[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , If, bf, ef, Lf] = ff;
-          tf !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = If) : If === this.layerY ? this.burstUnlisted(bf) : If > this.layerY && this.finishLayer(If), this.layerY = If, this.layerCells.has(If) || this.layerCells.set(If, bf.filter(pI)), this.ghostCells = bf, this.palette = ef, this.occupiedCells = Lf
+          const [, , , , , , , Hx, Kx, rx, vx] = xx;
+          Ex !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = Hx) : Hx === this.layerY ? this.burstUnlisted(Kx) : Hx > this.layerY && this.finishLayer(Hx), this.layerY = Hx, this.layerCells.has(Hx) || this.layerCells.set(Hx, Kx.filter(WH)), this.ghostCells = Kx, this.palette = rx, this.occupiedCells = vx
         }
-        tf !== this.blueprint && (this.tracker.show("active" === ff[0] && ff[2] ? {
-          id: ff[1],
-          y: ff[4]
-        } : null), this.blueprint = tf, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((ff => this.api.blockNameToBlockId(ff))), this.chunkWatch.watch([...this.ghostCells.filter(pI), ...this.occupiedCells]), this.refresh()
+        Ex !== this.blueprint && (this.tracker.show("active" === xx[0] && xx[2] ? {
+          id: xx[1],
+          y: xx[4]
+        } : null), this.blueprint = Ex, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((xx => this.api.blockNameToBlockId(xx))), this.chunkWatch.watch([...this.ghostCells.filter(WH), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(ff) {
-        this.burstUnlisted([]), ff > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = ff)
+      finishLayer(xx) {
+        this.burstUnlisted([]), xx > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = xx)
       }
-      tD() {
+      zp() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const ff = performance.now();
-        let tf = !1;
-        for (const [bf, ef] of this.foreseen) {
-          var If;
-          if (ff - ef > 1e3) this.foreseen.delete(bf), tf = !0, (null === (If = this.lastFilled) || void 0 === If ? void 0 : If.join()) === bf && (this.lastFilled = this.lastSeenFilled)
-        }(tf || this.nextCell.playerMoved()) && this.showNext()
+        const xx = performance.now();
+        let Ex = !1;
+        for (const [Kx, rx] of this.foreseen) {
+          var Hx;
+          if (xx - rx > 1e3) this.foreseen.delete(Kx), Ex = !0, (null === (Hx = this.lastFilled) || void 0 === Hx ? void 0 : Hx.join()) === Kx && (this.lastFilled = this.lastSeenFilled)
+        }(Ex || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(ff) {
-        const tf = new Set;
-        for (let ef = 0; ef < ff.length; ef += 4) tf.add(`${ff[ef]},${ff[ef+1]},${ff[ef+2]}`);
-        const If = [],
+      burstUnlisted(xx) {
+        const Ex = new Set;
+        for (let rx = 0; rx < xx.length; rx += 4) Ex.add(`${xx[rx]},${xx[rx+1]},${xx[rx+2]}`);
+        const Hx = [],
           {
-            ghostCells: bf
+            ghostCells: Kx
           } = this;
-        for (let ef = 0; ef < bf.length; ef += 4) {
-          const ff = `${bf[ef]},${bf[ef+1]},${bf[ef+2]}`;
-          !tf.has(ff) && this.open.delete(ff) && If.push(this.filledCell(ef))
+        for (let rx = 0; rx < Kx.length; rx += 4) {
+          const xx = `${Kx[rx]},${Kx[rx+1]},${Kx[rx+2]}`;
+          !Ex.has(xx) && this.open.delete(xx) && Hx.push(this.filledCell(rx))
         }
-        this.burst(If)
+        this.burst(Hx)
       }
       refresh() {
         const {
-          ghostCells: ff,
-          palette: tf,
-          occupiedCells: If
-        } = this, bf = new xt.k, ef = new Set, Lf = [], nf = [];
-        let Ef = 0;
-        for (let af = 0; af < ff.length; af += 4) {
-          const [If, df, sf, Df] = [ff[af], ff[af + 1], ff[af + 2], ff[af + 3]], zf = this.api.getBlockId(If, df, sf), uf = `${If},${df},${sf}`, Xf = yt(this.blockIds[Df], zf);
-          !Xf && mt(zf) ? bf.add(If, df, sf, vt(tf[Df]), xt.h, (0, Nt.h)(tf[Df])) : Xf ? this.open.has(uf) && Lf.push(this.filledCell(af)) : bf.add(If, df, sf, xt.f, xt.e), Xf || Ef++, !Xf && this.api.isBlockInLoadedChunk(If, df, sf) && (ef.add(uf), nf.push(If, df, sf, mt(zf) ? 0 : 1))
+          ghostCells: xx,
+          palette: Ex,
+          occupiedCells: Hx
+        } = this, Kx = new ME.j, rx = new Set, vx = [], Bx = [];
+        let ox = 0;
+        for (let fx = 0; fx < xx.length; fx += 4) {
+          const [Hx, cx, Tx, px] = [xx[fx], xx[fx + 1], xx[fx + 2], xx[fx + 3]], hx = this.api.getBlockId(Hx, cx, Tx), Px = `${Hx},${cx},${Tx}`, Zx = gE(this.blockIds[px], hx);
+          !Zx && VE(hx) ? Kx.add(Hx, cx, Tx, lE(Ex[px]), ME.i, (0, yE.g)(Ex[px])) : Zx ? this.open.has(Px) && vx.push(this.filledCell(fx)) : Kx.add(Hx, cx, Tx, ME.g, ME.d), Zx || ox++, !Zx && this.api.isBlockInLoadedChunk(Hx, cx, Tx) && (rx.add(Px), Bx.push(Hx, cx, Tx, VE(hx) ? 0 : 1))
         }
-        this.open = ef, this.nextCell.setCells(nf), this.tracker.update(this.layerY, this.topLayerY, Ef);
-        for (let af = 0; af < If.length; af += 3) {
-          const [ff, tf, ef] = [If[af], If[af + 1], If[af + 2]];
-          mt(this.api.getBlockId(ff, tf, ef)) || bf.add(ff, tf, ef, xt.f, xt.e)
+        this.open = rx, this.nextCell.setCells(Bx), this.tracker.update(this.layerY, this.topLayerY, ox);
+        for (let fx = 0; fx < Hx.length; fx += 3) {
+          const [xx, Ex, rx] = [Hx[fx], Hx[fx + 1], Hx[fx + 2]];
+          VE(this.api.getBlockId(xx, Ex, rx)) || Kx.add(xx, Ex, rx, ME.g, ME.d)
         }
-        this.meshes.show(bf.toArray()), this.burst(Lf), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(Kx.toArray()), this.burst(vx), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(ff) {
-        const tf = performance.now(),
-          If = [];
-        for (const [ef, Lf, nf] of ff) {
-          const ff = [ef, Lf, nf];
-          this.lastSeenFilled = ff, this.foreseen.delete(ff.join()) || If.push(ff)
+      burst(xx) {
+        const Ex = performance.now(),
+          Hx = [];
+        for (const [rx, vx, Bx] of xx) {
+          const xx = [rx, vx, Bx];
+          this.lastSeenFilled = xx, this.foreseen.delete(xx.join()) || Hx.push(xx)
         }
-        const bf = this.isHolding(tf);
-        for (const ef of If) {
-          if (this.lastFilled = ef, bf && this.pressFilled) {
-            this.turn.filled(ef, tf);
+        const Kx = this.isHolding(Ex);
+        for (const rx of Hx) {
+          if (this.lastFilled = rx, Kx && this.pressFilled) {
+            this.turn.filled(rx, Ex);
             continue
           }
-          const ff = this.turn.arrived(ef, tf);
-          if (null !== ff) {
-            this.pressFilled = bf;
-            for (const [tf, If] of this.foreseen) If <= ff && this.foreseen.delete(tf)
+          const xx = this.turn.arrived(rx, Ex);
+          if (null !== xx) {
+            this.pressFilled = Kx;
+            for (const [Ex, Hx] of this.foreseen) Hx <= xx && this.foreseen.delete(Ex)
           }
         }
-        this.juice.filled(ff)
+        this.juice.filled(xx)
       }
       showNext() {
-        var ff;
-        this.outline.show(null !== (ff = this.aimed) && void 0 !== ff ? ff : this.nextCell.wz(this.lastFilled))
+        var xx;
+        this.outline.show(null !== (xx = this.aimed) && void 0 !== xx ? xx : this.nextCell.PP(this.lastFilled))
       }
-      afterRender(ff) {
-        var tf;
-        this.turn.look(ff);
-        const If = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === If ? null : If.position), this.outline.show(null !== (tf = this.aimed) && void 0 !== tf ? tf : this.nextCell.get())
+      afterRender(xx) {
+        var Ex;
+        this.turn.look(xx);
+        const Hx = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === Hx ? null : Hx.position), this.outline.show(null !== (Ex = this.aimed) && void 0 !== Ex ? Ex : this.nextCell.get())
       }
-      isHolding(ff) {
-        return null !== this.altMs && ff - this.altMs <= 500
+      isHolding(xx) {
+        return null !== this.altMs && xx - this.altMs <= 500
       }
-      attemptAltAction(ff) {
-        const tf = performance.now();
-        if (this.isHolding(tf) || (this.pressFilled = !1), this.altMs = tf, this.pressFilled) return "preventPlacement";
-        const If = this.findAimed(ff);
-        if (null !== If) return this.foreseen.set(If.join(), tf), this.lastFilled = If, this.aimed = null, this.showNext(), this.turn.filled(If, tf), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(xx) {
+        const Ex = performance.now();
+        if (this.isHolding(Ex) || (this.pressFilled = !1), this.altMs = Ex, this.pressFilled) return "preventPlacement";
+        const Hx = this.findAimed(xx);
+        if (null !== Hx) return this.foreseen.set(Hx.join(), Ex), this.lastFilled = Hx, this.aimed = null, this.showNext(), this.turn.filled(Hx, Ex), this.pressFilled = !0, "preventPlacement";
         {
-          const If = this.nextCell.get();
-          null !== If && this.turn.tapped(ff, If, tf)
+          const Hx = this.nextCell.get();
+          null !== Hx && this.turn.tapped(xx, Hx, Ex)
         }
       }
       holdPressOnEntity() {
-        const ff = performance.now();
-        this.pressFilled && this.isHolding(ff) && (this.altMs = ff)
+        const xx = performance.now();
+        this.pressFilled && this.isHolding(xx) && (this.altMs = xx)
       }
-      findAimed(ff) {
-        return function(ff, tf, If, bf, ef, Lf, nf) {
-          const Ef = ff.Tm(tf),
-            af = null === Ef || null === ff.blockNameToBlockId(Ef.name, !0) ? null : Ef.name,
-            df = ff.getPositionView(tf),
+      findAimed(xx) {
+        return function(xx, Ex, Hx, Kx, rx, vx, Bx) {
+          const ox = xx.Tm(Ex),
+            fx = null === ox || null === xx.blockNameToBlockId(ox.name, !0) ? null : ox.name,
+            cx = xx.getPositionView(Ex),
             {
-              origin: sf,
-              direction: Df
-            } = ff.getActionRay(),
-            zf = yI(bf, {
-              from: sf,
-              dir: Df,
-              reach: iI(ff, tf),
-              solid: If
-            }, (tf => {
-              const If = [bf[tf], bf[tf + 1], bf[tf + 2]];
-              return !yt(ef[bf[tf + 3]], ff.getBlockId(...If)) && !nf.has(If.join()) && ff.isBlockInLoadedChunk(...If) && !xI(If, df)
-            }), (ff => null === af || af === ht(ef[bf[ff + 3]])), (ff => null !== Lf && bf[ff] === Lf[0] && bf[ff + 1] === Lf[1] && bf[ff + 2] === Lf[2]));
-          return -1 === zf ? null : [bf[zf], bf[zf + 1], bf[zf + 2]]
-        }(this.api, this.localPlayerId, ff, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: Tx,
+              direction: px
+            } = xx.getActionRay(),
+            hx = gH(Kx, {
+              from: Tx,
+              dir: px,
+              reach: JH(xx, Ex),
+              solid: Hx
+            }, (Ex => {
+              const Hx = [Kx[Ex], Kx[Ex + 1], Kx[Ex + 2]];
+              return !gE(rx[Kx[Ex + 3]], xx.getBlockId(...Hx)) && !Bx.has(Hx.join()) && xx.isBlockInLoadedChunk(...Hx) && !MH(Hx, cx)
+            }), (xx => null === fx || fx === IE(rx[Kx[xx + 3]])), (xx => null !== vx && Kx[xx] === vx[0] && Kx[xx + 1] === vx[1] && Kx[xx + 2] === vx[2]));
+          return -1 === hx ? null : [Kx[hx], Kx[hx + 1], Kx[hx + 2]]
+        }(this.api, this.localPlayerId, xx, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(ff) {
+      filledCell(xx) {
         const {
-          ghostCells: tf
-        } = this, [If, bf, ef] = vt(this.palette[tf[ff + 3]]);
-        return [tf[ff], tf[ff + 1], tf[ff + 2], If, bf, ef]
+          ghostCells: Ex
+        } = this, [Hx, Kx, rx] = lE(this.palette[Ex[xx + 3]]);
+        return [Ex[xx], Ex[xx + 1], Ex[xx + 2], Hx, Kx, rx]
       }
     }
 
-    function pI(ff, tf) {
-      return tf % 4 !== 3
+    function WH(xx, Ex) {
+      return Ex % 4 !== 3
     }
-    class FI {
-      constructor(ff) {
-        this.api = ff, this.sent = !1
+    class iH {
+      constructor(xx) {
+        this.api = xx, this.sent = !1
       }
-      tD() {
-        this.sent || Ef.c.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      zp() {
+        this.sent || ox.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var HI = If(3658),
-      fb = If(64095);
+    var zH = Hx(3722),
+      NH = Hx(64128);
 
-    function tb(ff, tf, If) {
-      const bf = [255 * ff, 255 * tf, 255 * If],
-        [ef, Lf, nf] = bf.map((ff => ff + .4 * (255 - ff)));
+    function CH(xx, Ex, Hx) {
+      const Kx = [255 * xx, 255 * Ex, 255 * Hx],
+        [rx, vx, Bx] = Kx.map((xx => xx + .4 * (255 - xx)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / fb.d,
-        maxLifeTime: .55 / fb.d,
+        minLifeTime: .3 / NH.b,
+        maxLifeTime: .55 / NH.b,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * fb.d * fb.d, 0],
+        gravity: [0, -14 * NH.b * NH.b, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...bf, 1],
-          maxColor: [ef, Lf, nf, 1]
+          minColor: [...Kx, 1],
+          maxColor: [rx, vx, Bx, 1]
         }, {
           timeFraction: 1,
-          minColor: [...bf, 0],
-          maxColor: [ef, Lf, nf, 0]
+          minColor: [...Kx, 0],
+          maxColor: [rx, vx, Bx, 0]
         }],
-        blendMode: HI.f.Standard
+        blendMode: zH.f.Standard
       }
     }
-    const Ib = {
+    const sH = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / fb.d,
-      maxLifeTime: .9 / fb.d,
+      minLifeTime: .5 / NH.b,
+      maxLifeTime: .9 / NH.b,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * fb.d * fb.d, 0],
+      gravity: [0, 2 * NH.b * NH.b, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -2707,112 +2707,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: HI.f.OneOne
+      blendMode: zH.f.OneOne
     };
-    class bb {
-      constructor(ff, tf) {
-        this.api = ff, this.localPlayerId = tf, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class xK {
+      constructor(xx, Ex) {
+        this.api = xx, this.localPlayerId = Ex, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(ff) {
+      filled(xx) {
         if (this.api.particlesEnabled())
-          for (const [tf, If, bf, ef, Lf, nf] of ff.slice(0, 3)) {
-            const ff = `${ef},${Lf},${nf}`;
-            let Ef = this.chips.get(ff);
-            void 0 === Ef && (Ef = this.api.createParticles(tb(ef, Lf, nf), {
-              pos: [tf + .5, If + .5, bf + .5]
-            }), this.chips.set(ff, Ef));
-            for (let tf = 0; tf < 8; tf++) this.setPoint(tf, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            Ef.emitPoints([tf + .5, If + .5, bf + .5], this.points, 8)
+          for (const [Ex, Hx, Kx, rx, vx, Bx] of xx.slice(0, 3)) {
+            const xx = `${rx},${vx},${Bx}`;
+            let ox = this.chips.get(xx);
+            void 0 === ox && (ox = this.api.createParticles(CH(rx, vx, Bx), {
+              pos: [Ex + .5, Hx + .5, Kx + .5]
+            }), this.chips.set(xx, ox));
+            for (let Ex = 0; Ex < 8; Ex++) this.setPoint(Ex, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            ox.emitPoints([Ex + .5, Hx + .5, Kx + .5], this.points, 8)
           }
       }
-      layerDone(ff) {
+      layerDone(xx) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const tf = ff.length / 3;
-        if (0 === tf || !this.api.particlesEnabled()) return;
-        const If = Math.min(tf, 48),
-          [bf, ef, Lf] = [ff[0] + .5, ff[1] + 1, ff[2] + .5];
-        let nf = 0;
-        for (let Ef = 0; Ef < If; Ef++) {
-          const af = 3 * Math.floor(Ef * tf / If);
-          for (let tf = 0; tf < 2; tf++) this.setPoint(nf++, ff[af] + Math.random() - bf, ff[af + 1] + 1 - ef, ff[af + 2] + Math.random() - Lf, .6 + .8 * Math.random())
+        const Ex = xx.length / 3;
+        if (0 === Ex || !this.api.particlesEnabled()) return;
+        const Hx = Math.min(Ex, 48),
+          [Kx, rx, vx] = [xx[0] + .5, xx[1] + 1, xx[2] + .5];
+        let Bx = 0;
+        for (let ox = 0; ox < Hx; ox++) {
+          const fx = 3 * Math.floor(ox * Ex / Hx);
+          for (let Ex = 0; Ex < 2; Ex++) this.setPoint(Bx++, xx[fx] + Math.random() - Kx, xx[fx + 1] + 1 - rx, xx[fx + 2] + Math.random() - vx, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(Ib, {
-          pos: [bf, ef, Lf]
-        }), this.sparkles.emitPoints([bf, ef, Lf], this.points, nf)
+        this.sparkles ??= this.api.createParticles(sH, {
+          pos: [Kx, rx, vx]
+        }), this.sparkles.emitPoints([Kx, rx, vx], this.points, Bx)
       }
       dispose() {
-        var ff;
-        for (const tf of this.chips.values()) tf.stop();
-        this.chips.clear(), null === (ff = this.sparkles) || void 0 === ff || ff.stop(), this.sparkles = null
+        var xx;
+        for (const Ex of this.chips.values()) Ex.stop();
+        this.chips.clear(), null === (xx = this.sparkles) || void 0 === xx || xx.stop(), this.sparkles = null
       }
-      setPoint(ff, tf, If, bf, ef) {
-        const Lf = 4 * ff;
-        this.points[Lf] = tf, this.points[Lf + 1] = If, this.points[Lf + 2] = bf, this.points[Lf + 3] = ef
+      setPoint(xx, Ex, Hx, Kx, rx) {
+        const vx = 4 * xx;
+        this.points[vx] = Ex, this.points[vx + 1] = Hx, this.points[vx + 2] = Kx, this.points[vx + 3] = rx
       }
     }
-    const eb = "SpecialAction1",
-      Lb = "KeyY",
-      nb = "KeyX";
+    const EK = "SpecialAction1",
+      HK = "KeyY",
+      KK = "KeyX";
 
-    function Eb(ff) {
+    function rK(xx) {
       let {
-        placement: tf
-      } = ff;
-      const If = (0, af.f)(gt, tf.getView()),
+        placement: Ex
+      } = xx;
+      const Hx = (0, fx.j)(OE, Ex.getView()),
         {
-          t: bf
-        } = (0, sf.B)(),
+          t: Kx
+        } = (0, Tx.J)(),
         {
-          isTouchScreen: ef
-        } = (0, Ef.m)(["isTouchScreen"]),
-        nf = (0, Lf.useContext)(Of),
-        Df = null !== If,
-        Xf = Df && !If.blocked && !If.waiting;
-      if ((0, Jf.d)((ff => Df && !ff.repeat && !(0, rf.isTypingInInput)() && !(0, uf.l)() && !ef), (ff => {
-          const If = function(ff, tf, If) {
-            if (ff === nb) return tf.stop;
-            if (ff === Lb) return If ? tf.build : db;
-            return df.v[eb].includes(ff) ? tf.rotate : null
-          }(ff.code, tf, Xf);
-          null !== If && (ff.stopPropagation(), If())
-        })), !Df) return null;
-      let Cf = ef ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return If.blocked ? Cf = "plotsGame:placementOffPlot" : If.toClear > 0 ? Cf = "plotsGame:placementClear" : "placeSpot" !== nf.hint && "placeBuild" !== nf.hint || (Cf = null), (0, Pf.jsx)(of.i, {
+          isTouchScreen: rx
+        } = (0, ox.j)(["isTouchScreen"]),
+        Bx = (0, vx.useContext)(Rx),
+        px = null !== Hx,
+        Zx = px && !Hx.blocked && !Hx.waiting;
+      if ((0, Gx.c)((xx => px && !xx.repeat && !(0, ux.isTypingInInput)() && !(0, Px.r)() && !rx), (xx => {
+          const Hx = function(xx, Ex, Hx) {
+            if (xx === KK) return Ex.stop;
+            if (xx === HK) return Hx ? Ex.build : BK;
+            return cx.v[EK].includes(xx) ? Ex.rotate : null
+          }(xx.code, Ex, Zx);
+          null !== Hx && (xx.stopPropagation(), Hx())
+        })), !px) return null;
+      let Yx = rx ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return Hx.blocked ? Yx = "plotsGame:placementOffPlot" : Hx.toClear > 0 ? Yx = "plotsGame:placementClear" : "placeSpot" !== Bx.hint && "placeBuild" !== Bx.hint || (Yx = null), (0, Vx.jsx)(jx.g, {
         placement: "bottom",
-        children: (0, Pf.jsxs)("div", {
-          ref: nf.placementCardRef,
+        children: (0, Vx.jsxs)("div", {
+          ref: Bx.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, Pf.jsx)("div", {
+          children: [(0, Vx.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: bf(Qf(If.id).displayName.translationKey)
-          }), null !== Cf && (0, Pf.jsx)("div", {
-            className: zf()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: If.refusals > 0
+            children: Kx(nx(Hx.id).displayName.translationKey)
+          }), null !== Yx && (0, Vx.jsx)("div", {
+            className: hx()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: Hx.refusals > 0
             }),
-            children: bf(Cf)
-          }, If.refusals), (0, Pf.jsxs)("div", {
+            children: Kx(Yx)
+          }, Hx.refusals), (0, Vx.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, Pf.jsxs)(zI.i, {
-              onClick: tf.rotate,
-              children: [(0, Pf.jsx)(ab, {
-                noaAction: eb
-              }), bf("plotsGame:placementRotate")]
-            }), (0, Pf.jsxs)(zI.V, {
-              onClick: tf.stop,
-              children: [(0, Pf.jsx)(ab, {
-                keyCode: nb
-              }), bf("general:cancel")]
-            }), (0, Pf.jsx)("span", {
-              ref: nf.buildRef,
-              className: zf()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === nf.hint && Xf && ef
+            children: [(0, Vx.jsxs)(TH.f, {
+              onClick: Ex.rotate,
+              children: [(0, Vx.jsx)(vK, {
+                noaAction: EK
+              }), Kx("plotsGame:placementRotate")]
+            }), (0, Vx.jsxs)(TH.W, {
+              onClick: Ex.stop,
+              children: [(0, Vx.jsx)(vK, {
+                keyCode: KK
+              }), Kx("general:cancel")]
+            }), (0, Vx.jsx)("span", {
+              ref: Bx.buildRef,
+              className: hx()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === Bx.hint && Zx && rx
               }),
-              children: (0, Pf.jsxs)(zI.q, {
-                disabled: !Xf,
-                onClick: tf.build,
-                children: [(0, Pf.jsx)(ab, {
-                  keyCode: Lb
-                }), bf("plotsGame:placementBuild")]
+              children: (0, Vx.jsxs)(TH.m, {
+                disabled: !Zx,
+                onClick: Ex.build,
+                children: [(0, Vx.jsx)(vK, {
+                  keyCode: HK
+                }), Kx("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -2820,514 +2820,536 @@ export const modules = {
       })
     }
 
-    function ab(ff) {
-      return (0, Pf.jsx)(Uf.b, {
+    function vK(xx) {
+      return (0, Vx.jsx)(dx.c, {
         className: "PlotsPlacementKey",
-        ...ff
+        ...xx
       })
     }
 
-    function db() {}
-    var cb = If(3914),
-      sb = If(37571),
-      Db = If(2455),
-      zb = If(1440);
-    const ub = {
+    function BK() {}
+    var oK = Hx(3978),
+      fK = Hx(37679),
+      cK = Hx(2487),
+      TK = Hx(1452);
+    const pK = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function Xb(ff) {
+    function hK(xx) {
       let {
-        hud: tf
-      } = ff;
-      const If = (0, af.f)(bt, tf.getPlot()),
-        [bf, ef] = (0, Lf.useState)(null),
-        nf = (0, sb.D)(bf);
-      if ("none" === If[0]) return null;
-      const [, Ef, df, sf, Df, uf] = If;
-      return (0, Pf.jsx)("div", {
-        className: zf()("PlotsPlotBannerContainer", {
-          Below: nf
+        hud: Ex
+      } = xx;
+      const Hx = (0, fx.j)(EE, Ex.getPlot()),
+        [Kx, rx] = (0, vx.useState)(null),
+        Bx = (0, fK.z)(Kx);
+      if ("none" === Hx[0]) return null;
+      const [, ox, cx, Tx, px, Px] = Hx;
+      return (0, Vx.jsx)("div", {
+        className: hx()("PlotsPlotBannerContainer", {
+          Below: Bx
         }),
-        children: (0, Pf.jsx)(ob, {
-          plotX: Ef,
-          plotZ: df,
-          ownerName: sf,
-          ownerId: Df,
-          relation: uf,
-          plaqueRef: ef
-        }, `${Ef},${df}`)
+        children: (0, Vx.jsx)(PK, {
+          plotX: ox,
+          plotZ: cx,
+          ownerName: Tx,
+          ownerId: px,
+          relation: Px,
+          plaqueRef: rx
+        }, `${ox},${cx}`)
       })
     }
 
-    function ob(ff) {
-      var tf, If;
+    function PK(xx) {
+      var Ex, Hx;
       let {
-        plotX: bf,
-        plotZ: ef,
-        ownerName: Lf,
-        ownerId: nf,
-        relation: Ef,
-        plaqueRef: af
-      } = ff;
+        plotX: Kx,
+        plotZ: rx,
+        ownerName: vx,
+        ownerId: Bx,
+        relation: ox,
+        plaqueRef: fx
+      } = xx;
       const {
-        t: df
-      } = (0, sf.B)(), Df = (0, Db.i)("hiddenPlayerNames"), uf = (0, Db.i)("players"), Xf = null === nf ? null : null !== (tf = null === (If = uf.byId[nf]) || void 0 === If ? void 0 : If.cosmetics) && void 0 !== tf ? tf : null, of = df("plotsGame:plotBannerCoords", {
-        x: bf,
-        z: ef
-      }), wf = "own" === Ef || null !== Lf;
-      return (0, Pf.jsxs)("div", {
-        ref: af,
-        className: zf()("PlotsPlotBanner", {
-          Own: "own" === Ef,
-          Shared: "shared" === Ef
+        t: cx
+      } = (0, Tx.J)(), px = (0, cK.m)("hiddenPlayerNames"), Px = (0, cK.m)("players"), Zx = null === Bx ? null : null !== (Ex = null === (Hx = Px.byId[Bx]) || void 0 === Hx ? void 0 : Hx.cosmetics) && void 0 !== Ex ? Ex : null, jx = cx("plotsGame:plotBannerCoords", {
+        x: Kx,
+        z: rx
+      }), Sx = "own" === ox || null !== vx;
+      return (0, Vx.jsxs)("div", {
+        ref: fx,
+        className: hx()("PlotsPlotBanner", {
+          Own: "own" === ox,
+          Shared: "shared" === ox
         }),
         role: "status",
-        children: [(0, Pf.jsxs)("span", {
-          className: zf()("PlotsPlotBannerSeal", {
-            Face: null !== Xf
+        children: [(0, Vx.jsxs)("span", {
+          className: hx()("PlotsPlotBannerSeal", {
+            Face: null !== Zx
           }),
-          children: [null !== Xf && (0, Pf.jsx)(cb.b, {
-            cosmetics: Xf
-          }), null === Xf && (0, Pf.jsx)(Cf.b, {
-            name: ub[Ef]
+          children: [null !== Zx && (0, Vx.jsx)(oK.b, {
+            cosmetics: Zx
+          }), null === Zx && (0, Vx.jsx)(Yx.c, {
+            name: pK[ox]
           })]
-        }), (0, Pf.jsxs)("div", {
+        }), (0, Vx.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, Pf.jsxs)("div", {
+          children: [(0, Vx.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === Ef && df("plotsGame:plotBannerYours"), "own" !== Ef && null !== Lf && df("plotsGame:plotBannerOwner", {
-              name: (0, zb.f)(Lf, Df)
-            }), !wf && of]
-          }), wf && (0, Pf.jsxs)("div", {
+            children: ["own" === ox && cx("plotsGame:plotBannerYours"), "own" !== ox && null !== vx && cx("plotsGame:plotBannerOwner", {
+              name: (0, TK.f)(vx, px)
+            }), !Sx && jx]
+          }), Sx && (0, Vx.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [of, "shared" === Ef && (0, Pf.jsx)("span", {
+            children: [jx, "shared" === ox && (0, Vx.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: df("plotsGame:plotBannerShared")
+              children: cx("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const Cb = function(ff, tf, If, bf) {
+    const ZK = function(xx, Ex, Hx, Kx) {
       let {
-        localPlayerId: ef
-      } = bf;
-      const Ef = new nt;
-      let af = null,
-        df = null,
-        sf = null,
-        Df = null,
-        zf = null,
-        uf = null;
-      const Xf = [];
+        localPlayerId: rx
+      } = Kx;
+      const ox = new rE;
+      let fx = null,
+        cx = null,
+        Tx = null,
+        px = null,
+        hx = null,
+        Px = null;
+      const Zx = [];
       return {
-        onCreate: ff => {
-          af = new bb(ff, ef);
-          const tf = new It;
-          df = new gI(ff, ef, af, tf), sf = new Ft(ff, ef), Df = new Rf(ff, sf), zf = new DI(ff, ef, df.nextCell), uf = new FI(ff), Xf.push((0, nf.R)((0, Lf.createElement)(dI, {
-            hud: Ef,
-            guide: zf,
-            tracker: tf,
-            placement: sf
-          }, (0, Lf.createElement)(Xb, {
-            hud: Ef
-          }), (0, Lf.createElement)(mf, {
-            journal: Df
-          }), (0, Lf.createElement)(eI, {
-            placement: sf
-          }), (0, Lf.createElement)(Eb, {
-            placement: sf
+        onCreate: xx => {
+          fx = new xK(xx, rx);
+          const Ex = new xE;
+          cx = new OH(xx, rx, fx, Ex), Tx = new iE(xx, rx), px = new gx(xx, Tx), hx = new cH(xx, rx, cx.nextCell), Px = new iH(xx), Zx.push((0, Bx.O)((0, vx.createElement)(BH, {
+            hud: ox,
+            guide: hx,
+            tracker: Ex,
+            placement: Tx
+          }, (0, vx.createElement)(hK, {
+            hud: ox
+          }), (0, vx.createElement)(lx, {
+            journal: px
+          }), (0, vx.createElement)(EH, {
+            placement: Tx
+          }), (0, vx.createElement)(rK, {
+            placement: Tx
           })), {
-            content: (0, Lf.createElement)(PI, {
-              journal: Df,
-              hud: Ef,
-              guide: zf
+            content: (0, vx.createElement)(qH, {
+              journal: px,
+              hud: ox,
+              guide: hx
             })
           }))
         },
-        tD: () => {
-          uf.tD(), df.tD(), sf.tD(), Df.tD()
+        zp: () => {
+          Px.zp(), cx.zp(), Tx.zp(), px.zp()
         },
-        onPlayerAttemptAltAction: (ff, tf, If, bf, ef, Lf) => {
-          if (null !== Lf) return void df.holdPressOnEntity();
-          const nf = void 0 === tf ? null : [tf, If, bf];
-          return df.attemptAltAction(nf)
+        onPlayerAttemptAltAction: (xx, Ex, Hx, Kx, rx, vx) => {
+          if (null !== vx) return void cx.holdPressOnEntity();
+          const Bx = void 0 === Ex ? null : [Ex, Hx, Kx];
+          return cx.attemptAltAction(Bx)
         },
         onPlayerClickUp: () => {
-          df.endPress()
+          cx.endPress()
         },
-        onAfterRender: (ff, tf) => {
-          sf.afterRender(tf), df.afterRender(tf), zf.afterRender(tf)
+        onAfterRender: (xx, Ex) => {
+          Tx.afterRender(Ex), cx.afterRender(Ex), hx.afterRender(Ex)
         },
         onClose: () => {
-          for (const ff of Xf) ff();
-          af.dispose(), df.dispose(), sf.dispose(), af = null, df = null, sf = null, Df = null, zf = null, uf = null
+          for (const xx of Zx) xx();
+          fx.dispose(), cx.dispose(), Tx.dispose(), fx = null, cx = null, Tx = null, px = null, hx = null, Px = null
         },
-        onReceivedMessageFromServer: (ff, tf) => {
-          if ("plotsPlot" === ff) Ef.receivePlot(tf);
-          else if ("plotsBlueprint" === ff) {
-            const ff = tf;
-            df.Fs(ff), sf.Fs(ff)
-          } else "plotsJournal" === ff ? Df.Fs(tf) : "plotsJournalOpen" === ff ? Df.openFromServer(tf) : "plotsPreviewEnd" === ff ? sf.endFromServer() : "plotsGuide" === ff ? Ef.receiveGuide(tf) : "plotsGuideDone" === ff && Ef.receiveGuideDone()
+        onReceivedMessageFromServer: (xx, Ex) => {
+          if ("plotsPlot" === xx) ox.receivePlot(Ex);
+          else if ("plotsBlueprint" === xx) {
+            const xx = Ex;
+            cx.Lp(xx), Tx.Lp(xx)
+          } else "plotsJournal" === xx ? px.Lp(Ex) : "plotsJournalOpen" === xx ? px.openFromServer(Ex) : "plotsPreviewEnd" === xx ? Tx.endFromServer() : "plotsGuide" === xx ? ox.receiveGuide(Ex) : "plotsGuideDone" === xx && ox.receiveGuideDone()
         }
       }
     }
   },
-  64095: (ff, tf, If) => {
-    If.d(tf, {
-      d: () => bf,
-      h: () => Lf
+  64128: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => Kx,
+      c: () => vx
     });
-    const bf = 1 / .6,
-      ef = {
+    const Kx = 1 / .6,
+      rx = {
         kind: "smokePuff"
       };
-    class Lf {
-      constructor(ff, tf, If) {
-        this.style = ff, this.capacity = tf, this.half = If, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vx {
+      constructor(xx, Ex, Hx) {
+        this.style = xx, this.capacity = Ex, this.half = Hx, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(ff, tf, If) {
-        var bf;
-        let ef = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (If === this.lastFrame) return !1;
-        if (this.lastFrame = If, this.hidden) return !0;
+      emit(xx, Ex, Hx) {
+        var Kx;
+        let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Hx === this.lastFrame) return !1;
+        if (this.lastFrame = Hx, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const Lf = null !== (bf = this.particles) && void 0 !== bf ? bf : this.make(ff, tf, If);
-        return Lf && (Lf.moveTo(tf, this.half), Lf.emit(ef)), !0
+        const vx = null !== (Kx = this.particles) && void 0 !== Kx ? Kx : this.make(xx, Ex, Hx);
+        return vx && (vx.moveTo(Ex, this.half), vx.emit(rx)), !0
       }
-      make(ff, tf, If) {
-        if (If - this.failedFrame < this.retryFrames && If >= this.failedFrame) return null;
-        const Lf = ff.createParticles(function(ff, tf) {
-          var If;
+      make(xx, Ex, Hx) {
+        if (Hx - this.failedFrame < this.retryFrames && Hx >= this.failedFrame) return null;
+        const vx = xx.createParticles(function(xx, Ex) {
+          var Hx;
           const [
-            [Lf, nf, Ef],
-            [af, df, sf]
-          ] = ff.colours, [Df, zf] = "number" === typeof ff.alpha ? [ff.alpha, ff.alpha] : ff.alpha;
+            [vx, Bx, ox],
+            [fx, cx, Tx]
+          ] = xx.colours, [px, hx] = "number" === typeof xx.alpha ? [xx.alpha, xx.alpha] : xx.alpha;
           return {
-            texture: null !== (If = ff.texture) && void 0 !== If ? If : ff.soft ? ef : "square_particle",
-            capacity: tf,
-            minLifeTime: ff.life[0] / bf,
-            maxLifeTime: ff.life[1] / bf,
-            minEmitPower: ff.power[0] * bf,
-            maxEmitPower: ff.power[1] * bf,
-            minSize: ff.size[0],
-            maxSize: ff.size[1],
+            texture: null !== (Hx = xx.texture) && void 0 !== Hx ? Hx : xx.soft ? rx : "square_particle",
+            capacity: Ex,
+            minLifeTime: xx.life[0] / Kx,
+            maxLifeTime: xx.life[1] / Kx,
+            minEmitPower: xx.power[0] * Kx,
+            maxEmitPower: xx.power[1] * Kx,
+            minSize: xx.size[0],
+            maxSize: xx.size[1],
             emitRate: 0,
-            gravity: [0, ff.lift * bf * bf, 0],
-            dir1: [-ff.spread, 1, -ff.spread],
-            dir2: [ff.spread, 1, ff.spread],
+            gravity: [0, xx.lift * Kx * Kx, 0],
+            dir1: [-xx.spread, 1, -xx.spread],
+            dir2: [xx.spread, 1, xx.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [Lf, nf, Ef, Df],
-              maxColor: [af, df, sf, zf]
+              minColor: [vx, Bx, ox, px],
+              maxColor: [fx, cx, Tx, hx]
             }, {
               timeFraction: 1,
-              minColor: [Lf, nf, Ef, 0],
-              maxColor: [af, df, sf, 0]
+              minColor: [vx, Bx, ox, 0],
+              maxColor: [fx, cx, Tx, 0]
             }],
-            blendMode: ff.blendMode
+            blendMode: xx.blendMode
           }
         }(this.style, this.capacity), {
-          pos: tf,
+          pos: Ex,
           half: this.half
         });
-        return Lf.isLive() ? (this.retryFrames = 0, this.particles = Lf, Lf) : (Lf.dispose(), this.failedFrame = If, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return vx.isLive() ? (this.retryFrames = 0, this.particles = vx, vx) : (vx.dispose(), this.failedFrame = Hx, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var ff;
-        null === (ff = this.particles) || void 0 === ff || ff.stop(), this.particles = null, this.retryFrames = 0
+        var xx;
+        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  40920: (ff, tf, If) => {
-    If.d(tf, {
-      c: () => nf,
-      e: () => Ef,
-      h: () => af
+  41114: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      c: () => Bx,
+      g: () => ox,
+      j: () => fx
     });
-    const bf = new Map,
-      ef = [];
+    const Kx = new Map,
+      rx = [];
 
-    function Lf() {
-      for (const ff of ef) ff()
+    function vx() {
+      for (const xx of rx) xx()
     }
 
-    function nf(ff) {
-      var tf;
-      return bf.set(ff, (null !== (tf = bf.get(ff)) && void 0 !== tf ? tf : 0) + 1), Lf(), () => {
-        const tf = bf.get(ff) - 1;
-        0 === tf ? bf.delete(ff) : bf.set(ff, tf), Lf()
+    function Bx(xx) {
+      var Ex;
+      return Kx.set(xx, (null !== (Ex = Kx.get(xx)) && void 0 !== Ex ? Ex : 0) + 1), vx(), () => {
+        const Ex = Kx.get(xx) - 1;
+        0 === Ex ? Kx.delete(xx) : Kx.set(xx, Ex), vx()
       }
     }
 
-    function Ef() {
-      return [...bf.keys()]
+    function ox() {
+      return [...Kx.keys()]
     }
 
-    function af(ff) {
-      ef.push(ff)
+    function fx(xx) {
+      rx.push(xx)
     }
   },
-  40728: (ff, tf, If) => {
-    If.d(tf, {
-      B: () => mf,
-      F: () => Rf,
-      G: () => hf,
-      d: () => af,
-      g: () => Yf,
-      h: () => Ef,
-      i: () => jf,
-      m: () => Bf,
-      o: () => Of,
-      r: () => Vf,
-      v: () => Sf,
-      w: () => lf,
-      x: () => Pf,
-      y: () => yf
+  37319: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      B: () => gx,
+      D: () => yx,
+      d: () => fx,
+      e: () => wx,
+      f: () => ox,
+      j: () => qx,
+      l: () => Qx,
+      o: () => Rx,
+      p: () => Xx,
+      q: () => Fx,
+      r: () => bx,
+      v: () => Vx,
+      x: () => Ix,
+      y: () => lx
     });
-    var bf = If(36);
-    const ef = {
+    var Kx = Hx(42);
+    const rx = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Lf = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      nf = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      Ef = Lf.filter((ff => "docsButton" !== ff)),
-      af = nf.filter((ff => "aiHelperButton" !== ff)),
-      df = "codeEditorTutorials",
-      sf = {
+      vx = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      Bx = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      ox = vx.filter((xx => "docsButton" !== xx)),
+      fx = Bx.filter((xx => "aiHelperButton" !== xx)),
+      cx = "codeEditorTutorials",
+      Tx = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      Df = {
+      px = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let zf = null,
-      uf = null;
-    const Xf = new Set,
-      of = new Set;
-    let Cf = null;
-    const wf = new Set,
-      Uf = new Set;
+    let hx = null,
+      Px = null;
+    const Zx = new Set,
+      jx = new Set;
+    let Yx = null;
+    const Sx = new Set,
+      dx = new Set;
 
-    function Jf() {
-      Uf.forEach((ff => {
-        ff()
+    function Gx() {
+      dx.forEach((xx => {
+        xx()
       }))
     }
 
-    function rf() {
-      if (!zf) {
-        const ff = bf.l.getItem(df);
-        zf = {
+    function ux() {
+      if (!hx) {
+        const xx = Kx.j.getItem(cx);
+        hx = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof ff && null !== ff ? ff : {}
+          ..."object" === typeof xx && null !== xx ? xx : {}
         }
       }
-      return zf
+      return hx
     }
 
-    function Tf(ff) {
-      const tf = rf();
-      tf[ff] || (zf = {
-        ...tf,
-        [ff]: !0
-      }, bf.l.setItem(df, zf))
+    function ax(xx) {
+      const Ex = ux();
+      Ex[xx] || (hx = {
+        ...Ex,
+        [xx]: !0
+      }, Kx.j.setItem(cx, hx))
     }
 
-    function Of(ff) {
-      return "docsOverview" === ff ? Lf : "aiHelperOverview" === ff ? nf : uf ? ef[uf] : []
+    function Rx(xx) {
+      return "docsOverview" === xx ? vx : "aiHelperOverview" === xx ? Bx : Px ? rx[Px] : []
     }
 
-    function kf(ff) {
-      return ("worldCodeButton" !== ff || !rf().worldCodeIntroShown) && !wf.has(ff)
+    function tx(xx) {
+      return ("worldCodeButton" !== xx || !ux().worldCodeIntroShown) && !Sx.has(xx)
     }
 
-    function Kf(ff) {
-      var tf;
-      return (null === (tf = Cf) || void 0 === tf ? void 0 : tf.name) === ff ? Cf.stepsDone : Xf
+    function Ax(xx) {
+      var Ex;
+      return (null === (Ex = Yx) || void 0 === Ex ? void 0 : Ex.name) === xx ? Yx.stepsDone : Zx
     }
 
-    function lf(ff, tf) {
-      if (! function(ff) {
-          return Cf ? Cf.name === ff : "welcome" === ff
-        }(ff) || !kf(tf) || Kf(ff).has(tf)) return !1;
-      if (Cf) return !0;
-      const If = sf[tf];
-      return If ? !rf()[If] || of.has(tf) : !rf()[Df[ff]]
+    function bx(xx, Ex) {
+      if (! function(xx) {
+          return Yx ? Yx.name === xx : "welcome" === xx
+        }(xx) || !tx(Ex) || Ax(xx).has(Ex)) return !1;
+      if (Yx) return !0;
+      const Hx = Tx[Ex];
+      return Hx ? !ux()[Hx] || jx.has(Ex) : !ux()[px[xx]]
     }
 
-    function Bf(ff) {
-      var tf;
-      return null !== (tf = Of(ff).find((tf => lf(ff, tf)))) && void 0 !== tf ? tf : null
+    function Qx(xx) {
+      var Ex;
+      return null !== (Ex = Rx(xx).find((Ex => bx(xx, Ex)))) && void 0 !== Ex ? Ex : null
     }
 
-    function Qf(ff) {
-      var tf;
-      Tf(Df[ff]), (null === (tf = Cf) || void 0 === tf ? void 0 : tf.name) === ff && (Cf = null)
+    function nx(xx) {
+      var Ex;
+      ax(px[xx]), (null === (Ex = Yx) || void 0 === Ex ? void 0 : Ex.name) === xx && (Yx = null)
     }
 
-    function Yf(ff) {
-      const tf = (Cf ? [Cf.name] : ["welcome", "docsOverview"]).find((tf => Bf(tf) === ff));
-      if (!tf) return;
-      Kf(tf).add(ff);
-      const If = sf[ff];
-      If && (Tf(If), Cf || of.add(ff)), null === Bf(tf) && Qf(tf), Jf()
+    function wx(xx) {
+      const Ex = (Yx ? [Yx.name] : ["welcome", "docsOverview"]).find((Ex => Qx(Ex) === xx));
+      if (!Ex) return;
+      Ax(Ex).add(xx);
+      const Hx = Tx[xx];
+      Hx && (ax(Hx), Yx || jx.add(xx)), null === Qx(Ex) && nx(Ex), Gx()
     }
 
-    function Af(ff, tf) {
-      const If = Of(ff),
-        bf = Kf(ff);
-      for (let ef = If.indexOf(tf) - 1; ef >= 0; ef--)
-        if (bf.has(If[ef]) && kf(If[ef])) return If[ef];
+    function Dx(xx, Ex) {
+      const Hx = Rx(xx),
+        Kx = Ax(xx);
+      for (let rx = Hx.indexOf(Ex) - 1; rx >= 0; rx--)
+        if (Kx.has(Hx[rx]) && tx(Hx[rx])) return Hx[rx];
       return null
     }
 
-    function Sf(ff, tf) {
-      return null !== Af(ff, tf)
+    function Fx(xx, Ex) {
+      return null !== Dx(xx, Ex)
     }
 
-    function Vf(ff, tf) {
-      const If = Af(ff, tf);
-      If && (Kf(ff).delete(If), Jf())
+    function Xx(xx, Ex) {
+      const Hx = Dx(xx, Ex);
+      Hx && (Ax(xx).delete(Hx), Gx())
     }
 
-    function jf(ff) {
-      Qf(ff), "welcome" === ff && Of("welcome").forEach((ff => {
-        const tf = sf[ff];
-        tf && Tf(tf)
-      })), Jf()
+    function qx(xx) {
+      nx(xx), "welcome" === xx && Rx("welcome").forEach((xx => {
+        const Ex = Tx[xx];
+        Ex && ax(Ex)
+      })), Gx()
     }
 
-    function Rf(ff) {
-      Cf = {
-        name: ff,
+    function gx(xx) {
+      Yx = {
+        name: xx,
         stepsDone: new Set
-      }, Jf()
+      }, Gx()
     }
 
-    function Pf() {
-      (Cf || 0 !== Xf.size || 0 !== of.size) && (Cf = null, Xf.clear(), of.clear(), Jf())
+    function Vx() {
+      (Yx || 0 !== Zx.size || 0 !== jx.size) && (Yx = null, Zx.clear(), jx.clear(), Gx())
     }
 
-    function yf(ff, tf) {
-      const If = tf ? ff : uf === ff ? null : uf;
-      If !== uf && (uf = If, Jf())
+    function Ix(xx, Ex) {
+      const Hx = Ex ? xx : Px === xx ? null : Px;
+      Hx !== Px && (Px = Hx, Gx())
     }
 
-    function mf(ff, tf) {
-      wf.has(ff) === tf && (tf ? wf.delete(ff) : wf.add(ff), Jf())
+    function lx(xx, Ex) {
+      Sx.has(xx) === Ex && (Ex ? Sx.delete(xx) : Sx.add(xx), Gx())
     }
 
-    function hf(ff) {
-      return Uf.add(ff), () => {
-        Uf.delete(ff)
+    function yx(xx) {
+      return dx.add(xx), () => {
+        dx.delete(xx)
       }
     }
   },
-  64640: (ff, tf, If) => {
-    If.d(tf, {
-      e: () => nf,
-      h: () => Df
+  64645: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      d: () => Bx,
+      g: () => px
     });
-    var bf = If(11847),
-      ef = If(11866),
-      Lf = If(11880);
-    const nf = [0, 0, 0, 1, 1, 1],
-      Ef = (0, ef.c)([
+    var Kx = Hx(12047),
+      rx = Hx(12082),
+      vx = Hx(12101);
+    const Bx = [0, 0, 0, 1, 1, 1],
+      ox = (0, rx.d)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      af = (0, ef.c)([
+      fx = (0, rx.d)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      df = (0, ef.c)([
+      cx = (0, rx.d)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      sf = [0, 1, 2, 3].map((ff => (0, ef.c)((0, ef.n)([
+      Tx = [0, 1, 2, 3].map((xx => (0, rx.d)((0, rx.l)([
         [3, 2, 0, 5, 7, 3]
-      ], ff))));
+      ], xx))));
 
-    function Df(ff) {
+    function px(xx) {
       const {
-        Lo: tf,
-        model: If,
-        blockModel: ef,
-        meta: Df
-      } = bf.i[ff];
-      return void 0 !== tf ? tf : "CentreCross" === If ? Ef : null !== ef && void 0 !== ef && ef.startsWith("torch") ? Df.halfblockPlacement === Lf.b.side ? sf[Df.rot - 1] : Df.halfblockPlacement === Lf.b.top ? df : af : nf
+        sj: Ex,
+        model: Hx,
+        blockModel: rx,
+        meta: px
+      } = Kx.h[xx];
+      return void 0 !== Ex ? Ex : "CentreCross" === Hx ? ox : null !== rx && void 0 !== rx && rx.startsWith("torch") ? px.halfblockPlacement === vx.e.side ? Tx[px.rot - 1] : px.halfblockPlacement === vx.e.top ? cx : fx : Bx
     }
   },
-  40730: (ff, tf, If) => {
-    function bf(ff, tf) {
-      return null === ff || null === tf ? ff === tf : ff[0] === tf[0] && ff[1] === tf[1] && ff[2] === tf[2]
+  40909: (xx, Ex, Hx) => {
+    function Kx(xx, Ex) {
+      return null === xx || null === Ex ? xx === Ex : xx[0] === Ex[0] && xx[1] === Ex[1] && xx[2] === Ex[2]
     }
 
-    function ef(ff) {
-      return [ff[0] + .5, ff[1] + .5, ff[2] + .5]
+    function rx(xx) {
+      return [xx[0] + .5, xx[1] + .5, xx[2] + .5]
     }
-    If.d(tf, {
-      c: () => ef,
-      d: () => bf
+    Hx.d(Ex, {
+      e: () => rx,
+      i: () => Kx
     })
   },
-  40763: (ff, tf, If) => {
-    function bf(ff) {
-      return ff.includes("Leaf Bed")
+  40937: (xx, Ex, Hx) => {
+    function Kx(xx) {
+      return xx.includes("Leaf Bed")
     }
 
-    function ef(ff) {
-      return / Bed(?: Head)?(?:\||$)/.test(ff) && !bf(ff)
+    function rx(xx) {
+      return / Bed(?: Head)?(?:\||$)/.test(xx) && !Kx(xx)
     }
 
-    function Lf(ff) {
-      return ff.includes(" Strongbed")
+    function vx(xx) {
+      return xx.includes(" Strongbed")
     }
 
-    function nf(ff) {
-      return bf(ff) || ef(ff) || Lf(ff)
+    function Bx(xx) {
+      return Kx(xx) || rx(xx) || vx(xx)
     }
-    If.d(tf, {
-      c: () => nf,
-      e: () => bf,
-      i: () => Lf,
-      j: () => ef
+    Hx.d(Ex, {
+      d: () => Bx,
+      h: () => Kx,
+      k: () => vx,
+      n: () => rx
     })
   },
-  40761: (ff, tf, If) => {
-    If.d(tf, {
-      b: () => df
+  40932: (xx, Ex, Hx) => {
+    Hx.d(Ex, {
+      b: () => ox
     });
-    var bf = If(40763),
-      ef = If(11847);
-    const Lf = [],
-      nf = [],
-      Ef = [],
-      af = [];
-    for (const sf of Object.keys(ef.m))(0, bf.e)(sf) ? Lf.push(sf) : (0, bf.j)(sf) && nf.push(sf), (0, bf.i)(sf) && Ef.push(sf), (sf.includes(" Bed Head") || sf.includes(" Strongbed Head")) && af.push(sf);
-    const df = {
-      leafBeds: Lf,
-      woolBeds: nf,
-      strongBeds: Ef,
-      beds: [...Lf, ...nf, ...Ef],
-      bedHeads: af,
+    var Kx = Hx(40937),
+      rx = Hx(12047);
+    let vx = null;
+
+    function Bx() {
+      if (null !== vx) return vx;
+      const xx = [],
+        Ex = [],
+        Hx = [],
+        Bx = [];
+      for (const vx of Object.keys(rx.o))(0, Kx.h)(vx) ? xx.push(vx) : (0, Kx.n)(vx) && Ex.push(vx), (0, Kx.k)(vx) && Hx.push(vx), (vx.includes(" Bed Head") || vx.includes(" Strongbed Head")) && Bx.push(vx);
+      return vx = {
+        leafBeds: xx,
+        woolBeds: Ex,
+        strongBeds: Hx,
+        beds: [...xx, ...Ex, ...Hx],
+        bedHeads: Bx
+      }, vx
+    }
+    const ox = {
+      get leafBeds() {
+        return Bx().leafBeds
+      },
+      get woolBeds() {
+        return Bx().woolBeds
+      },
+      get strongBeds() {
+        return Bx().strongBeds
+      },
+      get beds() {
+        return Bx().beds
+      },
+      get bedHeads() {
+        return Bx().bedHeads
+      },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  64586: ff => {
-    ff.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  64578: xx => {
+    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ff in modules) Object.freeze(modules[ff]);
+for (const xx in modules) Object.freeze(modules[xx]);

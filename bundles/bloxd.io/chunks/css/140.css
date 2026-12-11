@@ -1,14 +1,14 @@
 .BloxdForm .SectionTitle {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   padding-bottom: .5rem;
   text-align: left
 }
 
 .BloxdForm .SectionBody {
+  --boxEdgeColour: #2e3a66;
   align-items: center;
-  border: 2px solid #303a59;
-  border-radius: 0;
+  border-width: 2px;
   display: flex;
   flex-wrap: wrap;
   gap: .5rem;
@@ -17,9 +17,9 @@
 }
 
 .BloxdForm .SectionBody.SectionBodyHasWarning {
+  --boxEdgeColour: #ffb914;
   border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
-  border-color: #ffb914
+  border-bottom-right-radius: 0
 }
 
 .BloxdForm .SectionBody .SectionBodyOverlay {
@@ -56,7 +56,7 @@
 }
 
 .BloxdForm .SectionBody .SectionBodyOverlay.SectionBodyOverlayError .svg-inline--fa {
-  color: #ff8a80;
+  color: #f39898;
   font-size: 3rem
 }
 
@@ -82,6 +82,10 @@
   pointer-events: none
 }
 
+.LabeledInput.DisabledLabelInput .rc-checkbox-disabled {
+  filter: none
+}
+
 .LabeledInput .LabeledInputTooltip {
   font-size: 1.2rem;
   max-width: 25rem
@@ -89,13 +93,10 @@
 
 .LabeledInput .Label {
   align-items: center;
-  background-color: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   border-bottom-right-radius: 0;
   border-right: none;
   border-top-right-radius: 0;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: flex;
   font-size: 1.2rem;
   gap: .4rem;
@@ -118,7 +119,7 @@
 
 .LabeledInput .TextInput,
 .LabeledInput input[type=number] {
-  background-color: #303a59;
+  background-color: #2e3a66;
   border-bottom-left-radius: 0;
   border-top-left-radius: 0;
   box-shadow: none;
@@ -133,7 +134,7 @@
 
 .LabeledInput .BloxdDropdownControl {
   align-items: center;
-  background-color: #303a59;
+  background-color: #2e3a66;
   border-bottom-left-radius: 0;
   border-top-left-radius: 0;
   box-shadow: none;
@@ -151,9 +152,6 @@
 
 .LabeledInput .OtherInput {
   align-items: center;
-  background-color: #303a59;
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   border-bottom-left-radius: 0;
   border-top-left-radius: 0;
   cursor: pointer;
@@ -170,51 +168,7 @@
 
 .SwitchContainer.SwitchContainerDisabled {
   cursor: default;
-  filter: brightness(.6);
   pointer-events: none
-}
-
-.SwitchContainer .SwitchCheckbox.rc-checkbox {
-  height: 1.5rem;
-  width: 2.625rem
-}
-
-.SwitchContainer .SwitchCheckbox .rc-checkbox-inner {
-  background-color: #303a59;
-  border: 1px solid #3c4b68;
-  height: 100%;
-  transition: background-color .15s, border-color .15s;
-  width: 100%
-}
-
-.SwitchContainer .SwitchCheckbox .rc-checkbox-inner:after {
-  content: none
-}
-
-.SwitchContainer .SwitchCheckbox .rc-checkbox-inner:before {
-  background-color: #a4a4a4;
-  content: "";
-  height: 1.125rem;
-  left: .1875rem;
-  position: absolute;
-  top: .1875rem;
-  transition: transform .15s, background-color .15s;
-  width: 1.125rem
-}
-
-.SwitchContainer .SwitchCheckbox .rc-checkbox-input:focus+.rc-checkbox-inner,
-.SwitchContainer .SwitchCheckbox.rc-checkbox:hover .rc-checkbox-inner {
-  border-color: #ffb914
-}
-
-.SwitchContainer .SwitchCheckbox.rc-checkbox-checked .rc-checkbox-inner {
-  background-color: #ffb914;
-  border-color: #ffb914
-}
-
-.SwitchContainer .SwitchCheckbox.rc-checkbox-checked .rc-checkbox-inner:before {
-  background-color: #22283b;
-  transform: translateX(1.125rem)
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup {
@@ -255,7 +209,7 @@
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay {
   align-items: center;
-  background-color: #22283b;
+  background-color: #1d2540;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
@@ -273,7 +227,7 @@
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbySuccessOverlay .CreateCustomLobbySuccessTitle {
   align-items: center;
   animation-delay: .2s;
-  background-color: rgba(182, 131, 14, .2);
+  background-color: rgba(179, 130, 14, .2);
   color: #ffb914;
   display: flex;
   font-size: 12rem;
@@ -304,24 +258,8 @@
   font-size: 3rem
 }
 
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyTitleContainer {
-  align-items: center;
-  display: flex;
-  flex: none;
-  margin-right: 5rem;
-  padding-bottom: 1.5rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyTitleContainer .CreateCustomLobbyTitle {
-  font-size: 3rem;
-  font-weight: 700;
-  text-align: left
-}
-
-@media(orientation:portrait)and (max-width:600px) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyTitleContainer .CreateCustomLobbyTitle {
-    font-size: 2.5rem
-  }
+.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .PopupHeader {
+  margin-bottom: 1.5rem
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody {
@@ -330,7 +268,7 @@
   overflow-x: hidden;
   overflow-y: auto;
   scroll-padding-block: 1.5rem 2rem;
-  scrollbar-color: #3c4b68 #22283b;
+  scrollbar-color: #3c4b68 #1d2540;
   scrollbar-width: thin
 }
 
@@ -340,7 +278,7 @@
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar-track {
-  background-color: #22283b
+  background-color: #1d2540
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyBody::-webkit-scrollbar-thumb {
@@ -401,9 +339,8 @@
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyError {
   align-items: center;
-  background-color: rgba(204, 20, 20, .1);
-  border-radius: 0;
-  color: #ff8a80;
+  background-color: rgba(208, 44, 44, .1);
+  color: #f39898;
   display: flex;
   font-size: 1.25rem;
   justify-content: center;
@@ -414,7 +351,7 @@
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter {
   align-items: center;
-  border-top: 2px solid hsla(0, 0%, 95%, .1);
+  border-top: 2px solid hsla(0, 0%, 96%, .1);
   display: flex;
   flex: none;
   flex-wrap: wrap;
@@ -454,10 +391,6 @@
     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
   }
-
-  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton {
-    overflow: visible
-  }
 }
 
 .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby .CreateCustomLobbyFooter .CreateCustomLobbyButton .ButtonBody {
@@ -478,7 +411,7 @@
 }
 
 .SchematicListTitle {
-  color: #cfcfcf;
+  color: #d2d2d2;
   font-size: 1rem;
   padding-top: .5rem;
   text-align: left;
@@ -486,8 +419,7 @@
 }
 
 .SchematicListContainer {
-  background-color: #303a59;
-  border-radius: 0;
+  background-color: #2e3a66;
   padding: .5rem;
   width: 100%
 }
@@ -495,94 +427,6 @@
 .SchematicListContainer.SchematicListContainerDisabled {
   filter: brightness(.6);
   pointer-events: none
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupLead {
-  align-items: stretch;
-  display: flex;
-  flex: none;
-  flex-direction: column;
-  gap: 1rem;
-  padding-bottom: 1rem
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupSummary {
-  color: #cfcfcf;
-  font-size: 1.6rem;
-  text-align: left
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupPlay {
-  align-items: center;
-  display: flex;
-  font-size: 2.5rem;
-  height: 5rem;
-  justify-content: center
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise {
-  background: none;
-  border: none;
-  box-sizing: content-box;
-  color: inherit;
-  color: #cfcfcf;
-  cursor: pointer;
-  font: inherit;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit
-}
-
-@media(hover:hover) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise:hover {
-    color: #fff
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise.pad-focused {
-  color: #fff
-}
-
-@media(hover:none) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise:active {
-    color: #fff
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: 2px
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise:disabled {
-  color: #838383;
-  cursor: default
-}
-
-@media(pointer:coarse) {
-  .MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise:before {
-    content: "";
-    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
-    position: absolute
-  }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .FirstWorldSetupCustomise {
-  align-items: center;
-  align-self: flex-start;
-  display: flex;
-  font-size: 1.4rem;
-  gap: .4rem;
-  position: relative
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.CreateCustomLobbyPopup .CreateCustomLobby.FirstWorldSetup .CreateCustomLobbyBody {
-  border-top: 2px solid hsla(0, 0%, 95%, .1);
-  padding-top: 1rem
 }
 
 .PluginsGrid {
@@ -594,10 +438,8 @@
 }
 
 .PluginCard {
+  --boxBackground: rgba(46, 58, 102, .5);
   align-items: center;
-  background-color: rgba(48, 58, 89, .5);
-  border: 1px solid #0f0f0f;
-  border-radius: 0;
   cursor: pointer;
   display: flex;
   gap: .75rem;
@@ -657,7 +499,7 @@
 }
 
 .PluginCard .PluginCardTitle {
-  color: #f2f2f2;
+  color: #f6f6f6;
   font-size: 1.2rem;
   font-weight: 700;
   overflow-x: hidden;
@@ -668,7 +510,7 @@
 .PluginCard .PluginCardDescription {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
-  color: #cfcfcf;
+  color: #d2d2d2;
   display: -webkit-box;
   font-size: .75rem;
   overflow-x: hidden;
@@ -679,15 +521,15 @@
 }
 
 .PluginCard .PluginCardToggleLabel {
-  color: #cfcfcf;
+  color: #d2d2d2;
   flex-shrink: 0;
   font-size: 1rem;
   font-weight: 700
 }
 
 .PluginCard.PluginCardEnabled {
-  background-color: rgba(255, 185, 20, .2);
-  border-color: #ffb914
+  --boxBackground: rgba(255, 185, 20, .2);
+  --boxEdgeColour: #ffb914
 }
 
 .PluginCard.PluginCardEnabled .PluginCardToggleLabel {
