@@ -1,51 +1,30 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  40280: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      showInterestPopup: () => fx
-    });
-    Hx(6532);
-    var Kx = Hx(76),
-      rx = Hx(1662),
-      vx = Hx(6537),
-      Bx = Hx(6191),
-      ox = Hx(1482);
-
-    function fx() {
-      const xx = {
-        saved: !1
-      };
-      return rx.NotificationProvider.showCustomPopup({
-        body: Ex => (0, ox.jsx)(cx, {
-          onSave: Hx => {
-            xx.saved = !0, (0, Bx.j)(Hx), Ex()
-          },
-          onSkip: Ex
-        }),
-        middleScreenPopupClassName: "InterestPopup",
-        disableExitButton: !0,
-        ignoreBackgroundPress: !0,
-        onClose: () => {
-          xx.saved || (0, Bx.k)("popup")
-        }
-      })
+  39708: (TT, wT, NT) => {
+    function dT() {
+      return NT(39711)
     }
 
-    function cx(xx) {
-      let {
-        onSave: Ex,
-        onSkip: Hx
-      } = xx;
-      return (0, Kx.useEffect)((() => {
-        (0, Bx.i)()
-      }), []), (0, ox.jsx)(vx.e, {
-        onSave: Ex,
-        onSkip: Hx,
-        padDefaultFocus: !0
-      })
+    function yT() {
+      return NT(39719)
     }
+
+    function rT(TT) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(TT)
+    }
+    NT.d(wT, {
+      c: () => rT,
+      e: () => dT,
+      h: () => yT
+    })
+  },
+  39711: (TT, wT, NT) => {
+    TT.exports = NT.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  },
+  39719: (TT, wT, NT) => {
+    TT.exports = NT.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

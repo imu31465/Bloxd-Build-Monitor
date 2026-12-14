@@ -1,189 +1,189 @@
 export const id = 32;
 export const ids = [32];
 export const modules = {
-  64737: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => mE
+  64755: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      default: () => Jw
     });
-    var Kx = Hx(76);
-    const rx = "shootingLobby",
-      vx = {
+    var dT = NT(78);
+    const yT = "shootingLobby",
+      rT = {
         Red: "#ee6f6f",
         Blue: "#5899f1"
       };
-    var Bx = Hx(4058),
-      ox = Hx(64497),
-      fx = Hx(64495),
-      cx = Hx(64180),
-      Tx = Hx(1311),
-      px = Hx.n(Tx),
-      hx = Hx(1700),
-      Px = Hx(40722),
-      Zx = Hx(1391),
-      jx = Hx(64195),
-      Yx = Hx(64200),
-      Sx = Hx(468);
-    const dx = "shootingOverlays:";
+    var xT = NT(4103),
+      YT = NT(64483),
+      GT = NT(64475),
+      oT = NT(64140),
+      VT = NT(1318),
+      hT = NT.n(VT),
+      mT = NT(1763),
+      WT = NT(40498),
+      BT = NT(1414),
+      FT = NT(64148),
+      RT = NT(64150),
+      ST = NT(433);
+    const AT = "shootingOverlays:";
 
-    function Gx(xx, Ex) {
-      var Hx;
-      return "tdm" === Ex && tx(xx) ? vx[xx] : null !== (Hx = (0, Sx.ob)(xx)) && void 0 !== Hx ? Hx : "#ffffff"
+    function DT(TT, wT) {
+      var NT;
+      return "tdm" === wT && kT(TT) ? rT[TT] : null !== (NT = (0, ST.Ab)(TT)) && void 0 !== NT ? NT : "#ffffff"
     }
 
-    function ux(xx, Ex) {
+    function MT(TT, wT) {
       return {
-        "--team": Gx(xx, Ex)
+        "--team": DT(TT, wT)
       }
     }
-    const ax = {
-        Red: `${dx}teamRed`,
-        Blue: `${dx}teamBlue`
+    const uT = {
+        Red: `${AT}teamRed`,
+        Blue: `${AT}teamBlue`
       },
-      Rx = {
-        diamonds: `${dx}mutation_diamonds`,
-        explosives: `${dx}mutation_explosives`,
-        gungame: `${dx}mutation_gungame`
+      fT = {
+        diamonds: `${AT}mutation_diamonds`,
+        explosives: `${AT}mutation_explosives`,
+        gungame: `${AT}mutation_gungame`
       };
 
-    function tx(xx) {
-      return Object.hasOwn(vx, xx)
+    function kT(TT) {
+      return Object.hasOwn(rT, TT)
     }
-    const Ax = {
+    const XT = {
       normal: "streak",
       explosives: "streak",
       diamonds: "diamonds",
       gungame: "kills"
     };
 
-    function bx(xx) {
-      return Ax[xx]
+    function UT(TT) {
+      return XT[TT]
     }
-    var Qx = Hx(64202),
-      nx = Hx(1482);
-    const wx = ["Red", "Blue"],
-      Dx = {
-        streak: `${dx}scoreIs_streak`,
-        diamonds: `${dx}scoreIs_diamonds`,
-        kills: `${dx}scoreIs_kills`
+    var lT = NT(64154),
+      bT = NT(1513);
+    const gT = ["Red", "Blue"],
+      eT = {
+        streak: `${AT}scoreIs_streak`,
+        diamonds: `${AT}scoreIs_diamonds`,
+        kills: `${AT}scoreIs_kills`
       };
 
-    function Fx(xx) {
-      var Ex;
+    function LT(TT) {
+      var wT;
       let {
-        store: Hx,
-        variation: Kx
-      } = xx;
+        store: NT,
+        variation: dT
+      } = TT;
       const {
-        t: rx
-      } = (0, Zx.J)(), vx = (0, Qx.g)(Hx, "leaderboard"), Bx = (0, Qx.g)(Hx, "hud"), [, ox = "lobby", , fx = "normal", , , cx = "", , , Tx = null] = null !== (Ex = Bx.wire) && void 0 !== Ex ? Ex : [], Sx = (0, Px.i)("match" === ox ? Bx.endsAt : 0), Gx = (0, Yx.i)(), ux = "tdm" === Kx, tx = "normal" === fx ? null : Rx[fx], Ax = "Blue" === cx ? [...wx].reverse() : wx, Fx = xx => "tdm" !== (null === Tx || void 0 === Tx ? void 0 : Tx[0]) ? 0 : "Red" === xx ? Tx[1] : Tx[2];
-      return (0, nx.jsxs)(jx.j, {
+        t: yT
+      } = (0, BT.G)(), rT = (0, lT.d)(NT, "leaderboard"), xT = (0, lT.d)(NT, "hud"), [, YT = "lobby", , GT = "normal", , , oT = "", , , VT = null] = null !== (wT = xT.wire) && void 0 !== wT ? wT : [], ST = (0, WT.i)("match" === YT ? xT.endsAt : 0), DT = (0, RT.g)(), MT = "tdm" === dT, kT = "normal" === GT ? null : fT[GT], XT = "Blue" === oT ? [...gT].reverse() : gT, LT = TT => "tdm" !== (null === VT || void 0 === VT ? void 0 : VT[0]) ? 0 : "Red" === TT ? VT[1] : VT[2];
+      return (0, bT.jsxs)(FT.g, {
         titleId: "shootingBoardTitle",
-        title: rx(ux ? `${dx}teamDeathmatch` : `${dx}freeForAll`),
-        className: px()({
-          ShootingBoardFfa: !ux
+        title: yT(MT ? `${AT}teamDeathmatch` : `${AT}freeForAll`),
+        className: hT()({
+          ShootingBoardFfa: !MT
         }),
-        meta: (0, nx.jsxs)(nx.Fragment, {
-          children: [tx && (0, nx.jsx)("span", {
-            children: rx(tx)
-          }), "match" === ox && (0, nx.jsxs)("span", {
-            children: [(0, nx.jsx)(hx.c, {
+        meta: (0, bT.jsxs)(bT.Fragment, {
+          children: [kT && (0, bT.jsx)("span", {
+            children: yT(kT)
+          }), "match" === YT && (0, bT.jsxs)("span", {
+            children: [(0, bT.jsx)(mT.d, {
               name: "stopwatch"
-            }), " ", (0, Px.d)(Sx)]
+            }), " ", (0, WT.b)(ST)]
           })]
         }),
-        footer: (0, nx.jsxs)(nx.Fragment, {
-          children: [(0, nx.jsx)("span", {
-            children: rx(Dx[bx(fx)])
-          }), (0, nx.jsx)("span", {
-            children: rx(`${dx}kdLegend`)
+        footer: (0, bT.jsxs)(bT.Fragment, {
+          children: [(0, bT.jsx)("span", {
+            children: yT(eT[UT(GT)])
+          }), (0, bT.jsx)("span", {
+            children: yT(`${AT}kdLegend`)
           })]
         }),
-        children: [ux && Ax.map((xx => (0, nx.jsx)(Xx, {
-          title: rx(ax[xx]),
+        children: [MT && XT.map((TT => (0, bT.jsx)(ET, {
+          title: yT(uT[TT]),
           team: {
-            id: xx,
-            score: Fx(xx),
-            mine: xx === cx
+            id: TT,
+            score: LT(TT),
+            mine: TT === oT
           },
-          rows: vx.filter((Ex => Ex[2] === xx)),
-          localId: Gx
-        }, xx))), !ux && (0, nx.jsx)(Xx, {
-          title: rx(`${dx}players`),
+          rows: rT.filter((wT => wT[2] === TT)),
+          localId: DT
+        }, TT))), !MT && (0, bT.jsx)(ET, {
+          title: yT(`${AT}players`),
           team: null,
-          rows: vx,
-          localId: Gx
+          rows: rT,
+          localId: DT
         })]
       })
     }
 
-    function Xx(xx) {
+    function ET(TT) {
       let {
-        title: Ex,
-        team: Hx,
-        rows: Kx,
-        localId: rx
-      } = xx;
+        title: wT,
+        team: NT,
+        rows: dT,
+        localId: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), Bx = (0, Yx.l)(), ox = [{
+        t: rT
+      } = (0, BT.G)(), xT = (0, RT.l)(), YT = [{
         key: "name",
-        header: (0, nx.jsxs)("span", {
+        header: (0, bT.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, nx.jsxs)("span", {
-            children: [Ex, (null === Hx || void 0 === Hx ? void 0 : Hx.mine) && (0, nx.jsxs)("span", {
+          children: [(0, bT.jsxs)("span", {
+            children: [wT, (null === NT || void 0 === NT ? void 0 : NT.mine) && (0, bT.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", vx(`${dx}you`)]
+              children: [" \xb7 ", rT(`${AT}you`)]
             })]
-          }), Hx && (0, nx.jsx)("b", {
-            children: Hx.score
+          }), NT && (0, bT.jsx)("b", {
+            children: NT.score
           })]
         })
       }, {
         key: "kills",
-        header: (0, nx.jsx)("abbr", {
-          title: vx(`${dx}kills`),
-          children: vx(`${dx}killsShort`)
+        header: (0, bT.jsx)("abbr", {
+          title: rT(`${AT}kills`),
+          children: rT(`${AT}killsShort`)
         })
       }, {
         key: "deaths",
-        header: (0, nx.jsx)("abbr", {
-          title: vx(`${dx}deaths`),
-          children: vx(`${dx}deathsShort`)
+        header: (0, bT.jsx)("abbr", {
+          title: rT(`${AT}deaths`),
+          children: rT(`${AT}deathsShort`)
         })
       }, {
         key: "score",
-        header: vx(`${dx}score`)
+        header: rT(`${AT}score`)
       }];
-      return (0, nx.jsx)(jx.f, {
-        columns: ox,
-        teamStyle: Hx ? ux(Hx.id, "tdm") : void 0,
-        rows: Kx,
-        getRowKey: xx => xx[0],
-        renderRow: (xx, Ex) => {
-          const [Kx, vx, ox, fx, cx, Tx, hx] = xx, Px = Ex + 1;
-          return (0, nx.jsx)(jx.e, {
-            playerId: Kx,
-            name: Bx(vx),
-            mine: Kx === rx,
-            dead: !hx,
-            style: Hx ? void 0 : ux(ox, "ffa"),
-            lead: !Hx && (0, nx.jsx)("span", {
-              className: px()("ShootingBoardPlace", `Place${Px}`),
-              children: Px
+      return (0, bT.jsx)(FT.e, {
+        columns: YT,
+        teamStyle: NT ? MT(NT.id, "tdm") : void 0,
+        rows: dT,
+        getRowKey: TT => TT[0],
+        renderRow: (TT, wT) => {
+          const [dT, rT, YT, GT, oT, VT, mT] = TT, WT = wT + 1;
+          return (0, bT.jsx)(FT.d, {
+            playerId: dT,
+            name: xT(rT),
+            mine: dT === yT,
+            dead: !mT,
+            style: NT ? void 0 : MT(YT, "ffa"),
+            lead: !NT && (0, bT.jsx)("span", {
+              className: hT()("ShootingBoardPlace", `Place${WT}`),
+              children: WT
             }),
-            values: [fx, cx, Tx]
+            values: [GT, oT, VT]
           })
         }
       })
     }
-    var qx = Hx(64211);
+    var iT = NT(64163);
 
-    function gx(xx) {
-      return `shooting:${xx}`
+    function cT(TT) {
+      return `shooting:${TT}`
     }
-    class Vx extends Qx.c {
+    class KT extends lT.c {
       constructor() {
-        super(gx, {
+        super(cT, {
           hud: {
             wire: null,
             endsAt: 0,
@@ -204,718 +204,718 @@ export const modules = {
           death: null
         })
       }
-      Lp(xx, Ex) {
-        switch (xx) {
+      Qh(TT, wT) {
+        switch (TT) {
           case "shootingHud":
-            return this.receiveHud(Ex), !0;
-          case rx: {
-            const xx = Ex;
+            return this.receiveHud(wT), !0;
+          case yT: {
+            const TT = wT;
             return this.set("lobby", {
-              wire: xx,
-              startsAt: "lobby" === xx[0] ? (0, qx.b)(xx[2], this.get("lobby").startsAt) : 0
+              wire: TT,
+              startsAt: "lobby" === TT[0] ? (0, iT.c)(TT[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "shootingRoundEnd": {
-            const xx = Ex;
+            const TT = wT;
             return this.set("roundEnd", {
-              wire: xx,
-              lobbyAt: "roundEnd" === xx[0] ? performance.now() + xx[17] : 0
+              wire: TT,
+              lobbyAt: "roundEnd" === TT[0] ? performance.now() + TT[17] : 0
             }), !0
           }
           case "shootingLeaderboard":
-            return this.set("leaderboard", Ex), !0;
+            return this.set("leaderboard", wT), !0;
           case "shootingKillfeed":
-            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(Ex)]), !0;
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(wT)]), !0;
           case "shootingEvent":
-            return this.receiveEvent(Ex), !0;
+            return this.receiveEvent(wT), !0;
           default:
             return !1
         }
       }
-      receiveHud(xx) {
-        var Ex;
-        const Hx = this.get("hud"),
-          Kx = (null === (Ex = Hx.wire) || void 0 === Ex ? void 0 : Ex[1]) === xx[1];
-        Hx.wire && !Kx && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
-          wire: xx,
-          endsAt: (0, qx.b)(xx[4], Kx ? Hx.endsAt : 0),
-          spawnProtectionEndsAt: 0 === xx[13] ? 0 : (0, qx.b)(xx[13], Hx.spawnProtectionEndsAt)
+      receiveHud(TT) {
+        var wT;
+        const NT = this.get("hud"),
+          dT = (null === (wT = NT.wire) || void 0 === wT ? void 0 : wT[1]) === TT[1];
+        NT.wire && !dT && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: TT,
+          endsAt: (0, iT.c)(TT[4], dT ? NT.endsAt : 0),
+          spawnProtectionEndsAt: 0 === TT[13] ? 0 : (0, iT.c)(TT[13], NT.spawnProtectionEndsAt)
         })
       }
-      receiveEvent(xx) {
-        switch (xx[0]) {
+      receiveEvent(TT) {
+        switch (TT[0]) {
           case "kill":
-            this.set("kill", this.entry(xx));
+            this.set("kill", this.entry(TT));
             break;
           case "tier":
-            this.set("tier", this.entry(xx));
+            this.set("tier", this.entry(TT));
             break;
           case "death":
-            this.set("death", this.entry(xx))
+            this.set("death", this.entry(TT))
         }
       }
     }
-    var Ix = Hx(64214),
-      lx = Hx(64216),
-      yx = Hx(64218);
+    var jT = NT(64172),
+      PT = NT(64177),
+      qT = NT(64185);
 
-    function Ux(xx) {
-      var Ex;
+    function zT(TT) {
+      var wT;
       let {
-        store: Hx,
-        votes: Kx,
-        variation: rx
-      } = xx;
+        store: NT,
+        votes: dT,
+        variation: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), Bx = (0, Qx.g)(Hx, "lobby");
-      if ("lobby" !== Bx.wire[0]) return null;
-      const ox = Bx.wire;
-      return (0, nx.jsx)(Ix.c, {
-        status: (0, nx.jsx)(kx, {
-          wire: ox,
-          startsAt: Bx.startsAt,
-          variation: rx
+        t: rT
+      } = (0, BT.G)(), xT = (0, lT.d)(NT, "lobby");
+      if ("lobby" !== xT.wire[0]) return null;
+      const YT = xT.wire;
+      return (0, bT.jsx)(jT.b, {
+        status: (0, bT.jsx)(sT, {
+          wire: YT,
+          startsAt: xT.startsAt,
+          variation: yT
         }),
-        cards: ox[9].length > 0 && (0, nx.jsx)(yx.e, {
-          maps: ox[9],
-          myVoteWeight: null !== (Ex = ox[10]) && void 0 !== Ex ? Ex : 1,
-          mapAdd: ox[11],
-          votes: Kx,
+        cards: YT[9].length > 0 && (0, bT.jsx)(qT.e, {
+          maps: YT[9],
+          myVoteWeight: null !== (wT = YT[10]) && void 0 !== wT ? wT : 1,
+          mapAdd: YT[11],
+          votes: dT,
           imageDir: "shooting",
-          mutationLabel: xx => "normal" === xx ? null : vx(Rx[xx])
+          mutationLabel: TT => "normal" === TT ? null : rT(fT[TT])
         })
       })
     }
-    const kx = (0, Kx.memo)((function(xx) {
+    const sT = (0, dT.memo)((function(TT) {
       let {
-        wire: Ex,
-        startsAt: Hx,
-        variation: Kx
-      } = xx;
+        wire: wT,
+        startsAt: NT,
+        variation: dT
+      } = TT;
       const {
-        t: rx
-      } = (0, Zx.J)(), [, vx, , Bx, ox, fx, cx, Tx, px] = Ex;
-      return (0, nx.jsxs)(lx.l, {
-        waiting: "waiting" === vx,
-        startsAt: Hx,
-        children: ["tdm" === Kx && (0, nx.jsxs)(nx.Fragment, {
-          children: [(0, nx.jsx)(lx.d, {
-            label: rx(ax.Blue),
-            count: cx,
-            cap: Tx,
-            mine: "Blue" === px,
-            style: ux("Blue", "tdm")
-          }), (0, nx.jsx)(lx.p, {
-            onPad: "" !== px
-          }), (0, nx.jsx)(lx.d, {
-            label: rx(ax.Red),
-            count: fx,
-            cap: Tx,
-            mine: "Red" === px,
-            style: ux("Red", "tdm")
+        t: yT
+      } = (0, BT.G)(), [, rT, , xT, YT, GT, oT, VT, hT] = wT;
+      return (0, bT.jsxs)(PT.g, {
+        waiting: "waiting" === rT,
+        startsAt: NT,
+        children: ["tdm" === dT && (0, bT.jsxs)(bT.Fragment, {
+          children: [(0, bT.jsx)(PT.d, {
+            label: yT(uT.Blue),
+            count: oT,
+            cap: VT,
+            mine: "Blue" === hT,
+            style: MT("Blue", "tdm")
+          }), (0, bT.jsx)(PT.h, {
+            onPad: "" !== hT
+          }), (0, bT.jsx)(PT.d, {
+            label: yT(uT.Red),
+            count: GT,
+            cap: VT,
+            mine: "Red" === hT,
+            style: MT("Red", "tdm")
           })]
-        }), "ffa" === Kx && (0, nx.jsx)(lx.h, {
-          count: Bx,
-          max: ox
+        }), "ffa" === dT && (0, bT.jsx)(PT.e, {
+          count: xT,
+          max: YT
         })]
       })
     }));
-    var Mx = Hx(25),
-      Jx = Hx(1766),
-      ex = Hx(40505),
-      mx = Hx(37679),
-      Lx = Hx(2557),
-      Ox = Hx(64224);
-    const Wx = (0, Kx.memo)((function(xx) {
+    var aT = NT(26),
+      pT = NT(1826),
+      nT = NT(40270),
+      vT = NT(37589),
+      JT = NT(2628),
+      OT = NT(64193);
+    const CT = (0, dT.memo)((function(TT) {
       let {
-        wire: Ex,
-        endsAt: Hx,
-        leaderboard: rx
-      } = xx;
+        wire: wT,
+        endsAt: NT,
+        leaderboard: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), {
-        isTouchScreen: Bx
-      } = (0, Mx.j)(["isTouchScreen"]), [ox, fx] = (0, Kx.useState)(null), [cx, Tx] = (0, Kx.useState)(null), {
-        top: px
-      } = (0, mx.B)(cx, ox, Bx);
-      (0, Ox.b)(ox, px);
-      const [, , hx, Px, , jx, Yx, Sx, dx, Gx, ux] = Ex, ax = jx > 0 ? vx("cubeWarfareHud:firstTo", {
-        target: jx
-      }) : vx("cubeWarfareHud:timeLeft");
-      return (0, nx.jsxs)("div", {
-        ref: fx,
+        t: rT
+      } = (0, BT.G)(), {
+        isTouchScreen: xT
+      } = (0, aT.i)(["isTouchScreen"]), [YT, GT] = (0, dT.useState)(null), [oT, VT] = (0, dT.useState)(null), {
+        top: hT
+      } = (0, vT.F)(oT, YT, xT);
+      (0, OT.e)(YT, hT);
+      const [, , mT, WT, , FT, RT, ST, AT, DT, MT] = wT, uT = FT > 0 ? rT("cubeWarfareHud:firstTo", {
+        target: FT
+      }) : rT("cubeWarfareHud:timeLeft");
+      return (0, bT.jsxs)("div", {
+        ref: GT,
         className: "CubeWarfareScoreBarContainer",
-        style: null === px ? void 0 : {
-          top: px
+        style: null === hT ? void 0 : {
+          top: hT
         },
-        children: [(0, nx.jsxs)("div", {
-          ref: Tx,
+        children: [(0, bT.jsxs)("div", {
+          ref: VT,
           className: "CubeWarfareScoreBar",
-          children: ["tdm" === Gx[0] && (0, nx.jsx)(zx, {
-            myTeam: Yx,
-            redScore: Gx[1],
-            blueScore: Gx[2],
-            leaderboard: rx,
-            target: "diamonds" === Px ? jx : 0,
-            clock: (0, nx.jsx)(ix, {
-              endsAt: Hx,
-              label: ax
+          children: ["tdm" === DT[0] && (0, bT.jsx)(IT, {
+            myTeam: RT,
+            redScore: DT[1],
+            blueScore: DT[2],
+            leaderboard: yT,
+            target: "diamonds" === WT ? FT : 0,
+            clock: (0, bT.jsx)(ZT, {
+              endsAt: NT,
+              label: uT
             })
-          }), "ffa" === Gx[0] && (0, nx.jsx)(Nx, {
-            myTeam: Yx,
-            myScore: dx,
-            myRank: Gx[1],
-            playerCount: Gx[2],
-            leader: Gx[3],
-            second: Gx[4],
-            spectating: Sx,
-            target: jx,
-            clock: (0, nx.jsx)(ix, {
-              endsAt: Hx,
-              label: ax
+          }), "ffa" === DT[0] && (0, bT.jsx)(tT, {
+            myTeam: RT,
+            myScore: AT,
+            myRank: DT[1],
+            playerCount: DT[2],
+            leader: DT[3],
+            second: DT[4],
+            spectating: ST,
+            target: FT,
+            clock: (0, bT.jsx)(ZT, {
+              endsAt: NT,
+              label: uT
             })
           })]
-        }), null !== ux && (0, nx.jsxs)("div", {
+        }), null !== MT && (0, bT.jsxs)("div", {
           className: "CubeWarfareScoreLine SmallTextBold",
-          children: [(0, nx.jsx)("span", {
-            children: vx("cubeWarfareHud:gungameKills", {
-              kills: ux[0],
-              target: jx
+          children: [(0, bT.jsx)("span", {
+            children: rT("cubeWarfareHud:gungameKills", {
+              kills: MT[0],
+              target: FT
             })
-          }), "" !== ux[2] && (0, nx.jsxs)(nx.Fragment, {
-            children: [(0, nx.jsx)("span", {
+          }), "" !== MT[2] && (0, bT.jsxs)(bT.Fragment, {
+            children: [(0, bT.jsx)("span", {
               "aria-hidden": !0,
               children: "\xb7"
-            }), (0, nx.jsx)("span", {
-              children: vx("cubeWarfareHud:nextWeapon")
-            }), (0, nx.jsx)("span", {
+            }), (0, bT.jsx)("span", {
+              children: rT("cubeWarfareHud:nextWeapon")
+            }), (0, bT.jsx)("span", {
               className: "CubeWarfareScoreLineItem",
-              children: (0, nx.jsx)(Lx.e, {
-                itemName: ux[2],
+              children: (0, bT.jsx)(JT.b, {
+                itemName: MT[2],
                 amount: 0,
                 gunTransform: "none"
               })
             })]
           })]
-        }), null === ux && "diamonds" === Px && (0, nx.jsxs)("div", {
+        }), null === MT && "diamonds" === WT && (0, bT.jsxs)("div", {
           className: "CubeWarfareScoreLine SmallTextBold",
-          children: [(0, nx.jsx)("span", {
+          children: [(0, bT.jsx)("span", {
             className: "CubeWarfareScoreLineItem",
-            children: (0, nx.jsx)(Lx.e, {
+            children: (0, bT.jsx)(JT.b, {
               itemName: "Diamond",
               amount: 0
             })
-          }), (0, nx.jsx)("span", {
-            children: vx("cubeWarfareHud:collectDiamonds")
+          }), (0, bT.jsx)("span", {
+            children: rT("cubeWarfareHud:collectDiamonds")
           })]
-        }), null === ux && "diamonds" !== Px && "tdm" === hx && !Sx && (0, nx.jsxs)("div", {
+        }), null === MT && "diamonds" !== WT && "tdm" === mT && !ST && (0, bT.jsxs)("div", {
           className: "CubeWarfareScoreLine SmallTextBold",
-          children: [(0, nx.jsx)("span", {
-            children: vx("cubeWarfareHud:yourScore")
-          }), (0, nx.jsx)("b", {
-            children: dx
+          children: [(0, bT.jsx)("span", {
+            children: rT("cubeWarfareHud:yourScore")
+          }), (0, bT.jsx)("b", {
+            children: AT
           })]
         })]
       })
     }));
 
-    function ix(xx) {
+    function ZT(TT) {
       let {
-        endsAt: Ex,
-        label: Hx
-      } = xx;
-      const Kx = (0, Px.i)(Ex);
-      return (0, nx.jsxs)("div", {
+        endsAt: wT,
+        label: NT
+      } = TT;
+      const dT = (0, WT.i)(wT);
+      return (0, bT.jsxs)("div", {
         className: "CubeWarfareClock",
-        children: [(0, nx.jsx)("div", {
-          className: px()("CubeWarfareClockTime", {
-            Urgent: Kx < 60
+        children: [(0, bT.jsx)("div", {
+          className: hT()("CubeWarfareClockTime", {
+            Urgent: dT < 60
           }),
-          children: (0, Px.d)(Kx)
-        }), (0, nx.jsx)("div", {
+          children: (0, WT.b)(dT)
+        }), (0, bT.jsx)("div", {
           className: "CubeWarfareClockLabel",
-          children: Hx
+          children: NT
         })]
       })
     }
 
-    function zx(xx) {
+    function IT(TT) {
       const {
-        t: Ex
-      } = (0, Zx.J)(), Hx = Ex => xx.leaderboard.filter((xx => xx[2] === Ex)), Kx = {
+        t: wT
+      } = (0, BT.G)(), NT = wT => TT.leaderboard.filter((TT => TT[2] === wT)), dT = {
         team: "Red",
-        name: Ex(ax.Red),
-        score: xx.redScore,
-        members: Hx("Red")
-      }, rx = {
+        name: wT(uT.Red),
+        score: TT.redScore,
+        members: NT("Red")
+      }, yT = {
         team: "Blue",
-        name: Ex(ax.Blue),
-        score: xx.blueScore,
-        members: Hx("Blue")
-      }, [vx, Bx] = "Blue" === xx.myTeam ? [rx, Kx] : [Kx, rx], ox = (Hx, Kx) => (0, nx.jsxs)("div", {
-        className: px()("CubeWarfareSide", Kx, `Team-${Hx.team}`, {
-          Mine: Hx.team === xx.myTeam
+        name: wT(uT.Blue),
+        score: TT.blueScore,
+        members: NT("Blue")
+      }, [rT, xT] = "Blue" === TT.myTeam ? [yT, dT] : [dT, yT], YT = (NT, dT) => (0, bT.jsxs)("div", {
+        className: hT()("CubeWarfareSide", dT, `Team-${NT.team}`, {
+          Mine: NT.team === TT.myTeam
         }),
-        style: ux(Hx.team, "tdm"),
-        children: [Hx.team === xx.myTeam && (0, nx.jsx)("span", {
+        style: MT(NT.team, "tdm"),
+        children: [NT.team === TT.myTeam && (0, bT.jsx)("span", {
           className: "CubeWarfareYouTag",
-          children: Ex("shootingOverlays:you")
-        }), (0, nx.jsx)("div", {
+          children: wT("shootingOverlays:you")
+        }), (0, bT.jsx)("div", {
           className: "CubeWarfareHeads",
-          children: Hx.members.map((xx => {
-            let [Ex, , , , , , Hx] = xx;
-            return (0, nx.jsx)("span", {
-              className: px()("CubeWarfareHead", {
-                Dead: !Hx
+          children: NT.members.map((TT => {
+            let [wT, , , , , , NT] = TT;
+            return (0, bT.jsx)("span", {
+              className: hT()("CubeWarfareHead", {
+                Dead: !NT
               }),
-              children: (0, nx.jsx)(Yx.c, {
-                playerId: Ex
+              children: (0, bT.jsx)(RT.b, {
+                playerId: wT
               })
-            }, Ex)
+            }, wT)
           }))
-        }), (0, nx.jsxs)("div", {
+        }), (0, bT.jsxs)("div", {
           className: "CubeWarfareSideText",
-          children: [(0, nx.jsx)("div", {
+          children: [(0, bT.jsx)("div", {
             className: "CubeWarfareSideName",
-            children: (0, nx.jsx)("span", {
+            children: (0, bT.jsx)("span", {
               className: "CubeWarfareSideLabel",
-              children: Hx.name
+              children: NT.name
             })
-          }), (0, nx.jsx)("div", {
+          }), (0, bT.jsx)("div", {
             className: "CubeWarfareSideScore SmallTextBold",
-            children: Hx.score
+            children: NT.score
           })]
-        }), (0, nx.jsx)(Cx, {
-          score: Hx.score,
-          target: xx.target
+        }), (0, bT.jsx)(QT, {
+          score: NT.score,
+          target: TT.target
         })]
       });
-      return (0, nx.jsxs)(nx.Fragment, {
-        children: [ox(vx, "Left"), xx.clock, ox(Bx, "Right")]
+      return (0, bT.jsxs)(bT.Fragment, {
+        children: [YT(rT, "Left"), TT.clock, YT(xT, "Right")]
       })
     }
 
-    function Nx(xx) {
-      var Ex;
+    function tT(TT) {
+      var wT;
       const {
-        t: Hx
-      } = (0, Zx.J)(), Kx = (0, Yx.l)(), rx = null !== (Ex = xx.second) && void 0 !== Ex ? Ex : xx.spectating || xx.playerCount > 1 ? xx.leader : null;
-      return (0, nx.jsxs)(nx.Fragment, {
-        children: [!xx.spectating && (0, nx.jsxs)("div", {
-          className: px()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+        t: NT
+      } = (0, BT.G)(), dT = (0, RT.l)(), yT = null !== (wT = TT.second) && void 0 !== wT ? wT : TT.spectating || TT.playerCount > 1 ? TT.leader : null;
+      return (0, bT.jsxs)(bT.Fragment, {
+        children: [!TT.spectating && (0, bT.jsxs)("div", {
+          className: hT()("CubeWarfareSide", "Left", "Mine", "Ffa"),
           style: {
-            "--team": (0, Sx.ob)(xx.myTeam)
+            "--team": (0, ST.Ab)(TT.myTeam)
           },
-          children: [(0, nx.jsx)("span", {
+          children: [(0, bT.jsx)("span", {
             className: "CubeWarfareYouTag",
-            children: Hx("shootingOverlays:you")
-          }), (0, nx.jsxs)("div", {
+            children: NT("shootingOverlays:you")
+          }), (0, bT.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, nx.jsx)("div", {
+            children: [(0, bT.jsx)("div", {
               className: "CubeWarfareSideName",
-              children: (0, nx.jsx)("span", {
+              children: (0, bT.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: Hx("cubeWarfareHud:rank", {
-                  rank: xx.myRank
+                children: NT("cubeWarfareHud:rank", {
+                  rank: TT.myRank
                 })
               })
-            }), (0, nx.jsx)("div", {
+            }), (0, bT.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: xx.myScore
+              children: TT.myScore
             })]
-          }), (0, nx.jsx)(Cx, {
-            score: xx.myScore,
-            target: xx.target
+          }), (0, bT.jsx)(QT, {
+            score: TT.myScore,
+            target: TT.target
           })]
-        }), xx.clock, null !== rx && (0, nx.jsxs)("div", {
-          className: px()("CubeWarfareSide", "Right", "Ffa"),
-          children: [(0, nx.jsxs)("div", {
+        }), TT.clock, null !== yT && (0, bT.jsxs)("div", {
+          className: hT()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, bT.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, nx.jsxs)("div", {
+            children: [(0, bT.jsxs)("div", {
               className: "CubeWarfareSideName",
-              children: [(0, nx.jsx)("span", {
+              children: [(0, bT.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: null !== xx.second ? Hx("cubeWarfareHud:second") : Hx("cubeWarfareHud:leader")
-              }), (0, nx.jsx)("span", {
+                children: null !== TT.second ? NT("cubeWarfareHud:second") : NT("cubeWarfareHud:leader")
+              }), (0, bT.jsx)("span", {
                 className: "CubeWarfareSideWho",
-                children: Kx(rx[1])
+                children: dT(yT[1])
               })]
-            }), (0, nx.jsx)("div", {
+            }), (0, bT.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: rx[2]
+              children: yT[2]
             })]
-          }), (0, nx.jsx)(Cx, {
-            score: rx[2],
-            target: xx.target
+          }), (0, bT.jsx)(QT, {
+            score: yT[2],
+            target: TT.target
           })]
         })]
       })
     }
 
-    function Cx(xx) {
+    function QT(TT) {
       let {
-        score: Ex,
-        target: Hx
-      } = xx;
-      return (0, nx.jsx)("div", {
-        className: px()("CubeWarfareStrip", {
-          Progress: Hx > 0
+        score: wT,
+        target: NT
+      } = TT;
+      return (0, bT.jsx)("div", {
+        className: hT()("CubeWarfareStrip", {
+          Progress: NT > 0
         }),
-        children: Hx > 0 && (0, nx.jsx)("i", {
+        children: NT > 0 && (0, bT.jsx)("i", {
           style: {
-            transform: `scaleX(${Math.min(1,Ex/Hx)})`
+            transform: `scaleX(${Math.min(1,wT/NT)})`
           }
         })
       })
     }
-    var sx = Hx(40687),
-      xE = Hx(1475);
-    const EE = (0, Kx.memo)((function(xx) {
+    var HT = NT(40474),
+      Tw = NT(1501);
+    const ww = (0, dT.memo)((function(TT) {
       let {
-        wire: Ex
-      } = xx;
+        wire: wT
+      } = TT;
       const {
-        isTouchScreen: Hx
-      } = (0, Mx.j)(["isTouchScreen"]);
-      return Hx ? (0, nx.jsx)("div", {
+        isTouchScreen: NT
+      } = (0, aT.i)(["isTouchScreen"]);
+      return NT ? (0, bT.jsx)("div", {
         className: "CubeWarfarePerkColumnTouch",
-        children: (0, nx.jsx)(HE, {
-          wire: Ex,
+        children: (0, bT.jsx)(Nw, {
+          wire: wT,
           touch: !0
         })
-      }) : (0, nx.jsx)(sx.g, {
+      }) : (0, bT.jsx)(HT.g, {
         placement: "bottomLeft",
-        children: (0, nx.jsx)(HE, {
-          wire: Ex
+        children: (0, bT.jsx)(Nw, {
+          wire: wT
         })
       })
     }));
 
-    function HE(xx) {
+    function Nw(TT) {
       let {
-        wire: Ex,
-        touch: Hx = !1
-      } = xx;
+        wire: wT,
+        touch: NT = !1
+      } = TT;
       const {
-        t: Kx
-      } = (0, Zx.J)(), rx = Ex[11], vx = Ex[12], Bx = vx.findIndex((xx => {
-        let [, Ex] = xx;
-        return rx < Ex
+        t: dT
+      } = (0, BT.G)(), yT = wT[11], rT = wT[12], xT = rT.findIndex((TT => {
+        let [, wT] = TT;
+        return yT < wT
       }));
-      return (0, nx.jsxs)("div", {
+      return (0, bT.jsxs)("div", {
         className: "CubeWarfarePerkColumn",
-        children: [(0, nx.jsxs)("div", {
+        children: [(0, bT.jsxs)("div", {
           className: "CubeWarfarePerkPoints SmallTextBold",
-          children: [(0, nx.jsx)(hx.c, {
+          children: [(0, bT.jsx)(mT.d, {
             name: "crosshairs"
-          }), rx]
-        }), vx.map(((xx, Ex) => {
-          let [ox, fx, cx, Tx, Px] = xx;
-          const Zx = rx >= fx,
-            jx = 0 === Ex ? 0 : vx[Ex - 1][1],
-            Yx = Zx ? 1 : Ex === Bx ? Math.max(0, (rx - jx) / (fx - jx)) : 0;
-          return (0, nx.jsxs)("div", {
-            className: px()("CubeWarfarePerk", {
-              Active: Px,
-              Reached: Zx,
-              Next: Ex === Bx
+          }), yT]
+        }), rT.map(((TT, wT) => {
+          let [YT, GT, oT, VT, WT] = TT;
+          const BT = yT >= GT,
+            FT = 0 === wT ? 0 : rT[wT - 1][1],
+            RT = BT ? 1 : wT === xT ? Math.max(0, (yT - FT) / (GT - FT)) : 0;
+          return (0, bT.jsxs)("div", {
+            className: hT()("CubeWarfarePerk", {
+              Active: WT,
+              Reached: BT,
+              Next: wT === xT
             }),
-            children: [(0, nx.jsxs)(xE.b, {
+            children: [(0, bT.jsxs)(Tw.d, {
               level: 3,
               surface: "hud",
               className: "CubeWarfarePerkTile",
-              children: [!Zx && (0, nx.jsx)("div", {
+              children: [!BT && (0, bT.jsx)("div", {
                 className: "CubeWarfarePerkFill",
                 style: {
-                  transform: `scaleY(${Yx})`
+                  transform: `scaleY(${RT})`
                 }
-              }), (0, nx.jsx)(hx.c, {
-                name: Tx || "lock"
+              }), (0, bT.jsx)(mT.d, {
+                name: VT || "lock"
               })]
-            }), (0, nx.jsxs)("div", {
+            }), (0, bT.jsxs)("div", {
               className: "CubeWarfarePerkText SmallTextBold",
-              children: [(0, nx.jsx)("span", {
+              children: [(0, bT.jsx)("span", {
                 className: "CubeWarfarePerkName",
-                children: cx || Kx("cubeWarfareHud:tier", {
-                  tier: ox
+                children: oT || dT("cubeWarfareHud:tier", {
+                  tier: YT
                 })
-              }), (0, nx.jsxs)("small", {
-                children: [Zx && Kx(Px ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !Zx && !Hx && Kx("cubeWarfareHud:toGo", {
-                  count: fx - rx
-                }), !Zx && Hx && (0, nx.jsxs)(nx.Fragment, {
-                  children: [(0, nx.jsx)(hx.c, {
+              }), (0, bT.jsxs)("small", {
+                children: [BT && dT(WT ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !BT && !NT && dT("cubeWarfareHud:toGo", {
+                  count: GT - yT
+                }), !BT && NT && (0, bT.jsxs)(bT.Fragment, {
+                  children: [(0, bT.jsx)(mT.d, {
                     name: "crosshairs"
-                  }), " ", fx]
+                  }), " ", GT]
                 })]
               })]
             })]
-          }, ox)
+          }, YT)
         }))]
       })
     }
-    var KE = Hx(64236);
-    const rE = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+    var dw = NT(64207);
+    const yw = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
 
-    function vE(xx) {
+    function rw(TT) {
       let {
-        store: Ex
-      } = xx;
-      const Hx = cE((0, Qx.g)(Ex, "kill"), 2500),
-        Kx = (0, Yx.l)();
-      return Hx ? (0, nx.jsx)(oE, {
-        victimName: Kx(Hx.wire[2]),
-        headshot: Hx.wire[4],
-        killsThisLife: Hx.wire[5],
-        gold: Hx.wire[6]
-      }, Hx.seq) : null
+        store: wT
+      } = TT;
+      const NT = ow((0, lT.d)(wT, "kill"), 2500),
+        dT = (0, RT.l)();
+      return NT ? (0, bT.jsx)(Yw, {
+        victimName: dT(NT.wire[2]),
+        headshot: NT.wire[4],
+        killsThisLife: NT.wire[5],
+        gold: NT.wire[6]
+      }, NT.seq) : null
     }
 
-    function BE(xx) {
+    function xw(TT) {
       let {
-        store: Ex
-      } = xx;
-      const Hx = cE((0, Qx.g)(Ex, "tier"), 3500);
-      return Hx ? (0, nx.jsx)(fE, {
-        tier: Hx.wire[1],
-        perk: Hx.wire[2],
-        icon: Hx.wire[3]
-      }, Hx.seq) : null
+        store: wT
+      } = TT;
+      const NT = ow((0, lT.d)(wT, "tier"), 3500);
+      return NT ? (0, bT.jsx)(Gw, {
+        tier: NT.wire[1],
+        perk: NT.wire[2],
+        icon: NT.wire[3]
+      }, NT.seq) : null
     }
 
-    function oE(xx) {
+    function Yw(TT) {
       let {
-        victimName: Ex,
-        headshot: Hx,
-        killsThisLife: Kx,
-        gold: rx
-      } = xx;
+        victimName: wT,
+        headshot: NT,
+        killsThisLife: dT,
+        gold: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), Bx = rE[Math.min(Kx, rE.length - 1)];
-      return (0, nx.jsxs)("div", {
+        t: rT
+      } = (0, BT.G)(), xT = yw[Math.min(dT, yw.length - 1)];
+      return (0, bT.jsxs)("div", {
         className: "CubeWarfareKillPop",
-        children: [Bx && (0, nx.jsx)("div", {
+        children: [xT && (0, bT.jsx)("div", {
           className: "CubeWarfareMultiKill SmallTextBold",
-          children: vx(Bx)
-        }), (0, nx.jsxs)(xE.b, {
+          children: rT(xT)
+        }), (0, bT.jsxs)(Tw.d, {
           level: 3,
           surface: "hud",
           className: "CubeWarfareKillLine SmallTextBold",
-          children: [(0, nx.jsx)("span", {
+          children: [(0, bT.jsx)("span", {
             className: "CubeWarfareKillTag",
-            children: vx("cubeWarfareHud:eliminated")
-          }), (0, nx.jsx)("span", {
+            children: rT("cubeWarfareHud:eliminated")
+          }), (0, bT.jsx)("span", {
             className: "CubeWarfareKillName",
-            children: Ex
+            children: wT
           })]
-        }), (0, nx.jsxs)("div", {
+        }), (0, bT.jsxs)("div", {
           className: "CubeWarfareKillRewards",
-          children: [rx > 0 && (0, nx.jsxs)("span", {
+          children: [yT > 0 && (0, bT.jsxs)("span", {
             className: "CubeWarfareReward Gold SmallTextBold",
-            children: [`+${rx}`, (0, nx.jsx)(hx.c, {
+            children: [`+${yT}`, (0, bT.jsx)(mT.d, {
               name: "coins",
               className: "CubeWarfareCoin"
             })]
-          }), Hx && (0, nx.jsxs)("span", {
+          }), NT && (0, bT.jsxs)("span", {
             className: "CubeWarfareReward Headshot SmallTextBold",
-            children: [(0, nx.jsx)(hx.c, {
+            children: [(0, bT.jsx)(mT.d, {
               name: "crosshairs"
-            }), vx("shootingOverlays:headshot")]
+            }), rT("shootingOverlays:headshot")]
           })]
         })]
       })
     }
 
-    function fE(xx) {
+    function Gw(TT) {
       let {
-        tier: Ex,
-        perk: Hx,
-        icon: Kx
-      } = xx;
+        tier: wT,
+        perk: NT,
+        icon: dT
+      } = TT;
       const {
-        t: rx
-      } = (0, Zx.J)();
-      return (0, nx.jsxs)(xE.b, {
+        t: yT
+      } = (0, BT.G)();
+      return (0, bT.jsxs)(Tw.d, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareTierBanner",
-        children: [(0, nx.jsx)(xE.b, {
+        children: [(0, bT.jsx)(Tw.d, {
           level: 2,
           className: "CubeWarfareTierIcon",
-          children: (0, nx.jsx)(hx.c, {
-            name: Kx || "crosshairs"
+          children: (0, bT.jsx)(mT.d, {
+            name: dT || "crosshairs"
           })
-        }), (0, nx.jsxs)("div", {
-          children: [(0, nx.jsx)("div", {
+        }), (0, bT.jsxs)("div", {
+          children: [(0, bT.jsx)("div", {
             className: "CubeWarfareTierTitle",
-            children: rx("cubeWarfareHud:tierReached", {
-              tier: Ex
+            children: yT("cubeWarfareHud:tierReached", {
+              tier: wT
             })
-          }), (0, nx.jsx)("div", {
+          }), (0, bT.jsx)("div", {
             className: "CubeWarfareTierPerk SmallTextBold",
-            children: Hx ? rx("cubeWarfareHud:perkActive", {
-              perk: Hx
-            }) : rx("cubeWarfareHud:noPerk")
+            children: NT ? yT("cubeWarfareHud:perkActive", {
+              perk: NT
+            }) : yT("cubeWarfareHud:noPerk")
           })]
         })]
       })
     }
 
-    function cE(xx, Ex) {
-      return (0, KE.b)(xx ? xx.at + Ex : 0), xx && performance.now() - xx.at < Ex ? xx : null
+    function ow(TT, wT) {
+      return (0, dw.b)(TT ? TT.at + wT : 0), TT && performance.now() - TT.at < wT ? TT : null
     }
-    var TE = Hx(4028);
+    var Vw = NT(4081);
 
-    function pE() {
-      var xx, Ex;
-      const Hx = null === (xx = (0, TE.l)("currencyAmounts")) || void 0 === xx || null === (Ex = xx.gold) || void 0 === Ex ? void 0 : Ex.amount,
-        [rx, vx] = (0, Kx.useState)(0),
-        Bx = (0, Kx.useRef)(Hx);
-      return (0, Kx.useEffect)((() => {
-        void 0 !== Hx && void 0 !== Bx.current && Hx > Bx.current && vx((xx => xx + 1)), Bx.current = Hx
-      }), [Hx]), void 0 === Hx ? null : (0, nx.jsx)(sx.g, {
+    function hw() {
+      var TT, wT;
+      const NT = null === (TT = (0, Vw.l)("currencyAmounts")) || void 0 === TT || null === (wT = TT.gold) || void 0 === wT ? void 0 : wT.amount,
+        [yT, rT] = (0, dT.useState)(0),
+        xT = (0, dT.useRef)(NT);
+      return (0, dT.useEffect)((() => {
+        void 0 !== NT && void 0 !== xT.current && NT > xT.current && rT((TT => TT + 1)), xT.current = NT
+      }), [NT]), void 0 === NT ? null : (0, bT.jsx)(HT.g, {
         placement: "statBars",
-        children: (0, nx.jsxs)(xE.b, {
+        children: (0, bT.jsxs)(Tw.d, {
           level: 3,
           surface: "hud",
-          className: px()("CubeWarfareWallet SmallTextBold", {
-            Bump: rx > 0
+          className: hT()("CubeWarfareWallet SmallTextBold", {
+            Bump: yT > 0
           }),
-          children: [(0, nx.jsx)(hx.c, {
+          children: [(0, bT.jsx)(mT.d, {
             name: "coins",
             className: "CubeWarfareCoin"
-          }), Hx]
-        }, rx)
+          }), NT]
+        }, yT)
       })
     }
 
-    function hE(xx) {
+    function mw(TT) {
       let {
-        endsAt: Ex
-      } = xx;
-      return 0 === Ex ? null : (0, nx.jsx)(ZE, {
-        endsAt: Ex
-      }, Ex)
+        endsAt: wT
+      } = TT;
+      return 0 === wT ? null : (0, bT.jsx)(Bw, {
+        endsAt: wT
+      }, wT)
     }
 
-    function PE(xx) {
+    function Ww(TT) {
       let {
-        endsAt: Ex
-      } = xx;
-      return (0, KE.b)(Ex), Ex <= performance.now() ? null : (0, nx.jsx)("div", {
+        endsAt: wT
+      } = TT;
+      return (0, dw.b)(wT), wT <= performance.now() ? null : (0, bT.jsx)("div", {
         className: "CubeWarfareProtectionEdge"
       })
     }
 
-    function ZE(xx) {
+    function Bw(TT) {
       let {
-        endsAt: Ex
-      } = xx;
+        endsAt: wT
+      } = TT;
       const {
-        t: Hx
-      } = (0, Zx.J)(), [rx] = (0, Kx.useState)((() => Math.max(0, Ex - performance.now())));
-      return (0, KE.b)(Ex), Ex <= performance.now() ? null : (0, nx.jsxs)(xE.b, {
+        t: NT
+      } = (0, BT.G)(), [yT] = (0, dT.useState)((() => Math.max(0, wT - performance.now())));
+      return (0, dw.b)(wT), wT <= performance.now() ? null : (0, bT.jsxs)(Tw.d, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareProtection",
-        children: [(0, nx.jsx)(hx.c, {
+        children: [(0, bT.jsx)(mT.d, {
           name: "shield-halved",
           className: "CubeWarfareProtectionIcon"
-        }), (0, nx.jsxs)("div", {
+        }), (0, bT.jsxs)("div", {
           className: "CubeWarfareProtectionText SmallTextBold",
-          children: [Hx("cubeWarfareHud:spawnProtected"), (0, nx.jsx)("small", {
-            children: Hx("cubeWarfareHud:spawnProtectedHint")
+          children: [NT("cubeWarfareHud:spawnProtected"), (0, bT.jsx)("small", {
+            children: NT("cubeWarfareHud:spawnProtectedHint")
           })]
-        }), (0, nx.jsx)("div", {
+        }), (0, bT.jsx)("div", {
           className: "CubeWarfareProtectionDrain",
           style: {
-            "--cubeWarfareDrainMs": `${rx}ms`
+            "--cubeWarfareDrainMs": `${yT}ms`
           }
         })]
       })
     }
-    var jE = Hx(64231),
-      YE = Hx(2398);
-    const SE = xx => {
-      var Ex;
-      const Hx = null === (Ex = xx.attributes.customAttributes) || void 0 === Ex ? void 0 : Ex.shotsLeft;
-      return "number" === typeof Hx && xx.clipSize ? (0, nx.jsx)(dE, {
-        item: xx,
-        shotsLeft: Hx,
-        clipSize: xx.clipSize
+    var Fw = NT(64202),
+      Rw = NT(2454);
+    const Sw = TT => {
+      var wT;
+      const NT = null === (wT = TT.attributes.customAttributes) || void 0 === wT ? void 0 : wT.shotsLeft;
+      return "number" === typeof NT && TT.clipSize ? (0, bT.jsx)(Aw, {
+        item: TT,
+        shotsLeft: NT,
+        clipSize: TT.clipSize
       }) : null
     };
 
-    function dE(xx) {
+    function Aw(TT) {
       let {
-        item: Ex,
-        shotsLeft: Hx,
-        clipSize: rx
-      } = xx;
+        item: wT,
+        shotsLeft: NT,
+        clipSize: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), Bx = function(xx, Ex, Hx) {
-        const [rx, vx] = (0, Kx.useState)(null), Bx = (0, Kx.useRef)(xx), ox = (0, Kx.useRef)(0);
-        return (0, Jx.g)("middleScreenBarInitiate", (xx => {
+        t: rT
+      } = (0, BT.G)(), xT = function(TT, wT, NT) {
+        const [yT, rT] = (0, dT.useState)(null), xT = (0, dT.useRef)(TT), YT = (0, dT.useRef)(0);
+        return (0, pT.i)("middleScreenBarInitiate", (TT => {
           let {
-            duration: Hx
-          } = xx;
-          Hx >= 400 && Bx.current < Ex && vx({
-            key: ++ox.current,
-            ms: Hx
+            duration: NT
+          } = TT;
+          NT >= 400 && xT.current < wT && rT({
+            key: ++YT.current,
+            ms: NT
           })
-        })), (0, Jx.g)("middleScreenBarRemove", (() => {
-          vx(null)
-        })), (0, Kx.useEffect)((() => {
-          const Ex = xx > Bx.current;
-          Bx.current = xx, Ex && vx(null)
-        }), [xx]), (0, Kx.useEffect)((() => {
-          vx(null)
-        }), [Hx]), (0, Kx.useEffect)((() => {
-          if (!rx) return;
-          const xx = window.setTimeout((() => {
-            vx(null)
-          }), rx.ms);
+        })), (0, pT.i)("middleScreenBarRemove", (() => {
+          rT(null)
+        })), (0, dT.useEffect)((() => {
+          const wT = TT > xT.current;
+          xT.current = TT, wT && rT(null)
+        }), [TT]), (0, dT.useEffect)((() => {
+          rT(null)
+        }), [NT]), (0, dT.useEffect)((() => {
+          if (!yT) return;
+          const TT = window.setTimeout((() => {
+            rT(null)
+          }), yT.ms);
           return () => {
-            window.clearTimeout(xx)
+            window.clearTimeout(TT)
           }
-        }), [rx]), rx
-      }(Hx, rx, Ex.instance), ox = Hx <= Math.ceil(.25 * rx);
-      return (0, nx.jsx)(sx.g, {
+        }), [yT]), yT
+      }(NT, yT, wT.instance), YT = NT <= Math.ceil(.25 * yT);
+      return (0, bT.jsx)(HT.g, {
         placement: "statBars",
-        children: (0, nx.jsxs)(xE.b, {
+        children: (0, bT.jsxs)(Tw.d, {
           level: 3,
           surface: "hud",
-          className: px()("CubeWarfareAmmo", {
-            Low: ox,
-            Reloading: null !== Bx
+          className: hT()("CubeWarfareAmmo", {
+            Low: YT,
+            Reloading: null !== xT
           }),
-          children: [null === Bx && (0, nx.jsxs)(nx.Fragment, {
-            children: [(0, nx.jsx)("span", {
+          children: [null === xT && (0, bT.jsxs)(bT.Fragment, {
+            children: [(0, bT.jsx)("span", {
               className: "CubeWarfareAmmoMag SmallTextBold",
-              children: Hx
-            }), (0, nx.jsx)("span", {
+              children: NT
+            }), (0, bT.jsx)("span", {
               className: "CubeWarfareAmmoClip SmallTextBold",
-              children: `/ ${rx}`
+              children: `/ ${yT}`
             })]
-          }), null !== Bx && (0, nx.jsxs)("span", {
+          }), null !== xT && (0, bT.jsxs)("span", {
             className: "CubeWarfareAmmoReloading SmallTextBold",
-            children: [vx("cubeWarfareHud:reloading"), (0, nx.jsx)("i", {
+            children: [rT("cubeWarfareHud:reloading"), (0, bT.jsx)("i", {
               className: "CubeWarfareAmmoReloadBar",
               style: {
-                "--cubeWarfareReloadMs": `${Bx.ms}ms`
+                "--cubeWarfareReloadMs": `${xT.ms}ms`
               }
-            }, Bx.key)]
-          }), (0, nx.jsx)("span", {
+            }, xT.key)]
+          }), (0, bT.jsx)("span", {
             className: "CubeWarfareAmmoGun",
-            children: (0, nx.jsx)(Lx.e, {
-              itemName: Ex.name,
+            children: (0, bT.jsx)(JT.b, {
+              itemName: wT.name,
               amount: 0,
               gunTransform: "none"
             })
-          }), ox && null === Bx && (0, nx.jsx)(YE.c, {
+          }), YT && null === xT && (0, bT.jsx)(Rw.b, {
             noaAction: "ReloadGun",
             className: "CubeWarfareAmmoKey",
             padHidesKey: !0
@@ -924,458 +924,458 @@ export const modules = {
       })
     }
 
-    function GE(xx) {
+    function Dw(TT) {
       let {
-        store: Ex
-      } = xx;
-      const Hx = (0, Qx.g)(Ex, "hud"),
-        rx = (0, Qx.g)(Ex, "leaderboard"),
-        vx = (0, Yx.j)();
-      ! function(xx) {
-        (0, Kx.useEffect)((() => {
-          const Ex = (0, ex.r)({
-              headshot: (Ex, Hx) => {
-                var Kx;
-                const rx = performance.now(),
-                  vx = xx.get("killfeed").findLast((xx => {
+        store: wT
+      } = TT;
+      const NT = (0, lT.d)(wT, "hud"),
+        yT = (0, lT.d)(wT, "leaderboard"),
+        rT = (0, RT.j)();
+      ! function(TT) {
+        (0, dT.useEffect)((() => {
+          const wT = (0, nT.s)({
+              headshot: (wT, NT) => {
+                var dT;
+                const yT = performance.now(),
+                  rT = TT.get("killfeed").findLast((TT => {
                     let {
-                      at: Kx,
-                      wire: vx
-                    } = xx;
-                    return vx[0] === Ex && vx[1] === Hx && rx - Kx < 3e3
+                      at: dT,
+                      wire: rT
+                    } = TT;
+                    return rT[0] === wT && rT[1] === NT && yT - dT < 3e3
                   }));
-                return null !== (Kx = null === vx || void 0 === vx ? void 0 : vx.wire[3]) && void 0 !== Kx && Kx
+                return null !== (dT = null === rT || void 0 === rT ? void 0 : rT.wire[3]) && void 0 !== dT && dT
               },
-              streakLabel: xx => `\xd7${xx}`
+              streakLabel: TT => `\xd7${TT}`
             }),
-            Hx = (0, ex.o)(SE);
+            NT = (0, nT.p)(Sw);
           return () => {
-            Ex(), Hx()
+            wT(), NT()
           }
-        }), [xx])
-      }(Ex);
-      const Bx = Hx.wire;
-      if (!Bx || "match" !== Bx[1] || vx) return null;
-      const ox = !Bx[7];
-      return (0, nx.jsxs)("div", {
+        }), [TT])
+      }(wT);
+      const xT = NT.wire;
+      if (!xT || "match" !== xT[1] || rT) return null;
+      const YT = !xT[7];
+      return (0, bT.jsxs)("div", {
         className: "CubeWarfareHud",
-        children: [(0, nx.jsx)(Wx, {
-          wire: Bx,
-          endsAt: Hx.endsAt,
-          leaderboard: rx
-        }), ox && (0, nx.jsxs)(nx.Fragment, {
-          children: [(0, nx.jsx)(EE, {
-            wire: Bx
-          }), (0, nx.jsx)(uE, {
-            store: Ex,
-            protectionEndsAt: Hx.spawnProtectionEndsAt
-          }), (0, nx.jsx)(pE, {}), (0, nx.jsx)(PE, {
-            endsAt: Hx.spawnProtectionEndsAt
+        children: [(0, bT.jsx)(CT, {
+          wire: xT,
+          endsAt: NT.endsAt,
+          leaderboard: yT
+        }), YT && (0, bT.jsxs)(bT.Fragment, {
+          children: [(0, bT.jsx)(ww, {
+            wire: xT
+          }), (0, bT.jsx)(Mw, {
+            store: wT,
+            protectionEndsAt: NT.spawnProtectionEndsAt
+          }), (0, bT.jsx)(hw, {}), (0, bT.jsx)(Ww, {
+            endsAt: NT.spawnProtectionEndsAt
           })]
         })]
       })
     }
 
-    function uE(xx) {
+    function Mw(TT) {
       let {
-        store: Ex,
-        protectionEndsAt: Hx
-      } = xx;
+        store: wT,
+        protectionEndsAt: NT
+      } = TT;
       const {
-        isTouchScreen: Kx
-      } = (0, Mx.j)(["isTouchScreen"]), rx = (0, Jx.j)("aimingOverlay", "none"), vx = (0, nx.jsx)(hE, {
-        endsAt: Hx
-      }), Bx = (0, nx.jsx)(BE, {
-        store: Ex
-      }), ox = (0, nx.jsx)(vE, {
-        store: Ex
+        isTouchScreen: dT
+      } = (0, aT.i)(["isTouchScreen"]), yT = (0, pT.j)("aimingOverlay", "none"), rT = (0, bT.jsx)(mw, {
+        endsAt: NT
+      }), xT = (0, bT.jsx)(xw, {
+        store: wT
+      }), YT = (0, bT.jsx)(rw, {
+        store: wT
       });
-      if (!Kx) return (0, nx.jsxs)(jE.d, {
+      if (!dT) return (0, bT.jsxs)(Fw.b, {
         place: "OverHotbar",
-        children: [vx, Bx, ox]
+        children: [rT, xT, YT]
       });
-      const fx = "sniper" === rx;
-      return (0, nx.jsxs)(nx.Fragment, {
-        children: [(0, nx.jsxs)(jE.d, {
+      const GT = "sniper" === yT;
+      return (0, bT.jsxs)(bT.Fragment, {
+        children: [(0, bT.jsxs)(Fw.b, {
           place: "AboveCrosshair",
-          hidden: fx,
-          children: [vx, ox]
-        }), (0, nx.jsx)(jE.d, {
+          hidden: GT,
+          children: [rT, YT]
+        }), (0, bT.jsx)(Fw.b, {
           place: "BelowCrosshair",
-          hidden: fx,
-          children: Bx
+          hidden: GT,
+          children: xT
         })]
       })
     }
-    var aE = Hx(64247),
-      RE = Hx(452),
-      tE = Hx(1772),
-      AE = Hx(64251),
-      bE = Hx(64243);
+    var uw = NT(64216),
+      fw = NT(425),
+      kw = NT(1828),
+      Xw = NT(64224),
+      Uw = NT(64211);
 
-    function QE(xx) {
-      var Ex;
+    function lw(TT) {
+      var wT;
       let {
-        store: Hx,
-        variation: Kx,
-        state: rx
-      } = xx;
+        store: NT,
+        variation: dT,
+        state: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), Bx = (0, Qx.g)(Hx, "death"), ox = (0, Qx.g)(Hx, "leaderboard"), fx = (0, Yx.l)(), cx = (0, bE.f)(Bx, rx.alive), [, Tx, px, Px, jx, Sx, ux, ax, Rx] = null !== cx && void 0 !== cx ? cx : [], tx = "player" === Tx && "" !== px, Ax = null === (Ex = ox.find((xx => xx[0] === px))) || void 0 === Ex ? void 0 : Ex[2];
-      return (0, nx.jsxs)("div", {
+        t: rT
+      } = (0, BT.G)(), xT = (0, lT.d)(NT, "death"), YT = (0, lT.d)(NT, "leaderboard"), GT = (0, RT.l)(), oT = (0, Uw.f)(xT, yT.alive), [, VT, hT, WT, FT, ST, MT, uT, fT] = null !== oT && void 0 !== oT ? oT : [], kT = "player" === VT && "" !== hT, XT = null === (wT = YT.find((TT => TT[0] === hT))) || void 0 === wT ? void 0 : wT[2];
+      return (0, bT.jsxs)("div", {
         className: "ShootingDeathCard MatchDeathCard",
         style: {
-          "--team": tx && Ax ? Gx(Ax, Kx) : void 0
+          "--team": kT && XT ? DT(XT, dT) : void 0
         },
-        children: [(0, nx.jsx)(AE.b, {
-          killerId: tx && null !== px && void 0 !== px ? px : null,
-          eyebrow: tx && vx(`${dx}killedBy`),
-          title: tx ? fx(null !== Px && void 0 !== Px ? Px : "") : vx(nE(Tx)),
-          detail: jx && (0, nx.jsxs)(nx.Fragment, {
-            children: [(0, nx.jsx)("span", {
+        children: [(0, bT.jsx)(Xw.b, {
+          killerId: kT && null !== hT && void 0 !== hT ? hT : null,
+          eyebrow: kT && rT(`${AT}killedBy`),
+          title: kT ? GT(null !== WT && void 0 !== WT ? WT : "") : rT(bw(VT)),
+          detail: FT && (0, bT.jsxs)(bT.Fragment, {
+            children: [(0, bT.jsx)("span", {
               className: "ShootingDeathGun",
-              children: (0, nx.jsx)(Lx.e, {
-                itemName: jx,
+              children: (0, bT.jsx)(JT.b, {
+                itemName: FT,
                 amount: 0,
                 gunTransform: "none"
               })
-            }), (0, nx.jsx)("span", {
-              children: jx
-            }), Sx && (0, nx.jsxs)("span", {
+            }), (0, bT.jsx)("span", {
+              children: FT
+            }), ST && (0, bT.jsxs)("span", {
               className: "ShootingDeathHeadshot",
-              children: [(0, nx.jsx)(hx.c, {
+              children: [(0, bT.jsx)(mT.d, {
                 name: "crosshairs"
-              }), " ", vx(`${dx}headshot`)]
+              }), " ", rT(`${AT}headshot`)]
             })]
           }),
-          state: rx
-        }), cx && (0, nx.jsxs)("div", {
+          state: yT
+        }), oT && (0, bT.jsxs)("div", {
           className: "ShootingDeathLife",
-          children: [(0, nx.jsx)(Yx.h, {
+          children: [(0, bT.jsx)(RT.e, {
             surface: "card",
-            value: String(ux),
-            label: vx(`${dx}killsThisLife`)
-          }), (0, nx.jsx)(Yx.h, {
+            value: String(MT),
+            label: rT(`${AT}killsThisLife`)
+          }), (0, bT.jsx)(RT.e, {
             surface: "card",
-            icon: (0, nx.jsx)(hx.c, {
+            icon: (0, bT.jsx)(mT.d, {
               name: "crosshairs"
             }),
-            value: String(ax),
-            label: vx(`${dx}streakPoints`)
-          }), (0, nx.jsx)(Yx.h, {
+            value: String(uT),
+            label: rT(`${AT}streakPoints`)
+          }), (0, bT.jsx)(RT.e, {
             surface: "card",
-            icon: (0, nx.jsx)(hx.c, {
+            icon: (0, bT.jsx)(mT.d, {
               name: "coins"
             }),
-            value: `+${Rx}`,
-            label: vx(`${dx}goldEarned`),
+            value: `+${fT}`,
+            label: rT(`${AT}goldEarned`),
             gold: !0
           })]
-        }), (0, nx.jsxs)("div", {
+        }), (0, bT.jsxs)("div", {
           className: "ShootingDeathActions",
-          children: [(0, nx.jsx)(tE.f, {
+          children: [(0, bT.jsx)(kw.f, {
             className: "ShootingDeathLoadout",
             onClick: () => {
-              Mx.d.set({
-                openEverythingMenuName: RE.l.SHOP
+              aT.b.set({
+                openEverythingMenuName: fw.i.SHOP
               })
             },
             touchPressOn: "pointerup",
-            children: (0, nx.jsxs)("span", {
+            children: (0, bT.jsxs)("span", {
               className: "ShootingDeathLoadoutText",
-              children: [vx(`${dx}changeLoadout`), (0, nx.jsx)(YE.c, {
+              children: [rT(`${AT}changeLoadout`), (0, bT.jsx)(Rw.b, {
                 noaAction: "OpenShop",
                 padHidesKey: !0
               })]
             })
-          }), (0, nx.jsx)("div", {
+          }), (0, bT.jsx)("div", {
             className: "ShootingDeathStatus FullyFancyText",
-            children: rx.status
+            children: yT.status
           })]
         })]
       })
     }
 
-    function nE(xx) {
-      switch (xx) {
+    function bw(TT) {
+      switch (TT) {
         case "self":
-          return `${dx}diedSelf`;
+          return `${AT}diedSelf`;
         case "void":
-          return `${dx}diedVoid`;
+          return `${AT}diedVoid`;
         default:
           return "respawnPage:youDied"
       }
     }
-    var wE = Hx(2487);
-    const DE = [1, 0, 2],
-      FE = [`${dx}place1`, `${dx}place2`, `${dx}place3`],
-      XE = [`${dx}place1Short`, `${dx}place2Short`, `${dx}place3Short`],
-      qE = {
-        streak: `${dx}reasonTimeUp_streak`,
-        diamonds: `${dx}reasonTimeUp_diamonds`,
-        kills: `${dx}reasonTimeUp_kills`
+    var gw = NT(2541);
+    const ew = [1, 0, 2],
+      Lw = [`${AT}place1`, `${AT}place2`, `${AT}place3`],
+      Ew = [`${AT}place1Short`, `${AT}place2Short`, `${AT}place3Short`],
+      iw = {
+        streak: `${AT}reasonTimeUp_streak`,
+        diamonds: `${AT}reasonTimeUp_diamonds`,
+        kills: `${AT}reasonTimeUp_kills`
       },
-      gE = {
+      Kw = {
         streak: null,
-        diamonds: `${dx}reasonTarget_diamonds`,
-        kills: `${dx}reasonTarget_kills`
+        diamonds: `${AT}reasonTarget_diamonds`,
+        kills: `${AT}reasonTarget_kills`
       };
 
-    function VE(xx) {
+    function jw(TT) {
       let {
-        store: Ex
-      } = xx;
-      const Hx = (0, Qx.g)(Ex, "roundEnd"),
-        Kx = (0, Qx.g)(Ex, "hud").wire,
-        rx = (0, wE.m)("localPlayerAlive"),
-        vx = (0, Px.i)(Hx.lobbyAt),
-        Bx = (0, Yx.j)();
-      return "roundEnd" !== Hx.wire[0] || !Kx || !rx || vx <= 0 || Bx ? null : (0, nx.jsx)(IE, {
-        wire: Hx.wire,
-        hud: Kx,
-        lobbyAt: Hx.lobbyAt,
-        secondsLeft: vx
-      }, Hx.lobbyAt)
+        store: wT
+      } = TT;
+      const NT = (0, lT.d)(wT, "roundEnd"),
+        dT = (0, lT.d)(wT, "hud").wire,
+        yT = (0, gw.m)("localPlayerAlive"),
+        rT = (0, WT.i)(NT.lobbyAt),
+        xT = (0, RT.j)();
+      return "roundEnd" !== NT.wire[0] || !dT || !yT || rT <= 0 || xT ? null : (0, bT.jsx)(Pw, {
+        wire: NT.wire,
+        hud: dT,
+        lobbyAt: NT.lobbyAt,
+        secondsLeft: rT
+      }, NT.lobbyAt)
     }
-    const IE = (0, Kx.memo)((function(xx) {
+    const Pw = (0, dT.memo)((function(TT) {
       let {
-        wire: Ex,
-        hud: Hx,
-        lobbyAt: rx,
-        secondsLeft: vx
-      } = xx;
+        wire: wT,
+        hud: NT,
+        lobbyAt: yT,
+        secondsLeft: rT
+      } = TT;
       const {
-        t: Bx
-      } = (0, Zx.J)(), [ox] = (0, Kx.useState)((() => Math.max(0, rx - performance.now()))), fx = (0, Yx.l)(), [, cx, Tx, Px, , jx, Sx, Gx, Rx, tx, , Ax, Qx, wx, Dx, Fx, Xx, qx] = Ex, [, , gx, Vx, , Ix, lx, yx] = Hx, Ux = "tdm" === gx, kx = xx => xx === lx ? Bx(`${dx}teamYours`, {
-        team: Bx(ax[xx])
-      }) : Bx(ax[xx]);
-      return (0, nx.jsxs)("div", {
-        className: px()("ShootingResults", "win" === cx ? "Won" : "Lost"),
+        t: xT
+      } = (0, BT.G)(), [YT] = (0, dT.useState)((() => Math.max(0, yT - performance.now()))), GT = (0, RT.l)(), [, oT, VT, WT, , FT, ST, DT, fT, kT, , XT, lT, gT, eT, LT, ET, iT] = wT, [, , cT, KT, , jT, PT, qT] = NT, zT = "tdm" === cT, sT = TT => TT === PT ? xT(`${AT}teamYours`, {
+        team: xT(uT[TT])
+      }) : xT(uT[TT]);
+      return (0, bT.jsxs)("div", {
+        className: hT()("ShootingResults", "win" === oT ? "Won" : "Lost"),
         style: {
-          "--lobbyMs": `${qx}ms`,
-          "--lobbyElapsedMs": `${Math.max(0,qx-ox)}ms`
+          "--lobbyMs": `${iT}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,iT-YT)}ms`
         },
-        children: [(0, nx.jsx)(Yx.f, {
-          children: lE(Bx, Ex, Ux, yx, fx)
-        }), (0, nx.jsxs)("div", {
+        children: [(0, bT.jsx)(RT.c, {
+          children: qw(xT, wT, zT, qT, GT)
+        }), (0, bT.jsxs)("div", {
           className: "ShootingResultsScore FullyFancyText",
-          children: [Ux && (0, nx.jsxs)(nx.Fragment, {
-            children: [(0, nx.jsx)("span", {
+          children: [zT && (0, bT.jsxs)(bT.Fragment, {
+            children: [(0, bT.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: kx("Red")
-            }), (0, nx.jsx)("b", {
-              style: ux("Red", "tdm"),
-              children: Gx
-            }), (0, nx.jsx)("span", {
+              children: sT("Red")
+            }), (0, bT.jsx)("b", {
+              style: MT("Red", "tdm"),
+              children: DT
+            }), (0, bT.jsx)("span", {
               className: "ShootingResultsDash",
               children: "\u2013"
-            }), (0, nx.jsx)("b", {
-              style: ux("Blue", "tdm"),
-              children: Rx
-            }), (0, nx.jsx)("span", {
+            }), (0, bT.jsx)("b", {
+              style: MT("Blue", "tdm"),
+              children: fT
+            }), (0, bT.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: kx("Blue")
+              children: sT("Blue")
             })]
-          }), !Ux && ("win" === cx || "" !== jx) && (0, nx.jsxs)(nx.Fragment, {
-            children: [(0, nx.jsx)("span", {
+          }), !zT && ("win" === oT || "" !== FT) && (0, bT.jsxs)(bT.Fragment, {
+            children: [(0, bT.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: "win" === cx ? Bx(`${dx}youWonWith`) : Bx(`${dx}playerWonWith`, {
-                name: fx(jx)
+              children: "win" === oT ? xT(`${AT}youWonWith`) : xT(`${AT}playerWonWith`, {
+                name: GT(FT)
               })
-            }), (0, nx.jsx)("b", {
-              style: ux(Px, "ffa"),
-              children: tx
+            }), (0, bT.jsx)("b", {
+              style: MT(WT, "ffa"),
+              children: kT
             })]
           })]
-        }), (0, nx.jsx)("div", {
+        }), (0, bT.jsx)("div", {
           className: "ShootingResultsWhy SmallTextBold",
-          children: yE(Bx, Sx, Ux, bx(Vx), Ix)
-        }), Ax.length > 0 && (0, nx.jsx)("div", {
+          children: zw(xT, ST, zT, UT(KT), jT)
+        }), XT.length > 0 && (0, bT.jsx)("div", {
           className: "ShootingResultsPodium",
-          children: DE.filter((xx => xx < Ax.length)).map((xx => (0, nx.jsx)(UE, {
-            entry: Ax[xx],
-            place: xx,
-            mvp: Ax[xx][0] === Qx,
-            tdm: Ux
-          }, xx)))
-        }), !yx && (0, nx.jsxs)("div", {
+          children: ew.filter((TT => TT < XT.length)).map((TT => (0, bT.jsx)(sw, {
+            entry: XT[TT],
+            place: TT,
+            mvp: XT[TT][0] === lT,
+            tdm: zT
+          }, TT)))
+        }), !qT && (0, bT.jsxs)("div", {
           className: "ShootingResultsYou",
-          children: [(0, nx.jsx)(Yx.h, {
+          children: [(0, bT.jsx)(RT.e, {
             surface: "hud",
-            value: String(wx),
-            label: Bx(`${dx}kills`)
-          }), (0, nx.jsx)(Yx.h, {
+            value: String(gT),
+            label: xT(`${AT}kills`)
+          }), (0, bT.jsx)(RT.e, {
             surface: "hud",
-            value: String(Dx),
-            label: Bx(`${dx}deaths`)
-          }), (0, nx.jsx)(Yx.h, {
+            value: String(eT),
+            label: xT(`${AT}deaths`)
+          }), (0, bT.jsx)(RT.e, {
             surface: "hud",
-            icon: (0, nx.jsx)(hx.c, {
+            icon: (0, bT.jsx)(mT.d, {
               name: "crosshairs"
             }),
-            value: String(Fx),
-            label: Bx(`${dx}bestStreak`)
-          }), (0, nx.jsx)(Yx.h, {
+            value: String(LT),
+            label: xT(`${AT}bestStreak`)
+          }), (0, bT.jsx)(RT.e, {
             surface: "hud",
-            icon: (0, nx.jsx)(hx.c, {
+            icon: (0, bT.jsx)(mT.d, {
               name: "coins"
             }),
-            value: `+${Xx}`,
-            label: Bx(`${dx}goldEarned`),
+            value: `+${ET}`,
+            label: xT(`${AT}goldEarned`),
             gold: !0
           })]
-        }), (0, nx.jsxs)("div", {
+        }), (0, bT.jsxs)("div", {
           className: "ShootingResultsNext SmallTextBold",
-          children: [(0, nx.jsx)("span", {
-            children: Bx(`${dx}backToLobby`, {
-              seconds: String(vx)
+          children: [(0, bT.jsx)("span", {
+            children: xT(`${AT}backToLobby`, {
+              seconds: String(rT)
             })
-          }), (0, nx.jsx)("span", {
+          }), (0, bT.jsx)("span", {
             className: "ShootingResultsBar",
-            children: (0, nx.jsx)("i", {})
+            children: (0, bT.jsx)("i", {})
           })]
         })]
       })
     }));
 
-    function lE(xx, Ex, Hx, Kx, rx) {
-      const [, vx, Bx, ox, , fx] = Ex;
-      return Kx && Hx ? xx(`${dx}teamWins`, {
-        team: tx(ox) ? xx(ax[ox]) : ox
-      }) : Kx ? "" === fx ? xx(`${dx}matchOver`) : xx(`${dx}playerWins`, {
-        name: rx(fx)
-      }) : "win" === vx ? xx(`${dx}victory`) : Hx || 0 === Bx ? xx(`${dx}defeat`) : Bx <= FE.length ? xx(FE[Bx - 1]) : xx(`${dx}placeNth`, {
-        place: String(Bx)
+    function qw(TT, wT, NT, dT, yT) {
+      const [, rT, xT, YT, , GT] = wT;
+      return dT && NT ? TT(`${AT}teamWins`, {
+        team: kT(YT) ? TT(uT[YT]) : YT
+      }) : dT ? "" === GT ? TT(`${AT}matchOver`) : TT(`${AT}playerWins`, {
+        name: yT(GT)
+      }) : "win" === rT ? TT(`${AT}victory`) : NT || 0 === xT ? TT(`${AT}defeat`) : xT <= Lw.length ? TT(Lw[xT - 1]) : TT(`${AT}placeNth`, {
+        place: String(xT)
       })
     }
 
-    function yE(xx, Ex, Hx, Kx, rx) {
-      switch (Ex) {
+    function zw(TT, wT, NT, dT, yT) {
+      switch (wT) {
         case "timeUp":
-          return xx(qE[Kx]);
+          return TT(iw[dT]);
         case "target": {
-          const Ex = gE[Kx];
-          return Ex && rx > 0 ? xx(Ex, {
-            target: String(rx)
-          }) : xx(`${dx}reasonTarget`)
+          const wT = Kw[dT];
+          return wT && yT > 0 ? TT(wT, {
+            target: String(yT)
+          }) : TT(`${AT}reasonTarget`)
         }
         case "lastTeam":
-          return xx(Hx ? `${dx}reasonLastTeam` : `${dx}reasonLastPlayer`)
+          return TT(NT ? `${AT}reasonLastTeam` : `${AT}reasonLastPlayer`)
       }
     }
 
-    function UE(xx) {
+    function sw(TT) {
       let {
-        entry: Ex,
-        place: Hx,
-        mvp: Kx,
-        tdm: rx
-      } = xx;
+        entry: wT,
+        place: NT,
+        mvp: dT,
+        tdm: yT
+      } = TT;
       const {
-        t: vx
-      } = (0, Zx.J)(), Bx = (0, Yx.l)(), [ox, fx, cx, Tx, Px] = Ex, jx = (0, Yx.i)();
-      return (0, nx.jsxs)(xE.b, {
+        t: rT
+      } = (0, BT.G)(), xT = (0, RT.l)(), [YT, GT, oT, VT, WT] = wT, FT = (0, RT.g)();
+      return (0, bT.jsxs)(Tw.d, {
         level: 3,
         surface: "page",
-        className: px()("ShootingPodiumCard", `Place${Hx+1}`, {
-          Mvp: Kx,
-          Mine: ox === jx,
-          Team: rx
+        className: hT()("ShootingPodiumCard", `Place${NT+1}`, {
+          Mvp: dT,
+          Mine: YT === FT,
+          Team: yT
         }),
-        style: rx ? ux(cx, "tdm") : void 0,
-        children: [Kx && (0, nx.jsx)("span", {
+        style: yT ? MT(oT, "tdm") : void 0,
+        children: [dT && (0, bT.jsx)("span", {
           className: "ShootingPodiumCrown",
-          children: (0, nx.jsx)(hx.c, {
+          children: (0, bT.jsx)(mT.d, {
             name: "crown"
           })
-        }), (0, nx.jsx)("div", {
+        }), (0, bT.jsx)("div", {
           className: "ShootingPodiumHead",
-          children: (0, nx.jsx)(Yx.c, {
-            playerId: ox
+          children: (0, bT.jsx)(RT.b, {
+            playerId: YT
           })
-        }), (0, nx.jsxs)("div", {
+        }), (0, bT.jsxs)("div", {
           className: "ShootingPodiumPlace SmallTextBold",
-          children: [vx(XE[Hx]), Kx && ` \xb7 ${vx(`${dx}mvp`)}`]
-        }), (0, nx.jsx)("div", {
+          children: [rT(Ew[NT]), dT && ` \xb7 ${rT(`${AT}mvp`)}`]
+        }), (0, bT.jsx)("div", {
           className: "ShootingPodiumName SmallTextBold",
-          children: Bx(fx)
-        }), (0, nx.jsx)("div", {
+          children: xT(GT)
+        }), (0, bT.jsx)("div", {
           className: "ShootingPodiumStats SmallTextBold",
-          children: vx(`${dx}podiumStats`, {
-            kills: String(Tx),
-            score: String(Px)
+          children: rT(`${AT}podiumStats`, {
+            kills: String(VT),
+            score: String(WT)
           })
         })]
       })
     }
 
-    function kE(xx) {
-      var Ex, Hx;
+    function aw(TT) {
+      var wT, NT;
       let {
-        store: rx,
-        variation: vx
-      } = xx;
-      const ox = "lobby" !== (null !== (Ex = null === (Hx = (0, Qx.g)(rx, "hud").wire) || void 0 === Hx ? void 0 : Hx[1]) && void 0 !== Ex ? Ex : "lobby");
-      return (0, aE.c)(ox), (0, Kx.useEffect)((() => (0, Bx.M)((xx => (0, nx.jsx)(QE, {
-        store: rx,
-        variation: vx,
-        state: xx
-      })))), [rx, vx]), (0, nx.jsx)(VE, {
-        store: rx
+        store: yT,
+        variation: rT
+      } = TT;
+      const YT = "lobby" !== (null !== (wT = null === (NT = (0, lT.d)(yT, "hud").wire) || void 0 === NT ? void 0 : NT[1]) && void 0 !== wT ? wT : "lobby");
+      return (0, uw.c)(YT), (0, dT.useEffect)((() => (0, xT.T)((TT => (0, bT.jsx)(lw, {
+        store: yT,
+        variation: rT,
+        state: TT
+      })))), [yT, rT]), (0, bT.jsx)(jw, {
+        store: yT
       })
     }
 
-    function ME(xx) {
-      return (0, nx.jsxs)(nx.Fragment, {
-        children: [(0, nx.jsx)(GE, {
-          ...xx
-        }), (0, nx.jsx)(kE, {
-          ...xx
-        }), (0, nx.jsx)(Ux, {
-          ...xx
+    function pw(TT) {
+      return (0, bT.jsxs)(bT.Fragment, {
+        children: [(0, bT.jsx)(Dw, {
+          ...TT
+        }), (0, bT.jsx)(aw, {
+          ...TT
+        }), (0, bT.jsx)(zT, {
+          ...TT
         })]
       })
     }
-    const JE = "CubeWarfareUi",
-      eE = "CubeWarfareFfa",
-      mE = function(xx, Ex, Hx, vx) {
+    const nw = "CubeWarfareUi",
+      vw = "CubeWarfareFfa",
+      Jw = function(TT, wT, NT, rT) {
         let {
-          localPlayerId: Tx
-        } = vx;
-        const px = new Vx,
-          hx = "tdm" === Hx ? "tdm" : "ffa";
-        let Px = null,
-          Zx = null,
-          jx = null;
+          localPlayerId: VT
+        } = rT;
+        const hT = new KT,
+          mT = "tdm" === NT ? "tdm" : "ffa";
+        let WT = null,
+          BT = null,
+          FT = null;
         return {
-          onCreate: xx => {
-            document.body.classList.add(JE), document.body.classList.toggle(eE, "ffa" === hx), Zx = new fx.e(xx, Tx), jx = (0, cx.g)(xx), Px = (0, Bx.O)((0, Kx.createElement)(Kx.Fragment, null, (0, Kx.createElement)(ox.b, {
-              controller: Zx
-            }), (0, Kx.createElement)(ME, {
-              store: px,
-              votes: jx,
-              variation: hx
+          onCreate: TT => {
+            document.body.classList.add(nw), document.body.classList.toggle(vw, "ffa" === mT), BT = new GT.b(TT, VT), FT = (0, oT.h)(TT), WT = (0, xT.W)((0, dT.createElement)(dT.Fragment, null, (0, dT.createElement)(YT.d, {
+              controller: BT
+            }), (0, dT.createElement)(pw, {
+              store: hT,
+              votes: FT,
+              variation: mT
             })), {
-              content: (0, Kx.createElement)(Fx, {
-                store: px,
-                variation: hx
+              content: (0, dT.createElement)(LT, {
+                store: hT,
+                variation: mT
               })
             })
           },
           onClose: () => {
-            var xx, Ex, Hx;
-            document.body.classList.remove(JE, eE), null === (xx = Px) || void 0 === xx || xx(), Px = null, null === (Ex = Zx) || void 0 === Ex || Ex.dispose(), Zx = null, null === (Hx = jx) || void 0 === Hx || Hx.dispose(), jx = null
+            var TT, wT, NT;
+            document.body.classList.remove(nw, vw), null === (TT = WT) || void 0 === TT || TT(), WT = null, null === (wT = BT) || void 0 === wT || wT.dispose(), BT = null, null === (NT = FT) || void 0 === NT || NT.dispose(), FT = null
           },
-          onAfterRender: (xx, Ex) => {
-            var Hx;
-            null === (Hx = Zx) || void 0 === Hx || Hx.frame(Ex.cameraHeading)
+          onAfterRender: (TT, wT) => {
+            var NT;
+            null === (NT = BT) || void 0 === NT || NT.frame(wT.cameraHeading)
           },
-          onReceivedMessageFromServer: (xx, Ex) => {
-            if (px.Lp(xx, Ex), xx === rx) {
-              var Hx;
-              const xx = px.get("lobby").wire;
-              null === (Hx = jx) || void 0 === Hx || Hx.onCards("lobby" === xx[0] ? xx[9] : [])
+          onReceivedMessageFromServer: (TT, wT) => {
+            if (hT.Qh(TT, wT), TT === yT) {
+              var NT;
+              const TT = hT.get("lobby").wire;
+              null === (NT = FT) || void 0 === NT || NT.onCards("lobby" === TT[0] ? TT[9] : [])
             }
           }
         }
@@ -1383,4 +1383,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

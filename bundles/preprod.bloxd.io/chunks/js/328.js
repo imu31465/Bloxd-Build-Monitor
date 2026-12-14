@@ -1,2150 +1,1993 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  53421: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => dE,
-      h: () => Xx,
-      ChangeSet: () => qx,
-      k: () => DE,
-      o: () => Mx,
-      p: () => gE,
-      s: () => mx,
-      v: () => Fx,
-      w: () => rE,
-      D: () => ME,
-      A: () => JE,
-      H: () => IE,
-      L: () => aE,
-      P: () => Cx,
-      R: () => jx,
-      V: () => RE,
-      Y: () => Qx,
-      ab: () => wx,
-      bb: () => VE,
-      fb: () => xH,
-      ib: () => bx,
-      kb: () => EH,
-      nb: () => nx
+  42288: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => Uw
     });
-    let Kx = [],
-      rx = [];
-
-    function vx(xx) {
-      if (xx < 768) return !1;
-      for (let Ex = 0, Hx = Kx.length;;) {
-        let vx = Ex + Hx >> 1;
-        if (xx < Kx[vx]) Hx = vx;
-        else {
-          if (!(xx >= rx[vx])) return !0;
-          Ex = vx + 1
-        }
-        if (Ex == Hx) return !1
-      }
-    }
-
-    function Bx(xx) {
-      return xx >= 127462 && xx <= 127487
-    }(() => {
-      let xx = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((xx => xx ? parseInt(xx, 36) : 1));
-      for (let Ex = 0, Hx = 0; Ex < xx.length; Ex++)(Ex % 2 ? rx : Kx).push(Hx += xx[Ex])
-    })();
-    const ox = 8205;
-
-    function fx(xx, Ex) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? cx : Tx)(xx, Ex, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
-    }
-
-    function cx(xx, Ex, Hx) {
-      if (Ex == xx.length) return Ex;
-      Ex && hx(xx.charCodeAt(Ex)) && Px(xx.charCodeAt(Ex - 1)) && Ex--;
-      let Kx = px(xx, Ex);
-      for (Ex += Zx(Kx); Ex < xx.length;) {
-        let rx = px(xx, Ex);
-        if (Kx == ox || rx == ox || Hx && vx(rx)) Ex += Zx(rx), Kx = rx;
-        else {
-          if (!Bx(rx)) break;
-          {
-            let Hx = 0,
-              Kx = Ex - 2;
-            for (; Kx >= 0 && Bx(px(xx, Kx));) Hx++, Kx -= 2;
-            if (Hx % 2 == 0) break;
-            Ex += 2
-          }
-        }
-      }
-      return Ex
-    }
-
-    function Tx(xx, Ex, Hx) {
-      for (; Ex > 0;) {
-        let Kx = cx(xx, Ex - 2, Hx);
-        if (Kx < Ex) return Kx;
-        Ex--
-      }
-      return 0
-    }
-
-    function px(xx, Ex) {
-      let Hx = xx.charCodeAt(Ex);
-      if (!Px(Hx) || Ex + 1 == xx.length) return Hx;
-      let Kx = xx.charCodeAt(Ex + 1);
-      return hx(Kx) ? Kx - 56320 + (Hx - 55296 << 10) + 65536 : Hx
-    }
-
-    function hx(xx) {
-      return xx >= 56320 && xx < 57344
-    }
-
-    function Px(xx) {
-      return xx >= 55296 && xx < 56320
-    }
-
-    function Zx(xx) {
-      return xx < 65536 ? 1 : 2
-    }
-    class jx {
-      lineAt(xx) {
-        if (xx < 0 || xx > this.length) throw new RangeError(`Invalid position ${xx} in document of length ${this.length}`);
-        return this.lineInner(xx, !1, 1, 0)
-      }
-      line(xx) {
-        if (xx < 1 || xx > this.lines) throw new RangeError(`Invalid line number ${xx} in ${this.lines}-line document`);
-        return this.lineInner(xx, !0, 1, 0)
-      }
-      replace(xx, Ex, Hx) {
-        [xx, Ex] = Ax(this, xx, Ex);
-        let Kx = [];
-        return this.decompose(0, xx, Kx, 2), Hx.length && Hx.decompose(0, Hx.length, Kx, 3), this.decompose(Ex, this.length, Kx, 1), Sx.from(Kx, this.length - (Ex - xx) + Hx.length)
-      }
-      append(xx) {
-        return this.replace(this.length, this.length, xx)
-      }
-      slice(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [xx, Ex] = Ax(this, xx, Ex);
-        let Hx = [];
-        return this.decompose(xx, Ex, Hx, 0), Sx.from(Hx, Ex - xx)
-      }
-      eq(xx) {
-        if (xx == this) return !0;
-        if (xx.length != this.length || xx.lines != this.lines) return !1;
-        let Ex = this.scanIdentical(xx, 1),
-          Hx = this.length - this.scanIdentical(xx, -1),
-          Kx = new ux(this),
-          rx = new ux(xx);
-        for (let vx = Ex, Bx = Ex;;) {
-          if (Kx.next(vx), rx.next(vx), vx = 0, Kx.lineBreak != rx.lineBreak || Kx.done != rx.done || Kx.value != rx.value) return !1;
-          if (Bx += Kx.value.length, Kx.done || Bx >= Hx) return !0
-        }
-      }
-      iter() {
-        return new ux(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
-      }
-      iterRange(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new ax(this, xx, Ex)
-      }
-      iterLines(xx, Ex) {
-        let Hx;
-        if (null == xx) Hx = this.iter();
-        else {
-          null == Ex && (Ex = this.lines + 1);
-          let Kx = this.line(xx).from;
-          Hx = this.iterRange(Kx, Math.max(Kx, Ex == this.lines + 1 ? this.length : Ex <= 1 ? 0 : this.line(Ex - 1).to))
-        }
-        return new Rx(Hx)
-      }
-      toString() {
-        return this.sliceString(0)
-      }
-      toJSON() {
-        let xx = [];
-        return this.flatten(xx), xx
-      }
-      constructor() {}
-      static of (xx) {
-        if (0 == xx.length) throw new RangeError("A document must have at least one line");
-        return 1 != xx.length || xx[0] ? xx.length <= 32 ? new Yx(xx) : Sx.from(Yx.split(xx, [])) : jx.empty
-      }
-    }
-    class Yx extends jx {
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(xx) {
-          let Ex = -1;
-          for (let Hx of xx) Ex += Hx.length + 1;
-          return Ex
-        }(xx);
-        super(), this.text = xx, this.length = Ex
-      }
-      get lines() {
-        return this.text.length
-      }
-      get children() {
-        return null
-      }
-      lineInner(xx, Ex, Hx, Kx) {
-        for (let rx = 0;; rx++) {
-          let vx = this.text[rx],
-            Bx = Kx + vx.length;
-          if ((Ex ? Hx : Bx) >= xx) return new tx(Kx, Bx, Hx, vx);
-          Kx = Bx + 1, Hx++
-        }
-      }
-      decompose(xx, Ex, Hx, Kx) {
-        let rx = xx <= 0 && Ex >= this.length ? this : new Yx(Gx(this.text, xx, Ex), Math.min(Ex, this.length) - Math.max(0, xx));
-        if (1 & Kx) {
-          let xx = Hx.pop(),
-            Ex = dx(rx.text, xx.text.slice(), 0, rx.length);
-          if (Ex.length <= 32) Hx.push(new Yx(Ex, xx.length + rx.length));
-          else {
-            let xx = Ex.length >> 1;
-            Hx.push(new Yx(Ex.slice(0, xx)), new Yx(Ex.slice(xx)))
-          }
-        } else Hx.push(rx)
-      }
-      replace(xx, Ex, Hx) {
-        if (!(Hx instanceof Yx)) return super.replace(xx, Ex, Hx);
-        [xx, Ex] = Ax(this, xx, Ex);
-        let Kx = dx(this.text, dx(Hx.text, Gx(this.text, 0, xx)), Ex),
-          rx = this.length + Hx.length - (Ex - xx);
-        return Kx.length <= 32 ? new Yx(Kx, rx) : Sx.from(Yx.split(Kx, []), rx)
-      }
-      sliceString(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [xx, Ex] = Ax(this, xx, Ex);
-        let Kx = "";
-        for (let rx = 0, vx = 0; rx <= Ex && vx < this.text.length; vx++) {
-          let Bx = this.text[vx],
-            ox = rx + Bx.length;
-          rx > xx && vx && (Kx += Hx), xx < ox && Ex > rx && (Kx += Bx.slice(Math.max(0, xx - rx), Ex - rx)), rx = ox + 1
-        }
-        return Kx
-      }
-      flatten(xx) {
-        for (let Ex of this.text) xx.push(Ex)
-      }
-      scanIdentical() {
-        return 0
-      }
-      static split(xx, Ex) {
-        let Hx = [],
-          Kx = -1;
-        for (let rx of xx) Hx.push(rx), Kx += rx.length + 1, 32 == Hx.length && (Ex.push(new Yx(Hx, Kx)), Hx = [], Kx = -1);
-        return Kx > -1 && Ex.push(new Yx(Hx, Kx)), Ex
-      }
-    }
-    class Sx extends jx {
-      constructor(xx, Ex) {
-        super(), this.children = xx, this.length = Ex, this.lines = 0;
-        for (let Hx of xx) this.lines += Hx.lines
-      }
-      lineInner(xx, Ex, Hx, Kx) {
-        for (let rx = 0;; rx++) {
-          let vx = this.children[rx],
-            Bx = Kx + vx.length,
-            ox = Hx + vx.lines - 1;
-          if ((Ex ? ox : Bx) >= xx) return vx.lineInner(xx, Ex, Hx, Kx);
-          Kx = Bx + 1, Hx = ox + 1
-        }
-      }
-      decompose(xx, Ex, Hx, Kx) {
-        for (let rx = 0, vx = 0; vx <= Ex && rx < this.children.length; rx++) {
-          let Bx = this.children[rx],
-            ox = vx + Bx.length;
-          if (xx <= ox && Ex >= vx) {
-            let rx = Kx & ((vx <= xx ? 1 : 0) | (ox >= Ex ? 2 : 0));
-            vx >= xx && ox <= Ex && !rx ? Hx.push(Bx) : Bx.decompose(xx - vx, Ex - vx, Hx, rx)
-          }
-          vx = ox + 1
-        }
-      }
-      replace(xx, Ex, Hx) {
-        if ([xx, Ex] = Ax(this, xx, Ex), Hx.lines < this.lines)
-          for (let Kx = 0, rx = 0; Kx < this.children.length; Kx++) {
-            let vx = this.children[Kx],
-              Bx = rx + vx.length;
-            if (xx >= rx && Ex <= Bx) {
-              let ox = vx.replace(xx - rx, Ex - rx, Hx),
-                fx = this.lines - vx.lines + ox.lines;
-              if (ox.lines < fx >> 4 && ox.lines > fx >> 6) {
-                let rx = this.children.slice();
-                return rx[Kx] = ox, new Sx(rx, this.length - (Ex - xx) + Hx.length)
-              }
-              return super.replace(rx, Bx, ox)
-            }
-            rx = Bx + 1
-          }
-        return super.replace(xx, Ex, Hx)
-      }
-      sliceString(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [xx, Ex] = Ax(this, xx, Ex);
-        let Kx = "";
-        for (let rx = 0, vx = 0; rx < this.children.length && vx <= Ex; rx++) {
-          let Bx = this.children[rx],
-            ox = vx + Bx.length;
-          vx > xx && rx && (Kx += Hx), xx < ox && Ex > vx && (Kx += Bx.sliceString(xx - vx, Ex - vx, Hx)), vx = ox + 1
-        }
-        return Kx
-      }
-      flatten(xx) {
-        for (let Ex of this.children) Ex.flatten(xx)
-      }
-      scanIdentical(xx, Ex) {
-        if (!(xx instanceof Sx)) return 0;
-        let Hx = 0,
-          [Kx, rx, vx, Bx] = Ex > 0 ? [0, 0, this.children.length, xx.children.length] : [this.children.length - 1, xx.children.length - 1, -1, -1];
-        for (;; Kx += Ex, rx += Ex) {
-          if (Kx == vx || rx == Bx) return Hx;
-          let ox = this.children[Kx],
-            fx = xx.children[rx];
-          if (ox != fx) return Hx + ox.scanIdentical(fx, Ex);
-          Hx += ox.length + 1
-        }
-      }
-      static from(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx.reduce(((xx, Ex) => xx + Ex.length + 1), -1),
-          Hx = 0;
-        for (let hx of xx) Hx += hx.lines;
-        if (Hx < 32) {
-          let Hx = [];
-          for (let Ex of xx) Ex.flatten(Hx);
-          return new Yx(Hx, Ex)
-        }
-        let Kx = Math.max(32, Hx >> 5),
-          rx = Kx << 1,
-          vx = Kx >> 1,
-          Bx = [],
-          ox = 0,
-          fx = -1,
-          cx = [];
-
-        function Tx(xx) {
-          let Ex;
-          if (xx.lines > rx && xx instanceof Sx)
-            for (let Hx of xx.children) Tx(Hx);
-          else xx.lines > vx && (ox > vx || !ox) ? (px(), Bx.push(xx)) : xx instanceof Yx && ox && (Ex = cx[cx.length - 1]) instanceof Yx && xx.lines + Ex.lines <= 32 ? (ox += xx.lines, fx += xx.length + 1, cx[cx.length - 1] = new Yx(Ex.text.concat(xx.text), Ex.length + 1 + xx.length)) : (ox + xx.lines > Kx && px(), ox += xx.lines, fx += xx.length + 1, cx.push(xx))
-        }
-
-        function px() {
-          0 != ox && (Bx.push(1 == cx.length ? cx[0] : Sx.from(cx, fx)), fx = -1, ox = cx.length = 0)
-        }
-        for (let hx of xx) Tx(hx);
-        return px(), 1 == Bx.length ? Bx[0] : new Sx(Bx, Ex)
-      }
-    }
-
-    function dx(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let rx = 0, vx = 0, Bx = !0; vx < xx.length && rx <= Kx; vx++) {
-        let ox = xx[vx],
-          fx = rx + ox.length;
-        fx >= Hx && (fx > Kx && (ox = ox.slice(0, Kx - rx)), rx < Hx && (ox = ox.slice(Hx - rx)), Bx ? (Ex[Ex.length - 1] += ox, Bx = !1) : Ex.push(ox)), rx = fx + 1
-      }
-      return Ex
-    }
-
-    function Gx(xx, Ex, Hx) {
-      return dx(xx, [""], Ex, Hx)
-    }
-    jx.empty = new Yx([""], 0);
-    class ux {
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = Ex, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [xx], this.offsets = [Ex > 0 ? 1 : (xx instanceof Yx ? xx.text.length : xx.children.length) << 1]
-      }
-      nextInner(xx, Ex) {
-        for (this.done = this.lineBreak = !1;;) {
-          let Hx = this.nodes.length - 1,
-            Kx = this.nodes[Hx],
-            rx = this.offsets[Hx],
-            vx = rx >> 1,
-            Bx = Kx instanceof Yx ? Kx.text.length : Kx.children.length;
-          if (vx == (Ex > 0 ? Bx : 0)) {
-            if (0 == Hx) return this.done = !0, this.value = "", this;
-            Ex > 0 && this.offsets[Hx - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & rx) == (Ex > 0 ? 0 : 1)) {
-            if (this.offsets[Hx] += Ex, 0 == xx) return this.lineBreak = !0, this.value = "\n", this;
-            xx--
-          } else if (Kx instanceof Yx) {
-            let rx = Kx.text[vx + (Ex < 0 ? -1 : 0)];
-            if (this.offsets[Hx] += Ex, rx.length > Math.max(0, xx)) return this.value = 0 == xx ? rx : Ex > 0 ? rx.slice(xx) : rx.slice(0, rx.length - xx), this;
-            xx -= rx.length
-          } else {
-            let rx = Kx.children[vx + (Ex < 0 ? -1 : 0)];
-            xx > rx.length ? (xx -= rx.length, this.offsets[Hx] += Ex) : (Ex < 0 && this.offsets[Hx]--, this.nodes.push(rx), this.offsets.push(Ex > 0 ? 1 : (rx instanceof Yx ? rx.text.length : rx.children.length) << 1))
-          }
-        }
-      }
-      next() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return xx < 0 && (this.nextInner(-xx, -this.dir), xx = this.value.length), this.nextInner(xx, this.dir)
-      }
-    }
-    class ax {
-      constructor(xx, Ex, Hx) {
-        this.value = "", this.done = !1, this.cursor = new ux(xx, Ex > Hx ? -1 : 1), this.pos = Ex > Hx ? xx.length : 0, this.from = Math.min(Ex, Hx), this.to = Math.max(Ex, Hx)
-      }
-      nextInner(xx, Ex) {
-        if (Ex < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        xx += Math.max(0, Ex < 0 ? this.pos - this.to : this.from - this.pos);
-        let Hx = Ex < 0 ? this.pos - this.from : this.to - this.pos;
-        xx > Hx && (xx = Hx), Hx -= xx;
-        let {
-          value: Kx
-        } = this.cursor.next(xx);
-        return this.pos += (Kx.length + xx) * Ex, this.value = Kx.length <= Hx ? Kx : Ex < 0 ? Kx.slice(Kx.length - Hx) : Kx.slice(0, Hx), this.done = !this.value, this
-      }
-      next() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return xx < 0 ? xx = Math.max(xx, this.from - this.pos) : xx > 0 && (xx = Math.min(xx, this.to - this.pos)), this.nextInner(xx, this.cursor.dir)
-      }
-      get lineBreak() {
-        return this.cursor.lineBreak && "" != this.value
-      }
-    }
-    class Rx {
-      constructor(xx) {
-        this.inner = xx, this.afterBreak = !0, this.value = "", this.done = !1
-      }
-      next() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          {
-            done: Ex,
-            lineBreak: Hx,
-            value: Kx
-          } = this.inner.next(xx);
-        return Ex && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Ex ? (this.done = !0, this.value = "") : Hx ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Kx, this.afterBreak = !1), this
-      }
-      get lineBreak() {
-        return !1
-      }
-    }
-    "undefined" != typeof Symbol && (jx.prototype[Symbol.iterator] = function() {
-      return this.iter()
-    }, ux.prototype[Symbol.iterator] = ax.prototype[Symbol.iterator] = Rx.prototype[Symbol.iterator] = function() {
-      return this
-    });
-    class tx {
-      constructor(xx, Ex, Hx, Kx) {
-        this.from = xx, this.to = Ex, this.number = Hx, this.text = Kx
-      }
-      get length() {
-        return this.to - this.from
-      }
-    }
-
-    function Ax(xx, Ex, Hx) {
-      return [Ex = Math.max(0, Math.min(xx.length, Ex)), Math.max(Ex, Math.min(xx.length, Hx))]
-    }
-
-    function bx(xx, Ex) {
-      return fx(xx, Ex, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
-    }
-
-    function Qx(xx, Ex) {
-      let Hx = xx.charCodeAt(Ex);
-      if (!((Kx = Hx) >= 55296 && Kx < 56320) || Ex + 1 == xx.length) return Hx;
-      var Kx;
-      let rx = xx.charCodeAt(Ex + 1);
-      return function(xx) {
-        return xx >= 56320 && xx < 57344
-      }(rx) ? rx - 56320 + (Hx - 55296 << 10) + 65536 : Hx
-    }
-
-    function nx(xx) {
-      return xx <= 65535 ? String.fromCharCode(xx) : (xx -= 65536, String.fromCharCode(55296 + (xx >> 10), 56320 + (1023 & xx)))
-    }
-
-    function wx(xx) {
-      return xx < 65536 ? 1 : 2
-    }
-    const Dx = /\r\n?|\n/;
-    var Fx = function(xx) {
-      return xx[xx.Simple = 0] = "Simple", xx[xx.TrackDel = 1] = "TrackDel", xx[xx.TrackBefore = 2] = "TrackBefore", xx[xx.TrackAfter = 3] = "TrackAfter", xx
-    }(Fx || (Fx = {}));
-    class Xx {
-      constructor(xx) {
-        this.sections = xx
-      }
-      get length() {
-        let xx = 0;
-        for (let Ex = 0; Ex < this.sections.length; Ex += 2) xx += this.sections[Ex];
-        return xx
-      }
-      get newLength() {
-        let xx = 0;
-        for (let Ex = 0; Ex < this.sections.length; Ex += 2) {
-          let Hx = this.sections[Ex + 1];
-          xx += Hx < 0 ? this.sections[Ex] : Hx
-        }
-        return xx
-      }
-      get empty() {
-        return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
-      }
-      iterGaps(xx) {
-        for (let Ex = 0, Hx = 0, Kx = 0; Ex < this.sections.length;) {
-          let rx = this.sections[Ex++],
-            vx = this.sections[Ex++];
-          vx < 0 ? (xx(Hx, Kx, rx), Kx += rx) : Kx += vx, Hx += rx
-        }
-      }
-      iterChangedRanges(xx) {
-        Ix(this, xx, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
-      }
-      get invertedDesc() {
-        let xx = [];
-        for (let Ex = 0; Ex < this.sections.length;) {
-          let Hx = this.sections[Ex++],
-            Kx = this.sections[Ex++];
-          Kx < 0 ? xx.push(Hx, Kx) : xx.push(Kx, Hx)
-        }
-        return new Xx(xx)
-      }
-      composeDesc(xx) {
-        return this.empty ? xx : xx.empty ? this : yx(this, xx)
-      }
-      mapDesc(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return xx.empty ? this : lx(this, xx, Ex)
-      }
-      mapPos(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Fx.Simple,
-          Kx = 0,
-          rx = 0;
-        for (let vx = 0; vx < this.sections.length;) {
-          let Bx = this.sections[vx++],
-            ox = this.sections[vx++],
-            fx = Kx + Bx;
-          if (ox < 0) {
-            if (fx > xx) return rx + (xx - Kx);
-            rx += Bx
-          } else {
-            if (Hx != Fx.Simple && fx >= xx && (Hx == Fx.TrackDel && Kx < xx && fx > xx || Hx == Fx.TrackBefore && Kx < xx || Hx == Fx.TrackAfter && fx > xx)) return null;
-            if (fx > xx || fx == xx && Ex < 0 && !Bx) return xx == Kx || Ex < 0 ? rx : rx + ox;
-            rx += ox
-          }
-          Kx = fx
-        }
-        if (xx > Kx) throw new RangeError(`Position ${xx} is out of range for changeset of length ${Kx}`);
-        return rx
-      }
-      touchesRange(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx;
-        for (let Hx = 0, Kx = 0; Hx < this.sections.length && Kx <= Ex;) {
-          let rx = Kx + this.sections[Hx++];
-          if (this.sections[Hx++] >= 0 && Kx <= Ex && rx >= xx) return !(Kx < xx && rx > Ex) || "cover";
-          Kx = rx
-        }
-        return !1
-      }
-      toString() {
-        let xx = "";
-        for (let Ex = 0; Ex < this.sections.length;) {
-          let Hx = this.sections[Ex++],
-            Kx = this.sections[Ex++];
-          xx += (xx ? " " : "") + Hx + (Kx >= 0 ? ":" + Kx : "")
-        }
-        return xx
-      }
-      toJSON() {
-        return this.sections
-      }
-      static fromJSON(xx) {
-        if (!Array.isArray(xx) || xx.length % 2 || xx.some((xx => "number" != typeof xx))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new Xx(xx)
-      }
-      static create(xx) {
-        return new Xx(xx)
-      }
-    }
-    class qx extends Xx {
-      constructor(xx, Ex) {
-        super(xx), this.inserted = Ex
-      }
-      apply(xx) {
-        if (this.length != xx.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return Ix(this, ((Ex, Hx, Kx, rx, vx) => xx = xx.replace(Kx, Kx + (Hx - Ex), vx)), !1), xx
-      }
-      mapDesc(xx) {
-        return lx(this, xx, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
-      }
-      invert(xx) {
-        let Ex = this.sections.slice(),
-          Hx = [];
-        for (let Kx = 0, rx = 0; Kx < Ex.length; Kx += 2) {
-          let vx = Ex[Kx],
-            Bx = Ex[Kx + 1];
-          if (Bx >= 0) {
-            Ex[Kx] = Bx, Ex[Kx + 1] = vx;
-            let ox = Kx >> 1;
-            for (; Hx.length < ox;) Hx.push(jx.empty);
-            Hx.push(vx ? xx.slice(rx, rx + vx) : jx.empty)
-          }
-          rx += vx
-        }
-        return new qx(Ex, Hx)
-      }
-      compose(xx) {
-        return this.empty ? xx : xx.empty ? this : yx(this, xx, !0)
-      }
-      map(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return xx.empty ? this : lx(this, xx, Ex, !0)
-      }
-      iterChanges(xx) {
-        Ix(this, xx, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
-      }
-      get desc() {
-        return Xx.create(this.sections)
-      }
-      filter(xx) {
-        let Ex = [],
-          Hx = [],
-          Kx = [],
-          rx = new Ux(this);
-        xx: for (let vx = 0, Bx = 0;;) {
-          let ox = vx == xx.length ? 1e9 : xx[vx++];
-          for (; Bx < ox || Bx == ox && 0 == rx.len;) {
-            if (rx.done) break xx;
-            let xx = Math.min(rx.len, ox - Bx);
-            gx(Kx, xx, -1);
-            let vx = -1 == rx.ins ? -1 : 0 == rx.off ? rx.ins : 0;
-            gx(Ex, xx, vx), vx > 0 && Vx(Hx, Ex, rx.text), rx.forward(xx), Bx += xx
-          }
-          let fx = xx[vx++];
-          for (; Bx < fx;) {
-            if (rx.done) break xx;
-            let xx = Math.min(rx.len, fx - Bx);
-            gx(Ex, xx, -1), gx(Kx, xx, -1 == rx.ins ? -1 : 0 == rx.off ? rx.ins : 0), rx.forward(xx), Bx += xx
-          }
-        }
-        return {
-          changes: new qx(Ex, Hx),
-          filtered: Xx.create(Kx)
-        }
-      }
-      toJSON() {
-        let xx = [];
-        for (let Ex = 0; Ex < this.sections.length; Ex += 2) {
-          let Hx = this.sections[Ex],
-            Kx = this.sections[Ex + 1];
-          Kx < 0 ? xx.push(Hx) : 0 == Kx ? xx.push([Hx]) : xx.push([Hx].concat(this.inserted[Ex >> 1].toJSON()))
-        }
-        return xx
-      }
-      static of (xx, Ex, Hx) {
-        let Kx = [],
-          rx = [],
-          vx = 0,
-          Bx = null;
-
-        function ox() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Kx.length) return;
-          vx < Ex && gx(Kx, Ex - vx, -1);
-          let xx = new qx(Kx, rx);
-          Bx = Bx ? Bx.compose(xx.map(Bx)) : xx, Kx = [], rx = [], vx = 0
-        }
-        return function xx(fx) {
-          if (Array.isArray(fx))
-            for (let Ex of fx) xx(Ex);
-          else if (fx instanceof qx) {
-            if (fx.length != Ex) throw new RangeError(`Mismatched change set length (got ${fx.length}, expected ${Ex})`);
-            ox(), Bx = Bx ? Bx.compose(fx.map(Bx)) : fx
-          } else {
-            let {
-              from: xx,
-              to: Bx = xx,
-              insert: cx
-            } = fx;
-            if (xx > Bx || xx < 0 || Bx > Ex) throw new RangeError(`Invalid change range ${xx} to ${Bx} (in doc of length ${Ex})`);
-            let Tx = cx ? "string" == typeof cx ? jx.of(cx.split(Hx || Dx)) : cx : jx.empty,
-              px = Tx.length;
-            if (xx == Bx && 0 == px) return;
-            xx < vx && ox(), xx > vx && gx(Kx, xx - vx, -1), gx(Kx, Bx - xx, px), Vx(rx, Kx, Tx), vx = Bx
-          }
-        }(xx), ox(!Bx), Bx
-      }
-      static empty(xx) {
-        return new qx(xx ? [xx, -1] : [], [])
-      }
-      static fromJSON(xx) {
-        if (!Array.isArray(xx)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let Ex = [],
-          Hx = [];
-        for (let Kx = 0; Kx < xx.length; Kx++) {
-          let rx = xx[Kx];
-          if ("number" == typeof rx) Ex.push(rx, -1);
-          else {
-            if (!Array.isArray(rx) || "number" != typeof rx[0] || rx.some(((xx, Ex) => Ex && "string" != typeof xx))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == rx.length) Ex.push(rx[0], 0);
-            else {
-              for (; Hx.length < Kx;) Hx.push(jx.empty);
-              Hx[Kx] = jx.of(rx.slice(1)), Ex.push(rx[0], Hx[Kx].length)
-            }
-          }
-        }
-        return new qx(Ex, Hx)
-      }
-      static createSet(xx, Ex) {
-        return new qx(xx, Ex)
-      }
-    }
-
-    function gx(xx, Ex, Hx) {
-      let Kx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == Ex && Hx <= 0) return;
-      let rx = xx.length - 2;
-      rx >= 0 && Hx <= 0 && Hx == xx[rx + 1] ? xx[rx] += Ex : rx >= 0 && 0 == Ex && 0 == xx[rx] ? xx[rx + 1] += Hx : Kx ? (xx[rx] += Ex, xx[rx + 1] += Hx) : xx.push(Ex, Hx)
-    }
-
-    function Vx(xx, Ex, Hx) {
-      if (0 == Hx.length) return;
-      let Kx = Ex.length - 2 >> 1;
-      if (Kx < xx.length) xx[xx.length - 1] = xx[xx.length - 1].append(Hx);
-      else {
-        for (; xx.length < Kx;) xx.push(jx.empty);
-        xx.push(Hx)
-      }
-    }
-
-    function Ix(xx, Ex, Hx) {
-      let Kx = xx.inserted;
-      for (let rx = 0, vx = 0, Bx = 0; Bx < xx.sections.length;) {
-        let ox = xx.sections[Bx++],
-          fx = xx.sections[Bx++];
-        if (fx < 0) rx += ox, vx += ox;
-        else {
-          let cx = rx,
-            Tx = vx,
-            px = jx.empty;
-          for (; cx += ox, Tx += fx, fx && Kx && (px = px.append(Kx[Bx - 2 >> 1])), !(Hx || Bx == xx.sections.length || xx.sections[Bx + 1] < 0);) ox = xx.sections[Bx++], fx = xx.sections[Bx++];
-          Ex(rx, cx, vx, Tx, px), rx = cx, vx = Tx
-        }
-      }
-    }
-
-    function lx(xx, Ex, Hx) {
-      let Kx = [],
-        rx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        vx = new Ux(xx),
-        Bx = new Ux(Ex),
-        ox = 0;
-      for (let fx = -1;;) {
-        if (++ox > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (vx.done && Bx.len || Bx.done && vx.len) throw new Error("Mismatched change set lengths");
-        if (-1 == vx.ins && -1 == Bx.ins) {
-          let xx = Math.min(vx.len, Bx.len);
-          gx(Kx, xx, -1), vx.forward(xx), Bx.forward(xx)
-        } else if (Bx.ins >= 0 && (vx.ins < 0 || fx == vx.i || 0 == vx.off && (Bx.len < vx.len || Bx.len == vx.len && !Hx))) {
-          let xx = Bx.len;
-          for (gx(Kx, Bx.ins, -1); xx;) {
-            if (++ox > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let Ex = Math.min(vx.len, xx);
-            vx.ins >= 0 && fx < vx.i && vx.len <= Ex && (gx(Kx, 0, vx.ins), rx && Vx(rx, Kx, vx.text), fx = vx.i), vx.forward(Ex), xx -= Ex
-          }
-          Bx.next()
-        } else {
-          if (!(vx.ins >= 0)) {
-            if (vx.done && Bx.done) return rx ? qx.createSet(Kx, rx) : Xx.create(Kx);
-            throw new Error("Mismatched change set lengths")
-          } {
-            let xx = 0,
-              Ex = vx.len;
-            for (; Ex;) {
-              if (++ox > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == Bx.ins) {
-                let Hx = Math.min(Ex, Bx.len);
-                xx += Hx, Ex -= Hx, Bx.forward(Hx)
-              } else {
-                if (!(0 == Bx.ins && Bx.len < Ex)) break;
-                Ex -= Bx.len, Bx.next()
-              }
-            }
-            gx(Kx, xx, fx < vx.i ? vx.ins : 0), rx && fx < vx.i && Vx(rx, Kx, vx.text), fx = vx.i, vx.forward(vx.len - Ex)
-          }
-        }
-      }
-    }
-
-    function yx(xx, Ex) {
-      let Hx = [],
-        Kx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        rx = new Ux(xx),
-        vx = new Ux(Ex),
-        Bx = 0;
-      for (let ox = !1;;) {
-        if (++Bx > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (rx.done && vx.done) return Kx ? qx.createSet(Hx, Kx) : Xx.create(Hx);
-        if (0 == rx.ins) gx(Hx, rx.len, 0, ox), rx.next();
-        else if (0 != vx.len || vx.done) {
-          if (rx.done || vx.done) throw new Error("Mismatched change set lengths");
-          {
-            let xx = Math.min(rx.len2, vx.len),
-              Ex = Hx.length;
-            if (-1 == rx.ins) {
-              let Ex = -1 == vx.ins ? -1 : vx.off ? 0 : vx.ins;
-              gx(Hx, xx, Ex, ox), Kx && Ex && Vx(Kx, Hx, vx.text)
-            } else - 1 == vx.ins ? (gx(Hx, rx.off ? 0 : rx.len, xx, ox), Kx && Vx(Kx, Hx, rx.textBit(xx))) : (gx(Hx, rx.off ? 0 : rx.len, vx.off ? 0 : vx.ins, ox), Kx && !vx.off && Vx(Kx, Hx, vx.text));
-            ox = (rx.ins > xx || vx.ins >= 0 && vx.len > xx) && (ox || Hx.length > Ex), rx.forward2(xx), vx.forward(xx)
-          }
-        } else gx(Hx, 0, vx.ins, ox), Kx && Vx(Kx, Hx, vx.text), vx.next()
-      }
-    }
-    class Ux {
-      constructor(xx) {
-        this.set = xx, this.i = 0, this.next()
-      }
-      next() {
-        let {
-          sections: xx
-        } = this.set;
-        this.i < xx.length ? (this.len = xx[this.i++], this.ins = xx[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
-      }
-      get done() {
-        return -2 == this.ins
-      }
-      get len2() {
-        return this.ins < 0 ? this.len : this.ins
-      }
-      get text() {
-        let {
-          inserted: xx
-        } = this.set, Ex = this.i - 2 >> 1;
-        return Ex >= xx.length ? jx.empty : xx[Ex]
-      }
-      textBit(xx) {
-        let {
-          inserted: Ex
-        } = this.set, Hx = this.i - 2 >> 1;
-        return Hx >= Ex.length && !xx ? jx.empty : Ex[Hx].slice(this.off, null == xx ? void 0 : this.off + xx)
-      }
-      forward(xx) {
-        xx == this.len ? this.next() : (this.len -= xx, this.off += xx)
-      }
-      forward2(xx) {
-        -1 == this.ins ? this.forward(xx) : xx == this.ins ? this.next() : (this.ins -= xx, this.off += xx)
-      }
-    }
-    class kx {
-      constructor(xx, Ex, Hx) {
-        this.from = xx, this.to = Ex, this.flags = Hx
-      }
-      get anchor() {
-        return 32 & this.flags ? this.to : this.from
-      }
-      get head() {
-        return 32 & this.flags ? this.from : this.to
-      }
-      get empty() {
-        return this.from == this.to
-      }
-      get assoc() {
-        return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
-      }
-      get bidiLevel() {
-        let xx = 7 & this.flags;
-        return 7 == xx ? null : xx
-      }
-      get goalColumn() {
-        let xx = this.flags >> 6;
-        return 16777215 == xx ? void 0 : xx
-      }
-      map(xx) {
-        let Ex, Hx, Kx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? Ex = Hx = xx.mapPos(this.from, Kx) : (Ex = xx.mapPos(this.from, 1), Hx = xx.mapPos(this.to, -1)), Ex == this.from && Hx == this.to ? this : new kx(Ex, Hx, this.flags)
-      }
-      extend(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
-          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (xx <= this.anchor && Ex >= this.anchor) return Mx.range(xx, Ex, void 0, void 0, Hx);
-        let Kx = Math.abs(xx - this.anchor) > Math.abs(Ex - this.anchor) ? xx : Ex;
-        return Mx.range(this.anchor, Kx, void 0, void 0, Hx)
-      }
-      eq(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == xx.anchor && this.head == xx.head && this.goalColumn == xx.goalColumn && (!Ex || !this.empty || this.assoc == xx.assoc)
-      }
-      toJSON() {
-        return {
-          anchor: this.anchor,
-          head: this.head
-        }
-      }
-      static fromJSON(xx) {
-        if (!xx || "number" != typeof xx.anchor || "number" != typeof xx.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return Mx.range(xx.anchor, xx.head)
-      }
-      static create(xx, Ex, Hx) {
-        return new kx(xx, Ex, Hx)
-      }
-    }
-    class Mx {
-      constructor(xx, Ex) {
-        this.Ph = xx, this.mainIndex = Ex
-      }
-      map(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return xx.empty ? this : Mx.create(this.Ph.map((Hx => Hx.map(xx, Ex))), this.mainIndex)
-      }
-      eq(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.Ph.length != xx.Ph.length || this.mainIndex != xx.mainIndex) return !1;
-        for (let Hx = 0; Hx < this.Ph.length; Hx++)
-          if (!this.Ph[Hx].eq(xx.Ph[Hx], Ex)) return !1;
-        return !0
-      }
-      get main() {
-        return this.Ph[this.mainIndex]
-      }
-      asSingle() {
-        return 1 == this.Ph.length ? this : new Mx([this.main], 0)
-      }
-      addRange(xx) {
-        let Ex = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return Mx.create([xx].concat(this.Ph), Ex ? 0 : this.mainIndex + 1)
-      }
-      replaceRange(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          Hx = this.Ph.slice();
-        return Hx[Ex] = xx, Mx.create(Hx, this.mainIndex)
-      }
-      toJSON() {
-        return {
-          Ph: this.Ph.map((xx => xx.toJSON())),
-          main: this.mainIndex
-        }
-      }
-      static fromJSON(xx) {
-        if (!xx || !Array.isArray(xx.Ph) || "number" != typeof xx.main || xx.main >= xx.Ph.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new Mx(xx.Ph.map((xx => kx.fromJSON(xx))), xx.main)
-      }
-      static single(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx;
-        return new Mx([Mx.range(xx, Ex)], 0)
-      }
-      static create(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == xx.length) throw new RangeError("A selection needs at least one range");
-        for (let Hx = 0, Kx = 0; Kx < xx.length; Kx++) {
-          let rx = xx[Kx];
-          if (rx.empty ? rx.from <= Hx : rx.from < Hx) return Mx.normalized(xx.slice(), Ex);
-          Hx = rx.to
-        }
-        return new Mx(xx, Ex)
-      }
-      static cursor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Hx = arguments.length > 2 ? arguments[2] : void 0,
-          Kx = arguments.length > 3 ? arguments[3] : void 0;
-        return kx.create(xx, xx, (0 == Ex ? 0 : Ex < 0 ? 8 : 16) | (null == Hx ? 7 : Math.min(6, Hx)) | (null !== Kx && void 0 !== Kx ? Kx : 16777215) << 6)
-      }
-      static range(xx, Ex, Hx, Kx, rx) {
-        let vx = (null !== Hx && void 0 !== Hx ? Hx : 16777215) << 6 | (null == Kx ? 7 : Math.min(6, Kx));
-        return rx || xx == Ex || (rx = Ex < xx ? 1 : -1), Ex < xx ? kx.create(Ex, xx, 48 | vx) : kx.create(xx, Ex, (rx ? rx < 0 ? 8 : 16 : 0) | vx)
-      }
-      static normalized(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Hx = xx[Ex];
-        xx.sort(((xx, Ex) => xx.from - Ex.from)), Ex = xx.indexOf(Hx);
-        for (let Kx = 1; Kx < xx.length; Kx++) {
-          let Hx = xx[Kx],
-            rx = xx[Kx - 1];
-          if (Hx.empty ? Hx.from <= rx.to : Hx.from < rx.to) {
-            let vx = rx.from,
-              Bx = Math.max(Hx.to, rx.to);
-            Kx <= Ex && Ex--, xx.splice(--Kx, 2, Hx.anchor > Hx.head ? Mx.range(Bx, vx) : Mx.range(vx, Bx))
-          }
-        }
-        return new Mx(xx, Ex)
-      }
-    }
-
-    function Jx(xx, Ex) {
-      for (let Hx of xx.Ph)
-        if (Hx.to > Ex) throw new RangeError("Selection points outside of document")
-    }
-    let ex = 0;
-    class mx {
-      constructor(xx, Ex, Hx, Kx, rx) {
-        this.combine = xx, this.compareInput = Ex, this.compare = Hx, this.isStatic = Kx, this.id = ex++, this.default = xx([]), this.extensions = "function" == typeof rx ? rx(this) : rx
-      }
-      get reader() {
-        return this
-      }
-      static define() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new mx(xx.combine || (xx => xx), xx.compareInput || ((xx, Ex) => xx === Ex), xx.compare || (xx.combine ? (xx, Ex) => xx === Ex : Lx), !!xx.static, xx.enables)
-      }
-      of(xx) {
-        return new Ox([], this, 0, xx)
-      }
-      compute(xx, Ex) {
-        if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Ox(xx, this, 1, Ex)
-      }
-      computeN(xx, Ex) {
-        if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new Ox(xx, this, 2, Ex)
-      }
-      from(xx, Ex) {
-        return Ex || (Ex = xx => xx), this.compute([xx], (Hx => Ex(Hx.field(xx))))
-      }
-    }
-
-    function Lx(xx, Ex) {
-      return xx == Ex || xx.length == Ex.length && xx.every(((xx, Hx) => xx === Ex[Hx]))
-    }
-    class Ox {
-      constructor(xx, Ex, Hx, Kx) {
-        this.dependencies = xx, this.facet = Ex, this.type = Hx, this.value = Kx, this.id = ex++
-      }
-      dynamicSlot(xx) {
-        var Ex;
-        let Hx = this.value,
-          Kx = this.facet.compareInput,
-          rx = this.id,
-          vx = xx[rx] >> 1,
-          Bx = 2 == this.type,
-          ox = !1,
-          fx = !1,
-          cx = [];
-        for (let Tx of this.dependencies) "doc" == Tx ? ox = !0 : "selection" == Tx ? fx = !0 : 0 == (1 & (null !== (Ex = xx[Tx.id]) && void 0 !== Ex ? Ex : 1)) && cx.push(xx[Tx.id]);
-        return {
-          create: xx => (xx.values[vx] = Hx(xx), 1),
-          update(xx, Ex) {
-            if (ox && Ex.docChanged || fx && (Ex.docChanged || Ex.selection) || ix(xx, cx)) {
-              let Ex = Hx(xx);
-              if (Bx ? !Wx(Ex, xx.values[vx], Kx) : !Kx(Ex, xx.values[vx])) return xx.values[vx] = Ex, 1
-            }
-            return 0
-          },
-          reconfigure: (xx, Ex) => {
-            let ox, fx = Ex.config.address[rx];
-            if (null != fx) {
-              let rx = TE(Ex, fx);
-              if (this.dependencies.every((Hx => Hx instanceof mx ? Ex.facet(Hx) === xx.facet(Hx) : !(Hx instanceof Cx) || Ex.field(Hx, !1) == xx.field(Hx, !1))) || (Bx ? Wx(ox = Hx(xx), rx, Kx) : Kx(ox = Hx(xx), rx))) return xx.values[vx] = rx, 0
-            } else ox = Hx(xx);
-            return xx.values[vx] = ox, 1
-          }
-        }
-      }
-    }
-
-    function Wx(xx, Ex, Hx) {
-      if (xx.length != Ex.length) return !1;
-      for (let Kx = 0; Kx < xx.length; Kx++)
-        if (!Hx(xx[Kx], Ex[Kx])) return !1;
-      return !0
-    }
-
-    function ix(xx, Ex) {
-      let Hx = !1;
-      for (let Kx of Ex) 1 & cE(xx, Kx) && (Hx = !0);
-      return Hx
-    }
-
-    function zx(xx, Ex, Hx) {
-      let Kx = Hx.map((Ex => xx[Ex.id])),
-        rx = Hx.map((xx => xx.type)),
-        vx = Kx.filter((xx => !(1 & xx))),
-        Bx = xx[Ex.id] >> 1;
-
-      function ox(xx) {
-        let Hx = [];
-        for (let Ex = 0; Ex < Kx.length; Ex++) {
-          let vx = TE(xx, Kx[Ex]);
-          if (2 == rx[Ex])
-            for (let xx of vx) Hx.push(xx);
-          else Hx.push(vx)
-        }
-        return Ex.combine(Hx)
-      }
-      return {
-        create(xx) {
-          for (let Ex of Kx) cE(xx, Ex);
-          return xx.values[Bx] = ox(xx), 1
+    var dT = NT(78),
+      yT = NT(1318),
+      rT = NT.n(yT),
+      xT = NT(40062),
+      YT = NT(1414),
+      GT = NT(1763),
+      oT = NT(6542),
+      VT = NT(42297),
+      hT = NT(433),
+      mT = NT(40041),
+      WT = NT(40056),
+      BT = NT(1513);
+    const FT = (0, dT.memo)((function(TT) {
+      let {
+        badge: wT,
+        rarities: NT,
+        picked: dT,
+        onPick: yT,
+        dragProps: xT,
+        endsIn: GT = null,
+        caption: oT = null
+      } = TT;
+      const {
+        t: hT,
+        selectedLanguage: FT
+      } = (0, YT.G)(), {
+        face: RT
+      } = wT, ST = wT.tiers.length > 1, AT = NT.get(RT.key), DT = (0, VT.g)(wT), MT = null !== DT, uT = [(0, WT.B)(hT, RT), ...AT ? [(0, WT.r)(hT, FT.code, AT)] : [], ...MT ? [hT("achievements:toClaimTag")] : [], ...GT ? [(0, WT.o)(hT, FT.code, GT)] : [], ...null !== oT ? [oT] : []].join(" \xb7 ");
+      return (0, BT.jsxs)("button", {
+        ...xT,
+        type: "button",
+        className: rT()("AchievementCabinetBadge", {
+          Picked: dT,
+          ToClaim: MT
+        }),
+        "aria-pressed": dT,
+        title: uT,
+        onClick: TT => {
+          yT(wT.key, TT.currentTarget)
         },
-        update(xx, Hx) {
-          if (!ix(xx, vx)) return 0;
-          let Kx = ox(xx);
-          return Ex.compare(Kx, xx.values[Bx]) ? 0 : (xx.values[Bx] = Kx, 1)
-        },
-        reconfigure(xx, rx) {
-          let vx = ix(xx, Kx),
-            fx = rx.config.facets[Ex.id],
-            cx = rx.facet(Ex);
-          if (fx && !vx && Lx(Hx, fx)) return xx.values[Bx] = cx, 0;
-          let Tx = ox(xx);
-          return Ex.compare(Tx, cx) ? (xx.values[Bx] = cx, 0) : (xx.values[Bx] = Tx, 1)
-        }
-      }
-    }
-    const Nx = mx.define({
-      static: !0
-    });
-    class Cx {
-      constructor(xx, Ex, Hx, Kx, rx) {
-        this.id = xx, this.createF = Ex, this.updateF = Hx, this.compareF = Kx, this.spec = rx, this.provides = void 0
-      }
-      static define(xx) {
-        let Ex = new Cx(ex++, xx.create, xx.update, xx.compare || ((xx, Ex) => xx === Ex), xx);
-        return xx.provide && (Ex.provides = xx.provide(Ex)), Ex
-      }
-      create(xx) {
-        let Ex = xx.facet(Nx).find((xx => xx.field == this));
-        return ((null === Ex || void 0 === Ex ? void 0 : Ex.create) || this.createF)(xx)
-      }
-      slot(xx) {
-        let Ex = xx[this.id] >> 1;
-        return {
-          create: xx => (xx.values[Ex] = this.create(xx), 1),
-          update: (xx, Hx) => {
-            let Kx = xx.values[Ex],
-              rx = this.updateF(Kx, Hx);
-            return this.compareF(Kx, rx) ? 0 : (xx.values[Ex] = rx, 1)
-          },
-          reconfigure: (xx, Hx) => {
-            let Kx, rx = xx.facet(Nx),
-              vx = Hx.facet(Nx);
-            return (Kx = rx.find((xx => xx.field == this))) && Kx != vx.find((xx => xx.field == this)) ? (xx.values[Ex] = Kx.create(xx), 1) : null != Hx.config.address[this.id] ? (xx.values[Ex] = Hx.field(this), 0) : (xx.values[Ex] = this.create(xx), 1)
-          }
-        }
-      }
-      init(xx) {
-        return [this, Nx.of({
-          field: this,
-          create: xx
+        children: [(0, BT.jsxs)("span", {
+          className: "AchievementCabinetBadgeTile",
+          children: [(0, BT.jsx)(mT.d, {
+            scope: RT.scope,
+            id: RT.id,
+            locked: null === RT.unlockedAt,
+            hidden: RT.hidden,
+            lockBadge: !1
+          }), DT && (0, BT.jsx)("span", {
+            className: rT()("AchievementCabinetBadgeClaim", {
+              Here: DT.here
+            })
+          }), GT && (0, BT.jsx)("span", {
+            className: "AchievementCabinetBadgeEndsIn",
+            children: (0, WT.z)(hT, FT.code, GT)
+          }), ST && (0, BT.jsx)("span", {
+            className: "AchievementCabinetBadgeTiers",
+            children: wT.tiers.map((TT => (0, BT.jsx)("span", {
+              className: rT()("AchievementCabinetBadgeTier", {
+                Earned: null !== TT.unlockedAt,
+                ToClaim: TT.toClaim
+              })
+            }, TT.key)))
+          })]
+        }), null !== oT && (0, BT.jsx)("span", {
+          className: "AchievementCabinetBadgeCaption",
+          children: oT
         })]
-      }
-      get extension() {
-        return this
-      }
-    }
-    const sx = 4,
-      xE = 3,
-      EE = 2,
-      HE = 1;
+      })
+    }), RT);
 
-    function KE(xx) {
-      return Ex => new vE(Ex, xx)
+    function RT(TT, wT) {
+      let {
+        endsIn: NT = null,
+        ...dT
+      } = TT, {
+        endsIn: yT = null,
+        ...rT
+      } = wT;
+      return (0, hT.sd)(dT, rT) && (0, hT.sd)(NT, yT)
     }
-    const rE = {
-      highest: KE(0),
-      high: KE(HE),
-      default: KE(EE),
-      low: KE(xE),
-      lowest: KE(sx)
-    };
-    class vE {
-      constructor(xx, Ex) {
-        this.inner = xx, this.prec = Ex
-      }
-    }
-    class BE {
-      of(xx) {
-        return new oE(this, xx)
-      }
-      reconfigure(xx) {
-        return BE.reconfigure.of({
-          compartment: this,
-          extension: xx
-        })
-      }
-      get(xx) {
-        return xx.config.compartments.get(this)
-      }
-    }
-    class oE {
-      constructor(xx, Ex) {
-        this.compartment = xx, this.inner = Ex
-      }
-    }
-    class fE {
-      constructor(xx, Ex, Hx, Kx, rx, vx) {
-        for (this.base = xx, this.compartments = Ex, this.dynamicSlots = Hx, this.address = Kx, this.staticValues = rx, this.facets = vx, this.statusTemplate = []; this.statusTemplate.length < Hx.length;) this.statusTemplate.push(0)
-      }
-      staticFacet(xx) {
-        let Ex = this.address[xx.id];
-        return null == Ex ? xx.default : this.staticValues[Ex >> 1]
-      }
-      static resolve(xx, Ex, Hx) {
-        let Kx = [],
-          rx = Object.create(null),
-          vx = new Map;
-        for (let px of function(xx, Ex, Hx) {
-            let Kx = [
-                [],
-                [],
-                [],
-                [],
-                []
-              ],
-              rx = new Map;
+    var ST = NT(1828),
+      AT = NT(1734),
+      DT = NT(42312),
+      MT = NT(42315),
+      uT = NT(706),
+      fT = NT(147);
+    const kT = 5;
 
-            function vx(xx, Bx) {
-              let ox = rx.get(xx);
-              if (null != ox) {
-                if (ox <= Bx) return;
-                let Ex = Kx[ox].indexOf(xx);
-                Ex > -1 && Kx[ox].splice(Ex, 1), xx instanceof oE && Hx.delete(xx.compartment)
-              }
-              if (rx.set(xx, Bx), Array.isArray(xx))
-                for (let Ex of xx) vx(Ex, Bx);
-              else if (xx instanceof oE) {
-                if (Hx.has(xx.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let Kx = Ex.get(xx.compartment) || xx.inner;
-                Hx.set(xx.compartment, Kx), vx(Kx, Bx)
-              } else if (xx instanceof vE) vx(xx.inner, xx.prec);
-              else if (xx instanceof Cx) Kx[Bx].push(xx), xx.provides && vx(xx.provides, Bx);
-              else if (xx instanceof Ox) Kx[Bx].push(xx), xx.facet.extensions && vx(xx.facet.extensions, EE);
-              else {
-                let Ex = xx.extension;
-                if (!Ex) throw new Error(`Unrecognized extension value in extension set (${xx}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                vx(Ex, Bx)
-              }
-            }
-            return vx(xx, EE), Kx.reduce(((xx, Ex) => xx.concat(Ex)))
-          }(xx, Ex, vx)) px instanceof Cx ? Kx.push(px) : (rx[px.facet.id] || (rx[px.facet.id] = [])).push(px);
-        let Bx = Object.create(null),
-          ox = [],
-          fx = [];
-        for (let px of Kx) Bx[px.id] = fx.length << 1, fx.push((xx => px.slot(xx)));
-        let cx = null === Hx || void 0 === Hx ? void 0 : Hx.config.facets;
-        for (let px in rx) {
-          let xx = rx[px],
-            Ex = xx[0].facet,
-            Kx = cx && cx[px] || [];
-          if (xx.every((xx => 0 == xx.type)))
-            if (Bx[Ex.id] = ox.length << 1 | 1, Lx(Kx, xx)) ox.push(Hx.facet(Ex));
-            else {
-              let Kx = Ex.combine(xx.map((xx => xx.value)));
-              ox.push(Hx && Ex.compare(Kx, Hx.facet(Ex)) ? Hx.facet(Ex) : Kx)
-            }
-          else {
-            for (let Ex of xx) 0 == Ex.type ? (Bx[Ex.id] = ox.length << 1 | 1, ox.push(Ex.value)) : (Bx[Ex.id] = fx.length << 1, fx.push((xx => Ex.dynamicSlot(xx))));
-            Bx[Ex.id] = fx.length << 1, fx.push((Hx => zx(Hx, Ex, xx)))
-          }
+    function XT(TT, wT) {
+      return null !== wT && TT.achName.toLowerCase() === wT.toLowerCase()
+    }
+    var UT = NT(5173),
+      lT = NT(4651),
+      bT = NT(1337),
+      gT = NT(2051),
+      eT = NT(42321);
+
+    function LT(TT) {
+      let {
+        friends: wT,
+        achievementKey: NT,
+        companion: yT
+      } = TT;
+      const {
+        t: xT,
+        selectedLanguage: oT
+      } = (0, YT.G)(), {
+        userContext: VT
+      } = (0, bT.b)(), [hT, mT] = (0, dT.useState)(null), [WT, FT] = (0, dT.useState)(null), RT = (0, dT.useRef)(!0);
+      (0, dT.useEffect)((() => (RT.current = !0, () => {
+        RT.current = !1
+      })), []);
+      const ST = function(TT, wT, NT) {
+        const dT = (0, fT.b)(TT.achHeld, wT);
+        if (!dT) return null;
+        const yT = dT.achNamed.map((wT => TT.achFriends[wT]));
+        null !== dT.achWith && (yT.push(TT.achFriends[dT.achWith]), yT.sort(((TT, wT) => TT.achName.localeCompare(wT.achName))));
+        const rT = TT => XT(TT, NT),
+          xT = yT.some(rT),
+          YT = xT ? dT.achCount - 1 : dT.achCount;
+        return 0 === YT ? null : {
+          count: YT,
+          named: yT.filter((TT => !rT(TT))).slice(0, kT),
+          others: xT
         }
-        let Tx = fx.map((xx => xx(Bx)));
-        return new fE(xx, vx, Tx, Bx, ox, rx)
+      }(wT, NT, yT);
+      if (!ST) return null;
+      const AT = (null === hT || void 0 === hT ? void 0 : hT.key) === NT ? function(TT, wT) {
+          return TT.filter((TT => !XT(TT, wT)))
+        }(hT.friends, yT) : null,
+        DT = AT && AT.length > 0 ? AT : null,
+        MT = null !== DT && void 0 !== DT ? DT : ST.named,
+        uT = DT ? 0 : ST.count - ST.named.length,
+        UT = DT ? DT.length : ST.count;
+      return (0, BT.jsxs)("div", {
+        className: "AchievementFriendsLine",
+        children: [(0, BT.jsxs)("span", {
+          className: "AchievementFriendsLineCount",
+          children: [(0, BT.jsx)(GT.d, {
+            name: "user-group"
+          }), ET(xT, UT.toLocaleString(oT.code), 1 === UT, ST.others)]
+        }), MT.length > 0 && (0, BT.jsxs)("span", {
+          className: rT()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== DT
+          }),
+          children: [MT.map((TT => (0, BT.jsx)(iT, {
+            friend: TT
+          }, TT.achName))), uT > 0 && (0, BT.jsx)("button", {
+            type: "button",
+            className: "AchievementFriendsLineMore",
+            disabled: WT === NT,
+            onClick: () => {
+              if (WT === NT) return;
+              const TT = NT;
+              FT(TT), (0, eT.e)(VT, TT).then((wT => {
+                RT.current && wT && wT.length > 0 && mT({
+                  key: TT,
+                  friends: wT
+                })
+              })).catch((TT => {
+                console.error("Failed to load an achievement's friends", TT), RT.current && gT.f.showMessage({
+                  translationKey: "achievements:friendsMoreFailed"
+                })
+              })).finally((() => {
+                RT.current && FT((wT => wT === TT ? null : wT))
+              }))
+            },
+            children: xT("achievements:friendsMore", {
+              count: uT.toLocaleString(oT.code)
+            })
+          })]
+        })]
+      })
+    }
+
+    function ET(TT, wT, NT, dT) {
+      return dT ? NT ? TT("achievements:otherFriendsHaveOne") : TT("achievements:otherFriendsHaveMany", {
+        count: wT
+      }) : NT ? TT("achievements:friendsHaveOne") : TT("achievements:friendsHaveMany", {
+        count: wT
+      })
+    }
+
+    function iT(TT) {
+      let {
+        friend: wT
+      } = TT;
+      const NT = (0, dT.useRef)(null);
+      return (0, dT.useEffect)((() => () => {
+        lT.b.release(NT)
+      }), []), (0, BT.jsx)("button", {
+        ref: NT,
+        type: "button",
+        className: "AchievementFriendName",
+        [lT.e]: !0,
+        onClick: () => {
+          const TT = (0, UT.c)(wT.achName);
+          lT.b.toggle(NT, {
+            playerSocialPreview: null !== TT && void 0 !== TT ? TT : cT(wT),
+            isFriend: !0,
+            showLocation: void 0 !== TT,
+            anchor: NT.current
+          })
+        },
+        children: wT.achName
+      })
+    }
+
+    function cT(TT) {
+      return {
+        isError: !1,
+        name: TT.achName,
+        urlId: TT.achUrlId,
+        ranks: [],
+        cosmetics: {},
+        nameColour: uT.c,
+        location: {
+          status: "offline"
+        }
       }
     }
+    var KT = NT(42323),
+      jT = NT(42329),
+      PT = NT(42333),
+      qT = NT(42341),
+      zT = NT(1501);
 
-    function cE(xx, Ex) {
-      if (1 & Ex) return 2;
-      let Hx = Ex >> 1,
-        Kx = xx.status[Hx];
-      if (4 == Kx) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & Kx) return Kx;
-      xx.status[Hx] = 4;
-      let rx = xx.computeSlot(xx, xx.config.dynamicSlots[Hx]);
-      return xx.status[Hx] = 2 | rx
+    function sT(TT) {
+      let {
+        badge: wT,
+        snapshot: NT,
+        context: yT,
+        shownKey: xT,
+        onShowTier: hT,
+        onClose: FT,
+        nowMs: RT
+      } = TT;
+      const {
+        t: AT,
+        selectedLanguage: uT
+      } = (0, YT.G)(), fT = (0, VT.r)(wT, xT), kT = (0, VT.n)(wT, fT), XT = null === fT.unlockedAt, UT = (0, WT.i)(AT, fT), lT = XT ? fT : wT.next, bT = null === lT || null === lT.countsIn || lT.hidden ? null : (0, WT.e)(AT, lT.countsIn, lT.scope, lT.countsInMaxPerMinute), gT = yT.rarities.get(fT.key), eT = XT || fT.toClaim ? (0, WT.N)(AT, uT.code, fT.xp) : null, ET = (0, KT.l)(AT, uT.code, fT, RT), iT = (0, dT.useRef)(null), cT = (0, dT.useRef)(null), {
+        after: jT
+      } = (0, oT.f)(iT, "y", fT.key), PT = (0, dT.useRef)(!0);
+      return (0, dT.useEffect)((() => {
+        var TT;
+        null === xT || PT.current || (null === (TT = cT.current) || void 0 === TT || TT.focus());
+        PT.current = !1
+      }), [xT]), (0, BT.jsxs)(zT.d, {
+        level: 3,
+        size: "medium",
+        surface: "panel",
+        ref: iT,
+        className: rT()("AchievementCabinetDetail", (0, MT.h)(fT.difficulty), {
+          MoreBelow: jT
+        }),
+        children: [(0, BT.jsx)(ST.Q, {
+          className: "AchievementCabinetDetailClose",
+          ariaLabel: AT("notifications:close"),
+          onClick: FT,
+          children: (0, BT.jsx)(GT.d, {
+            name: "xmark"
+          })
+        }), (0, BT.jsxs)("div", {
+          ref: cT,
+          className: "AchievementCabinetDetailHead",
+          tabIndex: -1,
+          children: [(0, BT.jsx)(mT.d, {
+            className: "AchievementCabinetDetailIcon",
+            scope: fT.scope,
+            id: fT.id,
+            locked: XT,
+            hidden: fT.hidden
+          }), (0, BT.jsxs)("div", {
+            className: "AchievementCabinetDetailHeading",
+            children: [(0, BT.jsx)("span", {
+              className: "AchievementCabinetDetailTitle",
+              children: (0, WT.B)(AT, fT)
+            }), (0, BT.jsxs)("span", {
+              className: "AchievementCabinetDetailSub",
+              children: [(0, BT.jsx)("span", {
+                children: (0, WT.u)(AT, fT.scope)
+              }), fT.tier && (0, BT.jsx)("span", {
+                children: (0, WT.y)(AT, fT.tier)
+              }), (0, BT.jsx)(MT.e, {
+                difficulty: fT.difficulty
+              }), null !== eT && (0, BT.jsx)("span", {
+                children: eT
+              }), fT.toClaim && (0, BT.jsx)("span", {
+                className: "AchievementCabinetDetailClaimTag",
+                children: AT("achievements:toClaimTag")
+              }), null !== ET && (0, BT.jsx)("span", {
+                children: ET
+              })]
+            })]
+          })]
+        }), (UT || null !== bT) && (0, BT.jsxs)("p", {
+          className: "AchievementCabinetDetailDescription",
+          children: [UT, null !== bT && (0, BT.jsx)(nT, {
+            text: bT
+          })]
+        }), (0, BT.jsx)(aT, {
+          view: fT
+        }), gT && (0, BT.jsx)(qT.e, {
+          rarity: gT
+        }), null !== fT.companion && (0, BT.jsxs)("span", {
+          className: "AchievementCabinetDetailCompanion",
+          children: [(0, BT.jsx)(GT.d, {
+            name: "user-group"
+          }), AT("achievements:earnedWith", {
+            name: fT.companion
+          })]
+        }), yT.friends && (0, BT.jsx)(LT, {
+          friends: yT.friends,
+          achievementKey: fT.key,
+          companion: fT.companion
+        }), (yT.claims || yT.saveShowcase) && (0, BT.jsxs)("div", {
+          className: rT()("AchievementCabinetDetailActions", {
+            Hidden: XT
+          }),
+          children: [yT.claims && (0, BT.jsx)(DT.i, {
+            badge: wT,
+            claims: yT.claims,
+            className: "AchievementCabinetDetailAction",
+            failedClassName: "AchievementCabinetDetailActionFailed"
+          }), null !== wT.face.unlockedAt && yT.saveShowcase && (0, BT.jsx)(vT, {
+            badge: wT,
+            snapshot: NT,
+            save: yT.saveShowcase
+          })]
+        }), kT.length > 0 && (0, BT.jsx)("ol", {
+          className: "AchievementCabinetTiers",
+          children: kT.map((TT => (0, BT.jsx)("li", {
+            children: (0, BT.jsx)(pT, {
+              view: TT,
+              next: TT === wT.next,
+              onPick: () => {
+                hT(TT.key)
+              }
+            })
+          }, TT.key)))
+        })]
+      })
     }
 
-    function TE(xx, Ex) {
-      return 1 & Ex ? xx.config.staticValues[Ex >> 1] : xx.values[Ex >> 1]
+    function aT(TT) {
+      let {
+        view: wT
+      } = TT;
+      const {
+        t: NT,
+        selectedLanguage: dT
+      } = (0, YT.G)();
+      return null !== wT.unlockedAt ? (0, BT.jsx)("span", {
+        className: "AchievementCabinetDetailDate",
+        children: wT.undated ? NT("achievements:earned") : NT("achievements:unlockedOn", {
+          date: (0, WT.c)(dT.code, wT.unlockedAt)
+        })
+      }) : wT.hidden ? (0, BT.jsx)("span", {
+        className: "AchievementCabinetDetailSecret",
+        children: NT("achievements:secretProgress")
+      }) : wT.progress && (0, BT.jsx)(PT.e, {
+        value: wT.progress.value,
+        target: wT.progress.target
+      })
     }
-    const pE = mx.define(),
-      hE = mx.define({
-        combine: xx => xx.some((xx => xx)),
-        static: !0
-      }),
-      PE = mx.define({
-        combine: xx => xx.length ? xx[0] : void 0,
-        static: !0
-      }),
-      ZE = mx.define(),
-      jE = mx.define(),
-      YE = mx.define(),
-      SE = mx.define({
-        combine: xx => !!xx.length && xx[0]
+
+    function pT(TT) {
+      let {
+        view: wT,
+        next: NT,
+        onPick: dT
+      } = TT;
+      const {
+        t: yT,
+        selectedLanguage: xT
+      } = (0, YT.G)(), GT = null === wT.unlockedAt, oT = GT ? (0, WT.N)(yT, xT.code, wT.xp) : wT.undated ? yT("achievements:earned") : (0, WT.c)(xT.code, wT.unlockedAt);
+      return (0, BT.jsxs)("button", {
+        type: "button",
+        className: rT()("AchievementCabinetTier", (0, MT.h)(wT.difficulty), {
+          Locked: GT,
+          Next: NT
+        }),
+        onClick: dT,
+        children: [(0, BT.jsx)(mT.d, {
+          scope: wT.scope,
+          id: wT.id,
+          locked: GT,
+          hidden: wT.hidden,
+          lockBadge: !1
+        }), (0, BT.jsxs)("span", {
+          className: "AchievementCabinetTierBody",
+          children: [(0, BT.jsxs)("span", {
+            className: "AchievementCabinetTierTitle",
+            children: [(0, BT.jsx)("span", {
+              children: (0, WT.B)(yT, wT)
+            }), (0, BT.jsxs)("span", {
+              className: "AchievementCabinetTierMeta",
+              children: [(0, BT.jsx)(MT.e, {
+                difficulty: wT.difficulty
+              }), null !== oT && (0, BT.jsxs)("span", {
+                children: [oT, wT.toClaim && (0, BT.jsxs)(BT.Fragment, {
+                  children: [" \xb7 ", (0, BT.jsx)("span", {
+                    className: "AchievementCabinetTierClaim",
+                    children: yT("achievements:toClaimTag")
+                  })]
+                })]
+              })]
+            })]
+          }), (0, BT.jsx)("span", {
+            className: "AchievementCabinetTierDescription",
+            children: (0, WT.i)(yT, wT)
+          }), NT && (0, BT.jsx)(aT, {
+            view: wT
+          })]
+        })]
+      })
+    }
+
+    function nT(TT) {
+      let {
+        text: wT
+      } = TT;
+      return (0, BT.jsx)(AT.e, {
+        delayShow: 0,
+        tapToggles: !0,
+        edgeGap: 8,
+        tooltipInner: (0, BT.jsx)("div", {
+          className: "CircleInfoTooltip",
+          children: wT
+        }),
+        children: (0, BT.jsx)("button", {
+          type: "button",
+          className: "AchievementCabinetDetailCountsIn",
+          "aria-label": wT,
+          children: (0, BT.jsx)(GT.d, {
+            name: "circle-question"
+          })
+        })
+      })
+    }
+
+    function vT(TT) {
+      let {
+        badge: wT,
+        snapshot: NT,
+        save: yT
+      } = TT;
+      const {
+        t: rT
+      } = (0, YT.G)(), [oT, hT] = (0, dT.useState)(!1), mT = (0, jT.g)(), [WT, FT] = (0, dT.useState)(null), RT = TT => (0, VT.b)(wT, TT), DT = NT.showcase.some(RT), MT = !DT && NT.showcase.length >= xT.f;
+      return (0, BT.jsxs)(BT.Fragment, {
+        children: [(0, BT.jsx)(AT.e, {
+          tooltipInner: rT("achievements:showcaseFull"),
+          hideTooltip: !MT,
+          children: (0, BT.jsxs)(ST.W, {
+            className: "AchievementCabinetDetailAction",
+            active: DT,
+            disabled: MT || oT || mT,
+            onClick: () => {
+              const TT = wT.face.key;
+              hT(!0), FT(null), yT(DT ? NT.showcase.filter((TT => !RT(TT))) : [...NT.showcase, TT]).catch((wT => {
+                console.warn("Couldn't save the achievement showcase", wT), FT(TT)
+              })).finally((() => {
+                hT(!1)
+              }))
+            },
+            children: [(0, BT.jsx)(GT.d, {
+              name: "star"
+            }), rT(DT ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+          })
+        }), WT === wT.face.key && (0, BT.jsx)("span", {
+          className: "AchievementCabinetDetailActionFailed",
+          children: rT("achievements:showcaseFailed")
+        })]
+      })
+    }
+
+    function JT(TT) {
+      let {
+        groups: wT,
+        rarities: NT,
+        picked: dT,
+        onPick: yT,
+        dragProps: rT
+      } = TT;
+      const {
+        t: xT,
+        selectedLanguage: GT
+      } = (0, YT.G)();
+      return (0, BT.jsxs)("section", {
+        className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
+        children: [(0, BT.jsx)("div", {
+          className: "AchievementCabinetShelfLabel",
+          children: (0, BT.jsx)("span", {
+            children: xT("achievements:limitedTime")
+          })
+        }), wT.map((TT => {
+          var wT;
+          let {
+            set: YT,
+            badges: oT
+          } = TT;
+          return (0, BT.jsxs)("div", {
+            className: "AchievementCabinetLimitedTimeGroup",
+            children: [YT && (0, BT.jsx)("span", {
+              className: "AchievementCabinetLimitedTimeGame",
+              children: (0, WT.u)(xT, YT.scope)
+            }), (0, BT.jsx)(zT.d, {
+              level: 3,
+              surface: "panel",
+              className: "AchievementCabinetShelfItems",
+              children: oT.map((TT => {
+                const wT = (0, KT.p)(TT.face.definition);
+                return (0, BT.jsx)(FT, {
+                  badge: TT,
+                  rarities: NT,
+                  picked: TT === dT,
+                  onPick: yT,
+                  dragProps: rT(TT),
+                  caption: null === wT ? null : (0, WT.d)(GT.code, wT)
+                }, TT.key)
+              }))
+            })]
+          }, null !== (wT = null === YT || void 0 === YT ? void 0 : YT.scope) && void 0 !== wT ? wT : "")
+        }))]
+      })
+    }
+    var OT = NT(42348),
+      CT = NT(42303),
+      ZT = NT(42356);
+    const IT = (0, dT.memo)((function(TT) {
+      let {
+        snapshot: wT,
+        sets: NT,
+        onPick: yT,
+        onCreatorGames: xT
+      } = TT;
+      const {
+        t: GT
+      } = (0, YT.G)(), VT = (0, ZT.h)(wT), hT = (0, dT.useRef)(null), mT = `${NT.map((TT=>TT.scope)).join()}/${VT.length>0}`, {
+        before: FT,
+        after: RT
+      } = (0, oT.f)(hT, "x", mT), ST = (TT, wT) => {
+        const NT = hT.current,
+          dT = TT * NT.clientWidth * .75,
+          yT = (0, oT.b)(NT, "x", NT.scrollLeft + dT),
+          rT = TT < 0 ? NT.firstElementChild : NT.lastElementChild;
+        (TT < 0 ? !yT.before : !yT.after) && rT instanceof HTMLElement && document.activeElement === wT && wT.matches(":focus-visible") && rT.focus({
+          preventScroll: !0
+        }), NT.scrollBy({
+          left: dT,
+          behavior: "smooth"
+        })
+      };
+      return (0, BT.jsxs)("div", {
+        className: "AchievementSetPickerFrame",
+        children: [FT && (0, BT.jsx)(tT, {
+          direction: -1,
+          onClick: ST
+        }), (0, BT.jsxs)("div", {
+          ref: hT,
+          className: rT()("AchievementSetPicker", {
+            FadeBefore: FT,
+            FadeAfter: RT
+          }),
+          children: [NT.map((TT => {
+            const NT = (0, CT.v)(wT, TT);
+            return (0, BT.jsx)(QT, {
+              name: (0, WT.u)(GT, TT.scope),
+              count: GT("achievements:unlockedCount", {
+                unlocked: NT.unlocked,
+                total: NT.total
+              }),
+              toClaim: NT.toClaim,
+              mastered: NT.mastered,
+              onClick: () => {
+                yT(TT.scope)
+              }
+            }, TT.scope)
+          })), VT.length > 0 && (0, BT.jsx)(QT, {
+            name: GT("achievements:creatorGames"),
+            count: GT("achievements:creatorUnlockedCount", {
+              count: VT.reduce(((TT, wT) => TT + wT.unlocked), 0)
+            }),
+            mastered: !1,
+            onClick: xT
+          })]
+        }), RT && (0, BT.jsx)(tT, {
+          direction: 1,
+          onClick: ST
+        })]
+      })
+    }));
+
+    function tT(TT) {
+      let {
+        direction: wT,
+        onClick: NT
+      } = TT;
+      const {
+        t: dT
+      } = (0, YT.G)();
+      return (0, BT.jsx)("button", {
+        type: "button",
+        className: rT()("AchievementSetPickerArrow", wT < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": dT(wT < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        "data-pad-ignore": !0,
+        onClick: TT => {
+          NT(wT, TT.currentTarget)
+        },
+        children: (0, BT.jsx)(GT.d, {
+          name: wT < 0 ? "caret-left" : "caret-right"
+        })
+      })
+    }
+
+    function QT(TT) {
+      let {
+        name: wT,
+        count: NT,
+        toClaim: dT = 0,
+        mastered: yT,
+        onClick: xT
+      } = TT;
+      const {
+        t: GT,
+        selectedLanguage: oT
+      } = (0, YT.G)(), VT = GT("achievements:toClaim", {
+        count: dT.toLocaleString(oT.code)
       });
-    class dE {
-      constructor(xx, Ex) {
-        this.type = xx, this.value = Ex
-      }
-      static define() {
-        return new GE
-      }
+      return (0, BT.jsxs)("div", {
+        ...(0, ST.ab)({
+          focusOnClick: !1
+        }),
+        className: rT()("AchievementSetPickerChip", {
+          Mastered: yT
+        }),
+        onClick: xT,
+        children: [(0, BT.jsx)("span", {
+          className: "AchievementSetPickerName",
+          children: wT
+        }), (0, BT.jsx)("span", {
+          className: "AchievementSetPickerCount",
+          children: NT
+        }), dT > 0 && (0, BT.jsx)("span", {
+          className: "AchievementSetPickerClaim",
+          title: VT,
+          "aria-label": VT,
+          children: dT.toLocaleString(oT.code)
+        })]
+      })
     }
-    class GE {
-      of(xx) {
-        return new dE(this, xx)
-      }
+
+    function HT(TT, wT, NT) {
+      const dT = [...TT];
+      return NT < dT.length ? [dT[wT], dT[NT]] = [dT[NT], dT[wT]] : dT.push(...dT.splice(wT, 1)), dT
     }
-    class uE {
-      constructor(xx) {
-        this.map = xx
+
+    function Tw(TT, wT, NT) {
+      let dT;
+      if ("shelf" === wT.from) {
+        if (null === wT.badge.face.unlockedAt || "off" === NT) return null;
+        dT = function(TT, wT, NT) {
+          const dT = TT.findIndex((TT => (0, VT.b)(wT, TT))),
+            yT = [...TT];
+          return -1 !== dT ? (yT[dT] = wT.face.key, HT(yT, dT, NT)) : (NT < yT.length ? yT[NT] = wT.face.key : yT.push(wT.face.key), yT)
+        }(TT, wT.badge, NT)
+      } else {
+        if (wT.index < 0 || wT.index >= TT.length) return null;
+        const {
+          index: yT
+        } = wT;
+        dT = "off" === NT ? TT.filter(((TT, wT) => wT !== yT)) : HT(TT, yT, NT)
       }
-      of(xx) {
-        return new aE(this, xx)
-      }
+      return dT.length === TT.length && dT.every(((wT, NT) => wT === TT[NT])) || dT.length > xT.f ? null : dT
     }
-    class aE {
-      constructor(xx, Ex) {
-        this.type = xx, this.value = Ex
-      }
-      map(xx) {
-        let Ex = this.type.map(this.value, xx);
-        return void 0 === Ex ? void 0 : Ex == this.value ? this : new aE(this.type, Ex)
-      }
-      is(xx) {
-        return this.type == xx
-      }
-      static define() {
-        return new uE((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (xx => xx))
-      }
-      static mapEffects(xx, Ex) {
-        if (!xx.length) return xx;
-        let Hx = [];
-        for (let Kx of xx) {
-          let xx = Kx.map(Ex);
-          xx && Hx.push(xx)
-        }
-        return Hx
-      }
-    }
-    aE.reconfigure = aE.define(), aE.appendConfig = aE.define();
-    class RE {
-      constructor(xx, Ex, Hx, Kx, rx, vx) {
-        this.startState = xx, this.changes = Ex, this.selection = Hx, this.effects = Kx, this.annotations = rx, this.scrollIntoView = vx, this._doc = null, this._state = null, Hx && Jx(Hx, Ex.newLength), rx.some((xx => xx.type == RE.time)) || (this.annotations = rx.concat(RE.time.of(Date.now())))
-      }
-      static create(xx, Ex, Hx, Kx, rx, vx) {
-        return new RE(xx, Ex, Hx, Kx, rx, vx)
-      }
-      get newDoc() {
-        return this._doc || (this._doc = this.changes.apply(this.startState.doc))
-      }
-      get newSelection() {
-        return this.selection || this.startState.selection.map(this.changes)
-      }
-      get state() {
-        return this._state || this.startState.applyTransaction(this), this._state
-      }
-      annotation(xx) {
-        for (let Ex of this.annotations)
-          if (Ex.type == xx) return Ex.value
-      }
-      get docChanged() {
-        return !this.changes.empty
-      }
-      get reconfigured() {
-        return this.startState.config != this.state.config
-      }
-      isUserEvent(xx) {
-        let Ex = this.annotation(RE.userEvent);
-        return !(!Ex || !(Ex == xx || Ex.length > xx.length && Ex.slice(0, xx.length) == xx && "." == Ex[xx.length]))
+    const ww = 400,
+      Nw = 8,
+      dw = 24,
+      yw = 48,
+      rw = .84,
+      xw = 50,
+      Yw = "data-achievement-drop",
+      Gw = {
+        phase: "idle"
+      },
+      ow = {
+        type: "none"
+      };
+
+    function Vw(TT, wT) {
+      return {
+        state: TT,
+        effect: wT
       }
     }
 
-    function tE(xx, Ex) {
-      let Hx = [];
-      for (let Kx = 0, rx = 0;;) {
-        let vx, Bx;
-        if (Kx < xx.length && (rx == Ex.length || Ex[rx] >= xx[Kx])) vx = xx[Kx++], Bx = xx[Kx++];
-        else {
-          if (!(rx < Ex.length)) return Hx;
-          vx = Ex[rx++], Bx = Ex[rx++]
-        }!Hx.length || Hx[Hx.length - 1] < vx ? Hx.push(vx, Bx) : Hx[Hx.length - 1] < Bx && (Hx[Hx.length - 1] = Bx)
-      }
+    function hw(TT) {
+      return Vw(Gw, "dragging" === TT.phase ? {
+        type: "cancel"
+      } : "pending" === TT.phase ? {
+        type: "release"
+      } : ow)
     }
 
-    function AE(xx, Ex, Hx) {
-      var Kx;
-      let rx, vx, Bx;
-      return Hx ? (rx = Ex.changes, vx = qx.empty(Ex.changes.length), Bx = xx.changes.compose(Ex.changes)) : (rx = Ex.changes.map(xx.changes), vx = xx.changes.mapDesc(Ex.changes, !0), Bx = xx.changes.compose(rx)), {
-        changes: Bx,
-        selection: Ex.selection ? Ex.selection.map(vx) : null === (Kx = xx.selection) || void 0 === Kx ? void 0 : Kx.map(rx),
-        effects: aE.mapEffects(xx.effects, rx).concat(aE.mapEffects(Ex.effects, vx)),
-        annotations: xx.annotations.length ? xx.annotations.concat(Ex.annotations) : Ex.annotations,
-        scrollIntoView: xx.scrollIntoView || Ex.scrollIntoView
-      }
+    function mw(TT, wT, NT) {
+      return Math.hypot(wT - TT.startX, NT - TT.startY) > Nw
     }
 
-    function bE(xx, Ex, Hx) {
-      let Kx = Ex.selection,
-        rx = wE(Ex.annotations);
-      return Ex.userEvent && (rx = rx.concat(RE.userEvent.of(Ex.userEvent))), {
-        changes: Ex.changes instanceof qx ? Ex.changes : qx.of(Ex.changes || [], Hx, xx.facet(PE)),
-        selection: Kx && (Kx instanceof Mx ? Kx : Mx.single(Kx.anchor, Kx.head)),
-        effects: wE(Ex.effects),
-        annotations: rx,
-        scrollIntoView: !!Ex.scrollIntoView
-      }
+    function Ww(TT) {
+      return String(TT)
+    }
+    var Bw = NT(11603);
+    const Fw = 600,
+      Rw = 150;
+
+    function Sw(TT, wT) {
+      var NT, dT, yT;
+      return "off" === (yT = null === (NT = document.elementFromPoint(TT, wT)) || void 0 === NT || null === (dT = NT.closest(`[${Yw}]`)) || void 0 === dT ? void 0 : dT.getAttribute(Yw)) || "row" === yT ? yT : null !== yT && void 0 !== yT && /^\d+$/.test(yT) ? Number(yT) : null
     }
 
-    function QE(xx, Ex, Hx) {
-      let Kx = bE(xx, Ex.length ? Ex[0] : {}, xx.doc.length);
-      Ex.length && !1 === Ex[0].filter && (Hx = !1);
-      for (let vx = 1; vx < Ex.length; vx++) {
-        !1 === Ex[vx].filter && (Hx = !1);
-        let rx = !!Ex[vx].sequential;
-        Kx = AE(Kx, bE(xx, Ex[vx], rx ? Kx.changes.newLength : xx.doc.length), rx)
-      }
-      let rx = RE.create(xx, Kx.changes, Kx.selection, Kx.effects, Kx.annotations, Kx.scrollIntoView);
-      return function(xx) {
-        let Ex = xx.startState,
-          Hx = Ex.facet(YE),
-          Kx = xx;
-        for (let rx = Hx.length - 1; rx >= 0; rx--) {
-          let vx = Hx[rx](xx);
-          vx && Object.keys(vx).length && (Kx = AE(Kx, bE(Ex, vx, xx.changes.newLength), !0))
-        }
-        return Kx == xx ? xx : RE.create(Ex, xx.changes, xx.selection, Kx.effects, Kx.annotations, Kx.scrollIntoView)
-      }(Hx ? function(xx) {
-        let Ex = xx.startState,
-          Hx = !0;
-        for (let rx of Ex.facet(ZE)) {
-          let Ex = rx(xx);
-          if (!1 === Ex) {
-            Hx = !1;
-            break
-          }
-          Array.isArray(Ex) && (Hx = !0 === Hx ? Ex : tE(Hx, Ex))
-        }
-        if (!0 !== Hx) {
-          let Kx, rx;
-          if (!1 === Hx) rx = xx.changes.invertedDesc, Kx = qx.empty(Ex.doc.length);
-          else {
-            let Ex = xx.changes.filter(Hx);
-            Kx = Ex.changes, rx = Ex.filtered.mapDesc(Ex.changes).invertedDesc
-          }
-          xx = RE.create(Ex, Kx, xx.selection && xx.selection.map(rx), aE.mapEffects(xx.effects, rx), xx.annotations, xx.scrollIntoView)
-        }
-        let Kx = Ex.facet(jE);
-        for (let rx = Kx.length - 1; rx >= 0; rx--) {
-          let Hx = Kx[rx](xx);
-          xx = Hx instanceof RE ? Hx : Array.isArray(Hx) && 1 == Hx.length && Hx[0] instanceof RE ? Hx[0] : QE(Ex, wE(Hx), !1)
-        }
-        return xx
-      }(rx) : rx)
+    function Aw(TT) {
+      const wT = new AbortController;
+      window.addEventListener("click", (NT => {
+        NT.target instanceof Node && TT.contains(NT.target) && (NT.preventDefault(), NT.stopPropagation()), wT.abort()
+      }), {
+        capture: !0,
+        signal: wT.signal
+      }), setTimeout((() => {
+        wT.abort()
+      }), Fw)
     }
-    RE.time = dE.define(), RE.userEvent = dE.define(), RE.addToHistory = dE.define(), RE.remote = dE.define();
-    const nE = [];
 
-    function wE(xx) {
-      return null == xx ? nE : Array.isArray(xx) ? xx : [xx]
-    }
-    var DE = function(xx) {
-      return xx[xx.Word = 0] = "Word", xx[xx.Space = 1] = "Space", xx[xx.Other = 2] = "Other", xx
-    }(DE || (DE = {}));
-    const FE = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let XE;
-    try {
-      XE = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (HH) {}
-
-    function qE(xx) {
-      return Ex => {
-        if (!/\S/.test(Ex)) return DE.Space;
-        if (function(xx) {
-            if (XE) return XE.test(xx);
-            for (let Ex = 0; Ex < xx.length; Ex++) {
-              let Hx = xx[Ex];
-              if (/\w/.test(Hx) || Hx > "\x80" && (Hx.toUpperCase() != Hx.toLowerCase() || FE.test(Hx))) return !0
+    function Dw(TT, wT, NT, dT, yT, rT, xT) {
+      let YT, GT = Gw,
+        oT = 0,
+        VT = 0,
+        hT = null,
+        mT = {
+          x: TT.clientX,
+          y: TT.clientY
+        },
+        WT = !1,
+        BT = !1;
+      const FT = new AbortController,
+        RT = TT.target instanceof Node && TT.target !== wT ? TT.target : null;
+      null === RT || void 0 === RT || RT.addEventListener("touchmove", yT, {
+        passive: !1,
+        signal: FT.signal
+      });
+      const ST = () => {
+          if (null === hT) return null;
+          const TT = (wT = mT.x, NT = mT.y, dT = hT.height, {
+            x: wT,
+            y: NT - dw - dT / 2
+          });
+          var wT, NT, dT;
+          hT.moveTo(TT.x, TT.y);
+          const yT = Sw(TT.x, TT.y);
+          return BT = "number" === typeof yT || "row" === yT, "row" === yT ? null : yT
+        },
+        AT = (TT, wT) => {
+          mT = {
+            x: TT,
+            y: wT
+          }, rT().over(NT, ST())
+        },
+        DT = TT => {
+          const wT = TT - VT;
+          if (VT = TT, oT = requestAnimationFrame(DT), null === dT || !WT || BT) return;
+          const NT = dT.getBoundingClientRect(),
+            yT = dT.scrollTop;
+          dT.scrollTop += function(TT, wT, NT, dT) {
+            const yT = Math.min(yw, (NT - wT) / 3);
+            if (yT <= 0) return 0;
+            const rT = TT < wT + yT ? -(wT + yT - TT) : TT > NT - yT ? TT - (NT - yT) : 0;
+            if (0 === rT) return 0;
+            const xT = Math.ceil(rw * Math.min(dT, xw) * Math.min(1, Math.abs(rT) / yT));
+            return Math.sign(rT) * xT
+          }(mT.y, NT.top, NT.bottom, wT), dT.scrollTop !== yT && AT(mT.x, mT.y)
+        },
+        MT = TT => {
+          var NT;
+          clearTimeout(YT), cancelAnimationFrame(oT), FT.abort(), null === (NT = hT) || void 0 === NT || NT.remove(), hT = null, TT && Aw(wT), xT()
+        },
+        uT = TT => {
+          switch (TT.type) {
+            case "none":
+              return;
+            case "wait":
+              return void(YT = setTimeout((() => {
+                fT({
+                  type: "hold"
+                })
+              }), ww));
+            case "release":
+              return void MT(!1);
+            case "pickUp":
+              return Bw.g.play("badgePickedUp"), hT = function(TT) {
+                var wT, NT;
+                const dT = null !== (wT = TT.querySelector(".AchievementIcon")) && void 0 !== wT ? wT : TT,
+                  yT = document.createElement("div");
+                yT.className = "AchievementShowcaseTouchDragBadge", yT.style.fontSize = getComputedStyle(TT).fontSize, yT.append(dT.cloneNode(!0)), (null !== (NT = TT.closest(".AchievementCabinetView")) && void 0 !== NT ? NT : document.body).append(yT);
+                const rT = yT.getBoundingClientRect();
+                return {
+                  height: rT.height,
+                  moveTo: (TT, wT) => {
+                    yT.style.transform = `translate(${TT-rT.left-rT.width/2}px, ${wT-rT.top-rT.height/2}px)`
+                  },
+                  remove: () => {
+                    yT.remove()
+                  }
+                }
+              }(wT), rT().pickUp(NT), AT(TT.x, TT.y), void(oT = requestAnimationFrame((TT => {
+                VT = TT, DT(TT)
+              })));
+            case "drag":
+              return WT = TT.moved, void AT(TT.x, TT.y);
+            case "drop": {
+              mT = {
+                x: TT.x,
+                y: TT.y
+              };
+              const wT = ST();
+              return MT(!0), void rT().drop(NT, wT)
             }
-            return !1
-          }(Ex)) return DE.Word;
-        for (let Hx = 0; Hx < xx.length; Hx++)
-          if (Ex.indexOf(xx[Hx]) > -1) return DE.Word;
-        return DE.Other
+            case "cancel":
+              return MT(!0), void rT().cancel();
+            case "tap":
+              return MT(!1), rT().cancel(), wT.click(), void Aw(wT)
+          }
+        },
+        fT = TT => {
+          const wT = function(TT, wT) {
+            switch (wT.type) {
+              case "press": {
+                if ("idle" !== TT.phase) return Vw(TT, ow);
+                const {
+                  pointerId: NT,
+                  x: dT,
+                  y: yT
+                } = wT;
+                return Vw({
+                  phase: "pending",
+                  pointerId: NT,
+                  startX: dT,
+                  startY: yT,
+                  x: dT,
+                  y: yT
+                }, {
+                  type: "wait"
+                })
+              }
+              case "pointerDown":
+                return "idle" === TT.phase || wT.pointerId === TT.pointerId ? Vw(TT, ow) : hw(TT);
+              case "move": {
+                if ("idle" === TT.phase || wT.pointerId !== TT.pointerId) return Vw(TT, ow);
+                const {
+                  x: NT,
+                  y: dT
+                } = wT;
+                if ("pending" === TT.phase) return mw(TT, NT, dT) ? hw(TT) : Vw({
+                  ...TT,
+                  x: NT,
+                  y: dT
+                }, ow);
+                const yT = TT.moved || mw(TT, NT, dT);
+                return Vw({
+                  ...TT,
+                  moved: yT
+                }, {
+                  type: "drag",
+                  x: NT,
+                  y: dT,
+                  moved: yT
+                })
+              }
+              case "hold":
+                return "pending" !== TT.phase ? Vw(TT, ow) : Vw({
+                  phase: "dragging",
+                  pointerId: TT.pointerId,
+                  startX: TT.startX,
+                  startY: TT.startY,
+                  moved: !1
+                }, {
+                  type: "pickUp",
+                  x: TT.x,
+                  y: TT.y
+                });
+              case "up":
+                return "idle" === TT.phase || wT.pointerId !== TT.pointerId ? Vw(TT, ow) : "pending" === TT.phase ? Vw(Gw, {
+                  type: "release"
+                }) : Vw(Gw, TT.moved || mw(TT, wT.x, wT.y) ? {
+                  type: "drop",
+                  x: wT.x,
+                  y: wT.y
+                } : {
+                  type: "tap"
+                });
+              case "cancel":
+                return "idle" === TT.phase || void 0 !== wT.pointerId && wT.pointerId !== TT.pointerId ? Vw(TT, ow) : hw(TT)
+            }
+          }(GT, TT);
+          GT = wT.state, uT(wT.effect)
+        },
+        {
+          signal: kT
+        } = FT;
+      return window.addEventListener("pointerdown", (TT => {
+        fT({
+          type: "pointerDown",
+          pointerId: TT.pointerId
+        })
+      }), {
+        capture: !0,
+        signal: kT
+      }), window.addEventListener("pointermove", (TT => {
+        fT({
+          type: "move",
+          pointerId: TT.pointerId,
+          x: TT.clientX,
+          y: TT.clientY
+        })
+      }), {
+        signal: kT
+      }), window.addEventListener("pointerup", (TT => {
+        fT({
+          type: "up",
+          pointerId: TT.pointerId,
+          x: TT.clientX,
+          y: TT.clientY
+        })
+      }), {
+        signal: kT
+      }), window.addEventListener("pointercancel", (TT => {
+        fT({
+          type: "cancel",
+          pointerId: TT.pointerId
+        })
+      }), {
+        signal: kT
+      }), window.addEventListener("contextmenu", (TT => {
+        TT.preventDefault()
+      }), {
+        capture: !0,
+        signal: kT
+      }), window.addEventListener("visibilitychange", (() => {
+        document.hidden && fT({
+          type: "cancel"
+        })
+      }), {
+        signal: kT
+      }), window.addEventListener("blur", (() => {
+        fT({
+          type: "cancel"
+        })
+      }), {
+        signal: kT
+      }), fT({
+        type: "press",
+        pointerId: TT.pointerId,
+        x: TT.clientX,
+        y: TT.clientY
+      }), {
+        dispatch: fT,
+        dragging: () => "dragging" === GT.phase
       }
     }
-    class gE {
-      constructor(xx, Ex, Hx, Kx, rx, vx) {
-        this.config = xx, this.doc = Ex, this.selection = Hx, this.values = Kx, this.status = xx.statusTemplate.slice(), this.computeSlot = rx, vx && (vx._state = this);
-        for (let Bx = 0; Bx < this.config.dynamicSlots.length; Bx++) cE(this, Bx << 1);
-        this.computeSlot = null
-      }
-      field(xx) {
-        let Ex = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Hx = this.config.address[xx.id];
-        if (null != Hx) return cE(this, Hx), TE(this, Hx);
-        if (Ex) throw new RangeError("Field is not present in this state")
-      }
-      update() {
-        for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-        return QE(this, Ex, !0)
-      }
-      applyTransaction(xx) {
-        let Ex, Hx = this.config,
-          {
-            base: Kx,
-            compartments: rx
-          } = Hx;
-        for (let Bx of xx.effects) Bx.is(BE.reconfigure) ? (Hx && (rx = new Map, Hx.compartments.forEach(((xx, Ex) => rx.set(Ex, xx))), Hx = null), rx.set(Bx.value.compartment, Bx.value.extension)) : Bx.is(aE.reconfigure) ? (Hx = null, Kx = Bx.value) : Bx.is(aE.appendConfig) && (Hx = null, Kx = wE(Kx).concat(Bx.value));
-        if (Hx) Ex = xx.startState.values.slice();
-        else {
-          Hx = fE.resolve(Kx, rx, this), Ex = new gE(Hx, this.doc, this.selection, Hx.dynamicSlots.map((() => null)), ((xx, Ex) => Ex.reconfigure(xx, this)), null).values
-        }
-        let vx = xx.startState.facet(hE) ? xx.newSelection : xx.newSelection.asSingle();
-        new gE(Hx, xx.newDoc, vx, Ex, ((Ex, Hx) => Hx.update(Ex, xx)), xx)
-      }
-      replaceSelection(xx) {
-        return "string" == typeof xx && (xx = this.toText(xx)), this.changeByRange((Ex => ({
-          changes: {
-            from: Ex.from,
-            to: Ex.to,
-            insert: xx
-          },
-          range: Mx.cursor(Ex.from + xx.length)
-        })))
-      }
-      changeByRange(xx) {
-        let Ex = this.selection,
-          Hx = xx(Ex.Ph[0]),
-          Kx = this.changes(Hx.changes),
-          rx = [Hx.range],
-          vx = wE(Hx.effects);
-        for (let Bx = 1; Bx < Ex.Ph.length; Bx++) {
-          let Hx = xx(Ex.Ph[Bx]),
-            ox = this.changes(Hx.changes),
-            fx = ox.map(Kx);
-          for (let xx = 0; xx < Bx; xx++) rx[xx] = rx[xx].map(fx);
-          let cx = Kx.mapDesc(ox, !0);
-          rx.push(Hx.range.map(cx)), Kx = Kx.compose(fx), vx = aE.mapEffects(vx, fx).concat(aE.mapEffects(wE(Hx.effects), cx))
-        }
-        return {
-          changes: Kx,
-          selection: Mx.create(rx, Ex.mainIndex),
-          effects: vx
-        }
-      }
-      changes() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return xx instanceof qx ? xx : qx.of(xx, this.doc.length, this.facet(gE.lineSeparator))
-      }
-      toText(xx) {
-        return jx.of(xx.split(this.facet(gE.lineSeparator) || Dx))
-      }
-      sliceDoc() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(xx, Ex, this.lineBreak)
-      }
-      facet(xx) {
-        let Ex = this.config.address[xx.id];
-        return null == Ex ? xx.default : (cE(this, Ex), TE(this, Ex))
-      }
-      toJSON(xx) {
-        let Ex = {
-          doc: this.sliceDoc(),
-          selection: this.selection.toJSON()
-        };
-        if (xx)
-          for (let Hx in xx) {
-            let Kx = xx[Hx];
-            Kx instanceof Cx && null != this.config.address[Kx.id] && (Ex[Hx] = Kx.spec.toJSON(this.field(xx[Hx]), this))
+
+    function Mw(TT, wT, NT) {
+      const [yT, rT] = (0, dT.useState)(null), [xT, YT] = (0, dT.useState)(null), [GT, oT] = (0, dT.useState)((() => window.matchMedia("(pointer: fine)").matches)), VT = (0, dT.useRef)(void 0), hT = (0, dT.useCallback)((() => {
+        clearTimeout(VT.current), rT(null), YT(null)
+      }), []), mT = function(TT, wT) {
+        const NT = (0, dT.useRef)(wT);
+        NT.current = wT;
+        const yT = (0, dT.useRef)(null),
+          rT = (0, dT.useCallback)((() => {
+            var TT;
+            null === (TT = yT.current) || void 0 === TT || TT.dispatch({
+              type: "cancel"
+            })
+          }), []);
+        (0, dT.useEffect)((() => rT), [rT]);
+        const xT = (0, dT.useRef)({
+          swiped: !1,
+          lastScrollAt: -1 / 0
+        });
+        (0, dT.useEffect)((() => {
+          const wT = TT.current;
+          if (null === wT) return;
+          const NT = new AbortController,
+            {
+              signal: dT
+            } = NT;
+          return wT.addEventListener("scroll", (() => {
+            xT.current.lastScrollAt = performance.now()
+          }), {
+            passive: !0,
+            signal: dT
+          }), wT.addEventListener("pointercancel", (() => {
+            xT.current.swiped = !0
+          }), {
+            signal: dT
+          }), window.addEventListener("pointerup", (() => {
+            xT.current.swiped = !1
+          }), {
+            signal: dT
+          }), () => {
+            NT.abort()
           }
-        return Ex
+        }), [TT]);
+        const YT = (0, dT.useCallback)((TT => {
+            var wT;
+            null !== (wT = yT.current) && void 0 !== wT && wT.dragging() && TT.cancelable && TT.preventDefault()
+          }), []),
+          GT = (0, dT.useCallback)((TT => {
+            null === TT || void 0 === TT || TT.addEventListener("touchmove", YT, {
+              passive: !1
+            })
+          }), [YT]);
+        return {
+          press: (0, dT.useCallback)(((wT, dT, rT) => {
+            if (!wT.isPrimary || null !== yT.current) return;
+            if (xT.current.swiped && performance.now() - xT.current.lastScrollAt < Rw) return;
+            const GT = Dw(wT, dT, rT, TT.current, YT, (() => NT.current), (() => {
+              yT.current === GT && (yT.current = null)
+            }));
+            yT.current = GT
+          }), [TT, YT]),
+          cancel: rT,
+          scrollBlocker: GT
+        }
+      }(NT, {
+        pickUp: rT,
+        over: (wT, NT) => {
+          YT(null !== NT && null !== Tw(TT, wT, NT) ? NT : null)
+        },
+        drop: (NT, dT) => {
+          const yT = null === dT ? null : Tw(TT, NT, dT);
+          hT(), null !== yT && (null === wT || void 0 === wT || wT(yT))
+        },
+        cancel: hT
+      }), WT = TT.join("\n"), {
+        cancel: BT
+      } = mT;
+      (0, dT.useEffect)((() => {
+        BT(), clearTimeout(VT.current), rT(null), YT(null)
+      }), [WT, BT]);
+      const FT = wT => null === yT ? null : Tw(TT, yT, wT),
+        RT = TT => ({
+          [Yw]: Ww(TT),
+          onDragOver: wT => {
+            wT.stopPropagation(), null !== FT(TT) ? (wT.preventDefault(), wT.dataTransfer.dropEffect = "move", YT(TT)) : YT(null)
+          },
+          onDragLeave: wT => {
+            (function(TT) {
+              const {
+                relatedTarget: wT,
+                currentTarget: NT,
+                clientX: dT,
+                clientY: yT
+              } = TT;
+              if (wT instanceof Node) return !NT.contains(wT);
+              const rT = NT.getBoundingClientRect();
+              return dT < rT.left || dT >= rT.right || yT < rT.top || yT >= rT.bottom
+            })(wT) && YT((wT => wT === TT ? null : wT))
+          },
+          onDrop: NT => {
+            NT.preventDefault(), NT.stopPropagation();
+            const dT = FT(TT);
+            hT(), null !== dT && (null === wT || void 0 === wT || wT(dT))
+          }
+        }),
+        {
+          press: ST,
+          scrollBlocker: AT
+        } = mT,
+        DT = (0, dT.useCallback)((TT => ({
+          ref: AT,
+          draggable: GT,
+          onPointerDown: wT => {
+            oT("mouse" === wT.pointerType), "mouse" !== wT.pointerType && ST(wT.nativeEvent, wT.currentTarget, TT)
+          },
+          onDragStart: wT => {
+            ! function(TT) {
+              TT.dataTransfer.effectAllowed = "move", TT.dataTransfer.setData("text/plain", "")
+            }(wT), clearTimeout(VT.current), VT.current = setTimeout((() => {
+              rT(TT)
+            }))
+          },
+          onDragEnd: hT
+        })), [AT, GT, ST, hT]),
+        MT = (0, dT.useMemo)((() => {
+          const TT = new WeakMap;
+          return wT => {
+            let NT = TT.get(wT);
+            return void 0 === NT && (NT = DT({
+              from: "shelf",
+              badge: wT
+            }), TT.set(wT, NT)), NT
+          }
+        }), [DT]);
+      return {
+        shelfBadge: TT => null !== wT && null !== TT.face.unlockedAt ? MT(TT) : void 0,
+        slot: (TT, NT) => ({
+          props: null === wT ? {} : {
+            ...NT ? DT({
+              from: "showcase",
+              index: TT
+            }) : {},
+            ...RT(TT)
+          },
+          dragged: "showcase" === (null === yT || void 0 === yT ? void 0 : yT.from) && yT.index === TT,
+          target: null !== FT(TT),
+          over: xT === TT
+        }),
+        row: () => null === wT ? {} : {
+          [Yw]: Ww("row"),
+          onDragOver: TT => {
+            TT.stopPropagation(), YT(null)
+          },
+          onDrop: TT => {
+            TT.stopPropagation()
+          }
+        },
+        off: () => null === wT ? {} : RT("off")
       }
-      static fromJSON(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Hx = arguments.length > 2 ? arguments[2] : void 0;
-        if (!xx || "string" != typeof xx.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let Kx = [];
-        if (Hx)
-          for (let rx in Hx)
-            if (Object.prototype.hasOwnProperty.call(xx, rx)) {
-              let Ex = Hx[rx],
-                vx = xx[rx];
-              Kx.push(Ex.init((xx => Ex.spec.fromJSON(vx, xx))))
-            } return gE.create({
-          doc: xx.doc,
-          selection: Mx.fromJSON(xx.selection),
-          extensions: Ex.extensions ? Kx.concat([Ex.extensions]) : Kx
+    }
+    const uw = "(max-width: 600px)",
+      fw = .6,
+      kw = 120;
+
+    function Xw(TT, wT) {
+      return wT.offsetHeight + (parseFloat(getComputedStyle(TT).rowGap) || 0)
+    }
+
+    function Uw(TT) {
+      let {
+        snapshot: wT,
+        context: NT,
+        openOnKey: yT = null
+      } = TT;
+      const {
+        t: hT,
+        selectedLanguage: RT
+      } = (0, YT.G)(), [ST, AT] = (0, dT.useState)(null), DT = (0, dT.useRef)(new Map), MT = (0, dT.useRef)(null), uT = (0, dT.useRef)(null), fT = (0, dT.useRef)(null), kT = (0, dT.useRef)(null), XT = (0, dT.useRef)(null), UT = (0, KT.s)(wT.shown.sets), lT = (0, dT.useMemo)((() => (0, VT.h)(wT, UT)), [wT, UT]), bT = lT.map((TT => TT.scope)).join(), gT = void 0 === wT.otherPlayer || null !== NT.saveShowcase, eT = function(TT, wT) {
+        const [NT, yT] = (0, dT.useState)(null), rT = wT && !1 !== NT, {
+          cabinet: xT,
+          column: YT,
+          showcase: GT,
+          shelves: oT
+        } = TT;
+        (0, dT.useLayoutEffect)((() => {
+          const TT = xT.current,
+            wT = YT.current,
+            NT = GT.current;
+          if (null === TT || null === wT || null === NT) return;
+          const dT = () => {
+            const dT = window.matchMedia(uw).matches ? TT.clientHeight * fw : 0;
+            yT(wT.clientHeight - dT - Xw(wT, NT) >= kw)
+          };
+          dT();
+          const rT = new ResizeObserver(dT);
+          return rT.observe(wT), rT.observe(NT), () => {
+            rT.disconnect()
+          }
+        }), [xT, YT, GT, rT]);
+        const VT = (0, dT.useRef)(null);
+        return (0, dT.useLayoutEffect)((() => {
+          if (null === NT) return;
+          const TT = VT.current;
+          if (VT.current = rT, !1 !== TT || !rT) return;
+          const wT = YT.current,
+            dT = GT.current,
+            yT = oT.current,
+            xT = null === yT || void 0 === yT ? void 0 : yT.querySelector(".AchievementCabinetBadge.Picked");
+          if (wT && dT && yT && xT) {
+            const TT = xT.getBoundingClientRect(),
+              NT = yT.getBoundingClientRect().top - TT.top;
+            NT > 0 && NT < Xw(wT, dT) + TT.height && (yT.scrollTop -= NT)
+          }
+        }), [YT, GT, oT, rT, NT]), rT
+      }({
+        cabinet: XT,
+        column: fT,
+        showcase: kT,
+        shelves: uT
+      }, gT && wT.showcase.length > 0), LT = (0, dT.useMemo)((() => (0, KT.h)(wT, UT)), [wT, UT]), {
+        after: ET
+      } = (0, oT.f)(uT, "y", `${bT}|${eT}|${LT.length>0}`), {
+        saveShowcase: iT
+      } = NT, cT = (0, jT.g)(), PT = Mw(wT.showcase, iT && !cT ? TT => {
+        iT(TT).catch((TT => {
+          console.warn("Couldn't save the achievement showcase", TT)
+        }))
+      } : null, uT), qT = (0, dT.useMemo)((() => lT.map((TT => ({
+        set: TT,
+        badges: (0, VT.o)(wT, TT, UT),
+        mastered: (0, CT.v)(wT, TT, UT).mastered,
+        retiresAtMs: (0, KT.q)(TT)
+      })))), [wT, lT, UT]), aT = (0, dT.useMemo)((() => [...qT, ...LT].flatMap((TT => TT.badges))), [qT, LT]), [pT] = (0, dT.useState)((() => null !== yT && (0, VT.f)(aT, yT) ? yT : null)), [nT, vT] = (0, dT.useState)((() => {
+        const TT = null === pT ? null : (0, VT.f)(aT, pT);
+        return null === pT || null === TT || TT.face.key === pT ? null : {
+          badgeKey: TT.key,
+          tierKey: pT
+        }
+      })), [ZT, tT] = (0, dT.useState)(null !== pT), [QT, HT] = (0, dT.useState)((() => ({
+        withRecord: wT.hasRecord,
+        key: null !== pT && void 0 !== pT ? pT : (0, VT.m)(wT, qT[0].badges)
+      })));
+      !QT.withRecord && wT.hasRecord && HT({
+        withRecord: !0,
+        key: null !== pT && void 0 !== pT ? pT : (0, VT.m)(wT, qT[0].badges)
+      }), (0, dT.useEffect)((() => {
+        if (null === pT) return;
+        const TT = requestAnimationFrame((() => {
+          var TT;
+          const wT = null === (TT = uT.current) || void 0 === TT ? void 0 : TT.querySelector(".AchievementCabinetBadge.Picked");
+          null === wT || void 0 === wT || wT.scrollIntoView({
+            block: window.matchMedia(uw).matches ? "start" : "nearest"
+          })
+        }));
+        return () => {
+          cancelAnimationFrame(TT)
+        }
+      }), []);
+      const Tw = null !== ST && void 0 !== ST ? ST : QT.key,
+        ww = null === Tw ? null : (0, VT.f)(aT, Tw),
+        Nw = (0, dT.useCallback)(((TT, wT) => {
+          AT(TT), vT(null), tT(!0), null !== wT && window.matchMedia(uw).matches && requestAnimationFrame((() => {
+            wT.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }))
+        }), []),
+        dw = (0, dT.useCallback)((TT => {
+          var wT, NT, dT;
+          const yT = qT.find((wT => wT.set.scope === TT)).badges,
+            rT = null !== (wT = (0, VT.i)(yT)) && void 0 !== wT ? wT : null === (NT = yT[0]) || void 0 === NT ? void 0 : NT.key;
+          rT && (AT(rT), vT(null)), tT(!1), null === (dT = DT.current.get(TT)) || void 0 === dT || dT.scrollIntoView({
+            block: "start",
+            behavior: "smooth"
+          })
+        }), [qT]),
+        yw = (0, dT.useCallback)((() => {
+          var TT;
+          tT(!1), null === (TT = MT.current) || void 0 === TT || TT.scrollIntoView({
+            block: "start",
+            behavior: "smooth"
+          })
+        }), []),
+        rw = gT && (0, BT.jsxs)("div", {
+          ...PT.row(),
+          ref: kT,
+          className: "AchievementCabinetShowcase",
+          children: [Array.from({
+            length: xT.f
+          }, ((TT, NT) => {
+            const dT = NT < wT.showcase.length ? (0, CT.d)(wT, wT.showcase[NT]) : null,
+              yT = PT.slot(NT, null !== dT),
+              xT = {
+                ...yT.props,
+                className: rT()("AchievementCabinetShowcaseSlot", {
+                  Dragged: yT.dragged,
+                  DropTarget: yT.target,
+                  DropOver: yT.over
+                })
+              };
+            return dT ? (0, BT.jsx)("button", {
+              ...xT,
+              type: "button",
+              onClick: TT => {
+                Nw(dT.key, eT ? null : TT.currentTarget)
+              },
+              children: (0, BT.jsx)(mT.d, {
+                scope: dT.scope,
+                id: dT.id,
+                locked: !1
+              })
+            }, NT) : (0, BT.jsx)("span", {
+              ...xT
+            }, NT)
+          })), (0, BT.jsx)("span", {
+            className: "AchievementCabinetShowcaseLabel",
+            children: hT("achievements:showcaseLabel")
+          })]
+        });
+      return (0, BT.jsxs)("div", {
+        ref: XT,
+        className: rT()("AchievementCabinetView", {
+          SheetOpen: ZT && null !== ww
+        }),
+        children: [(0, BT.jsx)(IT, {
+          snapshot: wT,
+          sets: lT,
+          onPick: dw,
+          onCreatorGames: yw
+        }), (0, BT.jsxs)("div", {
+          className: "AchievementCabinetPanes",
+          children: [(0, BT.jsxs)("div", {
+            ...PT.off(),
+            ref: fT,
+            className: "AchievementCabinetShelvesColumn",
+            children: [eT && rw, (0, BT.jsxs)("div", {
+              ref: uT,
+              className: rT()("AchievementCabinetShelves", {
+                MoreBelow: ET
+              }),
+              children: [!eT && rw, qT.map((TT => {
+                let {
+                  set: dT,
+                  badges: yT,
+                  mastered: rT,
+                  retiresAtMs: xT
+                } = TT;
+                const YT = (0, CT.q)(wT, dT.scope),
+                  oT = null === xT || rT ? null : (0, KT.b)(xT, UT);
+                return (0, BT.jsxs)("section", {
+                  ref: TT => {
+                    TT ? DT.current.set(dT.scope, TT) : DT.current.delete(dT.scope)
+                  },
+                  className: "AchievementCabinetShelf",
+                  children: [(0, BT.jsxs)("div", {
+                    className: "AchievementCabinetShelfLabel",
+                    children: [rT && (0, BT.jsx)(GT.d, {
+                      name: "crown"
+                    }), (0, BT.jsx)("span", {
+                      children: (0, WT.u)(hT, dT.scope)
+                    }), YT > 0 && (0, BT.jsx)("span", {
+                      className: "AchievementCabinetShelfSecrets",
+                      children: 1 === YT ? hT("achievements:secretsEarnedOne") : hT("achievements:secretsEarnedMany", {
+                        count: YT.toLocaleString(RT.code)
+                      })
+                    }), oT && (0, BT.jsx)("span", {
+                      className: "AchievementCabinetShelfEndsIn",
+                      children: (0, WT.o)(hT, RT.code, oT)
+                    })]
+                  }), (0, BT.jsx)(zT.d, {
+                    level: 3,
+                    surface: "panel",
+                    className: "AchievementCabinetShelfItems",
+                    children: yT.map((TT => {
+                      const wT = (0, KT.e)(TT, UT);
+                      return (0, BT.jsx)(FT, {
+                        badge: TT,
+                        rarities: NT.rarities,
+                        picked: TT === ww,
+                        onPick: Nw,
+                        dragProps: PT.shelfBadge(TT),
+                        endsIn: null === wT || wT === xT ? null : (0, KT.b)(wT, UT)
+                      }, TT.key)
+                    }))
+                  })]
+                }, dT.scope)
+              })), LT.length > 0 && (0, BT.jsx)(JT, {
+                groups: LT,
+                rarities: NT.rarities,
+                picked: ww,
+                onPick: Nw,
+                dragProps: PT.shelfBadge
+              }), (0, BT.jsx)("div", {
+                ref: MT,
+                children: (0, BT.jsx)(OT.e, {
+                  snapshot: wT
+                })
+              }), (0, BT.jsx)("div", {
+                className: "AchievementCabinetSheetSpace"
+              })]
+            })]
+          }), ww && (0, BT.jsx)(sT, {
+            badge: ww,
+            snapshot: wT,
+            context: NT,
+            shownKey: (null === nT || void 0 === nT ? void 0 : nT.badgeKey) === ww.key ? nT.tierKey : null,
+            onShowTier: TT => {
+              vT({
+                badgeKey: ww.key,
+                tierKey: TT
+              })
+            },
+            onClose: () => {
+              tT(!1)
+            },
+            nowMs: UT
+          }, ww.key)]
+        })]
+      })
+    }
+  },
+  42312: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => hT,
+      i: () => VT,
+      j: () => oT
+    });
+    var dT = NT(78),
+      yT = NT(1414),
+      rT = NT(1828),
+      xT = NT(42297),
+      YT = NT(40056),
+      GT = NT(1513);
+
+    function oT(TT) {
+      const [wT, NT] = (0, dT.useState)(null), [yT, rT] = (0, dT.useState)(null);
+      return {
+        claiming: wT === TT,
+        failed: yT === TT,
+        send: wT => {
+          NT(TT), rT(null), wT().catch((wT => {
+            console.warn("Couldn't claim achievements", wT), rT(TT)
+          })).finally((() => {
+            NT((wT => wT === TT ? null : wT))
+          }))
+        }
+      }
+    }
+
+    function VT(TT) {
+      let {
+        badge: wT,
+        claims: NT,
+        className: dT,
+        failedClassName: VT
+      } = TT;
+      const {
+        t: hT,
+        selectedLanguage: mT
+      } = (0, yT.G)(), WT = oT(wT.key), BT = (0, xT.g)(wT);
+      return BT ? BT.here ? (0, GT.jsxs)(GT.Fragment, {
+        children: [(0, GT.jsx)(rT.m, {
+          className: dT,
+          disabled: WT.claiming,
+          onClick: () => {
+            WT.send((() => NT.claim(BT.keys)))
+          },
+          children: [hT("achievements:claim"), ...(0, YT.H)(hT, mT.code, BT.xp, BT.rewards)].join(" \xb7 ")
+        }), WT.failed && (0, GT.jsx)("span", {
+          className: VT,
+          children: hT("achievements:claimFailed")
+        })]
+      }) : (0, GT.jsx)(rT.m, {
+        className: dT,
+        disabled: !0,
+        children: hT("achievements:claimIn", {
+          game: (0, YT.u)(hT, wT.face.scope)
+        })
+      }) : null
+    }
+
+    function hT(TT) {
+      let {
+        snapshot: wT,
+        claims: NT,
+        className: dT,
+        failedClassName: xT
+      } = TT;
+      const {
+        t: YT,
+        selectedLanguage: VT
+      } = (0, yT.G)(), hT = oT("all"), mT = wT.claimable.length;
+      return 0 === mT ? null : (0, GT.jsxs)(GT.Fragment, {
+        children: [(0, GT.jsx)(rT.m, {
+          className: dT,
+          disabled: hT.claiming,
+          analyticsClick: {
+            id: "achievements.claim_all",
+            value: String(mT)
+          },
+          onClick: () => {
+            hT.send(NT.claimAll)
+          },
+          children: YT("achievements:claimAll", {
+            count: mT.toLocaleString(VT.code)
+          })
+        }), hT.failed && (0, GT.jsx)("span", {
+          className: xT,
+          children: YT("achievements:claimFailed")
+        })]
+      })
+    }
+  },
+  42348: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => FT,
+      i: () => WT
+    });
+    NT(42354);
+    var dT = NT(78),
+      yT = NT(1318),
+      rT = NT.n(yT),
+      xT = NT(1414),
+      YT = NT(1501),
+      GT = NT(40041),
+      oT = NT(42333),
+      VT = NT(40056),
+      hT = NT(42356),
+      mT = NT(1513);
+
+    function WT() {
+      const {
+        t: TT
+      } = (0, xT.G)();
+      return (0, mT.jsx)("span", {
+        className: "AchievementUnverifiedBadge",
+        title: TT("achievements:unverifiedHint"),
+        children: TT("achievements:unverified")
+      })
+    }
+
+    function BT(TT) {
+      let {
+        snapshot: wT
+      } = TT;
+      const {
+        t: NT,
+        selectedLanguage: dT
+      } = (0, xT.G)(), yT = dT.code, YT = (0, hT.h)(wT);
+      return (0, mT.jsxs)("div", {
+        className: "AchievementCreatorGames",
+        children: [(0, mT.jsx)("p", {
+          className: "AchievementCreatorGamesNotice",
+          children: 0 === YT.length ? NT("achievements:creatorGamesEmpty") : NT("achievements:creatorGamesNotice")
+        }), YT.map((TT => (0, mT.jsxs)("section", {
+          className: rT()("AchievementCreatorGame", {
+            Current: TT.current
+          }),
+          children: [(0, mT.jsxs)("div", {
+            className: "AchievementCreatorGameHeading",
+            children: [(0, mT.jsx)("span", {
+              className: "AchievementCreatorGameName",
+              children: TT.name
+            }), (0, mT.jsx)(WT, {}), (0, mT.jsx)("span", {
+              className: "AchievementCreatorGameCount",
+              children: null === TT.total ? NT("achievements:creatorUnlockedCount", {
+                count: TT.unlocked.toLocaleString(yT)
+              }) : NT("achievements:unlockedCount", {
+                unlocked: TT.unlocked.toLocaleString(yT),
+                total: TT.total.toLocaleString(yT)
+              })
+            })]
+          }), TT.achievements.map((TT => (0, mT.jsx)(RT, {
+            view: TT
+          }, TT.key)))]
+        }, TT.scope)))]
+      })
+    }
+    const FT = (0, dT.memo)((function(TT) {
+      let {
+        snapshot: wT
+      } = TT;
+      const {
+        t: NT
+      } = (0, xT.G)();
+      return 0 === (0, hT.h)(wT).length ? null : (0, mT.jsxs)("section", {
+        className: "AchievementCreatorGamesSection",
+        children: [(0, mT.jsx)("h3", {
+          className: "AchievementCreatorGamesSectionTitle",
+          children: NT("achievements:creatorGames")
+        }), (0, mT.jsx)(BT, {
+          snapshot: wT
+        })]
+      })
+    }));
+
+    function RT(TT) {
+      let {
+        view: wT
+      } = TT;
+      const {
+        t: NT,
+        selectedLanguage: dT
+      } = (0, xT.G)(), yT = null === wT.unlockedAt;
+      return (0, mT.jsxs)(YT.d, {
+        level: 2,
+        surface: yT ? "panel" : "card",
+        className: rT()("AchievementRow", {
+          Locked: yT
+        }),
+        children: [(0, mT.jsx)(GT.d, {
+          className: "AchievementRowIcon",
+          scope: wT.scope,
+          id: wT.id,
+          locked: yT
+        }), (0, mT.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, mT.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: wT.title
+          }), (0, mT.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: wT.description
+          }), (0, mT.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [wT.progress && (0, mT.jsx)(oT.e, {
+              value: wT.progress.value,
+              target: wT.progress.target
+            }), null !== wT.unlockedAt && (0, mT.jsx)("span", {
+              children: NT("achievements:unlockedOn", {
+                date: (0, VT.c)(dT.code, wT.unlockedAt)
+              })
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  42358: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => VT
+    });
+    var dT = NT(1318),
+      yT = NT.n(dT),
+      rT = NT(40076),
+      xT = NT(1414),
+      YT = NT(1763),
+      GT = NT(40056),
+      oT = NT(1513);
+
+    function VT(TT) {
+      let {
+        level: wT,
+        totalXp: NT,
+        wide: dT = !1
+      } = TT;
+      const {
+        t: VT,
+        selectedLanguage: hT
+      } = (0, xT.G)();
+      if (!rT.b) return null;
+      const mT = hT.code,
+        WT = (0, GT.P)(VT, mT, wT);
+      let BT;
+      return dT ? BT = WT : void 0 !== NT && (BT = VT("achievements:xp", {
+        xp: NT.toLocaleString(mT)
+      })), (0, oT.jsxs)("div", {
+        className: yT()("AchievementLevelChip", {
+          Wide: dT
+        }),
+        title: WT,
+        children: [(0, oT.jsxs)("span", {
+          className: "AchievementLevelChipBadge",
+          style: {
+            color: (0, rT.d)(wT.level)
+          },
+          children: [(0, oT.jsx)(YT.d, {
+            name: "trophy"
+          }), VT("achievements:accountLevel", {
+            level: wT.level.toLocaleString(mT)
+          })]
+        }), (dT || void 0 !== BT) && (0, oT.jsxs)("span", {
+          className: "AchievementLevelChipBody",
+          children: [dT && (0, oT.jsx)("span", {
+            className: "AchievementLevelChipBar",
+            children: (0, oT.jsx)("span", {
+              className: "AchievementLevelChipFill",
+              style: {
+                width: 100 * wT.xpIntoLevel / wT.xpForNextLevel + "%"
+              }
+            })
+          }), void 0 !== BT && (0, oT.jsx)("span", {
+            className: "AchievementLevelChipText",
+            children: BT
+          })]
+        })]
+      })
+    }
+  },
+  42368: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => GT
+    });
+    const dT = 64;
+    var yT = NT(1876),
+      rT = NT(1345),
+      xT = NT(4994),
+      YT = NT(40071);
+    async function GT(TT) {
+      const wT = await rT.userContextManager.getCurrentUserContext(),
+        NT = [];
+      try {
+        for (let rT = 0; rT < TT.length; rT += dT) {
+          const YT = {
+              achKeys: TT.slice(rT, rT + dT)
+            },
+            GT = await yT.e.makeSocialApiRequest("/social/claim-achievements", wT, YT, {
+              retries: 0
+            });
+          if (NT.push(...GT.achClaimed), GT.achPass) {
+            const {
+              achPassSeasonId: TT,
+              achPassXp: NT,
+              achPassGainedXp: dT
+            } = GT.achPass;
+            xT.b.noteClaimedXp(wT, TT, NT, dT)
+          }
+        }
+      } finally {
+        (0, YT.e)()
+      }
+      return NT
+    }
+  },
+  42329: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => hT,
+      g: () => VT
+    });
+    var dT = NT(78),
+      yT = NT(1876),
+      rT = NT(1345),
+      xT = NT(40071);
+    let YT = 0;
+    const GT = new Set;
+
+    function oT(TT) {
+      YT = TT;
+      for (const wT of GT) wT()
+    }
+
+    function VT() {
+      const [TT, wT] = (0, dT.useState)(YT > 0);
+      return (0, dT.useEffect)((() => {
+        const TT = () => {
+          wT(YT > 0)
+        };
+        return TT(), GT.add(TT), () => {
+          GT.delete(TT)
+        }
+      }), []), TT
+    }
+    async function hT(TT) {
+      oT(YT + 1);
+      try {
+        const wT = {
+            achKeys: [...TT]
+          },
+          NT = await yT.e.makeSocialApiRequest("/social/set-achievement-showcase", await rT.userContextManager.getCurrentUserContext(), wT, {
+            retries: 0
+          });
+        return (0, xT.e)(), NT.achShowcase
+      } finally {
+        oT(YT - 1)
+      }
+    }
+  },
+  42356: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => xT,
+      h: () => rT
+    });
+    var dT = NT(4253);
+
+    function yT(TT, wT) {
+      let NT = 0;
+      for (const rT in TT.unlocks) {
+        var yT;
+        (null === (yT = (0, dT.l)(rT)) || void 0 === yT ? void 0 : yT.scope) === wT && NT++
+      }
+      return NT
+    }
+
+    function rT(TT) {
+      const {
+        creatorSet: wT
+      } = TT, NT = [];
+      if (wT) {
+        const {
+          scope: rT,
+          name: xT
+        } = wT.game, YT = wT.achievements.map((wT => {
+          const NT = (0, dT.f)(rT, wT.id),
+            yT = Object.hasOwn(TT.unlocks, NT) ? TT.unlocks[NT] : null,
+            xT = Object.hasOwn(TT.counters, NT) ? TT.counters[NT] : 0;
+          return {
+            key: NT,
+            scope: rT,
+            id: wT.id,
+            title: wT.title,
+            description: wT.description,
+            unlockedAt: yT,
+            progress: null === yT && void 0 !== wT.target ? {
+              value: Math.min(xT, wT.target),
+              target: wT.target
+            } : null
+          }
+        }));
+        NT.push({
+          scope: rT,
+          name: xT,
+          current: !0,
+          unlocked: yT(TT, rT),
+          total: YT.length,
+          achievements: [...YT.filter((TT => null !== TT.unlockedAt)), ...YT.filter((TT => null === TT.unlockedAt))]
         })
       }
-      static create() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          Ex = fE.resolve(xx.extensions || [], new Map),
-          Hx = xx.doc instanceof jx ? xx.doc : jx.of((xx.doc || "").split(Ex.staticFacet(gE.lineSeparator) || Dx)),
-          Kx = xx.selection ? xx.selection instanceof Mx ? xx.selection : Mx.single(xx.selection.anchor, xx.selection.head) : Mx.single(0);
-        return Jx(Kx, Hx.length), Ex.staticFacet(hE) || (Kx = Kx.asSingle()), new gE(Ex, Hx, Kx, Ex.dynamicSlots.map((() => null)), ((xx, Ex) => Ex.create(xx)), null)
-      }
-      get tabSize() {
-        return this.facet(gE.tabSize)
-      }
-      get lineBreak() {
-        return this.facet(gE.lineSeparator) || "\n"
-      }
-      get readOnly() {
-        return this.facet(SE)
-      }
-      phrase(xx) {
-        for (var Ex = arguments.length, Hx = new Array(Ex > 1 ? Ex - 1 : 0), Kx = 1; Kx < Ex; Kx++) Hx[Kx - 1] = arguments[Kx];
-        for (let rx of this.facet(gE.phrases))
-          if (Object.prototype.hasOwnProperty.call(rx, xx)) {
-            xx = rx[xx];
-            break
-          } return Hx.length && (xx = xx.replace(/\$(\$|\d*)/g, ((xx, Ex) => {
-          if ("$" == Ex) return "$";
-          let Kx = +(Ex || 1);
-          return !Kx || Kx > Hx.length ? xx : Hx[Kx - 1]
-        }))), xx
-      }
-      languageDataAt(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Kx = [];
-        for (let rx of this.facet(pE))
-          for (let vx of rx(this, Ex, Hx)) Object.prototype.hasOwnProperty.call(vx, xx) && Kx.push(vx[xx]);
-        return Kx
-      }
-      charCategorizer(xx) {
-        let Ex = this.languageDataAt("wordChars", xx);
-        return qE(Ex.length ? Ex[0] : "")
-      }
-      wordAt(xx) {
-        let {
-          text: Ex,
-          from: Hx,
-          length: Kx
-        } = this.doc.lineAt(xx), rx = this.charCategorizer(xx), vx = xx - Hx, Bx = xx - Hx;
-        for (; vx > 0;) {
-          let xx = bx(Ex, vx, !1);
-          if (rx(Ex.slice(xx, vx)) != DE.Word) break;
-          vx = xx
-        }
-        for (; Bx < Kx;) {
-          let xx = bx(Ex, Bx);
-          if (rx(Ex.slice(Bx, xx)) != DE.Word) break;
-          Bx = xx
-        }
-        return vx == Bx ? null : Mx.range(vx + Hx, Bx + Hx)
-      }
+      for (const dT of TT.creatorGames) dT.scope !== (null === wT || void 0 === wT ? void 0 : wT.game.scope) && NT.push({
+        scope: dT.scope,
+        name: dT.name,
+        current: !1,
+        unlocked: yT(TT, dT.scope),
+        total: null,
+        achievements: []
+      });
+      return NT
     }
 
-    function VE(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Kx = {};
-      for (let rx of xx)
-        for (let xx of Object.keys(rx)) {
-          let Ex = rx[xx],
-            vx = Kx[xx];
-          if (void 0 === vx) Kx[xx] = Ex;
-          else if (vx === Ex || void 0 === Ex);
-          else {
-            if (!Object.hasOwnProperty.call(Hx, xx)) throw new Error("Config merge conflict for field " + xx);
-            Kx[xx] = Hx[xx](vx, Ex)
-          }
-        }
-      for (let rx in Ex) void 0 === Kx[rx] && (Kx[rx] = Ex[rx]);
-      return Kx
+    function xT(TT, wT) {
+      const NT = (0, dT.l)(wT);
+      if (!NT || !(0, dT.h)(NT.scope)) return null;
+      const [yT] = rT(TT), xT = null !== yT && void 0 !== yT && yT.current && yT.scope === NT.scope ? yT.achievements.find((TT => TT.key === wT)) : void 0;
+      return xT ? {
+        ...xT,
+        gameName: yT.name
+      } : null
     }
-    gE.allowMultipleSelections = hE, gE.tabSize = mx.define({
-      combine: xx => xx.length ? xx[0] : 4
-    }), gE.lineSeparator = PE, gE.readOnly = SE, gE.phrases = mx.define({
-      compare(xx, Ex) {
-        let Hx = Object.keys(xx),
-          Kx = Object.keys(Ex);
-        return Hx.length == Kx.length && Hx.every((Hx => xx[Hx] == Ex[Hx]))
-      }
-    }), gE.languageData = pE, gE.changeFilter = ZE, gE.transactionFilter = jE, gE.transactionExtender = YE, BE.reconfigure = aE.define();
-    class IE {
-      eq(xx) {
-        return this == xx
-      }
-      range(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx;
-        return yE.create(xx, Ex, this)
-      }
-    }
+  },
+  42321: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => VT,
+      g: () => GT
+    });
+    var dT = NT(78),
+      yT = NT(1876),
+      rT = NT(1337);
+    const xT = 6e4;
+    let YT = null;
 
-    function lE(xx, Ex) {
-      return xx == Ex || xx.constructor == Ex.constructor && xx.eq(Ex)
+    function GT() {
+      const {
+        userContext: TT,
+        isUserContextUpdating: wT
+      } = (0, rT.b)(), [NT, GT] = (0, dT.useState)(null);
+      return (0, dT.useEffect)((() => {
+        if (wT) return;
+        let NT = !0;
+        return GT(null),
+          function(TT, wT) {
+            var NT;
+            if ((null === (NT = YT) || void 0 === NT ? void 0 : NT.userContext) === TT && wT - YT.requestedAtMs < xT) return YT.response;
+            const dT = yT.e.makeSocialApiRequest("/social/get-friends-achievements", TT, {}),
+              rT = {
+                userContext: TT,
+                response: dT,
+                requestedAtMs: wT
+              };
+            return YT = rT, dT.catch((() => {
+              YT === rT && (YT = null)
+            })), dT
+          }(TT, Date.now()).then((TT => {
+            NT && null !== TT.achHeld && GT(TT)
+          })).catch((TT => {
+            console.error("Failed to load friends' achievements", TT)
+          })), () => {
+            NT = !1
+          }
+      }), [wT, TT]), NT
     }
-    IE.prototype.startSide = IE.prototype.endSide = 0, IE.prototype.point = !1, IE.prototype.mapMode = Fx.TrackDel;
-    class yE {
-      constructor(xx, Ex, Hx) {
-        this.from = xx, this.to = Ex, this.value = Hx
-      }
-      static create(xx, Ex, Hx) {
-        return new yE(xx, Ex, Hx)
-      }
-    }
+    let oT = null;
 
-    function UE(xx, Ex) {
-      return xx.from - Ex.from || xx.value.startSide - Ex.value.startSide
+    function VT(TT, wT) {
+      if (oT) return oT(wT);
+      const NT = {
+        achKey: wT
+      };
+      return yT.e.makeSocialApiRequest("/social/get-achievement-friends", TT, NT).then((TT => TT.achFriends))
     }
-    class kE {
-      constructor(xx, Ex, Hx, Kx) {
-        this.from = xx, this.to = Ex, this.value = Hx, this.pHx = Kx
-      }
-      get length() {
-        return this.to[this.to.length - 1]
-      }
-      findIndex(xx, Ex, Hx) {
-        let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          rx = Hx ? this.to : this.from;
-        for (let vx = Kx, Bx = rx.length;;) {
-          if (vx == Bx) return vx;
-          let Kx = vx + Bx >> 1,
-            ox = rx[Kx] - xx || (Hx ? this.value[Kx].endSide : this.value[Kx].startSide) - Ex;
-          if (Kx == vx) return ox >= 0 ? vx : Bx;
-          ox >= 0 ? Bx = Kx : vx = Kx + 1
-        }
-      }
-      between(xx, Ex, Hx, Kx) {
-        for (let rx = this.findIndex(Ex, -1e9, !0), vx = this.findIndex(Hx, 1e9, !1, rx); rx < vx; rx++)
-          if (!1 === Kx(this.from[rx] + xx, this.to[rx] + xx, this.value[rx])) return !1
-      }
-      map(xx, Ex) {
-        let Hx = [],
-          Kx = [],
-          rx = [],
-          vx = -1,
-          Bx = -1;
-        for (let ox = 0; ox < this.value.length; ox++) {
-          let fx, cx, Tx = this.value[ox],
-            px = this.from[ox] + xx,
-            hx = this.to[ox] + xx;
-          if (px == hx) {
-            let xx = Ex.mapPos(px, Tx.startSide, Tx.mapMode);
-            if (null == xx) continue;
-            if (fx = cx = xx, Tx.startSide != Tx.endSide && (cx = Ex.mapPos(px, Tx.endSide), cx < fx)) continue
-          } else if (fx = Ex.mapPos(px, Tx.startSide), cx = Ex.mapPos(hx, Tx.endSide), fx > cx || fx == cx && Tx.startSide > 0 && Tx.endSide <= 0) continue;
-          (cx - fx || Tx.endSide - Tx.startSide) < 0 || (vx < 0 && (vx = fx), Tx.point && (Bx = Math.max(Bx, cx - fx)), Hx.push(Tx), Kx.push(fx - vx), rx.push(cx - vx))
-        }
-        return {
-          mapped: Hx.length ? new kE(Kx, rx, Hx, Bx) : null,
-          pos: vx
-        }
-      }
-    }
-    class ME {
-      constructor(xx, Ex, Hx, Kx) {
-        this.chunkPos = xx, this.chunk = Ex, this.nextLayer = Hx, this.pHx = Kx
-      }
-      static create(xx, Ex, Hx, Kx) {
-        return new ME(xx, Ex, Hx, Kx)
-      }
-      get length() {
-        let xx = this.chunk.length - 1;
-        return xx < 0 ? 0 : Math.max(this.chunkEnd(xx), this.nextLayer.length)
-      }
-      get size() {
-        if (this.kp) return 0;
-        let xx = this.nextLayer.size;
-        for (let Ex of this.chunk) xx += Ex.value.length;
-        return xx
-      }
-      chunkEnd(xx) {
-        return this.chunkPos[xx] + this.chunk[xx].length
-      }
-      update(xx) {
-        let {
-          add: Ex = [],
-          sort: Hx = !1,
-          filterFrom: Kx = 0,
-          filterTo: rx = this.length
-        } = xx, vx = xx.filter;
-        if (0 == Ex.length && !vx) return this;
-        if (Hx && (Ex = Ex.slice().sort(UE)), this.kp) return Ex.length ? ME.of(Ex) : this;
-        let Bx = new mE(this, null, -1).goto(0),
-          ox = 0,
-          fx = [],
-          cx = new JE;
-        for (; Bx.value || ox < Ex.length;)
-          if (ox < Ex.length && (Bx.from - Ex[ox].from || Bx.startSide - Ex[ox].value.startSide) >= 0) {
-            let xx = Ex[ox++];
-            cx.addInner(xx.from, xx.to, xx.value) || fx.push(xx)
-          } else 1 == Bx.rangeIndex && Bx.chunkIndex < this.chunk.length && (ox == Ex.length || this.chunkEnd(Bx.chunkIndex) < Ex[ox].from) && (!vx || Kx > this.chunkEnd(Bx.chunkIndex) || rx < this.chunkPos[Bx.chunkIndex]) && cx.addChunk(this.chunkPos[Bx.chunkIndex], this.chunk[Bx.chunkIndex]) ? Bx.nextChunk() : ((!vx || Kx > Bx.to || rx < Bx.from || vx(Bx.from, Bx.to, Bx.value)) && (cx.addInner(Bx.from, Bx.to, Bx.value) || fx.push(yE.create(Bx.from, Bx.to, Bx.value))), Bx.next());
-        return cx.finishInner(this.nextLayer.kp && !fx.length ? ME.empty : this.nextLayer.update({
-          add: fx,
-          filter: vx,
-          filterFrom: Kx,
-          filterTo: rx
-        }))
-      }
-      map(xx) {
-        if (xx.empty || this.kp) return this;
-        let Ex = [],
-          Hx = [],
-          Kx = -1;
-        for (let vx = 0; vx < this.chunk.length; vx++) {
-          let rx = this.chunkPos[vx],
-            Bx = this.chunk[vx],
-            ox = xx.touchesRange(rx, rx + Bx.length);
-          if (!1 === ox) Kx = Math.max(Kx, Bx.pHx), Ex.push(Bx), Hx.push(xx.mapPos(rx));
-          else if (!0 === ox) {
-            let {
-              mapped: vx,
-              pos: ox
-            } = Bx.map(rx, xx);
-            vx && (Kx = Math.max(Kx, vx.pHx), Ex.push(vx), Hx.push(ox))
-          }
-        }
-        let rx = this.nextLayer.map(xx);
-        return 0 == Ex.length ? rx : new ME(Hx, Ex, rx || ME.empty, Kx)
-      }
-      between(xx, Ex, Hx) {
-        if (!this.kp) {
-          for (let Kx = 0; Kx < this.chunk.length; Kx++) {
-            let rx = this.chunkPos[Kx],
-              vx = this.chunk[Kx];
-            if (Ex >= rx && xx <= rx + vx.length && !1 === vx.between(rx, xx - rx, Ex - rx, Hx)) return
-          }
-          this.nextLayer.between(xx, Ex, Hx)
-        }
-      }
-      iter() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return LE.from([this]).goto(xx)
-      }
-      get kp() {
-        return this.nextLayer == this
-      }
-      static iter(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return LE.from(xx).goto(Ex)
-      }
-      static compare(xx, Ex, Hx, Kx) {
-        let rx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          vx = xx.filter((xx => xx.pHx > 0 || !xx.kp && xx.pHx >= rx)),
-          Bx = Ex.filter((xx => xx.pHx > 0 || !xx.kp && xx.pHx >= rx)),
-          ox = eE(vx, Bx, Hx),
-          fx = new WE(vx, ox, rx),
-          cx = new WE(Bx, ox, rx);
-        Hx.iterGaps(((xx, Ex, Hx) => iE(fx, xx, cx, Ex, Hx, Kx))), Hx.empty && 0 == Hx.length && iE(fx, 0, cx, 0, 0, Kx)
-      }
-      static eq(xx, Ex) {
-        let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Kx = arguments.length > 3 ? arguments[3] : void 0;
-        null == Kx && (Kx = 999999999);
-        let rx = xx.filter((xx => !xx.kp && Ex.indexOf(xx) < 0)),
-          vx = Ex.filter((Ex => !Ex.kp && xx.indexOf(Ex) < 0));
-        if (rx.length != vx.length) return !1;
-        if (!rx.length) return !0;
-        let Bx = eE(rx, vx),
-          ox = new WE(rx, Bx, 0).goto(Hx),
-          fx = new WE(vx, Bx, 0).goto(Hx);
-        for (;;) {
-          if (ox.to != fx.to || !zE(ox.active, fx.active) || ox.point && (!fx.point || !lE(ox.point, fx.point))) return !1;
-          if (ox.to > Kx) return !0;
-          ox.next(), fx.next()
-        }
-      }
-      static spans(xx, Ex, Hx, Kx) {
-        let rx = new WE(xx, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Ex),
-          vx = Ex,
-          Bx = rx.openStart;
-        for (;;) {
-          let xx = Math.min(rx.to, Hx);
-          if (rx.point) {
-            let Hx = rx.activeForPoint(rx.to),
-              ox = rx.pointFrom < Ex ? Hx.length + 1 : rx.point.startSide < 0 ? Hx.length : Math.min(Hx.length, Bx);
-            Kx.point(vx, xx, rx.point, Hx, ox, rx.pointRank), Bx = Math.min(rx.openEnd(xx), Hx.length)
-          } else xx > vx && (Kx.span(vx, xx, rx.active, Bx), Bx = rx.openEnd(xx));
-          if (rx.to > Hx) return Bx + (rx.point && rx.to > Hx ? 1 : 0);
-          vx = rx.to, rx.next()
-        }
-      }
-      static of (xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Hx = new JE;
-        for (let Kx of xx instanceof yE ? [xx] : Ex ? function(xx) {
-            if (xx.length > 1)
-              for (let Ex = xx[0], Hx = 1; Hx < xx.length; Hx++) {
-                let Kx = xx[Hx];
-                if (UE(Ex, Kx) > 0) return xx.slice().sort(UE);
-                Ex = Kx
-              }
-            return xx
-          }(xx) : xx) Hx.add(Kx.from, Kx.to, Kx.value);
-        return Hx.finish()
-      }
-      static join(xx) {
-        if (!xx.length) return ME.empty;
-        let Ex = xx[xx.length - 1];
-        for (let Hx = xx.length - 2; Hx >= 0; Hx--)
-          for (let Kx = xx[Hx]; Kx != ME.empty; Kx = Kx.nextLayer) Ex = new ME(Kx.chunkPos, Kx.chunk, Ex, Math.max(Kx.pHx, Ex.pHx));
-        return Ex
-      }
-    }
-    ME.empty = new ME([], [], null, -1), ME.empty.nextLayer = ME.empty;
-    class JE {
-      finishChunk(xx) {
-        this.chunks.push(new kE(this.from, this.to, this.value, this.pHx)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.pHx), this.pHx = -1, xx && (this.from = [], this.to = [], this.value = [])
-      }
-      constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.pHx = -1, this.setMaxPoint = -1, this.nextLayer = null
-      }
-      add(xx, Ex, Hx) {
-        this.addInner(xx, Ex, Hx) || (this.nextLayer || (this.nextLayer = new JE)).add(xx, Ex, Hx)
-      }
-      addInner(xx, Ex, Hx) {
-        let Kx = xx - this.lastTo || Hx.startSide - this.last.endSide;
-        if (Kx <= 0 && (xx - this.lastFrom || Hx.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(Kx < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = xx), this.from.push(xx - this.chunkStart), this.to.push(Ex - this.chunkStart), this.last = Hx, this.lastFrom = xx, this.lastTo = Ex, this.value.push(Hx), Hx.point && (this.pHx = Math.max(this.pHx, Ex - xx)), !0)
-      }
-      addChunk(xx, Ex) {
-        if ((xx - this.lastTo || Ex.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Ex.pHx), this.chunks.push(Ex), this.chunkPos.push(xx);
-        let Hx = Ex.value.length - 1;
-        return this.last = Ex.value[Hx], this.lastFrom = Ex.from[Hx] + xx, this.lastTo = Ex.to[Hx] + xx, !0
-      }
-      finish() {
-        return this.finishInner(ME.empty)
-      }
-      finishInner(xx) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return xx;
-        let Ex = ME.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(xx) : xx, this.setMaxPoint);
-        return this.from = null, Ex
-      }
-    }
+  },
+  42364: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => oT,
+      f: () => VT,
+      h: () => hT
+    });
+    var dT = NT(78),
+      yT = NT(40043),
+      rT = NT(42263),
+      xT = NT(42368),
+      YT = NT(42329),
+      GT = NT(42303);
+    const oT = {
+        saveShowcase: YT.c,
+        claim: xT.b
+      },
+      VT = {
+        achAll: !0
+      };
 
-    function eE(xx, Ex, Hx) {
-      let Kx = new Map;
-      for (let vx of xx)
-        for (let xx = 0; xx < vx.chunk.length; xx++) vx.chunk[xx].pHx <= 0 && Kx.set(vx.chunk[xx], vx.chunkPos[xx]);
-      let rx = new Set;
-      for (let vx of Ex)
-        for (let xx = 0; xx < vx.chunk.length; xx++) {
-          let Ex = Kx.get(vx.chunk[xx]);
-          null == Ex || (Hx ? Hx.mapPos(Ex) : Ex) != vx.chunkPos[xx] || (null === Hx || void 0 === Hx ? void 0 : Hx.touchesRange(Ex, Ex + vx.chunk[xx].length)) || rx.add(vx.chunk[xx])
-        }
-      return rx
-    }
-    class mE {
-      constructor(xx, Ex, Hx) {
-        let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = xx, this.skip = Ex, this.hHx = Hx, this.rank = Kx
-      }
-      get startSide() {
-        return this.value ? this.value.startSide : 0
-      }
-      get endSide() {
-        return this.value ? this.value.endSide : 0
-      }
-      goto(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(xx, Ex, !1), this
-      }
-      gotoInner(xx, Ex, Hx) {
-        for (; this.chunkIndex < this.layer.chunk.length;) {
-          let Ex = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(Ex) || this.layer.chunkEnd(this.chunkIndex) < xx || Ex.pHx < this.hHx)) break;
-          this.chunkIndex++, Hx = !1
-        }
-        if (this.chunkIndex < this.layer.chunk.length) {
-          let Kx = this.layer.chunk[this.chunkIndex].findIndex(xx - this.layer.chunkPos[this.chunkIndex], Ex, !0);
-          (!Hx || this.rangeIndex < Kx) && this.setRangeIndex(Kx)
-        }
-        this.next()
-      }
-      forward(xx, Ex) {
-        (this.to - xx || this.endSide - Ex) < 0 && this.gotoInner(xx, Ex, !0)
-      }
-      next() {
-        for (;;) {
-          if (this.chunkIndex == this.layer.chunk.length) {
-            this.from = this.to = 1e9, this.value = null;
-            break
-          } {
-            let xx = this.layer.chunkPos[this.chunkIndex],
-              Ex = this.layer.chunk[this.chunkIndex],
-              Hx = xx + Ex.from[this.rangeIndex];
-            if (this.from = Hx, this.to = xx + Ex.to[this.rangeIndex], this.value = Ex.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.hHx < 0 || this.value.point && this.to - this.from >= this.hHx) break
-          }
-        }
-      }
-      setRangeIndex(xx) {
-        if (xx == this.layer.chunk[this.chunkIndex].value.length) {
-          if (this.chunkIndex++, this.skip)
-            for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
-          this.rangeIndex = 0
-        } else this.rangeIndex = xx
-      }
-      nextChunk() {
-        this.chunkIndex++, this.rangeIndex = 0, this.next()
-      }
-      compare(xx) {
-        return this.from - xx.from || this.startSide - xx.startSide || this.rank - xx.rank || this.to - xx.to || this.endSide - xx.endSide
-      }
-    }
-    class LE {
-      constructor(xx) {
-        this.heap = xx
-      }
-      static from(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Kx = [];
-        for (let rx = 0; rx < xx.length; rx++)
-          for (let vx = xx[rx]; !vx.kp; vx = vx.nextLayer) vx.pHx >= Hx && Kx.push(new mE(vx, Ex, Hx, rx));
-        return 1 == Kx.length ? Kx[0] : new LE(Kx)
-      }
-      get startSide() {
-        return this.value ? this.value.startSide : 0
-      }
-      goto(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let Hx of this.heap) Hx.goto(xx, Ex);
-        for (let Hx = this.heap.length >> 1; Hx >= 0; Hx--) OE(this.heap, Hx);
-        return this.next(), this
-      }
-      forward(xx, Ex) {
-        for (let Hx of this.heap) Hx.forward(xx, Ex);
-        for (let Hx = this.heap.length >> 1; Hx >= 0; Hx--) OE(this.heap, Hx);
-        (this.to - xx || this.value.endSide - Ex) < 0 && this.next()
-      }
-      next() {
-        if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
+    function hT(TT, wT) {
+      const [NT, xT] = (0, dT.useState)(null), YT = (0, dT.useRef)(TT);
+      (0, dT.useEffect)((() => {
+        YT.current = TT
+      }), [TT]);
+      const oT = (0, dT.useMemo)((() => {
+        var wT;
+        if (null === TT || void 0 === TT || !TT.achView || !TT.achAll) return null;
+        const dT = (null === NT || void 0 === NT ? void 0 : NT.over) === TT ? NT : null,
+          xT = null === (wT = TT.achOwnClaimable) || void 0 === wT ? void 0 : wT.filter((TT => !(null !== dT && void 0 !== dT && dT.claimed.includes(TT))));
+        let YT;
+        if (xT && TT.achOwnAll) YT = function(TT, wT, NT) {
+          var dT;
+          const yT = {
+            ...wT.achClaims
+          };
+          for (const rT of Object.keys(wT.achUnlocks)) Object.hasOwn(yT, rT) || NT.includes(rT) || (yT[rT] = 0);
+          return (0, rT.c)({
+            hasRecord: (null !== (dT = TT.achView.achXp) && void 0 !== dT ? dT : 0) > 0 || Object.keys(wT.achUnlocks).length > 0,
+            releasedScopes: TT.achReleasedScopes,
+            scopes: [],
+            rewardScopes: [],
+            unlocks: wT.achUnlocks,
+            claims: yT,
+            counters: wT.achCounters,
+            showcase: TT.achView.achShowcase,
+            creatorGames: [],
+            creatorSet: null,
+            companions: {}
+          })
+        }(TT, TT.achOwnAll, xT);
         else {
-          let xx = this.heap[0];
-          this.from = xx.from, this.to = xx.to, this.value = xx.value, this.rank = xx.rank, xx.value && xx.next(), OE(this.heap, 0)
+          const wT = (0, GT.b)(TT.achView, TT.achAll, TT.achReleasedScopes);
+          YT = xT ? function(TT, wT) {
+            const NT = {
+              ...TT.claims
+            };
+            for (const yT of wT) delete NT[yT];
+            const dT = wT.filter((TT => yT.f.isClaimableIn(TT, [])));
+            return {
+              ...TT,
+              hasRecord: TT.xp > 0 || Object.keys(TT.unlocks).length > 0,
+              claims: NT,
+              unclaimed: wT,
+              claimable: dT
+            }
+          }(wT, xT) : wT
         }
-      }
-    }
-
-    function OE(xx, Ex) {
-      for (let Hx = xx[Ex];;) {
-        let Kx = 1 + (Ex << 1);
-        if (Kx >= xx.length) break;
-        let rx = xx[Kx];
-        if (Kx + 1 < xx.length && rx.compare(xx[Kx + 1]) >= 0 && (rx = xx[Kx + 1], Kx++), Hx.compare(rx) < 0) break;
-        xx[Kx] = Hx, xx[Ex] = rx, Ex = Kx
-      }
-    }
-    class WE {
-      constructor(xx, Ex, Hx) {
-        this.hHx = Hx, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = LE.from(xx, Ex, Hx)
-      }
-      goto(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(xx, Ex), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = xx, this.endSide = Ex, this.openStart = -1, this.next(), this
-      }
-      forward(xx, Ex) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - xx || this.active[this.minActive].endSide - Ex) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(xx, Ex)
-      }
-      removeActive(xx) {
-        NE(this.active, xx), NE(this.activeTo, xx), NE(this.activeRank, xx), this.minActive = sE(this.active, this.activeTo)
-      }
-      addActive(xx) {
-        let Ex = 0,
-          {
-            value: Hx,
-            to: Kx,
-            rank: rx
-          } = this.cursor;
-        for (; Ex < this.activeRank.length && (rx - this.activeRank[Ex] || Kx - this.activeTo[Ex]) > 0;) Ex++;
-        CE(this.active, Ex, Hx), CE(this.activeTo, Ex, Kx), CE(this.activeRank, Ex, rx), xx && CE(xx, Ex, this.cursor.from), this.minActive = sE(this.active, this.activeTo)
-      }
-      next() {
-        let xx = this.to,
-          Ex = this.point;
-        this.point = null;
-        let Hx = this.openStart < 0 ? [] : null;
-        for (;;) {
-          let Kx = this.minActive;
-          if (Kx > -1 && (this.activeTo[Kx] - this.cursor.from || this.active[Kx].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[Kx] > xx) {
-              this.to = this.activeTo[Kx], this.endSide = this.active[Kx].endSide;
-              break
-            }
-            this.removeActive(Kx), Hx && NE(Hx, Kx)
-          } else {
-            if (!this.cursor.value) {
-              this.to = this.endSide = 1e9;
-              break
-            }
-            if (this.cursor.from > xx) {
-              this.to = this.cursor.from, this.endSide = this.cursor.startSide;
-              break
-            } {
-              let xx = this.cursor.value;
-              if (xx.point) {
-                if (!(Ex && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = xx, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = xx.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
-                  break
-                }
-                this.cursor.next()
-              } else this.addActive(Hx), this.cursor.next()
-            }
+        return null !== dT && void 0 !== dT && dT.showcase ? {
+          ...YT,
+          showcase: dT.showcase
+        } : YT
+      }), [TT, NT]);
+      if (!wT) return {
+        snapshot: oT,
+        saveShowcase: null,
+        claims: null
+      };
+      const VT = TT => {
+          const wT = YT.current;
+          wT && xT((NT => TT((null === NT || void 0 === NT ? void 0 : NT.over) === wT ? NT : {
+            over: wT,
+            showcase: null,
+            claimed: []
+          })))
+        },
+        hT = async TT => {
+          if (TT.length > 0) {
+            const NT = await wT.claim(TT);
+            VT((TT => ({
+              ...TT,
+              claimed: [...TT.claimed, ...NT]
+            })))
+          }
+        };
+      return {
+        snapshot: oT,
+        saveShowcase: async TT => {
+          const NT = await wT.saveShowcase(TT);
+          VT((TT => ({
+            ...TT,
+            showcase: NT
+          })))
+        },
+        claims: {
+          claim: hT,
+          claimAll: () => {
+            var TT;
+            return hT(null !== (TT = null === oT || void 0 === oT ? void 0 : oT.claimable) && void 0 !== TT ? TT : [])
           }
         }
-        if (Hx) {
-          this.openStart = 0;
-          for (let Ex = Hx.length - 1; Ex >= 0 && Hx[Ex] < xx; Ex--) this.openStart++
-        }
       }
-      activeForPoint(xx) {
-        if (!this.active.length) return this.active;
-        let Ex = [];
-        for (let Hx = this.active.length - 1; Hx >= 0 && !(this.activeRank[Hx] < this.pointRank); Hx--)(this.activeTo[Hx] > xx || this.activeTo[Hx] == xx && this.active[Hx].endSide >= this.point.endSide) && Ex.push(this.active[Hx]);
-        return Ex.reverse()
-      }
-      openEnd(xx) {
-        let Ex = 0;
-        for (let Hx = this.activeTo.length - 1; Hx >= 0 && this.activeTo[Hx] > xx; Hx--) Ex++;
-        return Ex
-      }
-    }
-
-    function iE(xx, Ex, Hx, Kx, rx, vx) {
-      xx.goto(Ex), Hx.goto(Kx);
-      let Bx = Kx + rx,
-        ox = Kx,
-        fx = Kx - Ex,
-        cx = !!vx.boundChange;
-      for (let Tx = !1;;) {
-        let Ex = xx.to + fx - Hx.to,
-          Kx = Ex || xx.endSide - Hx.endSide,
-          rx = Kx < 0 ? xx.to + fx : Hx.to,
-          px = Math.min(rx, Bx);
-        if (xx.point || Hx.point ? (xx.point && Hx.point && lE(xx.point, Hx.point) && zE(xx.activeForPoint(xx.to), Hx.activeForPoint(Hx.to)) || vx.comparePoint(ox, px, xx.point, Hx.point), Tx = !1) : (Tx && vx.boundChange(ox), px > ox && !zE(xx.active, Hx.active) && vx.compareRange(ox, px, xx.active, Hx.active), cx && px < Bx && (Ex || xx.openEnd(rx) != Hx.openEnd(rx)) && (Tx = !0)), rx > Bx) break;
-        ox = rx, Kx <= 0 && xx.next(), Kx >= 0 && Hx.next()
-      }
-    }
-
-    function zE(xx, Ex) {
-      if (xx.length != Ex.length) return !1;
-      for (let Hx = 0; Hx < xx.length; Hx++)
-        if (xx[Hx] != Ex[Hx] && !lE(xx[Hx], Ex[Hx])) return !1;
-      return !0
-    }
-
-    function NE(xx, Ex) {
-      for (let Hx = Ex, Kx = xx.length - 1; Hx < Kx; Hx++) xx[Hx] = xx[Hx + 1];
-      xx.pop()
-    }
-
-    function CE(xx, Ex, Hx) {
-      for (let Kx = xx.length - 1; Kx >= Ex; Kx--) xx[Kx + 1] = xx[Kx];
-      xx[Ex] = Hx
-    }
-
-    function sE(xx, Ex) {
-      let Hx = -1,
-        Kx = 1e9;
-      for (let rx = 0; rx < Ex.length; rx++)(Ex[rx] - Kx || xx[rx].endSide - xx[Hx].endSide) < 0 && (Hx = rx, Kx = Ex[rx]);
-      return Hx
-    }
-
-    function xH(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xx.length,
-        Kx = 0;
-      for (let rx = 0; rx < Hx && rx < xx.length;) 9 == xx.charCodeAt(rx) ? (Kx += Ex - Kx % Ex, rx++) : (Kx++, rx = bx(xx, rx));
-      return Kx
-    }
-
-    function EH(xx, Ex, Hx, Kx) {
-      for (let rx = 0, vx = 0;;) {
-        if (vx >= Ex) return rx;
-        if (rx == xx.length) break;
-        vx += 9 == xx.charCodeAt(rx) ? Hx - vx % Hx : 1, rx = bx(xx, rx)
-      }
-      return !0 === Kx ? -1 : xx.length
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

@@ -1,772 +1,387 @@
 export const id = 297;
 export const ids = [297];
 export const modules = {
-  40522: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Tx,
-      h: () => fx
+  40103: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => VT,
+      h: () => YT,
+      i: () => oT,
+      j: () => GT,
+      l: () => DT
     });
-    var Kx = Hx(1811),
-      rx = Hx(2460),
-      vx = Hx(2437);
-    const Bx = 1e4;
-    let ox = 0;
-
-    function fx(xx) {
-      const Ex = ++ox;
-      return new Promise((Hx => {
-        const ox = Ex => {
-            fx(), clearTimeout(cx), !1 === (null === Ex || void 0 === Ex ? void 0 : Ex.ok) && (0, Kx.reportAnalyticsClick)({
-              id: "lobby_manage.refused",
-              value: xx.type
-            }), Hx(Ex)
-          },
-          fx = rx.d.subscribe("lobbyManage", (xx => {
-            const Hx = function(xx, Ex) {
-              var Hx;
-              return null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.results.find((xx => xx.requestId === Ex))) && void 0 !== Hx ? Hx : null
-            }(xx, Ex);
-            null !== Hx && ox(Hx)
-          })),
-          cx = setTimeout((() => {
-            ox(null)
-          }), Bx);
-        vx.gameBridge.send("lobbyManage", {
-          ...xx,
-          requestId: Ex
-        })
-      }))
-    }
-    const cx = [{
-      translationKey: "lobbyManageEntry:noAnswer"
-    }];
-    class Tx {
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fx;
-        this.onChange = xx, this.sendAction = Ex, this.pending = new Map, this.statuses = new Map
+    var dT = NT(732),
+      yT = NT(2242),
+      rT = NT(7252);
+    class xT {
+      constructor(TT, wT) {
+        this.width = TT, this.capacity = wT, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(TT * wT)
       }
-      send(xx, Ex, Hx) {
-        var Kx;
-        return this.statuses.delete(Ex), this.pending.set(Ex, (null !== (Kx = this.pending.get(Ex)) && void 0 !== Kx ? Kx : 0) + 1), this.sendAction(xx).then((xx => {
-          var Kx;
-          const rx = null !== xx && void 0 !== xx ? xx : {
-              requestId: -1,
-              ok: !1,
-              message: cx
-            },
-            vx = (null !== (Kx = this.pending.get(Ex)) && void 0 !== Kx ? Kx : 1) - 1;
-          vx > 0 ? this.pending.set(Ex, vx) : this.pending.delete(Ex);
-          const Bx = !rx.ok || rx.message.length > 0 ? rx.message : null === Hx ? null : [Hx];
-          return null !== Bx && this.statuses.set(Ex, {
-            ok: rx.ok,
-            text: Bx,
-            until: Date.now() + 4e3
-          }), this.onChange(), rx
-        }))
+      push(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const NT = this.data,
+          dT = this.next * this.width;
+        for (let yT = 0; yT < this.width; yT++) NT[dT + yT] = TT[wT + yT];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
-      show(xx, Ex) {
-        this.statuses.set(xx, {
-          ...Ex,
-          until: Date.now() + 4e3
-        }), this.onChange()
-      }
-      expire(xx) {
-        for (const [Ex, Hx] of this.statuses) Hx.until <= xx && this.statuses.delete(Ex)
-      }
-      nextDeadline() {
-        let xx = null;
-        for (const Hx of this.statuses.values()) {
-          var Ex;
-          xx = Math.min(null !== (Ex = xx) && void 0 !== Ex ? Ex : 1 / 0, Hx.until)
+      rows() {
+        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const NT = [],
+          dT = (this.next - this.size + this.capacity) % this.capacity;
+        for (let yT = 0; yT < this.size; yT++) {
+          const rT = (dT + yT) % this.capacity * this.width;
+          this.data[rT + TT] >= wT && NT.push(Array.from(this.data.subarray(rT, rT + this.width)))
         }
-        return xx
+        return NT
       }
-      statusOf(xx, Ex) {
-        const Hx = this.statuses.get(xx);
-        return !Hx || Hx.until <= Ex ? null : {
-          ok: Hx.ok,
-          text: Hx.text
-        }
-      }
-      isPending(xx) {
-        return this.pending.has(xx)
+      lines() {
+        return this.rows().map((TT => TT.join(",")))
       }
     }
-  },
-  40530: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => ox,
-      i: () => px,
-      j: () => Tx,
-      m: () => cx,
-      n: () => Bx,
-      q: () => Kx,
-      u: () => vx
-    });
-    const Kx = 2;
-
-    function rx(xx, Ex, Hx) {
-      const Kx = xx.filter((xx => xx.name !== Ex)),
-        rx = Kx.filter((xx => "none" === xx.role)).sort(((xx, Ex) => Ex.at - xx.at)),
-        vx = Kx.filter((xx => "none" !== xx.role)).sort(((xx, Ex) => Hx.indexOf(xx.role) - Hx.indexOf(Ex.role) || Ex.at - xx.at));
-      return [...xx.some((xx => xx.name === Ex)) && null !== Ex ? [Ex] : [], ...[...rx, ...vx].map((xx => xx.name))]
-    }
-
-    function vx(xx, Ex) {
-      const Hx = xx.banned.map((xx => xx.name)),
-        Kx = new Set(Hx);
-      return {
-        here: rx(xx.here, Ex, xx.roles.map((xx => xx.role))),
-        away: xx.away.filter((xx => !Kx.has(xx.name))).map((xx => xx.name)),
-        banned: Hx
-      }
-    }
-
-    function Bx(xx, Ex, Hx) {
-      const Kx = new Set([...xx.here, ...xx.away, ...xx.banned]),
-        rx = vx(Ex, Hx),
-        Bx = Ex => {
-          const Hx = rx[Ex].filter((xx => !Kx.has(xx)));
-          for (const xx of Hx) Kx.add(xx);
-          return [...xx[Ex], ...Hx]
-        };
-      return {
-        here: Bx("here"),
-        away: Bx("away"),
-        banned: Bx("banned")
-      }
-    }
-
-    function ox(xx, Ex) {
-      const Hx = xx.here.find((xx => xx.name === Ex));
-      if (Hx) return {
-        section: "here",
-        player: Hx
-      };
-      const Kx = xx.banned.find((xx => xx.name === Ex));
-      if (Kx) return {
-        section: "banned",
-        bannedAt: Kx.at
-      };
-      const rx = xx.away.find((xx => xx.name === Ex));
-      return rx ? {
-        section: "away",
-        player: rx
-      } : {
-        section: "gone"
-      }
-    }
-    const fx = {
-      gamemode: !1,
-      roles: [],
-      fixedRole: null,
-      kick: !1,
-      ban: !1,
-      unban: !1
-    };
-
-    function cx(xx) {
-      const Ex = xx.can.roles.filter((Ex => "none" !== Ex || "none" !== xx.role));
-      return Ex.some((Ex => Ex !== xx.role)) ? Ex : []
-    }
-
-    function Tx(xx, Ex) {
-      if ("banned" === xx.section) return {
-        ...fx,
-        unban: !0
-      };
-      if ("gone" === xx.section) return fx;
-      const {
-        player: Hx
-      } = xx, Kx = "here" === xx.section, rx = cx(Hx), vx = Kx && Ex && null !== Hx.gamemode && Hx.can.gamemode;
-      return {
-        gamemode: vx,
-        roles: rx,
-        fixedRole: 0 !== rx.length || "none" === Hx.role && !vx ? null : Hx.role,
-        kick: Kx && Hx.can.kick,
-        ban: Hx.can.ban,
-        unban: !1
-      }
-    }
-
-    function px(xx, Ex) {
-      return xx.here.filter((xx => xx.name !== Ex && "none" === xx.role && xx.can.kick)).length
-    }
-  },
-  40794: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => px
-    });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(2105),
-      ox = Hx(1772),
-      fx = Hx(1781),
-      cx = Hx(1700),
-      Tx = Hx(1482);
-
-    function px(xx) {
-      let {
-        label: Ex,
-        icon: Hx,
-        placeholder: rx,
-        onSubmit: px
-      } = xx;
-      const hx = (0, Kx.useRef)(null),
-        [Px, Zx] = (0, Kx.useState)(""),
-        [jx, Yx] = (0, Kx.useState)("Enter"),
-        [Sx, dx] = (0, Kx.useState)(null);
-      (0, Kx.useEffect)((() => {
-        if ("Success" !== jx && "Error" !== jx) return;
-        const xx = setTimeout((() => {
-          "Success" === jx && hx.current && (hx.current.value = "", Zx("")), Yx("Enter")
-        }), "Success" === jx ? 1e3 : 4e3);
-        return () => {
-          clearTimeout(xx)
-        }
-      }), [jx]);
-      const Gx = () => {
-        const xx = Px.trim();
-        "" !== xx && "Enter" === jx && (Yx("Loading"), px(xx).then((xx => {
-          hx.current && ("error" in xx ? null === xx.error ? Yx("Enter") : (dx(xx.error), Yx("Error")) : Yx("Success"))
-        })))
-      };
-      return (0, Tx.jsxs)("div", {
-        className: "PlayerNameField",
-        onKeyDown: xx => {
-          xx.target === hx.current && "Escape" !== xx.key && xx.stopPropagation()
-        },
-        children: [(0, Tx.jsxs)("div", {
-          className: vx()("AddFriendBodyOverlay", `AddFriendBodyOverlay${jx}`),
-          children: ["Loading" === jx && (0, Tx.jsx)(fx.d, {}), "Success" === jx && (0, Tx.jsx)(cx.c, {
-            name: "check"
-          }), "Error" === jx && Sx]
-        }), (0, Tx.jsxs)("div", {
-          className: "PlayerSearch",
-          children: [(0, Tx.jsx)(Bx.b, {
-            className: "PlayerSearchInput",
-            domRef: hx,
-            maxLength: 32,
-            placeholderText: rx,
-            ariaLabel: rx,
-            stopPropagation: !1,
-            onValueChange: xx => {
-              Zx(xx)
-            },
-            onEnter: Gx
-          }), (0, Tx.jsxs)(ox.f, {
-            className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== jx || "" === Px.trim(),
-            onClick: Gx,
-            children: [(0, Tx.jsx)(cx.c, {
-              name: Hx
-            }), " ", Ex]
-          })]
-        })]
-      })
-    }
-  },
-  40783: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => px
-    });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(1391),
-      ox = Hx(1700),
-      fx = Hx(1482);
-    const cx = {
-        unlisted: "link",
-        public: "globe",
-        whitelist: "user-check",
-        private: "lock"
+    const YT = 16,
+      GT = {
+        idle: 0,
+        gh: 1,
+        uNT: 2,
+        fNT: 3,
+        mW: 4
       },
-      Tx = ["unlisted", "public", "whitelist", "private"];
+      oT = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
+      },
+      VT = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
+      },
+      hT = 12e3,
+      mT = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      WT = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      BT = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      FT = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      RT = ["nowMs", "change", "count"];
 
-    function px(xx) {
-      let {
-        visibility: Ex,
-        onPick: Hx
-      } = xx;
-      const {
-        t: rx
-      } = (0, Bx.J)(), px = (0, Kx.useRef)([]);
-      return (0, fx.jsx)("div", {
-        className: "WorldSocialTiles",
-        role: "group",
-        "aria-label": rx("worldSocial:whoCanJoin"),
-        children: Tx.map(((xx, Kx) => {
-          const Bx = xx === Ex;
-          return (0, fx.jsxs)("button", {
-            ref: xx => {
-              px.current[Kx] = xx
-            },
-            type: "button",
-            className: vx()("WorldSocialTile", {
-              WorldSocialTileSelected: Bx
-            }),
-            "aria-pressed": Bx,
-            tabIndex: Bx ? 0 : -1,
-            onKeyDown: xx => {
-              ((xx, Ex) => {
-                const Hx = "ArrowRight" === xx.key || "ArrowDown" === xx.key ? 1 : "ArrowLeft" === xx.key || "ArrowUp" === xx.key ? -1 : 0;
-                var Kx;
-                0 !== Hx && (xx.preventDefault(), null === (Kx = px.current[(Ex + Hx + Tx.length) % Tx.length]) || void 0 === Kx || Kx.focus())
-              })(xx, Kx)
-            },
-            onClick: () => {
-              Hx(xx)
-            },
-            children: [(0, fx.jsx)("span", {
-              className: "WorldSocialTileIcon",
-              children: (0, fx.jsx)(ox.c, {
-                name: cx[xx]
-              })
-            }), (0, fx.jsxs)("span", {
-              className: "WorldSocialTileText",
-              children: [(0, fx.jsx)("span", {
-                className: "WorldSocialTileTitle",
-                children: rx(`worldSocial:${xx}`)
-              }), (0, fx.jsx)("span", {
-                className: "WorldSocialTileDescription",
-                children: rx(`worldSocial:${xx}Description`)
-              })]
-            })]
-          }, xx)
-        }))
-      })
+    function ST(TT) {
+      return "js" === TT ? VT.jsClient : VT.wasmClient
     }
-  },
-  40791: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ox
-    });
-    var Kx = Hx(1391),
-      rx = Hx(4944),
-      vx = Hx(6256),
-      Bx = Hx(1482);
-
-    function ox(xx) {
-      let {
-        zp: Ex,
-        children: Hx,
-        ...ox
-      } = xx;
-      const {
-        t: fx
-      } = (0, Kx.J)();
-      return (0, Bx.jsx)("div", {
-        className: "WhitelistTickRow",
-        onClick: () => {
-          Ex.onChange(!Ex.on)
-        },
-        children: (0, Bx.jsx)(rx.e, {
-          ...ox,
-          opensProfileCard: !1,
-          children: (0, Bx.jsxs)("div", {
-            className: "WhitelistTickRowActions",
-            onClick: xx => {
-              xx.stopPropagation()
-            },
-            children: [Hx, (0, Bx.jsx)("label", {
-              className: "WhitelistTickRowTick",
-              children: (0, Bx.jsx)(vx.d, {
-                checked: Ex.on,
-                disabled: !1,
-                ariaLabel: fx("worldSocial:letJoin", {
-                  playerName: ox.playerSocialPreview.name
-                }),
-                onChange: xx => {
-                  Ex.onChange(xx.target.checked)
-                }
-              })
-            })]
-          })
-        })
-      })
-    }
-  },
-  40776: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Yx
-    });
-    var Kx = Hx(76),
-      rx = Hx(1391),
-      vx = Hx(2011),
-      Bx = Hx(113),
-      ox = Hx(25),
-      fx = Hx(1811),
-      cx = Hx(4991),
-      Tx = Hx(6179),
-      px = Hx(37344),
-      hx = Hx(1772),
-      Px = Hx(1700),
-      Zx = Hx(1475),
-      jx = Hx(1482);
-
-    function Yx(xx) {
-      let {
-        worldCode: Ex,
-        message: Hx,
-        discordInvite: Yx
-      } = xx;
-      const {
-        t: Sx
-      } = (0, rx.J)(), {
-        isTouchScreen: dx
-      } = (0, ox.j)(["isTouchScreen"]), Gx = Bx.featureFlags.canUseInviteLinks, ux = (0, px.j)(Gx && null === Hx), [ax, Rx] = (0, cx.h)(), tx = (0, Kx.useRef)(null);
-      if (null !== Hx) return (0, jx.jsxs)("div", {
-        className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, jx.jsx)(Px.c, {
-          name: "lock"
-        }), (0, jx.jsx)("span", {
-          children: Hx
-        })]
-      });
-      const Ax = Gx ? ux : Ex,
-        bx = dx && Gx && (0, cx.b)();
-      return (0, jx.jsxs)("div", {
-        className: "WorldSocialLinkRow",
-        children: [!Gx && (0, jx.jsx)("span", {
-          className: "WorldSocialCodeLabel",
-          children: Sx("worldSocial:worldCode")
-        }), (0, jx.jsx)(Zx.b, {
-          as: "input",
-          level: 2,
-          surface: "input",
-          ref: tx,
-          className: "WorldSocialLink",
-          readOnly: !0,
-          value: null !== Ax && void 0 !== Ax ? Ax : "",
-          "aria-label": Sx(Gx ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: xx => {
-            xx.currentTarget.select()
-          }
-        }), (0, jx.jsxs)(hx.f, {
-          className: "WorldSocialCopy",
-          disabled: null === Ax,
-          onClick: () => {
-            null !== Ax && (0, cx.f)(Ax, {
-              useShareSheet: bx,
-              onOutcome: xx => {
-                if ((0, fx.reportAnalyticsClick)({
-                    id: "world_social.copy_link",
-                    value: "copied" !== xx || Gx ? xx : "code"
-                  }), "copied" === xx) Rx();
-                else if ("failed" === xx) {
-                  var Ex;
-                  null === (Ex = tx.current) || void 0 === Ex || Ex.focus(), vx.l.showMessage({
-                    translationKey: "partyBar:copyFailed"
-                  })
-                }
-              }
-            })
-          },
-          children: [(0, jx.jsx)(Px.c, {
-            name: ax ? "check" : bx ? "up-from-bracket" : "copy"
-          }), " ", Sx(ax ? "general:copied" : bx ? "worldSocial:share" : "general:copy")]
-        }), Yx && (0, jx.jsxs)(hx.f, {
-          className: "WorldSocialCopy",
-          onClick: Tx.openDiscordInvite,
-          children: [(0, jx.jsx)(Px.c, {
-            name: "user-plus"
-          }), " ", Sx("general:invite")]
-        })]
-      })
-    }
-  },
-  40788: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Px,
-      g: () => hx,
-      k: () => px
-    });
-    var Kx = Hx(720),
-      rx = Hx(1391),
-      vx = Hx(2003),
-      Bx = Hx(4944),
-      ox = Hx(4559),
-      fx = Hx(1772),
-      cx = Hx(40791),
-      Tx = Hx(1482);
-
-    function px(xx, Ex) {
-      var Hx;
-      return {
-        isError: !1,
-        name: xx,
-        ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== Ex && void 0 !== Ex ? Ex : {},
-        nameColour: null !== (Hx = null === Ex || void 0 === Ex ? void 0 : Ex.nameColour) && void 0 !== Hx ? Hx : Kx.b,
-        location: {
-          status: "offline"
-        }
+    class AT {
+      constructor() {
+        this.steps = new xT(YT, hT), this.events = new xT(WT.length, hT), this.frames = new xT(BT.length, hT), this.cameraSets = new xT(rT.i, 256), this.changes = new xT(RT.length, 256)
       }
     }
-
-    function hx(xx) {
-      let {
-        player: Ex,
-        isFriend: Hx = !1,
-        status: Kx,
-        showLocation: fx = void 0 === Kx,
-        zp: px,
-        onSendFriendRequest: hx,
-        actions: Px,
-        zIndex: Zx
-      } = xx;
-      const {
-        t: jx
-      } = (0, rx.J)();
-      let Yx = Kx;
-      null !== px && void 0 !== px && px.on && (Yx = (0, Tx.jsxs)(Tx.Fragment, {
-        children: [null !== Kx && void 0 !== Kx ? Kx : (0, Tx.jsx)(ox.b, {
-          socialPreview: Ex
-        }), (0, Tx.jsxs)("span", {
-          className: "WorldSocialCanJoin",
-          children: [" \xb7 ", jx("worldSocial:canJoin")]
-        })]
-      }));
-      const Sx = {
-        playerSocialPreview: Ex,
-        isFriend: Hx,
-        hideFriendBadge: !0,
-        onFriendRemoved: Hx ? xx => {
-          vx.c.removeFriendFromState(xx)
-        } : void 0,
-        status: Yx,
-        showLocation: fx,
-        onSendFriendRequest: hx,
-        zIndex: Zx
-      };
-      return px ? (0, Tx.jsx)(cx.d, {
-        ...Sx,
-        zp: px,
-        children: Px
-      }) : (0, Tx.jsx)(Bx.e, {
-        ...Sx,
-        opensProfileCard: !1,
-        children: Px || void 0
-      })
-    }
-
-    function Px(xx) {
-      let {
-        row: Ex,
-        zp: Hx,
-        canInvite: Kx,
-        invited: vx,
-        onInvite: Bx,
-        zIndex: ox
-      } = xx;
-      const {
-        t: cx
-      } = (0, rx.J)(), px = "online" === Ex.place ? fx.f : fx.i;
-      return (0, Tx.jsx)(hx, {
-        player: Ex.friend,
-        isFriend: !0,
-        status: "here" === Ex.place ? cx("worldSocial:inThisWorld") : void 0,
-        showLocation: !0,
-        zp: Hx,
-        zIndex: ox,
-        actions: Kx && (0, Tx.jsx)(px, {
-          className: "WorldSocialInvite SmallTextLight",
-          disabled: vx,
-          onClick: Bx,
-          ariaLabel: `${cx("worldSocial:invite")} ${Ex.friend.name}`,
-          children: cx(vx ? "worldSocial:invited" : "worldSocial:invite")
-        })
-      })
-    }
-  },
-  40761: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      d: () => Bx,
-      e: () => cx
-    });
-    var Kx = Hx(76),
-      rx = Hx(2837),
-      vx = Hx(2011);
-
-    function Bx(xx) {
-      const Ex = {
-        lobbyName: xx,
-        answer: null,
-        response: rx.c.getSocialSettings(xx)
-      };
-      return Ex.response.then((xx => {
-        Ex.answer = xx
-      })), Ex
-    }
-    const ox = new Map;
-
-    function fx(xx) {
-      ox.set(xx.lobbyName, xx)
-    }
-
-    function cx(xx) {
-      const [Ex] = (0, Kx.useState)((() => function(xx) {
-        var Ex;
-        const Hx = null !== (Ex = ox.get(xx)) && void 0 !== Ex ? Ex : null;
-        return null !== Hx && void 0 !== Hx && Hx.answer && "error" in Hx.answer ? null : Hx
-      }(xx))), [Hx, Bx] = (0, Kx.useState)((() => null !== Ex && void 0 !== Ex && Ex.answer && "settings" in Ex.answer ? Ex.answer.settings : null)), [fx, cx] = (0, Kx.useState)(!0), [Tx, px] = (0, Kx.useState)(null !== Hx), hx = (0, Kx.useRef)(Hx);
-      hx.current = Hx;
-      const Px = (0, Kx.useRef)(0),
-        Zx = (0, Kx.useRef)(0),
-        jx = (0, Kx.useRef)(!1),
-        Yx = (0, Kx.useRef)(!0),
-        Sx = (0, Kx.useCallback)((async Ex => {
-          const Hx = ++Px.current,
-            Kx = await (null !== Ex && void 0 !== Ex ? Ex : rx.c.getSocialSettings(xx));
-          Yx.current && Hx === Px.current && (px(!0), cx(!1), "error" in Kx || Bx(Kx.settings))
-        }), [xx]),
-        dx = (0, Kx.useCallback)((() => {
-          cx(!0), Sx()
-        }), [Sx]),
-        Gx = (0, Kx.useCallback)((() => {
-          Zx.current > 0 ? jx.current = !0 : Sx()
-        }), [Sx]);
-      (0, Kx.useEffect)((() => (Yx.current = !0, ox.delete(xx), cx(!0), Sx(null === Ex || void 0 === Ex ? void 0 : Ex.response), () => {
-        Yx.current = !1
-      })), [Sx, xx, Ex]);
-      const ux = xx => {
-        Px.current++, cx(!1), hx.current = xx, Bx(xx)
-      };
-      return {
-        settings: Hx,
-        loading: fx,
-        answered: Tx,
-        retry: dx,
-        refresh: Gx,
-        change: async function(Ex, Hx) {
-          let {
-            quiet: Kx = !1,
-            onAnswer: Bx
-          } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const ox = hx.current;
-          if (null === ox) return !1;
-          ux(Hx(ox)), Zx.current > 0 && (jx.current = !0), Zx.current++;
-          const fx = await rx.c.setSocialSettings(xx, Ex);
-          Zx.current--;
-          const cx = !("error" in fx);
-          if (!Yx.current) return cx;
-          if (null === Bx || void 0 === Bx || Bx(fx), Kx);
-          else if ("error" in fx) vx.l.showMessage({
-            translationKey: fx.error
-          });
-          else
-            for (const xx of fx.notFound) vx.l.showMessage({
-              translationKey: "worldSocial:notFound",
-              params: {
-                playerName: xx
-              }
-            });
-          if (Zx.current > 0) return cx;
-          const Tx = jx.current;
-          return jx.current = !1, !Tx && "settings" in fx ? ux(fx.settings) : (Tx || ux(ox), Sx()), cx
-        }
+    const DT = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(WT.length), this.startedClient = null, this.startedAtMs = 0
       }
-    }
-  },
-  40770: (xx, Ex, Hx) => {
-    function Kx(xx, Ex) {
-      const Hx = Ex.toLowerCase();
-      for (const Kx of xx)
-        if (Kx.toLowerCase() === Hx) return !0;
-      return !1
-    }
-
-    function rx(xx, Ex, Hx) {
-      const rx = [],
-        vx = [],
-        Bx = [];
-      for (const ox of xx) !ox.isError && ox.name && ("inGame" === ox.location.status && ox.location.inLobbyName === Ex || Kx(Hx, ox.name) ? vx.push({
-        friend: ox,
-        place: "here"
-      }) : "offline" === ox.location.status ? Bx.push({
-        friend: ox,
-        place: "offline"
-      }) : rx.push({
-        friend: ox,
-        place: "online"
-      }));
-      return [...rx, ...vx, ...Bx]
-    }
-
-    function vx(xx, Ex, Hx) {
-      const rx = [],
-        vx = xx.flatMap((xx => "here" === xx.place ? [xx.friend.name] : []));
-      for (const Bx of [...vx, ...Ex]) Kx(rx, Bx) || Kx(Hx, Bx) || rx.push(Bx);
-      return rx
-    }
-
-    function Bx(xx, Ex) {
-      return null === xx || void 0 === xx || !xx.canManage || Kx(xx.whitelist, Ex) ? "none" : "whitelist" === xx.visibility ? "required" : "quiet"
-    }
-
-    function ox(xx) {
-      if (null === xx) return !0;
-      const {
-        visibility: Ex
-      } = xx;
-      return "public" === Ex || "unlisted" === Ex || "whitelist" === Ex && xx.canManage
-    }
-
-    function fx(xx, Ex, Hx) {
-      if (Hx) {
-        const Hx = Ex.filter((Ex => !Kx(xx.whitelist, Ex)));
+      get client() {
+        return this.startedClient
+      }
+      start(TT, wT) {
+        this.startedClient = TT, this.startedAtMs = performance.now(), null !== this.rings ? this.change(ST(TT)) : wT && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(VT.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new AT, null !== this.startedClient && this.changeAt(this.startedAtMs, ST(this.startedClient), 1))
+      }
+      step(TT, wT) {
+        var NT;
+        TT[wT + 6] !== GT.mW && (null === (NT = this.rings) || void 0 === NT || NT.steps.push(TT, wT))
+      }
+      cameraSet(TT, wT) {
+        var NT;
+        null === (NT = this.rings) || void 0 === NT || NT.cameraSets.push(TT, wT)
+      }
+      mouseMove(TT, wT) {
+        const NT = this.rings;
+        if (null === NT) return;
+        const dT = this.sample;
+        dT[0] = TT.timeStamp, dT[1] = performance.now(), dT[2] = TT.movementX, dT[3] = TT.movementY, dT[4] = wT ? 1 : 0, NT.events.push(dT)
+      }
+      frame(TT, wT, NT, dT) {
+        const yT = this.rings;
+        if (null === yT || dT === oT.none) return;
+        const rT = this.sample;
+        rT[0] = performance.now(), rT[1] = TT, rT[2] = wT, rT[3] = NT, rT[4] = dT, yT.frames.push(rT)
+      }
+      change(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), TT, wT)
+      }
+      changeAt(TT, wT, NT) {
+        const dT = this.rings;
+        if (null === dT) return;
+        const yT = this.sample;
+        yT[0] = TT, yT[1] = wT, yT[2] = NT, dT.changes.push(yT)
+      }
+      dumpText() {
+        var TT, wT;
+        const NT = this.rings;
+        return [`look records (${this.startedClient}): ${mT.join(",")}`, ...null !== (TT = null === NT || void 0 === NT ? void 0 : NT.steps.lines()) && void 0 !== TT ? TT : [], `mousemove events: ${WT.join(",")}`, ...null !== (wT = null === NT || void 0 === NT ? void 0 : NT.events.lines()) && void 0 !== wT ? wT : []].join("\n")
+      }
+      toJson(TT, wT) {
+        var NT;
+        const yT = TT - 6e4,
+          rT = this.rings,
+          xT = function(TT, wT) {
+            var NT;
+            let dT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const rT = null !== (NT = null === TT || void 0 === TT ? void 0 : TT.rows(dT, yT)) && void 0 !== NT ? NT : [];
+            return {
+              columns: wT,
+              fromMs: 0 === rT.length ? null : rT[0][dT],
+              rows: rT
+            }
+          };
         return {
-          ...xx,
-          whitelist: [...xx.whitelist, ...Hx]
+          version: dT.c,
+          client: null !== (NT = this.startedClient) && void 0 !== NT ? NT : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: TT,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          YW: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...wT,
+          outcomes: GT,
+          frameKinds: oT,
+          changes: VT,
+          lookSteps: xT(null === rT || void 0 === rT ? void 0 : rT.steps, mT),
+          mouseMoves: xT(null === rT || void 0 === rT ? void 0 : rT.events, WT, 1),
+          frames: xT(null === rT || void 0 === rT ? void 0 : rT.frames, BT),
+          cameraSets: xT(null === rT || void 0 === rT ? void 0 : rT.cameraSets, FT),
+          pageChanges: xT(null === rT || void 0 === rT ? void 0 : rT.changes, RT)
         }
       }
-      return {
-        ...xx,
-        whitelist: xx.whitelist.filter((xx => !Kx(Ex, xx)))
+      save(TT) {
+        const wT = JSON.stringify(this.toJson(performance.now(), TT));
+        (0, yT.d)(new Blob([wT], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
-
-    function cx(xx, Ex) {
-      const Hx = [];
-      for (let Kx = 0; Kx < xx.length; Kx += Ex) Hx.push(xx.slice(Kx, Kx + Ex));
-      return Hx
-    }
-    Hx.d(Ex, {
-      b: () => ox,
-      d: () => vx,
-      f: () => rx,
-      j: () => Kx,
-      m: () => cx,
-      n: () => Bx,
-      q: () => fx
-    })
   },
-  40989: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
+  40095: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      LOOK_DEBUG_HEADER: () => VT,
+      endLookDebugTake: () => ST,
+      noteLookDroppedCopy: () => AT,
+      saveLookCapture: () => DT,
+      startLookDebug: () => RT
     });
-    var Kx = Hx(76),
-      rx = Hx(4028);
+    var dT = NT(7252),
+      yT = NT(1608),
+      rT = NT(2443);
+    const xT = new Map(Object.entries(dT.m).map((TT => {
+      let [wT, NT] = TT;
+      return [NT, wT]
+    })));
 
-    function vx() {
-      const xx = (0, rx.l)("lobbyLeaderboardInfo");
-      return (0, Kx.useMemo)((() => function(xx) {
-        if (null === xx) return null;
-        const Ex = Object.entries(xx),
-          Hx = Ex.filter((xx => {
-            let [, Ex] = xx;
-            return void 0 !== Ex
-          }));
-        if (Hx.length === Ex.length) return xx;
-        const Kx = Object.fromEntries(Hx),
-          rx = Object.keys(xx).filter((xx => !Object.hasOwn(Kx, xx)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${rx.join(", ")}`), Kx
-      }(xx)), [xx])
+    function YT(TT) {
+      return (0, rT.D)(TT).toFixed(1)
+    }
+
+    function GT(TT, wT) {
+      return `camera set by ${xT.get(TT[wT+1])}: heading ${`${YT(TT[wT+2])} -> ${YT(TT[wT+4])}`} deg, pitch ${`${YT(TT[wT+3])} -> ${YT(TT[wT+5])}`} deg, at ${TT[wT].toFixed(1)} ms`
+    }
+    var oT = NT(40103);
+    const VT = 2;
+
+    function hT(TT) {
+      return Number.isFinite(TT) ? String(Math.round(10 * TT) / 10) : String(TT)
+    }
+
+    function mT(TT) {
+      return Number.isFinite(TT) ? TT.toFixed(1) : String(TT)
+    }
+    class WT {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.uNT = 0, this.pastLimit = 0, this.lockSkips = 0, this.mW = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+      }
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.uNT > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
+      }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
+      }
+      hasEvent() {
+        return this.uNT > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+    }
+    class BT {
+      constructor() {
+        var TT = this;
+        this.topicOn = (0, yT.o)("look"), this.remote = (0, yT.p)(), this.tally = new WT, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(wT) {
+          let NT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (oT.l.step(wT, NT), !TT.topicOn) return;
+          const dT = wT[NT],
+            yT = wT[NT + 1],
+            rT = wT[NT + 2],
+            xT = wT[NT + 3],
+            YT = wT[NT + 4],
+            GT = wT[NT + 5],
+            VT = wT[NT + 6],
+            WT = wT[NT + 7],
+            BT = wT[NT + 8],
+            FT = wT[NT + 9],
+            RT = TT.tally;
+          switch (RT.frames++, RT.menuFrames += wT[NT + 10], RT.frozenFrames += wT[NT + 11], RT.locklessFrames += wT[NT + 12], RT.unpointedDrops += wT[NT + 13], RT.menuDrops += wT[NT + 14], RT.frozenDrops += wT[NT + 15], VT) {
+            case oT.j.idle:
+              return void RT.idle++;
+            case oT.j.mW:
+              return void RT.mW++;
+            case oT.j.fNT:
+              return RT.lockSkips++, void(0 === rT && 0 === xT || TT.outlier(`lock skip dropped raw (${hT(rT)}, ${hT(xT)}) at ${mT(dT)} ms`))
+          }
+          RT.looked++, Number.isFinite(yT) && (RT.dtMin = Math.min(RT.dtMin, yT), RT.dtMax = Math.max(RT.dtMax, yT), RT.dtSum += yT, yT > 0 && (RT.peakRate = Math.max(RT.peakRate, Math.hypot(YT, GT) / yT))), RT.raw[0] += rT, RT.raw[1] += xT, 0 === rT && 0 === xT || RT.rawFrames++, RT.turned[0] += YT, RT.turned[1] += GT;
+          const ST = Math.abs(rT) > FT || Math.abs(xT) > FT,
+            AT = `raw (${hT(rT)}, ${hT(xT)}) over ${mT(yT)} ms, limit ${hT(FT)}, filter v (${WT.toFixed(3)}, ${BT.toFixed(3)}) px/ms, at ${mT(dT)} ms`;
+          VT === oT.j.uNT ? (RT.uNT++, TT.outlier(`spike put right: ${AT} -> turned (${hT(YT)}, ${hT(GT)})`)) : ST ? (RT.pastLimit++, TT.outlier(`kept past limit: ${AT}`)) : yT > 50 && (RT.longFrames++, TT.remote || TT.outlier(`long frame: ${AT}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = TT => {
+          this.pointerType = TT.pointerType, this.pointerMoved = "pointermove" === TT.type
+        }, this.onMouseMove = TT => {
+          var wT;
+          const NT = null !== document.pointerLockElement;
+          if (oT.l.mouseMove(TT, NT), !this.topicOn) return;
+          const dT = this.tally,
+            {
+              movementX: yT,
+              movementY: rT
+            } = TT;
+          dT.events++, dT.pointers.set(this.pointerType, (null !== (wT = dT.pointers.get(this.pointerType)) && void 0 !== wT ? wT : 0) + 1);
+          const xT = Math.max(Math.abs(yT), Math.abs(rT));
+          dT.eventMax = Math.max(dT.eventMax, xT), xT > 0 && ("touch" !== this.pointerType || this.pointerMoved) && dT.pointerMoves++, xT >= 200 && (dT.bigEvents++, this.eventOutlier(`big mousemove (${yT}, ${rT}) at ${mT(TT.timeStamp)} ms, lock ${NT?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const TT = document.pointerLockElement;
+          TT ? oT.l.lockGained() : oT.l.change(oT.e.lockLost), this.topicOn && (0, yT.h)("look", `pointer lock ${TT?`gained (${TT.tagName.toLowerCase()})`:"lost"} at ${mT(performance.now())} ms`)
+        }, this.onLockError = () => {
+          oT.l.change(oT.e.lockError), this.topicOn && (0, yT.h)("look", `pointer lock request failed at ${mT(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          oT.l.change("hidden" === document.visibilityState ? oT.e.hidden : oT.e.visible), this.topicOn && (0, yT.h)("look", `page ${document.visibilityState} at ${mT(performance.now())} ms`)
+        }, this.onFocus = () => {
+          oT.l.change(oT.e.focus)
+        }, this.onBlur = () => {
+          oT.l.change(oT.e.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const TT = this.tally;
+          if (this.tally = new WT, !TT.moved()) return;
+          if (this.remote && !TT.hasEvent()) {
+            const wT = performance.now();
+            if (!TT.unlooked() || wT - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = wT
+          }
+          const wT = TT.looked > 0 ? TT.dtSum / TT.looked : NaN,
+            NT = [`${TT.frames} frames (${TT.looked} looked, ${TT.idle} idle${"wasm"===oT.l.client?`, ${TT.mW} carried`:""})`, `dt avg ${mT(wT)} min ${mT(TT.dtMin)} max ${mT(TT.dtMax)}, ${TT.longFrames} long`, `${TT.events} mousemoves (max ${hT(TT.eventMax)} px, ${TT.bigEvents} big)`, `raw (${hT(TT.raw[0])}, ${hT(TT.raw[1])}) turned (${hT(TT.turned[0])}, ${hT(TT.turned[1])})`, `peak ${TT.peakRate.toFixed(2)} px/ms`, `put right ${TT.uNT}, past limit ${TT.pastLimit}, lock skips ${TT.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          TT.dropped > 0 && NT.push(`${TT.dropped} doubled spike copies dropped`), TT.cameraSets > 0 && NT.push(`${TT.cameraSets} camera sets`), TT.cameraSetsLost > 0 && NT.push(`${TT.cameraSetsLost} camera set records lost`), TT.lost > 0 && NT.push(`${TT.lost} records lost`), TT.suppressed > 0 && NT.push(`${TT.suppressed} outlier lines not shown`), (0, yT.h)("look", `1s: ${NT.join("; ")}`);
+          const dT = [];
+          TT.events > 0 && dT.push(`moves by pointer: ${Array.from(TT.pointers,(TT=>{let[wT,NT]=TT;return`${wT} ${NT}`})).join(", ")}`), "wasm" === oT.l.client && dT.push(`menu ${TT.menuFrames}, frozen ${TT.frozenFrames}, lockless ${TT.locklessFrames} frames`, `moves dropped: unpointed ${TT.unpointedDrops}, menu ${TT.menuDrops}, frozen ${TT.frozenDrops}`), dT.length > 0 && (!this.remote || TT.inputWorthLogging()) && (0, yT.h)("look", `1s input: ${dT.join("; ")}`)
+        }
+      }
+      start(TT, wT) {
+        if (oT.l.start(TT, null !== document.pointerLockElement), this.takes = wT, this.topicOn) {
+          const {
+            screen: wT
+          } = window;
+          (0, yT.h)("look", `start: ${TT} client, dpr ${window.devicePixelRatio}, screen ${wT.width}x${wT.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
+              capture: !0,
+              passive: !0
+            }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const TT of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(TT, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, yT.g)("look", (() => oT.l.dumpText()))
+        }
+      }
+      outlier(TT) {
+        const wT = this.tally;
+        wT.outliers >= 20 ? wT.suppressed++ : (wT.outliers++, (0, yT.h)("look", TT))
+      }
+      eventOutlier(TT) {
+        const wT = this.tally;
+        wT.eventLines >= 10 ? wT.suppressed++ : (wT.eventLines++, (0, yT.h)("look", TT))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const TT = this.takes.look();
+        if (TT.length >= VT) {
+          this.counted(oT.e.stepsLost, TT[0]), this.counted(oT.e.droppedCopies, TT[1]);
+          for (let wT = VT; wT + oT.h <= TT.length; wT += oT.h) this.record(TT, wT)
+        }
+        const wT = this.takes.cameraSets();
+        if (wT.length >= dT.e) {
+          this.counted(oT.e.cameraSetsLost, wT[0]);
+          for (let TT = dT.e; TT + dT.i <= wT.length; TT += dT.i) oT.l.cameraSet(wT, TT), this.topicOn && (this.tally.cameraSets++, this.outlier(GT(wT, TT)))
+        }
+      }
+      droppedCopy() {
+        this.counted(oT.e.droppedCopies, 1)
+      }
+      counted(TT, wT) {
+        if (0 === wT) return;
+        if (oT.l.change(TT, wT), !this.topicOn) return;
+        const NT = this.tally;
+        TT === oT.e.droppedCopies ? NT.dropped += wT : TT === oT.e.stepsLost ? NT.lost += wT : NT.cameraSetsLost += wT
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
+      }
+    }
+    let FT = null;
+
+    function RT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return FT ??= new BT, FT.start(TT, wT), FT.record
+    }
+
+    function ST() {
+      var TT;
+      null === (TT = FT) || void 0 === TT || TT.endTake()
+    }
+
+    function AT() {
+      var TT;
+      null === (TT = FT) || void 0 === TT || TT.droppedCopy()
+    }
+    async function DT(TT) {
+      var wT;
+      null === (wT = FT) || void 0 === wT || wT.takeRecords();
+      const {
+        clientHintsRead: dT,
+        debugDeviceLines: yT
+      } = await NT.e(39).then((() => NT(9131)));
+      await dT, oT.l.save({
+        ...TT,
+        device: yT()
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

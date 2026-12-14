@@ -1,312 +1,249 @@
 export const id = 273;
-export const ids = [273];
+export const ids = [272, 273];
 export const modules = {
-  37712: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => jx,
-      d: () => Zx,
-      g: () => Sx,
-      j: () => Bx,
-      l: () => ox,
-      m: () => vx,
-      o: () => Yx,
-      q: () => hx,
-      s: () => Px,
-      u: () => fx,
-      v: () => px
+  40039: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => RT,
+      e: () => WT,
+      h: () => FT
     });
-    const Kx = 1179937895,
-      rx = 1313821514;
-    class vx extends Error {
-      constructor(xx) {
-        super(`GLB refused: it ${xx}`), this.reason = xx, this.name = "GlbRefused"
-      }
-    }
-    class Bx extends Error {
-      constructor(xx) {
-        super(xx), this.name = "GlbError"
-      }
-    }
-    class ox extends Bx {
-      constructor(xx, Ex, Hx) {
-        super(`fetching ${xx} failed: ${0===Ex?Hx:`${Ex} ${Hx}`}`), this.status = Ex
-      }
-    }
+    var dT = NT(1318),
+      yT = NT.n(dT),
+      rT = NT(4253),
+      xT = NT(40043),
+      YT = NT(40062),
+      GT = NT(1414),
+      oT = NT(40041),
+      VT = NT(40056),
+      hT = NT(1513);
 
-    function fx(xx) {
-      return Reflect.get(xx, "scene")
-    }
-    const cx = 5130562,
-      Tx = "is not a binary glTF 2.0 file";
-
-    function px(xx) {
-      var Ex;
-      const Hx = xx instanceof Uint8Array ? xx : new Uint8Array(xx),
-        Bx = function(xx) {
-          const Ex = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
-          if (xx.byteLength < 20 || Ex.getUint32(0, !0) !== Kx || 2 !== Ex.getUint32(4, !0)) return null;
-          const Hx = Math.min(Ex.getUint32(8, !0), xx.byteLength),
-            vx = Ex.getUint32(12, !0);
-          if (Ex.getUint32(16, !0) !== rx || 20 + vx > Hx) return null;
-          let Bx;
-          try {
-            Bx = JSON.parse((new TextDecoder).decode(xx.subarray(20, 20 + vx)))
-          } catch {
-            return null
-          }
-          return "object" === typeof Bx && null !== Bx ? {
-            json: Bx,
-            jsonEnd: 20 + vx,
-            length: Hx
-          } : null
-        }(Hx);
-      if (null === Bx) throw new vx(Tx);
-      const ox = Bx.json,
-        {
-          jsonEnd: fx,
-          length: px
-        } = Bx,
-        hx = new DataView(Hx.buffer, Hx.byteOffset, Hx.byteLength);
-      let Px = -1,
-        Zx = 0;
-      for (let Kx = fx; Kx < px;) {
-        if (Kx + 8 > px) throw new vx(Tx);
-        const xx = hx.getUint32(Kx, !0),
-          Ex = hx.getUint32(Kx + 4, !0);
-        if (Kx + 8 + xx > px || Ex === rx || Ex === cx && -1 !== Px) throw new vx(Tx);
-        Ex === cx && (Px = Kx + 8, Zx = xx), Kx += 8 + xx
-      }
-      let jx = null;
-      const Yx = null === (Ex = ox.buffers) || void 0 === Ex ? void 0 : Ex[0];
-      if (-1 !== Px && Yx && void 0 === Yx.uri) {
-        if (!(Yx.byteLength >= 0) || Yx.byteLength > Zx) throw new vx(Tx);
-        jx = new Uint8Array(Hx.buffer, Hx.byteOffset + Px, Yx.byteLength)
-      }
-      return {
-        json: ox,
-        bin: jx,
-        fileBytes: Hx.byteLength
-      }
-    }
-
-    function hx(xx) {
-      const Ex = xx.slice(xx.indexOf(",") + 1),
-        Hx = Uint8Array.fromBase64;
-      if (Hx) return Hx(Ex).buffer;
-      const Kx = atob(Ex),
-        rx = new Uint8Array(Kx.length);
-      for (let vx = 0; vx < Kx.length; vx++) rx[vx] = Kx.charCodeAt(vx);
-      return rx.buffer
-    }
-    async function Px(xx) {
-      if (xx.startsWith("data:")) return hx(xx);
-      const Ex = await fetch(xx);
-      if (!Ex.ok) throw new ox(xx, Ex.status, Ex.statusText);
-      try {
-        return await Ex.arrayBuffer()
-      } catch (Hx) {
-        if (Hx instanceof TypeError) throw new ox(xx, 0, `its download was cut off: ${Hx.message}`);
-        throw Hx
-      }
-    }
-    const Zx = {
-        5120: "i8",
-        5121: "u8",
-        5122: "i16",
-        5123: "u16",
-        5125: "u32",
-        5126: "f32"
-      },
-      jx = {
-        5120: 1,
-        5121: 1,
-        5122: 2,
-        5123: 2,
-        5125: 4,
-        5126: 4
-      },
-      Yx = {
-        SCALAR: 1,
-        VEC2: 2,
-        VEC3: 3,
-        VEC4: 4,
-        MAT2: 4,
-        MAT3: 9,
-        MAT4: 16
-      },
-      Sx = [
-        ["POSITION", "position"],
-        ["NORMAL", "normal"],
-        ["TANGENT", "tangent"],
-        ["TEXCOORD_0", "uv"],
-        ["TEXCOORD_1", "uv2"],
-        ["TEXCOORD_2", "uv3"],
-        ["TEXCOORD_3", "uv4"],
-        ["TEXCOORD_4", "uv5"],
-        ["TEXCOORD_5", "uv6"],
-        ["COLOR_0", "color"]
-      ]
-  },
-  37702: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      packDisplayName: () => jx,
-      packModelMessage: () => Yx,
-      packModelSummary: () => dx,
-      refusedPackModels: () => Sx
-    });
-    var Kx = Hx(37709),
-      rx = Hx(37712);
-    const vx = "DRACO",
-      Bx = 0,
-      ox = 1,
-      fx = 0,
-      cx = 1,
-      Tx = 32768;
-
-    function px(xx) {
-      const Ex = new DataView(xx.buffer, xx.byteOffset, xx.byteLength);
-      let Hx = 0;
-      const Kx = () => {
-          if (Hx >= xx.byteLength) throw new RangeError("past the stream");
-          return xx[Hx++]
-        },
-        rx = () => {
-          if (Hx + 4 > xx.byteLength) throw new RangeError("past the stream");
-          const Kx = Ex.getUint32(Hx, !0);
-          return Hx += 4, Kx
-        },
-        px = () => {
-          let xx = 0;
-          for (let Ex = 0; Ex < 35; Ex += 7) {
-            const Hx = Kx();
-            if (xx += (127 & Hx) * 2 ** Ex, 0 === (128 & Hx)) return xx
-          }
-          throw new RangeError("varint too long")
-        };
-      try {
-        for (let xx = 0; xx < vx.length; xx++)
-          if (Kx() !== vx.charCodeAt(xx)) return null;
-        const Ex = Kx(),
-          hx = Kx(),
-          Px = Kx(),
-          Zx = Kx(),
-          jx = Kx() | Kx() << 8;
-        if (2 !== Ex) return null;
-        0 !== (jx & Tx) && function(xx, Ex, Hx) {
-          const Kx = () => {
-              Ex(Hx())
-            },
-            rx = () => {
-              let Hx = 1,
-                rx = !0;
-              for (; Hx > 0;) {
-                Hx--, rx || Kx(), rx = !1;
-                const vx = xx();
-                for (let Hx = 0; Hx < vx; Hx++) Kx(), Ex(xx());
-                Hx += xx()
-              }
-            },
-            vx = xx();
-          for (let Bx = 0; Bx < vx; Bx++) xx(), rx();
-          rx()
-        }(px, (Ex => {
-          if (Hx + Ex > xx.byteLength) throw new RangeError("past the stream");
-          Hx += Ex
-        }), Kx);
-        const Yx = hx < 2 ? rx : px;
-        if (Px === Bx) return {
-          faces: 0,
-          vertices: rx(),
-          minor: hx
-        };
-        if (Px !== ox) return null;
-        if (Zx === fx) {
-          return {
-            faces: Yx(),
-            vertices: Yx(),
-            minor: hx
-          }
-        }
-        if (Zx !== cx) return null;
-        Kx(), hx < 2 && px();
-        const Sx = px();
-        return {
-          faces: px(),
-          vertices: Sx,
-          minor: hx
-        }
-      } catch {
-        return null
-      }
-    }
-
-    function hx(xx, Ex, Hx) {
-      var Kx, rx;
-      if (null === (Kx = null === (rx = xx.extensionsUsed) || void 0 === rx ? void 0 : rx.includes("KHR_draco_mesh_compression")) || void 0 === Kx || !Kx) return null;
-      for (const jx of null !== (vx = xx.meshes) && void 0 !== vx ? vx : []) {
-        var vx;
-        for (const Kx of jx.primitives) {
-          var Bx, ox, fx, cx, Tx, hx;
-          const rx = null === (Bx = Kx.extensions) || void 0 === Bx ? void 0 : Bx.KHR_draco_mesh_compression;
-          if ("object" !== typeof rx || null === rx) continue;
-          const vx = null === (ox = xx.bufferViews) || void 0 === ox ? void 0 : ox[rx.bufferView];
-          if (null === Ex || void 0 === vx) return Px;
-          const jx = null !== (fx = vx.byteOffset) && void 0 !== fx ? fx : 0,
-            Yx = px(Ex.subarray(jx, jx + vx.byteLength));
-          if (null === Yx && !Hx) continue;
-          const Sx = null !== (cx = xx.accessors) && void 0 !== cx ? cx : [],
-            dx = null === (Tx = Sx[Kx.attributes.POSITION]) || void 0 === Tx ? void 0 : Tx.count,
-            Gx = void 0 === Kx.indices ? 0 : null === (hx = Sx[Kx.indices]) || void 0 === hx ? void 0 : hx.count;
-          if (null === Yx || void 0 === dx || void 0 === Gx || 3 * Yx.faces !== Gx || Yx.vertices > dx) return Px;
-          if (Hx && Yx.minor < 2) return Zx
-        }
-      }
-      return null
-    }
-    const Px = "has a Draco stream whose counts don't match its accessors",
-      Zx = "has a Draco stream too old to decode: export it again";
-
-    function jx(xx) {
-      var Ex;
-      return null !== (Ex = xx.name) && void 0 !== Ex ? Ex : xx.fromFolderName || xx.id
-    }
-
-    function Yx(xx, Ex, Hx) {
-      return `Texture pack "${xx}": model "${Ex}" was not loaded because it ${Hx}. The default model is used instead.`
-    }
-
-    function Sx(xx, Ex, Hx) {
+    function mT(TT) {
       let {
-        strictDraco: vx = !1
-      } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Bx = {};
-      for (const [ox, fx] of Object.entries(Ex)) {
-        let Ex;
-        if (fx.startsWith("data:")) try {
-          const xx = new Uint8Array((0, rx.q)(fx));
-          if (Ex = (0, Kx.d)(xx), null === Ex) {
-            const {
-              json: Hx,
-              bin: Kx
-            } = (0, rx.v)(xx);
-            Ex = hx(Hx, Kx, vx)
-          }
-        } catch {
-          Ex = "is not a binary glTF 2.0 file"
-        } else Ex = "loads data from outside the file";
-        Ex && (Bx[ox] = Ex, Hx && console.warn(Yx(xx, ox, Ex)))
-      }
-      return Bx
+        achievementKey: wT,
+        unlockedAt: NT
+      } = TT;
+      const {
+        t: dT,
+        selectedLanguage: yT
+      } = (0, GT.G)(), YT = (0, rT.l)(wT), mT = xT.f.getDefinition(wT);
+      if (!YT || !mT) return null;
+      const WT = null === NT ? mT.title : `${mT.title}\n${dT("achievements:unlockedOn",{date:(0,VT.c)(yT.code,NT)})}`;
+      return (0, hT.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: WT,
+        children: (0, hT.jsx)(oT.d, {
+          scope: YT.scope,
+          id: YT.name,
+          locked: !1
+        })
+      })
     }
 
-    function dx(xx, Ex) {
-      const Hx = Object.keys(Ex);
-      if (0 === Hx.length) return null;
-      if (1 === Hx.length) return Yx(xx, Hx[0], Ex[Hx[0]]);
-      const Kx = Hx.map((xx => `"${xx}" ${Ex[xx]}`)).join("; ");
-      return `Texture pack "${xx}": ${Hx.length} models were not loaded (${Kx}). The default models are used instead.`
+    function WT(TT) {
+      var wT;
+      let {
+        unlock: NT,
+        onPick: dT
+      } = TT;
+      const {
+        t: yT
+      } = (0, GT.G)(), rT = null === NT.achKey ? null : xT.f.getDefinition(NT.achKey);
+      if (null !== NT.achKey && !rT) return null;
+      const YT = null !== NT.achKey ? (0, hT.jsx)(mT, {
+        achievementKey: NT.achKey,
+        unlockedAt: NT.achUnlockedAt
+      }) : (0, hT.jsx)("span", {
+        className: "UnlockedAchievementIcon",
+        title: yT("achievements:secretTitle"),
+        children: (0, hT.jsx)(BT, {
+          scope: NT.achScope
+        })
+      });
+      return dT ? (0, hT.jsx)("button", {
+        type: "button",
+        className: "RecentAchievementButton",
+        "aria-label": null !== (wT = null === rT || void 0 === rT ? void 0 : rT.title) && void 0 !== wT ? wT : yT("achievements:secretTitle"),
+        onClick: dT,
+        children: YT
+      }) : YT
     }
+
+    function BT(TT) {
+      let {
+        scope: wT
+      } = TT;
+      return (0, hT.jsx)(oT.d, {
+        scope: wT,
+        id: "",
+        locked: !1,
+        hidden: !0
+      })
+    }
+
+    function FT(TT) {
+      return xT.f.getKnownKeys(TT)
+    }
+
+    function RT(TT) {
+      let {
+        showcase: wT,
+        compact: NT = !1,
+        showsEmptySlots: dT = !1,
+        onPick: rT
+      } = TT;
+      const GT = FT(wT);
+      return (0, hT.jsx)("div", {
+        className: yT()("AchievementShowcaseBanner", {
+          Compact: NT
+        }),
+        children: Array.from({
+          length: dT ? YT.f : GT.length
+        }, ((TT, wT) => {
+          const dT = wT < GT.length ? GT[wT] : null,
+            YT = null === dT ? null : xT.f.getDefinition(dT),
+            oT = (0, hT.jsxs)(hT.Fragment, {
+              children: [null !== dT && (0, hT.jsx)(mT, {
+                achievementKey: dT,
+                unlockedAt: null
+              }), !NT && YT && (0, hT.jsx)("span", {
+                className: "AchievementShowcaseSlotTitle",
+                children: YT.title
+              })]
+            });
+          return rT && null !== dT && YT ? (0, hT.jsx)("button", {
+            type: "button",
+            className: "AchievementShowcaseSlot Pickable",
+            "aria-label": YT.title,
+            onClick: () => {
+              rT(dT)
+            },
+            children: oT
+          }, dT) : (0, hT.jsx)("div", {
+            className: yT()("AchievementShowcaseSlot", {
+              Empty: null === YT
+            }),
+            children: oT
+          }, null !== dT && void 0 !== dT ? dT : `empty${wT}`)
+        }))
+      })
+    }
+  },
+  40031: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      ProfileCardAchievements: () => mT,
+      default: () => hT
+    });
+    NT(40036);
+    var dT = NT(40076),
+      yT = NT(1414),
+      rT = NT(1763),
+      xT = NT(40039),
+      YT = NT(40056),
+      GT = NT(40071),
+      oT = NT(40074),
+      VT = NT(1513);
+
+    function hT(TT) {
+      let {
+        player: wT
+      } = TT;
+      const NT = (0, GT.f)((0, GT.d)(wT));
+      return "loaded" === NT.status && null !== NT.response.achView && (0, oT.r)(NT.response.achView, !1) ? (0, VT.jsx)(mT, {
+        view: NT.response.achView
+      }) : null
+    }
+
+    function mT(TT) {
+      var wT;
+      let {
+        view: NT
+      } = TT;
+      const {
+        t: GT,
+        selectedLanguage: oT
+      } = (0, yT.G)();
+      if (!dT.b && 0 === NT.achShowcase.length) return null;
+      const hT = (0, dT.h)(null !== (wT = NT.achXp) && void 0 !== wT ? wT : 0);
+      return (0, VT.jsxs)("div", {
+        className: "ProfileCardAchievements",
+        children: [dT.b && (0, VT.jsxs)("span", {
+          className: "ProfileCardAchievementsLevel SmallTextBold",
+          title: (0, YT.P)(GT, oT.code, hT),
+          style: {
+            color: (0, dT.d)(hT.level)
+          },
+          children: [(0, VT.jsx)(rT.d, {
+            name: "trophy"
+          }), GT("achievements:accountLevel", {
+            level: hT.level.toLocaleString(oT.code)
+          })]
+        }), (0, VT.jsx)(xT.b, {
+          showcase: NT.achShowcase,
+          compact: !0
+        })]
+      })
+    }
+  },
+  40074: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => mT,
+      h: () => GT,
+      j: () => hT,
+      m: () => oT,
+      q: () => xT,
+      r: () => YT
+    });
+    var dT = NT(40043),
+      yT = NT(4260),
+      rT = NT(4253);
+
+    function xT(TT) {
+      return TT.achRecent.length > 0 || TT.achSets.some((TT => TT.achUnlocked > 0))
+    }
+
+    function YT(TT, wT) {
+      var NT;
+      return wT || (null !== (NT = TT.achXp) && void 0 !== NT ? NT : 0) > 0 || xT(TT)
+    }
+
+    function GT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dT.f;
+      const NT = [],
+        xT = [];
+      let YT = 0;
+      for (const dT of TT) {
+        const TT = wT.getDefinition(dT);
+        TT && (wT.isClaimableIn(dT, []) ? (NT.push(dT), YT += (0, yT.Y)(TT)) : xT.push((0, rT.l)(dT).scope))
+      }
+      if (0 === NT.length && 0 === xT.length) return null;
+      const GT = new Set(xT);
+      return {
+        keys: NT,
+        xp: YT,
+        inGames: xT.length,
+        inGameScope: 1 === GT.size ? [...GT][0] : null
+      }
+    }
+
+    function oT(TT) {
+      return TT.achSets.filter((TT => TT.achScope !== yT.cb && TT.achUnlocked > 0)).sort(((TT, wT) => wT.achUnlocked - TT.achUnlocked || wT.achUnlocked / wT.achTotal - TT.achUnlocked / TT.achTotal))
+    }
+    const VT = 4;
+
+    function hT(TT) {
+      return TT > VT + 1 ? VT : TT
+    }
+
+    function mT(TT) {
+      return TT.achRecent.filter((wT => null === wT.achKey || !TT.achShowcase.includes(wT.achKey)))
+    }
+  },
+  37467: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => dT
+    });
+    const dT = 10
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

@@ -1,81 +1,81 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  43457: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => px,
-      f: () => Kx,
-      j: () => cx,
-      k: () => rx,
-      o: () => Bx,
-      r: () => ox,
-      s: () => fx
+  43190: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => hT,
+      h: () => dT,
+      k: () => oT,
+      m: () => yT,
+      n: () => xT,
+      q: () => YT,
+      s: () => GT
     });
-    const Kx = 1.001,
-      rx = .501,
-      vx = .025,
-      Bx = .75,
-      ox = .375,
-      fx = 1 - (1 - Bx) / (1 - ox);
-    const cx = .08,
-      Tx = 4;
+    const dT = 1.001,
+      yT = .501,
+      rT = .025,
+      xT = .75,
+      YT = .375,
+      GT = 1 - (1 - xT) / (1 - YT);
+    const oT = .08,
+      VT = 4;
 
-    function px() {
-      const xx = rx,
-        Ex = vx,
-        Hx = xx - Ex / 2,
-        Kx = (2 * xx - 2 * Ex) / (2 * Tx - 1),
-        Bx = [];
-      for (const rx of [-Hx, Hx])
-        for (const vx of [-Hx, Hx])
-          for (let Hx = 0; Hx < Tx; Hx++) {
-            const ox = -xx + Ex + Kx * (2 * Hx + .5);
-            Bx.push([Kx, Ex, Ex, ox, rx, vx]), Bx.push([Ex, Kx, Ex, rx, ox, vx]), Bx.push([Ex, Ex, Kx, rx, vx, ox])
+    function hT() {
+      const TT = yT,
+        wT = rT,
+        NT = TT - wT / 2,
+        dT = (2 * TT - 2 * wT) / (2 * VT - 1),
+        xT = [];
+      for (const yT of [-NT, NT])
+        for (const rT of [-NT, NT])
+          for (let NT = 0; NT < VT; NT++) {
+            const YT = -TT + wT + dT * (2 * NT + .5);
+            xT.push([dT, wT, wT, YT, yT, rT]), xT.push([wT, dT, wT, yT, YT, rT]), xT.push([wT, wT, dT, yT, rT, YT])
           }
-      for (const rx of [-Hx, Hx])
-        for (const xx of [-Hx, Hx])
-          for (const Kx of [-Hx, Hx]) Bx.push([Ex, Ex, Ex, rx, xx, Kx]);
-      return Bx
+      for (const yT of [-NT, NT])
+        for (const TT of [-NT, NT])
+          for (const dT of [-NT, NT]) xT.push([wT, wT, wT, yT, TT, dT]);
+      return xT
     }
   },
-  43633: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      return void 0 === xx ? void 0 : [xx[0], xx[1], xx[2]]
+  43344: (TT, wT, NT) => {
+    function dT(TT) {
+      return void 0 === TT ? void 0 : [TT[0], TT[1], TT[2]]
     }
 
-    function rx(xx) {
-      const Ex = xx.particles;
+    function yT(TT) {
+      const wT = TT.particles;
       return {
         opts: {
-          texture: Ex.texture,
-          capacity: Ex.capacity,
-          minLifeTime: Ex.minLifeTime,
-          maxLifeTime: Ex.maxLifeTime,
-          minSize: Ex.minSize,
-          maxSize: Ex.maxSize,
-          minEmitPower: Ex.minEmitPower,
-          maxEmitPower: Ex.maxEmitPower,
-          emitRate: Ex.emitRate,
-          gravity: Kx(Ex.gravity),
-          dir1: Kx(Ex.dir1),
-          dir2: Kx(Ex.dir2),
-          colorGradients: Ex.colorGradients,
-          blendMode: Ex.blendMode
+          texture: wT.texture,
+          capacity: wT.capacity,
+          minLifeTime: wT.minLifeTime,
+          maxLifeTime: wT.maxLifeTime,
+          minSize: wT.minSize,
+          maxSize: wT.maxSize,
+          minEmitPower: wT.minEmitPower,
+          maxEmitPower: wT.maxEmitPower,
+          emitRate: wT.emitRate,
+          gravity: dT(wT.gravity),
+          dir1: dT(wT.dir1),
+          dir2: dT(wT.dir2),
+          colorGradients: wT.colorGradients,
+          blendMode: wT.blendMode
         },
-        half: [Ex.width / 2, Ex.height / 2, Ex.depth / 2]
+        half: [wT.width / 2, wT.height / 2, wT.depth / 2]
       }
     }
-    Hx.d(Ex, {
-      d: () => rx
+    NT.d(wT, {
+      d: () => yT
     })
   },
-  43624: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      g: () => Kx
+  43338: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => yT,
+      f: () => dT
     });
-    const Kx = 130,
-      rx = {
+    const dT = 130,
+      yT = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -230,38 +230,38 @@ export const modules = {
         }
       }
   },
-  42793: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => fx,
-      c: () => ox
+  42568: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT,
+      g: () => YT
     });
-    var Kx = Hx(142);
-    const rx = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let vx = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      Bx = rx;
+    var dT = NT(147);
+    const yT = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let rT = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      xT = yT;
     new Map, new Map, new Map;
 
-    function ox(xx) {
-      var Ex;
-      return null !== (Ex = (0, Kx.b)(vx, xx)) && void 0 !== Ex ? Ex : null
+    function YT(TT) {
+      var wT;
+      return null !== (wT = (0, dT.b)(rT, TT)) && void 0 !== wT ? wT : null
     }
 
-    function fx(xx) {
-      var Ex;
-      return null !== (Ex = (0, Kx.b)(Bx, xx)) && void 0 !== Ex ? Ex : null
+    function GT(TT) {
+      var wT;
+      return null !== (wT = (0, dT.b)(xT, TT)) && void 0 !== wT ? wT : null
     }
   },
-  43621: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => fx,
-      e: () => Tx,
-      f: () => cx,
-      h: () => hx
+  43335: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => GT,
+      g: () => VT,
+      j: () => oT,
+      l: () => mT
     });
-    var Kx = Hx(142),
-      rx = Hx(3058),
-      vx = Hx(43624);
-    const Bx = {
+    var dT = NT(147),
+      yT = NT(3126),
+      rT = NT(43338);
+    const xT = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -385,224 +385,224 @@ export const modules = {
           head_21_4: 131
         }
       },
-      ox = ["hat", "head"];
-    class fx {
+      YT = ["hat", "head"];
+    class GT {
       constructor() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = xx, this.pose = {
+        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = TT, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.KY = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.VR = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(xx) {
-        var Ex;
+      step(TT) {
+        var wT;
         const {
-          feet: Hx,
-          heading: Kx,
-          tuning: rx
-        } = xx, vx = Math.min(Math.max(xx.dt, 0), .1), {
-          pose: Bx,
-          KY: ox,
-          target: fx
+          feet: NT,
+          heading: dT,
+          tuning: yT
+        } = TT, rT = Math.min(Math.max(TT.dt, 0), .1), {
+          pose: xT,
+          VR: YT,
+          target: GT
         } = this;
-        if (this.started && vx > 0) {
-          const xx = Math.hypot(Hx[0] - this.lastFeet[0], Hx[1] - this.lastFeet[1], Hx[2] - this.lastFeet[2]);
-          this.speed += (xx / vx - this.speed) * Math.min(vx / .15, 1)
+        if (this.started && rT > 0) {
+          const TT = Math.hypot(NT[0] - this.lastFeet[0], NT[1] - this.lastFeet[1], NT[2] - this.lastFeet[2]);
+          this.speed += (TT / rT - this.speed) * Math.min(rT / .15, 1)
         }
-        this.lastFeet[0] = Hx[0], this.lastFeet[1] = Hx[1], this.lastFeet[2] = Hx[2];
-        const Tx = this.speed > .3;
-        this.stillS = Tx ? 0 : this.stillS + vx;
-        const px = this.stillS >= .6 && !this.tricking(rx) ? "perched" : "flying";
-        "flying" === px && "perched" === Bx.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += vx, this.stepTrick(rx, "flying" === px && Tx && this.sinceTakeOffS >= .4, vx), Bx.mode = px, Bx.moving = Tx;
-        const Px = Math.sin(Kx),
-          Zx = Math.cos(Kx);
-        "perched" === px ? (hx(fx, Hx, rx.perchOffset, Px, Zx), fx[1] += xx.headTopY - Hx[1]) : (hx(fx, Hx, rx.followOffset, Px, Zx), fx[1] += cx(rx, xx.timeS));
+        this.lastFeet[0] = NT[0], this.lastFeet[1] = NT[1], this.lastFeet[2] = NT[2];
+        const VT = this.speed > .3;
+        this.stillS = VT ? 0 : this.stillS + rT;
+        const hT = this.stillS >= .6 && !this.tricking(yT) ? "perched" : "flying";
+        "flying" === hT && "perched" === xT.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += rT, this.stepTrick(yT, "flying" === hT && VT && this.sinceTakeOffS >= .4, rT), xT.mode = hT, xT.moving = VT;
+        const WT = Math.sin(dT),
+          BT = Math.cos(dT);
+        "perched" === hT ? (mT(GT, NT, yT.perchOffset, WT, BT), GT[1] += TT.headTopY - NT[1]) : (mT(GT, NT, yT.followOffset, WT, BT), GT[1] += oT(yT, TT.timeS));
         const {
-          pos: jx
-        } = Bx, Yx = Math.hypot(fx[0] - jx[0], fx[1] - jx[1], fx[2] - jx[2]);
-        if (!this.started || Yx > 8 || "perched" === px && (this.perchLocked || Yx < .05)) this.perchLocked = this.started && "perched" === px, jx[0] = fx[0], jx[1] = fx[1], jx[2] = fx[2], ox[0] = ox[1] = ox[2] = 0;
+          pos: FT
+        } = xT, RT = Math.hypot(GT[0] - FT[0], GT[1] - FT[1], GT[2] - FT[2]);
+        if (!this.started || RT > 8 || "perched" === hT && (this.perchLocked || RT < .05)) this.perchLocked = this.started && "perched" === hT, FT[0] = GT[0], FT[1] = GT[1], FT[2] = GT[2], YT[0] = YT[1] = YT[2] = 0;
         else {
-          const xx = rx.followStiffness;
-          for (let Ex = 0; Ex < 3; Ex++) ox[Ex] += (xx * xx * (fx[Ex] - jx[Ex]) - 2 * xx * ox[Ex]) * vx, jx[Ex] += ox[Ex] * vx
+          const TT = yT.followStiffness;
+          for (let wT = 0; wT < 3; wT++) YT[wT] += (TT * TT * (GT[wT] - FT[wT]) - 2 * TT * YT[wT]) * rT, FT[wT] += YT[wT] * rT
         }
-        const Sx = Kx + rx.yawOffset;
-        var dx;
-        return this.started ? Bx.yaw += ((dx = Sx - Bx.yaw) - 2 * Math.PI * Math.round(dx / (2 * Math.PI))) * Math.min(8 * vx, 1) : Bx.yaw = Sx, this.started = !0, Bx.seated = "perched" === px && this.perchLocked, Bx.clip = null === (Ex = rx.clips) || void 0 === Ex ? void 0 : Ex[this.Xr(px, rx)], Bx
+        const ST = dT + yT.yawOffset;
+        var AT;
+        return this.started ? xT.yaw += ((AT = ST - xT.yaw) - 2 * Math.PI * Math.round(AT / (2 * Math.PI))) * Math.min(8 * rT, 1) : xT.yaw = ST, this.started = !0, xT.seated = "perched" === hT && this.perchLocked, xT.clip = null === (wT = yT.clips) || void 0 === wT ? void 0 : wT[this.ey(hT, yT)], xT
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(xx) {
-        return void 0 !== xx.trick && this.trickS < xx.trick.lengthS
+      tricking(TT) {
+        return void 0 !== TT.trick && this.trickS < TT.trick.lengthS
       }
-      stepTrick(xx, Ex, Hx) {
-        var Kx;
-        this.trickS += Hx;
+      stepTrick(TT, wT, NT) {
+        var dT;
+        this.trickS += NT;
         const {
-          trick: rx
-        } = xx;
-        rx && void 0 !== (null === (Kx = xx.clips) || void 0 === Kx ? void 0 : Kx.trick) && Ex && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(rx)), this.untilTrickS -= Hx, this.untilTrickS <= 0 && !this.tricking(xx) && (this.trickS = 0, this.untilTrickS = this.trickGap(rx)))
+          trick: yT
+        } = TT;
+        yT && void 0 !== (null === (dT = TT.clips) || void 0 === dT ? void 0 : dT.trick) && wT && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(yT)), this.untilTrickS -= NT, this.untilTrickS <= 0 && !this.tricking(TT) && (this.trickS = 0, this.untilTrickS = this.trickGap(yT)))
       }
-      trickGap(xx) {
+      trickGap(TT) {
         let {
-          minGapS: Ex,
-          maxGapS: Hx
-        } = xx;
-        return Ex + (Hx - Ex) * this.random()
+          minGapS: wT,
+          maxGapS: NT
+        } = TT;
+        return wT + (NT - wT) * this.random()
       }
-      Xr(xx, Ex) {
-        return "perched" === xx ? this.perchLocked ? "perch" : "land" : this.tricking(Ex) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      ey(TT, wT) {
+        return "perched" === TT ? this.perchLocked ? "perch" : "land" : this.tricking(wT) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function cx(xx, Ex) {
-      return xx.bobAmplitude * Math.sin(2 * Math.PI * xx.bobHz * Ex)
+    function oT(TT, wT) {
+      return TT.bobAmplitude * Math.sin(2 * Math.PI * TT.bobHz * wT)
     }
 
-    function Tx(xx, Ex) {
-      let Hx = vx.g;
-      for (const vx of ox) {
-        const ox = xx[vx];
-        if (void 0 === ox) continue;
-        const fx = (0, Kx.b)(Bx[vx], ox);
-        void 0 !== fx && fx > Hx && !px((0, Kx.b)(rx.e[vx], ox), Ex) && (Hx = fx)
+    function VT(TT, wT) {
+      let NT = rT.f;
+      for (const rT of YT) {
+        const YT = TT[rT];
+        if (void 0 === YT) continue;
+        const GT = (0, dT.b)(xT[rT], YT);
+        void 0 !== GT && GT > NT && !hT((0, dT.b)(yT.e[rT], YT), wT) && (NT = GT)
       }
-      return (Hx - vx.g) / 64
+      return (NT - rT.f) / 64
     }
 
-    function px(xx, Ex) {
-      var Hx;
-      const Kx = null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.attachments) && void 0 !== Hx ? Hx : [];
-      return Kx.length > 0 && Kx.every((xx => {
-        var Hx, Kx;
-        return null !== (Hx = null === (Kx = xx.hideOnArmourPartsEquip) || void 0 === Kx ? void 0 : Kx.some(Ex)) && void 0 !== Hx && Hx
+    function hT(TT, wT) {
+      var NT;
+      const dT = null !== (NT = null === TT || void 0 === TT ? void 0 : TT.attachments) && void 0 !== NT ? NT : [];
+      return dT.length > 0 && dT.every((TT => {
+        var NT, dT;
+        return null !== (NT = null === (dT = TT.hideOnArmourPartsEquip) || void 0 === dT ? void 0 : dT.some(wT)) && void 0 !== NT && NT
       }))
     }
 
-    function hx(xx, Ex, Hx, Kx, rx) {
-      const [vx, Bx, ox] = Hx;
-      xx[0] = Ex[0] + vx * rx + ox * Kx, xx[1] = Ex[1] + Bx, xx[2] = Ex[2] - vx * Kx + ox * rx
+    function mT(TT, wT, NT, dT, yT) {
+      const [rT, xT, YT] = NT;
+      TT[0] = wT[0] + rT * yT + YT * dT, TT[1] = wT[1] + xT, TT[2] = wT[2] - rT * dT + YT * yT
     }
   },
-  7227: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Tx,
-      g: () => px
+  7303: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => VT,
+      i: () => hT
     });
-    var Kx = Hx(7234),
-      rx = Hx(25);
-    const vx = .25,
-      Bx = .85,
-      ox = .02,
-      fx = .01;
+    var dT = NT(7311),
+      yT = NT(26);
+    const rT = .25,
+      xT = .85,
+      YT = .02,
+      GT = .01;
 
-    function cx(xx, Ex, Hx, Kx, rx, vx, ox) {
+    function oT(TT, wT, NT, dT, yT, rT, YT) {
       const {
-        waveform: fx,
-        pitchHz: cx,
-        attackMs: Tx,
-        releaseMs: px,
-        lowpassHz: hx
-      } = Hx, Px = rx + Kx.durationMs / 1e3, Zx = cx * 2 ** (Kx.semitones / 12), jx = xx.createOscillator();
-      jx.type = fx, jx.frequency.setValueAtTime(Zx, rx), jx.frequency.exponentialRampToValueAtTime(Zx * 2 ** (Kx.glideSemitones / 12), Px);
-      const Yx = rx + Math.min(Tx, Kx.durationMs) / 1e3,
-        Sx = xx.createGain();
-      Sx.gain.setValueAtTime(0, rx), Sx.gain.linearRampToValueAtTime(vx, Yx), Sx.gain.linearRampToValueAtTime(vx * Bx, Math.max(Yx, Px - px / 1e3)), Sx.gain.linearRampToValueAtTime(0, Px);
-      const dx = [jx];
-      if (null !== hx) {
-        const Ex = xx.createBiquadFilter();
-        Ex.type = "lowpass", Ex.frequency.value = hx, dx.push(Ex)
+        waveform: GT,
+        pitchHz: oT,
+        attackMs: VT,
+        releaseMs: hT,
+        lowpassHz: mT
+      } = NT, WT = yT + dT.durationMs / 1e3, BT = oT * 2 ** (dT.semitones / 12), FT = TT.createOscillator();
+      FT.type = GT, FT.frequency.setValueAtTime(BT, yT), FT.frequency.exponentialRampToValueAtTime(BT * 2 ** (dT.glideSemitones / 12), WT);
+      const RT = yT + Math.min(VT, dT.durationMs) / 1e3,
+        ST = TT.createGain();
+      ST.gain.setValueAtTime(0, yT), ST.gain.linearRampToValueAtTime(rT, RT), ST.gain.linearRampToValueAtTime(rT * xT, Math.max(RT, WT - hT / 1e3)), ST.gain.linearRampToValueAtTime(0, WT);
+      const AT = [FT];
+      if (null !== mT) {
+        const wT = TT.createBiquadFilter();
+        wT.type = "lowpass", wT.frequency.value = mT, AT.push(wT)
       }
-      dx.push(Sx, Ex);
-      for (let Bx = 1; Bx < dx.length; Bx++) dx[Bx - 1].connect(dx[Bx]);
-      return jx.onended = () => {
-        for (const xx of dx.slice(0, -1)) xx.disconnect();
-        ox()
-      }, jx.start(rx), jx.stop(Px), jx
+      AT.push(ST, wT);
+      for (let xT = 1; xT < AT.length; xT++) AT[xT - 1].connect(AT[xT]);
+      return FT.onended = () => {
+        for (const TT of AT.slice(0, -1)) TT.disconnect();
+        YT()
+      }, FT.start(yT), FT.stop(WT), FT
     }
 
-    function Tx(xx, Ex, Hx, Kx, rx, Bx) {
-      if (0 === Kx.length) return Bx(), () => {};
-      const Tx = vx * Hx.volume * rx,
-        px = xx.createGain();
-      px.connect(Ex);
-      const hx = xx.currentTime + ox,
-        Px = new Set;
-      for (const vx of Kx) {
-        const Ex = cx(xx, px, Hx, vx, hx + vx.atMs / 1e3, Tx * vx.level, (() => {
-          Px.delete(Ex), 0 === Px.size && (px.disconnect(), Bx())
+    function VT(TT, wT, NT, dT, yT, xT) {
+      if (0 === dT.length) return xT(), () => {};
+      const VT = rT * NT.volume * yT,
+        hT = TT.createGain();
+      hT.connect(wT);
+      const mT = TT.currentTime + YT,
+        WT = new Set;
+      for (const rT of dT) {
+        const wT = oT(TT, hT, NT, rT, mT + rT.atMs / 1e3, VT * rT.level, (() => {
+          WT.delete(wT), 0 === WT.size && (hT.disconnect(), xT())
         }));
-        Px.add(Ex)
+        WT.add(wT)
       }
       return () => {
-        const Ex = xx.currentTime;
-        px.gain.setTargetAtTime(0, Ex, fx);
-        for (const xx of Px) try {
-          xx.stop(Ex + 5 * fx)
+        const wT = TT.currentTime;
+        hT.gain.setTargetAtTime(0, wT, GT);
+        for (const TT of WT) try {
+          TT.stop(wT + 5 * GT)
         } catch {}
       }
     }
 
-    function px(xx, Ex) {
-      var Hx;
-      const vx = Kx.Howler.ctx,
-        Bx = Kx.Howler.masterGain;
-      if (!vx || !Bx || !rx.d.get("soundOnFromAd")) return () => {};
-      const ox = Kx.Howler;
-      return null === (Hx = ox._autoResume) || void 0 === Hx || Hx.call(ox), Tx(vx, Bx, xx, Ex, rx.d.get("soundVolume"), (() => {
-        var xx;
-        null === (xx = ox._autoSuspend) || void 0 === xx || xx.call(ox)
+    function hT(TT, wT) {
+      var NT;
+      const rT = dT.Howler.ctx,
+        xT = dT.Howler.masterGain;
+      if (!rT || !xT || !yT.b.get("soundOnFromAd")) return () => {};
+      const YT = dT.Howler;
+      return null === (NT = YT._autoResume) || void 0 === NT || NT.call(YT), VT(rT, xT, TT, wT, yT.b.get("soundVolume"), (() => {
+        var TT;
+        null === (TT = YT._autoSuspend) || void 0 === TT || TT.call(YT)
       }))
     }
   },
-  64126: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      closeClientGame: () => QE,
-      createDefaultClientPlugins: () => bE
+  64080: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      closeClientGame: () => lw,
+      createDefaultClientPlugins: () => Uw
     });
-    var Kx = Hx(468);
+    var dT = NT(433);
 
-    function rx() {
-      let xx;
+    function yT() {
+      let TT;
       return {
-        onCreate(Ex) {
-          xx = Ex
+        onCreate(wT) {
+          TT = wT
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(Ex, Hx, rx, vx, Bx, ox) {
-          var fx, cx;
-          if ("Iron Chest" !== xx.getMetaInfo(Bx).rootName) return;
-          if (!xx.hasEffect(Ex, "Thief")) return;
-          const Tx = xx.getBlockData(Hx, rx, vx);
-          return xx.getPlayerDbId(Ex) !== (null === Tx || void 0 === Tx || null === (fx = Tx.persisted) || void 0 === fx || null === (cx = fx.shared) || void 0 === cx ? void 0 : cx.ownerDbId) ? (xx.sendMessage(Ex, [{
+        onPlayerAttemptAltAction(wT, NT, yT, rT, xT, YT) {
+          var GT, oT;
+          if ("Iron Chest" !== TT.getMetaInfo(xT).rootName) return;
+          if (!TT.hasEffect(wT, "Thief")) return;
+          const VT = TT.getBlockData(NT, yT, rT);
+          return TT.getPlayerDbId(wT) !== (null === VT || void 0 === VT || null === (GT = VT.persisted) || void 0 === GT || null === (oT = GT.shared) || void 0 === oT ? void 0 : oT.ownerDbId) ? (TT.sendMessage(wT, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: Kx.A.redUiText
+              color: dT.y.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var vx = Hx(3722),
-      Bx = Hx(759);
-    const ox = 8.4,
-      fx = 1e-4,
-      cx = .15,
-      Tx = .04,
-      px = [.12, .04, .12],
-      hx = 26,
-      Px = {
+    var rT = NT(3777),
+      xT = NT(757);
+    const YT = 8.4,
+      GT = 1e-4,
+      oT = .15,
+      VT = .04,
+      hT = [.12, .04, .12],
+      mT = 26,
+      WT = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: fx,
-        maxLifeTime: fx,
+        minLifeTime: GT,
+        maxLifeTime: GT,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -615,9 +615,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: vx.f.Standard
+        blendMode: rT.g.Standard
       },
-      Zx = {
+      BT = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -627,7 +627,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: hx,
+        emitRate: mT,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -641,159 +641,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: vx.f.Standard
+        blendMode: rT.g.Standard
       },
-      jx = [0, 0, 0],
-      Yx = [0, 0, 0];
+      FT = [0, 0, 0],
+      RT = [0, 0, 0];
 
-    function Sx(xx) {
-      const Ex = new Map;
-      let Hx = null;
+    function ST(TT) {
+      const wT = new Map;
+      let NT = null;
 
-      function Kx(xx) {
-        var Ex, Hx;
-        null === (Ex = xx.bubbles) || void 0 === Ex || Ex.stop(), null === (Hx = xx.fish) || void 0 === Hx || Hx.stop()
+      function dT(TT) {
+        var wT, NT;
+        null === (wT = TT.bubbles) || void 0 === wT || wT.stop(), null === (NT = TT.fish) || void 0 === NT || NT.stop()
       }
 
-      function rx(Hx) {
-        if (!Hx.readDrawnPosition(xx, Yx)) {
-          for (const xx of Ex.values()) {
-            var Kx;
-            null === (Kx = xx.bubbles) || void 0 === Kx || Kx.setEmitRate(0)
+      function yT(NT) {
+        if (!NT.readDrawnPosition(TT, RT)) {
+          for (const TT of wT.values()) {
+            var dT;
+            null === (dT = TT.bubbles) || void 0 === dT || dT.setEmitRate(0)
           }
           return
         }
-        const rx = performance.now();
-        for (const [xx, Bx] of Ex) {
-          var vx;
-          if (null === (vx = Bx.bubbles) || void 0 === vx || vx.setEmitRate(0), !Hx.readDrawnPosition(xx, jx)) continue;
-          if (!((jx[0] - Yx[0]) ** 2 + (jx[1] - Yx[1]) ** 2 + (jx[2] - Yx[2]) ** 2 < 900)) continue;
-          const Ex = Math.max(0, Bx.biteAt - rx),
-            Kx = Bx.approachDurationMs > 0 ? Math.min(1, 1 - Ex / Bx.approachDurationMs) : 1,
-            fx = (Bx.approachDurationMs - Ex) / 1e3,
-            Sx = Bx.phase + .25 * Math.sin(1.7 * fx + Bx.phase),
-            dx = Math.min(Bx.approachDurationMs / 3e3 * 2.8, ox) * (1 - Kx) * (1 + .15 * Math.sin(2.1 * fx + Bx.phase)),
-            Gx = Math.min(1, 4 * (1 - Kx)),
-            ux = (.45 * Math.sin(4.1 * fx + Bx.phase) + .18 * Math.sin(9.7 * fx + 2 * Bx.phase)) * Gx,
-            ax = jx[0] + Math.cos(Sx) * dx - Math.sin(Sx) * ux,
-            Rx = Math.ceil(Bx.surfaceY),
-            tx = jx[2] + Math.sin(Sx) * dx + Math.cos(Sx) * ux,
+        const yT = performance.now();
+        for (const [TT, xT] of wT) {
+          var rT;
+          if (null === (rT = xT.bubbles) || void 0 === rT || rT.setEmitRate(0), !NT.readDrawnPosition(TT, FT)) continue;
+          if (!((FT[0] - RT[0]) ** 2 + (FT[1] - RT[1]) ** 2 + (FT[2] - RT[2]) ** 2 < 900)) continue;
+          const wT = Math.max(0, xT.biteAt - yT),
+            dT = xT.approachDurationMs > 0 ? Math.min(1, 1 - wT / xT.approachDurationMs) : 1,
+            GT = (xT.approachDurationMs - wT) / 1e3,
+            ST = xT.phase + .25 * Math.sin(1.7 * GT + xT.phase),
+            AT = Math.min(xT.approachDurationMs / 3e3 * 2.8, YT) * (1 - dT) * (1 + .15 * Math.sin(2.1 * GT + xT.phase)),
+            DT = Math.min(1, 4 * (1 - dT)),
+            MT = (.45 * Math.sin(4.1 * GT + xT.phase) + .18 * Math.sin(9.7 * GT + 2 * xT.phase)) * DT,
+            uT = FT[0] + Math.cos(ST) * AT - Math.sin(ST) * MT,
+            fT = Math.ceil(xT.surfaceY),
+            kT = FT[2] + Math.sin(ST) * AT + Math.cos(ST) * MT,
             {
-              fishAt: Ax,
-              bubblesAt: bx
-            } = Bx;
-          Ax[0] = bx[0] = ax, Ax[1] = Rx + cx, bx[1] = Rx + Tx, Ax[2] = bx[2] = tx, Bx.fish ??= Hx.createParticles(Px, {
-            pos: Ax
-          }), Bx.fish.moveTo(Ax), Bx.fish.emit(1), Bx.bubbles ??= Hx.createParticles(Zx, {
-            pos: bx,
-            half: px
-          }), Bx.bubbles.moveTo(bx), Bx.bubbles.setEmitRate(hx + 32 * (.5 + .5 * Math.sin(9 * fx + Bx.phase)) ** 4 + 13 * Kx)
+              fishAt: XT,
+              bubblesAt: UT
+            } = xT;
+          XT[0] = UT[0] = uT, XT[1] = fT + oT, UT[1] = fT + VT, XT[2] = UT[2] = kT, xT.fish ??= NT.createParticles(WT, {
+            pos: XT
+          }), xT.fish.moveTo(XT), xT.fish.emit(1), xT.bubbles ??= NT.createParticles(BT, {
+            pos: UT,
+            half: hT
+          }), xT.bubbles.moveTo(UT), xT.bubbles.setEmitRate(mT + 32 * (.5 + .5 * Math.sin(9 * GT + xT.phase)) ** 4 + 13 * dT)
         }
       }
       return {
-        onCreate(xx) {
-          Hx = xx
+        onCreate(TT) {
+          NT = TT
         },
         onAfterRender() {
-          Hx && rx(Hx)
+          NT && yT(NT)
         },
         onClose() {
-          for (const xx of Ex.values()) Kx(xx);
-          Ex.clear(), Hx = null
+          for (const TT of wT.values()) dT(TT);
+          wT.clear(), NT = null
         },
-        onReceivedMessageFromServer(xx, Hx) {
-          if (xx !== Bx.u) return;
+        onReceivedMessageFromServer(TT, NT) {
+          if (TT !== xT.z) return;
           const {
-            hookId: rx,
-            waiting: vx
-          } = Hx;
-          if (vx) Ex.has(rx) || Ex.set(rx, {
+            hookId: yT,
+            waiting: rT
+          } = NT;
+          if (rT) wT.has(yT) || wT.set(yT, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + vx.remainingMs,
-            approachDurationMs: vx.durationMs,
-            surfaceY: vx.surfaceY,
+            biteAt: performance.now() + rT.remainingMs,
+            approachDurationMs: rT.durationMs,
+            surfaceY: rT.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const xx = Ex.get(rx);
-            xx && Kx(xx), Ex.delete(rx)
+            const TT = wT.get(yT);
+            TT && dT(TT), wT.delete(yT)
           }
         }
       }
     }
-    var dx = Hx(7227),
-      Gx = Hx(7210);
+    var AT = NT(7303),
+      DT = NT(7290);
 
-    function ux(xx) {
-      let Ex, Hx = null,
-        Kx = null;
-      const rx = () => {
-        var xx;
-        null === (xx = Kx) || void 0 === xx || xx(), Kx = null
+    function MT(TT) {
+      let wT, NT = null,
+        dT = null;
+      const yT = () => {
+        var TT;
+        null === (TT = dT) || void 0 === TT || TT(), dT = null
       };
       return {
-        onCreate(Kx) {
-          Ex = Kx, Hx = Ex.getClientOption(xx, "dialogue")
+        onCreate(dT) {
+          wT = dT, NT = wT.getClientOption(TT, "dialogue")
         },
         onAfterRender() {
-          if (!Ex) return;
-          const vx = Ex.getClientOption(xx, "dialogue");
-          if (vx === Hx) return;
-          if (Hx = vx, rx(), !vx || !1 === vx.animateIn) return;
+          if (!wT) return;
+          const rT = wT.getClientOption(TT, "dialogue");
+          if (rT === NT) return;
+          if (NT = rT, yT(), !rT || !1 === rT.animateIn) return;
           const {
-            plan: Bx,
-            synth: ox
-          } = (0, Gx.f)(vx);
-          ox && (Kx = (0, dx.g)(ox, Bx.blips))
+            plan: xT,
+            synth: YT
+          } = (0, DT.e)(rT);
+          YT && (dT = (0, AT.i)(YT, xT.blips))
         },
-        onClose: rx
+        onClose: yT
       }
     }
-    var ax = Hx(64128);
-    const Rx = [
+    var uT = NT(64083);
+    const fT = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      tx = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      Ax = [0, 1, 2, 0, 2, 3];
+      kT = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      XT = [0, 1, 2, 0, 2, 3];
 
-    function bx(xx, Ex, Hx) {
-      var Kx;
-      let [rx, vx, Bx] = Ex;
-      if (xx.hasPackModel("Furnace")) return null;
-      const ox = ((null !== (Kx = xx.getMetaInfo(Hx).rot) && void 0 !== Kx ? Kx : 1) - 1) * Math.PI / 2,
-        fx = Math.PI + ox,
-        cx = Math.cos(fx),
-        Tx = Math.sin(fx),
-        px = [];
-      for (const [Zx, jx] of Rx) px.push(Zx * cx, jx, -Zx * Tx);
-      const hx = {
-          positions: px,
-          indices: Ax,
-          uvs: tx
+    function UT(TT, wT, NT) {
+      var dT;
+      let [yT, rT, xT] = wT;
+      if (TT.hasPackModel("Furnace")) return null;
+      const YT = ((null !== (dT = TT.getMetaInfo(NT).rot) && void 0 !== dT ? dT : 1) - 1) * Math.PI / 2,
+        GT = Math.PI + YT,
+        oT = Math.cos(GT),
+        VT = Math.sin(GT),
+        hT = [];
+      for (const [BT, FT] of fT) hT.push(BT * oT, FT, -BT * VT);
+      const mT = {
+          positions: hT,
+          indices: XT,
+          uvs: kT
         },
-        Px = [rx + .5 + .51 * Math.sin(ox), vx + .375, Bx + .5 + .51 * Math.cos(ox)];
-      return xx.createGameMesh(hx, {
+        WT = [yT + .5 + .51 * Math.sin(YT), rT + .375, xT + .5 + .51 * Math.cos(YT)];
+      return TT.createGameMesh(mT, {
         kind: "furnaceFire"
-      }, Px)
+      }, WT)
     }
 
-    function Qx(xx) {
-      return Math.floor(xx / 200) % 3
+    function lT(TT) {
+      return Math.floor(TT / 200) % 3
     }
 
-    function nx(xx, Ex, Hx) {
-      xx.setGameMesh(Ex, {
-        uvOffset: [0, Hx / 3]
+    function bT(TT, wT, NT) {
+      TT.setGameMesh(wT, {
+        uvOffset: [0, NT / 3]
       })
     }
-    const wx = [.12, .025, .12],
-      Dx = [{
+    const gT = [.12, .025, .12],
+      eT = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -806,7 +806,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: vx.f.Standard,
+          blendMode: rT.g.Standard,
           soft: !0
         },
         perSecond: 7
@@ -823,144 +823,144 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: vx.f.Add,
+          blendMode: rT.g.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class Fx {
+    class LT {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(xx, Ex) {
-        const Hx = xx.getBlockId(Ex[0], Ex[1], Ex[2]);
-        if ("Furnace" !== xx.getMetaInfo(Hx).rootName) return;
-        const Kx = performance.now();
-        let rx = this.smokes.find((xx => xx.pos[0] === Ex[0] && xx.pos[1] === Ex[1] && xx.pos[2] === Ex[2] && xx.fT === Hx));
-        if (rx || (rx = {
-            pos: [Ex[0], Ex[1], Ex[2]],
-            fT: Hx,
-            endMs: Kx,
+      start(TT, wT) {
+        const NT = TT.getBlockId(wT[0], wT[1], wT[2]);
+        if ("Furnace" !== TT.getMetaInfo(NT).rootName) return;
+        const dT = performance.now();
+        let yT = this.smokes.find((TT => TT.pos[0] === wT[0] && TT.pos[1] === wT[1] && TT.pos[2] === wT[2] && TT.mV === NT));
+        if (yT || (yT = {
+            pos: [wT[0], wT[1], wT[2]],
+            mV: NT,
+            endMs: dT,
             lastBurstMs: -1 / 0,
-            pending: new Array(Dx.length).fill(0),
-            fire: bx(xx, Ex, Hx)
-          }, this.smokes.push(rx), null !== rx.fire && (nx(xx, rx.fire, Qx(Kx)), this.shownFireFrame = -1)), rx.endMs = Kx + 6e3, this.smokes.length > 4) {
-          const Ex = this.smokes.reduce(((xx, Ex) => Ex.endMs < xx.endMs ? Ex : xx));
-          Xx(xx, Ex), this.smokes.splice(this.smokes.indexOf(Ex), 1)
+            pending: new Array(eT.length).fill(0),
+            fire: UT(TT, wT, NT)
+          }, this.smokes.push(yT), null !== yT.fire && (bT(TT, yT.fire, lT(dT)), this.shownFireFrame = -1)), yT.endMs = dT + 6e3, this.smokes.length > 4) {
+          const wT = this.smokes.reduce(((TT, wT) => wT.endMs < TT.endMs ? wT : TT));
+          ET(TT, wT), this.smokes.splice(this.smokes.indexOf(wT), 1)
         }
-        Kx - rx.lastBurstMs >= 300 && (rx.lastBurstMs = Kx, Dx.forEach(((xx, Ex) => {
-          rx.pending[Ex] += xx.style.count
+        dT - yT.lastBurstMs >= 300 && (yT.lastBurstMs = dT, eT.forEach(((TT, wT) => {
+          yT.pending[wT] += TT.style.count
         })))
       }
-      onAfterRender(xx, Ex) {
+      onAfterRender(TT, wT) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const Hx = performance.now();
-        this.smokes = this.smokes.filter((Ex => {
-          const [Kx, rx, vx] = Ex.pos, Bx = Hx < Ex.endMs && xx.getBlockId(Kx, rx, vx) === Ex.fT;
-          return Bx || Xx(xx, Ex), Bx
+        const NT = performance.now();
+        this.smokes = this.smokes.filter((wT => {
+          const [dT, yT, rT] = wT.pos, xT = NT < wT.endMs && TT.getBlockId(dT, yT, rT) === wT.mV;
+          return xT || ET(TT, wT), xT
         }));
-        const Kx = Qx(Hx);
-        if (Kx !== this.shownFireFrame) {
-          this.shownFireFrame = Kx;
-          for (const Ex of this.smokes) null !== Ex.fire && nx(xx, Ex.fire, Kx)
+        const dT = lT(NT);
+        if (dT !== this.shownFireFrame) {
+          this.shownFireFrame = dT;
+          for (const wT of this.smokes) null !== wT.fire && bT(TT, wT.fire, dT)
         }
-        if (!xx.particlesEnabled()) {
-          for (const xx of this.smokes) xx.pending.fill(0);
+        if (!TT.particlesEnabled()) {
+          for (const TT of this.smokes) TT.pending.fill(0);
           return
         }
-        const rx = Math.min(Ex, 250) / 1e3;
-        for (const vx of this.smokes) {
-          const [Ex, Kx, Bx] = vx.pos;
-          if (0 !== xx.getBlockId(Ex, Kx + 1, Bx)) {
-            vx.pending.fill(0);
+        const yT = Math.min(wT, 250) / 1e3;
+        for (const rT of this.smokes) {
+          const [wT, dT, xT] = rT.pos;
+          if (0 !== TT.getBlockId(wT, dT + 1, xT)) {
+            rT.pending.fill(0);
             continue
           }
-          const ox = (vx.endMs - Hx) / 6e3,
-            fx = this.centre;
-          fx[0] = Ex + .5, fx[1] = Kx + 1.275, fx[2] = Bx + .5, Dx.forEach(((Ex, Hx) => {
-            vx.pending[Hx] += Ex.perSecond * ox * rx;
-            const Kx = Math.floor(vx.pending[Hx]);
-            Kx > 0 && this.emit(xx, Hx, fx, Kx) && (vx.pending[Hx] -= Kx)
+          const YT = (rT.endMs - NT) / 6e3,
+            GT = this.centre;
+          GT[0] = wT + .5, GT[1] = dT + 1.275, GT[2] = xT + .5, eT.forEach(((wT, NT) => {
+            rT.pending[NT] += wT.perSecond * YT * yT;
+            const dT = Math.floor(rT.pending[NT]);
+            dT > 0 && this.emit(TT, NT, GT, dT) && (rT.pending[NT] -= dT)
           }))
         }
       }
-      dispose(xx) {
-        for (const Hx of this.smokes) Xx(xx, Hx);
+      dispose(TT) {
+        for (const NT of this.smokes) ET(TT, NT);
         this.smokes = [];
-        for (const Hx of null !== (Ex = this.puffers) && void 0 !== Ex ? Ex : []) {
-          var Ex;
-          Hx.dispose()
+        for (const NT of null !== (wT = this.puffers) && void 0 !== wT ? wT : []) {
+          var wT;
+          NT.dispose()
         }
         this.puffers = null
       }
-      emit(xx, Ex, Hx, Kx) {
-        return this.puffers ??= Dx.map((xx => {
+      emit(TT, wT, NT, dT) {
+        return this.puffers ??= eT.map((TT => {
           let {
-            style: Ex,
-            perSecond: Hx
-          } = xx;
-          const Kx = (Ex.count / .3 + Hx) * Ex.life[1];
-          return new ax.c(Ex, Math.ceil(4 * Kx), wx)
-        })), this.puffers[Ex].emit(xx, Hx, this.renderFrame, Kx)
+            style: wT,
+            perSecond: NT
+          } = TT;
+          const dT = (wT.count / .3 + NT) * wT.life[1];
+          return new uT.e(wT, Math.ceil(4 * dT), gT)
+        })), this.puffers[wT].emit(TT, NT, this.renderFrame, dT)
       }
     }
 
-    function Xx(xx, Ex) {
-      null !== Ex.fire && (xx.disposeGameMesh(Ex.fire), Ex.fire = null)
+    function ET(TT, wT) {
+      null !== wT.fire && (TT.disposeGameMesh(wT.fire), wT.fire = null)
     }
 
-    function qx() {
-      let xx;
-      const Ex = new Fx;
+    function iT() {
+      let TT;
+      const wT = new LT;
       return {
-        onCreate(Ex) {
-          xx = Ex
+        onCreate(wT) {
+          TT = wT
         },
-        onReceivedMessageFromServer(Hx, Kx) {
-          Hx === Bx.w && Ex.start(xx, Kx)
+        onReceivedMessageFromServer(NT, dT) {
+          NT === xT.D && wT.start(TT, dT)
         },
-        onAfterRender(Hx) {
-          Ex.onAfterRender(xx, Hx)
+        onAfterRender(NT) {
+          wT.onAfterRender(TT, NT)
         },
         onClose() {
-          Ex.dispose(xx)
+          wT.dispose(TT)
         }
       }
     }
-    var gx = Hx(873),
-      Vx = Hx(42793),
-      Ix = Hx(43621),
-      lx = Hx(43633);
-    class yx {
-      constructor(xx, Ex, Hx) {
-        this.api = xx, this.wearer = Ex, this.name = Hx, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new Ix.d, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Ux(xx, {
+    var cT = NT(884),
+      KT = NT(42568),
+      jT = NT(43335),
+      PT = NT(43344);
+    class qT {
+      constructor(TT, wT, NT) {
+        this.api = TT, this.wearer = wT, this.name = NT, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new jT.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new zT(TT, {
           local: !1
         })
       }
-      update(xx) {
-        var Ex;
-        const Hx = (0, Vx.c)(this.name);
-        if (!Hx) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === Hx.model && this.madeFrom.scale === Hx.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Hx.model, Hx.scale), this.madeFrom = Hx, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!(xx.drawn && !xx.ownFirstPerson)) return this.trail.update(this.trailOf(Hx), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const Kx = this.motion.step({
-          dt: xx.dt,
-          feet: xx.feet,
-          heading: xx.heading,
-          headTopY: xx.headTopY + this.rise,
-          tuning: Hx,
-          timeS: xx.timeS
+      update(TT) {
+        var wT;
+        const NT = (0, KT.g)(this.name);
+        if (!NT) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === NT.model && this.madeFrom.scale === NT.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(NT.model, NT.scale), this.madeFrom = NT, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!(TT.drawn && !TT.ownFirstPerson)) return this.trail.update(this.trailOf(NT), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const dT = this.motion.step({
+          dt: TT.dt,
+          feet: TT.feet,
+          heading: TT.heading,
+          headTopY: TT.headTopY + this.rise,
+          tuning: NT,
+          timeS: TT.timeS
         });
-        this.model.setPose(Kx.pos, Kx.yaw + Math.PI), this.model.setClip(null !== (Ex = Kx.clip) && void 0 !== Ex ? Ex : null);
-        const rx = Kx.seated ? Hx : null;
-        rx !== this.perchedWith && (this.perchedWith = rx, this.setPerch()), this.setShown(!0), this.raiseNametag(Hx.nametagRaise + this.rise), this.trail.update(this.trailOf(Hx), "flying" === Kx.mode && Kx.moving ? Kx.pos : null, Kx.yaw)
+        this.model.setPose(dT.pos, dT.yaw + Math.PI), this.model.setClip(null !== (wT = dT.clip) && void 0 !== wT ? wT : null);
+        const yT = dT.seated ? NT : null;
+        yT !== this.perchedWith && (this.perchedWith = yT, this.setPerch()), this.setShown(!0), this.raiseNametag(NT.nametagRaise + this.rise), this.trail.update(this.trailOf(NT), "flying" === dT.mode && dT.moving ? dT.pos : null, dT.yaw)
       }
-      allowTrail(xx) {
-        this.trailAllowed = xx
+      allowTrail(TT) {
+        this.trailAllowed = TT
       }
-      wearOver(xx) {
-        xx !== this.rise && (this.rise = xx, this.setPerch())
+      wearOver(TT) {
+        TT !== this.rise && (this.rise = TT, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -968,101 +968,101 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(xx) {
-        var Ex;
-        return this.trailAllowed && null !== (Ex = xx.trail) && void 0 !== Ex ? Ex : null
+      trailOf(TT) {
+        var wT;
+        return this.trailAllowed && null !== (wT = TT.trail) && void 0 !== wT ? wT : null
       }
-      raiseNametag(xx) {
-        xx !== this.raised && (this.raised = xx, this.api.setNametagOffset(this.wearer, xx))
+      raiseNametag(TT) {
+        TT !== this.raised && (this.raised = TT, this.api.setNametagOffset(this.wearer, TT))
       }
       freeModel() {
-        var xx;
-        null === (xx = this.model) || void 0 === xx || xx.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var TT;
+        null === (TT = this.model) || void 0 === TT || TT.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var xx;
-        const Ex = this.perchedWith;
-        var Hx;
-        if (!Ex) return void(null === (Hx = this.model) || void 0 === Hx || Hx.setPerch(null));
-        const [Kx, rx, vx] = Ex.perchOffset;
-        null === (xx = this.model) || void 0 === xx || xx.setPerch({
-          nr: this.wearer,
-          offset: [Kx, rx + this.rise, vx],
-          yaw: Ex.yawOffset
+        var TT;
+        const wT = this.perchedWith;
+        var NT;
+        if (!wT) return void(null === (NT = this.model) || void 0 === NT || NT.setPerch(null));
+        const [dT, yT, rT] = wT.perchOffset;
+        null === (TT = this.model) || void 0 === TT || TT.setPerch({
+          Xy: this.wearer,
+          offset: [dT, yT + this.rise, rT],
+          yaw: wT.yawOffset
         })
       }
-      setShown(xx) {
-        this.model && xx !== this.shown && (this.shown = xx, this.model.setVisible(xx))
+      setShown(TT) {
+        this.model && TT !== this.shown && (this.shown = TT, this.model.setVisible(TT))
       }
     }
-    class Ux {
-      constructor(xx, Ex) {
-        this.api = xx, this.opts = Ex, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class zT {
+      constructor(TT, wT) {
+        this.api = TT, this.opts = wT, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(xx, Ex, Hx) {
-        let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Ex;
-        if (xx !== this.madeFrom && this.stop(), !xx) return;
-        const rx = Kx && null !== Ex;
-        if (Ex) {
+      update(TT, wT, NT) {
+        let dT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== wT;
+        if (TT !== this.madeFrom && this.stop(), !TT) return;
+        const yT = dT && null !== wT;
+        if (wT) {
           const {
-            centre: Kx
+            centre: dT
           } = this;
-          if ((0, Ix.h)(Kx, Ex, xx.offset, Math.sin(Hx), Math.cos(Hx)), this.particles) this.particles.moveTo(Kx, this.half);
-          else if (rx) {
-            const Ex = (0, lx.d)(xx);
-            this.half = Ex.half, this.particles = this.api.createParticles({
-              ...Ex.opts,
+          if ((0, jT.l)(dT, wT, TT.offset, Math.sin(NT), Math.cos(NT)), this.particles) this.particles.moveTo(dT, this.half);
+          else if (yT) {
+            const wT = (0, PT.d)(TT);
+            this.half = wT.half, this.particles = this.api.createParticles({
+              ...wT.opts,
               isLocal: this.opts.local
             }, {
-              pos: Kx,
-              half: Ex.half
-            }), this.madeFrom = xx, this.emitting = !0
+              pos: dT,
+              half: wT.half
+            }), this.madeFrom = TT, this.emitting = !0
           }
         }
-        this.particles && rx !== this.emitting && (this.emitting = rx, this.particles.setEmitRate(rx ? xx.particles.emitRate : 0))
+        this.particles && yT !== this.emitting && (this.emitting = yT, this.particles.setEmitRate(yT ? TT.particles.emitRate : 0))
       }
       stop() {
-        var xx;
-        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null, this.madeFrom = null
+        var TT;
+        null === (TT = this.particles) || void 0 === TT || TT.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class kx {
-      constructor(xx, Ex) {
-        this.name = Ex, this.particles = void 0, this.particles = new Ux(xx, {
+    class sT {
+      constructor(TT, wT) {
+        this.name = wT, this.particles = void 0, this.particles = new zT(TT, {
           local: !0
         })
       }
-      update(xx) {
-        const Ex = (0, Vx.b)(this.name),
-          Hx = null !== Ex && (xx.ownFirstPerson ? Ex.ownInFirstPerson : xx.drawn);
-        this.particles.update(Ex, xx.placed ? xx.feet : null, xx.heading, Hx)
+      update(TT) {
+        const wT = (0, KT.e)(this.name),
+          NT = null !== wT && (TT.ownFirstPerson ? wT.ownInFirstPerson : TT.drawn);
+        this.particles.update(wT, TT.placed ? TT.feet : null, TT.heading, NT)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Mx = .25,
-      Jx = 48,
-      ex = 4,
-      mx = 24,
-      Lx = 12,
-      Ox = 12,
-      Wx = .6,
-      ix = 1 / gx.f.playerEyeToHeightRatio;
+    const aT = .25,
+      pT = 48,
+      nT = 4,
+      vT = 24,
+      JT = 12,
+      OT = 12,
+      CT = .6,
+      ZT = 1 / cT.e.playerEyeToHeightRatio;
 
-    function zx(xx, Ex, Hx) {
-      const Kx = xx.filter((xx => xx[Ex] <= Jx));
-      return Kx.sort(((xx, Hx) => xx[Ex] - Hx[Ex])), new Set(Kx.slice(0, Hx).map((xx => xx.id)))
+    function IT(TT, wT, NT) {
+      const dT = TT.filter((TT => TT[wT] <= pT));
+      return dT.sort(((TT, NT) => TT[wT] - NT[wT])), new Set(dT.slice(0, NT).map((TT => TT.id)))
     }
 
-    function Nx() {
-      let xx;
-      const Ex = new Map;
-      let Hx = 0,
-        Kx = 0;
-      const rx = [0, 0, 0],
-        vx = {
-          feet: rx,
+    function tT() {
+      let TT;
+      const wT = new Map;
+      let NT = 0,
+        dT = 0;
+      const yT = [0, 0, 0],
+        rT = {
+          feet: yT,
           placed: !1,
           heading: 0,
           headTopY: 0,
@@ -1072,101 +1072,101 @@ export const modules = {
           timeS: 0
         };
 
-      function Bx(xx) {
-        var Ex, Hx;
-        null === (Ex = xx.pet) || void 0 === Ex || Ex.dispose(), null === (Hx = xx.aura) || void 0 === Hx || Hx.stop()
+      function xT(TT) {
+        var wT, NT;
+        null === (wT = TT.pet) || void 0 === wT || wT.dispose(), null === (NT = TT.aura) || void 0 === NT || NT.stop()
       }
 
-      function ox(Ex, Hx) {
-        var Kx, Bx;
+      function YT(wT, NT) {
+        var dT, xT;
         const {
-          id: ox
-        } = Ex, fx = xx.readDrawnPosition(ox, rx) ? xx.getDrawnHeading(ox) : null, cx = null === fx ? null : xx.getDrawnEyeHeight(ox);
-        if (vx.placed = null !== fx && null !== cx, null === fx || null === cx) vx.drawn = !1, vx.ownFirstPerson = !1;
+          id: YT
+        } = wT, GT = TT.readDrawnPosition(YT, yT) ? TT.getDrawnHeading(YT) : null, oT = null === GT ? null : TT.getDrawnEyeHeight(YT);
+        if (rT.placed = null !== GT && null !== oT, null === GT || null === oT) rT.drawn = !1, rT.ownFirstPerson = !1;
         else {
-          const Ex = Hx.cameraPosition;
-          vx.heading = fx, vx.headTopY = rx[1] + cx * ix, vx.drawn = xx.isAlive(ox) && xx.isEntityDrawn(ox), vx.ownFirstPerson = xx.isLocalPlayer(ox) && xx.isAlive(ox) && Math.hypot(Ex[0] - rx[0], Ex[1] - rx[1] - cx, Ex[2] - rx[2]) < Wx
+          const wT = NT.cameraPosition;
+          rT.heading = GT, rT.headTopY = yT[1] + oT * ZT, rT.drawn = TT.isAlive(YT) && TT.isEntityDrawn(YT), rT.ownFirstPerson = TT.isLocalPlayer(YT) && TT.isAlive(YT) && Math.hypot(wT[0] - yT[0], wT[1] - yT[1] - oT, wT[2] - yT[2]) < CT
         }
-        null === (Kx = Ex.pet) || void 0 === Kx || Kx.update(vx), null === (Bx = Ex.aura) || void 0 === Bx || Bx.update(vx)
+        null === (dT = wT.pet) || void 0 === dT || dT.update(rT), null === (xT = wT.aura) || void 0 === xT || xT.update(rT)
       }
       return {
-        onCreate(Ex) {
-          xx = Ex
+        onCreate(wT) {
+          TT = wT
         },
-        onAfterRender(fx, cx) {
-          const Tx = fx / 1e3;
-          Kx += Tx, Hx -= Tx, Hx <= 0 && (Hx = Mx, function(Hx) {
-            const Kx = [];
-            for (const Bx of xx.getPlayerIds()) {
-              const vx = xx.getPlayerCosmetics(Bx);
-              if (!vx) continue;
-              const ox = void 0 !== vx.pet && (0, Vx.c)(vx.pet) ? vx.pet : null,
-                fx = void 0 !== vx.aura && (0, Vx.b)(vx.aura) ? vx.aura : null;
-              if (null === ox && null === fx || !xx.readDrawnPosition(Bx, rx)) continue;
-              const cx = Math.hypot(rx[0] - Hx[0], rx[1] - Hx[1], rx[2] - Hx[2]),
-                Tx = Ex.get(Bx);
-              Kx.push({
-                id: Bx,
-                pet: ox,
-                aura: fx,
-                rise: null === ox ? 0 : (0, Ix.e)(vx, (Ex => xx.isArmourPartWorn(Bx, Ex))),
-                petDist: null === ox ? 1 / 0 : cx - (null !== Tx && void 0 !== Tx && Tx.pet ? ex : 0),
-                auraDist: null === fx ? 1 / 0 : cx - (null !== Tx && void 0 !== Tx && Tx.aura ? ex : 0)
+        onAfterRender(GT, oT) {
+          const VT = GT / 1e3;
+          dT += VT, NT -= VT, NT <= 0 && (NT = aT, function(NT) {
+            const dT = [];
+            for (const xT of TT.getPlayerIds()) {
+              const rT = TT.getPlayerCosmetics(xT);
+              if (!rT) continue;
+              const YT = void 0 !== rT.pet && (0, KT.g)(rT.pet) ? rT.pet : null,
+                GT = void 0 !== rT.aura && (0, KT.e)(rT.aura) ? rT.aura : null;
+              if (null === YT && null === GT || !TT.readDrawnPosition(xT, yT)) continue;
+              const oT = Math.hypot(yT[0] - NT[0], yT[1] - NT[1], yT[2] - NT[2]),
+                VT = wT.get(xT);
+              dT.push({
+                id: xT,
+                pet: YT,
+                aura: GT,
+                rise: null === YT ? 0 : (0, jT.g)(rT, (wT => TT.isArmourPartWorn(xT, wT))),
+                petDist: null === YT ? 1 / 0 : oT - (null !== VT && void 0 !== VT && VT.pet ? nT : 0),
+                auraDist: null === GT ? 1 / 0 : oT - (null !== VT && void 0 !== VT && VT.aura ? nT : 0)
               })
             }
-            const vx = zx(Kx, "petDist", mx),
-              ox = xx.particlesEnabled(),
-              fx = ox ? zx(Kx, "auraDist", Lx) : new Set,
-              cx = ox ? zx(Kx.filter((xx => {
-                var Ex;
-                return null !== xx.pet && vx.has(xx.id) && void 0 !== (null === (Ex = (0, Vx.c)(xx.pet)) || void 0 === Ex ? void 0 : Ex.trail)
-              })), "petDist", Ox) : new Set,
-              Tx = new Set;
+            const rT = IT(dT, "petDist", vT),
+              YT = TT.particlesEnabled(),
+              GT = YT ? IT(dT, "auraDist", JT) : new Set,
+              oT = YT ? IT(dT.filter((TT => {
+                var wT;
+                return null !== TT.pet && rT.has(TT.id) && void 0 !== (null === (wT = (0, KT.g)(TT.pet)) || void 0 === wT ? void 0 : wT.trail)
+              })), "petDist", OT) : new Set,
+              VT = new Set;
             for (const {
-                id: rx,
-                pet: Bx,
-                aura: Gx,
-                rise: ux
+                id: yT,
+                pet: xT,
+                aura: DT,
+                rise: MT
               }
-              of Kx) {
-              var px, hx, Px, Zx, jx;
-              const Hx = null !== (px = Ex.get(rx)) && void 0 !== px ? px : {
-                  id: rx,
+              of dT) {
+              var hT, mT, WT, BT, FT;
+              const NT = null !== (hT = wT.get(yT)) && void 0 !== hT ? hT : {
+                  id: yT,
                   pet: null,
                   aura: null
                 },
-                Kx = vx.has(rx) ? Bx : null,
-                ox = fx.has(rx) ? Gx : null;
-              var Yx, Sx, dx;
-              (null === (hx = Hx.pet) || void 0 === hx ? void 0 : hx.name) !== Kx ? (null === (Yx = Hx.pet) || void 0 === Yx || Yx.dispose(), Hx.pet = null === Kx ? null : new yx(xx, rx, Kx)) : null === (Sx = Hx.pet) || void 0 === Sx || Sx.refreshNametag(), null === (Px = Hx.pet) || void 0 === Px || Px.wearOver(ux), null === (Zx = Hx.pet) || void 0 === Zx || Zx.allowTrail(cx.has(rx)), (null === (jx = Hx.aura) || void 0 === jx ? void 0 : jx.name) !== ox && (null === (dx = Hx.aura) || void 0 === dx || dx.stop(), Hx.aura = null === ox ? null : new kx(xx, ox)), (Hx.pet || Hx.aura) && (Ex.set(rx, Hx), Tx.add(rx))
+                dT = rT.has(yT) ? xT : null,
+                YT = GT.has(yT) ? DT : null;
+              var RT, ST, AT;
+              (null === (mT = NT.pet) || void 0 === mT ? void 0 : mT.name) !== dT ? (null === (RT = NT.pet) || void 0 === RT || RT.dispose(), NT.pet = null === dT ? null : new qT(TT, yT, dT)) : null === (ST = NT.pet) || void 0 === ST || ST.refreshNametag(), null === (WT = NT.pet) || void 0 === WT || WT.wearOver(MT), null === (BT = NT.pet) || void 0 === BT || BT.allowTrail(oT.has(yT)), (null === (FT = NT.aura) || void 0 === FT ? void 0 : FT.name) !== YT && (null === (AT = NT.aura) || void 0 === AT || AT.stop(), NT.aura = null === YT ? null : new sT(TT, YT)), (NT.pet || NT.aura) && (wT.set(yT, NT), VT.add(yT))
             }
-            for (const [xx, rx] of Ex) Tx.has(xx) || (Bx(rx), Ex.delete(xx))
-          }(cx.cameraPosition)), vx.dt = Tx, vx.timeS = Kx;
-          for (const xx of Ex.values()) ox(xx, cx)
+            for (const [TT, yT] of wT) VT.has(TT) || (xT(yT), wT.delete(TT))
+          }(oT.cameraPosition)), rT.dt = VT, rT.timeS = dT;
+          for (const TT of wT.values()) YT(TT, oT)
         },
         onClose() {
-          for (const xx of Ex.values()) Bx(xx);
-          Ex.clear()
+          for (const TT of wT.values()) xT(TT);
+          wT.clear()
         }
       }
     }
-    var Cx = Hx(11399);
-    const sx = "skyblockLoot",
-      xE = "autoPickupClick";
-    var EE = Hx(2087);
+    var QT = NT(11413);
+    const HT = "skyblockLoot",
+      Tw = "autoPickupClick";
+    var ww = NT(2111);
 
-    function HE(xx, Ex) {
+    function Nw(TT, wT) {
       return [{
         timeFraction: 0,
-        minColor: [255 * xx[0], 255 * xx[1], 255 * xx[2], 1],
-        maxColor: [255 * Ex[0], 255 * Ex[1], 255 * Ex[2], 1]
+        minColor: [255 * TT[0], 255 * TT[1], 255 * TT[2], 1],
+        maxColor: [255 * wT[0], 255 * wT[1], 255 * wT[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const KE = [0, 0, 0],
-      rE = {
+    const dw = [0, 0, 0],
+      yw = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1177,20 +1177,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: KE,
-        dir2: KE,
-        blendMode: vx.f.OneOne
+        dir1: dw,
+        dir2: dw,
+        blendMode: rT.g.OneOne
       },
-      vE = {
-        ...rE,
-        colorGradients: HE([1, .88, .38], [1, .65, .15])
+      rw = {
+        ...yw,
+        colorGradients: Nw([1, .88, .38], [1, .65, .15])
       },
-      BE = {
-        ...rE,
-        colorGradients: HE([.55, .95, 1], [.9, 1, 1])
+      xw = {
+        ...yw,
+        colorGradients: Nw([.55, .95, 1], [.9, 1, 1])
       },
-      oE = [.5, .5, .5],
-      fE = {
+      Yw = [.5, .5, .5],
+      Gw = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1201,24 +1201,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: HE([1, .12, .12], [1, .35, .2]),
-        blendMode: vx.f.OneOne
+        colorGradients: Nw([1, .12, .12], [1, .35, .2]),
+        blendMode: rT.g.OneOne
       };
-    class cE {
+    class ow {
       constructor() {
         this.drops = new Map
       }
-      Lp(xx, Ex) {
-        if ("overflowFlash" === Ex.kind) {
-          const [Hx, Kx, rx] = Ex.position, vx = xx.createParticles(fE, {
-            pos: [Hx, Kx, rx],
-            half: oE
+      Qh(TT, wT) {
+        if ("overflowFlash" === wT.kind) {
+          const [NT, dT, yT] = wT.position, rT = TT.createParticles(Gw, {
+            pos: [NT, dT, yT],
+            half: Yw
           });
-          return vx.emit(18), void vx.stop()
+          return rT.emit(18), void rT.stop()
         }
-        this.drops.has(Ex.itemId) || this.drops.set(Ex.itemId, {
-          owner: Ex.owner,
-          cosmetic: Ex.cosmetic,
+        this.drops.has(wT.itemId) || this.drops.set(wT.itemId, {
+          owner: wT.owner,
+          cosmetic: wT.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1227,280 +1227,280 @@ export const modules = {
           particles: null
         })
       }
-      zp(xx) {
+      wm(TT) {
         if (0 === this.drops.size) return;
-        const Ex = performance.now(),
-          Hx = xx.getCameraPosition();
-        let Kx = 0;
-        for (const vx of this.drops.values()) null !== vx.particles && Kx++;
-        for (const [vx, Bx] of this.drops) {
-          const ox = xx.getPositionView(vx);
-          if (null === ox) {
-            var rx;
-            if (Bx.seen || Ex - Bx.markedAt > 5e3) null !== Bx.particles && Kx--, null === (rx = Bx.particles) || void 0 === rx || rx.stop(), this.drops.delete(vx);
+        const wT = performance.now(),
+          NT = TT.getCameraPosition();
+        let dT = 0;
+        for (const rT of this.drops.values()) null !== rT.particles && dT++;
+        for (const [rT, xT] of this.drops) {
+          const YT = TT.getPositionView(rT);
+          if (null === YT) {
+            var yT;
+            if (xT.seen || wT - xT.markedAt > 5e3) null !== xT.particles && dT--, null === (yT = xT.particles) || void 0 === yT || yT.stop(), this.drops.delete(rT);
             continue
           }
-          Bx.cosmetic || !xx.isLocalPlayer(Bx.owner) || Bx.pickupDelayCleared || (xx.clearPickupDelay(vx), Bx.pickupDelayCleared = !0);
-          const fx = Bx.lastPosition,
-            cx = Bx.seen && (ox[0] - fx[0]) ** 2 + (ox[1] - fx[1]) ** 2 + (ox[2] - fx[2]) ** 2 > 4e-4,
-            Tx = (ox[0] - Hx[0]) ** 2 + (ox[1] - Hx[1]) ** 2 + (ox[2] - Hx[2]) ** 2 < 2025;
-          Bx.seen = !0, fx[0] = ox[0], fx[1] = ox[1], fx[2] = ox[2], cx && (Bx.lastMovingAt = Ex), null !== Bx.particles && (!Tx || Ex - Bx.lastMovingAt > 500) && (Bx.particles.stop(), Bx.particles = null, Kx--), cx && Tx && null === Bx.particles && Kx < 32 && (Bx.particles = xx.createParticles(Bx.cosmetic ? BE : vE, {
-            pos: ox
-          }), Kx++), null !== Bx.particles && (Bx.particles.moveTo(ox), Bx.particles.setEmitRate(cx ? 12 : 0)), !cx && null === Bx.particles && Ex - Math.max(Bx.lastMovingAt, Bx.markedAt) > 2e3 && this.drops.delete(vx)
+          xT.cosmetic || !TT.isLocalPlayer(xT.owner) || xT.pickupDelayCleared || (TT.clearPickupDelay(rT), xT.pickupDelayCleared = !0);
+          const GT = xT.lastPosition,
+            oT = xT.seen && (YT[0] - GT[0]) ** 2 + (YT[1] - GT[1]) ** 2 + (YT[2] - GT[2]) ** 2 > 4e-4,
+            VT = (YT[0] - NT[0]) ** 2 + (YT[1] - NT[1]) ** 2 + (YT[2] - NT[2]) ** 2 < 2025;
+          xT.seen = !0, GT[0] = YT[0], GT[1] = YT[1], GT[2] = YT[2], oT && (xT.lastMovingAt = wT), null !== xT.particles && (!VT || wT - xT.lastMovingAt > 500) && (xT.particles.stop(), xT.particles = null, dT--), oT && VT && null === xT.particles && dT < 32 && (xT.particles = TT.createParticles(xT.cosmetic ? xw : rw, {
+            pos: YT
+          }), dT++), null !== xT.particles && (xT.particles.moveTo(YT), xT.particles.setEmitRate(oT ? 12 : 0)), !oT && null === xT.particles && wT - Math.max(xT.lastMovingAt, xT.markedAt) > 2e3 && this.drops.delete(rT)
         }
       }
       dispose() {
-        for (const Ex of this.drops.values()) {
-          var xx;
-          null === (xx = Ex.particles) || void 0 === xx || xx.stop()
+        for (const wT of this.drops.values()) {
+          var TT;
+          null === (TT = wT.particles) || void 0 === TT || TT.stop()
         }
         this.drops.clear()
       }
     }
-    const TE = new Set;
+    const Vw = new Set;
 
-    function pE() {
-      let xx;
-      const Ex = new cE;
+    function hw() {
+      let TT;
+      const wT = new ow;
       return {
-        onCreate(Ex) {
-          xx = Ex
+        onCreate(wT) {
+          TT = wT
         },
-        onReceivedMessageFromServer(Hx, Kx) {
-          if (Hx === sx) Ex.Lp(xx, Kx);
-          else if (Hx === xE) {
-            const xx = Kx,
-              Ex = `${xx.id}|${xx.value}`;
-            TE.has(Ex) || (TE.add(Ex), (0, EE.i)({
-              id: xx.id,
-              value: xx.value
+        onReceivedMessageFromServer(NT, dT) {
+          if (NT === HT) wT.Qh(TT, dT);
+          else if (NT === Tw) {
+            const TT = dT,
+              wT = `${TT.id}|${TT.value}`;
+            Vw.has(wT) || (Vw.add(wT), (0, ww.f)({
+              id: TT.id,
+              value: TT.value
             }))
           }
         },
-        zp() {
-          Ex.zp(xx)
+        wm() {
+          wT.wm(TT)
         },
         onClose() {
-          Ex.dispose()
+          wT.dispose()
         }
       }
     }
-    var hE = Hx(64134),
-      PE = Hx(40909);
-    const ZE = "worldBuilderSelection";
-    var jE = Hx(43457),
-      YE = Hx(64141);
-    const SE = .06,
-      dE = .02,
-      GE = {
+    var mw = NT(64092),
+      Ww = NT(40702);
+    const Bw = "worldBuilderSelection";
+    var Fw = NT(43190),
+      Rw = NT(64100);
+    const Sw = .06,
+      Aw = .02,
+      Dw = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      uE = {
+      Mw = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      aE = (jE.k + dE) / jE.k,
-      RE = (0, jE.c)().map((xx => {
-        let [Ex, Hx, Kx, rx, vx, Bx] = xx;
-        return [Ex * aE, Hx * aE, Kx * aE, rx * aE, vx * aE, Bx * aE]
+      uw = (Fw.m + Aw) / Fw.m,
+      fw = (0, Fw.e)().map((TT => {
+        let [wT, NT, dT, yT, rT, xT] = TT;
+        return [wT * uw, NT * uw, dT * uw, yT * uw, rT * uw, xT * uw]
       })),
-      tE = [{
+      kw = [{
         rgb: [1, .45, .35],
-        alpha: jE.o
+        alpha: Fw.n
       }, {
         rgb: [.35, .65, 1],
-        alpha: jE.o
+        alpha: Fw.n
       }];
 
-    function AE() {
-      let xx, Ex = [];
-      const Hx = [null, null];
+    function Xw() {
+      let TT, wT = [];
+      const NT = [null, null];
 
-      function rx(Ex, Kx) {
-        const rx = Hx[Ex];
-        null !== rx ? xx.setGameMesh(rx, Kx ? {
-          anchor: Kx,
+      function yT(wT, dT) {
+        const yT = NT[wT];
+        null !== yT ? TT.setGameMesh(yT, dT ? {
+          anchor: dT,
           visible: !0
         } : {
           visible: !1
-        }) : Kx && (Hx[Ex] = (0, YE.n)(xx, RE, tE[Ex], Kx))
+        }) : dT && (NT[wT] = (0, Rw.r)(TT, fw, kw[wT], dT))
       }
       return {
-        onCreate(Ex) {
-          xx = Ex
+        onCreate(wT) {
+          TT = wT
         },
-        onReceivedMessageFromServer(Hx, vx) {
-          Hx === ZE && function(Hx) {
-            let [vx, Bx] = Hx;
-            for (const Kx of Ex) xx.disposeGameMesh(Kx);
-            if (Ex = [], vx && Bx) {
+        onReceivedMessageFromServer(NT, rT) {
+          NT === Bw && function(NT) {
+            let [rT, xT] = NT;
+            for (const dT of wT) TT.disposeGameMesh(dT);
+            if (wT = [], rT && xT) {
               const {
-                low: Hx,
-                high: rx
-              } = (0, Kx.ac)(vx, Bx), ox = [rx[0] + 1, rx[1] + 1, rx[2] + 1], fx = [(Hx[0] + ox[0]) / 2, (Hx[1] + ox[1]) / 2, (Hx[2] + ox[2]) / 2], cx = [ox[0] - Hx[0] + 2 * dE, ox[1] - Hx[1] + 2 * dE, ox[2] - Hx[2] + 2 * dE];
-              Ex = [(0, YE.m)(xx, [
-                [fx, cx]
-              ], uE), (0, YE.m)(xx, (0, YE.o)(Hx, ox, SE), GE)]
+                low: NT,
+                high: yT
+              } = (0, dT.cc)(rT, xT), YT = [yT[0] + 1, yT[1] + 1, yT[2] + 1], GT = [(NT[0] + YT[0]) / 2, (NT[1] + YT[1]) / 2, (NT[2] + YT[2]) / 2], oT = [YT[0] - NT[0] + 2 * Aw, YT[1] - NT[1] + 2 * Aw, YT[2] - NT[2] + 2 * Aw];
+              wT = [(0, Rw.n)(TT, [
+                [GT, oT]
+              ], Mw), (0, Rw.n)(TT, (0, Rw.t)(NT, YT, Sw), Dw)]
             }
-            rx(0, vx), rx(1, (0, PE.i)(vx, Bx) ? null : Bx)
-          }(vx)
+            yT(0, rT), yT(1, (0, Ww.e)(rT, xT) ? null : xT)
+          }(rT)
         }
       }
     }
 
-    function bE(xx, Ex, Hx, Kx) {
+    function Uw(TT, wT, NT, dT) {
       return {
-        cosmeticCompanions: Nx(),
-        dialogue: ux(Kx.localPlayerId),
-        fishing: Sx(Kx.localPlayerId),
-        furnaceSmoke: qx(),
-        ironChest: rx(),
-        lavaParticles: (0, hE.e)(Kx.localPlayerId),
-        localBlockBroken: (0, Cx.b)(),
-        magnetLoot: pE(),
-        worldBuilderSelection: AE()
+        cosmeticCompanions: tT(),
+        dialogue: MT(dT.localPlayerId),
+        fishing: ST(dT.localPlayerId),
+        furnaceSmoke: iT(),
+        ironChest: yT(),
+        lavaParticles: (0, mw.d)(dT.localPlayerId),
+        localBlockBroken: (0, QT.e)(),
+        magnetLoot: hw(),
+        worldBuilderSelection: Xw()
       }
     }
 
-    function QE(xx, Ex) {
-      for (const rx of [xx, ...null !== Ex && void 0 !== Ex ? Ex : []]) try {
-        var Hx;
-        null === rx || void 0 === rx || null === (Hx = rx.onClose) || void 0 === Hx || Hx.call(rx)
-      } catch (Kx) {
-        console.error("Error in client onClose callback", Kx)
+    function lw(TT, wT) {
+      for (const yT of [TT, ...null !== wT && void 0 !== wT ? wT : []]) try {
+        var NT;
+        null === yT || void 0 === yT || null === (NT = yT.onClose) || void 0 === NT || NT.call(yT)
+      } catch (dT) {
+        console.error("Error in client onClose callback", dT)
       }
     }
   },
-  64141: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      f: () => Bx,
-      i: () => ox,
-      l: () => cx,
-      m: () => px,
-      n: () => hx,
-      o: () => Tx
+  64100: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => GT,
+      g: () => xT,
+      i: () => YT,
+      j: () => oT,
+      n: () => hT,
+      r: () => mT,
+      t: () => VT
     });
-    const Kx = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      rx = [0, 1, 2, 0, 2, 3],
-      vx = [4, 5];
+    const dT = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      yT = [0, 1, 2, 0, 2, 3],
+      rT = [4, 5];
 
-    function Bx(xx, Ex, Hx, Kx, rx) {
-      for (let Bx = 0; Bx < 6; Bx++) vx.includes(Bx) === rx && Px(xx, Ex, Hx, Kx, Bx)
+    function xT(TT, wT, NT, dT, yT) {
+      for (let xT = 0; xT < 6; xT++) rT.includes(xT) === yT && WT(TT, wT, NT, dT, xT)
     }
 
-    function ox(xx, Ex, Hx, Kx) {
-      for (let rx = 0; rx < 6; rx++) Px(xx, Ex, Hx, Kx, rx)
+    function YT(TT, wT, NT, dT) {
+      for (let yT = 0; yT < 6; yT++) WT(TT, wT, NT, dT, yT)
     }
 
-    function fx(xx, Ex, Hx, Kx, rx) {
-      for (let vx = 0; vx < 3; vx++) {
-        const [Bx, fx] = [(vx + 1) % 3, (vx + 2) % 3];
-        for (const cx of [-1, 1])
-          for (const Tx of [-1, 1]) {
-            const px = [Hx[0], Hx[1], Hx[2]];
-            px[Bx] += cx * Kx[Bx] / 2, px[fx] += Tx * Kx[fx] / 2;
-            const hx = [rx, rx, rx];
-            hx[vx] = Kx[vx] + rx, ox(xx, Ex, px, hx)
+    function GT(TT, wT, NT, dT, yT) {
+      for (let rT = 0; rT < 3; rT++) {
+        const [xT, GT] = [(rT + 1) % 3, (rT + 2) % 3];
+        for (const oT of [-1, 1])
+          for (const VT of [-1, 1]) {
+            const hT = [NT[0], NT[1], NT[2]];
+            hT[xT] += oT * dT[xT] / 2, hT[GT] += VT * dT[GT] / 2;
+            const mT = [yT, yT, yT];
+            mT[rT] = dT[rT] + yT, YT(TT, wT, hT, mT)
           }
       }
     }
 
-    function cx(xx, Ex, Hx, vx, Bx) {
-      for (let ox = 0; ox < 6; ox++)
-        for (const fx of [0, 1]) {
-          const [cx, Tx, px] = [fx + 2, fx + 1, (fx + 3) % 4], hx = xx.length / 3;
-          for (const [Ex, rx] of [
-              [fx, Tx],
-              [cx, Tx],
-              [cx, px],
-              [fx, px]
+    function oT(TT, wT, NT, rT, xT) {
+      for (let YT = 0; YT < 6; YT++)
+        for (const GT of [0, 1]) {
+          const [oT, VT, hT] = [GT + 2, GT + 1, (GT + 3) % 4], mT = TT.length / 3;
+          for (const [wT, yT] of [
+              [GT, VT],
+              [oT, VT],
+              [oT, hT],
+              [GT, hT]
             ])
-            for (let fx = 0; fx < 3; fx++) {
-              const cx = Kx[3 * (4 * ox + Ex) + fx],
-                Tx = Kx[3 * (4 * ox + rx) + fx];
-              xx.push((cx + (Tx - cx) * Bx) * vx / 2 + Hx[fx])
+            for (let GT = 0; GT < 3; GT++) {
+              const oT = dT[3 * (4 * YT + wT) + GT],
+                VT = dT[3 * (4 * YT + yT) + GT];
+              TT.push((oT + (VT - oT) * xT) * rT / 2 + NT[GT])
             }
-          for (const xx of rx) Ex.push(hx + xx)
+          for (const TT of yT) wT.push(mT + TT)
         }
     }
 
-    function Tx(xx, Ex, Hx) {
-      const Kx = [Ex[0] - xx[0], Ex[1] - xx[1], Ex[2] - xx[2]],
-        rx = [(xx[0] + Ex[0]) / 2, (xx[1] + Ex[1]) / 2, (xx[2] + Ex[2]) / 2],
-        vx = [];
-      for (let Bx = 0; Bx < 3; Bx++) {
-        const ox = (Bx + 1) % 3,
-          fx = (Bx + 2) % 3;
-        for (const cx of [xx[ox], Ex[ox]])
-          for (const Tx of [xx[fx], Ex[fx]]) {
-            const xx = [0, 0, 0],
-              Ex = [Hx, Hx, Hx];
-            xx[Bx] = rx[Bx], Ex[Bx] = Kx[Bx] + Hx, xx[ox] = cx, xx[fx] = Tx, vx.push([xx, Ex])
+    function VT(TT, wT, NT) {
+      const dT = [wT[0] - TT[0], wT[1] - TT[1], wT[2] - TT[2]],
+        yT = [(TT[0] + wT[0]) / 2, (TT[1] + wT[1]) / 2, (TT[2] + wT[2]) / 2],
+        rT = [];
+      for (let xT = 0; xT < 3; xT++) {
+        const YT = (xT + 1) % 3,
+          GT = (xT + 2) % 3;
+        for (const oT of [TT[YT], wT[YT]])
+          for (const VT of [TT[GT], wT[GT]]) {
+            const TT = [0, 0, 0],
+              wT = [NT, NT, NT];
+            TT[xT] = yT[xT], wT[xT] = dT[xT] + NT, TT[YT] = oT, TT[GT] = VT, rT.push([TT, wT])
           }
       }
-      return vx
+      return rT
     }
 
-    function px(xx, Ex, Hx) {
-      const Kx = Ex[0][0],
-        rx = [],
-        vx = [];
-      for (const [Bx, fx] of Ex) ox(rx, vx, [Bx[0] - Kx[0], Bx[1] - Kx[1], Bx[2] - Kx[2]], fx);
-      return xx.createGameMesh({
-        positions: rx,
-        indices: vx
-      }, Hx, Kx)
+    function hT(TT, wT, NT) {
+      const dT = wT[0][0],
+        yT = [],
+        rT = [];
+      for (const [xT, GT] of wT) YT(yT, rT, [xT[0] - dT[0], xT[1] - dT[1], xT[2] - dT[2]], GT);
+      return TT.createGameMesh({
+        positions: yT,
+        indices: rT
+      }, NT, dT)
     }
 
-    function hx(xx, Ex, Hx, Kx) {
-      const rx = [],
-        vx = [];
-      for (const [Bx, fx, cx, Tx, px, hx] of Ex) ox(rx, vx, [Tx + .5, px + .5, hx + .5], [Bx, fx, cx]);
-      return xx.createGameMesh({
-        positions: rx,
-        indices: vx
-      }, Hx, Kx)
+    function mT(TT, wT, NT, dT) {
+      const yT = [],
+        rT = [];
+      for (const [xT, GT, oT, VT, hT, mT] of wT) YT(yT, rT, [VT + .5, hT + .5, mT + .5], [xT, GT, oT]);
+      return TT.createGameMesh({
+        positions: yT,
+        indices: rT
+      }, NT, dT)
     }
 
-    function Px(xx, Ex, Hx, vx, Bx) {
-      let [ox, fx, cx] = Hx, [Tx, px, hx] = vx;
-      const Px = xx.length / 3;
-      for (let rx = 4 * Bx; rx < 4 * Bx + 4; rx++) xx.push(Kx[3 * rx] * Tx / 2 + ox, Kx[3 * rx + 1] * px / 2 + fx, Kx[3 * rx + 2] * hx / 2 + cx);
-      for (const Kx of rx) Ex.push(Px + Kx)
+    function WT(TT, wT, NT, rT, xT) {
+      let [YT, GT, oT] = NT, [VT, hT, mT] = rT;
+      const WT = TT.length / 3;
+      for (let yT = 4 * xT; yT < 4 * xT + 4; yT++) TT.push(dT[3 * yT] * VT / 2 + YT, dT[3 * yT + 1] * hT / 2 + GT, dT[3 * yT + 2] * mT / 2 + oT);
+      for (const dT of yT) wT.push(WT + dT)
     }
   },
-  11399: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx,
-      e: () => rx
+  11413: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT,
+      f: () => yT
     });
-    var Kx = Hx(30);
-    const rx = "localBlockBroken";
+    var dT = NT(32);
+    const yT = "localBlockBroken";
 
-    function vx() {
+    function rT() {
       return {
-        onPlayerChangeBlock(xx, Ex, Hx, vx, Bx, ox) {
-          "Air" === ox && Kx.l.ap(rx)
+        onPlayerChangeBlock(TT, wT, NT, rT, xT, YT) {
+          "Air" === YT && dT.h.Xh(yT)
         }
       }
     }
   },
-  40909: (xx, Ex, Hx) => {
-    function Kx(xx, Ex) {
-      return null === xx || null === Ex ? xx === Ex : xx[0] === Ex[0] && xx[1] === Ex[1] && xx[2] === Ex[2]
+  40702: (TT, wT, NT) => {
+    function dT(TT, wT) {
+      return null === TT || null === wT ? TT === wT : TT[0] === wT[0] && TT[1] === wT[1] && TT[2] === wT[2]
     }
 
-    function rx(xx) {
-      return [xx[0] + .5, xx[1] + .5, xx[2] + .5]
+    function yT(TT) {
+      return [TT[0] + .5, TT[1] + .5, TT[2] + .5]
     }
-    Hx.d(Ex, {
-      e: () => rx,
-      i: () => Kx
+    NT.d(wT, {
+      c: () => yT,
+      e: () => dT
     })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

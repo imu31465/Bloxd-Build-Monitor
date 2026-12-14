@@ -1,357 +1,357 @@
 export const id = 51;
 export const ids = [51];
 export const modules = {
-  7019: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      HOTBAR_SELECTOR: () => Ax,
-      POINTER_MARGIN_PX: () => Rx,
-      RECHECK_MS: () => ax,
-      iframeHost: () => Qx,
-      isNear: () => qx,
-      leaveCoverLine: () => Dx,
-      overlaps: () => Xx,
-      resetLeaveCoverDebugForTest: () => Ix,
-      startLeaveCoverDebug: () => yx,
-      startLeaveCoverProbe: () => lx,
-      whereIs: () => wx
+  7102: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      HOTBAR_SELECTOR: () => XT,
+      POINTER_MARGIN_PX: () => fT,
+      RECHECK_MS: () => uT,
+      iframeHost: () => lT,
+      isNear: () => iT,
+      leaveCoverLine: () => eT,
+      overlaps: () => ET,
+      resetLeaveCoverDebugForTest: () => jT,
+      startLeaveCoverDebug: () => qT,
+      startLeaveCoverProbe: () => PT,
+      whereIs: () => gT
     });
-    var Kx = Hx(7024),
-      rx = Hx(2888),
-      vx = Hx(7026),
-      Bx = Hx(2162);
-    const ox = 80;
+    var dT = NT(7109),
+      yT = NT(1608),
+      rT = NT(7117),
+      xT = NT(2211);
+    const YT = 80;
 
-    function fx(xx) {
-      const Ex = xx.trim().replace(/[\s=]+/g, ".").slice(0, ox);
-      return "" === Ex ? "-" : Ex
+    function GT(TT) {
+      const wT = TT.trim().replace(/[\s=]+/g, ".").slice(0, YT);
+      return "" === wT ? "-" : wT
     }
 
-    function cx(xx) {
-      const Ex = Number.parseFloat(xx.opacity);
-      return Number.isNaN(Ex) ? 1 : Ex
+    function oT(TT) {
+      const wT = Number.parseFloat(TT.opacity);
+      return Number.isNaN(wT) ? 1 : wT
     }
 
-    function Tx(xx, Ex) {
-      return String(Number(xx.toFixed(Ex)))
+    function VT(TT, wT) {
+      return String(Number(TT.toFixed(wT)))
     }
-    const px = {
+    const hT = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function hx(xx, Ex) {
-      const Hx = Ex.getComputedStyle(xx);
-      let Kx = cx(Hx);
-      for (let rx = xx.parentElement; null !== rx; rx = rx.parentElement) Kx *= cx(Ex.getComputedStyle(rx));
+    function mT(TT, wT) {
+      const NT = wT.getComputedStyle(TT);
+      let dT = oT(NT);
+      for (let yT = TT.parentElement; null !== yT; yT = yT.parentElement) dT *= oT(wT.getComputedStyle(yT));
       return {
-        opacity: `${fx(Hx.opacity)}/${Tx(Kx,2)}`,
-        visibility: fx(Hx.visibility),
-        display: fx(Hx.display)
+        opacity: `${GT(NT.opacity)}/${VT(dT,2)}`,
+        visibility: GT(NT.visibility),
+        display: GT(NT.display)
       }
     }
 
-    function Px(xx) {
-      const Ex = xx.getBoundingClientRect();
-      return `${Math.round(Ex.width)}x${Math.round(Ex.height)}`
+    function WT(TT) {
+      const wT = TT.getBoundingClientRect();
+      return `${Math.round(wT.width)}x${Math.round(wT.height)}`
     }
 
-    function Zx() {
-      if ((0, Bx.f)()) return "showing";
-      const xx = (0, Bx.e)();
-      return null === xx ? "-" : Yx(xx.endedAt)
+    function BT() {
+      if ((0, xT.f)()) return "showing";
+      const TT = (0, xT.d)();
+      return null === TT ? "-" : RT(TT.endedAt)
     }
 
-    function jx() {
-      const xx = (0, Bx.l)();
-      return null === xx ? "-" : Tx(xx / 1e3, 1)
+    function FT() {
+      const TT = (0, xT.p)();
+      return null === TT ? "-" : VT(TT / 1e3, 1)
     }
 
-    function Yx(xx) {
-      return Tx(Math.max(0, performance.now() - xx) / 1e3, 1)
+    function RT(TT) {
+      return VT(Math.max(0, performance.now() - TT) / 1e3, 1)
     }
 
-    function Sx() {
+    function ST() {
       const {
-        waiting: xx,
-        newest: Ex
-      } = (0, vx.g)();
-      if (xx) return "waiting";
-      if (null === Ex || null === Ex.opened) return "-";
-      const Hx = `${Ex.opened.why}.${Yx(Ex.opened.at)}`;
-      return null === Ex.shown ? Hx : `${Hx}>${Ex.shown.why}.${Yx(Ex.shown.at)}`
+        waiting: TT,
+        newest: wT
+      } = (0, rT.h)();
+      if (TT) return "waiting";
+      if (null === wT || null === wT.opened) return "-";
+      const NT = `${wT.opened.why}.${RT(wT.opened.at)}`;
+      return null === wT.shown ? NT : `${NT}>${wT.shown.why}.${RT(wT.shown.at)}`
     }
-    const dx = 3;
+    const AT = 3;
 
-    function Gx() {
-      const xx = (0, vx.o)();
-      if (null === xx) return "-";
-      if (0 === xx.length) return "none";
-      const Ex = xx.slice(0, dx).map((xx => `${xx.width}x${xx.height}.${xx.state}.${Tx(xx.playedS,1)}`)),
-        Hx = xx.length - Ex.length;
-      return Ex.join("+") + (Hx > 0 ? `+${Hx}more` : "")
+    function DT() {
+      const TT = (0, rT.o)();
+      if (null === TT) return "-";
+      if (0 === TT.length) return "none";
+      const wT = TT.slice(0, AT).map((TT => `${TT.width}x${TT.height}.${TT.state}.${VT(TT.playedS,1)}`)),
+        NT = TT.length - wT.length;
+      return wT.join("+") + (NT > 0 ? `+${NT}more` : "")
     }
 
-    function ux(xx) {
-      const Ex = xx.getElementById(vx.k),
-        Hx = xx.defaultView;
-      if (null === Ex || null === Hx) return "-";
-      const Kx = hx(Ex, Hx),
-        rx = fx(Hx.getComputedStyle(Ex).pointerEvents || "auto"),
-        Bx = Ex.classList.contains("PrerollWaiting") ? ".waiting" : "";
-      return `${Px(Ex)}.${Kx.display}.${Kx.visibility}.${Kx.opacity}.${rx}${Bx}`
+    function MT(TT) {
+      const wT = TT.getElementById(rT.k),
+        NT = TT.defaultView;
+      if (null === wT || null === NT) return "-";
+      const dT = mT(wT, NT),
+        yT = GT(NT.getComputedStyle(wT).pointerEvents || "auto"),
+        xT = wT.classList.contains("PrerollWaiting") ? ".waiting" : "";
+      return `${WT(wT)}.${dT.display}.${dT.visibility}.${dT.opacity}.${yT}${xT}`
     }
-    const ax = 2e3,
-      Rx = 32,
-      tx = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      Ax = ".HotBarContainer",
-      bx = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const uT = 2e3,
+      fT = 32,
+      kT = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      XT = ".HotBarContainer",
+      UT = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function Qx(xx, Ex) {
-      const Hx = xx.getAttribute("src");
-      if (null === Hx || "" === Hx.trim()) return "none";
+    function lT(TT, wT) {
+      const NT = TT.getAttribute("src");
+      if (null === NT || "" === NT.trim()) return "none";
       try {
-        const xx = new URL(Hx, Ex);
-        return "http:" === xx.protocol || "https:" === xx.protocol ? xx.hostname : xx.protocol.replace(":", "")
+        const TT = new URL(NT, wT);
+        return "http:" === TT.protocol || "https:" === TT.protocol ? TT.hostname : TT.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function nx(xx) {
-      const Ex = xx.closest(`#${vx.k}`);
-      return null === Ex ? "no" : Ex === xx ? "self" : "inside"
+    function bT(TT) {
+      const wT = TT.closest(`#${rT.k}`);
+      return null === wT ? "no" : wT === TT ? "self" : "inside"
     }
 
-    function wx(xx, Ex) {
-      return null !== xx.closest(tx) ? "banner" : null !== Ex && Ex.contains(xx) ? "app" : "body"
+    function gT(TT, wT) {
+      return null !== TT.closest(kT) ? "banner" : null !== wT && wT.contains(TT) ? "app" : "body"
     }
 
-    function Dx(xx, Ex, Hx, Kx, rx) {
-      var vx, Bx, ox;
-      if (null === xx || function(xx, Ex, Hx) {
-          return xx === Ex || Ex.contains(xx) || "hotbar" === Hx && null !== xx.closest(bx)
-        }(xx, Ex, rx)) return null;
-      const cx = xx.ownerDocument.defaultView,
-        Tx = null === cx || void 0 === cx ? void 0 : cx.getComputedStyle(xx),
-        Yx = null === cx ? px : hx(xx, cx),
-        dx = "IFRAME" === xx.tagName ? xx : xx.contains(Ex) ? null : xx.querySelector("iframe"),
-        ax = null === dx || null === cx ? px : hx(dx, cx);
-      var Rx;
-      return `${rx} covered ${[["trigger",Kx],["where",wx(xx,Hx)],["tag",xx.tagName.toLowerCase()],["id",fx(xx.id)],["class",fx(null!==(vx=xx.getAttribute("class"))&&void 0!==vx?vx:"")],["z",fx(null!==(Bx=null===Tx||void 0===Tx?void 0:Tx.zIndex)&&void 0!==Bx?Bx:"")],["position",fx(null!==(ox=null===Tx||void 0===Tx?void 0:Tx.position)&&void 0!==ox?ox:"")],["size",Px(xx)],["iframe",null===dx?"-":fx(Qx(dx,xx.ownerDocument.baseURI))],["preroll",nx(xx)],["opacity",Yx.opacity],["visibility",Yx.visibility],["display",Yx.display],["frameSize",null===dx?"-":Px(dx)],["frameOpacity",ax.opacity],["frameVisibility",ax.visibility],["frameDisplay",ax.display],...(Rx=xx.ownerDocument,[["adEndedAgo",Zx()],["adRequestedAgo",jx()],["gate",Sx()],["adVideo",Gx()],["prerollLayer",ux(Rx)]])].map((xx=>{let[Ex,Hx]=xx;return`${Ex}=${Hx}`})).join(" ")}`
+    function eT(TT, wT, NT, dT, yT) {
+      var rT, xT, YT;
+      if (null === TT || function(TT, wT, NT) {
+          return TT === wT || wT.contains(TT) || "hotbar" === NT && null !== TT.closest(UT)
+        }(TT, wT, yT)) return null;
+      const oT = TT.ownerDocument.defaultView,
+        VT = null === oT || void 0 === oT ? void 0 : oT.getComputedStyle(TT),
+        RT = null === oT ? hT : mT(TT, oT),
+        AT = "IFRAME" === TT.tagName ? TT : TT.contains(wT) ? null : TT.querySelector("iframe"),
+        uT = null === AT || null === oT ? hT : mT(AT, oT);
+      var fT;
+      return `${yT} covered ${[["trigger",dT],["where",gT(TT,NT)],["tag",TT.tagName.toLowerCase()],["id",GT(TT.id)],["class",GT(null!==(rT=TT.getAttribute("class"))&&void 0!==rT?rT:"")],["z",GT(null!==(xT=null===VT||void 0===VT?void 0:VT.zIndex)&&void 0!==xT?xT:"")],["position",GT(null!==(YT=null===VT||void 0===VT?void 0:VT.position)&&void 0!==YT?YT:"")],["size",WT(TT)],["iframe",null===AT?"-":GT(lT(AT,TT.ownerDocument.baseURI))],["preroll",bT(TT)],["opacity",RT.opacity],["visibility",RT.visibility],["display",RT.display],["frameSize",null===AT?"-":WT(AT)],["frameOpacity",uT.opacity],["frameVisibility",uT.visibility],["frameDisplay",uT.display],...(fT=TT.ownerDocument,[["adEndedAgo",BT()],["adRequestedAgo",FT()],["gate",ST()],["adVideo",DT()],["prerollLayer",MT(fT)]])].map((TT=>{let[wT,NT]=TT;return`${wT}=${NT}`})).join(" ")}`
     }
 
-    function Fx(xx) {
-      const Ex = xx.getBoundingClientRect();
-      return 0 === Ex.width || 0 === Ex.height ? null : {
-        x: Ex.left + Ex.width / 2,
-        y: Ex.top + Ex.height / 2
+    function LT(TT) {
+      const wT = TT.getBoundingClientRect();
+      return 0 === wT.width || 0 === wT.height ? null : {
+        x: wT.left + wT.width / 2,
+        y: wT.top + wT.height / 2
       }
     }
 
-    function Xx(xx, Ex) {
-      const Hx = xx.getBoundingClientRect(),
-        Kx = Ex.getBoundingClientRect();
-      return Math.max(Hx.left, Kx.left) < Math.min(Hx.right, Kx.right) && Math.max(Hx.top, Kx.top) < Math.min(Hx.bottom, Kx.bottom)
+    function ET(TT, wT) {
+      const NT = TT.getBoundingClientRect(),
+        dT = wT.getBoundingClientRect();
+      return Math.max(NT.left, dT.left) < Math.min(NT.right, dT.right) && Math.max(NT.top, dT.top) < Math.min(NT.bottom, dT.bottom)
     }
 
-    function qx(xx, Ex, Hx, Kx) {
-      const rx = xx.getBoundingClientRect();
-      return Ex >= rx.left - Kx && Ex <= rx.right + Kx && Hx >= rx.top - Kx && Hx <= rx.bottom + Kx
+    function iT(TT, wT, NT, dT) {
+      const yT = TT.getBoundingClientRect();
+      return wT >= yT.left - dT && wT <= yT.right + dT && NT >= yT.top - dT && NT <= yT.bottom + dT
     }
 
-    function gx(xx) {
-      (0, rx.m)("leavecover", xx)
+    function cT(TT) {
+      (0, yT.h)("leavecover", TT)
     }
-    const Vx = new Set;
+    const KT = new Set;
 
-    function Ix() {
-      Vx.clear()
+    function jT() {
+      KT.clear()
     }
 
-    function lx(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : gx;
-      const Kx = xx.ownerDocument,
-        rx = Kx.defaultView;
-      if (null === rx) return () => {};
-      const vx = (xx, Ex, rx, vx) => {
-          if (null === xx) return;
-          const Bx = Kx.getElementById("root"),
-            ox = `${vx}.${wx(xx,Bx)}`,
-            fx = Dx(xx, Ex, Bx, rx, vx);
-          null === fx || Vx.has(ox) || (Vx.add(ox), Hx(fx))
+    function PT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cT;
+      const dT = TT.ownerDocument,
+        yT = dT.defaultView;
+      if (null === yT) return () => {};
+      const rT = (TT, wT, yT, rT) => {
+          if (null === TT) return;
+          const xT = dT.getElementById("root"),
+            YT = `${rT}.${gT(TT,xT)}`,
+            GT = eT(TT, wT, xT, yT, rT);
+          null === GT || KT.has(YT) || (KT.add(YT), NT(GT))
         },
-        Bx = Hx => {
-          const rx = xx.isConnected ? Fx(xx) : null;
-          null !== rx && vx(Kx.elementFromPoint(rx.x, rx.y), xx, Hx, Ex)
+        xT = NT => {
+          const yT = TT.isConnected ? LT(TT) : null;
+          null !== yT && rT(dT.elementFromPoint(yT.x, yT.y), TT, NT, wT)
         };
-      let ox = null;
-      const fx = xx => {
-          ox = {
-            x: xx.clientX,
-            y: xx.clientY
+      let YT = null;
+      const GT = TT => {
+          YT = {
+            x: TT.clientX,
+            y: TT.clientY
           }
         },
-        cx = "inventory" === Ex || "chest" === Ex,
-        Tx = (xx, Ex, Hx) => {
-          const Kx = Fx(Ex),
-            rx = null !== Kx && qx(xx, Kx.x, Kx.y, 0),
-            Bx = ox,
-            fx = null !== Bx && qx(Ex, Bx.x, Bx.y, Rx);
-          Xx(xx, Ex) && (rx || fx) && vx(xx, Ex, "blurIframe", Hx)
+        oT = "inventory" === wT || "chest" === wT,
+        VT = (TT, wT, NT) => {
+          const dT = LT(wT),
+            yT = null !== dT && iT(TT, dT.x, dT.y, 0),
+            xT = YT,
+            GT = null !== xT && iT(wT, xT.x, xT.y, fT);
+          ET(TT, wT) && (yT || GT) && rT(TT, wT, "blurIframe", NT)
         };
-      let px = null;
-      const hx = () => {
-          px = setTimeout((() => {
-            px = null;
-            const Hx = Kx.activeElement;
-            if ("IFRAME" !== (null === Hx || void 0 === Hx ? void 0 : Hx.tagName) || !xx.isConnected) return;
-            Tx(Hx, xx, Ex);
-            const rx = cx ? Kx.querySelector(Ax) : null;
-            null !== rx && Tx(Hx, rx, "hotbar")
+      let hT = null;
+      const mT = () => {
+          hT = setTimeout((() => {
+            hT = null;
+            const NT = dT.activeElement;
+            if ("IFRAME" !== (null === NT || void 0 === NT ? void 0 : NT.tagName) || !TT.isConnected) return;
+            VT(NT, TT, wT);
+            const yT = oT ? dT.querySelector(XT) : null;
+            null !== yT && VT(NT, yT, "hotbar")
           }), 0)
         },
-        Px = rx.requestAnimationFrame((() => {
-          Bx("open")
+        WT = yT.requestAnimationFrame((() => {
+          xT("open")
         })),
-        Zx = setTimeout((() => {
-          Bx("recheck")
-        }), ax),
-        jx = cx ? xx => {
-          fx(xx);
-          const Ex = Kx.querySelector(Ax);
-          null !== Ex && qx(Ex, xx.clientX, xx.clientY, 0) && vx(Kx.elementFromPoint(xx.clientX, xx.clientY), Ex, "pointerup" === xx.type ? "pointerup" : "pointerdown", "hotbar")
-        } : fx;
-      return rx.addEventListener("pointermove", fx, {
+        BT = setTimeout((() => {
+          xT("recheck")
+        }), uT),
+        FT = oT ? TT => {
+          GT(TT);
+          const wT = dT.querySelector(XT);
+          null !== wT && iT(wT, TT.clientX, TT.clientY, 0) && rT(dT.elementFromPoint(TT.clientX, TT.clientY), wT, "pointerup" === TT.type ? "pointerup" : "pointerdown", "hotbar")
+        } : GT;
+      return yT.addEventListener("pointermove", GT, {
         capture: !0,
         passive: !0
-      }), rx.addEventListener("pointerdown", jx, {
+      }), yT.addEventListener("pointerdown", FT, {
         capture: !0,
         passive: !0
-      }), rx.addEventListener("pointerup", jx, {
+      }), yT.addEventListener("pointerup", FT, {
         capture: !0,
         passive: !0
-      }), rx.addEventListener("blur", hx), () => {
-        rx.cancelAnimationFrame(Px), clearTimeout(Zx), null !== px && clearTimeout(px), rx.removeEventListener("pointermove", fx, {
+      }), yT.addEventListener("blur", mT), () => {
+        yT.cancelAnimationFrame(WT), clearTimeout(BT), null !== hT && clearTimeout(hT), yT.removeEventListener("pointermove", GT, {
           capture: !0
-        }), rx.removeEventListener("pointerdown", jx, {
+        }), yT.removeEventListener("pointerdown", FT, {
           capture: !0
-        }), rx.removeEventListener("pointerup", jx, {
+        }), yT.removeEventListener("pointerup", FT, {
           capture: !0
-        }), rx.removeEventListener("blur", hx)
+        }), yT.removeEventListener("blur", mT)
       }
     }
 
-    function yx() {
-      (0, Kx.d)(((xx, Ex) => lx(xx, Ex)))
+    function qT() {
+      (0, dT.g)(((TT, wT) => PT(TT, wT)))
     }
   },
-  7024: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      d: () => rx
+  7109: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => rT,
+      g: () => yT
     });
-    let Kx = null;
+    let dT = null;
 
-    function rx(xx) {
-      Kx = xx
+    function yT(TT) {
+      dT = TT
     }
 
-    function vx() {
-      return Kx
+    function rT() {
+      return dT
     }
   },
-  7026: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Gx,
-      g: () => px,
-      k: () => rx,
-      o: () => hx,
-      s: () => Yx
+  7117: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => DT,
+      h: () => hT,
+      k: () => yT,
+      o: () => mT,
+      s: () => RT
     });
-    var Kx = Hx(7032);
-    const rx = "preroll",
-      vx = "PrerollWaiting",
-      Bx = 1e4,
-      ox = /click the play icon/i,
-      fx = 200;
-    let cx = 0,
-      Tx = null;
+    var dT = NT(7125);
+    const yT = "preroll",
+      rT = "PrerollWaiting",
+      xT = 1e4,
+      YT = /click the play icon/i,
+      GT = 200;
+    let oT = 0,
+      VT = null;
 
-    function px() {
+    function hT() {
       return {
-        waiting: cx > 0,
-        newest: Tx
+        waiting: oT > 0,
+        newest: VT
       }
     }
 
-    function hx() {
-      const xx = document.getElementById(rx);
-      return null === xx ? null : Px(xx).filter(Zx).map((xx => ({
-        width: xx.clientWidth,
-        height: xx.clientHeight,
-        state: xx.ended ? "ended" : jx(xx) ? "playing" : "paused",
-        playedS: xx.currentTime
+    function mT() {
+      const TT = document.getElementById(yT);
+      return null === TT ? null : WT(TT).filter(BT).map((TT => ({
+        width: TT.clientWidth,
+        height: TT.clientHeight,
+        state: TT.ended ? "ended" : FT(TT) ? "playing" : "paused",
+        playedS: TT.currentTime
       })))
     }
 
-    function Px(xx) {
-      const Ex = [...xx.querySelectorAll("video")];
-      for (const Hx of xx.querySelectorAll("iframe")) {
-        let xx = null;
+    function WT(TT) {
+      const wT = [...TT.querySelectorAll("video")];
+      for (const NT of TT.querySelectorAll("iframe")) {
+        let TT = null;
         try {
-          xx = Hx.contentDocument
+          TT = NT.contentDocument
         } catch {}
-        null !== xx && Ex.push(...Px(xx))
+        null !== TT && wT.push(...WT(TT))
       }
-      return Ex
+      return wT
     }
 
-    function Zx(xx) {
-      return xx.clientWidth > 1 && xx.clientHeight > 1
+    function BT(TT) {
+      return TT.clientWidth > 1 && TT.clientHeight > 1
     }
 
-    function jx(xx) {
-      return !xx.paused && xx.currentTime > 0
+    function FT(TT) {
+      return !TT.paused && TT.currentTime > 0
     }
-    const Yx = 6e4,
-      Sx = 1e3,
-      dx = 5e3;
+    const RT = 6e4,
+      ST = 1e3,
+      AT = 5e3;
 
-    function Gx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx,
-        Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Yx;
-      const px = document.getElementById(rx);
-      if (null === px) return xx(!0), () => {};
-      const hx = {
+    function DT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xT,
+        NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : RT;
+      const hT = document.getElementById(yT);
+      if (null === hT) return TT(!0), () => {};
+      const mT = {
         opened: null,
         shown: null
       };
-      Tx = hx;
-      let Gx = !1;
-      const ux = xx => {
-        Gx || (Gx = !0, hx.opened = {
-          why: xx,
+      VT = mT;
+      let DT = !1;
+      const MT = TT => {
+        DT || (DT = !0, mT.opened = {
+          why: TT,
           at: performance.now()
-        }, clearTimeout(kx), cx--, 0 === cx && px.classList.remove(vx))
+        }, clearTimeout(sT), oT--, 0 === oT && hT.classList.remove(rT))
       };
-      let ax = !1;
-      const Rx = Ex => {
-          if (ax) return;
-          ax = !0, clearInterval(qx), clearTimeout(Mx), Xx.disconnect(), bx.clear();
-          for (const xx of Ix) xx.removeEventListener("resize", Vx);
-          window.removeEventListener("orientationchange", Vx), wx.abort();
-          const Hx = Gx;
-          ux(Ex), "ended" !== Ex && (Hx && (hx.shown = {
-            why: Ex,
+      let uT = !1;
+      const fT = wT => {
+          if (uT) return;
+          uT = !0, clearInterval(iT), clearTimeout(aT), ET.disconnect(), UT.clear();
+          for (const TT of jT) TT.removeEventListener("resize", KT);
+          window.removeEventListener("orientationchange", KT), gT.abort();
+          const NT = DT;
+          MT(wT), "ended" !== wT && (NT && (mT.shown = {
+            why: wT,
             at: performance.now()
-          }), xx(!0))
+          }), TT(!0))
         },
-        tx = new WeakSet,
-        Ax = new WeakSet,
-        bx = new Set,
-        Qx = xx => {
-          Xx.observe(xx, {
+        kT = new WeakSet,
+        XT = new WeakSet,
+        UT = new Set,
+        lT = TT => {
+          ET.observe(TT, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -359,107 +359,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        nx = new WeakSet,
-        wx = new AbortController,
-        Dx = xx => {
-          if (ax) return;
-          nx.has(xx) || (nx.add(xx), xx.addEventListener("load", (() => {
-            Dx(xx)
+        bT = new WeakSet,
+        gT = new AbortController,
+        eT = TT => {
+          if (uT) return;
+          bT.has(TT) || (bT.add(TT), TT.addEventListener("load", (() => {
+            eT(TT)
           }), {
-            signal: wx.signal
+            signal: gT.signal
           }));
-          let Ex = null;
+          let wT = null;
           try {
-            Ex = xx.contentDocument
+            wT = TT.contentDocument
           } catch {}
-          if (null !== Ex && !bx.has(Ex)) {
-            bx.add(Ex), Qx(Ex);
-            for (const xx of Ex.querySelectorAll("iframe")) Dx(xx)
+          if (null !== wT && !UT.has(wT)) {
+            UT.add(wT), lT(wT);
+            for (const TT of wT.querySelectorAll("iframe")) eT(TT)
           }
         },
-        Fx = xx => {
-          let Ex = !1;
-          for (const rx of xx) {
-            var Hx;
-            "characterData" === rx.type && ox.test(null !== (Hx = rx.target.textContent) && void 0 !== Hx ? Hx : "") && (Ex = !0), "attributes" === rx.type && (null === rx.oldValue || rx.target.hasAttribute("autoplay") || tx.add(rx.target));
-            for (const xx of rx.addedNodes) {
-              var Kx;
-              if (ox.test(null !== (Kx = xx.textContent) && void 0 !== Kx ? Kx : "") && (Ex = !0), "IFRAME" === xx.nodeName) Dx(xx);
-              else if (xx.nodeType === Node.ELEMENT_NODE)
-                for (const Ex of xx.querySelectorAll("iframe")) Dx(Ex)
+        LT = TT => {
+          let wT = !1;
+          for (const yT of TT) {
+            var NT;
+            "characterData" === yT.type && YT.test(null !== (NT = yT.target.textContent) && void 0 !== NT ? NT : "") && (wT = !0), "attributes" === yT.type && (null === yT.oldValue || yT.target.hasAttribute("autoplay") || kT.add(yT.target));
+            for (const TT of yT.addedNodes) {
+              var dT;
+              if (YT.test(null !== (dT = TT.textContent) && void 0 !== dT ? dT : "") && (wT = !0), "IFRAME" === TT.nodeName) eT(TT);
+              else if (TT.nodeType === Node.ELEMENT_NODE)
+                for (const wT of TT.querySelectorAll("iframe")) eT(wT)
             }
           }
-          Ex && Rx("clickToPlay")
+          wT && fT("clickToPlay")
         },
-        Xx = new MutationObserver(Fx);
-      Qx(px);
-      for (const Kx of px.querySelectorAll("iframe")) Dx(Kx);
-      cx++, px.classList.add(vx);
-      const qx = setInterval((() => {
-        if (Fx(Xx.takeRecords()), !ax) {
-          for (const xx of px.querySelectorAll("iframe")) Dx(xx);
-          if ((0, Kx.b)(px)) Rx("frame");
+        ET = new MutationObserver(LT);
+      lT(hT);
+      for (const dT of hT.querySelectorAll("iframe")) eT(dT);
+      oT++, hT.classList.add(rT);
+      const iT = setInterval((() => {
+        if (LT(ET.takeRecords()), !uT) {
+          for (const TT of hT.querySelectorAll("iframe")) eT(TT);
+          if ((0, dT.c)(hT)) fT("frame");
           else
-            for (const xx of Px(px))
-              if (xx.autoplay ? Ax.add(xx) : Ax.has(xx) && tx.add(xx), Zx(xx) && (jx(xx) || tx.has(xx) && !xx.autoplay)) return void Rx("video")
+            for (const TT of WT(hT))
+              if (TT.autoplay ? XT.add(TT) : XT.has(TT) && kT.add(TT), BT(TT) && (FT(TT) || kT.has(TT) && !TT.autoplay)) return void fT("video")
         }
-      }), fx);
-      let gx = -1 / 0;
-      const Vx = () => {
-          gx = Date.now()
+      }), GT);
+      let cT = -1 / 0;
+      const KT = () => {
+          cT = Date.now()
         },
-        Ix = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const Kx of Ix) Kx.addEventListener("resize", Vx);
-      window.addEventListener("orientationchange", Vx);
-      const lx = Date.now(),
-        yx = lx + Ex + dx,
-        Ux = () => {
-          const Ex = gx + Sx - Date.now();
-          Ex > 0 && Date.now() < yx ? kx = setTimeout(Ux, Math.min(Ex, yx - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-lx)/1e3}s, letting it take clicks`), ux("bound"), xx(!1))
+        jT = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const dT of jT) dT.addEventListener("resize", KT);
+      window.addEventListener("orientationchange", KT);
+      const PT = Date.now(),
+        qT = PT + wT + AT,
+        zT = () => {
+          const wT = cT + ST - Date.now();
+          wT > 0 && Date.now() < qT ? sT = setTimeout(zT, Math.min(wT, qT - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-PT)/1e3}s, letting it take clicks`), MT("bound"), TT(!1))
         };
-      let kx = setTimeout(Ux, Ex);
-      const Mx = setTimeout((() => {
-        Rx("ended")
-      }), Math.max(Ex, Hx));
+      let sT = setTimeout(zT, wT);
+      const aT = setTimeout((() => {
+        fT("ended")
+      }), Math.max(wT, NT));
       return () => {
-        Rx("ended")
+        fT("ended")
       }
     }
   },
-  7032: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox,
-      f: () => vx,
-      i: () => Kx
+  7125: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => YT,
+      d: () => rT,
+      h: () => dT
     });
-    const Kx = .05,
-      rx = .25;
+    const dT = .05,
+      yT = .25;
 
-    function vx(xx, Ex) {
-      const Hx = Number.parseFloat(Ex.getComputedStyle(xx).opacity);
-      return Number.isNaN(Hx) ? 1 : Hx
+    function rT(TT, wT) {
+      const NT = Number.parseFloat(wT.getComputedStyle(TT).opacity);
+      return Number.isNaN(NT) ? 1 : NT
     }
 
-    function Bx(xx, Ex, Hx) {
-      let Kx = 1,
-        rx = xx;
-      for (; null !== rx;) Kx *= vx(rx, Hx), rx = rx === Ex ? null : rx.parentElement;
-      return Kx
+    function xT(TT, wT, NT) {
+      let dT = 1,
+        yT = TT;
+      for (; null !== yT;) dT *= rT(yT, NT), yT = yT === wT ? null : yT.parentElement;
+      return dT
     }
 
-    function ox(xx) {
-      const Ex = xx.ownerDocument.defaultView;
-      if (null === Ex) return !1;
-      const Hx = Ex.innerWidth * Ex.innerHeight * rx;
-      for (const rx of xx.querySelectorAll("iframe")) {
-        var vx;
-        if (!(rx.clientWidth * rx.clientHeight < Hx || !1 === (null === (vx = rx.checkVisibility) || void 0 === vx ? void 0 : vx.call(rx, {
+    function YT(TT) {
+      const wT = TT.ownerDocument.defaultView;
+      if (null === wT) return !1;
+      const NT = wT.innerWidth * wT.innerHeight * yT;
+      for (const yT of TT.querySelectorAll("iframe")) {
+        var rT;
+        if (!(yT.clientWidth * yT.clientHeight < NT || !1 === (null === (rT = yT.checkVisibility) || void 0 === rT ? void 0 : rT.call(yT, {
             visibilityProperty: !0
-          }))) && Bx(rx, xx, Ex) >= Kx) return !0
+          }))) && xT(yT, TT, wT) >= dT) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

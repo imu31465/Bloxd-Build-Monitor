@@ -1,1562 +1,1414 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  42628: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      LobbyManageView: () => uE
+  41830: (TT, wT, NT) => {
+    NT.d(wT, {
+      $c: () => xw,
+      $d: () => aw,
+      $e: () => pN,
+      A: () => mT,
+      Ab: () => Ww,
+      Ae: () => ZN,
+      Bc: () => lT,
+      Bd: () => KT,
+      Bg: () => FN,
+      Cb: () => Yw,
+      De: () => ON,
+      Df: () => Nd,
+      E: () => yw,
+      Ec: () => ow,
+      Ed: () => Bw,
+      Ff: () => yd,
+      Gb: () => yT,
+      Ge: () => cN,
+      H: () => bT,
+      Hc: () => Gw,
+      Hd: () => GT,
+      I: () => eT,
+      Ib: () => ST,
+      Ie: () => jN,
+      Jf: () => IN,
+      Kb: () => Aw,
+      Kc: () => Nw,
+      Kd: () => VT,
+      Le: () => KN,
+      M: () => gT,
+      Nb: () => IT,
+      Ne: () => QN,
+      Nf: () => kN,
+      Oc: () => UT,
+      Od: () => Rw,
+      P: () => nw,
+      Qc: () => MT,
+      Qd: () => Ow,
+      Qe: () => iN,
+      Qf: () => SN,
+      Rb: () => wN,
+      S: () => WT,
+      Sb: () => LT,
+      T: () => nT,
+      Tc: () => dT,
+      Td: () => sT,
+      Ub: () => QT,
+      Ue: () => sN,
+      Uf: () => tN,
+      Vb: () => tT,
+      W: () => Gd,
+      Wb: () => ww,
+      Wd: () => mw,
+      Xb: () => Fw,
+      Xc: () => XT,
+      Xe: () => EN,
+      Ye: () => nN,
+      Yf: () => qN,
+      Z: () => TN,
+      Zd: () => Iw,
+      _: () => ZT,
+      _b: () => OT,
+      ae: () => Tw,
+      ag: () => zN,
+      b: () => rT,
+      bf: () => aN,
+      bg: () => MN,
+      cb: () => Qw,
+      cc: () => ET,
+      cd: () => RT,
+      df: () => Yd,
+      e: () => xT,
+      ec: () => rw,
+      ee: () => HT,
+      fd: () => FT,
+      fe: () => pT,
+      fg: () => RN,
+      g: () => kT,
+      gb: () => Hw,
+      gd: () => BT,
+      ge: () => uT,
+      hc: () => AT,
+      he: () => hT,
+      hf: () => UN,
+      hg: () => PN,
+      ib: () => CT,
+      ie: () => oN,
+      if: () => eN,
+      j: () => PT,
+      jc: () => DT,
+      jd: () => xN,
+      je: () => rd,
+      kc: () => Vw,
+      kg: () => XN,
+      lb: () => tw,
+      lc: () => oT,
+      ld: () => YN,
+      le: () => HN,
+      lf: () => lN,
+      mc: () => Jw,
+      mf: () => LN,
+      n: () => VN,
+      nc: () => aT,
+      o: () => GN,
+      ob: () => qT,
+      od: () => fT,
+      og: () => uN,
+      pe: () => AN,
+      q: () => YT,
+      qc: () => JT,
+      qd: () => cT,
+      qf: () => gN,
+      r: () => pw,
+      rg: () => CN,
+      s: () => vw,
+      sb: () => yN,
+      sc: () => Zw,
+      sf: () => bN,
+      sg: () => DN,
+      tb: () => rN,
+      te: () => fN,
+      ud: () => iT,
+      ue: () => vN,
+      uf: () => xd,
+      v: () => vT,
+      vb: () => zT,
+      vg: () => JN,
+      wb: () => dN,
+      wc: () => dw,
+      we: () => BN,
+      wf: () => wd,
+      xc: () => hw,
+      yb: () => NN,
+      yd: () => jT,
+      yf: () => dd,
+      yg: () => WN,
+      z: () => Cw,
+      zf: () => Td
     });
-    var Kx = Hx(76),
-      rx = Hx(1811),
-      vx = Hx(40989),
-      Bx = Hx(4049),
-      ox = Hx(4053),
-      fx = Hx(4028),
-      cx = Hx(40522);
-
-    function Tx() {
-      const [xx, Ex] = (0, Kx.useState)(new Map);
-      return {
-        get: Ex => xx.get(Ex),
-        hold: (0, Kx.useCallback)(((xx, Hx, Kx) => {
-          Ex((Ex => new Map(Ex).set(xx, Hx))), Kx.then((() => {
-            Ex((Ex => {
-              const Hx = new Map(Ex);
-              return Hx.delete(xx), Hx
-            }))
-          }))
-        }), [])
-      }
-    }
-    var px = Hx(1311),
-      hx = Hx.n(px),
-      Px = Hx(1391),
-      Zx = Hx(1700),
-      jx = Hx(1781),
-      Yx = Hx(5083),
-      Sx = Hx(4667),
-      dx = Hx(5896);
-    var Gx = Hx(2487),
-      ux = Hx(1772),
-      ax = Hx(40530),
-      Rx = Hx(4944),
-      tx = Hx(5087),
-      Ax = Hx(40788),
-      bx = Hx(5038),
-      Qx = Hx(468);
-
-    function nx(xx, Ex, Hx) {
-      return Ex.map((Ex => {
-        if ("string" === typeof Ex) return Ex;
-        const Kx = "str" in Ex ? Ex.str : Ex;
-        return "string" === typeof Kx ? Kx : "entityName" in Kx ? Kx.entityName : "translationKey" in Kx ? xx(Kx.translationKey, (0, Px.v)(Kx.params, Hx)) : ""
-      })).join("")
-    }
-
-    function wx(xx, Ex, Hx, Kx, rx) {
-      return rx - Kx < 6e4 ? xx(`${Hx}JustNow`) : xx(Hx, {
-        time: (0, Qx.cb)((0, Px.r)(Ex, Hx), Kx, rx)
-      })
-    }
-    var Dx = Hx(2395),
-      Fx = Hx(2105),
-      Xx = Hx(1482);
-
-    function qx(xx) {
-      let {
-        status: Ex
-      } = xx;
-      return (0, Xx.jsx)("span", {
-        className: hx()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !Ex.ok
-        }),
-        children: (0, Xx.jsx)(Dx.c, {
-          text: Ex.text
-        })
-      })
-    }
-
-    function gx(xx) {
-      let {
-        names: Ex,
-        cap: Hx,
-        filterFrom: rx,
-        moreLabel: vx,
-        reveal: Bx = null,
-        renderRow: ox
-      } = xx;
-      const {
-        t: fx
-      } = (0, Px.J)(), [cx, Tx] = (0, Kx.useState)(!1), [px, hx] = (0, Kx.useState)(""), jx = cx || null !== Bx && Ex.indexOf(Bx) >= Hx, Sx = (jx || Ex.length <= Hx) && null !== rx && Ex.length > rx, dx = px.trim().toLowerCase();
-      let Gx = jx ? Ex : Ex.slice(0, Hx);
-      return Sx && "" !== dx && (Gx = Gx.filter((xx => xx.toLowerCase().includes(dx)))), (0, Xx.jsxs)(Xx.Fragment, {
-        children: [Sx && (0, Xx.jsx)(Fx.b, {
-          className: "LobbyManageFilter",
-          placeholderText: fx("lobbyManage:findName"),
-          ariaLabel: fx("lobbyManage:findName"),
-          onValueChange: xx => {
-            hx(xx)
-          }
-        }), Gx.length > 0 && (0, Xx.jsx)("div", {
-          className: "PlayerRows",
-          children: Gx.map(((xx, Ex) => ox(xx, Gx.length - Ex)))
-        }), !jx && Ex.length > Hx && (0, Xx.jsx)("div", {
-          className: "LobbyManageMore",
-          children: (0, Xx.jsx)(Yx.e, {
-            label: (0, Xx.jsxs)(Xx.Fragment, {
-              children: [vx, " ", (0, Xx.jsx)(Zx.c, {
-                name: "angle-down"
-              })]
-            }),
-            onClick: () => {
-              Tx(!0)
-            }
-          })
-        })]
-      })
-    }
-
-    function Vx(xx) {
-      let {
-        value: Ex,
-        placeholder: Hx,
-        ariaLabel: rx,
-        maxLength: vx,
-        wide: Bx = !1,
-        onSave: ox
-      } = xx;
-      const fx = (0, Kx.useRef)(null),
-        [cx, Tx] = (0, Kx.useState)(0),
-        px = (0, Kx.useRef)(!0),
-        Px = (0, Kx.useRef)(null),
-        Zx = (0, Kx.useRef)({
-          value: Ex,
-          onSave: ox
-        });
-      Zx.current = {
-        value: Ex,
-        onSave: ox
-      };
-      const jx = () => {
-        const xx = Px.current;
-        Px.current = null, null !== xx && xx !== Zx.current.value && Zx.current.onSave(xx).then((() => {
-          px.current && Tx((xx => xx + 1))
-        }))
-      };
-      return (0, Kx.useEffect)((() => {
-        null === Px.current && fx.current && (fx.current.value = Ex)
-      }), [Ex, cx]), (0, Kx.useEffect)((() => () => {
-        px.current = !1, jx()
-      }), []), (0, Xx.jsx)("div", {
-        className: hx()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: Bx
-        }),
-        onBlur: jx,
-        children: (0, Xx.jsx)(Fx.b, {
-          domRef: fx,
-          defaultValue: Ex,
-          placeholderText: Hx,
-          ariaLabel: rx,
-          maxLength: vx,
-          onValueChange: xx => {
-            Px.current = xx
-          },
-          onEnter: jx
-        })
-      })
-    }
-    const Ix = ["mod", "coOwner"],
-      lx = {
-        coOwner: "lobbyManage:roleCanCoOwner",
-        mod: "lobbyManage:roleCanMod",
-        coder: "lobbyManage:roleCanCoder",
-        builder: "lobbyManage:roleCanBuilder"
-      };
-
-    function yx(xx) {
-      var Ex, Hx, vx;
-      let {
-        name: Bx,
-        place: ox,
-        openedIn: fx,
-        isYou: cx,
-        manage: px,
-        hiddenNames: hx,
-        zIndex: jx
-      } = xx;
-      const {
-        t: Yx,
-        selectedLanguage: Sx
-      } = (0, Px.J)(), [dx, Gx] = (0, Kx.useState)(null), {
-        state: Qx
-      } = px, Dx = `player:${Bx}`, Fx = (0, ax.j)(ox, null !== Qx.gamemodes), gx = px.statusOf(Dx), Vx = px.isPending(Dx), yx = Tx(), Ux = Date.now(), kx = xx => {
-        var Ex, Hx;
-        return null !== (Ex = null === (Hx = (xx => Qx.roles.find((Ex => Ex.role === xx)))(xx)) || void 0 === Hx ? void 0 : Hx.label) && void 0 !== Ex ? Ex : xx
-      }, Mx = xx => {
-        const Ex = lx[xx];
-        return void 0 === Ex ? void 0 : Yx(Ex)
-      }, Jx = "here" === ox.section || "away" === ox.section ? ox.player : null, ex = null !== (Ex = yx.get("role")) && void 0 !== Ex ? Ex : null === Jx || void 0 === Jx ? void 0 : Jx.role, mx = "here" === ox.section ? ox.player.id : null, {
-        playerSocialPreview: Lx,
-        isFriend: Ox
-      } = null === mx ? {
-        playerSocialPreview: (0, Ax.k)(Bx, null),
-        isFriend: !1
-      } : (0, tx.h)(mx, Bx), Wx = function() {
-        px.send(...arguments)
-      }, ix = (xx, Ex) => {
-        yx.hold("role", xx, px.send({
-          type: "setRole",
-          name: Bx,
-          role: xx
-        }, Dx, Ex))
-      };
-      let zx = null;
-      if ("ban" === (null === dx || void 0 === dx ? void 0 : dx.kind)) zx = Yx("lobbyManageEntry:banConfirm", {
-        playerName: Bx
-      });
-      else if ("role" === (null === dx || void 0 === dx ? void 0 : dx.kind)) {
-        var Nx;
-        zx = `${Yx("lobbyManage:roleConfirm",{playerName:Bx,role:kx(dx.role)})} ${null!==(Nx=Mx(dx.role))&&void 0!==Nx?Nx:""}`
-      } else if (gx) zx = (0, Xx.jsx)(qx, {
-        status: gx
-      });
-      else if (cx) zx = Yx("lobbyManage:you");
-      else if ("here" === ox.section) "none" === ox.player.role && Ux - ox.player.at < 6e5 && (zx = wx(Yx, Sx.code, "lobbyManage:joinedAgo", ox.player.at, Ux));
-      else if ("away" === ox.section) {
-        if (ox.player.at > 0) {
-          const xx = "kicked" === ox.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          zx = wx(Yx, Sx.code, xx, ox.player.at, Ux)
-        }
-      } else "banned" === ox.section ? null !== ox.bannedAt && (zx = wx(Yx, Sx.code, "lobbyManage:bannedAgo", ox.bannedAt, Ux)) : "banned" === fx && (zx = Yx("lobbyManageEntry:unbanned"));
-      return (0, Xx.jsx)("div", {
-        className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": Bx,
-        children: (0, Xx.jsxs)(Rx.e, {
-          playerSocialPreview: Lx,
-          isFriend: Ox,
-          status: zx,
-          opensProfileCard: !cx && (0, tx.k)(!0, Bx, hx),
-          zIndex: jx,
-          children: [null !== dx && (0, Xx.jsxs)("div", {
-            className: "LobbyManageButtons",
-            children: ["ban" === dx.kind && (0, Xx.jsxs)(ux.W, {
-              className: "LobbyManageIconButton SmallTextLight",
-              analyticsClick: {
-                id: "lobby_manage.ban",
-                value: "row"
-              },
-              onClick: () => {
-                Gx(null), Wx({
-                  type: "ban",
-                  name: Bx
-                }, Dx)
-              },
-              children: [(0, Xx.jsx)(Zx.c, {
-                name: "gavel"
-              }), (0, Xx.jsx)("span", {
-                className: "LobbyManageButtonLabel",
-                children: Yx("lobbyManageEntry:ban")
-              })]
-            }), "role" === dx.kind && (0, Xx.jsx)(ux.f, {
-              className: "LobbyManageIconButton SmallTextLight",
-              analyticsClick: {
-                id: "lobby_manage.set_role",
-                value: dx.role
-              },
-              onClick: () => {
-                Gx(null), ix(dx.role)
-              },
-              children: Yx("lobbyManage:makeRole", {
-                role: kx(dx.role)
-              })
-            }), (0, Xx.jsx)(ux.i, {
-              className: "LobbyManageIconButton SmallTextLight",
-              onClick: () => {
-                Gx(null)
-              },
-              children: Yx("general:cancel")
-            })]
-          }), null === dx && (0, Xx.jsxs)(Xx.Fragment, {
-            children: [(0, Xx.jsxs)("div", {
-              className: "LobbyManageChoices",
-              children: [Fx.gamemode && null !== Jx && (0, Xx.jsx)(bx.d, {
-                options: (null !== (Hx = Qx.gamemodes) && void 0 !== Hx ? Hx : []).map((xx => ({
-                  value: xx.value,
-                  label: nx(Yx, xx.label, hx)
-                }))),
-                value: null !== (vx = yx.get("gamemode")) && void 0 !== vx ? vx : Jx.gamemode,
-                disabled: Vx,
-                revealOnOpen: !0,
-                onChange: xx => {
-                  (0, rx.reportAnalyticsClick)({
-                    id: "lobby_manage.set_gamemode",
-                    value: xx.value
-                  }), yx.hold("gamemode", xx.value, px.send({
-                    type: "setGamemode",
-                    name: Bx,
-                    gamemode: xx.value
-                  }, Dx))
-                }
-              }), Fx.roles.length > 0 && null !== Jx && (0, Xx.jsx)(bx.d, {
-                options: [...Qx.roles].reverse().filter((xx => Fx.roles.includes(xx.role))).map((xx => ({
-                  value: xx.role,
-                  label: xx.label
-                }))),
-                value: "none" === ex ? void 0 : ex,
-                placeholder: Yx("lobbyManageEntry:giveRole"),
-                disabled: Vx,
-                revealOnOpen: !0,
-                onChange: xx => {
-                  var Ex;
-                  (Ex = xx.value) !== (null === Jx || void 0 === Jx ? void 0 : Jx.role) && (Ix.includes(Ex) ? Gx({
-                    kind: "role",
-                    role: Ex
-                  }) : ((0, rx.reportAnalyticsClick)({
-                    id: "lobby_manage.set_role",
-                    value: Ex
-                  }), ix(Ex, Mx(Ex))))
-                }
-              }), null !== Fx.fixedRole && (0, Xx.jsx)("div", {
-                className: "LobbyManageChoiceFixed",
-                children: kx(Fx.fixedRole)
-              })]
-            }), (0, Xx.jsxs)("div", {
-              className: "LobbyManageButtons",
-              children: [Fx.kick && (0, Xx.jsxs)(ux.i, {
-                className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Yx("lobbyManageEntry:kick")} ${Bx}`,
-                disabled: Vx,
-                analyticsClick: {
-                  id: "lobby_manage.kick",
-                  value: "row"
-                },
-                onClick: () => {
-                  Wx({
-                    type: "kick",
-                    name: Bx
-                  }, Dx)
-                },
-                children: [(0, Xx.jsx)(Zx.c, {
-                  name: "person-falling-burst"
-                }), (0, Xx.jsx)("span", {
-                  className: "LobbyManageButtonLabel",
-                  children: Yx("lobbyManageEntry:kick")
-                })]
-              }), Fx.ban && (0, Xx.jsxs)(ux._, {
-                className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${Yx("lobbyManageEntry:ban")} ${Bx}`,
-                disabled: Vx,
-                padDestructive: !0,
-                onClick: () => {
-                  Gx({
-                    kind: "ban"
-                  })
-                },
-                children: [(0, Xx.jsx)(Zx.c, {
-                  name: "gavel"
-                }), (0, Xx.jsx)("span", {
-                  className: "LobbyManageButtonLabel",
-                  children: Yx("lobbyManageEntry:ban")
-                })]
-              }), Fx.unban && (0, Xx.jsxs)(ux.i, {
-                className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${Yx("lobbyManageEntry:unban")} ${Bx}`,
-                disabled: Vx,
-                analyticsClick: {
-                  id: "lobby_manage.unban"
-                },
-                onClick: () => {
-                  Wx({
-                    type: "unban",
-                    name: Bx
-                  }, Dx)
-                },
-                children: [(0, Xx.jsx)(Zx.c, {
-                  name: "user-unlock"
-                }), (0, Xx.jsx)("span", {
-                  className: "LobbyManageButtonLabel",
-                  children: Yx("lobbyManageEntry:unban")
-                })]
-              })]
-            })]
-          })]
-        })
-      })
-    }
-    var Ux = Hx(5175);
-
-    function kx(xx) {
-      var Ex, Hx, rx, vx;
-      let {
-        manage: Bx,
-        focusRequest: ox,
-        onFocused: fx
-      } = xx;
-      const {
-        t: cx
-      } = (0, Px.J)(), Tx = (0, Gx.m)("players"), px = (0, Gx.m)("hiddenPlayerNames"), hx = (0, Kx.useRef)(null), {
-        state: jx
-      } = Bx, Sx = null === Tx.localId ? null : null !== (Ex = null === (Hx = Tx.byId[Tx.localId]) || void 0 === Hx ? void 0 : Hx.name) && void 0 !== Ex ? Ex : null, [dx] = (0, Kx.useState)((() => (0, ax.u)(jx, Sx))), Rx = (0, ax.n)(dx, jx, Sx), [tx, Ax] = (0, Kx.useState)(!1), bx = (0, ax.i)(jx, Sx), Qx = Bx.statusOf("kickAll");
-      (0, Kx.useEffect)((() => {
-        var xx, Ex;
-        if (null === ox) return;
-        const Hx = null === (xx = hx.current) || void 0 === xx ? void 0 : xx.querySelector(`[data-lobby-manage-row="${CSS.escape(ox.name)}"]`);
-        null === Hx || void 0 === Hx || Hx.scrollIntoView({
-          block: "center"
-        }), null === Hx || void 0 === Hx || null === (Ex = Hx.querySelector(".ProfilePreview")) || void 0 === Ex || Ex.focus({
-          preventScroll: !0
-        }), fx(ox.seq)
-      }), [null === ox || void 0 === ox ? void 0 : ox.seq]);
-      const nx = xx => (Ex, Hx) => (0, Xx.jsx)(yx, {
-        name: Ex,
-        place: (0, ax.e)(jx, Ex),
-        openedIn: xx,
-        isYou: Ex === Sx,
-        manage: Bx,
-        hiddenNames: px,
-        zIndex: Hx
-      }, Ex);
-      return (0, Xx.jsxs)("div", {
-        ref: hx,
-        className: "LobbyManagePage LobbyManagePlayers",
-        children: [Rx.here.length > 0 && (0, Xx.jsxs)(Ux.e, {
-          className: "LobbyManageBox",
-          children: [(0, Xx.jsxs)("div", {
-            className: "LobbyManageBoxHeading",
-            children: [(0, Xx.jsx)(Yx.e, {
-              label: cx("lobbyManage:here"),
-              meta: jx.here.length
-            }), bx >= ax.q && !tx && (0, Xx.jsxs)(ux._, {
-              className: "LobbyManageTitleAction SmallTextLight",
-              padDestructive: !0,
-              disabled: Bx.isPending("kickAll"),
-              onClick: () => {
-                Ax(!0)
-              },
-              children: [(0, Xx.jsx)(Zx.c, {
-                name: "person-falling-burst"
-              }), " ", cx("lobbyManage:kickAll")]
-            })]
-          }), tx && bx >= ax.q && (0, Xx.jsxs)("div", {
-            className: "LobbyManageConfirm",
-            children: [(0, Xx.jsx)("span", {
-              className: "LobbyManageConfirmText",
-              children: cx("lobbyManage:kickAllConfirm", {
-                count: bx
-              })
-            }), (0, Xx.jsxs)("div", {
-              className: "LobbyManageButtons",
-              children: [(0, Xx.jsx)(ux.W, {
-                className: "LobbyManageIconButton SmallTextLight",
-                analyticsClick: {
-                  id: "lobby_manage.kick_all"
-                },
-                onClick: () => {
-                  Ax(!1), Bx.send({
-                    type: "kickAll"
-                  }, "kickAll")
-                },
-                children: cx("lobbyManage:kickAll")
-              }), (0, Xx.jsx)(ux.i, {
-                className: "LobbyManageIconButton SmallTextLight",
-                onClick: () => {
-                  Ax(!1)
-                },
-                children: cx("general:cancel")
-              })]
-            })]
-          }), Qx && (0, Xx.jsx)("div", {
-            className: "LobbyManageBoxStatus",
-            children: (0, Xx.jsx)(qx, {
-              status: Qx
-            })
-          }), (0, Xx.jsx)(gx, {
-            names: Rx.here,
-            cap: Rx.here.length,
-            filterFrom: 20,
-            moreLabel: "",
-            renderRow: nx("here")
-          })]
-        }), Rx.away.length > 0 && (0, Xx.jsxs)(Ux.e, {
-          className: "LobbyManageBox",
-          children: [(0, Xx.jsx)(Yx.e, {
-            label: cx("lobbyManage:notHere"),
-            meta: Rx.away.length
-          }), (0, Xx.jsx)(gx, {
-            names: Rx.away,
-            cap: 5,
-            filterFrom: null,
-            moreLabel: cx("lobbyManage:allCount", {
-              count: Rx.away.length
-            }),
-            reveal: null !== (rx = null === ox || void 0 === ox ? void 0 : ox.name) && void 0 !== rx ? rx : null,
-            renderRow: nx("away")
-          })]
-        }), Rx.banned.length > 0 && (0, Xx.jsxs)(Ux.e, {
-          className: "LobbyManageBox",
-          children: [(0, Xx.jsx)(Yx.e, {
-            label: cx("lobbyManage:banned"),
-            meta: Rx.banned.length
-          }), (0, Xx.jsx)(gx, {
-            names: Rx.banned,
-            cap: 5,
-            filterFrom: 20,
-            moreLabel: cx("lobbyManage:allCount", {
-              count: Rx.banned.length
-            }),
-            reveal: null !== (vx = null === ox || void 0 === ox ? void 0 : ox.name) && void 0 !== vx ? vx : null,
-            renderRow: nx("banned")
-          })]
-        })]
-      })
-    }
-    var Mx = Hx(6524),
-      Jx = Hx(2003),
-      ex = Hx(40761),
-      mx = Hx(40783),
-      Lx = Hx(40776),
-      Ox = Hx(40770),
-      Wx = Hx(2822),
-      ix = Hx(40791),
-      zx = Hx(40794);
-
-    function Nx(xx) {
-      const Ex = new Set;
-      for (const Hx of xx) Ex.add(Hx.toLowerCase());
-      return Ex
-    }
-
-    function Cx(xx) {
-      var Ex, Hx;
-      let {
-        state: rx,
-        lobbyName: vx,
-        listed: Bx,
-        isListed: ox,
-        wG: fx,
-        qD: cx,
-        statusOf: Tx
-      } = xx;
-      const {
-        t: px,
-        selectedLanguage: hx
-      } = (0, Px.J)(), Zx = (0, Jx.j)(), jx = (0, Gx.m)("players"), Sx = null === jx.localId ? null : null !== (Ex = null === (Hx = jx.byId[jx.localId]) || void 0 === Hx ? void 0 : Hx.name) && void 0 !== Ex ? Ex : null, dx = (0, Kx.useMemo)((() => (0, Ox.f)(Zx.friends, vx, rx.here.map((xx => xx.name)))), [Zx.friends, vx, rx.here]), ux = new Map(dx.map((xx => [xx.friend.name.toLowerCase(), xx]))), ax = function(xx) {
-        let {
-          refused: Ex,
-          listed: Hx,
-          here: Kx,
-          friends: rx,
-          excluded: vx
-        } = xx;
-        const Bx = Nx(vx),
-          ox = xx => xx.filter((xx => {
-            const Ex = xx.toLowerCase();
-            return !Bx.has(Ex) && (Bx.add(Ex), !0)
-          }));
-        return {
-          added: [],
-          refused: ox(Ex),
-          listed: ox(Hx),
-          suggested: ox([...Kx, ...rx])
-        }
-      }({
-        refused: rx.refused.map((xx => xx.name)),
-        listed: Bx,
-        here: rx.here.map((xx => xx.name)),
-        friends: dx.flatMap((xx => "here" === xx.place ? [] : [xx.friend.name])),
-        excluded: [...null === Sx ? [] : [Sx], ...[...rx.here, ...rx.away].flatMap((xx => "none" === xx.role || (0, Ox.j)(Bx, xx.name) ? [] : [xx.name]))]
-      }), [Rx] = (0, Kx.useState)(ax), [bx, Qx] = (0, Kx.useState)([]), nx = function(xx, Ex, Hx) {
-        const Kx = Nx(Hx),
-          rx = Nx([...Hx, ...xx.refused, ...xx.listed, ...xx.suggested]),
-          vx = Hx => [...xx[Hx].filter((xx => !Kx.has(xx.toLowerCase()))), ...Ex[Hx].filter((xx => {
-            const Ex = xx.toLowerCase();
-            return !rx.has(Ex) && (rx.add(Ex), !0)
-          }))];
-        return {
-          added: [...Hx],
-          refused: vx("refused"),
-          listed: vx("listed"),
-          suggested: vx("suggested")
-        }
-      }(Rx, ax, bx), Dx = (xx, Ex) => {
-        var Hx, Kx;
-        const vx = xx.toLowerCase(),
-          Bx = ux.get(vx),
-          cx = rx.here.find((xx => xx.name.toLowerCase() === vx)),
-          Px = rx.refused.find((xx => xx.name.toLowerCase() === vx)),
-          Zx = null !== (Hx = null === Tx || void 0 === Tx ? void 0 : Tx(xx)) && void 0 !== Hx ? Hx : null;
-        let jx = null;
-        Zx ? jx = (0, Xx.jsx)(qx, {
-          status: Zx
-        }) : Px ? jx = wx(px, hx.code, "lobbyManage:triedToJoinAgo", Px.at, Date.now()) : Bx && cx ? jx = px("lobbyManage:friendHere") : Bx ? jx = "online" === Bx.place ? px("lobbyManage:friendOnline") : px("lobbyManage:friend") : cx && (jx = px("lobbyManage:hereStatus"));
-        let Yx = null !== (Kx = null === Bx || void 0 === Bx ? void 0 : Bx.friend) && void 0 !== Kx ? Kx : (0, Ax.k)(xx, null);
-        return !Bx && null !== cx && void 0 !== cx && cx.id && (Yx = (0, tx.h)(cx.id, cx.name).playerSocialPreview), (0, Xx.jsx)(ix.d, {
-          playerSocialPreview: Yx,
-          isFriend: void 0 !== Bx,
-          hideFriendBadge: !0,
-          status: jx,
-          zIndex: Ex,
-          zp: {
-            on: ox(xx),
-            onChange: Ex => {
-              fx(xx, Ex)
-            }
-          }
-        }, vx)
-      }, Fx = [...nx.added, ...nx.refused];
-      return (0, Xx.jsxs)(Ux.e, {
-        className: "LobbyManageBox",
-        children: [(0, Xx.jsx)(Yx.e, {
-          label: px("worldSocial:whitelist"),
-          meta: Bx.length
-        }), (0, Xx.jsx)(zx.b, {
-          label: px("lobbyManage:add"),
-          icon: "user-check",
-          placeholder: px("socialBar:enterPlayerName"),
-          onSubmit: async xx => {
-            const Ex = await cx(xx);
-            return Ex.ok && Qx((Ex => [xx, ...Ex])), Ex
-          }
-        }), Fx.length > 0 && (0, Xx.jsx)("div", {
-          className: "PlayerRows",
-          children: Fx.map(((xx, Ex) => Dx(xx, Fx.length - Ex)))
-        }), (0, Xx.jsx)(gx, {
-          names: nx.listed,
-          cap: 8,
-          filterFrom: 8,
-          moreLabel: px("lobbyManage:allOnWhitelist", {
-            count: nx.listed.length
-          }),
-          renderRow: Dx
-        }), (0, Xx.jsx)(gx, {
-          names: nx.suggested,
-          cap: 8,
-          filterFrom: null,
-          moreLabel: px("lobbyManage:allCount", {
-            count: nx.suggested.length
-          }),
-          renderRow: Dx
-        })]
-      })
-    }
-
-    function sx(xx) {
-      let {
-        manage: Ex,
-        listing: Hx
-      } = xx;
-      const {
-        t: Kx
-      } = (0, Px.J)(), vx = (xx, Hx) => ((0, rx.reportAnalyticsClick)({
-        id: "lobby_manage.set_listing",
-        value: xx
-      }), Ex.send({
-        type: "setListing",
-        field: xx,
-        value: Hx
-      }, `listing:${xx}`)), Bx = xx => {
-        const Hx = Ex.statusOf(`listing:${xx}`);
-        return Hx && !Hx.ok && (0, Xx.jsx)("div", {
-          className: "LobbyManageFieldError",
-          children: (0, Xx.jsx)(qx, {
-            status: Hx
-          })
-        })
-      };
-      return (0, Xx.jsxs)(Ux.e, {
-        className: "LobbyManageBox LobbyManageListing",
-        children: [(0, Xx.jsx)(Yx.e, {
-          label: Kx("lobbyManage:inWorldsList")
-        }), (0, Xx.jsxs)("div", {
-          className: "LobbyManageRuleRow",
-          children: [(0, Xx.jsx)("div", {
-            className: "SliderText",
-            children: Kx("lobbyManage:description")
-          }), (0, Xx.jsx)(Vx, {
-            value: Hx.description,
-            ariaLabel: Kx("lobbyManage:description"),
-            wide: !0,
-            onSave: xx => vx("description", xx)
-          })]
-        }), Bx("description"), (0, Xx.jsxs)("div", {
-          className: "LobbyManageRuleRow",
-          children: [(0, Xx.jsx)("div", {
-            className: "SliderText",
-            children: Kx("lobbyManage:emojis")
-          }), (0, Xx.jsx)(Vx, {
-            value: Hx.emojis,
-            ariaLabel: Kx("lobbyManage:emojis"),
-            onSave: xx => vx("emojis", xx)
-          })]
-        }), Bx("emojis"), (0, Xx.jsxs)("div", {
-          className: "LobbyManageRuleRow",
-          children: [(0, Xx.jsx)("div", {
-            className: "SliderText",
-            children: Kx("lobbyManage:colour")
-          }), (0, Xx.jsx)(xE, {
-            value: Hx.colour,
-            ariaLabel: Kx("lobbyManage:colour"),
-            onSave: xx => {
-              vx("colour", xx)
-            }
-          })]
-        }), Bx("colour")]
-      })
-    }
-
-    function xE(xx) {
-      let {
-        value: Ex,
-        ariaLabel: Hx,
-        onSave: rx
-      } = xx;
-      const vx = (0, Kx.useRef)(null),
-        Bx = (0, Kx.useRef)({
-          value: Ex,
-          onSave: rx
-        });
-      Bx.current = {
-        value: Ex,
-        onSave: rx
-      };
-      const ox = (0, Kx.useRef)(null),
-        fx = (0, Kx.useRef)(!1),
-        cx = xx => {
-          fx.current && xx.value !== Bx.current.value && xx.value !== ox.current && (ox.current = xx.value, Bx.current.onSave(xx.value))
-        };
-      return (0, Kx.useEffect)((() => {
-        vx.current && document.activeElement !== vx.current && (vx.current.value = Ex)
-      }), [Ex]), (0, Kx.useEffect)((() => {
-        const xx = vx.current,
-          Ex = () => {
-            cx(xx)
-          };
-        return xx.addEventListener("change", Ex), () => {
-          xx.removeEventListener("change", Ex), cx(xx)
-        }
-      }), []), (0, Xx.jsx)("input", {
-        ref: vx,
-        type: "color",
-        className: "LobbyManageColour",
-        defaultValue: Ex,
-        "aria-label": Hx,
-        onInput: () => {
-          fx.current = !0
-        },
-        onBlur: xx => {
-          cx(xx.currentTarget)
-        }
-      })
-    }
-
-    function EE(xx) {
-      let {
-        manage: Ex
-      } = xx;
-      const {
-        lobbyName: Hx,
-        shownLobbyName: Kx
-      } = (0, Gx.m)("connectedGame");
-      return Ex.state.you.canSetVisibility && null !== Hx ? (0, Xx.jsx)(KE, {
-        manage: Ex,
-        lobbyName: Hx,
-        worldCode: null !== Kx && void 0 !== Kx ? Kx : Hx
-      }, Hx) : (0, Xx.jsx)(rE, {
-        manage: Ex,
-        lobbyName: null !== Hx && void 0 !== Hx ? Hx : ""
-      })
-    }
-
-    function HE(xx) {
-      return xx.map((xx => xx.toLowerCase())).sort().join(",")
-    }
-
-    function KE(xx) {
-      var Ex;
-      let {
-        manage: Hx,
-        lobbyName: vx,
-        worldCode: Bx
-      } = xx;
-      const {
-        t: ox
-      } = (0, Px.J)(), {
-        settings: fx,
-        loading: cx,
-        change: Tx,
-        retry: px,
-        refresh: hx
-      } = (0, ex.e)(vx), Zx = (0, Jx.j)(), {
-        state: Sx
-      } = Hx, dx = (0, Kx.useRef)(fx);
-      dx.current = fx;
-      const Gx = HE(null !== (Ex = Sx.whitelist) && void 0 !== Ex ? Ex : []),
-        ax = null !== Sx.whitelist;
-      (0, Kx.useEffect)((() => {
-        const xx = dx.current;
-        null !== xx && (xx.visibility !== Sx.visibility || ax && HE(xx.whitelist) !== Gx) && hx()
-      }), [Sx.visibility, Gx, ax, hx]);
-      const Rx = async (xx, Ex) => {
-        let Hx = null;
-        return await Tx(xx, Ex, {
-          quiet: !0,
-          onAnswer: xx => {
-            Hx = xx
-          }
-        }), Hx
-      }, tx = (xx, Ex) => {
-        null !== Ex && "error" in Ex && Hx.showStatus(xx, {
-          ok: !1,
-          text: [ox(Ex.error)]
-        })
-      }, Ax = async xx => {
-        if (null === fx || xx === fx.visibility) return;
-        (0, rx.reportAnalyticsClick)({
-          id: "lobby_manage.set_mode",
-          value: xx
-        });
-        const Ex = "whitelist" === xx ? (0, Ox.d)((0, Ox.f)(Zx.friends, vx, Sx.here.map((xx => xx.name))), Wx.g.getRecentlyInvited(vx), fx.whitelist) : [],
-          Hx = await Rx({
-            setVisibility: xx
-          }, (Ex => ({
-            ...Ex,
-            visibility: xx
-          })));
-        tx("mode", Hx), null === Hx || "error" in Hx || await (async xx => {
-          for (const Ex of (0, Ox.m)(xx, Mx.E))
-            if (!await Tx({
-                whitelistAdd: Ex
-              }, (xx => (0, Ox.q)(xx, Ex, !0)))) return !1;
-          return !0
-        })(Ex)
-      }, bx = (0, Kx.useMemo)((() => {
-        var xx;
-        if (null === fx) return [];
-        const Ex = null !== (xx = Sx.whitelist) && void 0 !== xx ? xx : [];
-        return [...Ex.filter((xx => (0, Ox.j)(fx.whitelist, xx))), ...fx.whitelist.filter((xx => !(0, Ox.j)(Ex, xx)))]
-      }), [fx, Sx.whitelist]), Qx = Hx.statusOf("mode");
-      return (0, Xx.jsxs)("div", {
-        className: "LobbyManagePage",
-        children: [(0, Xx.jsxs)(Ux.e, {
-          className: "LobbyManageBox",
-          children: [(0, Xx.jsx)(Yx.e, {
-            label: ox("worldSocial:whoCanJoin")
-          }), null === fx && cx && (0, Xx.jsx)("div", {
-            className: "LobbyManageLoading",
-            children: (0, Xx.jsx)(jx.d, {})
-          }), null === fx && !cx && (0, Xx.jsx)(ux.i, {
-            className: "SmallTextLight",
-            onClick: px,
-            children: ox("worldSocial:loadFailed")
-          }), null !== fx && (0, Xx.jsx)(mx.d, {
-            visibility: fx.visibility,
-            onPick: xx => {
-              Ax(xx)
-            }
-          }), Qx && (0, Xx.jsx)("div", {
-            className: "LobbyManageFieldError",
-            children: (0, Xx.jsx)(qx, {
-              status: Qx
-            })
-          }), null !== fx && "private" !== fx.visibility && (0, Xx.jsx)(Lx.e, {
-            worldCode: Bx,
-            message: null,
-            discordInvite: !1
-          })]
-        }), "whitelist" === (null === fx || void 0 === fx ? void 0 : fx.visibility) && (0, Xx.jsx)(Cx, {
-          state: Sx,
-          lobbyName: vx,
-          listed: bx,
-          isListed: xx => (0, Ox.j)(fx.whitelist, xx),
-          wG: (xx, Ex) => {
-            (0, rx.reportAnalyticsClick)(Ex ? {
-              id: "lobby_manage.whitelist_add",
-              value: "zp"
-            } : {
-              id: "lobby_manage.whitelist_remove"
-            }), Rx(Ex ? {
-              whitelistAdd: [xx]
-            } : {
-              whitelistRemove: xx
-            }, (Hx => (0, Ox.q)(Hx, [xx], Ex))).then((Ex => {
-              tx(`whitelist:${xx.toLowerCase()}`, Ex)
-            }))
-          },
-          qD: async xx => {
-            (0, rx.reportAnalyticsClick)({
-              id: "lobby_manage.whitelist_add",
-              value: "field"
-            });
-            const Ex = await Rx({
-              whitelistAdd: [xx]
-            }, (Ex => (0, Ox.q)(Ex, [xx], !0)));
-            return null === Ex ? {
-              ok: !1,
-              error: ox("worldSocial:changeFailed")
-            } : "error" in Ex ? {
-              ok: !1,
-              error: ox(Ex.error)
-            } : (0, Ox.j)(Ex.notFound, xx) ? {
-              ok: !1,
-              error: ox("lobbyManage:noPlayerCalled", {
-                playerName: xx
-              })
-            } : {
-              ok: !0
-            }
-          },
-          statusOf: xx => Hx.statusOf(`whitelist:${xx.toLowerCase()}`)
-        }), "public" === (null === fx || void 0 === fx ? void 0 : fx.visibility) && null !== Sx.listing && (0, Xx.jsx)(sx, {
-          manage: Hx,
-          listing: Sx.listing
-        })]
-      })
-    }
-
-    function rE(xx) {
-      var Ex;
-      let {
-        manage: Hx,
-        lobbyName: Kx
-      } = xx;
-      const {
-        t: vx
-      } = (0, Px.J)(), {
-        state: Bx
-      } = Hx, ox = Tx(), fx = null !== (Ex = Bx.whitelist) && void 0 !== Ex ? Ex : [];
-      return (0, Xx.jsxs)("div", {
-        className: "LobbyManagePage",
-        children: [(0, Xx.jsxs)(Ux.e, {
-          className: "LobbyManageBox",
-          children: [(0, Xx.jsx)(Yx.e, {
-            label: vx("worldSocial:whoCanJoin")
-          }), (0, Xx.jsx)("div", {
-            className: "LobbyManageModeText",
-            children: vx(`worldSocial:${Bx.visibility}`)
-          })]
-        }), "whitelist" === Bx.visibility && Bx.you.canEditWhitelist && (0, Xx.jsx)(Cx, {
-          state: Bx,
-          lobbyName: Kx,
-          listed: fx,
-          isListed: xx => {
-            var Ex;
-            return null !== (Ex = ox.get(xx.toLowerCase())) && void 0 !== Ex ? Ex : (0, Ox.j)(fx, xx)
-          },
-          wG: (xx, Ex) => {
-            (0, rx.reportAnalyticsClick)(Ex ? {
-              id: "lobby_manage.whitelist_add",
-              value: "zp"
-            } : {
-              id: "lobby_manage.whitelist_remove"
-            });
-            const Kx = xx.toLowerCase();
-            ox.hold(Kx, Ex, Hx.send(Ex ? {
-              type: "whitelistAdd",
-              names: [xx]
-            } : {
-              type: "whitelistRemove",
-              name: xx
-            }, `whitelist:${Kx}`))
-          },
-          qD: async xx => {
-            (0, rx.reportAnalyticsClick)({
-              id: "lobby_manage.whitelist_add",
-              value: "field"
-            });
-            const Ex = await Hx.send({
-              type: "whitelistAdd",
-              names: [xx]
-            }, "whitelist-field");
-            return Ex.ok ? {
-              ok: !0
-            } : {
-              ok: !1,
-              error: (0, Xx.jsx)(Dx.c, {
-                text: Ex.message
-              })
-            }
-          },
-          statusOf: xx => Hx.statusOf(`whitelist:${xx.toLowerCase()}`)
-        }), "public" === Bx.visibility && null !== Bx.listing && (0, Xx.jsx)(sx, {
-          manage: Hx,
-          listing: Bx.listing
-        })]
-      })
-    }
-    var vE = Hx(9104),
-      BE = Hx(1670);
-    const oE = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const fE = (0, Kx.memo)((function(xx) {
-      var Ex;
-      let {
-        rule: Hx,
-        value: Kx,
-        status: rx,
-        pending: vx,
-        hiddenNames: Bx,
-        pC: ox,
-        onAction: fx
-      } = xx;
-      const {
-        t: cx
-      } = (0, Px.J)(), Tx = xx => ox(Hx, xx), px = (xx, Ex) => {
-        fx(Hx, xx, Ex)
-      }, hx = nx(cx, Hx.label, Bx), Zx = Hx.info ? nx(cx, Hx.info, Bx) : void 0, jx = Hx.placeholder ? nx(cx, Hx.placeholder, Bx) : void 0, Yx = (null !== (Ex = Hx.options) && void 0 !== Ex ? Ex : []).map((xx => ({
-        value: xx.value,
-        label: nx(cx, xx.label, Bx)
-      }))), Sx = Math.max(0, ...Yx.map((xx => function(xx) {
-        let Ex = 0;
-        for (const Hx of xx) Ex += oE.test(Hx) ? 2 : 1;
-        return Ex
-      }(xx.label)))), dx = rx && (0, Xx.jsx)("div", {
-        className: "LobbyManageRuleStatus",
-        children: (0, Xx.jsx)(qx, {
-          status: rx
-        })
-      }), Gx = (0, Xx.jsxs)("div", {
-        className: "SliderText",
-        children: [hx, void 0 !== Zx && (0, Xx.jsx)(BE.d, {
-          className: "SettingsTextInputCircleInfo",
-          hoverInfo: Zx
-        })]
-      });
-      return "toggle" === Hx.kind ? (0, Xx.jsxs)(Xx.Fragment, {
-        children: [(0, Xx.jsx)(vE.d, {
-          label: hx,
-          checked: !0 === Kx,
-          circleInfoText: Zx,
-          disabled: vx,
-          onClick: Tx
-        }), dx]
-      }) : "choice" === Hx.kind && Yx.length <= 3 ? (0, Xx.jsxs)(Xx.Fragment, {
-        children: [(0, Xx.jsx)(vE.h, {
-          label: hx,
-          options: Yx,
-          value: String(Kx),
-          circleInfoText: Zx,
-          onChange: Tx
-        }), dx]
-      }) : (0, Xx.jsxs)("div", {
-        className: "SettingBox LobbyManageRuleRow",
-        children: [Gx, "choice" === Hx.kind && (0, Xx.jsx)("span", {
-          className: "LobbyManageRuleChoice",
-          style: {
-            "--lobby-choice-chars": Sx
-          },
-          children: (0, Xx.jsx)(bx.d, {
-            options: Yx,
-            value: String(Kx),
-            disabled: vx,
-            revealOnOpen: !0,
-            onChange: xx => {
-              Tx(xx.value)
-            }
-          })
-        }), ("number" === Hx.kind || "text" === Hx.kind) && (0, Xx.jsx)(Vx, {
-          value: null === Kx ? "" : String(Kx),
-          placeholder: jx,
-          ariaLabel: hx,
-          onSave: xx => {
-            const Ex = xx.trim(),
-              Kx = Number(Ex);
-            return Tx("number" === Hx.kind && "" !== Ex && Number.isFinite(Kx) ? Kx : Ex)
-          }
-        }), "action" === Hx.kind && (0, Xx.jsxs)("div", {
-          className: "LobbyManageRuleInput",
-          children: [Yx.length > 3 && (0, Xx.jsx)(bx.d, {
-            options: Yx,
-            value: {
-              value: "",
-              label: null !== jx && void 0 !== jx ? jx : hx
-            },
-            disabled: vx,
-            revealOnOpen: !0,
-            onChange: xx => {
-              px(xx.value)
-            }
-          }), Yx.length > 0 && Yx.length <= 3 && Yx.map((xx => (0, Xx.jsx)(ux.i, {
-            className: "SmallTextLight",
-            disabled: vx,
-            onClick: () => {
-              px(xx.value)
-            },
-            children: xx.label
-          }, xx.value))), 0 === Yx.length && (0, Xx.jsx)(ux.i, {
-            className: "SmallTextLight",
-            disabled: vx,
-            onClick: () => {
-              px()
-            },
-            children: null !== jx && void 0 !== jx ? jx : hx
-          })]
-        }), "names" === Hx.kind && (0, Xx.jsx)(cE, {
-          names: Array.isArray(Kx) ? Kx : [],
-          pending: vx,
-          onAction: px
-        }), dx]
-      })
-    }));
-
-    function cE(xx) {
-      let {
-        names: Ex,
-        pending: Hx,
-        onAction: rx
-      } = xx;
-      const {
-        t: vx
-      } = (0, Px.J)(), Bx = (0, Kx.useRef)(null), [ox, fx] = (0, Kx.useState)(""), cx = () => {
-        const xx = ox.trim();
-        "" !== xx && (rx(xx, "add"), Bx.current && (Bx.current.value = ""), fx(""))
-      };
-      return (0, Xx.jsxs)("div", {
-        className: "LobbyManageNames",
-        children: [Ex.map((xx => (0, Xx.jsxs)("div", {
-          className: "LobbyManageName",
-          children: [(0, Xx.jsx)("span", {
-            className: "LobbyManageNameText",
-            children: xx
-          }), (0, Xx.jsx)(ux.i, {
-            className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: vx("lobbyManage:removeName", {
-              name: xx
-            }),
-            disabled: Hx,
-            onClick: () => {
-              rx(xx, "remove")
-            },
-            children: (0, Xx.jsx)(Zx.c, {
-              name: "xmark"
-            })
-          })]
-        }, xx))), (0, Xx.jsxs)("div", {
-          className: "LobbyManageRuleInput",
-          children: [(0, Xx.jsx)(Fx.b, {
-            domRef: Bx,
-            placeholderText: vx("lobbyManage:namePlaceholder"),
-            ariaLabel: vx("lobbyManage:namePlaceholder"),
-            maxLength: 32,
-            onValueChange: xx => {
-              fx(xx)
-            },
-            onEnter: cx
-          }), (0, Xx.jsx)(ux.i, {
-            className: "SmallTextLight",
-            disabled: Hx || "" === ox.trim(),
-            onClick: cx,
-            children: vx("lobbyManage:addHere")
-          })]
-        })]
-      })
-    }
-    const TE = [{
-      group: "gameplay",
-      title: "lobbyManage:gameplay"
-    }, {
-      group: "world",
-      title: "lobbyManage:world"
-    }];
-
-    function pE(xx, Ex) {
-      return TE.map((Hx => {
-        let {
-          group: Kx,
-          title: rx
-        } = Hx;
-        const vx = xx.filter((xx => xx.group === Kx && void 0 === xx.parent)).map((Hx => {
-          const Kx = !0 === Ex(Hx) ? xx.filter((xx => xx.parent === Hx.key)) : [];
-          return {
-            rule: Hx,
-            children: Kx
-          }
-        }));
-        return {
-          group: Kx,
-          title: rx,
-          items: vx
-        }
-      }))
-    }
-
-    function hE(xx) {
-      return xx.flatMap((xx => {
-        let {
-          items: Ex
-        } = xx;
-        return Ex.flatMap((xx => {
-          let {
-            rule: Ex,
-            children: Hx
-          } = xx;
-          return [Ex, ...Hx]
-        }))
-      }))
-    }
-
-    function PE(xx) {
-      let {
-        manage: Ex,
-        rowsShown: Hx
-      } = xx;
-      const {
-        t: vx
-      } = (0, Px.J)(), Bx = (0, Gx.m)("hiddenPlayerNames"), {
-        rules: ox
-      } = Ex.state, fx = Tx(), cx = xx => {
-        const Ex = fx.get(xx.key);
-        return void 0 === Ex ? xx.value : Ex
-      }, px = pE(ox, cx), [hx] = (0, Kx.useState)((() => hE(px).map((xx => xx.key)))), Zx = Hx === 1 / 0 ? null : new Set(hx.slice(0, Hx)), jx = xx => null === Zx || Zx.has(xx.key), {
-        hold: Sx
-      } = fx, dx = (0, Kx.useCallback)(((xx, Hx) => {
-        (0, rx.reportAnalyticsClick)({
-          id: "lobby_manage.set_rule",
-          value: xx.key
-        });
-        const Kx = Ex.send({
-          type: "setRule",
-          key: xx.key,
-          value: Hx
-        }, `rule:${xx.key}`);
-        return Sx(xx.key, Hx, Kx), Kx
-      }), [Ex, Sx]), ux = (0, Kx.useCallback)(((xx, Hx, Kx) => {
-        (0, rx.reportAnalyticsClick)({
-          id: "lobby_manage.set_rule",
-          value: xx.key
-        }), Ex.send({
-          type: "ruleAction",
-          key: xx.key,
-          ...void 0 === Hx ? {} : {
-            arg: Hx
-          },
-          ...void 0 === Kx ? {} : {
-            op: Kx
-          }
-        }, `rule:${xx.key}`, void 0 === Kx ? vx("lobbyManage:setJustNow") : void 0)
-      }), [Ex, vx]), ax = xx => {
-        const Hx = `rule:${xx.key}`;
-        return (0, Xx.jsx)(fE, {
-          rule: xx,
-          value: cx(xx),
-          status: Ex.statusOf(Hx),
-          pending: Ex.isPending(Hx),
-          hiddenNames: Bx,
-          pC: dx,
-          onAction: ux
-        }, xx.key)
-      };
-      return (0, Xx.jsx)("div", {
-        className: "LobbyManagePage LobbyManageRules",
-        children: px.map((xx => {
-          let {
-            group: Ex,
-            title: Hx,
-            items: rx
-          } = xx;
-          const Bx = rx.filter((xx => {
-            let {
-              rule: Ex
-            } = xx;
-            return jx(Ex)
-          }));
-          return 0 === Bx.length ? null : (0, Xx.jsxs)(Kx.Fragment, {
-            children: [(0, Xx.jsx)(Yx.e, {
-              label: vx(Hx)
-            }), Bx.map((xx => {
-              let {
-                rule: Ex,
-                children: Hx
-              } = xx;
-              return 0 === Hx.length ? ax(Ex) : (0, Xx.jsxs)("div", {
-                className: "SettingBoxGroup",
-                children: [ax(Ex), Hx.filter(jx).map(ax)]
-              }, Ex.key)
-            }))]
-          }, Ex)
-        }))
-      })
-    }
-    const ZE = {
-        players: {
-          icon: "user-group",
-          title: "lobbyManage:players"
-        },
-        joining: {
-          icon: "door-open",
-          title: "lobbyManage:joining"
-        },
-        rules: {
-          icon: "list",
-          title: "lobbyManage:rules"
-        },
-        leaderboard: {
-          icon: "trophy",
-          title: "lobbyManage:leaderboard"
-        }
+    const dT = -2147483648,
+      yT = 12,
+      rT = 12,
+      xT = 4095,
+      YT = {
+        Lifeform: 1,
+        Throwable: 2,
+        Mesh: 3,
+        Audio: 4,
+        Item: 5
       },
-      jE = 5,
-      YE = (0, Kx.memo)((function(xx) {
-        let {
-          page: Ex,
-          manage: Hx,
-          leaderboard: rx,
-          focusRequest: vx,
-          onFocused: Bx,
-          ruleRowsShown: ox
-        } = xx;
-        return "leaderboard" === Ex ? (0, Xx.jsx)(Kx.Suspense, {
-          fallback: (0, Xx.jsx)("div", {
-            className: "LobbyManageLoading",
-            children: (0, Xx.jsx)(jx.d, {})
-          }),
-          children: rx
-        }) : "joining" === Ex ? (0, Xx.jsx)(EE, {
-          manage: Hx
-        }) : "rules" === Ex ? (0, Xx.jsx)(PE, {
-          manage: Hx,
-          rowsShown: ox
-        }) : (0, Xx.jsx)(kx, {
-          manage: Hx,
-          focusRequest: vx,
-          onFocused: Bx
-        })
-      }));
+      GT = {
+        Alive: 1,
+        Crouching: 2,
+        OnGround: 4,
+        InFluid: 8,
+        Spectating: 16,
+        AttemptingBreak: 32,
+        Aiming: 64,
+        FirstPerson: 128,
+        Replay: 256,
+        Breaking: 512,
+        CursorAim: 1024,
+        FreeCam: 2048,
+        ZoomFirstPerson: 4096,
+        JumpHeld: 8192,
+        Flying: 16384,
+        CanFly: 32768,
+        PadSneakToggled: 65536,
+        DropAhead: 131072,
+        FreeCamMoves: 262144
+      },
+      oT = {
+        None: 0,
+        Entity: 1,
+        Open: 2,
+        Close: 3,
+        Milk: 4,
+        Shear: 5,
+        Tame: 6,
+        TameWith: 7,
+        Feed: 8,
+        Ride: 9
+      },
+      VT = {
+        Off: 0,
+        Key: 1,
+        Touch: 2
+      },
+      hT = {
+        Alive: 16
+      },
+      mT = 32,
+      WT = {
+        Stored: 1,
+        Unloaded: 2,
+        ResetAll: 4
+      },
+      BT = {
+        opacity: 0,
+        zIndex: 1,
+        overlayColour: 2,
+        canAttack: 3,
+        canSee: 4,
+        interactable: 5,
+        interactionPrompt: 6,
+        showDamageAmounts: 7,
+        lockHeadToBody: 8,
+        killfeedColour: 9,
+        meshScaling: 10,
+        colorInLobbyLeaderboard: 11,
+        lobbyLeaderboardValues: 12,
+        lobbyLeaderboardTags: 13,
+        nameTagInfo: 14,
+        hasPriorityNametag: 15,
+        alwaysInInterest: 16,
+        multilineTextBox: 17,
+        ranks: 18,
+        nameColour: 19,
+        hideNameSeed: 20,
+        _leaderboardAround: 21,
+        _invincible: 22,
+        _isAlive: 23,
+        _invisibleEffect: 24,
+        _glowingEffect: 25,
+        _armourReductionSum: 26,
+        _protectionEnchantSum: 27,
+        _receivingDamageMultiplier: 28
+      },
+      FT = 4294967295,
+      RT = 0,
+      ST = 4294967295,
+      AT = 4,
+      DT = 123,
+      MT = -2147483648,
+      uT = {
+        Off: 0,
+        All: 1,
+        Filter: 2
+      },
+      fT = 51,
+      kT = 5,
+      XT = 4294967295,
+      UT = 4294967295,
+      lT = 128,
+      bT = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
+      gT = 16,
+      eT = 255,
+      LT = {
+        Off: 0,
+        On: 1,
+        Keep: 2
+      },
+      ET = {
+        AltVeto: 1,
+        AltAction: 2,
+        Click: 3,
+        ChangeBlock: 4,
+        DropItem: 5,
+        Tick: 6,
+        Message: 7,
+        Create: 8,
+        Director: 11
+      },
+      iT = {
+        Hotbar: 256,
+        Drop: 257
+      },
+      cT = {
+        Down: 1,
+        Next: 2,
+        Stack: 4,
+        Repeat: 8
+      },
+      KT = {
+        Rate: 0,
+        Gyro: 1
+      },
+      jT = {
+        Active: 1,
+        JumpHeld: 2,
+        JumpPressed: 4,
+        Running: 8,
+        SprintHeld: 16,
+        SneakHeld: 32,
+        SneakHoldMode: 64,
+        Peek: 128,
+        EndToggle: 256
+      },
+      PT = {
+        Prevent: 0,
+        Allow: 1,
+        PreventPlacement: 2
+      },
+      qT = {
+        None: 0,
+        Pose: 1,
+        FaceMovement: 2,
+        FaceCamera: 3,
+        FaceCursor: 4
+      },
+      zT = {
+        LookPointed: 1,
+        Held: 2
+      },
+      sT = 3,
+      aT = {
+        Synced: 0,
+        ChestOpened: 1,
+        ChestClosed: 2,
+        ChestRefreshed: 3,
+        EnchantingTable: 4,
+        HotbarRequest: 5,
+        Scrolled: 6,
+        NumberKey: 7,
+        DropRequested: 8
+      },
+      pT = {
+        ToggleMenu: 0,
+        EditBoard: 1,
+        EditCodeBlock: 2,
+        ViewCodeBlock: 3,
+        EditCustomLobbyBlock: 4,
+        OpenIronChest: 5,
+        EditNameTag: 6,
+        EditBook: 7,
+        CantChangeBlock: 8,
+        MiddleBarStart: 9,
+        MiddleBarStop: 10,
+        AimingOverlay: 11,
+        BottomMessage: 12,
+        Hitmarker: 13,
+        ShotsLeft: 14,
+        Crosshair: 15,
+        ChargeStage: 16,
+        EmoteWheelClose: 17,
+        BlockMined: 18
+      },
+      nT = {
+        Alt: 1,
+        Up: 2,
+        HasPos: 4,
+        AttackOnly: 8
+      },
+      vT = {
+        Solid: 1,
+        Fluid: 2,
+        PlaceOver: 4
+      },
+      JT = {
+        Stackable: 1
+      },
+      OT = {
+        granule: 1,
+        wood: 2,
+        rock: 3,
+        cuttable: 4
+      },
+      CT = {
+        Detail: 1,
+        RoomForOne: 2
+      },
+      ZT = {
+        HaveIngredients: 1,
+        Listed: 2
+      },
+      IT = {
+        HasOpts: 1
+      },
+      tT = {
+        Flat: 0,
+        Chevrons: 1,
+        FurnaceFire: 2,
+        FlatOpaque: 3,
+        FlatOnTop: 4
+      },
+      QT = {
+        Up: 1,
+        Down: 2
+      },
+      HT = {
+        TwoD: 1,
+        Loop: 2
+      },
+      Tw = {
+        StopAfter: 1
+      },
+      ww = {
+        Anchor: 1,
+        Visible: 2,
+        UvOffset: 4,
+        Visibility: 8,
+        Scale: 16
+      },
+      Nw = {
+        Pose: 1,
+        Visible: 2,
+        Clip: 4,
+        Perch: 8
+      },
+      dw = 255,
+      yw = 65535,
+      rw = 255,
+      xw = 65535,
+      Yw = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
+      Gw = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
+      ow = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
+      Vw = {
+        Bytes: 16,
+        Hidden: 2147483648,
+        Max: 262144
+      },
+      hw = 4294967295,
+      mw = 4294967295,
+      Ww = 255,
+      Bw = {
+        PresetNone: 65535,
+        HasBox: 1,
+        Anchored: 1,
+        Local: 2,
+        MaxOpts: 4096,
+        MaxBurst: 2e3,
+        MaxPoints: 512,
+        PointBytes: 16,
+        MaxKey: 1073741823,
+        MaxLiveKeys: 256
+      },
+      Fw = {
+        critical: 123
+      },
+      Rw = 4294967295,
+      Sw = {
+        BYTES: 4,
+        wm: (TT, wT) => TT.getUint32(wT + 0, !0)
+      },
+      Aw = {
+        BYTES: 12,
+        serverId: (TT, wT) => TT.getInt32(wT + 0, !0),
+        index: (TT, wT) => TT.getUint32(wT + 4, !0),
+        kind: (TT, wT) => TT.getUint16(wT + 8, !0)
+      },
+      Dw = {
+        BYTES: 20,
+        pos: (TT, wT, NT) => TT.getInt32(wT + 0 + 4 * NT, !0),
+        actual: (TT, wT) => TT.getUint32(wT + 12, !0),
+        dataLen: (TT, wT) => TT.getUint32(wT + 16, !0)
+      },
+      Mw = {
+        BYTES: 20,
+        what: (TT, wT) => TT.getUint8(wT + 0),
+        value: (TT, wT) => TT.getInt16(wT + 2, !0),
+        pos: (TT, wT, NT) => TT.getInt32(wT + 4 + 4 * NT, !0),
+        block: (TT, wT) => TT.getUint32(wT + 16, !0)
+      },
+      uw = {
+        BYTES: 4,
+        item: (TT, wT) => TT.getUint16(wT + 0, !0),
+        slot: (TT, wT) => TT.getUint8(wT + 2)
+      },
+      fw = {
+        BYTES: 16,
+        target: (TT, wT) => TT.getInt32(wT + 0, !0),
+        damage: (TT, wT) => TT.getFloat32(wT + 4, !0),
+        distance: (TT, wT) => TT.getFloat32(wT + 8, !0),
+        crit: (TT, wT) => TT.getUint8(wT + 12)
+      },
+      kw = {
+        BYTES: 4,
+        slot: (TT, wT) => TT.getUint16(wT + 0, !0)
+      },
+      Xw = {
+        BYTES: 20,
+        what: (TT, wT) => TT.getUint8(wT + 0),
+        value: (TT, wT) => TT.getInt16(wT + 2, !0),
+        pos: (TT, wT, NT) => TT.getInt32(wT + 4 + 4 * NT, !0),
+        block: (TT, wT) => TT.getUint32(wT + 16, !0)
+      },
+      Uw = {
+        BYTES: 12,
+        serverId: (TT, wT) => TT.getInt32(wT + 0, !0),
+        index: (TT, wT) => TT.getUint32(wT + 4, !0),
+        what: (TT, wT) => TT.getUint16(wT + 8, !0)
+      },
+      lw = {
+        BYTES: 24,
+        cx: (TT, wT) => TT.getInt32(wT + 0, !0),
+        cy: (TT, wT) => TT.getInt32(wT + 4, !0),
+        cz: (TT, wT) => TT.getInt32(wT + 8, !0),
+        slot: (TT, wT) => TT.getUint32(wT + 12, !0),
+        generation: (TT, wT) => TT.getUint32(wT + 16, !0),
+        flags: (TT, wT) => TT.getUint32(wT + 20, !0)
+      },
+      bw = {
+        BYTES: 44,
+        pos: (TT, wT, NT) => TT.getFloat64(wT + 0 + 8 * NT, !0),
+        sound: (TT, wT) => TT.getUint16(wT + 24, !0),
+        flags: (TT, wT) => TT.getUint16(wT + 26, !0),
+        handle: (TT, wT) => TT.getUint32(wT + 28, !0),
+        volume: (TT, wT) => TT.getFloat32(wT + 32, !0),
+        rate: (TT, wT) => TT.getFloat32(wT + 36, !0),
+        refDist: (TT, wT) => TT.getFloat32(wT + 40, !0)
+      },
+      gw = {
+        BYTES: 28,
+        pos: (TT, wT, NT) => TT.getFloat64(wT + 0 + 8 * NT, !0),
+        handle: (TT, wT) => TT.getUint32(wT + 24, !0)
+      },
+      ew = {
+        BYTES: 16,
+        handle: (TT, wT) => TT.getUint32(wT + 0, !0),
+        volume: (TT, wT) => TT.getFloat32(wT + 4, !0),
+        rate: (TT, wT) => TT.getFloat32(wT + 8, !0),
+        refDist: (TT, wT) => TT.getFloat32(wT + 12, !0)
+      },
+      Lw = {
+        BYTES: 12,
+        handle: (TT, wT) => TT.getUint32(wT + 0, !0),
+        to: (TT, wT) => TT.getFloat32(wT + 4, !0),
+        ms: (TT, wT) => TT.getUint16(wT + 8, !0),
+        flags: (TT, wT) => TT.getUint16(wT + 10, !0)
+      },
+      Ew = {
+        BYTES: 4,
+        handle: (TT, wT) => TT.getUint32(wT + 0, !0)
+      },
+      iw = {
+        BYTES: 8,
+        reason: (TT, wT) => TT.getUint8(wT + 0),
+        code: (TT, wT) => TT.getUint8(wT + 1),
+        version: (TT, wT) => TT.getUint32(wT + 4, !0)
+      },
+      Kw = {
+        BYTES: 4,
+        key: (TT, wT) => TT.getUint8(wT + 0),
+        tag: (TT, wT) => TT.getUint8(wT + 1)
+      },
+      jw = {
+        BYTES: 16,
+        save: (TT, wT) => TT.getUint32(wT + 0, !0),
+        index: (TT, wT) => TT.getUint32(wT + 4, !0),
+        ptr: (TT, wT) => TT.getUint32(wT + 8, !0),
+        len: (TT, wT) => TT.getUint32(wT + 12, !0)
+      },
+      Pw = {
+        BYTES: 16,
+        save: (TT, wT) => TT.getUint32(wT + 0, !0),
+        kind: (TT, wT) => TT.getUint8(wT + 4),
+        parts: (TT, wT) => TT.getUint32(wT + 8, !0),
+        bytes: (TT, wT) => TT.getUint32(wT + 12, !0)
+      },
+      qw = {
+        BYTES: 4,
+        totalTicks: (TT, wT) => TT.getUint32(wT + 0, !0)
+      },
+      zw = {
+        BYTES: 24,
+        what: (TT, wT) => TT.getUint8(wT + 0),
+        int: (TT, wT) => TT.getInt32(wT + 4, !0),
+        x: (TT, wT) => TT.getFloat64(wT + 8, !0),
+        y: (TT, wT) => TT.getFloat64(wT + 16, !0)
+      },
+      sw = {
+        BYTES: 8,
+        what: (TT, wT) => TT.getUint8(wT + 0),
+        kind: (TT, wT) => TT.getUint8(wT + 1),
+        save: (TT, wT) => TT.getUint32(wT + 4, !0)
+      },
+      aw = {
+        BYTES: 4,
+        BV: (TT, wT) => TT.getUint16(wT + 0, !0)
+      },
+      pw = {
+        BYTES: 360,
+        eye: (TT, wT, NT) => TT.getFloat64(wT + 0 + 8 * NT, !0),
+        localPos: (TT, wT, NT) => TT.getFloat64(wT + 24 + 8 * NT, !0),
+        lNT: (TT, wT, NT) => TT.getFloat64(wT + 48 + 8 * NT, !0),
+        viewProj: (TT, wT, NT) => TT.getFloat32(wT + 72 + 4 * NT, !0),
+        origin: (TT, wT, NT) => TT.getInt32(wT + 136 + 4 * NT, !0),
+        heading: (TT, wT) => TT.getFloat32(wT + 148, !0),
+        pitch: (TT, wT) => TT.getFloat32(wT + 152, !0),
+        tanHalfFovX: (TT, wT) => TT.getFloat32(wT + 156, !0),
+        tanHalfFovY: (TT, wT) => TT.getFloat32(wT + 160, !0),
+        viewportCss: (TT, wT, NT) => TT.getFloat32(wT + 164 + 4 * NT, !0),
+        localVel: (TT, wT, NT) => TT.getFloat32(wT + 172 + 4 * NT, !0),
+        actionDir: (TT, wT, NT) => TT.getFloat32(wT + 184 + 4 * NT, !0),
+        localId: (TT, wT) => TT.getInt32(wT + 196, !0),
+        playerFlags: (TT, wT) => TT.getUint32(wT + 200, !0),
+        targetBlock: (TT, wT, NT) => TT.getInt32(wT + 204 + 4 * NT, !0),
+        targetAdjacent: (TT, wT, NT) => TT.getInt32(wT + 216 + 4 * NT, !0),
+        targetBlockId: (TT, wT) => TT.getUint32(wT + 228, !0),
+        targetNormal: (TT, wT, NT) => TT.getInt8(wT + 232 + 1 * NT),
+        targetFlags: (TT, wT) => TT.getUint8(wT + 235),
+        pickedEntity: (TT, wT) => TT.getInt32(wT + 236, !0),
+        breakingPos: (TT, wT, NT) => TT.getInt32(wT + 240 + 4 * NT, !0),
+        breakingProgress: (TT, wT) => TT.getFloat32(wT + 252, !0),
+        uE: (TT, wT) => TT.getUint16(wT + 256, !0),
+        selectedSlot: (TT, wT) => TT.getUint8(wT + 258),
+        heldFlags: (TT, wT) => TT.getUint8(wT + 259),
+        heldAttrVersion: (TT, wT) => TT.getUint32(wT + 260, !0),
+        inventoryVersion: (TT, wT) => TT.getUint32(wT + 264, !0),
+        effectsVersion: (TT, wT) => TT.getUint32(wT + 268, !0),
+        entitiesVersion: (TT, wT) => TT.getUint32(wT + 272, !0),
+        entRenderPtr: (TT, wT) => TT.getUint32(wT + 276, !0),
+        entCapacity: (TT, wT) => TT.getUint32(wT + 280, !0),
+        frameMs: (TT, wT) => TT.getFloat32(wT + 284, !0),
+        fps: (TT, wT) => TT.getFloat32(wT + 288, !0),
+        entVisPtr: (TT, wT) => TT.getUint32(wT + 292, !0),
+        momentumFrac: (TT, wT) => TT.getFloat32(wT + 296, !0),
+        chunkSlotsPtr: (TT, wT) => TT.getUint32(wT + 300, !0),
+        chunkSlotsLen: (TT, wT) => TT.getUint32(wT + 304, !0),
+        walkThroughPtr: (TT, wT) => TT.getUint32(wT + 308, !0),
+        walkThroughLen: (TT, wT) => TT.getUint32(wT + 312, !0),
+        audioViewPtr: (TT, wT) => TT.getUint32(wT + 316, !0),
+        inventoryViewPtr: (TT, wT) => TT.getUint32(wT + 320, !0),
+        eventOverflowGen: (TT, wT) => TT.getUint32(wT + 324, !0),
+        eventOverflowMask: (TT, wT) => TT.getUint32(wT + 328, !0),
+        promptEntity: (TT, wT) => TT.getInt32(wT + 332, !0),
+        replayViewPtr: (TT, wT) => TT.getUint32(wT + 336, !0),
+        slotIcon: (TT, wT) => TT.getUint32(wT + 340, !0),
+        localDeaths: (TT, wT) => TT.getUint32(wT + 344, !0),
+        cameraFar: (TT, wT) => TT.getFloat32(wT + 348, !0),
+        gliderBoostFuel: (TT, wT) => TT.getUint32(wT + 352, !0),
+        interactLabel: (TT, wT) => TT.getUint16(wT + 356, !0),
+        interactIcon: (TT, wT) => TT.getUint16(wT + 358, !0)
+      },
+      nw = {
+        BYTES: 16,
+        voxelsPtr: (TT, wT) => TT.getUint32(wT + 0, !0),
+        version: (TT, wT) => TT.getUint32(wT + 4, !0),
+        generation: (TT, wT) => TT.getUint32(wT + 8, !0),
+        held: (TT, wT) => TT.getUint32(wT + 12, !0)
+      },
+      vw = {
+        BYTES: 64,
+        listener: (TT, wT, NT) => TT.getFloat64(wT + 0 + 8 * NT, !0),
+        forward: (TT, wT, NT) => TT.getFloat32(wT + 24 + 4 * NT, !0),
+        up: (TT, wT, NT) => TT.getFloat32(wT + 36 + 4 * NT, !0),
+        dropped: (TT, wT) => TT.getUint32(wT + 48, !0),
+        unfollowed: (TT, wT) => TT.getUint32(wT + 52, !0),
+        underwater: (TT, wT) => TT.getUint32(wT + 56, !0),
+        waterNear: (TT, wT) => TT.getUint32(wT + 60, !0)
+      },
+      Jw = {
+        BYTES: 8,
+        item: (TT, wT) => TT.getUint16(wT + 0, !0),
+        amount: (TT, wT) => TT.getUint16(wT + 2, !0),
+        attrVersion: (TT, wT) => TT.getUint32(wT + 4, !0)
+      },
+      Ow = {
+        BYTES: 76,
+        version: (TT, wT) => TT.getUint32(wT + 0, !0),
+        state: (TT, wT) => TT.getUint8(wT + 4),
+        cameraMode: (TT, wT) => TT.getUint8(wT + 5),
+        wm: (TT, wT) => TT.getUint32(wT + 8, !0),
+        totalTicks: (TT, wT) => TT.getUint32(wT + 12, !0),
+        speed: (TT, wT) => TT.getFloat32(wT + 16, !0),
+        markIn: (TT, wT) => TT.getUint32(wT + 20, !0),
+        markOut: (TT, wT) => TT.getUint32(wT + 24, !0),
+        editVersion: (TT, wT) => TT.getUint32(wT + 28, !0),
+        drops: (TT, wT, NT) => TT.getUint32(wT + 32 + 4 * NT, !0)
+      },
+      Cw = {
+        BYTES: 6,
+        flags: (TT, wT) => TT.getUint8(wT + 0),
+        harvestType: (TT, wT) => TT.getUint8(wT + 1),
+        harvestLevel: (TT, wT) => TT.getUint8(wT + 2),
+        attachedTop: (TT, wT) => TT.getUint16(wT + 4, !0)
+      },
+      Zw = {
+        BYTES: 3,
+        flags: (TT, wT) => TT.getUint8(wT + 0),
+        harvests: (TT, wT) => TT.getUint8(wT + 1),
+        level: (TT, wT) => TT.getUint8(wT + 2)
+      },
+      Iw = {
+        BYTES: 12,
+        item: (TT, wT) => TT.getUint32(wT + 0, !0),
+        amount: (TT, wT) => TT.getFloat64(wT + 4, !0)
+      },
+      tw = {
+        BYTES: 16,
+        recipes: (TT, wT) => TT.getUint32(wT + 0, !0),
+        ingredients: (TT, wT) => TT.getUint32(wT + 4, !0),
+        craftAllTimes: (TT, wT) => TT.getUint32(wT + 8, !0),
+        flags: (TT, wT) => TT.getUint32(wT + 12, !0)
+      },
+      Qw = {
+        BYTES: 10,
+        item: (TT, wT) => TT.getUint16(wT + 0, !0),
+        recipe: (TT, wT) => TT.getUint16(wT + 2, !0),
+        produces: (TT, wT) => TT.getUint16(wT + 4, !0),
+        requires: (TT, wT) => TT.getUint16(wT + 6, !0),
+        flags: (TT, wT) => TT.getUint8(wT + 8)
+      },
+      Hw = {
+        BYTES: 4,
+        amount: (TT, wT) => TT.getUint16(wT + 0, !0),
+        items: (TT, wT) => TT.getUint16(wT + 2, !0)
+      },
+      TN = {
+        BYTES: 8,
+        amount: (TT, wT) => TT.getUint32(wT + 0, !0),
+        item: (TT, wT) => TT.getUint16(wT + 4, !0),
+        from: (TT, wT) => TT.getUint16(wT + 6, !0)
+      },
+      wN = {
+        BYTES: 16,
+        serverId: (TT, wT) => TT.getInt32(wT + 0, !0),
+        len: (TT, wT) => TT.getUint32(wT + 4, !0),
+        kind: (TT, wT) => TT.getUint16(wT + 8, !0),
+        variation: (TT, wT) => TT.getUint16(wT + 10, !0),
+        pose: (TT, wT) => TT.getUint8(wT + 12),
+        meta: (TT, wT) => TT.getUint8(wT + 13),
+        mesh: (TT, wT) => TT.getUint8(wT + 14),
+        flags: (TT, wT) => TT.getUint8(wT + 15)
+      },
+      NN = {
+        BYTES: 104,
+        terrainOpaque: (TT, wT) => TT.getUint32(wT + 0, !0),
+        terrainTransparent: (TT, wT) => TT.getUint32(wT + 4, !0),
+        terrainPack: (TT, wT) => TT.getUint32(wT + 8, !0),
+        earthSky: (TT, wT) => TT.getUint32(wT + 12, !0),
+        skyMeshes: (TT, wT) => TT.getUint32(wT + 16, !0),
+        regular: (TT, wT) => TT.getUint32(wT + 20, !0),
+        thin: (TT, wT) => TT.getUint32(wT + 24, !0),
+        line: (TT, wT) => TT.getUint32(wT + 28, !0),
+        text: (TT, wT) => TT.getUint32(wT + 32, !0),
+        particles: (TT, wT) => TT.getUint32(wT + 36, !0),
+        terrainParts: (TT, wT) => TT.getUint32(wT + 40, !0),
+        terrainCompiling: (TT, wT) => TT.getUint32(wT + 44, !0),
+        ringCopiesMax: (TT, wT) => TT.getUint32(wT + 48, !0),
+        ringBusyWrites: (TT, wT) => TT.getUint32(wT + 52, !0),
+        glCalls: (TT, wT) => TT.getUint32(wT + 56, !0),
+        glDraws: (TT, wT) => TT.getUint32(wT + 60, !0),
+        glBufferBinds: (TT, wT) => TT.getUint32(wT + 64, !0),
+        glRangeBinds: (TT, wT) => TT.getUint32(wT + 68, !0),
+        glAttributes: (TT, wT) => TT.getUint32(wT + 72, !0),
+        glUniforms: (TT, wT) => TT.getUint32(wT + 76, !0),
+        glBufferWrites: (TT, wT) => TT.getUint32(wT + 80, !0),
+        glBufferBytes: (TT, wT) => TT.getUint32(wT + 84, !0),
+        glTextureUploads: (TT, wT) => TT.getUint32(wT + 88, !0),
+        glTextureBytes: (TT, wT) => TT.getUint32(wT + 92, !0),
+        glPrograms: (TT, wT) => TT.getUint32(wT + 96, !0),
+        glTextureBinds: (TT, wT) => TT.getUint32(wT + 100, !0)
+      },
+      dN = {
+        BYTES: 16,
+        fov: (TT, wT) => TT.getFloat32(wT + 0, !0),
+        baseFov: (TT, wT) => TT.getFloat32(wT + 4, !0),
+        aspect: (TT, wT) => TT.getFloat32(wT + 8, !0),
+        bodyHeading: (TT, wT) => TT.getFloat32(wT + 12, !0)
+      },
+      yN = {
+        BYTES: 32,
+        eye: (TT, wT, NT) => TT.getFloat64(wT + 0 + 8 * NT, !0),
+        heading: (TT, wT) => TT.getFloat32(wT + 24, !0),
+        pitch: (TT, wT) => TT.getFloat32(wT + 28, !0)
+      },
+      rN = {
+        BYTES: 48,
+        feet: (TT, wT, NT) => TT.getFloat64(wT + 0 + 8 * NT, !0),
+        eyeHeight: (TT, wT) => TT.getFloat32(wT + 24, !0),
+        heading: (TT, wT) => TT.getFloat32(wT + 28, !0),
+        headingIsDrawn: (TT, wT) => TT.getUint32(wT + 32, !0),
+        pitch: (TT, wT) => TT.getFloat32(wT + 36, !0),
+        lookHeading: (TT, wT) => TT.getFloat32(wT + 40, !0),
+        armourWorn: (TT, wT) => TT.getUint32(wT + 44, !0)
+      },
+      xN = 32,
+      YN = 63,
+      GN = {
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62
+      };
 
-    function SE(xx) {
-      let {
-        page: Ex
-      } = xx;
-      const {
-        t: Hx
-      } = (0, Px.J)(), Kx = ZE[Ex];
-      return (0, Xx.jsxs)(Xx.Fragment, {
-        children: [(0, Xx.jsx)(Zx.c, {
-          name: Kx.icon
-        }), " ", (0, Xx.jsx)("span", {
-          className: "LobbyManagePageTitle",
-          children: Hx(Kx.title)
-        })]
-      })
-    }
-
-    function dE(xx) {
-      var Ex;
-      const {
-        t: Hx
-      } = (0, Px.J)(), {
-        pages: vx,
-        landing: Bx
-      } = xx, fx = (0, Kx.useRef)(null), cx = (0, Kx.useRef)(null), Tx = (0, Kx.useRef)(null), px = (0, Kx.useRef)(new Map), [Zx, jx] = (0, Kx.useState)(null), Gx = (0, Kx.useRef)(Zx), ux = (0, Kx.useRef)(0), [ax, Rx] = (0, Kx.useState)(vx[0]), tx = null !== Zx && void 0 !== Zx ? Zx : vx.includes(ax) ? ax : vx[0], [Ax] = (0, Kx.useState)(null !== (Ex = null === Bx || void 0 === Bx ? void 0 : Bx.page) && void 0 !== Ex ? Ex : null), bx = null !== Ax && vx.includes(Ax) ? [Ax, ...vx.filter((xx => xx !== Ax))] : vx, [Qx] = (0, Kx.useState)((() => {
-        const Ex = hE(pE(xx.manage.state.rules, (xx => xx.value)));
-        return Math.max(1, Math.ceil(Ex.length / jE))
-      })), nx = bx.flatMap((xx => "rules" === xx ? Array(Qx).fill(xx) : [xx])), wx = function(xx, Ex) {
-        const [Hx, rx] = (0, Kx.useState)(xx), vx = Hx >= Ex;
-        return vx && Hx !== 1 / 0 && rx(1 / 0), (0, Kx.useLayoutEffect)((() => {
-          if (vx) return;
-          let xx = !0;
-          return (0, dx.d)().then((() => {
-            xx && rx((xx => xx + 1))
-          })), () => {
-            xx = !1
-          }
-        }), [Hx, vx]), vx ? 1 / 0 : Hx
-      }(1, nx.length), Dx = nx.slice(0, wx), Fx = new Set(Dx), qx = wx < nx.length, gx = qx ? Dx.filter((xx => "rules" === xx)).length * jE : 1 / 0, Vx = (0, Kx.useRef)(xx.focusRequest);
-      Vx.current = xx.focusRequest;
-      const Ix = xx => {
-          Gx.current = xx, jx(xx)
-        },
-        lx = () => {
-          var xx, Ex;
-          fx.current.style.scrollPaddingTop = `${null!==(xx=null===(Ex=Tx.current)||void 0===Ex?void 0:Ex.offsetHeight)&&void 0!==xx?xx:0}px`
-        },
-        yx = xx => {
-          const Ex = fx.current,
-            Hx = px.current.get(xx);
-          if (void 0 === Hx) return;
-          const Kx = document.activeElement,
-            rx = Vx.current,
-            vx = null === rx ? null : Hx.querySelector(`[data-lobby-manage-row="${CSS.escape(rx.name)}"]`);
-          lx(), Kx instanceof HTMLElement && null !== vx && void 0 !== vx && vx.contains(Kx) ? Kx.scrollIntoView({
-            block: "center"
-          }) : null === Hx.previousElementSibling ? Ex.scrollTop = 0 : Hx.scrollIntoView({
-            block: "start"
-          }), ux.current = Ex.scrollTop
-        },
-        Ux = xx => {
-          (0, rx.reportAnalyticsClick)({
-            id: "lobby_manage.page",
-            value: xx
-          }), Ix(xx), yx(xx)
-        },
-        kx = () => {
-          var xx, Ex;
-          const Hx = fx.current,
-            Kx = Hx.getBoundingClientRect().top + (null !== (xx = null === (Ex = Tx.current) || void 0 === Ex ? void 0 : Ex.offsetHeight) && void 0 !== xx ? xx : 0),
-            rx = vx.map((xx => {
-              var Ex, Hx;
-              return (null !== (Ex = null === (Hx = px.current.get(xx)) || void 0 === Hx ? void 0 : Hx.getBoundingClientRect().top) && void 0 !== Ex ? Ex : 1 / 0) - Kx
-            })),
-            Bx = !qx && Hx.scrollTop + Hx.clientHeight >= Hx.scrollHeight - 1;
-          Rx(vx[(0, ox.f)(rx, Bx)])
-        },
-        Mx = () => {
-          null !== Gx.current && (Ix(null), kx())
-        };
-      (0, Kx.useLayoutEffect)((() => {
-        null !== Bx && vx.includes(Bx.page) && Ux(Bx.page)
-      }), [null === Bx || void 0 === Bx ? void 0 : Bx.seq]), (0, Kx.useLayoutEffect)((() => {
-        null === Gx.current || vx.includes(Gx.current) || Mx()
-      }));
-      const {
-        onFocused: Jx
-      } = xx, ex = (0, Kx.useCallback)((xx => {
-        null !== Gx.current && yx(Gx.current), Jx(xx)
-      }), [Jx]);
-      (0, Kx.useLayoutEffect)((() => {
-        const xx = Gx.current;
-        null !== xx && (!qx || vx.indexOf(nx[wx - 1]) < vx.indexOf(xx)) && yx(xx)
-      }), [wx]), (0, Kx.useEffect)((() => {
-        const xx = new ResizeObserver((() => {
-          null !== Gx.current ? yx(Gx.current) : lx()
-        }));
-        return xx.observe(fx.current), xx.observe(cx.current), () => {
-          xx.disconnect()
-        }
-      }), []), (0, Kx.useLayoutEffect)((() => {
-        const xx = Tx.current,
-          Ex = null === xx || void 0 === xx ? void 0 : xx.querySelector(".SegmentedToggleOptionSelected");
-        Ex && (xx.scrollLeft = Math.min(Ex.offsetLeft, Math.max(xx.scrollLeft, Ex.offsetLeft + Ex.offsetWidth - xx.clientWidth)))
-      }), [tx]);
-      return (0, Xx.jsxs)("div", {
-        ref: fx,
-        className: "MenuBody LobbyManageBody",
-        onScroll: () => {
-          null === Gx.current ? kx() : Math.abs(fx.current.scrollTop - ux.current) > 1 && Mx()
-        },
-        onClick: xx => {
-          var Ex;
-          null !== (Ex = Tx.current) && void 0 !== Ex && Ex.contains(xx.target) || Mx()
-        },
-        onFocus: xx => {
-          var Ex;
-          const Hx = null === Gx.current ? null : px.current.get(Gx.current);
-          !Hx || Hx.contains(xx.target) || null !== (Ex = Tx.current) && void 0 !== Ex && Ex.contains(xx.target) || Mx()
-        },
-        children: [vx.length > 1 && (0, Xx.jsx)("div", {
-          ref: Tx,
-          className: "LobbyManageChips",
-          children: (0, Xx.jsx)(Sx.d, {
-            options: vx.map((xx => ({
-              value: xx,
-              label: (0, Xx.jsx)(SE, {
-                page: xx
-              }),
-              ariaLabel: Hx(ZE[xx].title)
-            }))),
-            value: tx,
-            padTabs: "2",
-            ariaLabel: Hx("lobbyManageEntry:manageLobby"),
-            reselectable: !0,
-            onChange: Ux
-          })
-        }), (0, Xx.jsx)("div", {
-          ref: cx,
-          className: hx()("LobbyManageInner", {
-            Staging: qx
-          }),
-          children: vx.filter((xx => Fx.has(xx))).map((Ex => {
-            const Hx = Ex === Zx;
-            return (0, Xx.jsxs)("section", {
-              ref: xx => {
-                xx ? px.current.set(Ex, xx) : px.current.delete(Ex)
-              },
-              className: "LobbyManageSection",
-              "data-pad-initial-area": Hx || void 0,
-              children: [vx.length > 1 && (0, Xx.jsx)("div", {
-                className: "LobbyManageSectionHeading",
-                "data-pad-focusable": Hx || void 0,
-                "data-pad-unavailable": Hx || void 0,
-                children: (0, Xx.jsx)(Yx.e, {
-                  label: (0, Xx.jsx)(SE, {
-                    page: Ex
-                  })
-                })
-              }), (0, Xx.jsx)(YE, {
-                page: Ex,
-                manage: xx.manage,
-                leaderboard: xx.leaderboard,
-                focusRequest: xx.focusRequest,
-                onFocused: ex,
-                ruleRowsShown: "rules" === Ex ? gx : 1 / 0
-              })]
-            }, Ex)
-          }))
-        })]
-      })
-    }
-
-    function GE(xx) {
-      return void 0 === (null === xx || void 0 === xx ? void 0 : xx.page) ? null : {
-        page: xx.page,
-        seq: xx.seq
+    function oN(TT, wT, NT, dT, yT) {
+      var rT, xT, YT, GT, oT, VT, hT, mT, WT, BT, FT, RT, ST, AT, DT, MT, uT, fT, kT, XT, UT, lT, bT, gT, eT;
+      switch (TT) {
+        case 32:
+          return 4 === dT && (null === (rT = yT.tickEnd) || void 0 === rT || rT.call(yT, Sw.wm(wT, NT)), !0);
+        case 33:
+          return 12 === dT && (null === (xT = yT.entitySpawned) || void 0 === xT || xT.call(yT, Aw.serverId(wT, NT), Aw.index(wT, NT), Aw.kind(wT, NT)), !0);
+        case 34:
+          return 12 === dT && (null === (YT = yT.entityDespawned) || void 0 === YT || YT.call(yT, Aw.serverId(wT, NT), Aw.index(wT, NT), Aw.kind(wT, NT)), !0);
+        case 39:
+          return !(dT < 20) && (null === (GT = yT.changeBlockFail) || void 0 === GT || GT.call(yT, Dw.pos(wT, NT, 0), Dw.pos(wT, NT, 1), Dw.pos(wT, NT, 2), Dw.actual(wT, NT), Dw.dataLen(wT, NT), NT + 20, dT - 20), !0);
+        case 46:
+          return 0 === dT && (null === (oT = yT.changeBlockFailEnd) || void 0 === oT || oT.call(yT), !0);
+        case 48:
+          return 20 === dT && (null === (VT = yT.inventoryEvent) || void 0 === VT || VT.call(yT, Mw.what(wT, NT), Mw.value(wT, NT), Mw.pos(wT, NT, 0), Mw.pos(wT, NT, 1), Mw.pos(wT, NT, 2), Mw.block(wT, NT)), !0);
+        case 49:
+          return 4 === dT && (null === (hT = yT.heldItemChanged) || void 0 === hT || hT.call(yT, uw.item(wT, NT), uw.slot(wT, NT)), !0);
+        case 50:
+          return 16 === dT && (null === (mT = yT.shotDamage) || void 0 === mT || mT.call(yT, fw.target(wT, NT), fw.damage(wT, NT), fw.distance(wT, NT), fw.crit(wT, NT)), !0);
+        case 51:
+          return !(dT < 4) && (null === (WT = yT.enchantOffer) || void 0 === WT || WT.call(yT, kw.slot(wT, NT), NT + 4, dT - 4), !0);
+        case 52:
+          return !(dT < 20) && (null === (BT = yT.uiEvent) || void 0 === BT || BT.call(yT, Xw.what(wT, NT), Xw.value(wT, NT), Xw.pos(wT, NT, 0), Xw.pos(wT, NT, 1), Xw.pos(wT, NT, 2), Xw.block(wT, NT), NT + 20, dT - 20), !0);
+        case 53:
+          return 12 === dT && (null === (FT = yT.entityInfoChanged) || void 0 === FT || FT.call(yT, Uw.serverId(wT, NT), Uw.index(wT, NT), Uw.what(wT, NT)), !0);
+        case 55:
+          return 24 === dT && (null === (RT = yT.chunkSlot) || void 0 === RT || RT.call(yT, lw.cx(wT, NT), lw.cy(wT, NT), lw.cz(wT, NT), lw.slot(wT, NT), lw.generation(wT, NT), lw.flags(wT, NT)), !0);
+        case 40:
+          return 44 === dT && (null === (ST = yT.playSound) || void 0 === ST || ST.call(yT, bw.pos(wT, NT, 0), bw.pos(wT, NT, 1), bw.pos(wT, NT, 2), bw.sound(wT, NT), bw.flags(wT, NT), bw.handle(wT, NT), bw.volume(wT, NT), bw.rate(wT, NT), bw.refDist(wT, NT)), !0);
+        case 41:
+          return 28 === dT && (null === (AT = yT.soundPos) || void 0 === AT || AT.call(yT, gw.pos(wT, NT, 0), gw.pos(wT, NT, 1), gw.pos(wT, NT, 2), gw.handle(wT, NT)), !0);
+        case 42:
+          return 16 === dT && (null === (DT = yT.soundSet) || void 0 === DT || DT.call(yT, ew.handle(wT, NT), ew.volume(wT, NT), ew.rate(wT, NT), ew.refDist(wT, NT)), !0);
+        case 43:
+          return 12 === dT && (null === (MT = yT.soundFade) || void 0 === MT || MT.call(yT, Lw.handle(wT, NT), Lw.to(wT, NT), Lw.ms(wT, NT), Lw.flags(wT, NT)), !0);
+        case 44:
+          return 4 === dT && (null === (uT = yT.soundStop) || void 0 === uT || uT.call(yT, Ew.handle(wT, NT)), !0);
+        case 45:
+          return 0 === dT && (null === (fT = yT.soundReset) || void 0 === fT || fT.call(yT), !0);
+        case 56:
+          return 8 === dT && (null === (kT = yT.replayFailed) || void 0 === kT || kT.call(yT, iw.reason(wT, NT), iw.code(wT, NT), iw.version(wT, NT)), !0);
+        case 57:
+          return !(dT < 4) && (null === (XT = yT.replayOption) || void 0 === XT || XT.call(yT, Kw.key(wT, NT), Kw.tag(wT, NT), NT + 4, dT - 4), !0);
+        case 58:
+          return 16 === dT && (null === (UT = yT.replayFilePart) || void 0 === UT || UT.call(yT, jw.save(wT, NT), jw.index(wT, NT), jw.ptr(wT, NT), jw.len(wT, NT)), !0);
+        case 59:
+          return 16 === dT && (null === (lT = yT.replayFileReady) || void 0 === lT || lT.call(yT, Pw.save(wT, NT), Pw.kind(wT, NT), Pw.parts(wT, NT), Pw.bytes(wT, NT)), !0);
+        case 60:
+          return !(dT < 4) && (null === (bT = yT.replayOpened) || void 0 === bT || bT.call(yT, qw.totalTicks(wT, NT), NT + 4, dT - 4), !0);
+        case 61:
+          return !(dT < 24) && (null === (gT = yT.replayUiEvent) || void 0 === gT || gT.call(yT, zw.what(wT, NT), zw.int(wT, NT), zw.x(wT, NT), zw.y(wT, NT), NT + 24, dT - 24), !0);
+        case 62:
+          return 8 === dT && (null === (eT = yT.recorderEvent) || void 0 === eT || eT.call(yT, sw.what(wT, NT), sw.kind(wT, NT), sw.save(wT, NT)), !0);
+        default:
+          return !1
       }
     }
+    const VN = {
+      SetChunkAddDistance: 2,
+      WatchEntityInfo: 66,
+      EventResync: 67,
+      WatchPromptPick: 68,
+      SetLocalDbId: 69,
+      SetAltVeto: 128,
+      EnchantOfferRequest: 130,
+      ClearPickupDelay: 131,
+      SyncOpMarker: 132,
+      SetHooks: 133,
+      SetPublicLobby: 144,
+      ClickCodeBlock: 145,
+      Send: 256,
+      Leave: 257,
+      SetPaused: 258,
+      ParticleBurst: 320,
+      ParticleStart: 321,
+      ParticleUpdate: 322,
+      ParticleStop: 323,
+      ParticleEmitPoints: 324,
+      ParticleStopAll: 325,
+      InstancePool: 384,
+      InstanceCommit: 385,
+      GameMeshCreate: 386,
+      GameMeshSet: 387,
+      GameMeshDispose: 388,
+      SetNametagOffset: 389,
+      SetFacingTolerance: 390,
+      SetGroundArrowStyle: 391,
+      InstancePoolDispose: 392,
+      MobModel: 393,
+      MobModelSet: 394,
+      MobModelDispose: 398,
+      CosmeticModel: 399,
+      ThirdPersonFor: 448,
+      FreecamMove: 450,
+      ScriptedRelease: 451,
+      SetZoom: 452,
+      SwapZoom: 453,
+      FreecamCmd: 454,
+      SecondCentres: 455,
+      SetCameraFar: 456,
+      HighlightCell: 457,
+      CameraTurn: 458,
+      RecorderOption: 530,
+      RecorderFlyingText: 531,
+      RecorderPlayerKilled: 532,
+      RecorderKillfeed: 533,
+      Respawn: 576,
+      BindCustomButtonKeys: 577,
+      PressCustomButton: 578,
+      PadMove: 579
+    };
+    let hN = new Uint8Array(0);
 
-    function uE(xx) {
-      let {
-        leaderboard: Ex
-      } = xx;
-      const Hx = function() {
-          const xx = (0, fx.l)("lobbyManage"),
-            [Ex, Hx] = (0, Kx.useReducer)((xx => xx + 1), 0),
-            [rx] = (0, Kx.useState)((() => new cx.d(Hx)));
-          return (0, Kx.useEffect)((() => {
-            const xx = rx.nextDeadline();
-            if (null === xx) return;
-            const Ex = setTimeout((() => {
-              rx.expire(Date.now()), Hx()
-            }), Math.max(0, xx - Date.now()));
-            return () => {
-              clearTimeout(Ex)
-            }
-          })), (0, Kx.useMemo)((() => null === xx ? null : {
-            state: xx,
-            send: (xx, Ex, Kx) => {
-              const vx = rx.send(xx, Ex, null !== Kx && void 0 !== Kx ? Kx : null);
-              return Hx(), vx
-            },
-            statusOf: xx => rx.statusOf(xx, Date.now()),
-            showStatus: (xx, Ex) => {
-              rx.show(xx, Ex)
-            },
-            isPending: xx => rx.isPending(xx)
-          }), [xx, Ex, rx])
-        }(),
-        Tx = (0, ox.g)((0, vx.c)()),
-        px = (0, Bx.l)(),
-        [hx, Px] = (0, Kx.useState)((() => GE(px))),
-        [Zx, jx] = (0, Kx.useState)(null);
-      return (0, Kx.useEffect)((() => {
-        null === px && (0, rx.reportAnalyticsClick)({
-          id: "lobby_manage.open",
-          value: "menu_tab"
-        })
-      }), []), (0, Kx.useEffect)((() => {
-        null !== px && (Px((xx => (null === xx || void 0 === xx ? void 0 : xx.seq) === px.seq ? xx : GE(px))), void 0 !== px.focusName && "players" === px.page ? jx({
-          name: px.focusName,
-          seq: px.seq
-        }) : (0, Bx.i)(px.seq))
-      }), [null === px || void 0 === px ? void 0 : px.seq]), null === Hx ? null : (0, Xx.jsx)("div", {
-        className: "LobbyManage Menu",
-        children: (0, Xx.jsx)(dE, {
-          pages: (0, ox.e)(Hx.state, Tx),
-          manage: Hx,
-          leaderboard: Ex,
-          focusRequest: Zx,
-          onFocused: Bx.i,
-          landing: hx
-        })
-      })
+    function mN(TT) {
+      return hN.buffer !== TT.buffer && (hN = new Uint8Array(TT.buffer)), hN
+    }
+
+    function WN(TT, wT, NT) {
+      const dT = TT.Jh(66, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint8(dT + 0, NT), !0
+    }
+
+    function BN(TT, wT, NT) {
+      const dT = TT.Jh(67, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function FN(TT, wT, NT) {
+      const dT = TT.Jh(68, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint8(dT + 0, NT), !0
+    }
+
+    function RN(TT, wT, NT, dT) {
+      const yT = TT.Jh(69, wT, 4 + dT.length);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setUint8(yT + 0, NT), mN(rT).set(dT, rT.byteOffset + yT + 4), !0
+    }
+
+    function SN(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(128, wT, 4 + yT.length);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      return xT.setUint8(rT + 0, NT), xT.setUint16(rT + 2, dT, !0), mN(xT).set(yT, xT.byteOffset + rT + 4), !0
+    }
+
+    function AN(TT, wT, NT) {
+      const dT = TT.Jh(131, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setInt32(dT + 0, NT, !0), !0
+    }
+
+    function DN(TT, wT, NT) {
+      const dT = TT.Jh(132, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function MN(TT, wT, NT) {
+      const dT = TT.Jh(133, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function uN(TT, wT, NT) {
+      const dT = TT.Jh(144, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint8(dT + 0, NT), !0
+    }
+
+    function fN(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(145, wT, 12);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      return xT.setInt32(rT + 0, NT, !0), xT.setInt32(rT + 4, dT, !0), xT.setInt32(rT + 8, yT, !0), !0
+    }
+
+    function kN(TT, wT, NT, dT) {
+      const yT = TT.Jh(256, wT, 4 + dT.length);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setUint16(yT + 0, NT, !0), mN(rT).set(dT, rT.byteOffset + yT + 4), !0
+    }
+
+    function XN(TT, wT, NT) {
+      const dT = TT.Jh(258, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint8(dT + 0, NT), !0
+    }
+
+    function UN(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+      const oT = TT.Jh(320, wT, 48 + GT.length);
+      if (oT < 0) return !1;
+      const VT = TT.view;
+      VT.setUint32(oT + 0, NT, !0), VT.setUint16(oT + 4, dT, !0), VT.setUint16(oT + 6, yT, !0), VT.setUint32(oT + 8, rT, !0);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat64(oT + 12 + 8 * hT, xT[hT], !0);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat32(oT + 36 + 4 * hT, YT[hT], !0);
+      return mN(VT).set(GT, VT.byteOffset + oT + 48), !0
+    }
+
+    function lN(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+      const oT = TT.Jh(321, wT, 48 + GT.length);
+      if (oT < 0) return !1;
+      const VT = TT.view;
+      VT.setUint32(oT + 0, NT, !0), VT.setInt32(oT + 4, dT, !0), VT.setUint16(oT + 8, yT, !0), VT.setUint16(oT + 10, rT, !0);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat64(oT + 12 + 8 * hT, xT[hT], !0);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat32(oT + 36 + 4 * hT, YT[hT], !0);
+      return mN(VT).set(GT, VT.byteOffset + oT + 48), !0
+    }
+
+    function bN(TT, wT, NT, dT, yT, rT, xT) {
+      const YT = TT.Jh(322, wT, 44 + xT.length);
+      if (YT < 0) return !1;
+      const GT = TT.view;
+      GT.setUint32(YT + 0, NT, !0), GT.setUint32(YT + 4, dT, !0);
+      for (let oT = 0; oT < 3; oT++) GT.setFloat64(YT + 8 + 8 * oT, yT[oT], !0);
+      for (let oT = 0; oT < 3; oT++) GT.setFloat32(YT + 32 + 4 * oT, rT[oT], !0);
+      return mN(GT).set(xT, GT.byteOffset + YT + 44), !0
+    }
+
+    function gN(TT, wT, NT) {
+      const dT = TT.Jh(323, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function eN(TT, wT, NT, dT, yT, rT) {
+      const xT = TT.Jh(324, wT, 32 + rT.length);
+      if (xT < 0) return !1;
+      const YT = TT.view;
+      YT.setUint32(xT + 0, NT, !0), YT.setUint32(xT + 4, dT, !0);
+      for (let GT = 0; GT < 3; GT++) YT.setFloat64(xT + 8 + 8 * GT, yT[GT], !0);
+      return mN(YT).set(rT, YT.byteOffset + xT + 32), !0
+    }
+
+    function LN(TT, wT) {
+      return !(TT.Jh(325, wT, 0) < 0)
+    }
+
+    function EN(TT, wT, NT, dT, yT, rT) {
+      const xT = TT.Jh(384, wT, 16);
+      if (xT < 0) return !1;
+      const YT = TT.view;
+      return YT.setUint32(xT + 0, NT, !0), YT.setUint32(xT + 4, dT, !0), YT.setFloat32(xT + 8, yT, !0), YT.setFloat32(xT + 12, rT, !0), !0
+    }
+
+    function iN(TT, wT, NT, dT, yT, rT, xT) {
+      const YT = TT.Jh(385, wT, 36 + xT.length);
+      if (YT < 0) return !1;
+      const GT = TT.view;
+      GT.setUint32(YT + 0, NT, !0), GT.setUint32(YT + 4, dT, !0);
+      for (let oT = 0; oT < 3; oT++) GT.setFloat64(YT + 8 + 8 * oT, yT[oT], !0);
+      return GT.setUint32(YT + 32, rT, !0), mN(GT).set(xT, GT.byteOffset + YT + 36), !0
+    }
+
+    function cN(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+      const oT = TT.Jh(386, wT, 56 + GT.length);
+      if (oT < 0) return !1;
+      const VT = TT.view;
+      VT.setUint32(oT + 0, NT, !0), VT.setUint8(oT + 4, dT);
+      for (let hT = 0; hT < 4; hT++) VT.setFloat32(oT + 8 + 4 * hT, yT[hT], !0);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat64(oT + 24 + 8 * hT, rT[hT], !0);
+      return VT.setUint32(oT + 48, xT, !0), VT.setUint32(oT + 52, YT, !0), mN(VT).set(GT, VT.byteOffset + oT + 56), !0
+    }
+
+    function KN(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+      const oT = TT.Jh(387, wT, 56);
+      if (oT < 0) return !1;
+      const VT = TT.view;
+      VT.setUint32(oT + 0, NT, !0), VT.setUint16(oT + 4, dT, !0), VT.setUint8(oT + 6, yT);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat64(oT + 8 + 8 * hT, rT[hT], !0);
+      for (let hT = 0; hT < 2; hT++) VT.setFloat32(oT + 32 + 4 * hT, xT[hT], !0);
+      VT.setFloat32(oT + 40, YT, !0);
+      for (let hT = 0; hT < 3; hT++) VT.setFloat32(oT + 44 + 4 * hT, GT[hT], !0);
+      return !0
+    }
+
+    function jN(TT, wT, NT) {
+      const dT = TT.Jh(388, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function PN(TT, wT, NT, dT) {
+      const yT = TT.Jh(389, wT, 8);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setInt32(yT + 0, NT, !0), rT.setFloat32(yT + 4, dT, !0), !0
+    }
+
+    function qN(TT, wT, NT, dT) {
+      const yT = TT.Jh(390, wT, 8);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setInt32(yT + 0, NT, !0), rT.setFloat32(yT + 4, dT, !0), !0
+    }
+
+    function zN(TT, wT, NT, dT, yT, rT) {
+      const xT = TT.Jh(391, wT, 12);
+      if (xT < 0) return !1;
+      const YT = TT.view;
+      return YT.setFloat32(xT + 0, NT, !0), YT.setFloat32(xT + 4, dT, !0), YT.setUint8(xT + 8, yT), YT.setUint8(xT + 9, rT), !0
+    }
+
+    function sN(TT, wT, NT) {
+      const dT = TT.Jh(392, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function aN(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(393, wT, 12);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      return xT.setUint32(rT + 0, NT, !0), xT.setUint16(rT + 4, dT, !0), xT.setFloat32(rT + 8, yT, !0), !0
+    }
+
+    function pN(TT, wT, NT, dT, yT, rT, xT, YT, GT, oT, VT, hT) {
+      const mT = TT.Jh(394, wT, 56 + hT.length);
+      if (mT < 0) return !1;
+      const WT = TT.view;
+      WT.setUint32(mT + 0, NT, !0), WT.setUint16(mT + 4, dT, !0), WT.setUint8(mT + 6, yT), WT.setUint8(mT + 7, rT);
+      for (let BT = 0; BT < 3; BT++) WT.setFloat64(mT + 8 + 8 * BT, xT[BT], !0);
+      WT.setFloat32(mT + 32, YT, !0), WT.setInt32(mT + 36, GT, !0);
+      for (let BT = 0; BT < 3; BT++) WT.setFloat32(mT + 40 + 4 * BT, oT[BT], !0);
+      return WT.setFloat32(mT + 52, VT, !0), mN(WT).set(hT, WT.byteOffset + mT + 56), !0
+    }
+
+    function nN(TT, wT, NT) {
+      const dT = TT.Jh(398, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setUint32(dT + 0, NT, !0), !0
+    }
+
+    function vN(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(399, wT, 12);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      return xT.setUint32(rT + 0, NT, !0), xT.setUint32(rT + 4, dT, !0), xT.setFloat32(rT + 8, yT, !0), !0
+    }
+
+    function JN(TT, wT, NT) {
+      const dT = TT.Jh(448, wT, 4);
+      if (dT < 0) return !1;
+      return TT.view.setFloat32(dT + 0, NT, !0), !0
+    }
+
+    function ON(TT, wT, NT, dT) {
+      const yT = TT.Jh(450, wT, 12);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      for (let xT = 0; xT < 2; xT++) rT.setFloat32(yT + 0 + 4 * xT, NT[xT], !0);
+      return rT.setUint8(yT + 8, dT), !0
+    }
+
+    function CN(TT, wT, NT, dT) {
+      const yT = TT.Jh(452, wT, 8);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setFloat32(yT + 0, NT, !0), rT.setUint8(yT + 4, dT), !0
+    }
+
+    function ZN(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(454, wT, 4);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      return xT.setUint8(rT + 0, NT), xT.setUint8(rT + 1, dT), xT.setUint8(rT + 2, yT), !0
+    }
+
+    function IN(TT, wT, NT, dT) {
+      const yT = TT.Jh(455, wT, 40);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      for (let xT = 0; xT < 9; xT++) rT.setInt32(yT + 0 + 4 * xT, NT[xT], !0);
+      return rT.setUint32(yT + 36, dT, !0), !0
+    }
+
+    function tN(TT, wT, NT, dT) {
+      const yT = TT.Jh(456, wT, 8);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setFloat32(yT + 0, NT, !0), rT.setUint8(yT + 4, dT), !0
+    }
+
+    function QN(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(457, wT, 16);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      for (let YT = 0; YT < 3; YT++) xT.setInt32(rT + 0 + 4 * YT, NT[YT], !0);
+      for (let YT = 0; YT < 3; YT++) xT.setInt8(rT + 12 + 1 * YT, dT[YT]);
+      return xT.setUint8(rT + 15, yT), !0
+    }
+
+    function HN(TT, wT, NT, dT) {
+      const yT = TT.Jh(458, wT, 16);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      for (let xT = 0; xT < 3; xT++) rT.setFloat32(yT + 0 + 4 * xT, NT[xT], !0);
+      return rT.setFloat32(yT + 12, dT, !0), !0
+    }
+
+    function Td(TT, wT, NT, dT) {
+      const yT = TT.Jh(530, wT, 4 + dT.length);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setUint8(yT + 0, NT), mN(rT).set(dT, rT.byteOffset + yT + 4), !0
+    }
+
+    function wd(TT, wT, NT, dT, yT, rT) {
+      const xT = TT.Jh(531, wT, 12 + rT.length);
+      if (xT < 0) return !1;
+      const YT = TT.view;
+      return YT.setFloat32(xT + 0, NT, !0), YT.setFloat32(xT + 4, dT, !0), YT.setUint32(xT + 8, yT, !0), mN(YT).set(rT, YT.byteOffset + xT + 12), !0
+    }
+
+    function Nd(TT, wT, NT, dT, yT, rT) {
+      const xT = TT.Jh(532, wT, 12 + rT.length);
+      if (xT < 0) return !1;
+      const YT = TT.view;
+      return YT.setInt32(xT + 0, NT, !0), YT.setInt32(xT + 4, dT, !0), YT.setUint32(xT + 8, yT, !0), mN(YT).set(rT, YT.byteOffset + xT + 12), !0
+    }
+
+    function dd(TT, wT, NT, dT, yT) {
+      const rT = TT.Jh(533, wT, 8 + yT.length);
+      if (rT < 0) return !1;
+      const xT = TT.view;
+      return xT.setInt32(rT + 0, NT, !0), xT.setInt32(rT + 4, dT, !0), mN(xT).set(yT, xT.byteOffset + rT + 8), !0
+    }
+
+    function yd(TT, wT) {
+      return !(TT.Jh(576, wT, 0) < 0)
+    }
+
+    function rd(TT, wT, NT, dT, yT, rT) {
+      const xT = TT.Jh(577, wT, 36 + rT.length);
+      if (xT < 0) return !1;
+      const YT = TT.view;
+      YT.setUint8(xT + 0, NT);
+      for (let GT = 0; GT < 16; GT++) YT.setUint8(xT + 4 + 1 * GT, dT[GT]);
+      for (let GT = 0; GT < 16; GT++) YT.setUint8(xT + 20 + 1 * GT, yT[GT]);
+      return mN(YT).set(rT, YT.byteOffset + xT + 36), !0
+    }
+
+    function xd(TT, wT, NT, dT) {
+      const yT = TT.Jh(578, wT, 4 + dT.length);
+      if (yT < 0) return !1;
+      const rT = TT.view;
+      return rT.setUint8(yT + 0, NT), mN(rT).set(dT, rT.byteOffset + yT + 4), !0
+    }
+
+    function Yd(TT, wT, NT, dT, yT, rT, xT, YT) {
+      const GT = TT.Jh(579, wT, 36);
+      if (GT < 0) return !1;
+      const oT = TT.view;
+      return oT.setFloat64(GT + 0, NT, !0), oT.setFloat64(GT + 8, dT, !0), oT.setFloat64(GT + 16, yT, !0), oT.setFloat64(GT + 24, rT, !0), oT.setUint16(GT + 32, xT, !0), oT.setUint8(GT + 34, YT), !0
+    }
+    class Gd {
+      constructor(TT, wT) {
+        this.core = TT, this.afterCall = wT
+      }
+      canModify(TT, wT, NT) {
+        const dT = this.core.eTT(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      terrainBlocked(TT, wT, NT, dT, yT) {
+        const rT = this.core.OwT(TT, wT, NT, dT, yT);
+        return this.afterCall(), rT
+      }
+      fm(TT, wT, NT, dT) {
+        const yT = this.core.WF(TT, wT, NT, dT);
+        return this.afterCall(), yT
+      }
+      blockData(TT, wT, NT) {
+        const dT = this.core.o_(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      cameraSweep(TT, wT, NT, dT, yT, rT, xT) {
+        const YT = this.core.gTT(TT, wT, NT, dT, yT, rT, xT);
+        return this.afterCall(), YT
+      }
+      hasServerTarget(TT) {
+        const wT = this.core.ITT(TT);
+        return this.afterCall(), wT
+      }
+      entityInteractable(TT) {
+        const wT = this.core.vTT(TT);
+        return this.afterCall(), wT
+      }
+      entityCrouching(TT) {
+        const wT = this.core.aTT(TT);
+        return this.afterCall(), wT
+      }
+      entityDrawn(TT) {
+        const wT = this.core.pTT(TT);
+        return this.afterCall(), wT
+      }
+      predictServerPosition(TT, wT, NT, dT) {
+        const yT = this.core.WwT(TT, wT, NT, dT);
+        return this.afterCall(), yT
+      }
+      setOtherEntitySetting(TT, wT, NT) {
+        const dT = this.core.KwT(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      entityInfoBatch(TT) {
+        const wT = this.core.nTT(TT);
+        return this.afterCall(), wT
+      }
+      entityName(TT) {
+        const wT = this.core.y_(TT);
+        return this.afterCall(), wT
+      }
+      hasEffect(TT, wT) {
+        const NT = this.core.x_(TT, wT);
+        return this.afterCall(), NT
+      }
+      scratchPtr() {
+        const TT = this.core.UwT();
+        return this.afterCall(), TT
+      }
+      invSwap(TT, wT) {
+        const NT = this.core.NwT(TT, wT);
+        return this.afterCall(), NT
+      }
+      invMove(TT, wT, NT) {
+        const dT = this.core.HTT(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      invQuickMove(TT, wT, NT, dT) {
+        const yT = this.core.TwT(TT, wT, NT, dT);
+        return this.afterCall(), yT
+      }
+      invRemove(TT, wT, NT) {
+        const dT = this.core.wwT(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      invEnchant(TT, wT, NT, dT, yT) {
+        const rT = this.core.QTT(TT, wT, NT, dT, yT);
+        return this.afterCall(), rT
+      }
+      craft(TT, wT, NT) {
+        const dT = this.core.craft(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      salvage(TT, wT, NT) {
+        const dT = this.core.salvage(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      selectSlot(TT) {
+        const wT = this.core.bwT(TT);
+        return this.afterCall(), wT
+      }
+      closeChest() {
+        const TT = this.core.LTT();
+        return this.afterCall(), TT
+      }
+      itemAttributesBatch(TT) {
+        const wT = this.core.dwT(TT);
+        return this.afterCall(), wT
+      }
+      itemNames() {
+        const TT = this.core.Qv();
+        return this.afterCall(), TT
+      }
+      blockProps() {
+        const TT = this.core.bTT();
+        return this.afterCall(), TT
+      }
+      itemProps() {
+        const TT = this.core.rwT();
+        return this.afterCall(), TT
+      }
+      salvageRecipe(TT) {
+        const wT = this.core.XwT(TT);
+        return this.afterCall(), wT
+      }
+      craftingView(TT, wT, NT) {
+        const dT = this.core.KTT(TT, wT, NT);
+        return this.afterCall(), dT
+      }
+      directorView() {
+        const TT = this.core.zTT();
+        return this.afterCall(), TT
+      }
+      directorDefaultPose() {
+        const TT = this.core.jTT();
+        return this.afterCall(), TT
+      }
+      directorEntity(TT) {
+        const wT = this.core.PTT(TT);
+        return this.afterCall(), wT
+      }
+      directorPose(TT, wT, NT, dT, yT, rT) {
+        const xT = this.core.qTT(TT, wT, NT, dT, yT, rT);
+        return this.afterCall(), xT
+      }
+      passTimings(TT) {
+        const wT = this.core.owT(TT);
+        return this.afterCall(), wT
+      }
+      drawCensus() {
+        const TT = this.core.sTT();
+        return this.afterCall(), TT
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

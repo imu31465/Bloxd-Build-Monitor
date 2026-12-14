@@ -1,116 +1,116 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  64848: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => ox
+  64853: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      default: () => YT
     });
-    var Kx = Hx(37539);
-    const rx = 1e3 / 3;
+    var dT = NT(37398);
+    const yT = 1e3 / 3;
 
-    function vx(xx, Ex, Hx) {
-      if ("parenthetical-seconds" === Ex) return ` (${xx}s)`;
-      const Kx = `${Math.floor(xx/60)}:${(xx%60).toString().padStart(2,"0")}`;
-      return Hx ? `${Hx}${Kx}` : Kx
+    function rT(TT, wT, NT) {
+      if ("parenthetical-seconds" === wT) return ` (${TT}s)`;
+      const dT = `${Math.floor(TT/60)}:${(TT%60).toString().padStart(2,"0")}`;
+      return NT ? `${NT}${dT}` : dT
     }
 
-    function Bx(xx, Ex, Hx, rx, vx) {
-      var Bx;
-      const ox = {
-        ...rx.baseNametag
+    function xT(TT, wT, NT, yT, rT) {
+      var xT;
+      const YT = {
+        ...yT.baseNametag
       };
-      ox.content = [...null !== (Bx = rx.baseNametag.content) && void 0 !== Bx ? Bx : [], {
+      YT.content = [...null !== (xT = yT.baseNametag.content) && void 0 !== xT ? xT : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,Kx.c)(vx)}`
-      }], xx.setOtherEntitySetting(Ex, Hx, "nameTagInfo", ox)
+        str: `: ${(0,dT.d)(rT)}`
+      }], TT.setOtherEntitySetting(wT, NT, "nameTagInfo", YT)
     }
-    const ox = function(xx, Ex, Hx, Kx) {
-      let ox, {
-        localPlayerId: fx
-      } = Kx;
-      const cx = new Map,
-        Tx = new Map;
-      let px = 0,
-        hx = 0;
+    const YT = function(TT, wT, NT, dT) {
+      let YT, {
+        localPlayerId: GT
+      } = dT;
+      const oT = new Map,
+        VT = new Map;
+      let hT = 0,
+        mT = 0;
       return {
-        onCreate: xx => {
-          ox = xx
+        onCreate: TT => {
+          YT = TT
         },
-        zp: xx => {
-          const Ex = Date.now();
-          for (const [Kx, rx] of cx) {
-            const xx = Math.floor((Ex - rx.startTime) / 1e3),
-              Bx = Math.max(0, rx.remainingSeconds - xx);
-            if (Bx === rx.lastRenderedSecond) continue;
-            rx.lastRenderedSecond = Bx;
-            const Tx = {
-                str: vx(Bx, rx.format, rx.prefix),
-                style: rx.style
+        wm: TT => {
+          const wT = Date.now();
+          for (const [dT, yT] of oT) {
+            const TT = Math.floor((wT - yT.startTime) / 1e3),
+              xT = Math.max(0, yT.remainingSeconds - TT);
+            if (xT === yT.lastRenderedSecond) continue;
+            yT.lastRenderedSecond = xT;
+            const VT = {
+                str: rT(xT, yT.format, yT.prefix),
+                style: yT.style
               },
-              px = {
-                ...rx.baseNametag
+              hT = {
+                ...yT.baseNametag
               };
-            var Hx;
-            if ("content" === rx.location) px.content = [...null !== (Hx = rx.baseNametag.content) && void 0 !== Hx ? Hx : [], Tx];
-            else px.subtitle = [Tx];
-            ox.setOtherEntitySetting(fx, Kx, "nameTagInfo", px), Bx <= 0 && cx.delete(Kx)
+            var NT;
+            if ("content" === yT.location) hT.content = [...null !== (NT = yT.baseNametag.content) && void 0 !== NT ? NT : [], VT];
+            else hT.subtitle = [VT];
+            YT.setOtherEntitySetting(GT, dT, "nameTagInfo", hT), xT <= 0 && oT.delete(dT)
           }
-          if (Tx.size > 0 && Ex - px >= rx) {
-            px = Ex, hx = (hx + 1) % 3;
-            let xx = 0;
-            for (const [Hx, Kx] of Tx) {
-              if (xx++ % 3 !== hx) continue;
-              const rx = Math.floor((Ex - Kx.startTime) / 1e3);
-              if (rx === Kx.lastRenderedSecond) continue;
-              Kx.lastRenderedSecond = rx;
-              const vx = Kx.accumulatedIncome + Kx.incomePerSecond * BigInt(rx);
-              Bx(ox, fx, Hx, Kx, vx)
+          if (VT.size > 0 && wT - hT >= yT) {
+            hT = wT, mT = (mT + 1) % 3;
+            let TT = 0;
+            for (const [NT, dT] of VT) {
+              if (TT++ % 3 !== mT) continue;
+              const yT = Math.floor((wT - dT.startTime) / 1e3);
+              if (yT === dT.lastRenderedSecond) continue;
+              dT.lastRenderedSecond = yT;
+              const rT = dT.accumulatedIncome + dT.incomePerSecond * BigInt(yT);
+              xT(YT, GT, NT, dT, rT)
             }
           }
         },
-        onReceivedMessageFromServer: (xx, Ex) => {
-          if ("startCountdown" === xx) cx.set(Ex.eId, {
-            baseNametag: Ex.baseNametag,
-            remainingSeconds: Ex.remainingSeconds,
+        onReceivedMessageFromServer: (TT, wT) => {
+          if ("startCountdown" === TT) oT.set(wT.eId, {
+            baseNametag: wT.baseNametag,
+            remainingSeconds: wT.remainingSeconds,
             startTime: Date.now(),
-            format: Ex.format,
-            location: Ex.location,
-            prefix: Ex.prefix,
-            style: Ex.style,
+            format: wT.format,
+            location: wT.location,
+            prefix: wT.prefix,
+            style: wT.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === xx) cx.delete(Ex.eId);
-          else if ("startIncomeTicking" === xx) {
-            const xx = {
-              baseNametag: Ex.baseNametag,
-              accumulatedIncome: BigInt(Ex.accumulatedIncome),
-              incomePerSecond: BigInt(Ex.incomePerSecond),
+          else if ("stopCountdown" === TT) oT.delete(wT.eId);
+          else if ("startIncomeTicking" === TT) {
+            const TT = {
+              baseNametag: wT.baseNametag,
+              accumulatedIncome: BigInt(wT.accumulatedIncome),
+              incomePerSecond: BigInt(wT.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            Tx.set(Ex.eId, xx), Bx(ox, fx, Ex.eId, xx, xx.accumulatedIncome)
-          } else "stopIncomeTicking" === xx && Tx.delete(Ex.eId) && ox.setOtherEntitySetting(fx, Ex.eId, "nameTagInfo", {
+            VT.set(wT.eId, TT), xT(YT, GT, wT.eId, TT, TT.accumulatedIncome)
+          } else "stopIncomeTicking" === TT && VT.delete(wT.eId) && YT.setOtherEntitySetting(GT, wT.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (xx, Ex, Hx, Kx, rx, vx) => {
-          if (vx && "Mesh" === ox.getEntityType(vx)) {
-            const Ex = ox.getEntityName(vx);
-            "Upgrades" === Ex ? ox.openShop(xx, !1, "Upgrades") : "Items" === Ex ? ox.openShop(xx, !1, "Items") : "Prestige" === Ex ? ox.openShop(xx, !1, "Prestige") : "Collections" === Ex ? ox.openShop(xx, !1, "Collections") : "Base Skins" === Ex ? ox.openShop(xx, !1, "Base Skins") : "Gauntlet" === Ex ? ox.openShop(xx, !1, "Gauntlet") : "Diamond Shop" === Ex && ox.openShop(xx, !1, "Diamond Shop")
+        onPlayerAltAction: (TT, wT, NT, dT, yT, rT) => {
+          if (rT && "Mesh" === YT.getEntityType(rT)) {
+            const wT = YT.getEntityName(rT);
+            "Upgrades" === wT ? YT.openShop(TT, !1, "Upgrades") : "Items" === wT ? YT.openShop(TT, !1, "Items") : "Prestige" === wT ? YT.openShop(TT, !1, "Prestige") : "Collections" === wT ? YT.openShop(TT, !1, "Collections") : "Base Skins" === wT ? YT.openShop(TT, !1, "Base Skins") : "Gauntlet" === wT ? YT.openShop(TT, !1, "Gauntlet") : "Diamond Shop" === wT && YT.openShop(TT, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  37539: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      d: () => Bx
+  37398: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => yT,
+      f: () => xT
     });
-    const Kx = [{
+    const dT = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function rx(xx) {
-      let Ex, Hx = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof xx) {
-        if (!Number.isFinite(xx)) return "0";
-        if (Math.abs(xx) < 100) {
-          const Ex = xx < 0 ? "-" : "",
-            Hx = Math.abs(xx);
-          return Hx >= 10 ? `${Ex}${Hx.toFixed(1).replace(/\.0$/,"")}` : `${Ex}${Hx.toFixed(2).replace(/\.?0+$/,"")}`
+    function yT(TT) {
+      let wT, NT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof TT) {
+        if (!Number.isFinite(TT)) return "0";
+        if (Math.abs(TT) < 100) {
+          const wT = TT < 0 ? "-" : "",
+            NT = Math.abs(TT);
+          return NT >= 10 ? `${wT}${NT.toFixed(1).replace(/\.0$/,"")}` : `${wT}${NT.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        Ex = BigInt(Math.floor(xx))
-      } else Ex = xx;
-      const rx = Ex < 0n ? -Ex : Ex,
-        vx = Ex < 0n ? "-" : "",
-        Bx = rx.toString();
-      if (Bx.length <= Hx) return `${vx}${Bx}`;
-      const ox = 3 * Math.floor((Bx.length - 1) / 3);
-      if (ox < 3) return `${vx}${Bx}`;
-      if (ox > 3 * Kx.length) {
-        const xx = Bx[0],
-          Ex = Bx.slice(1, 3).replace(/0+$/, "");
-        return `${vx}${Ex?`${xx}.${Ex}`:xx}e${Bx.length-1}`
+        wT = BigInt(Math.floor(TT))
+      } else wT = TT;
+      const yT = wT < 0n ? -wT : wT,
+        rT = wT < 0n ? "-" : "",
+        xT = yT.toString();
+      if (xT.length <= NT) return `${rT}${xT}`;
+      const YT = 3 * Math.floor((xT.length - 1) / 3);
+      if (YT < 3) return `${rT}${xT}`;
+      if (YT > 3 * dT.length) {
+        const TT = xT[0],
+          wT = xT.slice(1, 3).replace(/0+$/, "");
+        return `${rT}${wT?`${TT}.${wT}`:TT}e${xT.length-1}`
       }
       const {
-        threshold: fx,
-        suffix: cx
-      } = Kx[Kx.length - ox / 3], Tx = rx / fx, px = Number(1000n * (rx % fx) / fx), hx = Number(Tx) + px / 1e3;
-      let Px;
-      return Px = hx >= 100 ? Math.floor(hx).toString() : hx >= 10 ? hx.toFixed(1).replace(/\.0$/, "") : hx.toFixed(2).replace(/\.?0+$/, ""), `${vx}${Px}${cx}`
+        threshold: GT,
+        suffix: oT
+      } = dT[dT.length - YT / 3], VT = yT / GT, hT = Number(1000n * (yT % GT) / GT), mT = Number(VT) + hT / 1e3;
+      let WT;
+      return WT = mT >= 100 ? Math.floor(mT).toString() : mT >= 10 ? mT.toFixed(1).replace(/\.0$/, "") : mT.toFixed(2).replace(/\.?0+$/, ""), `${rT}${WT}${oT}`
     }
-    const vx = Kx.map((xx => {
+    const rT = dT.map((TT => {
       let {
-        threshold: Ex,
-        suffix: Hx
-      } = xx;
+        threshold: wT,
+        suffix: NT
+      } = TT;
       return {
-        threshold: Number(Ex),
-        suffix: Hx
+        threshold: Number(wT),
+        suffix: NT
       }
-    })).filter((xx => {
+    })).filter((TT => {
       let {
-        threshold: Ex
-      } = xx;
-      return Number.isFinite(Ex)
+        threshold: wT
+      } = TT;
+      return Number.isFinite(wT)
     }));
 
-    function Bx(xx) {
-      const Ex = Math.abs(xx),
-        Hx = xx < 0 ? "-" : "";
+    function xT(TT) {
+      const wT = Math.abs(TT),
+        NT = TT < 0 ? "-" : "";
       for (const {
-          threshold: Kx,
-          suffix: rx
+          threshold: dT,
+          suffix: yT
         }
-        of vx)
-        if (Ex >= Kx) {
-          const xx = Ex / Kx;
-          if (xx >= 1e3) return `${Hx}${Ex.toExponential(2).replace("e+","e")}`;
-          let vx;
-          return vx = xx >= 100 ? Math.floor(xx).toString() : xx >= 10 ? xx.toFixed(1).replace(/\.0$/, "") : xx.toFixed(2).replace(/\.?0+$/, ""), `${Hx}${vx}${rx}`
-        } return `${Hx}${Ex}`
+        of rT)
+        if (wT >= dT) {
+          const TT = wT / dT;
+          if (TT >= 1e3) return `${NT}${wT.toExponential(2).replace("e+","e")}`;
+          let rT;
+          return rT = TT >= 100 ? Math.floor(TT).toString() : TT >= 10 ? TT.toFixed(1).replace(/\.0$/, "") : TT.toFixed(2).replace(/\.?0+$/, ""), `${NT}${rT}${yT}`
+        } return `${NT}${wT}`
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

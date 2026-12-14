@@ -311,3 +311,7 @@
 .MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SaveSchematicWindow .SaveSchematicButtons .NewButton .ButtonBody {
   padding: .8rem
 }
+
+.GameUpdatePrompt .PopupHeader {
+  text-wrap: balance
+}

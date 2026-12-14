@@ -1,46 +1,46 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  40455: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ox,
-      f: () => Bx,
-      j: () => fx,
-      l: () => cx
+  40228: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => YT,
+      f: () => xT,
+      g: () => GT,
+      i: () => oT
     });
-    let Kx = 0;
-    const rx = new Set;
+    let dT = 0;
+    const yT = new Set;
 
-    function vx() {
-      for (const xx of [...rx]) xx()
+    function rT() {
+      for (const TT of [...yT]) TT()
     }
 
-    function Bx(xx) {
-      let Ex = !0;
-      Kx++, 1 === Kx && vx();
-      const Hx = () => {
-        Ex && (Ex = !1, null === xx || void 0 === xx || xx.removeEventListener("abort", Hx), Kx--, 0 === Kx && vx())
+    function xT(TT) {
+      let wT = !0;
+      dT++, 1 === dT && rT();
+      const NT = () => {
+        wT && (wT = !1, null === TT || void 0 === TT || TT.removeEventListener("abort", NT), dT--, 0 === dT && rT())
       };
-      return null !== xx && void 0 !== xx && xx.aborted ? Hx() : null === xx || void 0 === xx || xx.addEventListener("abort", Hx, {
+      return null !== TT && void 0 !== TT && TT.aborted ? NT() : null === TT || void 0 === TT || TT.addEventListener("abort", NT, {
         once: !0
-      }), Hx
+      }), NT
     }
 
-    function ox(xx, Ex) {
-      const Hx = Bx(Ex);
-      return xx.then(Hx, Hx), xx
+    function YT(TT, wT) {
+      const NT = xT(wT);
+      return TT.then(NT, NT), TT
     }
 
-    function fx() {
-      return Kx > 0
+    function GT() {
+      return dT > 0
     }
 
-    function cx(xx) {
-      return rx.add(xx), () => {
-        rx.delete(xx)
+    function oT(TT) {
+      return yT.add(TT), () => {
+        yT.delete(TT)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

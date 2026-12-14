@@ -1,76 +1,76 @@
 export const id = 203;
 export const ids = [203];
 export const modules = {
-  43649: (xx, Ex, Hx) => {
-    var Kx = {
-      "./cape_cow_cream.png": 30732,
-      "./cape_cow_normal.png": 30737,
-      "./cape_creator_level1.png": 30742,
-      "./cape_creator_level2.png": 30750,
-      "./cape_creator_level3.png": 30758,
-      "./cape_gift.png": 30761,
-      "./cape_none.png": 30763,
-      "./cape_pig.png": 30768,
-      "./cape_sheep.png": 30770,
-      "./cape_super.png": 30777,
-      "./cape_super_inverted.png": 30784,
-      "./cape_youtuber.png": 30788
+  43352: (TT, wT, NT) => {
+    var dT = {
+      "./cape_cow_cream.png": 30456,
+      "./cape_cow_normal.png": 30459,
+      "./cape_creator_level1.png": 30467,
+      "./cape_creator_level2.png": 30476,
+      "./cape_creator_level3.png": 30479,
+      "./cape_gift.png": 30485,
+      "./cape_none.png": 30489,
+      "./cape_pig.png": 30497,
+      "./cape_sheep.png": 30506,
+      "./cape_super.png": 30515,
+      "./cape_super_inverted.png": 30519,
+      "./cape_youtuber.png": 30521
     };
 
-    function rx(xx) {
-      var Ex = vx(xx);
-      return Hx(Ex)
+    function yT(TT) {
+      var wT = rT(TT);
+      return NT(wT)
     }
 
-    function vx(xx) {
-      if (!Hx.o(Kx, xx)) {
-        var Ex = new Error("Cannot find module '" + xx + "'");
-        throw Ex.code = "MODULE_NOT_FOUND", Ex
+    function rT(TT) {
+      if (!NT.o(dT, TT)) {
+        var wT = new Error("Cannot find module '" + TT + "'");
+        throw wT.code = "MODULE_NOT_FOUND", wT
       }
-      return Kx[xx]
+      return dT[TT]
     }
-    rx.keys = function() {
-      return Object.keys(Kx)
-    }, rx.resolve = vx, xx.exports = rx, rx.id = 43649
+    yT.keys = function() {
+      return Object.keys(dT)
+    }, yT.resolve = rT, TT.exports = yT, yT.id = 43352
   },
-  43633: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      return void 0 === xx ? void 0 : [xx[0], xx[1], xx[2]]
+  43344: (TT, wT, NT) => {
+    function dT(TT) {
+      return void 0 === TT ? void 0 : [TT[0], TT[1], TT[2]]
     }
 
-    function rx(xx) {
-      const Ex = xx.particles;
+    function yT(TT) {
+      const wT = TT.particles;
       return {
         opts: {
-          texture: Ex.texture,
-          capacity: Ex.capacity,
-          minLifeTime: Ex.minLifeTime,
-          maxLifeTime: Ex.maxLifeTime,
-          minSize: Ex.minSize,
-          maxSize: Ex.maxSize,
-          minEmitPower: Ex.minEmitPower,
-          maxEmitPower: Ex.maxEmitPower,
-          emitRate: Ex.emitRate,
-          gravity: Kx(Ex.gravity),
-          dir1: Kx(Ex.dir1),
-          dir2: Kx(Ex.dir2),
-          colorGradients: Ex.colorGradients,
-          blendMode: Ex.blendMode
+          texture: wT.texture,
+          capacity: wT.capacity,
+          minLifeTime: wT.minLifeTime,
+          maxLifeTime: wT.maxLifeTime,
+          minSize: wT.minSize,
+          maxSize: wT.maxSize,
+          minEmitPower: wT.minEmitPower,
+          maxEmitPower: wT.maxEmitPower,
+          emitRate: wT.emitRate,
+          gravity: dT(wT.gravity),
+          dir1: dT(wT.dir1),
+          dir2: dT(wT.dir2),
+          colorGradients: wT.colorGradients,
+          blendMode: wT.blendMode
         },
-        half: [Ex.width / 2, Ex.height / 2, Ex.depth / 2]
+        half: [wT.width / 2, wT.height / 2, wT.depth / 2]
       }
     }
-    Hx.d(Ex, {
-      d: () => rx
+    NT.d(wT, {
+      d: () => yT
     })
   },
-  43624: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      g: () => Kx
+  43338: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => yT,
+      f: () => dT
     });
-    const Kx = 130,
-      rx = {
+    const dT = 130,
+      yT = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -225,17 +225,17 @@ export const modules = {
         }
       }
   },
-  43621: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => fx,
-      e: () => Tx,
-      f: () => cx,
-      h: () => hx
+  43335: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => GT,
+      g: () => VT,
+      j: () => oT,
+      l: () => mT
     });
-    var Kx = Hx(142),
-      rx = Hx(3058),
-      vx = Hx(43624);
-    const Bx = {
+    var dT = NT(147),
+      yT = NT(3126),
+      rT = NT(43338);
+    const xT = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -359,714 +359,690 @@ export const modules = {
           head_21_4: 131
         }
       },
-      ox = ["hat", "head"];
-    class fx {
+      YT = ["hat", "head"];
+    class GT {
       constructor() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = xx, this.pose = {
+        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = TT, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.KY = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.VR = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(xx) {
-        var Ex;
+      step(TT) {
+        var wT;
         const {
-          feet: Hx,
-          heading: Kx,
-          tuning: rx
-        } = xx, vx = Math.min(Math.max(xx.dt, 0), .1), {
-          pose: Bx,
-          KY: ox,
-          target: fx
+          feet: NT,
+          heading: dT,
+          tuning: yT
+        } = TT, rT = Math.min(Math.max(TT.dt, 0), .1), {
+          pose: xT,
+          VR: YT,
+          target: GT
         } = this;
-        if (this.started && vx > 0) {
-          const xx = Math.hypot(Hx[0] - this.lastFeet[0], Hx[1] - this.lastFeet[1], Hx[2] - this.lastFeet[2]);
-          this.speed += (xx / vx - this.speed) * Math.min(vx / .15, 1)
+        if (this.started && rT > 0) {
+          const TT = Math.hypot(NT[0] - this.lastFeet[0], NT[1] - this.lastFeet[1], NT[2] - this.lastFeet[2]);
+          this.speed += (TT / rT - this.speed) * Math.min(rT / .15, 1)
         }
-        this.lastFeet[0] = Hx[0], this.lastFeet[1] = Hx[1], this.lastFeet[2] = Hx[2];
-        const Tx = this.speed > .3;
-        this.stillS = Tx ? 0 : this.stillS + vx;
-        const px = this.stillS >= .6 && !this.tricking(rx) ? "perched" : "flying";
-        "flying" === px && "perched" === Bx.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += vx, this.stepTrick(rx, "flying" === px && Tx && this.sinceTakeOffS >= .4, vx), Bx.mode = px, Bx.moving = Tx;
-        const Px = Math.sin(Kx),
-          Zx = Math.cos(Kx);
-        "perched" === px ? (hx(fx, Hx, rx.perchOffset, Px, Zx), fx[1] += xx.headTopY - Hx[1]) : (hx(fx, Hx, rx.followOffset, Px, Zx), fx[1] += cx(rx, xx.timeS));
+        this.lastFeet[0] = NT[0], this.lastFeet[1] = NT[1], this.lastFeet[2] = NT[2];
+        const VT = this.speed > .3;
+        this.stillS = VT ? 0 : this.stillS + rT;
+        const hT = this.stillS >= .6 && !this.tricking(yT) ? "perched" : "flying";
+        "flying" === hT && "perched" === xT.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += rT, this.stepTrick(yT, "flying" === hT && VT && this.sinceTakeOffS >= .4, rT), xT.mode = hT, xT.moving = VT;
+        const WT = Math.sin(dT),
+          BT = Math.cos(dT);
+        "perched" === hT ? (mT(GT, NT, yT.perchOffset, WT, BT), GT[1] += TT.headTopY - NT[1]) : (mT(GT, NT, yT.followOffset, WT, BT), GT[1] += oT(yT, TT.timeS));
         const {
-          pos: jx
-        } = Bx, Yx = Math.hypot(fx[0] - jx[0], fx[1] - jx[1], fx[2] - jx[2]);
-        if (!this.started || Yx > 8 || "perched" === px && (this.perchLocked || Yx < .05)) this.perchLocked = this.started && "perched" === px, jx[0] = fx[0], jx[1] = fx[1], jx[2] = fx[2], ox[0] = ox[1] = ox[2] = 0;
+          pos: FT
+        } = xT, RT = Math.hypot(GT[0] - FT[0], GT[1] - FT[1], GT[2] - FT[2]);
+        if (!this.started || RT > 8 || "perched" === hT && (this.perchLocked || RT < .05)) this.perchLocked = this.started && "perched" === hT, FT[0] = GT[0], FT[1] = GT[1], FT[2] = GT[2], YT[0] = YT[1] = YT[2] = 0;
         else {
-          const xx = rx.followStiffness;
-          for (let Ex = 0; Ex < 3; Ex++) ox[Ex] += (xx * xx * (fx[Ex] - jx[Ex]) - 2 * xx * ox[Ex]) * vx, jx[Ex] += ox[Ex] * vx
+          const TT = yT.followStiffness;
+          for (let wT = 0; wT < 3; wT++) YT[wT] += (TT * TT * (GT[wT] - FT[wT]) - 2 * TT * YT[wT]) * rT, FT[wT] += YT[wT] * rT
         }
-        const Sx = Kx + rx.yawOffset;
-        var dx;
-        return this.started ? Bx.yaw += ((dx = Sx - Bx.yaw) - 2 * Math.PI * Math.round(dx / (2 * Math.PI))) * Math.min(8 * vx, 1) : Bx.yaw = Sx, this.started = !0, Bx.seated = "perched" === px && this.perchLocked, Bx.clip = null === (Ex = rx.clips) || void 0 === Ex ? void 0 : Ex[this.Xr(px, rx)], Bx
+        const ST = dT + yT.yawOffset;
+        var AT;
+        return this.started ? xT.yaw += ((AT = ST - xT.yaw) - 2 * Math.PI * Math.round(AT / (2 * Math.PI))) * Math.min(8 * rT, 1) : xT.yaw = ST, this.started = !0, xT.seated = "perched" === hT && this.perchLocked, xT.clip = null === (wT = yT.clips) || void 0 === wT ? void 0 : wT[this.ey(hT, yT)], xT
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(xx) {
-        return void 0 !== xx.trick && this.trickS < xx.trick.lengthS
+      tricking(TT) {
+        return void 0 !== TT.trick && this.trickS < TT.trick.lengthS
       }
-      stepTrick(xx, Ex, Hx) {
-        var Kx;
-        this.trickS += Hx;
+      stepTrick(TT, wT, NT) {
+        var dT;
+        this.trickS += NT;
         const {
-          trick: rx
-        } = xx;
-        rx && void 0 !== (null === (Kx = xx.clips) || void 0 === Kx ? void 0 : Kx.trick) && Ex && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(rx)), this.untilTrickS -= Hx, this.untilTrickS <= 0 && !this.tricking(xx) && (this.trickS = 0, this.untilTrickS = this.trickGap(rx)))
+          trick: yT
+        } = TT;
+        yT && void 0 !== (null === (dT = TT.clips) || void 0 === dT ? void 0 : dT.trick) && wT && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(yT)), this.untilTrickS -= NT, this.untilTrickS <= 0 && !this.tricking(TT) && (this.trickS = 0, this.untilTrickS = this.trickGap(yT)))
       }
-      trickGap(xx) {
+      trickGap(TT) {
         let {
-          minGapS: Ex,
-          maxGapS: Hx
-        } = xx;
-        return Ex + (Hx - Ex) * this.random()
+          minGapS: wT,
+          maxGapS: NT
+        } = TT;
+        return wT + (NT - wT) * this.random()
       }
-      Xr(xx, Ex) {
-        return "perched" === xx ? this.perchLocked ? "perch" : "land" : this.tricking(Ex) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      ey(TT, wT) {
+        return "perched" === TT ? this.perchLocked ? "perch" : "land" : this.tricking(wT) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function cx(xx, Ex) {
-      return xx.bobAmplitude * Math.sin(2 * Math.PI * xx.bobHz * Ex)
+    function oT(TT, wT) {
+      return TT.bobAmplitude * Math.sin(2 * Math.PI * TT.bobHz * wT)
     }
 
-    function Tx(xx, Ex) {
-      let Hx = vx.g;
-      for (const vx of ox) {
-        const ox = xx[vx];
-        if (void 0 === ox) continue;
-        const fx = (0, Kx.b)(Bx[vx], ox);
-        void 0 !== fx && fx > Hx && !px((0, Kx.b)(rx.e[vx], ox), Ex) && (Hx = fx)
+    function VT(TT, wT) {
+      let NT = rT.f;
+      for (const rT of YT) {
+        const YT = TT[rT];
+        if (void 0 === YT) continue;
+        const GT = (0, dT.b)(xT[rT], YT);
+        void 0 !== GT && GT > NT && !hT((0, dT.b)(yT.e[rT], YT), wT) && (NT = GT)
       }
-      return (Hx - vx.g) / 64
+      return (NT - rT.f) / 64
     }
 
-    function px(xx, Ex) {
-      var Hx;
-      const Kx = null !== (Hx = null === xx || void 0 === xx ? void 0 : xx.attachments) && void 0 !== Hx ? Hx : [];
-      return Kx.length > 0 && Kx.every((xx => {
-        var Hx, Kx;
-        return null !== (Hx = null === (Kx = xx.hideOnArmourPartsEquip) || void 0 === Kx ? void 0 : Kx.some(Ex)) && void 0 !== Hx && Hx
+    function hT(TT, wT) {
+      var NT;
+      const dT = null !== (NT = null === TT || void 0 === TT ? void 0 : TT.attachments) && void 0 !== NT ? NT : [];
+      return dT.length > 0 && dT.every((TT => {
+        var NT, dT;
+        return null !== (NT = null === (dT = TT.hideOnArmourPartsEquip) || void 0 === dT ? void 0 : dT.some(wT)) && void 0 !== NT && NT
       }))
     }
 
-    function hx(xx, Ex, Hx, Kx, rx) {
-      const [vx, Bx, ox] = Hx;
-      xx[0] = Ex[0] + vx * rx + ox * Kx, xx[1] = Ex[1] + Bx, xx[2] = Ex[2] - vx * Kx + ox * rx
+    function mT(TT, wT, NT, dT, yT) {
+      const [rT, xT, YT] = NT;
+      TT[0] = wT[0] + rT * yT + YT * dT, TT[1] = wT[1] + xT, TT[2] = wT[2] - rT * dT + YT * yT
     }
   },
-  42439: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx,
-      f: () => Bx
+  42215: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => yT,
+      e: () => xT
     });
-    var Kx = Hx(7195);
-    const rx = "particle-",
-      vx = new Set(Kx.e);
+    var dT = NT(7281);
+    const yT = "particle-",
+      rT = new Set(dT.c);
 
-    function Bx(xx) {
-      return vx.has(xx)
+    function xT(TT) {
+      return rT.has(TT)
     }
   },
-  11554: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx,
-      g: () => fx,
-      i: () => ox
+  11546: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => xT,
+      d: () => GT,
+      e: () => YT
     });
-    Hx(30);
-    var Kx = Hx(2433),
-      rx = Hx(1729),
-      vx = Hx(1722);
-    const Bx = xx => {
-        var Ex, Hx;
-        return (0, vx.k)() && null !== (Ex = null === (Hx = (0, rx.g)()) || void 0 === Hx ? void 0 : Hx.getGlyphForNoaAction(xx)) && void 0 !== Ex ? Ex : null
+    NT(32);
+    var dT = NT(2490),
+      yT = NT(1793),
+      rT = NT(1777);
+    const xT = TT => {
+        var wT, NT;
+        return (0, rT.j)() && null !== (wT = null === (NT = (0, yT.e)()) || void 0 === NT ? void 0 : NT.getGlyphForNoaAction(TT)) && void 0 !== wT ? wT : null
       },
-      ox = "controllerGlyph:",
-      fx = xx => xx.startsWith(ox);
-    vx.d, Kx.g, Kx.d
+      YT = "controllerGlyph:",
+      GT = TT => TT.startsWith(YT);
+    rT.c, dT.g, dT.c
   },
-  43617: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      openCharacterPreview: () => FE
+  43332: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      openCharacterPreview: () => Lw
     });
-    var Kx = Hx(42694),
-      rx = Hx(3130),
-      vx = Hx(720),
-      Bx = Hx(40402),
-      ox = Hx(3066),
-      fx = Hx(40411),
-      cx = Hx(41346),
-      Tx = Hx(41626),
-      px = Hx(42637),
-      hx = Hx(41945),
-      Px = Hx(41821),
-      Zx = Hx(41937),
-      jx = Hx(41837),
-      Yx = Hx(43578),
-      Sx = Hx(42656),
-      dx = Hx(43544),
-      Gx = Hx(42647),
-      ux = Hx(42783);
-    Hx(5257), Hx(5262);
+    var dT = NT(42464),
+      yT = NT(3200),
+      rT = NT(706),
+      xT = NT(40161),
+      YT = NT(3131),
+      GT = NT(40173),
+      oT = NT(41129),
+      VT = NT(41395),
+      hT = NT(42400),
+      mT = NT(41699),
+      WT = NT(41576),
+      BT = NT(41695),
+      FT = NT(41588),
+      RT = NT(43287),
+      ST = NT(42423),
+      AT = NT(43265),
+      DT = NT(42414),
+      MT = NT(42559);
+    NT(5351), NT(5355);
     new Set;
-    Hx(25), Hx(6353), Hx(5400);
-    Hx(127), Hx(113), Hx(42), Hx(971), Hx(776);
+    NT(26), NT(6432), NT(5499);
+    NT(129), NT(120), NT(46), NT(991), NT(774);
 
-    function ax() {
-      return Promise.all([Hx.e(306), Hx.e(367), Hx.e(0)]).then((() => Hx(64045)))
+    function uT() {
+      return Promise.all([NT.e(314), NT.e(376), NT.e(0)]).then((() => NT(63996)))
     }
-    var Rx = Hx(42793),
-      tx = Hx(43621),
-      Ax = Hx(43633),
-      bx = Hx(43091);
-    var Qx = Hx(5607),
-      nx = Hx(42983);
-    const wx = [0, 1, 0];
-    class Dx {
-      constructor(xx) {
-        this.node = xx, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const Ex of xx.getChildTransformNodes()) this.nodesByName.set(Ex.name, Ex), this.rests.set(Ex.name, (0, nx.h)(Ex))
+    var fT = NT(42568),
+      kT = NT(43335),
+      XT = NT(43344),
+      UT = NT(42850);
+    var lT = NT(5698),
+      bT = NT(42745);
+    const gT = [0, 1, 0];
+    class eT {
+      constructor(TT) {
+        this.node = TT, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const wT of TT.getChildTransformNodes()) this.nodesByName.set(wT.name, wT), this.rests.set(wT.name, (0, bT.f)(wT))
       }
-      play(xx, Ex) {
-        const Hx = this.clip(xx);
-        Hx && (Hx.pose.pose(Ex), (0, nx.q)(Hx.pose, Hx.nodes))
+      play(TT, wT) {
+        const NT = this.clip(TT);
+        NT && (NT.pose.pose(wT), (0, bT.l)(NT.pose, NT.nodes))
       }
-      clip(xx) {
-        let Ex = this.clips.get(xx);
-        if (void 0 === Ex) {
-          const Hx = (0, nx.l)(xx, (xx => {
-            var Ex;
-            return null !== (Ex = this.rests.get(xx)) && void 0 !== Ex ? Ex : null
+      clip(TT) {
+        let wT = this.clips.get(TT);
+        if (void 0 === wT) {
+          const NT = (0, bT.j)(TT, (TT => {
+            var wT;
+            return null !== (wT = this.rests.get(TT)) && void 0 !== wT ? wT : null
           }));
-          Ex = Hx && {
-            pose: Hx,
-            nodes: Hx.boneNames.map((xx => this.nodesByName.get(xx)))
-          }, this.clips.set(xx, Ex)
+          wT = NT && {
+            pose: NT,
+            nodes: NT.boneNames.map((TT => this.nodesByName.get(TT)))
+          }, this.clips.set(TT, wT)
         }
-        return Ex
+        return wT
       }
     }
 
-    function Fx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new hx.l(xx[0] * Ex, xx[1] * Ex, xx[2] * Ex)
+    function LT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new mT.m(TT[0] * wT, TT[1] * wT, TT[2] * wT)
     }
-    class Xx {
-      constructor(xx, Ex) {
-        this.xx = xx, this.scale = Ex, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class ET {
+      constructor(TT, wT) {
+        this.AN = TT, this.scale = wT, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(xx) {
-        var Ex;
-        this.petName = xx, null === (Ex = this.shownPet) || void 0 === Ex || Ex.node.JQ(!1), this.shownPet = null;
-        const Hx = (0, Rx.c)(xx);
-        if (!Hx) return;
-        let Kx;
+      async setPet(TT) {
+        var wT;
+        this.petName = TT, null === (wT = this.shownPet) || void 0 === wT || wT.node.PU(!1), this.shownPet = null;
+        const NT = (0, fT.g)(TT);
+        if (!NT) return;
+        let dT;
         try {
-          Kx = await this.petNode(Hx.model)
+          dT = await this.petNode(NT.model)
         } catch {
           return
         }
-        this.petName === xx && (Kx.node.JQ(!0), this.shownPet = Kx)
+        this.petName === TT && (dT.node.PU(!0), this.shownPet = dT)
       }
-      setAura(xx) {
-        const Ex = (0, Rx.b)(xx);
-        return xx === this.auraName && Ex === this.auraTuning || (this.auraName = xx, this.auraTuning = Ex, this.auraDrawn = this.showAura(xx, Ex)), this.auraDrawn
+      setAura(TT) {
+        const wT = (0, fT.e)(TT);
+        return TT === this.auraName && wT === this.auraTuning || (this.auraName = TT, this.auraTuning = wT, this.auraDrawn = this.showAura(TT, wT)), this.auraDrawn
       }
-      async showAura(xx, Ex) {
-        var Hx, Kx, rx;
-        const vx = ++this.auraSeq;
-        if (null === (Hx = this.aura) || void 0 === Hx || Hx.dispose(!1), this.aura = null, !Ex) return;
-        const Bx = await async function() {
-          return (await ax()).createSceneParticleSystem
-        }().catch((Ex => (console.error(`Couldn't load the preview's particles for ${xx}:`, Ex), null)));
-        if (!Bx || vx !== this.auraSeq) return;
+      async showAura(TT, wT) {
+        var NT, dT, yT;
+        const rT = ++this.auraSeq;
+        if (null === (NT = this.aura) || void 0 === NT || NT.dispose(!1), this.aura = null, !wT) return;
+        const xT = await async function() {
+          return (await uT()).createSceneParticleSystem
+        }().catch((wT => (console.error(`Couldn't load the preview's particles for ${TT}:`, wT), null)));
+        if (!xT || rT !== this.auraSeq) return;
         const {
-          scale: ox
+          scale: YT
         } = this, {
-          opts: fx,
-          half: cx
-        } = (0, Ax.d)(Ex), Tx = Bx(this.xx, `aura|${xx}`, fx.capacity), px = this.particleTexture(Ex.particles.texture);
-        Tx.texture = px,
-          function(xx, Ex) {
-            var Hx;
-            xx.blendMode = Ex.blendMode, xx.minLifeTime = Ex.minLifeTime, xx.maxLifeTime = Ex.maxLifeTime, xx.minSize = Ex.minSize, xx.maxSize = Ex.maxSize, xx.minEmitPower = Ex.minEmitPower, xx.maxEmitPower = Ex.maxEmitPower;
-            const Kx = null !== (Hx = Ex.gravity) && void 0 !== Hx ? Hx : [0, 0, 0];
-            xx.gravity = new hx.l(Kx[0], Kx[1], Kx[2]);
-            for (const rx of Ex.colorGradients) xx.addColorGradient(rx.timeFraction, (0, bx.f)(rx.minColor), rx.maxColor ? (0, bx.f)(rx.maxColor) : void 0)
-          }(Tx, {
-            ...fx,
-            minSize: fx.minSize * ox,
-            maxSize: fx.maxSize * ox,
-            minEmitPower: fx.minEmitPower * ox,
-            maxEmitPower: fx.maxEmitPower * ox,
-            gravity: fx.gravity && [fx.gravity[0] * ox, fx.gravity[1] * ox, fx.gravity[2] * ox]
-          }), Tx.emitRate = fx.emitRate, Tx.createBoxEmitter(Fx(null !== (Kx = fx.dir1) && void 0 !== Kx ? Kx : wx), Fx(null !== (rx = fx.dir2) && void 0 !== rx ? rx : wx), Fx(cx, -ox), Fx(cx, ox));
-        const [Px, Zx, jx] = Ex.offset;
-        Tx.emitter = new hx.l(Px * ox, (Zx - 1) * ox, jx * ox), Tx.start(), this.aura = Tx;
-        const Yx = px.mirror;
-        Yx.isReady() || Yx.loadingError || await new Promise((Ex => {
-          Yx.onLoadObservable.addOnce((() => {
-            Ex()
-          })), Yx.getInternalTexture().onErrorObservable.addOnce((Hx => {
+          opts: GT,
+          half: oT
+        } = (0, XT.d)(wT), VT = xT(this.AN, `aura|${TT}`, GT.capacity), hT = this.particleTexture(wT.particles.texture);
+        VT.texture = hT,
+          function(TT, wT) {
+            var NT;
+            TT.blendMode = wT.blendMode, TT.minLifeTime = wT.minLifeTime, TT.maxLifeTime = wT.maxLifeTime, TT.minSize = wT.minSize, TT.maxSize = wT.maxSize, TT.minEmitPower = wT.minEmitPower, TT.maxEmitPower = wT.maxEmitPower;
+            const dT = null !== (NT = wT.gravity) && void 0 !== NT ? NT : [0, 0, 0];
+            TT.gravity = new mT.m(dT[0], dT[1], dT[2]);
+            for (const yT of wT.colorGradients) TT.addColorGradient(yT.timeFraction, (0, UT.j)(yT.minColor), yT.maxColor ? (0, UT.j)(yT.maxColor) : void 0)
+          }(VT, {
+            ...GT,
+            minSize: GT.minSize * YT,
+            maxSize: GT.maxSize * YT,
+            minEmitPower: GT.minEmitPower * YT,
+            maxEmitPower: GT.maxEmitPower * YT,
+            gravity: GT.gravity && [GT.gravity[0] * YT, GT.gravity[1] * YT, GT.gravity[2] * YT]
+          }), VT.emitRate = GT.emitRate, VT.createBoxEmitter(LT(null !== (dT = GT.dir1) && void 0 !== dT ? dT : gT), LT(null !== (yT = GT.dir2) && void 0 !== yT ? yT : gT), LT(oT, -YT), LT(oT, YT));
+        const [WT, BT, FT] = wT.offset;
+        VT.emitter = new mT.m(WT * YT, (BT - 1) * YT, FT * YT), VT.start(), this.aura = VT;
+        const RT = hT.mirror;
+        RT.isReady() || RT.loadingError || await new Promise((wT => {
+          RT.onLoadObservable.addOnce((() => {
+            wT()
+          })), RT.getInternalTexture().onErrorObservable.addOnce((NT => {
             let {
-              message: Kx
-            } = Hx;
-            console.error(`Preview aura ${xx}'s texture failed to load: ${Kx}`), Ex()
+              message: dT
+            } = NT;
+            console.error(`Preview aura ${TT}'s texture failed to load: ${dT}`), wT()
           }))
         }))
       }
-      writePose(xx) {
-        var Ex;
+      writePose(TT) {
+        var wT;
         if (!this.shownPet) return;
-        const Hx = (0, Rx.c)(this.petName),
+        const NT = (0, fT.g)(this.petName),
           {
-            scale: Kx
+            scale: dT
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Hx);
-        const [rx, vx, Bx] = Hx.followOffset, {
-          node: ox
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, NT);
+        const [yT, rT, xT] = NT.followOffset, {
+          node: YT
         } = this.shownPet;
-        ox.position.set(rx * Kx, (vx + (0, tx.f)(Hx, xx) - 1) * Kx, Bx * Kx), ox.rotation.y = Hx.yawOffset, ox.mp.mC(Hx.scale * Kx), null !== (Ex = Hx.clips) && void 0 !== Ex && Ex.fly && this.shownPet.play(Hx.clips.fly, xx)
+        YT.position.set(yT * dT, (rT + (0, kT.j)(NT, TT) - 1) * dT, xT * dT), YT.rotation.y = NT.yawOffset, YT.Ih.I3(NT.scale * dT), null !== (wT = NT.clips) && void 0 !== wT && wT.fly && this.shownPet.play(NT.clips.fly, TT)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(xx, Ex) {
-        var Hx, Kx, rx;
+      writeIsolatedPose(TT, wT) {
+        var NT, dT, yT;
         const {
-          node: vx
-        } = xx;
-        vx.position.mC(0), vx.rotation.y = Ex.yawOffset, vx.mp.mC(1);
-        const Bx = null !== (Hx = null === (Kx = Ex.clips) || void 0 === Kx ? void 0 : Kx.perch) && void 0 !== Hx ? Hx : null === (rx = Ex.clips) || void 0 === rx ? void 0 : rx.fly;
-        Bx && xx.play(Bx, 0);
+          node: rT
+        } = TT;
+        rT.position.I3(0), rT.rotation.y = wT.yawOffset, rT.Ih.I3(1);
+        const xT = null !== (NT = null === (dT = wT.clips) || void 0 === dT ? void 0 : dT.perch) && void 0 !== NT ? NT : null === (yT = wT.clips) || void 0 === yT ? void 0 : yT.fly;
+        xT && TT.play(xT, 0);
         const {
-          min: ox,
-          max: fx
-        } = vx.getHierarchyBoundingVectors(!0), cx = 2 * this.scale / (fx.y - ox.y);
-        vx.mp.mC(cx), vx.position.set(-(ox.x + fx.x) / 2 * cx, -(ox.y + fx.y) / 2 * cx, -(ox.z + fx.z) / 2 * cx)
+          min: YT,
+          max: GT
+        } = rT.getHierarchyBoundingVectors(!0), oT = 2 * this.scale / (GT.y - YT.y);
+        rT.Ih.I3(oT), rT.position.set(-(YT.x + GT.x) / 2 * oT, -(YT.y + GT.y) / 2 * oT, -(YT.z + GT.z) / 2 * oT)
       }
-      petNode(xx) {
-        let Ex = this.petNodes.get(xx);
-        return Ex || (Ex = (0, dx.g)(this.xx, xx, void 0, {
+      petNode(TT) {
+        let wT = this.petNodes.get(TT);
+        return wT || (wT = (0, AT.e)(this.AN, TT, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((Ex => {
-          const Hx = new Gx.e(`pet|${xx}`, this.xx);
-          Hx.JQ(!1);
-          for (const xx of Ex.rootNodes) xx.parent = Hx, (0, dx.n)(xx, !0);
-          return new Dx(Hx)
-        }), (Ex => {
-          throw this.petNodes.delete(xx), console.error(`Failed to load preview pet ${xx}:`, Ex), Ex
-        })), this.petNodes.set(xx, Ex)), Ex
+        }).then((wT => {
+          const NT = new DT.e(`pet|${TT}`, this.AN);
+          NT.PU(!1);
+          for (const TT of wT.rootNodes) TT.parent = NT, (0, AT.k)(TT, !0);
+          return new eT(NT)
+        }), (wT => {
+          throw this.petNodes.delete(TT), console.error(`Failed to load preview pet ${TT}:`, wT), wT
+        })), this.petNodes.set(TT, wT)), wT
       }
-      particleTexture(xx) {
-        let Ex = this.particleTextures.get(xx);
-        return Ex || (Ex = (0, ux.k)(this.xx, (0, Qx.g)(xx)), this.particleTextures.set(xx, Ex)), Ex
+      particleTexture(TT) {
+        let wT = this.particleTextures.get(TT);
+        return wT || (wT = (0, MT.f)(this.AN, (0, lT.g)(TT)), this.particleTextures.set(TT, wT)), wT
       }
     }
-    var qx = Hx(41949),
-      gx = Hx(41955),
-      Vx = Hx(41962);
+    var iT = NT(41708),
+      cT = NT(41720),
+      KT = NT(41736);
 
-    function Ix(xx) {
-      const Ex = [],
-        Hx = [],
-        Kx = [],
-        rx = [],
-        vx = void 0 !== xx.width ? xx.width : void 0 !== xx.size ? xx.size : 1,
-        Bx = void 0 !== xx.height ? xx.height : void 0 !== xx.size ? xx.size : 1,
-        ox = 0 === xx.sideOrientation ? 0 : xx.sideOrientation || gx.e.DEFAULTSIDE,
-        fx = vx / 2,
-        cx = Bx / 2;
-      Hx.push(-fx, -cx, 0), Kx.push(0, 0, -1), rx.push(0, Vx.d ? 1 : 0), Hx.push(fx, -cx, 0), Kx.push(0, 0, -1), rx.push(1, Vx.d ? 1 : 0), Hx.push(fx, cx, 0), Kx.push(0, 0, -1), rx.push(1, Vx.d ? 0 : 1), Hx.push(-fx, cx, 0), Kx.push(0, 0, -1), rx.push(0, Vx.d ? 0 : 1), Ex.push(0), Ex.push(1), Ex.push(2), Ex.push(0), Ex.push(2), Ex.push(3), gx.e._ComputeSides(ox, Hx, Ex, Kx, rx, xx.frontUVs, xx.backUVs);
-      const Tx = new gx.e;
-      return Tx.indices = Ex, Tx.positions = Hx, Tx.normals = Kx, Tx.uvs = rx, Tx
+    function jT(TT) {
+      const wT = [],
+        NT = [],
+        dT = [],
+        yT = [],
+        rT = void 0 !== TT.width ? TT.width : void 0 !== TT.size ? TT.size : 1,
+        xT = void 0 !== TT.height ? TT.height : void 0 !== TT.size ? TT.size : 1,
+        YT = 0 === TT.sideOrientation ? 0 : TT.sideOrientation || cT.c.DEFAULTSIDE,
+        GT = rT / 2,
+        oT = xT / 2;
+      NT.push(-GT, -oT, 0), dT.push(0, 0, -1), yT.push(0, KT.c ? 1 : 0), NT.push(GT, -oT, 0), dT.push(0, 0, -1), yT.push(1, KT.c ? 1 : 0), NT.push(GT, oT, 0), dT.push(0, 0, -1), yT.push(1, KT.c ? 0 : 1), NT.push(-GT, oT, 0), dT.push(0, 0, -1), yT.push(0, KT.c ? 0 : 1), wT.push(0), wT.push(1), wT.push(2), wT.push(0), wT.push(2), wT.push(3), cT.c._ComputeSides(YT, NT, wT, dT, yT, TT.frontUVs, TT.backUVs);
+      const VT = new cT.c;
+      return VT.indices = wT, VT.positions = NT, VT.normals = dT, VT.uvs = yT, VT
     }
 
-    function lx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Kx = new qx.e(xx, Hx);
-      Ex.sideOrientation = qx.e._GetDefaultSideOrientation(Ex.sideOrientation), Kx._originalBuilderSideOrientation = Ex.sideOrientation;
-      return Ix(Ex).applyToMesh(Kx, Ex.updatable), Ex.sourcePlane && (Kx.translate(Ex.sourcePlane.normal, -Ex.sourcePlane.d), Kx.setDirection(Ex.sourcePlane.normal.scale(-1))), Kx
+    function PT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const dT = new iT.e(TT, NT);
+      wT.sideOrientation = iT.e._GetDefaultSideOrientation(wT.sideOrientation), dT._originalBuilderSideOrientation = wT.sideOrientation;
+      return jT(wT).applyToMesh(dT, wT.updatable), wT.sourcePlane && (dT.translate(wT.sourcePlane.normal, -wT.sourcePlane.d), dT.setDirection(wT.sourcePlane.normal.scale(-1))), dT
     }
-    let yx = !1;
-    yx || (yx = !0, gx.e.CreatePlane = Ix, qx.e.CreatePlane = (xx, Ex, Hx, Kx, rx) => lx(xx, {
-      size: Ex,
-      width: Ex,
-      height: Ex,
-      sideOrientation: rx,
-      updatable: Kx
-    }, Hx));
-    var Ux = Hx(43612),
-      kx = Hx(43603),
-      Mx = Hx(39819),
-      Jx = Hx(39830),
-      ex = Hx(39893);
-    Hx(1391), Hx(1435), Hx(2591), Hx(1711), Hx(480);
+    let qT = !1;
+    qT || (qT = !0, cT.c.CreatePlane = jT, iT.e.CreatePlane = (TT, wT, NT, dT, yT) => PT(TT, {
+      size: wT,
+      width: wT,
+      height: wT,
+      sideOrientation: yT,
+      updatable: dT
+    }, NT));
+    var zT = NT(43320),
+      sT = NT(43307),
+      aT = NT(39625),
+      pT = NT(39638),
+      nT = NT(39695);
+    NT(1414), NT(1475), NT(2653), NT(1770), NT(443);
     new WeakMap;
-    Hx(43221), Hx(43614);
-    Hx(42756), Hx(1452), Hx(2440), Hx(5616), Hx(2407), Hx(11554);
-    Hx(42439);
-    Hx(39826), Hx(39834);
+    NT(42986), NT(43325);
+    NT(42538), NT(1487), NT(2499), NT(5705), NT(2466), NT(11546);
+    NT(42215);
+    NT(39635), NT(39641);
     Object.create(null), Object.create(null);
-    const mx = .2 / 64;
-    class Lx {
-      constructor(xx, Ex) {
-        this.scale = Ex, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new Ux.d("previewNametag", this.canvas, xx, !1, Yx.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const Hx = new jx.e("previewNametag", xx);
-        Hx.diffuseTexture = this.texture, Hx.useAlphaFromDiffuseTexture = !0, Hx.emissiveColor = Zx.e.White(), Hx.disableLighting = !0, this.plane = lx("previewNametag", {
+    const vT = .2 / 64;
+    class JT {
+      constructor(TT, wT) {
+        this.scale = wT, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new zT.c("previewNametag", this.canvas, TT, !1, RT.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const NT = new FT.d("previewNametag", TT);
+        NT.diffuseTexture = this.texture, NT.useAlphaFromDiffuseTexture = !0, NT.emissiveColor = BT.e.White(), NT.disableLighting = !0, this.plane = PT("previewNametag", {
           size: 1
-        }, xx), this.plane.material = Hx, this.plane.billboardMode = kx.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.KJ = !1, this.plane.JQ(!1)
+        }, TT), this.plane.material = NT, this.plane.billboardMode = sT.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.WH = !1, this.plane.PU(!1)
       }
-      set(xx) {
-        var Ex;
-        if (xx !== this.shown) {
-          if (this.shown = xx, null === (Ex = this.stopRedrawing) || void 0 === Ex || Ex.call(this), this.stopRedrawing = null, null === xx || void 0 === xx || !xx.name) return this.heightPx = 0, void this.plane.JQ(!1);
-          ex.j.untilLoadedFor(xx.name).then((() => {
-            this.shown === xx && (this.draw(xx), this.stopRedrawing = (0, ex.h)((() => {
-              this.draw(xx)
+      set(TT) {
+        var wT;
+        if (TT !== this.shown) {
+          if (this.shown = TT, null === (wT = this.stopRedrawing) || void 0 === wT || wT.call(this), this.stopRedrawing = null, null === TT || void 0 === TT || !TT.name) return this.heightPx = 0, void this.plane.PU(!1);
+          nT.i.untilLoadedFor(TT.name).then((() => {
+            this.shown === TT && (this.draw(TT), this.stopRedrawing = (0, nT.g)((() => {
+              this.draw(TT)
             })))
           }))
         }
       }
-      update(xx, Ex) {
+      update(TT, wT) {
         if (0 === this.heightPx) return;
-        const Hx = -this.scale,
-          Kx = 2.2 + Ex,
-          rx = Kx * this.scale + Hx,
-          vx = xx.position,
-          Bx = Math.hypot(vx.x, vx.y - rx, vx.z) / this.scale,
-          ox = 2 * Bx * Math.tan(xx.fov / 2) * xx.bS().getAspectRatio(xx),
-          fx = Math.min(function(xx) {
-            let Ex = 0;
-            return xx > 5 && (Ex = .12 * Math.min(xx - 5, 15), xx > 20 && (Ex += .01 * (xx - 20))), 1.4 + Ex
-          }(Bx), .9 * ox / (mx * this.widthPx)),
-          cx = fx * mx * this.heightPx;
-        this.plane.position.set(0, Hx + (Kx + .5 * cx - .05) * this.scale, 0);
-        const Tx = fx * mx * this.scale;
-        this.plane.mp.set(Tx * this.widthPx, Tx * this.heightPx, 1)
+        const NT = -this.scale,
+          dT = 2.2 + wT,
+          yT = dT * this.scale + NT,
+          rT = TT.position,
+          xT = Math.hypot(rT.x, rT.y - yT, rT.z) / this.scale,
+          YT = 2 * xT * Math.tan(TT.fov / 2) * TT.bS().getAspectRatio(TT),
+          GT = Math.min(function(TT) {
+            let wT = 0;
+            return TT > 5 && (wT = .12 * Math.min(TT - 5, 15), TT > 20 && (wT += .01 * (TT - 20))), 1.4 + wT
+          }(xT), .9 * YT / (vT * this.widthPx)),
+          oT = GT * vT * this.heightPx;
+        this.plane.position.set(0, NT + (dT + .5 * oT - .05) * this.scale, 0);
+        const VT = GT * vT * this.scale;
+        this.plane.Ih.set(VT * this.widthPx, VT * this.heightPx, 1)
       }
-      draw(xx) {
-        const Ex = (0, Mx.d)(this.canvas),
-          Hx = (0, Jx.d)({
-            name: xx.name,
-            ranks: xx.ranks,
-            colour: xx.nameColour,
+      draw(TT) {
+        const wT = (0, aT.b)(this.canvas),
+          NT = (0, pT.b)({
+            name: TT.name,
+            ranks: TT.ranks,
+            colour: TT.nameColour,
             mesh: !0
-          }, Ex, ex.t);
-        if (null === Hx) return this.heightPx = 0, void this.plane.JQ(!1);
-        this.texture.scaleTo(Math.ceil(2 * Hx.width), Math.ceil(2 * Hx.height)), Ex.scale(2, 2), Hx.draw(Ex), this.texture.update(), this.widthPx = Hx.width, this.heightPx = Hx.height, this.plane.JQ(!0)
+          }, wT, nT.p);
+        if (null === NT) return this.heightPx = 0, void this.plane.PU(!1);
+        this.texture.scaleTo(Math.ceil(2 * NT.width), Math.ceil(2 * NT.height)), wT.scale(2, 2), NT.draw(wT), this.texture.update(), this.widthPx = NT.width, this.heightPx = NT.height, this.plane.PU(!0)
       }
     }
-    var Ox = Hx(142),
-      Wx = Hx(43624);
-    const ix = 2.2 - .05;
-    class zx {
-      constructor(xx, Ex, Hx) {
-        this.camera = xx, this.scale = Ex, this.pitch = Hx, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+    var OT = NT(147),
+      CT = NT(43338);
+    const ZT = 2.2 - .05;
+    class IT {
+      constructor(TT, wT, NT) {
+        this.camera = TT, this.scale = wT, this.pitch = NT, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(xx, Ex) {
-        this.worn.set(xx, Ex), this.raise()
+      wear(TT, wT) {
+        this.worn.set(TT, wT), this.raise()
       }
-      setFits(xx) {
-        this.fits = xx, this.raise()
+      setFits(TT) {
+        this.fits = TT, this.raise()
       }
-      orbit(xx) {
-        this.raiseTo(0), xx(), this.raise()
+      orbit(TT) {
+        this.raiseTo(0), TT(), this.raise()
       }
       raise() {
-        let xx = 0;
-        for (const [Hx, Kx] of this.worn) {
-          var Ex;
-          xx = Math.max(xx, null !== (Ex = (0, Ox.b)(Wx.c[Hx], Kx)) && void 0 !== Ex ? Ex : 0)
+        let TT = 0;
+        for (const [NT, dT] of this.worn) {
+          var wT;
+          TT = Math.max(TT, null !== (wT = (0, OT.b)(CT.d[NT], dT)) && void 0 !== wT ? wT : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, xx / 64 + .1 - ix) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, TT / 64 + .1 - ZT) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(xx) {
+      raiseTo(TT) {
         const {
-          fov: Ex
-        } = this.camera, Hx = this.pitch, Kx = xx => Math.cos(Hx) + Math.sin(Hx) * Math.tan(Hx - Math.PI / 2 + xx), rx = (xx - this.applied) / (Kx(Ex / 2) - Kx(-Ex / 2));
-        this.camera.radius += rx, this.camera.target.y -= rx * Kx(-Ex / 2), this.applied = xx
+          fov: wT
+        } = this.camera, NT = this.pitch, dT = TT => Math.cos(NT) + Math.sin(NT) * Math.tan(NT - Math.PI / 2 + TT), yT = (TT - this.applied) / (dT(wT / 2) - dT(-wT / 2));
+        this.camera.radius += yT, this.camera.target.y -= yT * dT(-wT / 2), this.applied = TT
       }
     }
-    var Nx = Hx(43528);
-    const Cx = (sx = 4, xE = Nx.p, sx / (8 * xE));
-    var sx, xE;
-    class EE {
-      constructor(xx, Ex) {
-        this.animator = xx, this.attachments = Ex, this.walk = null, this.cycle = 0, this.shown = !1
+    var tT = NT(43244);
+    const QT = (HT = 4, Tw = tT.k, HT / (8 * Tw));
+    var HT, Tw;
+    class ww {
+      constructor(TT, wT) {
+        this.animator = TT, this.attachments = wT, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(xx) {
-        xx !== this.walk && (this.release(), this.walk = xx, this.cycle = 0)
+      set(TT) {
+        TT !== this.walk && (this.release(), this.walk = TT, this.cycle = 0)
       }
-      write(xx) {
+      write(TT) {
         const {
-          walk: Ex,
-          animator: Hx
+          walk: wT,
+          animator: NT
         } = this;
-        null !== Ex && (Hx.isAnimationPlaying(fx.e.Emote) ? this.release() : (this.cycle = (this.cycle + xx * Cx) % 1, Ex.bodyPose(Hx).apply(Hx, Ex.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(Ex, this.cycle, 1), this.shown = !0))
+        null !== wT && (NT.isAnimationPlaying(GT.i.Emote) ? this.release() : (this.cycle = (this.cycle + TT * QT) % 1, wT.bodyPose(NT).apply(NT, wT.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(wT, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var HE = Hx(43113),
-      KE = Hx(43541),
-      rE = (Hx(43548), Hx(41986), Hx(43551), Hx(37567)),
-      vE = Hx(39775),
-      BE = Hx(43640);
-    let oE, fE, cE, TE, pE, hE, PE, ZE, jE, YE, SE, dE, GE, uE;
-    const aE = 8.33,
-      RE = document.createElement("canvas");
-    async function tE() {
-      await new Promise((xx => {
+    var Nw = NT(42876),
+      dw = NT(43257),
+      yw = (NT(43267), NT(41753), NT(43270), NT(37431)),
+      rw = NT(39589),
+      xw = NT(43348);
+    let Yw, Gw, ow, Vw, hw, mw, Ww, Bw, Fw, Rw, Sw, Aw, Dw, Mw;
+    const uw = 8.33,
+      fw = document.createElement("canvas");
+    async function kw() {
+      await new Promise((TT => {
         setTimeout((() => {
-          xx()
+          TT()
         }), 100)
       }))
     }
-    RE.classList.add("CharCustomisationPreviewCanvas");
-    const AE = {};
+    fw.classList.add("CharCustomisationPreviewCanvas");
+    const Xw = {};
 
-    function bE(xx, Ex) {
-      if (!TE) return;
-      const Bx = (0, rx.e)();
-      if (Bx.xI(!1), Kx.c.Player.meshApi.updatePlayerCosmetic(Bx.gM, PE, xx, Ex, !0), dE.wear(xx, Ex), "cape" === xx)
-        if (Ex === vx.f) pE.JQ(!1);
+    function Uw(TT, wT) {
+      if (!Vw) return;
+      const xT = (0, yT.e)();
+      if (xT.gJ(!1), dT.d.Player.meshApi.updatePlayerCosmetic(xT.wZ, Ww, TT, wT, !0), Aw.wear(TT, wT), "cape" === TT)
+        if (wT === rT.f) hw.PU(!1);
         else {
-          pE.JQ(!0);
-          pE.material.diffuseTexture = new Yx.e(Hx(43649)(`./cape_${Ex}.png`), pE.r_(), {
+          hw.PU(!0);
+          hw.material.diffuseTexture = new RT.b(NT(43352)(`./cape_${wT}.png`), hw.dTT(), {
             invertY: !1,
-            samplingMode: Yx.e.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: RT.b.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== xx ? "pet" === xx ? AE.pet = YE.setPet(Ex) : "aura" === xx ? AE.aura = YE.setAura(Ex) : AE[xx] = jE.update(xx, Ex) : uE.set((0, HE.e)(Ex))
+      "walk" !== TT ? "pet" === TT ? Xw.pet = Rw.setPet(wT) : "aura" === TT ? Xw.aura = Rw.setAura(wT) : Xw[TT] = Fw.update(TT, wT) : Mw.set((0, Nw.e)(wT))
     }
 
-    function QE(xx, Ex) {
-      const [Hx, Kx] = (0, vE.f)(xx, Ex, window.devicePixelRatio);
-      oE.setSize(Math.max(Hx, Math.floor(xx)), Math.max(Kx, Math.floor(Ex)))
+    function lw(TT, wT) {
+      const [NT, dT] = (0, rw.f)(TT, wT, window.devicePixelRatio);
+      Yw.setSize(Math.max(NT, Math.floor(TT)), Math.max(dT, Math.floor(wT)))
     }
-    let nE = 0;
-    class wE {
-      constructor(xx, Ex) {
-        var Hx;
-        this.framing = Ex, this.ready = GE, this.dev = {
-          canvas: () => RE,
-          captureFrame: xx => (0, BE.d)((() => this.closed ? null : RE), (xx => {
-            const Ex = cE.onAfterRenderObservable.addOnce(xx);
+    let bw = 0;
+    class gw {
+      constructor(TT, wT) {
+        var NT;
+        this.framing = wT, this.ready = Dw, this.dev = {
+          canvas: () => fw,
+          captureFrame: TT => (0, xw.c)((() => this.closed ? null : fw), (TT => {
+            const wT = ow.onAfterRenderObservable.addOnce(TT);
             return () => {
-              cE.onAfterRenderObservable.remove(Ex)
+              ow.onAfterRenderObservable.remove(wT)
             }
-          }), xx),
-          isolateHead(xx) {
-            const Ex = hE.getNodeNames(PE);
-            for (let Hx = 0; Hx < Ex.length; Hx++) "HeadMesh" !== Ex[Hx] && "__root__" !== Ex[Hx] && "TorsoNode" !== Ex[Hx] && hE.setNodeEnabled(PE, Hx, !1);
-            if (xx) {
-              const xx = hE.getNamedNode(PE, "HeadMesh");
-              hE.setNodeDisableColorWrite(PE, xx, !0, (xx => {
-                const Ex = new jx.e(`${xx.name}_depthOnly`, xx.r_());
-                return Ex.disableColorWrite = !0, Ex
+          }), TT),
+          isolateHead(TT) {
+            const wT = mw.getNodeNames(Ww);
+            for (let NT = 0; NT < wT.length; NT++) "HeadMesh" !== wT[NT] && "__root__" !== wT[NT] && "TorsoNode" !== wT[NT] && mw.setNodeEnabled(Ww, NT, !1);
+            if (TT) {
+              const TT = mw.getNamedNode(Ww, "HeadMesh");
+              mw.setNodeDisableColorWrite(Ww, TT, !0, (TT => {
+                const wT = new FT.d(`${TT.name}_depthOnly`, TT.dTT());
+                return wT.disableColorWrite = !0, wT
               }))
             }
-            hE.setPosition(PE, 0, -12, 0), SE.set(null), bE("pet", "pet_none"), bE("aura", "aura_none"), bE("walk", "walk_none")
+            mw.setPosition(Ww, 0, -12, 0), Sw.set(null), Uw("pet", "pet_none"), Uw("aura", "aura_none"), Uw("walk", "walk_none")
           },
-          fitOutfit: xx => {
-            dE.setFits(xx && "player" === this.framing)
+          fitOutfit: TT => {
+            Aw.setFits(TT && "player" === this.framing)
           },
           isolatePet() {
-            const xx = hE.getNodeNames(PE).length;
-            for (let Ex = 0; Ex < xx; Ex++) hE.setNodeEnabled(PE, Ex, !1);
-            pE.JQ(!1), bE("aura", "aura_none"), SE.set(null), YE.isolatePet()
+            const TT = mw.getNodeNames(Ww).length;
+            for (let wT = 0; wT < TT; wT++) mw.setNodeEnabled(Ww, wT, !1);
+            hw.PU(!1), Uw("aura", "aura_none"), Sw.set(null), Rw.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (Hx = SE) || void 0 === Hx || Hx.set(null);
-        const Kx = xx.getBoundingClientRect();
-        QE(Kx.width, Kx.height), nE++, oE.stopRenderLoop(), oE.runRenderLoop((() => {
-          var xx, Ex, Hx, Kx, rx;
-          const vx = oE.getDeltaTime();
-          null === (xx = uE) || void 0 === xx || xx.write(vx), null === (Ex = ZE) || void 0 === Ex || Ex.render(vx);
-          const Bx = performance.now() / 1e3;
-          null === (Hx = jE) || void 0 === Hx || Hx.writePoses(Bx), null === (Kx = YE) || void 0 === Kx || Kx.writePose(Bx), null === (rx = SE) || void 0 === rx || rx.update(fE, dE.rise), cE.render()
+        }, this.closed = !1, this.resetCamera(), null === (NT = Sw) || void 0 === NT || NT.set(null);
+        const dT = TT.getBoundingClientRect();
+        lw(dT.width, dT.height), bw++, Yw.stopRenderLoop(), Yw.runRenderLoop((() => {
+          var TT, wT, NT, dT, yT;
+          const rT = Yw.getDeltaTime();
+          null === (TT = Mw) || void 0 === TT || TT.write(rT), null === (wT = Bw) || void 0 === wT || wT.render(rT);
+          const xT = performance.now() / 1e3;
+          null === (NT = Fw) || void 0 === NT || NT.writePoses(xT), null === (dT = Rw) || void 0 === dT || dT.writePose(xT), null === (yT = Sw) || void 0 === yT || yT.update(Gw, Aw.rise), ow.render()
         }))
       }
       isReady() {
-        return !!TE
+        return !!Vw
       }
-      setCosmetic(xx, Ex) {
-        bE(xx, Ex)
+      setCosmetic(TT, wT) {
+        Uw(TT, wT)
       }
-      setArmour(xx) {}
-      setParked(xx) {}
-      setStill(xx) {}
-      setNametag(xx) {
-        var Ex;
-        null === (Ex = SE) || void 0 === Ex || Ex.set(xx)
+      setArmour(TT) {}
+      setParked(TT) {}
+      setStill(TT) {}
+      setNametag(TT) {
+        var wT;
+        null === (wT = Sw) || void 0 === wT || wT.set(TT)
       }
-      playEmote(xx) {
-        if (!ZE) return;
-        if (!xx) return void ZE.stopAnimation(fx.e.Emote);
-        const Ex = (0, Bx.f)((0, ox.i)(xx).animation);
-        ZE.startAnimation(Ex, fx.e.Emote, 0, ox.d)
+      playEmote(TT) {
+        if (!Bw) return;
+        if (!TT) return void Bw.stopAnimation(GT.i.Emote);
+        const wT = (0, xT.e)((0, YT.j)(TT).animation);
+        Bw.startAnimation(wT, GT.i.Emote, 0, YT.d)
       }
-      async untilDrawn(xx) {
-        if (await tE(), "cape" === xx && pE) {
-          const xx = pE.material,
-            Ex = null === xx || void 0 === xx ? void 0 : xx.diffuseTexture;
-          Ex && !Ex.isReady() && (await new Promise((xx => {
-            Ex.onLoadObservable.addOnce((() => {
-              xx()
+      async untilDrawn(TT) {
+        if (await kw(), "cape" === TT && hw) {
+          const TT = hw.material,
+            wT = null === TT || void 0 === TT ? void 0 : TT.diffuseTexture;
+          wT && !wT.isReady() && (await new Promise((TT => {
+            wT.onLoadObservable.addOnce((() => {
+              TT()
             }))
-          })), await tE())
+          })), await kw())
         }
-        AE[xx] && (await AE[xx], await tE()), await cE.whenReadyAsync(), await new Promise((xx => {
-          cE.onAfterRenderObservable.addOnce((() => {
-            xx()
+        Xw[TT] && (await Xw[TT], await kw()), await ow.whenReadyAsync(), await new Promise((TT => {
+          ow.onAfterRenderObservable.addOnce((() => {
+            TT()
           }))
         }))
       }
-      setOrbit(xx) {
-        DE(xx)
+      setOrbit(TT) {
+        ew(TT)
       }
       resetCamera() {
-        fE.inertialAlphaOffset = 0, fE.inertialBetaOffset = 0, fE.inertialRadiusOffset = 0, dE.setFits("player" === this.framing), DE(rE.c[this.framing])
+        Gw.inertialAlphaOffset = 0, Gw.inertialBetaOffset = 0, Gw.inertialRadiusOffset = 0, Aw.setFits("player" === this.framing), ew(yw.c[this.framing])
       }
-      resize(xx, Ex) {
-        QE(xx, Ex)
+      resize(TT, wT) {
+        lw(TT, wT)
       }
       close() {
-        var xx;
-        this.closed || (this.closed = !0, nE--, 0 === nE && (oE.stopRenderLoop(), null === (xx = SE) || void 0 === xx || xx.set(null)))
+        var TT;
+        this.closed || (this.closed = !0, bw--, 0 === bw && (Yw.stopRenderLoop(), null === (TT = Sw) || void 0 === TT || TT.set(null)))
       }
     }
 
-    function DE(xx) {
+    function ew(TT) {
       let {
-        yaw: Ex,
-        pitch: Hx,
-        radius: Kx,
-        target: rx
-      } = xx;
-      dE.orbit((() => {
-        fE.alpha = Ex, fE.beta = Hx, Kx && (fE.radius = Kx), rx && fE.target.set(rx[0], rx[1], rx[2])
+        yaw: wT,
+        pitch: NT,
+        radius: dT,
+        target: yT
+      } = TT;
+      Aw.orbit((() => {
+        Gw.alpha = wT, Gw.beta = NT, dT && (Gw.radius = dT), yT && Gw.target.set(yT[0], yT[1], yT[2])
       }))
     }
 
-    function FE(xx, Ex) {
-      return xx.appendChild(RE), oE || function() {
-        oE = new cx.d(RE, !0, {
+    function Lw(TT, wT) {
+      return TT.appendChild(fw), Yw || function() {
+        Yw = new oT.d(fw, !0, {
           preserveDrawingBuffer: !0
         });
-        const xx = (0, rx.e)();
-        oE.uC = xx.Op.engine.uC, cE = new Tx.c(oE), cE.clearColor = new Zx.h(0, 0, 0, 0), cE.ambientColor = new Zx.e(1, 1, 1), fE = new px.e("sh", 0, 0, 1, hx.l.Zero(), cE), fE.attachControl(RE, !0), fE.panningSensibility = 0, dE = new zx(fE, aE, rE.c.player.pitch), GE = (0, Kx.l)("Player", cE, !0).then((Ex => {
-          TE = Ex.meshApi, pE = Ex.capeMesh, hE = xx.Op.YC, PE = (0, Kx.f)("Player", aE, !0, !0), hE.setPosition(PE, 0, -aE, 0);
-          const Hx = hE.getNamedNode(PE, "BodyMesh");
-          hE.attachTransformNode(pE, PE, Hx), hE.set(PE, "aOpacity", 1), hE.P_(PE, "aOpacity", 1), jE = new dx.d(cE, hE, PE), YE = new Xx(cE, aE), SE = new Lx(cE, aE), ZE = new Sx.b, ZE.Oh = xx, ZE.thinInstMgr = hE, ZE.ZC = PE, ZE.nC = hE.HJ(PE, 0), ZE.modelLifeformType = "Player", ZE.nodeNameAliases = (0, KE.d)("Player").nodeNameAliases, uE = new EE(ZE, jE);
-          const rx = pE.v_().boundingBox;
-          pE.position.y = ((24 - rx.maximum.y + rx.minimum.y) / 2 - 1 / 32) / aE, pE.position.z = -1 / aE, pE.rotationQuaternion = null;
-          const vx = Math.PI / 18,
-            Bx = rx.maximum.y / aE;
-          pE.rotation.x = vx;
-          const ox = Math.cos(vx),
-            fx = Math.sin(vx);
-          pE.position.y += Bx * (1 - ox) + 0 * fx, pE.position.z -= Bx * fx + 0 * (1 - ox);
-          const cx = new jx.e("capeMaterial", pE.r_());
-          pE.material = cx;
-          const Tx = new Zx.e(1, 1, 1);
-          cx.diffuseColor = new Zx.e, cx.specularColor = new Zx.e, cx.emissiveColor = new Zx.e, cx.ambientColor = new Zx.e, Tx.scaleToRef(.43, cx.diffuseColor), Tx.scaleToRef(1.75, cx.ambientColor), cx.freeze();
-          const px = new Px.b("light", new hx.l(-.1, 1, -.3), cE);
-          px.diffuse = new Zx.e(1, 1, 1), px.specular = new Zx.e(1, 1, 1), px.groundColor = new Zx.e(.5, .5, .5)
+        const TT = (0, yT.e)();
+        Yw.J9 = TT.Hh.engine.J9, ow = new VT.b(Yw), ow.clearColor = new BT.h(0, 0, 0, 0), ow.ambientColor = new BT.e(1, 1, 1), Gw = new hT.d("xW", 0, 0, 1, mT.m.Zero(), ow), Gw.attachControl(fw, !0), Gw.panningSensibility = 0, Aw = new IT(Gw, uw, yw.c.player.pitch), Dw = (0, dT.q)("Player", ow, !0).then((wT => {
+          Vw = wT.meshApi, hw = wT.capeMesh, mw = TT.Hh.K9, Ww = (0, dT.h)("Player", uw, !0, !0), mw.setPosition(Ww, 0, -uw, 0);
+          const NT = mw.getNamedNode(Ww, "BodyMesh");
+          mw.attachTransformNode(hw, Ww, NT), mw.set(Ww, "aOpacity", 1), mw.mTT(Ww, "aOpacity", 1), Fw = new AT.b(ow, mw, Ww), Rw = new ET(ow, uw), Sw = new JT(ow, uw), Bw = new ST.b, Bw.Hm = TT, Bw.thinInstMgr = mw, Bw.G9 = Ww, Bw.B3 = mw.YH(Ww, 0), Bw.modelLifeformType = "Player", Bw.nodeNameAliases = (0, dw.d)("Player").nodeNameAliases, Mw = new ww(Bw, Fw);
+          const yT = hw.yTT().boundingBox;
+          hw.position.y = ((24 - yT.maximum.y + yT.minimum.y) / 2 - 1 / 32) / uw, hw.position.z = -1 / uw, hw.rotationQuaternion = null;
+          const rT = Math.PI / 18,
+            xT = yT.maximum.y / uw;
+          hw.rotation.x = rT;
+          const YT = Math.cos(rT),
+            GT = Math.sin(rT);
+          hw.position.y += xT * (1 - YT) + 0 * GT, hw.position.z -= xT * GT + 0 * (1 - YT);
+          const oT = new FT.d("capeMaterial", hw.dTT());
+          hw.material = oT;
+          const VT = new BT.e(1, 1, 1);
+          oT.diffuseColor = new BT.e, oT.specularColor = new BT.e, oT.emissiveColor = new BT.e, oT.ambientColor = new BT.e, VT.scaleToRef(.43, oT.diffuseColor), VT.scaleToRef(1.75, oT.ambientColor), oT.freeze();
+          const hT = new WT.c("light", new mT.m(-.1, 1, -.3), ow);
+          hT.diffuse = new BT.e(1, 1, 1), hT.specular = new BT.e(1, 1, 1), hT.groundColor = new BT.e(.5, .5, .5)
         }))
-      }(), new wE(xx, Ex)
+      }(), new gw(TT, wT)
     }
   },
-  39819: (xx, Ex, Hx) => {
-    function Kx(xx, Ex, Hx) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(xx, Ex).getContext("2d", Hx);
-      const Kx = document.createElement("canvas");
-      return Kx.width = xx, Kx.height = Ex, Kx.getContext("2d", Hx)
+  39625: (TT, wT, NT) => {
+    function dT(TT, wT, NT) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(TT, wT).getContext("2d", NT);
+      const dT = document.createElement("canvas");
+      return dT.width = TT, dT.height = wT, dT.getContext("2d", NT)
     }
 
-    function rx(xx, Ex) {
-      return xx.getContext("2d", Ex)
+    function yT(TT, wT) {
+      return TT.getContext("2d", wT)
     }
-    Hx.d(Ex, {
-      d: () => rx,
-      h: () => Kx
+    NT.d(wT, {
+      b: () => yT,
+      c: () => dT
     })
   },
-  43640: (xx, Ex, Hx) => {
-    function Kx(xx, Ex, Hx) {
-      return new Promise((Kx => {
-        const rx = setTimeout((() => {
-            vx(), Kx(null)
-          }), Hx),
-          vx = Ex((() => {
-            clearTimeout(rx);
-            const Ex = xx();
-            Kx(null === Ex ? null : function(xx) {
-              if (0 === xx.width || 0 === xx.height) return null;
-              const Ex = document.createElement("canvas");
-              Ex.width = xx.width, Ex.height = xx.height;
-              const Hx = Ex.getContext("2d");
-              return Hx ? (Hx.drawImage(xx, 0, 0), Ex) : null
-            }(Ex))
+  43348: (TT, wT, NT) => {
+    function dT(TT, wT, NT) {
+      return new Promise((dT => {
+        const yT = setTimeout((() => {
+            rT(), dT(null)
+          }), NT),
+          rT = wT((() => {
+            clearTimeout(yT);
+            const wT = TT();
+            dT(null === wT ? null : function(TT) {
+              if (0 === TT.width || 0 === TT.height) return null;
+              const wT = document.createElement("canvas");
+              wT.width = TT.width, wT.height = TT.height;
+              const NT = wT.getContext("2d");
+              return NT ? (NT.drawImage(TT, 0, 0), wT) : null
+            }(wT))
           }))
       }))
     }
-    Hx.d(Ex, {
-      d: () => Kx
+    NT.d(wT, {
+      c: () => dT
     })
   },
-  39775: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Kx,
-      f: () => vx
+  39589: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => dT,
+      f: () => rT
     });
-    const Kx = 4e5,
-      rx = 2;
+    const dT = 4e5,
+      yT = 2;
 
-    function vx(xx, Ex, Hx) {
-      let [vx, Bx] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [xx, Ex], ox = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Kx, fx = Math.min(Number.isFinite(Hx) && Hx > 0 ? Hx : 1, rx);
-      const cx = Math.max(0, vx, xx) * Math.max(0, Bx, Ex) * fx * fx;
-      return cx > ox && (fx *= Math.sqrt(ox / cx)), [Math.max(1, Math.floor(Math.max(0, xx) * fx)), Math.max(1, Math.floor(Math.max(0, Ex) * fx))]
+    function rT(TT, wT, NT) {
+      let [rT, xT] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [TT, wT], YT = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : dT, GT = Math.min(Number.isFinite(NT) && NT > 0 ? NT : 1, yT);
+      const oT = Math.max(0, rT, TT) * Math.max(0, xT, wT) * GT * GT;
+      return oT > YT && (GT *= Math.sqrt(YT / oT)), [Math.max(1, Math.floor(Math.max(0, TT) * GT)), Math.max(1, Math.floor(Math.max(0, wT) * GT))]
     }
-  },
-  39904: (xx, Ex, Hx) => {
-    function Kx() {
-      return Hx(39909)
-    }
-
-    function rx() {
-      return Hx(39915)
-    }
-
-    function vx(xx) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(xx)
-    }
-    Hx.d(Ex, {
-      c: () => vx,
-      e: () => Kx,
-      g: () => rx
-    })
-  },
-  39909: (xx, Ex, Hx) => {
-    xx.exports = Hx.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
-  },
-  39915: (xx, Ex, Hx) => {
-    xx.exports = Hx.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

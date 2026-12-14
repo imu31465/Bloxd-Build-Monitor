@@ -1,566 +1,566 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  42175: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => ox,
-      g: () => fx
+  41956: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => YT,
+      f: () => GT
     });
-    var Kx = Hx(39748),
-      rx = Hx(42180),
-      vx = Hx(5467),
-      Bx = Hx(2891);
+    var dT = NT(39557),
+      yT = NT(41959),
+      rT = NT(5568),
+      xT = NT(2961);
 
-    function ox() {
-      (0, Bx.g)() && (0, Kx.m)()
+    function YT() {
+      (0, xT.i)() && (0, dT.k)()
     }
 
-    function fx() {
-      (0, vx.h)() && (0, rx.o)()
+    function GT() {
+      (0, rT.e)() && (0, yT.j)()
     }
   },
-  42198: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => cx,
-      f: () => Tx
+  41978: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => oT,
+      h: () => VT
     });
-    var Kx = Hx(42206),
-      rx = Hx(42154),
-      vx = Hx(6315),
-      Bx = Hx(971),
-      ox = Hx(39996),
-      fx = Hx(42175);
-    async function cx(xx, Ex) {
-      return await Promise.all([(0, vx.i)(void 0, !0), (0, Bx.k)()]), (0, fx.c)(), (0, fx.g)(), (0, Kx.p)(xx, rx.e, {
-        ...Ex,
-        memoryMaximumBytes: (0, ox.o)()
+    var dT = NT(41983),
+      yT = NT(41935),
+      rT = NT(6377),
+      xT = NT(991),
+      YT = NT(39792),
+      GT = NT(41956);
+    async function oT(TT, wT) {
+      return await Promise.all([(0, rT.f)(void 0, !0), (0, xT.f)()]), (0, GT.b)(), (0, GT.f)(), (0, dT.r)(TT, yT.e, {
+        ...wT,
+        memoryMaximumBytes: (0, YT.q)()
       })
     }
-    async function Tx() {
-      return await (0, vx.i)(void 0, !0), (0, Kx.u)((0, ox.o)())
+    async function VT() {
+      return await (0, rT.f)(void 0, !0), (0, dT.y)((0, YT.q)())
     }
   },
-  42170: (xx, Ex, Hx) => {
-    xx.exports = Hx.p + "static/media/bloxd_wasm_models_bg.0744a248450e9c1fc216.wasm"
+  41949: (TT, wT, NT) => {
+    TT.exports = NT.p + "static/media/bloxd_wasm_models_bg.60e89b2110d829673a1b.wasm"
   },
-  42163: (xx, Ex, Hx) => {
-    xx.exports = Hx.p + "static/media/bloxd_wasm_workers_bg.2f873bbccecc9bc5f93d.wasm"
+  41943: (TT, wT, NT) => {
+    TT.exports = NT.p + "static/media/bloxd_wasm_workers_bg.35466195e7645fcd989d.wasm"
   },
-  42206: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Sx,
-      e: () => ax,
-      g: () => bx,
-      h: () => jx,
-      l: () => tx,
-      p: () => Yx,
-      q: () => dx,
-      u: () => ux
+  41983: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => ST,
+      f: () => uT,
+      j: () => UT,
+      m: () => FT,
+      o: () => kT,
+      r: () => RT,
+      v: () => AT,
+      y: () => MT
     });
-    var Kx = Hx(3139),
-      rx = Hx(3152),
-      vx = Hx(39748),
-      Bx = Hx(9044),
-      ox = Hx(6999),
-      fx = Hx(42180);
-    let cx = null,
-      Tx = !1;
-    const px = new Map,
-      hx = new Map;
-    let Px = null;
+    var dT = NT(3207),
+      yT = NT(3226),
+      rT = NT(39557),
+      xT = NT(9040),
+      YT = NT(7086),
+      GT = NT(41959);
+    let oT = null,
+      VT = !1;
+    const hT = new Map,
+      mT = new Map;
+    let WT = null;
 
-    function Zx(xx) {
-      const Ex = Ex => xx.filter((xx => px.get(xx)?.state === Ex)).length,
-        Hx = Ex("compiled");
-      return Hx > 0 && Hx === xx.length ? "compiled" : Hx + Ex("compiling") > 0 ? "compiling" : "none"
+    function BT(TT) {
+      const wT = wT => TT.filter((TT => hT.get(TT)?.state === wT)).length,
+        NT = wT("compiled");
+      return NT > 0 && NT === TT.length ? "compiled" : NT + wT("compiling") > 0 ? "compiling" : "none"
     }
 
-    function jx() {
-      return Px ?? Zx([...px.keys()])
+    function FT() {
+      return WT ?? BT([...hT.keys()])
     }
 
-    function Yx(xx, Ex, Hx) {
-      if (null === cx) cx = Rx(xx, Ex, Hx?.memoryMaximumBytes);
-      else if (function(xx, Ex, Hx) {
-          Ex !== xx.build ? console.warn(`Bloxd wasm: ${Ex.name} was asked for after ${xx.build.name} started loading, which this thread keeps`) : Hx.name !== xx.workers.name && console.warn(`Bloxd wasm: ${Hx.name} was asked for workers after ${xx.workers.name}, which this thread keeps`)
-        }(cx, xx, Ex), cx.recycled && null !== cx.Ap.compiled) return cx = Gx(cx.build, cx.workers, cx.Ap.compiled, Hx?.memoryMaximumBytes ?? cx.memoryMaximumBytes), cx.loaded;
-      return Hx?.reloadFailedDownload && !Tx && (0, Kx.gb)() && (Tx = !0, cx = Rx(cx.build, cx.workers, cx.memoryMaximumBytes)), cx.loaded
+    function RT(TT, wT, NT) {
+      if (null === oT) oT = fT(TT, wT, NT?.memoryMaximumBytes);
+      else if (function(TT, wT, NT) {
+          wT !== TT.build ? console.warn(`Bloxd wasm: ${wT.name} was asked for after ${TT.build.name} started loading, which this thread keeps`) : NT.name !== TT.workers.name && console.warn(`Bloxd wasm: ${NT.name} was asked for workers after ${TT.workers.name}, which this thread keeps`)
+        }(oT, TT, wT), oT.recycled && null !== oT.gh.compiled) return oT = DT(oT.build, oT.workers, oT.gh.compiled, NT?.memoryMaximumBytes ?? oT.memoryMaximumBytes), oT.loaded;
+      return NT?.reloadFailedDownload && !VT && (0, dT.$)() && (VT = !0, oT = fT(oT.build, oT.workers, oT.memoryMaximumBytes)), oT.loaded
     }
 
-    function Sx() {
-      return null !== cx && !cx.recycled && null !== cx.Ap.compiled && "ready" === (0, Kx.A)() && (0, Kx.m)() === cx.build && "function" === typeof cx.build.bindings.gh
+    function ST() {
+      return null !== oT && !oT.recycled && null !== oT.gh.compiled && "ready" === (0, dT.x)() && (0, dT.l)() === oT.build && "function" === typeof oT.build.bindings.sm
     }
 
-    function dx() {
-      return !(null === cx || !Sx()) && (cx.build.bindings.gh(), (0, Kx.hb)(), hx.clear(), cx = {
-        ...cx,
-        loaded: (0, rx.g)((xx => {
-          xx(!1)
+    function AT() {
+      return !(null === oT || !ST()) && (oT.build.bindings.sm(), (0, dT.ab)(), mT.clear(), oT = {
+        ...oT,
+        loaded: (0, yT.f)((TT => {
+          TT(!1)
         })),
         recycled: !0
       }, !0)
     }
 
-    function Gx(xx, Ex, Hx, rx) {
-      const vx = (0, Kx.K)((() => ((0, ox.o)(), hx.clear(), hx.set(xx.name, {
-        path: "Ap",
+    function DT(TT, wT, NT, yT) {
+      const rT = (0, dT.G)((() => ((0, YT.t)(), mT.clear(), mT.set(TT.name, {
+        path: "gh",
         ms: 0
-      }), hx.set(Ex.name, {
-        path: "Ap",
+      }), mT.set(wT.name, {
+        path: "gh",
         ms: 0
-      }), Promise.resolve(Hx))), xx, rx);
+      }), Promise.resolve(NT))), TT, yT);
       return {
-        build: xx,
-        workers: Ex,
-        memoryMaximumBytes: rx,
-        loaded: vx,
-        Ap: {
-          compiled: Hx
+        build: TT,
+        workers: wT,
+        memoryMaximumBytes: yT,
+        loaded: rT,
+        gh: {
+          compiled: NT
         },
         recycled: !1
       }
     }
 
-    function ux(xx) {
-      if (null === cx) return (0, rx.g)((xx => {
-        xx(!1)
+    function MT(TT) {
+      if (null === oT) return (0, yT.f)((TT => {
+        TT(!1)
       }));
-      if (!cx.recycled && (0, Kx.db)()) {
+      if (!oT.recycled && (0, dT.Z)()) {
         const {
-          build: Ex,
-          workers: Hx,
-          Ap: Kx
-        } = cx, rx = xx ?? cx.memoryMaximumBytes;
-        cx = null === Kx.compiled ? Rx(Ex, Hx, rx) : Gx(Ex, Hx, Kx.compiled, rx)
+          build: wT,
+          workers: NT,
+          gh: dT
+        } = oT, yT = TT ?? oT.memoryMaximumBytes;
+        oT = null === dT.compiled ? fT(wT, NT, yT) : DT(wT, NT, dT.compiled, yT)
       }
-      return cx.loaded
+      return oT.loaded
     }
 
-    function ax(xx, Ex) {
-      if (null !== cx) return (0, rx.e)([]);
-      const Hx = xx.filter((xx => !px.has(xx.name))).map((xx => {
-        const Hx = new AbortController,
-          Kx = () => {
-            ox.downloaded = !1, null !== cx && Hx.abort()
+    function uT(TT, wT) {
+      if (null !== oT) return (0, yT.e)([]);
+      const NT = TT.filter((TT => !hT.has(TT.name))).map((TT => {
+        const NT = new AbortController,
+          dT = () => {
+            YT.downloaded = !1, null !== oT && NT.abort()
           },
-          ox = {
-            compiled: (0, vx.d)((() => (0, fx.e)(xx, (0, Bx.b)(xx.name, "ahead"), {
-              priority: Ex,
-              SK: Hx.signal,
+          YT = {
+            compiled: (0, rT.d)((() => (0, GT.e)(TT, (0, xT.b)(TT.name, "ahead"), {
+              priority: wT,
+              Vd: NT.signal,
               onDownloaded: () => {
-                ox.downloaded = !0
+                YT.downloaded = !0
               },
-              onRefetch: Kx,
+              onRefetch: dT,
               retries: {
-                onRetry: Kx
+                onRetry: dT
               }
             }))),
-            cancel: Hx,
+            cancel: NT,
             downloaded: !1,
             state: "compiling"
           };
-        return px.set(xx.name, ox), (0, rx.g)((Ex => {
-          (0, rx.p)(ox.compiled, (() => {
-            ox.downloaded = !0, ox.state = "compiled", Ex()
-          }), (Kx => {
-            ox.state = "failed", Hx.signal.aborted || console.warn(`Bloxd wasm: ${xx.name}'s compile ahead of the load failed: the load compiles it afresh`, Kx), Ex()
+        return hT.set(TT.name, YT), (0, yT.f)((wT => {
+          (0, yT.n)(YT.compiled, (() => {
+            YT.downloaded = !0, YT.state = "compiled", wT()
+          }), (dT => {
+            YT.state = "failed", NT.signal.aborted || console.warn(`Bloxd wasm: ${TT.name}'s compile ahead of the load failed: the load compiles it afresh`, dT), wT()
           }))
         }))
       }));
-      return (0, rx.e)(Hx)
+      return (0, yT.e)(NT)
     }
 
-    function Rx(xx, Ex, Hx) {
-      Px ??= Zx(Ex.name === xx.name ? [xx.name] : [xx.name, Ex.name]);
-      const vx = {
+    function fT(TT, wT, NT) {
+      WT ??= BT(wT.name === TT.name ? [TT.name] : [TT.name, wT.name]);
+      const rT = {
           compiled: null
         },
-        Bx = (0, Kx.K)((async () => {
-          (0, ox.o)(), hx.clear();
-          const Hx = Ax(xx),
-            Kx = Ex.name === xx.name ? Hx : Ax(Ex);
+        xT = (0, dT.G)((async () => {
+          (0, YT.t)(), mT.clear();
+          const NT = XT(TT),
+            dT = wT.name === TT.name ? NT : XT(wT);
           for (const {
-              cancel: xx
+              cancel: TT
             }
-            of px.values()) xx.abort();
-          px.clear(), await (0, rx.e)([Hx, Kx]);
-          const Bx = await Hx,
-            fx = await Kx;
-          return (0, ox.o)(), vx.compiled = {
-            module: Bx,
-            workerModule: fx
-          }, vx.compiled
-        }), xx, Hx);
+            of hT.values()) TT.abort();
+          hT.clear(), await (0, yT.e)([NT, dT]);
+          const xT = await NT,
+            GT = await dT;
+          return (0, YT.t)(), rT.compiled = {
+            module: xT,
+            workerModule: GT
+          }, rT.compiled
+        }), TT, NT);
       return {
-        build: xx,
-        workers: Ex,
-        memoryMaximumBytes: Hx,
-        loaded: Bx,
-        Ap: vx,
+        build: TT,
+        workers: wT,
+        memoryMaximumBytes: NT,
+        loaded: xT,
+        gh: rT,
         recycled: !1
       }
     }
 
-    function tx(xx) {
-      return hx.get(xx)
+    function kT(TT) {
+      return mT.get(TT)
     }
 
-    function Ax(xx) {
-      let Ex = performance.now();
-      const Hx = px.get(xx.name);
-      px.delete(xx.name);
-      const Kx = !0 === Hx?.downloaded ? Hx : void 0;
-      return void 0 !== Hx && void 0 === Kx && Hx.cancel.abort(), (0, rx.g)(((Hx, Bx) => {
-        const ox = (Kx, rx) => {
-            hx.set(xx.name, {
-              path: rx,
-              ms: performance.now() - Ex
-            }), Hx(Kx)
+    function XT(TT) {
+      let wT = performance.now();
+      const NT = hT.get(TT.name);
+      hT.delete(TT.name);
+      const dT = !0 === NT?.downloaded ? NT : void 0;
+      return void 0 !== NT && void 0 === dT && NT.cancel.abort(), (0, yT.f)(((NT, xT) => {
+        const YT = (dT, yT) => {
+            mT.set(TT.name, {
+              path: yT,
+              ms: performance.now() - wT
+            }), NT(dT)
           },
-          fx = () => {
-            (0, rx.p)(Qx(xx, "load", {}, (() => {
-              (0, vx.k)() && (Ex = performance.now())
-            })), (xx => {
+          GT = () => {
+            (0, yT.n)(lT(TT, "load", {}, (() => {
+              (0, rT.i)() && (wT = performance.now())
+            })), (TT => {
               let {
-                module: Ex,
-                path: Hx
-              } = xx;
-              ox(Ex, Hx)
-            }), Bx)
+                module: wT,
+                path: NT
+              } = TT;
+              YT(wT, NT)
+            }), xT)
           };
-        void 0 === Kx ? fx() : (0, rx.p)(Kx.compiled, (xx => {
-          ox(xx, "ahead")
-        }), fx)
+        void 0 === dT ? GT() : (0, yT.n)(dT.compiled, (TT => {
+          YT(TT, "ahead")
+        }), GT)
       }))
     }
-    async function bx(xx, Ex) {
+    async function UT(TT, wT) {
       const {
-        module: Hx
-      } = await Qx(xx, "optional", {
-        retries: Ex
+        module: NT
+      } = await lT(TT, "optional", {
+        retries: wT
       });
-      return Hx
+      return NT
     }
-    async function Qx(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Kx = arguments.length > 3 ? arguments[3] : void 0;
-      const rx = () => (Kx?.(), (0, fx.i)(xx, (0, Bx.b)(xx.name, Ex), Hx));
-      return await ("optional" === Ex ? (0, vx.g)(rx) : (0, vx.d)(rx))
+    async function lT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        dT = arguments.length > 3 ? arguments[3] : void 0;
+      const yT = () => (dT?.(), (0, GT.f)(TT, (0, xT.b)(TT.name, wT), NT));
+      return await ("optional" === wT ? (0, rT.g)(yT) : (0, rT.d)(yT))
     }
   },
-  42154: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx,
-      e: () => Kx
+  41935: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => yT,
+      e: () => dT
     });
-    const Kx = {
+    const dT = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new Hx.U(Hx(42163))
+        return new NT.U(NT(41943))
       }
     };
-    const rx = {
+    const yT = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new Hx.U(Hx(42170))
+        return new NT.U(NT(41949))
       }
     }
   },
-  39748: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => fx,
-      g: () => cx,
-      k: () => Tx,
-      m: () => vx
+  39557: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => GT,
+      g: () => oT,
+      i: () => VT,
+      k: () => rT
     });
-    var Kx = Hx(3152);
-    let rx = null;
+    var dT = NT(3226);
+    let yT = null;
 
-    function vx() {
-      if (null === rx) {
-        const xx = (0, Kx.g)((xx => {
-          xx()
+    function rT() {
+      if (null === yT) {
+        const TT = (0, dT.f)((TT => {
+          TT()
         }));
-        rx = {
-          core: xx,
-          optional: xx
+        yT = {
+          core: TT,
+          optional: TT
         }
       }
     }
 
-    function Bx(xx) {
-      return (0, Kx.g)((Ex => {
-        const Hx = () => {
-          Ex()
+    function xT(TT) {
+      return (0, dT.f)((wT => {
+        const NT = () => {
+          wT()
         };
-        (0, Kx.p)(xx, Hx, Hx)
+        (0, dT.n)(TT, NT, NT)
       }))
     }
 
-    function ox(xx, Ex) {
-      return (0, Kx.g)(((Hx, rx) => {
-        const vx = () => {
-          let xx;
+    function YT(TT, wT) {
+      return (0, dT.f)(((NT, yT) => {
+        const rT = () => {
+          let TT;
           try {
-            xx = Ex()
-          } catch (vx) {
-            return void rx(vx)
-          }(0, Kx.p)(xx, Hx, rx)
+            TT = wT()
+          } catch (rT) {
+            return void yT(rT)
+          }(0, dT.n)(TT, NT, yT)
         };
-        (0, Kx.p)(xx, vx, vx)
+        (0, dT.n)(TT, rT, rT)
       }))
     }
 
-    function fx(xx) {
-      if (null === rx) return xx();
-      const Ex = ox(rx.core, xx);
-      return rx.core = Bx(Ex), Ex
+    function GT(TT) {
+      if (null === yT) return TT();
+      const wT = YT(yT.core, TT);
+      return yT.core = xT(wT), wT
     }
 
-    function cx(xx) {
-      if (null === rx) return xx();
-      const Ex = rx.optional,
-        Hx = ox((0, Kx.g)((xx => {
-          const Hx = () => {
-              xx()
+    function oT(TT) {
+      if (null === yT) return TT();
+      const wT = yT.optional,
+        NT = YT((0, dT.f)((TT => {
+          const NT = () => {
+              TT()
             },
-            vx = () => {
-              (0, Kx.p)((0, Kx.g)((xx => {
-                const Ex = () => {
-                  const Hx = rx?.core;
-                  if (void 0 === Hx) return void xx();
-                  const vx = () => {
-                    rx?.core === Hx ? xx() : Ex()
+            rT = () => {
+              (0, dT.n)((0, dT.f)((TT => {
+                const wT = () => {
+                  const NT = yT?.core;
+                  if (void 0 === NT) return void TT();
+                  const rT = () => {
+                    yT?.core === NT ? TT() : wT()
                   };
-                  (0, Kx.p)(Hx, vx, vx)
+                  (0, dT.n)(NT, rT, rT)
                 };
-                Ex()
-              })), Hx, Hx)
+                wT()
+              })), NT, NT)
             };
-          (0, Kx.p)(Ex, vx, vx)
-        })), xx);
-      return rx.optional = Bx(Hx), Hx
+          (0, dT.n)(wT, rT, rT)
+        })), TT);
+      return yT.optional = xT(NT), NT
     }
 
-    function Tx() {
-      return null !== rx
+    function VT() {
+      return null !== yT
     }
   },
-  9044: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
+  9040: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => xT
     });
-    var Kx = Hx(3148);
-    const rx = {
-      bloxd_wasm: () => "d5510041a48281a46df011292188a65a9b590e28e63f87de7b6b6f96e9565500",
-      bloxd_wasm_client: () => "fac9f9890e3419944485994f0821fb87d764c70334d2a936d92ab5afd0ef0210",
-      bloxd_wasm_workers: () => "9671855d883b8b50171732c7639f1cdb51bde92abbc67f920dd79f5f55f0fa4f",
-      bloxd_wasm_models: () => "459a0e622d21277cae11c2eeb0c78b2e6281842adb1f47966ba12b22bba472d9",
-      bloxd_wasm_webgpu: () => "361e8edd310721edeefebcdb6a42de88bd74c53745af66eb38a93e4874b16a9f",
-      bloxd_wasm_webgl: () => "11a6b556e93ae57e204068f47f28edc6fea5efc73bc013698d63610334aade11",
-      bloxd_wasm_webgl1: () => "5b1c71d2395485582ffa8ee9fbbd0194a5b97e09e1ff64623d0f404db1dc9916",
-      bloxd_wasm_replay: () => "83f9905c9f19e878599908fe5dc21545ec1bd26e22957df1f80a21e5d3c0a431",
-      bloxd_wasm_recorder: () => "d64e5a78f9b2c81b57ada475d3e7c9b7ebbafc9e7031265b7ec0504e1f37ebfe",
-      bloxd_wasm_anim: () => "cdc5cd89112831feb345af2ac1036772afda83fef0c2a512a84a7f466bd4942e",
-      bloxd_wasm_textures: () => "ca6b12ba1b3f1edeba9623081bad8bf127e934187b14c1df5092e84ff6d7ae60",
-      bloxd_wasm_shader_pack: () => "5d13031b094f4cbfdb801b28c69db37565d439a5787b23fb871668197095f040"
+    var dT = NT(3213);
+    const yT = {
+      bloxd_wasm: () => "e1e324b0046174d92ac81eadc3f7fa21084e8f605feb846766350a1147ae6991",
+      bloxd_wasm_client: () => "c3adba44815cd7375b3e8c1b769a15c8ff5187029a3359562847051dfcfda816",
+      bloxd_wasm_workers: () => "f349a19b92be1b5ce527a6ad526b98345db6c3dea6e28bddc9f4d64bf69634dd",
+      bloxd_wasm_models: () => "31b6a4e0e5290d7371be3e546dcb2d6dd7cbe34da8a39a1a5ba1003345c501c0",
+      bloxd_wasm_webgpu: () => "052bced11ac425cf5e49c8c46dbd2a75b00c9244c4f572cc66fd3bc73f15b8bf",
+      bloxd_wasm_webgl: () => "0b5d18fd4315d10391e2aa95caf0d74d70cb518b4a1131df9c4895bc60dc97f8",
+      bloxd_wasm_webgl1: () => "c9adb5b218e9303fa71328f7ad1466c671871b4481c6ec715cd727aa721bba62",
+      bloxd_wasm_replay: () => "5d744fd7043464cfcd7cb0ae3e964464094c1bd22c632b2bccf0498cc8824260",
+      bloxd_wasm_recorder: () => "72a9f9814f04a9814720d3bead967caaffc607b7a903af3542c44adad31364db",
+      bloxd_wasm_anim: () => "a76decae7c233ff3952c7722a3bc144b05e4b93cf2ab77ddf55c181ae4290ef0",
+      bloxd_wasm_textures: () => "feba85286ed92c1779d1cceceaa0f20b75597ce60f2dcee86bb2935552f83da8",
+      bloxd_wasm_shader_pack: () => "dac1759497902cec2aace25a4586adf134bf81e5f53481ff83055923c64b7d9f"
     };
-    var vx = Hx(6999);
+    var rT = NT(7086);
 
-    function Bx(xx, Ex) {
-      const Hx = Object.prototype.hasOwnProperty.call(rx, xx) ? rx[xx]() : void 0;
-      if (void 0 !== Hx) return {
-        sha256: Hx,
+    function xT(TT, wT) {
+      const NT = Object.prototype.hasOwnProperty.call(yT, TT) ? yT[TT]() : void 0;
+      if (void 0 !== NT) return {
+        sha256: NT,
         onMismatch: () => {
-          (0, vx.k)(xx, Ex)
+          (0, rT.p)(TT, wT)
         },
         onReloaded: () => {
-          (0, vx.k)(xx, "reload")
+          (0, rT.p)(TT, "reload")
         }
       };
-      throw new Kx.i(`${xx} has no release digest, so this build refuses it`)
+      throw new dT.k(`${TT} has no release digest, so this build refuses it`)
     }
   },
-  42183: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Tx,
-      e: () => px,
-      i: () => cx,
-      l: () => fx
+  41966: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => VT,
+      g: () => hT,
+      k: () => oT,
+      n: () => GT
     });
-    var Kx = Hx(3150),
-      rx = Hx(3148),
-      vx = Hx(42191);
-    const Bx = new Map;
-    let ox = null;
+    var dT = NT(3218),
+      yT = NT(3213),
+      rT = NT(41975);
+    const xT = new Map;
+    let YT = null;
 
-    function fx(xx) {
-      const Ex = xx.url();
-      Bx.set(Ex.href, {
-        url: Ex,
-        replace: !0 === Bx.get(Ex.href)?.replace
+    function GT(TT) {
+      const wT = TT.url();
+      xT.set(wT.href, {
+        url: wT,
+        replace: !0 === xT.get(wT.href)?.replace
       })
     }
 
-    function cx(xx) {
-      const Ex = xx.url();
-      (0, vx.k)(Ex), Bx.set(Ex.href, {
-        url: Ex,
+    function oT(TT) {
+      const wT = TT.url();
+      (0, rT.h)(wT), xT.set(wT.href, {
+        url: wT,
         replace: !0
       })
     }
 
-    function Tx() {
-      let xx = 0;
+    function VT() {
+      let TT = 0;
       for (const {
-          url: Ex,
-          replace: Hx
+          url: wT,
+          replace: NT
         }
-        of Bx.values())(0, vx.i)(Ex, Hx) && xx++;
+        of xT.values())(0, rT.f)(wT, NT) && TT++;
       return {
-        due: Bx.size - xx,
-        filledBefore: xx
+        due: xT.size - TT,
+        filledBefore: TT
       }
     }
 
-    function px() {
-      return ox ??= async function() {
-        const xx = {
+    function hT() {
+      return YT ??= async function() {
+        const TT = {
           downloaded: 0,
           failed: 0
         };
-        for (const [Hx, {
-            url: ox,
-            replace: fx
-          }] of [...Bx])
-          if ((0, vx.i)(ox, fx)) Bx.delete(Hx);
+        for (const [NT, {
+            url: YT,
+            replace: GT
+          }] of [...xT])
+          if ((0, rT.f)(YT, GT)) xT.delete(NT);
           else {
             try {
-              await (0, rx.F)(ox, {
+              await (0, yT.L)(YT, {
                 priority: "low",
-                cache: fx ? "reload" : "default",
+                cache: GT ? "reload" : "default",
                 keep: !1
               })
-            } catch (Ex) {
-              console.warn(`Bloxd wasm: ${Hx} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Kx.g)(Ex)}`), xx.failed++;
+            } catch (wT) {
+              console.warn(`Bloxd wasm: ${NT} didn't download for the HTTP cache: its next load takes its copy again: ${(0,dT.f)(wT)}`), TT.failed++;
               continue
             }
-            Bx.delete(Hx), (0, vx.o)(ox, fx), xx.downloaded++
-          } return xx
+            xT.delete(NT), (0, rT.l)(YT, GT), TT.downloaded++
+          } return TT
       }().finally((() => {
-        ox = null
-      })), ox
+        YT = null
+      })), YT
     }
   },
-  42191: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => px,
-      i: () => jx,
-      k: () => Px,
-      l: () => hx,
-      o: () => Yx
+  41975: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => hT,
+      f: () => FT,
+      h: () => WT,
+      k: () => mT,
+      l: () => RT
     });
-    const Kx = "bloxd-wasmDownloaded",
-      rx = "bloxd-wasmFilled",
-      vx = 12;
+    const dT = "bloxd-wasmDownloaded",
+      yT = "bloxd-wasmFilled",
+      rT = 12;
 
-    function Bx(xx) {
-      return xx.pathname.slice(xx.pathname.lastIndexOf("/") + 1)
+    function xT(TT) {
+      return TT.pathname.slice(TT.pathname.lastIndexOf("/") + 1)
     }
 
-    function ox(xx) {
+    function YT(TT) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const Ex = JSON.parse(localStorage.getItem(xx) ?? "[]");
-        return Array.isArray(Ex) ? Ex.filter((xx => "string" === typeof xx)) : []
-      } catch (Ex) {
-        return console.warn(`Bloxd wasm: the record ${xx} could not be read: taking it as empty`, Ex), null
+        const wT = JSON.parse(localStorage.getItem(TT) ?? "[]");
+        return Array.isArray(wT) ? wT.filter((TT => "string" === typeof TT)) : []
+      } catch (wT) {
+        return console.warn(`Bloxd wasm: the record ${TT} could not be read: taking it as empty`, wT), null
       }
     }
 
-    function fx(xx, Ex, Hx) {
+    function GT(TT, wT, NT) {
       try {
-        localStorage.setItem(xx, JSON.stringify(Ex.slice(-vx)))
-      } catch (Kx) {
-        console.warn(`Bloxd wasm: ${Hx}`, Kx)
+        localStorage.setItem(TT, JSON.stringify(wT.slice(-rT)))
+      } catch (dT) {
+        console.warn(`Bloxd wasm: ${NT}`, dT)
       }
     }
 
-    function cx(xx, Ex) {
-      return xx.filter((xx => xx !== Ex))
+    function oT(TT, wT) {
+      return TT.filter((TT => TT !== wT))
     }
 
-    function Tx(xx, Ex, Hx) {
-      const Kx = ox(xx);
-      null !== Kx && fx(xx, [...cx(Kx, Ex), Ex], Hx)
+    function VT(TT, wT, NT) {
+      const dT = YT(TT);
+      null !== dT && GT(TT, [...oT(dT, wT), wT], NT)
     }
 
-    function px(xx) {
-      return function(xx, Ex) {
-        return ox(xx)?.includes(Bx(Ex)) ?? !1
-      }(Kx, xx)
+    function hT(TT) {
+      return function(TT, wT) {
+        return YT(TT)?.includes(xT(wT)) ?? !1
+      }(dT, TT)
     }
 
-    function hx(xx) {
-      Tx(Kx, Bx(xx), `${Bx(xx)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function mT(TT) {
+      VT(dT, xT(TT), `${xT(TT)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function Px(xx) {
-      const Ex = ox(Kx),
-        Hx = Bx(xx);
-      !0 === Ex?.includes(Hx) && fx(Kx, cx(Ex, Hx), `${Hx} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function WT(TT) {
+      const wT = YT(dT),
+        NT = xT(TT);
+      !0 === wT?.includes(NT) && GT(dT, oT(wT, NT), `${NT} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function Zx(xx, Ex) {
-      return Ex ? `${Bx(xx)}#replace` : Bx(xx)
+    function BT(TT, wT) {
+      return wT ? `${xT(TT)}#replace` : xT(TT)
     }
 
-    function jx(xx, Ex) {
-      return ox(rx)?.includes(Zx(xx, Ex)) ?? !1
+    function FT(TT, wT) {
+      return YT(yT)?.includes(BT(TT, wT)) ?? !1
     }
 
-    function Yx(xx, Ex) {
-      Tx(rx, Zx(xx, Ex), `${Bx(xx)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), hx(xx)
+    function RT(TT, wT) {
+      VT(yT, BT(TT, wT), `${xT(TT)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), mT(TT)
     }
   },
-  42180: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      i: () => lx,
-      e: () => Mx,
-      k: () => yx,
-      o: () => gx
+  41959: (TT, wT, NT) => {
+    NT.d(wT, {
+      f: () => PT,
+      e: () => aT,
+      h: () => qT,
+      j: () => cT
     });
-    var Kx = Hx(3150),
-      rx = Hx(3148),
-      vx = Hx(3152),
-      Bx = Hx(42183),
-      ox = Hx(42191),
-      fx = Hx(6999);
-    const cx = Reflect.apply,
-      Tx = "undefined" === typeof Worker ? void 0 : Worker,
-      px = Tx?.prototype.postMessage,
-      hx = Tx?.prototype.terminate,
-      Px = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      Zx = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      jx = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      Yx = function() {
+    var dT = NT(3218),
+      yT = NT(3213),
+      rT = NT(3226),
+      xT = NT(41966),
+      YT = NT(41975),
+      GT = NT(7086);
+    const oT = Reflect.apply,
+      VT = "undefined" === typeof Worker ? void 0 : Worker,
+      hT = VT?.prototype.postMessage,
+      mT = VT?.prototype.terminate,
+      WT = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      BT = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      FT = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      RT = function() {
         try {
-          return (0, fx.e)(Tx, "Worker", !0) && (0, fx.e)(px, "postMessage") && (0, fx.e)(hx, "terminate") && (0, fx.e)(jx, "buffer") && void 0 !== Px && void 0 !== Zx
+          return (0, GT.i)(VT, "Worker", !0) && (0, GT.i)(hT, "postMessage") && (0, GT.i)(mT, "terminate") && (0, GT.i)(FT, "buffer") && void 0 !== WT && void 0 !== BT
         } catch {
           return !1
         }
       }();
-    let Sx = !1;
+    let ST = !1;
 
-    function dx() {
-      return Yx && !Sx
+    function AT() {
+      return RT && !ST
     }
-    class Gx {
+    class DT {
       worker = null;
       failed = !1;
       constructor() {
-        if (dx()) try {
-          this.worker = ax(), cx(Px, this.worker, ["error", () => {
+        if (AT()) try {
+          this.worker = uT(), oT(WT, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -568,125 +568,125 @@ export const modules = {
         }
       }
       take() {
-        const xx = this.worker;
-        if (this.worker = null, null !== xx && this.failed) throw cx(hx, xx, []), new Error("it did not run");
-        return xx
+        const TT = this.worker;
+        if (this.worker = null, null !== TT && this.failed) throw oT(mT, TT, []), new Error("it did not run");
+        return TT
       }
       stop() {
-        const xx = this.worker;
-        this.worker = null, null !== xx && cx(hx, xx, [])
+        const TT = this.worker;
+        this.worker = null, null !== TT && oT(mT, TT, [])
       }
     }
-    class ux {
+    class MT {
       decoded;
       worker;
       reject;
-      constructor(xx, Ex, Hx, Bx, ox) {
+      constructor(TT, wT, NT, xT, YT) {
         try {
-          this.worker = ox?.take() ?? ax()
-        } catch (Tx) {
-          throw Sx = !0, new Error(`The zstd decoder's worker did not start: ${(0,Kx.g)(Tx)}`)
+          this.worker = YT?.take() ?? uT()
+        } catch (VT) {
+          throw ST = !0, new Error(`The zstd decoder's worker did not start: ${(0,dT.f)(VT)}`)
         }
-        const fx = this.worker;
-        this.decoded = (0, vx.g)(((Ex, vx) => {
-          this.reject = vx;
-          const ox = (xx, Ex) => {
-            cx(Px, fx, [xx, Ex])
+        const GT = this.worker;
+        this.decoded = (0, rT.f)(((wT, rT) => {
+          this.reject = rT;
+          const YT = (TT, wT) => {
+            oT(WT, GT, [TT, wT])
           };
-          ox("message", (xx => {
-            Bx();
+          YT("message", (TT => {
+            xT();
             try {
-              const vx = cx(Zx, xx, []);
-              if (!0 === vx) Ex();
+              const rT = oT(BT, TT, []);
+              if (!0 === rT) wT();
               else {
-                if ("string" === typeof vx) throw vx.startsWith(Kx.c) && (Sx = !0), new Error(vx);
-                Hx(vx, cx(rx.s, vx, []))
+                if ("string" === typeof rT) throw rT.startsWith(dT.c) && (ST = !0), new Error(rT);
+                NT(rT, oT(yT.w, rT, []))
               }
-            } catch (Tx) {
-              vx(Tx)
+            } catch (VT) {
+              rT(VT)
             }
-          })), ox("error", (() => {
-            Sx = !0, vx(new Error("The zstd decoder's worker did not run"))
-          })), ox("messageerror", (() => {
-            vx(new Error(`${xx}'s decoder sent a piece that could not be read`))
+          })), YT("error", (() => {
+            ST = !0, rT(new Error("The zstd decoder's worker did not run"))
+          })), YT("messageerror", (() => {
+            rT(new Error(`${TT}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, rx.R)(this.decoded), cx(px, fx, [
-          [xx, Ex]
+        })), (0, yT.Y)(this.decoded), oT(hT, GT, [
+          [TT, wT]
         ])
       }
-      push(xx) {
-        cx(px, this.worker, [xx, [cx(jx, xx, [])]])
+      push(TT) {
+        oT(hT, this.worker, [TT, [oT(FT, TT, [])]])
       }
       end() {
-        cx(px, this.worker, [null])
+        oT(hT, this.worker, [null])
       }
       markWorkerFailed() {
-        Sx = !0
+        ST = !0
       }
-      fail(xx) {
-        this.reject(xx), this.terminate()
+      fail(TT) {
+        this.reject(TT), this.terminate()
       }
       terminate() {
-        cx(hx, this.worker, [])
+        oT(mT, this.worker, [])
       }
     }
 
-    function ax() {
-      if (globalThis.Worker !== Tx) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(Hx.p + Hx.u(92), Hx.b), {
+    function uT() {
+      if (globalThis.Worker !== VT) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(NT.p + NT.u(92), NT.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const Rx = Reflect.apply,
-      tx = ArrayBuffer,
-      Ax = "undefined" === typeof Response ? void 0 : Response,
-      bx = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      Qx = function() {
-        let xx;
-        void 0 !== bx && new bx({
+    const fT = Reflect.apply,
+      kT = ArrayBuffer,
+      XT = "undefined" === typeof Response ? void 0 : Response,
+      UT = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      lT = function() {
+        let TT;
+        void 0 !== UT && new UT({
           __proto__: null,
-          start(Ex) {
+          start(wT) {
             const {
-              enqueue: Hx,
-              close: Kx,
-              error: rx
-            } = Object.getPrototypeOf(Ex);
-            xx = {
-              enqueue: Hx,
-              close: Kx,
-              error: rx
+              enqueue: NT,
+              close: dT,
+              error: yT
+            } = Object.getPrototypeOf(wT);
+            TT = {
+              enqueue: NT,
+              close: dT,
+              error: yT
             }
           }
         }, {
           __proto__: null
         });
-        return xx
+        return TT
       }(),
-      nx = function() {
+      bT = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== Qx && (0, fx.e)(Ax, "Response", !0) && (0, fx.e)(bx, "ReadableStream", !0) && (0, fx.e)(Qx.enqueue, "enqueue") && (0, fx.e)(Qx.close, "close") && (0, fx.e)(Qx.error, "error") && (0, fx.e)(rx.X, "body") && (0, fx.e)(rx.K, "getReader") && (0, fx.e)(rx.V, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== lT && (0, GT.i)(XT, "Response", !0) && (0, GT.i)(UT, "ReadableStream", !0) && (0, GT.i)(lT.enqueue, "enqueue") && (0, GT.i)(lT.close, "close") && (0, GT.i)(lT.error, "error") && (0, GT.i)(yT.db, "body") && (0, GT.i)(yT.P, "getReader") && (0, GT.i)(yT.$, "read")
         } catch {
           return !1
         }
       }();
-    async function wx(xx, Ex, Hx, Bx, ox, fx, cx) {
-      const Tx = new tx(Ex),
+    async function gT(TT, wT, NT, xT, YT, GT, oT) {
+      const VT = new kT(wT),
         {
-          controller: px,
-          compiled: hx
-        } = function(xx) {
+          controller: hT,
+          compiled: mT
+        } = function(TT) {
           try {
-            let xx;
-            const Ex = new bx({
+            let TT;
+            const wT = new UT({
                 __proto__: null,
-                start(Ex) {
-                  xx = Ex
+                start(wT) {
+                  TT = wT
                 }
               }, {
                 __proto__: null
               }),
-              Hx = new Ax(Ex, {
+              NT = new XT(wT, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -694,233 +694,233 @@ export const modules = {
                 }
               });
             return {
-              controller: xx,
-              compiled: (0, rx.R)((0, rx.z)((0, rx.db)(Hx)))
+              controller: TT,
+              compiled: (0, yT.Y)((0, yT.B)((0, yT.lb)(NT)))
             }
-          } catch (Ex) {
-            throw new Error(`${xx} could not be streamed into a compile: ${(0,Kx.g)(Ex)}`)
+          } catch (wT) {
+            throw new Error(`${TT} could not be streamed into a compile: ${(0,dT.f)(wT)}`)
           }
-        }(xx),
+        }(TT),
         {
-          enqueue: Px,
-          close: Zx,
-          error: jx
-        } = Qx,
-        Yx = xx => {
+          enqueue: WT,
+          close: BT,
+          error: FT
+        } = lT,
+        RT = TT => {
           try {
-            Rx(jx, px, [xx])
+            fT(FT, hT, [TT])
           } catch {}
         };
-      let Sx = 0;
-      const dx = (Hx, Kx) => {
-        if (Sx + Kx > Ex) throw new Error(`${xx} decoded past its module's ${Ex} bytes`);
-        Rx(rx.Z, new rx.k(Tx), [new rx.k(Hx), Sx]);
+      let ST = 0;
+      const AT = (NT, dT) => {
+        if (ST + dT > wT) throw new Error(`${TT} decoded past its module's ${wT} bytes`);
+        fT(yT.hb, new yT.o(VT), [new yT.o(NT), ST]);
         try {
-          Rx(Px, px, [new rx.k(Tx, Sx, Kx)])
+          fT(WT, hT, [new yT.o(VT, ST, dT)])
         } catch {}
-        Sx += Kx
+        ST += dT
       };
-      let Gx, ax;
+      let DT, uT;
       try {
-        Gx = new ux(xx, Ex, dx, Bx, cx)
-      } catch (Xx) {
-        throw Yx(Xx), Xx
+        DT = new MT(TT, wT, AT, xT, oT)
+      } catch (ET) {
+        throw RT(ET), ET
       }
-      const nx = xx => {
-        Gx.fail(xx), void 0 !== ax && Dx(ax)
+      const bT = TT => {
+        DT.fail(TT), void 0 !== uT && eT(uT)
       };
-      let wx = !1;
-      Hx.addEventListener("abort", (() => {
-        wx && Gx.markWorkerFailed(), nx(new Error(`${xx} stalled`))
+      let gT = !1;
+      NT.addEventListener("abort", (() => {
+        gT && DT.markWorkerFailed(), bT(new Error(`${TT} stalled`))
       }), {
         once: !0
-      }), (0, vx.p)(hx, (() => {}), nx);
+      }), (0, rT.n)(mT, (() => {}), bT);
       try {
-        let fx;
+        let GT;
         try {
-          fx = await fetch(xx, {
-            signal: Hx
+          GT = await fetch(TT, {
+            signal: NT
           })
-        } catch (Xx) {
-          throw new Error(`Fetching ${xx} failed: ${(0,Kx.g)(Xx)}`)
+        } catch (ET) {
+          throw new Error(`Fetching ${TT} failed: ${(0,dT.f)(ET)}`)
         }
         const {
-          ok: cx,
-          status: Tx,
-          body: px
-        } = function(xx, Ex) {
+          ok: oT,
+          status: VT,
+          body: hT
+        } = function(TT, wT) {
           try {
             const {
-              ok: xx,
-              status: Hx
-            } = Ex;
+              ok: TT,
+              status: NT
+            } = wT;
             return {
-              ok: xx,
-              status: Hx,
-              body: Rx(rx.X, Ex, [])
+              ok: TT,
+              status: NT,
+              body: fT(yT.db, wT, [])
             }
           } catch {
-            throw new Error(`${xx} came in a response a page script made`)
+            throw new Error(`${TT} came in a response a page script made`)
           }
-        }(xx, fx);
-        if (!cx) throw new Error(`Fetching ${xx} failed: HTTP ${Tx}`);
-        Bx();
-        const hx = Rx(rx.K, px, []);
-        ax = hx;
-        const Px = () => {
-          Dx(hx)
+        }(TT, GT);
+        if (!oT) throw new Error(`Fetching ${TT} failed: HTTP ${VT}`);
+        xT();
+        const mT = fT(yT.P, hT, []);
+        uT = mT;
+        const WT = () => {
+          eT(mT)
         };
-        for ((0, vx.p)(Gx.decoded, Px, Px);;) {
-          let Ex;
+        for ((0, rT.n)(DT.decoded, WT, WT);;) {
+          let wT;
           try {
-            Ex = await Rx(rx.V, hx, [])
-          } catch (Xx) {
-            throw new Error(`Downloading ${xx} failed: ${(0,Kx.g)(Xx)}`)
+            wT = await fT(yT.$, mT, [])
+          } catch (ET) {
+            throw new Error(`Downloading ${TT} failed: ${(0,dT.f)(ET)}`)
           }
-          if (Ex.done) break;
-          Bx(), Gx.push(Ex.value)
+          if (wT.done) break;
+          xT(), DT.push(wT.value)
         }
-        if (wx = !0, Gx.end(), await Gx.decoded, ox(), Sx !== Ex) throw new Error(`${xx} ended before its module did`)
-      } catch (Xx) {
-        throw Yx(Xx), nx(Xx), Xx
+        if (gT = !0, DT.end(), await DT.decoded, YT(), ST !== wT) throw new Error(`${TT} ended before its module did`)
+      } catch (ET) {
+        throw RT(ET), bT(ET), ET
       }
-      Gx.terminate();
+      DT.terminate();
       try {
-        Rx(Zx, px, [])
+        fT(BT, hT, [])
       } catch {}
-      const Fx = await hx;
-      return void 0 !== fx && await (0, rx.w)(xx, new rx.k(Tx), {
-        sha256: fx.sha256,
+      const LT = await mT;
+      return void 0 !== GT && await (0, yT.x)(TT, new yT.o(VT), {
+        sha256: GT.sha256,
         onMismatch: () => {}
-      }), Fx
+      }), LT
     }
 
-    function Dx(xx) {
+    function eT(TT) {
       try {
-        (0, rx.R)(xx.cancel())
+        (0, yT.Y)(TT.cancel())
       } catch {}
     }
-    const Fx = ".zst.bin",
-      Xx = 1e3;
-    let qx = !1;
+    const LT = ".zst.bin",
+      ET = 1e3;
+    let iT = !1;
 
-    function gx() {
-      qx = !0
+    function cT() {
+      iT = !0
     }
-    let Vx = null;
+    let KT = null;
 
-    function Ix(xx) {
-      return Vx ??= function() {
-        const xx = new Map,
-          Ex = "bloxd_wasm_webgpu:5978854,bloxd_wasm_webgl:6375528,bloxd_wasm_webgl1:5221617,bloxd_wasm_workers:222024,bloxd_wasm_models:479401,bloxd_wasm_client:3847125";
-        for (const Hx of Ex?.split(",") ?? []) {
-          const [Ex = "", Kx] = Hx.split(":"), rx = Number(Kx);
-          Number.isInteger(rx) && rx > 0 && xx.set(Ex, rx)
+    function jT(TT) {
+      return KT ??= function() {
+        const TT = new Map,
+          wT = "bloxd_wasm_webgpu:6037640,bloxd_wasm_webgl:6407032,bloxd_wasm_webgl1:5250657,bloxd_wasm_workers:222745,bloxd_wasm_models:479524,bloxd_wasm_client:3864974";
+        for (const NT of wT?.split(",") ?? []) {
+          const [wT = "", dT] = NT.split(":"), yT = Number(dT);
+          Number.isInteger(yT) && yT > 0 && TT.set(wT, yT)
         }
-        return xx
-      }(), Vx.get(xx)
+        return TT
+      }(), KT.get(TT)
     }
-    async function lx(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const fx = Ix(xx.name);
-      if (void 0 === fx) return kx(await Mx(xx, Ex, Hx), "cold-wasm");
-      const cx = nx && !qx ? new Gx : null;
-      let Tx;
+    async function PT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const GT = jT(TT.name);
+      if (void 0 === GT) return sT(await aT(TT, wT, NT), "cold-wasm");
+      const oT = bT && !iT ? new DT : null;
+      let VT;
       try {
-        if ((0, ox.e)(xx.url()) && await async function(xx) {
-            const Ex = new AbortController;
-            let Hx;
-            const Kx = (0, vx.g)((xx => {
-              Hx = setTimeout((() => {
-                Ex.abort(), xx(null)
-              }), Xx)
+        if ((0, YT.c)(TT.url()) && await async function(TT) {
+            const wT = new AbortController;
+            let NT;
+            const dT = (0, rT.f)((TT => {
+              NT = setTimeout((() => {
+                wT.abort(), TT(null)
+              }), ET)
             }));
             try {
-              const Hx = fetch(xx.href, {
+              const NT = fetch(TT.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: Ex.signal
+                  signal: wT.signal
                 }),
-                Bx = await (0, vx.l)([Hx, Kx]);
-              return !!Bx?.ok && ((0, rx.R)(Bx.body.cancel()), !0)
+                xT = await (0, rT.m)([NT, dT]);
+              return !!xT?.ok && ((0, yT.Y)(xT.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(Hx)
+              clearTimeout(NT)
             }
-          }(xx.url())) return cx?.stop(), await async function(xx, Ex, Hx, rx) {
-          let vx = !1;
-          const ox = Hx && {
-            sha256: Hx.sha256,
+          }(TT.url())) return oT?.stop(), await async function(TT, wT, NT, yT) {
+          let rT = !1;
+          const YT = NT && {
+            sha256: NT.sha256,
             onMismatch: () => {
-              vx = !0
+              rT = !0
             }
           };
           try {
-            return kx(await Mx(xx, ox, {
-              ...rx,
+            return sT(await aT(TT, YT, {
+              ...yT,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (fx) {
-            const ox = await Jx(xx, Ex, Hx, null);
-            if (null === ox) {
-              if (!vx) throw fx;
-              console.warn(`${(0,Kx.g)(fx)}: downloading it again past the HTTP cache`);
-              const Ex = await Mx(xx, Hx, {
-                ...rx,
+          } catch (GT) {
+            const YT = await pT(TT, wT, NT, null);
+            if (null === YT) {
+              if (!rT) throw GT;
+              console.warn(`${(0,dT.f)(GT)}: downloading it again past the HTTP cache`);
+              const wT = await aT(TT, NT, {
+                ...yT,
                 reload: !0
               });
-              return Hx?.onReloaded?.(), kx(Ex, "warm-reloaded")
+              return NT?.onReloaded?.(), sT(wT, "warm-reloaded")
             }
-            return console.warn(`${xx.url().href} from the HTTP cache failed: ${(0,Kx.g)(fx)}: loaded its copy instead`), (0, Bx.i)(xx), kx(ox, vx ? "warm-refused" : "warm-broken")
+            return console.warn(`${TT.url().href} from the HTTP cache failed: ${(0,dT.f)(GT)}: loaded its copy instead`), (0, xT.k)(TT), sT(YT, rT ? "warm-refused" : "warm-broken")
           }
-        }(xx, fx, Ex, Hx);
-        Tx = await Jx(xx, fx, Ex, cx)
+        }(TT, GT, wT, NT);
+        VT = await pT(TT, GT, wT, oT)
       } finally {
-        cx?.stop()
+        oT?.stop()
       }
-      return null !== Tx ? ((0, Bx.l)(xx), kx(Tx, "cold-worker")) : kx(await Mx(xx, Ex, Hx), "cold-wasm")
+      return null !== VT ? ((0, xT.n)(TT), sT(VT, "cold-worker")) : sT(await aT(TT, wT, NT), "cold-wasm")
     }
-    async function yx(xx) {
-      const Ex = xx.url(),
-        Hx = void 0 !== Ix(xx.name);
-      Hx && (0, ox.e)(Ex) || await (0, rx.F)((Hx ? Ux(xx) : null) ?? Ex, {
+    async function qT(TT) {
+      const wT = TT.url(),
+        NT = void 0 !== jT(TT.name);
+      NT && (0, YT.c)(wT) || await (0, yT.L)((NT ? zT(TT) : null) ?? wT, {
         priority: "low",
         keep: !1
       })
     }
 
-    function Ux(xx) {
-      return !qx && nx && dx() ? `${xx.url().href}${Fx}` : null
+    function zT(TT) {
+      return !iT && bT && AT() ? `${TT.url().href}${LT}` : null
     }
 
-    function kx(xx, Ex) {
+    function sT(TT, wT) {
       return {
         __proto__: null,
-        module: xx,
-        path: Ex
+        module: TT,
+        path: wT
       }
     }
 
-    function Mx(xx, Ex, Hx) {
-      return void 0 === Ix(xx.name) ? (0, rx.E)(xx.url(), Ex, Hx) : (0, rx.E)(xx.url(), Ex, {
-        ...Hx,
+    function aT(TT, wT, NT) {
+      return void 0 === jT(TT.name) ? (0, yT.I)(TT.url(), wT, NT) : (0, yT.I)(TT.url(), wT, {
+        ...NT,
         hideThen: !0,
         onDownloaded: () => {
-          (0, ox.l)(xx.url()), Hx.onDownloaded?.()
+          (0, YT.k)(TT.url()), NT.onDownloaded?.()
         }
       })
     }
-    async function Jx(xx, Ex, Hx, vx) {
-      const Bx = Ux(xx);
-      if (null === Bx) return null;
+    async function pT(TT, wT, NT, rT) {
+      const xT = zT(TT);
+      if (null === xT) return null;
       try {
-        return await (0, rx.$)(Bx, ((xx, Kx, rx) => wx(Bx, Ex, xx, Kx, rx, Hx, vx)))
-      } catch (ox) {
-        return console.warn(`${(0,Kx.g)(ox)}: loading ${xx.url().href} instead`), null
+        return await (0, yT.jb)(xT, ((TT, dT, yT) => gT(xT, wT, TT, dT, yT, NT, rT)))
+      } catch (YT) {
+        return console.warn(`${(0,dT.f)(YT)}: loading ${TT.url().href} instead`), null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

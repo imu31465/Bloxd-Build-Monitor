@@ -1,486 +1,491 @@
 export const id = 199;
 export const ids = [199];
 export const modules = {
-  40687: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Yx,
-      g: () => dx,
-      h: () => Px,
-      i: () => ux,
-      l: () => hx,
-      n: () => Gx,
-      p: () => Sx
+  40474: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => RT,
+      g: () => AT,
+      k: () => WT,
+      m: () => MT,
+      o: () => mT,
+      r: () => DT,
+      t: () => ST
     });
-    var Kx = Hx(37471),
-      rx = Hx(4058),
-      vx = Hx(4066),
-      Bx = Hx(11376),
-      ox = Hx(1766),
-      fx = Hx(40256),
-      cx = Hx(76),
-      Tx = Hx(89),
-      px = Hx(1482);
+    var dT = NT(37346),
+      yT = NT(4103),
+      rT = NT(4105),
+      xT = NT(11384),
+      YT = NT(1826),
+      GT = NT(40089),
+      oT = NT(78),
+      VT = NT(93),
+      hT = NT(1513);
 
-    function hx() {
-      var xx;
-      return (0, ox.j)(rx.i, (0, rx.C)()), (0, px.jsx)(px.Fragment, {
-        children: null === (xx = (0, rx.C)()) || void 0 === xx ? void 0 : xx.content
+    function mT() {
+      var TT;
+      return (0, YT.j)(yT.h, (0, yT.D)()), (0, hT.jsx)(hT.Fragment, {
+        children: null === (TT = (0, yT.D)()) || void 0 === TT ? void 0 : TT.content
       })
     }
 
-    function Px(xx) {
-      var Ex;
+    function WT(TT) {
+      var wT;
       let {
-        show: Hx
-      } = xx;
-      (0, ox.j)(rx.i, (0, rx.C)());
-      const fx = null === (Ex = (0, rx.C)()) || void 0 === Ex ? void 0 : Ex.menu;
-      return (0, cx.useEffect)((() => {
-        var xx;
-        Hx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, vx.s)())
-      }), [Hx, fx]), (0, cx.useEffect)((() => Hx ? (0, Bx.f)(vx.z, vx.f) : void 0), [Hx]), (0, px.jsx)(Kx.b, {
-        showing: Hx,
+        show: NT
+      } = TT;
+      (0, YT.j)(yT.h, (0, yT.D)());
+      const GT = null === (wT = (0, yT.D)()) || void 0 === wT ? void 0 : wT.menu;
+      return (0, oT.useEffect)((() => {
+        var TT;
+        NT || (null === GT || void 0 === GT || null === (TT = GT.onClose) || void 0 === TT || TT.call(GT), (0, rT.o)())
+      }), [NT, GT]), (0, oT.useEffect)((() => NT ? (0, xT.f)(rT.u, rT.f) : void 0), [NT]), (0, hT.jsx)(dT.e, {
+        showing: NT,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fx || void 0 === fx ? void 0 : fx.content
+        children: null === GT || void 0 === GT ? void 0 : GT.content
       })
     }
-    const Zx = new Map;
+    const BT = new Map;
 
-    function jx(xx) {
-      let Ex = Zx.get(xx);
-      return Ex || (Ex = new fx.e, Zx.set(xx, Ex)), Ex
+    function FT(TT) {
+      let wT = BT.get(TT);
+      return wT || (wT = new GT.e, BT.set(TT, wT)), wT
     }
 
-    function Yx(xx) {
+    function RT(TT) {
       let {
-        placement: Ex = "bottom"
-      } = xx;
-      const Hx = (0, cx.useRef)(null);
-      return (0, cx.useLayoutEffect)((() => jx(Ex).claim(Hx.current)), [Ex]), (0, px.jsx)("div", {
-        ref: Hx,
-        id: `clientGameHud-${Ex}`,
+        placement: wT = "bottom"
+      } = TT;
+      const NT = (0, oT.useRef)(null);
+      return (0, oT.useLayoutEffect)((() => FT(wT).claim(NT.current)), [wT]), (0, hT.jsx)("div", {
+        ref: NT,
+        id: `clientGameHud-${wT}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Sx(xx) {
-      return (0, fx.i)(jx(xx))
+    function ST(TT) {
+      return (0, GT.h)(FT(TT))
     }
 
-    function dx(xx) {
+    function AT(TT) {
       let {
-        children: Ex,
-        placement: Hx = "bottom"
-      } = xx;
-      const Kx = Sx(Hx);
-      return Kx ? (0, Tx.createPortal)(Ex, Kx) : null
+        children: wT,
+        placement: NT = "bottom"
+      } = TT;
+      const dT = ST(NT);
+      return dT ? (0, VT.createPortal)(wT, dT) : null
     }
-    const Gx = new fx.e;
+    const DT = new GT.e;
 
-    function ux() {
-      const xx = (0, fx.i)(Gx);
-      return (0, px.jsx)("div", {
+    function MT() {
+      const TT = (0, GT.h)(DT);
+      return (0, hT.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === xx ? void 0 : {
-          "--top-hud-floor": `${xx}px`
+        style: null === TT ? void 0 : {
+          "--top-hud-floor": `${TT}px`
         },
-        children: (0, px.jsx)(Yx, {
+        children: (0, hT.jsx)(RT, {
           placement: "topCentre"
         })
       })
     }
   },
-  37471: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx
+  37346: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT
     });
-    var Kx = Hx(6418),
-      rx = Hx(6404);
+    var dT = NT(6498),
+      yT = NT(6485);
 
-    function vx(xx) {
+    function rT(TT) {
       let {
-        children: Ex,
-        showing: Hx,
-        globallyUniqueKey: vx,
-        alwaysMountChildren: Bx = !1,
-        doGameplayStartStopOnShow: ox = !0,
-        keepsMovement: fx = !1
-      } = xx;
-      return (0, rx.b)(!0, Hx, vx, fx), (0, Kx.e)(ox, Hx), Hx || Bx ? Ex : null
+        children: wT,
+        showing: NT,
+        globallyUniqueKey: rT,
+        alwaysMountChildren: xT = !1,
+        doGameplayStartStopOnShow: YT = !0,
+        keepsMovement: GT = !1
+      } = TT;
+      return (0, yT.b)(!0, NT, rT, GT), (0, dT.e)(YT, NT), NT || xT ? wT : null
     }
   },
-  37679: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      B: () => bx,
-      c: () => dx,
-      f: () => Sx,
-      g: () => jx,
-      h: () => Yx,
-      j: () => fx,
-      m: () => cx,
-      o: () => Tx,
-      q: () => px,
-      t: () => Gx,
-      u: () => ux,
-      v: () => ax,
-      z: () => hx
+  37589: (TT, wT, NT) => {
+    NT.d(wT, {
+      A: () => MT,
+      B: () => uT,
+      E: () => mT,
+      F: () => UT,
+      c: () => AT,
+      e: () => ST,
+      g: () => FT,
+      i: () => RT,
+      m: () => GT,
+      n: () => oT,
+      r: () => VT,
+      u: () => hT,
+      w: () => DT
     });
-    var Kx = Hx(76),
-      rx = Hx(4629),
-      vx = Hx(4149),
-      Bx = Hx(30),
-      ox = Hx(6116);
-    const fx = 8,
-      cx = "InGameHeaderContainer",
-      Tx = "TopRightElements",
-      px = "TopRightAlerts";
+    var dT = NT(78),
+      yT = NT(4720),
+      rT = NT(4203),
+      xT = NT(32),
+      YT = NT(6174);
+    const GT = 8,
+      oT = "InGameHeaderContainer",
+      VT = "TopRightElements",
+      hT = "TopRightAlerts";
 
-    function hx(xx) {
-      const [Ex] = (0, rx.d)(), [Hx, vx] = (0, Kx.useState)(!1);
-      return (0, Kx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const Ex = document.querySelector(`.${cx}`),
-          Hx = document.querySelector(`.${Tx}`),
-          Kx = () => {
-            const Kx = xx.getBoundingClientRect(),
-              rx = Ex ? Ex.getBoundingClientRect().right : 0,
-              Bx = Hx ? Hx.getBoundingClientRect().left : window.innerWidth,
-              ox = Kx.left < rx + fx,
-              cx = Kx.right > Bx - fx;
-            vx(ox || cx)
+    function mT(TT) {
+      const [wT] = (0, yT.e)(), [NT, rT] = (0, dT.useState)(!1);
+      return (0, dT.useLayoutEffect)((() => {
+        if (!TT) return;
+        const wT = document.querySelector(`.${oT}`),
+          NT = document.querySelector(`.${VT}`),
+          dT = () => {
+            const dT = TT.getBoundingClientRect(),
+              yT = wT ? wT.getBoundingClientRect().right : 0,
+              xT = NT ? NT.getBoundingClientRect().left : window.innerWidth,
+              YT = dT.left < yT + GT,
+              oT = dT.right > xT - GT;
+            rT(YT || oT)
           };
-        Kx();
-        const rx = new ResizeObserver(Kx);
-        return rx.observe(xx), Ex && rx.observe(Ex), Hx && rx.observe(Hx), () => {
-          rx.disconnect()
+        dT();
+        const yT = new ResizeObserver(dT);
+        return yT.observe(TT), wT && yT.observe(wT), NT && yT.observe(NT), () => {
+          yT.disconnect()
         }
-      }), [xx, Ex]), Hx
+      }), [TT, wT]), NT
     }
-    const Px = `.InGameUi .${cx}`,
-      Zx = [Px, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      jx = `.InGameUi .${Tx}`,
-      Yx = `${jx} .${ox.d}`,
-      Sx = "cornerPushed",
-      dx = 1e3;
+    const WT = `.InGameUi .${oT}`,
+      BT = [WT, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      FT = `.InGameUi .${VT}`,
+      RT = `${FT} .${YT.c}`,
+      ST = "cornerPushed",
+      AT = 1e3;
 
-    function Gx(xx, Ex, Hx) {
-      for (const Kx of Hx) Ex.includes(Kx) || xx.observe(Kx);
-      for (const Kx of Ex) Hx.includes(Kx) || xx.unobserve(Kx);
-      return Hx
-    }
-
-    function ux(xx, Ex) {
-      return Rx(xx).some((xx => tx(xx, Ex)))
+    function DT(TT, wT, NT) {
+      for (const dT of NT) wT.includes(dT) || TT.observe(dT);
+      for (const dT of wT) NT.includes(dT) || TT.unobserve(dT);
+      return NT
     }
 
-    function ax(xx, Ex) {
-      return Rx(xx).some((xx => {
-        var Hx;
-        return xx.getBoundingClientRect().bottom > Ex.top && 0 !== (null === (Hx = xx.closest(`.${ox.h}-exit`)) || void 0 === Hx ? void 0 : Hx.getBoundingClientRect().height) && tx(xx, Ex)
+    function MT(TT, wT) {
+      return fT(TT).some((TT => kT(TT, wT)))
+    }
+
+    function uT(TT, wT) {
+      return fT(TT).some((TT => {
+        var NT;
+        return TT.getBoundingClientRect().bottom > wT.top && 0 !== (null === (NT = TT.closest(`.${YT.h}-exit`)) || void 0 === NT ? void 0 : NT.getBoundingClientRect().height) && kT(TT, wT)
       }))
     }
 
-    function Rx(xx) {
-      return Array.from(xx.querySelectorAll(`:scope > .${ox.h} .NotificationToast`))
+    function fT(TT) {
+      return Array.from(TT.querySelectorAll(`:scope > .${YT.h} .NotificationToast`))
     }
 
-    function tx(xx, Ex) {
-      const Hx = xx.getBoundingClientRect(),
-        Kx = new DOMMatrixReadOnly(getComputedStyle(xx).transform).m41;
-      return Hx.width > 0 && Ex.left < Hx.right - Kx + fx && Ex.right > Hx.left - Kx - fx
+    function kT(TT, wT) {
+      const NT = TT.getBoundingClientRect(),
+        dT = new DOMMatrixReadOnly(getComputedStyle(TT).transform).m41;
+      return NT.width > 0 && wT.left < NT.right - dT + GT && wT.right > NT.left - dT - GT
     }
-    const Ax = {
+    const XT = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function bx(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xx,
-        Hx = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        rx = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [ox, cx] = (0, Kx.useState)(Ax), Tx = (0, Kx.useRef)(null);
-      return (0, Kx.useLayoutEffect)((() => {
-        if (!xx) return;
-        const Kx = new ResizeObserver((() => {
-          Rx()
+    function UT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TT,
+        NT = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        yT = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [YT, oT] = (0, dT.useState)(XT), VT = (0, dT.useRef)(null);
+      return (0, dT.useLayoutEffect)((() => {
+        if (!TT) return;
+        const dT = new ResizeObserver((() => {
+          fT()
         }));
-        Kx.observe(xx), Ex && Ex !== xx && Kx.observe(Ex);
-        let ox = [],
-          hx = null;
+        dT.observe(TT), wT && wT !== TT && dT.observe(wT);
+        let YT = [],
+          mT = null;
 
-        function Sx(xx, Ex, Hx) {
-          cx((Kx => Kx.top === xx && Kx.bottom === Ex && Kx.belowToasts === Hx ? Kx : {
-            top: xx,
-            bottom: Ex,
-            belowToasts: Hx
+        function ST(TT, wT, NT) {
+          oT((dT => dT.top === TT && dT.bottom === wT && dT.belowToasts === NT ? dT : {
+            top: TT,
+            bottom: wT,
+            belowToasts: NT
           }))
         }
 
-        function ax(xx) {
-          var Hx, Kx;
-          const rx = null !== (Hx = null === Ex || void 0 === Ex || null === (Kx = Ex.offsetParent) || void 0 === Kx ? void 0 : Kx.getBoundingClientRect().top) && void 0 !== Hx ? Hx : 0;
-          return Math.ceil(xx + fx / 2) - Math.round(rx)
+        function uT(TT) {
+          var NT, dT;
+          const yT = null !== (NT = null === wT || void 0 === wT || null === (dT = wT.offsetParent) || void 0 === dT ? void 0 : dT.getBoundingClientRect().top) && void 0 !== NT ? NT : 0;
+          return Math.ceil(TT + GT / 2) - Math.round(yT)
         }
 
-        function Rx() {
-          var Ex;
-          const vx = xx.getBoundingClientRect(),
-            Bx = Math.ceil(vx.bottom),
-            cx = function() {
-              var xx, Ex;
-              const Hx = Zx.map((xx => document.querySelector(xx))).filter((xx => null !== xx));
-              hx = rx ? document.querySelector(Yx) : null;
-              const vx = null === (xx = hx) || void 0 === xx ? void 0 : xx.closest(jx),
-                Bx = null === (Ex = hx) || void 0 === Ex ? void 0 : Ex.closest(`.${px}`);
-              return ox = Gx(Kx, ox, hx && vx && Bx ? [...Hx, hx, vx, Bx] : Hx), Hx
+        function fT() {
+          var wT;
+          const rT = TT.getBoundingClientRect(),
+            xT = Math.ceil(rT.bottom),
+            oT = function() {
+              var TT, wT;
+              const NT = BT.map((TT => document.querySelector(TT))).filter((TT => null !== TT));
+              mT = yT ? document.querySelector(RT) : null;
+              const rT = null === (TT = mT) || void 0 === TT ? void 0 : TT.closest(FT),
+                xT = null === (wT = mT) || void 0 === wT ? void 0 : wT.closest(`.${hT}`);
+              return YT = DT(dT, YT, mT && rT && xT ? [...NT, mT, rT, xT] : NT), NT
             }(),
-            Tx = function(xx) {
-              if (!hx) return null;
-              const Ex = hx.getBoundingClientRect();
-              return Ex.height <= 0 ? null : ux(hx, xx) ? ax(Ex.bottom) : null
-            }(vx),
-            dx = cx.filter((xx => {
-              const Ex = xx.getBoundingClientRect();
-              return Ex.width > 0 && Ex.height > 0 && vx.left < Ex.right + fx && vx.right > Ex.left - fx
+            VT = function(TT) {
+              if (!mT) return null;
+              const wT = mT.getBoundingClientRect();
+              return wT.height <= 0 ? null : MT(mT, TT) ? uT(wT.bottom) : null
+            }(rT),
+            AT = oT.filter((TT => {
+              const wT = TT.getBoundingClientRect();
+              return wT.width > 0 && wT.height > 0 && rT.left < wT.right + GT && rT.right > wT.left - GT
             }));
-          if (0 === dx.length && !Hx) return void Sx(null, Bx, Tx);
-          const Rx = cx.find((xx => xx.matches(Px)));
-          Sx(ax(Math.max(null !== (Ex = null === Rx || void 0 === Rx ? void 0 : Rx.getBoundingClientRect().bottom) && void 0 !== Ex ? Ex : 0, ...dx.map((xx => xx.getBoundingClientRect().bottom)))), Bx, Tx)
+          if (0 === AT.length && !NT) return void ST(null, xT, VT);
+          const fT = oT.find((TT => TT.matches(WT)));
+          ST(uT(Math.max(null !== (wT = null === fT || void 0 === fT ? void 0 : fT.getBoundingClientRect().bottom) && void 0 !== wT ? wT : 0, ...AT.map((TT => TT.getBoundingClientRect().bottom)))), xT, VT)
         }
-        Tx.current = Rx;
-        const tx = setInterval(Rx, dx);
-        Rx(), window.addEventListener("resize", Rx);
-        const Ax = (0, Bx.p)(vx.h, Rx);
+        VT.current = fT;
+        const kT = setInterval(fT, AT);
+        fT(), window.addEventListener("resize", fT);
+        const XT = (0, xT.i)(rT.f, fT);
         return () => {
-          Tx.current = null, Kx.disconnect(), clearInterval(tx), window.removeEventListener("resize", Rx), Ax()
+          VT.current = null, dT.disconnect(), clearInterval(kT), window.removeEventListener("resize", fT), XT()
         }
-      }), [xx, Ex, Hx, rx]), (0, Kx.useLayoutEffect)((() => {
-        var xx;
-        null === (xx = Tx.current) || void 0 === xx || xx.call(Tx)
-      }), [ox.top, ox.belowToasts]), ox
+      }), [TT, wT, NT, yT]), (0, dT.useLayoutEffect)((() => {
+        var TT;
+        null === (TT = VT.current) || void 0 === TT || TT.call(VT)
+      }), [YT.top, YT.belowToasts]), YT
     }
   },
-  40722: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx,
-      f: () => rx,
-      i: () => vx
+  40498: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => xT,
+      e: () => yT,
+      i: () => rT
     });
-    var Kx = Hx(76);
+    var dT = NT(78);
 
-    function rx(xx) {
-      return ox(xx, fx)
+    function yT(TT) {
+      return YT(TT, GT)
     }
 
-    function vx(xx) {
-      return ox(xx, cx)
+    function rT(TT) {
+      return YT(TT, oT)
     }
 
-    function Bx(xx) {
-      return `${Math.floor(xx/60)}:${String(xx%60).padStart(2,"0")}`
+    function xT(TT) {
+      return `${Math.floor(TT/60)}:${String(TT%60).padStart(2,"0")}`
     }
 
-    function ox(xx, Ex) {
-      const [, Hx] = (0, Kx.useState)(null);
-      return (0, Kx.useEffect)((() => {
-        if (0 === xx) return;
-        const Kx = window.setInterval((() => {
-          const Kx = Ex(xx);
-          Hx((Ex => (null === Ex || void 0 === Ex ? void 0 : Ex.endsAt) === xx && Ex.value === Kx ? Ex : {
-            endsAt: xx,
-            value: Kx
+    function YT(TT, wT) {
+      const [, NT] = (0, dT.useState)(null);
+      return (0, dT.useEffect)((() => {
+        if (0 === TT) return;
+        const dT = window.setInterval((() => {
+          const dT = wT(TT);
+          NT((wT => (null === wT || void 0 === wT ? void 0 : wT.endsAt) === TT && wT.value === dT ? wT : {
+            endsAt: TT,
+            value: dT
           }))
         }), 250);
         return () => {
-          window.clearInterval(Kx)
+          window.clearInterval(dT)
         }
-      }), [xx, Ex]), Ex(xx)
+      }), [TT, wT]), wT(TT)
     }
 
-    function fx(xx) {
-      return (xx - performance.now()) / 1e3
+    function GT(TT) {
+      return (TT - performance.now()) / 1e3
     }
 
-    function cx(xx) {
-      return Math.max(0, Math.ceil(fx(xx)))
+    function oT(TT) {
+      return Math.max(0, Math.ceil(GT(TT)))
     }
   },
-  11376: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx,
-      f: () => rx
+  11384: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT,
+      f: () => yT
     });
-    let Kx = null;
-    const rx = function(xx) {
-        const Ex = {
-          cycle: xx,
+    let dT = null;
+    const yT = function(TT) {
+        const wT = {
+          cycle: TT,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Kx = Ex, () => {
-          Kx === Ex && (Kx = null)
+        return dT = wT, () => {
+          dT === wT && (dT = null)
         }
       },
-      vx = () => {
-        var xx;
-        return null !== (xx = Kx) && void 0 !== xx && xx.canCycle() ? Kx.cycle : null
+      rT = () => {
+        var TT;
+        return null !== (TT = dT) && void 0 !== TT && TT.canCycle() ? dT.cycle : null
       }
   },
-  64128: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Kx,
-      c: () => vx
+  64083: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => dT,
+      e: () => rT
     });
-    const Kx = 1 / .6,
-      rx = {
+    const dT = 1 / .6,
+      yT = {
         kind: "smokePuff"
       };
-    class vx {
-      constructor(xx, Ex, Hx) {
-        this.style = xx, this.capacity = Ex, this.half = Hx, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class rT {
+      constructor(TT, wT, NT) {
+        this.style = TT, this.capacity = wT, this.half = NT, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(xx, Ex, Hx) {
-        var Kx;
-        let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Hx === this.lastFrame) return !1;
-        if (this.lastFrame = Hx, this.hidden) return !0;
+      emit(TT, wT, NT) {
+        var dT;
+        let yT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (NT === this.lastFrame) return !1;
+        if (this.lastFrame = NT, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const vx = null !== (Kx = this.particles) && void 0 !== Kx ? Kx : this.make(xx, Ex, Hx);
-        return vx && (vx.moveTo(Ex, this.half), vx.emit(rx)), !0
+        const rT = null !== (dT = this.particles) && void 0 !== dT ? dT : this.make(TT, wT, NT);
+        return rT && (rT.moveTo(wT, this.half), rT.emit(yT)), !0
       }
-      make(xx, Ex, Hx) {
-        if (Hx - this.failedFrame < this.retryFrames && Hx >= this.failedFrame) return null;
-        const vx = xx.createParticles(function(xx, Ex) {
-          var Hx;
+      make(TT, wT, NT) {
+        if (NT - this.failedFrame < this.retryFrames && NT >= this.failedFrame) return null;
+        const rT = TT.createParticles(function(TT, wT) {
+          var NT;
           const [
-            [vx, Bx, ox],
-            [fx, cx, Tx]
-          ] = xx.colours, [px, hx] = "number" === typeof xx.alpha ? [xx.alpha, xx.alpha] : xx.alpha;
-          return {
-            texture: null !== (Hx = xx.texture) && void 0 !== Hx ? Hx : xx.soft ? rx : "square_particle",
-            capacity: Ex,
-            minLifeTime: xx.life[0] / Kx,
-            maxLifeTime: xx.life[1] / Kx,
-            minEmitPower: xx.power[0] * Kx,
-            maxEmitPower: xx.power[1] * Kx,
-            minSize: xx.size[0],
-            maxSize: xx.size[1],
+            [rT, xT, YT],
+            [GT, oT, VT]
+          ] = TT.colours, [hT, mT] = "number" === typeof TT.alpha ? [TT.alpha, TT.alpha] : TT.alpha, WT = {
+            minColor: [rT, xT, YT, hT],
+            maxColor: [GT, oT, VT, mT]
+          }, BT = [{
+            timeFraction: 0,
+            ...WT
+          }];
+          return TT.hold && BT.push({
+            timeFraction: TT.hold,
+            ...WT
+          }), BT.push({
+            timeFraction: 1,
+            minColor: [rT, xT, YT, 0],
+            maxColor: [GT, oT, VT, 0]
+          }), {
+            texture: null !== (NT = TT.texture) && void 0 !== NT ? NT : TT.soft ? yT : "square_particle",
+            capacity: wT,
+            minLifeTime: TT.life[0] / dT,
+            maxLifeTime: TT.life[1] / dT,
+            minEmitPower: TT.power[0] * dT,
+            maxEmitPower: TT.power[1] * dT,
+            minSize: TT.size[0],
+            maxSize: TT.size[1],
             emitRate: 0,
-            gravity: [0, xx.lift * Kx * Kx, 0],
-            dir1: [-xx.spread, 1, -xx.spread],
-            dir2: [xx.spread, 1, xx.spread],
-            colorGradients: [{
-              timeFraction: 0,
-              minColor: [vx, Bx, ox, px],
-              maxColor: [fx, cx, Tx, hx]
-            }, {
-              timeFraction: 1,
-              minColor: [vx, Bx, ox, 0],
-              maxColor: [fx, cx, Tx, 0]
-            }],
-            blendMode: xx.blendMode
+            gravity: [0, TT.lift * dT * dT, 0],
+            dir1: [-TT.spread, 1, -TT.spread],
+            dir2: [TT.spread, 1, TT.spread],
+            colorGradients: BT,
+            blendMode: TT.blendMode
           }
         }(this.style, this.capacity), {
-          pos: Ex,
+          pos: wT,
           half: this.half
         });
-        return vx.isLive() ? (this.retryFrames = 0, this.particles = vx, vx) : (vx.dispose(), this.failedFrame = Hx, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return rT.isLive() ? (this.retryFrames = 0, this.particles = rT, rT) : (rT.dispose(), this.failedFrame = NT, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var xx;
-        null === (xx = this.particles) || void 0 === xx || xx.stop(), this.particles = null, this.retryFrames = 0
+        var TT;
+        null === (TT = this.particles) || void 0 === TT || TT.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  64599: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx
+  64583: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => yT
     });
-    var Kx = Hx(113);
-    class rx {
-      constructor(xx, Ex) {
-        this.api = xx, this.style = Ex, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Kx.isMobile)() ? Ex.touch : Ex.desktop;
+    var dT = NT(120);
+    class yT {
+      constructor(TT, wT) {
+        this.api = TT, this.style = wT, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, dT.isMobile)() ? wT.touch : wT.desktop;
         const {
-          half: Hx,
-          low: rx,
-          high: vx
-        } = Ex.box;
-        this.boxHalfExtents = [Hx, (vx - rx) / 2, Hx]
+          half: NT,
+          low: yT,
+          high: rT
+        } = wT.box;
+        this.boxHalfExtents = [NT, (rT - yT) / 2, NT]
       }
-      onAfterRender(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const Hx = performance.now(),
-          Kx = 0 === this.lastMs ? 0 : Math.min(Hx - this.lastMs, 250) / 1e3;
-        this.lastMs = Hx;
+      onAfterRender(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const NT = performance.now(),
+          dT = 0 === this.lastMs ? 0 : Math.min(NT - this.lastMs, 250) / 1e3;
+        this.lastMs = NT;
         const {
-          half: rx,
-          low: vx,
-          high: Bx
-        } = this.style.box, ox = Math.hypot(xx[0] - this.last[0], xx[1] - this.last[1], xx[2] - this.last[2]) > rx;
-        if (this.last[0] = xx[0], this.last[1] = xx[1], this.last[2] = xx[2], ox && this.dispose(), (ox || Hx >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = Hx + 250, this.roofed = this.hasRoof(xx)), !this.api.particlesEnabled()) return void this.dispose();
-        const fx = this.tier.perS * Ex;
-        if (this.roofed || fx <= 0) return void(this.budget = 0);
-        const cx = this.at;
-        let Tx;
-        cx[0] = xx[0], cx[1] = xx[1] + (vx + Bx) / 2, cx[2] = xx[2], this.system ? (this.budget = Math.min(this.budget + fx * Kx, fx / 4), Tx = Math.floor(this.budget), this.budget -= Tx) : (this.system = this.api.createParticles({
+          half: yT,
+          low: rT,
+          high: xT
+        } = this.style.box, YT = Math.hypot(TT[0] - this.last[0], TT[1] - this.last[1], TT[2] - this.last[2]) > yT;
+        if (this.last[0] = TT[0], this.last[1] = TT[1], this.last[2] = TT[2], YT && this.dispose(), (YT || NT >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = NT + 250, this.roofed = this.hasRoof(TT)), !this.api.particlesEnabled()) return void this.dispose();
+        const GT = this.tier.perS * wT;
+        if (this.roofed || GT <= 0) return void(this.budget = 0);
+        const oT = this.at;
+        let VT;
+        oT[0] = TT[0], oT[1] = TT[1] + (rT + xT) / 2, oT[2] = TT[2], this.system ? (this.budget = Math.min(this.budget + GT * dT, GT / 4), VT = Math.floor(this.budget), this.budget -= VT) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: cx,
+          pos: oT,
           half: this.boxHalfExtents
-        }), Tx = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Tx > 0 && (this.system.moveTo(cx, this.boxHalfExtents), this.system.emit(Tx))
+        }), VT = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), VT > 0 && (this.system.moveTo(oT, this.boxHalfExtents), this.system.emit(VT))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var xx;
-        null === (xx = this.system) || void 0 === xx || xx.dispose(), this.system = null
+        var TT;
+        null === (TT = this.system) || void 0 === TT || TT.dispose(), this.system = null
       }
-      hasRoof(xx) {
-        let [Ex, Hx, Kx] = xx;
-        const rx = Math.floor(Ex),
-          vx = Math.floor(Kx);
-        let Bx = 0;
-        for (let ox = Math.floor(Hx) + 1; ox <= Math.floor(Hx) + this.style.box.high; ox++)
-          if (Bx = this.api.isSolidToPlayerBlockId(this.api.getBlockId(rx, ox, vx)) ? Bx + 1 : 0, Bx >= this.style.roofThickness) return !0;
+      hasRoof(TT) {
+        let [wT, NT, dT] = TT;
+        const yT = Math.floor(wT),
+          rT = Math.floor(dT);
+        let xT = 0;
+        for (let YT = Math.floor(NT) + 1; YT <= Math.floor(NT) + this.style.box.high; YT++)
+          if (xT = this.api.isSolidToPlayerBlockId(this.api.getBlockId(yT, YT, rT)) ? xT + 1 : 0, xT >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  64604: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => px,
-      d: () => fx
+  64588: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => hT,
+      f: () => GT
     });
-    var Kx = Hx(3722),
-      rx = Hx(64128);
+    var dT = NT(3777),
+      yT = NT(64083);
 
-    function vx(xx, Ex, Hx, Kx) {
-      let [rx, vx, Bx] = xx;
+    function rT(TT, wT, NT, dT) {
+      let [yT, rT, xT] = TT;
       return [{
         timeFraction: 0,
-        minColor: [rx, vx, Bx, 0]
+        minColor: [yT, rT, xT, 0]
       }, {
-        timeFraction: Hx,
-        minColor: [rx, vx, Bx, Ex]
+        timeFraction: NT,
+        minColor: [yT, rT, xT, wT]
       }, {
-        timeFraction: Kx,
-        minColor: [rx, vx, Bx, Ex]
+        timeFraction: dT,
+        minColor: [yT, rT, xT, wT]
       }, {
         timeFraction: 1,
-        minColor: [rx, vx, Bx, 0]
+        minColor: [yT, rT, xT, 0]
       }]
     }
-    const Bx = [8, 12],
-      ox = .3,
-      fx = {
+    const xT = [8, 12],
+      YT = .3,
+      GT = {
         box: {
           half: 20,
           low: -2,
@@ -498,24 +503,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: Bx[0] / rx.b,
-          maxLifeTime: Bx[1] / rx.b,
-          minEmitPower: 1.1 * rx.b * .8,
-          maxEmitPower: 1.1 * rx.b * 1.2,
+          minLifeTime: xT[0] / yT.c,
+          maxLifeTime: xT[1] / yT.c,
+          minEmitPower: 1.1 * yT.c * .8,
+          maxEmitPower: 1.1 * yT.c * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [ox, -1, ox],
-          colorGradients: vx([245, 250, 255], .9, .12, .85),
-          blendMode: Kx.f.Standard
+          dir2: [YT, -1, YT],
+          colorGradients: rT([245, 250, 255], .9, .12, .85),
+          blendMode: dT.g.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      cx = [.9, 1.2],
-      Tx = [.04, .1],
-      px = {
+      oT = [.9, 1.2],
+      VT = [.04, .1],
+      hT = {
         box: {
           half: 16,
           low: -2,
@@ -531,60 +536,60 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: cx[0] / rx.b,
-          maxLifeTime: cx[1] / rx.b,
-          minEmitPower: 14 * rx.b * .9,
-          maxEmitPower: 14 * rx.b * 1.1,
+          minLifeTime: oT[0] / yT.c,
+          maxLifeTime: oT[1] / yT.c,
+          minEmitPower: 14 * yT.c * .9,
+          maxEmitPower: 14 * yT.c * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [Tx[0], -1, Tx[0]],
-          dir2: [Tx[1], -1, Tx[1]],
-          colorGradients: vx([190, 210, 235], .6, .08, .9),
-          blendMode: Kx.f.Standard
+          dir1: [VT[0], -1, VT[0]],
+          dir2: [VT[1], -1, VT[1]],
+          colorGradients: rT([190, 210, 235], .6, .08, .9),
+          blendMode: dT.g.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  40256: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx,
-      i: () => vx
+  40089: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => yT,
+      h: () => rT
     });
-    var Kx = Hx(76);
-    class rx {
+    var dT = NT(78);
+    class yT {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(xx) {
-        if (xx !== this.value) {
-          this.value = xx;
-          for (const xx of this.listeners) xx()
+      set(TT) {
+        if (TT !== this.value) {
+          this.value = TT;
+          for (const TT of this.listeners) TT()
         }
       }
-      claim(xx) {
-        return this.set(xx), () => {
-          this.value === xx && this.set(null)
+      claim(TT) {
+        return this.set(TT), () => {
+          this.value === TT && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(xx) {
-        return this.listeners.add(xx), () => {
-          this.listeners.delete(xx)
+      subscribe(TT) {
+        return this.listeners.add(TT), () => {
+          this.listeners.delete(TT)
         }
       }
     }
 
-    function vx(xx) {
-      const [Ex, Hx] = (0, Kx.useState)((() => xx.get()));
-      return (0, Kx.useEffect)((() => (Hx(xx.get()), xx.subscribe((() => {
-        Hx(xx.get())
-      })))), [xx]), Ex
+    function rT(TT) {
+      const [wT, NT] = (0, dT.useState)((() => TT.get()));
+      return (0, dT.useEffect)((() => (NT(TT.get()), TT.subscribe((() => {
+        NT(TT.get())
+      })))), [TT]), wT
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

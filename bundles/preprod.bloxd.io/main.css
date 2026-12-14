@@ -1259,26 +1259,26 @@
 }
 
 :where(.Box):where(.Box-small) {
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth))
 }
 
 :where(.Box):where(.Box-medium) {
-  --boxEdgeWidth: var(--oldUiEdge, 2px);
-  --boxRimWidth: var(--oldUiFlat, 0.25rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.4rem - 2px));
-  --boxLift: var(--oldUiFlat, 0.25rem);
+  --boxEdgeWidth: 2px;
+  --boxRimWidth: 0.25rem;
+  --boxStripDepth: calc(0.4rem - 2px);
+  --boxLift: 0.25rem;
   --boxSink: min(0.25rem, var(--boxStripDepth))
 }
 
 :where(.Box):where(.Box-large) {
-  --boxEdgeWidth: var(--oldUiEdge, 3px);
-  --boxRimWidth: var(--oldUiFlat, 0.35rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.6rem - 3px));
-  --boxLift: var(--oldUiFlat, 0.35rem);
+  --boxEdgeWidth: 3px;
+  --boxRimWidth: 0.35rem;
+  --boxStripDepth: calc(0.6rem - 3px);
+  --boxLift: 0.35rem;
   --boxSink: min(0.35rem, var(--boxStripDepth))
 }
 
@@ -1312,7 +1312,7 @@
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent)
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
 }
 
 .BoxInteractive {
@@ -1335,7 +1335,7 @@
   --boxOffset: var(--boxSink)
 }
 
-.BoxInteractive[data-pressing]:not(:has([data-pressing], button:active, [role=button]:active)) {
+.BoxInteractive[data-pressing]:not(:has(button:active, [role=button]:active)) {
   --boxOffset: var(--boxSink);
   transition: none
 }
@@ -1346,11 +1346,13 @@
 
 .MiddleScreenPopupBackground {
   align-items: center;
+  box-sizing: border-box;
   display: flex;
   height: 100vh;
   height: 100dvh;
   justify-content: center;
   left: 0;
+  padding: var(--browserNotchTop) var(--browserNotchRight) var(--browserNotchBottom) var(--browserNotchLeft);
   position: fixed;
   top: 0;
   touch-action: pinch-zoom;
@@ -1360,11 +1362,6 @@
 
 .MiddleScreenPopupBackground.ShowBackground {
   background-color: rgba(23, 29, 51, .85)
-}
-
-.MiddleScreenPopupBackground.AboveKeyboard {
-  height: var(--visible-height);
-  top: var(--visible-top)
 }
 
 .MiddleScreenPopupBackground.AboveKeyboard .MiddleScreenPopup {
@@ -1389,7 +1386,7 @@
   border-bottom: 1px solid #101010;
   flex-shrink: 0;
   font-size: 2rem;
-  margin: calc(var(--oldUiFlat, .35rem) - var(--popupPadding)) calc(var(--oldUiFlat, .35rem) - var(--popupPadding)) 0;
+  margin: calc(.35rem - var(--popupPadding)) calc(.35rem - var(--popupPadding)) 0;
   overflow-wrap: anywhere;
   padding: .5rem max(4rem, 48px);
   text-align: center
@@ -2567,18 +2564,6 @@ body {
   initial-value: 0
 }
 
-html.OldUi {
-  --oldUiFlat: 0px;
-  --oldUiEdge: 1px;
-  --oldUiDropShadow: 0.2rem 0.25rem 0 rgba(0, 0, 0, .32);
-  --oldUiButtonText: #fff;
-  --oldUiButtonTextBorder: #2e3a66
-}
-
-html.OldUi body {
-  --root-font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Verdana, Candara, Local Roboto, Oxygen, Local Ubuntu, Trebuchet MS, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif
-}
-
 :root {
   --hud-viewport-height: 100vh;
   --hud-auto-inset-top: max(var(--notchTop), 0.25rem);
@@ -2595,6 +2580,20 @@ html.OldUi body {
   :root {
     --hud-viewport-height: 100dvh
   }
+}
+
+html {
+  --browserNotchTop: 0px;
+  --browserNotchRight: 0px;
+  --browserNotchBottom: 0px;
+  --browserNotchLeft: 0px
+}
+
+html[data-browser-safe-area] {
+  --browserNotchTop: var(--notchTop);
+  --browserNotchRight: var(--notchRight);
+  --browserNotchBottom: var(--notchBottom);
+  --browserNotchLeft: var(--notchLeft)
 }
 
 code {
@@ -3017,21 +3016,21 @@ a {
 
 .NewButton {
   --buttonRelief: 1;
-  --boxEdgeWidth: var(--oldUiEdge, 0.2rem);
-  --boxRimWidth: var(--oldUiFlat, 0.15em);
+  --boxEdgeWidth: 0.2rem;
+  --boxRimWidth: 0.15em;
   --boxStripDepth: calc(var(--buttonRelief)*0.25em);
-  --boxLift: var(--oldUiFlat, calc(var(--buttonRelief)*0.2rem));
+  --boxLift: calc(var(--buttonRelief)*0.2rem);
   --boxSink: calc(var(--buttonRelief)*min(0.15em, 0.2rem));
   align-items: center;
   box-sizing: border-box;
-  color: var(--oldUiButtonText, var(--buttonTextColour, #fff));
+  color: var(--buttonTextColour, #fff);
   cursor: pointer;
   display: flex;
   font-weight: 700;
   justify-content: center;
   position: relative;
   text-align: center;
-  text-shadow: -1px -1px 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), -1px 0 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), -1px 1px 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), 0 -1px 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), 0 0 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), 0 1px 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), 1px -1px 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), 1px 0 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66)), 1px 1px 0 var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66));
+  text-shadow: -1px -1px 0 var(--buttonTextBorderColour, #2e3a66), -1px 0 0 var(--buttonTextBorderColour, #2e3a66), -1px 1px 0 var(--buttonTextBorderColour, #2e3a66), 0 -1px 0 var(--buttonTextBorderColour, #2e3a66), 0 0 0 var(--buttonTextBorderColour, #2e3a66), 0 1px 0 var(--buttonTextBorderColour, #2e3a66), 1px -1px 0 var(--buttonTextBorderColour, #2e3a66), 1px 0 0 var(--buttonTextBorderColour, #2e3a66), 1px 1px 0 var(--buttonTextBorderColour, #2e3a66);
   z-index: 1
 }
 
@@ -3042,24 +3041,10 @@ a {
 
 .NewButton .svg-inline--fa path:only-of-type,
 .NewButton.svg-inline--fa path:only-of-type {
-  stroke: var(--oldUiButtonTextBorder, var(--buttonTextBorderColour, #2e3a66));
+  stroke: var(--buttonTextBorderColour, #2e3a66);
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
-}
-
-html.OldUi .NewButton:not(.DisabledNewButton, .LoadingNewButton) {
-  transition: transform .2s, --boxOffset .1s
-}
-
-@media(hover:hover) {
-  html.OldUi .NewButton:not(.DisabledNewButton, .LoadingNewButton):hover {
-    transform: scale(1.05)
-  }
-}
-
-html.OldUi .NewButton:not(.DisabledNewButton, .LoadingNewButton).pad-focused {
-  transform: scale(1.05)
 }
 
 .NewButton:focus-visible {
@@ -3740,11 +3725,7 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .LogoLoader:not(.LogoLoaderIsProgressBar):not(.LogoLoaderIsLoading) {
-  --border-size: 0.2rem
-}
-
-.LogoLoader:not(.LogoLoaderIsProgressBar):not(.LogoLoaderIsLoading) .LogoLoaderLoadingBar {
-  border: var(--border-size) solid #2e80ee
+  --border-size: 0px
 }
 
 .TextInput {
@@ -3756,13 +3737,12 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 
 .TextInput:not(textarea):has(+.NewButton) {
   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left var(--oldUiFlat, .15rem) top 0, left var(--oldUiFlat, .15rem) bottom calc(.25em + var(--oldUiEdge, .2rem)), left 0 top var(--oldUiFlat, .15rem), right 0 top var(--oldUiFlat, .15rem);
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
   background-repeat: no-repeat;
-  background-size: calc(100% - var(--oldUiFlat, .15rem) - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), calc(100% - var(--oldUiFlat, .15rem) - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), var(--oldUiFlat, .15rem) calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2), var(--oldUiFlat, .15rem) calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2);
-  border-width: var(--oldUiEdge, .2rem);
-  border-bottom-width: 0;
-  box-shadow: inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540;
-  padding-bottom: calc(.25em + var(--oldUiEdge, .2rem))
+  background-size: calc(100% - .3rem) .15rem, calc(100% - .3rem) .15rem, .15rem calc(100% - .25em - .5rem), .15rem calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
 }
 
 .TextInput:not(textarea):has(+.NewButton):focus {
@@ -4114,8 +4094,6 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   height: 2.3em;
   justify-content: center;
   min-width: 4em;
-  overflow-x: hidden;
-  text-overflow: ellipsis;
   white-space: nowrap
 }
 
@@ -8618,12 +8596,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   position: relative
 }
 
-.TitleContainer[data-pressing] {
-  transition: none
+@media(hover:hover) {
+  .TitleContainer:hover .LogoContainer {
+    --boxOffset: calc(var(--boxLift)*-1)
+  }
 }
 
-.TitleContainer[data-pressing] .TitleContainerTop {
-  transform: scale(.94)
+.TitleContainer.pad-focused .LogoContainer {
+  --boxOffset: calc(var(--boxLift)*-1)
+}
+
+.TitleContainer:active:not(:has(button:active, [role=button]:active)) .LogoContainer {
+  --boxOffset: var(--boxSink)
+}
+
+.TitleContainer[data-pressing]:not(:has(button:active, [role=button]:active)) .LogoContainer {
+  --boxOffset: var(--boxSink);
+  transition: none
 }
 
 .TitleContainer .TitleContainerTop {
@@ -8651,11 +8640,25 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .TitleContainer .TitleContainerTop .LogoContainer {
-  align-items: center;
+  --boxStripColour: #a86d47;
+  clip-path: inset(-100vmax -100vmax min(var(--boxOffset), (var(--boxOffset) - .01px) * 1000000) -100vmax);
   display: flex;
-  justify-content: center;
-  padding-top: .1rem;
-  position: relative
+  position: relative;
+  top: var(--boxOffset);
+  transition: --boxOffset .1s
+}
+
+.TitleContainer .TitleContainerTop .LogoContainer:after {
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour);
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1
+}
+
+.TitleContainer .TitleContainerTop .LogoContainer .LogoLoader {
+  font-size: .9em
 }
 
 .TitleContainer .TitleContainerBottom {
@@ -12252,7 +12255,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .PremiumCurrencyBundles .PremiumCurrencyBundle.PremiumCurrencyBundleBestValue {
   --boxEdgeColour: #ffb914;
-  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent)
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
 }
 
 .PremiumCurrencyBundle {
@@ -13209,7 +13212,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   --boxArt: linear-gradient(165deg, #6b62e1, #312998 55%, #171d33);
   --boxEdgeColour: #ffb914;
   align-items: center;
-  box-shadow: var(--tileFrame), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: var(--tileFrame), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   box-sizing: border-box;
   color: #ffce5b;
   display: flex;
@@ -13336,7 +13339,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .SeasonPassRewardTile.SeasonPassRewardTile-large {
   --tileRing: 0 0 0 0 transparent;
   --tileFrame: inset 0 0.25rem 0 hsla(0, 0%, 96%, .1), inset 0 -0.3rem 0 rgba(23, 29, 51, .6);
-  box-shadow: var(--tileRing), var(--tileFrame), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: var(--tileRing), var(--tileFrame), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   justify-content: flex-start;
   min-width: 0
 }
@@ -14868,7 +14871,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .OwnProfilePreview .OwnProfilePreviewCard .OwnProfilePreviewLoginWarning {
   align-items: center;
   background-color: rgba(255, 185, 20, .3);
-  border-top: .2rem solid hsla(0, 0%, 96%, .2);
   display: flex;
   min-width: 0
 }
@@ -14893,7 +14895,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .OwnProfilePreview .SocialBarWallet {
   background: none;
   border: none;
-  border-top: .2rem solid hsla(0, 0%, 96%, .2);
   box-sizing: content-box;
   box-sizing: border-box;
   color: inherit;
@@ -15889,10 +15890,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .Dropdown-control {
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -15910,13 +15911,14 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  cursor: pointer;
   overflow: hidden;
   transition: none
 }
 
 .Dropdown-control,
 .Dropdown-control:hover {
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent)
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
 }
 
 .Dropdown-menu {
@@ -15973,7 +15975,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 
 .BloxdDropdownControl.BloxdDropdownCompact {
   color: #d2d2d2;
-  cursor: pointer;
   font-size: .75rem;
   overflow: visible;
   padding: .15rem 1.5rem .15rem .5rem
@@ -16166,18 +16167,17 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 
 .PlayWithFriendsPeople .PlayWithFriendsNoFriends .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left var(--oldUiFlat, .15rem) top 0, left var(--oldUiFlat, .15rem) bottom calc(.25em + var(--oldUiEdge, .2rem)), left 0 top var(--oldUiFlat, .15rem), right 0 top var(--oldUiFlat, .15rem);
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
   background-repeat: no-repeat;
-  background-size: calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), var(--oldUiFlat, .15rem) calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2), 0 calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2);
-  border-width: var(--oldUiEdge, .2rem);
-  border-bottom-width: 0;
-  box-shadow: inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540;
-  padding-bottom: calc(.25em + var(--oldUiEdge, .2rem))
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
 }
 
 .PlayWithFriendsPeople .PlayWithFriendsNoFriends .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton):focus {
   --inputSlabEdge: #ffb914;
-  box-shadow: inset calc(var(--oldUiEdge, .2rem)*-1) 0 0 0 #ffb914, inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 #ffb914, inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
 }
 
 .PlayWithFriendsPeople .PlayWithFriendsNoFriends .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
@@ -16721,10 +16721,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .PurchasedItemTile.PurchasedItemTileHyperRank {
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -16749,7 +16749,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   display: flex;
   flex-direction: column;
   gap: .6rem;
@@ -17015,10 +17015,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 }
 
 .AdBannerContainer .AdBanner {
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -17037,7 +17037,7 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   box-sizing: content-box;
   display: block;
   overflow: hidden;
@@ -17281,10 +17281,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd728x90 .SuperRankAdInner .SuperRankAdSubTitle {
   align-items: flex-end;
   display: flex;
+  flex-basis: 0;
   flex-grow: 1;
   font-size: 18px;
   line-height: 1;
-  max-width: calc(100% - 216px)
+  max-width: calc(100% - 216px);
+  min-height: 0
 }
 
 .AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd728x90 .SuperRankAdInner .SuperRankAdButton {
@@ -17348,7 +17350,8 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   align-items: center;
   display: flex;
   flex-grow: 1;
-  font-size: 10px
+  font-size: 9px;
+  width: calc(100% - 292px)
 }
 
 .AdBannerContainer .AdBanner.SuperRankAd.SuperRankAd300x600 {
@@ -18409,18 +18412,17 @@ html[data-app-covered] .WholeAppWrapper .AdBannerContainer .AdBanner.CosmeticPac
 
 .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left var(--oldUiFlat, .15rem) top 0, left var(--oldUiFlat, .15rem) bottom calc(.25em + var(--oldUiEdge, .2rem)), left 0 top var(--oldUiFlat, .15rem), right 0 top var(--oldUiFlat, .15rem);
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
   background-repeat: no-repeat;
-  background-size: calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), var(--oldUiFlat, .15rem) calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2), 0 calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2);
-  border-width: var(--oldUiEdge, .2rem);
-  border-bottom-width: 0;
-  box-shadow: inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540;
-  padding-bottom: calc(.25em + var(--oldUiEdge, .2rem))
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
 }
 
 .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInput:has(+.NewButton):focus {
   --inputSlabEdge: #ffb914;
-  box-shadow: inset calc(var(--oldUiEdge, .2rem)*-1) 0 0 0 #ffb914, inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 #ffb914, inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
 }
 
 .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
@@ -18479,10 +18481,10 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   --tooltipBackground: #2e3a66;
   --tooltipColor: #fff;
   --tooltipBorder: #101010;
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -18500,7 +18502,7 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   white-space: pre-line;
   z-index: 3999
 }
@@ -19258,6 +19260,7 @@ html[data-app-covered=skipped] .WholeAppWrapper {
   display: flex;
   flex-grow: 1;
   justify-content: flex-start;
+  padding-left: var(--browserNotchLeft);
   width: 24rem
 }
 
@@ -19855,8 +19858,7 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
   cursor: default
 }
 
-.GameCardContainer.DisabledGameCardContainer .AvailableGame:active,
-.GameCardContainer.DisabledGameCardContainer .AvailableGame:has(>.AvailableGameInner[data-pressing]) {
+.GameCardContainer.DisabledGameCardContainer .AvailableGame:active {
   --boxOffset: 0px
 }
 
@@ -19893,10 +19895,10 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
 }
 
 .GameCardContainer .AvailableGame {
-  --boxEdgeWidth: var(--oldUiEdge, 2px);
-  --boxRimWidth: var(--oldUiFlat, 0.25rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.4rem - 2px));
-  --boxLift: var(--oldUiFlat, 0.25rem);
+  --boxEdgeWidth: 2px;
+  --boxRimWidth: 0.25rem;
+  --boxStripDepth: calc(0.4rem - 2px);
+  --boxLift: 0.25rem;
   --boxSink: min(0.25rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -19912,7 +19914,7 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   clip-path: inset(-100vmax -100vmax min(var(--boxOffset), (var(--boxOffset) - .01px) * 1000000) -100vmax);
   cursor: pointer;
   height: 100%;
@@ -19936,7 +19938,7 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
   --boxOffset: var(--boxSink)
 }
 
-.GameCardContainer .AvailableGame[data-pressing]:not(:has([data-pressing], button:active, [role=button]:active)) {
+.GameCardContainer .AvailableGame[data-pressing]:not(:has(button:active, [role=button]:active)) {
   --boxOffset: var(--boxSink);
   transition: none
 }
@@ -19950,15 +19952,7 @@ html[data-app-covered] .WholeAppWrapper .GameThumbnailPlaceholderContainer .Game
   --boxArtOrigin: padding-box;
   --boxArtPosition: center;
   --boxArtSize: cover;
-  --boxArtRepeat: repeat
-}
-
-.GameCardContainer .AvailableGame:has(>.AvailableGameInner[data-pressing]) {
-  --boxOffset: var(--boxSink);
-  transition: none
-}
-
-.GameCardContainer .AvailableGame {
+  --boxArtRepeat: repeat;
   container-type: size;
   background-color: #394980;
   box-sizing: border-box;
@@ -20498,7 +20492,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .ProfileCardHost .ProfileCard .ProfileCardNotch.Notch-above {
   border-top-color: #394980;
-  bottom: -1.3rem;
+  bottom: calc(-1.3rem - var(--boxStripDepth));
   filter: drop-shadow(0 1px 0 #101010);
   transform: translateX(-50%)
 }
@@ -20802,6 +20796,13 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardActions .ProfileCardModeration>* {
   flex: 1 1;
   white-space: nowrap
+}
+
+.ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardGamesUnseen {
+  flex: none;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden
 }
 
 .ProfileCardHost .ProfileCard .ProfileCardInfo .ProfileCardGames {
@@ -21432,11 +21433,11 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 @keyframes purchasedToastGlow {
   0% {
-    box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent), 0 0 1.6rem .3rem #ffb914
+    box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), 0 0 1.6rem .3rem #ffb914
   }
 
   to {
-    box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent), 0 0 0 0 transparent
+    box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), 0 0 0 0 transparent
   }
 }
 
@@ -21731,10 +21732,10 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .rc-checkbox .rc-checkbox-inner {
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -21754,7 +21755,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   box-sizing: content-box;
   display: block;
   height: 1.5rem;
@@ -21983,7 +21984,9 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 @media(pointer:coarse) {
-  .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselClassic .CarouselArrow:before {
+
+  .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselClassic .CarouselArrow:before,
+  .CenteredDiv .CenteredDivMiddle .GameListCarousel.GameListCarouselSideways .CarouselArrow:before {
     content: "";
     inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
     position: absolute
@@ -21999,6 +22002,14 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .GameListRow {
   justify-content: flex-start
+}
+
+.CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .GameListRowSideways {
+  flex-wrap: nowrap
+}
+
+.CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .GameListRowSideways>* {
+  flex-shrink: 0
 }
 
 .CenteredDiv .CenteredDivMiddle .GameListCarousel .GameListCarouselPage .HomeLineLead10>:nth-child(-n+10),
@@ -22369,24 +22380,24 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   align-items: center;
   background-color: #2e3a66;
   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left var(--oldUiFlat, .15rem) top 0, left var(--oldUiFlat, .15rem) bottom calc(.25em + var(--oldUiEdge, .2rem)), left 0 top var(--oldUiFlat, .15rem), right 0 top var(--oldUiFlat, .15rem);
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
   background-repeat: no-repeat;
-  background-size: calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), var(--oldUiFlat, .15rem) calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2), 0 calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2);
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
   border: solid #101010;
-  border-width: 1px 1px 0;
-  box-shadow: inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540;
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
   box-sizing: border-box;
   color: #d2d2d2;
   display: flex;
   font-size: 1.2rem;
   justify-content: center;
-  padding-bottom: calc(.25em + var(--oldUiEdge, .2rem));
+  padding-bottom: calc(.25em + .2rem);
   padding-inline: .6rem .2rem
 }
 
 .CategoryGameListContainer .CategoryGameListHeaderContainer .CategoryGameListHeader .CategoryGameListSearch .CategoryGameListSearchIcon:focus {
   --inputSlabEdge: #ffb914;
-  box-shadow: inset calc(var(--oldUiEdge, .2rem)*-1) 0 0 0 #ffb914, inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 #ffb914, inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
 }
 
 .CategoryGameListContainer .CategoryGameListHeaderContainer .CategoryGameListHeader .CategoryGameListSearch .CategoryGameListSearchIcon {
@@ -22407,18 +22418,17 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .CategoryGameListContainer .CategoryGameListHeaderContainer .CategoryGameListHeader .CategoryGameListSearch .CategoryGameListTextInput:has(+.NewButton) {
   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left 0 top 0, left 0 bottom calc(.25em + var(--oldUiEdge, .2rem)), left 0 top var(--oldUiFlat, .15rem), right 0 top var(--oldUiFlat, .15rem);
+  background-position: left 0 top 0, left 0 bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
   background-repeat: no-repeat;
-  background-size: 100% var(--oldUiFlat, .15rem), 100% var(--oldUiFlat, .15rem), 0 calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2), 0 calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2);
-  border-width: var(--oldUiEdge, .2rem);
-  border-bottom-width: 0;
-  box-shadow: inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540;
-  padding-bottom: calc(.25em + var(--oldUiEdge, .2rem))
+  background-size: 100% .15rem, 100% .15rem, 0 calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
 }
 
 .CategoryGameListContainer .CategoryGameListHeaderContainer .CategoryGameListHeader .CategoryGameListSearch .CategoryGameListTextInput:has(+.NewButton):focus {
   --inputSlabEdge: #ffb914;
-  box-shadow: inset calc(var(--oldUiEdge, .2rem)*-1) 0 0 0 #ffb914, inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 #ffb914, inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
 }
 
 .CategoryGameListContainer .CategoryGameListHeaderContainer .CategoryGameListHeader .CategoryGameListSearch .CategoryGameListTextInput:has(+.NewButton) {
@@ -23014,12 +23024,12 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   transition: none
 }
 
-.CustomLobby[data-pressing]:not(:has([data-pressing])) .CustomLobbyBody {
+.CustomLobby[data-pressing] .CustomLobbyBody {
   box-shadow: inset 0 0 0 3px #ffb914
 }
 
 .CustomLobby[data-pressing].CreateCustomLobby {
-  box-shadow: inset 0 0 0 3px #ffb914, inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent)
+  box-shadow: inset 0 0 0 3px #ffb914, inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
 }
 
 .CustomLobby.CreateCustomLobby {
@@ -23234,10 +23244,10 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .MyWorldButton .MyWorldButtonInner {
-  --boxEdgeWidth: var(--oldUiEdge, 2px);
-  --boxRimWidth: var(--oldUiFlat, 0.25rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.4rem - 2px));
-  --boxLift: var(--oldUiFlat, 0.25rem);
+  --boxEdgeWidth: 2px;
+  --boxRimWidth: 0.25rem;
+  --boxStripDepth: calc(0.4rem - 2px);
+  --boxLift: 0.25rem;
   --boxSink: min(0.25rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -23256,7 +23266,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   box-sizing: border-box;
   clip-path: inset(-100vmax -100vmax min(var(--boxOffset), (var(--boxOffset) - .01px) * 1000000) -100vmax);
   cursor: pointer;
@@ -23286,7 +23296,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   --boxOffset: var(--boxSink)
 }
 
-.MyWorldButton .MyWorldButtonInner[data-pressing]:not(:has([data-pressing], button:active, [role=button]:active)) {
+.MyWorldButton .MyWorldButtonInner[data-pressing]:not(:has(button:active, [role=button]:active)) {
   --boxOffset: var(--boxSink);
   transition: none
 }
@@ -23724,7 +23734,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 
 .YoutubeHomepageSection .YoutubeTile.YoutubeTilePlaceholder .YoutubeTileThumbnail {
   align-items: center;
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   display: flex;
   justify-content: center
 }
@@ -24996,6 +25006,151 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   }
 
   .SeasonPassStripGifting .SeasonPassStripGiftingTitle {
+    font-size: .7rem
+  }
+}
+
+.TeamRaceButton {
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
+  --boxSink: min(0.15rem, var(--boxStripDepth));
+  --boxEdgeColour: #101010;
+  --boxRimColour: hsla(0, 0%, 96%, .12);
+  --boxStripColour: #1d2540;
+  --boxOffset: 0px;
+  --boxArt: none;
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  align-items: center;
+  background: none;
+  background: linear-gradient(135deg, #5e4407 0 50%, #272078 50% 100%);
+  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
+  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
+  background-position: left 0 bottom calc(var(--boxOffset) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
+  background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
+  border: none;
+  border-bottom: var(--boxEdgeWidth);
+  border: var(--boxEdgeWidth) solid transparent;
+  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex: none;
+  font: inherit;
+  gap: .5rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: .4rem .75rem .4rem .6rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .TeamRaceButton:hover {
+    filter: brightness(1.15)
+  }
+}
+
+.TeamRaceButton.pad-focused {
+  filter: brightness(1.15)
+}
+
+@media(hover:none) {
+  .TeamRaceButton:active {
+    filter: brightness(1.15)
+  }
+}
+
+.TeamRaceButton[data-pressing] {
+  --boxEdgeColour: #ffb914;
+  filter: brightness(.8);
+  transition: none
+}
+
+.TeamRaceButton.TeamRaceButtonAlone {
+  margin-bottom: .75rem
+}
+
+.TeamRaceButton .TeamRaceIcon {
+  flex: none;
+  height: 16px;
+  image-rendering: pixelated;
+  vertical-align: -2px;
+  width: 16px
+}
+
+.TeamRaceButton .TeamRaceIcon.TeamRaceIconLarge {
+  height: 32px;
+  vertical-align: middle;
+  width: 32px
+}
+
+.TeamRaceButton .TeamRaceButtonIcon {
+  display: flex;
+  gap: 2px
+}
+
+.TeamRaceButton .TeamRaceButtonText {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .25rem
+}
+
+.TeamRaceButton .TeamRaceButtonTitle {
+  font-size: .85rem;
+  line-height: 1.15;
+  text-align: center;
+  width: min-content
+}
+
+.TeamRaceButton .TeamRaceButtonTeam {
+  background-color: #171d33;
+  border: 1px solid #101010;
+  color: #ffb914;
+  font-size: .75rem;
+  font-weight: 900;
+  line-height: 1.2;
+  padding: .05rem .4rem;
+  white-space: nowrap
+}
+
+.TeamRaceButton .TeamRaceButtonTeam.TeamRaceButtonTeam-sun {
+  color: #ffd572
+}
+
+.TeamRaceButton .TeamRaceButtonTeam.TeamRaceButtonTeam-moon {
+  color: #d2d2d2
+}
+
+@media(max-width:480px) {
+  .TeamRaceButton {
+    flex-direction: column;
+    gap: .2rem;
+    justify-content: center;
+    padding: .3rem .4rem
+  }
+
+  .TeamRaceButton .TeamRaceIcon.TeamRaceIconLarge {
+    height: 16px;
+    width: 16px
+  }
+
+  .TeamRaceButton .TeamRaceButtonText {
+    gap: .2rem
+  }
+
+  .TeamRaceButton .TeamRaceButtonTitle {
     font-size: .7rem
   }
 }

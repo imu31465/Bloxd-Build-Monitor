@@ -1,60 +1,72 @@
 export const id = 256;
-export const ids = [255, 256];
+export const ids = [256];
 export const modules = {
-  37331: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Kx
+  37107: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      harnessPackFiles: () => xT,
+      harnessPresetPack: () => YT
     });
-    const Kx = new Set(["chunkBorders"])
-  },
-  37328: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      coreDevTools: () => rx,
-      devTools: () => vx
-    });
-    var Kx = Hx(1520);
-    const rx = {
-      tools: Hx(37331).e,
-      downloadScene: async () => {
-        throw new Error("This client can't download the scene")
-      },
-      setAmbientLightIntensity: async () => {
-        throw new Error("This client can't set the ambient light")
-      },
-      capturePhoto: async () => {
-        throw new Error("No game is drawing yet")
-      },
-      snapshotNextFrame: async () => {
-        throw new Error("No game is drawing yet")
+    const dT = "fn bloxdTerrainSurface(surface: BloxdSurfaceIn) -> BloxdSurface {\n    var out = bloxdDefaultSurface(surface);\n    out.colour = out.colour.bgr;\n    return out;\n}\n";
+    async function yT(TT) {
+      return [{
+        path: "pack.wgsl",
+        source: (await TT).default
+      }]
+    }
+    const rT = {
+      water: () => yT(Promise.resolve().then((function() {
+        var TT = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/water/pack.wgsl?raw'");
+        throw TT.code = "MODULE_NOT_FOUND", TT
+      }))),
+      sway: () => yT(Promise.resolve().then((function() {
+        var TT = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/sway/pack.wgsl?raw'");
+        throw TT.code = "MODULE_NOT_FOUND", TT
+      }))),
+      crack: () => yT(Promise.resolve().then((function() {
+        var TT = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/crack/pack.wgsl?raw'");
+        throw TT.code = "MODULE_NOT_FOUND", TT
+      }))),
+      vivid: () => yT(Promise.resolve().then((function() {
+        var TT = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/vivid/pack.wgsl?raw'");
+        throw TT.code = "MODULE_NOT_FOUND", TT
+      }))),
+      clouds: async () => {
+        const [TT, wT] = await Promise.all([Promise.resolve().then((function() {
+          var TT = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/pack.wgsl?raw'");
+          throw TT.code = "MODULE_NOT_FOUND", TT
+        })), Promise.resolve().then((function() {
+          var TT = new Error("Cannot find module '../../../../outOfGameResources/shaderPackExamples/clouds/clouds.wgsl?raw'");
+          throw TT.code = "MODULE_NOT_FOUND", TT
+        }))]);
+        return [{
+          path: "clouds.wgsl",
+          source: wT.default
+        }, {
+          path: "pack.wgsl",
+          source: TT.default
+        }, {
+          path: "water.wgsl",
+          source: "#define WATER_CLOUDS\n"
+        }]
       }
     };
-    const vx = new class {
-      constructor() {
-        this.host = rx
-      }
-      setHost(xx) {
-        this.host = null !== xx && void 0 !== xx ? xx : rx
-      }
-      supports(xx) {
-        return this.host.tools.has(xx)
-      }
-      downloadScene(xx, Ex) {
-        return this.host.downloadScene(xx, Ex)
-      }
-      setAmbientLightIntensity(xx) {
-        return this.host.setAmbientLightIntensity(xx)
-      }
-      capturePhoto(xx, Ex, Hx) {
-        return this.host.capturePhoto(xx, Ex, Hx)
-      }
-      snapshotNextFrame() {
-        return this.host.snapshotNextFrame()
-      }
-    };
-    (0, Kx.P)((() => {
-      vx.setHost(rx)
-    }))
+
+    function xT(TT) {
+      return "swizzle" === TT ? Promise.resolve([{
+        path: "surface.wgsl",
+        source: dT
+      }]) : rT[TT]()
+    }
+    async function YT() {
+      const [{
+        checkShaderPackPreset: TT
+      }, {
+        loadShaderPackPreset: wT,
+        toStoredPreset: dT
+      }] = await Promise.all([NT.e(257).then((() => NT(37113))), NT.e(174).then((() => NT(9064)))]);
+      return TT(new URLSearchParams(location.search)), dT(await wT("low"), null, "low")
+    }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

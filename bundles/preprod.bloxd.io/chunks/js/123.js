@@ -1,280 +1,280 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  42217: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => vx,
-      h: () => Bx
+  41996: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => rT,
+      f: () => xT
     });
-    var Kx = Hx(30);
-    let rx = !1;
+    var dT = NT(32);
+    let yT = !1;
 
-    function vx() {
-      return rx
+    function rT() {
+      return yT
     }
 
-    function Bx(xx) {
-      rx !== xx && (rx = xx, Kx.l.ap("replayViewer|videoExportChanged"))
+    function xT(TT) {
+      yT !== TT && (yT = TT, dT.h.Xh("replayViewer|videoExportChanged"))
     }
   },
-  37661: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox,
-      c: () => vx,
-      f: () => rx
+  37567: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => YT,
+      g: () => rT,
+      i: () => yT
     });
-    let Kx = "/";
+    let dT = "/";
 
-    function rx(xx) {
-      Kx = xx
+    function yT(TT) {
+      dT = TT
     }
 
-    function vx() {
-      return Kx
+    function rT() {
+      return dT
     }
-    let Bx = !1;
-    async function ox(xx, Ex) {
-      if (!Bx) {
-        Bx = !0;
+    let xT = !1;
+    async function YT(TT, wT) {
+      if (!xT) {
+        xT = !0;
         try {
           const [{
-            reloadBloxd: Kx
+            reloadBloxd: dT
           }, {
-            NotificationProvider: rx
-          }] = await Promise.all([Promise.resolve().then((() => Hx(2185))), Promise.resolve().then((() => Hx(1662)))]);
-          if (!xx || !0 === await rx.showPromptPopup({
+            NotificationProvider: yT
+          }] = await Promise.all([Promise.resolve().then((() => NT(2230))), Promise.resolve().then((() => NT(1720)))]);
+          if (!TT || !0 === await yT.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Kx(Ex)
-        } catch (Kx) {
-          console.error("Leaving the replay failed", Kx)
+            }).getResult()) return void dT(wT)
+        } catch (dT) {
+          console.error("Leaving the replay failed", dT)
         }
-        Bx = !1
+        xT = !1
       }
     }
   },
-  40441: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => hx,
-      g: () => Tx,
-      j: () => Px,
-      n: () => px
+  40218: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => mT,
+      g: () => VT,
+      k: () => WT,
+      l: () => hT
     });
-    var Kx = Hx(468),
-      rx = Hx(1105),
-      vx = Hx(1176),
-      Bx = Hx(42);
-    const ox = {
+    var dT = NT(433),
+      yT = NT(1111),
+      rT = NT(1211),
+      xT = NT(46);
+    const YT = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      fx = "playSessionGameNameWithVariation",
-      cx = "wasMatchmakePlayer";
+      GT = "playSessionGameNameWithVariation",
+      oT = "wasMatchmakePlayer";
 
-    function Tx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
-      (0, vx.h)(xx, ox)
+    function VT() {
+      let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k;
+      (0, rT.j)(TT, YT)
     }
 
-    function px() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).setItem(cx, !0)
+    function hT() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k).setItem(oT, !0)
     }
 
-    function hx() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m;
-      return (0, vx.e)(xx, ox)
+    function mT() {
+      let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k;
+      return (0, rT.d)(TT, YT)
     }
 
-    function Px(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Bx.m;
-      const Hx = (0, vx.e)(Ex, ox),
-        Tx = function(xx) {
-          const Ex = xx.getItem(fx);
-          return "string" !== typeof Ex ? null : Ex
-        }(Ex),
-        px = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).getItem(cx)
-        }(Ex);
-      let hx;
-      return hx = null !== Hx && null !== Tx && (0, vx.g)(Ex, ox) && function(xx, Ex, Hx) {
-          const rx = (0, Kx.Vb)(xx),
-            vx = (0, Kx.Vb)(Ex),
-            Bx = (0, Kx.Qb)(xx),
-            ox = (0, Kx.Qb)(Ex);
-          return !(rx !== vx || !Hx) || rx === vx && Bx === ox
-        }(Tx, xx, px) ? Hx : (0, rx.g)(), (0, vx.l)(Ex, ox, hx), Ex.setItem(fx, xx),
+    function WT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xT.k;
+      const NT = (0, rT.d)(wT, YT),
+        VT = function(TT) {
+          const wT = TT.getItem(GT);
+          return "string" !== typeof wT ? null : wT
+        }(wT),
+        hT = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k).getItem(oT)
+        }(wT);
+      let mT;
+      return mT = null !== NT && null !== VT && (0, rT.f)(wT, YT) && function(TT, wT, NT) {
+          const yT = (0, dT._b)(TT),
+            rT = (0, dT._b)(wT),
+            xT = (0, dT.Ub)(TT),
+            YT = (0, dT.Ub)(wT);
+          return !(yT !== rT || !NT) || yT === rT && xT === YT
+        }(VT, TT, hT) ? NT : (0, yT.e)(), (0, rT.k)(wT, YT, mT), wT.setItem(GT, TT),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Bx.m).removeItem(cx)
-        }(Ex), hx
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k).removeItem(oT)
+        }(wT), mT
     }
   },
-  42278: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => hx,
-      f: () => ox,
-      i: () => Tx,
-      k: () => Bx,
-      o: () => fx,
-      q: () => px
+  42043: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => mT,
+      f: () => YT,
+      i: () => VT,
+      l: () => xT,
+      m: () => GT,
+      o: () => hT
     });
-    var Kx = Hx(5356);
-    let rx = null,
-      vx = null;
+    var dT = NT(5456);
+    let yT = null,
+      rT = null;
 
-    function Bx(xx, Ex) {
-      return rx = xx, vx = null, fx(Ex), () => {
-        rx === xx && (rx = null, vx = null)
+    function xT(TT, wT) {
+      return yT = TT, rT = null, GT(wT), () => {
+        yT === TT && (yT = null, rT = null)
       }
     }
 
-    function ox() {
-      return null === vx ? null : {
-        ...vx
+    function YT() {
+      return null === rT ? null : {
+        ...rT
       }
     }
 
-    function fx(xx) {
-      var Ex;
-      null !== (Ex = rx) && void 0 !== Ex && Ex(xx) && (vx = {
-        ...xx
+    function GT(TT) {
+      var wT;
+      null !== (wT = yT) && void 0 !== wT && wT(TT) && (rT = {
+        ...TT
       })
     }
-    const cx = 1;
+    const oT = 1;
 
-    function Tx() {
-      return function(xx, Ex) {
-        return null === xx ? Ex : null === Ex ? xx : Math.min(xx, Ex)
-      }("undefined" === typeof location ? null : function(xx) {
-        const Ex = new URLSearchParams(xx).get("renderDistanceMax");
-        if (null === Ex || !/^\d{1,2}$/.test(Ex)) return null;
-        const Hx = Number(Ex);
-        return Hx >= 1 && Hx <= 64 ? Hx : null
-      }(location.search), (0, Kx.k)() ? cx : null)
+    function VT() {
+      return function(TT, wT) {
+        return null === TT ? wT : null === wT ? TT : Math.min(TT, wT)
+      }("undefined" === typeof location ? null : function(TT) {
+        const wT = new URLSearchParams(TT).get("renderDistanceMax");
+        if (null === wT || !/^\d{1,2}$/.test(wT)) return null;
+        const NT = Number(wT);
+        return NT >= 1 && NT <= 64 ? NT : null
+      }(location.search), (0, dT.n)() ? oT : null)
     }
 
-    function px(xx, Ex) {
-      return null === Ex ? xx : {
-        horizontal: Math.min(xx.horizontal, Ex),
-        vertical: xx.vertical
+    function hT(TT, wT) {
+      return null === wT ? TT : {
+        horizontal: Math.min(TT.horizontal, wT),
+        vertical: TT.vertical
       }
     }
 
-    function hx(xx, Ex) {
-      return null === Ex ? xx : px(null !== xx && void 0 !== xx ? xx : {
+    function mT(TT, wT) {
+      return null === wT ? TT : hT(null !== TT && void 0 !== TT ? TT : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Ex)
+      }, wT)
     }
   },
-  7160: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      d: () => vx,
-      f: () => ox
+  7255: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT,
+      f: () => rT,
+      g: () => YT
     });
-    var Kx = Hx(3998),
-      rx = Hx(7162);
+    var dT = NT(4046),
+      yT = NT(7258);
 
-    function vx(xx) {
+    function rT(TT) {
       let {
-        action: Ex,
-        flags: Hx
-      } = xx;
-      return "mid-fire" === Ex && 0 !== (Hx & Kx.d.AltLeftClick)
+        action: wT,
+        flags: NT
+      } = TT;
+      return "mid-fire" === wT && 0 !== (NT & dT.c.AltLeftClick)
     }
-    const Bx = new Set;
+    const xT = new Set;
 
-    function ox(xx) {
-      return Bx.add(xx), () => {
-        Bx.delete(xx)
+    function YT(TT) {
+      return xT.add(TT), () => {
+        xT.delete(TT)
       }
     }
 
-    function fx(xx) {
-      const Ex = rx.e[255 & xx];
-      if (void 0 === Ex) return;
-      const Hx = xx >>> 8 & 255,
-        vx = {
-          action: Ex,
-          down: 0 !== (Hx & Kx.d.Down),
-          flags: Hx,
-          press: xx >>> 16
+    function GT(TT) {
+      const wT = yT.d[255 & TT];
+      if (void 0 === wT) return;
+      const NT = TT >>> 8 & 255,
+        rT = {
+          action: wT,
+          down: 0 !== (NT & dT.c.Down),
+          flags: NT,
+          press: TT >>> 16
         };
-      for (const Kx of Bx) Kx(vx)
+      for (const dT of xT) dT(rT)
     }
   },
-  42294: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx,
-      f: () => vx
+  42060: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => yT,
+      i: () => rT
     });
-    let Kx = null;
+    let dT = null;
 
-    function rx(xx, Ex) {
-      Kx = {
-        conn: xx,
-        reason: Ex
+    function yT(TT, wT) {
+      dT = {
+        conn: TT,
+        reason: wT
       }
     }
 
-    function vx(xx) {
-      var Ex;
-      const Hx = (null === (Ex = Kx) || void 0 === Ex ? void 0 : Ex.conn) === xx ? Kx.reason : null;
-      return Kx = null, Hx
+    function rT(TT) {
+      var wT;
+      const NT = (null === (wT = dT) || void 0 === wT ? void 0 : wT.conn) === TT ? dT.reason : null;
+      return dT = null, NT
     }
   },
-  39900: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Tx,
-      g: () => fx,
-      k: () => ox,
-      l: () => cx
+  39702: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => VT,
+      g: () => GT,
+      j: () => YT,
+      n: () => oT
     });
-    var Kx = Hx(2442);
-    let rx = null,
-      vx = 0;
-    const Bx = new Set;
+    var dT = NT(2502);
+    let yT = null,
+      rT = 0;
+    const xT = new Set;
 
-    function ox() {
-      return rx
+    function YT() {
+      return yT
     }
 
-    function fx() {
-      return vx
+    function GT() {
+      return rT
     }
 
-    function cx(xx) {
-      rx = xx, vx++, (0, Kx.b)();
-      for (const Ex of Bx) Ex()
+    function oT(TT) {
+      yT = TT, rT++, (0, dT.e)();
+      for (const wT of xT) wT()
     }
 
-    function Tx(xx) {
-      Bx.add(xx)
+    function VT(TT) {
+      xT.add(TT)
     }
   },
-  42370: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      e: () => rx
+  42139: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => rT,
+      f: () => yT
     });
-    let Kx = {
+    let dT = {
       fire: () => {},
       close: () => {}
     };
 
-    function rx(xx) {
-      Kx = xx
+    function yT(TT) {
+      dT = TT
     }
 
-    function vx() {
-      return Kx
+    function rT() {
+      return dT
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

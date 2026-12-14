@@ -1,68 +1,279 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  53031: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => Kx
+  42177: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => mT,
+      g: () => GT,
+      j: () => VT
     });
-    const Kx = {
-      welcome: Hx.p + "static/media/welcome.be414805a7c783d387a7.svg",
-      games_10: Hx.p + "static/media/games_10.dec8738350e8ca033dfd.svg",
-      games_25: Hx.p + "static/media/games_25.ee8d0b5789e37a993e67.svg",
-      games_100: Hx.p + "static/media/games_100.7c5a5363be5ad161affa.svg",
-      games_1000: Hx.p + "static/media/games_1000.0fe023ec367e2a894903.svg",
-      play_hour: Hx.p + "static/media/play_hour.e5c21282e59766955a85.svg",
-      play_3_hours: Hx.p + "static/media/play_3_hours.e1ad1717a53c198adf24.svg",
-      play_10_hours: Hx.p + "static/media/play_10_hours.6e77a3d24a27474ed76e.svg",
-      first_win: Hx.p + "static/media/first_win.61235402b633372c130b.svg",
-      wins_25: Hx.p + "static/media/wins_25.18a43f30215d6a26c84d.svg",
-      wins_250: Hx.p + "static/media/wins_250.ddee71edf476f3b4f320.svg",
-      try_again: Hx.p + "static/media/try_again.cc21320de2af593b8f51.svg",
-      losses_100: Hx.p + "static/media/losses_100.f8513593a160579d325e.svg",
-      losses_1000: Hx.p + "static/media/losses_1000.fdb33ec214bdc4028bcc.svg",
-      blocks_placed_100: Hx.p + "static/media/blocks_placed_100.51ed3e3a13f9cbc7af1d.svg",
-      blocks_placed_10000: Hx.p + "static/media/blocks_placed_10000.25722531aa0a3c7771a1.svg",
-      blocks_placed_100000: Hx.p + "static/media/blocks_placed_100000.829cf36d13715ce86a82.svg",
-      blocks_broken_100: Hx.p + "static/media/blocks_broken_100.67609902c89727f2d1b9.svg",
-      blocks_broken_10000: Hx.p + "static/media/blocks_broken_10000.c223224b9f4135fa98d7.svg",
-      blocks_broken_100000: Hx.p + "static/media/blocks_broken_100000.a3af8265e2b6ae086176.svg",
-      items_crafted_50: Hx.p + "static/media/items_crafted_50.260acf199ebc90330cde.svg",
-      items_crafted_1000: Hx.p + "static/media/items_crafted_1000.77df6f05c2a4ab7c6d62.svg",
-      items_crafted_10000: Hx.p + "static/media/items_crafted_10000.aabc077dec977334d031.svg",
-      first_player_kill: Hx.p + "static/media/first_player_kill.593c147ac61f82c6ad6b.svg",
-      player_kills_50: Hx.p + "static/media/player_kills_50.1c5b92a998d50ac7bb72.svg",
-      player_kills_500: Hx.p + "static/media/player_kills_500.6552bd9457d6c50dd8a9.svg",
-      mob_kills_10: Hx.p + "static/media/mob_kills_10.f011f3a6869c1a4e0c6f.svg",
-      mob_kills_100: Hx.p + "static/media/mob_kills_100.01d535b808780bfe697c.svg",
-      mob_kills_1000: Hx.p + "static/media/mob_kills_1000.25fefa641895a995fc4b.svg",
-      fish_10: Hx.p + "static/media/fish_10.2eea38882c1145e0de02.svg",
-      fish_100: Hx.p + "static/media/fish_100.f5bbddc45dbee27edd22.svg",
-      fish_1000: Hx.p + "static/media/fish_1000.accbc187a23d5e9d8a60.svg",
-      chests_10: Hx.p + "static/media/chests_10.4f1f40e23ad15d3675e4.svg",
-      chests_100: Hx.p + "static/media/chests_100.344a7b671f74c00ab43a.svg",
-      chests_1000: Hx.p + "static/media/chests_1000.f7be606baccdfe1424f5.svg",
-      jumps_1000: Hx.p + "static/media/jumps_1000.f1cb36fbada51ee59ebf.svg",
-      jumps_25000: Hx.p + "static/media/jumps_25000.4b83d5d1ac6ed6084e95.svg",
-      jumps_250000: Hx.p + "static/media/jumps_250000.d354b8bd68f90dabdc32.svg",
-      first_emote: Hx.p + "static/media/first_emote.57cd0eaeea0433ed6f6e.svg",
-      emotes_100: Hx.p + "static/media/emotes_100.210b7019e4f10c36f036.svg",
-      modes_2: Hx.p + "static/media/modes_2.6d055f4f5217c2384aed.svg",
-      explorer: Hx.p + "static/media/explorer.a28e3883f3853cd03199.svg",
-      globetrotter: Hx.p + "static/media/globetrotter.813bd77bf01d55e1fbd4.svg",
-      logged_in: Hx.p + "static/media/logged_in.80042bef1ccdfe377067.svg",
-      mobile_app: Hx.p + "static/media/mobile_app.6233b3456250085ce385.svg",
-      own_world: Hx.p + "static/media/own_world.1918ff2f185185c1bc61.svg",
-      party_game: Hx.p + "static/media/party_game.07104669e18ad044c2d9.svg",
-      met_developer: Hx.p + "static/media/met_developer.96923ec9807edf1bde09.svg",
-      defeat_founder: Hx.p + "static/media/defeat_founder.decbf9e575954805a6c4.svg",
-      defeat_slushie: Hx.p + "static/media/defeat_slushie.06b1acbbd08bad8033f6.svg",
-      create_party: Hx.p + "static/media/create_party.192ad1529d898dcb1478.svg",
-      add_friend: Hx.p + "static/media/add_friend.b63296fb5fdba9fef6fa.svg",
-      publish_game: Hx.p + "static/media/publish_game.5d616e7be31f48a69c47.svg",
-      youtube_visit: Hx.p + "static/media/youtube_visit.085ee85f211b35a307ef.svg",
-      discord_visit: Hx.p + "static/media/discord_visit.4c449e9dcf239c66a558.svg"
+    var dT = NT(2499),
+      yT = NT(1544),
+      rT = NT(41860),
+      xT = NT(41867),
+      YT = NT(41879);
+    const GT = new class {
+      constructor() {
+        this.members = new Map
+      }
+      apply(TT) {
+        const wT = {
+          added: [],
+          removed: [],
+          settingChanges: []
+        };
+        for (const dT of TT.Zw) {
+          let TT = this.members.get(dT.Iw);
+          if (TT || (TT = {
+              name: null,
+              settings: {}
+            }, this.members.set(dT.Iw, TT), wT.added.push(dT.Iw)), null !== dT.tw && (TT.name = dT.tw), null !== dT.Qw || dT.Hw.length > 0) {
+            const NT = null === dT.Qw ? {} : JSON.parse(dT.Qw);
+            Object.assign(TT.settings, NT);
+            for (const wT of dT.Hw) delete TT.settings[wT], NT[wT] = void 0;
+            wT.settingChanges.push({
+              playerId: dT.Iw,
+              settings: NT
+            })
+          }
+        }
+        for (const dT of TT.TN) {
+          const TT = this.members.get(dT);
+          var NT;
+          if (TT) this.members.delete(dT), wT.removed.push({
+            playerId: dT,
+            name: null !== (NT = TT.name) && void 0 !== NT ? NT : void 0
+          })
+        }
+        return wT
+      }
+      has(TT) {
+        return this.members.has(TT)
+      }
+      ids() {
+        return [...this.members.keys()]
+      }
+      getName(TT) {
+        var wT, NT;
+        return null !== (wT = null === (NT = this.members.get(TT)) || void 0 === NT ? void 0 : NT.name) && void 0 !== wT ? wT : void 0
+      }
+      getSettings(TT) {
+        var wT;
+        return null === (wT = this.members.get(TT)) || void 0 === wT ? void 0 : wT.settings
+      }
+      getSetting(TT, wT) {
+        var NT;
+        return null === (NT = this.members.get(TT)) || void 0 === NT ? void 0 : NT.settings[wT]
+      }
+      clear() {
+        this.members.clear()
+      }
+    };
+    let oT = {};
+
+    function VT(TT) {
+      return oT[TT]
+    }
+    const hT = new yT.b;
+
+    function mT(TT) {
+      return hT.add(TT)
+    }
+
+    function WT(TT) {
+      hT.callEach(TT, "a roster listener")
+    }(0, YT.l)(rT.X, (TT => {
+      const wT = (0, xT.d)(rT.X, TT);
+      if (void 0 === wT) return;
+      const NT = wT.Zw.some((TT => {
+          let {
+            Iw: wT,
+            tw: NT
+          } = TT;
+          return null !== NT && GT.has(wT) && GT.getName(wT) !== NT
+        })),
+        {
+          added: yT,
+          removed: YT,
+          settingChanges: oT
+        } = GT.apply(wT),
+        VT = new Set;
+      for (const dT of oT)
+        for (const TT in dT.settings) VT.add(TT);
+      const hT = NT || yT.length > 0 || YT.length > 0;
+      (hT || VT.has("hideNameSeed")) && function() {
+        const TT = new Map;
+        for (const wT of GT.ids()) {
+          const NT = GT.getName(wT),
+            dT = GT.getSetting(wT, "hideNameSeed");
+          void 0 !== NT && void 0 !== dT && null !== dT && TT.set(NT, dT)
+        }
+        dT.c.replaceAll(TT)
+      }(), WT({
+        kind: "roster",
+        members: hT,
+        settings: VT
+      })
+    })), (0, YT.l)(rT.K, (TT => {
+      const wT = (0, xT.d)(rT.K, TT);
+      if (void 0 !== wT) {
+        for (const {
+            MN: TT,
+            uN: NT,
+            fN: dT
+          }
+          of wT) oT[TT] = {
+          ...oT[TT],
+          [NT]: dT
+        };
+        WT({
+          kind: "cosmetics",
+          updates: wT
+        })
+      }
+    })), (0, YT.g)((() => {
+      GT.clear(), oT = {}, dT.c.clear(), WT({
+        kind: "reset",
+        resume: !1
+      })
+    })), (0, YT.h)((() => {
+      GT.clear(), WT({
+        kind: "reset",
+        resume: !0
+      })
+    }))
+  },
+  54388: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      packetTapSource: () => mT
+    });
+    var dT = NT(2517),
+      yT = NT(41830),
+      rT = NT(7235),
+      xT = NT(42177),
+      YT = NT(39907),
+      GT = NT(26),
+      oT = (NT(1706), NT(40458), NT(7249));
+
+    function VT(TT) {
+      const wT = TT.host(),
+        NT = [],
+        dT = [NaN, NaN, NaN];
+      let rT = Number.MAX_SAFE_INTEGER,
+        xT = !1;
+      if (null !== wT && void 0 !== wT && wT.isCoreRunning)
+        if (wT.api.readPosition(wT.api.localId, dT)) {
+          xT = wT.chunks.isLoaded(dT[0], dT[1], dT[2]);
+          const TT = wT.api.apiView;
+          rT = Math.max(Math.abs(yT.r.localVel(TT, 0, 0)), Math.abs(yT.r.localVel(TT, 0, 1)), Math.abs(yT.r.localVel(TT, 0, 2))), xT || NT.push("the player's chunk isn't stored")
+        } else NT.push("the local player hasn't spawned");
+      else NT.push("no game session");
+      const YT = TT.header();
+      let VT = !0;
+      if (TT.rendererBound()) {
+        var hT, mT;
+        const TT = null !== (hT = null === YT || void 0 === YT ? void 0 : YT.firstView) && void 0 !== hT ? hT : oT.W.NotYet,
+          wT = null !== (mT = null === YT || void 0 === YT ? void 0 : YT.renderPending) && void 0 !== mT ? mT : 0;
+        TT === oT.W.NotYet && (VT = !1, NT.push("the first view hasn't drawn")), 0 !== wT && (VT = !1, NT.push(`${wT} renderer jobs pending`))
+      }
+      const WT = xT ? 0 : 1;
+      return {
+        gameState: GT.b.get("gameState"),
+        playerChunkReady: xT,
+        pendingChunks: WT,
+        pendingByQueue: {
+          playerChunk: WT
+        },
+        sceneReady: VT,
+        notReady: NT,
+        playerPosition: dT,
+        playerSpeed: rT
+      }
+    }
+    const hT = [
+      [0, 0, 0],
+      [1, 0, 0],
+      [-1, 0, 0],
+      [0, 1, 0],
+      [0, -1, 0],
+      [0, 0, 1],
+      [0, 0, -1]
+    ];
+
+    function mT(TT) {
+      const wT = () => {
+          const TT = (0, YT.k)();
+          return null !== TT && void 0 !== TT && TT.isCoreRunning ? TT : null
+        },
+        NT = [0, 0, 0];
+      return {
+        loadState: () => {
+          const NT = VT({
+              host: YT.k,
+              ...TT
+            }),
+            dT = wT(),
+            [rT, xT, GT] = NT.playerPosition;
+          let oT = 0;
+          if (dT && Number.isFinite(rT) && Number.isFinite(xT) && Number.isFinite(GT))
+            for (const [TT, wT, YT] of hT) dT.chunks.isLoaded(rT + TT * yT.A, xT + wT * yT.A, GT + YT * yT.A) || oT++;
+          else oT = 1;
+          return {
+            ...NT,
+            pendingChunks: oT,
+            pendingByQueue: {
+              ...NT.pendingByQueue,
+              toRequest: oT,
+              pending: 0
+            }
+          }
+        },
+        ticksRun: () => {
+          var wT, NT;
+          return null !== (wT = null === (NT = TT.header()) || void 0 === NT ? void 0 : NT.tickIndex) && void 0 !== wT ? wT : null
+        },
+        pose: () => {
+          const TT = wT();
+          if (null === TT || void 0 === TT || !TT.api.readPosition(TT.api.localId, NT)) return null;
+          const dT = TT.api.apiView;
+          return {
+            p: [NT[0], NT[1], NT[2]],
+            h: yT.r.heading(dT, 0),
+            pi: yT.r.pitch(dT, 0)
+          }
+        },
+        eye: () => {
+          const TT = wT();
+          if (!TT) return null;
+          const NT = TT.api.apiView;
+          return [yT.r.lNT(NT, 0, 0), yT.r.lNT(NT, 0, 1), yT.r.lNT(NT, 0, 2)]
+        },
+        look: TT => {
+          const NT = wT();
+          return !!NT && (NT.clientApi.turnCamera([TT[0], TT[1], TT[2]], 0), !0)
+        },
+        move: TT => {
+          var NT;
+          const dT = wT();
+          return null !== (NT = null === dT || void 0 === dT ? void 0 : dT.padMove(TT.x, TT.y, TT.speed, TT.headingOffset, TT.padBits, 0)) && void 0 !== NT && NT
+        },
+        blockAt: (TT, NT, dT) => {
+          const yT = wT();
+          return yT ? yT.chunks.mV(TT, NT, dT) : null
+        },
+        roomPlayers: () => xT.g.ids().length,
+        otherPlayerNames: () => {
+          var TT;
+          const NT = null === (TT = wT()) || void 0 === TT ? void 0 : TT.api.localId;
+          return xT.g.ids().filter((TT => +TT !== NT)).map((TT => xT.g.getName(TT))).filter((TT => !!TT))
+        },
+        clientOption: TT => dT.b.values[TT],
+        onTicks: TT => (0, rT.w)((wT => {
+          wT > 0 && TT()
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

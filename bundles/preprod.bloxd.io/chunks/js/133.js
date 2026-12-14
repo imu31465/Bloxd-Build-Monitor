@@ -1,26 +1,26 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  7256: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => ux
+  7326: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      default: () => MT
     });
-    var Kx = Hx(1857),
-      rx = Hx(76),
-      vx = Hx(1391),
-      Bx = Hx(1326),
-      ox = Hx(1319),
-      fx = Hx(2642),
-      cx = Hx(1845),
-      Tx = Hx(1781),
-      px = Hx(1317),
-      hx = Hx(25),
-      Px = Hx(1772),
-      Zx = Hx(1700),
-      jx = Hx(4914),
-      Yx = Hx(1870),
-      Sx = Hx(1482);
-    const dx = [{
+    var dT = NT(1901),
+      yT = NT(78),
+      rT = NT(1414),
+      xT = NT(1337),
+      YT = NT(1332),
+      GT = NT(2718),
+      oT = NT(1891),
+      VT = NT(1842),
+      hT = NT(1327),
+      mT = NT(26),
+      WT = NT(1828),
+      BT = NT(1763),
+      FT = NT(4999),
+      RT = NT(1920),
+      ST = NT(1513);
+    const AT = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,77 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      Gx = {
+      DT = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function ux() {
+    function MT() {
       const {
-        t: xx
-      } = (0, vx.J)(), Ex = (0, cx.useNavigatePreserveSearch)(), Hx = (0, Kx.r)(), {
-        isUserContextUpdating: ux
-      } = (0, Bx.c)(), ax = (0, fx.i)("studio"), Rx = (0, ox.k)(), tx = (Ax = Hx.pathname).startsWith(Yx.t) ? null : Ax.startsWith(Gx.docs) ? "docs" : Ax.startsWith(Gx.leaderboard) ? "leaderboard" : "myGames";
-      var Ax;
-      const bx = function(xx) {
-        return xx.startsWith(Yx.t) ? {
+        t: TT
+      } = (0, rT.G)(), wT = (0, oT.useNavigatePreserveSearch)(), NT = (0, dT.z)(), {
+        isUserContextUpdating: MT
+      } = (0, xT.b)(), uT = (0, GT.g)("studio"), fT = (0, YT.l)(), kT = (XT = NT.pathname).startsWith(RT.n) ? null : XT.startsWith(DT.docs) ? "docs" : XT.startsWith(DT.leaderboard) ? "leaderboard" : "myGames";
+      var XT;
+      const UT = function(TT) {
+        return TT.startsWith(RT.n) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: Gx.myGames
+          to: DT.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(Hx.pathname);
-      return (0, rx.useEffect)((() => {
-        hx.d.set({
+      }(NT.pathname);
+      return (0, yT.useEffect)((() => {
+        mT.b.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, Sx.jsxs)("div", {
+      }), []), (0, ST.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [ax && (0, Sx.jsx)("aside", {
+        children: [uT && (0, ST.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, Sx.jsx)(jx.e, {})
-        }), (0, Sx.jsxs)("div", {
+          children: (0, ST.jsx)(FT.d, {})
+        }), (0, ST.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, Sx.jsxs)("div", {
+          children: [(0, ST.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, Sx.jsx)(px.c, {
+            children: [(0, ST.jsx)(hT.c, {
               show: !0,
-              socialBarIsDocked: ax
-            }), (0, Sx.jsxs)("nav", {
+              socialBarIsDocked: uT
+            }), (0, ST.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, Sx.jsx)(Px.c, {
-                icon: bx.icon,
+              children: [(0, ST.jsx)(WT.e, {
+                icon: UT.icon,
                 onClick: () => {
-                  Ex(bx.to)
+                  wT(UT.to)
                 },
-                children: xx(bx.title)
-              }), (0, Sx.jsx)("div", {
+                children: TT(UT.title)
+              }), (0, ST.jsx)("div", {
                 className: "StudioNavTabs",
-                children: dx.map((Hx => (0, Sx.jsxs)(Px.ab, {
-                  active: tx === Hx.id,
-                  href: Gx[Hx.id],
+                children: AT.map((NT => (0, ST.jsxs)(WT.W, {
+                  active: kT === NT.id,
+                  href: DT[NT.id],
                   onClick: () => {
-                    Ex(Gx[Hx.id])
+                    wT(DT[NT.id])
                   },
-                  children: [(0, Sx.jsx)(Zx.c, {
-                    name: Hx.icon
-                  }), !Rx && xx(Hx.title)]
-                }, Hx.id)))
+                  children: [(0, ST.jsx)(BT.d, {
+                    name: NT.icon
+                  }), !fT && TT(NT.title)]
+                }, NT.id)))
               })]
             })]
-          }), (0, Sx.jsxs)("main", {
+          }), (0, ST.jsxs)("main", {
             className: "StudioBottom",
-            children: [ux && (0, Sx.jsx)("div", {
+            children: [MT && (0, ST.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, Sx.jsx)(Tx.d, {})
-            }), !ux && (0, Sx.jsx)("div", {
+              children: (0, ST.jsx)(VT.b, {})
+            }), !MT && (0, ST.jsx)("div", {
               className: "StudioContent",
-              children: (0, Sx.jsx)(Kx.d, {})
+              children: (0, ST.jsx)(dT.i, {})
             })]
           })]
         })]
@@ -112,4 +112,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

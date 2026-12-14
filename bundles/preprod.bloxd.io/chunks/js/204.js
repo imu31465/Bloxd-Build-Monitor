@@ -1,5003 +1,1880 @@
 export const id = 204;
 export const ids = [204];
 export const modules = {
-  11598: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => rx,
-      d: () => Bx,
-      e: () => ox,
-      f: () => fx
+  40532: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => xT
     });
-    var Kx = Hx(30);
-    const rx = "touchSprintChanged";
-    let vx = !0;
+    var dT = NT(11405),
+      yT = NT(2541),
+      rT = NT(1826);
 
-    function Bx() {
-      return vx
-    }
-
-    function ox(xx) {
-      xx !== vx && (vx = xx, Kx.l.ap(rx, xx))
-    }
-
-    function fx(xx, Ex) {
-      return null !== xx && null !== Ex && xx > Ex
+    function xT(TT) {
+      (0, yT.e)("shotDamageToShow", TT);
+      const wT = (0, dT.j)(TT);
+      (0, rT.i)("yourAttackHit", wT), (0, rT.i)("localGunHitmarker", TT), (0, rT.i)("damagedByOtherPlayer", wT)
     }
   },
-  43160: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => px,
-      h: () => Bx
+  40481: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT
     });
-    var Kx = Hx(12073),
-      rx = Hx(12047),
-      vx = Hx(468);
-    const Bx = {
-      "Maple Door": {
-        positions: [{
-          block: "Maple Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot1|open": {
-        positions: [{
-          block: "Maple Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot2|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot2|open": {
-        positions: [{
-          block: "Maple Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot3|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot3|open": {
-        positions: [{
-          block: "Maple Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot4|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot4|open": {
-        positions: [{
-          block: "Maple Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door": {
-        positions: [{
-          block: "Pine Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot1|open": {
-        positions: [{
-          block: "Pine Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot2|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot2|open": {
-        positions: [{
-          block: "Pine Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot3|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot3|open": {
-        positions: [{
-          block: "Pine Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot4|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot4|open": {
-        positions: [{
-          block: "Pine Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door": {
-        positions: [{
-          block: "Plum Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot1|open": {
-        positions: [{
-          block: "Plum Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot2|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot2|open": {
-        positions: [{
-          block: "Plum Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot3|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot3|open": {
-        positions: [{
-          block: "Plum Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot4|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot4|open": {
-        positions: [{
-          block: "Plum Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door": {
-        positions: [{
-          block: "Cedar Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot1|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot2|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot2|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot3|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot3|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot4|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot4|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door": {
-        positions: [{
-          block: "Aspen Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot1|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot2|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot2|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot3|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot3|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot4|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot4|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door": {
-        positions: [{
-          block: "Jungle Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot1|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot2|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot2|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot3|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot3|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot4|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot4|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door": {
-        positions: [{
-          block: "Palm Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot1|open": {
-        positions: [{
-          block: "Palm Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot2|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot2|open": {
-        positions: [{
-          block: "Palm Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot3|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot3|open": {
-        positions: [{
-          block: "Palm Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot4|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot4|open": {
-        positions: [{
-          block: "Palm Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door": {
-        positions: [{
-          block: "Pear Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot1|open": {
-        positions: [{
-          block: "Pear Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot2|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot2|open": {
-        positions: [{
-          block: "Pear Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot3|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot3|open": {
-        positions: [{
-          block: "Pear Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot4|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot4|open": {
-        positions: [{
-          block: "Pear Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door": {
-        positions: [{
-          block: "Cherry Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot1|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot2|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot2|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot3|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot3|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot4|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot4|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door": {
-        positions: [{
-          block: "Spectral Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot1|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot2|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot2|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot3|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot3|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot4|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot4|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door": {
-        positions: [{
-          block: "Mango Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot1|open": {
-        positions: [{
-          block: "Mango Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot2|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot2|open": {
-        positions: [{
-          block: "Mango Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot3|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot3|open": {
-        positions: [{
-          block: "Mango Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot4|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot4|open": {
-        positions: [{
-          block: "Mango Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "White Bed": {
-        positions: [{
-          block: "White Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "White Bed|meta|rot2": {
-        positions: [{
-          block: "White Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "White Bed|meta|rot3": {
-        positions: [{
-          block: "White Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "White Bed|meta|rot4": {
-        positions: [{
-          block: "White Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Bed": {
-        positions: [{
-          block: "Orange Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Orange Bed|meta|rot2": {
-        positions: [{
-          block: "Orange Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Bed|meta|rot3": {
-        positions: [{
-          block: "Orange Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Orange Bed|meta|rot4": {
-        positions: [{
-          block: "Orange Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Bed": {
-        positions: [{
-          block: "Magenta Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Magenta Bed|meta|rot2": {
-        positions: [{
-          block: "Magenta Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Bed|meta|rot3": {
-        positions: [{
-          block: "Magenta Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Magenta Bed|meta|rot4": {
-        positions: [{
-          block: "Magenta Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Bed": {
-        positions: [{
-          block: "Light Blue Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Blue Bed|meta|rot2": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Bed|meta|rot3": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Blue Bed|meta|rot4": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Bed": {
-        positions: [{
-          block: "Yellow Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Yellow Bed|meta|rot2": {
-        positions: [{
-          block: "Yellow Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Bed|meta|rot3": {
-        positions: [{
-          block: "Yellow Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Yellow Bed|meta|rot4": {
-        positions: [{
-          block: "Yellow Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Bed": {
-        positions: [{
-          block: "Lime Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Lime Bed|meta|rot2": {
-        positions: [{
-          block: "Lime Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Bed|meta|rot3": {
-        positions: [{
-          block: "Lime Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Lime Bed|meta|rot4": {
-        positions: [{
-          block: "Lime Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Bed": {
-        positions: [{
-          block: "Pink Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Pink Bed|meta|rot2": {
-        positions: [{
-          block: "Pink Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Bed|meta|rot3": {
-        positions: [{
-          block: "Pink Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Pink Bed|meta|rot4": {
-        positions: [{
-          block: "Pink Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Bed": {
-        positions: [{
-          block: "Gray Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Gray Bed|meta|rot2": {
-        positions: [{
-          block: "Gray Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Bed|meta|rot3": {
-        positions: [{
-          block: "Gray Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Gray Bed|meta|rot4": {
-        positions: [{
-          block: "Gray Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Bed": {
-        positions: [{
-          block: "Light Gray Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Gray Bed|meta|rot2": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Bed|meta|rot3": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Gray Bed|meta|rot4": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Bed": {
-        positions: [{
-          block: "Cyan Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Cyan Bed|meta|rot2": {
-        positions: [{
-          block: "Cyan Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Bed|meta|rot3": {
-        positions: [{
-          block: "Cyan Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Cyan Bed|meta|rot4": {
-        positions: [{
-          block: "Cyan Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Bed": {
-        positions: [{
-          block: "Purple Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Purple Bed|meta|rot2": {
-        positions: [{
-          block: "Purple Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Bed|meta|rot3": {
-        positions: [{
-          block: "Purple Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Purple Bed|meta|rot4": {
-        positions: [{
-          block: "Purple Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Bed": {
-        positions: [{
-          block: "Blue Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Blue Bed|meta|rot2": {
-        positions: [{
-          block: "Blue Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Bed|meta|rot3": {
-        positions: [{
-          block: "Blue Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Blue Bed|meta|rot4": {
-        positions: [{
-          block: "Blue Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Bed": {
-        positions: [{
-          block: "Brown Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Brown Bed|meta|rot2": {
-        positions: [{
-          block: "Brown Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Bed|meta|rot3": {
-        positions: [{
-          block: "Brown Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Brown Bed|meta|rot4": {
-        positions: [{
-          block: "Brown Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Bed": {
-        positions: [{
-          block: "Green Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Green Bed|meta|rot2": {
-        positions: [{
-          block: "Green Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Bed|meta|rot3": {
-        positions: [{
-          block: "Green Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Green Bed|meta|rot4": {
-        positions: [{
-          block: "Green Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Bed": {
-        positions: [{
-          block: "Red Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Red Bed|meta|rot2": {
-        positions: [{
-          block: "Red Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Bed|meta|rot3": {
-        positions: [{
-          block: "Red Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Red Bed|meta|rot4": {
-        positions: [{
-          block: "Red Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Bed": {
-        positions: [{
-          block: "Black Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Black Bed|meta|rot2": {
-        positions: [{
-          block: "Black Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Bed|meta|rot3": {
-        positions: [{
-          block: "Black Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Black Bed|meta|rot4": {
-        positions: [{
-          block: "Black Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Tall Grass": {
-        positions: [{
-          block: "Tall Grass",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "Tall Grass|Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Tall Grass": {
-        positions: [{
-          block: "Jungle Tall Grass",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "Jungle Tall Grass|Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "White Strongbed": {
-        positions: [{
-          block: "White Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "White Strongbed|meta|rot2": {
-        positions: [{
-          block: "White Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "White Strongbed|meta|rot3": {
-        positions: [{
-          block: "White Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "White Strongbed|meta|rot4": {
-        positions: [{
-          block: "White Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Strongbed": {
-        positions: [{
-          block: "Orange Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Orange Strongbed|meta|rot2": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Strongbed|meta|rot3": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Orange Strongbed|meta|rot4": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Strongbed": {
-        positions: [{
-          block: "Magenta Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Magenta Strongbed|meta|rot2": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Strongbed|meta|rot3": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Magenta Strongbed|meta|rot4": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Strongbed": {
-        positions: [{
-          block: "Light Blue Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Blue Strongbed|meta|rot2": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Strongbed|meta|rot3": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Blue Strongbed|meta|rot4": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Strongbed": {
-        positions: [{
-          block: "Yellow Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Yellow Strongbed|meta|rot2": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Strongbed|meta|rot3": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Yellow Strongbed|meta|rot4": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Strongbed": {
-        positions: [{
-          block: "Lime Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Lime Strongbed|meta|rot2": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Strongbed|meta|rot3": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Lime Strongbed|meta|rot4": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Strongbed": {
-        positions: [{
-          block: "Pink Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Pink Strongbed|meta|rot2": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Strongbed|meta|rot3": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Pink Strongbed|meta|rot4": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Strongbed": {
-        positions: [{
-          block: "Gray Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Gray Strongbed|meta|rot2": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Strongbed|meta|rot3": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Gray Strongbed|meta|rot4": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Strongbed": {
-        positions: [{
-          block: "Light Gray Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Gray Strongbed|meta|rot2": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Strongbed|meta|rot3": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Gray Strongbed|meta|rot4": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Strongbed": {
-        positions: [{
-          block: "Cyan Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Cyan Strongbed|meta|rot2": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Strongbed|meta|rot3": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Cyan Strongbed|meta|rot4": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Strongbed": {
-        positions: [{
-          block: "Purple Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Purple Strongbed|meta|rot2": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Strongbed|meta|rot3": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Purple Strongbed|meta|rot4": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Strongbed": {
-        positions: [{
-          block: "Blue Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Blue Strongbed|meta|rot2": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Strongbed|meta|rot3": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Blue Strongbed|meta|rot4": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Strongbed": {
-        positions: [{
-          block: "Brown Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Brown Strongbed|meta|rot2": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Strongbed|meta|rot3": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Brown Strongbed|meta|rot4": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Strongbed": {
-        positions: [{
-          block: "Green Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Green Strongbed|meta|rot2": {
-        positions: [{
-          block: "Green Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Strongbed|meta|rot3": {
-        positions: [{
-          block: "Green Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Green Strongbed|meta|rot4": {
-        positions: [{
-          block: "Green Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Strongbed": {
-        positions: [{
-          block: "Red Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Red Strongbed|meta|rot2": {
-        positions: [{
-          block: "Red Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Strongbed|meta|rot3": {
-        positions: [{
-          block: "Red Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Red Strongbed|meta|rot4": {
-        positions: [{
-          block: "Red Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Strongbed": {
-        positions: [{
-          block: "Black Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Black Strongbed|meta|rot2": {
-        positions: [{
-          block: "Black Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Strongbed|meta|rot3": {
-        positions: [{
-          block: "Black Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Black Strongbed|meta|rot4": {
-        positions: [{
-          block: "Black Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Leaf Bed": {
-        positions: [{
-          block: "Leaf Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Leaf Bed|meta|rot2": {
-        positions: [{
-          block: "Leaf Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Leaf Bed|meta|rot3": {
-        positions: [{
-          block: "Leaf Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Leaf Bed|meta|rot4": {
-        positions: [{
-          block: "Leaf Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Vending Machine": {
-        positions: [{
-          block: "Vending Machine",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot2": {
-        positions: [{
-          block: "Vending Machine|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot2",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot3": {
-        positions: [{
-          block: "Vending Machine|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot4": {
-        positions: [{
-          block: "Vending Machine|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot4",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      ...ox("White"),
-      ...ox("Orange"),
-      ...ox("Magenta"),
-      ...ox("Light Blue"),
-      ...ox("Yellow"),
-      ...ox("Lime"),
-      ...ox("Pink"),
-      ...ox("Gray"),
-      ...ox("Light Gray"),
-      ...ox("Cyan"),
-      ...ox("Purple"),
-      ...ox("Blue"),
-      ...ox("Brown"),
-      ...ox("Green"),
-      ...ox("Red"),
-      ...ox("Black"),
-      ...ox("Draugr"),
-      ...ox("Skull"),
-      ...ox("Rainbow"),
-      ...fx("Sheep"),
-      ...fx("Cow"),
-      ...fx("Pig"),
-      ...fx("Horse"),
-      ...fx("Camel"),
-      ...fx("Wolf"),
-      ...fx("Deer"),
-      ...fx("Wildcat"),
-      ...cx("Radar"),
-      ...cx("Inactive Radar"),
-      ...cx("Active Radar"),
-      ...Tx("Magenta"),
-      ...Tx("Light Gray"),
-      ...Tx("Red"),
-      ...Tx("White"),
-      ...Tx("Orange"),
-      ...Tx("Light Blue"),
-      ...Tx("Yellow"),
-      ...Tx("Lime"),
-      ...Tx("Pink"),
-      ...Tx("Gray"),
-      ...Tx("Cyan"),
-      ...Tx("Purple"),
-      ...Tx("Blue"),
-      ...Tx("Brown"),
-      ...Tx("Green"),
-      ...Tx("Black"),
-      "Auto Miner": {
-        positions: [{
-          block: "Auto Miner",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body",
-          x: 0,
-          y: 1,
-          z: -1
-        }, {
-          block: "_Auto Miner Drill Front",
-          x: 0,
-          y: 1,
-          z: -2
-        }, {
-          block: "_Auto Miner Drill Back",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front",
-          x: 0,
-          y: 0,
-          z: -2
-        }]
-      },
-      "Auto Miner|meta|rot2": {
-        positions: [{
-          block: "Auto Miner|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot2",
-          x: -1,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot2",
-          x: -2,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot2",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot2",
-          x: -2,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Auto Miner|meta|rot3": {
-        positions: [{
-          block: "Auto Miner|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 1
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 2
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 2
-        }]
-      },
-      "Auto Miner|meta|rot4": {
-        positions: [{
-          block: "Auto Miner|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot4",
-          x: 1,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot4",
-          x: 2,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot4",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot4",
-          x: 2,
-          y: 0,
-          z: 0
-        }]
-      },
-      ... function() {
-        const xx = "Lunite Auto Miner";
-        return {
-          [xx]: {
-            positions: [{
-              block: xx,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body",
-              x: 0,
-              y: 1,
-              z: -1
-            }, {
-              block: "_Lunite Auto Miner Drill Front",
-              x: 0,
-              y: 1,
-              z: -2
-            }, {
-              block: "_Lunite Auto Miner Drill Back",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front",
-              x: 0,
-              y: 0,
-              z: -2
-            }]
-          },
-          [`${xx}|meta|rot2`]: {
-            positions: [{
-              block: `${xx}|meta|rot2`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot2",
-              x: -1,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot2",
-              x: -2,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot2",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot2",
-              x: -2,
-              y: 0,
-              z: 0
-            }]
-          },
-          [`${xx}|meta|rot3`]: {
-            positions: [{
-              block: `${xx}|meta|rot3`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 1
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 2
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot3",
-              x: 0,
-              y: 0,
-              z: 2
-            }]
-          },
-          [`${xx}|meta|rot4`]: {
-            positions: [{
-              block: `${xx}|meta|rot4`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot4",
-              x: 1,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot4",
-              x: 2,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot4",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot4",
-              x: 2,
-              y: 0,
-              z: 0
-            }]
-          }
-        }
-      }(),
-      ... function() {
-        const xx = {
-            1: xx => ({
-              x: 0,
-              z: xx
-            }),
-            2: xx => ({
-              x: xx,
-              z: 0
-            }),
-            3: xx => ({
-              x: 0,
-              z: -xx
-            }),
-            4: xx => ({
-              x: -xx,
-              z: 0
-            })
-          },
-          Ex = {};
-        for (let Hx = 1; Hx <= 4; Hx++) {
-          const rx = 1 === Hx ? "" : `|meta|rot${Hx}`;
-          Ex[`${Kx.b[0].block}${rx}`] = {
-            positions: Kx.b.map((Ex => {
-              let {
-                block: Kx,
-                y: vx,
-                z: Bx
-              } = Ex;
-              return {
-                block: `${Kx}${rx}`,
-                y: vx,
-                ...xx[Hx](Bx)
-              }
-            }))
-          }
-        }
-        return Ex
-      }(),
-      ... function() {
-        const xx = {};
-        for (let Ex = 1; Ex <= Kx.o; Ex++) {
-          const Hx = (0, Kx.oc)(Ex),
-            rx = Kx.q[Ex - 1],
-            vx = [{
-              block: Hx,
-              x: 0,
-              y: 0,
-              z: 0
-            }];
-          for (const xx of Kx.i)
-            for (let Ex = 1; Ex <= rx; Ex++) {
-              if ("southwest" === xx && 1 === Ex) continue;
-              const {
-                x: Hx,
-                z: rx
-              } = Kx.m[xx];
-              vx.push({
-                block: (0, Kx.kc)(xx, Ex),
-                x: Hx,
-                y: Ex - 1,
-                z: rx
-              })
-            }
-          xx[Hx] = {
-            positions: vx
-          }
-        }
-        return xx
-      }(),
-      "Solar Panel": {
-        positions: [{
-          block: "Solar Panel",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE",
-          x: 1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NW",
-          x: 0,
-          y: 0,
-          z: -1
-        }, {
-          block: "_Solar Panel NE",
-          x: 1,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Solar Panel|meta|rot2": {
-        positions: [{
-          block: "Solar Panel|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot2",
-          x: 0,
-          y: 0,
-          z: -1
-        }, {
-          block: "_Solar Panel NW|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NE|meta|rot2",
-          x: -1,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Solar Panel|meta|rot3": {
-        positions: [{
-          block: "Solar Panel|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot3",
-          x: -1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NW|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }, {
-          block: "_Solar Panel NE|meta|rot3",
-          x: -1,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Solar Panel|meta|rot4": {
-        positions: [{
-          block: "Solar Panel|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 1
-        }, {
-          block: "_Solar Panel NW|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NE|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Homestead Core": {
-        positions: [{
-          block: "Homestead Core",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Homestead Core Mid",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Homestead Core Top",
-          x: 0,
-          y: 2,
-          z: 0
-        }]
-      }
-    };
+    var dT = NT(136),
+      yT = NT(26),
+      rT = NT(2541),
+      xT = NT(1693),
+      YT = NT(1891);
 
-    function ox(xx) {
-      return {
-        [`${xx} Banner`]: {
-          positions: [{
-            block: `${xx} Banner`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot1|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot2|bot`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot2|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot2|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot3|bot`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot3|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot3|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot4|bot`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot4|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot4|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot1|side`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot1|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot1|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot2|side`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot2|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot2|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot3|side`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot3|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot3|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot4|side`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot4|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot4|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot1|top`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot1|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot2|top`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot2|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot2|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot3|top`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot3|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot3|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${xx} Banner|meta|rot4|top`]: {
-          positions: [{
-            block: `${xx} Banner|meta|rot4|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${xx} Banner Flag|meta|rot4|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        }
-      }
-    }
-
-    function fx(xx) {
-      const Ex = (0, vx.dc)(xx);
-      return {
-        [Ex]: {
-          positions: [{
-            block: Ex,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${Ex} Top Left`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${Ex} Top Right`,
-            x: -1,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${Ex} Bottom Right`,
-            x: -1,
-            y: 0,
-            z: 0
-          }]
-        },
-        [`${Ex}|meta|rot2`]: {
-          positions: [{
-            block: `${Ex}|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${Ex} Top Left|meta|rot2`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${Ex} Top Right|meta|rot2`,
-            x: 0,
-            y: 1,
-            z: 1
-          }, {
-            block: `_${Ex} Bottom Right|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 1
-          }]
-        },
-        [`${Ex}|meta|rot3`]: {
-          positions: [{
-            block: `${Ex}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${Ex} Top Left|meta|rot3`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${Ex} Top Right|meta|rot3`,
-            x: 1,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${Ex} Bottom Right|meta|rot3`,
-            x: 1,
-            y: 0,
-            z: 0
-          }]
-        },
-        [`${Ex}|meta|rot4`]: {
-          positions: [{
-            block: `${Ex}|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${Ex} Top Left|meta|rot4`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${Ex} Top Right|meta|rot4`,
-            x: 0,
-            y: 1,
-            z: -1
-          }, {
-            block: `_${Ex} Bottom Right|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: -1
-          }]
-        }
-      }
-    }
-
-    function cx(xx) {
-      const Ex = `_${xx} Back`,
-        Hx = `_${xx} Dish`;
-      return {
-        [xx]: {
-          positions: [{
-            block: xx,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: Ex,
-            x: 0,
-            y: 0,
-            z: -1
-          }, {
-            block: Hx,
-            x: 0,
-            y: 1,
-            z: -1
-          }]
-        },
-        [`${xx}|meta|rot2`]: {
-          positions: [{
-            block: `${xx}|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${Ex}|meta|rot2`,
-            x: -1,
-            y: 0,
-            z: 0
-          }, {
-            block: `${Hx}|meta|rot2`,
-            x: -1,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${xx}|meta|rot3`]: {
-          positions: [{
-            block: `${xx}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${Ex}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 1
-          }, {
-            block: `${Hx}|meta|rot3`,
-            x: 0,
-            y: 1,
-            z: 1
-          }]
-        },
-        [`${xx}|meta|rot4`]: {
-          positions: [{
-            block: `${xx}|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${Ex}|meta|rot4`,
-            x: 1,
-            y: 0,
-            z: 0
-          }, {
-            block: `${Hx}|meta|rot4`,
-            x: 1,
-            y: 1,
-            z: 0
-          }]
-        }
-      }
-    }
-
-    function Tx(xx) {
-      const Ex = `Small ${xx} Pod`;
-      return {
-        [Ex]: {
-          positions: [{
-            block: Ex,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_Small ${xx} Pod Mid`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_Small ${xx} Pod Top`,
-            x: 0,
-            y: 2,
-            z: 0
-          }]
-        }
-      }
-    }
-    for (const hx in Bx) {
-      for (const xx of Bx[hx].positions)
-        if (xx.id = rx.h[xx.block].id, hx === xx.block && (0 !== xx.x || 0 !== xx.y || 0 !== xx.z)) throw new Error(`Multiblock "${hx}" has main block "${xx.block}" at non-origin position (${xx.x}, ${xx.y}, ${xx.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      Bx[rx.h[hx].id] = Bx[hx]
-    }
-    const px = {};
-    for (const hx in Bx)
-      for (const {
-          block: xx,
-          x: Ex,
-          y: Hx,
-          z: Kx
-        }
-        of Bx[hx].positions) {
-        const vx = {
-          mainMultiblock: hx,
-          compX: Ex,
-          compY: Hx,
-          compZ: Kx
-        };
-        px[xx] = vx, px[rx.h[xx].id] = vx
-      }
-  },
-  43313: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => fx,
-      d: () => ox
-    });
-    var Kx = Hx(12047),
-      rx = Hx(12104),
-      vx = Hx(12109);
-    const Bx = rx.m.map((xx => {
-      let {
-        dx: Ex,
-        dz: Hx
-      } = xx;
-      return [Ex, 0, Hx]
-    }));
-
-    function ox(xx) {
-      const Ex = Kx.h[xx];
-      return !!Ex && xx !== Kx.d && !Ex.model && !Ex.Th && !1 !== Ex.solid && !Ex.sj
-    }
-    class fx {
-      constructor(xx) {
-        this.model = xx, this.reshapeOffsets = [...Bx, [0, -1, 0]]
-      }
-      handles(xx) {
-        const Ex = Kx.h[xx];
-        return (null === Ex || void 0 === Ex ? void 0 : Ex.model) === this.model && void 0 !== Ex.attachedTop
-      }
-      affects(xx) {
-        return this.handles(xx) || ox(xx) || (0, vx.v)(Kx.h[xx])
-      }
-      shape(xx, Ex, Hx, Bx, fx) {
-        let cx = this.handles(xx(Ex, Hx + 1, Bx)) ? rx.g : 0;
-        return rx.m.forEach(((fx, Tx) => {
-          let {
-            dx: px,
-            dz: hx
-          } = fx;
-          const Px = xx(Ex + px, Hx, Bx + hx);
-          (this.handles(Px) || ox(Px) || function(xx, Ex) {
-            const Hx = Kx.h[xx];
-            return (0, vx.v)(Hx) && (0, vx.q)(Hx.meta.rot) === (0 !== rx.m[Ex].dx)
-          }(Px, Tx)) && (cx |= 1 << Tx)
-        })), (0, Kx.l)((0, rx.h)(Kx.h[fx].meta.rootName, cx))
+    function GT() {
+      const TT = (0, YT.useNavigatePreserveSearch)(),
+        {
+          gameNameWithVariation: wT,
+          review: NT
+        } = (0, rT.m)("connectedGame");
+      return () => {
+        NT ? (0, YT.navigateToHomePage)() : (0, xT.qb)((() => {
+          (0, yT.f)("inGameReplay"), TT((0, dT.c)(wT))
+        }), "video_start")
       }
     }
   },
-  43284: (xx, Ex, Hx) => {
-    function Kx(xx, Ex) {
-      var Hx;
-      Ex || (Ex = {});
-      const Kx = null !== (Hx = Ex.customAttributes) && void 0 !== Hx ? Hx : {};
-      var rx, vx, Bx;
-      "Gun" === (null === xx || void 0 === xx ? void 0 : xx.type) && (Kx.shotsLeft = null !== (rx = null !== (vx = Kx.shotsLeft) && void 0 !== vx ? vx : null === (Bx = Kx.gunStats) || void 0 === Bx ? void 0 : Bx.clipSize) && void 0 !== rx ? rx : xx.clipSize);
-      if (Kx.enchantmentTier && (Kx.enchantmentTier = Kx.enchantmentTier.toString()), Kx.enchantments)
-        for (const px in Kx.enchantments) {
-          const xx = Kx.enchantments[px];
-          if ("number" !== typeof xx) {
-            const Ex = parseInt(xx);
-            isNaN(Ex) || Ex < 0 ? Kx.enchantments[px] = void 0 : Kx.enchantments[px] = Ex > 1e9 ? 1e9 : Ex
-          }
-        }
-      if (Kx.enchantmentData)
-        for (const px in Kx.enchantmentData) {
-          const xx = Kx.enchantmentData[px];
-          if (!xx) continue;
-          if ("object" !== typeof xx) {
-            Kx.enchantmentData[px] = void 0;
-            continue
-          }
-          const Ex = xx.icon,
-            Hx = xx.description;
-          var ox, fx, cx, Tx;
-          if ("string" !== typeof Ex) Kx.enchantmentData[px].icon = null !== (ox = null === Ex || void 0 === Ex || null === (fx = Ex.toString) || void 0 === fx ? void 0 : fx.call(Ex)) && void 0 !== ox ? ox : void 0;
-          if ("string" !== typeof Hx) Kx.enchantmentData[px].description = null !== (cx = null === Hx || void 0 === Hx || null === (Tx = Hx.toString) || void 0 === Tx ? void 0 : Tx.call(Hx)) && void 0 !== cx ? cx : void 0
-        }
-      return Ex.customAttributes = Kx, Ex
+  42446: (TT, wT, NT) => {
+    function dT(TT) {
+      return "CubeBlock" === TT || "SlabBlock" === TT || "StairsBlock" === TT
     }
-    Hx.d(Ex, {
-      c: () => Kx
+
+    function yT(TT) {
+      return dT(TT) || "TwoDBlock" === TT
+    }
+    NT.d(wT, {
+      c: () => dT,
+      e: () => yT
     })
   },
-  43307: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Rx,
-      e: () => fx,
-      h: () => tx
+  11561: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT
     });
-    var Kx = Hx(12047),
-      rx = Hx(12090),
-      vx = Hx(43313);
-    const Bx = (0, Kx.l)("Noticeboard"),
-      ox = (0, Kx.l)("Standing Noticeboard|meta|rot4|lrud");
-
-    function fx(xx) {
-      return Bx <= xx && xx <= ox
-    }
-    const cx = new Uint8Array(ox - Bx + 1);
-    for (let Ax = Bx; Ax <= ox; Ax++) cx[Ax - Bx] = (0, rx.q)(Kx.h[Ax].meta.metaStr);
-    const Tx = 64,
-      px = Tx * Tx,
-      [hx, Px, Zx, jx] = [0, 1, 2, 3];
-
-    function Yx(xx) {
-      var Ex, Hx;
-      return "string" === typeof(null === xx || void 0 === xx || null === (Ex = xx.persisted) || void 0 === Ex || null === (Hx = Ex.shared) || void 0 === Hx ? void 0 : Hx.text)
-    }
-
-    function Sx(xx, Ex) {
-      let [Hx, , Kx] = Ex;
-      const [vx, , Bx] = rx.v[xx][Px];
-      return Hx * vx + Kx * Bx
-    }
-
-    function dx(xx, Ex, Hx) {
-      return Hx[1] - Ex[1] || Sx(xx, Ex) - Sx(xx, Hx)
-    }
-
-    function Gx(xx, Ex, Hx, vx, ox) {
-      var fx;
-      let Tx = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : xx(Ex[0], Ex[1], Ex[2]);
-      if (!(cx[Tx - Bx] & 1 << Hx)) return null;
-      const [px, hx, Px] = rx.v[ox][Hx], Zx = [Ex[0] + px, Ex[1] + hx, Ex[2] + Px], jx = xx(Zx[0], Zx[1], Zx[2]), Yx = null === (fx = Kx.h[jx]) || void 0 === fx ? void 0 : fx.meta;
-      return (null === Yx || void 0 === Yx ? void 0 : Yx.rootId) === vx && Yx.rot === ox && cx[jx - Bx] & 1 << (1 ^ Hx) ? Zx : null
-    }
-
-    function ux(xx, Ex, Hx, vx) {
-      const Bx = xx(Ex, Hx, vx);
-      if (!fx(Bx)) return null;
-      const {
-        rootId: ox,
-        rot: cx
-      } = Kx.h[Bx].meta, px = (Ex, Hx) => {
-        let Kx = Ex,
-          rx = 1;
-        for (let vx = Gx(xx, Kx, Hx, ox, cx); vx && rx < Tx; vx = Gx(xx, Kx, Hx, ox, cx)) Kx = vx, rx++;
-        return {
-          end: Kx,
-          cells: rx
-        }
-      }, Yx = px(px([Ex, Hx, vx], hx).end, Zx).end, Sx = px(Yx, Px).cells, [dx, , ux] = rx.v[cx][Px];
-      let ax = 1;
-      xx: for (; ax < Tx; ax++)
-        for (let Ex = 0; Ex < Sx; Ex++)
-          if (!Gx(xx, [Yx[0] + dx * Ex, Yx[1] - ax + 1, Yx[2] + ux * Ex], jx, ox, cx)) break xx;
-      return {
-        anchor: Yx,
-        rootId: ox,
-        rot: cx,
-        width: Sx,
-        height: ax
+    var dT = NT(26),
+      yT = NT(2834),
+      rT = NT(1720),
+      xT = NT(1777),
+      YT = NT(6197);
+    const GT = async () => {
+      if ((0, xT.j)()) {
+        if (!0 !== await rT.NotificationProvider.showPromptPopup({
+            title: "controller:menusLeaveGameTitle",
+            confirmText: "controller:menusLeaveGameLeave",
+            cancelText: "controller:menusLeaveGameStay",
+            destructive: !0
+          }).getResult() || "inGame" !== dT.b.get("gameState")) return
       }
-    }
-
-    function ax(xx, Ex) {
-      for (const Hx of function(xx) {
-          let {
-            anchor: Ex,
-            rot: Hx,
-            width: Kx,
-            height: vx
-          } = xx;
-          const [Bx, , ox] = rx.v[Hx][Px], fx = [];
-          for (let rx = 0; rx < vx; rx++)
-            for (let xx = 0; xx < Kx; xx++) fx.push([Ex[0] + Bx * xx, Ex[1] - rx, Ex[2] + ox * xx]);
-          return fx
-        }(xx))
-        if (Yx(Ex(Hx[0], Hx[1], Hx[2]))) return Hx;
-      return null
-    }
-
-    function Rx(xx, Ex, Hx, rx, vx) {
-      const Bx = xx(Hx, rx, vx);
-      if (!fx(Bx)) return null;
-      const {
-        rootId: ox,
-        rot: cx
-      } = Kx.h[Bx].meta, Tx = [
-        [Hx, rx, vx]
-      ], hx = new Set([Tx[0].join()]);
-      let Px = Tx[0],
-        Zx = null;
-      for (let Kx = 0; Kx < Tx.length; Kx++) {
-        const Hx = Tx[Kx];
-        if (dx(cx, Hx, Px) < 0 && (Px = Hx), Yx(Ex(Hx[0], Hx[1], Hx[2]))) {
-          const Ex = ux(xx, Hx[0], Hx[1], Hx[2]);
-          (!Zx || dx(cx, Ex.anchor, Zx.anchor) < 0) && (Zx = Ex)
-        }
-        for (let Ex = 0; Ex < 4 && Tx.length < px; Ex++) {
-          const Kx = Gx(xx, Hx, Ex, ox, cx);
-          Kx && !hx.has(Kx.join()) && (hx.add(Kx.join()), Tx.push(Kx))
-        }
-      }
-      return Zx ??= ux(xx, Px[0], Px[1], Px[2]), {
-        cells: Tx,
-        topLeft: Px,
-        rect: Zx,
-        textCell: ax(Zx, Ex)
-      }
-    }
-
-    function tx(xx, Ex, Hx, Bx, ox) {
-      if (null !== Hx && fx(Hx)) {
-        const {
-          rootName: xx,
-          rot: Ex
-        } = Kx.h[Hx].meta;
-        if (rx.v[Ex].some((xx => {
-            let [Ex, Hx, Kx] = xx;
-            return Ex === Bx[0] && Hx === Bx[1] && Kx === Bx[2]
-          }))) return {
-          root: xx,
-          rot: Ex
-        }
-      }
-      const [cx, Tx] = rx.l[ox], px = xx(Ex[0] - cx, Ex[1], Ex[2] - Tx);
-      return {
-        root: (0, vx.d)(px) ? rx.A : rx.z,
-        rot: ox
-      }
+      const TT = await (0, YT.e)();
+      "stay" !== TT && "inGame" === dT.b.get("gameState") && ("save" === TT && (0, YT.i)(), (0, yT.g)())
     }
   },
-  43304: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Kx
+  64133: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => Hw
     });
-    const Kx = {
-      IT: 1,
-      fluidDrag: -1,
-      fluidDragHorizontal: -1,
-      fluidDragVertical: -1,
-      gravityMultiplier: 2,
-      width: .5,
-      height: 1.8,
-      canRun: !0,
-      jumpMultiplier: 1,
-      upwardImpulseOnUse: 0,
-      canAutoStep: !0,
-      canAutoStepByBlock: {},
-      riderOffset: [0, 0, 0],
-      pose: "standing",
-      effect: null,
-      standingFriction: 5,
-      maxPushDistance: 0,
-      movementForceMultiplier: 1,
-      disableBaseMovement: !1,
-      speedMultiplier: 1,
-      landSpeedMultiplier: 1,
-      fluidSpeedMultiplier: 1,
-      airSpeedMultiplier: 1,
-      speedMultiplierByBlock: {},
-      disableFootstepSounds: !1,
-      horizontalBounciness: 0,
-      verticalBounciness: 0,
-      minHorizontalSpeedToBounce: 0,
-      minVerticalSpeedToBounce: 0,
-      horizontalImpactCameraShake: null,
-      verticalImpactCameraShake: null,
-      steering: null,
-      fixedHeading: null,
-      fluidSkip: null,
-      airborneMode: null,
-      airborneMovement: null,
-      airborneFallSpeedLimit: null
-    }
-  },
-  43297: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Mx,
-      f: () => yx,
-      i: () => gx,
-      k: () => Wx,
-      n: () => lx
-    });
-    var Kx = Hx(8841),
-      rx = Hx(12047),
-      vx = Hx(43304),
-      Bx = Hx(468);
-    const ox = {
-        IT: .25,
-        fluidDrag: 2,
-        fluidDragHorizontal: 0,
-        fluidDragVertical: 2,
-        gravityMultiplier: 2,
-        width: .5,
-        height: 1.2,
-        canRun: !1,
-        jumpMultiplier: 0,
-        canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(Bx.Cc.map((xx => [xx, !0]))),
-        pose: "sitting",
-        effect: {
-          name: "Boating",
-          icon: "Boating"
-        },
-        speedMultiplier: .25,
-        fluidSpeedMultiplier: 40,
-        airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(Bx.Cc.map((xx => [xx, 40]))),
-        movementForceMultiplier: .03,
-        maxPushDistance: 7.3,
-        standingFriction: .4,
-        disableFootstepSounds: !0
-      },
-      fx = {
-        [Kx.h.WOOD]: {},
-        [Kx.h.OBSIDIAN]: {
-          effect: {
-            name: "Boating",
-            icon: "Obsidian Boating"
-          }
-        },
-        [Kx.h.SPEED]: {
-          fluidSpeedMultiplier: 60,
-          airSpeedMultiplier: 56,
-          movementForceMultiplier: .07,
-          steering: {
-            turnRate: 1.6,
-            corneringSpeedDamping: .2,
-            gripStrength: 4.5,
-            gripInFluid: !0
-          },
-          horizontalBounciness: .2,
-          fluidDragVertical: 1,
-          fluidSkip: {
-            minSpeed: 11,
-            launchSpeedFraction: .4,
-            launchApproachRate: 25
-          }
-        }
-      },
-      cx = {
-        turnRate: 3,
-        corneringSpeedDamping: .25,
-        gripStrength: 10,
-        gripInFluid: !1
-      },
-      Tx = {
-        IT: 2.5,
-        fluidDrag: 1,
-        fluidDragHorizontal: 1,
-        fluidDragVertical: 0,
-        gravityMultiplier: 3,
-        width: .25,
-        height: 1.1,
-        canRun: !1,
-        jumpMultiplier: 2.25,
-        canAutoStep: !0,
-        riderOffset: [0, .25, -.5],
-        pose: "driving",
-        effect: {
-          name: "Driving",
-          icon: "Red Kart"
-        },
-        speedMultiplier: 12,
-        fluidSpeedMultiplier: .4 / 12,
-        movementForceMultiplier: .5,
-        maxPushDistance: 10,
-        standingFriction: 2,
-        disableFootstepSounds: !0,
-        horizontalBounciness: .6,
-        steering: cx
-      },
-      px = {
-        ...cx,
-        gripStrength: 5,
-        turnRate: 2.2
-      },
-      hx = {
-        IT: 3,
-        gravityMultiplier: 4,
-        jumpMultiplier: 3,
-        speedMultiplier: 10,
-        fluidSpeedMultiplier: .04,
-        riderOffset: [0, .25, -.2],
-        effect: {
-          name: "Driving",
-          icon: "Off Roader"
-        },
-        horizontalBounciness: .3,
-        verticalBounciness: .4,
-        steering: px,
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .025,
-          maxIntensity: .5,
-          durationMs: 250
-        }
+    var dT = NT(78);
+    const yT = "bedwarsLobby";
+    var rT = NT(4103),
+      xT = NT(64140),
+      YT = NT(1318),
+      GT = NT.n(YT),
+      oT = NT(425),
+      VT = NT(414),
+      hT = NT(706),
+      mT = NT(26),
+      WT = NT(11561),
+      BT = NT(2541),
+      FT = NT(1763),
+      RT = NT(2445),
+      ST = NT(1828),
+      AT = NT(1414),
+      DT = NT(64148),
+      MT = NT(64150),
+      uT = NT(2628),
+      fT = NT(40498),
+      kT = NT(64154),
+      XT = NT(37395),
+      UT = NT(1513);
+    const lT = "bedwarsOverlays:",
+      bT = {
+        void: `${lT}diedVoid`,
+        fall: `${lT}diedFall`,
+        mob: `${lT}diedMob`,
+        other: "respawnPage:youDied"
       };
 
-    function Px(xx, Ex) {
-      return {
-        ...hx,
-        speedMultiplier: Ex,
-        fluidSpeedMultiplier: .02,
-        effect: {
-          name: "Driving",
-          icon: xx
-        },
-        horizontalBounciness: 0,
-        steering: {
-          ...px,
-          turnRate: 1.65
-        }
-      }
-    }
-    const Zx = {
-      [Kx.j.KART]: {},
-      [Kx.j.OFF_ROADER]: hx,
-      [Kx.j.CAR]: {
-        IT: 2.75,
-        gravityMultiplier: 3.5,
-        jumpMultiplier: 2.625,
-        speedMultiplier: 11,
-        fluidSpeedMultiplier: .0367,
-        riderOffset: [0, 0, -.25],
-        effect: {
-          name: "Driving",
-          icon: "Light Blue Car"
-        },
-        horizontalBounciness: .45,
-        steering: {
-          ...cx,
-          gripStrength: 7.5,
-          turnRate: 2.6
-        },
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .0125,
-          maxIntensity: .25,
-          durationMs: 250
-        },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((xx => [xx, .6])))
-      },
-      [Kx.j.GOLD_MINING_DRILL]: Px("Gold Mining Drill", 5),
-      [Kx.j.IRON_MINING_DRILL]: Px("Iron Mining Drill", 4),
-      [Kx.j.DIAMOND_MINING_DRILL]: Px("Diamond Mining Drill", 6),
-      [Kx.j.MOONSTONE_MINING_DRILL]: Px("Moonstone Mining Drill", 7),
-      [Kx.j.ARMORED_CAR]: {
-        IT: 4.5,
-        gravityMultiplier: 4,
-        jumpMultiplier: 2.5,
-        speedMultiplier: 9,
-        fluidSpeedMultiplier: .4 / 9,
-        riderOffset: [0, .25, -.2],
-        effect: {
-          name: "Driving",
-          icon: "Armored Car"
-        },
-        standingFriction: 1.6,
-        horizontalBounciness: .15,
-        verticalBounciness: .15,
-        steering: {
-          ...cx,
-          gripStrength: 6,
-          turnRate: 1.6,
-          corneringSpeedDamping: .35
-        },
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .03,
-          maxIntensity: .5,
-          durationMs: 300
-        }
-      }
-    };
-
-    function jx(xx) {
-      return {
-        model: "cameraDirection",
-        maxSpeed: xx,
-        minSpeed: .5,
-        pitchAcceleration: .0125,
-        friction: 0,
-        impulseDecayTicks: 100,
-        biasMagnitude: 1.5,
-        excessVelocityBleedPerTick: .5
-      }
-    }
-    const Yx = {
-        gravityMultiplier: 0,
-        width: .5,
-        height: 1.4,
-        canRun: !0,
-        canAutoStep: !0,
-        pose: "gliding",
-        effect: {
-          name: "Gliding",
-          icon: "Gliding"
-        },
-        airborneMode: {
-          activeMovementType: Kx.p.GLIDING,
-          durationMs: null,
-          exitsVehicleOnEnd: !1
-        },
-        airborneMovement: jx(13)
-      },
-      Sx = {
-        [Kx.n.WOOD]: {},
-        [Kx.n.IRON]: {
-          airborneMovement: jx(17)
-        },
-        [Kx.n.GOLD]: {
-          airborneMovement: jx(21)
-        },
-        [Kx.n.DIAMOND]: {
-          airborneMovement: jx(25)
-        }
-      },
-      dx = {
-        gravityMultiplier: 0,
-        upwardImpulseOnUse: 20,
-        ...ux("Red"),
-        airborneMode: {
-          activeMovementType: Kx.p.FLOATING,
-          durationMs: 16e3,
-          exitsVehicleOnEnd: !0
-        },
-        airborneMovement: {
-          model: "heading"
-        },
-        airborneFallSpeedLimit: {
-          maxFallSpeed: 3,
-          slowDownSeconds: .15,
-          compensateGravity: !0
-        }
-      },
-      Gx = {
-        [Kx.d.YELLOW]: ux("Yellow"),
-        [Kx.d.WHITE]: ux("White"),
-        [Kx.d.RED]: ux("Red"),
-        [Kx.d.PURPLE]: ux("Purple"),
-        [Kx.d.PINK]: ux("Pink"),
-        [Kx.d.ORANGE]: ux("Orange"),
-        [Kx.d.MAGENTA]: ux("Magenta"),
-        [Kx.d.LIME]: ux("Lime"),
-        [Kx.d.LIGHT_GRAY]: ux("Light Gray"),
-        [Kx.d.LIGHT_BLUE]: ux("Light Blue"),
-        [Kx.d.GREEN]: ux("Green"),
-        [Kx.d.GRAY]: ux("Gray"),
-        [Kx.d.CYAN]: ux("Cyan"),
-        [Kx.d.BROWN]: ux("Brown"),
-        [Kx.d.BLUE]: ux("Blue"),
-        [Kx.d.BLACK]: ux("Black")
-      };
-
-    function ux(xx) {
-      return {
-        effect: {
-          name: "Floating",
-          icon: `${xx} Balloon`,
-          duration: 16e3
-        }
-      }
-    }
-    const ax = {
-      [Kx.v.ROTATION_1]: {
-        fixedHeading: 0
-      },
-      [Kx.v.ROTATION_2]: {
-        fixedHeading: Math.PI / 2
-      },
-      [Kx.v.ROTATION_3]: {
-        fixedHeading: Math.PI
-      },
-      [Kx.v.ROTATION_4]: {
-        fixedHeading: -Math.PI / 2
-      }
-    };
-    var Rx = function(xx) {
-      return xx[xx.Unset = 0] = "Unset", xx[xx.Off = 1] = "Off", xx[xx.On = 2] = "On", xx
-    }(Rx || {});
-    class tx {
-      constructor(xx, Ex) {
-        this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...vx.d,
-          ...xx
-        };
-        const Hx = {};
-        for (const vx in Ex) {
-          const xx = Number(vx);
-          Hx[xx] = {
-            ...this.baseSettings,
-            ...Ex[xx]
-          }
-        }
-        this.tierSettings = {
-          ...Hx
-        };
-        const Kx = {},
-          rx = {};
-        for (const vx in this.baseSettings) {
-          const xx = this.baseSettings[vx];
-          if ("number" !== typeof xx) continue;
-          let Ex = xx,
-            Hx = xx;
-          for (const Kx in this.tierSettings) {
-            const xx = this.tierSettings[Kx][vx];
-            "number" === typeof xx && (xx > Hx && (Hx = xx), xx < Ex && (Ex = xx))
-          }
-          Kx[vx] = Ex, rx[vx] = Hx
-        }
-        this.minSettings = {
-          ...Kx
-        }, this.maxSettings = {
-          ...rx
-        };
-        const Bx = this.buildTierLookups((xx => xx.speedMultiplierByBlock), Ax),
-          ox = this.buildTierLookups((xx => xx.canAutoStepByBlock), bx);
-        this.baseBlockLookups = {
-          speedMultiplier: Bx.base,
-          canAutoStep: ox.base
-        };
-        const fx = {};
-        for (const vx in this.tierSettings) {
-          const xx = Number(vx);
-          fx[xx] = {
-            speedMultiplier: Bx.tiers[xx],
-            canAutoStep: ox.tiers[xx]
-          }
-        }
-        this.tierBlockLookups = fx
-      }
-      getAllSettingsForTier(xx) {
-        return null === xx ? this.baseSettings : this.tierSettings[xx]
-      }
-      getBlockLookupsForTier(xx) {
-        return null === xx ? this.baseBlockLookups : this.tierBlockLookups[xx]
-      }
-      getMinSetting(xx) {
-        return this.minSettings[xx]
-      }
-      getMaxSetting(xx) {
-        return this.maxSettings[xx]
-      }
-      buildTierLookups(xx, Ex) {
-        const Hx = xx(this.baseSettings),
-          Kx = Ex(Hx),
-          rx = {};
-        for (const vx in this.tierSettings) {
-          const Bx = Number(vx),
-            ox = xx(this.tierSettings[Bx]);
-          rx[Bx] = ox === Hx ? Kx : Ex(ox)
-        }
-        return {
-          base: Kx,
-          tiers: rx
-        }
-      }
+    function gT(TT, wT) {
+      return TT(bT["player" === wT ? "other" : wT])
     }
 
-    function Ax(xx) {
-      return (0, Bx.Jc)(xx) ? null : (0, Bx.X)(rx.o, (Ex => {
-        var Hx;
-        return null !== (Hx = xx[(0, rx.e)(Ex)]) && void 0 !== Hx ? Hx : 1
-      }), Float64Array)
+    function eT(TT, wT) {
+      const [, NT, dT, yT, rT] = wT;
+      return "spectated" === NT ? "" === yT ? TT(`${lT}matchOver`) : TT(`${lT}teamWins`, {
+        team: (0, XT.m)(TT, yT)
+      }) : "win" === NT ? TT(`${lT}victory`) : 0 === dT || rT.length <= 2 ? TT(`${lT}defeat`) : TT(`${lT}placeTitle`, {
+        place: String(dT)
+      })
     }
 
-    function bx(xx) {
-      return (0, Bx.Jc)(xx) ? null : (0, Bx.X)(rx.o, (Ex => {
-        const Hx = xx[(0, rx.e)(Ex)];
-        return void 0 === Hx ? Rx.Unset : Hx ? Rx.On : Rx.Off
-      }), Uint8Array)
+    function LT(TT) {
+      var wT;
+      const NT = null === (wT = (0, kT.d)(TT, "hud").wire) || void 0 === wT ? void 0 : wT[0],
+        {
+          wire: dT,
+          lobbyAt: yT
+        } = (0, kT.d)(TT, "roundEnd"),
+        rT = (0, fT.i)(yT) > 0;
+      return "ended" === NT && "roundEnd" === dT[0] && "spectated" !== dT[1] && rT ? dT : null
     }
-    const Qx = {
-      [Kx.r.DEFAULT]: new tx(vx.d, {}),
-      [Kx.r.BOAT]: new tx(ox, fx),
-      [Kx.r.GLIDER]: new tx(Yx, Sx),
-      [Kx.r.BALLOON]: new tx(dx, Gx),
-      [Kx.r.SLEEPING]: new tx({
-        canRun: !1,
-        jumpMultiplier: 0,
-        speedMultiplier: 0,
-        pose: "sleeping",
-        effect: {
-          name: "Sleeping",
-          icon: "Red Bed"
-        },
-        movementForceMultiplier: 0,
-        disableBaseMovement: !0
-      }, ax),
-      [Kx.r.RIDING_MOB]: new tx({
-        IT: 1,
-        fluidDrag: 4,
-        gravityMultiplier: 6,
-        canRun: !0,
-        jumpMultiplier: 1,
-        canAutoStep: !0,
-        height: 1.5,
-        pose: "riding",
-        effect: {
-          name: "Riding",
-          icon: "Riding"
-        },
-        speedMultiplier: 2.25,
-        movementForceMultiplier: .9
-      }, {}),
-      [Kx.r.CAR]: new tx(Tx, Zx),
-      [Kx.r.HOVERCRAFT]: new tx({
-        IT: .5,
-        fluidDrag: 2,
-        fluidDragHorizontal: 0,
-        fluidDragVertical: 2,
-        gravityMultiplier: 3,
-        width: .5,
-        height: 1.2,
-        canRun: !1,
-        jumpMultiplier: .7,
-        canAutoStep: !0,
-        riderOffset: [0, .25, -.25],
-        pose: "driving",
-        effect: {
-          name: "Hovering",
-          icon: "Hovercraft"
-        },
-        speedMultiplier: 9,
-        movementForceMultiplier: .11,
-        maxPushDistance: 6,
-        standingFriction: .4,
-        disableFootstepSounds: !0
-      }, {})
-    };
-    const nx = (0, rx.l)("Water"),
-      wx = (0, rx.l)("Lava"),
-      Dx = (0, rx.l)("Air"),
-      Fx = {
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.KART
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null
-      },
-      Xx = {
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .75, -.35]
-        }]
-      };
 
-    function qx(xx, Ex, Hx) {
-      return {
-        meshItemName: `INTERNAL_MESH_${xx}`,
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Ex
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }],
-        settings: {
-          effect: {
-            name: "Driving",
-            icon: xx
-          },
-          ...Hx
-        }
-      }
-    }
-    const gx = {
-      Boat: {
-        meshItemName: "INTERNAL_MESH_Boat",
-        physicsState: {
-          type: Kx.r.BOAT,
-          tier: Kx.h.WOOD
-        },
-        validBlockIds: [nx, wx],
-        meshSize: 1.2,
-        placeSound: "splash1"
-      },
-      "Obsidian Boat": {
-        meshItemName: "INTERNAL_MESH_Obsidian Boat",
-        physicsState: {
-          type: Kx.r.BOAT,
-          tier: Kx.h.OBSIDIAN
-        },
-        validBlockIds: [nx, wx],
-        meshSize: 1.2,
-        placeSound: "splash1"
-      },
-      Speedboat: {
-        meshItemName: "INTERNAL_MESH_Speedboat",
-        physicsState: {
-          type: Kx.r.BOAT,
-          tier: Kx.h.SPEED
-        },
-        validBlockIds: [nx],
-        meshSize: 1.2,
-        placeSound: "splash1"
-      },
-      Hovercraft: {
-        meshItemName: "INTERNAL_MESH_Hovercraft",
-        physicsState: {
-          type: Kx.r.HOVERCRAFT,
-          tier: null
-        },
-        validBlockIds: "solidBlocksOrFluid",
-        meshSize: 4,
-        placeSound: null
-      },
-      "Yellow Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Yellow Kart"
-      },
-      "White Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_White Kart"
-      },
-      "Red Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Red Kart"
-      },
-      "Purple Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Purple Kart"
-      },
-      "Pink Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Pink Kart"
-      },
-      "Orange Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Orange Kart"
-      },
-      "Magenta Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Magenta Kart"
-      },
-      "Lime Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Lime Kart"
-      },
-      "Light Gray Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Light Gray Kart"
-      },
-      "Light Blue Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Light Blue Kart"
-      },
-      "Green Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Green Kart"
-      },
-      "Gray Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Gray Kart"
-      },
-      "Cyan Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Cyan Kart"
-      },
-      "Brown Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Brown Kart"
-      },
-      "Blue Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Blue Kart"
-      },
-      "Black Kart": {
-        ...Fx,
-        meshItemName: "INTERNAL_MESH_Black Kart"
-      },
-      "Off Roader": {
-        meshItemName: "INTERNAL_MESH_Off Roader",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.OFF_ROADER
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }, {
-          role: "passenger",
-          localOffset: [0, .25, -1.2]
-        }]
-      },
-      "Gold Mining Drill": {
-        ...Xx,
-        meshItemName: "INTERNAL_MESH_Gold Mining Drill",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.GOLD_MINING_DRILL
-        }
-      },
-      "Iron Mining Drill": {
-        ...Xx,
-        meshItemName: "INTERNAL_MESH_Iron Mining Drill",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.IRON_MINING_DRILL
-        }
-      },
-      "Diamond Mining Drill": {
-        ...Xx,
-        meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.DIAMOND_MINING_DRILL
-        }
-      },
-      "Moonstone Mining Drill": {
-        ...Xx,
-        meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.MOONSTONE_MINING_DRILL
-        }
-      },
-      "Armored Car": {
-        meshItemName: "INTERNAL_MESH_Armored Car",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.ARMORED_CAR
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }, {
-          role: "passenger",
-          localOffset: [0, .25, -1.2]
-        }]
-      },
-      "Light Blue Car": {
-        meshItemName: "INTERNAL_MESH_Car",
-        physicsState: {
-          type: Kx.r.CAR,
-          tier: Kx.j.CAR
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null
-      },
-      "City Mini": qx("City Mini", Kx.j.CAR),
-      "Muscle Car": qx("Muscle Car", Kx.j.CAR),
-      "Police Car": qx("Police Car", Kx.j.CAR),
-      "F1 Racer": qx("F1 Racer", Kx.j.KART),
-      Truck: qx("Truck", Kx.j.ARMORED_CAR),
-      "Monster Truck": qx("Monster Truck", Kx.j.OFF_ROADER),
-      "Amphibious Buggy": {
-        ...qx("Amphibious Buggy", Kx.j.OFF_ROADER, {
-          IT: .5,
-          fluidDragVertical: 2,
-          fluidDragHorizontal: .5,
-          fluidSpeedMultiplier: .6,
-          steering: {
-            ...(Vx = Kx.r.CAR, Ix = Kx.j.OFF_ROADER, Qx[Vx].getAllSettingsForTier(Ix)).steering,
-            gripInFluid: !0
-          }
+    function ET(TT) {
+      let {
+        result: wT
+      } = TT;
+      const {
+        t: NT
+      } = (0, AT.G)(), dT = wT[3];
+      return (0, UT.jsxs)("div", {
+        className: GT()("BedwarsResultHeading", {
+          Won: "win" === wT[1]
         }),
-        validBlockIds: "solidBlocksOrFluid",
-        parkedBodySize: {
-          width: .5,
-          height: 1.2
-        }
-      },
-      Motorcycle: qx("Motorcycle", Kx.j.KART)
-    };
-    var Vx, Ix;
-    const lx = Object.values(gx).map((xx => xx.meshItemName));
-
-    function yx(xx, Ex) {
-      const Hx = xx.validBlockIds;
-      if (Array.isArray(Hx)) return Hx.includes(Ex);
-      if (Ex === Dx) return !1;
-      if ("solidBlocks" === Hx) return !0 !== rx.h[Ex].Th;
-      if ("solidBlocksOrFluid" === Hx) return !0;
-      throw new Error(`Unsupported validBlockIds for ${Ex}: ${JSON.stringify(Hx)}`)
-    }
-    const Ux = {
-        meshAttachment: {
-          size: .12,
-          offset: [0, 1.8, -.24],
-          rotation: [0, 0, 0]
-        }
-      },
-      kx = {
-        "Yellow Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.YELLOW
-          }
-        },
-        "White Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.WHITE
-          }
-        },
-        "Red Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.RED
-          }
-        },
-        "Purple Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.PURPLE
-          }
-        },
-        "Pink Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.PINK
-          }
-        },
-        "Orange Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.ORANGE
-          }
-        },
-        "Magenta Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.MAGENTA
-          }
-        },
-        "Lime Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.LIME
-          }
-        },
-        "Light Gray Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.LIGHT_GRAY
-          }
-        },
-        "Light Blue Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.LIGHT_BLUE
-          }
-        },
-        "Green Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.GREEN
-          }
-        },
-        "Gray Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.GRAY
-          }
-        },
-        "Cyan Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.CYAN
-          }
-        },
-        "Brown Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.BROWN
-          }
-        },
-        "Blue Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.BLUE
-          }
-        },
-        "Black Balloon": {
-          ...Ux,
-          physicsState: {
-            type: Kx.r.BALLOON,
-            tier: Kx.d.BLACK
-          }
-        }
-      };
-
-    function Mx(xx) {
-      var Ex;
-      return null === xx || void 0 === xx ? null : null !== (Ex = kx[xx]) && void 0 !== Ex ? Ex : null
-    }
-    const Jx = {
-        meshAttachment: {
-          size: 3,
-          offset: [0, .72, .3],
-          rotation: [-Math.PI / 2, Math.PI, Math.PI]
-        }
-      },
-      ex = {
-        "Wood Hang Glider": {
-          ...Jx,
-          physicsState: {
-            type: Kx.r.GLIDER,
-            tier: Kx.n.WOOD
-          }
-        },
-        "Iron Hang Glider": {
-          ...Jx,
-          physicsState: {
-            type: Kx.r.GLIDER,
-            tier: Kx.n.IRON
-          }
-        },
-        "Gold Hang Glider": {
-          ...Jx,
-          physicsState: {
-            type: Kx.r.GLIDER,
-            tier: Kx.n.GOLD
-          }
-        },
-        "Diamond Hang Glider": {
-          ...Jx,
-          physicsState: {
-            type: Kx.r.GLIDER,
-            tier: Kx.n.DIAMOND
-          }
-        }
-      };
-    const mx = new Set(Object.values(kx).map((xx => xx.physicsState.type))),
-      Lx = new Set(Object.values(ex).map((xx => xx.physicsState.type)));
-
-    function Ox(xx) {
-      return xx === Kx.r.DEFAULT || function(xx) {
-        return mx.has(xx) || Lx.has(xx)
-      }(xx)
+        children: [(0, UT.jsx)("div", {
+          className: "BedwarsResultHeadingTitle FullyFancyText",
+          children: eT(NT, wT)
+        }), "" !== dT && (0, UT.jsx)("div", {
+          className: "BedwarsResultHeadingWinner SmallTextBold",
+          style: (0, XT.p)(dT),
+          children: NT(`${lT}teamWins`, {
+            team: (0, XT.m)(NT, dT)
+          })
+        })]
+      })
     }
 
-    function Wx(xx) {
-      return !Ox(xx) && xx !== Kx.r.SLEEPING
+    function iT(TT) {
+      let {
+        team: wT,
+        gone: NT = !1
+      } = TT;
+      return (0, UT.jsx)("span", {
+        className: GT()("BedwarsBedIcon", {
+          Gone: NT
+        }),
+        children: (0, UT.jsx)(uT.b, {
+          itemName: (0, XT.k)(wT),
+          amount: 0
+        })
+      })
     }
-  },
-  43317: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => vx,
-      h: () => Bx,
-      k: () => rx,
-      n: () => ox
-    });
-    var Kx = Hx(473);
-    const rx = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...Hx(732).r.map((xx => `${xx} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Kx.d, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      vx = ["Obby RPG"];
 
-    function Bx(xx) {
-      const Ex = xx.indexOf("|");
-      return -1 === Ex ? {
-        item: xx,
-        clientPredictedThrower: null
-      } : {
-        item: xx.slice(0, Ex),
-        clientPredictedThrower: xx.slice(Ex + 1)
+    function cT(TT) {
+      var wT;
+      let {
+        store: NT,
+        titleKey: dT
+      } = TT;
+      const {
+        t: yT
+      } = (0, AT.G)(), xT = (0, kT.d)(NT, "leaderboard"), YT = (0, kT.d)(NT, "spectators"), VT = (0, MT.l)(), [, hT = "", BT = "", RT = "", , uT = []] = null !== (wT = (0, kT.d)(NT, "hud").wire) && void 0 !== wT ? wT : [], fT = uT.filter((TT => TT[3] > 0)), bT = (0, XT.I)(fT, RT);
+      return (0, UT.jsx)(DT.g, {
+        titleId: "bedwarsBoardTitle",
+        title: yT(`${lT}${dT}`),
+        className: GT()("BedwarsBoard", {
+          BedwarsBoardCols3: jT(uT.length)
+        }),
+        leading: (0, UT.jsxs)(ST.Q, {
+          className: "BedwarsBoardLeave",
+          onClick: () => {
+            (0, WT.e)()
+          },
+          children: [(0, UT.jsx)(FT.d, {
+            name: "arrow-left"
+          }), " ", yT(`${lT}leave`)]
+        }),
+        meta: (0, UT.jsxs)(UT.Fragment, {
+          children: [hT && (0, UT.jsx)("span", {
+            children: hT
+          }), BT && (0, UT.jsx)("span", {
+            className: "BedwarsBoardMutation",
+            children: BT
+          })]
+        }),
+        footer: (0, UT.jsxs)(UT.Fragment, {
+          children: [(0, UT.jsx)("span", {
+            className: "BedwarsBoardWatching",
+            children: YT.length > 0 && (0, UT.jsxs)(UT.Fragment, {
+              children: [(0, UT.jsx)(FT.d, {
+                name: "eye"
+              }), " ", yT(`${lT}watching`, {
+                count: YT.length
+              }), " ", (0, UT.jsx)("span", {
+                className: "BedwarsBoardWatchingNames",
+                children: YT.map(VT).join(", ")
+              })]
+            })
+          }), (0, UT.jsx)(ST.f, {
+            onClick: () => {
+              (0, rT.m)(), mT.b.set({
+                openEverythingMenuName: oT.i.LOBBY_LEADERBOARD
+              })
+            },
+            children: yT(`${lT}lobbyAndPlayers`)
+          })]
+        }),
+        children: bT.map((TT => (0, UT.jsx)(KT, {
+          team: TT,
+          mine: TT[0] === RT,
+          rows: xT.filter((wT => wT[2] === TT[0]))
+        }, TT[0])))
+      })
+    }
+
+    function KT(TT) {
+      let {
+        team: [wT, NT, dT, , yT],
+        mine: rT,
+        rows: xT
+      } = TT;
+      const {
+        t: YT
+      } = (0, AT.G)(), oT = (0, MT.l)(), VT = (0, MT.g)(), hT = (0, BT.m)("lobbyLeaderboardRows"), mT = (0, BT.m)("players"), WT = [{
+        key: "name",
+        header: (0, UT.jsxs)("span", {
+          className: "MatchBoardTeam",
+          children: [(0, UT.jsxs)("span", {
+            className: "BedwarsBoardTeamName",
+            children: [(0, UT.jsx)(iT, {
+              team: wT,
+              gone: "gone" === NT
+            }), (0, XT.m)(YT, wT), rT && (0, UT.jsxs)("span", {
+              className: "MatchBoardYou",
+              children: [" \xb7 ", YT(`${lT}you`)]
+            })]
+          }), (0, UT.jsxs)("span", {
+            className: "BedwarsBoardBed",
+            children: ["gone" !== NT && (0, UT.jsxs)(UT.Fragment, {
+              children: [(0, UT.jsx)(FT.d, {
+                name: "check"
+              }), " ", YT(`${lT}bed`)]
+            }), "gone" === NT && !yT && YT(`${lT}alive`, {
+              players: String(dT)
+            }), "gone" === NT && yT && YT(`${lT}out`)]
+          })]
+        })
+      }, {
+        key: "kills",
+        header: (0, UT.jsx)("abbr", {
+          title: YT(`${lT}kills`),
+          children: YT(`${lT}killsShort`)
+        })
+      }, {
+        key: "finalKills",
+        header: (0, UT.jsx)("abbr", {
+          title: YT(`${lT}finalKills`),
+          children: YT(`${lT}finalKillsShort`)
+        })
+      }, {
+        key: "beds",
+        header: (0, UT.jsx)("abbr", {
+          title: YT(`${lT}bedsBroken`),
+          children: YT(`${lT}bedsShort`)
+        })
+      }];
+      return (0, UT.jsx)(DT.e, {
+        card: !0,
+        className: GT()("BedwarsBoardCard", {
+          Mine: rT
+        }),
+        columns: WT,
+        teamStyle: (0, XT.p)(wT),
+        rows: xT,
+        getRowKey: TT => TT[0],
+        renderRow: TT => {
+          let [wT, NT, , dT, yT, rT, xT] = TT;
+          return (0, UT.jsx)(DT.d, {
+            playerId: wT,
+            name: PT(mT.byId[wT], oT(NT)),
+            mine: wT === VT,
+            dead: "alive" !== xT,
+            note: qT(hT[wT]),
+            values: [dT, yT, rT]
+          })
+        }
+      })
+    }
+
+    function jT(TT) {
+      return 3 === TT || 5 === TT || 6 === TT
+    }
+
+    function PT(TT, wT) {
+      var NT;
+      if ((null === TT || void 0 === TT ? void 0 : TT.name) !== wT) return wT;
+      const dT = null === (NT = TT.cosmetics) || void 0 === NT ? void 0 : NT.nameColour;
+      return (0, UT.jsx)(RT.d, {
+        text: (0, VT.p)(TT.ranks, wT, dT === hT.c ? void 0 : dT)
+      })
+    }
+
+    function qT(TT) {
+      var wT, NT;
+      const dT = null === TT || void 0 === TT || null === (wT = TT.values) || void 0 === wT ? void 0 : wT.rank,
+        yT = null === TT || void 0 === TT || null === (NT = TT.values) || void 0 === NT ? void 0 : NT.mmrDisplay;
+      return void 0 === dT || void 0 === yT ? null : (0, UT.jsxs)(UT.Fragment, {
+        children: [(0, UT.jsx)(RT.d, {
+          text: dT
+        }), " \xb7 ", (0, UT.jsx)(RT.d, {
+          text: yT
+        })]
+      })
+    }
+    var zT = NT(64163);
+    const sT = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+
+    function aT(TT) {
+      return `bedwars:${TT}`
+    }
+    class pT extends kT.c {
+      constructor() {
+        super(aT, {
+          hud: {
+            wire: null,
+            scheduleAt: [],
+            shrinkAt: 0,
+            matchEventAt: 0
+          },
+          lobby: {
+            wire: ["none"],
+            startsAt: 0
+          },
+          roundEnd: {
+            wire: ["none"],
+            lobbyAt: 0
+          },
+          leaderboard: [],
+          spectators: [],
+          finalKills: [],
+          bedDestroyed: null,
+          teamEliminated: null,
+          eliminations: [],
+          upgrade: null,
+          alarm: null,
+          death: null
+        })
+      }
+      Qh(TT, wT) {
+        switch (TT) {
+          case "bedwarsHud":
+            return this.receiveHud(wT), !0;
+          case yT: {
+            const TT = wT;
+            return this.set("lobby", {
+              wire: TT,
+              startsAt: "lobby" === TT[0] ? (0, zT.c)(TT[2], this.get("lobby").startsAt) : 0
+            }), !0
+          }
+          case "bedwarsRoundEnd": {
+            const TT = wT;
+            return this.set("roundEnd", {
+              wire: TT,
+              lobbyAt: "roundEnd" === TT[0] ? performance.now() + TT[9] : 0
+            }), !0
+          }
+          case "bedwarsLeaderboard": {
+            const [TT, NT] = wT;
+            return this.set("leaderboard", TT), this.set("spectators", NT), !0
+          }
+          case "bedwarsEvent":
+            return this.receiveEvent(wT), !0;
+          default:
+            return !1
+        }
+      }
+      receiveHud(TT) {
+        var wT, NT;
+        const dT = this.get("hud"),
+          yT = (null === (wT = dT.wire) || void 0 === wT ? void 0 : wT[0]) === TT[0];
+        if (dT.wire && !yT && "lobby" === TT[0]) {
+          for (const TT of sT) this.set(TT, null);
+          this.set("eliminations", [])
+        }
+        const rT = new Map(yT && dT.wire ? dT.wire[6].map(((TT, wT) => {
+            let [NT] = TT;
+            return [NT, dT.scheduleAt[wT]]
+          })) : []),
+          [xT, YT] = TT[7],
+          GT = TT[8],
+          oT = yT ? null === (NT = dT.wire) || void 0 === NT ? void 0 : NT[8] : null,
+          VT = null !== GT && (null === oT || void 0 === oT ? void 0 : oT[0]) === GT[0] && oT[1] === GT[1];
+        this.set("hud", {
+          wire: TT,
+          scheduleAt: TT[6].map((TT => {
+            var wT;
+            let [NT, dT] = TT;
+            return (0, zT.c)(dT, null !== (wT = rT.get(NT)) && void 0 !== wT ? wT : 0)
+          })),
+          shrinkAt: "scheduled" === xT ? (0, zT.c)(YT, dT.shrinkAt) : 0,
+          matchEventAt: null === GT ? 0 : (0, zT.c)(GT[2], VT ? dT.matchEventAt : 0)
+        })
+      }
+      receiveEvent(TT) {
+        switch (TT[0]) {
+          case "finalKill":
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(TT)]);
+            break;
+          case "bedDestroyed":
+            this.set("bedDestroyed", this.entry(TT));
+            break;
+          case "teamEliminated": {
+            const wT = this.entry(TT);
+            this.set("teamEliminated", wT), this.set("eliminations", [...this.get("eliminations"), wT]);
+            break
+          }
+          case "upgrade":
+            this.set("upgrade", this.entry(TT));
+            break;
+          case "alarm":
+            this.set("alarm", this.entry(TT));
+            break;
+          case "death":
+            this.set("death", this.entry(TT))
+        }
       }
     }
-    const ox = [...rx, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    var nT = NT(64172),
+      vT = NT(64177),
+      JT = NT(64185);
+
+    function OT(TT) {
+      let {
+        store: wT,
+        votes: NT,
+        mode: dT
+      } = TT;
+      const yT = (0, kT.d)(wT, "lobby");
+      if ("lobby" !== yT.wire[0]) return null;
+      const rT = yT.wire;
+      return (0, UT.jsx)(nT.b, {
+        status: (0, UT.jsx)(CT, {
+          wire: rT,
+          startsAt: yT.startsAt
+        }),
+        cards: rT[7].length > 0 && (0, UT.jsx)(JT.e, {
+          maps: rT[7],
+          myVoteWeight: rT[8],
+          mapAdd: rT[9],
+          votes: NT,
+          imageDir: dT.mapImageDir,
+          className: "BedwarsVoteStrip",
+          mutationLabel: TT => "" === TT ? null : TT
+        })
+      })
+    }
+    const CT = (0, dT.memo)((function(TT) {
+      let {
+        wire: wT,
+        startsAt: NT
+      } = TT;
+      const [, dT, , yT, rT, xT, YT] = wT, {
+        t: GT
+      } = (0, AT.G)();
+      return (0, UT.jsxs)(vT.g, {
+        waiting: "waiting" === dT,
+        startsAt: NT,
+        children: [xT.length > 0 && (0, UT.jsxs)("span", {
+          className: "BedwarsLobbyTeams",
+          children: [(0, UT.jsx)("span", {
+            className: "BedwarsLobbyPads",
+            children: xT.map((TT => {
+              let [wT, NT, dT] = TT;
+              return (0, UT.jsx)(vT.d, {
+                className: "BedwarsLobbyPad",
+                label: YT === wT ? (0, XT.m)(GT, wT) : void 0,
+                title: (0, XT.m)(GT, wT),
+                count: NT,
+                cap: dT,
+                mine: YT === wT,
+                style: (0, XT.p)(wT)
+              }, wT)
+            }))
+          }), (0, UT.jsx)(vT.h, {
+            onPad: "" !== YT
+          })]
+        }), 0 === xT.length && (0, UT.jsx)(vT.e, {
+          count: yT,
+          max: rT
+        })]
+      })
+    }));
+    var ZT = NT(1826),
+      IT = NT(40270),
+      tT = NT(2613),
+      QT = NT(1501),
+      HT = NT(37589),
+      Tw = NT(1332),
+      ww = NT(1134),
+      Nw = NT(64193),
+      dw = NT(64195);
+    const yw = {
+      offsetVar: "--clientGameToastsOffset",
+      gapRem: .6,
+      find: TT => {
+        const wT = document.querySelector(HT.i);
+        return wT && (0, HT.A)(wT, TT) ? wT : null
+      },
+      watch: HT.i
+    };
+    var rw = NT(64202);
+
+    function xw(TT) {
+      let {
+        moments: wT
+      } = TT;
+      const {
+        t: NT
+      } = (0, AT.G)(), {
+        isTouchScreen: dT
+      } = (0, mT.i)(["isTouchScreen"]), {
+        bedLost: yT,
+        stamp: rT
+      } = wT;
+      return (0, UT.jsxs)(UT.Fragment, {
+        children: [null !== yT && (0, UT.jsx)("div", {
+          className: "BedwarsBedLostEdge"
+        }, yT), null !== rT && (0, UT.jsx)(rw.b, {
+          place: dT ? "BelowCrosshair" : "OverHotbar",
+          children: (0, UT.jsxs)("div", {
+            className: "BedwarsFinalKillStamp",
+            children: [(0, UT.jsxs)("b", {
+              className: "SmallTextBold",
+              children: [(0, UT.jsx)(FT.d, {
+                name: "skull"
+              }), NT(`${XT.h}finalKill`)]
+            }), (0, UT.jsx)("span", {
+              className: "SmallTextBold",
+              children: rT.victimName
+            })]
+          }, rT.id)
+        })]
+      })
+    }
+
+    function Yw(TT) {
+      let {
+        myTeam: wT
+      } = TT;
+      const {
+        t: NT
+      } = (0, AT.G)();
+      return (0, UT.jsxs)("div", {
+        className: "BedwarsBedLostBanner",
+        children: [(0, UT.jsxs)("div", {
+          className: "BedwarsBedLostTitle FullyFancyText",
+          children: [(0, UT.jsx)("span", {
+            className: "BedwarsBedLostItem",
+            children: (0, UT.jsx)(uT.b, {
+              itemName: (0, XT.k)(wT),
+              amount: 0
+            })
+          }), NT(`${XT.h}yourBedDestroyed`)]
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsBedLostSub SmallTextBold",
+          children: NT(`${XT.h}noMoreRespawns`)
+        })]
+      })
+    }
+
+    function Gw(TT) {
+      let {
+        hud: wT,
+        wire: NT,
+        moments: yT,
+        matchEvents: rT,
+        onToastsUnder: xT
+      } = TT;
+      const [YT, oT] = (0, dT.useState)(null), [VT, hT] = (0, dT.useState)(null), {
+        top: WT
+      } = (0, HT.F)(VT, YT), {
+        isTouchScreen: BT
+      } = (0, mT.i)(["isTouchScreen"]), FT = (0, ww.p)(Tw.k) && BT;
+      (0, Nw.e)(VT, WT),
+      function(TT, wT, NT) {
+        (0, dw.c)(TT, wT, yw, NT && (TT => {
+          NT(null !== TT && (0, HT.B)(TT.part, TT.rect))
+        }))
+      }(VT, WT, xT);
+      const [, , , RT, , ST, AT, DT, MT] = NT, uT = null !== yT.toast && (0, UT.jsx)(Bw, {
+        toast: yT.toast
+      }, `toast-${yT.toast.id}`), fT = "scheduled" === DT[0] && (0 === AT.length || wT.shrinkAt < wT.scheduleAt[0]);
+      return (0, UT.jsxs)("div", {
+        ref: oT,
+        className: "BedwarsTopHud",
+        style: null === WT ? void 0 : {
+          top: WT
+        },
+        children: [(0, UT.jsxs)("div", {
+          ref: hT,
+          className: "BedwarsTopStatus",
+          children: [(0, UT.jsx)("div", {
+            className: "BedwarsTeamStrip",
+            children: (0, XT.I)(ST, RT).map((TT => (0, UT.jsx)(ow, {
+              team: TT,
+              mine: TT[0] === RT,
+              flashing: yT.flashes.has(TT[0])
+            }, TT[0])))
+          }), (0, UT.jsxs)("div", {
+            className: GT()("BedwarsPhaseRow", {
+              Events: rT
+            }),
+            children: [AT.length > 0 && !fT && (0, UT.jsx)(Vw, {
+              phase: AT[0][0],
+              endsAt: wT.scheduleAt[0]
+            }), "collapsing" === DT[0] && (0, UT.jsx)(mw, {
+              endsAt: 0
+            }), fT && (0, UT.jsx)(mw, {
+              endsAt: wT.shrinkAt
+            }), null !== MT && (0, UT.jsx)(hw, {
+              matchEvent: MT,
+              endsAt: wT.matchEventAt
+            })]
+          }), FT && (0, UT.jsxs)("div", {
+            className: "BedwarsToastSlot",
+            children: [(0, UT.jsx)(Bw, {
+              toast: Ww,
+              sizer: !0
+            }), uT]
+          })]
+        }), null !== yT.bedLost && (0, UT.jsx)(Yw, {
+          myTeam: RT
+        }, `bed-${yT.bedLost}`), !FT && uT]
+      })
+    }
+
+    function ow(TT) {
+      let {
+        team: wT,
+        mine: NT,
+        flashing: dT
+      } = TT;
+      const {
+        t: yT
+      } = (0, AT.G)(), {
+        isTouchScreen: rT
+      } = (0, mT.i)(["isTouchScreen"]), [xT, YT, oT, VT, hT] = wT, WT = "gone" !== YT;
+      return (0, UT.jsxs)("div", {
+        className: GT()("BedwarsTeamChip", {
+          Mine: NT,
+          Out: hT,
+          NoBed: !WT && !hT,
+          Flash: dT
+        }),
+        style: (0, XT.p)(xT),
+        children: [hT && (0, UT.jsx)(FT.d, {
+          name: "xmark",
+          className: "BedwarsTeamChipX"
+        }), !hT && WT && (0, UT.jsx)("span", {
+          className: "BedwarsTeamChipBed",
+          children: (0, UT.jsx)(uT.b, {
+            itemName: (0, XT.k)(xT),
+            amount: 0
+          })
+        }), !hT && !WT && (0, UT.jsx)("span", {
+          className: "BedwarsTeamChipCount",
+          children: oT
+        }), !hT && VT > 1 && (0, UT.jsx)("span", {
+          className: "BedwarsTeamChipPips",
+          children: Array.from({
+            length: VT
+          }, ((TT, wT) => (0, UT.jsx)("i", {
+            className: GT()({
+              On: wT < oT
+            })
+          }, wT)))
+        }), NT && !rT && (0, UT.jsx)("span", {
+          className: "BedwarsYouTag",
+          children: yT(`${XT.h}you`)
+        })]
+      })
+    }
+
+    function Vw(TT) {
+      let {
+        phase: wT,
+        endsAt: NT
+      } = TT;
+      const {
+        t: dT
+      } = (0, AT.G)(), yT = (0, fT.i)(NT), rT = (0, XT.B)(wT);
+      return (0, UT.jsxs)(QT.d, {
+        level: 3,
+        surface: "hud",
+        className: GT()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === wT,
+          Pulse: yT <= 10
+        }),
+        children: [null !== rT && (0, UT.jsx)("span", {
+          className: "BedwarsPhaseItem",
+          children: (0, UT.jsx)(uT.b, {
+            itemName: rT,
+            amount: 0
+          })
+        }), null === rT && (0, UT.jsx)(FT.d, {
+          name: (0, XT.A)(wT),
+          className: "BedwarsPhaseIcon"
+        }), (0, UT.jsx)("span", {
+          children: (0, XT.l)(dT, wT)
+        }), (0, UT.jsx)("b", {
+          children: (0, fT.b)(yT)
+        })]
+      })
+    }
+
+    function hw(TT) {
+      let {
+        matchEvent: wT,
+        endsAt: NT
+      } = TT;
+      const {
+        t: dT
+      } = (0, AT.G)(), yT = (0, fT.i)(NT), [rT, xT, , YT, oT] = wT, VT = dT(`${XT.h}matchEvent_${rT}`), hT = "running" === xT;
+      return (0, UT.jsxs)(QT.d, {
+        level: 3,
+        surface: "hud",
+        className: GT()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
+          Pulse: !hT && yT <= 10
+        }),
+        style: {
+          "--event": oT
+        },
+        children: [(0, UT.jsx)("span", {
+          className: "BedwarsEventIcon",
+          children: (0, UT.jsx)(tT.d, {
+            icon: YT,
+            style: {
+              color: oT,
+              fontSize: "1em"
+            }
+          })
+        }), !hT && (0, UT.jsx)("span", {
+          children: dT(`${XT.h}matchEventIn`, {
+            name: VT
+          })
+        }), hT && (0, UT.jsxs)(UT.Fragment, {
+          children: [(0, UT.jsx)("span", {
+            className: "BedwarsEventName",
+            children: VT
+          }), (0, UT.jsx)(FT.d, {
+            name: "shield-halved",
+            className: "BedwarsEventSafeIcon"
+          }), (0, UT.jsx)("span", {
+            className: "BedwarsEventSafe",
+            children: dT(`${XT.h}bedsSafe`)
+          })]
+        }), (0, UT.jsx)("b", {
+          children: (0, fT.b)(yT)
+        })]
+      })
+    }
+
+    function mw(TT) {
+      let {
+        endsAt: wT
+      } = TT;
+      const {
+        t: NT
+      } = (0, AT.G)(), dT = (0, fT.i)(wT);
+      return (0, UT.jsxs)(QT.d, {
+        level: 3,
+        surface: "hud",
+        className: GT()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== wT && dT <= 10
+        }),
+        children: [(0, UT.jsx)(FT.d, {
+          name: "triangle-exclamation",
+          className: "BedwarsPhaseIcon"
+        }), (0, UT.jsx)("span", {
+          children: NT(0 === wT ? `${XT.h}arenaCollapsing` : `${XT.h}arenaCollapse`)
+        }), 0 !== wT && (0, UT.jsx)("b", {
+          children: (0, fT.b)(dT)
+        })]
+      })
+    }
+    const Ww = {
+      id: 0,
+      at: 0,
+      accent: {
+        tone: "Red"
+      },
+      iconItem: (0, XT.k)("Red"),
+      title: "\xa0",
+      sub: ""
+    };
+
+    function Bw(TT) {
+      let {
+        toast: wT,
+        sizer: NT = !1
+      } = TT;
+      const {
+        accent: dT,
+        iconItem: yT,
+        icon: rT = "arrow-up",
+        title: xT,
+        sub: YT
+      } = wT, oT = "team" in dT ? dT.team : null;
+      return (0, UT.jsxs)("div", {
+        className: GT()("BedwarsToast SmallTextBold", "tone" in dT ? dT.tone : "Team", {
+          BedwarsToastSizer: NT
+        }),
+        style: null === oT ? void 0 : (0, XT.p)(oT),
+        "aria-hidden": NT || void 0,
+        children: [null !== yT && (0, UT.jsx)("span", {
+          className: "BedwarsToastItem",
+          children: (0, UT.jsx)(uT.b, {
+            itemName: yT,
+            amount: 0
+          })
+        }), null === yT && (0, UT.jsx)(FT.d, {
+          name: rT,
+          className: "BedwarsToastIcon"
+        }), (0, UT.jsx)("span", {
+          className: "BedwarsToastTitle",
+          children: xT
+        }), "" !== YT && (0, UT.jsx)("span", {
+          className: "BedwarsToastSub",
+          children: YT
+        })]
+      })
+    }
+    var Fw = NT(4081),
+      Rw = NT(40474),
+      Sw = NT(64207);
+    const Aw = "BedwarsWalletAboveBars";
+    let Dw = 1;
+
+    function Mw() {
+      const TT = (0, Fw.l)("currencyAmounts");
+      return TT ? (0, UT.jsx)(Rw.g, {
+        placement: "statBars",
+        children: (0, UT.jsx)(uw, {
+          currencies: TT
+        })
+      }) : null
+    }
+
+    function uw(TT) {
+      let {
+        currencies: wT
+      } = TT;
+      const [NT, yT] = (0, dT.useState)(null), [rT, xT] = (0, dT.useState)(null), YT = function(TT, wT) {
+        const [NT, yT] = (0, dT.useState)(!1);
+        return (0, dT.useLayoutEffect)((() => {
+          const NT = null === TT || void 0 === TT ? void 0 : TT.closest(".BottomScreenStatBarList");
+          if (!TT || !wT || !NT) return;
+          const dT = () => {
+            const dT = NT.getBoundingClientRect(),
+              rT = NT.querySelector(".BottomScreenStatBarWrapper"),
+              xT = dT.left + wT.getBoundingClientRect().width,
+              YT = rT ? rT.getBoundingClientRect().left - 8 : dT.right;
+            yT(YT - xT < TT.scrollWidth)
+          };
+          dT();
+          const rT = new ResizeObserver(dT);
+          rT.observe(NT), rT.observe(TT), rT.observe(wT);
+          const xT = new MutationObserver(dT);
+          return xT.observe(NT, {
+            childList: !0
+          }), () => {
+            rT.disconnect(), xT.disconnect()
+          }
+        }), [TT, wT]), (0, dT.useEffect)((() => (document.body.classList.toggle(Aw, NT), () => {
+          document.body.classList.remove(Aw)
+        })), [NT]), NT
+      }(NT, rT), VT = function(TT) {
+        const wT = (0, BT.i)("inventory", XT.u),
+          NT = (0, dT.useRef)(!1);
+        null === wT ? NT.current = !1 : !NT.current && (0, XT.x)(TT, wT) && (NT.current = !0);
+        const yT = NT.current ? wT : null;
+        return (0, dT.useMemo)((() => (0, XT.K)(TT, yT)), [TT, yT])
+      }(wT), hT = function(TT) {
+        var wT, NT;
+        const {
+          openEverythingMenuName: yT
+        } = (0, mT.i)(["openEverythingMenuName"]), rT = yT === oT.i.SHOP, [xT, YT] = (0, dT.useState)([]), GT = (0, dT.useRef)({}), VT = (0, dT.useRef)({}), hT = (0, dT.useRef)(0);
+        (0, dT.useEffect)((() => {
+          let wT = !1;
+          for (const dT of XT.d) {
+            const yT = TT[dT],
+              xT = GT.current[dT];
+            var NT;
+            if (GT.current[dT] = yT, void 0 !== xT && yT > xT && !rT) VT.current[dT] = (null !== (NT = VT.current[dT]) && void 0 !== NT ? NT : 0) + yT - xT, wT = !0
+          }
+          wT && (window.clearTimeout(hT.current), hT.current = window.setTimeout((() => {
+            const TT = performance.now(),
+              wT = XT.d.flatMap((wT => {
+                var NT;
+                const dT = null !== (NT = VT.current[wT]) && void 0 !== NT ? NT : 0;
+                return dT > 0 ? [{
+                  id: Dw++,
+                  currency: wT,
+                  amount: dT,
+                  until: TT + 1200
+                }] : []
+              }));
+            VT.current = {}, YT((NT => [...NT.filter((wT => {
+              let {
+                until: NT
+              } = wT;
+              return NT > TT
+            })), ...wT]))
+          }), 600))
+        }), [TT, rT]), (0, dT.useEffect)((() => () => {
+          window.clearTimeout(hT.current)
+        }), []);
+        const WT = performance.now(),
+          BT = xT.filter((TT => {
+            let {
+              until: wT
+            } = TT;
+            return wT > WT
+          }));
+        return (0, Sw.b)(null !== (wT = null === (NT = BT[0]) || void 0 === NT ? void 0 : NT.until) && void 0 !== wT ? wT : 0), BT
+      }((0, dT.useMemo)((() => (0, XT.K)(wT, null)), [wT]));
+      return (0, UT.jsxs)(UT.Fragment, {
+        children: [(0, UT.jsx)("span", {
+          ref: xT,
+          className: "BedwarsWalletReach"
+        }), (0, UT.jsx)("div", {
+          ref: yT,
+          className: GT()("BedwarsWallet", {
+            AboveBars: YT
+          }),
+          children: XT.d.map((TT => {
+            const wT = VT[TT];
+            return (0, UT.jsxs)(QT.d, {
+              level: 3,
+              surface: "hud",
+              className: GT()("BedwarsWalletChip", {
+                Zero: 0 === wT
+              }),
+              children: [(0, UT.jsx)("span", {
+                className: "BedwarsWalletIcon",
+                children: (0, UT.jsx)(uT.b, {
+                  itemName: TT,
+                  amount: 0
+                })
+              }), (0, UT.jsx)("span", {
+                className: "BedwarsWalletAmount SmallTextBold",
+                children: wT
+              }), hT.filter((wT => wT.currency === TT)).map((TT => (0, UT.jsx)("span", {
+                className: "BedwarsWalletFloater SmallTextBold",
+                children: `+${TT.amount}`
+              }, TT.id)))]
+            }, TT)
+          }))
+        })]
+      })
+    }
+    var fw = NT(40532),
+      kw = NT(64211);
+    const Xw = {
+      shown: null,
+      waiting: []
+    };
+
+    function Uw(TT) {
+      if (TT.length <= 4) return TT;
+      const wT = TT.reduce(((TT, wT) => wT.at < TT.at ? wT : TT));
+      return TT.filter((TT => TT !== wT))
+    }
+    let lw = 1;
+
+    function bw(TT, wT) {
+      var NT, yT;
+      const {
+        t: rT
+      } = (0, AT.G)(), xT = (0, MT.l)(), YT = (0, MT.g)(), [GT, oT] = (0, dT.useState)(Xw), VT = (0, dT.useRef)(0), hT = (0, dT.useRef)(0);
+      (0, dT.useEffect)((() => {
+        if (wT) return () => {
+          hT.current = performance.now()
+        }
+      }), [wT]);
+      const [, mT] = (0, dT.useReducer)((TT => TT + 1), 0), [WT, FT] = (0, dT.useState)(new Map), [RT, ST] = (0, dT.useState)(null), [DT, uT] = (0, dT.useState)(null), fT = (0, dT.useRef)(null);
+      fT.current ??= gw(TT.get("hud"));
+      const kT = TT => {
+        const wT = performance.now();
+        oT((NT => function(TT, wT) {
+          return {
+            ...TT,
+            waiting: Uw([...TT.waiting, wT])
+          }
+        }(NT, {
+          ...TT,
+          id: lw++,
+          at: wT
+        })))
+      };
+      (0, fw.d)((() => {
+        const TT = performance.now(),
+          wT = VT.current <= TT;
+        VT.current = TT + 4e3, wT && mT()
+      }));
+      const UT = TT => {
+          FT((wT => new Map(wT).set(TT, performance.now() + 1600)))
+        },
+        bT = (0, dT.useRef)(null);
+      (0, BT.e)("localPlayerAliveSet", (wT => {
+        var NT;
+        if (!wT) return void(bT.current ??= performance.now());
+        const dT = TT.get("death"),
+          yT = bT.current;
+        if (bT.current = null, null === yT || !dT || !(0, kw.c)(dT.at, yT)) return;
+        const [, YT, GT, hT, mT, WT, , , BT] = dT.wire;
+        if (BT || "match" !== (null === (NT = TT.get("hud").wire) || void 0 === NT ? void 0 : NT[0])) return;
+        const FT = "player" === YT && "" !== GT,
+          RT = {
+            id: lw++,
+            at: performance.now(),
+            accent: FT ? {
+              team: mT
+            } : {
+              tone: "Red"
+            },
+            iconItem: FT && "" !== WT ? WT : null,
+            icon: "skull",
+            title: FT ? rT("respawnPage:killedBy", {
+              name: xT(hT)
+            }) : gT(rT, YT),
+            sub: FT ? WT : "" === hT ? "" : rT(`${lT}lastHitBy`, {
+              name: xT(hT)
+            })
+          };
+        VT.current = 0, oT((TT => function(TT, wT) {
+          return {
+            shown: {
+              toast: wT,
+              until: wT.at + 3e3
+            },
+            waiting: TT.waiting
+          }
+        }(TT, RT)))
+      })), (0, ZT.i)(aT("bedDestroyed"), (TT => {
+        if (!TT) return;
+        const [, wT, NT, , dT, , yT] = TT.wire;
+        yT ? ST({
+          until: performance.now() + 2500,
+          value: TT.seq
+        }) : (UT(wT), "phase" !== NT && kT({
+          accent: {
+            team: wT
+          },
+          iconItem: (0, XT.k)(wT),
+          title: rT(`${XT.h}bedDestroyed`, {
+            team: (0, XT.m)(rT, wT)
+          }),
+          sub: "" === dT ? "" : rT(`${XT.h}byPlayer`, {
+            name: xT(dT)
+          })
+        }))
+      })), (0, ZT.i)(aT("teamEliminated"), (wT => {
+        var NT;
+        const dT = null === (NT = TT.get("hud").wire) || void 0 === NT ? void 0 : NT[3];
+        if (!wT || wT.wire[1] === dT) return;
+        const yT = wT.wire[1];
+        UT(yT), kT({
+          accent: {
+            team: yT
+          },
+          iconItem: (0, XT.k)(yT),
+          title: rT(`${XT.h}teamEliminated`, {
+            team: (0, XT.m)(rT, yT)
+          }),
+          sub: ""
+        })
+      })), (0, ZT.i)(aT("finalKills"), (TT => {
+        const wT = TT.at(-1);
+        wT && wT.wire[1] === YT && uT({
+          until: performance.now() + 1800,
+          value: {
+            id: wT.seq,
+            victimName: xT(wT.wire[5])
+          }
+        })
+      })), (0, ZT.i)(aT("upgrade"), (TT => {
+        if (!TT) return;
+        const [, wT, NT, dT, yT] = TT.wire;
+        if (wT === YT) return;
+        const GT = (0, XT.r)(rT, dT, yT);
+        kT({
+          accent: {
+            tone: "Cyan"
+          },
+          iconItem: null,
+          title: "" === wT ? rT(`${XT.h}upgradeFree`, {
+            upgrade: GT
+          }) : rT(`${XT.h}upgradeBought`, {
+            name: xT(NT),
+            upgrade: GT
+          }),
+          sub: ""
+        })
+      })), (0, ZT.i)(aT("hud"), (TT => {
+        var wT;
+        const NT = gw(TT),
+          dT = performance.now();
+        if ("match" === (null === (wT = TT.wire) || void 0 === wT ? void 0 : wT[0]))
+          for (const [xT, YT] of null !== (yT = fT.current) && void 0 !== yT ? yT : []) {
+            var yT;
+            !NT.has(xT) && YT <= dT + 2e3 && kT({
+              accent: {
+                tone: "bedsGone" === xT ? "Red" : "Cyan"
+              },
+              iconItem: (0, XT.B)(xT),
+              title: (0, XT.l)(rT, xT),
+              sub: rT(`${XT.h}phaseReached_${xT}`)
+            })
+          }
+        fT.current = NT
+      }));
+      const eT = performance.now(),
+        LT = VT.current > eT,
+        ET = LT || wT,
+        {
+          shown: iT
+        } = GT,
+        cT = null !== iT && iT.until > eT;
+      (0, dT.useEffect)((() => {
+        const TT = performance.now();
+        oT((NT => function(TT, wT, NT) {
+          const {
+            shown: dT,
+            waiting: yT
+          } = TT, rT = null !== dT && dT.until > wT;
+          if (NT > wT) return rT ? {
+            shown: null,
+            waiting: Uw([dT.toast, ...yT])
+          } : TT;
+          if (rT) return TT;
+          const xT = yT.filter((TT => {
+            let {
+              at: dT
+            } = TT;
+            return wT - Math.max(dT, NT) < 15e3
+          }));
+          if (0 === xT.length) return null === dT && 0 === yT.length ? TT : Xw;
+          const [YT, ...GT] = xT;
+          return {
+            shown: {
+              toast: YT,
+              until: wT + (GT.length > 0 ? 2e3 : 3e3)
+            },
+            waiting: GT
+          }
+        }(NT, TT, wT ? 1 / 0 : Math.max(VT.current, hT.current))))
+      }), [GT, cT, LT, wT]);
+      const KT = new Map([...WT].filter((TT => {
+          let [, wT] = TT;
+          return wT > eT
+        }))),
+        jT = [cT ? iT.until : 0, ...KT.values(), null !== (NT = null === RT || void 0 === RT ? void 0 : RT.until) && void 0 !== NT ? NT : 0, null !== (yT = null === DT || void 0 === DT ? void 0 : DT.until) && void 0 !== yT ? yT : 0, LT && GT.waiting.length > 0 ? VT.current : 0].filter((TT => TT > eT));
+      return (0, Sw.b)(jT.length > 0 ? Math.min(...jT) : 0), {
+        toast: cT && !ET ? iT.toast : null,
+        flashes: KT,
+        bedLost: RT && RT.until > eT ? RT.value : null,
+        stamp: DT && DT.until > eT ? DT.value : null
+      }
+    }
+
+    function gw(TT) {
+      var wT, NT;
+      return new Map((null !== (wT = null === (NT = TT.wire) || void 0 === NT ? void 0 : NT[6]) && void 0 !== wT ? wT : []).map(((wT, NT) => {
+        let [dT] = wT;
+        return [dT, TT.scheduleAt[NT]]
+      })))
+    }
+
+    function ew(TT) {
+      let {
+        store: wT,
+        mode: NT
+      } = TT;
+      const yT = (0, kT.d)(wT, "hud"),
+        rT = (0, MT.j)(),
+        [xT, YT] = (0, dT.useState)(!1),
+        GT = bw(wT, xT),
+        {
+          t: oT
+        } = (0, AT.G)();
+      ! function(TT, wT) {
+        (0, dT.useEffect)((() => (0, IT.s)({
+          mark: (NT, dT) => function(TT, wT, NT, dT) {
+            const yT = null === wT.victim.id ? (0, XT.E)(wT.withItem) : null;
+            if (null !== yT) return {
+              tag: null,
+              className: "BedwarsBedRow",
+              victimName: dT(`${XT.h}bedRow`, {
+                team: (0, XT.m)(dT, yT)
+              })
+            };
+            const rT = wT.killer.id !== wT.victim.id && TT.get("leaderboard").some((TT => {
+              let [NT] = TT;
+              return NT === wT.killer.id
+            }));
+            return TT.get("finalKills").some((TT => {
+              let {
+                at: dT,
+                wire: yT
+              } = TT;
+              return yT[4] === wT.victim.id && (!rT || yT[1] === wT.killer.id) && Math.abs(dT - NT) < 1e3
+            })) ? {
+              tag: dT(`${XT.h}finalTag`),
+              className: null,
+              victimName: null
+            } : null
+          }(TT, NT, dT, wT)
+        })), [TT, wT]), (0, ZT.i)(aT("finalKills"), IT.o)
+      }(wT, oT);
+      const VT = yT.wire;
+      if (!VT || "match" !== VT[0] || rT) return null;
+      const hT = VT[4];
+      return (0, UT.jsxs)("div", {
+        className: "BedwarsHud",
+        children: [(0, UT.jsx)(Gw, {
+          hud: yT,
+          wire: VT,
+          moments: GT,
+          matchEvents: NT.matchEvents,
+          onToastsUnder: YT
+        }), !hT && (0, UT.jsxs)(UT.Fragment, {
+          children: [NT.wallet && (0, UT.jsx)(Mw, {}), (0, UT.jsx)(xw, {
+            moments: GT
+          })]
+        })]
+      })
+    }
+    var Lw = NT(64216),
+      Ew = NT(37580),
+      iw = NT(64224);
+
+    function Kw(TT) {
+      var wT;
+      let {
+        store: NT,
+        state: dT,
+        noTierLossKey: yT
+      } = TT;
+      const {
+        t: rT
+      } = (0, AT.G)(), xT = (0, MT.l)(), YT = (0, kw.f)((0, kT.d)(NT, "death"), dT.alive), oT = (0, kT.d)(NT, "hud").wire, VT = LT(NT);
+      (0, Ew.c)(dT.showing);
+      const [, hT = "other", mT = "", WT = "", BT = "", FT = "", RT = []] = null !== YT && void 0 !== YT ? YT : [], ST = "player" === hT && "" !== mT, DT = null === oT || void 0 === oT || null === (wT = oT[5].find((TT => {
+        let [wT] = TT;
+        return wT === oT[3]
+      }))) || void 0 === wT ? void 0 : wT[1], fT = ST && (0, UT.jsxs)(UT.Fragment, {
+        children: [FT && (0, UT.jsxs)(UT.Fragment, {
+          children: [(0, UT.jsx)("span", {
+            className: "BedwarsDeathItem",
+            children: (0, UT.jsx)(uT.b, {
+              itemName: FT,
+              amount: 0
+            })
+          }), (0, UT.jsx)("span", {
+            children: FT
+          }), (0, UT.jsx)("span", {
+            children: "\xb7"
+          })]
+        }), (0, UT.jsx)(iT, {
+          team: BT
+        }), (0, UT.jsx)("span", {
+          children: (0, XT.m)(rT, BT)
+        })]
+      }), bT = !ST && "" !== WT && rT(`${lT}lastHitBy`, {
+        name: xT(WT)
+      });
+      return (0, UT.jsxs)("div", {
+        className: "BedwarsDeathCard MatchDeathCard",
+        style: ST ? (0, XT.p)(BT) : void 0,
+        children: [VT && (0, UT.jsx)(QT.d, {
+          level: 2,
+          surface: "panel",
+          className: "BedwarsDeathResult",
+          children: (0, UT.jsx)(ET, {
+            result: VT
+          })
+        }), (0, UT.jsx)(iw.b, {
+          killerId: ST ? mT : null,
+          eyebrow: ST && rT(`${lT}killedBy`),
+          title: ST ? xT(WT) : gT(rT, hT),
+          detail: fT || bT,
+          state: dT
+        }), (0, UT.jsxs)("div", {
+          className: "BedwarsDeathLife",
+          children: [oT && DT && (0, UT.jsxs)(QT.d, {
+            as: "span",
+            level: 2,
+            surface: "card",
+            className: GT()("BedwarsDeathChip SmallTextBold", "gone" === DT ? "Bad" : "Good"),
+            children: [(0, UT.jsx)(iT, {
+              team: oT[3],
+              gone: "gone" === DT
+            }), rT("gone" === DT ? `${lT}bedGoneLastLife` : `${lT}bedSafe`)]
+          }), YT && RT.map((TT => (0, UT.jsx)(jw, {
+            loss: TT
+          }, TT[0]))), YT && 0 === RT.length && (0, UT.jsx)(QT.d, {
+            as: "span",
+            level: 2,
+            surface: "card",
+            className: "BedwarsDeathChip SmallTextBold Dim",
+            children: rT(`${lT}${yT}`)
+          })]
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsDeathStatus FullyFancyText",
+          children: dT.status
+        })]
+      })
+    }
+
+    function jw(TT) {
+      let {
+        loss: [wT, NT, dT]
+      } = TT;
+      const {
+        t: yT
+      } = (0, AT.G)();
+      return (0, UT.jsxs)(QT.d, {
+        as: "span",
+        level: 2,
+        surface: "card",
+        className: "BedwarsDeathChip SmallTextBold",
+        children: ["" !== dT && (0, UT.jsx)("span", {
+          className: "BedwarsDeathItem",
+          children: (0, UT.jsx)(uT.b, {
+            itemName: `${dT} ${wT}`,
+            amount: 0
+          })
+        }), yT(`${lT}tool_${wT}`), ": ", (0, UT.jsx)("s", {
+          children: NT
+        }), "" !== dT && ` \u2192 ${dT}`]
+      })
+    }
+
+    function Pw(TT) {
+      var wT;
+      let {
+        store: NT,
+        actions: yT,
+        showing: rT
+      } = TT;
+      const {
+        t: xT
+      } = (0, AT.G)(), YT = (0, kT.d)(NT, "hud").wire, GT = (0, kT.d)(NT, "eliminations"), oT = (0, kT.d)(NT, "leaderboard"), VT = LT(NT), hT = (0, MT.g)(), [mT, WT] = (0, dT.useState)(null);
+      (0, dT.useLayoutEffect)((() => {
+        const TT = null === mT || void 0 === mT ? void 0 : mT.parentElement;
+        if (!mT || !TT) return;
+        const wT = () => {
+          TT.style.setProperty("--bwCardWidth", `${mT.offsetWidth+1}px`);
+          const wT = [...TT.querySelectorAll(".RespawnActionLabel")].some((TT => TT.offsetHeight > 1.6 * parseFloat(getComputedStyle(TT).fontSize)));
+          TT.classList.toggle("BedwarsEliminatedWrapped", wT)
+        };
+        wT();
+        const NT = new ResizeObserver(wT);
+        NT.observe(mT), NT.observe(TT);
+        const dT = TT.querySelector(".BedwarsEliminatedActions");
+        return dT && NT.observe(dT), () => {
+          NT.disconnect()
+        }
+      }), [mT]);
+      const BT = null !== YT && (null !== VT || "match" === YT[0] && YT[4]) && "" !== YT[3];
+      if ((0, Ew.c)(rT && BT), !YT || !BT) return (0, UT.jsx)(UT.Fragment, {
+        children: yT
+      });
+      const RT = YT[3],
+        ST = null === (wT = GT.find((TT => TT.wire[1] === RT))) || void 0 === wT ? void 0 : wT.wire,
+        DT = oT.find((TT => TT[0] === hT));
+      return (0, UT.jsxs)("div", {
+        className: "BedwarsEliminated",
+        children: [(0, UT.jsxs)(QT.d, {
+          level: 2,
+          surface: "panel",
+          ref: WT,
+          className: "BedwarsEliminatedCard",
+          children: [VT && (0, UT.jsx)(ET, {
+            result: VT
+          }), !VT && (0, UT.jsxs)(UT.Fragment, {
+            children: [(0, UT.jsxs)("div", {
+              className: "BedwarsEliminatedTitle FullyFancyText",
+              children: [(0, UT.jsx)(FT.d, {
+                name: "skull"
+              }), xT(`${lT}eliminated`)]
+            }), (0, UT.jsxs)("div", {
+              className: "BedwarsEliminatedPlace FullyFancyText",
+              children: [ST && (0, UT.jsxs)(UT.Fragment, {
+                children: ["#", ST[2], " ", (0, UT.jsx)("span", {
+                  children: xT(`${lT}ofTeams`, {
+                    teams: String(ST[3])
+                  })
+                })]
+              }), !ST && (0, UT.jsx)("span", {
+                children: xT(`${lT}teamPlaysOn`)
+              })]
+            })]
+          }), DT && (0, UT.jsxs)("div", {
+            className: "BedwarsEliminatedStats",
+            children: [(0, UT.jsx)(MT.e, {
+              surface: "card",
+              value: String(DT[4]),
+              label: xT(`${lT}finalKills`)
+            }), (0, UT.jsx)(MT.e, {
+              surface: "card",
+              value: String(DT[5]),
+              label: xT(`${lT}bedsBroken`)
+            }), (0, UT.jsx)(MT.e, {
+              surface: "card",
+              value: String(DT[3]),
+              label: xT(`${lT}kills`)
+            })]
+          })]
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsEliminatedActions",
+          children: yT
+        })]
+      })
+    }
+    var qw = NT(2834),
+      zw = NT(37516),
+      sw = NT(6183),
+      aw = NT(40481),
+      pw = NT(37346),
+      nw = NT(6490),
+      vw = NT(64232);
+
+    function Jw(TT) {
+      var wT;
+      let {
+        store: NT
+      } = TT;
+      const yT = (0, kT.d)(NT, "roundEnd"),
+        [rT, , , xT = ""] = null !== (wT = (0, kT.d)(NT, "hud").wire) && void 0 !== wT ? wT : [],
+        YT = (0, BT.m)("localPlayerAlive"),
+        GT = (0, fT.i)(yT.lobbyAt),
+        oT = (0, MT.j)(),
+        [VT, hT] = (0, dT.useState)(0),
+        {
+          isUiHidden: WT
+        } = (0, mT.i)(["isUiHidden"]),
+        FT = !1 === (0, sw.l)(),
+        RT = "roundEnd" === yT.wire[0] && "ended" === rT && YT && GT > 0 && !oT && VT !== yT.lobbyAt && !WT && FT;
+      return (0, Ew.n)(RT), (0, UT.jsx)(pw.e, {
+        showing: RT,
+        globallyUniqueKey: "BedwarsResults",
+        children: "roundEnd" === yT.wire[0] && (0, UT.jsx)(Ow, {
+          wire: yT.wire,
+          myTeam: xT,
+          secondsLeft: GT,
+          close: () => {
+            hT(yT.lobbyAt)
+          }
+        })
+      })
+    }
+
+    function Ow(TT) {
+      let {
+        wire: wT,
+        myTeam: NT,
+        secondsLeft: yT,
+        close: rT
+      } = TT;
+      const {
+        t: xT
+      } = (0, AT.G)(), YT = (0, aw.e)(), oT = (0, zw.k)(), [VT] = (0, dT.useState)((() => performance.now())), hT = (0, Ew.j)(VT), [, mT, , WT, BT, RT, DT, uT, fT, kT] = wT;
+      return (0, UT.jsx)(nw.e, {
+        close: rT,
+        togglePointerLock: !1,
+        closeOnPressBackground: !1,
+        className: "BedwarsResultsScreen MatchResultsScreen",
+        children: (0, UT.jsxs)("section", {
+          className: GT()("BedwarsResults", "win" === mT ? "Won" : "Lost"),
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-labelledby": "bedwarsResultsTitle",
+          children: [(0, UT.jsxs)("header", {
+            id: "bedwarsResultsTitle",
+            className: "BedwarsResultsTop",
+            children: [(0, UT.jsx)(MT.c, {
+              children: eT(xT, wT)
+            }), "spectated" !== mT && "" !== WT && (0, UT.jsx)("div", {
+              className: "BedwarsResultsWhy SmallTextBold",
+              style: (0, XT.p)(WT),
+              children: xT(`${lT}teamWins`, {
+                team: (0, XT.m)(xT, WT)
+              })
+            })]
+          }), (0, UT.jsxs)("div", {
+            className: "BedwarsResultsMid",
+            children: [RT && (0, UT.jsx)(Cw, {
+              mvp: RT
+            }), "spectated" !== mT && (0, UT.jsxs)("div", {
+              className: "BedwarsResultsYou",
+              children: [(0, UT.jsx)(MT.e, {
+                surface: "hud",
+                value: String(uT),
+                label: xT(`${lT}finalKills`)
+              }), (0, UT.jsx)(MT.e, {
+                surface: "hud",
+                value: String(fT),
+                label: xT(`${lT}bedsBroken`)
+              }), (0, UT.jsx)(MT.e, {
+                surface: "hud",
+                value: String(DT),
+                label: xT(`${lT}kills`)
+              })]
+            }), BT.length > 0 && (0, UT.jsx)("ol", {
+              className: "BedwarsResultsPlaces",
+              children: BT.map((TT => (0, UT.jsx)(Zw, {
+                entry: TT,
+                mine: TT[0] === NT && "spectated" !== mT
+              }, TT[0])))
+            })]
+          }), (0, UT.jsxs)("div", {
+            className: "BedwarsResultsActions",
+            children: [(0, UT.jsxs)(ST.Q, {
+              onClick: qw.g,
+              disabled: !hT,
+              touchPressOn: "pointerup",
+              children: [(0, UT.jsx)(FT.d, {
+                name: "door-open"
+              }), " ", xT(`${lT}leave`)]
+            }), (0, UT.jsx)(ST.f, {
+              onClick: rT,
+              disabled: !hT,
+              touchPressOn: "pointerup",
+              children: xT("sessionBasedGame:stayInLobby")
+            }), (0, UT.jsxs)(ST.m, {
+              className: "BedwarsResultsPlayAgain",
+              onClick: YT,
+              disabled: !hT,
+              padDefaultFocus: !0,
+              touchPressOn: "pointerup",
+              children: [(0, UT.jsx)(vw.b, {
+                secondsLeft: yT,
+                totalSeconds: Math.round(kT / 1e3),
+                done: !1
+              }), xT("respawnPage:playAgain")]
+            })]
+          }), null !== oT && (0, UT.jsx)(zw.i, {
+            offer: oT
+          })]
+        })
+      })
+    }
+
+    function Cw(TT) {
+      let {
+        mvp: [wT, NT, dT, , , yT, rT]
+      } = TT;
+      const {
+        t: xT
+      } = (0, AT.G)(), YT = (0, MT.l)();
+      return (0, UT.jsxs)(QT.d, {
+        level: 3,
+        surface: "panel",
+        className: "BedwarsResultsMvp",
+        style: (0, XT.p)(dT),
+        children: [(0, UT.jsx)("span", {
+          className: "BedwarsResultsCrown",
+          children: (0, UT.jsx)(FT.d, {
+            name: "crown"
+          })
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsResultsMvpHead",
+          children: (0, UT.jsx)(MT.b, {
+            playerId: wT
+          })
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsResultsMvpLabel SmallTextBold",
+          children: xT(`${lT}mvp`)
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsResultsMvpName SmallTextBold",
+          children: YT(NT)
+        }), (0, UT.jsx)("div", {
+          className: "BedwarsResultsMvpStats SmallTextBold",
+          children: xT(`${lT}mvpStats`, {
+            finalKills: String(yT),
+            beds: String(rT)
+          })
+        })]
+      })
+    }
+
+    function Zw(TT) {
+      let {
+        entry: [wT, NT],
+        mine: dT
+      } = TT;
+      const {
+        t: yT
+      } = (0, AT.G)();
+      return (0, UT.jsxs)("li", {
+        className: GT()("BedwarsResultsPlace SmallTextBold", {
+          Mine: dT
+        }),
+        style: (0, XT.p)(wT),
+        children: [(0, UT.jsxs)("span", {
+          className: "BedwarsResultsPlaceNumber",
+          children: ["#", NT]
+        }), (0, UT.jsx)(iT, {
+          team: wT
+        }), (0, UT.jsx)("span", {
+          className: "BedwarsResultsPlaceTeam",
+          children: (0, XT.m)(yT, wT)
+        })]
+      })
+    }
+
+    function Iw(TT) {
+      var wT, NT;
+      let {
+        store: yT,
+        mode: xT
+      } = TT;
+      const YT = "lobby" !== (null !== (wT = null === (NT = (0, kT.d)(yT, "hud").wire) || void 0 === NT ? void 0 : NT[0]) && void 0 !== wT ? wT : "lobby");
+      return (0, Lw.c)(YT), (0, dT.useEffect)((() => {
+        const TT = (0, rT.T)((TT => (0, UT.jsx)(Kw, {
+            store: yT,
+            state: TT,
+            noTierLossKey: xT.noTierLossKey
+          })), {
+            closesOnRespawn: !0
+          }),
+          wT = (0, rT.J)(((TT, wT) => (0, UT.jsx)(Pw, {
+            store: yT,
+            actions: TT,
+            showing: wT
+          })));
+        return () => {
+          TT(), wT()
+        }
+      }), [yT, xT.noTierLossKey]), (0, UT.jsx)(Jw, {
+        store: yT
+      })
+    }
+
+    function tw(TT) {
+      return (0, UT.jsxs)(UT.Fragment, {
+        children: [(0, UT.jsx)(ew, {
+          ...TT
+        }), (0, UT.jsx)(Iw, {
+          ...TT
+        }), (0, UT.jsx)(OT, {
+          ...TT
+        })]
+      })
+    }
+    const Qw = "BedwarsUi";
+    class Hw {
+      constructor(TT) {
+        this.mode = TT, this.store = new pT, this.votes = null, this.unregisterUi = null
+      }
+      open(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        document.body.classList.add(Qw);
+        const NT = (0, xT.h)(TT);
+        this.votes = NT, this.unregisterUi = (0, rT.W)((0, dT.createElement)(dT.Fragment, null, (0, dT.createElement)(tw, {
+          store: this.store,
+          votes: NT,
+          mode: this.mode
+        }), wT), {
+          content: (0, dT.createElement)(cT, {
+            store: this.store,
+            titleKey: this.mode.boardTitleKey
+          })
+        })
+      }
+      close() {
+        var TT, wT;
+        document.body.classList.remove(Qw), null === (TT = this.unregisterUi) || void 0 === TT || TT.call(this), this.unregisterUi = null, null === (wT = this.votes) || void 0 === wT || wT.dispose(), this.votes = null
+      }
+      Qh(TT, wT) {
+        if (this.store.Qh(TT, wT) && TT === yT) {
+          var NT;
+          const TT = this.store.get("lobby").wire;
+          null === (NT = this.votes) || void 0 === NT || NT.onCards("lobby" === TT[0] ? TT[7] : [])
+        }
+      }
+    }
+  },
+  37395: (TT, wT, NT) => {
+    NT.d(wT, {
+      A: () => WT,
+      B: () => mT,
+      E: () => GT,
+      I: () => VT,
+      K: () => AT,
+      d: () => rT,
+      h: () => yT,
+      k: () => YT,
+      l: () => hT,
+      m: () => oT,
+      p: () => xT,
+      r: () => FT,
+      u: () => RT,
+      x: () => DT
+    });
+    var dT = NT(433);
+    const yT = "bedwarsHud:",
+      rT = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+
+    function xT(TT) {
+      if ("" !== TT) return {
+        "--team": (0, dT.W)(TT),
+        "--teamText": (0, dT.Z)(TT)
+      }
+    }
+
+    function YT(TT) {
+      return `${(0,dT.S)(TT)} Bed`
+    }
+
+    function GT(TT) {
+      const wT = /^_?(\w+) Bed$/.exec(TT);
+      return wT ? (0, dT.J)(wT[1]) : null
+    }
+
+    function oT(TT, wT) {
+      return TT(`${yT}team_${wT}`)
+    }
+
+    function VT(TT, wT) {
+      return [...TT.filter((TT => {
+        let [NT] = TT;
+        return NT === wT
+      })), ...TT.filter((TT => {
+        let [NT] = TT;
+        return NT !== wT
+      }))]
+    }
+
+    function hT(TT, wT) {
+      return TT(`${yT}phase_${wT}`)
+    }
+
+    function mT(TT) {
+      switch (TT) {
+        case "moonstone2":
+        case "moonstone3":
+          return "Moonstone";
+        case "diamond2":
+        case "diamond3":
+          return "Diamond";
+        case "centreGensRare":
+          return "Rare Lucky Block";
+        case "outerGensSuper":
+          return "Super Lucky Block";
+        case "bedsGone":
+          return "Red Bed";
+        case "unfortifyBeds":
+        case "slowerRespawns":
+          return null
+      }
+    }
+
+    function WT(TT) {
+      return "slowerRespawns" === TT ? "hourglass" : "shield-halved"
+    }
+    const BT = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+
+    function FT(TT, wT, NT) {
+      return BT.has(wT) ? TT(`${yT}upgrade_${wT}`, {
+        level: (0, dT.L)(NT)
+      }) : TT("alarm" === wT && NT >= 2 ? `${yT}upgrade_recallAlarm` : `${yT}upgrade_${wT}`)
+    }
+
+    function RT(TT) {
+      return TT.chest ? null : rT.map((wT => {
+        let NT = 0;
+        for (const yT of TT.player) {
+          var dT;
+          if ((null === yT || void 0 === yT ? void 0 : yT.name) === wT) NT += null !== (dT = yT.amount) && void 0 !== dT ? dT : 1
+        }
+        return NT
+      })).join(",")
+    }
+
+    function ST(TT) {
+      return TT.split(",").map(Number)
+    }
+
+    function AT(TT, wT) {
+      const NT = null === wT ? void 0 : ST(wT);
+      return Object.fromEntries(rT.map(((wT, dT) => {
+        var yT;
+        const rT = TT[wT],
+          xT = null !== (yT = null === rT || void 0 === rT ? void 0 : rT.amount) && void 0 !== yT ? yT : 0,
+          YT = null === rT || void 0 === rT ? void 0 : rT.inventoryAmount;
+        return [wT, NT && void 0 !== YT ? Math.max(0, xT + NT[dT] - YT) : xT]
+      })))
+    }
+
+    function DT(TT, wT) {
+      const NT = ST(wT);
+      return rT.every(((wT, dT) => {
+        var yT;
+        return (null === (yT = TT[wT]) || void 0 === yT ? void 0 : yT.inventoryAmount) === NT[dT]
+      }))
+    }
+  },
+  64126: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => YT
+    });
+    var dT = NT(433),
+      yT = NT(40729),
+      rT = NT(42446);
+    const xT = ["Leaf Bed", "_Leaf Bed Head", ...dT.Ic.flatMap((TT => [`${TT} Bed`, `_${TT} Bed Head`, `${TT} Strongbed`, `_${TT} Strongbed Head`]))];
+
+    function YT() {
+      let TT;
+      return {
+        onCreate(wT) {
+          TT = wT
+        },
+        altVetoBlocks: xT,
+        onPlayerAttemptAltAction(wT, NT, dT, xT, YT, GT) {
+          var oT;
+          if ((0, yT.e)(TT.getMetaInfo(YT).rootName) && !TT.isEntityInteractable(GT) && (0, rT.e)(null === (oT = TT.nH(wT)) || void 0 === oT ? void 0 : oT.typeObj.type)) return "preventAction"
+        }
+      }
+    }
+  },
+  40729: (TT, wT, NT) => {
+    function dT(TT) {
+      return TT.includes("Leaf Bed")
+    }
+
+    function yT(TT) {
+      return / Bed(?: Head)?(?:\||$)/.test(TT) && !dT(TT)
+    }
+
+    function rT(TT) {
+      return TT.includes(" Strongbed")
+    }
+
+    function xT(TT) {
+      return dT(TT) || yT(TT) || rT(TT)
+    }
+    NT.d(wT, {
+      e: () => xT,
+      i: () => dT,
+      j: () => rT,
+      k: () => yT
+    })
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

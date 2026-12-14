@@ -1,297 +1,297 @@
 export const id = 201;
 export const ids = [201];
 export const modules = {
-  40687: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Yx,
-      g: () => dx,
-      h: () => Px,
-      i: () => ux,
-      l: () => hx,
-      n: () => Gx,
-      p: () => Sx
+  40474: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => RT,
+      g: () => AT,
+      k: () => WT,
+      m: () => MT,
+      o: () => mT,
+      r: () => DT,
+      t: () => ST
     });
-    var Kx = Hx(37471),
-      rx = Hx(4058),
-      vx = Hx(4066),
-      Bx = Hx(11376),
-      ox = Hx(1766),
-      fx = Hx(40256),
-      cx = Hx(76),
-      Tx = Hx(89),
-      px = Hx(1482);
+    var dT = NT(37346),
+      yT = NT(4103),
+      rT = NT(4105),
+      xT = NT(11384),
+      YT = NT(1826),
+      GT = NT(40089),
+      oT = NT(78),
+      VT = NT(93),
+      hT = NT(1513);
 
-    function hx() {
-      var xx;
-      return (0, ox.j)(rx.i, (0, rx.C)()), (0, px.jsx)(px.Fragment, {
-        children: null === (xx = (0, rx.C)()) || void 0 === xx ? void 0 : xx.content
+    function mT() {
+      var TT;
+      return (0, YT.j)(yT.h, (0, yT.D)()), (0, hT.jsx)(hT.Fragment, {
+        children: null === (TT = (0, yT.D)()) || void 0 === TT ? void 0 : TT.content
       })
     }
 
-    function Px(xx) {
-      var Ex;
+    function WT(TT) {
+      var wT;
       let {
-        show: Hx
-      } = xx;
-      (0, ox.j)(rx.i, (0, rx.C)());
-      const fx = null === (Ex = (0, rx.C)()) || void 0 === Ex ? void 0 : Ex.menu;
-      return (0, cx.useEffect)((() => {
-        var xx;
-        Hx || (null === fx || void 0 === fx || null === (xx = fx.onClose) || void 0 === xx || xx.call(fx), (0, vx.s)())
-      }), [Hx, fx]), (0, cx.useEffect)((() => Hx ? (0, Bx.f)(vx.z, vx.f) : void 0), [Hx]), (0, px.jsx)(Kx.b, {
-        showing: Hx,
+        show: NT
+      } = TT;
+      (0, YT.j)(yT.h, (0, yT.D)());
+      const GT = null === (wT = (0, yT.D)()) || void 0 === wT ? void 0 : wT.menu;
+      return (0, oT.useEffect)((() => {
+        var TT;
+        NT || (null === GT || void 0 === GT || null === (TT = GT.onClose) || void 0 === TT || TT.call(GT), (0, rT.o)())
+      }), [NT, GT]), (0, oT.useEffect)((() => NT ? (0, xT.f)(rT.u, rT.f) : void 0), [NT]), (0, hT.jsx)(dT.e, {
+        showing: NT,
         globallyUniqueKey: "clientGameMenu",
-        children: null === fx || void 0 === fx ? void 0 : fx.content
+        children: null === GT || void 0 === GT ? void 0 : GT.content
       })
     }
-    const Zx = new Map;
+    const BT = new Map;
 
-    function jx(xx) {
-      let Ex = Zx.get(xx);
-      return Ex || (Ex = new fx.e, Zx.set(xx, Ex)), Ex
+    function FT(TT) {
+      let wT = BT.get(TT);
+      return wT || (wT = new GT.e, BT.set(TT, wT)), wT
     }
 
-    function Yx(xx) {
+    function RT(TT) {
       let {
-        placement: Ex = "bottom"
-      } = xx;
-      const Hx = (0, cx.useRef)(null);
-      return (0, cx.useLayoutEffect)((() => jx(Ex).claim(Hx.current)), [Ex]), (0, px.jsx)("div", {
-        ref: Hx,
-        id: `clientGameHud-${Ex}`,
+        placement: wT = "bottom"
+      } = TT;
+      const NT = (0, oT.useRef)(null);
+      return (0, oT.useLayoutEffect)((() => FT(wT).claim(NT.current)), [wT]), (0, hT.jsx)("div", {
+        ref: NT,
+        id: `clientGameHud-${wT}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Sx(xx) {
-      return (0, fx.i)(jx(xx))
+    function ST(TT) {
+      return (0, GT.h)(FT(TT))
     }
 
-    function dx(xx) {
+    function AT(TT) {
       let {
-        children: Ex,
-        placement: Hx = "bottom"
-      } = xx;
-      const Kx = Sx(Hx);
-      return Kx ? (0, Tx.createPortal)(Ex, Kx) : null
+        children: wT,
+        placement: NT = "bottom"
+      } = TT;
+      const dT = ST(NT);
+      return dT ? (0, VT.createPortal)(wT, dT) : null
     }
-    const Gx = new fx.e;
+    const DT = new GT.e;
 
-    function ux() {
-      const xx = (0, fx.i)(Gx);
-      return (0, px.jsx)("div", {
+    function MT() {
+      const TT = (0, GT.h)(DT);
+      return (0, hT.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === xx ? void 0 : {
-          "--top-hud-floor": `${xx}px`
+        style: null === TT ? void 0 : {
+          "--top-hud-floor": `${TT}px`
         },
-        children: (0, px.jsx)(Yx, {
+        children: (0, hT.jsx)(RT, {
           placement: "topCentre"
         })
       })
     }
   },
-  37471: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx
+  37346: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT
     });
-    var Kx = Hx(6418),
-      rx = Hx(6404);
+    var dT = NT(6498),
+      yT = NT(6485);
 
-    function vx(xx) {
+    function rT(TT) {
       let {
-        children: Ex,
-        showing: Hx,
-        globallyUniqueKey: vx,
-        alwaysMountChildren: Bx = !1,
-        doGameplayStartStopOnShow: ox = !0,
-        keepsMovement: fx = !1
-      } = xx;
-      return (0, rx.b)(!0, Hx, vx, fx), (0, Kx.e)(ox, Hx), Hx || Bx ? Ex : null
+        children: wT,
+        showing: NT,
+        globallyUniqueKey: rT,
+        alwaysMountChildren: xT = !1,
+        doGameplayStartStopOnShow: YT = !0,
+        keepsMovement: GT = !1
+      } = TT;
+      return (0, yT.b)(!0, NT, rT, GT), (0, dT.e)(YT, NT), NT || xT ? wT : null
     }
   },
-  11376: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx,
-      f: () => rx
+  11384: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT,
+      f: () => yT
     });
-    let Kx = null;
-    const rx = function(xx) {
-        const Ex = {
-          cycle: xx,
+    let dT = null;
+    const yT = function(TT) {
+        const wT = {
+          cycle: TT,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Kx = Ex, () => {
-          Kx === Ex && (Kx = null)
+        return dT = wT, () => {
+          dT === wT && (dT = null)
         }
       },
-      vx = () => {
-        var xx;
-        return null !== (xx = Kx) && void 0 !== xx && xx.canCycle() ? Kx.cycle : null
+      rT = () => {
+        var TT;
+        return null !== (TT = dT) && void 0 !== TT && TT.canCycle() ? dT.cycle : null
       }
   },
-  66727: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      Smp2OnboardingUi: () => Yx
+  66666: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      Smp2OnboardingUi: () => RT
     });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(64324),
-      ox = Hx(30),
-      fx = Hx(40687),
-      cx = Hx(3779),
-      Tx = Hx(2557),
-      px = Hx(1475),
-      hx = Hx(4921),
-      Px = Hx(25),
-      Zx = Hx(64316),
-      jx = Hx(1482);
+    var dT = NT(78),
+      yT = NT(1318),
+      rT = NT.n(yT),
+      xT = NT(64297),
+      YT = NT(32),
+      GT = NT(40474),
+      oT = NT(3837),
+      VT = NT(2628),
+      hT = NT(1501),
+      mT = NT(5002),
+      WT = NT(26),
+      BT = NT(64292),
+      FT = NT(1513);
 
-    function Yx(xx) {
+    function RT(TT) {
       let {
-        store: Ex
-      } = xx;
-      const Hx = function(xx) {
-          const [Ex, Hx] = (0, Kx.useState)((() => xx.get()));
-          return (0, Kx.useEffect)((() => {
-            const Ex = ox.l.subscribe(Zx.c, (xx => {
-              Hx(xx)
+        store: wT
+      } = TT;
+      const NT = function(TT) {
+          const [wT, NT] = (0, dT.useState)((() => TT.get()));
+          return (0, dT.useEffect)((() => {
+            const wT = YT.h.subscribe(BT.b, (TT => {
+              NT(TT)
             }));
-            return Hx(xx.get()), () => {
-              ox.l.unsubscribe(Ex)
+            return NT(TT.get()), () => {
+              YT.h.unsubscribe(wT)
             }
-          }), [xx]), Ex
-        }(Ex),
-        rx = (0, hx.b)(),
+          }), [TT]), wT
+        }(wT),
+        yT = (0, mT.c)(),
         {
-          openInGameMenuName: vx,
-          openEverythingMenuName: Bx
-        } = (0, Px.j)(["openInGameMenuName", "openEverythingMenuName"]),
-        Yx = !rx && null === vx && null === Bx;
-      (0, Kx.useEffect)((() => {
-        Ex.setShowing(Yx)
-      }), [Ex, Yx]);
-      const dx = Boolean(Hx.path);
-      return (0, Kx.useEffect)((() => {
-        if (dx) return (0, cx.c)()
-      }), [dx]), Yx ? (0, jx.jsxs)(jx.Fragment, {
-        children: [Hx.path && (0, jx.jsx)(fx.g, {
+          openInGameMenuName: rT,
+          openEverythingMenuName: xT
+        } = (0, WT.i)(["openInGameMenuName", "openEverythingMenuName"]),
+        RT = !yT && null === rT && null === xT;
+      (0, dT.useEffect)((() => {
+        wT.setShowing(RT)
+      }), [wT, RT]);
+      const AT = Boolean(NT.path);
+      return (0, dT.useEffect)((() => {
+        if (AT) return (0, oT.f)()
+      }), [AT]), RT ? (0, FT.jsxs)(FT.Fragment, {
+        children: [NT.path && (0, FT.jsx)(GT.g, {
           placement: "topRight",
-          children: (0, jx.jsx)(Sx, {
-            path: Hx.path
+          children: (0, FT.jsx)(ST, {
+            path: NT.path
           })
-        }), Hx.reward && (0, jx.jsxs)(px.b, {
+        }), NT.reward && (0, FT.jsxs)(hT.d, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${Zx.f}ms`
+            "--smp2-reward-show-ms": `${BT.e}ms`
           },
-          children: [(0, jx.jsx)("span", {
+          children: [(0, FT.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, jx.jsx)("div", {
+          }), (0, FT.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, jx.jsx)(Tx.e, {
-              itemName: Hx.reward.icon,
+            children: (0, FT.jsx)(VT.b, {
+              itemName: NT.reward.icon,
               amount: 1
             })
-          }), (0, jx.jsxs)("div", {
+          }), (0, FT.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, jx.jsx)("strong", {
-              children: Hx.reward.title
-            }), (0, jx.jsx)("span", {
-              children: Hx.reward.text
+            children: [(0, FT.jsx)("strong", {
+              children: NT.reward.title
+            }), (0, FT.jsx)("span", {
+              children: NT.reward.text
             })]
           })]
-        }, Hx.reward.id)]
+        }, NT.reward.id)]
       }) : null
     }
 
-    function Sx(xx) {
+    function ST(TT) {
       let {
-        path: Ex
-      } = xx;
-      const Hx = Ex.steps[Ex.step],
-        Kx = (0, Bx.k)(Hx);
-      return (0, jx.jsxs)(px.b, {
+        path: wT
+      } = TT;
+      const NT = wT.steps[wT.step],
+        dT = (0, xT.e)(NT);
+      return (0, FT.jsxs)(hT.d, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, jx.jsx)("span", {
+        children: [(0, FT.jsx)("span", {
           className: "Smp2PathTitle",
-          children: Ex.title
-        }), (0, jx.jsx)("div", {
+          children: wT.title
+        }), (0, FT.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: Ex.steps.map(((xx, Hx) => (0, jx.jsx)("span", {
-            className: vx()("Smp2PathSegment", {
-              Filled: Hx < Ex.step,
-              Current: Hx === Ex.step
+          children: wT.steps.map(((TT, NT) => (0, FT.jsx)("span", {
+            className: rT()("Smp2PathSegment", {
+              Filled: NT < wT.step,
+              Current: NT === wT.step
             })
-          }, xx.key)))
-        }), (0, jx.jsxs)("div", {
+          }, TT.key)))
+        }), (0, FT.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, jx.jsx)(px.b, {
+          children: [(0, FT.jsx)(hT.d, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, jx.jsx)(Tx.e, {
-              itemName: Hx.icon,
+            children: (0, FT.jsx)(VT.b, {
+              itemName: NT.icon,
               amount: 1
             })
-          }), (0, jx.jsx)("span", {
+          }), (0, FT.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Hx.text
-          }), Kx > 1 && (0, jx.jsxs)("span", {
+            children: NT.text
+          }), dT > 1 && (0, FT.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [Ex.progress, "/", Kx]
+            children: [wT.progress, "/", dT]
           })]
-        }, `${Ex.step}`)]
+        }, `${wT.step}`)]
       })
     }
   },
-  40256: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx,
-      i: () => vx
+  40089: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => yT,
+      h: () => rT
     });
-    var Kx = Hx(76);
-    class rx {
+    var dT = NT(78);
+    class yT {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(xx) {
-        if (xx !== this.value) {
-          this.value = xx;
-          for (const xx of this.listeners) xx()
+      set(TT) {
+        if (TT !== this.value) {
+          this.value = TT;
+          for (const TT of this.listeners) TT()
         }
       }
-      claim(xx) {
-        return this.set(xx), () => {
-          this.value === xx && this.set(null)
+      claim(TT) {
+        return this.set(TT), () => {
+          this.value === TT && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(xx) {
-        return this.listeners.add(xx), () => {
-          this.listeners.delete(xx)
+      subscribe(TT) {
+        return this.listeners.add(TT), () => {
+          this.listeners.delete(TT)
         }
       }
     }
 
-    function vx(xx) {
-      const [Ex, Hx] = (0, Kx.useState)((() => xx.get()));
-      return (0, Kx.useEffect)((() => (Hx(xx.get()), xx.subscribe((() => {
-        Hx(xx.get())
-      })))), [xx]), Ex
+    function rT(TT) {
+      const [wT, NT] = (0, dT.useState)((() => TT.get()));
+      return (0, dT.useEffect)((() => (NT(TT.get()), TT.subscribe((() => {
+        NT(TT.get())
+      })))), [TT]), wT
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

@@ -1,99 +1,99 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  7085: xx => {
-    function Ex(xx) {
-      return xx instanceof Map ? xx.clear = xx.delete = xx.set = function() {
+  7171: TT => {
+    function wT(TT) {
+      return TT instanceof Map ? TT.clear = TT.delete = TT.set = function() {
         throw new Error("map is read-only")
-      } : xx instanceof Set && (xx.add = xx.clear = xx.delete = function() {
+      } : TT instanceof Set && (TT.add = TT.clear = TT.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(xx), Object.getOwnPropertyNames(xx).forEach((Hx => {
-        const Kx = xx[Hx],
-          rx = typeof Kx;
-        "object" !== rx && "function" !== rx || Object.isFrozen(Kx) || Ex(Kx)
-      })), xx
+      }), Object.freeze(TT), Object.getOwnPropertyNames(TT).forEach((NT => {
+        const dT = TT[NT],
+          yT = typeof dT;
+        "object" !== yT && "function" !== yT || Object.isFrozen(dT) || wT(dT)
+      })), TT
     }
-    class Hx {
-      constructor(xx) {
-        void 0 === xx.data && (xx.data = {}), this.data = xx.data, this.isMatchIgnored = !1
+    class NT {
+      constructor(TT) {
+        void 0 === TT.data && (TT.data = {}), this.data = TT.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function Kx(xx) {
-      return xx.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function dT(TT) {
+      return TT.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function rx(xx) {
-      const Ex = Object.create(null);
-      for (const vx in xx) Ex[vx] = xx[vx];
-      for (var Hx = arguments.length, Kx = new Array(Hx > 1 ? Hx - 1 : 0), rx = 1; rx < Hx; rx++) Kx[rx - 1] = arguments[rx];
-      return Kx.forEach((function(xx) {
-        for (const Hx in xx) Ex[Hx] = xx[Hx]
-      })), Ex
+    function yT(TT) {
+      const wT = Object.create(null);
+      for (const rT in TT) wT[rT] = TT[rT];
+      for (var NT = arguments.length, dT = new Array(NT > 1 ? NT - 1 : 0), yT = 1; yT < NT; yT++) dT[yT - 1] = arguments[yT];
+      return dT.forEach((function(TT) {
+        for (const NT in TT) wT[NT] = TT[NT]
+      })), wT
     }
-    const vx = xx => !!xx.scope;
-    class Bx {
-      constructor(xx, Ex) {
-        this.buffer = "", this.classPrefix = Ex.classPrefix, xx.walk(this)
+    const rT = TT => !!TT.scope;
+    class xT {
+      constructor(TT, wT) {
+        this.buffer = "", this.classPrefix = wT.classPrefix, TT.walk(this)
       }
-      addText(xx) {
-        this.buffer += Kx(xx)
+      addText(TT) {
+        this.buffer += dT(TT)
       }
-      openNode(xx) {
-        if (!vx(xx)) return;
-        const Ex = ((xx, Ex) => {
+      openNode(TT) {
+        if (!rT(TT)) return;
+        const wT = ((TT, wT) => {
           let {
-            prefix: Hx
-          } = Ex;
-          if (xx.startsWith("language:")) return xx.replace("language:", "language-");
-          if (xx.includes(".")) {
-            const Ex = xx.split(".");
-            return [`${Hx}${Ex.shift()}`, ...Ex.map(((xx, Ex) => `${xx}${"_".repeat(Ex+1)}`))].join(" ")
+            prefix: NT
+          } = wT;
+          if (TT.startsWith("language:")) return TT.replace("language:", "language-");
+          if (TT.includes(".")) {
+            const wT = TT.split(".");
+            return [`${NT}${wT.shift()}`, ...wT.map(((TT, wT) => `${TT}${"_".repeat(wT+1)}`))].join(" ")
           }
-          return `${Hx}${xx}`
-        })(xx.scope, {
+          return `${NT}${TT}`
+        })(TT.scope, {
           prefix: this.classPrefix
         });
-        this.span(Ex)
+        this.span(wT)
       }
-      closeNode(xx) {
-        vx(xx) && (this.buffer += "</span>")
+      closeNode(TT) {
+        rT(TT) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(xx) {
-        this.buffer += `<span class="${xx}">`
+      span(TT) {
+        this.buffer += `<span class="${TT}">`
       }
     }
-    const ox = function() {
-      let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const Ex = {
+    const YT = function() {
+      let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const wT = {
         children: []
       };
-      return Object.assign(Ex, xx), Ex
+      return Object.assign(wT, TT), wT
     };
-    class fx {
+    class GT {
       constructor() {
-        this.lG = ox(), this.stack = [this.lG]
+        this.YM = YT(), this.stack = [this.YM]
       }
       get top() {
         return this.stack[this.stack.length - 1]
       }
       get root() {
-        return this.lG
+        return this.YM
       }
-      add(xx) {
-        this.top.children.push(xx)
+      add(TT) {
+        this.top.children.push(TT)
       }
-      openNode(xx) {
-        const Ex = ox({
-          scope: xx
+      openNode(TT) {
+        const wT = YT({
+          scope: TT
         });
-        this.add(Ex), this.stack.push(Ex)
+        this.add(wT), this.stack.push(wT)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -102,391 +102,391 @@ export const modules = {
         for (; this.closeNode(););
       }
       toJSON() {
-        return JSON.stringify(this.lG, null, 4)
+        return JSON.stringify(this.YM, null, 4)
       }
-      walk(xx) {
-        return this.constructor._walk(xx, this.lG)
+      walk(TT) {
+        return this.constructor._walk(TT, this.YM)
       }
-      static _walk(xx, Ex) {
-        return "string" === typeof Ex ? xx.addText(Ex) : Ex.children && (xx.openNode(Ex), Ex.children.forEach((Ex => this._walk(xx, Ex))), xx.closeNode(Ex)), xx
+      static _walk(TT, wT) {
+        return "string" === typeof wT ? TT.addText(wT) : wT.children && (TT.openNode(wT), wT.children.forEach((wT => this._walk(TT, wT))), TT.closeNode(wT)), TT
       }
-      static _collapse(xx) {
-        "string" !== typeof xx && xx.children && (xx.children.every((xx => "string" === typeof xx)) ? xx.children = [xx.children.join("")] : xx.children.forEach((xx => {
-          fx._collapse(xx)
+      static _collapse(TT) {
+        "string" !== typeof TT && TT.children && (TT.children.every((TT => "string" === typeof TT)) ? TT.children = [TT.children.join("")] : TT.children.forEach((TT => {
+          GT._collapse(TT)
         })))
       }
     }
-    class cx extends fx {
-      constructor(xx) {
-        super(), this.options = xx
+    class oT extends GT {
+      constructor(TT) {
+        super(), this.options = TT
       }
-      addText(xx) {
-        "" !== xx && this.add(xx)
+      addText(TT) {
+        "" !== TT && this.add(TT)
       }
-      startScope(xx) {
-        this.openNode(xx)
+      startScope(TT) {
+        this.openNode(TT)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(xx, Ex) {
-        const Hx = xx.root;
-        Ex && (Hx.scope = `language:${Ex}`), this.add(Hx)
+      __addSublanguage(TT, wT) {
+        const NT = TT.root;
+        wT && (NT.scope = `language:${wT}`), this.add(NT)
       }
       toHTML() {
-        return new Bx(this, this.options).value()
+        return new xT(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function Tx(xx) {
-      return xx ? "string" === typeof xx ? xx : xx.source : null
+    function VT(TT) {
+      return TT ? "string" === typeof TT ? TT : TT.source : null
     }
 
-    function px(xx) {
-      return Zx("(?=", xx, ")")
+    function hT(TT) {
+      return BT("(?=", TT, ")")
     }
 
-    function hx(xx) {
-      return Zx("(?:", xx, ")*")
+    function mT(TT) {
+      return BT("(?:", TT, ")*")
     }
 
-    function Px(xx) {
-      return Zx("(?:", xx, ")?")
+    function WT(TT) {
+      return BT("(?:", TT, ")?")
     }
 
-    function Zx() {
-      for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-      return Ex.map((xx => Tx(xx))).join("")
+    function BT() {
+      for (var TT = arguments.length, wT = new Array(TT), NT = 0; NT < TT; NT++) wT[NT] = arguments[NT];
+      return wT.map((TT => VT(TT))).join("")
     }
 
-    function jx() {
-      for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-      const Kx = function(xx) {
-        const Ex = xx[xx.length - 1];
-        return "object" === typeof Ex && Ex.constructor === Object ? (xx.splice(xx.length - 1, 1), Ex) : {}
-      }(Ex);
-      return "(" + (Kx.capture ? "" : "?:") + Ex.map((xx => Tx(xx))).join("|") + ")"
+    function FT() {
+      for (var TT = arguments.length, wT = new Array(TT), NT = 0; NT < TT; NT++) wT[NT] = arguments[NT];
+      const dT = function(TT) {
+        const wT = TT[TT.length - 1];
+        return "object" === typeof wT && wT.constructor === Object ? (TT.splice(TT.length - 1, 1), wT) : {}
+      }(wT);
+      return "(" + (dT.capture ? "" : "?:") + wT.map((TT => VT(TT))).join("|") + ")"
     }
 
-    function Yx(xx) {
-      return new RegExp(xx.toString() + "|").exec("").length - 1
+    function RT(TT) {
+      return new RegExp(TT.toString() + "|").exec("").length - 1
     }
-    const Sx = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const ST = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function dx(xx, Ex) {
+    function AT(TT, wT) {
       let {
-        joinWith: Hx
-      } = Ex, Kx = 0;
-      return xx.map((xx => {
-        Kx += 1;
-        const Ex = Kx;
-        let Hx = Tx(xx),
-          rx = "";
-        for (; Hx.length > 0;) {
-          const xx = Sx.exec(Hx);
-          if (!xx) {
-            rx += Hx;
+        joinWith: NT
+      } = wT, dT = 0;
+      return TT.map((TT => {
+        dT += 1;
+        const wT = dT;
+        let NT = VT(TT),
+          yT = "";
+        for (; NT.length > 0;) {
+          const TT = ST.exec(NT);
+          if (!TT) {
+            yT += NT;
             break
           }
-          rx += Hx.substring(0, xx.index), Hx = Hx.substring(xx.index + xx[0].length), "\\" === xx[0][0] && xx[1] ? rx += "\\" + String(Number(xx[1]) + Ex) : (rx += xx[0], "(" === xx[0] && Kx++)
+          yT += NT.substring(0, TT.index), NT = NT.substring(TT.index + TT[0].length), "\\" === TT[0][0] && TT[1] ? yT += "\\" + String(Number(TT[1]) + wT) : (yT += TT[0], "(" === TT[0] && dT++)
         }
-        return rx
-      })).map((xx => `(${xx})`)).join(Hx)
+        return yT
+      })).map((TT => `(${TT})`)).join(NT)
     }
-    const Gx = "[a-zA-Z]\\w*",
-      ux = "[a-zA-Z_]\\w*",
-      ax = "\\b\\d+(\\.\\d+)?",
-      Rx = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      tx = "\\b(0b[01]+)",
-      Ax = {
-        Up: "\\\\[\\s\\S]",
+    const DT = "[a-zA-Z]\\w*",
+      MT = "[a-zA-Z_]\\w*",
+      uT = "\\b\\d+(\\.\\d+)?",
+      fT = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      kT = "\\b(0b[01]+)",
+      XT = {
+        Jh: "\\\\[\\s\\S]",
         relevance: 0
       },
-      bx = {
+      UT = {
         scope: "string",
-        Up: "'",
+        Jh: "'",
         end: "'",
         illegal: "\\n",
-        contains: [Ax]
+        contains: [XT]
       },
-      Qx = {
+      lT = {
         scope: "string",
-        Up: '"',
+        Jh: '"',
         end: '"',
         illegal: "\\n",
-        contains: [Ax]
+        contains: [XT]
       },
-      nx = function(xx, Ex) {
-        const Hx = rx({
+      bT = function(TT, wT) {
+        const NT = yT({
           scope: "comment",
-          Up: xx,
-          end: Ex,
+          Jh: TT,
+          end: wT,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        Hx.contains.push({
+        NT.contains.push({
           scope: "doctag",
-          Up: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          Jh: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const Kx = jx("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return Hx.contains.push({
-          Up: Zx(/[ ]+/, "(", Kx, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), Hx
+        const dT = FT("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return NT.contains.push({
+          Jh: BT(/[ ]+/, "(", dT, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), NT
       },
-      wx = nx("//", "$"),
-      Dx = nx("/\\*", "\\*/"),
-      Fx = nx("#", "$"),
-      Xx = {
+      gT = bT("//", "$"),
+      eT = bT("/\\*", "\\*/"),
+      LT = bT("#", "$"),
+      ET = {
         scope: "number",
-        Up: ax,
+        Jh: uT,
         relevance: 0
       },
-      qx = {
+      iT = {
         scope: "number",
-        Up: Rx,
+        Jh: fT,
         relevance: 0
       },
-      gx = {
+      cT = {
         scope: "number",
-        Up: tx,
+        Jh: kT,
         relevance: 0
       },
-      Vx = {
+      KT = {
         scope: "regexp",
-        Up: /\/(?=[^/\n]*\/)/,
+        Jh: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [Ax, {
-          Up: /\[/,
+        contains: [XT, {
+          Jh: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [Ax]
+          contains: [XT]
         }]
       },
-      Ix = {
+      jT = {
         scope: "title",
-        Up: Gx,
+        Jh: DT,
         relevance: 0
       },
-      lx = {
+      PT = {
         scope: "title",
-        Up: ux,
+        Jh: MT,
         relevance: 0
       },
-      yx = {
-        Up: "\\.\\s*" + ux,
+      qT = {
+        Jh: "\\.\\s*" + MT,
         relevance: 0
       };
-    var Ux = Object.freeze({
+    var zT = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: bx,
-      BACKSLASH_ESCAPE: Ax,
-      BINARY_NUMBER_MODE: gx,
-      BINARY_NUMBER_RE: tx,
-      COMMENT: nx,
-      C_BLOCK_COMMENT_MODE: Dx,
-      C_LINE_COMMENT_MODE: wx,
-      C_NUMBER_MODE: qx,
-      C_NUMBER_RE: Rx,
-      END_SAME_AS_BEGIN: function(xx) {
-        return Object.assign(xx, {
-          "on:begin": (xx, Ex) => {
-            Ex.data._beginMatch = xx[1]
+      APOS_STRING_MODE: UT,
+      BACKSLASH_ESCAPE: XT,
+      BINARY_NUMBER_MODE: cT,
+      BINARY_NUMBER_RE: kT,
+      COMMENT: bT,
+      C_BLOCK_COMMENT_MODE: eT,
+      C_LINE_COMMENT_MODE: gT,
+      C_NUMBER_MODE: iT,
+      C_NUMBER_RE: fT,
+      END_SAME_AS_BEGIN: function(TT) {
+        return Object.assign(TT, {
+          "on:begin": (TT, wT) => {
+            wT.data._beginMatch = TT[1]
           },
-          "on:end": (xx, Ex) => {
-            Ex.data._beginMatch !== xx[1] && Ex.ignoreMatch()
+          "on:end": (TT, wT) => {
+            wT.data._beginMatch !== TT[1] && wT.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: Fx,
-      IDENT_RE: Gx,
+      HASH_COMMENT_MODE: LT,
+      IDENT_RE: DT,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: yx,
-      NUMBER_MODE: Xx,
-      NUMBER_RE: ax,
+      METHOD_GUARD: qT,
+      NUMBER_MODE: ET,
+      NUMBER_RE: uT,
       PHRASAL_WORDS_MODE: {
-        Up: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        Jh: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: Qx,
-      REGEXP_MODE: Vx,
+      QUOTE_STRING_MODE: lT,
+      REGEXP_MODE: KT,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const Ex = /^#![ ]*\//;
-        return xx.binary && (xx.Up = Zx(Ex, /.*\b/, xx.binary, /\b.*/)), rx({
+        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const wT = /^#![ ]*\//;
+        return TT.binary && (TT.Jh = BT(wT, /.*\b/, TT.binary, /\b.*/)), yT({
           scope: "meta",
-          Up: Ex,
+          Jh: wT,
           end: /$/,
           relevance: 0,
-          "on:begin": (xx, Ex) => {
-            0 !== xx.index && Ex.ignoreMatch()
+          "on:begin": (TT, wT) => {
+            0 !== TT.index && wT.ignoreMatch()
           }
-        }, xx)
+        }, TT)
       },
-      TITLE_MODE: Ix,
-      UNDERSCORE_IDENT_RE: ux,
-      UNDERSCORE_TITLE_MODE: lx
+      TITLE_MODE: jT,
+      UNDERSCORE_IDENT_RE: MT,
+      UNDERSCORE_TITLE_MODE: PT
     });
 
-    function kx(xx, Ex) {
-      "." === xx.input[xx.index - 1] && Ex.ignoreMatch()
+    function sT(TT, wT) {
+      "." === TT.input[TT.index - 1] && wT.ignoreMatch()
     }
 
-    function Mx(xx, Ex) {
-      void 0 !== xx.className && (xx.scope = xx.className, delete xx.className)
+    function aT(TT, wT) {
+      void 0 !== TT.className && (TT.scope = TT.className, delete TT.className)
     }
 
-    function Jx(xx, Ex) {
-      Ex && xx.beginKeywords && (xx.Up = "\\b(" + xx.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", xx.__beforeBegin = kx, xx.keywords = xx.keywords || xx.beginKeywords, delete xx.beginKeywords, void 0 === xx.relevance && (xx.relevance = 0))
+    function pT(TT, wT) {
+      wT && TT.beginKeywords && (TT.Jh = "\\b(" + TT.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", TT.__beforeBegin = sT, TT.keywords = TT.keywords || TT.beginKeywords, delete TT.beginKeywords, void 0 === TT.relevance && (TT.relevance = 0))
     }
 
-    function ex(xx, Ex) {
-      Array.isArray(xx.illegal) && (xx.illegal = jx(...xx.illegal))
+    function nT(TT, wT) {
+      Array.isArray(TT.illegal) && (TT.illegal = FT(...TT.illegal))
     }
 
-    function mx(xx, Ex) {
-      if (xx.match) {
-        if (xx.Up || xx.end) throw new Error("begin & end are not supported with match");
-        xx.Up = xx.match, delete xx.match
+    function vT(TT, wT) {
+      if (TT.match) {
+        if (TT.Jh || TT.end) throw new Error("begin & end are not supported with match");
+        TT.Jh = TT.match, delete TT.match
       }
     }
 
-    function Lx(xx, Ex) {
-      void 0 === xx.relevance && (xx.relevance = 1)
+    function JT(TT, wT) {
+      void 0 === TT.relevance && (TT.relevance = 1)
     }
-    const Ox = (xx, Ex) => {
-        if (!xx.beforeMatch) return;
-        if (xx.starts) throw new Error("beforeMatch cannot be used with starts");
-        const Hx = Object.assign({}, xx);
-        Object.keys(xx).forEach((Ex => {
-          delete xx[Ex]
-        })), xx.keywords = Hx.keywords, xx.Up = Zx(Hx.beforeMatch, px(Hx.Up)), xx.starts = {
+    const OT = (TT, wT) => {
+        if (!TT.beforeMatch) return;
+        if (TT.starts) throw new Error("beforeMatch cannot be used with starts");
+        const NT = Object.assign({}, TT);
+        Object.keys(TT).forEach((wT => {
+          delete TT[wT]
+        })), TT.keywords = NT.keywords, TT.Jh = BT(NT.beforeMatch, hT(NT.Jh)), TT.starts = {
           relevance: 0,
-          contains: [Object.assign(Hx, {
+          contains: [Object.assign(NT, {
             endsParent: !0
           })]
-        }, xx.relevance = 0, delete Hx.beforeMatch
+        }, TT.relevance = 0, delete NT.beforeMatch
       },
-      Wx = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      CT = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function ix(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const Kx = Object.create(null);
-      return "string" === typeof xx ? rx(Hx, xx.split(" ")) : Array.isArray(xx) ? rx(Hx, xx) : Object.keys(xx).forEach((function(Hx) {
-        Object.assign(Kx, ix(xx[Hx], Ex, Hx))
-      })), Kx;
+    function ZT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const dT = Object.create(null);
+      return "string" === typeof TT ? yT(NT, TT.split(" ")) : Array.isArray(TT) ? yT(NT, TT) : Object.keys(TT).forEach((function(NT) {
+        Object.assign(dT, ZT(TT[NT], wT, NT))
+      })), dT;
 
-      function rx(xx, Hx) {
-        Ex && (Hx = Hx.map((xx => xx.toLowerCase()))), Hx.forEach((function(Ex) {
-          const Hx = Ex.split("|");
-          Kx[Hx[0]] = [xx, zx(Hx[0], Hx[1])]
+      function yT(TT, NT) {
+        wT && (NT = NT.map((TT => TT.toLowerCase()))), NT.forEach((function(wT) {
+          const NT = wT.split("|");
+          dT[NT[0]] = [TT, IT(NT[0], NT[1])]
         }))
       }
     }
 
-    function zx(xx, Ex) {
-      return Ex ? Number(Ex) : function(xx) {
-        return Wx.includes(xx.toLowerCase())
-      }(xx) ? 0 : 1
+    function IT(TT, wT) {
+      return wT ? Number(wT) : function(TT) {
+        return CT.includes(TT.toLowerCase())
+      }(TT) ? 0 : 1
     }
-    const Nx = {},
-      Cx = xx => {
-        console.error(xx)
+    const tT = {},
+      QT = TT => {
+        console.error(TT)
       },
-      sx = function(xx) {
-        for (var Ex = arguments.length, Hx = new Array(Ex > 1 ? Ex - 1 : 0), Kx = 1; Kx < Ex; Kx++) Hx[Kx - 1] = arguments[Kx];
-        console.log(`WARN: ${xx}`, ...Hx)
+      HT = function(TT) {
+        for (var wT = arguments.length, NT = new Array(wT > 1 ? wT - 1 : 0), dT = 1; dT < wT; dT++) NT[dT - 1] = arguments[dT];
+        console.log(`WARN: ${TT}`, ...NT)
       },
-      xE = (xx, Ex) => {
-        Nx[`${xx}/${Ex}`] || (console.log(`Deprecated as of ${xx}. ${Ex}`), Nx[`${xx}/${Ex}`] = !0)
+      Tw = (TT, wT) => {
+        tT[`${TT}/${wT}`] || (console.log(`Deprecated as of ${TT}. ${wT}`), tT[`${TT}/${wT}`] = !0)
       },
-      EE = new Error;
+      ww = new Error;
 
-    function HE(xx, Ex, Hx) {
+    function Nw(TT, wT, NT) {
       let {
-        key: Kx
-      } = Hx, rx = 0;
-      const vx = xx[Kx],
-        Bx = {},
-        ox = {};
-      for (let fx = 1; fx <= Ex.length; fx++) ox[fx + rx] = vx[fx], Bx[fx + rx] = !0, rx += Yx(Ex[fx - 1]);
-      xx[Kx] = ox, xx[Kx]._emit = Bx, xx[Kx]._multi = !0
+        key: dT
+      } = NT, yT = 0;
+      const rT = TT[dT],
+        xT = {},
+        YT = {};
+      for (let GT = 1; GT <= wT.length; GT++) YT[GT + yT] = rT[GT], xT[GT + yT] = !0, yT += RT(wT[GT - 1]);
+      TT[dT] = YT, TT[dT]._emit = xT, TT[dT]._multi = !0
     }
 
-    function KE(xx) {
-      ! function(xx) {
-        xx.scope && "object" === typeof xx.scope && null !== xx.scope && (xx.beginScope = xx.scope, delete xx.scope)
-      }(xx), "string" === typeof xx.beginScope && (xx.beginScope = {
-          _wrap: xx.beginScope
-        }), "string" === typeof xx.endScope && (xx.endScope = {
-          _wrap: xx.endScope
+    function dw(TT) {
+      ! function(TT) {
+        TT.scope && "object" === typeof TT.scope && null !== TT.scope && (TT.beginScope = TT.scope, delete TT.scope)
+      }(TT), "string" === typeof TT.beginScope && (TT.beginScope = {
+          _wrap: TT.beginScope
+        }), "string" === typeof TT.endScope && (TT.endScope = {
+          _wrap: TT.endScope
         }),
-        function(xx) {
-          if (Array.isArray(xx.Up)) {
-            if (xx.skip || xx.excludeBegin || xx.returnBegin) throw Cx("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), EE;
-            if ("object" !== typeof xx.beginScope || null === xx.beginScope) throw Cx("beginScope must be object"), EE;
-            HE(xx, xx.Up, {
+        function(TT) {
+          if (Array.isArray(TT.Jh)) {
+            if (TT.skip || TT.excludeBegin || TT.returnBegin) throw QT("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), ww;
+            if ("object" !== typeof TT.beginScope || null === TT.beginScope) throw QT("beginScope must be object"), ww;
+            Nw(TT, TT.Jh, {
               key: "beginScope"
-            }), xx.Up = dx(xx.Up, {
+            }), TT.Jh = AT(TT.Jh, {
               joinWith: ""
             })
           }
-        }(xx),
-        function(xx) {
-          if (Array.isArray(xx.end)) {
-            if (xx.skip || xx.excludeEnd || xx.returnEnd) throw Cx("skip, excludeEnd, returnEnd not compatible with endScope: {}"), EE;
-            if ("object" !== typeof xx.endScope || null === xx.endScope) throw Cx("endScope must be object"), EE;
-            HE(xx, xx.end, {
+        }(TT),
+        function(TT) {
+          if (Array.isArray(TT.end)) {
+            if (TT.skip || TT.excludeEnd || TT.returnEnd) throw QT("skip, excludeEnd, returnEnd not compatible with endScope: {}"), ww;
+            if ("object" !== typeof TT.endScope || null === TT.endScope) throw QT("endScope must be object"), ww;
+            Nw(TT, TT.end, {
               key: "endScope"
-            }), xx.end = dx(xx.end, {
+            }), TT.end = AT(TT.end, {
               joinWith: ""
             })
           }
-        }(xx)
+        }(TT)
     }
 
-    function rE(xx) {
-      function Ex(Ex, Hx) {
-        return new RegExp(Tx(Ex), "m" + (xx.case_insensitive ? "i" : "") + (xx.unicodeRegex ? "u" : "") + (Hx ? "g" : ""))
+    function yw(TT) {
+      function wT(wT, NT) {
+        return new RegExp(VT(wT), "m" + (TT.case_insensitive ? "i" : "") + (TT.unicodeRegex ? "u" : "") + (NT ? "g" : ""))
       }
-      class Hx {
+      class NT {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(xx, Ex) {
-          Ex.position = this.position++, this.matchIndexes[this.matchAt] = Ex, this.regexes.push([Ex, xx]), this.matchAt += Yx(xx) + 1
+        addRule(TT, wT) {
+          wT.position = this.position++, this.matchIndexes[this.matchAt] = wT, this.regexes.push([wT, TT]), this.matchAt += RT(TT) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const xx = this.regexes.map((xx => xx[1]));
-          this.matcherRe = Ex(dx(xx, {
+          const TT = this.regexes.map((TT => TT[1]));
+          this.matcherRe = wT(AT(TT, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(xx) {
+        exec(TT) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const Ex = this.matcherRe.exec(xx);
-          if (!Ex) return null;
-          const Hx = Ex.findIndex(((xx, Ex) => Ex > 0 && void 0 !== xx)),
-            Kx = this.matchIndexes[Hx];
-          return Ex.splice(0, Hx), Object.assign(Ex, Kx)
+          const wT = this.matcherRe.exec(TT);
+          if (!wT) return null;
+          const NT = wT.findIndex(((TT, wT) => wT > 0 && void 0 !== TT)),
+            dT = this.matchIndexes[NT];
+          return wT.splice(0, NT), Object.assign(wT, dT)
         }
       }
-      class Kx {
+      class dT {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(xx) {
-          if (this.multiRegexes[xx]) return this.multiRegexes[xx];
-          const Ex = new Hx;
-          return this.rules.slice(xx).forEach((xx => {
-            let [Hx, Kx] = xx;
-            return Ex.addRule(Hx, Kx)
-          })), Ex.compile(), this.multiRegexes[xx] = Ex, Ex
+        getMatcher(TT) {
+          if (this.multiRegexes[TT]) return this.multiRegexes[TT];
+          const wT = new NT;
+          return this.rules.slice(TT).forEach((TT => {
+            let [NT, dT] = TT;
+            return wT.addRule(NT, dT)
+          })), wT.compile(), this.multiRegexes[TT] = wT, wT
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -494,81 +494,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(xx, Ex) {
-          this.rules.push([xx, Ex]), "Up" === Ex.type && this.count++
+        addRule(TT, wT) {
+          this.rules.push([TT, wT]), "Jh" === wT.type && this.count++
         }
-        exec(xx) {
-          const Ex = this.getMatcher(this.regexIndex);
-          Ex.lastIndex = this.lastIndex;
-          let Hx = Ex.exec(xx);
+        exec(TT) {
+          const wT = this.getMatcher(this.regexIndex);
+          wT.lastIndex = this.lastIndex;
+          let NT = wT.exec(TT);
           if (this.resumingScanAtSamePosition())
-            if (Hx && Hx.index === this.lastIndex);
+            if (NT && NT.index === this.lastIndex);
             else {
-              const Ex = this.getMatcher(0);
-              Ex.lastIndex = this.lastIndex + 1, Hx = Ex.exec(xx)
-            } return Hx && (this.regexIndex += Hx.position + 1, this.regexIndex === this.count && this.considerAll()), Hx
+              const wT = this.getMatcher(0);
+              wT.lastIndex = this.lastIndex + 1, NT = wT.exec(TT)
+            } return NT && (this.regexIndex += NT.position + 1, this.regexIndex === this.count && this.considerAll()), NT
         }
       }
-      if (xx.compilerExtensions || (xx.compilerExtensions = []), xx.contains && xx.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return xx.classNameAliases = rx(xx.classNameAliases || {}),
-        function Hx(vx, Bx) {
-          const ox = vx;
-          if (vx.isCompiled) return ox;
-          [Mx, mx, KE, Ox].forEach((xx => xx(vx, Bx))), xx.compilerExtensions.forEach((xx => xx(vx, Bx))), vx.__beforeBegin = null, [Jx, ex, Lx].forEach((xx => xx(vx, Bx))), vx.isCompiled = !0;
-          let fx = null;
-          return "object" === typeof vx.keywords && vx.keywords.$pattern && (vx.keywords = Object.assign({}, vx.keywords), fx = vx.keywords.$pattern, delete vx.keywords.$pattern), fx = fx || /\w+/, vx.keywords && (vx.keywords = ix(vx.keywords, xx.case_insensitive)), ox.keywordPatternRe = Ex(fx, !0), Bx && (vx.Up || (vx.Up = /\B|\b/), ox.beginRe = Ex(ox.Up), vx.end || vx.endsWithParent || (vx.end = /\B|\b/), vx.end && (ox.endRe = Ex(ox.end)), ox.terminatorEnd = Tx(ox.end) || "", vx.endsWithParent && Bx.terminatorEnd && (ox.terminatorEnd += (vx.end ? "|" : "") + Bx.terminatorEnd)), vx.illegal && (ox.illegalRe = Ex(vx.illegal)), vx.contains || (vx.contains = []), vx.contains = [].concat(...vx.contains.map((function(xx) {
-            return function(xx) {
-              xx.variants && !xx.cachedVariants && (xx.cachedVariants = xx.variants.map((function(Ex) {
-                return rx(xx, {
+      if (TT.compilerExtensions || (TT.compilerExtensions = []), TT.contains && TT.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return TT.classNameAliases = yT(TT.classNameAliases || {}),
+        function NT(rT, xT) {
+          const YT = rT;
+          if (rT.isCompiled) return YT;
+          [aT, vT, dw, OT].forEach((TT => TT(rT, xT))), TT.compilerExtensions.forEach((TT => TT(rT, xT))), rT.__beforeBegin = null, [pT, nT, JT].forEach((TT => TT(rT, xT))), rT.isCompiled = !0;
+          let GT = null;
+          return "object" === typeof rT.keywords && rT.keywords.$pattern && (rT.keywords = Object.assign({}, rT.keywords), GT = rT.keywords.$pattern, delete rT.keywords.$pattern), GT = GT || /\w+/, rT.keywords && (rT.keywords = ZT(rT.keywords, TT.case_insensitive)), YT.keywordPatternRe = wT(GT, !0), xT && (rT.Jh || (rT.Jh = /\B|\b/), YT.beginRe = wT(YT.Jh), rT.end || rT.endsWithParent || (rT.end = /\B|\b/), rT.end && (YT.endRe = wT(YT.end)), YT.terminatorEnd = VT(YT.end) || "", rT.endsWithParent && xT.terminatorEnd && (YT.terminatorEnd += (rT.end ? "|" : "") + xT.terminatorEnd)), rT.illegal && (YT.illegalRe = wT(rT.illegal)), rT.contains || (rT.contains = []), rT.contains = [].concat(...rT.contains.map((function(TT) {
+            return function(TT) {
+              TT.variants && !TT.cachedVariants && (TT.cachedVariants = TT.variants.map((function(wT) {
+                return yT(TT, {
                   variants: null
-                }, Ex)
+                }, wT)
               })));
-              if (xx.cachedVariants) return xx.cachedVariants;
-              if (vE(xx)) return rx(xx, {
-                starts: xx.starts ? rx(xx.starts) : null
+              if (TT.cachedVariants) return TT.cachedVariants;
+              if (rw(TT)) return yT(TT, {
+                starts: TT.starts ? yT(TT.starts) : null
               });
-              if (Object.isFrozen(xx)) return rx(xx);
-              return xx
-            }("self" === xx ? vx : xx)
-          }))), vx.contains.forEach((function(xx) {
-            Hx(xx, ox)
-          })), vx.starts && Hx(vx.starts, Bx), ox.matcher = function(xx) {
-            const Ex = new Kx;
-            return xx.contains.forEach((xx => Ex.addRule(xx.Up, {
-              rule: xx,
-              type: "Up"
-            }))), xx.terminatorEnd && Ex.addRule(xx.terminatorEnd, {
+              if (Object.isFrozen(TT)) return yT(TT);
+              return TT
+            }("self" === TT ? rT : TT)
+          }))), rT.contains.forEach((function(TT) {
+            NT(TT, YT)
+          })), rT.starts && NT(rT.starts, xT), YT.matcher = function(TT) {
+            const wT = new dT;
+            return TT.contains.forEach((TT => wT.addRule(TT.Jh, {
+              rule: TT,
+              type: "Jh"
+            }))), TT.terminatorEnd && wT.addRule(TT.terminatorEnd, {
               type: "end"
-            }), xx.illegal && Ex.addRule(xx.illegal, {
+            }), TT.illegal && wT.addRule(TT.illegal, {
               type: "illegal"
-            }), Ex
-          }(ox), ox
-        }(xx)
+            }), wT
+          }(YT), YT
+        }(TT)
     }
 
-    function vE(xx) {
-      return !!xx && (xx.endsWithParent || vE(xx.starts))
+    function rw(TT) {
+      return !!TT && (TT.endsWithParent || rw(TT.starts))
     }
-    class BE extends Error {
-      constructor(xx, Ex) {
-        super(xx), this.name = "HTMLInjectionError", this.html = Ex
+    class xw extends Error {
+      constructor(TT, wT) {
+        super(TT), this.name = "HTMLInjectionError", this.html = wT
       }
     }
-    const oE = Kx,
-      fE = rx,
-      cE = Symbol("nomatch"),
-      TE = function(xx) {
-        const Kx = Object.create(null),
-          rx = Object.create(null),
-          vx = [];
-        let Bx = !0;
-        const ox = "Could not find the language '{}', did you forget to load/include a language module?",
-          fx = {
+    const Yw = dT,
+      Gw = yT,
+      ow = Symbol("nomatch"),
+      Vw = function(TT) {
+        const dT = Object.create(null),
+          yT = Object.create(null),
+          rT = [];
+        let xT = !0;
+        const YT = "Could not find the language '{}', did you forget to load/include a language module?",
+          GT = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let Tx = {
+        let VT = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -576,575 +576,575 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: cx
+          __emitter: oT
         };
 
-        function Yx(xx) {
-          return Tx.noHighlightRe.test(xx)
+        function RT(TT) {
+          return VT.noHighlightRe.test(TT)
         }
 
-        function Sx(xx, Ex, Hx) {
-          let Kx = "",
-            rx = "";
-          "object" === typeof Ex ? (Kx = xx, Hx = Ex.ignoreIllegals, rx = Ex.language) : (xE("10.7.0", "highlight(lang, code, ...args) has been deprecated."), xE("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), rx = xx, Kx = Ex), void 0 === Hx && (Hx = !0);
-          const vx = {
-            code: Kx,
-            language: rx
+        function ST(TT, wT, NT) {
+          let dT = "",
+            yT = "";
+          "object" === typeof wT ? (dT = TT, NT = wT.ignoreIllegals, yT = wT.language) : (Tw("10.7.0", "highlight(lang, code, ...args) has been deprecated."), Tw("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), yT = TT, dT = wT), void 0 === NT && (NT = !0);
+          const rT = {
+            code: dT,
+            language: yT
           };
-          Qx("before:highlight", vx);
-          const Bx = vx.result ? vx.result : dx(vx.language, vx.code, Hx);
-          return Bx.code = vx.code, Qx("after:highlight", Bx), Bx
+          lT("before:highlight", rT);
+          const xT = rT.result ? rT.result : AT(rT.language, rT.code, NT);
+          return xT.code = rT.code, lT("after:highlight", xT), xT
         }
 
-        function dx(xx, Ex, rx, vx) {
-          const fx = Object.create(null);
+        function AT(TT, wT, yT, rT) {
+          const GT = Object.create(null);
 
-          function cx() {
-            if (!Qx.keywords) return void wx.addText(Dx);
-            let xx = 0;
-            Qx.keywordPatternRe.lastIndex = 0;
-            let Ex = Qx.keywordPatternRe.exec(Dx),
-              Hx = "";
-            for (; Ex;) {
-              Hx += Dx.substring(xx, Ex.index);
-              const rx = Rx.case_insensitive ? Ex[0].toLowerCase() : Ex[0],
-                vx = (Kx = rx, Qx.keywords[Kx]);
-              if (vx) {
-                const [xx, Kx] = vx;
-                if (wx.addText(Hx), Hx = "", fx[rx] = (fx[rx] || 0) + 1, fx[rx] <= 7 && (Fx += Kx), xx.startsWith("_")) Hx += Ex[0];
+          function oT() {
+            if (!lT.keywords) return void gT.addText(eT);
+            let TT = 0;
+            lT.keywordPatternRe.lastIndex = 0;
+            let wT = lT.keywordPatternRe.exec(eT),
+              NT = "";
+            for (; wT;) {
+              NT += eT.substring(TT, wT.index);
+              const yT = fT.case_insensitive ? wT[0].toLowerCase() : wT[0],
+                rT = (dT = yT, lT.keywords[dT]);
+              if (rT) {
+                const [TT, dT] = rT;
+                if (gT.addText(NT), NT = "", GT[yT] = (GT[yT] || 0) + 1, GT[yT] <= 7 && (LT += dT), TT.startsWith("_")) NT += wT[0];
                 else {
-                  const Hx = Rx.classNameAliases[xx] || xx;
-                  hx(Ex[0], Hx)
+                  const NT = fT.classNameAliases[TT] || TT;
+                  mT(wT[0], NT)
                 }
-              } else Hx += Ex[0];
-              xx = Qx.keywordPatternRe.lastIndex, Ex = Qx.keywordPatternRe.exec(Dx)
+              } else NT += wT[0];
+              TT = lT.keywordPatternRe.lastIndex, wT = lT.keywordPatternRe.exec(eT)
             }
-            var Kx;
-            Hx += Dx.substring(xx), wx.addText(Hx)
+            var dT;
+            NT += eT.substring(TT), gT.addText(NT)
           }
 
-          function px() {
-            null != Qx.subLanguage ? function() {
-              if ("" === Dx) return;
-              let xx = null;
-              if ("string" === typeof Qx.subLanguage) {
-                if (!Kx[Qx.subLanguage]) return void wx.addText(Dx);
-                xx = dx(Qx.subLanguage, Dx, !0, nx[Qx.subLanguage]), nx[Qx.subLanguage] = xx._top
-              } else xx = Gx(Dx, Qx.subLanguage.length ? Qx.subLanguage : null);
-              Qx.relevance > 0 && (Fx += xx.relevance), wx.__addSublanguage(xx._emitter, xx.language)
-            }() : cx(), Dx = ""
+          function hT() {
+            null != lT.subLanguage ? function() {
+              if ("" === eT) return;
+              let TT = null;
+              if ("string" === typeof lT.subLanguage) {
+                if (!dT[lT.subLanguage]) return void gT.addText(eT);
+                TT = AT(lT.subLanguage, eT, !0, bT[lT.subLanguage]), bT[lT.subLanguage] = TT._top
+              } else TT = DT(eT, lT.subLanguage.length ? lT.subLanguage : null);
+              lT.relevance > 0 && (LT += TT.relevance), gT.__addSublanguage(TT._emitter, TT.language)
+            }() : oT(), eT = ""
           }
 
-          function hx(xx, Ex) {
-            "" !== xx && (wx.startScope(Ex), wx.addText(xx), wx.endScope())
+          function mT(TT, wT) {
+            "" !== TT && (gT.startScope(wT), gT.addText(TT), gT.endScope())
           }
 
-          function Px(xx, Ex) {
-            let Hx = 1;
-            const Kx = Ex.length - 1;
-            for (; Hx <= Kx;) {
-              if (!xx._emit[Hx]) {
-                Hx++;
+          function WT(TT, wT) {
+            let NT = 1;
+            const dT = wT.length - 1;
+            for (; NT <= dT;) {
+              if (!TT._emit[NT]) {
+                NT++;
                 continue
               }
-              const Kx = Rx.classNameAliases[xx[Hx]] || xx[Hx],
-                rx = Ex[Hx];
-              Kx ? hx(rx, Kx) : (Dx = rx, cx(), Dx = ""), Hx++
+              const dT = fT.classNameAliases[TT[NT]] || TT[NT],
+                yT = wT[NT];
+              dT ? mT(yT, dT) : (eT = yT, oT(), eT = ""), NT++
             }
           }
 
-          function Zx(xx, Ex) {
-            return xx.scope && "string" === typeof xx.scope && wx.openNode(Rx.classNameAliases[xx.scope] || xx.scope), xx.beginScope && (xx.beginScope._wrap ? (hx(Dx, Rx.classNameAliases[xx.beginScope._wrap] || xx.beginScope._wrap), Dx = "") : xx.beginScope._multi && (Px(xx.beginScope, Ex), Dx = "")), Qx = Object.create(xx, {
+          function BT(TT, wT) {
+            return TT.scope && "string" === typeof TT.scope && gT.openNode(fT.classNameAliases[TT.scope] || TT.scope), TT.beginScope && (TT.beginScope._wrap ? (mT(eT, fT.classNameAliases[TT.beginScope._wrap] || TT.beginScope._wrap), eT = "") : TT.beginScope._multi && (WT(TT.beginScope, wT), eT = "")), lT = Object.create(TT, {
               parent: {
-                value: Qx
+                value: lT
               }
-            }), Qx
+            }), lT
           }
 
-          function jx(xx, Ex, Kx) {
-            let rx = function(xx, Ex) {
-              const Hx = xx && xx.exec(Ex);
-              return Hx && 0 === Hx.index
-            }(xx.endRe, Kx);
-            if (rx) {
-              if (xx["on:end"]) {
-                const Kx = new Hx(xx);
-                xx["on:end"](Ex, Kx), Kx.isMatchIgnored && (rx = !1)
+          function FT(TT, wT, dT) {
+            let yT = function(TT, wT) {
+              const NT = TT && TT.exec(wT);
+              return NT && 0 === NT.index
+            }(TT.endRe, dT);
+            if (yT) {
+              if (TT["on:end"]) {
+                const dT = new NT(TT);
+                TT["on:end"](wT, dT), dT.isMatchIgnored && (yT = !1)
               }
-              if (rx) {
-                for (; xx.endsParent && xx.parent;) xx = xx.parent;
-                return xx
+              if (yT) {
+                for (; TT.endsParent && TT.parent;) TT = TT.parent;
+                return TT
               }
             }
-            if (xx.endsWithParent) return jx(xx.parent, Ex, Kx)
+            if (TT.endsWithParent) return FT(TT.parent, wT, dT)
           }
 
-          function Yx(xx) {
-            return 0 === Qx.matcher.regexIndex ? (Dx += xx[0], 1) : (gx = !0, 0)
+          function RT(TT) {
+            return 0 === lT.matcher.regexIndex ? (eT += TT[0], 1) : (cT = !0, 0)
           }
 
-          function Sx(xx) {
-            const Hx = xx[0],
-              Kx = Ex.substring(xx.index),
-              rx = jx(Qx, xx, Kx);
-            if (!rx) return cE;
-            const vx = Qx;
-            Qx.endScope && Qx.endScope._wrap ? (px(), hx(Hx, Qx.endScope._wrap)) : Qx.endScope && Qx.endScope._multi ? (px(), Px(Qx.endScope, xx)) : vx.skip ? Dx += Hx : (vx.returnEnd || vx.excludeEnd || (Dx += Hx), px(), vx.excludeEnd && (Dx = Hx));
+          function ST(TT) {
+            const NT = TT[0],
+              dT = wT.substring(TT.index),
+              yT = FT(lT, TT, dT);
+            if (!yT) return ow;
+            const rT = lT;
+            lT.endScope && lT.endScope._wrap ? (hT(), mT(NT, lT.endScope._wrap)) : lT.endScope && lT.endScope._multi ? (hT(), WT(lT.endScope, TT)) : rT.skip ? eT += NT : (rT.returnEnd || rT.excludeEnd || (eT += NT), hT(), rT.excludeEnd && (eT = NT));
             do {
-              Qx.scope && wx.closeNode(), Qx.skip || Qx.subLanguage || (Fx += Qx.relevance), Qx = Qx.parent
-            } while (Qx !== rx.parent);
-            return rx.starts && Zx(rx.starts, xx), vx.returnEnd ? 0 : Hx.length
+              lT.scope && gT.closeNode(), lT.skip || lT.subLanguage || (LT += lT.relevance), lT = lT.parent
+            } while (lT !== yT.parent);
+            return yT.starts && BT(yT.starts, TT), rT.returnEnd ? 0 : NT.length
           }
-          let ux = {};
+          let MT = {};
 
-          function ax(Kx, vx) {
-            const ox = vx && vx[0];
-            if (Dx += Kx, null == ox) return px(), 0;
-            if ("Up" === ux.type && "end" === vx.type && ux.index === vx.index && "" === ox) {
-              if (Dx += Ex.slice(vx.index, vx.index + 1), !Bx) {
-                const Ex = new Error(`0 width match regex (${xx})`);
-                throw Ex.languageName = xx, Ex.badRule = ux.rule, Ex
+          function uT(dT, rT) {
+            const YT = rT && rT[0];
+            if (eT += dT, null == YT) return hT(), 0;
+            if ("Jh" === MT.type && "end" === rT.type && MT.index === rT.index && "" === YT) {
+              if (eT += wT.slice(rT.index, rT.index + 1), !xT) {
+                const wT = new Error(`0 width match regex (${TT})`);
+                throw wT.languageName = TT, wT.badRule = MT.rule, wT
               }
               return 1
             }
-            if (ux = vx, "Up" === vx.type) return function(xx) {
-              const Ex = xx[0],
-                Kx = xx.rule,
-                rx = new Hx(Kx),
-                vx = [Kx.__beforeBegin, Kx["on:begin"]];
-              for (const Hx of vx)
-                if (Hx && (Hx(xx, rx), rx.isMatchIgnored)) return Yx(Ex);
-              return Kx.skip ? Dx += Ex : (Kx.excludeBegin && (Dx += Ex), px(), Kx.returnBegin || Kx.excludeBegin || (Dx = Ex)), Zx(Kx, xx), Kx.returnBegin ? 0 : Ex.length
-            }(vx);
-            if ("illegal" === vx.type && !rx) {
-              const xx = new Error('Illegal lexeme "' + ox + '" for mode "' + (Qx.scope || "<unnamed>") + '"');
-              throw xx.mode = Qx, xx
+            if (MT = rT, "Jh" === rT.type) return function(TT) {
+              const wT = TT[0],
+                dT = TT.rule,
+                yT = new NT(dT),
+                rT = [dT.__beforeBegin, dT["on:begin"]];
+              for (const NT of rT)
+                if (NT && (NT(TT, yT), yT.isMatchIgnored)) return RT(wT);
+              return dT.skip ? eT += wT : (dT.excludeBegin && (eT += wT), hT(), dT.returnBegin || dT.excludeBegin || (eT = wT)), BT(dT, TT), dT.returnBegin ? 0 : wT.length
+            }(rT);
+            if ("illegal" === rT.type && !yT) {
+              const TT = new Error('Illegal lexeme "' + YT + '" for mode "' + (lT.scope || "<unnamed>") + '"');
+              throw TT.mode = lT, TT
             }
-            if ("end" === vx.type) {
-              const xx = Sx(vx);
-              if (xx !== cE) return xx
+            if ("end" === rT.type) {
+              const TT = ST(rT);
+              if (TT !== ow) return TT
             }
-            if ("illegal" === vx.type && "" === ox) return Dx += "\n", 1;
-            if (qx > 1e5 && qx > 3 * vx.index) {
+            if ("illegal" === rT.type && "" === YT) return eT += "\n", 1;
+            if (iT > 1e5 && iT > 3 * rT.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return Dx += ox, ox.length
+            return eT += YT, YT.length
           }
-          const Rx = tx(xx);
-          if (!Rx) throw Cx(ox.replace("{}", xx)), new Error('Unknown language: "' + xx + '"');
-          const Ax = rE(Rx);
-          let bx = "",
-            Qx = vx || Ax;
-          const nx = {},
-            wx = new Tx.__emitter(Tx);
+          const fT = kT(TT);
+          if (!fT) throw QT(YT.replace("{}", TT)), new Error('Unknown language: "' + TT + '"');
+          const XT = yw(fT);
+          let UT = "",
+            lT = rT || XT;
+          const bT = {},
+            gT = new VT.__emitter(VT);
           ! function() {
-            const xx = [];
-            for (let Ex = Qx; Ex !== Rx; Ex = Ex.parent) Ex.scope && xx.unshift(Ex.scope);
-            xx.forEach((xx => wx.openNode(xx)))
+            const TT = [];
+            for (let wT = lT; wT !== fT; wT = wT.parent) wT.scope && TT.unshift(wT.scope);
+            TT.forEach((TT => gT.openNode(TT)))
           }();
-          let Dx = "",
-            Fx = 0,
-            Xx = 0,
-            qx = 0,
-            gx = !1;
+          let eT = "",
+            LT = 0,
+            ET = 0,
+            iT = 0,
+            cT = !1;
           try {
-            if (Rx.__emitTokens) Rx.__emitTokens(Ex, wx);
+            if (fT.__emitTokens) fT.__emitTokens(wT, gT);
             else {
-              for (Qx.matcher.considerAll();;) {
-                qx++, gx ? gx = !1 : Qx.matcher.considerAll(), Qx.matcher.lastIndex = Xx;
-                const xx = Qx.matcher.exec(Ex);
-                if (!xx) break;
-                const Hx = ax(Ex.substring(Xx, xx.index), xx);
-                Xx = xx.index + Hx
+              for (lT.matcher.considerAll();;) {
+                iT++, cT ? cT = !1 : lT.matcher.considerAll(), lT.matcher.lastIndex = ET;
+                const TT = lT.matcher.exec(wT);
+                if (!TT) break;
+                const NT = uT(wT.substring(ET, TT.index), TT);
+                ET = TT.index + NT
               }
-              ax(Ex.substring(Xx))
+              uT(wT.substring(ET))
             }
-            return wx.finalize(), bx = wx.toHTML(), {
-              language: xx,
-              value: bx,
-              relevance: Fx,
+            return gT.finalize(), UT = gT.toHTML(), {
+              language: TT,
+              value: UT,
+              relevance: LT,
               illegal: !1,
-              _emitter: wx,
-              _top: Qx
+              _emitter: gT,
+              _top: lT
             }
-          } catch (Vx) {
-            if (Vx.message && Vx.message.includes("Illegal")) return {
-              language: xx,
-              value: oE(Ex),
+          } catch (KT) {
+            if (KT.message && KT.message.includes("Illegal")) return {
+              language: TT,
+              value: Yw(wT),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: Vx.message,
-                index: Xx,
-                context: Ex.slice(Xx - 100, Xx + 100),
-                mode: Vx.mode,
-                resultSoFar: bx
+                message: KT.message,
+                index: ET,
+                context: wT.slice(ET - 100, ET + 100),
+                mode: KT.mode,
+                resultSoFar: UT
               },
-              _emitter: wx
+              _emitter: gT
             };
-            if (Bx) return {
-              language: xx,
-              value: oE(Ex),
+            if (xT) return {
+              language: TT,
+              value: Yw(wT),
               illegal: !1,
               relevance: 0,
-              errorRaised: Vx,
-              _emitter: wx,
-              _top: Qx
+              errorRaised: KT,
+              _emitter: gT,
+              _top: lT
             };
-            throw Vx
+            throw KT
           }
         }
 
-        function Gx(xx, Ex) {
-          Ex = Ex || Tx.languages || Object.keys(Kx);
-          const Hx = function(xx) {
-              const Ex = {
-                value: oE(xx),
+        function DT(TT, wT) {
+          wT = wT || VT.languages || Object.keys(dT);
+          const NT = function(TT) {
+              const wT = {
+                value: Yw(TT),
                 illegal: !1,
                 relevance: 0,
-                _top: fx,
-                _emitter: new Tx.__emitter(Tx)
+                _top: GT,
+                _emitter: new VT.__emitter(VT)
               };
-              return Ex._emitter.addText(xx), Ex
-            }(xx),
-            rx = Ex.filter(tx).filter(bx).map((Ex => dx(Ex, xx, !1)));
-          rx.unshift(Hx);
-          const vx = rx.sort(((xx, Ex) => {
-              if (xx.relevance !== Ex.relevance) return Ex.relevance - xx.relevance;
-              if (xx.language && Ex.language) {
-                if (tx(xx.language).supersetOf === Ex.language) return 1;
-                if (tx(Ex.language).supersetOf === xx.language) return -1
+              return wT._emitter.addText(TT), wT
+            }(TT),
+            yT = wT.filter(kT).filter(UT).map((wT => AT(wT, TT, !1)));
+          yT.unshift(NT);
+          const rT = yT.sort(((TT, wT) => {
+              if (TT.relevance !== wT.relevance) return wT.relevance - TT.relevance;
+              if (TT.language && wT.language) {
+                if (kT(TT.language).supersetOf === wT.language) return 1;
+                if (kT(wT.language).supersetOf === TT.language) return -1
               }
               return 0
             })),
-            [Bx, ox] = vx,
-            cx = Bx;
-          return cx.secondBest = ox, cx
+            [xT, YT] = rT,
+            oT = xT;
+          return oT.secondBest = YT, oT
         }
 
-        function ux(xx) {
-          let Ex = null;
-          const Hx = function(xx) {
-            let Ex = xx.className + " ";
-            Ex += xx.parentNode ? xx.parentNode.className : "";
-            const Hx = Tx.languageDetectRe.exec(Ex);
-            if (Hx) {
-              const Ex = tx(Hx[1]);
-              return Ex || (sx(ox.replace("{}", Hx[1])), sx("Falling back to no-highlight mode for this block.", xx)), Ex ? Hx[1] : "no-highlight"
+        function MT(TT) {
+          let wT = null;
+          const NT = function(TT) {
+            let wT = TT.className + " ";
+            wT += TT.parentNode ? TT.parentNode.className : "";
+            const NT = VT.languageDetectRe.exec(wT);
+            if (NT) {
+              const wT = kT(NT[1]);
+              return wT || (HT(YT.replace("{}", NT[1])), HT("Falling back to no-highlight mode for this block.", TT)), wT ? NT[1] : "no-highlight"
             }
-            return Ex.split(/\s+/).find((xx => Yx(xx) || tx(xx)))
-          }(xx);
-          if (Yx(Hx)) return;
-          if (Qx("before:highlightElement", {
-              el: xx,
-              language: Hx
-            }), xx.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", xx);
-          if (xx.children.length > 0 && (Tx.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(xx)), Tx.throwUnescapedHTML)) {
-            throw new BE("One of your code blocks includes unescaped HTML.", xx.innerHTML)
+            return wT.split(/\s+/).find((TT => RT(TT) || kT(TT)))
+          }(TT);
+          if (RT(NT)) return;
+          if (lT("before:highlightElement", {
+              el: TT,
+              language: NT
+            }), TT.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", TT);
+          if (TT.children.length > 0 && (VT.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(TT)), VT.throwUnescapedHTML)) {
+            throw new xw("One of your code blocks includes unescaped HTML.", TT.innerHTML)
           }
-          Ex = xx;
-          const Kx = Ex.textContent,
-            vx = Hx ? Sx(Kx, {
-              language: Hx,
+          wT = TT;
+          const dT = wT.textContent,
+            rT = NT ? ST(dT, {
+              language: NT,
               ignoreIllegals: !0
-            }) : Gx(Kx);
-          xx.innerHTML = vx.value, xx.dataset.highlighted = "yes",
-            function(xx, Ex, Hx) {
-              const Kx = Ex && rx[Ex] || Hx;
-              xx.classList.add("hljs"), xx.classList.add(`language-${Kx}`)
-            }(xx, Hx, vx.language), xx.result = {
-              language: vx.language,
-              re: vx.relevance,
-              relevance: vx.relevance
-            }, vx.secondBest && (xx.secondBest = {
-              language: vx.secondBest.language,
-              relevance: vx.secondBest.relevance
-            }), Qx("after:highlightElement", {
-              el: xx,
-              result: vx,
-              text: Kx
+            }) : DT(dT);
+          TT.innerHTML = rT.value, TT.dataset.highlighted = "yes",
+            function(TT, wT, NT) {
+              const dT = wT && yT[wT] || NT;
+              TT.classList.add("hljs"), TT.classList.add(`language-${dT}`)
+            }(TT, NT, rT.language), TT.result = {
+              language: rT.language,
+              re: rT.relevance,
+              relevance: rT.relevance
+            }, rT.secondBest && (TT.secondBest = {
+              language: rT.secondBest.language,
+              relevance: rT.secondBest.relevance
+            }), lT("after:highlightElement", {
+              el: TT,
+              result: rT,
+              text: dT
             })
         }
-        let ax = !1;
+        let uT = !1;
 
-        function Rx() {
-          if ("loading" === document.readyState) return ax || window.addEventListener("DOMContentLoaded", (function() {
-            Rx()
-          }), !1), void(ax = !0);
-          document.querySelectorAll(Tx.cssSelector).forEach(ux)
+        function fT() {
+          if ("loading" === document.readyState) return uT || window.addEventListener("DOMContentLoaded", (function() {
+            fT()
+          }), !1), void(uT = !0);
+          document.querySelectorAll(VT.cssSelector).forEach(MT)
         }
 
-        function tx(xx) {
-          return xx = (xx || "").toLowerCase(), Kx[xx] || Kx[rx[xx]]
+        function kT(TT) {
+          return TT = (TT || "").toLowerCase(), dT[TT] || dT[yT[TT]]
         }
 
-        function Ax(xx, Ex) {
+        function XT(TT, wT) {
           let {
-            languageName: Hx
-          } = Ex;
-          "string" === typeof xx && (xx = [xx]), xx.forEach((xx => {
-            rx[xx.toLowerCase()] = Hx
+            languageName: NT
+          } = wT;
+          "string" === typeof TT && (TT = [TT]), TT.forEach((TT => {
+            yT[TT.toLowerCase()] = NT
           }))
         }
 
-        function bx(xx) {
-          const Ex = tx(xx);
-          return Ex && !Ex.disableAutodetect
+        function UT(TT) {
+          const wT = kT(TT);
+          return wT && !wT.disableAutodetect
         }
 
-        function Qx(xx, Ex) {
-          const Hx = xx;
-          vx.forEach((function(xx) {
-            xx[Hx] && xx[Hx](Ex)
+        function lT(TT, wT) {
+          const NT = TT;
+          rT.forEach((function(TT) {
+            TT[NT] && TT[NT](wT)
           }))
         }
-        Object.assign(xx, {
-          highlight: Sx,
-          highlightAuto: Gx,
-          highlightAll: Rx,
-          highlightElement: ux,
-          highlightBlock: function(xx) {
-            return xE("10.7.0", "highlightBlock will be removed entirely in v12.0"), xE("10.7.0", "Please use highlightElement now."), ux(xx)
+        Object.assign(TT, {
+          highlight: ST,
+          highlightAuto: DT,
+          highlightAll: fT,
+          highlightElement: MT,
+          highlightBlock: function(TT) {
+            return Tw("10.7.0", "highlightBlock will be removed entirely in v12.0"), Tw("10.7.0", "Please use highlightElement now."), MT(TT)
           },
-          configure: function(xx) {
-            Tx = fE(Tx, xx)
+          configure: function(TT) {
+            VT = Gw(VT, TT)
           },
           initHighlighting: () => {
-            Rx(), xE("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            fT(), Tw("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            Rx(), xE("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            fT(), Tw("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(Ex, Hx) {
-            let rx = null;
+          registerLanguage: function(wT, NT) {
+            let yT = null;
             try {
-              rx = Hx(xx)
-            } catch (vx) {
-              if (Cx("Language definition for '{}' could not be registered.".replace("{}", Ex)), !Bx) throw vx;
-              Cx(vx), rx = fx
+              yT = NT(TT)
+            } catch (rT) {
+              if (QT("Language definition for '{}' could not be registered.".replace("{}", wT)), !xT) throw rT;
+              QT(rT), yT = GT
             }
-            rx.name || (rx.name = Ex), Kx[Ex] = rx, rx.rawDefinition = Hx.bind(null, xx), rx.aliases && Ax(rx.aliases, {
-              languageName: Ex
+            yT.name || (yT.name = wT), dT[wT] = yT, yT.rawDefinition = NT.bind(null, TT), yT.aliases && XT(yT.aliases, {
+              languageName: wT
             })
           },
-          unregisterLanguage: function(xx) {
-            delete Kx[xx];
-            for (const Ex of Object.keys(rx)) rx[Ex] === xx && delete rx[Ex]
+          unregisterLanguage: function(TT) {
+            delete dT[TT];
+            for (const wT of Object.keys(yT)) yT[wT] === TT && delete yT[wT]
           },
           listLanguages: function() {
-            return Object.keys(Kx)
+            return Object.keys(dT)
           },
-          getLanguage: tx,
-          registerAliases: Ax,
-          autoDetection: bx,
-          inherit: fE,
-          addPlugin: function(xx) {
-            ! function(xx) {
-              xx["before:highlightBlock"] && !xx["before:highlightElement"] && (xx["before:highlightElement"] = Ex => {
-                xx["before:highlightBlock"](Object.assign({
-                  block: Ex.el
-                }, Ex))
-              }), xx["after:highlightBlock"] && !xx["after:highlightElement"] && (xx["after:highlightElement"] = Ex => {
-                xx["after:highlightBlock"](Object.assign({
-                  block: Ex.el
-                }, Ex))
+          getLanguage: kT,
+          registerAliases: XT,
+          autoDetection: UT,
+          inherit: Gw,
+          addPlugin: function(TT) {
+            ! function(TT) {
+              TT["before:highlightBlock"] && !TT["before:highlightElement"] && (TT["before:highlightElement"] = wT => {
+                TT["before:highlightBlock"](Object.assign({
+                  block: wT.el
+                }, wT))
+              }), TT["after:highlightBlock"] && !TT["after:highlightElement"] && (TT["after:highlightElement"] = wT => {
+                TT["after:highlightBlock"](Object.assign({
+                  block: wT.el
+                }, wT))
               })
-            }(xx), vx.push(xx)
+            }(TT), rT.push(TT)
           },
-          removePlugin: function(xx) {
-            const Ex = vx.indexOf(xx); - 1 !== Ex && vx.splice(Ex, 1)
+          removePlugin: function(TT) {
+            const wT = rT.indexOf(TT); - 1 !== wT && rT.splice(wT, 1)
           }
-        }), xx.debugMode = function() {
-          Bx = !1
-        }, xx.safeMode = function() {
-          Bx = !0
-        }, xx.versionString = "11.11.1", xx.regex = {
-          concat: Zx,
-          lookahead: px,
-          either: jx,
-          optional: Px,
-          anyNumberOfTimes: hx
+        }), TT.debugMode = function() {
+          xT = !1
+        }, TT.safeMode = function() {
+          xT = !0
+        }, TT.versionString = "11.11.1", TT.regex = {
+          concat: BT,
+          lookahead: hT,
+          either: FT,
+          optional: WT,
+          anyNumberOfTimes: mT
         };
-        for (const Hx in Ux) "object" === typeof Ux[Hx] && Ex(Ux[Hx]);
-        return Object.assign(xx, Ux), xx
+        for (const NT in zT) "object" === typeof zT[NT] && wT(zT[NT]);
+        return Object.assign(TT, zT), TT
       },
-      pE = TE({});
-    pE.newInstance = () => TE({}), xx.exports = pE, pE.HighlightJS = pE, pE.default = pE
+      hw = Vw({});
+    hw.newInstance = () => Vw({}), TT.exports = hw, hw.HighlightJS = hw, hw.default = hw
   },
-  7080: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Kx
+  7164: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => dT
     });
-    const Kx = Hx(7085)
+    const dT = NT(7171)
   },
-  7092: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => px
+  7177: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => hT
     });
-    const Kx = "[A-Za-z$_][0-9A-Za-z$_]*",
-      rx = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      vx = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Bx = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      ox = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      fx = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      cx = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Tx = [].concat(fx, Bx, ox);
+    const dT = "[A-Za-z$_][0-9A-Za-z$_]*",
+      yT = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      rT = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      xT = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      YT = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      GT = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      oT = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      VT = [].concat(GT, xT, YT);
 
-    function px(xx) {
-      const Ex = xx.regex,
-        Hx = Kx,
-        px = "<>",
-        hx = "</>",
-        Px = {
-          Up: /<[A-Za-z0-9\\._:-]+/,
+    function hT(TT) {
+      const wT = TT.regex,
+        NT = dT,
+        hT = "<>",
+        mT = "</>",
+        WT = {
+          Jh: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (xx, Ex) => {
-            const Hx = xx[0].length + xx.index,
-              Kx = xx.input[Hx];
-            if ("<" === Kx || "," === Kx) return void Ex.ignoreMatch();
-            let rx;
-            ">" === Kx && (((xx, Ex) => {
+          isTrulyOpeningTag: (TT, wT) => {
+            const NT = TT[0].length + TT.index,
+              dT = TT.input[NT];
+            if ("<" === dT || "," === dT) return void wT.ignoreMatch();
+            let yT;
+            ">" === dT && (((TT, wT) => {
               let {
-                after: Hx
-              } = Ex;
-              const Kx = "</" + xx[0].slice(1);
-              return -1 !== xx.input.indexOf(Kx, Hx)
-            })(xx, {
-              after: Hx
-            }) || Ex.ignoreMatch());
-            const vx = xx.input.substring(Hx);
-            ((rx = vx.match(/^\s*=/)) || (rx = vx.match(/^\s+extends\s+/)) && 0 === rx.index) && Ex.ignoreMatch()
+                after: NT
+              } = wT;
+              const dT = "</" + TT[0].slice(1);
+              return -1 !== TT.input.indexOf(dT, NT)
+            })(TT, {
+              after: NT
+            }) || wT.ignoreMatch());
+            const rT = TT.input.substring(NT);
+            ((yT = rT.match(/^\s*=/)) || (yT = rT.match(/^\s+extends\s+/)) && 0 === yT.index) && wT.ignoreMatch()
           }
         },
-        Zx = {
-          $pattern: Kx,
-          keyword: rx,
-          literal: vx,
-          built_in: Tx,
-          "variable.language": cx
+        BT = {
+          $pattern: dT,
+          keyword: yT,
+          literal: rT,
+          built_in: VT,
+          "variable.language": oT
         },
-        jx = "[0-9](_?[0-9])*",
-        Yx = `\\.(${jx})`,
-        Sx = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        dx = {
+        FT = "[0-9](_?[0-9])*",
+        RT = `\\.(${FT})`,
+        ST = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        AT = {
           className: "number",
           variants: [{
-            Up: `(\\b(${Sx})((${Yx})|\\.)?|(${Yx}))[eE][+-]?(${jx})\\b`
+            Jh: `(\\b(${ST})((${RT})|\\.)?|(${RT}))[eE][+-]?(${FT})\\b`
           }, {
-            Up: `\\b(${Sx})\\b((${Yx})\\b|\\.)?|(${Yx})\\b`
+            Jh: `\\b(${ST})\\b((${RT})\\b|\\.)?|(${RT})\\b`
           }, {
-            Up: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            Jh: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            Up: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            Jh: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            Up: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            Jh: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            Up: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            Jh: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            Up: "\\b0[0-7]+n?\\b"
+            Jh: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        Gx = {
+        DT = {
           className: "subst",
-          Up: "\\$\\{",
+          Jh: "\\$\\{",
           end: "\\}",
-          keywords: Zx,
+          keywords: BT,
           contains: []
         },
-        ux = {
-          Up: ".?html`",
+        MT = {
+          Jh: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [xx.BACKSLASH_ESCAPE, Gx],
+            contains: [TT.BACKSLASH_ESCAPE, DT],
             subLanguage: "xml"
           }
         },
-        ax = {
-          Up: ".?css`",
+        uT = {
+          Jh: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [xx.BACKSLASH_ESCAPE, Gx],
+            contains: [TT.BACKSLASH_ESCAPE, DT],
             subLanguage: "css"
           }
         },
-        Rx = {
-          Up: ".?gql`",
+        fT = {
+          Jh: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [xx.BACKSLASH_ESCAPE, Gx],
+            contains: [TT.BACKSLASH_ESCAPE, DT],
             subLanguage: "graphql"
           }
         },
-        tx = {
+        kT = {
           className: "string",
-          Up: "`",
+          Jh: "`",
           end: "`",
-          contains: [xx.BACKSLASH_ESCAPE, Gx]
+          contains: [TT.BACKSLASH_ESCAPE, DT]
         },
-        Ax = {
+        XT = {
           className: "comment",
-          variants: [xx.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [TT.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              Up: "(?=@[A-Za-z]+)",
+              Jh: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                Up: "@[A-Za-z]+"
+                Jh: "@[A-Za-z]+"
               }, {
                 className: "type",
-                Up: "\\{",
+                Jh: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                Up: Hx + "(?=\\s*(-)|$)",
+                Jh: NT + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                Up: /(?=[^\n])\s/,
+                Jh: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), xx.C_BLOCK_COMMENT_MODE, xx.C_LINE_COMMENT_MODE]
+          }), TT.C_BLOCK_COMMENT_MODE, TT.C_LINE_COMMENT_MODE]
         },
-        bx = [xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, {
+        UT = [TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, {
           match: /\$\d+/
-        }, dx];
-      Gx.contains = bx.concat({
-        Up: /\{/,
+        }, AT];
+      DT.contains = UT.concat({
+        Jh: /\{/,
         end: /\}/,
-        keywords: Zx,
-        contains: ["self"].concat(bx)
+        keywords: BT,
+        contains: ["self"].concat(UT)
       });
-      const Qx = [].concat(Ax, Gx.contains),
-        nx = Qx.concat([{
-          Up: /(\s*)\(/,
+      const lT = [].concat(XT, DT.contains),
+        bT = lT.concat([{
+          Jh: /(\s*)\(/,
           end: /\)/,
-          keywords: Zx,
-          contains: ["self"].concat(Qx)
+          keywords: BT,
+          contains: ["self"].concat(lT)
         }]),
-        wx = {
+        gT = {
           className: "params",
-          Up: /(\s*)\(/,
+          Jh: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: Zx,
-          contains: nx
+          keywords: BT,
+          contains: bT
         },
-        Dx = {
+        eT = {
           variants: [{
-            match: [/class/, /\s+/, Hx, /\s+/, /extends/, /\s+/, Ex.concat(Hx, "(", Ex.concat(/\./, Hx), ")*")],
+            match: [/class/, /\s+/, NT, /\s+/, /extends/, /\s+/, wT.concat(NT, "(", wT.concat(/\./, NT), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1152,24 +1152,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, Hx],
+            match: [/class/, /\s+/, NT],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        Fx = {
+        LT = {
           relevance: 0,
-          match: Ex.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: wT.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...Bx, ...ox]
+            _: [...xT, ...YT]
           }
         },
-        Xx = {
+        ET = {
           variants: [{
-            match: [/function/, /\s+/, Hx, /(?=\s*\()/]
+            match: [/function/, /\s+/, NT, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1178,53 +1178,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [wx],
+          contains: [gT],
           illegal: /%/
         };
-      const qx = {
-        match: Ex.concat(/\b/, (gx = [...fx, "super", "import"].map((xx => `${xx}\\s*\\(`)), Ex.concat("(?!", gx.join("|"), ")")), Hx, Ex.lookahead(/\s*\(/)),
+      const iT = {
+        match: wT.concat(/\b/, (cT = [...GT, "super", "import"].map((TT => `${TT}\\s*\\(`)), wT.concat("(?!", cT.join("|"), ")")), NT, wT.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var gx;
-      const Vx = {
-          Up: Ex.concat(/\./, Ex.lookahead(Ex.concat(Hx, /(?![0-9A-Za-z$_(])/))),
-          end: Hx,
+      var cT;
+      const KT = {
+          Jh: wT.concat(/\./, wT.lookahead(wT.concat(NT, /(?![0-9A-Za-z$_(])/))),
+          end: NT,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        Ix = {
-          match: [/get|set/, /\s+/, Hx, /(?=\()/],
+        jT = {
+          match: [/get|set/, /\s+/, NT, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            Up: /\(\)/
-          }, wx]
+            Jh: /\(\)/
+          }, gT]
         },
-        lx = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + xx.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        yx = {
-          match: [/const|var|let/, /\s+/, Hx, /\s*/, /=\s*/, /(async\s*)?/, Ex.lookahead(lx)],
+        PT = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + TT.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        qT = {
+          match: [/const|var|let/, /\s+/, NT, /\s*/, /=\s*/, /(async\s*)?/, wT.lookahead(PT)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [wx]
+          contains: [gT]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: Zx,
+        keywords: BT,
         exports: {
-          PARAMS_CONTAINS: nx,
-          CLASS_REFERENCE: Fx
+          PARAMS_CONTAINS: bT,
+          CLASS_REFERENCE: LT
         },
         illegal: /#(?![$_A-z])/,
-        contains: [xx.SHEBANG({
+        contains: [TT.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1232,265 +1232,265 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          Up: /^\s*['"]use (strict|asm)['"]/
-        }, xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, Ax, {
+          Jh: /^\s*['"]use (strict|asm)['"]/
+        }, TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, XT, {
           match: /\$\d+/
-        }, dx, Fx, {
+        }, AT, LT, {
           scope: "attr",
-          match: Hx + Ex.lookahead(":"),
+          match: NT + wT.lookahead(":"),
           relevance: 0
-        }, yx, {
-          Up: "(" + xx.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, qT, {
+          Jh: "(" + TT.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [Ax, xx.REGEXP_MODE, {
+          contains: [XT, TT.REGEXP_MODE, {
             className: "function",
-            Up: lx,
+            Jh: PT,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                Up: xx.UNDERSCORE_IDENT_RE,
+                Jh: TT.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                Up: /\(\s*\)/,
+                Jh: /\(\s*\)/,
                 skip: !0
               }, {
-                Up: /(\s*)\(/,
+                Jh: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: Zx,
-                contains: nx
+                keywords: BT,
+                contains: bT
               }]
             }]
           }, {
-            Up: /,/,
+            Jh: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              Up: px,
-              end: hx
+              Jh: hT,
+              end: mT
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              Up: Px.Up,
-              "on:begin": Px.isTrulyOpeningTag,
-              end: Px.end
+              Jh: WT.Jh,
+              "on:begin": WT.isTrulyOpeningTag,
+              end: WT.end
             }],
             subLanguage: "xml",
             contains: [{
-              Up: Px.Up,
-              end: Px.end,
+              Jh: WT.Jh,
+              end: WT.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, Xx, {
+        }, ET, {
           beginKeywords: "while if switch catch for"
         }, {
-          Up: "\\b(?!function)" + xx.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          Jh: "\\b(?!function)" + TT.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [wx, xx.inherit(xx.TITLE_MODE, {
-            Up: Hx,
+          contains: [gT, TT.inherit(TT.TITLE_MODE, {
+            Jh: NT,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, Vx, {
-          match: "\\$" + Hx,
+        }, KT, {
+          match: "\\$" + NT,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [wx]
-        }, qx, {
+          contains: [gT]
+        }, iT, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, Dx, Ix, {
+        }, eT, jT, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  7098: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => hx
+  7185: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => mT
     });
-    const Kx = "[A-Za-z$_][0-9A-Za-z$_]*",
-      rx = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      vx = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Bx = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      ox = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      fx = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      cx = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Tx = [].concat(fx, Bx, ox);
+    const dT = "[A-Za-z$_][0-9A-Za-z$_]*",
+      yT = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      rT = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      xT = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      YT = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      GT = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      oT = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      VT = [].concat(GT, xT, YT);
 
-    function px(xx) {
-      const Ex = xx.regex,
-        Hx = Kx,
-        px = "<>",
-        hx = "</>",
-        Px = {
-          Up: /<[A-Za-z0-9\\._:-]+/,
+    function hT(TT) {
+      const wT = TT.regex,
+        NT = dT,
+        hT = "<>",
+        mT = "</>",
+        WT = {
+          Jh: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (xx, Ex) => {
-            const Hx = xx[0].length + xx.index,
-              Kx = xx.input[Hx];
-            if ("<" === Kx || "," === Kx) return void Ex.ignoreMatch();
-            let rx;
-            ">" === Kx && (((xx, Ex) => {
+          isTrulyOpeningTag: (TT, wT) => {
+            const NT = TT[0].length + TT.index,
+              dT = TT.input[NT];
+            if ("<" === dT || "," === dT) return void wT.ignoreMatch();
+            let yT;
+            ">" === dT && (((TT, wT) => {
               let {
-                after: Hx
-              } = Ex;
-              const Kx = "</" + xx[0].slice(1);
-              return -1 !== xx.input.indexOf(Kx, Hx)
-            })(xx, {
-              after: Hx
-            }) || Ex.ignoreMatch());
-            const vx = xx.input.substring(Hx);
-            ((rx = vx.match(/^\s*=/)) || (rx = vx.match(/^\s+extends\s+/)) && 0 === rx.index) && Ex.ignoreMatch()
+                after: NT
+              } = wT;
+              const dT = "</" + TT[0].slice(1);
+              return -1 !== TT.input.indexOf(dT, NT)
+            })(TT, {
+              after: NT
+            }) || wT.ignoreMatch());
+            const rT = TT.input.substring(NT);
+            ((yT = rT.match(/^\s*=/)) || (yT = rT.match(/^\s+extends\s+/)) && 0 === yT.index) && wT.ignoreMatch()
           }
         },
-        Zx = {
-          $pattern: Kx,
-          keyword: rx,
-          literal: vx,
-          built_in: Tx,
-          "variable.language": cx
+        BT = {
+          $pattern: dT,
+          keyword: yT,
+          literal: rT,
+          built_in: VT,
+          "variable.language": oT
         },
-        jx = "[0-9](_?[0-9])*",
-        Yx = `\\.(${jx})`,
-        Sx = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        dx = {
+        FT = "[0-9](_?[0-9])*",
+        RT = `\\.(${FT})`,
+        ST = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        AT = {
           className: "number",
           variants: [{
-            Up: `(\\b(${Sx})((${Yx})|\\.)?|(${Yx}))[eE][+-]?(${jx})\\b`
+            Jh: `(\\b(${ST})((${RT})|\\.)?|(${RT}))[eE][+-]?(${FT})\\b`
           }, {
-            Up: `\\b(${Sx})\\b((${Yx})\\b|\\.)?|(${Yx})\\b`
+            Jh: `\\b(${ST})\\b((${RT})\\b|\\.)?|(${RT})\\b`
           }, {
-            Up: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            Jh: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            Up: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            Jh: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            Up: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            Jh: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            Up: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            Jh: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            Up: "\\b0[0-7]+n?\\b"
+            Jh: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        Gx = {
+        DT = {
           className: "subst",
-          Up: "\\$\\{",
+          Jh: "\\$\\{",
           end: "\\}",
-          keywords: Zx,
+          keywords: BT,
           contains: []
         },
-        ux = {
-          Up: ".?html`",
+        MT = {
+          Jh: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [xx.BACKSLASH_ESCAPE, Gx],
+            contains: [TT.BACKSLASH_ESCAPE, DT],
             subLanguage: "xml"
           }
         },
-        ax = {
-          Up: ".?css`",
+        uT = {
+          Jh: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [xx.BACKSLASH_ESCAPE, Gx],
+            contains: [TT.BACKSLASH_ESCAPE, DT],
             subLanguage: "css"
           }
         },
-        Rx = {
-          Up: ".?gql`",
+        fT = {
+          Jh: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [xx.BACKSLASH_ESCAPE, Gx],
+            contains: [TT.BACKSLASH_ESCAPE, DT],
             subLanguage: "graphql"
           }
         },
-        tx = {
+        kT = {
           className: "string",
-          Up: "`",
+          Jh: "`",
           end: "`",
-          contains: [xx.BACKSLASH_ESCAPE, Gx]
+          contains: [TT.BACKSLASH_ESCAPE, DT]
         },
-        Ax = {
+        XT = {
           className: "comment",
-          variants: [xx.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [TT.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              Up: "(?=@[A-Za-z]+)",
+              Jh: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                Up: "@[A-Za-z]+"
+                Jh: "@[A-Za-z]+"
               }, {
                 className: "type",
-                Up: "\\{",
+                Jh: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                Up: Hx + "(?=\\s*(-)|$)",
+                Jh: NT + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                Up: /(?=[^\n])\s/,
+                Jh: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), xx.C_BLOCK_COMMENT_MODE, xx.C_LINE_COMMENT_MODE]
+          }), TT.C_BLOCK_COMMENT_MODE, TT.C_LINE_COMMENT_MODE]
         },
-        bx = [xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, {
+        UT = [TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, {
           match: /\$\d+/
-        }, dx];
-      Gx.contains = bx.concat({
-        Up: /\{/,
+        }, AT];
+      DT.contains = UT.concat({
+        Jh: /\{/,
         end: /\}/,
-        keywords: Zx,
-        contains: ["self"].concat(bx)
+        keywords: BT,
+        contains: ["self"].concat(UT)
       });
-      const Qx = [].concat(Ax, Gx.contains),
-        nx = Qx.concat([{
-          Up: /(\s*)\(/,
+      const lT = [].concat(XT, DT.contains),
+        bT = lT.concat([{
+          Jh: /(\s*)\(/,
           end: /\)/,
-          keywords: Zx,
-          contains: ["self"].concat(Qx)
+          keywords: BT,
+          contains: ["self"].concat(lT)
         }]),
-        wx = {
+        gT = {
           className: "params",
-          Up: /(\s*)\(/,
+          Jh: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: Zx,
-          contains: nx
+          keywords: BT,
+          contains: bT
         },
-        Dx = {
+        eT = {
           variants: [{
-            match: [/class/, /\s+/, Hx, /\s+/, /extends/, /\s+/, Ex.concat(Hx, "(", Ex.concat(/\./, Hx), ")*")],
+            match: [/class/, /\s+/, NT, /\s+/, /extends/, /\s+/, wT.concat(NT, "(", wT.concat(/\./, NT), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1498,24 +1498,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, Hx],
+            match: [/class/, /\s+/, NT],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        Fx = {
+        LT = {
           relevance: 0,
-          match: Ex.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: wT.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...Bx, ...ox]
+            _: [...xT, ...YT]
           }
         },
-        Xx = {
+        ET = {
           variants: [{
-            match: [/function/, /\s+/, Hx, /(?=\s*\()/]
+            match: [/function/, /\s+/, NT, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1524,53 +1524,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [wx],
+          contains: [gT],
           illegal: /%/
         };
-      const qx = {
-        match: Ex.concat(/\b/, (gx = [...fx, "super", "import"].map((xx => `${xx}\\s*\\(`)), Ex.concat("(?!", gx.join("|"), ")")), Hx, Ex.lookahead(/\s*\(/)),
+      const iT = {
+        match: wT.concat(/\b/, (cT = [...GT, "super", "import"].map((TT => `${TT}\\s*\\(`)), wT.concat("(?!", cT.join("|"), ")")), NT, wT.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var gx;
-      const Vx = {
-          Up: Ex.concat(/\./, Ex.lookahead(Ex.concat(Hx, /(?![0-9A-Za-z$_(])/))),
-          end: Hx,
+      var cT;
+      const KT = {
+          Jh: wT.concat(/\./, wT.lookahead(wT.concat(NT, /(?![0-9A-Za-z$_(])/))),
+          end: NT,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        Ix = {
-          match: [/get|set/, /\s+/, Hx, /(?=\()/],
+        jT = {
+          match: [/get|set/, /\s+/, NT, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            Up: /\(\)/
-          }, wx]
+            Jh: /\(\)/
+          }, gT]
         },
-        lx = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + xx.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        yx = {
-          match: [/const|var|let/, /\s+/, Hx, /\s*/, /=\s*/, /(async\s*)?/, Ex.lookahead(lx)],
+        PT = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + TT.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        qT = {
+          match: [/const|var|let/, /\s+/, NT, /\s*/, /=\s*/, /(async\s*)?/, wT.lookahead(PT)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [wx]
+          contains: [gT]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: Zx,
+        keywords: BT,
         exports: {
-          PARAMS_CONTAINS: nx,
-          CLASS_REFERENCE: Fx
+          PARAMS_CONTAINS: bT,
+          CLASS_REFERENCE: LT
         },
         illegal: /#(?![$_A-z])/,
-        contains: [xx.SHEBANG({
+        contains: [TT.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1578,151 +1578,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          Up: /^\s*['"]use (strict|asm)['"]/
-        }, xx.APOS_STRING_MODE, xx.QUOTE_STRING_MODE, ux, ax, Rx, tx, Ax, {
+          Jh: /^\s*['"]use (strict|asm)['"]/
+        }, TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, XT, {
           match: /\$\d+/
-        }, dx, Fx, {
+        }, AT, LT, {
           scope: "attr",
-          match: Hx + Ex.lookahead(":"),
+          match: NT + wT.lookahead(":"),
           relevance: 0
-        }, yx, {
-          Up: "(" + xx.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, qT, {
+          Jh: "(" + TT.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [Ax, xx.REGEXP_MODE, {
+          contains: [XT, TT.REGEXP_MODE, {
             className: "function",
-            Up: lx,
+            Jh: PT,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                Up: xx.UNDERSCORE_IDENT_RE,
+                Jh: TT.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                Up: /\(\s*\)/,
+                Jh: /\(\s*\)/,
                 skip: !0
               }, {
-                Up: /(\s*)\(/,
+                Jh: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: Zx,
-                contains: nx
+                keywords: BT,
+                contains: bT
               }]
             }]
           }, {
-            Up: /,/,
+            Jh: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              Up: px,
-              end: hx
+              Jh: hT,
+              end: mT
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              Up: Px.Up,
-              "on:begin": Px.isTrulyOpeningTag,
-              end: Px.end
+              Jh: WT.Jh,
+              "on:begin": WT.isTrulyOpeningTag,
+              end: WT.end
             }],
             subLanguage: "xml",
             contains: [{
-              Up: Px.Up,
-              end: Px.end,
+              Jh: WT.Jh,
+              end: WT.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, Xx, {
+        }, ET, {
           beginKeywords: "while if switch catch for"
         }, {
-          Up: "\\b(?!function)" + xx.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          Jh: "\\b(?!function)" + TT.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [wx, xx.inherit(xx.TITLE_MODE, {
-            Up: Hx,
+          contains: [gT, TT.inherit(TT.TITLE_MODE, {
+            Jh: NT,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, Vx, {
-          match: "\\$" + Hx,
+        }, KT, {
+          match: "\\$" + NT,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [wx]
-        }, qx, {
+          contains: [gT]
+        }, iT, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, Dx, Ix, {
+        }, eT, jT, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function hx(xx) {
-      const Ex = xx.regex,
-        Hx = px(xx),
-        Bx = Kx,
-        ox = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        fx = {
-          Up: [/namespace/, /\s+/, xx.IDENT_RE],
+    function mT(TT) {
+      const wT = TT.regex,
+        NT = hT(TT),
+        xT = dT,
+        YT = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        GT = {
+          Jh: [/namespace/, /\s+/, TT.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        hx = {
+        mT = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: ox
+            built_in: YT
           },
-          contains: [Hx.exports.CLASS_REFERENCE]
+          contains: [NT.exports.CLASS_REFERENCE]
         },
-        Px = {
-          $pattern: Kx,
-          keyword: rx.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: vx,
-          built_in: Tx.concat(ox),
-          "variable.language": cx
+        WT = {
+          $pattern: dT,
+          keyword: yT.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: rT,
+          built_in: VT.concat(YT),
+          "variable.language": oT
         },
-        Zx = {
+        BT = {
           className: "meta",
-          Up: "@" + Bx
+          Jh: "@" + xT
         },
-        jx = (xx, Ex, Hx) => {
-          const Kx = xx.contains.findIndex((xx => xx.label === Ex));
-          if (-1 === Kx) throw new Error("can not find mode to replace");
-          xx.contains.splice(Kx, 1, Hx)
+        FT = (TT, wT, NT) => {
+          const dT = TT.contains.findIndex((TT => TT.label === wT));
+          if (-1 === dT) throw new Error("can not find mode to replace");
+          TT.contains.splice(dT, 1, NT)
         };
-      Object.assign(Hx.keywords, Px), Hx.exports.PARAMS_CONTAINS.push(Zx);
-      const Yx = Hx.contains.find((xx => "attr" === xx.scope)),
-        Sx = Object.assign({}, Yx, {
-          match: Ex.concat(Bx, Ex.lookahead(/\s*\?:/))
+      Object.assign(NT.keywords, WT), NT.exports.PARAMS_CONTAINS.push(BT);
+      const RT = NT.contains.find((TT => "attr" === TT.scope)),
+        ST = Object.assign({}, RT, {
+          match: wT.concat(xT, wT.lookahead(/\s*\?:/))
         });
-      Hx.exports.PARAMS_CONTAINS.push([Hx.exports.CLASS_REFERENCE, Yx, Sx]), Hx.contains = Hx.contains.concat([Zx, fx, hx, Sx]), jx(Hx, "shebang", xx.SHEBANG()), jx(Hx, "use_strict", {
+      NT.exports.PARAMS_CONTAINS.push([NT.exports.CLASS_REFERENCE, RT, ST]), NT.contains = NT.contains.concat([BT, GT, mT, ST]), FT(NT, "shebang", TT.SHEBANG()), FT(NT, "use_strict", {
         className: "meta",
         relevance: 10,
-        Up: /^\s*['"]use strict['"]/
+        Jh: /^\s*['"]use strict['"]/
       });
-      return Hx.contains.find((xx => "func.def" === xx.label)).relevance = 0, Object.assign(Hx, {
+      return NT.contains.find((TT => "func.def" === TT.label)).relevance = 0, Object.assign(NT, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), Hx
+      }), NT
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

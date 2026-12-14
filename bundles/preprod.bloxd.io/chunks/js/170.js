@@ -1,43 +1,43 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  42621: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      ShaderPackCategory: () => HE
+  42383: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      ShaderPackCategory: () => Nw
     });
-    var Kx = Hx(76),
-      rx = Hx(1772),
-      vx = Hx(1391),
-      Bx = Hx(113),
-      ox = Hx(9037),
-      fx = Hx(982),
-      cx = Hx(5307),
-      Tx = Hx(9076),
-      px = Hx(9060),
-      hx = Hx(5330),
-      Px = Hx(9069),
-      Zx = Hx(5337),
-      jx = Hx(8972),
-      Yx = Hx(9104),
-      Sx = Hx(4667),
-      dx = Hx(7398),
-      Gx = Hx(5277);
-    const ux = ["none", ...Px.SHADER_PACK_PRESETS, "custom"];
+    var dT = NT(78),
+      yT = NT(1828),
+      rT = NT(1414),
+      xT = NT(120),
+      YT = NT(9037),
+      GT = NT(997),
+      oT = NT(5397),
+      VT = NT(9068),
+      hT = NT(9057),
+      mT = NT(5418),
+      WT = NT(9064),
+      BT = NT(5427),
+      FT = NT(8975),
+      RT = NT(9088),
+      ST = NT(4767),
+      AT = NT(7462),
+      DT = NT(5370);
+    const MT = ["none", ...WT.SHADER_PACK_PRESETS, "custom"];
 
-    function ax(xx) {
-      return null === xx ? "none" : (0, Px.isShaderPackPreset)(xx.preset) ? xx.preset : "custom"
+    function uT(TT) {
+      return null === TT ? "none" : (0, WT.isShaderPackPreset)(TT.preset) ? TT.preset : "custom"
     }
 
-    function Rx(xx, Ex) {
-      return xx ? "checking" : !1 === Ex ? "noWebGpu" : "unchecked"
+    function fT(TT, wT) {
+      return TT ? "checking" : !1 === wT ? "noWebGpu" : "unchecked"
     }
 
-    function tx(xx, Ex) {
-      const Hx = (0, Tx.storedPackOutcome)(xx, Ex);
-      return "none" !== Hx.kind || "noCompiler" === Hx.reason || "presetOff" === Hx.reason && null !== xx && null !== Ex && (0, Tx.shaderPackNeedsCheck)(xx, Ex)
+    function kT(TT, wT) {
+      const NT = (0, VT.storedPackOutcome)(TT, wT);
+      return "none" !== NT.kind || "noCompiler" === NT.reason || "presetOff" === NT.reason && null !== TT && null !== wT && (0, VT.shaderPackNeedsCheck)(TT, wT)
     }
-    var Ax = Hx(1482);
-    const bx = {
+    var XT = NT(1513);
+    const UT = {
       none: {
         title: "shaderPack:choiceNone",
         subtitle: "shaderPack:noneSubtitle"
@@ -60,123 +60,123 @@ export const modules = {
       }
     };
 
-    function Qx(xx) {
+    function lT(TT) {
       let {
-        value: Ex,
-        onChange: Hx,
-        busy: Kx,
-        presetsDisabled: rx,
-        onlyNone: vx,
-        ownPackName: Bx,
-        t: ox
-      } = xx;
-      const fx = ux.map((xx => {
-        const Ex = bx[xx];
+        value: wT,
+        onChange: NT,
+        busy: dT,
+        presetsDisabled: yT,
+        onlyNone: rT,
+        ownPackName: xT,
+        t: YT
+      } = TT;
+      const GT = MT.map((TT => {
+        const wT = UT[TT];
         return {
-          value: xx,
-          label: (0, Ax.jsxs)(Ax.Fragment, {
-            children: [(0, Ax.jsx)("span", {
+          value: TT,
+          label: (0, XT.jsxs)(XT.Fragment, {
+            children: [(0, XT.jsx)("span", {
               className: "ShaderPackChoiceTitle",
-              children: ox(Ex.title)
-            }), (0, Ax.jsx)("span", {
+              children: YT(wT.title)
+            }), (0, XT.jsx)("span", {
               className: "ShaderPackChoiceSubtitle",
-              children: "custom" === xx && null !== Bx ? (0, dx.h)(ox, "shaderPack:customSubtitlePack", {
-                name: Bx
-              }) : ox(Ex.subtitle)
+              children: "custom" === TT && null !== xT ? (0, AT.l)(YT, "shaderPack:customSubtitlePack", {
+                name: xT
+              }) : YT(wT.subtitle)
             })]
           }),
-          disabled: Kx || vx && "none" !== xx || (0, Px.isShaderPackPreset)(xx) && rx
+          disabled: dT || rT && "none" !== TT || (0, WT.isShaderPackPreset)(TT) && yT
         }
       }));
-      return (0, Ax.jsx)(Sx.d, {
+      return (0, XT.jsx)(ST.e, {
         className: "ShaderPackChoices",
-        options: fx,
-        value: Ex,
-        onChange: Hx,
-        ariaLabel: ox("settingsMenu:shaderPack")
+        options: GT,
+        value: wT,
+        onChange: NT,
+        ariaLabel: YT("settingsMenu:shaderPack")
       })
     }
-    var nx = Hx(9025),
-      wx = Hx(1857),
-      Dx = Hx(1845),
-      Fx = Hx(25),
-      Xx = Hx(2437),
-      qx = Hx(1987),
-      gx = Hx(127),
-      Vx = Hx(37659);
+    var bT = NT(9023),
+      gT = NT(1901),
+      eT = NT(1891),
+      LT = NT(26),
+      ET = NT(2496),
+      iT = NT(2026),
+      cT = NT(129),
+      KT = NT(37559);
 
-    function Ix() {
+    function jT() {
       const {
-        gameState: xx
-      } = (0, Fx.j)(["gameState"]);
-      return "landingPage" === xx || "studio" === xx ? "inPlace" : Bx.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
+        gameState: TT
+      } = (0, LT.i)(["gameState"]);
+      return "landingPage" === TT || "studio" === TT ? "inPlace" : xT.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
     }
 
-    function lx() {
+    function PT() {
       const {
-        pathname: xx,
-        search: Ex
-      } = (0, wx.r)();
+        pathname: TT,
+        search: wT
+      } = (0, gT.z)();
       return function() {
-        let Hx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${xx}${Ex}`;
-        (0, jx.R)(Hx), (0, qx.i)()
+        let NT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : `${TT}${wT}`;
+        (0, FT.G)(NT), (0, iT.i)()
       }
     }
 
-    function yx(xx) {
-      const Ex = lx(),
-        Hx = (0, Dx.useNavigatePreserveSearch)(),
-        rx = (0, Kx.useRef)(!1);
-      return Kx => {
-        if ("newTab" !== xx) return "inPlace" === xx ? (Ex(), void Hx(Kx)) : void(rx.current || (rx.current = !0, async function() {
-          const xx = "shaderPackListing:leaveGameToBrowse";
-          return Xx.gameBridge.latest("connectedGame").replay ? (0, Vx.c)(xx) : (0, Vx.f)(xx)
-        }().then((xx => {
-          xx && (Ex("/"), Hx(Kx))
+    function qT(TT) {
+      const wT = PT(),
+        NT = (0, eT.useNavigatePreserveSearch)(),
+        yT = (0, dT.useRef)(!1);
+      return dT => {
+        if ("newTab" !== TT) return "inPlace" === TT ? (wT(), void NT(dT)) : void(yT.current || (yT.current = !0, async function() {
+          const TT = "shaderPackListing:leaveGameToBrowse";
+          return ET.gameBridge.latest("connectedGame").replay ? (0, KT.b)(TT) : (0, KT.f)(TT)
+        }().then((TT => {
+          TT && (wT("/"), NT(dT))
         })).finally((() => {
-          rx.current = !1
+          yT.current = !1
         }))));
-        window.open(gx.currentUrl.mergeSearchParamsInto(Kx), "_blank", "noopener")
+        window.open(cT.currentUrl.mergeSearchParamsInto(dT), "_blank", "noopener")
       }
     }
 
-    function Ux(xx) {
+    function zT(TT) {
       let {
-        to: Ex,
-        className: Hx,
-        children: Kx
-      } = xx;
-      const rx = Ix(),
-        vx = lx(),
-        Bx = yx(rx);
-      return "leaveGame" === rx ? (0, Ax.jsx)("a", {
-        className: Hx,
+        to: wT,
+        className: NT,
+        children: dT
+      } = TT;
+      const yT = jT(),
+        rT = PT(),
+        xT = qT(yT);
+      return "leaveGame" === yT ? (0, XT.jsx)("a", {
+        className: NT,
         role: "link",
         tabIndex: 0,
         "data-pad-focusable": !0,
         onClick: () => {
-          Bx(Ex)
+          xT(wT)
         },
-        onKeyDown: xx => {
-          "Enter" === xx.key && xx.target === xx.currentTarget && (xx.preventDefault(), Bx(Ex))
+        onKeyDown: TT => {
+          "Enter" === TT.key && TT.target === TT.currentTarget && (TT.preventDefault(), xT(wT))
         },
-        children: Kx
-      }) : (0, Ax.jsx)(Dx.LinkPreserveSearch, {
-        to: Ex,
-        className: Hx,
-        target: "newTab" === rx ? "_blank" : void 0,
+        children: dT
+      }) : (0, XT.jsx)(eT.LinkPreserveSearch, {
+        to: wT,
+        className: NT,
+        target: "newTab" === yT ? "_blank" : void 0,
         onClick: () => {
-          "inPlace" === rx && vx()
+          "inPlace" === yT && rT()
         },
-        children: Kx
+        children: dT
       })
     }
-    var kx = Hx(1311),
-      Mx = Hx.n(kx),
-      Jx = Hx(5312),
-      ex = Hx(1700),
-      mx = Hx(9018);
-    const Lx = {
+    var sT = NT(1318),
+      aT = NT.n(sT),
+      pT = NT(5405),
+      nT = NT(1763),
+      vT = NT(9017);
+    const JT = {
         ready: "shaderPack:statusReady",
         readyAfterReload: "shaderPack:statusReadyAfterReload",
         noWebGpu: "shaderPack:statusNoWebGpu",
@@ -188,127 +188,127 @@ export const modules = {
         unchecked: "shaderPack:statusUnchecked",
         noCompiler: "shaderPack:statusNoCompiler"
       },
-      Ox = {
+      OT = {
         failed: "shaderPack:statusFailedPreset",
         failedRecheck: "shaderPack:statusFailedRecheckPreset",
         unchecked: "shaderPack:statusUncheckedPreset",
         noWebGpu: "shaderPack:statusOffNoWebGpu"
       };
 
-    function Wx(xx, Ex, Hx) {
-      const Kx = void 0 !== Ex.preset ? Ox[xx] : void 0;
-      return void 0 !== Kx ? Kx : "failed" === xx && Hx ? "shaderPack:notThisBrowser" : "failedRecheck" === xx && Ex.listing ? "shaderPack:statusFailedRecheckListed" : Lx[xx]
+    function CT(TT, wT, NT) {
+      const dT = void 0 !== wT.preset ? OT[TT] : void 0;
+      return void 0 !== dT ? dT : "failed" === TT && NT ? "shaderPack:notThisBrowser" : "failedRecheck" === TT && wT.listing ? "shaderPack:statusFailedRecheckListed" : JT[TT]
     }
 
-    function ix(xx) {
-      var Ex, Hx;
+    function ZT(TT) {
+      var wT, NT;
       let {
-        stored: Kx,
-        checking: rx,
-        webGpuUsable: vx,
-        changePending: Bx,
-        compiler: ox,
-        t: fx
-      } = xx;
-      const cx = function(xx, Ex, Hx, Kx, rx) {
-          const vx = (0, Tx.storedPackOutcome)(xx, rx);
-          return "none" === vx.kind ? "noCompiler" === vx.reason ? Ex ? "checking" : "noCompiler" : "presetOff" === vx.reason ? (0, Tx.shaderPackNeedsCheck)(xx, rx) ? Rx(Ex, Hx) : "failedRecheck" : "otherApiVersion" === vx.reason ? "wrongApiVersion" : "failed" : (0, Gx.n)() ? "harnessBuild" : "blocked" === vx.kind ? (0, Tx.shaderPackNeedsCheck)(xx, rx) ? Rx(Ex, Hx) : "failedRecheck" : !1 === Hx ? "offNoWebGpu" : Kx ? "readyAfterReload" : "ready"
-        }(Kx, rx, vx, Bx, ox),
-        hx = "failed" === cx || "failedRecheck" === cx,
-        Px = hx || "wrongApiVersion" === cx || "noCompiler" === cx,
-        Zx = "ready" === cx || "readyAfterReload" === cx,
-        jx = Zx ? Kx.validation.offInStrict : [],
-        Yx = hx ? (0, px.b)(Kx.validation) : null,
-        Sx = null !== (Ex = null === Yx || void 0 === Yx ? void 0 : Yx.warnings) && void 0 !== Ex ? Ex : Zx && null !== (Hx = Kx.validation.warnings) && void 0 !== Hx ? Hx : [];
-      return (0, Ax.jsxs)(Ax.Fragment, {
-        children: [(0, Ax.jsxs)("div", {
-          className: Mx()("ShaderPackStatus", {
-            Ready: "ready" === cx,
-            Failed: Px
+        stored: dT,
+        checking: yT,
+        webGpuUsable: rT,
+        changePending: xT,
+        compiler: YT,
+        t: GT
+      } = TT;
+      const oT = function(TT, wT, NT, dT, yT) {
+          const rT = (0, VT.storedPackOutcome)(TT, yT);
+          return "none" === rT.kind ? "noCompiler" === rT.reason ? wT ? "checking" : "noCompiler" : "presetOff" === rT.reason ? (0, VT.shaderPackNeedsCheck)(TT, yT) ? fT(wT, NT) : "failedRecheck" : "otherApiVersion" === rT.reason ? "wrongApiVersion" : "failed" : (0, DT.g)() ? "harnessBuild" : "blocked" === rT.kind ? (0, VT.shaderPackNeedsCheck)(TT, yT) ? fT(wT, NT) : "failedRecheck" : !1 === NT ? "offNoWebGpu" : dT ? "readyAfterReload" : "ready"
+        }(dT, yT, rT, xT, YT),
+        mT = "failed" === oT || "failedRecheck" === oT,
+        WT = mT || "wrongApiVersion" === oT || "noCompiler" === oT,
+        BT = "ready" === oT || "readyAfterReload" === oT,
+        FT = BT ? dT.validation.offInStrict : [],
+        RT = mT ? (0, hT.c)(dT.validation) : null,
+        ST = null !== (wT = null === RT || void 0 === RT ? void 0 : RT.warnings) && void 0 !== wT ? wT : BT && null !== (NT = dT.validation.warnings) && void 0 !== NT ? NT : [];
+      return (0, XT.jsxs)(XT.Fragment, {
+        children: [(0, XT.jsxs)("div", {
+          className: aT()("ShaderPackStatus", {
+            Ready: "ready" === oT,
+            Failed: WT
           }),
-          children: ["ready" === cx && (0, Ax.jsx)(ex.c, {
+          children: ["ready" === oT && (0, XT.jsx)(nT.d, {
             name: "circle-check"
-          }), Px && (0, Ax.jsx)(ex.c, {
+          }), WT && (0, XT.jsx)(nT.d, {
             name: "triangle-exclamation"
-          }), "harnessBuild" === cx ? (0, Gx.g)() : fx(Wx(cx, Kx, !0 === (null === Yx || void 0 === Yx ? void 0 : Yx.forWarnings)), {
-            packVersion: String(Kx.manifest.apiVersion),
-            version: String(Jx.c)
+          }), "harnessBuild" === oT ? (0, DT.e)() : GT(CT(oT, dT, !0 === (null === RT || void 0 === RT ? void 0 : RT.forWarnings)), {
+            packVersion: String(dT.manifest.apiVersion),
+            version: String(pT.d)
           })]
-        }), Yx && (0, Ax.jsx)(mx.d, {
-          diagnostics: Yx.errors,
-          more: Kx.validation.moreErrors,
-          t: fx
-        }), (0, Ax.jsx)(mx.h, {
+        }), RT && (0, XT.jsx)(vT.d, {
+          diagnostics: RT.errors,
+          more: dT.validation.moreErrors,
+          t: GT
+        }), (0, XT.jsx)(vT.e, {
           className: "ShaderPackStatus OffInStrict",
           label: "shaderPack:offInStrict",
-          diagnostics: jx,
-          t: fx
-        }), (0, Ax.jsx)(mx.h, {
+          diagnostics: FT,
+          t: GT
+        }), (0, XT.jsx)(vT.e, {
           className: "ShaderPackStatus NotEveryBrowser",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: Sx,
-          t: fx
+          diagnostics: ST,
+          t: GT
         })]
       })
     }
-    var zx = Hx(1811),
-      Nx = Hx(1046);
+    var IT = NT(1860),
+      tT = NT(1065);
 
-    function Cx(xx) {
+    function QT(TT) {
       let {
-        pack: Ex,
-        keptAside: Hx,
-        removeDisabled: Kx,
-        pI: vx,
-        paused: Bx,
-        t: ox,
-        ...fx
-      } = xx;
+        pack: wT,
+        keptAside: NT,
+        removeDisabled: dT,
+        iJ: rT,
+        paused: xT,
+        t: YT,
+        ...GT
+      } = TT;
       const {
-        name: cx,
-        author: Tx,
-        description: px
-      } = Ex.manifest;
-      return (0, Ax.jsxs)("div", {
-        className: Mx()("SettingBox ShaderPackSummary", {
-          KeptAside: Hx
+        name: oT,
+        author: VT,
+        description: hT
+      } = wT.manifest;
+      return (0, XT.jsxs)("div", {
+        className: aT()("SettingBox ShaderPackSummary", {
+          KeptAside: NT
         }),
-        children: [(0, Ax.jsxs)("div", {
+        children: [(0, XT.jsxs)("div", {
           className: "ShaderPackSummaryHeader",
-          children: [(0, Ax.jsxs)("div", {
-            children: [(0, Ax.jsx)("div", {
+          children: [(0, XT.jsxs)("div", {
+            children: [(0, XT.jsx)("div", {
               className: "ShaderPackName",
-              children: cx
-            }), Tx && (0, Ax.jsx)("div", {
+              children: oT
+            }), VT && (0, XT.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, dx.h)(ox, "shaderPack:byAuthor", {
-                author: Tx
+              children: (0, AT.l)(YT, "shaderPack:byAuthor", {
+                author: VT
               })
-            }), px && (0, Ax.jsx)("div", {
+            }), hT && (0, XT.jsx)("div", {
               className: "ShaderPackDescription",
-              children: px
-            }), Ex.listing && (0, Ax.jsx)("div", {
+              children: hT
+            }), wT.listing && (0, XT.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, Ax.jsx)(Ux, {
-                to: (0, jx.ib)(Ex.listing.packId),
+              children: (0, XT.jsx)(zT, {
+                to: (0, FT.X)(wT.listing.packId),
                 className: "ShaderPackListingLink",
-                children: ox("shaderPackListing:openPackPage")
+                children: YT("shaderPackListing:openPackPage")
               })
             })]
-          }), (0, Ax.jsx)(rx._, {
-            disabled: Kx,
-            onClick: vx,
-            children: ox("shaderPack:removePack")
+          }), (0, XT.jsx)(yT.R, {
+            disabled: dT,
+            onClick: rT,
+            children: YT("shaderPack:removePack")
           })]
-        }), !Hx && !Bx && (0, Ax.jsx)(ix, {
-          stored: Ex,
-          t: ox,
-          ...fx
+        }), !NT && !xT && (0, XT.jsx)(ZT, {
+          stored: wT,
+          t: YT,
+          ...GT
         })]
       })
     }
-    var sx = Hx(37402);
-    const xE = {
+    var HT = NT(37282);
+    const Tw = {
       none: "settings.shader_pack_preset.none",
       low: "settings.shader_pack_preset.low",
       high: "settings.shader_pack_preset.high",
@@ -316,184 +316,184 @@ export const modules = {
       custom: "settings.shader_pack_preset.custom"
     };
 
-    function EE(xx) {
-      return null !== xx && void 0 === xx.preset ? xx : null
+    function ww(TT) {
+      return null !== TT && void 0 === TT.preset ? TT : null
     }
 
-    function HE(xx) {
-      var Ex;
+    function Nw(TT) {
+      var wT;
       let {
-        setApplySettingsCallback: Hx
-      } = xx;
+        setApplySettingsCallback: NT
+      } = TT;
       const {
-        t: Sx
-      } = (0, vx.J)(), dx = yx(Ix()), [Gx, ux] = (0, Kx.useState)(null), [Rx, bx] = (0, Kx.useState)(null), [wx, Dx] = (0, Kx.useState)(null), [Fx, Xx] = (0, Kx.useState)(null), [qx] = (0, Kx.useState)(fx.l), [gx, Vx] = (0, Kx.useState)(!1), [lx, kx] = (0, Kx.useState)(!0), [Mx, Jx] = (0, Kx.useState)(!1), ex = (0, Nx.d)(), [mx, Lx] = (0, Kx.useState)(null), {
-        loading: Ox,
-        error: Wx,
-        setError: HE,
-        onFiles: KE
-      } = (0, nx.f)((async xx => {
-        const Ex = await (0, ox.loadPageShaderPackCompiler)();
-        if (!Ex) return void HE(Sx("shaderPack:compilerUnavailable"));
-        Dx(Ex);
-        const Hx = (0, Tx.toStoredShaderPack)(xx, await (0, px.g)(Ex, xx.files));
-        (0, Zx.noteShaderPackChosen)(), await (0, Tx.saveShaderPack)(Hx, Ex) ? (bx(null), ux(Hx), rE(Gx, Hx, Ex)) : HE(Sx("shaderPack:saveFailed"))
+        t: ST
+      } = (0, rT.G)(), AT = qT(jT()), [DT, MT] = (0, dT.useState)(null), [fT, UT] = (0, dT.useState)(null), [gT, eT] = (0, dT.useState)(null), [LT, ET] = (0, dT.useState)(null), [iT] = (0, dT.useState)(GT.n), [cT, KT] = (0, dT.useState)(!1), [PT, sT] = (0, dT.useState)(!0), [aT, pT] = (0, dT.useState)(!1), nT = (0, tT.b)(), [vT, JT] = (0, dT.useState)(null), {
+        loading: OT,
+        error: CT,
+        setError: Nw,
+        onFiles: dw
+      } = (0, bT.f)((async TT => {
+        const wT = await (0, YT.loadPageShaderPackCompiler)();
+        if (!wT) return void Nw(ST("shaderPack:compilerUnavailable"));
+        eT(wT);
+        const NT = (0, VT.toStoredShaderPack)(TT, await (0, hT.h)(wT, TT.files));
+        (0, BT.noteShaderPackChosen)(), await (0, VT.saveShaderPack)(NT, wT) ? (UT(null), MT(NT), yw(DT, NT, wT)) : Nw(ST("shaderPack:saveFailed"))
       }));
 
-      function rE(xx, Ex, Kx) {
-        (function(xx, Ex, Hx, Kx) {
-          return Hx || tx(xx, Kx) || tx(Ex, Kx)
-        })(xx, Ex, (0, cx.e)(), Kx) && ((0, cx.i)(), Hx((() => Yx.k)))
+      function yw(TT, wT, dT) {
+        (function(TT, wT, NT, dT) {
+          return NT || kT(TT, dT) || kT(wT, dT)
+        })(TT, wT, (0, oT.d)(), dT) && ((0, oT.g)(), NT((() => RT.j)))
       }
-      async function vE(xx, Ex) {
-        kx(!0), Lx(xx), HE(null), (0, Zx.noteShaderPackChosen)();
+      async function rw(TT, wT) {
+        sT(!0), JT(TT), Nw(null), (0, BT.noteShaderPackChosen)();
         try {
-          await Ex()
-        } catch (Hx) {
-          console.error("Failed to change the shader pack", Hx), HE(Sx("shaderPack:unexpectedError"))
+          await wT()
+        } catch (NT) {
+          console.error("Failed to change the shader pack", NT), Nw(ST("shaderPack:unexpectedError"))
         } finally {
-          kx(!1), Lx(null)
+          sT(!1), JT(null)
         }
-      }(0, Kx.useEffect)((() => {
-        let xx = !1;
+      }(0, dT.useEffect)((() => {
+        let TT = !1;
         return async function() {
-          const Ex = (0, Bx.hasUsableWebGpuAdapter)(),
-            [Hx, Kx] = await Promise.all([(0, hx.g)(), (0, Tx.loadOwnShaderPack)()]);
-          if (xx) return;
-          ux(Hx), bx(Kx), Jx(!0), kx(!1);
-          const rx = null !== Hx ? (0, ox.loadPageShaderPackCompiler)() : null,
-            vx = await Ex;
-          if (xx) return;
-          Xx(vx), vx || (0, sx.f)().then((Ex => {
-            xx || Vx(Ex)
+          const wT = (0, xT.hasUsableWebGpuAdapter)(),
+            [NT, dT] = await Promise.all([(0, mT.g)(), (0, VT.loadOwnShaderPack)()]);
+          if (TT) return;
+          MT(NT), UT(dT), pT(!0), sT(!1);
+          const yT = null !== NT ? (0, YT.loadPageShaderPackCompiler)() : null,
+            rT = await wT;
+          if (TT) return;
+          ET(rT), rT || (0, HT.f)().then((wT => {
+            TT || KT(wT)
           }));
-          const fx = await rx;
-          if (xx) return;
-          if (Dx(fx), null === Hx || null === fx) return;
-          const cx = await (0, Px.withCurrentPreset)(Hx, fx),
-            Zx = vx && !(0, Nx.d)() && (0, Tx.shaderPackNeedsCheck)(cx, fx) ? await (0, px.c)(cx, fx) : cx;
-          xx || Zx === Hx || ux((xx => xx === Hx ? Zx : xx))
-        }().catch((Ex => {
-          console.error("Failed to load the stored shader pack", Ex), xx || HE(Sx("shaderPack:unexpectedError"))
+          const GT = await yT;
+          if (TT) return;
+          if (eT(GT), null === NT || null === GT) return;
+          const oT = await (0, WT.withCurrentPreset)(NT, GT),
+            BT = rT && !(0, tT.b)() && (0, VT.shaderPackNeedsCheck)(oT, GT) ? await (0, hT.d)(oT, GT) : oT;
+          TT || BT === NT || MT((TT => TT === NT ? BT : TT))
+        }().catch((wT => {
+          console.error("Failed to load the stored shader pack", wT), TT || Nw(ST("shaderPack:unexpectedError"))
         })).finally((() => {
-          xx || (kx(!1), Jx(!1))
+          TT || (sT(!1), pT(!1))
         })), () => {
-          xx = !0
+          TT = !0
         }
       }), []);
-      const BE = null !== mx && void 0 !== mx ? mx : lx ? null : ax(Gx),
-        oE = EE(Gx),
-        fE = null !== oE && void 0 !== oE ? oE : Rx,
-        cE = {
-          checking: Mx,
-          webGpuUsable: Fx,
-          changePending: (0, cx.e)(),
-          compiler: wx,
-          t: Sx
+      const xw = null !== vT && void 0 !== vT ? vT : PT ? null : uT(DT),
+        Yw = ww(DT),
+        Gw = null !== Yw && void 0 !== Yw ? Yw : fT,
+        ow = {
+          checking: aT,
+          webGpuUsable: LT,
+          changePending: (0, oT.d)(),
+          compiler: gT,
+          t: ST
         };
-      return (0, Ax.jsxs)("div", {
+      return (0, XT.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, Ax.jsx)("div", {
+        children: [(0, XT.jsx)("div", {
           className: "ShaderPackIntro",
-          children: Sx("shaderPack:intro")
-        }), (0, Ax.jsx)(Qx, {
-          value: BE,
-          onChange: function(xx) {
-            const Ex = ax(Gx);
-            xx !== Ex && ("custom" === xx && null === Rx || (0, zx.reportAnalyticsClick)({
-              id: xE[xx],
-              value: Ex
-            }), "custom" !== xx ? function(xx) {
-              vE(xx, (async () => {
-                let Ex = wx,
-                  Hx = null;
-                if ("none" !== xx) {
-                  if (Ex = await (0, ox.loadPageShaderPackCompiler)(), !Ex) return void HE(Sx("shaderPack:compilerUnavailable"));
-                  Dx(Ex);
-                  const Kx = await (0, Px.loadShaderPackPreset)(xx);
-                  Hx = (0, Px.toStoredPreset)(Kx, await (0, px.g)(Ex, Kx.files, xx), xx)
+          children: ST("shaderPack:intro")
+        }), (0, XT.jsx)(lT, {
+          value: xw,
+          onChange: function(TT) {
+            const wT = uT(DT);
+            TT !== wT && ("custom" === TT && null === fT || (0, IT.reportAnalyticsClick)({
+              id: Tw[TT],
+              value: wT
+            }), "custom" !== TT ? function(TT) {
+              rw(TT, (async () => {
+                let wT = gT,
+                  NT = null;
+                if ("none" !== TT) {
+                  if (wT = await (0, YT.loadPageShaderPackCompiler)(), !wT) return void Nw(ST("shaderPack:compilerUnavailable"));
+                  eT(wT);
+                  const dT = await (0, WT.loadShaderPackPreset)(TT);
+                  NT = (0, WT.toStoredPreset)(dT, await (0, hT.h)(wT, dT.files, TT), TT)
                 }
-                if (!await (0, Tx.switchShaderPack)(Hx, Ex)) return void HE(Sx("shaderPack:saveFailed"));
-                "low" === xx && (0, Zx.noteLowPresetChosen)();
-                const Kx = EE(Gx);
-                null !== Kx && bx(Kx), ux(Hx), rE(ex ? null : Gx, Hx, Ex)
+                if (!await (0, VT.switchShaderPack)(NT, wT)) return void Nw(ST("shaderPack:saveFailed"));
+                "low" === TT && (0, BT.noteLowPresetChosen)();
+                const dT = ww(DT);
+                null !== dT && UT(dT), MT(NT), yw(nT ? null : DT, NT, wT)
               }))
-            }(xx) : null !== Rx ? vE("custom", (async () => {
-              const xx = null !== wx && void 0 !== wx ? wx : await (0, ox.loadPageShaderPackCompiler)();
-              Dx(xx);
-              const Ex = await (0, Tx.restoreOwnShaderPack)(xx);
-              if (null !== Ex) {
-                if (bx(null), ux(Ex), rE(Gx, Ex, xx), Fx && null !== xx && (0, Tx.shaderPackNeedsCheck)(Ex, xx)) {
-                  Jx(!0);
+            }(TT) : null !== fT ? rw("custom", (async () => {
+              const TT = null !== gT && void 0 !== gT ? gT : await (0, YT.loadPageShaderPackCompiler)();
+              eT(TT);
+              const wT = await (0, VT.restoreOwnShaderPack)(TT);
+              if (null !== wT) {
+                if (UT(null), MT(wT), yw(DT, wT, TT), LT && null !== TT && (0, VT.shaderPackNeedsCheck)(wT, TT)) {
+                  pT(!0);
                   try {
-                    const Hx = await (0, px.c)(Ex, xx);
-                    ux((xx => xx === Ex ? Hx : xx))
+                    const NT = await (0, hT.d)(wT, TT);
+                    MT((TT => TT === wT ? NT : TT))
                   } finally {
-                    Jx(!1)
+                    pT(!1)
                   }
                 }
-              } else HE(Sx("shaderPack:saveFailed"))
-            })) : dx(jx.db))
+              } else Nw(ST("shaderPack:saveFailed"))
+            })) : AT(FT.R))
           },
-          busy: lx || Ox,
-          presetsDisabled: Mx || !0 !== Fx,
-          onlyNone: ex,
-          ownPackName: null !== (Ex = null === fE || void 0 === fE ? void 0 : fE.manifest.name) && void 0 !== Ex ? Ex : null,
-          t: Sx
-        }), ex ? (0, Ax.jsx)("div", {
+          busy: PT || OT,
+          presetsDisabled: aT || !0 !== LT,
+          onlyNone: nT,
+          ownPackName: null !== (wT = null === Gw || void 0 === Gw ? void 0 : Gw.manifest.name) && void 0 !== wT ? wT : null,
+          t: ST
+        }), nT ? (0, XT.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: Sx(null !== Gx ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === Fx && (0, Ax.jsx)("div", {
+          children: ST(null !== DT ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === LT && (0, XT.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: Sx(qx ? "shaderPack:needsWebGpuDisabledUntilRestart" : gx ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== Wx && (0, Ax.jsxs)("div", {
+          children: ST(iT ? "shaderPack:needsWebGpuDisabledUntilRestart" : cT ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== CT && (0, XT.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [Sx("general:error"), ": ", Wx]
-        }), (0, Px.isShaderPackPreset)(BE) && !ex && (0, Ax.jsx)("div", {
+          children: [ST("general:error"), ": ", CT]
+        }), (0, WT.isShaderPackPreset)(xw) && !nT && (0, XT.jsx)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: (null === Gx || void 0 === Gx ? void 0 : Gx.preset) === BE && null === mx ? (0, Ax.jsx)(ix, {
-            stored: Gx,
-            ...cE
-          }) : (0, Ax.jsx)("div", {
+          children: (null === DT || void 0 === DT ? void 0 : DT.preset) === xw && null === vT ? (0, XT.jsx)(ZT, {
+            stored: DT,
+            ...ow
+          }) : (0, XT.jsx)("div", {
             className: "ShaderPackStatus",
-            children: Sx("shaderPack:statusChecking")
+            children: ST("shaderPack:statusChecking")
           })
-        }), (0, Ax.jsx)(Ux, {
-          to: jx.db,
+        }), (0, XT.jsx)(zT, {
+          to: FT.R,
           className: "ShaderPackBrowseLink",
-          children: (0, Ax.jsx)(rx.m, {
+          children: (0, XT.jsx)(yT.m, {
             className: "ShaderPackBrowseButton",
-            children: Sx("shaderPackListing:browse")
+            children: ST("shaderPackListing:browse")
           })
-        }), fE && (0, Ax.jsx)(Cx, {
-          pack: fE,
-          keptAside: null === oE,
-          removeDisabled: lx || Ox,
-          pI: function() {
-            return vE(null, (async () => {
-              if (null === EE(Gx)) return await (0, Tx.forgetOwnShaderPack)(), void bx(null);
-              await (0, Tx.removeShaderPack)(), ux(null), rE(ex ? null : Gx, null, wx)
+        }), Gw && (0, XT.jsx)(QT, {
+          pack: Gw,
+          keptAside: null === Yw,
+          removeDisabled: PT || OT,
+          iJ: function() {
+            return rw(null, (async () => {
+              if (null === ww(DT)) return await (0, VT.forgetOwnShaderPack)(), void UT(null);
+              await (0, VT.removeShaderPack)(), MT(null), yw(nT ? null : DT, null, gT)
             }))
           },
-          paused: ex,
-          ...cE
-        }), (0, Ax.jsx)(nx.b, {
-          busy: lx || Ox || Mx,
-          disabled: lx || Ox || Mx || !0 !== Fx || ex,
-          onFiles: KE
+          paused: nT,
+          ...ow
+        }), (0, XT.jsx)(bT.d, {
+          busy: PT || OT || aT,
+          disabled: PT || OT || aT || !0 !== LT || nT,
+          onFiles: dw
         })]
       })
     }
   },
-  9018: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => ox,
-      h: () => fx
+  9017: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => YT,
+      e: () => GT
     });
-    var Kx = Hx(1700),
-      rx = Hx(7398),
-      vx = Hx(1482);
-    const Bx = {
+    var dT = NT(1763),
+      yT = NT(7462),
+      rT = NT(1513);
+    const xT = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -502,206 +502,206 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function ox(xx) {
+    function YT(TT) {
       let {
-        diagnostics: Ex,
-        more: Hx = 0,
-        t: Kx
-      } = xx;
-      return (0, vx.jsxs)("ul", {
+        diagnostics: wT,
+        more: NT = 0,
+        t: dT
+      } = TT;
+      return (0, rT.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [Ex.map(((xx, Ex) => {
-          const Hx = (0, rx.d)(xx),
-            ox = function(xx, Ex) {
-              const Hx = (0, rx.c)(null !== xx && void 0 !== xx ? xx : []);
-              if (0 === Hx.length) return null;
-              return Hx.map((xx => xx.map((xx => Ex(Bx[xx]))).join(", "))).join("; ")
-            }(xx.variants, Kx);
-          return (0, vx.jsxs)("li", {
-            children: [Hx && (0, vx.jsx)("span", {
+        children: [wT.map(((TT, wT) => {
+          const NT = (0, yT.i)(TT),
+            YT = function(TT, wT) {
+              const NT = (0, yT.e)(null !== TT && void 0 !== TT ? TT : []);
+              if (0 === NT.length) return null;
+              return NT.map((TT => TT.map((TT => wT(xT[TT]))).join(", "))).join("; ")
+            }(TT.variants, dT);
+          return (0, rT.jsxs)("li", {
+            children: [NT && (0, rT.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: Hx
-            }), xx.message, ox && (0, vx.jsx)("span", {
+              children: NT
+            }), TT.message, YT && (0, rT.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: Kx("shaderPack:onlyIn", {
-                variants: ox
+              children: dT("shaderPack:onlyIn", {
+                variants: YT
               })
             })]
-          }, Ex)
-        })), Hx > 0 && (0, vx.jsx)("li", {
-          children: Kx("shaderPack:moreErrors", {
-            count: String(Hx)
+          }, wT)
+        })), NT > 0 && (0, rT.jsx)("li", {
+          children: dT("shaderPack:moreErrors", {
+            count: String(NT)
           })
         })]
       })
     }
 
-    function fx(xx) {
+    function GT(TT) {
       let {
-        className: Ex,
-        label: Hx,
-        diagnostics: rx,
-        t: Bx
-      } = xx;
-      return 0 === rx.length ? null : (0, vx.jsxs)(vx.Fragment, {
-        children: [(0, vx.jsxs)("div", {
-          className: Ex,
-          children: [(0, vx.jsx)(Kx.c, {
+        className: wT,
+        label: NT,
+        diagnostics: yT,
+        t: xT
+      } = TT;
+      return 0 === yT.length ? null : (0, rT.jsxs)(rT.Fragment, {
+        children: [(0, rT.jsxs)("div", {
+          className: wT,
+          children: [(0, rT.jsx)(dT.d, {
             name: "triangle-exclamation"
-          }), " ", Bx(Hx)]
-        }), (0, vx.jsx)(ox, {
-          diagnostics: rx,
-          t: Bx
+          }), " ", xT(NT)]
+        }), (0, rT.jsx)(YT, {
+          diagnostics: yT,
+          t: xT
         })]
       })
     }
   },
-  9025: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => jx,
-      f: () => Yx
+  9023: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => FT,
+      f: () => RT
     });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(7351),
-      ox = Hx(1781),
-      fx = Hx(1700),
-      cx = Hx(1391),
-      Tx = Hx(9029),
-      px = Hx(5625),
-      hx = Hx(7398),
-      Px = Hx(7402),
-      Zx = Hx(1482);
+    var dT = NT(78),
+      yT = NT(1318),
+      rT = NT.n(yT),
+      xT = NT(7414),
+      YT = NT(1842),
+      GT = NT(1763),
+      oT = NT(1414),
+      VT = NT(9031),
+      hT = NT(5707),
+      mT = NT(7462),
+      WT = NT(7465),
+      BT = NT(1513);
 
-    function jx(xx) {
+    function FT(TT) {
       let {
-        busy: Ex,
-        disabled: Hx,
-        onFiles: Kx
-      } = xx;
+        busy: wT,
+        disabled: NT,
+        onFiles: dT
+      } = TT;
       const {
-        t: rx
-      } = (0, cx.J)(), {
-        getRootProps: Tx,
-        getInputProps: px,
-        isDragActive: hx,
-        open: jx
-      } = (0, Bx.d)({
-        onDrop: Kx,
+        t: yT
+      } = (0, oT.G)(), {
+        getRootProps: VT,
+        getInputProps: hT,
+        isDragActive: mT,
+        open: FT
+      } = (0, xT.b)({
+        onDrop: dT,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Hx
+        disabled: NT
       });
-      return (0, Zx.jsxs)("div", {
-        ...Tx({
-          className: vx()("ShaderPackDropZone", {
-            ActiveDrag: hx,
-            Disabled: Hx
+      return (0, BT.jsxs)("div", {
+        ...VT({
+          className: rT()("ShaderPackDropZone", {
+            ActiveDrag: mT,
+            Disabled: NT
           })
         }),
-        children: [(0, Zx.jsx)("input", {
-          ...px({
+        children: [(0, BT.jsx)("input", {
+          ...hT({
             webkitdirectory: "true"
           })
-        }), Ex && (0, Zx.jsx)(ox.d, {}), !Ex && (0, Zx.jsxs)(Zx.Fragment, {
-          children: [(0, Zx.jsx)("div", {
+        }), wT && (0, BT.jsx)(YT.b, {}), !wT && (0, BT.jsxs)(BT.Fragment, {
+          children: [(0, BT.jsx)("div", {
             className: "ShaderPackDropZoneIcon",
-            children: (0, Zx.jsx)(fx.c, {
+            children: (0, BT.jsx)(GT.d, {
               name: "up-from-bracket"
             })
-          }), (0, Zx.jsx)("div", {
+          }), (0, BT.jsx)("div", {
             className: "ShaderPackDropZoneInstructions",
-            children: rx((0, Px.i)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-          }), (0, Zx.jsx)(Px.e, {
-            disabled: Hx,
-            openFolderPicker: jx,
-            onFiles: Kx
+            children: yT((0, WT.e)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+          }), (0, BT.jsx)(WT.b, {
+            disabled: NT,
+            openFolderPicker: FT,
+            onFiles: dT
           })]
         })]
       })
     }
 
-    function Yx(xx) {
+    function RT(TT) {
       const {
-        t: Ex
-      } = (0, cx.J)(), [Hx, rx] = (0, Kx.useState)(!1), [vx, Bx] = (0, Kx.useState)(null), ox = (0, Kx.useRef)(!1);
+        t: wT
+      } = (0, oT.G)(), [NT, yT] = (0, dT.useState)(!1), [rT, xT] = (0, dT.useState)(null), YT = (0, dT.useRef)(!1);
       return {
-        loading: Hx,
-        error: vx,
-        setError: Bx,
-        onFiles: async function(Hx) {
-          if (!ox.current) {
-            ox.current = !0, rx(!0), Bx(null);
+        loading: NT,
+        error: rT,
+        setError: xT,
+        onFiles: async function(NT) {
+          if (!YT.current) {
+            YT.current = !0, yT(!0), xT(null);
             try {
-              await xx(await (0, Tx.d)(Hx))
-            } catch (Kx) {
-              Kx instanceof px.c ? Bx((0, hx.h)(Ex, Kx.translationKey, Kx.params)) : (console.error("Failed to load the shader pack", Kx), Bx(Ex("shaderPack:unexpectedError")))
+              await TT(await (0, VT.c)(NT))
+            } catch (dT) {
+              dT instanceof hT.e ? xT((0, mT.l)(wT, dT.translationKey, dT.params)) : (console.error("Failed to load the shader pack", dT), xT(wT("shaderPack:unexpectedError")))
             } finally {
-              ox.current = !1, rx(!1)
+              YT.current = !1, yT(!1)
             }
           }
         }
       }
     }
   },
-  8972: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      $: () => Ix,
-      D: () => Ux,
-      G: () => Zx,
-      K: () => Sx,
-      N: () => nx,
-      R: () => Tx,
-      V: () => Dx,
-      Y: () => jx,
-      Z: () => yx,
-      c: () => dx,
-      db: () => Bx,
-      eb: () => lx,
-      g: () => bx,
-      ib: () => fx,
-      k: () => Yx,
-      mb: () => ox,
-      n: () => hx,
-      qb: () => gx,
-      r: () => px,
-      t: () => Fx,
-      tb: () => Vx,
-      ub: () => Gx,
-      wb: () => wx,
-      x: () => Px,
-      z: () => Xx
+  8975: (TT, wT, NT) => {
+    NT.d(wT, {
+      $: () => YT,
+      B: () => ST,
+      E: () => bT,
+      G: () => VT,
+      J: () => eT,
+      L: () => FT,
+      N: () => qT,
+      O: () => jT,
+      R: () => xT,
+      V: () => PT,
+      X: () => GT,
+      db: () => cT,
+      e: () => AT,
+      f: () => UT,
+      fb: () => KT,
+      ib: () => DT,
+      j: () => RT,
+      jb: () => gT,
+      n: () => mT,
+      o: () => hT,
+      p: () => LT,
+      r: () => WT,
+      t: () => ET,
+      u: () => zT,
+      y: () => BT
     });
-    var Kx = Hx(8978),
-      rx = Hx(727),
-      vx = Hx(6455);
-    const Bx = "/shader-packs",
-      ox = `${Bx}/publish`;
+    var dT = NT(8980),
+      yT = NT(714),
+      rT = NT(6527);
+    const xT = "/shader-packs",
+      YT = `${xT}/publish`;
 
-    function fx(xx) {
-      return `${Bx}/${encodeURIComponent(xx)}`
+    function GT(TT) {
+      return `${xT}/${encodeURIComponent(TT)}`
     }
-    let cx = null;
+    let oT = null;
 
-    function Tx(xx) {
-      cx = xx
-    }
-
-    function px() {
-      return cx
+    function VT(TT) {
+      oT = TT
     }
 
-    function hx() {
-      cx = null
+    function hT() {
+      return oT
     }
 
-    function Px(xx) {
-      return xx.playerHasRank("developer") || xx.playerHasRank("admin")
+    function mT() {
+      oT = null
     }
-    const Zx = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      jx = {
+
+    function WT(TT) {
+      return TT.playerHasRank("developer") || TT.playerHasRank("admin")
+    }
+    const BT = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      FT = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -710,89 +710,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Yx(xx, Ex) {
-      return xx.withFeatures.includes(Ex) ? "with" : xx.withoutFeatures.includes(Ex) ? "without" : null
+    function RT(TT, wT) {
+      return TT.withFeatures.includes(wT) ? "with" : TT.withoutFeatures.includes(wT) ? "without" : null
     }
 
-    function Sx(xx) {
-      return null === xx ? "with" : "with" === xx ? "without" : null
+    function ST(TT) {
+      return null === TT ? "with" : "with" === TT ? "without" : null
     }
 
-    function dx(xx) {
-      return "with" === xx ? "only" : null === xx ? "include" : void 0
+    function AT(TT) {
+      return "with" === TT ? "only" : null === TT ? "include" : void 0
     }
 
-    function Gx(xx, Ex) {
-      const Hx = Yx(xx, Ex),
-        Kx = xx => xx.filter((xx => xx !== Ex));
+    function DT(TT, wT) {
+      const NT = RT(TT, wT),
+        dT = TT => TT.filter((TT => TT !== wT));
       return {
-        withFeatures: null === Hx ? [...xx.withFeatures, Ex] : Kx(xx.withFeatures),
-        withoutFeatures: "with" === Hx ? [...xx.withoutFeatures, Ex] : Kx(xx.withoutFeatures)
+        withFeatures: null === NT ? [...TT.withFeatures, wT] : dT(TT.withFeatures),
+        withoutFeatures: "with" === NT ? [...TT.withoutFeatures, wT] : dT(TT.withoutFeatures)
       }
     }
-    const ux = "section",
-      ax = "sort",
-      Rx = "filters",
-      tx = "q",
-      Ax = "banned",
-      bx = "popular",
-      Qx = "strict";
+    const MT = "section",
+      uT = "sort",
+      fT = "filters",
+      kT = "q",
+      XT = "banned",
+      UT = "popular",
+      lT = "strict";
 
-    function nx(xx) {
-      var Ex, Hx, rx;
-      const Bx = xx.get(ux),
-        ox = (null !== (Ex = xx.get(Rx)) && void 0 !== Ex ? Ex : Qx).split(","),
-        fx = xx.get(Ax);
+    function bT(TT) {
+      var wT, NT, yT;
+      const xT = TT.get(MT),
+        YT = (null !== (wT = TT.get(fT)) && void 0 !== wT ? wT : lT).split(","),
+        GT = TT.get(XT);
       return {
-        section: "favourites" === Bx || "mine" === Bx ? Bx : "explore",
-        sort: null !== (Hx = Kx.A.find((Ex => Ex === xx.get(ax)))) && void 0 !== Hx ? Hx : bx,
-        withFeatures: Zx.filter((xx => ox.includes(xx) && !ox.includes(`-${xx}`))),
-        withoutFeatures: Zx.filter((xx => ox.includes(`-${xx}`))),
-        searchQuery: (null === (rx = xx.get(tx)) || void 0 === rx ? void 0 : rx.slice(0, Kx.P)) || null,
-        pageNumber: (0, vx.i)(xx.get(vx.e)),
-        banned: "only" === fx ? "with" : "include" === fx ? null : "without"
+        section: "favourites" === xT || "mine" === xT ? xT : "explore",
+        sort: null !== (NT = dT.B.find((wT => wT === TT.get(uT)))) && void 0 !== NT ? NT : UT,
+        withFeatures: BT.filter((TT => YT.includes(TT) && !YT.includes(`-${TT}`))),
+        withoutFeatures: BT.filter((TT => YT.includes(`-${TT}`))),
+        searchQuery: (null === (yT = TT.get(kT)) || void 0 === yT ? void 0 : yT.slice(0, dT.J)) || null,
+        pageNumber: (0, rT.g)(TT.get(rT.d)),
+        banned: "only" === GT ? "with" : "include" === GT ? null : "without"
       }
     }
 
-    function wx(xx, Ex) {
-      var Hx;
-      const Kx = qx(Ex);
-      (0, vx.m)(xx, ux, "explore" === Ex.section ? null : Ex.section), (0, vx.m)(xx, ax, Ex.sort === bx ? null : Ex.sort), (0, vx.m)(xx, Rx, Kx === Qx ? null : Kx), (0, vx.m)(xx, tx, Ex.searchQuery), (0, vx.m)(xx, Ax, null !== (Hx = dx(Ex.banned)) && void 0 !== Hx ? Hx : null), (0, vx.o)(xx, Ex.pageNumber)
+    function gT(TT, wT) {
+      var NT;
+      const dT = iT(wT);
+      (0, rT.i)(TT, MT, "explore" === wT.section ? null : wT.section), (0, rT.i)(TT, uT, wT.sort === UT ? null : wT.sort), (0, rT.i)(TT, fT, dT === lT ? null : dT), (0, rT.i)(TT, kT, wT.searchQuery), (0, rT.i)(TT, XT, null !== (NT = AT(wT.banned)) && void 0 !== NT ? NT : null), (0, rT.k)(TT, wT.pageNumber)
     }
 
-    function Dx(xx) {
-      const Ex = new URLSearchParams;
-      return wx(Ex, {
+    function eT(TT) {
+      const wT = new URLSearchParams;
+      return gT(wT, {
         section: "explore",
-        sort: bx,
-        withFeatures: "strict" === xx ? [xx] : [xx, "strict"],
+        sort: UT,
+        withFeatures: "strict" === TT ? [TT] : [TT, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${Bx}?${Ex.toString()}`
+      }), `${xT}?${wT.toString()}`
     }
 
-    function Fx(xx) {
-      return qx(xx) === Qx
+    function LT(TT) {
+      return iT(TT) === lT
     }
 
-    function Xx(xx) {
-      return null !== xx.searchQuery || "with" === xx.banned || qx(xx) !== Qx
+    function ET(TT) {
+      return null !== TT.searchQuery || "with" === TT.banned || iT(TT) !== lT
     }
 
-    function qx(xx) {
-      return Zx.flatMap((Ex => {
-        const Hx = Yx(xx, Ex);
-        return "with" === Hx ? [Ex] : "without" === Hx ? [`-${Ex}`] : []
+    function iT(TT) {
+      return BT.flatMap((wT => {
+        const NT = RT(TT, wT);
+        return "with" === NT ? [wT] : "without" === NT ? [`-${wT}`] : []
       })).join(",")
     }
-    const gx = {
+    const cT = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      Vx = {
+      KT = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -800,188 +800,188 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function Ix(xx) {
-      return Math.round(100 * Math.max(0, 1 - 1 / xx))
+    function jT(TT) {
+      return Math.round(100 * Math.max(0, 1 - 1 / TT))
     }
 
-    function lx(xx, Ex, Hx, rx) {
-      const vx = [];
-      xx.isBanned && vx.push({
+    function PT(TT, wT, NT, yT) {
+      const rT = [];
+      TT.isBanned && rT.push({
         tone: "warning",
-        text: rx("shaderPackListing:ownerBanned"),
+        text: yT("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: Bx
-      } = xx;
-      if (null === xx.brokenError || Bx && !Bx.error || vx.push({
+        pending: xT
+      } = TT;
+      if (null === TT.brokenError || xT && !xT.error || rT.push({
           tone: "warning",
-          text: rx("shaderPackListing:ownerBroken"),
-          detail: xx.brokenError
-        }), null !== Bx && void 0 !== Bx && Bx.error) vx.push({
+          text: yT("shaderPackListing:ownerBroken"),
+          detail: TT.brokenError
+        }), null !== xT && void 0 !== xT && xT.error) rT.push({
         tone: "warning",
-        text: rx(Ex ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, Kx.p)(Bx.error) ? null : Bx.error
+        text: yT(wT ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, dT.m)(xT.error) ? null : xT.error
       });
-      else if (Bx) {
-        const xx = null === Bx.renderNotBefore ? 0 : Bx.renderNotBefore - Hx,
-          Kx = String(Math.ceil(xx / 6e4)),
-          ox = rx(Ex ? xx > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : xx > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: Kx
+      else if (xT) {
+        const TT = null === xT.renderNotBefore ? 0 : xT.renderNotBefore - NT,
+          dT = String(Math.ceil(TT / 6e4)),
+          YT = yT(wT ? TT > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : TT > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: dT
           });
-        vx.push({
+        rT.push({
           tone: "info",
-          text: ox,
+          text: YT,
           detail: null
         })
       }
-      return xx.listed || vx.push({
+      return TT.listed || rT.push({
         tone: "info",
-        text: rx("shaderPackListing:ownerUnlisted"),
+        text: yT("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), vx
+      }), rT
     }
 
-    function yx(xx) {
-      return Math.max(1, Math.round(xx / 1024))
+    function qT(TT) {
+      return Math.max(1, Math.round(TT / 1024))
     }
 
-    function Ux(xx, Ex, Hx) {
-      return xx instanceof rx.c && xx.errorMessageForUser ? xx.errorMessageForUser : Ex(Hx)
+    function zT(TT, wT, NT) {
+      return TT instanceof yT.e && TT.errorMessageForUser ? TT.errorMessageForUser : wT(NT)
     }
   },
-  9060: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Tx,
-      c: () => Px,
-      g: () => px
+  9057: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => VT,
+      d: () => WT,
+      h: () => hT
     });
-    var Kx = Hx(5283),
-      rx = Hx(9069),
-      vx = Hx(9076),
-      Bx = Hx(5339),
-      ox = Hx(776);
-    const fx = 100,
-      cx = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var dT = NT(5374),
+      yT = NT(9064),
+      rT = NT(9068),
+      xT = NT(5436),
+      YT = NT(774);
+    const GT = 100,
+      oT = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Tx(xx) {
-      var Ex;
-      const Hx = null !== (Ex = xx.warnings) && void 0 !== Ex ? Ex : [],
-        Kx = xx.errors.length > 0 && 0 === xx.moreErrors && xx.errors.every((xx => null !== xx.file && cx.some((Ex => xx.message.includes(Ex))) && Hx.some((Ex => Ex.file === xx.file && Ex.line === xx.line))));
-      return Kx ? {
-        forWarnings: Kx,
-        errors: Hx,
+    function VT(TT) {
+      var wT;
+      const NT = null !== (wT = TT.warnings) && void 0 !== wT ? wT : [],
+        dT = TT.errors.length > 0 && 0 === TT.moreErrors && TT.errors.every((TT => null !== TT.file && oT.some((wT => TT.message.includes(wT))) && NT.some((wT => wT.file === TT.file && wT.line === TT.line))));
+      return dT ? {
+        forWarnings: dT,
+        errors: NT,
         warnings: []
       } : {
-        forWarnings: Kx,
-        errors: xx.errors,
-        warnings: Hx
+        forWarnings: dT,
+        errors: TT.errors,
+        warnings: NT
       }
     }
 
-    function px(xx, Ex, Hx) {
-      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, ox.z)();
-      return hx(xx, xx.Zk(Ex, (0, Bx.shaderPackTextures)()), Hx, Kx)
+    function hT(TT, wT, NT) {
+      let dT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, YT.y)();
+      return mT(TT, TT.VZ(wT, (0, xT.shaderPackTextures)()), NT, dT)
     }
-    async function hx(xx, Ex, Hx, rx) {
-      if (Ex.errors.length > 0) return Zx(xx, Ex.errors, Ex);
-      const vx = await
-      function(xx) {
-        return (0, ox.e)(xx, "validate the shader pack")
-      }(rx);
-      if (!vx) return null;
-      if (void 0 !== Hx && (0, Kx.n)(Hx)) return Zx(xx, [], Ex);
-      const Bx = await async function(xx) {
+    async function mT(TT, wT, NT, yT) {
+      if (wT.errors.length > 0) return BT(TT, wT.errors, wT);
+      const rT = await
+      function(TT) {
+        return (0, YT.d)(TT, "validate the shader pack")
+      }(yT);
+      if (!rT) return null;
+      if (void 0 !== NT && (0, dT.k)(NT)) return BT(TT, [], wT);
+      const xT = await async function(TT) {
         try {
-          return await xx.requestDevice()
-        } catch (Ex) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Ex), null
+          return await TT.requestDevice()
+        } catch (wT) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", wT), null
         }
-      }(vx);
-      if (!Bx) return null;
-      let fx = !1;
-      Bx.lost.then((() => {
-        fx = !0
+      }(rT);
+      if (!xT) return null;
+      let GT = !1;
+      xT.lost.then((() => {
+        GT = !0
       }));
       try {
-        const Hx = await Promise.all(Ex.validationModules.map((Ex => async function(xx, Ex, Hx) {
-          Ex.pushErrorScope("validation");
-          const Kx = Ex.createShaderModule({
-              code: Hx.code
+        const NT = await Promise.all(wT.validationModules.map((wT => async function(TT, wT, NT) {
+          wT.pushErrorScope("validation");
+          const dT = wT.createShaderModule({
+              code: NT.code
             }),
-            rx = Ex.popErrorScope(),
+            yT = wT.popErrorScope(),
             {
-              messages: vx
-            } = await Kx.getCompilationInfo(),
-            Bx = vx.filter((xx => "error" === xx.type)).map((Ex => xx.mapValidationMessage(Hx, Ex))),
-            ox = await rx;
-          ox && 0 === Bx.length && Bx.push({
+              messages: rT
+            } = await dT.getCompilationInfo(),
+            xT = rT.filter((TT => "error" === TT.type)).map((wT => TT.mapValidationMessage(NT, wT))),
+            YT = await yT;
+          YT && 0 === xT.length && xT.push({
             file: null,
             line: 0,
-            message: ox.message,
-            variants: [Hx.key]
+            message: YT.message,
+            variants: [NT.key]
           });
-          return Bx
-        }(xx, Bx, Ex))));
-        return fx ? null : Zx(xx, xx.Yk(Hx.flat()), Ex)
-      } catch (cx) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", cx), null
+          return xT
+        }(TT, xT, wT))));
+        return GT ? null : BT(TT, TT.uZ(NT.flat()), wT)
+      } catch (oT) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", oT), null
       } finally {
-        Bx.destroy()
+        xT.destroy()
       }
     }
-    async function Px(xx, Ex) {
-      var Hx, Kx;
-      let fx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => Ex.Zk((0, vx.storedShaderPackFiles)(xx), (0, Bx.shaderPackTextures)());
-      if (!(0, vx.shaderPackNeedsCheck)(xx, Ex) || (0, vx.isOtherApiVersion)(xx) || null !== (Hx = xx.validation) && void 0 !== Hx && Hx.failedInGame) return xx;
-      const cx = await hx(Ex, fx(), (0, rx.shippedPresetOf)(xx), (0, ox.z)());
-      if (!cx) return xx;
-      const Tx = !1 === (null === (Kx = xx.validation) || void 0 === Kx ? void 0 : Kx.ok) && !xx.validation.fromRecheck,
-        px = {
-          ...xx,
-          validation: Tx ? cx : {
-            ...cx,
+    async function WT(TT, wT) {
+      var NT, dT;
+      let GT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => wT.VZ((0, rT.storedShaderPackFiles)(TT), (0, xT.shaderPackTextures)());
+      if (!(0, rT.shaderPackNeedsCheck)(TT, wT) || (0, rT.isOtherApiVersion)(TT) || null !== (NT = TT.validation) && void 0 !== NT && NT.failedInGame) return TT;
+      const oT = await mT(wT, GT(), (0, yT.shippedPresetOf)(TT), (0, YT.y)());
+      if (!oT) return TT;
+      const VT = !1 === (null === (dT = TT.validation) || void 0 === dT ? void 0 : dT.ok) && !TT.validation.fromRecheck,
+        hT = {
+          ...TT,
+          validation: VT ? oT : {
+            ...oT,
             fromRecheck: !0
           }
         };
-      return await (0, vx.replaceShaderPack)(xx, px, Ex) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), px
+      return await (0, rT.replaceShaderPack)(TT, hT, wT) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), hT
     }
 
-    function Zx(xx, Ex, Hx) {
+    function BT(TT, wT, NT) {
       return {
-        headerVersion: (0, vx.pageShaderPackValidationVersion)(xx),
-        ok: 0 === Ex.length,
-        errors: Ex.slice(0, fx),
-        moreErrors: Math.max(0, Ex.length - fx),
-        offInStrict: Hx.offInStrict,
-        warnings: Hx.warnings
+        headerVersion: (0, rT.pageShaderPackValidationVersion)(TT),
+        ok: 0 === wT.length,
+        errors: wT.slice(0, GT),
+        moreErrors: Math.max(0, wT.length - GT),
+        offInStrict: NT.offInStrict,
+        warnings: NT.warnings
       }
     }
   },
-  8978: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      A: () => vx,
-      D: () => ox,
-      G: () => Bx,
-      K: () => Kx,
-      M: () => hx,
-      P: () => Tx,
-      R: () => ax,
-      T: () => px,
-      W: () => cx,
-      e: () => jx,
-      i: () => Sx,
-      j: () => Yx,
-      n: () => Px,
-      p: () => ux,
-      q: () => Zx,
-      s: () => tx,
-      u: () => fx,
-      w: () => rx,
-      z: () => Rx
+  8980: (TT, wT, NT) => {
+    NT.d(wT, {
+      A: () => fT,
+      B: () => rT,
+      C: () => YT,
+      D: () => xT,
+      E: () => dT,
+      I: () => mT,
+      J: () => VT,
+      N: () => uT,
+      R: () => hT,
+      S: () => oT,
+      d: () => FT,
+      e: () => ST,
+      h: () => RT,
+      j: () => WT,
+      m: () => MT,
+      n: () => BT,
+      q: () => kT,
+      u: () => GT,
+      w: () => yT
     });
-    const Kx = ["forest", "desert", "water", "night", "cave"];
-    const rx = {
+    const dT = ["forest", "desert", "water", "night", "cave"];
+    const yT = {
         full: {
           width: 3840,
           height: 2160
@@ -995,59 +995,59 @@ export const modules = {
           height: 360
         }
       },
-      vx = ["popular", "updated", "newest"],
-      Bx = 3,
-      ox = 32,
-      fx = 300;
+      rT = ["popular", "updated", "newest"],
+      xT = 3,
+      YT = 32,
+      GT = 300;
 
-    function cx(xx, Ex) {
-      return xx.slice(0, Ex).replace(/[\uD800-\uDBFF]$/, "")
+    function oT(TT, wT) {
+      return TT.slice(0, wT).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Tx = 64,
-      px = 512,
-      hx = 18e5;
+    const VT = 64,
+      hT = 512,
+      mT = 18e5;
 
-    function Px(xx) {
-      const Ex = xx,
-        Hx = null === Ex || void 0 === Ex ? void 0 : Ex.files;
-      return "number" === typeof(null === Ex || void 0 === Ex ? void 0 : Ex.apiVersion) && "string" === typeof Ex.name && (null === Ex.author || "string" === typeof Ex.author) && (void 0 === Ex.keepCircleShadows || "boolean" === typeof Ex.keepCircleShadows) && "object" === typeof Hx && null !== Hx && Object.values(Hx).every((xx => "string" === typeof xx))
+    function WT(TT) {
+      const wT = TT,
+        NT = null === wT || void 0 === wT ? void 0 : wT.files;
+      return "number" === typeof(null === wT || void 0 === wT ? void 0 : wT.apiVersion) && "string" === typeof wT.name && (null === wT.author || "string" === typeof wT.author) && (void 0 === wT.keepCircleShadows || "boolean" === typeof wT.keepCircleShadows) && "object" === typeof NT && null !== NT && Object.values(NT).every((TT => "string" === typeof TT))
     }
 
-    function Zx(xx, Ex) {
+    function BT(TT, wT) {
       return {
-        apiVersion: Ex.apiVersion,
-        name: xx.name,
-        author: xx.ownerName,
-        description: xx.description || null,
-        keepCircleShadows: !0 === Ex.keepCircleShadows
+        apiVersion: wT.apiVersion,
+        name: TT.name,
+        author: TT.ownerName,
+        description: TT.description || null,
+        keepCircleShadows: !0 === wT.keepCircleShadows
       }
     }
-    const jx = "Bloxdhub",
-      Yx = "https://bloxdhub.com/shaders";
+    const FT = "Bloxdhub",
+      RT = "https://bloxdhub.com/shaders";
 
-    function Sx(xx) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(xx)}`
+    function ST(TT) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(TT)}`
     }
-    const dx = "Screenshot generation failed.",
-      Gx = "Its screenshots couldn't be generated:";
+    const AT = "Screenshot generation failed.",
+      DT = "Its screenshots couldn't be generated:";
 
-    function ux(xx) {
-      var Ex;
-      return xx === dx || null !== (Ex = null === xx || void 0 === xx ? void 0 : xx.startsWith(Gx)) && void 0 !== Ex && Ex
-    }
-
-    function ax(xx, Ex) {
-      return `shaderPacks/${xx}/${Ex}.json`
+    function MT(TT) {
+      var wT;
+      return TT === AT || null !== (wT = null === TT || void 0 === TT ? void 0 : TT.startsWith(DT)) && void 0 !== wT && wT
     }
 
-    function Rx(xx, Ex, Hx, Kx) {
-      return null === Ex.renderId ? tx(xx, Ex.baselineVersion, Hx, Kx) : `${xx}/${function(xx,Ex,Hx,Kx){return`shaderPacks/${xx}/${Ex}/${Hx}-${Kx}.webp`}(Ex.packId,Ex.renderId,Hx,Kx)}`
+    function uT(TT, wT) {
+      return `shaderPacks/${TT}/${wT}.json`
     }
 
-    function tx(xx, Ex, Hx, Kx) {
-      return `${xx}/${function(xx,Ex,Hx){return`shaderPacks/baseline/${xx}/${Ex}-${Hx}.webp`}(Ex,Hx,Kx)}`
+    function fT(TT, wT, NT, dT) {
+      return null === wT.renderId ? kT(TT, wT.baselineVersion, NT, dT) : `${TT}/${function(TT,wT,NT,dT){return`shaderPacks/${TT}/${wT}/${NT}-${dT}.webp`}(wT.packId,wT.renderId,NT,dT)}`
+    }
+
+    function kT(TT, wT, NT, dT) {
+      return `${TT}/${function(TT,wT,NT){return`shaderPacks/baseline/${TT}/${wT}-${NT}.webp`}(wT,NT,dT)}`
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

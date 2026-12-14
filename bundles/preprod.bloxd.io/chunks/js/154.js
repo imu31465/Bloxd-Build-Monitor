@@ -1,97 +1,97 @@
 export const id = 154;
-export const ids = [154];
+export const ids = [154, 249];
 export const modules = {
-  40725: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Yx,
-      c: () => Ax
+  40503: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => RT,
+      e: () => XT
     });
-    Hx(37426);
-    var Kx = Hx(76),
-      rx = Hx(1766),
-      vx = Hx(2437),
-      Bx = Hx(2487),
-      ox = Hx(25),
-      fx = Hx(4028),
-      cx = Hx(40732),
-      Tx = Hx(40739),
-      px = Hx(37408),
-      hx = Hx(37417),
-      Px = Hx(37437),
-      Zx = Hx(37430);
-    var jx = Hx(1482);
-    const Yx = (0, Kx.memo)((function() {
-      var xx;
+    NT(37305);
+    var dT = NT(78),
+      yT = NT(1826),
+      rT = NT(2496),
+      xT = NT(2541),
+      YT = NT(26),
+      GT = NT(4081),
+      oT = NT(40507),
+      VT = NT(40515),
+      hT = NT(37289),
+      mT = NT(37299),
+      WT = NT(37321),
+      BT = NT(37312);
+    var FT = NT(1513);
+    const RT = (0, dT.memo)((function() {
+      var TT;
       const {
-        isTouchScreen: Ex,
-        clientEscMenuOptions: Hx,
-        scriptedCameraFacing: vx,
-        crosshairShownOverride: Yx,
-        crosshairGameView: dx
-      } = (0, ox.j)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), Gx = (0, fx.l)("gunshotOrigin"), ux = (0, Kx.useRef)(null), ax = (0, Kx.useRef)(!1), [Rx, tx] = (0, Kx.useState)(Sx);
-      (0, rx.g)("cameraZoomSet", tx), (0, Kx.useEffect)((() => {
-        tx(Sx())
+        isTouchScreen: wT,
+        clientEscMenuOptions: NT,
+        scriptedCameraFacing: rT,
+        crosshairShownOverride: RT,
+        crosshairGameView: AT
+      } = (0, YT.i)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), DT = (0, GT.l)("gunshotOrigin"), MT = (0, dT.useRef)(null), uT = (0, dT.useRef)(!1), [fT, kT] = (0, dT.useState)(ST);
+      (0, yT.i)("cameraZoomSet", kT), (0, dT.useEffect)((() => {
+        kT(ST())
       }), []);
-      const bx = (0, Bx.m)("heldItemAim"),
-        Qx = (0, Px.k)(),
-        nx = (0, fx.l)("_spectatorHud"),
-        Dx = null !== (xx = null === nx || void 0 === nx ? void 0 : nx.watchingId) && void 0 !== xx ? xx : null,
-        Fx = !0 === (null === nx || void 0 === nx ? void 0 : nx.close),
-        Xx = null === nx || void 0 === nx ? void 0 : nx.viewedCrosshair,
-        qx = null === nx || void 0 === nx ? void 0 : nx.holdsGun,
-        gx = (0, Kx.useMemo)((() => function(xx, Ex) {
-          if (null === xx || void 0 === xx || null === xx.watchingId || !xx.close) return null;
-          const Hx = void 0 === xx.viewedCrosshair ? null : (0, Zx.c)(xx.viewedCrosshair);
+      const UT = (0, xT.m)("heldItemAim"),
+        lT = (0, WT.n)(),
+        bT = (0, GT.l)("_spectatorHud"),
+        eT = null !== (TT = null === bT || void 0 === bT ? void 0 : bT.watchingId) && void 0 !== TT ? TT : null,
+        LT = !0 === (null === bT || void 0 === bT ? void 0 : bT.close),
+        ET = null === bT || void 0 === bT ? void 0 : bT.viewedCrosshair,
+        iT = null === bT || void 0 === bT ? void 0 : bT.holdsGun,
+        cT = (0, dT.useMemo)((() => function(TT, wT) {
+          if (null === TT || void 0 === TT || null === TT.watchingId || !TT.close) return null;
+          const NT = void 0 === TT.viewedCrosshair ? null : (0, BT.e)(TT.viewedCrosshair);
           return {
-            settings: null !== Hx && void 0 !== Hx ? Hx : Ex,
-            gun: !0 === xx.holdsGun
+            settings: null !== NT && void 0 !== NT ? NT : wT,
+            gun: !0 === TT.holdsGun
           }
         }({
-          watchingId: Dx,
-          close: Fx,
-          viewedCrosshair: Xx,
-          holdsGun: qx
-        }, Qx)), [Dx, Fx, Xx, qx, Qx]),
-        Vx = null === gx ? bx.gun : gx.gun,
-        Ix = null === gx ? Qx : gx.settings,
-        lx = (0, Kx.useRef)(Ix);
-      lx.current = Ix;
-      const yx = (0, Kx.useRef)(!0);
-      yx.current = null === gx;
-      const [Ux, kx] = (0, Kx.useState)(!1);
-      (0, Kx.useEffect)((() => (0, Tx.f)("crosshairAccuracy", Ax)), []), (0, rx.g)("mouseState", (xx => {
+          watchingId: eT,
+          close: LT,
+          viewedCrosshair: ET,
+          holdsGun: iT
+        }, lT)), [eT, LT, ET, iT, lT]),
+        KT = null === cT ? UT.gun : cT.gun,
+        jT = null === cT ? lT : cT.settings,
+        PT = (0, dT.useRef)(jT);
+      PT.current = jT;
+      const qT = (0, dT.useRef)(!0);
+      qT.current = null === cT;
+      const [zT, sT] = (0, dT.useState)(!1);
+      (0, dT.useEffect)((() => (0, VT.f)("crosshairAccuracy", XT)), []), (0, yT.i)("mouseState", (TT => {
         let {
-          isDown: Ex
-        } = xx;
-        const Hx = Ex && yx.current;
-        ax.current = Hx, ux.current && (ux.current.style.transform = (0, hx.f)(Hx, lx.current.growOnClick)), "shapes" === lx.current.style && kx(Hx)
+          isDown: wT
+        } = TT;
+        const NT = wT && qT.current;
+        uT.current = NT, MT.current && (MT.current.style.transform = (0, mT.i)(NT, PT.current.growOnClick)), "shapes" === PT.current.style && sT(NT)
       }));
-      const Mx = (0, px.c)(Ex, Hx.touchActionButtons),
-        Jx = (0, cx.b)(dx, Yx);
-      if (null !== gx) {
-        if (!1 === Jx) return null
+      const aT = (0, hT.i)(wT, NT.touchActionButtons),
+        pT = (0, oT.c)(AT, RT);
+      if (null !== cT) {
+        if (!1 === pT) return null
       } else {
-        if (!(null !== Jx && void 0 !== Jx ? Jx : (0, cx.g)(bx, Rx > 1, Mx, Gx))) return null;
-        if ("movement" === vx || "cursor" === vx) return null
+        if (!(null !== pT && void 0 !== pT ? pT : (0, oT.i)(UT, fT > 1, aT, DT))) return null;
+        if ("movement" === rT || "cursor" === rT) return null
       }
-      return (0, jx.jsxs)(jx.Fragment, {
-        children: [Vx && (0, jx.jsx)(wx, {
-          custom: Ix.forGuns && "shapes" === Ix.style ? Ix : null,
-          touch: Ex,
-          watched: null !== gx
-        }), !Vx && (0, jx.jsx)(hx.d, {
-          settings: Ix,
-          touch: Ex,
-          pressRef: ux,
-          pressed: "shapes" === Ix.style ? Ux : ax.current
+      return (0, FT.jsxs)(FT.Fragment, {
+        children: [KT && (0, FT.jsx)(gT, {
+          custom: jT.forGuns && "shapes" === jT.style ? jT : null,
+          touch: wT,
+          watched: null !== cT
+        }), !KT && (0, FT.jsx)(mT.e, {
+          settings: jT,
+          touch: wT,
+          pressRef: MT,
+          pressed: "shapes" === jT.style ? zT : uT.current
         })]
       })
     }));
 
-    function Sx() {
-      return vx.gameBridge.lookup("cameraZoom", null)
+    function ST() {
+      return rT.gameBridge.lookup("cameraZoom", null)
     }
-    const dx = [{
+    const AT = [{
         current: null
       }, {
         current: null
@@ -100,349 +100,349 @@ export const modules = {
       }, {
         current: null
       }],
-      Gx = {
+      DT = {
         current: null
       },
-      ux = {
+      MT = {
         current: null
       };
-    let ax = 0,
-      Rx = 0,
-      tx = !1;
+    let uT = 0,
+      fT = 0,
+      kT = !1;
 
-    function Ax(xx) {
-      Rx = xx, dx[0].current || Gx.current || ux.current ? nx(bx()) : ax = xx
+    function XT(TT) {
+      fT = TT, AT[0].current || DT.current || MT.current ? bT(UT()) : uT = TT
     }
 
-    function bx() {
-      return tx ? 0 : Rx
+    function UT() {
+      return kT ? 0 : fT
     }
 
-    function Qx(xx) {
-      return ((0, cx.f)(xx) - (0, cx.f)(0)) * window.innerHeight / 100
+    function lT(TT) {
+      return ((0, oT.g)(TT) - (0, oT.g)(0)) * window.innerHeight / 100
     }
 
-    function nx(xx) {
-      var Ex;
-      if (null === (Ex = ux.current) || void 0 === Ex || Ex.call(ux, Qx(xx)), dx[0].current) {
-        const Ex = `${(0,cx.f)(xx)}vh`;
-        dx[0].current.style.transform = `translateX(calc(0px - ${Ex}))`, dx[1].current.style.transform = `translateX(calc(0px + ${Ex}))`, dx[2].current.style.transform = `translateY(calc(0px - ${Ex}))`, dx[3].current.style.transform = `translateY(calc(0px + ${Ex}))`
+    function bT(TT) {
+      var wT;
+      if (null === (wT = MT.current) || void 0 === wT || wT.call(MT, lT(TT)), AT[0].current) {
+        const wT = `${(0,oT.g)(TT)}vh`;
+        AT[0].current.style.transform = `translateX(calc(0px - ${wT}))`, AT[1].current.style.transform = `translateX(calc(0px + ${wT}))`, AT[2].current.style.transform = `translateY(calc(0px - ${wT}))`, AT[3].current.style.transform = `translateY(calc(0px + ${wT}))`
       }
-      Gx.current && (Gx.current.style.filter = `blur(${Math.round(xx/10)}px)`)
+      DT.current && (DT.current.style.filter = `blur(${Math.round(TT/10)}px)`)
     }
 
-    function wx(xx) {
+    function gT(TT) {
       let {
-        custom: Ex,
-        touch: Hx,
-        watched: vx
-      } = xx;
-      const Bx = (0, rx.j)("aimingOverlay", "none"),
-        ox = "1.2vh",
-        fx = "0.3vh";
-      (0, Kx.useEffect)((() => {
-        ax && !tx && nx(ax)
+        custom: wT,
+        touch: NT,
+        watched: rT
+      } = TT;
+      const xT = (0, yT.j)("aimingOverlay", "none"),
+        YT = "1.2vh",
+        GT = "0.3vh";
+      (0, dT.useEffect)((() => {
+        uT && !kT && bT(uT)
       }), []);
-      const cx = (0, Kx.useRef)(null !== Ex),
-        Tx = (0, Kx.useRef)(!1);
-      return (0, Kx.useLayoutEffect)((() => {
-        var xx;
-        (tx = vx, Ex) ? null === (xx = ux.current) || void 0 === xx || xx.call(ux, Qx(bx())): (cx.current || vx || Tx.current) && nx(bx());
-        cx.current = null !== Ex, Tx.current = vx
-      }), [Ex, vx]), (0, Kx.useLayoutEffect)((() => () => {
-        tx = !1
-      }), []), (0, jx.jsxs)(jx.Fragment, {
-        children: ["sniper" === Bx && (0, jx.jsxs)("div", {
-          ref: Gx,
+      const oT = (0, dT.useRef)(null !== wT),
+        VT = (0, dT.useRef)(!1);
+      return (0, dT.useLayoutEffect)((() => {
+        var TT;
+        (kT = rT, wT) ? null === (TT = MT.current) || void 0 === TT || TT.call(MT, lT(UT())): (oT.current || rT || VT.current) && bT(UT());
+        oT.current = null !== wT, VT.current = rT
+      }), [wT, rT]), (0, dT.useLayoutEffect)((() => () => {
+        kT = !1
+      }), []), (0, FT.jsxs)(FT.Fragment, {
+        children: ["sniper" === xT && (0, FT.jsxs)("div", {
+          ref: DT,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, jx.jsx)("div", {
+          children: [(0, FT.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, jx.jsx)("div", {
+          }), (0, FT.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, jx.jsx)("div", {
+          }), (0, FT.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, jx.jsx)("div", {
+          }), (0, FT.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, jx.jsxs)("div", {
+        }), (0, FT.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === Bx ? 0 : 1
+            opacity: "sniper" === xT ? 0 : 1
           },
-          children: [Ex && (0, jx.jsx)(hx.d, {
-            settings: Ex,
-            touch: Hx,
-            spreadRef: ux
-          }), !Ex && (0, jx.jsxs)(jx.Fragment, {
-            children: [(0, jx.jsx)("div", {
+          children: [wT && (0, FT.jsx)(mT.e, {
+            settings: wT,
+            touch: NT,
+            spreadRef: MT
+          }), !wT && (0, FT.jsxs)(FT.Fragment, {
+            children: [(0, FT.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: ox,
-                height: fx,
+                width: YT,
+                height: GT,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: dx[0]
-            }), (0, jx.jsx)("div", {
+              ref: AT[0]
+            }), (0, FT.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: ox,
-                height: fx,
+                width: YT,
+                height: GT,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: dx[1]
-            }), (0, jx.jsx)("div", {
+              ref: AT[1]
+            }), (0, FT.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: fx,
-                height: ox,
+                width: GT,
+                height: YT,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: dx[2]
-            }), (0, jx.jsx)("div", {
+              ref: AT[2]
+            }), (0, FT.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: fx,
-                height: ox,
+                width: GT,
+                height: YT,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: dx[3]
+              ref: AT[3]
             })]
           })]
         })]
       })
     }
   },
-  37417: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => jx,
-      f: () => Zx
+  37299: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => FT,
+      i: () => BT
     });
-    Hx(37426);
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(76),
-      Bx = Hx(37414);
+    NT(37305);
+    var dT = NT(1318),
+      yT = NT.n(dT),
+      rT = NT(78),
+      xT = NT(37291);
 
-    function ox(xx, Ex) {
-      return Math.max(1, Math.round(xx * Ex))
+    function YT(TT, wT) {
+      return Math.max(1, Math.round(TT * wT))
     }
 
-    function fx(xx, Ex) {
-      const Hx = Ex * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Kx = function(xx, Ex) {
-          if (xx.lines) return ox(xx.lineThickness, Ex) % 2;
-          if (xx.dot) return ox(xx.dotSize, Ex) % 2;
-          return cx(xx, Ex) % 2
-        }(xx, Ex),
-        rx = Tx(xx.lineThickness * Hx, Kx),
-        vx = ox(xx.lineLength, Hx),
-        Bx = Math.round(xx.gap * Hx),
-        fx = xx.outline > 0 ? ox(xx.outline, Hx) : 0,
-        hx = [];
-      if (xx.lines && (hx.push({
-          x: rx + Bx,
+    function GT(TT, wT) {
+      const NT = wT * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        dT = function(TT, wT) {
+          if (TT.lines) return YT(TT.lineThickness, wT) % 2;
+          if (TT.dot) return YT(TT.dotSize, wT) % 2;
+          return oT(TT, wT) % 2
+        }(TT, wT),
+        yT = VT(TT.lineThickness * NT, dT),
+        rT = YT(TT.lineLength, NT),
+        xT = Math.round(TT.gap * NT),
+        GT = TT.outline > 0 ? YT(TT.outline, NT) : 0,
+        mT = [];
+      if (TT.lines && (mT.push({
+          x: yT + xT,
           y: 0,
-          w: vx,
-          h: rx,
+          w: rT,
+          h: yT,
           arm: "right"
-        }), hx.push({
-          x: -Bx - vx,
+        }), mT.push({
+          x: -xT - rT,
           y: 0,
-          w: vx,
-          h: rx,
+          w: rT,
+          h: yT,
           arm: "left"
-        }), hx.push({
+        }), mT.push({
           x: 0,
-          y: rx + Bx,
-          w: rx,
-          h: vx,
+          y: yT + xT,
+          w: yT,
+          h: rT,
           arm: "down"
-        }), xx.tStyle || hx.push({
+        }), TT.tStyle || mT.push({
           x: 0,
-          y: -Bx - vx,
-          w: rx,
-          h: vx,
+          y: -xT - rT,
+          w: yT,
+          h: rT,
           arm: "up"
-        }), 0 === Bx && hx.push({
+        }), 0 === xT && mT.push({
           x: 0,
           y: 0,
-          w: rx,
-          h: rx
-        })), xx.dot) {
-        const Ex = Tx(xx.dotSize * Hx, Kx),
-          vx = xx.lines && 0 === Bx && xx.dotSize > xx.lineThickness ? Math.max(Ex, rx + 2) : Ex,
-          ox = (rx - vx) / 2;
-        hx.push({
-          x: ox,
-          y: ox,
-          w: vx,
-          h: vx
+          w: yT,
+          h: yT
+        })), TT.dot) {
+        const wT = VT(TT.dotSize * NT, dT),
+          rT = TT.lines && 0 === xT && TT.dotSize > TT.lineThickness ? Math.max(wT, yT + 2) : wT,
+          YT = (yT - rT) / 2;
+        mT.push({
+          x: YT,
+          y: YT,
+          w: rT,
+          h: rT
         })
       }
-      const Px = hx.map((xx => ({
-        ...xx,
-        x: xx.x - fx,
-        y: xx.y - fx,
-        w: xx.w + 2 * fx,
-        h: xx.h + 2 * fx
+      const WT = mT.map((TT => ({
+        ...TT,
+        x: TT.x - GT,
+        y: TT.y - GT,
+        w: TT.w + 2 * GT,
+        h: TT.h + 2 * GT
       })));
-      let Zx = null,
-        jx = null;
-      if (xx.circle) {
-        const Ex = ox(xx.circleThickness, Hx),
-          vx = function(xx, Ex) {
-            return xx + (xx % 2 === Ex ? 0 : 1)
-          }(cx(xx, Hx), Kx),
-          Bx = (rx - vx) / 2;
-        Zx = px(Bx, vx, Ex), fx > 0 && (jx = px(Bx - fx, vx + 2 * fx, Ex + 2 * fx))
+      let BT = null,
+        FT = null;
+      if (TT.circle) {
+        const wT = YT(TT.circleThickness, NT),
+          rT = function(TT, wT) {
+            return TT + (TT % 2 === wT ? 0 : 1)
+          }(oT(TT, NT), dT),
+          xT = (yT - rT) / 2;
+        BT = hT(xT, rT, wT), GT > 0 && (FT = hT(xT - GT, rT + 2 * GT, wT + 2 * GT))
       }
       return {
-        cell: rx,
-        fills: hx,
-        outlines: fx > 0 ? Px : [],
-        ring: Zx,
-        ringOutline: jx
+        cell: yT,
+        fills: mT,
+        outlines: GT > 0 ? WT : [],
+        ring: BT,
+        ringOutline: FT
       }
     }
 
-    function cx(xx, Ex) {
-      return Math.round(xx.circleRadius * Ex * 2 + ox(xx.circleThickness, Ex))
+    function oT(TT, wT) {
+      return Math.round(TT.circleRadius * wT * 2 + YT(TT.circleThickness, wT))
     }
 
-    function Tx(xx, Ex) {
-      return Math.max(2 - Ex, 2 * Math.round((xx - Ex) / 2) + Ex)
+    function VT(TT, wT) {
+      return Math.max(2 - wT, 2 * Math.round((TT - wT) / 2) + wT)
     }
 
-    function px(xx, Ex, Hx) {
-      const Kx = 2 * Hx >= Ex - 1;
+    function hT(TT, wT, NT) {
+      const dT = 2 * NT >= wT - 1;
       return {
-        x: xx,
-        y: xx,
-        size: Ex,
-        border: Math.min(Hx, Math.floor(Ex / 2)),
-        filled: Kx
+        x: TT,
+        y: TT,
+        size: wT,
+        border: Math.min(NT, Math.floor(wT / 2)),
+        filled: dT
       }
     }
-    var hx = Hx(1482);
-    const Px = 1.4;
+    var mT = NT(1513);
+    const WT = 1.4;
 
-    function Zx(xx, Ex) {
-      return xx && Ex ? `scale(${Px})` : "scale(1)"
+    function BT(TT, wT) {
+      return TT && wT ? `scale(${WT})` : "scale(1)"
     }
 
-    function jx(xx) {
-      return "classic" === xx.settings.style ? (0, hx.jsx)(dx, {
-        ...xx
-      }) : (0, hx.jsx)(bx, {
-        ...xx
+    function FT(TT) {
+      return "classic" === TT.settings.style ? (0, mT.jsx)(AT, {
+        ...TT
+      }) : (0, mT.jsx)(UT, {
+        ...TT
       })
     }
-    const Yx = .125;
+    const RT = .125;
 
-    function Sx(xx, Ex) {
-      const Hx = {};
-      if (xx.color !== Bx.f.color && (Hx.color = (0, Bx.k)(xx.color)), xx.opacity !== Bx.f.opacity && (Hx.opacity = xx.opacity / 100), xx.outline !== Bx.f.outline || xx.outlineColor !== Bx.f.outlineColor) {
-        const Ex = xx.outline,
-          Kx = (0, Bx.k)(xx.outlineColor);
-        Hx.textShadow = Ex > 0 ? `-${Ex}px 0 ${Kx}, 0 ${Ex}px ${Kx}, ${Ex}px 0 ${Kx}, 0 -${Ex}px ${Kx}` : "none"
+    function ST(TT, wT) {
+      const NT = {};
+      if (TT.color !== xT.f.color && (NT.color = (0, xT.h)(TT.color)), TT.opacity !== xT.f.opacity && (NT.opacity = TT.opacity / 100), TT.outline !== xT.f.outline || TT.outlineColor !== xT.f.outlineColor) {
+        const wT = TT.outline,
+          dT = (0, xT.h)(TT.outlineColor);
+        NT.textShadow = wT > 0 ? `-${wT}px 0 ${dT}, 0 ${wT}px ${dT}, ${wT}px 0 ${dT}, 0 -${wT}px ${dT}` : "none"
       }
-      if (xx.size !== Bx.f.size) {
-        const Kx = xx.size / 100;
-        Hx.fontSize = Ex ? `calc(max(1.3rem, 18px) * ${Kx})` : `calc(1.3rem * ${Kx})`, Hx.marginTop = `-${Yx}em`, Hx.transformOrigin = `50% calc(50% + ${Yx}em)`
+      if (TT.size !== xT.f.size) {
+        const dT = TT.size / 100;
+        NT.fontSize = wT ? `calc(max(1.3rem, 18px) * ${dT})` : `calc(1.3rem * ${dT})`, NT.marginTop = `-${RT}em`, NT.transformOrigin = `50% calc(50% + ${RT}em)`
       }
-      return Hx
+      return NT
     }
 
-    function dx(xx) {
+    function AT(TT) {
       let {
-        settings: Ex,
-        touch: Hx,
-        inPreview: Kx,
-        inEditor: vx,
-        pressed: Bx = !1,
-        pressRef: ox
-      } = xx;
-      return (0, hx.jsx)("div", {
-        className: rx()("Crosshair", {
-          Touch: Hx,
-          CrosshairInPreview: Kx,
-          CrosshairInEditor: vx || Kx
+        settings: wT,
+        touch: NT,
+        inPreview: dT,
+        inEditor: rT,
+        pressed: xT = !1,
+        pressRef: YT
+      } = TT;
+      return (0, mT.jsx)("div", {
+        className: yT()("Crosshair", {
+          Touch: NT,
+          CrosshairInPreview: dT,
+          CrosshairInEditor: rT || dT
         }),
-        ref: ox,
+        ref: YT,
         style: {
-          transform: Zx(Bx, Ex.growOnClick),
-          ...Sx(Ex, Hx)
+          transform: BT(xT, wT.growOnClick),
+          ...ST(wT, NT)
         },
         children: "+"
       })
     }
 
-    function Gx(xx, Ex) {
-      return xx / Ex + "px"
+    function DT(TT, wT) {
+      return TT / wT + "px"
     }
 
-    function ux(xx, Ex, Hx, Kx) {
+    function MT(TT, wT, NT, dT) {
       return {
-        ...tx(xx, Ex, Hx),
-        width: Gx(xx.w, Hx),
-        height: Gx(xx.h, Hx),
-        background: Kx
+        ...kT(TT, wT, NT),
+        width: DT(TT.w, NT),
+        height: DT(TT.h, NT),
+        background: dT
       }
     }
 
-    function ax(xx, Ex, Hx) {
+    function uT(TT, wT, NT) {
       return {
-        left: Gx(xx.x, Ex),
-        top: Gx(xx.y, Ex),
-        width: Gx(xx.size, Ex),
-        height: Gx(xx.size, Ex),
-        borderWidth: Gx(xx.border, Ex),
-        borderColor: Hx,
-        background: xx.filled ? Hx : void 0
+        left: DT(TT.x, wT),
+        top: DT(TT.y, wT),
+        width: DT(TT.size, wT),
+        height: DT(TT.size, wT),
+        borderWidth: DT(TT.border, wT),
+        borderColor: NT,
+        background: TT.filled ? NT : void 0
       }
     }
-    const Rx = {
+    const fT = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function tx(xx, Ex, Hx) {
-      const [Kx, rx] = xx.arm ? Rx[xx.arm] : [0, 0], vx = Math.round(Ex * Hx);
+    function kT(TT, wT, NT) {
+      const [dT, yT] = TT.arm ? fT[TT.arm] : [0, 0], rT = Math.round(wT * NT);
       return {
-        left: Gx(xx.x + Kx * vx, Hx),
-        top: Gx(xx.y + rx * vx, Hx)
+        left: DT(TT.x + dT * rT, NT),
+        top: DT(TT.y + yT * rT, NT)
       }
     }
 
-    function Ax(xx) {
-      return xx.arm ? {
-        "data-arm": xx.arm,
-        "data-x": xx.x,
-        "data-y": xx.y
+    function XT(TT) {
+      return TT.arm ? {
+        "data-arm": TT.arm,
+        "data-x": TT.x,
+        "data-y": TT.y
       } : {}
     }
 
-    function bx(xx) {
+    function UT(TT) {
       let {
-        settings: Ex,
-        inPreview: Hx,
-        inEditor: Kx,
-        pressed: ox = !1,
-        spread: cx,
-        spreadRef: Tx
-      } = xx;
-      const px = (0, vx.useRef)(null),
+        settings: wT,
+        inPreview: NT,
+        inEditor: dT,
+        pressed: YT = !1,
+        spread: oT,
+        spreadRef: VT
+      } = TT;
+      const hT = (0, rT.useRef)(null),
         {
-          box: Zx,
-          dpr: jx
-        } = function(xx) {
-          const [Ex, Hx] = (0, vx.useState)({
+          box: BT,
+          dpr: FT
+        } = function(TT) {
+          const [wT, NT] = (0, rT.useState)({
             box: {
               left: 0,
               top: 0,
@@ -451,200 +451,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, vx.useLayoutEffect)((() => {
-            const Ex = xx.current;
-            if (!Ex) return;
-            const Kx = () => {
-              const xx = Ex.getBoundingClientRect(),
-                Kx = window.devicePixelRatio || 1;
-              Hx((Ex => Ex.dpr === Kx && Ex.box.left === xx.left && Ex.box.top === xx.top && Ex.box.width === xx.width && Ex.box.height === xx.height ? Ex : {
+          return (0, rT.useLayoutEffect)((() => {
+            const wT = TT.current;
+            if (!wT) return;
+            const dT = () => {
+              const TT = wT.getBoundingClientRect(),
+                dT = window.devicePixelRatio || 1;
+              NT((wT => wT.dpr === dT && wT.box.left === TT.left && wT.box.top === TT.top && wT.box.width === TT.width && wT.box.height === TT.height ? wT : {
                 box: {
-                  left: xx.left,
-                  top: xx.top,
-                  width: xx.width,
-                  height: xx.height
+                  left: TT.left,
+                  top: TT.top,
+                  width: TT.width,
+                  height: TT.height
                 },
-                dpr: Kx
+                dpr: dT
               }))
             };
-            Kx();
-            const rx = new ResizeObserver(Kx);
-            return rx.observe(Ex), window.addEventListener("resize", Kx), window.addEventListener("scroll", Kx, !0), () => {
-              rx.disconnect(), window.removeEventListener("resize", Kx), window.removeEventListener("scroll", Kx, !0)
+            dT();
+            const yT = new ResizeObserver(dT);
+            return yT.observe(wT), window.addEventListener("resize", dT), window.addEventListener("scroll", dT, !0), () => {
+              yT.disconnect(), window.removeEventListener("resize", dT), window.removeEventListener("scroll", dT, !0)
             }
-          }), [xx]), Ex
-        }(px),
-        Yx = (0, vx.useRef)(jx);
-      Yx.current = jx;
-      const Sx = fx(Ex, jx, ox && Ex.growOnClick ? Px : 1),
-        dx = function(xx, Ex, Hx) {
-          const Kx = Math.round((xx.left + xx.width / 2) * Hx - Ex / 2),
-            rx = Math.round((xx.top + xx.height / 2) * Hx - Ex / 2);
+          }), [TT]), wT
+        }(hT),
+        RT = (0, rT.useRef)(FT);
+      RT.current = FT;
+      const ST = GT(wT, FT, YT && wT.growOnClick ? WT : 1),
+        AT = function(TT, wT, NT) {
+          const dT = Math.round((TT.left + TT.width / 2) * NT - wT / 2),
+            yT = Math.round((TT.top + TT.height / 2) * NT - wT / 2);
           return {
-            x: Kx / Hx - xx.left,
-            y: rx / Hx - xx.top
+            x: dT / NT - TT.left,
+            y: yT / NT - TT.top
           }
-        }(Zx, Sx.cell, jx),
-        Gx = (0, Bx.k)(Ex.color),
-        Rx = (0, Bx.k)(Ex.outlineColor),
-        bx = (0, vx.useRef)(0);
-      (0, vx.useLayoutEffect)((() => {
-        if (Tx) return Tx.current = xx => {
-          var Ex;
-          bx.current = xx, null === (Ex = px.current) || void 0 === Ex || Ex.querySelectorAll("[data-arm]").forEach((Ex => {
-            Object.assign(Ex.style, tx(function(xx) {
+        }(BT, ST.cell, FT),
+        DT = (0, xT.h)(wT.color),
+        fT = (0, xT.h)(wT.outlineColor),
+        UT = (0, rT.useRef)(0);
+      (0, rT.useLayoutEffect)((() => {
+        if (VT) return VT.current = TT => {
+          var wT;
+          UT.current = TT, null === (wT = hT.current) || void 0 === wT || wT.querySelectorAll("[data-arm]").forEach((wT => {
+            Object.assign(wT.style, kT(function(TT) {
               return {
-                x: Number(xx.dataset.x),
-                y: Number(xx.dataset.y),
-                arm: xx.dataset.arm
+                x: Number(TT.dataset.x),
+                y: Number(TT.dataset.y),
+                arm: TT.dataset.arm
               }
-            }(Ex), xx, Yx.current))
+            }(wT), TT, RT.current))
           }))
         }, () => {
-          Tx.current = null
+          VT.current = null
         }
-      }), [Tx]);
-      const Qx = null !== cx && void 0 !== cx ? cx : bx.current;
-      return (0, hx.jsx)("div", {
-        ref: px,
-        className: rx()("CrosshairShapes", {
-          CrosshairInPreview: Hx,
-          CrosshairInEditor: Kx || Hx,
-          CrosshairSpreads: void 0 !== Tx
+      }), [VT]);
+      const lT = null !== oT && void 0 !== oT ? oT : UT.current;
+      return (0, mT.jsx)("div", {
+        ref: hT,
+        className: yT()("CrosshairShapes", {
+          CrosshairInPreview: NT,
+          CrosshairInEditor: dT || NT,
+          CrosshairSpreads: void 0 !== VT
         }),
-        children: (0, hx.jsx)("div", {
+        children: (0, mT.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: dx.x,
-            top: dx.y,
-            opacity: Ex.opacity / 100
+            left: AT.x,
+            top: AT.y,
+            opacity: wT.opacity / 100
           },
-          children: (0, hx.jsxs)("div", {
+          children: (0, mT.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Sx.ringOutline && (0, hx.jsx)("div", {
+            children: [ST.ringOutline && (0, mT.jsx)("div", {
               className: "CrosshairRing",
-              style: ax(Sx.ringOutline, jx, Rx)
-            }), Sx.outlines.map(((xx, Ex) => (0, hx.jsx)("div", {
+              style: uT(ST.ringOutline, FT, fT)
+            }), ST.outlines.map(((TT, wT) => (0, mT.jsx)("div", {
               className: "CrosshairPart",
-              ...Ax(xx),
-              style: ux(xx, Qx, jx, Rx)
-            }, `o${Ex}`))), Sx.ring && (0, hx.jsx)("div", {
+              ...XT(TT),
+              style: MT(TT, lT, FT, fT)
+            }, `o${wT}`))), ST.ring && (0, mT.jsx)("div", {
               className: "CrosshairRing",
-              style: ax(Sx.ring, jx, Gx)
-            }), Sx.fills.map(((xx, Ex) => (0, hx.jsx)("div", {
+              style: uT(ST.ring, FT, DT)
+            }), ST.fills.map(((TT, wT) => (0, mT.jsx)("div", {
               className: "CrosshairPart",
-              ...Ax(xx),
-              style: ux(xx, Qx, jx, Gx)
-            }, `f${Ex}`)))]
+              ...XT(TT),
+              style: MT(TT, lT, FT, DT)
+            }, `f${wT}`)))]
           })
         })
       })
     }
   },
-  37430: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Tx,
-      c: () => Yx,
-      f: () => jx
+  37312: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => VT,
+      e: () => RT,
+      h: () => FT
     });
-    var Kx = Hx(37414);
-    const rx = "XH1-",
-      vx = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Bx = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      ox = ["color", "outlineColor"],
-      fx = 1 + 3 * ox.length + Bx.length + 1,
-      cx = Math.ceil(8 * fx / Math.log2(62)),
-      Tx = rx.length + cx;
+    var dT = NT(37291);
+    const yT = "XH1-",
+      rT = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      xT = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      YT = ["color", "outlineColor"],
+      GT = 1 + 3 * YT.length + xT.length + 1,
+      oT = Math.ceil(8 * GT / Math.log2(62)),
+      VT = yT.length + oT;
 
-    function px(xx) {
-      let Ex = 90;
-      for (const Hx of xx) Ex = 31 * Ex + Hx & 255;
-      return Ex
+    function hT(TT) {
+      let wT = 90;
+      for (const NT of TT) wT = 31 * wT + NT & 255;
+      return wT
     }
-    const hx = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Px = BigInt(hx.length);
+    const mT = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      WT = BigInt(mT.length);
 
-    function Zx(xx, Ex) {
-      let Hx = 0n;
-      for (const rx of xx) {
-        const xx = hx.indexOf(rx);
-        if (xx < 0) return null;
-        Hx = Hx * Px + BigInt(xx)
+    function BT(TT, wT) {
+      let NT = 0n;
+      for (const yT of TT) {
+        const TT = mT.indexOf(yT);
+        if (TT < 0) return null;
+        NT = NT * WT + BigInt(TT)
       }
-      if (Hx >> BigInt(8 * Ex) !== 0n) return null;
-      const Kx = [];
-      for (let rx = 0; rx < Ex; rx++) Kx.unshift(Number(0xffn & Hx)), Hx >>= 8n;
-      return Kx
+      if (NT >> BigInt(8 * wT) !== 0n) return null;
+      const dT = [];
+      for (let yT = 0; yT < wT; yT++) dT.unshift(Number(0xffn & NT)), NT >>= 8n;
+      return dT
     }
 
-    function jx(xx) {
-      let Ex = "shapes" === xx.style ? 1 : 0;
-      vx.forEach(((Hx, Kx) => {
-        xx[Hx] && (Ex |= 1 << Kx + 1)
+    function FT(TT) {
+      let wT = "shapes" === TT.style ? 1 : 0;
+      rT.forEach(((NT, dT) => {
+        TT[NT] && (wT |= 1 << dT + 1)
       }));
-      const Hx = [Ex];
-      for (const rx of ox) {
-        const Ex = (0, Kx.g)(rx, xx[rx]);
-        Hx.push(Ex >> 16 & 255, Ex >> 8 & 255, 255 & Ex)
+      const NT = [wT];
+      for (const yT of YT) {
+        const wT = (0, dT.g)(yT, TT[yT]);
+        NT.push(wT >> 16 & 255, wT >> 8 & 255, 255 & wT)
       }
-      for (const rx of Bx) {
+      for (const yT of xT) {
         const {
-          min: Ex,
-          step: vx
-        } = Kx.c[rx];
-        Hx.push(Math.round(((0, Kx.g)(rx, xx[rx]) - Ex) / vx))
+          min: wT,
+          step: rT
+        } = dT.e[yT];
+        NT.push(Math.round(((0, dT.g)(yT, TT[yT]) - wT) / rT))
       }
-      return Hx.push(px(Hx)), rx + function(xx, Ex) {
-        let Hx = 0n;
-        for (const rx of xx) Hx = Hx << 8n | BigInt(rx);
-        let Kx = "";
-        for (let rx = 0; rx < Ex; rx++) Kx = hx[Number(Hx % Px)] + Kx, Hx /= Px;
-        return Kx
-      }(Hx, cx)
+      return NT.push(hT(NT)), yT + function(TT, wT) {
+        let NT = 0n;
+        for (const yT of TT) NT = NT << 8n | BigInt(yT);
+        let dT = "";
+        for (let yT = 0; yT < wT; yT++) dT = mT[Number(NT % WT)] + dT, NT /= WT;
+        return dT
+      }(NT, oT)
     }
 
-    function Yx(xx) {
-      for (const Ex of xx.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${cx}})`, "gi"))) {
-        const xx = Sx(Zx(Ex[1], fx));
-        if (xx) return xx
+    function RT(TT) {
+      for (const wT of TT.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${oT}})`, "gi"))) {
+        const TT = ST(BT(wT[1], GT));
+        if (TT) return TT
       }
       return null
     }
 
-    function Sx(xx) {
-      if (!xx || xx.length !== fx || px(xx.slice(0, -1)) !== xx[xx.length - 1]) return null;
-      const Ex = xx[0],
-        Hx = {
-          ...Kx.f,
-          style: 1 & Ex ? "shapes" : "classic"
+    function ST(TT) {
+      if (!TT || TT.length !== GT || hT(TT.slice(0, -1)) !== TT[TT.length - 1]) return null;
+      const wT = TT[0],
+        NT = {
+          ...dT.f,
+          style: 1 & wT ? "shapes" : "classic"
         };
-      vx.forEach(((xx, Kx) => {
-        Hx[xx] = 0 !== (Ex & 1 << Kx + 1)
+      rT.forEach(((TT, dT) => {
+        NT[TT] = 0 !== (wT & 1 << dT + 1)
       }));
-      let rx = 1;
-      for (const Kx of ox) Hx[Kx] = xx[rx] << 16 | xx[rx + 1] << 8 | xx[rx + 2], rx += 3;
-      for (const vx of Bx) {
+      let yT = 1;
+      for (const dT of YT) NT[dT] = TT[yT] << 16 | TT[yT + 1] << 8 | TT[yT + 2], yT += 3;
+      for (const rT of xT) {
         const {
-          min: Ex,
-          step: Bx
-        } = Kx.c[vx];
-        Hx[vx] = (0, Kx.g)(vx, Ex + xx[rx] * Bx), rx++
+          min: wT,
+          step: xT
+        } = dT.e[rT];
+        NT[rT] = (0, dT.g)(rT, wT + TT[yT] * xT), yT++
       }
-      return Hx
+      return NT
     }
   },
-  37414: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx,
-      f: () => rx,
-      g: () => vx,
-      k: () => cx,
-      m: () => fx,
-      n: () => Tx,
-      o: () => ox,
-      s: () => Bx
+  37291: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => dT,
+      f: () => yT,
+      g: () => rT,
+      h: () => oT,
+      k: () => GT,
+      m: () => VT,
+      n: () => YT,
+      o: () => xT
     });
-    const Kx = {
+    const dT = {
         opacity: {
           min: 5,
           max: 100,
@@ -701,7 +701,7 @@ export const modules = {
           step: 1
         }
       },
-      rx = Object.freeze({
+      yT = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -722,303 +722,312 @@ export const modules = {
         forGuns: !1
       });
 
-    function vx(xx, Ex) {
-      var Hx;
+    function rT(TT, wT) {
+      var NT;
       const {
-        min: vx,
-        max: Bx,
-        step: ox
-      } = Kx[xx];
-      if (!Number.isFinite(Ex)) return rx[xx];
-      const fx = (null !== (Hx = String(ox).split(".")[1]) && void 0 !== Hx ? Hx : "").length,
-        cx = Number((Math.round(Ex / ox) * ox).toFixed(fx));
-      return Math.min(Bx, Math.max(vx, cx))
+        min: rT,
+        max: xT,
+        step: YT
+      } = dT[TT];
+      if (!Number.isFinite(wT)) return yT[TT];
+      const GT = (null !== (NT = String(YT).split(".")[1]) && void 0 !== NT ? NT : "").length,
+        oT = Number((Math.round(wT / YT) * YT).toFixed(GT));
+      return Math.min(xT, Math.max(rT, oT))
     }
 
-    function Bx(xx, Ex, Hx) {
-      const Kx = "number" === typeof Hx ? vx(Ex, Hx) : Hx;
+    function xT(TT, wT, NT) {
+      const dT = "number" === typeof NT ? rT(wT, NT) : NT;
       return {
-        ...xx,
-        [Ex]: Kx
+        ...TT,
+        [wT]: dT
       }
     }
 
-    function ox(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(rx).every((Kx => Hx.includes(Kx) || xx[Kx] === Ex[Kx]))
+    function YT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(yT).every((dT => NT.includes(dT) || TT[dT] === wT[dT]))
     }
 
-    function fx(xx) {
-      return ox(xx, rx)
+    function GT(TT) {
+      return YT(TT, yT)
     }
 
-    function cx(xx) {
-      return `#${xx.toString(16).padStart(6,"0")}`
+    function oT(TT) {
+      return `#${TT.toString(16).padStart(6,"0")}`
     }
 
-    function Tx(xx) {
-      const Ex = /^#?([0-9a-f]{6})$/i.exec(xx.trim());
-      return Ex ? parseInt(Ex[1], 16) : null
+    function VT(TT) {
+      const wT = /^#?([0-9a-f]{6})$/i.exec(TT.trim());
+      return wT ? parseInt(wT[1], 16) : null
     }
   },
-  37437: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Tx,
-      f: () => px,
-      g: () => hx,
-      k: () => Px
+  37321: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => VT,
+      h: () => hT,
+      k: () => mT,
+      n: () => WT
     });
-    var Kx = Hx(76),
-      rx = Hx(42),
-      vx = Hx(37430),
-      Bx = Hx(37414);
-    const ox = "crosshairCode";
-    let fx = null;
-    const cx = new Set;
+    var dT = NT(78),
+      yT = NT(46),
+      rT = NT(37312),
+      xT = NT(37291);
+    const YT = "crosshairCode";
+    let GT = null;
+    const oT = new Set;
 
-    function Tx() {
-      if (null === fx) {
-        var xx;
-        const Ex = rx.j.getItem(ox);
-        fx = null !== (xx = "string" === typeof Ex ? (0, vx.c)(Ex) : null) && void 0 !== xx ? xx : Bx.f
+    function VT() {
+      if (null === GT) {
+        var TT;
+        const wT = yT.i.getItem(YT);
+        GT = null !== (TT = "string" === typeof wT ? (0, rT.e)(wT) : null) && void 0 !== TT ? TT : xT.f
       }
-      return fx
+      return GT
     }
 
-    function px(xx) {
-      fx = xx, (0, Bx.m)(xx) ? rx.j.removeItem(ox) : rx.j.setItem(ox, (0, vx.f)(xx));
-      for (const Ex of cx) Ex()
+    function hT(TT) {
+      GT = TT, (0, xT.k)(TT) ? yT.i.removeItem(YT) : yT.i.setItem(YT, (0, rT.h)(TT));
+      for (const wT of oT) wT()
     }
 
-    function hx(xx) {
-      return cx.add(xx), () => {
-        cx.delete(xx)
+    function mT(TT) {
+      return oT.add(TT), () => {
+        oT.delete(TT)
       }
     }
 
-    function Px() {
-      const [xx, Ex] = (0, Kx.useState)(Tx);
-      return (0, Kx.useEffect)((() => {
-        const xx = () => {
-          Ex(Tx())
+    function WT() {
+      const [TT, wT] = (0, dT.useState)(VT);
+      return (0, dT.useEffect)((() => {
+        const TT = () => {
+          wT(VT())
         };
-        return xx(), hx(xx)
-      }), []), xx
+        return TT(), mT(TT)
+      }), []), TT
     }
   },
-  40732: (xx, Ex, Hx) => {
-    function Kx(xx, Ex, Hx, Kx) {
-      return !(Hx && !xx.aimable) && (!Ex || xx.gun && "head" !== Kx)
+  40507: (TT, wT, NT) => {
+    function dT(TT, wT, NT, dT) {
+      return !(NT && !TT.aimable) && (!wT || TT.gun && "head" !== dT)
     }
 
-    function rx(xx) {
-      return Math.max(.1 * xx, 1)
+    function yT(TT) {
+      return Math.max(.1 * TT, 1)
     }
 
-    function vx(xx, Ex) {
-      return !xx && Ex
+    function rT(TT, wT) {
+      return !TT && wT
     }
-    Hx.d(Ex, {
-      b: () => vx,
-      f: () => rx,
-      g: () => Kx
+    NT.d(wT, {
+      c: () => rT,
+      g: () => yT,
+      i: () => dT
     })
   },
-  40739: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => ox,
-      f: () => Bx
+  40515: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => YT,
+      f: () => xT
     });
-    let Kx = null;
-    const rx = {
+    let dT = null;
+    const yT = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      vx = {
-        crosshairAccuracy: xx => {
-          const Ex = rx.crosshairAccuracy.at(-1);
-          Ex ? Ex.hook(xx) : Kx = xx
+      rT = {
+        crosshairAccuracy: TT => {
+          const wT = yT.crosshairAccuracy.at(-1);
+          wT ? wT.hook(TT) : dT = TT
         },
-        turnDamageIndicators: xx => {
-          var Ex;
-          null === (Ex = rx.turnDamageIndicators.at(-1)) || void 0 === Ex || Ex.hook(xx)
+        turnDamageIndicators: TT => {
+          var wT;
+          null === (wT = yT.turnDamageIndicators.at(-1)) || void 0 === wT || wT.hook(TT)
         },
-        turnSoundCues: xx => {
-          var Ex;
-          null === (Ex = rx.turnSoundCues.at(-1)) || void 0 === Ex || Ex.hook(xx)
+        turnSoundCues: TT => {
+          var wT;
+          null === (wT = yT.turnSoundCues.at(-1)) || void 0 === wT || wT.hook(TT)
         }
       };
 
-    function Bx(xx, Ex) {
-      const Hx = {
-          hook: Ex
+    function xT(TT, wT) {
+      const NT = {
+          hook: wT
         },
-        Bx = rx[xx];
-      if (Bx.push(Hx), "crosshairAccuracy" === xx && null !== Kx) {
-        const xx = Kx;
-        Kx = null, vx.crosshairAccuracy(xx)
+        xT = yT[TT];
+      if (xT.push(NT), "crosshairAccuracy" === TT && null !== dT) {
+        const TT = dT;
+        dT = null, rT.crosshairAccuracy(TT)
       }
       return () => {
-        const xx = Bx.indexOf(Hx); - 1 !== xx && Bx.splice(xx, 1)
+        const TT = xT.indexOf(NT); - 1 !== TT && xT.splice(TT, 1)
       }
     }
 
-    function ox() {
-      return vx
+    function YT() {
+      return rT
     }
   },
-  37408: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => vx,
-      c: () => rx
+  37289: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT,
+      i: () => yT
     });
-    var Kx = Hx(25);
+    var dT = NT(26);
 
-    function rx(xx, Ex) {
-      return xx && !Ex
+    function yT(TT, wT) {
+      return TT && !wT
     }
 
-    function vx() {
-      return rx(Kx.d.get("isTouchScreen"), Kx.d.get("clientEscMenuOptions").touchActionButtons)
+    function rT() {
+      return yT(dT.b.get("isTouchScreen"), dT.b.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  11533: (xx, Ex, Hx) => {
-    function Kx(xx, Ex) {
-      return 0 === xx.length ? 0 : xx[Math.min(xx.length - 1, Math.floor(Ex * xx.length))]
+  11539: (TT, wT, NT) => {
+    function dT(TT, wT) {
+      return 0 === TT.length ? 0 : TT[Math.min(TT.length - 1, Math.floor(wT * TT.length))]
     }
 
-    function rx(xx) {
-      return xx.toFixed(1)
+    function yT(TT) {
+      return TT.toFixed(1)
     }
-    Hx.d(Ex, {
-      c: () => rx,
-      f: () => Kx
+    NT.d(wT, {
+      d: () => yT,
+      e: () => dT
     })
   },
-  40309: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => rx
+  37048: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => yT
     });
-    var Kx = Hx(3130);
+    var dT = NT(3200);
 
-    function rx(xx) {
-      return xx === (0, Kx.e)().XM ? (0, Kx.e)().gM : xx
+    function yT(TT) {
+      return TT === (0, dT.e)().ZC ? (0, dT.e)().wZ : TT
     }
   },
-  40301: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Qx
+  37034: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      soundManager: () => bT,
+      soundVolumes: () => XT
     });
-    var Kx = Hx(12032),
-      rx = Hx(873),
-      vx = Hx(7234),
-      Bx = Hx(12026),
-      ox = Hx(40304),
-      fx = Hx(40364),
-      cx = Hx(40309),
-      Tx = Hx(480),
-      px = Hx.n(Tx),
-      hx = Hx(3130),
-      Px = Hx(40357),
-      Zx = Hx(30),
-      jx = Hx(25),
-      Yx = Hx(40318),
-      Sx = Hx(40327),
-      dx = Hx(40329),
-      Gx = Hx(40332),
-      ux = Hx(40340),
-      ax = Hx(40346),
-      Rx = Hx(40354);
-    const tx = new Set(["note"]);
-    const Ax = {
-      stop: () => Ax,
-      fade: () => Ax,
-      rate: () => Ax,
+    var dT = NT(12045),
+      yT = NT(884),
+      rT = NT(7311),
+      xT = NT(12043),
+      YT = NT(37039),
+      GT = NT(37087),
+      oT = NT(37048),
+      VT = NT(443),
+      hT = NT.n(VT),
+      mT = NT(3200),
+      WT = NT(37079),
+      BT = NT(32),
+      FT = NT(26),
+      RT = NT(37052),
+      ST = NT(37054),
+      AT = NT(37056),
+      DT = NT(37058),
+      MT = NT(37073),
+      uT = NT(37075),
+      fT = NT(37077);
+    const kT = new Set(["note"]),
+      XT = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const UT = {
+      stop: () => UT,
+      fade: () => UT,
+      rate: () => UT,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Ax,
-      setPannerAttr: () => Ax,
-      setPosition: () => Ax,
-      setMuffle: () => Ax
+      setRelativeVolume: () => UT,
+      setPannerAttr: () => UT,
+      setPosition: () => UT,
+      setMuffle: () => UT
     };
-    class bx {
-      constructor(xx) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new fx.h, this._howl = (0, ox.countDecodesAs)(new vx.Howl({
-          src: [...(0, Kx.s)(xx).src],
+    class lT {
+      constructor(TT, wT) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new GT.h, this._volumeMultiplier.setMultiplierType("globalVolume", wT), this._howl = (0, YT.countDecodesAs)(new rT.Howl({
+          src: [...(0, dT.q)(TT).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let xx = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const Ex = this._howl.play(Bx.d);
-        xx && this._howl.loop(!0, Ex);
-        let Hx = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), Ex);
-        const Kx = {
+        let TT = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const wT = this._howl.play(xT.b);
+        TT && this._howl.loop(!0, wT);
+        let NT = 1;
+        (0, xT.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), wT);
+        const dT = {
           stop: () => {
-            var xx;
-            return null === (xx = this.liveHowl()) || void 0 === xx || xx.stop(Ex), Kx
+            var TT;
+            return null === (TT = this.liveHowl()) || void 0 === TT || TT.stop(wT), dT
           },
-          fade: (xx, Hx, rx) => {
-            var vx;
-            return null === (vx = this.liveHowl()) || void 0 === vx || vx.fade(xx, Hx, rx, Ex), Kx
+          fade: (TT, NT, yT) => {
+            var rT;
+            return null === (rT = this.liveHowl()) || void 0 === rT || rT.fade(TT, NT, yT, wT), dT
           },
-          rate: xx => {
-            var Hx;
-            return null === (Hx = this.liveHowl()) || void 0 === Hx || Hx.rate(xx, Ex), Kx
+          rate: TT => {
+            var NT;
+            return null === (NT = this.liveHowl()) || void 0 === NT || NT.rate(TT, wT), dT
           },
-          stopsAtOnce: () => this._howl.playing(Ex) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(wT) && !this._howl._playLock,
           isAlive: () => {
-            const xx = this._howl._soundById(Ex);
-            return !this._loadFailed && !!xx && !xx._ended
+            const TT = this._howl._soundById(wT);
+            return !this._loadFailed && !!TT && !TT._ended
           },
-          getDurationMs: () => this._howl._soundById(Ex) ? 1e3 * this._howl.duration(Ex) / this._howl.rate(Ex) : 0,
-          getVolume: () => Hx * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => Hx,
-          setRelativeVolume: xx => {
-            var rx;
-            if (xx > 1) throw new Error("Volume should be <= 1");
-            return Hx = jx.d.get("soundOnFromAd") ? xx : 0, null === (rx = this.liveHowl()) || void 0 === rx || rx.volume(Math.min(1, Hx * this._volumeMultiplier.getTotalMultipliedVal()), Ex), Kx
+          getDurationMs: () => this._howl._soundById(wT) ? 1e3 * this._howl.duration(wT) / this._howl.rate(wT) : 0,
+          getVolume: () => NT * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => NT,
+          setRelativeVolume: TT => {
+            if (TT > 1) throw new Error("Volume should be <= 1");
+            NT = FT.b.get("soundOnFromAd") ? TT : 0;
+            const yT = this.liveHowl();
+            return yT && (0, xT.f)(yT, Math.min(1, NT * this._volumeMultiplier.getTotalMultipliedVal()), wT), dT
           },
-          setPannerAttr: xx => {
+          setPannerAttr: TT => {
             let {
-              coneInnerAngle: Hx,
-              coneOuterAngle: rx = 360,
-              coneOuterGain: vx,
-              distanceModel: Bx,
-              maxDistance: ox,
-              panningModel: fx,
-              refDistance: cx,
-              rolloffFactor: Tx
-            } = xx;
+              coneInnerAngle: NT,
+              coneOuterAngle: yT = 360,
+              coneOuterGain: rT,
+              distanceModel: xT,
+              maxDistance: YT,
+              panningModel: GT,
+              refDistance: oT,
+              rolloffFactor: VT
+            } = TT;
             return this._setPannerAttr({
-              id: Ex,
-              coneInnerAngle: Hx,
-              coneOuterAngle: rx,
-              coneOuterGain: vx,
-              distanceModel: Bx,
-              maxDistance: ox,
-              panningModel: fx,
-              refDistance: cx,
-              rolloffFactor: Tx
-            }), Kx
+              id: wT,
+              coneInnerAngle: NT,
+              coneOuterAngle: yT,
+              coneOuterGain: rT,
+              distanceModel: xT,
+              maxDistance: YT,
+              panningModel: GT,
+              refDistance: oT,
+              rolloffFactor: VT
+            }), dT
           },
-          setPosition: xx => {
-            var Hx;
-            return null === (Hx = this.liveHowl()) || void 0 === Hx || Hx.pos(xx[2], xx[1], xx[0], Ex), Kx
+          setPosition: TT => {
+            var NT;
+            return null === (NT = this.liveHowl()) || void 0 === NT || NT.pos(TT[2], TT[1], TT[0], wT), dT
           },
-          setMuffle: xx => {
-            const Hx = this.liveHowl();
-            return Hx && (0, Rx.c)(Hx, Ex, xx), Kx
+          setMuffle: TT => {
+            const NT = this.liveHowl();
+            return NT && (0, fT.d)(NT, wT, TT), dT
           }
         };
-        return Kx
+        return dT
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1027,262 +1036,262 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Bx.e)(this._howl, (() => {
+        (0, xT.h)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(xx) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", xx), this._howl.volume(xx)
+      setGlobalVolume(TT) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", TT), this._howl.volume(TT)
       }
-      _setPannerAttr(xx) {
+      _setPannerAttr(TT) {
         let {
-          id: Ex,
-          coneInnerAngle: Hx = 360,
-          coneOuterAngle: Kx = 360,
-          coneOuterGain: rx = 0,
-          distanceModel: vx = "inverse",
-          maxDistance: Bx = 1e3,
-          panningModel: ox = "HRTF",
-          refDistance: fx = Px.d,
-          rolloffFactor: cx = 1
-        } = xx;
-        const Tx = this.liveHowl();
-        if (null === Tx) return;
-        Tx.pannerAttr({
-          coneOuterAngle: Kx
-        }, Ex);
-        const px = {
-          coneInnerAngle: Hx,
-          coneOuterAngle: Kx,
-          coneOuterGain: rx,
-          distanceModel: vx,
-          maxDistance: Bx,
-          panningModel: ox,
-          refDistance: fx,
-          rolloffFactor: cx
+          id: wT,
+          coneInnerAngle: NT = 360,
+          coneOuterAngle: dT = 360,
+          coneOuterGain: yT = 0,
+          distanceModel: rT = "inverse",
+          maxDistance: xT = 1e3,
+          panningModel: YT = "HRTF",
+          refDistance: GT = WT.d,
+          rolloffFactor: oT = 1
+        } = TT;
+        const VT = this.liveHowl();
+        if (null === VT) return;
+        VT.pannerAttr({
+          coneOuterAngle: dT
+        }, wT);
+        const hT = {
+          coneInnerAngle: NT,
+          coneOuterAngle: dT,
+          coneOuterGain: yT,
+          distanceModel: rT,
+          maxDistance: xT,
+          panningModel: YT,
+          refDistance: GT,
+          rolloffFactor: oT
         };
-        Tx.pannerAttr(px, Ex)
+        VT.pannerAttr(hT, wT)
       }
     }
-    const Qx = new class {
+    const bT = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new Yx.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Zx.l.subscribe("appManagerUpdated|soundVolume", (xx => {
-          const Ex = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const Hx of Ex) Hx.setGlobalVolume(xx)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new RT.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, BT.h.subscribe("appManagerUpdated|soundVolume", (TT => {
+          const wT = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const NT of wT) NT.setGlobalVolume(TT)
         }))
       }
-      play(xx, Ex) {
-        var Hx;
-        let vx, Bx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (Hx = (0, hx.e)()) || void 0 === Hx ? void 0 : Hx.gM,
-          ox = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Px.b,
-          fx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Px.d,
-          Tx = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var Zx;
-        (0, hx.e)() ? vx = !!Array.isArray(Bx) || (0, cx.e)(Bx) !== (null === (Zx = (0, hx.e)()) || void 0 === Zx ? void 0 : Zx.gM): vx = !1;
-        const jx = (0, Kx.k)(xx),
-          Sx = this.loadSound(vx ? this.spatialSounds : this.stereoSounds, xx);
-        if (!vx) {
-          const xx = Sx.play(Tx);
-          return xx.setRelativeVolume(Ex), xx
+      play(TT, wT) {
+        var NT;
+        let rT, xT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (NT = (0, mT.e)()) || void 0 === NT ? void 0 : NT.wZ,
+          YT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : WT.c,
+          GT = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : WT.d,
+          VT = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var BT;
+        (0, mT.e)() ? rT = !!Array.isArray(xT) || (0, oT.b)(xT) !== (null === (BT = (0, mT.e)()) || void 0 === BT ? void 0 : BT.wZ): rT = !1;
+        const FT = (0, dT.k)(TT),
+          ST = this.loadSound(rT ? this.spatialSounds : this.stereoSounds, TT);
+        if (!rT) {
+          const TT = ST.play(VT);
+          return TT.setRelativeVolume(wT), TT
         }
-        const dx = (0, hx.e)(),
-          Gx = Array.isArray(Bx) ? Bx : dx.uF.kG(Bx),
-          ux = dx.uF.kG(dx.gM);
-        if (!Gx || px().sqrDist(Gx, ux) > ox * ox) return Ax;
-        let Rx;
-        if (!Tx) {
+        const AT = (0, mT.e)(),
+          DT = Array.isArray(xT) ? xT : AT.lK.XM(xT),
+          MT = AT.lK.XM(AT.wZ);
+        if (!DT || hT().sqrDist(DT, MT) > YT * YT) return UT;
+        let fT;
+        if (!VT) {
           if (!this.spatialVoices.admit({
-              group: tx.has(jx) ? null : (0, Yx.f)(xx),
-              loudness: (0, Yx.e)(Ex, px().aB(Gx, ux), fx),
+              group: kT.has(FT) ? null : (0, RT.m)(TT),
+              loudness: (0, RT.i)(wT, hT().gx(DT, MT), GT),
               startMs: performance.now(),
               getDurationMs: () => {
-                var xx, Ex;
-                return null !== (xx = null === (Ex = Rx) || void 0 === Ex ? void 0 : Ex.getDurationMs()) && void 0 !== xx ? xx : 0
+                var TT, wT;
+                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.getDurationMs()) && void 0 !== TT ? TT : 0
               },
               isAlive: () => {
-                var xx, Ex;
-                return null !== (xx = null === (Ex = Rx) || void 0 === Ex ? void 0 : Ex.isAlive()) && void 0 !== xx && xx
+                var TT, wT;
+                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.isAlive()) && void 0 !== TT && TT
               },
               canStop: () => {
-                var xx, Ex;
-                return null !== (xx = null === (Ex = Rx) || void 0 === Ex ? void 0 : Ex.stopsAtOnce()) && void 0 !== xx && xx
+                var TT, wT;
+                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.stopsAtOnce()) && void 0 !== TT && TT
               },
               stop: () => {
-                var xx;
-                null === (xx = Rx) || void 0 === xx || xx.stop()
+                var TT;
+                null === (TT = fT) || void 0 === TT || TT.stop()
               }
-            })) return Ax
+            })) return UT
         }
-        return Rx = Sx.play(Tx), Rx.setRelativeVolume(Ex), Rx.setPannerAttr({
-          refDistance: fx
-        }), Rx.setPosition([Gx[0], Gx[1] + rx.f.oP * rx.f.playerEyeToHeightRatio, Gx[2]]), !Tx && (0, ax.f)() && (0, ax.e)(jx, xx, Gx[0] - ux[0], Gx[2] - ux[2]), Rx
+        return fT = ST.play(VT), fT.setRelativeVolume(wT), fT.setPannerAttr({
+          refDistance: GT
+        }), fT.setPosition([DT[0], DT[1] + yT.e.FW * yT.e.playerEyeToHeightRatio, DT[2]]), !VT && (0, uT.i)() && (0, uT.f)(FT, TT, DT[0] - MT[0], DT[2] - MT[2]), fT
       }
-      preload(xx) {
-        const Ex = (0, Kx.p)(xx) ? [xx] : (0, Kx.v)(xx);
-        if (0 === Ex.length) throw new Error(`Invalid sound name ${xx} (no sound has it or starts with it)`);
-        for (const Hx of Ex) this.loadSound(this.stereoSounds, Hx)
+      preload(TT) {
+        const wT = (0, dT.n)(TT) ? [TT] : (0, dT.r)(TT);
+        if (0 === wT.length) throw new Error(`Invalid sound name ${TT} (no sound has it or starts with it)`);
+        for (const NT of wT) this.loadSound(this.stereoSounds, NT)
       }
-      preloadAtIdle(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Gx.e;
-        const Hx = xx.filter((xx => !this.idlePreloads.has(xx)));
-        for (const rx of Hx) this.idlePreloads.add(rx);
-        const Kx = this.idlePreloadGeneration;
-        (0, dx.d)(Hx, {
-          ...Ex,
-          SK: () => Kx !== this.idlePreloadGeneration,
-          fetchFile: xx => {
-            this.idlePreloads.delete(xx);
+      preloadAtIdle(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DT.c;
+        const NT = TT.filter((TT => !this.idlePreloads.has(TT)));
+        for (const yT of NT) this.idlePreloads.add(yT);
+        const dT = this.idlePreloadGeneration;
+        (0, AT.b)(NT, {
+          ...wT,
+          Vd: () => dT !== this.idlePreloadGeneration,
+          fetchFile: TT => {
+            this.idlePreloads.delete(TT);
             try {
-              return this.preload(xx), Promise.resolve()
-            } catch (Ex) {
-              return Promise.reject(Ex)
+              return this.preload(TT), Promise.resolve()
+            } catch (wT) {
+              return Promise.reject(wT)
             }
           }
         })
       }
-      loadSound(xx, Ex) {
-        const Hx = xx[Ex];
-        if (Hx) return Hx;
-        const rx = this.makeSound(xx, Ex);
-        for (const Bx of null !== (vx = (0, Kx.r)(Ex)) && void 0 !== vx ? vx : []) {
-          var vx;
-          xx[Bx] || this.makeSound(xx, Bx)
+      loadSound(TT, wT) {
+        const NT = TT[wT];
+        if (NT) return NT;
+        const yT = this.makeSound(TT, wT);
+        for (const xT of null !== (rT = (0, dT.o)(wT)) && void 0 !== rT ? rT : []) {
+          var rT;
+          TT[xT] || this.makeSound(TT, xT)
         }
-        return rx
+        return yT
       }
-      makeSound(xx, Ex) {
-        (0, Gx.h)(Ex);
-        const Hx = new bx(Ex);
-        return Hx.setGlobalVolume(jx.d.get("soundVolume")), xx[Ex] = Hx, Hx
+      makeSound(TT, wT) {
+        (0, DT.f)(wT);
+        const NT = new lT(wT, FT.b.get("soundVolume"));
+        return TT[wT] = NT, NT
       }
       freeSoundsAfterGame() {
-        (0, ux.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, MT.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const xx of [this.stereoSounds, this.spatialSounds])
-          for (const [Ex, Hx] of Object.entries(xx)) !Sx.e.has((0, Kx.k)(Ex)) && Hx.loaded() && (Hx.unloadOnceIdle(), delete xx[Ex])
+        for (const TT of [this.stereoSounds, this.spatialSounds])
+          for (const [wT, NT] of Object.entries(TT)) !ST.b.has((0, dT.k)(wT)) && NT.loaded() && (NT.unloadOnceIdle(), delete TT[wT])
       }
     }
   },
-  40834: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
+  40615: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => rT
     });
-    var Kx = Hx(142);
-    const rx = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var dT = NT(147);
+    const yT = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
 
-    function vx(xx) {
-      return (0, Kx.b)(rx, xx)
+    function rT(TT) {
+      return (0, dT.b)(yT, TT)
     }
   },
-  40830: (xx, Ex, Hx) => {
-    function Kx(xx, Ex) {
-      var Hx, Kx, rx, vx, Bx, ox, fx, cx;
-      return xx.name === Ex.name && ((null === (Hx = xx.attributes) || void 0 === Hx || null === (Kx = Hx.customAttributes) || void 0 === Kx ? void 0 : Kx.stackKey) === (null === (rx = Ex.attributes) || void 0 === rx || null === (vx = rx.customAttributes) || void 0 === vx ? void 0 : vx.stackKey) && (!0 !== (null === (Bx = xx.attributes) || void 0 === Bx || null === (ox = Bx.customAttributes) || void 0 === ox ? void 0 : ox.unstackable) && !0 !== (null === (fx = Ex.attributes) || void 0 === fx || null === (cx = fx.customAttributes) || void 0 === cx ? void 0 : cx.unstackable)))
+  40608: (TT, wT, NT) => {
+    function dT(TT, wT) {
+      var NT, dT, yT, rT, xT, YT, GT, oT;
+      return TT.name === wT.name && ((null === (NT = TT.attributes) || void 0 === NT || null === (dT = NT.customAttributes) || void 0 === dT ? void 0 : dT.stackKey) === (null === (yT = wT.attributes) || void 0 === yT || null === (rT = yT.customAttributes) || void 0 === rT ? void 0 : rT.stackKey) && (!0 !== (null === (xT = TT.attributes) || void 0 === xT || null === (YT = xT.customAttributes) || void 0 === YT ? void 0 : YT.unstackable) && !0 !== (null === (GT = wT.attributes) || void 0 === GT || null === (oT = GT.customAttributes) || void 0 === oT ? void 0 : oT.unstackable)))
     }
-    Hx.d(Ex, {
-      c: () => Kx
+    NT.d(wT, {
+      e: () => dT
     })
   },
-  40937: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      return xx.includes("Leaf Bed")
+  40729: (TT, wT, NT) => {
+    function dT(TT) {
+      return TT.includes("Leaf Bed")
     }
 
-    function rx(xx) {
-      return / Bed(?: Head)?(?:\||$)/.test(xx) && !Kx(xx)
+    function yT(TT) {
+      return / Bed(?: Head)?(?:\||$)/.test(TT) && !dT(TT)
     }
 
-    function vx(xx) {
-      return xx.includes(" Strongbed")
+    function rT(TT) {
+      return TT.includes(" Strongbed")
     }
 
-    function Bx(xx) {
-      return Kx(xx) || rx(xx) || vx(xx)
+    function xT(TT) {
+      return dT(TT) || yT(TT) || rT(TT)
     }
-    Hx.d(Ex, {
-      d: () => Bx,
-      h: () => Kx,
-      k: () => vx,
-      n: () => rx
+    NT.d(wT, {
+      e: () => xT,
+      i: () => dT,
+      j: () => rT,
+      k: () => yT
     })
   },
-  40932: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => ox
+  40726: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => YT
     });
-    var Kx = Hx(40937),
-      rx = Hx(12047);
-    let vx = null;
+    var dT = NT(40729),
+      yT = NT(12068);
+    let rT = null;
 
-    function Bx() {
-      if (null !== vx) return vx;
-      const xx = [],
-        Ex = [],
-        Hx = [],
-        Bx = [];
-      for (const vx of Object.keys(rx.o))(0, Kx.h)(vx) ? xx.push(vx) : (0, Kx.n)(vx) && Ex.push(vx), (0, Kx.k)(vx) && Hx.push(vx), (vx.includes(" Bed Head") || vx.includes(" Strongbed Head")) && Bx.push(vx);
-      return vx = {
-        leafBeds: xx,
-        woolBeds: Ex,
-        strongBeds: Hx,
-        beds: [...xx, ...Ex, ...Hx],
-        bedHeads: Bx
-      }, vx
+    function xT() {
+      if (null !== rT) return rT;
+      const TT = [],
+        wT = [],
+        NT = [],
+        xT = [];
+      for (const rT of Object.keys(yT.n))(0, dT.i)(rT) ? TT.push(rT) : (0, dT.k)(rT) && wT.push(rT), (0, dT.j)(rT) && NT.push(rT), (rT.includes(" Bed Head") || rT.includes(" Strongbed Head")) && xT.push(rT);
+      return rT = {
+        leafBeds: TT,
+        woolBeds: wT,
+        strongBeds: NT,
+        beds: [...TT, ...wT, ...NT],
+        bedHeads: xT
+      }, rT
     }
-    const ox = {
+    const YT = {
       get leafBeds() {
-        return Bx().leafBeds
+        return xT().leafBeds
       },
       get woolBeds() {
-        return Bx().woolBeds
+        return xT().woolBeds
       },
       get strongBeds() {
-        return Bx().strongBeds
+        return xT().strongBeds
       },
       get beds() {
-        return Bx().beds
+        return xT().beds
       },
       get bedHeads() {
-        return Bx().bedHeads
+        return xT().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  8841: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx,
-      h: () => rx,
-      j: () => fx,
-      n: () => vx,
-      p: () => cx,
-      r: () => Kx,
-      v: () => ox
+  8822: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => xT,
+      f: () => yT,
+      i: () => GT,
+      j: () => rT,
+      m: () => oT,
+      q: () => dT,
+      r: () => YT
     });
-    let Kx = function(xx) {
-        return xx[xx.DEFAULT = 0] = "DEFAULT", xx[xx.BOAT = 1] = "BOAT", xx[xx.GLIDER = 2] = "GLIDER", xx[xx.BALLOON = 3] = "BALLOON", xx[xx.SLEEPING = 4] = "SLEEPING", xx[xx.RIDING_MOB = 5] = "RIDING_MOB", xx[xx.CAR = 6] = "CAR", xx[xx.HOVERCRAFT = 7] = "HOVERCRAFT", xx
+    let dT = function(TT) {
+        return TT[TT.DEFAULT = 0] = "DEFAULT", TT[TT.BOAT = 1] = "BOAT", TT[TT.GLIDER = 2] = "GLIDER", TT[TT.BALLOON = 3] = "BALLOON", TT[TT.SLEEPING = 4] = "SLEEPING", TT[TT.RIDING_MOB = 5] = "RIDING_MOB", TT[TT.CAR = 6] = "CAR", TT[TT.HOVERCRAFT = 7] = "HOVERCRAFT", TT
       }({}),
-      rx = function(xx) {
-        return xx[xx.WOOD = 0] = "WOOD", xx[xx.OBSIDIAN = 1] = "OBSIDIAN", xx[xx.SPEED = 2] = "SPEED", xx
+      yT = function(TT) {
+        return TT[TT.WOOD = 0] = "WOOD", TT[TT.OBSIDIAN = 1] = "OBSIDIAN", TT[TT.SPEED = 2] = "SPEED", TT
       }({}),
-      vx = function(xx) {
-        return xx[xx.WOOD = 0] = "WOOD", xx[xx.IRON = 1] = "IRON", xx[xx.GOLD = 2] = "GOLD", xx[xx.DIAMOND = 3] = "DIAMOND", xx
+      rT = function(TT) {
+        return TT[TT.WOOD = 0] = "WOOD", TT[TT.IRON = 1] = "IRON", TT[TT.GOLD = 2] = "GOLD", TT[TT.DIAMOND = 3] = "DIAMOND", TT
       }({}),
-      Bx = function(xx) {
-        return xx[xx.YELLOW = 0] = "YELLOW", xx[xx.WHITE = 1] = "WHITE", xx[xx.RED = 2] = "RED", xx[xx.PURPLE = 3] = "PURPLE", xx[xx.PINK = 4] = "PINK", xx[xx.ORANGE = 5] = "ORANGE", xx[xx.MAGENTA = 6] = "MAGENTA", xx[xx.LIME = 7] = "LIME", xx[xx.LIGHT_GRAY = 8] = "LIGHT_GRAY", xx[xx.LIGHT_BLUE = 9] = "LIGHT_BLUE", xx[xx.GREEN = 10] = "GREEN", xx[xx.GRAY = 11] = "GRAY", xx[xx.CYAN = 12] = "CYAN", xx[xx.BROWN = 13] = "BROWN", xx[xx.BLUE = 14] = "BLUE", xx[xx.BLACK = 15] = "BLACK", xx
+      xT = function(TT) {
+        return TT[TT.YELLOW = 0] = "YELLOW", TT[TT.WHITE = 1] = "WHITE", TT[TT.RED = 2] = "RED", TT[TT.PURPLE = 3] = "PURPLE", TT[TT.PINK = 4] = "PINK", TT[TT.ORANGE = 5] = "ORANGE", TT[TT.MAGENTA = 6] = "MAGENTA", TT[TT.LIME = 7] = "LIME", TT[TT.LIGHT_GRAY = 8] = "LIGHT_GRAY", TT[TT.LIGHT_BLUE = 9] = "LIGHT_BLUE", TT[TT.GREEN = 10] = "GREEN", TT[TT.GRAY = 11] = "GRAY", TT[TT.CYAN = 12] = "CYAN", TT[TT.BROWN = 13] = "BROWN", TT[TT.BLUE = 14] = "BLUE", TT[TT.BLACK = 15] = "BLACK", TT
       }({}),
-      ox = function(xx) {
-        return xx[xx.ROTATION_1 = 0] = "ROTATION_1", xx[xx.ROTATION_2 = 1] = "ROTATION_2", xx[xx.ROTATION_3 = 2] = "ROTATION_3", xx[xx.ROTATION_4 = 3] = "ROTATION_4", xx
+      YT = function(TT) {
+        return TT[TT.ROTATION_1 = 0] = "ROTATION_1", TT[TT.ROTATION_2 = 1] = "ROTATION_2", TT[TT.ROTATION_3 = 2] = "ROTATION_3", TT[TT.ROTATION_4 = 3] = "ROTATION_4", TT
       }({}),
-      fx = function(xx) {
-        return xx[xx.KART = 0] = "KART", xx[xx.OFF_ROADER = 1] = "OFF_ROADER", xx[xx.CAR = 2] = "CAR", xx[xx.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", xx[xx.ARMORED_CAR = 4] = "ARMORED_CAR", xx[xx.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", xx[xx.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", xx[xx.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", xx
+      GT = function(TT) {
+        return TT[TT.KART = 0] = "KART", TT[TT.OFF_ROADER = 1] = "OFF_ROADER", TT[TT.CAR = 2] = "CAR", TT[TT.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", TT[TT.ARMORED_CAR = 4] = "ARMORED_CAR", TT[TT.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", TT[TT.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", TT[TT.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", TT
       }({});
-    Kx.DEFAULT, Kx.BOAT, rx.SPEED, Kx.GLIDER, vx.DIAMOND, Kx.BALLOON, Bx.BLACK, Kx.SLEEPING, ox.ROTATION_4, Kx.RIDING_MOB, Kx.CAR, fx.MOONSTONE_MINING_DRILL, Kx.HOVERCRAFT;
-    let cx = function(xx) {
-      return xx[xx.NORMAL = 0] = "NORMAL", xx[xx.GLIDING = 1] = "GLIDING", xx[xx.FLOATING = 2] = "FLOATING", xx
+    dT.DEFAULT, dT.BOAT, yT.SPEED, dT.GLIDER, rT.DIAMOND, dT.BALLOON, xT.BLACK, dT.SLEEPING, YT.ROTATION_4, dT.RIDING_MOB, dT.CAR, GT.MOONSTONE_MINING_DRILL, dT.HOVERCRAFT;
+    let oT = function(TT) {
+      return TT[TT.NORMAL = 0] = "NORMAL", TT[TT.GLIDING = 1] = "GLIDING", TT[TT.FLOATING = 2] = "FLOATING", TT
     }({})
   },
-  37426: () => {}
+  37305: () => {}
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

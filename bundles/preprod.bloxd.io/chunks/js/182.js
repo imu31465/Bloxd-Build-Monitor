@@ -1,187 +1,187 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  9076: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      forgetOwnShaderPack: () => ax,
-      forgetShaderPackActiveHint: () => Vx,
-      isOtherApiVersion: () => Fx,
-      isShaderPackActive: () => wx,
-      loadOwnShaderPack: () => ux,
-      pageShaderPackValidationVersion: () => Xx,
-      reconcileStoredShaderPackHint: () => gx,
-      removeShaderPack: () => Qx,
-      removeShaderPackIf: () => nx,
-      replaceShaderPack: () => tx,
-      restoreOwnShaderPack: () => Gx,
-      saveShaderPack: () => Sx,
-      saveShaderPackIfNone: () => Rx,
-      shaderPackNeedsCheck: () => qx,
-      storedPackOutcome: () => Dx,
-      storedShaderPackFiles: () => Zx,
-      switchShaderPack: () => dx,
-      toStoredShaderPack: () => Px
+  9068: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      forgetOwnShaderPack: () => uT,
+      forgetShaderPackActiveHint: () => KT,
+      isOtherApiVersion: () => LT,
+      isShaderPackActive: () => gT,
+      loadOwnShaderPack: () => MT,
+      pageShaderPackValidationVersion: () => ET,
+      reconcileStoredShaderPackHint: () => cT,
+      removeShaderPack: () => lT,
+      removeShaderPackIf: () => bT,
+      replaceShaderPack: () => kT,
+      restoreOwnShaderPack: () => DT,
+      saveShaderPack: () => ST,
+      saveShaderPackIfNone: () => fT,
+      shaderPackNeedsCheck: () => iT,
+      storedPackOutcome: () => eT,
+      storedShaderPackFiles: () => BT,
+      switchShaderPack: () => AT,
+      toStoredShaderPack: () => WT
     });
-    var Kx = Hx(5315),
-      rx = Hx(5312),
-      vx = Hx(42),
-      Bx = Hx(5283),
-      ox = Hx(1052),
-      fx = Hx(5337),
-      cx = Hx(5330),
-      Tx = Hx(5339);
-    const px = "shaderPackOwn";
-    let hx = null;
+    var dT = NT(5407),
+      yT = NT(5405),
+      rT = NT(46),
+      xT = NT(5374),
+      YT = NT(1074),
+      GT = NT(5427),
+      oT = NT(5418),
+      VT = NT(5436);
+    const hT = "shaderPackOwn";
+    let mT = null;
 
-    function Px(xx, Ex, Hx) {
+    function WT(TT, wT, NT) {
       return {
-        manifest: xx.manifest,
-        files: (0, Kx.C)(xx.files),
-        validation: Ex,
-        ...Hx && {
-          listing: Hx
+        manifest: TT.manifest,
+        files: (0, dT.y)(TT.files),
+        validation: wT,
+        ...NT && {
+          listing: NT
         }
       }
     }
 
-    function Zx(xx) {
-      return Object.keys(xx.files).map((Ex => ({
-        path: Ex,
-        source: xx.files[Ex]
+    function BT(TT) {
+      return Object.keys(TT.files).map((wT => ({
+        path: wT,
+        source: TT.files[wT]
       })))
     }
-    let jx = Promise.resolve();
+    let FT = Promise.resolve();
 
-    function Yx(xx) {
-      const Ex = jx.then(xx);
-      return jx = Ex.catch((() => {})), Ex
+    function RT(TT) {
+      const wT = FT.then(TT);
+      return FT = wT.catch((() => {})), wT
     }
 
-    function Sx(xx, Ex) {
-      return Yx((async () => {
-        const Hx = await Ax(xx, Ex);
-        return Hx && void 0 === xx.preset && await vx.h.removeItem(px), Hx
+    function ST(TT, wT) {
+      return RT((async () => {
+        const NT = await XT(TT, wT);
+        return NT && void 0 === TT.preset && await rT.e.removeItem(hT), NT
       }))
     }
 
-    function dx(xx, Ex) {
-      return Yx((async () => {
-        const Hx = await (0, cx.g)(!0);
-        return !(null !== Hx && void 0 === Hx.preset && !await vx.h.setItem(px, Hx)) && (null === xx ? (await bx(), !0) : Ax(xx, Ex))
+    function AT(TT, wT) {
+      return RT((async () => {
+        const NT = await (0, oT.g)(!0);
+        return !(null !== NT && void 0 === NT.preset && !await rT.e.setItem(hT, NT)) && (null === TT ? (await UT(), !0) : XT(TT, wT))
       }))
     }
 
-    function Gx(xx) {
-      return Yx((async () => {
-        var Ex;
-        const Hx = null !== (Ex = await vx.h.getItem(px)) && void 0 !== Ex ? Ex : null;
-        return null !== Hx && await Ax(Hx, xx) ? (await vx.h.removeItem(px), Hx) : null
+    function DT(TT) {
+      return RT((async () => {
+        var wT;
+        const NT = null !== (wT = await rT.e.getItem(hT)) && void 0 !== wT ? wT : null;
+        return null !== NT && await XT(NT, TT) ? (await rT.e.removeItem(hT), NT) : null
       }))
     }
-    async function ux() {
-      var xx;
-      return null !== (xx = await vx.h.getItem(px)) && void 0 !== xx ? xx : null
+    async function MT() {
+      var TT;
+      return null !== (TT = await rT.e.getItem(hT)) && void 0 !== TT ? TT : null
     }
 
-    function ax() {
-      return Yx((async () => {
-        await vx.h.removeItem(px)
-      }))
-    }
-
-    function Rx(xx, Ex) {
-      return Yx((async () => null === await (0, cx.g)(!0) && Ax(xx, Ex)))
-    }
-
-    function tx(xx, Ex, Hx) {
-      return Yx((async () => JSON.stringify(await (0, cx.g)()) === JSON.stringify(xx) && (null === Ex ? (await bx(), !0) : Ax(Ex, Hx))))
-    }
-    async function Ax(xx, Ex) {
-      const Hx = await vx.h.setItem(cx.e, xx);
-      return Hx && Ix(xx, Ex), Hx
-    }
-    async function bx() {
-      await vx.h.removeItem(cx.e), (0, ox.g)(null)
-    }
-
-    function Qx() {
-      return Yx(bx)
-    }
-
-    function nx(xx) {
-      return Yx((async () => {
-        const Ex = await (0, cx.g)(!0);
-        return !(null === Ex || !xx(Ex)) && (await bx(), !0)
+    function uT() {
+      return RT((async () => {
+        await rT.e.removeItem(hT)
       }))
     }
 
-    function wx(xx, Ex) {
-      return "active" === Dx(xx, Ex).kind
+    function fT(TT, wT) {
+      return RT((async () => null === await (0, oT.g)(!0) && XT(TT, wT)))
     }
 
-    function Dx(xx, Ex) {
-      var Hx;
-      if (null === xx) return {
+    function kT(TT, wT, NT) {
+      return RT((async () => JSON.stringify(await (0, oT.g)()) === JSON.stringify(TT) && (null === wT ? (await UT(), !0) : XT(wT, NT))))
+    }
+    async function XT(TT, wT) {
+      const NT = await rT.e.setItem(oT.d, TT);
+      return NT && jT(TT, wT), NT
+    }
+    async function UT() {
+      await rT.e.removeItem(oT.d), (0, YT.f)(null)
+    }
+
+    function lT() {
+      return RT(UT)
+    }
+
+    function bT(TT) {
+      return RT((async () => {
+        const wT = await (0, oT.g)(!0);
+        return !(null === wT || !TT(wT)) && (await UT(), !0)
+      }))
+    }
+
+    function gT(TT, wT) {
+      return "active" === eT(TT, wT).kind
+    }
+
+    function eT(TT, wT) {
+      var NT;
+      if (null === TT) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, Bx.e)(xx)) return {
+      if ((0, xT.f)(TT)) return {
         kind: "active"
       };
-      if (Fx(xx)) return {
+      if (LT(TT)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Hx = xx.validation) || void 0 === Hx ? void 0 : Hx.ok) && (xx.validation.failedInGame || !xx.validation.fromRecheck)) return {
+      if (!1 === (null === (NT = TT.validation) || void 0 === NT ? void 0 : NT.ok) && (TT.validation.failedInGame || !TT.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === Ex) return {
+      if (null === wT) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Kx = qx(xx, Ex);
-      return !Kx && xx.validation.ok ? {
+      const dT = iT(TT, wT);
+      return !dT && TT.validation.ok ? {
         kind: "active"
-      } : void 0 !== xx.preset ? {
+      } : void 0 !== TT.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Kx ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: dT ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function Fx(xx) {
-      return !(0, rx.f)(xx.manifest.apiVersion)
+    function LT(TT) {
+      return !(0, yT.j)(TT.manifest.apiVersion)
     }
 
-    function Xx(xx) {
-      return hx ??= xx.Rk((0, Tx.shaderPackTextures)()), hx
+    function ET(TT) {
+      return mT ??= TT.eZ((0, VT.shaderPackTextures)()), mT
     }
 
-    function qx(xx, Ex) {
-      var Hx;
-      return (null === (Hx = xx.validation) || void 0 === Hx ? void 0 : Hx.headerVersion) !== Xx(Ex)
+    function iT(TT, wT) {
+      var NT;
+      return (null === (NT = TT.validation) || void 0 === NT ? void 0 : NT.headerVersion) !== ET(wT)
     }
 
-    function gx(xx) {
-      return Yx((async () => {
-        const Ex = await (0, cx.g)(!0);
-        (null !== xx || null !== Ex && null !== (0, Bx.f)(Ex)) && Ix(Ex, xx)
+    function cT(TT) {
+      return RT((async () => {
+        const wT = await (0, oT.g)(!0);
+        (null !== TT || null !== wT && null !== (0, xT.h)(wT)) && jT(wT, TT)
       }))
     }
 
-    function Vx() {
-      return Yx((async () => {
-        (0, ox.g)(null)
+    function KT() {
+      return RT((async () => {
+        (0, YT.f)(null)
       }))
     }
 
-    function Ix(xx, Ex) {
-      null !== xx && wx(xx, Ex) && !(0, fx.shaderPackPresetTestStopsForcing)(xx) ? (0, ox.g)(null !== (0, Bx.f)(xx) ? "builtIn" : "active") : (0, ox.g)(null)
+    function jT(TT, wT) {
+      null !== TT && gT(TT, wT) && !(0, GT.shaderPackPresetTestStopsForcing)(TT) ? (0, YT.f)(null !== (0, xT.h)(TT) ? "builtIn" : "active") : (0, YT.f)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

@@ -1,78 +1,106 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  41309: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      playDocsSound: () => fx
+  41998: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      reportShaderPackCouldntRun: () => hT,
+      reportShaderPackFailedInGame: () => mT,
+      reportShaderPackSession: () => WT
     });
-    var Kx = Hx(7234),
-      rx = Hx(12032),
-      vx = Hx(1404),
-      Bx = Hx(12026);
-    const ox = new Map;
+    var dT = NT(714),
+      yT = NT(869),
+      rT = NT(1865),
+      xT = NT(2279),
+      YT = NT(1876),
+      GT = NT(40218),
+      oT = NT(1205),
+      VT = NT(5364);
 
-    function fx(xx, Ex, Hx, fx, cx) {
-      let Tx, px = 0;
-      if (Ex) Tx = new Kx.Howl({
-        src: [`${vx.clientSideServerUrls.staticUrl}/sounds/music/${xx}.mp3`],
-        html5: !0,
-        volume: Hx
-      });
-      else {
-        const Ex = (0, rx.s)(xx);
-        px = Ex.ms / 1e3, Tx = ox.get(xx), Tx || (Tx = new Kx.Howl({
-          src: [...Ex.src],
-          volume: 1
-        }), ox.set(xx, Tx))
-      }
-      const hx = Ex ? Tx.play() : Tx.play(Bx.d);
-      Tx.volume(Hx, hx), fx > 0 && Tx.seek(fx, hx);
-      const Px = () => {
-        const xx = Tx.duration();
-        return Ex || xx > 0 ? xx : px
-      };
-      let Zx = !1;
-      const jx = xx => {
-          Zx || (Zx = !0, Tx.off("play", Yx, hx), Tx.off("end", Sx, hx), Tx.off("loaderror", Gx), Tx.off("playerror", dx, hx), Ex && Tx.unload(), cx.onEnd(xx))
-        },
-        Yx = () => {
-          cx.onPlay(Px())
-        },
-        Sx = () => {
-          jx(!1)
-        },
-        dx = (Ex, Hx) => {
-          console.error(`Could not play docs sound ${xx}`, Hx), jx(!0)
-        },
-        Gx = (Hx, Kx) => {
-          Ex || ox.get(xx) !== Tx || (ox.delete(xx), Tx.unload()), dx(Hx, Kx)
-        };
-      return Tx.on("play", Yx, hx), Tx.once("end", Sx, hx), Tx.once("loaderror", Gx), Tx.once("playerror", dx, hx), {
-        pause: () => {
-          Tx.pause(hx)
-        },
-        resume: () => {
-          Tx.play(hx)
-        },
-        seek: xx => {
-          const Ex = Px(),
-            Hx = Math.max(xx, 0);
-          Tx.seek(Ex > 0 ? Math.min(Hx, Ex) : Hx, hx)
-        },
-        kG: () => {
-          const xx = Tx.seek(hx);
-          return "number" === typeof xx ? Math.max(0, xx) : 0
-        },
-        getDuration: Px,
-        setVolume: xx => {
-          Tx.volume(xx, hx)
-        },
-        stop: () => {
-          Zx || (Tx.stop(hx), jx(!1))
+    function hT(TT) {
+      (0, xT.reportClientError)("matchmake_failed", TT, dT.r[dT.r.SHADER_PACK])
+    }
+
+    function mT() {
+      hT("shaderPack:failedToCompile"), VT.shaderPackPage.loadActivePreset().then((async TT => {
+        if (null !== TT && void 0 !== TT && TT.presetCopy) {
+          const {
+            turnOffFailedPreset: wT
+          } = await NT.e(174).then((() => NT(9064)));
+          await wT(TT.presetCopy)
         }
-      }
+      })).catch((TT => {
+        console.error("Failed to turn off the shader pack preset", TT)
+      }))
+    }
+    async function WT(TT, wT) {
+      var NT;
+      const dT = null === (NT = await VT.shaderPackPage.preload()) || void 0 === NT ? void 0 : NT.listing,
+        xT = (0, GT.d)();
+      dT && null !== xT && await YT.e.reportShaderPackSession(TT, {
+        packId: dT.packId,
+        sourceHash: dT.sourceHash,
+        game: (0, rT.e)(wT, yT.D, "other"),
+        playSessionId: xT,
+        visitSessionId: (0, oT.getVisitSessionId)()
+      })
+    }
+  },
+  40218: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => mT,
+      g: () => VT,
+      k: () => WT,
+      l: () => hT
+    });
+    var dT = NT(433),
+      yT = NT(1111),
+      rT = NT(1211),
+      xT = NT(46);
+    const YT = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      GT = "playSessionGameNameWithVariation",
+      oT = "wasMatchmakePlayer";
+
+    function VT() {
+      let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k;
+      (0, rT.j)(TT, YT)
+    }
+
+    function hT() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k).setItem(oT, !0)
+    }
+
+    function mT() {
+      let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k;
+      return (0, rT.d)(TT, YT)
+    }
+
+    function WT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xT.k;
+      const NT = (0, rT.d)(wT, YT),
+        VT = function(TT) {
+          const wT = TT.getItem(GT);
+          return "string" !== typeof wT ? null : wT
+        }(wT),
+        hT = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k).getItem(oT)
+        }(wT);
+      let mT;
+      return mT = null !== NT && null !== VT && (0, rT.f)(wT, YT) && function(TT, wT, NT) {
+          const yT = (0, dT._b)(TT),
+            rT = (0, dT._b)(wT),
+            xT = (0, dT.Ub)(TT),
+            YT = (0, dT.Ub)(wT);
+          return !(yT !== rT || !NT) || yT === rT && xT === YT
+        }(VT, TT, hT) ? NT : (0, yT.e)(), (0, rT.k)(wT, YT, mT), wT.setItem(GT, TT),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xT.k).removeItem(oT)
+        }(wT), mT
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

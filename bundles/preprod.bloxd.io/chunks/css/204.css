@@ -562,7 +562,24 @@
 
 .BedwarsTopHud .BedwarsPhaseRow {
   display: flex;
-  gap: max(.35rem, 3px)
+  flex-wrap: wrap;
+  gap: max(.35rem, 3px);
+  justify-content: center
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .BedwarsTopHud .BedwarsPhaseRow.Events {
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: calc((max(2.6rem, 24px) + 1px + .25rem)*2 + max(.35rem, 3px))
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px)and (pointer:coarse) {
+  .BedwarsTopHud .BedwarsPhaseRow.Events {
+    min-height: calc(42px + .5rem + max(.35rem, 3px))
+  }
 }
 
 .BedwarsTopHud .BedwarsPhaseChip {
@@ -637,6 +654,32 @@
 
 .BedwarsTopHud .BedwarsPhaseChip.Pulse {
   animation: BedwarsPulse 1s ease-in-out infinite
+}
+
+.BedwarsTopHud .BedwarsPhaseChip.BedwarsEventChip .BedwarsEventIcon {
+  display: flex;
+  font-size: max(1.7rem, 16px)
+}
+
+@media(pointer:coarse)and (orientation:landscape)and (max-height:500px) {
+  .BedwarsTopHud .BedwarsPhaseChip.BedwarsEventChip .BedwarsEventIcon {
+    font-size: 13px
+  }
+}
+
+@media(pointer:coarse)and (orientation:portrait)and (max-width:600px) {
+  .BedwarsTopHud .BedwarsPhaseChip.BedwarsEventChip .BedwarsEventIcon {
+    font-size: 13px
+  }
+}
+
+.BedwarsTopHud .BedwarsPhaseChip.BedwarsEventChip .BedwarsEventName {
+  color: var(--event)
+}
+
+.BedwarsTopHud .BedwarsPhaseChip.BedwarsEventChip .BedwarsEventSafe,
+.BedwarsTopHud .BedwarsPhaseChip.BedwarsEventChip .BedwarsEventSafeIcon {
+  color: #1dd06d
 }
 
 .BedwarsTopHud .BedwarsToastSlot {

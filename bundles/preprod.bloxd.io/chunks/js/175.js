@@ -1,766 +1,766 @@
 export const id = 175;
 export const ids = [175];
 export const modules = {
-  9037: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      loadPageShaderPackCompiler: () => ZE
+  9037: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      loadPageShaderPackCompiler: () => Bw
     });
-    var Kx = {};
-    Hx.r(Kx), Hx.d(Kx, {
-      pN: () => rx,
-      Zk: () => vx,
-      default: () => Lx,
-      hN: () => Bx,
-      lN: () => ox,
-      initSync: () => mx,
-      HE: () => fx,
-      Yk: () => cx,
-      yN: () => Tx,
-      JN: () => px,
-      Aq: () => hx,
-      mN: () => Px,
-      Rk: () => Zx,
-      iN: () => jx
+    var dT = {};
+    NT.r(dT), NT.d(dT, {
+      f_: () => yT,
+      VZ: () => rT,
+      default: () => JT,
+      k_: () => xT,
+      U_: () => YT,
+      initSync: () => vT,
+      sw: () => GT,
+      uZ: () => oT,
+      l_: () => VT,
+      b_: () => hT,
+      Fq: () => mT,
+      L_: () => WT,
+      eZ: () => BT,
+      E_: () => FT
     });
-    class rx {
-      static __wrap(xx) {
-        const Ex = Object.create(rx.prototype);
-        return Ex.__wbg_ptr = xx, Sx.register(Ex, Ex.__wbg_ptr, Ex), Ex
+    class yT {
+      static __wrap(TT) {
+        const wT = Object.create(yT.prototype);
+        return wT.__wbg_ptr = TT, ST.register(wT, wT.__wbg_ptr, wT), wT
       }
       __destroy_into_raw() {
-        const xx = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Sx.unregister(this), xx
+        const TT = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, ST.unregister(this), TT
       }
       free() {
-        const xx = this.__destroy_into_raw();
-        Mx.tfMG(xx, 0)
+        const TT = this.__destroy_into_raw();
+        aT.AOsu(TT, 0)
       }
-      get zN() {
-        let xx, Ex;
+      get i_() {
+        let TT, wT;
         try {
-          const Hx = Mx.ruXV(this.__wbg_ptr);
-          return xx = Hx[0], Ex = Hx[1], tx(Hx[0], Hx[1])
+          const NT = aT.LlQK(this.__wbg_ptr);
+          return TT = NT[0], wT = NT[1], kT(NT[0], NT[1])
         } finally {
-          Mx.a1gn(xx, Ex, 1)
+          aT.mwki(TT, wT, 1)
         }
       }
       get features() {
-        const xx = Mx.bMkl(this.__wbg_ptr);
-        var Ex = Gx(xx[0], xx[1]);
-        return Mx.a1gn(xx[0], 4 * xx[1], 4), Ex
+        const TT = aT.gztH(this.__wbg_ptr);
+        var wT = DT(TT[0], TT[1]);
+        return aT.mwki(TT[0], 4 * TT[1], 4), wT
       }
       get hooks() {
-        const xx = Mx.MrFv(this.__wbg_ptr);
-        var Ex = ux(xx[0], xx[1]).slice();
-        return Mx.a1gn(xx[0], 1 * xx[1], 1), Ex
+        const TT = aT.Vcvz(this.__wbg_ptr);
+        var wT = MT(TT[0], TT[1]).slice();
+        return aT.mwki(TT[0], 1 * TT[1], 1), wT
       }
-      mapValidationMessage(xx, Ex, Hx, Kx, rx) {
-        let vx, Bx;
+      mapValidationMessage(TT, wT, NT, dT, yT) {
+        let rT, xT;
         try {
-          const cx = Mx.aVVA(this.__wbg_ptr, xx, Ex, Hx, dx(Kx), dx(rx));
-          var ox = cx[0],
-            fx = cx[1];
-          if (cx[3]) throw ox = 0, fx = 0, gx(cx[2]);
-          return vx = ox, Bx = fx, tx(ox, fx)
+          const oT = aT.hrP6(this.__wbg_ptr, TT, wT, NT, AT(dT), AT(yT));
+          var YT = oT[0],
+            GT = oT[1];
+          if (oT[3]) throw YT = 0, GT = 0, cT(oT[2]);
+          return rT = YT, xT = GT, kT(YT, GT)
         } finally {
-          Mx.a1gn(vx, Bx, 1)
+          aT.mwki(rT, xT, 1)
         }
       }
       get moduleCodes() {
-        const xx = Mx.QhQs(this.__wbg_ptr);
-        var Ex = Gx(xx[0], xx[1]);
-        return Mx.a1gn(xx[0], 4 * xx[1], 4), Ex
+        const TT = aT.Ija0(this.__wbg_ptr);
+        var wT = DT(TT[0], TT[1]);
+        return aT.mwki(TT[0], 4 * TT[1], 4), wT
       }
-      get rC() {
-        let xx, Ex;
+      get j_() {
+        let TT, wT;
         try {
-          const Hx = Mx.dh9Z(this.__wbg_ptr);
-          return xx = Hx[0], Ex = Hx[1], tx(Hx[0], Hx[1])
+          const NT = aT.Feyj(this.__wbg_ptr);
+          return TT = NT[0], wT = NT[1], kT(NT[0], NT[1])
         } finally {
-          Mx.a1gn(xx, Ex, 1)
+          aT.mwki(TT, wT, 1)
         }
       }
       get reads() {
-        const xx = Mx.Z2TK(this.__wbg_ptr);
-        var Ex = Gx(xx[0], xx[1]);
-        return Mx.a1gn(xx[0], 4 * xx[1], 4), Ex
+        const TT = aT.VBAh(this.__wbg_ptr);
+        var wT = DT(TT[0], TT[1]);
+        return aT.mwki(TT[0], 4 * TT[1], 4), wT
       }
       get validationModuleCodes() {
-        const xx = Mx.wXQr(this.__wbg_ptr);
-        var Ex = Gx(xx[0], xx[1]);
-        return Mx.a1gn(xx[0], 4 * xx[1], 4), Ex
+        const TT = aT.ey7u(this.__wbg_ptr);
+        var wT = DT(TT[0], TT[1]);
+        return aT.mwki(TT[0], 4 * TT[1], 4), wT
       }
       get validationModuleKeys() {
-        const xx = Mx.PKQx(this.__wbg_ptr);
-        var Ex = ux(xx[0], xx[1]).slice();
-        return Mx.a1gn(xx[0], 1 * xx[1], 1), Ex
+        const TT = aT.KJh1(this.__wbg_ptr);
+        var wT = MT(TT[0], TT[1]).slice();
+        return aT.mwki(TT[0], 1 * TT[1], 1), wT
       }
       get variantFlags() {
-        const xx = Mx.EJTN(this.__wbg_ptr);
-        var Ex, Hx, Kx = (Ex = xx[0], Hx = xx[1], Ex >>>= 0, (null !== Ax && 0 !== Ax.byteLength || (Ax = new Uint16Array(Mx.memory.buffer)), Ax).subarray(Ex / 2, Ex / 2 + Hx)).slice();
-        return Mx.a1gn(xx[0], 2 * xx[1], 2), Kx
+        const TT = aT.zKDk(this.__wbg_ptr);
+        var wT, NT, dT = (wT = TT[0], NT = TT[1], wT >>>= 0, (null !== XT && 0 !== XT.byteLength || (XT = new Uint16Array(aT.memory.buffer)), XT).subarray(wT / 2, wT / 2 + NT)).slice();
+        return aT.mwki(TT[0], 2 * TT[1], 2), dT
       }
-      get fC() {
-        let xx, Ex;
+      get P_() {
+        let TT, wT;
         try {
-          const Hx = Mx.o85i(this.__wbg_ptr);
-          return xx = Hx[0], Ex = Hx[1], tx(Hx[0], Hx[1])
+          const NT = aT.G48H(this.__wbg_ptr);
+          return TT = NT[0], wT = NT[1], kT(NT[0], NT[1])
         } finally {
-          Mx.a1gn(xx, Ex, 1)
+          aT.mwki(TT, wT, 1)
         }
       }
     }
 
-    function vx(xx, Ex, Hx, Kx, vx, Bx, ox) {
-      const fx = qx(xx, Mx.EJPU),
-        cx = Jx,
-        Tx = qx(Ex, Mx.EJPU),
-        px = Jx,
-        hx = qx(Hx, Mx.EJPU),
-        Px = Jx,
-        Zx = Xx(Kx, Mx.EJPU),
-        jx = Jx,
-        Yx = qx(vx, Mx.EJPU),
-        Sx = Jx,
-        dx = qx(Bx, Mx.EJPU),
-        Gx = Jx,
-        ux = qx(ox, Mx.EJPU),
-        ax = Jx,
-        Rx = Mx.sVuF(fx, cx, Tx, px, hx, Px, Zx, jx, Yx, Sx, dx, Gx, ux, ax);
-      if (Rx[2]) throw gx(Rx[1]);
-      return rx.__wrap(Rx[0])
+    function rT(TT, wT, NT, dT, rT, xT, YT) {
+      const GT = iT(TT, aT.knaG),
+        oT = pT,
+        VT = iT(wT, aT.knaG),
+        hT = pT,
+        mT = iT(NT, aT.knaG),
+        WT = pT,
+        BT = ET(dT, aT.knaG),
+        FT = pT,
+        RT = iT(rT, aT.knaG),
+        ST = pT,
+        AT = iT(xT, aT.knaG),
+        DT = pT,
+        MT = iT(YT, aT.knaG),
+        uT = pT,
+        fT = aT.gZ2D(GT, oT, VT, hT, mT, WT, BT, FT, RT, ST, AT, DT, MT, uT);
+      if (fT[2]) throw cT(fT[1]);
+      return yT.__wrap(fT[0])
     }
 
-    function Bx() {
-      const xx = Mx.EoIK();
-      var Ex = Gx(xx[0], xx[1]);
-      return Mx.a1gn(xx[0], 4 * xx[1], 4), Ex
+    function xT() {
+      const TT = aT.CheP();
+      var wT = DT(TT[0], TT[1]);
+      return aT.mwki(TT[0], 4 * TT[1], 4), wT
     }
 
-    function ox() {
-      const xx = Mx.jm6x();
-      var Ex = Gx(xx[0], xx[1]);
-      return Mx.a1gn(xx[0], 4 * xx[1], 4), Ex
+    function YT() {
+      const TT = aT.Zq3V();
+      var wT = DT(TT[0], TT[1]);
+      return aT.mwki(TT[0], 4 * TT[1], 4), wT
     }
 
-    function fx() {
-      Mx.W04x()
+    function GT() {
+      aT.FxcC()
     }
 
-    function cx(xx, Ex, Hx, Kx, rx) {
-      let vx, Bx;
+    function oT(TT, wT, NT, dT, yT) {
+      let rT, xT;
       try {
-        const cx = qx(xx, Mx.EJPU),
-          Tx = Jx,
-          px = Xx(Ex, Mx.EJPU),
-          hx = Jx,
-          Px = qx(Hx, Mx.EJPU),
-          Zx = Jx,
-          jx = Xx(Kx, Mx.EJPU),
-          Yx = Jx,
-          Sx = function(xx, Ex) {
-            const Hx = Ex(1 * xx.length, 1) >>> 0;
-            return nx().set(xx, Hx / 1), Jx = xx.length, Hx
-          }(rx, Mx.EJPU),
-          dx = Jx,
-          Gx = Mx.j08Q(cx, Tx, px, hx, Px, Zx, jx, Yx, Sx, dx);
-        var ox = Gx[0],
-          fx = Gx[1];
-        if (Gx[3]) throw ox = 0, fx = 0, gx(Gx[2]);
-        return vx = ox, Bx = fx, tx(ox, fx)
+        const oT = iT(TT, aT.knaG),
+          VT = pT,
+          hT = ET(wT, aT.knaG),
+          mT = pT,
+          WT = iT(NT, aT.knaG),
+          BT = pT,
+          FT = ET(dT, aT.knaG),
+          RT = pT,
+          ST = function(TT, wT) {
+            const NT = wT(1 * TT.length, 1) >>> 0;
+            return bT().set(TT, NT / 1), pT = TT.length, NT
+          }(yT, aT.knaG),
+          AT = pT,
+          DT = aT.jhTr(oT, VT, hT, mT, WT, BT, FT, RT, ST, AT);
+        var YT = DT[0],
+          GT = DT[1];
+        if (DT[3]) throw YT = 0, GT = 0, cT(DT[2]);
+        return rT = YT, xT = GT, kT(YT, GT)
       } finally {
-        Mx.a1gn(vx, Bx, 1)
+        aT.mwki(rT, xT, 1)
       }
     }
 
-    function Tx() {
-      let xx, Ex;
+    function VT() {
+      let TT, wT;
       try {
-        const Hx = Mx.rREx();
-        return xx = Hx[0], Ex = Hx[1], tx(Hx[0], Hx[1])
+        const NT = aT.Onkd();
+        return TT = NT[0], wT = NT[1], kT(NT[0], NT[1])
       } finally {
-        Mx.a1gn(xx, Ex, 1)
+        aT.mwki(TT, wT, 1)
       }
     }
 
-    function px(xx) {
-      let Ex, Hx;
+    function hT(TT) {
+      let wT, NT;
       try {
-        const vx = Mx.MhZx(xx);
-        var Kx = vx[0],
-          rx = vx[1];
-        if (vx[3]) throw Kx = 0, rx = 0, gx(vx[2]);
-        return Ex = Kx, Hx = rx, tx(Kx, rx)
+        const rT = aT.lBjT(TT);
+        var dT = rT[0],
+          yT = rT[1];
+        if (rT[3]) throw dT = 0, yT = 0, cT(rT[2]);
+        return wT = dT, NT = yT, kT(dT, yT)
       } finally {
-        Mx.a1gn(Ex, Hx, 1)
+        aT.mwki(wT, NT, 1)
       }
     }
 
-    function hx() {
-      return Mx.u8eJ() >>> 0
+    function mT() {
+      return aT.Wgkg() >>> 0
     }
 
-    function Px() {
-      let xx, Ex;
+    function WT() {
+      let TT, wT;
       try {
-        const Hx = Mx.OmOT();
-        return xx = Hx[0], Ex = Hx[1], tx(Hx[0], Hx[1])
+        const NT = aT.cxhT();
+        return TT = NT[0], wT = NT[1], kT(NT[0], NT[1])
       } finally {
-        Mx.a1gn(xx, Ex, 1)
+        aT.mwki(TT, wT, 1)
       }
     }
 
-    function Zx(xx, Ex) {
-      let Hx, Kx;
+    function BT(TT, wT) {
+      let NT, dT;
       try {
-        const Bx = qx(xx, Mx.EJPU),
-          ox = Jx,
-          fx = Xx(Ex, Mx.EJPU),
-          cx = Jx,
-          Tx = Mx.aSyI(Bx, ox, fx, cx);
-        var rx = Tx[0],
-          vx = Tx[1];
-        if (Tx[3]) throw rx = 0, vx = 0, gx(Tx[2]);
-        return Hx = rx, Kx = vx, tx(rx, vx)
+        const xT = iT(TT, aT.knaG),
+          YT = pT,
+          GT = ET(wT, aT.knaG),
+          oT = pT,
+          VT = aT.wenI(xT, YT, GT, oT);
+        var yT = VT[0],
+          rT = VT[1];
+        if (VT[3]) throw yT = 0, rT = 0, cT(VT[2]);
+        return NT = yT, dT = rT, kT(yT, rT)
       } finally {
-        Mx.a1gn(Hx, Kx, 1)
+        aT.mwki(NT, dT, 1)
       }
     }
 
-    function jx(xx) {
-      let Ex, Hx;
+    function FT(TT) {
+      let wT, NT;
       try {
-        const vx = Mx.NmZI(dx(xx));
-        var Kx = vx[0],
-          rx = vx[1];
-        if (vx[3]) throw Kx = 0, rx = 0, gx(vx[2]);
-        return Ex = Kx, Hx = rx, tx(Kx, rx)
+        const rT = aT.pK6i(AT(TT));
+        var dT = rT[0],
+          yT = rT[1];
+        if (rT[3]) throw dT = 0, yT = 0, cT(rT[2]);
+        return wT = dT, NT = yT, kT(dT, yT)
       } finally {
-        Mx.a1gn(Ex, Hx, 1)
+        aT.mwki(wT, NT, 1)
       }
     }
 
-    function Yx() {
+    function RT() {
       return {
         __proto__: null,
-        PLvL: {
+        jC3l: {
           __proto__: null,
-          EpF0: function(xx, Ex) {
-            return dx(Error(tx(xx, Ex)))
+          yGLo: function(TT, wT) {
+            return AT(Error(kT(TT, wT)))
           },
-          i2DX: function(xx) {
-            return null === wx(xx)
+          r5OC: function(TT) {
+            return null === gT(TT)
           },
-          Hl73: function(xx) {
-            return "string" === typeof wx(xx)
+          audY: function(TT) {
+            return "string" === typeof gT(TT)
           },
-          oSQj: function(xx, Ex) {
-            const Hx = wx(Ex),
-              Kx = "string" === typeof Hx ? Hx : void 0;
-            var rx, vx = void 0 === (rx = Kx) || null === rx ? 0 : function(xx, Ex, Hx) {
-                if (void 0 === Hx) {
-                  const Hx = yx.encode(xx),
-                    Kx = Ex(Hx.length, 1) >>> 0;
-                  return nx().subarray(Kx, Kx + Hx.length).set(Hx), Jx = Hx.length, Kx
+          jl40: function(TT, wT) {
+            const NT = gT(wT),
+              dT = "string" === typeof NT ? NT : void 0;
+            var yT, rT = void 0 === (yT = dT) || null === yT ? 0 : function(TT, wT, NT) {
+                if (void 0 === NT) {
+                  const NT = qT.encode(TT),
+                    dT = wT(NT.length, 1) >>> 0;
+                  return bT().subarray(dT, dT + NT.length).set(NT), pT = NT.length, dT
                 }
-                let Kx = xx.length,
-                  rx = Ex(Kx, 1) >>> 0;
-                const vx = nx();
-                let Bx = 0;
-                for (; Bx < Kx; Bx++) {
-                  const Ex = xx.charCodeAt(Bx);
-                  if (Ex > 127) break;
-                  vx[rx + Bx] = Ex
+                let dT = TT.length,
+                  yT = wT(dT, 1) >>> 0;
+                const rT = bT();
+                let xT = 0;
+                for (; xT < dT; xT++) {
+                  const wT = TT.charCodeAt(xT);
+                  if (wT > 127) break;
+                  rT[yT + xT] = wT
                 }
-                if (Bx !== Kx) {
-                  0 !== Bx && (xx = xx.slice(Bx)), rx = Hx(rx, Kx, Kx = Bx + 3 * xx.length, 1) >>> 0;
-                  const Ex = nx().subarray(rx + Bx, rx + Kx);
-                  Bx += yx.encodeInto(xx, Ex).written, rx = Hx(rx, Kx, Bx, 1) >>> 0
+                if (xT !== dT) {
+                  0 !== xT && (TT = TT.slice(xT)), yT = NT(yT, dT, dT = xT + 3 * TT.length, 1) >>> 0;
+                  const wT = bT().subarray(yT + xT, yT + dT);
+                  xT += qT.encodeInto(TT, wT).written, yT = NT(yT, dT, xT, 1) >>> 0
                 }
-                return Jx = Bx, rx
-              }(Kx, Mx.EJPU, Mx.KhDa),
-              Bx = Jx;
-            Rx().setInt32(xx + 4, Bx, !0), Rx().setInt32(xx + 0, vx, !0)
+                return pT = xT, yT
+              }(dT, aT.knaG, aT.FK7B),
+              xT = pT;
+            fT().setInt32(TT + 4, xT, !0), fT().setInt32(TT + 0, rT, !0)
           },
-          vCes: function(xx, Ex) {
-            throw new Error(tx(xx, Ex))
+          rIQi: function(TT, wT) {
+            throw new Error(kT(TT, wT))
           },
-          qvXC: function(xx, Ex) {
-            return wx(xx).charCodeAt(Ex >>> 0)
+          tKQk: function(TT, wT) {
+            return gT(TT).charCodeAt(wT >>> 0)
           },
-          wYtk: function(xx, Ex) {
-            console.error(tx(xx, Ex))
+          RWhB: function(TT, wT) {
+            console.error(kT(TT, wT))
           },
-          mnDD: function(xx) {
-            return wx(xx).length
+          JDqT: function(TT) {
+            return gT(TT).length
           },
-          DYwr: function(xx, Ex) {
-            return dx(tx(xx, Ex))
+          ozyi: function(TT, wT) {
+            return AT(kT(TT, wT))
           },
-          uL0R: function(xx) {
-            gx(xx)
+          QXwX: function(TT) {
+            cT(TT)
           }
         }
       }
     }
-    Symbol.dispose && (rx.prototype[Symbol.dispose] = rx.prototype.free);
-    const Sx = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (yT.prototype[Symbol.dispose] = yT.prototype.free);
+    const ST = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((xx => Mx.tfMG(xx, 1)));
+    } : new FinalizationRegistry((TT => aT.AOsu(TT, 1)));
 
-    function dx(xx) {
-      Fx === Dx.length && Dx.push(Dx.length + 1);
-      const Ex = Fx;
-      return Fx = Dx[Ex], Dx[Ex] = xx, Ex
+    function AT(TT) {
+      LT === eT.length && eT.push(eT.length + 1);
+      const wT = LT;
+      return LT = eT[wT], eT[wT] = TT, wT
     }
 
-    function Gx(xx, Ex) {
-      xx >>>= 0;
-      const Hx = Rx(),
-        Kx = [];
-      for (let rx = xx; rx < xx + 4 * Ex; rx += 4) Kx.push(gx(Hx.getUint32(rx, !0)));
-      return Kx
+    function DT(TT, wT) {
+      TT >>>= 0;
+      const NT = fT(),
+        dT = [];
+      for (let yT = TT; yT < TT + 4 * wT; yT += 4) dT.push(cT(NT.getUint32(yT, !0)));
+      return dT
     }
 
-    function ux(xx, Ex) {
-      return xx >>>= 0, nx().subarray(xx / 1, xx / 1 + Ex)
+    function MT(TT, wT) {
+      return TT >>>= 0, bT().subarray(TT / 1, TT / 1 + wT)
     }
-    let ax = null;
+    let uT = null;
 
-    function Rx() {
-      return null !== ax && ax.buffer === Mx.memory.buffer || (ax = new DataView(Mx.memory.buffer)), ax
+    function fT() {
+      return null !== uT && uT.buffer === aT.memory.buffer || (uT = new DataView(aT.memory.buffer)), uT
     }
 
-    function tx(xx, Ex) {
-      return function(xx, Ex) {
-        lx += Ex, lx >= Ix && (Vx = new TextDecoder("utf-8", {
+    function kT(TT, wT) {
+      return function(TT, wT) {
+        PT += wT, PT >= jT && (KT = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), Vx.decode(), lx = Ex);
-        return Vx.decode(nx().subarray(xx, xx + Ex))
-      }(xx >>> 0, Ex)
+        }), KT.decode(), PT = wT);
+        return KT.decode(bT().subarray(TT, TT + wT))
+      }(TT >>> 0, wT)
     }
-    let Ax = null;
-    let bx = null;
-    let Qx = null;
+    let XT = null;
+    let UT = null;
+    let lT = null;
 
-    function nx() {
-      return null !== Qx && 0 !== Qx.byteLength || (Qx = new Uint8Array(Mx.memory.buffer)), Qx
-    }
-
-    function wx(xx) {
-      return Dx[xx]
-    }
-    let Dx = new Array(1024).fill(void 0);
-    Dx.push(void 0, null, !0, !1);
-    let Fx = Dx.length;
-
-    function Xx(xx, Ex) {
-      const Hx = Ex(4 * xx.length, 4) >>> 0;
-      return (null !== bx && 0 !== bx.byteLength || (bx = new Uint32Array(Mx.memory.buffer)), bx).set(xx, Hx / 4), Jx = xx.length, Hx
+    function bT() {
+      return null !== lT && 0 !== lT.byteLength || (lT = new Uint8Array(aT.memory.buffer)), lT
     }
 
-    function qx(xx, Ex) {
-      const Hx = Ex(4 * xx.length, 4) >>> 0,
-        Kx = Rx();
-      for (let rx = 0; rx < xx.length; rx++) Kx.setUint32(Hx + 4 * rx, dx(xx[rx]), !0);
-      return Jx = xx.length, Hx
+    function gT(TT) {
+      return eT[TT]
+    }
+    let eT = new Array(1024).fill(void 0);
+    eT.push(void 0, null, !0, !1);
+    let LT = eT.length;
+
+    function ET(TT, wT) {
+      const NT = wT(4 * TT.length, 4) >>> 0;
+      return (null !== UT && 0 !== UT.byteLength || (UT = new Uint32Array(aT.memory.buffer)), UT).set(TT, NT / 4), pT = TT.length, NT
     }
 
-    function gx(xx) {
-      const Ex = wx(xx);
-      return function(xx) {
-        xx < 1028 || (Dx[xx] = Fx, Fx = xx)
-      }(xx), Ex
+    function iT(TT, wT) {
+      const NT = wT(4 * TT.length, 4) >>> 0,
+        dT = fT();
+      for (let yT = 0; yT < TT.length; yT++) dT.setUint32(NT + 4 * yT, AT(TT[yT]), !0);
+      return pT = TT.length, NT
     }
-    let Vx = new TextDecoder("utf-8", {
+
+    function cT(TT) {
+      const wT = gT(TT);
+      return function(TT) {
+        TT < 1028 || (eT[TT] = LT, LT = TT)
+      }(TT), wT
+    }
+    let KT = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    Vx.decode();
-    const Ix = 2146435072;
-    let lx = 0;
-    const yx = new TextEncoder;
-    "encodeInto" in yx || (yx.encodeInto = function(xx, Ex) {
-      const Hx = yx.encode(xx);
-      return Ex.set(Hx), {
-        read: xx.length,
-        written: Hx.length
+    KT.decode();
+    const jT = 2146435072;
+    let PT = 0;
+    const qT = new TextEncoder;
+    "encodeInto" in qT || (qT.encodeInto = function(TT, wT) {
+      const NT = qT.encode(TT);
+      return wT.set(NT), {
+        read: TT.length,
+        written: NT.length
       }
     });
-    let Ux, kx, Mx, Jx = 0;
+    let zT, sT, aT, pT = 0;
 
-    function ex(xx, Ex) {
-      return kx = xx, Mx = xx.exports, Ux = Ex, ax = null, Ax = null, bx = null, Qx = null, Mx.V4gM(), Mx
+    function nT(TT, wT) {
+      return sT = TT, aT = TT.exports, zT = wT, uT = null, XT = null, UT = null, lT = null, aT.AwRk(), aT
     }
 
-    function mx(xx) {
-      if (void 0 !== Mx) return Mx;
-      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
-        module: xx
-      } = xx) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Ex = Yx();
-      xx instanceof WebAssembly.Module || (xx = new WebAssembly.Module(xx));
-      return ex(new WebAssembly.Instance(xx, Ex), xx)
+    function vT(TT) {
+      if (void 0 !== aT) return aT;
+      void 0 !== TT && (Object.getPrototypeOf(TT) === Object.prototype ? ({
+        module: TT
+      } = TT) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const wT = RT();
+      TT instanceof WebAssembly.Module || (TT = new WebAssembly.Module(TT));
+      return nT(new WebAssembly.Instance(TT, wT), TT)
     }
-    async function Lx(xx) {
-      if (void 0 !== Mx) return Mx;
-      void 0 !== xx && (Object.getPrototypeOf(xx) === Object.prototype ? ({
-        module_or_path: xx
-      } = xx) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Ex = Yx();
-      ("string" === typeof xx || "function" === typeof Request && xx instanceof Request || "function" === typeof URL && xx instanceof URL) && (xx = fetch(xx));
+    async function JT(TT) {
+      if (void 0 !== aT) return aT;
+      void 0 !== TT && (Object.getPrototypeOf(TT) === Object.prototype ? ({
+        module_or_path: TT
+      } = TT) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const wT = RT();
+      ("string" === typeof TT || "function" === typeof Request && TT instanceof Request || "function" === typeof URL && TT instanceof URL) && (TT = fetch(TT));
       const {
-        instance: Hx,
-        module: Kx
-      } = await async function(xx, Ex) {
-        if ("function" === typeof Response && xx instanceof Response) {
-          if (!xx.ok) throw new Error(`failed to fetch Wasm: ${xx.status} ${xx.statusText} fetching '${xx.url}'`);
+        instance: NT,
+        module: dT
+      } = await async function(TT, wT) {
+        if ("function" === typeof Response && TT instanceof Response) {
+          if (!TT.ok) throw new Error(`failed to fetch Wasm: ${TT.status} ${TT.statusText} fetching '${TT.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(xx, Ex)
-          } catch (Hx) {
-            if (! function(xx) {
-                switch (xx) {
+            return await WebAssembly.instantiateStreaming(TT, wT)
+          } catch (NT) {
+            if (! function(TT) {
+                switch (TT) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(xx.type) || "application/wasm" === xx.headers.get("Content-Type")) throw Hx;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Hx)
+              }(TT.type) || "application/wasm" === TT.headers.get("Content-Type")) throw NT;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", NT)
           }
-          const Kx = await xx.arrayBuffer();
-          return await WebAssembly.instantiate(Kx, Ex)
+          const dT = await TT.arrayBuffer();
+          return await WebAssembly.instantiate(dT, wT)
         } {
-          const Hx = await WebAssembly.instantiate(xx, Ex);
-          return Hx instanceof WebAssembly.Instance ? {
-            instance: Hx,
-            module: xx
-          } : Hx
+          const NT = await WebAssembly.instantiate(TT, wT);
+          return NT instanceof WebAssembly.Instance ? {
+            instance: NT,
+            module: TT
+          } : NT
         }
-      }(await xx, Ex);
-      return ex(Hx, Kx)
+      }(await TT, wT);
+      return nT(NT, dT)
     }
-    var Ox = Hx(3148),
-      Wx = Hx(9044);
-    class ix extends Error {
+    var OT = NT(3213),
+      CT = NT(9040);
+    class ZT extends Error {
       stage;
-      constructor(xx, Ex) {
-        super((0, Ox.A)(xx, Ex), {
-          cause: Ex
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = xx
+      constructor(TT, wT) {
+        super((0, OT.E)(TT, wT), {
+          cause: wT
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = TT
       }
     }
-    let zx = null,
-      Nx = null;
+    let IT = null,
+      tT = null;
 
-    function Cx() {
-      return zx ? Promise.resolve(zx) : (Nx || (Nx = async function() {
-        let xx;
+    function QT() {
+      return IT ? Promise.resolve(IT) : (tT || (tT = async function() {
+        let TT;
         try {
-          xx = await (0, Ox.E)(new Hx.U(Hx(9051)), (0, Wx.b)("bloxd_wasm_shader_pack", "optional"))
-        } catch (Ex) {
-          throw new ix((0, Ox.I)(Ex), Ex)
+          TT = await (0, OT.I)(new NT.U(NT(9048)), (0, CT.b)("bloxd_wasm_shader_pack", "optional"))
+        } catch (wT) {
+          throw new ZT((0, OT.O)(wT), wT)
         }
         try {
-          await Lx({
-            module_or_path: xx
+          await JT({
+            module_or_path: TT
           })
-        } catch (Ex) {
-          throw new ix("instantiate", Ex)
+        } catch (wT) {
+          throw new ZT("instantiate", wT)
         }
-        return zx = Kx, zx
-      }(), Nx.then(void 0, (() => {
-        Nx = null
-      }))), Nx)
+        return IT = dT, IT
+      }(), tT.then(void 0, (() => {
+        tT = null
+      }))), tT)
     }
-    var sx = Hx(9058);
+    var HT = NT(9050);
 
-    function xE(xx) {
-      let [Ex, Hx, Kx, rx] = xx;
-      const vx = {
-        file: Ex,
-        line: Hx,
-        message: Kx
+    function Tw(TT) {
+      let [wT, NT, dT, yT] = TT;
+      const rT = {
+        file: wT,
+        line: NT,
+        message: dT
       };
-      return rx && (vx.variants = rx.map(sx.j)), vx
+      return yT && (rT.variants = yT.map(HT.j)), rT
     }
 
-    function EE(xx) {
-      return JSON.parse(xx).map(xE)
+    function ww(TT) {
+      return JSON.parse(TT).map(Tw)
     }
 
-    function HE(xx, Ex) {
-      if (!Number.isInteger(xx) || xx < 0 || xx > 4294967295) throw new Error(`${Ex} ${xx} is not a whole number from 0 to 4294967295`);
-      return xx
+    function Nw(TT, wT) {
+      if (!Number.isInteger(TT) || TT < 0 || TT > 4294967295) throw new Error(`${wT} ${TT} is not a whole number from 0 to 4294967295`);
+      return TT
     }
 
-    function KE(xx) {
-      return [xx.named.map((xx => xx.name)), Uint32Array.from(xx.named, (xx => HE(xx.id, "Texture ID")))]
+    function dw(TT) {
+      return [TT.named.map((TT => TT.name)), Uint32Array.from(TT.named, (TT => Nw(TT.id, "Texture ID")))]
     }
-    const rE = new WeakMap;
-    const vE = new WeakMap,
-      BE = new WeakSet;
+    const yw = new WeakMap;
+    const rw = new WeakMap,
+      xw = new WeakSet;
 
-    function oE(xx, Ex) {
-      if (BE.has(xx)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function Yw(TT, wT) {
+      if (xw.has(TT)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return Ex()
-      } catch (Hx) {
-        throw Hx instanceof WebAssembly.RuntimeError && BE.add(xx), Hx
+        return wT()
+      } catch (NT) {
+        throw NT instanceof WebAssembly.RuntimeError && xw.add(TT), NT
       }
     }
 
-    function fE(xx) {
-      let Ex = vE.get(xx);
-      if (!Ex) {
-        let Hx, Kx;
-        Ex = {
-          Zk: (Ex, Hx) => oE(xx, (() => function(xx, Ex, Hx) {
-            const Kx = xx.Zk(Ex.map((xx => xx.path)), Ex.map((xx => xx.source)), ...KE(Hx), Hx.aliases.map((xx => xx.name)), Hx.aliases.map((xx => xx.texture)), Hx.aliases.map((xx => xx.kind)));
-            let rx = !1;
+    function Gw(TT) {
+      let wT = rw.get(TT);
+      if (!wT) {
+        let NT, dT;
+        wT = {
+          VZ: (wT, NT) => Yw(TT, (() => function(TT, wT, NT) {
+            const dT = TT.VZ(wT.map((TT => TT.path)), wT.map((TT => TT.source)), ...dw(NT), NT.aliases.map((TT => TT.name)), NT.aliases.map((TT => TT.texture)), NT.aliases.map((TT => TT.kind)));
+            let yT = !1;
             try {
-              const xx = Kx.validationModuleCodes,
-                Ex = Array.from(Kx.validationModuleKeys, ((Ex, Hx) => ({
-                  key: (0, sx.j)(Ex),
-                  code: xx[Hx]
+              const TT = dT.validationModuleCodes,
+                wT = Array.from(dT.validationModuleKeys, ((wT, NT) => ({
+                  key: (0, HT.j)(wT),
+                  code: TT[NT]
                 }))),
-                Hx = {
-                  errors: EE(Kx.zN),
-                  offInStrict: EE(Kx.rC),
-                  warnings: EE(Kx.fC),
-                  variants: (0, sx.d)(Kx),
-                  validationModules: Ex,
-                  features: Kx.features
+                NT = {
+                  errors: ww(dT.i_),
+                  offInStrict: ww(dT.j_),
+                  warnings: ww(dT.P_),
+                  variants: (0, HT.h)(dT),
+                  validationModules: wT,
+                  features: dT.features
                 };
-              return Ex.forEach(((xx, Ex) => {
-                rE.set(xx, {
-                  pack: Kx,
-                  index: Ex
+              return wT.forEach(((TT, wT) => {
+                yw.set(TT, {
+                  pack: dT,
+                  index: wT
                 })
-              })), rx = Ex.length > 0, Hx
+              })), yT = wT.length > 0, NT
             } finally {
-              rx || Kx.free()
+              yT || dT.free()
             }
-          }(xx, Ex, Hx))),
-          mapValidationMessage: (Ex, Hx) => {
-            const Kx = rE.get(Ex);
-            if (!Kx) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return xE(JSON.parse(oE(xx, (() => Kx.pack.mapValidationMessage(Kx.index, Hx.lineNum, Hx.linePos, Hx.message, Hx.type)))))
+          }(TT, wT, NT))),
+          mapValidationMessage: (wT, NT) => {
+            const dT = yw.get(wT);
+            if (!dT) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return Tw(JSON.parse(Yw(TT, (() => dT.pack.mapValidationMessage(dT.index, NT.lineNum, NT.linePos, NT.message, NT.type)))))
           },
-          Yk: Ex => oE(xx, (() => function(xx, Ex) {
-            const Hx = new Int32Array(Ex.length),
-              Kx = [];
-            return Ex.forEach(((xx, Ex) => {
-              Hx[Ex] = xx.variants ? xx.variants.length : -1;
-              for (const Hx of xx.variants ?? []) Kx.push((0, sx.h)(Hx))
-            })), EE(xx.Yk(Ex.map((xx => xx.file)), Uint32Array.from(Ex, (xx => HE(xx.line, "Diagnostic line"))), Ex.map((xx => xx.message)), Hx, Uint8Array.from(Kx)))
-          }(xx, Ex))),
-          Rk: Ex => oE(xx, (() => xx.Rk(...KE(Ex)))),
+          uZ: wT => Yw(TT, (() => function(TT, wT) {
+            const NT = new Int32Array(wT.length),
+              dT = [];
+            return wT.forEach(((TT, wT) => {
+              NT[wT] = TT.variants ? TT.variants.length : -1;
+              for (const NT of TT.variants ?? []) dT.push((0, HT.i)(NT))
+            })), ww(TT.uZ(wT.map((TT => TT.file)), Uint32Array.from(wT, (TT => Nw(TT.line, "Diagnostic line"))), wT.map((TT => TT.message)), NT, Uint8Array.from(dT)))
+          }(TT, wT))),
+          eZ: wT => Yw(TT, (() => TT.eZ(...dw(wT)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return Hx ??= oE(xx, (() => xx.mN())), Hx
+            return NT ??= Yw(TT, (() => TT.L_())), NT
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return Kx ??= oE(xx, (() => {
-              const Ex = xx.lN();
-              return xx.hN().map(((xx, Hx) => ({
-                path: xx,
-                source: Ex[Hx]
+            return dT ??= Yw(TT, (() => {
+              const wT = TT.U_();
+              return TT.k_().map(((TT, NT) => ({
+                path: TT,
+                source: wT[NT]
               })))
-            })), Kx
+            })), dT
           },
-          iN: Ex => oE(xx, (() => xx.iN(Ex))),
-          resolveHeader: Ex => oE(xx, (() => xx.JN((0, sx.h)(Ex)))),
-          yN: () => oE(xx, (() => xx.yN()))
-        }, vE.set(xx, Ex)
+          E_: wT => Yw(TT, (() => TT.E_(wT))),
+          resolveHeader: wT => Yw(TT, (() => TT.b_((0, HT.i)(wT)))),
+          l_: () => Yw(TT, (() => TT.l_()))
+        }, rw.set(TT, wT)
       }
-      return Ex
+      return wT
     }
-    var cE = Hx(5675),
-      TE = Hx(971),
-      pE = Hx(5339);
-    const hE = "bloxdShaderPackWasmFailureReported";
-    let PE = null;
+    var ow = NT(5774),
+      Vw = NT(991),
+      hw = NT(5436);
+    const mw = "bloxdShaderPackWasmFailureReported";
+    let Ww = null;
 
-    function ZE() {
-      return PE ??= async function() {
-        if ("undefined" === typeof WebAssembly) return jE("unsupported", "This browser has no WebAssembly"), null;
-        const xx = (0, pE.e)().then((() => !0), (xx => (console.error("Could not load the shader pack textures, so shader packs can't run", xx), !1)));
+    function Bw() {
+      return Ww ??= async function() {
+        if ("undefined" === typeof WebAssembly) return Fw("unsupported", "This browser has no WebAssembly"), null;
+        const TT = (0, hw.b)().then((() => !0), (TT => (console.error("Could not load the shader pack textures, so shader packs can't run", TT), !1)));
         try {
-          await (0, TE.k)();
-          const Ex = await async function() {
-            let xx = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cx;
-            return fE(await xx())
+          await (0, Vw.f)();
+          const wT = await async function() {
+            let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : QT;
+            return Gw(await TT())
           }();
-          return await xx ? Ex : null
-        } catch (Ex) {
-          const xx = Ex instanceof Error ? Ex.message : String(Ex);
-          return jE(cE.d[Ex instanceof ix ? Ex.stage : "instantiate"], xx), null
+          return await TT ? wT : null
+        } catch (wT) {
+          const TT = wT instanceof Error ? wT.message : String(wT);
+          return Fw(ow.e[wT instanceof ZT ? wT.stage : "instantiate"], TT), null
         }
-      }(), PE
+      }(), Ww
     }
 
-    function jE(xx, Ex) {
-      (0, cE.i)(hE, `Shader pack wasm ${xx}, so shader packs can't run: ${Ex}`, Ex, `shader_pack_${xx}`)
+    function Fw(TT, wT) {
+      (0, ow.j)(mw, `Shader pack wasm ${TT}, so shader packs can't run: ${wT}`, wT, `shader_pack_${TT}`)
     }
   },
-  9051: (xx, Ex, Hx) => {
-    xx.exports = Hx.p + "static/media/bloxd_wasm_shader_pack_bg.487fe373510bd935c0c8.wasm"
+  9048: (TT, wT, NT) => {
+    TT.exports = NT.p + "static/media/bloxd_wasm_shader_pack_bg.000222f8f28b0226e3e2.wasm"
   },
-  9044: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
+  9040: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => xT
     });
-    var Kx = Hx(3148);
-    const rx = {
-      bloxd_wasm: () => "d5510041a48281a46df011292188a65a9b590e28e63f87de7b6b6f96e9565500",
-      bloxd_wasm_client: () => "fac9f9890e3419944485994f0821fb87d764c70334d2a936d92ab5afd0ef0210",
-      bloxd_wasm_workers: () => "9671855d883b8b50171732c7639f1cdb51bde92abbc67f920dd79f5f55f0fa4f",
-      bloxd_wasm_models: () => "459a0e622d21277cae11c2eeb0c78b2e6281842adb1f47966ba12b22bba472d9",
-      bloxd_wasm_webgpu: () => "361e8edd310721edeefebcdb6a42de88bd74c53745af66eb38a93e4874b16a9f",
-      bloxd_wasm_webgl: () => "11a6b556e93ae57e204068f47f28edc6fea5efc73bc013698d63610334aade11",
-      bloxd_wasm_webgl1: () => "5b1c71d2395485582ffa8ee9fbbd0194a5b97e09e1ff64623d0f404db1dc9916",
-      bloxd_wasm_replay: () => "83f9905c9f19e878599908fe5dc21545ec1bd26e22957df1f80a21e5d3c0a431",
-      bloxd_wasm_recorder: () => "d64e5a78f9b2c81b57ada475d3e7c9b7ebbafc9e7031265b7ec0504e1f37ebfe",
-      bloxd_wasm_anim: () => "cdc5cd89112831feb345af2ac1036772afda83fef0c2a512a84a7f466bd4942e",
-      bloxd_wasm_textures: () => "ca6b12ba1b3f1edeba9623081bad8bf127e934187b14c1df5092e84ff6d7ae60",
-      bloxd_wasm_shader_pack: () => "5d13031b094f4cbfdb801b28c69db37565d439a5787b23fb871668197095f040"
+    var dT = NT(3213);
+    const yT = {
+      bloxd_wasm: () => "e1e324b0046174d92ac81eadc3f7fa21084e8f605feb846766350a1147ae6991",
+      bloxd_wasm_client: () => "c3adba44815cd7375b3e8c1b769a15c8ff5187029a3359562847051dfcfda816",
+      bloxd_wasm_workers: () => "f349a19b92be1b5ce527a6ad526b98345db6c3dea6e28bddc9f4d64bf69634dd",
+      bloxd_wasm_models: () => "31b6a4e0e5290d7371be3e546dcb2d6dd7cbe34da8a39a1a5ba1003345c501c0",
+      bloxd_wasm_webgpu: () => "052bced11ac425cf5e49c8c46dbd2a75b00c9244c4f572cc66fd3bc73f15b8bf",
+      bloxd_wasm_webgl: () => "0b5d18fd4315d10391e2aa95caf0d74d70cb518b4a1131df9c4895bc60dc97f8",
+      bloxd_wasm_webgl1: () => "c9adb5b218e9303fa71328f7ad1466c671871b4481c6ec715cd727aa721bba62",
+      bloxd_wasm_replay: () => "5d744fd7043464cfcd7cb0ae3e964464094c1bd22c632b2bccf0498cc8824260",
+      bloxd_wasm_recorder: () => "72a9f9814f04a9814720d3bead967caaffc607b7a903af3542c44adad31364db",
+      bloxd_wasm_anim: () => "a76decae7c233ff3952c7722a3bc144b05e4b93cf2ab77ddf55c181ae4290ef0",
+      bloxd_wasm_textures: () => "feba85286ed92c1779d1cceceaa0f20b75597ce60f2dcee86bb2935552f83da8",
+      bloxd_wasm_shader_pack: () => "dac1759497902cec2aace25a4586adf134bf81e5f53481ff83055923c64b7d9f"
     };
-    var vx = Hx(6999);
+    var rT = NT(7086);
 
-    function Bx(xx, Ex) {
-      const Hx = Object.prototype.hasOwnProperty.call(rx, xx) ? rx[xx]() : void 0;
-      if (void 0 !== Hx) return {
-        sha256: Hx,
+    function xT(TT, wT) {
+      const NT = Object.prototype.hasOwnProperty.call(yT, TT) ? yT[TT]() : void 0;
+      if (void 0 !== NT) return {
+        sha256: NT,
         onMismatch: () => {
-          (0, vx.k)(xx, Ex)
+          (0, rT.p)(TT, wT)
         },
         onReloaded: () => {
-          (0, vx.k)(xx, "reload")
+          (0, rT.p)(TT, "reload")
         }
       };
-      throw new Kx.i(`${xx} has no release digest, so this build refuses it`)
+      throw new dT.k(`${TT} has no release digest, so this build refuses it`)
     }
   },
-  9058: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => nx,
-      d: () => wx,
-      h: () => Ax,
-      j: () => tx
+  9050: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => bT,
+      h: () => gT,
+      i: () => XT,
+      j: () => kT
     });
-    var Kx = Hx(5298);
-    const rx = 8,
-      vx = 3,
-      Bx = 1,
-      ox = 2,
-      fx = 4,
-      cx = 8,
-      Tx = 16,
-      px = 32,
-      hx = 64,
-      Px = 128,
-      Zx = 256,
-      jx = 512,
-      Yx = 1024,
-      Sx = 2048,
-      dx = 16384,
-      Gx = 32768,
-      ux = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Kx.l, Kx.j];
+    var dT = NT(5391);
+    const yT = 8,
+      rT = 3,
+      xT = 1,
+      YT = 2,
+      GT = 4,
+      oT = 8,
+      VT = 16,
+      hT = 32,
+      mT = 64,
+      WT = 128,
+      BT = 256,
+      FT = 512,
+      RT = 1024,
+      ST = 2048,
+      AT = 16384,
+      DT = 32768,
+      MT = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", dT.i, dT.g];
 
-    function ax(xx) {
-      if (!xx) return 0;
-      const Ex = ux.indexOf(xx);
-      if (Ex <= 0) throw new Error(`"${xx}" is not a shader pack hook function`);
-      return Ex
+    function uT(TT) {
+      if (!TT) return 0;
+      const wT = MT.indexOf(TT);
+      if (wT <= 0) throw new Error(`"${TT}" is not a shader pack hook function`);
+      return wT
     }
 
-    function Rx(xx) {
-      if (0 === xx) return null;
-      const Ex = ux[xx];
-      if (void 0 === Ex) throw new Error(`${xx} is not a shader pack hook function id`);
-      return Ex
+    function fT(TT) {
+      if (0 === TT) return null;
+      const wT = MT[TT];
+      if (void 0 === wT) throw new Error(`${TT} is not a shader pack hook function id`);
+      return wT
     }
 
-    function tx(xx) {
-      const Ex = Kx.e.length;
+    function kT(TT) {
+      const wT = dT.d.length;
       return {
-        strict: xx >= Ex,
-        program: Kx.e[xx % Ex]
+        strict: TT >= wT,
+        program: dT.d[TT % wT]
       }
     }
 
-    function Ax(xx) {
-      return Number(xx.strict) * Kx.e.length + Kx.e.indexOf(xx.program)
+    function XT(TT) {
+      return Number(TT.strict) * dT.d.length + dT.d.indexOf(TT.program)
     }
 
-    function bx(xx) {
-      return "" === xx ? [] : xx.split(" ")
+    function UT(TT) {
+      return "" === TT ? [] : TT.split(" ")
     }
 
-    function Qx(xx) {
-      if (null === xx) return 0;
-      if (xx === Kx.l) return Zx;
-      if (xx === Kx.j) return jx;
-      throw new Error(`"${xx}" is not what bloxdSky calls`)
+    function lT(TT) {
+      if (null === TT) return 0;
+      if (TT === dT.i) return BT;
+      if (TT === dT.g) return FT;
+      throw new Error(`"${TT}" is not what bloxdSky calls`)
     }
 
-    function nx(xx) {
-      const Ex = {
-        variantFlags: new Uint16Array(rx),
-        hooks: new Uint8Array(rx * vx),
-        moduleCodes: Array(rx).fill(""),
-        reads: Array(2 * rx).fill("")
+    function bT(TT) {
+      const wT = {
+        variantFlags: new Uint16Array(yT),
+        hooks: new Uint8Array(yT * rT),
+        moduleCodes: Array(yT).fill(""),
+        reads: Array(2 * yT).fill("")
       };
-      for (const Hx of xx) {
-        const xx = Ax(Hx.key),
-          Kx = (xx, Ex) => null === Hx.hooks.surface || Hx.reads.fragment.includes(xx) ? 0 : Ex;
-        Ex.variantFlags[xx] = (Hx.sceneDepth ? Bx : 0) | (Hx.movesVertices ? ox : 0) | (Hx.sunShadow ? fx : 0) | (Hx.airShadow ? cx : 0) | (Hx.discards ? Tx : 0) | Kx("localPosition", px) | Kx("enchantSpeed", hx) | Kx("enchantTier", Px) | Qx(Hx.sky) | (Hx.noise ? Yx : 0) | (Hx.stars ? Sx : 0) | (Hx.texel ? dx : 0) | (Hx.skyCells ? Gx : 0), Ex.hooks[xx * vx] = ax(Hx.hooks.vertex), Ex.hooks[xx * vx + 1] = ax(Hx.hooks.surface), Ex.hooks[xx * vx + 2] = ax(Hx.hooks.light), Ex.moduleCodes[xx] = Hx.moduleCode, Ex.reads[2 * xx] = Hx.reads.vertex.join(" "), Ex.reads[2 * xx + 1] = Hx.reads.fragment.join(" ")
+      for (const NT of TT) {
+        const TT = XT(NT.key),
+          dT = (TT, wT) => null === NT.hooks.surface || NT.reads.fragment.includes(TT) ? 0 : wT;
+        wT.variantFlags[TT] = (NT.sceneDepth ? xT : 0) | (NT.movesVertices ? YT : 0) | (NT.sunShadow ? GT : 0) | (NT.airShadow ? oT : 0) | (NT.discards ? VT : 0) | dT("localPosition", hT) | dT("enchantSpeed", mT) | dT("enchantTier", WT) | lT(NT.sky) | (NT.noise ? RT : 0) | (NT.stars ? ST : 0) | (NT.texel ? AT : 0) | (NT.skyCells ? DT : 0), wT.hooks[TT * rT] = uT(NT.hooks.vertex), wT.hooks[TT * rT + 1] = uT(NT.hooks.surface), wT.hooks[TT * rT + 2] = uT(NT.hooks.light), wT.moduleCodes[TT] = NT.moduleCode, wT.reads[2 * TT] = NT.reads.vertex.join(" "), wT.reads[2 * TT + 1] = NT.reads.fragment.join(" ")
       }
-      if (xx.some((xx => void 0 !== xx.retryModuleCode))) {
-        const Hx = Array(rx).fill("");
-        for (const Ex of xx) Hx[Ax(Ex.key)] = Ex.retryModuleCode ?? "";
-        Ex.moduleCodes.push(...Hx)
+      if (TT.some((TT => void 0 !== TT.retryModuleCode))) {
+        const NT = Array(yT).fill("");
+        for (const wT of TT) NT[XT(wT.key)] = wT.retryModuleCode ?? "";
+        wT.moduleCodes.push(...NT)
       }
-      return Ex
+      return wT
     }
 
-    function wx(xx) {
+    function gT(TT) {
       const {
-        hooks: Ex,
-        moduleCodes: Hx,
-        reads: px
-      } = xx;
-      return Array.from(xx.variantFlags, ((xx, hx) => {
-        const Px = hx * vx,
-          ux = Hx[rx + hx];
+        hooks: wT,
+        moduleCodes: NT,
+        reads: hT
+      } = TT;
+      return Array.from(TT.variantFlags, ((TT, mT) => {
+        const WT = mT * rT,
+          MT = NT[yT + mT];
         return {
-          key: tx(hx),
+          key: kT(mT),
           hooks: {
-            vertex: Rx(Ex[Px]),
-            surface: Rx(Ex[Px + 1]),
-            light: Rx(Ex[Px + 2])
+            vertex: fT(wT[WT]),
+            surface: fT(wT[WT + 1]),
+            light: fT(wT[WT + 2])
           },
-          moduleCode: Hx[hx],
-          sceneDepth: 0 !== (xx & Bx),
-          sunShadow: 0 !== (xx & fx),
-          airShadow: 0 !== (xx & cx),
-          movesVertices: 0 !== (xx & ox),
-          discards: 0 !== (xx & Tx),
-          sky: 0 !== (xx & Zx) ? Kx.l : 0 !== (xx & jx) ? Kx.j : null,
-          noise: 0 !== (xx & Yx),
-          stars: 0 !== (xx & Sx),
-          texel: 0 !== (xx & dx),
-          skyCells: 0 !== (xx & Gx),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(Hx[hx]),
+          moduleCode: NT[mT],
+          sceneDepth: 0 !== (TT & xT),
+          sunShadow: 0 !== (TT & GT),
+          airShadow: 0 !== (TT & oT),
+          movesVertices: 0 !== (TT & YT),
+          discards: 0 !== (TT & VT),
+          sky: 0 !== (TT & BT) ? dT.i : 0 !== (TT & FT) ? dT.g : null,
+          noise: 0 !== (TT & RT),
+          stars: 0 !== (TT & ST),
+          texel: 0 !== (TT & AT),
+          skyCells: 0 !== (TT & DT),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(NT[mT]),
           reads: {
-            vertex: bx(px[2 * hx]),
-            fragment: bx(px[2 * hx + 1])
+            vertex: UT(hT[2 * mT]),
+            fragment: UT(hT[2 * mT + 1])
           },
-          ...ux ? {
-            retryModuleCode: ux
+          ...MT ? {
+            retryModuleCode: MT
           } : {}
         }
       }))
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

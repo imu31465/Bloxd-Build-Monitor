@@ -1,135 +1,148 @@
 export const id = 105;
-export const ids = [105, 255, 256];
+export const ids = [105, 260, 261];
 export const modules = {
-  37476: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => vx
+  37348: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => GT,
+      f: () => xT,
+      i: () => YT,
+      j: () => rT
     });
-    var Kx = Hx(468),
-      rx = Hx(37483);
+    var dT = NT(433),
+      yT = NT(37355);
 
-    function vx(xx, Ex, Hx) {
-      const vx = Object.entries(Ex).sort(((xx, Ex) => Ex[1] - xx[1])),
-        Bx = (0, Kx.sb)(xx);
-      Bx.push(xx ? "\n\n" : "\n");
-      for (const [rx, Zx] of vx) {
-        var ox, fx, cx;
-        const xx = null !== (ox = null === Hx || void 0 === Hx || null === (fx = Hx[rx]) || void 0 === fx ? void 0 : fx.icon) && void 0 !== ox ? ox : `${rx} Enchantment`;
-        Bx.push({
-          icon: xx,
-          style: {
-            fontSize: "1.5rem"
-          }
-        }), Bx.push({
-          str: `${rx} ${null!==(cx=(0,Kx.K)(Zx))&&void 0!==cx?cx:Zx}\n`
-        })
-      }
-      Bx.push({
+    function rT(TT) {
+      return Object.entries(TT).sort(((TT, wT) => wT[1] - TT[1]))
+    }
+
+    function xT(TT, wT) {
+      var NT, dT;
+      return null !== (NT = null === wT || void 0 === wT || null === (dT = wT[TT]) || void 0 === dT ? void 0 : dT.icon) && void 0 !== NT ? NT : `${TT} Enchantment`
+    }
+
+    function YT(TT, wT) {
+      var NT;
+      return `${TT}\xa0${null!==(NT=(0,dT.L)(wT))&&void 0!==NT?NT:wT}`
+    }
+
+    function GT(TT, wT, NT) {
+      const GT = rT(wT),
+        oT = (0, dT.Db)(TT);
+      oT.push(TT ? "\n\n" : "\n");
+      for (const [dT, yT] of GT) oT.push({
+        icon: xT(dT, NT),
+        style: {
+          fontSize: "1.5rem"
+        }
+      }), oT.push({
+        str: `${YT(dT,yT)}\n`
+      });
+      oT.push({
         str: "\n"
       });
-      for (const [Kx, Zx] of vx) {
-        var Tx, px, hx, Px;
-        const xx = null !== (Tx = null === Hx || void 0 === Hx || null === (px = Hx[Kx]) || void 0 === px ? void 0 : px.icon) && void 0 !== Tx ? Tx : `${Kx} Enchantment`,
-          Ex = null !== (hx = null === Hx || void 0 === Hx || null === (Px = Hx[Kx]) || void 0 === Px ? void 0 : Px.description) && void 0 !== hx ? hx : (0, rx.f)(Kx);
-        Bx.push({
-          icon: xx,
+      for (const [dT, rT] of GT) {
+        var VT, hT;
+        const TT = xT(dT, NT),
+          wT = null !== (VT = null === NT || void 0 === NT || null === (hT = NT[dT]) || void 0 === hT ? void 0 : hT.description) && void 0 !== VT ? VT : (0, yT.h)(dT);
+        oT.push({
+          icon: TT,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Bx.push({
-          str: Ex,
+        }), oT.push({
+          str: wT,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Bx.push({
+        }), oT.push({
           str: "\n"
         })
       }
-      return Bx
+      return oT
     }
   },
-  37487: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      A: () => jx,
-      D: () => px,
-      c: () => cx,
-      f: () => dx,
-      j: () => Yx,
-      n: () => fx,
-      r: () => Sx,
-      v: () => Tx,
-      w: () => hx
+  37359: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => oT,
+      f: () => AT,
+      h: () => RT,
+      i: () => GT,
+      l: () => ST,
+      o: () => VT,
+      q: () => mT,
+      s: () => FT,
+      u: () => hT
     });
-    var Kx = Hx(452),
-      rx = Hx(735),
-      vx = Hx(468),
-      Bx = Hx(3712),
-      ox = Hx(37476);
+    var dT = NT(425),
+      yT = NT(727),
+      rT = NT(433),
+      xT = NT(3768),
+      YT = NT(37348);
 
-    function fx(xx, Ex) {
-      var Hx;
+    function GT(TT, wT) {
+      var NT;
       let {
-        player: Kx,
-        chestOrCreative: rx
-      } = xx;
-      var vx;
-      return Ex < Kx.length ? null !== (vx = Kx[Ex]) && void 0 !== vx ? vx : null : null !== (Hx = rx[Ex - Kx.length]) && void 0 !== Hx ? Hx : null
+        player: dT,
+        chestOrCreative: yT
+      } = TT;
+      var rT;
+      return wT < dT.length ? null !== (rT = dT[wT]) && void 0 !== rT ? rT : null : null !== (NT = yT[wT - dT.length]) && void 0 !== NT ? NT : null
     }
 
-    function cx(xx) {
-      var Ex;
-      return null !== (Ex = xx.amount) && void 0 !== Ex ? Ex : 0
+    function oT(TT) {
+      var wT;
+      return null !== (wT = TT.amount) && void 0 !== wT ? wT : 0
     }
 
-    function Tx(xx) {
-      return 0 === xx.button || void 0 === xx.button
+    function VT(TT) {
+      return 0 === TT.button || void 0 === TT.button
     }
 
-    function px(xx) {
-      return !!xx.shiftKey
+    function hT(TT) {
+      return !!TT.shiftKey
     }
 
-    function hx(xx) {
-      return "touches" in xx || "touch" === xx.pointerType || "pen" === xx.pointerType
+    function mT(TT) {
+      return "touches" in TT || "touch" === TT.pointerType || "pen" === TT.pointerType
     }
-    const Px = new Set,
-      Zx = 50;
+    const WT = new Set,
+      BT = 50;
 
-    function jx(xx, Ex) {
-      var Hx;
-      const Kx = null === (Hx = xx[Ex]) || void 0 === Hx ? void 0 : Hx.displayName;
-      return (0, rx.F)(Kx) ? "string" !== typeof Ex ? "" : (!Px.has(Ex) && Px.size < Zx && (Px.add(Ex), console.warn(`No item called "${Ex}", so its hover shows the name as given`)), Ex) : Kx
+    function FT(TT, wT) {
+      var NT;
+      const dT = null === (NT = TT[wT]) || void 0 === NT ? void 0 : NT.displayName;
+      return (0, yT.s)(dT) ? "string" !== typeof wT ? "" : (!WT.has(wT) && WT.size < BT && (WT.add(wT), console.warn(`No item called "${wT}", so its hover shows the name as given`)), wT) : dT
     }
 
-    function Yx(xx, Ex, Hx) {
-      var fx, cx, Tx, px, hx, Px, Zx, Yx, Sx, dx, Gx, ux, ax, Rx;
-      const tx = xx.attributes,
-        Ax = null !== (fx = null === (cx = Ex[xx.name]) || void 0 === cx ? void 0 : cx.rootName) && void 0 !== fx ? fx : xx.name,
-        bx = null !== (Tx = null !== (px = tx.customDisplayName) && void 0 !== px ? px : null === (hx = Ex[xx.name]) || void 0 === hx ? void 0 : hx.displayName) && void 0 !== Tx ? Tx : jx(Ex, Ax);
-      let Qx = bx;
-      const nx = null === (Px = tx.customAttributes) || void 0 === Px ? void 0 : Px.enchantmentTier;
-      nx && (Qx = (0, vx.sb)(bx, {
-        colour: vx.mb[nx]
+    function RT(TT, wT, NT) {
+      var GT, oT, VT, hT, mT, WT, BT, RT, ST, AT, DT, MT, uT, fT;
+      const kT = TT.attributes,
+        XT = null !== (GT = null === (oT = wT[TT.name]) || void 0 === oT ? void 0 : oT.rootName) && void 0 !== GT ? GT : TT.name,
+        UT = null !== (VT = null !== (hT = kT.customDisplayName) && void 0 !== hT ? hT : null === (mT = wT[TT.name]) || void 0 === mT ? void 0 : mT.displayName) && void 0 !== VT ? VT : FT(wT, XT);
+      let lT = UT;
+      const bT = null === (WT = kT.customAttributes) || void 0 === WT ? void 0 : WT.enchantmentTier;
+      bT && (lT = (0, rT.Db)(UT, {
+        colour: rT.xb[bT]
       }));
-      const wx = null !== (Zx = null !== (Yx = null !== (Sx = function(xx, Ex) {
-        var Hx;
-        if (void 0 === xx || null !== (Hx = Ex.customAttributes) && void 0 !== Hx && Hx.author) return xx;
-        const rx = (0, Kx.hc)(xx);
-        return rx.every((xx => "string" === typeof xx)) ? xx : rx.map((xx => "string" === typeof xx ? xx : {
-          icon: xx.icon,
+      const gT = null !== (BT = null !== (RT = null !== (ST = function(TT, wT) {
+        var NT;
+        if (void 0 === TT || null !== (NT = wT.customAttributes) && void 0 !== NT && NT.author) return TT;
+        const yT = (0, dT.ec)(TT);
+        return yT.every((TT => "string" === typeof TT)) ? TT : yT.map((TT => "string" === typeof TT ? TT : {
+          icon: TT.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(tx.customDescription, tx)) && void 0 !== Sx ? Sx : null === (dx = Ex[xx.name]) || void 0 === dx ? void 0 : dx.description) && void 0 !== Yx ? Yx : null === (Gx = Ex[Ax]) || void 0 === Gx ? void 0 : Gx.description) && void 0 !== Zx ? Zx : "";
-      let Dx = wx;
-      if (null !== (ux = tx.customAttributes) && void 0 !== ux && ux.enchantments) Dx = (0, ox.d)(wx, tx.customAttributes.enchantments, tx.customAttributes.enchantmentData);
-      else if (Hx[Ax]) Dx = (0, vx.sb)(wx), Dx.push({
+      }(kT.customDescription, kT)) && void 0 !== ST ? ST : null === (AT = wT[TT.name]) || void 0 === AT ? void 0 : AT.description) && void 0 !== RT ? RT : null === (DT = wT[XT]) || void 0 === DT ? void 0 : DT.description) && void 0 !== BT ? BT : "";
+      let eT = gT;
+      if (null !== (MT = kT.customAttributes) && void 0 !== MT && MT.enchantments) eT = (0, YT.b)(gT, kT.customAttributes.enchantments, kT.customAttributes.enchantmentData);
+      else if (NT[XT]) eT = (0, rT.Db)(gT), eT.push({
         str: "\n"
-      }), Dx.push({
+      }), eT.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -137,898 +150,974 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (ax = tx.customAttributes) && void 0 !== ax && ax.mobSettings) {
-        var Fx, Xx;
-        const xx = tx.customAttributes.mobSettings;
-        var qx, gx;
-        if (Dx = [], (0, rx.F)(tx.customAttributes.health) || (Dx.push({
+      else if (null !== (uT = kT.customAttributes) && void 0 !== uT && uT.mobSettings) {
+        var LT, ET;
+        const TT = kT.customAttributes.mobSettings;
+        var iT, cT;
+        if (eT = [], (0, yT.s)(kT.customAttributes.health) || (eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
-          }), Dx.push({
-            str: tx.customAttributes.health.toString()
-          }), (0, rx.F)(xx.maxHealth) || (Dx.push({
+          }), eT.push({
+            str: kT.customAttributes.health.toString()
+          }), (0, yT.s)(TT.maxHealth) || (eT.push({
             str: "/"
-          }), Dx.push({
-            str: xx.maxHealth.toString()
-          }))), !(0, rx.F)(xx.attackDamage) && xx.attackDamage > 0 && (Dx.push({
+          }), eT.push({
+            str: TT.maxHealth.toString()
+          }))), !(0, yT.s)(TT.attackDamage) && TT.attackDamage > 0 && (eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
-          }), Dx.push({
-            str: xx.attackDamage.toString()
-          })), !(0, rx.F)(xx.secondaryAttackDamage) && xx.secondaryAttackDamage > 0 && (Dx.push({
+          }), eT.push({
+            str: TT.attackDamage.toString()
+          })), !(0, yT.s)(TT.secondaryAttackDamage) && TT.secondaryAttackDamage > 0 && (eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
-          }), Dx.push({
-            str: xx.secondaryAttackDamage.toString()
-          })), (0, rx.F)(xx.baseRunningSpeed) || (Dx.push({
+          }), eT.push({
+            str: TT.secondaryAttackDamage.toString()
+          })), (0, yT.s)(TT.baseRunningSpeed) || (eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
-          }), Dx.push({
-            str: xx.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === xx.metaInfo) Dx.push({
+          }), eT.push({
+            str: TT.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === TT.metaInfo) eT.push({
           str: "\n"
-        }), Dx.push({
+        }), eT.push({
           str: {
             translationKey: "general:has"
           }
-        }), Dx.push({
+        }), eT.push({
           str: " "
-        }), Dx.push({
-          icon: null !== (qx = null === (gx = xx.tameInfo) || void 0 === gx ? void 0 : gx.saddleItemName) && void 0 !== qx ? qx : "Saddle",
+        }), eT.push({
+          icon: null !== (iT = null === (cT = TT.tameInfo) || void 0 === cT ? void 0 : cT.saddleItemName) && void 0 !== iT ? iT : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (Dx.push({
+        if (eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             str: "\n"
-          }), xx.petInfo && null !== (Fx = xx.tameInfo) && void 0 !== Fx && Fx.supportsFriendship) {
-          const Ex = Bx.c.getIconsFromFriendshipPoints(xx.petInfo.friendshipPoints);
-          for (const xx of Ex) Dx.push({
-            icon: xx,
+          }), TT.petInfo && null !== (LT = TT.tameInfo) && void 0 !== LT && LT.supportsFriendship) {
+          const wT = xT.d.getIconsFromFriendshipPoints(TT.petInfo.friendshipPoints);
+          for (const TT of wT) eT.push({
+            icon: TT,
             style: {
               fontSize: "1.5em"
             }
           });
-          Dx.push({
+          eT.push({
             str: "\n"
           });
-          const Hx = Bx.c.getMobHungerLevel(xx.petInfo.lastFedAt);
-          for (const xx of Bx.c.hungerLevelIcons[Hx]) Dx.push({
-            icon: xx,
+          const NT = xT.d.getMobHungerLevel(TT.petInfo.lastFedAt);
+          for (const TT of xT.d.hungerLevelIcons[NT]) eT.push({
+            icon: TT,
             style: {
               fontSize: "1.5em"
             }
           });
-          Dx.push({
+          eT.push({
             str: " "
-          }), Dx.push({
-            str: Bx.c.hungerLevelTranslations[Hx],
+          }), eT.push({
+            str: xT.d.hungerLevelTranslations[NT],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (xx.tameInfo && null !== (Xx = xx.tameInfo) && void 0 !== Xx && Xx.supportsFriendship) {
-          var Vx, Ix;
-          let Ex = null !== (Vx = xx.tameInfo.likedFoods) && void 0 !== Vx ? Vx : [];
-          Dx.push({
+        if (TT.tameInfo && null !== (ET = TT.tameInfo) && void 0 !== ET && ET.supportsFriendship) {
+          var KT, jT;
+          let wT = null !== (KT = TT.tameInfo.likedFoods) && void 0 !== KT ? KT : [];
+          eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Bx.c.feedTextColours[Bx.c.MobFoodType.Superliked]
+              color: xT.d.feedTextColours[xT.d.MobFoodType.Superliked]
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
-          }), null !== (Ix = xx.petInfo) && void 0 !== Ix && Ix.superlikedFoodKnown ? (Dx.push({
-            icon: xx.petInfo.superlikedFood,
+          }), null !== (jT = TT.petInfo) && void 0 !== jT && jT.superlikedFoodKnown ? (eT.push({
+            icon: TT.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), Ex = Ex.filter((Ex => Ex !== xx.petInfo.superlikedFood))) : Dx.push({
+          }), wT = wT.filter((wT => wT !== TT.petInfo.superlikedFood))) : eT.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), Dx.push({
+          }), eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Bx.c.feedTextColours[Bx.c.MobFoodType.Liked]
+              color: xT.d.feedTextColours[xT.d.MobFoodType.Liked]
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
           });
-          for (const xx of Ex) Dx.push({
-            icon: xx,
+          for (const TT of wT) eT.push({
+            icon: TT,
             style: {
               fontSize: "1.5em"
             }
           });
-          Dx.push({
+          eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Bx.c.feedTextColours[Bx.c.MobFoodType.Neutral]
+              color: xT.d.feedTextColours[xT.d.MobFoodType.Neutral]
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
           });
-          for (const Hx of null !== (lx = xx.tameInfo.neutralFoods) && void 0 !== lx ? lx : []) {
-            var lx;
-            Dx.push({
-              icon: Hx,
+          for (const NT of null !== (PT = TT.tameInfo.neutralFoods) && void 0 !== PT ? PT : []) {
+            var PT;
+            eT.push({
+              icon: NT,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          Dx.push({
+          eT.push({
             str: "\n"
-          }), Dx.push({
+          }), eT.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Bx.c.feedTextColours[Bx.c.MobFoodType.Disliked]
+              color: xT.d.feedTextColours[xT.d.MobFoodType.Disliked]
             }
-          }), Dx.push({
+          }), eT.push({
             str: " "
           });
-          for (const Hx of null !== (yx = xx.tameInfo.dislikedFoods) && void 0 !== yx ? yx : []) {
-            var yx;
-            Dx.push({
-              icon: Hx,
+          for (const NT of null !== (qT = TT.tameInfo.dislikedFoods) && void 0 !== qT ? qT : []) {
+            var qT;
+            eT.push({
+              icon: NT,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        Dx.length > 0 ? (Dx.shift(), Dx.unshift(...(0, vx.sb)(wx))) : Dx = (0, vx.sb)(wx)
+        eT.length > 0 ? (eT.shift(), eT.unshift(...(0, rT.Db)(gT))) : eT = (0, rT.Db)(gT)
       }
       return {
-        name: Qx,
-        desc: Dx,
-        fontStyle: null !== (Rx = tx.customAttributes) && void 0 !== Rx && Rx.author ? "italic" : "normal"
+        name: lT,
+        desc: eT,
+        fontStyle: null !== (fT = kT.customAttributes) && void 0 !== fT && fT.author ? "italic" : "normal"
       }
     }
 
-    function Sx(xx, Ex, Hx, Kx) {
-      const rx = fx(xx, Hx),
-        vx = fx(xx, Kx);
-      if (!rx) return !1;
-      const Bx = Ex[rx.name].armourReduction,
-        ox = Ex[vx.name].armourReduction;
-      if (ox === Bx) {
-        var cx, Tx, px, hx;
-        const xx = null !== (cx = null === (Tx = rx.attributes.customAttributes) || void 0 === Tx ? void 0 : Tx.enchantmentTier) && void 0 !== cx ? cx : "Tier 0",
-          Ex = null !== (px = null === (hx = vx.attributes.customAttributes) || void 0 === hx ? void 0 : hx.enchantmentTier) && void 0 !== px ? px : "Tier 0";
-        return parseInt(xx.replace("Tier ", "")) >= parseInt(Ex.replace("Tier ", ""))
+    function ST(TT, wT, NT, dT) {
+      const yT = GT(TT, NT),
+        rT = GT(TT, dT);
+      if (!yT) return !1;
+      const xT = wT[yT.name].armourReduction,
+        YT = wT[rT.name].armourReduction;
+      if (YT === xT) {
+        var oT, VT, hT, mT;
+        const TT = null !== (oT = null === (VT = yT.attributes.customAttributes) || void 0 === VT ? void 0 : VT.enchantmentTier) && void 0 !== oT ? oT : "Tier 0",
+          wT = null !== (hT = null === (mT = rT.attributes.customAttributes) || void 0 === mT ? void 0 : mT.enchantmentTier) && void 0 !== hT ? hT : "Tier 0";
+        return parseInt(TT.replace("Tier ", "")) >= parseInt(wT.replace("Tier ", ""))
       }
-      return Bx > ox
+      return xT > YT
     }
 
-    function dx(xx) {
-      let Ex;
-      if ("number" === typeof xx) {
-        const Hx = document.querySelector(`[data-inven-idx="${xx}"]`);
-        if (!Hx) return null;
-        Ex = Hx.getBoundingClientRect()
-      } else Ex = xx.getBoundingClientRect();
+    function AT(TT) {
+      let wT;
+      if ("number" === typeof TT) {
+        const NT = document.querySelector(`[data-inven-idx="${TT}"]`);
+        if (!NT) return null;
+        wT = NT.getBoundingClientRect()
+      } else wT = TT.getBoundingClientRect();
       return {
-        x: Ex.left + Ex.width / 2,
-        y: Ex.top + Ex.height / 2
+        x: wT.left + wT.width / 2,
+        y: wT.top + wT.height / 2
       }
     }
   },
-  37344: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Px,
-      f: () => Zx,
-      j: () => jx
+  37216: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => WT,
+      f: () => BT,
+      g: () => FT
     });
-    var Kx = Hx(1475),
-      rx = Hx(76),
-      vx = Hx(37348),
-      Bx = Hx(1632),
-      ox = Hx(6412),
-      fx = Hx(3970),
-      cx = Hx(113),
-      Tx = Hx(2487),
-      px = Hx(1781),
-      hx = Hx(1482);
+    var dT = NT(1501),
+      yT = NT(78),
+      rT = NT(37223),
+      xT = NT(1693),
+      YT = NT(6490),
+      GT = NT(4017),
+      oT = NT(120),
+      VT = NT(2541),
+      hT = NT(1842),
+      mT = NT(1513);
 
-    function Px(xx) {
+    function WT(TT) {
       let {
-        show: Ex,
-        onClose: Hx
-      } = xx;
+        show: wT,
+        onClose: NT
+      } = TT;
       const {
-        requestedGameNameWithVariation: rx,
-        lobbyName: vx,
-        shownLobbyName: Bx
-      } = (0, Tx.m)("connectedGame"), Px = (0, fx.d)(rx, vx, !1);
-      return cx.featureFlags.canUseInviteLinks && (0, hx.jsx)(ox.b, {
+        requestedGameNameWithVariation: yT,
+        lobbyName: rT,
+        shownLobbyName: xT
+      } = (0, VT.m)("connectedGame"), WT = (0, GT.e)(yT, rT, !1);
+      return oT.featureFlags.canUseInviteLinks && (0, mT.jsx)(YT.e, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: Ex,
-        close: Hx,
+        show: wT,
+        close: NT,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, hx.jsxs)(Kx.b, {
+        children: (0, mT.jsxs)(dT.d, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, hx.jsx)("div", {
+          children: [(0, mT.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, hx.jsxs)("div", {
+          }), (0, mT.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, hx.jsx)("div", {
+            children: [(0, mT.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === Px ? (0, hx.jsx)(px.d, {}) : Px, (0, hx.jsx)("br", {}), "Lobby Name: ", Bx, (0, hx.jsx)("br", {}), (0, hx.jsx)("br", {}), (0, hx.jsx)("br", {}), (0, hx.jsx)("div", {
+            }), "Game: ", null === WT ? (0, mT.jsx)(hT.b, {}) : WT, (0, mT.jsx)("br", {}), "Lobby Name: ", xT, (0, mT.jsx)("br", {}), (0, mT.jsx)("br", {}), (0, mT.jsx)("br", {}), (0, mT.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, hx.jsx)(Zx, {})]
+          }), (0, mT.jsx)(BT, {})]
         })
       })
     }
 
-    function Zx() {
-      var xx;
-      const Ex = null !== (xx = jx(cx.featureFlags.canUseInviteLinks)) && void 0 !== xx ? xx : "Loading Link...";
-      return cx.featureFlags.canUseInviteLinks && (0, hx.jsx)(vx.e, {
-        text: Ex
+    function BT() {
+      var TT;
+      const wT = null !== (TT = FT(oT.featureFlags.canUseInviteLinks)) && void 0 !== TT ? TT : "Loading Link...";
+      return oT.featureFlags.canUseInviteLinks && (0, mT.jsx)(rT.d, {
+        text: wT
       })
     }
 
-    function jx(xx) {
-      const [Ex, Hx] = (0, rx.useState)(null);
-      return (0, rx.useEffect)((() => {
-        if (!xx) return;
-        let Ex = !0;
-        return (0, Bx.z)().then((xx => {
-          Ex && Hx(xx)
-        })).catch((xx => {
-          console.error("Failed to get invite link:", xx)
+    function FT(TT) {
+      const [wT, NT] = (0, yT.useState)(null);
+      return (0, yT.useEffect)((() => {
+        if (!TT) return;
+        let wT = !0;
+        return (0, xT.w)().then((TT => {
+          wT && NT(TT)
+        })).catch((TT => {
+          console.error("Failed to get invite link:", TT)
         })), () => {
-          Ex = !1
+          wT = !1
         }
-      }), [xx]), Ex
+      }), [TT]), wT
     }
   },
-  37446: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => cx
+  37330: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => oT
     });
-    var Kx = Hx(76),
-      rx = Hx(1311),
-      vx = Hx.n(rx),
-      Bx = Hx(2487),
-      ox = Hx(1482);
+    var dT = NT(78),
+      yT = NT(1318),
+      rT = NT.n(yT),
+      xT = NT(2541),
+      YT = NT(1513);
 
-    function fx(xx) {
-      const Ex = Math.floor(xx / 3600),
-        Hx = Math.floor(xx % 3600 / 60),
-        Kx = Math.floor(xx % 60),
-        rx = `${Hx.toString().padStart(2,"0")}:${Kx.toString().padStart(2,"0")}`;
-      return Ex > 0 ? `${Ex}:${rx}` : rx
+    function GT(TT) {
+      const wT = Math.floor(TT / 3600),
+        NT = Math.floor(TT % 3600 / 60),
+        dT = Math.floor(TT % 60),
+        yT = `${NT.toString().padStart(2,"0")}:${dT.toString().padStart(2,"0")}`;
+      return wT > 0 ? `${wT}:${yT}` : yT
     }
-    const cx = (0, Kx.memo)((function(xx) {
+    const oT = (0, dT.memo)((function(TT) {
       let {
-        className: Ex
-      } = xx;
+        className: wT
+      } = TT;
       const {
-        recording: Hx,
-        seconds: Kx
-      } = (0, Bx.m)("replayRecorder");
-      return Hx ? (0, ox.jsxs)("div", {
-        className: vx()("RecordingIndicator", Ex),
+        recording: NT,
+        seconds: dT
+      } = (0, xT.m)("replayRecorder");
+      return NT ? (0, YT.jsxs)("div", {
+        className: rT()("RecordingIndicator", wT),
         "data-camera-keeper": "",
-        children: [(0, ox.jsx)("span", {
+        children: [(0, YT.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, ox.jsx)("span", {
+        }), (0, YT.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, ox.jsx)("span", {
+        }), (0, YT.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: fx(Kx)
+          children: GT(dT)
         })]
       }) : null
     }))
   },
-  37610: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => fx
+  37493: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT
     });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(1482);
-    const Bx = 21,
-      ox = 2 * Math.PI * Bx;
+    var dT = NT(1318),
+      yT = NT.n(dT),
+      rT = NT(1513);
+    const xT = 21,
+      YT = 2 * Math.PI * xT;
 
-    function fx(xx) {
+    function GT(TT) {
       let {
-        tier: Ex,
-        state: Hx,
-        progress: Kx,
-        size: fx = "large"
-      } = xx;
-      const cx = rx()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === fx,
-        SeasonPassTierNodeLarge: "large" === fx,
-        SeasonPassTierNodeReached: "reached" === Hx,
-        SeasonPassTierNodeEarning: "earning" === Hx
+        tier: wT,
+        state: NT,
+        progress: dT,
+        size: GT = "large"
+      } = TT;
+      const oT = yT()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === GT,
+        SeasonPassTierNodeLarge: "large" === GT,
+        SeasonPassTierNodeReached: "reached" === NT,
+        SeasonPassTierNodeEarning: "earning" === NT
       });
-      if ("earning" !== Hx || "large" === fx) return (0, vx.jsx)("span", {
-        className: cx,
-        children: (0, vx.jsx)("span", {
+      if ("earning" !== NT || "large" === GT) return (0, rT.jsx)("span", {
+        className: oT,
+        children: (0, rT.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: Ex
+          children: wT
         })
       });
-      const Tx = Math.max(0, Math.min(1, Kx));
-      return (0, vx.jsxs)("span", {
-        className: cx,
+      const VT = Math.max(0, Math.min(1, dT));
+      return (0, rT.jsxs)("span", {
+        className: oT,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Tx),
-        children: [(0, vx.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * VT),
+        children: [(0, rT.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, vx.jsx)("circle", {
+          children: [(0, rT.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, vx.jsx)("circle", {
+          }), (0, rT.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: Bx
-          }), (0, vx.jsx)("circle", {
+            r: xT
+          }), (0, rT.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: Bx,
-            strokeDasharray: `${Tx*ox} ${ox}`,
+            r: xT,
+            strokeDasharray: `${VT*YT} ${YT}`,
             transform: "rotate(-90 28 28)"
-          }), (0, vx.jsx)("circle", {
+          }), (0, rT.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, vx.jsx)("span", {
+        }), (0, rT.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: Ex
+          children: wT
         })]
       })
     }
   },
-  37348: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx
+  37223: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => GT
     });
-    var Kx = Hx(4953),
-      rx = Hx(1391),
-      vx = Hx(4991),
-      Bx = Hx(1772),
-      ox = Hx(1482);
+    var dT = NT(5037),
+      yT = NT(1414),
+      rT = NT(5072),
+      xT = NT(1828),
+      YT = NT(1513);
 
-    function fx(xx) {
+    function GT(TT) {
       let {
-        text: Ex,
-        shareLabel: Hx
-      } = xx;
+        text: wT,
+        shareLabel: NT
+      } = TT;
       const {
-        t: fx
-      } = (0, rx.J)(), [cx, Tx] = (0, vx.h)(), px = void 0 !== Hx && (0, vx.b)();
-      return (0, ox.jsxs)("div", {
+        t: GT
+      } = (0, yT.G)(), [oT, VT] = (0, rT.i)(), hT = void 0 !== NT && (0, rT.e)();
+      return (0, YT.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, ox.jsx)("div", {
+        children: [(0, YT.jsx)("div", {
           className: "CopyTextRowText",
-          children: Ex
-        }), (0, ox.jsx)(Bx.f, {
+          children: wT
+        }), (0, YT.jsx)(xT.f, {
           className: "CopyTextRowButton",
           onClick: () => {
-            px ? (0, vx.f)(Ex, {
+            hT ? (0, rT.h)(wT, {
               useShareSheet: !0,
-              onOutcome: xx => {
-                "copied" === xx && Tx()
+              onOutcome: TT => {
+                "copied" === TT && VT()
               }
-            }) : ((0, Kx.j)(Ex).catch((xx => {
-              console.error("Failed to copy text:", xx)
-            })), Tx())
+            }) : ((0, dT.g)(wT).catch((TT => {
+              console.error("Failed to copy text:", TT)
+            })), VT())
           },
-          disabled: cx,
-          children: cx ? fx("general:copied") : px ? Hx : fx("general:copy")
+          disabled: oT,
+          children: oT ? GT("general:copied") : hT ? NT : GT("general:copy")
         })]
       })
     }
   },
-  8996: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
+  8997: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => rT
     });
-    var Kx = Hx(76),
-      rx = Hx(42);
+    var dT = NT(78),
+      yT = NT(46);
 
-    function vx(xx, Ex) {
-      var Hx;
-      const [vx, Bx] = (0, Kx.useState)(null !== (Hx = rx.j.getItem(xx)) && void 0 !== Hx ? Hx : Ex);
-      return [vx, Ex => {
-        rx.j.setItem(xx, Ex), Bx(Ex)
+    function rT(TT, wT) {
+      var NT;
+      const [rT, xT] = (0, dT.useState)(null !== (NT = yT.i.getItem(TT)) && void 0 !== NT ? NT : wT);
+      return [rT, wT => {
+        yT.i.setItem(TT, wT), xT(wT)
       }]
     }
   },
-  37520: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Tx,
-      g: () => px
+  37384: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => VT,
+      e: () => hT
     });
-    var Kx = Hx(11457),
-      rx = Hx(30),
-      vx = Hx(1766),
-      Bx = Hx(37491),
-      ox = Hx(37505);
-    const fx = "bedwarsShopKey";
-    let cx = null;
+    var dT = NT(11462),
+      yT = NT(32),
+      rT = NT(1826),
+      xT = NT(37365),
+      YT = NT(37377);
+    const GT = "bedwarsShopKey";
+    let oT = null;
 
-    function Tx(xx, Ex) {
-      const Hx = (0, ox.v)(xx, (xx => (0, Bx.f)(Ex, xx, (0, Kx.c)(xx, null))));
-      JSON.stringify(Hx) !== JSON.stringify(cx) && (cx = Hx, rx.l.ap(fx, Hx, !0))
+    function VT(TT, wT) {
+      const NT = (0, YT.J)(TT, (TT => (0, xT.g)(wT, TT, (0, dT.d)(TT, null))));
+      JSON.stringify(NT) !== JSON.stringify(oT) && (oT = NT, yT.h.Xh(GT, NT, !0))
     }
 
-    function px() {
-      return (0, vx.j)(fx, cx)
+    function hT() {
+      return (0, rT.j)(GT, oT)
     }
   },
-  37505: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      A: () => px,
-      d: () => Bx,
-      h: () => vx,
-      k: () => fx,
-      l: () => Px,
-      o: () => cx,
-      q: () => ox,
-      t: () => Zx,
-      v: () => Yx,
-      w: () => hx
+  37377: (TT, wT, NT) => {
+    NT.d(wT, {
+      B: () => kT,
+      F: () => RT,
+      J: () => lT,
+      L: () => MT,
+      N: () => DT,
+      O: () => ST,
+      e: () => FT,
+      i: () => GT,
+      k: () => hT,
+      o: () => uT,
+      s: () => mT,
+      t: () => AT,
+      x: () => VT,
+      y: () => oT
     });
-    var Kx = Hx(37511),
-      rx = Hx(37491);
-    const vx = {
+    var dT = NT(37381),
+      yT = NT(37365),
+      rT = NT(1332);
+    const xT = {
         columns: 6,
-        maxRows: 3
+        maxRows: 3,
+        minTileWidth: 64,
+        fullTiles: !1
       },
-      Bx = {
+      YT = {
         columns: 4,
-        maxRows: 4
+        maxRows: 4,
+        minTileWidth: 64,
+        fullTiles: !1
       };
 
-    function ox(xx) {
-      return Object.keys(xx).some((Ex => !!xx[Ex].bedwars))
+    function GT(TT, wT) {
+      return (0, rT.k)(TT, wT) ? "upright" : (0, rT.g)(TT, wT) ? "phone" : "wide"
     }
 
-    function fx(xx) {
-      const Ex = [],
-        Hx = [];
-      for (const Kx of (0, rx.n)(xx)) {
-        const rx = xx[Kx].bedwars;
-        rx ? Ex.push({
-          categoryKey: Kx,
-          tab: rx.tab
-        }) : Hx.push({
-          categoryKey: Kx,
+    function oT(TT) {
+      return null === TT || "recycle" === TT
+    }
+
+    function VT(TT) {
+      return Object.keys(TT).some((wT => !!TT[wT].bedwars))
+    }
+
+    function hT(TT) {
+      const wT = [],
+        NT = [];
+      for (const dT of (0, yT.m)(TT)) {
+        const yT = TT[dT].bedwars;
+        yT ? wT.push({
+          categoryKey: dT,
+          tab: yT.tab
+        }) : NT.push({
+          categoryKey: dT,
           tab: null
         })
       }
-      return [...Ex, ...Hx]
+      return [...wT, ...NT]
     }
 
-    function cx(xx) {
-      return fx(xx).map((xx => {
+    function mT(TT) {
+      return hT(TT).map((TT => {
         let {
-          categoryKey: Ex
-        } = xx;
-        return Ex
+          categoryKey: wT
+        } = TT;
+        return wT
       }))
     }
 
-    function Tx(xx, Ex) {
-      var Hx, Kx;
-      return null !== (Hx = null === (Kx = fx(xx).find((xx => xx.tab === Ex))) || void 0 === Kx ? void 0 : Kx.categoryKey) && void 0 !== Hx ? Hx : null
+    function WT(TT, wT) {
+      var NT, dT;
+      return null !== (NT = null === (dT = hT(TT).find((TT => {
+        let {
+          tab: NT
+        } = TT;
+        return wT(NT)
+      }))) || void 0 === dT ? void 0 : dT.categoryKey) && void 0 !== NT ? NT : null
     }
 
-    function px(xx, Ex) {
-      const Hx = xx.bedwars;
-      return null !== Hx && void 0 !== Hx && Hx.lost ? "lost" : !1 === xx.canBuy || null !== Hx && void 0 !== Hx && Hx.tiers && Hx.tiers.owned >= Hx.tiers.total ? "done" : Ex ? "buy" : "short"
+    function BT(TT) {
+      for (const NT in TT) {
+        var wT;
+        const dT = null === (wT = TT[NT].bedwars) || void 0 === wT ? void 0 : wT.grid;
+        if (dT) return dT
+      }
+      return null
     }
 
-    function hx(xx) {
-      return (0, rx.n)(xx).filter((Ex => {
-        var Hx;
-        return !(null !== (Hx = xx[Ex].bedwars) && void 0 !== Hx && Hx.board)
+    function FT(TT, wT) {
+      const NT = BT(TT);
+      return NT ? "upright" === wT ? {
+        ...YT,
+        columns: NT.uprightColumns,
+        fullTiles: !0
+      } : "phone" === wT ? {
+        columns: NT.columns,
+        maxRows: 2,
+        minTileWidth: 60,
+        fullTiles: !0
+      } : {
+        ...xT,
+        columns: NT.columns
+      } : "upright" === wT ? YT : xT
+    }
+
+    function RT(TT, wT) {
+      const NT = function(TT, wT) {
+        let {
+          columns: NT
+        } = wT, dT = 1;
+        for (const {
+            categoryKey: yT,
+            tab: rT
+          }
+          of hT(TT)) {
+          if (oT(rT)) continue;
+          const wT = TT[yT].items,
+            xT = Math.ceil(MT(wT).length / NT);
+          dT = Math.max(dT, uT(wT).length > 0 ? xT + 1 : xT)
+        }
+        return dT
+      }(TT, wT);
+      return BT(TT) ? {
+        rows: wT.maxRows,
+        scrolls: wT.fullTiles || NT > wT.maxRows
+      } : {
+        rows: Math.min(wT.maxRows, NT),
+        scrolls: NT > wT.maxRows
+      }
+    }
+
+    function ST(TT, wT, NT) {
+      var dT;
+      const yT = BT(TT);
+      return "upright" === NT && yT && null !== (dT = TT[wT].bedwars) && void 0 !== dT && dT.transposeUpright ? yT.columns : null
+    }
+
+    function AT(TT) {
+      return Object.values(TT).some((TT => {
+        var wT;
+        return void 0 !== (null === (wT = TT.bedwars) || void 0 === wT ? void 0 : wT.chipIn)
       }))
     }
 
-    function Px(xx) {
-      const Ex = [];
-      for (const rx of Kx.d)
-        for (const Kx in xx) {
-          var Hx;
-          (null === (Hx = xx[Kx].bedwars) || void 0 === Hx ? void 0 : Hx.board) === rx && Ex.push({
-            stat: rx,
-            itemKey: Kx
+    function DT(TT, wT) {
+      const NT = TT.bedwars;
+      return null !== NT && void 0 !== NT && NT.lost ? "lost" : !1 === TT.canBuy || null !== NT && void 0 !== NT && NT.tiers && NT.tiers.owned >= NT.tiers.total ? "done" : wT ? "buy" : "short"
+    }
+
+    function MT(TT) {
+      return (0, yT.m)(TT).filter((wT => {
+        var NT;
+        return !(null !== (NT = TT[wT].bedwars) && void 0 !== NT && NT.board)
+      }))
+    }
+
+    function uT(TT) {
+      const wT = [];
+      for (const yT of dT.d)
+        for (const dT in TT) {
+          var NT;
+          (null === (NT = TT[dT].bedwars) || void 0 === NT ? void 0 : NT.board) === yT && wT.push({
+            stat: yT,
+            itemKey: dT
           })
         }
-      return Ex
+      return wT
+    }
+    const fT = ["quickBuy", "luckyBlocks"];
+
+    function kT(TT) {
+      return null !== TT && fT.includes(TT)
     }
 
-    function Zx(xx, Ex) {
-      let {
-        columns: Hx
-      } = Ex, Kx = 1;
-      for (const {
-          categoryKey: rx,
-          tab: vx
-        }
-        of fx(xx)) {
-        if (null === vx) continue;
-        const Ex = xx[rx].items,
-          Bx = Math.ceil(hx(Ex).length / Hx);
-        Kx = Math.max(Kx, Px(Ex).length > 0 ? Bx + 1 : Bx)
-      }
-      return Kx
+    function XT(TT) {
+      var wT;
+      return null !== (wT = WT(TT, kT)) && void 0 !== wT ? wT : WT(TT, (TT => "upgrades" === TT))
     }
 
-    function jx(xx, Ex) {
-      const Hx = Tx(xx, "quickBuy");
-      return null !== Hx && Object.values(xx[Hx].items).some(Ex)
+    function UT(TT, wT) {
+      const NT = WT(TT, kT);
+      return null !== NT && Object.values(TT[NT].items).some(wT)
     }
 
-    function Yx(xx, Ex) {
-      if (!ox(xx)) return null;
-      const Hx = function(xx) {
-        return null !== Tx(xx, "quickBuy") ? "quickBuy" : null !== Tx(xx, "upgrades") ? "upgrades" : null
-      }(xx);
-      return {
-        opens: Hx && Tx(xx, Hx),
-        goldDot: jx(xx, Ex)
-      }
+    function lT(TT, wT) {
+      return VT(TT) ? {
+        opens: XT(TT),
+        goldDot: UT(TT, wT)
+      } : null
     }
   },
-  37358: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => rx,
-      f: () => Kx
+  37234: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => yT,
+      h: () => dT
     });
-    const Kx = "image/jpeg",
-      rx = "jpg"
+    const dT = "image/jpeg",
+      yT = "jpg"
   },
-  37367: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx,
-      i: () => cx,
-      k: () => Tx
+  37242: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => GT,
+      e: () => oT,
+      f: () => VT
     });
-    var Kx = Hx(2125),
-      rx = Hx(5664),
-      vx = Hx(113),
-      Bx = Hx(2199),
-      ox = Hx(37358);
+    var dT = NT(2164),
+      yT = NT(5755),
+      rT = NT(120),
+      xT = NT(2242),
+      YT = NT(37234);
 
-    function fx() {
-      return !(0, vx.isMobileApp)() || Kx.appBridge.supports("photos")
+    function GT() {
+      return !(0, rT.isMobileApp)() || dT.appBridge.supports("photos")
     }
-    async function cx(xx) {
-      var Ex, Hx;
-      if ((0, vx.isMobileApp)()) {
+    async function oT(TT) {
+      var wT, NT;
+      if ((0, rT.isMobileApp)()) {
         const {
-          saved: Ex
-        } = await Kx.appBridge.request("photos.save", {
-          data: await (0, rx.h)(xx),
-          mimeType: ox.f
+          saved: wT
+        } = await dT.appBridge.request("photos.save", {
+          data: await (0, yT.f)(TT),
+          mimeType: YT.h
         });
-        return Ex ? "saved" : "denied"
+        return wT ? "saved" : "denied"
       }
-      return (0, vx.isIOS)() && null !== (Ex = (Hx = navigator).canShare) && void 0 !== Ex && Ex.call(Hx, {
-        files: [xx]
-      }) ? Tx(xx) : ((0, Bx.c)(xx, xx.name), "saved")
+      return (0, rT.isIOS)() && null !== (wT = (NT = navigator).canShare) && void 0 !== wT && wT.call(NT, {
+        files: [TT]
+      }) ? VT(TT) : ((0, xT.d)(TT, TT.name), "saved")
     }
-    async function Tx(xx) {
+    async function VT(TT) {
       try {
         return await navigator.share({
-          files: [xx]
+          files: [TT]
         }), "shared"
-      } catch (Ex) {
-        if (Ex instanceof DOMException && "AbortError" === Ex.name) return "SK";
-        if (Ex instanceof DOMException && "NotAllowedError" === Ex.name) return "needsTap";
-        throw Ex
+      } catch (wT) {
+        if (wT instanceof DOMException && "AbortError" === wT.name) return "Vd";
+        if (wT instanceof DOMException && "NotAllowedError" === wT.name) return "needsTap";
+        throw wT
       }
     }
   },
-  37350: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Zx,
-      g: () => jx,
-      j: () => Yx,
-      l: () => Sx
+  37228: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => BT,
+      e: () => FT,
+      f: () => RT,
+      j: () => ST
     });
-    var Kx = Hx(25),
-      rx = Hx(37328),
-      vx = Hx(1987),
-      Bx = Hx(37352);
-    const ox = 64,
-      fx = 8;
-    async function cx(xx) {
+    var dT = NT(26),
+      yT = NT(37190),
+      rT = NT(2026),
+      xT = NT(11534);
+    const YT = 64,
+      GT = 8;
+    async function oT(TT) {
       try {
-        const Ex = await createImageBitmap(xx, {
-          resizeWidth: ox,
-          resizeHeight: ox,
+        const wT = await createImageBitmap(TT, {
+          resizeWidth: YT,
+          resizeHeight: YT,
           resizeQuality: "high"
         });
         try {
-          const xx = document.createElement("canvas");
-          xx.width = ox, xx.height = ox;
-          const Hx = xx.getContext("2d", {
+          const TT = document.createElement("canvas");
+          TT.width = YT, TT.height = YT;
+          const NT = TT.getContext("2d", {
             willReadFrequently: !0
           });
-          return Hx.drawImage(Ex, 0, 0, ox, ox),
-            function(xx) {
-              for (let Ex = 0; Ex < xx.length; Ex += 4)
-                if (xx[Ex] > fx || xx[Ex + 1] > fx || xx[Ex + 2] > fx) return !1;
+          return NT.drawImage(wT, 0, 0, YT, YT),
+            function(TT) {
+              for (let wT = 0; wT < TT.length; wT += 4)
+                if (TT[wT] > GT || TT[wT + 1] > GT || TT[wT + 2] > GT) return !1;
               return !0
-            }(Hx.getImageData(0, 0, ox, ox).data)
+            }(NT.getImageData(0, 0, YT, YT).data)
         } finally {
-          Ex.close()
+          wT.close()
         }
-      } catch (Ex) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", Ex), !1
+      } catch (wT) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", wT), !1
       }
     }
-    var Tx = Hx(37358);
-    const px = 8294400,
-      hx = .92,
-      Px = 3;
-    class Zx extends Error {
-      constructor(xx) {
-        super(`The photo came out blank ${xx} times`), this.name = "BlankPhotoError"
+    var VT = NT(37234);
+    const hT = 8294400,
+      mT = .92,
+      WT = 3;
+    class BT extends Error {
+      constructor(TT) {
+        super(`The photo came out blank ${TT} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function jx() {
-      (0, vx.i)(), Kx.d.set({
+    function FT() {
+      (0, rT.i)(), dT.b.set({
         screenshotMode: !0
       })
     }
 
-    function Yx() {
-      Kx.d.set({
+    function RT() {
+      dT.b.set({
         screenshotMode: !1
       })
     }
-    async function Sx() {
-      const xx = performance.now(),
-        Ex = await async function(xx, Ex) {
-          let Hx = 0;
-          for (; Hx < Px;) {
-            let rx;
+    async function ST() {
+      const TT = performance.now(),
+        wT = await async function(TT, wT) {
+          let NT = 0;
+          for (; NT < WT;) {
+            let yT;
             try {
-              rx = await xx()
-            } catch (Kx) {
-              if (0 === Hx) throw Kx;
+              yT = await TT()
+            } catch (dT) {
+              if (0 === NT) throw dT;
               return {
                 outcome: "failed",
-                error: Kx,
-                blanks: Hx
+                error: dT,
+                blanks: NT
               }
             }
-            if (!await Ex(rx)) return {
+            if (!await wT(yT)) return {
               outcome: "saved",
-              blob: rx,
-              blanks: Hx
+              blob: yT,
+              blanks: NT
             };
-            Hx++
+            NT++
           }
           return {
             outcome: "refused",
-            blanks: Hx
+            blanks: NT
           }
         }((async () => {
           const {
-            width: xx,
-            height: Ex,
-            scale: Hx
-          } = function(xx, Ex, Hx) {
-            const Kx = Math.max(1, xx),
-              rx = Math.max(1, Ex),
-              vx = Math.min(Math.max(1, Hx), Math.sqrt(px / (Kx * rx)));
+            width: TT,
+            height: wT,
+            scale: NT
+          } = function(TT, wT, NT) {
+            const dT = Math.max(1, TT),
+              yT = Math.max(1, wT),
+              rT = Math.min(Math.max(1, NT), Math.sqrt(hT / (dT * yT)));
             return {
-              width: Math.round(Kx * vx),
-              height: Math.round(rx * vx),
-              scale: vx
+              width: Math.round(dT * rT),
+              height: Math.round(yT * rT),
+              scale: rT
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await rx.devTools.capturePhoto(xx, Ex, {
-            scale: Hx,
-            type: Tx.f,
-            quality: hx
+          return (await yT.devTools.capturePhoto(TT, wT, {
+            scale: NT,
+            type: VT.h,
+            quality: mT
           })).blob
-        }), cx);
-      if (Ex.blanks > 0) {
-        const Kx = (0, Bx.e)();
-        Hx.e(321).then((() => Hx(42616))).then((Hx => {
+        }), oT);
+      if (wT.blanks > 0) {
+        const dT = (0, xT.e)();
+        NT.e(330).then((() => NT(42379))).then((NT => {
           let {
-            reportBlankPhoto: rx
-          } = Hx;
-          rx(Ex.blanks, Ex.outcome, xx, Kx)
-        })).catch((xx => {
-          console.warn("Screenshot mode: couldn't report a blank photo", xx)
+            reportBlankPhoto: yT
+          } = NT;
+          yT(wT.blanks, wT.outcome, TT, dT)
+        })).catch((TT => {
+          console.warn("Screenshot mode: couldn't report a blank photo", TT)
         }))
       }
-      switch (Ex.outcome) {
+      switch (wT.outcome) {
         case "saved":
-          return new File([Ex.blob], function(xx) {
-            const Ex = xx => String(xx).padStart(2, "0"),
-              Hx = `${xx.getFullYear()}${Ex(xx.getMonth()+1)}${Ex(xx.getDate())}`,
-              Kx = `${Ex(xx.getHours())}${Ex(xx.getMinutes())}${Ex(xx.getSeconds())}`;
-            return `bloxd-${Hx}-${Kx}.${Tx.d}`
+          return new File([wT.blob], function(TT) {
+            const wT = TT => String(TT).padStart(2, "0"),
+              NT = `${TT.getFullYear()}${wT(TT.getMonth()+1)}${wT(TT.getDate())}`,
+              dT = `${wT(TT.getHours())}${wT(TT.getMinutes())}${wT(TT.getSeconds())}`;
+            return `bloxd-${NT}-${dT}.${VT.e}`
           }(new Date), {
-            type: Tx.f
+            type: VT.h
           });
         case "refused":
-          throw new Zx(Ex.blanks);
+          throw new BT(wT.blanks);
         case "failed":
-          throw Ex.error
+          throw wT.error
       }
     }
   },
-  37491: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => ox,
-      f: () => vx,
-      i: () => rx,
-      j: () => fx,
-      n: () => Bx
+  37365: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => YT,
+      g: () => rT,
+      h: () => yT,
+      k: () => GT,
+      m: () => xT
     });
-    var Kx = Hx(735);
+    var dT = NT(727);
 
-    function rx(xx, Ex) {
-      return !(0, Kx.F)(Ex) && !(0, Kx.F)(xx) && Ex in xx
+    function yT(TT, wT) {
+      return !(0, dT.s)(wT) && !(0, dT.s)(TT) && wT in TT
     }
 
-    function vx(xx, Ex, Hx) {
-      var rx, vx;
-      return (isNaN(Hx) || (0, Kx.F)(Ex.currency) || !(0, Kx.F)(xx) && Ex.currency in xx && Hx <= xx[Ex.currency].amount) && (null === (rx = Ex.canBuy) || void 0 === rx || rx) && !(null !== (vx = Ex.hidden) && void 0 !== vx && vx)
+    function rT(TT, wT, NT) {
+      var yT, rT;
+      return (isNaN(NT) || (0, dT.s)(wT.currency) || !(0, dT.s)(TT) && wT.currency in TT && NT <= TT[wT.currency].amount) && (null === (yT = wT.canBuy) || void 0 === yT || yT) && !(null !== (rT = wT.hidden) && void 0 !== rT && rT)
     }
 
-    function Bx(xx) {
-      return xx ? Object.keys(xx).sort(((Ex, Hx) => {
-        var Kx, rx, vx, Bx;
-        const ox = (null !== (Kx = null === (rx = xx[Hx]) || void 0 === rx ? void 0 : rx.sortPriority) && void 0 !== Kx ? Kx : 0) - (null !== (vx = null === (Bx = xx[Ex]) || void 0 === Bx ? void 0 : Bx.sortPriority) && void 0 !== vx ? vx : 0);
-        return 0 !== ox ? ox : Ex.localeCompare(Hx)
+    function xT(TT) {
+      return TT ? Object.keys(TT).sort(((wT, NT) => {
+        var dT, yT, rT, xT;
+        const YT = (null !== (dT = null === (yT = TT[NT]) || void 0 === yT ? void 0 : yT.sortPriority) && void 0 !== dT ? dT : 0) - (null !== (rT = null === (xT = TT[wT]) || void 0 === xT ? void 0 : xT.sortPriority) && void 0 !== rT ? rT : 0);
+        return 0 !== YT ? YT : wT.localeCompare(NT)
       })) : []
     }
-    const ox = 3e3,
-      fx = "openShopOnCategory"
+    const YT = 3e3,
+      GT = "openShopOnCategory"
   },
-  37613: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      e: () => ox
+  37512: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT,
+      g: () => YT
     });
-    var Kx = Hx(76),
-      rx = Hx(7024),
-      vx = Hx(113),
-      Bx = Hx(2487);
+    var dT = NT(78),
+      yT = NT(7109),
+      rT = NT(120),
+      xT = NT(2541);
 
-    function ox(xx, Ex, Hx, Bx) {
-      (0, Kx.useEffect)((() => {
-        var Kx;
-        const ox = (0, rx.c)();
-        if (!Ex || null === ox || (0, vx.isMobileApp)()) return;
-        const fx = null === (Kx = xx.current) || void 0 === Kx ? void 0 : Kx.querySelector(Hx);
-        return fx ? ox(fx, Bx) : void 0
-      }), [xx, Ex, Hx, Bx])
+    function YT(TT, wT, NT, xT) {
+      (0, dT.useEffect)((() => {
+        var dT;
+        const YT = (0, yT.c)();
+        if (!wT || null === YT || (0, rT.isMobileApp)()) return;
+        const GT = null === (dT = TT.current) || void 0 === dT ? void 0 : dT.querySelector(NT);
+        return GT ? YT(GT, xT) : void 0
+      }), [TT, wT, NT, xT])
     }
 
-    function fx(xx) {
-      const Ex = (0, Kx.useRef)(null);
-      return ox(Ex, xx, ".InvenBody", (0, Bx.l)("inventory", (xx => null !== xx.chest)) ? "chest" : "inventory"), Ex
-    }
-  },
-  7024: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      d: () => rx
-    });
-    let Kx = null;
-
-    function rx(xx) {
-      Kx = xx
-    }
-
-    function vx() {
-      return Kx
+    function GT(TT) {
+      const wT = (0, dT.useRef)(null);
+      return YT(wT, TT, ".InvenBody", (0, xT.i)("inventory", (TT => null !== TT.chest)) ? "chest" : "inventory"), wT
     }
   },
-  37567: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
+  7109: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => rT,
+      g: () => yT
     });
-    const Kx = {
+    let dT = null;
+
+    function yT(TT) {
+      dT = TT
+    }
+
+    function rT() {
+      return dT
+    }
+  },
+  37431: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => rT
+    });
+    const dT = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      rx = {
-        ...Kx,
+      yT = {
+        ...dT,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      vx = {
-        player: Kx,
-        store: rx,
+      rT = {
+        player: dT,
+        store: yT,
         showcase: {
-          ...rx,
+          ...yT,
           target: [0, 1.9, 0]
         }
       }
   },
-  37331: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Kx
+  37196: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => dT
     });
-    const Kx = new Set(["chunkBorders"])
+    const dT = new Set(["chunkBorders"])
   },
-  37328: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      coreDevTools: () => rx,
-      devTools: () => vx
+  37190: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      coreDevTools: () => yT,
+      devTools: () => rT
     });
-    var Kx = Hx(1520);
-    const rx = {
-      tools: Hx(37331).e,
+    var dT = NT(1553);
+    const yT = {
+      tools: NT(37196).d,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -1042,84 +1131,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const vx = new class {
+    const rT = new class {
       constructor() {
-        this.host = rx
+        this.host = yT
       }
-      setHost(xx) {
-        this.host = null !== xx && void 0 !== xx ? xx : rx
+      setHost(TT) {
+        this.host = null !== TT && void 0 !== TT ? TT : yT
       }
-      supports(xx) {
-        return this.host.tools.has(xx)
+      supports(TT) {
+        return this.host.tools.has(TT)
       }
-      downloadScene(xx, Ex) {
-        return this.host.downloadScene(xx, Ex)
+      downloadScene(TT, wT) {
+        return this.host.downloadScene(TT, wT)
       }
-      setAmbientLightIntensity(xx) {
-        return this.host.setAmbientLightIntensity(xx)
+      setAmbientLightIntensity(TT) {
+        return this.host.setAmbientLightIntensity(TT)
       }
-      capturePhoto(xx, Ex, Hx) {
-        return this.host.capturePhoto(xx, Ex, Hx)
+      capturePhoto(TT, wT, NT) {
+        return this.host.capturePhoto(TT, wT, NT)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, Kx.P)((() => {
-      vx.setHost(rx)
+    (0, dT.U)((() => {
+      rT.setHost(yT)
     }))
   },
-  37564: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx,
-      f: () => cx
+  37422: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => rT,
+      g: () => oT
     });
-    var Kx = Hx(1891),
-      rx = Hx(37567);
+    var dT = NT(1944),
+      yT = NT(37431);
 
-    function vx(xx) {
-      var Ex;
+    function rT(TT) {
+      var wT;
       return {
-        ...rx.c.store,
-        yaw: rx.c.store.yaw + (null !== (Ex = Kx.b[xx].previewYaw) && void 0 !== Ex ? Ex : 0)
+        ...yT.c.store,
+        yaw: yT.c.store.yaw + (null !== (wT = dT.c[TT].previewYaw) && void 0 !== wT ? wT : 0)
       }
     }
 
-    function Bx(xx, Ex) {
-      xx instanceof Promise ? xx.then(Ex).catch((xx => {
-        console.error("Couldn't open the preview", xx)
-      })) : Ex(xx)
+    function xT(TT, wT) {
+      TT instanceof Promise ? TT.then(wT).catch((TT => {
+        console.error("Couldn't open the preview", TT)
+      })) : wT(TT)
     }
-    class ox {
-      constructor(xx) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Bx(xx, (xx => {
-          this.closed ? xx.close() : (this.opened = xx, null !== this.size && xx.resize(this.size.width, this.size.height), null !== this.view && xx.show(this.view))
+    class YT {
+      constructor(TT) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, xT(TT, (TT => {
+          this.closed ? TT.close() : (this.opened = TT, null !== this.size && TT.resize(this.size.width, this.size.height), null !== this.view && TT.show(this.view))
         }))
       }
-      show(xx) {
-        var Ex;
-        this.view = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.show(xx)
+      show(TT) {
+        var wT;
+        this.view = TT, null === (wT = this.opened) || void 0 === wT || wT.show(TT)
       }
-      resize(xx, Ex) {
-        var Hx;
+      resize(TT, wT) {
+        var NT;
         this.size = {
-          width: xx,
-          height: Ex
-        }, null === (Hx = this.opened) || void 0 === Hx || Hx.resize(xx, Ex)
+          width: TT,
+          height: wT
+        }, null === (NT = this.opened) || void 0 === NT || NT.resize(TT, wT)
       }
       close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+        var TT;
+        this.closed = !0, null === (TT = this.opened) || void 0 === TT || TT.close(), this.opened = null
       }
     }
-    class fx {
-      constructor(xx) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(xx).then((xx => xx.ready)), Bx(xx, (xx => {
-          if (this.closed) xx.close();
+    class GT {
+      constructor(TT) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(TT).then((TT => TT.ready)), xT(TT, (TT => {
+          if (this.closed) TT.close();
           else {
-            this.opened = xx, null !== this.size && xx.resize(...this.size);
-            for (const [Ex, Hx] of this.cosmetics) xx.setCosmetic(Ex, Hx);
-            null !== this.armour && xx.setArmour(this.armour), this.still && xx.setStill(!0), this.parked && xx.setParked(!0)
+            this.opened = TT, null !== this.size && TT.resize(...this.size);
+            for (const [wT, NT] of this.cosmetics) TT.setCosmetic(wT, NT);
+            null !== this.armour && TT.setArmour(this.armour), this.still && TT.setStill(!0), this.parked && TT.setParked(!0)
           }
         }))
       }
@@ -1127,63 +1216,63 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var xx, Ex;
-        return null !== (xx = null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.isReady()) && void 0 !== xx && xx
+        var TT, wT;
+        return null !== (TT = null === (wT = this.opened) || void 0 === wT ? void 0 : wT.isReady()) && void 0 !== TT && TT
       }
-      setCosmetic(xx, Ex) {
-        var Hx;
-        this.cosmetics.set(xx, Ex), null === (Hx = this.opened) || void 0 === Hx || Hx.setCosmetic(xx, Ex)
+      setCosmetic(TT, wT) {
+        var NT;
+        this.cosmetics.set(TT, wT), null === (NT = this.opened) || void 0 === NT || NT.setCosmetic(TT, wT)
       }
-      setNametag(xx) {
-        var Ex;
-        null === (Ex = this.opened) || void 0 === Ex || Ex.setNametag(xx)
+      setNametag(TT) {
+        var wT;
+        null === (wT = this.opened) || void 0 === wT || wT.setNametag(TT)
       }
-      playEmote(xx) {
-        var Ex;
-        null === (Ex = this.opened) || void 0 === Ex || Ex.playEmote(xx)
+      playEmote(TT) {
+        var wT;
+        null === (wT = this.opened) || void 0 === wT || wT.playEmote(TT)
       }
-      setArmour(xx) {
-        var Ex;
-        this.armour = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setArmour(xx)
+      setArmour(TT) {
+        var wT;
+        this.armour = TT, null === (wT = this.opened) || void 0 === wT || wT.setArmour(TT)
       }
-      setParked(xx) {
-        var Ex;
-        this.parked = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setParked(xx)
+      setParked(TT) {
+        var wT;
+        this.parked = TT, null === (wT = this.opened) || void 0 === wT || wT.setParked(TT)
       }
-      setStill(xx) {
-        var Ex;
-        this.still = xx, null === (Ex = this.opened) || void 0 === Ex || Ex.setStill(xx)
+      setStill(TT) {
+        var wT;
+        this.still = TT, null === (wT = this.opened) || void 0 === wT || wT.setStill(TT)
       }
-      setOrbit(xx) {
-        var Ex;
-        null === (Ex = this.opened) || void 0 === Ex || Ex.setOrbit(xx)
+      setOrbit(TT) {
+        var wT;
+        null === (wT = this.opened) || void 0 === wT || wT.setOrbit(TT)
       }
       resetCamera() {
-        var xx;
-        null === (xx = this.opened) || void 0 === xx || xx.resetCamera()
+        var TT;
+        null === (TT = this.opened) || void 0 === TT || TT.resetCamera()
       }
-      async untilDrawn(xx) {
-        var Ex;
-        await this.ready, await (null === (Ex = this.opened) || void 0 === Ex ? void 0 : Ex.untilDrawn(xx))
+      async untilDrawn(TT) {
+        var wT;
+        await this.ready, await (null === (wT = this.opened) || void 0 === wT ? void 0 : wT.untilDrawn(TT))
       }
       resize() {
-        for (var xx, Ex = arguments.length, Hx = new Array(Ex), Kx = 0; Kx < Ex; Kx++) Hx[Kx] = arguments[Kx];
-        this.size = Hx, null === (xx = this.opened) || void 0 === xx || xx.resize(...Hx)
+        for (var TT, wT = arguments.length, NT = new Array(wT), dT = 0; dT < wT; dT++) NT[dT] = arguments[dT];
+        this.size = NT, null === (TT = this.opened) || void 0 === TT || TT.resize(...NT)
       }
       close() {
-        var xx;
-        this.closed = !0, null === (xx = this.opened) || void 0 === xx || xx.close(), this.opened = null
+        var TT;
+        this.closed = !0, null === (TT = this.opened) || void 0 === TT || TT.close(), this.opened = null
       }
     }
-    const cx = new class {
+    const oT = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(xx) {
-        this.host = xx
+      setHost(TT) {
+        this.host = TT
       }
-      setDefaultHost(xx) {
-        this.makeDefault = xx
+      setDefaultHost(TT) {
+        this.makeDefault = TT
       }
       current() {
         if (null === this.host) {
@@ -1192,14 +1281,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(xx) {
-        return new ox(this.current().openMob(xx))
+      openMob(TT) {
+        return new YT(this.current().openMob(TT))
       }
-      openPet(xx) {
-        return new ox(this.current().openPet(xx))
+      openPet(TT) {
+        return new YT(this.current().openPet(TT))
       }
-      openMobLineup(xx) {
-        return new ox(this.current().openMobLineup(xx))
+      openMobLineup(TT) {
+        return new YT(this.current().openMobLineup(TT))
       }
       client() {
         return this.current().client
@@ -1207,74 +1296,59 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(xx, Ex) {
-        return new fx(this.current().openCharacter(xx, Ex))
+      openCharacter(TT, wT) {
+        return new GT(this.current().openCharacter(TT, wT))
       }
     }
   },
-  37555: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx.c,
-      g: () => Bx,
-      k: () => Kx.f
+  37413: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => dT.c,
+      f: () => xT,
+      j: () => dT.g
     });
-    var Kx = Hx(37564);
-    class rx {
-      constructor(xx) {
-        this.load = xx, this.loaded = null, this.loading = null
+    var dT = NT(37422);
+    class yT {
+      constructor(TT) {
+        this.load = TT, this.loaded = null, this.loading = null
       }
-      run(xx) {
-        return null !== this.loaded ? xx(this.loaded) : (this.loading ??= this.load().then((xx => (this.loaded = xx, xx)), (xx => {
-          throw this.loading = null, xx
-        })), this.loading.then(xx))
+      run(TT) {
+        return null !== this.loaded ? TT(this.loaded) : (this.loading ??= this.load().then((TT => (this.loaded = TT, TT)), (TT => {
+          throw this.loading = null, TT
+        })), this.loading.then(TT))
       }
     }
-    class vx {
+    class rT {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(130), Hx.e(293), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(284)]).then((() => Hx(42630))))), this.characterScene = new rx((() => Promise.all([Hx.e(97), Hx.e(132), Hx.e(101), Hx.e(98), Hx.e(100), Hx.e(102), Hx.e(99), Hx.e(196), Hx.e(324), Hx.e(305), Hx.e(304), Hx.e(104), Hx.e(238), Hx.e(260), Hx.e(130), Hx.e(293), Hx.e(125), Hx.e(241), Hx.e(154), Hx.e(204), Hx.e(103), Hx.e(323), Hx.e(121), Hx.e(203)]).then((() => Hx(43617)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new yT((() => Promise.all([NT.e(132), NT.e(97), NT.e(101), NT.e(98), NT.e(100), NT.e(102), NT.e(99), NT.e(333), NT.e(313), NT.e(312), NT.e(104), NT.e(239), NT.e(130), NT.e(301), NT.e(242), NT.e(154), NT.e(205), NT.e(103), NT.e(332), NT.e(121), NT.e(291)]).then((() => NT(42392))))), this.characterScene = new yT((() => Promise.all([NT.e(132), NT.e(97), NT.e(101), NT.e(98), NT.e(100), NT.e(102), NT.e(99), NT.e(196), NT.e(333), NT.e(313), NT.e(312), NT.e(104), NT.e(239), NT.e(266), NT.e(130), NT.e(301), NT.e(125), NT.e(242), NT.e(154), NT.e(205), NT.e(103), NT.e(332), NT.e(121), NT.e(203)]).then((() => NT(43332)))))
       }
-      openMob(xx) {
-        return this.mobScene.run((Ex => Ex.openMobPreview(xx)))
+      openMob(TT) {
+        return this.mobScene.run((wT => wT.openMobPreview(TT)))
       }
-      openPet(xx) {
-        return this.mobScene.run((Ex => Ex.openPetPreview(xx)))
+      openPet(TT) {
+        return this.mobScene.run((wT => wT.openPetPreview(TT)))
       }
-      openMobLineup(xx) {
-        return this.mobScene.run((Ex => Ex.openMobLineupPreview(xx)))
+      openMobLineup(TT) {
+        return this.mobScene.run((wT => wT.openMobLineupPreview(TT)))
       }
-      openCharacter(xx, Ex) {
-        return this.characterScene.run((Hx => Hx.openCharacterPreview(xx, Ex)))
+      openCharacter(TT, wT) {
+        return this.characterScene.run((NT => NT.openCharacterPreview(TT, wT)))
       }
     }
 
-    function Bx(xx) {
-      return Kx.f.openMobLineup(xx)
+    function xT(TT) {
+      return dT.g.openMobLineup(TT)
     }
-    Kx.f.setDefaultHost((() => new vx))
+    dT.g.setDefaultHost((() => new rT))
   },
-  37352: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => vx,
-      i: () => rx
+  37381: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => dT,
+      d: () => yT
     });
-    let Kx = null;
-
-    function rx() {
-      Kx = performance.now()
-    }
-
-    function vx() {
-      return Kx
-    }
-  },
-  37511: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx,
-      d: () => rx
-    });
-    const Kx = "bedwarsQuickBuy",
-      rx = ["damage", "protection", "generator"]
+    const dT = "bedwarsQuickBuy",
+      yT = ["damage", "protection", "generator"]
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

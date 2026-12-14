@@ -1,17 +1,17 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  54413: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      startRenderProbe: () => px
+  54382: (TT, wT, NT) => {
+    NT.d(wT, {
+      startRenderProbe: () => hT
     });
-    var Kx = Hx(738),
-      rx = Hx(6297),
-      vx = Hx(2888),
-      Bx = Hx(6382);
-    const ox = 1e3,
-      fx = 36e5,
-      cx = [{
+    var dT = NT(732),
+      yT = NT(6356),
+      rT = NT(1608),
+      xT = NT(6457);
+    const YT = 1e3,
+      GT = 36e5,
+      oT = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Tx(xx, Ex, Hx) {
-      var rx, vx;
-      return `${xx}; ${Hx?`os ${Hx.os}, gpu ${null!==(rx=Hx.gpuFamily)&&void 0!==rx?rx:"unknown"} ${null!==(vx=Hx.gpuModel)&&void 0!==vx?vx:"unknown"}`:"device unknown"}, version ${Kx.d}; ${Ex}`
+    function VT(TT, wT, NT) {
+      var yT, rT;
+      return `${TT}; ${NT?`os ${NT.os}, gpu ${null!==(yT=NT.gpuFamily)&&void 0!==yT?yT:"unknown"} ${null!==(rT=NT.gpuModel)&&void 0!==rT?rT:"unknown"}`:"device unknown"}, version ${dT.c}; ${wT}`
     }
 
-    function px(xx) {
-      var Ex;
-      const Hx = null !== (Ex = null === xx || void 0 === xx ? void 0 : xx.backend) && void 0 !== Ex ? Ex : "none";
-      if ("webgl" !== Hx) {
-        const xx = (0, Bx.e)();
+    function hT(TT) {
+      var wT;
+      const NT = null !== (wT = null === TT || void 0 === TT ? void 0 : TT.backend) && void 0 !== wT ? wT : "none";
+      if ("webgl" !== NT) {
+        const TT = (0, xT.g)();
         for (const {
-            field: Ex
+            field: wT
           }
-          of cx) delete xx[Ex];
-        return void(0, vx.m)("renderprobe", `decode and particle probes not run: the renderer is ${Hx}, and they read WebGL2's draws`)
+          of oT) delete TT[wT];
+        return void(0, rT.h)("renderprobe", `decode and particle probes not run: the renderer is ${NT}, and they read WebGL2's draws`)
       }
-      const Kx = (0, Bx.e)();
+      const dT = (0, xT.g)();
       for (const {
-          field: px,
-          name: hx
+          field: hT,
+          name: mT
         }
-        of cx)(0, Bx.i)(Kx, px, ["1", "pending"], fx, ox).then((xx => {
-        void 0 !== xx && (0, vx.m)("renderprobe", Tx(hx, xx, (0, rx.d)(!1)))
+        of oT)(0, xT.i)(dT, hT, ["1", "pending"], GT, YT).then((TT => {
+        void 0 !== TT && (0, rT.h)("renderprobe", VT(mT, TT, (0, yT.b)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

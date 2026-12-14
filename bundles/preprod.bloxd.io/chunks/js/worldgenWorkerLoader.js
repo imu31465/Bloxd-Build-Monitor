@@ -1,28 +1,28 @@
 export const id = 96;
 export const ids = [96];
 export const modules = {
-  39793: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => rx
+  39611: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => yT
     });
-    const Kx = {
-      wait: function(xx) {
-        return new Promise((Ex => {
-          setTimeout(Ex, xx)
+    const dT = {
+      wait: function(TT) {
+        return new Promise((wT => {
+          setTimeout(wT, TT)
         }))
       },
       stallMs: 2e4
     };
-    class rx {
-      constructor(xx) {
-        let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Kx;
-        this.url = xx, this.options = Ex, this.timing = Hx, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = xx
+    class yT {
+      constructor(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dT;
+        this.url = TT, this.options = wT, this.timing = NT, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = TT
       }
       ready() {
         if (null === this.fetched) {
-          const xx = new AbortController;
-          this.fetchAbort = xx, this.fetched = this.fetchWithRetries(xx.signal).then((Ex => (this.fetchAbort === xx && (this.fetchAbort = null), Ex)))
+          const TT = new AbortController;
+          this.fetchAbort = TT, this.fetched = this.fetchWithRetries(TT.signal).then((wT => (this.fetchAbort === TT && (this.fetchAbort = null), wT)))
         }
         return this.fetched
       }
@@ -38,86 +38,86 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(xx) {
-        for (let Ex = 0;; Ex++) {
-          const Hx = new URL(this.url);
-          if (Ex > 0 && Hx.searchParams.set("cache-bust", `${Date.now()}-${Ex}`), await this.fetchWhole(Hx, xx)) return this.scriptUrl = Hx, !0;
-          if (Ex >= 3 || xx.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** Ex), xx.aborted) return !1
+      async fetchWithRetries(TT) {
+        for (let wT = 0;; wT++) {
+          const NT = new URL(this.url);
+          if (wT > 0 && NT.searchParams.set("cache-bust", `${Date.now()}-${wT}`), await this.fetchWhole(NT, TT)) return this.scriptUrl = NT, !0;
+          if (wT >= 3 || TT.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** wT), TT.aborted) return !1
         }
       }
-      async fetchWhole(xx, Ex) {
-        const Hx = new AbortController;
-        let Kx;
-        const rx = () => {
-            clearTimeout(Kx), Kx = setTimeout((() => {
-              Hx.abort()
+      async fetchWhole(TT, wT) {
+        const NT = new AbortController;
+        let dT;
+        const yT = () => {
+            clearTimeout(dT), dT = setTimeout((() => {
+              NT.abort()
             }), this.timing.stallMs)
           },
-          vx = () => {
-            Hx.abort()
+          rT = () => {
+            NT.abort()
           };
-        Ex.addEventListener("abort", vx, {
+        wT.addEventListener("abort", rT, {
           once: !0
-        }), rx();
+        }), yT();
         try {
-          var Bx;
-          const Ex = await fetch(xx, {
-            signal: Hx.signal
+          var xT;
+          const wT = await fetch(TT, {
+            signal: NT.signal
           });
-          if (!Ex.ok) return !1;
-          const Kx = null === (Bx = Ex.body) || void 0 === Bx ? void 0 : Bx.getReader();
-          if (!Kx) return !1;
+          if (!wT.ok) return !1;
+          const dT = null === (xT = wT.body) || void 0 === xT ? void 0 : xT.getReader();
+          if (!dT) return !1;
           for (;;) {
             const {
-              done: xx
-            } = await Kx.read();
-            if (xx) return !0;
-            rx()
+              done: TT
+            } = await dT.read();
+            if (TT) return !0;
+            yT()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Kx), Ex.removeEventListener("abort", vx)
+          clearTimeout(dT), wT.removeEventListener("abort", rT)
         }
       }
     }
   },
-  54456: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      createWorldgenWorker: () => Tx,
-      prefetchWorldgenWorker: () => ox,
-      stopWorldgenWorkerPrefetch: () => fx,
-      worldgenWorkerReady: () => Bx,
-      worldgenWorkerScriptUrl: () => cx
+  54422: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      createWorldgenWorker: () => VT,
+      prefetchWorldgenWorker: () => YT,
+      stopWorldgenWorkerPrefetch: () => GT,
+      worldgenWorkerReady: () => xT,
+      worldgenWorkerScriptUrl: () => oT
     });
-    const Kx = new(Hx(39793).c)(new URL(Hx.p + Hx.u(95), Hx.b), {
+    const dT = new(NT(39611).d)(new URL(NT.p + NT.u(95), NT.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let rx = !1,
-      vx = !1;
+    let yT = !1,
+      rT = !1;
 
-    function Bx() {
-      return rx = !0, Kx.ready()
+    function xT() {
+      return yT = !0, dT.ready()
     }
 
-    function ox() {
-      Kx.ready()
+    function YT() {
+      dT.ready()
     }
 
-    function fx() {
-      rx || vx || (vx = !0, Kx.cancel())
+    function GT() {
+      yT || rT || (rT = !0, dT.cancel())
     }
 
-    function cx() {
-      return Kx.href
+    function oT() {
+      return dT.href
     }
 
-    function Tx() {
-      return Kx.start()
+    function VT() {
+      return dT.start()
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

@@ -224,8 +224,29 @@
   align-items: flex-start
 }
 
+.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
+  overflow: visible
+}
+
+.PlayerProfile:not(.PlayerProfilePortrait) .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide .CharCustomisationPreview {
+  clip-path: inset(0 0 0 2rem);
+  height: auto;
+  inset: 0 -2rem;
+  position: absolute;
+  width: auto
+}
+
 .PlayerProfile.PlayerProfilePortrait .PlayerProfileContent {
   flex-direction: column
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft {
+  max-width: 100%
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileLeft .PlayerProfileModel.PlayerProfileModelWide {
+  aspect-ratio: 1.2;
+  max-width: 100%
 }
 
 .PlayerProfile.PlayerProfilePortrait .PlayerProfileRight {
@@ -474,6 +495,139 @@
 
 .PlayerProfilePlayGraph .PlayerProfilePlayGraphDay.PlayerProfilePlayGraphShown {
   outline: 1px solid #fff
+}
+
+.PlayerProfileTags {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.PlayerProfileTags .PlayerProfileTagsTitle {
+  font-size: 1.25rem
+}
+
+.PlayerProfileTags .PlayerProfileTagsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem
+}
+
+.PlayerProfileTags .PlayerProfileTag {
+  border: 1px solid #101010
+}
+
+@media(pointer:coarse) {
+  .PlayerProfileTags .PlayerProfileTag {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerProfileTags .PlayerProfileTag {
+  --tag-colour: #82b3f5;
+  --tag-border: rgba(88, 153, 241, .6);
+  --tag-tint: rgba(41, 115, 214, .22)
+}
+
+.PlayerProfileTags .PlayerProfileTag.PlayerProfileTagEpic {
+  --tag-colour: #cd9cea;
+  --tag-border: rgba(165, 77, 217, .7);
+  --tag-tint: rgba(109, 40, 149, .4)
+}
+
+.PlayerProfileTags .PlayerProfileTag.PlayerProfileTagLegendary {
+  --tag-colour: #ffce5b;
+  --tag-border: rgba(255, 185, 20, .6);
+  --tag-tint: rgba(179, 130, 14, .3)
+}
+
+.PlayerProfileTags .PlayerProfileTag {
+  background: linear-gradient(180deg, var(--tag-tint), rgba(57, 73, 128, .4) 80%);
+  border-color: var(--tag-border);
+  color: var(--tag-colour);
+  cursor: pointer;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 700;
+  letter-spacing: inherit;
+  line-height: 1.2;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: .35rem .7rem;
+  text-align: left
+}
+
+@media(hover:hover) {
+  .PlayerProfileTags .PlayerProfileTag:hover {
+    border-color: var(--tag-colour)
+  }
+}
+
+.PlayerProfileTags .PlayerProfileTag.pad-focused {
+  border-color: var(--tag-colour)
+}
+
+@media(hover:none) {
+  .PlayerProfileTags .PlayerProfileTag:active {
+    border-color: var(--tag-colour)
+  }
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail {
+  --tag-colour: #82b3f5;
+  --tag-border: rgba(88, 153, 241, .6);
+  --tag-tint: rgba(41, 115, 214, .22)
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail.PlayerProfileTagEpic {
+  --tag-colour: #cd9cea;
+  --tag-border: rgba(165, 77, 217, .7);
+  --tag-tint: rgba(109, 40, 149, .4)
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail.PlayerProfileTagLegendary {
+  --tag-colour: #ffce5b;
+  --tag-border: rgba(255, 185, 20, .6);
+  --tag-tint: rgba(179, 130, 14, .3)
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail {
+  text-wrap: balance;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  gap: .4rem;
+  max-width: 22rem;
+  padding: 2.4rem 1rem .75rem;
+  text-align: center
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailRarity {
+  font-size: .8rem
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailName {
+  color: var(--tag-colour);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailDescription {
+  color: #fff
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailHolder {
+  color: var(--tag-colour);
+  font-weight: 700
+}
+
+.PlayerProfileTagPopup .PlayerProfileTagDetail .PlayerProfileTagDetailHolders {
+  color: #d2d2d2;
+  font-size: .9rem
 }
 
 .PlayerProfilePrivacyRow {
@@ -936,10 +1090,10 @@
 }
 
 .MetaInventoryProfileRow .MetaInventoryProfileRowLink {
-  --boxEdgeWidth: var(--oldUiEdge, 1px);
-  --boxRimWidth: var(--oldUiFlat, 0.15rem);
-  --boxStripDepth: var(--oldUiFlat, calc(0.25rem - 1px));
-  --boxLift: var(--oldUiFlat, 0.15rem);
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
   --boxSink: min(0.15rem, var(--boxStripDepth));
   --boxEdgeColour: #101010;
   --boxRimColour: hsla(0, 0%, 96%, .12);
@@ -959,7 +1113,7 @@
   background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
   border: var(--boxEdgeWidth) solid transparent;
   border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
-  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour), var(--oldUiDropShadow, 0 0 transparent);
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
   color: #fff;
   display: flex;
   gap: 1rem;

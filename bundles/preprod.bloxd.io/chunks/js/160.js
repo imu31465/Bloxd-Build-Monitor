@@ -1,567 +1,563 @@
 export const id = 160;
 export const ids = [160];
 export const modules = {
-  8928: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx,
-      f: () => cx
+  8925: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => YT,
+      c: () => GT
     });
-    var Kx = Hx(4617),
-      rx = Hx(3801),
-      vx = Hx(3992),
-      Bx = Hx(4752),
-      ox = Hx(1482);
+    var dT = NT(4709),
+      yT = NT(3867),
+      rT = NT(4861),
+      xT = NT(1513);
 
-    function fx(xx) {
+    function YT(TT) {
       let {
-        item: Ex
-      } = xx;
-      if ("giftVoucher" === Ex.kind) {
-        const xx = (0, Kx.e)(Ex.pack);
-        return null === xx ? null : (0, ox.jsx)("img", {
+        item: wT
+      } = TT;
+      if ("giftVoucher" === wT.kind) {
+        const TT = (0, dT.d)(wT.pack);
+        return null === TT ? null : (0, xT.jsx)("img", {
           className: "MetaInventoryItemArtPicture",
-          src: xx,
+          src: TT,
           alt: "",
           draggable: !1
         })
       }
-      if ("giftDiscount" === Ex.kind) return (0, ox.jsx)(vx.f, {
-        className: "MetaInventoryItemArtPicture"
-      });
-      const Hx = function(xx) {
-        switch (xx.kind) {
+      const NT = function(TT) {
+        switch (TT.kind) {
           case "xpBoost":
             return {
-              kind: "xpBoost", multiplier: xx.multiplier
+              kind: "xpBoost", multiplier: TT.multiplier
             };
           case "gameGold":
             return {
-              kind: "gameCurrency", currency: xx.currency, amount: xx.amount
+              kind: "gameCurrency", currency: TT.currency, amount: TT.amount
             };
           default:
             return null
         }
-      }(Ex);
-      return null === Hx ? null : (0, ox.jsx)(Bx.d, {
-        reward: Hx
+      }(wT);
+      return null === NT ? null : (0, xT.jsx)(rT.d, {
+        reward: NT
       })
     }
 
-    function cx(xx, Ex) {
-      switch (xx.kind) {
+    function GT(TT, wT) {
+      switch (TT.kind) {
         case "giftVoucher":
           return {
-            title: (0, rx.h)(xx.pack), detail: Ex("metaInventory:voucherDetail")
+            title: (0, yT.e)(TT.pack), detail: wT("metaInventory:voucherDetail")
           };
         case "xpBoost":
           return {
-            title: Ex("metaInventory:xpBoostTitle", {
-              multiplier: xx.multiplier
-            }), detail: Ex("metaInventory:xpBoostDetail", {
-              minutes: xx.minutes
+            title: wT("metaInventory:xpBoostTitle", {
+              multiplier: TT.multiplier
+            }), detail: wT("metaInventory:xpBoostDetail", {
+              minutes: TT.minutes
             })
-          };
-        case "giftDiscount":
-          return {
-            title: Ex("metaInventory:discountTitle", {
-              gems: xx.superGems
-            }), detail: Ex("metaInventory:discountDetail")
           };
         case "gameGold":
           return {
-            title: Ex(`metaInventory:goldTitle_${xx.currency}`, {
-              amount: xx.amount
-            }), detail: Ex(`metaInventory:goldArrives_${xx.currency}`)
+            title: wT(`metaInventory:goldTitle_${TT.currency}`, {
+              amount: TT.amount
+            }), detail: wT(`metaInventory:goldArrives_${TT.currency}`)
           }
       }
     }
   },
-  8913: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      default: () => lx
+  8906: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      default: () => PT
     });
-    Hx(8916);
-    var Kx = Hx(76),
-      rx = Hx(1857),
-      vx = Hx(751),
-      Bx = Hx(2437),
-      ox = Hx(8921),
-      fx = Hx(1391),
-      cx = Hx(2011),
-      Tx = Hx(1700),
-      px = Hx(1781),
-      hx = Hx(1845),
-      Px = Hx(1772),
-      Zx = Hx(6449),
-      jx = Hx(1326),
-      Yx = Hx(6127),
-      Sx = Hx(1460),
-      dx = Hx(2003),
-      Gx = Hx(1662),
-      ux = Hx(3801),
-      ax = Hx(4944),
-      Rx = Hx(2105),
-      tx = Hx(8928),
-      Ax = Hx(4902),
-      bx = Hx(1482);
+    NT(8915);
+    var dT = NT(78),
+      yT = NT(1901),
+      rT = NT(753),
+      xT = NT(2496),
+      YT = NT(8918),
+      GT = NT(1414),
+      oT = NT(2051),
+      VT = NT(1763),
+      hT = NT(1842),
+      mT = NT(1891),
+      WT = NT(1828),
+      BT = NT(6524),
+      FT = NT(1337),
+      RT = NT(6188),
+      ST = NT(1492),
+      AT = NT(2035),
+      DT = NT(1720),
+      MT = NT(3867),
+      uT = NT(5032),
+      fT = NT(2139),
+      kT = NT(8925),
+      XT = NT(4991),
+      UT = NT(1513);
 
-    function Qx(xx) {
+    function lT(TT) {
       let {
-        item: Ex,
-        close: Hx
-      } = xx;
+        item: wT,
+        close: NT
+      } = TT;
       const {
-        t: rx
-      } = (0, fx.J)(), {
-        userContext: vx
-      } = (0, jx.c)(), {
-        friends: Bx
-      } = (0, dx.j)(), ox = (0, Kx.useMemo)((() => (0, dx.e)(Bx).slice(0, 5)), [Bx]), [px, hx] = (0, Kx.useState)(""), [Zx, Yx] = (0, Kx.useState)(null), [Gx, Qx] = (0, Kx.useState)(null), nx = (0, Kx.useRef)(null), wx = async xx => {
-        const Kx = xx.trim();
-        if ("" === Kx || null !== Zx) return;
-        Yx(Kx), Qx(null);
-        const Bx = await (0, Ax.h)(vx, Ex.id, Kx);
-        if (Yx(null), "gifted" === Bx) return cx.l.showMessage({
+        t: yT
+      } = (0, GT.G)(), {
+        userContext: rT
+      } = (0, FT.b)(), {
+        friends: xT
+      } = (0, AT.i)(), YT = (0, dT.useMemo)((() => (0, AT.e)(xT).slice(0, 5)), [xT]), [hT, mT] = (0, dT.useState)(""), [BT, RT] = (0, dT.useState)(null), [DT, lT] = (0, dT.useState)(null), bT = (0, dT.useRef)(null), gT = async TT => {
+        const dT = TT.trim();
+        if ("" === dT || null !== BT) return;
+        RT(dT), lT(null);
+        const xT = await (0, XT.h)(rT, wT.id, dT);
+        if (RT(null), "gifted" === xT) return oT.f.showMessage({
           translationKey: "metaInventory:gifted",
           params: {
-            name: Kx
+            name: dT
           }
-        }), void Hx();
-        Qx(rx(`metaInventory:giftError_${Bx}`))
+        }), void NT();
+        lT(yT(`metaInventory:giftError_${xT}`))
       };
-      return (0, bx.jsxs)("div", {
+      return (0, UT.jsxs)("div", {
         className: "PromptGenericPopup MetaInventoryGiftPopup",
-        children: [(0, bx.jsxs)("div", {
+        children: [(0, UT.jsxs)("div", {
           className: "MetaInventoryGiftPopupHead",
-          children: [(0, bx.jsx)("div", {
+          children: [(0, UT.jsx)("div", {
             className: "MetaInventoryItemArt",
-            children: (0, bx.jsx)(tx.e, {
-              item: Ex
+            children: (0, UT.jsx)(kT.b, {
+              item: wT
             })
-          }), (0, bx.jsxs)("div", {
-            children: [(0, bx.jsx)("div", {
+          }), (0, UT.jsxs)("div", {
+            children: [(0, UT.jsx)("div", {
               className: "PromptGenericPopupTitle SmallTextBold",
-              children: rx("metaInventory:giftTitle", {
-                name: (0, ux.h)(Ex.pack)
+              children: yT("metaInventory:giftTitle", {
+                name: (0, MT.e)(wT.pack)
               })
-            }), (0, bx.jsx)("div", {
+            }), (0, UT.jsx)("div", {
               className: "MetaInventoryItemDetail",
-              children: rx("metaInventory:giftFree")
+              children: yT("metaInventory:giftFree")
             })]
           })]
-        }), ox.map((xx => xx.isError ? null : (0, bx.jsx)(ax.e, {
-          playerSocialPreview: xx,
+        }), YT.map((TT => TT.isError ? null : (0, UT.jsx)(uT.g, {
+          playerSocialPreview: TT,
           isFriend: !0,
           hideFriendBadge: !0,
           opensProfileCard: !1,
-          children: (0, bx.jsx)(Px.f, {
-            disabled: null !== Zx,
-            loading: Zx === xx.name,
+          children: (0, UT.jsx)(WT.f, {
+            disabled: null !== BT,
+            loading: BT === TT.name,
             onClick: () => {
-              wx(xx.name)
+              gT(TT.name)
             },
-            children: rx("metaInventory:gift")
+            children: yT("metaInventory:gift")
           })
-        }, xx.name))), (0, bx.jsxs)("div", {
+        }, TT.name))), (0, UT.jsxs)("div", {
           className: "MetaInventoryGiftPopupName",
-          children: [(0, bx.jsx)(Rx.b, {
+          children: [(0, UT.jsx)(fT.b, {
             className: "MetaInventoryGiftPopupInput",
-            domRef: nx,
-            placeholderText: rx("metaInventory:giftSearch"),
-            maxLength: Sx.g,
-            ariaLabel: rx("metaInventory:giftSearch"),
+            domRef: bT,
+            placeholderText: yT("metaInventory:giftSearch"),
+            maxLength: ST.i,
+            ariaLabel: yT("metaInventory:giftSearch"),
             stopPropagation: !0,
-            onValueChange: xx => {
-              hx(xx)
+            onValueChange: TT => {
+              mT(TT)
             },
             onEnter: () => {
-              wx(px)
+              gT(hT)
             }
-          }), (0, bx.jsx)(Px.f, {
-            disabled: null !== Zx || "" === px.trim(),
-            loading: null !== Zx && Zx === px.trim(),
+          }), (0, UT.jsx)(WT.f, {
+            disabled: null !== BT || "" === hT.trim(),
+            loading: null !== BT && BT === hT.trim(),
             onClick: () => {
-              wx(px)
+              gT(hT)
             },
-            children: rx("metaInventory:gift")
+            children: yT("metaInventory:gift")
           })]
-        }), null !== Gx && (0, bx.jsxs)("div", {
+        }), null !== DT && (0, UT.jsxs)("div", {
           className: "MetaInventoryGiftPopupError SmallTextBold",
-          children: [(0, bx.jsx)(Tx.c, {
+          children: [(0, UT.jsx)(VT.d, {
             name: "triangle-exclamation"
-          }), " ", Gx]
+          }), " ", DT]
         })]
       })
     }
-    var nx = Hx(4714);
+    var bT = NT(4820);
 
-    function wx(xx, Ex, Hx) {
-      if (null === xx.expiresAt) return Ex("metaInventory:noExpiry");
-      if (xx.expiresAt <= Hx) return Ex("metaInventory:expired");
-      const Kx = (0, nx.c)(Math.ceil((xx.expiresAt - Hx) / 6e4));
-      return "blockPass" === xx.source ? Ex("metaInventory:expiresWithSeason", {
-        time: Kx
-      }) : Ex("metaInventory:expiresIn", {
-        time: Kx
+    function gT(TT, wT, NT) {
+      if (null === TT.expiresAt) return wT("metaInventory:noExpiry");
+      if (TT.expiresAt <= NT) return wT("metaInventory:expired");
+      const dT = (0, bT.b)(Math.ceil((TT.expiresAt - NT) / 6e4));
+      return "blockPass" === TT.source ? wT("metaInventory:expiresWithSeason", {
+        time: dT
+      }) : wT("metaInventory:expiresIn", {
+        time: dT
       })
     }
-    var Dx = Hx(8935),
-      Fx = Hx(8939);
+    var eT = NT(8928),
+      LT = NT(8936);
 
-    function Xx(xx) {
+    function ET(TT) {
       let {
-        item: Ex,
-        busy: Hx,
-        onAct: Kx
-      } = xx;
+        item: wT,
+        busy: NT,
+        onAct: dT
+      } = TT;
       const {
-        t: rx
-      } = (0, fx.J)(), vx = () => {
-        Kx(Ex)
+        t: yT
+      } = (0, GT.G)(), rT = () => {
+        dT(wT)
       };
-      switch (Ex.kind) {
+      switch (wT.kind) {
         case "xpBoost":
-          return (0, bx.jsx)(Px.m, {
+          return (0, UT.jsx)(WT.m, {
             className: "MetaInventoryItemAction",
-            disabled: Hx,
-            onClick: vx,
-            children: rx("metaInventory:use")
+            disabled: NT,
+            onClick: rT,
+            children: yT("metaInventory:use")
           });
         case "giftVoucher":
         case "gameGold":
-          return (0, bx.jsx)(Px.f, {
+          return (0, UT.jsx)(WT.f, {
             className: "MetaInventoryItemAction",
-            disabled: Hx,
-            onClick: vx,
-            children: rx("giftVoucher" === Ex.kind ? "metaInventory:gift" : "metaInventory:claim")
-          });
-        case "giftDiscount":
-          return null
+            disabled: NT,
+            onClick: rT,
+            children: yT("giftVoucher" === wT.kind ? "metaInventory:gift" : "metaInventory:claim")
+          })
       }
     }
-    const qx = new Set;
+    const iT = new Set;
 
-    function gx(xx) {
+    function cT(TT) {
       let {
-        stack: Ex,
-        busy: Hx,
-        newIds: rx,
-        onAct: vx
-      } = xx;
+        stack: wT,
+        busy: NT,
+        newIds: yT,
+        onAct: rT
+      } = TT;
       const {
-        t: Bx
-      } = (0, fx.J)(), [ox, cx] = (0, Kx.useState)(!1), [Tx] = Ex.items, px = Ex.items.some((xx => rx.has(xx.id))), {
-        title: hx,
-        detail: Zx
-      } = (0, tx.f)(Tx, Bx), jx = () => {
-        cx((xx => !xx))
+        t: xT
+      } = (0, GT.G)(), [YT, oT] = (0, dT.useState)(!1), [VT] = wT.items, hT = wT.items.some((TT => yT.has(TT.id))), {
+        title: mT,
+        detail: BT
+      } = (0, kT.c)(VT, xT), FT = () => {
+        oT((TT => !TT))
       };
-      return (0, bx.jsxs)("div", {
+      return (0, UT.jsxs)("div", {
         className: "MetaInventoryItem",
-        onClick: jx,
-        children: [px && (0, bx.jsx)("span", {
+        onClick: FT,
+        children: [hT && (0, UT.jsx)("span", {
           className: "MetaInventoryItemNew",
-          children: Bx("metaInventory:new")
-        }), (0, bx.jsxs)("div", {
+          children: xT("metaInventory:new")
+        }), (0, UT.jsxs)("div", {
           className: "MetaInventoryItemArt",
-          children: [(0, bx.jsx)(tx.e, {
-            item: Tx
-          }), Ex.items.length > 1 && (0, bx.jsxs)("span", {
+          children: [(0, UT.jsx)(kT.b, {
+            item: VT
+          }), wT.items.length > 1 && (0, UT.jsxs)("span", {
             className: "MetaInventoryItemCount SmallTextBold",
-            children: ["\xd7", Ex.items.length]
+            children: ["\xd7", wT.items.length]
           })]
-        }), (0, bx.jsxs)("div", {
-          ...(0, Px.hb)(),
+        }), (0, UT.jsxs)("div", {
+          ...(0, WT.ab)(),
           "data-pad-focusable": !0,
-          "aria-expanded": ox,
+          "aria-expanded": YT,
           className: "MetaInventoryItemText",
-          onClick: xx => {
-            xx.stopPropagation(), jx()
+          onClick: TT => {
+            TT.stopPropagation(), FT()
           },
-          children: [(0, bx.jsx)("div", {
+          children: [(0, UT.jsx)("div", {
             className: "MetaInventoryItemTitle",
-            children: hx
-          }), (0, bx.jsx)("div", {
+            children: mT
+          }), (0, UT.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: Zx
-          }), ox && (0, bx.jsx)("div", {
+            children: BT
+          }), YT && (0, UT.jsx)("div", {
             className: "MetaInventoryItemDetail",
-            children: wx(Tx, Bx, Date.now())
+            children: gT(VT, xT, Date.now())
           })]
-        }), "giftDiscount" !== Tx.kind && (0, bx.jsx)("div", {
+        }), (0, UT.jsx)("div", {
           className: "MetaInventoryItemActionSlot",
-          onClick: xx => {
-            xx.stopPropagation()
+          onClick: TT => {
+            TT.stopPropagation()
           },
-          children: (0, bx.jsx)(Xx, {
-            item: Tx,
-            busy: Hx,
-            onAct: vx
+          children: (0, UT.jsx)(ET, {
+            item: VT,
+            busy: NT,
+            onAct: rT
           })
         })]
       })
     }
 
-    function Vx(xx) {
+    function KT(TT) {
       let {
-        boost: Ex
-      } = xx;
+        boost: wT
+      } = TT;
       const {
-        t: Hx
-      } = (0, fx.J)();
-      return (0, bx.jsx)("span", {
+        t: NT
+      } = (0, GT.G)();
+      return (0, UT.jsx)("span", {
         className: "MetaInventorySectionNote",
-        children: Hx("metaInventory:running", {
-          multiplier: Ex.multiplier,
-          minutes: Math.max(1, Math.ceil(Ex.endsInMs / 6e4))
+        children: NT("metaInventory:running", {
+          multiplier: wT.multiplier,
+          minutes: Math.max(1, Math.ceil(wT.endsInMs / 6e4))
         })
       })
     }
 
-    function Ix(xx) {
+    function jT(TT) {
       let {
-        title: Ex,
-        stacks: Hx,
-        busy: Kx,
-        newIds: rx,
-        onAct: vx,
-        note: Bx
-      } = xx;
-      return 0 === Hx.length ? null : (0, bx.jsxs)("section", {
+        title: wT,
+        stacks: NT,
+        busy: dT,
+        newIds: yT,
+        onAct: rT,
+        note: xT
+      } = TT;
+      return 0 === NT.length ? null : (0, UT.jsxs)("section", {
         className: "MetaInventorySection",
-        children: [(0, bx.jsxs)("h2", {
+        children: [(0, UT.jsxs)("h2", {
           className: "MetaInventorySectionTitle SmallTextBold",
-          children: [Ex, Bx]
-        }), (0, bx.jsx)("div", {
+          children: [wT, xT]
+        }), (0, UT.jsx)("div", {
           className: "MetaInventoryGrid",
-          children: Hx.map((xx => (0, bx.jsx)(gx, {
-            stack: xx,
-            busy: Kx,
-            newIds: rx,
-            onAct: vx
-          }, xx.key)))
+          children: NT.map((TT => (0, UT.jsx)(cT, {
+            stack: TT,
+            busy: dT,
+            newIds: yT,
+            onAct: rT
+          }, TT.key)))
         })]
       })
     }
 
-    function lx() {
+    function PT() {
       const {
-        t: xx
-      } = (0, fx.J)(), Ex = (0, hx.useNavigatePreserveSearch)(), Hx = (0, rx.r)(), {
-        userContext: Sx,
-        isUserContextUpdating: dx
-      } = (0, jx.c)(), ux = (0, Ax.x)(Sx), ax = (0, Ax.m)(), [Rx, tx] = (0, Kx.useState)(!1);
-      (0, Kx.useEffect)((() => {
-        Bx.gameBridge.send("leaveGame", {
+        t: TT
+      } = (0, GT.G)(), wT = (0, mT.useNavigatePreserveSearch)(), NT = (0, yT.z)(), {
+        userContext: ST,
+        isUserContextUpdating: AT
+      } = (0, FT.b)(), MT = (0, XT.x)(ST), uT = (0, XT.p)(), [fT, kT] = (0, dT.useState)(!1);
+      (0, dT.useEffect)((() => {
+        xT.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), (0, Dx.c)()
-      }), [Hx.key]);
-      const nx = () => {
-        const xx = (0, hx.getPreviousLocation)();
-        null === xx || xx.startsWith("/play") ? Ex((0, vx.h)({
-          name: Sx.getPlayerName()
-        })) : Ex(-1)
+        }), (0, eT.d)()
+      }), [NT.key]);
+      const bT = () => {
+        const TT = (0, mT.getPreviousLocation)();
+        null === TT || TT.startsWith("/play") ? wT((0, rT.h)({
+          name: ST.getPlayerName()
+        })) : wT(-1)
       };
-      (0, Zx.e)(nx);
-      const wx = (0, Ax.s)();
-      (0, Kx.useEffect)((() => {
-        wx && Ex((0, vx.h)({
-          name: Sx.getPlayerName()
+      (0, BT.e)(bT);
+      const gT = (0, XT.u)();
+      (0, dT.useEffect)((() => {
+        gT && wT((0, rT.h)({
+          name: ST.getPlayerName()
         }), {
           replace: !0
         })
-      }), [wx, Ex, Sx]);
-      const [Xx, gx] = (0, Kx.useState)(null);
-      (0, Kx.useEffect)((() => {
-        gx(null)
-      }), [Sx]), (0, Kx.useEffect)((() => {
-        if (null === ux || null !== Xx) return;
-        const xx = ux.items.filter((xx => xx.isNew));
-        gx(xx.length < ux.items.length ? new Set(xx.map((xx => xx.id))) : qx), (0, Ax.k)(Sx, !0)
-      }), [ux, Xx, Sx]);
-      const lx = async xx => {
-        if ("giftVoucher" !== xx.kind) {
-          if ("giftDiscount" !== xx.kind) {
-            if (tx(!0), "xpBoost" === xx.kind) {
-              const Ex = await (0, Ax.p)(Sx, xx.id);
-              cx.l.showMessage("used" === Ex ? {
-                translationKey: "metaInventory:boostOn",
-                params: {
-                  minutes: String(xx.minutes)
-                }
-              } : {
-                translationKey: `metaInventory:useError_${Ex}`
-              })
-            } else {
-              const Ex = await (0, Ax.d)(Sx, xx.id);
-              cx.l.showMessage("claimed" === Ex ? {
-                translationKey: `metaInventory:goldClaimed_${xx.currency}`,
-                params: {
-                  amount: String(xx.amount)
-                }
-              } : {
-                translationKey: `metaInventory:claimError_${Ex}`
-              })
-            }
-            tx(!1)
+      }), [gT, wT, ST]);
+      const [ET, cT] = (0, dT.useState)(null);
+      (0, dT.useEffect)((() => {
+        cT(null)
+      }), [ST]), (0, dT.useEffect)((() => {
+        if (null === MT || null !== ET) return;
+        const TT = MT.items.filter((TT => TT.isNew));
+        cT(TT.length < MT.items.length ? new Set(TT.map((TT => TT.id))) : iT), (0, XT.o)(ST, !0)
+      }), [MT, ET, ST]);
+      const PT = async TT => {
+        if ("giftVoucher" !== TT.kind) {
+          if (kT(!0), "xpBoost" === TT.kind) {
+            const wT = await (0, XT.t)(ST, TT.id);
+            oT.f.showMessage("used" === wT ? {
+              translationKey: "metaInventory:boostOn",
+              params: {
+                minutes: String(TT.minutes)
+              }
+            } : {
+              translationKey: `metaInventory:useError_${wT}`
+            })
+          } else {
+            const wT = await (0, XT.d)(ST, TT.id);
+            oT.f.showMessage("claimed" === wT ? {
+              translationKey: `metaInventory:goldClaimed_${TT.currency}`,
+              params: {
+                amount: String(TT.amount)
+              }
+            } : {
+              translationKey: `metaInventory:claimError_${wT}`
+            })
           }
-        } else ! function(xx) {
-          Gx.NotificationProvider.showCustomPopup({
-            body: Ex => (0, bx.jsx)(Qx, {
-              item: xx,
-              close: Ex
+          kT(!1)
+        } else ! function(TT) {
+          DT.NotificationProvider.showCustomPopup({
+            body: wT => (0, UT.jsx)(lT, {
+              item: TT,
+              close: wT
             })
           })
-        }(xx)
-      }, yx = xx => {
-        lx(xx)
-      }, Ux = null === ux ? [] : (0, Fx.d)(ux.items), kx = function() {
-        for (var xx = arguments.length, Ex = new Array(xx), Hx = 0; Hx < xx; Hx++) Ex[Hx] = arguments[Hx];
-        return Ux.filter((xx => Ex.includes(xx.items[0].kind)))
-      }, Mx = null === ux && (!ax || dx), Jx = null !== Xx && void 0 !== Xx ? Xx : qx;
-      return (0, bx.jsxs)("div", {
+        }(TT)
+      }, qT = TT => {
+        PT(TT)
+      }, zT = null === MT ? [] : (0, LT.e)(MT.items), sT = function() {
+        for (var TT = arguments.length, wT = new Array(TT), NT = 0; NT < TT; NT++) wT[NT] = arguments[NT];
+        return zT.filter((TT => wT.includes(TT.items[0].kind)))
+      }, aT = null === MT && (!uT || AT), pT = null !== ET && void 0 !== ET ? ET : iT;
+      return (0, UT.jsxs)("div", {
         className: "MetaInventoryPage",
-        children: [(0, bx.jsx)("div", {
+        children: [(0, UT.jsx)("div", {
           className: "MetaInventoryPageBackground",
-          children: (0, bx.jsx)("div", {
+          children: (0, UT.jsx)("div", {
             className: "MetaInventoryPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${ox})`
+              backgroundImage: `url(${YT})`
             }
           })
-        }), (0, bx.jsx)("div", {
+        }), (0, UT.jsx)("div", {
           className: "MetaInventoryPageHeader",
-          children: (0, bx.jsx)(Px.c, {
-            onClick: nx,
-            children: xx("general:back")
+          children: (0, UT.jsx)(WT.e, {
+            onClick: bT,
+            children: TT("general:back")
           })
-        }), (0, bx.jsxs)("div", {
+        }), (0, UT.jsxs)("div", {
           className: "MetaInventoryPageBody",
-          children: [(0, bx.jsxs)("h1", {
+          children: [(0, UT.jsxs)("h1", {
             className: "MetaInventoryPageTitle FullyFancyText",
-            children: [(0, bx.jsx)(Yx.e, {}), xx("metaInventory:title")]
-          }), Mx && (0, bx.jsx)("div", {
+            children: [(0, UT.jsx)(RT.c, {}), TT("metaInventory:title")]
+          }), aT && (0, UT.jsx)("div", {
             className: "MetaInventoryPageMessage",
-            children: (0, bx.jsx)(px.d, {})
-          }), null === ux && !Mx && (0, bx.jsxs)("div", {
+            children: (0, UT.jsx)(hT.b, {})
+          }), null === MT && !aT && (0, UT.jsxs)("div", {
             className: "MetaInventoryPageMessage",
-            children: [(0, bx.jsx)(Tx.c, {
+            children: [(0, UT.jsx)(VT.d, {
               name: "face-dizzy"
-            }), (0, bx.jsx)("div", {
+            }), (0, UT.jsx)("div", {
               className: "MetaInventoryPageMessageText",
-              children: xx("metaInventory:loadFailed")
-            }), (0, bx.jsx)(Px.f, {
+              children: TT("metaInventory:loadFailed")
+            }), (0, UT.jsx)(WT.f, {
               onClick: () => {
-                (0, Ax.n)(Sx)
+                (0, XT.s)(ST)
               },
-              children: xx("general:tryAgain")
+              children: TT("general:tryAgain")
             })]
-          }), null !== ux && 0 === Ux.length && (0, bx.jsxs)("div", {
+          }), null !== MT && 0 === zT.length && (0, UT.jsxs)("div", {
             className: "MetaInventoryPageMessage",
-            children: [(0, bx.jsx)(Yx.e, {
+            children: [(0, UT.jsx)(RT.c, {
               className: "MetaInventoryPageEmptyIcon"
-            }), (0, bx.jsx)("div", {
+            }), (0, UT.jsx)("div", {
               className: "MetaInventoryPageMessageText",
-              children: xx("metaInventory:empty")
-            }), (0, bx.jsx)("div", {
+              children: TT("metaInventory:empty")
+            }), (0, UT.jsx)("div", {
               className: "MetaInventoryPageMessageNote",
-              children: xx("metaInventory:emptyDetail")
+              children: TT("metaInventory:emptyDetail")
             })]
-          }), null !== ux && (0, bx.jsxs)("div", {
+          }), null !== MT && (0, UT.jsxs)("div", {
             className: "MetaInventorySections",
-            children: [(0, bx.jsx)(Ix, {
-              title: xx("metaInventory:boosts"),
-              stacks: kx("xpBoost"),
-              busy: Rx,
-              newIds: Jx,
-              onAct: yx,
-              note: null !== ux.runningBoost && (0, bx.jsx)(Vx, {
-                boost: ux.runningBoost
+            children: [(0, UT.jsx)(jT, {
+              title: TT("metaInventory:boosts"),
+              stacks: sT("xpBoost"),
+              busy: fT,
+              newIds: pT,
+              onAct: qT,
+              note: null !== MT.runningBoost && (0, UT.jsx)(KT, {
+                boost: MT.runningBoost
               })
-            }), (0, bx.jsx)(Ix, {
-              title: xx("metaInventory:toGift"),
-              stacks: kx("giftVoucher", "giftDiscount"),
-              busy: Rx,
-              newIds: Jx,
-              onAct: yx
-            }), (0, bx.jsx)(Ix, {
-              title: xx("metaInventory:gold"),
-              stacks: kx("gameGold"),
-              busy: Rx,
-              newIds: Jx,
-              onAct: yx
+            }), (0, UT.jsx)(jT, {
+              title: TT("metaInventory:toGift"),
+              stacks: sT("giftVoucher"),
+              busy: fT,
+              newIds: pT,
+              onAct: qT
+            }), (0, UT.jsx)(jT, {
+              title: TT("metaInventory:gold"),
+              stacks: sT("gameGold"),
+              busy: fT,
+              newIds: pT,
+              onAct: qT
             })]
           })]
         })]
       })
     }
   },
-  8935: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx,
-      g: () => vx
+  8928: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => oT,
+      h: () => GT
     });
-    var Kx = Hx(452),
-      rx = Hx(25);
+    var dT = NT(78),
+      yT = NT(425),
+      rT = NT(26),
+      xT = NT(1720),
+      YT = NT(4991);
 
-    function vx() {
+    function GT() {
       const {
-        openEverythingMenuName: xx
-      } = (0, rx.j)(["openEverythingMenuName"]), Ex = xx === Kx.l.SETTINGS;
+        openEverythingMenuName: TT
+      } = (0, rT.i)(["openEverythingMenuName"]), wT = function() {
+        const [TT, wT] = (0, dT.useState)((() => xT.NotificationProvider.hasPopup()));
+        return (0, dT.useEffect)((() => {
+          const TT = () => {
+            wT(xT.NotificationProvider.hasPopup())
+          };
+          return TT(), xT.NotificationProvider.subscribePopupChanges(TT)
+        }), []), TT
+      }(), NT = TT === yT.i.SETTINGS, GT = TT === yT.i.SEASON_PASS && (0, YT.y)();
       return {
-        settingsOpen: Ex,
-        otherMenuOpen: null !== xx && !Ex
+        settingsOpen: NT,
+        blockPassOpen: GT,
+        otherMenuOpen: null !== TT && !NT && !GT || wT
       }
     }
 
-    function Bx() {
-      rx.d.set({
+    function oT() {
+      rT.b.set({
         gameState: "landingPage",
         openEverythingMenuName: null,
         openInGameMenuName: null
       })
     }
   },
-  8939: (xx, Ex, Hx) => {
-    function Kx(xx) {
-      switch (xx.kind) {
+  8936: (TT, wT, NT) => {
+    function dT(TT) {
+      switch (TT.kind) {
         case "giftVoucher":
-          return `voucher:${xx.pack}`;
+          return `voucher:${TT.pack}`;
         case "xpBoost":
-          return `boost:${xx.multiplier}:${xx.minutes}`;
-        case "giftDiscount":
-          return `discount:${xx.superGems}`;
+          return `boost:${TT.multiplier}:${TT.minutes}`;
         case "gameGold":
-          return `gold:${xx.currency}:${xx.amount}`
+          return `gold:${TT.currency}:${TT.amount}`
       }
     }
 
-    function rx(xx) {
-      const Ex = new Map;
-      for (const rx of xx) {
-        var Hx;
-        const xx = Kx(rx);
-        Ex.set(xx, [...null !== (Hx = Ex.get(xx)) && void 0 !== Hx ? Hx : [], rx])
+    function yT(TT) {
+      const wT = new Map;
+      for (const yT of TT) {
+        var NT;
+        const TT = dT(yT);
+        wT.set(TT, [...null !== (NT = wT.get(TT)) && void 0 !== NT ? NT : [], yT])
       }
-      return [...Ex.entries()].map((xx => {
-        let [Ex, Hx] = xx;
+      return [...wT.entries()].map((TT => {
+        let [wT, NT] = TT;
         return {
-          key: Ex,
-          items: [...Hx].sort(((xx, Ex) => {
-            var Hx, Kx;
-            return (null !== (Hx = xx.expiresAt) && void 0 !== Hx ? Hx : 1 / 0) - (null !== (Kx = Ex.expiresAt) && void 0 !== Kx ? Kx : 1 / 0) || xx.createdAt - Ex.createdAt
+          key: wT,
+          items: [...NT].sort(((TT, wT) => {
+            var NT, dT;
+            return (null !== (NT = TT.expiresAt) && void 0 !== NT ? NT : 1 / 0) - (null !== (dT = wT.expiresAt) && void 0 !== dT ? dT : 1 / 0) || TT.createdAt - wT.createdAt
           }))
         }
       }))
     }
-    Hx.d(Ex, {
-      d: () => rx
+    NT.d(wT, {
+      e: () => yT
     })
   },
-  8916: () => {},
-  8921: xx => {
-    xx.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  8915: () => {},
+  8918: TT => {
+    TT.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

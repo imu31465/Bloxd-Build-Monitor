@@ -1,311 +1,311 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  64012: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      drawBlockIcon: () => Gx,
-      drawBlockIconUrl: () => ux,
-      getDrawnBlockIcon: () => dx,
-      resetBlockIconDrawingForTests: () => jx
+  63957: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      drawBlockIcon: () => DT,
+      drawBlockIconUrl: () => MT,
+      getDrawnBlockIcon: () => AT,
+      resetBlockIconDrawingForTests: () => FT
     });
-    var Kx = Hx(53820);
-    const rx = {
+    var dT = NT(53786);
+    const yT = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      vx = {
+      rT = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      Bx = {
+      xT = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const ox = 1e-6;
+    const YT = 1e-6;
 
-    function fx(xx, Ex, Hx, Kx) {
+    function GT(TT, wT, NT, dT) {
       let {
-        origin: rx,
-        across: vx,
-        down: Bx,
-        texture: fx,
-        rect: [cx, Tx, px, hx],
-        shade: Px
-      } = Kx;
-      const Zx = vx.x * Bx.y - vx.y * Bx.x;
-      if (Math.abs(Zx) < 1e-9) return;
-      const jx = [rx.x, rx.x + vx.x, rx.x + Bx.x, rx.x + vx.x + Bx.x],
-        Yx = [rx.y, rx.y + vx.y, rx.y + Bx.y, rx.y + vx.y + Bx.y],
-        Sx = Math.max(0, Math.floor(Math.min(...jx))),
-        dx = Math.min(Hx - 1, Math.ceil(Math.max(...jx))),
-        Gx = Math.max(0, Math.floor(Math.min(...Yx))),
-        ux = Math.min(Hx - 1, Math.ceil(Math.max(...Yx)));
-      for (let ax = Gx; ax <= ux; ax++)
-        for (let Kx = Sx; Kx <= dx; Kx++) {
-          const jx = Kx + .5 - rx.x,
-            Yx = ax + .5 - rx.y,
-            Sx = (jx * Bx.y - Yx * Bx.x) / Zx,
-            dx = (vx.x * Yx - vx.y * jx) / Zx;
-          if (Sx < -ox || Sx > 1 + ox || dx < -ox || dx > 1 + ox) continue;
-          const Gx = ax * Hx + Kx;
-          Ex[Gx] = 1;
-          const ux = cx + Math.min(Math.max(Sx, 0), 1) * (px - cx),
-            Rx = Tx + Math.min(Math.max(dx, 0), 1) * (hx - Tx),
-            tx = Math.min(fx.width - 1, Math.floor(ux * fx.width)),
-            Ax = 4 * (Math.min(fx.height - 1, Math.floor(Rx * fx.height)) * fx.width + tx),
-            bx = fx.pixels[Ax + 3] / 255;
-          if (0 === bx) continue;
-          const Qx = 4 * Gx,
-            nx = xx[Qx + 3] / 255 * (1 - bx),
-            wx = bx + nx;
-          for (let Ex = 0; Ex < 3; Ex++) xx[Qx + Ex] = (fx.pixels[Ax + Ex] * Px * bx + xx[Qx + Ex] * nx) / wx;
-          xx[Qx + 3] = 255 * wx
+        origin: yT,
+        across: rT,
+        down: xT,
+        texture: GT,
+        rect: [oT, VT, hT, mT],
+        shade: WT
+      } = dT;
+      const BT = rT.x * xT.y - rT.y * xT.x;
+      if (Math.abs(BT) < 1e-9) return;
+      const FT = [yT.x, yT.x + rT.x, yT.x + xT.x, yT.x + rT.x + xT.x],
+        RT = [yT.y, yT.y + rT.y, yT.y + xT.y, yT.y + rT.y + xT.y],
+        ST = Math.max(0, Math.floor(Math.min(...FT))),
+        AT = Math.min(NT - 1, Math.ceil(Math.max(...FT))),
+        DT = Math.max(0, Math.floor(Math.min(...RT))),
+        MT = Math.min(NT - 1, Math.ceil(Math.max(...RT)));
+      for (let uT = DT; uT <= MT; uT++)
+        for (let dT = ST; dT <= AT; dT++) {
+          const FT = dT + .5 - yT.x,
+            RT = uT + .5 - yT.y,
+            ST = (FT * xT.y - RT * xT.x) / BT,
+            AT = (rT.x * RT - rT.y * FT) / BT;
+          if (ST < -YT || ST > 1 + YT || AT < -YT || AT > 1 + YT) continue;
+          const DT = uT * NT + dT;
+          wT[DT] = 1;
+          const MT = oT + Math.min(Math.max(ST, 0), 1) * (hT - oT),
+            fT = VT + Math.min(Math.max(AT, 0), 1) * (mT - VT),
+            kT = Math.min(GT.width - 1, Math.floor(MT * GT.width)),
+            XT = 4 * (Math.min(GT.height - 1, Math.floor(fT * GT.height)) * GT.width + kT),
+            UT = GT.pixels[XT + 3] / 255;
+          if (0 === UT) continue;
+          const lT = 4 * DT,
+            bT = TT[lT + 3] / 255 * (1 - UT),
+            gT = UT + bT;
+          for (let wT = 0; wT < 3; wT++) TT[lT + wT] = (GT.pixels[XT + wT] * WT * UT + TT[lT + wT] * bT) / gT;
+          TT[lT + 3] = 255 * gT
         }
     }
-    var cx = Hx(42432),
-      Tx = Hx(37288);
-    const px = new Map,
-      hx = new Map,
-      Px = new Map,
-      Zx = new Map;
+    var oT = NT(42200),
+      VT = NT(37159);
+    const hT = new Map,
+      mT = new Map,
+      WT = new Map,
+      BT = new Map;
 
-    function jx() {
-      px.clear(), hx.clear(), Px.clear(), Zx.clear()
+    function FT() {
+      hT.clear(), mT.clear(), WT.clear(), BT.clear()
     }
 
-    function Yx(xx, Ex, Hx) {
-      return `${Ex}|${Hx}|${xx}`
+    function RT(TT, wT, NT) {
+      return `${wT}|${NT}|${TT}`
     }
 
-    function Sx(xx, Ex, Hx) {
-      let Kx = xx.get(Ex);
-      return void 0 === Kx && (Kx = Hx().catch((Hx => {
-        throw xx.delete(Ex), Hx
-      })), xx.set(Ex, Kx)), Kx
+    function ST(TT, wT, NT) {
+      let dT = TT.get(wT);
+      return void 0 === dT && (dT = NT().catch((NT => {
+        throw TT.delete(wT), NT
+      })), TT.set(wT, dT)), dT
     }
 
-    function dx(xx, Ex) {
-      let Hx = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return hx.get(Yx(xx, Ex, Hx))
+    function AT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return mT.get(RT(TT, wT, NT))
     }
 
-    function Gx(xx, Ex, Hx, Kx) {
-      const rx = Yx(xx, Ex, Hx);
-      return Sx(px, rx, (async () => {
-        const vx = await ax(Kx(xx), Ex, Hx);
-        return hx.set(rx, vx), vx
+    function DT(TT, wT, NT, dT) {
+      const yT = RT(TT, wT, NT);
+      return ST(hT, yT, (async () => {
+        const rT = await uT(dT(TT), wT, NT);
+        return mT.set(yT, rT), rT
       }))
     }
 
-    function ux(xx, Ex, Hx, Kx) {
-      return Sx(Px, Yx(xx, Ex, Hx), (async () => {
-        const rx = Kx(xx),
-          vx = await (0, cx.e)(rx, Ex, Hx);
-        if (null !== vx) return vx;
-        const Bx = await ax(rx, Ex, Hx);
-        return (0, Tx.m)("encodeMs", (() => Bx.toDataURL()))
+    function MT(TT, wT, NT, dT) {
+      return ST(WT, RT(TT, wT, NT), (async () => {
+        const yT = dT(TT),
+          rT = await (0, oT.c)(yT, wT, NT);
+        if (null !== rT) return rT;
+        const xT = await uT(yT, wT, NT);
+        return (0, VT.r)("encodeMs", (() => xT.toDataURL()))
       }))
     }
-    async function ax(xx, Ex, Hx) {
+    async function uT(TT, wT, NT) {
       let {
-        top: ox,
-        left: cx,
-        right: px,
-        itemType: hx
-      } = xx;
-      const [Px, Zx, jx] = await Promise.all([Rx(ox), Rx(cx), Rx(px)]);
-      return (0, Tx.i)(!1), (0, Tx.m)("rasterMs", (() => {
-        const xx = function(xx, Ex, Hx, rx) {
-            const vx = (0, Kx.h)(Hx, rx),
-              Bx = vx * Kx.c.across,
-              ox = vx * Kx.c.down,
-              cx = vx * Kx.c.up,
-              Tx = Math.max(...Ex.boxes.map((xx => xx[4]))),
-              px = Hx / 2,
-              hx = ox + (Hx - ox - ox - Tx * cx) / 2,
-              Px = (xx, Ex, Hx) => ({
-                x: px + (xx - Hx) * Bx,
-                y: hx - ox + (xx + Hx) * ox + (Tx - Ex) * cx
+        top: YT,
+        left: oT,
+        right: hT,
+        itemType: mT
+      } = TT;
+      const [WT, BT, FT] = await Promise.all([fT(YT), fT(oT), fT(hT)]);
+      return (0, VT.m)(!1), (0, VT.r)("rasterMs", (() => {
+        const TT = function(TT, wT, NT, yT) {
+            const rT = (0, dT.i)(NT, yT),
+              xT = rT * dT.b.across,
+              YT = rT * dT.b.down,
+              oT = rT * dT.b.up,
+              VT = Math.max(...wT.boxes.map((TT => TT[4]))),
+              hT = NT / 2,
+              mT = YT + (NT - YT - YT - VT * oT) / 2,
+              WT = (TT, wT, NT) => ({
+                x: hT + (TT - NT) * xT,
+                y: mT - YT + (TT + NT) * YT + (VT - wT) * oT
               }),
-              Zx = (xx, Hx, Kx, rx, vx, Bx) => ({
-                origin: xx,
+              BT = (TT, NT, dT, yT, rT, xT) => ({
+                origin: TT,
                 across: {
-                  x: Hx.x - xx.x,
-                  y: Hx.y - xx.y
+                  x: NT.x - TT.x,
+                  y: NT.y - TT.y
                 },
                 down: {
-                  x: Kx.x - xx.x,
-                  y: Kx.y - xx.y
+                  x: dT.x - TT.x,
+                  y: dT.y - TT.y
                 },
-                texture: rx,
-                rect: Ex.cropFaces ? vx : [0, 0, 1, 1],
-                shade: Bx
+                texture: yT,
+                rect: wT.cropFaces ? rT : [0, 0, 1, 1],
+                shade: xT
               }),
-              jx = new Uint8ClampedArray(Hx * Hx * 4),
-              Yx = new Uint8Array(Hx * Hx),
-              Sx = Kx.e;
-            for (const [Kx, dx, Gx, ux, ax, Rx] of Ex.boxes) {
-              const Ex = Zx(Px(ux, ax, Rx), Px(ux, ax, Gx), Px(ux, dx, Rx), xx.right, [1 - Rx, 1 - ax, 1 - Gx, 1 - dx], Sx.right),
-                rx = Zx(Px(Kx, ax, Rx), Px(ux, ax, Rx), Px(Kx, dx, Rx), xx.left, [Kx, 1 - ax, ux, 1 - dx], Sx.left),
-                vx = Zx(Px(Kx, ax, Gx), Px(ux, ax, Gx), Px(Kx, ax, Rx), xx.top, [Kx, Gx, ux, Rx], Sx.top);
-              for (const xx of [Ex, rx, vx]) fx(jx, Yx, Hx, xx)
+              FT = new Uint8ClampedArray(NT * NT * 4),
+              RT = new Uint8Array(NT * NT),
+              ST = dT.f;
+            for (const [dT, AT, DT, MT, uT, fT] of wT.boxes) {
+              const wT = BT(WT(MT, uT, fT), WT(MT, uT, DT), WT(MT, AT, fT), TT.right, [1 - fT, 1 - uT, 1 - DT, 1 - AT], ST.right),
+                yT = BT(WT(dT, uT, fT), WT(MT, uT, fT), WT(dT, AT, fT), TT.left, [dT, 1 - uT, MT, 1 - AT], ST.left),
+                rT = BT(WT(dT, uT, DT), WT(MT, uT, DT), WT(dT, uT, fT), TT.top, [dT, DT, MT, fT], ST.top);
+              for (const TT of [wT, yT, rT]) GT(FT, RT, NT, TT)
             }
-            return (0, Kx.k)(jx, Hx, rx, (xx => 1 === Yx[xx])), jx
+            return (0, dT.j)(FT, NT, yT, (TT => 1 === RT[TT])), FT
           }({
-            top: Px,
-            left: Zx,
-            right: jx
-          }, function(xx) {
-            return "SlabBlock" === xx ? vx : "StairsBlock" === xx ? Bx : rx
-          }(hx), Ex, Hx),
-          ox = document.createElement("canvas");
-        ox.width = Ex, ox.height = Ex;
-        const cx = ox.getContext("2d", {
+            top: WT,
+            left: BT,
+            right: FT
+          }, function(TT) {
+            return "SlabBlock" === TT ? rT : "StairsBlock" === TT ? xT : yT
+          }(mT), wT, NT),
+          YT = document.createElement("canvas");
+        YT.width = wT, YT.height = wT;
+        const oT = YT.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!cx) throw new Error("Failed to get 2D context");
-        return cx.putImageData(new ImageData(xx, Ex, Ex), 0, 0), ox
+        if (!oT) throw new Error("Failed to get 2D context");
+        return oT.putImageData(new ImageData(TT, wT, wT), 0, 0), YT
       }))
     }
 
-    function Rx(xx) {
-      return Sx(Zx, xx, (async () => {
-        const Ex = await (0, cx.i)(xx);
-        return (0, Tx.m)("textureMs", (() => {
-          const xx = document.createElement("canvas");
-          xx.width = Ex.width, xx.height = Ex.height;
-          const Hx = xx.getContext("2d", {
+    function fT(TT) {
+      return ST(BT, TT, (async () => {
+        const wT = await (0, oT.k)(TT);
+        return (0, VT.r)("textureMs", (() => {
+          const TT = document.createElement("canvas");
+          TT.width = wT.width, TT.height = wT.height;
+          const NT = TT.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!Hx) throw new Error("Failed to get 2D context");
-          return Hx.drawImage(Ex, 0, 0), {
-            width: Ex.width,
-            height: Ex.height,
-            pixels: Hx.getImageData(0, 0, Ex.width, Ex.height).data
+          if (!NT) throw new Error("Failed to get 2D context");
+          return NT.drawImage(wT, 0, 0), {
+            width: wT.width,
+            height: wT.height,
+            pixels: NT.getImageData(0, 0, wT.width, wT.height).data
           }
         }))
       }))
     }
   },
-  53820: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Kx,
-      e: () => fx,
-      h: () => Bx,
-      k: () => hx,
-      o: () => cx
+  53786: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => dT,
+      f: () => GT,
+      i: () => xT,
+      j: () => mT,
+      l: () => oT
     });
-    const Kx = {
+    const dT = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      rx = .6,
-      vx = {
-        width: 2 * Kx.across,
-        height: 2 * Kx.down + Kx.up
+      yT = .6,
+      rT = {
+        width: 2 * dT.across,
+        height: 2 * dT.down + dT.up
       };
 
-    function Bx(xx, Ex) {
-      const Hx = Ex > 0 ? Ex + 1 : 0,
-        Bx = xx * rx - Ex / Kx.across;
-      return Math.max(0, Math.min(Bx, (xx - 2 * Hx) / vx.height))
+    function xT(TT, wT) {
+      const NT = wT > 0 ? wT + 1 : 0,
+        xT = TT * yT - wT / dT.across;
+      return Math.max(0, Math.min(xT, (TT - 2 * NT) / rT.height))
     }
-    const ox = [15, 15, 15],
-      fx = {
+    const YT = [15, 15, 15],
+      GT = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function cx(xx, Ex, Hx, Kx) {
+    function oT(TT, wT, NT, dT) {
       const {
-        vertices: rx,
-        uvs: ox,
-        indices: fx,
-        shades: cx
-      } = xx, Tx = function(xx, Ex) {
-        const Hx = Bx(xx, Ex),
-          Kx = vx.width * Hx,
-          rx = vx.height * Hx;
+        vertices: yT,
+        uvs: YT,
+        indices: GT,
+        shades: oT
+      } = TT, VT = function(TT, wT) {
+        const NT = xT(TT, wT),
+          dT = rT.width * NT,
+          yT = rT.height * NT;
         return {
-          left: (xx - Kx) / 2,
-          top: (xx - rx) / 2,
-          width: Kx,
-          height: rx
+          left: (TT - dT) / 2,
+          top: (TT - yT) / 2,
+          width: dT,
+          height: yT
         }
-      }(Hx, Kx), px = new Float32Array(rx.length);
-      for (let vx = 0; vx < rx.length; vx += 3) px[vx] = Tx.left + rx[vx] * Tx.width, px[vx + 1] = Tx.top + rx[vx + 1] * Tx.height, px[vx + 2] = rx[vx + 2];
-      const Px = new Float32Array(Hx * Hx).fill(-1 / 0),
-        Zx = new Uint8ClampedArray(Hx * Hx * 4),
-        jx = 255 * xx.alphaCutoff;
-      for (let vx = 0; vx < fx.length; vx += 3) {
-        const [xx, Kx, rx] = [fx[vx], fx[vx + 1], fx[vx + 2]], [Bx, Tx, hx] = [3 * xx, 3 * Kx, 3 * rx], [Yx, Sx, dx, Gx, ux, ax] = [px[Bx], px[Bx + 1], px[Tx], px[Tx + 1], px[hx], px[hx + 1]], Rx = (dx - Yx) * (ax - Sx) - (ux - Yx) * (Gx - Sx);
-        if (Math.abs(Rx) < 1e-9) continue;
-        const tx = cx[vx / 3],
-          [Ax, bx, Qx, nx, wx, Dx] = [ox[2 * xx], ox[2 * xx + 1], ox[2 * Kx], ox[2 * Kx + 1], ox[2 * rx], ox[2 * rx + 1]],
-          Fx = Math.max(0, Math.floor(Math.min(Yx, dx, ux))),
-          Xx = Math.min(Hx - 1, Math.ceil(Math.max(Yx, dx, ux))),
-          qx = Math.max(0, Math.floor(Math.min(Sx, Gx, ax))),
-          gx = Math.min(Hx - 1, Math.ceil(Math.max(Sx, Gx, ax)));
-        for (let vx = qx; vx <= gx; vx++)
-          for (let xx = Fx; xx <= Xx; xx++) {
-            const [Kx, rx] = [xx + .5, vx + .5], ox = ((Kx - Yx) * (ax - Sx) - (ux - Yx) * (rx - Sx)) / Rx, fx = ((dx - Yx) * (rx - Sx) - (Kx - Yx) * (Gx - Sx)) / Rx, cx = 1 - ox - fx;
-            if (cx < 0 || ox < 0 || fx < 0) continue;
-            const Fx = cx * px[Bx + 2] + ox * px[Tx + 2] + fx * px[hx + 2],
-              Xx = vx * Hx + xx;
-            if (Fx <= Px[Xx]) continue;
-            const qx = Math.max(0, Math.min(Ex.width - 1, Math.floor((cx * Ax + ox * Qx + fx * wx) * Ex.width))),
-              gx = 4 * (Math.max(0, Math.min(Ex.height - 1, Math.floor((cx * bx + ox * nx + fx * Dx) * Ex.height))) * Ex.width + qx);
-            Ex.pixels[gx + 3] < jx || (Px[Xx] = Fx, Zx[4 * Xx] = Ex.pixels[gx] * tx, Zx[4 * Xx + 1] = Ex.pixels[gx + 1] * tx, Zx[4 * Xx + 2] = Ex.pixels[gx + 2] * tx, Zx[4 * Xx + 3] = 255)
+      }(NT, dT), hT = new Float32Array(yT.length);
+      for (let rT = 0; rT < yT.length; rT += 3) hT[rT] = VT.left + yT[rT] * VT.width, hT[rT + 1] = VT.top + yT[rT + 1] * VT.height, hT[rT + 2] = yT[rT + 2];
+      const WT = new Float32Array(NT * NT).fill(-1 / 0),
+        BT = new Uint8ClampedArray(NT * NT * 4),
+        FT = 255 * TT.alphaCutoff;
+      for (let rT = 0; rT < GT.length; rT += 3) {
+        const [TT, dT, yT] = [GT[rT], GT[rT + 1], GT[rT + 2]], [xT, VT, mT] = [3 * TT, 3 * dT, 3 * yT], [RT, ST, AT, DT, MT, uT] = [hT[xT], hT[xT + 1], hT[VT], hT[VT + 1], hT[mT], hT[mT + 1]], fT = (AT - RT) * (uT - ST) - (MT - RT) * (DT - ST);
+        if (Math.abs(fT) < 1e-9) continue;
+        const kT = oT[rT / 3],
+          [XT, UT, lT, bT, gT, eT] = [YT[2 * TT], YT[2 * TT + 1], YT[2 * dT], YT[2 * dT + 1], YT[2 * yT], YT[2 * yT + 1]],
+          LT = Math.max(0, Math.floor(Math.min(RT, AT, MT))),
+          ET = Math.min(NT - 1, Math.ceil(Math.max(RT, AT, MT))),
+          iT = Math.max(0, Math.floor(Math.min(ST, DT, uT))),
+          cT = Math.min(NT - 1, Math.ceil(Math.max(ST, DT, uT)));
+        for (let rT = iT; rT <= cT; rT++)
+          for (let TT = LT; TT <= ET; TT++) {
+            const [dT, yT] = [TT + .5, rT + .5], YT = ((dT - RT) * (uT - ST) - (MT - RT) * (yT - ST)) / fT, GT = ((AT - RT) * (yT - ST) - (dT - RT) * (DT - ST)) / fT, oT = 1 - YT - GT;
+            if (oT < 0 || YT < 0 || GT < 0) continue;
+            const LT = oT * hT[xT + 2] + YT * hT[VT + 2] + GT * hT[mT + 2],
+              ET = rT * NT + TT;
+            if (LT <= WT[ET]) continue;
+            const iT = Math.max(0, Math.min(wT.width - 1, Math.floor((oT * XT + YT * lT + GT * gT) * wT.width))),
+              cT = 4 * (Math.max(0, Math.min(wT.height - 1, Math.floor((oT * UT + YT * bT + GT * eT) * wT.height))) * wT.width + iT);
+            wT.pixels[cT + 3] < FT || (WT[ET] = LT, BT[4 * ET] = wT.pixels[cT] * kT, BT[4 * ET + 1] = wT.pixels[cT + 1] * kT, BT[4 * ET + 2] = wT.pixels[cT + 2] * kT, BT[4 * ET + 3] = 255)
           }
       }
-      return hx(Zx, Hx, Kx), Zx
+      return mT(BT, NT, dT), BT
     }
-    let Tx = NaN,
-      px = new Int32Array(0);
+    let VT = NaN,
+      hT = new Int32Array(0);
 
-    function hx(xx, Ex, Hx) {
-      let Kx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Ex => 0 !== xx[4 * Ex + 3];
-      const rx = new Uint8Array(Ex * Ex);
-      for (let ox = 0; ox < Ex * Ex; ox++) rx[ox] = Kx(ox) ? 1 : 0;
-      const vx = (xx, Hx) => xx >= 0 && Hx >= 0 && xx < Ex && Hx < Ex && 0 === rx[Hx * Ex + xx],
-        Bx = new Float32Array(Ex * Ex).fill(1 / 0),
-        fx = function(xx) {
-          if (xx !== Tx) {
-            const Ex = Math.ceil(xx + 1),
-              Hx = [];
-            for (let Kx = -Ex; Kx <= Ex; Kx++)
-              for (let rx = -Ex; rx <= Ex; rx++) {
-                const Ex = rx * rx + Kx * Kx;
-                Ex > 0 && Ex < (xx + 1) ** 2 && Hx.push(rx, Kx, Ex)
+    function mT(TT, wT, NT) {
+      let dT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : wT => 0 !== TT[4 * wT + 3];
+      const yT = new Uint8Array(wT * wT);
+      for (let YT = 0; YT < wT * wT; YT++) yT[YT] = dT(YT) ? 1 : 0;
+      const rT = (TT, NT) => TT >= 0 && NT >= 0 && TT < wT && NT < wT && 0 === yT[NT * wT + TT],
+        xT = new Float32Array(wT * wT).fill(1 / 0),
+        GT = function(TT) {
+          if (TT !== VT) {
+            const wT = Math.ceil(TT + 1),
+              NT = [];
+            for (let dT = -wT; dT <= wT; dT++)
+              for (let yT = -wT; yT <= wT; yT++) {
+                const wT = yT * yT + dT * dT;
+                wT > 0 && wT < (TT + 1) ** 2 && NT.push(yT, dT, wT)
               }
-            Tx = xx, px = Int32Array.from(Hx)
+            VT = TT, hT = Int32Array.from(NT)
           }
-          return px
-        }(Hx);
-      for (let ox = 0; ox < Ex; ox++)
-        for (let xx = 0; xx < Ex; xx++) {
-          if (1 === rx[ox * Ex + xx] && (vx(xx - 1, ox) || vx(xx + 1, ox) || vx(xx, ox - 1) || vx(xx, ox + 1)))
-            for (let Hx = 0; Hx < fx.length; Hx += 3) {
-              const Kx = xx + fx[Hx],
-                rx = ox + fx[Hx + 1];
-              if (Kx >= 0 && rx >= 0 && Kx < Ex && rx < Ex) {
-                const xx = rx * Ex + Kx;
-                Bx[xx] = Math.min(Bx[xx], fx[Hx + 2])
+          return hT
+        }(NT);
+      for (let YT = 0; YT < wT; YT++)
+        for (let TT = 0; TT < wT; TT++) {
+          if (1 === yT[YT * wT + TT] && (rT(TT - 1, YT) || rT(TT + 1, YT) || rT(TT, YT - 1) || rT(TT, YT + 1)))
+            for (let NT = 0; NT < GT.length; NT += 3) {
+              const dT = TT + GT[NT],
+                yT = YT + GT[NT + 1];
+              if (dT >= 0 && yT >= 0 && dT < wT && yT < wT) {
+                const TT = yT * wT + dT;
+                xT[TT] = Math.min(xT[TT], GT[NT + 2])
               }
             }
         }
-      for (let cx = 0; cx < Ex * Ex; cx++) 1 !== rx[cx] && Bx[cx] !== 1 / 0 && (xx.set(ox, 4 * cx), xx[4 * cx + 3] = Math.round(255 * Math.min(1, Hx + 1 - Math.sqrt(Bx[cx]))))
+      for (let oT = 0; oT < wT * wT; oT++) 1 !== yT[oT] && xT[oT] !== 1 / 0 && (TT.set(YT, 4 * oT), TT[4 * oT + 3] = Math.round(255 * Math.min(1, NT + 1 - Math.sqrt(xT[oT]))))
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

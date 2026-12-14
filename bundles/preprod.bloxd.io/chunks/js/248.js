@@ -1,587 +1,739 @@
 export const id = 248;
-export const ids = [247, 248];
+export const ids = [248, 249];
 export const modules = {
-  37348: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => fx
+  37030: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      GemsBought: () => vT
     });
-    var Kx = Hx(4953),
-      rx = Hx(1391),
-      vx = Hx(4991),
-      Bx = Hx(1772),
-      ox = Hx(1482);
+    var dT = NT(78),
+      yT = NT(1318),
+      rT = NT.n(yT),
+      xT = NT(1414),
+      YT = NT(4536),
+      GT = NT(37034),
+      oT = NT(6490),
+      VT = NT(4044),
+      hT = NT(4743),
+      mT = NT(3049),
+      WT = NT(5661),
+      BT = NT(4516),
+      FT = NT(4402),
+      RT = NT(4393),
+      ST = NT(4404),
+      AT = NT(1513);
+    const DT = (0, dT.forwardRef)((function(TT, wT) {
+        var NT, dT;
+        let {
+          counting: yT
+        } = TT;
+        const rT = null !== (NT = null === (dT = (0, FT.g)(RT.premiumCurrencyWalletStore, !1).data) || void 0 === dT ? void 0 : dT.balance) && void 0 !== NT ? NT : null,
+          xT = (0, ST.l)(ST.e, null !== rT && void 0 !== rT ? rT : 0, yT);
+        return (0, AT.jsx)("div", {
+          ref: wT,
+          className: "GemsBoughtWallet",
+          children: (0, AT.jsx)(VT.d, {
+            className: "PremiumCurrencyAmountBalance",
+            amount: null === rT ? null : xT
+          })
+        })
+      })),
+      MT = 520,
+      uT = 220,
+      fT = 100;
 
-    function fx(xx) {
+    function kT(TT, wT) {
+      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      try {
+        const dT = GT.soundManager.play(TT, wT);
+        1 !== NT && dT.rate(NT)
+      } catch (dT) {
+        console.warn("[gems-bought] a sound failed to play", dT)
+      }
+    }
+
+    function XT(TT) {
+      const wT = TT.getBoundingClientRect();
+      if (0 === wT.width || 0 === wT.height) return !1;
+      for (const NT of document.elementsFromPoint(wT.left + wT.width / 2, wT.top + wT.height / 2))
+        if (null === NT.closest(".GemsBoughtScreen")) {
+          if (TT.contains(NT)) return !0;
+          if (!lT(NT)) return !1
+        } return !1
+    }
+    const UT = .9;
+
+    function lT(TT) {
+      return !(TT instanceof HTMLImageElement || TT instanceof HTMLCanvasElement || TT instanceof HTMLVideoElement || TT instanceof HTMLIFrameElement || TT instanceof SVGElement) && [null, "::before", "::after"].every((wT => function(TT) {
+        var wT;
+        if ("none" !== TT.backgroundImage) return !1;
+        const NT = null === (wT = /rgba?\(([^)]*)\)/.exec(TT.backgroundColor)) || void 0 === wT ? void 0 : wT[1].split(/[\s,/]+/).filter(Boolean)[3];
+        return "transparent" === TT.backgroundColor || void 0 !== NT && Number(NT) < UT
+      }(getComputedStyle(TT, wT))))
+    }
+
+    function bT(TT) {
       let {
-        text: Ex,
-        shareLabel: Hx
-      } = xx;
-      const {
-        t: fx
-      } = (0, rx.J)(), [cx, Tx] = (0, vx.h)(), px = void 0 !== Hx && (0, vx.b)();
-      return (0, ox.jsxs)("div", {
-        className: "CopyTextRow",
-        children: [(0, ox.jsx)("div", {
-          className: "CopyTextRowText",
-          children: Ex
-        }), (0, ox.jsx)(Bx.f, {
-          className: "CopyTextRowButton",
-          onClick: () => {
-            px ? (0, vx.f)(Ex, {
-              useShareSheet: !0,
-              onOutcome: xx => {
-                "copied" === xx && Tx()
-              }
-            }) : ((0, Kx.j)(Ex).catch((xx => {
-              console.error("Failed to copy text:", xx)
-            })), Tx())
-          },
-          disabled: cx,
-          children: cx ? fx("general:copied") : px ? Hx : fx("general:copy")
-        })]
-      })
-    }
-  },
-  37683: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      DevPhoneTestOverlay: () => Yx
-    });
-    var Kx = Hx(76),
-      rx = Hx(37206),
-      vx = Hx(836),
-      Bx = Hx(412),
-      ox = Hx(37348),
-      fx = Hx(5572),
-      cx = Hx(1513),
-      Tx = Hx(5598),
-      px = Hx(5603),
-      hx = Hx(1482);
-    const Px = "DevPhoneTest";
-
-    function Zx() {
-      const [xx, Ex] = (0, Kx.useState)((() => {
-        if ((0, px.i)(window.location.hostname, (0, Tx.n)())) return window.location.href;
-        const xx = (0, Tx.s)();
-        return null !== xx ? (0, px.p)(window.location.href, xx) : void 0
-      }));
-      return (0, Kx.useEffect)((() => {
-        if (void 0 !== xx) return;
-        let Hx = !0;
-        return async function() {
-          if ((0, vx.k)(Bx.b.localDomain)) return Bx.b.localDomain;
-          try {
-            const xx = await fetch(vx.b, {
-                cache: "no-store"
-              }),
-              {
-                addresses: Ex
-              } = await xx.json();
-            return Array.isArray(Ex) && "string" === typeof Ex[0] ? Ex[0] : null
-          } catch (xx) {
-            return console.warn("The dev server gave no LAN address for the phone link", xx), null
-          }
-        }().then((xx => {
-          Hx && Ex((0, px.l)(window.location.href, xx, (0, Tx.n)()))
-        })), () => {
-          Hx = !1
-        }
-      }), [xx]), xx
-    }
-
-    function jx(xx) {
-      let {
-        text: Ex
-      } = xx;
-      const {
-        data: Hx,
-        size: vx
-      } = (0, Kx.useMemo)((() => (0, rx.encode)(Ex, {
-        ecc: "M",
-        border: 4
-      })), [Ex]), Bx = Hx.flatMap(((xx, Ex) => xx.map(((xx, Hx) => xx ? `M${Hx} ${Ex}h1v1h-1z` : "")))).join("");
-      return (0, hx.jsxs)("svg", {
-        className: "DevPhoneTestQr",
-        viewBox: `0 0 ${vx} ${vx}`,
-        shapeRendering: "crispEdges",
-        role: "img",
-        "aria-label": Ex,
-        children: [(0, hx.jsx)("rect", {
-          width: vx,
-          height: vx,
-          fill: "white"
-        }), (0, hx.jsx)("path", {
-          d: Bx,
-          fill: "black"
-        })]
-      })
-    }
-
-    function Yx(xx) {
-      let {
-        onDismiss: Ex
-      } = xx;
-      const Hx = Zx(),
-        rx = (0, Kx.useRef)({
-          run: 0,
-          at: -1 / 0
-        });
-      (0, fx.f)("skipped"), (0, Kx.useEffect)((() => ((0, cx.p)(Px, {
-        overridesPause: !0
-      }), () => {
-        (0, cx.o)(Px)
-      })), []);
-      return (0, hx.jsxs)("div", {
-        className: "DevPhoneTestOverlay",
-        children: [(0, hx.jsxs)("h1", {
-          className: "DevPhoneTestTitle",
-          children: ["Test on your ", (0, hx.jsx)("span", {
-            onClick: () => {
-              const xx = performance.now();
-              rx.current = {
-                run: (0, px.h)(rx.current.run, rx.current.at, xx),
-                at: xx
-              }, rx.current.run >= px.d && ((0, Tx.e)(), Ex())
-            },
-            children: "p"
-          }), "hone"]
-        }), null === Hx && (0, hx.jsx)("p", {
-          className: "DevPhoneTestBody",
-          children: "Set localDomain in packages/shared/src/localConfigValues.ts to this computer's network address (e.g. 192.168.1.100), or for a build reached through a tunnel, open the link npm run dev:phone-forward prints."
-        }), null !== Hx && void 0 !== Hx && (0, hx.jsxs)(hx.Fragment, {
-          children: [(0, hx.jsx)("p", {
-            className: "DevPhoneTestBody",
-            children: "Scan to open this page."
-          }), (0, hx.jsx)(jx, {
-            text: Hx
-          }), (0, hx.jsx)(ox.e, {
-            text: Hx,
-            shareLabel: "Send to phone"
-          })]
-        })]
-      })
-    }
-  },
-  37206: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      encode: () => Vx
-    });
-    var Kx = (xx => (xx[xx.Border = -1] = "Border", xx[xx.Data = 0] = "Data", xx[xx.Function = 1] = "Function", xx[xx.Position = 2] = "Position", xx[xx.Timing = 3] = "Timing", xx[xx.Alignment = 4] = "Alignment", xx))(Kx || {});
-    const rx = [1, 0],
-      vx = [2, 3],
-      Bx = [3, 2],
-      ox = {
-        L: [0, 1],
-        M: rx,
-        Q: vx,
-        H: Bx
-      },
-      fx = /^\d*$/,
-      cx = /^[A-Z0-9 $%*+./:-]*$/,
-      Tx = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      px = 1,
-      hx = 40,
-      Px = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      Zx = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class jx {
-      constructor(xx, Ex, Hx, Kx) {
-        if (this.version = xx, this.ecc = Ex, xx < px || xx > hx) throw new RangeError("Version value out of range");
-        if (Kx < -1 || Kx > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * xx + 17;
-        const rx = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let Bx = 0; Bx < this.size; Bx++) this.modules.push(rx.slice()), this.types.push(rx.map((() => 0)));
-        this.drawFunctionPatterns();
-        const vx = this.addEccAndInterleave(Hx);
-        if (this.drawCodewords(vx), -1 === Kx) {
-          let xx = 1e9;
-          for (let Ex = 0; Ex < 8; Ex++) {
-            this.applyMask(Ex), this.drawFormatBits(Ex);
-            const Hx = this.getPenaltyScore();
-            Hx < xx && (Kx = Ex, xx = Hx), this.applyMask(Ex)
-          }
-        }
-        this.mask = Kx, this.applyMask(Kx), this.drawFormatBits(Kx)
-      }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(xx, Ex) {
-        return xx >= 0 && xx < this.size && Ex >= 0 && Ex < this.size && this.modules[Ex][xx]
-      }
-      drawFunctionPatterns() {
-        for (let Hx = 0; Hx < this.size; Hx++) this.setFunctionModule(6, Hx, Hx % 2 === 0, Kx.Timing), this.setFunctionModule(Hx, 6, Hx % 2 === 0, Kx.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const xx = this.getAlignmentPatternPositions(),
-          Ex = xx.length;
-        for (let Hx = 0; Hx < Ex; Hx++)
-          for (let Kx = 0; Kx < Ex; Kx++) 0 === Hx && 0 === Kx || 0 === Hx && Kx === Ex - 1 || Hx === Ex - 1 && 0 === Kx || this.drawAlignmentPattern(xx[Hx], xx[Kx]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(xx) {
-        const Ex = this.ecc[1] << 3 | xx;
-        let Hx = Ex;
-        for (let rx = 0; rx < 10; rx++) Hx = Hx << 1 ^ 1335 * (Hx >>> 9);
-        const Kx = 21522 ^ (Ex << 10 | Hx);
-        for (let rx = 0; rx <= 5; rx++) this.setFunctionModule(8, rx, Sx(Kx, rx));
-        this.setFunctionModule(8, 7, Sx(Kx, 6)), this.setFunctionModule(8, 8, Sx(Kx, 7)), this.setFunctionModule(7, 8, Sx(Kx, 8));
-        for (let rx = 9; rx < 15; rx++) this.setFunctionModule(14 - rx, 8, Sx(Kx, rx));
-        for (let rx = 0; rx < 8; rx++) this.setFunctionModule(this.size - 1 - rx, 8, Sx(Kx, rx));
-        for (let rx = 8; rx < 15; rx++) this.setFunctionModule(8, this.size - 15 + rx, Sx(Kx, rx));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let xx = this.version;
-        for (let Hx = 0; Hx < 12; Hx++) xx = xx << 1 ^ 7973 * (xx >>> 11);
-        const Ex = this.version << 12 | xx;
-        for (let Hx = 0; Hx < 18; Hx++) {
-          const xx = Sx(Ex, Hx),
-            Kx = this.size - 11 + Hx % 3,
-            rx = Math.floor(Hx / 3);
-          this.setFunctionModule(Kx, rx, xx), this.setFunctionModule(rx, Kx, xx)
-        }
-      }
-      drawFinderPattern(xx, Ex) {
-        for (let Hx = -4; Hx <= 4; Hx++)
-          for (let rx = -4; rx <= 4; rx++) {
-            const vx = Math.max(Math.abs(rx), Math.abs(Hx)),
-              Bx = xx + rx,
-              ox = Ex + Hx;
-            Bx >= 0 && Bx < this.size && ox >= 0 && ox < this.size && this.setFunctionModule(Bx, ox, 2 !== vx && 4 !== vx, Kx.Position)
-          }
-      }
-      drawAlignmentPattern(xx, Ex) {
-        for (let Hx = -2; Hx <= 2; Hx++)
-          for (let rx = -2; rx <= 2; rx++) this.setFunctionModule(xx + rx, Ex + Hx, 1 !== Math.max(Math.abs(rx), Math.abs(Hx)), Kx.Alignment)
-      }
-      setFunctionModule(xx, Ex, Hx) {
-        let rx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Kx.Function;
-        this.modules[Ex][xx] = Hx, this.types[Ex][xx] = rx
-      }
-      addEccAndInterleave(xx) {
-        const Ex = this.version,
-          Hx = this.ecc;
-        if (xx.length !== Xx(Ex, Hx)) throw new RangeError("Invalid argument");
-        const Kx = Zx[Hx[0]][Ex],
-          rx = Px[Hx[0]][Ex],
-          vx = Math.floor(Fx(Ex) / 8),
-          Bx = Kx - vx % Kx,
-          ox = Math.floor(vx / Kx),
-          fx = [],
-          cx = function(xx) {
-            if (xx < 1 || xx > 255) throw new RangeError("Degree out of range");
-            const Ex = [];
-            for (let Kx = 0; Kx < xx - 1; Kx++) Ex.push(0);
-            Ex.push(1);
-            let Hx = 1;
-            for (let Kx = 0; Kx < xx; Kx++) {
-              for (let xx = 0; xx < Ex.length; xx++) Ex[xx] = gx(Ex[xx], Hx), xx + 1 < Ex.length && (Ex[xx] ^= Ex[xx + 1]);
-              Hx = gx(Hx, 2)
-            }
-            return Ex
-          }(rx);
-        for (let px = 0, hx = 0; px < Kx; px++) {
-          const Ex = xx.slice(hx, hx + ox - rx + (px < Bx ? 0 : 1));
-          hx += Ex.length;
-          const Hx = qx(Ex, cx);
-          px < Bx && Ex.push(0), fx.push(Ex.concat(Hx))
-        }
-        const Tx = [];
-        for (let px = 0; px < fx[0].length; px++) fx.forEach(((xx, Ex) => {
-          (px !== ox - rx || Ex >= Bx) && Tx.push(xx[px])
+        flight: wT,
+        count: NT,
+        total: yT,
+        endAfterMs: rT = fT,
+        takeHeld: xT,
+        onDone: YT
+      } = TT;
+      const GT = (0, dT.useRef)([]),
+        oT = (0, dT.useRef)(YT);
+      oT.current = YT;
+      const hT = (0, dT.useRef)(xT);
+      hT.current = xT;
+      const mT = (0, dT.useRef)(null);
+      return (0, dT.useEffect)((() => {
+        if (null === wT) return;
+        const {
+          landing: TT,
+          fromX: dT,
+          fromY: xT
+        } = wT, YT = TT.getBoundingClientRect(), VT = YT.left + YT.width / 2, WT = YT.top + YT.height / 2, BT = null === mT.current;
+        mT.current ??= hT.current();
+        const FT = mT.current > 0 ? mT.current : yT,
+          RT = Math.floor(FT / NT);
+        let AT, DT = FT;
+        ST.h.addInFlight(ST.e, BT ? FT - mT.current : FT);
+        const fT = GT.current.slice(0, NT).map(((wT, yT) => {
+          const YT = (120 * yT / Math.max(1, NT - 1) - 150) * Math.PI / 180,
+            GT = 70 + 37 * yT % 41,
+            hT = dT + Math.cos(YT) * GT,
+            mT = xT + Math.sin(YT) * GT,
+            BT = yT === NT - 1,
+            FT = wT.animate([{
+              transform: `translate(${dT}px, ${xT}px) scale(0.6)`,
+              opacity: 0,
+              easing: "ease-out"
+            }, {
+              transform: `translate(${hT}px, ${mT}px) scale(1.15)`,
+              opacity: 1,
+              offset: .18,
+              easing: "ease-out"
+            }, {
+              transform: `translate(${hT}px, ${mT+4}px) scale(1)`,
+              opacity: 1,
+              offset: .4,
+              easing: "cubic-bezier(0.55, 0, 1, 0.45)"
+            }, {
+              transform: `translate(${VT}px, ${WT}px) scale(0.55)`,
+              opacity: 1
+            }], {
+              duration: MT,
+              delay: NT > 1 ? uT * yT / (NT - 1) : 0,
+              fill: "both"
+            });
+          return FT.onfinish = () => {
+            wT.style.visibility = "hidden";
+            const dT = BT ? DT : RT;
+            DT -= dT, ST.h.addInFlight(ST.e, -dT), TT.animate([{
+              scale: BT ? "1.22" : "1.12"
+            }, {
+              scale: "1"
+            }], {
+              duration: BT ? 380 : 140,
+              easing: "ease-out"
+            }), kT(BT ? "rpgHandleCoins1" : "pickUp", BT ? .45 : .3, BT ? 1 : 1 + .5 * yT / Math.max(1, NT - 1)), BT && (AT = setTimeout((() => {
+              oT.current()
+            }), rT))
+          }, FT
         }));
-        return Tx
-      }
-      drawCodewords(xx) {
-        if (xx.length !== Math.floor(Fx(this.version) / 8)) throw new RangeError("Invalid argument");
-        let Ex = 0;
-        for (let Hx = this.size - 1; Hx >= 1; Hx -= 2) {
-          6 === Hx && (Hx = 5);
-          for (let Kx = 0; Kx < this.size; Kx++)
-            for (let rx = 0; rx < 2; rx++) {
-              const vx = Hx - rx,
-                Bx = 0 === (Hx + 1 & 2) ? this.size - 1 - Kx : Kx;
-              !this.types[Bx][vx] && Ex < 8 * xx.length && (this.modules[Bx][vx] = Sx(xx[Ex >>> 3], 7 - (7 & Ex)), Ex++)
-            }
+        return () => {
+          clearTimeout(AT);
+          for (const TT of fT) TT.onfinish = null, TT.cancel();
+          ST.h.addInFlight(ST.e, -DT)
         }
-      }
-      applyMask(xx) {
-        if (xx < 0 || xx > 7) throw new RangeError("Mask value out of range");
-        for (let Ex = 0; Ex < this.size; Ex++)
-          for (let Hx = 0; Hx < this.size; Hx++) {
-            let Kx;
-            switch (xx) {
-              case 0:
-                Kx = (Hx + Ex) % 2 === 0;
-                break;
-              case 1:
-                Kx = Ex % 2 === 0;
-                break;
-              case 2:
-                Kx = Hx % 3 === 0;
-                break;
-              case 3:
-                Kx = (Hx + Ex) % 3 === 0;
-                break;
-              case 4:
-                Kx = (Math.floor(Hx / 3) + Math.floor(Ex / 2)) % 2 === 0;
-                break;
-              case 5:
-                Kx = Hx * Ex % 2 + Hx * Ex % 3 === 0;
-                break;
-              case 6:
-                Kx = (Hx * Ex % 2 + Hx * Ex % 3) % 2 === 0;
-                break;
-              case 7:
-                Kx = ((Hx + Ex) % 2 + Hx * Ex % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[Ex][Hx] && Kx && (this.modules[Ex][Hx] = !this.modules[Ex][Hx])
-          }
-      }
-      getPenaltyScore() {
-        let xx = 0;
-        for (let Kx = 0; Kx < this.size; Kx++) {
-          let Ex = !1,
-            Hx = 0;
-          const rx = [0, 0, 0, 0, 0, 0, 0];
-          for (let vx = 0; vx < this.size; vx++) this.modules[Kx][vx] === Ex ? (Hx++, 5 === Hx ? xx += 3 : Hx > 5 && xx++) : (this.finderPenaltyAddHistory(Hx, rx), Ex || (xx += 40 * this.finderPenaltyCountPatterns(rx)), Ex = this.modules[Kx][vx], Hx = 1);
-          xx += 40 * this.finderPenaltyTerminateAndCount(Ex, Hx, rx)
-        }
-        for (let Kx = 0; Kx < this.size; Kx++) {
-          let Ex = !1,
-            Hx = 0;
-          const rx = [0, 0, 0, 0, 0, 0, 0];
-          for (let vx = 0; vx < this.size; vx++) this.modules[vx][Kx] === Ex ? (Hx++, 5 === Hx ? xx += 3 : Hx > 5 && xx++) : (this.finderPenaltyAddHistory(Hx, rx), Ex || (xx += 40 * this.finderPenaltyCountPatterns(rx)), Ex = this.modules[vx][Kx], Hx = 1);
-          xx += 40 * this.finderPenaltyTerminateAndCount(Ex, Hx, rx)
-        }
-        for (let Kx = 0; Kx < this.size - 1; Kx++)
-          for (let Ex = 0; Ex < this.size - 1; Ex++) {
-            const Hx = this.modules[Kx][Ex];
-            Hx === this.modules[Kx][Ex + 1] && Hx === this.modules[Kx + 1][Ex] && Hx === this.modules[Kx + 1][Ex + 1] && (xx += 3)
-          }
-        let Ex = 0;
-        for (const Kx of this.modules) Ex = Kx.reduce(((xx, Ex) => xx + (Ex ? 1 : 0)), Ex);
-        const Hx = this.size * this.size;
-        return xx += 10 * (Math.ceil(Math.abs(20 * Ex - 10 * Hx) / Hx) - 1), xx
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const xx = Math.floor(this.version / 7) + 2,
-            Ex = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * xx - 2)),
-            Hx = [6];
-          for (let Kx = this.size - 7; Hx.length < xx; Kx -= Ex) Hx.splice(1, 0, Kx);
-          return Hx
-        }
-      }
-      finderPenaltyCountPatterns(xx) {
-        const Ex = xx[1],
-          Hx = Ex > 0 && xx[2] === Ex && xx[3] === 3 * Ex && xx[4] === Ex && xx[5] === Ex;
-        return (Hx && xx[0] >= 4 * Ex && xx[6] >= Ex ? 1 : 0) + (Hx && xx[6] >= 4 * Ex && xx[0] >= Ex ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(xx, Ex, Hx) {
-        return xx && (this.finderPenaltyAddHistory(Ex, Hx), Ex = 0), Ex += this.size, this.finderPenaltyAddHistory(Ex, Hx), this.finderPenaltyCountPatterns(Hx)
-      }
-      finderPenaltyAddHistory(xx, Ex) {
-        0 === Ex[0] && (xx += this.size), Ex.pop(), Ex.unshift(xx)
-      }
+      }), [wT, NT, yT, rT]), (0, AT.jsx)(AT.Fragment, {
+        children: Array.from({
+          length: NT
+        }, ((TT, wT) => (0, AT.jsx)("div", {
+          ref: TT => {
+            GT.current[wT] = TT
+          },
+          className: "GemsBoughtFlyingGem",
+          children: (0, AT.jsx)(VT.e, {})
+        }, wT)))
+      })
     }
+    var gT = NT(4513);
+    const eT = 2600,
+      LT = 1900,
+      ET = 260,
+      iT = 600,
+      cT = 600,
+      KT = 600,
+      jT = new Set(["Escape", "Enter", " "]),
+      PT = 240,
+      qT = 250,
+      zT = 580,
+      sT = 920,
+      aT = 1200,
+      pT = [
+        [-90, 1],
+        [-150, .9],
+        [-30, .9],
+        [-120, 1],
+        [-60, 1],
+        [180, .85],
+        [0, .85],
+        [-165, .95],
+        [-15, .95],
+        [-105, .6],
+        [-75, .6],
+        [-135, .7],
+        [-45, .7],
+        [165, .8],
+        [15, .8],
+        [-90, .5]
+      ],
+      nT = [{
+        shards: 6,
+        reach: .8,
+        stampFrom: 1.4,
+        sting: "exp_levelup",
+        big: !1,
+        walletGems: 5
+      }, {
+        shards: 8,
+        reach: .9,
+        stampFrom: 1.4,
+        sting: "exp_levelup",
+        big: !1,
+        walletGems: 6
+      }, {
+        shards: 10,
+        reach: 1,
+        stampFrom: 1.6,
+        sting: "trumpetFlare",
+        big: !1,
+        walletGems: 7
+      }, {
+        shards: 12,
+        reach: 1,
+        stampFrom: 1.6,
+        sting: "trumpetFlare",
+        big: !1,
+        walletGems: 8
+      }, {
+        shards: 14,
+        reach: 1.15,
+        stampFrom: 1.8,
+        sting: "trumpetFlare",
+        big: !0,
+        walletGems: 9
+      }, {
+        shards: 16,
+        reach: 1.15,
+        stampFrom: 1.8,
+        sting: "trumpetFlare",
+        big: !0,
+        walletGems: 10
+      }];
 
-    function Yx(xx, Ex, Hx) {
-      if (Ex < 0 || Ex > 31 || xx >>> Ex !== 0) throw new RangeError("Value out of range");
-      for (let Kx = Ex - 1; Kx >= 0; Kx--) Hx.push(xx >>> Kx & 1)
-    }
-
-    function Sx(xx, Ex) {
-      return 0 !== (xx >>> Ex & 1)
-    }
-    class dx {
-      constructor(xx, Ex, Hx) {
-        if (this.mode = xx, this.numChars = Ex, this.bitData = Hx, Ex < 0) throw new RangeError("Invalid argument");
-        this.bitData = Hx.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const Gx = [1, 10, 12, 14],
-      ux = [2, 9, 11, 13],
-      ax = [4, 8, 16, 16];
-
-    function Rx(xx, Ex) {
-      return xx[Math.floor((Ex + 7) / 17) + 1]
-    }
-
-    function tx(xx) {
-      const Ex = [];
-      for (const Hx of xx) Yx(Hx, 8, Ex);
-      return new dx(ax, xx.length, Ex)
-    }
-
-    function Ax(xx) {
-      if (!Qx(xx)) throw new RangeError("String contains non-numeric characters");
-      const Ex = [];
-      for (let Hx = 0; Hx < xx.length;) {
-        const Kx = Math.min(xx.length - Hx, 3);
-        Yx(Number.parseInt(xx.substring(Hx, Hx + Kx), 10), 3 * Kx + 1, Ex), Hx += Kx
-      }
-      return new dx(Gx, xx.length, Ex)
-    }
-
-    function bx(xx) {
-      if (!nx(xx)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const Ex = [];
-      let Hx;
-      for (Hx = 0; Hx + 2 <= xx.length; Hx += 2) {
-        let Kx = 45 * Tx.indexOf(xx.charAt(Hx));
-        Kx += Tx.indexOf(xx.charAt(Hx + 1)), Yx(Kx, 11, Ex)
-      }
-      return Hx < xx.length && Yx(Tx.indexOf(xx.charAt(Hx)), 6, Ex), new dx(ux, xx.length, Ex)
-    }
-
-    function Qx(xx) {
-      return fx.test(xx)
-    }
-
-    function nx(xx) {
-      return cx.test(xx)
-    }
-
-    function wx(xx, Ex) {
-      let Hx = 0;
-      for (const Kx of xx) {
-        const xx = Rx(Kx.mode, Ex);
-        if (Kx.numChars >= 1 << xx) return Number.POSITIVE_INFINITY;
-        Hx += 4 + xx + Kx.bitData.length
-      }
-      return Hx
-    }
-
-    function Dx(xx) {
-      xx = encodeURI(xx);
-      const Ex = [];
-      for (let Hx = 0; Hx < xx.length; Hx++) "%" !== xx.charAt(Hx) ? Ex.push(xx.charCodeAt(Hx)) : (Ex.push(Number.parseInt(xx.substring(Hx + 1, Hx + 3), 16)), Hx += 2);
-      return Ex
-    }
-
-    function Fx(xx) {
-      if (xx < px || xx > hx) throw new RangeError("Version number out of range");
-      let Ex = (16 * xx + 128) * xx + 64;
-      if (xx >= 2) {
-        const Hx = Math.floor(xx / 7) + 2;
-        Ex -= (25 * Hx - 10) * Hx - 55, xx >= 7 && (Ex -= 36)
-      }
-      return Ex
-    }
-
-    function Xx(xx, Ex) {
-      return Math.floor(Fx(xx) / 8) - Px[Ex[0]][xx] * Zx[Ex[0]][xx]
-    }
-
-    function qx(xx, Ex) {
-      const Hx = Ex.map((xx => 0));
-      for (const Kx of xx) {
-        const xx = Kx ^ Hx.shift();
-        Hx.push(0), Ex.forEach(((Ex, Kx) => Hx[Kx] ^= gx(Ex, xx)))
-      }
-      return Hx
-    }
-
-    function gx(xx, Ex) {
-      if (xx >>> 8 !== 0 || Ex >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Hx = 0;
-      for (let Kx = 7; Kx >= 0; Kx--) Hx = Hx << 1 ^ 285 * (Hx >>> 7), Hx ^= (Ex >>> Kx & 1) * xx;
-      return Hx
-    }
-
-    function Vx(xx, Ex) {
+    function vT(TT) {
+      var wT;
+      let {
+        bought: NT
+      } = TT;
       const {
-        ecc: Hx = "L",
-        boostEcc: fx = !1,
-        minVersion: cx = 1,
-        maxVersion: Tx = 40,
-        maskPattern: Px = -1,
-        border: Zx = 1
-      } = Ex || {}, Sx = "string" === typeof xx ? "" === (dx = xx) ? [] : Qx(dx) ? [Ax(dx)] : nx(dx) ? [bx(dx)] : [tx(Dx(dx))] : Array.isArray(xx) ? [tx(xx)] : void 0;
-      var dx;
-      if (!Sx) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof xx);
-      const Gx = function(xx, Ex) {
-          let Hx, Kx, ox = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            fx = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            cx = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Tx = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(px <= ox && ox <= fx && fx <= hx) || cx < -1 || cx > 7) throw new RangeError("Invalid value");
-          for (Hx = ox;; Hx++) {
-            const rx = 8 * Xx(Hx, Ex),
-              vx = wx(xx, Hx);
-            if (vx <= rx) {
-              Kx = vx;
-              break
+        t: yT
+      } = (0, xT.G)(), [FT, RT] = (0, dT.useState)("load"), [MT, uT] = (0, dT.useState)(null), [fT, UT] = (0, dT.useState)(!1), [lT] = (0, dT.useState)(YT.c), vT = (0, dT.useRef)(null), JT = (0, dT.useRef)(null), OT = (0, dT.useRef)(FT);
+      OT.current = FT;
+      const CT = null !== (wT = nT[NT.tier]) && void 0 !== wT ? wT : nT[0],
+        ZT = mT.d[NT.tier],
+        IT = NT.bonus > 0 && null !== NT.bonusTrack,
+        [tT, QT] = (0, dT.useState)(lT);
+      (0, WT.g)(tT ? "unseen" : null), (0, dT.useEffect)((() => {
+        const TT = setTimeout((() => {
+          QT(!0)
+        }), qT + 100);
+        return () => {
+          clearTimeout(TT)
+        }
+      }), []);
+      const HT = !lT && void 0 !== NT.heldInWallet,
+        Tw = (0, dT.useRef)(null),
+        [ww, Nw] = (0, dT.useState)(!1);
+
+      function dw() {
+        var TT;
+        let wT = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ("show" !== OT.current) return;
+        const NT = HT ? function() {
+          for (const TT of ST.h.getLandings(ST.e))
+            if (XT(TT)) return TT;
+          return null
+        }() : null;
+        if (HT && null === NT && null === Tw.current && !wT) return UT(!0), void setTimeout((() => {
+          xw.current(!0)
+        }));
+        const dT = null !== NT && void 0 !== NT ? NT : HT ? Tw.current : null,
+          yT = null === (TT = vT.current) || void 0 === TT ? void 0 : TT.getBoundingClientRect();
+        null !== dT && void 0 !== yT ? (Nw(null === NT), uT({
+          landing: dT,
+          fromX: yT.left + yT.width / 2,
+          fromY: yT.top + yT.height / 2
+        }), RT("fly")) : RT("exit")
+      }
+
+      function yw() {
+        const TT = JT.current;
+        "fly" === OT.current ? (0, BT.j)(NT) : "show" === OT.current && null !== TT && performance.now() - TT >= KT && dw()
+      }
+      const rw = (0, dT.useRef)(yw);
+      rw.current = yw;
+      const xw = (0, dT.useRef)(dw);
+      xw.current = dw, (0, dT.useEffect)((() => {
+        const TT = document.activeElement;
+        TT instanceof HTMLElement && !TT.matches("input, textarea, [contenteditable]") && TT.blur();
+        const wT = TT => {
+          (jT.has(TT.key) || "Tab" === TT.key) && (TT.preventDefault(), TT.stopImmediatePropagation(), jT.has(TT.key) && !TT.repeat && rw.current())
+        };
+        return window.addEventListener("keydown", wT, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("keydown", wT, {
+            capture: !0
+          })
+        }
+      }), []);
+      const [Yw, Gw] = (0, dT.useState)(!1);
+      (0, dT.useEffect)((() => {
+        let TT = !0;
+        const wT = () => {
+            TT && Gw(!0)
+          },
+          NT = setTimeout(wT, cT),
+          dT = vT.current;
+        dT && dT.decode().then(wT, wT);
+        for (const yT of gT.d) GT.soundManager.preload(yT);
+        return () => {
+          TT = !1, clearTimeout(NT)
+        }
+      }), []), (0, dT.useEffect)((() => {
+        Yw && tT && RT((TT => "load" === TT ? "show" : TT))
+      }), [Yw, tT]), (0, dT.useEffect)((() => {
+        if ("show" === FT) {
+          JT.current = performance.now();
+          const TT = [setTimeout((() => {
+            kT(CT.sting, .7)
+          }), PT), setTimeout((() => {
+            kT("exp_collect", .4)
+          }), zT), setTimeout((() => {
+            UT(!0)
+          }), aT), setTimeout((() => {
+            IT && kT("harp_pling", .35)
+          }), sT), setTimeout((() => {
+            HT && xw.current()
+          }), LT), setTimeout((() => {
+            RT("exit")
+          }), eT)];
+          return () => {
+            for (const wT of TT) clearTimeout(wT)
+          }
+        }
+        if ("exit" === FT) {
+          const TT = setTimeout((() => {
+            (0, BT.j)(NT)
+          }), lT ? 0 : ET);
+          return () => {
+            clearTimeout(TT)
+          }
+        }
+      }), [FT, CT, IT, NT, lT, HT]);
+      const ow = NT.amount + NT.bonus;
+      return (0, AT.jsx)(oT.e, {
+        className: "GemsBoughtScreen",
+        close: yw,
+        togglePointerLock: !0,
+        forcePointerUnlock: !0,
+        globallyUniqueKey: "gemsBought",
+        closeOnPressBackground: !1,
+        escDoesExit: !1,
+        children: (0, AT.jsxs)("div", {
+          className: rT()("GemsBought", `GemsBought_${FT}`, `GemsBought_tier${NT.tier}`, {
+            GemsBoughtBig: CT.big,
+            GemsBoughtOwnWallet: ww
+          }),
+          style: {
+            "--reachScale": CT.reach,
+            "--stampFrom": CT.stampFrom
+          },
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-label": yT("gemsBought:label", {
+            amount: ow.toLocaleString()
+          }),
+          children: [(0, AT.jsx)("div", {
+            className: "GemsBoughtBackdrop",
+            onAnimationEnd: TT => {
+              TT.target === TT.currentTarget && QT(!0)
             }
-            if (Hx >= fx) throw new RangeError("Data too long")
+          }), (0, AT.jsxs)("div", {
+            className: "GemsBoughtStage",
+            children: [(0, AT.jsx)("div", {
+              className: "GemsBoughtRays"
+            }), (0, AT.jsx)("div", {
+              className: "GemsBoughtGlow"
+            }), (0, AT.jsx)("div", {
+              className: "GemsBoughtRing"
+            }), CT.big && (0, AT.jsx)("div", {
+              className: "GemsBoughtRing GemsBoughtRingSecond"
+            }), (0, AT.jsx)("div", {
+              className: "GemsBoughtShards",
+              children: pT.slice(0, CT.shards).map(((TT, wT) => {
+                let [NT, dT] = TT;
+                return (0, AT.jsx)("div", {
+                  className: "GemsBoughtShard",
+                  style: {
+                    "--angle": `${NT}deg`,
+                    "--reach": dT,
+                    "--delay": wT % 4 * 25 + "ms"
+                  },
+                  children: (0, AT.jsx)(VT.e, {})
+                }, wT)
+              }))
+            }), (0, AT.jsx)("div", {
+              className: "GemsBoughtPileDrop",
+              children: (0, AT.jsx)("img", {
+                ref: vT,
+                className: "GemsBoughtPile",
+                src: ZT,
+                alt: "",
+                draggable: !1
+              })
+            })]
+          }), (0, AT.jsxs)("div", {
+            className: "GemsBoughtText",
+            children: [(0, AT.jsx)("div", {
+              className: "GemsBoughtTitle SmallTextBold",
+              children: yT("gemsBought:title")
+            }), (0, AT.jsxs)("div", {
+              className: "GemsBoughtAmount",
+              children: [(0, AT.jsx)("div", {
+                className: "GemsBoughtAmountFlash"
+              }), (0, AT.jsx)(VT.e, {}), (0, AT.jsx)("span", {
+                children: NT.amount.toLocaleString()
+              })]
+            }), (0, AT.jsx)("div", {
+              className: "GemsBoughtName SmallTextBold",
+              children: yT("gemsBought:superGems")
+            }), IT && (0, AT.jsx)("div", {
+              className: "GemsBoughtBonus",
+              children: (0, AT.jsx)(hT.b, {
+                track: NT.bonusTrack,
+                compact: !0,
+                kicker: yT("seasonPass:title"),
+                name: yT("superGemBonuses:bonus", {
+                  bonus: NT.bonus.toLocaleString()
+                })
+              })
+            })]
+          }), HT && (fT || null !== MT) && (0, AT.jsxs)(AT.Fragment, {
+            children: [(0, AT.jsx)(DT, {
+              ref: Tw,
+              counting: ww
+            }), (0, AT.jsx)(bT, {
+              flight: MT,
+              count: CT.walletGems,
+              total: ow,
+              endAfterMs: ww ? iT : void 0,
+              takeHeld: () => (0, BT.G)(NT),
+              onDone: () => {
+                ww ? RT("exit") : (0, BT.j)(NT)
+              }
+            })]
+          }), (0, AT.jsx)("button", {
+            type: "button",
+            className: "GemsBoughtTap",
+            "data-pad-default-focus": !0,
+            "aria-label": yT("gemsBought:tapToContinue"),
+            onClick: yw
+          })]
+        })
+      })
+    }
+  },
+  37048: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => yT
+    });
+    var dT = NT(3200);
+
+    function yT(TT) {
+      return TT === (0, dT.e)().ZC ? (0, dT.e)().wZ : TT
+    }
+  },
+  37034: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      soundManager: () => bT,
+      soundVolumes: () => XT
+    });
+    var dT = NT(12045),
+      yT = NT(884),
+      rT = NT(7311),
+      xT = NT(12043),
+      YT = NT(37039),
+      GT = NT(37087),
+      oT = NT(37048),
+      VT = NT(443),
+      hT = NT.n(VT),
+      mT = NT(3200),
+      WT = NT(37079),
+      BT = NT(32),
+      FT = NT(26),
+      RT = NT(37052),
+      ST = NT(37054),
+      AT = NT(37056),
+      DT = NT(37058),
+      MT = NT(37073),
+      uT = NT(37075),
+      fT = NT(37077);
+    const kT = new Set(["note"]),
+      XT = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const UT = {
+      stop: () => UT,
+      fade: () => UT,
+      rate: () => UT,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => UT,
+      setPannerAttr: () => UT,
+      setPosition: () => UT,
+      setMuffle: () => UT
+    };
+    class lT {
+      constructor(TT, wT) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new GT.h, this._volumeMultiplier.setMultiplierType("globalVolume", wT), this._howl = (0, YT.countDecodesAs)(new rT.Howl({
+          src: [...(0, dT.q)(TT).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
+        }))
+      }
+      play() {
+        let TT = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const wT = this._howl.play(xT.b);
+        TT && this._howl.loop(!0, wT);
+        let NT = 1;
+        (0, xT.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), wT);
+        const dT = {
+          stop: () => {
+            var TT;
+            return null === (TT = this.liveHowl()) || void 0 === TT || TT.stop(wT), dT
+          },
+          fade: (TT, NT, yT) => {
+            var rT;
+            return null === (rT = this.liveHowl()) || void 0 === rT || rT.fade(TT, NT, yT, wT), dT
+          },
+          rate: TT => {
+            var NT;
+            return null === (NT = this.liveHowl()) || void 0 === NT || NT.rate(TT, wT), dT
+          },
+          stopsAtOnce: () => this._howl.playing(wT) && !this._howl._playLock,
+          isAlive: () => {
+            const TT = this._howl._soundById(wT);
+            return !this._loadFailed && !!TT && !TT._ended
+          },
+          getDurationMs: () => this._howl._soundById(wT) ? 1e3 * this._howl.duration(wT) / this._howl.rate(wT) : 0,
+          getVolume: () => NT * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => NT,
+          setRelativeVolume: TT => {
+            if (TT > 1) throw new Error("Volume should be <= 1");
+            NT = FT.b.get("soundOnFromAd") ? TT : 0;
+            const yT = this.liveHowl();
+            return yT && (0, xT.f)(yT, Math.min(1, NT * this._volumeMultiplier.getTotalMultipliedVal()), wT), dT
+          },
+          setPannerAttr: TT => {
+            let {
+              coneInnerAngle: NT,
+              coneOuterAngle: yT = 360,
+              coneOuterGain: rT,
+              distanceModel: xT,
+              maxDistance: YT,
+              panningModel: GT,
+              refDistance: oT,
+              rolloffFactor: VT
+            } = TT;
+            return this._setPannerAttr({
+              id: wT,
+              coneInnerAngle: NT,
+              coneOuterAngle: yT,
+              coneOuterGain: rT,
+              distanceModel: xT,
+              maxDistance: YT,
+              panningModel: GT,
+              refDistance: oT,
+              rolloffFactor: VT
+            }), dT
+          },
+          setPosition: TT => {
+            var NT;
+            return null === (NT = this.liveHowl()) || void 0 === NT || NT.pos(TT[2], TT[1], TT[0], wT), dT
+          },
+          setMuffle: TT => {
+            const NT = this.liveHowl();
+            return NT && (0, fT.d)(NT, wT, TT), dT
           }
-          for (const px of [rx, vx, Bx]) Tx && Kx <= 8 * Xx(Hx, px) && (Ex = px);
-          const Px = [];
-          for (const rx of xx) {
-            Yx(rx.mode[0], 4, Px), Yx(rx.numChars, Rx(rx.mode, Hx), Px);
-            for (const xx of rx.getData()) Px.push(xx)
+        };
+        return dT
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, xT.h)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(TT) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", TT), this._howl.volume(TT)
+      }
+      _setPannerAttr(TT) {
+        let {
+          id: wT,
+          coneInnerAngle: NT = 360,
+          coneOuterAngle: dT = 360,
+          coneOuterGain: yT = 0,
+          distanceModel: rT = "inverse",
+          maxDistance: xT = 1e3,
+          panningModel: YT = "HRTF",
+          refDistance: GT = WT.d,
+          rolloffFactor: oT = 1
+        } = TT;
+        const VT = this.liveHowl();
+        if (null === VT) return;
+        VT.pannerAttr({
+          coneOuterAngle: dT
+        }, wT);
+        const hT = {
+          coneInnerAngle: NT,
+          coneOuterAngle: dT,
+          coneOuterGain: yT,
+          distanceModel: rT,
+          maxDistance: xT,
+          panningModel: YT,
+          refDistance: GT,
+          rolloffFactor: oT
+        };
+        VT.pannerAttr(hT, wT)
+      }
+    }
+    const bT = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new RT.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, BT.h.subscribe("appManagerUpdated|soundVolume", (TT => {
+          const wT = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const NT of wT) NT.setGlobalVolume(TT)
+        }))
+      }
+      play(TT, wT) {
+        var NT;
+        let rT, xT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (NT = (0, mT.e)()) || void 0 === NT ? void 0 : NT.wZ,
+          YT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : WT.c,
+          GT = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : WT.d,
+          VT = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var BT;
+        (0, mT.e)() ? rT = !!Array.isArray(xT) || (0, oT.b)(xT) !== (null === (BT = (0, mT.e)()) || void 0 === BT ? void 0 : BT.wZ): rT = !1;
+        const FT = (0, dT.k)(TT),
+          ST = this.loadSound(rT ? this.spatialSounds : this.stereoSounds, TT);
+        if (!rT) {
+          const TT = ST.play(VT);
+          return TT.setRelativeVolume(wT), TT
+        }
+        const AT = (0, mT.e)(),
+          DT = Array.isArray(xT) ? xT : AT.lK.XM(xT),
+          MT = AT.lK.XM(AT.wZ);
+        if (!DT || hT().sqrDist(DT, MT) > YT * YT) return UT;
+        let fT;
+        if (!VT) {
+          if (!this.spatialVoices.admit({
+              group: kT.has(FT) ? null : (0, RT.m)(TT),
+              loudness: (0, RT.i)(wT, hT().gx(DT, MT), GT),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var TT, wT;
+                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.getDurationMs()) && void 0 !== TT ? TT : 0
+              },
+              isAlive: () => {
+                var TT, wT;
+                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.isAlive()) && void 0 !== TT && TT
+              },
+              canStop: () => {
+                var TT, wT;
+                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.stopsAtOnce()) && void 0 !== TT && TT
+              },
+              stop: () => {
+                var TT;
+                null === (TT = fT) || void 0 === TT || TT.stop()
+              }
+            })) return UT
+        }
+        return fT = ST.play(VT), fT.setRelativeVolume(wT), fT.setPannerAttr({
+          refDistance: GT
+        }), fT.setPosition([DT[0], DT[1] + yT.e.FW * yT.e.playerEyeToHeightRatio, DT[2]]), !VT && (0, uT.i)() && (0, uT.f)(FT, TT, DT[0] - MT[0], DT[2] - MT[2]), fT
+      }
+      preload(TT) {
+        const wT = (0, dT.n)(TT) ? [TT] : (0, dT.r)(TT);
+        if (0 === wT.length) throw new Error(`Invalid sound name ${TT} (no sound has it or starts with it)`);
+        for (const NT of wT) this.loadSound(this.stereoSounds, NT)
+      }
+      preloadAtIdle(TT) {
+        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DT.c;
+        const NT = TT.filter((TT => !this.idlePreloads.has(TT)));
+        for (const yT of NT) this.idlePreloads.add(yT);
+        const dT = this.idlePreloadGeneration;
+        (0, AT.b)(NT, {
+          ...wT,
+          Vd: () => dT !== this.idlePreloadGeneration,
+          fetchFile: TT => {
+            this.idlePreloads.delete(TT);
+            try {
+              return this.preload(TT), Promise.resolve()
+            } catch (wT) {
+              return Promise.reject(wT)
+            }
           }
-          const Zx = 8 * Xx(Hx, Ex);
-          Yx(0, Math.min(4, Zx - Px.length), Px), Yx(0, (8 - Px.length % 8) % 8, Px);
-          for (let rx = 236; Px.length < Zx; rx ^= 253) Yx(rx, 8, Px);
-          const Sx = Array.from({
-            length: Math.ceil(Px.length / 8)
-          }, (() => 0));
-          return Px.forEach(((xx, Ex) => Sx[Ex >>> 3] |= xx << 7 - (7 & Ex))), new jx(Hx, Ex, Sx, cx)
-        }(Sx, ox[Hx], cx, Tx, Px, fx),
-        ux = function(xx) {
-          let Ex = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!Ex) return xx;
-          const {
-            size: Hx
-          } = xx, rx = Hx + 2 * Ex;
-          xx.size = rx, xx.data.forEach((xx => {
-            for (let Hx = 0; Hx < Ex; Hx++) xx.unshift(!1), xx.push(!1)
-          }));
-          for (let Kx = 0; Kx < Ex; Kx++) xx.data.unshift(Array.from({
-            length: rx
-          }, (xx => !1))), xx.data.push(Array.from({
-            length: rx
-          }, (xx => !1)));
-          const vx = Kx.Border;
-          xx.types.forEach((xx => {
-            for (let Hx = 0; Hx < Ex; Hx++) xx.unshift(vx), xx.push(vx)
-          }));
-          for (let Kx = 0; Kx < Ex; Kx++) xx.types.unshift(Array.from({
-            length: rx
-          }, (xx => vx))), xx.types.push(Array.from({
-            length: rx
-          }, (xx => vx)));
-          return xx
-        }({
-          version: Gx.version,
-          maskPattern: Gx.mask,
-          size: Gx.size,
-          data: Gx.modules,
-          types: Gx.types
-        }, Zx);
-      return Ex?.invert && (ux.data = ux.data.map((xx => xx.map((xx => !xx))))), Ex?.onEncoded?.(ux), ux
+        })
+      }
+      loadSound(TT, wT) {
+        const NT = TT[wT];
+        if (NT) return NT;
+        const yT = this.makeSound(TT, wT);
+        for (const xT of null !== (rT = (0, dT.o)(wT)) && void 0 !== rT ? rT : []) {
+          var rT;
+          TT[xT] || this.makeSound(TT, xT)
+        }
+        return yT
+      }
+      makeSound(TT, wT) {
+        (0, DT.f)(wT);
+        const NT = new lT(wT, FT.b.get("soundVolume"));
+        return TT[wT] = NT, NT
+      }
+      freeSoundsAfterGame() {
+        (0, MT.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const TT of [this.stereoSounds, this.spatialSounds])
+          for (const [wT, NT] of Object.entries(TT)) !ST.b.has((0, dT.k)(wT)) && NT.loaded() && (NT.unloadOnceIdle(), delete TT[wT])
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

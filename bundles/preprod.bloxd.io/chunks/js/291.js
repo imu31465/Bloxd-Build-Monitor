@@ -1,281 +1,360 @@
 export const id = 291;
 export const ids = [291];
 export const modules = {
-  40387: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      PartyStripFigures: () => ux
+  42392: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      openMobLineupPreview: () => vT,
+      openMobPreview: () => nT,
+      openPetPreview: () => JT
     });
-    var Kx = Hx(76),
-      rx = Hx(6599),
-      vx = Hx(37555),
-      Bx = Hx(40395),
-      ox = Hx(40418),
-      fx = Hx(6587),
-      cx = Hx(39773),
-      Tx = Hx(39781),
-      px = Hx(6597);
+    var dT = NT(41129),
+      yT = NT(41395),
+      rT = NT(42400),
+      xT = NT(41695),
+      YT = NT(41699),
+      GT = NT(41576),
+      oT = NT(42414),
+      VT = NT(43252),
+      hT = NT(43257),
+      mT = NT(40173),
+      WT = NT(42423),
+      BT = NT(42440),
+      FT = NT(42459),
+      RT = NT(42464),
+      ST = NT(42599),
+      AT = NT(42476),
+      DT = NT(3200),
+      MT = NT(43265),
+      uT = NT(3126);
+    const fT = new Map;
 
-    function hx(xx) {
-      return (0, cx.d)(xx)
-    }
-    class Px {
-      constructor(xx, Ex, Hx) {
-        this.container = xx, this.onDone = Hx, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.zp = () => {
-          this.frame++;
-          let xx = !1,
-            Ex = 0;
-          if (this.keys.forEach(((Hx, Kx) => {
-              var rx;
-              if (void 0 !== px.e.current().still(Hx)) return;
-              Ex++;
-              const vx = function(xx, Ex, Hx) {
-                const Kx = xx.getBoundingClientRect(),
-                  rx = Kx.left + Ex * Kx.width / Hx,
-                  vx = Kx.left + (Ex + 1) * Kx.width / Hx,
-                  Bx = (rx + vx) / 2;
-                let ox = null;
-                for (const jx of xx.querySelectorAll("canvas")) {
-                  const xx = jx.getBoundingClientRect();
-                  "hidden" === jx.style.visibility || 0 === xx.width || Bx < xx.left || Bx >= xx.right || (null === ox || Math.abs(xx.left + xx.width / 2 - Bx) < Math.abs(ox.rect.left + ox.rect.width / 2 - Bx)) && (ox = {
-                    canvas: jx,
-                    rect: xx
-                  })
-                }
-                if (null === ox) return null;
-                const {
-                  canvas: fx,
-                  rect: cx
-                } = ox, Tx = fx.width / cx.width, px = Math.max(cx.top, Kx.top), hx = Math.min(cx.bottom, Kx.bottom), Px = Math.round((Math.max(cx.left, rx) - cx.left) * Tx), Zx = Math.round((px - cx.top) * Tx);
-                return {
-                  canvas: fx,
-                  x: Px,
-                  y: Zx,
-                  width: Math.round((Math.min(cx.right, vx) - cx.left) * Tx) - Px,
-                  height: Math.round((hx - cx.top) * Tx) - Zx
-                }
-              }(this.container, Kx, this.keys.length);
-              if (null === vx) return void this.shownSince.delete(Kx);
-              const Bx = null !== (rx = this.shownSince.get(Kx)) && void 0 !== rx ? rx : this.frame;
-              if (this.shownSince.set(Kx, Bx), xx || this.frame - Bx < 20) return;
-              xx = !0;
-              const ox = (0, Tx.e)(vx);
-              null !== ox ? (px.e.keep(Hx, ox), Ex--) : this.shownSince.set(Kx, this.frame)
-            })), 0 === Ex) return this.stop(), void this.onDone();
-          this.cancelFrame = hx(this.zp)
-        }, this.keys = (0, px.c)(Ex), this.endAfter(6e4), this.cancelFrame = hx(this.zp)
-      }
-      drawn() {
-        this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
-      }
-      stop() {
-        this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
-      }
-      endAfter(xx) {
-        this.timeoutIds.push(setTimeout((() => {
-          this.stop(), this.onDone()
-        }), xx))
-      }
-    }
-    var Zx = Hx(4293),
-      jx = Hx(3066),
-      Yx = Hx(468),
-      Sx = Hx(4596);
-
-    function dx(xx, Ex) {
-      const [Hx, rx] = (0, Kx.useState)(new Map), vx = (0, Kx.useRef)(xx);
-      vx.current = xx;
-      const Bx = JSON.stringify(xx.map((xx => xx.name)));
-      return (0, Kx.useEffect)((() => {
-        const xx = vx.current.map((xx => xx.name)).filter((xx => "" !== xx));
-        if (!Ex || 0 === xx.length) return;
-        const Hx = new Set,
-          Kx = (xx, Ex) => {
-            const Kx = setTimeout((() => {
-              Hx.delete(Kx), Ex()
-            }), xx);
-            Hx.add(Kx)
-          },
-          Bx = xx => {
-            Kx(2e4 + 2e4 * Math.random(), (() => {
-              const Ex = vx.current.find((Ex => Ex.name === xx));
-              if (void 0 === Ex) return;
-              if (document.hidden) return void Bx(xx);
-              const Hx = (0, Yx.lc)(function(xx) {
-                const Ex = (0, Zx.i)(xx.cosmetics.emote);
-                return Ex.length > 0 ? Ex : jx.g
-              }(Ex));
-              rx((Ex => new Map(Ex).set(xx, Hx))), Kx((0, Sx.c)(Hx) + 250, (() => {
-                rx((Ex => {
-                  const Hx = new Map(Ex);
-                  return Hx.delete(xx), Hx
-                })), Bx(xx)
-              }))
-            }))
-          };
-        for (const Ex of xx) Bx(Ex);
-        return () => {
-          for (const xx of Hx) clearTimeout(xx);
-          rx(new Map)
-        }
-      }), [Ex, Bx]), (0, Kx.useMemo)((() => {
-        if (0 !== Hx.size) return xx.map((xx => {
-          var Ex;
-          return null !== (Ex = Hx.get(xx.name)) && void 0 !== Ex ? Ex : null
+    function kT(TT, wT) {
+      const NT = function(TT) {
+        return TT.flatMap((TT => {
+          var wT;
+          let [NT, dT] = TT;
+          const yT = void 0 === dT || null === (wT = (0, uT.h)(NT, dT)) || void 0 === wT ? void 0 : wT.attachments;
+          return null !== yT && void 0 !== yT ? yT : []
         }))
-      }), [xx, Hx])
+      }(wT).map((wT => function(TT, wT) {
+        const {
+          modelGlb: NT,
+          texture: dT
+        } = wT, yT = (0, ST.d)(wT), rT = `${(0,AT.h)(NT,dT)}|${yT.keepTransforms}`;
+        let xT = fT.get(rT);
+        return xT || (xT = (0, MT.e)(TT, NT, dT, yT).then(MT.g, (TT => {
+          throw fT.delete(rT), TT
+        })), fT.set(rT, xT)), xT
+      }(TT, wT).then((TT => ({
+        attachment: wT,
+        nodes: TT
+      })), (TT => (console.error(`Mob preview: could not load ${wT.modelGlb}`, TT), null)))));
+      return Promise.all(NT).then((TT => TT.filter((TT => null !== TT))))
     }
-    var Gx = Hx(1482);
-    const ux = (0, Kx.memo)((function(xx) {
+    var XT = NT(6681),
+      UT = NT(42903),
+      lT = NT(42841),
+      bT = NT(42907),
+      gT = NT(42833);
+    NT(43267), NT(41753), NT(43270);
+    const eT = Math.PI - Math.PI / 16,
+      LT = 6,
+      ET = Math.PI / 4;
+    let iT = null;
+    const cT = {},
+      KT = new Map;
+
+    function jT() {
+      if (null !== iT) return iT;
+      const TT = document.createElement("canvas");
+      TT.classList.add("MobPreviewCanvas");
+      const wT = new dT.d(TT, !0, {
+        preserveDrawingBuffer: !0
+      });
+      wT.J9 = (0, DT.e)().Hh.engine.J9;
+      const NT = new yT.b(wT);
+      NT.clearColor = new xT.h(0, 0, 0, 0), NT.ambientColor = new xT.e(1, 1, 1);
+      const oT = new rT.d("xW", Math.PI / 2, Math.PI / 2, 1, YT.m.Zero(), NT),
+        VT = new GT.c("light", new YT.m(-.1, 1, -.3), NT);
+      return VT.diffuse = new xT.e(1, 1, 1), VT.specular = new xT.e(1, 1, 1), VT.groundColor = new xT.e(.5, .5, .5), NT.onBeforeCameraRenderObservable.add((() => {
+        const TT = (0, DT.e)();
+        TT.Tm && TT.Hh.K9.flushWithoutCulling()
+      })), iT = {
+        engine: wT,
+        AN: NT,
+        canvas: TT,
+        camera: oT
+      }, iT
+    }
+
+    function PT(TT) {
+      return cT[TT] ??= (0, RT.q)(TT, jT().AN, !0).catch((wT => {
+        throw delete cT[TT], wT
+      })), cT[TT]
+    }
+
+    function qT(TT) {
+      let wT = KT.get(TT);
+      return wT || (wT = bT.s[TT].loadModel(jT().AN, !1).then((TT => (TT.PU(!1), TT)), (wT => {
+        throw KT.delete(TT), wT
+      })), KT.set(TT, wT)), wT
+    }
+
+    function zT(TT) {
+      var wT, NT, dT;
       let {
-        people: Ex,
-        onShown: Hx,
-        onStills: cx
-      } = xx;
-      const Tx = (0, Kx.useRef)(null),
-        px = (0, Kx.useRef)(Hx);
-      px.current = Hx;
-      const hx = (0, Kx.useRef)(!1),
-        Zx = (0, Kx.useRef)(null),
-        jx = Ex.map((xx => Object.entries((0, rx.l)(xx.cosmetics)))),
-        Yx = JSON.stringify(jx),
-        Sx = (0, Kx.useMemo)((() => {
-          const xx = jx.map(((xx, Ex) => ({
-            cosmetics: xx,
-            size: 0 === Ex ? fx.f : fx.h,
-            dD: null,
-            animation: Bx.g,
-            lift: fx.c
-          })));
-          return {
-            figures: xx,
-            shown: xx.map((() => !0)),
-            onDrawn: () => {
-              var xx, Ex;
-              hx.current = !0, null === (xx = Zx.current) || void 0 === xx || xx.drawn(), null === (Ex = px.current) || void 0 === Ex || Ex.call(px, !0)
+        mobType: yT,
+        variation: rT,
+        animation: xT
+      } = TT, GT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, ST = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, uT = arguments.length > 3 ? arguments[3] : void 0;
+      const fT = null !== (wT = null === GT || void 0 === GT ? void 0 : GT.size) && void 0 !== wT ? wT : 1,
+        LT = null !== (NT = null === GT || void 0 === GT ? void 0 : GT.cosmetics) && void 0 !== NT ? NT : [],
+        ET = null !== (dT = null === GT || void 0 === GT ? void 0 : GT.uE) && void 0 !== dT ? dT : null;
+      let iT = !1,
+        cT = null,
+        KT = null;
+      const {
+        engine: zT,
+        AN: sT
+      } = jT(), aT = sT.onBeforeRenderObservable.add((() => {
+        var TT;
+        null === (TT = KT) || void 0 === TT || TT.render(zT.getDeltaTime())
+      })), pT = null === ET ? null : qT(ET).catch((TT => (console.error(`Mob preview: could not load ${ET}`, TT), null)));
+      return Promise.all([PT(yT), pT, kT(jT().AN, LT)]).then((TT => {
+        var wT, NT, dT, kT;
+        let [PT, qT, zT] = TT;
+        if (iT) return;
+        const sT = (0, DT.e)().Hh.K9,
+          {
+            hitBoxDimensions: aT
+          } = (0, VT.e)(yT),
+          pT = XT.c / Math.max(aT.height, aT.width);
+        if (cT = (0, RT.h)(yT, pT * fT, !0, !0), sT.setPosition(cT, ST, -aT.height * pT / 2 + (null !== (wT = null === GT || void 0 === GT ? void 0 : GT.lift) && void 0 !== wT ? wT : 0) * XT.e, 0), sT.setRotationEulerY(cT, eT), PT.meshApi instanceof lT.c && LT.length > 0) {
+          for (const [TT, wT] of LT) PT.meshApi.updatePlayerCosmetic(null, cT, TT, wT, !0);
+          ! function(TT, wT) {
+            const NT = (0, DT.e)().Hh.K9;
+            for (const {
+                attachment: rT,
+                nodes: xT
+              }
+              of TT) {
+              const TT = xT.get(rT.modelNode);
+              if (!TT) {
+                console.error(`Mob preview: attachment node ${rT.modelNode} not found in ${rT.modelGlb}`);
+                continue
+              }
+              let YT = null;
+              try {
+                YT = (0, AT.e)(TT, `${TT.name}Worn`), (0, MT.n)(YT, rT, NT, wT)
+              } catch (yT) {
+                var dT;
+                console.error(`Mob preview: could not wear ${rT.modelNode} of ${rT.modelGlb}`, yT), null === (dT = YT) || void 0 === dT || dT.dispose()
+              }
             }
-          }
-        }), [Yx]),
-        ux = void 0 !== cx,
-        ax = dx(Ex, !ux),
-        Rx = (0, Kx.useMemo)((() => void 0 === ax ? Sx : {
-          ...Sx,
-          emotes: ax
-        }), [Sx, ax]);
-      return (0, ox.c)(Tx, vx.g, Rx), (0, Kx.useEffect)((() => {
-        var xx;
-        hx.current = !1, null === (xx = px.current) || void 0 === xx || xx.call(px, !1)
-      }), [Sx]), (0, Kx.useEffect)((() => {
-        if (!ux) return;
-        const xx = new Px(Tx.current, Ex, cx);
-        return hx.current && xx.drawn(), Zx.current = xx, () => {
-          xx.stop(), Zx.current = null
-        }
-      }), [ux, Yx]), (0, Gx.jsx)("div", {
-        className: "PartyStripFigures",
-        ref: Tx
-      })
-    }))
-  },
-  40418: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => vx
-    });
-    var Kx = Hx(76),
-      rx = Hx(5231);
-
-    function vx(xx, Ex, Hx) {
-      const vx = (0, Kx.useRef)(null),
-        {
-          width: Bx,
-          height: ox
-        } = (0, rx.d)(xx);
-      (0, Kx.useEffect)((() => {
-        const Hx = Ex(xx.current);
-        return vx.current = Hx, () => {
-          Hx.close(), vx.current = null
-        }
-      }), [xx, Ex]), (0, Kx.useEffect)((() => {
-        Bx <= 0 || ox <= 0 || vx.current.resize(Bx, ox)
-      }), [Bx, ox]), (0, Kx.useEffect)((() => {
-        vx.current.show(Hx)
-      }), [Hx])
-    }
-  },
-  40395: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => hx,
-      c: () => px,
-      g: () => fx
-    });
-    var Kx = Hx(40402),
-      rx = Hx(40397);
-
-    function vx(xx, Ex) {
-      let [Hx, Kx, rx] = xx;
-      return [0, .5, 1].map((xx => ({
-        timeFraction: xx,
-        rotation: {
-          kr: "catmull-rom-spline",
-          point: [Hx, Kx, rx + (.5 === xx ? Ex : 0)]
-        }
-      })))
-    }
-
-    function Bx(xx, Ex, Hx) {
-      return {
-        Vr: 3200,
-        loop: !0,
-        lr: {
-          Root: {
-            timeline: [0, .5, 1].map((xx => ({
-              timeFraction: xx,
-              position: {
-                kr: "catmull-rom-spline",
-                point: [0, .5 === xx ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((xx => ({
-              timeFraction: xx,
-              rotation: {
-                kr: "catmull-rom-spline",
-                point: [0, .25 === xx ? .12 : .75 === xx ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: vx(xx, Hx)
-          },
-          ArmRightMesh: {
-            timeline: vx(Ex, -Hx)
-          }
-        }
+          }(zT, cT)
+        } else PT.meshApi.updateVariation(cT, yT, null !== rT && void 0 !== rT ? rT : "default");
+        null !== ET && null !== qT && function(TT, wT, NT, dT) {
+          var yT;
+          const rT = bT.s[TT],
+            xT = (0, BT.j)();
+          (0, BT.h)(rT, null === (yT = (0, UT.b)(NT).meshMetadata.heldItemPositionParams) || void 0 === yT ? void 0 : yT.itemOffset, xT);
+          const GT = gT.c * xT.Ih.y,
+            VT = xT.usesQuaternion ? xT.quaternion : YT.h.FromEulerVector(xT.rotation),
+            hT = new oT.e(`${wT.name}Hand`, jT().AN);
+          hT.position.I9((0, FT.b)(xT.position, VT, GT, rT.heldModelOffsetY())), hT.rotationQuaternion = VT, hT.Ih.set(xT.Ih.x, GT, xT.Ih.z), wT.clone(`${wT.name}Held`, hT).PU(!0);
+          const mT = (0, DT.e)().Hh.K9;
+          mT.attachTransformNode(hT, dT, mT.getNamedNode(dT, "ArmRightMesh"))
+        }(ET, qT, yT, cT), sT.set(cT, "aOpacity", 1);
+        const nT = null !== (NT = (0, UT.b)(yT).meshMetadata.lifeformTypeForModelOverride) && void 0 !== NT ? NT : yT;
+        KT = new WT.b, KT.thinInstMgr = sT, KT.G9 = cT, KT.B3 = sT.YH(cT, 0), KT.modelLifeformType = nT, KT.nodeNameAliases = null !== (dT = null === (kT = (0, hT.d)(nT)) || void 0 === kT ? void 0 : kT.nodeNameAliases) && void 0 !== dT ? dT : null, KT.startAnimation(xT, mT.i.Movement), null === uT || void 0 === uT || uT()
+      })).catch((TT => {
+        console.error(`Mob preview: could not load ${yT}`, TT)
+      })), () => {
+        iT = !0, sT.onBeforeRenderObservable.remove(aT), null !== cT && (0, DT.e)().Hh.K9.delete(cT)
       }
     }
-    const ox = Bx([0, 0, 0], [0, 0, 0], .07),
-      fx = (0, rx.d)((0, Kx.f)(ox), "mobIdle"),
-      cx = Bx([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Tx = Bx([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      px = (0, rx.d)((0, Kx.f)(cx), "gunReady"),
-      hx = (0, rx.d)((0, Kx.f)(Tx), "gunAimed")
+
+    function sT(TT) {
+      let {
+        mobType: wT,
+        variation: NT,
+        metaInfo: dT,
+        tamed: yT
+      } = TT, rT = !1, xT = null, YT = 0;
+      const GT = (0, DT.e)(),
+        oT = GT.Hh.K9,
+        VT = TT => {
+          YT += ET * (TT / 1e3) % (2 * Math.PI), oT.setRotationEulerY(xT, YT)
+        };
+      return PT(wT).then((TT => {
+        if (rT) return;
+        xT = (0, RT.h)(wT, LT, !0, !0), oT.setPosition(xT, 0, -LT, 0), TT.meshApi.updateVariation(xT, wT, NT);
+        const YT = {
+          wool: "Sheared" !== dT,
+          saddle: "Saddled" === dT,
+          antlers: "Antlers" === dT,
+          collar: yT
+        };
+        for (const [wT, NT] of Object.entries(YT)) oT.hasGroup(xT, wT) && TT.meshApi.setMeshGroupVisibility(xT, wT, NT);
+        oT.set(xT, "aOpacity", 1), GT.on("renderTickBegin", VT)
+      })).catch((TT => {
+        console.error(`Pet preview: could not load ${wT}`, TT)
+      })), () => {
+        rT = !0, GT.off("renderTickBegin", VT), null !== xT && oT.delete(xT)
+      }
+    }
+    class aT {
+      constructor(TT, wT) {
+        let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = wT, this.remove = null;
+        const {
+          engine: dT,
+          AN: yT,
+          canvas: rT,
+          camera: xT
+        } = jT();
+        TT.appendChild(rT), xT.fov = NT, xT.radius = XT.e / (2 * Math.tan(NT / 2)), dT.resize(), dT.runRenderLoop((() => {
+          yT.render()
+        }))
+      }
+      show(TT) {
+        var wT;
+        null === (wT = this.remove) || void 0 === wT || wT.call(this), this.remove = this.place(TT)
+      }
+      resize(TT, wT) {
+        const {
+          engine: NT,
+          canvas: dT
+        } = jT();
+        dT.width = TT, dT.height = wT, NT.resize()
+      }
+      close() {
+        var TT;
+        jT().engine.stopRenderLoop(), null === (TT = this.remove) || void 0 === TT || TT.call(this), this.remove = null
+      }
+    }
+    class pT {
+      constructor(TT) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new aT(TT, (() => () => {}), .3)
+      }
+      show(TT) {
+        TT.figures !== this.view.figures && this.preload(TT.figures), this.view = TT, this.place()
+      }
+      resize(TT, wT) {
+        this.preview.resize(TT, wT), this.aspect = TT / wT, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const TT of this.placed) null === TT || void 0 === TT || TT.remove();
+        this.placed = [], this.drawnView = null
+      }
+      preload(TT) {
+        const wT = () => {};
+        PT("NPC").catch(wT);
+        for (const {
+            uE: NT,
+            cosmetics: dT
+          }
+          of TT) null !== NT && qT(NT).catch(wT), kT(jT().AN, dT).catch(wT)
+      }
+      place() {
+        const {
+          figures: TT,
+          shown: wT
+        } = this.view, NT = TT.map(((NT, dT) => {
+          var yT;
+          const rT = null !== (yT = this.placed[dT]) && void 0 !== yT ? yT : null;
+          if (!wT[dT]) return null === rT || void 0 === rT || rT.remove(), null;
+          const xT = (YT = (dT + .5) / TT.length, GT = this.aspect, (.5 - YT) * XT.e * GT);
+          var YT, GT;
+          if (null !== rT && rT.figure === NT && rT.x === xT) return rT;
+          null === rT || void 0 === rT || rT.remove();
+          const oT = {
+            figure: NT,
+            x: xT,
+            placed: !1,
+            remove: () => {}
+          };
+          return oT.remove = function(TT, wT, NT) {
+            return zT({
+              mobType: "NPC",
+              variation: null,
+              animation: TT.animation
+            }, TT, wT, NT)
+          }(NT, xT, (() => {
+            oT.placed = !0, this.checkDrawn()
+          })), oT
+        }));
+        for (const dT of this.placed.slice(TT.length)) null === dT || void 0 === dT || dT.remove();
+        this.placed = NT, this.checkDrawn()
+      }
+      checkDrawn() {
+        const {
+          view: TT
+        } = this;
+        this.placed.every(((wT, NT) => !TT.shown[NT] || !0 === (null === wT || void 0 === wT ? void 0 : wT.placed))) && this.drawnView !== TT && (this.drawnView = TT, jT().AN.onAfterRenderObservable.addOnce((() => {
+          var wT;
+          this.view === TT && this.drawnView === TT && (null === (wT = TT.onDrawn) || void 0 === wT || wT.call(TT))
+        })))
+      }
+    }
+
+    function nT(TT) {
+      return new aT(TT, zT)
+    }
+
+    function vT(TT) {
+      return new pT(TT)
+    }
+
+    function JT(TT) {
+      return new aT(TT, sT)
+    }
   },
-  40397: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => rx,
-      f: () => vx
+  39735: (TT, wT, NT) => {
+    function dT(TT) {
+      let wT = rT[TT];
+      const NT = TT.split(" ");
+      if (NT.splice(NT.length - 2, 2), NT.length > 0) {
+        const TT = NT.join(" "),
+          dT = yT[TT];
+        dT && (wT = dT)
+      }
+      return wT
+    }
+    NT.d(wT, {
+      d: () => rT,
+      f: () => dT
     });
-    const Kx = new WeakMap;
-
-    function rx(xx, Ex) {
-      return Kx.set(xx, Ex), xx
-    }
-
-    function vx(xx) {
-      var Ex;
-      return null !== (Ex = Kx.get(xx)) && void 0 !== Ex ? Ex : null
-    }
+    const yT = {
+        Black: [29, 29, 33],
+        Red: [176, 46, 38],
+        Green: [94, 124, 22],
+        Brown: [131, 84, 50],
+        Blue: [60, 68, 170],
+        Purple: [137, 50, 184],
+        Cyan: [22, 156, 156],
+        "Light Gray": [157, 157, 151],
+        Gray: [71, 79, 82],
+        Pink: [243, 139, 170],
+        Lime: [128, 199, 31],
+        Yellow: [254, 216, 61],
+        "Light Blue": [58, 179, 218],
+        Magenta: [199, 78, 189],
+        Orange: [249, 128, 29],
+        White: [249, 255, 254]
+      },
+      rT = {
+        "Wood Helmet": [163, 120, 69],
+        "Wood Chestplate": [163, 120, 69],
+        "Wood Leggings": [163, 120, 69],
+        "Wood Boots": [163, 120, 69],
+        "Wood Gauntlets": [163, 120, 69]
+      }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

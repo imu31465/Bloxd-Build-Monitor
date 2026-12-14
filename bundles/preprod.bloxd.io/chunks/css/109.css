@@ -71,8 +71,10 @@
   --docs-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", "Local Roboto", "Helvetica Neue", Arial, sans-serif;
   --docs-mono: "SF Mono", "JetBrains Mono", Menlo, Monaco, Consolas, "Courier New", monospace;
   --docs-radius: 0;
+  --docs-inset-top: var(--browserNotchTop);
   -webkit-font-smoothing: antialiased;
   background: var(--docs-bg);
+  box-sizing: border-box;
   color: var(--docs-text);
   font-family: var(--docs-font);
   font-size: calc(var(--docs-unit)*1);
@@ -82,14 +84,17 @@
   line-height: 1.6;
   overflow-x: hidden;
   overflow-y: auto;
+  padding: 0 var(--browserNotchRight) 0 var(--browserNotchLeft);
   position: relative;
-  scroll-padding-top: calc(var(--docs-unit)*3.75 + var(--docs-unit)*1);
+  scroll-padding-top: calc(var(--docs-unit)*3.75 + var(--docs-unit)*1 + var(--docs-inset-top));
   user-select: text;
   -webkit-user-select: text
 }
 
 .DocsSite.Embedded {
-  height: 100%
+  --docs-inset-top: 0px;
+  height: 100%;
+  padding: 0
 }
 
 .DocsSite *,
@@ -174,8 +179,8 @@
   border-bottom: 1px solid var(--docs-border);
   display: flex;
   gap: calc(var(--docs-unit)*1);
-  height: calc(var(--docs-unit)*3.75);
-  padding: 0 calc(var(--docs-unit)*1.25);
+  height: calc(var(--docs-unit)*3.75 + var(--docs-inset-top));
+  padding: var(--docs-inset-top) calc(var(--docs-unit)*1.25) 0;
   position: sticky;
   top: 0;
   z-index: 4
@@ -339,12 +344,12 @@
 .DocsSidebar,
 .DocsToc {
   align-self: flex-start;
-  max-height: calc(100dvh - var(--docs-unit)*3.75);
+  max-height: calc(100dvh - var(--docs-unit)*3.75 - var(--docs-inset-top));
   overflow-y: auto;
   padding: calc(var(--docs-unit)*1.75) 0 calc(var(--docs-unit)*2);
   position: sticky;
   scrollbar-width: thin;
-  top: calc(var(--docs-unit)*3.75)
+  top: calc(var(--docs-unit)*3.75 + var(--docs-inset-top))
 }
 
 .DocsSite.Embedded {
@@ -683,7 +688,7 @@
 @media(max-width:900px) {
   .DocsTopBar {
     gap: calc(var(--docs-unit)*.5);
-    padding: 0 calc(var(--docs-unit)*.75)
+    padding: var(--docs-inset-top) calc(var(--docs-unit)*.75) 0
   }
 
   .DocsTopBar .DocsMenuButton {
@@ -714,9 +719,9 @@
     bottom: 0;
     left: 0;
     max-height: none;
-    padding: calc(var(--docs-unit)*1.25) calc(var(--docs-unit)*.75);
+    padding: calc(var(--docs-unit)*1.25) calc(var(--docs-unit)*.75) calc(var(--docs-unit)*1.25 + var(--browserNotchBottom)) calc(var(--docs-unit)*.75 + var(--browserNotchLeft));
     position: fixed;
-    top: calc(var(--docs-unit)*3.75);
+    top: calc(var(--docs-unit)*3.75 + var(--docs-inset-top));
     transform: translateX(-100%);
     transition: transform .2s ease, visibility 0s linear .2s;
     visibility: hidden;
@@ -734,7 +739,7 @@
   .DocsSite.NavOpen .DocsNavScrim {
     background: rgba(0, 0, 0, .4);
     display: block;
-    inset: calc(var(--docs-unit)*3.75) 0 0 0;
+    inset: calc(var(--docs-unit)*3.75 + var(--docs-inset-top)) 0 0 0;
     position: fixed;
     z-index: 3
   }
@@ -1345,7 +1350,7 @@
   margin: 0 0 calc(var(--docs-unit)*1.5);
   padding: 0 calc(var(--docs-unit)*.9);
   position: sticky;
-  top: calc(var(--docs-unit)*4.25);
+  top: calc(var(--docs-unit)*4.25 + var(--docs-inset-top, 0px));
   z-index: 1
 }
 
@@ -1660,7 +1665,7 @@
   font-weight: 700;
   margin: 0;
   position: sticky;
-  top: calc(var(--docs-unit)*5)
+  top: calc(var(--docs-unit)*5 + var(--docs-inset-top, 0px))
 }
 
 .DocsChangelogEntry .DocsChangelogBody {

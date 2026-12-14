@@ -1,105 +1,176 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  54118: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Bx
+  53972: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      _TGATextureLoader: () => YT
     });
-    var Kx = Hx(41401);
-    const rx = "clipPlaneVertex",
-      vx = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    Kx.d.IncludesShadersStore[rx] || (Kx.d.IncludesShadersStore[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+    var dT = NT(41165);
+
+    function yT(TT) {
+      let wT = 0;
+      return {
+        id_length: TT[wT++],
+        colormap_type: TT[wT++],
+        image_type: TT[wT++],
+        colormap_index: TT[wT++] | TT[wT++] << 8,
+        colormap_length: TT[wT++] | TT[wT++] << 8,
+        colormap_size: TT[wT++],
+        origin: [TT[wT++] | TT[wT++] << 8, TT[wT++] | TT[wT++] << 8],
+        width: TT[wT++] | TT[wT++] << 8,
+        height: TT[wT++] | TT[wT++] << 8,
+        pixel_size: TT[wT++],
+        flags: TT[17]
+      }
     }
-  },
-  54083: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
-    });
-    var Kx = Hx(41401);
-    const rx = "clipPlaneVertexDeclaration",
-      vx = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    Kx.d.IncludesShadersStore[rx] || (Kx.d.IncludesShadersStore[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+
+    function rT(TT, wT) {
+      if (wT.length < 19) return void dT.b.Error("Unable to load TGA file - Not enough data to contain header");
+      let NT = 18;
+      const rT = yT(wT);
+      if (rT.id_length + NT > wT.length) return void dT.b.Error("Unable to load TGA file - Not enough data");
+      NT += rT.id_length;
+      let YT, GT = !1,
+        oT = !1,
+        VT = !1;
+      switch (rT.image_type) {
+        case 9:
+          GT = !0;
+        case 1:
+          oT = !0;
+          break;
+        case 10:
+          GT = !0;
+        case 2:
+          break;
+        case 11:
+          GT = !0;
+        case 3:
+          VT = !0
+      }
+      const hT = rT.pixel_size >> 3,
+        mT = rT.width * rT.height * hT;
+      let WT, BT, FT, RT, ST, AT, DT;
+      if (oT && (WT = wT.subarray(NT, NT += rT.colormap_length * (rT.colormap_size >> 3))), GT) {
+        let TT, dT, yT;
+        YT = new Uint8Array(mT);
+        let rT = 0;
+        const xT = new Uint8Array(hT);
+        for (; NT < mT && rT < mT;)
+          if (TT = wT[NT++], dT = 1 + (127 & TT), 128 & TT) {
+            for (yT = 0; yT < hT; ++yT) xT[yT] = wT[NT++];
+            for (yT = 0; yT < dT; ++yT) YT.set(xT, rT + yT * hT);
+            rT += hT * dT
+          } else {
+            for (dT *= hT, yT = 0; yT < dT; ++yT) YT[rT + yT] = wT[NT++];
+            rT += dT
+          }
+      } else YT = wT.subarray(NT, NT + (oT ? rT.width * rT.height : mT));
+      switch ((48 & rT.flags) >> 4) {
+        default:
+        case 2:
+          BT = 0, RT = 1, DT = rT.width, FT = 0, ST = 1, AT = rT.height;
+          break;
+        case 0:
+          BT = 0, RT = 1, DT = rT.width, FT = rT.height - 1, ST = -1, AT = -1;
+          break;
+        case 3:
+          BT = rT.width - 1, RT = -1, DT = -1, FT = 0, ST = 1, AT = rT.height;
+          break;
+        case 1:
+          BT = rT.width - 1, RT = -1, DT = -1, FT = rT.height - 1, ST = -1, AT = -1
+      }
+      const MT = "_getImageData" + (VT ? "Grey" : "") + rT.pixel_size + "bits",
+        uT = xT[MT](rT, WT, YT, FT, ST, AT, BT, RT, DT);
+      TT.bS()._uploadDataToTextureDirectly(TT, uT)
     }
-  },
-  54124: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
-    });
-    var Kx = Hx(41401);
-    const rx = "fogVertex",
-      vx = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    Kx.d.IncludesShadersStore[rx] || (Kx.d.IncludesShadersStore[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
-    }
-  },
-  54092: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx
-    });
-    var Kx = Hx(41401);
-    const rx = "fogVertexDeclaration",
-      vx = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    Kx.d.IncludesShadersStore[rx] || (Kx.d.IncludesShadersStore[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
-    }
-  },
-  54094: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Bx
-    });
-    var Kx = Hx(41401);
-    const rx = "logDepthDeclaration",
-      vx = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    Kx.d.IncludesShadersStore[rx] || (Kx.d.IncludesShadersStore[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
-    }
-  },
-  54131: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
-    });
-    var Kx = Hx(41401);
-    const rx = "logDepthVertex",
-      vx = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    Kx.d.IncludesShadersStore[rx] || (Kx.d.IncludesShadersStore[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
-    }
-  },
-  66687: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      particlesVertexShader: () => Px
-    });
-    var Kx = Hx(41401),
-      rx = Hx(54083),
-      vx = Hx(54092),
-      Bx = Hx(54094),
-      ox = Hx(54118),
-      fx = Hx(54124),
-      cx = Hx(54131);
-    const Tx = "particlesVertexShader",
-      px = "attribute vec3 position;attribute vec4 color;attribute float angle;attribute vec2 size;\n#ifdef ANIMATESHEET\nattribute float cellIndex;\n#endif\n#ifndef BILLBOARD\nattribute vec3 direction;\n#endif\n#ifdef BILLBOARDSTRETCHED\nattribute vec3 direction;\n#endif\n#ifdef RAMPGRADIENT\nattribute vec4 remapData;\n#endif\nattribute vec2 offset;uniform mat4 view;uniform mat4 projection;uniform vec2 translationPivot;\n#ifdef PREPASS\nuniform vec2 cameraInfo;\n#if defined(LOCAL) && defined(PREPASS_LOCAL_POSITION)\nuniform mat4 inverseEmitterWM;uniform vec3 geometryWorldOffset;\n#endif\n#ifdef PREPASS_POSITION\nvarying vec3 vGeometryPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvarying vec3 vGeometryNormalW;\n#endif\n#ifdef PREPASS_NORMAL\nvarying vec3 vGeometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#endif\n#ifdef ANIMATESHEET\nuniform vec3 particlesInfos; \n#endif\nvarying vec2 vUV;varying vec4 vColor;\n#ifdef POSITIONW_AS_VARYING\nvarying vec3 vPositionW;\n#endif\n#ifdef RAMPGRADIENT\nvarying vec4 remapRanges;\n#endif\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\nuniform mat4 invView;\n#endif\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<logDepthDeclaration>\n#ifdef BILLBOARD\nuniform vec3 eyePosition;\n#endif\nvec3 rotate(vec3 yaxis,vec3 rotatedCorner) {vec3 xaxis=normalize(cross(vec3(0.,1.0,0.),yaxis));vec3 zaxis=normalize(cross(yaxis,xaxis));vec3 row0=vec3(xaxis.x,xaxis.y,xaxis.z);vec3 row1=vec3(yaxis.x,yaxis.y,yaxis.z);vec3 row2=vec3(zaxis.x,zaxis.y,zaxis.z);mat3 rotMatrix= mat3(row0,row1,row2);vec3 alignedCorner=rotMatrix*rotatedCorner;return position+alignedCorner;}\n#ifdef BILLBOARDSTRETCHED\nvec3 rotateAlign(vec3 toCamera,vec3 rotatedCorner) {vec3 normalizedToCamera=normalize(toCamera);vec3 normalizedCrossDirToCamera=normalize(cross(normalize(direction),normalizedToCamera));vec3 row0=vec3(normalizedCrossDirToCamera.x,normalizedCrossDirToCamera.y,normalizedCrossDirToCamera.z);vec3 row2=vec3(normalizedToCamera.x,normalizedToCamera.y,normalizedToCamera.z);\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvec3 row1=normalize(direction);\n#else\nvec3 crossProduct=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));vec3 row1=vec3(crossProduct.x,crossProduct.y,crossProduct.z);\n#endif\nmat3 rotMatrix= mat3(row0,row1,row2);vec3 alignedCorner=rotMatrix*rotatedCorner;return position+alignedCorner;}\nvec3 stretchedNormal(vec3 toCamera,vec3 stretchDirection) {vec3 normalizedToCamera=normalize(toCamera);vec3 normalizedCrossDirToCamera=normalize(cross(normalize(stretchDirection),normalizedToCamera));\n#ifdef BILLBOARDSTRETCHED_LOCAL\nvec3 row1=normalize(stretchDirection);\n#else\nvec3 row1=normalize(cross(normalizedToCamera,normalizedCrossDirToCamera));\n#endif\nreturn normalize(cross(normalizedCrossDirToCamera,row1));}\n#endif\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvec2 cornerPos;\n#ifndef POSITIONW_AS_VARYING\nvec3 vPositionW;\n#endif\n#ifdef PREPASS\nvec3 geometryNormalW;\n#endif\ncornerPos=(vec2(offset.x-0.5,offset.y -0.5)-translationPivot)*size;\n#ifdef BILLBOARD\nvec3 rotatedCorner;\n#ifdef BILLBOARDY\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.z=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.y=0.;rotatedCorner.xz+=translationPivot;vec3 yaxis=position-eyePosition;yaxis.y=0.;vPositionW=rotate(normalize(yaxis),rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=normalize(yaxis);\n#endif\nvec3 viewPos=(view*vec4(vPositionW,1.0)).xyz;\n#elif defined(BILLBOARDSTRETCHED)\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.y=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.z=0.;rotatedCorner.xy+=translationPivot;vec3 toCamera=position-eyePosition;vPositionW=rotateAlign(toCamera,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=stretchedNormal(toCamera,direction);\n#endif\nvec3 viewPos=(view*vec4(vPositionW,1.0)).xyz;\n#else\nrotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.y=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.z=0.;rotatedCorner.xy+=translationPivot;vec3 viewPos=(view*vec4(position,1.0)).xyz+rotatedCorner;vPositionW=(invView*vec4(viewPos,1)).xyz;\n#ifdef PREPASS\ngeometryNormalW=normalize((invView*vec4(0.0,0.0,1.0,0.0)).xyz);\n#endif\n#endif\n#ifdef RAMPGRADIENT\nremapRanges=remapData;\n#endif\ngl_Position=projection*vec4(viewPos,1.0);\n#else\nvec3 rotatedCorner;rotatedCorner.x=cornerPos.x*cos(angle)-cornerPos.y*sin(angle);rotatedCorner.z=cornerPos.x*sin(angle)+cornerPos.y*cos(angle);rotatedCorner.y=0.;rotatedCorner.xz+=translationPivot;vec3 yaxis=normalize(direction);vPositionW=rotate(yaxis,rotatedCorner);\n#ifdef PREPASS\ngeometryNormalW=yaxis;\n#endif\ngl_Position=projection*view*vec4(vPositionW,1.0);\n#endif\nvColor=color;\n#ifdef ANIMATESHEET\nfloat rowOffset=floor(cellIndex*particlesInfos.z);float columnOffset=cellIndex-rowOffset/particlesInfos.z;vec2 uvScale=particlesInfos.xy;vec2 uvOffset=vec2(offset.x ,1.0-offset.y);vUV=(uvOffset+vec2(columnOffset,rowOffset))*uvScale;\n#else\nvUV=offset;\n#endif\n#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6) || defined(FOG)\nvec4 worldPos=vec4(vPositionW,1.0);\n#endif\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<logDepthVertex>\n#ifdef PREPASS\nvec4 geometryViewPosition=view*vec4(vPositionW,1.0);\n#if defined(PREPASS_NORMAL) || defined(PREPASS_WORLD_NORMAL)\nvec3 geometryNormalV=normalize((view*vec4(geometryNormalW,0.0)).xyz);vec3 geometryViewDirection=projection[3][3]==0.0 ? geometryViewPosition.xyz : vec3(0.0,0.0,geometryViewPosition.z);if (dot(geometryNormalV,geometryViewDirection)>0.0) {geometryNormalV=-geometryNormalV;geometryNormalW=-geometryNormalW;}\n#endif\n#ifdef PREPASS_POSITION\nvGeometryPositionW=vPositionW;\n#endif\n#ifdef PREPASS_WORLD_NORMAL\nvGeometryNormalW=normalize(geometryNormalW);\n#endif\n#ifdef PREPASS_NORMAL\nvGeometryNormalV=geometryNormalV;\n#endif\n#ifdef PREPASS_LOCAL_POSITION\n#ifdef LOCAL\nvec3 geometryRenderPosition=vPositionW;\n#if defined(BILLBOARD) && !defined(BILLBOARDY) && !defined(BILLBOARDSTRETCHED)\ngeometryRenderPosition=position+(invView*vec4(rotatedCorner,0.0)).xyz;\n#endif\nvPosition=(inverseEmitterWM*vec4(geometryRenderPosition-geometryWorldOffset,1.0)).xyz;\n#else\nvPosition=vPositionW;\n#endif\n#endif\n#ifdef PREPASS_DEPTH\nvViewPos=geometryViewPosition.xyz;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=(geometryViewPosition.z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    Kx.d.ShadersStore[Tx] || (Kx.d.ShadersStore[Tx] = px);
-    const hx = [rx.b, vx.c, Bx.e, ox.e, fx.d, cx.d];
-    for (const Zx of hx) Kx.d.IncludesShadersStore[Zx.name] || (Kx.d.IncludesShadersStore[Zx.name] = Zx.shader);
-    const Px = {
-      name: Tx,
-      shader: px
+    const xT = {
+      GetTGAHeader: yT,
+      UploadContent: rT,
+      _getImageData8bits: function(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+        const oT = NT,
+          VT = wT,
+          hT = TT.width,
+          mT = TT.height;
+        let WT, BT, FT, RT = 0;
+        const ST = new Uint8Array(hT * mT * 4);
+        for (FT = dT; FT !== rT; FT += yT)
+          for (BT = xT; BT !== GT; BT += YT, RT++) WT = oT[RT], ST[4 * (BT + hT * FT) + 3] = 255, ST[4 * (BT + hT * FT) + 2] = VT[3 * WT + 0], ST[4 * (BT + hT * FT) + 1] = VT[3 * WT + 1], ST[4 * (BT + hT * FT) + 0] = VT[3 * WT + 2];
+        return ST
+      },
+      _getImageData16bits: function(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+        const oT = NT,
+          VT = TT.width,
+          hT = TT.height;
+        let mT, WT, BT, FT = 0;
+        const RT = new Uint8Array(VT * hT * 4);
+        for (BT = dT; BT !== rT; BT += yT)
+          for (WT = xT; WT !== GT; WT += YT, FT += 2) {
+            mT = oT[FT + 0] + (oT[FT + 1] << 8);
+            const TT = 255 * ((31744 & mT) >> 10) / 31 | 0,
+              wT = 255 * ((992 & mT) >> 5) / 31 | 0,
+              NT = 255 * (31 & mT) / 31 | 0;
+            RT[4 * (WT + VT * BT) + 0] = TT, RT[4 * (WT + VT * BT) + 1] = wT, RT[4 * (WT + VT * BT) + 2] = NT, RT[4 * (WT + VT * BT) + 3] = 32768 & mT ? 0 : 255
+          }
+        return RT
+      },
+      _getImageData24bits: function(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+        const oT = NT,
+          VT = TT.width,
+          hT = TT.height;
+        let mT, WT, BT = 0;
+        const FT = new Uint8Array(VT * hT * 4);
+        for (WT = dT; WT !== rT; WT += yT)
+          for (mT = xT; mT !== GT; mT += YT, BT += 3) FT[4 * (mT + VT * WT) + 3] = 255, FT[4 * (mT + VT * WT) + 2] = oT[BT + 0], FT[4 * (mT + VT * WT) + 1] = oT[BT + 1], FT[4 * (mT + VT * WT) + 0] = oT[BT + 2];
+        return FT
+      },
+      _getImageData32bits: function(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+        const oT = NT,
+          VT = TT.width,
+          hT = TT.height;
+        let mT, WT, BT = 0;
+        const FT = new Uint8Array(VT * hT * 4);
+        for (WT = dT; WT !== rT; WT += yT)
+          for (mT = xT; mT !== GT; mT += YT, BT += 4) FT[4 * (mT + VT * WT) + 2] = oT[BT + 0], FT[4 * (mT + VT * WT) + 1] = oT[BT + 1], FT[4 * (mT + VT * WT) + 0] = oT[BT + 2], FT[4 * (mT + VT * WT) + 3] = oT[BT + 3];
+        return FT
+      },
+      _getImageDataGrey8bits: function(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+        const oT = NT,
+          VT = TT.width,
+          hT = TT.height;
+        let mT, WT, BT, FT = 0;
+        const RT = new Uint8Array(VT * hT * 4);
+        for (BT = dT; BT !== rT; BT += yT)
+          for (WT = xT; WT !== GT; WT += YT, FT++) mT = oT[FT], RT[4 * (WT + VT * BT) + 0] = mT, RT[4 * (WT + VT * BT) + 1] = mT, RT[4 * (WT + VT * BT) + 2] = mT, RT[4 * (WT + VT * BT) + 3] = 255;
+        return RT
+      },
+      _getImageDataGrey16bits: function(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
+        const oT = NT,
+          VT = TT.width,
+          hT = TT.height;
+        let mT, WT, BT = 0;
+        const FT = new Uint8Array(VT * hT * 4);
+        for (WT = dT; WT !== rT; WT += yT)
+          for (mT = xT; mT !== GT; mT += YT, BT += 2) FT[4 * (mT + VT * WT) + 0] = oT[BT + 0], FT[4 * (mT + VT * WT) + 1] = oT[BT + 0], FT[4 * (mT + VT * WT) + 2] = oT[BT + 0], FT[4 * (mT + VT * WT) + 3] = oT[BT + 1];
+        return FT
+      }
+    };
+    class YT {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData() {
+        throw ".env not supported in Cube."
+      }
+      loadData(TT, wT, NT) {
+        const dT = new Uint8Array(TT.buffer, TT.byteOffset, TT.byteLength),
+          xT = yT(dT);
+        NT(xT.width, xT.height, wT.generateMipMaps, !1, (() => {
+          rT(wT, dT)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

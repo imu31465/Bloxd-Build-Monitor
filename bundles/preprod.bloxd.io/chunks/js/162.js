@@ -1,679 +1,707 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  37307: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      MetaInventoryTutorial: () => bx
+  37174: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      MetaInventoryTutorial: () => lT
     });
-    Hx(8916);
-    var Kx = Hx(76),
-      rx = Hx(89),
-      vx = Hx(1857),
-      Bx = Hx(25),
-      ox = Hx(11386),
-      fx = Hx(1391),
-      cx = Hx(1772),
-      Tx = Hx(1670),
-      px = Hx(37310),
-      hx = Hx(1326),
-      Px = Hx(6127),
-      Zx = Hx(8935),
-      jx = Hx(6967),
-      Yx = Hx(4902),
-      Sx = Hx(1482);
-    const dx = {
+    NT(8915);
+    var dT = NT(78),
+      yT = NT(93),
+      rT = NT(1901),
+      xT = NT(26),
+      YT = NT(11402),
+      GT = NT(1414),
+      oT = NT(1828),
+      VT = NT(1734),
+      hT = NT(37178),
+      mT = NT(1337),
+      WT = NT(6188),
+      BT = NT(8928),
+      FT = NT(7056),
+      RT = NT(4991),
+      ST = NT(1513);
+    const AT = {
         giftVoucher: "metaInventory:tutorialVoucher",
         xpBoost: "metaInventory:tutorialBoost",
-        giftDiscount: "metaInventory:tutorialDiscount",
         gameGold: "metaInventory:tutorialGold"
       },
-      Gx = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
-      ux = ".AccountSettingsViewProfile",
-      ax = '.SettingsMenu [data-menu-tab="account"]',
-      Rx = "[data-meta-inventory-row]";
-    let tx = !1;
+      DT = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      MT = ".EverythingMenuTabSettings",
+      uT = ".AccountSettingsViewProfile",
+      fT = '.SettingsMenu [data-menu-tab="account"]',
+      kT = "[data-meta-inventory-row]";
+    let XT = !1;
 
-    function Ax(xx) {
-      let Ex = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      for (const Hx of document.querySelectorAll(xx)) {
-        const xx = Hx.getBoundingClientRect(),
-          Kx = xx.width > 0 && xx.height > 0 && (Ex || xx.bottom > 0 && xx.right > 0 && xx.top < window.innerHeight && xx.left < window.innerWidth),
-          rx = "function" !== typeof Hx.checkVisibility || Hx.checkVisibility({
+    function UT(TT) {
+      let wT = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const NT of document.querySelectorAll(TT)) {
+        const TT = NT.getBoundingClientRect(),
+          dT = TT.width > 0 && TT.height > 0 && (wT || TT.bottom > 0 && TT.right > 0 && TT.top < window.innerHeight && TT.left < window.innerWidth),
+          yT = "function" !== typeof NT.checkVisibility || NT.checkVisibility({
             opacityProperty: !0,
             visibilityProperty: !0
           });
-        if (Kx && rx) return Hx
+        if (dT && yT) return NT
       }
       return null
     }
 
-    function bx() {
-      var xx;
+    function lT() {
+      var TT;
       const {
-        t: Ex
-      } = (0, fx.J)(), {
-        userContext: Hx
-      } = (0, hx.c)(), bx = (0, Yx.x)(Hx), {
-        pathname: Qx
-      } = (0, vx.r)(), {
-        gameState: nx
-      } = (0, Bx.j)(["gameState"]), {
-        settingsOpen: wx,
-        otherMenuOpen: Dx
-      } = (0, Zx.g)(), [Fx, Xx] = (0, Kx.useState)(null), [qx, gx] = (0, Kx.useState)(!1), Vx = (0, Kx.useRef)(null), [Ix, lx] = (0, Kx.useState)(tx), yx = null !== (xx = null === bx || void 0 === bx ? void 0 : bx.items[bx.items.length - 1]) && void 0 !== xx ? xx : null, Ux = !Ix && null !== bx && !bx.tutorialSeen && null !== yx && "landingPage" === nx && Qx !== jx.b && !Dx;
-      (0, Kx.useEffect)((() => {
-        if (Xx(null), gx(!1), !Ux) return;
-        let xx = 0;
-        const Ex = () => {
-          const Ex = function(xx) {
-            if (xx) {
-              const xx = Ax(ux, !0);
-              if (xx) return {
-                element: xx,
+        t: wT
+      } = (0, GT.G)(), {
+        userContext: NT
+      } = (0, mT.b)(), lT = (0, RT.x)(NT), {
+        pathname: bT
+      } = (0, rT.z)(), {
+        gameState: gT
+      } = (0, xT.i)(["gameState"]), {
+        settingsOpen: eT,
+        blockPassOpen: LT,
+        otherMenuOpen: ET
+      } = (0, BT.h)(), [iT, cT] = (0, dT.useState)(null), [KT, jT] = (0, dT.useState)(!1), PT = (0, dT.useRef)(null), [qT, zT] = (0, dT.useState)(XT), sT = null !== (TT = null === lT || void 0 === lT ? void 0 : lT.items[lT.items.length - 1]) && void 0 !== TT ? TT : null, aT = !qT && null !== lT && !lT.tutorialSeen && null !== sT && "landingPage" === gT && bT !== FT.d && !ET;
+      (0, dT.useEffect)((() => {
+        if (cT(null), jT(!1), !aT) return;
+        let TT = 0;
+        const wT = () => {
+          const wT = function(TT, wT) {
+            if (wT) {
+              const TT = UT(MT, !0);
+              return TT && {
+                element: TT,
+                step: "settingsTab"
+              }
+            }
+            if (TT) {
+              const TT = UT(uT, !0);
+              if (TT) return {
+                element: TT,
                 step: "viewProfile"
               };
-              const Ex = Ax(ax, !0);
-              return Ex && {
-                element: Ex,
+              const wT = UT(fT, !0);
+              return wT && {
+                element: wT,
                 step: "accountTab"
               }
             }
-            const Ex = Ax(Rx, !0);
-            if (Ex) return {
-              element: Ex,
+            const NT = UT(kT, !0);
+            if (NT) return {
+              element: NT,
               step: "row"
             };
-            const Hx = Ax(Gx);
-            return Hx && {
-              element: Hx,
+            const dT = UT(DT);
+            return dT && {
+              element: dT,
               step: "opener"
             }
-          }(wx);
-          Xx((xx => null !== xx && null !== Ex && xx.element === Ex.element && xx.step === Ex.step ? xx : Ex)), xx++, null === Ex && xx >= 6 && gx(!0)
+          }(eT, LT);
+          cT((TT => null !== TT && null !== wT && TT.element === wT.element && TT.step === wT.step ? TT : wT)), TT++, null === wT && TT >= 6 && jT(!0)
         };
-        Ex();
-        const Hx = setInterval(Ex, 500);
+        wT();
+        const NT = setInterval(wT, 500);
         return () => {
-          clearInterval(Hx)
+          clearInterval(NT)
         }
-      }), [Ux, wx, Qx]);
-      const kx = Ux && null !== yx && (null !== Fx || null === Fx && qx && !wx),
-        Mx = null === Fx || "row" === Fx.step,
-        Jx = Mx ? () => {
-          (0, Yx.k)(Hx, !0)
+      }), [aT, eT, LT, bT]);
+      const pT = aT && null !== sT && (null !== iT || null === iT && KT && !eT && !LT),
+        nT = null === iT || "row" === iT.step,
+        vT = nT ? () => {
+          (0, RT.o)(NT, !0)
         } : () => {
-          tx = !0, lx(!0)
-        };
-      if ((0, ox.s)("popup", Vx, Jx, kx), !kx) return null;
-      let ex;
-      ex = null === Fx ? `${Ex(dx[yx.kind])} ${Ex("metaInventory:tutorialWhere")}` : "opener" === Fx.step ? `${Ex(dx[yx.kind])} ${Ex("metaInventory:tutorialOpener")}` : "accountTab" === Fx.step ? Ex("metaInventory:tutorialAccount") : "viewProfile" === Fx.step ? Ex("metaInventory:tutorialViewProfile") : Ex("metaInventory:tutorialRow");
-      const mx = (0, Sx.jsxs)(Sx.Fragment, {
-        children: [(0, Sx.jsxs)("div", {
+          XT = !0, zT(!0)
+        },
+        JT = null !== iT && "settingsTab" === iT.step ? iT.element : null,
+        OT = null !== JT;
+      if ((0, YT.o)("popup", PT, vT, pT && !OT), (0, dT.useEffect)((() => {
+          null === JT || void 0 === JT || JT.scrollIntoView({
+            block: "nearest",
+            inline: "nearest"
+          })
+        }), [JT]), !pT) return null;
+      let CT;
+      CT = null === iT ? `${wT(AT[sT.kind])} ${wT("metaInventory:tutorialWhere")}` : "opener" === iT.step ? `${wT(AT[sT.kind])} ${wT("metaInventory:tutorialOpener")}` : "settingsTab" === iT.step ? `${wT(AT.xpBoost)} ${wT("metaInventory:tutorialOpener")}` : "accountTab" === iT.step ? wT("metaInventory:tutorialAccount") : "viewProfile" === iT.step ? wT("metaInventory:tutorialViewProfile") : wT("metaInventory:tutorialRow");
+      const ZT = (0, ST.jsxs)(ST.Fragment, {
+        children: [(0, ST.jsxs)("div", {
           className: "TutorialStepText MetaInventoryTutorialText",
-          children: [null !== Fx && (0, Sx.jsx)(Px.e, {}), (0, Sx.jsx)("span", {
-            children: ex
+          children: [null !== iT && (0, ST.jsx)(WT.c, {}), (0, ST.jsx)("span", {
+            children: CT
           })]
-        }), (0, Sx.jsx)("div", {
+        }), (0, ST.jsx)("div", {
           className: "TutorialStepButtons",
-          children: (0, Sx.jsx)(cx.i, {
+          children: (0, ST.jsx)(oT.j, {
             className: "TutorialStepButton",
             padDefaultFocus: !0,
-            onClick: Jx,
-            children: Ex(Mx ? "tutorial:done" : "metaInventory:later")
+            onClick: vT,
+            children: wT(nT ? "tutorial:done" : "metaInventory:later")
           })
         })]
       });
-      return null === Fx ? (0, rx.createPortal)((0, Sx.jsx)("div", {
+      return null === iT ? (0, yT.createPortal)((0, ST.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Sx.jsxs)("div", {
-          ref: Vx,
+        children: (0, ST.jsxs)("div", {
+          ref: PT,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: [(0, Sx.jsx)(Px.e, {
+          children: [(0, ST.jsx)(WT.c, {
             className: "MetaInventoryTutorialIcon"
-          }), mx]
+          }), ZT]
         })
-      }), (0, Tx.l)()) : (0, Sx.jsx)(px.f, {
-        target: Fx.element,
-        placement: "row" === Fx.step ? "top" : "accountTab" === Fx.step ? "bottom-start" : "bottom",
-        boxRef: Vx,
-        children: mx
+      }), (0, VT.i)()) : (0, ST.jsx)(hT.e, {
+        target: iT.element,
+        placement: "row" === iT.step ? "top" : "accountTab" === iT.step ? "bottom-start" : "bottom",
+        boxRef: PT,
+        spotlight: !OT,
+        children: ZT
       })
     }
   },
-  8935: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx,
-      g: () => vx
+  8928: (TT, wT, NT) => {
+    NT.d(wT, {
+      d: () => oT,
+      h: () => GT
     });
-    var Kx = Hx(452),
-      rx = Hx(25);
+    var dT = NT(78),
+      yT = NT(425),
+      rT = NT(26),
+      xT = NT(1720),
+      YT = NT(4991);
 
-    function vx() {
+    function GT() {
       const {
-        openEverythingMenuName: xx
-      } = (0, rx.j)(["openEverythingMenuName"]), Ex = xx === Kx.l.SETTINGS;
+        openEverythingMenuName: TT
+      } = (0, rT.i)(["openEverythingMenuName"]), wT = function() {
+        const [TT, wT] = (0, dT.useState)((() => xT.NotificationProvider.hasPopup()));
+        return (0, dT.useEffect)((() => {
+          const TT = () => {
+            wT(xT.NotificationProvider.hasPopup())
+          };
+          return TT(), xT.NotificationProvider.subscribePopupChanges(TT)
+        }), []), TT
+      }(), NT = TT === yT.i.SETTINGS, GT = TT === yT.i.SEASON_PASS && (0, YT.y)();
       return {
-        settingsOpen: Ex,
-        otherMenuOpen: null !== xx && !Ex
+        settingsOpen: NT,
+        blockPassOpen: GT,
+        otherMenuOpen: null !== TT && !NT && !GT || wT
       }
     }
 
-    function Bx() {
-      rx.d.set({
+    function oT() {
+      rT.b.set({
         gameState: "landingPage",
         openEverythingMenuName: null,
         openInGameMenuName: null
       })
     }
   },
-  37310: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Ax,
-      f: () => Rx,
-      j: () => tx,
-      l: () => Zx
+  37178: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => XT,
+      e: () => fT,
+      f: () => kT,
+      i: () => BT
     });
-    var Kx = Hx(1311),
-      rx = Hx.n(Kx),
-      vx = Hx(76),
-      Bx = Hx(89),
-      ox = Hx(1676),
-      fx = Hx(1772),
-      cx = Hx(1670),
-      Tx = Hx(1497),
-      px = Hx(1391),
-      hx = Hx(37319),
-      Px = Hx(1482);
+    var dT = NT(1318),
+      yT = NT.n(dT),
+      rT = NT(78),
+      xT = NT(93),
+      YT = NT(1741),
+      GT = NT(1828),
+      oT = NT(1734),
+      VT = NT(1520),
+      hT = NT(1414),
+      mT = NT(37185),
+      WT = NT(1513);
 
-    function Zx(xx) {
-      const [Ex, Hx] = (0, vx.useState)((() => (0, hx.l)(xx)));
-      return (0, vx.useEffect)((() => (Hx((0, hx.l)(xx)), (0, hx.D)((() => {
-        Hx((0, hx.l)(xx))
-      })))), [xx]), Ex
+    function BT(TT) {
+      const [wT, NT] = (0, rT.useState)((() => (0, mT.m)(TT)));
+      return (0, rT.useEffect)((() => (NT((0, mT.m)(TT)), (0, mT.F)((() => {
+        NT((0, mT.m)(TT))
+      })))), [TT]), wT
     }
 
-    function jx(xx, Ex) {
-      "function" === typeof xx ? xx(Ex) : xx && (xx.current = Ex)
+    function FT(TT, wT) {
+      "function" === typeof TT ? TT(wT) : TT && (TT.current = wT)
     }
 
-    function Yx(xx) {
+    function RT(TT) {
       let {
-        tutorial: Ex,
-        step: Hx,
-        enabled: Kx = !0
-      } = xx;
-      const rx = Zx(Ex);
-      return Kx && rx === Hx
+        tutorial: wT,
+        step: NT,
+        enabled: dT = !0
+      } = TT;
+      const yT = BT(wT);
+      return dT && yT === NT
     }
 
-    function Sx(xx, Ex) {
-      const Hx = (0, hx.o)(xx),
-        Kx = Hx.indexOf(Ex);
-      return !Hx.slice(Kx + 1).some((Ex => (0, hx.r)(xx, Ex)))
+    function ST(TT, wT) {
+      const NT = (0, mT.o)(TT),
+        dT = NT.indexOf(wT);
+      return !NT.slice(dT + 1).some((wT => (0, mT.w)(TT, wT)))
     }
 
-    function dx(xx, Ex, Hx, Kx) {
+    function AT(TT, wT, NT, dT) {
       let {
-        tutorial: rx,
-        step: vx,
-        waitForClick: Bx = !1,
-        onPrevious: ox
-      } = xx;
-      const fx = Ex && (0, hx.q)(rx, vx),
-        cx = Ex && !Sx(rx, vx),
-        px = Bx ? Kx : Hx;
-      let Px = null;
-      fx ? Px = () => {
-        null === ox || void 0 === ox || ox(), (0, hx.p)(rx, vx)
-      } : cx && (Px = () => {
-        (0, hx.j)(rx)
-      }), (0, Tx.t)("popup", null !== px && void 0 !== px ? px : Hx, Px, Ex && null !== px, null, fx ? void 0 : "controller:menusSkipTutorial")
+        tutorial: yT,
+        step: rT,
+        waitForClick: xT = !1,
+        onPrevious: YT
+      } = TT;
+      const GT = wT && (0, mT.s)(yT, rT),
+        oT = wT && !ST(yT, rT),
+        hT = xT ? dT : NT;
+      let WT = null;
+      GT ? WT = () => {
+        null === YT || void 0 === YT || YT(), (0, mT.r)(yT, rT)
+      } : oT && (WT = () => {
+        (0, mT.k)(yT)
+      }), (0, VT.m)("popup", null !== hT && void 0 !== hT ? hT : NT, WT, wT && null !== hT, null, GT ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function Gx(xx) {
+    function DT(TT) {
       let {
-        tutorial: Ex,
-        step: Hx,
-        text: Kx,
-        waitForClick: rx = !1,
-        onPrevious: vx
-      } = xx;
+        tutorial: wT,
+        step: NT,
+        text: dT,
+        waitForClick: yT = !1,
+        onPrevious: rT
+      } = TT;
       const {
-        t: Bx
-      } = (0, px.J)(), ox = Sx(Ex, Hx);
-      return (0, Px.jsxs)(Px.Fragment, {
-        children: [(0, Px.jsx)("div", {
+        t: xT
+      } = (0, hT.G)(), YT = ST(wT, NT);
+      return (0, WT.jsxs)(WT.Fragment, {
+        children: [(0, WT.jsx)("div", {
           className: "TutorialStepText",
-          children: Kx
-        }), (0, Px.jsxs)("div", {
+          children: dT
+        }), (0, WT.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, hx.q)(Ex, Hx) && (0, Px.jsx)(fx.i, {
+          children: [(0, mT.s)(wT, NT) && (0, WT.jsx)(GT.j, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === vx || void 0 === vx || vx(), (0, hx.p)(Ex, Hx)
+              null === rT || void 0 === rT || rT(), (0, mT.r)(wT, NT)
             },
-            children: Bx("tutorial:back")
-          }), !rx && (0, Px.jsx)(fx.f, {
+            children: xT("tutorial:back")
+          }), !yT && (0, WT.jsx)(GT.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, hx.e)(Hx)
+              (0, mT.f)(NT)
             },
             padDefaultFocus: !0,
-            children: Bx(ox ? "tutorial:done" : "tutorial:next")
-          }), !ox && (0, Px.jsx)(fx.i, {
+            children: xT(YT ? "tutorial:done" : "tutorial:next")
+          }), !YT && (0, WT.jsx)(GT.j, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, hx.j)(Ex)
+              (0, mT.k)(wT)
             },
-            children: Bx("tutorial:skip")
+            children: xT("tutorial:skip")
           })]
         })]
       })
     }
-    const ux = 6;
+    const MT = 6;
 
-    function ax(xx) {
+    function uT(TT) {
       let {
-        rect: Ex,
-        margin: Hx
-      } = xx;
-      const Kx = Math.max(0, Ex.top - Hx),
-        rx = Ex.bottom + Hx,
-        vx = Math.max(0, Ex.left - Hx),
-        Bx = Ex.right + Hx;
-      return (0, Px.jsxs)(Px.Fragment, {
-        children: [(0, Px.jsx)("div", {
+        rect: wT,
+        margin: NT
+      } = TT;
+      const dT = Math.max(0, wT.top - NT),
+        yT = wT.bottom + NT,
+        rT = Math.max(0, wT.left - NT),
+        xT = wT.right + NT;
+      return (0, WT.jsxs)(WT.Fragment, {
+        children: [(0, WT.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: Kx
+            height: dT
           }
-        }), (0, Px.jsx)("div", {
+        }), (0, WT.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: rx,
+            top: yT,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Px.jsx)("div", {
+        }), (0, WT.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Kx,
+            top: dT,
             left: 0,
-            width: vx,
-            height: rx - Kx
+            width: rT,
+            height: yT - dT
           }
-        }), (0, Px.jsx)("div", {
+        }), (0, WT.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Kx,
-            left: Bx,
+            top: dT,
+            left: xT,
             right: 0,
-            height: rx - Kx
+            height: yT - dT
           }
         })]
       })
     }
 
-    function Rx(xx) {
+    function fT(TT) {
       let {
-        target: Ex,
-        placement: Hx,
-        boxRef: Kx,
-        className: fx,
-        spotlight: Tx = !0,
-        spotlightMargin: px = ux,
-        children: hx
-      } = xx;
+        target: wT,
+        placement: NT,
+        boxRef: dT,
+        className: GT,
+        spotlight: VT = !0,
+        spotlightMargin: hT = MT,
+        children: mT
+      } = TT;
       const {
-        getArrowProps: Zx,
-        getTooltipProps: jx,
-        setTooltipRef: Yx,
-        setTriggerRef: Sx,
-        update: dx
-      } = (0, ox.c)({
-        placement: Hx,
+        getArrowProps: BT,
+        getTooltipProps: FT,
+        setTooltipRef: RT,
+        setTriggerRef: ST,
+        update: AT
+      } = (0, YT.c)({
+        placement: NT,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, px]
+        offset: [0, hT]
       });
-      (0, vx.useLayoutEffect)((() => {
-        Sx(Ex)
-      }), [Ex, Sx]);
-      const Gx = function(xx, Ex) {
-        const [Hx, Kx] = (0, vx.useState)(null);
-        return (0, vx.useEffect)((() => {
-          if (!Ex || !xx) return void Kx(null);
-          let Hx = 0,
-            rx = null;
-          const vx = () => {
-            const Ex = xx.getBoundingClientRect();
-            rx && Ex.left === rx.left && Ex.top === rx.top && Ex.width === rx.width && Ex.height === rx.height || (rx = Ex, Kx(Ex)), Hx = requestAnimationFrame(vx)
+      (0, rT.useLayoutEffect)((() => {
+        ST(wT)
+      }), [wT, ST]);
+      const DT = function(TT, wT) {
+        const [NT, dT] = (0, rT.useState)(null);
+        return (0, rT.useEffect)((() => {
+          if (!wT || !TT) return void dT(null);
+          let NT = 0,
+            yT = null;
+          const rT = () => {
+            const wT = TT.getBoundingClientRect();
+            yT && wT.left === yT.left && wT.top === yT.top && wT.width === yT.width && wT.height === yT.height || (yT = wT, dT(wT)), NT = requestAnimationFrame(rT)
           };
-          return vx(), () => {
-            cancelAnimationFrame(Hx)
+          return rT(), () => {
+            cancelAnimationFrame(NT)
           }
-        }), [xx, Ex]), Hx
-      }(Ex, Tx);
-      (0, vx.useEffect)((() => {
-        null === dx || void 0 === dx || dx()
-      }), [Gx, dx]), (0, vx.useEffect)((() => {
-        if (Tx || !Ex || !dx) return;
-        const xx = new ResizeObserver((() => {
-          dx()
+        }), [TT, wT]), NT
+      }(wT, VT);
+      (0, rT.useEffect)((() => {
+        null === AT || void 0 === AT || AT()
+      }), [DT, AT]), (0, rT.useEffect)((() => {
+        if (VT || !wT || !AT) return;
+        const TT = new ResizeObserver((() => {
+          AT()
         }));
-        return xx.observe(Ex), Ex.parentElement && xx.observe(Ex.parentElement), () => {
-          xx.disconnect()
+        return TT.observe(wT), wT.parentElement && TT.observe(wT.parentElement), () => {
+          TT.disconnect()
         }
-      }), [Ex, Tx, dx]), (0, vx.useEffect)((() => {
-        Tx && (null === Ex || void 0 === Ex || Ex.scrollIntoView({
+      }), [wT, VT, AT]), (0, rT.useEffect)((() => {
+        VT && (null === wT || void 0 === wT || wT.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [Ex, Tx]);
-      const Rx = (0, vx.useCallback)((xx => {
-        Yx(xx), Kx && (Kx.current = xx)
-      }), [Yx, Kx]);
-      return (0, Bx.createPortal)((0, Px.jsxs)(Px.Fragment, {
-        children: [Gx && (0, Px.jsx)(ax, {
-          rect: Gx,
-          margin: px
-        }), (0, Px.jsxs)("div", {
-          ref: Rx,
-          ...jx({
-            className: rx()("tooltip-container SmallTextLight TutorialStep", fx)
+      }), [wT, VT]);
+      const fT = (0, rT.useCallback)((TT => {
+        RT(TT), dT && (dT.current = TT)
+      }), [RT, dT]);
+      return (0, xT.createPortal)((0, WT.jsxs)(WT.Fragment, {
+        children: [DT && (0, WT.jsx)(uT, {
+          rect: DT,
+          margin: hT
+        }), (0, WT.jsxs)("div", {
+          ref: fT,
+          ...FT({
+            className: yT()("tooltip-container SmallTextLight TutorialStep", GT)
           }),
-          children: [hx, (0, Px.jsx)("div", {
-            ...Zx({
+          children: [mT, (0, WT.jsx)("div", {
+            ...BT({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, cx.l)())
+      }), (0, oT.i)())
     }
-    const tx = (0, vx.forwardRef)((function(xx, Ex) {
+    const kT = (0, rT.forwardRef)((function(TT, wT) {
       let {
-        placement: Hx = "right",
-        children: Kx,
-        ...rx
-      } = xx;
-      const Bx = Yx(rx),
-        ox = (0, vx.useRef)(null),
-        fx = (0, vx.useRef)(null);
-      dx(rx, Bx, ox, fx);
-      const [cx, Tx] = (0, vx.useState)(null), px = Kx.ref, hx = (0, vx.useCallback)((xx => {
-        fx.current = xx, Tx(xx), jx(Ex, xx), jx(px, xx)
-      }), [Ex, px]);
-      return (0, Px.jsxs)(Px.Fragment, {
-        children: [(0, vx.cloneElement)(Kx, {
-          ref: hx
-        }), Bx && (0, Px.jsx)(Rx, {
-          target: cx,
-          placement: Hx,
-          boxRef: ox,
-          children: (0, Px.jsx)(Gx, {
-            ...rx
+        placement: NT = "right",
+        children: dT,
+        ...yT
+      } = TT;
+      const xT = RT(yT),
+        YT = (0, rT.useRef)(null),
+        GT = (0, rT.useRef)(null);
+      AT(yT, xT, YT, GT);
+      const [oT, VT] = (0, rT.useState)(null), hT = dT.ref, mT = (0, rT.useCallback)((TT => {
+        GT.current = TT, VT(TT), FT(wT, TT), FT(hT, TT)
+      }), [wT, hT]);
+      return (0, WT.jsxs)(WT.Fragment, {
+        children: [(0, rT.cloneElement)(dT, {
+          ref: mT
+        }), xT && (0, WT.jsx)(fT, {
+          target: oT,
+          placement: NT,
+          boxRef: YT,
+          children: (0, WT.jsx)(DT, {
+            ...yT
           })
         })]
       })
     }));
 
-    function Ax(xx) {
-      const Ex = Yx(xx),
-        Hx = (0, vx.useRef)(null);
-      return dx(xx, Ex, Hx, null), Ex ? (0, Bx.createPortal)((0, Px.jsx)("div", {
+    function XT(TT) {
+      const wT = RT(TT),
+        NT = (0, rT.useRef)(null);
+      return AT(TT, wT, NT, null), wT ? (0, xT.createPortal)((0, WT.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Px.jsx)("div", {
-          ref: Hx,
+        children: (0, WT.jsx)("div", {
+          ref: NT,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Px.jsx)(Gx, {
-            ...xx
+          children: (0, WT.jsx)(DT, {
+            ...TT
           })
         })
-      }), (0, cx.l)()) : null
+      }), (0, oT.i)()) : null
     }
   },
-  11386: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Px,
-      f: () => hx,
-      i: () => rx.j,
-      m: () => rx.l,
-      p: () => rx.p,
-      s: () => rx.t
+  11402: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => WT,
+      h: () => mT,
+      j: () => yT.j,
+      l: () => yT.k,
+      m: () => yT.l,
+      o: () => yT.m
     });
-    var Kx = Hx(2922),
-      rx = Hx(1497);
-    const vx = xx => {
-        const Ex = [];
-        let Hx = xx;
-        for (; Hx && Hx !== document.body;) {
-          const xx = getComputedStyle(Hx).zIndex;
-          "auto" !== xx && Ex.push(Number(xx) || 0), Hx = Hx.parentElement
+    var dT = NT(2993),
+      yT = NT(1520);
+    const rT = TT => {
+        const wT = [];
+        let NT = TT;
+        for (; NT && NT !== document.body;) {
+          const TT = getComputedStyle(NT).zIndex;
+          "auto" !== TT && wT.push(Number(TT) || 0), NT = NT.parentElement
         }
-        return Ex.reverse()
+        return wT.reverse()
       },
-      Bx = (xx, Ex) => {
-        const Hx = ((xx, Ex) => {
-          const Hx = Math.max(xx.length, Ex.length);
-          for (let vx = 0; vx < Hx; vx++) {
-            var Kx, rx;
-            const Hx = (null !== (Kx = xx[vx]) && void 0 !== Kx ? Kx : 0) - (null !== (rx = Ex[vx]) && void 0 !== rx ? rx : 0);
-            if (0 !== Hx) return Hx
+      xT = (TT, wT) => {
+        const NT = ((TT, wT) => {
+          const NT = Math.max(TT.length, wT.length);
+          for (let rT = 0; rT < NT; rT++) {
+            var dT, yT;
+            const NT = (null !== (dT = TT[rT]) && void 0 !== dT ? dT : 0) - (null !== (yT = wT[rT]) && void 0 !== yT ? yT : 0);
+            if (0 !== NT) return NT
           }
           return 0
-        })(vx(xx), vx(Ex));
-        if (0 !== Hx) return Hx > 0;
-        if (xx.contains(Ex)) return !1;
-        if (Ex.contains(xx)) return !0;
-        const Kx = xx.compareDocumentPosition(Ex);
-        return !!(Kx & Node.DOCUMENT_POSITION_PRECEDING) || !(Kx & Node.DOCUMENT_POSITION_FOLLOWING) && null
+        })(rT(TT), rT(wT));
+        if (0 !== NT) return NT > 0;
+        if (TT.contains(wT)) return !1;
+        if (wT.contains(TT)) return !0;
+        const dT = TT.compareDocumentPosition(wT);
+        return !!(dT & Node.DOCUMENT_POSITION_PRECEDING) || !(dT & Node.DOCUMENT_POSITION_FOLLOWING) && null
       },
-      ox = (xx, Ex) => {
-        var Hx;
-        return null !== (Hx = Bx(xx.root, Ex.root)) && void 0 !== Hx ? Hx : xx.order > Ex.order
+      YT = (TT, wT) => {
+        var NT;
+        return null !== (NT = xT(TT.root, wT.root)) && void 0 !== NT ? NT : TT.order > wT.order
       },
-      fx = (xx, Ex) => Ex.some((Ex => !Ex.contains(xx) && !xx.contains(Ex) && !0 === Bx(Ex, xx)));
-    let cx = null,
-      Tx = null,
-      px = -1;
-    const hx = () => {
-        var xx;
-        const Ex = null === (xx = document.timeline) || void 0 === xx ? void 0 : xx.currentTime,
-          Hx = "number" === typeof Ex ? Ex : null;
-        if (null !== Hx && Hx === Tx && px === (0, rx.e)()) return cx;
-        let vx = null;
-        const Bx = [],
-          hx = [...document.querySelectorAll("[data-pad-covers]")].filter(Kx.r);
-        for (const cx of (0, rx.g)()) {
-          const xx = cx.getRoot(),
-            Ex = !!xx && (0, Kx.r)(xx) && !fx(xx, hx);
-          if (cx.shown && !Ex && Bx.push(cx), cx.shown = Ex, !xx || !Ex) continue;
-          const Hx = {
-            layer: cx,
-            root: xx,
-            order: cx.order
+      GT = (TT, wT) => wT.some((wT => !wT.contains(TT) && !TT.contains(wT) && !0 === xT(wT, TT)));
+    let oT = null,
+      VT = null,
+      hT = -1;
+    const mT = () => {
+        var TT;
+        const wT = null === (TT = document.timeline) || void 0 === TT ? void 0 : TT.currentTime,
+          NT = "number" === typeof wT ? wT : null;
+        if (null !== NT && NT === VT && hT === (0, yT.c)()) return oT;
+        let rT = null;
+        const xT = [],
+          mT = [...document.querySelectorAll("[data-pad-covers]")].filter(dT.q);
+        for (const oT of (0, yT.e)()) {
+          const TT = oT.getRoot(),
+            wT = !!TT && (0, dT.q)(TT) && !GT(TT, mT);
+          if (oT.shown && !wT && xT.push(oT), oT.shown = wT, !TT || !wT) continue;
+          const NT = {
+            layer: oT,
+            root: TT,
+            order: oT.order
           };
-          vx && !ox(Hx, vx) || (vx = Hx)
+          rT && !YT(NT, rT) || (rT = NT)
         }
-        cx = vx, Tx = Hx, px = (0, rx.e)();
-        for (const Kx of Bx)(0, rx.h)(Kx);
-        return cx
+        oT = rT, VT = NT, hT = (0, yT.c)();
+        for (const dT of xT)(0, yT.i)(dT);
+        return oT
       },
-      Px = () => {
-        const xx = hx();
-        return !(null === xx || void 0 === xx || !xx.layer.close) && (xx.layer.close(), Tx = null, !0)
+      WT = () => {
+        const TT = mT();
+        return !(null === TT || void 0 === TT || !TT.layer.close) && (TT.layer.close(), VT = null, !0)
       }
   },
-  37319: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      B: () => gx,
-      D: () => yx,
-      d: () => fx,
-      e: () => wx,
-      f: () => ox,
-      j: () => qx,
-      l: () => Qx,
-      o: () => Rx,
-      p: () => Xx,
-      q: () => Fx,
-      r: () => bx,
-      v: () => Vx,
-      x: () => Ix,
-      y: () => lx
+  37185: (TT, wT, NT) => {
+    NT.d(wT, {
+      A: () => PT,
+      E: () => cT,
+      F: () => qT,
+      d: () => GT,
+      f: () => gT,
+      j: () => YT,
+      k: () => iT,
+      m: () => lT,
+      o: () => fT,
+      r: () => ET,
+      s: () => LT,
+      w: () => UT,
+      x: () => KT,
+      z: () => jT
     });
-    var Kx = Hx(42);
-    const rx = {
+    var dT = NT(46);
+    const yT = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      vx = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      Bx = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      ox = vx.filter((xx => "docsButton" !== xx)),
-      fx = Bx.filter((xx => "aiHelperButton" !== xx)),
-      cx = "codeEditorTutorials",
-      Tx = {
+      rT = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      xT = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      YT = rT.filter((TT => "docsButton" !== TT)),
+      GT = xT.filter((TT => "aiHelperButton" !== TT)),
+      oT = "codeEditorTutorials",
+      VT = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      px = {
+      hT = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let hx = null,
-      Px = null;
-    const Zx = new Set,
-      jx = new Set;
-    let Yx = null;
-    const Sx = new Set,
-      dx = new Set;
+    let mT = null,
+      WT = null;
+    const BT = new Set,
+      FT = new Set;
+    let RT = null;
+    const ST = new Set,
+      AT = new Set;
 
-    function Gx() {
-      dx.forEach((xx => {
-        xx()
+    function DT() {
+      AT.forEach((TT => {
+        TT()
       }))
     }
 
-    function ux() {
-      if (!hx) {
-        const xx = Kx.j.getItem(cx);
-        hx = {
+    function MT() {
+      if (!mT) {
+        const TT = dT.i.getItem(oT);
+        mT = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof xx && null !== xx ? xx : {}
+          ..."object" === typeof TT && null !== TT ? TT : {}
         }
       }
-      return hx
+      return mT
     }
 
-    function ax(xx) {
-      const Ex = ux();
-      Ex[xx] || (hx = {
-        ...Ex,
-        [xx]: !0
-      }, Kx.j.setItem(cx, hx))
+    function uT(TT) {
+      const wT = MT();
+      wT[TT] || (mT = {
+        ...wT,
+        [TT]: !0
+      }, dT.i.setItem(oT, mT))
     }
 
-    function Rx(xx) {
-      return "docsOverview" === xx ? vx : "aiHelperOverview" === xx ? Bx : Px ? rx[Px] : []
+    function fT(TT) {
+      return "docsOverview" === TT ? rT : "aiHelperOverview" === TT ? xT : WT ? yT[WT] : []
     }
 
-    function tx(xx) {
-      return ("worldCodeButton" !== xx || !ux().worldCodeIntroShown) && !Sx.has(xx)
+    function kT(TT) {
+      return ("worldCodeButton" !== TT || !MT().worldCodeIntroShown) && !ST.has(TT)
     }
 
-    function Ax(xx) {
-      var Ex;
-      return (null === (Ex = Yx) || void 0 === Ex ? void 0 : Ex.name) === xx ? Yx.stepsDone : Zx
+    function XT(TT) {
+      var wT;
+      return (null === (wT = RT) || void 0 === wT ? void 0 : wT.name) === TT ? RT.stepsDone : BT
     }
 
-    function bx(xx, Ex) {
-      if (! function(xx) {
-          return Yx ? Yx.name === xx : "welcome" === xx
-        }(xx) || !tx(Ex) || Ax(xx).has(Ex)) return !1;
-      if (Yx) return !0;
-      const Hx = Tx[Ex];
-      return Hx ? !ux()[Hx] || jx.has(Ex) : !ux()[px[xx]]
+    function UT(TT, wT) {
+      if (! function(TT) {
+          return RT ? RT.name === TT : "welcome" === TT
+        }(TT) || !kT(wT) || XT(TT).has(wT)) return !1;
+      if (RT) return !0;
+      const NT = VT[wT];
+      return NT ? !MT()[NT] || FT.has(wT) : !MT()[hT[TT]]
     }
 
-    function Qx(xx) {
-      var Ex;
-      return null !== (Ex = Rx(xx).find((Ex => bx(xx, Ex)))) && void 0 !== Ex ? Ex : null
+    function lT(TT) {
+      var wT;
+      return null !== (wT = fT(TT).find((wT => UT(TT, wT)))) && void 0 !== wT ? wT : null
     }
 
-    function nx(xx) {
-      var Ex;
-      ax(px[xx]), (null === (Ex = Yx) || void 0 === Ex ? void 0 : Ex.name) === xx && (Yx = null)
+    function bT(TT) {
+      var wT;
+      uT(hT[TT]), (null === (wT = RT) || void 0 === wT ? void 0 : wT.name) === TT && (RT = null)
     }
 
-    function wx(xx) {
-      const Ex = (Yx ? [Yx.name] : ["welcome", "docsOverview"]).find((Ex => Qx(Ex) === xx));
-      if (!Ex) return;
-      Ax(Ex).add(xx);
-      const Hx = Tx[xx];
-      Hx && (ax(Hx), Yx || jx.add(xx)), null === Qx(Ex) && nx(Ex), Gx()
+    function gT(TT) {
+      const wT = (RT ? [RT.name] : ["welcome", "docsOverview"]).find((wT => lT(wT) === TT));
+      if (!wT) return;
+      XT(wT).add(TT);
+      const NT = VT[TT];
+      NT && (uT(NT), RT || FT.add(TT)), null === lT(wT) && bT(wT), DT()
     }
 
-    function Dx(xx, Ex) {
-      const Hx = Rx(xx),
-        Kx = Ax(xx);
-      for (let rx = Hx.indexOf(Ex) - 1; rx >= 0; rx--)
-        if (Kx.has(Hx[rx]) && tx(Hx[rx])) return Hx[rx];
+    function eT(TT, wT) {
+      const NT = fT(TT),
+        dT = XT(TT);
+      for (let yT = NT.indexOf(wT) - 1; yT >= 0; yT--)
+        if (dT.has(NT[yT]) && kT(NT[yT])) return NT[yT];
       return null
     }
 
-    function Fx(xx, Ex) {
-      return null !== Dx(xx, Ex)
+    function LT(TT, wT) {
+      return null !== eT(TT, wT)
     }
 
-    function Xx(xx, Ex) {
-      const Hx = Dx(xx, Ex);
-      Hx && (Ax(xx).delete(Hx), Gx())
+    function ET(TT, wT) {
+      const NT = eT(TT, wT);
+      NT && (XT(TT).delete(NT), DT())
     }
 
-    function qx(xx) {
-      nx(xx), "welcome" === xx && Rx("welcome").forEach((xx => {
-        const Ex = Tx[xx];
-        Ex && ax(Ex)
-      })), Gx()
+    function iT(TT) {
+      bT(TT), "welcome" === TT && fT("welcome").forEach((TT => {
+        const wT = VT[TT];
+        wT && uT(wT)
+      })), DT()
     }
 
-    function gx(xx) {
-      Yx = {
-        name: xx,
+    function cT(TT) {
+      RT = {
+        name: TT,
         stepsDone: new Set
-      }, Gx()
+      }, DT()
     }
 
-    function Vx() {
-      (Yx || 0 !== Zx.size || 0 !== jx.size) && (Yx = null, Zx.clear(), jx.clear(), Gx())
+    function KT() {
+      (RT || 0 !== BT.size || 0 !== FT.size) && (RT = null, BT.clear(), FT.clear(), DT())
     }
 
-    function Ix(xx, Ex) {
-      const Hx = Ex ? xx : Px === xx ? null : Px;
-      Hx !== Px && (Px = Hx, Gx())
+    function jT(TT, wT) {
+      const NT = wT ? TT : WT === TT ? null : WT;
+      NT !== WT && (WT = NT, DT())
     }
 
-    function lx(xx, Ex) {
-      Sx.has(xx) === Ex && (Ex ? Sx.delete(xx) : Sx.add(xx), Gx())
+    function PT(TT, wT) {
+      ST.has(TT) === wT && (wT ? ST.delete(TT) : ST.add(TT), DT())
     }
 
-    function yx(xx) {
-      return dx.add(xx), () => {
-        dx.delete(xx)
+    function qT(TT) {
+      return AT.add(TT), () => {
+        AT.delete(TT)
       }
     }
   },
-  8916: () => {}
+  8915: () => {}
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

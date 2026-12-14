@@ -458,7 +458,7 @@
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard.StudioMetricCardTopRank {
-  border-color: var(--studioTopRankColour)
+  --boxEdgeColour: var(--studioTopRankColour)
 }
 
 .StudioMetricsTab .StudioMetricsGrid .StudioMetricCard.StudioMetricCardTopRank .StudioMetricCardValue {

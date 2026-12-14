@@ -597,7 +597,7 @@ html.TouchHotbar body {
 
 html.TouchHotbarKeysAbove.TouchHotbarHasBag body,
 html.TouchHotbarKeysAbove.TouchHotbarHasShop body {
-  --touch-hotbar-open-keys-reach: calc(var(--touch-hotbar-slots-top) + 10px + 1.9rem + clamp(40px, 5.5rem, 52px)*2)
+  --touch-hotbar-open-keys-reach: min(calc(var(--touch-hotbar-slots-top) + 10px + 1.9rem + clamp(40px, 5.5rem, 52px)*2), max(var(--touch-hotbar-bars-reach, 0px), var(--touch-hotbar-moved-keys-reach, 100vh)))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -1454,7 +1454,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
   color: #fff;
   flex-grow: 1;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 500;
   min-width: 0;
   outline: none;
   padding: .25rem .5rem
@@ -1542,6 +1542,7 @@ html.TouchHotbar:not(.TouchHotbarKeysAbove):not(.HudMove-inventory):not(.HudLock
   display: flex;
   flex-direction: column-reverse;
   font-size: 1rem;
+  font-weight: 500;
   gap: .2rem;
   overflow-y: auto;
   scroll-behavior: smooth;
@@ -3561,10 +3562,6 @@ html.TouchHotbar .TouchComponentsButtons {
   width: 100%
 }
 
-.SeasonPassRespawnBanner.Box {
-  border-width: 2px
-}
-
 .SeasonPassRespawnBanner .SeasonPassRespawnBannerGained {
   text-wrap: balance;
   color: #ffb914;
@@ -4348,8 +4345,8 @@ html.TouchHotbar .TouchComponentsButtons {
 }
 
 .Killfeed .IndividualKillWrapper {
+  --boxArt: var(--killfeedBackground);
   align-items: center;
-  background: var(--killfeedBackground);
   color: #fff;
   display: flex;
   font-size: 1.5vmin;
@@ -4687,6 +4684,13 @@ html.TouchHotbar .TouchComponentsButtons {
 @media(orientation:portrait)and (max-width:600px) {
   .InGameUi:has(.TouchMovementWrapper:not(.Hidden) .TouchSprintHit.AtHome) .BottomLeftElements.Touch>.EffectInfosWrapper {
     --sprint-bottom: clamp(0px, max(var(--sprint-home-bottom) - var(--sprint-key)/2, var(--sprint-bars-reach, 0px) + 4px), var(--hud-viewport-height) - var(--sprint-key))
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  html:not(.HudMove-effects) .InGameUi:has(.TouchMovementWrapper:not(.Hidden, .UnderInventory) .Joystick.AtFloatingSpot) .BottomLeftElements.Touch>.EffectInfosWrapper {
+    left: max(.75rem, calc(15vw + var(--floating-stick-size, 100px) + 8px) - var(--hud-inset-left));
+    max-width: max(10rem*var(--effects-scale), 50vw - 1.5rem - max(calc(15vw + var(--floating-stick-size, 100px) + 8px), var(--hud-inset-left) + .75rem))
   }
 }
 
@@ -5635,18 +5639,17 @@ html.TouchHotbar .TouchComponentsButtons {
 
 .PlayerNameField .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
   background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
-  background-position: left var(--oldUiFlat, .15rem) top 0, left var(--oldUiFlat, .15rem) bottom calc(.25em + var(--oldUiEdge, .2rem)), left 0 top var(--oldUiFlat, .15rem), right 0 top var(--oldUiFlat, .15rem);
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
   background-repeat: no-repeat;
-  background-size: calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), calc(100% - var(--oldUiFlat, .15rem)) var(--oldUiFlat, .15rem), var(--oldUiFlat, .15rem) calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2), 0 calc(100% - .25em - var(--oldUiEdge, .2rem) - var(--oldUiFlat, .15rem)*2);
-  border-width: var(--oldUiEdge, .2rem);
-  border-bottom-width: 0;
-  box-shadow: inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540;
-  padding-bottom: calc(.25em + var(--oldUiEdge, .2rem))
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
 }
 
 .PlayerNameField .PlayerSearch .PlayerSearchInput:has(+.NewButton):focus {
   --inputSlabEdge: #ffb914;
-  box-shadow: inset calc(var(--oldUiEdge, .2rem)*-1) 0 0 0 #ffb914, inset 0 calc(var(--oldUiEdge, .2rem)*-1) 0 0 #ffb914, inset 0 calc(-.25em + var(--oldUiEdge, .2rem)*-1) 0 0 #1d2540
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
 }
 
 .PlayerNameField .PlayerSearch .PlayerSearchInput:has(+.NewButton) {

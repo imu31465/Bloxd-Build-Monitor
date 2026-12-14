@@ -1,19 +1,69 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  64937: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      lodCubePixelShaderWGSL: () => Bx
+  64066: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      installImageBitmapTextureLoader: () => oT
     });
-    var Kx = Hx(41401);
-    const rx = "lodCubePixelShader",
-      vx = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_cube<f32>;uniform lod: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let uv=fragmentInputs.vUV*2.0-1.0;\n#ifdef POSITIVEX\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(1.001,uv.y,uv.x),uniforms.lod);\n#endif\n#ifdef NEGATIVEX\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(-1.001,uv.y,uv.x),uniforms.lod);\n#endif\n#ifdef POSITIVEY\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv.y,1.001,uv.x),uniforms.lod);\n#endif\n#ifdef NEGATIVEY\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv.y,-1.001,uv.x),uniforms.lod);\n#endif\n#ifdef POSITIVEZ\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv,1.001),uniforms.lod);\n#endif\n#ifdef NEGATIVEZ\nfragmentOutputs.color=textureSampleLevel(textureSampler,textureSamplerSampler,vec3f(uv,-1.001),uniforms.lod);\n#endif\nif (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    Kx.d.ShadersStoreWGSL[rx] || (Kx.d.ShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+    var dT = NT(41186),
+      yT = NT(41358);
+    (0, yT.p)();
+    var rT = NT(5755);
+
+    function xT(TT, wT) {
+      if ("string" === typeof TT) {
+        const NT = (0, rT.n)(TT);
+        return NT ? new Blob([(0, rT.c)(NT.base64)], {
+          type: NT.mimeType || wT
+        }) : null
+      }
+      return TT instanceof Blob ? TT : new Blob([TT], {
+        type: wT
+      })
+    }
+    const YT = function(TT, wT, NT, dT) {
+      let rT, YT = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+        GT = arguments.length > 5 ? arguments[5] : void 0,
+        oT = arguments.length > 6 ? arguments[6] : void 0;
+      try {
+        rT = xT(TT, YT)
+      } catch {
+        rT = null
+      }
+      return rT ? (createImageBitmap(rT, {
+        premultiplyAlpha: "none",
+        colorSpaceConversion: "none",
+        ...GT
+      }).then((TT => {
+        wT(TT)
+      }), (() => {
+        (0, yT.k)(TT, wT, NT, dT, YT, GT, oT)
+      })), null) : (0, yT.k)(TT, wT, NT, dT, YT, GT, oT)
+    };
+    let GT = "idle";
+
+    function oT() {
+      "idle" === GT && "function" === typeof createImageBitmap && (GT = "pending", async function() {
+        const TT = document.createElement("canvas");
+        TT.width = 1, TT.height = 2;
+        const wT = TT.getContext("2d");
+        if (!wT) throw new Error("2d context unavailable");
+        wT.fillStyle = "#f00", wT.fillRect(0, 0, 1, 1), wT.fillStyle = "#0f0", wT.fillRect(0, 1, 1, 1);
+        const NT = xT(TT.toDataURL(), "");
+        if (!NT) throw new Error("toDataURL did not produce a base64 data URL");
+        const dT = await createImageBitmap(NT, {
+          premultiplyAlpha: "none",
+          colorSpaceConversion: "none",
+          imageOrientation: "flipY"
+        });
+        wT.drawImage(dT, 0, 0);
+        const yT = wT.getImageData(0, 0, 1, 1).data;
+        return yT[1] > yT[0]
+      }().catch((() => (GT = "idle", !1))).then((TT => {
+        "pending" === GT && (GT = "concluded"), TT && (dT.e.loadImage = YT)
+      })))
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

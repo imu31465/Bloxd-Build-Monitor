@@ -1,40 +1,40 @@
 export const id = 102;
 export const ids = [102];
 export const modules = {
-  41303: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => fx,
-      g: () => rx,
-      i: () => Kx,
-      j: () => cx,
-      m: () => Tx,
-      o: () => vx,
-      r: () => Bx
+  41090: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => GT,
+      g: () => yT,
+      j: () => dT,
+      m: () => oT,
+      o: () => VT,
+      q: () => rT,
+      r: () => xT
     });
-    const Kx = 52 == Hx.j ? [0, -.55, .15] : null,
-      rx = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
+    const dT = 52 == NT.j ? [0, -.55, .15] : null,
+      yT = ["Off Roader", "Hovercraft", "Armored Car", "Motorcycle", "Muscle Car", "Truck", "Monster Truck", "F1 Racer", "Police Interceptor", "Amphibious Buggy", "City Mini"];
 
-    function vx(xx) {
-      return `Car Dash ${xx} Silhouette`
+    function rT(TT) {
+      return `Car Dash ${TT} Silhouette`
     }
 
-    function Bx(xx) {
-      return ox(vx(xx))
+    function xT(TT) {
+      return YT(rT(TT))
     }
 
-    function ox(xx) {
-      return `INTERNAL_MESH_Dash ${xx.replace(/^Car Dash /,"")}`
+    function YT(TT) {
+      return `INTERNAL_MESH_Dash ${TT.replace(/^Car Dash /,"")}`
     }
-    const fx = 5;
+    const GT = 5;
 
-    function cx(xx) {
-      return `Car Dash Driver ${xx}`
+    function oT(TT) {
+      return `Car Dash Driver ${TT}`
     }
 
-    function Tx(xx) {
-      return ox(cx(xx))
+    function VT(TT) {
+      return YT(oT(TT))
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);

@@ -1,105 +1,77 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  54274: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      c: () => Bx
+  54116: (TT, wT, NT) => {
+    NT.d(wT, {
+      c: () => xT
     });
-    var Kx = Hx(41401);
-    const rx = "clipPlaneVertex",
-      vx = "#ifdef CLIPPLANE\nvertexOutputs.fClipDistance=dot(worldPos,uniforms.vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nvertexOutputs.fClipDistance2=dot(worldPos,uniforms.vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nvertexOutputs.fClipDistance3=dot(worldPos,uniforms.vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nvertexOutputs.fClipDistance4=dot(worldPos,uniforms.vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nvertexOutputs.fClipDistance5=dot(worldPos,uniforms.vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nvertexOutputs.fClipDistance6=dot(worldPos,uniforms.vClipPlane6);\n#endif\n";
-    Kx.d.IncludesShadersStoreWGSL[rx] || (Kx.d.IncludesShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+    var dT = NT(41167);
+    const yT = "clipPlaneFragment",
+      rT = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
+    const xT = {
+      name: yT,
+      shader: rT
     }
   },
-  54239: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      e: () => Bx
+  54102: (TT, wT, NT) => {
+    NT.d(wT, {
+      b: () => xT
     });
-    var Kx = Hx(41401);
-    const rx = "clipPlaneVertexDeclaration",
-      vx = "#ifdef CLIPPLANE\nuniform vClipPlane: vec4<f32>;varying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nuniform vClipPlane2: vec4<f32>;varying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nuniform vClipPlane3: vec4<f32>;varying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nuniform vClipPlane4: vec4<f32>;varying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nuniform vClipPlane5: vec4<f32>;varying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nuniform vClipPlane6: vec4<f32>;varying fClipDistance6: f32;\n#endif\n";
-    Kx.d.IncludesShadersStoreWGSL[rx] || (Kx.d.IncludesShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+    var dT = NT(41167);
+    const yT = "clipPlaneFragmentDeclaration",
+      rT = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
+    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
+    const xT = {
+      name: yT,
+      shader: rT
     }
   },
-  54277: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
+  54131: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => xT
     });
-    var Kx = Hx(41401);
-    const rx = "fogVertex",
-      vx = "#ifdef FOG\n#ifdef SCENE_UBO\nvertexOutputs.vFogDistance=(scene.view*worldPos).xyz;\n#else\nvertexOutputs.vFogDistance=(uniforms.view*worldPos).xyz;\n#endif\n#endif\n";
-    Kx.d.IncludesShadersStoreWGSL[rx] || (Kx.d.IncludesShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+    var dT = NT(41167);
+    const yT = "fogFragment",
+      rT = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
+    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
+    const xT = {
+      name: yT,
+      shader: rT
     }
   },
-  54244: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      b: () => Bx
+  54109: (TT, wT, NT) => {
+    NT.d(wT, {
+      e: () => xT
     });
-    var Kx = Hx(41401);
-    const rx = "fogVertexDeclaration",
-      vx = "#ifdef FOG\nvarying vFogDistance: vec3f;\n#endif\n";
-    Kx.d.IncludesShadersStoreWGSL[rx] || (Kx.d.IncludesShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
+    var dT = NT(41167);
+    const yT = "fogFragmentDeclaration",
+      rT = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
+    const xT = {
+      name: yT,
+      shader: rT
     }
   },
-  54252: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
+  54342: (TT, wT, NT) => {
+    NT.r(wT), NT.d(wT, {
+      colorPixelShader: () => hT
     });
-    var Kx = Hx(41401);
-    const rx = "logDepthDeclaration",
-      vx = "#ifdef LOGARITHMICDEPTH\nuniform logarithmicDepthConstant: f32;varying vFragmentDepth: f32;\n#endif\n";
-    Kx.d.IncludesShadersStoreWGSL[rx] || (Kx.d.IncludesShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
-    }
-  },
-  54287: (xx, Ex, Hx) => {
-    Hx.d(Ex, {
-      d: () => Bx
-    });
-    var Kx = Hx(41401);
-    const rx = "logDepthVertex",
-      vx = "#ifdef LOGARITHMICDEPTH\nvertexOutputs.vFragmentDepth=1.0+vertexOutputs.position.w;vertexOutputs.position.z=log2(max(0.000001,vertexOutputs.vFragmentDepth))*uniforms.logarithmicDepthConstant;\n#endif\n";
-    Kx.d.IncludesShadersStoreWGSL[rx] || (Kx.d.IncludesShadersStoreWGSL[rx] = vx);
-    const Bx = {
-      name: rx,
-      shader: vx
-    }
-  },
-  66713: (xx, Ex, Hx) => {
-    Hx.r(Ex), Hx.d(Ex, {
-      skyVertexShaderWGSL: () => Px
-    });
-    var Kx = Hx(41401),
-      rx = Hx(54252),
-      vx = Hx(54239),
-      Bx = Hx(54244),
-      ox = Hx(54274),
-      fx = Hx(54287),
-      cx = Hx(54277);
-    const Tx = "skyVertexShader",
-      px = "attribute position: vec3f;\n#ifdef VERTEXCOLOR\nattribute color: vec4f;\n#endif\nuniform world: mat4x4f;uniform view: mat4x4f;uniform viewProjection: mat4x4f;\n#ifdef POINTSIZE\nuniform pointSize: f32;\n#endif\nvarying vPositionW: vec3f;\n#ifdef VERTEXCOLOR\nvarying vColor: vec4f;\n#endif\n#include<logDepthDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.position=uniforms.viewProjection*uniforms.world* vec4f(vertexInputs.position,1.0);var worldPos: vec4f=uniforms.world* vec4f(vertexInputs.position,1.0);vertexOutputs.vPositionW= worldPos.xyz;\n#include<clipPlaneVertex>\n#include<logDepthVertex>\n#include<fogVertex>\n#ifdef VERTEXCOLOR\nvertexOutputs.vColor=vertexInputs.color;\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    Kx.d.ShadersStoreWGSL[Tx] || (Kx.d.ShadersStoreWGSL[Tx] = px);
-    const hx = [rx.d, vx.e, Bx.b, ox.c, fx.d, cx.d];
-    for (const Zx of hx) Kx.d.IncludesShadersStoreWGSL[Zx.name] || (Kx.d.IncludesShadersStoreWGSL[Zx.name] = Zx.shader);
-    const Px = {
-      name: Tx,
-      shader: px
+    var dT = NT(41167),
+      yT = NT(54102),
+      rT = NT(54109),
+      xT = NT(54116),
+      YT = NT(54131);
+    const GT = "colorPixelShader",
+      oT = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vec4 vColor;\n#else\nuniform vec4 color;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\ngl_FragColor=vColor;\n#else\ngl_FragColor=color;\n#endif\n#include<fogFragment>(color,gl_FragColor)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    dT.e.ShadersStore[GT] || (dT.e.ShadersStore[GT] = oT);
+    const VT = [yT.b, rT.e, xT.c, YT.e];
+    for (const mT of VT) dT.e.IncludesShadersStore[mT.name] || (dT.e.IncludesShadersStore[mT.name] = mT.shader);
+    const hT = {
+      name: GT,
+      shader: oT
     }
   }
 };
 Object.freeze(modules);
-for (const xx in modules) Object.freeze(modules[xx]);
+for (const TT in modules) Object.freeze(modules[TT]);
