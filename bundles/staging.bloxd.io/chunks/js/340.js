@@ -1,29 +1,29 @@
 export const id = 340;
 export const ids = [340];
 export const modules = {
-  43449: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      blankPhotoCode: () => ap,
-      reportBlankPhoto: () => Bp
+  43698: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      blankPhotoCode: () => VY,
+      reportBlankPhoto: () => yY
     });
-    var Zp = gp(2397),
-      Tp = gp(1678),
-      zp = gp(106),
-      Op = gp(1008),
-      Dp = gp(6564);
+    var lY = bY(2345),
+      HY = bY(1636),
+      vY = bY(105),
+      qY = bY(991),
+      BY = bY(6550);
 
-    function ap(pp, op, gp, Zp, Tp) {
-      return `${pp}-${op}-${null===gp?"noloss":gp>=Zp?"loss_photo":`loss_${(0,Dp.i)(Zp-gp)}`}-${Tp}`
+    function VY(YY, QY, bY, lY, HY) {
+      return `${YY}-${QY}-${null===bY?"noloss":bY>=lY?"loss_photo":`loss_${(0,BY.g)(lY-bY)}`}-${HY}`
     }
 
-    function Bp(pp, op, gp, Dp) {
-      var Bp, Ip;
-      const lp = (0, zp.getOperatingSystem)(),
-        bp = "ios" === lp ? `ios_${(0,Op.b)()}` : lp,
-        jp = ap(null !== (Bp = null === (Ip = (0, Tp.N)().gameRender()) || void 0 === Ip ? void 0 : Ip.renderer) && void 0 !== Bp ? Bp : "unknown", bp, Dp, gp, op);
-      (0, Zp.reportClientError)("photo_blank", new Error(`Screenshot mode's photo came out blank ${pp} times on ${(0,zp.getBrowserName)()}, then ${op}`), jp)
+    function yY(YY, QY, bY, BY) {
+      var yY, pY;
+      const ZY = (0, vY.getOperatingSystem)(),
+        fY = "ios" === ZY ? `ios_${(0,qY.b)()}` : ZY,
+        CY = VY(null !== (yY = null === (pY = (0, HY.Y)().gameRender()) || void 0 === pY ? void 0 : pY.renderer) && void 0 !== yY ? yY : "unknown", fY, BY, bY, QY);
+      (0, lY.reportClientError)("photo_blank", new Error(`Screenshot mode's photo came out blank ${YY} times on ${(0,vY.getBrowserName)()}, then ${QY}`), CY)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

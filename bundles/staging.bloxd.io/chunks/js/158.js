@@ -1,19 +1,19 @@
 export const id = 158;
 export const ids = [158];
 export const modules = {
-  9091: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      g: () => Tp,
-      h: () => zp
+  9267: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY,
+      d: () => HY,
+      e: () => vY
     });
-    var Zp = gp(1190);
-    class Tp extends Error {
-      constructor(pp) {
-        super("The game server didn't answer in time"), this.leg = pp, this.name = "SeatRequestTimedOut"
+    var lY = bY(1180);
+    class HY extends Error {
+      constructor(YY) {
+        super("The game server didn't answer in time"), this.leg = YY, this.name = "SeatRequestTimedOut"
       }
     }
-    const zp = new class {
+    const vY = new class {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -25,185 +25,185 @@ export const modules = {
       }
       add() {
         this.count++;
-        for (const pp of this.waiting) pp()
+        for (const YY of this.waiting) YY()
       }
       remove() {
         this.count--
       }
-      whenSlow(pp) {
-        return this.count > 0 || pp.aborted ? Promise.resolve(!pp.aborted) : new Promise((op => {
-          const gp = () => {
-            this.waiting.delete(gp), op(!pp.aborted)
+      whenSlow(YY) {
+        return this.count > 0 || YY.aborted ? Promise.resolve(!YY.aborted) : new Promise((QY => {
+          const bY = () => {
+            this.waiting.delete(bY), QY(!YY.aborted)
           };
-          this.waiting.add(gp), pp.addEventListener("abort", gp, {
+          this.waiting.add(bY), YY.addEventListener("abort", bY, {
             once: !0
           })
         }))
       }
     };
-    class Op {
-      constructor(pp) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new Zp.b(45e3, pp), this.slow = new Zp.b(8e3, (() => {
-          this.countedSlow = !0, zp.add()
+    class qY {
+      constructor(YY) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new lY.d(45e3, YY), this.slow = new lY.d(8e3, (() => {
+          this.countedSlow = !0, vY.add()
         }))
       }
       restart() {
-        zp.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+        vY.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
       }
       stop() {
         this.timeout.stop(), this.slow.stop(), this.uncountSlow()
       }
       answered() {
-        this.stop(), zp.answer()
+        this.stop(), vY.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), zp.answer()
+        this.slow.stop(), this.uncountSlow(), vY.answer()
       }
       uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, zp.remove())
+        this.countedSlow && (this.countedSlow = !1, vY.remove())
       }
     }
   },
-  40561: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp,
-      f: () => Tp,
-      j: () => zp
+  40804: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY,
+      e: () => HY,
+      f: () => vY
     });
-    const Zp = 1024,
-      Tp = 1024 * Zp;
+    const lY = 1024,
+      HY = 1024 * lY;
 
-    function zp(pp) {
-      return (pp / Tp).toFixed(1)
+    function vY(YY) {
+      return (YY / HY).toFixed(1)
     }
   },
-  40835: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp,
-      f: () => ap,
-      g: () => Dp,
-      h: () => Op,
-      j: () => Bp,
-      m: () => Ip
+  41043: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY,
+      g: () => VY,
+      k: () => BY,
+      m: () => qY,
+      n: () => yY,
+      o: () => pY
     });
-    var Zp = gp(937);
-    const Tp = 32 * gp(40561).f,
-      zp = 6144,
-      Op = 4608,
-      Dp = 512,
-      ap = function() {
-        const pp = bp(Zp.e.maxChunkHorizAddDistance + 1, Zp.e.maxChunkVertAddDistance + 1);
-        let op = pp;
-        for (; lp(op) < pp;) op++;
-        return op
+    var lY = bY(912);
+    const HY = 32 * bY(40804).e,
+      vY = 6144,
+      qY = 4608,
+      BY = 512,
+      VY = function() {
+        const YY = fY(lY.f.maxChunkHorizAddDistance + 1, lY.f.maxChunkVertAddDistance + 1);
+        let QY = YY;
+        for (; ZY(QY) < YY;) QY++;
+        return QY
       }();
 
-    function Bp(pp) {
-      return Math.floor(Tp * pp / zp)
+    function yY(YY) {
+      return Math.floor(HY * YY / vY)
     }
 
-    function Ip(pp) {
-      const op = lp(pp);
-      let gp = Zp.e.maxChunkHorizAddDistance,
-        Tp = Zp.e.maxChunkVertAddDistance;
-      if (bp(gp + 1, Tp + 1) <= op) return null;
-      for (; bp(gp + 1, Tp + 1) > op && (gp > 0 || Tp > 0);) gp > Tp ? gp-- : Tp--;
+    function pY(YY) {
+      const QY = ZY(YY);
+      let bY = lY.f.maxChunkHorizAddDistance,
+        HY = lY.f.maxChunkVertAddDistance;
+      if (fY(bY + 1, HY + 1) <= QY) return null;
+      for (; fY(bY + 1, HY + 1) > QY && (bY > 0 || HY > 0);) bY > HY ? bY-- : HY--;
       return {
-        horizontal: gp,
-        vertical: Tp
+        horizontal: bY,
+        vertical: HY
       }
     }
 
-    function lp(pp) {
-      return pp - Math.floor(pp / 6)
+    function ZY(YY) {
+      return YY - Math.floor(YY / 6)
     }
 
-    function bp(pp, op) {
-      const gp = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && op >= 2 && pp >= 2.5,
-        Zp = Math.max(pp, op);
-      let Tp = 0;
-      for (let zp = -Zp; zp <= Zp; zp++)
-        for (let Op = -Zp; Op <= Zp; Op++)
-          for (let Dp = -Zp; Dp <= Zp; Dp++) jp(pp, op, zp, gp && 1 === Math.abs(Op) ? 0 : Op, Dp) && Tp++;
-      return Tp
+    function fY(YY, QY) {
+      const bY = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && QY >= 2 && YY >= 2.5,
+        lY = Math.max(YY, QY);
+      let HY = 0;
+      for (let vY = -lY; vY <= lY; vY++)
+        for (let qY = -lY; qY <= lY; qY++)
+          for (let BY = -lY; BY <= lY; BY++) CY(YY, QY, vY, bY && 1 === Math.abs(qY) ? 0 : qY, BY) && HY++;
+      return HY
     }
 
-    function jp(pp, op, gp, Zp, Tp) {
-      const zp = gp * gp + Tp * Tp;
-      return pp === op ? zp + Zp * Zp <= pp * pp : pp > op ? Math.abs(Zp) <= op && zp + Zp * Zp <= pp * pp : zp <= pp * pp && zp + Zp * Zp <= op * op
+    function CY(YY, QY, bY, lY, HY) {
+      const vY = bY * bY + HY * HY;
+      return YY === QY ? vY + lY * lY <= YY * YY : YY > QY ? Math.abs(lY) <= QY && vY + lY * lY <= YY * YY : vY <= YY * YY && vY + lY * lY <= QY * QY
     }
   },
-  40843: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Ap,
-      k: () => vp,
-      n: () => rp,
-      r: () => Rp,
-      w: () => bp
+  41053: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => rY,
+      g: () => AY,
+      h: () => eY,
+      k: () => mY,
+      p: () => fY
     });
-    var Zp = gp(40561),
-      Tp = gp(40835);
-    const zp = 64 * Zp.c,
-      Op = 40 * Zp.f,
-      Dp = 36 * Zp.f,
-      ap = 20 * Zp.f,
-      Bp = 2 * Zp.f,
-      Ip = 5 * Zp.f;
+    var lY = bY(40804),
+      HY = bY(41043);
+    const vY = 64 * lY.c,
+      qY = 40 * lY.e,
+      BY = 36 * lY.e,
+      VY = 20 * lY.e,
+      yY = 2 * lY.e,
+      pY = 5 * lY.e;
 
-    function lp(pp) {
-      return "footprint" !== pp && "gcPressure" !== pp
+    function ZY(YY) {
+      return "footprint" !== YY && "gcPressure" !== YY
     }
 
-    function bp(pp) {
-      return lp(pp) ? "wasm memory was refused" : "gcPressure" === pp ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function fY(YY) {
+      return ZY(YY) ? "wasm memory was refused" : "gcPressure" === YY ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const jp = 2 * Zp.f,
-      qp = 4 * Zp.f,
-      Cp = 35 * Zp.f + jp + qp,
-      ip = 6.5 * Zp.f,
-      Up = 132.5 * Zp.c;
+    const CY = 2 * lY.e,
+      oY = 4 * lY.e,
+      FY = 35 * lY.e + CY + oY,
+      xY = 6.5 * lY.e,
+      KY = 132.5 * lY.c;
 
-    function rp(pp) {
-      const op = ip + (0, Tp.j)(pp) + pp * Up;
-      return Math.ceil((2 * Cp + op) / zp) * zp
+    function eY(YY) {
+      const QY = xY + (0, HY.n)(YY) + YY * KY;
+      return Math.ceil((2 * FY + QY) / vY) * vY
     }
-    rp(Tp.e), Zp.f, Zp.f, Zp.f;
-    const dp = {
-        targetBytes: Op,
-        leastBytes: ap
+    eY(HY.c), lY.e, lY.e, lY.e;
+    const DY = {
+        targetBytes: qY,
+        leastBytes: VY
       },
-      Vp = {
-        targetBytes: Dp,
-        leastBytes: ap
+      GY = {
+        targetBytes: BY,
+        leastBytes: VY
       };
 
-    function vp(pp) {
-      return pp >= Tp.e ? dp : Vp
+    function AY(YY) {
+      return YY >= HY.c ? DY : GY
     }
-    const Sp = 2 * zp;
+    const LY = 2 * vY;
 
-    function Rp(pp, op, gp) {
-      return pp + op + Sp > gp
+    function mY(YY, QY, bY) {
+      return YY + QY + LY > bY
     }
-    const Fp = {
+    const PY = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? pp => {
-        requestIdleCallback(pp)
+      requestIdle: "function" === typeof requestIdleCallback ? YY => {
+        requestIdleCallback(YY)
       } : null
     };
-    class Ap {
-      constructor(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fp;
-        this.memory = pp, this.readPeakStoredChunks = op, this.onError = gp, this.clock = Zp, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class rY {
+      constructor(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : PY;
+        this.memory = YY, this.readPeakStoredChunks = QY, this.onError = bY, this.clock = lY, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(pp, op, gp) {
+      setShed(YY, QY, bY) {
         this.shedding = {
-          shed: pp,
-          bl: op,
-          readDistanceInUse: gp
+          shed: YY,
+          HZ: QY,
+          readDistanceInUse: bY
         }
       }
       get shedCount() {
@@ -212,195 +212,195 @@ export const modules = {
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(pp) {
-        this.footprint = pp
+      setFootprint(YY) {
+        this.footprint = YY
       }
-      setGcPressure(pp) {
+      setGcPressure(YY) {
         this.gcPressure = {
-          highEpisode: pp,
+          highEpisode: YY,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(pp) {
-        this.ceilingBytes = pp, this.call((() => {
-          this.memory.setCeiling(pp)
+      setCeiling(YY) {
+        this.ceilingBytes = YY, this.call((() => {
+          this.memory.setCeiling(YY)
         }), void 0)
       }
-      ceilingMayRefuse(pp, op) {
-        var gp;
-        return Rp(this.memory.memoryBytes(), pp, null !== (gp = this.ceilingBytes) && void 0 !== gp ? gp : op)
+      ceilingMayRefuse(YY, QY) {
+        var bY;
+        return mY(this.memory.memoryBytes(), YY, null !== (bY = this.ceilingBytes) && void 0 !== bY ? bY : QY)
       }
-      reserveAtJoin(pp) {
+      reserveAtJoin(YY) {
         let {
-          targetBytes: op,
-          leastBytes: gp
-        } = pp;
-        const Zp = this.memory.memoryBytes(),
-          Tp = Zp + gp,
-          zp = Math.max(op + (this.ballastOn() ? Ip : 0), Tp),
-          Op = this.call((() => this.memory.reserveUpFront(zp) ? "target" : zp > Tp && this.memory.reserveUpFront(Tp) ? "least" : "none"), "none");
+          targetBytes: QY,
+          leastBytes: bY
+        } = YY;
+        const lY = this.memory.memoryBytes(),
+          HY = lY + bY,
+          vY = Math.max(QY + (this.ballastOn() ? pY : 0), HY),
+          qY = this.call((() => this.memory.reserveUpFront(vY) ? "target" : vY > HY && this.memory.reserveUpFront(HY) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== Op) {
-          const pp = "least" === Op ? `took ${Tp} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${zp} bytes was refused at ${Zp} bytes; ${pp}`)
+        if ("target" !== qY) {
+          const YY = "least" === qY ? `took ${HY} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${vY} bytes was refused at ${lY} bytes; ${YY}`)
         }
-        return this.joinReserveTaken = Op, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== Op && this.shedFor("joinReserve"), "none" !== Op
+        return this.joinReserveTaken = qY, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== qY && this.shedFor("joinReserve"), "none" !== qY
       }
       afterFrame() {
         if (this.stopped) return;
-        const pp = this.clock.now(),
-          op = null !== this.stepsHeldUntil && pp >= this.stepsHeldUntil;
-        if (op && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && pp >= this.ballastCheckAt && (this.takeBallast(pp), this.stopped)) return;
-        const gp = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          Zp = op && "now" === gp ? "none" : gp,
+        const YY = this.clock.now(),
+          QY = null !== this.stepsHeldUntil && YY >= this.stepsHeldUntil;
+        if (QY && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && YY >= this.ballastCheckAt && (this.takeBallast(YY), this.stopped)) return;
+        const bY = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          lY = QY && "now" === bY ? "none" : bY,
           {
-            requestIdle: Tp
+            requestIdle: HY
           } = this.clock;
-        "now" === Zp || null !== this.pendingSince && pp - this.pendingSince >= 500 ? this.step() : "idle" === Zp && null === this.pendingSince && (null === Tp ? this.step() : (this.pendingSince = pp, Tp((() => {
+        "now" === lY || null !== this.pendingSince && YY - this.pendingSince >= 500 ? this.step() : "idle" === lY && null === this.pendingSince && (null === HY ? this.step() : (this.pendingSince = YY, HY((() => {
           null !== this.pendingSince && this.step()
-        })))), pp - this.statsAt >= 1e3 && (this.statsAt = pp, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(pp))
+        })))), YY - this.statsAt >= 1e3 && (this.statsAt = YY, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(YY))
       }
       refreshStats() {
         this.call((() => {
-          var pp, op;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (op = this.shedding.readDistanceInUse()) && void 0 !== op ? op : this.distanceInUse);
-          null === (pp = this.footprint) || void 0 === pp || pp.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var YY, QY;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (QY = this.shedding.readDistanceInUse()) && void 0 !== QY ? QY : this.distanceInUse);
+          null === (YY = this.footprint) || void 0 === YY || YY.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(pp, op) {
-        this.noteWorker(`Mesh${pp}`, op)
+      noteMeshWorker(YY, QY) {
+        this.noteWorker(`Mesh${YY}`, QY)
       }
-      meshWorkerGone(pp) {
-        this.workerGone(`Mesh${pp}`)
+      meshWorkerGone(YY) {
+        this.workerGone(`Mesh${YY}`)
       }
-      noteWorldgen(pp) {
-        this.noteWorker("Worldgen", pp)
+      noteWorldgen(YY) {
+        this.noteWorker("Worldgen", YY)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(pp, op) {
-        const gp = this.workers.get(pp);
-        null !== gp && void 0 !== gp && gp.gone && (this.replacedRefusals.reserves += gp.stats.reservesRefused, this.replacedRefusals.allocations += gp.stats.allocationsRefused), this.workers.set(pp, {
-          stats: op,
+      noteWorker(YY, QY) {
+        const bY = this.workers.get(YY);
+        null !== bY && void 0 !== bY && bY.gone && (this.replacedRefusals.reserves += bY.stats.reservesRefused, this.replacedRefusals.allocations += bY.stats.allocationsRefused), this.workers.set(YY, {
+          stats: QY,
           gone: !1
         })
       }
-      workerGone(pp) {
-        const op = this.workers.get(pp);
-        op && (op.gone = !0)
+      workerGone(YY) {
+        const QY = this.workers.get(YY);
+        QY && (QY.gone = !0)
       }
       details() {
-        var pp, op;
-        const gp = this.memory.memoryBytes(),
-          Tp = {
-            wasmMemoryNow: `${(0,Zp.j)(gp)} MiB`,
-            wasmMemoryMiB: String(Math.floor(gp / Zp.f))
+        var YY, QY;
+        const bY = this.memory.memoryBytes(),
+          HY = {
+            wasmMemoryNow: `${(0,lY.f)(bY)} MiB`,
+            wasmMemoryMiB: String(Math.floor(bY / lY.e))
           };
-        null !== this.joinReserveTaken && (Tp.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (Tp.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const zp = this.main;
-        if (zp) {
-          Tp.wasmMemoryMain = yp(zp);
-          const pp = Math.max(0, zp.peakLiveBytes - this.ballastPeakBytes),
-            op = 0 === this.peakStoredChunks ? "-" : (pp / this.peakStoredChunks / Zp.c).toFixed(1);
-          Tp.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${op} KiB`
+        null !== this.joinReserveTaken && (HY.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (HY.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const vY = this.main;
+        if (vY) {
+          HY.wasmMemoryMain = jY(vY);
+          const YY = Math.max(0, vY.peakLiveBytes - this.ballastPeakBytes),
+            QY = 0 === this.peakStoredChunks ? "-" : (YY / this.peakStoredChunks / lY.c).toFixed(1);
+          HY.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${QY} KiB`
         }
-        for (const [Zp, {
-            stats: Dp,
-            gone: ap
-          }] of this.workers) Tp[`wasmMemory${Zp}`] = yp(Dp) + (ap ? " (gone)" : "");
-        const Op = null !== (pp = null === (op = this.footprint) || void 0 === op ? void 0 : op.describe()) && void 0 !== pp ? pp : null;
-        return null !== Op && (Tp.wasmMemoryFootprint = Op), Tp
+        for (const [lY, {
+            stats: BY,
+            gone: VY
+          }] of this.workers) HY[`wasmMemory${lY}`] = jY(BY) + (VY ? " (gone)" : "");
+        const qY = null !== (YY = null === (QY = this.footprint) || void 0 === QY ? void 0 : QY.describe()) && void 0 !== YY ? YY : null;
+        return null !== qY && (HY.wasmMemoryFootprint = qY), HY
       }
       pageKillSnapshot() {
-        var pp, op, gp, Tp, zp;
-        let Op = (null !== (pp = null === (op = this.main) || void 0 === op ? void 0 : op.reservesRefused) && void 0 !== pp ? pp : 0) + this.replacedRefusals.reserves,
-          Dp = (null !== (gp = null === (Tp = this.main) || void 0 === Tp ? void 0 : Tp.allocationsRefused) && void 0 !== gp ? gp : 0) + this.replacedRefusals.allocations;
+        var YY, QY, bY, HY, vY;
+        let qY = (null !== (YY = null === (QY = this.main) || void 0 === QY ? void 0 : QY.reservesRefused) && void 0 !== YY ? YY : 0) + this.replacedRefusals.reserves,
+          BY = (null !== (bY = null === (HY = this.main) || void 0 === HY ? void 0 : HY.allocationsRefused) && void 0 !== bY ? bY : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: Zp
+            stats: lY
           }
-          of this.workers.values()) Op += Zp.reservesRefused, Dp += Zp.allocationsRefused;
+          of this.workers.values()) qY += lY.reservesRefused, BY += lY.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, Zp.j)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, Zp.j)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, lY.f)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, lY.f)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: Op,
-          refusedAllocations: Dp,
+          refusedReserves: qY,
+          refusedAllocations: BY,
           sheds: this.sheds,
-          ...null === (zp = this.footprint) || void 0 === zp ? void 0 : zp.snapshot()
+          ...null === (vY = this.footprint) || void 0 === vY ? void 0 : vY.snapshot()
         }
       }
       workersMemoryBytes() {
-        let pp = 0;
+        let YY = 0;
         for (const {
-            stats: op,
-            gone: gp
+            stats: QY,
+            gone: bY
           }
-          of this.workers.values()) pp += gp ? 0 : op.memoryBytes;
-        return pp
+          of this.workers.values()) YY += bY ? 0 : QY.memoryBytes;
+        return YY
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(pp) {
-        const op = this.gcPressure;
-        if (null === op) return;
-        if (null !== op.nextAt || "undefined" !== typeof document && document.hidden || (op.nextAt = pp + 6e4), null === op.nextAt || pp < op.nextAt) return;
+      checkGcPressure(YY) {
+        const QY = this.gcPressure;
+        if (null === QY) return;
+        if (null !== QY.nextAt || "undefined" !== typeof document && document.hidden || (QY.nextAt = YY + 6e4), null === QY.nextAt || YY < QY.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const gp = op.highEpisode();
-        null !== gp && gp !== op.shedEpisode && (op.shedEpisode = gp, op.nextAt = pp + 3e4, this.shedFor("gcPressure"))
+        const bY = QY.highEpisode();
+        null !== bY && bY !== QY.shedEpisode && (QY.shedEpisode = bY, QY.nextAt = YY + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(Bp)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.pendingSince = null, this.call((() => this.memory.reserveAhead(yY)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(pp) {
+      takeBallast(YY) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = pp + 1e3;
-        const op = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, op)
+        this.ballastCheckAt = YY + 1e3;
+        const QY = this.call((() => this.memory.takeBallast()), 0);
+        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, QY)
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(pp) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${pp}: frames grow on demand from here`)
+      stopSteps(YY) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${YY}: frames grow on demand from here`)
       }
-      shedFor(pp) {
+      shedFor(YY) {
         const {
-          shedding: op
+          shedding: QY
         } = this;
-        if (null === op) return;
+        if (null === QY) return;
         this.pendingSince = null;
-        const gp = this.call((() => op.shed(pp)), null);
+        const bY = this.call((() => QY.shed(YY)), null);
         if (this.stopped) return;
-        if (null === gp) return void(lp(pp) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = gp, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const Zp = "gcPressure" === pp ? ++this.gcSheds : this.sheds - this.gcSheds;
-        op.bl(pp, Zp, this.details())
+        if (null === bY) return void(ZY(YY) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = bY, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const lY = "gcPressure" === YY ? ++this.gcSheds : this.sheds - this.gcSheds;
+        QY.HZ(YY, lY, this.details())
       }
-      call(pp, op) {
-        if (this.stopped) return op;
+      call(YY, QY) {
+        if (this.stopped) return QY;
         try {
-          return pp()
-        } catch (gp) {
-          return this.stop(), this.onError(gp), op
+          return YY()
+        } catch (bY) {
+          return this.stop(), this.onError(bY), QY
         }
       }
     }
 
-    function yp(pp) {
-      const op = (pp, op) => `${pp}/${(0,Zp.j)(op)}`;
-      return `memory ${(0,Zp.j)(pp.memoryBytes)} live ${(0,Zp.j)(pp.liveBytes)} peak ${(0,Zp.j)(pp.peakLiveBytes)} unused ${(0,Zp.j)(pp.unusedBytes)} ceiling ${(0,Zp.j)(pp.ceilingBytes)} MiB; grows upFront ${op(pp.grows.upFront,pp.grownBytes.upFront)} ahead ${op(pp.grows.ahead,pp.grownBytes.ahead)} inFrame ${op(pp.grows.onDemandInFrame,pp.grownBytes.onDemandInFrame)} other ${op(pp.grows.onDemand,pp.grownBytes.onDemand)}; refused reserves ${pp.reservesRefused} allocations ${pp.allocationsRefused}`
+    function jY(YY) {
+      const QY = (YY, QY) => `${YY}/${(0,lY.f)(QY)}`;
+      return `memory ${(0,lY.f)(YY.memoryBytes)} live ${(0,lY.f)(YY.liveBytes)} peak ${(0,lY.f)(YY.peakLiveBytes)} unused ${(0,lY.f)(YY.unusedBytes)} ceiling ${(0,lY.f)(YY.ceilingBytes)} MiB; grows upFront ${QY(YY.grows.upFront,YY.grownBytes.upFront)} ahead ${QY(YY.grows.ahead,YY.grownBytes.ahead)} inFrame ${QY(YY.grows.onDemandInFrame,YY.grownBytes.onDemandInFrame)} other ${QY(YY.grows.onDemand,YY.grownBytes.onDemand)}; refused reserves ${YY.reservesRefused} allocations ${YY.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

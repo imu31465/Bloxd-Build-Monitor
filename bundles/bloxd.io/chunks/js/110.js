@@ -1,99 +1,99 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  7346: pp => {
-    function op(pp) {
-      return pp instanceof Map ? pp.clear = pp.delete = pp.set = function() {
+  7393: YY => {
+    function QY(YY) {
+      return YY instanceof Map ? YY.clear = YY.delete = YY.set = function() {
         throw new Error("map is read-only")
-      } : pp instanceof Set && (pp.add = pp.clear = pp.delete = function() {
+      } : YY instanceof Set && (YY.add = YY.clear = YY.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(pp), Object.getOwnPropertyNames(pp).forEach((gp => {
-        const Zp = pp[gp],
-          Tp = typeof Zp;
-        "object" !== Tp && "function" !== Tp || Object.isFrozen(Zp) || op(Zp)
-      })), pp
+      }), Object.freeze(YY), Object.getOwnPropertyNames(YY).forEach((bY => {
+        const lY = YY[bY],
+          HY = typeof lY;
+        "object" !== HY && "function" !== HY || Object.isFrozen(lY) || QY(lY)
+      })), YY
     }
-    class gp {
-      constructor(pp) {
-        void 0 === pp.data && (pp.data = {}), this.data = pp.data, this.isMatchIgnored = !1
+    class bY {
+      constructor(YY) {
+        void 0 === YY.data && (YY.data = {}), this.data = YY.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function Zp(pp) {
-      return pp.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function lY(YY) {
+      return YY.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function Tp(pp) {
-      const op = Object.create(null);
-      for (const zp in pp) op[zp] = pp[zp];
-      for (var gp = arguments.length, Zp = new Array(gp > 1 ? gp - 1 : 0), Tp = 1; Tp < gp; Tp++) Zp[Tp - 1] = arguments[Tp];
-      return Zp.forEach((function(pp) {
-        for (const gp in pp) op[gp] = pp[gp]
-      })), op
+    function HY(YY) {
+      const QY = Object.create(null);
+      for (const vY in YY) QY[vY] = YY[vY];
+      for (var bY = arguments.length, lY = new Array(bY > 1 ? bY - 1 : 0), HY = 1; HY < bY; HY++) lY[HY - 1] = arguments[HY];
+      return lY.forEach((function(YY) {
+        for (const bY in YY) QY[bY] = YY[bY]
+      })), QY
     }
-    const zp = pp => !!pp.scope;
-    class Op {
-      constructor(pp, op) {
-        this.buffer = "", this.classPrefix = op.classPrefix, pp.walk(this)
+    const vY = YY => !!YY.scope;
+    class qY {
+      constructor(YY, QY) {
+        this.buffer = "", this.classPrefix = QY.classPrefix, YY.walk(this)
       }
-      addText(pp) {
-        this.buffer += Zp(pp)
+      addText(YY) {
+        this.buffer += lY(YY)
       }
-      openNode(pp) {
-        if (!zp(pp)) return;
-        const op = ((pp, op) => {
+      openNode(YY) {
+        if (!vY(YY)) return;
+        const QY = ((YY, QY) => {
           let {
-            prefix: gp
-          } = op;
-          if (pp.startsWith("language:")) return pp.replace("language:", "language-");
-          if (pp.includes(".")) {
-            const op = pp.split(".");
-            return [`${gp}${op.shift()}`, ...op.map(((pp, op) => `${pp}${"_".repeat(op+1)}`))].join(" ")
+            prefix: bY
+          } = QY;
+          if (YY.startsWith("language:")) return YY.replace("language:", "language-");
+          if (YY.includes(".")) {
+            const QY = YY.split(".");
+            return [`${bY}${QY.shift()}`, ...QY.map(((YY, QY) => `${YY}${"_".repeat(QY+1)}`))].join(" ")
           }
-          return `${gp}${pp}`
-        })(pp.scope, {
+          return `${bY}${YY}`
+        })(YY.scope, {
           prefix: this.classPrefix
         });
-        this.span(op)
+        this.span(QY)
       }
-      closeNode(pp) {
-        zp(pp) && (this.buffer += "</span>")
+      closeNode(YY) {
+        vY(YY) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(pp) {
-        this.buffer += `<span class="${pp}">`
+      span(YY) {
+        this.buffer += `<span class="${YY}">`
       }
     }
-    const Dp = function() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const op = {
+    const BY = function() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const QY = {
         children: []
       };
-      return Object.assign(op, pp), op
+      return Object.assign(QY, YY), QY
     };
-    class ap {
+    class VY {
       constructor() {
-        this.bS = Dp(), this.stack = [this.bS]
+        this.mD = BY(), this.stack = [this.mD]
       }
       get top() {
         return this.stack[this.stack.length - 1]
       }
       get root() {
-        return this.bS
+        return this.mD
       }
-      add(pp) {
-        this.top.children.push(pp)
+      add(YY) {
+        this.top.children.push(YY)
       }
-      openNode(pp) {
-        const op = Dp({
-          scope: pp
+      openNode(YY) {
+        const QY = BY({
+          scope: YY
         });
-        this.add(op), this.stack.push(op)
+        this.add(QY), this.stack.push(QY)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -102,391 +102,391 @@ export const modules = {
         for (; this.closeNode(););
       }
       toJSON() {
-        return JSON.stringify(this.bS, null, 4)
+        return JSON.stringify(this.mD, null, 4)
       }
-      walk(pp) {
-        return this.constructor._walk(pp, this.bS)
+      walk(YY) {
+        return this.constructor._walk(YY, this.mD)
       }
-      static _walk(pp, op) {
-        return "string" === typeof op ? pp.addText(op) : op.children && (pp.openNode(op), op.children.forEach((op => this._walk(pp, op))), pp.closeNode(op)), pp
+      static _walk(YY, QY) {
+        return "string" === typeof QY ? YY.addText(QY) : QY.children && (YY.openNode(QY), QY.children.forEach((QY => this._walk(YY, QY))), YY.closeNode(QY)), YY
       }
-      static _collapse(pp) {
-        "string" !== typeof pp && pp.children && (pp.children.every((pp => "string" === typeof pp)) ? pp.children = [pp.children.join("")] : pp.children.forEach((pp => {
-          ap._collapse(pp)
+      static _collapse(YY) {
+        "string" !== typeof YY && YY.children && (YY.children.every((YY => "string" === typeof YY)) ? YY.children = [YY.children.join("")] : YY.children.forEach((YY => {
+          VY._collapse(YY)
         })))
       }
     }
-    class Bp extends ap {
-      constructor(pp) {
-        super(), this.options = pp
+    class yY extends VY {
+      constructor(YY) {
+        super(), this.options = YY
       }
-      addText(pp) {
-        "" !== pp && this.add(pp)
+      addText(YY) {
+        "" !== YY && this.add(YY)
       }
-      startScope(pp) {
-        this.openNode(pp)
+      startScope(YY) {
+        this.openNode(YY)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(pp, op) {
-        const gp = pp.root;
-        op && (gp.scope = `language:${op}`), this.add(gp)
+      __addSublanguage(YY, QY) {
+        const bY = YY.root;
+        QY && (bY.scope = `language:${QY}`), this.add(bY)
       }
       toHTML() {
-        return new Op(this, this.options).value()
+        return new qY(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function Ip(pp) {
-      return pp ? "string" === typeof pp ? pp : pp.source : null
+    function pY(YY) {
+      return YY ? "string" === typeof YY ? YY : YY.source : null
     }
 
-    function lp(pp) {
-      return qp("(?=", pp, ")")
+    function ZY(YY) {
+      return oY("(?=", YY, ")")
     }
 
-    function bp(pp) {
-      return qp("(?:", pp, ")*")
+    function fY(YY) {
+      return oY("(?:", YY, ")*")
     }
 
-    function jp(pp) {
-      return qp("(?:", pp, ")?")
+    function CY(YY) {
+      return oY("(?:", YY, ")?")
     }
 
-    function qp() {
-      for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-      return op.map((pp => Ip(pp))).join("")
+    function oY() {
+      for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
+      return QY.map((YY => pY(YY))).join("")
     }
 
-    function Cp() {
-      for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-      const Zp = function(pp) {
-        const op = pp[pp.length - 1];
-        return "object" === typeof op && op.constructor === Object ? (pp.splice(pp.length - 1, 1), op) : {}
-      }(op);
-      return "(" + (Zp.capture ? "" : "?:") + op.map((pp => Ip(pp))).join("|") + ")"
+    function FY() {
+      for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
+      const lY = function(YY) {
+        const QY = YY[YY.length - 1];
+        return "object" === typeof QY && QY.constructor === Object ? (YY.splice(YY.length - 1, 1), QY) : {}
+      }(QY);
+      return "(" + (lY.capture ? "" : "?:") + QY.map((YY => pY(YY))).join("|") + ")"
     }
 
-    function ip(pp) {
-      return new RegExp(pp.toString() + "|").exec("").length - 1
+    function xY(YY) {
+      return new RegExp(YY.toString() + "|").exec("").length - 1
     }
-    const Up = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const KY = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function rp(pp, op) {
+    function eY(YY, QY) {
       let {
-        joinWith: gp
-      } = op, Zp = 0;
-      return pp.map((pp => {
-        Zp += 1;
-        const op = Zp;
-        let gp = Ip(pp),
-          Tp = "";
-        for (; gp.length > 0;) {
-          const pp = Up.exec(gp);
-          if (!pp) {
-            Tp += gp;
+        joinWith: bY
+      } = QY, lY = 0;
+      return YY.map((YY => {
+        lY += 1;
+        const QY = lY;
+        let bY = pY(YY),
+          HY = "";
+        for (; bY.length > 0;) {
+          const YY = KY.exec(bY);
+          if (!YY) {
+            HY += bY;
             break
           }
-          Tp += gp.substring(0, pp.index), gp = gp.substring(pp.index + pp[0].length), "\\" === pp[0][0] && pp[1] ? Tp += "\\" + String(Number(pp[1]) + op) : (Tp += pp[0], "(" === pp[0] && Zp++)
+          HY += bY.substring(0, YY.index), bY = bY.substring(YY.index + YY[0].length), "\\" === YY[0][0] && YY[1] ? HY += "\\" + String(Number(YY[1]) + QY) : (HY += YY[0], "(" === YY[0] && lY++)
         }
-        return Tp
-      })).map((pp => `(${pp})`)).join(gp)
+        return HY
+      })).map((YY => `(${YY})`)).join(bY)
     }
-    const dp = "[a-zA-Z]\\w*",
-      Vp = "[a-zA-Z_]\\w*",
-      vp = "\\b\\d+(\\.\\d+)?",
-      Sp = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      Rp = "\\b(0b[01]+)",
-      Fp = {
-        vl: "\\\\[\\s\\S]",
+    const DY = "[a-zA-Z]\\w*",
+      GY = "[a-zA-Z_]\\w*",
+      AY = "\\b\\d+(\\.\\d+)?",
+      LY = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      mY = "\\b(0b[01]+)",
+      PY = {
+        CZ: "\\\\[\\s\\S]",
         relevance: 0
       },
-      Ap = {
+      rY = {
         scope: "string",
-        vl: "'",
+        CZ: "'",
         end: "'",
         illegal: "\\n",
-        contains: [Fp]
+        contains: [PY]
       },
-      yp = {
+      jY = {
         scope: "string",
-        vl: '"',
+        CZ: '"',
         end: '"',
         illegal: "\\n",
-        contains: [Fp]
+        contains: [PY]
       },
-      sp = function(pp, op) {
-        const gp = Tp({
+      cY = function(YY, QY) {
+        const bY = HY({
           scope: "comment",
-          vl: pp,
-          end: op,
+          CZ: YY,
+          end: QY,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        gp.contains.push({
+        bY.contains.push({
           scope: "doctag",
-          vl: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          CZ: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const Zp = Cp("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return gp.contains.push({
-          vl: qp(/[ ]+/, "(", Zp, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), gp
+        const lY = FY("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return bY.contains.push({
+          CZ: oY(/[ ]+/, "(", lY, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), bY
       },
-      Jp = sp("//", "$"),
-      Lp = sp("/\\*", "\\*/"),
-      kp = sp("#", "$"),
-      Mp = {
+      hY = cY("//", "$"),
+      wY = cY("/\\*", "\\*/"),
+      dY = cY("#", "$"),
+      gY = {
         scope: "number",
-        vl: vp,
+        CZ: AY,
         relevance: 0
       },
-      np = {
+      zY = {
         scope: "number",
-        vl: Sp,
+        CZ: LY,
         relevance: 0
       },
-      Xp = {
+      iY = {
         scope: "number",
-        vl: Rp,
+        CZ: mY,
         relevance: 0
       },
-      mp = {
+      uY = {
         scope: "regexp",
-        vl: /\/(?=[^/\n]*\/)/,
+        CZ: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [Fp, {
-          vl: /\[/,
+        contains: [PY, {
+          CZ: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [Fp]
+          contains: [PY]
         }]
       },
-      Wp = {
+      OY = {
         scope: "title",
-        vl: dp,
+        CZ: DY,
         relevance: 0
       },
-      cp = {
+      WY = {
         scope: "title",
-        vl: Vp,
+        CZ: GY,
         relevance: 0
       },
-      Gp = {
-        vl: "\\.\\s*" + Vp,
+      tY = {
+        CZ: "\\.\\s*" + GY,
         relevance: 0
       };
-    var wp = Object.freeze({
+    var EY = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: Ap,
-      BACKSLASH_ESCAPE: Fp,
-      BINARY_NUMBER_MODE: Xp,
-      BINARY_NUMBER_RE: Rp,
-      COMMENT: sp,
-      C_BLOCK_COMMENT_MODE: Lp,
-      C_LINE_COMMENT_MODE: Jp,
-      C_NUMBER_MODE: np,
-      C_NUMBER_RE: Sp,
-      END_SAME_AS_BEGIN: function(pp) {
-        return Object.assign(pp, {
-          "on:begin": (pp, op) => {
-            op.data._beginMatch = pp[1]
+      APOS_STRING_MODE: rY,
+      BACKSLASH_ESCAPE: PY,
+      BINARY_NUMBER_MODE: iY,
+      BINARY_NUMBER_RE: mY,
+      COMMENT: cY,
+      C_BLOCK_COMMENT_MODE: wY,
+      C_LINE_COMMENT_MODE: hY,
+      C_NUMBER_MODE: zY,
+      C_NUMBER_RE: LY,
+      END_SAME_AS_BEGIN: function(YY) {
+        return Object.assign(YY, {
+          "on:begin": (YY, QY) => {
+            QY.data._beginMatch = YY[1]
           },
-          "on:end": (pp, op) => {
-            op.data._beginMatch !== pp[1] && op.ignoreMatch()
+          "on:end": (YY, QY) => {
+            QY.data._beginMatch !== YY[1] && QY.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: kp,
-      IDENT_RE: dp,
+      HASH_COMMENT_MODE: dY,
+      IDENT_RE: DY,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: Gp,
-      NUMBER_MODE: Mp,
-      NUMBER_RE: vp,
+      METHOD_GUARD: tY,
+      NUMBER_MODE: gY,
+      NUMBER_RE: AY,
       PHRASAL_WORDS_MODE: {
-        vl: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        CZ: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: yp,
-      REGEXP_MODE: mp,
+      QUOTE_STRING_MODE: jY,
+      REGEXP_MODE: uY,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const op = /^#![ ]*\//;
-        return pp.binary && (pp.vl = qp(op, /.*\b/, pp.binary, /\b.*/)), Tp({
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const QY = /^#![ ]*\//;
+        return YY.binary && (YY.CZ = oY(QY, /.*\b/, YY.binary, /\b.*/)), HY({
           scope: "meta",
-          vl: op,
+          CZ: QY,
           end: /$/,
           relevance: 0,
-          "on:begin": (pp, op) => {
-            0 !== pp.index && op.ignoreMatch()
+          "on:begin": (YY, QY) => {
+            0 !== YY.index && QY.ignoreMatch()
           }
-        }, pp)
+        }, YY)
       },
-      TITLE_MODE: Wp,
-      UNDERSCORE_IDENT_RE: Vp,
-      UNDERSCORE_TITLE_MODE: cp
+      TITLE_MODE: OY,
+      UNDERSCORE_IDENT_RE: GY,
+      UNDERSCORE_TITLE_MODE: WY
     });
 
-    function Pp(pp, op) {
-      "." === pp.input[pp.index - 1] && op.ignoreMatch()
+    function UY(YY, QY) {
+      "." === YY.input[YY.index - 1] && QY.ignoreMatch()
     }
 
-    function Hp(pp, op) {
-      void 0 !== pp.className && (pp.scope = pp.className, delete pp.className)
+    function NY(YY, QY) {
+      void 0 !== YY.className && (YY.scope = YY.className, delete YY.className)
     }
 
-    function Yp(pp, op) {
-      op && pp.beginKeywords && (pp.vl = "\\b(" + pp.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", pp.__beforeBegin = Pp, pp.keywords = pp.keywords || pp.beginKeywords, delete pp.beginKeywords, void 0 === pp.relevance && (pp.relevance = 0))
+    function IY(YY, QY) {
+      QY && YY.beginKeywords && (YY.CZ = "\\b(" + YY.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", YY.__beforeBegin = UY, YY.keywords = YY.keywords || YY.beginKeywords, delete YY.beginKeywords, void 0 === YY.relevance && (YY.relevance = 0))
     }
 
-    function xp(pp, op) {
-      Array.isArray(pp.illegal) && (pp.illegal = Cp(...pp.illegal))
+    function sY(YY, QY) {
+      Array.isArray(YY.illegal) && (YY.illegal = FY(...YY.illegal))
     }
 
-    function Qp(pp, op) {
-      if (pp.match) {
-        if (pp.vl || pp.end) throw new Error("begin & end are not supported with match");
-        pp.vl = pp.match, delete pp.match
+    function nY(YY, QY) {
+      if (YY.match) {
+        if (YY.CZ || YY.end) throw new Error("begin & end are not supported with match");
+        YY.CZ = YY.match, delete YY.match
       }
     }
 
-    function Ep(pp, op) {
-      void 0 === pp.relevance && (pp.relevance = 1)
+    function MY(YY, QY) {
+      void 0 === YY.relevance && (YY.relevance = 1)
     }
-    const hp = (pp, op) => {
-        if (!pp.beforeMatch) return;
-        if (pp.starts) throw new Error("beforeMatch cannot be used with starts");
-        const gp = Object.assign({}, pp);
-        Object.keys(pp).forEach((op => {
-          delete pp[op]
-        })), pp.keywords = gp.keywords, pp.vl = qp(gp.beforeMatch, lp(gp.vl)), pp.starts = {
+    const aY = (YY, QY) => {
+        if (!YY.beforeMatch) return;
+        if (YY.starts) throw new Error("beforeMatch cannot be used with starts");
+        const bY = Object.assign({}, YY);
+        Object.keys(YY).forEach((QY => {
+          delete YY[QY]
+        })), YY.keywords = bY.keywords, YY.CZ = oY(bY.beforeMatch, ZY(bY.CZ)), YY.starts = {
           relevance: 0,
-          contains: [Object.assign(gp, {
+          contains: [Object.assign(bY, {
             endsParent: !0
           })]
-        }, pp.relevance = 0, delete gp.beforeMatch
+        }, YY.relevance = 0, delete bY.beforeMatch
       },
-      tp = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      XY = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function ep(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const Zp = Object.create(null);
-      return "string" === typeof pp ? Tp(gp, pp.split(" ")) : Array.isArray(pp) ? Tp(gp, pp) : Object.keys(pp).forEach((function(gp) {
-        Object.assign(Zp, ep(pp[gp], op, gp))
-      })), Zp;
+    function TY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const lY = Object.create(null);
+      return "string" === typeof YY ? HY(bY, YY.split(" ")) : Array.isArray(YY) ? HY(bY, YY) : Object.keys(YY).forEach((function(bY) {
+        Object.assign(lY, TY(YY[bY], QY, bY))
+      })), lY;
 
-      function Tp(pp, gp) {
-        op && (gp = gp.map((pp => pp.toLowerCase()))), gp.forEach((function(op) {
-          const gp = op.split("|");
-          Zp[gp[0]] = [pp, fp(gp[0], gp[1])]
+      function HY(YY, bY) {
+        QY && (bY = bY.map((YY => YY.toLowerCase()))), bY.forEach((function(QY) {
+          const bY = QY.split("|");
+          lY[bY[0]] = [YY, RY(bY[0], bY[1])]
         }))
       }
     }
 
-    function fp(pp, op) {
-      return op ? Number(op) : function(pp) {
-        return tp.includes(pp.toLowerCase())
-      }(pp) ? 0 : 1
+    function RY(YY, QY) {
+      return QY ? Number(QY) : function(YY) {
+        return XY.includes(YY.toLowerCase())
+      }(YY) ? 0 : 1
     }
-    const Kp = {},
-      Np = pp => {
-        console.error(pp)
+    const SY = {},
+      JY = YY => {
+        console.error(YY)
       },
-      po = function(pp) {
-        for (var op = arguments.length, gp = new Array(op > 1 ? op - 1 : 0), Zp = 1; Zp < op; Zp++) gp[Zp - 1] = arguments[Zp];
-        console.log(`WARN: ${pp}`, ...gp)
+      kY = function(YY) {
+        for (var QY = arguments.length, bY = new Array(QY > 1 ? QY - 1 : 0), lY = 1; lY < QY; lY++) bY[lY - 1] = arguments[lY];
+        console.log(`WARN: ${YY}`, ...bY)
       },
-      oo = (pp, op) => {
-        Kp[`${pp}/${op}`] || (console.log(`Deprecated as of ${pp}. ${op}`), Kp[`${pp}/${op}`] = !0)
+      YQ = (YY, QY) => {
+        SY[`${YY}/${QY}`] || (console.log(`Deprecated as of ${YY}. ${QY}`), SY[`${YY}/${QY}`] = !0)
       },
-      go = new Error;
+      QQ = new Error;
 
-    function Zo(pp, op, gp) {
+    function bQ(YY, QY, bY) {
       let {
-        key: Zp
-      } = gp, Tp = 0;
-      const zp = pp[Zp],
-        Op = {},
-        Dp = {};
-      for (let ap = 1; ap <= op.length; ap++) Dp[ap + Tp] = zp[ap], Op[ap + Tp] = !0, Tp += ip(op[ap - 1]);
-      pp[Zp] = Dp, pp[Zp]._emit = Op, pp[Zp]._multi = !0
+        key: lY
+      } = bY, HY = 0;
+      const vY = YY[lY],
+        qY = {},
+        BY = {};
+      for (let VY = 1; VY <= QY.length; VY++) BY[VY + HY] = vY[VY], qY[VY + HY] = !0, HY += xY(QY[VY - 1]);
+      YY[lY] = BY, YY[lY]._emit = qY, YY[lY]._multi = !0
     }
 
-    function To(pp) {
-      ! function(pp) {
-        pp.scope && "object" === typeof pp.scope && null !== pp.scope && (pp.beginScope = pp.scope, delete pp.scope)
-      }(pp), "string" === typeof pp.beginScope && (pp.beginScope = {
-          _wrap: pp.beginScope
-        }), "string" === typeof pp.endScope && (pp.endScope = {
-          _wrap: pp.endScope
+    function lQ(YY) {
+      ! function(YY) {
+        YY.scope && "object" === typeof YY.scope && null !== YY.scope && (YY.beginScope = YY.scope, delete YY.scope)
+      }(YY), "string" === typeof YY.beginScope && (YY.beginScope = {
+          _wrap: YY.beginScope
+        }), "string" === typeof YY.endScope && (YY.endScope = {
+          _wrap: YY.endScope
         }),
-        function(pp) {
-          if (Array.isArray(pp.vl)) {
-            if (pp.skip || pp.excludeBegin || pp.returnBegin) throw Np("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), go;
-            if ("object" !== typeof pp.beginScope || null === pp.beginScope) throw Np("beginScope must be object"), go;
-            Zo(pp, pp.vl, {
+        function(YY) {
+          if (Array.isArray(YY.CZ)) {
+            if (YY.skip || YY.excludeBegin || YY.returnBegin) throw JY("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), QQ;
+            if ("object" !== typeof YY.beginScope || null === YY.beginScope) throw JY("beginScope must be object"), QQ;
+            bQ(YY, YY.CZ, {
               key: "beginScope"
-            }), pp.vl = rp(pp.vl, {
+            }), YY.CZ = eY(YY.CZ, {
               joinWith: ""
             })
           }
-        }(pp),
-        function(pp) {
-          if (Array.isArray(pp.end)) {
-            if (pp.skip || pp.excludeEnd || pp.returnEnd) throw Np("skip, excludeEnd, returnEnd not compatible with endScope: {}"), go;
-            if ("object" !== typeof pp.endScope || null === pp.endScope) throw Np("endScope must be object"), go;
-            Zo(pp, pp.end, {
+        }(YY),
+        function(YY) {
+          if (Array.isArray(YY.end)) {
+            if (YY.skip || YY.excludeEnd || YY.returnEnd) throw JY("skip, excludeEnd, returnEnd not compatible with endScope: {}"), QQ;
+            if ("object" !== typeof YY.endScope || null === YY.endScope) throw JY("endScope must be object"), QQ;
+            bQ(YY, YY.end, {
               key: "endScope"
-            }), pp.end = rp(pp.end, {
+            }), YY.end = eY(YY.end, {
               joinWith: ""
             })
           }
-        }(pp)
+        }(YY)
     }
 
-    function zo(pp) {
-      function op(op, gp) {
-        return new RegExp(Ip(op), "m" + (pp.case_insensitive ? "i" : "") + (pp.unicodeRegex ? "u" : "") + (gp ? "g" : ""))
+    function HQ(YY) {
+      function QY(QY, bY) {
+        return new RegExp(pY(QY), "m" + (YY.case_insensitive ? "i" : "") + (YY.unicodeRegex ? "u" : "") + (bY ? "g" : ""))
       }
-      class gp {
+      class bY {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(pp, op) {
-          op.position = this.position++, this.matchIndexes[this.matchAt] = op, this.regexes.push([op, pp]), this.matchAt += ip(pp) + 1
+        addRule(YY, QY) {
+          QY.position = this.position++, this.matchIndexes[this.matchAt] = QY, this.regexes.push([QY, YY]), this.matchAt += xY(YY) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const pp = this.regexes.map((pp => pp[1]));
-          this.matcherRe = op(rp(pp, {
+          const YY = this.regexes.map((YY => YY[1]));
+          this.matcherRe = QY(eY(YY, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(pp) {
+        exec(YY) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const op = this.matcherRe.exec(pp);
-          if (!op) return null;
-          const gp = op.findIndex(((pp, op) => op > 0 && void 0 !== pp)),
-            Zp = this.matchIndexes[gp];
-          return op.splice(0, gp), Object.assign(op, Zp)
+          const QY = this.matcherRe.exec(YY);
+          if (!QY) return null;
+          const bY = QY.findIndex(((YY, QY) => QY > 0 && void 0 !== YY)),
+            lY = this.matchIndexes[bY];
+          return QY.splice(0, bY), Object.assign(QY, lY)
         }
       }
-      class Zp {
+      class lY {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(pp) {
-          if (this.multiRegexes[pp]) return this.multiRegexes[pp];
-          const op = new gp;
-          return this.rules.slice(pp).forEach((pp => {
-            let [gp, Zp] = pp;
-            return op.addRule(gp, Zp)
-          })), op.compile(), this.multiRegexes[pp] = op, op
+        getMatcher(YY) {
+          if (this.multiRegexes[YY]) return this.multiRegexes[YY];
+          const QY = new bY;
+          return this.rules.slice(YY).forEach((YY => {
+            let [bY, lY] = YY;
+            return QY.addRule(bY, lY)
+          })), QY.compile(), this.multiRegexes[YY] = QY, QY
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -494,81 +494,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(pp, op) {
-          this.rules.push([pp, op]), "vl" === op.type && this.count++
+        addRule(YY, QY) {
+          this.rules.push([YY, QY]), "CZ" === QY.type && this.count++
         }
-        exec(pp) {
-          const op = this.getMatcher(this.regexIndex);
-          op.lastIndex = this.lastIndex;
-          let gp = op.exec(pp);
+        exec(YY) {
+          const QY = this.getMatcher(this.regexIndex);
+          QY.lastIndex = this.lastIndex;
+          let bY = QY.exec(YY);
           if (this.resumingScanAtSamePosition())
-            if (gp && gp.index === this.lastIndex);
+            if (bY && bY.index === this.lastIndex);
             else {
-              const op = this.getMatcher(0);
-              op.lastIndex = this.lastIndex + 1, gp = op.exec(pp)
-            } return gp && (this.regexIndex += gp.position + 1, this.regexIndex === this.count && this.considerAll()), gp
+              const QY = this.getMatcher(0);
+              QY.lastIndex = this.lastIndex + 1, bY = QY.exec(YY)
+            } return bY && (this.regexIndex += bY.position + 1, this.regexIndex === this.count && this.considerAll()), bY
         }
       }
-      if (pp.compilerExtensions || (pp.compilerExtensions = []), pp.contains && pp.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return pp.classNameAliases = Tp(pp.classNameAliases || {}),
-        function gp(zp, Op) {
-          const Dp = zp;
-          if (zp.isCompiled) return Dp;
-          [Hp, Qp, To, hp].forEach((pp => pp(zp, Op))), pp.compilerExtensions.forEach((pp => pp(zp, Op))), zp.__beforeBegin = null, [Yp, xp, Ep].forEach((pp => pp(zp, Op))), zp.isCompiled = !0;
-          let ap = null;
-          return "object" === typeof zp.keywords && zp.keywords.$pattern && (zp.keywords = Object.assign({}, zp.keywords), ap = zp.keywords.$pattern, delete zp.keywords.$pattern), ap = ap || /\w+/, zp.keywords && (zp.keywords = ep(zp.keywords, pp.case_insensitive)), Dp.keywordPatternRe = op(ap, !0), Op && (zp.vl || (zp.vl = /\B|\b/), Dp.beginRe = op(Dp.vl), zp.end || zp.endsWithParent || (zp.end = /\B|\b/), zp.end && (Dp.endRe = op(Dp.end)), Dp.terminatorEnd = Ip(Dp.end) || "", zp.endsWithParent && Op.terminatorEnd && (Dp.terminatorEnd += (zp.end ? "|" : "") + Op.terminatorEnd)), zp.illegal && (Dp.illegalRe = op(zp.illegal)), zp.contains || (zp.contains = []), zp.contains = [].concat(...zp.contains.map((function(pp) {
-            return function(pp) {
-              pp.variants && !pp.cachedVariants && (pp.cachedVariants = pp.variants.map((function(op) {
-                return Tp(pp, {
+      if (YY.compilerExtensions || (YY.compilerExtensions = []), YY.contains && YY.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return YY.classNameAliases = HY(YY.classNameAliases || {}),
+        function bY(vY, qY) {
+          const BY = vY;
+          if (vY.isCompiled) return BY;
+          [NY, nY, lQ, aY].forEach((YY => YY(vY, qY))), YY.compilerExtensions.forEach((YY => YY(vY, qY))), vY.__beforeBegin = null, [IY, sY, MY].forEach((YY => YY(vY, qY))), vY.isCompiled = !0;
+          let VY = null;
+          return "object" === typeof vY.keywords && vY.keywords.$pattern && (vY.keywords = Object.assign({}, vY.keywords), VY = vY.keywords.$pattern, delete vY.keywords.$pattern), VY = VY || /\w+/, vY.keywords && (vY.keywords = TY(vY.keywords, YY.case_insensitive)), BY.keywordPatternRe = QY(VY, !0), qY && (vY.CZ || (vY.CZ = /\B|\b/), BY.beginRe = QY(BY.CZ), vY.end || vY.endsWithParent || (vY.end = /\B|\b/), vY.end && (BY.endRe = QY(BY.end)), BY.terminatorEnd = pY(BY.end) || "", vY.endsWithParent && qY.terminatorEnd && (BY.terminatorEnd += (vY.end ? "|" : "") + qY.terminatorEnd)), vY.illegal && (BY.illegalRe = QY(vY.illegal)), vY.contains || (vY.contains = []), vY.contains = [].concat(...vY.contains.map((function(YY) {
+            return function(YY) {
+              YY.variants && !YY.cachedVariants && (YY.cachedVariants = YY.variants.map((function(QY) {
+                return HY(YY, {
                   variants: null
-                }, op)
+                }, QY)
               })));
-              if (pp.cachedVariants) return pp.cachedVariants;
-              if (Oo(pp)) return Tp(pp, {
-                starts: pp.starts ? Tp(pp.starts) : null
+              if (YY.cachedVariants) return YY.cachedVariants;
+              if (vQ(YY)) return HY(YY, {
+                starts: YY.starts ? HY(YY.starts) : null
               });
-              if (Object.isFrozen(pp)) return Tp(pp);
-              return pp
-            }("self" === pp ? zp : pp)
-          }))), zp.contains.forEach((function(pp) {
-            gp(pp, Dp)
-          })), zp.starts && gp(zp.starts, Op), Dp.matcher = function(pp) {
-            const op = new Zp;
-            return pp.contains.forEach((pp => op.addRule(pp.vl, {
-              rule: pp,
-              type: "vl"
-            }))), pp.terminatorEnd && op.addRule(pp.terminatorEnd, {
+              if (Object.isFrozen(YY)) return HY(YY);
+              return YY
+            }("self" === YY ? vY : YY)
+          }))), vY.contains.forEach((function(YY) {
+            bY(YY, BY)
+          })), vY.starts && bY(vY.starts, qY), BY.matcher = function(YY) {
+            const QY = new lY;
+            return YY.contains.forEach((YY => QY.addRule(YY.CZ, {
+              rule: YY,
+              type: "CZ"
+            }))), YY.terminatorEnd && QY.addRule(YY.terminatorEnd, {
               type: "end"
-            }), pp.illegal && op.addRule(pp.illegal, {
+            }), YY.illegal && QY.addRule(YY.illegal, {
               type: "illegal"
-            }), op
-          }(Dp), Dp
-        }(pp)
+            }), QY
+          }(BY), BY
+        }(YY)
     }
 
-    function Oo(pp) {
-      return !!pp && (pp.endsWithParent || Oo(pp.starts))
+    function vQ(YY) {
+      return !!YY && (YY.endsWithParent || vQ(YY.starts))
     }
-    class Do extends Error {
-      constructor(pp, op) {
-        super(pp), this.name = "HTMLInjectionError", this.html = op
+    class qQ extends Error {
+      constructor(YY, QY) {
+        super(YY), this.name = "HTMLInjectionError", this.html = QY
       }
     }
-    const ao = Zp,
-      Bo = Tp,
-      Io = Symbol("nomatch"),
-      bo = function(pp) {
-        const Zp = Object.create(null),
-          Tp = Object.create(null),
-          zp = [];
-        let Op = !0;
-        const Dp = "Could not find the language '{}', did you forget to load/include a language module?",
-          ap = {
+    const BQ = lY,
+      VQ = HY,
+      yQ = Symbol("nomatch"),
+      pQ = function(YY) {
+        const lY = Object.create(null),
+          HY = Object.create(null),
+          vY = [];
+        let qY = !0;
+        const BY = "Could not find the language '{}', did you forget to load/include a language module?",
+          VY = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let Ip = {
+        let pY = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -576,575 +576,575 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: Bp
+          __emitter: yY
         };
 
-        function ip(pp) {
-          return Ip.noHighlightRe.test(pp)
+        function xY(YY) {
+          return pY.noHighlightRe.test(YY)
         }
 
-        function Up(pp, op, gp) {
-          let Zp = "",
-            Tp = "";
-          "object" === typeof op ? (Zp = pp, gp = op.ignoreIllegals, Tp = op.language) : (oo("10.7.0", "highlight(lang, code, ...args) has been deprecated."), oo("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), Tp = pp, Zp = op), void 0 === gp && (gp = !0);
-          const zp = {
-            code: Zp,
-            language: Tp
+        function KY(YY, QY, bY) {
+          let lY = "",
+            HY = "";
+          "object" === typeof QY ? (lY = YY, bY = QY.ignoreIllegals, HY = QY.language) : (YQ("10.7.0", "highlight(lang, code, ...args) has been deprecated."), YQ("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), HY = YY, lY = QY), void 0 === bY && (bY = !0);
+          const vY = {
+            code: lY,
+            language: HY
           };
-          yp("before:highlight", zp);
-          const Op = zp.result ? zp.result : rp(zp.language, zp.code, gp);
-          return Op.code = zp.code, yp("after:highlight", Op), Op
+          jY("before:highlight", vY);
+          const qY = vY.result ? vY.result : eY(vY.language, vY.code, bY);
+          return qY.code = vY.code, jY("after:highlight", qY), qY
         }
 
-        function rp(pp, op, Tp, zp) {
-          const ap = Object.create(null);
+        function eY(YY, QY, HY, vY) {
+          const VY = Object.create(null);
 
-          function Bp() {
-            if (!yp.keywords) return void Jp.addText(Lp);
-            let pp = 0;
-            yp.keywordPatternRe.lastIndex = 0;
-            let op = yp.keywordPatternRe.exec(Lp),
-              gp = "";
-            for (; op;) {
-              gp += Lp.substring(pp, op.index);
-              const Tp = Sp.case_insensitive ? op[0].toLowerCase() : op[0],
-                zp = (Zp = Tp, yp.keywords[Zp]);
-              if (zp) {
-                const [pp, Zp] = zp;
-                if (Jp.addText(gp), gp = "", ap[Tp] = (ap[Tp] || 0) + 1, ap[Tp] <= 7 && (kp += Zp), pp.startsWith("_")) gp += op[0];
+          function yY() {
+            if (!jY.keywords) return void hY.addText(wY);
+            let YY = 0;
+            jY.keywordPatternRe.lastIndex = 0;
+            let QY = jY.keywordPatternRe.exec(wY),
+              bY = "";
+            for (; QY;) {
+              bY += wY.substring(YY, QY.index);
+              const HY = LY.case_insensitive ? QY[0].toLowerCase() : QY[0],
+                vY = (lY = HY, jY.keywords[lY]);
+              if (vY) {
+                const [YY, lY] = vY;
+                if (hY.addText(bY), bY = "", VY[HY] = (VY[HY] || 0) + 1, VY[HY] <= 7 && (dY += lY), YY.startsWith("_")) bY += QY[0];
                 else {
-                  const gp = Sp.classNameAliases[pp] || pp;
-                  bp(op[0], gp)
+                  const bY = LY.classNameAliases[YY] || YY;
+                  fY(QY[0], bY)
                 }
-              } else gp += op[0];
-              pp = yp.keywordPatternRe.lastIndex, op = yp.keywordPatternRe.exec(Lp)
+              } else bY += QY[0];
+              YY = jY.keywordPatternRe.lastIndex, QY = jY.keywordPatternRe.exec(wY)
             }
-            var Zp;
-            gp += Lp.substring(pp), Jp.addText(gp)
+            var lY;
+            bY += wY.substring(YY), hY.addText(bY)
           }
 
-          function lp() {
-            null != yp.subLanguage ? function() {
-              if ("" === Lp) return;
-              let pp = null;
-              if ("string" === typeof yp.subLanguage) {
-                if (!Zp[yp.subLanguage]) return void Jp.addText(Lp);
-                pp = rp(yp.subLanguage, Lp, !0, sp[yp.subLanguage]), sp[yp.subLanguage] = pp._top
-              } else pp = dp(Lp, yp.subLanguage.length ? yp.subLanguage : null);
-              yp.relevance > 0 && (kp += pp.relevance), Jp.__addSublanguage(pp._emitter, pp.language)
-            }() : Bp(), Lp = ""
+          function ZY() {
+            null != jY.subLanguage ? function() {
+              if ("" === wY) return;
+              let YY = null;
+              if ("string" === typeof jY.subLanguage) {
+                if (!lY[jY.subLanguage]) return void hY.addText(wY);
+                YY = eY(jY.subLanguage, wY, !0, cY[jY.subLanguage]), cY[jY.subLanguage] = YY._top
+              } else YY = DY(wY, jY.subLanguage.length ? jY.subLanguage : null);
+              jY.relevance > 0 && (dY += YY.relevance), hY.__addSublanguage(YY._emitter, YY.language)
+            }() : yY(), wY = ""
           }
 
-          function bp(pp, op) {
-            "" !== pp && (Jp.startScope(op), Jp.addText(pp), Jp.endScope())
+          function fY(YY, QY) {
+            "" !== YY && (hY.startScope(QY), hY.addText(YY), hY.endScope())
           }
 
-          function jp(pp, op) {
-            let gp = 1;
-            const Zp = op.length - 1;
-            for (; gp <= Zp;) {
-              if (!pp._emit[gp]) {
-                gp++;
+          function CY(YY, QY) {
+            let bY = 1;
+            const lY = QY.length - 1;
+            for (; bY <= lY;) {
+              if (!YY._emit[bY]) {
+                bY++;
                 continue
               }
-              const Zp = Sp.classNameAliases[pp[gp]] || pp[gp],
-                Tp = op[gp];
-              Zp ? bp(Tp, Zp) : (Lp = Tp, Bp(), Lp = ""), gp++
+              const lY = LY.classNameAliases[YY[bY]] || YY[bY],
+                HY = QY[bY];
+              lY ? fY(HY, lY) : (wY = HY, yY(), wY = ""), bY++
             }
           }
 
-          function qp(pp, op) {
-            return pp.scope && "string" === typeof pp.scope && Jp.openNode(Sp.classNameAliases[pp.scope] || pp.scope), pp.beginScope && (pp.beginScope._wrap ? (bp(Lp, Sp.classNameAliases[pp.beginScope._wrap] || pp.beginScope._wrap), Lp = "") : pp.beginScope._multi && (jp(pp.beginScope, op), Lp = "")), yp = Object.create(pp, {
+          function oY(YY, QY) {
+            return YY.scope && "string" === typeof YY.scope && hY.openNode(LY.classNameAliases[YY.scope] || YY.scope), YY.beginScope && (YY.beginScope._wrap ? (fY(wY, LY.classNameAliases[YY.beginScope._wrap] || YY.beginScope._wrap), wY = "") : YY.beginScope._multi && (CY(YY.beginScope, QY), wY = "")), jY = Object.create(YY, {
               parent: {
-                value: yp
+                value: jY
               }
-            }), yp
+            }), jY
           }
 
-          function Cp(pp, op, Zp) {
-            let Tp = function(pp, op) {
-              const gp = pp && pp.exec(op);
-              return gp && 0 === gp.index
-            }(pp.endRe, Zp);
-            if (Tp) {
-              if (pp["on:end"]) {
-                const Zp = new gp(pp);
-                pp["on:end"](op, Zp), Zp.isMatchIgnored && (Tp = !1)
+          function FY(YY, QY, lY) {
+            let HY = function(YY, QY) {
+              const bY = YY && YY.exec(QY);
+              return bY && 0 === bY.index
+            }(YY.endRe, lY);
+            if (HY) {
+              if (YY["on:end"]) {
+                const lY = new bY(YY);
+                YY["on:end"](QY, lY), lY.isMatchIgnored && (HY = !1)
               }
-              if (Tp) {
-                for (; pp.endsParent && pp.parent;) pp = pp.parent;
-                return pp
+              if (HY) {
+                for (; YY.endsParent && YY.parent;) YY = YY.parent;
+                return YY
               }
             }
-            if (pp.endsWithParent) return Cp(pp.parent, op, Zp)
+            if (YY.endsWithParent) return FY(YY.parent, QY, lY)
           }
 
-          function ip(pp) {
-            return 0 === yp.matcher.regexIndex ? (Lp += pp[0], 1) : (Xp = !0, 0)
+          function xY(YY) {
+            return 0 === jY.matcher.regexIndex ? (wY += YY[0], 1) : (iY = !0, 0)
           }
 
-          function Up(pp) {
-            const gp = pp[0],
-              Zp = op.substring(pp.index),
-              Tp = Cp(yp, pp, Zp);
-            if (!Tp) return Io;
-            const zp = yp;
-            yp.endScope && yp.endScope._wrap ? (lp(), bp(gp, yp.endScope._wrap)) : yp.endScope && yp.endScope._multi ? (lp(), jp(yp.endScope, pp)) : zp.skip ? Lp += gp : (zp.returnEnd || zp.excludeEnd || (Lp += gp), lp(), zp.excludeEnd && (Lp = gp));
+          function KY(YY) {
+            const bY = YY[0],
+              lY = QY.substring(YY.index),
+              HY = FY(jY, YY, lY);
+            if (!HY) return yQ;
+            const vY = jY;
+            jY.endScope && jY.endScope._wrap ? (ZY(), fY(bY, jY.endScope._wrap)) : jY.endScope && jY.endScope._multi ? (ZY(), CY(jY.endScope, YY)) : vY.skip ? wY += bY : (vY.returnEnd || vY.excludeEnd || (wY += bY), ZY(), vY.excludeEnd && (wY = bY));
             do {
-              yp.scope && Jp.closeNode(), yp.skip || yp.subLanguage || (kp += yp.relevance), yp = yp.parent
-            } while (yp !== Tp.parent);
-            return Tp.starts && qp(Tp.starts, pp), zp.returnEnd ? 0 : gp.length
+              jY.scope && hY.closeNode(), jY.skip || jY.subLanguage || (dY += jY.relevance), jY = jY.parent
+            } while (jY !== HY.parent);
+            return HY.starts && oY(HY.starts, YY), vY.returnEnd ? 0 : bY.length
           }
-          let Vp = {};
+          let GY = {};
 
-          function vp(Zp, zp) {
-            const Dp = zp && zp[0];
-            if (Lp += Zp, null == Dp) return lp(), 0;
-            if ("vl" === Vp.type && "end" === zp.type && Vp.index === zp.index && "" === Dp) {
-              if (Lp += op.slice(zp.index, zp.index + 1), !Op) {
-                const op = new Error(`0 width match regex (${pp})`);
-                throw op.languageName = pp, op.badRule = Vp.rule, op
+          function AY(lY, vY) {
+            const BY = vY && vY[0];
+            if (wY += lY, null == BY) return ZY(), 0;
+            if ("CZ" === GY.type && "end" === vY.type && GY.index === vY.index && "" === BY) {
+              if (wY += QY.slice(vY.index, vY.index + 1), !qY) {
+                const QY = new Error(`0 width match regex (${YY})`);
+                throw QY.languageName = YY, QY.badRule = GY.rule, QY
               }
               return 1
             }
-            if (Vp = zp, "vl" === zp.type) return function(pp) {
-              const op = pp[0],
-                Zp = pp.rule,
-                Tp = new gp(Zp),
-                zp = [Zp.__beforeBegin, Zp["on:begin"]];
-              for (const gp of zp)
-                if (gp && (gp(pp, Tp), Tp.isMatchIgnored)) return ip(op);
-              return Zp.skip ? Lp += op : (Zp.excludeBegin && (Lp += op), lp(), Zp.returnBegin || Zp.excludeBegin || (Lp = op)), qp(Zp, pp), Zp.returnBegin ? 0 : op.length
-            }(zp);
-            if ("illegal" === zp.type && !Tp) {
-              const pp = new Error('Illegal lexeme "' + Dp + '" for mode "' + (yp.scope || "<unnamed>") + '"');
-              throw pp.mode = yp, pp
+            if (GY = vY, "CZ" === vY.type) return function(YY) {
+              const QY = YY[0],
+                lY = YY.rule,
+                HY = new bY(lY),
+                vY = [lY.__beforeBegin, lY["on:begin"]];
+              for (const bY of vY)
+                if (bY && (bY(YY, HY), HY.isMatchIgnored)) return xY(QY);
+              return lY.skip ? wY += QY : (lY.excludeBegin && (wY += QY), ZY(), lY.returnBegin || lY.excludeBegin || (wY = QY)), oY(lY, YY), lY.returnBegin ? 0 : QY.length
+            }(vY);
+            if ("illegal" === vY.type && !HY) {
+              const YY = new Error('Illegal lexeme "' + BY + '" for mode "' + (jY.scope || "<unnamed>") + '"');
+              throw YY.mode = jY, YY
             }
-            if ("end" === zp.type) {
-              const pp = Up(zp);
-              if (pp !== Io) return pp
+            if ("end" === vY.type) {
+              const YY = KY(vY);
+              if (YY !== yQ) return YY
             }
-            if ("illegal" === zp.type && "" === Dp) return Lp += "\n", 1;
-            if (np > 1e5 && np > 3 * zp.index) {
+            if ("illegal" === vY.type && "" === BY) return wY += "\n", 1;
+            if (zY > 1e5 && zY > 3 * vY.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return Lp += Dp, Dp.length
+            return wY += BY, BY.length
           }
-          const Sp = Rp(pp);
-          if (!Sp) throw Np(Dp.replace("{}", pp)), new Error('Unknown language: "' + pp + '"');
-          const Fp = zo(Sp);
-          let Ap = "",
-            yp = zp || Fp;
-          const sp = {},
-            Jp = new Ip.__emitter(Ip);
+          const LY = mY(YY);
+          if (!LY) throw JY(BY.replace("{}", YY)), new Error('Unknown language: "' + YY + '"');
+          const PY = HQ(LY);
+          let rY = "",
+            jY = vY || PY;
+          const cY = {},
+            hY = new pY.__emitter(pY);
           ! function() {
-            const pp = [];
-            for (let op = yp; op !== Sp; op = op.parent) op.scope && pp.unshift(op.scope);
-            pp.forEach((pp => Jp.openNode(pp)))
+            const YY = [];
+            for (let QY = jY; QY !== LY; QY = QY.parent) QY.scope && YY.unshift(QY.scope);
+            YY.forEach((YY => hY.openNode(YY)))
           }();
-          let Lp = "",
-            kp = 0,
-            Mp = 0,
-            np = 0,
-            Xp = !1;
+          let wY = "",
+            dY = 0,
+            gY = 0,
+            zY = 0,
+            iY = !1;
           try {
-            if (Sp.__emitTokens) Sp.__emitTokens(op, Jp);
+            if (LY.__emitTokens) LY.__emitTokens(QY, hY);
             else {
-              for (yp.matcher.considerAll();;) {
-                np++, Xp ? Xp = !1 : yp.matcher.considerAll(), yp.matcher.lastIndex = Mp;
-                const pp = yp.matcher.exec(op);
-                if (!pp) break;
-                const gp = vp(op.substring(Mp, pp.index), pp);
-                Mp = pp.index + gp
+              for (jY.matcher.considerAll();;) {
+                zY++, iY ? iY = !1 : jY.matcher.considerAll(), jY.matcher.lastIndex = gY;
+                const YY = jY.matcher.exec(QY);
+                if (!YY) break;
+                const bY = AY(QY.substring(gY, YY.index), YY);
+                gY = YY.index + bY
               }
-              vp(op.substring(Mp))
+              AY(QY.substring(gY))
             }
-            return Jp.finalize(), Ap = Jp.toHTML(), {
-              language: pp,
-              value: Ap,
-              relevance: kp,
+            return hY.finalize(), rY = hY.toHTML(), {
+              language: YY,
+              value: rY,
+              relevance: dY,
               illegal: !1,
-              _emitter: Jp,
-              _top: yp
+              _emitter: hY,
+              _top: jY
             }
-          } catch (mp) {
-            if (mp.message && mp.message.includes("Illegal")) return {
-              language: pp,
-              value: ao(op),
+          } catch (uY) {
+            if (uY.message && uY.message.includes("Illegal")) return {
+              language: YY,
+              value: BQ(QY),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: mp.message,
-                index: Mp,
-                context: op.slice(Mp - 100, Mp + 100),
-                mode: mp.mode,
-                resultSoFar: Ap
+                message: uY.message,
+                index: gY,
+                context: QY.slice(gY - 100, gY + 100),
+                mode: uY.mode,
+                resultSoFar: rY
               },
-              _emitter: Jp
+              _emitter: hY
             };
-            if (Op) return {
-              language: pp,
-              value: ao(op),
+            if (qY) return {
+              language: YY,
+              value: BQ(QY),
               illegal: !1,
               relevance: 0,
-              errorRaised: mp,
-              _emitter: Jp,
-              _top: yp
+              errorRaised: uY,
+              _emitter: hY,
+              _top: jY
             };
-            throw mp
+            throw uY
           }
         }
 
-        function dp(pp, op) {
-          op = op || Ip.languages || Object.keys(Zp);
-          const gp = function(pp) {
-              const op = {
-                value: ao(pp),
+        function DY(YY, QY) {
+          QY = QY || pY.languages || Object.keys(lY);
+          const bY = function(YY) {
+              const QY = {
+                value: BQ(YY),
                 illegal: !1,
                 relevance: 0,
-                _top: ap,
-                _emitter: new Ip.__emitter(Ip)
+                _top: VY,
+                _emitter: new pY.__emitter(pY)
               };
-              return op._emitter.addText(pp), op
-            }(pp),
-            Tp = op.filter(Rp).filter(Ap).map((op => rp(op, pp, !1)));
-          Tp.unshift(gp);
-          const zp = Tp.sort(((pp, op) => {
-              if (pp.relevance !== op.relevance) return op.relevance - pp.relevance;
-              if (pp.language && op.language) {
-                if (Rp(pp.language).supersetOf === op.language) return 1;
-                if (Rp(op.language).supersetOf === pp.language) return -1
+              return QY._emitter.addText(YY), QY
+            }(YY),
+            HY = QY.filter(mY).filter(rY).map((QY => eY(QY, YY, !1)));
+          HY.unshift(bY);
+          const vY = HY.sort(((YY, QY) => {
+              if (YY.relevance !== QY.relevance) return QY.relevance - YY.relevance;
+              if (YY.language && QY.language) {
+                if (mY(YY.language).supersetOf === QY.language) return 1;
+                if (mY(QY.language).supersetOf === YY.language) return -1
               }
               return 0
             })),
-            [Op, Dp] = zp,
-            Bp = Op;
-          return Bp.secondBest = Dp, Bp
+            [qY, BY] = vY,
+            yY = qY;
+          return yY.secondBest = BY, yY
         }
 
-        function Vp(pp) {
-          let op = null;
-          const gp = function(pp) {
-            let op = pp.className + " ";
-            op += pp.parentNode ? pp.parentNode.className : "";
-            const gp = Ip.languageDetectRe.exec(op);
-            if (gp) {
-              const op = Rp(gp[1]);
-              return op || (po(Dp.replace("{}", gp[1])), po("Falling back to no-highlight mode for this block.", pp)), op ? gp[1] : "no-highlight"
+        function GY(YY) {
+          let QY = null;
+          const bY = function(YY) {
+            let QY = YY.className + " ";
+            QY += YY.parentNode ? YY.parentNode.className : "";
+            const bY = pY.languageDetectRe.exec(QY);
+            if (bY) {
+              const QY = mY(bY[1]);
+              return QY || (kY(BY.replace("{}", bY[1])), kY("Falling back to no-highlight mode for this block.", YY)), QY ? bY[1] : "no-highlight"
             }
-            return op.split(/\s+/).find((pp => ip(pp) || Rp(pp)))
-          }(pp);
-          if (ip(gp)) return;
-          if (yp("before:highlightElement", {
-              el: pp,
-              language: gp
-            }), pp.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", pp);
-          if (pp.children.length > 0 && (Ip.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(pp)), Ip.throwUnescapedHTML)) {
-            throw new Do("One of your code blocks includes unescaped HTML.", pp.innerHTML)
+            return QY.split(/\s+/).find((YY => xY(YY) || mY(YY)))
+          }(YY);
+          if (xY(bY)) return;
+          if (jY("before:highlightElement", {
+              el: YY,
+              language: bY
+            }), YY.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", YY);
+          if (YY.children.length > 0 && (pY.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(YY)), pY.throwUnescapedHTML)) {
+            throw new qQ("One of your code blocks includes unescaped HTML.", YY.innerHTML)
           }
-          op = pp;
-          const Zp = op.textContent,
-            zp = gp ? Up(Zp, {
-              language: gp,
+          QY = YY;
+          const lY = QY.textContent,
+            vY = bY ? KY(lY, {
+              language: bY,
               ignoreIllegals: !0
-            }) : dp(Zp);
-          pp.innerHTML = zp.value, pp.dataset.highlighted = "yes",
-            function(pp, op, gp) {
-              const Zp = op && Tp[op] || gp;
-              pp.classList.add("hljs"), pp.classList.add(`language-${Zp}`)
-            }(pp, gp, zp.language), pp.result = {
-              language: zp.language,
-              re: zp.relevance,
-              relevance: zp.relevance
-            }, zp.secondBest && (pp.secondBest = {
-              language: zp.secondBest.language,
-              relevance: zp.secondBest.relevance
-            }), yp("after:highlightElement", {
-              el: pp,
-              result: zp,
-              text: Zp
+            }) : DY(lY);
+          YY.innerHTML = vY.value, YY.dataset.highlighted = "yes",
+            function(YY, QY, bY) {
+              const lY = QY && HY[QY] || bY;
+              YY.classList.add("hljs"), YY.classList.add(`language-${lY}`)
+            }(YY, bY, vY.language), YY.result = {
+              language: vY.language,
+              re: vY.relevance,
+              relevance: vY.relevance
+            }, vY.secondBest && (YY.secondBest = {
+              language: vY.secondBest.language,
+              relevance: vY.secondBest.relevance
+            }), jY("after:highlightElement", {
+              el: YY,
+              result: vY,
+              text: lY
             })
         }
-        let vp = !1;
+        let AY = !1;
 
-        function Sp() {
-          if ("loading" === document.readyState) return vp || window.addEventListener("DOMContentLoaded", (function() {
-            Sp()
-          }), !1), void(vp = !0);
-          document.querySelectorAll(Ip.cssSelector).forEach(Vp)
+        function LY() {
+          if ("loading" === document.readyState) return AY || window.addEventListener("DOMContentLoaded", (function() {
+            LY()
+          }), !1), void(AY = !0);
+          document.querySelectorAll(pY.cssSelector).forEach(GY)
         }
 
-        function Rp(pp) {
-          return pp = (pp || "").toLowerCase(), Zp[pp] || Zp[Tp[pp]]
+        function mY(YY) {
+          return YY = (YY || "").toLowerCase(), lY[YY] || lY[HY[YY]]
         }
 
-        function Fp(pp, op) {
+        function PY(YY, QY) {
           let {
-            languageName: gp
-          } = op;
-          "string" === typeof pp && (pp = [pp]), pp.forEach((pp => {
-            Tp[pp.toLowerCase()] = gp
+            languageName: bY
+          } = QY;
+          "string" === typeof YY && (YY = [YY]), YY.forEach((YY => {
+            HY[YY.toLowerCase()] = bY
           }))
         }
 
-        function Ap(pp) {
-          const op = Rp(pp);
-          return op && !op.disableAutodetect
+        function rY(YY) {
+          const QY = mY(YY);
+          return QY && !QY.disableAutodetect
         }
 
-        function yp(pp, op) {
-          const gp = pp;
-          zp.forEach((function(pp) {
-            pp[gp] && pp[gp](op)
+        function jY(YY, QY) {
+          const bY = YY;
+          vY.forEach((function(YY) {
+            YY[bY] && YY[bY](QY)
           }))
         }
-        Object.assign(pp, {
-          highlight: Up,
-          highlightAuto: dp,
-          highlightAll: Sp,
-          highlightElement: Vp,
-          highlightBlock: function(pp) {
-            return oo("10.7.0", "highlightBlock will be removed entirely in v12.0"), oo("10.7.0", "Please use highlightElement now."), Vp(pp)
+        Object.assign(YY, {
+          highlight: KY,
+          highlightAuto: DY,
+          highlightAll: LY,
+          highlightElement: GY,
+          highlightBlock: function(YY) {
+            return YQ("10.7.0", "highlightBlock will be removed entirely in v12.0"), YQ("10.7.0", "Please use highlightElement now."), GY(YY)
           },
-          configure: function(pp) {
-            Ip = Bo(Ip, pp)
+          configure: function(YY) {
+            pY = VQ(pY, YY)
           },
           initHighlighting: () => {
-            Sp(), oo("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            LY(), YQ("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            Sp(), oo("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            LY(), YQ("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(op, gp) {
-            let Tp = null;
+          registerLanguage: function(QY, bY) {
+            let HY = null;
             try {
-              Tp = gp(pp)
-            } catch (zp) {
-              if (Np("Language definition for '{}' could not be registered.".replace("{}", op)), !Op) throw zp;
-              Np(zp), Tp = ap
+              HY = bY(YY)
+            } catch (vY) {
+              if (JY("Language definition for '{}' could not be registered.".replace("{}", QY)), !qY) throw vY;
+              JY(vY), HY = VY
             }
-            Tp.name || (Tp.name = op), Zp[op] = Tp, Tp.rawDefinition = gp.bind(null, pp), Tp.aliases && Fp(Tp.aliases, {
-              languageName: op
+            HY.name || (HY.name = QY), lY[QY] = HY, HY.rawDefinition = bY.bind(null, YY), HY.aliases && PY(HY.aliases, {
+              languageName: QY
             })
           },
-          unregisterLanguage: function(pp) {
-            delete Zp[pp];
-            for (const op of Object.keys(Tp)) Tp[op] === pp && delete Tp[op]
+          unregisterLanguage: function(YY) {
+            delete lY[YY];
+            for (const QY of Object.keys(HY)) HY[QY] === YY && delete HY[QY]
           },
           listLanguages: function() {
-            return Object.keys(Zp)
+            return Object.keys(lY)
           },
-          getLanguage: Rp,
-          registerAliases: Fp,
-          autoDetection: Ap,
-          inherit: Bo,
-          addPlugin: function(pp) {
-            ! function(pp) {
-              pp["before:highlightBlock"] && !pp["before:highlightElement"] && (pp["before:highlightElement"] = op => {
-                pp["before:highlightBlock"](Object.assign({
-                  block: op.el
-                }, op))
-              }), pp["after:highlightBlock"] && !pp["after:highlightElement"] && (pp["after:highlightElement"] = op => {
-                pp["after:highlightBlock"](Object.assign({
-                  block: op.el
-                }, op))
+          getLanguage: mY,
+          registerAliases: PY,
+          autoDetection: rY,
+          inherit: VQ,
+          addPlugin: function(YY) {
+            ! function(YY) {
+              YY["before:highlightBlock"] && !YY["before:highlightElement"] && (YY["before:highlightElement"] = QY => {
+                YY["before:highlightBlock"](Object.assign({
+                  block: QY.el
+                }, QY))
+              }), YY["after:highlightBlock"] && !YY["after:highlightElement"] && (YY["after:highlightElement"] = QY => {
+                YY["after:highlightBlock"](Object.assign({
+                  block: QY.el
+                }, QY))
               })
-            }(pp), zp.push(pp)
+            }(YY), vY.push(YY)
           },
-          removePlugin: function(pp) {
-            const op = zp.indexOf(pp); - 1 !== op && zp.splice(op, 1)
+          removePlugin: function(YY) {
+            const QY = vY.indexOf(YY); - 1 !== QY && vY.splice(QY, 1)
           }
-        }), pp.debugMode = function() {
-          Op = !1
-        }, pp.safeMode = function() {
-          Op = !0
-        }, pp.versionString = "11.11.1", pp.regex = {
-          concat: qp,
-          lookahead: lp,
-          either: Cp,
-          optional: jp,
-          anyNumberOfTimes: bp
+        }), YY.debugMode = function() {
+          qY = !1
+        }, YY.safeMode = function() {
+          qY = !0
+        }, YY.versionString = "11.11.1", YY.regex = {
+          concat: oY,
+          lookahead: ZY,
+          either: FY,
+          optional: CY,
+          anyNumberOfTimes: fY
         };
-        for (const gp in wp) "object" === typeof wp[gp] && op(wp[gp]);
-        return Object.assign(pp, wp), pp
+        for (const bY in EY) "object" === typeof EY[bY] && QY(EY[bY]);
+        return Object.assign(YY, EY), YY
       },
-      jo = bo({});
-    jo.newInstance = () => bo({}), pp.exports = jo, jo.HighlightJS = jo, jo.default = jo
+      ZQ = pQ({});
+    ZQ.newInstance = () => pQ({}), YY.exports = ZQ, ZQ.HighlightJS = ZQ, ZQ.default = ZQ
   },
-  7337: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp
+  7387: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY
     });
-    const Zp = gp(7346)
+    const lY = bY(7393)
   },
-  7354: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => lp
+  7399: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => ZY
     });
-    const Zp = "[A-Za-z$_][0-9A-Za-z$_]*",
-      Tp = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      zp = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Op = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      Dp = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      ap = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      Bp = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Ip = [].concat(ap, Op, Dp);
+    const lY = "[A-Za-z$_][0-9A-Za-z$_]*",
+      HY = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      vY = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      qY = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      BY = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      VY = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      yY = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      pY = [].concat(VY, qY, BY);
 
-    function lp(pp) {
-      const op = pp.regex,
-        gp = Zp,
-        lp = "<>",
-        bp = "</>",
-        jp = {
-          vl: /<[A-Za-z0-9\\._:-]+/,
+    function ZY(YY) {
+      const QY = YY.regex,
+        bY = lY,
+        ZY = "<>",
+        fY = "</>",
+        CY = {
+          CZ: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (pp, op) => {
-            const gp = pp[0].length + pp.index,
-              Zp = pp.input[gp];
-            if ("<" === Zp || "," === Zp) return void op.ignoreMatch();
-            let Tp;
-            ">" === Zp && (((pp, op) => {
+          isTrulyOpeningTag: (YY, QY) => {
+            const bY = YY[0].length + YY.index,
+              lY = YY.input[bY];
+            if ("<" === lY || "," === lY) return void QY.ignoreMatch();
+            let HY;
+            ">" === lY && (((YY, QY) => {
               let {
-                after: gp
-              } = op;
-              const Zp = "</" + pp[0].slice(1);
-              return -1 !== pp.input.indexOf(Zp, gp)
-            })(pp, {
-              after: gp
-            }) || op.ignoreMatch());
-            const zp = pp.input.substring(gp);
-            ((Tp = zp.match(/^\s*=/)) || (Tp = zp.match(/^\s+extends\s+/)) && 0 === Tp.index) && op.ignoreMatch()
+                after: bY
+              } = QY;
+              const lY = "</" + YY[0].slice(1);
+              return -1 !== YY.input.indexOf(lY, bY)
+            })(YY, {
+              after: bY
+            }) || QY.ignoreMatch());
+            const vY = YY.input.substring(bY);
+            ((HY = vY.match(/^\s*=/)) || (HY = vY.match(/^\s+extends\s+/)) && 0 === HY.index) && QY.ignoreMatch()
           }
         },
-        qp = {
-          $pattern: Zp,
-          keyword: Tp,
-          literal: zp,
-          built_in: Ip,
-          "variable.language": Bp
+        oY = {
+          $pattern: lY,
+          keyword: HY,
+          literal: vY,
+          built_in: pY,
+          "variable.language": yY
         },
-        Cp = "[0-9](_?[0-9])*",
-        ip = `\\.(${Cp})`,
-        Up = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        rp = {
+        FY = "[0-9](_?[0-9])*",
+        xY = `\\.(${FY})`,
+        KY = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        eY = {
           className: "number",
           variants: [{
-            vl: `(\\b(${Up})((${ip})|\\.)?|(${ip}))[eE][+-]?(${Cp})\\b`
+            CZ: `(\\b(${KY})((${xY})|\\.)?|(${xY}))[eE][+-]?(${FY})\\b`
           }, {
-            vl: `\\b(${Up})\\b((${ip})\\b|\\.)?|(${ip})\\b`
+            CZ: `\\b(${KY})\\b((${xY})\\b|\\.)?|(${xY})\\b`
           }, {
-            vl: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            CZ: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            vl: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            CZ: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            vl: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            CZ: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            vl: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            CZ: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            vl: "\\b0[0-7]+n?\\b"
+            CZ: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        dp = {
+        DY = {
           className: "subst",
-          vl: "\\$\\{",
+          CZ: "\\$\\{",
           end: "\\}",
-          keywords: qp,
+          keywords: oY,
           contains: []
         },
-        Vp = {
-          vl: ".?html`",
+        GY = {
+          CZ: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
+            contains: [YY.BACKSLASH_ESCAPE, DY],
             subLanguage: "xml"
           }
         },
-        vp = {
-          vl: ".?css`",
+        AY = {
+          CZ: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
+            contains: [YY.BACKSLASH_ESCAPE, DY],
             subLanguage: "css"
           }
         },
-        Sp = {
-          vl: ".?gql`",
+        LY = {
+          CZ: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
+            contains: [YY.BACKSLASH_ESCAPE, DY],
             subLanguage: "graphql"
           }
         },
-        Rp = {
+        mY = {
           className: "string",
-          vl: "`",
+          CZ: "`",
           end: "`",
-          contains: [pp.BACKSLASH_ESCAPE, dp]
+          contains: [YY.BACKSLASH_ESCAPE, DY]
         },
-        Fp = {
+        PY = {
           className: "comment",
-          variants: [pp.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [YY.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              vl: "(?=@[A-Za-z]+)",
+              CZ: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                vl: "@[A-Za-z]+"
+                CZ: "@[A-Za-z]+"
               }, {
                 className: "type",
-                vl: "\\{",
+                CZ: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                vl: gp + "(?=\\s*(-)|$)",
+                CZ: bY + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                vl: /(?=[^\n])\s/,
+                CZ: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), pp.C_BLOCK_COMMENT_MODE, pp.C_LINE_COMMENT_MODE]
+          }), YY.C_BLOCK_COMMENT_MODE, YY.C_LINE_COMMENT_MODE]
         },
-        Ap = [pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, {
+        rY = [YY.APOS_STRING_MODE, YY.QUOTE_STRING_MODE, GY, AY, LY, mY, {
           match: /\$\d+/
-        }, rp];
-      dp.contains = Ap.concat({
-        vl: /\{/,
+        }, eY];
+      DY.contains = rY.concat({
+        CZ: /\{/,
         end: /\}/,
-        keywords: qp,
-        contains: ["self"].concat(Ap)
+        keywords: oY,
+        contains: ["self"].concat(rY)
       });
-      const yp = [].concat(Fp, dp.contains),
-        sp = yp.concat([{
-          vl: /(\s*)\(/,
+      const jY = [].concat(PY, DY.contains),
+        cY = jY.concat([{
+          CZ: /(\s*)\(/,
           end: /\)/,
-          keywords: qp,
-          contains: ["self"].concat(yp)
+          keywords: oY,
+          contains: ["self"].concat(jY)
         }]),
-        Jp = {
+        hY = {
           className: "params",
-          vl: /(\s*)\(/,
+          CZ: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: qp,
-          contains: sp
+          keywords: oY,
+          contains: cY
         },
-        Lp = {
+        wY = {
           variants: [{
-            match: [/class/, /\s+/, gp, /\s+/, /extends/, /\s+/, op.concat(gp, "(", op.concat(/\./, gp), ")*")],
+            match: [/class/, /\s+/, bY, /\s+/, /extends/, /\s+/, QY.concat(bY, "(", QY.concat(/\./, bY), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1152,24 +1152,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, gp],
+            match: [/class/, /\s+/, bY],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        kp = {
+        dY = {
           relevance: 0,
-          match: op.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: QY.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...Op, ...Dp]
+            _: [...qY, ...BY]
           }
         },
-        Mp = {
+        gY = {
           variants: [{
-            match: [/function/, /\s+/, gp, /(?=\s*\()/]
+            match: [/function/, /\s+/, bY, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1178,53 +1178,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [Jp],
+          contains: [hY],
           illegal: /%/
         };
-      const np = {
-        match: op.concat(/\b/, (Xp = [...ap, "super", "import"].map((pp => `${pp}\\s*\\(`)), op.concat("(?!", Xp.join("|"), ")")), gp, op.lookahead(/\s*\(/)),
+      const zY = {
+        match: QY.concat(/\b/, (iY = [...VY, "super", "import"].map((YY => `${YY}\\s*\\(`)), QY.concat("(?!", iY.join("|"), ")")), bY, QY.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var Xp;
-      const mp = {
-          vl: op.concat(/\./, op.lookahead(op.concat(gp, /(?![0-9A-Za-z$_(])/))),
-          end: gp,
+      var iY;
+      const uY = {
+          CZ: QY.concat(/\./, QY.lookahead(QY.concat(bY, /(?![0-9A-Za-z$_(])/))),
+          end: bY,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        Wp = {
-          match: [/get|set/, /\s+/, gp, /(?=\()/],
+        OY = {
+          match: [/get|set/, /\s+/, bY, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            vl: /\(\)/
-          }, Jp]
+            CZ: /\(\)/
+          }, hY]
         },
-        cp = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + pp.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        Gp = {
-          match: [/const|var|let/, /\s+/, gp, /\s*/, /=\s*/, /(async\s*)?/, op.lookahead(cp)],
+        WY = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + YY.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        tY = {
+          match: [/const|var|let/, /\s+/, bY, /\s*/, /=\s*/, /(async\s*)?/, QY.lookahead(WY)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [Jp]
+          contains: [hY]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: qp,
+        keywords: oY,
         exports: {
-          PARAMS_CONTAINS: sp,
-          CLASS_REFERENCE: kp
+          PARAMS_CONTAINS: cY,
+          CLASS_REFERENCE: dY
         },
         illegal: /#(?![$_A-z])/,
-        contains: [pp.SHEBANG({
+        contains: [YY.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1232,265 +1232,265 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          vl: /^\s*['"]use (strict|asm)['"]/
-        }, pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, Fp, {
+          CZ: /^\s*['"]use (strict|asm)['"]/
+        }, YY.APOS_STRING_MODE, YY.QUOTE_STRING_MODE, GY, AY, LY, mY, PY, {
           match: /\$\d+/
-        }, rp, kp, {
+        }, eY, dY, {
           scope: "attr",
-          match: gp + op.lookahead(":"),
+          match: bY + QY.lookahead(":"),
           relevance: 0
-        }, Gp, {
-          vl: "(" + pp.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, tY, {
+          CZ: "(" + YY.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [Fp, pp.REGEXP_MODE, {
+          contains: [PY, YY.REGEXP_MODE, {
             className: "function",
-            vl: cp,
+            CZ: WY,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                vl: pp.UNDERSCORE_IDENT_RE,
+                CZ: YY.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                vl: /\(\s*\)/,
+                CZ: /\(\s*\)/,
                 skip: !0
               }, {
-                vl: /(\s*)\(/,
+                CZ: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: qp,
-                contains: sp
+                keywords: oY,
+                contains: cY
               }]
             }]
           }, {
-            vl: /,/,
+            CZ: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              vl: lp,
-              end: bp
+              CZ: ZY,
+              end: fY
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              vl: jp.vl,
-              "on:begin": jp.isTrulyOpeningTag,
-              end: jp.end
+              CZ: CY.CZ,
+              "on:begin": CY.isTrulyOpeningTag,
+              end: CY.end
             }],
             subLanguage: "xml",
             contains: [{
-              vl: jp.vl,
-              end: jp.end,
+              CZ: CY.CZ,
+              end: CY.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, Mp, {
+        }, gY, {
           beginKeywords: "while if switch catch for"
         }, {
-          vl: "\\b(?!function)" + pp.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          CZ: "\\b(?!function)" + YY.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [Jp, pp.inherit(pp.TITLE_MODE, {
-            vl: gp,
+          contains: [hY, YY.inherit(YY.TITLE_MODE, {
+            CZ: bY,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, mp, {
-          match: "\\$" + gp,
+        }, uY, {
+          match: "\\$" + bY,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [Jp]
-        }, np, {
+          contains: [hY]
+        }, zY, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, Lp, Wp, {
+        }, wY, OY, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  7360: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp
+  7402: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => fY
     });
-    const Zp = "[A-Za-z$_][0-9A-Za-z$_]*",
-      Tp = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      zp = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      Op = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      Dp = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      ap = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      Bp = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      Ip = [].concat(ap, Op, Dp);
+    const lY = "[A-Za-z$_][0-9A-Za-z$_]*",
+      HY = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      vY = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      qY = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      BY = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      VY = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      yY = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      pY = [].concat(VY, qY, BY);
 
-    function lp(pp) {
-      const op = pp.regex,
-        gp = Zp,
-        lp = "<>",
-        bp = "</>",
-        jp = {
-          vl: /<[A-Za-z0-9\\._:-]+/,
+    function ZY(YY) {
+      const QY = YY.regex,
+        bY = lY,
+        ZY = "<>",
+        fY = "</>",
+        CY = {
+          CZ: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (pp, op) => {
-            const gp = pp[0].length + pp.index,
-              Zp = pp.input[gp];
-            if ("<" === Zp || "," === Zp) return void op.ignoreMatch();
-            let Tp;
-            ">" === Zp && (((pp, op) => {
+          isTrulyOpeningTag: (YY, QY) => {
+            const bY = YY[0].length + YY.index,
+              lY = YY.input[bY];
+            if ("<" === lY || "," === lY) return void QY.ignoreMatch();
+            let HY;
+            ">" === lY && (((YY, QY) => {
               let {
-                after: gp
-              } = op;
-              const Zp = "</" + pp[0].slice(1);
-              return -1 !== pp.input.indexOf(Zp, gp)
-            })(pp, {
-              after: gp
-            }) || op.ignoreMatch());
-            const zp = pp.input.substring(gp);
-            ((Tp = zp.match(/^\s*=/)) || (Tp = zp.match(/^\s+extends\s+/)) && 0 === Tp.index) && op.ignoreMatch()
+                after: bY
+              } = QY;
+              const lY = "</" + YY[0].slice(1);
+              return -1 !== YY.input.indexOf(lY, bY)
+            })(YY, {
+              after: bY
+            }) || QY.ignoreMatch());
+            const vY = YY.input.substring(bY);
+            ((HY = vY.match(/^\s*=/)) || (HY = vY.match(/^\s+extends\s+/)) && 0 === HY.index) && QY.ignoreMatch()
           }
         },
-        qp = {
-          $pattern: Zp,
-          keyword: Tp,
-          literal: zp,
-          built_in: Ip,
-          "variable.language": Bp
+        oY = {
+          $pattern: lY,
+          keyword: HY,
+          literal: vY,
+          built_in: pY,
+          "variable.language": yY
         },
-        Cp = "[0-9](_?[0-9])*",
-        ip = `\\.(${Cp})`,
-        Up = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        rp = {
+        FY = "[0-9](_?[0-9])*",
+        xY = `\\.(${FY})`,
+        KY = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        eY = {
           className: "number",
           variants: [{
-            vl: `(\\b(${Up})((${ip})|\\.)?|(${ip}))[eE][+-]?(${Cp})\\b`
+            CZ: `(\\b(${KY})((${xY})|\\.)?|(${xY}))[eE][+-]?(${FY})\\b`
           }, {
-            vl: `\\b(${Up})\\b((${ip})\\b|\\.)?|(${ip})\\b`
+            CZ: `\\b(${KY})\\b((${xY})\\b|\\.)?|(${xY})\\b`
           }, {
-            vl: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            CZ: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            vl: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            CZ: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            vl: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            CZ: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            vl: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            CZ: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            vl: "\\b0[0-7]+n?\\b"
+            CZ: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        dp = {
+        DY = {
           className: "subst",
-          vl: "\\$\\{",
+          CZ: "\\$\\{",
           end: "\\}",
-          keywords: qp,
+          keywords: oY,
           contains: []
         },
-        Vp = {
-          vl: ".?html`",
+        GY = {
+          CZ: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
+            contains: [YY.BACKSLASH_ESCAPE, DY],
             subLanguage: "xml"
           }
         },
-        vp = {
-          vl: ".?css`",
+        AY = {
+          CZ: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
+            contains: [YY.BACKSLASH_ESCAPE, DY],
             subLanguage: "css"
           }
         },
-        Sp = {
-          vl: ".?gql`",
+        LY = {
+          CZ: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [pp.BACKSLASH_ESCAPE, dp],
+            contains: [YY.BACKSLASH_ESCAPE, DY],
             subLanguage: "graphql"
           }
         },
-        Rp = {
+        mY = {
           className: "string",
-          vl: "`",
+          CZ: "`",
           end: "`",
-          contains: [pp.BACKSLASH_ESCAPE, dp]
+          contains: [YY.BACKSLASH_ESCAPE, DY]
         },
-        Fp = {
+        PY = {
           className: "comment",
-          variants: [pp.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [YY.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              vl: "(?=@[A-Za-z]+)",
+              CZ: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                vl: "@[A-Za-z]+"
+                CZ: "@[A-Za-z]+"
               }, {
                 className: "type",
-                vl: "\\{",
+                CZ: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                vl: gp + "(?=\\s*(-)|$)",
+                CZ: bY + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                vl: /(?=[^\n])\s/,
+                CZ: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), pp.C_BLOCK_COMMENT_MODE, pp.C_LINE_COMMENT_MODE]
+          }), YY.C_BLOCK_COMMENT_MODE, YY.C_LINE_COMMENT_MODE]
         },
-        Ap = [pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, {
+        rY = [YY.APOS_STRING_MODE, YY.QUOTE_STRING_MODE, GY, AY, LY, mY, {
           match: /\$\d+/
-        }, rp];
-      dp.contains = Ap.concat({
-        vl: /\{/,
+        }, eY];
+      DY.contains = rY.concat({
+        CZ: /\{/,
         end: /\}/,
-        keywords: qp,
-        contains: ["self"].concat(Ap)
+        keywords: oY,
+        contains: ["self"].concat(rY)
       });
-      const yp = [].concat(Fp, dp.contains),
-        sp = yp.concat([{
-          vl: /(\s*)\(/,
+      const jY = [].concat(PY, DY.contains),
+        cY = jY.concat([{
+          CZ: /(\s*)\(/,
           end: /\)/,
-          keywords: qp,
-          contains: ["self"].concat(yp)
+          keywords: oY,
+          contains: ["self"].concat(jY)
         }]),
-        Jp = {
+        hY = {
           className: "params",
-          vl: /(\s*)\(/,
+          CZ: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: qp,
-          contains: sp
+          keywords: oY,
+          contains: cY
         },
-        Lp = {
+        wY = {
           variants: [{
-            match: [/class/, /\s+/, gp, /\s+/, /extends/, /\s+/, op.concat(gp, "(", op.concat(/\./, gp), ")*")],
+            match: [/class/, /\s+/, bY, /\s+/, /extends/, /\s+/, QY.concat(bY, "(", QY.concat(/\./, bY), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1498,24 +1498,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, gp],
+            match: [/class/, /\s+/, bY],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        kp = {
+        dY = {
           relevance: 0,
-          match: op.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: QY.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...Op, ...Dp]
+            _: [...qY, ...BY]
           }
         },
-        Mp = {
+        gY = {
           variants: [{
-            match: [/function/, /\s+/, gp, /(?=\s*\()/]
+            match: [/function/, /\s+/, bY, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1524,53 +1524,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [Jp],
+          contains: [hY],
           illegal: /%/
         };
-      const np = {
-        match: op.concat(/\b/, (Xp = [...ap, "super", "import"].map((pp => `${pp}\\s*\\(`)), op.concat("(?!", Xp.join("|"), ")")), gp, op.lookahead(/\s*\(/)),
+      const zY = {
+        match: QY.concat(/\b/, (iY = [...VY, "super", "import"].map((YY => `${YY}\\s*\\(`)), QY.concat("(?!", iY.join("|"), ")")), bY, QY.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var Xp;
-      const mp = {
-          vl: op.concat(/\./, op.lookahead(op.concat(gp, /(?![0-9A-Za-z$_(])/))),
-          end: gp,
+      var iY;
+      const uY = {
+          CZ: QY.concat(/\./, QY.lookahead(QY.concat(bY, /(?![0-9A-Za-z$_(])/))),
+          end: bY,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        Wp = {
-          match: [/get|set/, /\s+/, gp, /(?=\()/],
+        OY = {
+          match: [/get|set/, /\s+/, bY, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            vl: /\(\)/
-          }, Jp]
+            CZ: /\(\)/
+          }, hY]
         },
-        cp = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + pp.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        Gp = {
-          match: [/const|var|let/, /\s+/, gp, /\s*/, /=\s*/, /(async\s*)?/, op.lookahead(cp)],
+        WY = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + YY.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        tY = {
+          match: [/const|var|let/, /\s+/, bY, /\s*/, /=\s*/, /(async\s*)?/, QY.lookahead(WY)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [Jp]
+          contains: [hY]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: qp,
+        keywords: oY,
         exports: {
-          PARAMS_CONTAINS: sp,
-          CLASS_REFERENCE: kp
+          PARAMS_CONTAINS: cY,
+          CLASS_REFERENCE: dY
         },
         illegal: /#(?![$_A-z])/,
-        contains: [pp.SHEBANG({
+        contains: [YY.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1578,151 +1578,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          vl: /^\s*['"]use (strict|asm)['"]/
-        }, pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, Fp, {
+          CZ: /^\s*['"]use (strict|asm)['"]/
+        }, YY.APOS_STRING_MODE, YY.QUOTE_STRING_MODE, GY, AY, LY, mY, PY, {
           match: /\$\d+/
-        }, rp, kp, {
+        }, eY, dY, {
           scope: "attr",
-          match: gp + op.lookahead(":"),
+          match: bY + QY.lookahead(":"),
           relevance: 0
-        }, Gp, {
-          vl: "(" + pp.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, tY, {
+          CZ: "(" + YY.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [Fp, pp.REGEXP_MODE, {
+          contains: [PY, YY.REGEXP_MODE, {
             className: "function",
-            vl: cp,
+            CZ: WY,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                vl: pp.UNDERSCORE_IDENT_RE,
+                CZ: YY.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                vl: /\(\s*\)/,
+                CZ: /\(\s*\)/,
                 skip: !0
               }, {
-                vl: /(\s*)\(/,
+                CZ: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: qp,
-                contains: sp
+                keywords: oY,
+                contains: cY
               }]
             }]
           }, {
-            vl: /,/,
+            CZ: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              vl: lp,
-              end: bp
+              CZ: ZY,
+              end: fY
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              vl: jp.vl,
-              "on:begin": jp.isTrulyOpeningTag,
-              end: jp.end
+              CZ: CY.CZ,
+              "on:begin": CY.isTrulyOpeningTag,
+              end: CY.end
             }],
             subLanguage: "xml",
             contains: [{
-              vl: jp.vl,
-              end: jp.end,
+              CZ: CY.CZ,
+              end: CY.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, Mp, {
+        }, gY, {
           beginKeywords: "while if switch catch for"
         }, {
-          vl: "\\b(?!function)" + pp.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          CZ: "\\b(?!function)" + YY.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [Jp, pp.inherit(pp.TITLE_MODE, {
-            vl: gp,
+          contains: [hY, YY.inherit(YY.TITLE_MODE, {
+            CZ: bY,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, mp, {
-          match: "\\$" + gp,
+        }, uY, {
+          match: "\\$" + bY,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [Jp]
-        }, np, {
+          contains: [hY]
+        }, zY, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, Lp, Wp, {
+        }, wY, OY, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function bp(pp) {
-      const op = pp.regex,
-        gp = lp(pp),
-        Op = Zp,
-        Dp = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        ap = {
-          vl: [/namespace/, /\s+/, pp.IDENT_RE],
+    function fY(YY) {
+      const QY = YY.regex,
+        bY = ZY(YY),
+        qY = lY,
+        BY = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        VY = {
+          CZ: [/namespace/, /\s+/, YY.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        bp = {
+        fY = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: Dp
+            built_in: BY
           },
-          contains: [gp.exports.CLASS_REFERENCE]
+          contains: [bY.exports.CLASS_REFERENCE]
         },
-        jp = {
-          $pattern: Zp,
-          keyword: Tp.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: zp,
-          built_in: Ip.concat(Dp),
-          "variable.language": Bp
+        CY = {
+          $pattern: lY,
+          keyword: HY.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: vY,
+          built_in: pY.concat(BY),
+          "variable.language": yY
         },
-        qp = {
+        oY = {
           className: "meta",
-          vl: "@" + Op
+          CZ: "@" + qY
         },
-        Cp = (pp, op, gp) => {
-          const Zp = pp.contains.findIndex((pp => pp.label === op));
-          if (-1 === Zp) throw new Error("can not find mode to replace");
-          pp.contains.splice(Zp, 1, gp)
+        FY = (YY, QY, bY) => {
+          const lY = YY.contains.findIndex((YY => YY.label === QY));
+          if (-1 === lY) throw new Error("can not find mode to replace");
+          YY.contains.splice(lY, 1, bY)
         };
-      Object.assign(gp.keywords, jp), gp.exports.PARAMS_CONTAINS.push(qp);
-      const ip = gp.contains.find((pp => "attr" === pp.scope)),
-        Up = Object.assign({}, ip, {
-          match: op.concat(Op, op.lookahead(/\s*\?:/))
+      Object.assign(bY.keywords, CY), bY.exports.PARAMS_CONTAINS.push(oY);
+      const xY = bY.contains.find((YY => "attr" === YY.scope)),
+        KY = Object.assign({}, xY, {
+          match: QY.concat(qY, QY.lookahead(/\s*\?:/))
         });
-      gp.exports.PARAMS_CONTAINS.push([gp.exports.CLASS_REFERENCE, ip, Up]), gp.contains = gp.contains.concat([qp, ap, bp, Up]), Cp(gp, "shebang", pp.SHEBANG()), Cp(gp, "use_strict", {
+      bY.exports.PARAMS_CONTAINS.push([bY.exports.CLASS_REFERENCE, xY, KY]), bY.contains = bY.contains.concat([oY, VY, fY, KY]), FY(bY, "shebang", YY.SHEBANG()), FY(bY, "use_strict", {
         className: "meta",
         relevance: 10,
-        vl: /^\s*['"]use strict['"]/
+        CZ: /^\s*['"]use strict['"]/
       });
-      return gp.contains.find((pp => "func.def" === pp.label)).relevance = 0, Object.assign(gp, {
+      return bY.contains.find((YY => "func.def" === YY.label)).relevance = 0, Object.assign(bY, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), gp
+      }), bY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

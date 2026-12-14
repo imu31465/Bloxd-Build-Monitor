@@ -1,256 +1,256 @@
 export const id = 129;
 export const ids = [127, 129];
 export const modules = {
-  37639: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      countDecodesAs: () => lp,
-      decodedAudio: () => bp
+  37822: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      countDecodesAs: () => ZY,
+      decodedAudio: () => fY
     });
-    var Zp = gp(5824),
-      Tp = gp(7501);
-    const zp = Tp.Howler,
-      Op = new Map;
-    let Dp = 0;
-    const ap = {
+    var lY = bY(5710),
+      HY = bY(7544);
+    const vY = HY.Howler,
+      qY = new Map;
+    let BY = 0;
+    const VY = {
         song: 0,
         sound: 0
       },
-      Bp = new WeakMap,
-      Ip = new WeakSet;
+      yY = new WeakMap,
+      pY = new WeakSet;
 
-    function lp(pp, op) {
-      return Bp.set(pp, op), pp
+    function ZY(YY, QY) {
+      return yY.set(YY, QY), YY
     }
 
-    function bp() {
+    function fY() {
       return {
-        bytes: Dp,
-        songsDecoded: ap.song,
-        soundsDecoded: ap.sound
+        bytes: BY,
+        songsDecoded: VY.song,
+        soundsDecoded: VY.sound
       }
     }
 
-    function jp(pp) {
-      if (Ip.has(pp)) return;
-      Ip.add(pp);
-      const op = 1 === pp.decodeAudioData.length,
-        gp = pp.decodeAudioData.bind(pp);
-      pp.decodeAudioData = (pp, Zp, Tp) => {
-        const Ip = pp => {
-          const op = zp._howls.filter((pp => "loaded" !== pp._state));
+    function CY(YY) {
+      if (pY.has(YY)) return;
+      pY.add(YY);
+      const QY = 1 === YY.decodeAudioData.length,
+        bY = YY.decodeAudioData.bind(YY);
+      YY.decodeAudioData = (YY, lY, HY) => {
+        const pY = YY => {
+          const QY = vY._howls.filter((YY => "loaded" !== YY._state));
           try {
-            null === Zp || void 0 === Zp || Zp(pp)
+            null === lY || void 0 === lY || lY(YY)
           } finally {
-            const gp = op.find((pp => "loaded" === pp._state));
-            void 0 !== gp && "string" === typeof gp._src && function(pp, op, gp) {
-              var Zp;
-              Dp += gp - (null !== (Zp = Op.get(op)) && void 0 !== Zp ? Zp : 0), Op.set(op, gp);
-              const Tp = Bp.get(pp);
-              void 0 !== Tp && ap[Tp]++
-            }(gp, gp._src, pp.length * pp.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
+            const bY = QY.find((YY => "loaded" === YY._state));
+            void 0 !== bY && "string" === typeof bY._src && function(YY, QY, bY) {
+              var lY;
+              BY += bY - (null !== (lY = qY.get(QY)) && void 0 !== lY ? lY : 0), qY.set(QY, bY);
+              const HY = yY.get(YY);
+              void 0 !== HY && VY[HY]++
+            }(bY, bY._src, YY.length * YY.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-          return pp
+          return YY
         };
-        if (!op) return gp(pp, Ip, Tp);
-        const lp = gp(pp).then(Ip);
-        return lp.catch((pp => {
-          null === Tp || void 0 === Tp || Tp(pp)
-        })), lp
+        if (!QY) return bY(YY, pY, HY);
+        const ZY = bY(YY).then(pY);
+        return ZY.catch((YY => {
+          null === HY || void 0 === HY || HY(YY)
+        })), ZY
       }
-    }(0, Zp.d)(bp);
-    const qp = Tp.Howl.prototype,
-      Cp = qp.init;
-    qp.init = function(pp) {
-      return Tp.Howler.volume(), zp.ctx && jp(zp.ctx), Cp.call(this, pp)
+    }(0, lY.d)(fY);
+    const oY = HY.Howl.prototype,
+      FY = oY.init;
+    oY.init = function(YY) {
+      return HY.Howler.volume(), vY.ctx && CY(vY.ctx), FY.call(this, YY)
     };
-    const ip = qp.unload;
-    qp.unload = function() {
-      const pp = this._src,
-        op = ip.call(this);
-      if ("string" !== typeof pp) return op;
-      const gp = Op.get(pp);
-      return void 0 !== gp && function(pp) {
-        return !zp._howls.some((op => op._src === pp || "string" === typeof op._src && pp.indexOf(op._src) >= 0))
-      }(pp) && (Op.delete(pp), Dp -= gp), op
+    const xY = oY.unload;
+    oY.unload = function() {
+      const YY = this._src,
+        QY = xY.call(this);
+      if ("string" !== typeof YY) return QY;
+      const bY = qY.get(YY);
+      return void 0 !== bY && function(YY) {
+        return !vY._howls.some((QY => QY._src === YY || "string" === typeof QY._src && YY.indexOf(QY._src) >= 0))
+      }(YY) && (qY.delete(YY), BY -= bY), QY
     }
   },
-  7501: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      Howl: () => Tp.Howl,
-      Howler: () => Tp.Howler,
-      howlerOutput: () => ap,
-      howlerResumed: () => Rp,
-      musicOutput: () => Vp,
-      readyAudioContext: () => Ap,
-      resumeHowler: () => Sp,
-      whenAudioOutput: () => ip
+  7544: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      Howl: () => HY.Howl,
+      Howler: () => HY.Howler,
+      howlerOutput: () => VY,
+      howlerResumed: () => mY,
+      musicOutput: () => GY,
+      readyAudioContext: () => rY,
+      resumeHowler: () => LY,
+      whenAudioOutput: () => xY
     });
-    var Zp, Tp = gp(7509),
-      zp = gp(6194),
-      Op = gp(6865);
-    const Dp = Tp.Howler,
-      ap = Dp;
+    var lY, HY = bY(7550),
+      vY = bY(6080),
+      qY = bY(6910);
+    const BY = HY.Howler,
+      VY = BY;
 
-    function Bp() {
-      var pp, op;
-      if (Dp.ctx || !Dp.usingWebAudio || "undefined" === typeof AudioContext || !(0, Op.m)()) return;
-      const gp = navigator.audioSession;
-      let Zp;
-      "auto" === (null === gp || void 0 === gp ? void 0 : gp.type) && (gp.type = "ambient");
+    function yY() {
+      var YY, QY;
+      if (BY.ctx || !BY.usingWebAudio || "undefined" === typeof AudioContext || !(0, qY.i)()) return;
+      const bY = navigator.audioSession;
+      let lY;
+      "auto" === (null === bY || void 0 === bY ? void 0 : bY.type) && (bY.type = "ambient");
       try {
-        Zp = new AudioContext({
+        lY = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const Tp = Zp.createGain();
-      Tp.gain.setValueAtTime(Dp._muted ? 0 : null !== (pp = Dp._volume) && void 0 !== pp ? pp : 1, Zp.currentTime), Tp.connect(Zp.destination), Dp.ctx = Zp, Dp.masterGain = Tp, null === (op = Dp._setup) || void 0 === op || op.call(Dp)
+      const HY = lY.createGain();
+      HY.gain.setValueAtTime(BY._muted ? 0 : null !== (YY = BY._volume) && void 0 !== YY ? YY : 1, lY.currentTime), HY.connect(lY.destination), BY.ctx = lY, BY.masterGain = HY, null === (QY = BY._setup) || void 0 === QY || QY.call(BY)
     }
-    Dp._mobileUnloaded = !0;
-    const Ip = Dp.volume.bind(Tp.Howler);
-    Dp.volume = function() {
-      return Bp(), Ip(...arguments)
+    BY._mobileUnloaded = !0;
+    const pY = BY.volume.bind(HY.Howler);
+    BY.volume = function() {
+      return yY(), pY(...arguments)
     };
-    const lp = Dp.mute.bind(Tp.Howler);
-    Dp.mute = pp => (Bp(), lp(pp));
-    const bp = Tp.Howl.prototype,
-      jp = bp.init;
-    bp.init = function(pp) {
-      return Bp(), jp.call(this, pp)
+    const ZY = BY.mute.bind(HY.Howler);
+    BY.mute = YY => (yY(), ZY(YY));
+    const fY = HY.Howl.prototype,
+      CY = fY.init;
+    fY.init = function(YY) {
+      return yY(), CY.call(this, YY)
     };
-    let qp = [];
-    const Cp = Dp._setup;
+    let oY = [];
+    const FY = BY._setup;
 
-    function ip(pp) {
-      Dp.ctx && Dp.masterGain ? pp() : qp.push(pp)
+    function xY(YY) {
+      BY.ctx && BY.masterGain ? YY() : oY.push(YY)
     }
 
-    function Up() {
-      for (; Dp._html5AudioPool.length < Dp.html5PoolSize;) {
-        const pp = new Audio;
-        pp._unlocked = !0, Dp._releaseHtml5Audio(pp)
+    function KY() {
+      for (; BY._html5AudioPool.length < BY.html5PoolSize;) {
+        const YY = new Audio;
+        YY._unlocked = !0, BY._releaseHtml5Audio(YY)
       }
-      for (const op of Dp._howls)
-        if (!op._webAudio)
-          for (const gp of op._getSoundIds()) {
-            var pp;
-            const Zp = null === (pp = op._soundById(gp)) || void 0 === pp ? void 0 : pp._node;
-            Zp && !Zp._unlocked && (Zp._unlocked = !0, Zp.load())
+      for (const QY of BY._howls)
+        if (!QY._webAudio)
+          for (const bY of QY._getSoundIds()) {
+            var YY;
+            const lY = null === (YY = QY._soundById(bY)) || void 0 === YY ? void 0 : YY._node;
+            lY && !lY._unlocked && (lY._unlocked = !0, lY.load())
           }
     }
-    Dp._setup = function() {
-      if (null === Cp || void 0 === Cp || Cp.call(this), Dp.ctx && Dp.masterGain && qp.length > 0) {
-        const op = qp;
-        qp = [];
-        for (const gp of op) try {
-          gp()
-        } catch (pp) {
-          console.error("Audio output waiter failed", pp)
+    BY._setup = function() {
+      if (null === FY || void 0 === FY || FY.call(this), BY.ctx && BY.masterGain && oY.length > 0) {
+        const QY = oY;
+        oY = [];
+        for (const bY of QY) try {
+          bY()
+        } catch (YY) {
+          console.error("Audio output waiter failed", YY)
         }
       }
-    }, (0, Op.m)() && (Dp._unlockAudio = () => {
-      const pp = Dp.ctx;
-      if (Dp._audioUnlocked || !pp) return;
-      Dp.autoUnlock = !1;
-      const op = pp.createBuffer(1, 1, 22050);
-      Dp._scratchBuffer = op;
-      const gp = new AbortController;
-      let Zp = "afterPaint";
-      const Tp = () => {
-          var Zp;
-          if (Dp._audioUnlocked) return;
-          null === (Zp = Dp._autoResume) || void 0 === Zp || Zp.call(Dp);
-          const Tp = pp.createBufferSource();
-          Tp.buffer = op, Tp.connect(pp.destination), Tp.start(0), pp.resume().catch((() => {})), Tp.onended = () => {
-            Tp.disconnect(0), Dp._audioUnlocked = !0, gp.abort();
-            for (const pp of Dp._howls) pp._emit("unlock")
+    }, (0, qY.i)() && (BY._unlockAudio = () => {
+      const YY = BY.ctx;
+      if (BY._audioUnlocked || !YY) return;
+      BY.autoUnlock = !1;
+      const QY = YY.createBuffer(1, 1, 22050);
+      BY._scratchBuffer = QY;
+      const bY = new AbortController;
+      let lY = "afterPaint";
+      const HY = () => {
+          var lY;
+          if (BY._audioUnlocked) return;
+          null === (lY = BY._autoResume) || void 0 === lY || lY.call(BY);
+          const HY = YY.createBufferSource();
+          HY.buffer = QY, HY.connect(YY.destination), HY.start(0), YY.resume().catch((() => {})), HY.onended = () => {
+            HY.disconnect(0), BY._audioUnlocked = !0, bY.abort();
+            for (const YY of BY._howls) YY._emit("unlock")
           }
         },
-        ap = () => {
-          Up(), Tp()
+        VY = () => {
+          KY(), HY()
         },
-        Bp = op => {
-          if (Up(), "inTap" === Zp) {
-            if ("running" === pp.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Tp()
-          } else "afterPaint" === Zp && (Zp = "queued", (0, zp.c)(op.timeStamp, (() => {
-            Zp = "inTap", Tp()
+        yY = QY => {
+          if (KY(), "inTap" === lY) {
+            if ("running" === YY.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), HY()
+          } else "afterPaint" === lY && (lY = "queued", (0, vY.e)(QY.timeStamp, (() => {
+            lY = "inTap", HY()
           })))
         };
-      for (const zp of ["touchstart", "touchend"]) document.addEventListener(zp, ap, {
+      for (const vY of ["touchstart", "touchend"]) document.addEventListener(vY, VY, {
         capture: !0,
-        signal: gp.signal
+        signal: bY.signal
       });
-      for (const zp of Op.c) document.addEventListener(zp, Bp, {
+      for (const vY of qY.b) document.addEventListener(vY, yY, {
         capture: !0,
-        signal: gp.signal
+        signal: bY.signal
       })
     });
-    let rp = 0;
-    const dp = null === (Zp = Dp._autoSuspend) || void 0 === Zp ? void 0 : Zp.bind(Tp.Howler);
+    let eY = 0;
+    const DY = null === (lY = BY._autoSuspend) || void 0 === lY ? void 0 : lY.bind(HY.Howler);
 
-    function Vp() {
-      Ap();
+    function GY() {
+      rY();
       const {
-        ctx: pp,
-        masterGain: op
-      } = Dp;
-      return pp && op ? {
-        ctx: pp,
-        destination: op,
-        holdAwake: pp => {
-          var op, gp;
-          (rp += pp ? 1 : -1, pp) ? null === (op = Dp._autoResume) || void 0 === op || op.call(Dp): null === (gp = Dp._autoSuspend) || void 0 === gp || gp.call(Dp)
+        ctx: YY,
+        masterGain: QY
+      } = BY;
+      return YY && QY ? {
+        ctx: YY,
+        destination: QY,
+        holdAwake: YY => {
+          var QY, bY;
+          (eY += YY ? 1 : -1, YY) ? null === (QY = BY._autoResume) || void 0 === QY || QY.call(BY): null === (bY = BY._autoSuspend) || void 0 === bY || bY.call(BY)
         },
         sleep: () => {
-          var op;
-          if (rp > 0 || "suspending" === Dp.state || "running" !== pp.state) return;
-          vp(), null === (op = Dp._autoSuspend) || void 0 === op || op.call(Dp);
-          const gp = Dp._suspendTimer;
-          if (null === gp || void 0 === gp) return;
-          clearTimeout(gp), Dp._suspendTimer = null, Dp.state = "suspending";
-          const Zp = () => {
-            var pp, op;
-            (Dp.state = "suspended", Dp._resumeAfterSuspend) && (delete Dp._resumeAfterSuspend, null === (pp = Dp._autoResume) || void 0 === pp || pp.call(Dp), null === (op = Dp._autoSuspend) || void 0 === op || op.call(Dp))
+          var QY;
+          if (eY > 0 || "suspending" === BY.state || "running" !== YY.state) return;
+          AY(), null === (QY = BY._autoSuspend) || void 0 === QY || QY.call(BY);
+          const bY = BY._suspendTimer;
+          if (null === bY || void 0 === bY) return;
+          clearTimeout(bY), BY._suspendTimer = null, BY.state = "suspending";
+          const lY = () => {
+            var YY, QY;
+            (BY.state = "suspended", BY._resumeAfterSuspend) && (delete BY._resumeAfterSuspend, null === (YY = BY._autoResume) || void 0 === YY || YY.call(BY), null === (QY = BY._autoSuspend) || void 0 === QY || QY.call(BY))
           };
-          pp.suspend().then(Zp, Zp)
+          YY.suspend().then(lY, lY)
         },
-        wake: Sp
+        wake: LY
       } : null
     }
 
-    function vp() {
-      Dp._suspendTimer && (clearTimeout(Dp._suspendTimer), Dp._suspendTimer = null)
+    function AY() {
+      BY._suspendTimer && (clearTimeout(BY._suspendTimer), BY._suspendTimer = null)
     }
 
-    function Sp() {
-      const pp = Dp.ctx;
-      if (pp && "running" !== pp.state) {
-        if ("suspending" === Dp.state) return Dp._resumeAfterSuspend = !0, void pp.resume().catch((() => {}));
-        vp(), pp.resume().then(Fp, (() => {}))
+    function LY() {
+      const YY = BY.ctx;
+      if (YY && "running" !== YY.state) {
+        if ("suspending" === BY.state) return BY._resumeAfterSuspend = !0, void YY.resume().catch((() => {}));
+        AY(), YY.resume().then(PY, (() => {}))
       }
     }
 
-    function Rp() {
-      "suspending" !== Dp.state ? Fp() : Dp._resumeAfterSuspend = !0
+    function mY() {
+      "suspending" !== BY.state ? PY() : BY._resumeAfterSuspend = !0
     }
 
-    function Fp() {
-      var pp;
-      Dp.state = "running";
-      for (const op of Dp._howls) op._emit("resume");
-      null === (pp = Dp._autoSuspend) || void 0 === pp || pp.call(Dp)
+    function PY() {
+      var YY;
+      BY.state = "running";
+      for (const QY of BY._howls) QY._emit("resume");
+      null === (YY = BY._autoSuspend) || void 0 === YY || YY.call(BY)
     }
 
-    function Ap() {
-      var pp;
-      (Dp.volume(), Dp.ctx && Dp.autoUnlock) && (null === (pp = Dp._unlockAudio) || void 0 === pp || pp.call(Dp))
+    function rY() {
+      var YY;
+      (BY.volume(), BY.ctx && BY.autoUnlock) && (null === (YY = BY._unlockAudio) || void 0 === YY || YY.call(BY))
     }
-    dp && (Dp._autoSuspend = () => rp > 0 ? Tp.Howler : dp()), Promise.all([gp.e(241), gp.e(240)]).then((() => gp(12314))).catch((pp => {
-      console.error("Button click sound failed to load", pp)
+    DY && (BY._autoSuspend = () => eY > 0 ? HY.Howler : DY()), Promise.all([bY.e(241), bY.e(240)]).then((() => bY(12503))).catch((YY => {
+      console.error("Button click sound failed to load", YY)
     }))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

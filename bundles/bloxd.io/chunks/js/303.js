@@ -1,92 +1,92 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  41069: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ip,
-      f: () => bp,
-      i: () => lp
+  41272: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => pY,
+      c: () => fY,
+      f: () => ZY
     });
-    var Zp = gp(4406);
+    var lY = bY(4343);
 
-    function Tp(pp) {
-      return Number.isInteger(pp) && pp > 0 && pp <= Zp.r
+    function HY(YY) {
+      return Number.isInteger(YY) && YY > 0 && YY <= lY.t
     }
 
-    function zp(pp, op, gp, zp) {
-      const ap = (0, Zp.vb)(op);
-      return void 0 === op.reward || zp && Tp(op.reward) || ap.push(`reward must be an integer 1-${Zp.r}, in a set with a reward`), (0, Zp.ob)(pp) || ap.push(`id must match ${Zp.f} and not be a prototype key`), op.progress && (Object.hasOwn(gp, op.progress.counter) || ap.push(`progress counter "${op.progress.counter}" is not declared`), (0, Zp.sb)(op.progress.target, Zp.G) || ap.push(`progress target must be an integer ${Zp.G}-${Zp.p}`)), void 0 === op.xp || Number.isInteger(op.xp) && op.xp > 0 && op.xp <= Zp.x || ap.push(`xp must be an integer 1-${Zp.x}`), void 0 === op.category || Zp.b.includes(op.category) || ap.push(`category must be one of ${Zp.b.join(", ")}`), void 0 !== op.addedAt && Number.isNaN(Date.parse(op.addedAt)) && ap.push("addedAt must be an ISO date"), Dp(op.retiresAt) || ap.push(Op), ap.map((op => `${pp}: ${op}`))
+    function vY(YY, QY, bY, vY) {
+      const VY = (0, lY.mb)(QY);
+      return void 0 === QY.reward || vY && HY(QY.reward) || VY.push(`reward must be an integer 1-${lY.t}, in a set with a reward`), (0, lY.gb)(YY) || VY.push(`id must match ${lY.h} and not be a prototype key`), QY.progress && (Object.hasOwn(bY, QY.progress.counter) || VY.push(`progress counter "${QY.progress.counter}" is not declared`), (0, lY.ib)(QY.progress.target, lY.C) || VY.push(`progress target must be an integer ${lY.C}-${lY.r}`)), void 0 === QY.xp || Number.isInteger(QY.xp) && QY.xp > 0 && QY.xp <= lY.w || VY.push(`xp must be an integer 1-${lY.w}`), void 0 === QY.category || lY.c.includes(QY.category) || VY.push(`category must be one of ${lY.c.join(", ")}`), void 0 !== QY.addedAt && Number.isNaN(Date.parse(QY.addedAt)) && VY.push("addedAt must be an ISO date"), BY(QY.retiresAt) || VY.push(qY), VY.map((QY => `${YY}: ${QY}`))
     }
-    const Op = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const qY = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function Dp(pp) {
-      return void 0 === pp || /(Z|[+-]\d\d:\d\d)$/.test(pp) && !Number.isNaN(Date.parse(pp))
+    function BY(YY) {
+      return void 0 === YY || /(Z|[+-]\d\d:\d\d)$/.test(YY) && !Number.isNaN(Date.parse(YY))
     }
 
-    function ap(pp, op) {
-      return void 0 === op || void 0 !== pp.retiresAt && Date.parse(pp.retiresAt) <= Date.parse(op) ? pp : {
-        ...pp,
-        retiresAt: op
+    function VY(YY, QY) {
+      return void 0 === QY || void 0 !== YY.retiresAt && Date.parse(YY.retiresAt) <= Date.parse(QY) ? YY : {
+        ...YY,
+        retiresAt: QY
       }
     }
-    const Bp = function(pp) {
-        var op, gp, Bp, Ip, lp;
-        const bp = null !== (op = pp.counters) && void 0 !== op ? op : {},
-          jp = function(pp) {
-            const op = [],
-              gp = pp.scope === Zp.kb;
-            (0, Zp.ob)(pp.scope) || op.push(`scope must match ${Zp.f} and not be a prototype key`), gp !== (pp.games === Zp.B) ? op.push(`games is "${Zp.B}" exactly for the ${Zp.kb} set`) : 0 === pp.games.length && op.push("games must list at least one analytics id"), Number.isNaN(Date.parse(pp.launchedAt)) && op.push("launchedAt must be an ISO date"), Dp(pp.retiresAt) || op.push(Op), void 0 === pp.killsPerVictim || Number.isInteger(pp.killsPerVictim) && pp.killsPerVictim > 0 || op.push("killsPerVictim must be a positive integer");
+    const yY = function(YY) {
+        var QY, bY, yY, pY, ZY;
+        const fY = null !== (QY = YY.counters) && void 0 !== QY ? QY : {},
+          CY = function(YY) {
+            const QY = [],
+              bY = YY.scope === lY.bb;
+            (0, lY.gb)(YY.scope) || QY.push(`scope must match ${lY.h} and not be a prototype key`), bY !== (YY.games === lY.z) ? QY.push(`games is "${lY.z}" exactly for the ${lY.bb} set`) : 0 === YY.games.length && QY.push("games must list at least one analytics id"), Number.isNaN(Date.parse(YY.launchedAt)) && QY.push("launchedAt must be an ISO date"), BY(YY.retiresAt) || QY.push(qY), void 0 === YY.killsPerVictim || Number.isInteger(YY.killsPerVictim) && YY.killsPerVictim > 0 || QY.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: Tp = null
-            } = pp;
-            null === Tp || Number.isInteger(Tp) && Tp > 0 || op.push("seedVersion must be a positive integer");
-            for (const zp in pp.counters) {
-              (0, Zp.ob)(zp) || op.push(`counter ${zp} must match ${Zp.f} and not be a prototype key`);
+              seedVersion: HY = null
+            } = YY;
+            null === HY || Number.isInteger(HY) && HY > 0 || QY.push("seedVersion must be a positive integer");
+            for (const vY in YY.counters) {
+              (0, lY.gb)(vY) || QY.push(`counter ${vY} must match ${lY.h} and not be a prototype key`);
               const {
-                kind: Tp = "sum",
-                mirrorsStat: Op,
-                mirrorsMatch: Dp,
-                maxPerMinute: ap,
-                counts: Bp,
-                skipsCreative: Ip,
-                showsMaxPerMinute: lp
-              } = pp.counters[zp];
-              Ip && !gp && op.push(`counter ${zp}: only the ${Zp.kb} set's counters skip creative (achievementsPlugin)`), "derived" !== Tp || gp && Zp.E.includes(zp) || op.push(`counter ${zp}: only the ${Zp.kb} set has derived counters, named ${Zp.E.join(", ")}`), void 0 === Op || !gp && "derived" !== Tp && 0 !== Op.length || op.push(`counter ${zp}: only a game set's stored counters mirror a stat`), void 0 === Dp || !gp && "sum" === Tp && "won" === Dp === ("matchResults" === Bp) || op.push(`counter ${zp}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === ap ? gp && "sum" === Tp : "sum" !== Tp || !(Number.isInteger(ap) && ap > 0)) && op.push(`counter ${zp}: the ${Zp.kb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), lp && void 0 === ap && op.push(`counter ${zp}: only a counter with a maxPerMinute shows it`), void 0 !== Bp && "sum" !== Tp && op.push(`counter ${zp}: only a "sum" counter counts events`)
+                kind: HY = "sum",
+                mirrorsStat: qY,
+                mirrorsMatch: BY,
+                maxPerMinute: VY,
+                counts: yY,
+                skipsCreative: pY,
+                showsMaxPerMinute: ZY
+              } = YY.counters[vY];
+              pY && !bY && QY.push(`counter ${vY}: only the ${lY.bb} set's counters skip creative (achievementsPlugin)`), "derived" !== HY || bY && lY.B.includes(vY) || QY.push(`counter ${vY}: only the ${lY.bb} set has derived counters, named ${lY.B.join(", ")}`), void 0 === qY || !bY && "derived" !== HY && 0 !== qY.length || QY.push(`counter ${vY}: only a game set's stored counters mirror a stat`), void 0 === BY || !bY && "sum" === HY && "won" === BY === ("matchResults" === yY) || QY.push(`counter ${vY}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === VY ? bY && "sum" === HY : "sum" !== HY || !(Number.isInteger(VY) && VY > 0)) && QY.push(`counter ${vY}: the ${lY.bb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), ZY && void 0 === VY && QY.push(`counter ${vY}: only a counter with a maxPerMinute shows it`), void 0 !== yY && "sum" !== HY && QY.push(`counter ${vY}: only a "sum" counter counts events`)
             }
-            return op
-          }(pp),
-          qp = null !== (gp = pp.reward) && void 0 !== gp ? gp : null,
-          Cp = qp && function(pp, op) {
-            return !op && Zp.v.includes(pp.currency) && Zp.c.every((op => {
-              var gp;
-              return Tp(null === (gp = pp.byDifficulty) || void 0 === gp ? void 0 : gp[op])
+            return QY
+          }(YY),
+          oY = null !== (bY = YY.reward) && void 0 !== bY ? bY : null,
+          FY = oY && function(YY, QY) {
+            return !QY && lY.u.includes(YY.currency) && lY.g.every((QY => {
+              var bY;
+              return HY(null === (bY = YY.byDifficulty) || void 0 === bY ? void 0 : bY[QY])
             }))
-          }(qp, pp.scope === Zp.kb) ? qp : null;
-        null !== qp && null === Cp && jp.push(`reward: only a game set pays one, in a known currency, an integer 1-${Zp.r} for each difficulty`);
-        const ip = Dp(pp.retiresAt) ? pp.retiresAt : void 0,
-          Up = {};
-        for (const Zp in pp.achievements) {
-          const op = zp(Zp, pp.achievements[Zp], bp, null !== qp);
-          0 === op.length && (Up[Zp] = ap(pp.achievements[Zp], ip)), jp.push(...op)
+          }(oY, YY.scope === lY.bb) ? oY : null;
+        null !== oY && null === FY && CY.push(`reward: only a game set pays one, in a known currency, an integer 1-${lY.t} for each difficulty`);
+        const xY = BY(YY.retiresAt) ? YY.retiresAt : void 0,
+          KY = {};
+        for (const lY in YY.achievements) {
+          const QY = vY(lY, YY.achievements[lY], fY, null !== oY);
+          0 === QY.length && (KY[lY] = VY(YY.achievements[lY], xY)), CY.push(...QY)
         }
-        if (jp.length > 0) {
-          const op = `Invalid achievement set "${pp.scope}":\n${jp.join("\n")}`;
-          0, console.error(op)
+        if (CY.length > 0) {
+          const QY = `Invalid achievement set "${YY.scope}":\n${CY.join("\n")}`;
+          0, console.error(QY)
         }
         return {
-          scope: pp.scope,
-          games: pp.games,
-          earnIn: null !== (Bp = pp.earnIn) && void 0 !== Bp ? Bp : "publicLobbies",
-          seedVersion: null !== (Ip = pp.seedVersion) && void 0 !== Ip ? Ip : null,
-          killsPerVictim: null !== (lp = pp.killsPerVictim) && void 0 !== lp ? lp : 3,
-          reward: Cp,
-          launchedAt: pp.launchedAt,
-          counters: bp,
-          achievements: Up
+          scope: YY.scope,
+          games: YY.games,
+          earnIn: null !== (yY = YY.earnIn) && void 0 !== yY ? yY : "publicLobbies",
+          seedVersion: null !== (pY = YY.seedVersion) && void 0 !== pY ? pY : null,
+          killsPerVictim: null !== (ZY = YY.killsPerVictim) && void 0 !== ZY ? ZY : 3,
+          reward: FY,
+          launchedAt: YY.launchedAt,
+          counters: fY,
+          achievements: KY
         }
       }({
-        scope: Zp.kb,
-        games: Zp.B,
+        scope: lY.bb,
+        games: lY.z,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -683,62 +683,62 @@ export const modules = {
           }
         }
       }),
-      Ip = [{
-        set: Bp
+      pY = [{
+        set: yY
       }],
-      lp = Ip.map((pp => {
+      ZY = pY.map((YY => {
         let {
-          set: op
-        } = pp;
-        return op.scope
+          set: QY
+        } = YY;
+        return QY.scope
       }));
 
-    function bp(pp, op) {
-      var gp;
-      let Zp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const Tp = null === (gp = Ip.find((op => op.set.scope === pp))) || void 0 === gp ? void 0 : gp.set;
-      return void 0 !== Tp && Object.hasOwn("achievement" === Zp ? Tp.achievements : Tp.counters, op)
+    function fY(YY, QY) {
+      var bY;
+      let lY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const HY = null === (bY = pY.find((QY => QY.set.scope === YY))) || void 0 === bY ? void 0 : bY.set;
+      return void 0 !== HY && Object.hasOwn("achievement" === lY ? HY.achievements : HY.counters, QY)
     }
   },
-  41099: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      f: () => qp,
-      g: () => lp
+  41301: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => HY,
+      e: () => oY,
+      f: () => ZY
     });
-    var Zp = gp(38460);
-    const Tp = !1,
-      zp = 12e3,
-      Op = 101,
-      Dp = Zp.c,
-      ap = (() => {
-        const pp = (zp / 1e3) ** (1 / (Op - 2)),
-          op = 1e3 / Dp,
-          gp = [0, 0];
-        for (let Zp = 2; Zp <= Op; Zp++) gp.push(gp[Zp - 1] + Math.round(op * pp ** (Zp - 2)) * Dp);
-        return gp
+    var lY = bY(38588);
+    const HY = !1,
+      vY = 12e3,
+      qY = 101,
+      BY = lY.b,
+      VY = (() => {
+        const YY = (vY / 1e3) ** (1 / (qY - 2)),
+          QY = 1e3 / BY,
+          bY = [0, 0];
+        for (let lY = 2; lY <= qY; lY++) bY.push(bY[lY - 1] + Math.round(QY * YY ** (lY - 2)) * BY);
+        return bY
       })();
 
-    function Bp(pp) {
-      return pp < Op ? ap[pp + 1] - ap[pp] : zp
+    function yY(YY) {
+      return YY < qY ? VY[YY + 1] - VY[YY] : vY
     }
 
-    function Ip(pp) {
-      return pp <= Op ? ap[Math.max(pp, 1)] : ap[Op] + (pp - Op) * zp
+    function pY(YY) {
+      return YY <= qY ? VY[Math.max(YY, 1)] : VY[qY] + (YY - qY) * vY
     }
 
-    function lp(pp) {
-      let op;
-      if (pp >= ap[Op]) op = Op + Math.floor((pp - ap[Op]) / zp);
+    function ZY(YY) {
+      let QY;
+      if (YY >= VY[qY]) QY = qY + Math.floor((YY - VY[qY]) / vY);
       else
-        for (op = 1; ap[op + 1] <= pp;) op++;
+        for (QY = 1; VY[QY + 1] <= YY;) QY++;
       return {
-        level: op,
-        xpIntoLevel: pp - Ip(op),
-        xpForNextLevel: Bp(op)
+        level: QY,
+        xpIntoLevel: YY - pY(QY),
+        xpForNextLevel: yY(QY)
       }
     }
-    const bp = [
+    const fY = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -748,7 +748,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      jp = {
+      CY = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -759,126 +759,126 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function qp(pp) {
-      return jp[function(pp) {
-        var op;
-        return (null !== (op = bp.findLast((op => {
-          let [, gp] = op;
-          return pp >= gp
-        }))) && void 0 !== op ? op : bp[0])[0]
-      }(pp)]
+    function oY(YY) {
+      return CY[function(YY) {
+        var QY;
+        return (null !== (QY = fY.findLast((QY => {
+          let [, bY] = QY;
+          return YY >= bY
+        }))) && void 0 !== QY ? QY : fY[0])[0]
+      }(YY)]
     }
   },
-  41080: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      h: () => Dp,
-      i: () => bp,
-      j: () => Bp,
-      m: () => jp
+  41285: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => VY,
+      f: () => BY,
+      i: () => fY,
+      j: () => yY,
+      m: () => CY
     });
-    var Zp = gp(133),
-      Tp = gp(4400),
-      zp = gp(4406),
-      Op = gp(4396);
-    const Dp = 3,
-      ap = 64,
-      Bp = 20,
-      Ip = 64,
-      lp = 1;
+    var lY = bY(139),
+      HY = bY(4334),
+      vY = bY(4343),
+      qY = bY(4326);
+    const BY = 3,
+      VY = 64,
+      yY = 20,
+      pY = 64,
+      ZY = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function bp() {
+    function fY() {
       return {
-        unlocks: (0, Zp.i)(),
-        claims: (0, Zp.i)(),
-        counters: (0, Zp.i)(),
+        unlocks: (0, lY.h)(),
+        claims: (0, lY.h)(),
+        counters: (0, lY.h)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, Zp.i)(),
-        companions: (0, Zp.i)(),
+        seeds: (0, lY.h)(),
+        companions: (0, lY.h)(),
         announcedOutOfGame: [],
-        schema: lp,
-        unknownFields: (0, Zp.i)()
+        schema: ZY,
+        unknownFields: (0, lY.h)()
       }
     }
 
-    function jp(pp) {
-      const op = new Set(pp.filter((pp => {
-          var op;
-          return "string" === typeof pp && (null === (op = (0, Tp.o)(pp)) || void 0 === op ? void 0 : op.scope) === zp.kb
+    function CY(YY) {
+      const QY = new Set(YY.filter((YY => {
+          var QY;
+          return "string" === typeof YY && (null === (QY = (0, HY.l)(YY)) || void 0 === QY ? void 0 : QY.scope) === vY.bb
         }))),
-        gp = Op.g.filter((pp => op.has(pp)));
-      return [...new Set([...gp, ...op])].slice(0, Ip)
+        bY = qY.f.filter((YY => QY.has(YY)));
+      return [...new Set([...bY, ...QY])].slice(0, pY)
     }
   },
-  41060: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      f: () => Dp
+  41265: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY,
+      f: () => BY
     });
-    var Zp = gp(4400),
-      Tp = gp(4406),
-      zp = gp(41069);
-    class Op {
-      constructor(pp) {
-        this.sets = pp, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const op = pp.filter((pp => pp.games === Tp.B));
-        if (1 !== op.length) throw new Error(`Expected one global achievement set, got ${op.length}`);
-        this.globalSet = op[0];
-        for (const gp of pp) this.add(gp);
-        for (const gp of this.setsByGame.values()) gp.sort(((pp, op) => pp.games.length - op.games.length))
+    var lY = bY(4334),
+      HY = bY(4343),
+      vY = bY(41272);
+    class qY {
+      constructor(YY) {
+        this.sets = YY, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const QY = YY.filter((YY => YY.games === HY.z));
+        if (1 !== QY.length) throw new Error(`Expected one global achievement set, got ${QY.length}`);
+        this.globalSet = QY[0];
+        for (const bY of YY) this.add(bY);
+        for (const bY of this.setsByGame.values()) bY.sort(((YY, QY) => YY.games.length - QY.games.length))
       }
-      add(pp) {
-        if (this.setByScope.has(pp.scope) || (0, Zp.k)(pp.scope)) throw new Error(`Achievement set scope ${pp.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(pp.scope, pp), pp.games !== Tp.B)
-          for (const gp of pp.games) {
-            var op;
-            const Zp = null !== (op = this.setsByGame.get(gp)) && void 0 !== op ? op : [];
-            Zp.push(pp), this.setsByGame.set(gp, Zp)
+      add(YY) {
+        if (this.setByScope.has(YY.scope) || (0, lY.i)(YY.scope)) throw new Error(`Achievement set scope ${YY.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(YY.scope, YY), YY.games !== HY.z)
+          for (const bY of YY.games) {
+            var QY;
+            const lY = null !== (QY = this.setsByGame.get(bY)) && void 0 !== QY ? QY : [];
+            lY.push(YY), this.setsByGame.set(bY, lY)
           }
       }
-      getAchievementSet(pp) {
-        var op;
-        return null !== (op = this.setByScope.get(pp)) && void 0 !== op ? op : null
+      getAchievementSet(YY) {
+        var QY;
+        return null !== (QY = this.setByScope.get(YY)) && void 0 !== QY ? QY : null
       }
-      getAchievementSetsForGame(pp) {
-        var op;
-        return null !== (op = this.setsByGame.get(pp)) && void 0 !== op ? op : []
+      getAchievementSetsForGame(YY) {
+        var QY;
+        return null !== (QY = this.setsByGame.get(YY)) && void 0 !== QY ? QY : []
       }
-      getModeKey(pp) {
-        var op, gp;
-        return null !== (op = null === (gp = this.getAchievementSetsForGame(pp)[0]) || void 0 === gp ? void 0 : gp.scope) && void 0 !== op ? op : pp
+      getModeKey(YY) {
+        var QY, bY;
+        return null !== (QY = null === (bY = this.getAchievementSetsForGame(YY)[0]) || void 0 === bY ? void 0 : bY.scope) && void 0 !== QY ? QY : YY
       }
-      getDefinition(pp) {
-        const op = (0, Zp.o)(pp),
-          gp = op && this.getAchievementSet(op.scope);
-        return gp && Object.hasOwn(gp.achievements, op.name) ? gp.achievements[op.name] : null
+      getDefinition(YY) {
+        const QY = (0, lY.l)(YY),
+          bY = QY && this.getAchievementSet(QY.scope);
+        return bY && Object.hasOwn(bY.achievements, QY.name) ? bY.achievements[QY.name] : null
       }
-      getReward(pp) {
-        const op = (0, Zp.o)(pp),
-          gp = op && this.getAchievementSet(op.scope);
-        return gp ? (0, Tp.Y)(gp, op.name) : null
+      getReward(YY) {
+        const QY = (0, lY.l)(YY),
+          bY = QY && this.getAchievementSet(QY.scope);
+        return bY ? (0, HY.R)(bY, QY.name) : null
       }
-      isClaimableIn(pp, op) {
-        var gp;
-        if (null === this.getReward(pp)) return !0;
-        const Tp = null === (gp = (0, Zp.o)(pp)) || void 0 === gp ? void 0 : gp.scope;
-        return void 0 !== Tp && op.includes(Tp)
+      isClaimableIn(YY, QY) {
+        var bY;
+        if (null === this.getReward(YY)) return !0;
+        const HY = null === (bY = (0, lY.l)(YY)) || void 0 === bY ? void 0 : bY.scope;
+        return void 0 !== HY && QY.includes(HY)
       }
-      getKnownKeys(pp) {
-        return pp.filter((pp => null !== this.getDefinition(pp)))
+      getKnownKeys(YY) {
+        return YY.filter((YY => null !== this.getDefinition(YY)))
       }
     }
-    const Dp = new Op(zp.d.map((pp => {
+    const BY = new qY(vY.b.map((YY => {
       let {
-        set: op
-      } = pp;
-      return op
-    })).sort(((pp, op) => Number(op.games === Tp.B) - Number(pp.games === Tp.B) || (pp.scope < op.scope ? -1 : pp.scope > op.scope ? 1 : 0))))
+        set: QY
+      } = YY;
+      return QY
+    })).sort(((YY, QY) => Number(QY.games === HY.z) - Number(YY.games === HY.z) || (YY.scope < QY.scope ? -1 : YY.scope > QY.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

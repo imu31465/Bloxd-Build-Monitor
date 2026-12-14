@@ -1,203 +1,203 @@
 export const id = 126;
 export const ids = [126];
 export const modules = {
-  7482: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Xp,
-      d: () => np
+  7523: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => iY,
+      g: () => zY
     });
-    var Zp = gp(7489),
-      Tp = gp(432);
-    const zp = 120,
-      Op = 260,
-      Dp = 1.15,
-      ap = 1.2,
-      Bp = 2,
-      Ip = 1.08,
-      lp = .8,
-      bp = .95,
-      jp = 8,
-      qp = "[\"')\\]\u300d\u300f\uff09]*",
-      Cp = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${qp}$`),
-      ip = new RegExp(`[?\uff1f]${qp}$`),
-      Up = new RegExp(`[!\uff01]${qp}$`),
-      rp = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      dp = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      Vp = new RegExp(`[${dp}]`),
-      vp = new RegExp(`[${dp}]|[^${dp}]+`, "g"),
-      Sp = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var lY = bY(7531),
+      HY = bY(438);
+    const vY = 120,
+      qY = 260,
+      BY = 1.15,
+      VY = 1.2,
+      yY = 2,
+      pY = 1.08,
+      ZY = .8,
+      fY = .95,
+      CY = 8,
+      oY = "[\"')\\]\u300d\u300f\uff09]*",
+      FY = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${oY}$`),
+      xY = new RegExp(`[?\uff1f]${oY}$`),
+      KY = new RegExp(`[!\uff01]${oY}$`),
+      eY = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      DY = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      GY = new RegExp(`[${DY}]`),
+      AY = new RegExp(`[${DY}]|[^${DY}]+`, "g"),
+      LY = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function Rp(pp) {
-      let op = 2166136261;
-      for (let gp = 0; gp < pp.length; gp++) op ^= pp.charCodeAt(gp), op = Math.imul(op, 16777619);
-      return (op >>> 0) / 4294967295 * 2 - 1
+    function mY(YY) {
+      let QY = 2166136261;
+      for (let bY = 0; bY < YY.length; bY++) QY ^= YY.charCodeAt(bY), QY = Math.imul(QY, 16777619);
+      return (QY >>> 0) / 4294967295 * 2 - 1
     }
 
-    function Fp(pp) {
-      var op;
-      if (Vp.test(pp)) return 1;
-      const gp = pp.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        Zp = gp.replace(/[^0-9]/g, "");
-      if (Zp.length > 0 && !/\p{L}/u.test(gp)) return Math.min(Zp.length, 4);
-      const Tp = null !== (op = gp.match(Sp)) && void 0 !== op ? op : [];
-      if (0 === Tp.length) {
-        var zp, Op;
-        const pp = null !== (zp = null === (Op = gp.match(/\p{L}/gu)) || void 0 === Op ? void 0 : Op.length) && void 0 !== zp ? zp : 0;
-        return 0 === pp ? 0 : Math.min(Math.max(1, Math.round(pp / 2.5)), jp)
+    function PY(YY) {
+      var QY;
+      if (GY.test(YY)) return 1;
+      const bY = YY.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        lY = bY.replace(/[^0-9]/g, "");
+      if (lY.length > 0 && !/\p{L}/u.test(bY)) return Math.min(lY.length, 4);
+      const HY = null !== (QY = bY.match(LY)) && void 0 !== QY ? QY : [];
+      if (0 === HY.length) {
+        var vY, qY;
+        const YY = null !== (vY = null === (qY = bY.match(/\p{L}/gu)) || void 0 === qY ? void 0 : qY.length) && void 0 !== vY ? vY : 0;
+        return 0 === YY ? 0 : Math.min(Math.max(1, Math.round(YY / 2.5)), CY)
       }
-      const Dp = gp.replace(/[^\p{L}]/gu, ""),
-        ap = Tp.length > 1 && "e" === Tp.at(-1) && Dp.endsWith("e") && !Dp.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(pp.replace(/[^\p{L}]/gu, ""));
-      return Math.min(Tp.length - (ap ? 1 : 0), jp)
+      const BY = bY.replace(/[^\p{L}]/gu, ""),
+        VY = HY.length > 1 && "e" === HY.at(-1) && BY.endsWith("e") && !BY.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(YY.replace(/[^\p{L}]/gu, ""));
+      return Math.min(HY.length - (VY ? 1 : 0), CY)
     }
 
-    function Ap(pp) {
-      return pp.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function rY(YY) {
+      return YY.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function yp(pp) {
-      const op = pp.replace(/[^\p{L}]/gu, "");
-      return op.length >= 2 && op === op.toUpperCase() && op !== op.toLowerCase()
+    function jY(YY) {
+      const QY = YY.replace(/[^\p{L}]/gu, "");
+      return QY.length >= 2 && QY === QY.toUpperCase() && QY !== QY.toLowerCase()
     }
 
-    function sp(pp, op) {
-      var gp;
-      const jp = op && (0, Zp.m)(op),
-        qp = null !== (gp = null === jp || void 0 === jp ? void 0 : jp.syllableMs) && void 0 !== gp ? gp : Zp.e,
-        dp = function(pp) {
-          const op = [];
-          for (const Zp of (0, Tp.gc)(pp))
-            if ("string" === typeof Zp)
-              for (const pp of Zp.split(/(\s+)/)) {
-                if ("" === pp) continue;
-                if (/^\s+$/.test(pp)) {
-                  op.push({
+    function cY(YY, QY) {
+      var bY;
+      const CY = QY && (0, lY.h)(QY),
+        oY = null !== (bY = null === CY || void 0 === CY ? void 0 : CY.syllableMs) && void 0 !== bY ? bY : lY.b,
+        DY = function(YY) {
+          const QY = [];
+          for (const lY of (0, HY.pc)(YY))
+            if ("string" === typeof lY)
+              for (const YY of lY.split(/(\s+)/)) {
+                if ("" === YY) continue;
+                if (/^\s+$/.test(YY)) {
+                  QY.push({
                     kind: "space",
-                    text: pp
+                    text: YY
                   });
                   continue
                 }
-                if (!Vp.test(pp)) {
-                  op.push({
+                if (!GY.test(YY)) {
+                  QY.push({
                     kind: "word",
-                    text: pp,
+                    text: YY,
                     delayMs: 0
                   });
                   continue
                 }
-                let Zp = !0;
-                for (const Tp of null !== (gp = pp.match(vp)) && void 0 !== gp ? gp : []) {
-                  var gp;
-                  const pp = op.at(-1);
-                  Zp || "word" !== (null === pp || void 0 === pp ? void 0 : pp.kind) || Vp.test(Tp) || /[\p{L}\p{N}]/u.test(Tp) ? (Zp || op.push({
+                let lY = !0;
+                for (const HY of null !== (bY = YY.match(AY)) && void 0 !== bY ? bY : []) {
+                  var bY;
+                  const YY = QY.at(-1);
+                  lY || "word" !== (null === YY || void 0 === YY ? void 0 : YY.kind) || GY.test(HY) || /[\p{L}\p{N}]/u.test(HY) ? (lY || QY.push({
                     kind: "space",
                     text: "\u200b"
-                  }), op.push({
+                  }), QY.push({
                     kind: "word",
-                    text: Tp,
+                    text: HY,
                     delayMs: 0
-                  }), Zp = !1) : pp.text += Tp
+                  }), lY = !1) : YY.text += HY
                 }
-              } else op.push({
+              } else QY.push({
                 kind: "icon",
-                text: Zp.icon,
+                text: lY.icon,
                 delayMs: 0
               });
-          return op
-        }(pp),
-        Sp = [];
-      let sp = [];
-      for (const Zp of dp) "space" !== Zp.kind && (sp.push(Zp), Cp.test(Zp.text) && (Sp.push(sp), sp = []));
-      Sp.push(sp);
-      const Jp = [];
-      let Lp = 0;
-      for (const Zp of Sp) {
-        var kp, Mp;
-        const pp = null !== (kp = null === (Mp = Zp.at(-1)) || void 0 === Mp ? void 0 : Mp.text) && void 0 !== kp ? kp : "",
-          op = ip.test(pp),
-          gp = Up.test(pp),
-          Tp = Zp.map((pp => "word" === pp.kind ? Fp(pp.text) : 1)),
-          dp = Tp.findLastIndex((pp => pp > 0));
-        for (const [ip, Up] of Zp.entries()) {
-          const pp = "word" === Up.kind,
-            Zp = Tp[ip];
-          Up.delayMs = Lp;
-          for (let Tp = 0; jp && Tp < Zp; Tp++) {
+          return QY
+        }(YY),
+        LY = [];
+      let cY = [];
+      for (const lY of DY) "space" !== lY.kind && (cY.push(lY), FY.test(lY.text) && (LY.push(cY), cY = []));
+      LY.push(cY);
+      const hY = [];
+      let wY = 0;
+      for (const lY of LY) {
+        var dY, gY;
+        const YY = null !== (dY = null === (gY = lY.at(-1)) || void 0 === gY ? void 0 : gY.text) && void 0 !== dY ? dY : "",
+          QY = xY.test(YY),
+          bY = KY.test(YY),
+          HY = lY.map((YY => "word" === YY.kind ? PY(YY.text) : 1)),
+          DY = HY.findLastIndex((YY => YY > 0));
+        for (const [xY, KY] of lY.entries()) {
+          const YY = "word" === KY.kind,
+            lY = HY[xY];
+          KY.delayMs = wY;
+          for (let HY = 0; CY && HY < lY; HY++) {
             const {
-              intonation: zp
-            } = jp;
-            let Op = dp > 0 ? -zp.declineSemitones * (ip / dp) : 0;
-            Op += Rp(`${Ap(Up.text)}|${Tp}`) * zp.variationSemitones;
-            const Cp = Math.min(1, zp.variationSemitones);
-            let rp = jp.glideSemitones,
-              Vp = 1;
-            gp && (Op += zp.exclaimLiftSemitones, Vp *= Dp), op && ip === dp && (Op += zp.questionRiseSemitones * (Zp > 1 ? .5 + .5 * Tp / (Zp - 1) : 1), Tp === Zp - 1 && (rp = Math.abs(rp) + zp.questionRiseSemitones / 2)), pp && yp(Up.text) && (Op += Bp * Cp, Vp *= ap), Zp > 1 && 0 === Tp && (Op += lp * Cp, Vp *= Ip), Jp.push({
-              atMs: Lp + Tp * qp,
-              semitones: Op,
-              glideSemitones: rp,
-              durationMs: Tp < Zp - 1 ? Math.min(jp.durationMs, qp * bp) : jp.durationMs,
-              level: Vp
+              intonation: vY
+            } = CY;
+            let qY = DY > 0 ? -vY.declineSemitones * (xY / DY) : 0;
+            qY += mY(`${rY(KY.text)}|${HY}`) * vY.variationSemitones;
+            const FY = Math.min(1, vY.variationSemitones);
+            let eY = CY.glideSemitones,
+              GY = 1;
+            bY && (qY += vY.exclaimLiftSemitones, GY *= BY), QY && xY === DY && (qY += vY.questionRiseSemitones * (lY > 1 ? .5 + .5 * HY / (lY - 1) : 1), HY === lY - 1 && (eY = Math.abs(eY) + vY.questionRiseSemitones / 2)), YY && jY(KY.text) && (qY += yY * FY, GY *= VY), lY > 1 && 0 === HY && (qY += ZY * FY, GY *= pY), hY.push({
+              atMs: wY + HY * oY,
+              semitones: qY,
+              glideSemitones: eY,
+              durationMs: HY < lY - 1 ? Math.min(CY.durationMs, oY * fY) : CY.durationMs,
+              level: GY
             })
           }
-          Lp += Zp * qp + (Cp.test(Up.text) ? Op : rp.test(Up.text) ? zp : 0)
+          wY += lY * oY + (FY.test(KY.text) ? qY : eY.test(KY.text) ? vY : 0)
         }
       }
       return {
-        pieces: dp.map((pp => "space" === pp.kind ? pp : "icon" === pp.kind ? {
+        pieces: DY.map((YY => "space" === YY.kind ? YY : "icon" === YY.kind ? {
           kind: "icon",
-          icon: pp.text,
-          delayMs: pp.delayMs
+          icon: YY.text,
+          delayMs: YY.delayMs
         } : {
           kind: "word",
-          text: pp.text,
-          delayMs: pp.delayMs
+          text: YY.text,
+          delayMs: YY.delayMs
         })),
-        blips: Jp
+        blips: hY
       }
     }
-    var Jp = gp(1521),
-      Lp = gp(1574),
-      kp = gp(2616);
+    var hY = bY(1517),
+      wY = bY(1561),
+      dY = bY(2553);
 
-    function Mp(pp) {
-      if ("string" === typeof pp) return pp;
-      const op = Lp.f.get().getCurrentLanguageCode();
-      return (0, Jp.u)(op, pp.translationKey, (0, Jp.r)(pp.params, kp.b.shown))
+    function gY(YY) {
+      if ("string" === typeof YY) return YY;
+      const QY = wY.g.get().getCurrentLanguageCode();
+      return (0, hY.r)(QY, YY.translationKey, (0, hY.q)(YY.params, dY.d.shown))
     }
 
-    function np(pp) {
-      const op = void 0 === pp.voice ? null : (0, Zp.q)(pp.voice),
-        gp = op && (0, Zp.m)(op);
+    function zY(YY) {
+      const QY = void 0 === YY.voice ? null : (0, lY.k)(YY.voice),
+        bY = QY && (0, lY.h)(QY);
       return {
-        plan: sp(Mp(pp.line), gp),
-        synth: gp
+        plan: cY(gY(YY.line), bY),
+        synth: bY
       }
     }
 
-    function Xp(pp) {
-      const op = [];
-      let gp = [];
-      for (const [Tp, zp] of pp.entries()) {
-        var Zp;
-        "space" === zp.kind && (" " !== zp.text || "icon" !== (null === (Zp = pp[Tp + 1]) || void 0 === Zp ? void 0 : Zp.kind)) ? (gp.length > 0 && op.push(gp), op.push([zp]), gp = []) : gp.push(zp)
+    function iY(YY) {
+      const QY = [];
+      let bY = [];
+      for (const [HY, vY] of YY.entries()) {
+        var lY;
+        "space" === vY.kind && (" " !== vY.text || "icon" !== (null === (lY = YY[HY + 1]) || void 0 === lY ? void 0 : lY.kind)) ? (bY.length > 0 && QY.push(bY), QY.push([vY]), bY = []) : bY.push(vY)
       }
-      return gp.length > 0 && op.push(gp), op
+      return bY.length > 0 && QY.push(bY), QY
     }
   },
-  65286: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Do
+  65583: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qQ
     });
-    var Zp = gp(976),
-      Tp = gp(106),
-      zp = gp(3944),
-      Op = gp(44221),
-      Dp = gp(65280),
-      ap = gp(12357),
-      Bp = gp(44246);
-    const Ip = 16,
-      lp = Math.sqrt(16 / 24),
-      bp = .05,
-      jp = {
+    var lY = bY(962),
+      HY = bY(105),
+      vY = bY(3848),
+      qY = bY(44493),
+      BY = bY(65576),
+      VY = bY(12541),
+      yY = bY(44512);
+    const pY = 16,
+      ZY = Math.sqrt(16 / 24),
+      fY = .05,
+      CY = {
         colours: [
           [255, 130, 35],
           [255, 95, 20]
@@ -209,27 +209,27 @@ export const modules = {
         lift: 0,
         spread: 0,
         count: 1,
-        blendMode: zp.e.Add,
+        blendMode: vY.g.Add,
         soft: !1,
         hold: .95
       },
-      qp = {
-        ...jp,
-        life: [lp, lp],
+      oY = {
+        ...CY,
+        life: [ZY, ZY],
         lift: -24,
         hold: .7
       };
 
-    function Cp(pp) {
-      return Math.sqrt(2 * (pp / 4 - bp) / 24)
+    function FY(YY) {
+      return Math.sqrt(2 * (YY / 4 - fY) / 24)
     }
 
-    function ip(pp) {
-      const op = ap.k[pp];
-      return 0 !== pp && !op.model && !op.El && !op.transTex
+    function xY(YY) {
+      const QY = VY.f[YY];
+      return 0 !== YY && !QY.model && !QY.aZ && !QY.transTex
     }
-    const Up = {
-        ...jp,
+    const KY = {
+        ...CY,
         colours: [
           [255, 110, 30],
           [200, 60, 15]
@@ -238,35 +238,35 @@ export const modules = {
         life: [.8, 1.4],
         hold: .4
       },
-      rp = [0, 0, 0];
-    var dp = function(pp) {
-      return pp[pp.Free = 0] = "Free", pp[pp.Hanging = 1] = "Hanging", pp[pp.Falling = 2] = "Falling", pp
-    }(dp || {});
+      eY = [0, 0, 0];
+    var DY = function(YY) {
+      return YY[YY.Free = 0] = "Free", YY[YY.Hanging = 1] = "Hanging", YY[YY.Falling = 2] = "Falling", YY
+    }(DY || {});
 
-    function Vp() {
+    function GY() {
       return {
-        xs: new Int32Array(Ip),
-        ys: new Int32Array(Ip),
-        zs: new Int32Array(Ip),
-        ceilings: new Uint16Array(Ip)
+        xs: new Int32Array(pY),
+        ys: new Int32Array(pY),
+        zs: new Int32Array(pY),
+        ceilings: new Uint16Array(pY)
       }
     }
-    class vp {
-      constructor(pp, op) {
-        this.lava = pp, this.fluidColumn = op, this.hang = new Dp.h(jp, 4, rp), this.land = new Dp.h(Up, 4, rp), this.falls = Array.from({
+    class AY {
+      constructor(YY, QY) {
+        this.lava = YY, this.fluidColumn = QY, this.hang = new BY.f(CY, 4, eY), this.land = new BY.f(KY, 4, eY), this.falls = Array.from({
           length: 33
-        }, ((pp, op) => new Dp.h(function(pp) {
-          if (0 === pp) return qp;
-          const op = Cp(pp) + .05;
+        }, ((YY, QY) => new BY.f(function(YY) {
+          if (0 === YY) return oY;
+          const QY = FY(YY) + .05;
           return {
-            ...qp,
-            life: [op, op],
+            ...oY,
+            life: [QY, QY],
             hold: .9
           }
-        }(op), 4, rp))), this.live = Vp(), this.count = 0, this.next = Vp(), this.seen = 0, this.budget = 0, this.drips = Array.from({
+        }(QY), 4, eY))), this.live = GY(), this.count = 0, this.next = GY(), this.seen = 0, this.budget = 0, this.drips = Array.from({
           length: 4
         }, (() => ({
-          phase: dp.Free,
+          phase: DY.Free,
           timer: 0,
           at: [0, 0, 0],
           drop: 0,
@@ -279,82 +279,82 @@ export const modules = {
       beginSweep() {
         this.seen = 0
       }
-      consider(pp, op, gp, Zp) {
-        let Tp = gp;
-        for (; Tp > gp - 2 + 1 && this.lava[pp.getBlockId(op, Tp - 1, Zp)];) Tp--;
-        const zp = Tp - 1,
-          Op = pp.getBlockId(op, zp, Zp);
-        if (!(0, Bp.f)(Op) || !this.dripsUnder(pp, op, zp, Zp)) return;
+      consider(YY, QY, bY, lY) {
+        let HY = bY;
+        for (; HY > bY - 2 + 1 && this.lava[YY.getBlockId(QY, HY - 1, lY)];) HY--;
+        const vY = HY - 1,
+          qY = YY.getBlockId(QY, vY, lY);
+        if (!(0, yY.g)(qY) || !this.dripsUnder(YY, QY, vY, lY)) return;
         this.seen++;
-        const Dp = this.seen <= Ip ? this.seen - 1 : Math.floor(Math.random() * this.seen);
-        if (Dp < Ip) {
-          const pp = this.next;
-          pp.xs[Dp] = op, pp.ys[Dp] = zp, pp.zs[Dp] = Zp, pp.ceilings[Dp] = Op
+        const BY = this.seen <= pY ? this.seen - 1 : Math.floor(Math.random() * this.seen);
+        if (BY < pY) {
+          const YY = this.next;
+          YY.xs[BY] = QY, YY.ys[BY] = vY, YY.zs[BY] = lY, YY.ceilings[BY] = qY
         }
       }
       endSweep() {
-        this.count = Math.min(this.seen, Ip);
-        const pp = this.next;
-        this.next = this.live, this.live = pp
+        this.count = Math.min(this.seen, pY);
+        const YY = this.next;
+        this.next = this.live, this.live = YY
       }
-      update(pp, op, gp) {
-        this.active > 0 && this.step(pp, op, gp), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * op, 1), this.budget >= 1 && this.active < 4 && this.start(pp, gp) && this.budget--) : this.budget = 0
+      update(YY, QY, bY) {
+        this.active > 0 && this.step(YY, QY, bY), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * QY, 1), this.budget >= 1 && this.active < 4 && this.start(YY, bY) && this.budget--) : this.budget = 0
       }
       reset() {
         this.count = 0, this.budget = 0;
-        for (const pp of this.drips) pp.phase = dp.Free;
+        for (const YY of this.drips) YY.phase = DY.Free;
         this.active = 0, this.hang.dispose(), this.land.dispose();
-        for (const pp of this.falls) pp.dispose()
+        for (const YY of this.falls) YY.dispose()
       }
-      dripsUnder(pp, op, gp, Zp) {
-        return 0 === pp.getBlockId(op, gp - 1, Zp) && pp.isBlockInLoadedChunk(op, gp - 1, Zp)
+      dripsUnder(YY, QY, bY, lY) {
+        return 0 === YY.getBlockId(QY, bY - 1, lY) && YY.isBlockInLoadedChunk(QY, bY - 1, lY)
       }
-      start(pp, op) {
-        const gp = Math.floor(Math.random() * this.count),
-          Zp = this.live,
-          Tp = Zp.xs[gp],
-          zp = Zp.ys[gp],
-          Dp = Zp.zs[gp];
-        if (pp.getBlockId(Tp, zp, Dp) !== Zp.ceilings[gp] || !this.lava[pp.getBlockId(Tp, zp + 1, Dp)] || !this.dripsUnder(pp, Tp, zp, Dp)) return !1;
-        const Ip = this.drips.find((pp => pp.phase === dp.Free)),
-          lp = Ip.at;
-        if (lp[0] = Tp + .5 + .35 * (2 * Math.random() - 1), lp[1] = zp - bp, lp[2] = Dp + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(pp, lp, op)) return !1;
-        Ip.phase = dp.Hanging, Ip.timer = 2, Ip.drop = 0, Ip.speck = !1;
-        let jp = 0;
-        for (let bp = zp - 2; bp > zp - 1 - 8; bp--) {
-          const op = pp.getBlockId(Tp, bp, Dp);
-          if (0 !== op) {
-            if (ap.k[op].El) {
-              const gp = !ip(jp) && op < this.fluidColumn.length && pp.drawsLoweredFluidTops() ? this.fluidColumn[op] & Op.b : 0;
-              Ip.drop = Math.ceil((16 * (zp - bp - 1) + gp) / 4);
+      start(YY, QY) {
+        const bY = Math.floor(Math.random() * this.count),
+          lY = this.live,
+          HY = lY.xs[bY],
+          vY = lY.ys[bY],
+          BY = lY.zs[bY];
+        if (YY.getBlockId(HY, vY, BY) !== lY.ceilings[bY] || !this.lava[YY.getBlockId(HY, vY + 1, BY)] || !this.dripsUnder(YY, HY, vY, BY)) return !1;
+        const pY = this.drips.find((YY => YY.phase === DY.Free)),
+          ZY = pY.at;
+        if (ZY[0] = HY + .5 + .35 * (2 * Math.random() - 1), ZY[1] = vY - fY, ZY[2] = BY + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(YY, ZY, QY)) return !1;
+        pY.phase = DY.Hanging, pY.timer = 2, pY.drop = 0, pY.speck = !1;
+        let CY = 0;
+        for (let fY = vY - 2; fY > vY - 1 - 8; fY--) {
+          const QY = YY.getBlockId(HY, fY, BY);
+          if (0 !== QY) {
+            if (VY.f[QY].aZ) {
+              const bY = !xY(CY) && QY < this.fluidColumn.length && YY.drawsLoweredFluidTops() ? this.fluidColumn[QY] & qY.d : 0;
+              pY.drop = Math.ceil((16 * (vY - fY - 1) + bY) / 4);
               break
             }
-            if (pp.isSolidToPlayerBlockId(op)) {
-              Ip.speck = (0, Bp.f)(op), Ip.drop = 4 * (zp - bp - (Ip.speck ? 1 : 0));
+            if (YY.isSolidToPlayerBlockId(QY)) {
+              pY.speck = (0, yY.g)(QY), pY.drop = 4 * (vY - fY - (pY.speck ? 1 : 0));
               break
             }
-            jp = op
-          } else jp = op
+            CY = QY
+          } else CY = QY
         }
         return this.active++, !0
       }
-      step(pp, op, gp) {
-        for (const Zp of this.drips) {
-          if (Zp.phase === dp.Free) continue;
-          if (Zp.timer -= op, Zp.timer > 0) continue;
-          if (Zp.phase === dp.Hanging) {
-            this.falls[Zp.drop].emit(pp, Zp.at, gp) && (Zp.phase = dp.Falling, Zp.timer = Zp.drop ? Cp(Zp.drop) + .05 : lp);
+      step(YY, QY, bY) {
+        for (const lY of this.drips) {
+          if (lY.phase === DY.Free) continue;
+          if (lY.timer -= QY, lY.timer > 0) continue;
+          if (lY.phase === DY.Hanging) {
+            this.falls[lY.drop].emit(YY, lY.at, bY) && (lY.phase = DY.Falling, lY.timer = lY.drop ? FY(lY.drop) + .05 : ZY);
             continue
           }
-          const Tp = this.at;
-          Tp[0] = Zp.at[0], Tp[1] = Zp.at[1] + bp - Zp.drop / 4 + .03, Tp[2] = Zp.at[2], Zp.speck && !this.land.emit(pp, Tp, gp) || (Zp.phase = dp.Free, this.active--)
+          const HY = this.at;
+          HY[0] = lY.at[0], HY[1] = lY.at[1] + fY - lY.drop / 4 + .03, HY[2] = lY.at[2], lY.speck && !this.land.emit(YY, HY, bY) || (lY.phase = DY.Free, this.active--)
         }
       }
     }
-    var Sp = gp(45351);
-    class Rp {
-      constructor(pp, op) {
-        this.localPlayerId = pp, this.lava = op, this.hold = new Sp.b
+    var LY = bY(45546);
+    class mY {
+      constructor(YY, QY) {
+        this.localPlayerId = YY, this.lava = QY, this.hold = new LY.e
       }
       get isInside() {
         return this.hold.isIn
@@ -362,142 +362,142 @@ export const modules = {
       get busy() {
         return this.hold.busy
       }
-      update(pp, op) {
-        const gp = this.inLava(pp),
-          Zp = !gp && this.hold.isIn && pp.isAlive(this.localPlayerId) && this.bodyInLava(pp);
-        return !!this.hold.update(gp, Zp, op) && (pp.setLavaMuffle(this.hold.isIn), !0)
+      update(YY, QY) {
+        const bY = this.inLava(YY),
+          lY = !bY && this.hold.isIn && YY.isAlive(this.localPlayerId) && this.bodyInLava(YY);
+        return !!this.hold.update(bY, lY, QY) && (YY.setLavaMuffle(this.hold.isIn), !0)
       }
-      reset(pp) {
-        this.hold.isIn && pp.setLavaMuffle(!1), this.hold.reset()
+      reset(YY) {
+        this.hold.isIn && YY.setLavaMuffle(!1), this.hold.reset()
       }
-      inLava(pp) {
-        const op = pp.getCameraPosition(),
-          gp = Math.floor(op[0]),
-          Zp = Math.floor(op[1]),
-          Tp = Math.floor(op[2]);
-        return !!(Number.isFinite(gp) && Number.isFinite(Zp) && Number.isFinite(Tp)) && (0 !== this.lava[pp.getBlockId(gp, Zp, Tp)] && pp.isAlive(this.localPlayerId))
+      inLava(YY) {
+        const QY = YY.getCameraPosition(),
+          bY = Math.floor(QY[0]),
+          lY = Math.floor(QY[1]),
+          HY = Math.floor(QY[2]);
+        return !!(Number.isFinite(bY) && Number.isFinite(lY) && Number.isFinite(HY)) && (0 !== this.lava[YY.getBlockId(bY, lY, HY)] && YY.isAlive(this.localPlayerId))
       }
-      bodyInLava(pp) {
-        const op = pp.getPositionView(this.localPlayerId);
-        if (!op) return !1;
-        const gp = Math.floor(op[0]),
-          Zp = Math.floor(op[1]),
-          Tp = Math.floor(op[2]);
-        return 0 !== this.lava[pp.getBlockId(gp, Zp, Tp)] || 0 !== this.lava[pp.getBlockId(gp, Zp + 1, Tp)]
+      bodyInLava(YY) {
+        const QY = YY.getPositionView(this.localPlayerId);
+        if (!QY) return !1;
+        const bY = Math.floor(QY[0]),
+          lY = Math.floor(QY[1]),
+          HY = Math.floor(QY[2]);
+        return 0 !== this.lava[YY.getBlockId(bY, lY, HY)] || 0 !== this.lava[YY.getBlockId(bY, lY + 1, HY)]
       }
     }
-    var Fp = gp(937),
-      Ap = gp(12324),
-      yp = gp(20);
-    const sp = [.5, .75],
-      Jp = [.9, 1.1],
-      Lp = Fp.e.Hb * Fp.e.playerEyeToHeightRatio;
-    class kp {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : np;
-        this.localPlayerId = pp, this.ambientLoops = op, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
+    var PY = bY(912),
+      rY = bY(12515),
+      jY = bY(18);
+    const cY = [.5, .75],
+      hY = [.9, 1.1],
+      wY = PY.f.Mf * PY.f.playerEyeToHeightRatio;
+    class dY {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zY;
+        this.localPlayerId = YY, this.ambientLoops = QY, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
           [0, 0, 0],
           [0, 0, 0]
         ], this.ear = [0, 0, 0], this.upStretch = 1, this.downStretch = 1, this.nearest = [0, 0, 0], this.nearestSq = 1 / 0, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.popAt = [0, 0, 0], this.popSettings = {
-          wp: this.popAt,
+          WY: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0, this.relevel = () => {
-          var pp, op;
-          null === (pp = this.loops[0]) || void 0 === pp || pp.setRelativeVolume(this.levels[0]), null === (op = this.loops[1]) || void 0 === op || op.setRelativeVolume(this.levels[1])
+          var YY, QY;
+          null === (YY = this.loops[0]) || void 0 === YY || YY.setRelativeVolume(this.levels[0]), null === (QY = this.loops[1]) || void 0 === QY || QY.setRelativeVolume(this.levels[1])
         }
       }
-      beginSweep(pp, op, gp) {
-        Wp(this.ear, pp[0], pp[1] + Lp, pp[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - op, .001)), this.upStretch = Math.max(1, 9 / Math.max(gp + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
+      beginSweep(YY, QY, bY) {
+        OY(this.ear, YY[0], YY[1] + wY, YY[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - QY, .001)), this.upStretch = Math.max(1, 9 / Math.max(bY + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
       }
-      offer(pp, op, gp, Zp) {
+      offer(YY, QY, bY, lY) {
         if (!this.loopsOn) return;
-        const Tp = this.earSq(pp + .5, op + 1, gp + .5);
-        Tp < this.nearestSq && (this.nearestSq = Tp, Wp(this.nearest, pp + .5, op + 1, gp + .5), Wp(this.nearestCell, pp, op, gp), this.nearestId = Zp)
+        const HY = this.earSq(YY + .5, QY + 1, bY + .5);
+        HY < this.nearestSq && (this.nearestSq = HY, OY(this.nearest, YY + .5, QY + 1, bY + .5), OY(this.nearestCell, YY, QY, bY), this.nearestId = lY)
       }
-      endSweep(pp, op, gp, Zp) {
-        const Tp = this.nearestSq < 81;
-        this.loopsOn && (Tp || Zp) ? (Tp || (Wp(this.nearest, this.ear[0], this.ear[1] - Lp, this.ear[2]), this.nearestId = -1), this.loops[1] && Xp(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < Xp(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), mp(this.secondCell, this.firstCell), this.secondId = this.firstId, mp(this.second, this.placed[1])), this.place(pp, 0, this.nearest, Zp ? .6 : 0), mp(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(pp, op, gp) ? this.place(pp, 1, this.second) : this.stopLoop(1)) : this.stop()
+      endSweep(YY, QY, bY, lY) {
+        const HY = this.nearestSq < 81;
+        this.loopsOn && (HY || lY) ? (HY || (OY(this.nearest, this.ear[0], this.ear[1] - wY, this.ear[2]), this.nearestId = -1), this.loops[1] && iY(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < iY(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), uY(this.secondCell, this.firstCell), this.secondId = this.firstId, uY(this.second, this.placed[1])), this.place(YY, 0, this.nearest, lY ? .6 : 0), uY(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(YY, QY, bY) ? this.place(YY, 1, this.second) : this.stopLoop(1)) : this.stop()
       }
-      pop(pp, op) {
-        var gp;
-        if (Xp(op[0], op[1], op[2], this.ear) > 36) return;
-        const Zp = (0, Ap.g)("lavaPop");
-        Zp && (mp(this.popAt, op), null === (gp = pp.playSound(this.localPlayerId, Zp, cp(sp), cp(Jp), this.popSettings)) || void 0 === gp || gp.setPannerAttr(Mp))
+      pop(YY, QY) {
+        var bY;
+        if (iY(QY[0], QY[1], QY[2], this.ear) > 36) return;
+        const lY = (0, rY.f)("lavaPop");
+        lY && (uY(this.popAt, QY), null === (bY = YY.playSound(this.localPlayerId, lY, WY(cY), WY(hY), this.popSettings)) || void 0 === bY || bY.setPannerAttr(gY))
       }
-      loopAt(pp) {
-        return this.loops[pp] ? this.placed[pp] : null
+      loopAt(YY) {
+        return this.loops[YY] ? this.placed[YY] : null
       }
       stop() {
-        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (yp.e.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (yp.e.unsubscribe(this.adWatch), this.adWatch = null)
+        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (jY.n.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (jY.n.unsubscribe(this.adWatch), this.adWatch = null)
       }
-      pickSecond(pp, op, gp) {
+      pickSecond(YY, QY, bY) {
         let {
-          xs: Zp,
-          ys: Tp,
-          zs: zp,
-          blockIds: Op
-        } = op, Dp = -1, ap = 81;
-        for (let Cp = 0; Cp < gp; Cp++) {
-          const pp = Zp[Cp] + .5,
-            op = Tp[Cp] + 1,
-            gp = zp[Cp] + .5;
-          if (Xp(pp, op, gp, this.nearest) < 25) continue;
-          const Op = this.earSq(pp, op, gp);
-          Op < ap && (ap = Op, Dp = Cp)
+          xs: lY,
+          ys: HY,
+          zs: vY,
+          blockIds: qY
+        } = QY, BY = -1, VY = 81;
+        for (let FY = 0; FY < bY; FY++) {
+          const YY = lY[FY] + .5,
+            QY = HY[FY] + 1,
+            bY = vY[FY] + .5;
+          if (iY(YY, QY, bY, this.nearest) < 25) continue;
+          const qY = this.earSq(YY, QY, bY);
+          qY < VY && (VY = qY, BY = FY)
         }
-        const [Bp, Ip, lp] = this.secondCell, [bp, jp, qp] = this.second;
-        return !!(this.loops[1] && pp.getBlockId(Bp, Ip, lp) === this.secondId && 0 === pp.getBlockId(Bp, Ip + 1, lp) && Xp(bp, jp, qp, this.nearest) >= 25 && Math.sqrt(this.earSq(bp, jp, qp)) < Math.min(9, Math.sqrt(ap) + 2)) || !(Dp < 0) && (Wp(this.secondCell, Zp[Dp], Tp[Dp], zp[Dp]), this.secondId = Op[Dp], Wp(this.second, Zp[Dp] + .5, Tp[Dp] + 1, zp[Dp] + .5), !0)
+        const [yY, pY, ZY] = this.secondCell, [fY, CY, oY] = this.second;
+        return !!(this.loops[1] && YY.getBlockId(yY, pY, ZY) === this.secondId && 0 === YY.getBlockId(yY, pY + 1, ZY) && iY(fY, CY, oY, this.nearest) >= 25 && Math.sqrt(this.earSq(fY, CY, oY)) < Math.min(9, Math.sqrt(VY) + 2)) || !(BY < 0) && (OY(this.secondCell, lY[BY], HY[BY], vY[BY]), this.secondId = qY[BY], OY(this.second, lY[BY] + .5, HY[BY] + 1, vY[BY] + .5), !0)
       }
-      place(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const Tp = Math.sqrt(this.earSq(gp[0], gp[1], gp[2])),
-          zp = Math.max(0, Math.min(1, (9 - Tp) / 5)),
-          Op = Math.sqrt(Xp(gp[0], gp[1] + Lp, gp[2], this.ear)),
-          Dp = Math.max(Zp, .6 * zp * Math.min(1, 4 / Op));
-        mp(this.placed[op], gp);
-        const ap = this.loops[op];
-        ap ? Math.abs(Dp - this.levels[op]) > .002 && (this.levels[op] = Dp, ap.setRelativeVolume(Dp)) : (this.levels[op] = Dp, this.loops[op] = pp.playSound(this.localPlayerId, "lavaNear", Dp, 1, void 0, !0), this.volumeWatch ??= yp.e.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= yp.e.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
+      place(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const HY = Math.sqrt(this.earSq(bY[0], bY[1], bY[2])),
+          vY = Math.max(0, Math.min(1, (9 - HY) / 5)),
+          qY = Math.sqrt(iY(bY[0], bY[1] + wY, bY[2], this.ear)),
+          BY = Math.max(lY, .6 * vY * Math.min(1, 4 / qY));
+        uY(this.placed[QY], bY);
+        const VY = this.loops[QY];
+        VY ? Math.abs(BY - this.levels[QY]) > .002 && (this.levels[QY] = BY, VY.setRelativeVolume(BY)) : (this.levels[QY] = BY, this.loops[QY] = YY.playSound(this.localPlayerId, "lavaNear", BY, 1, void 0, !0), this.volumeWatch ??= jY.n.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= jY.n.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
       }
-      earSq(pp, op, gp) {
-        const Zp = op - this.ear[1];
-        return (pp - this.ear[0]) ** 2 + (Zp * (Zp > 0 ? this.upStretch : this.downStretch)) ** 2 + (gp - this.ear[2]) ** 2
+      earSq(YY, QY, bY) {
+        const lY = QY - this.ear[1];
+        return (YY - this.ear[0]) ** 2 + (lY * (lY > 0 ? this.upStretch : this.downStretch)) ** 2 + (bY - this.ear[2]) ** 2
       }
-      stopLoop(pp) {
-        var op;
-        null === (op = this.loops[pp]) || void 0 === op || op.stop(), this.loops[pp] = null
+      stopLoop(YY) {
+        var QY;
+        null === (QY = this.loops[YY]) || void 0 === QY || QY.stop(), this.loops[YY] = null
       }
     }
-    const Mp = {
+    const gY = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function np() {
+    function zY() {
       return !0
     }
 
-    function Xp(pp, op, gp, Zp) {
-      return (pp - Zp[0]) ** 2 + (op - Zp[1]) ** 2 + (gp - Zp[2]) ** 2
+    function iY(YY, QY, bY, lY) {
+      return (YY - lY[0]) ** 2 + (QY - lY[1]) ** 2 + (bY - lY[2]) ** 2
     }
 
-    function mp(pp, op) {
-      pp[0] = op[0], pp[1] = op[1], pp[2] = op[2]
+    function uY(YY, QY) {
+      YY[0] = QY[0], YY[1] = QY[1], YY[2] = QY[2]
     }
 
-    function Wp(pp, op, gp, Zp) {
-      pp[0] = op, pp[1] = gp, pp[2] = Zp
+    function OY(YY, QY, bY, lY) {
+      YY[0] = QY, YY[1] = bY, YY[2] = lY
     }
 
-    function cp(pp) {
-      let [op, gp] = pp;
-      return op + Math.random() * (gp - op)
+    function WY(YY) {
+      let [QY, bY] = YY;
+      return QY + Math.random() * (bY - QY)
     }
-    const Gp = 17,
-      wp = Math.ceil(4.25),
-      Pp = 64,
-      Hp = 6 - .3 * Math.SQRT2,
-      Yp = {
+    const tY = 17,
+      EY = Math.ceil(4.25),
+      UY = 64,
+      NY = 6 - .3 * Math.SQRT2,
+      IY = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -509,10 +509,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: zp.e.Add,
+        blendMode: vY.g.Add,
         soft: !1
       },
-      xp = {
+      sY = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -524,10 +524,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: zp.e.Add,
+        blendMode: vY.g.Add,
         soft: !1
       },
-      Qp = {
+      nY = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -539,50 +539,50 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: zp.e.Standard,
+        blendMode: vY.g.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      Ep = {
-        ...Qp,
+      MY = {
+        ...nY,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      hp = [.45, 0, .45],
-      tp = [.04, 0, .04],
-      ep = [.08, 0, .08],
-      fp = [.35, 0, .35];
+      aY = [.45, 0, .45],
+      XY = [.04, 0, .04],
+      TY = [.08, 0, .08],
+      RY = [.35, 0, .35];
 
-    function Kp(pp, op) {
-      return Math.ceil((op * pp.life[1] + 1) * pp.count)
+    function SY(YY, QY) {
+      return Math.ceil((QY * YY.life[1] + 1) * YY.count)
     }
-    const Np = Kp(Yp, 4),
-      po = Kp(xp, .5),
-      oo = Kp(Qp, .5),
-      go = Kp(Ep, .6);
+    const JY = SY(IY, 4),
+      kY = SY(sY, .5),
+      YQ = SY(nY, .5),
+      QQ = SY(MY, .6);
 
-    function Zo(pp, op, gp, Zp, Tp, zp, Op) {
-      pp.xs[op] = gp, pp.ys[op] = Zp, pp.zs[op] = Tp, pp.blockIds[op] = zp, pp.surfaceYs[op] = Op
+    function bQ(YY, QY, bY, lY, HY, vY, qY) {
+      YY.xs[QY] = bY, YY.ys[QY] = lY, YY.zs[QY] = HY, YY.blockIds[QY] = vY, YY.surfaceYs[QY] = qY
     }
 
-    function To() {
+    function lQ() {
       return {
-        xs: new Int32Array(Pp),
-        ys: new Int32Array(Pp),
-        zs: new Int32Array(Pp),
-        blockIds: new Uint16Array(Pp),
-        surfaceYs: new Float32Array(Pp)
+        xs: new Int32Array(UY),
+        ys: new Int32Array(UY),
+        zs: new Int32Array(UY),
+        blockIds: new Uint16Array(UY),
+        surfaceYs: new Float32Array(UY)
       }
     }
-    class zo {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = pp, this.sounds = op, this.lava = new Uint8Array(65536), this.fluidColumn = (0, Op.g)(), this.embers = new Dp.h(Yp, Np, hp), this.pops = new Dp.h(xp, po, tp), this.popSmoke = new Dp.h(Qp, oo, ep), this.smoke = new Dp.h(Ep, go, fp), this.drips = new vp(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = To(), this.count = 0, this.next = To(), this.seen = 0, this.nearLive = To(), this.nearCount = 0, this.nearNext = To(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(wp * Gp), this.heights = new Int32Array(wp * Gp), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
-        for (const gp of (0, Op.d)("lava")) this.lava[gp] = 1;
-        this.eye = op ? new Rp(pp, this.lava) : null
+    class HQ {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = YY, this.sounds = QY, this.lava = new Uint8Array(65536), this.fluidColumn = (0, qY.m)(), this.embers = new BY.f(IY, JY, aY), this.pops = new BY.f(sY, kY, XY), this.popSmoke = new BY.f(nY, YQ, TY), this.smoke = new BY.f(MY, QQ, RY), this.drips = new AY(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = lQ(), this.count = 0, this.next = lQ(), this.seen = 0, this.nearLive = lQ(), this.nearCount = 0, this.nearNext = lQ(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(EY * tY), this.heights = new Int32Array(EY * tY), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0];
+        for (const bY of (0, qY.g)("lava")) this.lava[bY] = 1;
+        this.eye = QY ? new mY(YY, this.lava) : null
       }
       get sourceCount() {
         return this.count
@@ -590,302 +590,302 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.drawsParticles = !1, this.drips.reset(), this.smoke.hide()
       }
-      onAfterRender(pp, op) {
+      onAfterRender(YY, QY) {
         this.frame++;
-        const gp = pp.particlesEnabled();
-        if (!gp && !this.sounds) return void this.reset(pp);
-        const Zp = this.eye;
-        Zp && (this.lavaNear || Zp.busy) && Zp.update(pp, performance.now()) && (this.lastSweepMs = -1 / 0);
-        const Tp = gp && this.drawsParticles;
-        if (this.dripping && !Tp && this.drips.reset(), this.dripping = Tp, this.band < 4) this.sweepBand(pp);
+        const bY = YY.particlesEnabled();
+        if (!bY && !this.sounds) return void this.reset(YY);
+        const lY = this.eye;
+        lY && (this.lavaNear || lY.busy) && lY.update(YY, performance.now()) && (this.lastSweepMs = -1 / 0);
+        const HY = bY && this.drawsParticles;
+        if (this.dripping && !HY && this.drips.reset(), this.dripping = HY, this.band < 4) this.sweepBand(YY);
         else {
-          const op = performance.now();
-          if (op - this.lastSweepMs >= 500) {
-            const gp = pp.getPositionView(this.localPlayerId);
-            if (!gp) return void this.reset(pp);
-            this.lastSweepMs = op, this.startSweep(gp), this.sweepBand(pp)
+          const QY = performance.now();
+          if (QY - this.lastSweepMs >= 500) {
+            const bY = YY.getPositionView(this.localPlayerId);
+            if (!bY) return void this.reset(YY);
+            this.lastSweepMs = QY, this.startSweep(bY), this.sweepBand(YY)
           }
         }
-        const zp = Math.min(op, 250) / 1e3;
-        this.emit(pp, zp, gp), Tp && this.drips.update(pp, zp, this.frame)
+        const vY = Math.min(QY, 250) / 1e3;
+        this.emit(YY, vY, bY), HY && this.drips.update(YY, vY, this.frame)
       }
-      dispose(pp) {
-        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(pp)
+      dispose(YY) {
+        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(YY)
       }
-      reset(pp) {
-        var op, gp;
-        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (op = this.eye) || void 0 === op || op.reset(pp), null === (gp = this.sounds) || void 0 === gp || gp.stop()
+      reset(YY) {
+        var QY, bY;
+        this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (QY = this.eye) || void 0 === QY || QY.reset(YY), null === (bY = this.sounds) || void 0 === bY || bY.stop()
       }
-      startSweep(pp) {
-        var op;
-        this.x0 = Math.floor(pp[0]) - 8, this.y0 = Math.floor(pp[1]) - 5, this.z0 = Math.floor(pp[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = pp[0], this.ear[1] = pp[1] + Lp, this.ear[2] = pp[2], this.feetY = pp[1], this.band = 0, this.drips.beginSweep(), null === (op = this.sounds) || void 0 === op || op.beginSweep(pp, this.y0, this.y0 + 5 + 3)
+      startSweep(YY) {
+        var QY;
+        this.x0 = Math.floor(YY[0]) - 8, this.y0 = Math.floor(YY[1]) - 5, this.z0 = Math.floor(YY[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = YY[0], this.ear[1] = YY[1] + wY, this.ear[2] = YY[2], this.feetY = YY[1], this.band = 0, this.drips.beginSweep(), null === (QY = this.sounds) || void 0 === QY || QY.beginSweep(YY, this.y0, this.y0 + 5 + 3)
       }
-      sweepBand(pp) {
+      sweepBand(YY) {
         const {
-          ids: op,
-          heights: gp,
-          next: Zp,
-          nearNext: Tp,
-          ear: zp,
-          x0: Dp,
-          y0: ap
-        } = this, Bp = this.z0 + this.band * wp, Ip = Math.min(Bp + wp, this.z0 + Gp), lp = (Ip - Bp) * Gp;
-        pp.readColumnTops(Dp, Bp, Dp + Gp, Ip, ap, ap + 5 + 3 + 1, this.lava, op, gp);
-        const bp = pp.drawsLoweredFluidTops();
-        for (let Up = 0; Up < lp; Up++) {
-          var jp;
-          const ap = op[Up];
-          if (0 === ap) continue;
+          ids: QY,
+          heights: bY,
+          next: lY,
+          nearNext: HY,
+          ear: vY,
+          x0: BY,
+          y0: VY
+        } = this, yY = this.z0 + this.band * EY, pY = Math.min(yY + EY, this.z0 + tY), ZY = (pY - yY) * tY;
+        YY.readColumnTops(BY, yY, BY + tY, pY, VY, VY + 5 + 3 + 1, this.lava, QY, bY);
+        const fY = YY.drawsLoweredFluidTops();
+        for (let KY = 0; KY < ZY; KY++) {
+          var CY;
+          const VY = QY[KY];
+          if (0 === VY) continue;
           this.lavaSeen = !0;
-          const Ip = Dp + Up % Gp,
-            lp = gp[Up],
-            qp = Bp + Math.floor(Up / Gp);
-          if (this.dripping && this.drips.consider(pp, Ip, lp, qp), !pp.isBlockInLoadedChunk(Ip, lp + 1, qp) || 0 !== pp.getBlockId(Ip, lp + 1, qp)) continue;
-          null === (jp = this.sounds) || void 0 === jp || jp.offer(Ip, lp, qp, ap), this.seen++;
-          const Cp = this.seen <= Pp ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            ip = lp + 1 - (bp ? (this.fluidColumn[ap] & Op.b) / 16 : 0);
-          Cp < Pp && Zo(Zp, Cp, Ip, lp, qp, ap, ip);
-          const rp = Ip + .5 - zp[0],
-            dp = qp + .5 - zp[2],
-            Vp = Math.max(Math.abs(ip - zp[1]), Math.abs(ip - this.feetY));
-          if (rp * rp + Vp * Vp + dp * dp <= Hp * Hp) {
+          const pY = BY + KY % tY,
+            ZY = bY[KY],
+            oY = yY + Math.floor(KY / tY);
+          if (this.dripping && this.drips.consider(YY, pY, ZY, oY), !YY.isBlockInLoadedChunk(pY, ZY + 1, oY) || 0 !== YY.getBlockId(pY, ZY + 1, oY)) continue;
+          null === (CY = this.sounds) || void 0 === CY || CY.offer(pY, ZY, oY, VY), this.seen++;
+          const FY = this.seen <= UY ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            xY = ZY + 1 - (fY ? (this.fluidColumn[VY] & qY.d) / 16 : 0);
+          FY < UY && bQ(lY, FY, pY, ZY, oY, VY, xY);
+          const eY = pY + .5 - vY[0],
+            DY = oY + .5 - vY[2],
+            GY = Math.max(Math.abs(xY - vY[1]), Math.abs(xY - this.feetY));
+          if (eY * eY + GY * GY + DY * DY <= NY * NY) {
             this.nearSeen++;
-            const pp = this.nearSeen <= Pp ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            pp < Pp && Zo(Tp, pp, Ip, lp, qp, ap, ip)
+            const YY = this.nearSeen <= UY ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            YY < UY && bQ(HY, YY, pY, ZY, oY, VY, xY)
           }
         }
-        var qp, Cp, ip;
-        (this.band++, 4 === this.band) && (this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, Pp), this.next = this.live, this.live = Zp, this.nearCount = Math.min(this.nearSeen, Pp), this.nearNext = this.nearLive, this.nearLive = Tp, this.drips.endSweep(), null === (qp = this.sounds) || void 0 === qp || qp.endSweep(pp, Zp, this.count, null !== (Cp = null === (ip = this.eye) || void 0 === ip ? void 0 : ip.isInside) && void 0 !== Cp && Cp))
+        var oY, FY, xY;
+        (this.band++, 4 === this.band) && (this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, UY), this.next = this.live, this.live = lY, this.nearCount = Math.min(this.nearSeen, UY), this.nearNext = this.nearLive, this.nearLive = HY, this.drips.endSweep(), null === (oY = this.sounds) || void 0 === oY || oY.endSweep(YY, lY, this.count, null !== (FY = null === (xY = this.eye) || void 0 === xY ? void 0 : xY.isInside) && void 0 !== FY && FY))
       }
-      emit(pp, op, gp) {
-        const Zp = this.count;
-        if (0 === Zp) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var Tp;
-        (this.emberBudget = Oo(this.emberBudget, Zp, 3, 4, op), this.popBudget = Oo(this.popBudget, this.nearCount, 14, .5, op), this.smokeBudget = Oo(this.smokeBudget, Zp, 6, .6, op), gp && this.emberBudget >= 1 && this.pickCell(pp, this.live, Zp, 0) && this.embers.emit(pp, this.centre, this.frame) && this.emberBudget--, gp && this.smokeBudget >= 1 && this.pickCell(pp, this.live, Zp, 0) && this.smoke.emit(pp, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(pp, this.nearLive, this.nearCount, .3) && (!gp || this.pops.emit(pp, this.centre, this.frame))) && (gp && this.popSmoke.emit(pp, this.centre, this.frame), null === (Tp = this.sounds) || void 0 === Tp || Tp.pop(pp, this.centre), this.popBudget--)
+      emit(YY, QY, bY) {
+        const lY = this.count;
+        if (0 === lY) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var HY;
+        (this.emberBudget = vQ(this.emberBudget, lY, 3, 4, QY), this.popBudget = vQ(this.popBudget, this.nearCount, 14, .5, QY), this.smokeBudget = vQ(this.smokeBudget, lY, 6, .6, QY), bY && this.emberBudget >= 1 && this.pickCell(YY, this.live, lY, 0) && this.embers.emit(YY, this.centre, this.frame) && this.emberBudget--, bY && this.smokeBudget >= 1 && this.pickCell(YY, this.live, lY, 0) && this.smoke.emit(YY, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(YY, this.nearLive, this.nearCount, .3) && (!bY || this.pops.emit(YY, this.centre, this.frame))) && (bY && this.popSmoke.emit(YY, this.centre, this.frame), null === (HY = this.sounds) || void 0 === HY || HY.pop(YY, this.centre), this.popBudget--)
       }
-      pickCell(pp, op, gp, Zp) {
-        const Tp = Math.floor(Math.random() * gp),
-          zp = op.xs[Tp],
-          Op = op.ys[Tp],
-          Dp = op.zs[Tp];
-        if (pp.getBlockId(zp, Op, Dp) !== op.blockIds[Tp] || 0 !== pp.getBlockId(zp, Op + 1, Dp)) return !1;
-        const ap = this.centre;
-        return ap[0] = zp + .5 + Zp * (2 * Math.random() - 1), ap[1] = op.surfaceYs[Tp], ap[2] = Dp + .5 + Zp * (2 * Math.random() - 1), !0
+      pickCell(YY, QY, bY, lY) {
+        const HY = Math.floor(Math.random() * bY),
+          vY = QY.xs[HY],
+          qY = QY.ys[HY],
+          BY = QY.zs[HY];
+        if (YY.getBlockId(vY, qY, BY) !== QY.blockIds[HY] || 0 !== YY.getBlockId(vY, qY + 1, BY)) return !1;
+        const VY = this.centre;
+        return VY[0] = vY + .5 + lY * (2 * Math.random() - 1), VY[1] = QY.surfaceYs[HY], VY[2] = BY + .5 + lY * (2 * Math.random() - 1), !0
       }
     }
 
-    function Oo(pp, op, gp, Zp, Tp) {
-      return Math.min(pp + Math.min(op / gp, Zp) * Tp, 2)
+    function vQ(YY, QY, bY, lY, HY) {
+      return Math.min(YY + Math.min(QY / bY, lY) * HY, 2)
     }
 
-    function Do(pp, op) {
-      let gp;
-      const zp = new zo(pp, new kp(pp, op));
+    function qQ(YY, QY) {
+      let bY;
+      const vY = new HQ(YY, new dY(YY, QY));
       return {
-        onCreate(pp) {
-          gp = pp,
+        onCreate(YY) {
+          bY = YY,
             function() {
-              return "undefined" !== typeof window && (pp = (0, Tp.isMobile)(), op = (0, Zp.e)(), pp && null !== op && ao.has(op));
-              var pp, op
-            }() && zp.drawNoParticles()
+              return "undefined" !== typeof window && (YY = (0, HY.isMobile)(), QY = (0, lY.e)(), YY && null !== QY && BQ.has(QY));
+              var YY, QY
+            }() && vY.drawNoParticles()
         },
-        onAfterRender(pp) {
-          zp.onAfterRender(gp, pp)
+        onAfterRender(YY) {
+          vY.onAfterRender(bY, YY)
         },
         onClose() {
-          zp.dispose(gp)
+          vY.dispose(bY)
         }
       }
     }
-    const ao = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
+    const BQ = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
   },
-  65280: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      h: () => zp
+  65576: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY,
+      f: () => vY
     });
-    const Zp = 1 / .6,
-      Tp = {
+    const lY = 1 / .6,
+      HY = {
         kind: "smokePuff"
       };
-    class zp {
-      constructor(pp, op, gp) {
-        this.style = pp, this.capacity = op, this.half = gp, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vY {
+      constructor(YY, QY, bY) {
+        this.style = YY, this.capacity = QY, this.half = bY, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(pp, op, gp) {
-        var Zp;
-        let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (gp === this.lastFrame) return !1;
-        if (this.lastFrame = gp, this.hidden) return !0;
+      emit(YY, QY, bY) {
+        var lY;
+        let HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (bY === this.lastFrame) return !1;
+        if (this.lastFrame = bY, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const zp = null !== (Zp = this.particles) && void 0 !== Zp ? Zp : this.make(pp, op, gp);
-        return zp && (zp.moveTo(op, this.half), zp.emit(Tp)), !0
+        const vY = null !== (lY = this.particles) && void 0 !== lY ? lY : this.make(YY, QY, bY);
+        return vY && (vY.moveTo(QY, this.half), vY.emit(HY)), !0
       }
-      make(pp, op, gp) {
-        if (gp - this.failedFrame < this.retryFrames && gp >= this.failedFrame) return null;
-        const zp = pp.createParticles(function(pp, op) {
-          var gp;
+      make(YY, QY, bY) {
+        if (bY - this.failedFrame < this.retryFrames && bY >= this.failedFrame) return null;
+        const vY = YY.createParticles(function(YY, QY) {
+          var bY;
           const [
-            [zp, Op, Dp],
-            [ap, Bp, Ip]
-          ] = pp.colours, [lp, bp] = "number" === typeof pp.alpha ? [pp.alpha, pp.alpha] : pp.alpha, jp = {
-            minColor: [zp, Op, Dp, lp],
-            maxColor: [ap, Bp, Ip, bp]
-          }, qp = [{
+            [vY, qY, BY],
+            [VY, yY, pY]
+          ] = YY.colours, [ZY, fY] = "number" === typeof YY.alpha ? [YY.alpha, YY.alpha] : YY.alpha, CY = {
+            minColor: [vY, qY, BY, ZY],
+            maxColor: [VY, yY, pY, fY]
+          }, oY = [{
             timeFraction: 0,
-            ...jp
+            ...CY
           }];
-          return pp.hold && qp.push({
-            timeFraction: pp.hold,
-            ...jp
-          }), qp.push({
+          return YY.hold && oY.push({
+            timeFraction: YY.hold,
+            ...CY
+          }), oY.push({
             timeFraction: 1,
-            minColor: [zp, Op, Dp, 0],
-            maxColor: [ap, Bp, Ip, 0]
+            minColor: [vY, qY, BY, 0],
+            maxColor: [VY, yY, pY, 0]
           }), {
-            texture: null !== (gp = pp.texture) && void 0 !== gp ? gp : pp.soft ? Tp : "square_particle",
-            capacity: op,
-            minLifeTime: pp.life[0] / Zp,
-            maxLifeTime: pp.life[1] / Zp,
-            minEmitPower: pp.power[0] * Zp,
-            maxEmitPower: pp.power[1] * Zp,
-            minSize: pp.size[0],
-            maxSize: pp.size[1],
+            texture: null !== (bY = YY.texture) && void 0 !== bY ? bY : YY.soft ? HY : "square_particle",
+            capacity: QY,
+            minLifeTime: YY.life[0] / lY,
+            maxLifeTime: YY.life[1] / lY,
+            minEmitPower: YY.power[0] * lY,
+            maxEmitPower: YY.power[1] * lY,
+            minSize: YY.size[0],
+            maxSize: YY.size[1],
             emitRate: 0,
-            gravity: [0, pp.lift * Zp * Zp, 0],
-            dir1: [-pp.spread, 1, -pp.spread],
-            dir2: [pp.spread, 1, pp.spread],
-            colorGradients: qp,
-            blendMode: pp.blendMode
+            gravity: [0, YY.lift * lY * lY, 0],
+            dir1: [-YY.spread, 1, -YY.spread],
+            dir2: [YY.spread, 1, YY.spread],
+            colorGradients: oY,
+            blendMode: YY.blendMode
           }
         }(this.style, this.capacity), {
-          pos: op,
+          pos: QY,
           half: this.half
         });
-        return zp.isLive() ? (this.retryFrames = 0, this.particles = zp, zp) : (zp.dispose(), this.failedFrame = gp, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return vY.isLive() ? (this.retryFrames = 0, this.particles = vY, vY) : (vY.dispose(), this.failedFrame = bY, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var pp;
-        null === (pp = this.particles) || void 0 === pp || pp.stop(), this.particles = null, this.retryFrames = 0
+        var YY;
+        null === (YY = this.particles) || void 0 === YY || YY.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  44221: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Up,
-      d: () => jp,
-      e: () => lp,
-      f: () => Dp,
-      g: () => dp,
-      k: () => ap,
-      n: () => bp
+  44493: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => KY,
+      g: () => CY,
+      h: () => ZY,
+      l: () => BY,
+      m: () => DY,
+      p: () => VY,
+      s: () => fY
     });
-    var Zp = gp(12466),
-      Tp = gp(12357);
-    const zp = Zp.o.map((pp => {
-        const op = (0, Zp.i)(pp.source, pp.reach).map((pp => Tp.k[pp].id)),
-          gp = "water" === pp.family;
+    var lY = bY(12653),
+      HY = bY(12541);
+    const vY = lY.k.map((YY => {
+        const QY = (0, lY.i)(YY.source, YY.reach).map((YY => HY.f[YY].id)),
+          bY = "water" === YY.family;
         return Object.freeze({
-          name: pp.kind,
-          family: pp.family,
-          reach: pp.reach,
-          stepTicks: gp ? 5 : 10,
-          slopeDistance: gp ? 4 : 2,
-          sourceId: Tp.k[pp.source].id,
-          fallingId: Tp.k[(0, Zp.f)(pp.source)].id,
-          flowingIds: Object.freeze(op),
-          makesSources: gp,
-          stillId: Tp.k[pp.still].id
+          name: YY.kind,
+          family: YY.family,
+          reach: YY.reach,
+          stepTicks: bY ? 5 : 10,
+          slopeDistance: bY ? 4 : 2,
+          sourceId: HY.f[YY.source].id,
+          fallingId: HY.f[(0, lY.f)(YY.source)].id,
+          flowingIds: Object.freeze(QY),
+          makesSources: bY,
+          stillId: HY.f[YY.still].id
         })
       })),
-      Op = new Map;
-    for (const vp of zp) Op.set(vp.sourceId, Object.freeze({
-      kind: vp,
+      qY = new Map;
+    for (const AY of vY) qY.set(AY.sourceId, Object.freeze({
+      kind: AY,
       state: "source",
       distance: 0
-    })), Op.set(vp.fallingId, Object.freeze({
-      kind: vp,
+    })), qY.set(AY.fallingId, Object.freeze({
+      kind: AY,
       state: "falling",
       distance: 0
-    })), vp.flowingIds.forEach(((pp, op) => {
-      Op.set(pp, Object.freeze({
-        kind: vp,
+    })), AY.flowingIds.forEach(((YY, QY) => {
+      qY.set(YY, Object.freeze({
+        kind: AY,
         state: "flowing",
-        distance: op + 1
+        distance: QY + 1
       }))
     }));
 
-    function Dp(pp) {
-      return zp.find((op => op.name === pp))
+    function BY(YY) {
+      return vY.find((QY => QY.name === YY))
     }
 
-    function ap(pp) {
-      return null === pp ? void 0 : Op.get(pp)
+    function VY(YY) {
+      return null === YY ? void 0 : qY.get(YY)
     }
-    const Bp = new Uint8Array(65536);
-    for (const [vp, Sp] of Op) Bp[vp] = "source" === Sp.state ? 1 : 2;
-    const Ip = new Map;
-    for (const vp of zp) Ip.set(vp.stillId, vp.family);
+    const yY = new Uint8Array(65536);
+    for (const [AY, LY] of qY) yY[AY] = "source" === LY.state ? 1 : 2;
+    const pY = new Map;
+    for (const AY of vY) pY.set(AY.stillId, AY.family);
 
-    function lp(pp) {
-      var op, gp;
-      return null !== (op = null === (gp = ap(pp)) || void 0 === gp ? void 0 : gp.kind.family) && void 0 !== op ? op : bp(pp)
+    function ZY(YY) {
+      var QY, bY;
+      return null !== (QY = null === (bY = VY(YY)) || void 0 === bY ? void 0 : bY.kind.family) && void 0 !== QY ? QY : fY(YY)
     }
 
-    function bp(pp) {
-      var op;
-      return null === pp ? null : null !== (op = Ip.get(pp)) && void 0 !== op ? op : null
+    function fY(YY) {
+      var QY;
+      return null === YY ? null : null !== (QY = pY.get(YY)) && void 0 !== QY ? QY : null
     }
-    Tp.k.Obsidian.id, Tp.k["Messy Stone"].id;
+    HY.f.Obsidian.id, HY.f["Messy Stone"].id;
 
-    function jp(pp) {
-      return zp.filter((op => op.family === pp)).flatMap((pp => [pp.stillId, pp.sourceId, pp.fallingId, ...pp.flowingIds]))
+    function CY(YY) {
+      return vY.filter((QY => QY.family === YY)).flatMap((YY => [YY.stillId, YY.sourceId, YY.fallingId, ...YY.flowingIds]))
     }
-    const qp = 2;
+    const oY = 2;
 
-    function Cp(pp, op) {
-      return op && "water" === pp ? qp : 0
+    function FY(YY, QY) {
+      return QY && "water" === YY ? oY : 0
     }
-    const ip = 64,
-      Up = 15,
-      rp = 128;
+    const xY = 64,
+      KY = 15,
+      eY = 128;
 
-    function dp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Vp() + 1,
-        op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zp.c,
-        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zp.b;
-      const Tp = new Uint8Array(pp);
-      for (const Zp of zp) {
-        const zp = ("water" === Zp.family ? 1 : 2) << 4,
-          ap = op && "water" === Zp.family ? rp : 0,
-          Bp = zp | ap | Cp(Zp.family, op);
-        for (const op of [Zp.stillId, Zp.sourceId]) op < pp && (Tp[op] = Bp);
-        for (const op of [Zp.fallingId, ...Zp.flowingIds]) op < pp && (Tp[op] = gp ? zp | ap | ip | ("flowing" !== (Dp = Op.get(op)).state ? 0 : 2 + Math.round(12 * Dp.distance / Dp.kind.reach)) : Bp)
+    function DY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : GY() + 1,
+        QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lY.d,
+        bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lY.c;
+      const HY = new Uint8Array(YY);
+      for (const lY of vY) {
+        const vY = ("water" === lY.family ? 1 : 2) << 4,
+          VY = QY && "water" === lY.family ? eY : 0,
+          yY = vY | VY | FY(lY.family, QY);
+        for (const QY of [lY.stillId, lY.sourceId]) QY < YY && (HY[QY] = yY);
+        for (const QY of [lY.fallingId, ...lY.flowingIds]) QY < YY && (HY[QY] = bY ? vY | VY | xY | ("flowing" !== (BY = qY.get(QY)).state ? 0 : 2 + Math.round(12 * BY.distance / BY.kind.reach)) : yY)
       }
-      var Dp;
-      return Tp
+      var BY;
+      return HY
     }
 
-    function Vp() {
-      let pp = 0;
-      for (const op of zp) pp = Math.max(pp, op.stillId, op.sourceId, op.fallingId, ...op.flowingIds);
-      return pp
+    function GY() {
+      let YY = 0;
+      for (const QY of vY) YY = Math.max(YY, QY.stillId, QY.sourceId, QY.fallingId, ...QY.flowingIds);
+      return YY
     }
   },
-  7489: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp,
-      i: () => Zp,
-      l: () => zp,
-      m: () => ap,
-      q: () => Op
+  7531: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => HY,
+      e: () => lY,
+      g: () => vY,
+      h: () => VY,
+      k: () => qY
     });
-    const Zp = ["sine", "triangle", "square", "sawtooth"],
-      Tp = 55,
-      zp = {
+    const lY = ["sine", "triangle", "square", "sawtooth"],
+      HY = 55,
+      vY = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1024,39 +1024,39 @@ export const modules = {
         }
       };
 
-    function Op(pp) {
-      return "string" !== typeof pp ? pp : Object.hasOwn(zp, pp) ? zp[pp] : null
+    function qY(YY) {
+      return "string" !== typeof YY ? YY : Object.hasOwn(vY, YY) ? vY[YY] : null
     }
 
-    function Dp(pp, op, gp) {
-      return Math.min(gp, Math.max(op, pp))
+    function BY(YY, QY, bY) {
+      return Math.min(bY, Math.max(QY, YY))
     }
 
-    function ap(pp) {
-      const op = Dp(pp.durationMs, 10, 500),
-        gp = Dp(pp.attackMs, 0, op),
+    function VY(YY) {
+      const QY = BY(YY.durationMs, 10, 500),
+        bY = BY(YY.attackMs, 0, QY),
         {
-          intonation: Tp
-        } = pp;
+          intonation: HY
+        } = YY;
       return {
-        waveform: Zp.includes(pp.waveform) ? pp.waveform : "sine",
-        pitchHz: Dp(pp.pitchHz, 20, 4e3),
-        glideSemitones: Dp(pp.glideSemitones, -24, 24),
-        durationMs: op,
-        attackMs: gp,
-        releaseMs: Dp(pp.releaseMs, 0, op - gp),
-        lowpassHz: null === pp.lowpassHz ? null : Dp(pp.lowpassHz, 20, 2e4),
-        volume: Dp(pp.volume, 0, 2),
+        waveform: lY.includes(YY.waveform) ? YY.waveform : "sine",
+        pitchHz: BY(YY.pitchHz, 20, 4e3),
+        glideSemitones: BY(YY.glideSemitones, -24, 24),
+        durationMs: QY,
+        attackMs: bY,
+        releaseMs: BY(YY.releaseMs, 0, QY - bY),
+        lowpassHz: null === YY.lowpassHz ? null : BY(YY.lowpassHz, 20, 2e4),
+        volume: BY(YY.volume, 0, 2),
         intonation: {
-          variationSemitones: Dp(Tp.variationSemitones, 0, 6),
-          declineSemitones: Dp(Tp.declineSemitones, 0, 12),
-          questionRiseSemitones: Dp(Tp.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: Dp(Tp.exclaimLiftSemitones, 0, 12)
+          variationSemitones: BY(HY.variationSemitones, 0, 6),
+          declineSemitones: BY(HY.declineSemitones, 0, 12),
+          questionRiseSemitones: BY(HY.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: BY(HY.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: Dp(pp.syllableMs, 25, 200)
+        syllableMs: BY(YY.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

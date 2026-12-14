@@ -1,40 +1,40 @@
 export const id = 168;
 export const ids = [168];
 export const modules = {
-  9209: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => bp
+  9364: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => fY
     });
-    var Zp = gp(1962),
-      Tp = gp(64),
-      zp = gp(120),
-      Op = gp(2030),
-      Dp = gp(430),
-      ap = gp(432),
-      Bp = gp(2453);
-    const Ip = new URL(Dp.r[ap.e.PRODUCTION]).origin;
-    var lp = gp(1620);
+    var lY = bY(1914),
+      HY = bY(64),
+      vY = bY(118),
+      qY = bY(1976),
+      BY = bY(432),
+      VY = bY(438),
+      yY = bY(2393);
+    const pY = new URL(BY.o[VY.e.PRODUCTION]).origin;
+    var ZY = bY(1418);
 
-    function bp() {
-      const pp = (0, Op.x)();
-      return (0, Tp.useEffect)((() => {
-        const op = zp.currentUrl.getSearchParam("code");
-        zp.currentUrl.removeSearchParam("code"), null === op && (console.error("No authorization code found in the URL"), window.close());
-        const gp = {
-          type: `oauth_authentication_${pp.providerName}`,
-          code: op
+    function fY() {
+      const YY = (0, qY.B)();
+      return (0, HY.useEffect)((() => {
+        const QY = vY.currentUrl.getSearchParam("code");
+        vY.currentUrl.removeSearchParam("code"), null === QY && (console.error("No authorization code found in the URL"), window.close());
+        const bY = {
+          type: `oauth_authentication_${YY.providerName}`,
+          code: QY
         };
-        for (const pp of (Tp = window.location.origin) === Ip ? [Tp, `https://${Bp.d}`] : [Tp]) {
-          var Zp;
-          null === (Zp = window.opener) || void 0 === Zp || Zp.postMessage(gp, pp)
+        for (const YY of (HY = window.location.origin) === pY ? [HY, `https://${yY.c}`] : [HY]) {
+          var lY;
+          null === (lY = window.opener) || void 0 === lY || lY.postMessage(bY, YY)
         }
-        var Tp;
+        var HY;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, lp.jsx)("div", {
+      })), (0, ZY.jsx)("div", {
         className: "AuthCallback",
-        children: (0, lp.jsx)(Zp.d, {
+        children: (0, ZY.jsx)(lY.d, {
           showFace: !0,
           loading: !0
         })
@@ -43,4 +43,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

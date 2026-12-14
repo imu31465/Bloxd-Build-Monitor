@@ -1,182 +1,182 @@
 export const id = 81;
 export const ids = [81];
 export const modules = {
-  37662: (pp, op, gp) => {
-    async function Zp(pp) {
-      const op = await fetch(pp, {
+  37864: (YY, QY, bY) => {
+    async function lY(YY) {
+      const QY = await fetch(YY, {
         priority: "low"
       });
-      if (!op.ok) throw new Error(`Fetching ${pp} failed: HTTP ${op.status}`);
-      const gp = op.body.getReader();
-      for (; !(await gp.read()).done;);
+      if (!QY.ok) throw new Error(`Fetching ${YY} failed: HTTP ${QY.status}`);
+      const bY = QY.body.getReader();
+      for (; !(await bY.read()).done;);
     }
-    gp.d(op, {
-      b: () => Zp
+    bY.d(QY, {
+      b: () => lY
     })
   },
-  42975: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      prefetchWasmClient: () => sp,
-      probeWebgl2AheadOfJoin: () => qp.$,
-      startJoinLoad: () => Rp,
-      startLoadAheadOfJoin: () => Ap
+  43214: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      prefetchWasmClient: () => cY,
+      probeWebgl2AheadOfJoin: () => oY.Y,
+      startJoinLoad: () => mY,
+      startLoadAheadOfJoin: () => rY
     });
-    var Zp = gp(3339),
-      Tp = gp(43031),
-      zp = gp(43008),
-      Op = gp(42983),
-      Dp = gp(1682),
-      ap = gp(40781),
-      Bp = (gp(40898), gp(43e3)),
-      Ip = gp(41265),
-      lp = gp(37662),
-      bp = gp(3084),
-      jp = gp(2988),
-      qp = gp(40776),
-      Cp = gp(43022),
-      ip = gp(40735);
-    const Up = "[bloxd-wasm-client]";
-    let rp = null,
-      dp = null,
-      Vp = null,
-      vp = null,
-      Sp = null;
+    var lY = bY(3224),
+      HY = bY(43262),
+      vY = bY(43240),
+      qY = bY(43219),
+      BY = bY(1644),
+      VY = bY(40989),
+      yY = (bY(41094), bY(43234)),
+      pY = bY(41481),
+      ZY = bY(37864),
+      fY = bY(2993),
+      CY = bY(2895),
+      oY = bY(40987),
+      FY = bY(43257),
+      xY = bY(40964);
+    const KY = "[bloxd-wasm-client]";
+    let eY = null,
+      DY = null,
+      GY = null,
+      AY = null,
+      LY = null;
 
-    function Rp() {
-      return vp ??= (async () => {
+    function mY() {
+      return AY ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const pp = await (0, qp.Z)();
-        if (null === pp) return;
-        if ((0, ap.C)(pp)) return (0, qp.db)("none"), void Fp("none");
-        (0, qp.db)(pp.backend);
-        const op = await pp.load();
-        Fp(op.name);
-        const gp = "unloaded" === (0, Zp.u)();
-        if (gp && (0, qp.x)(), !await (0, Cp.b)(op)) return void console.warn(`${Up} the join's early wasm load failed: the boot loads the client itself`);
-        if (!gp) return;
-        const zp = (0, Tp.m)(op.name);
-        void 0 !== zp ? (0, Dp.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(zp.ms)
+        const YY = await (0, oY.X)();
+        if (null === YY) return;
+        if ((0, VY.D)(YY)) return (0, oY._)("none"), void PY("none");
+        (0, oY._)(YY.backend);
+        const QY = await YY.load();
+        PY(QY.name);
+        const bY = "unloaded" === (0, lY.r)();
+        if (bY && (0, oY.u)(), !await (0, FY.c)(QY)) return void console.warn(`${KY} the join's early wasm load failed: the boot loads the client itself`);
+        if (!bY) return;
+        const vY = (0, HY.o)(QY.name);
+        void 0 !== vY ? (0, BY.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(vY.ms)
         }, {
-          path: zp.path,
-          build: op.name
-        }) : console.warn(`${Up} the join's wasm load left no record of how it compiled ${op.name}`)
-      })().catch((pp => {
-        console.warn(`${Up} the join's early wasm load did not start: the boot loads the client itself`, pp)
-      })), vp
+          path: vY.path,
+          build: QY.name
+        }) : console.warn(`${KY} the join's wasm load left no record of how it compiled ${QY.name}`)
+      })().catch((YY => {
+        console.warn(`${KY} the join's early wasm load did not start: the boot loads the client itself`, YY)
+      })), AY
     }
 
-    function Fp(pp) {
-      null !== Sp && (0, Dp.logClientMeasurement)("wasm_compile_ahead", {
-        hit: Sp.name === pp ? 1 : 0
+    function PY(YY) {
+      null !== LY && (0, BY.logClientMeasurement)("wasm_compile_ahead", {
+        hit: LY.name === YY ? 1 : 0
       }, {
-        guessed: Sp.name,
-        loaded: pp,
-        basis: Sp.first ? "first" : "recorded"
+        guessed: LY.name,
+        loaded: YY,
+        basis: LY.first ? "first" : "recorded"
       })
     }
 
-    function Ap() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === Vp) {
-        var op;
-        const gp = performance.now();
-        (0, Ip.c)({
+    function rY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === GY) {
+        var QY;
+        const bY = performance.now();
+        (0, pY.d)({
           step: "start"
         });
-        const Zp = null !== (op = pp.joinStarted) && void 0 !== op ? op : () => !1;
-        Vp = Promise.all([sp(pp), yp(Zp)]).then((pp => {
-          let [op, Zp] = pp;
-          (0, Ip.c)({
+        const lY = null !== (QY = YY.joinStarted) && void 0 !== QY ? QY : () => !1;
+        GY = Promise.all([cY(YY), jY(lY)]).then((YY => {
+          let [QY, lY] = YY;
+          (0, pY.d)({
             step: "finish",
-            compile: Zp,
-            files: op,
-            ahead: (0, Tp.k)(),
-            tookMs: performance.now() - gp
+            compile: lY,
+            files: QY,
+            ahead: (0, HY.k)(),
+            tookMs: performance.now() - bY
           })
         }))
       }
-      return Vp
+      return GY
     }
 
-    function yp(pp) {
-      return dp ??= (async () => {
+    function jY(YY) {
+      return DY ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, bp.i)()) return "ios_low_memory";
-        const op = !(0, qp.j)(),
-          gp = await (0, qp.r)();
-        return null === gp ? "no_build" : pp() ? "join_first" : "unloaded" !== (0, Zp.u)() ? "load_started" : (Sp = {
-          name: gp.name,
-          first: op
-        }, await (0, Tp.f)([gp, Op.g], "low"), gp.name)
-      })().catch((pp => (console.warn(`${Up} the compile ahead of the join did not start: the join loads the client itself`, pp), "failed"))), dp
+        if ((0, fY.h)()) return "ios_low_memory";
+        const QY = !(0, oY.k)(),
+          bY = await (0, oY.p)();
+        return null === bY ? "no_build" : YY() ? "join_first" : "unloaded" !== (0, lY.r)() ? "load_started" : (LY = {
+          name: bY.name,
+          first: QY
+        }, await (0, HY.f)([bY, qY.f], "low"), bY.name)
+      })().catch((YY => (console.warn(`${KY} the compile ahead of the join did not start: the join loads the client itself`, YY), "failed"))), DY
     }
 
-    function sp() {
+    function cY() {
       let {
-        joinStarted: pp = () => !1,
-        language: op = ""
+        joinStarted: YY = () => !1,
+        language: QY = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return rp ??= async function(pp, op) {
-        const gp = await async function(pp) {
-          if (pp()) return "join_first";
-          let op;
+      return eY ??= async function(YY, QY) {
+        const bY = await async function(YY) {
+          if (YY()) return "join_first";
+          let QY;
           try {
-            var gp;
-            const pp = await fetch((0, jp.d)("static/js/wzxp2c.wasmJoinFiles.json"), {
-              ...jp.c,
+            var bY;
+            const YY = await fetch((0, CY.f)("static/js/v5qzeo.wasmJoinFiles.json"), {
+              ...CY.b,
               priority: "low"
             });
-            if (pp.ok && /\bno-store\b/.test(null !== (gp = pp.headers.get("Cache-Control")) && void 0 !== gp ? gp : "")) return "no_store";
-            op = await (0, jp.g)(pp)
-          } catch (Tp) {
-            return console.warn(`${Up} the join's chunk list did not load: the join downloads its chunks itself`, Tp), pp() ? "join_first" : "list_failed"
+            if (YY.ok && /\bno-store\b/.test(null !== (bY = YY.headers.get("Cache-Control")) && void 0 !== bY ? bY : "")) return "no_store";
+            QY = await (0, CY.i)(YY)
+          } catch (HY) {
+            return console.warn(`${KY} the join's chunk list did not load: the join downloads its chunks itself`, HY), YY() ? "join_first" : "list_failed"
           }
-          if (pp()) return "join_first";
-          const Zp = document.createElement("link").relList.supports("prefetch");
-          for (const zp of op) {
-            const pp = (0, jp.d)(zp);
-            Zp ? Jp(pp) : (0, lp.b)(pp).catch((op => {
-              console.warn(`${Up} prefetching ${pp} failed`, op)
+          if (YY()) return "join_first";
+          const lY = document.createElement("link").relList.supports("prefetch");
+          for (const vY of QY) {
+            const YY = (0, CY.f)(vY);
+            lY ? hY(YY) : (0, ZY.b)(YY).catch((QY => {
+              console.warn(`${KY} prefetching ${YY} failed`, QY)
             }))
           }
           return "done"
-        }(pp);
-        if ("done" !== gp && "list_failed" !== gp) return gp;
-        const Zp = [(0, lp.b)((0, ip.f)())];
-        (0, ip.c)(op) && Zp.push((0, lp.b)((0, ip.g)()));
-        "undefined" !== typeof WebAssembly && ((0, Bp.e)(), Zp.push((0, zp.h)(Op.c)));
-        return await Promise.all(Zp), gp
-      }(pp, op).catch((pp => (console.warn(`${Up} the prefetch failed: the join downloads the client itself`, pp), "failed"))), rp
+        }(YY);
+        if ("done" !== bY && "list_failed" !== bY) return bY;
+        const lY = [(0, ZY.b)((0, xY.g)())];
+        (0, xY.c)(QY) && lY.push((0, ZY.b)((0, xY.j)()));
+        "undefined" !== typeof WebAssembly && ((0, yY.f)(), lY.push((0, vY.j)(qY.d)));
+        return await Promise.all(lY), bY
+      }(YY, QY).catch((YY => (console.warn(`${KY} the prefetch failed: the join downloads the client itself`, YY), "failed"))), eY
     }
 
-    function Jp(pp) {
-      const op = document.createElement("link");
-      op.rel = "prefetch", op.href = pp, pp.endsWith(".js") && (op.crossOrigin = "anonymous"), document.head.appendChild(op)
+    function hY(YY) {
+      const QY = document.createElement("link");
+      QY.rel = "prefetch", QY.href = YY, YY.endsWith(".js") && (QY.crossOrigin = "anonymous"), document.head.appendChild(QY)
     }
   },
-  41265: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp
+  41481: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    var Zp = gp(1682);
+    var lY = bY(1644);
 
-    function Tp(pp) {
-      const op = Math.round(performance.now());
-      if ("finish" === pp.step) {
+    function HY(YY) {
+      const QY = Math.round(performance.now());
+      if ("finish" === YY.step) {
         const {
-          tookMs: gp,
-          ...Tp
-        } = pp;
-        (0, Zp.logClientMeasurement)("wasm_load_ahead", {
-          ms: op,
-          took: Math.round(gp)
-        }, Tp)
-      } else(0, Zp.logClientMeasurement)("wasm_load_ahead", {
-        ms: op
-      }, pp)
+          tookMs: bY,
+          ...HY
+        } = YY;
+        (0, lY.logClientMeasurement)("wasm_load_ahead", {
+          ms: QY,
+          took: Math.round(bY)
+        }, HY)
+      } else(0, lY.logClientMeasurement)("wasm_load_ahead", {
+        ms: QY
+      }, YY)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

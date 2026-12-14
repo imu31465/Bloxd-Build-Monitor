@@ -1,278 +1,278 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  9338: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Cp,
-      f: () => vp,
-      i: () => ip,
-      m: () => Vp
+  9493: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      g: () => AY,
+      k: () => xY,
+      o: () => GY
     });
-    var Zp = gp(64),
-      Tp = gp(9341),
-      zp = gp(6499),
-      Op = gp(1847),
-      Dp = gp(4904),
-      ap = gp(1396),
-      Bp = gp.n(ap),
-      Ip = gp(1840),
-      lp = gp(2348),
-      bp = gp(9330),
-      jp = gp(9364),
-      qp = gp(1620);
+    var lY = bY(64),
+      HY = bY(9498),
+      vY = bY(6488),
+      qY = bY(1792),
+      BY = bY(4846),
+      VY = bY(1391),
+      yY = bY.n(VY),
+      pY = bY(1776),
+      ZY = bY(2297),
+      fY = bY(9484),
+      CY = bY(9520),
+      oY = bY(1418);
 
-    function Cp(pp) {
+    function FY(YY) {
       let {
-        label: op,
-        onClick: gp,
-        checked: Zp,
-        circleInfoText: Tp,
-        className: Dp,
-        disabled: ap,
-        note: Ip
-      } = pp;
-      return (0, qp.jsxs)("div", {
-        "aria-disabled": ap || void 0,
+        label: QY,
+        onClick: bY,
+        checked: lY,
+        circleInfoText: HY,
+        className: BY,
+        disabled: VY,
+        note: pY
+      } = YY;
+      return (0, oY.jsxs)("div", {
+        "aria-disabled": VY || void 0,
         "data-pad-focusable": !0,
-        className: Bp()("SettingBox CheckboxContainer", {
-          [Dp]: Dp,
-          SettingBoxDisabled: ap
+        className: yY()("SettingBox CheckboxContainer", {
+          [BY]: BY,
+          SettingBoxDisabled: VY
         }),
         onClick: () => {
-          ap || gp(!Zp)
+          VY || bY(!lY)
         },
-        children: [(0, qp.jsxs)("div", {
+        children: [(0, oY.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, qp.jsx)("label", {
+          children: [(0, oY.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, qp.jsx)(zp.d, {
+            children: (0, oY.jsx)(vY.c, {
               className: "SettingsCheckbox",
-              checked: Zp,
-              disabled: ap,
+              checked: lY,
+              disabled: VY,
               onChange: () => {}
             })
-          }), (0, qp.jsxs)("div", {
+          }), (0, oY.jsxs)("div", {
             className: "CheckboxText",
-            children: [op, Tp && (0, qp.jsx)("span", {
-              onClick: pp => pp.stopPropagation(),
-              children: (0, qp.jsx)(Op.c, {
+            children: [QY, HY && (0, oY.jsx)("span", {
+              onClick: YY => YY.stopPropagation(),
+              children: (0, oY.jsx)(qY.d, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: Tp
+                hoverInfo: HY
               })
             })]
           })]
-        }), Ip && (0, qp.jsx)("div", {
+        }), pY && (0, oY.jsx)("div", {
           className: "SettingNote",
-          children: Ip
+          children: pY
         })]
       })
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        name: op,
-        onChange: gp,
-        min: Tp,
-        max: zp,
-        step: Dp,
-        initValue: ap,
-        circleInfoText: Ip,
-        format: lp,
-        formatLabel: bp = lp,
-        className: jp,
-        padStep: Cp,
-        disabled: ip = !1,
-        selectableMax: Up,
-        cappedNote: rp,
-        cappedNoteOnPush: Vp = !1,
-        note: vp,
-        onChangeComplete: Sp,
-        labelAction: Rp
-      } = pp;
-      const [Fp, Ap] = (0, Zp.useState)(ap), yp = (0, Zp.useRef)(ap), [sp, Jp] = (0, Zp.useState)(!1);
-      (0, Zp.useEffect)((() => {
-        ap !== yp.current && Jp(!1), yp.current = ap, Ap(ap)
-      }), [ap]), (0, Zp.useEffect)((() => {
-        Jp(!1)
-      }), [Up]);
-      const Lp = void 0 !== Up && Up < zp,
-        kp = Lp ? {
-          "--slider-selectable": (Up - Tp) / (zp - Tp)
+        name: QY,
+        onChange: bY,
+        min: HY,
+        max: vY,
+        step: BY,
+        initValue: VY,
+        circleInfoText: pY,
+        format: ZY,
+        formatLabel: fY = ZY,
+        className: CY,
+        padStep: FY,
+        disabled: xY = !1,
+        selectableMax: KY,
+        cappedNote: eY,
+        cappedNoteOnPush: GY = !1,
+        note: AY,
+        onChangeComplete: LY,
+        labelAction: mY
+      } = YY;
+      const [PY, rY] = (0, lY.useState)(VY), jY = (0, lY.useRef)(VY), [cY, hY] = (0, lY.useState)(!1);
+      (0, lY.useEffect)((() => {
+        VY !== jY.current && hY(!1), jY.current = VY, rY(VY)
+      }), [VY]), (0, lY.useEffect)((() => {
+        hY(!1)
+      }), [KY]);
+      const wY = void 0 !== KY && KY < vY,
+        dY = wY ? {
+          "--slider-selectable": (KY - HY) / (vY - HY)
         } : void 0,
-        Mp = Lp && rp && (!Vp || sp) ? rp : vp,
-        np = (0, qp.jsxs)("div", {
+        gY = wY && eY && (!GY || cY) ? eY : AY,
+        zY = (0, oY.jsxs)("div", {
           className: "SliderText",
-          children: [`${op}: ${bp?bp(Fp):Fp}`, Ip && (0, qp.jsx)(Op.c, {
+          children: [`${QY}: ${fY?fY(PY):PY}`, pY && (0, oY.jsx)(qY.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: Ip
+            hoverInfo: pY
           })]
         });
-      return (0, qp.jsxs)("div", {
-        className: Bp()("SettingBox SettingsSliderDiv", {
-          [jp]: jp,
-          SettingBoxDisabled: ip,
-          SliderCapped: Lp
+      return (0, oY.jsxs)("div", {
+        className: yY()("SettingBox SettingsSliderDiv", {
+          [CY]: CY,
+          SettingBoxDisabled: xY,
+          SliderCapped: wY
         }),
-        style: kp,
-        children: [void 0 === Rp && np, void 0 !== Rp && (0, qp.jsxs)("div", {
+        style: dY,
+        children: [void 0 === mY && zY, void 0 !== mY && (0, oY.jsxs)("div", {
           className: "SliderHeader",
-          children: [np, Rp]
-        }), (0, qp.jsx)("div", {
+          children: [zY, mY]
+        }), (0, oY.jsx)("div", {
           className: "SliderDiv",
-          children: (0, qp.jsx)(dp, {
-            value: Fp,
-            min: Tp,
-            max: zp,
-            step: Dp,
-            onChange: pp => {
-              if (Lp && pp > Up && Jp(!0), Lp && pp >= Up && Fp === Up) return;
-              const op = Lp ? Math.min(pp, Up) : pp;
-              Lp && op < Up && Jp(!1), yp.current = op, Ap(op), gp(op)
+          children: (0, oY.jsx)(DY, {
+            value: PY,
+            min: HY,
+            max: vY,
+            step: BY,
+            onChange: YY => {
+              if (wY && YY > KY && hY(!0), wY && YY >= KY && PY === KY) return;
+              const QY = wY ? Math.min(YY, KY) : YY;
+              wY && QY < KY && hY(!1), jY.current = QY, rY(QY), bY(QY)
             },
-            onChangeComplete: Sp && (() => {
-              Sp(yp.current)
+            onChangeComplete: LY && (() => {
+              LY(jY.current)
             }),
-            format: lp,
-            padStep: Cp,
-            disabled: ip
+            format: ZY,
+            padStep: FY,
+            disabled: xY
           })
-        }), Mp && (0, qp.jsx)("div", {
+        }), gY && (0, oY.jsx)("div", {
           className: "SettingNote",
-          children: Mp
+          children: gY
         })]
       })
     }
-    const Up = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const KY = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function rp(pp) {
-      var op;
-      return (null !== (op = String(pp).split(".")[1]) && void 0 !== op ? op : "").length
+    function eY(YY) {
+      var QY;
+      return (null !== (QY = String(YY).split(".")[1]) && void 0 !== QY ? QY : "").length
     }
 
-    function dp(pp) {
+    function DY(YY) {
       let {
-        value: op,
-        min: gp,
-        max: zp,
-        step: Op,
-        onChange: Dp,
-        orientation: ap,
-        reverse: Bp,
-        setIsChanging: Ip,
-        tooltip: lp,
-        labels: Cp,
-        handleLabel: ip,
-        format: dp,
-        onChangeStart: Vp,
-        onChangeComplete: vp,
-        padStep: Sp,
-        disabled: Rp = !1
-      } = pp;
-      const Fp = (0, Zp.useRef)(null),
-        Ap = (0, Zp.useRef)(null);
-      (0, Zp.useLayoutEffect)((() => {
-        var pp, op, gp;
-        const Zp = null !== (pp = null === (op = Fp.current) || void 0 === op ? void 0 : op.querySelector(".rangeslider")) && void 0 !== pp ? pp : null;
-        null === Zp || void 0 === Zp || Zp.setAttribute("data-pad-slider", ""), null === Zp || void 0 === Zp || Zp.setAttribute("data-pad-focusable", ""), null === Zp || void 0 === Zp || null === (gp = Zp.querySelector(".rangeslider__handle")) || void 0 === gp || gp.setAttribute("data-pad-slider-handle", ""), Ap.current = Zp
-      }), []), (0, Zp.useLayoutEffect)((() => {
-        var pp, op;
-        Rp ? null === (pp = Ap.current) || void 0 === pp || pp.setAttribute("aria-disabled", "true") : null === (op = Ap.current) || void 0 === op || op.removeAttribute("aria-disabled")
-      }), [Rp]);
-      const yp = Math.max(rp(Op), rp(gp)),
-        sp = pp => {
-          if (pp >= zp) return zp;
-          if (pp <= gp) return gp;
-          const op = Number((Math.round((pp - gp) / Op) * Op + gp).toFixed(yp));
-          return Math.min(zp, Math.max(gp, op))
+        value: QY,
+        min: bY,
+        max: vY,
+        step: qY,
+        onChange: BY,
+        orientation: VY,
+        reverse: yY,
+        setIsChanging: pY,
+        tooltip: ZY,
+        labels: FY,
+        handleLabel: xY,
+        format: DY,
+        onChangeStart: GY,
+        onChangeComplete: AY,
+        padStep: LY,
+        disabled: mY = !1
+      } = YY;
+      const PY = (0, lY.useRef)(null),
+        rY = (0, lY.useRef)(null);
+      (0, lY.useLayoutEffect)((() => {
+        var YY, QY, bY;
+        const lY = null !== (YY = null === (QY = PY.current) || void 0 === QY ? void 0 : QY.querySelector(".rangeslider")) && void 0 !== YY ? YY : null;
+        null === lY || void 0 === lY || lY.setAttribute("data-pad-slider", ""), null === lY || void 0 === lY || lY.setAttribute("data-pad-focusable", ""), null === lY || void 0 === lY || null === (bY = lY.querySelector(".rangeslider__handle")) || void 0 === bY || bY.setAttribute("data-pad-slider-handle", ""), rY.current = lY
+      }), []), (0, lY.useLayoutEffect)((() => {
+        var YY, QY;
+        mY ? null === (YY = rY.current) || void 0 === YY || YY.setAttribute("aria-disabled", "true") : null === (QY = rY.current) || void 0 === QY || QY.removeAttribute("aria-disabled")
+      }), [mY]);
+      const jY = Math.max(eY(qY), eY(bY)),
+        cY = YY => {
+          if (YY >= vY) return vY;
+          if (YY <= bY) return bY;
+          const QY = Number((Math.round((YY - bY) / qY) * qY + bY).toFixed(jY));
+          return Math.min(vY, Math.max(bY, QY))
         },
-        Jp = (0, Zp.useRef)(vp);
-      Jp.current = vp, (0, Zp.useEffect)((() => {
-        const pp = Fp.current;
-        if (!pp) return;
-        const op = pp => {
-          var op;
-          Up.has(pp.key) && (null === (op = Jp.current) || void 0 === op || op.call(Jp))
+        hY = (0, lY.useRef)(AY);
+      hY.current = AY, (0, lY.useEffect)((() => {
+        const YY = PY.current;
+        if (!YY) return;
+        const QY = YY => {
+          var QY;
+          KY.has(YY.key) && (null === (QY = hY.current) || void 0 === QY || QY.call(hY))
         };
-        return pp.addEventListener("keyup", op), () => {
-          pp.removeEventListener("keyup", op)
+        return YY.addEventListener("keyup", QY), () => {
+          YY.removeEventListener("keyup", QY)
         }
       }), []);
-      const Lp = (0, Zp.useRef)(null),
-        kp = (0, Zp.useRef)((() => {}));
-      kp.current = () => {
-        null === Ip || void 0 === Ip || Ip(!1), null === vp || void 0 === vp || vp()
-      }, (0, Zp.useLayoutEffect)((() => {
-        const pp = Lp.current,
-          op = Fp.current;
-        let gp = !1;
-        const Zp = () => {
-            pp.state.active && pp.handleEnd()
+      const wY = (0, lY.useRef)(null),
+        dY = (0, lY.useRef)((() => {}));
+      dY.current = () => {
+        null === pY || void 0 === pY || pY(!1), null === AY || void 0 === AY || AY()
+      }, (0, lY.useLayoutEffect)((() => {
+        const YY = wY.current,
+          QY = PY.current;
+        let bY = !1;
+        const lY = () => {
+            YY.state.active && YY.handleEnd()
           },
-          Tp = pp => {
-            gp = Array.from(pp.touches).some((pp => pp.target instanceof Node && op.contains(pp.target))), "touchcancel" !== pp.type || gp || Zp()
+          HY = YY => {
+            bY = Array.from(YY.touches).some((YY => YY.target instanceof Node && QY.contains(YY.target))), "touchcancel" !== YY.type || bY || lY()
           },
-          zp = () => {
-            gp || document.hasFocus() || Zp()
+          vY = () => {
+            bY || document.hasFocus() || lY()
           },
-          Op = pp => {
-            gp || pp.buttons !== 1 << [0, 2, 1][pp.button] || Zp()
+          qY = YY => {
+            bY || YY.buttons !== 1 << [0, 2, 1][YY.button] || lY()
           };
-        return op.addEventListener("touchstart", Tp, !0), op.addEventListener("touchend", Tp, !0), op.addEventListener("touchcancel", Tp, !0), window.addEventListener("blur", zp), document.addEventListener("mousedown", Op, !0), () => {
-          op.removeEventListener("touchstart", Tp, !0), op.removeEventListener("touchend", Tp, !0), op.removeEventListener("touchcancel", Tp, !0), window.removeEventListener("blur", zp), document.removeEventListener("mousedown", Op, !0), document.removeEventListener("mousemove", pp.handleDrag), document.removeEventListener("mouseup", pp.handleEnd), pp.state.active && kp.current()
+        return QY.addEventListener("touchstart", HY, !0), QY.addEventListener("touchend", HY, !0), QY.addEventListener("touchcancel", HY, !0), window.addEventListener("blur", vY), document.addEventListener("mousedown", qY, !0), () => {
+          QY.removeEventListener("touchstart", HY, !0), QY.removeEventListener("touchend", HY, !0), QY.removeEventListener("touchcancel", HY, !0), window.removeEventListener("blur", vY), document.removeEventListener("mousedown", qY, !0), document.removeEventListener("mousemove", YY.handleDrag), document.removeEventListener("mouseup", YY.handleEnd), YY.state.active && dY.current()
         }
       }), []);
-      const Mp = (0, Zp.useRef)(!1);
-      return (0, bp.h)(Ap, {
-        adjust: pp => {
-          if (Rp) return;
-          const Zp = null !== Sp && void 0 !== Sp ? Sp : Math.max(Op, Math.round((zp - gp) / 20 / Op) * Op),
-            Tp = sp(op + pp * Zp * (Bp ? -1 : 1));
-          Tp !== op && (null === Vp || void 0 === Vp || Vp(), Dp(Tp), null === vp || void 0 === vp || vp())
+      const gY = (0, lY.useRef)(!1);
+      return (0, fY.g)(rY, {
+        adjust: YY => {
+          if (mY) return;
+          const lY = null !== LY && void 0 !== LY ? LY : Math.max(qY, Math.round((vY - bY) / 20 / qY) * qY),
+            HY = cY(QY + YY * lY * (yY ? -1 : 1));
+          HY !== QY && (null === GY || void 0 === GY || GY(), BY(HY), null === AY || void 0 === AY || AY())
         },
-        setFraction: pp => {
-          if (Rp) return;
-          const Zp = sp(gp + (Bp ? 1 - pp : pp) * (zp - gp));
-          Zp !== op && (Mp.current || (Mp.current = !0, null === Vp || void 0 === Vp || Vp()), Dp(Zp))
+        setFraction: YY => {
+          if (mY) return;
+          const lY = cY(bY + (yY ? 1 - YY : YY) * (vY - bY));
+          lY !== QY && (gY.current || (gY.current = !0, null === GY || void 0 === GY || GY()), BY(lY))
         },
         endDrag: () => {
-          Mp.current && (Mp.current = !1, null === vp || void 0 === vp || vp())
+          gY.current && (gY.current = !1, null === AY || void 0 === AY || AY())
         }
-      }), (0, qp.jsx)("div", {
-        ref: Fp,
+      }), (0, oY.jsx)("div", {
+        ref: PY,
         style: {
           display: "contents"
         },
-        ...jp.d,
-        children: (0, qp.jsx)(Tp.b, {
-          ref: Lp,
-          value: op,
-          min: gp,
-          max: zp,
-          step: Op,
-          onChange: (pp, op) => {
-            if ("keydown" !== op.type) {
-              if ("mousemove" === op.type && 0 === op.buttons) return void Lp.current.handleEnd();
-              if (Lp.current.state.limit <= 0) return
+        ...CY.c,
+        children: (0, oY.jsx)(HY.c, {
+          ref: wY,
+          value: QY,
+          min: bY,
+          max: vY,
+          step: qY,
+          onChange: (YY, QY) => {
+            if ("keydown" !== QY.type) {
+              if ("mousemove" === QY.type && 0 === QY.buttons) return void wY.current.handleEnd();
+              if (wY.current.state.limit <= 0) return
             }
-            Dp(sp(pp))
+            BY(cY(YY))
           },
-          orientation: ap,
-          reverse: Bp,
-          tooltip: lp,
-          labels: Cp,
-          handleLabel: ip,
-          format: dp,
+          orientation: VY,
+          reverse: yY,
+          tooltip: ZY,
+          labels: FY,
+          handleLabel: xY,
+          format: DY,
           onChangeStart: () => {
-            null === Vp || void 0 === Vp || Vp(), null === Ip || void 0 === Ip || Ip(!0)
+            null === GY || void 0 === GY || GY(), null === pY || void 0 === pY || pY(!0)
           },
           onChangeComplete: () => {
-            kp.current()
+            dY.current()
           }
         })
       })
     }
-    async function Vp() {
-      const pp = Ip.NotificationProvider.showPromptPopup({
+    async function GY() {
+      const YY = pY.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -280,463 +280,463 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await pp.getResult() && (0, lp.reloadBloxd)()
+      !0 === await YY.getResult() && (0, ZY.reloadBloxd)()
     }
 
-    function vp(pp) {
+    function AY(YY) {
       let {
-        label: op,
-        options: gp,
-        value: Zp,
-        onChange: Tp,
-        circleInfoText: zp
-      } = pp;
-      return (0, qp.jsxs)("div", {
+        label: QY,
+        options: bY,
+        value: lY,
+        onChange: HY,
+        circleInfoText: vY
+      } = YY;
+      return (0, oY.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, qp.jsxs)("div", {
+        children: [(0, oY.jsxs)("div", {
           className: "SliderText",
-          children: [op, zp && (0, qp.jsx)(Op.c, {
+          children: [QY, vY && (0, oY.jsx)(qY.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: zp
+            hoverInfo: vY
           })]
-        }), (0, qp.jsx)(Dp.d, {
-          ariaLabel: op,
-          options: gp,
-          value: Zp,
-          onChange: Tp
+        }), (0, oY.jsx)(BY.e, {
+          ariaLabel: QY,
+          options: bY,
+          value: lY,
+          onChange: HY
         })]
       })
     }
   },
-  9317: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => po
+  9473: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => kY
     });
-    var Zp = gp(64),
-      Tp = gp(2030),
-      zp = gp(9230),
-      Op = gp(421),
-      Dp = gp(441),
-      ap = gp(2056),
-      Bp = gp(1962),
-      Ip = gp(2023),
-      lp = gp(1954),
-      bp = gp(1847),
-      jp = gp(2126),
-      qp = gp(4782),
-      Cp = gp(5412),
-      ip = gp(6689),
-      Up = gp(1437),
-      rp = gp(2011),
-      dp = gp(106),
-      Vp = gp(1521);
-    const vp = gp.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var Sp = gp(1396),
-      Rp = gp.n(Sp),
-      Fp = gp(1875),
-      Ap = gp(1840),
-      yp = gp(9224),
-      sp = gp(1620);
-    const Jp = (0, Zp.lazy)((() => Promise.all([gp.e(145), gp.e(104), gp.e(176), gp.e(175), gp.e(152), gp.e(711)]).then((() => gp(9264))).then((pp => ({
-      default: pp.ShaderPackPublishForm
+    var lY = bY(64),
+      HY = bY(1976),
+      vY = bY(9387),
+      qY = bY(425),
+      BY = bY(446),
+      VY = bY(1993),
+      yY = bY(1914),
+      pY = bY(1968),
+      ZY = bY(1900),
+      fY = bY(1792),
+      CY = bY(2057),
+      oY = bY(4734),
+      FY = bY(5314),
+      xY = bY(6722),
+      KY = bY(1440),
+      eY = bY(1956),
+      DY = bY(105),
+      GY = bY(1517);
+    const AY = bY.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
+    var LY = bY(1391),
+      mY = bY.n(LY),
+      PY = bY(1813),
+      rY = bY(1776),
+      jY = bY(9379),
+      cY = bY(1418);
+    const hY = (0, lY.lazy)((() => Promise.all([bY.e(145), bY.e(104), bY.e(176), bY.e(175), bY.e(152), bY.e(711)]).then((() => bY(9419))).then((YY => ({
+      default: YY.ShaderPackPublishForm
     })))));
 
-    function Lp(pp) {
+    function wY(YY) {
       let {
-        details: op,
-        owner: gp,
-        onChanged: Tp
-      } = pp;
+        details: QY,
+        owner: bY,
+        onChanged: HY
+      } = YY;
       const {
-        t: Op
-      } = (0, Vp.D)(), Dp = (0, Ip.useNavigatePreserveSearch)(), {
-        userContext: ap
-      } = (0, Up.d)(), [bp, jp] = (0, Zp.useState)(!1), [qp, Cp] = (0, Zp.useState)(null), [ip, dp] = (0, Zp.useState)(!1), {
-        packId: vp,
-        name: Sp,
-        description: Lp,
-        live: kp
-      } = op;
-      async function Mp(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp;
-        jp(!0), Cp(null);
+        t: qY
+      } = (0, GY.B)(), BY = (0, pY.useNavigatePreserveSearch)(), {
+        userContext: VY
+      } = (0, KY.c)(), [fY, CY] = (0, lY.useState)(!1), [oY, FY] = (0, lY.useState)(null), [xY, DY] = (0, lY.useState)(!1), {
+        packId: AY,
+        name: LY,
+        description: wY,
+        live: dY
+      } = QY;
+      async function gY(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HY;
+        CY(!0), FY(null);
         try {
-          await pp(), op()
-        } catch (gp) {
-          console.error("Failed to change a shader pack", gp), Cp((0, yp.u)(gp, Op, "shaderPackListing:ownerActionFailed"))
+          await YY(), QY()
+        } catch (bY) {
+          console.error("Failed to change a shader pack", bY), FY((0, jY.v)(bY, qY, "shaderPackListing:ownerActionFailed"))
         } finally {
-          jp(!1)
+          CY(!1)
         }
       }
-      const np = (0, yp.p)(ap);
-      return (0, sp.jsxs)("section", {
+      const zY = (0, jY.r)(VY);
+      return (0, cY.jsxs)("section", {
         className: "ShaderPackOwnerPanel",
-        children: [(0, sp.jsx)("h2", {
+        children: [(0, cY.jsx)("h2", {
           className: "ShaderPackSectionTitle",
-          children: Op("general:manage")
-        }), (0, yp.S)(gp, !(null === kp || void 0 === kp || !kp.renderId), Date.now(), Op).map((pp => (0, sp.jsxs)("div", {
-          className: Rp()("ShaderPackOwnerNotice", {
-            Warning: "warning" === pp.tone
+          children: qY("general:manage")
+        }), (0, jY.P)(bY, !(null === dY || void 0 === dY || !dY.renderId), Date.now(), qY).map((YY => (0, cY.jsxs)("div", {
+          className: mY()("ShaderPackOwnerNotice", {
+            Warning: "warning" === YY.tone
           }),
-          children: [(0, sp.jsx)(Fp.e, {
-            name: "warning" === pp.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, sp.jsxs)("div", {
-            children: [pp.text, pp.detail && (0, sp.jsx)("pre", {
+          children: [(0, cY.jsx)(PY.e, {
+            name: "warning" === YY.tone ? "triangle-exclamation" : "circle-info"
+          }), (0, cY.jsxs)("div", {
+            children: [YY.text, YY.detail && (0, cY.jsx)("pre", {
               className: "ShaderPackOwnerNoticeDetail",
-              children: pp.detail
+              children: YY.detail
             })]
           })]
-        }, pp.text))), op.ban && (0, sp.jsxs)("div", {
+        }, YY.text))), QY.ban && (0, cY.jsxs)("div", {
           className: "ShaderPackOwnerNotice Warning",
-          children: [(0, sp.jsx)(Fp.e, {
+          children: [(0, cY.jsx)(PY.e, {
             name: "ban"
-          }), (0, sp.jsxs)("div", {
-            children: ["Banned by ", op.ban.byName, " on ", new Date(op.ban.at).toLocaleString()]
+          }), (0, cY.jsxs)("div", {
+            children: ["Banned by ", QY.ban.byName, " on ", new Date(QY.ban.at).toLocaleString()]
           })]
-        }), qp && (0, sp.jsx)("div", {
+        }), oY && (0, cY.jsx)("div", {
           className: "ShaderPackOwnerError",
-          children: qp
-        }), (0, sp.jsxs)("div", {
+          children: oY
+        }), (0, cY.jsxs)("div", {
           className: "ShaderPackOwnerActions",
-          children: [(0, sp.jsxs)(lp.Y, {
-            disabled: bp,
+          children: [(0, cY.jsxs)(ZY.Y, {
+            disabled: fY,
             onClick: () => {
               !async function() {
-                const pp = await Ap.NotificationProvider.showInputPopup({
+                const YY = await rY.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:renameTitle",
-                  initialValue: Sp,
-                  maxLength: zp.A,
+                  initialValue: LY,
+                  maxLength: vY.F,
                   submitText: "general:save",
-                  validate: pp => pp.trim().length < zp.B ? Op("shaderPackListing:nameTooShort", {
-                    min: String(zp.B)
+                  validate: YY => YY.trim().length < vY.H ? qY("shaderPackListing:nameTooShort", {
+                    min: String(vY.H)
                   }) : null
                 }).getResult();
-                "notificationTornDown" !== pp && "submit" === (null === pp || void 0 === pp ? void 0 : pp.type) && pp.value.trim() !== Sp && await Mp((() => rp.d.updateShaderPack(ap, {
-                  packId: vp,
-                  name: pp.value.trim()
+                "notificationTornDown" !== YY && "submit" === (null === YY || void 0 === YY ? void 0 : YY.type) && YY.value.trim() !== LY && await gY((() => eY.c.updateShaderPack(VY, {
+                  packId: AY,
+                  name: YY.value.trim()
                 })))
               }()
             },
-            children: [(0, sp.jsx)(Fp.e, {
+            children: [(0, cY.jsx)(PY.e, {
               name: "pen"
-            }), " ", Op("shaderPackListing:rename")]
-          }), (0, sp.jsxs)(lp.Y, {
-            disabled: bp,
+            }), " ", qY("shaderPackListing:rename")]
+          }), (0, cY.jsxs)(ZY.Y, {
+            disabled: fY,
             onClick: () => {
               !async function() {
-                const pp = await Ap.NotificationProvider.showInputPopup({
+                const YY = await rY.NotificationProvider.showInputPopup({
                   title: "shaderPackListing:editDescription",
-                  initialValue: Lp,
-                  maxLength: zp.r,
+                  initialValue: wY,
+                  maxLength: vY.s,
                   multiline: !0,
                   allowEmptySubmit: !0,
                   submitText: "general:save"
                 }).getResult();
-                "notificationTornDown" !== pp && "submit" === (null === pp || void 0 === pp ? void 0 : pp.type) && pp.value.trim() !== Lp && await Mp((() => rp.d.updateShaderPack(ap, {
-                  packId: vp,
-                  description: pp.value.trim()
+                "notificationTornDown" !== YY && "submit" === (null === YY || void 0 === YY ? void 0 : YY.type) && YY.value.trim() !== wY && await gY((() => eY.c.updateShaderPack(VY, {
+                  packId: AY,
+                  description: YY.value.trim()
                 })))
               }()
             },
-            children: [(0, sp.jsx)(Fp.e, {
+            children: [(0, cY.jsx)(PY.e, {
               name: "file-lines"
-            }), " ", Op("shaderPackListing:editDescription")]
-          }), (0, sp.jsxs)(lp.Y, {
-            disabled: bp || gp.isBanned && !gp.listed,
+            }), " ", qY("shaderPackListing:editDescription")]
+          }), (0, cY.jsxs)(ZY.Y, {
+            disabled: fY || bY.isBanned && !bY.listed,
             onClick: () => {
-              Mp((() => rp.d.updateShaderPack(ap, {
-                packId: vp,
-                listed: !gp.listed
+              gY((() => eY.c.updateShaderPack(VY, {
+                packId: AY,
+                listed: !bY.listed
               })))
             },
-            children: [(0, sp.jsx)(Fp.e, {
-              name: gp.listed ? "eye-slash" : "eye"
-            }), " ", Op(gp.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !gp.isBanned && (0, sp.jsxs)(lp.d, {
-            disabled: bp,
+            children: [(0, cY.jsx)(PY.e, {
+              name: bY.listed ? "eye-slash" : "eye"
+            }), " ", qY(bY.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
+          }), !bY.isBanned && (0, cY.jsxs)(ZY.e, {
+            disabled: fY,
             onClick: () => {
-              dp(!ip)
+              DY(!xY)
             },
-            children: [(0, sp.jsx)(Fp.e, {
+            children: [(0, cY.jsx)(PY.e, {
               name: "upload"
-            }), " ", Op("shaderPackListing:uploadVersion")]
-          }), (0, sp.jsxs)(lp.V, {
-            disabled: bp || gp.isBanned,
+            }), " ", qY("shaderPackListing:uploadVersion")]
+          }), (0, cY.jsxs)(ZY.U, {
+            disabled: fY || bY.isBanned,
             onClick: () => {
               !async function() {
-                !0 === await Ap.NotificationProvider.showPromptPopup({
+                !0 === await rY.NotificationProvider.showPromptPopup({
                   title: "shaderPackListing:deleteTitle",
                   subtitle: "shaderPackListing:deleteSubtitle",
                   confirmText: "general:delete",
                   cancelText: "general:cancel",
                   destructive: !0
-                }).getResult() && await Mp((() => rp.d.deleteShaderPack(ap, vp)), (() => {
-                  Dp(`${yp.Q}?section=mine`, {
+                }).getResult() && await gY((() => eY.c.deleteShaderPack(VY, AY)), (() => {
+                  BY(`${jY.O}?section=mine`, {
                     replace: !0
                   })
                 }))
               }()
             },
-            children: [(0, sp.jsx)(Fp.e, {
+            children: [(0, cY.jsx)(PY.e, {
               name: "trash-can"
-            }), " ", Op("general:delete")]
-          }), np && (0, sp.jsxs)(lp.V, {
-            disabled: bp,
+            }), " ", qY("general:delete")]
+          }), zY && (0, cY.jsxs)(ZY.U, {
+            disabled: fY,
             onClick: () => {
-              Mp((() => rp.d.setShaderPackBanned(ap, vp, !gp.isBanned)))
+              gY((() => eY.c.setShaderPackBanned(VY, AY, !bY.isBanned)))
             },
-            children: [(0, sp.jsx)(Fp.e, {
-              name: gp.isBanned ? "circle-check" : "ban"
-            }), " ", gp.isBanned ? "Unban" : "Ban"]
+            children: [(0, cY.jsx)(PY.e, {
+              name: bY.isBanned ? "circle-check" : "ban"
+            }), " ", bY.isBanned ? "Unban" : "Ban"]
           })]
-        }), ip && (0, sp.jsx)(Zp.Suspense, {
-          fallback: (0, sp.jsx)(Bp.d, {}),
-          children: (0, sp.jsx)(Jp, {
+        }), xY && (0, cY.jsx)(lY.Suspense, {
+          fallback: (0, cY.jsx)(yY.d, {}),
+          children: (0, cY.jsx)(hY, {
             existing: {
-              packId: vp,
-              name: Sp,
-              description: Lp
+              packId: AY,
+              name: LY,
+              description: wY
             },
             onPublished: () => {
-              dp(!1), Tp()
+              DY(!1), HY()
             }
           })
         })]
       })
     }
-    var kp = gp(79),
-      Mp = gp(2550),
-      np = gp(1631),
-      Xp = gp(9330),
-      mp = gp(1531),
-      Wp = gp(9241),
-      cp = gp(9233),
-      Gp = gp(9258),
-      wp = gp(1607);
+    var dY = bY(84),
+      gY = bY(2494),
+      zY = bY(1598),
+      iY = bY(9484),
+      uY = bY(1521),
+      OY = bY(9397),
+      WY = bY(9389),
+      tY = bY(9412),
+      EY = bY(1587);
 
-    function Pp(pp) {
+    function UY(YY) {
       let {
-        item: op
-      } = pp;
+        item: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, Vp.D)(), [Tp] = (0, Wp.j)(), [Op, Dp] = (0, Zp.useState)(Tp), [ap, Bp] = (0, Zp.useState)(!1), [Ip, lp] = (0, Zp.useState)(!1), {
-        s3Url: bp
-      } = mp.clientSideServerUrls, {
-        width: jp,
-        height: qp
-      } = zp.t.large, Cp = (0, zp.v)(bp, op, Op, "large"), {
-        renderVersion: ip
-      } = op;
-      return (0, sp.jsxs)("div", {
+        t: bY
+      } = (0, GY.B)(), [HY] = (0, OY.l)(), [qY, BY] = (0, lY.useState)(HY), [VY, yY] = (0, lY.useState)(!1), [pY, ZY] = (0, lY.useState)(!1), {
+        s3Url: fY
+      } = uY.clientSideServerUrls, {
+        width: CY,
+        height: oY
+      } = vY.w.large, FY = (0, vY.A)(fY, QY, qY, "large"), {
+        renderVersion: xY
+      } = QY;
+      return (0, cY.jsxs)("div", {
         className: "ShaderPackPreviews",
-        children: [(0, sp.jsx)(Gp.e, {
-          selected: Op,
-          onSelect: pp => {
-            Dp(pp), Bp(!1)
+        children: [(0, cY.jsx)(tY.c, {
+          selected: qY,
+          onSelect: YY => {
+            BY(YY), yY(!1)
           },
-          imageUrl: pp => (0, zp.v)(bp, op, pp, "thumb")
-        }), (0, sp.jsxs)("div", {
+          imageUrl: YY => (0, vY.A)(fY, QY, YY, "thumb")
+        }), (0, cY.jsxs)("div", {
           className: "ShaderPackPreviewStage",
-          children: [!ap && (0, sp.jsxs)(wp.b, {
+          children: [!VY && (0, cY.jsxs)(EY.c, {
             as: "button",
             level: 3,
             surface: "raised",
             type: "button",
             className: "ShaderPackPreviewMain",
-            title: null === ip ? void 0 : gp("shaderPackListing:fullSize"),
-            disabled: null === ip,
+            title: null === xY ? void 0 : bY("shaderPackListing:fullSize"),
+            disabled: null === xY,
             onClick: () => {
-              lp(!0)
+              ZY(!0)
             },
-            children: [(0, sp.jsx)("img", {
-              src: Cp,
-              width: jp,
-              height: qp,
-              alt: gp(yp._[Op]),
+            children: [(0, cY.jsx)("img", {
+              src: FY,
+              width: CY,
+              height: oY,
+              alt: bY(jY.Z[qY]),
               draggable: !1
-            }), (0, sp.jsx)(cp.d, {
-              item: op
+            }), (0, cY.jsx)(WY.e, {
+              item: QY
             })]
-          }), !ap && null !== ip && (0, sp.jsxs)(Qp, {
+          }), !VY && null !== xY && (0, cY.jsxs)(nY, {
             side: "Right",
             onClick: () => {
-              Bp(!0)
+              yY(!0)
             },
-            children: [(0, sp.jsx)(Fp.e, {
+            children: [(0, cY.jsx)(PY.e, {
               name: "arrows-left-right"
-            }), " ", gp("shaderPackListing:compare")]
-          }), ap && null !== ip && (0, sp.jsx)(xp, {
-            item: op,
-            packUrl: Cp,
-            baselineUrl: (0, zp.q)(bp, ip, Op, "large")
-          }), ap && (0, sp.jsx)(Qp, {
+            }), " ", bY("shaderPackListing:compare")]
+          }), VY && null !== xY && (0, cY.jsx)(sY, {
+            item: QY,
+            packUrl: FY,
+            baselineUrl: (0, vY.q)(fY, xY, qY, "large")
+          }), VY && (0, cY.jsx)(nY, {
             side: "Left",
             onClick: () => {
-              Bp(!1)
+              yY(!1)
             },
-            children: gp("shaderPackListing:withPack")
-          }), ap && (0, sp.jsx)(Qp, {
+            children: bY("shaderPackListing:withPack")
+          }), VY && (0, cY.jsx)(nY, {
             side: "Right",
             onClick: () => {
-              Bp(!1)
+              yY(!1)
             },
-            children: gp("shaderPackListing:withoutPack")
+            children: bY("shaderPackListing:withoutPack")
           })]
-        }), Ip && (0, sp.jsx)(Hp, {
-          fullUrl: (0, zp.v)(bp, op, Op, "full"),
-          largeUrl: Cp,
-          alt: gp(yp._[Op]),
+        }), pY && (0, cY.jsx)(NY, {
+          fullUrl: (0, vY.A)(fY, QY, qY, "full"),
+          largeUrl: FY,
+          alt: bY(jY.Z[qY]),
           onClose: () => {
-            lp(!1)
+            ZY(!1)
           }
         })]
       })
     }
 
-    function Hp(pp) {
+    function NY(YY) {
       let {
-        fullUrl: op,
-        largeUrl: gp,
-        alt: Tp,
-        onClose: zp
-      } = pp;
-      const Op = (0, Zp.useRef)(null);
-      return (0, np.p)("popup", Op, zp), (0, Zp.useEffect)((() => {
-        function pp(pp) {
-          "Escape" === pp.key && (pp.stopPropagation(), zp())
+        fullUrl: QY,
+        largeUrl: bY,
+        alt: HY,
+        onClose: vY
+      } = YY;
+      const qY = (0, lY.useRef)(null);
+      return (0, zY.s)("popup", qY, vY), (0, lY.useEffect)((() => {
+        function YY(YY) {
+          "Escape" === YY.key && (YY.stopPropagation(), vY())
         }
-        return window.addEventListener("keydown", pp, !0), () => {
-          window.removeEventListener("keydown", pp, !0)
+        return window.addEventListener("keydown", YY, !0), () => {
+          window.removeEventListener("keydown", YY, !0)
         }
-      }), [zp]), (0, kp.createPortal)((0, sp.jsxs)("div", {
-        ref: Op,
+      }), [vY]), (0, dY.createPortal)((0, cY.jsxs)("div", {
+        ref: qY,
         className: "ShaderPackFullSize",
-        onClick: zp,
-        children: [(0, sp.jsx)("img", {
+        onClick: vY,
+        children: [(0, cY.jsx)("img", {
           className: "ShaderPackFullSizeImage",
-          src: op,
-          alt: Tp,
+          src: QY,
+          alt: HY,
           draggable: !1,
           style: {
-            backgroundImage: `url(${gp})`
+            backgroundImage: `url(${bY})`
           }
-        }), (0, sp.jsx)(lp.i, {
+        }), (0, cY.jsx)(ZY.j, {
           className: "ShaderPackFullSizeClose",
-          onClick: zp
+          onClick: vY
         })]
       }), document.body)
     }
-    const Yp = 5;
+    const IY = 5;
 
-    function xp(pp) {
+    function sY(YY) {
       let {
-        item: op,
-        packUrl: gp,
-        baselineUrl: Tp
-      } = pp;
+        item: QY,
+        packUrl: bY,
+        baselineUrl: HY
+      } = YY;
       const {
-        t: Op
-      } = (0, Vp.D)(), [Dp, ap] = (0, Zp.useState)(50), Bp = (0, Zp.useRef)(!1), Ip = (0, Zp.useRef)(null), {
-        width: lp,
-        height: bp
-      } = zp.t.large;
+        t: qY
+      } = (0, GY.B)(), [BY, VY] = (0, lY.useState)(50), yY = (0, lY.useRef)(!1), pY = (0, lY.useRef)(null), {
+        width: ZY,
+        height: fY
+      } = vY.w.large;
 
-      function jp(pp) {
-        ap((op => (0, Mp.c)(op + pp, 0, 100)))
+      function CY(YY) {
+        VY((QY => (0, gY.g)(QY + YY, 0, 100)))
       }
 
-      function qp(pp) {
-        const op = pp.currentTarget.getBoundingClientRect();
-        ap((0, Mp.c)((pp.clientX - op.left) / op.width * 100, 0, 100))
+      function oY(YY) {
+        const QY = YY.currentTarget.getBoundingClientRect();
+        VY((0, gY.g)((YY.clientX - QY.left) / QY.width * 100, 0, 100))
       }
-      return (0, Xp.h)(Ip, {
-        adjust: pp => {
-          jp(pp * Yp)
+      return (0, iY.g)(pY, {
+        adjust: YY => {
+          CY(YY * IY)
         },
-        setFraction: pp => {
-          ap(100 * pp)
+        setFraction: YY => {
+          VY(100 * YY)
         },
         endDrag: () => {}
-      }), (0, sp.jsxs)(wp.b, {
+      }), (0, cY.jsxs)(EY.c, {
         level: 3,
         surface: "raised",
-        ref: Ip,
+        ref: pY,
         className: "ShaderPackCompare",
         "data-pad-slider": "",
         "data-pad-focusable": "",
         role: "slider",
         tabIndex: 0,
-        "aria-label": Op("shaderPackListing:compare"),
+        "aria-label": qY("shaderPackListing:compare"),
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(Dp),
+        "aria-valuenow": Math.round(BY),
         style: {
-          "--split": `${Dp}%`
+          "--split": `${BY}%`
         },
-        onKeyDown: function(pp) {
-          const op = "ArrowLeft" === pp.key ? -Yp : "ArrowRight" === pp.key ? Yp : 0;
-          0 !== op && (pp.preventDefault(), jp(op))
+        onKeyDown: function(YY) {
+          const QY = "ArrowLeft" === YY.key ? -IY : "ArrowRight" === YY.key ? IY : 0;
+          0 !== QY && (YY.preventDefault(), CY(QY))
         },
-        onPointerDown: pp => {
-          Bp.current = !0, pp.currentTarget.setPointerCapture(pp.pointerId), qp(pp)
+        onPointerDown: YY => {
+          yY.current = !0, YY.currentTarget.setPointerCapture(YY.pointerId), oY(YY)
         },
-        onPointerMove: pp => {
-          Bp.current && qp(pp)
+        onPointerMove: YY => {
+          yY.current && oY(YY)
         },
         onPointerUp: () => {
-          Bp.current = !1
+          yY.current = !1
         },
         onPointerCancel: () => {
-          Bp.current = !1
+          yY.current = !1
         },
-        children: [(0, sp.jsx)("img", {
+        children: [(0, cY.jsx)("img", {
           className: "ShaderPackCompareBaseline",
-          src: Tp,
-          width: lp,
-          height: bp,
+          src: HY,
+          width: ZY,
+          height: fY,
           alt: "",
           draggable: !1,
           style: {
-            backgroundImage: `url(${gp})`
+            backgroundImage: `url(${bY})`
           }
-        }), (0, sp.jsx)("div", {
+        }), (0, cY.jsx)("div", {
           className: "ShaderPackCompareLine"
-        }), (0, sp.jsx)("img", {
+        }), (0, cY.jsx)("img", {
           className: "ShaderPackComparePack",
-          src: gp,
-          width: lp,
-          height: bp,
+          src: bY,
+          width: ZY,
+          height: fY,
           alt: "",
           draggable: !1
-        }), (0, sp.jsx)(cp.d, {
-          item: op,
+        }), (0, cY.jsx)(WY.e, {
+          item: QY,
           className: "ShaderPackCompareNotice"
         })]
       })
     }
 
-    function Qp(pp) {
+    function nY(YY) {
       let {
-        side: op,
-        onClick: gp,
-        children: Zp
-      } = pp;
-      return (0, sp.jsx)("button", {
+        side: QY,
+        onClick: bY,
+        children: lY
+      } = YY;
+      return (0, cY.jsx)("button", {
         type: "button",
-        className: `ShaderPackStageButton ${op}`,
-        onClick: gp,
-        children: (0, sp.jsx)("span", {
+        className: `ShaderPackStageButton ${QY}`,
+        onClick: bY,
+        children: (0, cY.jsx)("span", {
           className: "ShaderPackStageButtonFace SmallTextBold",
-          children: Zp
+          children: lY
         })
       })
     }
-    var Ep = gp(9338),
-      hp = gp(1064),
-      tp = gp(1144),
-      ep = gp(5617);
-    const fp = {
+    var MY = bY(9493),
+      aY = bY(1033),
+      XY = bY(1115),
+      TY = bY(5536);
+    const RY = {
       compiler: "shaderPack:compilerUnavailable",
       download: "shaderPackListing:useDownloadFailed",
       apiVersion: "shaderPackListing:useOtherApiVersion",
@@ -745,472 +745,472 @@ export const modules = {
       save: "shaderPack:saveFailed"
     };
 
-    function Kp(pp) {
+    function SY(YY) {
       const {
-        userContext: op
-      } = (0, Up.d)(), [Tp, zp] = (0, Zp.useState)(null), [Op, Dp] = (0, Zp.useState)(!1), [ap, Bp] = (0, Zp.useState)(!1), [Ip, lp] = (0, Zp.useState)(null), bp = null === pp || void 0 === pp ? void 0 : pp.packId, jp = null === pp || void 0 === pp ? void 0 : pp.sourceHash;
-      return (0, Zp.useEffect)((() => {
-        if (Dp(!1), lp(null), void 0 === bp) return;
-        let pp = !1;
-        return Promise.all([(0, dp.hasUsableWebGpuAdapter)(), (0, ep.c)()]).then((op => {
-          let [gp, Zp] = op;
-          var Tp;
-          pp || (zp(gp), Dp((null === Zp || void 0 === Zp || null === (Tp = Zp.listing) || void 0 === Tp ? void 0 : Tp.packId) === bp && Zp.listing.sourceHash === jp))
-        })).catch((op => {
-          console.error("Failed to check whether this shader pack can be used", op), pp || zp(!1)
+        userContext: QY
+      } = (0, KY.c)(), [HY, vY] = (0, lY.useState)(null), [qY, BY] = (0, lY.useState)(!1), [VY, yY] = (0, lY.useState)(!1), [pY, ZY] = (0, lY.useState)(null), fY = null === YY || void 0 === YY ? void 0 : YY.packId, CY = null === YY || void 0 === YY ? void 0 : YY.sourceHash;
+      return (0, lY.useEffect)((() => {
+        if (BY(!1), ZY(null), void 0 === fY) return;
+        let YY = !1;
+        return Promise.all([(0, DY.hasUsableWebGpuAdapter)(), (0, TY.g)()]).then((QY => {
+          let [bY, lY] = QY;
+          var HY;
+          YY || (vY(bY), BY((null === lY || void 0 === lY || null === (HY = lY.listing) || void 0 === HY ? void 0 : HY.packId) === fY && lY.listing.sourceHash === CY))
+        })).catch((QY => {
+          console.error("Failed to check whether this shader pack can be used", QY), YY || vY(!1)
         })), () => {
-          pp = !0
+          YY = !0
         }
-      }), [bp, jp]), {
-        webGpuUsable: Tp,
-        inUse: Op,
-        busy: ap,
-        errorKey: Ip,
+      }), [fY, CY]), {
+        webGpuUsable: HY,
+        inUse: qY,
+        busy: VY,
+        errorKey: pY,
         use: () => {
-          null !== pp && async function(pp) {
-            Bp(!0), lp(null);
+          null !== YY && async function(YY) {
+            yY(!0), ZY(null);
             try {
               const {
-                installListedShaderPack: Zp
-              } = await Promise.all([gp.e(104), gp.e(176), gp.e(175), gp.e(182)]).then((() => gp(42828))), Tp = await Zp({
-                packId: pp.packId,
-                sourceHash: pp.sourceHash,
-                name: pp.name,
-                ownerName: pp.ownerName,
-                description: pp.description
+                installListedShaderPack: lY
+              } = await Promise.all([bY.e(104), bY.e(176), bY.e(175), bY.e(182)]).then((() => bY(43085))), HY = await lY({
+                packId: YY.packId,
+                sourceHash: YY.sourceHash,
+                name: YY.name,
+                ownerName: YY.ownerName,
+                description: YY.description
               });
-              if ("failed" === Tp.kind) return void lp(fp[Tp.reason]);
-              Dp(!0), rp.d.recordShaderPackDownload(op, pp.packId).catch((pp => {
-                console.error("Failed to count a shader pack's download", pp)
-              })), (0, Ep.m)()
-            } catch (Zp) {
-              console.error("Failed to use the shader pack", Zp), lp("shaderPack:unexpectedError")
+              if ("failed" === HY.kind) return void ZY(RY[HY.reason]);
+              BY(!0), eY.c.recordShaderPackDownload(QY, YY.packId).catch((YY => {
+                console.error("Failed to count a shader pack's download", YY)
+              })), (0, MY.o)()
+            } catch (lY) {
+              console.error("Failed to use the shader pack", lY), ZY("shaderPack:unexpectedError")
             } finally {
-              Bp(!1)
+              yY(!1)
             }
-          }(pp)
+          }(YY)
         }
       }
     }
 
-    function Np(pp) {
+    function JY(YY) {
       let {
-        packUse: op
-      } = pp;
+        packUse: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, Vp.D)(), {
-        webGpuUsable: Zp,
-        inUse: Tp,
-        busy: zp,
-        errorKey: Op,
-        use: Dp
-      } = op, ap = (0, tp.c)(), Bp = Tp && !ap;
-      return (0, sp.jsxs)("div", {
+        t: bY
+      } = (0, GY.B)(), {
+        webGpuUsable: lY,
+        inUse: HY,
+        busy: vY,
+        errorKey: qY,
+        use: BY
+      } = QY, VY = (0, XY.e)(), yY = HY && !VY;
+      return (0, cY.jsxs)("div", {
         className: "ShaderPackUse",
-        children: [(0, sp.jsxs)(lp.m, {
-          disabled: !0 !== Zp || Tp || ap,
-          loading: zp,
-          onClick: Dp,
-          children: [(0, sp.jsx)(Fp.e, {
-            name: Bp ? "check" : "download"
-          }), " ", gp(Bp ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), ap && (0, sp.jsx)("div", {
+        children: [(0, cY.jsxs)(ZY.n, {
+          disabled: !0 !== lY || HY || VY,
+          loading: vY,
+          onClick: BY,
+          children: [(0, cY.jsx)(PY.e, {
+            name: yY ? "check" : "download"
+          }), " ", bY(yY ? "shaderPackListing:inUse" : "shaderPackListing:use")]
+        }), VY && (0, cY.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: gp("shaderPack:pausedOnIos")
-        }), !ap && !1 === Zp && (0, sp.jsx)("div", {
+          children: bY("shaderPack:pausedOnIos")
+        }), !VY && !1 === lY && (0, cY.jsx)("div", {
           className: "ShaderPackUseNote",
-          children: gp((0, hp.m)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), Op && (0, sp.jsx)("div", {
+          children: bY((0, aY.l)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
+        }), qY && (0, cY.jsx)("div", {
           className: "ShaderPackUseNote Error",
-          children: gp(Op)
+          children: bY(qY)
         })]
       })
     }
 
-    function po() {
-      var pp;
+    function kY() {
+      var YY;
       const {
-        t: op
-      } = (0, Vp.D)(), gp = (0, Ip.useNavigatePreserveSearch)(), {
-        packId: zp
-      } = (0, Tp.x)(), {
-        userContext: Op,
-        isUserContextUpdating: Dp
-      } = (0, Up.d)(), [bp, qp] = (0, Zp.useState)(null), [Cp, dp] = (0, Zp.useState)(null), [vp, Sp] = (0, Zp.useState)(0), Rp = (0, Zp.useRef)(0);
+        t: QY
+      } = (0, GY.B)(), bY = (0, pY.useNavigatePreserveSearch)(), {
+        packId: vY
+      } = (0, HY.B)(), {
+        userContext: qY,
+        isUserContextUpdating: BY
+      } = (0, KY.c)(), [fY, oY] = (0, lY.useState)(null), [FY, DY] = (0, lY.useState)(null), [AY, LY] = (0, lY.useState)(0), mY = (0, lY.useRef)(0);
 
-      function Fp() {
-        var pp;
-        null !== (pp = (0, Ip.getPreviousLocation)()) && void 0 !== pp && pp.startsWith(yp.Q) ? gp(-1) : gp(yp.Q)
-      }(0, ip.e)(Fp), (0, Wp.d)(), (0, Zp.useEffect)((() => {
-        if (Dp || void 0 === zp) return;
-        const pp = ++Rp.current;
-        dp(null), rp.d.getShaderPack(Op, zp).then((op => {
-          Rp.current === pp && qp(op)
-        })).catch((op => {
-          Rp.current === pp && (console.error("Failed to get the shader pack", op), qp(null), dp({
-            error: op
+      function PY() {
+        var YY;
+        null !== (YY = (0, pY.getPreviousLocation)()) && void 0 !== YY && YY.startsWith(jY.O) ? bY(-1) : bY(jY.O)
+      }(0, xY.b)(PY), (0, OY.d)(), (0, lY.useEffect)((() => {
+        if (BY || void 0 === vY) return;
+        const YY = ++mY.current;
+        DY(null), eY.c.getShaderPack(qY, vY).then((QY => {
+          mY.current === YY && oY(QY)
+        })).catch((QY => {
+          mY.current === YY && (console.error("Failed to get the shader pack", QY), oY(null), DY({
+            error: QY
           }))
         }))
-      }), [zp, Op, Dp, vp]);
-      const Ap = () => {
-          Sp((pp => pp + 1))
+      }), [vY, qY, BY, AY]);
+      const rY = () => {
+          LY((YY => YY + 1))
         },
-        Jp = (null === bp || void 0 === bp ? void 0 : bp.packId) === zp ? bp : null,
-        kp = (0, Wp.n)(),
-        Mp = Kp(null !== (pp = null === Jp || void 0 === Jp ? void 0 : Jp.live) && void 0 !== pp ? pp : null),
-        np = null !== Jp && void 0 !== Jp && Jp.live ? (0, sp.jsx)(oo, {
-          item: Jp.live,
-          favourites: kp,
-          packUse: Mp
+        hY = (null === fY || void 0 === fY ? void 0 : fY.packId) === vY ? fY : null,
+        dY = (0, OY.p)(),
+        gY = SY(null !== (YY = null === hY || void 0 === hY ? void 0 : hY.live) && void 0 !== YY ? YY : null),
+        zY = null !== hY && void 0 !== hY && hY.live ? (0, cY.jsx)(YQ, {
+          item: hY.live,
+          favourites: dY,
+          packUse: gY
         }) : null;
-      return (0, sp.jsxs)("article", {
+      return (0, cY.jsxs)("article", {
         className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== Jp && (0, sp.jsx)(jp.c, {
-          meta: (0, ap._)(Jp.name)
-        }), (0, sp.jsx)(lp.b, {
-          onClick: Fp,
-          children: op("shaderPackListing:backToPacks")
-        }), null === Jp && null === Cp && (0, sp.jsx)("div", {
+        children: [null !== hY && (0, cY.jsx)(CY.e, {
+          meta: (0, VY.R)(hY.name)
+        }), (0, cY.jsx)(ZY.c, {
+          onClick: PY,
+          children: QY("shaderPackListing:backToPacks")
+        }), null === hY && null === FY && (0, cY.jsx)("div", {
           className: "ShaderPackInformationMessage",
-          children: (0, sp.jsx)(Bp.d, {})
-        }), null !== Cp && (0, sp.jsxs)("div", {
+          children: (0, cY.jsx)(yY.d, {})
+        }), null !== FY && (0, cY.jsxs)("div", {
           className: "ShaderPackInformationMessage",
-          children: [(0, yp.u)(Cp.error, op, "shaderPackListing:loadPackFailed"), (0, sp.jsx)(lp.d, {
-            onClick: Ap,
-            children: op("general:tryAgain")
+          children: [(0, jY.v)(FY.error, QY, "shaderPackListing:loadPackFailed"), (0, cY.jsx)(ZY.e, {
+            onClick: rY,
+            children: QY("general:tryAgain")
           })]
-        }), null !== Jp && null === Cp && (0, sp.jsxs)("div", {
+        }), null !== hY && null === FY && (0, cY.jsxs)("div", {
           className: "ShaderPackInformationBody",
-          children: [(0, sp.jsxs)("header", {
+          children: [(0, cY.jsxs)("header", {
             className: "ShaderPackInformationHeader",
-            children: [(0, sp.jsx)("h1", {
+            children: [(0, cY.jsx)("h1", {
               className: "FullyFancyText",
-              children: Jp.name
-            }), np]
-          }), Jp.live && (0, sp.jsx)(Pp, {
-            item: Jp.live
-          }), Jp.live && (0, sp.jsx)(go, {
-            item: Jp.live,
-            ownerPreview: Jp.ownerPreview,
-            bloxdhubSlug: Jp.bloxdhubSlug,
-            actions: np
-          }), Jp.owner && (0, sp.jsx)(Lp, {
-            details: Jp,
-            owner: Jp.owner,
-            onChanged: Ap
+              children: hY.name
+            }), zY]
+          }), hY.live && (0, cY.jsx)(UY, {
+            item: hY.live
+          }), hY.live && (0, cY.jsx)(QQ, {
+            item: hY.live,
+            ownerPreview: hY.ownerPreview,
+            bloxdhubSlug: hY.bloxdhubSlug,
+            actions: zY
+          }), hY.owner && (0, cY.jsx)(wY, {
+            details: hY,
+            owner: hY.owner,
+            onChanged: rY
           })]
         })]
       })
     }
 
-    function oo(pp) {
+    function YQ(YY) {
       let {
-        item: op,
-        favourites: gp,
-        packUse: Zp
-      } = pp;
-      const Tp = gp.isFavourite(op.packId);
-      return (0, sp.jsxs)("div", {
+        item: QY,
+        favourites: bY,
+        packUse: lY
+      } = YY;
+      const HY = bY.isFavourite(QY.packId);
+      return (0, cY.jsxs)("div", {
         className: "ShaderPackInformationActions",
-        children: [dp.featureFlags.settings.canUseShaderPacks && (0, sp.jsx)(Np, {
-          packUse: Zp
-        }), (0, sp.jsx)(lp.B, {
+        children: [DY.featureFlags.settings.canUseShaderPacks && (0, cY.jsx)(JY, {
+          packUse: lY
+        }), (0, cY.jsx)(ZY.B, {
           className: "ShaderPackInformationLike",
           onClick: () => {
-            gp.toggle(op.packId)
+            bY.toggle(QY.packId)
           },
-          isLiked: !0 === Tp,
-          isLoading: null === Tp
+          isLiked: !0 === HY,
+          isLoading: null === HY
         })]
       })
     }
 
-    function go(pp) {
+    function QQ(YY) {
       let {
-        item: op,
-        ownerPreview: gp,
-        bloxdhubSlug: Zp,
-        actions: Tp
-      } = pp;
+        item: QY,
+        ownerPreview: bY,
+        bloxdhubSlug: lY,
+        actions: HY
+      } = YY;
       const {
-        t: Dp
-      } = (0, Vp.D)(), ap = (0, Cp.p)(), Bp = null === Zp ? null : (0, zp.d)(Zp);
-      return (0, sp.jsxs)("div", {
+        t: BY
+      } = (0, GY.B)(), VY = (0, FY.q)(), yY = null === lY ? null : (0, vY.d)(lY);
+      return (0, cY.jsxs)("div", {
         className: "ShaderPackFacts",
-        children: [op.description && (0, sp.jsx)("p", {
+        children: [QY.description && (0, cY.jsx)("p", {
           className: "ShaderPackDescription",
-          children: op.description
-        }), (0, sp.jsxs)("div", {
+          children: QY.description
+        }), (0, cY.jsxs)("div", {
           className: "ShaderPackFeatureList",
-          children: [(null !== gp || null !== Bp) && (0, sp.jsx)("div", {
+          children: [(null !== bY || null !== yY) && (0, cY.jsx)("div", {
             className: "ShaderPackAuthor",
-            children: null !== gp ? (0, sp.jsxs)(sp.Fragment, {
-              children: [(0, sp.jsx)(qp.g, {
-                playerSocialPreview: gp,
+            children: null !== bY ? (0, cY.jsxs)(cY.Fragment, {
+              children: [(0, cY.jsx)(oY.f, {
+                playerSocialPreview: bY,
                 showLocation: !1,
                 linkToProfile: !0
-              }), null !== Bp && (0, sp.jsx)("a", {
+              }), null !== yY && (0, cY.jsx)("a", {
                 className: "ShaderPackBloxdhubLogo",
-                href: Bp,
+                href: yY,
                 target: "_blank",
                 rel: "noopener noreferrer",
-                children: (0, sp.jsx)("img", {
-                  src: vp,
-                  alt: zp.b
+                children: (0, cY.jsx)("img", {
+                  src: AY,
+                  alt: vY.b
                 })
               })]
-            }) : (0, sp.jsxs)("a", {
+            }) : (0, cY.jsxs)("a", {
               className: "ShaderPackBloxdhubName",
-              href: Bp,
+              href: yY,
               target: "_blank",
               rel: "noopener noreferrer",
-              children: [zp.b, (0, sp.jsx)("img", {
-                src: vp,
+              children: [vY.b, (0, cY.jsx)("img", {
+                src: AY,
                 alt: ""
               })]
             })
-          }), yp.x.filter((pp => op.features.includes(pp))).map((pp => (0, sp.jsx)(Ip.LinkPreserveSearch, {
+          }), jY.z.filter((YY => QY.features.includes(YY))).map((YY => (0, cY.jsx)(pY.LinkPreserveSearch, {
             className: "ShaderPackFeature",
-            to: (0, yp.F)(pp),
-            children: Dp(yp.H[pp])
-          }, pp)))]
-        }), Tp, (0, sp.jsxs)("dl", {
+            to: (0, jY.I)(YY),
+            children: BY(jY.J[YY])
+          }, YY)))]
+        }), HY, (0, cY.jsxs)("dl", {
           className: "ShaderPackFactList",
-          children: [(0, sp.jsxs)("div", {
-            children: [(0, sp.jsx)("dt", {
-              children: Dp("shaderPackListing:downloads")
-            }), (0, sp.jsx)("dd", {
-              children: (0, Op.H)(op.downloads)
+          children: [(0, cY.jsxs)("div", {
+            children: [(0, cY.jsx)("dt", {
+              children: BY("shaderPackListing:downloads")
+            }), (0, cY.jsx)("dd", {
+              children: (0, qY.J)(QY.downloads)
             })]
-          }), (0, sp.jsx)(Zo, {
-            label: Dp("shaderPackListing:updated"),
-            time: op.listedUpdatedAt,
-            now: ap
-          }), (0, sp.jsx)(Zo, {
-            label: Dp("shaderPackListing:created"),
-            time: op.publishedAt,
-            now: ap
-          }), null !== op.gpuCost && (0, sp.jsxs)("div", {
-            children: [(0, sp.jsx)("dt", {
-              children: Dp("shaderPackListing:lag")
-            }), (0, sp.jsx)("dd", {
-              children: Dp("shaderPackListing:lagPercent", {
-                percent: String((0, yp.N)(op.gpuCost))
+          }), (0, cY.jsx)(bQ, {
+            label: BY("shaderPackListing:updated"),
+            time: QY.listedUpdatedAt,
+            now: VY
+          }), (0, cY.jsx)(bQ, {
+            label: BY("shaderPackListing:created"),
+            time: QY.publishedAt,
+            now: VY
+          }), null !== QY.gpuCost && (0, cY.jsxs)("div", {
+            children: [(0, cY.jsx)("dt", {
+              children: BY("shaderPackListing:lag")
+            }), (0, cY.jsx)("dd", {
+              children: BY("shaderPackListing:lagPercent", {
+                percent: String((0, jY.N)(QY.gpuCost))
               })
             })]
-          }), (0, sp.jsxs)("div", {
-            children: [(0, sp.jsx)("dt", {
-              children: Dp("shaderPackListing:size")
-            }), (0, sp.jsx)("dd", {
-              children: Dp("shaderPackListing:sizeValue", {
-                kilobytes: String((0, yp.K)(op.sourceBytes))
+          }), (0, cY.jsxs)("div", {
+            children: [(0, cY.jsx)("dt", {
+              children: BY("shaderPackListing:size")
+            }), (0, cY.jsx)("dd", {
+              children: BY("shaderPackListing:sizeValue", {
+                kilobytes: String((0, jY.M)(QY.sourceBytes))
               })
             })]
-          }), (0, sp.jsxs)("div", {
-            children: [(0, sp.jsx)("dt", {
-              children: Dp("shaderPackListing:files")
-            }), (0, sp.jsx)("dd", {
-              children: op.fileCount
+          }), (0, cY.jsxs)("div", {
+            children: [(0, cY.jsx)("dt", {
+              children: BY("shaderPackListing:files")
+            }), (0, cY.jsx)("dd", {
+              children: QY.fileCount
             })]
           })]
         })]
       })
     }
 
-    function Zo(pp) {
+    function bQ(YY) {
       let {
-        label: op,
-        time: gp,
-        now: Zp
-      } = pp;
+        label: QY,
+        time: bY,
+        now: lY
+      } = YY;
       const {
-        t: Tp,
-        selectedLanguage: zp
-      } = (0, Vp.D)(), Op = new Date(gp);
-      let ap = Op.toLocaleDateString();
-      if (Zp - gp <= 30 * Dp.l) {
-        const pp = (0, Vp.o)(zp.code, "shaderPackListing:timeAgo");
-        ap = Tp("shaderPackListing:timeAgo", {
-          time: (0, Dp.bb)(pp, gp, Zp)
+        t: HY,
+        selectedLanguage: vY
+      } = (0, GY.B)(), qY = new Date(bY);
+      let VY = qY.toLocaleDateString();
+      if (lY - bY <= 30 * BY.i) {
+        const YY = (0, GY.p)(vY.code, "shaderPackListing:timeAgo");
+        VY = HY("shaderPackListing:timeAgo", {
+          time: (0, BY.bb)(YY, bY, lY)
         })
       }
-      return (0, sp.jsx)(bp.d, {
-        tooltipInner: Op.toLocaleString(),
-        children: (0, sp.jsxs)("div", {
-          children: [(0, sp.jsx)("dt", {
-            children: op
-          }), (0, sp.jsx)("dd", {
-            children: ap
+      return (0, cY.jsx)(fY.g, {
+        tooltipInner: qY.toLocaleString(),
+        children: (0, cY.jsxs)("div", {
+          children: [(0, cY.jsx)("dt", {
+            children: QY
+          }), (0, cY.jsx)("dd", {
+            children: VY
           })]
         })
       })
     }
   },
-  9233: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp
+  9389: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1521),
-      Op = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1517),
+      qY = bY(1418);
 
-    function Dp(pp) {
+    function BY(YY) {
       let {
-        item: op,
-        className: gp
-      } = pp;
+        item: QY,
+        className: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, zp.D)();
-      return null === op.renderId || op.previewsOutdated ? (0, Op.jsx)("div", {
-        className: Tp()("ShaderPackPreviewsNotice", gp),
-        children: (0, Op.jsx)("span", {
-          children: Zp(null === op.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: lY
+      } = (0, vY.B)();
+      return null === QY.renderId || QY.previewsOutdated ? (0, qY.jsx)("div", {
+        className: HY()("ShaderPackPreviewsNotice", bY),
+        children: (0, qY.jsx)("span", {
+          children: lY(null === QY.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  9258: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Bp
+  9412: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => yY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(9230),
-      Op = gp(1521),
-      Dp = gp(9224),
-      ap = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(9387),
+      qY = bY(1517),
+      BY = bY(9379),
+      VY = bY(1418);
 
-    function Bp(pp) {
+    function yY(YY) {
       let {
-        selected: op,
-        onSelect: gp,
-        imageUrl: Zp
-      } = pp;
+        selected: QY,
+        onSelect: bY,
+        imageUrl: lY
+      } = YY;
       const {
-        t: Bp
-      } = (0, Op.D)();
-      return (0, ap.jsx)("div", {
+        t: yY
+      } = (0, qY.B)();
+      return (0, VY.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: zp.F.map((pp => {
-          const zp = Zp(pp);
-          return (0, ap.jsxs)("button", {
+        children: vY.I.map((YY => {
+          const vY = lY(YY);
+          return (0, VY.jsxs)("button", {
             type: "button",
-            "aria-pressed": pp === op,
-            className: Tp()("ShaderPackViewOption", {
-              Selected: pp === op
+            "aria-pressed": YY === QY,
+            className: HY()("ShaderPackViewOption", {
+              Selected: YY === QY
             }),
             onClick: () => {
-              gp(pp)
+              bY(YY)
             },
-            children: [null !== zp && (0, ap.jsx)("img", {
-              src: zp,
+            children: [null !== vY && (0, VY.jsx)("img", {
+              src: vY,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, ap.jsx)("span", {
+            }), (0, VY.jsx)("span", {
               className: "SmallTextBold",
-              children: Bp(Dp._[pp])
+              children: yY(BY.Z[YY])
             })]
-          }, pp)
+          }, YY)
         }))
       })
     }
   },
-  9364: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      h: () => lp
+  9520: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY,
+      g: () => ZY
     });
-    var Zp = gp(64);
-    const Tp = "data-tab-swipe-ignore",
-      zp = {
-        [Tp]: ""
+    var lY = bY(64);
+    const HY = "data-tab-swipe-ignore",
+      vY = {
+        [HY]: ""
       },
-      Op = 60,
-      Dp = 2.5,
-      ap = 700,
-      Bp = 24,
-      Ip = `input, textarea, select, [contenteditable], [${Tp}]`;
+      qY = 60,
+      BY = 2.5,
+      VY = 700,
+      yY = 24,
+      pY = `input, textarea, select, [contenteditable], [${HY}]`;
 
-    function lp(pp, op, gp) {
-      const Tp = (0, Zp.useRef)(gp);
-      Tp.current = gp, (0, Zp.useEffect)((() => {
-        const gp = pp.current;
-        if (!op || null === gp) return;
-        let Zp = null;
-        const zp = pp => {
-            Zp = null;
-            const op = pp.touches[0];
-            1 !== pp.touches.length || !(pp.target instanceof Element) || op.clientX < Bp || op.clientX > window.innerWidth - Bp || null !== pp.target.closest(Ip) || (Zp = {
-              x: op.clientX,
-              y: op.clientY,
-              time: pp.timeStamp,
-              target: pp.target
+    function ZY(YY, QY, bY) {
+      const HY = (0, lY.useRef)(bY);
+      HY.current = bY, (0, lY.useEffect)((() => {
+        const bY = YY.current;
+        if (!QY || null === bY) return;
+        let lY = null;
+        const vY = YY => {
+            lY = null;
+            const QY = YY.touches[0];
+            1 !== YY.touches.length || !(YY.target instanceof Element) || QY.clientX < yY || QY.clientX > window.innerWidth - yY || null !== YY.target.closest(pY) || (lY = {
+              x: QY.clientX,
+              y: QY.clientY,
+              time: YY.timeStamp,
+              target: YY.target
             })
           },
-          lp = pp => {
-            const op = Zp;
-            if (Zp = null, null === op || pp.touches.length > 0 || pp.timeStamp - op.time > ap) return;
-            const zp = pp.changedTouches[0],
-              Bp = zp.clientX - op.x,
-              Ip = zp.clientY - op.y;
-            Math.abs(Bp) >= Op && Math.abs(Bp) >= Dp * Math.abs(Ip) && ! function(pp, op) {
-              for (let gp = pp; null !== gp && gp !== op; gp = gp.parentElement)
-                if (gp.scrollWidth > gp.clientWidth + 1) {
-                  const pp = getComputedStyle(gp).overflowX;
-                  if ("auto" === pp || "scroll" === pp) return !0
+          ZY = YY => {
+            const QY = lY;
+            if (lY = null, null === QY || YY.touches.length > 0 || YY.timeStamp - QY.time > VY) return;
+            const vY = YY.changedTouches[0],
+              yY = vY.clientX - QY.x,
+              pY = vY.clientY - QY.y;
+            Math.abs(yY) >= qY && Math.abs(yY) >= BY * Math.abs(pY) && ! function(YY, QY) {
+              for (let bY = YY; null !== bY && bY !== QY; bY = bY.parentElement)
+                if (bY.scrollWidth > bY.clientWidth + 1) {
+                  const YY = getComputedStyle(bY).overflowX;
+                  if ("auto" === YY || "scroll" === YY) return !0
                 } return !1
-            }(op.target, gp) && Tp.current(Bp < 0 ? 1 : -1)
+            }(QY.target, bY) && HY.current(yY < 0 ? 1 : -1)
           },
-          bp = () => {
-            Zp = null
+          fY = () => {
+            lY = null
           };
-        return gp.addEventListener("touchstart", zp, {
+        return bY.addEventListener("touchstart", vY, {
           passive: !0
-        }), gp.addEventListener("touchend", lp, {
+        }), bY.addEventListener("touchend", ZY, {
           passive: !0
-        }), gp.addEventListener("touchcancel", bp, {
+        }), bY.addEventListener("touchcancel", fY, {
           passive: !0
         }), () => {
-          gp.removeEventListener("touchstart", zp), gp.removeEventListener("touchend", lp), gp.removeEventListener("touchcancel", bp)
+          bY.removeEventListener("touchstart", vY), bY.removeEventListener("touchend", ZY), bY.removeEventListener("touchcancel", fY)
         }
-      }), [pp, op])
+      }), [YY, QY])
     }
   },
-  9330: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      h: () => Op
+  9484: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY,
+      g: () => qY
     });
-    var Zp = gp(64);
-    const Tp = new WeakMap,
-      zp = pp => {
-        var op;
-        const gp = pp.closest("[data-pad-slider]");
-        return gp && null !== (op = Tp.get(gp)) && void 0 !== op ? op : null
+    var lY = bY(64);
+    const HY = new WeakMap,
+      vY = YY => {
+        var QY;
+        const bY = YY.closest("[data-pad-slider]");
+        return bY && null !== (QY = HY.get(bY)) && void 0 !== QY ? QY : null
       },
-      Op = (pp, op) => {
-        const gp = (0, Zp.useRef)(op);
-        gp.current = op, (0, Zp.useEffect)((() => {
-          if (pp.current) return ((pp, op) => (Tp.set(pp, op), () => {
-            Tp.get(pp) === op && Tp.delete(pp)
-          }))(pp.current, {
-            adjust: pp => {
-              gp.current.adjust(pp)
+      qY = (YY, QY) => {
+        const bY = (0, lY.useRef)(QY);
+        bY.current = QY, (0, lY.useEffect)((() => {
+          if (YY.current) return ((YY, QY) => (HY.set(YY, QY), () => {
+            HY.get(YY) === QY && HY.delete(YY)
+          }))(YY.current, {
+            adjust: YY => {
+              bY.current.adjust(YY)
             },
-            setFraction: pp => {
-              gp.current.setFraction(pp)
+            setFraction: YY => {
+              bY.current.setFraction(YY)
             },
             endDrag: () => {
-              gp.current.endDrag()
+              bY.current.endDrag()
             }
           })
-        }), [pp])
+        }), [YY])
       }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

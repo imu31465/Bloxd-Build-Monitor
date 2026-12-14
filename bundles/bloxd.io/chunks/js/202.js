@@ -1,491 +1,491 @@
 export const id = 202;
 export const ids = [202];
 export const modules = {
-  41491: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ip,
-      f: () => rp,
-      h: () => jp,
-      k: () => Vp,
-      m: () => bp,
-      n: () => dp,
-      q: () => Up
+  41701: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => xY,
+      g: () => eY,
+      j: () => CY,
+      n: () => GY,
+      p: () => fY,
+      t: () => DY,
+      x: () => KY
     });
-    var Zp = gp(38201),
-      Tp = gp(4273),
-      zp = gp(4281),
-      Op = gp(11654),
-      Dp = gp(1946),
-      ap = gp(41109),
-      Bp = gp(64),
-      Ip = gp(79),
-      lp = gp(1620);
+    var lY = bY(38365),
+      HY = bY(4196),
+      vY = bY(4204),
+      qY = bY(11844),
+      BY = bY(1897),
+      VY = bY(41315),
+      yY = bY(64),
+      pY = bY(84),
+      ZY = bY(1418);
 
-    function bp() {
-      var pp;
-      return (0, Dp.h)(Tp.c, (0, Tp.C)()), (0, lp.jsx)(lp.Fragment, {
-        children: null === (pp = (0, Tp.C)()) || void 0 === pp ? void 0 : pp.content
+    function fY() {
+      var YY;
+      return (0, BY.f)(HY.g, (0, HY.I)()), (0, ZY.jsx)(ZY.Fragment, {
+        children: null === (YY = (0, HY.I)()) || void 0 === YY ? void 0 : YY.content
       })
     }
 
-    function jp(pp) {
-      var op;
+    function CY(YY) {
+      var QY;
       let {
-        show: gp
-      } = pp;
-      (0, Dp.h)(Tp.c, (0, Tp.C)());
-      const ap = null === (op = (0, Tp.C)()) || void 0 === op ? void 0 : op.menu;
-      return (0, Bp.useEffect)((() => {
-        var pp;
-        gp || (null === ap || void 0 === ap || null === (pp = ap.onClose) || void 0 === pp || pp.call(ap), (0, zp.p)())
-      }), [gp, ap]), (0, Bp.useEffect)((() => gp ? (0, Op.d)(zp.y, zp.g) : void 0), [gp]), (0, lp.jsx)(Zp.e, {
-        showing: gp,
+        show: bY
+      } = YY;
+      (0, BY.f)(HY.g, (0, HY.I)());
+      const VY = null === (QY = (0, HY.I)()) || void 0 === QY ? void 0 : QY.menu;
+      return (0, yY.useEffect)((() => {
+        var YY;
+        bY || (null === VY || void 0 === VY || null === (YY = VY.onClose) || void 0 === YY || YY.call(VY), (0, vY.l)())
+      }), [bY, VY]), (0, yY.useEffect)((() => bY ? (0, qY.f)(vY.v, vY.e) : void 0), [bY]), (0, ZY.jsx)(lY.b, {
+        showing: bY,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ap || void 0 === ap ? void 0 : ap.content
+        children: null === VY || void 0 === VY ? void 0 : VY.content
       })
     }
-    const qp = new Map;
+    const oY = new Map;
 
-    function Cp(pp) {
-      let op = qp.get(pp);
-      return op || (op = new ap.d, qp.set(pp, op)), op
+    function FY(YY) {
+      let QY = oY.get(YY);
+      return QY || (QY = new VY.e, oY.set(YY, QY)), QY
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        placement: op = "bottom"
-      } = pp;
-      const gp = (0, Bp.useRef)(null);
-      return (0, Bp.useLayoutEffect)((() => Cp(op).claim(gp.current)), [op]), (0, lp.jsx)("div", {
-        ref: gp,
-        id: `clientGameHud-${op}`,
+        placement: QY = "bottom"
+      } = YY;
+      const bY = (0, yY.useRef)(null);
+      return (0, yY.useLayoutEffect)((() => FY(QY).claim(bY.current)), [QY]), (0, ZY.jsx)("div", {
+        ref: bY,
+        id: `clientGameHud-${QY}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Up(pp) {
-      return (0, ap.e)(Cp(pp))
+    function KY(YY) {
+      return (0, VY.h)(FY(YY))
     }
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        children: op,
-        placement: gp = "bottom"
-      } = pp;
-      const Zp = Up(gp);
-      return Zp ? (0, Ip.createPortal)(op, Zp) : null
+        children: QY,
+        placement: bY = "bottom"
+      } = YY;
+      const lY = KY(bY);
+      return lY ? (0, pY.createPortal)(QY, lY) : null
     }
-    const dp = new ap.d;
+    const DY = new VY.e;
 
-    function Vp() {
-      const pp = (0, ap.e)(dp);
-      return (0, lp.jsx)("div", {
+    function GY() {
+      const YY = (0, VY.h)(DY);
+      return (0, ZY.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === pp ? void 0 : {
-          "--top-hud-floor": `${pp}px`
+        style: null === YY ? void 0 : {
+          "--top-hud-floor": `${YY}px`
         },
-        children: (0, lp.jsx)(ip, {
+        children: (0, ZY.jsx)(xY, {
           placement: "topCentre"
         })
       })
     }
   },
-  38201: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp
+  38365: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    var Zp = gp(6657),
-      Tp = gp(6651);
+    var lY = bY(6691),
+      HY = bY(6673);
 
-    function zp(pp) {
+    function vY(YY) {
       let {
-        children: op,
-        showing: gp,
-        globallyUniqueKey: zp,
-        alwaysMountChildren: Op = !1,
-        doGameplayStartStopOnShow: Dp = !0,
-        keepsMovement: ap = !1
-      } = pp;
-      return (0, Tp.d)(!0, gp, zp, ap), (0, Zp.e)(Dp, gp), gp || Op ? op : null
+        children: QY,
+        showing: bY,
+        globallyUniqueKey: vY,
+        alwaysMountChildren: qY = !1,
+        doGameplayStartStopOnShow: BY = !0,
+        keepsMovement: VY = !1
+      } = YY;
+      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
     }
   },
-  38592: (pp, op, gp) => {
-    gp.d(op, {
-      D: () => vp,
-      G: () => bp,
-      I: () => Ap,
-      d: () => rp,
-      e: () => Up,
-      i: () => Cp,
-      j: () => ip,
-      n: () => ap,
-      o: () => Bp,
-      q: () => Ip,
-      u: () => lp,
-      y: () => dp,
-      z: () => Vp
+  38720: (YY, QY, bY) => {
+    bY.d(QY, {
+      B: () => DY,
+      D: () => GY,
+      H: () => AY,
+      J: () => fY,
+      N: () => rY,
+      d: () => eY,
+      e: () => KY,
+      h: () => FY,
+      l: () => xY,
+      p: () => VY,
+      t: () => yY,
+      x: () => pY,
+      y: () => ZY
     });
-    var Zp = gp(64),
-      Tp = gp(4870),
-      zp = gp(4344),
-      Op = gp(20),
-      Dp = gp(6386);
-    const ap = 8,
-      Bp = "InGameHeaderContainer",
-      Ip = "TopRightElements",
-      lp = "TopRightAlerts";
+    var lY = bY(64),
+      HY = bY(4809),
+      vY = bY(4293),
+      qY = bY(18),
+      BY = bY(6335);
+    const VY = 8,
+      yY = "InGameHeaderContainer",
+      pY = "TopRightElements",
+      ZY = "TopRightAlerts";
 
-    function bp(pp) {
-      const [op] = (0, Tp.c)(), [gp, zp] = (0, Zp.useState)(!1);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const op = document.querySelector(`.${Bp}`),
-          gp = document.querySelector(`.${Ip}`),
-          Zp = () => {
-            const Zp = pp.getBoundingClientRect(),
-              Tp = op ? op.getBoundingClientRect().right : 0,
-              Op = gp ? gp.getBoundingClientRect().left : window.innerWidth,
-              Dp = Zp.left < Tp + ap,
-              Bp = Zp.right > Op - ap;
-            zp(Dp || Bp)
+    function fY(YY) {
+      const [QY] = (0, HY.c)(), [bY, vY] = (0, lY.useState)(!1);
+      return (0, lY.useLayoutEffect)((() => {
+        if (!YY) return;
+        const QY = document.querySelector(`.${yY}`),
+          bY = document.querySelector(`.${pY}`),
+          lY = () => {
+            const lY = YY.getBoundingClientRect(),
+              HY = QY ? QY.getBoundingClientRect().right : 0,
+              qY = bY ? bY.getBoundingClientRect().left : window.innerWidth,
+              BY = lY.left < HY + VY,
+              yY = lY.right > qY - VY;
+            vY(BY || yY)
           };
-        Zp();
-        const Tp = new ResizeObserver(Zp);
-        return Tp.observe(pp), op && Tp.observe(op), gp && Tp.observe(gp), () => {
-          Tp.disconnect()
+        lY();
+        const HY = new ResizeObserver(lY);
+        return HY.observe(YY), QY && HY.observe(QY), bY && HY.observe(bY), () => {
+          HY.disconnect()
         }
-      }), [pp, op]), gp
+      }), [YY, QY]), bY
     }
-    const jp = `.InGameUi .${Bp}`,
-      qp = [jp, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Cp = `.InGameUi .${Ip}`,
-      ip = `${Cp} .${Dp.b}`,
-      Up = "cornerPushed",
-      rp = 1e3;
+    const CY = `.InGameUi .${yY}`,
+      oY = [CY, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      FY = `.InGameUi .${pY}`,
+      xY = `${FY} .${BY.b}`,
+      KY = "cornerPushed",
+      eY = 1e3;
 
-    function dp(pp, op, gp) {
-      for (const Zp of gp) op.includes(Zp) || pp.observe(Zp);
-      for (const Zp of op) gp.includes(Zp) || pp.unobserve(Zp);
-      return gp
-    }
-
-    function Vp(pp, op) {
-      return Sp(pp).some((pp => Rp(pp, op)))
+    function DY(YY, QY, bY) {
+      for (const lY of bY) QY.includes(lY) || YY.observe(lY);
+      for (const lY of QY) bY.includes(lY) || YY.unobserve(lY);
+      return bY
     }
 
-    function vp(pp, op) {
-      return Sp(pp).some((pp => {
-        var gp;
-        return pp.getBoundingClientRect().bottom > op.top && 0 !== (null === (gp = pp.closest(`.${Dp.g}-exit`)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().height) && Rp(pp, op)
+    function GY(YY, QY) {
+      return LY(YY).some((YY => mY(YY, QY)))
+    }
+
+    function AY(YY, QY) {
+      return LY(YY).some((YY => {
+        var bY;
+        return YY.getBoundingClientRect().bottom > QY.top && 0 !== (null === (bY = YY.closest(`.${BY.f}-exit`)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().height) && mY(YY, QY)
       }))
     }
 
-    function Sp(pp) {
-      return Array.from(pp.querySelectorAll(`:scope > .${Dp.g} .NotificationToast`))
+    function LY(YY) {
+      return Array.from(YY.querySelectorAll(`:scope > .${BY.f} .NotificationToast`))
     }
 
-    function Rp(pp, op) {
-      const gp = pp.getBoundingClientRect(),
-        Zp = new DOMMatrixReadOnly(getComputedStyle(pp).transform).m41;
-      return gp.width > 0 && op.left < gp.right - Zp + ap && op.right > gp.left - Zp - ap
+    function mY(YY, QY) {
+      const bY = YY.getBoundingClientRect(),
+        lY = new DOMMatrixReadOnly(getComputedStyle(YY).transform).m41;
+      return bY.width > 0 && QY.left < bY.right - lY + VY && QY.right > bY.left - lY - VY
     }
-    const Fp = {
+    const PY = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function Ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp,
-        gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Dp, Bp] = (0, Zp.useState)(Fp), Ip = (0, Zp.useRef)(null);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const Zp = new ResizeObserver((() => {
-          Sp()
+    function rY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY,
+        bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        HY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [BY, yY] = (0, lY.useState)(PY), pY = (0, lY.useRef)(null);
+      return (0, lY.useLayoutEffect)((() => {
+        if (!YY) return;
+        const lY = new ResizeObserver((() => {
+          LY()
         }));
-        Zp.observe(pp), op && op !== pp && Zp.observe(op);
-        let Dp = [],
-          bp = null;
+        lY.observe(YY), QY && QY !== YY && lY.observe(QY);
+        let BY = [],
+          fY = null;
 
-        function Up(pp, op, gp) {
-          Bp((Zp => Zp.top === pp && Zp.bottom === op && Zp.belowToasts === gp ? Zp : {
-            top: pp,
-            bottom: op,
-            belowToasts: gp
+        function KY(YY, QY, bY) {
+          yY((lY => lY.top === YY && lY.bottom === QY && lY.belowToasts === bY ? lY : {
+            top: YY,
+            bottom: QY,
+            belowToasts: bY
           }))
         }
 
-        function vp(pp) {
-          var gp, Zp;
-          const Tp = null !== (gp = null === op || void 0 === op || null === (Zp = op.offsetParent) || void 0 === Zp ? void 0 : Zp.getBoundingClientRect().top) && void 0 !== gp ? gp : 0;
-          return Math.ceil(pp + ap / 2) - Math.round(Tp)
+        function AY(YY) {
+          var bY, lY;
+          const HY = null !== (bY = null === QY || void 0 === QY || null === (lY = QY.offsetParent) || void 0 === lY ? void 0 : lY.getBoundingClientRect().top) && void 0 !== bY ? bY : 0;
+          return Math.ceil(YY + VY / 2) - Math.round(HY)
         }
 
-        function Sp() {
-          var op;
-          const zp = pp.getBoundingClientRect(),
-            Op = Math.ceil(zp.bottom),
-            Bp = function() {
-              var pp, op;
-              const gp = qp.map((pp => document.querySelector(pp))).filter((pp => null !== pp));
-              bp = Tp ? document.querySelector(ip) : null;
-              const zp = null === (pp = bp) || void 0 === pp ? void 0 : pp.closest(Cp),
-                Op = null === (op = bp) || void 0 === op ? void 0 : op.closest(`.${lp}`);
-              return Dp = dp(Zp, Dp, bp && zp && Op ? [...gp, bp, zp, Op] : gp), gp
+        function LY() {
+          var QY;
+          const vY = YY.getBoundingClientRect(),
+            qY = Math.ceil(vY.bottom),
+            yY = function() {
+              var YY, QY;
+              const bY = oY.map((YY => document.querySelector(YY))).filter((YY => null !== YY));
+              fY = HY ? document.querySelector(xY) : null;
+              const vY = null === (YY = fY) || void 0 === YY ? void 0 : YY.closest(FY),
+                qY = null === (QY = fY) || void 0 === QY ? void 0 : QY.closest(`.${ZY}`);
+              return BY = DY(lY, BY, fY && vY && qY ? [...bY, fY, vY, qY] : bY), bY
             }(),
-            Ip = function(pp) {
-              if (!bp) return null;
-              const op = bp.getBoundingClientRect();
-              return op.height <= 0 ? null : Vp(bp, pp) ? vp(op.bottom) : null
-            }(zp),
-            rp = Bp.filter((pp => {
-              const op = pp.getBoundingClientRect();
-              return op.width > 0 && op.height > 0 && zp.left < op.right + ap && zp.right > op.left - ap
+            pY = function(YY) {
+              if (!fY) return null;
+              const QY = fY.getBoundingClientRect();
+              return QY.height <= 0 ? null : GY(fY, YY) ? AY(QY.bottom) : null
+            }(vY),
+            eY = yY.filter((YY => {
+              const QY = YY.getBoundingClientRect();
+              return QY.width > 0 && QY.height > 0 && vY.left < QY.right + VY && vY.right > QY.left - VY
             }));
-          if (0 === rp.length && !gp) return void Up(null, Op, Ip);
-          const Sp = Bp.find((pp => pp.matches(jp)));
-          Up(vp(Math.max(null !== (op = null === Sp || void 0 === Sp ? void 0 : Sp.getBoundingClientRect().bottom) && void 0 !== op ? op : 0, ...rp.map((pp => pp.getBoundingClientRect().bottom)))), Op, Ip)
+          if (0 === eY.length && !bY) return void KY(null, qY, pY);
+          const LY = yY.find((YY => YY.matches(CY)));
+          KY(AY(Math.max(null !== (QY = null === LY || void 0 === LY ? void 0 : LY.getBoundingClientRect().bottom) && void 0 !== QY ? QY : 0, ...eY.map((YY => YY.getBoundingClientRect().bottom)))), qY, pY)
         }
-        Ip.current = Sp;
-        const Rp = setInterval(Sp, rp);
-        Sp(), window.addEventListener("resize", Sp);
-        const Fp = (0, Op.f)(zp.f, Sp);
+        pY.current = LY;
+        const mY = setInterval(LY, eY);
+        LY(), window.addEventListener("resize", LY);
+        const PY = (0, qY.p)(vY.f, LY);
         return () => {
-          Ip.current = null, Zp.disconnect(), clearInterval(Rp), window.removeEventListener("resize", Sp), Fp()
+          pY.current = null, lY.disconnect(), clearInterval(mY), window.removeEventListener("resize", LY), PY()
         }
-      }), [pp, op, gp, Tp]), (0, Zp.useLayoutEffect)((() => {
-        var pp;
-        null === (pp = Ip.current) || void 0 === pp || pp.call(Ip)
-      }), [Dp.top, Dp.belowToasts]), Dp
+      }), [YY, QY, bY, HY]), (0, lY.useLayoutEffect)((() => {
+        var YY;
+        null === (YY = pY.current) || void 0 === YY || YY.call(pY)
+      }), [BY.top, BY.belowToasts]), BY
     }
   },
-  41516: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      e: () => Tp,
-      i: () => zp
+  41727: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY,
+      e: () => HY,
+      f: () => vY
     });
-    var Zp = gp(64);
+    var lY = bY(64);
 
-    function Tp(pp) {
-      return Dp(pp, ap)
+    function HY(YY) {
+      return BY(YY, VY)
     }
 
-    function zp(pp) {
-      return Dp(pp, Bp)
+    function vY(YY) {
+      return BY(YY, yY)
     }
 
-    function Op(pp) {
-      return `${Math.floor(pp/60)}:${String(pp%60).padStart(2,"0")}`
+    function qY(YY) {
+      return `${Math.floor(YY/60)}:${String(YY%60).padStart(2,"0")}`
     }
 
-    function Dp(pp, op) {
-      const [, gp] = (0, Zp.useState)(null);
-      return (0, Zp.useEffect)((() => {
-        if (0 === pp) return;
-        const Zp = window.setInterval((() => {
-          const Zp = op(pp);
-          gp((op => (null === op || void 0 === op ? void 0 : op.endsAt) === pp && op.value === Zp ? op : {
-            endsAt: pp,
-            value: Zp
+    function BY(YY, QY) {
+      const [, bY] = (0, lY.useState)(null);
+      return (0, lY.useEffect)((() => {
+        if (0 === YY) return;
+        const lY = window.setInterval((() => {
+          const lY = QY(YY);
+          bY((QY => (null === QY || void 0 === QY ? void 0 : QY.endsAt) === YY && QY.value === lY ? QY : {
+            endsAt: YY,
+            value: lY
           }))
         }), 250);
         return () => {
-          window.clearInterval(Zp)
+          window.clearInterval(lY)
         }
-      }), [pp, op]), op(pp)
+      }), [YY, QY]), QY(YY)
     }
 
-    function ap(pp) {
-      return (pp - performance.now()) / 1e3
+    function VY(YY) {
+      return (YY - performance.now()) / 1e3
     }
 
-    function Bp(pp) {
-      return Math.max(0, Math.ceil(ap(pp)))
+    function yY(YY) {
+      return Math.max(0, Math.ceil(VY(YY)))
     }
   },
-  11654: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      d: () => Tp
+  11844: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY,
+      f: () => HY
     });
-    let Zp = null;
-    const Tp = function(pp) {
-        const op = {
-          cycle: pp,
+    let lY = null;
+    const HY = function(YY) {
+        const QY = {
+          cycle: YY,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zp = op, () => {
-          Zp === op && (Zp = null)
+        return lY = QY, () => {
+          lY === QY && (lY = null)
         }
       },
-      zp = () => {
-        var pp;
-        return null !== (pp = Zp) && void 0 !== pp && pp.canCycle() ? Zp.cycle : null
+      vY = () => {
+        var YY;
+        return null !== (YY = lY) && void 0 !== YY && YY.canCycle() ? lY.cycle : null
       }
   },
-  65280: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      h: () => zp
+  65576: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY,
+      f: () => vY
     });
-    const Zp = 1 / .6,
-      Tp = {
+    const lY = 1 / .6,
+      HY = {
         kind: "smokePuff"
       };
-    class zp {
-      constructor(pp, op, gp) {
-        this.style = pp, this.capacity = op, this.half = gp, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vY {
+      constructor(YY, QY, bY) {
+        this.style = YY, this.capacity = QY, this.half = bY, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(pp, op, gp) {
-        var Zp;
-        let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (gp === this.lastFrame) return !1;
-        if (this.lastFrame = gp, this.hidden) return !0;
+      emit(YY, QY, bY) {
+        var lY;
+        let HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (bY === this.lastFrame) return !1;
+        if (this.lastFrame = bY, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const zp = null !== (Zp = this.particles) && void 0 !== Zp ? Zp : this.make(pp, op, gp);
-        return zp && (zp.moveTo(op, this.half), zp.emit(Tp)), !0
+        const vY = null !== (lY = this.particles) && void 0 !== lY ? lY : this.make(YY, QY, bY);
+        return vY && (vY.moveTo(QY, this.half), vY.emit(HY)), !0
       }
-      make(pp, op, gp) {
-        if (gp - this.failedFrame < this.retryFrames && gp >= this.failedFrame) return null;
-        const zp = pp.createParticles(function(pp, op) {
-          var gp;
+      make(YY, QY, bY) {
+        if (bY - this.failedFrame < this.retryFrames && bY >= this.failedFrame) return null;
+        const vY = YY.createParticles(function(YY, QY) {
+          var bY;
           const [
-            [zp, Op, Dp],
-            [ap, Bp, Ip]
-          ] = pp.colours, [lp, bp] = "number" === typeof pp.alpha ? [pp.alpha, pp.alpha] : pp.alpha, jp = {
-            minColor: [zp, Op, Dp, lp],
-            maxColor: [ap, Bp, Ip, bp]
-          }, qp = [{
+            [vY, qY, BY],
+            [VY, yY, pY]
+          ] = YY.colours, [ZY, fY] = "number" === typeof YY.alpha ? [YY.alpha, YY.alpha] : YY.alpha, CY = {
+            minColor: [vY, qY, BY, ZY],
+            maxColor: [VY, yY, pY, fY]
+          }, oY = [{
             timeFraction: 0,
-            ...jp
+            ...CY
           }];
-          return pp.hold && qp.push({
-            timeFraction: pp.hold,
-            ...jp
-          }), qp.push({
+          return YY.hold && oY.push({
+            timeFraction: YY.hold,
+            ...CY
+          }), oY.push({
             timeFraction: 1,
-            minColor: [zp, Op, Dp, 0],
-            maxColor: [ap, Bp, Ip, 0]
+            minColor: [vY, qY, BY, 0],
+            maxColor: [VY, yY, pY, 0]
           }), {
-            texture: null !== (gp = pp.texture) && void 0 !== gp ? gp : pp.soft ? Tp : "square_particle",
-            capacity: op,
-            minLifeTime: pp.life[0] / Zp,
-            maxLifeTime: pp.life[1] / Zp,
-            minEmitPower: pp.power[0] * Zp,
-            maxEmitPower: pp.power[1] * Zp,
-            minSize: pp.size[0],
-            maxSize: pp.size[1],
+            texture: null !== (bY = YY.texture) && void 0 !== bY ? bY : YY.soft ? HY : "square_particle",
+            capacity: QY,
+            minLifeTime: YY.life[0] / lY,
+            maxLifeTime: YY.life[1] / lY,
+            minEmitPower: YY.power[0] * lY,
+            maxEmitPower: YY.power[1] * lY,
+            minSize: YY.size[0],
+            maxSize: YY.size[1],
             emitRate: 0,
-            gravity: [0, pp.lift * Zp * Zp, 0],
-            dir1: [-pp.spread, 1, -pp.spread],
-            dir2: [pp.spread, 1, pp.spread],
-            colorGradients: qp,
-            blendMode: pp.blendMode
+            gravity: [0, YY.lift * lY * lY, 0],
+            dir1: [-YY.spread, 1, -YY.spread],
+            dir2: [YY.spread, 1, YY.spread],
+            colorGradients: oY,
+            blendMode: YY.blendMode
           }
         }(this.style, this.capacity), {
-          pos: op,
+          pos: QY,
           half: this.half
         });
-        return zp.isLive() ? (this.retryFrames = 0, this.particles = zp, zp) : (zp.dispose(), this.failedFrame = gp, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return vY.isLive() ? (this.retryFrames = 0, this.particles = vY, vY) : (vY.dispose(), this.failedFrame = bY, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var pp;
-        null === (pp = this.particles) || void 0 === pp || pp.stop(), this.particles = null, this.retryFrames = 0
+        var YY;
+        null === (YY = this.particles) || void 0 === YY || YY.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  65764: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
+  66068: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    var Zp = gp(106);
-    class Tp {
-      constructor(pp, op) {
-        this.api = pp, this.style = op, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, Zp.isMobile)() ? op.touch : op.desktop;
+    var lY = bY(105);
+    class HY {
+      constructor(YY, QY) {
+        this.api = YY, this.style = QY, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, lY.isMobile)() ? QY.touch : QY.desktop;
         const {
-          half: gp,
-          low: Tp,
-          high: zp
-        } = op.box;
-        this.boxHalfExtents = [gp, (zp - Tp) / 2, gp]
+          half: bY,
+          low: HY,
+          high: vY
+        } = QY.box;
+        this.boxHalfExtents = [bY, (vY - HY) / 2, bY]
       }
-      onAfterRender(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const gp = performance.now(),
-          Zp = 0 === this.lastMs ? 0 : Math.min(gp - this.lastMs, 250) / 1e3;
-        this.lastMs = gp;
+      onAfterRender(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const bY = performance.now(),
+          lY = 0 === this.lastMs ? 0 : Math.min(bY - this.lastMs, 250) / 1e3;
+        this.lastMs = bY;
         const {
-          half: Tp,
-          low: zp,
-          high: Op
-        } = this.style.box, Dp = Math.hypot(pp[0] - this.last[0], pp[1] - this.last[1], pp[2] - this.last[2]) > Tp;
-        if (this.last[0] = pp[0], this.last[1] = pp[1], this.last[2] = pp[2], Dp && this.dispose(), (Dp || gp >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = gp + 250, this.roofed = this.hasRoof(pp)), !this.api.particlesEnabled()) return void this.dispose();
-        const ap = this.tier.perS * op;
-        if (this.roofed || ap <= 0) return void(this.budget = 0);
-        const Bp = this.at;
-        let Ip;
-        Bp[0] = pp[0], Bp[1] = pp[1] + (zp + Op) / 2, Bp[2] = pp[2], this.system ? (this.budget = Math.min(this.budget + ap * Zp, ap / 4), Ip = Math.floor(this.budget), this.budget -= Ip) : (this.system = this.api.createParticles({
+          half: HY,
+          low: vY,
+          high: qY
+        } = this.style.box, BY = Math.hypot(YY[0] - this.last[0], YY[1] - this.last[1], YY[2] - this.last[2]) > HY;
+        if (this.last[0] = YY[0], this.last[1] = YY[1], this.last[2] = YY[2], BY && this.dispose(), (BY || bY >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = bY + 250, this.roofed = this.hasRoof(YY)), !this.api.particlesEnabled()) return void this.dispose();
+        const VY = this.tier.perS * QY;
+        if (this.roofed || VY <= 0) return void(this.budget = 0);
+        const yY = this.at;
+        let pY;
+        yY[0] = YY[0], yY[1] = YY[1] + (vY + qY) / 2, yY[2] = YY[2], this.system ? (this.budget = Math.min(this.budget + VY * lY, VY / 4), pY = Math.floor(this.budget), this.budget -= pY) : (this.system = this.api.createParticles({
           ...this.style.particles,
           capacity: this.tier.capacity,
           emitRate: 0
         }, {
-          pos: Bp,
+          pos: yY,
           half: this.boxHalfExtents
-        }), Ip = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), Ip > 0 && (this.system.moveTo(Bp, this.boxHalfExtents), this.system.emit(Ip))
+        }), pY = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), pY > 0 && (this.system.moveTo(yY, this.boxHalfExtents), this.system.emit(pY))
       }
       isRoofed() {
         return this.roofed
       }
       dispose() {
-        var pp;
-        null === (pp = this.system) || void 0 === pp || pp.dispose(), this.system = null
+        var YY;
+        null === (YY = this.system) || void 0 === YY || YY.dispose(), this.system = null
       }
-      hasRoof(pp) {
-        let [op, gp, Zp] = pp;
-        const Tp = Math.floor(op),
-          zp = Math.floor(Zp);
-        let Op = 0;
-        for (let Dp = Math.floor(gp) + 1; Dp <= Math.floor(gp) + this.style.box.high; Dp++)
-          if (Op = this.api.isSolidToPlayerBlockId(this.api.getBlockId(Tp, Dp, zp)) ? Op + 1 : 0, Op >= this.style.roofThickness) return !0;
+      hasRoof(YY) {
+        let [QY, bY, lY] = YY;
+        const HY = Math.floor(QY),
+          vY = Math.floor(lY);
+        let qY = 0;
+        for (let BY = Math.floor(bY) + 1; BY <= Math.floor(bY) + this.style.box.high; BY++)
+          if (qY = this.api.isSolidToPlayerBlockId(this.api.getBlockId(HY, BY, vY)) ? qY + 1 : 0, qY >= this.style.roofThickness) return !0;
         return !1
       }
     }
   },
-  65772: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => lp,
-      d: () => ap
+  66075: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => ZY,
+      d: () => VY
     });
-    var Zp = gp(3944),
-      Tp = gp(65280);
+    var lY = bY(3848),
+      HY = bY(65576);
 
-    function zp(pp, op, gp, Zp) {
-      let [Tp, zp, Op] = pp;
+    function vY(YY, QY, bY, lY) {
+      let [HY, vY, qY] = YY;
       return [{
         timeFraction: 0,
-        minColor: [Tp, zp, Op, 0]
+        minColor: [HY, vY, qY, 0]
       }, {
-        timeFraction: gp,
-        minColor: [Tp, zp, Op, op]
+        timeFraction: bY,
+        minColor: [HY, vY, qY, QY]
       }, {
-        timeFraction: Zp,
-        minColor: [Tp, zp, Op, op]
+        timeFraction: lY,
+        minColor: [HY, vY, qY, QY]
       }, {
         timeFraction: 1,
-        minColor: [Tp, zp, Op, 0]
+        minColor: [HY, vY, qY, 0]
       }]
     }
-    const Op = [8, 12],
-      Dp = .3,
-      ap = {
+    const qY = [8, 12],
+      BY = .3,
+      VY = {
         box: {
           half: 20,
           low: -2,
@@ -503,24 +503,24 @@ export const modules = {
           texture: {
             kind: "smokePuff"
           },
-          minLifeTime: Op[0] / Tp.d,
-          maxLifeTime: Op[1] / Tp.d,
-          minEmitPower: 1.1 * Tp.d * .8,
-          maxEmitPower: 1.1 * Tp.d * 1.2,
+          minLifeTime: qY[0] / HY.b,
+          maxLifeTime: qY[1] / HY.b,
+          minEmitPower: 1.1 * HY.b * .8,
+          maxEmitPower: 1.1 * HY.b * 1.2,
           minSize: .05,
           maxSize: .13,
           gravity: [0, 0, 0],
           dir1: [-.3, -1, -.3],
-          dir2: [Dp, -1, Dp],
-          colorGradients: zp([245, 250, 255], .9, .12, .85),
-          blendMode: Zp.e.Standard
+          dir2: [BY, -1, BY],
+          colorGradients: vY([245, 250, 255], .9, .12, .85),
+          blendMode: lY.g.Standard
         },
         prefill: !0,
         roofThickness: 4
       },
-      Bp = [.9, 1.2],
-      Ip = [.04, .1],
-      lp = {
+      yY = [.9, 1.2],
+      pY = [.04, .1],
+      ZY = {
         box: {
           half: 16,
           low: -2,
@@ -536,60 +536,60 @@ export const modules = {
         },
         particles: {
           texture: "square_particle",
-          minLifeTime: Bp[0] / Tp.d,
-          maxLifeTime: Bp[1] / Tp.d,
-          minEmitPower: 14 * Tp.d * .9,
-          maxEmitPower: 14 * Tp.d * 1.1,
+          minLifeTime: yY[0] / HY.b,
+          maxLifeTime: yY[1] / HY.b,
+          minEmitPower: 14 * HY.b * .9,
+          maxEmitPower: 14 * HY.b * 1.1,
           minSize: .04,
           maxSize: .07,
           gravity: [0, 0, 0],
-          dir1: [Ip[0], -1, Ip[0]],
-          dir2: [Ip[1], -1, Ip[1]],
-          colorGradients: zp([190, 210, 235], .6, .08, .9),
-          blendMode: Zp.e.Standard
+          dir1: [pY[0], -1, pY[0]],
+          dir2: [pY[1], -1, pY[1]],
+          colorGradients: vY([190, 210, 235], .6, .08, .9),
+          blendMode: lY.g.Standard
         },
         prefill: !1,
         roofThickness: 1
       }
   },
-  41109: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => zp
+  41315: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY,
+      h: () => vY
     });
-    var Zp = gp(64);
-    class Tp {
+    var lY = bY(64);
+    class HY {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(pp) {
-        if (pp !== this.value) {
-          this.value = pp;
-          for (const pp of this.listeners) pp()
+      set(YY) {
+        if (YY !== this.value) {
+          this.value = YY;
+          for (const YY of this.listeners) YY()
         }
       }
-      claim(pp) {
-        return this.set(pp), () => {
-          this.value === pp && this.set(null)
+      claim(YY) {
+        return this.set(YY), () => {
+          this.value === YY && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
+      subscribe(YY) {
+        return this.listeners.add(YY), () => {
+          this.listeners.delete(YY)
         }
       }
     }
 
-    function zp(pp) {
-      const [op, gp] = (0, Zp.useState)((() => pp.get()));
-      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
-        gp(pp.get())
-      })))), [pp]), op
+    function vY(YY) {
+      const [QY, bY] = (0, lY.useState)((() => YY.get()));
+      return (0, lY.useEffect)((() => (bY(YY.get()), YY.subscribe((() => {
+        bY(YY.get())
+      })))), [YY]), QY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,181 +1,181 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  54601: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => vo,
-      i: () => Mp,
-      ChangeSet: () => np,
-      k: () => no,
-      n: () => Hp,
-      q: () => co,
-      t: () => Qp,
-      x: () => kp,
-      z: () => zo,
-      G: () => xo,
-      C: () => Qo,
-      K: () => wo,
-      O: () => Fo,
-      S: () => Np,
-      V: () => Cp,
-      W: () => Ao,
-      _: () => yp,
-      cb: () => Jp,
-      gb: () => Go,
-      ib: () => Zg,
-      lb: () => Ap,
-      ob: () => Tg,
-      sb: () => sp
+  54799: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => eQ,
+      g: () => gY,
+      ChangeSet: () => zY,
+      h: () => wQ,
+      k: () => NY,
+      o: () => iQ,
+      r: () => nY,
+      t: () => dY,
+      v: () => HQ,
+      z: () => NQ,
+      y: () => IQ,
+      B: () => OQ,
+      F: () => AQ,
+      G: () => JY,
+      H: () => FY,
+      L: () => LQ,
+      O: () => jY,
+      Q: () => hY,
+      T: () => uQ,
+      W: () => Yb,
+      X: () => rY,
+      Z: () => Qb,
+      $: () => cY
     });
-    let Zp = [],
-      Tp = [];
+    let lY = [],
+      HY = [];
 
-    function zp(pp) {
-      if (pp < 768) return !1;
-      for (let op = 0, gp = Zp.length;;) {
-        let zp = op + gp >> 1;
-        if (pp < Zp[zp]) gp = zp;
+    function vY(YY) {
+      if (YY < 768) return !1;
+      for (let QY = 0, bY = lY.length;;) {
+        let vY = QY + bY >> 1;
+        if (YY < lY[vY]) bY = vY;
         else {
-          if (!(pp >= Tp[zp])) return !0;
-          op = zp + 1
+          if (!(YY >= HY[vY])) return !0;
+          QY = vY + 1
         }
-        if (op == gp) return !1
+        if (QY == bY) return !1
       }
     }
 
-    function Op(pp) {
-      return pp >= 127462 && pp <= 127487
+    function qY(YY) {
+      return YY >= 127462 && YY <= 127487
     }(() => {
-      let pp = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((pp => pp ? parseInt(pp, 36) : 1));
-      for (let op = 0, gp = 0; op < pp.length; op++)(op % 2 ? Tp : Zp).push(gp += pp[op])
+      let YY = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((YY => YY ? parseInt(YY, 36) : 1));
+      for (let QY = 0, bY = 0; QY < YY.length; QY++)(QY % 2 ? HY : lY).push(bY += YY[QY])
     })();
-    const Dp = 8205;
+    const BY = 8205;
 
-    function ap(pp, op) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Bp : Ip)(pp, op, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function VY(YY, QY) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? yY : pY)(YY, QY, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function Bp(pp, op, gp) {
-      if (op == pp.length) return op;
-      op && bp(pp.charCodeAt(op)) && jp(pp.charCodeAt(op - 1)) && op--;
-      let Zp = lp(pp, op);
-      for (op += qp(Zp); op < pp.length;) {
-        let Tp = lp(pp, op);
-        if (Zp == Dp || Tp == Dp || gp && zp(Tp)) op += qp(Tp), Zp = Tp;
+    function yY(YY, QY, bY) {
+      if (QY == YY.length) return QY;
+      QY && fY(YY.charCodeAt(QY)) && CY(YY.charCodeAt(QY - 1)) && QY--;
+      let lY = ZY(YY, QY);
+      for (QY += oY(lY); QY < YY.length;) {
+        let HY = ZY(YY, QY);
+        if (lY == BY || HY == BY || bY && vY(HY)) QY += oY(HY), lY = HY;
         else {
-          if (!Op(Tp)) break;
+          if (!qY(HY)) break;
           {
-            let gp = 0,
-              Zp = op - 2;
-            for (; Zp >= 0 && Op(lp(pp, Zp));) gp++, Zp -= 2;
-            if (gp % 2 == 0) break;
-            op += 2
+            let bY = 0,
+              lY = QY - 2;
+            for (; lY >= 0 && qY(ZY(YY, lY));) bY++, lY -= 2;
+            if (bY % 2 == 0) break;
+            QY += 2
           }
         }
       }
-      return op
+      return QY
     }
 
-    function Ip(pp, op, gp) {
-      for (; op > 0;) {
-        let Zp = Bp(pp, op - 2, gp);
-        if (Zp < op) return Zp;
-        op--
+    function pY(YY, QY, bY) {
+      for (; QY > 0;) {
+        let lY = yY(YY, QY - 2, bY);
+        if (lY < QY) return lY;
+        QY--
       }
       return 0
     }
 
-    function lp(pp, op) {
-      let gp = pp.charCodeAt(op);
-      if (!jp(gp) || op + 1 == pp.length) return gp;
-      let Zp = pp.charCodeAt(op + 1);
-      return bp(Zp) ? Zp - 56320 + (gp - 55296 << 10) + 65536 : gp
+    function ZY(YY, QY) {
+      let bY = YY.charCodeAt(QY);
+      if (!CY(bY) || QY + 1 == YY.length) return bY;
+      let lY = YY.charCodeAt(QY + 1);
+      return fY(lY) ? lY - 56320 + (bY - 55296 << 10) + 65536 : bY
     }
 
-    function bp(pp) {
-      return pp >= 56320 && pp < 57344
+    function fY(YY) {
+      return YY >= 56320 && YY < 57344
     }
 
-    function jp(pp) {
-      return pp >= 55296 && pp < 56320
+    function CY(YY) {
+      return YY >= 55296 && YY < 56320
     }
 
-    function qp(pp) {
-      return pp < 65536 ? 1 : 2
+    function oY(YY) {
+      return YY < 65536 ? 1 : 2
     }
-    class Cp {
-      lineAt(pp) {
-        if (pp < 0 || pp > this.length) throw new RangeError(`Invalid position ${pp} in document of length ${this.length}`);
-        return this.lineInner(pp, !1, 1, 0)
+    class FY {
+      lineAt(YY) {
+        if (YY < 0 || YY > this.length) throw new RangeError(`Invalid position ${YY} in document of length ${this.length}`);
+        return this.lineInner(YY, !1, 1, 0)
       }
-      line(pp) {
-        if (pp < 1 || pp > this.lines) throw new RangeError(`Invalid line number ${pp} in ${this.lines}-line document`);
-        return this.lineInner(pp, !0, 1, 0)
+      line(YY) {
+        if (YY < 1 || YY > this.lines) throw new RangeError(`Invalid line number ${YY} in ${this.lines}-line document`);
+        return this.lineInner(YY, !0, 1, 0)
       }
-      replace(pp, op, gp) {
-        [pp, op] = Fp(this, pp, op);
-        let Zp = [];
-        return this.decompose(0, pp, Zp, 2), gp.length && gp.decompose(0, gp.length, Zp, 3), this.decompose(op, this.length, Zp, 1), Up.from(Zp, this.length - (op - pp) + gp.length)
+      replace(YY, QY, bY) {
+        [YY, QY] = PY(this, YY, QY);
+        let lY = [];
+        return this.decompose(0, YY, lY, 2), bY.length && bY.decompose(0, bY.length, lY, 3), this.decompose(QY, this.length, lY, 1), KY.from(lY, this.length - (QY - YY) + bY.length)
       }
-      append(pp) {
-        return this.replace(this.length, this.length, pp)
+      append(YY) {
+        return this.replace(this.length, this.length, YY)
       }
-      slice(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [pp, op] = Fp(this, pp, op);
-        let gp = [];
-        return this.decompose(pp, op, gp, 0), Up.from(gp, op - pp)
+      slice(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [YY, QY] = PY(this, YY, QY);
+        let bY = [];
+        return this.decompose(YY, QY, bY, 0), KY.from(bY, QY - YY)
       }
-      eq(pp) {
-        if (pp == this) return !0;
-        if (pp.length != this.length || pp.lines != this.lines) return !1;
-        let op = this.scanIdentical(pp, 1),
-          gp = this.length - this.scanIdentical(pp, -1),
-          Zp = new Vp(this),
-          Tp = new Vp(pp);
-        for (let zp = op, Op = op;;) {
-          if (Zp.next(zp), Tp.next(zp), zp = 0, Zp.lineBreak != Tp.lineBreak || Zp.done != Tp.done || Zp.value != Tp.value) return !1;
-          if (Op += Zp.value.length, Zp.done || Op >= gp) return !0
+      eq(YY) {
+        if (YY == this) return !0;
+        if (YY.length != this.length || YY.lines != this.lines) return !1;
+        let QY = this.scanIdentical(YY, 1),
+          bY = this.length - this.scanIdentical(YY, -1),
+          lY = new GY(this),
+          HY = new GY(YY);
+        for (let vY = QY, qY = QY;;) {
+          if (lY.next(vY), HY.next(vY), vY = 0, lY.lineBreak != HY.lineBreak || lY.done != HY.done || lY.value != HY.value) return !1;
+          if (qY += lY.value.length, lY.done || qY >= bY) return !0
         }
       }
       iter() {
-        return new Vp(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new GY(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new vp(this, pp, op)
+      iterRange(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new AY(this, YY, QY)
       }
-      iterLines(pp, op) {
-        let gp;
-        if (null == pp) gp = this.iter();
+      iterLines(YY, QY) {
+        let bY;
+        if (null == YY) bY = this.iter();
         else {
-          null == op && (op = this.lines + 1);
-          let Zp = this.line(pp).from;
-          gp = this.iterRange(Zp, Math.max(Zp, op == this.lines + 1 ? this.length : op <= 1 ? 0 : this.line(op - 1).to))
+          null == QY && (QY = this.lines + 1);
+          let lY = this.line(YY).from;
+          bY = this.iterRange(lY, Math.max(lY, QY == this.lines + 1 ? this.length : QY <= 1 ? 0 : this.line(QY - 1).to))
         }
-        return new Sp(gp)
+        return new LY(bY)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let pp = [];
-        return this.flatten(pp), pp
+        let YY = [];
+        return this.flatten(YY), YY
       }
       constructor() {}
-      static of (pp) {
-        if (0 == pp.length) throw new RangeError("A document must have at least one line");
-        return 1 != pp.length || pp[0] ? pp.length <= 32 ? new ip(pp) : Up.from(ip.split(pp, [])) : Cp.empty
+      static of (YY) {
+        if (0 == YY.length) throw new RangeError("A document must have at least one line");
+        return 1 != YY.length || YY[0] ? YY.length <= 32 ? new xY(YY) : KY.from(xY.split(YY, [])) : FY.empty
       }
     }
-    class ip extends Cp {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(pp) {
-          let op = -1;
-          for (let gp of pp) op += gp.length + 1;
-          return op
-        }(pp);
-        super(), this.text = pp, this.length = op
+    class xY extends FY {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(YY) {
+          let QY = -1;
+          for (let bY of YY) QY += bY.length + 1;
+          return QY
+        }(YY);
+        super(), this.text = YY, this.length = QY
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(pp, op, gp, Zp) {
-        for (let Tp = 0;; Tp++) {
-          let zp = this.text[Tp],
-            Op = Zp + zp.length;
-          if ((op ? gp : Op) >= pp) return new Rp(Zp, Op, gp, zp);
-          Zp = Op + 1, gp++
+      lineInner(YY, QY, bY, lY) {
+        for (let HY = 0;; HY++) {
+          let vY = this.text[HY],
+            qY = lY + vY.length;
+          if ((QY ? bY : qY) >= YY) return new mY(lY, qY, bY, vY);
+          lY = qY + 1, bY++
         }
       }
-      decompose(pp, op, gp, Zp) {
-        let Tp = pp <= 0 && op >= this.length ? this : new ip(dp(this.text, pp, op), Math.min(op, this.length) - Math.max(0, pp));
-        if (1 & Zp) {
-          let pp = gp.pop(),
-            op = rp(Tp.text, pp.text.slice(), 0, Tp.length);
-          if (op.length <= 32) gp.push(new ip(op, pp.length + Tp.length));
+      decompose(YY, QY, bY, lY) {
+        let HY = YY <= 0 && QY >= this.length ? this : new xY(DY(this.text, YY, QY), Math.min(QY, this.length) - Math.max(0, YY));
+        if (1 & lY) {
+          let YY = bY.pop(),
+            QY = eY(HY.text, YY.text.slice(), 0, HY.length);
+          if (QY.length <= 32) bY.push(new xY(QY, YY.length + HY.length));
           else {
-            let pp = op.length >> 1;
-            gp.push(new ip(op.slice(0, pp)), new ip(op.slice(pp)))
+            let YY = QY.length >> 1;
+            bY.push(new xY(QY.slice(0, YY)), new xY(QY.slice(YY)))
           }
-        } else gp.push(Tp)
+        } else bY.push(HY)
       }
-      replace(pp, op, gp) {
-        if (!(gp instanceof ip)) return super.replace(pp, op, gp);
-        [pp, op] = Fp(this, pp, op);
-        let Zp = rp(this.text, rp(gp.text, dp(this.text, 0, pp)), op),
-          Tp = this.length + gp.length - (op - pp);
-        return Zp.length <= 32 ? new ip(Zp, Tp) : Up.from(ip.split(Zp, []), Tp)
+      replace(YY, QY, bY) {
+        if (!(bY instanceof xY)) return super.replace(YY, QY, bY);
+        [YY, QY] = PY(this, YY, QY);
+        let lY = eY(this.text, eY(bY.text, DY(this.text, 0, YY)), QY),
+          HY = this.length + bY.length - (QY - YY);
+        return lY.length <= 32 ? new xY(lY, HY) : KY.from(xY.split(lY, []), HY)
       }
-      sliceString(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [pp, op] = Fp(this, pp, op);
-        let Zp = "";
-        for (let Tp = 0, zp = 0; Tp <= op && zp < this.text.length; zp++) {
-          let Op = this.text[zp],
-            Dp = Tp + Op.length;
-          Tp > pp && zp && (Zp += gp), pp < Dp && op > Tp && (Zp += Op.slice(Math.max(0, pp - Tp), op - Tp)), Tp = Dp + 1
+      sliceString(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [YY, QY] = PY(this, YY, QY);
+        let lY = "";
+        for (let HY = 0, vY = 0; HY <= QY && vY < this.text.length; vY++) {
+          let qY = this.text[vY],
+            BY = HY + qY.length;
+          HY > YY && vY && (lY += bY), YY < BY && QY > HY && (lY += qY.slice(Math.max(0, YY - HY), QY - HY)), HY = BY + 1
         }
-        return Zp
+        return lY
       }
-      flatten(pp) {
-        for (let op of this.text) pp.push(op)
+      flatten(YY) {
+        for (let QY of this.text) YY.push(QY)
       }
       scanIdentical() {
         return 0
       }
-      static split(pp, op) {
-        let gp = [],
-          Zp = -1;
-        for (let Tp of pp) gp.push(Tp), Zp += Tp.length + 1, 32 == gp.length && (op.push(new ip(gp, Zp)), gp = [], Zp = -1);
-        return Zp > -1 && op.push(new ip(gp, Zp)), op
+      static split(YY, QY) {
+        let bY = [],
+          lY = -1;
+        for (let HY of YY) bY.push(HY), lY += HY.length + 1, 32 == bY.length && (QY.push(new xY(bY, lY)), bY = [], lY = -1);
+        return lY > -1 && QY.push(new xY(bY, lY)), QY
       }
     }
-    class Up extends Cp {
-      constructor(pp, op) {
-        super(), this.children = pp, this.length = op, this.lines = 0;
-        for (let gp of pp) this.lines += gp.lines
+    class KY extends FY {
+      constructor(YY, QY) {
+        super(), this.children = YY, this.length = QY, this.lines = 0;
+        for (let bY of YY) this.lines += bY.lines
       }
-      lineInner(pp, op, gp, Zp) {
-        for (let Tp = 0;; Tp++) {
-          let zp = this.children[Tp],
-            Op = Zp + zp.length,
-            Dp = gp + zp.lines - 1;
-          if ((op ? Dp : Op) >= pp) return zp.lineInner(pp, op, gp, Zp);
-          Zp = Op + 1, gp = Dp + 1
+      lineInner(YY, QY, bY, lY) {
+        for (let HY = 0;; HY++) {
+          let vY = this.children[HY],
+            qY = lY + vY.length,
+            BY = bY + vY.lines - 1;
+          if ((QY ? BY : qY) >= YY) return vY.lineInner(YY, QY, bY, lY);
+          lY = qY + 1, bY = BY + 1
         }
       }
-      decompose(pp, op, gp, Zp) {
-        for (let Tp = 0, zp = 0; zp <= op && Tp < this.children.length; Tp++) {
-          let Op = this.children[Tp],
-            Dp = zp + Op.length;
-          if (pp <= Dp && op >= zp) {
-            let Tp = Zp & ((zp <= pp ? 1 : 0) | (Dp >= op ? 2 : 0));
-            zp >= pp && Dp <= op && !Tp ? gp.push(Op) : Op.decompose(pp - zp, op - zp, gp, Tp)
+      decompose(YY, QY, bY, lY) {
+        for (let HY = 0, vY = 0; vY <= QY && HY < this.children.length; HY++) {
+          let qY = this.children[HY],
+            BY = vY + qY.length;
+          if (YY <= BY && QY >= vY) {
+            let HY = lY & ((vY <= YY ? 1 : 0) | (BY >= QY ? 2 : 0));
+            vY >= YY && BY <= QY && !HY ? bY.push(qY) : qY.decompose(YY - vY, QY - vY, bY, HY)
           }
-          zp = Dp + 1
+          vY = BY + 1
         }
       }
-      replace(pp, op, gp) {
-        if ([pp, op] = Fp(this, pp, op), gp.lines < this.lines)
-          for (let Zp = 0, Tp = 0; Zp < this.children.length; Zp++) {
-            let zp = this.children[Zp],
-              Op = Tp + zp.length;
-            if (pp >= Tp && op <= Op) {
-              let Dp = zp.replace(pp - Tp, op - Tp, gp),
-                ap = this.lines - zp.lines + Dp.lines;
-              if (Dp.lines < ap >> 4 && Dp.lines > ap >> 6) {
-                let Tp = this.children.slice();
-                return Tp[Zp] = Dp, new Up(Tp, this.length - (op - pp) + gp.length)
+      replace(YY, QY, bY) {
+        if ([YY, QY] = PY(this, YY, QY), bY.lines < this.lines)
+          for (let lY = 0, HY = 0; lY < this.children.length; lY++) {
+            let vY = this.children[lY],
+              qY = HY + vY.length;
+            if (YY >= HY && QY <= qY) {
+              let BY = vY.replace(YY - HY, QY - HY, bY),
+                VY = this.lines - vY.lines + BY.lines;
+              if (BY.lines < VY >> 4 && BY.lines > VY >> 6) {
+                let HY = this.children.slice();
+                return HY[lY] = BY, new KY(HY, this.length - (QY - YY) + bY.length)
               }
-              return super.replace(Tp, Op, Dp)
+              return super.replace(HY, qY, BY)
             }
-            Tp = Op + 1
+            HY = qY + 1
           }
-        return super.replace(pp, op, gp)
+        return super.replace(YY, QY, bY)
       }
-      sliceString(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [pp, op] = Fp(this, pp, op);
-        let Zp = "";
-        for (let Tp = 0, zp = 0; Tp < this.children.length && zp <= op; Tp++) {
-          let Op = this.children[Tp],
-            Dp = zp + Op.length;
-          zp > pp && Tp && (Zp += gp), pp < Dp && op > zp && (Zp += Op.sliceString(pp - zp, op - zp, gp)), zp = Dp + 1
+      sliceString(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [YY, QY] = PY(this, YY, QY);
+        let lY = "";
+        for (let HY = 0, vY = 0; HY < this.children.length && vY <= QY; HY++) {
+          let qY = this.children[HY],
+            BY = vY + qY.length;
+          vY > YY && HY && (lY += bY), YY < BY && QY > vY && (lY += qY.sliceString(YY - vY, QY - vY, bY)), vY = BY + 1
         }
-        return Zp
+        return lY
       }
-      flatten(pp) {
-        for (let op of this.children) op.flatten(pp)
+      flatten(YY) {
+        for (let QY of this.children) QY.flatten(YY)
       }
-      scanIdentical(pp, op) {
-        if (!(pp instanceof Up)) return 0;
-        let gp = 0,
-          [Zp, Tp, zp, Op] = op > 0 ? [0, 0, this.children.length, pp.children.length] : [this.children.length - 1, pp.children.length - 1, -1, -1];
-        for (;; Zp += op, Tp += op) {
-          if (Zp == zp || Tp == Op) return gp;
-          let Dp = this.children[Zp],
-            ap = pp.children[Tp];
-          if (Dp != ap) return gp + Dp.scanIdentical(ap, op);
-          gp += Dp.length + 1
+      scanIdentical(YY, QY) {
+        if (!(YY instanceof KY)) return 0;
+        let bY = 0,
+          [lY, HY, vY, qY] = QY > 0 ? [0, 0, this.children.length, YY.children.length] : [this.children.length - 1, YY.children.length - 1, -1, -1];
+        for (;; lY += QY, HY += QY) {
+          if (lY == vY || HY == qY) return bY;
+          let BY = this.children[lY],
+            VY = YY.children[HY];
+          if (BY != VY) return bY + BY.scanIdentical(VY, QY);
+          bY += BY.length + 1
         }
       }
-      static from(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp.reduce(((pp, op) => pp + op.length + 1), -1),
-          gp = 0;
-        for (let bp of pp) gp += bp.lines;
-        if (gp < 32) {
-          let gp = [];
-          for (let op of pp) op.flatten(gp);
-          return new ip(gp, op)
+      static from(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY.reduce(((YY, QY) => YY + QY.length + 1), -1),
+          bY = 0;
+        for (let fY of YY) bY += fY.lines;
+        if (bY < 32) {
+          let bY = [];
+          for (let QY of YY) QY.flatten(bY);
+          return new xY(bY, QY)
         }
-        let Zp = Math.max(32, gp >> 5),
-          Tp = Zp << 1,
-          zp = Zp >> 1,
-          Op = [],
-          Dp = 0,
-          ap = -1,
-          Bp = [];
+        let lY = Math.max(32, bY >> 5),
+          HY = lY << 1,
+          vY = lY >> 1,
+          qY = [],
+          BY = 0,
+          VY = -1,
+          yY = [];
 
-        function Ip(pp) {
-          let op;
-          if (pp.lines > Tp && pp instanceof Up)
-            for (let gp of pp.children) Ip(gp);
-          else pp.lines > zp && (Dp > zp || !Dp) ? (lp(), Op.push(pp)) : pp instanceof ip && Dp && (op = Bp[Bp.length - 1]) instanceof ip && pp.lines + op.lines <= 32 ? (Dp += pp.lines, ap += pp.length + 1, Bp[Bp.length - 1] = new ip(op.text.concat(pp.text), op.length + 1 + pp.length)) : (Dp + pp.lines > Zp && lp(), Dp += pp.lines, ap += pp.length + 1, Bp.push(pp))
+        function pY(YY) {
+          let QY;
+          if (YY.lines > HY && YY instanceof KY)
+            for (let bY of YY.children) pY(bY);
+          else YY.lines > vY && (BY > vY || !BY) ? (ZY(), qY.push(YY)) : YY instanceof xY && BY && (QY = yY[yY.length - 1]) instanceof xY && YY.lines + QY.lines <= 32 ? (BY += YY.lines, VY += YY.length + 1, yY[yY.length - 1] = new xY(QY.text.concat(YY.text), QY.length + 1 + YY.length)) : (BY + YY.lines > lY && ZY(), BY += YY.lines, VY += YY.length + 1, yY.push(YY))
         }
 
-        function lp() {
-          0 != Dp && (Op.push(1 == Bp.length ? Bp[0] : Up.from(Bp, ap)), ap = -1, Dp = Bp.length = 0)
+        function ZY() {
+          0 != BY && (qY.push(1 == yY.length ? yY[0] : KY.from(yY, VY)), VY = -1, BY = yY.length = 0)
         }
-        for (let bp of pp) Ip(bp);
-        return lp(), 1 == Op.length ? Op[0] : new Up(Op, op)
+        for (let fY of YY) pY(fY);
+        return ZY(), 1 == qY.length ? qY[0] : new KY(qY, QY)
       }
     }
 
-    function rp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let Tp = 0, zp = 0, Op = !0; zp < pp.length && Tp <= Zp; zp++) {
-        let Dp = pp[zp],
-          ap = Tp + Dp.length;
-        ap >= gp && (ap > Zp && (Dp = Dp.slice(0, Zp - Tp)), Tp < gp && (Dp = Dp.slice(gp - Tp)), Op ? (op[op.length - 1] += Dp, Op = !1) : op.push(Dp)), Tp = ap + 1
+    function eY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let HY = 0, vY = 0, qY = !0; vY < YY.length && HY <= lY; vY++) {
+        let BY = YY[vY],
+          VY = HY + BY.length;
+        VY >= bY && (VY > lY && (BY = BY.slice(0, lY - HY)), HY < bY && (BY = BY.slice(bY - HY)), qY ? (QY[QY.length - 1] += BY, qY = !1) : QY.push(BY)), HY = VY + 1
       }
-      return op
+      return QY
     }
 
-    function dp(pp, op, gp) {
-      return rp(pp, [""], op, gp)
+    function DY(YY, QY, bY) {
+      return eY(YY, [""], QY, bY)
     }
-    Cp.empty = new ip([""], 0);
-    class Vp {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = op, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [pp], this.offsets = [op > 0 ? 1 : (pp instanceof ip ? pp.text.length : pp.children.length) << 1]
+    FY.empty = new xY([""], 0);
+    class GY {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = QY, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [YY], this.offsets = [QY > 0 ? 1 : (YY instanceof xY ? YY.text.length : YY.children.length) << 1]
       }
-      nextInner(pp, op) {
+      nextInner(YY, QY) {
         for (this.done = this.lineBreak = !1;;) {
-          let gp = this.nodes.length - 1,
-            Zp = this.nodes[gp],
-            Tp = this.offsets[gp],
-            zp = Tp >> 1,
-            Op = Zp instanceof ip ? Zp.text.length : Zp.children.length;
-          if (zp == (op > 0 ? Op : 0)) {
-            if (0 == gp) return this.done = !0, this.value = "", this;
-            op > 0 && this.offsets[gp - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & Tp) == (op > 0 ? 0 : 1)) {
-            if (this.offsets[gp] += op, 0 == pp) return this.lineBreak = !0, this.value = "\n", this;
-            pp--
-          } else if (Zp instanceof ip) {
-            let Tp = Zp.text[zp + (op < 0 ? -1 : 0)];
-            if (this.offsets[gp] += op, Tp.length > Math.max(0, pp)) return this.value = 0 == pp ? Tp : op > 0 ? Tp.slice(pp) : Tp.slice(0, Tp.length - pp), this;
-            pp -= Tp.length
+          let bY = this.nodes.length - 1,
+            lY = this.nodes[bY],
+            HY = this.offsets[bY],
+            vY = HY >> 1,
+            qY = lY instanceof xY ? lY.text.length : lY.children.length;
+          if (vY == (QY > 0 ? qY : 0)) {
+            if (0 == bY) return this.done = !0, this.value = "", this;
+            QY > 0 && this.offsets[bY - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & HY) == (QY > 0 ? 0 : 1)) {
+            if (this.offsets[bY] += QY, 0 == YY) return this.lineBreak = !0, this.value = "\n", this;
+            YY--
+          } else if (lY instanceof xY) {
+            let HY = lY.text[vY + (QY < 0 ? -1 : 0)];
+            if (this.offsets[bY] += QY, HY.length > Math.max(0, YY)) return this.value = 0 == YY ? HY : QY > 0 ? HY.slice(YY) : HY.slice(0, HY.length - YY), this;
+            YY -= HY.length
           } else {
-            let Tp = Zp.children[zp + (op < 0 ? -1 : 0)];
-            pp > Tp.length ? (pp -= Tp.length, this.offsets[gp] += op) : (op < 0 && this.offsets[gp]--, this.nodes.push(Tp), this.offsets.push(op > 0 ? 1 : (Tp instanceof ip ? Tp.text.length : Tp.children.length) << 1))
+            let HY = lY.children[vY + (QY < 0 ? -1 : 0)];
+            YY > HY.length ? (YY -= HY.length, this.offsets[bY] += QY) : (QY < 0 && this.offsets[bY]--, this.nodes.push(HY), this.offsets.push(QY > 0 ? 1 : (HY instanceof xY ? HY.text.length : HY.children.length) << 1))
           }
         }
       }
       next() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return pp < 0 && (this.nextInner(-pp, -this.dir), pp = this.value.length), this.nextInner(pp, this.dir)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return YY < 0 && (this.nextInner(-YY, -this.dir), YY = this.value.length), this.nextInner(YY, this.dir)
       }
     }
-    class vp {
-      constructor(pp, op, gp) {
-        this.value = "", this.done = !1, this.cursor = new Vp(pp, op > gp ? -1 : 1), this.pos = op > gp ? pp.length : 0, this.from = Math.min(op, gp), this.to = Math.max(op, gp)
+    class AY {
+      constructor(YY, QY, bY) {
+        this.value = "", this.done = !1, this.cursor = new GY(YY, QY > bY ? -1 : 1), this.pos = QY > bY ? YY.length : 0, this.from = Math.min(QY, bY), this.to = Math.max(QY, bY)
       }
-      nextInner(pp, op) {
-        if (op < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        pp += Math.max(0, op < 0 ? this.pos - this.to : this.from - this.pos);
-        let gp = op < 0 ? this.pos - this.from : this.to - this.pos;
-        pp > gp && (pp = gp), gp -= pp;
+      nextInner(YY, QY) {
+        if (QY < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        YY += Math.max(0, QY < 0 ? this.pos - this.to : this.from - this.pos);
+        let bY = QY < 0 ? this.pos - this.from : this.to - this.pos;
+        YY > bY && (YY = bY), bY -= YY;
         let {
-          value: Zp
-        } = this.cursor.next(pp);
-        return this.pos += (Zp.length + pp) * op, this.value = Zp.length <= gp ? Zp : op < 0 ? Zp.slice(Zp.length - gp) : Zp.slice(0, gp), this.done = !this.value, this
+          value: lY
+        } = this.cursor.next(YY);
+        return this.pos += (lY.length + YY) * QY, this.value = lY.length <= bY ? lY : QY < 0 ? lY.slice(lY.length - bY) : lY.slice(0, bY), this.done = !this.value, this
       }
       next() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return pp < 0 ? pp = Math.max(pp, this.from - this.pos) : pp > 0 && (pp = Math.min(pp, this.to - this.pos)), this.nextInner(pp, this.cursor.dir)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return YY < 0 ? YY = Math.max(YY, this.from - this.pos) : YY > 0 && (YY = Math.min(YY, this.to - this.pos)), this.nextInner(YY, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class Sp {
-      constructor(pp) {
-        this.inner = pp, this.afterBreak = !0, this.value = "", this.done = !1
+    class LY {
+      constructor(YY) {
+        this.inner = YY, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: op,
-            lineBreak: gp,
-            value: Zp
-          } = this.inner.next(pp);
-        return op && this.afterBreak ? (this.value = "", this.afterBreak = !1) : op ? (this.done = !0, this.value = "") : gp ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Zp, this.afterBreak = !1), this
+            done: QY,
+            lineBreak: bY,
+            value: lY
+          } = this.inner.next(YY);
+        return QY && this.afterBreak ? (this.value = "", this.afterBreak = !1) : QY ? (this.done = !0, this.value = "") : bY ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = lY, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (Cp.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (FY.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, Vp.prototype[Symbol.iterator] = vp.prototype[Symbol.iterator] = Sp.prototype[Symbol.iterator] = function() {
+    }, GY.prototype[Symbol.iterator] = AY.prototype[Symbol.iterator] = LY.prototype[Symbol.iterator] = function() {
       return this
     });
-    class Rp {
-      constructor(pp, op, gp, Zp) {
-        this.from = pp, this.to = op, this.number = gp, this.text = Zp
+    class mY {
+      constructor(YY, QY, bY, lY) {
+        this.from = YY, this.to = QY, this.number = bY, this.text = lY
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function Fp(pp, op, gp) {
-      return [op = Math.max(0, Math.min(pp.length, op)), Math.max(op, Math.min(pp.length, gp))]
+    function PY(YY, QY, bY) {
+      return [QY = Math.max(0, Math.min(YY.length, QY)), Math.max(QY, Math.min(YY.length, bY))]
     }
 
-    function Ap(pp, op) {
-      return ap(pp, op, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function rY(YY, QY) {
+      return VY(YY, QY, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function yp(pp, op) {
-      let gp = pp.charCodeAt(op);
-      if (!((Zp = gp) >= 55296 && Zp < 56320) || op + 1 == pp.length) return gp;
-      var Zp;
-      let Tp = pp.charCodeAt(op + 1);
-      return function(pp) {
-        return pp >= 56320 && pp < 57344
-      }(Tp) ? Tp - 56320 + (gp - 55296 << 10) + 65536 : gp
+    function jY(YY, QY) {
+      let bY = YY.charCodeAt(QY);
+      if (!((lY = bY) >= 55296 && lY < 56320) || QY + 1 == YY.length) return bY;
+      var lY;
+      let HY = YY.charCodeAt(QY + 1);
+      return function(YY) {
+        return YY >= 56320 && YY < 57344
+      }(HY) ? HY - 56320 + (bY - 55296 << 10) + 65536 : bY
     }
 
-    function sp(pp) {
-      return pp <= 65535 ? String.fromCharCode(pp) : (pp -= 65536, String.fromCharCode(55296 + (pp >> 10), 56320 + (1023 & pp)))
+    function cY(YY) {
+      return YY <= 65535 ? String.fromCharCode(YY) : (YY -= 65536, String.fromCharCode(55296 + (YY >> 10), 56320 + (1023 & YY)))
     }
 
-    function Jp(pp) {
-      return pp < 65536 ? 1 : 2
+    function hY(YY) {
+      return YY < 65536 ? 1 : 2
     }
-    const Lp = /\r\n?|\n/;
-    var kp = function(pp) {
-      return pp[pp.Simple = 0] = "Simple", pp[pp.TrackDel = 1] = "TrackDel", pp[pp.TrackBefore = 2] = "TrackBefore", pp[pp.TrackAfter = 3] = "TrackAfter", pp
-    }(kp || (kp = {}));
-    class Mp {
-      constructor(pp) {
-        this.sections = pp
+    const wY = /\r\n?|\n/;
+    var dY = function(YY) {
+      return YY[YY.Simple = 0] = "Simple", YY[YY.TrackDel = 1] = "TrackDel", YY[YY.TrackBefore = 2] = "TrackBefore", YY[YY.TrackAfter = 3] = "TrackAfter", YY
+    }(dY || (dY = {}));
+    class gY {
+      constructor(YY) {
+        this.sections = YY
       }
       get length() {
-        let pp = 0;
-        for (let op = 0; op < this.sections.length; op += 2) pp += this.sections[op];
-        return pp
+        let YY = 0;
+        for (let QY = 0; QY < this.sections.length; QY += 2) YY += this.sections[QY];
+        return YY
       }
       get newLength() {
-        let pp = 0;
-        for (let op = 0; op < this.sections.length; op += 2) {
-          let gp = this.sections[op + 1];
-          pp += gp < 0 ? this.sections[op] : gp
+        let YY = 0;
+        for (let QY = 0; QY < this.sections.length; QY += 2) {
+          let bY = this.sections[QY + 1];
+          YY += bY < 0 ? this.sections[QY] : bY
         }
-        return pp
+        return YY
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(pp) {
-        for (let op = 0, gp = 0, Zp = 0; op < this.sections.length;) {
-          let Tp = this.sections[op++],
-            zp = this.sections[op++];
-          zp < 0 ? (pp(gp, Zp, Tp), Zp += Tp) : Zp += zp, gp += Tp
+      iterGaps(YY) {
+        for (let QY = 0, bY = 0, lY = 0; QY < this.sections.length;) {
+          let HY = this.sections[QY++],
+            vY = this.sections[QY++];
+          vY < 0 ? (YY(bY, lY, HY), lY += HY) : lY += vY, bY += HY
         }
       }
-      iterChangedRanges(pp) {
-        Wp(this, pp, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(YY) {
+        OY(this, YY, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let pp = [];
-        for (let op = 0; op < this.sections.length;) {
-          let gp = this.sections[op++],
-            Zp = this.sections[op++];
-          Zp < 0 ? pp.push(gp, Zp) : pp.push(Zp, gp)
+        let YY = [];
+        for (let QY = 0; QY < this.sections.length;) {
+          let bY = this.sections[QY++],
+            lY = this.sections[QY++];
+          lY < 0 ? YY.push(bY, lY) : YY.push(lY, bY)
         }
-        return new Mp(pp)
+        return new gY(YY)
       }
-      composeDesc(pp) {
-        return this.empty ? pp : pp.empty ? this : Gp(this, pp)
+      composeDesc(YY) {
+        return this.empty ? YY : YY.empty ? this : tY(this, YY)
       }
-      mapDesc(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return pp.empty ? this : cp(this, pp, op)
+      mapDesc(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return YY.empty ? this : WY(this, YY, QY)
       }
-      mapPos(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kp.Simple,
-          Zp = 0,
-          Tp = 0;
-        for (let zp = 0; zp < this.sections.length;) {
-          let Op = this.sections[zp++],
-            Dp = this.sections[zp++],
-            ap = Zp + Op;
-          if (Dp < 0) {
-            if (ap > pp) return Tp + (pp - Zp);
-            Tp += Op
+      mapPos(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dY.Simple,
+          lY = 0,
+          HY = 0;
+        for (let vY = 0; vY < this.sections.length;) {
+          let qY = this.sections[vY++],
+            BY = this.sections[vY++],
+            VY = lY + qY;
+          if (BY < 0) {
+            if (VY > YY) return HY + (YY - lY);
+            HY += qY
           } else {
-            if (gp != kp.Simple && ap >= pp && (gp == kp.TrackDel && Zp < pp && ap > pp || gp == kp.TrackBefore && Zp < pp || gp == kp.TrackAfter && ap > pp)) return null;
-            if (ap > pp || ap == pp && op < 0 && !Op) return pp == Zp || op < 0 ? Tp : Tp + Dp;
-            Tp += Dp
+            if (bY != dY.Simple && VY >= YY && (bY == dY.TrackDel && lY < YY && VY > YY || bY == dY.TrackBefore && lY < YY || bY == dY.TrackAfter && VY > YY)) return null;
+            if (VY > YY || VY == YY && QY < 0 && !qY) return YY == lY || QY < 0 ? HY : HY + BY;
+            HY += BY
           }
-          Zp = ap
+          lY = VY
         }
-        if (pp > Zp) throw new RangeError(`Position ${pp} is out of range for changeset of length ${Zp}`);
-        return Tp
+        if (YY > lY) throw new RangeError(`Position ${YY} is out of range for changeset of length ${lY}`);
+        return HY
       }
-      touchesRange(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp;
-        for (let gp = 0, Zp = 0; gp < this.sections.length && Zp <= op;) {
-          let Tp = Zp + this.sections[gp++];
-          if (this.sections[gp++] >= 0 && Zp <= op && Tp >= pp) return !(Zp < pp && Tp > op) || "cover";
-          Zp = Tp
+      touchesRange(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY;
+        for (let bY = 0, lY = 0; bY < this.sections.length && lY <= QY;) {
+          let HY = lY + this.sections[bY++];
+          if (this.sections[bY++] >= 0 && lY <= QY && HY >= YY) return !(lY < YY && HY > QY) || "cover";
+          lY = HY
         }
         return !1
       }
       toString() {
-        let pp = "";
-        for (let op = 0; op < this.sections.length;) {
-          let gp = this.sections[op++],
-            Zp = this.sections[op++];
-          pp += (pp ? " " : "") + gp + (Zp >= 0 ? ":" + Zp : "")
+        let YY = "";
+        for (let QY = 0; QY < this.sections.length;) {
+          let bY = this.sections[QY++],
+            lY = this.sections[QY++];
+          YY += (YY ? " " : "") + bY + (lY >= 0 ? ":" + lY : "")
         }
-        return pp
+        return YY
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(pp) {
-        if (!Array.isArray(pp) || pp.length % 2 || pp.some((pp => "number" != typeof pp))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new Mp(pp)
+      static fromJSON(YY) {
+        if (!Array.isArray(YY) || YY.length % 2 || YY.some((YY => "number" != typeof YY))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new gY(YY)
       }
-      static create(pp) {
-        return new Mp(pp)
+      static create(YY) {
+        return new gY(YY)
       }
     }
-    class np extends Mp {
-      constructor(pp, op) {
-        super(pp), this.inserted = op
+    class zY extends gY {
+      constructor(YY, QY) {
+        super(YY), this.inserted = QY
       }
-      apply(pp) {
-        if (this.length != pp.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return Wp(this, ((op, gp, Zp, Tp, zp) => pp = pp.replace(Zp, Zp + (gp - op), zp)), !1), pp
+      apply(YY) {
+        if (this.length != YY.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return OY(this, ((QY, bY, lY, HY, vY) => YY = YY.replace(lY, lY + (bY - QY), vY)), !1), YY
       }
-      mapDesc(pp) {
-        return cp(this, pp, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(YY) {
+        return WY(this, YY, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(pp) {
-        let op = this.sections.slice(),
-          gp = [];
-        for (let Zp = 0, Tp = 0; Zp < op.length; Zp += 2) {
-          let zp = op[Zp],
-            Op = op[Zp + 1];
-          if (Op >= 0) {
-            op[Zp] = Op, op[Zp + 1] = zp;
-            let Dp = Zp >> 1;
-            for (; gp.length < Dp;) gp.push(Cp.empty);
-            gp.push(zp ? pp.slice(Tp, Tp + zp) : Cp.empty)
+      invert(YY) {
+        let QY = this.sections.slice(),
+          bY = [];
+        for (let lY = 0, HY = 0; lY < QY.length; lY += 2) {
+          let vY = QY[lY],
+            qY = QY[lY + 1];
+          if (qY >= 0) {
+            QY[lY] = qY, QY[lY + 1] = vY;
+            let BY = lY >> 1;
+            for (; bY.length < BY;) bY.push(FY.empty);
+            bY.push(vY ? YY.slice(HY, HY + vY) : FY.empty)
           }
-          Tp += zp
+          HY += vY
         }
-        return new np(op, gp)
+        return new zY(QY, bY)
       }
-      compose(pp) {
-        return this.empty ? pp : pp.empty ? this : Gp(this, pp, !0)
+      compose(YY) {
+        return this.empty ? YY : YY.empty ? this : tY(this, YY, !0)
       }
-      map(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return pp.empty ? this : cp(this, pp, op, !0)
+      map(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return YY.empty ? this : WY(this, YY, QY, !0)
       }
-      iterChanges(pp) {
-        Wp(this, pp, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(YY) {
+        OY(this, YY, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return Mp.create(this.sections)
+        return gY.create(this.sections)
       }
-      filter(pp) {
-        let op = [],
-          gp = [],
-          Zp = [],
-          Tp = new wp(this);
-        pp: for (let zp = 0, Op = 0;;) {
-          let Dp = zp == pp.length ? 1e9 : pp[zp++];
-          for (; Op < Dp || Op == Dp && 0 == Tp.len;) {
-            if (Tp.done) break pp;
-            let pp = Math.min(Tp.len, Dp - Op);
-            Xp(Zp, pp, -1);
-            let zp = -1 == Tp.ins ? -1 : 0 == Tp.off ? Tp.ins : 0;
-            Xp(op, pp, zp), zp > 0 && mp(gp, op, Tp.text), Tp.forward(pp), Op += pp
+      filter(YY) {
+        let QY = [],
+          bY = [],
+          lY = [],
+          HY = new EY(this);
+        YY: for (let vY = 0, qY = 0;;) {
+          let BY = vY == YY.length ? 1e9 : YY[vY++];
+          for (; qY < BY || qY == BY && 0 == HY.len;) {
+            if (HY.done) break YY;
+            let YY = Math.min(HY.len, BY - qY);
+            iY(lY, YY, -1);
+            let vY = -1 == HY.ins ? -1 : 0 == HY.off ? HY.ins : 0;
+            iY(QY, YY, vY), vY > 0 && uY(bY, QY, HY.text), HY.forward(YY), qY += YY
           }
-          let ap = pp[zp++];
-          for (; Op < ap;) {
-            if (Tp.done) break pp;
-            let pp = Math.min(Tp.len, ap - Op);
-            Xp(op, pp, -1), Xp(Zp, pp, -1 == Tp.ins ? -1 : 0 == Tp.off ? Tp.ins : 0), Tp.forward(pp), Op += pp
+          let VY = YY[vY++];
+          for (; qY < VY;) {
+            if (HY.done) break YY;
+            let YY = Math.min(HY.len, VY - qY);
+            iY(QY, YY, -1), iY(lY, YY, -1 == HY.ins ? -1 : 0 == HY.off ? HY.ins : 0), HY.forward(YY), qY += YY
           }
         }
         return {
-          changes: new np(op, gp),
-          filtered: Mp.create(Zp)
+          changes: new zY(QY, bY),
+          filtered: gY.create(lY)
         }
       }
       toJSON() {
-        let pp = [];
-        for (let op = 0; op < this.sections.length; op += 2) {
-          let gp = this.sections[op],
-            Zp = this.sections[op + 1];
-          Zp < 0 ? pp.push(gp) : 0 == Zp ? pp.push([gp]) : pp.push([gp].concat(this.inserted[op >> 1].toJSON()))
+        let YY = [];
+        for (let QY = 0; QY < this.sections.length; QY += 2) {
+          let bY = this.sections[QY],
+            lY = this.sections[QY + 1];
+          lY < 0 ? YY.push(bY) : 0 == lY ? YY.push([bY]) : YY.push([bY].concat(this.inserted[QY >> 1].toJSON()))
         }
-        return pp
+        return YY
       }
-      static of (pp, op, gp) {
-        let Zp = [],
-          Tp = [],
-          zp = 0,
-          Op = null;
+      static of (YY, QY, bY) {
+        let lY = [],
+          HY = [],
+          vY = 0,
+          qY = null;
 
-        function Dp() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Zp.length) return;
-          zp < op && Xp(Zp, op - zp, -1);
-          let pp = new np(Zp, Tp);
-          Op = Op ? Op.compose(pp.map(Op)) : pp, Zp = [], Tp = [], zp = 0
+        function BY() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !lY.length) return;
+          vY < QY && iY(lY, QY - vY, -1);
+          let YY = new zY(lY, HY);
+          qY = qY ? qY.compose(YY.map(qY)) : YY, lY = [], HY = [], vY = 0
         }
-        return function pp(ap) {
-          if (Array.isArray(ap))
-            for (let op of ap) pp(op);
-          else if (ap instanceof np) {
-            if (ap.length != op) throw new RangeError(`Mismatched change set length (got ${ap.length}, expected ${op})`);
-            Dp(), Op = Op ? Op.compose(ap.map(Op)) : ap
+        return function YY(VY) {
+          if (Array.isArray(VY))
+            for (let QY of VY) YY(QY);
+          else if (VY instanceof zY) {
+            if (VY.length != QY) throw new RangeError(`Mismatched change set length (got ${VY.length}, expected ${QY})`);
+            BY(), qY = qY ? qY.compose(VY.map(qY)) : VY
           } else {
             let {
-              from: pp,
-              to: Op = pp,
-              insert: Bp
-            } = ap;
-            if (pp > Op || pp < 0 || Op > op) throw new RangeError(`Invalid change range ${pp} to ${Op} (in doc of length ${op})`);
-            let Ip = Bp ? "string" == typeof Bp ? Cp.of(Bp.split(gp || Lp)) : Bp : Cp.empty,
-              lp = Ip.length;
-            if (pp == Op && 0 == lp) return;
-            pp < zp && Dp(), pp > zp && Xp(Zp, pp - zp, -1), Xp(Zp, Op - pp, lp), mp(Tp, Zp, Ip), zp = Op
+              from: YY,
+              to: qY = YY,
+              insert: yY
+            } = VY;
+            if (YY > qY || YY < 0 || qY > QY) throw new RangeError(`Invalid change range ${YY} to ${qY} (in doc of length ${QY})`);
+            let pY = yY ? "string" == typeof yY ? FY.of(yY.split(bY || wY)) : yY : FY.empty,
+              ZY = pY.length;
+            if (YY == qY && 0 == ZY) return;
+            YY < vY && BY(), YY > vY && iY(lY, YY - vY, -1), iY(lY, qY - YY, ZY), uY(HY, lY, pY), vY = qY
           }
-        }(pp), Dp(!Op), Op
+        }(YY), BY(!qY), qY
       }
-      static empty(pp) {
-        return new np(pp ? [pp, -1] : [], [])
+      static empty(YY) {
+        return new zY(YY ? [YY, -1] : [], [])
       }
-      static fromJSON(pp) {
-        if (!Array.isArray(pp)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let op = [],
-          gp = [];
-        for (let Zp = 0; Zp < pp.length; Zp++) {
-          let Tp = pp[Zp];
-          if ("number" == typeof Tp) op.push(Tp, -1);
+      static fromJSON(YY) {
+        if (!Array.isArray(YY)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let QY = [],
+          bY = [];
+        for (let lY = 0; lY < YY.length; lY++) {
+          let HY = YY[lY];
+          if ("number" == typeof HY) QY.push(HY, -1);
           else {
-            if (!Array.isArray(Tp) || "number" != typeof Tp[0] || Tp.some(((pp, op) => op && "string" != typeof pp))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == Tp.length) op.push(Tp[0], 0);
+            if (!Array.isArray(HY) || "number" != typeof HY[0] || HY.some(((YY, QY) => QY && "string" != typeof YY))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == HY.length) QY.push(HY[0], 0);
             else {
-              for (; gp.length < Zp;) gp.push(Cp.empty);
-              gp[Zp] = Cp.of(Tp.slice(1)), op.push(Tp[0], gp[Zp].length)
+              for (; bY.length < lY;) bY.push(FY.empty);
+              bY[lY] = FY.of(HY.slice(1)), QY.push(HY[0], bY[lY].length)
             }
           }
         }
-        return new np(op, gp)
+        return new zY(QY, bY)
       }
-      static createSet(pp, op) {
-        return new np(pp, op)
+      static createSet(YY, QY) {
+        return new zY(YY, QY)
       }
     }
 
-    function Xp(pp, op, gp) {
-      let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == op && gp <= 0) return;
-      let Tp = pp.length - 2;
-      Tp >= 0 && gp <= 0 && gp == pp[Tp + 1] ? pp[Tp] += op : Tp >= 0 && 0 == op && 0 == pp[Tp] ? pp[Tp + 1] += gp : Zp ? (pp[Tp] += op, pp[Tp + 1] += gp) : pp.push(op, gp)
+    function iY(YY, QY, bY) {
+      let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == QY && bY <= 0) return;
+      let HY = YY.length - 2;
+      HY >= 0 && bY <= 0 && bY == YY[HY + 1] ? YY[HY] += QY : HY >= 0 && 0 == QY && 0 == YY[HY] ? YY[HY + 1] += bY : lY ? (YY[HY] += QY, YY[HY + 1] += bY) : YY.push(QY, bY)
     }
 
-    function mp(pp, op, gp) {
-      if (0 == gp.length) return;
-      let Zp = op.length - 2 >> 1;
-      if (Zp < pp.length) pp[pp.length - 1] = pp[pp.length - 1].append(gp);
+    function uY(YY, QY, bY) {
+      if (0 == bY.length) return;
+      let lY = QY.length - 2 >> 1;
+      if (lY < YY.length) YY[YY.length - 1] = YY[YY.length - 1].append(bY);
       else {
-        for (; pp.length < Zp;) pp.push(Cp.empty);
-        pp.push(gp)
+        for (; YY.length < lY;) YY.push(FY.empty);
+        YY.push(bY)
       }
     }
 
-    function Wp(pp, op, gp) {
-      let Zp = pp.inserted;
-      for (let Tp = 0, zp = 0, Op = 0; Op < pp.sections.length;) {
-        let Dp = pp.sections[Op++],
-          ap = pp.sections[Op++];
-        if (ap < 0) Tp += Dp, zp += Dp;
+    function OY(YY, QY, bY) {
+      let lY = YY.inserted;
+      for (let HY = 0, vY = 0, qY = 0; qY < YY.sections.length;) {
+        let BY = YY.sections[qY++],
+          VY = YY.sections[qY++];
+        if (VY < 0) HY += BY, vY += BY;
         else {
-          let Bp = Tp,
-            Ip = zp,
-            lp = Cp.empty;
-          for (; Bp += Dp, Ip += ap, ap && Zp && (lp = lp.append(Zp[Op - 2 >> 1])), !(gp || Op == pp.sections.length || pp.sections[Op + 1] < 0);) Dp = pp.sections[Op++], ap = pp.sections[Op++];
-          op(Tp, Bp, zp, Ip, lp), Tp = Bp, zp = Ip
+          let yY = HY,
+            pY = vY,
+            ZY = FY.empty;
+          for (; yY += BY, pY += VY, VY && lY && (ZY = ZY.append(lY[qY - 2 >> 1])), !(bY || qY == YY.sections.length || YY.sections[qY + 1] < 0);) BY = YY.sections[qY++], VY = YY.sections[qY++];
+          QY(HY, yY, vY, pY, ZY), HY = yY, vY = pY
         }
       }
     }
 
-    function cp(pp, op, gp) {
-      let Zp = [],
-        Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        zp = new wp(pp),
-        Op = new wp(op),
-        Dp = 0;
-      for (let ap = -1;;) {
-        if (++Dp > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (zp.done && Op.len || Op.done && zp.len) throw new Error("Mismatched change set lengths");
-        if (-1 == zp.ins && -1 == Op.ins) {
-          let pp = Math.min(zp.len, Op.len);
-          Xp(Zp, pp, -1), zp.forward(pp), Op.forward(pp)
-        } else if (Op.ins >= 0 && (zp.ins < 0 || ap == zp.i || 0 == zp.off && (Op.len < zp.len || Op.len == zp.len && !gp))) {
-          let pp = Op.len;
-          for (Xp(Zp, Op.ins, -1); pp;) {
-            if (++Dp > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let op = Math.min(zp.len, pp);
-            zp.ins >= 0 && ap < zp.i && zp.len <= op && (Xp(Zp, 0, zp.ins), Tp && mp(Tp, Zp, zp.text), ap = zp.i), zp.forward(op), pp -= op
+    function WY(YY, QY, bY) {
+      let lY = [],
+        HY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        vY = new EY(YY),
+        qY = new EY(QY),
+        BY = 0;
+      for (let VY = -1;;) {
+        if (++BY > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (vY.done && qY.len || qY.done && vY.len) throw new Error("Mismatched change set lengths");
+        if (-1 == vY.ins && -1 == qY.ins) {
+          let YY = Math.min(vY.len, qY.len);
+          iY(lY, YY, -1), vY.forward(YY), qY.forward(YY)
+        } else if (qY.ins >= 0 && (vY.ins < 0 || VY == vY.i || 0 == vY.off && (qY.len < vY.len || qY.len == vY.len && !bY))) {
+          let YY = qY.len;
+          for (iY(lY, qY.ins, -1); YY;) {
+            if (++BY > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let QY = Math.min(vY.len, YY);
+            vY.ins >= 0 && VY < vY.i && vY.len <= QY && (iY(lY, 0, vY.ins), HY && uY(HY, lY, vY.text), VY = vY.i), vY.forward(QY), YY -= QY
           }
-          Op.next()
+          qY.next()
         } else {
-          if (!(zp.ins >= 0)) {
-            if (zp.done && Op.done) return Tp ? np.createSet(Zp, Tp) : Mp.create(Zp);
+          if (!(vY.ins >= 0)) {
+            if (vY.done && qY.done) return HY ? zY.createSet(lY, HY) : gY.create(lY);
             throw new Error("Mismatched change set lengths")
           } {
-            let pp = 0,
-              op = zp.len;
-            for (; op;) {
-              if (++Dp > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == Op.ins) {
-                let gp = Math.min(op, Op.len);
-                pp += gp, op -= gp, Op.forward(gp)
+            let YY = 0,
+              QY = vY.len;
+            for (; QY;) {
+              if (++BY > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == qY.ins) {
+                let bY = Math.min(QY, qY.len);
+                YY += bY, QY -= bY, qY.forward(bY)
               } else {
-                if (!(0 == Op.ins && Op.len < op)) break;
-                op -= Op.len, Op.next()
+                if (!(0 == qY.ins && qY.len < QY)) break;
+                QY -= qY.len, qY.next()
               }
             }
-            Xp(Zp, pp, ap < zp.i ? zp.ins : 0), Tp && ap < zp.i && mp(Tp, Zp, zp.text), ap = zp.i, zp.forward(zp.len - op)
+            iY(lY, YY, VY < vY.i ? vY.ins : 0), HY && VY < vY.i && uY(HY, lY, vY.text), VY = vY.i, vY.forward(vY.len - QY)
           }
         }
       }
     }
 
-    function Gp(pp, op) {
-      let gp = [],
-        Zp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        Tp = new wp(pp),
-        zp = new wp(op),
-        Op = 0;
-      for (let Dp = !1;;) {
-        if (++Op > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (Tp.done && zp.done) return Zp ? np.createSet(gp, Zp) : Mp.create(gp);
-        if (0 == Tp.ins) Xp(gp, Tp.len, 0, Dp), Tp.next();
-        else if (0 != zp.len || zp.done) {
-          if (Tp.done || zp.done) throw new Error("Mismatched change set lengths");
+    function tY(YY, QY) {
+      let bY = [],
+        lY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        HY = new EY(YY),
+        vY = new EY(QY),
+        qY = 0;
+      for (let BY = !1;;) {
+        if (++qY > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (HY.done && vY.done) return lY ? zY.createSet(bY, lY) : gY.create(bY);
+        if (0 == HY.ins) iY(bY, HY.len, 0, BY), HY.next();
+        else if (0 != vY.len || vY.done) {
+          if (HY.done || vY.done) throw new Error("Mismatched change set lengths");
           {
-            let pp = Math.min(Tp.len2, zp.len),
-              op = gp.length;
-            if (-1 == Tp.ins) {
-              let op = -1 == zp.ins ? -1 : zp.off ? 0 : zp.ins;
-              Xp(gp, pp, op, Dp), Zp && op && mp(Zp, gp, zp.text)
-            } else - 1 == zp.ins ? (Xp(gp, Tp.off ? 0 : Tp.len, pp, Dp), Zp && mp(Zp, gp, Tp.textBit(pp))) : (Xp(gp, Tp.off ? 0 : Tp.len, zp.off ? 0 : zp.ins, Dp), Zp && !zp.off && mp(Zp, gp, zp.text));
-            Dp = (Tp.ins > pp || zp.ins >= 0 && zp.len > pp) && (Dp || gp.length > op), Tp.forward2(pp), zp.forward(pp)
+            let YY = Math.min(HY.len2, vY.len),
+              QY = bY.length;
+            if (-1 == HY.ins) {
+              let QY = -1 == vY.ins ? -1 : vY.off ? 0 : vY.ins;
+              iY(bY, YY, QY, BY), lY && QY && uY(lY, bY, vY.text)
+            } else - 1 == vY.ins ? (iY(bY, HY.off ? 0 : HY.len, YY, BY), lY && uY(lY, bY, HY.textBit(YY))) : (iY(bY, HY.off ? 0 : HY.len, vY.off ? 0 : vY.ins, BY), lY && !vY.off && uY(lY, bY, vY.text));
+            BY = (HY.ins > YY || vY.ins >= 0 && vY.len > YY) && (BY || bY.length > QY), HY.forward2(YY), vY.forward(YY)
           }
-        } else Xp(gp, 0, zp.ins, Dp), Zp && mp(Zp, gp, zp.text), zp.next()
+        } else iY(bY, 0, vY.ins, BY), lY && uY(lY, bY, vY.text), vY.next()
       }
     }
-    class wp {
-      constructor(pp) {
-        this.set = pp, this.i = 0, this.next()
+    class EY {
+      constructor(YY) {
+        this.set = YY, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: pp
+          sections: YY
         } = this.set;
-        this.i < pp.length ? (this.len = pp[this.i++], this.ins = pp[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < YY.length ? (this.len = YY[this.i++], this.ins = YY[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: pp
-        } = this.set, op = this.i - 2 >> 1;
-        return op >= pp.length ? Cp.empty : pp[op]
+          inserted: YY
+        } = this.set, QY = this.i - 2 >> 1;
+        return QY >= YY.length ? FY.empty : YY[QY]
       }
-      textBit(pp) {
+      textBit(YY) {
         let {
-          inserted: op
-        } = this.set, gp = this.i - 2 >> 1;
-        return gp >= op.length && !pp ? Cp.empty : op[gp].slice(this.off, null == pp ? void 0 : this.off + pp)
+          inserted: QY
+        } = this.set, bY = this.i - 2 >> 1;
+        return bY >= QY.length && !YY ? FY.empty : QY[bY].slice(this.off, null == YY ? void 0 : this.off + YY)
       }
-      forward(pp) {
-        pp == this.len ? this.next() : (this.len -= pp, this.off += pp)
+      forward(YY) {
+        YY == this.len ? this.next() : (this.len -= YY, this.off += YY)
       }
-      forward2(pp) {
-        -1 == this.ins ? this.forward(pp) : pp == this.ins ? this.next() : (this.ins -= pp, this.off += pp)
+      forward2(YY) {
+        -1 == this.ins ? this.forward(YY) : YY == this.ins ? this.next() : (this.ins -= YY, this.off += YY)
       }
     }
-    class Pp {
-      constructor(pp, op, gp) {
-        this.from = pp, this.to = op, this.flags = gp
+    class UY {
+      constructor(YY, QY, bY) {
+        this.from = YY, this.to = QY, this.flags = bY
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let pp = 7 & this.flags;
-        return 7 == pp ? null : pp
+        let YY = 7 & this.flags;
+        return 7 == YY ? null : YY
       }
       get goalColumn() {
-        let pp = this.flags >> 6;
-        return 16777215 == pp ? void 0 : pp
+        let YY = this.flags >> 6;
+        return 16777215 == YY ? void 0 : YY
       }
-      map(pp) {
-        let op, gp, Zp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? op = gp = pp.mapPos(this.from, Zp) : (op = pp.mapPos(this.from, 1), gp = pp.mapPos(this.to, -1)), op == this.from && gp == this.to ? this : new Pp(op, gp, this.flags)
+      map(YY) {
+        let QY, bY, lY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? QY = bY = YY.mapPos(this.from, lY) : (QY = YY.mapPos(this.from, 1), bY = YY.mapPos(this.to, -1)), QY == this.from && bY == this.to ? this : new UY(QY, bY, this.flags)
       }
-      extend(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (pp <= this.anchor && op >= this.anchor) return Hp.range(pp, op, void 0, void 0, gp);
-        let Zp = Math.abs(pp - this.anchor) > Math.abs(op - this.anchor) ? pp : op;
-        return Hp.range(this.anchor, Zp, void 0, void 0, gp)
+      extend(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (YY <= this.anchor && QY >= this.anchor) return NY.range(YY, QY, void 0, void 0, bY);
+        let lY = Math.abs(YY - this.anchor) > Math.abs(QY - this.anchor) ? YY : QY;
+        return NY.range(this.anchor, lY, void 0, void 0, bY)
       }
-      eq(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == pp.anchor && this.head == pp.head && this.goalColumn == pp.goalColumn && (!op || !this.empty || this.assoc == pp.assoc)
+      eq(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == YY.anchor && this.head == YY.head && this.goalColumn == YY.goalColumn && (!QY || !this.empty || this.assoc == YY.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(pp) {
-        if (!pp || "number" != typeof pp.anchor || "number" != typeof pp.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return Hp.range(pp.anchor, pp.head)
+      static fromJSON(YY) {
+        if (!YY || "number" != typeof YY.anchor || "number" != typeof YY.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return NY.range(YY.anchor, YY.head)
       }
-      static create(pp, op, gp) {
-        return new Pp(pp, op, gp)
+      static create(YY, QY, bY) {
+        return new UY(YY, QY, bY)
       }
     }
-    class Hp {
-      constructor(pp, op) {
-        this.tl = pp, this.mainIndex = op
+    class NY {
+      constructor(YY, QY) {
+        this.TZ = YY, this.mainIndex = QY
       }
-      map(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return pp.empty ? this : Hp.create(this.tl.map((gp => gp.map(pp, op))), this.mainIndex)
+      map(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return YY.empty ? this : NY.create(this.TZ.map((bY => bY.map(YY, QY))), this.mainIndex)
       }
-      eq(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.tl.length != pp.tl.length || this.mainIndex != pp.mainIndex) return !1;
-        for (let gp = 0; gp < this.tl.length; gp++)
-          if (!this.tl[gp].eq(pp.tl[gp], op)) return !1;
+      eq(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.TZ.length != YY.TZ.length || this.mainIndex != YY.mainIndex) return !1;
+        for (let bY = 0; bY < this.TZ.length; bY++)
+          if (!this.TZ[bY].eq(YY.TZ[bY], QY)) return !1;
         return !0
       }
       get main() {
-        return this.tl[this.mainIndex]
+        return this.TZ[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.tl.length ? this : new Hp([this.main], 0)
+        return 1 == this.TZ.length ? this : new NY([this.main], 0)
       }
-      addRange(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return Hp.create([pp].concat(this.tl), op ? 0 : this.mainIndex + 1)
+      addRange(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return NY.create([YY].concat(this.TZ), QY ? 0 : this.mainIndex + 1)
       }
-      replaceRange(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          gp = this.tl.slice();
-        return gp[op] = pp, Hp.create(gp, this.mainIndex)
+      replaceRange(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          bY = this.TZ.slice();
+        return bY[QY] = YY, NY.create(bY, this.mainIndex)
       }
       toJSON() {
         return {
-          tl: this.tl.map((pp => pp.toJSON())),
+          TZ: this.TZ.map((YY => YY.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(pp) {
-        if (!pp || !Array.isArray(pp.tl) || "number" != typeof pp.main || pp.main >= pp.tl.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new Hp(pp.tl.map((pp => Pp.fromJSON(pp))), pp.main)
+      static fromJSON(YY) {
+        if (!YY || !Array.isArray(YY.TZ) || "number" != typeof YY.main || YY.main >= YY.TZ.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new NY(YY.TZ.map((YY => UY.fromJSON(YY))), YY.main)
       }
-      static single(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp;
-        return new Hp([Hp.range(pp, op)], 0)
+      static single(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY;
+        return new NY([NY.range(YY, QY)], 0)
       }
-      static create(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == pp.length) throw new RangeError("A selection needs at least one range");
-        for (let gp = 0, Zp = 0; Zp < pp.length; Zp++) {
-          let Tp = pp[Zp];
-          if (Tp.empty ? Tp.from <= gp : Tp.from < gp) return Hp.normalized(pp.slice(), op);
-          gp = Tp.to
+      static create(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == YY.length) throw new RangeError("A selection needs at least one range");
+        for (let bY = 0, lY = 0; lY < YY.length; lY++) {
+          let HY = YY[lY];
+          if (HY.empty ? HY.from <= bY : HY.from < bY) return NY.normalized(YY.slice(), QY);
+          bY = HY.to
         }
-        return new Hp(pp, op)
+        return new NY(YY, QY)
       }
-      static cursor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0,
-          Zp = arguments.length > 3 ? arguments[3] : void 0;
-        return Pp.create(pp, pp, (0 == op ? 0 : op < 0 ? 8 : 16) | (null == gp ? 7 : Math.min(6, gp)) | (null !== Zp && void 0 !== Zp ? Zp : 16777215) << 6)
+      static cursor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0,
+          lY = arguments.length > 3 ? arguments[3] : void 0;
+        return UY.create(YY, YY, (0 == QY ? 0 : QY < 0 ? 8 : 16) | (null == bY ? 7 : Math.min(6, bY)) | (null !== lY && void 0 !== lY ? lY : 16777215) << 6)
       }
-      static range(pp, op, gp, Zp, Tp) {
-        let zp = (null !== gp && void 0 !== gp ? gp : 16777215) << 6 | (null == Zp ? 7 : Math.min(6, Zp));
-        return Tp || pp == op || (Tp = op < pp ? 1 : -1), op < pp ? Pp.create(op, pp, 48 | zp) : Pp.create(pp, op, (Tp ? Tp < 0 ? 8 : 16 : 0) | zp)
+      static range(YY, QY, bY, lY, HY) {
+        let vY = (null !== bY && void 0 !== bY ? bY : 16777215) << 6 | (null == lY ? 7 : Math.min(6, lY));
+        return HY || YY == QY || (HY = QY < YY ? 1 : -1), QY < YY ? UY.create(QY, YY, 48 | vY) : UY.create(YY, QY, (HY ? HY < 0 ? 8 : 16 : 0) | vY)
       }
-      static normalized(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = pp[op];
-        pp.sort(((pp, op) => pp.from - op.from)), op = pp.indexOf(gp);
-        for (let Zp = 1; Zp < pp.length; Zp++) {
-          let gp = pp[Zp],
-            Tp = pp[Zp - 1];
-          if (gp.empty ? gp.from <= Tp.to : gp.from < Tp.to) {
-            let zp = Tp.from,
-              Op = Math.max(gp.to, Tp.to);
-            Zp <= op && op--, pp.splice(--Zp, 2, gp.anchor > gp.head ? Hp.range(Op, zp) : Hp.range(zp, Op))
+      static normalized(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = YY[QY];
+        YY.sort(((YY, QY) => YY.from - QY.from)), QY = YY.indexOf(bY);
+        for (let lY = 1; lY < YY.length; lY++) {
+          let bY = YY[lY],
+            HY = YY[lY - 1];
+          if (bY.empty ? bY.from <= HY.to : bY.from < HY.to) {
+            let vY = HY.from,
+              qY = Math.max(bY.to, HY.to);
+            lY <= QY && QY--, YY.splice(--lY, 2, bY.anchor > bY.head ? NY.range(qY, vY) : NY.range(vY, qY))
           }
         }
-        return new Hp(pp, op)
+        return new NY(YY, QY)
       }
     }
 
-    function Yp(pp, op) {
-      for (let gp of pp.tl)
-        if (gp.to > op) throw new RangeError("Selection points outside of document")
+    function IY(YY, QY) {
+      for (let bY of YY.TZ)
+        if (bY.to > QY) throw new RangeError("Selection points outside of document")
     }
-    let xp = 0;
-    class Qp {
-      constructor(pp, op, gp, Zp, Tp) {
-        this.combine = pp, this.compareInput = op, this.compare = gp, this.isStatic = Zp, this.id = xp++, this.default = pp([]), this.extensions = "function" == typeof Tp ? Tp(this) : Tp
+    let sY = 0;
+    class nY {
+      constructor(YY, QY, bY, lY, HY) {
+        this.combine = YY, this.compareInput = QY, this.compare = bY, this.isStatic = lY, this.id = sY++, this.default = YY([]), this.extensions = "function" == typeof HY ? HY(this) : HY
       }
       get reader() {
         return this
       }
       static define() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new Qp(pp.combine || (pp => pp), pp.compareInput || ((pp, op) => pp === op), pp.compare || (pp.combine ? (pp, op) => pp === op : Ep), !!pp.static, pp.enables)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new nY(YY.combine || (YY => YY), YY.compareInput || ((YY, QY) => YY === QY), YY.compare || (YY.combine ? (YY, QY) => YY === QY : MY), !!YY.static, YY.enables)
       }
-      of(pp) {
-        return new hp([], this, 0, pp)
+      of(YY) {
+        return new aY([], this, 0, YY)
       }
-      compute(pp, op) {
+      compute(YY, QY) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new hp(pp, this, 1, op)
+        return new aY(YY, this, 1, QY)
       }
-      computeN(pp, op) {
+      computeN(YY, QY) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new hp(pp, this, 2, op)
+        return new aY(YY, this, 2, QY)
       }
-      from(pp, op) {
-        return op || (op = pp => pp), this.compute([pp], (gp => op(gp.field(pp))))
+      from(YY, QY) {
+        return QY || (QY = YY => YY), this.compute([YY], (bY => QY(bY.field(YY))))
       }
     }
 
-    function Ep(pp, op) {
-      return pp == op || pp.length == op.length && pp.every(((pp, gp) => pp === op[gp]))
+    function MY(YY, QY) {
+      return YY == QY || YY.length == QY.length && YY.every(((YY, bY) => YY === QY[bY]))
     }
-    class hp {
-      constructor(pp, op, gp, Zp) {
-        this.dependencies = pp, this.facet = op, this.type = gp, this.value = Zp, this.id = xp++
+    class aY {
+      constructor(YY, QY, bY, lY) {
+        this.dependencies = YY, this.facet = QY, this.type = bY, this.value = lY, this.id = sY++
       }
-      dynamicSlot(pp) {
-        var op;
-        let gp = this.value,
-          Zp = this.facet.compareInput,
-          Tp = this.id,
-          zp = pp[Tp] >> 1,
-          Op = 2 == this.type,
-          Dp = !1,
-          ap = !1,
-          Bp = [];
-        for (let Ip of this.dependencies) "doc" == Ip ? Dp = !0 : "selection" == Ip ? ap = !0 : 0 == (1 & (null !== (op = pp[Ip.id]) && void 0 !== op ? op : 1)) && Bp.push(pp[Ip.id]);
+      dynamicSlot(YY) {
+        var QY;
+        let bY = this.value,
+          lY = this.facet.compareInput,
+          HY = this.id,
+          vY = YY[HY] >> 1,
+          qY = 2 == this.type,
+          BY = !1,
+          VY = !1,
+          yY = [];
+        for (let pY of this.dependencies) "doc" == pY ? BY = !0 : "selection" == pY ? VY = !0 : 0 == (1 & (null !== (QY = YY[pY.id]) && void 0 !== QY ? QY : 1)) && yY.push(YY[pY.id]);
         return {
-          create: pp => (pp.values[zp] = gp(pp), 1),
-          update(pp, op) {
-            if (Dp && op.docChanged || ap && (op.docChanged || op.selection) || ep(pp, Bp)) {
-              let op = gp(pp);
-              if (Op ? !tp(op, pp.values[zp], Zp) : !Zp(op, pp.values[zp])) return pp.values[zp] = op, 1
+          create: YY => (YY.values[vY] = bY(YY), 1),
+          update(YY, QY) {
+            if (BY && QY.docChanged || VY && (QY.docChanged || QY.selection) || TY(YY, yY)) {
+              let QY = bY(YY);
+              if (qY ? !XY(QY, YY.values[vY], lY) : !lY(QY, YY.values[vY])) return YY.values[vY] = QY, 1
             }
             return 0
           },
-          reconfigure: (pp, op) => {
-            let Dp, ap = op.config.address[Tp];
-            if (null != ap) {
-              let Tp = bo(op, ap);
-              if (this.dependencies.every((gp => gp instanceof Qp ? op.facet(gp) === pp.facet(gp) : !(gp instanceof Np) || op.field(gp, !1) == pp.field(gp, !1))) || (Op ? tp(Dp = gp(pp), Tp, Zp) : Zp(Dp = gp(pp), Tp))) return pp.values[zp] = Tp, 0
-            } else Dp = gp(pp);
-            return pp.values[zp] = Dp, 1
+          reconfigure: (YY, QY) => {
+            let BY, VY = QY.config.address[HY];
+            if (null != VY) {
+              let HY = pQ(QY, VY);
+              if (this.dependencies.every((bY => bY instanceof nY ? QY.facet(bY) === YY.facet(bY) : !(bY instanceof JY) || QY.field(bY, !1) == YY.field(bY, !1))) || (qY ? XY(BY = bY(YY), HY, lY) : lY(BY = bY(YY), HY))) return YY.values[vY] = HY, 0
+            } else BY = bY(YY);
+            return YY.values[vY] = BY, 1
           }
         }
       }
     }
 
-    function tp(pp, op, gp) {
-      if (pp.length != op.length) return !1;
-      for (let Zp = 0; Zp < pp.length; Zp++)
-        if (!gp(pp[Zp], op[Zp])) return !1;
+    function XY(YY, QY, bY) {
+      if (YY.length != QY.length) return !1;
+      for (let lY = 0; lY < YY.length; lY++)
+        if (!bY(YY[lY], QY[lY])) return !1;
       return !0
     }
 
-    function ep(pp, op) {
-      let gp = !1;
-      for (let Zp of op) 1 & Io(pp, Zp) && (gp = !0);
-      return gp
+    function TY(YY, QY) {
+      let bY = !1;
+      for (let lY of QY) 1 & yQ(YY, lY) && (bY = !0);
+      return bY
     }
 
-    function fp(pp, op, gp) {
-      let Zp = gp.map((op => pp[op.id])),
-        Tp = gp.map((pp => pp.type)),
-        zp = Zp.filter((pp => !(1 & pp))),
-        Op = pp[op.id] >> 1;
+    function RY(YY, QY, bY) {
+      let lY = bY.map((QY => YY[QY.id])),
+        HY = bY.map((YY => YY.type)),
+        vY = lY.filter((YY => !(1 & YY))),
+        qY = YY[QY.id] >> 1;
 
-      function Dp(pp) {
-        let gp = [];
-        for (let op = 0; op < Zp.length; op++) {
-          let zp = bo(pp, Zp[op]);
-          if (2 == Tp[op])
-            for (let pp of zp) gp.push(pp);
-          else gp.push(zp)
+      function BY(YY) {
+        let bY = [];
+        for (let QY = 0; QY < lY.length; QY++) {
+          let vY = pQ(YY, lY[QY]);
+          if (2 == HY[QY])
+            for (let YY of vY) bY.push(YY);
+          else bY.push(vY)
         }
-        return op.combine(gp)
+        return QY.combine(bY)
       }
       return {
-        create(pp) {
-          for (let op of Zp) Io(pp, op);
-          return pp.values[Op] = Dp(pp), 1
+        create(YY) {
+          for (let QY of lY) yQ(YY, QY);
+          return YY.values[qY] = BY(YY), 1
         },
-        update(pp, gp) {
-          if (!ep(pp, zp)) return 0;
-          let Zp = Dp(pp);
-          return op.compare(Zp, pp.values[Op]) ? 0 : (pp.values[Op] = Zp, 1)
+        update(YY, bY) {
+          if (!TY(YY, vY)) return 0;
+          let lY = BY(YY);
+          return QY.compare(lY, YY.values[qY]) ? 0 : (YY.values[qY] = lY, 1)
         },
-        reconfigure(pp, Tp) {
-          let zp = ep(pp, Zp),
-            ap = Tp.config.facets[op.id],
-            Bp = Tp.facet(op);
-          if (ap && !zp && Ep(gp, ap)) return pp.values[Op] = Bp, 0;
-          let Ip = Dp(pp);
-          return op.compare(Ip, Bp) ? (pp.values[Op] = Bp, 0) : (pp.values[Op] = Ip, 1)
+        reconfigure(YY, HY) {
+          let vY = TY(YY, lY),
+            VY = HY.config.facets[QY.id],
+            yY = HY.facet(QY);
+          if (VY && !vY && MY(bY, VY)) return YY.values[qY] = yY, 0;
+          let pY = BY(YY);
+          return QY.compare(pY, yY) ? (YY.values[qY] = yY, 0) : (YY.values[qY] = pY, 1)
         }
       }
     }
-    const Kp = Qp.define({
+    const SY = nY.define({
       static: !0
     });
-    class Np {
-      constructor(pp, op, gp, Zp, Tp) {
-        this.id = pp, this.createF = op, this.updateF = gp, this.compareF = Zp, this.spec = Tp, this.provides = void 0
+    class JY {
+      constructor(YY, QY, bY, lY, HY) {
+        this.id = YY, this.createF = QY, this.updateF = bY, this.compareF = lY, this.spec = HY, this.provides = void 0
       }
-      static define(pp) {
-        let op = new Np(xp++, pp.create, pp.update, pp.compare || ((pp, op) => pp === op), pp);
-        return pp.provide && (op.provides = pp.provide(op)), op
+      static define(YY) {
+        let QY = new JY(sY++, YY.create, YY.update, YY.compare || ((YY, QY) => YY === QY), YY);
+        return YY.provide && (QY.provides = YY.provide(QY)), QY
       }
-      create(pp) {
-        let op = pp.facet(Kp).find((pp => pp.field == this));
-        return ((null === op || void 0 === op ? void 0 : op.create) || this.createF)(pp)
+      create(YY) {
+        let QY = YY.facet(SY).find((YY => YY.field == this));
+        return ((null === QY || void 0 === QY ? void 0 : QY.create) || this.createF)(YY)
       }
-      slot(pp) {
-        let op = pp[this.id] >> 1;
+      slot(YY) {
+        let QY = YY[this.id] >> 1;
         return {
-          create: pp => (pp.values[op] = this.create(pp), 1),
-          update: (pp, gp) => {
-            let Zp = pp.values[op],
-              Tp = this.updateF(Zp, gp);
-            return this.compareF(Zp, Tp) ? 0 : (pp.values[op] = Tp, 1)
+          create: YY => (YY.values[QY] = this.create(YY), 1),
+          update: (YY, bY) => {
+            let lY = YY.values[QY],
+              HY = this.updateF(lY, bY);
+            return this.compareF(lY, HY) ? 0 : (YY.values[QY] = HY, 1)
           },
-          reconfigure: (pp, gp) => {
-            let Zp, Tp = pp.facet(Kp),
-              zp = gp.facet(Kp);
-            return (Zp = Tp.find((pp => pp.field == this))) && Zp != zp.find((pp => pp.field == this)) ? (pp.values[op] = Zp.create(pp), 1) : null != gp.config.address[this.id] ? (pp.values[op] = gp.field(this), 0) : (pp.values[op] = this.create(pp), 1)
+          reconfigure: (YY, bY) => {
+            let lY, HY = YY.facet(SY),
+              vY = bY.facet(SY);
+            return (lY = HY.find((YY => YY.field == this))) && lY != vY.find((YY => YY.field == this)) ? (YY.values[QY] = lY.create(YY), 1) : null != bY.config.address[this.id] ? (YY.values[QY] = bY.field(this), 0) : (YY.values[QY] = this.create(YY), 1)
           }
         }
       }
-      init(pp) {
-        return [this, Kp.of({
+      init(YY) {
+        return [this, SY.of({
           field: this,
-          create: pp
+          create: YY
         })]
       }
       get extension() {
         return this
       }
     }
-    const po = 4,
-      oo = 3,
-      go = 2,
-      Zo = 1;
+    const kY = 4,
+      YQ = 3,
+      QQ = 2,
+      bQ = 1;
 
-    function To(pp) {
-      return op => new Oo(op, pp)
+    function lQ(YY) {
+      return QY => new vQ(QY, YY)
     }
-    const zo = {
-      highest: To(0),
-      high: To(Zo),
-      default: To(go),
-      low: To(oo),
-      lowest: To(po)
+    const HQ = {
+      highest: lQ(0),
+      high: lQ(bQ),
+      default: lQ(QQ),
+      low: lQ(YQ),
+      lowest: lQ(kY)
     };
-    class Oo {
-      constructor(pp, op) {
-        this.inner = pp, this.prec = op
+    class vQ {
+      constructor(YY, QY) {
+        this.inner = YY, this.prec = QY
       }
     }
-    class Do {
-      of(pp) {
-        return new ao(this, pp)
+    class qQ {
+      of(YY) {
+        return new BQ(this, YY)
       }
-      reconfigure(pp) {
-        return Do.reconfigure.of({
+      reconfigure(YY) {
+        return qQ.reconfigure.of({
           compartment: this,
-          extension: pp
+          extension: YY
         })
       }
-      get(pp) {
-        return pp.config.compartments.get(this)
+      get(YY) {
+        return YY.config.compartments.get(this)
       }
     }
-    class ao {
-      constructor(pp, op) {
-        this.compartment = pp, this.inner = op
+    class BQ {
+      constructor(YY, QY) {
+        this.compartment = YY, this.inner = QY
       }
     }
-    class Bo {
-      constructor(pp, op, gp, Zp, Tp, zp) {
-        for (this.base = pp, this.compartments = op, this.dynamicSlots = gp, this.address = Zp, this.staticValues = Tp, this.facets = zp, this.statusTemplate = []; this.statusTemplate.length < gp.length;) this.statusTemplate.push(0)
+    class VQ {
+      constructor(YY, QY, bY, lY, HY, vY) {
+        for (this.base = YY, this.compartments = QY, this.dynamicSlots = bY, this.address = lY, this.staticValues = HY, this.facets = vY, this.statusTemplate = []; this.statusTemplate.length < bY.length;) this.statusTemplate.push(0)
       }
-      staticFacet(pp) {
-        let op = this.address[pp.id];
-        return null == op ? pp.default : this.staticValues[op >> 1]
+      staticFacet(YY) {
+        let QY = this.address[YY.id];
+        return null == QY ? YY.default : this.staticValues[QY >> 1]
       }
-      static resolve(pp, op, gp) {
-        let Zp = [],
-          Tp = Object.create(null),
-          zp = new Map;
-        for (let lp of function(pp, op, gp) {
-            let Zp = [
+      static resolve(YY, QY, bY) {
+        let lY = [],
+          HY = Object.create(null),
+          vY = new Map;
+        for (let ZY of function(YY, QY, bY) {
+            let lY = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              Tp = new Map;
+              HY = new Map;
 
-            function zp(pp, Op) {
-              let Dp = Tp.get(pp);
-              if (null != Dp) {
-                if (Dp <= Op) return;
-                let op = Zp[Dp].indexOf(pp);
-                op > -1 && Zp[Dp].splice(op, 1), pp instanceof ao && gp.delete(pp.compartment)
+            function vY(YY, qY) {
+              let BY = HY.get(YY);
+              if (null != BY) {
+                if (BY <= qY) return;
+                let QY = lY[BY].indexOf(YY);
+                QY > -1 && lY[BY].splice(QY, 1), YY instanceof BQ && bY.delete(YY.compartment)
               }
-              if (Tp.set(pp, Op), Array.isArray(pp))
-                for (let op of pp) zp(op, Op);
-              else if (pp instanceof ao) {
-                if (gp.has(pp.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let Zp = op.get(pp.compartment) || pp.inner;
-                gp.set(pp.compartment, Zp), zp(Zp, Op)
-              } else if (pp instanceof Oo) zp(pp.inner, pp.prec);
-              else if (pp instanceof Np) Zp[Op].push(pp), pp.provides && zp(pp.provides, Op);
-              else if (pp instanceof hp) Zp[Op].push(pp), pp.facet.extensions && zp(pp.facet.extensions, go);
+              if (HY.set(YY, qY), Array.isArray(YY))
+                for (let QY of YY) vY(QY, qY);
+              else if (YY instanceof BQ) {
+                if (bY.has(YY.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let lY = QY.get(YY.compartment) || YY.inner;
+                bY.set(YY.compartment, lY), vY(lY, qY)
+              } else if (YY instanceof vQ) vY(YY.inner, YY.prec);
+              else if (YY instanceof JY) lY[qY].push(YY), YY.provides && vY(YY.provides, qY);
+              else if (YY instanceof aY) lY[qY].push(YY), YY.facet.extensions && vY(YY.facet.extensions, QQ);
               else {
-                let op = pp.extension;
-                if (!op) throw new Error(`Unrecognized extension value in extension set (${pp}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                zp(op, Op)
+                let QY = YY.extension;
+                if (!QY) throw new Error(`Unrecognized extension value in extension set (${YY}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                vY(QY, qY)
               }
             }
-            return zp(pp, go), Zp.reduce(((pp, op) => pp.concat(op)))
-          }(pp, op, zp)) lp instanceof Np ? Zp.push(lp) : (Tp[lp.facet.id] || (Tp[lp.facet.id] = [])).push(lp);
-        let Op = Object.create(null),
-          Dp = [],
-          ap = [];
-        for (let lp of Zp) Op[lp.id] = ap.length << 1, ap.push((pp => lp.slot(pp)));
-        let Bp = null === gp || void 0 === gp ? void 0 : gp.config.facets;
-        for (let lp in Tp) {
-          let pp = Tp[lp],
-            op = pp[0].facet,
-            Zp = Bp && Bp[lp] || [];
-          if (pp.every((pp => 0 == pp.type)))
-            if (Op[op.id] = Dp.length << 1 | 1, Ep(Zp, pp)) Dp.push(gp.facet(op));
+            return vY(YY, QQ), lY.reduce(((YY, QY) => YY.concat(QY)))
+          }(YY, QY, vY)) ZY instanceof JY ? lY.push(ZY) : (HY[ZY.facet.id] || (HY[ZY.facet.id] = [])).push(ZY);
+        let qY = Object.create(null),
+          BY = [],
+          VY = [];
+        for (let ZY of lY) qY[ZY.id] = VY.length << 1, VY.push((YY => ZY.slot(YY)));
+        let yY = null === bY || void 0 === bY ? void 0 : bY.config.facets;
+        for (let ZY in HY) {
+          let YY = HY[ZY],
+            QY = YY[0].facet,
+            lY = yY && yY[ZY] || [];
+          if (YY.every((YY => 0 == YY.type)))
+            if (qY[QY.id] = BY.length << 1 | 1, MY(lY, YY)) BY.push(bY.facet(QY));
             else {
-              let Zp = op.combine(pp.map((pp => pp.value)));
-              Dp.push(gp && op.compare(Zp, gp.facet(op)) ? gp.facet(op) : Zp)
+              let lY = QY.combine(YY.map((YY => YY.value)));
+              BY.push(bY && QY.compare(lY, bY.facet(QY)) ? bY.facet(QY) : lY)
             }
           else {
-            for (let op of pp) 0 == op.type ? (Op[op.id] = Dp.length << 1 | 1, Dp.push(op.value)) : (Op[op.id] = ap.length << 1, ap.push((pp => op.dynamicSlot(pp))));
-            Op[op.id] = ap.length << 1, ap.push((gp => fp(gp, op, pp)))
+            for (let QY of YY) 0 == QY.type ? (qY[QY.id] = BY.length << 1 | 1, BY.push(QY.value)) : (qY[QY.id] = VY.length << 1, VY.push((YY => QY.dynamicSlot(YY))));
+            qY[QY.id] = VY.length << 1, VY.push((bY => RY(bY, QY, YY)))
           }
         }
-        let Ip = ap.map((pp => pp(Op)));
-        return new Bo(pp, zp, Ip, Op, Dp, Tp)
+        let pY = VY.map((YY => YY(qY)));
+        return new VQ(YY, vY, pY, qY, BY, HY)
       }
     }
 
-    function Io(pp, op) {
-      if (1 & op) return 2;
-      let gp = op >> 1,
-        Zp = pp.status[gp];
-      if (4 == Zp) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & Zp) return Zp;
-      pp.status[gp] = 4;
-      let Tp = pp.computeSlot(pp, pp.config.dynamicSlots[gp]);
-      return pp.status[gp] = 2 | Tp
+    function yQ(YY, QY) {
+      if (1 & QY) return 2;
+      let bY = QY >> 1,
+        lY = YY.status[bY];
+      if (4 == lY) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & lY) return lY;
+      YY.status[bY] = 4;
+      let HY = YY.computeSlot(YY, YY.config.dynamicSlots[bY]);
+      return YY.status[bY] = 2 | HY
     }
 
-    function bo(pp, op) {
-      return 1 & op ? pp.config.staticValues[op >> 1] : pp.values[op >> 1]
+    function pQ(YY, QY) {
+      return 1 & QY ? YY.config.staticValues[QY >> 1] : YY.values[QY >> 1]
     }
-    const jo = Qp.define(),
-      qo = Qp.define({
-        combine: pp => pp.some((pp => pp)),
+    const ZQ = nY.define(),
+      fQ = nY.define({
+        combine: YY => YY.some((YY => YY)),
         static: !0
       }),
-      Co = Qp.define({
-        combine: pp => pp.length ? pp[0] : void 0,
+      CQ = nY.define({
+        combine: YY => YY.length ? YY[0] : void 0,
         static: !0
       }),
-      io = Qp.define(),
-      Uo = Qp.define(),
-      ro = Qp.define(),
-      Vo = Qp.define({
-        combine: pp => !!pp.length && pp[0]
+      oQ = nY.define(),
+      FQ = nY.define(),
+      xQ = nY.define(),
+      KQ = nY.define({
+        combine: YY => !!YY.length && YY[0]
       });
-    class vo {
-      constructor(pp, op) {
-        this.type = pp, this.value = op
+    class eQ {
+      constructor(YY, QY) {
+        this.type = YY, this.value = QY
       }
       static define() {
-        return new So
+        return new DQ
       }
     }
-    class So {
-      of(pp) {
-        return new vo(this, pp)
+    class DQ {
+      of(YY) {
+        return new eQ(this, YY)
       }
     }
-    class Ro {
-      constructor(pp) {
-        this.map = pp
+    class GQ {
+      constructor(YY) {
+        this.map = YY
       }
-      of(pp) {
-        return new Fo(this, pp)
+      of(YY) {
+        return new AQ(this, YY)
       }
     }
-    class Fo {
-      constructor(pp, op) {
-        this.type = pp, this.value = op
+    class AQ {
+      constructor(YY, QY) {
+        this.type = YY, this.value = QY
       }
-      map(pp) {
-        let op = this.type.map(this.value, pp);
-        return void 0 === op ? void 0 : op == this.value ? this : new Fo(this.type, op)
+      map(YY) {
+        let QY = this.type.map(this.value, YY);
+        return void 0 === QY ? void 0 : QY == this.value ? this : new AQ(this.type, QY)
       }
-      is(pp) {
-        return this.type == pp
+      is(YY) {
+        return this.type == YY
       }
       static define() {
-        return new Ro((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (pp => pp))
+        return new GQ((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (YY => YY))
       }
-      static mapEffects(pp, op) {
-        if (!pp.length) return pp;
-        let gp = [];
-        for (let Zp of pp) {
-          let pp = Zp.map(op);
-          pp && gp.push(pp)
+      static mapEffects(YY, QY) {
+        if (!YY.length) return YY;
+        let bY = [];
+        for (let lY of YY) {
+          let YY = lY.map(QY);
+          YY && bY.push(YY)
         }
-        return gp
+        return bY
       }
     }
-    Fo.reconfigure = Fo.define(), Fo.appendConfig = Fo.define();
-    class Ao {
-      constructor(pp, op, gp, Zp, Tp, zp) {
-        this.startState = pp, this.changes = op, this.selection = gp, this.effects = Zp, this.annotations = Tp, this.scrollIntoView = zp, this._doc = null, this._state = null, gp && Yp(gp, op.newLength), Tp.some((pp => pp.type == Ao.time)) || (this.annotations = Tp.concat(Ao.time.of(Date.now())))
+    AQ.reconfigure = AQ.define(), AQ.appendConfig = AQ.define();
+    class LQ {
+      constructor(YY, QY, bY, lY, HY, vY) {
+        this.startState = YY, this.changes = QY, this.selection = bY, this.effects = lY, this.annotations = HY, this.scrollIntoView = vY, this._doc = null, this._state = null, bY && IY(bY, QY.newLength), HY.some((YY => YY.type == LQ.time)) || (this.annotations = HY.concat(LQ.time.of(Date.now())))
       }
-      static create(pp, op, gp, Zp, Tp, zp) {
-        return new Ao(pp, op, gp, Zp, Tp, zp)
+      static create(YY, QY, bY, lY, HY, vY) {
+        return new LQ(YY, QY, bY, lY, HY, vY)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(pp) {
-        for (let op of this.annotations)
-          if (op.type == pp) return op.value
+      annotation(YY) {
+        for (let QY of this.annotations)
+          if (QY.type == YY) return QY.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(pp) {
-        let op = this.annotation(Ao.userEvent);
-        return !(!op || !(op == pp || op.length > pp.length && op.slice(0, pp.length) == pp && "." == op[pp.length]))
+      isUserEvent(YY) {
+        let QY = this.annotation(LQ.userEvent);
+        return !(!QY || !(QY == YY || QY.length > YY.length && QY.slice(0, YY.length) == YY && "." == QY[YY.length]))
       }
     }
 
-    function yo(pp, op) {
-      let gp = [];
-      for (let Zp = 0, Tp = 0;;) {
-        let zp, Op;
-        if (Zp < pp.length && (Tp == op.length || op[Tp] >= pp[Zp])) zp = pp[Zp++], Op = pp[Zp++];
+    function mQ(YY, QY) {
+      let bY = [];
+      for (let lY = 0, HY = 0;;) {
+        let vY, qY;
+        if (lY < YY.length && (HY == QY.length || QY[HY] >= YY[lY])) vY = YY[lY++], qY = YY[lY++];
         else {
-          if (!(Tp < op.length)) return gp;
-          zp = op[Tp++], Op = op[Tp++]
-        }!gp.length || gp[gp.length - 1] < zp ? gp.push(zp, Op) : gp[gp.length - 1] < Op && (gp[gp.length - 1] = Op)
+          if (!(HY < QY.length)) return bY;
+          vY = QY[HY++], qY = QY[HY++]
+        }!bY.length || bY[bY.length - 1] < vY ? bY.push(vY, qY) : bY[bY.length - 1] < qY && (bY[bY.length - 1] = qY)
       }
     }
 
-    function so(pp, op, gp) {
-      var Zp;
-      let Tp, zp, Op;
-      return gp ? (Tp = op.changes, zp = np.empty(op.changes.length), Op = pp.changes.compose(op.changes)) : (Tp = op.changes.map(pp.changes), zp = pp.changes.mapDesc(op.changes, !0), Op = pp.changes.compose(Tp)), {
-        changes: Op,
-        selection: op.selection ? op.selection.map(zp) : null === (Zp = pp.selection) || void 0 === Zp ? void 0 : Zp.map(Tp),
-        effects: Fo.mapEffects(pp.effects, Tp).concat(Fo.mapEffects(op.effects, zp)),
-        annotations: pp.annotations.length ? pp.annotations.concat(op.annotations) : op.annotations,
-        scrollIntoView: pp.scrollIntoView || op.scrollIntoView
+    function PQ(YY, QY, bY) {
+      var lY;
+      let HY, vY, qY;
+      return bY ? (HY = QY.changes, vY = zY.empty(QY.changes.length), qY = YY.changes.compose(QY.changes)) : (HY = QY.changes.map(YY.changes), vY = YY.changes.mapDesc(QY.changes, !0), qY = YY.changes.compose(HY)), {
+        changes: qY,
+        selection: QY.selection ? QY.selection.map(vY) : null === (lY = YY.selection) || void 0 === lY ? void 0 : lY.map(HY),
+        effects: AQ.mapEffects(YY.effects, HY).concat(AQ.mapEffects(QY.effects, vY)),
+        annotations: YY.annotations.length ? YY.annotations.concat(QY.annotations) : QY.annotations,
+        scrollIntoView: YY.scrollIntoView || QY.scrollIntoView
       }
     }
 
-    function Jo(pp, op, gp) {
-      let Zp = op.selection,
-        Tp = Mo(op.annotations);
-      return op.userEvent && (Tp = Tp.concat(Ao.userEvent.of(op.userEvent))), {
-        changes: op.changes instanceof np ? op.changes : np.of(op.changes || [], gp, pp.facet(Co)),
-        selection: Zp && (Zp instanceof Hp ? Zp : Hp.single(Zp.anchor, Zp.head)),
-        effects: Mo(op.effects),
-        annotations: Tp,
-        scrollIntoView: !!op.scrollIntoView
+    function rQ(YY, QY, bY) {
+      let lY = QY.selection,
+        HY = hQ(QY.annotations);
+      return QY.userEvent && (HY = HY.concat(LQ.userEvent.of(QY.userEvent))), {
+        changes: QY.changes instanceof zY ? QY.changes : zY.of(QY.changes || [], bY, YY.facet(CQ)),
+        selection: lY && (lY instanceof NY ? lY : NY.single(lY.anchor, lY.head)),
+        effects: hQ(QY.effects),
+        annotations: HY,
+        scrollIntoView: !!QY.scrollIntoView
       }
     }
 
-    function Lo(pp, op, gp) {
-      let Zp = Jo(pp, op.length ? op[0] : {}, pp.doc.length);
-      op.length && !1 === op[0].filter && (gp = !1);
-      for (let zp = 1; zp < op.length; zp++) {
-        !1 === op[zp].filter && (gp = !1);
-        let Tp = !!op[zp].sequential;
-        Zp = so(Zp, Jo(pp, op[zp], Tp ? Zp.changes.newLength : pp.doc.length), Tp)
+    function jQ(YY, QY, bY) {
+      let lY = rQ(YY, QY.length ? QY[0] : {}, YY.doc.length);
+      QY.length && !1 === QY[0].filter && (bY = !1);
+      for (let vY = 1; vY < QY.length; vY++) {
+        !1 === QY[vY].filter && (bY = !1);
+        let HY = !!QY[vY].sequential;
+        lY = PQ(lY, rQ(YY, QY[vY], HY ? lY.changes.newLength : YY.doc.length), HY)
       }
-      let Tp = Ao.create(pp, Zp.changes, Zp.selection, Zp.effects, Zp.annotations, Zp.scrollIntoView);
-      return function(pp) {
-        let op = pp.startState,
-          gp = op.facet(ro),
-          Zp = pp;
-        for (let Tp = gp.length - 1; Tp >= 0; Tp--) {
-          let zp = gp[Tp](pp);
-          zp && Object.keys(zp).length && (Zp = so(Zp, Jo(op, zp, pp.changes.newLength), !0))
+      let HY = LQ.create(YY, lY.changes, lY.selection, lY.effects, lY.annotations, lY.scrollIntoView);
+      return function(YY) {
+        let QY = YY.startState,
+          bY = QY.facet(xQ),
+          lY = YY;
+        for (let HY = bY.length - 1; HY >= 0; HY--) {
+          let vY = bY[HY](YY);
+          vY && Object.keys(vY).length && (lY = PQ(lY, rQ(QY, vY, YY.changes.newLength), !0))
         }
-        return Zp == pp ? pp : Ao.create(op, pp.changes, pp.selection, Zp.effects, Zp.annotations, Zp.scrollIntoView)
-      }(gp ? function(pp) {
-        let op = pp.startState,
-          gp = !0;
-        for (let Tp of op.facet(io)) {
-          let op = Tp(pp);
-          if (!1 === op) {
-            gp = !1;
+        return lY == YY ? YY : LQ.create(QY, YY.changes, YY.selection, lY.effects, lY.annotations, lY.scrollIntoView)
+      }(bY ? function(YY) {
+        let QY = YY.startState,
+          bY = !0;
+        for (let HY of QY.facet(oQ)) {
+          let QY = HY(YY);
+          if (!1 === QY) {
+            bY = !1;
             break
           }
-          Array.isArray(op) && (gp = !0 === gp ? op : yo(gp, op))
+          Array.isArray(QY) && (bY = !0 === bY ? QY : mQ(bY, QY))
         }
-        if (!0 !== gp) {
-          let Zp, Tp;
-          if (!1 === gp) Tp = pp.changes.invertedDesc, Zp = np.empty(op.doc.length);
+        if (!0 !== bY) {
+          let lY, HY;
+          if (!1 === bY) HY = YY.changes.invertedDesc, lY = zY.empty(QY.doc.length);
           else {
-            let op = pp.changes.filter(gp);
-            Zp = op.changes, Tp = op.filtered.mapDesc(op.changes).invertedDesc
+            let QY = YY.changes.filter(bY);
+            lY = QY.changes, HY = QY.filtered.mapDesc(QY.changes).invertedDesc
           }
-          pp = Ao.create(op, Zp, pp.selection && pp.selection.map(Tp), Fo.mapEffects(pp.effects, Tp), pp.annotations, pp.scrollIntoView)
+          YY = LQ.create(QY, lY, YY.selection && YY.selection.map(HY), AQ.mapEffects(YY.effects, HY), YY.annotations, YY.scrollIntoView)
         }
-        let Zp = op.facet(Uo);
-        for (let Tp = Zp.length - 1; Tp >= 0; Tp--) {
-          let gp = Zp[Tp](pp);
-          pp = gp instanceof Ao ? gp : Array.isArray(gp) && 1 == gp.length && gp[0] instanceof Ao ? gp[0] : Lo(op, Mo(gp), !1)
+        let lY = QY.facet(FQ);
+        for (let HY = lY.length - 1; HY >= 0; HY--) {
+          let bY = lY[HY](YY);
+          YY = bY instanceof LQ ? bY : Array.isArray(bY) && 1 == bY.length && bY[0] instanceof LQ ? bY[0] : jQ(QY, hQ(bY), !1)
         }
-        return pp
-      }(Tp) : Tp)
+        return YY
+      }(HY) : HY)
     }
-    Ao.time = vo.define(), Ao.userEvent = vo.define(), Ao.addToHistory = vo.define(), Ao.remote = vo.define();
-    const ko = [];
+    LQ.time = eQ.define(), LQ.userEvent = eQ.define(), LQ.addToHistory = eQ.define(), LQ.remote = eQ.define();
+    const cQ = [];
 
-    function Mo(pp) {
-      return null == pp ? ko : Array.isArray(pp) ? pp : [pp]
+    function hQ(YY) {
+      return null == YY ? cQ : Array.isArray(YY) ? YY : [YY]
     }
-    var no = function(pp) {
-      return pp[pp.Word = 0] = "Word", pp[pp.Space = 1] = "Space", pp[pp.Other = 2] = "Other", pp
-    }(no || (no = {}));
-    const Xo = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let mo;
+    var wQ = function(YY) {
+      return YY[YY.Word = 0] = "Word", YY[YY.Space = 1] = "Space", YY[YY.Other = 2] = "Other", YY
+    }(wQ || (wQ = {}));
+    const dQ = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let gQ;
     try {
-      mo = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (zg) {}
+      gQ = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (bb) {}
 
-    function Wo(pp) {
-      return op => {
-        if (!/\S/.test(op)) return no.Space;
-        if (function(pp) {
-            if (mo) return mo.test(pp);
-            for (let op = 0; op < pp.length; op++) {
-              let gp = pp[op];
-              if (/\w/.test(gp) || gp > "\x80" && (gp.toUpperCase() != gp.toLowerCase() || Xo.test(gp))) return !0
+    function zQ(YY) {
+      return QY => {
+        if (!/\S/.test(QY)) return wQ.Space;
+        if (function(YY) {
+            if (gQ) return gQ.test(YY);
+            for (let QY = 0; QY < YY.length; QY++) {
+              let bY = YY[QY];
+              if (/\w/.test(bY) || bY > "\x80" && (bY.toUpperCase() != bY.toLowerCase() || dQ.test(bY))) return !0
             }
             return !1
-          }(op)) return no.Word;
-        for (let gp = 0; gp < pp.length; gp++)
-          if (op.indexOf(pp[gp]) > -1) return no.Word;
-        return no.Other
+          }(QY)) return wQ.Word;
+        for (let bY = 0; bY < YY.length; bY++)
+          if (QY.indexOf(YY[bY]) > -1) return wQ.Word;
+        return wQ.Other
       }
     }
-    class co {
-      constructor(pp, op, gp, Zp, Tp, zp) {
-        this.config = pp, this.doc = op, this.selection = gp, this.values = Zp, this.status = pp.statusTemplate.slice(), this.computeSlot = Tp, zp && (zp._state = this);
-        for (let Op = 0; Op < this.config.dynamicSlots.length; Op++) Io(this, Op << 1);
+    class iQ {
+      constructor(YY, QY, bY, lY, HY, vY) {
+        this.config = YY, this.doc = QY, this.selection = bY, this.values = lY, this.status = YY.statusTemplate.slice(), this.computeSlot = HY, vY && (vY._state = this);
+        for (let qY = 0; qY < this.config.dynamicSlots.length; qY++) yQ(this, qY << 1);
         this.computeSlot = null
       }
-      field(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          gp = this.config.address[pp.id];
-        if (null != gp) return Io(this, gp), bo(this, gp);
-        if (op) throw new RangeError("Field is not present in this state")
+      field(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          bY = this.config.address[YY.id];
+        if (null != bY) return yQ(this, bY), pQ(this, bY);
+        if (QY) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        return Lo(this, op, !0)
+        for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
+        return jQ(this, QY, !0)
       }
-      applyTransaction(pp) {
-        let op, gp = this.config,
+      applyTransaction(YY) {
+        let QY, bY = this.config,
           {
-            base: Zp,
-            compartments: Tp
-          } = gp;
-        for (let Op of pp.effects) Op.is(Do.reconfigure) ? (gp && (Tp = new Map, gp.compartments.forEach(((pp, op) => Tp.set(op, pp))), gp = null), Tp.set(Op.value.compartment, Op.value.extension)) : Op.is(Fo.reconfigure) ? (gp = null, Zp = Op.value) : Op.is(Fo.appendConfig) && (gp = null, Zp = Mo(Zp).concat(Op.value));
-        if (gp) op = pp.startState.values.slice();
+            base: lY,
+            compartments: HY
+          } = bY;
+        for (let qY of YY.effects) qY.is(qQ.reconfigure) ? (bY && (HY = new Map, bY.compartments.forEach(((YY, QY) => HY.set(QY, YY))), bY = null), HY.set(qY.value.compartment, qY.value.extension)) : qY.is(AQ.reconfigure) ? (bY = null, lY = qY.value) : qY.is(AQ.appendConfig) && (bY = null, lY = hQ(lY).concat(qY.value));
+        if (bY) QY = YY.startState.values.slice();
         else {
-          gp = Bo.resolve(Zp, Tp, this), op = new co(gp, this.doc, this.selection, gp.dynamicSlots.map((() => null)), ((pp, op) => op.reconfigure(pp, this)), null).values
+          bY = VQ.resolve(lY, HY, this), QY = new iQ(bY, this.doc, this.selection, bY.dynamicSlots.map((() => null)), ((YY, QY) => QY.reconfigure(YY, this)), null).values
         }
-        let zp = pp.startState.facet(qo) ? pp.newSelection : pp.newSelection.asSingle();
-        new co(gp, pp.newDoc, zp, op, ((op, gp) => gp.update(op, pp)), pp)
+        let vY = YY.startState.facet(fQ) ? YY.newSelection : YY.newSelection.asSingle();
+        new iQ(bY, YY.newDoc, vY, QY, ((QY, bY) => bY.update(QY, YY)), YY)
       }
-      replaceSelection(pp) {
-        return "string" == typeof pp && (pp = this.toText(pp)), this.changeByRange((op => ({
+      replaceSelection(YY) {
+        return "string" == typeof YY && (YY = this.toText(YY)), this.changeByRange((QY => ({
           changes: {
-            from: op.from,
-            to: op.to,
-            insert: pp
+            from: QY.from,
+            to: QY.to,
+            insert: YY
           },
-          range: Hp.cursor(op.from + pp.length)
+          range: NY.cursor(QY.from + YY.length)
         })))
       }
-      changeByRange(pp) {
-        let op = this.selection,
-          gp = pp(op.tl[0]),
-          Zp = this.changes(gp.changes),
-          Tp = [gp.range],
-          zp = Mo(gp.effects);
-        for (let Op = 1; Op < op.tl.length; Op++) {
-          let gp = pp(op.tl[Op]),
-            Dp = this.changes(gp.changes),
-            ap = Dp.map(Zp);
-          for (let pp = 0; pp < Op; pp++) Tp[pp] = Tp[pp].map(ap);
-          let Bp = Zp.mapDesc(Dp, !0);
-          Tp.push(gp.range.map(Bp)), Zp = Zp.compose(ap), zp = Fo.mapEffects(zp, ap).concat(Fo.mapEffects(Mo(gp.effects), Bp))
+      changeByRange(YY) {
+        let QY = this.selection,
+          bY = YY(QY.TZ[0]),
+          lY = this.changes(bY.changes),
+          HY = [bY.range],
+          vY = hQ(bY.effects);
+        for (let qY = 1; qY < QY.TZ.length; qY++) {
+          let bY = YY(QY.TZ[qY]),
+            BY = this.changes(bY.changes),
+            VY = BY.map(lY);
+          for (let YY = 0; YY < qY; YY++) HY[YY] = HY[YY].map(VY);
+          let yY = lY.mapDesc(BY, !0);
+          HY.push(bY.range.map(yY)), lY = lY.compose(VY), vY = AQ.mapEffects(vY, VY).concat(AQ.mapEffects(hQ(bY.effects), yY))
         }
         return {
-          changes: Zp,
-          selection: Hp.create(Tp, op.mainIndex),
-          effects: zp
+          changes: lY,
+          selection: NY.create(HY, QY.mainIndex),
+          effects: vY
         }
       }
       changes() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return pp instanceof np ? pp : np.of(pp, this.doc.length, this.facet(co.lineSeparator))
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return YY instanceof zY ? YY : zY.of(YY, this.doc.length, this.facet(iQ.lineSeparator))
       }
-      toText(pp) {
-        return Cp.of(pp.split(this.facet(co.lineSeparator) || Lp))
+      toText(YY) {
+        return FY.of(YY.split(this.facet(iQ.lineSeparator) || wY))
       }
       sliceDoc() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(pp, op, this.lineBreak)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(YY, QY, this.lineBreak)
       }
-      facet(pp) {
-        let op = this.config.address[pp.id];
-        return null == op ? pp.default : (Io(this, op), bo(this, op))
+      facet(YY) {
+        let QY = this.config.address[YY.id];
+        return null == QY ? YY.default : (yQ(this, QY), pQ(this, QY))
       }
-      toJSON(pp) {
-        let op = {
+      toJSON(YY) {
+        let QY = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (pp)
-          for (let gp in pp) {
-            let Zp = pp[gp];
-            Zp instanceof Np && null != this.config.address[Zp.id] && (op[gp] = Zp.spec.toJSON(this.field(pp[gp]), this))
+        if (YY)
+          for (let bY in YY) {
+            let lY = YY[bY];
+            lY instanceof JY && null != this.config.address[lY.id] && (QY[bY] = lY.spec.toJSON(this.field(YY[bY]), this))
           }
-        return op
+        return QY
       }
-      static fromJSON(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        if (!pp || "string" != typeof pp.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let Zp = [];
-        if (gp)
-          for (let Tp in gp)
-            if (Object.prototype.hasOwnProperty.call(pp, Tp)) {
-              let op = gp[Tp],
-                zp = pp[Tp];
-              Zp.push(op.init((pp => op.spec.fromJSON(zp, pp))))
-            } return co.create({
-          doc: pp.doc,
-          selection: Hp.fromJSON(pp.selection),
-          extensions: op.extensions ? Zp.concat([op.extensions]) : Zp
+      static fromJSON(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        if (!YY || "string" != typeof YY.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let lY = [];
+        if (bY)
+          for (let HY in bY)
+            if (Object.prototype.hasOwnProperty.call(YY, HY)) {
+              let QY = bY[HY],
+                vY = YY[HY];
+              lY.push(QY.init((YY => QY.spec.fromJSON(vY, YY))))
+            } return iQ.create({
+          doc: YY.doc,
+          selection: NY.fromJSON(YY.selection),
+          extensions: QY.extensions ? lY.concat([QY.extensions]) : lY
         })
       }
       static create() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          op = Bo.resolve(pp.extensions || [], new Map),
-          gp = pp.doc instanceof Cp ? pp.doc : Cp.of((pp.doc || "").split(op.staticFacet(co.lineSeparator) || Lp)),
-          Zp = pp.selection ? pp.selection instanceof Hp ? pp.selection : Hp.single(pp.selection.anchor, pp.selection.head) : Hp.single(0);
-        return Yp(Zp, gp.length), op.staticFacet(qo) || (Zp = Zp.asSingle()), new co(op, gp, Zp, op.dynamicSlots.map((() => null)), ((pp, op) => op.create(pp)), null)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          QY = VQ.resolve(YY.extensions || [], new Map),
+          bY = YY.doc instanceof FY ? YY.doc : FY.of((YY.doc || "").split(QY.staticFacet(iQ.lineSeparator) || wY)),
+          lY = YY.selection ? YY.selection instanceof NY ? YY.selection : NY.single(YY.selection.anchor, YY.selection.head) : NY.single(0);
+        return IY(lY, bY.length), QY.staticFacet(fQ) || (lY = lY.asSingle()), new iQ(QY, bY, lY, QY.dynamicSlots.map((() => null)), ((YY, QY) => QY.create(YY)), null)
       }
       get tabSize() {
-        return this.facet(co.tabSize)
+        return this.facet(iQ.tabSize)
       }
       get lineBreak() {
-        return this.facet(co.lineSeparator) || "\n"
+        return this.facet(iQ.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(Vo)
+        return this.facet(KQ)
       }
-      phrase(pp) {
-        for (var op = arguments.length, gp = new Array(op > 1 ? op - 1 : 0), Zp = 1; Zp < op; Zp++) gp[Zp - 1] = arguments[Zp];
-        for (let Tp of this.facet(co.phrases))
-          if (Object.prototype.hasOwnProperty.call(Tp, pp)) {
-            pp = Tp[pp];
+      phrase(YY) {
+        for (var QY = arguments.length, bY = new Array(QY > 1 ? QY - 1 : 0), lY = 1; lY < QY; lY++) bY[lY - 1] = arguments[lY];
+        for (let HY of this.facet(iQ.phrases))
+          if (Object.prototype.hasOwnProperty.call(HY, YY)) {
+            YY = HY[YY];
             break
-          } return gp.length && (pp = pp.replace(/\$(\$|\d*)/g, ((pp, op) => {
-          if ("$" == op) return "$";
-          let Zp = +(op || 1);
-          return !Zp || Zp > gp.length ? pp : gp[Zp - 1]
-        }))), pp
+          } return bY.length && (YY = YY.replace(/\$(\$|\d*)/g, ((YY, QY) => {
+          if ("$" == QY) return "$";
+          let lY = +(QY || 1);
+          return !lY || lY > bY.length ? YY : bY[lY - 1]
+        }))), YY
       }
-      languageDataAt(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Zp = [];
-        for (let Tp of this.facet(jo))
-          for (let zp of Tp(this, op, gp)) Object.prototype.hasOwnProperty.call(zp, pp) && Zp.push(zp[pp]);
-        return Zp
+      languageDataAt(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          lY = [];
+        for (let HY of this.facet(ZQ))
+          for (let vY of HY(this, QY, bY)) Object.prototype.hasOwnProperty.call(vY, YY) && lY.push(vY[YY]);
+        return lY
       }
-      charCategorizer(pp) {
-        let op = this.languageDataAt("wordChars", pp);
-        return Wo(op.length ? op[0] : "")
+      charCategorizer(YY) {
+        let QY = this.languageDataAt("wordChars", YY);
+        return zQ(QY.length ? QY[0] : "")
       }
-      wordAt(pp) {
+      wordAt(YY) {
         let {
-          text: op,
-          from: gp,
-          length: Zp
-        } = this.doc.lineAt(pp), Tp = this.charCategorizer(pp), zp = pp - gp, Op = pp - gp;
-        for (; zp > 0;) {
-          let pp = Ap(op, zp, !1);
-          if (Tp(op.slice(pp, zp)) != no.Word) break;
-          zp = pp
+          text: QY,
+          from: bY,
+          length: lY
+        } = this.doc.lineAt(YY), HY = this.charCategorizer(YY), vY = YY - bY, qY = YY - bY;
+        for (; vY > 0;) {
+          let YY = rY(QY, vY, !1);
+          if (HY(QY.slice(YY, vY)) != wQ.Word) break;
+          vY = YY
         }
-        for (; Op < Zp;) {
-          let pp = Ap(op, Op);
-          if (Tp(op.slice(Op, pp)) != no.Word) break;
-          Op = pp
+        for (; qY < lY;) {
+          let YY = rY(QY, qY);
+          if (HY(QY.slice(qY, YY)) != wQ.Word) break;
+          qY = YY
         }
-        return zp == Op ? null : Hp.range(zp + gp, Op + gp)
+        return vY == qY ? null : NY.range(vY + bY, qY + bY)
       }
     }
 
-    function Go(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Zp = {};
-      for (let Tp of pp)
-        for (let pp of Object.keys(Tp)) {
-          let op = Tp[pp],
-            zp = Zp[pp];
-          if (void 0 === zp) Zp[pp] = op;
-          else if (zp === op || void 0 === op);
+    function uQ(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        lY = {};
+      for (let HY of YY)
+        for (let YY of Object.keys(HY)) {
+          let QY = HY[YY],
+            vY = lY[YY];
+          if (void 0 === vY) lY[YY] = QY;
+          else if (vY === QY || void 0 === QY);
           else {
-            if (!Object.hasOwnProperty.call(gp, pp)) throw new Error("Config merge conflict for field " + pp);
-            Zp[pp] = gp[pp](zp, op)
+            if (!Object.hasOwnProperty.call(bY, YY)) throw new Error("Config merge conflict for field " + YY);
+            lY[YY] = bY[YY](vY, QY)
           }
         }
-      for (let Tp in op) void 0 === Zp[Tp] && (Zp[Tp] = op[Tp]);
-      return Zp
+      for (let HY in QY) void 0 === lY[HY] && (lY[HY] = QY[HY]);
+      return lY
     }
-    co.allowMultipleSelections = qo, co.tabSize = Qp.define({
-      combine: pp => pp.length ? pp[0] : 4
-    }), co.lineSeparator = Co, co.readOnly = Vo, co.phrases = Qp.define({
-      compare(pp, op) {
-        let gp = Object.keys(pp),
-          Zp = Object.keys(op);
-        return gp.length == Zp.length && gp.every((gp => pp[gp] == op[gp]))
+    iQ.allowMultipleSelections = fQ, iQ.tabSize = nY.define({
+      combine: YY => YY.length ? YY[0] : 4
+    }), iQ.lineSeparator = CQ, iQ.readOnly = KQ, iQ.phrases = nY.define({
+      compare(YY, QY) {
+        let bY = Object.keys(YY),
+          lY = Object.keys(QY);
+        return bY.length == lY.length && bY.every((bY => YY[bY] == QY[bY]))
       }
-    }), co.languageData = jo, co.changeFilter = io, co.transactionFilter = Uo, co.transactionExtender = ro, Do.reconfigure = Fo.define();
-    class wo {
-      eq(pp) {
-        return this == pp
+    }), iQ.languageData = ZQ, iQ.changeFilter = oQ, iQ.transactionFilter = FQ, iQ.transactionExtender = xQ, qQ.reconfigure = AQ.define();
+    class OQ {
+      eq(YY) {
+        return this == YY
       }
-      range(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp;
-        return Ho.create(pp, op, this)
-      }
-    }
-
-    function Po(pp, op) {
-      return pp == op || pp.constructor == op.constructor && pp.eq(op)
-    }
-    wo.prototype.startSide = wo.prototype.endSide = 0, wo.prototype.point = !1, wo.prototype.mapMode = kp.TrackDel;
-    class Ho {
-      constructor(pp, op, gp) {
-        this.from = pp, this.to = op, this.value = gp
-      }
-      static create(pp, op, gp) {
-        return new Ho(pp, op, gp)
+      range(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY;
+        return tQ.create(YY, QY, this)
       }
     }
 
-    function uo(pp, op) {
-      return pp.from - op.from || pp.value.startSide - op.value.startSide
+    function WQ(YY, QY) {
+      return YY == QY || YY.constructor == QY.constructor && YY.eq(QY)
     }
-    class Yo {
-      constructor(pp, op, gp, Zp) {
-        this.from = pp, this.to = op, this.value = gp, this.agp = Zp
+    OQ.prototype.startSide = OQ.prototype.endSide = 0, OQ.prototype.point = !1, OQ.prototype.mapMode = dY.TrackDel;
+    class tQ {
+      constructor(YY, QY, bY) {
+        this.from = YY, this.to = QY, this.value = bY
+      }
+      static create(YY, QY, bY) {
+        return new tQ(YY, QY, bY)
+      }
+    }
+
+    function EQ(YY, QY) {
+      return YY.from - QY.from || YY.value.startSide - QY.value.startSide
+    }
+    class UQ {
+      constructor(YY, QY, bY, lY) {
+        this.from = YY, this.to = QY, this.value = bY, this.MbY = lY
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Tp = gp ? this.to : this.from;
-        for (let zp = Zp, Op = Tp.length;;) {
-          if (zp == Op) return zp;
-          let Zp = zp + Op >> 1,
-            Dp = Tp[Zp] - pp || (gp ? this.value[Zp].endSide : this.value[Zp].startSide) - op;
-          if (Zp == zp) return Dp >= 0 ? zp : Op;
-          Dp >= 0 ? Op = Zp : zp = Zp + 1
+      findIndex(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          HY = bY ? this.to : this.from;
+        for (let vY = lY, qY = HY.length;;) {
+          if (vY == qY) return vY;
+          let lY = vY + qY >> 1,
+            BY = HY[lY] - YY || (bY ? this.value[lY].endSide : this.value[lY].startSide) - QY;
+          if (lY == vY) return BY >= 0 ? vY : qY;
+          BY >= 0 ? qY = lY : vY = lY + 1
         }
       }
-      between(pp, op, gp, Zp) {
-        for (let Tp = this.findIndex(op, -1e9, !0), zp = this.findIndex(gp, 1e9, !1, Tp); Tp < zp; Tp++)
-          if (!1 === Zp(this.from[Tp] + pp, this.to[Tp] + pp, this.value[Tp])) return !1
+      between(YY, QY, bY, lY) {
+        for (let HY = this.findIndex(QY, -1e9, !0), vY = this.findIndex(bY, 1e9, !1, HY); HY < vY; HY++)
+          if (!1 === lY(this.from[HY] + YY, this.to[HY] + YY, this.value[HY])) return !1
       }
-      map(pp, op) {
-        let gp = [],
-          Zp = [],
-          Tp = [],
-          zp = -1,
-          Op = -1;
-        for (let Dp = 0; Dp < this.value.length; Dp++) {
-          let ap, Bp, Ip = this.value[Dp],
-            lp = this.from[Dp] + pp,
-            bp = this.to[Dp] + pp;
-          if (lp == bp) {
-            let pp = op.mapPos(lp, Ip.startSide, Ip.mapMode);
-            if (null == pp) continue;
-            if (ap = Bp = pp, Ip.startSide != Ip.endSide && (Bp = op.mapPos(lp, Ip.endSide), Bp < ap)) continue
-          } else if (ap = op.mapPos(lp, Ip.startSide), Bp = op.mapPos(bp, Ip.endSide), ap > Bp || ap == Bp && Ip.startSide > 0 && Ip.endSide <= 0) continue;
-          (Bp - ap || Ip.endSide - Ip.startSide) < 0 || (zp < 0 && (zp = ap), Ip.point && (Op = Math.max(Op, Bp - ap)), gp.push(Ip), Zp.push(ap - zp), Tp.push(Bp - zp))
+      map(YY, QY) {
+        let bY = [],
+          lY = [],
+          HY = [],
+          vY = -1,
+          qY = -1;
+        for (let BY = 0; BY < this.value.length; BY++) {
+          let VY, yY, pY = this.value[BY],
+            ZY = this.from[BY] + YY,
+            fY = this.to[BY] + YY;
+          if (ZY == fY) {
+            let YY = QY.mapPos(ZY, pY.startSide, pY.mapMode);
+            if (null == YY) continue;
+            if (VY = yY = YY, pY.startSide != pY.endSide && (yY = QY.mapPos(ZY, pY.endSide), yY < VY)) continue
+          } else if (VY = QY.mapPos(ZY, pY.startSide), yY = QY.mapPos(fY, pY.endSide), VY > yY || VY == yY && pY.startSide > 0 && pY.endSide <= 0) continue;
+          (yY - VY || pY.endSide - pY.startSide) < 0 || (vY < 0 && (vY = VY), pY.point && (qY = Math.max(qY, yY - VY)), bY.push(pY), lY.push(VY - vY), HY.push(yY - vY))
         }
         return {
-          mapped: gp.length ? new Yo(Zp, Tp, gp, Op) : null,
-          pos: zp
+          mapped: bY.length ? new UQ(lY, HY, bY, qY) : null,
+          pos: vY
         }
       }
     }
-    class xo {
-      constructor(pp, op, gp, Zp) {
-        this.chunkPos = pp, this.chunk = op, this.nextLayer = gp, this.agp = Zp
+    class NQ {
+      constructor(YY, QY, bY, lY) {
+        this.chunkPos = YY, this.chunk = QY, this.nextLayer = bY, this.MbY = lY
       }
-      static create(pp, op, gp, Zp) {
-        return new xo(pp, op, gp, Zp)
+      static create(YY, QY, bY, lY) {
+        return new NQ(YY, QY, bY, lY)
       }
       get length() {
-        let pp = this.chunk.length - 1;
-        return pp < 0 ? 0 : Math.max(this.chunkEnd(pp), this.nextLayer.length)
+        let YY = this.chunk.length - 1;
+        return YY < 0 ? 0 : Math.max(this.chunkEnd(YY), this.nextLayer.length)
       }
       get size() {
         if (this.isEmpty) return 0;
-        let pp = this.nextLayer.size;
-        for (let op of this.chunk) pp += op.value.length;
-        return pp
+        let YY = this.nextLayer.size;
+        for (let QY of this.chunk) YY += QY.value.length;
+        return YY
       }
-      chunkEnd(pp) {
-        return this.chunkPos[pp] + this.chunk[pp].length
+      chunkEnd(YY) {
+        return this.chunkPos[YY] + this.chunk[YY].length
       }
-      update(pp) {
+      update(YY) {
         let {
-          add: op = [],
-          sort: gp = !1,
-          filterFrom: Zp = 0,
-          filterTo: Tp = this.length
-        } = pp, zp = pp.filter;
-        if (0 == op.length && !zp) return this;
-        if (gp && (op = op.slice().sort(uo)), this.isEmpty) return op.length ? xo.of(op) : this;
-        let Op = new ho(this, null, -1).goto(0),
-          Dp = 0,
-          ap = [],
-          Bp = new Qo;
-        for (; Op.value || Dp < op.length;)
-          if (Dp < op.length && (Op.from - op[Dp].from || Op.startSide - op[Dp].value.startSide) >= 0) {
-            let pp = op[Dp++];
-            Bp.addInner(pp.from, pp.to, pp.value) || ap.push(pp)
-          } else 1 == Op.rangeIndex && Op.chunkIndex < this.chunk.length && (Dp == op.length || this.chunkEnd(Op.chunkIndex) < op[Dp].from) && (!zp || Zp > this.chunkEnd(Op.chunkIndex) || Tp < this.chunkPos[Op.chunkIndex]) && Bp.addChunk(this.chunkPos[Op.chunkIndex], this.chunk[Op.chunkIndex]) ? Op.nextChunk() : ((!zp || Zp > Op.to || Tp < Op.from || zp(Op.from, Op.to, Op.value)) && (Bp.addInner(Op.from, Op.to, Op.value) || ap.push(Ho.create(Op.from, Op.to, Op.value))), Op.next());
-        return Bp.finishInner(this.nextLayer.isEmpty && !ap.length ? xo.empty : this.nextLayer.update({
-          add: ap,
-          filter: zp,
-          filterFrom: Zp,
-          filterTo: Tp
+          add: QY = [],
+          sort: bY = !1,
+          filterFrom: lY = 0,
+          filterTo: HY = this.length
+        } = YY, vY = YY.filter;
+        if (0 == QY.length && !vY) return this;
+        if (bY && (QY = QY.slice().sort(EQ)), this.isEmpty) return QY.length ? NQ.of(QY) : this;
+        let qY = new nQ(this, null, -1).goto(0),
+          BY = 0,
+          VY = [],
+          yY = new IQ;
+        for (; qY.value || BY < QY.length;)
+          if (BY < QY.length && (qY.from - QY[BY].from || qY.startSide - QY[BY].value.startSide) >= 0) {
+            let YY = QY[BY++];
+            yY.addInner(YY.from, YY.to, YY.value) || VY.push(YY)
+          } else 1 == qY.rangeIndex && qY.chunkIndex < this.chunk.length && (BY == QY.length || this.chunkEnd(qY.chunkIndex) < QY[BY].from) && (!vY || lY > this.chunkEnd(qY.chunkIndex) || HY < this.chunkPos[qY.chunkIndex]) && yY.addChunk(this.chunkPos[qY.chunkIndex], this.chunk[qY.chunkIndex]) ? qY.nextChunk() : ((!vY || lY > qY.to || HY < qY.from || vY(qY.from, qY.to, qY.value)) && (yY.addInner(qY.from, qY.to, qY.value) || VY.push(tQ.create(qY.from, qY.to, qY.value))), qY.next());
+        return yY.finishInner(this.nextLayer.isEmpty && !VY.length ? NQ.empty : this.nextLayer.update({
+          add: VY,
+          filter: vY,
+          filterFrom: lY,
+          filterTo: HY
         }))
       }
-      map(pp) {
-        if (pp.empty || this.isEmpty) return this;
-        let op = [],
-          gp = [],
-          Zp = -1;
-        for (let zp = 0; zp < this.chunk.length; zp++) {
-          let Tp = this.chunkPos[zp],
-            Op = this.chunk[zp],
-            Dp = pp.touchesRange(Tp, Tp + Op.length);
-          if (!1 === Dp) Zp = Math.max(Zp, Op.agp), op.push(Op), gp.push(pp.mapPos(Tp));
-          else if (!0 === Dp) {
+      map(YY) {
+        if (YY.empty || this.isEmpty) return this;
+        let QY = [],
+          bY = [],
+          lY = -1;
+        for (let vY = 0; vY < this.chunk.length; vY++) {
+          let HY = this.chunkPos[vY],
+            qY = this.chunk[vY],
+            BY = YY.touchesRange(HY, HY + qY.length);
+          if (!1 === BY) lY = Math.max(lY, qY.MbY), QY.push(qY), bY.push(YY.mapPos(HY));
+          else if (!0 === BY) {
             let {
-              mapped: zp,
-              pos: Dp
-            } = Op.map(Tp, pp);
-            zp && (Zp = Math.max(Zp, zp.agp), op.push(zp), gp.push(Dp))
+              mapped: vY,
+              pos: BY
+            } = qY.map(HY, YY);
+            vY && (lY = Math.max(lY, vY.MbY), QY.push(vY), bY.push(BY))
           }
         }
-        let Tp = this.nextLayer.map(pp);
-        return 0 == op.length ? Tp : new xo(gp, op, Tp || xo.empty, Zp)
+        let HY = this.nextLayer.map(YY);
+        return 0 == QY.length ? HY : new NQ(bY, QY, HY || NQ.empty, lY)
       }
-      between(pp, op, gp) {
+      between(YY, QY, bY) {
         if (!this.isEmpty) {
-          for (let Zp = 0; Zp < this.chunk.length; Zp++) {
-            let Tp = this.chunkPos[Zp],
-              zp = this.chunk[Zp];
-            if (op >= Tp && pp <= Tp + zp.length && !1 === zp.between(Tp, pp - Tp, op - Tp, gp)) return
+          for (let lY = 0; lY < this.chunk.length; lY++) {
+            let HY = this.chunkPos[lY],
+              vY = this.chunk[lY];
+            if (QY >= HY && YY <= HY + vY.length && !1 === vY.between(HY, YY - HY, QY - HY, bY)) return
           }
-          this.nextLayer.between(pp, op, gp)
+          this.nextLayer.between(YY, QY, bY)
         }
       }
       iter() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return to.from([this]).goto(pp)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return MQ.from([this]).goto(YY)
       }
       get isEmpty() {
         return this.nextLayer == this
       }
-      static iter(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return to.from(pp).goto(op)
+      static iter(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return MQ.from(YY).goto(QY)
       }
-      static compare(pp, op, gp, Zp) {
-        let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          zp = pp.filter((pp => pp.agp > 0 || !pp.isEmpty && pp.agp >= Tp)),
-          Op = op.filter((pp => pp.agp > 0 || !pp.isEmpty && pp.agp >= Tp)),
-          Dp = Eo(zp, Op, gp),
-          ap = new fo(zp, Dp, Tp),
-          Bp = new fo(Op, Dp, Tp);
-        gp.iterGaps(((pp, op, gp) => Ko(ap, pp, Bp, op, gp, Zp))), gp.empty && 0 == gp.length && Ko(ap, 0, Bp, 0, 0, Zp)
+      static compare(YY, QY, bY, lY) {
+        let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          vY = YY.filter((YY => YY.MbY > 0 || !YY.isEmpty && YY.MbY >= HY)),
+          qY = QY.filter((YY => YY.MbY > 0 || !YY.isEmpty && YY.MbY >= HY)),
+          BY = sQ(vY, qY, bY),
+          VY = new XQ(vY, BY, HY),
+          yY = new XQ(qY, BY, HY);
+        bY.iterGaps(((YY, QY, bY) => TQ(VY, YY, yY, QY, bY, lY))), bY.empty && 0 == bY.length && TQ(VY, 0, yY, 0, 0, lY)
       }
-      static eq(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Zp = arguments.length > 3 ? arguments[3] : void 0;
-        null == Zp && (Zp = 999999999);
-        let Tp = pp.filter((pp => !pp.isEmpty && op.indexOf(pp) < 0)),
-          zp = op.filter((op => !op.isEmpty && pp.indexOf(op) < 0));
-        if (Tp.length != zp.length) return !1;
-        if (!Tp.length) return !0;
-        let Op = Eo(Tp, zp),
-          Dp = new fo(Tp, Op, 0).goto(gp),
-          ap = new fo(zp, Op, 0).goto(gp);
+      static eq(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          lY = arguments.length > 3 ? arguments[3] : void 0;
+        null == lY && (lY = 999999999);
+        let HY = YY.filter((YY => !YY.isEmpty && QY.indexOf(YY) < 0)),
+          vY = QY.filter((QY => !QY.isEmpty && YY.indexOf(QY) < 0));
+        if (HY.length != vY.length) return !1;
+        if (!HY.length) return !0;
+        let qY = sQ(HY, vY),
+          BY = new XQ(HY, qY, 0).goto(bY),
+          VY = new XQ(vY, qY, 0).goto(bY);
         for (;;) {
-          if (Dp.to != ap.to || !No(Dp.active, ap.active) || Dp.point && (!ap.point || !Po(Dp.point, ap.point))) return !1;
-          if (Dp.to > Zp) return !0;
-          Dp.next(), ap.next()
+          if (BY.to != VY.to || !RQ(BY.active, VY.active) || BY.point && (!VY.point || !WQ(BY.point, VY.point))) return !1;
+          if (BY.to > lY) return !0;
+          BY.next(), VY.next()
         }
       }
-      static spans(pp, op, gp, Zp) {
-        let Tp = new fo(pp, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(op),
-          zp = op,
-          Op = Tp.openStart;
+      static spans(YY, QY, bY, lY) {
+        let HY = new XQ(YY, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(QY),
+          vY = QY,
+          qY = HY.openStart;
         for (;;) {
-          let pp = Math.min(Tp.to, gp);
-          if (Tp.point) {
-            let gp = Tp.activeForPoint(Tp.to),
-              Dp = Tp.pointFrom < op ? gp.length + 1 : Tp.point.startSide < 0 ? gp.length : Math.min(gp.length, Op);
-            Zp.point(zp, pp, Tp.point, gp, Dp, Tp.pointRank), Op = Math.min(Tp.openEnd(pp), gp.length)
-          } else pp > zp && (Zp.span(zp, pp, Tp.active, Op), Op = Tp.openEnd(pp));
-          if (Tp.to > gp) return Op + (Tp.point && Tp.to > gp ? 1 : 0);
-          zp = Tp.to, Tp.next()
+          let YY = Math.min(HY.to, bY);
+          if (HY.point) {
+            let bY = HY.activeForPoint(HY.to),
+              BY = HY.pointFrom < QY ? bY.length + 1 : HY.point.startSide < 0 ? bY.length : Math.min(bY.length, qY);
+            lY.point(vY, YY, HY.point, bY, BY, HY.pointRank), qY = Math.min(HY.openEnd(YY), bY.length)
+          } else YY > vY && (lY.span(vY, YY, HY.active, qY), qY = HY.openEnd(YY));
+          if (HY.to > bY) return qY + (HY.point && HY.to > bY ? 1 : 0);
+          vY = HY.to, HY.next()
         }
       }
-      static of (pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = new Qo;
-        for (let Zp of pp instanceof Ho ? [pp] : op ? function(pp) {
-            if (pp.length > 1)
-              for (let op = pp[0], gp = 1; gp < pp.length; gp++) {
-                let Zp = pp[gp];
-                if (uo(op, Zp) > 0) return pp.slice().sort(uo);
-                op = Zp
+      static of (YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = new IQ;
+        for (let lY of YY instanceof tQ ? [YY] : QY ? function(YY) {
+            if (YY.length > 1)
+              for (let QY = YY[0], bY = 1; bY < YY.length; bY++) {
+                let lY = YY[bY];
+                if (EQ(QY, lY) > 0) return YY.slice().sort(EQ);
+                QY = lY
               }
-            return pp
-          }(pp) : pp) gp.add(Zp.from, Zp.to, Zp.value);
-        return gp.finish()
+            return YY
+          }(YY) : YY) bY.add(lY.from, lY.to, lY.value);
+        return bY.finish()
       }
-      static join(pp) {
-        if (!pp.length) return xo.empty;
-        let op = pp[pp.length - 1];
-        for (let gp = pp.length - 2; gp >= 0; gp--)
-          for (let Zp = pp[gp]; Zp != xo.empty; Zp = Zp.nextLayer) op = new xo(Zp.chunkPos, Zp.chunk, op, Math.max(Zp.agp, op.agp));
-        return op
+      static join(YY) {
+        if (!YY.length) return NQ.empty;
+        let QY = YY[YY.length - 1];
+        for (let bY = YY.length - 2; bY >= 0; bY--)
+          for (let lY = YY[bY]; lY != NQ.empty; lY = lY.nextLayer) QY = new NQ(lY.chunkPos, lY.chunk, QY, Math.max(lY.MbY, QY.MbY));
+        return QY
       }
     }
-    xo.empty = new xo([], [], null, -1), xo.empty.nextLayer = xo.empty;
-    class Qo {
-      finishChunk(pp) {
-        this.chunks.push(new Yo(this.from, this.to, this.value, this.agp)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.agp), this.agp = -1, pp && (this.from = [], this.to = [], this.value = [])
+    NQ.empty = new NQ([], [], null, -1), NQ.empty.nextLayer = NQ.empty;
+    class IQ {
+      finishChunk(YY) {
+        this.chunks.push(new UQ(this.from, this.to, this.value, this.MbY)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.MbY), this.MbY = -1, YY && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.agp = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.MbY = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(pp, op, gp) {
-        this.addInner(pp, op, gp) || (this.nextLayer || (this.nextLayer = new Qo)).add(pp, op, gp)
+      add(YY, QY, bY) {
+        this.addInner(YY, QY, bY) || (this.nextLayer || (this.nextLayer = new IQ)).add(YY, QY, bY)
       }
-      addInner(pp, op, gp) {
-        let Zp = pp - this.lastTo || gp.startSide - this.last.endSide;
-        if (Zp <= 0 && (pp - this.lastFrom || gp.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(Zp < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = pp), this.from.push(pp - this.chunkStart), this.to.push(op - this.chunkStart), this.last = gp, this.lastFrom = pp, this.lastTo = op, this.value.push(gp), gp.point && (this.agp = Math.max(this.agp, op - pp)), !0)
+      addInner(YY, QY, bY) {
+        let lY = YY - this.lastTo || bY.startSide - this.last.endSide;
+        if (lY <= 0 && (YY - this.lastFrom || bY.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(lY < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = YY), this.from.push(YY - this.chunkStart), this.to.push(QY - this.chunkStart), this.last = bY, this.lastFrom = YY, this.lastTo = QY, this.value.push(bY), bY.point && (this.MbY = Math.max(this.MbY, QY - YY)), !0)
       }
-      addChunk(pp, op) {
-        if ((pp - this.lastTo || op.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, op.agp), this.chunks.push(op), this.chunkPos.push(pp);
-        let gp = op.value.length - 1;
-        return this.last = op.value[gp], this.lastFrom = op.from[gp] + pp, this.lastTo = op.to[gp] + pp, !0
+      addChunk(YY, QY) {
+        if ((YY - this.lastTo || QY.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, QY.MbY), this.chunks.push(QY), this.chunkPos.push(YY);
+        let bY = QY.value.length - 1;
+        return this.last = QY.value[bY], this.lastFrom = QY.from[bY] + YY, this.lastTo = QY.to[bY] + YY, !0
       }
       finish() {
-        return this.finishInner(xo.empty)
+        return this.finishInner(NQ.empty)
       }
-      finishInner(pp) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return pp;
-        let op = xo.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(pp) : pp, this.setMaxPoint);
-        return this.from = null, op
+      finishInner(YY) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return YY;
+        let QY = NQ.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(YY) : YY, this.setMaxPoint);
+        return this.from = null, QY
       }
     }
 
-    function Eo(pp, op, gp) {
-      let Zp = new Map;
-      for (let zp of pp)
-        for (let pp = 0; pp < zp.chunk.length; pp++) zp.chunk[pp].agp <= 0 && Zp.set(zp.chunk[pp], zp.chunkPos[pp]);
-      let Tp = new Set;
-      for (let zp of op)
-        for (let pp = 0; pp < zp.chunk.length; pp++) {
-          let op = Zp.get(zp.chunk[pp]);
-          null == op || (gp ? gp.mapPos(op) : op) != zp.chunkPos[pp] || (null === gp || void 0 === gp ? void 0 : gp.touchesRange(op, op + zp.chunk[pp].length)) || Tp.add(zp.chunk[pp])
+    function sQ(YY, QY, bY) {
+      let lY = new Map;
+      for (let vY of YY)
+        for (let YY = 0; YY < vY.chunk.length; YY++) vY.chunk[YY].MbY <= 0 && lY.set(vY.chunk[YY], vY.chunkPos[YY]);
+      let HY = new Set;
+      for (let vY of QY)
+        for (let YY = 0; YY < vY.chunk.length; YY++) {
+          let QY = lY.get(vY.chunk[YY]);
+          null == QY || (bY ? bY.mapPos(QY) : QY) != vY.chunkPos[YY] || (null === bY || void 0 === bY ? void 0 : bY.touchesRange(QY, QY + vY.chunk[YY].length)) || HY.add(vY.chunk[YY])
         }
-      return Tp
+      return HY
     }
-    class ho {
-      constructor(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = pp, this.skip = op, this.Bgp = gp, this.rank = Zp
+    class nQ {
+      constructor(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = YY, this.skip = QY, this.abY = bY, this.rank = lY
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(pp, op, !1), this
+      goto(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(YY, QY, !1), this
       }
-      gotoInner(pp, op, gp) {
+      gotoInner(YY, QY, bY) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let op = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(op) || this.layer.chunkEnd(this.chunkIndex) < pp || op.agp < this.Bgp)) break;
-          this.chunkIndex++, gp = !1
+          let QY = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(QY) || this.layer.chunkEnd(this.chunkIndex) < YY || QY.MbY < this.abY)) break;
+          this.chunkIndex++, bY = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let Zp = this.layer.chunk[this.chunkIndex].findIndex(pp - this.layer.chunkPos[this.chunkIndex], op, !0);
-          (!gp || this.rangeIndex < Zp) && this.setRangeIndex(Zp)
+          let lY = this.layer.chunk[this.chunkIndex].findIndex(YY - this.layer.chunkPos[this.chunkIndex], QY, !0);
+          (!bY || this.rangeIndex < lY) && this.setRangeIndex(lY)
         }
         this.next()
       }
-      forward(pp, op) {
-        (this.to - pp || this.endSide - op) < 0 && this.gotoInner(pp, op, !0)
+      forward(YY, QY) {
+        (this.to - YY || this.endSide - QY) < 0 && this.gotoInner(YY, QY, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let pp = this.layer.chunkPos[this.chunkIndex],
-              op = this.layer.chunk[this.chunkIndex],
-              gp = pp + op.from[this.rangeIndex];
-            if (this.from = gp, this.to = pp + op.to[this.rangeIndex], this.value = op.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.Bgp < 0 || this.value.point && this.to - this.from >= this.Bgp) break
+            let YY = this.layer.chunkPos[this.chunkIndex],
+              QY = this.layer.chunk[this.chunkIndex],
+              bY = YY + QY.from[this.rangeIndex];
+            if (this.from = bY, this.to = YY + QY.to[this.rangeIndex], this.value = QY.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.abY < 0 || this.value.point && this.to - this.from >= this.abY) break
           }
         }
       }
-      setRangeIndex(pp) {
-        if (pp == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(YY) {
+        if (YY == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = pp
+        } else this.rangeIndex = YY
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(pp) {
-        return this.from - pp.from || this.startSide - pp.startSide || this.rank - pp.rank || this.to - pp.to || this.endSide - pp.endSide
+      compare(YY) {
+        return this.from - YY.from || this.startSide - YY.startSide || this.rank - YY.rank || this.to - YY.to || this.endSide - YY.endSide
       }
     }
-    class to {
-      constructor(pp) {
-        this.heap = pp
+    class MQ {
+      constructor(YY) {
+        this.heap = YY
       }
-      static from(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          Zp = [];
-        for (let Tp = 0; Tp < pp.length; Tp++)
-          for (let zp = pp[Tp]; !zp.isEmpty; zp = zp.nextLayer) zp.agp >= gp && Zp.push(new ho(zp, op, gp, Tp));
-        return 1 == Zp.length ? Zp[0] : new to(Zp)
+      static from(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          lY = [];
+        for (let HY = 0; HY < YY.length; HY++)
+          for (let vY = YY[HY]; !vY.isEmpty; vY = vY.nextLayer) vY.MbY >= bY && lY.push(new nQ(vY, QY, bY, HY));
+        return 1 == lY.length ? lY[0] : new MQ(lY)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let gp of this.heap) gp.goto(pp, op);
-        for (let gp = this.heap.length >> 1; gp >= 0; gp--) eo(this.heap, gp);
+      goto(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let bY of this.heap) bY.goto(YY, QY);
+        for (let bY = this.heap.length >> 1; bY >= 0; bY--) aQ(this.heap, bY);
         return this.next(), this
       }
-      forward(pp, op) {
-        for (let gp of this.heap) gp.forward(pp, op);
-        for (let gp = this.heap.length >> 1; gp >= 0; gp--) eo(this.heap, gp);
-        (this.to - pp || this.value.endSide - op) < 0 && this.next()
+      forward(YY, QY) {
+        for (let bY of this.heap) bY.forward(YY, QY);
+        for (let bY = this.heap.length >> 1; bY >= 0; bY--) aQ(this.heap, bY);
+        (this.to - YY || this.value.endSide - QY) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let pp = this.heap[0];
-          this.from = pp.from, this.to = pp.to, this.value = pp.value, this.rank = pp.rank, pp.value && pp.next(), eo(this.heap, 0)
+          let YY = this.heap[0];
+          this.from = YY.from, this.to = YY.to, this.value = YY.value, this.rank = YY.rank, YY.value && YY.next(), aQ(this.heap, 0)
         }
       }
     }
 
-    function eo(pp, op) {
-      for (let gp = pp[op];;) {
-        let Zp = 1 + (op << 1);
-        if (Zp >= pp.length) break;
-        let Tp = pp[Zp];
-        if (Zp + 1 < pp.length && Tp.compare(pp[Zp + 1]) >= 0 && (Tp = pp[Zp + 1], Zp++), gp.compare(Tp) < 0) break;
-        pp[Zp] = gp, pp[op] = Tp, op = Zp
+    function aQ(YY, QY) {
+      for (let bY = YY[QY];;) {
+        let lY = 1 + (QY << 1);
+        if (lY >= YY.length) break;
+        let HY = YY[lY];
+        if (lY + 1 < YY.length && HY.compare(YY[lY + 1]) >= 0 && (HY = YY[lY + 1], lY++), bY.compare(HY) < 0) break;
+        YY[lY] = bY, YY[QY] = HY, QY = lY
       }
     }
-    class fo {
-      constructor(pp, op, gp) {
-        this.Bgp = gp, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = to.from(pp, op, gp)
+    class XQ {
+      constructor(YY, QY, bY) {
+        this.abY = bY, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = MQ.from(YY, QY, bY)
       }
-      goto(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(pp, op), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = pp, this.endSide = op, this.openStart = -1, this.next(), this
+      goto(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(YY, QY), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = YY, this.endSide = QY, this.openStart = -1, this.next(), this
       }
-      forward(pp, op) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - pp || this.active[this.minActive].endSide - op) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(pp, op)
+      forward(YY, QY) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - YY || this.active[this.minActive].endSide - QY) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(YY, QY)
       }
-      removeActive(pp) {
-        pg(this.active, pp), pg(this.activeTo, pp), pg(this.activeRank, pp), this.minActive = gg(this.active, this.activeTo)
+      removeActive(YY) {
+        SQ(this.active, YY), SQ(this.activeTo, YY), SQ(this.activeRank, YY), this.minActive = kQ(this.active, this.activeTo)
       }
-      addActive(pp) {
-        let op = 0,
+      addActive(YY) {
+        let QY = 0,
           {
-            value: gp,
-            to: Zp,
-            rank: Tp
+            value: bY,
+            to: lY,
+            rank: HY
           } = this.cursor;
-        for (; op < this.activeRank.length && (Tp - this.activeRank[op] || Zp - this.activeTo[op]) > 0;) op++;
-        og(this.active, op, gp), og(this.activeTo, op, Zp), og(this.activeRank, op, Tp), pp && og(pp, op, this.cursor.from), this.minActive = gg(this.active, this.activeTo)
+        for (; QY < this.activeRank.length && (HY - this.activeRank[QY] || lY - this.activeTo[QY]) > 0;) QY++;
+        JQ(this.active, QY, bY), JQ(this.activeTo, QY, lY), JQ(this.activeRank, QY, HY), YY && JQ(YY, QY, this.cursor.from), this.minActive = kQ(this.active, this.activeTo)
       }
       next() {
-        let pp = this.to,
-          op = this.point;
+        let YY = this.to,
+          QY = this.point;
         this.point = null;
-        let gp = this.openStart < 0 ? [] : null;
+        let bY = this.openStart < 0 ? [] : null;
         for (;;) {
-          let Zp = this.minActive;
-          if (Zp > -1 && (this.activeTo[Zp] - this.cursor.from || this.active[Zp].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[Zp] > pp) {
-              this.to = this.activeTo[Zp], this.endSide = this.active[Zp].endSide;
+          let lY = this.minActive;
+          if (lY > -1 && (this.activeTo[lY] - this.cursor.from || this.active[lY].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[lY] > YY) {
+              this.to = this.activeTo[lY], this.endSide = this.active[lY].endSide;
               break
             }
-            this.removeActive(Zp), gp && pg(gp, Zp)
+            this.removeActive(lY), bY && SQ(bY, lY)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > pp) {
+            if (this.cursor.from > YY) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let pp = this.cursor.value;
-              if (pp.point) {
-                if (!(op && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = pp, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = pp.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let YY = this.cursor.value;
+              if (YY.point) {
+                if (!(QY && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = YY, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = YY.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(gp), this.cursor.next()
+              } else this.addActive(bY), this.cursor.next()
             }
           }
         }
-        if (gp) {
+        if (bY) {
           this.openStart = 0;
-          for (let op = gp.length - 1; op >= 0 && gp[op] < pp; op--) this.openStart++
+          for (let QY = bY.length - 1; QY >= 0 && bY[QY] < YY; QY--) this.openStart++
         }
       }
-      activeForPoint(pp) {
+      activeForPoint(YY) {
         if (!this.active.length) return this.active;
-        let op = [];
-        for (let gp = this.active.length - 1; gp >= 0 && !(this.activeRank[gp] < this.pointRank); gp--)(this.activeTo[gp] > pp || this.activeTo[gp] == pp && this.active[gp].endSide >= this.point.endSide) && op.push(this.active[gp]);
-        return op.reverse()
+        let QY = [];
+        for (let bY = this.active.length - 1; bY >= 0 && !(this.activeRank[bY] < this.pointRank); bY--)(this.activeTo[bY] > YY || this.activeTo[bY] == YY && this.active[bY].endSide >= this.point.endSide) && QY.push(this.active[bY]);
+        return QY.reverse()
       }
-      openEnd(pp) {
-        let op = 0;
-        for (let gp = this.activeTo.length - 1; gp >= 0 && this.activeTo[gp] > pp; gp--) op++;
-        return op
-      }
-    }
-
-    function Ko(pp, op, gp, Zp, Tp, zp) {
-      pp.goto(op), gp.goto(Zp);
-      let Op = Zp + Tp,
-        Dp = Zp,
-        ap = Zp - op,
-        Bp = !!zp.boundChange;
-      for (let Ip = !1;;) {
-        let op = pp.to + ap - gp.to,
-          Zp = op || pp.endSide - gp.endSide,
-          Tp = Zp < 0 ? pp.to + ap : gp.to,
-          lp = Math.min(Tp, Op);
-        if (pp.point || gp.point ? (pp.point && gp.point && Po(pp.point, gp.point) && No(pp.activeForPoint(pp.to), gp.activeForPoint(gp.to)) || zp.comparePoint(Dp, lp, pp.point, gp.point), Ip = !1) : (Ip && zp.boundChange(Dp), lp > Dp && !No(pp.active, gp.active) && zp.compareRange(Dp, lp, pp.active, gp.active), Bp && lp < Op && (op || pp.openEnd(Tp) != gp.openEnd(Tp)) && (Ip = !0)), Tp > Op) break;
-        Dp = Tp, Zp <= 0 && pp.next(), Zp >= 0 && gp.next()
+      openEnd(YY) {
+        let QY = 0;
+        for (let bY = this.activeTo.length - 1; bY >= 0 && this.activeTo[bY] > YY; bY--) QY++;
+        return QY
       }
     }
 
-    function No(pp, op) {
-      if (pp.length != op.length) return !1;
-      for (let gp = 0; gp < pp.length; gp++)
-        if (pp[gp] != op[gp] && !Po(pp[gp], op[gp])) return !1;
+    function TQ(YY, QY, bY, lY, HY, vY) {
+      YY.goto(QY), bY.goto(lY);
+      let qY = lY + HY,
+        BY = lY,
+        VY = lY - QY,
+        yY = !!vY.boundChange;
+      for (let pY = !1;;) {
+        let QY = YY.to + VY - bY.to,
+          lY = QY || YY.endSide - bY.endSide,
+          HY = lY < 0 ? YY.to + VY : bY.to,
+          ZY = Math.min(HY, qY);
+        if (YY.point || bY.point ? (YY.point && bY.point && WQ(YY.point, bY.point) && RQ(YY.activeForPoint(YY.to), bY.activeForPoint(bY.to)) || vY.comparePoint(BY, ZY, YY.point, bY.point), pY = !1) : (pY && vY.boundChange(BY), ZY > BY && !RQ(YY.active, bY.active) && vY.compareRange(BY, ZY, YY.active, bY.active), yY && ZY < qY && (QY || YY.openEnd(HY) != bY.openEnd(HY)) && (pY = !0)), HY > qY) break;
+        BY = HY, lY <= 0 && YY.next(), lY >= 0 && bY.next()
+      }
+    }
+
+    function RQ(YY, QY) {
+      if (YY.length != QY.length) return !1;
+      for (let bY = 0; bY < YY.length; bY++)
+        if (YY[bY] != QY[bY] && !WQ(YY[bY], QY[bY])) return !1;
       return !0
     }
 
-    function pg(pp, op) {
-      for (let gp = op, Zp = pp.length - 1; gp < Zp; gp++) pp[gp] = pp[gp + 1];
-      pp.pop()
+    function SQ(YY, QY) {
+      for (let bY = QY, lY = YY.length - 1; bY < lY; bY++) YY[bY] = YY[bY + 1];
+      YY.pop()
     }
 
-    function og(pp, op, gp) {
-      for (let Zp = pp.length - 1; Zp >= op; Zp--) pp[Zp + 1] = pp[Zp];
-      pp[op] = gp
+    function JQ(YY, QY, bY) {
+      for (let lY = YY.length - 1; lY >= QY; lY--) YY[lY + 1] = YY[lY];
+      YY[QY] = bY
     }
 
-    function gg(pp, op) {
-      let gp = -1,
-        Zp = 1e9;
-      for (let Tp = 0; Tp < op.length; Tp++)(op[Tp] - Zp || pp[Tp].endSide - pp[gp].endSide) < 0 && (gp = Tp, Zp = op[Tp]);
-      return gp
+    function kQ(YY, QY) {
+      let bY = -1,
+        lY = 1e9;
+      for (let HY = 0; HY < QY.length; HY++)(QY[HY] - lY || YY[HY].endSide - YY[bY].endSide) < 0 && (bY = HY, lY = QY[HY]);
+      return bY
     }
 
-    function Zg(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pp.length,
-        Zp = 0;
-      for (let Tp = 0; Tp < gp && Tp < pp.length;) 9 == pp.charCodeAt(Tp) ? (Zp += op - Zp % op, Tp++) : (Zp++, Tp = Ap(pp, Tp));
-      return Zp
+    function Yb(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : YY.length,
+        lY = 0;
+      for (let HY = 0; HY < bY && HY < YY.length;) 9 == YY.charCodeAt(HY) ? (lY += QY - lY % QY, HY++) : (lY++, HY = rY(YY, HY));
+      return lY
     }
 
-    function Tg(pp, op, gp, Zp) {
-      for (let Tp = 0, zp = 0;;) {
-        if (zp >= op) return Tp;
-        if (Tp == pp.length) break;
-        zp += 9 == pp.charCodeAt(Tp) ? gp - zp % gp : 1, Tp = Ap(pp, Tp)
+    function Qb(YY, QY, bY, lY) {
+      for (let HY = 0, vY = 0;;) {
+        if (vY >= QY) return HY;
+        if (HY == YY.length) break;
+        vY += 9 == YY.charCodeAt(HY) ? bY - vY % bY : 1, HY = rY(YY, HY)
       }
-      return !0 === Zp ? -1 : pp.length
+      return !0 === lY ? -1 : YY.length
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

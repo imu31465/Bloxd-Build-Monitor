@@ -1,106 +1,106 @@
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  43042: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      reportShaderPackCouldntRun: () => lp,
-      reportShaderPackFailedInGame: () => bp,
-      reportShaderPackSession: () => jp
+  43276: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      reportShaderPackCouldntRun: () => ZY,
+      reportShaderPackFailedInGame: () => fY,
+      reportShaderPackSession: () => CY
     });
-    var Zp = gp(762),
-      Tp = gp(923),
-      zp = gp(1998),
-      Op = gp(2397),
-      Dp = gp(2011),
-      ap = gp(41241),
-      Bp = gp(1265),
-      Ip = gp(5574);
+    var lY = bY(720),
+      HY = bY(898),
+      vY = bY(1943),
+      qY = bY(2345),
+      BY = bY(1956),
+      VY = bY(41448),
+      yY = bY(1263),
+      pY = bY(5470);
 
-    function lp(pp) {
-      (0, Op.reportClientError)("matchmake_failed", pp, Zp.o[Zp.o.SHADER_PACK])
+    function ZY(YY) {
+      (0, qY.reportClientError)("matchmake_failed", YY, lY.l[lY.l.SHADER_PACK])
     }
 
-    function bp() {
-      lp("shaderPack:failedToCompile"), Ip.shaderPackPage.loadActivePreset().then((async pp => {
-        if (null !== pp && void 0 !== pp && pp.presetCopy) {
+    function fY() {
+      ZY("shaderPack:failedToCompile"), pY.shaderPackPage.loadActivePreset().then((async YY => {
+        if (null !== YY && void 0 !== YY && YY.presetCopy) {
           const {
-            turnOffFailedPreset: op
-          } = await gp.e(175).then((() => gp(9309)));
-          await op(pp.presetCopy)
+            turnOffFailedPreset: QY
+          } = await bY.e(175).then((() => bY(9465)));
+          await QY(YY.presetCopy)
         }
-      })).catch((pp => {
-        console.error("Failed to turn off the shader pack preset", pp)
+      })).catch((YY => {
+        console.error("Failed to turn off the shader pack preset", YY)
       }))
     }
-    async function jp(pp, op) {
-      var gp;
-      const Zp = null === (gp = await Ip.shaderPackPage.preload()) || void 0 === gp ? void 0 : gp.listing,
-        Op = (0, ap.b)();
-      Zp && null !== Op && await Dp.d.reportShaderPackSession(pp, {
-        packId: Zp.packId,
-        sourceHash: Zp.sourceHash,
-        game: (0, zp.f)(op, Tp.F, "other"),
-        playSessionId: Op,
-        visitSessionId: (0, Bp.getVisitSessionId)()
+    async function CY(YY, QY) {
+      var bY;
+      const lY = null === (bY = await pY.shaderPackPage.preload()) || void 0 === bY ? void 0 : bY.listing,
+        qY = (0, VY.c)();
+      lY && null !== qY && await BY.c.reportShaderPackSession(YY, {
+        packId: lY.packId,
+        sourceHash: lY.sourceHash,
+        game: (0, vY.g)(QY, HY.B, "other"),
+        playSessionId: qY,
+        visitSessionId: (0, yY.getVisitSessionId)()
       })
     }
   },
-  41241: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      e: () => Ip,
-      f: () => jp,
-      h: () => lp
+  41448: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY,
+      e: () => pY,
+      i: () => CY,
+      m: () => ZY
     });
-    var Zp = gp(441),
-      Tp = gp(1184),
-      zp = gp(1274),
-      Op = gp(33);
-    const Dp = {
+    var lY = bY(446),
+      HY = bY(1171),
+      vY = bY(1271),
+      qY = bY(29);
+    const BY = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      ap = "playSessionGameNameWithVariation",
-      Bp = "wasMatchmakePlayer";
+      VY = "playSessionGameNameWithVariation",
+      yY = "wasMatchmakePlayer";
 
-    function Ip() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      (0, zp.h)(pp, Dp)
+    function pY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
+      (0, vY.i)(YY, BY)
     }
 
-    function lp() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).setItem(Bp, !0)
+    function ZY() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).setItem(yY, !0)
     }
 
-    function bp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      return (0, zp.b)(pp, Dp)
+    function fY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
+      return (0, vY.d)(YY, BY)
     }
 
-    function jp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op.n;
-      const gp = (0, zp.b)(op, Dp),
-        Ip = function(pp) {
-          const op = pp.getItem(ap);
-          return "string" !== typeof op ? null : op
-        }(op),
-        lp = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).getItem(Bp)
-        }(op);
-      let bp;
-      return bp = null !== gp && null !== Ip && (0, zp.e)(op, Dp) && function(pp, op, gp) {
-          const Tp = (0, Zp.Ob)(pp),
-            zp = (0, Zp.Ob)(op),
-            Op = (0, Zp.Lb)(pp),
-            Dp = (0, Zp.Lb)(op);
-          return !(Tp !== zp || !gp) || Tp === zp && Op === Dp
-        }(Ip, pp, lp) ? gp : (0, Tp.g)(), (0, zp.l)(op, Dp, bp), op.setItem(ap, pp),
+    function CY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qY.m;
+      const bY = (0, vY.d)(QY, BY),
+        pY = function(YY) {
+          const QY = YY.getItem(VY);
+          return "string" !== typeof QY ? null : QY
+        }(QY),
+        ZY = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).getItem(yY)
+        }(QY);
+      let fY;
+      return fY = null !== bY && null !== pY && (0, vY.g)(QY, BY) && function(YY, QY, bY) {
+          const HY = (0, lY.Wb)(YY),
+            vY = (0, lY.Wb)(QY),
+            qY = (0, lY.Pb)(YY),
+            BY = (0, lY.Pb)(QY);
+          return !(HY !== vY || !bY) || HY === vY && qY === BY
+        }(pY, YY, ZY) ? bY : (0, HY.f)(), (0, vY.k)(QY, BY, fY), QY.setItem(VY, YY),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).removeItem(Bp)
-        }(op), bp
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).removeItem(yY)
+        }(QY), fY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

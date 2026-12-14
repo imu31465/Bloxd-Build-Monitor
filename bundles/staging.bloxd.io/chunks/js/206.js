@@ -1,76 +1,44 @@
 export const id = 206;
 export const ids = [206];
 export const modules = {
-  44578: (pp, op, gp) => {
-    var Zp = {
-      "./cape_cow_cream.png": 31051,
-      "./cape_cow_normal.png": 31057,
-      "./cape_creator_level1.png": 31064,
-      "./cape_creator_level2.png": 31073,
-      "./cape_creator_level3.png": 31082,
-      "./cape_gift.png": 31085,
-      "./cape_none.png": 31088,
-      "./cape_pig.png": 31093,
-      "./cape_sheep.png": 31102,
-      "./cape_super.png": 31111,
-      "./cape_super_inverted.png": 31117,
-      "./cape_youtuber.png": 31125
-    };
-
-    function Tp(pp) {
-      var op = zp(pp);
-      return gp(op)
+  44799: (YY, QY, bY) => {
+    function lY(YY) {
+      return void 0 === YY ? void 0 : [YY[0], YY[1], YY[2]]
     }
 
-    function zp(pp) {
-      if (!gp.o(Zp, pp)) {
-        var op = new Error("Cannot find module '" + pp + "'");
-        throw op.code = "MODULE_NOT_FOUND", op
-      }
-      return Zp[pp]
-    }
-    Tp.keys = function() {
-      return Object.keys(Zp)
-    }, Tp.resolve = zp, pp.exports = Tp, Tp.id = 44578
-  },
-  44564: (pp, op, gp) => {
-    function Zp(pp) {
-      return void 0 === pp ? void 0 : [pp[0], pp[1], pp[2]]
-    }
-
-    function Tp(pp) {
-      const op = pp.particles;
+    function HY(YY) {
+      const QY = YY.particles;
       return {
         opts: {
-          texture: op.texture,
-          capacity: op.capacity,
-          minLifeTime: op.minLifeTime,
-          maxLifeTime: op.maxLifeTime,
-          minSize: op.minSize,
-          maxSize: op.maxSize,
-          minEmitPower: op.minEmitPower,
-          maxEmitPower: op.maxEmitPower,
-          emitRate: op.emitRate,
-          gravity: Zp(op.gravity),
-          dir1: Zp(op.dir1),
-          dir2: Zp(op.dir2),
-          colorGradients: op.colorGradients,
-          blendMode: op.blendMode
+          texture: QY.texture,
+          capacity: QY.capacity,
+          minLifeTime: QY.minLifeTime,
+          maxLifeTime: QY.maxLifeTime,
+          minSize: QY.minSize,
+          maxSize: QY.maxSize,
+          minEmitPower: QY.minEmitPower,
+          maxEmitPower: QY.maxEmitPower,
+          emitRate: QY.emitRate,
+          gravity: lY(QY.gravity),
+          dir1: lY(QY.dir1),
+          dir2: lY(QY.dir2),
+          colorGradients: QY.colorGradients,
+          blendMode: QY.blendMode
         },
-        half: [op.width / 2, op.height / 2, op.depth / 2]
+        half: [QY.width / 2, QY.height / 2, QY.depth / 2]
       }
     }
-    gp.d(op, {
-      c: () => Tp
+    bY.d(QY, {
+      d: () => HY
     })
   },
-  44558: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      d: () => Zp
+  44797: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY,
+      e: () => lY
     });
-    const Zp = 130,
-      Tp = {
+    const lY = 130,
+      HY = {
         hat: {
           hat_0_0: 141,
           hat_0_1: 141,
@@ -225,17 +193,17 @@ export const modules = {
         }
       }
   },
-  44550: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      i: () => Ip,
-      l: () => Bp,
-      p: () => bp
+  44789: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      g: () => pY,
+      j: () => yY,
+      n: () => fY
     });
-    var Zp = gp(133),
-      Tp = gp(3257),
-      zp = gp(44558);
-    const Op = {
+    var lY = bY(139),
+      HY = bY(3148),
+      vY = bY(44797);
+    const qY = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -359,701 +327,733 @@ export const modules = {
           head_21_4: 131
         }
       },
-      Dp = ["hat", "head"];
-    class ap {
+      BY = ["hat", "head"];
+    class VY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = pp, this.pose = {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = YY, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.wC = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.kF = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(pp) {
-        var op;
+      step(YY) {
+        var QY;
         const {
-          feet: gp,
-          heading: Zp,
-          tuning: Tp
-        } = pp, zp = Math.min(Math.max(pp.dt, 0), .1), {
-          pose: Op,
-          wC: Dp,
-          target: ap
+          feet: bY,
+          heading: lY,
+          tuning: HY
+        } = YY, vY = Math.min(Math.max(YY.dt, 0), .1), {
+          pose: qY,
+          kF: BY,
+          target: VY
         } = this;
-        if (this.started && zp > 0) {
-          const pp = Math.hypot(gp[0] - this.lastFeet[0], gp[1] - this.lastFeet[1], gp[2] - this.lastFeet[2]);
-          this.speed += (pp / zp - this.speed) * Math.min(zp / .15, 1)
+        if (this.started && vY > 0) {
+          const YY = Math.hypot(bY[0] - this.lastFeet[0], bY[1] - this.lastFeet[1], bY[2] - this.lastFeet[2]);
+          this.speed += (YY / vY - this.speed) * Math.min(vY / .15, 1)
         }
-        this.lastFeet[0] = gp[0], this.lastFeet[1] = gp[1], this.lastFeet[2] = gp[2];
-        const Ip = this.speed > .3;
-        this.stillS = Ip ? 0 : this.stillS + zp;
-        const lp = this.stillS >= .6 && !this.tricking(Tp) ? "perched" : "flying";
-        "flying" === lp && "perched" === Op.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += zp, this.stepTrick(Tp, "flying" === lp && Ip && this.sinceTakeOffS >= .4, zp), Op.mode = lp, Op.moving = Ip;
-        const jp = Math.sin(Zp),
-          qp = Math.cos(Zp);
-        "perched" === lp ? (bp(ap, gp, Tp.perchOffset, jp, qp), ap[1] += pp.headTopY - gp[1]) : (bp(ap, gp, Tp.followOffset, jp, qp), ap[1] += Bp(Tp, pp.timeS));
+        this.lastFeet[0] = bY[0], this.lastFeet[1] = bY[1], this.lastFeet[2] = bY[2];
+        const pY = this.speed > .3;
+        this.stillS = pY ? 0 : this.stillS + vY;
+        const ZY = this.stillS >= .6 && !this.tricking(HY) ? "perched" : "flying";
+        "flying" === ZY && "perched" === qY.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += vY, this.stepTrick(HY, "flying" === ZY && pY && this.sinceTakeOffS >= .4, vY), qY.mode = ZY, qY.moving = pY;
+        const CY = Math.sin(lY),
+          oY = Math.cos(lY);
+        "perched" === ZY ? (fY(VY, bY, HY.perchOffset, CY, oY), VY[1] += YY.headTopY - bY[1]) : (fY(VY, bY, HY.followOffset, CY, oY), VY[1] += yY(HY, YY.timeS));
         const {
-          pos: Cp
-        } = Op, ip = Math.hypot(ap[0] - Cp[0], ap[1] - Cp[1], ap[2] - Cp[2]);
-        if (!this.started || ip > 8 || "perched" === lp && (this.perchLocked || ip < .05)) this.perchLocked = this.started && "perched" === lp, Cp[0] = ap[0], Cp[1] = ap[1], Cp[2] = ap[2], Dp[0] = Dp[1] = Dp[2] = 0;
+          pos: FY
+        } = qY, xY = Math.hypot(VY[0] - FY[0], VY[1] - FY[1], VY[2] - FY[2]);
+        if (!this.started || xY > 8 || "perched" === ZY && (this.perchLocked || xY < .05)) this.perchLocked = this.started && "perched" === ZY, FY[0] = VY[0], FY[1] = VY[1], FY[2] = VY[2], BY[0] = BY[1] = BY[2] = 0;
         else {
-          const pp = Tp.followStiffness;
-          for (let op = 0; op < 3; op++) Dp[op] += (pp * pp * (ap[op] - Cp[op]) - 2 * pp * Dp[op]) * zp, Cp[op] += Dp[op] * zp
+          const YY = HY.followStiffness;
+          for (let QY = 0; QY < 3; QY++) BY[QY] += (YY * YY * (VY[QY] - FY[QY]) - 2 * YY * BY[QY]) * vY, FY[QY] += BY[QY] * vY
         }
-        const Up = Zp + Tp.yawOffset;
-        var rp;
-        return this.started ? Op.yaw += ((rp = Up - Op.yaw) - 2 * Math.PI * Math.round(rp / (2 * Math.PI))) * Math.min(8 * zp, 1) : Op.yaw = Up, this.started = !0, Op.seated = "perched" === lp && this.perchLocked, Op.clip = null === (op = Tp.clips) || void 0 === op ? void 0 : op[this.Ez(lp, Tp)], Op
+        const KY = lY + HY.yawOffset;
+        var eY;
+        return this.started ? qY.yaw += ((eY = KY - qY.yaw) - 2 * Math.PI * Math.round(eY / (2 * Math.PI))) * Math.min(8 * vY, 1) : qY.yaw = KY, this.started = !0, qY.seated = "perched" === ZY && this.perchLocked, qY.clip = null === (QY = HY.clips) || void 0 === QY ? void 0 : QY[this.iv(ZY, HY)], qY
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(pp) {
-        return void 0 !== pp.trick && this.trickS < pp.trick.lengthS
+      tricking(YY) {
+        return void 0 !== YY.trick && this.trickS < YY.trick.lengthS
       }
-      stepTrick(pp, op, gp) {
-        var Zp;
-        this.trickS += gp;
+      stepTrick(YY, QY, bY) {
+        var lY;
+        this.trickS += bY;
         const {
-          trick: Tp
-        } = pp;
-        Tp && void 0 !== (null === (Zp = pp.clips) || void 0 === Zp ? void 0 : Zp.trick) && op && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Tp)), this.untilTrickS -= gp, this.untilTrickS <= 0 && !this.tricking(pp) && (this.trickS = 0, this.untilTrickS = this.trickGap(Tp)))
+          trick: HY
+        } = YY;
+        HY && void 0 !== (null === (lY = YY.clips) || void 0 === lY ? void 0 : lY.trick) && QY && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(HY)), this.untilTrickS -= bY, this.untilTrickS <= 0 && !this.tricking(YY) && (this.trickS = 0, this.untilTrickS = this.trickGap(HY)))
       }
-      trickGap(pp) {
+      trickGap(YY) {
         let {
-          minGapS: op,
-          maxGapS: gp
-        } = pp;
-        return op + (gp - op) * this.random()
+          minGapS: QY,
+          maxGapS: bY
+        } = YY;
+        return QY + (bY - QY) * this.random()
       }
-      Ez(pp, op) {
-        return "perched" === pp ? this.perchLocked ? "perch" : "land" : this.tricking(op) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      iv(YY, QY) {
+        return "perched" === YY ? this.perchLocked ? "perch" : "land" : this.tricking(QY) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function Bp(pp, op) {
-      return pp.bobAmplitude * Math.sin(2 * Math.PI * pp.bobHz * op)
+    function yY(YY, QY) {
+      return YY.bobAmplitude * Math.sin(2 * Math.PI * YY.bobHz * QY)
     }
 
-    function Ip(pp, op) {
-      let gp = zp.d;
-      for (const zp of Dp) {
-        const Dp = pp[zp];
-        if (void 0 === Dp) continue;
-        const ap = (0, Zp.b)(Op[zp], Dp);
-        void 0 !== ap && ap > gp && !lp((0, Zp.b)(Tp.d[zp], Dp), op) && (gp = ap)
+    function pY(YY, QY) {
+      let bY = vY.e;
+      for (const vY of BY) {
+        const BY = YY[vY];
+        if (void 0 === BY) continue;
+        const VY = (0, lY.e)(qY[vY], BY);
+        void 0 !== VY && VY > bY && !ZY((0, lY.e)(HY.f[vY], BY), QY) && (bY = VY)
       }
-      return (gp - zp.d) / 64
+      return (bY - vY.e) / 64
     }
 
-    function lp(pp, op) {
-      var gp;
-      const Zp = null !== (gp = null === pp || void 0 === pp ? void 0 : pp.attachments) && void 0 !== gp ? gp : [];
-      return Zp.length > 0 && Zp.every((pp => {
-        var gp, Zp;
-        return null !== (gp = null === (Zp = pp.hideOnArmourPartsEquip) || void 0 === Zp ? void 0 : Zp.some(op)) && void 0 !== gp && gp
+    function ZY(YY, QY) {
+      var bY;
+      const lY = null !== (bY = null === YY || void 0 === YY ? void 0 : YY.attachments) && void 0 !== bY ? bY : [];
+      return lY.length > 0 && lY.every((YY => {
+        var bY, lY;
+        return null !== (bY = null === (lY = YY.hideOnArmourPartsEquip) || void 0 === lY ? void 0 : lY.some(QY)) && void 0 !== bY && bY
       }))
     }
 
-    function bp(pp, op, gp, Zp, Tp) {
-      const [zp, Op, Dp] = gp;
-      pp[0] = op[0] + zp * Tp + Dp * Zp, pp[1] = op[1] + Op, pp[2] = op[2] - zp * Zp + Dp * Tp
+    function fY(YY, QY, bY, lY, HY) {
+      const [vY, qY, BY] = bY;
+      YY[0] = QY[0] + vY * HY + BY * lY, YY[1] = QY[1] + qY, YY[2] = QY[2] - vY * lY + BY * HY
     }
   },
-  43266: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => Op
+  43508: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY,
+      g: () => qY
     });
-    var Zp = gp(7465);
-    const Tp = "particle-",
-      zp = new Set(Zp.e);
+    var lY = bY(7501);
+    const HY = "particle-",
+      vY = new Set(lY.b);
 
-    function Op(pp) {
-      return zp.has(pp)
+    function qY(YY) {
+      return vY.has(YY)
     }
   },
-  11806: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op,
-      f: () => ap,
-      j: () => Dp
+  11978: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => qY,
+      e: () => VY,
+      f: () => BY
     });
-    gp(20);
-    var Zp = gp(2602),
-      Tp = gp(1912),
-      zp = gp(1894);
-    const Op = pp => {
-        var op, gp;
-        return (0, zp.j)() && null !== (op = null === (gp = (0, Tp.f)()) || void 0 === gp ? void 0 : gp.getGlyphForNoaAction(pp)) && void 0 !== op ? op : null
+    bY(18);
+    var lY = bY(2540),
+      HY = bY(1853),
+      vY = bY(1843);
+    const qY = YY => {
+        var QY, bY;
+        return (0, vY.k)() && null !== (QY = null === (bY = (0, HY.e)()) || void 0 === bY ? void 0 : bY.getGlyphForNoaAction(YY)) && void 0 !== QY ? QY : null
       },
-      Dp = "controllerGlyph:",
-      ap = pp => pp.startsWith(Dp);
-    zp.b, Zp.f, Zp.b
+      BY = "controllerGlyph:",
+      VY = YY => YY.startsWith(BY);
+    vY.e, lY.f, lY.d
   },
-  44543: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      openCharacterPreview: () => Xo
+  44786: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      openCharacterPreview: () => dQ
     });
-    var Zp = gp(43603),
-      Tp = gp(3329),
-      zp = gp(756),
-      Op = gp(41198),
-      Dp = gp(3264),
-      ap = gp(41204),
-      Bp = gp(42133),
-      Ip = gp(42425),
-      lp = gp(43555),
-      bp = gp(42747),
-      jp = gp(42625),
-      qp = gp(42738),
-      Cp = gp(42635),
-      ip = gp(44500),
-      Up = gp(43570),
-      rp = gp(44467),
-      dp = gp(43565),
-      Vp = gp(43691);
-    gp(5558), gp(5565);
+    var lY = bY(43867),
+      HY = bY(3213),
+      vY = bY(717),
+      qY = bY(41388),
+      BY = bY(3152),
+      VY = bY(41402),
+      yY = bY(42412),
+      pY = bY(42690),
+      ZY = bY(43811),
+      fY = bY(42996),
+      CY = bY(42880),
+      oY = bY(42991),
+      FY = bY(42889),
+      xY = bY(44745),
+      KY = bY(43829),
+      eY = bY(44717),
+      DY = bY(43822),
+      GY = bY(43940);
+    bY(5457), bY(5466);
     new Set;
-    gp(18), gp(6596), gp(5707);
-    gp(120), gp(106), gp(33), gp(1050), gp(834);
+    bY(16), bY(6599), bY(5615);
+    bY(118), bY(105), bY(29), bY(1021), bY(789);
 
-    function vp() {
-      return Promise.all([gp.e(321), gp.e(390), gp.e(0)]).then((() => gp(65193)))
+    function AY() {
+      return Promise.all([bY.e(321), bY.e(390), bY.e(0)]).then((() => bY(65494)))
     }
-    var Sp = gp(43706),
-      Rp = gp(44550),
-      Fp = gp(44564),
-      Ap = gp(44019);
-    var yp = gp(5932),
-      sp = gp(43906);
-    const Jp = [0, 1, 0];
-    class Lp {
-      constructor(pp) {
-        this.node = pp, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const op of pp.getChildTransformNodes()) this.nodesByName.set(op.name, op), this.rests.set(op.name, (0, sp.h)(op))
+    var LY = bY(43953),
+      mY = bY(44789),
+      PY = bY(44799),
+      rY = bY(44262);
+    var jY = bY(5796),
+      cY = bY(44129);
+    const hY = [0, 1, 0];
+    class wY {
+      constructor(YY) {
+        this.node = YY, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const QY of YY.getChildTransformNodes()) this.nodesByName.set(QY.name, QY), this.rests.set(QY.name, (0, cY.c)(QY))
       }
-      play(pp, op) {
-        const gp = this.clip(pp);
-        gp && (gp.pose.pose(op), (0, sp.t)(gp.pose, gp.nodes))
+      play(YY, QY) {
+        const bY = this.clip(YY);
+        bY && (bY.pose.pose(QY), (0, cY.i)(bY.pose, bY.nodes))
       }
-      clip(pp) {
-        let op = this.clips.get(pp);
-        if (void 0 === op) {
-          const gp = (0, sp.l)(pp, (pp => {
-            var op;
-            return null !== (op = this.rests.get(pp)) && void 0 !== op ? op : null
+      clip(YY) {
+        let QY = this.clips.get(YY);
+        if (void 0 === QY) {
+          const bY = (0, cY.d)(YY, (YY => {
+            var QY;
+            return null !== (QY = this.rests.get(YY)) && void 0 !== QY ? QY : null
           }));
-          op = gp && {
-            pose: gp,
-            nodes: gp.boneNames.map((pp => this.nodesByName.get(pp)))
-          }, this.clips.set(pp, op)
+          QY = bY && {
+            pose: bY,
+            nodes: bY.boneNames.map((YY => this.nodesByName.get(YY)))
+          }, this.clips.set(YY, QY)
         }
-        return op
+        return QY
       }
     }
 
-    function kp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new bp.j(pp[0] * op, pp[1] * op, pp[2] * op)
+    function dY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new fY.l(YY[0] * QY, YY[1] * QY, YY[2] * QY)
     }
-    class Mp {
-      constructor(pp, op) {
-        this.ip = pp, this.scale = op, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class gY {
+      constructor(YY, QY) {
+        this.KB = YY, this.scale = QY, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(pp) {
-        var op;
-        this.petName = pp, null === (op = this.shownPet) || void 0 === op || op.node.dF(!1), this.shownPet = null;
-        const gp = (0, Sp.g)(pp);
-        if (!gp) return;
-        let Zp;
+      async setPet(YY) {
+        var QY;
+        this.petName = YY, null === (QY = this.shownPet) || void 0 === QY || QY.node.sG(!1), this.shownPet = null;
+        const bY = (0, LY.f)(YY);
+        if (!bY) return;
+        let lY;
         try {
-          Zp = await this.petNode(gp.model)
+          lY = await this.petNode(bY.model)
         } catch {
           return
         }
-        this.petName === pp && (Zp.node.dF(!0), this.shownPet = Zp)
+        this.petName === YY && (lY.node.sG(!0), this.shownPet = lY)
       }
-      setAura(pp) {
-        const op = (0, Sp.d)(pp);
-        return pp === this.auraName && op === this.auraTuning || (this.auraName = pp, this.auraTuning = op, this.auraDrawn = this.showAura(pp, op)), this.auraDrawn
+      setAura(YY) {
+        const QY = (0, LY.e)(YY);
+        return YY === this.auraName && QY === this.auraTuning || (this.auraName = YY, this.auraTuning = QY, this.auraDrawn = this.showAura(YY, QY)), this.auraDrawn
       }
-      async showAura(pp, op) {
-        var gp, Zp, Tp;
-        const zp = ++this.auraSeq;
-        if (null === (gp = this.aura) || void 0 === gp || gp.dispose(!1), this.aura = null, !op) return;
-        const Op = await async function() {
-          return (await vp()).createSceneParticleSystem
-        }().catch((op => (console.error(`Couldn't load the preview's particles for ${pp}:`, op), null)));
-        if (!Op || zp !== this.auraSeq) return;
+      async showAura(YY, QY) {
+        var bY, lY, HY;
+        const vY = ++this.auraSeq;
+        if (null === (bY = this.aura) || void 0 === bY || bY.dispose(!1), this.aura = null, !QY) return;
+        const qY = await async function() {
+          return (await AY()).createSceneParticleSystem
+        }().catch((QY => (console.error(`Couldn't load the preview's particles for ${YY}:`, QY), null)));
+        if (!qY || vY !== this.auraSeq) return;
         const {
-          scale: Dp
+          scale: BY
         } = this, {
-          opts: ap,
-          half: Bp
-        } = (0, Fp.c)(op), Ip = Op(this.ip, `aura|${pp}`, ap.capacity), lp = this.particleTexture(op.particles.texture);
-        Ip.texture = lp,
-          function(pp, op) {
-            var gp;
-            pp.blendMode = op.blendMode, pp.minLifeTime = op.minLifeTime, pp.maxLifeTime = op.maxLifeTime, pp.minSize = op.minSize, pp.maxSize = op.maxSize, pp.minEmitPower = op.minEmitPower, pp.maxEmitPower = op.maxEmitPower;
-            const Zp = null !== (gp = op.gravity) && void 0 !== gp ? gp : [0, 0, 0];
-            pp.gravity = new bp.j(Zp[0], Zp[1], Zp[2]);
-            for (const Tp of op.colorGradients) pp.addColorGradient(Tp.timeFraction, (0, Ap.i)(Tp.minColor), Tp.maxColor ? (0, Ap.i)(Tp.maxColor) : void 0)
-          }(Ip, {
-            ...ap,
-            minSize: ap.minSize * Dp,
-            maxSize: ap.maxSize * Dp,
-            minEmitPower: ap.minEmitPower * Dp,
-            maxEmitPower: ap.maxEmitPower * Dp,
-            gravity: ap.gravity && [ap.gravity[0] * Dp, ap.gravity[1] * Dp, ap.gravity[2] * Dp]
-          }), Ip.emitRate = ap.emitRate, Ip.createBoxEmitter(kp(null !== (Zp = ap.dir1) && void 0 !== Zp ? Zp : Jp), kp(null !== (Tp = ap.dir2) && void 0 !== Tp ? Tp : Jp), kp(Bp, -Dp), kp(Bp, Dp));
-        const [jp, qp, Cp] = op.offset;
-        Ip.emitter = new bp.j(jp * Dp, (qp - 1) * Dp, Cp * Dp), Ip.start(), this.aura = Ip;
-        const ip = lp.mirror;
-        ip.isReady() || ip.loadingError || await new Promise((op => {
-          ip.onLoadObservable.addOnce((() => {
-            op()
-          })), ip.getInternalTexture().onErrorObservable.addOnce((gp => {
+          opts: VY,
+          half: yY
+        } = (0, PY.d)(QY), pY = qY(this.KB, `aura|${YY}`, VY.capacity), ZY = this.particleTexture(QY.particles.texture);
+        pY.texture = ZY,
+          function(YY, QY) {
+            var bY;
+            YY.blendMode = QY.blendMode, YY.minLifeTime = QY.minLifeTime, YY.maxLifeTime = QY.maxLifeTime, YY.minSize = QY.minSize, YY.maxSize = QY.maxSize, YY.minEmitPower = QY.minEmitPower, YY.maxEmitPower = QY.maxEmitPower;
+            const lY = null !== (bY = QY.gravity) && void 0 !== bY ? bY : [0, 0, 0];
+            YY.gravity = new fY.l(lY[0], lY[1], lY[2]);
+            for (const HY of QY.colorGradients) YY.addColorGradient(HY.timeFraction, (0, rY.k)(HY.minColor), HY.maxColor ? (0, rY.k)(HY.maxColor) : void 0)
+          }(pY, {
+            ...VY,
+            minSize: VY.minSize * BY,
+            maxSize: VY.maxSize * BY,
+            minEmitPower: VY.minEmitPower * BY,
+            maxEmitPower: VY.maxEmitPower * BY,
+            gravity: VY.gravity && [VY.gravity[0] * BY, VY.gravity[1] * BY, VY.gravity[2] * BY]
+          }), pY.emitRate = VY.emitRate, pY.createBoxEmitter(dY(null !== (lY = VY.dir1) && void 0 !== lY ? lY : hY), dY(null !== (HY = VY.dir2) && void 0 !== HY ? HY : hY), dY(yY, -BY), dY(yY, BY));
+        const [CY, oY, FY] = QY.offset;
+        pY.emitter = new fY.l(CY * BY, (oY - 1) * BY, FY * BY), pY.start(), this.aura = pY;
+        const xY = ZY.mirror;
+        xY.isReady() || xY.loadingError || await new Promise((QY => {
+          xY.onLoadObservable.addOnce((() => {
+            QY()
+          })), xY.getInternalTexture().onErrorObservable.addOnce((bY => {
             let {
-              message: Zp
-            } = gp;
-            console.error(`Preview aura ${pp}'s texture failed to load: ${Zp}`), op()
+              message: lY
+            } = bY;
+            console.error(`Preview aura ${YY}'s texture failed to load: ${lY}`), QY()
           }))
         }))
       }
-      writePose(pp) {
-        var op;
+      writePose(YY) {
+        var QY;
         if (!this.shownPet) return;
-        const gp = (0, Sp.g)(this.petName),
+        const bY = (0, LY.f)(this.petName),
           {
-            scale: Zp
+            scale: lY
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, gp);
-        const [Tp, zp, Op] = gp.followOffset, {
-          node: Dp
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, bY);
+        const [HY, vY, qY] = bY.followOffset, {
+          node: BY
         } = this.shownPet;
-        Dp.position.set(Tp * Zp, (zp + (0, Rp.l)(gp, pp) - 1) * Zp, Op * Zp), Dp.rotation.y = gp.yawOffset, Dp.Al.FQ(gp.scale * Zp), null !== (op = gp.clips) && void 0 !== op && op.fly && this.shownPet.play(gp.clips.fly, pp)
+        BY.position.set(HY * lY, (vY + (0, mY.j)(bY, YY) - 1) * lY, qY * lY), BY.rotation.y = bY.yawOffset, BY.KZ.W8(bY.scale * lY), null !== (QY = bY.clips) && void 0 !== QY && QY.fly && this.shownPet.play(bY.clips.fly, YY)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(pp, op) {
-        var gp, Zp, Tp;
+      writeIsolatedPose(YY, QY) {
+        var bY, lY, HY;
         const {
-          node: zp
-        } = pp;
-        zp.position.FQ(0), zp.rotation.y = op.yawOffset, zp.Al.FQ(1);
-        const Op = null !== (gp = null === (Zp = op.clips) || void 0 === Zp ? void 0 : Zp.perch) && void 0 !== gp ? gp : null === (Tp = op.clips) || void 0 === Tp ? void 0 : Tp.fly;
-        Op && pp.play(Op, 0);
+          node: vY
+        } = YY;
+        vY.position.W8(0), vY.rotation.y = QY.yawOffset, vY.KZ.W8(1);
+        const qY = null !== (bY = null === (lY = QY.clips) || void 0 === lY ? void 0 : lY.perch) && void 0 !== bY ? bY : null === (HY = QY.clips) || void 0 === HY ? void 0 : HY.fly;
+        qY && YY.play(qY, 0);
         const {
-          min: Dp,
-          max: ap
-        } = zp.getHierarchyBoundingVectors(!0), Bp = 2 * this.scale / (ap.y - Dp.y);
-        zp.Al.FQ(Bp), zp.position.set(-(Dp.x + ap.x) / 2 * Bp, -(Dp.y + ap.y) / 2 * Bp, -(Dp.z + ap.z) / 2 * Bp)
+          min: BY,
+          max: VY
+        } = vY.getHierarchyBoundingVectors(!0), yY = 2 * this.scale / (VY.y - BY.y);
+        vY.KZ.W8(yY), vY.position.set(-(BY.x + VY.x) / 2 * yY, -(BY.y + VY.y) / 2 * yY, -(BY.z + VY.z) / 2 * yY)
       }
-      petNode(pp) {
-        let op = this.petNodes.get(pp);
-        return op || (op = (0, rp.e)(this.ip, pp, void 0, {
+      petNode(YY) {
+        let QY = this.petNodes.get(YY);
+        return QY || (QY = (0, eY.e)(this.KB, YY, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((op => {
-          const gp = new dp.d(`pet|${pp}`, this.ip);
-          gp.dF(!1);
-          for (const pp of op.rootNodes) pp.parent = gp, (0, rp.j)(pp, !0);
-          return new Lp(gp)
-        }), (op => {
-          throw this.petNodes.delete(pp), console.error(`Failed to load preview pet ${pp}:`, op), op
-        })), this.petNodes.set(pp, op)), op
+        }).then((QY => {
+          const bY = new DY.d(`pet|${YY}`, this.KB);
+          bY.sG(!1);
+          for (const YY of QY.rootNodes) YY.parent = bY, (0, eY.j)(YY, !0);
+          return new wY(bY)
+        }), (QY => {
+          throw this.petNodes.delete(YY), console.error(`Failed to load preview pet ${YY}:`, QY), QY
+        })), this.petNodes.set(YY, QY)), QY
       }
-      particleTexture(pp) {
-        let op = this.particleTextures.get(pp);
-        return op || (op = (0, Vp.n)(this.ip, (0, yp.e)(pp)), this.particleTextures.set(pp, op)), op
+      particleTexture(YY) {
+        let QY = this.particleTextures.get(YY);
+        return QY || (QY = (0, GY.h)(this.KB, (0, jY.f)(YY)), this.particleTextures.set(YY, QY)), QY
       }
     }
-    var np = gp(42751),
-      Xp = gp(42764),
-      mp = gp(42784);
+    var zY = bY(43003),
+      iY = bY(43015),
+      uY = bY(43031);
 
-    function Wp(pp) {
-      const op = [],
-        gp = [],
-        Zp = [],
-        Tp = [],
-        zp = void 0 !== pp.width ? pp.width : void 0 !== pp.size ? pp.size : 1,
-        Op = void 0 !== pp.height ? pp.height : void 0 !== pp.size ? pp.size : 1,
-        Dp = 0 === pp.sideOrientation ? 0 : pp.sideOrientation || Xp.e.DEFAULTSIDE,
-        ap = zp / 2,
-        Bp = Op / 2;
-      gp.push(-ap, -Bp, 0), Zp.push(0, 0, -1), Tp.push(0, mp.b ? 1 : 0), gp.push(ap, -Bp, 0), Zp.push(0, 0, -1), Tp.push(1, mp.b ? 1 : 0), gp.push(ap, Bp, 0), Zp.push(0, 0, -1), Tp.push(1, mp.b ? 0 : 1), gp.push(-ap, Bp, 0), Zp.push(0, 0, -1), Tp.push(0, mp.b ? 0 : 1), op.push(0), op.push(1), op.push(2), op.push(0), op.push(2), op.push(3), Xp.e._ComputeSides(Dp, gp, op, Zp, Tp, pp.frontUVs, pp.backUVs);
-      const Ip = new Xp.e;
-      return Ip.indices = op, Ip.positions = gp, Ip.normals = Zp, Ip.uvs = Tp, Ip
+    function OY(YY) {
+      const QY = [],
+        bY = [],
+        lY = [],
+        HY = [],
+        vY = void 0 !== YY.width ? YY.width : void 0 !== YY.size ? YY.size : 1,
+        qY = void 0 !== YY.height ? YY.height : void 0 !== YY.size ? YY.size : 1,
+        BY = 0 === YY.sideOrientation ? 0 : YY.sideOrientation || iY.b.DEFAULTSIDE,
+        VY = vY / 2,
+        yY = qY / 2;
+      bY.push(-VY, -yY, 0), lY.push(0, 0, -1), HY.push(0, uY.c ? 1 : 0), bY.push(VY, -yY, 0), lY.push(0, 0, -1), HY.push(1, uY.c ? 1 : 0), bY.push(VY, yY, 0), lY.push(0, 0, -1), HY.push(1, uY.c ? 0 : 1), bY.push(-VY, yY, 0), lY.push(0, 0, -1), HY.push(0, uY.c ? 0 : 1), QY.push(0), QY.push(1), QY.push(2), QY.push(0), QY.push(2), QY.push(3), iY.b._ComputeSides(BY, bY, QY, lY, HY, YY.frontUVs, YY.backUVs);
+      const pY = new iY.b;
+      return pY.indices = QY, pY.positions = bY, pY.normals = lY, pY.uvs = HY, pY
     }
 
-    function cp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Zp = new np.c(pp, gp);
-      op.sideOrientation = np.c._GetDefaultSideOrientation(op.sideOrientation), Zp._originalBuilderSideOrientation = op.sideOrientation;
-      return Wp(op).applyToMesh(Zp, op.updatable), op.sourcePlane && (Zp.translate(op.sourcePlane.normal, -op.sourcePlane.d), Zp.setDirection(op.sourcePlane.normal.scale(-1))), Zp
+    function WY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const lY = new zY.d(YY, bY);
+      QY.sideOrientation = zY.d._GetDefaultSideOrientation(QY.sideOrientation), lY._originalBuilderSideOrientation = QY.sideOrientation;
+      return OY(QY).applyToMesh(lY, QY.updatable), QY.sourcePlane && (lY.translate(QY.sourcePlane.normal, -QY.sourcePlane.d), lY.setDirection(QY.sourcePlane.normal.scale(-1))), lY
     }
-    let Gp = !1;
-    Gp || (Gp = !0, Xp.e.CreatePlane = Wp, np.c.CreatePlane = (pp, op, gp, Zp, Tp) => cp(pp, {
-      size: op,
-      width: op,
-      height: op,
-      sideOrientation: Tp,
-      updatable: Zp
-    }, gp));
-    var wp = gp(44536),
-      Pp = gp(44525),
-      Hp = gp(40646),
-      Yp = gp(40668),
-      xp = gp(40728);
-    gp(1521), gp(1574), gp(2787), gp(1890), gp(455);
+    let tY = !1;
+    tY || (tY = !0, iY.b.CreatePlane = OY, zY.d.CreatePlane = (YY, QY, bY, lY, HY) => WY(YY, {
+      size: QY,
+      width: QY,
+      height: QY,
+      sideOrientation: HY,
+      updatable: lY
+    }, bY));
+    var EY = bY(44778),
+      UY = bY(44768),
+      NY = bY(40885),
+      IY = bY(40898),
+      sY = bY(40951);
+    bY(1517), bY(1561), bY(2696), bY(1827), bY(457);
     new WeakMap;
-    gp(44153), gp(44539);
-    gp(43675), gp(1591), gp(2616), gp(5936), gp(2573), gp(11806);
-    gp(43266);
-    gp(40660), gp(40674);
+    bY(44424), bY(44781);
+    bY(43928), bY(1574), bY(2553), bY(5805), bY(2520), bY(11978);
+    bY(43508);
+    bY(40895), bY(40901);
     Object.create(null), Object.create(null);
-    const Qp = .2 / 64;
-    class Ep {
-      constructor(pp, op) {
-        this.scale = op, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new wp.e("previewNametag", this.canvas, pp, !1, ip.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const gp = new Cp.e("previewNametag", pp);
-        gp.diffuseTexture = this.texture, gp.useAlphaFromDiffuseTexture = !0, gp.emissiveColor = qp.c.White(), gp.disableLighting = !0, this.plane = cp("previewNametag", {
+    const nY = .2 / 64;
+    class MY {
+      constructor(YY, QY) {
+        this.scale = QY, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new EY.e("previewNametag", this.canvas, YY, !1, xY.c.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const bY = new FY.c("previewNametag", YY);
+        bY.diffuseTexture = this.texture, bY.useAlphaFromDiffuseTexture = !0, bY.emissiveColor = oY.d.White(), bY.disableLighting = !0, this.plane = WY("previewNametag", {
           size: 1
-        }, pp), this.plane.material = gp, this.plane.billboardMode = Pp.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.rG = !1, this.plane.dF(!1)
+        }, YY), this.plane.material = bY, this.plane.billboardMode = UY.c.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.rT = !1, this.plane.sG(!1)
       }
-      set(pp) {
-        var op;
-        if (pp !== this.shown) {
-          if (this.shown = pp, null === (op = this.stopRedrawing) || void 0 === op || op.call(this), this.stopRedrawing = null, null === pp || void 0 === pp || !pp.name) return this.heightPx = 0, void this.plane.dF(!1);
-          xp.j.untilLoadedFor(pp.name).then((() => {
-            this.shown === pp && (this.draw(pp), this.stopRedrawing = (0, xp.h)((() => {
-              this.draw(pp)
+      set(YY) {
+        var QY;
+        if (YY !== this.shown) {
+          if (this.shown = YY, null === (QY = this.stopRedrawing) || void 0 === QY || QY.call(this), this.stopRedrawing = null, null === YY || void 0 === YY || !YY.name) return this.heightPx = 0, void this.plane.sG(!1);
+          sY.j.untilLoadedFor(YY.name).then((() => {
+            this.shown === YY && (this.draw(YY), this.stopRedrawing = (0, sY.f)((() => {
+              this.draw(YY)
             })))
           }))
         }
       }
-      update(pp, op) {
+      update(YY, QY) {
         if (0 === this.heightPx) return;
-        const gp = -this.scale,
-          Zp = 2.2 + op,
-          Tp = Zp * this.scale + gp,
-          zp = pp.position,
-          Op = Math.hypot(zp.x, zp.y - Tp, zp.z) / this.scale,
-          Dp = 2 * Op * Math.tan(pp.fov / 2) * pp.kU().getAspectRatio(pp),
-          ap = Math.min(function(pp) {
-            let op = 0;
-            return pp > 5 && (op = .12 * Math.min(pp - 5, 15), pp > 20 && (op += .01 * (pp - 20))), 1.4 + op
-          }(Op), .9 * Dp / (Qp * this.widthPx)),
-          Bp = ap * Qp * this.heightPx;
-        this.plane.position.set(0, gp + (Zp + .5 * Bp - .05) * this.scale, 0);
-        const Ip = ap * Qp * this.scale;
-        this.plane.Al.set(Ip * this.widthPx, Ip * this.heightPx, 1)
+        const bY = -this.scale,
+          lY = 2.2 + QY,
+          HY = lY * this.scale + bY,
+          vY = YY.position,
+          qY = Math.hypot(vY.x, vY.y - HY, vY.z) / this.scale,
+          BY = 2 * qY * Math.tan(YY.fov / 2) * YY.GK().getAspectRatio(YY),
+          VY = Math.min(function(YY) {
+            let QY = 0;
+            return YY > 5 && (QY = .12 * Math.min(YY - 5, 15), YY > 20 && (QY += .01 * (YY - 20))), 1.4 + QY
+          }(qY), .9 * BY / (nY * this.widthPx)),
+          yY = VY * nY * this.heightPx;
+        this.plane.position.set(0, bY + (lY + .5 * yY - .05) * this.scale, 0);
+        const pY = VY * nY * this.scale;
+        this.plane.KZ.set(pY * this.widthPx, pY * this.heightPx, 1)
       }
-      draw(pp) {
-        const op = (0, Hp.b)(this.canvas),
-          gp = (0, Yp.c)({
-            name: pp.name,
-            ranks: pp.ranks,
-            colour: pp.nameColour,
+      draw(YY) {
+        const QY = (0, NY.b)(this.canvas),
+          bY = (0, IY.d)({
+            name: YY.name,
+            ranks: YY.ranks,
+            colour: YY.nameColour,
             mesh: !0
-          }, op, xp.o);
-        if (null === gp) return this.heightPx = 0, void this.plane.dF(!1);
-        this.texture.scaleTo(Math.ceil(2 * gp.width), Math.ceil(2 * gp.height)), op.scale(2, 2), gp.draw(op), this.texture.update(), this.widthPx = gp.width, this.heightPx = gp.height, this.plane.dF(!0)
+          }, QY, sY.o);
+        if (null === bY) return this.heightPx = 0, void this.plane.sG(!1);
+        this.texture.scaleTo(Math.ceil(2 * bY.width), Math.ceil(2 * bY.height)), QY.scale(2, 2), bY.draw(QY), this.texture.update(), this.widthPx = bY.width, this.heightPx = bY.height, this.plane.sG(!0)
       }
     }
-    var hp = gp(133),
-      tp = gp(44558);
-    const ep = 2.2 - .05;
-    class fp {
-      constructor(pp, op, gp) {
-        this.camera = pp, this.scale = op, this.pitch = gp, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
+    var aY = bY(139),
+      XY = bY(44797);
+    const TY = 2.2 - .05;
+    class RY {
+      constructor(YY, QY, bY) {
+        this.camera = YY, this.scale = QY, this.pitch = bY, this.worn = new Map, this.fits = !1, this.nametagRise = 0, this.applied = 0
       }
       get rise() {
         return this.nametagRise
       }
-      wear(pp, op) {
-        this.worn.set(pp, op), this.raise()
+      wear(YY, QY) {
+        this.worn.set(YY, QY), this.raise()
       }
-      setFits(pp) {
-        this.fits = pp, this.raise()
+      setFits(YY) {
+        this.fits = YY, this.raise()
       }
-      orbit(pp) {
-        this.raiseTo(0), pp(), this.raise()
+      orbit(YY) {
+        this.raiseTo(0), YY(), this.raise()
       }
       raise() {
-        let pp = 0;
-        for (const [gp, Zp] of this.worn) {
-          var op;
-          pp = Math.max(pp, null !== (op = (0, hp.b)(tp.c[gp], Zp)) && void 0 !== op ? op : 0)
+        let YY = 0;
+        for (const [bY, lY] of this.worn) {
+          var QY;
+          YY = Math.max(YY, null !== (QY = (0, aY.e)(XY.d[bY], lY)) && void 0 !== QY ? QY : 0)
         }
-        this.nametagRise = this.fits ? Math.max(0, pp / 64 + .1 - ep) : 0, this.raiseTo(this.nametagRise * this.scale)
+        this.nametagRise = this.fits ? Math.max(0, YY / 64 + .1 - TY) : 0, this.raiseTo(this.nametagRise * this.scale)
       }
-      raiseTo(pp) {
+      raiseTo(YY) {
         const {
-          fov: op
-        } = this.camera, gp = this.pitch, Zp = pp => Math.cos(gp) + Math.sin(gp) * Math.tan(gp - Math.PI / 2 + pp), Tp = (pp - this.applied) / (Zp(op / 2) - Zp(-op / 2));
-        this.camera.radius += Tp, this.camera.target.y -= Tp * Zp(-op / 2), this.applied = pp
+          fov: QY
+        } = this.camera, bY = this.pitch, lY = YY => Math.cos(bY) + Math.sin(bY) * Math.tan(bY - Math.PI / 2 + YY), HY = (YY - this.applied) / (lY(QY / 2) - lY(-QY / 2));
+        this.camera.radius += HY, this.camera.target.y -= HY * lY(-QY / 2), this.applied = YY
       }
     }
-    var Kp = gp(44451);
-    const Np = (po = 4, oo = Kp.q, po / (8 * oo));
-    var po, oo;
-    class go {
-      constructor(pp, op) {
-        this.animator = pp, this.attachments = op, this.walk = null, this.cycle = 0, this.shown = !1
+    var SY = bY(44702);
+    const JY = (kY = 4, YQ = SY.l, kY / (8 * YQ));
+    var kY, YQ;
+    class QQ {
+      constructor(YY, QY) {
+        this.animator = YY, this.attachments = QY, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(pp) {
-        pp !== this.walk && (this.release(), this.walk = pp, this.cycle = 0)
+      set(YY) {
+        YY !== this.walk && (this.release(), this.walk = YY, this.cycle = 0)
       }
-      write(pp) {
+      write(YY) {
         const {
-          walk: op,
-          animator: gp
+          walk: QY,
+          animator: bY
         } = this;
-        null !== op && (gp.isAnimationPlaying(ap.d.Emote) ? this.release() : (this.cycle = (this.cycle + pp * Np) % 1, op.bodyPose(gp).apply(gp, op.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(op, this.cycle, 1), this.shown = !0))
+        null !== QY && (bY.isAnimationPlaying(VY.g.Emote) ? this.release() : (this.cycle = (this.cycle + YY * JY) % 1, QY.bodyPose(bY).apply(bY, QY.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(QY, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var Zo = gp(44037),
-      To = gp(44464),
-      zo = (gp(44471), gp(42812), gp(44475), gp(38399)),
-      Oo = gp(40606),
-      Do = gp(44569);
-    let ao, Bo, Io, bo, jo, qo, Co, io, Uo, ro, Vo, vo, So, Ro;
-    const Fo = 8.33,
-      Ao = document.createElement("canvas");
-    async function yo() {
-      await new Promise((pp => {
+    var bQ = bY(44294),
+      lQ = bY(44712),
+      HQ = (bY(44719), bY(43059), bY(44726), bY(38525)),
+      vQ = bY(40844),
+      qQ = bY(44807);
+    let BQ, VQ, yQ, pQ, ZQ, fQ, CQ, oQ, FQ, xQ, KQ, eQ, DQ, GQ;
+    const AQ = 8.33,
+      LQ = document.createElement("canvas");
+    async function mQ() {
+      await new Promise((YY => {
         setTimeout((() => {
-          pp()
+          YY()
         }), 100)
       }))
     }
-    Ao.classList.add("CharCustomisationPreviewCanvas");
-    const so = {};
+    LQ.classList.add("CharCustomisationPreviewCanvas");
+    const PQ = {};
 
-    function Jo(pp, op) {
-      if (!bo) return;
-      const Op = (0, Tp.g)();
-      if (Op.fn(!1), Zp.c.Player.meshApi.updatePlayerCosmetic(Op.dW, Co, pp, op, !0), vo.wear(pp, op), "cape" === pp)
-        if (op === zp.f) jo.dF(!1);
+    function rQ(YY, QY) {
+      if (!pQ) return;
+      const qY = (0, HY.d)();
+      if (qY.pN(!1), lY.d.Player.meshApi.updatePlayerCosmetic(qY.pM, CQ, YY, QY, !0), eQ.wear(YY, QY), "cape" === YY)
+        if (QY === vY.i) ZQ.sG(!1);
         else {
-          jo.dF(!0);
-          jo.material.diffuseTexture = new ip.d(gp(44578)(`./cape_${op}.png`), jo.rK(), {
+          ZQ.sG(!0);
+          ZQ.material.diffuseTexture = new xY.c(bY(44813)(`./cape_${QY}.png`), ZQ.F_(), {
             invertY: !1,
-            samplingMode: ip.d.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: xY.c.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== pp ? "pet" === pp ? so.pet = ro.setPet(op) : "aura" === pp ? so.aura = ro.setAura(op) : so[pp] = Uo.update(pp, op) : Ro.set((0, Zo.e)(op))
+      "walk" !== YY ? "pet" === YY ? PQ.pet = xQ.setPet(QY) : "aura" === YY ? PQ.aura = xQ.setAura(QY) : PQ[YY] = FQ.update(YY, QY) : GQ.set((0, bQ.b)(QY))
     }
 
-    function Lo(pp, op) {
-      const [gp, Zp] = (0, Oo.g)(pp, op, window.devicePixelRatio);
-      ao.setSize(Math.max(gp, Math.floor(pp)), Math.max(Zp, Math.floor(op)))
+    function jQ(YY, QY) {
+      const [bY, lY] = (0, vQ.f)(YY, QY, window.devicePixelRatio);
+      BQ.setSize(Math.max(bY, Math.floor(YY)), Math.max(lY, Math.floor(QY)))
     }
-    let ko = 0;
-    class Mo {
-      constructor(pp, op) {
-        var gp;
-        this.framing = op, this.ready = So, this.dev = {
-          canvas: () => Ao,
-          captureFrame: pp => (0, Do.e)((() => this.closed ? null : Ao), (pp => {
-            const op = Io.onAfterRenderObservable.addOnce(pp);
+    let cQ = 0;
+    class hQ {
+      constructor(YY, QY) {
+        var bY;
+        this.framing = QY, this.ready = DQ, this.dev = {
+          canvas: () => LQ,
+          captureFrame: YY => (0, qQ.d)((() => this.closed ? null : LQ), (YY => {
+            const QY = yQ.onAfterRenderObservable.addOnce(YY);
             return () => {
-              Io.onAfterRenderObservable.remove(op)
+              yQ.onAfterRenderObservable.remove(QY)
             }
-          }), pp),
-          isolateHead(pp) {
-            const op = qo.getNodeNames(Co);
-            for (let gp = 0; gp < op.length; gp++) "HeadMesh" !== op[gp] && "__root__" !== op[gp] && "TorsoNode" !== op[gp] && qo.setNodeEnabled(Co, gp, !1);
-            if (pp) {
-              const pp = qo.getNamedNode(Co, "HeadMesh");
-              qo.setNodeDisableColorWrite(Co, pp, !0, (pp => {
-                const op = new Cp.e(`${pp.name}_depthOnly`, pp.rK());
-                return op.disableColorWrite = !0, op
+          }), YY),
+          isolateHead(YY) {
+            const QY = fQ.getNodeNames(CQ);
+            for (let bY = 0; bY < QY.length; bY++) "HeadMesh" !== QY[bY] && "__root__" !== QY[bY] && "TorsoNode" !== QY[bY] && fQ.setNodeEnabled(CQ, bY, !1);
+            if (YY) {
+              const YY = fQ.getNamedNode(CQ, "HeadMesh");
+              fQ.setNodeDisableColorWrite(CQ, YY, !0, (YY => {
+                const QY = new FY.c(`${YY.name}_depthOnly`, YY.F_());
+                return QY.disableColorWrite = !0, QY
               }))
             }
-            qo.setPosition(Co, 0, -12, 0), Vo.set(null), Jo("pet", "pet_none"), Jo("aura", "aura_none"), Jo("walk", "walk_none")
+            fQ.setPosition(CQ, 0, -12, 0), KQ.set(null), rQ("pet", "pet_none"), rQ("aura", "aura_none"), rQ("walk", "walk_none")
           },
-          fitOutfit: pp => {
-            vo.setFits(pp && "player" === this.framing)
+          fitOutfit: YY => {
+            eQ.setFits(YY && "player" === this.framing)
           },
           drawAt() {
             console.warn("drawAt: the wasm client's character preview only")
           },
           isolatePet() {
-            const pp = qo.getNodeNames(Co).length;
-            for (let op = 0; op < pp; op++) qo.setNodeEnabled(Co, op, !1);
-            jo.dF(!1), Jo("aura", "aura_none"), Vo.set(null), ro.isolatePet()
+            const YY = fQ.getNodeNames(CQ).length;
+            for (let QY = 0; QY < YY; QY++) fQ.setNodeEnabled(CQ, QY, !1);
+            ZQ.sG(!1), rQ("aura", "aura_none"), KQ.set(null), xQ.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (gp = Vo) || void 0 === gp || gp.set(null);
-        const Zp = pp.getBoundingClientRect();
-        Lo(Zp.width, Zp.height), ko++, ao.stopRenderLoop(), ao.runRenderLoop((() => {
-          var pp, op, gp, Zp, Tp;
-          const zp = ao.getDeltaTime();
-          null === (pp = Ro) || void 0 === pp || pp.write(zp), null === (op = io) || void 0 === op || op.render(zp);
-          const Op = performance.now() / 1e3;
-          null === (gp = Uo) || void 0 === gp || gp.writePoses(Op), null === (Zp = ro) || void 0 === Zp || Zp.writePose(Op), null === (Tp = Vo) || void 0 === Tp || Tp.update(Bo, vo.rise), Io.render()
+        }, this.closed = !1, this.resetCamera(), null === (bY = KQ) || void 0 === bY || bY.set(null);
+        const lY = YY.getBoundingClientRect();
+        jQ(lY.width, lY.height), cQ++, BQ.stopRenderLoop(), BQ.runRenderLoop((() => {
+          var YY, QY, bY, lY, HY;
+          const vY = BQ.getDeltaTime();
+          null === (YY = GQ) || void 0 === YY || YY.write(vY), null === (QY = oQ) || void 0 === QY || QY.render(vY);
+          const qY = performance.now() / 1e3;
+          null === (bY = FQ) || void 0 === bY || bY.writePoses(qY), null === (lY = xQ) || void 0 === lY || lY.writePose(qY), null === (HY = KQ) || void 0 === HY || HY.update(VQ, eQ.rise), yQ.render()
         }))
       }
       isReady() {
-        return !!bo
+        return !!pQ
       }
-      setCosmetic(pp, op) {
-        Jo(pp, op)
+      setCosmetic(YY, QY) {
+        rQ(YY, QY)
       }
-      setArmour(pp) {}
-      setParked(pp) {}
-      setStill(pp) {}
-      setNametag(pp) {
-        var op;
-        null === (op = Vo) || void 0 === op || op.set(pp)
+      setArmour(YY) {}
+      setParked(YY) {}
+      setStill(YY) {}
+      setNametag(YY) {
+        var QY;
+        null === (QY = KQ) || void 0 === QY || QY.set(YY)
       }
-      playEmote(pp) {
-        if (!io) return;
-        if (!pp) return void io.stopAnimation(ap.d.Emote);
-        const op = (0, Op.h)((0, Dp.l)(pp).animation);
-        io.startAnimation(op, ap.d.Emote, 0, Dp.e)
+      playEmote(YY) {
+        if (!oQ) return;
+        if (!YY) return void oQ.stopAnimation(VY.g.Emote);
+        const QY = (0, qY.h)((0, BY.g)(YY).animation);
+        oQ.startAnimation(QY, VY.g.Emote, 0, BY.b)
       }
-      async untilDrawn(pp) {
-        if (await yo(), "cape" === pp && jo) {
-          const pp = jo.material,
-            op = null === pp || void 0 === pp ? void 0 : pp.diffuseTexture;
-          op && !op.isReady() && (await new Promise((pp => {
-            op.onLoadObservable.addOnce((() => {
-              pp()
+      async untilDrawn(YY) {
+        if (await mQ(), "cape" === YY && ZQ) {
+          const YY = ZQ.material,
+            QY = null === YY || void 0 === YY ? void 0 : YY.diffuseTexture;
+          QY && !QY.isReady() && (await new Promise((YY => {
+            QY.onLoadObservable.addOnce((() => {
+              YY()
             }))
-          })), await yo())
+          })), await mQ())
         }
-        so[pp] && (await so[pp], await yo()), await Io.whenReadyAsync(), await new Promise((pp => {
-          Io.onAfterRenderObservable.addOnce((() => {
-            pp()
+        PQ[YY] && (await PQ[YY], await mQ()), await yQ.whenReadyAsync(), await new Promise((YY => {
+          yQ.onAfterRenderObservable.addOnce((() => {
+            YY()
           }))
         }))
       }
-      setOrbit(pp) {
-        no(pp)
+      setOrbit(YY) {
+        wQ(YY)
       }
       resetCamera() {
-        Bo.inertialAlphaOffset = 0, Bo.inertialBetaOffset = 0, Bo.inertialRadiusOffset = 0, this.setZoom(null), vo.setFits("player" === this.framing), no(zo.c[this.framing])
+        VQ.inertialAlphaOffset = 0, VQ.inertialBetaOffset = 0, VQ.inertialRadiusOffset = 0, this.setZoom(null), eQ.setFits("player" === this.framing), wQ(HQ.b[this.framing])
       }
-      setZoom(pp) {
-        var op, gp;
-        Bo.lowerRadiusLimit = null !== (op = null === pp || void 0 === pp ? void 0 : pp.min) && void 0 !== op ? op : null, Bo.upperRadiusLimit = null !== (gp = null === pp || void 0 === pp ? void 0 : pp.max) && void 0 !== gp ? gp : null, null !== pp && no({
-          yaw: Bo.alpha,
-          pitch: Bo.beta,
-          radius: pp.radius
+      setZoom(YY) {
+        var QY, bY;
+        VQ.lowerRadiusLimit = null !== (QY = null === YY || void 0 === YY ? void 0 : YY.min) && void 0 !== QY ? QY : null, VQ.upperRadiusLimit = null !== (bY = null === YY || void 0 === YY ? void 0 : YY.max) && void 0 !== bY ? bY : null, null !== YY && wQ({
+          yaw: VQ.alpha,
+          pitch: VQ.beta,
+          radius: YY.radius
         })
       }
-      resize(pp, op) {
-        Lo(pp, op)
+      resize(YY, QY) {
+        jQ(YY, QY)
       }
       close() {
-        var pp;
-        this.closed || (this.closed = !0, ko--, 0 === ko && (ao.stopRenderLoop(), null === (pp = Vo) || void 0 === pp || pp.set(null)))
+        var YY;
+        this.closed || (this.closed = !0, cQ--, 0 === cQ && (BQ.stopRenderLoop(), null === (YY = KQ) || void 0 === YY || YY.set(null)))
       }
     }
 
-    function no(pp) {
+    function wQ(YY) {
       let {
-        yaw: op,
-        pitch: gp,
-        radius: Zp,
-        target: Tp
-      } = pp;
-      vo.orbit((() => {
-        Bo.alpha = op, Bo.beta = gp, Zp && (Bo.radius = Zp), Tp && Bo.target.set(Tp[0], Tp[1], Tp[2])
+        yaw: QY,
+        pitch: bY,
+        radius: lY,
+        target: HY
+      } = YY;
+      eQ.orbit((() => {
+        VQ.alpha = QY, VQ.beta = bY, lY && (VQ.radius = lY), HY && VQ.target.set(HY[0], HY[1], HY[2])
       }))
     }
 
-    function Xo(pp, op) {
-      return pp.appendChild(Ao), ao || function() {
-        ao = new Bp.c(Ao, !0, {
+    function dQ(YY, QY) {
+      return YY.appendChild(LQ), BQ || function() {
+        BQ = new yY.c(LQ, !0, {
           preserveDrawingBuffer: !0
         });
-        const pp = (0, Tp.g)();
-        ao.Bx = pp.sl.engine.Bx, Io = new Ip.e(ao), Io.clearColor = new qp.e(0, 0, 0, 0), Io.ambientColor = new qp.c(1, 1, 1), Bo = new lp.b("Xb", 0, 0, 1, bp.j.Zero(), Io), Bo.attachControl(Ao, !0), Bo.panningSensibility = 0, vo = new fp(Bo, Fo, zo.c.player.pitch), So = (0, Zp.o)("Player", Io, !0).then((op => {
-          bo = op.meshApi, jo = op.capeMesh, qo = pp.sl.fY, Co = (0, Zp.g)("Player", Fo, !0, !0), qo.setPosition(Co, 0, -Fo, 0);
-          const gp = qo.getNamedNode(Co, "BodyMesh");
-          qo.attachTransformNode(jo, Co, gp), qo.set(Co, "aOpacity", 1), qo.pN(Co, "aOpacity", 1), Uo = new rp.b(Io, qo, Co), ro = new Mp(Io, Fo), Vo = new Ep(Io, Fo), io = new Up.d, io.sb = pp, io.thinInstMgr = qo, io.EY = Co, io.Cx = qo.iG(Co, 0), io.modelLifeformType = "Player", io.nodeNameAliases = (0, To.d)("Player").nodeNameAliases, Ro = new go(io, Uo);
-          const Tp = jo.sK().boundingBox;
-          jo.position.y = ((24 - Tp.maximum.y + Tp.minimum.y) / 2 - 1 / 32) / Fo, jo.position.z = -1 / Fo, jo.rotationQuaternion = null;
-          const zp = Math.PI / 18,
-            Op = Tp.maximum.y / Fo;
-          jo.rotation.x = zp;
-          const Dp = Math.cos(zp),
-            ap = Math.sin(zp);
-          jo.position.y += Op * (1 - Dp) + 0 * ap, jo.position.z -= Op * ap + 0 * (1 - Dp);
-          const Bp = new Cp.e("capeMaterial", jo.rK());
-          jo.material = Bp;
-          const Ip = new qp.c(1, 1, 1);
-          Bp.diffuseColor = new qp.c, Bp.specularColor = new qp.c, Bp.emissiveColor = new qp.c, Bp.ambientColor = new qp.c, Ip.scaleToRef(.43, Bp.diffuseColor), Ip.scaleToRef(1.75, Bp.ambientColor), Bp.freeze();
-          const lp = new jp.c("light", new bp.j(-.1, 1, -.3), Io);
-          lp.diffuse = new qp.c(1, 1, 1), lp.specular = new qp.c(1, 1, 1), lp.groundColor = new qp.c(.5, .5, .5)
+        const YY = (0, HY.d)();
+        BQ.B3 = YY.DZ.engine.B3, yQ = new pY.e(BQ), yQ.clearColor = new oY.g(0, 0, 0, 0), yQ.ambientColor = new oY.d(1, 1, 1), VQ = new ZY.d("Wf", 0, 0, 1, fY.l.Zero(), yQ), VQ.attachControl(LQ, !0), VQ.panningSensibility = 0, eQ = new RY(VQ, AQ, HQ.b.player.pitch), DQ = (0, lY.q)("Player", yQ, !0).then((QY => {
+          pQ = QY.meshApi, ZQ = QY.capeMesh, fQ = YY.DZ.O4, CQ = (0, lY.g)("Player", AQ, !0, !0), fQ.setPosition(CQ, 0, -AQ, 0);
+          const bY = fQ.getNamedNode(CQ, "BodyMesh");
+          fQ.attachTransformNode(ZQ, CQ, bY), fQ.set(CQ, "aOpacity", 1), fQ.i_(CQ, "aOpacity", 1), FQ = new eY.d(yQ, fQ, CQ), xQ = new gY(yQ, AQ), KQ = new MY(yQ, AQ), oQ = new KY.e, oQ.hf = YY, oQ.thinInstMgr = fQ, oQ.K4 = CQ, oQ.J3 = fQ.eT(CQ, 0), oQ.modelLifeformType = "Player", oQ.nodeNameAliases = (0, lQ.d)("Player").nodeNameAliases, GQ = new QQ(oQ, FQ);
+          const HY = ZQ.x_().boundingBox;
+          ZQ.position.y = ((24 - HY.maximum.y + HY.minimum.y) / 2 - 1 / 32) / AQ, ZQ.position.z = -1 / AQ, ZQ.rotationQuaternion = null;
+          const vY = Math.PI / 18,
+            qY = HY.maximum.y / AQ;
+          ZQ.rotation.x = vY;
+          const BY = Math.cos(vY),
+            VY = Math.sin(vY);
+          ZQ.position.y += qY * (1 - BY) + 0 * VY, ZQ.position.z -= qY * VY + 0 * (1 - BY);
+          const yY = new FY.c("capeMaterial", ZQ.F_());
+          ZQ.material = yY;
+          const pY = new oY.d(1, 1, 1);
+          yY.diffuseColor = new oY.d, yY.specularColor = new oY.d, yY.emissiveColor = new oY.d, yY.ambientColor = new oY.d, pY.scaleToRef(.43, yY.diffuseColor), pY.scaleToRef(1.75, yY.ambientColor), yY.freeze();
+          const ZY = new CY.c("light", new fY.l(-.1, 1, -.3), yQ);
+          ZY.diffuse = new oY.d(1, 1, 1), ZY.specular = new oY.d(1, 1, 1), ZY.groundColor = new oY.d(.5, .5, .5)
         }))
-      }(), new Mo(pp, op)
+      }(), new hQ(YY, QY)
     }
   },
-  40646: (pp, op, gp) => {
-    function Zp(pp, op, gp) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(pp, op).getContext("2d", gp);
-      const Zp = document.createElement("canvas");
-      return Zp.width = pp, Zp.height = op, Zp.getContext("2d", gp)
+  40885: (YY, QY, bY) => {
+    function lY(YY, QY, bY) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(YY, QY).getContext("2d", bY);
+      const lY = document.createElement("canvas");
+      return lY.width = YY, lY.height = QY, lY.getContext("2d", bY)
     }
 
-    function Tp(pp, op) {
-      return pp.getContext("2d", op)
+    function HY(YY, QY) {
+      return YY.getContext("2d", QY)
     }
-    gp.d(op, {
-      b: () => Tp,
-      d: () => Zp
+    bY.d(QY, {
+      b: () => HY,
+      e: () => lY
     })
   },
-  44569: (pp, op, gp) => {
-    function Zp(pp, op, gp) {
-      return new Promise((Zp => {
-        const Tp = setTimeout((() => {
-            zp(), Zp(null)
-          }), gp),
-          zp = op((() => {
-            clearTimeout(Tp);
-            const op = pp();
-            Zp(null === op ? null : function(pp) {
-              if (0 === pp.width || 0 === pp.height) return null;
-              const op = document.createElement("canvas");
-              op.width = pp.width, op.height = pp.height;
-              const gp = op.getContext("2d");
-              return gp ? (gp.drawImage(pp, 0, 0), op) : null
-            }(op))
+  44807: (YY, QY, bY) => {
+    function lY(YY, QY, bY) {
+      return new Promise((lY => {
+        const HY = setTimeout((() => {
+            vY(), lY(null)
+          }), bY),
+          vY = QY((() => {
+            clearTimeout(HY);
+            const QY = YY();
+            lY(null === QY ? null : function(YY) {
+              if (0 === YY.width || 0 === YY.height) return null;
+              const QY = document.createElement("canvas");
+              QY.width = YY.width, QY.height = YY.height;
+              const bY = QY.getContext("2d");
+              return bY ? (bY.drawImage(YY, 0, 0), QY) : null
+            }(QY))
           }))
       }))
     }
-    gp.d(op, {
-      e: () => Zp
+    bY.d(QY, {
+      d: () => lY
     })
   },
-  40606: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      g: () => zp
+  40844: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY,
+      f: () => vY
     });
-    const Zp = 4e5,
-      Tp = 2;
+    const lY = 4e5,
+      HY = 2;
 
-    function zp(pp, op, gp) {
-      let [zp, Op] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [pp, op], Dp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Zp, ap = Math.min(Number.isFinite(gp) && gp > 0 ? gp : 1, Tp);
-      const Bp = Math.max(0, zp, pp) * Math.max(0, Op, op) * ap * ap;
-      return Bp > Dp && (ap *= Math.sqrt(Dp / Bp)), [Math.max(1, Math.floor(Math.max(0, pp) * ap)), Math.max(1, Math.floor(Math.max(0, op) * ap))]
+    function vY(YY, QY, bY) {
+      let [vY, qY] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [YY, QY], BY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lY, VY = Math.min(Number.isFinite(bY) && bY > 0 ? bY : 1, HY);
+      const yY = Math.max(0, vY, YY) * Math.max(0, qY, QY) * VY * VY;
+      return yY > BY && (VY *= Math.sqrt(BY / yY)), [Math.max(1, Math.floor(Math.max(0, YY) * VY)), Math.max(1, Math.floor(Math.max(0, QY) * VY))]
     }
+  },
+  44813: (YY, QY, bY) => {
+    var lY = {
+      "./cape_cow_cream.png": 31146,
+      "./cape_cow_normal.png": 31154,
+      "./cape_creator_level1.png": 31160,
+      "./cape_creator_level2.png": 31162,
+      "./cape_creator_level3.png": 31164,
+      "./cape_gift.png": 31172,
+      "./cape_none.png": 31177,
+      "./cape_pig.png": 31184,
+      "./cape_sheep.png": 31190,
+      "./cape_super.png": 31195,
+      "./cape_super_inverted.png": 31204,
+      "./cape_youtuber.png": 31208
+    };
+
+    function HY(YY) {
+      var QY = vY(YY);
+      return bY(QY)
+    }
+
+    function vY(YY) {
+      if (!bY.o(lY, YY)) {
+        var QY = new Error("Cannot find module '" + YY + "'");
+        throw QY.code = "MODULE_NOT_FOUND", QY
+      }
+      return lY[YY]
+    }
+    HY.keys = function() {
+      return Object.keys(lY)
+    }, HY.resolve = vY, YY.exports = HY, HY.id = 44813
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

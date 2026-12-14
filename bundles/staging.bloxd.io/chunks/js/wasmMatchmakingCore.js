@@ -1,46 +1,46 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  41246: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      f: () => Op,
-      h: () => ap,
-      k: () => Bp
+  41461: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY,
+      g: () => qY,
+      i: () => VY,
+      m: () => yY
     });
-    let Zp = 0;
-    const Tp = new Set;
+    let lY = 0;
+    const HY = new Set;
 
-    function zp() {
-      for (const pp of [...Tp]) pp()
+    function vY() {
+      for (const YY of [...HY]) YY()
     }
 
-    function Op(pp) {
-      let op = !0;
-      Zp++, 1 === Zp && zp();
-      const gp = () => {
-        op && (op = !1, null === pp || void 0 === pp || pp.removeEventListener("abort", gp), Zp--, 0 === Zp && zp())
+    function qY(YY) {
+      let QY = !0;
+      lY++, 1 === lY && vY();
+      const bY = () => {
+        QY && (QY = !1, null === YY || void 0 === YY || YY.removeEventListener("abort", bY), lY--, 0 === lY && vY())
       };
-      return null !== pp && void 0 !== pp && pp.aborted ? gp() : null === pp || void 0 === pp || pp.addEventListener("abort", gp, {
+      return null !== YY && void 0 !== YY && YY.aborted ? bY() : null === YY || void 0 === YY || YY.addEventListener("abort", bY, {
         once: !0
-      }), gp
+      }), bY
     }
 
-    function Dp(pp, op) {
-      const gp = Op(op);
-      return pp.then(gp, gp), pp
+    function BY(YY, QY) {
+      const bY = qY(QY);
+      return YY.then(bY, bY), YY
     }
 
-    function ap() {
-      return Zp > 0
+    function VY() {
+      return lY > 0
     }
 
-    function Bp(pp) {
-      return Tp.add(pp), () => {
-        Tp.delete(pp)
+    function yY(YY) {
+      return HY.add(YY), () => {
+        HY.delete(YY)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

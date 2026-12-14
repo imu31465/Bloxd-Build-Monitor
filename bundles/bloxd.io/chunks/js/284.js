@@ -1,74 +1,74 @@
 export const id = 284;
 export const ids = [284];
 export const modules = {
-  54565: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      CharacterCustomisationUI: () => vo
+  54746: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      CharacterCustomisationUI: () => eQ
     });
-    var Zp = gp(64),
-      Tp = gp(3970),
-      zp = gp(6247),
-      Op = gp(6223),
-      Dp = gp(1437),
-      ap = gp(1446),
-      Bp = gp(1396),
-      Ip = gp.n(Bp),
-      lp = gp(812),
-      bp = gp(756),
-      jp = gp(738),
-      qp = gp(432),
-      Cp = gp(1521),
-      ip = gp(3257),
-      Up = gp(2073),
-      rp = gp(4494),
-      dp = gp(6860),
-      Vp = gp(4825),
-      vp = gp(2670),
-      Sp = gp(1954),
-      Rp = gp(4149),
-      Fp = gp(18),
-      Ap = gp(54572),
-      yp = gp(2067),
-      sp = gp(3254),
-      Jp = gp(4777),
-      Lp = gp(3176),
-      kp = gp(1875);
-    gp(38399), gp(38382), gp(4830);
+    var lY = bY(64),
+      HY = bY(3865),
+      vY = bY(6157),
+      qY = bY(6129),
+      BY = bY(1440),
+      VY = bY(1447),
+      yY = bY(1391),
+      pY = bY.n(yY),
+      ZY = bY(769),
+      fY = bY(717),
+      CY = bY(700),
+      oY = bY(438),
+      FY = bY(1517),
+      xY = bY(3148),
+      KY = bY(2004),
+      eY = bY(4447),
+      DY = bY(6898),
+      GY = bY(4779),
+      AY = bY(2596),
+      LY = bY(1900),
+      mY = bY(4079),
+      PY = bY(16),
+      rY = bY(54748),
+      jY = bY(2001),
+      cY = bY(3140),
+      hY = bY(4729),
+      wY = bY(3067),
+      dY = bY(1813);
+    bY(38525), bY(38514), bY(4781);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    gp(5052);
-    var Mp = gp(2707),
-      np = gp(4866),
-      Xp = gp(4191),
-      mp = gp(4547),
-      Wp = gp(2011),
-      cp = gp(2167);
-    class Gp {
+    bY(4974);
+    var gY = bY(2623),
+      zY = bY(4807),
+      iY = bY(4110),
+      uY = bY(4497),
+      OY = bY(1956),
+      WY = bY(2116);
+    class tY {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(pp) {
-        null !== pp && pp !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = pp)
+      moveTo(YY) {
+        null !== YY && YY !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = YY)
       }
-      isFor(pp) {
-        return null === this.accountId || this.accountId === pp
+      isFor(YY) {
+        return null === this.accountId || this.accountId === YY
       }
-      overlay(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return pp.map(((pp, gp) => {
-          var Zp, Tp;
-          return null !== (Zp = null !== (Tp = this.slots.get(gp)) && void 0 !== Tp ? Tp : op.get(gp)) && void 0 !== Zp ? Zp : pp
+      overlay(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return YY.map(((YY, bY) => {
+          var lY, HY;
+          return null !== (lY = null !== (HY = this.slots.get(bY)) && void 0 !== HY ? HY : QY.get(bY)) && void 0 !== lY ? lY : YY
         }))
       }
     }
-    class wp extends mp.e {
+    class EY extends uY.e {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Gp;
-        super("saved outfits", (async op => {
-          const gp = pp.isFor(op.whamm),
-            Zp = new Map(pp.slots),
-            Tp = await Wp.d.getSavedOutfits(op);
-          return gp ? pp.overlay(Tp, Zp) : Tp
-        })), this.unsaved = pp, this.started = !1, this.sending = !1
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new tY;
+        super("saved outfits", (async QY => {
+          const bY = YY.isFor(QY.whamm),
+            lY = new Map(YY.slots),
+            HY = await OY.c.getSavedOutfits(QY);
+          return bY ? YY.overlay(HY, lY) : HY
+        })), this.unsaved = YY, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -76,523 +76,523 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(pp, op) {
-        var gp, Zp;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(pp)) || this.unsaved.before.set(pp, null !== (gp = null === (Zp = this.getState().data) || void 0 === Zp ? void 0 : Zp[pp]) && void 0 !== gp ? gp : {});
-        this.unsaved.slots.set(pp, op), this.update((gp => gp.map(((gp, Zp) => Zp === pp ? op : gp)))), this.sending || this.sendUnsaved()
+      save(YY, QY) {
+        var bY, lY;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(YY)) || this.unsaved.before.set(YY, null !== (bY = null === (lY = this.getState().data) || void 0 === lY ? void 0 : lY[YY]) && void 0 !== bY ? bY : {});
+        this.unsaved.slots.set(YY, QY), this.update((bY => bY.map(((bY, lY) => lY === YY ? QY : bY)))), this.sending || this.sendUnsaved()
       }
-      clear(pp) {
-        this.save(pp, {})
+      clear(YY) {
+        this.save(YY, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let pp = !1;
+        let YY = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const gp = new Map(this.unsaved.slots);
-          let Zp = this.getState().accountId;
+          const bY = new Map(this.unsaved.slots);
+          let lY = this.getState().accountId;
           try {
-            const pp = await ap.userContextManager.getCurrentUserContext();
-            if (Zp = pp.whamm, this.unsaved.moveTo(pp.whamm), 0 === this.unsaved.slots.size) {
+            const YY = await VY.userContextManager.getCurrentUserContext();
+            if (lY = YY.whamm, this.unsaved.moveTo(YY.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: op,
-              data: Tp
+              accountId: QY,
+              data: HY
             } = this.getState();
-            let zp = Tp;
-            op === pp.whamm && null !== zp || (zp = this.unsaved.overlay(await Wp.d.getSavedOutfits(pp)), this.refresh()), await Wp.d.setSavedOutfits(pp, zp), this.unsaved.isFor(pp.whamm) && zp.forEach(((pp, op) => {
-              const Zp = this.unsaved.slots.get(op);
-              void 0 === Zp || Zp === gp.get(op) ? this.unsaved.before.delete(op) : this.unsaved.before.set(op, pp)
+            let vY = HY;
+            QY === YY.whamm && null !== vY || (vY = this.unsaved.overlay(await OY.c.getSavedOutfits(YY)), this.refresh()), await OY.c.setSavedOutfits(YY, vY), this.unsaved.isFor(YY.whamm) && vY.forEach(((YY, QY) => {
+              const lY = this.unsaved.slots.get(QY);
+              void 0 === lY || lY === bY.get(QY) ? this.unsaved.before.delete(QY) : this.unsaved.before.set(QY, YY)
             }))
-          } catch (op) {
-            if (console.error("Failed to save outfits", op), this.getState().accountId === Zp && [...this.unsaved.slots].every((pp => {
-                let [op, Zp] = pp;
-                return gp.get(op) === Zp
+          } catch (QY) {
+            if (console.error("Failed to save outfits", QY), this.getState().accountId === lY && [...this.unsaved.slots].every((YY => {
+                let [QY, lY] = YY;
+                return bY.get(QY) === lY
               }))) {
-              const op = [...gp.values()].every(dp.k);
-              cp.i.showMessage({
-                translationKey: op ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const QY = [...bY.values()].every(DY.f);
+              WY.j.showMessage({
+                translationKey: QY ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const Zp = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((pp => pp.map(((pp, op) => {
-                var gp;
-                return null !== (gp = Zp.get(op)) && void 0 !== gp ? gp : pp
-              })))), pp = !0
+              const lY = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((YY => YY.map(((YY, QY) => {
+                var bY;
+                return null !== (bY = lY.get(QY)) && void 0 !== bY ? bY : YY
+              })))), YY = !0
             }
           }
-          for (const [pp, op] of gp) this.unsaved.slots.get(pp) === op && this.unsaved.slots.delete(pp)
+          for (const [YY, QY] of bY) this.unsaved.slots.get(YY) === QY && this.unsaved.slots.delete(YY)
         }
-        this.sending = !1, pp && this.refresh()
+        this.sending = !1, YY && this.refresh()
       }
     }
-    const Pp = new wp;
-    var Hp = gp(1840),
-      Yp = gp(1620);
+    const UY = new EY;
+    var NY = bY(1776),
+      IY = bY(1418);
 
-    function xp(pp) {
+    function sY(YY) {
       let {
-        wornOutfit: op,
-        onApply: gp
-      } = pp;
+        wornOutfit: QY,
+        onApply: bY
+      } = YY;
       const {
-        t: Tp
-      } = (0, Cp.D)(), {
-        accountId: zp,
-        data: Op
-      } = (0, mp.l)(Pp, !1), {
-        userContext: ap
-      } = (0, Dp.d)();
+        t: HY
+      } = (0, FY.B)(), {
+        accountId: vY,
+        data: qY
+      } = (0, uY.j)(UY, !1), {
+        userContext: VY
+      } = (0, BY.c)();
 
-      function Bp(pp) {
-        var gp;
-        (0, dp.c)(null !== (gp = Pp.getState().data) && void 0 !== gp ? gp : [], op, pp) ? cp.i.showMessage({
+      function yY(YY) {
+        var bY;
+        (0, DY.b)(null !== (bY = UY.getState().data) && void 0 !== bY ? bY : [], QY, YY) ? WY.j.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }): Pp.save(pp, op)
+        }): UY.save(YY, QY)
       }
-      return (0, Zp.useEffect)((() => {
-        Pp.ensureLoaded()
-      }), []), null === Op || zp !== ap.whamm ? null : (0, Yp.jsxs)("div", {
+      return (0, lY.useEffect)((() => {
+        UY.ensureLoaded()
+      }), []), null === qY || vY !== VY.whamm ? null : (0, IY.jsxs)("div", {
         className: "CharCustomisationGroup SavedOutfits",
-        children: [(0, Yp.jsx)("div", {
+        children: [(0, IY.jsx)("div", {
           className: "CharCustomisationGroupLabel",
-          children: Tp("homePage:myOutfits")
-        }), (0, Yp.jsx)("div", {
+          children: HY("homePage:myOutfits")
+        }), (0, IY.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: Op.map(((pp, Zp) => {
-            const Op = (0, dp.k)(pp);
-            return (0, Yp.jsxs)("div", {
-              className: Ip()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !Op
+          children: qY.map(((YY, lY) => {
+            const qY = (0, DY.f)(YY);
+            return (0, IY.jsxs)("div", {
+              className: pY()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !qY
               }),
-              children: [(0, Yp.jsxs)("div", {
-                ...(0, Sp.fb)(),
-                role: Op ? "button" : "link",
+              children: [(0, IY.jsxs)("div", {
+                ...(0, LY.fb)(),
+                role: qY ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: Ip()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: Op,
-                  CharacterPresetCardActive: !Op && (0, dp.f)(pp, op)
+                className: pY()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: qY,
+                  CharacterPresetCardActive: !qY && (0, DY.d)(YY, QY)
                 }),
                 onClick: () => {
-                  Op ? Bp(Zp) : gp(pp)
+                  qY ? yY(lY) : bY(YY)
                 },
-                children: [Op && (0, Yp.jsxs)(Yp.Fragment, {
-                  children: [(0, Yp.jsx)(kp.e, {
+                children: [qY && (0, IY.jsxs)(IY.Fragment, {
+                  children: [(0, IY.jsx)(dY.e, {
                     name: "plus"
-                  }), Tp("homePage:saveOutfit")]
-                }), !Op && (0, Yp.jsxs)(Yp.Fragment, {
-                  children: [(0, Yp.jsx)("div", {
+                  }), HY("homePage:saveOutfit")]
+                }), !qY && (0, IY.jsxs)(IY.Fragment, {
+                  children: [(0, IY.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, Yp.jsx)(Xp.d, {
-                      cosmetics: pp
+                    children: (0, IY.jsx)(iY.e, {
+                      cosmetics: YY
                     })
-                  }), (0, Yp.jsx)(Sp.Y, {
+                  }), (0, IY.jsx)(LY.Y, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, dp.f)(op, pp) || Bp(Zp)
+                      (0, DY.d)(QY, YY) || yY(lY)
                     },
-                    children: Tp("general:save")
+                    children: HY("general:save")
                   })]
                 })]
-              }), !Op && (0, Yp.jsx)("button", {
+              }), !qY && (0, IY.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": Tp("general:delete"),
-                title: Tp("general:delete"),
+                "aria-label": HY("general:delete"),
+                title: HY("general:delete"),
                 onClick: () => {
-                  !async function(pp, op) {
-                    const gp = await Hp.NotificationProvider.showPromptPopup({
+                  !async function(YY, QY) {
+                    const bY = await NY.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         destructive: !0
                       }).getResult(),
                       {
-                        accountId: Zp,
-                        data: Tp
-                      } = Pp.getState();
-                    !0 === gp && Zp === zp && null !== Tp && (0, dp.j)(Tp[pp], op) && Pp.clear(pp)
-                  }(Zp, pp)
+                        accountId: lY,
+                        data: HY
+                      } = UY.getState();
+                    !0 === bY && lY === vY && null !== HY && (0, DY.e)(HY[YY], QY) && UY.clear(YY)
+                  }(lY, YY)
                 },
-                children: (0, Yp.jsx)(kp.e, {
+                children: (0, IY.jsx)(dY.e, {
                   name: "trash-can"
                 })
               })]
-            }, Zp)
+            }, lY)
           }))
         })]
       })
     }
-    var Qp = gp(441),
-      Ep = gp(1844),
-      hp = gp(3170);
+    var nY = bY(446),
+      MY = bY(1785),
+      aY = bY(3059);
 
-    function tp() {
-      (0, hp.l)({
+    function XY() {
+      (0, aY.o)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function ep(pp) {
+    function TY(YY) {
       let {
-        bZ: op,
-        jZ: gp,
-        missingRanks: Zp,
-        playerRanks: Tp,
-        canBuy: zp,
-        closePopup: Op
-      } = pp;
+        Yl: QY,
+        Ql: bY,
+        missingRanks: lY,
+        playerRanks: HY,
+        canBuy: vY,
+        closePopup: qY
+      } = YY;
       const {
-        t: Dp
-      } = (0, Cp.D)(), ap = (0, Rp.t)(Date.now()), Bp = jp.r.find((pp => Tp.includes(pp.rank))), Ip = Dp((void 0 === Bp ? ap : (0, Rp.n)(Bp.id)).nameKey), {
-        title: lp,
-        subtitle: qp,
-        textOpts: ip,
-        soldRankUnlocks: Up
-      } = function(pp, op, gp, Zp) {
-        const Tp = pp.find((pp => !(0, jp.j)(jp.r, pp)));
-        if (void 0 === Tp) return {
-          title: gp.unlockWithKey,
+        t: BY
+      } = (0, FY.B)(), VY = (0, mY.u)(Date.now()), yY = CY.o.find((YY => HY.includes(YY.rank))), pY = BY((void 0 === yY ? VY : (0, mY.n)(yY.id)).nameKey), {
+        title: ZY,
+        subtitle: oY,
+        textOpts: xY,
+        soldRankUnlocks: KY
+      } = function(YY, QY, bY, lY) {
+        const HY = YY.find((YY => !(0, CY.h)(CY.o, YY)));
+        if (void 0 === HY) return {
+          title: bY.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === Tp) return {
+        if ("youtuber" === HY) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: Zp
+              tierRank: lY
             }
           },
           soldRankUnlocks: !1
         };
-        const zp = {
-          rank: bp.j[Tp].chatTag[0].str
+        const vY = {
+          rank: fY.m[HY].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: op.some(bp.m) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: QY.some(fY.r) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: zp,
+            title: vY,
             subtitle: {
-              ...zp,
-              tierRank: Zp
+              ...vY,
+              tierRank: lY
             }
           },
           soldRankUnlocks: !1
         }
-      }(Zp, Tp, ap, Ip), rp = zp && Up;
-      return (0, Yp.jsx)(Ep.i, {
+      }(lY, HY, VY, pY), eY = vY && KY;
+      return (0, IY.jsx)(MY.h, {
         className: "RankLockedCosmeticPopup",
-        title: lp,
-        subtitle: qp,
-        textOpts: ip,
-        confirm: rp ? {
+        title: ZY,
+        subtitle: oY,
+        textOpts: xY,
+        confirm: eY ? {
           text: "general:getItNow",
           onClick: () => {
-            Op(), tp()
+            qY(), XY()
           }
         } : {
           text: "general:ok",
-          onClick: Op
+          onClick: qY
         },
-        cancel: rp ? {
+        cancel: eY ? {
           text: "general:cancel",
-          onClick: Op
+          onClick: qY
         } : void 0,
-        children: (0, Yp.jsx)("div", {
+        children: (0, IY.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, Yp.jsx)(np.c, {
-            bZ: op,
-            jZ: gp
+          children: (0, IY.jsx)(zY.c, {
+            Yl: QY,
+            Ql: bY
           })
         })
       })
     }
-    var fp = gp(38470),
-      Kp = gp(4471);
+    var RY = bY(38605),
+      SY = bY(4419);
 
-    function Np(pp, op) {
-      const gp = (0, ip.j)(pp, op);
-      return void 0 === (null === gp || void 0 === gp ? void 0 : gp.colourGroup) ? null : `${gp.cosmeticPack}_${pp}_${gp.colourGroup}`
+    function JY(YY, QY) {
+      const bY = (0, xY.k)(YY, QY);
+      return void 0 === (null === bY || void 0 === bY ? void 0 : bY.colourGroup) ? null : `${bY.cosmeticPack}_${YY}_${bY.colourGroup}`
     }
 
-    function po(pp, op) {
-      const gp = new Set,
-        Zp = new Set,
-        Tp = new Set;
-      for (const zp of Object.keys(ip.d[pp])) {
-        const Op = Np(pp, zp);
-        null !== Op && ((0, Kp.y)(pp, zp, op) ? (Zp.add(Op), (0, Kp.C)((0, ip.j)(pp, zp).cosmeticPack, op) || Tp.add(Op)) : gp.add(Op))
+    function kY(YY, QY) {
+      const bY = new Set,
+        lY = new Set,
+        HY = new Set;
+      for (const vY of Object.keys(xY.f[YY])) {
+        const qY = JY(YY, vY);
+        null !== qY && ((0, SY.C)(YY, vY, QY) ? (lY.add(qY), (0, SY.G)((0, xY.k)(YY, vY).cosmeticPack, QY) || HY.add(qY)) : bY.add(qY))
       }
-      for (const zp of gp) Zp.has(zp) && Tp.add(zp);
-      return Tp
+      for (const vY of bY) lY.has(vY) && HY.add(vY);
+      return HY
     }
 
-    function oo(pp, op, gp) {
-      var Zp;
-      const Tp = (0, ip.j)(pp, op);
-      if (void 0 === (null === Tp || void 0 === Tp ? void 0 : Tp.colourGroup)) return null;
-      const zp = null === (Zp = yp.d[Tp.cosmeticPack].colourGroups) || void 0 === Zp ? void 0 : Zp[Tp.colourGroup];
-      return !0 !== (null === zp || void 0 === zp ? void 0 : zp.showSwatchSelector) || gp.has(Np(pp, op)) ? null : zp
+    function YQ(YY, QY, bY) {
+      var lY;
+      const HY = (0, xY.k)(YY, QY);
+      if (void 0 === (null === HY || void 0 === HY ? void 0 : HY.colourGroup)) return null;
+      const vY = null === (lY = jY.c[HY.cosmeticPack].colourGroups) || void 0 === lY ? void 0 : lY[HY.colourGroup];
+      return !0 !== (null === vY || void 0 === vY ? void 0 : vY.showSwatchSelector) || bY.has(JY(YY, QY)) ? null : vY
     }
 
-    function go(pp, op, gp, Zp) {
-      return !(0, Kp.y)(pp, op, gp) || Zp && null !== (0, Kp.p)(pp, op, gp)
+    function QQ(YY, QY, bY, lY) {
+      return !(0, SY.C)(YY, QY, bY) || lY && null !== (0, SY.r)(YY, QY, bY)
     }
 
-    function Zo(pp, op, gp, Zp) {
-      const Tp = po(pp, op),
-        zp = [],
-        Op = Object.keys(ip.d[pp]).sort(((op, gp) => {
-          var Zp, Tp, zp, Op;
-          return (null !== (Zp = null === (Tp = (0, ip.j)(pp, op)) || void 0 === Tp ? void 0 : Tp.clientIdx) && void 0 !== Zp ? Zp : 0) - (null !== (zp = null === (Op = (0, ip.j)(pp, gp)) || void 0 === Op ? void 0 : Op.clientIdx) && void 0 !== zp ? zp : 0)
+    function bQ(YY, QY, bY, lY) {
+      const HY = kY(YY, QY),
+        vY = [],
+        qY = Object.keys(xY.f[YY]).sort(((QY, bY) => {
+          var lY, HY, vY, qY;
+          return (null !== (lY = null === (HY = (0, xY.k)(YY, QY)) || void 0 === HY ? void 0 : HY.clientIdx) && void 0 !== lY ? lY : 0) - (null !== (vY = null === (qY = (0, xY.k)(YY, bY)) || void 0 === qY ? void 0 : qY.clientIdx) && void 0 !== vY ? vY : 0)
         }));
-      for (const ap of Op) {
-        var Dp;
-        if (!go(pp, ap, op, gp)) continue;
-        const Op = oo(pp, ap, Tp),
-          Bp = (0, ip.g)(ap);
-        if (null === Op || !Bp) {
-          zp.push({
-            jZ: ap,
+      for (const VY of qY) {
+        var BY;
+        if (!QQ(YY, VY, QY, bY)) continue;
+        const qY = YQ(YY, VY, HY),
+          yY = (0, xY.h)(VY);
+        if (null === qY || !yY) {
+          vY.push({
+            Ql: VY,
             hasColours: !1
           });
           continue
         }
-        const Ip = (0, yp.j)(Op.colours),
-          lp = null !== (Dp = Zp[Np(pp, ap)]) && void 0 !== Dp ? Dp : Ip;
-        (null === (0, ip.j)(pp, `${pp}_${Bp[0]}_${lp}`) ? Ip : lp).toString() === Bp[1].toString() && zp.push({
-          jZ: ap,
+        const pY = (0, jY.g)(qY.colours),
+          ZY = null !== (BY = lY[JY(YY, VY)]) && void 0 !== BY ? BY : pY;
+        (null === (0, xY.k)(YY, `${YY}_${yY[0]}_${ZY}`) ? pY : ZY).toString() === yY[1].toString() && vY.push({
+          Ql: VY,
           hasColours: !0
         })
       }
-      return zp
+      return vY
     }
-    const To = CSS.supports("content-visibility", "auto");
+    const lQ = CSS.supports("content-visibility", "auto");
 
-    function zo(pp, op, gp) {
-      const Tp = (0, Zp.useRef)(null),
-        zp = (0, Zp.useRef)(new Map),
-        Op = (0, Zp.useRef)(null),
-        Dp = (0, Zp.useRef)(null),
-        [ap, Bp] = (0, Zp.useState)(new Set);
+    function HQ(YY, QY, bY) {
+      const HY = (0, lY.useRef)(null),
+        vY = (0, lY.useRef)(new Map),
+        qY = (0, lY.useRef)(null),
+        BY = (0, lY.useRef)(null),
+        [VY, yY] = (0, lY.useState)(new Set);
 
-      function Ip() {
-        null !== Dp.current && (cancelAnimationFrame(Dp.current), Dp.current = null)
+      function pY() {
+        null !== BY.current && (cancelAnimationFrame(BY.current), BY.current = null)
       }
 
-      function lp(pp, op, gp) {
-        if (0 === gp) return void(Dp.current = null);
-        const Zp = Tp.current,
-          zp = Zp.scrollTop;
-        Zp.scrollTop += pp.getBoundingClientRect().top - Zp.getBoundingClientRect().top;
-        const Op = Zp.scrollTop === zp ? op + 1 : 0;
-        Dp.current = Op > 2 ? null : requestAnimationFrame((() => {
-          lp(pp, Op, gp - 1)
+      function ZY(YY, QY, bY) {
+        if (0 === bY) return void(BY.current = null);
+        const lY = HY.current,
+          vY = lY.scrollTop;
+        lY.scrollTop += YY.getBoundingClientRect().top - lY.getBoundingClientRect().top;
+        const qY = lY.scrollTop === vY ? QY + 1 : 0;
+        BY.current = qY > 2 ? null : requestAnimationFrame((() => {
+          ZY(YY, qY, bY - 1)
         }))
       }
-      return (0, Zp.useEffect)((() => {
-        if (To) return;
-        const pp = new Map;
-        for (const [gp, Zp] of zp.current) pp.set(Zp, gp);
-        const op = new IntersectionObserver((op => {
-          const gp = op.filter((pp => pp.isIntersecting));
-          gp.length > 0 && Bp((op => {
-            const Zp = new Set(op);
-            for (const Tp of gp) Zp.add(pp.get(Tp.target));
-            return Zp
+      return (0, lY.useEffect)((() => {
+        if (lQ) return;
+        const YY = new Map;
+        for (const [bY, lY] of vY.current) YY.set(lY, bY);
+        const QY = new IntersectionObserver((QY => {
+          const bY = QY.filter((YY => YY.isIntersecting));
+          bY.length > 0 && yY((QY => {
+            const lY = new Set(QY);
+            for (const HY of bY) lY.add(YY.get(HY.target));
+            return lY
           }))
         }), {
-          root: Tp.current,
+          root: HY.current,
           rootMargin: "100% 0px"
         });
-        for (const gp of pp.keys()) op.observe(gp);
+        for (const bY of YY.keys()) QY.observe(bY);
         return () => {
-          op.disconnect()
+          QY.disconnect()
         }
-      }), [pp]), (0, Zp.useLayoutEffect)((() => {
-        var Zp;
-        const Tp = 0 === op.seq ? pp[0] : pp.includes(op.tab) ? op.tab : null !== (Zp = Op.current) && void 0 !== Zp ? Zp : pp[0];
-        Op.current = Tp, gp(Tp);
-        const Dp = zp.current.get(op.tab);
-        return 0 !== op.seq && Dp && lp(Dp, 0, 30), Ip
-      }), [op]), {
-        listRef: Tp,
+      }), [YY]), (0, lY.useLayoutEffect)((() => {
+        var lY;
+        const HY = 0 === QY.seq ? YY[0] : YY.includes(QY.tab) ? QY.tab : null !== (lY = qY.current) && void 0 !== lY ? lY : YY[0];
+        qY.current = HY, bY(HY);
+        const BY = vY.current.get(QY.tab);
+        return 0 !== QY.seq && BY && ZY(BY, 0, 30), pY
+      }), [QY]), {
+        listRef: HY,
         listProps: {
           onScroll: function() {
-            if (null !== Dp.current) return;
-            const op = Tp.current,
-              Zp = op.getBoundingClientRect().top,
-              ap = op.scrollTop + op.clientHeight >= op.scrollHeight - 2;
-            let Bp = pp[0];
-            for (const gp of pp) {
-              const pp = zp.current.get(gp);
-              pp && (ap || pp.getBoundingClientRect().top <= Zp + 48) && (Bp = gp)
+            if (null !== BY.current) return;
+            const QY = HY.current,
+              lY = QY.getBoundingClientRect().top,
+              VY = QY.scrollTop + QY.clientHeight >= QY.scrollHeight - 2;
+            let yY = YY[0];
+            for (const bY of YY) {
+              const YY = vY.current.get(bY);
+              YY && (VY || YY.getBoundingClientRect().top <= lY + 48) && (yY = bY)
             }
-            Bp !== Op.current && (Op.current = Bp, gp(Bp))
+            yY !== qY.current && (qY.current = yY, bY(yY))
           },
-          onWheel: Ip,
-          onTouchStart: Ip,
-          onPointerDown: Ip,
-          onKeyDown: Ip
+          onWheel: pY,
+          onTouchStart: pY,
+          onPointerDown: pY,
+          onKeyDown: pY
         },
-        isSectionDrawn: pp => To || ap.has(pp),
-        sectionRef: pp => op => {
-          op ? zp.current.set(pp, op) : zp.current.delete(pp)
+        isSectionDrawn: YY => lQ || VY.has(YY),
+        sectionRef: YY => QY => {
+          QY ? vY.current.set(YY, QY) : vY.current.delete(YY)
         }
       }
     }
-    var Oo = gp(3264),
-      Do = gp(4861),
-      ao = gp(1847);
+    var vQ = bY(3152),
+      qQ = bY(4801),
+      BQ = bY(1792);
 
-    function Bo(pp) {
+    function VQ(YY) {
       let {
-        emotes: op,
-        equippedEmoteIds: gp,
-        ownedPacks: Zp,
-        onUpdateLoadout: Tp,
-        onEmoteSelected: zp,
-        onEquipPreviewSkin: Op
-      } = pp;
+        emotes: QY,
+        equippedEmoteIds: bY,
+        ownedPacks: lY,
+        onUpdateLoadout: HY,
+        onEmoteSelected: vY,
+        onEquipPreviewSkin: qY
+      } = YY;
       const {
-        t: Dp
-      } = (0, Cp.D)(), ap = new Set(gp), Bp = gp.length >= lp.k;
-      return (0, Yp.jsxs)(Yp.Fragment, {
-        children: [!1, (0, Yp.jsxs)("div", {
+        t: BY
+      } = (0, FY.B)(), VY = new Set(bY), yY = bY.length >= ZY.l;
+      return (0, IY.jsxs)(IY.Fragment, {
+        children: [!1, (0, IY.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, Yp.jsx)("span", {
+          children: [(0, IY.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: Dp("emotes:equippedCount", {
-              count: gp.length,
-              max: lp.k
+            children: BY("emotes:equippedCount", {
+              count: bY.length,
+              max: ZY.l
             })
-          }), (0, Yp.jsx)("span", {
+          }), (0, IY.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: Dp("emotes:loadoutHint")
+            children: BY("emotes:loadoutHint")
           })]
-        }), (0, Yp.jsx)("div", {
+        }), (0, IY.jsx)("div", {
           className: "CharCustomisationSectionItems",
-          children: op.map((pp => {
-            var op, Op;
+          children: QY.map((YY => {
+            var QY, qY;
             let {
-              jZ: lp
-            } = pp;
-            const bp = lp,
-              jp = gp.indexOf(bp),
-              qp = -1 !== jp,
-              Cp = (0, Kp.y)("emote", bp, Zp),
-              ip = Cp || !qp && Bp;
-            return (0, Yp.jsxs)("div", {
-              className: Ip()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                SelectedCharCustomPartWrapper: qp
+              Ql: ZY
+            } = YY;
+            const fY = ZY,
+              CY = bY.indexOf(fY),
+              oY = -1 !== CY,
+              FY = (0, SY.C)("emote", fY, lY),
+              xY = FY || !oY && yY;
+            return (0, IY.jsxs)("div", {
+              className: pY()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                SelectedCharCustomPartWrapper: oY
               }),
               onClick: () => {
-                zp(bp)
+                vY(fY)
               },
-              children: [(0, Yp.jsxs)("div", {
+              children: [(0, IY.jsxs)("div", {
                 className: "CharCustomPart EmoteCustomPart",
-                children: [(0, Yp.jsx)("div", {
+                children: [(0, IY.jsx)("div", {
                   className: "EmoteCustomPartIcon",
                   style: {
-                    backgroundImage: `url(${(0,Do.f)("emote",bp)})`
+                    backgroundImage: `url(${(0,qQ.d)("emote",fY)})`
                   },
                   "aria-hidden": !0
-                }), (0, Yp.jsx)("span", {
+                }), (0, IY.jsx)("span", {
                   className: "EmoteCustomPartLabel SmallTextBold",
-                  children: null !== (op = null === (Op = (0, Oo.l)(bp)) || void 0 === Op ? void 0 : Op.displayName) && void 0 !== op ? op : bp
+                  children: null !== (QY = null === (qY = (0, vQ.g)(fY)) || void 0 === qY ? void 0 : qY.displayName) && void 0 !== QY ? QY : fY
                 })]
-              }), (0, Yp.jsxs)("div", {
+              }), (0, IY.jsxs)("div", {
                 className: "EmoteCustomPartToggleContainer",
-                children: [qp && (0, Yp.jsx)("span", {
+                children: [oY && (0, IY.jsx)("span", {
                   className: "EmoteCustomPartSlotBadge",
-                  children: jp + 1
-                }), Cp && (0, Yp.jsx)(kp.e, {
+                  children: CY + 1
+                }), FY && (0, IY.jsx)(dY.e, {
                   name: "lock",
                   className: "LockedCosmeticIcon"
-                }), (0, Yp.jsx)(ao.d, {
-                  tooltipInner: (0, Yp.jsx)(Yp.Fragment, {
-                    children: Dp(qp ? "general:remove" : "general:add")
+                }), (0, IY.jsx)(BQ.g, {
+                  tooltipInner: (0, IY.jsx)(IY.Fragment, {
+                    children: BY(oY ? "general:remove" : "general:add")
                   }),
                   delayShow: 0,
                   delayHide: 0,
-                  children: (0, Yp.jsx)("div", {
-                    className: Ip()("EmoteCustomPartToggle", {
-                      EmoteCustomPartToggleDisabled: ip,
-                      EmoteCustomPartToggleEquipped: qp
+                  children: (0, IY.jsx)("div", {
+                    className: pY()("EmoteCustomPartToggle", {
+                      EmoteCustomPartToggleDisabled: xY,
+                      EmoteCustomPartToggleEquipped: oY
                     }),
-                    onClick: pp => {
-                      pp.stopPropagation(), ip || function(pp) {
-                        ap.has(pp) ? Tp(gp.filter((op => op !== pp))) : Bp || Tp([...gp, pp])
-                      }(bp)
+                    onClick: YY => {
+                      YY.stopPropagation(), xY || function(YY) {
+                        VY.has(YY) ? HY(bY.filter((QY => QY !== YY))) : yY || HY([...bY, YY])
+                      }(fY)
                     },
-                    children: (0, Yp.jsx)(kp.e, {
-                      name: qp ? "minus" : "plus",
+                    children: (0, IY.jsx)(dY.e, {
+                      name: oY ? "minus" : "plus",
                       "aria-hidden": !0
                     })
                   })
                 })]
               })]
-            }, bp)
+            }, fY)
           }))
         })]
       })
     }
-    var Io = gp(1607);
+    var yQ = bY(1587);
 
-    function bo(pp) {
-      var op;
+    function pQ(YY) {
+      var QY;
       let {
-        bZ: gp,
-        jZ: Zp,
-        colourGroup: Tp,
-        onPickColour: zp
-      } = pp;
-      const Op = null === (op = (0, ip.g)(Zp)) || void 0 === op ? void 0 : op[1].toString(),
-        Dp = Tp.colours.map(((pp, op) => ({
-          colour: pp,
-          index: op
-        }))).sort(((pp, op) => pp.colour.order - op.colour.order));
-      return (0, Yp.jsxs)(Io.b, {
+        Yl: bY,
+        Ql: lY,
+        colourGroup: HY,
+        onPickColour: vY
+      } = YY;
+      const qY = null === (QY = (0, xY.h)(lY)) || void 0 === QY ? void 0 : QY[1].toString(),
+        BY = HY.colours.map(((YY, QY) => ({
+          colour: YY,
+          index: QY
+        }))).sort(((YY, QY) => YY.colour.order - QY.colour.order));
+      return (0, IY.jsxs)(yQ.c, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "CharCustomisationPiecePanel",
-        children: [(0, Yp.jsx)(kp.e, {
+        children: [(0, IY.jsx)(dY.e, {
           className: "CharCustomisationPiecePanelIcon",
-          name: qp.L[gp]
-        }), (0, Yp.jsx)("div", {
+          name: oY.G[bY]
+        }), (0, IY.jsx)("div", {
           className: "CharCustomisationPiecePanelColours",
-          children: Dp.map((pp => {
+          children: BY.map((YY => {
             let {
-              colour: op,
-              index: gp
-            } = pp;
-            return (0, Yp.jsx)("button", {
+              colour: QY,
+              index: bY
+            } = YY;
+            return (0, IY.jsx)("button", {
               type: "button",
               "data-pad-focusable": !0,
-              "aria-label": `${gp+1}`,
-              className: Ip()("CosmeticColorOption", {
-                CosmeticColorOptionSelected: Op === gp.toString()
+              "aria-label": `${bY+1}`,
+              className: pY()("CosmeticColorOption", {
+                CosmeticColorOptionSelected: qY === bY.toString()
               }),
               style: {
-                backgroundColor: `rgb(${op.rbg.join(",")})`
+                backgroundColor: `rgb(${QY.rbg.join(",")})`
               },
               onClick: () => {
-                zp(gp)
+                vY(bY)
               }
-            }, op.rbg.join())
+            }, QY.rbg.join())
           }))
         })]
       })
     }
-    var jo = gp(4728),
-      qo = gp(4031);
-    const Co = {
+    var ZQ = bY(4688),
+      fQ = bY(3928);
+    const CQ = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -612,461 +612,461 @@ export const modules = {
       walk: "homePage:getTriedOnWalk"
     };
 
-    function io(pp) {
+    function oQ(YY) {
       let {
         get: {
-          kind: op,
-          pack: gp
+          kind: QY,
+          pack: bY
         }
-      } = pp;
+      } = YY;
       const {
-        t: Zp
-      } = (0, Cp.D)();
-      return (0, Yp.jsxs)(Sp.R, {
+        t: lY
+      } = (0, FY.B)();
+      return (0, IY.jsxs)(LY.P, {
         className: "CharCustomisationGet",
         onClick: () => {
-          (0, jo.f)(gp, "triedOnGet")
+          (0, ZQ.e)(bY, "triedOnGet")
         },
-        children: [(0, Yp.jsx)(kp.e, {
+        children: [(0, IY.jsx)(dY.e, {
           name: "store"
-        }), "characters" === op ? Zp("homePage:getPack", {
-          name: (0, qo.k)(gp)
-        }) : Zp(Co[op])]
+        }), "characters" === QY ? lY("homePage:getPack", {
+          name: (0, fQ.h)(bY)
+        }) : lY(CQ[QY])]
       })
     }
-    var Uo = gp(4480);
+    var FQ = bY(4428);
 
-    function ro(pp) {
+    function xQ(YY) {
       let {
-        locked: op,
-        children: gp
-      } = pp;
-      return op ? (0, Yp.jsx)(Vo, {
-        children: gp
-      }) : gp
+        locked: QY,
+        children: bY
+      } = YY;
+      return QY ? (0, IY.jsx)(KQ, {
+        children: bY
+      }) : bY
     }
 
-    function Vo(pp) {
-      var op;
+    function KQ(YY) {
+      var QY;
       let {
-        children: gp
-      } = pp;
+        children: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Cp.D)(), {
-        userContext: Tp
-      } = (0, Dp.d)(), zp = null !== (op = Tp.dailyDrop) && void 0 !== op && op.hidden ? Zp("dailyDrop:lockedFromHidden") : Zp("dailyDrop:lockedFrom");
-      return (0, Yp.jsx)(ao.d, {
-        tooltipInner: (0, Yp.jsx)(Yp.Fragment, {
-          children: zp
+        t: lY
+      } = (0, FY.B)(), {
+        userContext: HY
+      } = (0, BY.c)(), vY = null !== (QY = HY.dailyDrop) && void 0 !== QY && QY.hidden ? lY("dailyDrop:lockedFromHidden") : lY("dailyDrop:lockedFrom");
+      return (0, IY.jsx)(BQ.g, {
+        tooltipInner: (0, IY.jsx)(IY.Fragment, {
+          children: vY
         }),
-        children: gp
+        children: bY
       })
     }
-    const vo = (0, Zp.memo)((function(pp) {
-      var op, gp;
+    const eQ = (0, lY.memo)((function(YY) {
+      var QY, bY;
       let {
-        sections: Bp,
-        jump: mp,
-        onSectionShown: Wp
-      } = pp;
+        sections: yY,
+        jump: uY,
+        onSectionShown: OY
+      } = YY;
       const {
-        t: cp
-      } = (0, Cp.D)(), {
-        userContext: Gp,
-        isUserContextUpdating: wp
-      } = (0, Dp.d)(), Pp = (0, Tp.d)(), {
-        gameState: Ep
-      } = (0, Fp.m)(["gameState"]), [hp, go] = (0, Zp.useState)({}), To = (0, Zp.useRef)(hp);
-      To.current = hp;
-      const [Oo, Do] = (0, Zp.useState)({}), [ao, Io] = (0, Zp.useState)(null), {
-        previewEmote: jo,
-        triggerEmote: qo
-      } = (0, Vp.g)(), Co = (0, Zp.useRef)(lp.n.reduce(((pp, op) => (pp[op] = (0, rp.c)(op), pp)), {})), Vo = (0, Zp.useRef)(!1), vo = (0, Zp.useRef)(null), {
-        listRef: So,
-        listProps: Ro,
-        isSectionDrawn: Fo,
-        sectionRef: Ao
-      } = zo(Bp, mp, Wp), [yo, so] = (0, Zp.useState)(!1), Jo = (0, Zp.useRef)(jo);
-      Jo.current = jo;
-      const Lo = (0, Zp.useRef)(null),
-        ko = (0, Zp.useRef)(null);
+        t: WY
+      } = (0, FY.B)(), {
+        userContext: tY,
+        isUserContextUpdating: EY
+      } = (0, BY.c)(), UY = (0, HY.c)(), {
+        gameState: MY
+      } = (0, PY.o)(["gameState"]), [aY, QQ] = (0, lY.useState)({}), lQ = (0, lY.useRef)(aY);
+      lQ.current = aY;
+      const [vQ, qQ] = (0, lY.useState)({}), [BQ, yQ] = (0, lY.useState)(null), {
+        previewEmote: ZQ,
+        triggerEmote: fQ
+      } = (0, GY.f)(), CQ = (0, lY.useRef)(ZY.q.reduce(((YY, QY) => (YY[QY] = (0, eY.e)(QY), YY)), {})), KQ = (0, lY.useRef)(!1), eQ = (0, lY.useRef)(null), {
+        listRef: DQ,
+        listProps: GQ,
+        isSectionDrawn: AQ,
+        sectionRef: LQ
+      } = HQ(yY, uY, OY), [mQ, PQ] = (0, lY.useState)(!1), rQ = (0, lY.useRef)(ZQ);
+      rQ.current = ZQ;
+      const jQ = (0, lY.useRef)(null),
+        cQ = (0, lY.useRef)(null);
 
-      function Mo() {
-        null !== Lo.current && (clearTimeout(Lo.current), Lo.current = null);
-        const pp = ko.current;
-        null !== pp && (ko.current = null, (0, fp.c)(Gp, [
-          ["emote", pp]
+      function hQ() {
+        null !== jQ.current && (clearTimeout(jQ.current), jQ.current = null);
+        const YY = cQ.current;
+        null !== YY && (cQ.current = null, (0, RY.b)(tY, [
+          ["emote", YY]
         ]))
       }
 
-      function no(pp, op, gp) {
-        var Zp;
-        Co.current = {
-          ...Co.current,
-          [pp]: op
-        }, Pp(), gp && (0, fp.c)(Gp, [
-          [pp, op]
+      function wQ(YY, QY, bY) {
+        var lY;
+        CQ.current = {
+          ...CQ.current,
+          [YY]: QY
+        }, UY(), bY && (0, RY.b)(tY, [
+          [YY, QY]
         ]);
-        const Tp = (0, ip.g)(op),
-          zp = Np(pp, op);
-        Tp && null !== zp && Do((pp => ({
-          ...pp,
-          [zp]: parseInt(Tp[1])
-        }))), null !== (Zp = vo.current) && void 0 !== Zp && Zp.isReady() && vo.current.updateCosmetic(pp, op)
+        const HY = (0, xY.h)(QY),
+          vY = JY(YY, QY);
+        HY && null !== vY && qQ((YY => ({
+          ...YY,
+          [vY]: parseInt(HY[1])
+        }))), null !== (lY = eQ.current) && void 0 !== lY && lY.isReady() && eQ.current.updateCosmetic(YY, QY)
       }
 
-      function Xo(pp) {
-        go((op => {
-          const gp = {
-            ...op
+      function dQ(YY) {
+        QQ((QY => {
+          const bY = {
+            ...QY
           };
-          return delete gp[pp], gp
+          return delete bY[YY], bY
         }))
       }
 
-      function mo(pp) {
-        Object.keys(hp).length > 0 && go({});
-        const op = (0, Kp.l)(pp, Co.current, Wo, Go);
-        for (const [gp, Zp] of op) no(gp, Zp, !1);
-        op.length > 0 && (0, fp.c)(Gp, op)
-      }(0, vp.d)("cosmeticsUpdated", (pp => {
-        let op = !1;
+      function gQ(YY) {
+        Object.keys(aY).length > 0 && QQ({});
+        const QY = (0, SY.p)(YY, CQ.current, zQ, uQ);
+        for (const [bY, lY] of QY) wQ(bY, lY, !1);
+        QY.length > 0 && (0, RY.b)(tY, QY)
+      }(0, AY.c)("cosmeticsUpdated", (YY => {
+        let QY = !1;
         for (const {
-            local: gp,
-            bZ: Zp,
-            jZ: Tp
+            local: bY,
+            Yl: lY,
+            Ql: HY
           }
-          of pp) {
-          if (!gp) return;
-          op = !0, Vo.current || no(Zp, Tp, !1), Pp()
+          of YY) {
+          if (!bY) return;
+          QY = !0, KQ.current || wQ(lY, HY, !1), UY()
         }
-        op && (Vo.current = !0)
-      })), (0, Zp.useEffect)((() => {
-        if (!wp) {
-          for (const [pp, op] of Object.entries(Gp.getPlayerCosmetics())) no(pp, op, !1);
-          Pp()
+        QY && (KQ.current = !0)
+      })), (0, lY.useEffect)((() => {
+        if (!EY) {
+          for (const [YY, QY] of Object.entries(tY.getPlayerCosmetics())) wQ(YY, QY, !1);
+          UY()
         }
-      }), [wp]), (0, Zp.useEffect)((() => () => {
-        Mo()
+      }), [EY]), (0, lY.useEffect)((() => () => {
+        hQ()
       }), []);
-      const Wo = Gp.getOwnedCosmeticPacks(),
-        co = (0, Uo.e)(Gp.dailyDrop, Wo),
-        Go = (pp, op) => (0, Uo.g)(co, pp, op),
-        wo = (0, Mp.usePurchasesAllowed)(),
-        Po = (0, Zp.useMemo)((() => {
-          const pp = new Map;
-          for (const op of Bp) "characters" !== op && pp.set(op, Zo(op, Wo, wo, Oo));
-          return pp
-        }), [Bp, Wo, wo, Oo]),
-        Ho = Gp.getPlayerRanks(),
-        uo = Gp === ap.NULL_USER_CONTEXT ? "" : Gp.getPlayerName(),
-        Yo = null !== (op = null !== (gp = hp.nameColour) && void 0 !== gp ? gp : Gp.getPlayerCosmetics().nameColour) && void 0 !== op ? op : bp.c,
-        xo = (0, Zp.useMemo)((() => ({
-          name: uo,
-          ranks: Ho,
-          nameColour: Yo
-        })), [uo, Ho, Yo]),
-        Qo = Object.entries(Up.d).filter((pp => {
-          let [op, gp] = pp;
-          const Zp = yp.d[gp.cosmeticPack],
-            Tp = (0, sp.I)(gp.cosmetics, Wo) || (0, Kp.E)(gp.cosmetics, Wo),
-            zp = void 0 !== (0, Kp.g)(op);
-          return !!(Zp.clientSelectable || zp || Tp) && !((Zp.purchasable || zp) && !Tp && !wo)
+      const zQ = tY.getOwnedCosmeticPacks(),
+        iQ = (0, FQ.d)(tY.dailyDrop, zQ),
+        uQ = (YY, QY) => (0, FQ.f)(iQ, YY, QY),
+        OQ = (0, gY.usePurchasesAllowed)(),
+        WQ = (0, lY.useMemo)((() => {
+          const YY = new Map;
+          for (const QY of yY) "characters" !== QY && YY.set(QY, bQ(QY, zQ, OQ, vQ));
+          return YY
+        }), [yY, zQ, OQ, vQ]),
+        tQ = tY.getPlayerRanks(),
+        EQ = tY === VY.NULL_USER_CONTEXT ? "" : tY.getPlayerName(),
+        UQ = null !== (QY = null !== (bY = aY.nameColour) && void 0 !== bY ? bY : tY.getPlayerCosmetics().nameColour) && void 0 !== QY ? QY : fY.e,
+        NQ = (0, lY.useMemo)((() => ({
+          name: EQ,
+          ranks: tQ,
+          nameColour: UQ
+        })), [EQ, tQ, UQ]),
+        IQ = Object.entries(KY.e).filter((YY => {
+          let [QY, bY] = YY;
+          const lY = jY.c[bY.cosmeticPack],
+            HY = (0, cY.C)(bY.cosmetics, zQ) || (0, SY.J)(bY.cosmetics, zQ),
+            vY = void 0 !== (0, SY.f)(QY);
+          return !!(lY.clientSelectable || vY || HY) && !((lY.purchasable || vY) && !HY && !OQ)
         })),
-        Eo = "piece" === (null === ao || void 0 === ao ? void 0 : ao.kind) ? ao : null,
-        ho = null !== Eo && hp[Eo.bZ] === Eo.jZ,
-        to = null !== Eo && !ho && Co.current[Eo.bZ] === Eo.jZ,
-        eo = null === Eo ? null : function(pp, op, gp) {
-          return oo(pp, op, po(pp, gp))
-        }(Eo.bZ, Eo.jZ, Wo),
-        fo = (ho || to) && null !== eo ? Eo : null,
-        Ko = wo && null !== ao ? (0, Kp.i)(ao, Wo) : null;
+        sQ = "piece" === (null === BQ || void 0 === BQ ? void 0 : BQ.kind) ? BQ : null,
+        nQ = null !== sQ && aY[sQ.Yl] === sQ.Ql,
+        MQ = null !== sQ && !nQ && CQ.current[sQ.Yl] === sQ.Ql,
+        aQ = null === sQ ? null : function(YY, QY, bY) {
+          return YQ(YY, QY, kY(YY, bY))
+        }(sQ.Yl, sQ.Ql, zQ),
+        XQ = (nQ || MQ) && null !== aQ ? sQ : null,
+        TQ = OQ && null !== BQ ? (0, SY.j)(BQ, zQ) : null;
 
-      function No(pp, op) {
+      function RQ(YY, QY) {
         let {
-          bZ: gp,
-          jZ: Zp
-        } = pp;
-        const Tp = `${gp}_${(0,ip.g)(Zp)[0]}_${op}`;
-        Do((pp => ({
-          ...pp,
-          [Np(gp, Zp)]: op
-        }))), Io({
+          Yl: bY,
+          Ql: lY
+        } = YY;
+        const HY = `${bY}_${(0,xY.h)(lY)[0]}_${QY}`;
+        qQ((YY => ({
+          ...YY,
+          [JY(bY, lY)]: QY
+        }))), yQ({
           kind: "piece",
-          bZ: gp,
-          jZ: Tp
-        }), ((pp, op) => (0, Kp.y)(pp, op, Wo) || Go(pp, op))(gp, Tp) ? go((pp => ({
-          ...pp,
-          [gp]: Tp
-        }))) : (hp[gp] && Xo(gp), no(gp, Tp, !0))
+          Yl: bY,
+          Ql: HY
+        }), ((YY, QY) => (0, SY.C)(YY, QY, zQ) || uQ(YY, QY))(bY, HY) ? QQ((YY => ({
+          ...YY,
+          [bY]: HY
+        }))) : (aY[bY] && dQ(bY), wQ(bY, HY, !0))
       }
 
-      function pg(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Zp = op === Co.current[pp],
-          Tp = hp[pp] === op,
-          zp = (0, Kp.y)(pp, op, Wo),
-          Op = !zp && (0, Uo.g)(co, pp, op),
-          Dp = zp || Op,
-          ap = Dp || Zp ? [] : function(pp, op, gp) {
-            if ("cape" === pp) {
+      function SQ(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const lY = QY === CQ.current[YY],
+          HY = aY[YY] === QY,
+          vY = (0, SY.C)(YY, QY, zQ),
+          qY = !vY && (0, FQ.f)(iQ, YY, QY),
+          BY = vY || qY,
+          VY = BY || lY ? [] : function(YY, QY, bY) {
+            if ("cape" === YY) {
               const {
-                needsSuperRankPerks: pp,
-                rank: Zp
-              } = bp.h[op];
-              return [...pp && !(0, jp.e)(gp) ? [jp.t.rank] : [], ...void 0 === Zp || gp.includes(Zp) ? [] : [Zp]]
+                needsSuperRankPerks: YY,
+                rank: lY
+              } = fY.k[QY];
+              return [...YY && !(0, CY.e)(bY) ? [CY.r.rank] : [], ...void 0 === lY || bY.includes(lY) ? [] : [lY]]
             }
-            return "nameColour" !== pp || (0, Qp.md)(gp, op) ? [] : [jp.t.rank]
-          }(pp, op, Ho),
-          Bp = 0 === ap.length;
-        return (0, Yp.jsx)(ro, {
-          locked: Op,
-          children: (0, Yp.jsxs)("div", {
+            return "nameColour" !== YY || (0, nY.td)(bY, QY) ? [] : [CY.r.rank]
+          }(YY, QY, tQ),
+          yY = 0 === VY.length;
+        return (0, IY.jsx)(xQ, {
+          locked: qY,
+          children: (0, IY.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: Ip()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: Zp && !Tp,
-              TryingOnCharCustomPartWrapper: Tp,
-              DisabledCharCustomPartWrapper: !Bp,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === pp
+            className: pY()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: lY && !HY,
+              TryingOnCharCustomPartWrapper: HY,
+              DisabledCharCustomPartWrapper: !yY,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === YY
             }),
             onClick: () => {
-              if (!Bp) return gp = {
-                bZ: pp,
-                jZ: op,
-                missingRanks: ap,
-                playerRanks: Ho,
-                canBuy: wo
-              }, void Hp.NotificationProvider.showCustomPopup({
-                body: pp => (0, Yp.jsx)(ep, {
-                  ...gp,
-                  closePopup: pp
+              if (!yY) return bY = {
+                Yl: YY,
+                Ql: QY,
+                missingRanks: VY,
+                playerRanks: tQ,
+                canBuy: OQ
+              }, void NY.NotificationProvider.showCustomPopup({
+                body: YY => (0, IY.jsx)(TY, {
+                  ...bY,
+                  closePopup: YY
                 }),
                 disableExitButton: !0
               });
-              var gp;
-              if (Io({
+              var bY;
+              if (yQ({
                   kind: "piece",
-                  bZ: pp,
-                  jZ: op
-                }), Dp) go((gp => {
-                if (gp[pp] === op) {
-                  const op = {
-                    ...gp
+                  Yl: YY,
+                  Ql: QY
+                }), BY) QQ((bY => {
+                if (bY[YY] === QY) {
+                  const QY = {
+                    ...bY
                   };
-                  return delete op[pp], op
+                  return delete QY[YY], QY
                 }
                 return {
-                  ...gp,
-                  [pp]: op
+                  ...bY,
+                  [YY]: QY
                 }
               }));
               else {
-                var Zp;
-                if (hp[pp] && Xo(pp), op === Co.current[pp]) return;
-                (yo || null !== (Zp = vo.current) && void 0 !== Zp && Zp.isReady()) && no(pp, op, !0)
+                var lY;
+                if (aY[YY] && dQ(YY), QY === CQ.current[YY]) return;
+                (mQ || null !== (lY = eQ.current) && void 0 !== lY && lY.isReady()) && wQ(YY, QY, !0)
               }
             },
-            children: ["profileEffect" === pp && (0, Yp.jsx)(Jp.d, {
-              profileEffect: op,
-              name: Gp.getPlayerName(),
-              cosmetics: Gp.getPlayerCosmetics()
-            }), "profileEffect" !== pp && (0, Yp.jsx)(np.c, {
-              bZ: pp,
-              jZ: op
-            }), Dp && (0, Yp.jsx)(kp.e, {
+            children: ["profileEffect" === YY && (0, IY.jsx)(hY.d, {
+              profileEffect: QY,
+              name: tY.getPlayerName(),
+              cosmetics: tY.getPlayerCosmetics()
+            }), "profileEffect" !== YY && (0, IY.jsx)(zY.c, {
+              Yl: YY,
+              Ql: QY
+            }), BY && (0, IY.jsx)(dY.e, {
               name: "lock",
               className: "LockedCosmeticIcon"
-            }), gp && (0, Yp.jsx)(kp.e, {
+            }), bY && (0, IY.jsx)(dY.e, {
               name: "palette",
               className: "CharCustomPartColoursIcon"
             })]
           })
-        }, op)
+        }, QY)
       }
 
-      function og() {
-        return (0, Yp.jsxs)(Yp.Fragment, {
-          children: [!1, (0, Yp.jsx)(xp, {
-            wornOutfit: (0, dp.l)(Co.current),
-            onApply: pp => {
-              mo(pp)
+      function JQ() {
+        return (0, IY.jsxs)(IY.Fragment, {
+          children: [!1, (0, IY.jsx)(sY, {
+            wornOutfit: (0, DY.i)(CQ.current),
+            onApply: YY => {
+              gQ(YY)
             }
-          }), (0, Yp.jsx)("div", {
+          }), (0, IY.jsx)("div", {
             className: "CharacterPresetsGrid",
-            children: Qo.map((pp => {
-              let [op, gp] = pp;
+            children: IQ.map((YY => {
+              let [QY, bY] = YY;
               const {
-                cosmetics: Zp
-              } = gp, Tp = (0, Up.g)(gp), zp = (0, Kp.z)(Zp, Wo), Op = !zp && function(pp, op) {
-                return Object.entries(op).some((op => {
-                  let [gp, Zp] = op;
-                  return (0, Uo.g)(pp, gp, Zp)
+                cosmetics: lY
+              } = bY, HY = (0, KY.g)(bY), vY = (0, SY.F)(lY, zQ), qY = !vY && function(YY, QY) {
+                return Object.entries(QY).some((QY => {
+                  let [bY, lY] = QY;
+                  return (0, FQ.f)(YY, bY, lY)
                 }))
-              }(co, Zp), Dp = zp || Op, ap = (0, dp.f)(Tp, hp), Bp = !ap && (0, dp.f)(Zp, Co.current);
-              return (0, Yp.jsx)(ro, {
-                locked: Op,
-                children: (0, Yp.jsxs)("div", {
+              }(iQ, lY), BY = vY || qY, VY = (0, DY.d)(HY, aY), yY = !VY && (0, DY.d)(lY, CQ.current);
+              return (0, IY.jsx)(xQ, {
+                locked: qY,
+                children: (0, IY.jsxs)("div", {
                   "data-pad-focusable": !0,
-                  className: Ip()("CharacterPresetCard", {
-                    CharacterPresetCardActive: Bp,
-                    CharacterPresetCardTryingOn: ap
+                  className: pY()("CharacterPresetCard", {
+                    CharacterPresetCardActive: yY,
+                    CharacterPresetCardTryingOn: VY
                   }),
                   onClick: () => {
-                    Io({
+                    yQ({
                       kind: "characters",
-                      setName: op
-                    }), Dp && !(0, Kp.E)(Zp, Wo) ? function(pp) {
-                      (0, dp.f)(pp, hp) ? go({}): go({
-                        ...pp
+                      setName: QY
+                    }), BY && !(0, SY.J)(lY, zQ) ? function(YY) {
+                      (0, DY.d)(YY, aY) ? QQ({}): QQ({
+                        ...YY
                       })
-                    }(Tp) : mo(Tp)
+                    }(HY) : gQ(HY)
                   },
-                  children: [(0, Yp.jsx)("div", {
+                  children: [(0, IY.jsx)("div", {
                     className: "CharacterPresetCardPreview",
                     style: {
-                      backgroundImage: `url(${(0,Lp.j)(op)})`
+                      backgroundImage: `url(${(0,wY.j)(QY)})`
                     }
-                  }), Dp && (0, Yp.jsx)(kp.e, {
+                  }), BY && (0, IY.jsx)(dY.e, {
                     name: "lock",
                     className: "LockedCosmeticIcon"
                   })]
                 })
-              }, op)
+              }, QY)
             }))
-          }), Qo.map((pp => {
-            let [op, {
-              cosmetics: gp
-            }] = pp;
-            return (0, Kp.E)(gp, Wo) && (0, Yp.jsx)("div", {
+          }), IQ.map((YY => {
+            let [QY, {
+              cosmetics: bY
+            }] = YY;
+            return (0, SY.J)(bY, zQ) && (0, IY.jsx)("div", {
               className: "CharCustomisationSectionItems",
-              children: (0, Kp.c)(gp).map((pp => {
-                let [op, gp] = pp;
-                return pg(op, gp)
+              children: (0, SY.c)(bY).map((YY => {
+                let [QY, bY] = YY;
+                return SQ(QY, bY)
               }))
-            }, op)
+            }, QY)
           }))]
         })
       }
 
-      function gg(pp) {
-        return (0, Yp.jsxs)(Yp.Fragment, {
-          children: [("cape" === pp || "nameColour" === pp) && !(0, jp.e)(Ho) && (0, Yp.jsxs)("div", {
+      function kQ(YY) {
+        return (0, IY.jsxs)(IY.Fragment, {
+          children: [("cape" === YY || "nameColour" === YY) && !(0, CY.e)(tQ) && (0, IY.jsxs)("div", {
             className: "CharCustomisationBodyHeader",
-            children: [(0, Yp.jsx)(Rp.h, {}), cp((0, Rp.t)(Date.now()).unlockWithKey), wo && (0, Yp.jsx)(Sp.m, {
+            children: [(0, IY.jsx)(mY.k, {}), WY((0, mY.u)(Date.now()).unlockWithKey), OQ && (0, IY.jsx)(LY.n, {
               onClick: () => {
-                tp()
+                XY()
               },
-              children: cp("general:getItNow")
+              children: WY("general:getItNow")
             })]
-          }), "characters" === pp && og(), "emote" === pp && (0, Yp.jsx)(Bo, {
-            emotes: Po.get("emote"),
-            equippedEmoteIds: (0, Kp.t)(Co.current.emote, Wo, Go),
-            ownedPacks: Wo,
-            onUpdateLoadout: pp => {
-              const op = (0, rp.k)(pp);
-              var gp;
-              Co.current = {
-                ...Co.current,
-                emote: op
-              }, Gp.setPlayerCosmetics("emote", op), Pp(), gp = op, ko.current = gp, null !== Lo.current && clearTimeout(Lo.current), Lo.current = setTimeout(Mo, 350)
+          }), "characters" === YY && JQ(), "emote" === YY && (0, IY.jsx)(VQ, {
+            emotes: WQ.get("emote"),
+            equippedEmoteIds: (0, SY.v)(CQ.current.emote, zQ, uQ),
+            ownedPacks: zQ,
+            onUpdateLoadout: YY => {
+              const QY = (0, eY.j)(YY);
+              var bY;
+              CQ.current = {
+                ...CQ.current,
+                emote: QY
+              }, tY.setPlayerCosmetics("emote", QY), UY(), bY = QY, cQ.current = bY, null !== jQ.current && clearTimeout(jQ.current), jQ.current = setTimeout(hQ, 350)
             },
-            onEmoteSelected: pp => {
-              qo(pp), Io({
+            onEmoteSelected: YY => {
+              fQ(YY), yQ({
                 kind: "piece",
-                bZ: "emote",
-                jZ: pp
+                Yl: "emote",
+                Ql: YY
               })
             },
             onEquipPreviewSkin: () => {
-              ! function(pp, op) {
-                for (const gp of lp.n)(0, Up.k)(gp) && pp(gp, "skin" === gp ? "skin_preview" : `${gp}_none`, !1);
-                op()
-              }(no, Pp)
+              ! function(YY, QY) {
+                for (const bY of ZY.q)(0, KY.i)(bY) && YY(bY, "skin" === bY ? "skin_preview" : `${bY}_none`, !1);
+                QY()
+              }(wQ, UY)
             }
-          }), "characters" !== pp && "emote" !== pp && (op = pp, (0, Yp.jsxs)(Yp.Fragment, {
-            children: [!1, (0, Yp.jsx)("div", {
-              className: Ip()("CharCustomisationSectionItems", {
-                CharCustomisationSectionItemsWide: "profileEffect" === op
+          }), "characters" !== YY && "emote" !== YY && (QY = YY, (0, IY.jsxs)(IY.Fragment, {
+            children: [!1, (0, IY.jsx)("div", {
+              className: pY()("CharCustomisationSectionItems", {
+                CharCustomisationSectionItemsWide: "profileEffect" === QY
               }),
-              children: Po.get(op).map((pp => {
+              children: WQ.get(QY).map((YY => {
                 let {
-                  jZ: gp,
-                  hasColours: Zp
-                } = pp;
-                return pg(op, gp, Zp)
+                  Ql: bY,
+                  hasColours: lY
+                } = YY;
+                return SQ(QY, bY, lY)
               }))
             })]
           }))]
         });
-        var op
+        var QY
       }
-      return (0, Yp.jsx)("div", {
+      return (0, IY.jsx)("div", {
         className: "CharCustomisationBody",
-        children: (0, Yp.jsxs)("div", {
+        children: (0, IY.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: [(0, Yp.jsx)("div", {
-            ref: So,
+          children: [(0, IY.jsx)("div", {
+            ref: DQ,
             className: "CharCustomisPartSelectorWrapper",
-            ...Ro,
-            children: Bp.map((pp => (0, Yp.jsxs)("section", {
-              ref: Ao(pp),
-              className: Ip()("CharCustomisationSection", {
-                CharCustomisationSectionPending: !Fo(pp)
+            ...GQ,
+            children: yY.map((YY => (0, IY.jsxs)("section", {
+              ref: LQ(YY),
+              className: pY()("CharCustomisationSection", {
+                CharCustomisationSectionPending: !AQ(YY)
               }),
-              children: [(0, Yp.jsxs)("h3", {
+              children: [(0, IY.jsxs)("h3", {
                 className: "CharCustomisationSectionHeading SmallTextBold",
-                children: [(0, Yp.jsx)(kp.e, {
-                  name: qp.L[pp]
-                }), cp(qp.M[pp])]
-              }), Fo(pp) && gg(pp)]
-            }, pp)))
-          }), (0, Yp.jsxs)("div", {
+                children: [(0, IY.jsx)(dY.e, {
+                  name: oY.G[YY]
+                }), WY(oY.K[YY])]
+              }), AQ(YY) && kQ(YY)]
+            }, YY)))
+          }), (0, IY.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [yo && (0, Yp.jsx)("div", {
+            children: [mQ && (0, IY.jsx)("div", {
               className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, Yp.jsx)(Xp.d, {
+              children: (0, IY.jsx)(iY.e, {
                 cosmetics: {
-                  ...Co.current,
-                  ...hp
+                  ...CQ.current,
+                  ...aY
                 }
               })
-            }), !yo && (0, Yp.jsx)(Ap.CharacterPreview, {
-              ref: vo,
-              forcedCosmetics: hp,
-              vD: jo.id,
-              emotePlaySeq: jo.seq,
-              nametag: xo,
+            }), !mQ && (0, IY.jsx)(rY.CharacterPreview, {
+              ref: eQ,
+              forcedCosmetics: aY,
+              BB: ZQ.id,
+              emotePlaySeq: ZQ.seq,
+              nametag: NQ,
               onReady: () => {
-                for (const pp of lp.n) no(pp, Co.current[pp], !1)
+                for (const YY of ZY.q) wQ(YY, CQ.current[YY], !1)
               },
-              onDrawn: pp => {
-                var op, gp;
-                const Zp = null === (op = vo.current) || void 0 === op || null === (gp = op.getDevTools()) || void 0 === gp ? void 0 : gp.canvas(),
-                  Tp = (pp, op) => 0 === Object.keys(To.current).length && JSON.stringify(Gp.getPlayerCosmetics()) === pp && Jo.current.seq === op.seq && null === Jo.current.id,
-                  Dp = JSON.stringify(Gp.getPlayerCosmetics()),
-                  ap = Jo.current;
-                if (!zp.j || !pp || void 0 === Zp || !Tp(Dp, ap)) return;
-                const Bp = (0, Op.e)(Gp),
-                  Ip = vo.current.hideNametag();
-                (0, Op.d)(Zp, Bp, (() => Tp(Dp, ap))).catch((pp => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", pp)
-                })).finally(Ip)
+              onDrawn: YY => {
+                var QY, bY;
+                const lY = null === (QY = eQ.current) || void 0 === QY || null === (bY = QY.getDevTools()) || void 0 === bY ? void 0 : bY.canvas(),
+                  HY = (YY, QY) => 0 === Object.keys(lQ.current).length && JSON.stringify(tY.getPlayerCosmetics()) === YY && rQ.current.seq === QY.seq && null === rQ.current.id,
+                  BY = JSON.stringify(tY.getPlayerCosmetics()),
+                  VY = rQ.current;
+                if (!vY.k || !YY || void 0 === lY || !HY(BY, VY)) return;
+                const yY = (0, qY.f)(tY),
+                  pY = eQ.current.hideNametag();
+                (0, qY.d)(lY, yY, (() => HY(BY, VY))).catch((YY => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", YY)
+                })).finally(pY)
               },
               onSetupFailed: () => {
-                so(!0)
+                PQ(!0)
               }
-            }), null !== fo && (0, Yp.jsx)(bo, {
-              bZ: fo.bZ,
-              jZ: fo.jZ,
-              colourGroup: eo,
-              onPickColour: pp => {
-                No(fo, pp)
+            }), null !== XQ && (0, IY.jsx)(pQ, {
+              Yl: XQ.Yl,
+              Ql: XQ.Ql,
+              colourGroup: aQ,
+              onPickColour: YY => {
+                RQ(XQ, YY)
               }
-            }), null !== Ko && (0, Yp.jsx)("div", {
+            }), null !== TQ && (0, IY.jsx)("div", {
               className: "CharCustomisationPreviewActions",
-              children: (0, Yp.jsx)(io, {
-                get: Ko
+              children: (0, IY.jsx)(oQ, {
+                get: TQ
               })
             })]
           })]
@@ -1074,54 +1074,54 @@ export const modules = {
       })
     }))
   },
-  38470: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op
+  38605: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => qY
     });
-    var Zp = gp(2611),
-      Tp = gp(2011);
-    const zp = new class {
+    var lY = bY(2547),
+      HY = bY(1956);
+    const vY = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(pp, op) {
-        pp !== this.userContext && this.sendHeld(), this.userContext = pp;
-        for (const [Zp, Tp] of op) this.pending.set(Zp, Tp);
+      save(YY, QY) {
+        YY !== this.userContext && this.sendHeld(), this.userContext = YY;
+        for (const [lY, HY] of QY) this.pending.set(lY, HY);
         if (null !== this.timer) return;
-        const gp = this.lastSentAt + 1100 - Date.now();
-        gp <= 0 ? this.send(pp) : (this.timer = setTimeout((() => {
+        const bY = this.lastSentAt + 1100 - Date.now();
+        bY <= 0 ? this.send(YY) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), gp), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), bY), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(pp) {
-        const op = Array.from(this.pending, (pp => {
-          let [op, gp] = pp;
+      send(YY) {
+        const QY = Array.from(this.pending, (YY => {
+          let [QY, bY] = YY;
           return {
-            bZ: op,
-            jZ: gp
+            Yl: QY,
+            Ql: bY
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), Tp.d.updateCosmetics(pp, op).catch((pp => {
-          console.error("Failed to update cosmetics", pp)
+        this.pending.clear(), this.lastSentAt = Date.now(), HY.c.updateCosmetics(YY, QY).catch((YY => {
+          console.error("Failed to update cosmetics", YY)
         }))
       }
     };
 
-    function Op(pp, op) {
-      for (const [gp, Zp] of op) pp.setPlayerCosmetics(gp, Zp);
-      if (null === Zp.gameBridge.latest("connectedGame").websocketUrl) zp.save(pp, op);
+    function qY(YY, QY) {
+      for (const [bY, lY] of QY) YY.setPlayerCosmetics(bY, lY);
+      if (null === lY.gameBridge.latest("connectedGame").websocketUrl) vY.save(YY, QY);
       else
-        for (const [gp, Tp] of op) Zp.gameBridge.send("updateMyCosmetic", {
-          bZ: gp,
-          jZ: Tp
+        for (const [bY, HY] of QY) lY.gameBridge.send("updateMyCosmetic", {
+          Yl: bY,
+          Ql: HY
         })
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

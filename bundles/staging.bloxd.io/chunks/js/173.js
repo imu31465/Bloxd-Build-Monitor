@@ -1,318 +1,318 @@
 export const id = 173;
 export const ids = [173, 182];
 export const modules = {
-  42828: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp,
-      installListedShaderPack: () => lp
+  43085: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => fY,
+      installListedShaderPack: () => ZY
     });
-    var Zp = gp(9230),
-      Tp = gp(5610),
-      zp = gp(1531),
-      Op = gp(9287),
-      Dp = gp(5607),
-      ap = gp(5604),
-      Bp = gp(9314),
-      Ip = gp(9303);
-    async function lp(pp) {
-      const op = await (0, Op.loadPageShaderPackCompiler)();
-      if (null === op) return {
+    var lY = bY(9387),
+      HY = bY(5525),
+      vY = bY(1521),
+      qY = bY(9432),
+      BY = bY(5517),
+      VY = bY(5508),
+      yY = bY(9471),
+      pY = bY(9456);
+    async function ZY(YY) {
+      const QY = await (0, qY.loadPageShaderPackCompiler)();
+      if (null === QY) return {
         kind: "failed",
         reason: "compiler"
       };
-      const gp = await bp(pp, op);
-      return "failed" === gp.kind ? gp : await (0, Bp.saveShaderPack)(gp.stored, op) ? ((0, ap.g)(), gp) : {
+      const bY = await fY(YY, QY);
+      return "failed" === bY.kind ? bY : await (0, yY.saveShaderPack)(bY.stored, QY) ? ((0, VY.g)(), bY) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function bp(pp, op) {
-      const gp = await async function(pp) {
+    async function fY(YY, QY) {
+      const bY = await async function(YY) {
         let {
-          packId: op,
-          sourceHash: gp
-        } = pp;
+          packId: QY,
+          sourceHash: bY
+        } = YY;
         try {
-          const pp = await fetch(`${zp.clientSideServerUrls.s3Url}/${(0,Zp.M)(op,gp)}`, {
+          const YY = await fetch(`${vY.clientSideServerUrls.s3Url}/${(0,lY.T)(QY,bY)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!pp.ok) return console.error(`Failed to download shader pack ${op} (${pp.status})`), null;
-          const Tp = await pp.json();
-          return "object" !== typeof Tp || null === Tp ? (console.error(`Shader pack ${op}'s source isn't an object`), null) : Tp
-        } catch (Tp) {
-          return console.error(`Failed to download shader pack ${op}`, Tp), null
+          if (!YY.ok) return console.error(`Failed to download shader pack ${QY} (${YY.status})`), null;
+          const HY = await YY.json();
+          return "object" !== typeof HY || null === HY ? (console.error(`Shader pack ${QY}'s source isn't an object`), null) : HY
+        } catch (HY) {
+          return console.error(`Failed to download shader pack ${QY}`, HY), null
         }
-      }(pp);
-      if (null === gp) return {
+      }(YY);
+      if (null === bY) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: Op,
-        keepCircleShadows: ap
-      } = gp;
-      if (!(0, Dp.e)(Op)) return {
+        apiVersion: qY,
+        keepCircleShadows: VY
+      } = bY;
+      if (!(0, BY.h)(qY)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const lp = (0, Tp.A)(gp.files);
-      if ("string" === typeof lp) return console.error(`A listed shader pack breaks the pack rules: ${lp}`), {
+      const ZY = (0, HY.s)(bY.files);
+      if ("string" === typeof ZY) return console.error(`A listed shader pack breaks the pack rules: ${ZY}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const bp = await (0, Ip.f)(op, lp);
-      if (!1 === (null === bp || void 0 === bp ? void 0 : bp.ok)) return {
+      const fY = await (0, pY.j)(QY, ZY);
+      if (!1 === (null === fY || void 0 === fY ? void 0 : fY.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const jp = {
-        manifest: (0, Zp.m)(pp, {
-          apiVersion: Op,
-          keepCircleShadows: ap
+      const CY = {
+        manifest: (0, lY.n)(YY, {
+          apiVersion: qY,
+          keepCircleShadows: VY
         }),
-        files: lp
+        files: ZY
       };
       return {
         kind: "loaded",
-        stored: (0, Bp.toStoredShaderPack)(jp, bp, {
-          packId: pp.packId,
-          sourceHash: pp.sourceHash
+        stored: (0, yY.toStoredShaderPack)(CY, fY, {
+          packId: YY.packId,
+          sourceHash: YY.sourceHash
         })
       }
     }
   },
-  54575: (pp, op, gp) => {
-    gp.d(op, {
-      followListingUpdates: () => qp
+  54756: (YY, QY, bY) => {
+    bY.d(QY, {
+      followListingUpdates: () => oY
     });
-    var Zp = gp(133),
-      Tp = gp(18),
-      zp = gp(2011),
-      Op = gp(1446),
-      Dp = gp(9287),
-      ap = gp(5607),
-      Bp = gp(5604),
-      Ip = gp(42828),
-      lp = gp(9314),
-      bp = gp(5617);
-    const jp = ["apiVersion", "invalid", "errors"];
-    async function qp(pp, op) {
-      const gp = await Op.userContextManager.getCurrentUserContext(),
-        qp = await zp.d.getShaderPackVersions(gp, [op.packId]),
-        Cp = function(pp, op, gp) {
-          var Zp;
-          if (void 0 === gp || "unlisted" === gp.status) return {
+    var lY = bY(139),
+      HY = bY(16),
+      vY = bY(1956),
+      qY = bY(1447),
+      BY = bY(9432),
+      VY = bY(5517),
+      yY = bY(5508),
+      pY = bY(43085),
+      ZY = bY(9471),
+      fY = bY(5536);
+    const CY = ["apiVersion", "invalid", "errors"];
+    async function oY(YY, QY) {
+      const bY = await qY.userContextManager.getCurrentUserContext(),
+        oY = await vY.c.getShaderPackVersions(bY, [QY.packId]),
+        FY = function(YY, QY, bY) {
+          var lY;
+          if (void 0 === bY || "unlisted" === bY.status) return {
             kind: "none"
           };
-          if ("banned" === gp.status) return {
+          if ("banned" === bY.status) return {
             kind: "remove"
           };
-          if (!(0, ap.e)(gp.apiVersion)) return {
+          if (!(0, VY.h)(bY.apiVersion)) return {
             kind: "none"
           };
           const {
-            sourceHash: Tp,
-            name: zp,
-            ownerName: Op,
-            description: Dp
-          } = gp;
-          return Tp !== op.sourceHash && Tp !== op.rejectedSourceHash ? {
+            sourceHash: HY,
+            name: vY,
+            ownerName: qY,
+            description: BY
+          } = bY;
+          return HY !== QY.sourceHash && HY !== QY.rejectedSourceHash ? {
             kind: "update",
-            sourceHash: Tp,
-            name: zp,
-            ownerName: Op,
-            description: Dp
-          } : zp !== pp.manifest.name || Op !== pp.manifest.author || (Dp || null) !== (null !== (Zp = pp.manifest.description) && void 0 !== Zp ? Zp : null) ? {
+            sourceHash: HY,
+            name: vY,
+            ownerName: qY,
+            description: BY
+          } : vY !== YY.manifest.name || qY !== YY.manifest.author || (BY || null) !== (null !== (lY = YY.manifest.description) && void 0 !== lY ? lY : null) ? {
             kind: "rename",
-            name: zp,
-            ownerName: Op,
-            description: Dp
+            name: vY,
+            ownerName: qY,
+            description: BY
           } : {
             kind: "none"
           }
-        }(pp, op, (0, Zp.b)(qp, op.packId));
-      if ("update" === Cp.kind && "landingPage" !== Tp.b.get("gameState")) return !1;
-      const ip = "update" === Cp.kind || "rename" === Cp.kind,
-        Up = ip ? await (0, Dp.loadPageShaderPackCompiler)() : null;
-      if (ip && null === Up) return console.warn(`Didn't follow shader pack ${op.packId}'s listing: the shader pack compiler couldn't load`), !0;
-      const rp = await async function(pp, op, gp, Zp) {
-        switch (gp.kind) {
+        }(YY, QY, (0, lY.e)(oY, QY.packId));
+      if ("update" === FY.kind && "landingPage" !== HY.d.get("gameState")) return !1;
+      const xY = "update" === FY.kind || "rename" === FY.kind,
+        KY = xY ? await (0, BY.loadPageShaderPackCompiler)() : null;
+      if (xY && null === KY) return console.warn(`Didn't follow shader pack ${QY.packId}'s listing: the shader pack compiler couldn't load`), !0;
+      const eY = await async function(YY, QY, bY, lY) {
+        switch (bY.kind) {
           case "none":
             return;
           case "remove":
             return null;
           case "rename":
             return {
-              ...pp, manifest: {
-                ...pp.manifest,
-                name: gp.name,
-                author: gp.ownerName,
-                description: gp.description || null
+              ...YY, manifest: {
+                ...YY.manifest,
+                name: bY.name,
+                author: bY.ownerName,
+                description: bY.description || null
               }
             };
           case "update": {
-            if (null === Zp) return;
+            if (null === lY) return;
             const {
-              sourceHash: Tp,
-              name: zp,
-              ownerName: Op,
-              description: Dp
-            } = gp, ap = await (0, Ip.e)({
-              packId: op.packId,
-              sourceHash: Tp,
-              name: zp,
-              ownerName: Op,
-              description: Dp
-            }, Zp);
-            if ("loaded" === ap.kind && null !== ap.stored.validation) return ap.stored;
-            const Bp = "failed" === ap.kind ? ap.reason : "no WebGPU device could check it";
-            return console.warn(`Didn't update shader pack ${op.packId}: ${Bp}`), "failed" === ap.kind && jp.includes(ap.reason) ? {
-              ...pp,
+              sourceHash: HY,
+              name: vY,
+              ownerName: qY,
+              description: BY
+            } = bY, VY = await (0, pY.e)({
+              packId: QY.packId,
+              sourceHash: HY,
+              name: vY,
+              ownerName: qY,
+              description: BY
+            }, lY);
+            if ("loaded" === VY.kind && null !== VY.stored.validation) return VY.stored;
+            const yY = "failed" === VY.kind ? VY.reason : "no WebGPU device could check it";
+            return console.warn(`Didn't update shader pack ${QY.packId}: ${yY}`), "failed" === VY.kind && CY.includes(VY.reason) ? {
+              ...YY,
               listing: {
-                ...op,
-                rejectedSourceHash: Tp
+                ...QY,
+                rejectedSourceHash: HY
               }
             } : void 0
           }
         }
-      }(pp, op, Cp, Up);
-      return void 0 === rp || (await (0, lp.replaceShaderPack)(pp, rp, Up) ? (null !== rp && rp.files === pp.files || (0, Bp.g)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, bp.c)()) === JSON.stringify(pp)))
+      }(YY, QY, FY, KY);
+      return void 0 === eY || (await (0, ZY.replaceShaderPack)(YY, eY, KY) ? (null !== eY && eY.files === YY.files || (0, yY.g)(), !0) : (console.warn("Didn't apply the shader pack listing's update: the stored pack changed or couldn't be written"), JSON.stringify(await (0, fY.g)()) === JSON.stringify(YY)))
     }
   },
-  9303: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ip,
-      e: () => jp,
-      f: () => lp
+  9456: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      f: () => CY,
+      j: () => ZY
     });
-    var Zp = gp(5583),
-      Tp = gp(9309),
-      zp = gp(9314),
-      Op = gp(5635),
-      Dp = gp(834);
-    const ap = 100,
-      Bp = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var lY = bY(5481),
+      HY = bY(9465),
+      vY = bY(9471),
+      qY = bY(5552),
+      BY = bY(789);
+    const VY = 100,
+      yY = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function Ip(pp) {
-      var op;
-      const gp = null !== (op = pp.warnings) && void 0 !== op ? op : [],
-        Zp = pp.errors.length > 0 && 0 === pp.moreErrors && pp.errors.every((pp => null !== pp.file && Bp.some((op => pp.message.includes(op))) && gp.some((op => op.file === pp.file && op.line === pp.line))));
-      return Zp ? {
-        forWarnings: Zp,
-        errors: gp,
+    function pY(YY) {
+      var QY;
+      const bY = null !== (QY = YY.warnings) && void 0 !== QY ? QY : [],
+        lY = YY.errors.length > 0 && 0 === YY.moreErrors && YY.errors.every((YY => null !== YY.file && yY.some((QY => YY.message.includes(QY))) && bY.some((QY => QY.file === YY.file && QY.line === YY.line))));
+      return lY ? {
+        forWarnings: lY,
+        errors: bY,
         warnings: []
       } : {
-        forWarnings: Zp,
-        errors: pp.errors,
-        warnings: gp
+        forWarnings: lY,
+        errors: YY.errors,
+        warnings: bY
       }
     }
 
-    function lp(pp, op, gp) {
-      let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Dp.x)();
-      return bp(pp, pp.FW(op, (0, Op.shaderPackTextures)()), gp, Zp)
+    function ZY(YY, QY, bY) {
+      let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, BY.w)();
+      return fY(YY, YY.rM(QY, (0, qY.shaderPackTextures)()), bY, lY)
     }
-    async function bp(pp, op, gp, Tp) {
-      if (op.errors.length > 0) return qp(pp, op.errors, op);
-      const zp = await
-      function(pp) {
-        return (0, Dp.c)(pp, "validate the shader pack")
-      }(Tp);
-      if (!zp) return null;
-      if (void 0 !== gp && (0, Zp.n)(gp)) return qp(pp, [], op);
-      const Op = await async function(pp) {
+    async function fY(YY, QY, bY, HY) {
+      if (QY.errors.length > 0) return oY(YY, QY.errors, QY);
+      const vY = await
+      function(YY) {
+        return (0, BY.d)(YY, "validate the shader pack")
+      }(HY);
+      if (!vY) return null;
+      if (void 0 !== bY && (0, lY.n)(bY)) return oY(YY, [], QY);
+      const qY = await async function(YY) {
         try {
-          return await pp.requestDevice()
-        } catch (op) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", op), null
+          return await YY.requestDevice()
+        } catch (QY) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", QY), null
         }
-      }(zp);
-      if (!Op) return null;
-      let ap = !1;
-      Op.lost.then((() => {
-        ap = !0
+      }(vY);
+      if (!qY) return null;
+      let VY = !1;
+      qY.lost.then((() => {
+        VY = !0
       }));
       try {
-        const gp = await Promise.all(op.validationModules.map((op => async function(pp, op, gp) {
-          op.pushErrorScope("validation");
-          const Zp = op.createShaderModule({
-              code: gp.code
+        const bY = await Promise.all(QY.validationModules.map((QY => async function(YY, QY, bY) {
+          QY.pushErrorScope("validation");
+          const lY = QY.createShaderModule({
+              code: bY.code
             }),
-            Tp = op.popErrorScope(),
+            HY = QY.popErrorScope(),
             {
-              messages: zp
-            } = await Zp.getCompilationInfo(),
-            Op = zp.filter((pp => "error" === pp.type)).map((op => pp.mapValidationMessage(gp, op))),
-            Dp = await Tp;
-          Dp && 0 === Op.length && Op.push({
+              messages: vY
+            } = await lY.getCompilationInfo(),
+            qY = vY.filter((YY => "error" === YY.type)).map((QY => YY.mapValidationMessage(bY, QY))),
+            BY = await HY;
+          BY && 0 === qY.length && qY.push({
             file: null,
             line: 0,
-            message: Dp.message,
-            variants: [gp.key]
+            message: BY.message,
+            variants: [bY.key]
           });
-          return Op
-        }(pp, Op, op))));
-        return ap ? null : qp(pp, pp.wW(gp.flat()), op)
-      } catch (Bp) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", Bp), null
+          return qY
+        }(YY, qY, QY))));
+        return VY ? null : oY(YY, YY.gM(bY.flat()), QY)
+      } catch (yY) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", yY), null
       } finally {
-        Op.destroy()
+        qY.destroy()
       }
     }
-    async function jp(pp, op) {
-      var gp, Zp;
-      let ap = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => op.FW((0, zp.storedShaderPackFiles)(pp), (0, Op.shaderPackTextures)());
-      if (!(0, zp.shaderPackNeedsCheck)(pp, op) || (0, zp.isOtherApiVersion)(pp) || null !== (gp = pp.validation) && void 0 !== gp && gp.failedInGame) return pp;
-      const Bp = await bp(op, ap(), (0, Tp.shippedPresetOf)(pp), (0, Dp.x)());
-      if (!Bp) return pp;
-      const Ip = !1 === (null === (Zp = pp.validation) || void 0 === Zp ? void 0 : Zp.ok) && !pp.validation.fromRecheck,
-        lp = {
-          ...pp,
-          validation: Ip ? Bp : {
-            ...Bp,
+    async function CY(YY, QY) {
+      var bY, lY;
+      let VY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => QY.rM((0, vY.storedShaderPackFiles)(YY), (0, qY.shaderPackTextures)());
+      if (!(0, vY.shaderPackNeedsCheck)(YY, QY) || (0, vY.isOtherApiVersion)(YY) || null !== (bY = YY.validation) && void 0 !== bY && bY.failedInGame) return YY;
+      const yY = await fY(QY, VY(), (0, HY.shippedPresetOf)(YY), (0, BY.w)());
+      if (!yY) return YY;
+      const pY = !1 === (null === (lY = YY.validation) || void 0 === lY ? void 0 : lY.ok) && !YY.validation.fromRecheck,
+        ZY = {
+          ...YY,
+          validation: pY ? yY : {
+            ...yY,
             fromRecheck: !0
           }
         };
-      return await (0, zp.replaceShaderPack)(pp, lp, op) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), lp
+      return await (0, vY.replaceShaderPack)(YY, ZY, QY) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), ZY
     }
 
-    function qp(pp, op, gp) {
+    function oY(YY, QY, bY) {
       return {
-        headerVersion: (0, zp.pageShaderPackValidationVersion)(pp),
-        ok: 0 === op.length,
-        errors: op.slice(0, ap),
-        moreErrors: Math.max(0, op.length - ap),
-        offInStrict: gp.offInStrict,
-        warnings: gp.warnings
+        headerVersion: (0, vY.pageShaderPackValidationVersion)(YY),
+        ok: 0 === QY.length,
+        errors: QY.slice(0, VY),
+        moreErrors: Math.max(0, QY.length - VY),
+        offInStrict: bY.offInStrict,
+        warnings: bY.warnings
       }
     }
   },
-  9230: (pp, op, gp) => {
-    gp.d(op, {
-      A: () => Dp,
-      B: () => Op,
-      F: () => Zp,
-      I: () => bp,
-      L: () => Ip,
-      M: () => vp,
-      Q: () => lp,
-      T: () => Bp,
-      b: () => Cp,
-      d: () => Up,
-      e: () => ip,
-      i: () => jp,
-      j: () => Vp,
-      m: () => qp,
-      q: () => Rp,
-      r: () => ap,
-      t: () => Tp,
-      v: () => Sp,
-      w: () => zp
+  9387: (YY, QY, bY) => {
+    bY.d(QY, {
+      A: () => LY,
+      E: () => vY,
+      F: () => BY,
+      H: () => qY,
+      I: () => lY,
+      M: () => fY,
+      P: () => pY,
+      T: () => AY,
+      V: () => ZY,
+      X: () => yY,
+      b: () => FY,
+      d: () => KY,
+      f: () => xY,
+      g: () => CY,
+      j: () => GY,
+      n: () => oY,
+      q: () => mY,
+      s: () => VY,
+      w: () => HY
     });
-    const Zp = ["forest", "desert", "water", "night", "cave"];
-    const Tp = {
+    const lY = ["forest", "desert", "water", "night", "cave"];
+    const HY = {
         full: {
           width: 3840,
           height: 2160
@@ -326,59 +326,59 @@ export const modules = {
           height: 360
         }
       },
-      zp = ["popular", "updated", "newest"],
-      Op = 3,
-      Dp = 32,
-      ap = 300;
+      vY = ["popular", "updated", "newest"],
+      qY = 3,
+      BY = 32,
+      VY = 300;
 
-    function Bp(pp, op) {
-      return pp.slice(0, op).replace(/[\uD800-\uDBFF]$/, "")
+    function yY(YY, QY) {
+      return YY.slice(0, QY).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Ip = 64,
-      lp = 512,
-      bp = 18e5;
+    const pY = 64,
+      ZY = 512,
+      fY = 18e5;
 
-    function jp(pp) {
-      const op = pp,
-        gp = null === op || void 0 === op ? void 0 : op.files;
-      return "number" === typeof(null === op || void 0 === op ? void 0 : op.apiVersion) && "string" === typeof op.name && (null === op.author || "string" === typeof op.author) && (void 0 === op.keepCircleShadows || "boolean" === typeof op.keepCircleShadows) && "object" === typeof gp && null !== gp && Object.values(gp).every((pp => "string" === typeof pp))
+    function CY(YY) {
+      const QY = YY,
+        bY = null === QY || void 0 === QY ? void 0 : QY.files;
+      return "number" === typeof(null === QY || void 0 === QY ? void 0 : QY.apiVersion) && "string" === typeof QY.name && (null === QY.author || "string" === typeof QY.author) && (void 0 === QY.keepCircleShadows || "boolean" === typeof QY.keepCircleShadows) && "object" === typeof bY && null !== bY && Object.values(bY).every((YY => "string" === typeof YY))
     }
 
-    function qp(pp, op) {
+    function oY(YY, QY) {
       return {
-        apiVersion: op.apiVersion,
-        name: pp.name,
-        author: pp.ownerName,
-        description: pp.description || null,
-        keepCircleShadows: !0 === op.keepCircleShadows
+        apiVersion: QY.apiVersion,
+        name: YY.name,
+        author: YY.ownerName,
+        description: YY.description || null,
+        keepCircleShadows: !0 === QY.keepCircleShadows
       }
     }
-    const Cp = "Bloxdhub",
-      ip = "https://bloxdhub.com/shaders";
+    const FY = "Bloxdhub",
+      xY = "https://bloxdhub.com/shaders";
 
-    function Up(pp) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(pp)}`
+    function KY(YY) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(YY)}`
     }
-    const rp = "Screenshot generation failed.",
-      dp = "Its screenshots couldn't be generated:";
+    const eY = "Screenshot generation failed.",
+      DY = "Its screenshots couldn't be generated:";
 
-    function Vp(pp) {
-      var op;
-      return pp === rp || null !== (op = null === pp || void 0 === pp ? void 0 : pp.startsWith(dp)) && void 0 !== op && op
-    }
-
-    function vp(pp, op) {
-      return `shaderPacks/${pp}/${op}.json`
+    function GY(YY) {
+      var QY;
+      return YY === eY || null !== (QY = null === YY || void 0 === YY ? void 0 : YY.startsWith(DY)) && void 0 !== QY && QY
     }
 
-    function Sp(pp, op, gp, Zp) {
-      return null === op.renderId ? Rp(pp, op.baselineVersion, gp, Zp) : `${pp}/${function(pp,op,gp,Zp){return`shaderPacks/${pp}/${op}/${gp}-${Zp}.webp`}(op.packId,op.renderId,gp,Zp)}`
+    function AY(YY, QY) {
+      return `shaderPacks/${YY}/${QY}.json`
     }
 
-    function Rp(pp, op, gp, Zp) {
-      return `${pp}/${function(pp,op,gp){return`shaderPacks/baseline/${pp}/${op}-${gp}.webp`}(op,gp,Zp)}`
+    function LY(YY, QY, bY, lY) {
+      return null === QY.renderId ? mY(YY, QY.baselineVersion, bY, lY) : `${YY}/${function(YY,QY,bY,lY){return`shaderPacks/${YY}/${QY}/${bY}-${lY}.webp`}(QY.packId,QY.renderId,bY,lY)}`
+    }
+
+    function mY(YY, QY, bY, lY) {
+      return `${YY}/${function(YY,QY,bY){return`shaderPacks/baseline/${YY}/${QY}-${bY}.webp`}(QY,bY,lY)}`
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

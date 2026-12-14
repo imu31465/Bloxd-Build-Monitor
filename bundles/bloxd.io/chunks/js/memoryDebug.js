@@ -1,166 +1,166 @@
 export const id = 53;
 export const ids = [53];
 export const modules = {
-  7318: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      startMemoryDebug: () => Rp
+  7372: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      startMemoryDebug: () => mY
     });
-    var Zp = gp(3339),
-      Tp = gp(1735);
-    const zp = 6e4,
-      Op = 5,
-      Dp = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const ap = 900,
-      Bp = 30;
-    const Ip = 2e3,
-      lp = 20,
-      bp = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class jp {
-      constructor(pp) {
-        this.startMs = pp, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var lY = bY(3224),
+      HY = bY(1688);
+    const vY = 6e4,
+      qY = 5,
+      BY = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const VY = 900,
+      yY = 30;
+    const pY = 2e3,
+      ZY = 20,
+      fY = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class CY {
+      constructor(YY) {
+        this.startMs = YY, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(pp) {
+      sample(YY) {
         this.samples++;
-        for (const gp of bp) {
-          const Zp = qp(pp[gp]);
-          var op;
-          if (null !== Zp) this.peak.set(gp, Math.max(null !== (op = this.peak.get(gp)) && void 0 !== op ? op : Zp, Zp))
+        for (const bY of fY) {
+          const lY = oY(YY[bY]);
+          var QY;
+          if (null !== lY) this.peak.set(bY, Math.max(null !== (QY = this.peak.get(bY)) && void 0 !== QY ? QY : lY, lY))
         }
       }
-      inGame(pp, op) {
-        this.sample(op), null === this.inGameMs && (this.inGameMs = pp, this.inGameFootprintMiB = qp(op.footprintMiB), this.inGameGpuMiB = qp(op.gpuMiB))
+      inGame(YY, QY) {
+        this.sample(QY), null === this.inGameMs && (this.inGameMs = YY, this.inGameFootprintMiB = oY(QY.footprintMiB), this.inGameGpuMiB = oY(QY.gpuMiB))
       }
-      due(pp) {
-        return null !== this.inGameMs ? pp - this.inGameMs >= 6e4 ? "settled" : null : pp - this.startMs >= 3e5 ? "unplayable" : null
+      due(YY) {
+        return null !== this.inGameMs ? YY - this.inGameMs >= 6e4 ? "settled" : null : YY - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(pp, op) {
-        const gp = [`join peak (${pp}): joinS=${Cp(op-this.startMs)}`];
-        null !== this.inGameMs && gp.push(`inGameS=${Cp(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && gp.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && gp.push(`inGameGpuMiB=${this.inGameGpuMiB}`), gp.push(`samples=${this.samples}`);
-        for (const Zp of bp) {
-          const pp = this.peak.get(Zp);
-          void 0 !== pp && gp.push(`${Zp}=${pp}`)
+      line(YY, QY) {
+        const bY = [`join peak (${YY}): joinS=${FY(QY-this.startMs)}`];
+        null !== this.inGameMs && bY.push(`inGameS=${FY(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && bY.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && bY.push(`inGameGpuMiB=${this.inGameGpuMiB}`), bY.push(`samples=${this.samples}`);
+        for (const lY of fY) {
+          const YY = this.peak.get(lY);
+          void 0 !== YY && bY.push(`${lY}=${YY}`)
         }
-        return gp.join(" ")
+        return bY.join(" ")
       }
     }
 
-    function qp(pp) {
-      return "number" === typeof pp && Number.isFinite(pp) ? pp : null
+    function oY(YY) {
+      return "number" === typeof YY && Number.isFinite(YY) ? YY : null
     }
 
-    function Cp(pp) {
-      return Math.round(pp / 100) / 10
+    function FY(YY) {
+      return Math.round(YY / 100) / 10
     }
-    var ip = gp(18),
-      Up = gp(1259),
-      rp = gp(20);
-    const dp = [];
-    let Vp = 0,
-      vp = null,
-      Sp = 0;
+    var xY = bY(16),
+      KY = bY(1254),
+      eY = bY(18);
+    const DY = [];
+    let GY = 0,
+      AY = null,
+      LY = 0;
 
-    function Rp() {
-      (0, Tp.p)() && (0, Tp.u)(yp), Ap(), setInterval(Ap, zp),
+    function mY() {
+      (0, HY.r)() && (0, HY.y)(jY), rY(), setInterval(rY, vY),
         function() {
-          let pp = ip.b.get("gameState");
-          (0, ip.h)(pp) && Jp();
-          rp.e.subscribe("appManagerUpdated|gameState", (op => {
-            const gp = function(pp, op, gp, Zp) {
-              return Zp.loading(op) && !Zp.loading(pp) ? gp ? "restart" : "start" : gp ? Zp.inGame(op) ? "inGame" : Zp.loading(op) ? null : "end" : null
-            }(pp, op, null !== vp, sp);
-            if (pp = op, "restart" !== gp && "end" !== gp || Lp("left"), "start" === gp || "restart" === gp) Jp();
-            else if ("inGame" === gp) {
-              var Zp;
-              null === (Zp = vp) || void 0 === Zp || Zp.peak.inGame(performance.now(), Fp().snapshot)
+          let YY = xY.d.get("gameState");
+          (0, xY.j)(YY) && hY();
+          eY.n.subscribe("appManagerUpdated|gameState", (QY => {
+            const bY = function(YY, QY, bY, lY) {
+              return lY.loading(QY) && !lY.loading(YY) ? bY ? "restart" : "start" : bY ? lY.inGame(QY) ? "inGame" : lY.loading(QY) ? null : "end" : null
+            }(YY, QY, null !== AY, cY);
+            if (YY = QY, "restart" !== bY && "end" !== bY || wY("left"), "start" === bY || "restart" === bY) hY();
+            else if ("inGame" === bY) {
+              var lY;
+              null === (lY = AY) || void 0 === lY || lY.peak.inGame(performance.now(), PY().snapshot)
             }
           }))
         }()
     }
 
-    function Fp() {
-      var pp;
+    function PY() {
+      var YY;
       const {
-        client: op,
-        playedS: gp,
-        snapshot: Tp
-      } = (0, Up.s)(), zp = null !== (pp = Tp.wasmMainMiB) && void 0 !== pp ? pp : function() {
+        client: QY,
+        playedS: bY,
+        snapshot: HY
+      } = (0, KY.u)(), vY = null !== (YY = HY.wasmMainMiB) && void 0 !== YY ? YY : function() {
         try {
-          return (0, Up._)((0, Zp.o)().buffer.byteLength)
+          return (0, KY.cb)((0, lY.n)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: op,
-        playedS: gp,
+        client: QY,
+        playedS: bY,
         hidden: document.hidden,
         snapshot: {
-          ...Tp,
-          wasmMainMiB: zp
+          ...HY,
+          wasmMainMiB: vY
         }
       }
     }
 
-    function Ap() {
-      const pp = Fp(),
-        op = function(pp) {
+    function rY() {
+      const YY = PY(),
+        QY = function(YY) {
           let {
-            client: op,
-            playedS: gp,
-            hidden: Zp,
-            snapshot: Tp
-          } = pp;
-          const zp = [`client=${null!==op&&void 0!==op?op:"none"}`];
-          null !== gp && zp.push(`playedS=${gp}`);
-          const Op = Tp.pageAgeS;
-          "number" === typeof Op && zp.push(`pageAgeS=${Op}`), zp.push("hidden=" + (Zp ? 1 : 0));
-          for (const ap of Dp) {
-            const pp = Tp[ap];
-            "number" === typeof pp && Number.isFinite(pp) && zp.push(`${ap}=${pp}`)
+            client: QY,
+            playedS: bY,
+            hidden: lY,
+            snapshot: HY
+          } = YY;
+          const vY = [`client=${null!==QY&&void 0!==QY?QY:"none"}`];
+          null !== bY && vY.push(`playedS=${bY}`);
+          const qY = HY.pageAgeS;
+          "number" === typeof qY && vY.push(`pageAgeS=${qY}`), vY.push("hidden=" + (lY ? 1 : 0));
+          for (const VY of BY) {
+            const YY = HY[VY];
+            "number" === typeof YY && Number.isFinite(YY) && vY.push(`${VY}=${YY}`)
           }
-          return zp.join(" ")
-        }(pp);
-      if (!(0, Tp.p)()) return void(0, Tp.l)("memory", op);
-      dp.push(op);
-      const gp = Vp < Bp && function(pp) {
+          return vY.join(" ")
+        }(YY);
+      if (!(0, HY.r)()) return void(0, HY.j)("memory", QY);
+      DY.push(QY);
+      const bY = GY < yY && function(YY) {
         let {
-          client: op,
-          playedS: gp,
-          hidden: Zp,
-          snapshot: Tp
-        } = pp;
-        return "home" === op && !0 === Tp.afterJoin && !Zp && null !== gp && gp < ap
-      }(pp);
-      gp && Vp++, (gp || dp.length >= Op) && yp()
+          client: QY,
+          playedS: bY,
+          hidden: lY,
+          snapshot: HY
+        } = YY;
+        return "home" === QY && !0 === HY.afterJoin && !lY && null !== bY && bY < VY
+      }(YY);
+      bY && GY++, (bY || DY.length >= qY) && jY()
     }
 
-    function yp() {
-      for (const pp of dp.splice(0))(0, Tp.l)("memory", pp)
+    function jY() {
+      for (const YY of DY.splice(0))(0, HY.j)("memory", YY)
     }
-    const sp = {
-      loading: ip.h,
-      inGame: pp => "inGame" === pp
+    const cY = {
+      loading: xY.j,
+      inGame: YY => "inGame" === YY
     };
 
-    function Jp() {
-      if (Sp >= lp) return;
-      const pp = new jp(performance.now());
-      pp.sample(Fp().snapshot);
-      const op = setInterval((() => {
-        pp.sample(Fp().snapshot);
-        const op = pp.due(performance.now());
-        null !== op && Lp(op)
-      }), Ip);
-      vp = {
-        peak: pp,
-        timer: op
+    function hY() {
+      if (LY >= ZY) return;
+      const YY = new CY(performance.now());
+      YY.sample(PY().snapshot);
+      const QY = setInterval((() => {
+        YY.sample(PY().snapshot);
+        const QY = YY.due(performance.now());
+        null !== QY && wY(QY)
+      }), pY);
+      AY = {
+        peak: YY,
+        timer: QY
       }
     }
 
-    function Lp(pp) {
-      null !== vp && (clearInterval(vp.timer), Sp++, (0, Tp.l)("memory", vp.peak.line(pp, performance.now())), vp = null)
+    function wY(YY) {
+      null !== AY && (clearInterval(AY.timer), LY++, (0, HY.j)("memory", AY.peak.line(YY, performance.now())), AY = null)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

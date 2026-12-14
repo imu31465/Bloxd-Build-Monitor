@@ -1,1168 +1,1168 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  38600: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      LegacyEverythingMenu: () => rO
+  38725: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      LegacyEverythingMenu: () => Fq
     });
-    var Zp = gp(64),
-      Tp = gp(79),
-      zp = gp(18),
-      Op = gp(1954),
-      Dp = gp(1614),
-      ap = gp(1977),
-      Bp = gp(38201),
-      Ip = gp(6654),
-      lp = gp(1521),
-      bp = gp(848),
-      jp = gp(1803),
-      qp = gp(6177),
-      Cp = gp(432),
-      ip = gp(6254),
-      Up = gp(38207),
-      rp = gp(1396),
-      dp = gp.n(rp),
-      Vp = gp(1875),
-      vp = gp(2823),
-      Sp = gp(1432),
-      Rp = gp(1620);
+    var lY = bY(64),
+      HY = bY(84),
+      vY = bY(16),
+      qY = bY(1900),
+      BY = bY(1593),
+      VY = bY(1929),
+      yY = bY(38365),
+      pY = bY(6682),
+      ZY = bY(1517),
+      fY = bY(802),
+      CY = bY(1760),
+      oY = bY(6057),
+      FY = bY(438),
+      xY = bY(6159),
+      KY = bY(38374),
+      eY = bY(1391),
+      DY = bY.n(eY),
+      GY = bY(1813),
+      AY = bY(2750),
+      LY = bY(1436),
+      mY = bY(1418);
 
-    function Fp(pp) {
-      return !!pp.iconElement || !!pp.faIcon
+    function PY(YY) {
+      return !!YY.iconElement || !!YY.faIcon
     }
 
-    function Ap(pp) {
+    function rY(YY) {
       let {
-        items: op,
-        link: gp,
-        onClick: Zp,
-        selectedItemId: Tp,
-        className: zp,
-        padStartsOnTab: Dp = !0
-      } = pp;
+        items: QY,
+        link: bY,
+        onClick: lY,
+        selectedItemId: HY,
+        className: vY,
+        padStartsOnTab: BY = !0
+      } = YY;
       const {
-        t: ap
-      } = (0, lp.D)(), Bp = (0, Sp.i)(), Ip = [];
-      for (const Op of op) {
-        var bp;
-        const pp = Ip[Ip.length - 1];
-        var jp;
-        if (pp && pp.title === (null !== (bp = Op.section) && void 0 !== bp ? bp : null)) pp.items.push(Op);
-        else Ip.push({
-          title: null !== (jp = Op.section) && void 0 !== jp ? jp : null,
-          items: [Op]
+        t: VY
+      } = (0, ZY.B)(), yY = (0, LY.t)(), pY = [];
+      for (const qY of QY) {
+        var fY;
+        const YY = pY[pY.length - 1];
+        var CY;
+        if (YY && YY.title === (null !== (fY = qY.section) && void 0 !== fY ? fY : null)) YY.items.push(qY);
+        else pY.push({
+          title: null !== (CY = qY.section) && void 0 !== CY ? CY : null,
+          items: [qY]
         })
       }
-      const qp = Bp && op.every(Fp);
-      return (0, Rp.jsxs)("div", {
-        className: dp()("LegacyMenuSideBarBody", zp),
+      const oY = yY && QY.every(PY);
+      return (0, mY.jsxs)("div", {
+        className: DY()("LegacyMenuSideBarBody", vY),
         "data-pad-tabs": "2",
-        children: [Ip.map(((pp, op) => {
-          var gp;
-          return (0, Rp.jsxs)("div", {
+        children: [pY.map(((YY, QY) => {
+          var bY;
+          return (0, mY.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [pp.title && (0, Rp.jsx)("div", {
+            children: [YY.title && (0, mY.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: ap(pp.title)
-            }), pp.items.map((pp => {
-              var op;
-              const gp = Fp(pp);
-              return (0, Rp.jsxs)("div", {
+              children: VY(YY.title)
+            }), YY.items.map((YY => {
+              var QY;
+              const bY = PY(YY);
+              return (0, mY.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-menu-tab": pp.id,
-                "data-pad-selected": Tp === pp.id ? "true" : void 0,
-                "data-pad-default-focus": Dp && Tp === pp.id || void 0,
-                className: dp()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: Tp === pp.id
+                "data-menu-tab": YY.id,
+                "data-pad-selected": HY === YY.id ? "true" : void 0,
+                "data-pad-default-focus": BY && HY === YY.id || void 0,
+                className: DY()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: HY === YY.id
                 }),
                 onClick: () => {
-                  Zp(pp.id)
+                  lY(YY.id)
                 },
-                children: [gp && (0, Rp.jsx)("div", {
+                children: [bY && (0, mY.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (op = pp.iconElement) && void 0 !== op ? op : (0, Rp.jsx)(Vp.e, {
-                    name: pp.faIcon
+                  children: null !== (QY = YY.iconElement) && void 0 !== QY ? QY : (0, mY.jsx)(GY.e, {
+                    name: YY.faIcon
                   })
-                }), (!Bp || !gp) && (0, Rp.jsx)("div", {
-                  children: ap(pp.title)
-                }), pp.redDot && (0, Rp.jsx)(vp.e, {
+                }), (!yY || !bY) && (0, mY.jsx)("div", {
+                  children: VY(YY.title)
+                }), YY.redDot && (0, mY.jsx)(AY.c, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, pp.id)
+              }, YY.id)
             }))]
-          }, null !== (gp = pp.title) && void 0 !== gp ? gp : op)
-        })), gp && (0, Rp.jsxs)("div", {
-          ...(0, Op.fb)(),
+          }, null !== (bY = YY.title) && void 0 !== bY ? bY : QY)
+        })), bY && (0, mY.jsxs)("div", {
+          ...(0, qY.fb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          "aria-label": qp ? ap(gp.title) : void 0,
-          title: qp ? ap(gp.title) : void 0,
-          onClick: gp.onClick,
-          children: [(0, Rp.jsx)("div", {
+          "aria-label": oY ? VY(bY.title) : void 0,
+          title: oY ? VY(bY.title) : void 0,
+          onClick: bY.onClick,
+          children: [(0, mY.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Rp.jsx)(Vp.e, {
-              name: gp.faIcon
+            children: (0, mY.jsx)(GY.e, {
+              name: bY.faIcon
             })
-          }), !qp && (0, Rp.jsx)("div", {
-            children: ap(gp.title)
-          }), !qp && (0, Rp.jsx)(Vp.e, {
+          }), !oY && (0, mY.jsx)("div", {
+            children: VY(bY.title)
+          }), !oY && (0, mY.jsx)(GY.e, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var yp = gp(38299),
-      sp = gp(3170),
-      Jp = gp(4540),
-      Lp = gp(2561),
-      kp = gp(1894),
-      Mp = gp(11817),
-      np = gp(11587),
-      Xp = gp(2707),
-      mp = gp(5540),
-      Wp = gp(106),
-      cp = gp(1437),
-      Gp = gp(3056),
-      wp = gp(5204),
-      Pp = gp(5201),
-      Hp = gp(5331);
+    var jY = bY(38447),
+      cY = bY(3059),
+      hY = bY(4485),
+      wY = bY(2506),
+      dY = bY(1843),
+      gY = bY(12001),
+      zY = bY(11803),
+      iY = bY(2623),
+      uY = bY(5431),
+      OY = bY(105),
+      WY = bY(1440),
+      tY = bY(2974),
+      EY = bY(5108),
+      UY = bY(5103),
+      NY = bY(5228);
 
-    function Yp() {
+    function IY() {
       const {
-        t: pp
-      } = (0, lp.D)(), {
-        partyInformation: op
-      } = (0, Gp.l)();
-      return (0, Rp.jsx)(Op.J, {
+        t: YY
+      } = (0, ZY.B)(), {
+        partyInformation: QY
+      } = (0, tY.k)();
+      return (0, mY.jsx)(qY.H, {
         className: "PlayWithFriendsButton SmallTextLight PlayWithFriendsButtonIconOnly",
         showPress: !0,
-        ariaLabel: pp("socialBar:playWithFriends"),
-        title: pp("socialBar:playWithFriends"),
-        analyticsClick: (0, Pp.l)("in_game_menu", null !== op),
+        ariaLabel: YY("socialBar:playWithFriends"),
+        title: YY("socialBar:playWithFriends"),
+        analyticsClick: (0, UY.j)("in_game_menu", null !== QY),
         onClick: () => {
-          (0, wp.b)()
+          (0, EY.c)()
         },
-        children: (0, Rp.jsx)(Vp.e, {
+        children: (0, mY.jsx)(GY.e, {
           name: "user-group"
         })
       })
     }
 
-    function xp() {
+    function sY() {
       const {
-        gameState: pp
-      } = (0, zp.m)(["gameState"]);
-      return "inGame" !== pp || !Wp.featureFlags.useSocialFeatures || (0, Hp.c)() ? null : (0, Rp.jsx)(Yp, {})
+        gameState: YY
+      } = (0, vY.o)(["gameState"]);
+      return "inGame" !== YY || !OY.featureFlags.useSocialFeatures || (0, NY.c)() ? null : (0, mY.jsx)(IY, {})
     }
-    var Qp = gp(4452),
-      Ep = gp(1981),
-      hp = gp(4976),
-      tp = gp(38335),
-      ep = gp(38261),
-      fp = gp(4130),
-      Kp = gp(4467),
-      Np = gp(38522),
-      po = gp(5773),
-      oo = gp(38531),
-      go = gp(4415),
-      Zo = gp(5181),
-      To = gp(1401),
-      zo = gp(1415),
-      Oo = gp(1662),
-      Do = gp(6706);
+    var nY = bY(4393),
+      MY = bY(1932),
+      aY = bY(4904),
+      XY = bY(38474),
+      TY = bY(38417),
+      RY = bY(4044),
+      SY = bY(4414),
+      JY = bY(38660),
+      kY = bY(5672),
+      YQ = bY(38665),
+      QQ = bY(4347),
+      bQ = bY(5085),
+      lQ = bY(1393),
+      HQ = bY(1406),
+      vQ = bY(1626),
+      qQ = bY(6744);
 
-    function ao(pp) {
+    function BQ(YY) {
       let {
-        columnRef: op,
-        shown: gp = !0,
-        ...Tp
-      } = pp;
-      const zp = (0, Zp.useRef)(null),
+        columnRef: QY,
+        shown: bY = !0,
+        ...HY
+      } = YY;
+      const vY = (0, lY.useRef)(null),
         {
-          before: Op,
-          after: Dp
-        } = (0, Do.e)(zp, "y");
-      return (0, Zp.useLayoutEffect)((() => {
-        const pp = zp.current,
-          op = pp.querySelector(".ActiveMenuSideBarBodyTab");
-        if (!op || 0 === pp.clientHeight) return;
-        const gp = parseFloat(getComputedStyle(pp).scrollPaddingTop) || 0,
-          Zp = pp.getBoundingClientRect(),
-          Tp = op.getBoundingClientRect();
-        Tp.top < Zp.top + gp ? pp.scrollTop -= Zp.top + gp - Tp.top : Tp.bottom > Zp.bottom - gp && (pp.scrollTop += Tp.bottom - (Zp.bottom - gp))
-      }), [Tp.selectedItemId, gp]), (0, Rp.jsxs)("div", {
-        ref: op,
+          before: qY,
+          after: BY
+        } = (0, qQ.f)(vY, "y");
+      return (0, lY.useLayoutEffect)((() => {
+        const YY = vY.current,
+          QY = YY.querySelector(".ActiveMenuSideBarBodyTab");
+        if (!QY || 0 === YY.clientHeight) return;
+        const bY = parseFloat(getComputedStyle(YY).scrollPaddingTop) || 0,
+          lY = YY.getBoundingClientRect(),
+          HY = QY.getBoundingClientRect();
+        HY.top < lY.top + bY ? YY.scrollTop -= lY.top + bY - HY.top : HY.bottom > lY.bottom - bY && (YY.scrollTop += HY.bottom - (lY.bottom - bY))
+      }), [HY.selectedItemId, bY]), (0, mY.jsxs)("div", {
+        ref: QY,
         className: "MenuSideBar MenuSidebarScrollColumn",
-        children: [(0, Rp.jsx)("div", {
-          ref: zp,
-          className: dp()("LegacyMenuSideBarBody MenuSidebarScroll", {
-            MenuSidebarScrollMoreAbove: Op,
-            MenuSidebarScrollMoreBelow: Dp
+        children: [(0, mY.jsx)("div", {
+          ref: vY,
+          className: DY()("LegacyMenuSideBarBody MenuSidebarScroll", {
+            MenuSidebarScrollMoreAbove: qY,
+            MenuSidebarScrollMoreBelow: BY
           }),
-          children: (0, Rp.jsx)(Ap, {
-            ...Tp
+          children: (0, mY.jsx)(rY, {
+            ...HY
           })
-        }), Dp && (0, Rp.jsx)("div", {
+        }), BY && (0, mY.jsx)("div", {
           className: "MenuSidebarMoreBelowCue",
           "aria-hidden": "true",
-          children: (0, Rp.jsx)(Vp.e, {
+          children: (0, mY.jsx)(GY.e, {
             name: "angle-down"
           })
         })]
       })
     }
-    var Bo = gp(3970),
-      Io = gp(1233),
-      bo = gp(4239),
-      jo = gp(4870),
-      qo = gp(2611),
-      Co = gp(4142),
-      io = gp(4145),
-      Uo = gp(2279),
-      ro = gp(1962),
-      Vo = gp(9338),
-      vo = gp(37887),
-      So = gp(4432);
+    var VQ = bY(3865),
+      yQ = bY(1231),
+      pQ = bY(4158),
+      ZQ = bY(4809),
+      fQ = bY(2547),
+      CQ = bY(4063),
+      oQ = bY(4072),
+      FQ = bY(2213),
+      xQ = bY(1914),
+      KQ = bY(9493),
+      eQ = bY(38071),
+      DQ = bY(4369);
 
-    function Ro(pp) {
+    function GQ(YY) {
       let {
-        setApplySettingsCallback: op
-      } = pp;
+        setApplySettingsCallback: QY
+      } = YY;
       const {
-        clientEscMenuOptions: gp
-      } = (0, zp.m)(["clientEscMenuOptions"]), [Tp, Dp] = (0, Zp.useState)(!1), [ap, Bp] = (0, Zp.useState)(!1), [Ip, lp] = (0, Zp.useState)(6400), [bp, jp] = (0, Zp.useState)(3600), [qp, Cp] = (0, Zp.useState)(!1), [ip, Up] = (0, Zp.useState)(!1);
+        clientEscMenuOptions: bY
+      } = (0, vY.o)(["clientEscMenuOptions"]), [HY, BY] = (0, lY.useState)(!1), [VY, yY] = (0, lY.useState)(!1), [pY, ZY] = (0, lY.useState)(6400), [fY, CY] = (0, lY.useState)(3600), [oY, FY] = (0, lY.useState)(!1), [xY, KY] = (0, lY.useState)(!1);
 
-      function rp(pp) {
-        const op = "screenshot" === pp ? Bp : Dp;
-        op(!0);
-        const gp = qp ? "normals" : ip ? "depth" : null;
-        vo.devTools.downloadScene(pp, {
-          width: Ip,
-          height: bp,
-          colouring: gp
-        }).catch((pp => {
-          console.error("Couldn't download the scene", pp)
+      function eY(YY) {
+        const QY = "screenshot" === YY ? yY : BY;
+        QY(!0);
+        const bY = oY ? "normals" : xY ? "depth" : null;
+        eQ.devTools.downloadScene(YY, {
+          width: pY,
+          height: fY,
+          colouring: bY
+        }).catch((YY => {
+          console.error("Couldn't download the scene", YY)
         })).finally((() => {
-          op(!1)
+          QY(!1)
         }))
       }
-      return (0, Rp.jsxs)("div", {
+      return (0, mY.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, Rp.jsxs)("div", {
+        children: [(0, mY.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, Rp.jsx)("div", {
+          children: [(0, mY.jsx)("div", {
             className: "SettingLabel",
             children: "Console logs"
-          }), (0, Rp.jsx)(Op.d, {
-            onClick: So.h,
+          }), (0, mY.jsx)(qY.e, {
+            onClick: DQ.f,
             children: "Open Console"
           })]
-        }), (0, Rp.jsx)(Vo.d, {
+        }), (0, mY.jsx)(KQ.c, {
           label: "Disable Ambient Occlusion",
-          checked: gp.disableAmbientOcclusion,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              disableAmbientOcclusion: pp
-            }), op((() => Vo.m))
+          checked: bY.disableAmbientOcclusion,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              disableAmbientOcclusion: YY
+            }), QY((() => KQ.o))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), vo.devTools.supports("ambientLight") && (0, Rp.jsx)(Vo.i, {
+        }), eQ.devTools.supports("ambientLight") && (0, mY.jsx)(KQ.k, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: gp.ambientLightIntensity,
-          onChange: pp => {
-            vo.devTools.setAmbientLightIntensity(pp).then((() => {
-              zp.b.setClientEscMenuOptions({
-                ambientLightIntensity: pp
+          initValue: bY.ambientLightIntensity,
+          onChange: YY => {
+            eQ.devTools.setAmbientLightIntensity(YY).then((() => {
+              vY.d.setClientEscMenuOptions({
+                ambientLightIntensity: YY
               })
-            })).catch((pp => {
-              console.error("Couldn't set the ambient light", pp)
+            })).catch((YY => {
+              console.error("Couldn't set the ambient light", YY)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), vo.devTools.supports("weaponRaycasts") && (0, Rp.jsx)(Vo.d, {
+        }), eQ.devTools.supports("weaponRaycasts") && (0, mY.jsx)(KQ.c, {
           label: "Show Weapon Raycasts",
-          checked: gp.showWeaponRaycasts,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              showWeaponRaycasts: pp
+          checked: bY.showWeaponRaycasts,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              showWeaponRaycasts: YY
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), (0, Rp.jsx)(Vo.d, {
+        }), (0, mY.jsx)(KQ.c, {
           label: "Hide Nametags",
-          checked: gp.hideNametags,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              hideNametags: pp
+          checked: bY.hideNametags,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              hideNametags: YY
             })
           },
           circleInfoText: "Hides nametags and the text boxes over entities, as the Hide UI key does with Hide UI Toggle on, whatever the replay viewer's Nametags box says. Stays on, across reloads, until unticked."
-        }), vo.devTools.supports("sceneDownload") && (0, Rp.jsxs)("div", {
+        }), eQ.devTools.supports("sceneDownload") && (0, mY.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Rp.jsxs)("div", {
+          children: [(0, mY.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, Rp.jsx)(Vo.d, {
+            children: [(0, mY.jsx)(KQ.c, {
               label: "Apply normal-based coloring",
-              checked: qp,
-              onClick: pp => {
-                Cp(pp), pp && Up(!1)
+              checked: oY,
+              onClick: YY => {
+                FY(YY), YY && KY(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, Rp.jsx)(Vo.d, {
+            }), (0, mY.jsx)(KQ.c, {
               label: "Apply depth-based coloring",
-              checked: ip,
-              onClick: pp => {
-                Up(pp), pp && Cp(!1)
+              checked: xY,
+              onClick: YY => {
+                KY(YY), YY && FY(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, Rp.jsxs)("div", {
+            }), (0, mY.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, Rp.jsx)(Uo.b, {
+              }), (0, mY.jsx)(FQ.b, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (pp, op) => {
-                  const gp = parseInt(pp) || 6400;
-                  lp(gp)
+                onValueChange: (YY, QY) => {
+                  const bY = parseInt(YY) || 6400;
+                  ZY(bY)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: Ip.toString()
-              }), (0, Rp.jsx)("span", {
+                defaultValue: pY.toString()
+              }), (0, mY.jsx)("span", {
                 children: "X"
-              }), (0, Rp.jsx)(Uo.b, {
+              }), (0, mY.jsx)(FQ.b, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (pp, op) => {
-                  const gp = parseInt(pp) || 3600;
-                  jp(gp)
+                onValueChange: (YY, QY) => {
+                  const bY = parseInt(YY) || 3600;
+                  CY(bY)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: bp.toString()
+                defaultValue: fY.toString()
               })]
-            }), (0, Rp.jsxs)("div", {
+            }), (0, mY.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, Rp.jsxs)(Op.d, {
+              children: [(0, mY.jsxs)(qY.e, {
                 onClick: () => {
-                  rp("screenshot")
+                  eY("screenshot")
                 },
-                disabled: ap,
-                children: [ap && (0, Rp.jsx)(ro.d, {}), "Download Screenshot"]
-              }), (0, Rp.jsxs)(Op.d, {
+                disabled: VY,
+                children: [VY && (0, mY.jsx)(xQ.d, {}), "Download Screenshot"]
+              }), (0, mY.jsxs)(qY.e, {
                 onClick: () => {
-                  rp("glb")
+                  eY("glb")
                 },
-                disabled: Tp,
-                children: [Tp && (0, Rp.jsx)(ro.d, {}), "Download GLB"]
+                disabled: HY,
+                children: [HY && (0, mY.jsx)(xQ.d, {}), "Download GLB"]
               })]
             })]
-          }), (0, Rp.jsx)("div", {
+          }), (0, mY.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    gp(37898);
-    var Fo = gp(5547),
-      Ao = gp(1446),
-      yo = gp(6889),
-      so = gp(37906),
-      Jo = gp(4733),
-      Lo = gp(4755),
-      ko = gp(2023),
-      Mo = gp(1597),
-      no = gp(804),
-      Xo = gp(2792),
-      mo = gp(2907),
-      Wo = gp(2011),
-      co = gp(441),
-      Go = gp(738),
-      wo = gp(4149),
-      Po = gp(2735),
-      Ho = gp(6478),
-      uo = gp(37912),
-      Yo = gp(37921),
-      xo = gp(6378),
-      Qo = gp(4739),
-      Eo = gp(37923),
-      ho = gp(4570),
-      to = gp(37945),
-      eo = gp(37953),
-      fo = gp(1607),
-      Ko = gp(1556),
-      No = gp(37959),
-      pg = gp(5478),
-      og = gp(4547),
-      gg = gp(4199);
+    bY(38079);
+    var AQ = bY(5443),
+      LQ = bY(1447),
+      mQ = bY(6931),
+      PQ = bY(38081),
+      rQ = bY(4695),
+      jQ = bY(4707),
+      cQ = bY(1968),
+      hQ = bY(1577),
+      wQ = bY(765),
+      dQ = bY(2700),
+      gQ = bY(2825),
+      zQ = bY(1956),
+      iQ = bY(446),
+      uQ = bY(700),
+      OQ = bY(4079),
+      WQ = bY(2651),
+      tQ = bY(6450),
+      EQ = bY(38086),
+      UQ = bY(38092),
+      NQ = bY(6325),
+      IQ = bY(4701),
+      sQ = bY(38097),
+      nQ = bY(4515),
+      MQ = bY(38113),
+      aQ = bY(38119),
+      XQ = bY(1587),
+      TQ = bY(1544),
+      RQ = bY(38123),
+      SQ = bY(5367),
+      JQ = bY(4497),
+      kQ = bY(4115);
 
-    function Zg(pp) {
+    function Yb(YY) {
       let {
-        showing: op
-      } = pp;
+        showing: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, lp.D)(), {
-        data: Zp,
-        failed: Tp
-      } = (0, og.l)(pg.f, op);
-      return 0 === (null === Zp || void 0 === Zp ? void 0 : Zp.length) || null === Zp && !Tp ? null : (0, Rp.jsxs)("div", {
+        t: bY
+      } = (0, ZY.B)(), {
+        data: lY,
+        failed: HY
+      } = (0, JQ.j)(SQ.f, QY);
+      return 0 === (null === lY || void 0 === lY ? void 0 : lY.length) || null === lY && !HY ? null : (0, mY.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, Rp.jsx)("div", {
+        children: [(0, mY.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: gp("paymentHistory:title")
-        }), null === Zp && Tp && (0, Rp.jsx)("div", {
+          children: bY("paymentHistory:title")
+        }), null === lY && HY && (0, mY.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: gp("paymentHistory:loadFailed")
-        }), null !== Zp && (0, Rp.jsx)("ul", {
+          children: bY("paymentHistory:loadFailed")
+        }), null !== lY && (0, mY.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: Zp.map((pp => (0, Rp.jsxs)("li", {
+          children: lY.map((YY => (0, mY.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, Rp.jsx)(gg.d, {
-              entry: pp
-            }), (0, Rp.jsxs)("div", {
+            children: [(0, mY.jsx)(kQ.c, {
+              entry: YY
+            }), (0, mY.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, Rp.jsx)("div", {
-                children: (0, gg.g)(gp, pp)
-              }), (0, Rp.jsxs)("div", {
+              children: [(0, mY.jsx)("div", {
+                children: (0, kQ.j)(bY, YY)
+              }), (0, mY.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(pp.at).toLocaleDateString(), "number" === typeof pp.orderId && ` \xb7 ${gp("paymentHistory:order",{orderId:pp.orderId})}`]
+                children: [new Date(YY.at).toLocaleDateString(), "number" === typeof YY.orderId && ` \xb7 ${bY("paymentHistory:order",{orderId:YY.orderId})}`]
               })]
             })]
-          }, (0, pg.b)(pp))))
+          }, (0, SQ.d)(YY))))
         })]
       })
     }
-    var Tg = gp(5136),
-      zg = gp(1571),
-      Og = gp(1840),
-      Dg = gp(1190),
-      ag = gp(1531),
-      Bg = gp(37930),
-      Ig = gp(37961),
-      lg = gp(6917);
+    var Qb = bY(5039),
+      bb = bY(1555),
+      lb = bY(1776),
+      Hb = bY(1180),
+      vb = bY(1521),
+      qb = bY(38105),
+      Bb = bY(38129),
+      Vb = bY(6963);
 
-    function bg(pp) {
+    function yb(YY) {
       let {
-        showing: op
-      } = pp;
+        showing: QY
+      } = YY;
       const {
-        userContext: gp,
-        isUserContextUpdating: Tp
-      } = (0, cp.d)(), {
-        t: Dp
-      } = (0, lp.D)(), [ap, Bp] = (0, Zp.useState)(!1), [Ip, qp] = (0, Zp.useState)(null), [Cp, ip] = (0, Zp.useState)(null), Up = (0, Zp.useRef)(op);
-      (0, Zp.useEffect)((() => (Up.current = op, () => {
-        Up.current = !1
-      })), [op]);
-      const rp = Tp || ap,
-        dp = ap || Tp && (null === Cp || void 0 === Cp ? void 0 : Cp.account) === gp.whamm;
-      return (0, Rp.jsxs)("div", {
+        userContext: bY,
+        isUserContextUpdating: HY
+      } = (0, WY.c)(), {
+        t: BY
+      } = (0, ZY.B)(), [VY, yY] = (0, lY.useState)(!1), [pY, oY] = (0, lY.useState)(null), [FY, xY] = (0, lY.useState)(null), KY = (0, lY.useRef)(QY);
+      (0, lY.useEffect)((() => (KY.current = QY, () => {
+        KY.current = !1
+      })), [QY]);
+      const eY = HY || VY,
+        DY = VY || HY && (null === FY || void 0 === FY ? void 0 : FY.account) === bY.whamm;
+      return (0, mY.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, Rp.jsxs)(Op.T, {
+        children: [(0, mY.jsxs)(qY.R, {
           onClick: async function() {
-            if (!ap) {
-              Bp(!0);
+            if (!VY) {
+              yY(!0);
               try {
-                const pp = await async function() {
-                  const [pp, op] = await Promise.all([(0, Bg.d)(), qg(gp)]);
-                  if (!Up.current) return zg.b.ok();
-                  const Zp = (0, Mo.d)(gp.getPlayerName(), !Wp.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await Og.NotificationProvider.showPromptPopup({
+                const YY = await async function() {
+                  const [YY, QY] = await Promise.all([(0, qb.c)(), Zb(bY)]);
+                  if (!KY.current) return bb.d.ok();
+                  const lY = (0, hQ.b)(bY.getPlayerName(), !OY.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await lb.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: Zp
+                          playerName: lY
                         }
                       },
-                      subtitle: (0, Rp.jsx)(Ig.f, {
-                        warning: jg(gp.hasLogin(), op),
-                        subscriptions: pp
+                      subtitle: (0, mY.jsx)(Bb.i, {
+                        warning: pb(bY.hasLogin(), QY),
+                        subscriptions: YY
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: op ? Dp("auth:deleteAccountTypedConfirm", {
-                        playerName: Zp
+                      typedConfirm: QY ? BY("auth:deleteAccountTypedConfirm", {
+                        playerName: lY
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return zg.b.ok();
-                  const Tp = await (0, Ao.postJsonWithMetricsCookiesAndJsonResponse)(`${ag.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: zp.b.get("gameState")
+                    }).getResult()) return bb.d.ok();
+                  const HY = await (0, LQ.postJsonWithMetricsCookiesAndJsonResponse)(`${vb.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: vY.d.get("gameState")
                   }, {
                     retries: 3
-                  }, gp.getMetricsCookies());
-                  if (Tp.error) return zg.b.error(Tp.error);
+                  }, bY.getMetricsCookies());
+                  if (HY.error) return bb.d.error(HY.error);
                   const {
-                    deletion: Op
-                  } = Tp;
-                  await Og.NotificationProvider.showAlertPopup({
+                    deletion: qY
+                  } = HY;
+                  await lb.NotificationProvider.showAlertPopup({
                     title: "auth:accountDeletionTitle",
-                    subtitle: (0, Rp.jsx)(Ig.b, {
-                      deletion: Op
+                    subtitle: (0, mY.jsx)(Bb.e, {
+                      deletion: qY
                     }),
                     confirmText: "general:ok"
-                  }).getResult(), (0, bp.isDiscordClient)() && (await jp.bloxdSdkManager.discordActivity()).exit("User deleted their account");
-                  return lg.b.stopRecordingHere("the player deleted their account", {
+                  }).getResult(), (0, fY.isDiscordClient)() && (await CY.bloxdSdkManager.discordActivity()).exit("User deleted their account");
+                  return Vb.d.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), ip({
-                    account: gp.whamm
-                  }), (0, yo.i)(gp.whamm, {
+                  }), xY({
+                    account: bY.whamm
+                  }), (0, mQ.f)(bY.whamm, {
                     keepStoredGuest: !0
-                  }), zg.b.ok()
-                }(), op = pp.isError() ? pp.asError().message : null;
-                qp(op)
-              } catch (pp) {
-                console.error("Failed to delete account:", pp), qp(Dp("auth:genericDeleteAccountError"))
+                  }), bb.d.ok()
+                }(), QY = YY.isError() ? YY.asError().message : null;
+                oY(QY)
+              } catch (YY) {
+                console.error("Failed to delete account:", YY), oY(BY("auth:genericDeleteAccountError"))
               }
-              Bp(!1)
+              yY(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: rp,
-          children: [dp && (0, Rp.jsx)("div", {
+          disabled: eY,
+          children: [DY && (0, mY.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, Rp.jsx)(ro.d, {})
-          }), Dp("auth:deleteAccount")]
-        }), Ip && (0, Rp.jsx)("div", {
+            children: (0, mY.jsx)(xQ.d, {})
+          }), BY("auth:deleteAccount")]
+        }), pY && (0, mY.jsx)("div", {
           className: "DeleteAccountError",
-          children: Ip
+          children: pY
         })]
       })
     }
 
-    function jg(pp, op) {
-      return (0, bp.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : pp ? "auth:deleteAccountLossWarning" : op ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function pb(YY, QY) {
+      return (0, fY.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : YY ? "auth:deleteAccountLossWarning" : QY ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function qg(pp) {
+    async function Zb(YY) {
       try {
         const {
-          accountCreatedAt: op
-        } = await (0, Dg.m)(Wo.d.getPlayerProfile(pp, {
-          lowerCaseName: pp.getPlayerName().toLowerCase()
+          accountCreatedAt: QY
+        } = await (0, Hb.h)(zQ.c.getPlayerProfile(YY, {
+          lowerCaseName: YY.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== op && Date.now() - op >= 7 * co.l
-      } catch (op) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", op), !0
+        return null !== QY && Date.now() - QY >= 7 * iQ.i
+      } catch (QY) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", QY), !0
       }
     }
-    gp(37967);
-    var Cg = gp(5230),
-      ig = gp(6346),
-      Ug = gp(6339);
+    bY(38134);
+    var fb = bY(5133),
+      Cb = bY(6284),
+      ob = bY(6281);
 
-    function rg(pp) {
+    function Fb(YY) {
       let {
-        showing: op
-      } = pp;
+        showing: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, lp.D)(), {
-        data: Zp,
-        failed: Tp
-      } = (0, og.l)(Cg.e, op), zp = null === Zp ? null : (0, Cg.g)(Zp);
-      return (0, Rp.jsxs)("div", {
+        t: bY
+      } = (0, ZY.B)(), {
+        data: lY,
+        failed: HY
+      } = (0, JQ.j)(fb.e, QY), vY = null === lY ? null : (0, fb.f)(lY);
+      return (0, mY.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, Rp.jsx)("div", {
+        children: [(0, mY.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: gp("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === zp && !Tp && (0, Rp.jsx)(ro.d, {}), null === zp && Tp && (0, Rp.jsxs)("div", {
+          children: bY("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === vY && !HY && (0, mY.jsx)(xQ.d, {}), null === vY && HY && (0, mY.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [gp("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, Rp.jsx)(Op.d, {
+          children: [bY("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, mY.jsx)(qY.e, {
             className: "SmallTextLight",
             onClick: () => {
-              Cg.e.refresh()
+              fb.e.refresh()
             },
-            children: gp("general:tryAgain")
+            children: bY("general:tryAgain")
           })]
-        }), 0 === (null === zp || void 0 === zp ? void 0 : zp.length) && (0, Rp.jsx)("div", {
+        }), 0 === (null === vY || void 0 === vY ? void 0 : vY.length) && (0, mY.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: gp("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== zp && zp.length > 0 && (0, Rp.jsx)("ul", {
+          children: bY("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== vY && vY.length > 0 && (0, mY.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: zp.map((pp => {
+          children: vY.map((YY => {
             let {
-              name: op,
-              exclusion: Zp
-            } = pp;
-            const Tp = Ug.h[Zp];
-            return (0, Rp.jsxs)("li", {
+              name: QY,
+              exclusion: lY
+            } = YY;
+            const HY = ob.i[lY];
+            return (0, mY.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: op
-              }), (0, Rp.jsx)(Op.f, {
+                children: QY
+              }), (0, mY.jsx)(qY.g, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, ig.i)(Tp, op, {
+                  (0, Cb.g)(HY, QY, {
                     chatMessage: null
                   })
                 },
-                children: gp(Ug.k[Tp].text)
+                children: bY(ob.j[HY].text)
               })]
-            }, op)
+            }, QY)
           }))
         })]
       })
     }
-    const dg = (0, Zp.memo)((function(pp) {
-      var op, gp;
+    const xb = (0, lY.memo)((function(YY) {
+      var QY, bY;
       let {
-        showing: Tp,
-        inGame: Dp
-      } = pp;
+        showing: HY,
+        inGame: BY
+      } = YY;
       const {
-        t: ap,
-        selectedLanguage: Bp
-      } = (0, lp.D)(), {
-        hideSocialLocationFrom: Ip
-      } = (0, zp.m)(["hideSocialLocationFrom"]), jp = (0, Xp.usePurchasesAllowed)(), qp = (0, Tg.i)();
-      (0, Qo.f)();
-      const Cp = (0, Bo.d)(),
+        t: VY,
+        selectedLanguage: yY
+      } = (0, ZY.B)(), {
+        hideSocialLocationFrom: pY
+      } = (0, vY.o)(["hideSocialLocationFrom"]), CY = (0, iY.usePurchasesAllowed)(), oY = (0, Qb.i)();
+      (0, IQ.j)();
+      const FY = (0, VQ.c)(),
         {
-          userContext: ip,
-          isUserContextUpdating: Up
-        } = (0, cp.d)(),
-        [rp, vp] = (0, Zp.useState)(null !== (op = ip.getPlayerName()) && void 0 !== op ? op : ""),
-        [Sp, Fp] = (0, Zp.useState)(null),
-        Ap = (0, co.mc)((0, lp.o)(Bp.code, "general:timeLeft"), ip.superRankInfo),
-        yp = null === (gp = (0, to.b)(Tp)) || void 0 === gp ? void 0 : gp.text,
-        Jp = Date.now(),
-        Lp = (0, Po.i)(Jp),
-        kp = (0, wo.u)(Jp),
-        Mp = (0, Po.e)(Jp),
-        np = (0, wo.n)(Lp.id),
+          userContext: xY,
+          isUserContextUpdating: KY
+        } = (0, WY.c)(),
+        [eY, AY] = (0, lY.useState)(null !== (QY = xY.getPlayerName()) && void 0 !== QY ? QY : ""),
+        [LY, PY] = (0, lY.useState)(null),
+        rY = (0, iQ.nc)((0, ZY.p)(yY.code, "general:timeLeft"), xY.superRankInfo),
+        jY = null === (bY = (0, MQ.e)(HY)) || void 0 === bY ? void 0 : bY.text,
+        hY = Date.now(),
+        wY = (0, WQ.j)(hY),
+        dY = (0, OQ.v)(hY),
+        gY = (0, WQ.g)(hY),
+        zY = (0, OQ.n)(wY.id),
         {
-          purchasing: mp,
-          error: Gp,
-          purchase: wp
-        } = (0, Jo.d)(Lo.c),
-        Pp = Mp && (0, Rp.jsxs)(Op.m, {
+          purchasing: uY,
+          error: tY,
+          purchase: EY
+        } = (0, rQ.d)(jQ.c),
+        UY = gY && (0, mY.jsxs)(qY.n, {
           className: "AccountSettingsHyperRankProlong",
           onClick: () => {
-            (0, ho.c)({
-              productId: kp.id,
+            (0, nQ.d)({
+              productId: dY.id,
               start: "ask",
               source: "accountSettings"
             })
           },
-          children: [(0, Rp.jsx)(wo.h, {}), ap(np.giftKey)]
+          children: [(0, mY.jsx)(OQ.k, {}), VY(zY.giftKey)]
         }),
-        Hp = (0, wo.l)(ip.getPlayerRanks(), Jp),
-        Yp = (0, wo.r)(ip.superRankInfo, Jp),
-        xp = (0, Yo.d)(),
-        Qp = (0, xo.d)(null !== Yp && void 0 !== Yp ? Yp : Jp, "superRankEnds:settingsLine"),
-        hp = Lp.id !== Go.t.id || (0, co.Dc)(ip.superRankInfo),
-        tp = hp && !Hp && (0, co.Dc)(ip.superRankInfo) ? ip.superRankInfo : null,
-        ep = Ap ? ap("general:timeLeft", {
-          time: Ap
-        }) : !(hp && jp) && yp,
-        [fp, Kp] = (0, Zp.useState)(!1),
-        [Np, po] = (0, Zp.useState)(!1),
-        oo = (0, Zp.useRef)(null),
-        go = (0, Zp.useRef)(null);
-      (0, Fo.b)(go, Dp);
-      const Zo = (0, Zp.useRef)(null),
-        zo = (0, Xo.e)({
+        NY = (0, OQ.l)(xY.getPlayerRanks(), hY),
+        IY = (0, OQ.r)(xY.superRankInfo, hY),
+        sY = (0, UQ.e)(),
+        nY = (0, NQ.e)(null !== IY && void 0 !== IY ? IY : hY, "superRankEnds:settingsLine"),
+        aY = wY.id !== uQ.r.id || (0, iQ.Hc)(xY.superRankInfo),
+        XY = aY && !NY && (0, iQ.Hc)(xY.superRankInfo) ? xY.superRankInfo : null,
+        TY = rY ? VY("general:timeLeft", {
+          time: rY
+        }) : !(aY && CY) && jY,
+        [RY, SY] = (0, lY.useState)(!1),
+        [JY, kY] = (0, lY.useState)(!1),
+        YQ = (0, lY.useRef)(null),
+        QQ = (0, lY.useRef)(null);
+      (0, AQ.c)(QQ, BY);
+      const bQ = (0, lY.useRef)(null),
+        HQ = (0, dQ.c)({
           showProgressUpdateMessage: !0,
           enabled: !0
         }),
-        Oo = ip !== Ao.NULL_USER_CONTEXT && !ip.isLoggedIn(),
-        Do = Oo && 0 !== (null === zo || void 0 === zo ? void 0 : zo.length),
-        ao = Oo && !ip.hasLogin(),
-        [Io, bo] = (0, Zp.useState)([]),
-        [jo, qo] = (0, Zp.useState)(!1),
-        Co = ip.playerHasRank("youtuber"),
-        io = (0, Zp.useCallback)((() => Wo.d.getPlayerProfile(ip, {
-          lowerCaseName: ip.getPlayerName().toLowerCase()
-        }).then((pp => {
-          bo(pp.socialLinks)
-        })).catch((pp => {
-          console.error("Failed to refresh social links", pp)
-        }))), [ip]);
+        vQ = xY !== LQ.NULL_USER_CONTEXT && !xY.isLoggedIn(),
+        qQ = vQ && 0 !== (null === HQ || void 0 === HQ ? void 0 : HQ.length),
+        BQ = vQ && !xY.hasLogin(),
+        [yQ, pQ] = (0, lY.useState)([]),
+        [ZQ, fQ] = (0, lY.useState)(!1),
+        CQ = xY.playerHasRank("youtuber"),
+        oQ = (0, lY.useCallback)((() => zQ.c.getPlayerProfile(xY, {
+          lowerCaseName: xY.getPlayerName().toLowerCase()
+        }).then((YY => {
+          pQ(YY.socialLinks)
+        })).catch((YY => {
+          console.error("Failed to refresh social links", YY)
+        }))), [xY]);
 
-      function vo(pp) {
-        pp !== rp && ((0, Mo.l)(pp) ? (pp = (0, Mo.m)(pp), Fp(ap("homePage:nameCharacters"))) : Fp(null), oo.current && (oo.current.value = pp), vp(pp))
+      function eQ(YY) {
+        YY !== eY && ((0, hQ.r)(YY) ? (YY = (0, hQ.v)(YY), PY(VY("homePage:nameCharacters"))) : PY(null), YQ.current && (YQ.current.value = YY), AY(YY))
       }
-      return (0, Zp.useEffect)((() => (!0 === Tp ? (clearInterval(Zo.current), Zo.current = setInterval(Cp, 1e3)) : clearInterval(Zo.current), () => {
-        clearInterval(Zo.current)
-      })), [Tp, Cp]), (0, Zp.useEffect)((() => {
-        var pp;
-        vp(null !== (pp = ip.getPlayerName()) && void 0 !== pp ? pp : "")
-      }), [ip]), (0, Zp.useEffect)((() => {
-        if (!Tp || !Co || Up) return;
-        let pp = !1;
-        return qo(!0), bo([]), Wo.d.getPlayerProfile(ip, {
-          lowerCaseName: ip.getPlayerName().toLowerCase()
-        }).then((op => {
-          pp || bo(op.socialLinks)
-        })).catch((pp => {
-          console.error("Failed to load social links", pp)
+      return (0, lY.useEffect)((() => (!0 === HY ? (clearInterval(bQ.current), bQ.current = setInterval(FY, 1e3)) : clearInterval(bQ.current), () => {
+        clearInterval(bQ.current)
+      })), [HY, FY]), (0, lY.useEffect)((() => {
+        var YY;
+        AY(null !== (YY = xY.getPlayerName()) && void 0 !== YY ? YY : "")
+      }), [xY]), (0, lY.useEffect)((() => {
+        if (!HY || !CQ || KY) return;
+        let YY = !1;
+        return fQ(!0), pQ([]), zQ.c.getPlayerProfile(xY, {
+          lowerCaseName: xY.getPlayerName().toLowerCase()
+        }).then((QY => {
+          YY || pQ(QY.socialLinks)
+        })).catch((YY => {
+          console.error("Failed to load social links", YY)
         })).finally((() => {
-          pp || qo(!1)
+          YY || fQ(!1)
         })), () => {
-          pp = !0
+          YY = !0
         }
-      }), [Tp, Co, Up, ip]), (0, Rp.jsxs)("div", {
+      }), [HY, CQ, KY, xY]), (0, mY.jsxs)("div", {
         className: "SettingsMenuRightInner AccountSettings",
-        children: [Dp && (0, Rp.jsx)(fo.b, {
+        children: [BY && (0, mY.jsx)(XQ.c, {
           level: 3,
           className: "AccountSettingsInGameWarning",
-          children: ap("settingsMenu:accountSettingsInGameWarning")
-        }), (0, Rp.jsxs)("div", {
-          ref: go,
-          className: dp()("AccountSettingsLockable", {
-            AccountSettingsLocked: Dp
+          children: VY("settingsMenu:accountSettingsInGameWarning")
+        }), (0, mY.jsxs)("div", {
+          ref: QQ,
+          className: DY()("AccountSettingsLockable", {
+            AccountSettingsLocked: BY
           }),
-          "data-pad-ignore": Dp || void 0,
-          children: [(0, Rp.jsxs)("div", {
+          "data-pad-ignore": BY || void 0,
+          children: [(0, mY.jsxs)("div", {
             className: "SettingBox SetAccountNameDiv SmallTextLight",
-            children: [(0, Rp.jsxs)("div", {
+            children: [(0, mY.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsNameLabel",
-              children: [ap("homePage:discordNamePopupTitle"), (0, Rp.jsxs)(ko.LinkPreserveSearch, {
+              children: [VY("homePage:discordNamePopupTitle"), (0, mY.jsxs)(cQ.LinkPreserveSearch, {
                 className: "AccountSettingsViewProfile",
-                to: (0, no.i)({
-                  name: ip.getPlayerName()
+                to: (0, wQ.g)({
+                  name: xY.getPlayerName()
                 }),
                 onClick: () => {
-                  To.b.close()
+                  lQ.c.close()
                 },
-                children: [(0, Rp.jsx)(Vp.e, {
+                children: [(0, mY.jsx)(GY.e, {
                   name: "arrow-up-right-from-square"
-                }), " ", ap("profileCard:viewProfile")]
+                }), " ", VY("profileCard:viewProfile")]
               })]
-            }), (0, Rp.jsxs)("div", {
+            }), (0, mY.jsxs)("div", {
               className: "EnterAccNameDivWrapper",
               "data-pad-initial-area": !0,
-              children: [(0, Rp.jsxs)("div", {
+              children: [(0, mY.jsxs)("div", {
                 className: "EnterAccNameInputRow",
-                children: [Wp.featureFlags.canChangeName && (0, Rp.jsx)(Uo.b, {
+                children: [OY.featureFlags.canChangeName && (0, mY.jsx)(FQ.b, {
                   className: "EnterName",
-                  placeholderText: ap("homePage:enterName"),
-                  maxLength: Mo.i,
-                  defaultValue: rp,
-                  onValueChange: pp => {
-                    vo(pp)
+                  placeholderText: VY("homePage:enterName"),
+                  maxLength: hQ.j,
+                  defaultValue: eY,
+                  onValueChange: YY => {
+                    eQ(YY)
                   },
-                  forcedText: fp || !Wp.featureFlags.canChangeName ? rp : null,
+                  forcedText: RY || !OY.featureFlags.canChangeName ? eY : null,
                   blurOnEnter: !0,
-                  domRef: oo
-                }), (0, Rp.jsx)(Op.d, {
+                  domRef: YQ
+                }), (0, mY.jsx)(qY.e, {
                   className: "ChooseRandomNameButton",
                   onClick: () => {
-                    vo((0, Mo.h)())
+                    eQ((0, hQ.f)())
                   },
-                  children: (0, Rp.jsx)(Vp.e, {
+                  children: (0, mY.jsx)(GY.e, {
                     name: "dice",
                     className: "ChooseRandomNameIcon"
                   })
-                }), !Wp.featureFlags.canChangeName && (0, Rp.jsx)("div", {
+                }), !OY.featureFlags.canChangeName && (0, mY.jsx)("div", {
                   className: "EnterName NoInput",
-                  children: (0, Mo.d)(rp, !Wp.featureFlags.canSeeRealPlayerNames)
+                  children: (0, hQ.b)(eY, !OY.featureFlags.canSeeRealPlayerNames)
                 })]
-              }), (0, Rp.jsx)(Op.d, {
+              }), (0, mY.jsx)(qY.e, {
                 className: "ChooseNameButton",
-                disabled: fp || rp === ip.getPlayerName(),
+                disabled: RY || eY === xY.getPlayerName(),
                 onClick: () => {
-                  rp.length < Mo.k ? Fp(ap("homePage:changeNameMinLengthError", {
-                    length: Mo.k
-                  })) : rp.length > Mo.i ? Fp(ap("homePage:changeNameMaxLengthError", {
-                    length: Mo.i
-                  })) : (Kp(!0), Fp(null), (0, so.h)(ip, rp).then((pp => {
-                    Kp(!1), "taken" === pp.outcome ? Fp(ap("homePage:nameTaken")) : "refused" === pp.outcome ? Fp(pp.message) : "failed" === pp.outcome && Fp(ap((0, so.g)(pp.failure)))
+                  eY.length < hQ.n ? PY(VY("homePage:changeNameMinLengthError", {
+                    length: hQ.n
+                  })) : eY.length > hQ.j ? PY(VY("homePage:changeNameMaxLengthError", {
+                    length: hQ.j
+                  })) : (SY(!0), PY(null), (0, PQ.g)(xY, eY).then((YY => {
+                    SY(!1), "taken" === YY.outcome ? PY(VY("homePage:nameTaken")) : "refused" === YY.outcome ? PY(YY.message) : "failed" === YY.outcome && PY(VY((0, PQ.f)(YY.failure)))
                   })))
                 },
-                children: ap("general:choose")
+                children: VY("general:choose")
               })]
-            }), Sp && (0, Rp.jsx)("div", {
+            }), LY && (0, mY.jsx)("div", {
               className: "ChooseAccNameError",
-              children: Sp
+              children: LY
             })]
-          }), (0, Rp.jsx)(Vo.d, {
+          }), (0, mY.jsx)(KQ.c, {
             label: (() => {
-              if ((0, Ko.n)(Ip)) {
-                const pp = (0, lp.o)(Bp.code, "general:timeLeft"),
-                  op = (0, co.bb)(pp, Date.now(), Ip + Ko.l);
-                return `${ap("settingsMenu:hideSocialLocation")} (${ap("general:timeLeft",{time:op})})`
+              if ((0, TQ.k)(pY)) {
+                const YY = (0, ZY.p)(yY.code, "general:timeLeft"),
+                  QY = (0, iQ.bb)(YY, Date.now(), pY + TQ.h);
+                return `${VY("settingsMenu:hideSocialLocation")} (${VY("general:timeLeft",{time:QY})})`
               }
-              return ap("settingsMenu:hideSocialLocation")
+              return VY("settingsMenu:hideSocialLocation")
             })(),
             onClick: () => {
-              const pp = !(0, Ko.n)(Ip);
-              (0, Ep.reportAnalyticsClick)({
+              const YY = !(0, TQ.k)(pY);
+              (0, MY.reportAnalyticsClick)({
                 id: "social.hide_location",
-                value: pp ? "on" : "off"
-              }), po(!0), Wo.d.setHideSocialLocation(ip, pp).then((() => {
-                zp.b.set({
-                  hideSocialLocationFrom: pp ? Date.now() : null
+                value: YY ? "on" : "off"
+              }), kY(!0), zQ.c.setHideSocialLocation(xY, YY).then((() => {
+                vY.d.set({
+                  hideSocialLocationFrom: YY ? Date.now() : null
                 })
               })).finally((() => {
-                po(!1)
+                kY(!1)
               }))
             },
-            checked: (0, Ko.n)(Ip),
-            disabled: Np
-          }), Co && (0, Rp.jsxs)("div", {
+            checked: (0, TQ.k)(pY),
+            disabled: JY
+          }), CQ && (0, mY.jsxs)("div", {
             className: "SettingBox AccountSettingsSocialLinks",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: ap("settingsMenu:socialLinks")
-            }), jo && (0, Rp.jsx)(ro.d, {}), !jo && (0, Rp.jsx)(No.e, {
-              socialLinks: Io,
+              children: VY("settingsMenu:socialLinks")
+            }), ZQ && (0, mY.jsx)(xQ.d, {}), !ZQ && (0, mY.jsx)(RQ.e, {
+              socialLinks: yQ,
               editable: !0,
-              userContext: ip,
-              onLinksUpdated: io
+              userContext: xY,
+              onLinksUpdated: oQ
             })]
-          }), (0, Rp.jsxs)("div", {
+          }), (0, mY.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "AccountSettingsLabel",
-              children: ap(Do ? "auth:loginOrSwitchAccount" : "auth:login")
-            }), (0, Rp.jsx)(mo.d, {
+              children: VY(qQ ? "auth:loginOrSwitchAccount" : "auth:login")
+            }), (0, mY.jsx)(gQ.c, {
               showProgressUpdateMessage: !0,
               screenLocksInGame: !0,
               withLostAccountLink: !0
-            }), Wp.featureFlags.useLogin && (null !== ip.loggedInInfo || ip.isLoggedIn()) && (0, Rp.jsxs)(Rp.Fragment, {
-              children: [(0, Rp.jsx)("div", {
+            }), OY.featureFlags.useLogin && (null !== xY.loggedInInfo || xY.isLoggedIn()) && (0, mY.jsxs)(mY.Fragment, {
+              children: [(0, mY.jsx)("div", {
                 className: "AccountSettingsLoginDivider"
-              }), (0, Rp.jsxs)(Op.T, {
+              }), (0, mY.jsxs)(qY.R, {
                 onClick: () => {
-                  (0, yo.i)(ip.whamm)
+                  (0, mQ.f)(xY.whamm)
                 },
                 analyticsClick: {
                   id: "auth.sign_out",
-                  value: ip.type
+                  value: xY.type
                 },
                 className: "AccountSettingsSignedInButton",
-                children: [(0, Rp.jsx)(Vp.e, {
+                children: [(0, mY.jsx)(GY.e, {
                   name: "right-from-bracket"
-                }), ap("auth:signOut")]
+                }), VY("auth:signOut")]
               })]
             })]
-          }), null !== tp && (0, Rp.jsxs)("div", {
+          }), null !== XY && (0, mY.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: (0, Rp.jsx)(wo.g, {
-                tierId: tp.tier
+              children: (0, mY.jsx)(OQ.g, {
+                tierId: XY.tier
               })
-            }), (0, Rp.jsx)(Eo.d, {
-              showing: Tp
+            }), (0, mY.jsx)(sQ.e, {
+              showing: HY
             })]
-          }), !Hp && jp && (0, Rp.jsxs)("div", {
+          }), !NY && CY && (0, mY.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: (0, Rp.jsx)(wo.g, {
-                tierId: Lp.id
+              children: (0, mY.jsx)(OQ.g, {
+                tierId: wY.id
               })
-            }), null !== Yp && (0, Rp.jsx)(Ho.c, {
+            }), null !== IY && (0, mY.jsx)(tQ.b, {
               className: "AccountSettingsHyperRankRetired SmallTextBold",
-              until: Yp,
-              timeLeft: xp ? Qp : void 0
-            }), (0, Rp.jsxs)("div", {
+              until: IY,
+              timeLeft: sY ? nY : void 0
+            }), (0, mY.jsxs)("div", {
               className: "AccountSettingsHyperRankProlongContainer",
-              children: [(0, Rp.jsxs)(Op.m, {
+              children: [(0, mY.jsxs)(qY.n, {
                 className: "AccountSettingsHyperRankProlong",
                 onClick: () => {
-                  (0, sp.l)({
+                  (0, cY.o)({
                     mode: "self",
                     source: "accountSettings",
                     openItem: "superRank"
                   })
                 },
-                children: [(0, Rp.jsx)(wo.h, {}), ap(null !== Yp ? "store:upgradeToHyperRank" : np.getKey)]
-              }), null !== Yp && (0, Rp.jsx)(uo.b, {
+                children: [(0, mY.jsx)(OQ.k, {}), VY(null !== IY ? "store:upgradeToHyperRank" : zY.getKey)]
+              }), null !== IY && (0, mY.jsx)(EQ.c, {
                 className: "AccountSettingsHyperRankProlong"
-              }), Pp]
-            }), (0, Rp.jsx)(Tg.c, {
-              ...qp
+              }), UY]
+            }), (0, mY.jsx)(Qb.d, {
+              ...oY
             })]
-          }), Hp && (0, Rp.jsxs)("div", {
+          }), NY && (0, mY.jsxs)("div", {
             className: "SettingBox AccountSettingsHyperRank",
-            children: [(0, Rp.jsxs)("div", {
+            children: [(0, mY.jsxs)("div", {
               className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
-              children: [(0, Rp.jsx)(wo.g, {
-                tierId: Lp.id
-              }), ep && (0, Rp.jsxs)("div", {
+              children: [(0, mY.jsx)(OQ.g, {
+                tierId: wY.id
+              }), TY && (0, mY.jsxs)("div", {
                 className: "AccountSettingsHyperRankTimeLeft",
-                children: ["(", ep, ")"]
+                children: ["(", TY, ")"]
               })]
-            }), hp && (0, Rp.jsx)(Eo.d, {
-              showing: Tp
-            }), jp && Mp && (0, Rp.jsxs)("div", {
+            }), aY && (0, mY.jsx)(sQ.e, {
+              showing: HY
+            }), CY && gY && (0, mY.jsxs)("div", {
               className: "AccountSettingsHyperRankProlongContainer",
-              children: [!(0, co.Dc)(ip.superRankInfo) && (0, Rp.jsx)(eo.d, {
-                subscribable: Lp.id === Go.g.id,
-                days: kp.product.days,
-                price: kp.price,
-                buying: mp,
+              children: [!(0, iQ.Hc)(xY.superRankInfo) && (0, mY.jsx)(aQ.d, {
+                subscribable: wY.id === uQ.g.id,
+                days: dY.product.days,
+                price: dY.price,
+                buying: uY,
                 onBuyDays: () => {
-                  wp(kp.id, "accountSettings")
+                  EY(dY.id, "accountSettings")
                 }
-              }), Pp]
-            }), Gp && (0, Rp.jsx)("div", {
+              }), UY]
+            }), tY && (0, mY.jsx)("div", {
               className: "AccountSettingsHyperRankProlongError SmallTextBold",
-              children: ap(Gp)
-            }), (0, Rp.jsx)(Tg.c, {
-              ...qp
+              children: VY(tY)
+            }), (0, mY.jsx)(Qb.d, {
+              ...oY
             })]
-          }), (0, Rp.jsx)(Zg, {
-            showing: Tp
-          }), Wp.featureFlags.useSocialFeatures && (0, Rp.jsx)(rg, {
-            showing: Tp
-          }), (0, Rp.jsxs)("div", {
+          }), (0, mY.jsx)(Yb, {
+            showing: HY
+          }), OY.featureFlags.useSocialFeatures && (0, mY.jsx)(Fb, {
+            showing: HY
+          }), (0, mY.jsxs)("div", {
             className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-            children: [(0, Rp.jsxs)("div", {
+            children: [(0, mY.jsxs)("div", {
               className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: ap(Vg(ao, Do))
-              }), (0, bp.isDiscordClient)() && (0, Rp.jsx)("div", {
+                children: VY(Kb(BQ, qQ))
+              }), (0, fY.isDiscordClient)() && (0, mY.jsx)("div", {
                 className: "AccountSettingsDeleteAccountButtonTitle",
-                children: ap("auth:discordActivityKickWarning")
-              }), (0, Rp.jsx)(bg, {
-                showing: Tp
+                children: VY("auth:discordActivityKickWarning")
+              }), (0, mY.jsx)(yb, {
+                showing: HY
               })]
-            }), (0, Rp.jsx)("div", {
+            }), (0, mY.jsx)("div", {
               className: "SettingBox SettingsBoxWarning",
-              children: ap(ao ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
+              children: VY(BQ ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
             })]
           })]
         })]
       })
     }));
 
-    function Vg(pp, op) {
-      return pp ? op ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
+    function Kb(YY, QY) {
+      return YY ? QY ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
     }
-    gp(37973);
-    var vg = gp(37975),
-      Sg = gp(5319),
-      Rg = gp(1574),
-      Fg = gp(1941),
-      Ag = gp(37991),
-      yg = gp(38010);
-    const sg = [.8, .9, 1, 1.1, 1.25],
-      Jg = (0, Zp.memo)((function(pp) {
+    bY(38138);
+    var eb = bY(38144),
+      Db = bY(5223),
+      Gb = bY(1561),
+      Ab = bY(1882),
+      Lb = bY(38155),
+      mb = bY(38169);
+    const Pb = [.8, .9, 1, 1.1, 1.25],
+      rb = (0, lY.memo)((function(YY) {
         let {
-          inGame: op
-        } = pp;
+          inGame: QY
+        } = YY;
         const {
-          t: gp,
-          selectedLanguage: Zp
-        } = (0, lp.D)(), {
-          clientEscMenuOptions: Tp,
-          showDebugOverlay: Op,
-          isTouchScreen: Dp
-        } = (0, zp.m)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), ap = (0, bo.h)("hideCoordinates");
-        let Bp = "settingsMenu:showCoordinates",
-          Ip = "settingsMenu:showChunkCoordinates";
+          t: bY,
+          selectedLanguage: lY
+        } = (0, ZY.B)(), {
+          clientEscMenuOptions: HY,
+          showDebugOverlay: qY,
+          isTouchScreen: BY
+        } = (0, vY.o)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), VY = (0, pQ.k)("hideCoordinates");
+        let yY = "settingsMenu:showCoordinates",
+          pY = "settingsMenu:showChunkCoordinates";
 
-        function bp(pp) {
-          const op = new Intl.DisplayNames([pp], {
+        function fY(YY) {
+          const QY = new Intl.DisplayNames([YY], {
             type: "language"
-          }).of(pp);
-          return op.charAt(0).toUpperCase() + op.slice(1)
+          }).of(YY);
+          return QY.charAt(0).toUpperCase() + QY.slice(1)
         }
-        return ap && (Bp = "settingsMenu:showCoordinatesHidden", Ip = "settingsMenu:showChunkCoordinatesHidden"), (0, Rp.jsxs)("div", {
+        return VY && (yY = "settingsMenu:showCoordinatesHidden", pY = "settingsMenu:showChunkCoordinatesHidden"), (0, mY.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [op && Wp.featureFlags.canUseInviteLinks && (0, Rp.jsxs)("div", {
+          children: [QY && OY.featureFlags.canUseInviteLinks && (0, mY.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: gp("settingsMenu:inviteLink")
-            }), (0, Rp.jsx)(vg.h, {})]
-          }), (0, Rp.jsxs)("div", {
+              children: bY("settingsMenu:inviteLink")
+            }), (0, mY.jsx)(eb.h, {})]
+          }), (0, mY.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: gp("settingsMenu:language")
-            }), (0, Rp.jsx)(Sg.d, {
-              options: Object.entries(lp.j).map((pp => {
-                let [op, gp] = pp;
+              children: bY("settingsMenu:language")
+            }), (0, mY.jsx)(Db.d, {
+              options: Object.entries(ZY.i).map((YY => {
+                let [QY, bY] = YY;
                 return {
-                  label: (0, Rp.jsxs)("div", {
+                  label: (0, mY.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, Rp.jsx)("img", {
-                      src: gp.flagImg,
+                    children: [(0, mY.jsx)("img", {
+                      src: bY.flagImg,
                       alt: "flag"
-                    }), (0, Rp.jsxs)("span", {
-                      children: [bp(op), " ", (0, Rp.jsxs)("span", {
+                    }), (0, mY.jsxs)("span", {
+                      children: [fY(QY), " ", (0, mY.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", op, ")"]
+                        children: ["(", QY, ")"]
                       })]
                     })]
                   }),
-                  value: op
+                  value: QY
                 }
               })),
-              value: Zp.code,
-              onChange: pp => {
-                Rg.f.get().setCurrentLanguage(pp.value)
+              value: lY.code,
+              onChange: YY => {
+                Gb.g.get().setCurrentLanguage(YY.value)
               }
             })]
-          }), (0, Rp.jsx)(Vo.f, {
-            label: gp("settingsMenu:uiSize"),
-            options: sg.map((pp => ({
-              value: String(pp),
-              label: `${Math.round(100*pp)}%`
+          }), (0, mY.jsx)(KQ.g, {
+            label: bY("settingsMenu:uiSize"),
+            options: Pb.map((YY => ({
+              value: String(YY),
+              label: `${Math.round(100*YY)}%`
             }))),
-            value: String(Tp.uiSize),
-            onChange: pp => {
-              zp.b.setClientEscMenuOptions({
-                uiSize: Number(pp)
+            value: String(HY.uiSize),
+            onChange: YY => {
+              vY.d.setClientEscMenuOptions({
+                uiSize: Number(YY)
               })
             },
-            circleInfoText: gp("settingsMenu:uiSizeInfo")
-          }), op && Dp && (0, yg.c)() && (0, Rp.jsx)(Ag.c, {}), !(0, Wp.isMobileApp)() && (0, Fg.h)() && Wp.featureFlags.useForceRotateForceFullscreenOverlay && (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:disableFullscreenMode"),
-            checked: Tp.disableFullscreen,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                disableFullscreen: pp
+            circleInfoText: bY("settingsMenu:uiSizeInfo")
+          }), QY && BY && (0, mb.e)() && (0, mY.jsx)(Lb.b, {}), !(0, OY.isMobileApp)() && (0, Ab.i)() && OY.featureFlags.useForceRotateForceFullscreenOverlay && (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:disableFullscreenMode"),
+            checked: HY.disableFullscreen,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                disableFullscreen: YY
               })
             }
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp(Bp),
-            checked: Tp.showCoordinates,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showCoordinates: pp
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY(yY),
+            checked: HY.showCoordinates,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showCoordinates: YY
               })
             },
-            disabled: ap
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp(Ip),
-            checked: Tp.showChunkCoordinates,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showChunkCoordinates: pp
+            disabled: VY
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY(pY),
+            checked: HY.showChunkCoordinates,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showChunkCoordinates: YY
               })
             },
-            disabled: ap
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:showFps"),
-            checked: Tp.showFPS,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showFPS: pp
+            disabled: VY
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:showFps"),
+            checked: HY.showFPS,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showFPS: YY
               })
             }
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:disableBunnyHopping"),
-            checked: Tp.disableBunnyHopping,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                disableBunnyHopping: pp
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:disableBunnyHopping"),
+            checked: HY.disableBunnyHopping,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                disableBunnyHopping: YY
               })
             }
-          }), (0, jp.y)() && (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:showChat"),
-            checked: Tp.showChat,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showChat: pp
+          }), (0, CY.x)() && (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:showChat"),
+            checked: HY.showChat,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showChat: YY
               })
             }
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:showDebugOverlay"),
-            checked: Op,
-            onClick: pp => {
-              zp.b.set({
-                showDebugOverlay: pp
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:showDebugOverlay"),
+            checked: qY,
+            onClick: YY => {
+              vY.d.set({
+                showDebugOverlay: YY
               })
             }
-          }), Wp.featureFlags.useSocialFeatures && (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:showFriendOnlineToasts"),
-            checked: Tp.showFriendOnlineToasts,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showFriendOnlineToasts: pp
+          }), OY.featureFlags.useSocialFeatures && (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:showFriendOnlineToasts"),
+            checked: HY.showFriendOnlineToasts,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showFriendOnlineToasts: YY
               })
             }
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:showNewItemIndicator"),
-            checked: Tp.showNewItemIndicator,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showNewItemIndicator: pp
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:showNewItemIndicator"),
+            checked: HY.showNewItemIndicator,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showNewItemIndicator: YY
               })
             }
-          }), (0, Rp.jsx)(Vo.d, {
-            label: gp("settingsMenu:showTeamSymbols"),
-            checked: Tp.showTeamSymbols,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showTeamSymbols: pp
+          }), (0, mY.jsx)(KQ.c, {
+            label: bY("settingsMenu:showTeamSymbols"),
+            checked: HY.showTeamSymbols,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showTeamSymbols: YY
               })
             },
-            circleInfoText: gp("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: bY("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      Lg = (0, Zp.memo)((function() {
+      jb = (0, lY.memo)((function() {
         const {
-          t: pp
-        } = (0, lp.D)(), {
-          soundVolume: op,
-          musicVolume: gp,
-          clientEscMenuOptions: Zp
-        } = (0, zp.m)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, Rp.jsxs)("div", {
+          t: YY
+        } = (0, ZY.B)(), {
+          soundVolume: QY,
+          musicVolume: bY,
+          clientEscMenuOptions: lY
+        } = (0, vY.o)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, mY.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, Rp.jsx)(Vo.i, {
-            name: pp("settingsMenu:musicVolume"),
+          children: [(0, mY.jsx)(KQ.k, {
+            name: YY("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: gp,
-            onChange: pp => {
-              zp.b.set({
-                musicVolume: Math.round(100 * pp) / 100
+            initValue: bY,
+            onChange: YY => {
+              vY.d.set({
+                musicVolume: Math.round(100 * YY) / 100
               })
             },
-            format: pp => pp.toFixed(2)
-          }), (0, Rp.jsx)(Vo.i, {
-            name: pp("settingsMenu:soundEffectsVolume"),
+            format: YY => YY.toFixed(2)
+          }), (0, mY.jsx)(KQ.k, {
+            name: YY("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: op,
-            onChange: pp => {
-              zp.b.set({
-                soundVolume: Math.round(100 * pp) / 100
+            initValue: QY,
+            onChange: YY => {
+              vY.d.set({
+                soundVolume: Math.round(100 * YY) / 100
               })
             },
-            format: pp => pp.toFixed(2)
-          }), (0, Rp.jsx)(Vo.d, {
-            label: pp("settingsMenu:showSoundDirections"),
-            checked: Zp.showSoundDirections,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showSoundDirections: pp
+            format: YY => YY.toFixed(2)
+          }), (0, mY.jsx)(KQ.c, {
+            label: YY("settingsMenu:showSoundDirections"),
+            checked: lY.showSoundDirections,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showSoundDirections: YY
               })
             },
-            circleInfoText: pp("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: YY("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var kg = gp(1164),
-      Mg = gp(38012),
-      ng = gp(2958),
-      Xg = gp(38017),
-      mg = gp(3123);
-    const Wg = {
+    var cb = bY(1141),
+      hb = bY(38175),
+      wb = bY(2860),
+      db = bY(38177),
+      gb = bY(3025);
+    const zb = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1176,7 +1176,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      cg = {
+      ib = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1187,702 +1187,702 @@ export const modules = {
         }
       };
 
-    function Gg(pp) {
+    function ub(YY) {
       let {
-        setting: op,
-        value: gp
-      } = pp;
+        setting: QY,
+        value: bY
+      } = YY;
       const {
-        t: Tp
-      } = (0, lp.D)(), zp = (0, ng.d)(), [Op, Dp] = (0, Zp.useState)(null), [ap, Bp] = (0, Zp.useState)(!1), [Ip, bp] = (0, Zp.useState)(null);
-      return (0, Zp.useEffect)((() => {
-        "remindersOn" === op && (0, mg.f)().then((pp => {
-          zp.current && bp((() => pp))
-        }), (pp => {
-          console.error("Couldn't tell whether this device can take push notifications:", pp)
+        t: HY
+      } = (0, ZY.B)(), vY = (0, wb.e)(), [qY, BY] = (0, lY.useState)(null), [VY, yY] = (0, lY.useState)(!1), [pY, fY] = (0, lY.useState)(null);
+      return (0, lY.useEffect)((() => {
+        "remindersOn" === QY && (0, gb.d)().then((YY => {
+          vY.current && fY((() => YY))
+        }), (YY => {
+          console.error("Couldn't tell whether this device can take push notifications:", YY)
         }))
-      }), [op, zp]), (0, Rp.jsx)(Vo.d, {
-        className: dp()({
-          DailyDropSettingFailed: ap
+      }), [QY, vY]), (0, mY.jsx)(KQ.c, {
+        className: DY()({
+          DailyDropSettingFailed: VY
         }),
-        label: Tp(cg[op].label),
-        checked: null !== Op && void 0 !== Op ? Op : gp,
-        note: ap ? Tp("dailyDrop:settingFailed") : void 0,
-        onClick: pp => {
-          null === Op && (Dp(pp), Bp(!1), pp && null !== Ip && Ip().catch((pp => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", pp)
-          })), (0, Kp.n)("daily_drop.setting", `${cg[op].reportAs}_${pp?"on":"off"}`), "remindersOn" === op && (0, Xg.h)(), (0, Kp.r)("hidden" === op ? {
-            hidden: pp
+        label: HY(ib[QY].label),
+        checked: null !== qY && void 0 !== qY ? qY : bY,
+        note: VY ? HY("dailyDrop:settingFailed") : void 0,
+        onClick: YY => {
+          null === qY && (BY(YY), yY(!1), YY && null !== pY && pY().catch((YY => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", YY)
+          })), (0, SY.s)("daily_drop.setting", `${ib[QY].reportAs}_${YY?"on":"off"}`), "remindersOn" === QY && (0, db.h)(), (0, SY.w)("hidden" === QY ? {
+            hidden: YY
           } : {
-            remindersOn: pp
-          }).catch((pp => {
-            console.error(`Failed to save the Lucky Skin Block's ${op} setting:`, pp), zp.current && Bp(!0)
+            remindersOn: YY
+          }).catch((YY => {
+            console.error(`Failed to save the Lucky Skin Block's ${QY} setting:`, YY), vY.current && yY(!0)
           })).finally((() => {
-            zp.current && Dp(null)
+            vY.current && BY(null)
           })))
         }
       })
     }
-    const wg = (0, Zp.memo)((function() {
+    const Ob = (0, lY.memo)((function() {
       const {
-        t: pp
-      } = (0, lp.D)(), {
-        clientEscMenuOptions: op
-      } = (0, zp.m)(["clientEscMenuOptions"]), {
-        userContext: gp
-      } = (0, cp.d)(), Zp = gp.dailyDrop;
-      return (0, Rp.jsxs)("div", {
+        t: YY
+      } = (0, ZY.B)(), {
+        clientEscMenuOptions: QY
+      } = (0, vY.o)(["clientEscMenuOptions"]), {
+        userContext: bY
+      } = (0, WY.c)(), lY = bY.dailyDrop;
+      return (0, mY.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [Wp.featureFlags.useSocialFeatures && (0, Rp.jsx)(Vo.f, {
-          label: pp("notificationSettings:friendRequests"),
-          options: kg.b.map((op => ({
-            value: op,
-            label: pp(Wg[op].label)
+        children: [OY.featureFlags.useSocialFeatures && (0, mY.jsx)(KQ.g, {
+          label: YY("notificationSettings:friendRequests"),
+          options: cb.e.map((QY => ({
+            value: QY,
+            label: YY(zb[QY].label)
           }))),
-          value: op.friendRequestNotifications,
-          onChange: pp => {
-            zp.b.setClientEscMenuOptions({
-              friendRequestNotifications: pp
+          value: QY.friendRequestNotifications,
+          onChange: YY => {
+            vY.d.setClientEscMenuOptions({
+              friendRequestNotifications: YY
             })
           },
-          circleInfoText: (0, Rp.jsx)("div", {
+          circleInfoText: (0, mY.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: kg.b.map((op => (0, Rp.jsxs)("div", {
-              children: [(0, Rp.jsx)("b", {
-                children: pp(Wg[op].label)
-              }), ": ", pp(Wg[op].info)]
-            }, op)))
+            children: cb.e.map((QY => (0, mY.jsxs)("div", {
+              children: [(0, mY.jsx)("b", {
+                children: YY(zb[QY].label)
+              }), ": ", YY(zb[QY].info)]
+            }, QY)))
           })
-        }), null !== Zp && (0, Rp.jsxs)(Rp.Fragment, {
-          children: [(0, Rp.jsx)(Gg, {
+        }), null !== lY && (0, mY.jsxs)(mY.Fragment, {
+          children: [(0, mY.jsx)(ub, {
             setting: "remindersOn",
-            value: Zp.remindersOn
-          }), (0, Rp.jsx)(Gg, {
+            value: lY.remindersOn
+          }), (0, mY.jsx)(ub, {
             setting: "hidden",
-            value: Zp.hidden
+            value: lY.hidden
           })]
-        }), (0, Rp.jsx)(Mg.d, {})]
+        }), (0, mY.jsx)(hb.e, {})]
       })
     }));
-    var Pg = gp(37808),
-      Hg = gp(937),
-      ug = gp(1064),
-      Yg = gp(1125),
-      xg = gp(5617),
-      Qg = gp(5614),
-      Eg = gp(776),
-      hg = gp(20),
-      tg = gp(38024),
-      eg = gp(38027),
-      fg = gp(37802),
-      Kg = gp(38041),
-      Ng = gp(6613),
-      pZ = gp(38057),
-      oZ = gp(38066),
-      gZ = gp(38069),
-      ZZ = gp(33);
+    var Wb = bY(38006),
+      tb = bY(912),
+      Eb = bY(1033),
+      Ub = bY(1092),
+      Nb = bY(5536),
+      Ib = bY(5529),
+      sb = bY(739),
+      nb = bY(18),
+      Mb = bY(38180),
+      ab = bY(38189),
+      Xb = bY(37999),
+      Tb = bY(38205),
+      Rb = bY(6621),
+      Sb = bY(38225),
+      Jb = bY(38229),
+      kb = bY(38233),
+      Yl = bY(29);
 
-    function TZ(pp) {
-      var op, Tp, Op;
+    function Ql(YY) {
+      var QY, HY, qY;
       let {
-        minChunkAddDist: Dp,
-        getValue: ap,
-        onChange: Bp,
-        setApplySettingsCallback: Ip
-      } = pp;
+        minChunkAddDist: BY,
+        getValue: VY,
+        onChange: yY,
+        setApplySettingsCallback: pY
+      } = YY;
       const {
-        t: bp
-      } = (0, lp.D)(), {
-        clientEscMenuOptions: jp
-      } = (0, zp.m)(["clientEscMenuOptions", "showDistantNametags"]), qp = (0, Zp.useRef)(jp.antiAliasing), ip = (0, Zp.useRef)(jp.useWebGpu), [Up, rp] = (0, Zp.useState)(null), [Vp, vp] = (0, Zp.useState)(!1), [Sp, Fp] = (0, Zp.useState)((() => (0, Qg.d)(Wp.featureFlags.settings.canUseShaderPacks))), [Ap] = (0, Zp.useState)((() => zp.b.isWebGpuDefaultOff())), [yp] = (0, Zp.useState)(ug.m), [sp] = (0, Zp.useState)(Yg.h), [Jp] = (0, Zp.useState)((() => !0 === ZZ.j.getItem(Cp.mc)));
-      (0, Zp.useEffect)((() => {
-        let pp = !1;
-        return (0, Wp.hasUsableWebGpuAdapter)().then((async op => {
-          const gp = !op && await (0, gZ.d)();
-          pp || (rp(op || gp), vp(gp))
-        })), (0, Qg.j)(Wp.featureFlags.settings.canUseShaderPacks) && (0, xg.c)().then((async op => {
-          const Zp = null !== op && await async function(pp) {
+        t: fY
+      } = (0, ZY.B)(), {
+        clientEscMenuOptions: CY
+      } = (0, vY.o)(["clientEscMenuOptions", "showDistantNametags"]), oY = (0, lY.useRef)(CY.antiAliasing), xY = (0, lY.useRef)(CY.useWebGpu), [KY, eY] = (0, lY.useState)(null), [GY, AY] = (0, lY.useState)(!1), [LY, PY] = (0, lY.useState)((() => (0, Ib.g)(OY.featureFlags.settings.canUseShaderPacks))), [rY] = (0, lY.useState)((() => vY.d.isWebGpuDefaultOff())), [jY] = (0, lY.useState)(Eb.l), [cY] = (0, lY.useState)(Ub.e), [hY] = (0, lY.useState)((() => !0 === Yl.k.getItem(FY.vc)));
+      (0, lY.useEffect)((() => {
+        let YY = !1;
+        return (0, OY.hasUsableWebGpuAdapter)().then((async QY => {
+          const bY = !QY && await (0, kb.d)();
+          YY || (eY(QY || bY), AY(bY))
+        })), (0, Ib.k)(OY.featureFlags.settings.canUseShaderPacks) && (0, Nb.g)().then((async QY => {
+          const lY = null !== QY && await async function(YY) {
             const [{
-              isShaderPackActive: op
+              isShaderPackActive: QY
             }, {
-              loadPageShaderPackCompiler: Zp
-            }] = await Promise.all([gp.e(183).then((() => gp(9314))), Promise.all([gp.e(104), gp.e(176)]).then((() => gp(9287)))]);
-            return op(pp, await Zp())
-          }(op);
-          pp || Fp(Zp)
+              loadPageShaderPackCompiler: lY
+            }] = await Promise.all([bY.e(183).then((() => bY(9471))), Promise.all([bY.e(104), bY.e(176)]).then((() => bY(9432)))]);
+            return QY(YY, await lY())
+          }(QY);
+          YY || PY(lY)
         })), () => {
-          pp = !0
+          YY = !0
         }
       }), []);
-      const Lp = (!(Sp && !Jp) || !Vp) && Up,
-        kp = (0, eg.e)(jp.useWebGpu, Lp, Sp, Ap, yp, sp),
-        Mp = (0, bo.h)("lightingOverride"),
-        np = !(0, Eg.G)(Mp);
-      let Xp = "settingsMenu:enableLighting";
-      np && (Xp = Mp ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const mp = pp => {
-          var op, gp;
-          const Zp = null !== (op = pp.antiAliasing) && void 0 !== op ? op : jp.antiAliasing,
-            Tp = null !== (gp = pp.useWebGpu) && void 0 !== gp ? gp : jp.useWebGpu,
-            zp = Zp !== qp.current || Tp !== ip.current;
-          Ip(zp ? () => Vo.m : null)
+      const wY = (!(LY && !hY) || !GY) && KY,
+        dY = (0, ab.d)(CY.useWebGpu, wY, LY, rY, jY, cY),
+        gY = (0, pQ.k)("lightingOverride"),
+        zY = !(0, sb.E)(gY);
+      let iY = "settingsMenu:enableLighting";
+      zY && (iY = gY ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const uY = YY => {
+          var QY, bY;
+          const lY = null !== (QY = YY.antiAliasing) && void 0 !== QY ? QY : CY.antiAliasing,
+            HY = null !== (bY = YY.useWebGpu) && void 0 !== bY ? bY : CY.useWebGpu,
+            vY = lY !== oY.current || HY !== xY.current;
+          pY(vY ? () => KQ.o : null)
         },
-        cp = (0, bo.h)("fogChunkDistanceOverride"),
-        Gp = (0, bo.h)("fogBlockDistanceOverride"),
-        wp = !(0, Eg.G)(cp) || !(0, Eg.G)(Gp),
-        Pp = wp ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [Hp, Yp] = (0, Pg.b)(Dp),
-        [xp, Qp] = (0, oZ.d)(Dp),
-        Ep = bp("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        hp = Math.min(null !== (op = ap("chunkHorizAddDist")) && void 0 !== op ? op : Dp[0], xp),
-        [tp] = (0, Zp.useState)((() => (0, fg.i)("chunkHorizAddDist"))),
-        [ep] = (0, Zp.useState)((() => (0, fg.i)("chunkVertAddDist"))),
-        fp = !wp && (0, fg.d)(jp, hp);
-      return (0, Rp.jsxs)("div", {
+        WY = (0, pQ.k)("fogChunkDistanceOverride"),
+        tY = (0, pQ.k)("fogBlockDistanceOverride"),
+        EY = !(0, sb.E)(WY) || !(0, sb.E)(tY),
+        UY = EY ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [NY, IY] = (0, Wb.d)(BY),
+        [sY, nY] = (0, Jb.b)(BY),
+        MY = fY("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        aY = Math.min(null !== (QY = VY("chunkHorizAddDist")) && void 0 !== QY ? QY : BY[0], sY),
+        [XY] = (0, lY.useState)((() => (0, Xb.h)("chunkHorizAddDist"))),
+        [TY] = (0, lY.useState)((() => (0, Xb.h)("chunkVertAddDist"))),
+        RY = !EY && (0, Xb.c)(CY, aY);
+      return (0, mY.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, Rp.jsx)(Vo.i, {
-          name: bp("settingsMenu:horizontalChunkLoadDistance"),
-          min: Dp[0],
-          max: Hp,
-          selectableMax: xp,
-          cappedNote: Ep,
+        children: [(0, mY.jsx)(KQ.k, {
+          name: fY("settingsMenu:horizontalChunkLoadDistance"),
+          min: BY[0],
+          max: NY,
+          selectableMax: sY,
+          cappedNote: MY,
           cappedNoteOnPush: !0,
-          formatLabel: (0, fg.h)(xp, tp, Dp),
+          formatLabel: (0, Xb.g)(sY, XY, BY),
           step: 1,
-          initValue: hp,
-          onChange: pp => {
-            !0 === ap("showFog") && pp < ap("fogChunkDistance") && Bp("fogChunkDistance", pp), Bp("chunkHorizAddDist", pp, tp.toSave(pp, xp, Dp)), hg.e.Zl("updatedChunkLoadDist")
+          initValue: aY,
+          onChange: YY => {
+            !0 === VY("showFog") && YY < VY("fogChunkDistance") && yY("fogChunkDistance", YY), yY("chunkHorizAddDist", YY, XY.toSave(YY, sY, BY)), nb.n.Rp("updatedChunkLoadDist")
           },
-          circleInfoText: bp("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, Rp.jsx)(Vo.i, {
-          name: bp("settingsMenu:verticalChunkLoadDistance"),
-          min: Dp[1],
-          max: Yp,
-          selectableMax: Qp,
-          cappedNote: Ep,
+          circleInfoText: fY("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, mY.jsx)(KQ.k, {
+          name: fY("settingsMenu:verticalChunkLoadDistance"),
+          min: BY[1],
+          max: IY,
+          selectableMax: nY,
+          cappedNote: MY,
           cappedNoteOnPush: !0,
-          formatLabel: (0, fg.h)(Qp, ep, Dp),
+          formatLabel: (0, Xb.g)(nY, TY, BY),
           step: 1,
-          initValue: Math.min(null !== (Tp = ap("chunkVertAddDist")) && void 0 !== Tp ? Tp : Dp[1], Qp),
-          onChange: pp => {
-            Bp("chunkVertAddDist", pp, ep.toSave(pp, Qp, Dp)), hg.e.Zl("updatedChunkLoadDist")
+          initValue: Math.min(null !== (HY = VY("chunkVertAddDist")) && void 0 !== HY ? HY : BY[1], nY),
+          onChange: YY => {
+            yY("chunkVertAddDist", YY, TY.toSave(YY, nY, BY)), nb.n.Rp("updatedChunkLoadDist")
           },
-          circleInfoText: bp("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: fY("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, Rp.jsx)(Vo.d, {
-          label: bp("settingsMenu:chunkFadeIn"),
-          checked: jp.chunkFadeIn,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              chunkFadeIn: pp
+        }), (0, mY.jsx)(KQ.c, {
+          label: fY("settingsMenu:chunkFadeIn"),
+          checked: CY.chunkFadeIn,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              chunkFadeIn: YY
             })
           },
-          circleInfoText: bp("settingsMenu:chunkFadeInInfo")
-        }), vo.devTools.supports("chunkBorders") && (0, Rp.jsx)(Vo.d, {
-          label: bp("settingsMenu:showChunkBorders"),
-          checked: jp.showChunkBorders,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              showChunkBorders: pp
+          circleInfoText: fY("settingsMenu:chunkFadeInInfo")
+        }), eQ.devTools.supports("chunkBorders") && (0, mY.jsx)(KQ.c, {
+          label: fY("settingsMenu:showChunkBorders"),
+          checked: CY.showChunkBorders,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              showChunkBorders: YY
             })
           },
-          circleInfoText: bp("settingsMenu:showChunkBordersInfo")
-        }), (0, Rp.jsx)(Vo.d, {
-          label: bp(Xp),
-          checked: jp.enableLighting,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              enableLighting: pp
+          circleInfoText: fY("settingsMenu:showChunkBordersInfo")
+        }), (0, mY.jsx)(KQ.c, {
+          label: fY(iY),
+          checked: CY.enableLighting,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              enableLighting: YY
             })
           },
-          disabled: np
-        }), (0, Rp.jsxs)("div", {
+          disabled: zY
+        }), (0, mY.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, Rp.jsx)(Vo.d, {
-            label: bp(Pp),
-            checked: jp.showFog,
-            onClick: pp => {
-              zp.b.setClientEscMenuOptions({
-                showFog: pp
+          children: [(0, mY.jsx)(KQ.c, {
+            label: fY(UY),
+            checked: CY.showFog,
+            onClick: YY => {
+              vY.d.setClientEscMenuOptions({
+                showFog: YY
               })
             },
-            disabled: wp,
-            className: dp()({
-              SettingBoxWarning: fp
+            disabled: EY,
+            className: DY()({
+              SettingBoxWarning: RY
             })
-          }), (0, Rp.jsx)(Vo.i, {
-            name: bp("settingsMenu:fogChunkDistance"),
-            min: Dp[0],
-            max: Hg.e.maxChunkHorizAddDistance,
+          }), (0, mY.jsx)(KQ.k, {
+            name: fY("settingsMenu:fogChunkDistance"),
+            min: BY[0],
+            max: tb.f.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (Op = jp.fogChunkDistance) && void 0 !== Op ? Op : Dp[0],
-            onChange: pp => {
-              zp.b.setClientEscMenuOptions({
-                fogChunkDistance: pp
-              }), hg.e.Zl("fogChunkDistanceChanged", pp)
+            initValue: null !== (qY = CY.fogChunkDistance) && void 0 !== qY ? qY : BY[0],
+            onChange: YY => {
+              vY.d.setClientEscMenuOptions({
+                fogChunkDistance: YY
+              }), nb.n.Rp("fogChunkDistanceChanged", YY)
             },
-            circleInfoText: bp("settingsMenu:fogChunkDistanceInfo"),
-            disabled: wp || !1 === ap("showFog"),
-            className: dp()({
-              SettingBoxWarning: fp
+            circleInfoText: fY("settingsMenu:fogChunkDistanceInfo"),
+            disabled: EY || !1 === VY("showFog"),
+            className: DY()({
+              SettingBoxWarning: RY
             })
-          }), fp && (0, Rp.jsx)("div", {
+          }), RY && (0, mY.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: bp("settingsMenu:fogChunkDistanceInfo")
+            children: fY("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), (0, Rp.jsx)(tg.e, {}), (0, Rp.jsx)(Vo.d, {
-          label: bp("settingsMenu:disableViewBobbing"),
-          checked: jp.disableBobbing,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              disableBobbing: pp
+        }), (0, mY.jsx)(Mb.d, {}), (0, mY.jsx)(KQ.c, {
+          label: fY("settingsMenu:disableViewBobbing"),
+          checked: CY.disableBobbing,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              disableBobbing: YY
             })
           },
-          circleInfoText: bp("settingsMenu:disableViewBobbingInfo")
-        }), (0, Rp.jsx)(Vo.d, {
-          label: bp("settingsMenu:antiAliasing"),
-          checked: jp.antiAliasing,
-          onClick: pp => {
-            mp({
-              antiAliasing: pp
-            }), (0, Ng.g)("antiAliasing"), zp.b.setClientEscMenuOptions({
-              antiAliasing: pp
+          circleInfoText: fY("settingsMenu:disableViewBobbingInfo")
+        }), (0, mY.jsx)(KQ.c, {
+          label: fY("settingsMenu:antiAliasing"),
+          checked: CY.antiAliasing,
+          onClick: YY => {
+            uY({
+              antiAliasing: YY
+            }), (0, Rb.k)("antiAliasing"), vY.d.setClientEscMenuOptions({
+              antiAliasing: YY
             })
           },
-          circleInfoText: bp("settingsMenu:antiAliasingInfo")
-        }), (0, Rp.jsx)(Kg.e, {}), (0, Rp.jsx)(Vo.d, {
-          label: bp("settingsMenu:pixelSmoothing"),
-          checked: jp.pixelSmoothing,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              pixelSmoothing: pp
+          circleInfoText: fY("settingsMenu:antiAliasingInfo")
+        }), (0, mY.jsx)(Tb.e, {}), (0, mY.jsx)(KQ.c, {
+          label: fY("settingsMenu:pixelSmoothing"),
+          checked: CY.pixelSmoothing,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              pixelSmoothing: YY
             })
           },
-          circleInfoText: bp("settingsMenu:pixelSmoothingInfo")
-        }), (0, Rp.jsx)(Vo.d, {
-          label: bp("settingsMenu:distantNametags"),
-          checked: (0, pZ.d)(),
-          onClick: pp => {
-            zp.b.set({
-              showDistantNametags: pp
+          circleInfoText: fY("settingsMenu:pixelSmoothingInfo")
+        }), (0, mY.jsx)(KQ.c, {
+          label: fY("settingsMenu:distantNametags"),
+          checked: (0, Sb.c)(),
+          onClick: YY => {
+            vY.d.set({
+              showDistantNametags: YY
             })
           },
-          circleInfoText: bp("settingsMenu:distantNametagsInfo")
-        }), (0, Rp.jsx)(Vo.d, {
-          label: bp(kp.translationKey),
-          checked: kp.checked,
-          onClick: pp => {
-            mp({
-              useWebGpu: pp
-            }), zp.b.setWebGpuSettingByToggle(pp)
+          circleInfoText: fY("settingsMenu:distantNametagsInfo")
+        }), (0, mY.jsx)(KQ.c, {
+          label: fY(dY.translationKey),
+          checked: dY.checked,
+          onClick: YY => {
+            uY({
+              useWebGpu: YY
+            }), vY.d.setWebGpuSettingByToggle(YY)
           },
-          circleInfoText: bp("settingsMenu:newWebGpuInfo"),
-          disabled: kp.disabled
+          circleInfoText: fY("settingsMenu:newWebGpuInfo"),
+          disabled: dY.disabled
         })]
       })
     }
-    var zZ = gp(6611),
-      OZ = (gp(11842), gp(2573)),
-      DZ = gp(2581),
-      aZ = gp(828),
-      BZ = gp(988),
-      IZ = gp(2586),
-      lZ = gp(2595),
-      bZ = gp(11847),
-      jZ = gp(11849),
-      qZ = gp(11858),
-      CZ = gp(11863),
-      iZ = gp(11873),
-      UZ = gp(11888),
-      rZ = gp(12344);
+    var bl = bY(6617),
+      ll = (bY(12031), bY(2520)),
+      Hl = bY(2525),
+      vl = bY(781),
+      ql = bY(978),
+      Bl = bY(2528),
+      Vl = bY(2532),
+      yl = bY(12034),
+      pl = bY(12039),
+      Zl = bY(12042),
+      fl = bY(12047),
+      Cl = bY(12054),
+      ol = bY(12065),
+      Fl = bY(12532);
 
-    function dZ() {
-      var pp, op, gp, Zp;
-      const Tp = (0, rZ.h)(),
-        zp = (0, rZ.b)();
-      return (0, Rp.jsx)(UZ.i, {
+    function xl() {
+      var YY, QY, bY, lY;
+      const HY = (0, Fl.i)(),
+        vY = (0, Fl.c)();
+      return (0, mY.jsx)(ol.e, {
         legacyRow: {
-          rowIcons: Tp,
+          rowIcons: HY,
           pinnedIcons: {
-            rightOfCamera: null !== (pp = null === (op = zp.rightOfCamera) || void 0 === op ? void 0 : op.icon) && void 0 !== pp ? pp : null,
-            leftEnd: null !== (gp = null === (Zp = zp.leftEnd) || void 0 === Zp ? void 0 : Zp.icon) && void 0 !== gp ? gp : null
+            rightOfCamera: null !== (YY = null === (QY = vY.rightOfCamera) || void 0 === QY ? void 0 : QY.icon) && void 0 !== YY ? YY : null,
+            leftEnd: null !== (bY = null === (lY = vY.leftEnd) || void 0 === lY ? void 0 : lY.icon) && void 0 !== bY ? bY : null
           }
         }
       })
     }
-    const VZ = [function() {
-      return (0, Rp.jsx)(UZ.e, {
-        Editor: dZ
+    const Kl = [function() {
+      return (0, mY.jsx)(ol.c, {
+        Editor: xl
       })
-    }, CZ.e, qZ.e, function() {
-      return (0, Rp.jsx)(jZ.c, {})
-    }, iZ.b];
+    }, fl.e, Zl.e, function() {
+      return (0, mY.jsx)(pl.c, {})
+    }, Cl.b];
 
-    function vZ() {
-      return (0, Rp.jsx)(Rp.Fragment, {
-        children: VZ.map(((pp, op) => (0, Rp.jsx)(pp, {}, op)))
+    function el() {
+      return (0, mY.jsx)(mY.Fragment, {
+        children: Kl.map(((YY, QY) => (0, mY.jsx)(YY, {}, QY)))
       })
     }
-    var SZ = gp(11960),
-      RZ = gp(6506);
+    var Dl = bY(12153),
+      Gl = bY(6496);
 
-    function FZ() {
+    function Al() {
       const {
-        t: pp
-      } = (0, lp.D)(), {
-        isTouchScreen: op,
-        clientEscMenuOptions: gp,
-        gameState: Tp
-      } = (0, zp.m)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), Dp = (0, bo.h)("ezBridging"), ap = (0, bo.h)("ezTowering"), Bp = "inGame" !== Tp || !0 === Dp, Ip = (0, BZ.e)(), bp = null !== Ip && ("inGame" !== Tp || !0 === ap), [, jp] = (0, Zp.useReducer)((pp => pp + 1), 0), qp = (0, bZ.e)(), [Cp, ip] = (0, Zp.useState)(RZ.d);
-      return (0, Rp.jsxs)("div", {
+        t: YY
+      } = (0, ZY.B)(), {
+        isTouchScreen: QY,
+        clientEscMenuOptions: bY,
+        gameState: HY
+      } = (0, vY.o)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), BY = (0, pQ.k)("ezBridging"), VY = (0, pQ.k)("ezTowering"), yY = "inGame" !== HY || !0 === BY, pY = (0, ql.f)(), fY = null !== pY && ("inGame" !== HY || !0 === VY), [, CY] = (0, lY.useReducer)((YY => YY + 1), 0), oY = (0, yl.g)(), [FY, xY] = (0, lY.useState)(Gl.g);
+      return (0, mY.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [qp && (0, Rp.jsxs)("div", {
+        children: [oY && (0, mY.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, Rp.jsx)("div", {
-            children: pp("controller:settingsControlsNote")
-          }), (0, Rp.jsx)(Op.Y, {
+          children: [(0, mY.jsx)("div", {
+            children: YY("controller:settingsControlsNote")
+          }), (0, mY.jsx)(qY.Y, {
             onClick: () => {
-              zp.b.set({
+              vY.d.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: pp("controller:settingsOpenController")
+            children: YY("controller:settingsOpenController")
           })]
-        }), (0, Wp.isTouchscreen)() && !(0, Wp.isMobile)() ? (0, Rp.jsx)(Rp.Fragment, {
-          children: (0, Rp.jsx)(Vo.d, {
-            label: pp("settingsMenu:useTouchControls"),
-            checked: Cp,
-            onClick: pp => {
-              (0, RZ.b)(pp), ip(pp)
+        }), (0, OY.isTouchscreen)() && !(0, OY.isMobile)() ? (0, mY.jsx)(mY.Fragment, {
+          children: (0, mY.jsx)(KQ.c, {
+            label: YY("settingsMenu:useTouchControls"),
+            checked: FY,
+            onClick: YY => {
+              (0, Gl.d)(YY), xY(YY)
             }
           })
-        }) : null, op && (0, Rp.jsx)(vZ, {}), (op || qp) && (0, Rp.jsx)(SZ.c, {}), Bp && (0, Rp.jsx)(Vo.d, {
-          label: pp("settingsMenu:ezBridging"),
-          checked: gp.ezBridging,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              ezBridging: pp
+        }) : null, QY && (0, mY.jsx)(el, {}), (QY || oY) && (0, mY.jsx)(Dl.e, {}), yY && (0, mY.jsx)(KQ.c, {
+          label: YY("settingsMenu:ezBridging"),
+          checked: bY.ezBridging,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              ezBridging: YY
             })
           },
-          circleInfoText: pp("settingsMenu:ezBridgingInfo")
-        }), bp && (0, Rp.jsx)(Vo.d, {
-          label: pp("settingsMenu:ezTowering"),
-          checked: gp.ezTowering,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              ezTowering: pp
+          circleInfoText: YY("settingsMenu:ezBridgingInfo")
+        }), fY && (0, mY.jsx)(KQ.c, {
+          label: YY("settingsMenu:ezTowering"),
+          checked: bY.ezTowering,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              ezTowering: YY
             })
           },
-          circleInfoText: pp("jump" === Ip ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
-        }), (0, Rp.jsx)(Vo.d, {
-          label: pp("settingsMenu:crouchToggle"),
-          checked: gp.crouchIsToggle,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              crouchIsToggle: pp
+          circleInfoText: YY("jump" === pY ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, mY.jsx)(KQ.c, {
+          label: YY("settingsMenu:crouchToggle"),
+          checked: bY.crouchIsToggle,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              crouchIsToggle: YY
             })
           },
-          circleInfoText: pp("settingsMenu:crouchToggleInfo")
-        }), (0, Rp.jsx)(Vo.d, {
-          label: pp("settingsMenu:hideUiToggle"),
-          checked: gp.hideUiIsToggle,
-          onClick: pp => {
-            zp.b.setClientEscMenuOptions({
-              hideUiIsToggle: pp
+          circleInfoText: YY("settingsMenu:crouchToggleInfo")
+        }), (0, mY.jsx)(KQ.c, {
+          label: YY("settingsMenu:hideUiToggle"),
+          checked: bY.hideUiIsToggle,
+          onClick: YY => {
+            vY.d.setClientEscMenuOptions({
+              hideUiIsToggle: YY
             })
           },
-          circleInfoText: pp("settingsMenu:hideUiToggleInfo")
-        }), "mouseOnly" !== (0, aZ.e)() && (0, Rp.jsx)(Vo.i, {
-          name: pp("settingsMenu:touchscreenSensitivity"),
+          circleInfoText: YY("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, vl.c)() && (0, mY.jsx)(KQ.k, {
+          name: YY("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: gp.touchscreenSensitivity,
-          onChange: pp => {
-            zp.b.setClientEscMenuOptions({
-              touchscreenSensitivity: pp
+          initValue: bY.touchscreenSensitivity,
+          onChange: YY => {
+            vY.d.setClientEscMenuOptions({
+              touchscreenSensitivity: YY
             })
           }
-        }), !(0, Wp.isMobile)() && (0, Rp.jsx)(Vo.i, {
-          name: pp("settingsMenu:mouseSensitivity"),
+        }), !(0, OY.isMobile)() && (0, mY.jsx)(KQ.k, {
+          name: YY("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: gp.mouseSensitivity,
-          onChange: pp => {
-            zp.b.setClientEscMenuOptions({
-              mouseSensitivity: pp
+          initValue: bY.mouseSensitivity,
+          onChange: YY => {
+            vY.d.setClientEscMenuOptions({
+              mouseSensitivity: YY
             })
           }
-        }), !(0, Wp.isMobile)() && (0, Rp.jsxs)("div", {
+        }), !(0, OY.isMobile)() && (0, mY.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, Rp.jsx)("div", {
+          children: [(0, mY.jsx)("div", {
             className: "SliderText",
-            children: pp("settingsMenu:keyBindings")
-          }), OZ.d.map((op => (0, Rp.jsx)(AZ, {
-            title: pp(op.name.translationKey, op.name.params),
-            defaultOpen: OZ.f.has(op.id),
-            children: op.actions.map((pp => (0, Rp.jsx)(yZ, {
-              noaAction: pp,
-              forceUpdate: jp,
-              clashesWith: op.clashesWith,
-              showPadGlyph: qp
-            }, pp)))
-          }, op.name.translationKey))), (0, Rp.jsx)(Op.T, {
+            children: YY("settingsMenu:keyBindings")
+          }), ll.g.map((QY => (0, mY.jsx)(Ll, {
+            title: YY(QY.name.translationKey, QY.name.params),
+            defaultOpen: ll.h.has(QY.id),
+            children: QY.actions.map((YY => (0, mY.jsx)(ml, {
+              noaAction: YY,
+              forceUpdate: CY,
+              clashesWith: QY.clashesWith,
+              showPadGlyph: oY
+            }, YY)))
+          }, QY.name.translationKey))), (0, mY.jsx)(qY.R, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, OZ.H)(), jp()
+              (0, ll.G)(), CY()
             },
-            children: pp("controls:resetBindings")
+            children: YY("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function AZ(pp) {
+    function Ll(YY) {
       let {
-        title: op,
-        defaultOpen: gp,
-        children: Tp
-      } = pp;
-      const [zp, Op] = (0, Zp.useState)(gp);
-      return (0, Rp.jsxs)("div", {
-        className: dp()("ControlsSection", {
-          Collapsed: !zp
+        title: QY,
+        defaultOpen: bY,
+        children: HY
+      } = YY;
+      const [vY, qY] = (0, lY.useState)(bY);
+      return (0, mY.jsxs)("div", {
+        className: DY()("ControlsSection", {
+          Collapsed: !vY
         }),
-        children: [(0, Rp.jsxs)("div", {
+        children: [(0, mY.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            Op(!zp)
+            qY(!vY)
           },
-          children: [(0, Rp.jsx)("div", {
+          children: [(0, mY.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: op
-          }), (0, Rp.jsx)("div", {
+            children: QY
+          }), (0, mY.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), zp && (0, Rp.jsx)("div", {
+        }), vY && (0, mY.jsx)("div", {
           className: "ControlsSectionRows",
-          children: Tp
+          children: HY
         })]
       })
     }
 
-    function yZ(pp) {
+    function ml(YY) {
       let {
-        noaAction: op,
-        forceUpdate: gp,
-        clashesWith: Tp,
-        showPadGlyph: zp
-      } = pp;
+        noaAction: QY,
+        forceUpdate: bY,
+        clashesWith: HY,
+        showPadGlyph: vY
+      } = YY;
       const {
-        t: Dp
-      } = (0, lp.D)(), ap = (0, lZ.c)(op), [Bp, Ip] = (0, Zp.useState)(!1), [bp, jp] = (0, Zp.useState)("controls:clickToEnterNewBinding"), [qp, Cp] = (0, Zp.useState)(null), [ip, Up] = (0, Zp.useState)(null), rp = (0, Zp.useRef)(null);
-      (0, Zp.useEffect)((() => {
-        Bp && rp.current && rp.current.focus()
-      }), [Bp]);
-      const Vp = OZ.x[op].filter((pp => DZ.g[pp]));
-      let vp = null;
-      const Sp = [],
-        Fp = Tp.flatMap((pp => {
-          var op, gp;
-          return null !== (op = null === (gp = OZ.d.find((op => op.id === pp))) || void 0 === gp ? void 0 : gp.actions) && void 0 !== op ? op : []
+        t: BY
+      } = (0, ZY.B)(), VY = (0, Vl.e)(QY), [yY, pY] = (0, lY.useState)(!1), [fY, CY] = (0, lY.useState)("controls:clickToEnterNewBinding"), [oY, FY] = (0, lY.useState)(null), [xY, KY] = (0, lY.useState)(null), eY = (0, lY.useRef)(null);
+      (0, lY.useEffect)((() => {
+        yY && eY.current && eY.current.focus()
+      }), [yY]);
+      const GY = ll.v[QY].filter((YY => Hl.j[YY]));
+      let AY = null;
+      const LY = [],
+        PY = HY.flatMap((YY => {
+          var QY, bY;
+          return null !== (QY = null === (bY = ll.g.find((QY => QY.id === YY))) || void 0 === bY ? void 0 : bY.actions) && void 0 !== QY ? QY : []
         }));
-      for (const Zp of Fp) {
-        if (Zp === op) continue;
-        const pp = OZ.x[Zp];
-        for (const op of pp) Vp.includes(op) && Sp.push(Dp(OZ.A[Zp].translationKey, OZ.A[Zp].params))
+      for (const lY of PY) {
+        if (lY === QY) continue;
+        const YY = ll.v[lY];
+        for (const QY of YY) GY.includes(QY) && LY.push(BY(ll.x[lY].translationKey, ll.x[lY].params))
       }
-      Sp.length > 0 && (vp = Dp("controls:sharedBindingsWarning") + " ", vp += Sp.join(", "));
-      const Ap = () => {
-          Ip(!1), Cp(null), jp("controls:clickToEnterNewBinding"), Up(null)
+      LY.length > 0 && (AY = BY("controls:sharedBindingsWarning") + " ", AY += LY.join(", "));
+      const rY = () => {
+          pY(!1), FY(null), CY("controls:clickToEnterNewBinding"), KY(null)
         },
-        yp = () => "BindingInput_" + op;
-      return (0, Rp.jsxs)(fo.b, {
+        jY = () => "BindingInput_" + QY;
+      return (0, mY.jsxs)(XQ.c, {
         level: 3,
         surface: "panel",
-        className: dp()("ControlRow", {
-          WarningBorder: null !== vp
+        className: DY()("ControlRow", {
+          WarningBorder: null !== AY
         }),
-        children: [(0, Rp.jsxs)("div", {
+        children: [(0, mY.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, Rp.jsxs)("div", {
+          children: [(0, mY.jsxs)("div", {
             className: "ControlName",
-            children: [Dp(OZ.A[op].translationKey, OZ.A[op].params), zp && ap && (0, Rp.jsx)(IZ.b, {
-              glyph: ap,
+            children: [BY(ll.x[QY].translationKey, ll.x[QY].params), vY && VY && (0, mY.jsx)(Bl.b, {
+              glyph: VY,
               className: "ControlPadGlyph"
             })]
-          }), (0, Rp.jsxs)("div", {
+          }), (0, mY.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, Rp.jsxs)("div", {
+            children: [(0, mY.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [Vp.map((pp => (0, Rp.jsxs)("div", {
+              children: [GY.map((YY => (0, mY.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, Rp.jsx)("div", {
-                  children: (0, OZ.k)(pp)
-                }), (0, Rp.jsx)("div", {
+                children: [(0, mY.jsx)("div", {
+                  children: (0, ll.l)(YY)
+                }), (0, mY.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const Zp = (0, OZ.D)(op, pp);
-                    Zp.isError() ? Up(Zp.asError().message) : Up(null), gp()
+                    const lY = (0, ll.B)(QY, YY);
+                    lY.isError() ? KY(lY.asError().message) : KY(null), bY()
                   },
                   children: "\xd7"
                 })]
-              }, pp))), !Bp && (0, Rp.jsx)("div", {
+              }, YY))), !yY && (0, mY.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 onClick: () => {
-                  Ip(!0), Up(null)
+                  pY(!0), KY(null)
                 },
-                children: (0, Rp.jsx)("div", {
+                children: (0, mY.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), Bp && (0, Rp.jsxs)("div", {
+            }), yY && (0, mY.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, Rp.jsxs)("div", {
+              children: [(0, mY.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, Rp.jsx)("div", {
+                children: [(0, mY.jsx)("div", {
                   className: "InputOverlay",
-                  children: qp ? (0, OZ.k)(qp) : (0, Rp.jsx)("div", {
+                  children: oY ? (0, ll.l)(oY) : (0, mY.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: Dp(bp)
+                    children: BY(fY)
                   })
-                }), (0, Rp.jsx)("input", {
-                  ref: rp,
-                  id: yp(),
+                }), (0, mY.jsx)("input", {
+                  ref: eY,
+                  id: jY(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: pp => {
-                    if ("Escape" === pp.code) return Ap(), pp.preventDefault(), void pp.stopPropagation();
-                    const op = pp.code;
-                    DZ.c.includes(op) ? (Up(null), Cp(op)) : (Up("controls:keyIsReserved"), Cp(null)), pp.preventDefault(), pp.stopPropagation()
+                  onKeyDown: YY => {
+                    if ("Escape" === YY.code) return rY(), YY.preventDefault(), void YY.stopPropagation();
+                    const QY = YY.code;
+                    Hl.e.includes(QY) ? (KY(null), FY(QY)) : (KY("controls:keyIsReserved"), FY(null)), YY.preventDefault(), YY.stopPropagation()
                   },
-                  onMouseDown: pp => {
-                    const op = "Mouse" + (pp.button + 1);
-                    document.activeElement && document.activeElement.id === yp() ? DZ.c.includes(op) ? (Up(null), Cp(op)) : (Up("controls:keyIsReserved"), Cp(null)) : jp("controls:enterNewBinding"), pp.stopPropagation()
+                  onMouseDown: YY => {
+                    const QY = "Mouse" + (YY.button + 1);
+                    document.activeElement && document.activeElement.id === jY() ? Hl.e.includes(QY) ? (KY(null), FY(QY)) : (KY("controls:keyIsReserved"), FY(null)) : CY("controls:enterNewBinding"), YY.stopPropagation()
                   },
                   onBlur: () => {
-                    jp("controls:clickToEnterNewBinding")
+                    CY("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, Rp.jsx)(Op.d, {
-                onPointerDown: pp => {
-                  pp.preventDefault()
+              }), (0, mY.jsx)(qY.e, {
+                onPointerDown: YY => {
+                  YY.preventDefault()
                 },
                 onClick: () => {
-                  (0, OZ.c)(op, qp), gp(), Ap()
+                  (0, ll.d)(QY, oY), bY(), rY()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === qp,
-                children: Dp("general:add")
-              }), (0, Rp.jsx)("div", {
+                disabled: null === oY,
+                children: BY("general:add")
+              }), (0, mY.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 onClick: () => {
-                  Ap()
+                  rY()
                 },
                 children: "\xd7"
               })]
-            }), ip && (0, Rp.jsx)("div", {
+            }), xY && (0, mY.jsx)("div", {
               className: "ControlBindingError",
-              children: Dp(ip)
+              children: BY(xY)
             })]
           })]
-        }), vp && (0, Rp.jsx)("div", {
+        }), AY && (0, mY.jsx)("div", {
           className: "ControlRowWarning",
-          children: vp
+          children: AY
         })]
       })
     }
-    gp(38071);
-    var sZ = gp(38078),
-      JZ = gp(38084),
-      LZ = gp(38096),
-      kZ = gp(38108),
-      MZ = gp(38121),
-      nZ = gp(38127),
-      XZ = gp(38140);
-    let mZ = "sky";
+    bY(38239);
+    var Pl = bY(38244),
+      rl = bY(38246),
+      jl = bY(38254),
+      cl = bY(38265),
+      hl = bY(38280),
+      wl = bY(38287),
+      dl = bY(38296);
+    let gl = "sky";
 
-    function WZ(pp) {
+    function zl(YY) {
       let {
-        showing: op
-      } = pp;
+        showing: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, lp.D)(), {
-        isTouchScreen: Tp,
-        gameState: Dp,
-        clientEscMenuOptions: ap
-      } = (0, zp.m)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), Bp = (0, XZ.h)(), [Ip, bp] = (0, Zp.useState)(mZ), jp = pp => {
-        mZ = pp, bp(pp)
-      }, [qp, Cp] = (0, Zp.useState)(!1);
-      return (0, Zp.useEffect)((() => {
-        op || Cp(!1)
-      }), [op]), (0, Rp.jsxs)("div", {
+        t: bY
+      } = (0, ZY.B)(), {
+        isTouchScreen: HY,
+        gameState: BY,
+        clientEscMenuOptions: VY
+      } = (0, vY.o)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), yY = (0, dl.l)(), [pY, fY] = (0, lY.useState)(gl), CY = YY => {
+        gl = YY, fY(YY)
+      }, [oY, FY] = (0, lY.useState)(!1);
+      return (0, lY.useEffect)((() => {
+        QY || FY(!1)
+      }), [QY]), (0, mY.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, Rp.jsx)("div", {
+        children: [(0, mY.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, Rp.jsx)(MZ.d, {
+          children: (0, mY.jsx)(hl.c, {
             className: "CrosshairPreviewStage",
-            settings: Bp,
-            touch: Tp,
-            backdrop: Ip,
-            label: gp("crosshairSettings:preview"),
-            children: (0, Rp.jsxs)("div", {
+            settings: yY,
+            touch: HY,
+            backdrop: pY,
+            label: bY("crosshairSettings:preview"),
+            children: (0, mY.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, Rp.jsx)(kZ.c, {
-                backdrop: Ip,
-                onChange: jp
-              }), (0, Rp.jsxs)(Op.Y, {
+              children: [(0, mY.jsx)(cl.e, {
+                backdrop: pY,
+                onChange: CY
+              }), (0, mY.jsxs)(qY.Y, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  Cp(!0)
+                  FY(!0)
                 },
-                children: [(0, Rp.jsx)(Vp.e, {
+                children: [(0, mY.jsx)(GY.e, {
                   name: "expand"
-                }), " ", gp("crosshairSettings:fullScreen")]
+                }), " ", bY("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, Rp.jsx)("div", {
+        }), (0, mY.jsx)("div", {
           className: "SettingBox",
-          children: (0, Rp.jsx)(kZ.f, {
-            settings: Bp,
-            touch: Tp,
-            backdrop: Ip,
-            onChange: XZ.c
+          children: (0, mY.jsx)(cl.i, {
+            settings: yY,
+            touch: HY,
+            backdrop: pY,
+            onChange: dl.e
           })
-        }), (0, Rp.jsx)(nZ.e, {
-          settings: Bp,
-          onChange: XZ.c
-        }), Tp && (0, Rp.jsx)(jZ.c, {
-          note: (0, sZ.g)(Tp, ap.touchActionButtons) ? gp("crosshairSettings:touchNote") : void 0
-        }), (0, Rp.jsx)(JZ.d, {
-          settings: Bp,
-          onChange: XZ.c
-        }), qp && (0, Rp.jsx)(LZ.b, {
-          settings: Bp,
-          touch: Tp,
-          backdrop: Ip,
-          onBackdrop: jp,
-          inGame: "inGame" === Dp,
-          onChange: XZ.c,
+        }), (0, mY.jsx)(wl.d, {
+          settings: yY,
+          onChange: dl.e
+        }), HY && (0, mY.jsx)(pl.c, {
+          note: (0, Pl.e)(HY, VY.touchActionButtons) ? bY("crosshairSettings:touchNote") : void 0
+        }), (0, mY.jsx)(rl.e, {
+          settings: yY,
+          onChange: dl.e
+        }), oY && (0, mY.jsx)(jl.c, {
+          settings: yY,
+          touch: HY,
+          backdrop: pY,
+          onBackdrop: CY,
+          inGame: "inGame" === BY,
+          onChange: dl.e,
           onClose: () => {
-            Cp(!1)
+            FY(!1)
           }
         })]
       })
     }
-    var cZ = gp(1903),
-      GZ = gp(7625),
-      wZ = gp(38147),
-      PZ = gp(1946),
-      HZ = gp(2550);
-    const uZ = {
+    var il = bY(1850),
+      ul = bY(7660),
+      Ol = bY(38302),
+      Wl = bY(1897),
+      tl = bY(2494);
+    const El = {
       account: {
         icon: "fa-solid fa-user",
         displayName: "homePage:account"
@@ -1904,7 +1904,7 @@ export const modules = {
         displayName: "settingsMenu:graphics"
       },
       controls: {
-        icon: gp(4970).e,
+        icon: bY(4899).e,
         displayName: "settingsMenu:controls"
       },
       crosshair: {
@@ -1919,7 +1919,7 @@ export const modules = {
         icon: "fa-solid fa-folder-image",
         displayName: "settingsMenu:texturePack"
       },
-      jb: {
+      Cf: {
         icon: "fa-solid fa-sparkle",
         displayName: "settingsMenu:shaderPack"
       },
@@ -1949,1290 +1949,1290 @@ export const modules = {
       }
     };
 
-    function YZ() {
-      return Promise.all([gp.e(104), gp.e(176), gp.e(175), gp.e(171), gp.e(346)]).then((() => gp(44598))).then((pp => ({
-        default: pp.LegacyShaderPackCategory
-      })), (pp => (console.error("Failed to load the shader pack settings", pp), {
-        default: xZ
+    function Ul() {
+      return Promise.all([bY.e(104), bY.e(176), bY.e(175), bY.e(171), bY.e(346)]).then((() => bY(44835))).then((YY => ({
+        default: YY.LegacyShaderPackCategory
+      })), (YY => (console.error("Failed to load the shader pack settings", YY), {
+        default: Nl
       })))
     }
 
-    function xZ() {
+    function Nl() {
       const {
-        t: pp
-      } = (0, lp.D)();
-      return (0, Rp.jsx)("div", {
+        t: YY
+      } = (0, ZY.B)();
+      return (0, mY.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: pp("shaderPack:tabLoadFailed")
+        children: YY("shaderPack:tabLoadFailed")
       })
     }
-    var QZ = gp(923);
-    const EZ = /party\s*voice/i;
-    let hZ = !1;
+    var Il = bY(898);
+    const sl = /party\s*voice/i;
+    let nl = !1;
 
-    function tZ(pp) {
-      return Object.keys(pp).some((pp => pp.startsWith("__reactFiber$")))
+    function Ml(YY) {
+      return Object.keys(YY).some((YY => YY.startsWith("__reactFiber$")))
     }
-    const eZ = ".LegacyMenuSideBarBody, .MenuSideBarSection";
+    const al = ".LegacyMenuSideBarBody, .MenuSideBarSection";
 
-    function fZ(pp) {
-      var op;
-      return (null !== (op = pp.textContent) && void 0 !== op ? op : "").replace(/\s+/g, " ").trim()
+    function Xl(YY) {
+      var QY;
+      return (null !== (QY = YY.textContent) && void 0 !== QY ? QY : "").replace(/\s+/g, " ").trim()
     }
 
-    function KZ(pp) {
-      for (const op of function(pp) {
-          const op = new Set;
-          for (const gp of pp.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) op.add(gp);
-          for (const gp of [pp, ...pp.querySelectorAll(eZ)])
-            for (const pp of gp.children) op.add(pp);
-          return [...op]
-        }(pp))
-        if (!tZ(op) || !op.matches(eZ) && EZ.test(fZ(op))) return op;
+    function Tl(YY) {
+      for (const QY of function(YY) {
+          const QY = new Set;
+          for (const bY of YY.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) QY.add(bY);
+          for (const bY of [YY, ...YY.querySelectorAll(al)])
+            for (const YY of bY.children) QY.add(YY);
+          return [...QY]
+        }(YY))
+        if (!Ml(QY) || !QY.matches(al) && sl.test(Xl(QY))) return QY;
       return null
     }
 
-    function NZ(pp) {
-      return pp.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function Rl(YY) {
+      return YY.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const pT = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const Sl = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function oT(pp) {
-      const op = document.createTreeWalker(pp, NodeFilter.SHOW_TEXT, {
-        acceptNode: pp => {
-          var op, gp;
-          return pT.has(null !== (op = null === (gp = pp.parentElement) || void 0 === gp ? void 0 : gp.tagName.toUpperCase()) && void 0 !== op ? op : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function Jl(YY) {
+      const QY = document.createTreeWalker(YY, NodeFilter.SHOW_TEXT, {
+        acceptNode: YY => {
+          var QY, bY;
+          return Sl.has(null !== (QY = null === (bY = YY.parentElement) || void 0 === bY ? void 0 : bY.tagName.toUpperCase()) && void 0 !== QY ? QY : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let zp = op.nextNode(); null !== zp; zp = op.nextNode()) {
-        var gp;
-        const pp = (null !== (gp = zp.textContent) && void 0 !== gp ? gp : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== pp) {
-          var Zp, Tp;
-          return (null !== (Zp = null === (Tp = pp.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === Tp ? void 0 : Tp[0]) && void 0 !== Zp ? Zp : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let vY = QY.nextNode(); null !== vY; vY = QY.nextNode()) {
+        var bY;
+        const YY = (null !== (bY = vY.textContent) && void 0 !== bY ? bY : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== YY) {
+          var lY, HY;
+          return (null !== (lY = null === (HY = YY.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === HY ? void 0 : HY[0]) && void 0 !== lY ? lY : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function gT(pp, op) {
-      const gp = NZ(op).slice(0, 40) || "blank";
-      return `${(NZ(pp.toLowerCase())||"none").slice(0,Math.max(23,QZ.ob-1-gp.length))}:${gp}`.slice(0, QZ.ob)
+    function kl(YY, QY) {
+      const bY = Rl(QY).slice(0, 40) || "blank";
+      return `${(Rl(YY.toLowerCase())||"none").slice(0,Math.max(23,Il.bb-1-bY.length))}:${bY}`.slice(0, Il.bb)
     }
-    var ZT = gp(37829),
-      TT = (gp(38161), gp(37822)),
-      zT = gp(2167),
-      OT = gp(4904),
-      DT = gp(38166),
-      aT = gp(38172),
-      BT = gp(38176),
-      IT = gp(38185);
+    var YH = bY(38020),
+      QH = (bY(38320), bY(38012)),
+      bH = bY(2116),
+      lH = bY(4846),
+      HH = bY(38325),
+      vH = bY(38334),
+      qH = bY(38337),
+      BH = bY(38346);
 
-    function lT(pp, op, gp) {
-      return pp.attachmentsRefused && op > 0 ? "feedback:sentWithoutAttachments" : pp.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : aT.w[gp]
+    function VH(YY, QY, bY) {
+      return YY.attachmentsRefused && QY > 0 ? "feedback:sentWithoutAttachments" : YY.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : vH.s[bY]
     }
 
-    function bT(pp) {
+    function yH(YY) {
       let {
-        shown: op,
-        onSent: gp
-      } = pp;
+        shown: QY,
+        onSent: bY
+      } = YY;
       const {
-        t: Tp
-      } = (0, lp.D)(), {
-        gameState: Dp
-      } = (0, zp.m)(["gameState"]), ap = (0, TT.l)(), [Bp] = (0, Zp.useState)(DT.l), {
-        opened: Ip
-      } = Bp, [bp, jp] = (0, Zp.useState)(Ip.kind), [qp, Cp] = (0, Zp.useState)(Ip.categories), [ip, Up] = (0, Zp.useState)(Ip.severities), [rp, dp] = (0, Zp.useState)(Ip.text), [Vp, vp] = (0, Zp.useState)(Ip.game), [Sp, Fp] = (0, Zp.useState)([]), [Ap, yp] = (0, Zp.useState)(!1), [sp, Jp] = (0, Zp.useState)(null), [Lp, kp] = (0, Zp.useState)(0), Mp = (0, Zp.useRef)(!0), np = (0, Zp.useRef)(op);
-      np.current = op;
-      const Xp = (0, Zp.useRef)(!1),
-        mp = (0, Zp.useRef)(Ip);
-      mp.current = {
-        kind: bp,
-        categories: qp,
-        severities: ip,
-        text: rp,
-        game: Vp
-      }, (0, Zp.useEffect)((() => () => {
-        Mp.current = !1, Xp.current || (0, DT.p)(mp.current, Bp)
-      }), [Bp]);
-      const Wp = "bug" === bp,
-        cp = qp[bp],
-        Gp = ip[bp],
-        wp = rp.trim(),
-        Pp = wp.length >= ap.minTextLength,
-        Hp = null !== cp && Pp && !Ap,
-        Yp = "inGame" !== Dp,
-        xp = (0, BT.d)(),
-        Qp = (0, aT.s)(ap),
-        Ep = async () => {
-          if (null === cp || !Hp) return;
-          yp(!0), Jp(null);
-          const pp = Vp.trim(),
-            op = {
-              kind: bp,
-              category: cp,
-              ...null === Gp ? {} : {
-                severity: Gp
+        t: HY
+      } = (0, ZY.B)(), {
+        gameState: BY
+      } = (0, vY.o)(["gameState"]), VY = (0, QH.i)(), [yY] = (0, lY.useState)(HH.k), {
+        opened: pY
+      } = yY, [fY, CY] = (0, lY.useState)(pY.kind), [oY, FY] = (0, lY.useState)(pY.categories), [xY, KY] = (0, lY.useState)(pY.severities), [eY, DY] = (0, lY.useState)(pY.text), [GY, AY] = (0, lY.useState)(pY.game), [LY, PY] = (0, lY.useState)([]), [rY, jY] = (0, lY.useState)(!1), [cY, hY] = (0, lY.useState)(null), [wY, dY] = (0, lY.useState)(0), gY = (0, lY.useRef)(!0), zY = (0, lY.useRef)(QY);
+      zY.current = QY;
+      const iY = (0, lY.useRef)(!1),
+        uY = (0, lY.useRef)(pY);
+      uY.current = {
+        kind: fY,
+        categories: oY,
+        severities: xY,
+        text: eY,
+        game: GY
+      }, (0, lY.useEffect)((() => () => {
+        gY.current = !1, iY.current || (0, HH.m)(uY.current, yY)
+      }), [yY]);
+      const OY = "bug" === fY,
+        WY = oY[fY],
+        tY = xY[fY],
+        EY = eY.trim(),
+        UY = EY.length >= VY.minTextLength,
+        NY = null !== WY && UY && !rY,
+        IY = "inGame" !== BY,
+        sY = (0, qH.h)(),
+        nY = (0, vH.p)(VY),
+        MY = async () => {
+          if (null === WY || !NY) return;
+          jY(!0), hY(null);
+          const YY = GY.trim(),
+            QY = {
+              kind: fY,
+              category: WY,
+              ...null === tY ? {} : {
+                severity: tY
               },
-              text: wp,
-              files: Sp,
-              ...Yp && "" !== pp ? {
-                game: pp
+              text: EY,
+              files: LY,
+              ...IY && "" !== YY ? {
+                game: YY
               } : {}
             },
-            Zp = mp.current;
-          let Tp;
-          Xp.current = !0, (0, DT.s)(Zp, Bp.owner);
+            lY = uY.current;
+          let HY;
+          iY.current = !0, (0, HH.n)(lY, yY.owner);
           try {
-            Tp = await (0, TT.q)(op)
-          } catch (Op) {
-            console.warn("The feedback form's report threw", Op), Tp = {
+            HY = await (0, QH.r)(QY)
+          } catch (qY) {
+            console.warn("The feedback form's report threw", qY), HY = {
               ok: !1,
               reason: "failed"
             }
           }
-          if (!0 === Tp.ok) return (0, DT.e)(Zp), zT.i.showMessage({
-            translationKey: lT(Tp, Sp.length, bp)
-          }), void gp();
-          if (!Mp.current || !np.current) {
-            const pp = "disabled" === Tp.reason ? "feedback:disabled" : (0, DT.h)(Zp) ? "feedback:failedKept" : "feedback:failed";
-            zT.i.showMessage({
-              translationKey: pp
+          if (!0 === HY.ok) return (0, HH.d)(lY), bH.j.showMessage({
+            translationKey: VH(HY, LY.length, fY)
+          }), void bY();
+          if (!gY.current || !zY.current) {
+            const YY = "disabled" === HY.reason ? "feedback:disabled" : (0, HH.g)(lY) ? "feedback:failedKept" : "feedback:failed";
+            bH.j.showMessage({
+              translationKey: YY
             })
           }
-          if (!Mp.current) return;
-          const zp = function(pp, op) {
-            switch (pp.reason) {
+          if (!gY.current) return;
+          const vY = function(YY, QY) {
+            switch (YY.reason) {
               case "rateLimited":
                 return "feedback:rateLimited";
               case "disabled":
                 return "feedback:disabled";
               case "refused":
-                return (0, aT.u)(pp.refusal, op);
+                return (0, vH.r)(YY.refusal, QY);
               default:
                 return "feedback:failed"
             }
-          }(Tp, ap);
-          Xp.current = !1, yp(!1), Jp(zp)
-        }, hp = Wp ? TT.f.map((pp => ({
-          value: pp,
-          label: Tp(aT.f[pp])
-        }))) : TT.i.map((pp => ({
-          value: pp,
-          label: Tp(aT.k[pp])
+          }(HY, VY);
+          iY.current = !1, jY(!1), hY(vY)
+        }, aY = OY ? QH.d.map((YY => ({
+          value: YY,
+          label: HY(vH.e[YY])
+        }))) : QH.e.map((YY => ({
+          value: YY,
+          label: HY(vH.k[YY])
         })));
-      return (0, Rp.jsxs)("div", {
+      return (0, mY.jsxs)("div", {
         className: "PlayerFeedbackForm",
-        children: [(0, Rp.jsx)("fieldset", {
+        children: [(0, mY.jsx)("fieldset", {
           className: "PlayerFeedbackFieldset",
-          disabled: Ap,
-          children: (0, Rp.jsxs)("div", {
+          disabled: rY,
+          children: (0, mY.jsxs)("div", {
             className: "PlayerFeedbackFields",
-            children: [(0, Rp.jsx)("div", {
+            children: [(0, mY.jsx)("div", {
               className: "PlayerFeedbackRow",
-              children: (0, Rp.jsx)(OT.d, {
+              children: (0, mY.jsx)(lH.e, {
                 className: "PlayerFeedbackKind",
-                ariaLabel: Tp("feedback:title"),
-                options: TT.j.map((pp => ({
-                  value: pp,
-                  label: Tp(aT.o[pp])
+                ariaLabel: HY("feedback:title"),
+                options: QH.f.map((YY => ({
+                  value: YY,
+                  label: HY(vH.m[YY])
                 }))),
-                value: bp,
-                onChange: jp
+                value: fY,
+                onChange: CY
               })
-            }), (0, Rp.jsxs)("div", {
+            }), (0, mY.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: Tp("feedback:type")
-              }), (0, Rp.jsx)(Sg.d, {
-                options: hp,
-                value: null !== cp && void 0 !== cp ? cp : "",
-                placeholder: Tp("feedback:chooseType"),
-                disabled: Ap,
+                children: HY("feedback:type")
+              }), (0, mY.jsx)(Db.d, {
+                options: aY,
+                value: null !== WY && void 0 !== WY ? WY : "",
+                placeholder: HY("feedback:chooseType"),
+                disabled: rY,
                 revealOnOpen: !0,
                 keyboard: !0,
-                onChange: pp => {
-                  if (Wp && "social" === pp.value) return kp(Lp + 1), void(0, IT.e)(Dp);
-                  Cp(Wp ? {
-                    ...qp,
-                    bug: pp.value
+                onChange: YY => {
+                  if (OY && "social" === YY.value) return dY(wY + 1), void(0, BH.e)(BY);
+                  FY(OY ? {
+                    ...oY,
+                    bug: YY.value
                   } : {
-                    ...qp,
-                    feedback: pp.value
+                    ...oY,
+                    feedback: YY.value
                   })
                 }
-              }, `${bp}-${Lp}`)]
-            }), (0, Rp.jsxs)("div", {
+              }, `${fY}-${wY}`)]
+            }), (0, mY.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: Tp(aT.B[bp])
-              }), (0, Rp.jsx)(OT.d, {
+                children: HY(vH.w[fY])
+              }), (0, mY.jsx)(lH.e, {
                 className: "PlayerFeedbackSeverity",
-                ariaLabel: Tp(aT.B[bp]),
-                options: TT.n.map((pp => ({
-                  value: pp,
-                  label: Tp(aT.y[bp][pp])
+                ariaLabel: HY(vH.w[fY]),
+                options: QH.k.map((YY => ({
+                  value: YY,
+                  label: HY(vH.u[fY][YY])
                 }))),
-                value: Gp,
-                onChange: pp => {
-                  Up({
-                    ...ip,
-                    [bp]: pp
+                value: tY,
+                onChange: YY => {
+                  KY({
+                    ...xY,
+                    [fY]: YY
                   })
                 }
               })]
-            }), Yp && (0, Rp.jsxs)("div", {
+            }), IY && (0, mY.jsxs)("div", {
               className: "PlayerFeedbackRow",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "PlayerFeedbackLabel",
-                children: Tp("general:game")
-              }), (0, Rp.jsx)(Uo.b, {
+                children: HY("general:game")
+              }), (0, mY.jsx)(FQ.b, {
                 className: "PlayerFeedbackGame",
                 maxLength: 40,
-                defaultValue: Ip.game,
-                placeholderText: Tp("feedback:gamePlaceholder"),
-                ariaLabel: Tp("feedback:gamePlaceholder"),
-                onValueChange: vp
+                defaultValue: pY.game,
+                placeholderText: HY("feedback:gamePlaceholder"),
+                ariaLabel: HY("feedback:gamePlaceholder"),
+                onValueChange: AY
               })]
-            }), (0, Rp.jsx)(Uo.b, {
+            }), (0, mY.jsx)(FQ.b, {
               className: "PlayerFeedbackText",
               useTextarea: !0,
-              maxLength: ap.maxTextLength,
-              defaultValue: Ip.text,
-              placeholderText: Tp(aT.i[bp]),
-              ariaLabel: Tp(aT.i[bp]),
-              onValueChange: dp
-            }), (0, Rp.jsxs)("div", {
+              maxLength: VY.maxTextLength,
+              defaultValue: pY.text,
+              placeholderText: HY(vH.h[fY]),
+              ariaLabel: HY(vH.h[fY]),
+              onValueChange: DY
+            }), (0, mY.jsxs)("div", {
               className: "PlayerFeedbackUnderText",
-              children: [(0, Rp.jsxs)("div", {
+              children: [(0, mY.jsxs)("div", {
                 className: "PlayerFeedbackHint",
-                children: [!Pp && Tp("feedback:tooShort", Qp), Pp && null === cp && Tp("feedback:chooseTypeToSend")]
-              }), (0, Rp.jsx)("div", {
+                children: [!UY && HY("feedback:tooShort", nY), UY && null === WY && HY("feedback:chooseTypeToSend")]
+              }), (0, mY.jsx)("div", {
                 className: "PlayerFeedbackCount",
-                children: `${rp.length} / ${ap.maxTextLength}`
+                children: `${eY.length} / ${VY.maxTextLength}`
               })]
-            }), xp && (0, Rp.jsx)(BT.c, {
-              files: Sp,
-              onChange: Fp,
-              limits: ap,
-              disabled: Ap
-            }), Wp && (0, Rp.jsx)("div", {
+            }), sY && (0, mY.jsx)(qH.e, {
+              files: LY,
+              onChange: PY,
+              limits: VY,
+              disabled: rY
+            }), OY && (0, mY.jsx)("div", {
               className: "PlayerFeedbackHint",
-              children: Tp("feedback:playerReportNote")
+              children: HY("feedback:playerReportNote")
             })]
           })
-        }), null !== sp && (0, Rp.jsx)("div", {
+        }), null !== cY && (0, mY.jsx)("div", {
           className: "PlayerFeedbackError",
           role: "alert",
-          children: Tp(sp, Qp)
-        }), (0, Rp.jsx)("div", {
+          children: HY(cY, nY)
+        }), (0, mY.jsx)("div", {
           className: "PlayerFeedbackActions",
-          children: (0, Rp.jsx)(Op.d, {
+          children: (0, mY.jsx)(qY.e, {
             className: "PlayerFeedbackSend",
             onClick: () => {
-              Ep()
+              MY()
             },
-            disabled: !Hp,
-            loading: Ap,
-            children: Tp("feedback:send")
+            disabled: !NY,
+            loading: rY,
+            children: HY("feedback:send")
           })
         })]
       })
     }
 
-    function jT(pp) {
+    function pH(YY) {
       let {
-        showing: op
-      } = pp;
-      const [gp, Tp] = (0, Zp.useState)(0);
-      return (0, Zp.useEffect)((() => {
-        op && (0, ZT.b)()
-      }), [op]), (0, Rp.jsx)("div", {
+        showing: QY
+      } = YY;
+      const [bY, HY] = (0, lY.useState)(0);
+      return (0, lY.useEffect)((() => {
+        QY && (0, YH.c)()
+      }), [QY]), (0, mY.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: (0, Rp.jsx)(bT, {
-          shown: op,
+        children: (0, mY.jsx)(yH, {
+          shown: QY,
           onSent: () => {
-            Tp((pp => pp + 1))
+            HY((YY => YY + 1))
           }
-        }, gp)
+        }, bY)
       })
     }
-    var qT = gp(37813);
-    const CT = (0, Zp.lazy)((() => gp.e(339).then((() => gp(43445))).then((pp => ({
-        default: pp.BloxdInformation
+    var ZH = bY(38008);
+    const fH = (0, lY.lazy)((() => bY.e(339).then((() => bY(43691))).then((YY => ({
+        default: YY.BloxdInformation
       }))))),
-      iT = (0, Zp.lazy)(YZ);
+      CH = (0, lY.lazy)(Ul);
 
-    function UT(pp) {
-      return pp ? "general" : "account"
+    function oH(YY) {
+      return YY ? "general" : "account"
     }
-    const rT = new Map,
-      dT = (0, Zp.memo)((function(pp) {
+    const FH = new Map,
+      xH = (0, lY.memo)((function(YY) {
         let {
-          show: op,
-          setBeforeResumeCallback: gp
-        } = pp;
-        (0, jo.c)();
+          show: QY,
+          setBeforeResumeCallback: bY
+        } = YY;
+        (0, ZQ.c)();
         const {
-          gameState: Tp,
-          openSettingsCategory: Dp
-        } = (0, zp.m)(["gameState", "openSettingsCategory"]), {
-          userContext: ap
-        } = (0, cp.d)(), {
-          t: Bp
-        } = (0, lp.D)(), Ip = (0, Bo.d)(), jp = (0, qT.e)(), qp = (0, bo.h)("minChunkAddDist"), ip = "inGame" === Tp, [Up, rp] = (0, Zp.useState)(UT(ip)), [dp, vp] = (0, Zp.useState)(null), [Sp, Fp] = (0, Zp.useState)([]), Ap = (0, Zp.useRef)(function() {
-          const pp = new Date,
-            op = 6 * (pp.getMonth() + pp.getDate()) % Cp.E.length;
-          return [...Cp.E, ...Cp.E].slice(op, op + 6)
-        }()), yp = (0, Zp.useRef)(null), sp = (0, Zp.useRef)(null), Jp = (0, PZ.h)(cZ.j, (0, cZ.c)()), Lp = Object.keys(uZ).filter((pp => {
-          switch (pp) {
+          gameState: HY,
+          openSettingsCategory: BY
+        } = (0, vY.o)(["gameState", "openSettingsCategory"]), {
+          userContext: VY
+        } = (0, WY.c)(), {
+          t: yY
+        } = (0, ZY.B)(), pY = (0, VQ.c)(), CY = (0, ZH.e)(), oY = (0, pQ.k)("minChunkAddDist"), xY = "inGame" === HY, [KY, eY] = (0, lY.useState)(oH(xY)), [DY, AY] = (0, lY.useState)(null), [LY, PY] = (0, lY.useState)([]), rY = (0, lY.useRef)(function() {
+          const YY = new Date,
+            QY = 6 * (YY.getMonth() + YY.getDate()) % FY.z.length;
+          return [...FY.z, ...FY.z].slice(QY, QY + 6)
+        }()), jY = (0, lY.useRef)(null), cY = (0, lY.useRef)(null), hY = (0, Wl.f)(il.l, (0, il.d)()), wY = Object.keys(El).filter((YY => {
+          switch (YY) {
             case "replayViewer":
-              return ip;
+              return xY;
             case "developerTools":
-              return (0, Io.f)(ap);
+              return (0, yQ.d)(VY);
             case "texturePack":
-              return Wp.featureFlags.settings.canChangeTexturePack;
-            case "jb":
-              return Wp.featureFlags.settings.canUseShaderPacks;
+              return OY.featureFlags.settings.canChangeTexturePack;
+            case "Cf":
+              return OY.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return Wp.featureFlags.useSocialFeatures || null !== ap.dailyDrop;
+              return OY.featureFlags.useSocialFeatures || null !== VY.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== bp.siteUsed;
+              return "crazygames" !== fY.siteUsed;
             case "controller":
-              return Wp.featureFlags.useControllerSupport && (Jp || "controller" === Up);
+              return OY.featureFlags.useControllerSupport && (hY || "controller" === KY);
             case "feedback":
-              return jp;
+              return CY;
             default:
               return !0
           }
         }));
-        (0, PZ.f)("toggleFullCoordinateOverlay", (() => {
-          const pp = (0, fg.g)("showCoordinates") && (0, fg.g)("showChunkCoordinates") && (0, fg.g)("showFPS");
-          (0, fg.j)("showCoordinates", !pp), (0, fg.j)("showChunkCoordinates", !pp), (0, fg.j)("showFPS", !pp), Ip()
-        })), (0, PZ.f)("updatedChunkLoadDist", (() => {
-          Ip()
-        })), (0, Zp.useEffect)((() => {
-          if (vp(null), null === zp.b.get("openSettingsCategory")) {
-            const pp = (0, kp.j)() ? rT.get(ip) : void 0;
-            rp(pp && Lp.includes(pp) ? pp : UT(ip))
+        (0, Wl.e)("toggleFullCoordinateOverlay", (() => {
+          const YY = (0, Xb.f)("showCoordinates") && (0, Xb.f)("showChunkCoordinates") && (0, Xb.f)("showFPS");
+          (0, Xb.j)("showCoordinates", !YY), (0, Xb.j)("showChunkCoordinates", !YY), (0, Xb.j)("showFPS", !YY), pY()
+        })), (0, Wl.e)("updatedChunkLoadDist", (() => {
+          pY()
+        })), (0, lY.useEffect)((() => {
+          if (AY(null), null === vY.d.get("openSettingsCategory")) {
+            const YY = (0, dY.k)() ? FH.get(xY) : void 0;
+            eY(YY && wY.includes(YY) ? YY : oH(xY))
           }
-        }), [op]), (0, Zp.useEffect)((() => {
-          if (op && sp.current) return function(pp) {
-            if (hZ) return () => {};
-            let op = null,
-              gp = null;
-            const Zp = () => {
-                var pp;
-                null !== gp && (clearTimeout(gp), gp = null), null === (pp = op) || void 0 === pp || pp.disconnect(), op = null
+        }), [QY]), (0, lY.useEffect)((() => {
+          if (QY && cY.current) return function(YY) {
+            if (nl) return () => {};
+            let QY = null,
+              bY = null;
+            const lY = () => {
+                var YY;
+                null !== bY && (clearTimeout(bY), bY = null), null === (YY = QY) || void 0 === YY || YY.disconnect(), QY = null
               },
-              Tp = () => {
-                const op = KZ(pp);
-                null !== op && (hZ = !0, Zp(), (0, Ep.reportAnalyticsClick)({
+              HY = () => {
+                const QY = Tl(YY);
+                null !== QY && (nl = !0, lY(), (0, MY.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: gT(window.location.hostname, oT(op))
+                  value: kl(window.location.hostname, Jl(QY))
                 }))
               };
-            return gp = setTimeout((() => {
-              gp = null, Tp(), hZ || (op = new MutationObserver(Tp), op.observe(pp, {
+            return bY = setTimeout((() => {
+              bY = null, HY(), nl || (QY = new MutationObserver(HY), QY.observe(YY, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), Zp
-          }(sp.current)
-        }), [op]), (0, Zp.useEffect)((() => {
-          null !== Dp && (rp(Dp), rT.set(ip, Dp), zp.b.set({
+            }), 2e3), lY
+          }(cY.current)
+        }), [QY]), (0, lY.useEffect)((() => {
+          null !== BY && (eY(BY), FH.set(xY, BY), vY.d.set({
             openSettingsCategory: null
           }))
-        }), [Dp, ip]), (0, Zp.useLayoutEffect)((() => {
-          yp.current && (yp.current.scrollTop = 0)
-        }), [Up, op]), (0, Zp.useEffect)((() => {
-          "updateLog" === Up && (0, io.e)().then(Fp)
-        }), [Up]), (0, Zp.useEffect)((() => {
-          if ((0, Eg.G)(qp)) return;
-          const [pp, op] = (0, zZ.f)(), [gp, Zp] = (0, Pg.b)(qp), Tp = (0, HZ.c)(qp[0], pp, gp), zp = (0, HZ.c)(qp[1], op, Zp);
-          qo.gameBridge.send("setChunkAddDistance", {
-            horizontal: Tp,
-            vertical: zp
+        }), [BY, xY]), (0, lY.useLayoutEffect)((() => {
+          jY.current && (jY.current.scrollTop = 0)
+        }), [KY, QY]), (0, lY.useEffect)((() => {
+          "updateLog" === KY && (0, oQ.c)().then(PY)
+        }), [KY]), (0, lY.useEffect)((() => {
+          if ((0, sb.E)(oY)) return;
+          const [YY, QY] = (0, bl.h)(), [bY, lY] = (0, Wb.d)(oY), HY = (0, tl.g)(oY[0], YY, bY), vY = (0, tl.g)(oY[1], QY, lY);
+          fQ.gameBridge.send("setChunkAddDistance", {
+            horizontal: HY,
+            vertical: vY
           })
-        }), [qp]);
-        const Mp = (0, Zp.useCallback)((async () => {
-          dp && (await dp(), vp(null))
-        }), [dp]);
+        }), [oY]);
+        const gY = (0, lY.useCallback)((async () => {
+          DY && (await DY(), AY(null))
+        }), [DY]);
 
-        function np() {
-          To.b.close()
+        function zY() {
+          lQ.c.close()
         }
-        return (0, Zp.useEffect)((() => {
-          gp((() => Mp))
-        }), [Mp, gp]), (0, Rp.jsxs)("div", {
+        return (0, lY.useEffect)((() => {
+          bY((() => gY))
+        }), [gY, bY]), (0, mY.jsxs)("div", {
           className: "LegacySettingsMenu Menu",
-          style: op ? {} : {
+          style: QY ? {} : {
             display: "none"
           },
-          children: [(0, Rp.jsx)(ao, {
-            columnRef: sp,
-            shown: op,
-            items: Lp.map((pp => {
-              const op = uZ[pp].icon;
+          children: [(0, mY.jsx)(BQ, {
+            columnRef: cY,
+            shown: QY,
+            items: wY.map((YY => {
+              const QY = El[YY].icon;
               return {
-                id: pp,
-                faIcon: "string" === typeof op ? op : void 0,
-                iconElement: "string" === typeof op ? void 0 : (0, Rp.jsx)(op, {}),
-                title: Bp(uZ[pp].displayName),
+                id: YY,
+                faIcon: "string" === typeof QY ? QY : void 0,
+                iconElement: "string" === typeof QY ? void 0 : (0, mY.jsx)(QY, {}),
+                title: yY(El[YY].displayName),
                 redDot: !1
               }
             })),
-            selectedItemId: Up,
-            onClick: pp => {
-              !async function(pp) {
-                await Mp(), rp(pp), rT.set(ip, pp)
-              }(pp)
+            selectedItemId: KY,
+            onClick: YY => {
+              !async function(YY) {
+                await gY(), eY(YY), FH.set(xY, YY)
+              }(YY)
             }
-          }), (0, Rp.jsxs)("div", {
-            ref: yp,
+          }), (0, mY.jsxs)("div", {
+            ref: jY,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === Up && (0, Rp.jsx)(dg, {
-              showing: op,
-              inGame: ip
-            }), "general" === Up && (0, Rp.jsx)(Jg, {
-              inGame: ip
-            }), "audio" === Up && (0, Rp.jsx)(Lg, {}), "notifications" === Up && (0, Rp.jsx)(wg, {}), "graphics" === Up && (0, Rp.jsx)(TZ, {
-              minChunkAddDist: null !== qp && void 0 !== qp ? qp : [2, 2],
-              getValue: fg.g,
-              onChange: fg.j,
-              setApplySettingsCallback: vp
-            }), "controls" === Up && (0, Rp.jsx)(FZ, {}), "crosshair" === Up && (0, Rp.jsx)(WZ, {
-              showing: op
-            }), "controller" === Up && Wp.featureFlags.useControllerSupport && (0, Rp.jsx)(bZ.b, {}), Wp.featureFlags.settings.canChangeTexturePack && "texturePack" === Up && (0, Rp.jsx)(GZ.c, {}), Wp.featureFlags.settings.canUseShaderPacks && "jb" === Up && (0, Rp.jsx)(Zp.Suspense, {
+            children: ["account" === KY && (0, mY.jsx)(xb, {
+              showing: QY,
+              inGame: xY
+            }), "general" === KY && (0, mY.jsx)(rb, {
+              inGame: xY
+            }), "audio" === KY && (0, mY.jsx)(jb, {}), "notifications" === KY && (0, mY.jsx)(Ob, {}), "graphics" === KY && (0, mY.jsx)(Ql, {
+              minChunkAddDist: null !== oY && void 0 !== oY ? oY : [2, 2],
+              getValue: Xb.f,
+              onChange: Xb.j,
+              setApplySettingsCallback: AY
+            }), "controls" === KY && (0, mY.jsx)(Al, {}), "crosshair" === KY && (0, mY.jsx)(zl, {
+              showing: QY
+            }), "controller" === KY && OY.featureFlags.useControllerSupport && (0, mY.jsx)(yl.c, {}), OY.featureFlags.settings.canChangeTexturePack && "texturePack" === KY && (0, mY.jsx)(ul.c, {}), OY.featureFlags.settings.canUseShaderPacks && "Cf" === KY && (0, mY.jsx)(lY.Suspense, {
               fallback: null,
-              children: (0, Rp.jsx)(iT, {
-                setApplySettingsCallback: vp
+              children: (0, mY.jsx)(CH, {
+                setApplySettingsCallback: AY
               })
-            }), "updateLog" === Up && (0, Rp.jsx)("div", {
+            }), "updateLog" === KY && (0, mY.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Rp.jsx)("div", {
+              children: (0, mY.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: Sp.map(((pp, op) => (0, Rp.jsx)(Co.c, {
-                  updateLog: pp,
-                  index: op,
-                  close: np
-                }, op)))
+                children: LY.map(((YY, QY) => (0, mY.jsx)(CQ.d, {
+                  updateLog: YY,
+                  index: QY,
+                  close: zY
+                }, QY)))
               })
-            }), "information" === Up && (0, Rp.jsx)("div", {
+            }), "information" === KY && (0, mY.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Rp.jsx)(Zp.Suspense, {
+              children: (0, mY.jsx)(lY.Suspense, {
                 fallback: null,
-                children: (0, Rp.jsx)(CT, {})
+                children: (0, mY.jsx)(fH, {})
               })
-            }), "alternativeDomains" === Up && (0, Rp.jsxs)("div", {
+            }), "alternativeDomains" === KY && (0, mY.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, Rp.jsx)("div", {
+              children: [(0, mY.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: Bp("settingsMenu:unblockedDomainsDescription")
-              }), (0, Rp.jsx)("div", {
+                children: yY("settingsMenu:unblockedDomainsDescription")
+              }), (0, mY.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: Ap.current.map((pp => (0, Rp.jsxs)(Op.d, {
+                children: rY.current.map((YY => (0, mY.jsxs)(qY.e, {
                   onClick: () => {
-                    window.open(`https://${pp}`)
+                    window.open(`https://${YY}`)
                   },
-                  children: [(0, Rp.jsx)(Vp.e, {
+                  children: [(0, mY.jsx)(GY.e, {
                     name: "arrow-up-right-from-square"
-                  }), " ", pp]
-                }, pp)))
+                  }), " ", YY]
+                }, YY)))
               })]
-            }), "replayViewer" === Up && (0, Rp.jsx)(wZ.b, {}), "developerTools" === Up && (0, Rp.jsx)("div", {
+            }), "replayViewer" === KY && (0, mY.jsx)(Ol.c, {}), "developerTools" === KY && (0, mY.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, Rp.jsx)(Ro, {
-                setApplySettingsCallback: vp
+              children: (0, mY.jsx)(GQ, {
+                setApplySettingsCallback: AY
               })
-            }), "feedback" === Up && (0, Rp.jsx)(jT, {
-              showing: op
-            }), null !== dp && (0, Rp.jsx)("div", {
+            }), "feedback" === KY && (0, mY.jsx)(pH, {
+              showing: QY
+            }), null !== DY && (0, mY.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, Rp.jsx)(Op.d, {
+              children: (0, mY.jsx)(qY.e, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: Mp,
-                children: Bp("general:apply")
+                onClick: gY,
+                children: yY("general:apply")
               })
             })]
           })]
         })
       }));
-    var VT = gp(4768),
-      vT = gp(3254);
-    const ST = (0, Zp.lazy)((() => (0, VT.b)((pp => pp.loadCharacterCustomisationUI()), (pp => pp.CharacterCustomisationUI))));
+    var KH = bY(4719),
+      eH = bY(3140);
+    const DH = (0, lY.lazy)((() => (0, KH.c)((YY => YY.loadCharacterCustomisationUI()), (YY => YY.CharacterCustomisationUI))));
 
-    function RT(pp) {
-      var op, gp, Tp;
+    function GH(YY) {
+      var QY, bY, HY;
       let {
-        show: zp
-      } = pp;
+        show: vY
+      } = YY;
       const {
-        userContext: Op
-      } = (0, cp.d)(), Dp = (0, Xp.usePurchasesAllowed)(), ap = (0, Zp.useRef)(null);
-      var Bp, Ip;
-      Op !== Ao.NULL_USER_CONTEXT && (null === (op = ap.current) || void 0 === op ? void 0 : op.whamm) !== Op.whamm && (ap.current = {
-        whamm: Op.whamm,
-        mountKey: (null !== (Bp = null === (Ip = ap.current) || void 0 === Ip ? void 0 : Ip.mountKey) && void 0 !== Bp ? Bp : -1) + 1
+        userContext: qY
+      } = (0, WY.c)(), BY = (0, iY.usePurchasesAllowed)(), VY = (0, lY.useRef)(null);
+      var yY, pY;
+      qY !== LQ.NULL_USER_CONTEXT && (null === (QY = VY.current) || void 0 === QY ? void 0 : QY.whamm) !== qY.whamm && (VY.current = {
+        whamm: qY.whamm,
+        mountKey: (null !== (yY = null === (pY = VY.current) || void 0 === pY ? void 0 : pY.mountKey) && void 0 !== yY ? yY : -1) + 1
       });
-      const [lp, bp] = (0, Zp.useState)("characters"), [jp, qp] = (0, Zp.useState)({
+      const [ZY, fY] = (0, lY.useState)("characters"), [CY, oY] = (0, lY.useState)({
         tab: "characters",
         seq: 0
-      }), ip = pp => {
-        qp((op => ({
-          tab: pp,
-          seq: op.seq + 1
+      }), xY = YY => {
+        oY((QY => ({
+          tab: YY,
+          seq: QY.seq + 1
         })))
       };
-      (0, PZ.f)("openCustomisationTab", ip);
-      const Up = null !== (0, Zo.g)(),
-        rp = Op.getOwnedCosmeticPacks(),
-        dp = Cp.Pb.filter((pp => "pet" === pp || "aura" === pp || "hands" === pp || "walk" === pp ? Up || (0, vT.t)(pp).some((op => op !== `${pp}_none` && (0, vT.K)(pp, op, rp))) : "cape" !== pp && "nameColour" !== pp || ((0, Go.e)(Op.getPlayerRanks()) || Dp || "cape" === pp && (0, vT.t)(pp).some((op => !(0, vT.z)(pp, op) && (0, vT.K)(pp, op, rp)))))).join(),
-        Vp = (0, Zp.useMemo)((() => dp.split(",")), [dp]);
-      if (!zp) return null;
-      const vp = Vp.map((pp => ({
-        id: pp,
-        faIcon: Cp.L[pp],
-        title: Cp.M[pp],
+      (0, Wl.e)("openCustomisationTab", xY);
+      const KY = null !== (0, bQ.g)(),
+        eY = qY.getOwnedCosmeticPacks(),
+        DY = FY.Zb.filter((YY => "pet" === YY || "aura" === YY || "hands" === YY || "walk" === YY ? KY || (0, eH.w)(YY).some((QY => QY !== `${YY}_none` && (0, eH.G)(YY, QY, eY))) : "cape" !== YY && "nameColour" !== YY || ((0, uQ.e)(qY.getPlayerRanks()) || BY || "cape" === YY && (0, eH.w)(YY).some((QY => !(0, eH.y)(YY, QY) && (0, eH.G)(YY, QY, eY)))))).join(),
+        GY = (0, lY.useMemo)((() => DY.split(",")), [DY]);
+      if (!vY) return null;
+      const AY = GY.map((YY => ({
+        id: YY,
+        faIcon: FY.G[YY],
+        title: FY.K[YY],
         redDot: !1
       })));
-      return (0, Rp.jsxs)("div", {
+      return (0, mY.jsxs)("div", {
         className: "Menu LegacyCharCustomisation",
-        children: [(0, Rp.jsx)(ao, {
-          items: vp,
-          selectedItemId: lp,
-          onClick: pp => {
-            ip(pp)
+        children: [(0, mY.jsx)(BQ, {
+          items: AY,
+          selectedItemId: ZY,
+          onClick: YY => {
+            xY(YY)
           }
-        }), (0, Rp.jsx)("div", {
+        }), (0, mY.jsx)("div", {
           className: "MenuBody",
-          children: (0, Rp.jsx)(Zp.Suspense, {
-            fallback: (0, Rp.jsx)("div", {
+          children: (0, mY.jsx)(lY.Suspense, {
+            fallback: (0, mY.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, Rp.jsx)(ro.d, {})
+              children: (0, mY.jsx)(xQ.d, {})
             }),
-            children: (0, Rp.jsx)(ST, {
-              sections: Vp,
-              jump: jp,
-              onSectionShown: bp
-            }, null !== (gp = null === (Tp = ap.current) || void 0 === Tp ? void 0 : Tp.mountKey) && void 0 !== gp ? gp : 0)
+            children: (0, mY.jsx)(DH, {
+              sections: GY,
+              jump: CY,
+              onSectionShown: fY
+            }, null !== (bY = null === (HY = VY.current) || void 0 === HY ? void 0 : HY.mountKey) && void 0 !== bY ? bY : 0)
           })
         })]
       })
     }
-    var FT = gp(38307),
-      AT = gp(4253);
-    const yT = (0, Zp.lazy)((() => Promise.resolve().then((() => gp(6892))).then((pp => pp.inGameUiLoaded().then((() => gp.e(141).then((() => gp(44602))).then((pp => ({
-        default: pp.LegacyLobbyLeaderboard
+    var AH = bY(38449),
+      LH = bY(4179);
+    const mH = (0, lY.lazy)((() => Promise.resolve().then((() => bY(6939))).then((YY => YY.inGameUiLoaded().then((() => bY.e(141).then((() => bY(44842))).then((YY => ({
+        default: YY.LegacyLobbyLeaderboard
       }))))))))),
-      sT = (0, Zp.lazy)((() => Promise.all([gp.e(312), gp.e(342), gp.e(347)]).then((() => gp(44611))).then((pp => ({
-        default: pp.LegacyLobbyManageView
+      PH = (0, lY.lazy)((() => Promise.all([bY.e(312), bY.e(342), bY.e(347)]).then((() => bY(44848))).then((YY => ({
+        default: YY.LegacyLobbyManageView
       })))));
 
-    function JT(pp) {
+    function rH(YY) {
       let {
-        show: op
-      } = pp;
-      return op ? (0, Rp.jsx)(LT, {}) : null
+        show: QY
+      } = YY;
+      return QY ? (0, mY.jsx)(jH, {}) : null
     }
 
-    function LT() {
-      const pp = (0, AT.e)();
-      return (0, Rp.jsxs)(Rp.Fragment, {
-        children: [(0, Rp.jsx)(FT.d, {}), (0, Rp.jsxs)(Zp.Suspense, {
-          fallback: (0, Rp.jsx)("div", {
+    function jH() {
+      const YY = (0, LH.b)();
+      return (0, mY.jsxs)(mY.Fragment, {
+        children: [(0, mY.jsx)(AH.b, {}), (0, mY.jsxs)(lY.Suspense, {
+          fallback: (0, mY.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, Rp.jsx)(ro.d, {})
+            children: (0, mY.jsx)(xQ.d, {})
           }),
-          children: [pp && (0, Rp.jsx)(sT, {
-            leaderboard: (0, Rp.jsx)(yT, {})
-          }), !pp && (0, Rp.jsx)(yT, {})]
+          children: [YY && (0, mY.jsx)(PH, {
+            leaderboard: (0, mY.jsx)(mH, {})
+          }), !YY && (0, mY.jsx)(mH, {})]
         })]
       })
     }
-    gp(4572), gp(38338);
-    var kT = gp(2067),
-      MT = gp(4157),
-      nT = gp(4596),
-      XT = gp(4613),
-      mT = gp(4544),
-      WT = gp(1958),
-      cT = gp(4728),
-      GT = gp(4604),
-      wT = gp(4910),
-      PT = gp(3279),
-      HT = gp(5099),
-      uT = gp(3273),
-      YT = gp(38342),
-      xT = gp(3176),
-      QT = gp(5085),
-      ET = gp(5112),
-      hT = gp(5056),
-      tT = gp(38345),
-      eT = gp(38407),
-      fT = gp(4747),
-      KT = gp(38412),
-      NT = gp(4515),
-      pz = gp(38423),
-      oz = gp(38447);
-    const gz = {
+    bY(4518), bY(38478);
+    var cH = bY(2001),
+      hH = bY(4084),
+      wH = bY(4550),
+      dH = bY(4564),
+      gH = bY(4492),
+      zH = bY(1905),
+      iH = bY(4688),
+      uH = bY(4558),
+      OH = bY(4852),
+      WH = bY(3172),
+      tH = bY(5016),
+      EH = bY(3168),
+      UH = bY(38482),
+      NH = bY(3067),
+      IH = bY(5010),
+      sH = bY(5020),
+      nH = bY(4980),
+      MH = bY(38484),
+      aH = bY(38538),
+      XH = bY(4704),
+      TH = bY(38543),
+      RH = bY(4460),
+      SH = bY(38551),
+      JH = bY(38569);
+    const kH = {
         kind: "board"
       },
-      Zz = {
+      Yv = {
         display: "none"
       };
-    let Tz = !1;
-    (0, sp.q)(XT.prefetchBillingOfferings);
-    const zz = (0, Zp.memo)((function(pp) {
-      var op;
+    let Qv = !1;
+    (0, cY.w)(dH.prefetchBillingOfferings);
+    const bv = (0, lY.memo)((function(YY) {
+      var QY;
       let {
-        show: gp
-      } = pp;
+        show: bY
+      } = YY;
       const {
-        t: Tp
-      } = (0, lp.D)(), {
-        userContext: Op
-      } = (0, cp.d)(), Dp = (0, Xp.usePurchasesAllowed)(), ap = Op !== Ao.NULL_USER_CONTEXT, Bp = (0, HT.m)(Op, gp), [Ip, bp] = (0, jo.c)(), {
-        page: jp,
-        urlMode: qp,
-        goTo: Cp
-      } = (0, uT.h)(), ip = function(pp) {
-        return "superRank" === pp.kind ? "superRank" : "pack" === pp.kind ? pp.pack : null
-      }(jp), {
-        gameState: Up
-      } = (0, zp.m)(["gameState"]), rp = null !== (0, zo.t)((0, To.h)()), Vp = "landingPage" === Up;
-      (0, YT.d)(gp && rp && Vp, "pack" === jp.kind), (0, Qo.f)(gp), (0, Zp.useEffect)((() => {
-        rp && (0, XT.prefetchBillingOfferings)()
-      }), [rp]), (0, Zp.useEffect)((() => {
-        rp && !gp && Vp && (0, xT.y)()
-      }), [rp, gp, Vp]);
-      const [vp, Sp] = (0, Zp.useState)(0), [Fp, Ap] = (0, Zp.useState)(null), [yp, Jp] = (0, Zp.useState)(null), [Lp, kp] = (0, Zp.useState)(null), [Mp, np] = (0, Zp.useState)(null), [mp, Wp] = (0, Zp.useState)(0), Gp = (0, Zp.useRef)(null), wp = (0, Zp.useRef)(null), [Pp, Hp] = (0, Zp.useState)(!1), Yp = (0, Zp.useRef)(null), xp = (0, Zp.useRef)(null), Qp = (0, Zp.useRef)(null), hp = (0, Zp.useRef)(!1), tp = (0, sp.C)(), ep = (0, Zp.useRef)(0);
+        t: HY
+      } = (0, ZY.B)(), {
+        userContext: qY
+      } = (0, WY.c)(), BY = (0, iY.usePurchasesAllowed)(), VY = qY !== LQ.NULL_USER_CONTEXT, yY = (0, tH.k)(qY, bY), [pY, fY] = (0, ZQ.c)(), {
+        page: CY,
+        urlMode: oY,
+        goTo: FY
+      } = (0, EH.f)(), xY = function(YY) {
+        return "superRank" === YY.kind ? "superRank" : "pack" === YY.kind ? YY.pack : null
+      }(CY), {
+        gameState: KY
+      } = (0, vY.o)(["gameState"]), eY = null !== (0, HQ.w)((0, lQ.h)()), GY = "landingPage" === KY;
+      (0, UH.b)(bY && eY && GY, "pack" === CY.kind), (0, IQ.j)(bY), (0, lY.useEffect)((() => {
+        eY && (0, dH.prefetchBillingOfferings)()
+      }), [eY]), (0, lY.useEffect)((() => {
+        eY && !bY && GY && (0, NH.t)()
+      }), [eY, bY, GY]);
+      const [AY, LY] = (0, lY.useState)(0), [PY, rY] = (0, lY.useState)(null), [jY, hY] = (0, lY.useState)(null), [wY, dY] = (0, lY.useState)(null), [gY, zY] = (0, lY.useState)(null), [uY, OY] = (0, lY.useState)(0), tY = (0, lY.useRef)(null), EY = (0, lY.useRef)(null), [UY, NY] = (0, lY.useState)(!1), IY = (0, lY.useRef)(null), sY = (0, lY.useRef)(null), nY = (0, lY.useRef)(null), aY = (0, lY.useRef)(!1), XY = (0, cY.D)(), TY = (0, lY.useRef)(0);
 
-      function fp() {
-        Sp((pp => pp + 1))
-      }(0, Zp.useEffect)((() => {
-        if (gp) {
-          if (Tz = !0, (0, sp.k)(), tp && tp.seq !== ep.current) {
-            var pp;
-            ep.current = tp.seq, "loginResume" !== tp.source && (0, sp.v)();
-            const op = (0, sp.c)(tp);
-            qp || Cp(op), np(null !== (pp = tp.highlight) && void 0 !== pp ? pp : null);
-            const gp = "newPlayerDeal" === tp.source || "loginResume" === tp.source && void 0 !== tp.highlight && (0, NT.f)(Op).includes(tp.highlight);
-            Wp((pp => gp ? pp + 1 : 0)), Jp(null), "gift" === tp.mode && tp.giftRecipientName ? Bp.choose(tp.giftRecipientName, "prefilled") : Bp.clear(), "gift" !== tp.mode || tp.giftRecipientName || fp()
+      function RY() {
+        LY((YY => YY + 1))
+      }(0, lY.useEffect)((() => {
+        if (bY) {
+          if (Qv = !0, (0, cY.l)(), XY && XY.seq !== TY.current) {
+            var YY;
+            TY.current = XY.seq, "loginResume" !== XY.source && (0, cY.A)();
+            const QY = (0, cY.b)(XY);
+            oY || FY(QY), zY(null !== (YY = XY.highlight) && void 0 !== YY ? YY : null);
+            const bY = "newPlayerDeal" === XY.source || "loginResume" === XY.source && void 0 !== XY.highlight && (0, RH.d)(qY).includes(XY.highlight);
+            OY((YY => bY ? YY + 1 : 0)), hY(null), "gift" === XY.mode && XY.giftRecipientName ? yY.choose(XY.giftRecipientName, "prefilled") : yY.clear(), "gift" !== XY.mode || XY.giftRecipientName || RY()
           }
-        } else Wp(0)
-      }), [gp, tp]), (0, sp.z)(gp, tp, (pp => {
-        (0, Ep.reportAnalyticsClick)({
+        } else OY(0)
+      }), [bY, XY]), (0, cY.B)(bY, XY, (YY => {
+        (0, MY.reportAnalyticsClick)({
           id: "store.open",
-          value: pp
+          value: YY
         })
       }));
-      const Kp = (0, NT.T)(),
-        Np = null !== Mp && null === Kp && null === (0, NT.g)((0, NT.c)(Op)) && (0, NT.f)(Op).includes(Mp);
-      (0, Zp.useEffect)((() => {
-        if (!Mp) return;
-        const pp = setTimeout((() => {
-          np(null)
-        }), Np ? 15e3 : 4e3);
+      const SY = (0, RH.O)(),
+        JY = null !== gY && null === SY && null === (0, RH.f)((0, RH.b)(qY)) && (0, RH.d)(qY).includes(gY);
+      (0, lY.useEffect)((() => {
+        if (!gY) return;
+        const YY = setTimeout((() => {
+          zY(null)
+        }), JY ? 15e3 : 4e3);
         return () => {
-          clearTimeout(pp)
+          clearTimeout(YY)
         }
-      }), [Mp, Np]), (0, Zp.useLayoutEffect)((() => {
-        if (!gp) return xp.current = null, void(Qp.current = null);
-        var pp, op;
-        if (ip) return xp.current = ip, void(null === (pp = wp.current) || void 0 === pp || null === (op = pp.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === op || op.focus());
-        const Zp = Gp.current;
-        if (Zp && xp.current) {
-          const pp = Qp.current;
-          null !== pp && (Zp.scrollTop = pp);
-          const op = Zp.querySelector(`[data-store-item="${xp.current}"]`);
-          if (op) {
-            const gp = op.getBoundingClientRect(),
-              Tp = Zp.getBoundingClientRect();
-            op.focus({
-              preventScroll: null !== pp && gp.bottom > Tp.top && gp.top < Tp.bottom
+      }), [gY, JY]), (0, lY.useLayoutEffect)((() => {
+        if (!bY) return sY.current = null, void(nY.current = null);
+        var YY, QY;
+        if (xY) return sY.current = xY, void(null === (YY = EY.current) || void 0 === YY || null === (QY = YY.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === QY || QY.focus());
+        const lY = tY.current;
+        if (lY && sY.current) {
+          const YY = nY.current;
+          null !== YY && (lY.scrollTop = YY);
+          const QY = lY.querySelector(`[data-store-item="${sY.current}"]`);
+          if (QY) {
+            const bY = QY.getBoundingClientRect(),
+              HY = lY.getBoundingClientRect();
+            QY.focus({
+              preventScroll: null !== YY && bY.bottom > HY.top && bY.top < HY.bottom
             })
           }
-          xp.current = null
+          sY.current = null
         }
-      }), [ip, gp]), (0, Zp.useEffect)((() => {
-        Jp(null)
-      }), [Bp.query, ip]), (0, Zp.useEffect)((() => {
-        if (!Lp) return;
-        const pp = setTimeout((() => {
-          kp(null)
+      }), [xY, bY]), (0, lY.useEffect)((() => {
+        hY(null)
+      }), [yY.query, xY]), (0, lY.useEffect)((() => {
+        if (!wY) return;
+        const YY = setTimeout((() => {
+          dY(null)
         }), 8e3);
         return () => {
-          clearTimeout(pp)
+          clearTimeout(YY)
         }
-      }), [Lp]);
-      const po = Op.superRankInfo,
-        oo = Op.getOwnedCosmeticPacks(),
-        go = (0, PT.o)(Bp.query),
-        Zo = (0, PT.g)({
-          mode: go,
-          playerKnown: ap,
-          superRankInfo: po,
-          soldTierId: (0, wo.u)(Date.now()).product.tierId,
+      }), [wY]);
+      const kY = qY.superRankInfo,
+        YQ = qY.getOwnedCosmeticPacks(),
+        QQ = (0, WH.t)(yY.query),
+        bQ = (0, WH.e)({
+          mode: QQ,
+          playerKnown: VY,
+          superRankInfo: kY,
+          soldTierId: (0, OQ.v)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: oo,
-          packs: kT.v,
-          recipient: Bp.recipient
+          ownedPacks: YQ,
+          packs: cH.q,
+          recipient: yY.recipient
         }),
-        Oo = Op.isLoggedIn();
-      (0, Zp.useEffect)((() => {
-        if (!Oo || !gp) return;
-        const pp = (0, NT.f)(Op),
-          op = (0, sp.v)((op => !0 !== op.newPlayerDeal && !pp.includes(op.item))),
-          Zp = op && (0, PT.k)(op, kT.v);
-        op && Zp && ((0, Ep.reportAnalyticsClick)({
+        vQ = qY.isLoggedIn();
+      (0, lY.useEffect)((() => {
+        if (!vQ || !bY) return;
+        const YY = (0, RH.d)(qY),
+          QY = (0, cY.A)((QY => !0 !== QY.newPlayerDeal && !YY.includes(QY.item))),
+          lY = QY && (0, WH.p)(QY, cH.q);
+        QY && lY && ((0, MY.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: op.item
-        }), (0, sp.l)(Zp))
-      }), [Oo, gp]);
-      const Do = gp && "gift" === go,
-        ao = (0, Zp.useRef)(Do);
-      ao.current = Do;
-      const Bo = "none" !== Bp.recipient.status,
-        Io = (0, Zp.useRef)(!1);
-      (0, Zp.useEffect)((() => {
-        Do ? Bo && !Io.current && (Io.current = !0, (0, oz.d)((() => ao.current))) : Io.current = !1
-      }), [Do, Bo]);
-      const bo = (0, PT.s)({
-        superRankDaysLeft: Zo.superRankDaysLeft,
-        openedThisSession: Tz || gp,
-        seenNewItems: (0, sp.j)()
+          value: QY.item
+        }), (0, cY.o)(lY))
+      }), [vQ, bY]);
+      const qQ = bY && "gift" === QQ,
+        BQ = (0, lY.useRef)(qQ);
+      BQ.current = qQ;
+      const VQ = "none" !== yY.recipient.status,
+        yQ = (0, lY.useRef)(!1);
+      (0, lY.useEffect)((() => {
+        qQ ? VQ && !yQ.current && (yQ.current = !0, (0, JH.b)((() => BQ.current))) : yQ.current = !1
+      }), [qQ, VQ]);
+      const pQ = (0, WH.v)({
+        superRankDaysLeft: bQ.superRankDaysLeft,
+        openedThisSession: Qv || bY,
+        seenNewItems: (0, cY.k)()
       });
-      (0, Zp.useEffect)((() => {
-        (0, sp.r)(bo)
-      }), [bo]);
-      const qo = "self" === go,
-        Co = (0, KT.d)(gp, gp && qo && "board" === jp.kind);
-      if (!gp || !Dp) return Pp && Hp(!1), null;
-      const io = bp > Ip && Ip <= 700,
-        Uo = !io && bp <= 420,
-        ro = "gift" === go ? (0, PT.j)(Bp.recipient) : null,
-        Vo = null !== Fp,
-        vo = "gift" === go ? {
-          name: ro,
-          cosmetics: Bp.recipientCosmetics,
+      (0, lY.useEffect)((() => {
+        (0, cY.x)(pQ)
+      }), [pQ]);
+      const fQ = "self" === QQ,
+        CQ = (0, TH.f)(bY, bY && fQ && "board" === CY.kind);
+      if (!bY || !BY) return UY && NY(!1), null;
+      const oQ = fY > pY && pY <= 700,
+        FQ = !oQ && fY <= 420,
+        xQ = "gift" === QQ ? (0, WH.l)(yY.recipient) : null,
+        KQ = null !== PY,
+        eQ = "gift" === QQ ? {
+          name: xQ,
+          cosmetics: yY.recipientCosmetics,
           gift: !0
         } : {
-          name: ap && Op.getPlayerName() || null,
-          cosmetics: Op.getPlayerCosmetics(),
+          name: VY && qY.getPlayerName() || null,
+          cosmetics: qY.getPlayerCosmetics(),
           gift: !1
         };
 
-      function So(pp, op) {
-        (0, Ep.reportAnalyticsClick)({
+      function DQ(YY, QY) {
+        (0, MY.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${op?"gift":"self"}:${pp}`
-        }), op && (Bp.recordGift(op.name, pp), Ro(op))
+          value: `${QY?"gift":"self"}:${YY}`
+        }), QY && (yY.recordGift(QY.name, YY), GQ(QY))
       }
 
-      function Ro(pp) {
-        (0, HT.i)({
-          name: pp.name,
-          cosmetics: pp.cosmetics
-        }), Cp(gz), kp((op => {
-          var gp;
+      function GQ(YY) {
+        (0, tH.g)({
+          name: YY.name,
+          cosmetics: YY.cosmetics
+        }), FY(kH), dY((QY => {
+          var bY;
           return {
-            name: pp.name,
-            seq: (null !== (gp = null === op || void 0 === op ? void 0 : op.seq) && void 0 !== gp ? gp : 0) + 1
+            name: YY.name,
+            seq: (null !== (bY = null === QY || void 0 === QY ? void 0 : QY.seq) && void 0 !== bY ? bY : 0) + 1
           }
         }))
       }
-      async function Fo(pp) {
-        var op, gp;
-        if (hp.current) return;
-        Jp(null), np(null);
-        const Zp = "gift" === go ? {
-          name: (0, PT.j)(Bp.recipient),
-          cosmetics: Bp.recipientCosmetics
+      async function AQ(YY) {
+        var QY, bY;
+        if (aY.current) return;
+        hY(null), zY(null);
+        const lY = "gift" === QQ ? {
+          name: (0, WH.l)(yY.recipient),
+          cosmetics: yY.recipientCosmetics
         } : null;
-        if (Zp && !Zp.name) return void fp();
-        const Tp = "superRank" === pp ? (0, wo.u)(Date.now()).id : (0, MT.c)(pp),
-          zp = (0, sp.i)();
-        hp.current = !0;
-        const Op = await (0, GT.h)(Tp, null !== (op = null === Zp || void 0 === Zp ? void 0 : Zp.name) && void 0 !== op ? op : null, Lo.g, zp);
-        if (hp.current = !1, !Op) return;
-        Ap(pp);
-        const Dp = await mT.premiumCurrencyWalletStore.purchase(Tp, null !== (gp = null === Zp || void 0 === Zp ? void 0 : Zp.name) && void 0 !== gp ? gp : null, Op, zp);
-        if (Ap(null), Dp) return Dp === nT.d.rankTierNotSold && (0, Qo.c)(Tp), void Jp(Dp);
-        So(pp, Zp), Zp ? (0, wT.g)(Op) : (0, fT.b)(Tp)
+        if (lY && !lY.name) return void RY();
+        const HY = "superRank" === YY ? (0, OQ.v)(Date.now()).id : (0, hH.b)(YY),
+          vY = (0, cY.g)();
+        aY.current = !0;
+        const qY = await (0, uH.f)(HY, null !== (QY = null === lY || void 0 === lY ? void 0 : lY.name) && void 0 !== QY ? QY : null, jQ.e, vY);
+        if (aY.current = !1, !qY) return;
+        rY(YY);
+        const BY = await gH.premiumCurrencyWalletStore.purchase(HY, null !== (bY = null === lY || void 0 === lY ? void 0 : lY.name) && void 0 !== bY ? bY : null, qY, vY);
+        if (rY(null), BY) return BY === wH.c.rankTierNotSold && (0, IQ.e)(HY), void hY(BY);
+        DQ(YY, lY), lY ? (0, OH.j)(qY) : (0, XH.b)(HY)
       }
-      const yo = dp()("Store LegacyStore", {
-        StoreGift: "gift" === go,
-        StorePortrait: io,
-        StoreCompact: Uo
+      const mQ = DY()("Store LegacyStore", {
+        StoreGift: "gift" === QQ,
+        StorePortrait: oQ,
+        StoreCompact: FQ
       });
-      let so = null;
-      if ("pack" === jp.kind) {
-        const pp = jp.pack,
-          op = Zo.packs.find((op => op.pack === pp)),
-          gp = "error" === Bp.recipient.status ? Bp.recipient.error : null,
-          Zp = null !== yp && void 0 !== yp ? yp : gp;
-        so = (0, Rp.jsx)("div", {
-          ref: wp,
+      let PQ = null;
+      if ("pack" === CY.kind) {
+        const YY = CY.pack,
+          QY = bQ.packs.find((QY => QY.pack === YY)),
+          bY = "error" === yY.recipient.status ? yY.recipient.error : null,
+          lY = null !== jY && void 0 !== jY ? jY : bY;
+        PQ = (0, mY.jsx)("div", {
+          ref: EY,
           className: "CosmeticShopContainer LegacyCosmeticShopContainer",
-          children: (0, Rp.jsx)(cT.d, {
-            pack: pp,
+          children: (0, mY.jsx)(iH.b, {
+            pack: YY,
             onBack: () => {
-              Cp(gz)
+              FY(kH)
             },
             onPurchased: () => {
-              So(pp, null)
+              DQ(YY, null)
             },
-            giftCta: op && (0, Rp.jsx)(hT.f, {
-              state: "gift" === go ? op.state : "needsRecipient",
-              item: pp,
-              price: (Jo = pp, "superRank" === Jo ? (0, wo.u)(Date.now()).price : (0, MT.g)(Jo)),
-              busy: Vo,
+            giftCta: QY && (0, mY.jsx)(nH.i, {
+              state: "gift" === QQ ? QY.state : "needsRecipient",
+              item: YY,
+              price: (rQ = YY, "superRank" === rQ ? (0, OQ.v)(Date.now()).price : (0, hH.e)(rQ)),
+              busy: KQ,
               onAct: () => {
-                Fo(pp)
+                AQ(YY)
               },
               onNeedRecipient: () => {
-                Yp.current ? Yp.current.focus() : (Cp(gz), fp())
+                IY.current ? IY.current.focus() : (FY(kH), RY())
               },
-              highlight: Mp === pp
+              highlight: gY === YY
             }),
-            giftNote: Zp && Tp(Zp),
-            recipientInput: (0, Rp.jsx)(ET.e, {
+            giftNote: lY && HY(lY),
+            recipientInput: (0, mY.jsx)(sH.d, {
               className: "CosmeticShopGiftRecipientInput",
-              placeholderText: Tp("socialBar:enterPlayerName"),
-              giftRecipient: Bp,
-              inputRef: Yp,
-              text: Bp.query
+              placeholderText: HY("socialBar:enterPlayerName"),
+              giftRecipient: yY,
+              inputRef: IY,
+              text: yY.query
             }),
-            onBuyForYourself: Bp.clear,
-            ownedPacks: oo,
-            startAsGift: "gift" === go,
-            highlightCta: Mp === pp
-          }, pp)
+            onBuyForYourself: yY.clear,
+            ownedPacks: YQ,
+            startAsGift: "gift" === QQ,
+            highlightCta: gY === YY
+          }, YY)
         })
       }
-      var Jo;
-      "superRank" === jp.kind && null !== Zo.superRank && (so = (0, Rp.jsx)("div", {
-        ref: wp,
-        className: dp()(yo, "StoreDetailView"),
-        children: (0, Rp.jsx)(eT.b, {
-          state: Zo.superRank.state,
-          daysLeft: Zo.superRankDaysLeft,
-          wearer: vo,
-          mode: go,
-          giftName: ro,
-          busy: Vo,
-          highlight: "superRank" === Mp,
-          purchaseError: yp,
+      var rQ;
+      "superRank" === CY.kind && null !== bQ.superRank && (PQ = (0, mY.jsx)("div", {
+        ref: EY,
+        className: DY()(mQ, "StoreDetailView"),
+        children: (0, mY.jsx)(aH.d, {
+          state: bQ.superRank.state,
+          daysLeft: bQ.superRankDaysLeft,
+          wearer: eQ,
+          mode: QQ,
+          giftName: xQ,
+          busy: KQ,
+          highlight: "superRank" === gY,
+          purchaseError: jY,
           onBack: () => {
-            Cp(gz)
+            FY(kH)
           },
           onChooseRecipient: () => {
-            Cp(gz), fp()
+            FY(kH), RY()
           },
           onAct: () => {
-            Fo("superRank")
+            AQ("superRank")
           }
         })
       }));
-      const ko = null === so;
-      return ko && !Pp && Hp(!0), ko || Pp ? (0, Rp.jsxs)(Rp.Fragment, {
-        children: [so, (0, Rp.jsxs)("div", {
-          ref: Gp,
-          className: yo,
-          style: ko ? void 0 : Zz,
-          onScroll: pp => {
-            ko && (Qp.current = pp.currentTarget.scrollTop)
+      const cQ = null === PQ;
+      return cQ && !UY && NY(!0), cQ || UY ? (0, mY.jsxs)(mY.Fragment, {
+        children: [PQ, (0, mY.jsxs)("div", {
+          ref: tY,
+          className: mQ,
+          style: cQ ? void 0 : Yv,
+          onScroll: YY => {
+            cQ && (nY.current = YY.currentTarget.scrollTop)
           },
-          children: [(0, Rp.jsx)("div", {
+          children: [(0, mY.jsx)("div", {
             className: "StoreTopRow",
-            children: (0, Rp.jsx)(QT.b, {
-              selfName: ap ? Op.getPlayerName() : "",
-              giftRecipient: Bp,
-              suggestionsVersion: null !== (op = null === Lp || void 0 === Lp ? void 0 : Lp.seq) && void 0 !== op ? op : 0,
-              pulseSignal: ko ? vp : 0,
-              disabled: Vo || !ap
+            children: (0, mY.jsx)(IH.d, {
+              selfName: VY ? qY.getPlayerName() : "",
+              giftRecipient: yY,
+              suggestionsVersion: null !== (QY = null === wY || void 0 === wY ? void 0 : wY.seq) && void 0 !== QY ? QY : 0,
+              pulseSignal: cQ ? AY : 0,
+              disabled: KQ || !VY
             })
-          }), Lp && (0, Rp.jsxs)(fo.b, {
+          }), wY && (0, mY.jsxs)(XQ.c, {
             level: 3,
             className: "StoreNotice StoreNoticeGiftSent",
             onClick: () => {
-              kp(null)
+              dY(null)
             },
-            children: [(0, Rp.jsx)(WT.d, {
-              showSignal: Lp.seq
-            }), PT.c, " ", Tp("store:giftSent", {
-              name: Lp.name
+            children: [(0, mY.jsx)(zH.c, {
+              showSignal: wY.seq
+            }), WH.c, " ", HY("store:giftSent", {
+              name: wY.name
             })]
-          }, Lp.seq), !Lp && yp && (0, Rp.jsx)("div", {
+          }, wY.seq), !wY && jY && (0, mY.jsx)("div", {
             className: "StoreNotice StoreNoticeError",
-            children: Tp(yp)
-          }), qo && Co.claimFailed, (0, Rp.jsx)(tT.d, {
-            layout: Zo,
-            hidden: !ko,
-            mountAtOnce: null !== xp.current,
-            bundleGift: "gift" === go ? {
-              recipientName: ro,
-              lookingUp: "pending" === Bp.recipient.status,
-              busy: Vo,
-              onNeedRecipient: fp,
-              onSent: pp => {
-                (0, Ep.reportAnalyticsClick)({
+            children: HY(jY)
+          }), fQ && CQ.claimFailed, (0, mY.jsx)(MH.e, {
+            layout: bQ,
+            hidden: !cQ,
+            mountAtOnce: null !== sY.current,
+            bundleGift: "gift" === QQ ? {
+              recipientName: xQ,
+              lookingUp: "pending" === yY.recipient.status,
+              busy: KQ,
+              onNeedRecipient: RY,
+              onSent: YY => {
+                (0, MY.reportAnalyticsClick)({
                   id: "store.purchase_done",
                   value: "gift:superGems"
-                }), Ro({
-                  name: pp,
-                  cosmetics: Bp.recipientCosmetics
+                }), GQ({
+                  name: YY,
+                  cosmetics: yY.recipientCosmetics
                 })
               }
             } : null,
-            superRankTotalDays: (0, PT.t)(po),
-            busy: Vo,
-            highlightItem: Mp,
-            onOpen: function(pp) {
-              (0, Ep.reportAnalyticsClick)({
+            superRankTotalDays: (0, WH.z)(kY),
+            busy: KQ,
+            highlightItem: gY,
+            onOpen: function(YY) {
+              (0, MY.reportAnalyticsClick)({
                 id: "store.item_open",
-                value: pp
-              }), Cp((0, sp.g)(pp))
+                value: YY
+              }), FY((0, cY.d)(YY))
             },
-            onAct: Fo,
-            onNeedRecipient: fp,
-            dailyDropTile: qo && Co.tile,
-            rankWearer: vo,
-            portrait: io,
-            dealBanner: "self" === go && null !== Kp && (0, Rp.jsx)(pz.b, {
-              view: Kp,
-              highlight: Mp,
-              scrollSignal: mp,
+            onAct: AQ,
+            onNeedRecipient: RY,
+            dailyDropTile: fQ && CQ.tile,
+            rankWearer: eQ,
+            portrait: oQ,
+            dealBanner: "self" === QQ && null !== SY && (0, mY.jsx)(SH.c, {
+              view: SY,
+              highlight: gY,
+              scrollSignal: uY,
               onScrolledIntoView: () => {
-                Wp(0)
+                OY(0)
               }
             })
-          }), Co.reveal]
+          }), CQ.reveal]
         })]
-      }) : so
+      }) : PQ
     }));
-    var Oz = gp(38416);
+    var lv = bY(38546);
 
-    function Dz(pp) {
+    function Hv(YY) {
       let {
-        show: op
-      } = pp;
-      const gp = (0, KT.d)(op, op);
-      return (0, sp.z)(op && gp.shown, (0, sp.C)(), (pp => {
-        (0, Kp.n)("daily_drop.store_only_open", pp)
-      })), op && gp.shown ? (0, Rp.jsxs)("div", {
+        show: QY
+      } = YY;
+      const bY = (0, TH.f)(QY, QY);
+      return (0, cY.B)(QY && bY.shown, (0, cY.D)(), (YY => {
+        (0, SY.s)("daily_drop.store_only_open", YY)
+      })), QY && bY.shown ? (0, mY.jsxs)("div", {
         className: "Store LegacyStore StoreDailyDropOnly",
-        children: [gp.claimFailed, gp.tile && (0, Rp.jsxs)("div", {
+        children: [bY.claimFailed, bY.tile && (0, mY.jsxs)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: [gp.tile, (0, Rp.jsx)(Oz.c, {})]
-        }), gp.reveal]
+          children: [bY.tile, (0, mY.jsx)(lv.c, {})]
+        }), bY.reveal]
       }) : null
     }
-    var az = gp(2153),
-      Bz = gp(1847),
-      Iz = gp(5213),
-      lz = gp(5359),
-      bz = gp(5219),
-      jz = gp(5383),
-      qz = gp(5366),
-      Cz = gp(5412),
-      iz = gp(5237),
-      Uz = gp(5364),
-      rz = gp(5474);
+    var vv = bY(2107),
+      qv = bY(1792),
+      Bv = bY(5114),
+      Vv = bY(5260),
+      yv = bY(5119),
+      pv = bY(5292),
+      Zv = bY(5275),
+      fv = bY(5314),
+      Cv = bY(5141),
+      ov = bY(5267),
+      Fv = bY(5363);
 
-    function dz() {
+    function xv() {
       const {
-        t: pp
-      } = (0, lp.D)(), {
-        state: op
-      } = (0, iz.n)(), gp = (0, Cz.m)("loaded" === op.status ? op.recentPlayers : []), Zp = (0, Cz.p)(), Tp = "loaded" === op.status && 0 === gp.length;
-      return (0, Rp.jsxs)(rz.b, {
-        className: dp()("SocialMenuBox SocialMenuRecentPlayers", {
-          SocialMenuBoxEmpty: Tp
+        t: YY
+      } = (0, ZY.B)(), {
+        state: QY
+      } = (0, Cv.m)(), bY = (0, fv.m)("loaded" === QY.status ? QY.recentPlayers : []), lY = (0, fv.q)(), HY = "loaded" === QY.status && 0 === bY.length;
+      return (0, mY.jsxs)(Fv.c, {
+        className: DY()("SocialMenuBox SocialMenuRecentPlayers", {
+          SocialMenuBoxEmpty: HY
         }),
-        children: [(0, Rp.jsx)(qz.f, {
-          label: pp("recentPlayers:title"),
-          meta: "loaded" === op.status ? gp.length : void 0
-        }), "loading" === op.status && (0, Rp.jsx)("div", {
+        children: [(0, mY.jsx)(Zv.e, {
+          label: YY("recentPlayers:title"),
+          meta: "loaded" === QY.status ? bY.length : void 0
+        }), "loading" === QY.status && (0, mY.jsx)("div", {
           className: "SocialMenuLoading",
-          children: (0, Rp.jsx)(ro.d, {})
-        }), "error" === op.status && (0, Rp.jsx)("div", {
+          children: (0, mY.jsx)(xQ.d, {})
+        }), "error" === QY.status && (0, mY.jsx)("div", {
           className: "SocialMenuEmpty",
-          children: pp("recentPlayers:loadFailed")
-        }), Tp && (0, Rp.jsx)("div", {
+          children: YY("recentPlayers:loadFailed")
+        }), HY && (0, mY.jsx)("div", {
           className: "SocialMenuEmpty",
-          children: pp("recentPlayers:empty")
-        }), gp.length > 0 && (0, Rp.jsx)("div", {
+          children: YY("recentPlayers:empty")
+        }), bY.length > 0 && (0, mY.jsx)("div", {
           className: "PlayerRows",
-          children: (0, Rp.jsx)(Uz.d, {
+          children: (0, mY.jsx)(ov.b, {
             lazyLoadedClassName: "SocialMenuRecentPlayersLazy",
-            observerUpdateDeps: [gp],
-            children: gp.map(((pp, op) => (0, Rp.jsx)(Cz.f, {
-              recentPlayer: pp,
-              now: Zp,
-              zIndex: gp.length - op,
+            observerUpdateDeps: [bY],
+            children: bY.map(((YY, QY) => (0, mY.jsx)(fv.g, {
+              recentPlayer: YY,
+              now: lY,
+              zIndex: bY.length - QY,
               source: "recently_played"
-            }, pp.preview.name)))
+            }, YY.preview.name)))
           })
         })]
       })
     }
-    var Vz = gp(4181),
-      vz = gp(3007),
-      Sz = gp(3103),
-      Rz = gp(2678),
-      Fz = gp(5342),
-      Az = gp(5336),
-      yz = gp(3154),
-      sz = gp(1321),
-      Jz = gp(1209);
+    var Kv = bY(4101),
+      ev = bY(2919),
+      Dv = bY(3002),
+      Gv = bY(2603),
+      Av = bY(5240),
+      Lv = bY(5237),
+      mv = bY(3043),
+      Pv = bY(1305),
+      rv = bY(1200);
 
-    function Lz(pp) {
+    function jv(YY) {
       let {
-        friends: op,
-        loading: gp,
-        followsLeader: Zp,
-        showHiddenLocationWarning: Tp
-      } = pp;
+        friends: QY,
+        loading: bY,
+        followsLeader: lY,
+        showHiddenLocationWarning: HY
+      } = YY;
       const {
-        t: zp
-      } = (0, lp.D)(), {
-        userContext: Op
-      } = (0, cp.d)();
-      return (0, Rp.jsxs)(rz.b, {
+        t: vY
+      } = (0, ZY.B)(), {
+        userContext: qY
+      } = (0, WY.c)();
+      return (0, mY.jsxs)(Fv.c, {
         className: "SocialMenuBox SocialMenuFriends",
-        children: [Tp && (0, Rp.jsxs)("div", {
+        children: [HY && (0, mY.jsxs)("div", {
           className: "SocialMenuHiddenLocationWarning",
-          children: [(0, Rp.jsx)("div", {
+          children: [(0, mY.jsx)("div", {
             className: "SocialMenuHiddenLocationWarningIcon",
-            children: (0, Rp.jsx)(Vp.e, {
+            children: (0, mY.jsx)(GY.e, {
               name: "info-circle"
             })
-          }), (0, Rp.jsx)("div", {
+          }), (0, mY.jsx)("div", {
             className: "SocialMenuHiddenLocationWarningText",
-            children: zp("socialBar:locationIsHidden")
+            children: vY("socialBar:locationIsHidden")
           })]
-        }), (0, Rp.jsx)(qz.f, {
-          label: (0, Rp.jsxs)(Rp.Fragment, {
-            children: [(0, Rp.jsx)(Vp.e, {
-              name: Rz.b
-            }), " ", zp("socialBar:friends")]
+        }), (0, mY.jsx)(Zv.e, {
+          label: (0, mY.jsxs)(mY.Fragment, {
+            children: [(0, mY.jsx)(GY.e, {
+              name: Gv.e
+            }), " ", vY("socialBar:friends")]
           }),
-          meta: (0, Rp.jsxs)(Rp.Fragment, {
-            children: [op.length, op.length >= (0, Ko.b)(Op.getPlayerRanks()) && (0, Rp.jsx)("span", {
+          meta: (0, mY.jsxs)(mY.Fragment, {
+            children: [QY.length, QY.length >= (0, TQ.d)(qY.getPlayerRanks()) && (0, mY.jsx)("span", {
               className: "SocialSectionTitleLimit",
-              children: zp("socialBar:limitReached")
+              children: vY("socialBar:limitReached")
             })]
           })
-        }), gp && (0, Rp.jsx)("div", {
+        }), bY && (0, mY.jsx)("div", {
           className: "SocialMenuLoading",
-          children: (0, Rp.jsx)(ro.d, {})
-        }), !gp && 0 === op.length && (0, Rp.jsx)("div", {
+          children: (0, mY.jsx)(xQ.d, {})
+        }), !bY && 0 === QY.length && (0, mY.jsx)("div", {
           className: "SocialMenuEmpty",
-          children: zp("socialBar:noFriends")
-        }), !gp && op.length > 0 && (0, Rp.jsx)("div", {
+          children: vY("socialBar:noFriends")
+        }), !bY && QY.length > 0 && (0, mY.jsx)("div", {
           className: "PlayerRows",
-          children: (0, Rp.jsx)(Uz.d, {
+          children: (0, mY.jsx)(ov.b, {
             lazyLoadedClassName: "SocialMenuFriendsLazy",
-            observerUpdateDeps: [op],
-            children: op.map(((pp, gp) => (0, Rp.jsx)(bz.i, {
-              playerSocialPreview: pp,
+            observerUpdateDeps: [QY],
+            children: QY.map(((YY, bY) => (0, mY.jsx)(yv.e, {
+              playerSocialPreview: YY,
               isFriend: !0,
               hideFriendBadge: !0,
-              onFriendRemoved: pp => {
-                az.e.removeFriendFromState(pp)
+              onFriendRemoved: YY => {
+                vv.b.removeFriendFromState(YY)
               },
-              zIndex: op.length - gp,
-              children: (0, Rp.jsx)(bz.e, {
-                friend: pp,
-                followsLeader: Zp,
+              zIndex: QY.length - bY,
+              children: (0, mY.jsx)(yv.b, {
+                friend: YY,
+                followsLeader: lY,
                 analyticsSurface: "social_menu"
               })
-            }, `${pp.name}_${pp.isError}`)))
+            }, `${YY.name}_${YY.isError}`)))
           })
         })]
       })
     }
 
-    function kz(pp) {
+    function cv(YY) {
       let {
-        show: op
-      } = pp;
-      return op ? (0, Rp.jsx)(Mz, {}) : null
+        show: QY
+      } = YY;
+      return QY ? (0, mY.jsx)(hv, {}) : null
     }
 
-    function Mz() {
+    function hv() {
       const {
-        t: pp
-      } = (0, lp.D)(), {
-        followsLeader: op,
-        partyInformation: gp
-      } = (0, Gp.l)(), {
-        loading: Tp,
-        friends: Dp,
-        requests: ap,
-        invites: Bp,
-        sameNetwork: Ip
-      } = (0, az.m)(), {
-        hideSocialLocationFrom: bp
-      } = (0, zp.m)(["hideSocialLocationFrom"]), jp = sz.k && (0, Ko.n)(bp), [qp, Cp] = (0, Zp.useState)(yz.j);
-      (0, Zp.useEffect)((() => {
-        (0, yz.c)()
+        t: YY
+      } = (0, ZY.B)(), {
+        followsLeader: QY,
+        partyInformation: bY
+      } = (0, tY.k)(), {
+        loading: HY,
+        friends: BY,
+        requests: VY,
+        invites: yY,
+        sameNetwork: pY
+      } = (0, vv.k)(), {
+        hideSocialLocationFrom: fY
+      } = (0, vY.o)(["hideSocialLocationFrom"]), CY = Pv.i && (0, TQ.k)(fY), [oY, FY] = (0, lY.useState)(mv.i);
+      (0, lY.useEffect)((() => {
+        (0, mv.b)()
       }), []);
-      const ip = ap.map((pp => pp.name)),
+      const xY = VY.map((YY => YY.name)),
         {
-          state: Up,
-          recentRequesters: rp
-        } = (0, iz.n)(),
-        vp = new Map([...("loaded" === Up.status ? Up.recentPlayers : []).map((pp => [pp.preview.name, pp])), ...rp.map((pp => [pp.name, pp]))]),
-        Fp = (0, Jz.h)("(min-width: 600px) and (orientation: landscape)") && (0, Sp.e)() && !(0, Hp.c)(),
-        Ap = (0, Rp.jsxs)(Rp.Fragment, {
-          children: [(0, Rp.jsxs)(rz.b, {
+          state: KY,
+          recentRequesters: eY
+        } = (0, Cv.m)(),
+        AY = new Map([...("loaded" === KY.status ? KY.recentPlayers : []).map((YY => [YY.preview.name, YY])), ...eY.map((YY => [YY.name, YY]))]),
+        PY = (0, rv.e)("(min-width: 600px) and (orientation: landscape)") && (0, LY.m)() && !(0, NY.c)(),
+        rY = (0, mY.jsxs)(mY.Fragment, {
+          children: [(0, mY.jsxs)(Fv.c, {
             className: "SocialMenuBox SocialMenuParty",
-            children: [(0, Rp.jsx)(qz.f, {
-              label: pp("socialBar:party")
-            }), (0, Rp.jsx)(Iz.c, {}), !(0, Hp.c)() && (0, Rp.jsx)(lz.b, {
-              title: pp("socialBar:inviteFriendsToParty"),
-              players: (0, lz.e)(Dp, gp),
+            children: [(0, mY.jsx)(Zv.e, {
+              label: YY("socialBar:party")
+            }), (0, mY.jsx)(Bv.b, {}), !(0, NY.c)() && (0, mY.jsx)(Vv.c, {
+              title: YY("socialBar:inviteFriendsToParty"),
+              players: (0, Vv.i)(BY, bY),
               areFriends: !0,
               surface: "party_box",
               shownBeforeMore: 3
             })]
-          }), sz.k && !Tp && Ip.length > 0 && (0, Rp.jsxs)(rz.b, {
+          }), Pv.i && !HY && pY.length > 0 && (0, mY.jsxs)(Fv.c, {
             className: "SocialMenuBox SocialMenuSameNetwork",
-            children: [(0, Rp.jsx)(qz.f, {
-              label: (0, Rp.jsxs)(Rp.Fragment, {
-                children: [(0, Rp.jsx)(Vp.e, {
+            children: [(0, mY.jsx)(Zv.e, {
+              label: (0, mY.jsxs)(mY.Fragment, {
+                children: [(0, mY.jsx)(GY.e, {
                   name: "wifi"
-                }), " ", pp("socialBar:sameNetwork")]
+                }), " ", YY("socialBar:sameNetwork")]
               }),
-              meta: Ip.length
-            }), (0, Rp.jsx)(jz.d, {
-              players: Ip,
-              friends: Dp,
-              followsLeader: op
+              meta: pY.length
+            }), (0, mY.jsx)(pv.c, {
+              players: pY,
+              friends: BY,
+              followsLeader: QY
             })]
           })]
         }),
-        yp = (0, Rp.jsx)(Lz, {
-          friends: Dp,
-          loading: Tp,
-          followsLeader: op,
-          showHiddenLocationWarning: jp
+        jY = (0, mY.jsx)(jv, {
+          friends: BY,
+          loading: HY,
+          followsLeader: QY,
+          showHiddenLocationWarning: CY
         });
-      return (0, Rp.jsx)("div", {
+      return (0, mY.jsx)("div", {
         className: "SocialMenu",
-        children: (0, Rp.jsxs)("div", {
-          className: dp()("SocialMenuInner", {
-            SocialMenuFriendsOwnColumn: Fp
+        children: (0, mY.jsxs)("div", {
+          className: DY()("SocialMenuInner", {
+            SocialMenuFriendsOwnColumn: PY
           }),
-          children: [Fp && (0, Rp.jsx)("div", {
+          children: [PY && (0, mY.jsx)("div", {
             className: "SocialMenuColumn",
-            children: yp
-          }), (0, Rp.jsxs)("div", {
+            children: jY
+          }), (0, mY.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [Fp && Ap, (0, Rp.jsxs)(rz.b, {
+            children: [PY && rY, (0, mY.jsxs)(Fv.c, {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, Rp.jsx)(qz.f, {
-                label: pp("socialBar:addFriend")
-              }), (0, Rp.jsx)(Az.c, {
+              children: [(0, mY.jsx)(Zv.e, {
+                label: YY("socialBar:addFriend")
+              }), (0, mY.jsx)(Lv.e, {
                 analyticsValue: "social_menu"
-              }), (0, Rp.jsx)(Fz.e, {
+              }), (0, mY.jsx)(Av.e, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), Bp.length > 0 && (0, Rp.jsxs)(rz.b, {
+            }), yY.length > 0 && (0, mY.jsxs)(Fv.c, {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, Rp.jsx)(qz.f, {
-                label: pp("socialBar:invites"),
-                meta: Bp.length
-              }), Bp.map((op => (0, Rp.jsxs)("div", {
+              children: [(0, mY.jsx)(Zv.e, {
+                label: YY("socialBar:invites"),
+                meta: yY.length
+              }), yY.map((QY => (0, mY.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, Rp.jsx)("div", {
+                children: [(0, mY.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, Rp.jsx)(Vz.e, {
-                    invite: op
+                  children: (0, mY.jsx)(Kv.c, {
+                    invite: QY
                   })
-                }), (0, Rp.jsx)("div", {
+                }), (0, mY.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, Rp.jsx)(Vz.i, {
-                    invite: op
+                  children: (0, mY.jsx)(Kv.f, {
+                    invite: QY
                   })
-                }), (0, Rp.jsx)(Op.m, {
+                }), (0, mY.jsx)(qY.n, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, vz.i)(op)
+                    (0, ev.i)(QY)
                   },
-                  analyticsClick: (0, vz.m)(op, !0, "social_menu"),
-                  children: "playRequest" === op.destination.kind ? pp("general:accept") : pp("general:join")
-                }), (0, Rp.jsx)(Bz.d, {
-                  tooltipInner: (0, Rp.jsx)(Rp.Fragment, {
-                    children: pp("general:decline")
+                  analyticsClick: (0, ev.k)(QY, !0, "social_menu"),
+                  children: "playRequest" === QY.destination.kind ? YY("general:accept") : YY("general:join")
+                }), (0, mY.jsx)(qv.g, {
+                  tooltipInner: (0, mY.jsx)(mY.Fragment, {
+                    children: YY("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, Rp.jsx)(Op.f, {
+                  children: (0, mY.jsx)(qY.g, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === qp || void 0 === qp ? void 0 : qp.kind) && qp.inviteId === op.id,
+                    padDefaultFocus: "invite" === (null === oY || void 0 === oY ? void 0 : oY.kind) && oY.inviteId === QY.id,
                     onClick: () => {
-                      az.e.declineInvite(op.id)
+                      vv.b.declineInvite(QY.id)
                     },
-                    analyticsClick: (0, vz.m)(op, !1, "social_menu"),
-                    children: (0, Rp.jsx)(Vp.e, {
+                    analyticsClick: (0, ev.k)(QY, !1, "social_menu"),
+                    children: (0, mY.jsx)(GY.e, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, op.id)))]
-            }), (0, Rp.jsxs)(rz.b, {
-              className: dp()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !Tp && 0 === ap.length
+              }, QY.id)))]
+            }), (0, mY.jsxs)(Fv.c, {
+              className: DY()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !HY && 0 === VY.length
               }),
-              children: [(0, Rp.jsx)(qz.f, {
-                label: (0, Rp.jsxs)(Rp.Fragment, {
-                  children: [(0, Rp.jsx)(Vp.e, {
-                    name: Rz.f
-                  }), " ", pp("socialBar:requests")]
+              children: [(0, mY.jsx)(Zv.e, {
+                label: (0, mY.jsxs)(mY.Fragment, {
+                  children: [(0, mY.jsx)(GY.e, {
+                    name: Gv.g
+                  }), " ", YY("socialBar:requests")]
                 }),
-                meta: (0, Rp.jsxs)(Rp.Fragment, {
-                  children: [ap.length, ap.length === Ko.s && (0, Rp.jsx)("span", {
+                meta: (0, mY.jsxs)(mY.Fragment, {
+                  children: [VY.length, VY.length === TQ.q && (0, mY.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: pp("socialBar:limitReached")
+                    children: YY("socialBar:limitReached")
                   })]
                 })
-              }), Tp && (0, Rp.jsx)("div", {
+              }), HY && (0, mY.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, Rp.jsx)(ro.d, {})
-              }), !Tp && 0 === ap.length && (0, Rp.jsx)("div", {
+                children: (0, mY.jsx)(xQ.d, {})
+              }), !HY && 0 === VY.length && (0, mY.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: pp("socialBar:noFriendRequests")
-              }), !Tp && ap.length > 0 && (0, Rp.jsx)("div", {
+                children: YY("socialBar:noFriendRequests")
+              }), !HY && VY.length > 0 && (0, mY.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, Rp.jsx)(Uz.d, {
+                children: (0, mY.jsx)(ov.b, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [ap],
-                  children: ap.map(((op, gp) => {
-                    const Zp = vp.get(op.name);
-                    return (0, Rp.jsxs)(bz.i, {
-                      playerSocialPreview: op,
-                      zIndex: ap.length - gp,
-                      padDefaultFocus: (0, yz.f)(qp, op.name, gp),
-                      status: Zp && (0, Rp.jsx)(Cz.b, {
-                        gameNameWithVariation: Zp.gameNameWithVariation,
-                        isPrivateLobby: Zp.isPrivateLobby
+                  observerUpdateDeps: [VY],
+                  children: VY.map(((QY, bY) => {
+                    const lY = AY.get(QY.name);
+                    return (0, mY.jsxs)(yv.e, {
+                      playerSocialPreview: QY,
+                      zIndex: VY.length - bY,
+                      padDefaultFocus: (0, mv.f)(oY, QY.name, bY),
+                      status: lY && (0, mY.jsx)(fv.d, {
+                        gameNameWithVariation: lY.gameNameWithVariation,
+                        isPrivateLobby: lY.isPrivateLobby
                       }),
-                      children: [(0, Rp.jsx)(Bz.d, {
-                        tooltipInner: (0, Rp.jsx)(Rp.Fragment, {
-                          children: pp("general:accept")
+                      children: [(0, mY.jsx)(qv.g, {
+                        tooltipInner: (0, mY.jsx)(mY.Fragment, {
+                          children: YY("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, Rp.jsx)(Op.d, {
+                        children: (0, mY.jsx)(qY.e, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            Cp((0, yz.d)(ip, gp)), (0, Sz.e)(op.name, !0, {
+                            FY((0, mv.e)(xY, bY)), (0, Dv.g)(QY.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -3241,19 +3241,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, Rp.jsx)(Vp.e, {
+                          children: (0, mY.jsx)(GY.e, {
                             name: "check"
                           })
                         })
-                      }), (0, Rp.jsx)(Bz.d, {
-                        tooltipInner: (0, Rp.jsx)(Rp.Fragment, {
-                          children: pp("general:decline")
+                      }), (0, mY.jsx)(qv.g, {
+                        tooltipInner: (0, mY.jsx)(mY.Fragment, {
+                          children: YY("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, Rp.jsx)(Op.f, {
+                        children: (0, mY.jsx)(qY.g, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            Cp((0, yz.d)(ip, gp)), (0, Sz.e)(op.name, !1, {
+                            FY((0, mv.e)(xY, bY)), (0, Dv.g)(QY.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -3261,981 +3261,981 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, Rp.jsx)(Vp.e, {
+                          children: (0, mY.jsx)(GY.e, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${op.name}_${op.isError}`)
+                    }, `${QY.name}_${QY.isError}`)
                   }))
                 })
               })]
-            }), (0, Rp.jsx)(dz, {})]
-          }), !Fp && (0, Rp.jsxs)("div", {
+            }), (0, mY.jsx)(xv, {})]
+          }), !PY && (0, mY.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [Ap, yp]
+            children: [rY, jY]
           })]
         })
       })
     }
-    var nz = gp(5013),
-      Xz = gp(3158),
-      mz = gp(5160),
-      Wz = gp(38449),
-      cz = gp(38460),
-      Gz = gp(1235),
-      wz = gp(4981),
-      Pz = gp(38451);
+    var wv = bY(4944),
+      dv = bY(3047),
+      gv = bY(5068),
+      zv = bY(38576),
+      iv = bY(38588),
+      uv = bY(1233),
+      Ov = bY(4911),
+      Wv = bY(38583);
 
-    function Hz(pp) {
+    function tv(YY) {
       let {
-        view: op,
-        claiming: gp,
-        tabs: Zp
-      } = pp;
+        view: QY,
+        claiming: bY,
+        tabs: lY
+      } = YY;
       const {
-        t: Tp
-      } = (0, lp.D)(), {
-        userContext: zp
-      } = (0, cp.d)(), {
-        config: Op,
-        state: Dp,
-        tier: ap,
-        xpIntoTier: Bp,
-        xpForNextTier: Ip,
-        placeholder: bp
-      } = op, jp = Date.now(), qp = (0, mz.o)(op, jp), Cp = ap >= Op.tierCount, ip = !bp && qp && !Cp && Ip > 0, Up = Ip > 0 && !Cp ? Math.min(100, Bp / Ip * 100) : 100, rp = (0, mz.g)(op, jp);
-      return (0, Rp.jsxs)("header", {
-        className: dp()("SeasonPassHeader", {
-          SeasonPassHeaderWithTabs: null !== Zp
+        t: HY
+      } = (0, ZY.B)(), {
+        userContext: vY
+      } = (0, WY.c)(), {
+        config: qY,
+        state: BY,
+        tier: VY,
+        xpIntoTier: yY,
+        xpForNextTier: pY,
+        placeholder: fY
+      } = QY, CY = Date.now(), oY = (0, gv.k)(QY, CY), FY = VY >= qY.tierCount, xY = !fY && oY && !FY && pY > 0, KY = pY > 0 && !FY ? Math.min(100, yY / pY * 100) : 100, eY = (0, gv.h)(QY, CY);
+      return (0, mY.jsxs)("header", {
+        className: DY()("SeasonPassHeader", {
+          SeasonPassHeaderWithTabs: null !== lY
         }),
-        children: [(0, Rp.jsxs)("div", {
+        children: [(0, mY.jsxs)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: [(0, Rp.jsxs)("div", {
+          children: [(0, mY.jsxs)("div", {
             className: "SeasonPassHeaderTitleRow",
-            children: [(0, Rp.jsx)("h1", {
+            children: [(0, mY.jsx)("h1", {
               className: "SeasonPassHeaderTitle",
-              children: Tp("seasonPass:titleSeason", {
-                season: (0, hp.F)(Tp, Dp.seasonId)
+              children: HY("seasonPass:titleSeason", {
+                season: (0, aY.E)(HY, BY.seasonId)
               })
-            }), (0, Rp.jsx)(Bz.c, {
+            }), (0, mY.jsx)(qv.d, {
               className: "SeasonPassHeaderInfo",
               icon: "circle-question",
-              hoverInfo: (0, Rp.jsxs)("ul", {
+              hoverInfo: (0, mY.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, Rp.jsx)("li", {
-                  children: Tp("seasonPass:infoEarnXp", {
-                    xp: cz.c
+                children: [(0, mY.jsx)("li", {
+                  children: HY("seasonPass:infoEarnXp", {
+                    xp: iv.b
                   })
-                }), (0, Rp.jsx)("li", {
-                  children: Tp("seasonPass:infoTiers", {
-                    xp: Op.xpPerTier,
-                    tiers: Op.tierCount
+                }), (0, mY.jsx)("li", {
+                  children: HY("seasonPass:infoTiers", {
+                    xp: qY.xpPerTier,
+                    tiers: qY.tierCount
                   })
-                }), (0, Rp.jsx)("li", {
-                  children: Tp("seasonPass:infoTracks")
-                }), (0, Rp.jsx)("li", {
-                  children: Tp("seasonPass:infoHyperLater")
+                }), (0, mY.jsx)("li", {
+                  children: HY("seasonPass:infoTracks")
+                }), (0, mY.jsx)("li", {
+                  children: HY("seasonPass:infoHyperLater")
                 })]
               })
             })]
-          }), (0, Rp.jsxs)("span", {
+          }), (0, mY.jsxs)("span", {
             className: "SeasonPassHeaderTimeLeft",
-            children: [(0, Rp.jsx)(Vp.e, {
+            children: [(0, mY.jsx)(GY.e, {
               name: "hourglass"
-            }), " ", qp ? Tp("seasonPass:endsIn", {
-              time: (0, wz.c)((op.endsAtMs - jp) / 6e4)
-            }) : (0, hp.d)(op.claimEndsAtMs, Tp, jp)]
+            }), " ", oY ? HY("seasonPass:endsIn", {
+              time: (0, Ov.d)((QY.endsAtMs - CY) / 6e4)
+            }) : (0, aY.c)(QY.claimEndsAtMs, HY, CY)]
           })]
-        }), (0, Rp.jsxs)("div", {
+        }), (0, mY.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, Rp.jsxs)("div", {
+          children: [(0, mY.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, Rp.jsx)("span", {
+            children: [(0, mY.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: Tp("seasonPass:tier"),
-              "aria-label": bp ? void 0 : `${Tp("seasonPass:tier")} ${ap}`,
-              children: !bp && ap
-            }), (0, Rp.jsxs)("div", {
+              title: HY("seasonPass:tier"),
+              "aria-label": fY ? void 0 : `${HY("seasonPass:tier")} ${VY}`,
+              children: !fY && VY
+            }), (0, mY.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": bp ? void 0 : Math.round(Up),
-              "aria-busy": bp,
-              children: [(0, Rp.jsx)("div", {
+              "aria-valuenow": fY ? void 0 : Math.round(KY),
+              "aria-busy": fY,
+              children: [(0, mY.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${Up}%`
+                  width: `${KY}%`
                 }
-              }), (0, Rp.jsxs)("span", {
+              }), (0, mY.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [!bp && Cp && Tp("seasonPass:passComplete"), ip && Tp("seasonPass:xpProgress", {
-                  xp: Bp,
-                  xpForNextTier: Ip
+                children: [!fY && FY && HY("seasonPass:passComplete"), xY && HY("seasonPass:xpProgress", {
+                  xp: yY,
+                  xpForNextTier: pY
                 })]
               })]
-            }), ip && (0, Rp.jsxs)(Rp.Fragment, {
-              children: [(0, Rp.jsx)(Vp.e, {
+            }), xY && (0, mY.jsxs)(mY.Fragment, {
+              children: [(0, mY.jsx)(GY.e, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, Rp.jsx)("span", {
+              }), (0, mY.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: ap + 1
+                children: VY + 1
               })]
             })]
-          }), (0, Rp.jsxs)("div", {
+          }), (0, mY.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [qp && !Cp && rp && (0, Rp.jsxs)("span", {
+            children: [oY && !FY && eY && (0, mY.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, Rp.jsx)(Vp.e, {
+              children: [(0, mY.jsx)(GY.e, {
                 name: "angles-up"
-              }), " ", Tp("seasonPass:xpBoostActive", {
-                multiplier: rp.multiplier,
-                time: (0, wz.c)(Math.ceil((rp.endsAtMs - jp) / 6e4))
+              }), " ", HY("seasonPass:xpBoostActive", {
+                multiplier: eY.multiplier,
+                time: (0, Ov.d)(Math.ceil((eY.endsAtMs - CY) / 6e4))
               })]
-            }), qp && !Cp && !rp && (0, Rp.jsx)("span", {
+            }), oY && !FY && !eY && (0, mY.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: Tp("seasonPass:playToEarn")
-            }), zp.type === Gz.d.ANONYMOUS && (0, Rp.jsx)("span", {
+              children: HY("seasonPass:playToEarn")
+            }), vY.type === uv.b.ANONYMOUS && (0, mY.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: Tp("seasonPass:logInToKeep")
+              children: HY("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, Rp.jsx)(Pz.d, {
-          count: op.claimable.length,
-          claiming: gp
-        }), null !== Zp && (0, Rp.jsx)(OT.d, {
+        }), (0, mY.jsx)(Wv.b, {
+          count: QY.claimable.length,
+          claiming: bY
+        }), null !== lY && (0, mY.jsx)(lH.e, {
           className: "SeasonPassHeaderTabs",
-          ariaLabel: Tp("seasonPass:title"),
+          ariaLabel: HY("seasonPass:title"),
           options: [{
             value: "pass",
-            label: Tp("seasonPass:passTab")
+            label: HY("seasonPass:passTab")
           }, {
             value: "gifting",
-            label: `\ud83c\udf81 ${Tp("seasonPass:giftingTab")}`
+            label: `\ud83c\udf81 ${HY("seasonPass:giftingTab")}`
           }],
-          value: Zp.value,
-          onChange: Zp.onChange,
+          value: lY.value,
+          onChange: lY.onChange,
           padTabs: "2"
         })]
       })
     }
-    var uz = gp(5030),
-      Yz = gp(4888),
-      xz = gp(38462),
-      Qz = gp(38476),
-      Ez = gp(4208),
-      hz = gp(38472);
+    var Ev = bY(4960),
+      Uv = bY(4823),
+      Nv = bY(38596),
+      Iv = bY(38612),
+      sv = bY(4120),
+      nv = bY(38608);
 
-    function tz(pp) {
+    function Mv(YY) {
       let {
-        view: op
-      } = pp;
+        view: QY
+      } = YY;
       const {
-        t: gp,
-        selectedLanguage: Tp
-      } = (0, lp.D)(), {
-        config: zp,
-        state: Dp
-      } = op, ap = zp.tierCount, Bp = (0, mz.o)(op) ? (0, nz.f)(zp, Dp.xp, ap) : null, [Ip, bp] = (0, Zp.useState)(null), jp = (0, Zp.useRef)(!0);
-      if ((0, Zp.useEffect)((() => (jp.current = !0, () => {
-          jp.current = !1
-        })), []), null === Bp && null === Ip) return null;
-      return (0, Rp.jsx)("div", {
+        t: bY,
+        selectedLanguage: HY
+      } = (0, ZY.B)(), {
+        config: vY,
+        state: BY
+      } = QY, VY = vY.tierCount, yY = (0, gv.k)(QY) ? (0, wv.h)(vY, BY.xp, VY) : null, [pY, fY] = (0, lY.useState)(null), CY = (0, lY.useRef)(!0);
+      if ((0, lY.useEffect)((() => (CY.current = !0, () => {
+          CY.current = !1
+        })), []), null === yY && null === pY) return null;
+      return (0, mY.jsx)("div", {
         className: "SeasonPassTrackUnlockAll",
-        children: (0, Rp.jsx)(Bz.d, {
-          tooltipInner: (0, Rp.jsx)("div", {
+        children: (0, mY.jsx)(qv.g, {
+          tooltipInner: (0, mY.jsx)("div", {
             className: "CircleInfoTooltip",
-            children: gp(Dp.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+            children: bY(BY.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
           }),
           placement: "top",
-          children: (0, Rp.jsx)(Op.m, {
-            loading: null !== Ip,
+          children: (0, mY.jsx)(qY.n, {
+            loading: null !== pY,
             onClick: () => {
-              null !== Bp && null === Ip && (async pp => {
-                const op = (0, nz.e)(zp, {
-                  tier: ap,
-                  track: Dp.hasHyperRank ? "hyper" : "free"
+              null !== yY && null === pY && (async YY => {
+                const QY = (0, wv.g)(vY, {
+                  tier: VY,
+                  track: BY.hasHyperRank ? "hyper" : "free"
                 });
-                if (!await (0, hz.d)(gp, Tp.code, op, ap, pp)) return;
-                bp(pp);
-                const Zp = await (0, hz.e)(ap, pp);
-                jp.current && bp(null), null !== Zp && zT.i.showMessage({
-                  translationKey: Zp
+                if (!await (0, nv.c)(bY, HY.code, QY, VY, YY)) return;
+                fY(YY);
+                const lY = await (0, nv.f)(VY, YY);
+                CY.current && fY(null), null !== lY && bH.j.showMessage({
+                  translationKey: lY
                 })
-              })(Bp)
+              })(yY)
             },
             analyticsClick: {
               id: "season_pass.skip",
-              value: `${ap}:${Bp}`
+              value: `${VY}:${yY}`
             },
-            children: (0, Rp.jsxs)("span", {
+            children: (0, mY.jsxs)("span", {
               className: "SeasonPassTrackUnlockAllLabel",
-              children: [gp("seasonPass:unlockAll"), (0, Rp.jsx)("span", {
+              children: [bY("seasonPass:unlockAll"), (0, mY.jsx)("span", {
                 children: "\xb7"
-              }), (0, Rp.jsx)(Ez.b, {
-                amount: null !== Bp && void 0 !== Bp ? Bp : Ip
+              }), (0, mY.jsx)(sv.c, {
+                amount: null !== yY && void 0 !== yY ? yY : pY
               })]
             })
           })
         })
       })
     }
-    var ez = gp(38481),
-      fz = gp(1966),
-      Kz = gp(6818),
-      Nz = gp(38487),
-      pO = gp(38492);
+    var av = bY(38620),
+      Xv = bY(1921),
+      Tv = bY(6856),
+      Rv = bY(38624),
+      Sv = bY(38631);
 
-    function oO(pp) {
-      var op, gp;
+    function Jv(YY) {
+      var QY, bY;
       let {
-        view: Tp,
-        claimingKeys: zp,
-        hyperWaitingCount: Op,
-        onClaim: Dp,
-        hidden: ap = !1
-      } = pp;
+        view: HY,
+        claimingKeys: vY,
+        hyperWaitingCount: qY,
+        onClaim: BY,
+        hidden: VY = !1
+      } = YY;
       const {
-        t: Bp
-      } = (0, lp.D)(), Ip = (0, Zp.useRef)(null), bp = (0, Zp.useRef)(null);
-      (0, fz.e)(bp);
+        t: yY
+      } = (0, ZY.B)(), pY = (0, lY.useRef)(null), fY = (0, lY.useRef)(null);
+      (0, Xv.d)(fY);
       const {
-        config: jp,
-        tier: qp,
-        xpIntoTier: Cp,
-        xpForNextTier: ip,
-        state: Up
-      } = Tp, rp = (0, cp.d)().userContext.getOwnedCosmeticPacks(), Vp = (0, mz.o)(Tp), vp = (0, Qz.h)(Up.hasHyperRank, Vp), Sp = (0, Zp.useRef)(!1);
-      (0, Zp.useLayoutEffect)((() => {
-        Tp.placeholder || (Sp.current = !1)
-      }), [Tp.placeholder]);
-      const Fp = null !== (op = null === (gp = Tp.claimable[0]) || void 0 === gp ? void 0 : gp.tier) && void 0 !== op ? op : Math.min(qp + 1, jp.tierCount),
+        config: CY,
+        tier: oY,
+        xpIntoTier: FY,
+        xpForNextTier: xY,
+        state: KY
+      } = HY, eY = (0, WY.c)().userContext.getOwnedCosmeticPacks(), GY = (0, gv.k)(HY), AY = (0, Iv.j)(KY.hasHyperRank, GY), LY = (0, lY.useRef)(!1);
+      (0, lY.useLayoutEffect)((() => {
+        HY.placeholder || (LY.current = !1)
+      }), [HY.placeholder]);
+      const PY = null !== (QY = null === (bY = HY.claimable[0]) || void 0 === bY ? void 0 : bY.tier) && void 0 !== QY ? QY : Math.min(oY + 1, CY.tierCount),
         {
-          drawn: Ap,
-          allDrawn: yp,
-          show: sp,
-          showAll: Jp
-        } = (0, Kz.i)(jp.tierCount, gO, ap),
-        Lp = (0, Zp.useRef)(null);
-      (0, Zp.useLayoutEffect)((() => {
-        const pp = Ip.current;
-        if (!Sp.current) {
-          const op = pp.querySelector(`[data-tier="${Fp}"]`).getBoundingClientRect(),
-            gp = pp.getBoundingClientRect();
-          pp.scrollLeft += op.left - gp.left - .3 * pp.clientWidth, pp.scrollTop += op.top - gp.top - .3 * pp.clientHeight, Lp.current = {
-            left: pp.scrollLeft,
-            top: pp.scrollTop
+          drawn: rY,
+          allDrawn: jY,
+          show: cY,
+          showAll: hY
+        } = (0, Tv.l)(CY.tierCount, kv, VY),
+        wY = (0, lY.useRef)(null);
+      (0, lY.useLayoutEffect)((() => {
+        const YY = pY.current;
+        if (!LY.current) {
+          const QY = YY.querySelector(`[data-tier="${PY}"]`).getBoundingClientRect(),
+            bY = YY.getBoundingClientRect();
+          YY.scrollLeft += QY.left - bY.left - .3 * YY.clientWidth, YY.scrollTop += QY.top - bY.top - .3 * YY.clientHeight, wY.current = {
+            left: YY.scrollLeft,
+            top: YY.scrollTop
           }
         }
-        yp || sp((0, Kz.e)(pp, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
-      }), [Fp, Tp.placeholder]), (0, Zp.useLayoutEffect)((() => {
-        if (yp) return;
-        const pp = Ip.current;
-        return (0, Kz.h)(pp, (() => {
-          sp((0, Kz.e)(pp, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+        jY || cY((0, Tv.e)(YY, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+      }), [PY, HY.placeholder]), (0, lY.useLayoutEffect)((() => {
+        if (jY) return;
+        const YY = pY.current;
+        return (0, Tv.h)(YY, (() => {
+          cY((0, Tv.e)(YY, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
         }))
-      }), [yp, sp]), (0, Zp.useEffect)((() => {
-        const pp = Ip.current;
+      }), [jY, cY]), (0, lY.useEffect)((() => {
+        const YY = pY.current;
 
-        function op(op) {
-          Sp.current = !0, Math.abs(op.deltaY) <= Math.abs(op.deltaX) || pp.scrollWidth <= pp.clientWidth || (op.preventDefault(), pp.scrollLeft += op.deltaY)
+        function QY(QY) {
+          LY.current = !0, Math.abs(QY.deltaY) <= Math.abs(QY.deltaX) || YY.scrollWidth <= YY.clientWidth || (QY.preventDefault(), YY.scrollLeft += QY.deltaY)
         }
-        return pp.addEventListener("wheel", op, {
+        return YY.addEventListener("wheel", QY, {
           passive: !1
         }), () => {
-          pp.removeEventListener("wheel", op)
+          YY.removeEventListener("wheel", QY)
         }
       }), []);
-      const kp = ip > 0 ? Cp / ip : 1;
-      return (0, Rp.jsxs)("div", {
-        className: dp()("SeasonPassTrack", {
-          SeasonPassTrackHyperLocked: !Up.hasHyperRank
+      const dY = xY > 0 ? FY / xY : 1;
+      return (0, mY.jsxs)("div", {
+        className: DY()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !KY.hasHyperRank
         }),
-        style: ap ? Nz.b : void 0,
-        children: [(0, Rp.jsxs)("div", {
+        style: VY ? Rv.e : void 0,
+        children: [(0, mY.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, Rp.jsxs)("div", {
-            className: dp()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
-              SeasonPassTrackLabelWithUpsell: !Up.hasHyperRank || vp
+          children: [(0, mY.jsxs)("div", {
+            className: DY()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !KY.hasHyperRank || AY
             }),
-            ref: bp,
-            children: [(0, Rp.jsx)(Yz.b, {
+            ref: fY,
+            children: [(0, mY.jsx)(Uv.c, {
               track: "hyper",
-              name: Bp("seasonPass:hyperTrack"),
-              locked: !Up.hasHyperRank
-            }), (0, Rp.jsx)(Qz.e, {
-              waitingCount: Op,
-              hasHyperRank: Up.hasHyperRank,
-              accruing: Vp
+              name: yY("seasonPass:hyperTrack"),
+              locked: !KY.hasHyperRank
+            }), (0, mY.jsx)(Iv.c, {
+              waitingCount: qY,
+              hasHyperRank: KY.hasHyperRank,
+              accruing: GY
             })]
-          }), (0, Rp.jsx)("div", {
+          }), (0, mY.jsx)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: (0, Rp.jsx)(Yz.b, {
+            children: (0, mY.jsx)(Uv.c, {
               track: "free",
-              name: Bp("seasonPass:freeTrack")
+              name: yY("seasonPass:freeTrack")
             })
           })]
-        }), (0, Rp.jsx)("div", {
+        }), (0, mY.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: Ip,
+          ref: pY,
           onPointerDown: () => {
-            Sp.current = !0
+            LY.current = !0
           },
-          onScroll: pp => {
-            const op = Lp.current,
+          onScroll: YY => {
+            const QY = wY.current,
               {
-                scrollLeft: gp,
-                scrollTop: Zp
-              } = pp.currentTarget;
-            yp || (null === op || void 0 === op ? void 0 : op.left) === gp && op.top === Zp || Jp()
+                scrollLeft: bY,
+                scrollTop: lY
+              } = YY.currentTarget;
+            jY || (null === QY || void 0 === QY ? void 0 : QY.left) === bY && QY.top === lY || hY()
           },
-          children: (0, Rp.jsxs)("div", {
+          children: (0, mY.jsxs)("div", {
             className: "SeasonPassTrackRow",
-            children: [jp.tiers.map((pp => {
-              const op = pp.tier,
-                gp = function(pp, op, gp) {
-                  if (pp <= op) return "reached";
-                  return gp && pp === op + 1 ? "earning" : "locked"
-                }(op, qp, Vp),
-                Zp = "earning" === gp,
-                Op = op === jp.tierCount,
-                ap = (0, pO.c)(op, qp, jp.tierCount, Vp, kp);
-              return (0, Rp.jsx)(ZO, {
-                tierRewards: pp,
-                final: Op,
-                drawTiles: Op || op >= Ap.from && op <= Ap.to,
-                nodeState: gp,
-                roadFillLeft: ap.left,
-                roadFillRight: ap.right,
-                progress: Zp ? kp : 0,
-                freeState: Tp.tileState({
-                  tier: op,
+            children: [CY.tiers.map((YY => {
+              const QY = YY.tier,
+                bY = function(YY, QY, bY) {
+                  if (YY <= QY) return "reached";
+                  return bY && YY === QY + 1 ? "earning" : "locked"
+                }(QY, oY, GY),
+                lY = "earning" === bY,
+                qY = QY === CY.tierCount,
+                VY = (0, Sv.b)(QY, oY, CY.tierCount, GY, dY);
+              return (0, mY.jsx)(Yq, {
+                tierRewards: YY,
+                final: qY,
+                drawTiles: qY || QY >= rY.from && QY <= rY.to,
+                nodeState: bY,
+                roadFillLeft: VY.left,
+                roadFillRight: VY.right,
+                progress: lY ? dY : 0,
+                freeState: HY.tileState({
+                  tier: QY,
                   track: "free"
                 }),
-                hyperState: Tp.tileState({
-                  tier: op,
+                hyperState: HY.tileState({
+                  tier: QY,
                   track: "hyper"
                 }),
-                freeClaiming: zp.has((0, mz.u)({
-                  tier: op,
+                freeClaiming: vY.has((0, gv.p)({
+                  tier: QY,
                   track: "free"
                 })),
-                hyperClaiming: zp.has((0, mz.u)({
-                  tier: op,
+                hyperClaiming: vY.has((0, gv.p)({
+                  tier: QY,
                   track: "hyper"
                 })),
-                freeOwnedSuperGems: (0, hp.f)(jp, {
-                  tier: op,
+                freeOwnedSuperGems: (0, aY.h)(CY, {
+                  tier: QY,
                   track: "free"
-                }, rp),
-                hyperOwnedSuperGems: (0, hp.f)(jp, {
-                  tier: op,
+                }, eY),
+                hyperOwnedSuperGems: (0, aY.h)(CY, {
+                  tier: QY,
                   track: "hyper"
-                }, rp),
-                hasHyperRank: Up.hasHyperRank,
-                onClaim: Dp
-              }, op)
-            })), !Tp.placeholder && (0, Rp.jsx)(tz, {
-              view: Tp
+                }, eY),
+                hasHyperRank: KY.hasHyperRank,
+                onClaim: BY
+              }, QY)
+            })), !HY.placeholder && (0, mY.jsx)(Mv, {
+              view: HY
             })]
           })
         })]
       })
     }
-    const gO = 2;
-    const ZO = (0, Zp.memo)((function(pp) {
+    const kv = 2;
+    const Yq = (0, lY.memo)((function(YY) {
       let {
-        tierRewards: op,
-        final: gp,
-        drawTiles: Zp,
-        nodeState: Tp,
-        roadFillLeft: zp,
-        roadFillRight: Op,
-        progress: Dp,
-        freeState: ap,
-        hyperState: Bp,
-        freeClaiming: Ip,
-        hyperClaiming: lp,
-        freeOwnedSuperGems: bp,
-        hyperOwnedSuperGems: jp,
-        hasHyperRank: qp,
-        onClaim: Cp
-      } = pp;
+        tierRewards: QY,
+        final: bY,
+        drawTiles: lY,
+        nodeState: HY,
+        roadFillLeft: vY,
+        roadFillRight: qY,
+        progress: BY,
+        freeState: VY,
+        hyperState: yY,
+        freeClaiming: pY,
+        hyperClaiming: ZY,
+        freeOwnedSuperGems: fY,
+        hyperOwnedSuperGems: CY,
+        hasHyperRank: oY,
+        onClaim: FY
+      } = YY;
       const {
-        tier: ip
-      } = op;
-      return (0, Rp.jsxs)("div", {
-        className: dp()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnFinal: gp
+        tier: xY
+      } = QY;
+      return (0, mY.jsxs)("div", {
+        className: DY()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: bY
         }),
-        "data-tier": ip,
-        children: [(0, Rp.jsx)(OO, {
-          tier: ip,
+        "data-tier": xY,
+        children: [(0, mY.jsx)(lq, {
+          tier: xY,
           track: "hyper",
-          reward: Zp ? op.hyper : null,
-          tileState: Bp,
-          claiming: lp,
-          ownedSuperGems: jp,
-          hyperMark: zO(qp, Bp),
-          final: gp,
-          onClaim: Cp
-        }), (0, Rp.jsxs)("div", {
+          reward: lY ? QY.hyper : null,
+          tileState: yY,
+          claiming: ZY,
+          ownedSuperGems: CY,
+          hyperMark: bq(oY, yY),
+          final: bY,
+          onClaim: FY
+        }), (0, mY.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, Rp.jsx)(TO, {
+          children: [(0, mY.jsx)(Qq, {
             side: "left",
-            fill: zp
-          }), (0, Rp.jsx)(TO, {
+            fill: vY
+          }), (0, mY.jsx)(Qq, {
             side: "right",
-            fill: Op
-          }), (0, Rp.jsx)(ez.b, {
-            tier: ip,
-            state: Tp,
-            progress: Dp
+            fill: qY
+          }), (0, mY.jsx)(av.c, {
+            tier: xY,
+            state: HY,
+            progress: BY
           })]
-        }), (0, Rp.jsx)(OO, {
-          tier: ip,
+        }), (0, mY.jsx)(lq, {
+          tier: xY,
           track: "free",
-          reward: Zp ? op.free : null,
-          tileState: ap,
-          claiming: Ip,
-          ownedSuperGems: bp,
+          reward: lY ? QY.free : null,
+          tileState: VY,
+          claiming: pY,
+          ownedSuperGems: fY,
           hyperMark: null,
-          final: gp,
-          onClaim: Cp
+          final: bY,
+          onClaim: FY
         })]
       })
     }));
 
-    function TO(pp) {
+    function Qq(YY) {
       let {
-        side: op,
-        fill: gp
-      } = pp;
-      return (0, Rp.jsx)("span", {
-        className: dp()("SeasonPassTrackRoadHalf", {
-          SeasonPassTrackRoadLeft: "left" === op,
-          SeasonPassTrackRoadRight: "right" === op,
-          SeasonPassTrackRoadFilled: gp >= 1
+        side: QY,
+        fill: bY
+      } = YY;
+      return (0, mY.jsx)("span", {
+        className: DY()("SeasonPassTrackRoadHalf", {
+          SeasonPassTrackRoadLeft: "left" === QY,
+          SeasonPassTrackRoadRight: "right" === QY,
+          SeasonPassTrackRoadFilled: bY >= 1
         }),
-        children: gp > 0 && gp < 1 && (0, Rp.jsx)("span", {
+        children: bY > 0 && bY < 1 && (0, mY.jsx)("span", {
           className: "SeasonPassTrackRoadProgress",
           style: {
-            "--seasonPassRoadFill": gp
+            "--seasonPassRoadFill": bY
           }
         })
       })
     }
 
-    function zO(pp, op) {
-      return pp ? null : "claimed" === op ? "bolt" : "padlock"
+    function bq(YY, QY) {
+      return YY ? null : "claimed" === QY ? "bolt" : "padlock"
     }
 
-    function OO(pp) {
+    function lq(YY) {
       let {
-        tier: op,
-        track: gp,
-        reward: Zp,
-        tileState: Tp,
-        claiming: zp,
-        ownedSuperGems: Op,
-        hyperMark: Dp,
-        final: ap,
-        onClaim: Bp
-      } = pp;
+        tier: QY,
+        track: bY,
+        reward: lY,
+        tileState: HY,
+        claiming: vY,
+        ownedSuperGems: qY,
+        hyperMark: BY,
+        final: VY,
+        onClaim: yY
+      } = YY;
       const {
-        t: Ip
-      } = (0, lp.D)();
-      return Zp ? (0, Rp.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${gp}`,
-        children: (0, Rp.jsx)(uz.g, {
-          reward: Zp,
-          tileState: Tp,
-          track: gp,
+        t: pY
+      } = (0, ZY.B)();
+      return lY ? (0, mY.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${bY}`,
+        children: (0, mY.jsx)(Ev.e, {
+          reward: lY,
+          tileState: HY,
+          track: bY,
           size: "large",
           onClaim: () => {
-            Bp({
-              tier: op,
-              track: gp
+            yY({
+              tier: QY,
+              track: bY
             })
           },
-          claiming: zp,
-          hyperMark: Dp,
-          ownedSuperGems: Op,
+          claiming: vY,
+          hyperMark: BY,
+          ownedSuperGems: qY,
           onPreview: () => {
-            (0, xz.m)(Zp, {
-              tier: op,
-              track: gp
+            (0, Nv.k)(lY, {
+              tier: QY,
+              track: bY
             })
           },
-          children: ap && (0, Rp.jsx)("span", {
+          children: VY && (0, mY.jsx)("span", {
             className: "SeasonPassTrackFinalRibbon",
-            children: Ip("seasonPass:finalReward")
+            children: pY("seasonPass:finalReward")
           })
         })
-      }) : (0, Rp.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${gp}`
+      }) : (0, mY.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${bY}`
       })
     }
-    var DO = gp(5173),
-      aO = gp(38495),
-      BO = gp(38516);
+    var Hq = bY(5083),
+      vq = bY(38640),
+      qq = bY(38652);
 
-    function IO(pp) {
+    function Bq(YY) {
       let {
-        show: op
-      } = pp;
+        show: QY
+      } = YY;
       const {
-        keys: gp,
-        shownKey: Zp
-      } = (0, Nz.d)(op);
-      return (0, Rp.jsx)(Rp.Fragment, {
-        children: gp.map((pp => (0, Rp.jsx)(lO, {
-          show: pp === Zp
-        }, pp)))
+        keys: bY,
+        shownKey: lY
+      } = (0, Rv.f)(QY);
+      return (0, mY.jsx)(mY.Fragment, {
+        children: bY.map((YY => (0, mY.jsx)(Vq, {
+          show: YY === lY
+        }, YY)))
       })
     }
 
-    function lO(pp) {
+    function Vq(YY) {
       let {
-        show: op
-      } = pp;
+        show: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, lp.D)(), Tp = (0, Zo.d)();
-      (0, Zp.useEffect)((() => op ? xz.g : void 0), [op]);
-      const [zp, Op] = (0, Xz.f)((pp => {
-        (0, Ep.reportAnalyticsClick)({
+        t: bY
+      } = (0, ZY.B)(), HY = (0, bQ.f)();
+      (0, lY.useEffect)((() => QY ? Nv.f : void 0), [QY]);
+      const [vY, qY] = (0, dv.i)((YY => {
+        (0, MY.reportAnalyticsClick)({
           id: "season_pass.open",
-          value: pp
+          value: YY
         })
       })), {
-        userContext: Dp
-      } = (0, cp.d)(), ap = "loaded" === Tp.status ? Tp.view : "noSeason" === Tp.status ? null : (0, Wz.e)(Dp.getPlayerRanks().includes("hyper"));
-      return (0, Rp.jsxs)("div", {
+        userContext: BY
+      } = (0, WY.c)(), VY = "loaded" === HY.status ? HY.view : "noSeason" === HY.status ? null : (0, zv.d)(BY.getPlayerRanks().includes("hyper"));
+      return (0, mY.jsxs)("div", {
         className: "SeasonPassScreen",
-        style: op ? void 0 : Nz.b,
-        children: [null === ap && "loading" === Tp.status && (0, Rp.jsx)(ro.d, {}), null === ap && "error" === Tp.status && (0, Rp.jsx)(bO, {}), "noSeason" === Tp.status && (0, Rp.jsx)("div", {
+        style: QY ? void 0 : Rv.e,
+        children: [null === VY && "loading" === HY.status && (0, mY.jsx)(xQ.d, {}), null === VY && "error" === HY.status && (0, mY.jsx)(yq, {}), "noSeason" === HY.status && (0, mY.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, Rp.jsx)("p", {
+          children: (0, mY.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, hp.e)(gp)
+            children: (0, aY.g)(bY)
           })
-        }), null !== ap && (0, Rp.jsx)(qO, {
-          show: op,
-          view: ap,
-          claimingKeys: "loaded" === Tp.status ? Tp.claimingKeys : jO,
-          loadFailed: "error" === Tp.status,
-          tab: zp,
-          onTabChange: Op
+        }), null !== VY && (0, mY.jsx)(Zq, {
+          show: QY,
+          view: VY,
+          claimingKeys: "loaded" === HY.status ? HY.claimingKeys : pq,
+          loadFailed: "error" === HY.status,
+          tab: vY,
+          onTabChange: qY
         })]
       })
     }
 
-    function bO() {
+    function yq() {
       const {
-        t: pp
-      } = (0, lp.D)();
-      return (0, Rp.jsx)(BO.d, {
-        message: pp("seasonPass:errorLoad"),
+        t: YY
+      } = (0, ZY.B)();
+      return (0, mY.jsx)(qq.e, {
+        message: YY("seasonPass:errorLoad"),
         onRetry: () => {
-          Zo.b.retry()
+          bQ.d.retry()
         }
       })
     }
-    const jO = new Set;
+    const pq = new Set;
 
-    function qO(pp) {
+    function Zq(YY) {
       let {
-        show: op,
-        view: gp,
-        claimingKeys: Tp,
-        loadFailed: zp,
-        tab: Op,
-        onTabChange: Dp
-      } = pp;
-      const ap = gp.config.gifting,
-        Bp = null !== ap && "gifting" === Op,
-        Ip = gp.config.tiers.filter((pp => "needsHyper" === gp.tileState({
-          tier: pp.tier,
+        show: QY,
+        view: bY,
+        claimingKeys: HY,
+        loadFailed: vY,
+        tab: qY,
+        onTabChange: BY
+      } = YY;
+      const VY = bY.config.gifting,
+        yY = null !== VY && "gifting" === qY,
+        pY = bY.config.tiers.filter((YY => "needsHyper" === bY.tileState({
+          tier: YY.tier,
           track: "hyper"
         }))).length,
-        lp = Tp.size > 0,
-        bp = (0, DO.D)(),
-        jp = (0, Zp.useRef)({
-          view: gp,
-          itemsEnabled: bp
+        ZY = HY.size > 0,
+        fY = (0, Hq.x)(),
+        CY = (0, lY.useRef)({
+          view: bY,
+          itemsEnabled: fY
         });
-      jp.current = {
-        view: gp,
-        itemsEnabled: bp
+      CY.current = {
+        view: bY,
+        itemsEnabled: fY
       };
-      const qp = (0, Zp.useCallback)((pp => {
+      const oY = (0, lY.useCallback)((YY => {
           const {
-            view: op,
-            itemsEnabled: gp
-          } = jp.current, Zp = (0, nz.e)(op.config, pp);
-          null !== Zp && (0, mz.s)(Zp, op, gp) ? (0, xz.m)(Zp, pp) : function(pp) {
-            Zo.b.claim(pp).catch((pp => {
-              console.error("Failed to claim season pass reward", pp)
+            view: QY,
+            itemsEnabled: bY
+          } = CY.current, lY = (0, wv.g)(QY.config, YY);
+          null !== lY && (0, gv.m)(lY, QY, bY) ? (0, Nv.k)(lY, YY) : function(YY) {
+            bQ.d.claim(YY).catch((YY => {
+              console.error("Failed to claim season pass reward", YY)
             }))
-          }(pp)
+          }(YY)
         }), []),
         {
-          keys: Cp,
-          shownKey: ip
-        } = (0, Nz.d)(!Bp && !zp);
-      return (0, Rp.jsxs)("div", {
-        className: dp()("SeasonPassScreenLoaded", {
-          SeasonPassScreenLoadedGifting: Bp,
-          SeasonPassScreenPlaceholder: gp.placeholder
+          keys: FY,
+          shownKey: xY
+        } = (0, Rv.f)(!yY && !vY);
+      return (0, mY.jsxs)("div", {
+        className: DY()("SeasonPassScreenLoaded", {
+          SeasonPassScreenLoadedGifting: yY,
+          SeasonPassScreenPlaceholder: bY.placeholder
         }),
-        children: [(0, Rp.jsx)(Hz, {
-          view: gp,
-          claiming: lp,
-          tabs: null !== ap ? {
-            value: Op,
-            onChange: Dp
+        children: [(0, mY.jsx)(tv, {
+          view: bY,
+          claiming: ZY,
+          tabs: null !== VY ? {
+            value: qY,
+            onChange: BY
           } : null
-        }), Bp && (0, Rp.jsx)(aO.c, {
-          seasonId: gp.state.seasonId,
-          config: ap,
-          accruing: (0, mz.o)(gp)
-        }, gp.state.seasonId), !Bp && zp && (0, Rp.jsx)(bO, {}), Cp.map((pp => {
-          const zp = !op || pp !== ip;
-          return (0, Rp.jsxs)(Zp.Fragment, {
-            children: [(0, Rp.jsx)(oO, {
-              view: gp,
-              claimingKeys: Tp,
-              hyperWaitingCount: Ip,
-              onClaim: qp,
-              hidden: zp
-            }), (0, Rp.jsxs)("div", {
+        }), yY && (0, mY.jsx)(vq.b, {
+          seasonId: bY.state.seasonId,
+          config: VY,
+          accruing: (0, gv.k)(bY)
+        }, bY.state.seasonId), !yY && vY && (0, mY.jsx)(yq, {}), FY.map((YY => {
+          const vY = !QY || YY !== xY;
+          return (0, mY.jsxs)(lY.Fragment, {
+            children: [(0, mY.jsx)(Jv, {
+              view: bY,
+              claimingKeys: HY,
+              hyperWaitingCount: pY,
+              onClaim: oY,
+              hidden: vY
+            }), (0, mY.jsxs)("div", {
               className: "SeasonPassScreenActions",
-              style: zp ? Nz.b : void 0,
-              children: [(0, Rp.jsx)(Pz.d, {
-                count: gp.claimable.length,
-                claiming: lp
-              }), (0, Rp.jsx)(Qz.e, {
-                waitingCount: Ip,
-                hasHyperRank: gp.state.hasHyperRank,
-                accruing: (0, mz.o)(gp)
+              style: vY ? Rv.e : void 0,
+              children: [(0, mY.jsx)(Wv.b, {
+                count: bY.claimable.length,
+                claiming: ZY
+              }), (0, mY.jsx)(Iv.c, {
+                waitingCount: pY,
+                hasHyperRank: bY.state.hasHyperRank,
+                accruing: (0, gv.k)(bY)
               })]
             })]
-          }, pp)
+          }, YY)
         }))]
       })
     }
-    const CO = () => Promise.all([gp.e(303), gp.e(334), gp.e(302), gp.e(314), gp.e(337), gp.e(345), gp.e(338)]).then((() => gp(44586))),
-      iO = (0, go.c)() ? {
-        Label: (0, Zp.lazy)((() => CO().then((pp => ({
-          default: pp.LegacyAchievementsTabLabel
+    const fq = () => Promise.all([bY.e(303), bY.e(334), bY.e(302), bY.e(314), bY.e(337), bY.e(345), bY.e(338)]).then((() => bY(44822))),
+      Cq = (0, QQ.c)() ? {
+        Label: (0, lY.lazy)((() => fq().then((YY => ({
+          default: YY.LegacyAchievementsTabLabel
         }))))),
-        Shown: (0, Zp.lazy)((() => CO().then((pp => ({
-          default: pp.LegacyAchievementsTabShown
+        Shown: (0, lY.lazy)((() => fq().then((YY => ({
+          default: YY.LegacyAchievementsTabShown
         }))))),
-        Body: (0, Zp.lazy)(CO)
+        Body: (0, lY.lazy)(fq)
       } : null,
-      UO = pp => {
+      oq = YY => {
         let {
-          action: op,
-          padAction: gp
-        } = pp;
+          action: QY,
+          padAction: bY
+        } = YY;
         const {
-          isTouchScreen: Zp
-        } = (0, zp.m)(["isTouchScreen"]), Tp = (0, kp.w)();
-        return Zp && !Tp ? null : (0, Rp.jsx)(Lp.c, {
+          isTouchScreen: lY
+        } = (0, vY.o)(["isTouchScreen"]), HY = (0, dY.y)();
+        return lY && !HY ? null : (0, mY.jsx)(wY.b, {
           className: "EverythingMenuTabKey",
-          noaAction: op,
+          noaAction: QY,
           padHidesKey: !0,
-          padMenuShortcut: gp
+          padMenuShortcut: bY
         })
       },
-      rO = (0, Zp.memo)((function() {
+      Fq = (0, lY.memo)((function() {
         const {
-          t: pp
-        } = (0, lp.D)(), {
-          gameState: op,
-          crosshairGameView: gp,
-          everythingMenuOverLoadingScreen: rp
-        } = (0, zp.m)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen"]), Vp = (0, zo.t)((0, To.h)()), {
-          userContext: vp
-        } = (0, cp.d)(), Sp = (0, Zo.g)(), Fp = (0, Xp.usePurchasesAllowed)(), Lp = (0, sp.D)(), {
-          view: kp
-        } = (0, Kp.t)(), Gp = "dot" === Lp || null === Lp && "ready" === (null === kp || void 0 === kp ? void 0 : kp.kind), wp = (pp, op) => (0, Rp.jsx)(UO, {
-          action: pp,
-          padAction: op
-        }), [Pp, Hp] = (0, Zp.useState)(null), [Yp, go] = (0, Zp.useState)(null), Do = (0, Zp.useRef)(null), ao = (0, Zp.useRef)(null);
-        (0, Zp.useEffect)((() => {
-          var pp;
-          const op = null === (pp = ao.current) || void 0 === pp ? void 0 : pp.querySelector(".EverythingMenuTabActive");
-          null === op || void 0 === op || op.scrollIntoView({
+          t: YY
+        } = (0, ZY.B)(), {
+          gameState: QY,
+          crosshairGameView: bY,
+          everythingMenuOverLoadingScreen: eY
+        } = (0, vY.o)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen"]), GY = (0, HQ.w)((0, lQ.h)()), {
+          userContext: AY
+        } = (0, WY.c)(), LY = (0, bQ.g)(), PY = (0, iY.usePurchasesAllowed)(), wY = (0, cY.E)(), {
+          view: dY
+        } = (0, SY.x)(), tY = "dot" === wY || null === wY && "ready" === (null === dY || void 0 === dY ? void 0 : dY.kind), EY = (YY, QY) => (0, mY.jsx)(oq, {
+          action: YY,
+          padAction: QY
+        }), [UY, NY] = (0, lY.useState)(null), [IY, QQ] = (0, lY.useState)(null), qQ = (0, lY.useRef)(null), BQ = (0, lY.useRef)(null);
+        (0, lY.useEffect)((() => {
+          var YY;
+          const QY = null === (YY = BQ.current) || void 0 === YY ? void 0 : YY.querySelector(".EverythingMenuTabActive");
+          null === QY || void 0 === QY || QY.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [Vp]);
-        const Bo = {
-            ..."inGame" === op ? {} : (0, Op.fb)({
+        }), [GY]);
+        const VQ = {
+            ..."inGame" === QY ? {} : (0, qY.fb)({
               focusOnClick: !1
             }),
-            ...Dp.e
+            ...BY.h
           },
-          Io = pp => {
-            const op = (0, ap.h)((op => {
-              (0, Op.bb)(op.currentTarget), To.b.openPage(pp)
+          yQ = YY => {
+            const QY = (0, VY.i)((QY => {
+              (0, qY.cb)(QY.currentTarget), lQ.c.openPage(YY)
             }), "pointerup");
             return {
-              ...Bo,
-              onPointerDown: pp => {
-                Bo.onPointerDown(pp), op.onPointerDown(pp)
+              ...VQ,
+              onPointerDown: YY => {
+                VQ.onPointerDown(YY), QY.onPointerDown(YY)
               },
-              onPointerUp: pp => {
-                Bo.onPointerUp(pp), op.onPointerUp(pp)
+              onPointerUp: YY => {
+                VQ.onPointerUp(YY), QY.onPointerUp(YY)
               },
-              onClick: op.onClick
+              onClick: QY.onClick
             }
           },
-          bo = iO && (0, Rp.jsx)("div", {
-            ...Io(Cp.D),
+          pQ = Cq && (0, mY.jsx)("div", {
+            ...yQ(FY.w),
             "data-pad-tab": !0,
-            "data-pad-selected": Vp === Cp.D ? "true" : void 0,
-            className: dp()("EverythingMenuTab EverythingMenuTabAchievements", {
-              EverythingMenuTabActive: Vp === Cp.D
+            "data-pad-selected": GY === FY.w ? "true" : void 0,
+            className: DY()("EverythingMenuTab EverythingMenuTabAchievements", {
+              EverythingMenuTabActive: GY === FY.w
             }),
-            children: (0, Rp.jsx)(Zp.Suspense, {
+            children: (0, mY.jsx)(lY.Suspense, {
               fallback: null,
-              children: (0, Rp.jsx)(iO.Label, {})
+              children: (0, mY.jsx)(Cq.Label, {})
             })
           }),
-          jo = null !== Vp;
-        (0, Zp.useEffect)((() => {
-          Vp === Cp.t.CUSTOMISATION ? (0, Ep.reportAnalyticsClick)({
+          ZQ = null !== GY;
+        (0, lY.useEffect)((() => {
+          GY === FY.n.CUSTOMISATION ? (0, MY.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, fp.h)()
-          }) : null === Vp && zp.b.get("everythingMenuOverLoadingScreen") && zp.b.set({
+            value: (0, RY.e)()
+          }) : null === GY && vY.d.get("everythingMenuOverLoadingScreen") && vY.d.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [Vp]);
-        const qo = Vp !== Cp.t.COSMETIC_SHOP && !gp,
-          Co = Vp === Cp.t.SHOP;
-        async function io() {
+        }), [GY]);
+        const fQ = GY !== FY.n.COSMETIC_SHOP && !bY,
+          CQ = GY === FY.n.SHOP;
+        async function oQ() {
           await async function() {
-            if (!Pp) return;
-            await Pp(), Hp(null)
-          }(), To.b.close()
+            if (!UY) return;
+            await UY(), NY(null)
+          }(), lQ.c.close()
         }
-        const Uo = (0, Zp.useRef)(null),
-          ro = (0, Zp.useCallback)((() => null !== Uo.current && (0, np.h)(Uo.current)), []);
+        const FQ = (0, lY.useRef)(null),
+          xQ = (0, lY.useCallback)((() => null !== FQ.current && (0, zY.i)(FQ.current)), []);
 
-        function Vo() {
-          To.b.back()
-        }(0, Zp.useEffect)((() => To.b.registerStepBack((() => !!ro() || !!Pp && (io(), !0)))), [ro, Pp]);
-        const vo = (0, Zp.useMemo)((() => "inGame" === op ? {
-            text: pp("settingsMenu:exitGame"),
+        function KQ() {
+          lQ.c.back()
+        }(0, lY.useEffect)((() => lQ.c.registerStepBack((() => !!xQ() || !!UY && (oQ(), !0)))), [xQ, UY]);
+        const eQ = (0, lY.useMemo)((() => "inGame" === QY ? {
+            text: YY("settingsMenu:exitGame"),
             onClick: () => {
-              (0, Mp.e)()
+              (0, gY.e)()
             }
-          } : (0, bp.isDiscordClient)() ? {
-            text: pp("settingsMenu:exitGame"),
+          } : (0, fY.isDiscordClient)() ? {
+            text: YY("settingsMenu:exitGame"),
             onClick: () => {
-              (0, jp.q)()
+              (0, CY.q)()
             }
-          } : null), [op, pp]),
-          So = jo && !gp,
-          Ro = "inGame" !== op,
-          Fo = So && Ro,
-          Ao = Ro || Vp === Cp.D;
-        (0, Zp.useLayoutEffect)((() => {
-          if (Fo) return zp.b.set({
+          } : null), [QY, YY]),
+          DQ = ZQ && !bY,
+          GQ = "inGame" !== QY,
+          AQ = DQ && GQ,
+          LQ = GQ || GY === FY.w;
+        (0, lY.useLayoutEffect)((() => {
+          if (AQ) return vY.d.set({
             menuCoversPage: !0
           }), () => {
-            zp.b.set({
+            vY.d.set({
               menuCoversPage: !1
             })
           }
-        }), [Fo]);
-        const yo = (0, Zp.useRef)(null),
-          so = So && !(0, zo.g)(Vp) && "inGame" === op;
-        (0, Np.f)(yo, so, ".EverythingMenuBackButton", "leave"), (0, Np.f)(yo, so, ".EverythingMenuBody", "menu");
-        const Jo = (0, Rp.jsx)("div", {
-          className: dp()("EverythingMenuCloseButtonClickZone", {
-            EverythingMenuCloseButtonInSlot: null !== Yp
+        }), [AQ]);
+        const mQ = (0, lY.useRef)(null),
+          PQ = DQ && !(0, HQ.h)(GY) && "inGame" === QY;
+        (0, JY.g)(mQ, PQ, ".EverythingMenuBackButton", "leave"), (0, JY.g)(mQ, PQ, ".EverythingMenuBody", "menu");
+        const rQ = (0, mY.jsx)("div", {
+          className: DY()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== IY
           }),
-          onClick: Vo,
-          children: (0, Rp.jsx)(Op.i, {
+          onClick: KQ,
+          children: (0, mY.jsx)(qY.j, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, Rp.jsx)(Bp.e, {
-          showing: jo,
-          globallyUniqueKey: Oo.c,
+        return (0, mY.jsx)(yY.b, {
+          showing: ZQ,
+          globallyUniqueKey: vQ.e,
           alwaysMountChildren: !0,
-          keepsMovement: Co,
-          doGameplayStartStopOnShow: "inGame" === op,
-          children: (0, Rp.jsx)(qp.e, {
-            className: dp()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: rp
+          keepsMovement: CQ,
+          doGameplayStartStopOnShow: "inGame" === QY,
+          children: (0, mY.jsx)(oY.e, {
+            className: DY()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: eY
             }),
-            show: So,
-            children: (0, Rp.jsx)(Ip.c, {
-              close: Vo,
+            show: DQ,
+            children: (0, mY.jsx)(pY.c, {
+              close: KQ,
               togglePointerLock: !1,
-              closeClassnameList: null !== Yp ? yp.c : void 0,
-              closeOnPressBackground: yp.g,
-              children: (0, Rp.jsxs)("div", {
+              closeClassnameList: null !== IY ? jY.d : void 0,
+              closeOnPressBackground: jY.h,
+              children: (0, mY.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: yo,
+                ref: mQ,
                 style: {
-                  "--everythingMenuBodyBackgroundOpacity": Ao ? "1" : "0.85"
+                  "--everythingMenuBodyBackgroundOpacity": LQ ? "1" : "0.85"
                 },
-                children: [!(0, zo.g)(Vp) && (0, Rp.jsxs)("div", {
+                children: [!(0, HQ.h)(GY) && (0, mY.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, Rp.jsxs)("div", {
+                  children: [(0, mY.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [vo && (0, Rp.jsx)(Op.b, {
+                    children: [eQ && (0, mY.jsx)(qY.c, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
-                      onClick: vo.onClick,
-                      children: vo.text
-                    }), (0, Rp.jsx)(xp, {}), jo && Fp && (0, Rp.jsx)("div", {
-                      ...Bo,
+                      onClick: eQ.onClick,
+                      children: eQ.text
+                    }), (0, mY.jsx)(sY, {}), ZQ && PY && (0, mY.jsx)("div", {
+                      ...VQ,
                       className: "EverythingMenuWallet",
-                      title: pp("homePage:getPremiumCurrency"),
+                      title: YY("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, sp.l)({
+                        (0, cY.o)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, Rp.jsx)(Jp.c, {})
+                      children: (0, mY.jsx)(hY.i, {})
                     })]
-                  }), (0, Rp.jsxs)("div", {
+                  }), (0, mY.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: ao,
+                    ref: BQ,
                     "data-pad-tabs": "1",
-                    children: [(0, Rp.jsxs)("div", {
-                      ...Io(Cp.t.SETTINGS),
+                    children: [(0, mY.jsxs)("div", {
+                      ...yQ(FY.n.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Vp === Cp.t.SETTINGS ? "true" : void 0,
-                      className: dp()("EverythingMenuTab EverythingMenuTabSettings", {
-                        EverythingMenuTabActive: Vp === Cp.t.SETTINGS
+                      "data-pad-selected": GY === FY.n.SETTINGS ? "true" : void 0,
+                      className: DY()("EverythingMenuTab EverythingMenuTabSettings", {
+                        EverythingMenuTabActive: GY === FY.n.SETTINGS
                       }),
-                      children: [pp("general:settings"), wp("OpenSettings", "pause")]
-                    }), (0, Rp.jsxs)("div", {
-                      ...Io(Cp.t.CUSTOMISATION),
+                      children: [YY("general:settings"), EY("OpenSettings", "pause")]
+                    }), (0, mY.jsxs)("div", {
+                      ...yQ(FY.n.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Vp === Cp.t.CUSTOMISATION ? "true" : void 0,
-                      className: dp()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Vp === Cp.t.CUSTOMISATION
+                      "data-pad-selected": GY === FY.n.CUSTOMISATION ? "true" : void 0,
+                      className: DY()("EverythingMenuTab", {
+                        EverythingMenuTabActive: GY === FY.n.CUSTOMISATION
                       }),
-                      children: [pp("general:player"), wp("OpenCharacterCustomization")]
-                    }), Wp.featureFlags.useSocialFeatures && (0, Rp.jsxs)("div", {
-                      ...Io(Cp.t.SOCIAL),
+                      children: [YY("general:player"), EY("OpenCharacterCustomization")]
+                    }), OY.featureFlags.useSocialFeatures && (0, mY.jsxs)("div", {
+                      ...yQ(FY.n.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Vp === Cp.t.SOCIAL ? "true" : void 0,
-                      className: dp()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Vp === Cp.t.SOCIAL
+                      "data-pad-selected": GY === FY.n.SOCIAL ? "true" : void 0,
+                      className: DY()("EverythingMenuTab", {
+                        EverythingMenuTabActive: GY === FY.n.SOCIAL
                       }),
-                      ...(0, Ep.getAnalyticsClickAttributes)({
+                      ...(0, MY.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, Vp === Cp.t.SOCIAL),
-                      children: [pp("socialBar:social"), (0, Rp.jsx)(Qp.c, {})]
-                    }), Sp && (0, Rp.jsx)("div", {
-                      ...Io(Cp.t.SEASON_PASS),
+                      }, GY === FY.n.SOCIAL),
+                      children: [YY("socialBar:social"), (0, mY.jsx)(nY.e, {})]
+                    }), LY && (0, mY.jsx)("div", {
+                      ...yQ(FY.n.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Vp === Cp.t.SEASON_PASS ? "true" : void 0,
-                      className: dp()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Vp === Cp.t.SEASON_PASS
+                      "data-pad-selected": GY === FY.n.SEASON_PASS ? "true" : void 0,
+                      className: DY()("EverythingMenuTab", {
+                        EverythingMenuTabActive: GY === FY.n.SEASON_PASS
                       }),
-                      children: (0, hp.F)(pp, Sp.seasonId)
-                    }), bo && iO && (0, Rp.jsx)(Zp.Suspense, {
-                      fallback: bo,
-                      children: (0, Rp.jsx)(iO.Shown, {
-                        children: bo
+                      children: (0, aY.E)(YY, LY.seasonId)
+                    }), pQ && Cq && (0, mY.jsx)(lY.Suspense, {
+                      fallback: pQ,
+                      children: (0, mY.jsx)(Cq.Shown, {
+                        children: pQ
                       })
-                    }), (0, Kp.m)(kp) && (0, Rp.jsxs)("div", {
-                      ...Io(Cp.t.COSMETIC_SHOP),
+                    }), (0, SY.o)(dY) && (0, mY.jsxs)("div", {
+                      ...yQ(FY.n.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Vp === Cp.t.COSMETIC_SHOP ? "true" : void 0,
-                      className: dp()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: Vp === Cp.t.COSMETIC_SHOP
+                      "data-pad-selected": GY === FY.n.COSMETIC_SHOP ? "true" : void 0,
+                      className: DY()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: GY === FY.n.COSMETIC_SHOP
                       }),
-                      children: [(0, Rp.jsx)("span", {
+                      children: [(0, mY.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: pp("store:title")
-                      }), "new" === Lp && (0, Rp.jsx)(tp.b, {}), Gp && (0, Rp.jsx)("span", {
+                        children: YY("store:title")
+                      }), "new" === wY && (0, mY.jsx)(XY.d, {}), tY && (0, mY.jsx)("span", {
                         className: "EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === op && (0, Rp.jsxs)("div", {
-                      ...Io(Cp.t.LOBBY_LEADERBOARD),
+                    }), "inGame" === QY && (0, mY.jsxs)("div", {
+                      ...yQ(FY.n.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": Vp === Cp.t.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: dp()("EverythingMenuTab", {
-                        EverythingMenuTabActive: Vp === Cp.t.LOBBY_LEADERBOARD
+                      "data-pad-selected": GY === FY.n.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: DY()("EverythingMenuTab", {
+                        EverythingMenuTabActive: GY === FY.n.LOBBY_LEADERBOARD
                       }),
-                      children: [pp("general:lobby"), wp("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [YY("general:lobby"), EY("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, Rp.jsx)("div", {
+                  }), (0, mY.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: Jo
+                    children: rQ
                   })]
-                }), (0, zo.g)(Vp) && null === Yp && Jo, (0, zo.g)(Vp) && null !== Yp && (0, Tp.createPortal)(Jo, Yp), (0, Rp.jsxs)("div", {
-                  ref: Uo,
+                }), (0, HQ.h)(GY) && null === IY && rQ, (0, HQ.h)(GY) && null !== IY && (0, HY.createPortal)(rQ, IY), (0, mY.jsxs)("div", {
+                  ref: FQ,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
-                  children: [(0, Rp.jsx)(dT, {
-                    show: Vp === Cp.t.SETTINGS,
-                    setBeforeResumeCallback: Hp
-                  }), (0, Rp.jsx)(RT, {
-                    show: Vp === Cp.t.CUSTOMISATION
-                  }), (0, Rp.jsx)(ep.d.Provider, {
-                    value: go,
-                    children: (0, Rp.jsx)(Zp.Suspense, {
+                  children: [(0, mY.jsx)(xH, {
+                    show: GY === FY.n.SETTINGS,
+                    setBeforeResumeCallback: NY
+                  }), (0, mY.jsx)(GH, {
+                    show: GY === FY.n.CUSTOMISATION
+                  }), (0, mY.jsx)(TY.e.Provider, {
+                    value: QQ,
+                    children: (0, mY.jsx)(lY.Suspense, {
                       fallback: null,
-                      children: (0, Rp.jsx)(Up.d, {
-                        show: Vp === Cp.t.SHOP,
-                        LegacySidebar: Ap
+                      children: (0, mY.jsx)(KY.d, {
+                        show: GY === FY.n.SHOP,
+                        LegacySidebar: rY
                       })
                     })
-                  }), (0, Rp.jsx)(JT, {
-                    show: Vp === Cp.t.LOBBY_LEADERBOARD
-                  }), Fp && (0, Rp.jsx)(zz, {
-                    show: Vp === Cp.t.COSMETIC_SHOP
-                  }), !Fp && (0, Rp.jsx)(Dz, {
-                    show: Vp === Cp.t.COSMETIC_SHOP
-                  }), (0, Rp.jsx)(kz, {
-                    show: Vp === Cp.t.SOCIAL
-                  }), (0, Rp.jsx)(IO, {
-                    show: Vp === Cp.t.SEASON_PASS
-                  }), iO && Vp === Cp.D && (0, Rp.jsx)(Zp.Suspense, {
+                  }), (0, mY.jsx)(rH, {
+                    show: GY === FY.n.LOBBY_LEADERBOARD
+                  }), PY && (0, mY.jsx)(bv, {
+                    show: GY === FY.n.COSMETIC_SHOP
+                  }), !PY && (0, mY.jsx)(Hv, {
+                    show: GY === FY.n.COSMETIC_SHOP
+                  }), (0, mY.jsx)(cv, {
+                    show: GY === FY.n.SOCIAL
+                  }), (0, mY.jsx)(Bq, {
+                    show: GY === FY.n.SEASON_PASS
+                  }), Cq && GY === FY.w && (0, mY.jsx)(lY.Suspense, {
                     fallback: null,
-                    children: (0, Rp.jsx)(iO.Body, {})
+                    children: (0, mY.jsx)(Cq.Body, {})
                   })]
-                }), (0, Rp.jsx)(Zp.Suspense, {
+                }), (0, mY.jsx)(lY.Suspense, {
                   fallback: null,
-                  children: (0, Rp.jsx)(oo.g, {})
-                }), !(0, Wp.isMobileApp)() && (0, po.k)() && (0, ip.h)(vp.getPlayerRanks()) && (0, Rp.jsx)(qp.e, {
-                  ref: Do,
-                  className: dp()("EverythingMenuBannerDiv", {
-                    EverythingMenuBannerDivShop: Co
+                  children: (0, mY.jsx)(YQ.g, {})
+                }), !(0, OY.isMobileApp)() && (0, kY.o)() && (0, xY.e)(AY.getPlayerRanks()) && (0, mY.jsx)(oY.e, {
+                  ref: qQ,
+                  className: DY()("EverythingMenuBannerDiv", {
+                    EverythingMenuBannerDivShop: CQ
                   }),
-                  show: qo,
+                  show: fQ,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, Rp.jsx)(mp.b, {
+                  children: (0, mY.jsx)(uY.d, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: Do
+                      parentRef: qQ
                     },
-                    showing: jo && qo,
+                    showing: ZQ && fQ,
                     verticalAlign: "center",
-                    horizontalAlign: Co ? "end" : "center",
+                    horizontalAlign: CQ ? "end" : "center",
                     noFillShowBloxdAdProbability: 1
                   })
                 })]
@@ -4245,81 +4245,81 @@ export const modules = {
         })
       }))
   },
-  12344: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Sp,
-      d: () => Vp,
-      h: () => vp
+  12532: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => LY,
+      g: () => GY,
+      i: () => AY
     });
-    var Zp = gp(2611),
-      Tp = gp(2670),
-      zp = gp(4286),
-      Op = gp(4232),
-      Dp = gp(4291),
-      ap = gp(4338),
-      Bp = gp(4227),
-      Ip = gp(4253),
-      lp = gp(4239),
-      bp = gp(4289);
-    const jp = {
-        ...Bp.t,
+    var lY = bY(2547),
+      HY = bY(2596),
+      vY = bY(4210),
+      qY = bY(4148),
+      BY = bY(4217),
+      VY = bY(4283),
+      yY = bY(4141),
+      pY = bY(4179),
+      ZY = bY(4158),
+      fY = bY(4214);
+    const CY = {
+        ...yY.x,
         hudId: "tasks"
       },
-      qp = {
-        ...Bp.f,
+      oY = {
+        ...yY.h,
         hudId: "cosmetics"
       },
-      Cp = {
-        ...Bp.n,
+      FY = {
+        ...yY.r,
         hudId: "scoreboard"
       },
-      ip = {
-        ...Bp.h,
+      xY = {
+        ...yY.l,
         hudId: "emotes"
       },
-      Up = {
-        ...Bp.k,
+      KY = {
+        ...yY.o,
         hudId: "invite"
       },
-      rp = {
-        ...Bp.C,
+      eY = {
+        ...yY.E,
         hudId: "invite"
       },
-      dp = {
+      DY = {
         id: "CodeEditor",
         icon: "code",
         noaAction: null,
         open: () => {
-          (0, Op.m)(Zp.gameBridge.lookup("localPos", null), "touch_button")
+          (0, qY.k)(lY.gameBridge.lookup("localPos", null), "touch_button")
         }
       };
 
-    function Vp() {
-      return function(pp, op) {
-        const gp = [...pp, ...op];
-        return (0, ap.N)(Dp.E).flatMap((pp => gp.filter((op => op.hudId === pp))))
+    function GY() {
+      return function(YY, QY) {
+        const bY = [...YY, ...QY];
+        return (0, VY.B)(BY.B).flatMap((YY => bY.filter((QY => QY.hudId === YY))))
       }(function() {
-        const pp = !!(0, lp.h)("canCustomiseChar"),
-          op = [];
-        return (0, Bp.y)() && op.push(jp), pp && op.push(qp), op.push(Cp, ip), op
+        const YY = !!(0, ZY.k)("canCustomiseChar"),
+          QY = [];
+        return (0, yY.B)() && QY.push(CY), YY && QY.push(oY), QY.push(FY, xY), QY
       }(), function() {
-        const pp = (0, Tp.h)("connectedGame", bp.b);
-        return (0, zp.b)() ? [Up] : pp ? [rp] : []
+        const YY = (0, HY.h)("connectedGame", fY.d);
+        return (0, vY.e)() ? [KY] : YY ? [eY] : []
       }())
     }
 
-    function vp() {
-      const pp = Vp();
-      return Dp.E.filter((op => !ap.s.has(op) || pp.some((pp => pp.hudId === op))))
+    function AY() {
+      const YY = GY();
+      return BY.B.filter((QY => !VY.k.has(QY) || YY.some((YY => YY.hudId === QY))))
     }
 
-    function Sp() {
+    function LY() {
       return {
-        rightOfCamera: (0, Ip.e)() ? Bp.q : null,
-        leftEnd: null === (0, Bp.x)() ? null : dp
+        rightOfCamera: (0, pY.b)() ? yY.t : null,
+        leftEnd: null === (0, yY.A)() ? null : DY
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

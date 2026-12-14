@@ -1,55 +1,55 @@
 export const id = 336;
 export const ids = [336];
 export const modules = {
-  43492: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      LobbyManageView: () => np
+  43740: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      LobbyManageView: () => zY
     });
-    var Zp = gp(64),
-      Tp = gp(1981),
-      zp = gp(41785),
-      Op = gp(4260),
-      Dp = gp(4264),
-      ap = gp(43498),
-      Bp = gp(1396),
-      Ip = gp.n(Bp),
-      lp = gp(1521),
-      bp = gp(38307),
-      jp = gp(1875),
-      qp = gp(1962),
-      Cp = gp(43506),
-      ip = gp(43510),
-      Up = gp(43530),
-      rp = gp(43539),
-      dp = gp(43542),
-      Vp = gp(37855),
-      vp = gp(37850),
-      Sp = gp(5366),
-      Rp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1932),
+      vY = bY(42036),
+      qY = bY(4186),
+      BY = bY(4193),
+      VY = bY(43749),
+      yY = bY(1391),
+      pY = bY.n(yY),
+      ZY = bY(1517),
+      fY = bY(38449),
+      CY = bY(1813),
+      oY = bY(1914),
+      FY = bY(43757),
+      xY = bY(43760),
+      KY = bY(43783),
+      eY = bY(43792),
+      DY = bY(43796),
+      GY = bY(38046),
+      AY = bY(38038),
+      LY = bY(5275),
+      mY = bY(1418);
 
-    function Fp(pp) {
+    function PY(YY) {
       let {
-        sectionRef: op,
-        held: gp,
-        heading: Zp,
-        children: Tp
-      } = pp;
-      return (0, Rp.jsxs)("section", {
-        ref: op,
+        sectionRef: QY,
+        held: bY,
+        heading: lY,
+        children: HY
+      } = YY;
+      return (0, mY.jsxs)("section", {
+        ref: QY,
         className: "ScrollSection",
-        "data-pad-initial-area": gp || void 0,
-        children: [Zp && (0, Rp.jsx)("div", {
+        "data-pad-initial-area": bY || void 0,
+        children: [lY && (0, mY.jsx)("div", {
           className: "ScrollSectionHeading",
-          "data-pad-focusable": gp || void 0,
-          "data-pad-unavailable": gp || void 0,
-          children: (0, Rp.jsx)(Sp.f, {
-            label: Zp
+          "data-pad-focusable": bY || void 0,
+          "data-pad-unavailable": bY || void 0,
+          children: (0, mY.jsx)(LY.e, {
+            label: lY
           })
-        }), Tp]
+        }), HY]
       })
     }
-    var Ap = gp(43332);
-    const yp = {
+    var rY = bY(43577);
+    const jY = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -67,261 +67,261 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      sp = 5,
-      Jp = (0, Zp.memo)((function(pp) {
+      cY = 5,
+      hY = (0, lY.memo)((function(YY) {
         let {
-          page: op,
-          manage: gp,
-          leaderboard: Tp,
-          focusRequest: zp,
-          onFocused: Op,
-          ruleRowsShown: Dp
-        } = pp;
-        return "leaderboard" === op ? (0, Rp.jsx)(Zp.Suspense, {
-          fallback: (0, Rp.jsx)("div", {
+          page: QY,
+          manage: bY,
+          leaderboard: HY,
+          focusRequest: vY,
+          onFocused: qY,
+          ruleRowsShown: BY
+        } = YY;
+        return "leaderboard" === QY ? (0, mY.jsx)(lY.Suspense, {
+          fallback: (0, mY.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, Rp.jsx)(qp.d, {})
+            children: (0, mY.jsx)(oY.d, {})
           }),
-          children: Tp
-        }) : "joining" === op ? (0, Rp.jsx)(Up.c, {
-          manage: gp
-        }) : "rules" === op ? (0, Rp.jsx)(rp.c, {
-          manage: gp,
-          rowsShown: Dp
-        }) : (0, Rp.jsx)(ip.e, {
-          manage: gp,
-          focusRequest: zp,
-          onFocused: Op
+          children: HY
+        }) : "joining" === QY ? (0, mY.jsx)(KY.d, {
+          manage: bY
+        }) : "rules" === QY ? (0, mY.jsx)(eY.d, {
+          manage: bY,
+          rowsShown: BY
+        }) : (0, mY.jsx)(xY.c, {
+          manage: bY,
+          focusRequest: vY,
+          onFocused: qY
         })
       }));
 
-    function Lp(pp) {
+    function wY(YY) {
       let {
-        page: op
-      } = pp;
+        page: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, lp.D)(), Zp = yp[op];
-      return (0, Rp.jsxs)(Rp.Fragment, {
-        children: [(0, Rp.jsx)(jp.e, {
-          name: Zp.icon
-        }), " ", gp(Zp.title)]
+        t: bY
+      } = (0, ZY.B)(), lY = jY[QY];
+      return (0, mY.jsxs)(mY.Fragment, {
+        children: [(0, mY.jsx)(CY.e, {
+          name: lY.icon
+        }), " ", bY(lY.title)]
       })
     }
 
-    function kp(pp) {
-      var op;
+    function dY(YY) {
+      var QY;
       const {
-        t: gp
-      } = (0, lp.D)(), {
-        pages: zp,
-        landing: Op
-      } = pp, Dp = (0, Zp.useRef)(null), ap = (0, Zp.useRef)(null), Bp = (0, Zp.useRef)(null), [jp] = (0, Zp.useState)(null !== (op = null === Op || void 0 === Op ? void 0 : Op.page) && void 0 !== op ? op : null), qp = null !== jp && zp.includes(jp) ? [jp, ...zp.filter((pp => pp !== jp))] : zp, [ip] = (0, Zp.useState)((() => {
-        const op = (0, dp.b)((0, dp.e)(pp.manage.state.rules, (pp => pp.value)));
-        return Math.max(1, Math.ceil(op.length / sp))
-      })), Up = qp.flatMap((pp => "rules" === pp ? Array(ip).fill(pp) : [pp])), rp = (0, Cp.c)(1, Up.length), Sp = Up.slice(0, rp), kp = new Set(Sp), Mp = rp < Up.length, np = Mp ? Sp.filter((pp => "rules" === pp)).length * sp : 1 / 0, Xp = (0, Zp.useRef)(pp.focusRequest);
-      Xp.current = pp.focusRequest;
-      const mp = (0, Ap.b)({
-          pages: zp,
-          bodyRef: Dp,
-          innerRef: ap,
-          tabsRef: Bp,
-          mountedCount: rp,
-          lastMounted: Mp ? Up[rp - 1] : null,
-          placeFocused: pp => {
-            const op = document.activeElement,
-              gp = Xp.current,
-              Zp = null === gp ? null : pp.querySelector(`[data-lobby-manage-row="${CSS.escape(gp.name)}"]`);
-            return !!(op instanceof HTMLElement && null !== Zp && void 0 !== Zp && Zp.contains(op)) && (op.scrollIntoView({
+        t: bY
+      } = (0, ZY.B)(), {
+        pages: vY,
+        landing: qY
+      } = YY, BY = (0, lY.useRef)(null), VY = (0, lY.useRef)(null), yY = (0, lY.useRef)(null), [CY] = (0, lY.useState)(null !== (QY = null === qY || void 0 === qY ? void 0 : qY.page) && void 0 !== QY ? QY : null), oY = null !== CY && vY.includes(CY) ? [CY, ...vY.filter((YY => YY !== CY))] : vY, [xY] = (0, lY.useState)((() => {
+        const QY = (0, DY.b)((0, DY.d)(YY.manage.state.rules, (YY => YY.value)));
+        return Math.max(1, Math.ceil(QY.length / cY))
+      })), KY = oY.flatMap((YY => "rules" === YY ? Array(xY).fill(YY) : [YY])), eY = (0, FY.c)(1, KY.length), LY = KY.slice(0, eY), dY = new Set(LY), gY = eY < KY.length, zY = gY ? LY.filter((YY => "rules" === YY)).length * cY : 1 / 0, iY = (0, lY.useRef)(YY.focusRequest);
+      iY.current = YY.focusRequest;
+      const uY = (0, rY.e)({
+          pages: vY,
+          bodyRef: BY,
+          innerRef: VY,
+          tabsRef: yY,
+          mountedCount: eY,
+          lastMounted: gY ? KY[eY - 1] : null,
+          placeFocused: YY => {
+            const QY = document.activeElement,
+              bY = iY.current,
+              lY = null === bY ? null : YY.querySelector(`[data-lobby-manage-row="${CSS.escape(bY.name)}"]`);
+            return !!(QY instanceof HTMLElement && null !== lY && void 0 !== lY && lY.contains(QY)) && (QY.scrollIntoView({
               block: "center"
             }), !0)
           }
         }),
-        Wp = pp => {
-          (0, Tp.reportAnalyticsClick)({
+        OY = YY => {
+          (0, HY.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: pp
-          }), mp.jumpTo(pp)
+            value: YY
+          }), uY.jumpTo(YY)
         };
-      (0, Zp.useLayoutEffect)((() => {
-        null !== Op && zp.includes(Op.page) && Wp(Op.page)
-      }), [null === Op || void 0 === Op ? void 0 : Op.seq]);
+      (0, lY.useLayoutEffect)((() => {
+        null !== qY && vY.includes(qY.page) && OY(qY.page)
+      }), [null === qY || void 0 === qY ? void 0 : qY.seq]);
       const {
-        onFocused: cp
-      } = pp, {
-        placeHeld: Gp
-      } = mp, wp = (0, Zp.useCallback)((pp => {
-        Gp(), cp(pp)
-      }), [cp]);
-      return (0, Rp.jsx)(vp.d, {
-        children: (0, Rp.jsxs)("div", {
-          ref: Dp,
+        onFocused: WY
+      } = YY, {
+        placeHeld: tY
+      } = uY, EY = (0, lY.useCallback)((YY => {
+        tY(), WY(YY)
+      }), [WY]);
+      return (0, mY.jsx)(AY.b, {
+        children: (0, mY.jsxs)("div", {
+          ref: BY,
           className: "LobbyManage",
-          ...mp.scrollerProps,
-          children: [zp.length > 1 && (0, Rp.jsx)(Vp.b, {
-            tabs: zp.map((pp => ({
-              value: pp,
-              icon: yp[pp].icon,
-              label: gp(yp[pp].title)
+          ...uY.scrollerProps,
+          children: [vY.length > 1 && (0, mY.jsx)(GY.c, {
+            tabs: vY.map((YY => ({
+              value: YY,
+              icon: jY[YY].icon,
+              label: bY(jY[YY].title)
             }))),
-            value: mp.lit,
-            ariaLabel: gp("lobbyManageEntry:manageLobby"),
+            value: uY.lit,
+            ariaLabel: bY("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: Wp,
-            rowRef: Bp
-          }), (0, Rp.jsx)(bp.d, {}), (0, Rp.jsx)("div", {
-            ref: ap,
-            className: Ip()("ScrollSections", {
-              Staging: Mp
+            onChange: OY,
+            rowRef: yY
+          }), (0, mY.jsx)(fY.b, {}), (0, mY.jsx)("div", {
+            ref: VY,
+            className: pY()("ScrollSections", {
+              Staging: gY
             }),
-            children: zp.filter((pp => kp.has(pp))).map((op => (0, Rp.jsx)(Fp, {
-              sectionRef: mp.sectionRef(op),
-              held: op === mp.held,
-              heading: zp.length > 1 && (0, Rp.jsx)(Lp, {
-                page: op
+            children: vY.filter((YY => dY.has(YY))).map((QY => (0, mY.jsx)(PY, {
+              sectionRef: uY.sectionRef(QY),
+              held: QY === uY.held,
+              heading: vY.length > 1 && (0, mY.jsx)(wY, {
+                page: QY
               }),
-              children: (0, Rp.jsx)(Jp, {
-                page: op,
-                manage: pp.manage,
-                leaderboard: pp.leaderboard,
-                focusRequest: pp.focusRequest,
-                onFocused: wp,
-                ruleRowsShown: "rules" === op ? np : 1 / 0
+              children: (0, mY.jsx)(hY, {
+                page: QY,
+                manage: YY.manage,
+                leaderboard: YY.leaderboard,
+                focusRequest: YY.focusRequest,
+                onFocused: EY,
+                ruleRowsShown: "rules" === QY ? zY : 1 / 0
               })
-            }, op)))
+            }, QY)))
           })]
         })
       })
     }
 
-    function Mp(pp) {
-      return void 0 === (null === pp || void 0 === pp ? void 0 : pp.page) ? null : {
-        page: pp.page,
-        seq: pp.seq
+    function gY(YY) {
+      return void 0 === (null === YY || void 0 === YY ? void 0 : YY.page) ? null : {
+        page: YY.page,
+        seq: YY.seq
       }
     }
 
-    function np(pp) {
+    function zY(YY) {
       let {
-        leaderboard: op
-      } = pp;
-      const gp = (0, ap.b)(),
-        Bp = (0, Dp.k)((0, zp.c)()),
-        Ip = (0, Op.n)(),
-        [lp, bp] = (0, Zp.useState)((() => Mp(Ip))),
-        [jp, qp] = (0, Zp.useState)(null);
-      return (0, Zp.useEffect)((() => {
-        null === Ip && (0, Tp.reportAnalyticsClick)({
+        leaderboard: QY
+      } = YY;
+      const bY = (0, VY.b)(),
+        yY = (0, BY.k)((0, vY.e)()),
+        pY = (0, qY.l)(),
+        [ZY, fY] = (0, lY.useState)((() => gY(pY))),
+        [CY, oY] = (0, lY.useState)(null);
+      return (0, lY.useEffect)((() => {
+        null === pY && (0, HY.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, Zp.useEffect)((() => {
-        null !== Ip && (bp((pp => (null === pp || void 0 === pp ? void 0 : pp.seq) === Ip.seq ? pp : Mp(Ip))), void 0 !== Ip.focusName && "players" === Ip.page ? qp({
-          name: Ip.focusName,
-          seq: Ip.seq
-        }) : (0, Op.m)(Ip.seq))
-      }), [null === Ip || void 0 === Ip ? void 0 : Ip.seq]), null === gp ? null : (0, Rp.jsx)(kp, {
-        pages: (0, Dp.h)(gp.state, Bp),
-        manage: gp,
-        leaderboard: op,
-        focusRequest: jp,
-        onFocused: Op.m,
-        landing: lp
+      }), []), (0, lY.useEffect)((() => {
+        null !== pY && (fY((YY => (null === YY || void 0 === YY ? void 0 : YY.seq) === pY.seq ? YY : gY(pY))), void 0 !== pY.focusName && "players" === pY.page ? oY({
+          name: pY.focusName,
+          seq: pY.seq
+        }) : (0, qY.k)(pY.seq))
+      }), [null === pY || void 0 === pY ? void 0 : pY.seq]), null === bY ? null : (0, mY.jsx)(dY, {
+        pages: (0, BY.g)(bY.state, yY),
+        manage: bY,
+        leaderboard: QY,
+        focusRequest: CY,
+        onFocused: qY.k,
+        landing: ZY
       })
     }
   },
-  43332: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
+  43577: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    var Zp = gp(64);
+    var lY = bY(64);
 
-    function Tp(pp) {
+    function HY(YY) {
       let {
-        pages: op,
-        bodyRef: gp,
-        innerRef: Tp,
-        tabsRef: zp,
-        mountedCount: Op,
-        lastMounted: Dp,
-        placeFocused: ap
-      } = pp;
-      const Bp = (0, Zp.useRef)(new Map),
-        [Ip, lp] = (0, Zp.useState)(null),
-        bp = (0, Zp.useRef)(Ip),
-        jp = (0, Zp.useRef)(0),
-        [qp, Cp] = (0, Zp.useState)(op[0]),
-        ip = null !== Ip && void 0 !== Ip ? Ip : op.includes(qp) ? qp : op[0],
-        Up = (0, Zp.useRef)(ap);
-      Up.current = ap;
-      const rp = pp => {
-          bp.current = pp, lp(pp)
+        pages: QY,
+        bodyRef: bY,
+        innerRef: HY,
+        tabsRef: vY,
+        mountedCount: qY,
+        lastMounted: BY,
+        placeFocused: VY
+      } = YY;
+      const yY = (0, lY.useRef)(new Map),
+        [pY, ZY] = (0, lY.useState)(null),
+        fY = (0, lY.useRef)(pY),
+        CY = (0, lY.useRef)(0),
+        [oY, FY] = (0, lY.useState)(QY[0]),
+        xY = null !== pY && void 0 !== pY ? pY : QY.includes(oY) ? oY : QY[0],
+        KY = (0, lY.useRef)(VY);
+      KY.current = VY;
+      const eY = YY => {
+          fY.current = YY, ZY(YY)
         },
-        dp = pp => {
-          var op;
-          const Zp = gp.current,
-            Tp = Bp.current.get(pp);
-          void 0 !== Tp && (!0 !== (null === (op = Up.current) || void 0 === op ? void 0 : op.call(Up, Tp)) && (null === Tp.previousElementSibling ? Zp.scrollTop = 0 : Tp.scrollIntoView({
+        DY = YY => {
+          var QY;
+          const lY = bY.current,
+            HY = yY.current.get(YY);
+          void 0 !== HY && (!0 !== (null === (QY = KY.current) || void 0 === QY ? void 0 : QY.call(KY, HY)) && (null === HY.previousElementSibling ? lY.scrollTop = 0 : HY.scrollIntoView({
             block: "start"
-          })), jp.current = Zp.scrollTop)
+          })), CY.current = lY.scrollTop)
         },
-        Vp = () => {
-          null !== bp.current && dp(bp.current)
+        GY = () => {
+          null !== fY.current && DY(fY.current)
         },
-        vp = () => {
-          const pp = gp.current,
-            Zp = pp.getBoundingClientRect().top,
-            Tp = op.map((pp => {
-              var op, gp;
-              return (null !== (op = null === (gp = Bp.current.get(pp)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().top) && void 0 !== op ? op : 1 / 0) - Zp
+        AY = () => {
+          const YY = bY.current,
+            lY = YY.getBoundingClientRect().top,
+            HY = QY.map((YY => {
+              var QY, bY;
+              return (null !== (QY = null === (bY = yY.current.get(YY)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().top) && void 0 !== QY ? QY : 1 / 0) - lY
             })),
-            zp = null === Dp && pp.scrollTop + pp.clientHeight >= pp.scrollHeight - 1;
-          Cp(op[function(pp, op) {
-            if (op) return pp.length - 1;
-            const gp = pp.findLastIndex((pp => pp <= 1));
-            return Math.max(0, gp)
-          }(Tp, zp)])
+            vY = null === BY && YY.scrollTop + YY.clientHeight >= YY.scrollHeight - 1;
+          FY(QY[function(YY, QY) {
+            if (QY) return YY.length - 1;
+            const bY = YY.findLastIndex((YY => YY <= 1));
+            return Math.max(0, bY)
+          }(HY, vY)])
         },
-        Sp = () => {
-          null !== bp.current && (rp(null), vp())
+        LY = () => {
+          null !== fY.current && (eY(null), AY())
         };
-      (0, Zp.useLayoutEffect)((() => {
-        null === bp.current || op.includes(bp.current) || Sp()
-      })), (0, Zp.useLayoutEffect)((() => {
-        const pp = bp.current;
-        null !== pp && (null === Dp || op.indexOf(Dp) < op.indexOf(pp)) && dp(pp)
-      }), [Op]), (0, Zp.useEffect)((() => {
-        const pp = new ResizeObserver(Vp);
-        return pp.observe(gp.current), pp.observe(Tp.current), () => {
-          pp.disconnect()
+      (0, lY.useLayoutEffect)((() => {
+        null === fY.current || QY.includes(fY.current) || LY()
+      })), (0, lY.useLayoutEffect)((() => {
+        const YY = fY.current;
+        null !== YY && (null === BY || QY.indexOf(BY) < QY.indexOf(YY)) && DY(YY)
+      }), [qY]), (0, lY.useEffect)((() => {
+        const YY = new ResizeObserver(GY);
+        return YY.observe(bY.current), YY.observe(HY.current), () => {
+          YY.disconnect()
         }
       }), []);
-      const Rp = (0, Zp.useRef)(new Map);
+      const mY = (0, lY.useRef)(new Map);
       return {
-        lit: ip,
-        held: Ip,
-        jumpTo: pp => {
-          rp(pp), dp(pp)
+        lit: xY,
+        held: pY,
+        jumpTo: YY => {
+          eY(YY), DY(YY)
         },
-        placeHeld: Vp,
-        sectionRef: pp => {
-          let op = Rp.current.get(pp);
-          return void 0 === op && (op = op => {
-            op ? Bp.current.set(pp, op) : Bp.current.delete(pp)
-          }, Rp.current.set(pp, op)), op
+        placeHeld: GY,
+        sectionRef: YY => {
+          let QY = mY.current.get(YY);
+          return void 0 === QY && (QY = QY => {
+            QY ? yY.current.set(YY, QY) : yY.current.delete(YY)
+          }, mY.current.set(YY, QY)), QY
         },
         scrollerProps: {
           onScroll: () => {
-            null === bp.current ? vp() : Math.abs(gp.current.scrollTop - jp.current) > 1 && Sp()
+            null === fY.current ? AY() : Math.abs(bY.current.scrollTop - CY.current) > 1 && LY()
           },
-          onClick: pp => {
-            var op;
-            null !== (op = zp.current) && void 0 !== op && op.contains(pp.target) || Sp()
+          onClick: YY => {
+            var QY;
+            null !== (QY = vY.current) && void 0 !== QY && QY.contains(YY.target) || LY()
           },
-          onFocus: pp => {
-            var op;
-            const gp = null === bp.current ? null : Bp.current.get(bp.current);
-            !gp || gp.contains(pp.target) || null !== (op = zp.current) && void 0 !== op && op.contains(pp.target) || Sp()
+          onFocus: YY => {
+            var QY;
+            const bY = null === fY.current ? null : yY.current.get(fY.current);
+            !bY || bY.contains(YY.target) || null !== (QY = vY.current) && void 0 !== QY && QY.contains(YY.target) || LY()
           }
         }
       }
@@ -329,4 +329,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

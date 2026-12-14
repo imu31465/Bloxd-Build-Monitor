@@ -1,912 +1,912 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  43326: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Np
+  43575: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => JY
     });
-    var Zp = gp(64),
-      Tp = gp(79),
-      zp = gp(1396),
-      Op = gp.n(zp),
-      Dp = gp(4406),
-      ap = gp(41080),
-      Bp = gp(1521),
-      Ip = gp(37855),
-      lp = gp(6706),
-      bp = gp(43332),
-      jp = gp(43339),
-      qp = gp(1954),
-      Cp = gp(1847),
-      ip = gp(1875),
-      Up = gp(43348),
-      rp = gp(43356),
-      dp = gp(43363),
-      Vp = gp(41056),
-      vp = gp(43374),
-      Sp = gp(43381),
-      Rp = gp(43388),
-      Fp = gp(43396),
-      Ap = gp(41077),
-      yp = gp(1607),
-      sp = gp(1620);
+    var lY = bY(64),
+      HY = bY(84),
+      vY = bY(1391),
+      qY = bY.n(vY),
+      BY = bY(4343),
+      VY = bY(41285),
+      yY = bY(1517),
+      pY = bY(38046),
+      ZY = bY(6744),
+      fY = bY(43577),
+      CY = bY(43582),
+      oY = bY(1900),
+      FY = bY(1792),
+      xY = bY(1813),
+      KY = bY(43595),
+      eY = bY(43601),
+      DY = bY(43604),
+      GY = bY(41260),
+      AY = bY(43612),
+      LY = bY(43619),
+      mY = bY(43628),
+      PY = bY(43634),
+      rY = bY(41278),
+      jY = bY(1587),
+      cY = bY(1418);
 
-    function Jp(pp) {
+    function hY(YY) {
       let {
-        badge: op,
-        snapshot: gp,
-        context: Tp,
-        shownKey: zp,
-        onShowTier: Dp,
-        onClose: ap,
-        nowMs: Ip
-      } = pp;
+        badge: QY,
+        snapshot: bY,
+        context: HY,
+        shownKey: vY,
+        onShowTier: BY,
+        onClose: VY,
+        nowMs: pY
+      } = YY;
       const {
-        t: bp,
-        selectedLanguage: Cp
-      } = (0, Bp.D)(), Sp = (0, jp.w)(op, zp), Rp = (0, jp.r)(op, Sp), Jp = null === Sp.unlockedAt, Xp = (0, Ap.l)(bp, Sp), mp = Jp ? Sp : op.next, Wp = null === mp || null === mp.countsIn || mp.hidden ? null : (0, Ap.j)(bp, mp.countsIn, mp.scope, mp.countsInMaxPerMinute), cp = Tp.rarities.get(Sp.key), Gp = Jp || Sp.toClaim ? (0, Ap.L)(bp, Cp.code, Sp.xp) : null, wp = (0, vp.h)(bp, Cp.code, Sp, Ip), Pp = (0, Zp.useRef)(null), Hp = (0, Zp.useRef)(null), {
-        after: Yp
-      } = (0, lp.e)(Pp, "y", Sp.key), xp = (0, Zp.useRef)(!0);
-      return (0, Zp.useEffect)((() => {
-        var pp;
-        null === zp || xp.current || (null === (pp = Hp.current) || void 0 === pp || pp.focus());
-        xp.current = !1
-      }), [zp]), (0, sp.jsxs)(yp.b, {
+        t: fY,
+        selectedLanguage: FY
+      } = (0, yY.B)(), LY = (0, CY.x)(QY, vY), mY = (0, CY.u)(QY, LY), hY = null === LY.unlockedAt, iY = (0, rY.j)(fY, LY), uY = hY ? LY : QY.next, OY = null === uY || null === uY.countsIn || uY.hidden ? null : (0, rY.f)(fY, uY.countsIn, uY.scope, uY.countsInMaxPerMinute), WY = HY.rarities.get(LY.key), tY = hY || LY.toClaim ? (0, rY.R)(fY, FY.code, LY.xp) : null, EY = (0, AY.i)(fY, FY.code, LY, pY), UY = (0, lY.useRef)(null), NY = (0, lY.useRef)(null), {
+        after: IY
+      } = (0, ZY.f)(UY, "y", LY.key), sY = (0, lY.useRef)(!0);
+      return (0, lY.useEffect)((() => {
+        var YY;
+        null === vY || sY.current || (null === (YY = NY.current) || void 0 === YY || YY.focus());
+        sY.current = !1
+      }), [vY]), (0, cY.jsxs)(jY.c, {
         level: 3,
         size: "medium",
         surface: "panel",
-        ref: Pp,
-        className: Op()("AchievementCabinetDetail", (0, rp.h)(Sp.difficulty), {
-          MoreBelow: Yp
+        ref: UY,
+        className: qY()("AchievementCabinetDetail", (0, eY.d)(LY.difficulty), {
+          MoreBelow: IY
         }),
-        children: [(0, sp.jsx)(qp.T, {
+        children: [(0, cY.jsx)(oY.R, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: bp("notifications:close"),
-          onClick: ap,
-          children: (0, sp.jsx)(ip.e, {
+          ariaLabel: fY("notifications:close"),
+          onClick: VY,
+          children: (0, cY.jsx)(xY.e, {
             name: "xmark"
           })
-        }), (0, sp.jsxs)("div", {
-          ref: Hp,
+        }), (0, cY.jsxs)("div", {
+          ref: NY,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, sp.jsx)(Vp.b, {
+          children: [(0, cY.jsx)(GY.b, {
             className: "AchievementCabinetDetailIcon",
-            scope: Sp.scope,
-            id: Sp.id,
-            locked: Jp,
-            hidden: Sp.hidden
-          }), (0, sp.jsxs)("div", {
+            scope: LY.scope,
+            id: LY.id,
+            locked: hY,
+            hidden: LY.hidden
+          }), (0, cY.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, sp.jsx)("span", {
+            children: [(0, cY.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, Ap.C)(bp, Sp)
-            }), (0, sp.jsxs)("span", {
+              children: (0, rY.J)(fY, LY)
+            }), (0, cY.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, sp.jsx)("span", {
-                children: (0, Ap.v)(bp, Sp.scope)
-              }), Sp.tier && (0, sp.jsx)("span", {
-                children: (0, Ap.z)(bp, Sp.tier)
-              }), (0, sp.jsx)(rp.e, {
-                difficulty: Sp.difficulty
-              }), null !== Gp && (0, sp.jsx)("span", {
-                children: Gp
-              }), Sp.toClaim && (0, sp.jsx)("span", {
+              children: [(0, cY.jsx)("span", {
+                children: (0, rY.B)(fY, LY.scope)
+              }), LY.tier && (0, cY.jsx)("span", {
+                children: (0, rY.F)(fY, LY.tier)
+              }), (0, cY.jsx)(eY.b, {
+                difficulty: LY.difficulty
+              }), null !== tY && (0, cY.jsx)("span", {
+                children: tY
+              }), LY.toClaim && (0, cY.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: bp("achievements:toClaimTag")
-              }), null !== wp && (0, sp.jsx)("span", {
-                children: wp
+                children: fY("achievements:toClaimTag")
+              }), null !== EY && (0, cY.jsx)("span", {
+                children: EY
               })]
             })]
           })]
-        }), (Xp || null !== Wp) && (0, sp.jsxs)("p", {
+        }), (iY || null !== OY) && (0, cY.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [Xp, null !== Wp && (0, sp.jsx)(Mp, {
-            text: Wp
+          children: [iY, null !== OY && (0, cY.jsx)(gY, {
+            text: OY
           })]
-        }), (0, sp.jsx)(Lp, {
-          view: Sp
-        }), cp && (0, sp.jsx)(Fp.c, {
-          rarity: cp
-        }), null !== Sp.companion && (0, sp.jsxs)("span", {
+        }), (0, cY.jsx)(wY, {
+          view: LY
+        }), WY && (0, cY.jsx)(PY.d, {
+          rarity: WY
+        }), null !== LY.companion && (0, cY.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, sp.jsx)(ip.e, {
+          children: [(0, cY.jsx)(xY.e, {
             name: "user-group"
-          }), bp("achievements:earnedWith", {
-            name: Sp.companion
+          }), fY("achievements:earnedWith", {
+            name: LY.companion
           })]
-        }), Tp.friends && (0, sp.jsx)(dp.d, {
-          friends: Tp.friends,
-          achievementKey: Sp.key,
-          companion: Sp.companion
-        }), (Tp.claims || Tp.saveShowcase) && (0, sp.jsxs)("div", {
-          className: Op()("AchievementCabinetDetailActions", {
-            Hidden: Jp
+        }), HY.friends && (0, cY.jsx)(DY.c, {
+          friends: HY.friends,
+          achievementKey: LY.key,
+          companion: LY.companion
+        }), (HY.claims || HY.saveShowcase) && (0, cY.jsxs)("div", {
+          className: qY()("AchievementCabinetDetailActions", {
+            Hidden: hY
           }),
-          children: [Tp.claims && (0, sp.jsx)(Up.d, {
-            badge: op,
-            claims: Tp.claims,
+          children: [HY.claims && (0, cY.jsx)(KY.g, {
+            badge: QY,
+            claims: HY.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== op.face.unlockedAt && Tp.saveShowcase && (0, sp.jsx)(np, {
-            badge: op,
-            snapshot: gp,
-            save: Tp.saveShowcase
+          }), null !== QY.face.unlockedAt && HY.saveShowcase && (0, cY.jsx)(zY, {
+            badge: QY,
+            snapshot: bY,
+            save: HY.saveShowcase
           })]
-        }), Rp.length > 0 && (0, sp.jsx)("ol", {
+        }), mY.length > 0 && (0, cY.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: Rp.map((pp => (0, sp.jsx)("li", {
-            children: (0, sp.jsx)(kp, {
-              view: pp,
-              next: pp === op.next,
+          children: mY.map((YY => (0, cY.jsx)("li", {
+            children: (0, cY.jsx)(dY, {
+              view: YY,
+              next: YY === QY.next,
               onPick: () => {
-                Dp(pp.key)
+                BY(YY.key)
               }
             })
-          }, pp.key)))
+          }, YY.key)))
         })]
       })
     }
 
-    function Lp(pp) {
+    function wY(YY) {
       let {
-        view: op
-      } = pp;
+        view: QY
+      } = YY;
       const {
-        t: gp,
-        selectedLanguage: Zp
-      } = (0, Bp.D)();
-      return null !== op.unlockedAt ? (0, sp.jsx)("span", {
+        t: bY,
+        selectedLanguage: lY
+      } = (0, yY.B)();
+      return null !== QY.unlockedAt ? (0, cY.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: op.undated ? gp("achievements:earned") : gp("achievements:unlockedOn", {
-          date: (0, Ap.d)(Zp.code, op.unlockedAt)
+        children: QY.undated ? bY("achievements:earned") : bY("achievements:unlockedOn", {
+          date: (0, rY.d)(lY.code, QY.unlockedAt)
         })
-      }) : op.hidden ? (0, sp.jsx)("span", {
+      }) : QY.hidden ? (0, cY.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: gp("achievements:secretProgress")
-      }) : op.progress && (0, sp.jsx)(Rp.c, {
-        value: op.progress.value,
-        target: op.progress.target
+        children: bY("achievements:secretProgress")
+      }) : QY.progress && (0, cY.jsx)(mY.c, {
+        value: QY.progress.value,
+        target: QY.progress.target
       })
     }
 
-    function kp(pp) {
+    function dY(YY) {
       let {
-        view: op,
-        next: gp,
-        onPick: Zp
-      } = pp;
+        view: QY,
+        next: bY,
+        onPick: lY
+      } = YY;
       const {
-        t: Tp,
-        selectedLanguage: zp
-      } = (0, Bp.D)(), Dp = null === op.unlockedAt, ap = Dp ? (0, Ap.L)(Tp, zp.code, op.xp) : op.undated ? Tp("achievements:earned") : (0, Ap.d)(zp.code, op.unlockedAt);
-      return (0, sp.jsxs)("button", {
+        t: HY,
+        selectedLanguage: vY
+      } = (0, yY.B)(), BY = null === QY.unlockedAt, VY = BY ? (0, rY.R)(HY, vY.code, QY.xp) : QY.undated ? HY("achievements:earned") : (0, rY.d)(vY.code, QY.unlockedAt);
+      return (0, cY.jsxs)("button", {
         type: "button",
-        className: Op()("AchievementCabinetTier", (0, rp.h)(op.difficulty), {
-          Locked: Dp,
-          Next: gp
+        className: qY()("AchievementCabinetTier", (0, eY.d)(QY.difficulty), {
+          Locked: BY,
+          Next: bY
         }),
-        onClick: Zp,
-        children: [(0, sp.jsx)(Vp.b, {
-          scope: op.scope,
-          id: op.id,
-          locked: Dp,
-          hidden: op.hidden,
+        onClick: lY,
+        children: [(0, cY.jsx)(GY.b, {
+          scope: QY.scope,
+          id: QY.id,
+          locked: BY,
+          hidden: QY.hidden,
           lockBadge: !1
-        }), (0, sp.jsxs)("span", {
+        }), (0, cY.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, sp.jsxs)("span", {
+          children: [(0, cY.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, sp.jsx)("span", {
-              children: (0, Ap.C)(Tp, op)
-            }), (0, sp.jsxs)("span", {
+            children: [(0, cY.jsx)("span", {
+              children: (0, rY.J)(HY, QY)
+            }), (0, cY.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, sp.jsx)(rp.e, {
-                difficulty: op.difficulty
-              }), null !== ap && (0, sp.jsxs)("span", {
-                children: [ap, op.toClaim && (0, sp.jsxs)(sp.Fragment, {
-                  children: [" \xb7 ", (0, sp.jsx)("span", {
+              children: [(0, cY.jsx)(eY.b, {
+                difficulty: QY.difficulty
+              }), null !== VY && (0, cY.jsxs)("span", {
+                children: [VY, QY.toClaim && (0, cY.jsxs)(cY.Fragment, {
+                  children: [" \xb7 ", (0, cY.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: Tp("achievements:toClaimTag")
+                    children: HY("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, sp.jsx)("span", {
+          }), (0, cY.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, Ap.l)(Tp, op)
-          }), gp && (0, sp.jsx)(Lp, {
-            view: op
+            children: (0, rY.j)(HY, QY)
+          }), bY && (0, cY.jsx)(wY, {
+            view: QY
           })]
         })]
       })
     }
 
-    function Mp(pp) {
+    function gY(YY) {
       let {
-        text: op
-      } = pp;
-      return (0, sp.jsx)(Cp.d, {
+        text: QY
+      } = YY;
+      return (0, cY.jsx)(FY.g, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, sp.jsx)("div", {
+        tooltipInner: (0, cY.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: op
+          children: QY
         }),
-        children: (0, sp.jsx)("button", {
+        children: (0, cY.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": op,
-          children: (0, sp.jsx)(ip.e, {
+          "aria-label": QY,
+          children: (0, cY.jsx)(xY.e, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function np(pp) {
+    function zY(YY) {
       let {
-        badge: op,
-        snapshot: gp,
-        save: Tp
-      } = pp;
+        badge: QY,
+        snapshot: bY,
+        save: HY
+      } = YY;
       const {
-        t: zp
-      } = (0, Bp.D)(), [Op, Dp] = (0, Zp.useState)(!1), Ip = (0, Sp.f)(), [lp, bp] = (0, Zp.useState)(null), Up = pp => (0, jp.b)(op, pp), rp = gp.showcase.some(Up), dp = !rp && gp.showcase.length >= ap.h;
-      return (0, sp.jsxs)(sp.Fragment, {
-        children: [(0, sp.jsx)(Cp.d, {
-          tooltipInner: zp("achievements:showcaseFull"),
-          hideTooltip: !dp,
-          children: (0, sp.jsxs)(qp.Y, {
+        t: vY
+      } = (0, yY.B)(), [qY, BY] = (0, lY.useState)(!1), pY = (0, LY.i)(), [ZY, fY] = (0, lY.useState)(null), KY = YY => (0, CY.d)(QY, YY), eY = bY.showcase.some(KY), DY = !eY && bY.showcase.length >= VY.f;
+      return (0, cY.jsxs)(cY.Fragment, {
+        children: [(0, cY.jsx)(FY.g, {
+          tooltipInner: vY("achievements:showcaseFull"),
+          hideTooltip: !DY,
+          children: (0, cY.jsxs)(oY.Y, {
             className: "AchievementCabinetDetailAction",
-            active: rp,
-            disabled: dp || Op || Ip,
+            active: eY,
+            disabled: DY || qY || pY,
             onClick: () => {
-              const pp = op.face.key;
-              Dp(!0), bp(null), Tp(rp ? gp.showcase.filter((pp => !Up(pp))) : [...gp.showcase, pp]).catch((op => {
-                console.warn("Couldn't save the achievement showcase", op), bp(pp)
+              const YY = QY.face.key;
+              BY(!0), fY(null), HY(eY ? bY.showcase.filter((YY => !KY(YY))) : [...bY.showcase, YY]).catch((QY => {
+                console.warn("Couldn't save the achievement showcase", QY), fY(YY)
               })).finally((() => {
-                Dp(!1)
+                BY(!1)
               }))
             },
-            children: [(0, sp.jsx)(ip.e, {
+            children: [(0, cY.jsx)(xY.e, {
               name: "star"
-            }), zp(rp ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), vY(eY ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), lp === op.face.key && (0, sp.jsx)("span", {
+        }), ZY === QY.face.key && (0, cY.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: zp("achievements:showcaseFailed")
+          children: vY("achievements:showcaseFailed")
         })]
       })
     }
-    var Xp = gp(441);
-    const mp = (0, Zp.memo)((function(pp) {
+    var iY = bY(446);
+    const uY = (0, lY.memo)((function(YY) {
       let {
-        badge: op,
-        rarities: gp,
-        picked: Zp,
-        onPick: Tp,
-        dragProps: zp,
-        endsIn: Dp = null,
-        caption: ap = null
-      } = pp;
+        badge: QY,
+        rarities: bY,
+        picked: lY,
+        onPick: HY,
+        dragProps: vY,
+        endsIn: BY = null,
+        caption: VY = null
+      } = YY;
       const {
-        t: Ip,
-        selectedLanguage: lp
-      } = (0, Bp.D)(), {
-        face: bp
-      } = op, qp = op.tiers.length > 1, Cp = gp.get(bp.key), ip = (0, jp.i)(op), Up = null !== ip, rp = [(0, Ap.C)(Ip, bp), ...Cp ? [(0, Ap.t)(Ip, lp.code, Cp)] : [], ...Up ? [Ip("achievements:toClaimTag")] : [], ...Dp ? [(0, Ap.p)(Ip, lp.code, Dp)] : [], ...null !== ap ? [ap] : []].join(" \xb7 ");
-      return (0, sp.jsxs)("button", {
-        ...zp,
+        t: pY,
+        selectedLanguage: ZY
+      } = (0, yY.B)(), {
+        face: fY
+      } = QY, oY = QY.tiers.length > 1, FY = bY.get(fY.key), xY = (0, CY.l)(QY), KY = null !== xY, eY = [(0, rY.J)(pY, fY), ...FY ? [(0, rY.x)(pY, ZY.code, FY)] : [], ...KY ? [pY("achievements:toClaimTag")] : [], ...BY ? [(0, rY.r)(pY, ZY.code, BY)] : [], ...null !== VY ? [VY] : []].join(" \xb7 ");
+      return (0, cY.jsxs)("button", {
+        ...vY,
         type: "button",
-        className: Op()("AchievementCabinetBadge", {
-          Picked: Zp,
-          ToClaim: Up
+        className: qY()("AchievementCabinetBadge", {
+          Picked: lY,
+          ToClaim: KY
         }),
-        "aria-pressed": Zp,
-        title: rp,
-        onClick: pp => {
-          Tp(op.key, pp.currentTarget)
+        "aria-pressed": lY,
+        title: eY,
+        onClick: YY => {
+          HY(QY.key, YY.currentTarget)
         },
-        children: [(0, sp.jsxs)("span", {
+        children: [(0, cY.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, sp.jsx)(Vp.b, {
-            scope: bp.scope,
-            id: bp.id,
-            locked: null === bp.unlockedAt,
-            hidden: bp.hidden,
+          children: [(0, cY.jsx)(GY.b, {
+            scope: fY.scope,
+            id: fY.id,
+            locked: null === fY.unlockedAt,
+            hidden: fY.hidden,
             lockBadge: !1
-          }), ip && (0, sp.jsx)("span", {
-            className: Op()("AchievementCabinetBadgeClaim", {
-              Here: ip.here
+          }), xY && (0, cY.jsx)("span", {
+            className: qY()("AchievementCabinetBadgeClaim", {
+              Here: xY.here
             })
-          }), Dp && (0, sp.jsx)("span", {
+          }), BY && (0, cY.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, Ap.A)(Ip, lp.code, Dp)
-          }), qp && (0, sp.jsx)("span", {
+            children: (0, rY.H)(pY, ZY.code, BY)
+          }), oY && (0, cY.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: op.tiers.map((pp => (0, sp.jsx)("span", {
-              className: Op()("AchievementCabinetBadgeTier", {
-                Earned: null !== pp.unlockedAt,
-                ToClaim: pp.toClaim
+            children: QY.tiers.map((YY => (0, cY.jsx)("span", {
+              className: qY()("AchievementCabinetBadgeTier", {
+                Earned: null !== YY.unlockedAt,
+                ToClaim: YY.toClaim
               })
-            }, pp.key)))
+            }, YY.key)))
           })]
-        }), null !== ap && (0, sp.jsx)("span", {
+        }), null !== VY && (0, cY.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: ap
+          children: VY
         })]
       })
-    }), Wp);
+    }), OY);
 
-    function Wp(pp, op) {
+    function OY(YY, QY) {
       let {
-        endsIn: gp = null,
-        ...Zp
-      } = pp, {
-        endsIn: Tp = null,
-        ...zp
-      } = op;
-      return (0, Xp.wd)(Zp, zp) && (0, Xp.wd)(gp, Tp)
+        endsIn: bY = null,
+        ...lY
+      } = YY, {
+        endsIn: HY = null,
+        ...vY
+      } = QY;
+      return (0, iY.Cd)(lY, vY) && (0, iY.Cd)(bY, HY)
     }
-    var cp = gp(43343);
+    var WY = bY(43587);
 
-    function Gp(pp) {
+    function tY(YY) {
       let {
-        snapshot: op,
-        set: gp,
-        badges: Zp,
-        summary: Tp,
-        retiresAtMs: zp,
-        nowMs: Dp,
-        rarities: ap,
-        picked: Ip,
-        onPick: lp,
-        dragProps: bp,
-        sectionRef: jp
-      } = pp;
+        snapshot: QY,
+        set: bY,
+        badges: lY,
+        summary: HY,
+        retiresAtMs: vY,
+        nowMs: BY,
+        rarities: VY,
+        picked: pY,
+        onPick: ZY,
+        dragProps: fY,
+        sectionRef: CY
+      } = YY;
       const {
-        t: qp,
-        selectedLanguage: Cp
-      } = (0, Bp.D)(), Up = Cp.code, rp = (0, cp.u)(op, gp.scope), dp = null === zp || Tp.mastered ? null : (0, vp.b)(zp, Dp), Vp = qp("achievements:toClaim", {
-        count: Tp.toClaim.toLocaleString(Up)
+        t: oY,
+        selectedLanguage: FY
+      } = (0, yY.B)(), KY = FY.code, eY = (0, WY.u)(QY, bY.scope), DY = null === vY || HY.mastered ? null : (0, AY.d)(vY, BY), GY = oY("achievements:toClaim", {
+        count: HY.toClaim.toLocaleString(KY)
       });
-      return (0, sp.jsxs)("section", {
-        ref: jp,
+      return (0, cY.jsxs)("section", {
+        ref: CY,
         className: "AchievementCabinetShelf",
-        children: [(0, sp.jsxs)("div", {
+        children: [(0, cY.jsxs)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: [Tp.mastered && (0, sp.jsx)(ip.e, {
+          children: [HY.mastered && (0, cY.jsx)(xY.e, {
             name: "crown"
-          }), (0, sp.jsx)("span", {
-            children: (0, Ap.v)(qp, gp.scope)
-          }), rp > 0 && (0, sp.jsx)("span", {
+          }), (0, cY.jsx)("span", {
+            children: (0, rY.B)(oY, bY.scope)
+          }), eY > 0 && (0, cY.jsx)("span", {
             className: "AchievementCabinetShelfSecrets",
-            children: 1 === rp ? qp("achievements:secretsEarnedOne") : qp("achievements:secretsEarnedMany", {
-              count: rp.toLocaleString(Up)
+            children: 1 === eY ? oY("achievements:secretsEarnedOne") : oY("achievements:secretsEarnedMany", {
+              count: eY.toLocaleString(KY)
             })
-          }), dp && (0, sp.jsx)("span", {
+          }), DY && (0, cY.jsx)("span", {
             className: "AchievementCabinetShelfEndsIn",
-            children: (0, Ap.p)(qp, Up, dp)
-          }), (0, sp.jsx)("span", {
-            className: Op()("AchievementCabinetShelfCount", {
-              Mastered: Tp.mastered
+            children: (0, rY.r)(oY, KY, DY)
+          }), (0, cY.jsx)("span", {
+            className: qY()("AchievementCabinetShelfCount", {
+              Mastered: HY.mastered
             }),
-            children: qp("achievements:unlockedCount", {
-              unlocked: Tp.unlocked,
-              total: Tp.total
+            children: oY("achievements:unlockedCount", {
+              unlocked: HY.unlocked,
+              total: HY.total
             })
-          }), Tp.toClaim > 0 && (0, sp.jsx)("span", {
+          }), HY.toClaim > 0 && (0, cY.jsx)("span", {
             className: "AchievementCabinetShelfClaim",
-            title: Vp,
-            "aria-label": Vp,
-            children: Tp.toClaim.toLocaleString(Up)
+            title: GY,
+            "aria-label": GY,
+            children: HY.toClaim.toLocaleString(KY)
           })]
-        }), (0, sp.jsx)(yp.b, {
+        }), (0, cY.jsx)(jY.c, {
           level: 3,
           surface: "panel",
           className: "AchievementCabinetShelfItems",
-          children: Zp.map((pp => {
-            const op = (0, vp.c)(pp, Dp);
-            return (0, sp.jsx)(mp, {
-              badge: pp,
-              rarities: ap,
-              picked: pp === Ip,
-              onPick: lp,
-              dragProps: bp(pp),
-              endsIn: null === op || op === zp ? null : (0, vp.b)(op, Dp)
-            }, pp.key)
+          children: lY.map((YY => {
+            const QY = (0, AY.f)(YY, BY);
+            return (0, cY.jsx)(uY, {
+              badge: YY,
+              rarities: VY,
+              picked: YY === pY,
+              onPick: ZY,
+              dragProps: fY(YY),
+              endsIn: null === QY || QY === vY ? null : (0, AY.d)(QY, BY)
+            }, YY.key)
           }))
         })]
       })
     }
 
-    function wp(pp) {
+    function EY(YY) {
       let {
-        groups: op,
-        rarities: gp,
-        picked: Zp,
-        onPick: Tp,
-        dragProps: zp
-      } = pp;
+        groups: QY,
+        rarities: bY,
+        picked: lY,
+        onPick: HY,
+        dragProps: vY
+      } = YY;
       const {
-        t: Op,
-        selectedLanguage: Dp
-      } = (0, Bp.D)();
-      return (0, sp.jsxs)("section", {
+        t: qY,
+        selectedLanguage: BY
+      } = (0, yY.B)();
+      return (0, cY.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, sp.jsx)("div", {
+        children: [(0, cY.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, sp.jsx)("span", {
-            children: Op("achievements:limitedTime")
+          children: (0, cY.jsx)("span", {
+            children: qY("achievements:limitedTime")
           })
-        }), op.map((pp => {
-          var op;
+        }), QY.map((YY => {
+          var QY;
           let {
-            set: ap,
-            badges: Bp
-          } = pp;
-          return (0, sp.jsxs)("div", {
+            set: VY,
+            badges: yY
+          } = YY;
+          return (0, cY.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [ap && (0, sp.jsx)("span", {
+            children: [VY && (0, cY.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, Ap.v)(Op, ap.scope)
-            }), (0, sp.jsx)(yp.b, {
+              children: (0, rY.B)(qY, VY.scope)
+            }), (0, cY.jsx)(jY.c, {
               level: 3,
               surface: "panel",
               className: "AchievementCabinetShelfItems",
-              children: Bp.map((pp => {
-                const op = (0, vp.i)(pp.face.definition);
-                return (0, sp.jsx)(mp, {
-                  badge: pp,
-                  rarities: gp,
-                  picked: pp === Zp,
-                  onPick: Tp,
-                  dragProps: zp(pp),
-                  caption: null === op ? null : (0, Ap.g)(Dp.code, op)
-                }, pp.key)
+              children: yY.map((YY => {
+                const QY = (0, AY.k)(YY.face.definition);
+                return (0, cY.jsx)(uY, {
+                  badge: YY,
+                  rarities: bY,
+                  picked: YY === lY,
+                  onPick: HY,
+                  dragProps: vY(YY),
+                  caption: null === QY ? null : (0, rY.e)(BY.code, QY)
+                }, YY.key)
               }))
             })]
-          }, null !== (op = null === ap || void 0 === ap ? void 0 : ap.scope) && void 0 !== op ? op : "")
+          }, null !== (QY = null === VY || void 0 === VY ? void 0 : VY.scope) && void 0 !== QY ? QY : "")
         }))]
       })
     }
-    var Pp = gp(43401),
-      Hp = gp(37864);
+    var UY = bY(43638),
+      NY = bY(38052);
 
-    function Yp(pp) {
+    function IY(YY) {
       let {
-        tabs: op,
-        onPick: gp
-      } = pp;
-      const Tp = (0, Zp.useRef)(null),
-        zp = op.map((pp => pp.value)).join(),
+        tabs: QY,
+        onPick: bY
+      } = YY;
+      const HY = (0, lY.useRef)(null),
+        vY = QY.map((YY => YY.value)).join(),
         {
-          before: Dp,
-          after: ap
-        } = (0, lp.e)(Tp, "x", zp),
-        Bp = (pp, op) => {
-          const gp = Tp.current,
-            Zp = pp * gp.clientWidth * .75,
-            zp = (0, lp.c)(gp, "x", gp.scrollLeft + Zp),
-            Op = pp < 0 ? gp.firstElementChild : gp.lastElementChild;
-          (pp < 0 ? !zp.before : !zp.after) && Op instanceof HTMLElement && document.activeElement === op && op.matches(":focus-visible") && Op.focus({
+          before: BY,
+          after: VY
+        } = (0, ZY.f)(HY, "x", vY),
+        yY = (YY, QY) => {
+          const bY = HY.current,
+            lY = YY * bY.clientWidth * .75,
+            vY = (0, ZY.d)(bY, "x", bY.scrollLeft + lY),
+            qY = YY < 0 ? bY.firstElementChild : bY.lastElementChild;
+          (YY < 0 ? !vY.before : !vY.after) && qY instanceof HTMLElement && document.activeElement === QY && QY.matches(":focus-visible") && qY.focus({
             preventScroll: !0
-          }), gp.scrollBy({
-            left: Zp,
+          }), bY.scrollBy({
+            left: lY,
             behavior: "smooth"
           })
         };
-      return (0, sp.jsxs)("div", {
+      return (0, cY.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [Dp && (0, sp.jsx)(xp, {
+        children: [BY && (0, cY.jsx)(sY, {
           direction: -1,
-          onClick: Bp
-        }), (0, sp.jsx)("div", {
-          ref: Tp,
-          className: Op()("AchievementSetPicker", {
-            FadeBefore: Dp,
-            FadeAfter: ap
+          onClick: yY
+        }), (0, cY.jsx)("div", {
+          ref: HY,
+          className: qY()("AchievementSetPicker", {
+            FadeBefore: BY,
+            FadeAfter: VY
           }),
-          children: op.map((pp => (0, sp.jsxs)("button", {
+          children: QY.map((YY => (0, cY.jsxs)("button", {
             type: "button",
             className: "AchievementSetPickerChip",
-            onMouseDown: qp.db,
+            onMouseDown: oY.db,
             onClick: () => {
-              gp(pp.value)
+              bY(YY.value)
             },
-            children: [(0, sp.jsx)(Hp.c, {
-              icon: pp.icon
-            }), pp.label]
-          }, pp.value)))
-        }), ap && (0, sp.jsx)(xp, {
+            children: [(0, cY.jsx)(NY.c, {
+              icon: YY.icon
+            }), YY.label]
+          }, YY.value)))
+        }), VY && (0, cY.jsx)(sY, {
           direction: 1,
-          onClick: Bp
+          onClick: yY
         })]
       })
     }
 
-    function xp(pp) {
+    function sY(YY) {
       let {
-        direction: op,
-        onClick: gp
-      } = pp;
+        direction: QY,
+        onClick: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Bp.D)();
-      return (0, sp.jsx)("button", {
+        t: lY
+      } = (0, yY.B)();
+      return (0, cY.jsx)("button", {
         type: "button",
-        className: Op()("AchievementSetPickerArrow", op < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": Zp(op < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: qY()("AchievementSetPickerArrow", QY < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": lY(QY < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: pp => {
-          gp(op, pp.currentTarget)
+        onClick: YY => {
+          bY(QY, YY.currentTarget)
         },
-        children: (0, sp.jsx)(ip.e, {
-          name: op < 0 ? "caret-left" : "caret-right"
+        children: (0, cY.jsx)(xY.e, {
+          name: QY < 0 ? "caret-left" : "caret-right"
         })
       })
     }
-    var Qp = gp(43411),
-      Ep = gp(43420);
-    const hp = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
-      tp = .6,
-      ep = 120,
-      fp = "creatorGames";
+    var nY = bY(43654),
+      MY = bY(43662);
+    const aY = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      XY = .6,
+      TY = 120,
+      RY = "creatorGames";
 
-    function Kp(pp, op) {
-      return op.offsetHeight + (parseFloat(getComputedStyle(pp).rowGap) || 0)
+    function SY(YY, QY) {
+      return QY.offsetHeight + (parseFloat(getComputedStyle(YY).rowGap) || 0)
     }
 
-    function Np(pp) {
+    function JY(YY) {
       let {
-        snapshot: op,
-        context: gp,
-        openOnKey: zp = null,
-        tabsInMenuBar: qp
-      } = pp;
+        snapshot: QY,
+        context: bY,
+        openOnKey: vY = null,
+        tabsInMenuBar: oY
+      } = YY;
       const {
-        t: Cp
-      } = (0, Bp.D)(), [ip, Up] = (0, Zp.useState)(null), rp = (0, Zp.useRef)(null), dp = (0, Zp.useRef)(null), Rp = (0, Zp.useRef)(null), Fp = (0, Zp.useRef)(null), yp = (0, Zp.useRef)(null), Lp = (0, Zp.useRef)(null), kp = (0, vp.n)(op.shown.sets), Mp = (0, Zp.useMemo)((() => (0, jp.k)(op, kp)), [op, kp]), np = Mp.map((pp => pp.scope)).join(), Xp = void 0 === op.otherPlayer || null !== gp.saveShowcase, mp = function(pp, op) {
-        const [gp, Tp] = (0, Zp.useState)(null), zp = op && !1 !== gp, {
-          cabinet: Op,
-          column: Dp,
-          showcase: ap,
-          shelves: Bp
-        } = pp;
-        (0, Zp.useLayoutEffect)((() => {
-          const pp = Op.current,
-            op = Dp.current,
-            gp = ap.current;
-          if (null === pp || null === op || null === gp) return;
-          const Zp = () => {
-            const Zp = window.matchMedia(hp).matches ? pp.clientHeight * tp : 0;
-            Tp(op.clientHeight - Zp - Kp(op, gp) >= ep)
+        t: FY
+      } = (0, yY.B)(), [xY, KY] = (0, lY.useState)(null), eY = (0, lY.useRef)(null), DY = (0, lY.useRef)(null), mY = (0, lY.useRef)(null), PY = (0, lY.useRef)(null), jY = (0, lY.useRef)(null), wY = (0, lY.useRef)(null), dY = (0, AY.n)(QY.shown.sets), gY = (0, lY.useMemo)((() => (0, CY.m)(QY, dY)), [QY, dY]), zY = gY.map((YY => YY.scope)).join(), iY = void 0 === QY.otherPlayer || null !== bY.saveShowcase, uY = function(YY, QY) {
+        const [bY, HY] = (0, lY.useState)(null), vY = QY && !1 !== bY, {
+          cabinet: qY,
+          column: BY,
+          showcase: VY,
+          shelves: yY
+        } = YY;
+        (0, lY.useLayoutEffect)((() => {
+          const YY = qY.current,
+            QY = BY.current,
+            bY = VY.current;
+          if (null === YY || null === QY || null === bY) return;
+          const lY = () => {
+            const lY = window.matchMedia(aY).matches ? YY.clientHeight * XY : 0;
+            HY(QY.clientHeight - lY - SY(QY, bY) >= TY)
           };
-          Zp();
-          const zp = new ResizeObserver(Zp);
-          return zp.observe(op), zp.observe(gp), () => {
-            zp.disconnect()
+          lY();
+          const vY = new ResizeObserver(lY);
+          return vY.observe(QY), vY.observe(bY), () => {
+            vY.disconnect()
           }
-        }), [Op, Dp, ap, zp]);
-        const Ip = (0, Zp.useRef)(null);
-        return (0, Zp.useLayoutEffect)((() => {
-          if (null === gp) return;
-          const pp = Ip.current;
-          if (Ip.current = zp, !1 !== pp || !zp) return;
-          const op = Dp.current,
-            Zp = ap.current,
-            Tp = Bp.current,
-            Op = null === Tp || void 0 === Tp ? void 0 : Tp.querySelector(".AchievementCabinetBadge.Picked");
-          if (op && Zp && Tp && Op) {
-            const pp = Op.getBoundingClientRect(),
-              gp = Tp.getBoundingClientRect().top - pp.top;
-            gp > 0 && gp < Kp(op, Zp) + pp.height && (Tp.scrollTop -= gp)
+        }), [qY, BY, VY, vY]);
+        const pY = (0, lY.useRef)(null);
+        return (0, lY.useLayoutEffect)((() => {
+          if (null === bY) return;
+          const YY = pY.current;
+          if (pY.current = vY, !1 !== YY || !vY) return;
+          const QY = BY.current,
+            lY = VY.current,
+            HY = yY.current,
+            qY = null === HY || void 0 === HY ? void 0 : HY.querySelector(".AchievementCabinetBadge.Picked");
+          if (QY && lY && HY && qY) {
+            const YY = qY.getBoundingClientRect(),
+              bY = HY.getBoundingClientRect().top - YY.top;
+            bY > 0 && bY < SY(QY, lY) + YY.height && (HY.scrollTop -= bY)
           }
-        }), [Dp, ap, Bp, zp, gp]), zp
+        }), [BY, VY, yY, vY, bY]), vY
       }({
-        cabinet: yp,
-        column: Rp,
-        showcase: Fp,
-        shelves: rp
-      }, Xp && op.showcase.length > 0), Wp = (0, Zp.useMemo)((() => (0, vp.g)(op, kp)), [op, kp]), {
-        after: Hp
-      } = (0, lp.e)(rp, "y", `${np}|${mp}|${Wp.length>0}`), {
-        saveShowcase: xp
-      } = gp, Np = (0, Sp.f)(), po = (0, Ep.e)(op.showcase, xp && !Np ? pp => {
-        xp(pp).catch((pp => {
-          console.warn("Couldn't save the achievement showcase", pp)
+        cabinet: jY,
+        column: mY,
+        showcase: PY,
+        shelves: eY
+      }, iY && QY.showcase.length > 0), OY = (0, lY.useMemo)((() => (0, AY.h)(QY, dY)), [QY, dY]), {
+        after: NY
+      } = (0, ZY.f)(eY, "y", `${zY}|${uY}|${OY.length>0}`), {
+        saveShowcase: sY
+      } = bY, JY = (0, LY.i)(), kY = (0, MY.b)(QY.showcase, sY && !JY ? YY => {
+        sY(YY).catch((YY => {
+          console.warn("Couldn't save the achievement showcase", YY)
         }))
-      } : null, rp), oo = (0, Zp.useMemo)((() => Mp.map((pp => ({
-        set: pp,
-        badges: (0, jp.s)(op, pp, kp),
-        summary: (0, cp.y)(op, pp, kp),
-        retiresAtMs: (0, vp.l)(pp)
-      })))), [op, Mp, kp]), go = (0, Zp.useMemo)((() => [...oo, ...Wp].flatMap((pp => pp.badges))), [oo, Wp]), [Zo] = (0, Zp.useState)((() => null !== zp && (0, jp.f)(go, zp) ? zp : null)), [To, zo] = (0, Zp.useState)((() => {
-        const pp = null === Zo ? null : (0, jp.f)(go, Zo);
-        return null === Zo || null === pp || pp.face.key === Zo ? null : {
-          badgeKey: pp.key,
-          tierKey: Zo
+      } : null, eY), YQ = (0, lY.useMemo)((() => gY.map((YY => ({
+        set: YY,
+        badges: (0, CY.w)(QY, YY, dY),
+        summary: (0, WY.y)(QY, YY, dY),
+        retiresAtMs: (0, AY.l)(YY)
+      })))), [QY, gY, dY]), QQ = (0, lY.useMemo)((() => [...YQ, ...OY].flatMap((YY => YY.badges))), [YQ, OY]), [bQ] = (0, lY.useState)((() => null !== vY && (0, CY.h)(QQ, vY) ? vY : null)), [lQ, HQ] = (0, lY.useState)((() => {
+        const YY = null === bQ ? null : (0, CY.h)(QQ, bQ);
+        return null === bQ || null === YY || YY.face.key === bQ ? null : {
+          badgeKey: YY.key,
+          tierKey: bQ
         }
-      })), [Oo, Do] = (0, Zp.useState)(null !== Zo), [ao, Bo] = (0, Zp.useState)((() => ({
-        withRecord: op.hasRecord,
-        key: null !== Zo && void 0 !== Zo ? Zo : (0, jp.o)(op, oo[0].badges)
+      })), [vQ, qQ] = (0, lY.useState)(null !== bQ), [BQ, VQ] = (0, lY.useState)((() => ({
+        withRecord: QY.hasRecord,
+        key: null !== bQ && void 0 !== bQ ? bQ : (0, CY.r)(QY, YQ[0].badges)
       })));
-      !ao.withRecord && op.hasRecord && Bo({
+      !BQ.withRecord && QY.hasRecord && VQ({
         withRecord: !0,
-        key: null !== Zo && void 0 !== Zo ? Zo : (0, jp.o)(op, oo[0].badges)
-      }), (0, Zp.useEffect)((() => {
-        if (null === Zo) return;
-        const pp = requestAnimationFrame((() => {
-          var pp;
-          const op = null === (pp = rp.current) || void 0 === pp ? void 0 : pp.querySelector(".AchievementCabinetBadge.Picked");
-          null === op || void 0 === op || op.scrollIntoView({
-            block: window.matchMedia(hp).matches ? "start" : "nearest"
+        key: null !== bQ && void 0 !== bQ ? bQ : (0, CY.r)(QY, YQ[0].badges)
+      }), (0, lY.useEffect)((() => {
+        if (null === bQ) return;
+        const YY = requestAnimationFrame((() => {
+          var YY;
+          const QY = null === (YY = eY.current) || void 0 === YY ? void 0 : YY.querySelector(".AchievementCabinetBadge.Picked");
+          null === QY || void 0 === QY || QY.scrollIntoView({
+            block: window.matchMedia(aY).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(pp)
+          cancelAnimationFrame(YY)
         }
       }), []);
-      const Io = null !== ip && void 0 !== ip ? ip : ao.key,
-        bo = null === Io ? null : (0, jp.f)(go, Io),
-        jo = (0, Zp.useCallback)(((pp, op) => {
-          Up(pp), zo(null), Do(!0), null !== op && window.matchMedia(hp).matches && requestAnimationFrame((() => {
-            op.scrollIntoView({
+      const yQ = null !== xY && void 0 !== xY ? xY : BQ.key,
+        pQ = null === yQ ? null : (0, CY.h)(QQ, yQ),
+        ZQ = (0, lY.useCallback)(((YY, QY) => {
+          KY(YY), HQ(null), qQ(!0), null !== QY && window.matchMedia(aY).matches && requestAnimationFrame((() => {
+            QY.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
         }), []),
-        qo = oo.map((pp => {
+        fQ = YQ.map((YY => {
           let {
-            set: op,
-            summary: gp
-          } = pp;
+            set: QY,
+            summary: bY
+          } = YY;
           return {
-            value: op.scope,
-            icon: gp.mastered ? "crown" : op.scope === Dp.kb ? "user" : "gamepad",
-            label: (0, Ap.v)(Cp, op.scope)
+            value: QY.scope,
+            icon: bY.mastered ? "crown" : QY.scope === BY.bb ? "user" : "gamepad",
+            label: (0, rY.B)(FY, QY.scope)
           }
         }));
-      (0, Qp.d)(op).length > 0 && qo.push({
-        value: fp,
+      (0, nY.f)(QY).length > 0 && fQ.push({
+        value: RY,
         icon: "hammer",
-        label: Cp("achievements:creatorGames")
+        label: FY("achievements:creatorGames")
       });
-      const Co = (0, bp.b)({
-          pages: qo.map((pp => pp.value)),
-          bodyRef: rp,
-          innerRef: dp,
-          tabsRef: Lp,
-          mountedCount: qo.length,
+      const CQ = (0, fY.e)({
+          pages: fQ.map((YY => YY.value)),
+          bodyRef: eY,
+          innerRef: DY,
+          tabsRef: wY,
+          mountedCount: fQ.length,
           lastMounted: null
         }),
-        io = pp => {
-          if (pp !== fp) {
-            var op, gp;
-            const Zp = oo.find((op => op.set.scope === pp)).badges,
-              Tp = null !== (op = (0, jp.l)(Zp)) && void 0 !== op ? op : null === (gp = Zp[0]) || void 0 === gp ? void 0 : gp.key;
-            Tp && (Up(Tp), zo(null))
-          }(0, Tp.flushSync)((() => {
-            Do(!1)
-          })), Co.jumpTo(pp)
+        oQ = YY => {
+          if (YY !== RY) {
+            var QY, bY;
+            const lY = YQ.find((QY => QY.set.scope === YY)).badges,
+              HY = null !== (QY = (0, CY.o)(lY)) && void 0 !== QY ? QY : null === (bY = lY[0]) || void 0 === bY ? void 0 : bY.key;
+            HY && (KY(HY), HQ(null))
+          }(0, HY.flushSync)((() => {
+            qQ(!1)
+          })), CQ.jumpTo(YY)
         },
-        Uo = Xp && (0, sp.jsxs)("div", {
-          ...po.row(),
-          ref: Fp,
+        FQ = iY && (0, cY.jsxs)("div", {
+          ...kY.row(),
+          ref: PY,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: ap.h
-          }, ((pp, gp) => {
-            const Zp = gp < op.showcase.length ? (0, cp.j)(op, op.showcase[gp]) : null,
-              Tp = po.slot(gp, null !== Zp),
-              zp = {
-                ...Tp.props,
-                className: Op()("AchievementCabinetShowcaseSlot", {
-                  Dragged: Tp.dragged,
-                  DropTarget: Tp.target,
-                  DropOver: Tp.over
+            length: VY.f
+          }, ((YY, bY) => {
+            const lY = bY < QY.showcase.length ? (0, WY.j)(QY, QY.showcase[bY]) : null,
+              HY = kY.slot(bY, null !== lY),
+              vY = {
+                ...HY.props,
+                className: qY()("AchievementCabinetShowcaseSlot", {
+                  Dragged: HY.dragged,
+                  DropTarget: HY.target,
+                  DropOver: HY.over
                 })
               };
-            return Zp ? (0, sp.jsx)("button", {
-              ...zp,
+            return lY ? (0, cY.jsx)("button", {
+              ...vY,
               type: "button",
-              onClick: pp => {
-                jo(Zp.key, mp ? null : pp.currentTarget)
+              onClick: YY => {
+                ZQ(lY.key, uY ? null : YY.currentTarget)
               },
-              children: (0, sp.jsx)(Vp.b, {
-                scope: Zp.scope,
-                id: Zp.id,
+              children: (0, cY.jsx)(GY.b, {
+                scope: lY.scope,
+                id: lY.id,
                 locked: !1
               })
-            }, gp) : (0, sp.jsx)("span", {
-              ...zp
-            }, gp)
-          })), (0, sp.jsx)("span", {
+            }, bY) : (0, cY.jsx)("span", {
+              ...vY
+            }, bY)
+          })), (0, cY.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: Cp("achievements:showcaseLabel")
+            children: FY("achievements:showcaseLabel")
           })]
         });
-      return (0, sp.jsxs)("div", {
-        ref: yp,
-        className: Op()("AchievementCabinetView", {
-          SheetOpen: Oo && null !== bo
+      return (0, cY.jsxs)("div", {
+        ref: jY,
+        className: qY()("AchievementCabinetView", {
+          SheetOpen: vQ && null !== pQ
         }),
-        children: [!qp && (0, sp.jsx)(Yp, {
-          tabs: qo,
-          onPick: io
-        }), (0, sp.jsxs)("div", {
+        children: [!oY && (0, cY.jsx)(IY, {
+          tabs: fQ,
+          onPick: oQ
+        }), (0, cY.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, sp.jsxs)("div", {
-            ...po.off(),
-            ref: Rp,
+          children: [(0, cY.jsxs)("div", {
+            ...kY.off(),
+            ref: mY,
             className: "AchievementCabinetShelvesColumn",
-            children: [mp && Uo, (0, sp.jsx)("div", {
-              ...Co.scrollerProps,
-              ref: rp,
-              className: Op()("AchievementCabinetShelves", {
-                MoreBelow: Hp
+            children: [uY && FQ, (0, cY.jsx)("div", {
+              ...CQ.scrollerProps,
+              ref: eY,
+              className: qY()("AchievementCabinetShelves", {
+                MoreBelow: NY
               }),
-              children: (0, sp.jsxs)("div", {
-                ref: dp,
+              children: (0, cY.jsxs)("div", {
+                ref: DY,
                 className: "AchievementCabinetShelvesInner",
-                children: [qp && (0, sp.jsx)(Ip.b, {
-                  tabs: qo,
-                  value: Co.lit,
-                  ariaLabel: Cp("achievements:tab"),
+                children: [oY && (0, cY.jsx)(pY.c, {
+                  tabs: fQ,
+                  value: CQ.lit,
+                  ariaLabel: FY("achievements:tab"),
                   reselectable: !0,
-                  onChange: io,
-                  rowRef: Lp
-                }), !mp && Uo, oo.map((pp => {
+                  onChange: oQ,
+                  rowRef: wY
+                }), !uY && FQ, YQ.map((YY => {
                   let {
-                    set: Zp,
-                    badges: Tp,
-                    summary: zp,
-                    retiresAtMs: Op
-                  } = pp;
-                  return (0, sp.jsx)(Gp, {
-                    snapshot: op,
-                    set: Zp,
-                    badges: Tp,
-                    summary: zp,
-                    retiresAtMs: Op,
-                    nowMs: kp,
-                    rarities: gp.rarities,
-                    picked: bo,
-                    onPick: jo,
-                    dragProps: po.shelfBadge,
-                    sectionRef: Co.sectionRef(Zp.scope)
-                  }, Zp.scope)
-                })), Wp.length > 0 && (0, sp.jsx)(wp, {
-                  groups: Wp,
-                  rarities: gp.rarities,
-                  picked: bo,
-                  onPick: jo,
-                  dragProps: po.shelfBadge
-                }), (0, sp.jsx)("div", {
-                  ref: Co.sectionRef(fp),
-                  children: (0, sp.jsx)(Pp.b, {
-                    snapshot: op
+                    set: lY,
+                    badges: HY,
+                    summary: vY,
+                    retiresAtMs: qY
+                  } = YY;
+                  return (0, cY.jsx)(tY, {
+                    snapshot: QY,
+                    set: lY,
+                    badges: HY,
+                    summary: vY,
+                    retiresAtMs: qY,
+                    nowMs: dY,
+                    rarities: bY.rarities,
+                    picked: pQ,
+                    onPick: ZQ,
+                    dragProps: kY.shelfBadge,
+                    sectionRef: CQ.sectionRef(lY.scope)
+                  }, lY.scope)
+                })), OY.length > 0 && (0, cY.jsx)(EY, {
+                  groups: OY,
+                  rarities: bY.rarities,
+                  picked: pQ,
+                  onPick: ZQ,
+                  dragProps: kY.shelfBadge
+                }), (0, cY.jsx)("div", {
+                  ref: CQ.sectionRef(RY),
+                  children: (0, cY.jsx)(UY.e, {
+                    snapshot: QY
                   })
-                }), (0, sp.jsx)("div", {
+                }), (0, cY.jsx)("div", {
                   className: "AchievementCabinetSheetSpace"
                 })]
               })
             })]
-          }), bo && (0, sp.jsx)(Jp, {
-            badge: bo,
-            snapshot: op,
-            context: gp,
-            shownKey: (null === To || void 0 === To ? void 0 : To.badgeKey) === bo.key ? To.tierKey : null,
-            onShowTier: pp => {
-              zo({
-                badgeKey: bo.key,
-                tierKey: pp
+          }), pQ && (0, cY.jsx)(hY, {
+            badge: pQ,
+            snapshot: QY,
+            context: bY,
+            shownKey: (null === lQ || void 0 === lQ ? void 0 : lQ.badgeKey) === pQ.key ? lQ.tierKey : null,
+            onShowTier: YY => {
+              HQ({
+                badgeKey: pQ.key,
+                tierKey: YY
               })
             },
             onClose: () => {
-              Do(!1)
+              qQ(!1)
             },
-            nowMs: kp
-          }, bo.key)]
+            nowMs: dY
+          }, pQ.key)]
         })]
       })
     }
   },
-  43332: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
+  43577: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    var Zp = gp(64);
+    var lY = bY(64);
 
-    function Tp(pp) {
+    function HY(YY) {
       let {
-        pages: op,
-        bodyRef: gp,
-        innerRef: Tp,
-        tabsRef: zp,
-        mountedCount: Op,
-        lastMounted: Dp,
-        placeFocused: ap
-      } = pp;
-      const Bp = (0, Zp.useRef)(new Map),
-        [Ip, lp] = (0, Zp.useState)(null),
-        bp = (0, Zp.useRef)(Ip),
-        jp = (0, Zp.useRef)(0),
-        [qp, Cp] = (0, Zp.useState)(op[0]),
-        ip = null !== Ip && void 0 !== Ip ? Ip : op.includes(qp) ? qp : op[0],
-        Up = (0, Zp.useRef)(ap);
-      Up.current = ap;
-      const rp = pp => {
-          bp.current = pp, lp(pp)
+        pages: QY,
+        bodyRef: bY,
+        innerRef: HY,
+        tabsRef: vY,
+        mountedCount: qY,
+        lastMounted: BY,
+        placeFocused: VY
+      } = YY;
+      const yY = (0, lY.useRef)(new Map),
+        [pY, ZY] = (0, lY.useState)(null),
+        fY = (0, lY.useRef)(pY),
+        CY = (0, lY.useRef)(0),
+        [oY, FY] = (0, lY.useState)(QY[0]),
+        xY = null !== pY && void 0 !== pY ? pY : QY.includes(oY) ? oY : QY[0],
+        KY = (0, lY.useRef)(VY);
+      KY.current = VY;
+      const eY = YY => {
+          fY.current = YY, ZY(YY)
         },
-        dp = pp => {
-          var op;
-          const Zp = gp.current,
-            Tp = Bp.current.get(pp);
-          void 0 !== Tp && (!0 !== (null === (op = Up.current) || void 0 === op ? void 0 : op.call(Up, Tp)) && (null === Tp.previousElementSibling ? Zp.scrollTop = 0 : Tp.scrollIntoView({
+        DY = YY => {
+          var QY;
+          const lY = bY.current,
+            HY = yY.current.get(YY);
+          void 0 !== HY && (!0 !== (null === (QY = KY.current) || void 0 === QY ? void 0 : QY.call(KY, HY)) && (null === HY.previousElementSibling ? lY.scrollTop = 0 : HY.scrollIntoView({
             block: "start"
-          })), jp.current = Zp.scrollTop)
+          })), CY.current = lY.scrollTop)
         },
-        Vp = () => {
-          null !== bp.current && dp(bp.current)
+        GY = () => {
+          null !== fY.current && DY(fY.current)
         },
-        vp = () => {
-          const pp = gp.current,
-            Zp = pp.getBoundingClientRect().top,
-            Tp = op.map((pp => {
-              var op, gp;
-              return (null !== (op = null === (gp = Bp.current.get(pp)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().top) && void 0 !== op ? op : 1 / 0) - Zp
+        AY = () => {
+          const YY = bY.current,
+            lY = YY.getBoundingClientRect().top,
+            HY = QY.map((YY => {
+              var QY, bY;
+              return (null !== (QY = null === (bY = yY.current.get(YY)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().top) && void 0 !== QY ? QY : 1 / 0) - lY
             })),
-            zp = null === Dp && pp.scrollTop + pp.clientHeight >= pp.scrollHeight - 1;
-          Cp(op[function(pp, op) {
-            if (op) return pp.length - 1;
-            const gp = pp.findLastIndex((pp => pp <= 1));
-            return Math.max(0, gp)
-          }(Tp, zp)])
+            vY = null === BY && YY.scrollTop + YY.clientHeight >= YY.scrollHeight - 1;
+          FY(QY[function(YY, QY) {
+            if (QY) return YY.length - 1;
+            const bY = YY.findLastIndex((YY => YY <= 1));
+            return Math.max(0, bY)
+          }(HY, vY)])
         },
-        Sp = () => {
-          null !== bp.current && (rp(null), vp())
+        LY = () => {
+          null !== fY.current && (eY(null), AY())
         };
-      (0, Zp.useLayoutEffect)((() => {
-        null === bp.current || op.includes(bp.current) || Sp()
-      })), (0, Zp.useLayoutEffect)((() => {
-        const pp = bp.current;
-        null !== pp && (null === Dp || op.indexOf(Dp) < op.indexOf(pp)) && dp(pp)
-      }), [Op]), (0, Zp.useEffect)((() => {
-        const pp = new ResizeObserver(Vp);
-        return pp.observe(gp.current), pp.observe(Tp.current), () => {
-          pp.disconnect()
+      (0, lY.useLayoutEffect)((() => {
+        null === fY.current || QY.includes(fY.current) || LY()
+      })), (0, lY.useLayoutEffect)((() => {
+        const YY = fY.current;
+        null !== YY && (null === BY || QY.indexOf(BY) < QY.indexOf(YY)) && DY(YY)
+      }), [qY]), (0, lY.useEffect)((() => {
+        const YY = new ResizeObserver(GY);
+        return YY.observe(bY.current), YY.observe(HY.current), () => {
+          YY.disconnect()
         }
       }), []);
-      const Rp = (0, Zp.useRef)(new Map);
+      const mY = (0, lY.useRef)(new Map);
       return {
-        lit: ip,
-        held: Ip,
-        jumpTo: pp => {
-          rp(pp), dp(pp)
+        lit: xY,
+        held: pY,
+        jumpTo: YY => {
+          eY(YY), DY(YY)
         },
-        placeHeld: Vp,
-        sectionRef: pp => {
-          let op = Rp.current.get(pp);
-          return void 0 === op && (op = op => {
-            op ? Bp.current.set(pp, op) : Bp.current.delete(pp)
-          }, Rp.current.set(pp, op)), op
+        placeHeld: GY,
+        sectionRef: YY => {
+          let QY = mY.current.get(YY);
+          return void 0 === QY && (QY = QY => {
+            QY ? yY.current.set(YY, QY) : yY.current.delete(YY)
+          }, mY.current.set(YY, QY)), QY
         },
         scrollerProps: {
           onScroll: () => {
-            null === bp.current ? vp() : Math.abs(gp.current.scrollTop - jp.current) > 1 && Sp()
+            null === fY.current ? AY() : Math.abs(bY.current.scrollTop - CY.current) > 1 && LY()
           },
-          onClick: pp => {
-            var op;
-            null !== (op = zp.current) && void 0 !== op && op.contains(pp.target) || Sp()
+          onClick: YY => {
+            var QY;
+            null !== (QY = vY.current) && void 0 !== QY && QY.contains(YY.target) || LY()
           },
-          onFocus: pp => {
-            var op;
-            const gp = null === bp.current ? null : Bp.current.get(bp.current);
-            !gp || gp.contains(pp.target) || null !== (op = zp.current) && void 0 !== op && op.contains(pp.target) || Sp()
+          onFocus: YY => {
+            var QY;
+            const bY = null === fY.current ? null : yY.current.get(fY.current);
+            !bY || bY.contains(YY.target) || null !== (QY = vY.current) && void 0 !== QY && QY.contains(YY.target) || LY()
           }
         }
       }
@@ -914,4 +914,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

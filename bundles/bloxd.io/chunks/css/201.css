@@ -202,7 +202,7 @@ html.EverythingMenuCoversPage>body {
 
 .EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone .EverythingMenuCloseButton {
   flex-grow: 1;
-  font-size: 2.4rem;
+  font-size: 2.9rem;
   min-height: 0;
   min-width: 0
 }
@@ -309,24 +309,6 @@ html.EverythingMenuCoversPage>body {
 .SettingsMenu .SettingsMenuRight {
   font-size: 1.25rem;
   position: relative
-}
-
-.SettingsMenu .SettingsMenuRight .SettingsSections {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  isolation: isolate
-}
-
-.SettingsMenu .SettingsMenuRight .SettingsSections .SettingsSection {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  scroll-margin-top: 1rem
-}
-
-.SettingsMenu .SettingsMenuRight .SettingsSections .SettingsSectionPending {
-  min-height: 50vh
 }
 
 .SettingsMenu .SettingsMenuRight .SettingsMenuRightInner {
@@ -860,11 +842,25 @@ html.EverythingMenuCoversPage>body {
 }
 
 .PauseMenuScroll.PauseMenuHub {
-  padding-top: max(var(--hud-inset-top) + calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem), var(--notchTop) + max(4rem, 48px) + 2*max(1rem, 14px))
+  isolation: isolate;
+  margin-right: calc(var(--notchRight)*-1);
+  padding-right: var(--notchRight);
+  position: relative
+}
+
+@media(max-aspect-ratio:2/3) {
+  .PauseMenuScroll.PauseMenuHub {
+    padding-top: max(var(--hud-inset-top) + calc(var(--InGameHeaderRowsHeight, 2.5rem) + .25rem), var(--notchTop) + max(4rem, 48px) + 2*max(1rem, 14px))
+  }
 }
 
 .PauseMenuScroll.PauseMenuHub .PauseMenu {
+  flex-shrink: 0;
   min-height: 21em
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenu .PauseMenuMain {
+  justify-content: flex-end
 }
 
 .PauseMenuScroll .PauseMenu {
@@ -948,6 +944,7 @@ html.EverythingMenuCoversPage>body {
   flex-shrink: 0
 }
 
+.PauseMenuScroll .PauseMenu .PauseMenuIconRowLabelled>.NewButton,
 .PauseMenuScroll .PauseMenu .PauseMenuMain>.NewButton,
 .PauseMenuScroll .PauseMenu .PauseMenuPlayer>.NewButton {
   min-height: 2.6em
@@ -955,6 +952,7 @@ html.EverythingMenuCoversPage>body {
 
 @media(pointer:coarse) {
 
+  .PauseMenuScroll .PauseMenu .PauseMenuIconRowLabelled>.NewButton,
   .PauseMenuScroll .PauseMenu .PauseMenuMain>.NewButton,
   .PauseMenuScroll .PauseMenu .PauseMenuPlayer>.NewButton {
     min-height: max(2.6em, 44px)
@@ -992,6 +990,41 @@ html.EverythingMenuCoversPage>body {
   position: absolute;
   right: -.4em;
   top: -.4em
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled {
+  grid-gap: .43em;
+  display: grid;
+  gap: .43em;
+  grid-template-columns: 1fr 1fr
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled>.NewButton {
+  min-width: 0
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled>.NewButton:last-child:nth-child(odd) {
+  grid-column: 1/-1
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled>.NewButton:not(:last-child:nth-child(odd)) .ButtonBody {
+  padding-left: .4em;
+  padding-right: .4em
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled>.NewButton:not(:last-child:nth-child(odd)) .PauseMenuButtonLabel {
+  font-size: .85em
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled>.NewButton .PauseMenuIconName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PauseMenuScroll .PauseMenu .PauseMenuIconRow.PauseMenuIconRowLabelled>.NewButton .SocialCountBadge {
+  flex-shrink: 0
 }
 
 .PauseMenuScroll .PauseMenu .PauseMenuPlayer {
@@ -1204,6 +1237,48 @@ html.EverythingMenuCoversPage>body {
 .PauseMenuScroll .PauseMenu .PauseMenuHeader .PauseMenuHeaderRow .PauseMenuGameNames .PauseMenuGameNamesFull .PauseMenuGameNamesFullLobby {
   border-top: .15rem solid hsla(0, 0%, 96%, .1);
   padding-top: .5em
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuHubBackdrop {
+  font-size: 2rem;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuHubBackdrop .PauseMenuHubSnowfall {
+  inset: 0;
+  position: absolute
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuHeaderLogo {
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuHeaderLogo .svg-inline--fa,
+.PauseMenuScroll.PauseMenuHub .PauseMenuHeaderLogo.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuHeaderLogo .svg-inline--fa path:only-of-type,
+.PauseMenuScroll.PauseMenuHub .PauseMenuHeaderLogo.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuChristmasButton {
+  --boxBackground: #b92727;
+  --boxRimColour: #e73131;
+  --boxStripColour: #8b1d1d;
+  --buttonTextColour: #fdeaea
+}
+
+.PauseMenuScroll.PauseMenuHub .PauseMenuChristmasButton .ButtonClip {
+  background: url(/static/media/snowflake.678693f7ad0423067120.svg) 3% 80%/1.5em 1.5em no-repeat, url(/static/media/snowflake.678693f7ad0423067120.svg) 14% 10%/.8em .8em no-repeat, url(/static/media/snowflake.678693f7ad0423067120.svg) 30% 85%/1.1em 1.1em no-repeat, url(/static/media/snowflake.678693f7ad0423067120.svg) 47% 0/.7em .7em no-repeat, url(/static/media/snowflake.678693f7ad0423067120.svg) 66% 75%/1.8em 1.8em no-repeat, url(/static/media/snowflake.678693f7ad0423067120.svg) 82% 15%/1em 1em no-repeat, url(/static/media/snowflake.678693f7ad0423067120.svg) 97% 70%/.75em .75em no-repeat, url(/static/media/snow.d0e8fa887c9503a4f0cb.svg) 0 0/3em 3em
 }
 
 .SocialMenu {

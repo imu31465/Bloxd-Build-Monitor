@@ -1,26 +1,26 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  7517: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Vp
+  7559: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => GY
     });
-    var Zp = gp(2030),
-      Tp = gp(64),
-      zp = gp(1521),
-      Op = gp(1437),
-      Dp = gp(1432),
-      ap = gp(2838),
-      Bp = gp(2023),
-      Ip = gp(1962),
-      lp = gp(1427),
-      bp = gp(1401),
-      jp = gp(1954),
-      qp = gp(1875),
-      Cp = gp(5190),
-      ip = gp(2050),
-      Up = gp(1620);
-    const rp = [{
+    var lY = bY(1976),
+      HY = bY(64),
+      vY = bY(1517),
+      qY = bY(1440),
+      BY = bY(1436),
+      VY = bY(2758),
+      yY = bY(1968),
+      pY = bY(1914),
+      ZY = bY(1431),
+      fY = bY(1393),
+      CY = bY(1900),
+      oY = bY(1813),
+      FY = bY(5090),
+      xY = bY(1991),
+      KY = bY(1418);
+    const eY = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,76 +33,76 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      dp = {
+      DY = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function Vp() {
+    function GY() {
       const {
-        t: pp
-      } = (0, zp.D)(), op = (0, Bp.useNavigatePreserveSearch)(), gp = (0, Zp.r)(), {
-        isUserContextUpdating: Vp
-      } = (0, Op.d)(), vp = (0, ap.j)("studio"), Sp = (0, Dp.i)(), Rp = (Fp = gp.pathname).startsWith(ip.u) ? null : Fp.startsWith(dp.docs) ? "docs" : Fp.startsWith(dp.leaderboard) ? "leaderboard" : "myGames";
-      var Fp;
-      const Ap = function(pp) {
-        return pp.startsWith(ip.u) ? {
+        t: YY
+      } = (0, vY.B)(), QY = (0, yY.useNavigatePreserveSearch)(), bY = (0, lY.r)(), {
+        isUserContextUpdating: GY
+      } = (0, qY.c)(), AY = (0, VY.g)("studio"), LY = (0, BY.t)(), mY = (PY = bY.pathname).startsWith(xY.v) ? null : PY.startsWith(DY.docs) ? "docs" : PY.startsWith(DY.leaderboard) ? "leaderboard" : "myGames";
+      var PY;
+      const rY = function(YY) {
+        return YY.startsWith(xY.v) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: dp.myGames
+          to: DY.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(gp.pathname);
-      return (0, Tp.useEffect)((() => {
-        bp.b.close({
+      }(bY.pathname);
+      return (0, HY.useEffect)((() => {
+        fY.c.close({
           gameState: "studio"
         })
-      }), []), (0, Up.jsxs)("div", {
+      }), []), (0, KY.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [vp && (0, Up.jsx)("aside", {
+        children: [AY && (0, KY.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, Up.jsx)(Cp.b, {})
-        }), (0, Up.jsxs)("div", {
+          children: (0, KY.jsx)(FY.e, {})
+        }), (0, KY.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, Up.jsxs)("div", {
+          children: [(0, KY.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, Up.jsx)(lp.e, {
+            children: [(0, KY.jsx)(ZY.c, {
               show: !0,
-              socialBarIsDocked: vp
-            }), (0, Up.jsxs)("nav", {
+              socialBarIsDocked: AY
+            }), (0, KY.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, Up.jsx)(jp.b, {
-                icon: Ap.icon,
+              children: [(0, KY.jsx)(CY.c, {
+                icon: rY.icon,
                 onClick: () => {
-                  op(Ap.to)
+                  QY(rY.to)
                 },
-                children: pp(Ap.title)
-              }), (0, Up.jsx)("div", {
+                children: YY(rY.title)
+              }), (0, KY.jsx)("div", {
                 className: "StudioNavTabs",
-                children: rp.map((gp => (0, Up.jsxs)(jp.Y, {
-                  active: Rp === gp.id,
-                  href: dp[gp.id],
+                children: eY.map((bY => (0, KY.jsxs)(CY.Y, {
+                  active: mY === bY.id,
+                  href: DY[bY.id],
                   onClick: () => {
-                    op(dp[gp.id])
+                    QY(DY[bY.id])
                   },
-                  children: [(0, Up.jsx)(qp.e, {
-                    name: gp.icon
-                  }), !Sp && pp(gp.title)]
-                }, gp.id)))
+                  children: [(0, KY.jsx)(oY.e, {
+                    name: bY.icon
+                  }), !LY && YY(bY.title)]
+                }, bY.id)))
               })]
             })]
-          }), (0, Up.jsxs)("main", {
+          }), (0, KY.jsxs)("main", {
             className: "StudioBottom",
-            children: [Vp && (0, Up.jsx)("div", {
+            children: [GY && (0, KY.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, Up.jsx)(Ip.d, {})
-            }), !Vp && (0, Up.jsx)("div", {
+              children: (0, KY.jsx)(pY.d, {})
+            }), !GY && (0, KY.jsx)("div", {
               className: "StudioContent",
-              children: (0, Up.jsx)(Zp.e, {})
+              children: (0, KY.jsx)(lY.f, {})
             })]
           })]
         })]
@@ -111,4 +111,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

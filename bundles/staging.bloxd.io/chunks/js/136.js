@@ -1,103 +1,103 @@
 export const id = 136;
 export const ids = [136];
 export const modules = {
-  7603: (pp, op, gp) => {
-    var Zp = gp(7610);
+  7643: (YY, QY, bY) => {
+    var lY = bY(7646);
 
-    function Tp() {}
+    function HY() {}
 
-    function zp() {}
-    zp.resetWarningCache = Tp, pp.exports = function() {
-      function pp(pp, op, gp, Tp, zp, Op) {
-        if (Op !== Zp) {
-          var Dp = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Dp.name = "Invariant Violation", Dp
+    function vY() {}
+    vY.resetWarningCache = HY, YY.exports = function() {
+      function YY(YY, QY, bY, HY, vY, qY) {
+        if (qY !== lY) {
+          var BY = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw BY.name = "Invariant Violation", BY
         }
       }
 
-      function op() {
-        return pp
+      function QY() {
+        return YY
       }
-      pp.isRequired = pp;
-      var gp = {
-        array: pp,
-        bigint: pp,
-        bool: pp,
-        func: pp,
-        number: pp,
-        object: pp,
-        string: pp,
-        symbol: pp,
-        any: pp,
-        arrayOf: op,
-        element: pp,
-        elementType: pp,
-        instanceOf: op,
-        node: pp,
-        objectOf: op,
-        oneOf: op,
-        oneOfType: op,
-        shape: op,
-        exact: op,
-        checkPropTypes: zp,
-        resetWarningCache: Tp
+      YY.isRequired = YY;
+      var bY = {
+        array: YY,
+        bigint: YY,
+        bool: YY,
+        func: YY,
+        number: YY,
+        object: YY,
+        string: YY,
+        symbol: YY,
+        any: YY,
+        arrayOf: QY,
+        element: YY,
+        elementType: YY,
+        instanceOf: QY,
+        node: YY,
+        objectOf: QY,
+        oneOf: QY,
+        oneOfType: QY,
+        shape: QY,
+        exact: QY,
+        checkPropTypes: vY,
+        resetWarningCache: HY
       };
-      return gp.PropTypes = gp, gp
+      return bY.PropTypes = bY, bY
     }
   },
-  7600: (pp, op, gp) => {
-    pp.exports = gp(7603)()
+  7636: (YY, QY, bY) => {
+    YY.exports = bY(7643)()
   },
-  7610: pp => {
-    pp.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7646: YY => {
+    YY.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  37598: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      CreateCustomLobby: () => Mp
+  37779: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      CreateCustomLobby: () => gY
     });
-    var Zp = gp(1607),
-      Tp = (gp(37600), gp(6752)),
-      zp = gp(64),
-      Op = gp(2279),
-      Dp = gp(1396),
-      ap = gp.n(Dp),
-      Bp = gp(5319),
-      Ip = gp(1446),
-      lp = gp(1531),
-      bp = gp(3033),
-      jp = gp(1954),
-      qp = gp(37602),
-      Cp = gp(1521),
-      ip = gp(127),
-      Up = gp(2023),
-      rp = gp(18),
-      dp = gp(1958),
-      Vp = gp(776),
-      vp = gp(7561),
-      Sp = gp(129),
-      Rp = gp(812),
-      Fp = gp(421),
-      Ap = gp(7574),
-      yp = gp(1875),
-      sp = gp(37611),
-      Jp = gp(37613),
-      Lp = gp(1655),
-      kp = gp(1620);
+    var lY = bY(1587),
+      HY = (bY(37788), bY(6793)),
+      vY = bY(64),
+      qY = bY(2213),
+      BY = bY(1391),
+      VY = bY.n(BY),
+      yY = bY(5223),
+      pY = bY(1447),
+      ZY = bY(1521),
+      fY = bY(2953),
+      CY = bY(1900),
+      oY = bY(37793),
+      FY = bY(1517),
+      xY = bY(124),
+      KY = bY(1968),
+      eY = bY(16),
+      DY = bY(1905),
+      GY = bY(739),
+      AY = bY(7595),
+      LY = bY(131),
+      mY = bY(769),
+      PY = bY(425),
+      rY = bY(7604),
+      jY = bY(1813),
+      cY = bY(37800),
+      hY = bY(37802),
+      wY = bY(1621),
+      dY = bY(1418);
 
-    function Mp(pp) {
-      var op, gp, Dp, Mp;
+    function gY(YY) {
+      var QY, bY, BY, gY;
       let {
-        gameNameWithVariation: np,
-        close: Xp,
-        initialDefaultGamemode: mp
-      } = pp;
+        gameNameWithVariation: zY,
+        close: iY,
+        initialDefaultGamemode: uY
+      } = YY;
       const {
-        t: Wp
-      } = (0, Cp.D)(), cp = (0, Up.useNavigatePreserveSearch)(), [Gp, wp] = (0, zp.useState)("Enter"), [Pp, Hp] = (0, zp.useState)(""), Yp = zp.useRef(null), xp = null === (op = Sp.e[np]) || void 0 === op ? void 0 : op.showWorldsInsteadOfCustomLobbies, Qp = xp ? 1 : null === (gp = Sp.e[np]) || void 0 === gp ? void 0 : gp.customLobbyCustomSchematicLimit, [Ep, hp] = (0, zp.useState)(!xp);
-      mp || (mp = "classic_creative" === np || "classic_creativeFlat" === np ? "creative" : "classic" === np ? "peaceful" : "survival");
-      const tp = {
+        t: OY
+      } = (0, FY.B)(), WY = (0, KY.useNavigatePreserveSearch)(), [tY, EY] = (0, vY.useState)("Enter"), [UY, NY] = (0, vY.useState)(""), IY = vY.useRef(null), sY = null === (QY = LY.d[zY]) || void 0 === QY ? void 0 : QY.showWorldsInsteadOfCustomLobbies, nY = sY ? 1 : null === (bY = LY.d[zY]) || void 0 === bY ? void 0 : bY.customLobbyCustomSchematicLimit, [MY, aY] = (0, vY.useState)(!sY);
+      uY || (uY = "classic_creative" === zY || "classic_creativeFlat" === zY ? "creative" : "classic" === zY ? "peaceful" : "survival");
+      const XY = {
         baseOptions: {
-          gameNameWithVariation: xp ? "classic" : np,
+          gameNameWithVariation: sY ? "classic" : zY,
           name: "",
           visibility: "unlisted"
         },
@@ -107,13 +107,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === np ? "flat" : "default",
+          mapType: "classic_creativeFlat" === zY ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      xp && (tp.worldOptions = {
-        defaultGamemode: mp,
+      sY && (XY.worldOptions = {
+        defaultGamemode: uY,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -130,827 +130,827 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [ep, fp] = (0, zp.useState)(tp), [Kp, Np] = (0, zp.useState)(null);
+      const [TY, RY] = (0, vY.useState)(XY), [SY, JY] = (0, vY.useState)(null);
 
-      function po(pp, op) {
-        fp({
-          ...ep,
+      function kY(YY, QY) {
+        RY({
+          ...TY,
           baseOptions: {
-            ...ep.baseOptions,
-            [pp]: op
+            ...TY.baseOptions,
+            [YY]: QY
           }
         })
       }
 
-      function oo(pp, op) {
-        fp({
-          ...ep,
+      function YQ(YY, QY) {
+        RY({
+          ...TY,
           listedOptions: {
-            ...ep.listedOptions,
-            [pp]: op
+            ...TY.listedOptions,
+            [YY]: QY
           }
         })
       }
 
-      function go(pp, op) {
-        fp({
-          ...ep,
+      function QQ(YY, QY) {
+        RY({
+          ...TY,
           worldOptions: {
-            ...ep.worldOptions,
-            [pp]: op
+            ...TY.worldOptions,
+            [YY]: QY
           }
         })
       }
 
-      function Zo(pp) {
-        fp({
-          ...ep,
+      function bQ(YY) {
+        RY({
+          ...TY,
           mapOptions: {
-            ...ep.mapOptions,
-            ...pp
+            ...TY.mapOptions,
+            ...YY
           }
         })
-      }(0, zp.useEffect)((() => {
-        bp.e.getNewStarterName().then((pp => {
-          fp((op => "" !== op.baseOptions.name ? op : {
-            ...op,
+      }(0, vY.useEffect)((() => {
+        fY.e.getNewStarterName().then((YY => {
+          RY((QY => "" !== QY.baseOptions.name ? QY : {
+            ...QY,
             baseOptions: {
-              ...op.baseOptions,
-              name: pp
+              ...QY.baseOptions,
+              name: YY
             }
           }))
-        })).catch((pp => {
-          console.error("Error getting new starter name:", pp)
+        })).catch((YY => {
+          console.error("Error getting new starter name:", YY)
         }))
-      }), []), (0, zp.useEffect)((() => {
-        "customSchematic" === ep.mapOptions.mapType && null === Kp && (0, Ip.postJsonWithMetricsCookiesAndJsonResponse)(`${lp.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, vY.useEffect)((() => {
+        "customSchematic" === TY.mapOptions.mapType && null === SY && (0, pY.postJsonWithMetricsCookiesAndJsonResponse)(`${ZY.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((pp => {
-          Np(pp)
+        }).then((YY => {
+          JY(YY)
         }))
-      }), [ep.mapOptions.mapType, Kp]);
-      const To = {
+      }), [TY.mapOptions.mapType, SY]);
+      const lQ = {
           tpRequests: {
-            isEnabled: () => !ep.worldOptions.disableTpRequests,
-            dF: pp => {
-              go("disableTpRequests", !pp)
+            isEnabled: () => !TY.worldOptions.disableTpRequests,
+            sG: YY => {
+              QQ("disableTpRequests", !YY)
             }
           },
           spawnProtection: {
-            isEnabled: () => ep.worldOptions.spawnProtection,
-            dF: pp => {
-              go("spawnProtection", pp)
+            isEnabled: () => TY.worldOptions.spawnProtection,
+            sG: YY => {
+              QQ("spawnProtection", YY)
             }
           },
           spawnReset: {
-            isEnabled: () => ep.worldOptions.enableSpawnReset,
-            dF: pp => {
-              go("enableSpawnReset", pp)
+            isEnabled: () => TY.worldOptions.enableSpawnReset,
+            sG: YY => {
+              QQ("enableSpawnReset", YY)
             }
           },
           smpMarketplace: {
-            isEnabled: () => ep.worldOptions.enableSmpMarketplace,
-            dF: pp => {
-              go("enableSmpMarketplace", pp)
+            isEnabled: () => TY.worldOptions.enableSmpMarketplace,
+            sG: YY => {
+              QQ("enableSmpMarketplace", YY)
             }
           },
           survivalGuns: {
-            isEnabled: () => ep.worldOptions.enableSurvivalGuns,
-            dF: pp => {
-              go("enableSurvivalGuns", pp)
+            isEnabled: () => TY.worldOptions.enableSurvivalGuns,
+            sG: YY => {
+              QQ("enableSurvivalGuns", YY)
             }
           },
           fallDamage: {
-            isEnabled: () => !ep.worldOptions.disableFallDamage,
-            dF: pp => {
-              go("disableFallDamage", !pp)
+            isEnabled: () => !TY.worldOptions.disableFallDamage,
+            sG: YY => {
+              QQ("disableFallDamage", !YY)
             }
           },
           dayNight: {
-            isEnabled: () => ep.worldOptions.enableDayNight,
-            dF: pp => {
-              go("enableDayNight", pp)
+            isEnabled: () => TY.worldOptions.enableDayNight,
+            sG: YY => {
+              QQ("enableDayNight", YY)
             }
           }
         },
-        zo = "Enter" !== Gp,
-        Oo = (0, kp.jsx)(vp.i, {
+        HQ = "Enter" !== tY,
+        vQ = (0, dY.jsx)(AY.g, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== Gp,
-          children: (0, kp.jsx)(Op.b, {
-            domRef: Yp,
-            onValueChange: (pp, op) => {
-              const gp = (0, Fp.db)(pp);
-              po("name", gp), Yp.current.value = gp
+          disabled: "Enter" !== tY,
+          children: (0, dY.jsx)(qY.b, {
+            domRef: IY,
+            onValueChange: (YY, QY) => {
+              const bY = (0, PY.jb)(YY);
+              kY("name", bY), IY.current.value = bY
             },
-            maxLength: Fp.E,
-            defaultValue: ep.baseOptions.name
+            maxLength: PY.H,
+            defaultValue: TY.baseOptions.name
           })
         });
-      return (0, kp.jsxs)("div", {
-        className: ap()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === Gp,
-          AdvancedMode: Ep
+      return (0, dY.jsxs)("div", {
+        className: VY()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === tY,
+          AdvancedMode: MY
         }),
-        children: [(0, kp.jsx)(Lp.b, {
-          children: Wp(xp ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === Gp && (0, kp.jsxs)("div", {
+        children: [(0, dY.jsx)(wY.e, {
+          children: OY(sY ? "homePage:createWorld" : "homePage:createCustomLobby")
+        }), "Success" === tY && (0, dY.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, kp.jsxs)("div", {
+          children: [(0, dY.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, kp.jsx)(yp.e, {
+            children: [(0, dY.jsx)(jY.e, {
               name: "check"
-            }), (0, kp.jsx)(dp.d, {})]
-          }), (0, kp.jsx)("div", {
+            }), (0, dY.jsx)(DY.c, {})]
+          }), (0, dY.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, kp.jsx)(jp.m, {
+            children: (0, dY.jsx)(CY.n, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, rp.j)("worldCreation"), cp((0, ip.c)(np, ep.baseOptions.name))
+                (0, eY.l)("worldCreation"), WY((0, xY.b)(zY, TY.baseOptions.name))
               },
-              children: Wp("homePage:joinLobbyName", {
-                lobbyName: ep.baseOptions.name
+              children: OY("homePage:joinLobbyName", {
+                lobbyName: TY.baseOptions.name
               })
             })
           })]
-        }), (0, kp.jsx)(Jp.c, {
-          locked: zo,
-          children: (0, kp.jsxs)("div", {
+        }), (0, dY.jsx)(hY.e, {
+          locked: HQ,
+          children: (0, dY.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!Ep && Oo, Ep && (0, kp.jsxs)("div", {
+            children: [!MY && vQ, MY && (0, dY.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, kp.jsx)("div", {
+              children: [(0, dY.jsx)("div", {
                 className: "SectionTitle",
-                children: Wp("customLobby:generalOptions")
-              }), (0, kp.jsxs)(Zp.b, {
+                children: OY("customLobby:generalOptions")
+              }), (0, dY.jsxs)(lY.c, {
                 level: 2,
                 className: "SectionBody",
-                children: [Oo, (0, kp.jsx)(vp.i, {
+                children: [vQ, (0, dY.jsx)(AY.g, {
                   label: "customLobby:visibility",
-                  circleInfoText: Wp("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(Bp.d, {
-                    options: Tp.u.map((pp => ({
-                      value: pp,
-                      label: Tp.f[pp]
+                  circleInfoText: OY("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(yY.d, {
+                    options: HY.r.map((YY => ({
+                      value: YY,
+                      label: HY.h[YY]
                     }))),
-                    value: ep.baseOptions.visibility,
-                    onChange: pp => {
-                      po("visibility", pp.value)
+                    value: TY.baseOptions.visibility,
+                    onChange: YY => {
+                      kY("visibility", YY.value)
                     }
                   })
                 })]
               })]
-            }), xp && (0, kp.jsx)(sp.e, {
-              value: ep.worldOptions.defaultGamemode,
-              onChange: pp => {
-                go("defaultGamemode", pp)
+            }), sY && (0, dY.jsx)(cY.c, {
+              value: TY.worldOptions.defaultGamemode,
+              onChange: YY => {
+                QQ("defaultGamemode", YY)
               },
-              showAll: Ep,
-              disabled: zo
-            }), (xp || !(0, Vp.G)(Qp) && Qp > 0) && (0, kp.jsx)(sp.h, {
-              mapTypes: xp ? Tp.D : Tp.q,
-              value: ep.mapOptions.mapType,
-              onChange: pp => {
-                const op = {
-                  mapType: pp
+              showAll: MY,
+              disabled: HQ
+            }), (sY || !(0, GY.E)(nY) && nY > 0) && (0, dY.jsx)(cY.e, {
+              mapTypes: sY ? HY.E : HY.q,
+              value: TY.mapOptions.mapType,
+              onChange: YY => {
+                const QY = {
+                  mapType: YY
                 };
-                "customSchematic" !== pp && (op.schematicIdList = []), Zo(op)
+                "customSchematic" !== YY && (QY.schematicIdList = []), bQ(QY)
               },
-              showAll: Ep,
-              disabled: zo,
-              children: "customSchematic" === ep.mapOptions.mapType && (0, kp.jsxs)(kp.Fragment, {
-                children: [(0, kp.jsxs)("div", {
+              showAll: MY,
+              disabled: HQ,
+              children: "customSchematic" === TY.mapOptions.mapType && (0, dY.jsxs)(dY.Fragment, {
+                children: [(0, dY.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [xp && Wp("customLobby:selectWorldSchematic"), !xp && Wp("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: Qp
+                  children: [sY && OY("customLobby:selectWorldSchematic"), !sY && OY("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: nY
                   })]
-                }), (0, kp.jsx)("div", {
-                  className: ap()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== Gp
+                }), (0, dY.jsx)("div", {
+                  className: VY()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== tY
                   }),
-                  children: (0, kp.jsx)(qp.b, {
-                    loading: null === Kp,
-                    schematics: null !== Kp && void 0 !== Kp ? Kp : [],
-                    onSchematicPicked: function(pp) {
-                      const op = ep.mapOptions.schematicIdList;
-                      if (op.includes(pp.schematicId)) Zo({
-                        schematicIdList: op.filter((op => op !== pp.schematicId))
+                  children: (0, dY.jsx)(oY.c, {
+                    loading: null === SY,
+                    schematics: null !== SY && void 0 !== SY ? SY : [],
+                    onSchematicPicked: function(YY) {
+                      const QY = TY.mapOptions.schematicIdList;
+                      if (QY.includes(YY.schematicId)) bQ({
+                        schematicIdList: QY.filter((QY => QY !== YY.schematicId))
                       });
                       else {
-                        if (Qp && ep.mapOptions.schematicIdList.length >= Qp) return;
-                        Zo({
-                          schematicIdList: [...ep.mapOptions.schematicIdList, pp.schematicId]
+                        if (nY && TY.mapOptions.schematicIdList.length >= nY) return;
+                        bQ({
+                          schematicIdList: [...TY.mapOptions.schematicIdList, YY.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: ep.mapOptions.schematicIdList,
+                    selectedSchematicIdList: TY.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), Ep && (0, kp.jsxs)("div", {
+            }), MY && (0, dY.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, kp.jsx)("div", {
+              children: [(0, dY.jsx)("div", {
                 className: "SectionTitle",
-                children: Wp("customLobby:listedOptions")
-              }), (0, kp.jsxs)(Zp.b, {
+                children: OY("customLobby:listedOptions")
+              }), (0, dY.jsxs)(lY.c, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, kp.jsx)(vp.i, {
+                children: [(0, dY.jsx)(AY.g, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(Op.b, {
-                    onValueChange: (pp, op) => {
-                      oo("description", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(qY.b, {
+                    onValueChange: (YY, QY) => {
+                      YQ("description", YY)
                     },
                     maxLength: 100,
-                    defaultValue: ep.listedOptions.description
+                    defaultValue: TY.listedOptions.description
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(Zp.b, {
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(lY.c, {
                     level: 2,
                     surface: "panel",
                     className: "OtherInput",
-                    children: (0, kp.jsx)("input", {
+                    children: (0, dY.jsx)("input", {
                       type: "color",
-                      value: ep.listedOptions.color,
-                      onChange: pp => {
-                        oo("color", pp.target.value)
+                      value: TY.listedOptions.color,
+                      onChange: YY => {
+                        YQ("color", YY.target.value)
                       }
                     })
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(Op.b, {
-                    onValueChange: (pp, op) => {
-                      oo("emojis", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(qY.b, {
+                    onValueChange: (YY, QY) => {
+                      YQ("emojis", YY)
                     },
                     maxLength: 6,
-                    defaultValue: ep.listedOptions.emojis
+                    defaultValue: TY.listedOptions.emojis
                   })
                 })]
               })]
-            }), Ep && xp && (0, kp.jsxs)("div", {
+            }), MY && sY && (0, dY.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, kp.jsx)("div", {
+              children: [(0, dY.jsx)("div", {
                 className: "SectionTitle",
-                children: Wp("customLobby:advancedOptions")
-              }), (0, kp.jsxs)(Zp.b, {
+                children: OY("customLobby:advancedOptions")
+              }), (0, dY.jsxs)(lY.c, {
                 level: 2,
                 className: "SectionBody",
-                children: [(0, kp.jsx)(vp.i, {
+                children: [(0, dY.jsx)(AY.g, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(Op.b, {
-                    onValueChange: (pp, op) => {
-                      go("worldGenSeed", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(qY.b, {
+                    onValueChange: (YY, QY) => {
+                      QQ("worldGenSeed", YY)
                     },
-                    maxLength: Fp.E
+                    maxLength: PY.H
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(vp.e, {
-                    checked: ep.worldOptions.disableProtectors,
-                    setChecked: pp => {
-                      go("disableProtectors", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(AY.e, {
+                    checked: TY.worldOptions.disableProtectors,
+                    setChecked: YY => {
+                      QQ("disableProtectors", YY)
                     }
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(vp.e, {
-                    checked: ep.worldOptions.disableTribeCreation,
-                    setChecked: pp => {
-                      go("disableTribeCreation", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(AY.e, {
+                    checked: TY.worldOptions.disableTribeCreation,
+                    setChecked: YY => {
+                      QQ("disableTribeCreation", YY)
                     }
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)("input", {
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)("input", {
                     type: "number",
-                    max: Rp.B,
-                    value: null !== (Dp = ep.worldOptions.voidDeathHeight) && void 0 !== Dp ? Dp : "",
-                    onChange: pp => {
-                      const op = parseInt(pp.target.value);
-                      go("voidDeathHeight", isNaN(op) ? null : op)
+                    max: mY.A,
+                    value: null !== (BY = TY.worldOptions.voidDeathHeight) && void 0 !== BY ? BY : "",
+                    onChange: YY => {
+                      const QY = parseInt(YY.target.value);
+                      QQ("voidDeathHeight", isNaN(QY) ? null : QY)
                     }
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(vp.e, {
-                    checked: ep.worldOptions.disableLobbySpawn,
-                    setChecked: pp => {
-                      go("disableLobbySpawn", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(AY.e, {
+                    checked: TY.worldOptions.disableLobbySpawn,
+                    setChecked: YY => {
+                      QQ("disableLobbySpawn", YY)
                     }
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)("input", {
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)("input", {
                     type: "number",
-                    min: Rp.L,
-                    max: Rp.F,
-                    value: null !== (Mp = ep.worldOptions.worldBorder) && void 0 !== Mp ? Mp : "",
-                    onChange: pp => {
-                      const op = parseInt(pp.target.value);
-                      go("worldBorder", isNaN(op) ? null : op)
+                    min: mY.H,
+                    max: mY.B,
+                    value: null !== (gY = TY.worldOptions.worldBorder) && void 0 !== gY ? gY : "",
+                    onChange: YY => {
+                      const QY = parseInt(YY.target.value);
+                      QQ("worldBorder", isNaN(QY) ? null : QY)
                     }
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(vp.e, {
-                    checked: ep.worldOptions.disableMobs,
-                    setChecked: pp => {
-                      go("disableMobs", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(AY.e, {
+                    checked: TY.worldOptions.disableMobs,
+                    setChecked: YY => {
+                      QQ("disableMobs", YY)
                     }
                   })
-                }), (0, kp.jsx)(vp.i, {
+                }), (0, dY.jsx)(AY.g, {
                   label: "classic:disableReplays",
                   circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== Gp,
-                  children: (0, kp.jsx)(vp.e, {
-                    checked: !0 === ep.worldOptions.disableReplays,
-                    setChecked: pp => {
-                      go("disableReplays", pp)
+                  disabled: "Enter" !== tY,
+                  children: (0, dY.jsx)(AY.e, {
+                    checked: !0 === TY.worldOptions.disableReplays,
+                    setChecked: YY => {
+                      QQ("disableReplays", YY)
                     }
                   })
                 })]
               })]
-            }), xp && (0, kp.jsx)(Ap.c, {
-              callbacks: To,
-              disabled: "Enter" !== Gp,
-              advancedMode: Ep
+            }), sY && (0, dY.jsx)(rY.c, {
+              callbacks: lQ,
+              disabled: "Enter" !== tY,
+              advancedMode: MY
             })]
           })
-        }), (0, kp.jsxs)("div", {
+        }), (0, dY.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, kp.jsx)(jp.m, {
+          children: [(0, dY.jsx)(CY.n, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== Gp,
+            loading: "Enter" !== tY,
             onClick: () => {
               !async function() {
-                if ("Enter" === Gp) {
-                  wp("Loading"), Hp("");
+                if ("Enter" === tY) {
+                  EY("Loading"), NY("");
                   try {
-                    await bp.e.createCustomLobby(ep), wp("Success")
-                  } catch (pp) {
-                    Hp(pp.message), console.error(pp.message), wp("Enter")
+                    await fY.e.createCustomLobby(TY), EY("Success")
+                  } catch (YY) {
+                    NY(YY.message), console.error(YY.message), EY("Enter")
                   }
                 }
               }()
             },
-            children: Wp("general:create")
-          }), xp && (0, kp.jsx)("div", {
+            children: OY("general:create")
+          }), sY && (0, dY.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": zo || void 0,
-            children: (0, kp.jsx)(vp.i, {
+            "data-pad-ignore": HQ || void 0,
+            children: (0, dY.jsx)(AY.g, {
               label: "customLobby:showAdvancedOptions",
-              disabled: zo,
+              disabled: HQ,
               onLabelClick: () => {
-                hp(!Ep)
+                aY(!MY)
               },
-              children: (0, kp.jsx)(vp.e, {
-                checked: Ep,
-                setChecked: hp
+              children: (0, dY.jsx)(AY.e, {
+                checked: MY,
+                setChecked: aY
               })
             })
-          }), Pp && (0, kp.jsx)("div", {
+          }), UY && (0, dY.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Pp
+            children: UY
           })]
         })]
       })
     }
   },
-  37613: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ap
+  37802: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => VY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(64),
-      Op = gp(6706),
-      Dp = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(64),
+      qY = bY(6744),
+      BY = bY(1418);
 
-    function ap(pp) {
+    function VY(YY) {
       let {
-        locked: op,
-        children: gp
-      } = pp;
-      const Zp = (0, zp.useRef)(null),
-        ap = (0, Op.e)(Zp, "y");
-      return (0, Dp.jsx)("div", {
-        ref: Zp,
-        className: Tp()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: ap.before,
-          CreateCustomLobbyBodyMoreBelow: ap.after
+        locked: QY,
+        children: bY
+      } = YY;
+      const lY = (0, vY.useRef)(null),
+        VY = (0, qY.f)(lY, "y");
+      return (0, BY.jsx)("div", {
+        ref: lY,
+        className: HY()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: VY.before,
+          CreateCustomLobbyBodyMoreBelow: VY.after
         }),
-        "data-pad-ignore": op || void 0,
-        children: gp
+        "data-pad-ignore": QY || void 0,
+        children: bY
       })
     }
   },
-  37602: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      d: () => qp
+  37793: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY,
+      e: () => oY
     });
-    var Zp = gp(64),
-      Tp = gp(1840),
-      zp = gp(1521),
-      Op = gp(1962),
-      Dp = gp(6261),
-      ap = gp(7556),
-      Bp = gp(1607),
-      Ip = gp(1655),
-      lp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1776),
+      vY = bY(1517),
+      qY = bY(1914),
+      BY = bY(6173),
+      VY = bY(7588),
+      yY = bY(1587),
+      pY = bY(1621),
+      ZY = bY(1418);
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        loading: op,
-        schematics: gp,
-        onSchematicPicked: Zp,
-        selectedSchematicIdList: Tp = [],
-        disableAutoExport: ap
-      } = pp;
+        loading: QY,
+        schematics: bY,
+        onSchematicPicked: lY,
+        selectedSchematicIdList: HY = [],
+        disableAutoExport: VY
+      } = YY;
       const {
-        t: Bp
-      } = (0, zp.D)();
-      return (0, lp.jsxs)("div", {
+        t: yY
+      } = (0, vY.B)();
+      return (0, ZY.jsxs)("div", {
         className: "SchematicList",
-        children: [op && (0, lp.jsx)(Op.d, {}), !op && 0 === gp.length && (0, lp.jsx)("div", {
+        children: [QY && (0, ZY.jsx)(qY.d, {}), !QY && 0 === bY.length && (0, ZY.jsx)("div", {
           className: "NoSchematicsText",
-          children: Bp("worldBuilder:noSavedSchematic")
-        }), !op && gp.map((pp => (0, lp.jsx)(Dp.e, {
+          children: yY("worldBuilder:noSavedSchematic")
+        }), !QY && bY.map((YY => (0, ZY.jsx)(BY.f, {
           source: {
             type: "schematic",
-            schematic: pp
+            schematic: YY
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            Zp(pp)
+            lY(YY)
           },
-          isSelected: Tp.includes(pp.schematicId),
+          isSelected: HY.includes(YY.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: pp.isAutoExported && ap,
+          disabled: YY.isAutoExported && VY,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, pp.schematicId)))]
+        }, YY.schematicId)))]
       })
     }
 
-    function jp(pp) {
+    function CY(YY) {
       let {
-        ownedSchematics: op,
-        currentWorldSchematicId: gp,
-        onClose: Tp
-      } = pp;
+        ownedSchematics: QY,
+        currentWorldSchematicId: bY,
+        onClose: HY
+      } = YY;
       const {
-        t: Op
-      } = (0, zp.D)(), [Dp, jp] = (0, Zp.useState)(null);
-      return (0, lp.jsxs)("div", {
+        t: qY
+      } = (0, vY.B)(), [BY, CY] = (0, lY.useState)(null);
+      return (0, ZY.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === Dp && (0, lp.jsxs)(lp.Fragment, {
-          children: [(0, lp.jsx)(Ip.b, {
+        children: [null === BY && (0, ZY.jsxs)(ZY.Fragment, {
+          children: [(0, ZY.jsx)(pY.e, {
             role: "heading",
             "aria-level": 1,
-            children: Op("worldBuilder:schematicList")
-          }), (0, lp.jsxs)("div", {
+            children: qY("worldBuilder:schematicList")
+          }), (0, ZY.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, lp.jsx)("h2", {
+            children: [(0, ZY.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Op("worldBuilder:clickSchematicForOptions")
-            }), (0, lp.jsx)(Bp.b, {
+              children: qY("worldBuilder:clickSchematicForOptions")
+            }), (0, ZY.jsx)(yY.c, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, lp.jsx)(bp, {
+              children: (0, ZY.jsx)(fY, {
                 loading: !1,
-                schematics: op,
-                onSchematicPicked: pp => {
-                  jp(pp)
+                schematics: QY,
+                onSchematicPicked: YY => {
+                  CY(YY)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== Dp && (0, lp.jsx)(ap.l, {
-          schematic: Dp,
-          inSourceWorld: Dp.schematicId === gp,
-          onSchematicUpdate: pp => {
-            jp(pp)
+        }), null !== BY && (0, ZY.jsx)(VY.j, {
+          schematic: BY,
+          inSourceWorld: BY.schematicId === bY,
+          onSchematicUpdate: YY => {
+            CY(YY)
           },
           onClose: () => {
-            jp(null), Tp()
+            CY(null), HY()
           }
         })]
       })
     }
 
-    function qp(pp) {
+    function oY(YY) {
       let {
-        ownedSchematics: op,
-        currentWorldSchematicId: gp,
-        onClose: Zp
-      } = pp;
-      Tp.NotificationProvider.showCustomPopup({
-        body: pp => (0, lp.jsx)(jp, {
-          ownedSchematics: op,
-          currentWorldSchematicId: gp,
-          onClose: pp
+        ownedSchematics: QY,
+        currentWorldSchematicId: bY,
+        onClose: lY
+      } = YY;
+      HY.NotificationProvider.showCustomPopup({
+        body: YY => (0, ZY.jsx)(CY, {
+          ownedSchematics: QY,
+          currentWorldSchematicId: bY,
+          onClose: YY
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Zp,
+        onClose: lY,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  7537: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp
+  7568: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1875),
-      Op = gp(1962),
-      Dp = gp(5043),
-      ap = gp(848),
-      Bp = gp(4986),
-      Ip = gp(6288),
-      lp = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1813),
+      qY = bY(1914),
+      BY = bY(4969),
+      VY = bY(802),
+      yY = bY(4918),
+      pY = bY(6216),
+      ZY = bY(1418);
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        game: op
-      } = pp;
-      const gp = (0, ap.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Zp = (0, Bp.f)(op, gp),
-        bp = (0, Dp.c)(Zp),
-        jp = void 0 !== bp.blurhash;
-      return (0, lp.jsxs)("div", {
+        game: QY
+      } = YY;
+      const bY = (0, VY.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        lY = (0, yY.f)(QY, bY),
+        fY = (0, BY.e)(lY),
+        CY = void 0 !== fY.blurhash;
+      return (0, ZY.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [bp.isLoading && !jp && (0, lp.jsx)(Op.d, {
+        children: [fY.isLoading && !CY && (0, ZY.jsx)(qY.d, {
           loaderType: "Secondary"
-        }), !bp.failed && (null !== bp.src || jp) && (0, lp.jsx)("div", {
-          className: Tp()("SchematicImage", Ip.j, {
-            SchematicImageFadeIn: bp.fadeIn && !jp
+        }), !fY.failed && (null !== fY.src || CY) && (0, ZY.jsx)("div", {
+          className: HY()("SchematicImage", pY.j, {
+            SchematicImageFadeIn: fY.fadeIn && !CY
           }),
-          style: (0, Ip.f)(bp),
-          children: (0, lp.jsx)(Ip.c, {
-            image: bp
+          style: (0, pY.h)(fY),
+          children: (0, ZY.jsx)(pY.d, {
+            image: fY
           })
-        }), bp.failed && (0, lp.jsx)("div", {
+        }), fY.failed && (0, ZY.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, lp.jsx)(zp.e, {
+          children: (0, ZY.jsx)(vY.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7631: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ip
+  7664: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(7593),
-      Dp = gp(1962),
-      ap = gp(1521),
-      Bp = gp(5936),
-      Ip = gp(6059),
-      lp = gp(1875),
-      bp = gp(5942),
-      jp = gp(7634),
-      qp = gp(7642),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(7630),
+      BY = bY(1914),
+      VY = bY(1517),
+      yY = bY(5805),
+      pY = bY(5929),
+      ZY = bY(1813),
+      fY = bY(5811),
+      CY = bY(7667),
+      oY = bY(7670),
+      FY = bY(1418);
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        folderName: op,
-        onTexturePackUpdated: Tp,
-        disabled: ip = !1,
-        maxFileSizeMb: Up,
-        packOwner: rp
-      } = pp;
+        folderName: QY,
+        onTexturePackUpdated: HY,
+        disabled: xY = !1,
+        maxFileSizeMb: KY,
+        packOwner: eY
+      } = YY;
       const {
-        t: dp
-      } = (0, ap.D)(), [Vp, vp] = (0, Zp.useState)(!1), [Sp, Rp] = (0, Zp.useState)(null), [Fp, Ap] = (0, Zp.useState)(null), yp = (0, Zp.useRef)(null);
-      async function sp(pp) {
-        vp(!0);
+        t: DY
+      } = (0, VY.B)(), [GY, AY] = (0, lY.useState)(!1), [LY, mY] = (0, lY.useState)(null), [PY, rY] = (0, lY.useState)(null), jY = (0, lY.useRef)(null);
+      async function cY(YY) {
+        AY(!0);
         try {
-          const op = await (0, Bp.o)(pp);
-          if ("customGame" === rp && (0, Ip.h)(op)) return void Rp(dp(Ip.c));
-          if (void 0 !== Up) {
-            const pp = JSON.stringify(op).length / 1048576;
-            if (pp > Up) return void Rp(dp("customTexturePack:packTooBig", {
-              size: pp.toFixed(1),
-              max: Up
+          const QY = await (0, yY.o)(YY);
+          if ("customGame" === eY && (0, pY.p)(QY)) return void mY(DY(pY.e));
+          if (void 0 !== KY) {
+            const YY = JSON.stringify(QY).length / 1048576;
+            if (YY > KY) return void mY(DY("customTexturePack:packTooBig", {
+              size: YY.toFixed(1),
+              max: KY
             }))
           }
-          Rp(null), Ap(null), Tp(op), yp.current = op,
-            function(pp, op) {
-              const Zp = pp.modelOverrides;
-              Zp && Promise.all([gp.e(287), gp.e(286)]).then((() => gp(38626))).then((gp => {
+          mY(null), rY(null), HY(QY), jY.current = QY,
+            function(YY, QY) {
+              const lY = YY.modelOverrides;
+              lY && Promise.all([bY.e(287), bY.e(286)]).then((() => bY(38758))).then((bY => {
                 let {
-                  packDisplayName: Tp,
-                  refusedPackModels: zp,
-                  packModelSummary: Op
-                } = gp;
-                const Dp = Tp(pp.metaData);
-                op(Op(Dp, zp(Dp, Zp, !1)))
-              })).catch((pp => {
-                console.error("Checking the texture pack's models failed:", pp)
+                  packDisplayName: HY,
+                  refusedPackModels: vY,
+                  packModelSummary: qY
+                } = bY;
+                const BY = HY(YY.metaData);
+                QY(qY(BY, vY(BY, lY, !1)))
+              })).catch((YY => {
+                console.error("Checking the texture pack's models failed:", YY)
               }))
-            }(op, (pp => {
-              yp.current === op && Ap(pp)
+            }(QY, (YY => {
+              jY.current === QY && rY(YY)
             }))
-        } catch (op) {
-          if (op instanceof bp.d) {
-            const pp = "customTexturePack:invalidPack" !== op.translationKey || (0, qp.d)() ? op.translationKey : "customTexturePack:invalidPackZip";
-            Rp((0, jp.m)(dp, pp, op.params))
-          } else console.error("Couldn't read the texture pack", op), Rp(dp("customTexturePack:errorTitle"))
+        } catch (QY) {
+          if (QY instanceof fY.e) {
+            const YY = "customTexturePack:invalidPack" !== QY.translationKey || (0, oY.f)() ? QY.translationKey : "customTexturePack:invalidPackZip";
+            mY((0, CY.h)(DY, YY, QY.params))
+          } else console.error("Couldn't read the texture pack", QY), mY(DY("customTexturePack:errorTitle"))
         } finally {
-          vp(!1)
+          AY(!1)
         }
       }
       const {
-        getRootProps: Jp,
-        getInputProps: Lp,
-        isDragActive: kp,
-        open: Mp
-      } = (0, Op.d)({
-        onDrop: sp,
+        getRootProps: hY,
+        getInputProps: wY,
+        isDragActive: dY,
+        open: gY
+      } = (0, qY.e)({
+        onDrop: cY,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: ip
+        disabled: xY
       });
-      return (0, Cp.jsxs)("div", {
+      return (0, FY.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Cp.jsxs)("div", {
+        children: [(0, FY.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [dp("settingsMenu:customTextureWarning"), ".", (0, Cp.jsx)("br", {}), dp("settingsMenu:viewDocumentation"), ":", " ", (0, Cp.jsx)("a", {
+          children: [DY("settingsMenu:customTextureWarning"), ".", (0, FY.jsx)("br", {}), DY("settingsMenu:viewDocumentation"), ":", " ", (0, FY.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Sp && (0, Cp.jsxs)("div", {
+        }), LY && (0, FY.jsxs)("div", {
           className: "CustomTextureError",
-          children: [dp("general:error"), ": ", Sp]
-        }), Fp && (0, Cp.jsx)("div", {
+          children: [DY("general:error"), ": ", LY]
+        }), PY && (0, FY.jsx)("div", {
           className: "CustomTextureError",
-          children: Fp
-        }), (0, Cp.jsxs)("div", {
-          ...Jp({
-            className: zp()("CustomTextureFolderUpload", {
-              ActiveDrag: kp,
-              Disabled: ip
+          children: PY
+        }), (0, FY.jsxs)("div", {
+          ...hY({
+            className: vY()("CustomTextureFolderUpload", {
+              ActiveDrag: dY,
+              Disabled: xY
             })
           }),
-          children: [(0, Cp.jsx)("input", {
-            ...Lp({
+          children: [(0, FY.jsx)("input", {
+            ...wY({
               webkitdirectory: "true"
             })
-          }), Vp && (0, Cp.jsx)("div", {
+          }), GY && (0, FY.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Cp.jsx)(Dp.d, {})
-          }), !Vp && !kp && op && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+            children: (0, FY.jsx)(BY.d, {})
+          }), !GY && !dY && QY && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Cp.jsx)(lp.e, {
+              children: (0, FY.jsx)(ZY.e, {
                 name: "folder-image"
               })
-            }), (0, Cp.jsx)("div", {
+            }), (0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: op
+              children: QY
             })]
-          }), !Vp && (kp || !op) && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+          }), !GY && (dY || !QY) && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Cp.jsx)(lp.e, {
+              children: (0, FY.jsx)(ZY.e, {
                 name: "up-from-bracket"
               })
-            }), (0, Cp.jsx)("div", {
+            }), (0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: dp((0, qp.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: DY((0, oY.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Vp && (0, Cp.jsx)(qp.b, {
-            disabled: ip,
-            openFolderPicker: Mp,
-            onFiles: pp => {
-              sp(pp)
+          }), !GY && (0, FY.jsx)(oY.d, {
+            disabled: xY,
+            openFolderPicker: gY,
+            onFiles: YY => {
+              cY(YY)
             }
           })]
         })]
       })
     }
   },
-  7642: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip,
-      d: () => Bp
+  7670: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      f: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(1954),
-      zp = gp(1521),
-      Op = gp(106),
-      Dp = gp(5889),
-      ap = gp(1620);
+    var lY = bY(64),
+      HY = bY(1900),
+      vY = bY(1517),
+      qY = bY(105),
+      BY = bY(5767),
+      VY = bY(1418);
 
-    function Bp() {
-      return !(0, Op.isMobile)()
+    function yY() {
+      return !(0, qY.isMobile)()
     }
 
-    function Ip(pp) {
+    function pY(YY) {
       let {
-        disabled: op,
-        openFolderPicker: gp,
-        onFiles: Op
-      } = pp;
+        disabled: QY,
+        openFolderPicker: bY,
+        onFiles: qY
+      } = YY;
       const {
-        t: Ip
-      } = (0, zp.D)(), lp = (0, Zp.useRef)(null);
-      return (0, ap.jsxs)("div", {
+        t: pY
+      } = (0, vY.B)(), ZY = (0, lY.useRef)(null);
+      return (0, VY.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, ap.jsx)("input", {
-          ref: lp,
+        children: [(0, VY.jsx)("input", {
+          ref: ZY,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(pp) {
-            const op = Array.from(pp.target.files);
-            pp.target.value = "", Op(op)
+          onChange: function(YY) {
+            const QY = Array.from(YY.target.files);
+            YY.target.value = "", qY(QY)
           }
-        }), Bp() && (0, ap.jsx)(Tp.d, {
-          disabled: op,
-          onClick: gp,
-          children: Ip("general:chooseFolder")
-        }), (0, ap.jsx)(Tp.d, {
-          disabled: op,
+        }), yY() && (0, VY.jsx)(HY.e, {
+          disabled: QY,
+          onClick: bY,
+          children: pY("general:chooseFolder")
+        }), (0, VY.jsx)(HY.e, {
+          disabled: QY,
           onClick: () => {
-            (0, Dp.f)(lp.current)
+            (0, BY.e)(ZY.current)
           },
-          children: Ip("general:chooseZip")
+          children: pY("general:chooseZip")
         })]
       })
     }
   },
-  7625: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Cp,
-      f: () => ip
+  7660: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      e: () => xY
     });
-    var Zp = gp(5936),
-      Tp = gp(2994),
-      zp = gp(64),
-      Op = gp(1396),
-      Dp = gp.n(Op),
-      ap = gp(1607),
-      Bp = gp(1962),
-      Ip = gp(5932),
-      lp = gp(1840),
-      bp = gp(7631),
-      jp = gp(7646),
-      qp = gp(1620);
+    var lY = bY(5805),
+      HY = bY(2900),
+      vY = bY(64),
+      qY = bY(1391),
+      BY = bY.n(qY),
+      VY = bY(1587),
+      yY = bY(1914),
+      pY = bY(5796),
+      ZY = bY(1776),
+      fY = bY(7664),
+      CY = bY(7674),
+      oY = bY(1418);
 
-    function Cp() {
-      var pp;
-      const [, op] = (0, zp.useReducer)((pp => pp + 1), 0);
+    function FY() {
+      var YY;
+      const [, QY] = (0, vY.useReducer)((YY => YY + 1), 0);
 
-      function gp(pp) {
-        Ip.c.setFromJson(pp, "player");
-        const gp = Ip.c.saveTexturePack(),
-          Zp = Ip.c.toJson();
-        gp.then((pp => {
-          pp && (0, jp.b)(Zp)
-        })), op()
+      function bY(YY) {
+        pY.e.setFromJson(YY, "player");
+        const bY = pY.e.saveTexturePack(),
+          lY = pY.e.toJson();
+        bY.then((YY => {
+          YY && (0, CY.e)(lY)
+        })), QY()
       }
-      async function Op(pp) {
-        if (Ip.c.getId() !== pp.metaData.id) {
-          if (Ip.c.getId() === Tp.o.CUSTOM && Ip.c.getFromFolderName()) {
-            const pp = lp.NotificationProvider.showPromptPopup({
+      async function qY(YY) {
+        if (pY.e.getId() !== YY.metaData.id) {
+          if (pY.e.getId() === HY.n.CUSTOM && pY.e.getFromFolderName()) {
+            const YY = ZY.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -959,27 +959,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await pp.getResult()) return
+            if (!0 !== await YY.getResult()) return
           }
-          gp(pp)
+          bY(YY)
         }
       }
-      const Dp = Zp.b,
-        ap = [Dp, ...Object.values(Tp.o).filter((pp => pp !== Dp))];
-      return (0, qp.jsx)(qp.Fragment, {
-        children: (0, qp.jsxs)("div", {
+      const BY = lY.c,
+        VY = [BY, ...Object.values(HY.n).filter((YY => YY !== BY))];
+      return (0, oY.jsx)(oY.Fragment, {
+        children: (0, oY.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, qp.jsx)("div", {
+          children: [(0, oY.jsx)("div", {
             className: "TexturePackList",
-            children: ap.map((pp => (0, qp.jsx)(ip, {
-              id: pp,
-              isSelected: pp === Ip.c.getId(),
-              setSelected: Op
-            }, pp)))
-          }), Ip.c.getId() === Tp.o.CUSTOM && (0, qp.jsx)(bp.d, {
-            folderName: null !== (pp = Ip.c.getFromFolderName()) && void 0 !== pp ? pp : null,
-            onTexturePackUpdated: function(pp) {
-              gp(pp)
+            children: VY.map((YY => (0, oY.jsx)(xY, {
+              id: YY,
+              isSelected: YY === pY.e.getId(),
+              setSelected: qY
+            }, YY)))
+          }), pY.e.getId() === HY.n.CUSTOM && (0, oY.jsx)(fY.b, {
+            folderName: null !== (YY = pY.e.getFromFolderName()) && void 0 !== YY ? YY : null,
+            onTexturePackUpdated: function(YY) {
+              bY(YY)
             },
             packOwner: "player"
           })]
@@ -987,254 +987,254 @@ export const modules = {
       })
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        id: op,
-        isSelected: gp,
-        setSelected: Op,
-        disabled: Ip = !1
-      } = pp;
-      const [lp, bp] = (0, zp.useState)(!0), [jp, Cp] = (0, zp.useState)(""), [ip, Up] = (0, zp.useState)(""), [rp, dp] = (0, zp.useState)(""), Vp = (0, zp.useRef)({});
-      return (0, zp.useEffect)((() => {
-        (0, Zp.l)(op).then((pp => {
-          var op;
-          pp && (Vp.current = pp, bp(!1), Cp(Vp.current.metaData.name), Up(Vp.current.metaData.author), dp(null !== (op = Vp.current.metaData.previewImage) && void 0 !== op ? op : ""))
-        })).catch((pp => {
-          console.warn(`Failed to fetch texture pack ${op}`, pp)
+        id: QY,
+        isSelected: bY,
+        setSelected: qY,
+        disabled: pY = !1
+      } = YY;
+      const [ZY, fY] = (0, vY.useState)(!0), [CY, FY] = (0, vY.useState)(""), [xY, KY] = (0, vY.useState)(""), [eY, DY] = (0, vY.useState)(""), GY = (0, vY.useRef)({});
+      return (0, vY.useEffect)((() => {
+        (0, lY.k)(QY).then((YY => {
+          var QY;
+          YY && (GY.current = YY, fY(!1), FY(GY.current.metaData.name), KY(GY.current.metaData.author), DY(null !== (QY = GY.current.metaData.previewImage) && void 0 !== QY ? QY : ""))
+        })).catch((YY => {
+          console.warn(`Failed to fetch texture pack ${QY}`, YY)
         }))
-      }), [op]), (0, qp.jsxs)(ap.b, {
+      }), [QY]), (0, oY.jsxs)(VY.c, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Ip || void 0,
-        className: Dp()("TexturePack", {
-          Selected: gp,
-          Custom: op === Tp.o.CUSTOM,
-          Disabled: Ip
+        "aria-disabled": pY || void 0,
+        className: BY()("TexturePack", {
+          Selected: bY,
+          Custom: QY === HY.n.CUSTOM,
+          Disabled: pY
         }),
         onClick: () => {
-          lp || Ip || Op(Vp.current)
+          ZY || pY || qY(GY.current)
         },
-        children: [(0, qp.jsx)("div", {
+        children: [(0, oY.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: rp ? `url(${rp})` : void 0
+            backgroundImage: eY ? `url(${eY})` : void 0
           }
-        }), lp && (0, qp.jsx)("div", {
+        }), ZY && (0, oY.jsx)("div", {
           className: "TexturePackName",
-          children: (0, qp.jsx)(Bp.d, {})
-        }), !lp && jp && (0, qp.jsx)("div", {
+          children: (0, oY.jsx)(yY.d, {})
+        }), !ZY && CY && (0, oY.jsx)("div", {
           className: "TexturePackName",
-          children: jp
-        }), !lp && ip && (0, qp.jsx)("div", {
+          children: CY
+        }), !ZY && xY && (0, oY.jsx)("div", {
           className: "TexturePackAuthor",
-          children: ip
+          children: xY
         })]
       })
     }
   },
-  7634: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      i: () => Op,
-      m: () => zp
+  7667: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => BY,
+      e: () => qY,
+      h: () => vY
     });
-    var Zp = gp(5607);
-    const Tp = [pp => pp.strict ? "strict" : "nonStrict", pp => pp.program];
+    var lY = bY(5517);
+    const HY = [YY => YY.strict ? "strict" : "nonStrict", YY => YY.program];
 
-    function zp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Zp = {};
-      for (const Tp in gp) Zp[Tp] = `\0${Tp}\0`;
-      return pp(op, Zp).replace(/\0(\w+)\0/g, ((pp, op) => gp[op]))
+    function vY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const lY = {};
+      for (const HY in bY) lY[HY] = `\0${HY}\0`;
+      return YY(QY, lY).replace(/\0(\w+)\0/g, ((YY, QY) => bY[QY]))
     }
 
-    function Op(pp) {
-      return null === pp.file ? null : pp.line > 0 ? `${pp.file}:${pp.line}` : pp.file
+    function qY(YY) {
+      return null === YY.file ? null : YY.line > 0 ? `${YY.file}:${YY.line}` : YY.file
     }
 
-    function Dp(pp) {
-      const op = new Map(pp.map((pp => [ap(pp).join("."), pp])));
-      if (0 === op.size) return [];
-      const gp = Ip([...op.values()]);
-      return 0 === gp[0].length ? [] : gp
+    function BY(YY) {
+      const QY = new Map(YY.map((YY => [VY(YY).join("."), YY])));
+      if (0 === QY.size) return [];
+      const bY = pY([...QY.values()]);
+      return 0 === bY[0].length ? [] : bY
     }
 
-    function ap(pp) {
-      return Tp.map((op => op(pp)))
+    function VY(YY) {
+      return HY.map((QY => QY(YY)))
     }
-    const Bp = Tp.map((pp => new Set(Zp.d.map(pp)).size));
+    const yY = HY.map((YY => new Set(lY.g.map(YY)).size));
 
-    function Ip(pp) {
-      const op = Tp.map((op => new Set(pp.map(op)))),
-        gp = op.reduce(((pp, op) => pp * op.size), 1),
-        Zp = op.every(((pp, op) => 1 === pp.size || pp.size === Bp[op]));
-      if (gp === pp.length && Zp) return [Tp.filter(((pp, gp) => 1 === op[gp].size)).map((op => op(pp[0])))];
-      let zp = null;
-      for (let Op = 0; Op < Tp.length; Op++) {
-        if (1 === op[Op].size) continue;
-        const gp = lp(pp, Tp[Op]).flatMap(Ip);
-        (null === zp || gp.length < zp.length) && (zp = gp)
+    function pY(YY) {
+      const QY = HY.map((QY => new Set(YY.map(QY)))),
+        bY = QY.reduce(((YY, QY) => YY * QY.size), 1),
+        lY = QY.every(((YY, QY) => 1 === YY.size || YY.size === yY[QY]));
+      if (bY === YY.length && lY) return [HY.filter(((YY, bY) => 1 === QY[bY].size)).map((QY => QY(YY[0])))];
+      let vY = null;
+      for (let qY = 0; qY < HY.length; qY++) {
+        if (1 === QY[qY].size) continue;
+        const bY = ZY(YY, HY[qY]).flatMap(pY);
+        (null === vY || bY.length < vY.length) && (vY = bY)
       }
-      return zp
+      return vY
     }
 
-    function lp(pp, op) {
-      const gp = new Map;
-      for (const Tp of pp) {
-        var Zp;
-        const pp = op(Tp);
-        gp.set(pp, [...null !== (Zp = gp.get(pp)) && void 0 !== Zp ? Zp : [], Tp])
+    function ZY(YY, QY) {
+      const bY = new Map;
+      for (const HY of YY) {
+        var lY;
+        const YY = QY(HY);
+        bY.set(YY, [...null !== (lY = bY.get(YY)) && void 0 !== lY ? lY : [], HY])
       }
-      return [...gp.values()]
+      return [...bY.values()]
     }
   },
-  37611: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Ip,
-      h: () => lp
+  37800: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY,
+      e: () => ZY
     });
-    var Zp = gp(1607),
-      Tp = (gp(64), gp(1396)),
-      zp = gp.n(Tp),
-      Op = gp(6752),
-      Dp = gp(432),
-      ap = gp(1521),
-      Bp = gp(1620);
+    var lY = bY(1587),
+      HY = (bY(64), bY(1391)),
+      vY = bY.n(HY),
+      qY = bY(6793),
+      BY = bY(438),
+      VY = bY(1517),
+      yY = bY(1418);
 
-    function Ip(pp) {
+    function pY(YY) {
       let {
-        value: op,
-        onChange: gp,
-        showAll: Tp,
-        disabled: Ip = !1
-      } = pp;
+        value: QY,
+        onChange: bY,
+        showAll: HY,
+        disabled: pY = !1
+      } = YY;
       const {
-        t: lp
-      } = (0, ap.D)();
-      return (0, Bp.jsxs)("div", {
-        className: zp()("BloxdForm GamemodeForm", {
-          BasicOptions: !Tp
+        t: ZY
+      } = (0, VY.B)();
+      return (0, yY.jsxs)("div", {
+        className: vY()("BloxdForm GamemodeForm", {
+          BasicOptions: !HY
         }),
-        children: [(0, Bp.jsx)("div", {
+        children: [(0, yY.jsx)("div", {
           className: "SectionTitle",
-          children: lp("classic:defaultGamemode")
-        }), (0, Bp.jsx)(Zp.b, {
+          children: ZY("classic:defaultGamemode")
+        }), (0, yY.jsx)(lY.c, {
           level: 2,
           className: "SectionBody",
-          children: Op.C.map((pp => Tp || (0, Op.y)(pp) ? (0, Bp.jsx)("button", {
+          children: qY.D.map((YY => HY || (0, qY.x)(YY) ? (0, yY.jsx)("button", {
             type: "button",
-            className: zp()("WorldGamemode", {
-              Selected: op === pp
+            className: vY()("WorldGamemode", {
+              Selected: QY === YY
             }),
-            disabled: Ip,
+            disabled: pY,
             onClick: () => {
-              gp(pp)
+              bY(YY)
             },
             style: {
-              "--background-image": `url(${Dp.C[pp]})`
+              "--background-image": `url(${BY.s[YY]})`
             },
-            children: Dp.y[pp]
-          }, pp) : null))
+            children: BY.r[YY]
+          }, YY) : null))
         })]
       })
     }
 
-    function lp(pp) {
+    function ZY(YY) {
       let {
-        mapTypes: op,
-        value: gp,
-        onChange: Tp,
-        showAll: Ip,
-        disabled: lp = !1,
-        children: bp
-      } = pp;
+        mapTypes: QY,
+        value: bY,
+        onChange: HY,
+        showAll: pY,
+        disabled: ZY = !1,
+        children: fY
+      } = YY;
       const {
-        t: jp
-      } = (0, ap.D)();
-      return (0, Bp.jsxs)("div", {
-        className: zp()("BloxdForm MapTypeForm", {
-          BasicOptions: !Ip
+        t: CY
+      } = (0, VY.B)();
+      return (0, yY.jsxs)("div", {
+        className: vY()("BloxdForm MapTypeForm", {
+          BasicOptions: !pY
         }),
-        children: [(0, Bp.jsx)("div", {
+        children: [(0, yY.jsx)("div", {
           className: "SectionTitle",
-          children: jp("customLobby:mapType")
-        }), (0, Bp.jsx)(Zp.b, {
+          children: CY("customLobby:mapType")
+        }), (0, yY.jsx)(lY.c, {
           level: 2,
           className: "SectionBody",
-          children: op.map((pp => Ip || (0, Op.A)(pp) ? (0, Bp.jsx)("button", {
+          children: QY.map((YY => pY || (0, qY.z)(YY) ? (0, yY.jsx)("button", {
             type: "button",
-            className: zp()("MapType", {
-              Selected: gp === pp
+            className: vY()("MapType", {
+              Selected: bY === YY
             }),
-            disabled: lp,
+            disabled: ZY,
             onClick: () => {
-              Tp(pp)
+              HY(YY)
             },
             style: {
-              "--background-image": `url(${Dp.s[pp]})`
+              "--background-image": `url(${BY.m[YY]})`
             },
-            children: Dp.o[pp]
-          }, pp) : null))
-        }), bp]
+            children: BY.l[YY]
+          }, YY) : null))
+        }), fY]
       })
     }
   },
-  7649: (pp, op, gp) => {
-    function Zp(pp, op) {
-      return Op(pp, op)
+  7679: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      return qY(YY, QY)
     }
 
-    function Tp(pp, op) {
-      return Op(zp(pp), zp(op))
+    function HY(YY, QY) {
+      return qY(vY(YY), vY(QY))
     }
 
-    function zp(pp) {
-      var op, gp, Zp, Tp, zp;
+    function vY(YY) {
+      var QY, bY, lY, HY, vY;
       return {
-        textureOverrides: null !== (op = pp.textureOverrides) && void 0 !== op ? op : {},
-        modelOverrides: null !== (gp = pp.modelOverrides) && void 0 !== gp ? gp : {},
-        skyBoxes: null !== (Zp = pp.skyBoxes) && void 0 !== Zp ? Zp : {},
-        customCss: null !== (Tp = pp.customCss) && void 0 !== Tp ? Tp : {
+        textureOverrides: null !== (QY = YY.textureOverrides) && void 0 !== QY ? QY : {},
+        modelOverrides: null !== (bY = YY.modelOverrides) && void 0 !== bY ? bY : {},
+        skyBoxes: null !== (lY = YY.skyBoxes) && void 0 !== lY ? lY : {},
+        customCss: null !== (HY = YY.customCss) && void 0 !== HY ? HY : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (zp = pp.animations) && void 0 !== zp ? zp : {}
+        animations: null !== (vY = YY.animations) && void 0 !== vY ? vY : {}
       }
     }
 
-    function Op(pp, op) {
-      if (pp === op) return !0;
-      if ("object" !== typeof pp || "object" !== typeof op || null === pp || null === op || Array.isArray(pp) !== Array.isArray(op)) return !1;
-      const gp = pp,
-        Zp = op,
-        Tp = Object.keys(gp);
-      return Tp.length === Object.keys(Zp).length && Tp.every((pp => Object.prototype.hasOwnProperty.call(Zp, pp) && Op(gp[pp], Zp[pp])))
+    function qY(YY, QY) {
+      if (YY === QY) return !0;
+      if ("object" !== typeof YY || "object" !== typeof QY || null === YY || null === QY || Array.isArray(YY) !== Array.isArray(QY)) return !1;
+      const bY = YY,
+        lY = QY,
+        HY = Object.keys(bY);
+      return HY.length === Object.keys(lY).length && HY.every((YY => Object.prototype.hasOwnProperty.call(lY, YY) && qY(bY[YY], lY[YY])))
     }
-    gp.d(op, {
-      b: () => Tp,
-      c: () => Zp
+    bY.d(QY, {
+      d: () => HY,
+      h: () => lY
     })
   },
-  7646: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op,
-      e: () => Dp
+  7674: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      f: () => BY
     });
-    var Zp = gp(2994),
-      Tp = gp(7649);
-    let zp = null;
+    var lY = bY(2900),
+      HY = bY(7679);
+    let vY = null;
 
-    function Op(pp) {
-      zp = {
-        pack: pp.metaData.id === Zp.e ? null : pp
+    function qY(YY) {
+      vY = {
+        pack: YY.metaData.id === lY.c ? null : YY
       }
     }
 
-    function Dp(pp) {
-      return !(null === zp || !(0, Tp.c)(zp.pack, pp)) && (zp = null, !0)
+    function BY(YY) {
+      return !(null === vY || !(0, HY.h)(vY.pack, YY)) && (vY = null, !0)
     }
   },
-  37600: () => {}
+  37788: () => {}
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

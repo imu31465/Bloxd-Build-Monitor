@@ -1,566 +1,566 @@
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  43e3: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      e: () => ap
+  43234: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => BY,
+      f: () => VY
     });
-    var Zp = gp(40575),
-      Tp = gp(43008),
-      zp = gp(5785),
-      Op = gp(3084);
+    var lY = bY(40813),
+      HY = bY(43240),
+      vY = bY(5678),
+      qY = bY(2993);
 
-    function Dp() {
-      (0, Op.i)() && (0, Zp.o)()
+    function BY() {
+      (0, qY.h)() && (0, lY.k)()
     }
 
-    function ap() {
-      (0, zp.e)() && (0, Tp.l)()
+    function VY() {
+      (0, vY.i)() && (0, HY.m)()
     }
   },
-  43022: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Bp,
-      e: () => Ip
+  43257: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => yY,
+      f: () => pY
     });
-    var Zp = gp(43031),
-      Tp = gp(42983),
-      zp = gp(6558),
-      Op = gp(1050),
-      Dp = gp(40831),
-      ap = gp(43e3);
-    async function Bp(pp, op) {
-      return await Promise.all([(0, zp.f)(void 0, !0), (0, Op.o)()]), (0, ap.c)(), (0, ap.e)(), (0, Zp.q)(pp, Tp.g, {
-        ...op,
-        memoryMaximumBytes: (0, Dp.p)()
+    var lY = bY(43262),
+      HY = bY(43219),
+      vY = bY(6546),
+      qY = bY(1021),
+      BY = bY(41041),
+      VY = bY(43234);
+    async function yY(YY, QY) {
+      return await Promise.all([(0, vY.i)(void 0, !0), (0, qY.k)()]), (0, VY.d)(), (0, VY.f)(), (0, lY.r)(YY, HY.f, {
+        ...QY,
+        memoryMaximumBytes: (0, BY.n)()
       })
     }
-    async function Ip() {
-      return await (0, zp.f)(void 0, !0), (0, Zp.u)((0, Dp.p)())
+    async function pY() {
+      return await (0, vY.i)(void 0, !0), (0, lY.v)((0, BY.n)())
     }
   },
-  42997: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/bloxd_wasm_models_bg.499f0290285d1285b5d0.wasm"
+  43231: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/bloxd_wasm_models_bg.5e6b2b6aba2e30e4b982.wasm"
   },
-  42991: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/bloxd_wasm_workers_bg.88f832ccba8bfcda2163.wasm"
+  43226: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/bloxd_wasm_workers_bg.d15423f479801d32c7e5.wasm"
   },
-  43031: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Up,
-      f: () => vp,
-      j: () => Ap,
-      k: () => Cp,
-      m: () => Rp,
-      q: () => ip,
-      r: () => rp,
-      u: () => Vp
+  43262: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => KY,
+      f: () => AY,
+      i: () => rY,
+      k: () => FY,
+      o: () => mY,
+      r: () => xY,
+      t: () => eY,
+      v: () => GY
     });
-    var Zp = gp(3339),
-      Tp = gp(3350),
-      zp = gp(40575),
-      Op = gp(9293),
-      Dp = gp(7247),
-      ap = gp(43008);
-    let Bp = null,
-      Ip = !1;
-    const lp = new Map,
-      bp = new Map;
-    let jp = null;
+    var lY = bY(3224),
+      HY = bY(3242),
+      vY = bY(40813),
+      qY = bY(9438),
+      BY = bY(7289),
+      VY = bY(43240);
+    let yY = null,
+      pY = !1;
+    const ZY = new Map,
+      fY = new Map;
+    let CY = null;
 
-    function qp(pp) {
-      const op = op => pp.filter((pp => lp.get(pp)?.state === op)).length,
-        gp = op("compiled");
-      return gp > 0 && gp === pp.length ? "compiled" : gp + op("compiling") > 0 ? "compiling" : "none"
+    function oY(YY) {
+      const QY = QY => YY.filter((YY => ZY.get(YY)?.state === QY)).length,
+        bY = QY("compiled");
+      return bY > 0 && bY === YY.length ? "compiled" : bY + QY("compiling") > 0 ? "compiling" : "none"
     }
 
-    function Cp() {
-      return jp ?? qp([...lp.keys()])
+    function FY() {
+      return CY ?? oY([...ZY.keys()])
     }
 
-    function ip(pp, op, gp) {
-      if (null === Bp) Bp = Sp(pp, op, gp?.memoryMaximumBytes);
-      else if (function(pp, op, gp) {
-          op !== pp.build ? console.warn(`Bloxd wasm: ${op.name} was asked for after ${pp.build.name} started loading, which this thread keeps`) : gp.name !== pp.workers.name && console.warn(`Bloxd wasm: ${gp.name} was asked for workers after ${pp.workers.name}, which this thread keeps`)
-        }(Bp, pp, op), Bp.recycled && null !== Bp.Ol.compiled) return Bp = dp(Bp.build, Bp.workers, Bp.Ol.compiled, gp?.memoryMaximumBytes ?? Bp.memoryMaximumBytes), Bp.loaded;
-      return gp?.reloadFailedDownload && !Ip && (0, Zp.W)() && (Ip = !0, Bp = Sp(Bp.build, Bp.workers, Bp.memoryMaximumBytes)), Bp.loaded
+    function xY(YY, QY, bY) {
+      if (null === yY) yY = LY(YY, QY, bY?.memoryMaximumBytes);
+      else if (function(YY, QY, bY) {
+          QY !== YY.build ? console.warn(`Bloxd wasm: ${QY.name} was asked for after ${YY.build.name} started loading, which this thread keeps`) : bY.name !== YY.workers.name && console.warn(`Bloxd wasm: ${bY.name} was asked for workers after ${YY.workers.name}, which this thread keeps`)
+        }(yY, YY, QY), yY.recycled && null !== yY.kp.compiled) return yY = DY(yY.build, yY.workers, yY.kp.compiled, bY?.memoryMaximumBytes ?? yY.memoryMaximumBytes), yY.loaded;
+      return bY?.reloadFailedDownload && !pY && (0, lY.X)() && (pY = !0, yY = LY(yY.build, yY.workers, yY.memoryMaximumBytes)), yY.loaded
     }
 
-    function Up() {
-      return null !== Bp && !Bp.recycled && null !== Bp.Ol.compiled && "ready" === (0, Zp.u)() && (0, Zp.g)() === Bp.build && "function" === typeof Bp.build.bindings.qb
+    function KY() {
+      return null !== yY && !yY.recycled && null !== yY.kp.compiled && "ready" === (0, lY.r)() && (0, lY.g)() === yY.build && "function" === typeof yY.build.bindings.Ff
     }
 
-    function rp() {
-      return !(null === Bp || !Up()) && (Bp.build.bindings.qb(), (0, Zp.Y)(), bp.clear(), Bp = {
-        ...Bp,
-        loaded: (0, Tp.i)((pp => {
-          pp(!1)
+    function eY() {
+      return !(null === yY || !KY()) && (yY.build.bindings.Ff(), (0, lY.Y)(), fY.clear(), yY = {
+        ...yY,
+        loaded: (0, HY.h)((YY => {
+          YY(!1)
         })),
         recycled: !0
       }, !0)
     }
 
-    function dp(pp, op, gp, Tp) {
-      const zp = (0, Zp.G)((() => ((0, Dp.r)(), bp.clear(), bp.set(pp.name, {
-        path: "Ol",
+    function DY(YY, QY, bY, HY) {
+      const vY = (0, lY.B)((() => ((0, BY.o)(), fY.clear(), fY.set(YY.name, {
+        path: "kp",
         ms: 0
-      }), bp.set(op.name, {
-        path: "Ol",
+      }), fY.set(QY.name, {
+        path: "kp",
         ms: 0
-      }), Promise.resolve(gp))), pp, Tp);
+      }), Promise.resolve(bY))), YY, HY);
       return {
-        build: pp,
-        workers: op,
-        memoryMaximumBytes: Tp,
-        loaded: zp,
-        Ol: {
-          compiled: gp
+        build: YY,
+        workers: QY,
+        memoryMaximumBytes: HY,
+        loaded: vY,
+        kp: {
+          compiled: bY
         },
         recycled: !1
       }
     }
 
-    function Vp(pp) {
-      if (null === Bp) return (0, Tp.i)((pp => {
-        pp(!1)
+    function GY(YY) {
+      if (null === yY) return (0, HY.h)((YY => {
+        YY(!1)
       }));
-      if (!Bp.recycled && (0, Zp.U)()) {
+      if (!yY.recycled && (0, lY.U)()) {
         const {
-          build: op,
-          workers: gp,
-          Ol: Zp
-        } = Bp, Tp = pp ?? Bp.memoryMaximumBytes;
-        Bp = null === Zp.compiled ? Sp(op, gp, Tp) : dp(op, gp, Zp.compiled, Tp)
+          build: QY,
+          workers: bY,
+          kp: lY
+        } = yY, HY = YY ?? yY.memoryMaximumBytes;
+        yY = null === lY.compiled ? LY(QY, bY, HY) : DY(QY, bY, lY.compiled, HY)
       }
-      return Bp.loaded
+      return yY.loaded
     }
 
-    function vp(pp, op) {
-      if (null !== Bp) return (0, Tp.f)([]);
-      const gp = pp.filter((pp => !lp.has(pp.name))).map((pp => {
-        const gp = new AbortController,
-          Zp = () => {
-            Dp.downloaded = !1, null !== Bp && gp.abort()
+    function AY(YY, QY) {
+      if (null !== yY) return (0, HY.f)([]);
+      const bY = YY.filter((YY => !ZY.has(YY.name))).map((YY => {
+        const bY = new AbortController,
+          lY = () => {
+            BY.downloaded = !1, null !== yY && bY.abort()
           },
-          Dp = {
-            compiled: (0, zp.e)((() => (0, ap.e)(pp, (0, Op.b)(pp.name, "ahead"), {
-              priority: op,
-              Qo: gp.signal,
+          BY = {
+            compiled: (0, vY.e)((() => (0, VY.e)(YY, (0, qY.c)(YY.name, "ahead"), {
+              priority: QY,
+              iQ: bY.signal,
               onDownloaded: () => {
-                Dp.downloaded = !0
+                BY.downloaded = !0
               },
-              onRefetch: Zp,
+              onRefetch: lY,
               retries: {
-                onRetry: Zp
+                onRetry: lY
               }
             }))),
-            cancel: gp,
+            cancel: bY,
             downloaded: !1,
             state: "compiling"
           };
-        return lp.set(pp.name, Dp), (0, Tp.i)((op => {
-          (0, Tp.p)(Dp.compiled, (() => {
-            Dp.downloaded = !0, Dp.state = "compiled", op()
-          }), (Zp => {
-            Dp.state = "failed", gp.signal.aborted || console.warn(`Bloxd wasm: ${pp.name}'s compile ahead of the load failed: the load compiles it afresh`, Zp), op()
+        return ZY.set(YY.name, BY), (0, HY.h)((QY => {
+          (0, HY.t)(BY.compiled, (() => {
+            BY.downloaded = !0, BY.state = "compiled", QY()
+          }), (lY => {
+            BY.state = "failed", bY.signal.aborted || console.warn(`Bloxd wasm: ${YY.name}'s compile ahead of the load failed: the load compiles it afresh`, lY), QY()
           }))
         }))
       }));
-      return (0, Tp.f)(gp)
+      return (0, HY.f)(bY)
     }
 
-    function Sp(pp, op, gp) {
-      jp ??= qp(op.name === pp.name ? [pp.name] : [pp.name, op.name]);
-      const zp = {
+    function LY(YY, QY, bY) {
+      CY ??= oY(QY.name === YY.name ? [YY.name] : [YY.name, QY.name]);
+      const vY = {
           compiled: null
         },
-        Op = (0, Zp.G)((async () => {
-          (0, Dp.r)(), bp.clear();
-          const gp = Fp(pp),
-            Zp = op.name === pp.name ? gp : Fp(op);
+        qY = (0, lY.B)((async () => {
+          (0, BY.o)(), fY.clear();
+          const bY = PY(YY),
+            lY = QY.name === YY.name ? bY : PY(QY);
           for (const {
-              cancel: pp
+              cancel: YY
             }
-            of lp.values()) pp.abort();
-          lp.clear(), await (0, Tp.f)([gp, Zp]);
-          const Op = await gp,
-            ap = await Zp;
-          return (0, Dp.r)(), zp.compiled = {
-            module: Op,
-            workerModule: ap
-          }, zp.compiled
-        }), pp, gp);
+            of ZY.values()) YY.abort();
+          ZY.clear(), await (0, HY.f)([bY, lY]);
+          const qY = await bY,
+            VY = await lY;
+          return (0, BY.o)(), vY.compiled = {
+            module: qY,
+            workerModule: VY
+          }, vY.compiled
+        }), YY, bY);
       return {
-        build: pp,
-        workers: op,
-        memoryMaximumBytes: gp,
-        loaded: Op,
-        Ol: zp,
+        build: YY,
+        workers: QY,
+        memoryMaximumBytes: bY,
+        loaded: qY,
+        kp: vY,
         recycled: !1
       }
     }
 
-    function Rp(pp) {
-      return bp.get(pp)
+    function mY(YY) {
+      return fY.get(YY)
     }
 
-    function Fp(pp) {
-      let op = performance.now();
-      const gp = lp.get(pp.name);
-      lp.delete(pp.name);
-      const Zp = !0 === gp?.downloaded ? gp : void 0;
-      return void 0 !== gp && void 0 === Zp && gp.cancel.abort(), (0, Tp.i)(((gp, Op) => {
-        const Dp = (Zp, Tp) => {
-            bp.set(pp.name, {
-              path: Tp,
-              ms: performance.now() - op
-            }), gp(Zp)
+    function PY(YY) {
+      let QY = performance.now();
+      const bY = ZY.get(YY.name);
+      ZY.delete(YY.name);
+      const lY = !0 === bY?.downloaded ? bY : void 0;
+      return void 0 !== bY && void 0 === lY && bY.cancel.abort(), (0, HY.h)(((bY, qY) => {
+        const BY = (lY, HY) => {
+            fY.set(YY.name, {
+              path: HY,
+              ms: performance.now() - QY
+            }), bY(lY)
           },
-          ap = () => {
-            (0, Tp.p)(yp(pp, "load", {}, (() => {
-              (0, zp.l)() && (op = performance.now())
-            })), (pp => {
+          VY = () => {
+            (0, HY.t)(jY(YY, "load", {}, (() => {
+              (0, vY.i)() && (QY = performance.now())
+            })), (YY => {
               let {
-                module: op,
-                path: gp
-              } = pp;
-              Dp(op, gp)
-            }), Op)
+                module: QY,
+                path: bY
+              } = YY;
+              BY(QY, bY)
+            }), qY)
           };
-        void 0 === Zp ? ap() : (0, Tp.p)(Zp.compiled, (pp => {
-          Dp(pp, "ahead")
-        }), ap)
+        void 0 === lY ? VY() : (0, HY.t)(lY.compiled, (YY => {
+          BY(YY, "ahead")
+        }), VY)
       }))
     }
-    async function Ap(pp, op) {
+    async function rY(YY, QY) {
       const {
-        module: gp
-      } = await yp(pp, "optional", {
-        retries: op
+        module: bY
+      } = await jY(YY, "optional", {
+        retries: QY
       });
-      return gp
+      return bY
     }
-    async function yp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        Zp = arguments.length > 3 ? arguments[3] : void 0;
-      const Tp = () => (Zp?.(), (0, ap.g)(pp, (0, Op.b)(pp.name, op), gp));
-      return await ("optional" === op ? (0, zp.i)(Tp) : (0, zp.e)(Tp))
+    async function jY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        lY = arguments.length > 3 ? arguments[3] : void 0;
+      const HY = () => (lY?.(), (0, VY.i)(YY, (0, qY.c)(YY.name, QY), bY));
+      return await ("optional" === QY ? (0, vY.f)(HY) : (0, vY.e)(HY))
     }
   },
-  42983: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      g: () => Zp
+  43219: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY,
+      f: () => lY
     });
-    const Zp = {
+    const lY = {
       name: "bloxd_wasm_workers",
       url: function() {
-        return new gp.U(gp(42991))
+        return new bY.U(bY(43226))
       }
     };
-    const Tp = {
+    const HY = {
       name: "bloxd_wasm_models",
       url: function() {
-        return new gp.U(gp(42997))
+        return new bY.U(bY(43231))
       }
     }
   },
-  40575: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      i: () => Bp,
-      l: () => Ip,
-      o: () => zp
+  40813: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => VY,
+      f: () => yY,
+      i: () => pY,
+      k: () => vY
     });
-    var Zp = gp(3350);
-    let Tp = null;
+    var lY = bY(3242);
+    let HY = null;
 
-    function zp() {
-      if (null === Tp) {
-        const pp = (0, Zp.i)((pp => {
-          pp()
+    function vY() {
+      if (null === HY) {
+        const YY = (0, lY.h)((YY => {
+          YY()
         }));
-        Tp = {
-          core: pp,
-          optional: pp
+        HY = {
+          core: YY,
+          optional: YY
         }
       }
     }
 
-    function Op(pp) {
-      return (0, Zp.i)((op => {
-        const gp = () => {
-          op()
+    function qY(YY) {
+      return (0, lY.h)((QY => {
+        const bY = () => {
+          QY()
         };
-        (0, Zp.p)(pp, gp, gp)
+        (0, lY.t)(YY, bY, bY)
       }))
     }
 
-    function Dp(pp, op) {
-      return (0, Zp.i)(((gp, Tp) => {
-        const zp = () => {
-          let pp;
+    function BY(YY, QY) {
+      return (0, lY.h)(((bY, HY) => {
+        const vY = () => {
+          let YY;
           try {
-            pp = op()
-          } catch (zp) {
-            return void Tp(zp)
-          }(0, Zp.p)(pp, gp, Tp)
+            YY = QY()
+          } catch (vY) {
+            return void HY(vY)
+          }(0, lY.t)(YY, bY, HY)
         };
-        (0, Zp.p)(pp, zp, zp)
+        (0, lY.t)(YY, vY, vY)
       }))
     }
 
-    function ap(pp) {
-      if (null === Tp) return pp();
-      const op = Dp(Tp.core, pp);
-      return Tp.core = Op(op), op
+    function VY(YY) {
+      if (null === HY) return YY();
+      const QY = BY(HY.core, YY);
+      return HY.core = qY(QY), QY
     }
 
-    function Bp(pp) {
-      if (null === Tp) return pp();
-      const op = Tp.optional,
-        gp = Dp((0, Zp.i)((pp => {
-          const gp = () => {
-              pp()
+    function yY(YY) {
+      if (null === HY) return YY();
+      const QY = HY.optional,
+        bY = BY((0, lY.h)((YY => {
+          const bY = () => {
+              YY()
             },
-            zp = () => {
-              (0, Zp.p)((0, Zp.i)((pp => {
-                const op = () => {
-                  const gp = Tp?.core;
-                  if (void 0 === gp) return void pp();
-                  const zp = () => {
-                    Tp?.core === gp ? pp() : op()
+            vY = () => {
+              (0, lY.t)((0, lY.h)((YY => {
+                const QY = () => {
+                  const bY = HY?.core;
+                  if (void 0 === bY) return void YY();
+                  const vY = () => {
+                    HY?.core === bY ? YY() : QY()
                   };
-                  (0, Zp.p)(gp, zp, zp)
+                  (0, lY.t)(bY, vY, vY)
                 };
-                op()
-              })), gp, gp)
+                QY()
+              })), bY, bY)
             };
-          (0, Zp.p)(op, zp, zp)
-        })), pp);
-      return Tp.optional = Op(gp), gp
+          (0, lY.t)(QY, vY, vY)
+        })), YY);
+      return HY.optional = qY(bY), bY
     }
 
-    function Ip() {
-      return null !== Tp
+    function pY() {
+      return null !== HY
     }
   },
-  9293: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
+  9438: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY
     });
-    var Zp = gp(3341);
-    const Tp = {
-      bloxd_wasm: () => "55fdb021467d36a07712fe136c0c80dd0450a34a7ddfbc2abb48f78265fb37f5",
-      bloxd_wasm_client: () => "8b297022599d52e29b8a0d0980090f094ec2b07948c0bc5fdf5a21e1d25d6d3f",
-      bloxd_wasm_workers: () => "c770fd42c79efd6c4991b154ecafdf0518e2b3d77e6a84784d0b0d9820e5495d",
-      bloxd_wasm_models: () => "bdffb2cbeabc3ab55c8806f78f63bd530efe0a0e94623504f59264f7709959f5",
-      bloxd_wasm_webgpu: () => "de6d6369c90d8911c865893bc37a0280d65b1999a747bd9f334eec26275447ed",
-      bloxd_wasm_webgl: () => "982aa9c3cfbd6ed204b778535cbf7a698dfa5a72cd138f4f6082a9ec21672dc2",
-      bloxd_wasm_webgl1: () => "4615864545992fbf9bfaa5170ecb052cb228af9577d0c8e233dfa3d6a8ad4355",
-      bloxd_wasm_replay: () => "ccf207f8bf8ca12e5243cdec6b380199b3904725f065ef2e84bebcb11c1d97b0",
-      bloxd_wasm_recorder: () => "b770fe20fb1b1280c1317ce4816e5b769992031aeb79ec90f9af6d4b883cf9d4",
-      bloxd_wasm_anim: () => "4939c3a337ccc020cdf13410737fe79f04ccd8b257bee4916a4f5997c01599bb",
-      bloxd_wasm_textures: () => "cf1858202e8af4636fc6726370d503264042a1758c31a35f28da180be60b8ea6",
-      bloxd_wasm_shader_pack: () => "9bc3d7b9a6a557d2fc0a5196a839697ff6e186b74e20ed04c7ad59eeae0d9070"
+    var lY = bY(3230);
+    const HY = {
+      bloxd_wasm: () => "7f3573e9f7afb2acc6caf120b21c301267375724720917da1b7d4b5d4a507a3c",
+      bloxd_wasm_client: () => "b1922ffd6621a4bdfc5eba8176433a765fd6a90e0c07f00b5903cbfb80a43d92",
+      bloxd_wasm_workers: () => "09ce7ac5f10604816afc4d1c358e313dc81cc176bea6b865bd32d2f5e6919482",
+      bloxd_wasm_models: () => "f6fdaacc81b87fcad534b8ad013367032a7ab86194ccbe669c3a9b5bdff185c0",
+      bloxd_wasm_webgpu: () => "ad528ce1cc5e237aa43b21e66ed3cc1c26e70c2652a358ce0f4f09b3c03e5844",
+      bloxd_wasm_webgl: () => "5d7fb9495aa4c42817a1f5df99d92aa647bff4db45f9b4c4164509f4d5b57581",
+      bloxd_wasm_webgl1: () => "9897639cdbff287b19f3d7158671449eda890a2a49f13d5d451035707a3c8673",
+      bloxd_wasm_replay: () => "c110ba8ebef9c6e368bf946fd3b7972f562da29c4bd2e9e930434cde319a9837",
+      bloxd_wasm_recorder: () => "e5c9f1ee3f6ed8b915104df993984debe2790995d152e3edbf2787257da970d9",
+      bloxd_wasm_anim: () => "4100e1505bc1179a4f171de0a8090658374565b9556afc282f0edfcb6e80649e",
+      bloxd_wasm_textures: () => "aeb95a1281ad2e0a85565344bd0b5321c2fb4d9e9564df7be27b8e6c495e7bd9",
+      bloxd_wasm_shader_pack: () => "3229dd24b229d54bc5e00b51770ceec933bc2c2591f16cfc04138bdfbad33aff"
     };
-    var zp = gp(7247);
+    var vY = bY(7289);
 
-    function Op(pp, op) {
-      const gp = Object.prototype.hasOwnProperty.call(Tp, pp) ? Tp[pp]() : void 0;
-      if (void 0 !== gp) return {
-        sha256: gp,
+    function qY(YY, QY) {
+      const bY = Object.prototype.hasOwnProperty.call(HY, YY) ? HY[YY]() : void 0;
+      if (void 0 !== bY) return {
+        sha256: bY,
         onMismatch: () => {
-          (0, zp.q)(pp, op)
+          (0, vY.m)(YY, QY)
         },
         onReloaded: () => {
-          (0, zp.q)(pp, "reload")
+          (0, vY.m)(YY, "reload")
         }
       };
-      throw new Zp.g(`${pp} has no release digest, so this build refuses it`)
+      throw new lY.k(`${YY} has no release digest, so this build refuses it`)
     }
   },
-  43010: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip,
-      e: () => lp,
-      g: () => Bp,
-      h: () => ap
+  43246: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => pY,
+      c: () => ZY,
+      g: () => yY,
+      h: () => VY
     });
-    var Zp = gp(3347),
-      Tp = gp(3341),
-      zp = gp(43018);
-    const Op = new Map;
-    let Dp = null;
+    var lY = bY(3236),
+      HY = bY(3230),
+      vY = bY(43250);
+    const qY = new Map;
+    let BY = null;
 
-    function ap(pp) {
-      const op = pp.url();
-      Op.set(op.href, {
-        url: op,
-        replace: !0 === Op.get(op.href)?.replace
+    function VY(YY) {
+      const QY = YY.url();
+      qY.set(QY.href, {
+        url: QY,
+        replace: !0 === qY.get(QY.href)?.replace
       })
     }
 
-    function Bp(pp) {
-      const op = pp.url();
-      (0, zp.g)(op), Op.set(op.href, {
-        url: op,
+    function yY(YY) {
+      const QY = YY.url();
+      (0, vY.k)(QY), qY.set(QY.href, {
+        url: QY,
         replace: !0
       })
     }
 
-    function Ip() {
-      let pp = 0;
+    function pY() {
+      let YY = 0;
       for (const {
-          url: op,
-          replace: gp
+          url: QY,
+          replace: bY
         }
-        of Op.values())(0, zp.f)(op, gp) && pp++;
+        of qY.values())(0, vY.h)(QY, bY) && YY++;
       return {
-        due: Op.size - pp,
-        filledBefore: pp
+        due: qY.size - YY,
+        filledBefore: YY
       }
     }
 
-    function lp() {
-      return Dp ??= async function() {
-        const pp = {
+    function ZY() {
+      return BY ??= async function() {
+        const YY = {
           downloaded: 0,
           failed: 0
         };
-        for (const [gp, {
-            url: Dp,
-            replace: ap
-          }] of [...Op])
-          if ((0, zp.f)(Dp, ap)) Op.delete(gp);
+        for (const [bY, {
+            url: BY,
+            replace: VY
+          }] of [...qY])
+          if ((0, vY.h)(BY, VY)) qY.delete(bY);
           else {
             try {
-              await (0, Tp.E)(Dp, {
+              await (0, HY.E)(BY, {
                 priority: "low",
-                cache: ap ? "reload" : "default",
+                cache: VY ? "reload" : "default",
                 keep: !1
               })
-            } catch (op) {
-              console.warn(`Bloxd wasm: ${gp} didn't download for the HTTP cache: its next load takes its copy again: ${(0,Zp.h)(op)}`), pp.failed++;
+            } catch (QY) {
+              console.warn(`Bloxd wasm: ${bY} didn't download for the HTTP cache: its next load takes its copy again: ${(0,lY.h)(QY)}`), YY.failed++;
               continue
             }
-            Op.delete(gp), (0, zp.m)(Dp, ap), pp.downloaded++
-          } return pp
+            qY.delete(bY), (0, vY.q)(BY, VY), YY.downloaded++
+          } return YY
       }().finally((() => {
-        Dp = null
-      })), Dp
+        BY = null
+      })), BY
     }
   },
-  43018: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => lp,
-      f: () => Cp,
-      g: () => jp,
-      j: () => bp,
-      m: () => ip
+  43250: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => ZY,
+      h: () => FY,
+      k: () => CY,
+      m: () => fY,
+      q: () => xY
     });
-    const Zp = "bloxd-wasmDownloaded",
-      Tp = "bloxd-wasmFilled",
-      zp = 12;
+    const lY = "bloxd-wasmDownloaded",
+      HY = "bloxd-wasmFilled",
+      vY = 12;
 
-    function Op(pp) {
-      return pp.pathname.slice(pp.pathname.lastIndexOf("/") + 1)
+    function qY(YY) {
+      return YY.pathname.slice(YY.pathname.lastIndexOf("/") + 1)
     }
 
-    function Dp(pp) {
+    function BY(YY) {
       try {
         if ("undefined" === typeof localStorage) return null;
-        const op = JSON.parse(localStorage.getItem(pp) ?? "[]");
-        return Array.isArray(op) ? op.filter((pp => "string" === typeof pp)) : []
-      } catch (op) {
-        return console.warn(`Bloxd wasm: the record ${pp} could not be read: taking it as empty`, op), null
+        const QY = JSON.parse(localStorage.getItem(YY) ?? "[]");
+        return Array.isArray(QY) ? QY.filter((YY => "string" === typeof YY)) : []
+      } catch (QY) {
+        return console.warn(`Bloxd wasm: the record ${YY} could not be read: taking it as empty`, QY), null
       }
     }
 
-    function ap(pp, op, gp) {
+    function VY(YY, QY, bY) {
       try {
-        localStorage.setItem(pp, JSON.stringify(op.slice(-zp)))
-      } catch (Zp) {
-        console.warn(`Bloxd wasm: ${gp}`, Zp)
+        localStorage.setItem(YY, JSON.stringify(QY.slice(-vY)))
+      } catch (lY) {
+        console.warn(`Bloxd wasm: ${bY}`, lY)
       }
     }
 
-    function Bp(pp, op) {
-      return pp.filter((pp => pp !== op))
+    function yY(YY, QY) {
+      return YY.filter((YY => YY !== QY))
     }
 
-    function Ip(pp, op, gp) {
-      const Zp = Dp(pp);
-      null !== Zp && ap(pp, [...Bp(Zp, op), op], gp)
+    function pY(YY, QY, bY) {
+      const lY = BY(YY);
+      null !== lY && VY(YY, [...yY(lY, QY), QY], bY)
     }
 
-    function lp(pp) {
-      return function(pp, op) {
-        return Dp(pp)?.includes(Op(op)) ?? !1
-      }(Zp, pp)
+    function ZY(YY) {
+      return function(YY, QY) {
+        return BY(YY)?.includes(qY(QY)) ?? !1
+      }(lY, YY)
     }
 
-    function bp(pp) {
-      Ip(Zp, Op(pp), `${Op(pp)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
+    function fY(YY) {
+      pY(lY, qY(YY), `${qY(YY)} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`)
     }
 
-    function jp(pp) {
-      const op = Dp(Zp),
-        gp = Op(pp);
-      !0 === op?.includes(gp) && ap(Zp, Bp(op, gp), `${gp} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
+    function CY(YY) {
+      const QY = BY(lY),
+        bY = qY(YY);
+      !0 === QY?.includes(bY) && VY(lY, yY(QY, bY), `${bY} could not be dropped from the record of downloads: a later join asks the HTTP cache for it`)
     }
 
-    function qp(pp, op) {
-      return op ? `${Op(pp)}#replace` : Op(pp)
+    function oY(YY, QY) {
+      return QY ? `${qY(YY)}#replace` : qY(YY)
     }
 
-    function Cp(pp, op) {
-      return Dp(Tp)?.includes(qp(pp, op)) ?? !1
+    function FY(YY, QY) {
+      return BY(HY)?.includes(oY(YY, QY)) ?? !1
     }
 
-    function ip(pp, op) {
-      Ip(Tp, qp(pp, op), `${Op(pp)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), bp(pp)
+    function xY(YY, QY) {
+      pY(HY, oY(YY, QY), `${qY(YY)} could not be recorded as downloaded for the HTTP cache: a later session may download it again`), fY(YY)
     }
   },
-  43008: (pp, op, gp) => {
-    gp.d(op, {
-      g: () => cp,
-      e: () => Hp,
-      h: () => Gp,
-      l: () => Xp
+  43240: (YY, QY, bY) => {
+    bY.d(QY, {
+      i: () => WY,
+      e: () => NY,
+      j: () => tY,
+      m: () => iY
     });
-    var Zp = gp(3347),
-      Tp = gp(3341),
-      zp = gp(3350),
-      Op = gp(43010),
-      Dp = gp(43018),
-      ap = gp(7247);
-    const Bp = Reflect.apply,
-      Ip = "undefined" === typeof Worker ? void 0 : Worker,
-      lp = Ip?.prototype.postMessage,
-      bp = Ip?.prototype.terminate,
-      jp = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
-      qp = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
-      Cp = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
-      ip = function() {
+    var lY = bY(3236),
+      HY = bY(3230),
+      vY = bY(3242),
+      qY = bY(43246),
+      BY = bY(43250),
+      VY = bY(7289);
+    const yY = Reflect.apply,
+      pY = "undefined" === typeof Worker ? void 0 : Worker,
+      ZY = pY?.prototype.postMessage,
+      fY = pY?.prototype.terminate,
+      CY = "undefined" === typeof EventTarget ? void 0 : EventTarget.prototype.addEventListener,
+      oY = "undefined" === typeof MessageEvent ? void 0 : Object.getOwnPropertyDescriptor(MessageEvent.prototype, "data")?.get,
+      FY = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype), "buffer").get,
+      xY = function() {
         try {
-          return (0, ap.g)(Ip, "Worker", !0) && (0, ap.g)(lp, "postMessage") && (0, ap.g)(bp, "terminate") && (0, ap.g)(Cp, "buffer") && void 0 !== jp && void 0 !== qp
+          return (0, VY.d)(pY, "Worker", !0) && (0, VY.d)(ZY, "postMessage") && (0, VY.d)(fY, "terminate") && (0, VY.d)(FY, "buffer") && void 0 !== CY && void 0 !== oY
         } catch {
           return !1
         }
       }();
-    let Up = !1;
+    let KY = !1;
 
-    function rp() {
-      return ip && !Up
+    function eY() {
+      return xY && !KY
     }
-    class dp {
+    class DY {
       worker = null;
       failed = !1;
       constructor() {
-        if (rp()) try {
-          this.worker = vp(), Bp(jp, this.worker, ["error", () => {
+        if (eY()) try {
+          this.worker = AY(), yY(CY, this.worker, ["error", () => {
             this.failed = !0
           }])
         } catch {
@@ -568,125 +568,125 @@ export const modules = {
         }
       }
       take() {
-        const pp = this.worker;
-        if (this.worker = null, null !== pp && this.failed) throw Bp(bp, pp, []), new Error("it did not run");
-        return pp
+        const YY = this.worker;
+        if (this.worker = null, null !== YY && this.failed) throw yY(fY, YY, []), new Error("it did not run");
+        return YY
       }
       stop() {
-        const pp = this.worker;
-        this.worker = null, null !== pp && Bp(bp, pp, [])
+        const YY = this.worker;
+        this.worker = null, null !== YY && yY(fY, YY, [])
       }
     }
-    class Vp {
+    class GY {
       decoded;
       worker;
       reject;
-      constructor(pp, op, gp, Op, Dp) {
+      constructor(YY, QY, bY, qY, BY) {
         try {
-          this.worker = Dp?.take() ?? vp()
-        } catch (Ip) {
-          throw Up = !0, new Error(`The zstd decoder's worker did not start: ${(0,Zp.h)(Ip)}`)
+          this.worker = BY?.take() ?? AY()
+        } catch (pY) {
+          throw KY = !0, new Error(`The zstd decoder's worker did not start: ${(0,lY.h)(pY)}`)
         }
-        const ap = this.worker;
-        this.decoded = (0, zp.i)(((op, zp) => {
-          this.reject = zp;
-          const Dp = (pp, op) => {
-            Bp(jp, ap, [pp, op])
+        const VY = this.worker;
+        this.decoded = (0, vY.h)(((QY, vY) => {
+          this.reject = vY;
+          const BY = (YY, QY) => {
+            yY(CY, VY, [YY, QY])
           };
-          Dp("message", (pp => {
-            Op();
+          BY("message", (YY => {
+            qY();
             try {
-              const zp = Bp(qp, pp, []);
-              if (!0 === zp) op();
+              const vY = yY(oY, YY, []);
+              if (!0 === vY) QY();
               else {
-                if ("string" === typeof zp) throw zp.startsWith(Zp.e) && (Up = !0), new Error(zp);
-                gp(zp, Bp(Tp.s, zp, []))
+                if ("string" === typeof vY) throw vY.startsWith(lY.d) && (KY = !0), new Error(vY);
+                bY(vY, yY(HY.s, vY, []))
               }
-            } catch (Ip) {
-              zp(Ip)
+            } catch (pY) {
+              vY(pY)
             }
-          })), Dp("error", (() => {
-            Up = !0, zp(new Error("The zstd decoder's worker did not run"))
-          })), Dp("messageerror", (() => {
-            zp(new Error(`${pp}'s decoder sent a piece that could not be read`))
+          })), BY("error", (() => {
+            KY = !0, vY(new Error("The zstd decoder's worker did not run"))
+          })), BY("messageerror", (() => {
+            vY(new Error(`${YY}'s decoder sent a piece that could not be read`))
           }))
-        })), (0, Tp.Q)(this.decoded), Bp(lp, ap, [
-          [pp, op]
+        })), (0, HY.V)(this.decoded), yY(ZY, VY, [
+          [YY, QY]
         ])
       }
-      push(pp) {
-        Bp(lp, this.worker, [pp, [Bp(Cp, pp, [])]])
+      push(YY) {
+        yY(ZY, this.worker, [YY, [yY(FY, YY, [])]])
       }
       end() {
-        Bp(lp, this.worker, [null])
+        yY(ZY, this.worker, [null])
       }
       markWorkerFailed() {
-        Up = !0
+        KY = !0
       }
-      fail(pp) {
-        this.reject(pp), this.terminate()
+      fail(YY) {
+        this.reject(YY), this.terminate()
       }
       terminate() {
-        Bp(bp, this.worker, [])
+        yY(fY, this.worker, [])
       }
     }
 
-    function vp() {
-      if (globalThis.Worker !== Ip) throw new Error("Worker is not the one the page loaded with");
-      return new Worker(new URL(gp.p + gp.u(92), gp.b), {
+    function AY() {
+      if (globalThis.Worker !== pY) throw new Error("Worker is not the one the page loaded with");
+      return new Worker(new URL(bY.p + bY.u(92), bY.b), {
         name: "wasmZstdDecoder",
         type: "module"
       })
     }
-    const Sp = Reflect.apply,
-      Rp = ArrayBuffer,
-      Fp = "undefined" === typeof Response ? void 0 : Response,
-      Ap = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
-      yp = function() {
-        let pp;
-        void 0 !== Ap && new Ap({
+    const LY = Reflect.apply,
+      mY = ArrayBuffer,
+      PY = "undefined" === typeof Response ? void 0 : Response,
+      rY = "undefined" === typeof ReadableStream ? void 0 : ReadableStream,
+      jY = function() {
+        let YY;
+        void 0 !== rY && new rY({
           __proto__: null,
-          start(op) {
+          start(QY) {
             const {
-              enqueue: gp,
-              close: Zp,
-              error: Tp
-            } = Object.getPrototypeOf(op);
-            pp = {
-              enqueue: gp,
-              close: Zp,
-              error: Tp
+              enqueue: bY,
+              close: lY,
+              error: HY
+            } = Object.getPrototypeOf(QY);
+            YY = {
+              enqueue: bY,
+              close: lY,
+              error: HY
             }
           }
         }, {
           __proto__: null
         });
-        return pp
+        return YY
       }(),
-      sp = function() {
+      cY = function() {
         try {
-          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== yp && (0, ap.g)(Fp, "Response", !0) && (0, ap.g)(Ap, "ReadableStream", !0) && (0, ap.g)(yp.enqueue, "enqueue") && (0, ap.g)(yp.close, "close") && (0, ap.g)(yp.error, "error") && (0, ap.g)(Tp.Y, "body") && (0, ap.g)(Tp.J, "getReader") && (0, ap.g)(Tp.U, "read")
+          return "undefined" !== typeof WebAssembly && "function" === typeof WebAssembly.compileStreaming && void 0 !== jY && (0, VY.d)(PY, "Response", !0) && (0, VY.d)(rY, "ReadableStream", !0) && (0, VY.d)(jY.enqueue, "enqueue") && (0, VY.d)(jY.close, "close") && (0, VY.d)(jY.error, "error") && (0, VY.d)(HY.Z, "body") && (0, VY.d)(HY.L, "getReader") && (0, VY.d)(HY.Y, "read")
         } catch {
           return !1
         }
       }();
-    async function Jp(pp, op, gp, Op, Dp, ap, Bp) {
-      const Ip = new Rp(op),
+    async function hY(YY, QY, bY, qY, BY, VY, yY) {
+      const pY = new mY(QY),
         {
-          controller: lp,
-          compiled: bp
-        } = function(pp) {
+          controller: ZY,
+          compiled: fY
+        } = function(YY) {
           try {
-            let pp;
-            const op = new Ap({
+            let YY;
+            const QY = new rY({
                 __proto__: null,
-                start(op) {
-                  pp = op
+                start(QY) {
+                  YY = QY
                 }
               }, {
                 __proto__: null
               }),
-              gp = new Fp(op, {
+              bY = new PY(QY, {
                 __proto__: null,
                 headers: {
                   __proto__: null,
@@ -694,233 +694,233 @@ export const modules = {
                 }
               });
             return {
-              controller: pp,
-              compiled: (0, Tp.Q)((0, Tp.v)((0, Tp.eb)(gp)))
+              controller: YY,
+              compiled: (0, HY.V)((0, HY.w)((0, HY.cb)(bY)))
             }
-          } catch (op) {
-            throw new Error(`${pp} could not be streamed into a compile: ${(0,Zp.h)(op)}`)
+          } catch (QY) {
+            throw new Error(`${YY} could not be streamed into a compile: ${(0,lY.h)(QY)}`)
           }
-        }(pp),
+        }(YY),
         {
-          enqueue: jp,
-          close: qp,
-          error: Cp
-        } = yp,
-        ip = pp => {
+          enqueue: CY,
+          close: oY,
+          error: FY
+        } = jY,
+        xY = YY => {
           try {
-            Sp(Cp, lp, [pp])
+            LY(FY, ZY, [YY])
           } catch {}
         };
-      let Up = 0;
-      const rp = (gp, Zp) => {
-        if (Up + Zp > op) throw new Error(`${pp} decoded past its module's ${op} bytes`);
-        Sp(Tp.Z, new Tp.k(Ip), [new Tp.k(gp), Up]);
+      let KY = 0;
+      const eY = (bY, lY) => {
+        if (KY + lY > QY) throw new Error(`${YY} decoded past its module's ${QY} bytes`);
+        LY(HY._, new HY.l(pY), [new HY.l(bY), KY]);
         try {
-          Sp(jp, lp, [new Tp.k(Ip, Up, Zp)])
+          LY(CY, ZY, [new HY.l(pY, KY, lY)])
         } catch {}
-        Up += Zp
+        KY += lY
       };
-      let dp, vp;
+      let DY, AY;
       try {
-        dp = new Vp(pp, op, rp, Op, Bp)
-      } catch (Mp) {
-        throw ip(Mp), Mp
+        DY = new GY(YY, QY, eY, qY, yY)
+      } catch (gY) {
+        throw xY(gY), gY
       }
-      const sp = pp => {
-        dp.fail(pp), void 0 !== vp && Lp(vp)
+      const cY = YY => {
+        DY.fail(YY), void 0 !== AY && wY(AY)
       };
-      let Jp = !1;
-      gp.addEventListener("abort", (() => {
-        Jp && dp.markWorkerFailed(), sp(new Error(`${pp} stalled`))
+      let hY = !1;
+      bY.addEventListener("abort", (() => {
+        hY && DY.markWorkerFailed(), cY(new Error(`${YY} stalled`))
       }), {
         once: !0
-      }), (0, zp.p)(bp, (() => {}), sp);
+      }), (0, vY.t)(fY, (() => {}), cY);
       try {
-        let ap;
+        let VY;
         try {
-          ap = await fetch(pp, {
-            signal: gp
+          VY = await fetch(YY, {
+            signal: bY
           })
-        } catch (Mp) {
-          throw new Error(`Fetching ${pp} failed: ${(0,Zp.h)(Mp)}`)
+        } catch (gY) {
+          throw new Error(`Fetching ${YY} failed: ${(0,lY.h)(gY)}`)
         }
         const {
-          ok: Bp,
-          status: Ip,
-          body: lp
-        } = function(pp, op) {
+          ok: yY,
+          status: pY,
+          body: ZY
+        } = function(YY, QY) {
           try {
             const {
-              ok: pp,
-              status: gp
-            } = op;
+              ok: YY,
+              status: bY
+            } = QY;
             return {
-              ok: pp,
-              status: gp,
-              body: Sp(Tp.Y, op, [])
+              ok: YY,
+              status: bY,
+              body: LY(HY.Z, QY, [])
             }
           } catch {
-            throw new Error(`${pp} came in a response a page script made`)
+            throw new Error(`${YY} came in a response a page script made`)
           }
-        }(pp, ap);
-        if (!Bp) throw new Error(`Fetching ${pp} failed: HTTP ${Ip}`);
-        Op();
-        const bp = Sp(Tp.J, lp, []);
-        vp = bp;
-        const jp = () => {
-          Lp(bp)
+        }(YY, VY);
+        if (!yY) throw new Error(`Fetching ${YY} failed: HTTP ${pY}`);
+        qY();
+        const fY = LY(HY.L, ZY, []);
+        AY = fY;
+        const CY = () => {
+          wY(fY)
         };
-        for ((0, zp.p)(dp.decoded, jp, jp);;) {
-          let op;
+        for ((0, vY.t)(DY.decoded, CY, CY);;) {
+          let QY;
           try {
-            op = await Sp(Tp.U, bp, [])
-          } catch (Mp) {
-            throw new Error(`Downloading ${pp} failed: ${(0,Zp.h)(Mp)}`)
+            QY = await LY(HY.Y, fY, [])
+          } catch (gY) {
+            throw new Error(`Downloading ${YY} failed: ${(0,lY.h)(gY)}`)
           }
-          if (op.done) break;
-          Op(), dp.push(op.value)
+          if (QY.done) break;
+          qY(), DY.push(QY.value)
         }
-        if (Jp = !0, dp.end(), await dp.decoded, Dp(), Up !== op) throw new Error(`${pp} ended before its module did`)
-      } catch (Mp) {
-        throw ip(Mp), sp(Mp), Mp
+        if (hY = !0, DY.end(), await DY.decoded, BY(), KY !== QY) throw new Error(`${YY} ended before its module did`)
+      } catch (gY) {
+        throw xY(gY), cY(gY), gY
       }
-      dp.terminate();
+      DY.terminate();
       try {
-        Sp(qp, lp, [])
+        LY(oY, ZY, [])
       } catch {}
-      const kp = await bp;
-      return void 0 !== ap && await (0, Tp.t)(pp, new Tp.k(Ip), {
-        sha256: ap.sha256,
+      const dY = await fY;
+      return void 0 !== VY && await (0, HY.t)(YY, new HY.l(pY), {
+        sha256: VY.sha256,
         onMismatch: () => {}
-      }), kp
+      }), dY
     }
 
-    function Lp(pp) {
+    function wY(YY) {
       try {
-        (0, Tp.Q)(pp.cancel())
+        (0, HY.V)(YY.cancel())
       } catch {}
     }
-    const kp = ".zst.bin",
-      Mp = 1e3;
-    let np = !1;
+    const dY = ".zst.bin",
+      gY = 1e3;
+    let zY = !1;
 
-    function Xp() {
-      np = !0
+    function iY() {
+      zY = !0
     }
-    let mp = null;
+    let uY = null;
 
-    function Wp(pp) {
-      return mp ??= function() {
-        const pp = new Map,
-          op = "bloxd_wasm_webgpu:6038716,bloxd_wasm_webgl:6406588,bloxd_wasm_webgl1:5250949,bloxd_wasm_workers:222745,bloxd_wasm_models:479530,bloxd_wasm_client:3865244";
-        for (const gp of op?.split(",") ?? []) {
-          const [op = "", Zp] = gp.split(":"), Tp = Number(Zp);
-          Number.isInteger(Tp) && Tp > 0 && pp.set(op, Tp)
+    function OY(YY) {
+      return uY ??= function() {
+        const YY = new Map,
+          QY = "bloxd_wasm_webgpu:6039630,bloxd_wasm_webgl:6407309,bloxd_wasm_webgl1:5251671,bloxd_wasm_workers:222769,bloxd_wasm_models:479770,bloxd_wasm_client:3865815";
+        for (const bY of QY?.split(",") ?? []) {
+          const [QY = "", lY] = bY.split(":"), HY = Number(lY);
+          Number.isInteger(HY) && HY > 0 && YY.set(QY, HY)
         }
-        return pp
-      }(), mp.get(pp)
+        return YY
+      }(), uY.get(YY)
     }
-    async function cp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const ap = Wp(pp.name);
-      if (void 0 === ap) return Pp(await Hp(pp, op, gp), "cold-wasm");
-      const Bp = sp && !np ? new dp : null;
-      let Ip;
+    async function WY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const VY = OY(YY.name);
+      if (void 0 === VY) return UY(await NY(YY, QY, bY), "cold-wasm");
+      const yY = cY && !zY ? new DY : null;
+      let pY;
       try {
-        if ((0, Dp.d)(pp.url()) && await async function(pp) {
-            const op = new AbortController;
-            let gp;
-            const Zp = (0, zp.i)((pp => {
-              gp = setTimeout((() => {
-                op.abort(), pp(null)
-              }), Mp)
+        if ((0, BY.e)(YY.url()) && await async function(YY) {
+            const QY = new AbortController;
+            let bY;
+            const lY = (0, vY.h)((YY => {
+              bY = setTimeout((() => {
+                QY.abort(), YY(null)
+              }), gY)
             }));
             try {
-              const gp = fetch(pp.href, {
+              const bY = fetch(YY.href, {
                   cache: "only-if-cached",
                   mode: "same-origin",
-                  signal: op.signal
+                  signal: QY.signal
                 }),
-                Op = await (0, zp.n)([gp, Zp]);
-              return !!Op?.ok && ((0, Tp.Q)(Op.body.cancel()), !0)
+                qY = await (0, vY.q)([bY, lY]);
+              return !!qY?.ok && ((0, HY.V)(qY.body.cancel()), !0)
             } catch {
               return !1
             } finally {
-              clearTimeout(gp)
+              clearTimeout(bY)
             }
-          }(pp.url())) return Bp?.stop(), await async function(pp, op, gp, Tp) {
-          let zp = !1;
-          const Dp = gp && {
-            sha256: gp.sha256,
+          }(YY.url())) return yY?.stop(), await async function(YY, QY, bY, HY) {
+          let vY = !1;
+          const BY = bY && {
+            sha256: bY.sha256,
             onMismatch: () => {
-              zp = !0
+              vY = !0
             }
           };
           try {
-            return Pp(await Hp(pp, Dp, {
-              ...Tp,
+            return UY(await NY(YY, BY, {
+              ...HY,
               reloadOnMismatch: !1
             }), "warm")
-          } catch (ap) {
-            const Dp = await Yp(pp, op, gp, null);
-            if (null === Dp) {
-              if (!zp) throw ap;
-              console.warn(`${(0,Zp.h)(ap)}: downloading it again past the HTTP cache`);
-              const op = await Hp(pp, gp, {
-                ...Tp,
+          } catch (VY) {
+            const BY = await IY(YY, QY, bY, null);
+            if (null === BY) {
+              if (!vY) throw VY;
+              console.warn(`${(0,lY.h)(VY)}: downloading it again past the HTTP cache`);
+              const QY = await NY(YY, bY, {
+                ...HY,
                 reload: !0
               });
-              return gp?.onReloaded?.(), Pp(op, "warm-reloaded")
+              return bY?.onReloaded?.(), UY(QY, "warm-reloaded")
             }
-            return console.warn(`${pp.url().href} from the HTTP cache failed: ${(0,Zp.h)(ap)}: loaded its copy instead`), (0, Op.g)(pp), Pp(Dp, zp ? "warm-refused" : "warm-broken")
+            return console.warn(`${YY.url().href} from the HTTP cache failed: ${(0,lY.h)(VY)}: loaded its copy instead`), (0, qY.g)(YY), UY(BY, vY ? "warm-refused" : "warm-broken")
           }
-        }(pp, ap, op, gp);
-        Ip = await Yp(pp, ap, op, Bp)
+        }(YY, VY, QY, bY);
+        pY = await IY(YY, VY, QY, yY)
       } finally {
-        Bp?.stop()
+        yY?.stop()
       }
-      return null !== Ip ? ((0, Op.h)(pp), Pp(Ip, "cold-worker")) : Pp(await Hp(pp, op, gp), "cold-wasm")
+      return null !== pY ? ((0, qY.h)(YY), UY(pY, "cold-worker")) : UY(await NY(YY, QY, bY), "cold-wasm")
     }
-    async function Gp(pp) {
-      const op = pp.url(),
-        gp = void 0 !== Wp(pp.name);
-      gp && (0, Dp.d)(op) || await (0, Tp.E)((gp ? wp(pp) : null) ?? op, {
+    async function tY(YY) {
+      const QY = YY.url(),
+        bY = void 0 !== OY(YY.name);
+      bY && (0, BY.e)(QY) || await (0, HY.E)((bY ? EY(YY) : null) ?? QY, {
         priority: "low",
         keep: !1
       })
     }
 
-    function wp(pp) {
-      return !np && sp && rp() ? `${pp.url().href}${kp}` : null
+    function EY(YY) {
+      return !zY && cY && eY() ? `${YY.url().href}${dY}` : null
     }
 
-    function Pp(pp, op) {
+    function UY(YY, QY) {
       return {
         __proto__: null,
-        module: pp,
-        path: op
+        module: YY,
+        path: QY
       }
     }
 
-    function Hp(pp, op, gp) {
-      return void 0 === Wp(pp.name) ? (0, Tp.A)(pp.url(), op, gp) : (0, Tp.A)(pp.url(), op, {
-        ...gp,
+    function NY(YY, QY, bY) {
+      return void 0 === OY(YY.name) ? (0, HY.B)(YY.url(), QY, bY) : (0, HY.B)(YY.url(), QY, {
+        ...bY,
         hideThen: !0,
         onDownloaded: () => {
-          (0, Dp.j)(pp.url()), gp.onDownloaded?.()
+          (0, BY.m)(YY.url()), bY.onDownloaded?.()
         }
       })
     }
-    async function Yp(pp, op, gp, zp) {
-      const Op = wp(pp);
-      if (null === Op) return null;
+    async function IY(YY, QY, bY, vY) {
+      const qY = EY(YY);
+      if (null === qY) return null;
       try {
-        return await (0, Tp.ab)(Op, ((pp, Zp, Tp) => Jp(Op, op, pp, Zp, Tp, gp, zp)))
-      } catch (Dp) {
-        return console.warn(`${(0,Zp.h)(Dp)}: loading ${pp.url().href} instead`), null
+        return await (0, HY.$)(qY, ((YY, lY, HY) => hY(qY, QY, YY, lY, HY, bY, vY)))
+      } catch (BY) {
+        return console.warn(`${(0,lY.h)(BY)}: loading ${YY.url().href} instead`), null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

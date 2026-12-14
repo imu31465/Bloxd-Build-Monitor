@@ -1,441 +1,441 @@
 export const id = 137;
 export const ids = [137];
 export const modules = {
-  7603: (pp, op, gp) => {
-    var Zp = gp(7610);
+  7643: (YY, QY, bY) => {
+    var lY = bY(7646);
 
-    function Tp() {}
+    function HY() {}
 
-    function zp() {}
-    zp.resetWarningCache = Tp, pp.exports = function() {
-      function pp(pp, op, gp, Tp, zp, Op) {
-        if (Op !== Zp) {
-          var Dp = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw Dp.name = "Invariant Violation", Dp
+    function vY() {}
+    vY.resetWarningCache = HY, YY.exports = function() {
+      function YY(YY, QY, bY, HY, vY, qY) {
+        if (qY !== lY) {
+          var BY = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw BY.name = "Invariant Violation", BY
         }
       }
 
-      function op() {
-        return pp
+      function QY() {
+        return YY
       }
-      pp.isRequired = pp;
-      var gp = {
-        array: pp,
-        bigint: pp,
-        bool: pp,
-        func: pp,
-        number: pp,
-        object: pp,
-        string: pp,
-        symbol: pp,
-        any: pp,
-        arrayOf: op,
-        element: pp,
-        elementType: pp,
-        instanceOf: op,
-        node: pp,
-        objectOf: op,
-        oneOf: op,
-        oneOfType: op,
-        shape: op,
-        exact: op,
-        checkPropTypes: zp,
-        resetWarningCache: Tp
+      YY.isRequired = YY;
+      var bY = {
+        array: YY,
+        bigint: YY,
+        bool: YY,
+        func: YY,
+        number: YY,
+        object: YY,
+        string: YY,
+        symbol: YY,
+        any: YY,
+        arrayOf: QY,
+        element: YY,
+        elementType: YY,
+        instanceOf: QY,
+        node: YY,
+        objectOf: QY,
+        oneOf: QY,
+        oneOfType: QY,
+        shape: QY,
+        exact: QY,
+        checkPropTypes: vY,
+        resetWarningCache: HY
       };
-      return gp.PropTypes = gp, gp
+      return bY.PropTypes = bY, bY
     }
   },
-  7600: (pp, op, gp) => {
-    pp.exports = gp(7603)()
+  7636: (YY, QY, bY) => {
+    YY.exports = bY(7643)()
   },
-  7610: pp => {
-    pp.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7646: YY => {
+    YY.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  37602: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      d: () => qp
+  37793: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY,
+      e: () => oY
     });
-    var Zp = gp(64),
-      Tp = gp(1840),
-      zp = gp(1521),
-      Op = gp(1962),
-      Dp = gp(6261),
-      ap = gp(7556),
-      Bp = gp(1607),
-      Ip = gp(1655),
-      lp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1776),
+      vY = bY(1517),
+      qY = bY(1914),
+      BY = bY(6173),
+      VY = bY(7588),
+      yY = bY(1587),
+      pY = bY(1621),
+      ZY = bY(1418);
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        loading: op,
-        schematics: gp,
-        onSchematicPicked: Zp,
-        selectedSchematicIdList: Tp = [],
-        disableAutoExport: ap
-      } = pp;
+        loading: QY,
+        schematics: bY,
+        onSchematicPicked: lY,
+        selectedSchematicIdList: HY = [],
+        disableAutoExport: VY
+      } = YY;
       const {
-        t: Bp
-      } = (0, zp.D)();
-      return (0, lp.jsxs)("div", {
+        t: yY
+      } = (0, vY.B)();
+      return (0, ZY.jsxs)("div", {
         className: "SchematicList",
-        children: [op && (0, lp.jsx)(Op.d, {}), !op && 0 === gp.length && (0, lp.jsx)("div", {
+        children: [QY && (0, ZY.jsx)(qY.d, {}), !QY && 0 === bY.length && (0, ZY.jsx)("div", {
           className: "NoSchematicsText",
-          children: Bp("worldBuilder:noSavedSchematic")
-        }), !op && gp.map((pp => (0, lp.jsx)(Dp.e, {
+          children: yY("worldBuilder:noSavedSchematic")
+        }), !QY && bY.map((YY => (0, ZY.jsx)(BY.f, {
           source: {
             type: "schematic",
-            schematic: pp
+            schematic: YY
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            Zp(pp)
+            lY(YY)
           },
-          isSelected: Tp.includes(pp.schematicId),
+          isSelected: HY.includes(YY.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: pp.isAutoExported && ap,
+          disabled: YY.isAutoExported && VY,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, pp.schematicId)))]
+        }, YY.schematicId)))]
       })
     }
 
-    function jp(pp) {
+    function CY(YY) {
       let {
-        ownedSchematics: op,
-        currentWorldSchematicId: gp,
-        onClose: Tp
-      } = pp;
+        ownedSchematics: QY,
+        currentWorldSchematicId: bY,
+        onClose: HY
+      } = YY;
       const {
-        t: Op
-      } = (0, zp.D)(), [Dp, jp] = (0, Zp.useState)(null);
-      return (0, lp.jsxs)("div", {
+        t: qY
+      } = (0, vY.B)(), [BY, CY] = (0, lY.useState)(null);
+      return (0, ZY.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === Dp && (0, lp.jsxs)(lp.Fragment, {
-          children: [(0, lp.jsx)(Ip.b, {
+        children: [null === BY && (0, ZY.jsxs)(ZY.Fragment, {
+          children: [(0, ZY.jsx)(pY.e, {
             role: "heading",
             "aria-level": 1,
-            children: Op("worldBuilder:schematicList")
-          }), (0, lp.jsxs)("div", {
+            children: qY("worldBuilder:schematicList")
+          }), (0, ZY.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, lp.jsx)("h2", {
+            children: [(0, ZY.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Op("worldBuilder:clickSchematicForOptions")
-            }), (0, lp.jsx)(Bp.b, {
+              children: qY("worldBuilder:clickSchematicForOptions")
+            }), (0, ZY.jsx)(yY.c, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, lp.jsx)(bp, {
+              children: (0, ZY.jsx)(fY, {
                 loading: !1,
-                schematics: op,
-                onSchematicPicked: pp => {
-                  jp(pp)
+                schematics: QY,
+                onSchematicPicked: YY => {
+                  CY(YY)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== Dp && (0, lp.jsx)(ap.l, {
-          schematic: Dp,
-          inSourceWorld: Dp.schematicId === gp,
-          onSchematicUpdate: pp => {
-            jp(pp)
+        }), null !== BY && (0, ZY.jsx)(VY.j, {
+          schematic: BY,
+          inSourceWorld: BY.schematicId === bY,
+          onSchematicUpdate: YY => {
+            CY(YY)
           },
           onClose: () => {
-            jp(null), Tp()
+            CY(null), HY()
           }
         })]
       })
     }
 
-    function qp(pp) {
+    function oY(YY) {
       let {
-        ownedSchematics: op,
-        currentWorldSchematicId: gp,
-        onClose: Zp
-      } = pp;
-      Tp.NotificationProvider.showCustomPopup({
-        body: pp => (0, lp.jsx)(jp, {
-          ownedSchematics: op,
-          currentWorldSchematicId: gp,
-          onClose: pp
+        ownedSchematics: QY,
+        currentWorldSchematicId: bY,
+        onClose: lY
+      } = YY;
+      HY.NotificationProvider.showCustomPopup({
+        body: YY => (0, ZY.jsx)(CY, {
+          ownedSchematics: QY,
+          currentWorldSchematicId: bY,
+          onClose: YY
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Zp,
+        onClose: lY,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  7537: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp
+  7568: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1875),
-      Op = gp(1962),
-      Dp = gp(5043),
-      ap = gp(848),
-      Bp = gp(4986),
-      Ip = gp(6288),
-      lp = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1813),
+      qY = bY(1914),
+      BY = bY(4969),
+      VY = bY(802),
+      yY = bY(4918),
+      pY = bY(6216),
+      ZY = bY(1418);
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        game: op
-      } = pp;
-      const gp = (0, ap.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Zp = (0, Bp.f)(op, gp),
-        bp = (0, Dp.c)(Zp),
-        jp = void 0 !== bp.blurhash;
-      return (0, lp.jsxs)("div", {
+        game: QY
+      } = YY;
+      const bY = (0, VY.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        lY = (0, yY.f)(QY, bY),
+        fY = (0, BY.e)(lY),
+        CY = void 0 !== fY.blurhash;
+      return (0, ZY.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [bp.isLoading && !jp && (0, lp.jsx)(Op.d, {
+        children: [fY.isLoading && !CY && (0, ZY.jsx)(qY.d, {
           loaderType: "Secondary"
-        }), !bp.failed && (null !== bp.src || jp) && (0, lp.jsx)("div", {
-          className: Tp()("SchematicImage", Ip.j, {
-            SchematicImageFadeIn: bp.fadeIn && !jp
+        }), !fY.failed && (null !== fY.src || CY) && (0, ZY.jsx)("div", {
+          className: HY()("SchematicImage", pY.j, {
+            SchematicImageFadeIn: fY.fadeIn && !CY
           }),
-          style: (0, Ip.f)(bp),
-          children: (0, lp.jsx)(Ip.c, {
-            image: bp
+          style: (0, pY.h)(fY),
+          children: (0, ZY.jsx)(pY.d, {
+            image: fY
           })
-        }), bp.failed && (0, lp.jsx)("div", {
+        }), fY.failed && (0, ZY.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, lp.jsx)(zp.e, {
+          children: (0, ZY.jsx)(vY.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7631: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ip
+  7664: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(7593),
-      Dp = gp(1962),
-      ap = gp(1521),
-      Bp = gp(5936),
-      Ip = gp(6059),
-      lp = gp(1875),
-      bp = gp(5942),
-      jp = gp(7634),
-      qp = gp(7642),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(7630),
+      BY = bY(1914),
+      VY = bY(1517),
+      yY = bY(5805),
+      pY = bY(5929),
+      ZY = bY(1813),
+      fY = bY(5811),
+      CY = bY(7667),
+      oY = bY(7670),
+      FY = bY(1418);
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        folderName: op,
-        onTexturePackUpdated: Tp,
-        disabled: ip = !1,
-        maxFileSizeMb: Up,
-        packOwner: rp
-      } = pp;
+        folderName: QY,
+        onTexturePackUpdated: HY,
+        disabled: xY = !1,
+        maxFileSizeMb: KY,
+        packOwner: eY
+      } = YY;
       const {
-        t: dp
-      } = (0, ap.D)(), [Vp, vp] = (0, Zp.useState)(!1), [Sp, Rp] = (0, Zp.useState)(null), [Fp, Ap] = (0, Zp.useState)(null), yp = (0, Zp.useRef)(null);
-      async function sp(pp) {
-        vp(!0);
+        t: DY
+      } = (0, VY.B)(), [GY, AY] = (0, lY.useState)(!1), [LY, mY] = (0, lY.useState)(null), [PY, rY] = (0, lY.useState)(null), jY = (0, lY.useRef)(null);
+      async function cY(YY) {
+        AY(!0);
         try {
-          const op = await (0, Bp.o)(pp);
-          if ("customGame" === rp && (0, Ip.h)(op)) return void Rp(dp(Ip.c));
-          if (void 0 !== Up) {
-            const pp = JSON.stringify(op).length / 1048576;
-            if (pp > Up) return void Rp(dp("customTexturePack:packTooBig", {
-              size: pp.toFixed(1),
-              max: Up
+          const QY = await (0, yY.o)(YY);
+          if ("customGame" === eY && (0, pY.p)(QY)) return void mY(DY(pY.e));
+          if (void 0 !== KY) {
+            const YY = JSON.stringify(QY).length / 1048576;
+            if (YY > KY) return void mY(DY("customTexturePack:packTooBig", {
+              size: YY.toFixed(1),
+              max: KY
             }))
           }
-          Rp(null), Ap(null), Tp(op), yp.current = op,
-            function(pp, op) {
-              const Zp = pp.modelOverrides;
-              Zp && Promise.all([gp.e(287), gp.e(286)]).then((() => gp(38626))).then((gp => {
+          mY(null), rY(null), HY(QY), jY.current = QY,
+            function(YY, QY) {
+              const lY = YY.modelOverrides;
+              lY && Promise.all([bY.e(287), bY.e(286)]).then((() => bY(38758))).then((bY => {
                 let {
-                  packDisplayName: Tp,
-                  refusedPackModels: zp,
-                  packModelSummary: Op
-                } = gp;
-                const Dp = Tp(pp.metaData);
-                op(Op(Dp, zp(Dp, Zp, !1)))
-              })).catch((pp => {
-                console.error("Checking the texture pack's models failed:", pp)
+                  packDisplayName: HY,
+                  refusedPackModels: vY,
+                  packModelSummary: qY
+                } = bY;
+                const BY = HY(YY.metaData);
+                QY(qY(BY, vY(BY, lY, !1)))
+              })).catch((YY => {
+                console.error("Checking the texture pack's models failed:", YY)
               }))
-            }(op, (pp => {
-              yp.current === op && Ap(pp)
+            }(QY, (YY => {
+              jY.current === QY && rY(YY)
             }))
-        } catch (op) {
-          if (op instanceof bp.d) {
-            const pp = "customTexturePack:invalidPack" !== op.translationKey || (0, qp.d)() ? op.translationKey : "customTexturePack:invalidPackZip";
-            Rp((0, jp.m)(dp, pp, op.params))
-          } else console.error("Couldn't read the texture pack", op), Rp(dp("customTexturePack:errorTitle"))
+        } catch (QY) {
+          if (QY instanceof fY.e) {
+            const YY = "customTexturePack:invalidPack" !== QY.translationKey || (0, oY.f)() ? QY.translationKey : "customTexturePack:invalidPackZip";
+            mY((0, CY.h)(DY, YY, QY.params))
+          } else console.error("Couldn't read the texture pack", QY), mY(DY("customTexturePack:errorTitle"))
         } finally {
-          vp(!1)
+          AY(!1)
         }
       }
       const {
-        getRootProps: Jp,
-        getInputProps: Lp,
-        isDragActive: kp,
-        open: Mp
-      } = (0, Op.d)({
-        onDrop: sp,
+        getRootProps: hY,
+        getInputProps: wY,
+        isDragActive: dY,
+        open: gY
+      } = (0, qY.e)({
+        onDrop: cY,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: ip
+        disabled: xY
       });
-      return (0, Cp.jsxs)("div", {
+      return (0, FY.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Cp.jsxs)("div", {
+        children: [(0, FY.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [dp("settingsMenu:customTextureWarning"), ".", (0, Cp.jsx)("br", {}), dp("settingsMenu:viewDocumentation"), ":", " ", (0, Cp.jsx)("a", {
+          children: [DY("settingsMenu:customTextureWarning"), ".", (0, FY.jsx)("br", {}), DY("settingsMenu:viewDocumentation"), ":", " ", (0, FY.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Sp && (0, Cp.jsxs)("div", {
+        }), LY && (0, FY.jsxs)("div", {
           className: "CustomTextureError",
-          children: [dp("general:error"), ": ", Sp]
-        }), Fp && (0, Cp.jsx)("div", {
+          children: [DY("general:error"), ": ", LY]
+        }), PY && (0, FY.jsx)("div", {
           className: "CustomTextureError",
-          children: Fp
-        }), (0, Cp.jsxs)("div", {
-          ...Jp({
-            className: zp()("CustomTextureFolderUpload", {
-              ActiveDrag: kp,
-              Disabled: ip
+          children: PY
+        }), (0, FY.jsxs)("div", {
+          ...hY({
+            className: vY()("CustomTextureFolderUpload", {
+              ActiveDrag: dY,
+              Disabled: xY
             })
           }),
-          children: [(0, Cp.jsx)("input", {
-            ...Lp({
+          children: [(0, FY.jsx)("input", {
+            ...wY({
               webkitdirectory: "true"
             })
-          }), Vp && (0, Cp.jsx)("div", {
+          }), GY && (0, FY.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Cp.jsx)(Dp.d, {})
-          }), !Vp && !kp && op && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+            children: (0, FY.jsx)(BY.d, {})
+          }), !GY && !dY && QY && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Cp.jsx)(lp.e, {
+              children: (0, FY.jsx)(ZY.e, {
                 name: "folder-image"
               })
-            }), (0, Cp.jsx)("div", {
+            }), (0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: op
+              children: QY
             })]
-          }), !Vp && (kp || !op) && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+          }), !GY && (dY || !QY) && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Cp.jsx)(lp.e, {
+              children: (0, FY.jsx)(ZY.e, {
                 name: "up-from-bracket"
               })
-            }), (0, Cp.jsx)("div", {
+            }), (0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: dp((0, qp.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: DY((0, oY.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Vp && (0, Cp.jsx)(qp.b, {
-            disabled: ip,
-            openFolderPicker: Mp,
-            onFiles: pp => {
-              sp(pp)
+          }), !GY && (0, FY.jsx)(oY.d, {
+            disabled: xY,
+            openFolderPicker: gY,
+            onFiles: YY => {
+              cY(YY)
             }
           })]
         })]
       })
     }
   },
-  7642: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip,
-      d: () => Bp
+  7670: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      f: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(1954),
-      zp = gp(1521),
-      Op = gp(106),
-      Dp = gp(5889),
-      ap = gp(1620);
+    var lY = bY(64),
+      HY = bY(1900),
+      vY = bY(1517),
+      qY = bY(105),
+      BY = bY(5767),
+      VY = bY(1418);
 
-    function Bp() {
-      return !(0, Op.isMobile)()
+    function yY() {
+      return !(0, qY.isMobile)()
     }
 
-    function Ip(pp) {
+    function pY(YY) {
       let {
-        disabled: op,
-        openFolderPicker: gp,
-        onFiles: Op
-      } = pp;
+        disabled: QY,
+        openFolderPicker: bY,
+        onFiles: qY
+      } = YY;
       const {
-        t: Ip
-      } = (0, zp.D)(), lp = (0, Zp.useRef)(null);
-      return (0, ap.jsxs)("div", {
+        t: pY
+      } = (0, vY.B)(), ZY = (0, lY.useRef)(null);
+      return (0, VY.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, ap.jsx)("input", {
-          ref: lp,
+        children: [(0, VY.jsx)("input", {
+          ref: ZY,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(pp) {
-            const op = Array.from(pp.target.files);
-            pp.target.value = "", Op(op)
+          onChange: function(YY) {
+            const QY = Array.from(YY.target.files);
+            YY.target.value = "", qY(QY)
           }
-        }), Bp() && (0, ap.jsx)(Tp.d, {
-          disabled: op,
-          onClick: gp,
-          children: Ip("general:chooseFolder")
-        }), (0, ap.jsx)(Tp.d, {
-          disabled: op,
+        }), yY() && (0, VY.jsx)(HY.e, {
+          disabled: QY,
+          onClick: bY,
+          children: pY("general:chooseFolder")
+        }), (0, VY.jsx)(HY.e, {
+          disabled: QY,
           onClick: () => {
-            (0, Dp.f)(lp.current)
+            (0, BY.e)(ZY.current)
           },
-          children: Ip("general:chooseZip")
+          children: pY("general:chooseZip")
         })]
       })
     }
   },
-  7625: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Cp,
-      f: () => ip
+  7660: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      e: () => xY
     });
-    var Zp = gp(5936),
-      Tp = gp(2994),
-      zp = gp(64),
-      Op = gp(1396),
-      Dp = gp.n(Op),
-      ap = gp(1607),
-      Bp = gp(1962),
-      Ip = gp(5932),
-      lp = gp(1840),
-      bp = gp(7631),
-      jp = gp(7646),
-      qp = gp(1620);
+    var lY = bY(5805),
+      HY = bY(2900),
+      vY = bY(64),
+      qY = bY(1391),
+      BY = bY.n(qY),
+      VY = bY(1587),
+      yY = bY(1914),
+      pY = bY(5796),
+      ZY = bY(1776),
+      fY = bY(7664),
+      CY = bY(7674),
+      oY = bY(1418);
 
-    function Cp() {
-      var pp;
-      const [, op] = (0, zp.useReducer)((pp => pp + 1), 0);
+    function FY() {
+      var YY;
+      const [, QY] = (0, vY.useReducer)((YY => YY + 1), 0);
 
-      function gp(pp) {
-        Ip.c.setFromJson(pp, "player");
-        const gp = Ip.c.saveTexturePack(),
-          Zp = Ip.c.toJson();
-        gp.then((pp => {
-          pp && (0, jp.b)(Zp)
-        })), op()
+      function bY(YY) {
+        pY.e.setFromJson(YY, "player");
+        const bY = pY.e.saveTexturePack(),
+          lY = pY.e.toJson();
+        bY.then((YY => {
+          YY && (0, CY.e)(lY)
+        })), QY()
       }
-      async function Op(pp) {
-        if (Ip.c.getId() !== pp.metaData.id) {
-          if (Ip.c.getId() === Tp.o.CUSTOM && Ip.c.getFromFolderName()) {
-            const pp = lp.NotificationProvider.showPromptPopup({
+      async function qY(YY) {
+        if (pY.e.getId() !== YY.metaData.id) {
+          if (pY.e.getId() === HY.n.CUSTOM && pY.e.getFromFolderName()) {
+            const YY = ZY.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -444,27 +444,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await pp.getResult()) return
+            if (!0 !== await YY.getResult()) return
           }
-          gp(pp)
+          bY(YY)
         }
       }
-      const Dp = Zp.b,
-        ap = [Dp, ...Object.values(Tp.o).filter((pp => pp !== Dp))];
-      return (0, qp.jsx)(qp.Fragment, {
-        children: (0, qp.jsxs)("div", {
+      const BY = lY.c,
+        VY = [BY, ...Object.values(HY.n).filter((YY => YY !== BY))];
+      return (0, oY.jsx)(oY.Fragment, {
+        children: (0, oY.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, qp.jsx)("div", {
+          children: [(0, oY.jsx)("div", {
             className: "TexturePackList",
-            children: ap.map((pp => (0, qp.jsx)(ip, {
-              id: pp,
-              isSelected: pp === Ip.c.getId(),
-              setSelected: Op
-            }, pp)))
-          }), Ip.c.getId() === Tp.o.CUSTOM && (0, qp.jsx)(bp.d, {
-            folderName: null !== (pp = Ip.c.getFromFolderName()) && void 0 !== pp ? pp : null,
-            onTexturePackUpdated: function(pp) {
-              gp(pp)
+            children: VY.map((YY => (0, oY.jsx)(xY, {
+              id: YY,
+              isSelected: YY === pY.e.getId(),
+              setSelected: qY
+            }, YY)))
+          }), pY.e.getId() === HY.n.CUSTOM && (0, oY.jsx)(fY.b, {
+            folderName: null !== (YY = pY.e.getFromFolderName()) && void 0 !== YY ? YY : null,
+            onTexturePackUpdated: function(YY) {
+              bY(YY)
             },
             packOwner: "player"
           })]
@@ -472,427 +472,427 @@ export const modules = {
       })
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        id: op,
-        isSelected: gp,
-        setSelected: Op,
-        disabled: Ip = !1
-      } = pp;
-      const [lp, bp] = (0, zp.useState)(!0), [jp, Cp] = (0, zp.useState)(""), [ip, Up] = (0, zp.useState)(""), [rp, dp] = (0, zp.useState)(""), Vp = (0, zp.useRef)({});
-      return (0, zp.useEffect)((() => {
-        (0, Zp.l)(op).then((pp => {
-          var op;
-          pp && (Vp.current = pp, bp(!1), Cp(Vp.current.metaData.name), Up(Vp.current.metaData.author), dp(null !== (op = Vp.current.metaData.previewImage) && void 0 !== op ? op : ""))
-        })).catch((pp => {
-          console.warn(`Failed to fetch texture pack ${op}`, pp)
+        id: QY,
+        isSelected: bY,
+        setSelected: qY,
+        disabled: pY = !1
+      } = YY;
+      const [ZY, fY] = (0, vY.useState)(!0), [CY, FY] = (0, vY.useState)(""), [xY, KY] = (0, vY.useState)(""), [eY, DY] = (0, vY.useState)(""), GY = (0, vY.useRef)({});
+      return (0, vY.useEffect)((() => {
+        (0, lY.k)(QY).then((YY => {
+          var QY;
+          YY && (GY.current = YY, fY(!1), FY(GY.current.metaData.name), KY(GY.current.metaData.author), DY(null !== (QY = GY.current.metaData.previewImage) && void 0 !== QY ? QY : ""))
+        })).catch((YY => {
+          console.warn(`Failed to fetch texture pack ${QY}`, YY)
         }))
-      }), [op]), (0, qp.jsxs)(ap.b, {
+      }), [QY]), (0, oY.jsxs)(VY.c, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Ip || void 0,
-        className: Dp()("TexturePack", {
-          Selected: gp,
-          Custom: op === Tp.o.CUSTOM,
-          Disabled: Ip
+        "aria-disabled": pY || void 0,
+        className: BY()("TexturePack", {
+          Selected: bY,
+          Custom: QY === HY.n.CUSTOM,
+          Disabled: pY
         }),
         onClick: () => {
-          lp || Ip || Op(Vp.current)
+          ZY || pY || qY(GY.current)
         },
-        children: [(0, qp.jsx)("div", {
+        children: [(0, oY.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: rp ? `url(${rp})` : void 0
+            backgroundImage: eY ? `url(${eY})` : void 0
           }
-        }), lp && (0, qp.jsx)("div", {
+        }), ZY && (0, oY.jsx)("div", {
           className: "TexturePackName",
-          children: (0, qp.jsx)(Bp.d, {})
-        }), !lp && jp && (0, qp.jsx)("div", {
+          children: (0, oY.jsx)(yY.d, {})
+        }), !ZY && CY && (0, oY.jsx)("div", {
           className: "TexturePackName",
-          children: jp
-        }), !lp && ip && (0, qp.jsx)("div", {
+          children: CY
+        }), !ZY && xY && (0, oY.jsx)("div", {
           className: "TexturePackAuthor",
-          children: ip
+          children: xY
         })]
       })
     }
   },
-  7634: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      i: () => Op,
-      m: () => zp
+  7667: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => BY,
+      e: () => qY,
+      h: () => vY
     });
-    var Zp = gp(5607);
-    const Tp = [pp => pp.strict ? "strict" : "nonStrict", pp => pp.program];
+    var lY = bY(5517);
+    const HY = [YY => YY.strict ? "strict" : "nonStrict", YY => YY.program];
 
-    function zp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Zp = {};
-      for (const Tp in gp) Zp[Tp] = `\0${Tp}\0`;
-      return pp(op, Zp).replace(/\0(\w+)\0/g, ((pp, op) => gp[op]))
+    function vY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const lY = {};
+      for (const HY in bY) lY[HY] = `\0${HY}\0`;
+      return YY(QY, lY).replace(/\0(\w+)\0/g, ((YY, QY) => bY[QY]))
     }
 
-    function Op(pp) {
-      return null === pp.file ? null : pp.line > 0 ? `${pp.file}:${pp.line}` : pp.file
+    function qY(YY) {
+      return null === YY.file ? null : YY.line > 0 ? `${YY.file}:${YY.line}` : YY.file
     }
 
-    function Dp(pp) {
-      const op = new Map(pp.map((pp => [ap(pp).join("."), pp])));
-      if (0 === op.size) return [];
-      const gp = Ip([...op.values()]);
-      return 0 === gp[0].length ? [] : gp
+    function BY(YY) {
+      const QY = new Map(YY.map((YY => [VY(YY).join("."), YY])));
+      if (0 === QY.size) return [];
+      const bY = pY([...QY.values()]);
+      return 0 === bY[0].length ? [] : bY
     }
 
-    function ap(pp) {
-      return Tp.map((op => op(pp)))
+    function VY(YY) {
+      return HY.map((QY => QY(YY)))
     }
-    const Bp = Tp.map((pp => new Set(Zp.d.map(pp)).size));
+    const yY = HY.map((YY => new Set(lY.g.map(YY)).size));
 
-    function Ip(pp) {
-      const op = Tp.map((op => new Set(pp.map(op)))),
-        gp = op.reduce(((pp, op) => pp * op.size), 1),
-        Zp = op.every(((pp, op) => 1 === pp.size || pp.size === Bp[op]));
-      if (gp === pp.length && Zp) return [Tp.filter(((pp, gp) => 1 === op[gp].size)).map((op => op(pp[0])))];
-      let zp = null;
-      for (let Op = 0; Op < Tp.length; Op++) {
-        if (1 === op[Op].size) continue;
-        const gp = lp(pp, Tp[Op]).flatMap(Ip);
-        (null === zp || gp.length < zp.length) && (zp = gp)
+    function pY(YY) {
+      const QY = HY.map((QY => new Set(YY.map(QY)))),
+        bY = QY.reduce(((YY, QY) => YY * QY.size), 1),
+        lY = QY.every(((YY, QY) => 1 === YY.size || YY.size === yY[QY]));
+      if (bY === YY.length && lY) return [HY.filter(((YY, bY) => 1 === QY[bY].size)).map((QY => QY(YY[0])))];
+      let vY = null;
+      for (let qY = 0; qY < HY.length; qY++) {
+        if (1 === QY[qY].size) continue;
+        const bY = ZY(YY, HY[qY]).flatMap(pY);
+        (null === vY || bY.length < vY.length) && (vY = bY)
       }
-      return zp
+      return vY
     }
 
-    function lp(pp, op) {
-      const gp = new Map;
-      for (const Tp of pp) {
-        var Zp;
-        const pp = op(Tp);
-        gp.set(pp, [...null !== (Zp = gp.get(pp)) && void 0 !== Zp ? Zp : [], Tp])
+    function ZY(YY, QY) {
+      const bY = new Map;
+      for (const HY of YY) {
+        var lY;
+        const YY = QY(HY);
+        bY.set(YY, [...null !== (lY = bY.get(YY)) && void 0 !== lY ? lY : [], HY])
       }
-      return [...gp.values()]
+      return [...bY.values()]
     }
   },
-  54967: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      runClientGameMessage: () => wp
+  55158: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      runClientGameMessage: () => EY
     });
-    var Zp = gp(3384),
-      Tp = gp(792),
-      zp = gp(3415),
-      Op = gp(1817),
-      Dp = gp(37602),
-      ap = gp(7593),
-      Bp = gp(1396),
-      Ip = gp.n(Bp),
-      lp = gp(64),
-      bp = gp(1840),
-      jp = gp(1954),
-      qp = gp(441),
-      Cp = gp(1521),
-      ip = gp(1875),
-      Up = gp(1607),
-      rp = gp(1655),
-      dp = gp(1620);
+    var lY = bY(3267),
+      HY = bY(753),
+      vY = bY(3302),
+      qY = bY(1765),
+      BY = bY(37793),
+      VY = bY(7630),
+      yY = bY(1391),
+      pY = bY.n(yY),
+      ZY = bY(64),
+      fY = bY(1776),
+      CY = bY(1900),
+      oY = bY(446),
+      FY = bY(1517),
+      xY = bY(1813),
+      KY = bY(1587),
+      eY = bY(1621),
+      DY = bY(1418);
 
-    function Vp(pp) {
+    function GY(YY) {
       let {
-        onFilePicked: op
-      } = pp;
+        onFilePicked: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, Cp.D)(), [Zp, Tp] = (0, lp.useState)(null), {
-        getRootProps: zp,
-        getInputProps: Op,
-        isDragActive: Dp
-      } = (0, ap.d)({
-        onDrop: pp => {
-          pp.length > 0 && Tp(pp[0])
+        t: bY
+      } = (0, FY.B)(), [lY, HY] = (0, ZY.useState)(null), {
+        getRootProps: vY,
+        getInputProps: qY,
+        isDragActive: BY
+      } = (0, VY.e)({
+        onDrop: YY => {
+          YY.length > 0 && HY(YY[0])
         },
         useFsAccessApi: !1
-      }), Bp = Zp && Zp.size > 1024 * qp.Xc;
-      return (0, dp.jsxs)("div", {
+      }), yY = lY && lY.size > 1024 * oY.cd;
+      return (0, DY.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, dp.jsxs)("div", {
-          ...zp({
-            className: Ip()("SchematicUpload", {
-              ActiveDrag: Dp
+        children: [(0, DY.jsxs)("div", {
+          ...vY({
+            className: pY()("SchematicUpload", {
+              ActiveDrag: BY
             })
           }),
-          children: [(0, dp.jsx)("input", {
-            ...Op({
+          children: [(0, DY.jsx)("input", {
+            ...qY({
               accept: ".bloxdschem"
             })
-          }), !Dp && Zp ? (0, dp.jsxs)(dp.Fragment, {
-            children: [(0, dp.jsx)("div", {
-              className: Ip()("SchematicUploadIcon", "Active", {
-                TooBig: Bp
+          }), !BY && lY ? (0, DY.jsxs)(DY.Fragment, {
+            children: [(0, DY.jsx)("div", {
+              className: pY()("SchematicUploadIcon", "Active", {
+                TooBig: yY
               }),
-              children: (0, dp.jsx)(ip.e, {
+              children: (0, DY.jsx)(xY.e, {
                 name: "file-lines"
               })
-            }), (0, dp.jsx)("div", {
+            }), (0, DY.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: Zp.name
+              children: lY.name
             })]
-          }) : (0, dp.jsxs)(dp.Fragment, {
-            children: [(0, dp.jsx)("div", {
+          }) : (0, DY.jsxs)(DY.Fragment, {
+            children: [(0, DY.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, dp.jsx)(ip.e, {
+              children: (0, DY.jsx)(xY.e, {
                 name: "up-from-bracket"
               })
-            }), (0, dp.jsx)("div", {
+            }), (0, DY.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: gp("worldBuilder:dragAFileHere")
+              children: bY("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, dp.jsx)(jp.m, {
-          disabled: Bp || !Zp,
+        }), (0, DY.jsx)(CY.n, {
+          disabled: yY || !lY,
           className: "SchematicUploadButton",
           onClick: () => {
-            !Bp && Zp && op(Zp)
+            !yY && lY && QY(lY)
           },
-          children: Bp ? gp("worldBuilder:fileTooBig", {
-            maxSizeKb: qp.Xc
-          }) : gp("worldBuilder:upload")
+          children: yY ? bY("worldBuilder:fileTooBig", {
+            maxSizeKb: oY.cd
+          }) : bY("worldBuilder:upload")
         })]
       })
     }
 
-    function vp(pp) {
+    function AY(YY) {
       let {
-        ownedSchematics: op,
-        onClose: gp,
-        onChosenPreset: Zp,
-        onChosenFile: Tp
-      } = pp;
+        ownedSchematics: QY,
+        onClose: bY,
+        onChosenPreset: lY,
+        onChosenFile: HY
+      } = YY;
       const {
-        t: zp
-      } = (0, Cp.D)();
-      return (0, dp.jsxs)(dp.Fragment, {
-        children: [(0, dp.jsx)(rp.b, {
+        t: vY
+      } = (0, FY.B)();
+      return (0, DY.jsxs)(DY.Fragment, {
+        children: [(0, DY.jsx)(eY.e, {
           role: "heading",
           "aria-level": 1,
-          children: zp("worldBuilder:loadSchematic")
-        }), (0, dp.jsxs)("div", {
+          children: vY("worldBuilder:loadSchematic")
+        }), (0, DY.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: [(0, dp.jsx)("h2", {
+          children: [(0, DY.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: zp("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, dp.jsx)(Up.b, {
+            children: vY("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, DY.jsx)(KY.c, {
             level: 2,
             className: "SchematicPopupSchematicListContainer",
-            children: (0, dp.jsx)(Dp.b, {
-              schematics: op,
-              onSchematicPicked: pp => {
-                Zp(pp.schematicId), gp()
+            children: (0, DY.jsx)(BY.c, {
+              schematics: QY,
+              onSchematicPicked: YY => {
+                lY(YY.schematicId), bY()
               },
               loading: !1,
               disableAutoExport: !0
             })
-          }), (0, dp.jsx)("h2", {
+          }), (0, DY.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: zp("worldBuilder:uploadNewSchematic")
-          }), (0, dp.jsx)(Vp, {
-            onFilePicked: async pp => {
+            children: vY("worldBuilder:uploadNewSchematic")
+          }), (0, DY.jsx)(GY, {
+            onFilePicked: async YY => {
               try {
-                await Tp(pp)
-              } catch (op) {
-                console.warn("Schematic upload failed", op)
+                await HY(YY)
+              } catch (QY) {
+                console.warn("Schematic upload failed", QY)
               } finally {
-                gp()
+                bY()
               }
             }
           })]
         })]
       })
     }
-    var Sp = gp(7556),
-      Rp = gp(2279),
-      Fp = gp(6499),
-      Ap = gp(421);
+    var LY = bY(7588),
+      mY = bY(2213),
+      PY = bY(6488),
+      rY = bY(425);
 
-    function yp(pp) {
-      var op;
+    function jY(YY) {
+      var QY;
       let {
-        ownedSchematics: gp,
-        onClose: Zp,
-        onChosenEdit: Tp,
-        onChosenNew: zp,
-        onChosenDownload: Op
-      } = pp;
+        ownedSchematics: bY,
+        onClose: lY,
+        onChosenEdit: HY,
+        onChosenNew: vY,
+        onChosenDownload: qY
+      } = YY;
       const {
-        t: ap
-      } = (0, Cp.D)(), [Bp, Ip] = (0, lp.useState)("choose"), [bp, qp] = (0, lp.useState)(null), [ip, Vp] = (0, lp.useState)(null);
-      return (0, dp.jsxs)(dp.Fragment, {
-        children: [(0, dp.jsx)(rp.b, {
+        t: VY
+      } = (0, FY.B)(), [yY, pY] = (0, ZY.useState)("choose"), [fY, oY] = (0, ZY.useState)(null), [xY, GY] = (0, ZY.useState)(null);
+      return (0, DY.jsxs)(DY.Fragment, {
+        children: [(0, DY.jsx)(eY.e, {
           role: "heading",
           "aria-level": 1,
-          children: ap("worldBuilder:saveSchematic")
-        }), (0, dp.jsxs)("div", {
+          children: VY("worldBuilder:saveSchematic")
+        }), (0, DY.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: ["choose" === Bp && (0, dp.jsxs)(dp.Fragment, {
-            children: [(0, dp.jsx)("h2", {
+          children: ["choose" === yY && (0, DY.jsxs)(DY.Fragment, {
+            children: [(0, DY.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: ap("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, dp.jsx)(Up.b, {
+              children: VY("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, DY.jsx)(KY.c, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, dp.jsx)(Dp.b, {
-                schematics: gp,
-                onSchematicPicked: pp => {
-                  qp(pp.schematicId), Vp("existing"), Ip("save")
+              children: (0, DY.jsx)(BY.c, {
+                schematics: bY,
+                onSchematicPicked: YY => {
+                  oY(YY.schematicId), GY("existing"), pY("save")
                 },
                 loading: !1,
                 disableAutoExport: !1
               })
-            }), (0, dp.jsx)("h2", {
+            }), (0, DY.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: ap("general:otherOptions")
-            }), (0, dp.jsxs)("div", {
+              children: VY("general:otherOptions")
+            }), (0, DY.jsxs)("div", {
               className: "OtherOptions",
-              children: [(0, dp.jsx)(jp.m, {
+              children: [(0, DY.jsx)(CY.n, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  Vp("new"), Ip("save")
+                  GY("new"), pY("save")
                 },
-                children: ap("worldBuilder:saveAsNewSchematic")
-              }), (0, dp.jsx)(jp.d, {
+                children: VY("worldBuilder:saveAsNewSchematic")
+              }), (0, DY.jsx)(CY.e, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  Vp("file"), Ip("save")
+                  GY("file"), pY("save")
                 },
-                children: ap("worldBuilder:downloadSchematic")
+                children: VY("worldBuilder:downloadSchematic")
               })]
             })]
-          }), "choose" !== Bp && (0, dp.jsx)(sp, {
-            type: ip,
-            ownedSchematics: gp,
-            onSubmit: (pp, op, gp) => {
-              "file" === ip ? Op(op, pp) : "new" === ip ? zp(op, gp, pp) : Tp(bp, op, gp, pp), Zp()
+          }), "choose" !== yY && (0, DY.jsx)(cY, {
+            type: xY,
+            ownedSchematics: bY,
+            onSubmit: (YY, QY, bY) => {
+              "file" === xY ? qY(QY, YY) : "new" === xY ? vY(QY, bY, YY) : HY(fY, QY, bY, YY), lY()
             },
             onBack: () => {
-              Ip("choose")
+              pY("choose")
             },
-            prepopName: "existing" === ip ? null === (op = gp.find((pp => pp.schematicId === bp))) || void 0 === op ? void 0 : op.name : null
+            prepopName: "existing" === xY ? null === (QY = bY.find((YY => YY.schematicId === fY))) || void 0 === QY ? void 0 : QY.name : null
           })]
         })]
       })
     }
 
-    function sp(pp) {
+    function cY(YY) {
       let {
-        type: op,
-        prepopName: gp,
-        ownedSchematics: Zp,
-        onSubmit: Tp,
-        onBack: zp
-      } = pp;
+        type: QY,
+        prepopName: bY,
+        ownedSchematics: lY,
+        onSubmit: HY,
+        onBack: vY
+      } = YY;
       const {
-        t: Op
-      } = (0, Cp.D)(), [Dp, ap] = (0, lp.useState)(""), [Bp, bp] = (0, lp.useState)(""), [qp, ip] = (0, lp.useState)(null), [Up, rp] = (0, lp.useState)(!0), Vp = pp => {
-        var Tp;
-        pp = null !== (Tp = pp) && void 0 !== Tp ? Tp : Dp;
-        const zp = (0, Ap.jb)(pp, "new" === op || "existing" === op && pp !== gp);
-        return zp ? (ip(Op(zp.translationKey, zp.params)), !1) : "new" === op && Zp.find((op => op.name === pp)) ? (ip(Op("worldBuilder:schematicAlreadyExists")), !1) : (ip(null), !0)
+        t: qY
+      } = (0, FY.B)(), [BY, VY] = (0, ZY.useState)(""), [yY, fY] = (0, ZY.useState)(""), [oY, xY] = (0, ZY.useState)(null), [KY, eY] = (0, ZY.useState)(!0), GY = YY => {
+        var HY;
+        YY = null !== (HY = YY) && void 0 !== HY ? HY : BY;
+        const vY = (0, rY.ob)(YY, "new" === QY || "existing" === QY && YY !== bY);
+        return vY ? (xY(qY(vY.translationKey, vY.params)), !1) : "new" === QY && lY.find((QY => QY.name === YY)) ? (xY(qY("worldBuilder:schematicAlreadyExists")), !1) : (xY(null), !0)
       };
-      return (0, dp.jsxs)("div", {
+      return (0, DY.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, dp.jsx)("h2", {
+        children: [(0, DY.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: Op("general:name")
-        }), (0, dp.jsx)(Rp.b, {
-          className: Ip()("SaveSchematicName", {
-            Error: qp
+          children: qY("general:name")
+        }), (0, DY.jsx)(mY.b, {
+          className: pY()("SaveSchematicName", {
+            Error: oY
           }),
-          forcedText: gp,
-          onValueChange: pp => {
-            ap(pp), Vp(pp)
+          forcedText: bY,
+          onValueChange: YY => {
+            VY(YY), GY(YY)
           },
-          placeholderText: Op("worldBuilder:schematicNamePlaceholder"),
-          maxLength: Ap.cb
-        }), (0, dp.jsx)("h2", {
-          className: Ip()("SaveSchematicError", {
-            Hidden: !qp
+          placeholderText: qY("worldBuilder:schematicNamePlaceholder"),
+          maxLength: rY.gb
+        }), (0, DY.jsx)("h2", {
+          className: pY()("SaveSchematicError", {
+            Hidden: !oY
           }),
-          children: qp
-        }), (0, dp.jsx)("h2", {
-          className: Ip()("SchematicPopupSubtitle", {
-            Hidden: "file" === op
+          children: oY
+        }), (0, DY.jsx)("h2", {
+          className: pY()("SchematicPopupSubtitle", {
+            Hidden: "file" === QY
           }),
-          children: Op("general:description")
-        }), (0, dp.jsx)(Rp.b, {
-          className: Ip()("SaveSchematicDescription", {
-            Hidden: "file" === op
+          children: qY("general:description")
+        }), (0, DY.jsx)(mY.b, {
+          className: pY()("SaveSchematicDescription", {
+            Hidden: "file" === QY
           }),
-          onValueChange: bp,
-          placeholderText: Op("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: Ap.$,
+          onValueChange: fY,
+          placeholderText: qY("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: rY.fb,
           useTextarea: !0
-        }), (0, dp.jsxs)("div", {
-          className: Ip()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === op
+        }), (0, DY.jsxs)("div", {
+          className: pY()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === QY
           }),
-          children: [(0, dp.jsx)(Fp.d, {
-            checked: Up,
-            onChange: pp => {
-              rp(pp.target.checked)
+          children: [(0, DY.jsx)(PY.c, {
+            checked: KY,
+            onChange: YY => {
+              eY(YY.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, dp.jsx)("h1", {
+          }), (0, DY.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: Op("existing" === op ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: qY("existing" === QY ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === op && (0, dp.jsx)("div", {
+        }), "existing" === QY && (0, DY.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: Op("worldBuilder:lobbyCodeWarning")
-        }), (0, dp.jsxs)("div", {
+          children: qY("worldBuilder:lobbyCodeWarning")
+        }), (0, DY.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, dp.jsx)(jp.m, {
+          children: [(0, DY.jsx)(CY.n, {
             className: "SaveSchematicButton",
             onClick: () => {
-              Vp() && Tp(Up, Dp, Bp)
+              GY() && HY(KY, BY, yY)
             },
-            children: Op("file" === op ? "general:download" : "general:save")
-          }), (0, dp.jsx)(jp.T, {
+            children: qY("file" === QY ? "general:download" : "general:save")
+          }), (0, DY.jsx)(CY.R, {
             className: "SaveSchematicButton",
-            onClick: zp,
-            children: Op("general:cancel")
+            onClick: vY,
+            children: qY("general:cancel")
           })]
         })]
       })
     }
-    var Jp = gp(2011),
-      Lp = gp(1574),
-      kp = gp(1446);
-    async function Mp(pp) {
-      var op;
-      let gp;
+    var hY = bY(1956),
+      wY = bY(1561),
+      dY = bY(1447);
+    async function gY(YY) {
+      var QY;
+      let bY;
       try {
-        const op = await kp.userContextManager.getCurrentUserContext();
-        gp = await Jp.d.makeSocialApiRequest("/social/get-custom-game-live-counts", op, {
-          schematicId: pp
+        const QY = await dY.userContextManager.getCurrentUserContext();
+        bY = await hY.c.makeSocialApiRequest("/social/get-custom-game-live-counts", QY, {
+          schematicId: YY
         })
-      } catch (zp) {
-        return console.warn("Couldn't count a custom game's players before saving over it", zp), !0
+      } catch (vY) {
+        return console.warn("Couldn't count a custom game's players before saving over it", vY), !0
       }
-      if (!((null === (op = gp) || void 0 === op ? void 0 : op.players) >= 1)) return !0;
-      const Zp = function(pp) {
+      if (!((null === (QY = bY) || void 0 === QY ? void 0 : QY.players) >= 1)) return !0;
+      const lY = function(YY) {
           let {
-            lobbies: op,
-            players: gp
-          } = pp;
-          return op > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : gp > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(gp),
-        Tp = (0, Cp.o)(Lp.f.get().getCurrentLanguageCode(), Zp);
-      return !0 === await bp.NotificationProvider.showPromptPopup({
+            lobbies: QY,
+            players: bY
+          } = YY;
+          return QY > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : bY > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(bY),
+        HY = (0, FY.p)(wY.g.get().getCurrentLanguageCode(), lY);
+      return !0 === await fY.NotificationProvider.showPromptPopup({
         icon: "rocket-launch",
-        title: Zp,
+        title: lY,
         textOpts: {
           title: {
-            lobbies: gp.lobbies.toLocaleString(Tp),
-            players: gp.players.toLocaleString(Tp)
+            lobbies: bY.lobbies.toLocaleString(HY),
+            players: bY.players.toLocaleString(HY)
           }
         },
         confirmText: "general:save",
@@ -902,245 +902,245 @@ export const modules = {
         middleScreenPopupContainerClassName: "GameUpdatePrompt"
       }).getResult()
     }
-    var np = gp(2611),
-      Xp = gp(1531),
-      mp = gp(2348),
-      Wp = gp(41652);
-    let cp = null;
+    var zY = bY(2547),
+      iY = bY(1521),
+      uY = bY(2297),
+      OY = bY(41874);
+    let WY = null;
 
-    function Gp(pp) {
-      np.gameBridge.send("sendChatMessage", {
-        dD: `//export ${pp}`,
+    function tY(YY) {
+      zY.gameBridge.send("sendChatMessage", {
+        vB: `//export ${YY}`,
         channelName: null
       })
     }
 
-    function wp(pp, op) {
-      if ("devDownloadJson" !== pp) ! function(pp, op) {
-        const gp = Xp.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Op.b)().websocketUrl);
-        let ap = !1;
-        const Bp = async (pp, op) => {
-          if (ap) return;
-          ap = !0;
+    function EY(YY, QY) {
+      if ("devDownloadJson" !== YY) ! function(YY, QY) {
+        const bY = iY.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, qY.e)().websocketUrl);
+        let VY = !1;
+        const yY = async (YY, QY) => {
+          if (VY) return;
+          VY = !0;
           const {
-            gameNameWithVariation: Zp,
-            lobbyName: Tp
-          } = (0, Op.b)(), Dp = {
-            gameNameWithVariation: Zp,
-            lobbyName: Tp
+            gameNameWithVariation: lY,
+            lobbyName: HY
+          } = (0, qY.e)(), BY = {
+            gameNameWithVariation: lY,
+            lobbyName: HY
           };
-          return await (0, kp.postJsonWithMetricsCookiesAndJsonResponse)(`${gp}/schematic/${pp}`, zp.l[pp].toBuffer({
-            ...Dp,
-            ...op
+          return await (0, dY.postJsonWithMetricsCookiesAndJsonResponse)(`${bY}/schematic/${YY}`, vY.i[YY].toBuffer({
+            ...BY,
+            ...QY
           }), {
             retries: 1
           })
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === pp) {
-          let pp = !1;
-          ! function(pp) {
+        if ("Plugin|WorldBuilder|SaveSchematic" === YY) {
+          let YY = !1;
+          ! function(YY) {
             let {
-              ownedSchematics: op,
-              onChosenDownload: gp,
-              onChosenEdit: Zp,
-              onChosenNew: Tp,
-              onClose: zp
-            } = pp;
-            bp.NotificationProvider.showCustomPopup({
-              body: pp => (0, dp.jsx)(yp, {
-                ownedSchematics: op,
-                onChosenDownload: gp,
-                onChosenEdit: Zp,
-                onChosenNew: Tp,
-                onClose: pp
+              ownedSchematics: QY,
+              onChosenDownload: bY,
+              onChosenEdit: lY,
+              onChosenNew: HY,
+              onClose: vY
+            } = YY;
+            fY.NotificationProvider.showCustomPopup({
+              body: YY => (0, DY.jsx)(jY, {
+                ownedSchematics: QY,
+                onChosenDownload: bY,
+                onChosenEdit: lY,
+                onChosenNew: HY,
+                onClose: YY
               }),
               middleScreenPopupClassName: "SchematicPopup",
-              onClose: zp,
+              onClose: vY,
               unlockPointerKey: "schematicSaverPopup"
             })
           }({
-            ownedSchematics: op,
-            onChosenDownload: (pp, op) => {
-              Bp("download-schematic", {
-                name: pp,
-                includeLobbyCode: op
-              }).then((op => {
+            ownedSchematics: QY,
+            onChosenDownload: (YY, QY) => {
+              yY("download-schematic", {
+                name: YY,
+                includeLobbyCode: QY
+              }).then((QY => {
                 let {
                   buffer: {
-                    data: gp
+                    data: bY
                   }
-                } = op;
-                const Tp = Zp.Tl.from(gp);
-                (0, mp.downloadBlob)(new Blob([Tp], {
+                } = QY;
+                const HY = lY.Sp.from(bY);
+                (0, uY.downloadBlob)(new Blob([HY], {
                   type: "application/octet-stream"
-                }), `${pp}.bloxdschem`)
+                }), `${YY}.bloxdschem`)
               }))
             },
             onClose: () => {
-              if (pp) return;
-              Bp("cancel", {})
+              if (YY) return;
+              yY("cancel", {})
             },
-            onChosenEdit: (op, gp, Zp, Tp) => {
-              const zp = {
-                schematicId: op,
-                name: gp,
-                description: Zp,
-                includeLobbyCode: Tp
+            onChosenEdit: (QY, bY, lY, HY) => {
+              const vY = {
+                schematicId: QY,
+                name: bY,
+                description: lY,
+                includeLobbyCode: HY
               };
-              pp = !0, Mp(op).then((pp => {
-                if (pp) Bp("save-to-profile", zp);
+              YY = !0, gY(QY).then((YY => {
+                if (YY) yY("save-to-profile", vY);
                 else {
-                  Bp("cancel", {})
+                  yY("cancel", {})
                 }
               }))
             },
-            onChosenNew: (pp, op, gp) => {
-              Bp("save-to-profile", {
+            onChosenNew: (YY, QY, bY) => {
+              yY("save-to-profile", {
                 schematicId: null,
-                name: pp,
-                description: op,
-                includeLobbyCode: gp
+                name: YY,
+                description: QY,
+                includeLobbyCode: bY
               })
             }
           })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === pp) ! function(pp) {
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === YY) ! function(YY) {
           let {
-            ownedSchematics: op,
-            onChosenFile: gp,
-            onChosenPreset: Zp,
-            onClose: Tp
-          } = pp;
-          bp.NotificationProvider.showCustomPopup({
-            body: pp => (0, dp.jsx)(vp, {
-              ownedSchematics: op,
-              onChosenFile: gp,
-              onChosenPreset: Zp,
-              onClose: pp
+            ownedSchematics: QY,
+            onChosenFile: bY,
+            onChosenPreset: lY,
+            onClose: HY
+          } = YY;
+          fY.NotificationProvider.showCustomPopup({
+            body: YY => (0, DY.jsx)(AY, {
+              ownedSchematics: QY,
+              onChosenFile: bY,
+              onChosenPreset: lY,
+              onClose: YY
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: Tp,
+            onClose: HY,
             unlockPointerKey: "schematicLoaderPopup"
           })
         }({
-          ownedSchematics: op,
-          onChosenFile: async pp => {
-            const op = Zp.Tl.from(await pp.arrayBuffer()),
+          ownedSchematics: QY,
+          onChosenFile: async YY => {
+            const QY = lY.Sp.from(await YY.arrayBuffer()),
               {
-                gameNameWithVariation: Tp,
-                lobbyName: Dp
-              } = (0, Op.b)();
-            await (0, kp.postBinaryWithMetricsCookiesAndCustomResponse)(`${gp}/schematic/upload-schematic`, zp.l["upload-schematic"].toBuffer({
-              gameNameWithVariation: Tp,
-              lobbyName: Dp,
-              schematic: op
+                gameNameWithVariation: HY,
+                lobbyName: BY
+              } = (0, qY.e)();
+            await (0, dY.postBinaryWithMetricsCookiesAndCustomResponse)(`${bY}/schematic/upload-schematic`, vY.i["upload-schematic"].toBuffer({
+              gameNameWithVariation: HY,
+              lobbyName: BY,
+              schematic: QY
             }), {
               retries: 1
-            }, kp.HttpPayloadType.json)
+            }, dY.HttpPayloadType.json)
           },
-          onChosenPreset: pp => {
-            Bp("load-from-profile", {
-              schematicId: pp
+          onChosenPreset: YY => {
+            yY("load-from-profile", {
+              schematicId: YY
             })
           },
           onClose: () => {
-            Bp("cancel", {})
+            yY("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ListSchematics" === pp)(0, Dp.d)({
-          ownedSchematics: Array.isArray(op) ? op : op.schematics,
-          currentWorldSchematicId: Array.isArray(op) ? null : op.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ListSchematics" === YY)(0, BY.e)({
+          ownedSchematics: Array.isArray(QY) ? QY : QY.schematics,
+          currentWorldSchematicId: Array.isArray(QY) ? null : QY.currentWorldSchematicId,
           onClose: () => {
-            Bp("cancel", {})
+            yY("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ExportWorld" === pp) {
-          var Ip;
-          const pp = null !== (Ip = op.schematic) && void 0 !== Ip ? Ip : op;
-          (0, Sp.n)({
-            schematic: pp,
-            inSourceWorld: pp.schematicId === op.currentWorldSchematicId,
-            presetGameCategory: (0, Wp.m)(),
+        else if ("Plugin|WorldBuilder|ExportWorld" === YY) {
+          var pY;
+          const YY = null !== (pY = QY.schematic) && void 0 !== pY ? pY : QY;
+          (0, LY.k)({
+            schematic: YY,
+            inSourceWorld: YY.schematicId === QY.currentWorldSchematicId,
+            presetGameCategory: (0, OY.l)(),
             onClose: () => {
-              Bp("cancel", {})
+              yY("cancel", {})
             }
           })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === pp) {
-          var lp;
-          if (!Array.isArray(op) || "string" !== typeof op[0] || "string" !== typeof op[1]) return;
-          const [pp, gp] = op;
-          if ((null === (lp = cp) || void 0 === lp ? void 0 : lp.token) === gp) return void(null !== cp.answer && Gp(cp.answer));
-          const Zp = {
-            token: gp,
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === YY) {
+          var ZY;
+          if (!Array.isArray(QY) || "string" !== typeof QY[0] || "string" !== typeof QY[1]) return;
+          const [YY, bY] = QY;
+          if ((null === (ZY = WY) || void 0 === ZY ? void 0 : ZY.token) === bY) return void(null !== WY.answer && tY(WY.answer));
+          const lY = {
+            token: bY,
             answer: null
           };
-          cp = Zp, Mp(pp).then((pp => {
-            Zp.answer = `${pp?Tp.q:Tp.o}${gp}`, Gp(Zp.answer)
+          WY = lY, gY(YY).then((YY => {
+            lY.answer = `${YY?HY.s:HY.q}${bY}`, tY(lY.answer)
           }))
-        } else console.error(`Unknown plugin message type ${pp}`)
-      }(pp, op);
+        } else console.error(`Unknown plugin message type ${YY}`)
+      }(YY, QY);
       else {
-        const pp = JSON.stringify(op.data, null, 2);
-        (0, mp.downloadBlob)(new Blob([pp], {
+        const YY = JSON.stringify(QY.data, null, 2);
+        (0, uY.downloadBlob)(new Blob([YY], {
           type: "application/json"
-        }), op.filename)
+        }), QY.filename)
       }
     }
   },
-  7649: (pp, op, gp) => {
-    function Zp(pp, op) {
-      return Op(pp, op)
+  7679: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      return qY(YY, QY)
     }
 
-    function Tp(pp, op) {
-      return Op(zp(pp), zp(op))
+    function HY(YY, QY) {
+      return qY(vY(YY), vY(QY))
     }
 
-    function zp(pp) {
-      var op, gp, Zp, Tp, zp;
+    function vY(YY) {
+      var QY, bY, lY, HY, vY;
       return {
-        textureOverrides: null !== (op = pp.textureOverrides) && void 0 !== op ? op : {},
-        modelOverrides: null !== (gp = pp.modelOverrides) && void 0 !== gp ? gp : {},
-        skyBoxes: null !== (Zp = pp.skyBoxes) && void 0 !== Zp ? Zp : {},
-        customCss: null !== (Tp = pp.customCss) && void 0 !== Tp ? Tp : {
+        textureOverrides: null !== (QY = YY.textureOverrides) && void 0 !== QY ? QY : {},
+        modelOverrides: null !== (bY = YY.modelOverrides) && void 0 !== bY ? bY : {},
+        skyBoxes: null !== (lY = YY.skyBoxes) && void 0 !== lY ? lY : {},
+        customCss: null !== (HY = YY.customCss) && void 0 !== HY ? HY : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (zp = pp.animations) && void 0 !== zp ? zp : {}
+        animations: null !== (vY = YY.animations) && void 0 !== vY ? vY : {}
       }
     }
 
-    function Op(pp, op) {
-      if (pp === op) return !0;
-      if ("object" !== typeof pp || "object" !== typeof op || null === pp || null === op || Array.isArray(pp) !== Array.isArray(op)) return !1;
-      const gp = pp,
-        Zp = op,
-        Tp = Object.keys(gp);
-      return Tp.length === Object.keys(Zp).length && Tp.every((pp => Object.prototype.hasOwnProperty.call(Zp, pp) && Op(gp[pp], Zp[pp])))
+    function qY(YY, QY) {
+      if (YY === QY) return !0;
+      if ("object" !== typeof YY || "object" !== typeof QY || null === YY || null === QY || Array.isArray(YY) !== Array.isArray(QY)) return !1;
+      const bY = YY,
+        lY = QY,
+        HY = Object.keys(bY);
+      return HY.length === Object.keys(lY).length && HY.every((YY => Object.prototype.hasOwnProperty.call(lY, YY) && qY(bY[YY], lY[YY])))
     }
-    gp.d(op, {
-      b: () => Tp,
-      c: () => Zp
+    bY.d(QY, {
+      d: () => HY,
+      h: () => lY
     })
   },
-  7646: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op,
-      e: () => Dp
+  7674: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      f: () => BY
     });
-    var Zp = gp(2994),
-      Tp = gp(7649);
-    let zp = null;
+    var lY = bY(2900),
+      HY = bY(7679);
+    let vY = null;
 
-    function Op(pp) {
-      zp = {
-        pack: pp.metaData.id === Zp.e ? null : pp
+    function qY(YY) {
+      vY = {
+        pack: YY.metaData.id === lY.c ? null : YY
       }
     }
 
-    function Dp(pp) {
-      return !(null === zp || !(0, Tp.c)(zp.pack, pp)) && (zp = null, !0)
+    function BY(YY) {
+      return !(null === vY || !(0, HY.h)(vY.pack, YY)) && (vY = null, !0)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

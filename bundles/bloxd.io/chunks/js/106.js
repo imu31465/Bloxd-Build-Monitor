@@ -1,402 +1,402 @@
 export const id = 106;
 export const ids = [106];
 export const modules = {
-  9452: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      AdinPlaySdkAdaptor: () => Lp
+  9600: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      AdinPlaySdkAdaptor: () => wY
     });
-    var Zp = gp(1808),
-      Tp = gp(399),
-      zp = gp(1506),
-      Op = gp(942),
-      Dp = gp(5724),
-      ap = gp(5727);
+    var lY = bY(1763),
+      HY = bY(410),
+      vY = bY(1497),
+      qY = bY(916),
+      BY = bY(5628),
+      VY = bY(5636);
 
-    function Bp(pp) {
-      let op = 0;
-      pp("addEventListener", 2, ((pp, gp) => {
-        if (!gp) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === pp.gdprApplies && (0, Dp.noteNoGdprChoiceComing)();
-        const Zp = function(pp) {
-          const op = "useractioncomplete" === pp.eventStatus || "tcloaded" === pp.eventStatus && !!pp.tcString;
-          return pp.gdprApplies && op ? ap.b.every((op => !0 === pp.purpose.consents[op])) : null
-        }(pp);
-        if (null === Zp) return;
-        const Tp = ++op;
-        if (!Zp) return void(0, Dp.updateAnalyticsConsent)(!1);
-        const zp = window.__tcfapi;
-        zp ? zp("getNonIABVendorConsents", 2, ((pp, gp) => {
-          var Zp;
-          Tp === op && (0, Dp.updateAnalyticsConsent)(gp && !0 === (null === (Zp = pp.nonIabVendorConsents) || void 0 === Zp ? void 0 : Zp[5]))
+    function yY(YY) {
+      let QY = 0;
+      YY("addEventListener", 2, ((YY, bY) => {
+        if (!bY) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === YY.gdprApplies && (0, BY.noteNoGdprChoiceComing)();
+        const lY = function(YY) {
+          const QY = "useractioncomplete" === YY.eventStatus || "tcloaded" === YY.eventStatus && !!YY.tcString;
+          return YY.gdprApplies && QY ? VY.b.every((QY => !0 === YY.purpose.consents[QY])) : null
+        }(YY);
+        if (null === lY) return;
+        const HY = ++QY;
+        if (!lY) return void(0, BY.updateAnalyticsConsent)(!1);
+        const vY = window.__tcfapi;
+        vY ? vY("getNonIABVendorConsents", 2, ((YY, bY) => {
+          var lY;
+          HY === QY && (0, BY.updateAnalyticsConsent)(bY && !0 === (null === (lY = YY.nonIabVendorConsents) || void 0 === lY ? void 0 : lY[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    var Ip = gp(923),
-      lp = gp(5862),
-      bp = gp(2007);
+    var pY = bY(898),
+      ZY = bY(5752),
+      fY = bY(1951);
 
-    function jp(pp) {
-      const op = Array.isArray(pp) ? pp.flat(2)[0] : void 0;
-      if ("string" !== typeof op) return "";
-      const gp = op.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
-      return Ip.l.test(gp) ? gp : ""
+    function CY(YY) {
+      const QY = Array.isArray(YY) ? YY.flat(2)[0] : void 0;
+      if ("string" !== typeof QY) return "";
+      const bY = QY.trim().toLowerCase().replace(/^[a-z]+:\/\//, "").split(/[/?#:]/)[0].replace(/^www\./, "");
+      return pY.j.test(bY) ? bY : ""
     }
 
-    function qp(pp) {
-      return "number" === typeof pp && Number.isSafeInteger(pp) && pp >= 0 ? pp : 0
+    function oY(YY) {
+      return "number" === typeof YY && Number.isSafeInteger(YY) && YY >= 0 ? YY : 0
     }
 
-    function Cp(pp) {
-      var op, gp, Zp;
-      const Tp = "string" === typeof pp ? pp : "",
-        zp = "" === Tp ? null : null !== (op = null === (gp = document.getElementById(Tp)) || void 0 === gp ? void 0 : gp.closest(`[${lp.b}]`)) && void 0 !== op ? op : null,
-        Op = null !== (Zp = null === zp || void 0 === zp ? void 0 : zp.getAttribute(lp.b)) && void 0 !== Zp ? Zp : "";
+    function FY(YY) {
+      var QY, bY, lY;
+      const HY = "string" === typeof YY ? YY : "",
+        vY = "" === HY ? null : null !== (QY = null === (bY = document.getElementById(HY)) || void 0 === bY ? void 0 : bY.closest(`[${ZY.d}]`)) && void 0 !== QY ? QY : null,
+        qY = null !== (lY = null === vY || void 0 === vY ? void 0 : vY.getAttribute(ZY.d)) && void 0 !== lY ? lY : "";
       return {
-        placement: Ip.n.test(Op) ? Op : "",
-        adUnit: ((null === zp || void 0 === zp ? void 0 : zp.id) || Tp).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, Ip.fb)
+        placement: pY.m.test(qY) ? qY : "",
+        adUnit: ((null === vY || void 0 === vY ? void 0 : vY.id) || HY).replace(/[^A-Za-z0-9_.-]/g, "_").slice(0, pY.V)
       }
     }
-    class ip {
+    class xY {
       constructor() {
         this.counts = new Map
       }
-      add(pp) {
-        const op = JSON.stringify(pp),
-          gp = this.counts.get(op);
-        void 0 === gp ? (this.counts.set(op, {
-          count: pp,
+      add(YY) {
+        const QY = JSON.stringify(YY),
+          bY = this.counts.get(QY);
+        void 0 === bY ? (this.counts.set(QY, {
+          count: YY,
           ads: 1
-        }), this.counts.size >= 20 && this.send()) : gp.ads = Math.min(gp.ads + 1, Ip.bb)
+        }), this.counts.size >= 20 && this.send()) : bY.ads = Math.min(bY.ads + 1, pY.T)
       }
       send() {
         for (const {
-            count: pp,
-            ads: op
+            count: YY,
+            ads: QY
           }
-          of this.counts.values())(0, bp.reportClientAnalyticsEvent)({
+          of this.counts.values())(0, fY.reportClientAnalyticsEvent)({
           type: "adAdvertiser",
-          ...pp,
-          count: op
+          ...YY,
+          count: QY
         });
         this.counts.clear()
       }
     }
 
-    function Up(pp, op) {
-      return gp => {
+    function KY(YY, QY) {
+      return bY => {
         try {
-          op(gp)
-        } catch (Zp) {
-          console.error(`AD: couldn't count ${pp}`, Zp)
+          QY(bY)
+        } catch (lY) {
+          console.error(`AD: couldn't count ${YY}`, lY)
         }
       }
     }
 
-    function rp(pp, op, gp) {
-      let Zp = 0,
-        Tp = null;
-      const zp = () => {
-        Tp = null;
-        const Op = op();
-        "function" === typeof(null === Op || void 0 === Op ? void 0 : Op.push) ? Op.push(gp): ++Zp < 120 ? Tp = setTimeout(zp, 1e3) : console.warn(`AD: no ${pp} to count ads from`)
+    function eY(YY, QY, bY) {
+      let lY = 0,
+        HY = null;
+      const vY = () => {
+        HY = null;
+        const qY = QY();
+        "function" === typeof(null === qY || void 0 === qY ? void 0 : qY.push) ? qY.push(bY): ++lY < 120 ? HY = setTimeout(vY, 1e3) : console.warn(`AD: no ${YY} to count ads from`)
       };
-      return zp(), () => {
-        null !== Tp && clearTimeout(Tp)
+      return vY(), () => {
+        null !== HY && clearTimeout(HY)
       }
     }
 
-    function dp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const op = new ip;
-      let gp = !1;
-      const Zp = Up("a Prebid win", (pp => {
-          gp || function(pp, op) {
-            var gp;
-            pp.add({
-              ...Cp(null === op || void 0 === op ? void 0 : op.adUnitCode),
+    function DY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const QY = new xY;
+      let bY = !1;
+      const lY = KY("a Prebid win", (YY => {
+          bY || function(YY, QY) {
+            var bY;
+            YY.add({
+              ...FY(null === QY || void 0 === QY ? void 0 : QY.adUnitCode),
               source: "prebid",
-              advertiserDomain: jp(null === op || void 0 === op || null === (gp = op.meta) || void 0 === gp ? void 0 : gp.advertiserDomains),
+              advertiserDomain: CY(null === QY || void 0 === QY || null === (bY = QY.meta) || void 0 === bY ? void 0 : bY.advertiserDomains),
               gptAdvertiserId: 0,
               gptOrderId: 0
             })
-          }(op, pp)
+          }(QY, YY)
         })),
-        Tp = Up("a GPT render", (pp => {
-          gp || function(pp, op) {
-            var gp, Zp, Tp, zp;
-            !1 === (null === op || void 0 === op ? void 0 : op.isEmpty) && pp.add({
-              ...Cp(null === (gp = op.slot) || void 0 === gp || null === (Zp = gp.getSlotElementId) || void 0 === Zp ? void 0 : Zp.call(gp)),
+        HY = KY("a GPT render", (YY => {
+          bY || function(YY, QY) {
+            var bY, lY, HY, vY;
+            !1 === (null === QY || void 0 === QY ? void 0 : QY.isEmpty) && YY.add({
+              ...FY(null === (bY = QY.slot) || void 0 === bY || null === (lY = bY.getSlotElementId) || void 0 === lY ? void 0 : lY.call(bY)),
               source: "gpt",
-              advertiserDomain: jp(null === (Tp = op.slot) || void 0 === Tp || null === (zp = Tp.getTargeting) || void 0 === zp ? void 0 : zp.call(Tp, "hb_adomain")),
-              gptAdvertiserId: qp(op.advertiserId),
-              gptOrderId: qp(op.campaignId)
+              advertiserDomain: CY(null === (HY = QY.slot) || void 0 === HY || null === (vY = HY.getTargeting) || void 0 === vY ? void 0 : vY.call(HY, "hb_adomain")),
+              gptAdvertiserId: oY(QY.advertiserId),
+              gptOrderId: oY(QY.campaignId)
             })
-          }(op, pp)
+          }(QY, YY)
         })),
-        zp = rp("pbjs.que", (() => {
-          var op;
-          return null === (op = pp.pbjs) || void 0 === op ? void 0 : op.que
-        }), Up("Prebid's wins: no listener", (() => {
-          var op, gp;
-          null === (op = pp.pbjs) || void 0 === op || null === (gp = op.onEvent) || void 0 === gp || gp.call(op, "bidWon", Zp)
+        vY = eY("pbjs.que", (() => {
+          var QY;
+          return null === (QY = YY.pbjs) || void 0 === QY ? void 0 : QY.que
+        }), KY("Prebid's wins: no listener", (() => {
+          var QY, bY;
+          null === (QY = YY.pbjs) || void 0 === QY || null === (bY = QY.onEvent) || void 0 === bY || bY.call(QY, "bidWon", lY)
         }))),
-        Op = rp("googletag.cmd", (() => {
-          var op;
-          return null === (op = pp.googletag) || void 0 === op ? void 0 : op.cmd
-        }), Up("GPT's renders: no listener", (() => {
-          var op, gp, Zp, zp;
-          null === (op = pp.googletag) || void 0 === op || null === (gp = op.pubads) || void 0 === gp || null === (Zp = (zp = gp.call(op)).addEventListener) || void 0 === Zp || Zp.call(zp, "slotRenderEnded", Tp)
+        qY = eY("googletag.cmd", (() => {
+          var QY;
+          return null === (QY = YY.googletag) || void 0 === QY ? void 0 : QY.cmd
+        }), KY("GPT's renders: no listener", (() => {
+          var QY, bY, lY, vY;
+          null === (QY = YY.googletag) || void 0 === QY || null === (bY = QY.pubads) || void 0 === bY || null === (lY = (vY = bY.call(QY)).addEventListener) || void 0 === lY || lY.call(vY, "slotRenderEnded", HY)
         }))),
-        Dp = setInterval((() => {
-          op.send()
+        BY = setInterval((() => {
+          QY.send()
         }), 3e5),
-        ap = (0, bp.onFlushingClientAnalyticsEvents)((() => {
-          op.send()
+        VY = (0, fY.onFlushingClientAnalyticsEvents)((() => {
+          QY.send()
         }));
       return () => {
-        gp || (gp = !0, zp(), Op(), clearInterval(Dp), ap(), op.send())
+        bY || (bY = !0, vY(), qY(), clearInterval(BY), VY(), QY.send())
       }
     }
-    var Vp = gp(7274),
-      vp = gp(7282),
-      Sp = gp(2318);
-    const Rp = "data-preroll-unseen";
+    var GY = bY(7322),
+      AY = bY(7330),
+      LY = bY(2280);
+    const mY = "data-preroll-unseen";
 
-    function Fp() {
-      const pp = document.getElementById(Vp.f);
-      if (null === pp) return () => {};
-      let op = !1,
-        gp = null;
-      const Zp = () => {
-          if (op) return;
-          ! function(pp) {
-            const op = pp.ownerDocument.defaultView;
-            if (null === op) return;
-            const gp = (pp, Zp) => {
-              const Tp = Zp * (0, vp.i)(pp, op),
-                zp = Tp < vp.j;
-              zp !== pp.hasAttribute(Rp) && (zp ? pp.setAttribute(Rp, "") : pp.removeAttribute(Rp));
-              for (const op of pp.children) gp(op, Tp)
+    function PY() {
+      const YY = document.getElementById(GY.j);
+      if (null === YY) return () => {};
+      let QY = !1,
+        bY = null;
+      const lY = () => {
+          if (QY) return;
+          ! function(YY) {
+            const QY = YY.ownerDocument.defaultView;
+            if (null === QY) return;
+            const bY = (YY, lY) => {
+              const HY = lY * (0, AY.d)(YY, QY),
+                vY = HY < AY.f;
+              vY !== YY.hasAttribute(mY) && (vY ? YY.setAttribute(mY, "") : YY.removeAttribute(mY));
+              for (const QY of YY.children) bY(QY, HY)
             };
-            gp(pp, 1)
-          }(pp);
-          const Tp = null !== pp.firstElementChild && function() {
-            if ((0, Sp.f)()) return !0;
-            const pp = (0, Sp.d)();
-            return null !== pp && performance.now() - pp.endedAt < 5e3
+            bY(YY, 1)
+          }(YY);
+          const HY = null !== YY.firstElementChild && function() {
+            if ((0, LY.f)()) return !0;
+            const YY = (0, LY.c)();
+            return null !== YY && performance.now() - YY.endedAt < 5e3
           }();
-          Tp && null === gp ? gp = setInterval(Zp, 250) : Tp || null === gp || (clearInterval(gp), gp = null)
+          HY && null === bY ? bY = setInterval(lY, 250) : HY || null === bY || (clearInterval(bY), bY = null)
         },
-        Tp = new MutationObserver(Zp);
-      return Tp.observe(pp, {
+        HY = new MutationObserver(lY);
+      return HY.observe(YY, {
         subtree: !0,
         childList: !0,
         attributeFilter: ["style", "class"]
-      }), (0, Sp.o)(Zp), Zp(), () => {
-        op = !0, Tp.disconnect(), null !== gp && clearInterval(gp)
+      }), (0, LY.o)(lY), lY(), () => {
+        QY = !0, HY.disconnect(), null !== bY && clearInterval(bY)
       }
     }
-    var Ap = gp(848),
-      yp = gp(120);
-    const sp = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
-      Jp = Vp.m;
-    class Lp extends Zp.e {
+    var rY = bY(802),
+      jY = bY(118);
+    const cY = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"],
+      hY = GY.o;
+    class wY extends lY.b {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = sp, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = cY, this.stopKeepingCleared = () => {}, this.reportsUnseenVideoAd = !0
       }
       static async setup() {
-        return (0, Op.canonicaliseZonesWhenIdle)(sp), (0, Dp.setUpGtag)({
+        return (0, qY.canonicaliseZonesWhenIdle)(cY), (0, BY.setUpGtag)({
             tcfCmp: !0
-          }), Fp(), await (0, zp.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), PY(), await (0, vY.d)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void Bp(window.__tcfapi);
-            let pp = 0;
-            const op = window.setInterval((() => {
-              pp++;
-              const gp = window.__tcfapi;
-              gp ? (window.clearInterval(op), Bp(gp)) : pp >= 150 && window.clearInterval(op)
+            if (window.__tcfapi) return void yY(window.__tcfapi);
+            let YY = 0;
+            const QY = window.setInterval((() => {
+              YY++;
+              const bY = window.__tcfapi;
+              bY ? (window.clearInterval(QY), yY(bY)) : YY >= 150 && window.clearInterval(QY)
             }), 200)
-          }(), "bloxd" === Ap.siteUsed && (dp(), (0, Tp.c)() && "1" === yp.currentUrl.getSearchParam("hash") && gp.e(328).then((() => gp(42866))).then((pp => {
+          }(), "bloxd" === rY.siteUsed && (DY(), (0, HY.h)() && "1" === jY.currentUrl.getSearchParam("hash") && bY.e(328).then((() => bY(43137))).then((YY => {
             let {
-              startVenatusHashedEmailId: op
-            } = pp;
-            op()
-          })).catch((pp => {
-            console.error("AD: Failed to load the hashed email ID:", pp)
-          }))), new Lp
+              startVenatusHashedEmailId: QY
+            } = YY;
+            QY()
+          })).catch((YY => {
+            console.error("AD: Failed to load the hashed email ID:", YY)
+          }))), new wY
       }
-      playRewarded(pp, op) {
+      playRewarded(YY, QY) {
         if (this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const gp = "video_reward";
+          const bY = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: gp
+              alias: bY
             })
-          })), window.adStartSoPause(pp, {
-            onFailCb: op
+          })), window.adStartSoPause(YY, {
+            onFailCb: QY
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), op()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), QY()
       }
-      playVideoAd(pp, op) {
-        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (op ? ` (alias: ${op})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(YY, QY) {
+        this.stopKeepingCleared(), "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (QY ? ` (alias: ${QY})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: op
+            alias: QY
           })
-        })), window.adStartSoPause(pp)) : (pp(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(YY)) : (YY(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      whenVideoAdShows(pp) {
-        return (0, Vp.b)(pp)
+      whenVideoAdShows(YY) {
+        return (0, GY.d)(YY)
       }
       isVideoAdLayerShowing() {
-        const pp = document.getElementById(Vp.f);
-        return null !== pp && pp.childElementCount > 0 && "none" !== getComputedStyle(pp).display
+        const YY = document.getElementById(GY.j);
+        return null !== YY && YY.childElementCount > 0 && "none" !== getComputedStyle(YY).display
       }
       clearUnseenVideoAd() {
-        const pp = document.getElementById(Vp.f);
-        if (null === pp) return;
-        const op = () => {
-          null !== pp.firstChild && pp.replaceChildren(), "none" !== pp.style.display && (pp.style.display = "none")
+        const YY = document.getElementById(GY.j);
+        if (null === YY) return;
+        const QY = () => {
+          null !== YY.firstChild && YY.replaceChildren(), "none" !== YY.style.display && (YY.style.display = "none")
         };
-        op(), this.stopKeepingCleared();
-        const gp = new MutationObserver(op);
-        gp.observe(pp, {
+        QY(), this.stopKeepingCleared();
+        const bY = new MutationObserver(QY);
+        bY.observe(YY, {
           childList: !0,
           attributeFilter: ["style"]
         });
-        const Zp = setTimeout((() => {
+        const lY = setTimeout((() => {
           this.stopKeepingCleared()
-        }), Jp);
+        }), hY);
         this.stopKeepingCleared = () => {
-          gp.disconnect(), clearTimeout(Zp), this.stopKeepingCleared = () => {}
+          bY.disconnect(), clearTimeout(lY), this.stopKeepingCleared = () => {}
         }
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(pp) {
+      renderBanner(YY) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: op,
-          alias: gp
-        } = pp;
+          divId: QY,
+          alias: bY
+        } = YY;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: op,
-            alias: gp
+            adUnitName: QY,
+            alias: bY
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(pp.divId), gp ? `(alias: ${gp})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(YY.divId), bY ? `(alias: ${bY})` : "")
       }
-      clearBanner(pp) {
+      clearBanner(YY) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(pp.divId)
-        })), console.log(`AD: Clearing aip banner ad ${pp.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(YY.divId)
+        })), console.log(`AD: Clearing aip banner ad ${YY.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(pp, op) {
+      setBannerAutoRefreshEnabled(YY, QY) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(pp.divId, op)
+          window.aipDisplayTag.setAutoRefresh(YY.divId, QY)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(pp, op) {
-            op.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(YY, QY) {
+            QY.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
     }
   },
-  7274: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => dp,
-      e: () => lp,
-      f: () => Tp,
-      j: () => bp,
-      m: () => ip
+  7322: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => DY,
+      g: () => ZY,
+      j: () => HY,
+      n: () => fY,
+      o: () => xY
     });
-    var Zp = gp(7282);
-    const Tp = "preroll",
-      zp = "PrerollWaiting",
-      Op = 1e4,
-      Dp = /click the play icon/i,
-      ap = 200;
-    let Bp = 0,
-      Ip = null;
+    var lY = bY(7330);
+    const HY = "preroll",
+      vY = "PrerollWaiting",
+      qY = 1e4,
+      BY = /click the play icon/i,
+      VY = 200;
+    let yY = 0,
+      pY = null;
 
-    function lp() {
+    function ZY() {
       return {
-        waiting: Bp > 0,
-        newest: Ip
+        waiting: yY > 0,
+        newest: pY
       }
     }
 
-    function bp() {
-      const pp = document.getElementById(Tp);
-      return null === pp ? null : jp(pp).filter(qp).map((pp => ({
-        width: pp.clientWidth,
-        height: pp.clientHeight,
-        state: pp.ended ? "ended" : Cp(pp) ? "playing" : "paused",
-        playedS: pp.currentTime
+    function fY() {
+      const YY = document.getElementById(HY);
+      return null === YY ? null : CY(YY).filter(oY).map((YY => ({
+        width: YY.clientWidth,
+        height: YY.clientHeight,
+        state: YY.ended ? "ended" : FY(YY) ? "playing" : "paused",
+        playedS: YY.currentTime
       })))
     }
 
-    function jp(pp) {
-      const op = [...pp.querySelectorAll("video")];
-      for (const gp of pp.querySelectorAll("iframe")) {
-        let pp = null;
+    function CY(YY) {
+      const QY = [...YY.querySelectorAll("video")];
+      for (const bY of YY.querySelectorAll("iframe")) {
+        let YY = null;
         try {
-          pp = gp.contentDocument
+          YY = bY.contentDocument
         } catch {}
-        null !== pp && op.push(...jp(pp))
+        null !== YY && QY.push(...CY(YY))
       }
-      return op
+      return QY
     }
 
-    function qp(pp) {
-      return pp.clientWidth > 1 && pp.clientHeight > 1
+    function oY(YY) {
+      return YY.clientWidth > 1 && YY.clientHeight > 1
     }
 
-    function Cp(pp) {
-      return !pp.paused && pp.currentTime > 0
+    function FY(YY) {
+      return !YY.paused && YY.currentTime > 0
     }
-    const ip = 6e4,
-      Up = 1e3,
-      rp = 5e3;
+    const xY = 6e4,
+      KY = 1e3,
+      eY = 5e3;
 
-    function dp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op,
-        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ip;
-      const lp = document.getElementById(Tp);
-      if (null === lp) return pp(!0), () => {};
-      const bp = {
+    function DY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qY,
+        bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xY;
+      const ZY = document.getElementById(HY);
+      if (null === ZY) return YY(!0), () => {};
+      const fY = {
         opened: null,
         shown: null
       };
-      Ip = bp;
-      let dp = !1;
-      const Vp = pp => {
-        dp || (dp = !0, bp.opened = {
-          why: pp,
+      pY = fY;
+      let DY = !1;
+      const GY = YY => {
+        DY || (DY = !0, fY.opened = {
+          why: YY,
           at: performance.now()
-        }, clearTimeout(Pp), Bp--, 0 === Bp && lp.classList.remove(zp))
+        }, clearTimeout(UY), yY--, 0 === yY && ZY.classList.remove(vY))
       };
-      let vp = !1;
-      const Sp = op => {
-          if (vp) return;
-          vp = !0, clearInterval(np), clearTimeout(Hp), Mp.disconnect(), Ap.clear();
-          for (const pp of Wp) pp.removeEventListener("resize", mp);
-          window.removeEventListener("orientationchange", mp), Jp.abort();
-          const gp = dp;
-          Vp(op), "ended" !== op && (gp && (bp.shown = {
-            why: op,
+      let AY = !1;
+      const LY = QY => {
+          if (AY) return;
+          AY = !0, clearInterval(zY), clearTimeout(NY), gY.disconnect(), rY.clear();
+          for (const YY of OY) YY.removeEventListener("resize", uY);
+          window.removeEventListener("orientationchange", uY), hY.abort();
+          const bY = DY;
+          GY(QY), "ended" !== QY && (bY && (fY.shown = {
+            why: QY,
             at: performance.now()
-          }), pp(!0))
+          }), YY(!0))
         },
-        Rp = new WeakSet,
-        Fp = new WeakSet,
-        Ap = new Set,
-        yp = pp => {
-          Mp.observe(pp, {
+        mY = new WeakSet,
+        PY = new WeakSet,
+        rY = new Set,
+        jY = YY => {
+          gY.observe(YY, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -404,107 +404,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        sp = new WeakSet,
-        Jp = new AbortController,
-        Lp = pp => {
-          if (vp) return;
-          sp.has(pp) || (sp.add(pp), pp.addEventListener("load", (() => {
-            Lp(pp)
+        cY = new WeakSet,
+        hY = new AbortController,
+        wY = YY => {
+          if (AY) return;
+          cY.has(YY) || (cY.add(YY), YY.addEventListener("load", (() => {
+            wY(YY)
           }), {
-            signal: Jp.signal
+            signal: hY.signal
           }));
-          let op = null;
+          let QY = null;
           try {
-            op = pp.contentDocument
+            QY = YY.contentDocument
           } catch {}
-          if (null !== op && !Ap.has(op)) {
-            Ap.add(op), yp(op);
-            for (const pp of op.querySelectorAll("iframe")) Lp(pp)
+          if (null !== QY && !rY.has(QY)) {
+            rY.add(QY), jY(QY);
+            for (const YY of QY.querySelectorAll("iframe")) wY(YY)
           }
         },
-        kp = pp => {
-          let op = !1;
-          for (const Tp of pp) {
-            var gp;
-            "characterData" === Tp.type && Dp.test(null !== (gp = Tp.target.textContent) && void 0 !== gp ? gp : "") && (op = !0), "attributes" === Tp.type && (null === Tp.oldValue || Tp.target.hasAttribute("autoplay") || Rp.add(Tp.target));
-            for (const pp of Tp.addedNodes) {
-              var Zp;
-              if (Dp.test(null !== (Zp = pp.textContent) && void 0 !== Zp ? Zp : "") && (op = !0), "IFRAME" === pp.nodeName) Lp(pp);
-              else if (pp.nodeType === Node.ELEMENT_NODE)
-                for (const op of pp.querySelectorAll("iframe")) Lp(op)
+        dY = YY => {
+          let QY = !1;
+          for (const HY of YY) {
+            var bY;
+            "characterData" === HY.type && BY.test(null !== (bY = HY.target.textContent) && void 0 !== bY ? bY : "") && (QY = !0), "attributes" === HY.type && (null === HY.oldValue || HY.target.hasAttribute("autoplay") || mY.add(HY.target));
+            for (const YY of HY.addedNodes) {
+              var lY;
+              if (BY.test(null !== (lY = YY.textContent) && void 0 !== lY ? lY : "") && (QY = !0), "IFRAME" === YY.nodeName) wY(YY);
+              else if (YY.nodeType === Node.ELEMENT_NODE)
+                for (const QY of YY.querySelectorAll("iframe")) wY(QY)
             }
           }
-          op && Sp("clickToPlay")
+          QY && LY("clickToPlay")
         },
-        Mp = new MutationObserver(kp);
-      yp(lp);
-      for (const Zp of lp.querySelectorAll("iframe")) Lp(Zp);
-      Bp++, lp.classList.add(zp);
-      const np = setInterval((() => {
-        if (kp(Mp.takeRecords()), !vp) {
-          for (const pp of lp.querySelectorAll("iframe")) Lp(pp);
-          if ((0, Zp.e)(lp)) Sp("frame");
+        gY = new MutationObserver(dY);
+      jY(ZY);
+      for (const lY of ZY.querySelectorAll("iframe")) wY(lY);
+      yY++, ZY.classList.add(vY);
+      const zY = setInterval((() => {
+        if (dY(gY.takeRecords()), !AY) {
+          for (const YY of ZY.querySelectorAll("iframe")) wY(YY);
+          if ((0, lY.b)(ZY)) LY("frame");
           else
-            for (const pp of jp(lp))
-              if (pp.autoplay ? Fp.add(pp) : Fp.has(pp) && Rp.add(pp), qp(pp) && (Cp(pp) || Rp.has(pp) && !pp.autoplay)) return void Sp("video")
+            for (const YY of CY(ZY))
+              if (YY.autoplay ? PY.add(YY) : PY.has(YY) && mY.add(YY), oY(YY) && (FY(YY) || mY.has(YY) && !YY.autoplay)) return void LY("video")
         }
-      }), ap);
-      let Xp = -1 / 0;
-      const mp = () => {
-          Xp = Date.now()
+      }), VY);
+      let iY = -1 / 0;
+      const uY = () => {
+          iY = Date.now()
         },
-        Wp = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const Zp of Wp) Zp.addEventListener("resize", mp);
-      window.addEventListener("orientationchange", mp);
-      const cp = Date.now(),
-        Gp = cp + op + rp,
-        wp = () => {
-          const op = Xp + Up - Date.now();
-          op > 0 && Date.now() < Gp ? Pp = setTimeout(wp, Math.min(op, Gp - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-cp)/1e3}s, letting it take clicks`), Vp("bound"), pp(!1))
+        OY = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const lY of OY) lY.addEventListener("resize", uY);
+      window.addEventListener("orientationchange", uY);
+      const WY = Date.now(),
+        tY = WY + QY + eY,
+        EY = () => {
+          const QY = iY + KY - Date.now();
+          QY > 0 && Date.now() < tY ? UY = setTimeout(EY, Math.min(QY, tY - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-WY)/1e3}s, letting it take clicks`), GY("bound"), YY(!1))
         };
-      let Pp = setTimeout(wp, op);
-      const Hp = setTimeout((() => {
-        Sp("ended")
-      }), Math.max(op, gp));
+      let UY = setTimeout(EY, QY);
+      const NY = setTimeout((() => {
+        LY("ended")
+      }), Math.max(QY, bY));
       return () => {
-        Sp("ended")
+        LY("ended")
       }
     }
   },
-  7282: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      i: () => zp,
-      j: () => Zp
+  7330: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY,
+      d: () => vY,
+      f: () => lY
     });
-    const Zp = .05,
-      Tp = .25;
+    const lY = .05,
+      HY = .25;
 
-    function zp(pp, op) {
-      const gp = Number.parseFloat(op.getComputedStyle(pp).opacity);
-      return Number.isNaN(gp) ? 1 : gp
+    function vY(YY, QY) {
+      const bY = Number.parseFloat(QY.getComputedStyle(YY).opacity);
+      return Number.isNaN(bY) ? 1 : bY
     }
 
-    function Op(pp, op, gp) {
-      let Zp = 1,
-        Tp = pp;
-      for (; null !== Tp;) Zp *= zp(Tp, gp), Tp = Tp === op ? null : Tp.parentElement;
-      return Zp
+    function qY(YY, QY, bY) {
+      let lY = 1,
+        HY = YY;
+      for (; null !== HY;) lY *= vY(HY, bY), HY = HY === QY ? null : HY.parentElement;
+      return lY
     }
 
-    function Dp(pp) {
-      const op = pp.ownerDocument.defaultView;
-      if (null === op) return !1;
-      const gp = op.innerWidth * op.innerHeight * Tp;
-      for (const Tp of pp.querySelectorAll("iframe")) {
-        var zp;
-        if (!(Tp.clientWidth * Tp.clientHeight < gp || !1 === (null === (zp = Tp.checkVisibility) || void 0 === zp ? void 0 : zp.call(Tp, {
+    function BY(YY) {
+      const QY = YY.ownerDocument.defaultView;
+      if (null === QY) return !1;
+      const bY = QY.innerWidth * QY.innerHeight * HY;
+      for (const HY of YY.querySelectorAll("iframe")) {
+        var vY;
+        if (!(HY.clientWidth * HY.clientHeight < bY || !1 === (null === (vY = HY.checkVisibility) || void 0 === vY ? void 0 : vY.call(HY, {
             visibilityProperty: !0
-          }))) && Op(Tp, pp, op) >= Zp) return !0
+          }))) && qY(HY, YY, QY) >= lY) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

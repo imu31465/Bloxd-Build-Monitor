@@ -1,17 +1,17 @@
 # WASM module: `bloxd_wasm_replay_bg`
 
-> environment **bloxd.io** · build `wzxp2c.0107583b` · analyzed 2026-12-15T01:45:03+09:00
-> source: https://bloxd.io/static/media/bloxd_wasm_replay_bg.61bc8118acfc23898738.wasm
-> 361,428 bytes (353.0 KB) · sha256 `ccf207f8bf8ca12e…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **bloxd.io** · build `v5qzeo.0542a4bb` · analyzed 2026-12-15T07:40:47+09:00
+> source: https://bloxd.io/static/media/bloxd_wasm_replay_bg.380533b64cf83bbcd141.wasm
+> 361,492 bytes (353.0 KB) · sha256 `c110ba8ebef9c6e3…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 357,523 → 361,428 bytes (+3,905)
-- defined functions 362 → 366
-- code bytes 348,085 → 351,970
-- name-section module id `f7b918951ebc0eaa.1133` → `ba2ffb31ce59dcc0.1145`
-- export signatures: +1 × `(i32 i32 i32) -> ()`
+- size 361,428 → 361,492 bytes (+64)
+- data bytes 7,314 → 7,378
+- name-section module id `ba2ffb31ce59dcc0.1145` → `4601f8044de4bb77.1145` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/35 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `Hash table capacity overflow?`; `MeshskyBoxfogColourOverridefogChunkDistanceOverridecameraTin`; `cannot modify the panic hook from a panicking thread`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
+- removed embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `Hash table capacity overflow%`; `MeshskyBoxfogColourOverridefogChunkDistanceOverridecameraTin`; `cannot modify the panic hook from a panicking thread\`
 
 ## Overview
 
@@ -22,10 +22,10 @@
 | Code bytes (function bodies) | 351,970 (343.7 KB) |
 | Total local variables | 2,961 |
 | Instructions (scanable bodies) | 171,672 |
-| Data segments / bytes | 38 / 7,314 |
+| Data segments / bytes | 38 / 7,378 |
 | Element segments / entries | 1 / 40 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `ba2ffb31ce59dcc0.1145` |
+| name-section module id | `4601f8044de4bb77.1145` |
 | Sections | 12 |
 
 ## Sections
@@ -42,7 +42,7 @@
 | 9 | element | 86 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 352,621 | 366 |
-| 11 | data | 7,628 | 38 |
+| 11 | data | 7,692 | 38 |
 | 0 | custom:name | 29 | — |
 
 ## Types
@@ -55,11 +55,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `HEQc.u8Qw` | func | `() -> (f64)` |
-| 1 | `HEQc.urPA` | func | `(i32 i32) -> ()` |
-| 2 | `HEQc.piTD` | func | `(i32 i32) -> ()` |
-| 3 | `HEQc.f5yj` | func | `(i32 i32) -> (i32)` |
-| 4 | `HEQc.cJB3` | func | `() -> (i32)` |
+| 0 | `u7g6.GIBz` | func | `() -> (f64)` |
+| 1 | `u7g6.CSTn` | func | `(i32 i32) -> ()` |
+| 2 | `u7g6.jIzS` | func | `(i32 i32) -> ()` |
+| 3 | `u7g6.Sr4B` | func | `(i32 i32) -> (i32)` |
+| 4 | `u7g6.VoT8` | func | `() -> (i32)` |
 
 ## Exports
 
@@ -67,41 +67,41 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `cQFt` | func | 167 | `(i32 i32 i32 i32) -> ()` |
-| `e4yy` | func | 229 | `(i32 f64 f64 f64 f64 f64 f64) -> ()` |
-| `JMEd` | func | 246 | `(i32 i32) -> (i32)` |
-| `LyOJ` | func | 237 | `(i32 i32 f32) -> (i32)` |
-| `puYY` | func | 256 | `(i32 i32 i32) -> ()` |
-| `Usl6` | func | 216 | `(i32 i32 i32) -> ()` |
-| `JBcc` | func | 208 | `(i32) -> ()` |
-| `aeI5` | func | 259 | `(i32) -> ()` |
-| `bSp6` | func | 330 | `(i32 i32 i32 i32) -> (i32)` |
-| `YLRi` | func | 366 | `() -> (i32)` |
-| `Yc1M` | func | 369 | `() -> (i32)` |
-| `npgY` | func | 258 | `(i32) -> ()` |
-| `Z2xK` | func | 183 | `(i32 i32 i32) -> ()` |
-| `eLj5` | global | 2 | `` |
-| `eKgr` | func | 260 | `(i32) -> ()` |
-| `UrWJ` | func | 368 | `() -> ()` |
-| `wS2y` | func | 311 | `(i32) -> (i32)` |
-| `FnxF` | func | 201 | `(i32 i32) -> ()` |
-| `Q4Rq` | func | 251 | `(i32 i32 i32) -> ()` |
-| `B0Ce` | func | 225 | `() -> (i32)` |
-| `bKsr` | func | 182 | `(i32 i32 i32) -> ()` |
-| `yCSW` | func | 186 | `(i32 f32) -> ()` |
-| `ajQv` | global | 1 | `` |
-| `mGTN` | func | 368 | `() -> ()` |
-| `aSB8` | func | 328 | `(i32 i32) -> (i32)` |
-| `vwT1` | func | 287 | `(i32) -> (i32)` |
-| `Vtp2` | func | 285 | `(i32) -> (i32)` |
-| `iHJE` | func | 254 | `(i32 i32 i32) -> ()` |
+| `CsGx` | global | 1 | `` |
+| `vJRl` | func | 232 | `(i32 i32) -> ()` |
+| `iDtx` | func | 285 | `(i32) -> (i32)` |
+| `evvW` | func | 258 | `(i32) -> ()` |
+| `G5it` | func | 216 | `(i32 i32 i32) -> ()` |
+| `lxqX` | func | 368 | `() -> ()` |
+| `qifx` | func | 182 | `(i32 i32 i32) -> ()` |
+| `iUfn` | func | 366 | `() -> (i32)` |
+| `srV4` | func | 208 | `(i32) -> ()` |
+| `t30A` | func | 256 | `(i32 i32 i32) -> ()` |
+| `vY1f` | func | 251 | `(i32 i32 i32) -> ()` |
+| `NPcD` | func | 246 | `(i32 i32) -> (i32)` |
+| `Rfre` | func | 237 | `(i32 i32 f32) -> (i32)` |
+| `QMHx` | func | 287 | `(i32) -> (i32)` |
+| `zEGU` | func | 183 | `(i32 i32 i32) -> ()` |
 | `memory` | memory | 0 | `` |
-| `Mk8T` | func | 333 | `(i32 i32 i32) -> (i32 i32)` |
-| `NiS2` | func | 207 | `(i32) -> ()` |
-| `xcQ9` | func | 232 | `(i32 i32) -> ()` |
-| `WxMw` | func | 255 | `(i32) -> (i32)` |
-| `J2UN` | func | 240 | `(i32) -> (i32)` |
-| `fgDc` | func | 243 | `(i32) -> (i32)` |
+| `i6nl` | func | 368 | `() -> ()` |
+| `Ujo4` | func | 255 | `(i32) -> (i32)` |
+| `QArM` | func | 369 | `() -> (i32)` |
+| `kW9X` | func | 333 | `(i32 i32 i32) -> (i32 i32)` |
+| `VYw2` | func | 243 | `(i32) -> (i32)` |
+| `FMXs` | func | 311 | `(i32) -> (i32)` |
+| `b6Tt` | func | 328 | `(i32 i32) -> (i32)` |
+| `jQdY` | func | 330 | `(i32 i32 i32 i32) -> (i32)` |
+| `Bg8C` | func | 207 | `(i32) -> ()` |
+| `tZuZ` | func | 167 | `(i32 i32 i32 i32) -> ()` |
+| `ewZJ` | func | 260 | `(i32) -> ()` |
+| `zOHs` | func | 225 | `() -> (i32)` |
+| `U8L9` | func | 201 | `(i32 i32) -> ()` |
+| `CSGT` | func | 254 | `(i32 i32 i32) -> ()` |
+| `OnJy` | func | 259 | `(i32) -> ()` |
+| `AHd5` | global | 2 | `` |
+| `jTVq` | func | 240 | `(i32) -> (i32)` |
+| `jF2y` | func | 229 | `(i32 f64 f64 f64 f64 f64 f64) -> ()` |
+| `p5ye` | func | 186 | `(i32 f32) -> ()` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -109,7 +109,7 @@
 
 - memory 0: min 17 pages · max ∞ · shared=False
 - table 0: funcref · min 41 · max 41
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1056384, `i32` = i32.const 1056868
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1056448, `i32` = i32.const 1056932
 
 ## Functions
 
@@ -173,17 +173,17 @@ Largest functions:
 Error000102030405060708091011121314151617181920212223242526272829303132333435363738394041424344454647484950515253545556575859606162636465666768697071727374757677787980818283848586878889909192939495969
 timeFractionlerpModeprepostt3_t2pointPrecomputespreGradientpostGradientdeltareplayedClipNamereplayedClipAgeSecondsanimationDurationMsloopModenodeAnimationsrotationpositionscale
 Errornull pointer passed to rustrecursive use of an object detected which would lead to unsafe aliasing in rust
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter.rs
+h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs
 attempt to divide by zerouser-provided comparison function does not correctly implement a total order
-MeshskyBoxfogColourOverridefogChunkDistanceOverridecameraTintfogOnSkyboxfogBlockDistanceOverride(
+MeshskyBoxfogColourOverridefogChunkDistanceOverridecameraTintfogOnSkyboxfogBlockDistanceOverridet
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/sort/shared/smallsort.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs
 a formatting trait implementation returned an error when the underlying stream did not
 d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/inflate/output_buffer.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/iter.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/panicking.rs
-/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/string.rs
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/fmt.rs
 d/index.crates.io-1949cf8c6b5b557f/miniz_oxide-0.9.1/src/inflate/core.rs
 assertion failed: (source_pos + 3) & out_buf_size_mask < out_slice.len()

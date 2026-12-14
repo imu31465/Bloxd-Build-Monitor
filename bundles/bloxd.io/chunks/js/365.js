@@ -1,176 +1,176 @@
 export const id = 365;
 export const ids = [365];
 export const modules = {
-  55189: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      _HDRTextureLoader: () => Ip
+  55357: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      _HDRTextureLoader: () => pY
     });
-    var Zp = gp(42311);
-    class Tp {
-      static ConvertPanoramaToCubemap(pp, op, gp, Zp) {
-        let Tp, zp = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Op = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!pp) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (pp.length != op * gp * 3) {
-          if (pp.length != op * gp * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          Tp = 4
-        } else Tp = 3;
+    var lY = bY(42582);
+    class HY {
+      static ConvertPanoramaToCubemap(YY, QY, bY, lY) {
+        let HY, vY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          qY = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!YY) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (YY.length != QY * bY * 3) {
+          if (YY.length != QY * bY * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          HY = 4
+        } else HY = 3;
         return {
-          front: this.CreateCubemapTexture(Zp, this.FACE_FRONT, pp, op, gp, zp, Op, Tp),
-          back: this.CreateCubemapTexture(Zp, this.FACE_BACK, pp, op, gp, zp, Op, Tp),
-          left: this.CreateCubemapTexture(Zp, this.FACE_LEFT, pp, op, gp, zp, Op, Tp),
-          right: this.CreateCubemapTexture(Zp, this.FACE_RIGHT, pp, op, gp, zp, Op, Tp),
-          up: this.CreateCubemapTexture(Zp, this.FACE_UP, pp, op, gp, zp, Op, Tp),
-          down: this.CreateCubemapTexture(Zp, this.FACE_DOWN, pp, op, gp, zp, Op, Tp),
-          size: Zp,
+          front: this.CreateCubemapTexture(lY, this.FACE_FRONT, YY, QY, bY, vY, qY, HY),
+          back: this.CreateCubemapTexture(lY, this.FACE_BACK, YY, QY, bY, vY, qY, HY),
+          left: this.CreateCubemapTexture(lY, this.FACE_LEFT, YY, QY, bY, vY, qY, HY),
+          right: this.CreateCubemapTexture(lY, this.FACE_RIGHT, YY, QY, bY, vY, qY, HY),
+          up: this.CreateCubemapTexture(lY, this.FACE_UP, YY, QY, bY, vY, qY, HY),
+          down: this.CreateCubemapTexture(lY, this.FACE_DOWN, YY, QY, bY, vY, qY, HY),
+          size: lY,
           type: 1,
           format: 4,
           gammaSpace: !1
         }
       }
-      static CreateCubemapTexture(pp, op, gp, Zp, Tp, zp, Op, Dp) {
-        const ap = new ArrayBuffer(pp * pp * 4 * 3),
-          Bp = new Float32Array(ap),
-          Ip = zp ? Math.max(1, Math.round(Zp / 4 / pp)) : 1,
-          lp = 1 / Ip,
-          bp = lp * lp,
-          jp = op[1].subtract(op[0]).scale(lp / pp),
-          qp = op[3].subtract(op[2]).scale(lp / pp),
-          Cp = 1 / pp;
-        let ip = 0;
-        for (let Up = 0; Up < pp; Up++)
-          for (let zp = 0; zp < Ip; zp++) {
-            let zp = op[0],
-              ap = op[2];
-            for (let op = 0; op < pp; op++)
-              for (let lp = 0; lp < Ip; lp++) {
-                const Ip = ap.subtract(zp).scale(ip).add(zp);
-                Ip.normalize();
-                const lp = this.CalcProjectionSpherical(Ip, gp, Zp, Tp, Dp, Op);
-                Bp[Up * pp * 3 + 3 * op + 0] += lp.r * bp, Bp[Up * pp * 3 + 3 * op + 1] += lp.g * bp, Bp[Up * pp * 3 + 3 * op + 2] += lp.b * bp, zp = zp.add(jp), ap = ap.add(qp)
+      static CreateCubemapTexture(YY, QY, bY, lY, HY, vY, qY, BY) {
+        const VY = new ArrayBuffer(YY * YY * 4 * 3),
+          yY = new Float32Array(VY),
+          pY = vY ? Math.max(1, Math.round(lY / 4 / YY)) : 1,
+          ZY = 1 / pY,
+          fY = ZY * ZY,
+          CY = QY[1].subtract(QY[0]).scale(ZY / YY),
+          oY = QY[3].subtract(QY[2]).scale(ZY / YY),
+          FY = 1 / YY;
+        let xY = 0;
+        for (let KY = 0; KY < YY; KY++)
+          for (let vY = 0; vY < pY; vY++) {
+            let vY = QY[0],
+              VY = QY[2];
+            for (let QY = 0; QY < YY; QY++)
+              for (let ZY = 0; ZY < pY; ZY++) {
+                const pY = VY.subtract(vY).scale(xY).add(vY);
+                pY.normalize();
+                const ZY = this.CalcProjectionSpherical(pY, bY, lY, HY, BY, qY);
+                yY[KY * YY * 3 + 3 * QY + 0] += ZY.r * fY, yY[KY * YY * 3 + 3 * QY + 1] += ZY.g * fY, yY[KY * YY * 3 + 3 * QY + 2] += ZY.b * fY, vY = vY.add(CY), VY = VY.add(oY)
               }
-            ip += Cp * lp
+            xY += FY * ZY
           }
-        return Bp
+        return yY
       }
-      static CalcProjectionSpherical(pp, op, gp, Zp, Tp, zp) {
-        let Op = Math.atan2(pp.z, pp.x);
-        const Dp = Math.acos(pp.y);
-        for (; Op < -Math.PI;) Op += 2 * Math.PI;
-        for (; Op > Math.PI;) Op -= 2 * Math.PI;
-        let ap = Op / Math.PI;
-        const Bp = Dp / Math.PI;
-        ap = .5 * ap + .5;
-        let Ip = Math.round(ap * gp);
-        Ip < 0 ? Ip = 0 : Ip >= gp && (Ip = gp - 1);
-        let lp = Math.round(Bp * Zp);
-        lp < 0 ? lp = 0 : lp >= Zp && (lp = Zp - 1);
-        const bp = zp ? Zp - lp - 1 : lp;
+      static CalcProjectionSpherical(YY, QY, bY, lY, HY, vY) {
+        let qY = Math.atan2(YY.z, YY.x);
+        const BY = Math.acos(YY.y);
+        for (; qY < -Math.PI;) qY += 2 * Math.PI;
+        for (; qY > Math.PI;) qY -= 2 * Math.PI;
+        let VY = qY / Math.PI;
+        const yY = BY / Math.PI;
+        VY = .5 * VY + .5;
+        let pY = Math.round(VY * bY);
+        pY < 0 ? pY = 0 : pY >= bY && (pY = bY - 1);
+        let ZY = Math.round(yY * lY);
+        ZY < 0 ? ZY = 0 : ZY >= lY && (ZY = lY - 1);
+        const fY = vY ? lY - ZY - 1 : ZY;
         return {
-          r: op[bp * gp * Tp + Ip * Tp + 0],
-          g: op[bp * gp * Tp + Ip * Tp + 1],
-          b: op[bp * gp * Tp + Ip * Tp + 2]
+          r: QY[fY * bY * HY + pY * HY + 0],
+          g: QY[fY * bY * HY + pY * HY + 1],
+          b: QY[fY * bY * HY + pY * HY + 2]
         }
       }
     }
 
-    function zp(pp, op, gp, Zp, Tp, zp) {
-      Tp > 0 ? (Tp = function(pp, op) {
-        return op > 1023 ? pp * Math.pow(2, 1023) * Math.pow(2, op - 1023) : op < -1074 ? pp * Math.pow(2, -1074) * Math.pow(2, op + 1074) : pp * Math.pow(2, op)
-      }(1, Tp - 136), pp[zp + 0] = op * Tp, pp[zp + 1] = gp * Tp, pp[zp + 2] = Zp * Tp) : (pp[zp + 0] = 0, pp[zp + 1] = 0, pp[zp + 2] = 0)
+    function vY(YY, QY, bY, lY, HY, vY) {
+      HY > 0 ? (HY = function(YY, QY) {
+        return QY > 1023 ? YY * Math.pow(2, 1023) * Math.pow(2, QY - 1023) : QY < -1074 ? YY * Math.pow(2, -1074) * Math.pow(2, QY + 1074) : YY * Math.pow(2, QY)
+      }(1, HY - 136), YY[vY + 0] = QY * HY, YY[vY + 1] = bY * HY, YY[vY + 2] = lY * HY) : (YY[vY + 0] = 0, YY[vY + 1] = 0, YY[vY + 2] = 0)
     }
 
-    function Op(pp, op) {
-      let gp, Zp = "";
-      for (let Tp = op; Tp < pp.length - op && (gp = String.fromCharCode(pp[Tp]), "\n" != gp); Tp++) Zp += gp;
-      return Zp
+    function qY(YY, QY) {
+      let bY, lY = "";
+      for (let HY = QY; HY < YY.length - QY && (bY = String.fromCharCode(YY[HY]), "\n" != bY); HY++) lY += bY;
+      return lY
     }
 
-    function Dp(pp) {
-      let op = Op(pp, 0);
-      if ("#" != op[0] || "?" != op[1]) throw "Bad HDR Format.";
-      let gp = !1,
-        Zp = !1,
-        Tp = 0;
+    function BY(YY) {
+      let QY = qY(YY, 0);
+      if ("#" != QY[0] || "?" != QY[1]) throw "Bad HDR Format.";
+      let bY = !1,
+        lY = !1,
+        HY = 0;
       do {
-        Tp += op.length + 1, op = Op(pp, Tp), "FORMAT=32-bit_rle_rgbe" == op ? Zp = !0 : 0 == op.length && (gp = !0)
-      } while (!gp);
-      if (!Zp) throw "HDR Bad header format, unsupported FORMAT";
-      Tp += op.length + 1, op = Op(pp, Tp);
-      const zp = /^-Y (.*) \+X (.*)$/g.exec(op);
-      if (!zp || zp.length < 3) throw "HDR Bad header format, no size";
-      const Dp = parseInt(zp[2]),
-        ap = parseInt(zp[1]);
-      if (Dp < 8 || Dp > 32767) throw "HDR Bad header format, unsupported size";
-      return Tp += op.length + 1, {
-        height: ap,
-        width: Dp,
-        dataPosition: Tp
+        HY += QY.length + 1, QY = qY(YY, HY), "FORMAT=32-bit_rle_rgbe" == QY ? lY = !0 : 0 == QY.length && (bY = !0)
+      } while (!bY);
+      if (!lY) throw "HDR Bad header format, unsupported FORMAT";
+      HY += QY.length + 1, QY = qY(YY, HY);
+      const vY = /^-Y (.*) \+X (.*)$/g.exec(QY);
+      if (!vY || vY.length < 3) throw "HDR Bad header format, no size";
+      const BY = parseInt(vY[2]),
+        VY = parseInt(vY[1]);
+      if (BY < 8 || BY > 32767) throw "HDR Bad header format, unsupported size";
+      return HY += QY.length + 1, {
+        height: VY,
+        width: BY,
+        dataPosition: HY
       }
     }
 
-    function ap(pp, op) {
-      return function(pp, op) {
-        let gp = op.height;
-        const Zp = op.width;
-        let Tp, Op, Dp, ap, Ip, lp, bp, jp, qp = op.dataPosition;
-        const Cp = new ArrayBuffer(4 * Zp),
-          ip = new Uint8Array(Cp),
-          Up = new ArrayBuffer(op.width * op.height * 4 * 3),
-          rp = new Float32Array(Up);
-        for (; gp > 0;) {
-          if (Tp = pp[qp++], Op = pp[qp++], Dp = pp[qp++], ap = pp[qp++], 2 != Tp || 2 != Op || 128 & Dp || op.width < 8 || op.width > 32767) return Bp(pp, op);
-          if ((Dp << 8 | ap) != Zp) throw "HDR Bad header format, wrong scan line width";
-          for (lp = 0, jp = 0; jp < 4; jp++)
-            for (bp = (jp + 1) * Zp; lp < bp;)
-              if (Tp = pp[qp++], Op = pp[qp++], Tp > 128) {
-                if (Ip = Tp - 128, 0 == Ip || Ip > bp - lp) throw "HDR Bad Format, bad scanline data (run)";
-                for (; Ip-- > 0;) ip[lp++] = Op
+    function VY(YY, QY) {
+      return function(YY, QY) {
+        let bY = QY.height;
+        const lY = QY.width;
+        let HY, qY, BY, VY, pY, ZY, fY, CY, oY = QY.dataPosition;
+        const FY = new ArrayBuffer(4 * lY),
+          xY = new Uint8Array(FY),
+          KY = new ArrayBuffer(QY.width * QY.height * 4 * 3),
+          eY = new Float32Array(KY);
+        for (; bY > 0;) {
+          if (HY = YY[oY++], qY = YY[oY++], BY = YY[oY++], VY = YY[oY++], 2 != HY || 2 != qY || 128 & BY || QY.width < 8 || QY.width > 32767) return yY(YY, QY);
+          if ((BY << 8 | VY) != lY) throw "HDR Bad header format, wrong scan line width";
+          for (ZY = 0, CY = 0; CY < 4; CY++)
+            for (fY = (CY + 1) * lY; ZY < fY;)
+              if (HY = YY[oY++], qY = YY[oY++], HY > 128) {
+                if (pY = HY - 128, 0 == pY || pY > fY - ZY) throw "HDR Bad Format, bad scanline data (run)";
+                for (; pY-- > 0;) xY[ZY++] = qY
               } else {
-                if (Ip = Tp, 0 == Ip || Ip > bp - lp) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (ip[lp++] = Op, --Ip > 0)
-                  for (let op = 0; op < Ip; op++) ip[lp++] = pp[qp++]
-              } for (jp = 0; jp < Zp; jp++) Tp = ip[jp], Op = ip[jp + Zp], Dp = ip[jp + 2 * Zp], ap = ip[jp + 3 * Zp], zp(rp, Tp, Op, Dp, ap, (op.height - gp) * Zp * 3 + 3 * jp);
-          gp--
+                if (pY = HY, 0 == pY || pY > fY - ZY) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (xY[ZY++] = qY, --pY > 0)
+                  for (let QY = 0; QY < pY; QY++) xY[ZY++] = YY[oY++]
+              } for (CY = 0; CY < lY; CY++) HY = xY[CY], qY = xY[CY + lY], BY = xY[CY + 2 * lY], VY = xY[CY + 3 * lY], vY(eY, HY, qY, BY, VY, (QY.height - bY) * lY * 3 + 3 * CY);
+          bY--
         }
-        return rp
-      }(pp, op)
+        return eY
+      }(YY, QY)
     }
 
-    function Bp(pp, op) {
-      let gp = op.height;
-      const Zp = op.width;
-      let Tp, Op, Dp, ap, Bp, Ip = op.dataPosition;
-      const lp = new ArrayBuffer(op.width * op.height * 4 * 3),
-        bp = new Float32Array(lp);
-      for (; gp > 0;) {
-        for (Bp = 0; Bp < op.width; Bp++) Tp = pp[Ip++], Op = pp[Ip++], Dp = pp[Ip++], ap = pp[Ip++], zp(bp, Tp, Op, Dp, ap, (op.height - gp) * Zp * 3 + 3 * Bp);
-        gp--
+    function yY(YY, QY) {
+      let bY = QY.height;
+      const lY = QY.width;
+      let HY, qY, BY, VY, yY, pY = QY.dataPosition;
+      const ZY = new ArrayBuffer(QY.width * QY.height * 4 * 3),
+        fY = new Float32Array(ZY);
+      for (; bY > 0;) {
+        for (yY = 0; yY < QY.width; yY++) HY = YY[pY++], qY = YY[pY++], BY = YY[pY++], VY = YY[pY++], vY(fY, HY, qY, BY, VY, (QY.height - bY) * lY * 3 + 3 * yY);
+        bY--
       }
-      return bp
+      return fY
     }
-    Tp.FACE_LEFT = [new Zp.r(-1, -1, -1), new Zp.r(1, -1, -1), new Zp.r(-1, 1, -1), new Zp.r(1, 1, -1)], Tp.FACE_RIGHT = [new Zp.r(1, -1, 1), new Zp.r(-1, -1, 1), new Zp.r(1, 1, 1), new Zp.r(-1, 1, 1)], Tp.FACE_FRONT = [new Zp.r(1, -1, -1), new Zp.r(1, -1, 1), new Zp.r(1, 1, -1), new Zp.r(1, 1, 1)], Tp.FACE_BACK = [new Zp.r(-1, -1, 1), new Zp.r(-1, -1, -1), new Zp.r(-1, 1, 1), new Zp.r(-1, 1, -1)], Tp.FACE_DOWN = [new Zp.r(1, 1, -1), new Zp.r(1, 1, 1), new Zp.r(-1, 1, -1), new Zp.r(-1, 1, 1)], Tp.FACE_UP = [new Zp.r(-1, -1, -1), new Zp.r(-1, -1, 1), new Zp.r(1, -1, -1), new Zp.r(1, -1, 1)];
-    class Ip {
+    HY.FACE_LEFT = [new lY.l(-1, -1, -1), new lY.l(1, -1, -1), new lY.l(-1, 1, -1), new lY.l(1, 1, -1)], HY.FACE_RIGHT = [new lY.l(1, -1, 1), new lY.l(-1, -1, 1), new lY.l(1, 1, 1), new lY.l(-1, 1, 1)], HY.FACE_FRONT = [new lY.l(1, -1, -1), new lY.l(1, -1, 1), new lY.l(1, 1, -1), new lY.l(1, 1, 1)], HY.FACE_BACK = [new lY.l(-1, -1, 1), new lY.l(-1, -1, -1), new lY.l(-1, 1, 1), new lY.l(-1, 1, -1)], HY.FACE_DOWN = [new lY.l(1, 1, -1), new lY.l(1, 1, 1), new lY.l(-1, 1, -1), new lY.l(-1, 1, 1)], HY.FACE_UP = [new lY.l(-1, -1, -1), new lY.l(-1, -1, 1), new lY.l(1, -1, -1), new lY.l(1, -1, 1)];
+    class pY {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".hdr not supported in Cube."
       }
-      loadData(pp, op, gp) {
-        const Zp = new Uint8Array(pp.buffer, pp.byteOffset, pp.byteLength),
-          Tp = Dp(Zp),
-          zp = ap(Zp, Tp),
-          Op = Tp.width * Tp.height,
-          Bp = new Float32Array(4 * Op);
-        for (let Dp = 0; Dp < Op; Dp += 1) Bp[4 * Dp] = zp[3 * Dp], Bp[4 * Dp + 1] = zp[3 * Dp + 1], Bp[4 * Dp + 2] = zp[3 * Dp + 2], Bp[4 * Dp + 3] = 1;
-        gp(Tp.width, Tp.height, op.generateMipMaps, !1, (() => {
-          const pp = op.kU();
-          op.type = 1, op.format = 5, op._gammaSpace = !1, pp._uploadDataToTextureDirectly(op, Bp)
+      loadData(YY, QY, bY) {
+        const lY = new Uint8Array(YY.buffer, YY.byteOffset, YY.byteLength),
+          HY = BY(lY),
+          vY = VY(lY, HY),
+          qY = HY.width * HY.height,
+          yY = new Float32Array(4 * qY);
+        for (let BY = 0; BY < qY; BY += 1) yY[4 * BY] = vY[3 * BY], yY[4 * BY + 1] = vY[3 * BY + 1], yY[4 * BY + 2] = vY[3 * BY + 2], yY[4 * BY + 3] = 1;
+        bY(HY.width, HY.height, QY.generateMipMaps, !1, (() => {
+          const YY = QY.GK();
+          QY.type = 1, QY.format = 5, QY._gammaSpace = !1, YY._uploadDataToTextureDirectly(QY, yY)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

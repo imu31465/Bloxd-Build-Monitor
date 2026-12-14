@@ -1,18 +1,18 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  42082: (pp, op, gp) => {
-    if (gp.d(op, {
-        e: () => ap,
-        i: () => Tp,
-        j: () => Op,
-        m: () => zp,
-        o: () => vp,
-        r: () => Up
-      }), 52 == gp.j) var Zp = gp(42087);
-    const Tp = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      zp = ["Blade", "Guard", "Handle"],
-      Op = {
+  42346: (YY, QY, bY) => {
+    if (bY.d(QY, {
+        c: () => VY,
+        d: () => HY,
+        h: () => qY,
+        j: () => vY,
+        m: () => AY,
+        o: () => KY
+      }), 52 == bY.j) var lY = bY(42349);
+    const HY = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      vY = ["Blade", "Guard", "Handle"],
+      qY = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      Dp = 4,
-      ap = "Coal",
-      Bp = {
+      BY = 4,
+      VY = "Coal",
+      yY = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      Ip = 1.15,
-      lp = 1.35,
-      bp = .06,
-      jp = {
+      pY = 1.15,
+      ZY = 1.35,
+      fY = .06,
+      CY = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: pp => `${Fp(.06*pp)} less damage taken`
+          describe: YY => `${PY(.06*YY)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: pp => `Mobs you slay drop ${Math.round(4*pp)}+ extra coins`
+          describe: YY => `Mobs you slay drop ${Math.round(4*YY)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: pp => `${Fp(.12*pp)} chance to strike for +60% damage`
+          describe: YY => `${PY(.12*YY)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: pp => `+${Fp(.2*pp)} damage to bosses`
+          describe: YY => `+${PY(.2*YY)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: pp => `${Fp(.15*pp)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: YY => `${PY(.15*YY)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: pp => `Heal ${Fp(.06*pp)} of the damage you deal`
+          describe: YY => `Heal ${PY(.06*YY)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: pp => `${Fp(.1*pp)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: YY => `${PY(.1*YY)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      qp = {
+      oY = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      Cp = 52 == gp.j ? Zp.e : null,
-      ip = "skyblock:forged:";
+      FY = 52 == bY.j ? lY.d : null,
+      xY = "skyblock:forged:";
 
-    function Up(pp, op) {
-      return `${pp} ${op}`
+    function KY(YY, QY) {
+      return `${YY} ${QY}`
     }
-    Tp.flatMap((pp => zp.map((op => Up(pp, op)))));
+    HY.flatMap((YY => vY.map((QY => KY(YY, QY)))));
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        blade: op,
-        guard: gp,
-        handle: Zp
-      } = pp;
-      return `${ip}${op.toLowerCase()}-${gp.toLowerCase()}-${Zp.toLowerCase()}`
+        blade: QY,
+        guard: bY,
+        handle: lY
+      } = YY;
+      return `${xY}${QY.toLowerCase()}-${bY.toLowerCase()}-${lY.toLowerCase()}`
     }
 
-    function dp(pp) {
-      if (! function(pp) {
-          return "string" === typeof pp && pp.startsWith(ip)
-        }(pp)) return null;
-      const op = pp.slice(ip.length).split("-").map((pp => Tp.find((op => op.toLowerCase() === pp))));
-      return 3 !== op.length || op.includes(void 0) ? null : {
-        blade: op[0],
-        guard: op[1],
-        handle: op[2]
+    function DY(YY) {
+      if (! function(YY) {
+          return "string" === typeof YY && YY.startsWith(xY)
+        }(YY)) return null;
+      const QY = YY.slice(xY.length).split("-").map((YY => HY.find((QY => QY.toLowerCase() === YY))));
+      return 3 !== QY.length || QY.includes(void 0) ? null : {
+        blade: QY[0],
+        guard: QY[1],
+        handle: QY[2]
       }
     }
-    const Vp = new Map;
+    const GY = new Map;
 
-    function vp(pp) {
-      var op;
-      let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cp;
-      const Zp = "string" === typeof pp ? dp(pp) : pp;
-      if (null === Zp) return null;
-      const Tp = rp(Zp),
-        ap = gp === Cp ? Vp.get(Tp) : void 0;
-      if (void 0 !== ap) return ap;
-      const ip = function(pp, op) {
-        var gp, Zp, Tp, ap, Cp, ip, Up, dp, Vp;
+    function AY(YY) {
+      var QY;
+      let bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FY;
+      const lY = "string" === typeof YY ? DY(YY) : YY;
+      if (null === lY) return null;
+      const HY = eY(lY),
+        VY = bY === FY ? GY.get(HY) : void 0;
+      if (void 0 !== VY) return VY;
+      const xY = function(YY, QY) {
+        var bY, lY, HY, VY, FY, xY, KY, DY, GY;
         const {
-          blade: vp,
-          guard: yp,
-          handle: sp
-        } = pp, Jp = Op, Lp = vp === yp && yp === sp, kp = Rp((1 + Jp[vp].bladeDamage) * (Lp ? 1 + bp : 1)), Mp = null !== (gp = op.damageMultiplier) && void 0 !== gp ? gp : kp, np = null !== (Zp = op.cooldownMultiplier) && void 0 !== Zp ? Zp : Jp[sp].handleCooldown, Xp = null !== (Tp = op.knockbackMultiplier) && void 0 !== Tp ? Tp : Rp(1 + Jp[sp].handleKnockback), mp = null !== (ap = op.reachBonus) && void 0 !== ap ? ap : Jp[sp].handleReach, Wp = null !== (Cp = op.damageReduction) && void 0 !== Cp ? Cp : Jp[yp].guardReduction, cp = null !== (ip = op.traits) && void 0 !== ip ? ip : function(pp) {
-          const op = {},
-            gp = {};
-          for (const Dp of zp) {
-            var Zp, Tp;
-            const zp = Op[Sp(pp, Dp)].trait;
-            null !== zp && (op[zp] = (null !== (Zp = op[zp]) && void 0 !== Zp ? Zp : 0) + Bp[Dp], gp[zp] = (null !== (Tp = gp[zp]) && void 0 !== Tp ? Tp : 0) + 1)
+          blade: AY,
+          guard: jY,
+          handle: cY
+        } = YY, hY = qY, wY = AY === jY && jY === cY, dY = mY((1 + hY[AY].bladeDamage) * (wY ? 1 + fY : 1)), gY = null !== (bY = QY.damageMultiplier) && void 0 !== bY ? bY : dY, zY = null !== (lY = QY.cooldownMultiplier) && void 0 !== lY ? lY : hY[cY].handleCooldown, iY = null !== (HY = QY.knockbackMultiplier) && void 0 !== HY ? HY : mY(1 + hY[cY].handleKnockback), uY = null !== (VY = QY.reachBonus) && void 0 !== VY ? VY : hY[cY].handleReach, OY = null !== (FY = QY.damageReduction) && void 0 !== FY ? FY : hY[jY].guardReduction, WY = null !== (xY = QY.traits) && void 0 !== xY ? xY : function(YY) {
+          const QY = {},
+            bY = {};
+          for (const BY of vY) {
+            var lY, HY;
+            const vY = qY[LY(YY, BY)].trait;
+            null !== vY && (QY[vY] = (null !== (lY = QY[vY]) && void 0 !== lY ? lY : 0) + yY[BY], bY[vY] = (null !== (HY = bY[vY]) && void 0 !== HY ? HY : 0) + 1)
           }
-          for (const zp of Object.keys(op)) {
-            const pp = 3 === gp[zp] ? lp : 2 === gp[zp] ? Ip : 1;
-            op[zp] = Rp(op[zp] * pp)
+          for (const vY of Object.keys(QY)) {
+            const YY = 3 === bY[vY] ? ZY : 2 === bY[vY] ? pY : 1;
+            QY[vY] = mY(QY[vY] * YY)
           }
-          return op
-        }(pp), Gp = null !== (Up = op.ability) && void 0 !== Up ? Up : null, wp = void 0 !== op.name, Pp = null !== (dp = op.name) && void 0 !== dp ? dp : Lp ? `Pure ${vp} Sword` : `${Jp[yp].epithet} ${vp} Sword`, Hp = null !== (Vp = op.lore) && void 0 !== Vp ? Vp : `Forged by the Forge Mother from a ${vp.toLowerCase()} blade, ${yp.toLowerCase()} guard and ${sp.toLowerCase()} handle.`, Yp = function(pp) {
+          return QY
+        }(YY), tY = null !== (KY = QY.ability) && void 0 !== KY ? KY : null, EY = void 0 !== QY.name, UY = null !== (DY = QY.name) && void 0 !== DY ? DY : wY ? `Pure ${AY} Sword` : `${hY[jY].epithet} ${AY} Sword`, NY = null !== (GY = QY.lore) && void 0 !== GY ? GY : `Forged by the Forge Mother from a ${AY.toLowerCase()} blade, ${jY.toLowerCase()} guard and ${cY.toLowerCase()} handle.`, IY = function(YY) {
           let {
-            blade: op,
-            guard: gp,
-            handle: Zp
-          } = pp;
-          const Tp = Op;
-          return Dp * (Tp[op].value + Tp[gp].value + Tp[Zp].value)
-        }(pp), xp = Jp[vp].value + Jp[yp].value + Jp[sp].value, Qp = wp ? "Tier 5" : xp <= 4 ? "Tier 1" : xp <= 8 ? "Tier 2" : xp <= 14 ? "Tier 3" : xp <= 22 ? "Tier 4" : "Tier 5", Ep = [];
-        1 !== Mp && Ep.push(`${Ap(Mp-1)} damage`);
-        1 !== np && Ep.push(`${Fp(1/np-1)} faster strikes`);
-        1 !== Xp && Ep.push(`${Ap(Xp-1)} knockback`);
-        mp > 0 && Ep.push(`+${mp} reach`);
-        Wp > 0 && Ep.push(`${Fp(Wp)} less damage taken while held`);
-        const hp = [];
-        for (const zp of Object.keys(cp)) hp.push(`${jp[zp].name}: ${jp[zp].describe(cp[zp])}`);
-        null !== Gp && hp.push(`${qp[Gp].name}: ${qp[Gp].description}`);
-        return Ep.push(...hp), {
-          id: rp(pp),
-          parts: pp,
-          baseSword: Jp[vp].baseSword,
-          displayName: Pp,
-          lore: Hp,
-          properties: Ep,
-          effects: hp,
-          named: wp,
-          damageMultiplier: Mp,
-          cooldownMultiplier: np,
-          knockbackMultiplier: Xp,
-          reachBonus: mp,
-          damageReduction: Wp,
-          traits: cp,
-          ability: Gp,
-          coalCost: Yp,
-          enchantmentTier: Qp,
-          powerMultiplier: Rp(Mp / np)
+            blade: QY,
+            guard: bY,
+            handle: lY
+          } = YY;
+          const HY = qY;
+          return BY * (HY[QY].value + HY[bY].value + HY[lY].value)
+        }(YY), sY = hY[AY].value + hY[jY].value + hY[cY].value, nY = EY ? "Tier 5" : sY <= 4 ? "Tier 1" : sY <= 8 ? "Tier 2" : sY <= 14 ? "Tier 3" : sY <= 22 ? "Tier 4" : "Tier 5", MY = [];
+        1 !== gY && MY.push(`${rY(gY-1)} damage`);
+        1 !== zY && MY.push(`${PY(1/zY-1)} faster strikes`);
+        1 !== iY && MY.push(`${rY(iY-1)} knockback`);
+        uY > 0 && MY.push(`+${uY} reach`);
+        OY > 0 && MY.push(`${PY(OY)} less damage taken while held`);
+        const aY = [];
+        for (const vY of Object.keys(WY)) aY.push(`${CY[vY].name}: ${CY[vY].describe(WY[vY])}`);
+        null !== tY && aY.push(`${oY[tY].name}: ${oY[tY].description}`);
+        return MY.push(...aY), {
+          id: eY(YY),
+          parts: YY,
+          baseSword: hY[AY].baseSword,
+          displayName: UY,
+          lore: NY,
+          properties: MY,
+          effects: aY,
+          named: EY,
+          damageMultiplier: gY,
+          cooldownMultiplier: zY,
+          knockbackMultiplier: iY,
+          reachBonus: uY,
+          damageReduction: OY,
+          traits: WY,
+          ability: tY,
+          coalCost: IY,
+          enchantmentTier: nY,
+          powerMultiplier: mY(gY / zY)
         }
-      }(Zp, null !== (op = gp[Tp]) && void 0 !== op ? op : {});
-      return gp === Cp && Vp.set(Tp, ip), ip
+      }(lY, null !== (QY = bY[HY]) && void 0 !== QY ? QY : {});
+      return bY === FY && GY.set(HY, xY), xY
     }
 
-    function Sp(pp, op) {
-      return "Blade" === op ? pp.blade : "Guard" === op ? pp.guard : pp.handle
+    function LY(YY, QY) {
+      return "Blade" === QY ? YY.blade : "Guard" === QY ? YY.guard : YY.handle
     }
 
-    function Rp(pp) {
-      return Math.round(100 * pp) / 100
+    function mY(YY) {
+      return Math.round(100 * YY) / 100
     }
 
-    function Fp(pp) {
-      return `${Math.round(100*pp)}%`
+    function PY(YY) {
+      return `${Math.round(100*YY)}%`
     }
 
-    function Ap(pp) {
-      return `${pp>=0?"+":""}${Fp(pp)}`
+    function rY(YY) {
+      return `${YY>=0?"+":""}${PY(YY)}`
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

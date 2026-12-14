@@ -1,83 +1,83 @@
 export const id = 264;
 export const ids = [264, 265];
 export const modules = {
-  37739: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      reportJsMainStall: () => Dp,
-      resetJsMainStallReport: () => ap
+  37936: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      reportJsMainStall: () => BY,
+      resetJsMainStallReport: () => VY
     });
-    var Zp = gp(37741),
-      Tp = gp(2397),
-      zp = gp(37750);
-    let Op = !1;
+    var lY = bY(37938),
+      HY = bY(2345),
+      vY = bY(37947);
+    let qY = !1;
 
-    function Dp(pp, op, gp, Dp) {
-      Op || (Op = !0, (0, Tp.reportClientError)("wasm_load", (0, zp.b)(pp, op, gp, Dp, (0, zp.e)()), "JS-mainStall", !0, Zp.CAPPED_COUNTS_VISIT_CAP))
+    function BY(YY, QY, bY, BY) {
+      qY || (qY = !0, (0, HY.reportClientError)("wasm_load", (0, vY.e)(YY, QY, bY, BY, (0, vY.h)()), "JS-mainStall", !0, lY.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function ap() {
-      Op = !1
+    function VY() {
+      qY = !1
     }
   },
-  37750: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op,
-      e: () => zp
+  37947: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      h: () => vY
     });
-    var Zp = gp(976),
-      Tp = gp(37755);
+    var lY = bY(962),
+      HY = bY(37949);
 
-    function zp() {
-      var pp;
-      return null !== (pp = (0, Zp.y)()) && void 0 !== pp ? pp : "unknown"
+    function vY() {
+      var YY;
+      return null !== (YY = (0, lY.z)()) && void 0 !== YY ? YY : "unknown"
     }
 
-    function Op(pp, op, gp, Zp, zp) {
-      const Op = null === op ? "untimed" : `${Math.round(op)} ms`;
-      return `frames stalled, ${gp}, gpu ${(0,Tp.e)(zp)}, blocking ${Op}, drawn ${Math.round(pp)} ms apart, timers ${Zp.timers}, timer gap ${Math.round(Zp.longestGapMs)} ms`
+    function qY(YY, QY, bY, lY, vY) {
+      const qY = null === QY ? "untimed" : `${Math.round(QY)} ms`;
+      return `frames stalled, ${bY}, gpu ${(0,HY.b)(vY)}, blocking ${qY}, drawn ${Math.round(YY)} ms apart, timers ${lY.timers}, timer gap ${Math.round(lY.longestGapMs)} ms`
     }
   },
-  37741: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      CAPPED_COUNTS_VISIT_CAP: () => zp,
-      reportCappedWasmFailure: () => ap,
-      reportUncappedWasmFailure: () => Dp,
-      reportWasmCrash: () => Tp,
-      reportWasmFailure: () => Op
+  37938: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      CAPPED_COUNTS_VISIT_CAP: () => vY,
+      reportCappedWasmFailure: () => VY,
+      reportUncappedWasmFailure: () => BY,
+      reportWasmCrash: () => HY,
+      reportWasmFailure: () => qY
     });
-    var Zp = gp(2397);
+    var lY = bY(2345);
 
-    function Tp(pp) {
-      (0, Zp.reportClientError)("wasm_load", pp.message, pp.code)
+    function HY(YY) {
+      (0, lY.reportClientError)("wasm_load", YY.message, YY.code)
     }
-    const zp = Zp.MAX_ERRORS_PER_VISIT - 4;
+    const vY = lY.MAX_ERRORS_PER_VISIT - 4;
 
-    function Op(pp, op, gp, Tp) {
-      (0, Zp.reportClientError)(pp, op, gp, !1, Zp.MAX_ERRORS_PER_VISIT, {
-        context: Tp
+    function qY(YY, QY, bY, HY) {
+      (0, lY.reportClientError)(YY, QY, bY, !1, lY.MAX_ERRORS_PER_VISIT, {
+        context: HY
       })
     }
 
-    function Dp(pp, op, gp, Tp) {
-      (0, Zp.reportClientError)(pp, op, gp, !1, 1 / 0, {
-        context: Tp
+    function BY(YY, QY, bY, HY) {
+      (0, lY.reportClientError)(YY, QY, bY, !1, 1 / 0, {
+        context: HY
       })
     }
 
-    function ap(pp, op, gp, Tp) {
-      (0, Zp.reportClientError)(pp, op, gp, !1, zp, {
-        context: Tp
+    function VY(YY, QY, bY, HY) {
+      (0, lY.reportClientError)(YY, QY, bY, !1, vY, {
+        context: HY
       })
     }
   },
-  37755: (pp, op, gp) => {
-    function Zp(pp) {
-      return String(pp).replace(/\d/g, (pp => String.fromCharCode(97 + Number(pp))))
+  37949: (YY, QY, bY) => {
+    function lY(YY) {
+      return String(YY).replace(/\d/g, (YY => String.fromCharCode(97 + Number(YY))))
     }
-    gp.d(op, {
-      e: () => Zp
+    bY.d(QY, {
+      b: () => lY
     })
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

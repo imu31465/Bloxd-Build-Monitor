@@ -1,749 +1,749 @@
 export const id = 390;
 export const ids = [390];
 export const modules = {
-  65243: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp
+  65540: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY
     });
-    var Zp = gp(42451),
-      Tp = gp(65251);
-    class zp {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
-        this.maxDepth = gp, this.ugp = [], this._maxBlockCapacity = op || 64, this._selectionContent = new Zp.d(1024), this._creationFunc = pp
+    var lY = bY(42718),
+      HY = bY(65544);
+    class vY {
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 2;
+        this.maxDepth = bY, this.PlY = [], this._maxBlockCapacity = QY || 64, this._selectionContent = new lY.e(1024), this._creationFunc = YY
       }
-      update(pp, op, gp) {
-        Tp.d._CreateBlocks(pp, op, gp, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
+      update(YY, QY, bY) {
+        HY.d._CreateBlocks(YY, QY, bY, this._maxBlockCapacity, 0, this.maxDepth, this, this._creationFunc)
       }
-      Vgp(pp) {
-        for (let op = 0; op < this.blocks.length; op++) {
-          this.blocks[op].addEntry(pp)
+      llY(YY) {
+        for (let QY = 0; QY < this.blocks.length; QY++) {
+          this.blocks[QY].addEntry(YY)
         }
       }
-      fgp(pp) {
-        for (let op = 0; op < this.blocks.length; op++) {
-          this.blocks[op].removeEntry(pp)
+      glY(YY) {
+        for (let QY = 0; QY < this.blocks.length; QY++) {
+          this.blocks[QY].removeEntry(YY)
         }
       }
-      select(pp, op) {
+      select(YY, QY) {
         this._selectionContent.reset();
-        for (let gp = 0; gp < this.blocks.length; gp++) {
-          this.blocks[gp].select(pp, this._selectionContent, op)
+        for (let bY = 0; bY < this.blocks.length; bY++) {
+          this.blocks[bY].select(YY, this._selectionContent, QY)
         }
-        return op ? this._selectionContent.concat(this.ugp) : this._selectionContent.concatWithNoDuplicate(this.ugp), this._selectionContent
+        return QY ? this._selectionContent.concat(this.PlY) : this._selectionContent.concatWithNoDuplicate(this.PlY), this._selectionContent
       }
-      intersects(pp, op, gp) {
+      intersects(YY, QY, bY) {
         this._selectionContent.reset();
-        for (let Zp = 0; Zp < this.blocks.length; Zp++) {
-          this.blocks[Zp].intersects(pp, op, this._selectionContent, gp)
+        for (let lY = 0; lY < this.blocks.length; lY++) {
+          this.blocks[lY].intersects(YY, QY, this._selectionContent, bY)
         }
-        return gp ? this._selectionContent.concat(this.ugp) : this._selectionContent.concatWithNoDuplicate(this.ugp), this._selectionContent
+        return bY ? this._selectionContent.concat(this.PlY) : this._selectionContent.concatWithNoDuplicate(this.PlY), this._selectionContent
       }
-      intersectsRay(pp) {
+      intersectsRay(YY) {
         this._selectionContent.reset();
-        for (let op = 0; op < this.blocks.length; op++) {
-          this.blocks[op].intersectsRay(pp, this._selectionContent)
+        for (let QY = 0; QY < this.blocks.length; QY++) {
+          this.blocks[QY].intersectsRay(YY, this._selectionContent)
         }
-        return this._selectionContent.concatWithNoDuplicate(this.ugp), this._selectionContent
+        return this._selectionContent.concatWithNoDuplicate(this.PlY), this._selectionContent
       }
     }
-    zp.CreationFuncForMeshes = (pp, op) => {
-      const gp = pp.sK();
-      !pp.isBlocked && gp.boundingBox.intersectsMinMax(op.Bgp, op.agp) && op.entries.push(pp)
-    }, zp.CreationFuncForSubMeshes = (pp, op) => {
-      pp.sK().boundingBox.intersectsMinMax(op.Bgp, op.agp) && op.entries.push(pp)
+    vY.CreationFuncForMeshes = (YY, QY) => {
+      const bY = YY.x_();
+      !YY.isBlocked && bY.boundingBox.intersectsMinMax(QY.abY, QY.MbY) && QY.entries.push(YY)
+    }, vY.CreationFuncForSubMeshes = (YY, QY) => {
+      YY.x_().boundingBox.intersectsMinMax(QY.abY, QY.MbY) && QY.entries.push(YY)
     }
   },
-  65251: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp
+  65544: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY
     });
-    var Zp = gp(42311),
-      Tp = gp(42678);
-    class zp {
-      constructor(pp, op, gp, Zp, Tp, zp) {
-        this.entries = [], this.Ygp = new Array, this._capacity = gp, this._depth = Zp, this._maxDepth = Tp, this._creationFunc = zp, this._minPoint = pp, this._maxPoint = op, this.Ygp.push(pp.clone()), this.Ygp.push(op.clone()), this.Ygp.push(pp.clone()), this.Ygp[2].x = op.x, this.Ygp.push(pp.clone()), this.Ygp[3].y = op.y, this.Ygp.push(pp.clone()), this.Ygp[4].z = op.z, this.Ygp.push(op.clone()), this.Ygp[5].z = pp.z, this.Ygp.push(op.clone()), this.Ygp[6].x = pp.x, this.Ygp.push(op.clone()), this.Ygp[7].y = pp.y
+    var lY = bY(42582),
+      HY = bY(42931);
+    class vY {
+      constructor(YY, QY, bY, lY, HY, vY) {
+        this.entries = [], this.rlY = new Array, this._capacity = bY, this._depth = lY, this._maxDepth = HY, this._creationFunc = vY, this._minPoint = YY, this._maxPoint = QY, this.rlY.push(YY.clone()), this.rlY.push(QY.clone()), this.rlY.push(YY.clone()), this.rlY[2].x = QY.x, this.rlY.push(YY.clone()), this.rlY[3].y = QY.y, this.rlY.push(YY.clone()), this.rlY[4].z = QY.z, this.rlY.push(QY.clone()), this.rlY[5].z = YY.z, this.rlY.push(QY.clone()), this.rlY[6].x = YY.x, this.rlY.push(QY.clone()), this.rlY[7].y = YY.y
       }
       get capacity() {
         return this._capacity
       }
-      get Bgp() {
+      get abY() {
         return this._minPoint
       }
-      get agp() {
+      get MbY() {
         return this._maxPoint
       }
-      addEntry(pp) {
+      addEntry(YY) {
         if (this.blocks)
-          for (let op = 0; op < this.blocks.length; op++) {
-            this.blocks[op].addEntry(pp)
-          } else this._creationFunc(pp, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
+          for (let QY = 0; QY < this.blocks.length; QY++) {
+            this.blocks[QY].addEntry(YY)
+          } else this._creationFunc(YY, this), this.entries.length > this.capacity && this._depth < this._maxDepth && this.createInnerBlocks()
       }
-      removeEntry(pp) {
+      removeEntry(YY) {
         if (this.blocks) {
-          for (let op = 0; op < this.blocks.length; op++) {
-            this.blocks[op].removeEntry(pp)
+          for (let QY = 0; QY < this.blocks.length; QY++) {
+            this.blocks[QY].removeEntry(YY)
           }
           return
         }
-        const op = this.entries.indexOf(pp);
-        op > -1 && this.entries.splice(op, 1)
+        const QY = this.entries.indexOf(YY);
+        QY > -1 && this.entries.splice(QY, 1)
       }
-      addEntries(pp) {
-        for (let op = 0; op < pp.length; op++) {
-          const gp = pp[op];
-          this.addEntry(gp)
+      addEntries(YY) {
+        for (let QY = 0; QY < YY.length; QY++) {
+          const bY = YY[QY];
+          this.addEntry(bY)
         }
       }
-      select(pp, op, gp) {
-        if (Tp.c.IsInFrustum(this.Ygp, pp)) {
+      select(YY, QY, bY) {
+        if (HY.c.IsInFrustum(this.rlY, YY)) {
           if (this.blocks) {
-            for (let Zp = 0; Zp < this.blocks.length; Zp++) {
-              this.blocks[Zp].select(pp, op, gp)
+            for (let lY = 0; lY < this.blocks.length; lY++) {
+              this.blocks[lY].select(YY, QY, bY)
             }
             return
           }
-          gp ? op.concat(this.entries) : op.concatWithNoDuplicate(this.entries)
+          bY ? QY.concat(this.entries) : QY.concatWithNoDuplicate(this.entries)
         }
       }
-      intersects(pp, op, gp, Zp) {
-        if (Tp.c.IntersectsSphere(this._minPoint, this._maxPoint, pp, op)) {
+      intersects(YY, QY, bY, lY) {
+        if (HY.c.IntersectsSphere(this._minPoint, this._maxPoint, YY, QY)) {
           if (this.blocks) {
-            for (let Tp = 0; Tp < this.blocks.length; Tp++) {
-              this.blocks[Tp].intersects(pp, op, gp, Zp)
+            for (let HY = 0; HY < this.blocks.length; HY++) {
+              this.blocks[HY].intersects(YY, QY, bY, lY)
             }
             return
           }
-          Zp ? gp.concat(this.entries) : gp.concatWithNoDuplicate(this.entries)
+          lY ? bY.concat(this.entries) : bY.concatWithNoDuplicate(this.entries)
         }
       }
-      intersectsRay(pp, op) {
-        if (pp.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
+      intersectsRay(YY, QY) {
+        if (YY.intersectsBoxMinMax(this._minPoint, this._maxPoint)) {
           if (this.blocks) {
-            for (let gp = 0; gp < this.blocks.length; gp++) {
-              this.blocks[gp].intersectsRay(pp, op)
+            for (let bY = 0; bY < this.blocks.length; bY++) {
+              this.blocks[bY].intersectsRay(YY, QY)
             }
             return
           }
-          op.concatWithNoDuplicate(this.entries)
+          QY.concatWithNoDuplicate(this.entries)
         }
       }
       createInnerBlocks() {
-        zp._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
+        vY._CreateBlocks(this._minPoint, this._maxPoint, this.entries, this._capacity, this._depth, this._maxDepth, this, this._creationFunc), this.entries.splice(0)
       }
-      static _CreateBlocks(pp, op, gp, Tp, Op, Dp, ap, Bp) {
-        ap.blocks = new Array;
-        const Ip = new Zp.r((op.x - pp.x) / 2, (op.y - pp.y) / 2, (op.z - pp.z) / 2);
-        for (let Zp = 0; Zp < 2; Zp++)
-          for (let op = 0; op < 2; op++)
-            for (let lp = 0; lp < 2; lp++) {
-              const bp = pp.add(Ip.multiplyByFloats(Zp, op, lp)),
-                jp = pp.add(Ip.multiplyByFloats(Zp + 1, op + 1, lp + 1)),
-                qp = new zp(bp, jp, Tp, Op + 1, Dp, Bp);
-              qp.addEntries(gp), ap.blocks.push(qp)
+      static _CreateBlocks(YY, QY, bY, HY, qY, BY, VY, yY) {
+        VY.blocks = new Array;
+        const pY = new lY.l((QY.x - YY.x) / 2, (QY.y - YY.y) / 2, (QY.z - YY.z) / 2);
+        for (let lY = 0; lY < 2; lY++)
+          for (let QY = 0; QY < 2; QY++)
+            for (let ZY = 0; ZY < 2; ZY++) {
+              const fY = YY.add(pY.multiplyByFloats(lY, QY, ZY)),
+                CY = YY.add(pY.multiplyByFloats(lY + 1, QY + 1, ZY + 1)),
+                oY = new vY(fY, CY, HY, qY + 1, BY, yY);
+              oY.addEntries(bY), VY.blocks.push(oY)
             }
       }
     }
   },
-  65253: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ip
+  65549: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY
     });
-    var Zp = gp(42432),
-      Tp = gp(42311),
-      zp = gp(42789),
-      Op = gp(65200),
-      Dp = gp(42514),
-      ap = gp(42145),
-      Bp = gp(65243);
-    class Ip {
-      constructor(pp) {
-        this.name = Dp.b.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new Op.x(Tp.r.Zero(), new Tp.r(1, 1, 1)), (pp = pp || ap.c.LastCreatedScene) && (this.ip = pp, this.ip.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.ip.getActiveSubMeshCandidates = pp => this.getActiveSubMeshCandidates(pp), this.ip.getCollidingSubMeshCandidates = (pp, op) => this.getCollidingSubMeshCandidates(pp, op), this.ip.getIntersectingSubMeshCandidates = (pp, op) => this.getIntersectingSubMeshCandidates(pp, op))
+    var lY = bY(42699),
+      HY = bY(42582),
+      vY = bY(43037),
+      qY = bY(65501),
+      BY = bY(42784),
+      VY = bY(42426),
+      yY = bY(65540);
+    class pY {
+      constructor(YY) {
+        this.name = BY.d.NAME_OCTREE, this.checksIsEnabled = !0, this._tempRay = new qY.w(HY.l.Zero(), new HY.l(1, 1, 1)), (YY = YY || VY.c.LastCreatedScene) && (this.KB = YY, this.KB.getActiveMeshCandidates = () => this.getActiveMeshCandidates(), this.KB.getActiveSubMeshCandidates = YY => this.getActiveSubMeshCandidates(YY), this.KB.getCollidingSubMeshCandidates = (YY, QY) => this.getCollidingSubMeshCandidates(YY, QY), this.KB.getIntersectingSubMeshCandidates = (YY, QY) => this.getIntersectingSubMeshCandidates(YY, QY))
       }
       register() {
-        this.ip.onMeshRemovedObservable.add((pp => {
-          const op = this.ip.selectionOctree;
-          if (void 0 !== op && null !== op) {
-            const gp = op.ugp.indexOf(pp); - 1 !== gp && op.ugp.splice(gp, 1)
+        this.KB.onMeshRemovedObservable.add((YY => {
+          const QY = this.KB.selectionOctree;
+          if (void 0 !== QY && null !== QY) {
+            const bY = QY.PlY.indexOf(YY); - 1 !== bY && QY.PlY.splice(bY, 1)
           }
-        })), this.ip.onMeshImportedObservable.add((pp => {
-          const op = this.ip.selectionOctree;
-          void 0 !== op && null !== op && op.Vgp(pp)
+        })), this.KB.onMeshImportedObservable.add((YY => {
+          const QY = this.KB.selectionOctree;
+          void 0 !== QY && null !== QY && QY.llY(YY)
         }))
       }
       getActiveMeshCandidates() {
-        return this.ip.gZp?.select(this.ip.frustumPlanes) || this.ip._getDefaultMeshCandidates()
+        return this.KB.WlY?.select(this.KB.frustumPlanes) || this.KB._getDefaultMeshCandidates()
       }
-      getActiveSubMeshCandidates(pp) {
-        if (pp._submeshesOctree && pp.useOctreeForRenderingSelection) {
-          return pp._submeshesOctree.select(this.ip.frustumPlanes)
+      getActiveSubMeshCandidates(YY) {
+        if (YY._submeshesOctree && YY.useOctreeForRenderingSelection) {
+          return YY._submeshesOctree.select(this.KB.frustumPlanes)
         }
-        return this.ip._getDefaultSubMeshCandidates(pp)
+        return this.KB._getDefaultSubMeshCandidates(YY)
       }
-      getIntersectingSubMeshCandidates(pp, op) {
-        if (pp._submeshesOctree && pp.useOctreeForPicking) {
-          Op.x.TransformToRef(op, pp.getWorldMatrix(), this._tempRay);
-          return pp._submeshesOctree.intersectsRay(this._tempRay)
+      getIntersectingSubMeshCandidates(YY, QY) {
+        if (YY._submeshesOctree && YY.useOctreeForPicking) {
+          qY.w.TransformToRef(QY, YY.getWorldMatrix(), this._tempRay);
+          return YY._submeshesOctree.intersectsRay(this._tempRay)
         }
-        return this.ip._getDefaultSubMeshCandidates(pp)
+        return this.KB._getDefaultSubMeshCandidates(YY)
       }
-      getCollidingSubMeshCandidates(pp, op) {
-        if (pp._submeshesOctree && pp.useOctreeForCollisions) {
-          const gp = op._velocityWorldLength + Math.max(op._radius.x, op._radius.y, op._radius.z);
-          return pp._submeshesOctree.intersects(op._basePointWorld, gp)
+      getCollidingSubMeshCandidates(YY, QY) {
+        if (YY._submeshesOctree && YY.useOctreeForCollisions) {
+          const bY = QY._velocityWorldLength + Math.max(QY._radius.x, QY._radius.y, QY._radius.z);
+          return YY._submeshesOctree.intersects(QY._basePointWorld, bY)
         }
-        return this.ip._getDefaultSubMeshCandidates(pp)
+        return this.KB._getDefaultSubMeshCandidates(YY)
       }
       rebuild() {}
       dispose() {}
     }
-    let lp = !1;
-    lp || (lp = !0, Zp.f.prototype.createOrUpdateSelectionOctree = function() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
-        gp = this._getComponent(Dp.b.NAME_OCTREE);
-      gp || (gp = new Ip(this), this.RP(gp)), this.gZp || (this.gZp = new Bp.d(Bp.d.CreationFuncForMeshes, pp, op));
-      const Zp = this.getWorldExtends();
-      return this.gZp.update(Zp.min, Zp.max, this.meshes), this.gZp
-    }, Object.defineProperty(Zp.f.prototype, "selectionOctree", {
+    let ZY = !1;
+    ZY || (ZY = !0, lY.i.prototype.createOrUpdateSelectionOctree = function() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2,
+        bY = this._getComponent(BY.d.NAME_OCTREE);
+      bY || (bY = new pY(this), this.qJ(bY)), this.WlY || (this.WlY = new yY.d(yY.d.CreationFuncForMeshes, YY, QY));
+      const lY = this.getWorldExtends();
+      return this.WlY.update(lY.min, lY.max, this.meshes), this.WlY
+    }, Object.defineProperty(lY.i.prototype, "selectionOctree", {
       get: function() {
-        return this.gZp
+        return this.WlY
       },
       enumerable: !0,
       configurable: !0
-    }), zp.d.prototype.createOrUpdateSubmeshesOctree = function() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
-        op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-      const gp = this.rK();
-      let Zp = gp._getComponent(Dp.b.NAME_OCTREE);
-      Zp || (Zp = new Ip(gp), gp.RP(Zp)), this._submeshesOctree || (this._submeshesOctree = new Bp.d(Bp.d.CreationFuncForSubMeshes, pp, op)), this.computeWorldMatrix(!0);
-      const Tp = this.sK().boundingBox;
-      return this._submeshesOctree.update(Tp.minimumWorld, Tp.maximumWorld, this.Ey), this._submeshesOctree
+    }), vY.b.prototype.createOrUpdateSubmeshesOctree = function() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 64,
+        QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+      const bY = this.F_();
+      let lY = bY._getComponent(BY.d.NAME_OCTREE);
+      lY || (lY = new pY(bY), bY.qJ(lY)), this._submeshesOctree || (this._submeshesOctree = new yY.d(yY.d.CreationFuncForSubMeshes, YY, QY)), this.computeWorldMatrix(!0);
+      const HY = this.x_().boundingBox;
+      return this._submeshesOctree.update(HY.minimumWorld, HY.maximumWorld, this.Gw), this._submeshesOctree
     })
   },
-  65200: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Lp,
-      e: () => Cp,
-      g: () => qp,
-      h: () => jp,
-      l: () => sp,
-      n: () => yp,
-      p: () => Rp,
-      r: () => Ap,
-      u: () => Fp,
-      x: () => lp
+  65501: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => wY,
+      f: () => FY,
+      h: () => oY,
+      k: () => CY,
+      o: () => cY,
+      p: () => jY,
+      q: () => mY,
+      r: () => rY,
+      s: () => PY,
+      w: () => ZY
     });
-    var Zp = gp(42319),
-      Tp = gp(42311),
-      zp = gp(42328),
-      Op = gp(42663),
-      Dp = gp(42479),
-      ap = gp(42145),
-      Bp = gp(42533);
-    const Ip = {
+    var lY = bY(42584),
+      HY = bY(42582),
+      vY = bY(42592),
+      qY = bY(42915),
+      BY = bY(42749),
+      VY = bY(42426),
+      yY = bY(42813);
+    const pY = {
       internalPickerForMesh: void 0
     };
-    class lp {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
-          Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Zp.d;
-        this.origin = pp, this.direction = op, this.length = gp, this.epsilon = Tp
+    class ZY {
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Number.MAX_VALUE,
+          HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lY.e;
+        this.origin = YY, this.direction = QY, this.length = bY, this.epsilon = HY
       }
       clone() {
-        return new lp(this.origin.clone(), this.direction.clone(), this.length)
+        return new ZY(this.origin.clone(), this.direction.clone(), this.length)
       }
-      intersectsBoxMinMax(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const Zp = lp._TmpVector3[0].lgp(pp.x - gp, pp.y - gp, pp.z - gp),
-          Tp = lp._TmpVector3[1].lgp(op.x + gp, op.y + gp, op.z + gp);
-        let zp, Op, Dp, ap, Bp = 0,
-          Ip = Number.MAX_VALUE;
+      intersectsBoxMinMax(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const lY = ZY._TmpVector3[0].TbY(YY.x - bY, YY.y - bY, YY.z - bY),
+          HY = ZY._TmpVector3[1].TbY(QY.x + bY, QY.y + bY, QY.z + bY);
+        let vY, qY, BY, VY, yY = 0,
+          pY = Number.MAX_VALUE;
         if (Math.abs(this.direction.x) < 1e-7) {
-          if (this.origin.x < Zp.x || this.origin.x > Tp.x) return !1
-        } else if (zp = 1 / this.direction.x, Op = (Zp.x - this.origin.x) * zp, Dp = (Tp.x - this.origin.x) * zp, Dp === -1 / 0 && (Dp = 1 / 0), Op > Dp && (ap = Op, Op = Dp, Dp = ap), Bp = Math.max(Op, Bp), Ip = Math.min(Dp, Ip), Bp > Ip) return !1;
+          if (this.origin.x < lY.x || this.origin.x > HY.x) return !1
+        } else if (vY = 1 / this.direction.x, qY = (lY.x - this.origin.x) * vY, BY = (HY.x - this.origin.x) * vY, BY === -1 / 0 && (BY = 1 / 0), qY > BY && (VY = qY, qY = BY, BY = VY), yY = Math.max(qY, yY), pY = Math.min(BY, pY), yY > pY) return !1;
         if (Math.abs(this.direction.y) < 1e-7) {
-          if (this.origin.y < Zp.y || this.origin.y > Tp.y) return !1
-        } else if (zp = 1 / this.direction.y, Op = (Zp.y - this.origin.y) * zp, Dp = (Tp.y - this.origin.y) * zp, Dp === -1 / 0 && (Dp = 1 / 0), Op > Dp && (ap = Op, Op = Dp, Dp = ap), Bp = Math.max(Op, Bp), Ip = Math.min(Dp, Ip), Bp > Ip) return !1;
+          if (this.origin.y < lY.y || this.origin.y > HY.y) return !1
+        } else if (vY = 1 / this.direction.y, qY = (lY.y - this.origin.y) * vY, BY = (HY.y - this.origin.y) * vY, BY === -1 / 0 && (BY = 1 / 0), qY > BY && (VY = qY, qY = BY, BY = VY), yY = Math.max(qY, yY), pY = Math.min(BY, pY), yY > pY) return !1;
         if (Math.abs(this.direction.z) < 1e-7) {
-          if (this.origin.z < Zp.z || this.origin.z > Tp.z) return !1
-        } else if (zp = 1 / this.direction.z, Op = (Zp.z - this.origin.z) * zp, Dp = (Tp.z - this.origin.z) * zp, Dp === -1 / 0 && (Dp = 1 / 0), Op > Dp && (ap = Op, Op = Dp, Dp = ap), Bp = Math.max(Op, Bp), Ip = Math.min(Dp, Ip), Bp > Ip) return !1;
+          if (this.origin.z < lY.z || this.origin.z > HY.z) return !1
+        } else if (vY = 1 / this.direction.z, qY = (lY.z - this.origin.z) * vY, BY = (HY.z - this.origin.z) * vY, BY === -1 / 0 && (BY = 1 / 0), qY > BY && (VY = qY, qY = BY, BY = VY), yY = Math.max(qY, yY), pY = Math.min(BY, pY), yY > pY) return !1;
         return !0
       }
-      intersectsBox(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.intersectsBoxMinMax(pp.minimum, pp.maximum, op)
+      intersectsBox(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.intersectsBoxMinMax(YY.minimum, YY.maximum, QY)
       }
-      intersectsSphere(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const gp = pp.center.x - this.origin.x,
-          Zp = pp.center.y - this.origin.y,
-          Tp = pp.center.z - this.origin.z,
-          zp = gp * gp + Zp * Zp + Tp * Tp,
-          Op = pp.radius + op,
-          Dp = Op * Op;
-        if (zp <= Dp) return !0;
-        const ap = gp * this.direction.x + Zp * this.direction.y + Tp * this.direction.z;
-        if (ap < 0) return !1;
-        return zp - ap * ap <= Dp
+      intersectsSphere(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const bY = YY.center.x - this.origin.x,
+          lY = YY.center.y - this.origin.y,
+          HY = YY.center.z - this.origin.z,
+          vY = bY * bY + lY * lY + HY * HY,
+          qY = YY.radius + QY,
+          BY = qY * qY;
+        if (vY <= BY) return !0;
+        const VY = bY * this.direction.x + lY * this.direction.y + HY * this.direction.z;
+        if (VY < 0) return !1;
+        return vY - VY * VY <= BY
       }
-      intersectsTriangle(pp, op, gp) {
-        const Zp = lp._TmpVector3[0],
-          zp = lp._TmpVector3[1],
-          Dp = lp._TmpVector3[2],
-          ap = lp._TmpVector3[3],
-          Bp = lp._TmpVector3[4];
-        op.subtractToRef(pp, Zp), gp.subtractToRef(pp, zp), Tp.r.CrossToRef(this.direction, zp, Dp);
-        const Ip = Tp.r.Dot(Zp, Dp);
-        if (0 === Ip) return null;
-        const bp = 1 / Ip;
-        this.origin.subtractToRef(pp, ap);
-        const jp = Tp.r.Dot(ap, Dp) * bp;
-        if (jp < -this.epsilon || jp > 1 + this.epsilon) return null;
-        Tp.r.CrossToRef(ap, Zp, Bp);
-        const qp = Tp.r.Dot(this.direction, Bp) * bp;
-        if (qp < -this.epsilon || jp + qp > 1 + this.epsilon) return null;
-        const Cp = Tp.r.Dot(zp, Bp) * bp;
-        return Cp > this.length || Cp < 0 ? null : new Op.d(1 - jp - qp, jp, Cp)
+      intersectsTriangle(YY, QY, bY) {
+        const lY = ZY._TmpVector3[0],
+          vY = ZY._TmpVector3[1],
+          BY = ZY._TmpVector3[2],
+          VY = ZY._TmpVector3[3],
+          yY = ZY._TmpVector3[4];
+        QY.subtractToRef(YY, lY), bY.subtractToRef(YY, vY), HY.l.CrossToRef(this.direction, vY, BY);
+        const pY = HY.l.Dot(lY, BY);
+        if (0 === pY) return null;
+        const fY = 1 / pY;
+        this.origin.subtractToRef(YY, VY);
+        const CY = HY.l.Dot(VY, BY) * fY;
+        if (CY < -this.epsilon || CY > 1 + this.epsilon) return null;
+        HY.l.CrossToRef(VY, lY, yY);
+        const oY = HY.l.Dot(this.direction, yY) * fY;
+        if (oY < -this.epsilon || CY + oY > 1 + this.epsilon) return null;
+        const FY = HY.l.Dot(vY, yY) * fY;
+        return FY > this.length || FY < 0 ? null : new qY.b(1 - CY - oY, CY, FY)
       }
-      intersectsPlane(pp) {
-        let op;
-        const gp = Tp.r.Dot(pp.normal, this.direction);
-        if (Math.abs(gp) < 9.99999997475243e-7) return null;
+      intersectsPlane(YY) {
+        let QY;
+        const bY = HY.l.Dot(YY.normal, this.direction);
+        if (Math.abs(bY) < 9.99999997475243e-7) return null;
         {
-          const Zp = Tp.r.Dot(pp.normal, this.origin);
-          return op = (-pp.d - Zp) / gp, op < 0 ? op < -9.99999997475243e-7 ? null : 0 : op
+          const lY = HY.l.Dot(YY.normal, this.origin);
+          return QY = (-YY.d - lY) / bY, QY < 0 ? QY < -9.99999997475243e-7 ? null : 0 : QY
         }
       }
-      intersectsAxis(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        switch (pp) {
+      intersectsAxis(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        switch (YY) {
           case "y": {
-            const pp = (this.origin.y - op) / this.direction.y;
-            return pp > 0 ? null : new Tp.r(this.origin.x + this.direction.x * -pp, op, this.origin.z + this.direction.z * -pp)
+            const YY = (this.origin.y - QY) / this.direction.y;
+            return YY > 0 ? null : new HY.l(this.origin.x + this.direction.x * -YY, QY, this.origin.z + this.direction.z * -YY)
           }
           case "x": {
-            const pp = (this.origin.x - op) / this.direction.x;
-            return pp > 0 ? null : new Tp.r(op, this.origin.y + this.direction.y * -pp, this.origin.z + this.direction.z * -pp)
+            const YY = (this.origin.x - QY) / this.direction.x;
+            return YY > 0 ? null : new HY.l(QY, this.origin.y + this.direction.y * -YY, this.origin.z + this.direction.z * -YY)
           }
           case "z": {
-            const pp = (this.origin.z - op) / this.direction.z;
-            return pp > 0 ? null : new Tp.r(this.origin.x + this.direction.x * -pp, this.origin.y + this.direction.y * -pp, op)
+            const YY = (this.origin.z - QY) / this.direction.z;
+            return YY > 0 ? null : new HY.l(this.origin.x + this.direction.x * -YY, this.origin.y + this.direction.y * -YY, QY)
           }
           default:
             return null
         }
       }
-      vZp(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          zp = arguments.length > 4 ? arguments[4] : void 0,
-          Op = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const Dp = Tp.l.Matrix[0];
-        return pp.getWorldMatrix().invertToRef(Dp), this._tmpRay ? lp.TransformToRef(this, Dp, this._tmpRay) : this._tmpRay = lp.Transform(this, Dp), pp.intersects(this._tmpRay, op, gp, Zp, zp, Op)
+      lHY(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          vY = arguments.length > 4 ? arguments[4] : void 0,
+          qY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const BY = HY.h.Matrix[0];
+        return YY.getWorldMatrix().invertToRef(BY), this._tmpRay ? ZY.TransformToRef(this, BY, this._tmpRay) : this._tmpRay = ZY.Transform(this, BY), YY.intersects(this._tmpRay, QY, bY, lY, vY, qY)
       }
-      intersectsMeshes(pp, op, gp) {
-        gp ? gp.length = 0 : gp = [];
-        for (let Zp = 0; Zp < pp.length; Zp++) {
-          const Tp = this.vZp(pp[Zp], op);
-          Tp.hit && gp.push(Tp)
+      intersectsMeshes(YY, QY, bY) {
+        bY ? bY.length = 0 : bY = [];
+        for (let lY = 0; lY < YY.length; lY++) {
+          const HY = this.lHY(YY[lY], QY);
+          HY.hit && bY.push(HY)
         }
-        return gp.sort(this._comparePickingInfo), gp
+        return bY.sort(this._comparePickingInfo), bY
       }
-      _comparePickingInfo(pp, op) {
-        return pp.distance < op.distance ? -1 : pp.distance > op.distance ? 1 : 0
+      _comparePickingInfo(YY, QY) {
+        return YY.distance < QY.distance ? -1 : YY.distance > QY.distance ? 1 : 0
       }
-      intersectionSegment(pp, op, gp) {
-        const Zp = this.origin,
-          zp = Tp.l.Gy[0],
-          Op = Tp.l.Gy[1],
-          Dp = Tp.l.Gy[2],
-          ap = Tp.l.Gy[3];
-        op.subtractToRef(pp, zp), this.direction.scaleToRef(lp._Rayl, Dp), Zp.addToRef(Dp, Op), pp.subtractToRef(Zp, ap);
-        const Bp = Tp.r.Dot(zp, zp),
-          Ip = Tp.r.Dot(zp, Dp),
-          bp = Tp.r.Dot(Dp, Dp),
-          jp = Tp.r.Dot(zp, ap),
-          qp = Tp.r.Dot(Dp, ap),
-          Cp = Bp * bp - Ip * Ip;
-        let ip, Up, rp = Cp,
-          dp = Cp;
-        Cp < lp._Smallnum ? (ip = 0, rp = 1, Up = qp, dp = bp) : (ip = Ip * qp - bp * jp, Up = Bp * qp - Ip * jp, ip < 0 ? (ip = 0, Up = qp, dp = bp) : ip > rp && (ip = rp, Up = qp + Ip, dp = bp)), Up < 0 ? (Up = 0, -jp < 0 ? ip = 0 : -jp > Bp ? ip = rp : (ip = -jp, rp = Bp)) : Up > dp && (Up = dp, -jp + Ip < 0 ? ip = 0 : -jp + Ip > Bp ? ip = rp : (ip = -jp + Ip, rp = Bp));
-        const Vp = Math.abs(ip) < lp._Smallnum ? 0 : ip / rp,
-          vp = Math.abs(Up) < lp._Smallnum ? 0 : Up / dp,
-          Sp = Tp.l.Gy[4];
-        Dp.scaleToRef(vp, Sp);
-        const Rp = Tp.l.Gy[5];
-        zp.scaleToRef(Vp, Rp), Rp.addInPlace(ap);
-        const Fp = Tp.l.Gy[6];
-        Rp.subtractToRef(Sp, Fp);
-        return vp > 0 && vp <= this.length && Fp.lengthSquared() < gp * gp ? Rp.length() : -1
+      intersectionSegment(YY, QY, bY) {
+        const lY = this.origin,
+          vY = HY.h.Rm[0],
+          qY = HY.h.Rm[1],
+          BY = HY.h.Rm[2],
+          VY = HY.h.Rm[3];
+        QY.subtractToRef(YY, vY), this.direction.scaleToRef(ZY._Rayl, BY), lY.addToRef(BY, qY), YY.subtractToRef(lY, VY);
+        const yY = HY.l.Dot(vY, vY),
+          pY = HY.l.Dot(vY, BY),
+          fY = HY.l.Dot(BY, BY),
+          CY = HY.l.Dot(vY, VY),
+          oY = HY.l.Dot(BY, VY),
+          FY = yY * fY - pY * pY;
+        let xY, KY, eY = FY,
+          DY = FY;
+        FY < ZY._Smallnum ? (xY = 0, eY = 1, KY = oY, DY = fY) : (xY = pY * oY - fY * CY, KY = yY * oY - pY * CY, xY < 0 ? (xY = 0, KY = oY, DY = fY) : xY > eY && (xY = eY, KY = oY + pY, DY = fY)), KY < 0 ? (KY = 0, -CY < 0 ? xY = 0 : -CY > yY ? xY = eY : (xY = -CY, eY = yY)) : KY > DY && (KY = DY, -CY + pY < 0 ? xY = 0 : -CY + pY > yY ? xY = eY : (xY = -CY + pY, eY = yY));
+        const GY = Math.abs(xY) < ZY._Smallnum ? 0 : xY / eY,
+          AY = Math.abs(KY) < ZY._Smallnum ? 0 : KY / DY,
+          LY = HY.h.Rm[4];
+        BY.scaleToRef(AY, LY);
+        const mY = HY.h.Rm[5];
+        vY.scaleToRef(GY, mY), mY.addInPlace(VY);
+        const PY = HY.h.Rm[6];
+        mY.subtractToRef(LY, PY);
+        return AY > 0 && AY <= this.length && PY.lengthSquared() < bY * bY ? mY.length() : -1
       }
-      update(pp, op, gp, Zp, zp, Op, Dp) {
+      update(YY, QY, bY, lY, vY, qY, BY) {
         if (arguments.length > 7 && void 0 !== arguments[7] && arguments[7]) {
-          lp._RayDistant || (lp._RayDistant = lp.Zero()), lp._RayDistant.unprojectRayToRef(pp, op, gp, Zp, Tp.c.IdentityReadOnly, Op, Dp);
-          const ap = Tp.l.Matrix[0];
-          zp.invertToRef(ap), lp.TransformToRef(lp._RayDistant, ap, this)
-        } else this.unprojectRayToRef(pp, op, gp, Zp, zp, Op, Dp);
+          ZY._RayDistant || (ZY._RayDistant = ZY.Zero()), ZY._RayDistant.unprojectRayToRef(YY, QY, bY, lY, HY.d.IdentityReadOnly, qY, BY);
+          const VY = HY.h.Matrix[0];
+          vY.invertToRef(VY), ZY.TransformToRef(ZY._RayDistant, VY, this)
+        } else this.unprojectRayToRef(YY, QY, bY, lY, vY, qY, BY);
         return this
       }
       static Zero() {
-        return new lp(Tp.r.Zero(), Tp.r.Zero())
+        return new ZY(HY.l.Zero(), HY.l.Zero())
       }
-      static CreateNew(pp, op, gp, Zp, Tp, zp, Op) {
-        return lp.Zero().update(pp, op, gp, Zp, Tp, zp, Op)
+      static CreateNew(YY, QY, bY, lY, HY, vY, qY) {
+        return ZY.Zero().update(YY, QY, bY, lY, HY, vY, qY)
       }
-      static CreateNewFromTo(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Tp.c.IdentityReadOnly;
-        const Zp = new lp(new Tp.r(0, 0, 0), new Tp.r(0, 0, 0));
-        return lp.CreateFromToToRef(pp, op, Zp, gp)
+      static CreateNewFromTo(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HY.d.IdentityReadOnly;
+        const lY = new ZY(new HY.l(0, 0, 0), new HY.l(0, 0, 0));
+        return ZY.CreateFromToToRef(YY, QY, lY, bY)
       }
-      static CreateFromToToRef(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Tp.c.IdentityReadOnly;
-        gp.origin.Ix(pp);
-        const zp = op.subtractToRef(pp, gp.direction),
-          Op = Math.sqrt(zp.x * zp.x + zp.y * zp.y + zp.z * zp.z);
-        return gp.length = Op, gp.direction.normalize(), lp.TransformToRef(gp, Zp, gp)
+      static CreateFromToToRef(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : HY.d.IdentityReadOnly;
+        bY.origin.K3(YY);
+        const vY = QY.subtractToRef(YY, bY.direction),
+          qY = Math.sqrt(vY.x * vY.x + vY.y * vY.y + vY.z * vY.z);
+        return bY.length = qY, bY.direction.normalize(), ZY.TransformToRef(bY, lY, bY)
       }
-      static Transform(pp, op) {
-        const gp = new lp(new Tp.r(0, 0, 0), new Tp.r(0, 0, 0));
-        return lp.TransformToRef(pp, op, gp), gp
+      static Transform(YY, QY) {
+        const bY = new ZY(new HY.l(0, 0, 0), new HY.l(0, 0, 0));
+        return ZY.TransformToRef(YY, QY, bY), bY
       }
-      static TransformToRef(pp, op, gp) {
-        Tp.r.TransformCoordinatesToRef(pp.origin, op, gp.origin), Tp.r.TransformNormalToRef(pp.direction, op, gp.direction), gp.length = pp.length, gp.epsilon = pp.epsilon;
-        const Zp = gp.direction,
-          zp = Zp.length();
-        if (0 !== zp && 1 !== zp) {
-          const pp = 1 / zp;
-          Zp.x *= pp, Zp.y *= pp, Zp.z *= pp, gp.length *= zp
+      static TransformToRef(YY, QY, bY) {
+        HY.l.TransformCoordinatesToRef(YY.origin, QY, bY.origin), HY.l.TransformNormalToRef(YY.direction, QY, bY.direction), bY.length = YY.length, bY.epsilon = YY.epsilon;
+        const lY = bY.direction,
+          vY = lY.length();
+        if (0 !== vY && 1 !== vY) {
+          const YY = 1 / vY;
+          lY.x *= YY, lY.y *= YY, lY.z *= YY, bY.length *= vY
         }
-        return gp
+        return bY
       }
-      unprojectRayToRef(pp, op, gp, Zp, zp, Op, Dp) {
-        const Bp = Tp.l.Matrix[0];
-        zp.multiplyToRef(Op, Bp), Bp.multiplyToRef(Dp, Bp), Bp.invert();
-        const Ip = ap.c.LastCreatedEngine,
-          lp = Tp.l.Gy[0];
-        lp.x = pp / gp * 2 - 1, lp.y = -(op / Zp * 2 - 1), lp.z = Ip?.Bx ? 1 : Ip?.isNDCHalfZRange ? 0 : -1;
-        const bp = Tp.l.Gy[1].lgp(lp.x, lp.y, 1 - 1e-8),
-          jp = Tp.l.Gy[2],
-          qp = Tp.l.Gy[3];
-        Tp.r.TransformCoordinatesToRef(lp, Bp, jp), Tp.r.TransformCoordinatesToRef(bp, Bp, qp), this.origin.Ix(jp), qp.subtractToRef(jp, this.direction), this.direction.normalize()
+      unprojectRayToRef(YY, QY, bY, lY, vY, qY, BY) {
+        const yY = HY.h.Matrix[0];
+        vY.multiplyToRef(qY, yY), yY.multiplyToRef(BY, yY), yY.invert();
+        const pY = VY.c.LastCreatedEngine,
+          ZY = HY.h.Rm[0];
+        ZY.x = YY / bY * 2 - 1, ZY.y = -(QY / lY * 2 - 1), ZY.z = pY?.B3 ? 1 : pY?.isNDCHalfZRange ? 0 : -1;
+        const fY = HY.h.Rm[1].TbY(ZY.x, ZY.y, 1 - 1e-8),
+          CY = HY.h.Rm[2],
+          oY = HY.h.Rm[3];
+        HY.l.TransformCoordinatesToRef(ZY, yY, CY), HY.l.TransformCoordinatesToRef(fY, yY, oY), this.origin.K3(CY), oY.subtractToRef(CY, this.direction), this.direction.normalize()
       }
     }
 
-    function bp(pp, op, gp, Zp, Tp) {
-      let zp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const Op = lp.Zero();
-      return jp(pp, op, gp, Zp, Op, Tp, zp), Op
+    function fY(YY, QY, bY, lY, HY) {
+      let vY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const qY = ZY.Zero();
+      return CY(YY, QY, bY, lY, qY, HY, vY), qY
     }
 
-    function jp(pp, op, gp, Zp, zp, Op) {
-      let Dp = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        ap = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      const Bp = pp.kU();
-      if (!Op && !(Op = pp.activeCamera) && !(Op = pp.cameraToUseForPointers)) return pp;
-      const Ip = Op.viewport,
-        lp = Bp.getRenderHeight(),
+    function CY(YY, QY, bY, lY, vY, qY) {
+      let BY = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        VY = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      const yY = YY.GK();
+      if (!qY && !(qY = YY.activeCamera) && !(qY = YY.cameraToUseForPointers)) return YY;
+      const pY = qY.viewport,
+        ZY = yY.getRenderHeight(),
         {
-          x: bp,
-          y: jp,
-          width: qp,
-          height: Cp
-        } = Ip.toGlobal(Bp.getRenderWidth(), lp),
-        ip = 1 / Bp.getHardwareScalingLevel();
-      return op = op * ip - bp, gp = gp * ip - (lp - jp - Cp), zp.update(op, gp, qp, Cp, Zp || Tp.c.IdentityReadOnly, Dp ? Tp.c.IdentityReadOnly : Op.getViewMatrix(), Op.getProjectionMatrix(), ap), pp
+          x: fY,
+          y: CY,
+          width: oY,
+          height: FY
+        } = pY.toGlobal(yY.getRenderWidth(), ZY),
+        xY = 1 / yY.getHardwareScalingLevel();
+      return QY = QY * xY - fY, bY = bY * xY - (ZY - CY - FY), vY.update(QY, bY, oY, FY, lY || HY.d.IdentityReadOnly, BY ? HY.d.IdentityReadOnly : qY.getViewMatrix(), qY.getProjectionMatrix(), VY), YY
     }
 
-    function qp(pp, op, gp, Zp) {
-      const Tp = lp.Zero();
-      return Cp(pp, op, gp, Tp, Zp), Tp
+    function oY(YY, QY, bY, lY) {
+      const HY = ZY.Zero();
+      return FY(YY, QY, bY, HY, lY), HY
     }
 
-    function Cp(pp, op, gp, Zp, zp) {
-      if (!Dp.d) return pp;
-      const Op = pp.kU();
-      if (!zp && !(zp = pp.activeCamera) && !(zp = pp.cameraToUseForPointers)) throw new Error("Active camera not set");
-      const ap = zp.viewport,
-        Bp = Op.getRenderHeight(),
+    function FY(YY, QY, bY, lY, vY) {
+      if (!BY.e) return YY;
+      const qY = YY.GK();
+      if (!vY && !(vY = YY.activeCamera) && !(vY = YY.cameraToUseForPointers)) throw new Error("Active camera not set");
+      const VY = vY.viewport,
+        yY = qY.getRenderHeight(),
         {
-          x: Ip,
-          y: lp,
-          width: bp,
-          height: jp
-        } = ap.toGlobal(Op.getRenderWidth(), Bp),
-        qp = Tp.c.Identity(),
-        Cp = 1 / Op.getHardwareScalingLevel();
-      return op = op * Cp - Ip, gp = gp * Cp - (Bp - lp - jp), Zp.update(op, gp, bp, jp, qp, qp, zp.getProjectionMatrix()), pp
+          x: pY,
+          y: ZY,
+          width: fY,
+          height: CY
+        } = VY.toGlobal(qY.getRenderWidth(), yY),
+        oY = HY.d.Identity(),
+        FY = 1 / qY.getHardwareScalingLevel();
+      return QY = QY * FY - pY, bY = bY * FY - (yY - ZY - CY), lY.update(QY, bY, fY, CY, oY, oY, vY.getProjectionMatrix()), YY
     }
 
-    function ip(pp, op, gp, Zp, Tp, zp, Op, Dp) {
-      return Up(pp, gp, Zp, op(Zp, gp.enableDistantPicking), Tp, zp, Op, Dp)
+    function xY(YY, QY, bY, lY, HY, vY, qY, BY) {
+      return KY(YY, bY, lY, QY(lY, bY.enableDistantPicking), HY, vY, qY, BY)
     }
 
-    function Up(pp, op, gp, Zp, Tp, zp, Op, Dp) {
-      const ap = op.intersects(Zp, Tp, Op, zp, gp, Dp);
-      return ap && ap.hit ? !Tp && null != pp && ap.distance >= pp.distance ? null : ap : null
+    function KY(YY, QY, bY, lY, HY, vY, qY, BY) {
+      const VY = QY.intersects(lY, HY, qY, vY, bY, BY);
+      return VY && VY.hit ? !HY && null != YY && VY.distance >= YY.distance ? null : VY : null
     }
 
-    function rp(pp, op) {
-      return "InstancedLinesMesh" === pp || "LinesMesh" === pp ? op.intersectionThreshold : 0
+    function eY(YY, QY) {
+      return "InstancedLinesMesh" === YY || "LinesMesh" === YY ? QY.intersectionThreshold : 0
     }
 
-    function dp(pp) {
-      const op = pp.getClassName();
-      if ("GreasedLineMesh" === op) return {
+    function DY(YY) {
+      const QY = YY.getClassName();
+      if ("GreasedLineMesh" === QY) return {
         rawBoundingInfo: null,
         intersectionThreshold: 0
       };
-      const gp = pp.rawBoundingInfo;
+      const bY = YY.rawBoundingInfo;
       return {
-        rawBoundingInfo: gp,
-        intersectionThreshold: gp ? rp(op, pp) : 0
+        rawBoundingInfo: bY,
+        intersectionThreshold: bY ? eY(QY, YY) : 0
       }
     }
 
-    function Vp(pp, op, gp, Zp, Tp) {
-      const zp = pp(gp, op.enableDistantPicking);
-      return zp.intersectsSphere(Zp.zZp, Tp) && zp.intersectsBox(Zp.boundingBox, Tp) ? zp : null
+    function GY(YY, QY, bY, lY, HY) {
+      const vY = YY(bY, QY.enableDistantPicking);
+      return vY.intersectsSphere(lY.UlY, HY) && vY.intersectsBox(lY.boundingBox, HY) ? vY : null
     }
 
-    function vp(pp, op, gp, Zp, zp, Op) {
-      let ap = null;
-      const Bp = !!(pp.activeCameras && pp.activeCameras.length > 1 && pp.cameraToUseForPointers !== pp.activeCamera),
-        lp = pp.cameraToUseForPointers || pp.activeCamera,
-        bp = Ip.internalPickerForMesh || ip,
-        jp = bp === ip;
-      for (let Dp = 0; Dp < pp.meshes.length; Dp++) {
-        const Ip = pp.meshes[Dp];
-        if (gp) {
-          if (!gp(Ip, -1)) continue
-        } else if (!Ip.isEnabled() || !Ip.isVisible || !Ip.rG) continue;
-        const qp = Bp && Ip.isWorldMatrixCameraDependent(),
-          Cp = Ip.computeWorldMatrix(qp, lp);
-        if (Ip.hasThinInstances && Ip.hZp) {
-          const pp = bp(ap, op, Ip, Cp, !0, !0, Op);
-          if (pp) {
-            if (zp) return pp;
+    function AY(YY, QY, bY, lY, vY, qY) {
+      let VY = null;
+      const yY = !!(YY.activeCameras && YY.activeCameras.length > 1 && YY.cameraToUseForPointers !== YY.activeCamera),
+        ZY = YY.cameraToUseForPointers || YY.activeCamera,
+        fY = pY.internalPickerForMesh || xY,
+        CY = fY === xY;
+      for (let BY = 0; BY < YY.meshes.length; BY++) {
+        const pY = YY.meshes[BY];
+        if (bY) {
+          if (!bY(pY, -1)) continue
+        } else if (!pY.isEnabled() || !pY.isVisible || !pY.rT) continue;
+        const oY = yY && pY.isWorldMatrixCameraDependent(),
+          FY = pY.computeWorldMatrix(oY, ZY);
+        if (pY.hasThinInstances && pY.cHY) {
+          const YY = fY(VY, QY, pY, FY, !0, !0, qY);
+          if (YY) {
+            if (vY) return YY;
             const {
-              rawBoundingInfo: Dp,
-              intersectionThreshold: Bp
-            } = dp(Ip), lp = Ip._thinInstanceDataStorage.matrixData;
-            if (lp) {
-              const pp = Tp.l.Matrix[0],
-                qp = Tp.l.Matrix[1],
-                ip = Math.min(Ip.eZp, lp.length >> 4);
-              for (let rp = 0; rp < ip; rp++) {
-                if (gp && !gp(Ip, rp)) continue;
-                Tp.c.FromArrayToRef(lp, rp << 4, pp), pp.multiplyToRef(Cp, qp);
-                const ip = jp && Dp ? Vp(op, Ip, qp, Dp, Bp) : null;
-                if (jp && Dp && !ip) continue;
-                const dp = jp && ip ? Up(ap, Ip, qp, ip, Zp, zp, Op, !0) : bp(ap, op, Ip, qp, Zp, zp, Op, !0);
-                if (dp && (ap = dp, ap.thinInstanceIndex = rp, Zp)) return ap
+              rawBoundingInfo: BY,
+              intersectionThreshold: yY
+            } = DY(pY), ZY = pY._thinInstanceDataStorage.matrixData;
+            if (ZY) {
+              const YY = HY.h.Matrix[0],
+                oY = HY.h.Matrix[1],
+                xY = Math.min(pY.wHY, ZY.length >> 4);
+              for (let eY = 0; eY < xY; eY++) {
+                if (bY && !bY(pY, eY)) continue;
+                HY.d.FromArrayToRef(ZY, eY << 4, YY), YY.multiplyToRef(FY, oY);
+                const xY = CY && BY ? GY(QY, pY, oY, BY, yY) : null;
+                if (CY && BY && !xY) continue;
+                const DY = CY && xY ? KY(VY, pY, oY, xY, lY, vY, qY, !0) : fY(VY, QY, pY, oY, lY, vY, qY, !0);
+                if (DY && (VY = DY, VY.thinInstanceIndex = eY, lY)) return VY
               }
             }
           }
         } else {
-          const pp = bp(ap, op, Ip, Cp, Zp, zp, Op);
-          if (pp && (ap = pp, Zp)) return ap
+          const YY = fY(VY, QY, pY, FY, lY, vY, qY);
+          if (YY && (VY = YY, lY)) return VY
         }
       }
-      return ap || new Dp.d
+      return VY || new BY.e
     }
 
-    function Sp(pp, op, gp, Zp) {
-      if (!Dp.d) return null;
-      const zp = [],
-        Op = !!(pp.activeCameras && pp.activeCameras.length > 1 && pp.cameraToUseForPointers !== pp.activeCamera),
-        ap = pp.cameraToUseForPointers || pp.activeCamera,
-        Bp = Ip.internalPickerForMesh || ip,
-        lp = Bp === ip;
-      for (let Dp = 0; Dp < pp.meshes.length; Dp++) {
-        const Ip = pp.meshes[Dp];
-        if (gp) {
-          if (!gp(Ip, -1)) continue
-        } else if (!Ip.isEnabled() || !Ip.isVisible || !Ip.rG) continue;
-        const bp = Op && Ip.isWorldMatrixCameraDependent(),
-          jp = Ip.computeWorldMatrix(bp, ap);
-        if (Ip.hasThinInstances && Ip.hZp) {
-          if (Bp(null, op, Ip, jp, !0, !0, Zp)) {
+    function LY(YY, QY, bY, lY) {
+      if (!BY.e) return null;
+      const vY = [],
+        qY = !!(YY.activeCameras && YY.activeCameras.length > 1 && YY.cameraToUseForPointers !== YY.activeCamera),
+        VY = YY.cameraToUseForPointers || YY.activeCamera,
+        yY = pY.internalPickerForMesh || xY,
+        ZY = yY === xY;
+      for (let BY = 0; BY < YY.meshes.length; BY++) {
+        const pY = YY.meshes[BY];
+        if (bY) {
+          if (!bY(pY, -1)) continue
+        } else if (!pY.isEnabled() || !pY.isVisible || !pY.rT) continue;
+        const fY = qY && pY.isWorldMatrixCameraDependent(),
+          CY = pY.computeWorldMatrix(fY, VY);
+        if (pY.hasThinInstances && pY.cHY) {
+          if (yY(null, QY, pY, CY, !0, !0, lY)) {
             const {
-              rawBoundingInfo: pp,
-              intersectionThreshold: Op
-            } = dp(Ip), Dp = Ip._thinInstanceDataStorage.matrixData;
-            if (Dp) {
-              const ap = Tp.l.Matrix[0],
-                bp = Tp.l.Matrix[1],
-                qp = Math.min(Ip.eZp, Dp.length >> 4);
-              for (let Cp = 0; Cp < qp; Cp++) {
-                if (gp && !gp(Ip, Cp)) continue;
-                Tp.c.FromArrayToRef(Dp, Cp << 4, ap), ap.multiplyToRef(jp, bp);
-                const qp = lp && pp ? Vp(op, Ip, bp, pp, Op) : null;
-                if (lp && pp && !qp) continue;
-                const ip = lp && qp ? Up(null, Ip, bp, qp, !1, !1, Zp, !0) : Bp(null, op, Ip, bp, !1, !1, Zp, !0);
-                ip && (ip.thinInstanceIndex = Cp, zp.push(ip))
+              rawBoundingInfo: YY,
+              intersectionThreshold: qY
+            } = DY(pY), BY = pY._thinInstanceDataStorage.matrixData;
+            if (BY) {
+              const VY = HY.h.Matrix[0],
+                fY = HY.h.Matrix[1],
+                oY = Math.min(pY.wHY, BY.length >> 4);
+              for (let FY = 0; FY < oY; FY++) {
+                if (bY && !bY(pY, FY)) continue;
+                HY.d.FromArrayToRef(BY, FY << 4, VY), VY.multiplyToRef(CY, fY);
+                const oY = ZY && YY ? GY(QY, pY, fY, YY, qY) : null;
+                if (ZY && YY && !oY) continue;
+                const xY = ZY && oY ? KY(null, pY, fY, oY, !1, !1, lY, !0) : yY(null, QY, pY, fY, !1, !1, lY, !0);
+                xY && (xY.thinInstanceIndex = FY, vY.push(xY))
               }
             }
           }
         } else {
-          const pp = Bp(null, op, Ip, jp, !1, !1, Zp);
-          pp && zp.push(pp)
+          const YY = yY(null, QY, pY, CY, !1, !1, lY);
+          YY && vY.push(YY)
         }
       }
-      return zp
+      return vY
     }
 
-    function Rp(pp, op, gp, Zp, zp, Op) {
-      if (!Dp.d) return null;
-      const ap = vp(pp, (Zp => (pp._tempPickingRay || (pp._tempPickingRay = lp.Zero()), jp(pp, op, gp, Zp, pp._tempPickingRay, Op || null), pp._tempPickingRay)), Zp, zp, !0);
-      return ap && (ap.ray = bp(pp, op, gp, Tp.c.Identity(), Op || null)), ap
+    function mY(YY, QY, bY, lY, vY, qY) {
+      if (!BY.e) return null;
+      const VY = AY(YY, (lY => (YY._tempPickingRay || (YY._tempPickingRay = ZY.Zero()), CY(YY, QY, bY, lY, YY._tempPickingRay, qY || null), YY._tempPickingRay)), lY, vY, !0);
+      return VY && (VY.ray = fY(YY, QY, bY, HY.d.Identity(), qY || null)), VY
     }
 
-    function Fp(pp, op, gp, Zp, zp, Op, Dp) {
-      const ap = vp(pp, ((Zp, Tp) => (pp._tempPickingRay || (pp._tempPickingRay = lp.Zero()), jp(pp, op, gp, Zp, pp._tempPickingRay, Op || null, !1, Tp), pp._tempPickingRay)), Zp, zp, !1, Dp);
-      return ap && (ap.ray = bp(pp, op, gp, Tp.c.Identity(), Op || null)), ap
+    function PY(YY, QY, bY, lY, vY, qY, BY) {
+      const VY = AY(YY, ((lY, HY) => (YY._tempPickingRay || (YY._tempPickingRay = ZY.Zero()), CY(YY, QY, bY, lY, YY._tempPickingRay, qY || null, !1, HY), YY._tempPickingRay)), lY, vY, !1, BY);
+      return VY && (VY.ray = fY(YY, QY, bY, HY.d.Identity(), qY || null)), VY
     }
 
-    function Ap(pp, op, gp, Zp, zp) {
-      const Op = vp(pp, (gp => (pp._pickWithRayInverseMatrix || (pp._pickWithRayInverseMatrix = Tp.c.Identity()), gp.invertToRef(pp._pickWithRayInverseMatrix), pp._cachedRayForTransform || (pp._cachedRayForTransform = lp.Zero()), lp.TransformToRef(op, pp._pickWithRayInverseMatrix, pp._cachedRayForTransform), pp._cachedRayForTransform)), gp, Zp, !1, zp);
-      return Op && (Op.ray = op), Op
+    function rY(YY, QY, bY, lY, vY) {
+      const qY = AY(YY, (bY => (YY._pickWithRayInverseMatrix || (YY._pickWithRayInverseMatrix = HY.d.Identity()), bY.invertToRef(YY._pickWithRayInverseMatrix), YY._cachedRayForTransform || (YY._cachedRayForTransform = ZY.Zero()), ZY.TransformToRef(QY, YY._pickWithRayInverseMatrix, YY._cachedRayForTransform), YY._cachedRayForTransform)), bY, lY, !1, vY);
+      return qY && (qY.ray = QY), qY
     }
 
-    function yp(pp, op, gp, Zp, Tp, zp) {
-      return Sp(pp, (Zp => bp(pp, op, gp, Zp, Tp || null)), Zp, zp)
+    function jY(YY, QY, bY, lY, HY, vY) {
+      return LY(YY, (lY => fY(YY, QY, bY, lY, HY || null)), lY, vY)
     }
 
-    function sp(pp, op, gp, Zp) {
-      return Sp(pp, (gp => (pp._pickWithRayInverseMatrix || (pp._pickWithRayInverseMatrix = Tp.c.Identity()), gp.invertToRef(pp._pickWithRayInverseMatrix), pp._cachedRayForTransform || (pp._cachedRayForTransform = lp.Zero()), lp.TransformToRef(op, pp._pickWithRayInverseMatrix, pp._cachedRayForTransform), pp._cachedRayForTransform)), gp, Zp)
+    function cY(YY, QY, bY, lY) {
+      return LY(YY, (bY => (YY._pickWithRayInverseMatrix || (YY._pickWithRayInverseMatrix = HY.d.Identity()), bY.invertToRef(YY._pickWithRayInverseMatrix), YY._cachedRayForTransform || (YY._cachedRayForTransform = ZY.Zero()), ZY.TransformToRef(QY, YY._pickWithRayInverseMatrix, YY._cachedRayForTransform), YY._cachedRayForTransform)), bY, lY)
     }
 
-    function Jp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
-        Zp = arguments.length > 3 ? arguments[3] : void 0,
-        zp = arguments.length > 4 ? arguments[4] : void 0;
-      Zp || (Zp = pp.getWorldMatrix()), op.length = gp, zp ? op.origin.Ix(zp) : op.origin.Ix(pp.position);
-      const Op = Tp.l.Gy[2];
-      Op.set(0, 0, pp._scene.useRightHandedSystem ? -1 : 1);
-      const Dp = Tp.l.Gy[3];
-      return Tp.r.TransformNormalToRef(Op, Zp, Dp), Tp.r.NormalizeToRef(Dp, op.direction), op
+    function hY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100,
+        lY = arguments.length > 3 ? arguments[3] : void 0,
+        vY = arguments.length > 4 ? arguments[4] : void 0;
+      lY || (lY = YY.getWorldMatrix()), QY.length = bY, vY ? QY.origin.K3(vY) : QY.origin.K3(YY.position);
+      const qY = HY.h.Rm[2];
+      qY.set(0, 0, YY._scene.useRightHandedSystem ? -1 : 1);
+      const BY = HY.h.Rm[3];
+      return HY.l.TransformNormalToRef(qY, lY, BY), HY.l.NormalizeToRef(BY, QY.direction), QY
     }
 
-    function Lp(pp, op) {
-      op && (op.prototype.getForwardRay = function() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
-          op = arguments.length > 1 ? arguments[1] : void 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        return Jp(this, new lp(Tp.r.Zero(), Tp.r.Zero(), pp), pp, op, gp)
-      }, op.prototype.getForwardRayToRef = function(pp) {
-        return Jp(this, pp, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
-      }), pp && (Bp.b._IsPickingAvailable = !0, pp.prototype.createPickingRay = function(pp, op, gp, Zp) {
-        return bp(this, pp, op, gp, Zp, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
+    function wY(YY, QY) {
+      QY && (QY.prototype.getForwardRay = function() {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 100,
+          QY = arguments.length > 1 ? arguments[1] : void 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        return hY(this, new ZY(HY.l.Zero(), HY.l.Zero(), YY), YY, QY, bY)
+      }, QY.prototype.getForwardRayToRef = function(YY) {
+        return hY(this, YY, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100, arguments.length > 2 ? arguments[2] : void 0, arguments.length > 3 ? arguments[3] : void 0)
+      }), YY && (yY.c._IsPickingAvailable = !0, YY.prototype.createPickingRay = function(YY, QY, bY, lY) {
+        return fY(this, YY, QY, bY, lY, arguments.length > 4 && void 0 !== arguments[4] && arguments[4])
       })
     }
-    lp._TmpVector3 = (0, zp.c)(6, Tp.r.Zero), lp._RayDistant = lp.Zero(), lp._Smallnum = 1e-8, lp._Rayl = 1e9
+    ZY._TmpVector3 = (0, vY.d)(6, HY.l.Zero), ZY._RayDistant = ZY.Zero(), ZY._Smallnum = 1e-8, ZY._Rayl = 1e9
   },
-  65195: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => zp.x
+  65498: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY.w
     });
-    var Zp = gp(42432),
-      Tp = gp(42576),
-      zp = gp(65200);
-    let Op = !1;
-    Op || (Op = !0, (0, zp.c)(Zp.f, Tp.c), Zp.f.prototype.createPickingRayToRef = function(pp, op, gp, Zp, Tp) {
-      let Op = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        Dp = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, zp.h)(this, pp, op, gp, Zp, Tp, Op, Dp)
-    }, Zp.f.prototype.createPickingRayInCameraSpace = function(pp, op, gp) {
-      return (0, zp.g)(this, pp, op, gp)
-    }, Zp.f.prototype.createPickingRayInCameraSpaceToRef = function(pp, op, gp, Zp) {
-      return (0, zp.e)(this, pp, op, gp, Zp)
-    }, Zp.f.prototype.pickWithBoundingInfo = function(pp, op, gp, Zp, Tp) {
-      return (0, zp.p)(this, pp, op, gp, Zp, Tp)
-    }, Zp.f.prototype.hb = function(pp, op, gp, Zp, Tp, Op) {
-      let Dp = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-      return (0, zp.u)(this, pp, op, gp, Zp, Tp, Op, Dp)
-    }, Zp.f.prototype.pickWithRay = function(pp, op, gp, Zp) {
-      return (0, zp.r)(this, pp, op, gp, Zp)
-    }, Zp.f.prototype.multiPick = function(pp, op, gp, Zp, Tp) {
-      return (0, zp.n)(this, pp, op, gp, Zp, Tp)
-    }, Zp.f.prototype.multiPickWithRay = function(pp, op, gp) {
-      return (0, zp.l)(this, pp, op, gp)
+    var lY = bY(42699),
+      HY = bY(42843),
+      vY = bY(65501);
+    let qY = !1;
+    qY || (qY = !0, (0, vY.e)(lY.i, HY.e), lY.i.prototype.createPickingRayToRef = function(YY, QY, bY, lY, HY) {
+      let qY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        BY = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, vY.k)(this, YY, QY, bY, lY, HY, qY, BY)
+    }, lY.i.prototype.createPickingRayInCameraSpace = function(YY, QY, bY) {
+      return (0, vY.h)(this, YY, QY, bY)
+    }, lY.i.prototype.createPickingRayInCameraSpaceToRef = function(YY, QY, bY, lY) {
+      return (0, vY.f)(this, YY, QY, bY, lY)
+    }, lY.i.prototype.pickWithBoundingInfo = function(YY, QY, bY, lY, HY) {
+      return (0, vY.q)(this, YY, QY, bY, lY, HY)
+    }, lY.i.prototype.Jf = function(YY, QY, bY, lY, HY, qY) {
+      let BY = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+      return (0, vY.s)(this, YY, QY, bY, lY, HY, qY, BY)
+    }, lY.i.prototype.pickWithRay = function(YY, QY, bY, lY) {
+      return (0, vY.r)(this, YY, QY, bY, lY)
+    }, lY.i.prototype.multiPick = function(YY, QY, bY, lY, HY) {
+      return (0, vY.p)(this, YY, QY, bY, lY, HY)
+    }, lY.i.prototype.multiPickWithRay = function(YY, QY, bY) {
+      return (0, vY.o)(this, YY, QY, bY)
     })
   },
-  65239: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp
+  65536: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY
     });
-    class Zp {}
-    Zp.AUTOSAMPLERSUFFIX = "Sampler", Zp.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", Zp.ALPHA_DISABLE = 0, Zp.ALPHA_ADD = 1, Zp.ALPHA_COMBINE = 2, Zp.ALPHA_SUBTRACT = 3, Zp.ALPHA_MULTIPLY = 4, Zp.ALPHA_MAXIMIZED = 5, Zp.ALPHA_ONEONE = 6, Zp.ALPHA_PREMULTIPLIED = 7, Zp.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, Zp.ALPHA_INTERPOLATE = 9, Zp.ALPHA_SCREENMODE = 10, Zp.ALPHA_ONEONE_ONEONE = 11, Zp.ALPHA_ALPHATOCOLOR = 12, Zp.ALPHA_REVERSEONEMINUS = 13, Zp.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, Zp.ALPHA_ONEONE_ONEZERO = 15, Zp.ALPHA_EXCLUSION = 16, Zp.ALPHA_LAYER_ACCUMULATE = 17, Zp.ALPHA_MIN = 18, Zp.ALPHA_MAX = 19, Zp.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, Zp.ALPHA_REPLACE_COLOR = 21, Zp.ALPHA_EQUATION_ADD = 0, Zp.ALPHA_EQUATION_SUBSTRACT = 1, Zp.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, Zp.ALPHA_EQUATION_MAX = 3, Zp.ALPHA_EQUATION_MIN = 4, Zp.ALPHA_EQUATION_DARKEN = 5, Zp.DELAYLOADSTATE_NONE = 0, Zp.DELAYLOADSTATE_LOADED = 1, Zp.DELAYLOADSTATE_LOADING = 2, Zp.DELAYLOADSTATE_NOTLOADED = 4, Zp.NEVER = 512, Zp.ALWAYS = 519, Zp.LESS = 513, Zp.EQUAL = 514, Zp.LEQUAL = 515, Zp.GREATER = 516, Zp.GEQUAL = 518, Zp.NOTEQUAL = 517, Zp.KEEP = 7680, Zp.ZERO = 0, Zp.REPLACE = 7681, Zp.INCR = 7682, Zp.DECR = 7683, Zp.INVERT = 5386, Zp.INCR_WRAP = 34055, Zp.DECR_WRAP = 34056, Zp.TEXTURE_CLAMP_ADDRESSMODE = 0, Zp.TEXTURE_WRAP_ADDRESSMODE = 1, Zp.TEXTURE_MIRROR_ADDRESSMODE = 2, Zp.TEXTURE_REPETITION_NONE = 0, Zp.TEXTURE_REPETITION_NOISE_BLEND = 1, Zp.TEXTURE_REPETITION_HEX_TILING = 2, Zp.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, Zp.TEXTURE_REPETITION_VORONOI_BOMBING = 4, Zp.TEXTURE_CREATIONFLAG_STORAGE = 1, Zp.TEXTUREFORMAT_ALPHA = 0, Zp.TEXTUREFORMAT_LUMINANCE = 1, Zp.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, Zp.TEXTUREFORMAT_RGB = 4, Zp.TEXTUREFORMAT_RGBA = 5, Zp.TEXTUREFORMAT_RED = 6, Zp.TEXTUREFORMAT_R = 6, Zp.TEXTUREFORMAT_R16_UNORM = 33322, Zp.TEXTUREFORMAT_RG16_UNORM = 33324, Zp.TEXTUREFORMAT_RGB16_UNORM = 32852, Zp.TEXTUREFORMAT_RGBA16_UNORM = 32859, Zp.TEXTUREFORMAT_R16_SNORM = 36760, Zp.TEXTUREFORMAT_RG16_SNORM = 36761, Zp.TEXTUREFORMAT_RGB16_SNORM = 36762, Zp.TEXTUREFORMAT_RGBA16_SNORM = 36763, Zp.TEXTUREFORMAT_RG = 7, Zp.TEXTUREFORMAT_RED_INTEGER = 8, Zp.TEXTUREFORMAT_R_INTEGER = 8, Zp.TEXTUREFORMAT_RG_INTEGER = 9, Zp.TEXTUREFORMAT_RGB_INTEGER = 10, Zp.TEXTUREFORMAT_RGBA_INTEGER = 11, Zp.TEXTUREFORMAT_BGRA = 12, Zp.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, Zp.TEXTUREFORMAT_DEPTH32_FLOAT = 14, Zp.TEXTUREFORMAT_DEPTH16 = 15, Zp.TEXTUREFORMAT_DEPTH24 = 16, Zp.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, Zp.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, Zp.TEXTUREFORMAT_STENCIL8 = 19, Zp.TEXTUREFORMAT_UNDEFINED = 4294967295, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, Zp.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, Zp.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, Zp.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, Zp.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, Zp.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, Zp.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, Zp.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, Zp.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, Zp.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, Zp.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, Zp.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, Zp.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, Zp.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, Zp.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, Zp.TEXTURETYPE_UNSIGNED_BYTE = 0, Zp.TEXTURETYPE_UNSIGNED_INT = 0, Zp.TEXTURETYPE_FLOAT = 1, Zp.TEXTURETYPE_HALF_FLOAT = 2, Zp.TEXTURETYPE_BYTE = 3, Zp.TEXTURETYPE_SHORT = 4, Zp.TEXTURETYPE_UNSIGNED_SHORT = 5, Zp.TEXTURETYPE_INT = 6, Zp.TEXTURETYPE_UNSIGNED_INTEGER = 7, Zp.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, Zp.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, Zp.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, Zp.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, Zp.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, Zp.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, Zp.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, Zp.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, Zp.TEXTURETYPE_UNDEFINED = 16, Zp.TEXTURE_2D = 3553, Zp.TEXTURE_2D_ARRAY = 35866, Zp.TEXTURE_CUBE_MAP = 34067, Zp.TEXTURE_CUBE_MAP_ARRAY = 3735928559, Zp.TEXTURE_3D = 32879, Zp.TEXTURE_NEAREST_SAMPLINGMODE = 1, Zp.TEXTURE_NEAREST_NEAREST = 1, Zp.TEXTURE_BILINEAR_SAMPLINGMODE = 2, Zp.TEXTURE_LINEAR_LINEAR = 2, Zp.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, Zp.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, Zp.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, Zp.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, Zp.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, Zp.TEXTURE_NEAREST_LINEAR = 7, Zp.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, Zp.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, Zp.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, Zp.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, Zp.TEXTURE_LINEAR_NEAREST = 12, Zp.TEXTURE_EXPLICIT_MODE = 0, Zp.TEXTURE_SPHERICAL_MODE = 1, Zp.TEXTURE_PLANAR_MODE = 2, Zp.TEXTURE_CUBIC_MODE = 3, Zp.TEXTURE_PROJECTION_MODE = 4, Zp.TEXTURE_SKYBOX_MODE = 5, Zp.TEXTURE_INVCUBIC_MODE = 6, Zp.TEXTURE_EQUIRECTANGULAR_MODE = 7, Zp.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, Zp.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, Zp.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, Zp.TEXTURE_FILTERING_QUALITY_HIGH = 64, Zp.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, Zp.TEXTURE_FILTERING_QUALITY_LOW = 8, Zp.SCALEMODE_FLOOR = 1, Zp.SCALEMODE_NEAREST = 2, Zp.SCALEMODE_CEILING = 3, Zp.MATERIAL_TextureDirtyFlag = 1, Zp.MATERIAL_LightDirtyFlag = 2, Zp.MATERIAL_FresnelDirtyFlag = 4, Zp.MATERIAL_AttributesDirtyFlag = 8, Zp.MATERIAL_MiscDirtyFlag = 16, Zp.MATERIAL_PrePassDirtyFlag = 32, Zp.MATERIAL_ImageProcessingDirtyFlag = 64, Zp.MATERIAL_AllDirtyFlag = 127, Zp.MATERIAL_TriangleFillMode = 0, Zp.MATERIAL_WireFrameFillMode = 1, Zp.MATERIAL_PointFillMode = 2, Zp.MATERIAL_PointListDrawMode = 3, Zp.MATERIAL_LineListDrawMode = 4, Zp.MATERIAL_LineLoopDrawMode = 5, Zp.MATERIAL_LineStripDrawMode = 6, Zp.MATERIAL_TriangleStripDrawMode = 7, Zp.MATERIAL_TriangleFanDrawMode = 8, Zp.MATERIAL_ClockWiseSideOrientation = 0, Zp.MATERIAL_CounterClockWiseSideOrientation = 1, Zp.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, Zp.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, Zp.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, Zp.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, Zp.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, Zp.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, Zp.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, Zp.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, Zp.ACTION_NothingTrigger = 0, Zp.ACTION_OnPickTrigger = 1, Zp.ACTION_OnLeftPickTrigger = 2, Zp.ACTION_OnRightPickTrigger = 3, Zp.ACTION_OnCenterPickTrigger = 4, Zp.ACTION_OnPickDownTrigger = 5, Zp.ACTION_OnDoublePickTrigger = 6, Zp.ACTION_OnPickUpTrigger = 7, Zp.ACTION_OnPickOutTrigger = 16, Zp.ACTION_OnLongPressTrigger = 8, Zp.ACTION_OnPointerOverTrigger = 9, Zp.ACTION_OnPointerOutTrigger = 10, Zp.ACTION_OnEveryFrameTrigger = 11, Zp.ACTION_OnIntersectionEnterTrigger = 12, Zp.ACTION_OnIntersectionExitTrigger = 13, Zp.ACTION_OnKeyDownTrigger = 14, Zp.ACTION_OnKeyUpTrigger = 15, Zp.PARTICLES_BILLBOARDMODE_Y = 2, Zp.PARTICLES_BILLBOARDMODE_ALL = 7, Zp.PARTICLES_BILLBOARDMODE_STRETCHED = 8, Zp.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, Zp.MESHES_CULLINGSTRATEGY_STANDARD = 0, Zp.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, Zp.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, Zp.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, Zp.SCENELOADER_NO_LOGGING = 0, Zp.SCENELOADER_MINIMAL_LOGGING = 1, Zp.SCENELOADER_SUMMARY_LOGGING = 2, Zp.SCENELOADER_DETAILED_LOGGING = 3, Zp.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, Zp.PREPASS_POSITION_TEXTURE_TYPE = 1, Zp.PREPASS_VELOCITY_TEXTURE_TYPE = 2, Zp.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, Zp.PREPASS_COLOR_TEXTURE_TYPE = 4, Zp.PREPASS_DEPTH_TEXTURE_TYPE = 5, Zp.PREPASS_NORMAL_TEXTURE_TYPE = 6, Zp.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, Zp.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, Zp.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, Zp.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, Zp.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, Zp.PREPASS_ALBEDO_TEXTURE_TYPE = 12, Zp.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, Zp.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, Zp.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, Zp.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, Zp.BUFFER_CREATIONFLAG_READ = 1, Zp.BUFFER_CREATIONFLAG_WRITE = 2, Zp.BUFFER_CREATIONFLAG_READWRITE = 3, Zp.BUFFER_CREATIONFLAG_UNIFORM = 4, Zp.BUFFER_CREATIONFLAG_VERTEX = 8, Zp.BUFFER_CREATIONFLAG_INDEX = 16, Zp.BUFFER_CREATIONFLAG_STORAGE = 32, Zp.BUFFER_CREATIONFLAG_INDIRECT = 64, Zp.RENDERPASS_MAIN = 0, Zp.INPUT_ALT_KEY = 18, Zp.INPUT_CTRL_KEY = 17, Zp.INPUT_META_KEY1 = 91, Zp.INPUT_META_KEY2 = 92, Zp.INPUT_META_KEY3 = 93, Zp.INPUT_SHIFT_KEY = 16, Zp.SNAPSHOTRENDERING_STANDARD = 0, Zp.SNAPSHOTRENDERING_FAST = 1, Zp.PERSPECTIVE_CAMERA = 0, Zp.ORTHOGRAPHIC_CAMERA = 1, Zp.FOVMODE_VERTICAL_FIXED = 0, Zp.FOVMODE_HORIZONTAL_FIXED = 1, Zp.RIG_MODE_NONE = 0, Zp.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, Zp.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, Zp.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, Zp.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, Zp.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, Zp.RIG_MODE_VR = 20, Zp.RIG_MODE_CUSTOM = 22, Zp.MAX_SUPPORTED_UV_SETS = 6, Zp.GL_ALPHA_EQUATION_ADD = 32774, Zp.GL_ALPHA_EQUATION_MIN = 32775, Zp.GL_ALPHA_EQUATION_MAX = 32776, Zp.GL_ALPHA_EQUATION_SUBTRACT = 32778, Zp.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, Zp.GL_ALPHA_FUNCTION_SRC = 768, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, Zp.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, Zp.GL_ALPHA_FUNCTION_DST_ALPHA = 772, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, Zp.GL_ALPHA_FUNCTION_DST_COLOR = 774, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, Zp.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, Zp.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, Zp.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, Zp.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, Zp.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, Zp.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, Zp.SnippetUrl = "https://snippet.babylonjs.com", Zp.FOGMODE_NONE = 0, Zp.FOGMODE_EXP = 1, Zp.FOGMODE_EXP2 = 2, Zp.FOGMODE_LINEAR = 3, Zp.BYTE = 5120, Zp.UNSIGNED_BYTE = 5121, Zp.SHORT = 5122, Zp.UNSIGNED_SHORT = 5123, Zp.INT = 5124, Zp.UNSIGNED_INT = 5125, Zp.FLOAT = 5126, Zp.HALF_FLOAT = 5131, Zp.PositionKind = "position", Zp.NormalKind = "normal", Zp.TangentKind = "tangent", Zp.UVKind = "uv", Zp.UV2Kind = "uv2", Zp.UV3Kind = "uv3", Zp.UV4Kind = "uv4", Zp.UV5Kind = "uv5", Zp.UV6Kind = "uv6", Zp.ColorKind = "color", Zp.ColorInstanceKind = "instanceColor", Zp.MatricesIndicesKind = "matricesIndices", Zp.MatricesWeightsKind = "matricesWeights", Zp.MatricesIndicesExtraKind = "matricesIndicesExtra", Zp.MatricesWeightsExtraKind = "matricesWeightsExtra", Zp.ANIMATIONTYPE_FLOAT = 0, Zp.ANIMATIONTYPE_VECTOR3 = 1, Zp.ANIMATIONTYPE_QUATERNION = 2, Zp.ANIMATIONTYPE_MATRIX = 3, Zp.ANIMATIONTYPE_COLOR3 = 4, Zp.ANIMATIONTYPE_COLOR4 = 7, Zp.ANIMATIONTYPE_VECTOR2 = 5, Zp.ANIMATIONTYPE_SIZE = 6, Zp.ShadowMinZ = 0, Zp.ShadowMaxZ = 1e4, Zp.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, Zp.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+    class lY {}
+    lY.AUTOSAMPLERSUFFIX = "Sampler", lY.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", lY.ALPHA_DISABLE = 0, lY.ALPHA_ADD = 1, lY.ALPHA_COMBINE = 2, lY.ALPHA_SUBTRACT = 3, lY.ALPHA_MULTIPLY = 4, lY.ALPHA_MAXIMIZED = 5, lY.ALPHA_ONEONE = 6, lY.ALPHA_PREMULTIPLIED = 7, lY.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, lY.ALPHA_INTERPOLATE = 9, lY.ALPHA_SCREENMODE = 10, lY.ALPHA_ONEONE_ONEONE = 11, lY.ALPHA_ALPHATOCOLOR = 12, lY.ALPHA_REVERSEONEMINUS = 13, lY.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, lY.ALPHA_ONEONE_ONEZERO = 15, lY.ALPHA_EXCLUSION = 16, lY.ALPHA_LAYER_ACCUMULATE = 17, lY.ALPHA_MIN = 18, lY.ALPHA_MAX = 19, lY.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, lY.ALPHA_REPLACE_COLOR = 21, lY.ALPHA_EQUATION_ADD = 0, lY.ALPHA_EQUATION_SUBSTRACT = 1, lY.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, lY.ALPHA_EQUATION_MAX = 3, lY.ALPHA_EQUATION_MIN = 4, lY.ALPHA_EQUATION_DARKEN = 5, lY.DELAYLOADSTATE_NONE = 0, lY.DELAYLOADSTATE_LOADED = 1, lY.DELAYLOADSTATE_LOADING = 2, lY.DELAYLOADSTATE_NOTLOADED = 4, lY.NEVER = 512, lY.ALWAYS = 519, lY.LESS = 513, lY.EQUAL = 514, lY.LEQUAL = 515, lY.GREATER = 516, lY.GEQUAL = 518, lY.NOTEQUAL = 517, lY.KEEP = 7680, lY.ZERO = 0, lY.REPLACE = 7681, lY.INCR = 7682, lY.DECR = 7683, lY.INVERT = 5386, lY.INCR_WRAP = 34055, lY.DECR_WRAP = 34056, lY.TEXTURE_CLAMP_ADDRESSMODE = 0, lY.TEXTURE_WRAP_ADDRESSMODE = 1, lY.TEXTURE_MIRROR_ADDRESSMODE = 2, lY.TEXTURE_REPETITION_NONE = 0, lY.TEXTURE_REPETITION_NOISE_BLEND = 1, lY.TEXTURE_REPETITION_HEX_TILING = 2, lY.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, lY.TEXTURE_REPETITION_VORONOI_BOMBING = 4, lY.TEXTURE_CREATIONFLAG_STORAGE = 1, lY.TEXTUREFORMAT_ALPHA = 0, lY.TEXTUREFORMAT_LUMINANCE = 1, lY.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, lY.TEXTUREFORMAT_RGB = 4, lY.TEXTUREFORMAT_RGBA = 5, lY.TEXTUREFORMAT_RED = 6, lY.TEXTUREFORMAT_R = 6, lY.TEXTUREFORMAT_R16_UNORM = 33322, lY.TEXTUREFORMAT_RG16_UNORM = 33324, lY.TEXTUREFORMAT_RGB16_UNORM = 32852, lY.TEXTUREFORMAT_RGBA16_UNORM = 32859, lY.TEXTUREFORMAT_R16_SNORM = 36760, lY.TEXTUREFORMAT_RG16_SNORM = 36761, lY.TEXTUREFORMAT_RGB16_SNORM = 36762, lY.TEXTUREFORMAT_RGBA16_SNORM = 36763, lY.TEXTUREFORMAT_RG = 7, lY.TEXTUREFORMAT_RED_INTEGER = 8, lY.TEXTUREFORMAT_R_INTEGER = 8, lY.TEXTUREFORMAT_RG_INTEGER = 9, lY.TEXTUREFORMAT_RGB_INTEGER = 10, lY.TEXTUREFORMAT_RGBA_INTEGER = 11, lY.TEXTUREFORMAT_BGRA = 12, lY.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, lY.TEXTUREFORMAT_DEPTH32_FLOAT = 14, lY.TEXTUREFORMAT_DEPTH16 = 15, lY.TEXTUREFORMAT_DEPTH24 = 16, lY.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, lY.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, lY.TEXTUREFORMAT_STENCIL8 = 19, lY.TEXTUREFORMAT_UNDEFINED = 4294967295, lY.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, lY.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, lY.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, lY.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, lY.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, lY.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, lY.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, lY.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, lY.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, lY.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, lY.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, lY.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, lY.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, lY.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, lY.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, lY.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, lY.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, lY.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, lY.TEXTURETYPE_UNSIGNED_BYTE = 0, lY.TEXTURETYPE_UNSIGNED_INT = 0, lY.TEXTURETYPE_FLOAT = 1, lY.TEXTURETYPE_HALF_FLOAT = 2, lY.TEXTURETYPE_BYTE = 3, lY.TEXTURETYPE_SHORT = 4, lY.TEXTURETYPE_UNSIGNED_SHORT = 5, lY.TEXTURETYPE_INT = 6, lY.TEXTURETYPE_UNSIGNED_INTEGER = 7, lY.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, lY.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, lY.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, lY.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, lY.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, lY.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, lY.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, lY.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, lY.TEXTURETYPE_UNDEFINED = 16, lY.TEXTURE_2D = 3553, lY.TEXTURE_2D_ARRAY = 35866, lY.TEXTURE_CUBE_MAP = 34067, lY.TEXTURE_CUBE_MAP_ARRAY = 3735928559, lY.TEXTURE_3D = 32879, lY.TEXTURE_NEAREST_SAMPLINGMODE = 1, lY.TEXTURE_NEAREST_NEAREST = 1, lY.TEXTURE_BILINEAR_SAMPLINGMODE = 2, lY.TEXTURE_LINEAR_LINEAR = 2, lY.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, lY.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, lY.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, lY.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, lY.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, lY.TEXTURE_NEAREST_LINEAR = 7, lY.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, lY.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, lY.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, lY.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, lY.TEXTURE_LINEAR_NEAREST = 12, lY.TEXTURE_EXPLICIT_MODE = 0, lY.TEXTURE_SPHERICAL_MODE = 1, lY.TEXTURE_PLANAR_MODE = 2, lY.TEXTURE_CUBIC_MODE = 3, lY.TEXTURE_PROJECTION_MODE = 4, lY.TEXTURE_SKYBOX_MODE = 5, lY.TEXTURE_INVCUBIC_MODE = 6, lY.TEXTURE_EQUIRECTANGULAR_MODE = 7, lY.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, lY.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, lY.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, lY.TEXTURE_FILTERING_QUALITY_HIGH = 64, lY.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, lY.TEXTURE_FILTERING_QUALITY_LOW = 8, lY.SCALEMODE_FLOOR = 1, lY.SCALEMODE_NEAREST = 2, lY.SCALEMODE_CEILING = 3, lY.MATERIAL_TextureDirtyFlag = 1, lY.MATERIAL_LightDirtyFlag = 2, lY.MATERIAL_FresnelDirtyFlag = 4, lY.MATERIAL_AttributesDirtyFlag = 8, lY.MATERIAL_MiscDirtyFlag = 16, lY.MATERIAL_PrePassDirtyFlag = 32, lY.MATERIAL_ImageProcessingDirtyFlag = 64, lY.MATERIAL_AllDirtyFlag = 127, lY.MATERIAL_TriangleFillMode = 0, lY.MATERIAL_WireFrameFillMode = 1, lY.MATERIAL_PointFillMode = 2, lY.MATERIAL_PointListDrawMode = 3, lY.MATERIAL_LineListDrawMode = 4, lY.MATERIAL_LineLoopDrawMode = 5, lY.MATERIAL_LineStripDrawMode = 6, lY.MATERIAL_TriangleStripDrawMode = 7, lY.MATERIAL_TriangleFanDrawMode = 8, lY.MATERIAL_ClockWiseSideOrientation = 0, lY.MATERIAL_CounterClockWiseSideOrientation = 1, lY.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, lY.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, lY.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, lY.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, lY.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, lY.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, lY.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, lY.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, lY.ACTION_NothingTrigger = 0, lY.ACTION_OnPickTrigger = 1, lY.ACTION_OnLeftPickTrigger = 2, lY.ACTION_OnRightPickTrigger = 3, lY.ACTION_OnCenterPickTrigger = 4, lY.ACTION_OnPickDownTrigger = 5, lY.ACTION_OnDoublePickTrigger = 6, lY.ACTION_OnPickUpTrigger = 7, lY.ACTION_OnPickOutTrigger = 16, lY.ACTION_OnLongPressTrigger = 8, lY.ACTION_OnPointerOverTrigger = 9, lY.ACTION_OnPointerOutTrigger = 10, lY.ACTION_OnEveryFrameTrigger = 11, lY.ACTION_OnIntersectionEnterTrigger = 12, lY.ACTION_OnIntersectionExitTrigger = 13, lY.ACTION_OnKeyDownTrigger = 14, lY.ACTION_OnKeyUpTrigger = 15, lY.PARTICLES_BILLBOARDMODE_Y = 2, lY.PARTICLES_BILLBOARDMODE_ALL = 7, lY.PARTICLES_BILLBOARDMODE_STRETCHED = 8, lY.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, lY.MESHES_CULLINGSTRATEGY_STANDARD = 0, lY.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, lY.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, lY.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, lY.SCENELOADER_NO_LOGGING = 0, lY.SCENELOADER_MINIMAL_LOGGING = 1, lY.SCENELOADER_SUMMARY_LOGGING = 2, lY.SCENELOADER_DETAILED_LOGGING = 3, lY.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, lY.PREPASS_POSITION_TEXTURE_TYPE = 1, lY.PREPASS_VELOCITY_TEXTURE_TYPE = 2, lY.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, lY.PREPASS_COLOR_TEXTURE_TYPE = 4, lY.PREPASS_DEPTH_TEXTURE_TYPE = 5, lY.PREPASS_NORMAL_TEXTURE_TYPE = 6, lY.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, lY.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, lY.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, lY.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, lY.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, lY.PREPASS_ALBEDO_TEXTURE_TYPE = 12, lY.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, lY.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, lY.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, lY.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, lY.BUFFER_CREATIONFLAG_READ = 1, lY.BUFFER_CREATIONFLAG_WRITE = 2, lY.BUFFER_CREATIONFLAG_READWRITE = 3, lY.BUFFER_CREATIONFLAG_UNIFORM = 4, lY.BUFFER_CREATIONFLAG_VERTEX = 8, lY.BUFFER_CREATIONFLAG_INDEX = 16, lY.BUFFER_CREATIONFLAG_STORAGE = 32, lY.BUFFER_CREATIONFLAG_INDIRECT = 64, lY.RENDERPASS_MAIN = 0, lY.INPUT_ALT_KEY = 18, lY.INPUT_CTRL_KEY = 17, lY.INPUT_META_KEY1 = 91, lY.INPUT_META_KEY2 = 92, lY.INPUT_META_KEY3 = 93, lY.INPUT_SHIFT_KEY = 16, lY.SNAPSHOTRENDERING_STANDARD = 0, lY.SNAPSHOTRENDERING_FAST = 1, lY.PERSPECTIVE_CAMERA = 0, lY.ORTHOGRAPHIC_CAMERA = 1, lY.FOVMODE_VERTICAL_FIXED = 0, lY.FOVMODE_HORIZONTAL_FIXED = 1, lY.RIG_MODE_NONE = 0, lY.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, lY.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, lY.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, lY.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, lY.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, lY.RIG_MODE_VR = 20, lY.RIG_MODE_CUSTOM = 22, lY.MAX_SUPPORTED_UV_SETS = 6, lY.GL_ALPHA_EQUATION_ADD = 32774, lY.GL_ALPHA_EQUATION_MIN = 32775, lY.GL_ALPHA_EQUATION_MAX = 32776, lY.GL_ALPHA_EQUATION_SUBTRACT = 32778, lY.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, lY.GL_ALPHA_FUNCTION_SRC = 768, lY.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, lY.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, lY.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, lY.GL_ALPHA_FUNCTION_DST_ALPHA = 772, lY.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, lY.GL_ALPHA_FUNCTION_DST_COLOR = 774, lY.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, lY.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, lY.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, lY.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, lY.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, lY.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, lY.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, lY.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, lY.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, lY.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, lY.SnippetUrl = "https://snippet.babylonjs.com", lY.FOGMODE_NONE = 0, lY.FOGMODE_EXP = 1, lY.FOGMODE_EXP2 = 2, lY.FOGMODE_LINEAR = 3, lY.BYTE = 5120, lY.UNSIGNED_BYTE = 5121, lY.SHORT = 5122, lY.UNSIGNED_SHORT = 5123, lY.INT = 5124, lY.UNSIGNED_INT = 5125, lY.FLOAT = 5126, lY.HALF_FLOAT = 5131, lY.PositionKind = "position", lY.NormalKind = "normal", lY.TangentKind = "tangent", lY.UVKind = "uv", lY.UV2Kind = "uv2", lY.UV3Kind = "uv3", lY.UV4Kind = "uv4", lY.UV5Kind = "uv5", lY.UV6Kind = "uv6", lY.ColorKind = "color", lY.ColorInstanceKind = "instanceColor", lY.MatricesIndicesKind = "matricesIndices", lY.MatricesWeightsKind = "matricesWeights", lY.MatricesIndicesExtraKind = "matricesIndicesExtra", lY.MatricesWeightsExtraKind = "matricesWeightsExtra", lY.ANIMATIONTYPE_FLOAT = 0, lY.ANIMATIONTYPE_VECTOR3 = 1, lY.ANIMATIONTYPE_QUATERNION = 2, lY.ANIMATIONTYPE_MATRIX = 3, lY.ANIMATIONTYPE_COLOR3 = 4, lY.ANIMATIONTYPE_COLOR4 = 7, lY.ANIMATIONTYPE_VECTOR2 = 5, lY.ANIMATIONTYPE_SIZE = 6, lY.ShadowMinZ = 0, lY.ShadowMaxZ = 1e4, lY.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, lY.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
   },
-  65204: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => lp
+  65504: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => ZY
     });
-    var Zp = gp(42356),
-      Tp = gp(42358),
-      zp = gp(42311),
-      Op = gp(42633),
-      Dp = gp(42593);
-    let ap = (() => {
-      var pp;
-      let op, gp, ap, Bp, Ip = Op.c,
-        lp = [];
-      return pp = class extends Ip {
+    var lY = bY(42610),
+      HY = bY(42618),
+      vY = bY(42582),
+      qY = bY(42887),
+      BY = bY(42855);
+    let VY = (() => {
+      var YY;
+      let QY, bY, VY, yY, pY = qY.d,
+        ZY = [];
+      return YY = class extends pY {
         constructor() {
-          super(...arguments), this._position = (0, Zp.n)(this, lp), this._needProjectionMatrixCompute = !0, this._viewMatrix = zp.c.Identity(), this._projectionMatrix = zp.c.Identity()
+          super(...arguments), this._position = (0, lY.l)(this, ZY), this._needProjectionMatrixCompute = !0, this._viewMatrix = vY.d.Identity(), this._projectionMatrix = vY.d.Identity()
         }
-        _setPosition(pp) {
-          this._position = pp
+        _setPosition(YY) {
+          this._position = YY
         }
         get position() {
           return this._position
         }
-        set position(pp) {
-          this._setPosition(pp)
+        set position(YY) {
+          this._setPosition(YY)
         }
-        _setDirection(pp) {
-          this._direction = pp
+        _setDirection(YY) {
+          this._direction = YY
         }
         get direction() {
           return this._direction
         }
-        set direction(pp) {
-          this._setDirection(pp)
+        set direction(YY) {
+          this._setDirection(YY)
         }
         get shadowMinZ() {
           return this._shadowMinZ
         }
-        set shadowMinZ(pp) {
-          this._shadowMinZ = pp, this.forceProjectionMatrixCompute()
+        set shadowMinZ(YY) {
+          this._shadowMinZ = YY, this.forceProjectionMatrixCompute()
         }
         get shadowMaxZ() {
           return this._shadowMaxZ
         }
-        set shadowMaxZ(pp) {
-          this._shadowMaxZ = pp, this.forceProjectionMatrixCompute()
+        set shadowMaxZ(YY) {
+          this._shadowMaxZ = YY, this.forceProjectionMatrixCompute()
         }
         computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = zp.r.Zero()), zp.r.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = zp.r.Zero()), zp.r.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = vY.l.Zero()), vY.l.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = vY.l.Zero()), vY.l.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
         }
         getDepthScale() {
           return 50
         }
-        getShadowDirection(pp) {
+        getShadowDirection(YY) {
           return this.transformedDirection ? this.transformedDirection : this.direction
         }
         getAbsolutePosition() {
           return this.transformedPosition ? this.transformedPosition : this.position
         }
-        setDirectionToTarget(pp) {
-          return this.direction = zp.r.Normalize(pp.subtract(this.position)), this.direction
+        setDirectionToTarget(YY) {
+          return this.direction = vY.l.Normalize(YY.subtract(this.position)), this.direction
         }
         getRotation() {
           this.direction.normalize();
-          const pp = zp.r.Cross(this.direction, Dp.c.Y),
-            op = zp.r.Cross(pp, this.direction);
-          return zp.r.RotationFromAxis(pp, op, this.direction)
+          const YY = vY.l.Cross(this.direction, BY.c.Y),
+            QY = vY.l.Cross(YY, this.direction);
+          return vY.l.RotationFromAxis(YY, QY, this.direction)
         }
         needCube() {
           return !1
@@ -755,465 +755,465 @@ export const modules = {
           this._needProjectionMatrixCompute = !0
         }
         _initCache() {
-          super._initCache(), this._cache.position = zp.r.Zero()
+          super._initCache(), this._cache.position = vY.l.Zero()
         }
         _isSynchronized() {
           return !!this._cache.position.equals(this.position)
         }
-        computeWorldMatrix(pp) {
-          return !pp && this.isSynchronized() ? (this._currentRenderId = this.rK().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.Ix(this.position), this._worldMatrix || (this._worldMatrix = zp.c.Identity()), zp.c.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        computeWorldMatrix(YY) {
+          return !YY && this.isSynchronized() ? (this._currentRenderId = this.F_().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.K3(this.position), this._worldMatrix || (this._worldMatrix = vY.d.Identity()), vY.d.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
         }
-        getDepthMinZ(pp) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : pp?.minZ || 0
+        getDepthMinZ(YY) {
+          return void 0 !== this.shadowMinZ ? this.shadowMinZ : YY?.minZ || 0
         }
-        getDepthMaxZ(pp) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : pp?.maxZ || 1e4
+        getDepthMaxZ(YY) {
+          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : YY?.maxZ || 1e4
         }
-        setShadowProjectionMatrix(pp, op, gp) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(op, gp, pp) : this._setDefaultShadowProjectionMatrix(pp, op, gp), this
+        setShadowProjectionMatrix(YY, QY, bY) {
+          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(QY, bY, YY) : this._setDefaultShadowProjectionMatrix(YY, QY, bY), this
         }
         _syncParentEnabledState() {
           super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
         }
-        getViewMatrix(pp) {
-          const op = zp.l.Gy[0];
-          let gp = this.position;
-          this.computeTransformedInformation() && (gp = this.transformedPosition), zp.r.NormalizeToRef(this.getShadowDirection(pp), op), 1 === Math.abs(zp.r.Dot(op, zp.r.Up())) && (op.z = 1e-13);
-          const Zp = zp.l.Gy[1];
-          return gp.addToRef(op, Zp), zp.c.LookAtLHToRef(gp, Zp, zp.r.Up(), this._viewMatrix), this._viewMatrix
+        getViewMatrix(YY) {
+          const QY = vY.h.Rm[0];
+          let bY = this.position;
+          this.computeTransformedInformation() && (bY = this.transformedPosition), vY.l.NormalizeToRef(this.getShadowDirection(YY), QY), 1 === Math.abs(vY.l.Dot(QY, vY.l.Up())) && (QY.z = 1e-13);
+          const lY = vY.h.Rm[1];
+          return bY.addToRef(QY, lY), vY.d.LookAtLHToRef(bY, lY, vY.l.Up(), this._viewMatrix), this._viewMatrix
         }
-        getProjectionMatrix(pp, op) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, pp ?? this._viewMatrix, op ?? []), this._projectionMatrix
+        getProjectionMatrix(YY, QY) {
+          return this.setShadowProjectionMatrix(this._projectionMatrix, YY ?? this._viewMatrix, QY ?? []), this._projectionMatrix
         }
       }, (() => {
-        const zp = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ip[Symbol.metadata] ?? null) : void 0;
-        op = [(0, Tp.I)()], gp = [(0, Tp.I)()], ap = [(0, Tp.J)()], Bp = [(0, Tp.J)()], (0, Zp.j)(pp, null, op, {
+        const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(pY[Symbol.metadata] ?? null) : void 0;
+        QY = [(0, HY.C)()], bY = [(0, HY.C)()], VY = [(0, HY.F)()], yY = [(0, HY.F)()], (0, lY.k)(YY, null, QY, {
           kind: "getter",
           name: "position",
           static: !1,
           private: !1,
           access: {
-            has: pp => "position" in pp,
-            get: pp => pp.position
+            has: YY => "position" in YY,
+            get: YY => YY.position
           },
-          metadata: zp
-        }, null, lp), (0, Zp.j)(pp, null, gp, {
+          metadata: vY
+        }, null, ZY), (0, lY.k)(YY, null, bY, {
           kind: "getter",
           name: "direction",
           static: !1,
           private: !1,
           access: {
-            has: pp => "direction" in pp,
-            get: pp => pp.direction
+            has: YY => "direction" in YY,
+            get: YY => YY.direction
           },
-          metadata: zp
-        }, null, lp), (0, Zp.j)(pp, null, ap, {
+          metadata: vY
+        }, null, ZY), (0, lY.k)(YY, null, VY, {
           kind: "getter",
           name: "shadowMinZ",
           static: !1,
           private: !1,
           access: {
-            has: pp => "shadowMinZ" in pp,
-            get: pp => pp.shadowMinZ
+            has: YY => "shadowMinZ" in YY,
+            get: YY => YY.shadowMinZ
           },
-          metadata: zp
-        }, null, lp), (0, Zp.j)(pp, null, Bp, {
+          metadata: vY
+        }, null, ZY), (0, lY.k)(YY, null, yY, {
           kind: "getter",
           name: "shadowMaxZ",
           static: !1,
           private: !1,
           access: {
-            has: pp => "shadowMaxZ" in pp,
-            get: pp => pp.shadowMaxZ
+            has: YY => "shadowMaxZ" in YY,
+            get: YY => YY.shadowMaxZ
           },
-          metadata: zp
-        }, null, lp), zp && Object.defineProperty(pp, Symbol.metadata, {
+          metadata: vY
+        }, null, ZY), vY && Object.defineProperty(YY, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: zp
+          value: vY
         })
-      })(), pp
+      })(), YY
     })();
-    var Bp = gp(42581),
-      Ip = gp(42347);
-    let lp = (() => {
-        var pp;
-        let op, gp, Dp, Bp, Ip, lp, bp, jp, qp = ap,
-          Cp = [],
-          ip = [],
-          Up = [],
-          rp = [],
-          dp = [],
-          Vp = [],
-          vp = [],
-          Sp = [],
-          Rp = [],
-          Fp = [],
-          Ap = [],
-          yp = [],
-          sp = [];
-        return pp = class extends qp {
+    var yY = bY(42849),
+      pY = bY(42601);
+    let ZY = (() => {
+        var YY;
+        let QY, bY, BY, yY, pY, ZY, fY, CY, oY = VY,
+          FY = [],
+          xY = [],
+          KY = [],
+          eY = [],
+          DY = [],
+          GY = [],
+          AY = [],
+          LY = [],
+          mY = [],
+          PY = [],
+          rY = [],
+          jY = [],
+          cY = [];
+        return YY = class extends oY {
           get shadowFrustumSize() {
             return this._shadowFrustumSize
           }
-          set shadowFrustumSize(pp) {
-            this._shadowFrustumSize = pp, this.forceProjectionMatrixCompute()
+          set shadowFrustumSize(YY) {
+            this._shadowFrustumSize = YY, this.forceProjectionMatrixCompute()
           }
           get shadowOrthoScale() {
             return this._shadowOrthoScale
           }
-          set shadowOrthoScale(pp) {
-            this._shadowOrthoScale = pp, this.forceProjectionMatrixCompute()
+          set shadowOrthoScale(YY) {
+            this._shadowOrthoScale = YY, this.forceProjectionMatrixCompute()
           }
           get orthoLeft() {
             return this._orthoLeft
           }
-          set orthoLeft(pp) {
-            this._orthoLeft = pp
+          set orthoLeft(YY) {
+            this._orthoLeft = YY
           }
           get orthoRight() {
             return this._orthoRight
           }
-          set orthoRight(pp) {
-            this._orthoRight = pp
+          set orthoRight(YY) {
+            this._orthoRight = YY
           }
           get orthoTop() {
             return this._orthoTop
           }
-          set orthoTop(pp) {
-            this._orthoTop = pp
+          set orthoTop(YY) {
+            this._orthoTop = YY
           }
           get orthoBottom() {
             return this._orthoBottom
           }
-          set orthoBottom(pp) {
-            this._orthoBottom = pp
+          set orthoBottom(YY) {
+            this._orthoBottom = YY
           }
-          constructor(pp, op, gp, Tp) {
-            super(pp, gp, Tp), this._shadowFrustumSize = ((0, Zp.n)(this, Cp), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, Zp.n)(this, ip, !0), this.autoCalcShadowZBounds = ((0, Zp.n)(this, Up), (0, Zp.n)(this, rp, !1)), this._orthoLeft = ((0, Zp.n)(this, dp), (0, Zp.n)(this, Vp, Number.MAX_VALUE)), this._orthoRight = ((0, Zp.n)(this, vp), (0, Zp.n)(this, Sp, Number.MIN_VALUE)), this._orthoTop = ((0, Zp.n)(this, Rp), (0, Zp.n)(this, Fp, Number.MIN_VALUE)), this._orthoBottom = ((0, Zp.n)(this, Ap), (0, Zp.n)(this, yp, Number.MAX_VALUE)), (0, Zp.n)(this, sp), this.position = op.scale(-1), this.direction = op
+          constructor(YY, QY, bY, HY) {
+            super(YY, bY, HY), this._shadowFrustumSize = ((0, lY.l)(this, FY), 0), this._shadowOrthoScale = .1, this.autoUpdateExtends = (0, lY.l)(this, xY, !0), this.autoCalcShadowZBounds = ((0, lY.l)(this, KY), (0, lY.l)(this, eY, !1)), this._orthoLeft = ((0, lY.l)(this, DY), (0, lY.l)(this, GY, Number.MAX_VALUE)), this._orthoRight = ((0, lY.l)(this, AY), (0, lY.l)(this, LY, Number.MIN_VALUE)), this._orthoTop = ((0, lY.l)(this, mY), (0, lY.l)(this, PY, Number.MIN_VALUE)), this._orthoBottom = ((0, lY.l)(this, rY), (0, lY.l)(this, jY, Number.MAX_VALUE)), (0, lY.l)(this, cY), this.position = QY.scale(-1), this.direction = QY
           }
           getClassName() {
             return "DirectionalLight"
           }
           getTypeID() {
-            return Op.c.LIGHTTYPEID_DIRECTIONALLIGHT
+            return qY.d.LIGHTTYPEID_DIRECTIONALLIGHT
           }
-          _setDefaultShadowProjectionMatrix(pp, op, gp) {
-            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(pp) : this._setDefaultAutoExtendShadowProjectionMatrix(pp, op, gp)
+          _setDefaultShadowProjectionMatrix(YY, QY, bY) {
+            this.shadowFrustumSize > 0 ? this._setDefaultFixedFrustumShadowProjectionMatrix(YY) : this._setDefaultAutoExtendShadowProjectionMatrix(YY, QY, bY)
           }
-          _setDefaultFixedFrustumShadowProjectionMatrix(pp) {
-            const op = this.rK().activeCamera;
-            zp.c.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : op ? op.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : op ? op.maxZ : 1e4, pp, this.rK().kU().isNDCHalfZRange)
+          _setDefaultFixedFrustumShadowProjectionMatrix(YY) {
+            const QY = this.F_().activeCamera;
+            vY.d.OrthoLHToRef(this.shadowFrustumSize, this.shadowFrustumSize, void 0 !== this.shadowMinZ ? this.shadowMinZ : QY ? QY.minZ : 0, void 0 !== this.shadowMaxZ ? this.shadowMaxZ : QY ? QY.maxZ : 1e4, YY, this.F_().GK().isNDCHalfZRange)
           }
-          _setDefaultAutoExtendShadowProjectionMatrix(pp, op, gp) {
-            const Zp = this.rK().activeCamera;
+          _setDefaultAutoExtendShadowProjectionMatrix(YY, QY, bY) {
+            const lY = this.F_().activeCamera;
             if (this.autoUpdateExtends || this._orthoLeft === Number.MAX_VALUE) {
-              const pp = zp.r.Zero();
+              const YY = vY.l.Zero();
               this._orthoLeft = Number.MAX_VALUE, this._orthoRight = -Number.MAX_VALUE, this._orthoTop = -Number.MAX_VALUE, this._orthoBottom = Number.MAX_VALUE;
-              let Zp = Number.MAX_VALUE,
-                Tp = -Number.MAX_VALUE;
-              for (let Op = 0; Op < gp.length; Op++) {
-                const Dp = gp[Op];
-                if (!Dp) continue;
-                const ap = Dp.sK().boundingBox;
-                for (let gp = 0; gp < ap.vectorsWorld.length; gp++) zp.r.TransformCoordinatesToRef(ap.vectorsWorld[gp], op, pp), pp.x < this._orthoLeft && (this._orthoLeft = pp.x), pp.y < this._orthoBottom && (this._orthoBottom = pp.y), pp.x > this._orthoRight && (this._orthoRight = pp.x), pp.y > this._orthoTop && (this._orthoTop = pp.y), this.autoCalcShadowZBounds && (pp.z < Zp && (Zp = pp.z), pp.z > Tp && (Tp = pp.z))
+              let lY = Number.MAX_VALUE,
+                HY = -Number.MAX_VALUE;
+              for (let qY = 0; qY < bY.length; qY++) {
+                const BY = bY[qY];
+                if (!BY) continue;
+                const VY = BY.x_().boundingBox;
+                for (let bY = 0; bY < VY.vectorsWorld.length; bY++) vY.l.TransformCoordinatesToRef(VY.vectorsWorld[bY], QY, YY), YY.x < this._orthoLeft && (this._orthoLeft = YY.x), YY.y < this._orthoBottom && (this._orthoBottom = YY.y), YY.x > this._orthoRight && (this._orthoRight = YY.x), YY.y > this._orthoTop && (this._orthoTop = YY.y), this.autoCalcShadowZBounds && (YY.z < lY && (lY = YY.z), YY.z > HY && (HY = YY.z))
               }
-              this.autoCalcShadowZBounds && (this._shadowMinZ = Zp, this._shadowMaxZ = Tp)
+              this.autoCalcShadowZBounds && (this._shadowMinZ = lY, this._shadowMaxZ = HY)
             }
-            const Tp = this._orthoRight - this._orthoLeft,
-              Op = this._orthoTop - this._orthoBottom,
-              Dp = void 0 !== this.shadowMinZ ? this.shadowMinZ : Zp?.minZ || 0,
-              ap = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : Zp?.maxZ || 1e4,
-              Bp = this.rK().kU().Bx;
-            zp.c.OrthoOffCenterLHToRef(this._orthoLeft - Tp * this.shadowOrthoScale, this._orthoRight + Tp * this.shadowOrthoScale, this._orthoBottom - Op * this.shadowOrthoScale, this._orthoTop + Op * this.shadowOrthoScale, Bp ? ap : Dp, Bp ? Dp : ap, pp, this.rK().kU().isNDCHalfZRange)
+            const HY = this._orthoRight - this._orthoLeft,
+              qY = this._orthoTop - this._orthoBottom,
+              BY = void 0 !== this.shadowMinZ ? this.shadowMinZ : lY?.minZ || 0,
+              VY = void 0 !== this.shadowMaxZ ? this.shadowMaxZ : lY?.maxZ || 1e4,
+              yY = this.F_().GK().B3;
+            vY.d.OrthoOffCenterLHToRef(this._orthoLeft - HY * this.shadowOrthoScale, this._orthoRight + HY * this.shadowOrthoScale, this._orthoBottom - qY * this.shadowOrthoScale, this._orthoTop + qY * this.shadowOrthoScale, yY ? VY : BY, yY ? BY : VY, YY, this.F_().GK().isNDCHalfZRange)
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
           }
-          transferToEffect(pp, op) {
-            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, op), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, op), this)
+          transferToEffect(YY, QY) {
+            return this.computeTransformedInformation() ? (this._uniformBuffer.updateFloat4("vLightData", this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z, 1, QY), this) : (this._uniformBuffer.updateFloat4("vLightData", this.direction.x, this.direction.y, this.direction.z, 1, QY), this)
           }
-          transferToNodeMaterialEffect(pp, op) {
-            return this.computeTransformedInformation() ? (pp.setFloat3(op, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (pp.setFloat3(op, this.direction.x, this.direction.y, this.direction.z), this)
+          transferToNodeMaterialEffect(YY, QY) {
+            return this.computeTransformedInformation() ? (YY.setFloat3(QY, this.transformedDirection.x, this.transformedDirection.y, this.transformedDirection.z), this) : (YY.setFloat3(QY, this.direction.x, this.direction.y, this.direction.z), this)
           }
-          getDepthMinZ(pp) {
-            const op = this._scene.kU();
-            return !op.Bx && op.isNDCHalfZRange ? 0 : 1
+          getDepthMinZ(YY) {
+            const QY = this._scene.GK();
+            return !QY.B3 && QY.isNDCHalfZRange ? 0 : 1
           }
-          getDepthMaxZ(pp) {
-            const op = this._scene.kU();
-            return op.Bx && op.isNDCHalfZRange ? 0 : 1
+          getDepthMaxZ(YY) {
+            const QY = this._scene.GK();
+            return QY.B3 && QY.isNDCHalfZRange ? 0 : 1
           }
-          prepareLightSpecificDefines(pp, op) {
-            pp["DIRLIGHT" + op] = !0
+          prepareLightSpecificDefines(YY, QY) {
+            YY["DIRLIGHT" + QY] = !0
           }
         }, (() => {
-          const zp = "function" === typeof Symbol && Symbol.metadata ? Object.create(qp[Symbol.metadata] ?? null) : void 0;
-          op = [(0, Tp.J)()], gp = [(0, Tp.J)()], Dp = [(0, Tp.J)()], Bp = [(0, Tp.J)()], Ip = [(0, Tp.J)("orthoLeft")], lp = [(0, Tp.J)("orthoRight")], bp = [(0, Tp.J)("orthoTop")], jp = [(0, Tp.J)("orthoBottom")], (0, Zp.j)(pp, null, op, {
+          const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(oY[Symbol.metadata] ?? null) : void 0;
+          QY = [(0, HY.F)()], bY = [(0, HY.F)()], BY = [(0, HY.F)()], yY = [(0, HY.F)()], pY = [(0, HY.F)("orthoLeft")], ZY = [(0, HY.F)("orthoRight")], fY = [(0, HY.F)("orthoTop")], CY = [(0, HY.F)("orthoBottom")], (0, lY.k)(YY, null, QY, {
             kind: "getter",
             name: "shadowFrustumSize",
             static: !1,
             private: !1,
             access: {
-              has: pp => "shadowFrustumSize" in pp,
-              get: pp => pp.shadowFrustumSize
+              has: YY => "shadowFrustumSize" in YY,
+              get: YY => YY.shadowFrustumSize
             },
-            metadata: zp
-          }, null, Cp), (0, Zp.j)(pp, null, gp, {
+            metadata: vY
+          }, null, FY), (0, lY.k)(YY, null, bY, {
             kind: "getter",
             name: "shadowOrthoScale",
             static: !1,
             private: !1,
             access: {
-              has: pp => "shadowOrthoScale" in pp,
-              get: pp => pp.shadowOrthoScale
+              has: YY => "shadowOrthoScale" in YY,
+              get: YY => YY.shadowOrthoScale
             },
-            metadata: zp
-          }, null, Cp), (0, Zp.j)(null, null, Dp, {
+            metadata: vY
+          }, null, FY), (0, lY.k)(null, null, BY, {
             kind: "field",
             name: "autoUpdateExtends",
             static: !1,
             private: !1,
             access: {
-              has: pp => "autoUpdateExtends" in pp,
-              get: pp => pp.autoUpdateExtends,
-              set: (pp, op) => {
-                pp.autoUpdateExtends = op
+              has: YY => "autoUpdateExtends" in YY,
+              get: YY => YY.autoUpdateExtends,
+              set: (YY, QY) => {
+                YY.autoUpdateExtends = QY
               }
             },
-            metadata: zp
-          }, ip, Up), (0, Zp.j)(null, null, Bp, {
+            metadata: vY
+          }, xY, KY), (0, lY.k)(null, null, yY, {
             kind: "field",
             name: "autoCalcShadowZBounds",
             static: !1,
             private: !1,
             access: {
-              has: pp => "autoCalcShadowZBounds" in pp,
-              get: pp => pp.autoCalcShadowZBounds,
-              set: (pp, op) => {
-                pp.autoCalcShadowZBounds = op
+              has: YY => "autoCalcShadowZBounds" in YY,
+              get: YY => YY.autoCalcShadowZBounds,
+              set: (YY, QY) => {
+                YY.autoCalcShadowZBounds = QY
               }
             },
-            metadata: zp
-          }, rp, dp), (0, Zp.j)(null, null, Ip, {
+            metadata: vY
+          }, eY, DY), (0, lY.k)(null, null, pY, {
             kind: "field",
             name: "_orthoLeft",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_orthoLeft" in pp,
-              get: pp => pp._orthoLeft,
-              set: (pp, op) => {
-                pp._orthoLeft = op
+              has: YY => "_orthoLeft" in YY,
+              get: YY => YY._orthoLeft,
+              set: (YY, QY) => {
+                YY._orthoLeft = QY
               }
             },
-            metadata: zp
-          }, Vp, vp), (0, Zp.j)(null, null, lp, {
+            metadata: vY
+          }, GY, AY), (0, lY.k)(null, null, ZY, {
             kind: "field",
             name: "_orthoRight",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_orthoRight" in pp,
-              get: pp => pp._orthoRight,
-              set: (pp, op) => {
-                pp._orthoRight = op
+              has: YY => "_orthoRight" in YY,
+              get: YY => YY._orthoRight,
+              set: (YY, QY) => {
+                YY._orthoRight = QY
               }
             },
-            metadata: zp
-          }, Sp, Rp), (0, Zp.j)(null, null, bp, {
+            metadata: vY
+          }, LY, mY), (0, lY.k)(null, null, fY, {
             kind: "field",
             name: "_orthoTop",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_orthoTop" in pp,
-              get: pp => pp._orthoTop,
-              set: (pp, op) => {
-                pp._orthoTop = op
+              has: YY => "_orthoTop" in YY,
+              get: YY => YY._orthoTop,
+              set: (YY, QY) => {
+                YY._orthoTop = QY
               }
             },
-            metadata: zp
-          }, Fp, Ap), (0, Zp.j)(null, null, jp, {
+            metadata: vY
+          }, PY, rY), (0, lY.k)(null, null, CY, {
             kind: "field",
             name: "_orthoBottom",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_orthoBottom" in pp,
-              get: pp => pp._orthoBottom,
-              set: (pp, op) => {
-                pp._orthoBottom = op
+              has: YY => "_orthoBottom" in YY,
+              get: YY => YY._orthoBottom,
+              set: (YY, QY) => {
+                YY._orthoBottom = QY
               }
             },
-            metadata: zp
-          }, yp, sp), zp && Object.defineProperty(pp, Symbol.metadata, {
+            metadata: vY
+          }, jY, cY), vY && Object.defineProperty(YY, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: zp
+            value: vY
           })
-        })(), pp
+        })(), YY
       })(),
-      bp = !1;
-    bp || (bp = !0, Bp.e.AddNodeConstructor("Light_Type_1", ((pp, op) => () => new lp(pp, zp.r.Zero(), op))), (0, Ip.g)("BABYLON.DirectionalLight", lp))
+      fY = !1;
+    fY || (fY = !0, yY.e.AddNodeConstructor("Light_Type_1", ((YY, QY) => () => new ZY(YY, vY.l.Zero(), QY))), (0, pY.h)("BABYLON.DirectionalLight", ZY))
   },
-  65231: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp
+  65525: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    var Zp = gp(44493);
-    class Tp extends Zp.d {
-      constructor(pp, op, gp, Tp, zp) {
-        let Op = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          Dp = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          ap = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          Bp = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          Ip = arguments.length > 9 ? arguments[9] : void 0,
-          lp = arguments.length > 10 ? arguments[10] : void 0,
-          bp = arguments.length > 11 ? arguments[11] : void 0,
-          jp = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, zp, !Op, Dp, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, Ip), this.format = Tp, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== Bp || (ap = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== Bp || (ap = 1), this._texture = this._engine.createRawTexture(pp, op, gp, Tp, Op, Dp, ap, null, Bp, Ip ?? 0, lp ?? !1, jp), this.wrapU = Zp.d.CLAMP_ADDRESSMODE, this.wrapV = Zp.d.CLAMP_ADDRESSMODE, this._waitingForData = !!bp && !pp)
+    var lY = bY(44742);
+    class HY extends lY.f {
+      constructor(YY, QY, bY, HY, vY) {
+        let qY = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          BY = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          VY = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
+          yY = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+          pY = arguments.length > 9 ? arguments[9] : void 0,
+          ZY = arguments.length > 10 ? arguments[10] : void 0,
+          fY = arguments.length > 11 ? arguments[11] : void 0,
+          CY = arguments.length > 12 ? arguments[12] : void 0;
+        super(null, vY, !qY, BY, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, pY), this.format = HY, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== yY || (VY = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== yY || (VY = 1), this._texture = this._engine.createRawTexture(YY, QY, bY, HY, qY, BY, VY, null, yY, pY ?? 0, ZY ?? !1, CY), this.wrapU = lY.f.CLAMP_ADDRESSMODE, this.wrapV = lY.f.CLAMP_ADDRESSMODE, this._waitingForData = !!fY && !YY)
       }
-      update(pp) {
-        this.updateMipLevel(pp, 0)
+      update(YY) {
+        this.updateMipLevel(YY, 0)
       }
-      updateMipLevel(pp, op) {
-        this._getEngine().updateRawTexture(this._texture, pp, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, op), this._waitingForData = !1
+      updateMipLevel(YY, QY) {
+        this._getEngine().updateRawTexture(this._texture, YY, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, QY), this._waitingForData = !1
       }
       clone() {
         if (!this._texture) return super.clone();
-        const pp = new Tp(null, this.getSize().width, this.getSize().height, this.format, this.rK(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return pp._texture = this._texture, this._texture.incrementReferences(), pp
+        const YY = new HY(null, this.getSize().width, this.getSize().height, this.format, this.F_(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
+        return YY._texture = this._texture, this._texture.incrementReferences(), YY
       }
       isReady() {
         return super.isReady() && !this._waitingForData
       }
-      static CreateLuminanceTexture(pp, op, gp, Zp) {
-        return new Tp(pp, op, gp, 1, Zp, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateLuminanceTexture(YY, QY, bY, lY) {
+        return new HY(YY, QY, bY, 1, lY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateLuminanceAlphaTexture(pp, op, gp, Zp) {
-        return new Tp(pp, op, gp, 2, Zp, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateLuminanceAlphaTexture(YY, QY, bY, lY) {
+        return new HY(YY, QY, bY, 2, lY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateAlphaTexture(pp, op, gp, Zp) {
-        return new Tp(pp, op, gp, 0, Zp, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static CreateAlphaTexture(YY, QY, bY, lY) {
+        return new HY(YY, QY, bY, 0, lY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
       }
-      static CreateRGBTexture(pp, op, gp, Zp) {
-        return new Tp(pp, op, gp, 4, Zp, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      static CreateRGBTexture(YY, QY, bY, lY) {
+        return new HY(YY, QY, bY, 4, lY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
       }
-      static CreateRGBATexture(pp, op, gp, Zp) {
-        return new Tp(pp, op, gp, 5, Zp, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      static CreateRGBATexture(YY, QY, bY, lY) {
+        return new HY(YY, QY, bY, 5, lY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
       }
-      static CreateRGBAStorageTexture(pp, op, gp, Zp) {
-        return new Tp(pp, op, gp, 5, Zp, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      static CreateRGBAStorageTexture(YY, QY, bY, lY) {
+        return new HY(YY, QY, bY, 5, lY, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
       }
-      static CreateRTexture(pp, op, gp, zp) {
-        let Op = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Dp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          ap = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Zp.d.TRILINEAR_SAMPLINGMODE;
-        return new Tp(pp, op, gp, 6, zp, Op, Dp, ap, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
+      static CreateRTexture(YY, QY, bY, vY) {
+        let qY = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          BY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          VY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : lY.f.TRILINEAR_SAMPLINGMODE;
+        return new HY(YY, QY, bY, 6, vY, qY, BY, VY, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
       }
-      static CreateRStorageTexture(pp, op, gp, zp) {
-        let Op = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Dp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          ap = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : Zp.d.TRILINEAR_SAMPLINGMODE;
-        return new Tp(pp, op, gp, 6, zp, Op, Dp, ap, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      static CreateRStorageTexture(YY, QY, bY, vY) {
+        let qY = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          BY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          VY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : lY.f.TRILINEAR_SAMPLINGMODE;
+        return new HY(YY, QY, bY, 6, vY, qY, BY, VY, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
       }
     }
   },
-  65257: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp.d
+  65557: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY.b
     });
-    var Zp = gp(42789);
-    (0, Zp.g)()
+    var lY = bY(43037);
+    (0, lY.e)()
   },
-  65213: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp.e
+  65511: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.e
     });
-    var Zp = gp(42798);
-    (0, Zp.h)()
+    var lY = bY(43045);
+    (0, lY.i)()
   },
-  65225: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp,
-      d: () => zp,
-      e: () => Op,
-      g: () => Dp
+  65522: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => HY,
+      e: () => vY,
+      i: () => qY,
+      k: () => BY
     });
-    var Zp = gp(42390);
-    class Tp {
-      constructor(pp, op, gp) {
-        this.gradient = pp, this.color1 = op, this.color2 = gp
+    var lY = bY(42659);
+    class HY {
+      constructor(YY, QY, bY) {
+        this.gradient = YY, this.color1 = QY, this.color2 = bY
       }
-      getColorToRef(pp) {
-        this.color2 ? Zp.c.LerpToRef(this.color1, this.color2, Math.random(), pp) : pp.Ix(this.color1)
+      getColorToRef(YY) {
+        this.color2 ? lY.f.LerpToRef(this.color1, this.color2, Math.random(), YY) : YY.K3(this.color1)
       }
     }
-    class zp {
-      constructor(pp, op) {
-        this.gradient = pp, this.color = op
+    class vY {
+      constructor(YY, QY) {
+        this.gradient = YY, this.color = QY
       }
     }
-    class Op {
-      constructor(pp, op, gp) {
-        this.gradient = pp, this.factor1 = op, this.factor2 = gp
+    class qY {
+      constructor(YY, QY, bY) {
+        this.gradient = YY, this.factor1 = QY, this.factor2 = bY
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class Dp {
-      static GetCurrentGradient(pp, op, gp) {
-        if (op[0].gradient > pp) return void gp(op[0], op[0], 1);
-        for (let Tp = 0; Tp < op.length - 1; Tp++) {
-          const Zp = op[Tp],
-            zp = op[Tp + 1];
-          if (pp >= Zp.gradient && pp <= zp.gradient) {
-            return void gp(Zp, zp, (pp - Zp.gradient) / (zp.gradient - Zp.gradient))
+    class BY {
+      static GetCurrentGradient(YY, QY, bY) {
+        if (QY[0].gradient > YY) return void bY(QY[0], QY[0], 1);
+        for (let HY = 0; HY < QY.length - 1; HY++) {
+          const lY = QY[HY],
+            vY = QY[HY + 1];
+          if (YY >= lY.gradient && YY <= vY.gradient) {
+            return void bY(lY, vY, (YY - lY.gradient) / (vY.gradient - lY.gradient))
           }
         }
-        const Zp = op.length - 1;
-        gp(op[Zp], op[Zp], 1)
+        const lY = QY.length - 1;
+        bY(QY[lY], QY[lY], 1)
       }
     }
   },
-  65235: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
+  65528: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => qY
     });
-    var Zp = gp(42311),
-      Tp = gp(42337),
-      zp = gp(42438);
-    class Op {
+    var lY = bY(42582),
+      HY = bY(42597),
+      vY = bY(42708);
+    class qY {
       constructor() {
-        this.direction1 = new Zp.r(0, 1, 0), this.direction2 = new Zp.r(0, 1, 0), this.minEmitBox = new Zp.r(-.5, -.5, -.5), this.maxEmitBox = new Zp.r(.5, .5, .5)
+        this.direction1 = new lY.l(0, 1, 0), this.direction2 = new lY.l(0, 1, 0), this.minEmitBox = new lY.l(-.5, -.5, -.5), this.maxEmitBox = new lY.l(.5, .5, .5)
       }
-      startDirectionFunction(pp, op, gp, zp) {
-        const Op = (0, Tp.p)(this.direction1.x, this.direction2.x),
-          Dp = (0, Tp.p)(this.direction1.y, this.direction2.y),
-          ap = (0, Tp.p)(this.direction1.z, this.direction2.z);
-        if (zp) return op.x = Op, op.y = Dp, void(op.z = ap);
-        Zp.r.TransformNormalFromFloatsToRef(Op, Dp, ap, pp, op)
+      startDirectionFunction(YY, QY, bY, vY) {
+        const qY = (0, HY.r)(this.direction1.x, this.direction2.x),
+          BY = (0, HY.r)(this.direction1.y, this.direction2.y),
+          VY = (0, HY.r)(this.direction1.z, this.direction2.z);
+        if (vY) return QY.x = qY, QY.y = BY, void(QY.z = VY);
+        lY.l.TransformNormalFromFloatsToRef(qY, BY, VY, YY, QY)
       }
-      startPositionFunction(pp, op, gp, zp) {
-        const Op = (0, Tp.p)(this.minEmitBox.x, this.maxEmitBox.x),
-          Dp = (0, Tp.p)(this.minEmitBox.y, this.maxEmitBox.y),
-          ap = (0, Tp.p)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (zp) return op.x = Op, op.y = Dp, void(op.z = ap);
-        Zp.r.TransformCoordinatesFromFloatsToRef(Op, Dp, ap, pp, op)
+      startPositionFunction(YY, QY, bY, vY) {
+        const qY = (0, HY.r)(this.minEmitBox.x, this.maxEmitBox.x),
+          BY = (0, HY.r)(this.minEmitBox.y, this.maxEmitBox.y),
+          VY = (0, HY.r)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (vY) return QY.x = qY, QY.y = BY, void(QY.z = VY);
+        lY.l.TransformCoordinatesFromFloatsToRef(qY, BY, VY, YY, QY)
       }
       clone() {
-        const pp = new Op;
-        return zp.b.DeepCopy(this, pp), pp
+        const YY = new qY;
+        return vY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setVector3("direction1", this.direction1), pp.setVector3("direction2", this.direction2), pp.setVector3("minEmitBox", this.minEmitBox), pp.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(YY) {
+        YY.setVector3("direction1", this.direction1), YY.setVector3("direction2", this.direction2), YY.setVector3("minEmitBox", this.minEmitBox), YY.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("direction1", 3), pp.addUniform("direction2", 3), pp.addUniform("minEmitBox", 3), pp.addUniform("maxEmitBox", 3)
+      buildUniformLayout(YY) {
+        YY.addUniform("direction1", 3), YY.addUniform("direction2", 3), YY.addUniform("minEmitBox", 3), YY.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -1222,51 +1222,51 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.direction1 = this.direction1.Dgp(), pp.direction2 = this.direction2.Dgp(), pp.minEmitBox = this.minEmitBox.Dgp(), pp.maxEmitBox = this.maxEmitBox.Dgp(), pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.direction1 = this.direction1.nbY(), YY.direction2 = this.direction2.nbY(), YY.minEmitBox = this.minEmitBox.nbY(), YY.maxEmitBox = this.maxEmitBox.nbY(), YY
       }
-      parse(pp) {
-        Zp.r.FromArrayToRef(pp.direction1, 0, this.direction1), Zp.r.FromArrayToRef(pp.direction2, 0, this.direction2), Zp.r.FromArrayToRef(pp.minEmitBox, 0, this.minEmitBox), Zp.r.FromArrayToRef(pp.maxEmitBox, 0, this.maxEmitBox)
+      parse(YY) {
+        lY.l.FromArrayToRef(YY.direction1, 0, this.direction1), lY.l.FromArrayToRef(YY.direction2, 0, this.direction2), lY.l.FromArrayToRef(YY.minEmitBox, 0, this.minEmitBox), lY.l.FromArrayToRef(YY.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  65219: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => eo
+  65519: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => aQ
     });
-    var Zp = gp(65225),
-      Tp = gp(42143),
-      zp = gp(42311),
-      Op = gp(42482),
-      Dp = gp(65231),
-      ap = gp(42145),
-      Bp = gp(42640),
-      Ip = gp(42390),
-      lp = gp(65235),
-      bp = gp(42438),
-      jp = gp(42337);
-    class qp {
+    var lY = bY(65522),
+      HY = bY(42421),
+      vY = bY(42582),
+      qY = bY(42751),
+      BY = bY(65525),
+      VY = bY(42426),
+      yY = bY(42894),
+      pY = bY(42659),
+      ZY = bY(65528),
+      fY = bY(42708),
+      CY = bY(42597);
+    class oY {
       constructor() {
-        this.direction1 = new zp.r(0, 1, 0), this.direction2 = new zp.r(0, 1, 0)
+        this.direction1 = new vY.l(0, 1, 0), this.direction2 = new vY.l(0, 1, 0)
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = (0, jp.p)(this.direction1.x, this.direction2.x),
-          Op = (0, jp.p)(this.direction1.y, this.direction2.y),
-          Dp = (0, jp.p)(this.direction1.z, this.direction2.z);
-        Zp ? op.lgp(Tp, Op, Dp) : zp.r.TransformNormalFromFloatsToRef(Tp, Op, Dp, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = (0, CY.r)(this.direction1.x, this.direction2.x),
+          qY = (0, CY.r)(this.direction1.y, this.direction2.y),
+          BY = (0, CY.r)(this.direction1.z, this.direction2.z);
+        lY ? QY.TbY(HY, qY, BY) : vY.l.TransformNormalFromFloatsToRef(HY, qY, BY, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
-        Zp ? op.lgp(0, 0, 0) : zp.r.TransformCoordinatesFromFloatsToRef(0, 0, 0, pp, op)
+      startPositionFunction(YY, QY, bY, lY) {
+        lY ? QY.TbY(0, 0, 0) : vY.l.TransformCoordinatesFromFloatsToRef(0, 0, 0, YY, QY)
       }
       clone() {
-        const pp = new qp;
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new oY;
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setVector3("direction1", this.direction1), pp.setVector3("direction2", this.direction2)
+      applyToShader(YY) {
+        YY.setVector3("direction1", this.direction1), YY.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("direction1", 3), pp.addUniform("direction2", 3)
+      buildUniformLayout(YY) {
+        YY.addUniform("direction1", 3), YY.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define POINTEMITTER"
@@ -1275,46 +1275,46 @@ export const modules = {
         return "PointParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.direction1 = this.direction1.Dgp(), pp.direction2 = this.direction2.Dgp(), pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.direction1 = this.direction1.nbY(), YY.direction2 = this.direction2.nbY(), YY
       }
-      parse(pp) {
-        zp.r.FromArrayToRef(pp.direction1, 0, this.direction1), zp.r.FromArrayToRef(pp.direction2, 0, this.direction2)
+      parse(YY) {
+        vY.l.FromArrayToRef(YY.direction1, 0, this.direction1), vY.l.FromArrayToRef(YY.direction2, 0, this.direction2)
       }
     }
-    class Cp {
+    class FY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = pp, this.radiusRange = op, this.directionRandomizer = gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = YY, this.radiusRange = QY, this.directionRandomizer = bY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = gp.position.subtract(pp.getTranslation()).normalize(),
-          Op = (0, jp.p)(0, this.directionRandomizer),
-          Dp = (0, jp.p)(0, this.directionRandomizer),
-          ap = (0, jp.p)(0, this.directionRandomizer);
-        Tp.x += Op, Tp.y += Dp, Tp.z += ap, Tp.normalize(), Zp ? op.Ix(Tp) : zp.r.TransformNormalFromFloatsToRef(Tp.x, Tp.y, Tp.z, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = bY.position.subtract(YY.getTranslation()).normalize(),
+          qY = (0, CY.r)(0, this.directionRandomizer),
+          BY = (0, CY.r)(0, this.directionRandomizer),
+          VY = (0, CY.r)(0, this.directionRandomizer);
+        HY.x += qY, HY.y += BY, HY.z += VY, HY.normalize(), lY ? QY.K3(HY) : vY.l.TransformNormalFromFloatsToRef(HY.x, HY.y, HY.z, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
-        const Tp = this.radius - (0, jp.p)(0, this.radius * this.radiusRange),
-          Op = (0, jp.p)(0, 1),
-          Dp = (0, jp.p)(0, 2 * Math.PI),
-          ap = Math.acos(2 * Op - 1),
-          Bp = Tp * Math.cos(Dp) * Math.sin(ap),
-          Ip = Tp * Math.cos(ap),
-          lp = Tp * Math.sin(Dp) * Math.sin(ap);
-        Zp ? op.lgp(Bp, Math.abs(Ip), lp) : zp.r.TransformCoordinatesFromFloatsToRef(Bp, Math.abs(Ip), lp, pp, op)
+      startPositionFunction(YY, QY, bY, lY) {
+        const HY = this.radius - (0, CY.r)(0, this.radius * this.radiusRange),
+          qY = (0, CY.r)(0, 1),
+          BY = (0, CY.r)(0, 2 * Math.PI),
+          VY = Math.acos(2 * qY - 1),
+          yY = HY * Math.cos(BY) * Math.sin(VY),
+          pY = HY * Math.cos(VY),
+          ZY = HY * Math.sin(BY) * Math.sin(VY);
+        lY ? QY.TbY(yY, Math.abs(pY), ZY) : vY.l.TransformCoordinatesFromFloatsToRef(yY, Math.abs(pY), ZY, YY, QY)
       }
       clone() {
-        const pp = new Cp(this.radius, this.directionRandomizer);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new FY(this.radius, this.directionRandomizer);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setFloat("radius", this.radius), pp.setFloat("radiusRange", this.radiusRange), pp.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(YY) {
+        YY.setFloat("radius", this.radius), YY.setFloat("radiusRange", this.radiusRange), YY.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("radius", 1), pp.addUniform("radiusRange", 1), pp.addUniform("directionRandomizer", 1)
+      buildUniformLayout(YY) {
+        YY.addUniform("radius", 1), YY.addUniform("radiusRange", 1), YY.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define HEMISPHERICEMITTER"
@@ -1323,46 +1323,46 @@ export const modules = {
         return "HemisphericParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.radius = this.radius, pp.radiusRange = this.radiusRange, pp.directionRandomizer = this.directionRandomizer, pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.radius = this.radius, YY.radiusRange = this.radiusRange, YY.directionRandomizer = this.directionRandomizer, YY
       }
-      parse(pp) {
-        this.radius = pp.radius, this.radiusRange = pp.radiusRange, this.directionRandomizer = pp.directionRandomizer
+      parse(YY) {
+        this.radius = YY.radius, this.radiusRange = YY.radiusRange, this.directionRandomizer = YY.directionRandomizer
       }
     }
-    class ip {
+    class xY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.radius = pp, this.radiusRange = op, this.directionRandomizer = gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.radius = YY, this.radiusRange = QY, this.directionRandomizer = bY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = gp.position.subtract(pp.getTranslation()).normalize(),
-          Op = (0, jp.p)(0, this.directionRandomizer),
-          Dp = (0, jp.p)(0, this.directionRandomizer),
-          ap = (0, jp.p)(0, this.directionRandomizer);
-        Tp.x += Op, Tp.y += Dp, Tp.z += ap, Tp.normalize(), Zp ? op.Ix(Tp) : zp.r.TransformNormalFromFloatsToRef(Tp.x, Tp.y, Tp.z, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = bY.position.subtract(YY.getTranslation()).normalize(),
+          qY = (0, CY.r)(0, this.directionRandomizer),
+          BY = (0, CY.r)(0, this.directionRandomizer),
+          VY = (0, CY.r)(0, this.directionRandomizer);
+        HY.x += qY, HY.y += BY, HY.z += VY, HY.normalize(), lY ? QY.K3(HY) : vY.l.TransformNormalFromFloatsToRef(HY.x, HY.y, HY.z, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
-        const Tp = this.radius - (0, jp.p)(0, this.radius * this.radiusRange),
-          Op = (0, jp.p)(0, 1),
-          Dp = (0, jp.p)(0, 2 * Math.PI),
-          ap = Math.acos(2 * Op - 1),
-          Bp = Tp * Math.cos(Dp) * Math.sin(ap),
-          Ip = Tp * Math.cos(ap),
-          lp = Tp * Math.sin(Dp) * Math.sin(ap);
-        Zp ? op.lgp(Bp, Ip, lp) : zp.r.TransformCoordinatesFromFloatsToRef(Bp, Ip, lp, pp, op)
+      startPositionFunction(YY, QY, bY, lY) {
+        const HY = this.radius - (0, CY.r)(0, this.radius * this.radiusRange),
+          qY = (0, CY.r)(0, 1),
+          BY = (0, CY.r)(0, 2 * Math.PI),
+          VY = Math.acos(2 * qY - 1),
+          yY = HY * Math.cos(BY) * Math.sin(VY),
+          pY = HY * Math.cos(VY),
+          ZY = HY * Math.sin(BY) * Math.sin(VY);
+        lY ? QY.TbY(yY, pY, ZY) : vY.l.TransformCoordinatesFromFloatsToRef(yY, pY, ZY, YY, QY)
       }
       clone() {
-        const pp = new ip(this.radius, this.directionRandomizer);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new xY(this.radius, this.directionRandomizer);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setFloat("radius", this.radius), pp.setFloat("radiusRange", this.radiusRange), pp.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(YY) {
+        YY.setFloat("radius", this.radius), YY.setFloat("radiusRange", this.radiusRange), YY.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("radius", 1), pp.addUniform("radiusRange", 1), pp.addUniform("directionRandomizer", 1)
+      buildUniformLayout(YY) {
+        YY.addUniform("radius", 1), YY.addUniform("radiusRange", 1), YY.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER"
@@ -1371,35 +1371,35 @@ export const modules = {
         return "SphereParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.radius = this.radius, pp.radiusRange = this.radiusRange, pp.directionRandomizer = this.directionRandomizer, pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.radius = this.radius, YY.radiusRange = this.radiusRange, YY.directionRandomizer = this.directionRandomizer, YY
       }
-      parse(pp) {
-        this.radius = pp.radius, this.radiusRange = pp.radiusRange, this.directionRandomizer = pp.directionRandomizer
+      parse(YY) {
+        this.radius = YY.radius, this.radiusRange = YY.radiusRange, this.directionRandomizer = YY.directionRandomizer
       }
     }
-    class Up extends ip {
+    class KY extends xY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new zp.r(0, 1, 0),
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new zp.r(0, 1, 0);
-        super(pp), this.direction1 = op, this.direction2 = gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new vY.l(0, 1, 0),
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vY.l(0, 1, 0);
+        super(YY), this.direction1 = QY, this.direction2 = bY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = (0, jp.p)(this.direction1.x, this.direction2.x),
-          Op = (0, jp.p)(this.direction1.y, this.direction2.y),
-          Dp = (0, jp.p)(this.direction1.z, this.direction2.z);
-        Zp ? op.lgp(Tp, Op, Dp) : zp.r.TransformNormalFromFloatsToRef(Tp, Op, Dp, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = (0, CY.r)(this.direction1.x, this.direction2.x),
+          qY = (0, CY.r)(this.direction1.y, this.direction2.y),
+          BY = (0, CY.r)(this.direction1.z, this.direction2.z);
+        lY ? QY.TbY(HY, qY, BY) : vY.l.TransformNormalFromFloatsToRef(HY, qY, BY, YY, QY)
       }
       clone() {
-        const pp = new Up(this.radius, this.direction1, this.direction2);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new KY(this.radius, this.direction1, this.direction2);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setFloat("radius", this.radius), pp.setFloat("radiusRange", this.radiusRange), pp.setVector3("direction1", this.direction1), pp.setVector3("direction2", this.direction2)
+      applyToShader(YY) {
+        YY.setFloat("radius", this.radius), YY.setFloat("radiusRange", this.radiusRange), YY.setVector3("direction1", this.direction1), YY.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("radius", 1), pp.addUniform("radiusRange", 1), pp.addUniform("direction1", 3), pp.addUniform("direction2", 3)
+      buildUniformLayout(YY) {
+        YY.addUniform("radius", 1), YY.addUniform("radiusRange", 1), YY.addUniform("direction1", 3), YY.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define SPHEREEMITTER\n#define DIRECTEDSPHEREEMITTER"
@@ -1408,45 +1408,45 @@ export const modules = {
         return "SphereDirectedParticleEmitter"
       }
       serialize() {
-        const pp = super.serialize();
-        return pp.direction1 = this.direction1.Dgp(), pp.direction2 = this.direction2.Dgp(), pp
+        const YY = super.serialize();
+        return YY.direction1 = this.direction1.nbY(), YY.direction2 = this.direction2.nbY(), YY
       }
-      parse(pp) {
-        super.parse(pp), zp.r.FromArrayToRef(pp.direction1, 0, this.direction1), zp.r.FromArrayToRef(pp.direction2, 0, this.direction2)
+      parse(YY) {
+        super.parse(YY), vY.l.FromArrayToRef(YY.direction1, 0, this.direction1), vY.l.FromArrayToRef(YY.direction2, 0, this.direction2)
       }
     }
-    class rp {
+    class eY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = pp, this.height = op, this.radiusRange = gp, this.directionRandomizer = Zp, this._tempVector = zp.r.Zero()
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = YY, this.height = QY, this.radiusRange = bY, this.directionRandomizer = lY, this._tempVector = vY.l.Zero()
       }
-      startDirectionFunction(pp, op, gp, Zp, Tp) {
-        gp.position.subtractToRef(pp.getTranslation(), this._tempVector), this._tempVector.normalize(), zp.r.TransformNormalToRef(this._tempVector, Tp, this._tempVector);
-        const Op = (0, jp.p)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let Dp = Math.atan2(this._tempVector.x, this._tempVector.z);
-        Dp += (0, jp.p)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = Op, this._tempVector.x = Math.sin(Dp), this._tempVector.z = Math.cos(Dp), this._tempVector.normalize(), Zp ? op.Ix(this._tempVector) : zp.r.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, pp, op)
+      startDirectionFunction(YY, QY, bY, lY, HY) {
+        bY.position.subtractToRef(YY.getTranslation(), this._tempVector), this._tempVector.normalize(), vY.l.TransformNormalToRef(this._tempVector, HY, this._tempVector);
+        const qY = (0, CY.r)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let BY = Math.atan2(this._tempVector.x, this._tempVector.z);
+        BY += (0, CY.r)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = qY, this._tempVector.x = Math.sin(BY), this._tempVector.z = Math.cos(BY), this._tempVector.normalize(), lY ? QY.K3(this._tempVector) : vY.l.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
-        const Tp = (0, jp.p)(-this.height / 2, this.height / 2),
-          Op = (0, jp.p)(0, 2 * Math.PI),
-          Dp = (0, jp.p)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          ap = Math.sqrt(Dp) * this.radius,
-          Bp = ap * Math.cos(Op),
-          Ip = ap * Math.sin(Op);
-        Zp ? op.lgp(Bp, Tp, Ip) : zp.r.TransformCoordinatesFromFloatsToRef(Bp, Tp, Ip, pp, op)
+      startPositionFunction(YY, QY, bY, lY) {
+        const HY = (0, CY.r)(-this.height / 2, this.height / 2),
+          qY = (0, CY.r)(0, 2 * Math.PI),
+          BY = (0, CY.r)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          VY = Math.sqrt(BY) * this.radius,
+          yY = VY * Math.cos(qY),
+          pY = VY * Math.sin(qY);
+        lY ? QY.TbY(yY, HY, pY) : vY.l.TransformCoordinatesFromFloatsToRef(yY, HY, pY, YY, QY)
       }
       clone() {
-        const pp = new rp(this.radius, this.directionRandomizer);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new eY(this.radius, this.directionRandomizer);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setFloat("radius", this.radius), pp.setFloat("height", this.height), pp.setFloat("radiusRange", this.radiusRange), pp.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(YY) {
+        YY.setFloat("radius", this.radius), YY.setFloat("height", this.height), YY.setFloat("radiusRange", this.radiusRange), YY.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("radius", 1), pp.addUniform("height", 1), pp.addUniform("radiusRange", 1), pp.addUniform("directionRandomizer", 1)
+      buildUniformLayout(YY) {
+        YY.addUniform("radius", 1), YY.addUniform("height", 1), YY.addUniform("radiusRange", 1), YY.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -1455,37 +1455,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.radius = this.radius, pp.height = this.height, pp.radiusRange = this.radiusRange, pp.directionRandomizer = this.directionRandomizer, pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.radius = this.radius, YY.height = this.height, YY.radiusRange = this.radiusRange, YY.directionRandomizer = this.directionRandomizer, YY
       }
-      parse(pp) {
-        this.radius = pp.radius, this.height = pp.height, this.radiusRange = pp.radiusRange, this.directionRandomizer = pp.directionRandomizer
+      parse(YY) {
+        this.radius = YY.radius, this.height = YY.height, this.radiusRange = YY.radiusRange, this.directionRandomizer = YY.directionRandomizer
       }
     }
-    class dp extends rp {
+    class DY extends eY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new zp.r(0, 1, 0),
-          Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new zp.r(0, 1, 0);
-        super(pp, op, gp), this.direction1 = Zp, this.direction2 = Tp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new vY.l(0, 1, 0),
+          HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new vY.l(0, 1, 0);
+        super(YY, QY, bY), this.direction1 = lY, this.direction2 = HY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = (0, jp.p)(this.direction1.x, this.direction2.x),
-          Op = (0, jp.p)(this.direction1.y, this.direction2.y),
-          Dp = (0, jp.p)(this.direction1.z, this.direction2.z);
-        Zp ? op.lgp(Tp, Op, Dp) : zp.r.TransformNormalFromFloatsToRef(Tp, Op, Dp, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = (0, CY.r)(this.direction1.x, this.direction2.x),
+          qY = (0, CY.r)(this.direction1.y, this.direction2.y),
+          BY = (0, CY.r)(this.direction1.z, this.direction2.z);
+        lY ? QY.TbY(HY, qY, BY) : vY.l.TransformNormalFromFloatsToRef(HY, qY, BY, YY, QY)
       }
       clone() {
-        const pp = new dp(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new DY(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setFloat("radius", this.radius), pp.setFloat("height", this.height), pp.setFloat("radiusRange", this.radiusRange), pp.setVector3("direction1", this.direction1), pp.setVector3("direction2", this.direction2)
+      applyToShader(YY) {
+        YY.setFloat("radius", this.radius), YY.setFloat("height", this.height), YY.setFloat("radiusRange", this.radiusRange), YY.setVector3("direction1", this.direction1), YY.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("radius", 1), pp.addUniform("height", 1), pp.addUniform("radiusRange", 1), pp.addUniform("direction1", 3), pp.addUniform("direction2", 3)
+      buildUniformLayout(YY) {
+        YY.addUniform("radius", 1), YY.addUniform("height", 1), YY.addUniform("radiusRange", 1), YY.addUniform("direction1", 3), YY.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -1494,102 +1494,102 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const pp = super.serialize();
-        return pp.direction1 = this.direction1.Dgp(), pp.direction2 = this.direction2.Dgp(), pp
+        const YY = super.serialize();
+        return YY.direction1 = this.direction1.nbY(), YY.direction2 = this.direction2.nbY(), YY
       }
-      parse(pp) {
-        super.parse(pp), zp.r.FromArrayToRef(pp.direction1, 0, this.direction1), zp.r.FromArrayToRef(pp.direction2, 0, this.direction2)
+      parse(YY) {
+        super.parse(YY), vY.l.FromArrayToRef(YY.direction1, 0, this.direction1), vY.l.FromArrayToRef(YY.direction2, 0, this.direction2)
       }
     }
-    class Vp {
+    class GY {
       get radius() {
         return this._radius
       }
-      set radius(pp) {
-        this._radius = pp, this._buildHeight()
+      set radius(YY) {
+        this._radius = YY, this._buildHeight()
       }
       get angle() {
         return this._angle
       }
-      set angle(pp) {
-        this._angle = pp, this._buildHeight()
+      set angle(YY) {
+        this._angle = YY, this._buildHeight()
       }
       _buildHeight() {
         0 !== this._angle ? this._height = this._radius / Math.tan(this._angle / 2) : this._height = 1
       }
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.directionRandomizer = gp, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = op, this.radius = pp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.directionRandomizer = bY, this.radiusRange = 1, this.heightRange = 1, this.emitFromSpawnPointOnly = !1, this.angle = QY, this.radius = YY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = gp.position.subtract(pp.getTranslation()).normalize(),
-          Op = (0, jp.p)(0, this.directionRandomizer),
-          Dp = (0, jp.p)(0, this.directionRandomizer),
-          ap = (0, jp.p)(0, this.directionRandomizer);
-        Tp.x += Op, Tp.y += Dp, Tp.z += ap, Tp.normalize(), Zp ? op.Ix(Tp) : zp.r.TransformNormalFromFloatsToRef(Tp.x, Tp.y, Tp.z, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = bY.position.subtract(YY.getTranslation()).normalize(),
+          qY = (0, CY.r)(0, this.directionRandomizer),
+          BY = (0, CY.r)(0, this.directionRandomizer),
+          VY = (0, CY.r)(0, this.directionRandomizer);
+        HY.x += qY, HY.y += BY, HY.z += VY, HY.normalize(), lY ? QY.K3(HY) : vY.l.TransformNormalFromFloatsToRef(HY.x, HY.y, HY.z, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
-        const Tp = (0, jp.p)(0, 2 * Math.PI);
-        let Op;
-        this.emitFromSpawnPointOnly ? Op = 1e-4 : (Op = (0, jp.p)(0, this.heightRange), Op = 1 - Op * Op);
-        let Dp = this._radius - (0, jp.p)(0, this._radius * this.radiusRange);
-        Dp *= Op;
-        const ap = Dp * Math.sin(Tp),
-          Bp = Dp * Math.cos(Tp),
-          Ip = Op * this._height;
-        if (Zp) return op.x = ap, op.y = Ip, void(op.z = Bp);
-        zp.r.TransformCoordinatesFromFloatsToRef(ap, Ip, Bp, pp, op)
+      startPositionFunction(YY, QY, bY, lY) {
+        const HY = (0, CY.r)(0, 2 * Math.PI);
+        let qY;
+        this.emitFromSpawnPointOnly ? qY = 1e-4 : (qY = (0, CY.r)(0, this.heightRange), qY = 1 - qY * qY);
+        let BY = this._radius - (0, CY.r)(0, this._radius * this.radiusRange);
+        BY *= qY;
+        const VY = BY * Math.sin(HY),
+          yY = BY * Math.cos(HY),
+          pY = qY * this._height;
+        if (lY) return QY.x = VY, QY.y = pY, void(QY.z = yY);
+        vY.l.TransformCoordinatesFromFloatsToRef(VY, pY, yY, YY, QY)
       }
       clone() {
-        const pp = new Vp(this._radius, this._angle, this.directionRandomizer);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new GY(this._radius, this._angle, this.directionRandomizer);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setFloat2("radius", this._radius, this.radiusRange), pp.setFloat("coneAngle", this._angle), pp.setFloat2("height", this._height, this.heightRange), pp.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(YY) {
+        YY.setFloat2("radius", this._radius, this.radiusRange), YY.setFloat("coneAngle", this._angle), YY.setFloat2("height", this._height, this.heightRange), YY.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("radius", 2), pp.addUniform("coneAngle", 1), pp.addUniform("height", 2), pp.addUniform("directionRandomizer", 1)
+      buildUniformLayout(YY) {
+        YY.addUniform("radius", 2), YY.addUniform("coneAngle", 1), YY.addUniform("height", 2), YY.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
-        let pp = "#define CONEEMITTER";
-        return this.emitFromSpawnPointOnly && (pp += "\n#define CONEEMITTERSPAWNPOINT"), pp
+        let YY = "#define CONEEMITTER";
+        return this.emitFromSpawnPointOnly && (YY += "\n#define CONEEMITTERSPAWNPOINT"), YY
       }
       getClassName() {
         return "ConeParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.radius = this._radius, pp.angle = this._angle, pp.directionRandomizer = this.directionRandomizer, pp.radiusRange = this.radiusRange, pp.heightRange = this.heightRange, pp.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.radius = this._radius, YY.angle = this._angle, YY.directionRandomizer = this.directionRandomizer, YY.radiusRange = this.radiusRange, YY.heightRange = this.heightRange, YY.emitFromSpawnPointOnly = this.emitFromSpawnPointOnly, YY
       }
-      parse(pp) {
-        this.radius = pp.radius, this.angle = pp.angle, this.directionRandomizer = pp.directionRandomizer, this.radiusRange = void 0 !== pp.radiusRange ? pp.radiusRange : 1, this.heightRange = void 0 !== pp.heightRange ? pp.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== pp.emitFromSpawnPointOnly && pp.emitFromSpawnPointOnly
+      parse(YY) {
+        this.radius = YY.radius, this.angle = YY.angle, this.directionRandomizer = YY.directionRandomizer, this.radiusRange = void 0 !== YY.radiusRange ? YY.radiusRange : 1, this.heightRange = void 0 !== YY.heightRange ? YY.heightRange : 1, this.emitFromSpawnPointOnly = void 0 !== YY.emitFromSpawnPointOnly && YY.emitFromSpawnPointOnly
       }
     }
-    class vp extends Vp {
+    class AY extends GY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new zp.r(0, 1, 0),
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new zp.r(0, 1, 0);
-        super(pp, op), this.direction1 = gp, this.direction2 = Zp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vY.l(0, 1, 0),
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new vY.l(0, 1, 0);
+        super(YY, QY), this.direction1 = bY, this.direction2 = lY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = (0, jp.p)(this.direction1.x, this.direction2.x),
-          Op = (0, jp.p)(this.direction1.y, this.direction2.y),
-          Dp = (0, jp.p)(this.direction1.z, this.direction2.z);
-        Zp ? op.lgp(Tp, Op, Dp) : zp.r.TransformNormalFromFloatsToRef(Tp, Op, Dp, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = (0, CY.r)(this.direction1.x, this.direction2.x),
+          qY = (0, CY.r)(this.direction1.y, this.direction2.y),
+          BY = (0, CY.r)(this.direction1.z, this.direction2.z);
+        lY ? QY.TbY(HY, qY, BY) : vY.l.TransformNormalFromFloatsToRef(HY, qY, BY, YY, QY)
       }
       clone() {
-        const pp = new vp(this.radius, this.angle, this.direction1, this.direction2);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new AY(this.radius, this.angle, this.direction1, this.direction2);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        super.applyToShader(pp), pp.setVector3("direction1", this.direction1), pp.setVector3("direction2", this.direction2)
+      applyToShader(YY) {
+        super.applyToShader(YY), YY.setVector3("direction1", this.direction1), YY.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(pp) {
-        super.buildUniformLayout(pp), pp.addUniform("direction1", 3), pp.addUniform("direction2", 3)
+      buildUniformLayout(YY) {
+        super.buildUniformLayout(YY), YY.addUniform("direction1", 3), YY.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CONEEMITTER\n#define DIRECTEDCONEEMITTER"
@@ -1598,55 +1598,55 @@ export const modules = {
         return "ConeDirectedParticleEmitter"
       }
       serialize() {
-        const pp = super.serialize();
-        return pp.direction1 = this.direction1.Dgp(), pp.direction2 = this.direction2.Dgp(), pp
+        const YY = super.serialize();
+        return YY.direction1 = this.direction1.nbY(), YY.direction2 = this.direction2.nbY(), YY
       }
-      parse(pp) {
-        super.parse(pp), zp.r.FromArrayToRef(pp.direction1, 0, this.direction1), zp.r.FromArrayToRef(pp.direction2, 0, this.direction2)
+      parse(YY) {
+        super.parse(YY), vY.l.FromArrayToRef(YY.direction1, 0, this.direction1), vY.l.FromArrayToRef(YY.direction2, 0, this.direction2)
       }
     }
-    class Sp {
+    class LY {
       get mesh() {
         return this._mesh
       }
-      set mesh(pp) {
-        this._mesh !== pp && (this._mesh = pp, pp ? (this._indices = pp.mZp(), this._positions = pp.getVerticesData(Op.i.PositionKind), this._normals = pp.getVerticesData(Op.i.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
+      set mesh(YY) {
+        this._mesh !== YY && (this._mesh = YY, YY ? (this._indices = YY.FHY(), this._positions = YY.getVerticesData(qY.l.PositionKind), this._normals = YY.getVerticesData(qY.l.NormalKind)) : (this._indices = null, this._positions = null, this._normals = null))
       }
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = zp.r.Zero(), this._mesh = null, this.direction1 = new zp.r(0, 1, 0), this.direction2 = new zp.r(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = pp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this._indices = null, this._positions = null, this._normals = null, this._storedNormal = vY.l.Zero(), this._mesh = null, this.direction1 = new vY.l(0, 1, 0), this.direction2 = new vY.l(0, 1, 0), this.useMeshNormalsForDirection = !0, this.mesh = YY
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        if (this.useMeshNormalsForDirection && this._normals) return void zp.r.TransformNormalToRef(this._storedNormal, pp, op);
-        const Tp = (0, jp.p)(this.direction1.x, this.direction2.x),
-          Op = (0, jp.p)(this.direction1.y, this.direction2.y),
-          Dp = (0, jp.p)(this.direction1.z, this.direction2.z);
-        Zp ? op.lgp(Tp, Op, Dp) : zp.r.TransformNormalFromFloatsToRef(Tp, Op, Dp, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        if (this.useMeshNormalsForDirection && this._normals) return void vY.l.TransformNormalToRef(this._storedNormal, YY, QY);
+        const HY = (0, CY.r)(this.direction1.x, this.direction2.x),
+          qY = (0, CY.r)(this.direction1.y, this.direction2.y),
+          BY = (0, CY.r)(this.direction1.z, this.direction2.z);
+        lY ? QY.TbY(HY, qY, BY) : vY.l.TransformNormalFromFloatsToRef(HY, qY, BY, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
+      startPositionFunction(YY, QY, bY, lY) {
         if (!this._indices || !this._positions) return;
-        const Tp = 3 * (Math.random() * (this._indices.length / 3) | 0),
-          Op = Math.random(),
-          Dp = Math.random() * (1 - Op),
-          ap = 1 - Op - Dp,
-          Bp = this._indices[Tp],
-          Ip = this._indices[Tp + 1],
-          lp = this._indices[Tp + 2],
-          bp = zp.l.Gy[0],
-          jp = zp.l.Gy[1],
-          qp = zp.l.Gy[2],
-          Cp = zp.l.Gy[3];
-        zp.r.FromArrayToRef(this._positions, 3 * Bp, bp), zp.r.FromArrayToRef(this._positions, 3 * Ip, jp), zp.r.FromArrayToRef(this._positions, 3 * lp, qp), Cp.x = Op * bp.x + Dp * jp.x + ap * qp.x, Cp.y = Op * bp.y + Dp * jp.y + ap * qp.y, Cp.z = Op * bp.z + Dp * jp.z + ap * qp.z, Zp ? op.lgp(Cp.x, Cp.y, Cp.z) : zp.r.TransformCoordinatesFromFloatsToRef(Cp.x, Cp.y, Cp.z, pp, op), this.useMeshNormalsForDirection && this._normals && (zp.r.FromArrayToRef(this._normals, 3 * Bp, bp), zp.r.FromArrayToRef(this._normals, 3 * Ip, jp), zp.r.FromArrayToRef(this._normals, 3 * lp, qp), this._storedNormal.x = Op * bp.x + Dp * jp.x + ap * qp.x, this._storedNormal.y = Op * bp.y + Dp * jp.y + ap * qp.y, this._storedNormal.z = Op * bp.z + Dp * jp.z + ap * qp.z)
+        const HY = 3 * (Math.random() * (this._indices.length / 3) | 0),
+          qY = Math.random(),
+          BY = Math.random() * (1 - qY),
+          VY = 1 - qY - BY,
+          yY = this._indices[HY],
+          pY = this._indices[HY + 1],
+          ZY = this._indices[HY + 2],
+          fY = vY.h.Rm[0],
+          CY = vY.h.Rm[1],
+          oY = vY.h.Rm[2],
+          FY = vY.h.Rm[3];
+        vY.l.FromArrayToRef(this._positions, 3 * yY, fY), vY.l.FromArrayToRef(this._positions, 3 * pY, CY), vY.l.FromArrayToRef(this._positions, 3 * ZY, oY), FY.x = qY * fY.x + BY * CY.x + VY * oY.x, FY.y = qY * fY.y + BY * CY.y + VY * oY.y, FY.z = qY * fY.z + BY * CY.z + VY * oY.z, lY ? QY.TbY(FY.x, FY.y, FY.z) : vY.l.TransformCoordinatesFromFloatsToRef(FY.x, FY.y, FY.z, YY, QY), this.useMeshNormalsForDirection && this._normals && (vY.l.FromArrayToRef(this._normals, 3 * yY, fY), vY.l.FromArrayToRef(this._normals, 3 * pY, CY), vY.l.FromArrayToRef(this._normals, 3 * ZY, oY), this._storedNormal.x = qY * fY.x + BY * CY.x + VY * oY.x, this._storedNormal.y = qY * fY.y + BY * CY.y + VY * oY.y, this._storedNormal.z = qY * fY.z + BY * CY.z + VY * oY.z)
       }
       clone() {
-        const pp = new Sp(this.mesh);
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new LY(this.mesh);
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {
-        pp.setVector3("direction1", this.direction1), pp.setVector3("direction2", this.direction2)
+      applyToShader(YY) {
+        YY.setVector3("direction1", this.direction1), YY.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(pp) {
-        pp.addUniform("direction1", 3), pp.addUniform("direction2", 3)
+      buildUniformLayout(YY) {
+        YY.addUniform("direction1", 3), YY.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return ""
@@ -1655,19 +1655,19 @@ export const modules = {
         return "MeshParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.direction1 = this.direction1.Dgp(), pp.direction2 = this.direction2.Dgp(), pp.meshId = this.mesh?.id, pp.useMeshNormalsForDirection = this.useMeshNormalsForDirection, pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.direction1 = this.direction1.nbY(), YY.direction2 = this.direction2.nbY(), YY.meshId = this.mesh?.id, YY.useMeshNormalsForDirection = this.useMeshNormalsForDirection, YY
       }
-      parse(pp, op) {
-        zp.r.FromArrayToRef(pp.direction1, 0, this.direction1), zp.r.FromArrayToRef(pp.direction2, 0, this.direction2), pp.meshId && op && (this.mesh = op.getLastMeshById(pp.meshId)), this.useMeshNormalsForDirection = pp.useMeshNormalsForDirection
+      parse(YY, QY) {
+        vY.l.FromArrayToRef(YY.direction1, 0, this.direction1), vY.l.FromArrayToRef(YY.direction2, 0, this.direction2), YY.meshId && QY && (this.mesh = QY.getLastMeshById(YY.meshId)), this.useMeshNormalsForDirection = YY.useMeshNormalsForDirection
       }
     }
-    class Rp {
+    class mY {
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(pp) {
-        this._targetStopDuration !== pp && (this._targetStopDuration = pp)
+      set targetStopDuration(YY) {
+        this._targetStopDuration !== YY && (this._targetStopDuration = YY)
       }
       get isNodeGenerated() {
         return !1
@@ -1675,62 +1675,62 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(pp) {
-        this._noiseTexture !== pp && (this._noiseTexture = pp, this._reset())
+      set noiseTexture(YY) {
+        this._noiseTexture !== YY && (this._noiseTexture = YY, this._reset())
       }
       get attractors() {
         return this._attractors.slice(0)
       }
-      addAttractor(pp) {
-        this._attractors.push(pp)
+      addAttractor(YY) {
+        this._attractors.push(YY)
       }
-      removeAttractor(pp) {
-        const op = this._attractors.indexOf(pp); - 1 !== op && this._attractors.splice(op, 1)
+      removeAttractor(YY) {
+        const QY = this._attractors.indexOf(YY); - 1 !== QY && this._attractors.splice(QY, 1)
       }
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(pp) {
-        this._animationSheetEnabled !== pp && (this._animationSheetEnabled = pp)
+      set _isAnimationSheetEnabled(YY) {
+        this._animationSheetEnabled !== YY && (this._animationSheetEnabled = YY)
       }
       get isAnimationSheetEnabled() {
         return this._isAnimationSheetEnabled
       }
-      set isAnimationSheetEnabled(pp) {
-        this._isAnimationSheetEnabled != pp && (this._isAnimationSheetEnabled = pp, this._reset())
+      set isAnimationSheetEnabled(YY) {
+        this._isAnimationSheetEnabled != YY && (this._isAnimationSheetEnabled = YY, this._reset())
       }
       get useLogarithmicDepth() {
         return this._useLogarithmicDepth
       }
-      set useLogarithmicDepth(pp) {
-        this._useLogarithmicDepth = pp && this.rK().kU().getCaps().fragmentDepthSupported
+      set useLogarithmicDepth(YY) {
+        this._useLogarithmicDepth = YY && this.F_().GK().getCaps().fragmentDepthSupported
       }
-      rK() {
+      F_() {
         return this._scene
       }
       _hasTargetStopDurationDependantGradient() {
         return this._startSizeGradients && this._startSizeGradients.length > 0 || this._emitRateGradients && this._emitRateGradients.length > 0 || this._lifeTimeGradients && this._lifeTimeGradients.length > 0
       }
-      _setEngineBasedOnBlendMode(pp) {
-        switch (pp) {
-          case Rp.BLENDMODE_MULTIPLYADD:
+      _setEngineBasedOnBlendMode(YY) {
+        switch (YY) {
+          case mY.BLENDMODE_MULTIPLYADD:
             return;
-          case Rp.BLENDMODE_ADD:
-            pp = 1;
+          case mY.BLENDMODE_ADD:
+            YY = 1;
             break;
-          case Rp.BLENDMODE_ONEONE:
-            pp = 6;
+          case mY.BLENDMODE_ONEONE:
+            YY = 6;
             break;
-          case Rp.BLENDMODE_STANDARD:
-            pp = 2;
+          case mY.BLENDMODE_STANDARD:
+            YY = 2;
             break;
-          case Rp.BLENDMODE_MULTIPLY:
-            pp = 4;
+          case mY.BLENDMODE_MULTIPLY:
+            YY = 4;
             break;
-          case Rp.BLENDMODE_SUBTRACT:
-            pp = 3
+          case mY.BLENDMODE_SUBTRACT:
+            YY = 3
         }
-        this._engine.setAlphaMode(pp)
+        this._engine.setAlphaMode(YY)
       }
       getDragGradients() {
         return this._dragGradients
@@ -1765,212 +1765,212 @@ export const modules = {
       getEmitRateGradients() {
         return this._emitRateGradients
       }
-      addEmitRateGradient(pp, op, gp) {
-        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, pp, op, gp), this
+      addEmitRateGradient(YY, QY, bY) {
+        return this._emitRateGradients || (this._emitRateGradients = []), this._addFactorGradient(this._emitRateGradients, YY, QY, bY), this
       }
-      removeEmitRateGradient(pp) {
-        return this._removeFactorGradient(this._emitRateGradients, pp), this
+      removeEmitRateGradient(YY) {
+        return this._removeFactorGradient(this._emitRateGradients, YY), this
       }
       get direction1() {
-        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : zp.r.Zero()
+        return this.particleEmitterType.direction1 ? this.particleEmitterType.direction1 : vY.l.Zero()
       }
-      set direction1(pp) {
-        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = pp)
+      set direction1(YY) {
+        this.particleEmitterType.direction1 && (this.particleEmitterType.direction1 = YY)
       }
       get direction2() {
-        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : zp.r.Zero()
+        return this.particleEmitterType.direction2 ? this.particleEmitterType.direction2 : vY.l.Zero()
       }
-      set direction2(pp) {
-        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = pp)
+      set direction2(YY) {
+        this.particleEmitterType.direction2 && (this.particleEmitterType.direction2 = YY)
       }
       get minEmitBox() {
-        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : zp.r.Zero()
+        return this.particleEmitterType.minEmitBox ? this.particleEmitterType.minEmitBox : vY.l.Zero()
       }
-      set minEmitBox(pp) {
-        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = pp)
+      set minEmitBox(YY) {
+        this.particleEmitterType.minEmitBox && (this.particleEmitterType.minEmitBox = YY)
       }
       get maxEmitBox() {
-        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : zp.r.Zero()
+        return this.particleEmitterType.maxEmitBox ? this.particleEmitterType.maxEmitBox : vY.l.Zero()
       }
-      set maxEmitBox(pp) {
-        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = pp)
+      set maxEmitBox(YY) {
+        this.particleEmitterType.maxEmitBox && (this.particleEmitterType.maxEmitBox = YY)
       }
       get billboardMode() {
         return this._billboardMode
       }
-      set billboardMode(pp) {
-        this._billboardMode !== pp && (this._billboardMode = pp, this._reset())
+      set billboardMode(YY) {
+        this._billboardMode !== YY && (this._billboardMode = YY, this._reset())
       }
       get isBillboardBased() {
         return this._isBillboardBased
       }
-      set isBillboardBased(pp) {
-        this._isBillboardBased !== pp && (this._isBillboardBased = pp, this._reset())
+      set isBillboardBased(YY) {
+        this._isBillboardBased !== YY && (this._isBillboardBased = YY, this._reset())
       }
       get imageProcessingConfiguration() {
         return this._imageProcessingConfiguration
       }
-      set imageProcessingConfiguration(pp) {
-        this._attachImageProcessingConfiguration(pp)
+      set imageProcessingConfiguration(YY) {
+        this._attachImageProcessingConfiguration(YY)
       }
-      _attachImageProcessingConfiguration(pp) {
-        pp !== this._imageProcessingConfiguration && (!pp && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = pp)
+      _attachImageProcessingConfiguration(YY) {
+        YY !== this._imageProcessingConfiguration && (!YY && this._scene ? this._imageProcessingConfiguration = this._scene.imageProcessingConfiguration : this._imageProcessingConfiguration = YY)
       }
       _reset() {}
-      _addFactorGradient(pp, op, gp, Tp) {
-        const zp = new Zp.e(op, gp, Tp);
-        pp.push(zp), pp.sort(((pp, op) => pp.gradient < op.gradient ? -1 : pp.gradient > op.gradient ? 1 : 0))
+      _addFactorGradient(YY, QY, bY, HY) {
+        const vY = new lY.i(QY, bY, HY);
+        YY.push(vY), YY.sort(((YY, QY) => YY.gradient < QY.gradient ? -1 : YY.gradient > QY.gradient ? 1 : 0))
       }
-      _removeFactorGradient(pp, op) {
-        if (!pp) return;
-        let gp = 0;
-        for (const Zp of pp) {
-          if (Zp.gradient === op) {
-            pp.splice(gp, 1);
+      _removeFactorGradient(YY, QY) {
+        if (!YY) return;
+        let bY = 0;
+        for (const lY of YY) {
+          if (lY.gradient === QY) {
+            YY.splice(bY, 1);
             break
           }
-          gp++
+          bY++
         }
       }
-      _removeGradientAndTexture(pp, op, gp) {
-        if (!op) return this;
-        let Zp = 0;
-        for (const Tp of op) {
-          if (Tp.gradient === pp) {
-            op.splice(Zp, 1);
+      _removeGradientAndTexture(YY, QY, bY) {
+        if (!QY) return this;
+        let lY = 0;
+        for (const HY of QY) {
+          if (HY.gradient === YY) {
+            QY.splice(lY, 1);
             break
           }
-          Zp++
+          lY++
         }
-        return gp && gp.dispose(), this
+        return bY && bY.dispose(), this
       }
-      constructor(pp) {
-        this.animations = [], this.renderingGroupId = 0, this.emitter = zp.r.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new zp.r(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = Rp.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new zp.n(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new zp.r(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = zp.r.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new Ip.c(1, 1, 1, 1), this.color2 = new Ip.c(1, 1, 1, 1), this.colorDead = new Ip.c(0, 0, 0, 1), this.textureMask = new Ip.c(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new Bp.d, this.id = pp, this.name = pp
+      constructor(YY) {
+        this.animations = [], this.renderingGroupId = 0, this.emitter = vY.l.Zero(), this.emitRate = 10, this.manualEmitCount = -1, this.updateSpeed = .01, this._targetStopDuration = 0, this.disposeOnStop = !1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minSize = 1, this.maxSize = 1, this.minScaleX = 1, this.maxScaleX = 1, this.minScaleY = 1, this.maxScaleY = 1, this.minInitialRotation = 0, this.maxInitialRotation = 0, this.minAngularSpeed = 0, this.maxAngularSpeed = 0, this.layerMask = 268435455, this.customShader = null, this.preventAutoStart = !1, this.applyFog = !1, this._wasDispatched = !1, this._rootUrl = "", this.noiseStrength = new vY.l(10, 10, 10), this._attractors = [], this.onAnimationEnd = null, this.blendMode = mY.BLENDMODE_ONEONE, this.forceDepthWrite = !1, this.preWarmCycles = 0, this.preWarmStepOffset = 1, this.spriteCellChangeSpeed = 1, this.startSpriteCellID = 0, this.endSpriteCellID = 0, this.spriteCellWidth = 0, this.spriteCellHeight = 0, this.spriteCellLoop = !0, this.spriteRandomStartCell = !1, this.translationPivot = new vY.i(0, 0), this._animationSheetEnabled = !1, this.beginAnimationOnStart = !1, this.beginAnimationFrom = 0, this.beginAnimationTo = 60, this.beginAnimationLoop = !1, this.worldOffset = new vY.l(0, 0, 0), this._useLogarithmicDepth = !1, this.gravity = vY.l.Zero(), this._colorGradients = null, this._sizeGradients = null, this._lifeTimeGradients = null, this._angularSpeedGradients = null, this._velocityGradients = null, this._limitVelocityGradients = null, this._dragGradients = null, this._emitRateGradients = null, this._startSizeGradients = null, this._rampGradients = null, this._colorRemapGradients = null, this._alphaRemapGradients = null, this.startDelay = 0, this.limitVelocityDamping = .4, this.color1 = new pY.f(1, 1, 1, 1), this.color2 = new pY.f(1, 1, 1, 1), this.colorDead = new pY.f(0, 0, 0, 1), this.textureMask = new pY.f(1, 1, 1, 1), this._isSubEmitter = !1, this._billboardMode = 7, this._isBillboardBased = !0, this._imageProcessingConfigurationDefines = new yY.d, this.id = YY, this.name = YY
       }
-      createPointEmitter(pp, op) {
-        const gp = function(pp, op) {
-          const gp = new qp;
-          return gp.direction1 = pp, gp.direction2 = op, gp
-        }(pp, op);
-        return this.particleEmitterType = gp, gp
+      createPointEmitter(YY, QY) {
+        const bY = function(YY, QY) {
+          const bY = new oY;
+          return bY.direction1 = YY, bY.direction2 = QY, bY
+        }(YY, QY);
+        return this.particleEmitterType = bY, bY
       }
       createHemisphericEmitter() {
-        const pp = function() {
-          return new Cp(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const YY = function() {
+          return new FY(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = pp, pp
+        return this.particleEmitterType = YY, YY
       }
       createSphereEmitter() {
-        const pp = function() {
-          return new ip(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
+        const YY = function() {
+          return new xY(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1);
-        return this.particleEmitterType = pp, pp
+        return this.particleEmitterType = YY, YY
       }
       createDirectedSphereEmitter() {
-        const pp = function() {
-          let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new zp.r(0, 1, 0),
-            gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new zp.r(0, 1, 0);
-          return new Up(pp, op, gp)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new zp.r(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new zp.r(0, 1, 0));
-        return this.particleEmitterType = pp, pp
+        const YY = function() {
+          let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new vY.l(0, 1, 0),
+            bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vY.l(0, 1, 0);
+          return new KY(YY, QY, bY)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new vY.l(0, 1, 0), arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vY.l(0, 1, 0));
+        return this.particleEmitterType = YY, YY
       }
       createCylinderEmitter() {
-        const pp = function() {
-          return new rp(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0)
+        const YY = function() {
+          return new eY(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0);
-        return this.particleEmitterType = pp, pp
+        return this.particleEmitterType = YY, YY
       }
       createDirectedCylinderEmitter() {
-        const pp = function() {
-          let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-            gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new zp.r(0, 1, 0),
-            Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new zp.r(0, 1, 0);
-          return new dp(pp, op, gp, Zp, Tp)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new zp.r(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new zp.r(0, 1, 0));
-        return this.particleEmitterType = pp, pp
+        const YY = function() {
+          let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+            bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new vY.l(0, 1, 0),
+            HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new vY.l(0, 1, 0);
+          return new DY(YY, QY, bY, lY, HY)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new vY.l(0, 1, 0), arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new vY.l(0, 1, 0));
+        return this.particleEmitterType = YY, YY
       }
       createConeEmitter() {
-        const pp = function() {
-          let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
-          return new Vp(pp, op)
+        const YY = function() {
+          let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4;
+          return new GY(YY, QY)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4);
-        return this.particleEmitterType = pp, pp
+        return this.particleEmitterType = YY, YY
       }
       createDirectedConeEmitter() {
-        const pp = function() {
-          let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-            op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
-            gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new zp.r(0, 1, 0),
-            Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new zp.r(0, 1, 0);
-          return new vp(pp, op, gp, Zp)
-        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new zp.r(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new zp.r(0, 1, 0));
-        return this.particleEmitterType = pp, pp
+        const YY = function() {
+          let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+            QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4,
+            bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vY.l(0, 1, 0),
+            lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new vY.l(0, 1, 0);
+          return new AY(YY, QY, bY, lY)
+        }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.PI / 4, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new vY.l(0, 1, 0), arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new vY.l(0, 1, 0));
+        return this.particleEmitterType = YY, YY
       }
-      createBoxEmitter(pp, op, gp, Zp) {
-        const Tp = new lp.b;
-        return this.particleEmitterType = Tp, this.direction1 = pp, this.direction2 = op, this.minEmitBox = gp, this.maxEmitBox = Zp, Tp
+      createBoxEmitter(YY, QY, bY, lY) {
+        const HY = new ZY.b;
+        return this.particleEmitterType = HY, this.direction1 = YY, this.direction2 = QY, this.minEmitBox = bY, this.maxEmitBox = lY, HY
       }
       createMeshEmitter() {
-        const pp = function() {
-          return new Sp(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
+        const YY = function() {
+          return new LY(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null)
         }(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null);
-        return this.particleEmitterType = pp, pp
+        return this.particleEmitterType = YY, YY
       }
     }
-    Rp.BLENDMODE_ONEONE = 0, Rp.BLENDMODE_STANDARD = 1, Rp.BLENDMODE_ADD = 2, Rp.BLENDMODE_MULTIPLY = 3, Rp.BLENDMODE_MULTIPLYADD = 4, Rp.BLENDMODE_SUBTRACT = -1;
-    class Fp {
+    mY.BLENDMODE_ONEONE = 0, mY.BLENDMODE_STANDARD = 1, mY.BLENDMODE_ADD = 2, mY.BLENDMODE_MULTIPLY = 3, mY.BLENDMODE_MULTIPLYADD = 4, mY.BLENDMODE_SUBTRACT = -1;
+    class PY {
       constructor() {
-        this.attachedSubEmitters = null, this.currentColor1 = new Ip.c(0, 0, 0, 0), this.currentColor2 = new Ip.c(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = zp.r.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
+        this.attachedSubEmitters = null, this.currentColor1 = new pY.f(0, 0, 0, 0), this.currentColor2 = new pY.f(0, 0, 0, 0), this.currentSize1 = 0, this.currentSize2 = 0, this.currentAngularSpeed1 = 0, this.currentAngularSpeed2 = 0, this.currentVelocity1 = 0, this.currentVelocity2 = 0, this.scaledDirection = vY.l.Zero(), this.currentLimitVelocity1 = 0, this.currentLimitVelocity2 = 0, this.currentDrag1 = 0, this.currentDrag2 = 0
       }
       reset() {
         this.currentColorGradient = null, this.currentSizeGradient = null, this.currentAngularSpeedGradient = null, this.currentVelocityGradient = null, this.currentLimitVelocityGradient = null, this.currentDragGradient = null, this.randomCellOffset = void 0, this.randomNoiseCoordinates1 = null, this.randomNoiseCoordinates2 = null
       }
     }
-    class Ap {
-      constructor(pp) {
-        this.particleSystem = pp, this.position = zp.r.Zero(), this.direction = zp.r.Zero(), this.color = new Ip.c(0, 0, 0, 0), this.colorStep = new Ip.c(0, 0, 0, 0), this.initialColor = new Ip.c(0, 0, 0, 0), this.colorDead = new Ip.c(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new zp.n(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new Fp, this.id = Ap._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
+    class rY {
+      constructor(YY) {
+        this.particleSystem = YY, this.position = vY.l.Zero(), this.direction = vY.l.Zero(), this.color = new pY.f(0, 0, 0, 0), this.colorStep = new pY.f(0, 0, 0, 0), this.initialColor = new pY.f(0, 0, 0, 0), this.colorDead = new pY.f(0, 0, 0, 0), this.lifeTime = 1, this.age = 0, this.size = 0, this.scale = new vY.i(1, 1), this.angle = 0, this.angularSpeed = 0, this.cellIndex = 0, this.metadata = null, this._properties = new PY, this.id = rY._Count++, this.particleSystem.isAnimationSheetEnabled && this._updateCellInfoFromSystem()
       }
       _updateCellInfoFromSystem() {
         this.cellIndex = this.particleSystem.startSpriteCellID
       }
       updateCellIndex() {
-        let pp = this.age,
-          op = this.particleSystem.spriteCellChangeSpeed;
-        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === op ? (op = 1, pp = this._properties.randomCellOffset) : pp += this._properties.randomCellOffset);
-        const gp = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
-        let Zp;
-        Zp = this._properties.initialSpriteCellLoop ? (0, jp.d)(pp * op % this.lifeTime / this.lifeTime) : (0, jp.d)(pp * op / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + Zp * gp | 0
+        let YY = this.age,
+          QY = this.particleSystem.spriteCellChangeSpeed;
+        this.particleSystem.spriteRandomStartCell && (void 0 === this._properties.randomCellOffset && (this._properties.randomCellOffset = Math.random() * this.lifeTime), 0 === QY ? (QY = 1, YY = this._properties.randomCellOffset) : YY += this._properties.randomCellOffset);
+        const bY = this._properties.initialEndSpriteCellId - this._properties.initialStartSpriteCellId + 1;
+        let lY;
+        lY = this._properties.initialSpriteCellLoop ? (0, CY.e)(YY * QY % this.lifeTime / this.lifeTime) : (0, CY.e)(YY * QY / this.lifeTime), this.cellIndex = this._properties.initialStartSpriteCellId + lY * bY | 0
       }
-      _inheritParticleInfoToSubEmitter(pp) {
-        if (pp.particleSystem.emitter.position) {
-          const op = pp.particleSystem.emitter;
-          if (op.position.Ix(this.position), pp.inheritDirection) {
-            const pp = zp.l.Gy[0];
-            this.direction.normalizeToRef(pp), op.setDirection(pp, 0, Math.PI / 2)
+      _inheritParticleInfoToSubEmitter(YY) {
+        if (YY.particleSystem.emitter.position) {
+          const QY = YY.particleSystem.emitter;
+          if (QY.position.K3(this.position), YY.inheritDirection) {
+            const YY = vY.h.Rm[0];
+            this.direction.normalizeToRef(YY), QY.setDirection(YY, 0, Math.PI / 2)
           }
         } else {
-          pp.particleSystem.emitter.Ix(this.position)
+          YY.particleSystem.emitter.K3(this.position)
         }
-        this.direction.scaleToRef(pp.inheritedVelocityAmount / 2, zp.l.Gy[0]), pp.particleSystem._inheritedVelocityOffset.Ix(zp.l.Gy[0])
+        this.direction.scaleToRef(YY.inheritedVelocityAmount / 2, vY.h.Rm[0]), YY.particleSystem._inheritedVelocityOffset.K3(vY.h.Rm[0])
       }
       _inheritParticleInfoToSubEmitters() {
         if (this._properties.attachedSubEmitters && this._properties.attachedSubEmitters.length > 0)
-          for (const pp of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(pp)
+          for (const YY of this._properties.attachedSubEmitters) this._inheritParticleInfoToSubEmitter(YY)
       }
       _reset() {
-        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = Ap._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
+        this._properties.onReset && this._properties.onReset(), this.age = 0, this.id = rY._Count++, this._properties.reset(), this.metadata = null, this.cellIndex = this.particleSystem.startSpriteCellID
       }
-      copyTo(pp) {
-        pp.position.Ix(this.position), this._properties.initialDirection ? pp._properties.initialDirection ? pp._properties.initialDirection.Ix(this._properties.initialDirection) : pp._properties.initialDirection = this._properties.initialDirection.clone() : pp._properties.initialDirection = null, pp.direction.Ix(this.direction), this._properties.localPosition && (pp._properties.localPosition ? pp._properties.localPosition.Ix(this._properties.localPosition) : pp._properties.localPosition = this._properties.localPosition.clone()), pp.color.Ix(this.color), pp.colorStep.Ix(this.colorStep), pp.initialColor.Ix(this.initialColor), pp.colorDead.Ix(this.colorDead), pp.lifeTime = this.lifeTime, pp.age = this.age, pp._properties.randomCellOffset = this._properties.randomCellOffset, pp.size = this.size, pp.scale.Ix(this.scale), pp.angle = this.angle, pp.angularSpeed = this.angularSpeed, pp.particleSystem = this.particleSystem, pp.cellIndex = this.cellIndex, pp.id = this.id, pp._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (pp._properties.currentColorGradient = this._properties.currentColorGradient, pp._properties.currentColor1.Ix(this._properties.currentColor1), pp._properties.currentColor2.Ix(this._properties.currentColor2)), this._properties.currentSizeGradient && (pp._properties.currentSizeGradient = this._properties.currentSizeGradient, pp._properties.currentSize1 = this._properties.currentSize1, pp._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (pp._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, pp._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, pp._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (pp._properties.currentVelocityGradient = this._properties.currentVelocityGradient, pp._properties.currentVelocity1 = this._properties.currentVelocity1, pp._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (pp._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, pp._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, pp._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (pp._properties.currentDragGradient = this._properties.currentDragGradient, pp._properties.currentDrag1 = this._properties.currentDrag1, pp._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (pp._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, pp._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, pp._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (pp.remapData && this.remapData ? pp.remapData.Ix(this.remapData) : pp.remapData = new zp.s(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (pp._properties.randomNoiseCoordinates1 && pp._properties.randomNoiseCoordinates2 ? (pp._properties.randomNoiseCoordinates1.Ix(this._properties.randomNoiseCoordinates1), pp._properties.randomNoiseCoordinates2.Ix(this._properties.randomNoiseCoordinates2)) : (pp._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), pp._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), pp.metadata = this.metadata
+      copyTo(YY) {
+        YY.position.K3(this.position), this._properties.initialDirection ? YY._properties.initialDirection ? YY._properties.initialDirection.K3(this._properties.initialDirection) : YY._properties.initialDirection = this._properties.initialDirection.clone() : YY._properties.initialDirection = null, YY.direction.K3(this.direction), this._properties.localPosition && (YY._properties.localPosition ? YY._properties.localPosition.K3(this._properties.localPosition) : YY._properties.localPosition = this._properties.localPosition.clone()), YY.color.K3(this.color), YY.colorStep.K3(this.colorStep), YY.initialColor.K3(this.initialColor), YY.colorDead.K3(this.colorDead), YY.lifeTime = this.lifeTime, YY.age = this.age, YY._properties.randomCellOffset = this._properties.randomCellOffset, YY.size = this.size, YY.scale.K3(this.scale), YY.angle = this.angle, YY.angularSpeed = this.angularSpeed, YY.particleSystem = this.particleSystem, YY.cellIndex = this.cellIndex, YY.id = this.id, YY._properties.attachedSubEmitters = this._properties.attachedSubEmitters, this._properties.currentColorGradient && (YY._properties.currentColorGradient = this._properties.currentColorGradient, YY._properties.currentColor1.K3(this._properties.currentColor1), YY._properties.currentColor2.K3(this._properties.currentColor2)), this._properties.currentSizeGradient && (YY._properties.currentSizeGradient = this._properties.currentSizeGradient, YY._properties.currentSize1 = this._properties.currentSize1, YY._properties.currentSize2 = this._properties.currentSize2), this._properties.currentAngularSpeedGradient && (YY._properties.currentAngularSpeedGradient = this._properties.currentAngularSpeedGradient, YY._properties.currentAngularSpeed1 = this._properties.currentAngularSpeed1, YY._properties.currentAngularSpeed2 = this._properties.currentAngularSpeed2), this._properties.currentVelocityGradient && (YY._properties.currentVelocityGradient = this._properties.currentVelocityGradient, YY._properties.currentVelocity1 = this._properties.currentVelocity1, YY._properties.currentVelocity2 = this._properties.currentVelocity2), this._properties.currentLimitVelocityGradient && (YY._properties.currentLimitVelocityGradient = this._properties.currentLimitVelocityGradient, YY._properties.currentLimitVelocity1 = this._properties.currentLimitVelocity1, YY._properties.currentLimitVelocity2 = this._properties.currentLimitVelocity2), this._properties.currentDragGradient && (YY._properties.currentDragGradient = this._properties.currentDragGradient, YY._properties.currentDrag1 = this._properties.currentDrag1, YY._properties.currentDrag2 = this._properties.currentDrag2), this.particleSystem.isAnimationSheetEnabled && (YY._properties.initialStartSpriteCellId = this._properties.initialStartSpriteCellId, YY._properties.initialEndSpriteCellId = this._properties.initialEndSpriteCellId, YY._properties.initialSpriteCellLoop = this._properties.initialSpriteCellLoop), this.particleSystem.useRampGradients && (YY.remapData && this.remapData ? YY.remapData.K3(this.remapData) : YY.remapData = new vY.o(0, 0, 0, 0)), this._properties.randomNoiseCoordinates1 && this._properties.randomNoiseCoordinates2 && (YY._properties.randomNoiseCoordinates1 && YY._properties.randomNoiseCoordinates2 ? (YY._properties.randomNoiseCoordinates1.K3(this._properties.randomNoiseCoordinates1), YY._properties.randomNoiseCoordinates2.K3(this._properties.randomNoiseCoordinates2)) : (YY._properties.randomNoiseCoordinates1 = this._properties.randomNoiseCoordinates1.clone(), YY._properties.randomNoiseCoordinates2 = this._properties.randomNoiseCoordinates2.clone())), YY.metadata = this.metadata
       }
     }
-    Ap._Count = 0;
-    var yp = gp(43557);
-    class sp {
+    rY._Count = 0;
+    var jY = bY(43816);
+    class cY {
       get currentFrame() {
         return this._currentFrame
       }
@@ -2004,247 +2004,247 @@ export const modules = {
       get isAdditive() {
         return this._host && this._host.isAdditive
       }
-      constructor(pp, op, gp, Zp) {
-        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = op, this.kl = pp, this._scene = gp, this._host = Zp, this._activeTargets = [], op._runtimeAnimations.push(this), this._animationState = {
+      constructor(YY, QY, bY, lY) {
+        if (this._events = new Array, this._currentFrame = 0, this._originalValue = new Array, this._originalBlendValue = null, this._offsetsCache = {}, this._highLimitsCache = {}, this._stopped = !1, this._blendingFactor = 0, this._currentValue = null, this._currentActiveTarget = null, this._directTarget = null, this._targetPath = "", this._weight = 1, this._absoluteFrameOffset = 0, this._previousElapsedTime = 0, this._yoyoDirection = 1, this._previousAbsoluteFrame = 0, this._playbackFrom = 0, this._playbackTo = 0, this._playbackFrames = 0, this._playbackProgress = 0, this._playbackSyncRoot = null, this._playbackJumped = !1, this._playbackSyncMasterPlayed = 0, this._playbackSyncMasterFrame = 0, this._targetIsArray = !1, this._coreRuntimeAnimation = null, this._animation = QY, this.LZ = YY, this._scene = bY, this._host = lY, this._activeTargets = [], QY._runtimeAnimations.push(this), this._animationState = {
             key: 0,
             repeatCount: 0,
-            fz: this._getCorrectLoopMode()
-          }, this._animation.dataType === yp.c.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = zp.c.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
-          const pp = {
+            tv: this._getCorrectLoopMode()
+          }, this._animation.dataType === jY.c.ANIMATIONTYPE_MATRIX && (this._animationState.workValue = vY.d.Zero()), this._keys = this._animation.getKeys(), this._minFrame = this._keys[0].frame, this._maxFrame = this._keys[this._keys.length - 1].frame, 0 !== this._minFrame) {
+          const YY = {
             frame: 0,
             value: this._keys[0].value
           };
-          this._keys.splice(0, 0, pp)
+          this._keys.splice(0, 0, YY)
         }
-        if (this.kl instanceof Array) {
-          let pp = 0;
-          for (const op of this.kl) this._preparePath(op, pp), this._getOriginalValues(pp), pp++;
+        if (this.LZ instanceof Array) {
+          let YY = 0;
+          for (const QY of this.LZ) this._preparePath(QY, YY), this._getOriginalValues(YY), YY++;
           this._targetIsArray = !0
-        } else this._preparePath(this.kl), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
-        const Tp = op.getEvents();
-        if (Tp && Tp.length > 0)
-          for (const zp of Tp) this._events.push(zp._clone());
-        this._enableBlending = pp && pp.animationPropertiesOverride ? pp.animationPropertiesOverride.enableBlending : this._animation.enableBlending
+        } else this._preparePath(this.LZ), this._getOriginalValues(), this._targetIsArray = !1, this._directTarget = this._activeTargets[0];
+        const HY = QY.getEvents();
+        if (HY && HY.length > 0)
+          for (const vY of HY) this._events.push(vY._clone());
+        this._enableBlending = YY && YY.animationPropertiesOverride ? YY.animationPropertiesOverride.enableBlending : this._animation.enableBlending
       }
-      _preparePath(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const gp = this._animation.targetPropertyPath;
-        if (gp.length > 1) {
-          let Zp = pp;
-          for (let pp = 0; pp < gp.length - 1; pp++) {
-            const op = gp[pp];
-            if (Zp = Zp[op], void 0 === Zp) throw new Error(`Invalid property (${op}) in property path (${gp.join(".")})`)
+      _preparePath(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const bY = this._animation.targetPropertyPath;
+        if (bY.length > 1) {
+          let lY = YY;
+          for (let YY = 0; YY < bY.length - 1; YY++) {
+            const QY = bY[YY];
+            if (lY = lY[QY], void 0 === lY) throw new Error(`Invalid property (${QY}) in property path (${bY.join(".")})`)
           }
-          this._targetPath = gp[gp.length - 1], this._activeTargets[op] = Zp
-        } else this._targetPath = gp[0], this._activeTargets[op] = pp;
-        if (void 0 === this._activeTargets[op][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${gp.join(".")})`)
+          this._targetPath = bY[bY.length - 1], this._activeTargets[QY] = lY
+        } else this._targetPath = bY[0], this._activeTargets[QY] = YY;
+        if (void 0 === this._activeTargets[QY][this._targetPath]) throw new Error(`Invalid property (${this._targetPath}) in property path (${bY.join(".")})`)
       }
       get animation() {
         return this._animation
       }
       reset() {
         if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0])
-          if (this.kl instanceof Array) {
-            let pp = 0;
-            for (const op of this.kl) void 0 !== this._originalValue[pp] && this._setValue(op, this._activeTargets[pp], this._originalValue[pp], -1, pp), pp++
-          } else void 0 !== this._originalValue[0] && this._setValue(this.kl, this._directTarget, this._originalValue[0], -1, 0);
+          if (this.LZ instanceof Array) {
+            let YY = 0;
+            for (const QY of this.LZ) void 0 !== this._originalValue[YY] && this._setValue(QY, this._activeTargets[YY], this._originalValue[YY], -1, YY), YY++
+          } else void 0 !== this._originalValue[0] && this._setValue(this.LZ, this._directTarget, this._originalValue[0], -1, 0);
         this._offsetsCache = {}, this._highLimitsCache = {}, this._currentFrame = 0, this._blendingFactor = 0;
-        for (let pp = 0; pp < this._events.length; pp++) this._events[pp].isDone = !1
+        for (let YY = 0; YY < this._events.length; YY++) this._events[YY].isDone = !1
       }
       isStopped() {
         return this._stopped
       }
       dispose() {
-        const pp = this._animation.runtimeAnimations.indexOf(this);
-        pp > -1 && this._animation.runtimeAnimations.splice(pp, 1)
+        const YY = this._animation.runtimeAnimations.indexOf(this);
+        YY > -1 && this._animation.runtimeAnimations.splice(YY, 1)
       }
-      setValue(pp, op) {
+      setValue(YY, QY) {
         if (this._targetIsArray)
-          for (let gp = 0; gp < this.kl.length; gp++) {
-            const Zp = this.kl[gp];
-            this._setValue(Zp, this._activeTargets[gp], pp, op, gp)
-          } else this._setValue(this.kl, this._directTarget, pp, op, 0)
+          for (let bY = 0; bY < this.LZ.length; bY++) {
+            const lY = this.LZ[bY];
+            this._setValue(lY, this._activeTargets[bY], YY, QY, bY)
+          } else this._setValue(this.LZ, this._directTarget, YY, QY, 0)
       }
       _getOriginalValues() {
-        let pp, op = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        const gp = this._activeTargets[op];
-        if (yp.c.InheritOriginalValueFromActiveAnimations) {
-          const pp = this._scene._activeAnimatables;
-          for (let Zp = 0; Zp < pp.length; Zp++) {
-            const Tp = pp[Zp]._runtimeAnimations;
-            for (let pp = 0; pp < Tp.length; pp++) {
-              const Zp = Tp[pp];
-              if (Zp !== this && Zp._targetPath === this._targetPath)
-                for (let pp = 0; pp < Zp._activeTargets.length; pp++)
-                  if (Zp._activeTargets[pp] === gp && void 0 !== Zp._originalValue[pp]) return void(Zp._originalValue[pp] && Zp._originalValue[pp].clone ? this._originalValue[op] = Zp._originalValue[pp].clone() : this._originalValue[op] = Zp._originalValue[pp])
+        let YY, QY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        const bY = this._activeTargets[QY];
+        if (jY.c.InheritOriginalValueFromActiveAnimations) {
+          const YY = this._scene._activeAnimatables;
+          for (let lY = 0; lY < YY.length; lY++) {
+            const HY = YY[lY]._runtimeAnimations;
+            for (let YY = 0; YY < HY.length; YY++) {
+              const lY = HY[YY];
+              if (lY !== this && lY._targetPath === this._targetPath)
+                for (let YY = 0; YY < lY._activeTargets.length; YY++)
+                  if (lY._activeTargets[YY] === bY && void 0 !== lY._originalValue[YY]) return void(lY._originalValue[YY] && lY._originalValue[YY].clone ? this._originalValue[QY] = lY._originalValue[YY].clone() : this._originalValue[QY] = lY._originalValue[YY])
             }
           }
         }
-        pp = gp.getLocalMatrix && "_matrix" === this._targetPath ? gp.getLocalMatrix() : gp[this._targetPath], pp && pp.clone ? this._originalValue[op] = pp.clone() : this._originalValue[op] = pp
+        YY = bY.getLocalMatrix && "_matrix" === this._targetPath ? bY.getLocalMatrix() : bY[this._targetPath], YY && YY.clone ? this._originalValue[QY] = YY.clone() : this._originalValue[QY] = YY
       }
-      _registerTargetForLateAnimationBinding(pp, op) {
-        const gp = pp.target;
-        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(gp), gp._lateAnimationHolders || (gp._lateAnimationHolders = {}), gp._lateAnimationHolders[pp.targetPath] || (gp._lateAnimationHolders[pp.targetPath] = {
+      _registerTargetForLateAnimationBinding(YY, QY) {
+        const bY = YY.target;
+        this._scene._registeredForLateAnimationBindings.pushNoDuplicate(bY), bY._lateAnimationHolders || (bY._lateAnimationHolders = {}), bY._lateAnimationHolders[YY.targetPath] || (bY._lateAnimationHolders[YY.targetPath] = {
           totalWeight: 0,
           totalAdditiveWeight: 0,
           animations: [],
           additiveAnimations: [],
-          originalValue: op
-        }), pp.isAdditive ? (gp._lateAnimationHolders[pp.targetPath].additiveAnimations.push(pp), gp._lateAnimationHolders[pp.targetPath].totalAdditiveWeight += pp.weight) : (gp._lateAnimationHolders[pp.targetPath].animations.push(pp), gp._lateAnimationHolders[pp.targetPath].totalWeight += pp.weight)
+          originalValue: QY
+        }), YY.isAdditive ? (bY._lateAnimationHolders[YY.targetPath].additiveAnimations.push(YY), bY._lateAnimationHolders[YY.targetPath].totalAdditiveWeight += YY.weight) : (bY._lateAnimationHolders[YY.targetPath].animations.push(YY), bY._lateAnimationHolders[YY.targetPath].totalWeight += YY.weight)
       }
-      _setValue(pp, op, gp, Zp, Tp) {
-        const Op = this._scene._animationWrites,
-          Dp = this._scene._animationWriteCount++;
-        let ap = Op[Dp];
-        if (ap || (ap = Op[Dp] = {
+      _setValue(YY, QY, bY, lY, HY) {
+        const qY = this._scene._animationWrites,
+          BY = this._scene._animationWriteCount++;
+        let VY = qY[BY];
+        if (VY || (VY = qY[BY] = {
             runtimeAnimation: this,
-            target: pp,
-            weight: Zp,
+            target: YY,
+            weight: lY,
             additive: !1,
             blendingFactor: 1,
-            wb: !1
-          }), ap.runtimeAnimation = this, ap.target = pp, ap.weight = Zp, ap.additive = this.isAdditive, ap.wb = !1, this._currentActiveTarget = op, this._weight = Zp, this._enableBlending && this._blendingFactor <= 1) {
+            sf: !1
+          }), VY.runtimeAnimation = this, VY.target = YY, VY.weight = lY, VY.additive = this.isAdditive, VY.sf = !1, this._currentActiveTarget = QY, this._weight = lY, this._enableBlending && this._blendingFactor <= 1) {
           if (!this._originalBlendValue) {
-            const pp = op[this._targetPath];
-            pp.clone ? this._originalBlendValue = pp.clone() : this._originalBlendValue = pp
+            const YY = QY[this._targetPath];
+            YY.clone ? this._originalBlendValue = YY.clone() : this._originalBlendValue = YY
           }
-          this._originalBlendValue.m ? yp.c.AllowMatrixDecomposeForInterpolation ? this._currentValue ? zp.c.DecomposeLerpToRef(this._originalBlendValue, gp, this._blendingFactor, this._currentValue) : this._currentValue = zp.c.DecomposeLerp(this._originalBlendValue, gp, this._blendingFactor) : this._currentValue ? zp.c.LerpToRef(this._originalBlendValue, gp, this._blendingFactor, this._currentValue) : this._currentValue = zp.c.Lerp(this._originalBlendValue, gp, this._blendingFactor) : this._currentValue = yp.c._UniversalLerp(this._originalBlendValue, gp, this._blendingFactor);
-          const Zp = pp && pp.animationPropertiesOverride ? pp.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
-          ap.blendingFactor = this._blendingFactor, this._blendingFactor += Zp
-        } else ap.blendingFactor = 1, this._currentValue ? this._currentValue.Ix ? this._currentValue.Ix(gp) : this._currentValue = gp : this._currentValue = gp?.clone ? gp.clone() : gp; - 1 !== Zp ? this._registerTargetForLateAnimationBinding(this, this._originalValue[Tp]) : this._animationState.fz === yp.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[Tp], op[this._targetPath]) : op[this._targetPath] = this._originalValue[Tp] + this._currentValue : op[this._targetPath] = this._currentValue, pp.LZp && pp.LZp(this._animation.targetProperty)
+          this._originalBlendValue.m ? jY.c.AllowMatrixDecomposeForInterpolation ? this._currentValue ? vY.d.DecomposeLerpToRef(this._originalBlendValue, bY, this._blendingFactor, this._currentValue) : this._currentValue = vY.d.DecomposeLerp(this._originalBlendValue, bY, this._blendingFactor) : this._currentValue ? vY.d.LerpToRef(this._originalBlendValue, bY, this._blendingFactor, this._currentValue) : this._currentValue = vY.d.Lerp(this._originalBlendValue, bY, this._blendingFactor) : this._currentValue = jY.c._UniversalLerp(this._originalBlendValue, bY, this._blendingFactor);
+          const lY = YY && YY.animationPropertiesOverride ? YY.animationPropertiesOverride.blendingSpeed : this._animation.blendingSpeed;
+          VY.blendingFactor = this._blendingFactor, this._blendingFactor += lY
+        } else VY.blendingFactor = 1, this._currentValue ? this._currentValue.K3 ? this._currentValue.K3(bY) : this._currentValue = bY : this._currentValue = bY?.clone ? bY.clone() : bY; - 1 !== lY ? this._registerTargetForLateAnimationBinding(this, this._originalValue[HY]) : this._animationState.tv === jY.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT ? this._currentValue.addToRef ? this._currentValue.addToRef(this._originalValue[HY], QY[this._targetPath]) : QY[this._targetPath] = this._originalValue[HY] + this._currentValue : QY[this._targetPath] = this._currentValue, YY.pHY && YY.pHY(this._animation.targetProperty)
       }
       _getCorrectLoopMode() {
-        if (this.kl && this.kl.animationPropertiesOverride) {
-          return "MorphTarget" === this.kl.getClassName?.() && null == this.kl._animationPropertiesOverride ? this._animation.fz : this.kl.animationPropertiesOverride.fz
+        if (this.LZ && this.LZ.animationPropertiesOverride) {
+          return "MorphTarget" === this.LZ.getClassName?.() && null == this.LZ._animationPropertiesOverride ? this._animation.tv : this.LZ.animationPropertiesOverride.tv
         }
-        return this._animation.fz
+        return this._animation.tv
       }
-      goToFrame(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        const gp = this._animation.getKeys();
-        pp < gp[0].frame ? pp = gp[0].frame : pp > gp[gp.length - 1].frame && (pp = gp[gp.length - 1].frame);
-        const Zp = this._events;
-        if (Zp.length)
-          for (let zp = 0; zp < Zp.length; zp++) Zp[zp].onlyOnce || (Zp[zp].isDone = Zp[zp].frame < pp);
-        this._currentFrame = pp;
-        const Tp = this._animation._interpolate(pp, this._animationState);
-        this.setValue(Tp, op)
+      goToFrame(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        const bY = this._animation.getKeys();
+        YY < bY[0].frame ? YY = bY[0].frame : YY > bY[bY.length - 1].frame && (YY = bY[bY.length - 1].frame);
+        const lY = this._events;
+        if (lY.length)
+          for (let vY = 0; vY < lY.length; vY++) lY[vY].onlyOnce || (lY[vY].isDone = lY[vY].frame < YY);
+        this._currentFrame = YY;
+        const HY = this._animation._interpolate(YY, this._animationState);
+        this.setValue(HY, QY)
       }
-      _prepareForSpeedRatioChange(pp) {
-        const op = this._previousElapsedTime * (this._animation.framePerSecond * pp) / 1e3;
-        this._absoluteFrameOffset = this._previousAbsoluteFrame - op
+      _prepareForSpeedRatioChange(YY) {
+        const QY = this._previousElapsedTime * (this._animation.framePerSecond * YY) / 1e3;
+        this._absoluteFrameOffset = this._previousAbsoluteFrame - QY
       }
-      animate(pp, op, gp, Zp, Tp) {
-        let zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
-        const Op = this._animation,
-          Dp = Op.targetPropertyPath;
-        if (!Dp || Dp.length < 1) return this._stopped = !0, !1;
-        let ap, Bp = !0;
-        const Ip = this._events;
-        let lp;
-        if (this._coreRuntimeAnimation) lp = gp - op, ap = this._coreRuntimeAnimation.currentFrame, this._currentFrame = ap, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
+      animate(YY, QY, bY, lY, HY) {
+        let vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : -1;
+        const qY = this._animation,
+          BY = qY.targetPropertyPath;
+        if (!BY || BY.length < 1) return this._stopped = !0, !1;
+        let VY, yY = !0;
+        const pY = this._events;
+        let ZY;
+        if (this._coreRuntimeAnimation) ZY = bY - QY, VY = this._coreRuntimeAnimation.currentFrame, this._currentFrame = VY, this._animationState.repeatCount = this._coreRuntimeAnimation._animationState.repeatCount, this._animationState.highLimitValue = this._coreRuntimeAnimation._animationState.highLimitValue, this._animationState.offsetValue = this._coreRuntimeAnimation._animationState.offsetValue, this._playbackFrom = this._coreRuntimeAnimation._playbackFrom, this._playbackTo = this._coreRuntimeAnimation._playbackTo, this._playbackFrames = this._coreRuntimeAnimation._playbackFrames, this._playbackProgress = this._coreRuntimeAnimation._playbackProgress, this._playbackJumped = this._coreRuntimeAnimation._playbackJumped, this._playbackSyncRoot = this._coreRuntimeAnimation._playbackSyncRoot;
         else {
-          let zp;
-          (op < this._minFrame || op > this._maxFrame) && (op = this._minFrame), (gp < this._minFrame || gp > this._maxFrame) && (gp = this._maxFrame), lp = gp - op;
-          let Dp = pp * (Op.framePerSecond * Tp) / 1e3 + this._absoluteFrameOffset,
-            bp = 0,
-            jp = !1;
-          const qp = Zp && this._animationState.fz === yp.c.ANIMATIONLOOPMODE_YOYO;
-          if (qp) {
-            const pp = (Dp - op) / lp,
-              gp = Math.sin(pp * Math.PI);
-            Dp = Math.abs(gp) * lp + op;
-            const Zp = gp >= 0 ? 1 : -1;
-            this._yoyoDirection !== Zp && (jp = !0), this._yoyoDirection = Zp
+          let vY;
+          (QY < this._minFrame || QY > this._maxFrame) && (QY = this._minFrame), (bY < this._minFrame || bY > this._maxFrame) && (bY = this._maxFrame), ZY = bY - QY;
+          let BY = YY * (qY.framePerSecond * HY) / 1e3 + this._absoluteFrameOffset,
+            fY = 0,
+            CY = !1;
+          const oY = lY && this._animationState.tv === jY.c.ANIMATIONLOOPMODE_YOYO;
+          if (oY) {
+            const YY = (BY - QY) / ZY,
+              bY = Math.sin(YY * Math.PI);
+            BY = Math.abs(bY) * ZY + QY;
+            const lY = bY >= 0 ? 1 : -1;
+            this._yoyoDirection !== lY && (CY = !0), this._yoyoDirection = lY
           }
-          if (this._previousElapsedTime = pp, this._previousAbsoluteFrame = Dp, !Zp && gp >= op && (Dp >= lp && Tp > 0 || Dp <= 0 && Tp < 0)) Bp = !1, bp = Op.evaluate(gp);
-          else if (!Zp && op >= gp && (Dp <= lp && Tp < 0 || Dp >= 0 && Tp > 0)) Bp = !1, bp = Op.evaluate(op);
-          else if (this._animationState.fz !== yp.c.ANIMATIONLOOPMODE_CYCLE) {
-            const pp = gp.toString() + op.toString();
-            if (!this._offsetsCache[pp]) {
-              this._animationState.repeatCount = 0, this._animationState.fz = yp.c.ANIMATIONLOOPMODE_CYCLE;
-              const Zp = Op._interpolate(op, this._animationState),
-                Tp = Op._interpolate(gp, this._animationState);
-              switch (this._animationState.fz = this._getCorrectLoopMode(), Op.dataType) {
-                case yp.c.ANIMATIONTYPE_FLOAT:
-                  this._offsetsCache[pp] = Tp - Zp;
+          if (this._previousElapsedTime = YY, this._previousAbsoluteFrame = BY, !lY && bY >= QY && (BY >= ZY && HY > 0 || BY <= 0 && HY < 0)) yY = !1, fY = qY.evaluate(bY);
+          else if (!lY && QY >= bY && (BY <= ZY && HY < 0 || BY >= 0 && HY > 0)) yY = !1, fY = qY.evaluate(QY);
+          else if (this._animationState.tv !== jY.c.ANIMATIONLOOPMODE_CYCLE) {
+            const YY = bY.toString() + QY.toString();
+            if (!this._offsetsCache[YY]) {
+              this._animationState.repeatCount = 0, this._animationState.tv = jY.c.ANIMATIONLOOPMODE_CYCLE;
+              const lY = qY._interpolate(QY, this._animationState),
+                HY = qY._interpolate(bY, this._animationState);
+              switch (this._animationState.tv = this._getCorrectLoopMode(), qY.dataType) {
+                case jY.c.ANIMATIONTYPE_FLOAT:
+                  this._offsetsCache[YY] = HY - lY;
                   break;
-                case yp.c.ANIMATIONTYPE_QUATERNION:
-                case yp.c.ANIMATIONTYPE_VECTOR3:
-                case yp.c.ANIMATIONTYPE_VECTOR2:
-                case yp.c.ANIMATIONTYPE_SIZE:
-                case yp.c.ANIMATIONTYPE_COLOR3:
-                case yp.c.ANIMATIONTYPE_COLOR4:
-                  this._offsetsCache[pp] = Tp.subtract(Zp)
+                case jY.c.ANIMATIONTYPE_QUATERNION:
+                case jY.c.ANIMATIONTYPE_VECTOR3:
+                case jY.c.ANIMATIONTYPE_VECTOR2:
+                case jY.c.ANIMATIONTYPE_SIZE:
+                case jY.c.ANIMATIONTYPE_COLOR3:
+                case jY.c.ANIMATIONTYPE_COLOR4:
+                  this._offsetsCache[YY] = HY.subtract(lY)
               }
-              this._highLimitsCache[pp] = Tp
+              this._highLimitsCache[YY] = HY
             }
-            bp = this._highLimitsCache[pp], zp = this._offsetsCache[pp]
+            fY = this._highLimitsCache[YY], vY = this._offsetsCache[YY]
           }
-          if (void 0 === zp) switch (Op.dataType) {
-            case yp.c.ANIMATIONTYPE_FLOAT:
-              zp = 0;
+          if (void 0 === vY) switch (qY.dataType) {
+            case jY.c.ANIMATIONTYPE_FLOAT:
+              vY = 0;
               break;
-            case yp.c.ANIMATIONTYPE_QUATERNION:
-              zp = yp.n;
+            case jY.c.ANIMATIONTYPE_QUATERNION:
+              vY = jY.j;
               break;
-            case yp.c.ANIMATIONTYPE_VECTOR3:
-              zp = yp.v;
+            case jY.c.ANIMATIONTYPE_VECTOR3:
+              vY = jY.q;
               break;
-            case yp.c.ANIMATIONTYPE_VECTOR2:
-              zp = yp.s;
+            case jY.c.ANIMATIONTYPE_VECTOR2:
+              vY = jY.p;
               break;
-            case yp.c.ANIMATIONTYPE_SIZE:
-              zp = yp.o;
+            case jY.c.ANIMATIONTYPE_SIZE:
+              vY = jY.m;
               break;
-            case yp.c.ANIMATIONTYPE_COLOR3:
-              zp = yp.g;
+            case jY.c.ANIMATIONTYPE_COLOR3:
+              vY = jY.g;
               break;
-            case yp.c.ANIMATIONTYPE_COLOR4:
-              zp = yp.j
+            case jY.c.ANIMATIONTYPE_COLOR4:
+              vY = jY.h
           }
-          const Cp = this._host ? this._host.syncRoot : null;
-          let ip, Up = this._playbackFrames,
-            rp = !1;
-          if (Cp) {
-            const pp = Cp.toFrame - Cp.fromFrame,
-              gp = Cp.masterFrame,
-              Zp = (gp - Cp.fromFrame) / pp;
-            ap = op + lp * Zp;
-            const Tp = Cp.getAnimations()[0];
-            if (Tp && 0 !== pp) {
-              const pp = lp * Zp,
-                op = Tp._playbackTo - Tp._playbackFrom;
-              if (0 !== op && Tp._playbackFrom <= Cp.fromFrame && Tp._playbackTo >= Cp.toFrame) {
-                Up = lp * Math.round((Tp._playbackFrames - (Tp._currentFrame - Tp._playbackFrom)) / op) + pp
-              } else rp = (gp - this._playbackSyncMasterFrame) * (Tp._playbackFrames - this._playbackSyncMasterPlayed) < 0, Up = pp;
-              rp = rp || Tp._playbackJumped, this._playbackSyncMasterPlayed = Tp._playbackFrames, this._playbackSyncMasterFrame = gp
+          const FY = this._host ? this._host.syncRoot : null;
+          let xY, KY = this._playbackFrames,
+            eY = !1;
+          if (FY) {
+            const YY = FY.toFrame - FY.fromFrame,
+              bY = FY.masterFrame,
+              lY = (bY - FY.fromFrame) / YY;
+            VY = QY + ZY * lY;
+            const HY = FY.getAnimations()[0];
+            if (HY && 0 !== YY) {
+              const YY = ZY * lY,
+                QY = HY._playbackTo - HY._playbackFrom;
+              if (0 !== QY && HY._playbackFrom <= FY.fromFrame && HY._playbackTo >= FY.toFrame) {
+                KY = ZY * Math.round((HY._playbackFrames - (HY._currentFrame - HY._playbackFrom)) / QY) + YY
+              } else eY = (bY - this._playbackSyncMasterFrame) * (HY._playbackFrames - this._playbackSyncMasterPlayed) < 0, KY = YY;
+              eY = eY || HY._playbackJumped, this._playbackSyncMasterPlayed = HY._playbackFrames, this._playbackSyncMasterFrame = bY
             }
-          } else ap = Dp > 0 && op > gp || Dp < 0 && op < gp ? Bp && 0 !== lp ? gp + Dp % lp : op : Bp && 0 !== lp ? op + Dp % lp : gp;
-          if (!qp && (Tp > 0 && this.currentFrame > ap || Tp < 0 && this.currentFrame < ap) || qp && jp) {
+          } else VY = BY > 0 && QY > bY || BY < 0 && QY < bY ? yY && 0 !== ZY ? bY + BY % ZY : QY : yY && 0 !== ZY ? QY + BY % ZY : bY;
+          if (!oY && (HY > 0 && this.currentFrame > VY || HY < 0 && this.currentFrame < VY) || oY && CY) {
             this._onLoop();
-            for (let pp = 0; pp < Ip.length; pp++) Ip[pp].onlyOnce || (Ip[pp].isDone = !1);
-            this._animationState.key = Tp > 0 ? 0 : Op.getKeys().length - 1
+            for (let YY = 0; YY < pY.length; YY++) pY[YY].onlyOnce || (pY[YY].isDone = !1);
+            this._animationState.key = HY > 0 ? 0 : qY.getKeys().length - 1
           }
-          if (this._currentFrame = ap, this._animationState.repeatCount = 0 === lp ? 0 : Dp / lp | 0, this._animationState.highLimitValue = bp, this._animationState.offsetValue = zp, this._playbackFrom = op, this._playbackTo = gp, this._playbackJumped = rp, this._playbackSyncRoot = Cp, Cp) ip = Up;
-          else if (Bp) ip = qp ? ap === op && Dp === gp ? lp : ap - op : Dp;
+          if (this._currentFrame = VY, this._animationState.repeatCount = 0 === ZY ? 0 : BY / ZY | 0, this._animationState.highLimitValue = fY, this._animationState.offsetValue = vY, this._playbackFrom = QY, this._playbackTo = bY, this._playbackJumped = eY, this._playbackSyncRoot = FY, FY) xY = KY;
+          else if (yY) xY = oY ? VY === QY && BY === bY ? ZY : VY - QY : BY;
           else {
-            const pp = 0 !== lp ? Math.floor(this._playbackFrames / lp) : 0;
-            ip = (ap === gp ? pp + 1 : pp) * lp
+            const YY = 0 !== ZY ? Math.floor(this._playbackFrames / ZY) : 0;
+            xY = (VY === bY ? YY + 1 : YY) * ZY
           }
-          this._playbackFrames = ip, this._playbackProgress = this._animationState.fz === yp.c.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? lp : ip
+          this._playbackFrames = xY, this._playbackProgress = this._animationState.tv === jY.c.ANIMATIONLOOPMODE_CONSTANT && this._animationState.repeatCount > 0 ? ZY : xY
         }
-        const bp = Op._interpolate(ap, this._animationState);
-        if (this.setValue(bp, zp), Ip.length)
-          for (let jp = 0; jp < Ip.length; jp++)
-            if (lp >= 0 && ap >= Ip[jp].frame && Ip[jp].frame >= op || lp < 0 && ap <= Ip[jp].frame && Ip[jp].frame <= op) {
-              const pp = Ip[jp];
-              pp.isDone || (pp.onlyOnce && (Ip.splice(jp, 1), jp--), pp.isDone = !0, pp.action(ap))
-            } return Bp || (this._stopped = !0), Bp
+        const fY = qY._interpolate(VY, this._animationState);
+        if (this.setValue(fY, vY), pY.length)
+          for (let CY = 0; CY < pY.length; CY++)
+            if (ZY >= 0 && VY >= pY[CY].frame && pY[CY].frame >= QY || ZY < 0 && VY <= pY[CY].frame && pY[CY].frame <= QY) {
+              const YY = pY[CY];
+              YY.isDone || (YY.onlyOnce && (pY.splice(CY, 1), CY--), YY.isDone = !0, YY.action(VY))
+            } return yY || (this._stopped = !0), yY
       }
     }
-    var Jp = gp(42213);
-    class Lp {
+    var hY = bY(42502);
+    class wY {
       get syncRoot() {
         return this._syncRoot
       }
@@ -2254,412 +2254,412 @@ export const modules = {
       get weight() {
         return this._weight
       }
-      set weight(pp) {
-        this._weight = -1 !== pp ? Math.min(Math.max(pp, 0), 1) : -1
+      set weight(YY) {
+        this._weight = -1 !== YY ? Math.min(Math.max(YY, 0), 1) : -1
       }
       get speedRatio() {
         return this._speedRatio
       }
-      set speedRatio(pp) {
-        for (let op = 0; op < this._runtimeAnimations.length; op++) {
-          this._runtimeAnimations[op]._prepareForSpeedRatioChange(pp)
+      set speedRatio(YY) {
+        for (let QY = 0; QY < this._runtimeAnimations.length; QY++) {
+          this._runtimeAnimations[QY]._prepareForSpeedRatioChange(YY)
         }
-        this._speedRatio = pp, null !== this._goToFrame && this.goToFrame(this._goToFrame)
+        this._speedRatio = YY, null !== this._goToFrame && this.goToFrame(this._goToFrame)
       }
       get elapsedTime() {
         return null === this._localDelayOffset ? 0 : this._scene._animationTime - this._localDelayOffset
       }
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
-          zp = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Op = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          Dp = arguments.length > 6 ? arguments[6] : void 0,
-          ap = arguments.length > 7 ? arguments[7] : void 0,
-          Bp = arguments.length > 8 ? arguments[8] : void 0,
-          Ip = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          lp = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
-        this.target = op, this.fromFrame = gp, this.toFrame = Zp, this.loopAnimation = zp, this.onAnimationEnd = Dp, this.onAnimationLoop = Bp, this.isAdditive = Ip, this.playOrder = lp, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.Jl = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new Tp.d, this.onAnimationLoopObservable = new Tp.d, this._scene = pp, ap && this.appendAnimations(op, ap), this._speedRatio = Op, pp._activeAnimatables.push(this)
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 100,
+          vY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          qY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          BY = arguments.length > 6 ? arguments[6] : void 0,
+          VY = arguments.length > 7 ? arguments[7] : void 0,
+          yY = arguments.length > 8 ? arguments[8] : void 0,
+          pY = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          ZY = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0;
+        this.target = QY, this.fromFrame = bY, this.toFrame = lY, this.loopAnimation = vY, this.onAnimationEnd = BY, this.onAnimationLoop = yY, this.isAdditive = pY, this.playOrder = ZY, this._localDelayOffset = null, this._pausedDelay = null, this._manualJumpDelay = null, this._runtimeAnimations = new Array, this.GZ = !1, this._speedRatio = 1, this._weight = -1, this._previousWeight = -1, this._syncRoot = null, this._frameToSyncFromJump = null, this._goToFrame = null, this.disposeOnEnd = !0, this.animationStarted = !1, this.onAnimationEndObservable = new HY.d, this.onAnimationLoopObservable = new HY.d, this._scene = YY, VY && this.appendAnimations(QY, VY), this._speedRatio = qY, YY._activeAnimatables.push(this)
       }
-      syncWith(pp) {
-        if (this._syncRoot = pp, pp) {
-          const pp = this._scene._activeAnimatables.indexOf(this);
-          pp > -1 && (this._scene._activeAnimatables.splice(pp, 1), this._scene._activeAnimatables.push(this))
+      syncWith(YY) {
+        if (this._syncRoot = YY, YY) {
+          const YY = this._scene._activeAnimatables.indexOf(this);
+          YY > -1 && (this._scene._activeAnimatables.splice(YY, 1), this._scene._activeAnimatables.push(this))
         }
         return this
       }
       getAnimations() {
         return this._runtimeAnimations
       }
-      appendAnimations(pp, op) {
-        for (let gp = 0; gp < op.length; gp++) {
-          const Zp = op[gp],
-            Tp = new sp(pp, Zp, this._scene, this);
-          Tp._onLoop = () => {
+      appendAnimations(YY, QY) {
+        for (let bY = 0; bY < QY.length; bY++) {
+          const lY = QY[bY],
+            HY = new cY(YY, lY, this._scene, this);
+          HY._onLoop = () => {
             this.onAnimationLoopObservable.notifyObservers(this), this.onAnimationLoop && this.onAnimationLoop()
-          }, this._runtimeAnimations.push(Tp)
+          }, this._runtimeAnimations.push(HY)
         }
       }
-      getAnimationByTargetProperty(pp) {
-        const op = this._runtimeAnimations;
-        for (let gp = 0; gp < op.length; gp++)
-          if (op[gp].animation.targetProperty === pp) return op[gp].animation;
+      getAnimationByTargetProperty(YY) {
+        const QY = this._runtimeAnimations;
+        for (let bY = 0; bY < QY.length; bY++)
+          if (QY[bY].animation.targetProperty === YY) return QY[bY].animation;
         return null
       }
-      getRuntimeAnimationByTargetProperty(pp) {
-        const op = this._runtimeAnimations;
-        for (let gp = 0; gp < op.length; gp++)
-          if (op[gp].animation.targetProperty === pp) return op[gp];
+      getRuntimeAnimationByTargetProperty(YY) {
+        const QY = this._runtimeAnimations;
+        for (let bY = 0; bY < QY.length; bY++)
+          if (QY[bY].animation.targetProperty === YY) return QY[bY];
         return null
       }
       reset() {
-        const pp = this._runtimeAnimations;
-        for (let op = 0; op < pp.length; op++) pp[op].reset(!0);
+        const YY = this._runtimeAnimations;
+        for (let QY = 0; QY < YY.length; QY++) YY[QY].reset(!0);
         this._localDelayOffset = null, this._pausedDelay = null
       }
-      enableBlending(pp) {
-        const op = this._runtimeAnimations;
-        for (let gp = 0; gp < op.length; gp++) op[gp].animation.enableBlending = !0, op[gp].animation.blendingSpeed = pp
+      enableBlending(YY) {
+        const QY = this._runtimeAnimations;
+        for (let bY = 0; bY < QY.length; bY++) QY[bY].animation.enableBlending = !0, QY[bY].animation.blendingSpeed = YY
       }
       disableBlending() {
-        const pp = this._runtimeAnimations;
-        for (let op = 0; op < pp.length; op++) pp[op].animation.enableBlending = !1
+        const YY = this._runtimeAnimations;
+        for (let QY = 0; QY < YY.length; QY++) YY[QY].animation.enableBlending = !1
       }
-      goToFrame(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const gp = this._runtimeAnimations;
-        if (gp[0]) {
-          const op = gp[0].animation.framePerSecond;
-          this._frameToSyncFromJump = this._frameToSyncFromJump ?? gp[0].currentFrame;
-          const Zp = 0 === this.speedRatio ? 0 : (pp - this._frameToSyncFromJump) / op * 1e3 / this.speedRatio;
-          this._manualJumpDelay = -Zp
+      goToFrame(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const bY = this._runtimeAnimations;
+        if (bY[0]) {
+          const QY = bY[0].animation.framePerSecond;
+          this._frameToSyncFromJump = this._frameToSyncFromJump ?? bY[0].currentFrame;
+          const lY = 0 === this.speedRatio ? 0 : (YY - this._frameToSyncFromJump) / QY * 1e3 / this.speedRatio;
+          this._manualJumpDelay = -lY
         }
-        for (let Zp = 0; Zp < gp.length; Zp++) gp[Zp].goToFrame(pp, op ? this._weight : -1);
-        this._goToFrame = pp
+        for (let lY = 0; lY < bY.length; lY++) bY[lY].goToFrame(YY, QY ? this._weight : -1);
+        this._goToFrame = YY
       }
       get paused() {
-        return this.Jl
+        return this.GZ
       }
       pause() {
-        this.Jl || (this.Jl = !0)
+        this.GZ || (this.GZ = !0)
       }
       restart() {
-        this.Jl = !1
+        this.GZ = !1
       }
       _raiseOnAnimationEnd() {
         this.onAnimationEnd && this.onAnimationEnd(), this.onAnimationEndObservable.notifyObservers(this)
       }
-      stop(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (pp || op) {
-          const Tp = this._scene._activeAnimatables.indexOf(this);
-          if (Tp > -1) {
-            const zp = this._runtimeAnimations;
-            for (let gp = zp.length - 1; gp >= 0; gp--) {
-              const Zp = zp[gp];
-              pp && Zp.animation.name != pp || (op && !op(Zp.target) || (Zp.dispose(), zp.splice(gp, 1)))
+      stop(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (YY || QY) {
+          const HY = this._scene._activeAnimatables.indexOf(this);
+          if (HY > -1) {
+            const vY = this._runtimeAnimations;
+            for (let bY = vY.length - 1; bY >= 0; bY--) {
+              const lY = vY[bY];
+              YY && lY.animation.name != YY || (QY && !QY(lY.target) || (lY.dispose(), vY.splice(bY, 1)))
             }
-            0 == zp.length && (gp || this._scene._activeAnimatables.splice(Tp, 1), Zp || this._raiseOnAnimationEnd())
+            0 == vY.length && (bY || this._scene._activeAnimatables.splice(HY, 1), lY || this._raiseOnAnimationEnd())
           }
         } else {
-          const pp = this._scene._activeAnimatables.indexOf(this);
-          if (pp > -1) {
-            gp || this._scene._activeAnimatables.splice(pp, 1);
-            const op = this._runtimeAnimations;
-            for (let pp = 0; pp < op.length; pp++) op[pp].dispose();
-            this._runtimeAnimations.length = 0, Zp || this._raiseOnAnimationEnd()
+          const YY = this._scene._activeAnimatables.indexOf(this);
+          if (YY > -1) {
+            bY || this._scene._activeAnimatables.splice(YY, 1);
+            const QY = this._runtimeAnimations;
+            for (let YY = 0; YY < QY.length; YY++) QY[YY].dispose();
+            this._runtimeAnimations.length = 0, lY || this._raiseOnAnimationEnd()
           }
         }
       }
       async waitAsync() {
-        return await new Promise((pp => {
+        return await new Promise((YY => {
           this.onAnimationEndObservable.add((() => {
-            pp(this)
+            YY(this)
           }), void 0, void 0, this, !0)
         }))
       }
-      _animate(pp) {
-        if (this.Jl) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = pp), !0;
-        if (null === this._localDelayOffset ? (this._localDelayOffset = pp, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += pp - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !Lp.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
+      _animate(YY) {
+        if (this.GZ) return this.animationStarted = !1, null === this._pausedDelay && (this._pausedDelay = YY), !0;
+        if (null === this._localDelayOffset ? (this._localDelayOffset = YY, this._pausedDelay = null) : null !== this._pausedDelay && (this._localDelayOffset += YY - this._pausedDelay, this._pausedDelay = null), null !== this._manualJumpDelay && (this._localDelayOffset += this.speedRatio < 0 ? -this._manualJumpDelay : this._manualJumpDelay, this._manualJumpDelay = null, this._frameToSyncFromJump = null), this._goToFrame = null, !wY.ProcessPausedAnimatables && 0 === this._weight && 0 === this._previousWeight) return !0;
         this._previousWeight = this._weight;
-        let op = !1;
-        const gp = this._runtimeAnimations;
-        let Zp;
-        for (Zp = 0; Zp < gp.length; Zp++) {
-          const Tp = gp[Zp].animate(pp - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
-          op = op || Tp
+        let QY = !1;
+        const bY = this._runtimeAnimations;
+        let lY;
+        for (lY = 0; lY < bY.length; lY++) {
+          const HY = bY[lY].animate(YY - this._localDelayOffset, this.fromFrame, this.toFrame, this.loopAnimation, this._speedRatio, this._weight);
+          QY = QY || HY
         }
-        if (this.animationStarted = op, !op) {
+        if (this.animationStarted = QY, !QY) {
           if (this.disposeOnEnd)
-            for (Zp = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(Zp, 1), Zp = 0; Zp < gp.length; Zp++) gp[Zp].dispose();
+            for (lY = this._scene._activeAnimatables.indexOf(this), this._scene._activeAnimatables.splice(lY, 1), lY = 0; lY < bY.length; lY++) bY[lY].dispose();
           this._raiseOnAnimationEnd(), this.disposeOnEnd && (this.onAnimationEnd = null, this.onAnimationLoop = null, this.onAnimationLoopObservable.clear(), this.onAnimationEndObservable.clear())
         }
-        return op
+        return QY
       }
     }
 
-    function kp(pp) {
-      if (0 === pp.totalWeight && 0 === pp.totalAdditiveWeight) return pp.originalValue;
-      let op = 1;
-      const gp = zp.l.Gy[0],
-        Zp = zp.l.Gy[1],
-        Tp = zp.l.Quaternion[0];
-      let Op = 0;
-      const Dp = pp.animations[0],
-        ap = pp.originalValue;
-      let Bp, Ip = !1;
-      if (pp.totalWeight < 1) Bp = 1 - pp.totalWeight, ap.decompose(Zp, Tp, gp);
+    function dY(YY) {
+      if (0 === YY.totalWeight && 0 === YY.totalAdditiveWeight) return YY.originalValue;
+      let QY = 1;
+      const bY = vY.h.Rm[0],
+        lY = vY.h.Rm[1],
+        HY = vY.h.Quaternion[0];
+      let qY = 0;
+      const BY = YY.animations[0],
+        VY = YY.originalValue;
+      let yY, pY = !1;
+      if (YY.totalWeight < 1) yY = 1 - YY.totalWeight, VY.decompose(lY, HY, bY);
       else {
-        if (Op = 1, op = pp.totalWeight, Bp = Dp.weight / op, 1 == Bp) {
-          if (!pp.totalAdditiveWeight) return Dp.currentValue;
-          Ip = !0
+        if (qY = 1, QY = YY.totalWeight, yY = BY.weight / QY, 1 == yY) {
+          if (!YY.totalAdditiveWeight) return BY.currentValue;
+          pY = !0
         }
-        Dp.currentValue.decompose(Zp, Tp, gp)
+        BY.currentValue.decompose(lY, HY, bY)
       }
-      if (!Ip) {
-        Zp.scaleInPlace(Bp), gp.scaleInPlace(Bp), Tp.scaleInPlace(Bp);
-        for (let Dp = Op; Dp < pp.animations.length; Dp++) {
-          const Op = pp.animations[Dp];
-          if (0 === Op.weight) continue;
-          Bp = Op.weight / op;
-          const ap = zp.l.Gy[2],
-            Ip = zp.l.Gy[3],
-            lp = zp.l.Quaternion[1];
-          Op.currentValue.decompose(Ip, lp, ap), Ip.scaleAndAddToRef(Bp, Zp), lp.scaleAndAddToRef(zp.d.Dot(Tp, lp) > 0 ? Bp : -Bp, Tp), ap.scaleAndAddToRef(Bp, gp)
+      if (!pY) {
+        lY.scaleInPlace(yY), bY.scaleInPlace(yY), HY.scaleInPlace(yY);
+        for (let BY = qY; BY < YY.animations.length; BY++) {
+          const qY = YY.animations[BY];
+          if (0 === qY.weight) continue;
+          yY = qY.weight / QY;
+          const VY = vY.h.Rm[2],
+            pY = vY.h.Rm[3],
+            ZY = vY.h.Quaternion[1];
+          qY.currentValue.decompose(pY, ZY, VY), pY.scaleAndAddToRef(yY, lY), ZY.scaleAndAddToRef(vY.f.Dot(HY, ZY) > 0 ? yY : -yY, HY), VY.scaleAndAddToRef(yY, bY)
         }
-        Tp.normalize()
+        HY.normalize()
       }
-      for (let bp = 0; bp < pp.additiveAnimations.length; bp++) {
-        const op = pp.additiveAnimations[bp];
-        if (0 === op.weight) continue;
-        const Op = zp.l.Gy[2],
-          Dp = zp.l.Gy[3],
-          ap = zp.l.Quaternion[1];
-        op.currentValue.decompose(Dp, ap, Op), Dp.multiplyToRef(Zp, Dp), zp.r.LerpToRef(Zp, Dp, op.weight, Zp), Tp.multiplyToRef(ap, ap), zp.d.SlerpToRef(Tp, ap, op.weight, Tp), Op.scaleAndAddToRef(op.weight, gp)
+      for (let fY = 0; fY < YY.additiveAnimations.length; fY++) {
+        const QY = YY.additiveAnimations[fY];
+        if (0 === QY.weight) continue;
+        const qY = vY.h.Rm[2],
+          BY = vY.h.Rm[3],
+          VY = vY.h.Quaternion[1];
+        QY.currentValue.decompose(BY, VY, qY), BY.multiplyToRef(lY, BY), vY.l.LerpToRef(lY, BY, QY.weight, lY), HY.multiplyToRef(VY, VY), vY.f.SlerpToRef(HY, VY, QY.weight, HY), qY.scaleAndAddToRef(QY.weight, bY)
       }
-      const lp = Dp ? Dp._animationState.workValue : zp.l.Matrix[0].clone();
-      return zp.c.ComposeToRef(Zp, Tp, gp, lp), lp
+      const ZY = BY ? BY._animationState.workValue : vY.h.Matrix[0].clone();
+      return vY.d.ComposeToRef(lY, HY, bY, ZY), ZY
     }
 
-    function Mp(pp, op) {
-      if (0 === pp.totalWeight && 0 === pp.totalAdditiveWeight) return op;
-      const gp = pp.animations[0],
-        Zp = pp.originalValue;
-      let Tp = op;
-      if (0 === pp.totalWeight && pp.totalAdditiveWeight > 0) Tp.Ix(Zp);
-      else if (1 === pp.animations.length) {
-        if (zp.d.SlerpToRef(Zp, gp.currentValue, Math.min(1, pp.totalWeight), Tp), 0 === pp.totalAdditiveWeight) return Tp
-      } else if (pp.animations.length > 1) {
-        let gp, Op, Dp = 1;
-        if (pp.totalWeight < 1) {
-          const op = 1 - pp.totalWeight;
-          gp = [], Op = [], gp.push(Zp), Op.push(op)
+    function gY(YY, QY) {
+      if (0 === YY.totalWeight && 0 === YY.totalAdditiveWeight) return QY;
+      const bY = YY.animations[0],
+        lY = YY.originalValue;
+      let HY = QY;
+      if (0 === YY.totalWeight && YY.totalAdditiveWeight > 0) HY.K3(lY);
+      else if (1 === YY.animations.length) {
+        if (vY.f.SlerpToRef(lY, bY.currentValue, Math.min(1, YY.totalWeight), HY), 0 === YY.totalAdditiveWeight) return HY
+      } else if (YY.animations.length > 1) {
+        let bY, qY, BY = 1;
+        if (YY.totalWeight < 1) {
+          const QY = 1 - YY.totalWeight;
+          bY = [], qY = [], bY.push(lY), qY.push(QY)
         } else {
-          if (2 === pp.animations.length && (zp.d.SlerpToRef(pp.animations[0].currentValue, pp.animations[1].currentValue, pp.animations[1].weight / pp.totalWeight, op), 0 === pp.totalAdditiveWeight)) return op;
-          gp = [], Op = [], Dp = pp.totalWeight
+          if (2 === YY.animations.length && (vY.f.SlerpToRef(YY.animations[0].currentValue, YY.animations[1].currentValue, YY.animations[1].weight / YY.totalWeight, QY), 0 === YY.totalAdditiveWeight)) return QY;
+          bY = [], qY = [], BY = YY.totalWeight
         }
-        for (let op = 0; op < pp.animations.length; op++) {
-          const Zp = pp.animations[op];
-          gp.push(Zp.currentValue), Op.push(Zp.weight / Dp)
+        for (let QY = 0; QY < YY.animations.length; QY++) {
+          const lY = YY.animations[QY];
+          bY.push(lY.currentValue), qY.push(lY.weight / BY)
         }
-        let ap = 0;
-        for (let pp = 0; pp < gp.length;) pp ? (ap += Op[pp], zp.d.SlerpToRef(Tp, gp[pp], Op[pp] / ap, Tp), pp++) : (zp.d.SlerpToRef(gp[pp], gp[pp + 1], Op[pp + 1] / (Op[pp] + Op[pp + 1]), op), Tp = op, ap = Op[pp] + Op[pp + 1], pp += 2)
+        let VY = 0;
+        for (let YY = 0; YY < bY.length;) YY ? (VY += qY[YY], vY.f.SlerpToRef(HY, bY[YY], qY[YY] / VY, HY), YY++) : (vY.f.SlerpToRef(bY[YY], bY[YY + 1], qY[YY + 1] / (qY[YY] + qY[YY + 1]), QY), HY = QY, VY = qY[YY] + qY[YY + 1], YY += 2)
       }
-      for (let Op = 0; Op < pp.additiveAnimations.length; Op++) {
-        const op = pp.additiveAnimations[Op];
-        0 !== op.weight && (Tp.multiplyToRef(op.currentValue, zp.l.Quaternion[0]), zp.d.SlerpToRef(Tp, zp.l.Quaternion[0], op.weight, Tp))
+      for (let qY = 0; qY < YY.additiveAnimations.length; qY++) {
+        const QY = YY.additiveAnimations[qY];
+        0 !== QY.weight && (HY.multiplyToRef(QY.currentValue, vY.h.Quaternion[0]), vY.f.SlerpToRef(HY, vY.h.Quaternion[0], QY.weight, HY))
       }
-      return Tp
+      return HY
     }
 
-    function np(pp, op) {
-      op && (op.prototype.copyAnimationRange = function(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-        0 === this.animations.length && (this.animations.push(new yp.c(this.name, "_matrix", pp.animations[0].framePerSecond, yp.c.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
-        const zp = pp.animations[0].getRange(op);
-        if (!zp) return !1;
-        const Op = zp.from,
-          Dp = zp.to,
-          ap = pp.animations[0].getKeys(),
-          Bp = pp.length,
-          Ip = pp.getParent(),
-          lp = this.getParent(),
-          bp = Zp && Ip && Bp && this.length && Bp !== this.length,
-          jp = bp && lp && Ip ? lp.length / Ip.length : 1,
-          qp = Zp && !lp && Tp && (1 !== Tp.x || 1 !== Tp.y || 1 !== Tp.z),
-          Cp = this.animations[0].getKeys();
-        let ip, Up, rp;
-        for (let dp = 0, Vp = ap.length; dp < Vp; dp++) ip = ap[dp], ip.frame >= Op && ip.frame <= Dp && (Zp ? (rp = ip.value.clone(), bp ? (Up = rp.getTranslation(), rp.setTranslation(Up.scaleInPlace(jp))) : qp && Tp ? (Up = rp.getTranslation(), rp.setTranslation(Up.multiplyInPlace(Tp))) : rp = ip.value) : rp = ip.value, Cp.push({
-          frame: ip.frame + gp,
-          value: rp
+    function zY(YY, QY) {
+      QY && (QY.prototype.copyAnimationRange = function(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+        0 === this.animations.length && (this.animations.push(new jY.c(this.name, "_matrix", YY.animations[0].framePerSecond, jY.c.ANIMATIONTYPE_MATRIX, 0)), this.animations[0].setKeys([]));
+        const vY = YY.animations[0].getRange(QY);
+        if (!vY) return !1;
+        const qY = vY.from,
+          BY = vY.to,
+          VY = YY.animations[0].getKeys(),
+          yY = YY.length,
+          pY = YY.getParent(),
+          ZY = this.getParent(),
+          fY = lY && pY && yY && this.length && yY !== this.length,
+          CY = fY && ZY && pY ? ZY.length / pY.length : 1,
+          oY = lY && !ZY && HY && (1 !== HY.x || 1 !== HY.y || 1 !== HY.z),
+          FY = this.animations[0].getKeys();
+        let xY, KY, eY;
+        for (let DY = 0, GY = VY.length; DY < GY; DY++) xY = VY[DY], xY.frame >= qY && xY.frame <= BY && (lY ? (eY = xY.value.clone(), fY ? (KY = eY.getTranslation(), eY.setTranslation(KY.scaleInPlace(CY))) : oY && HY ? (KY = eY.getTranslation(), eY.setTranslation(KY.multiplyInPlace(HY))) : eY = xY.value) : eY = xY.value, FY.push({
+          frame: xY.frame + bY,
+          value: eY
         }));
-        return this.animations[0].createRange(op, Op + gp, Dp + gp), !0
-      }), pp && (pp.prototype._animate = function(pp) {
-        const op = this._animationWrites,
-          gp = this._animationWriteCount;
-        let Zp = 0;
-        for (let zp = this._animationStepWriteCount; zp < gp; zp++) {
-          const pp = op[zp];
-          pp.wb && -1 === pp.weight || (pp.wb = !0, op[zp] = op[Zp], op[Zp] = pp, Zp++)
+        return this.animations[0].createRange(QY, qY + bY, BY + bY), !0
+      }), YY && (YY.prototype._animate = function(YY) {
+        const QY = this._animationWrites,
+          bY = this._animationWriteCount;
+        let lY = 0;
+        for (let vY = this._animationStepWriteCount; vY < bY; vY++) {
+          const YY = QY[vY];
+          YY.sf && -1 === YY.weight || (YY.sf = !0, QY[vY] = QY[lY], QY[lY] = YY, lY++)
         }
-        for (let zp = Zp; zp < gp; zp++) {
-          const pp = op[zp];
-          pp.runtimeAnimation = null, pp.target = null
+        for (let vY = lY; vY < bY; vY++) {
+          const YY = QY[vY];
+          YY.runtimeAnimation = null, YY.target = null
         }
-        if (this._animationWriteCount = Zp, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
-        const Tp = Jp.c.Now;
+        if (this._animationWriteCount = lY, this._animationStepWriteCount = 0, this._animationStepEvaluated = !1, !this.animationsEnabled) return;
+        const HY = hY.e.Now;
         if (!this._animationTimeLast) {
           if (this._pendingData.length > 0) return;
-          this._animationTimeLast = Tp
+          this._animationTimeLast = HY
         }
-        this.deltaTime = void 0 !== pp ? pp : this.useConstantAnimationDeltaTime ? 16 : (Tp - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = Tp;
-        const Op = this._activeAnimatables;
-        if (0 === Op.length) return;
+        this.deltaTime = void 0 !== YY ? YY : this.useConstantAnimationDeltaTime ? 16 : (HY - this._animationTimeLast) * this.animationTimeScale, this._animationTimeLast = HY;
+        const qY = this._activeAnimatables;
+        if (0 === qY.length) return;
         this._animationTime += this.deltaTime;
-        const Dp = this._animationTime;
+        const BY = this._animationTime;
         this._animationStepEvaluated = !0;
-        for (let zp = 0; zp < Op.length; zp++) {
-          const pp = Op[zp];
-          !pp._animate(Dp) && pp.disposeOnEnd && zp--
-        }! function(pp) {
-          if (pp._registeredForLateAnimationBindings.length) {
-            for (let op = 0; op < pp._registeredForLateAnimationBindings.length; op++) {
-              const gp = pp._registeredForLateAnimationBindings.data[op];
-              for (const pp in gp._lateAnimationHolders) {
-                const op = gp._lateAnimationHolders[pp],
-                  Zp = op.animations[0],
-                  Tp = op.originalValue;
-                if (void 0 === Tp || null === Tp) continue;
-                const Op = yp.c.AllowMatrixDecomposeForInterpolation && Tp.m;
-                let Dp = gp[pp];
-                if (Op) Dp = kp(op);
-                else if (void 0 !== Tp.w) Dp = Mp(op, Dp || zp.d.Identity());
+        for (let vY = 0; vY < qY.length; vY++) {
+          const YY = qY[vY];
+          !YY._animate(BY) && YY.disposeOnEnd && vY--
+        }! function(YY) {
+          if (YY._registeredForLateAnimationBindings.length) {
+            for (let QY = 0; QY < YY._registeredForLateAnimationBindings.length; QY++) {
+              const bY = YY._registeredForLateAnimationBindings.data[QY];
+              for (const YY in bY._lateAnimationHolders) {
+                const QY = bY._lateAnimationHolders[YY],
+                  lY = QY.animations[0],
+                  HY = QY.originalValue;
+                if (void 0 === HY || null === HY) continue;
+                const qY = jY.c.AllowMatrixDecomposeForInterpolation && HY.m;
+                let BY = bY[YY];
+                if (qY) BY = dY(QY);
+                else if (void 0 !== HY.w) BY = gY(QY, BY || vY.f.Identity());
                 else {
-                  let pp = 0,
-                    gp = 1;
-                  const zp = Zp && Zp._animationState.fz === yp.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
-                  if (op.totalWeight < 1) Dp = zp ? Tp.clone ? Tp.clone() : Tp : Zp && Tp.scale ? Tp.scale(1 - op.totalWeight) : Zp ? Tp * (1 - op.totalWeight) : Tp.clone ? Tp.clone() : Tp;
-                  else if (Zp) {
-                    gp = op.totalWeight;
-                    const Op = Zp.weight / gp;
-                    Dp = 1 !== Op ? Zp.currentValue.scale ? Zp.currentValue.scale(Op) : Zp.currentValue * Op : (op.animations.length > 1 || op.additiveAnimations.length > 0) && Zp.currentValue.clone ? Zp.currentValue.clone() : Zp.currentValue, zp && (Dp.addToRef ? Dp.addToRef(Tp, Dp) : Dp += Tp), pp = 1
+                  let YY = 0,
+                    bY = 1;
+                  const vY = lY && lY._animationState.tv === jY.c.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT;
+                  if (QY.totalWeight < 1) BY = vY ? HY.clone ? HY.clone() : HY : lY && HY.scale ? HY.scale(1 - QY.totalWeight) : lY ? HY * (1 - QY.totalWeight) : HY.clone ? HY.clone() : HY;
+                  else if (lY) {
+                    bY = QY.totalWeight;
+                    const qY = lY.weight / bY;
+                    BY = 1 !== qY ? lY.currentValue.scale ? lY.currentValue.scale(qY) : lY.currentValue * qY : (QY.animations.length > 1 || QY.additiveAnimations.length > 0) && lY.currentValue.clone ? lY.currentValue.clone() : lY.currentValue, vY && (BY.addToRef ? BY.addToRef(HY, BY) : BY += HY), YY = 1
                   }
-                  for (let Zp = pp; Zp < op.animations.length; Zp++) {
-                    const pp = op.animations[Zp],
-                      Tp = pp.weight / gp;
-                    Tp && (pp.currentValue.scaleAndAddToRef ? pp.currentValue.scaleAndAddToRef(Tp, Dp) : Dp += pp.currentValue * Tp)
+                  for (let lY = YY; lY < QY.animations.length; lY++) {
+                    const YY = QY.animations[lY],
+                      HY = YY.weight / bY;
+                    HY && (YY.currentValue.scaleAndAddToRef ? YY.currentValue.scaleAndAddToRef(HY, BY) : BY += YY.currentValue * HY)
                   }
-                  for (let Zp = 0; Zp < op.additiveAnimations.length; Zp++) {
-                    const pp = op.additiveAnimations[Zp],
-                      gp = pp.weight;
-                    gp && (pp.currentValue.scaleAndAddToRef ? pp.currentValue.scaleAndAddToRef(gp, Dp) : Dp += pp.currentValue * gp)
+                  for (let lY = 0; lY < QY.additiveAnimations.length; lY++) {
+                    const YY = QY.additiveAnimations[lY],
+                      bY = YY.weight;
+                    bY && (YY.currentValue.scaleAndAddToRef ? YY.currentValue.scaleAndAddToRef(bY, BY) : BY += YY.currentValue * bY)
                   }
                 }
-                gp[pp] = Dp
+                bY[YY] = BY
               }
-              gp._lateAnimationHolders = {}
+              bY._lateAnimationHolders = {}
             }
-            pp._registeredForLateAnimationBindings.reset()
+            YY._registeredForLateAnimationBindings.reset()
           }
         }(this), this._animationStepWriteCount = this._animationWriteCount
-      }, pp.prototype.sortActiveAnimatables = function() {
-        this._activeAnimatables.sort(((pp, op) => pp.playOrder - op.playOrder))
-      }, pp.prototype.beginWeightedAnimation = function(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          Tp = arguments.length > 4 ? arguments[4] : void 0,
-          zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          Op = arguments.length > 6 ? arguments[6] : void 0,
-          Dp = arguments.length > 7 ? arguments[7] : void 0,
-          ap = arguments.length > 8 ? arguments[8] : void 0,
-          Bp = arguments.length > 9 ? arguments[9] : void 0,
-          Ip = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        const lp = this.beginAnimation(pp, op, gp, Tp, zp, Op, Dp, !1, ap, Bp, Ip);
-        return lp.weight = Zp, lp
-      }, pp.prototype.beginAnimation = function(pp, op, gp, Zp) {
-        let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-          zp = arguments.length > 5 ? arguments[5] : void 0,
-          Op = arguments.length > 6 ? arguments[6] : void 0,
-          Dp = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          ap = arguments.length > 8 ? arguments[8] : void 0,
-          Bp = arguments.length > 9 ? arguments[9] : void 0,
-          Ip = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
-        if (Tp < 0) {
-          const pp = op;
-          op = gp, gp = pp, Tp = -Tp
+      }, YY.prototype.sortActiveAnimatables = function() {
+        this._activeAnimatables.sort(((YY, QY) => YY.playOrder - QY.playOrder))
+      }, YY.prototype.beginWeightedAnimation = function(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          HY = arguments.length > 4 ? arguments[4] : void 0,
+          vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          qY = arguments.length > 6 ? arguments[6] : void 0,
+          BY = arguments.length > 7 ? arguments[7] : void 0,
+          VY = arguments.length > 8 ? arguments[8] : void 0,
+          yY = arguments.length > 9 ? arguments[9] : void 0,
+          pY = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        const ZY = this.beginAnimation(YY, QY, bY, HY, vY, qY, BY, !1, VY, yY, pY);
+        return ZY.weight = lY, ZY
+      }, YY.prototype.beginAnimation = function(YY, QY, bY, lY) {
+        let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+          vY = arguments.length > 5 ? arguments[5] : void 0,
+          qY = arguments.length > 6 ? arguments[6] : void 0,
+          BY = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          VY = arguments.length > 8 ? arguments[8] : void 0,
+          yY = arguments.length > 9 ? arguments[9] : void 0,
+          pY = arguments.length > 10 && void 0 !== arguments[10] && arguments[10];
+        if (HY < 0) {
+          const YY = QY;
+          QY = bY, bY = YY, HY = -HY
         }
-        op > gp && (Tp = -Tp), Dp && this.stopAnimation(pp, void 0, ap), Op || (Op = new Lp(this, pp, op, gp, Zp, Tp, zp, void 0, Bp, Ip));
-        const lp = !ap || ap(pp);
-        if (pp.animations && lp && Op.appendAnimations(pp, pp.animations), pp.getAnimatables) {
-          const Ip = pp.getAnimatables();
-          for (let pp = 0; pp < Ip.length; pp++) this.beginAnimation(Ip[pp], op, gp, Zp, Tp, zp, Op, Dp, ap, Bp)
+        QY > bY && (HY = -HY), BY && this.stopAnimation(YY, void 0, VY), qY || (qY = new wY(this, YY, QY, bY, lY, HY, vY, void 0, yY, pY));
+        const ZY = !VY || VY(YY);
+        if (YY.animations && ZY && qY.appendAnimations(YY, YY.animations), YY.getAnimatables) {
+          const pY = YY.getAnimatables();
+          for (let YY = 0; YY < pY.length; YY++) this.beginAnimation(pY[YY], QY, bY, lY, HY, vY, qY, BY, VY, yY)
         }
-        return Op.reset(), Op
-      }, pp.prototype.beginHierarchyAnimation = function(pp, op, gp, Zp, Tp) {
-        let zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
-          Op = arguments.length > 6 ? arguments[6] : void 0,
-          Dp = arguments.length > 7 ? arguments[7] : void 0,
-          ap = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          Bp = arguments.length > 9 ? arguments[9] : void 0,
-          Ip = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
-        const lp = pp.getDescendants(op),
-          bp = [];
-        bp.push(this.beginAnimation(pp, gp, Zp, Tp, zp, Op, Dp, ap, Bp, void 0, Ip));
-        for (const jp of lp) bp.push(this.beginAnimation(jp, gp, Zp, Tp, zp, Op, Dp, ap, Bp, void 0, Ip));
-        return bp
-      }, pp.prototype.beginDirectAnimation = function(pp, op, gp, Zp, Tp) {
-        let zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
-        if (zp < 0) {
-          const pp = gp;
-          gp = Zp, Zp = pp, zp = -zp
+        return qY.reset(), qY
+      }, YY.prototype.beginHierarchyAnimation = function(YY, QY, bY, lY, HY) {
+        let vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1,
+          qY = arguments.length > 6 ? arguments[6] : void 0,
+          BY = arguments.length > 7 ? arguments[7] : void 0,
+          VY = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          yY = arguments.length > 9 ? arguments[9] : void 0,
+          pY = arguments.length > 11 && void 0 !== arguments[11] && arguments[11];
+        const ZY = YY.getDescendants(QY),
+          fY = [];
+        fY.push(this.beginAnimation(YY, bY, lY, HY, vY, qY, BY, VY, yY, void 0, pY));
+        for (const CY of ZY) fY.push(this.beginAnimation(CY, bY, lY, HY, vY, qY, BY, VY, yY, void 0, pY));
+        return fY
+      }, YY.prototype.beginDirectAnimation = function(YY, QY, bY, lY, HY) {
+        let vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 1;
+        if (vY < 0) {
+          const YY = bY;
+          bY = lY, lY = YY, vY = -vY
         }
-        gp > Zp && (zp = -zp);
-        return new Lp(this, pp, gp, Zp, Tp, zp, arguments.length > 6 ? arguments[6] : void 0, op, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }, pp.prototype.beginDirectHierarchyAnimation = function(pp, op, gp, Zp, Tp, zp, Op, Dp, ap) {
-        let Bp = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
-        const Ip = pp.getDescendants(op),
-          lp = [];
-        lp.push(this.beginDirectAnimation(pp, gp, Zp, Tp, zp, Op, Dp, ap, Bp));
-        for (const bp of Ip) lp.push(this.beginDirectAnimation(bp, gp, Zp, Tp, zp, Op, Dp, ap, Bp));
-        return lp
-      }, pp.prototype.getAnimatableByTarget = function(pp) {
-        for (let op = 0; op < this._activeAnimatables.length; op++)
-          if (this._activeAnimatables[op].target === pp) return this._activeAnimatables[op];
+        bY > lY && (vY = -vY);
+        return new wY(this, YY, bY, lY, HY, vY, arguments.length > 6 ? arguments[6] : void 0, QY, arguments.length > 7 ? arguments[7] : void 0, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      }, YY.prototype.beginDirectHierarchyAnimation = function(YY, QY, bY, lY, HY, vY, qY, BY, VY) {
+        let yY = arguments.length > 9 && void 0 !== arguments[9] && arguments[9];
+        const pY = YY.getDescendants(QY),
+          ZY = [];
+        ZY.push(this.beginDirectAnimation(YY, bY, lY, HY, vY, qY, BY, VY, yY));
+        for (const fY of pY) ZY.push(this.beginDirectAnimation(fY, bY, lY, HY, vY, qY, BY, VY, yY));
+        return ZY
+      }, YY.prototype.getAnimatableByTarget = function(YY) {
+        for (let QY = 0; QY < this._activeAnimatables.length; QY++)
+          if (this._activeAnimatables[QY].target === YY) return this._activeAnimatables[QY];
         return null
-      }, pp.prototype.getAllAnimatablesByTarget = function(pp) {
-        const op = [];
-        for (let gp = 0; gp < this._activeAnimatables.length; gp++) this._activeAnimatables[gp].target === pp && op.push(this._activeAnimatables[gp]);
-        return op
-      }, pp.prototype.stopAnimation = function(pp, op, gp) {
-        const Zp = this.getAllAnimatablesByTarget(pp);
-        for (const Tp of Zp) Tp.stop(op, gp)
-      }, pp.prototype.stopAllAnimations = function() {
+      }, YY.prototype.getAllAnimatablesByTarget = function(YY) {
+        const QY = [];
+        for (let bY = 0; bY < this._activeAnimatables.length; bY++) this._activeAnimatables[bY].target === YY && QY.push(this._activeAnimatables[bY]);
+        return QY
+      }, YY.prototype.stopAnimation = function(YY, QY, bY) {
+        const lY = this.getAllAnimatablesByTarget(YY);
+        for (const HY of lY) HY.stop(QY, bY)
+      }, YY.prototype.stopAllAnimations = function() {
         if (this._activeAnimatables) {
-          for (let pp = 0; pp < this._activeAnimatables.length; pp++) this._activeAnimatables[pp].stop(void 0, void 0, !0);
+          for (let YY = 0; YY < this._activeAnimatables.length; YY++) this._activeAnimatables[YY].stop(void 0, void 0, !0);
           this._activeAnimatables.length = 0
         }
-        for (const pp of this.animationGroups) pp.stop()
+        for (const YY of this.animationGroups) YY.stop()
       })
     }
-    Lp.ProcessPausedAnimatables = !1;
-    var Xp, mp = gp(42328),
-      Wp = gp(42581),
-      cp = gp(42190);
-    class Gp extends Wp.e {
+    wY.ProcessPausedAnimatables = !1;
+    var iY, uY = bY(42592),
+      OY = bY(42849),
+      WY = bY(42479);
+    class tY extends OY.e {
       get _matrix() {
         return this._compose(), this._localMatrix
       }
-      set _matrix(pp) {
-        (pp.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.Ix(pp), this._markAsDirtyAndDecompose())
+      set _matrix(YY) {
+        (YY.updateFlag !== this._localMatrix.updateFlag || this._needToCompose) && (this._needToCompose = !1, this._localMatrix.K3(YY), this._markAsDirtyAndDecompose())
       }
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          Op = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          Dp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
-        super(pp, op.rK(), !1), this.name = pp, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = op, this._localMatrix = Zp?.clone() ?? zp.c.Identity(), this._restMatrix = Tp ?? this._localMatrix.clone(), this._bindMatrix = Op ?? this._localMatrix.clone(), this._index = Dp, this._absoluteMatrix = new zp.c, this._absoluteBindMatrix = new zp.c, this._absoluteInverseBindMatrix = new zp.c, this._finalMatrix = new zp.c, op.bones.push(this), this.setParent(gp, !1), this._updateAbsoluteBindMatrices()
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          qY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          BY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null;
+        super(YY, QY.F_(), !1), this.name = YY, this.children = [], this.animations = [], this._index = null, this._scalingDeterminant = 1, this._needToDecompose = !0, this._needToCompose = !1, this._linkedTransformNode = null, this._waitingTransformNodeId = null, this._waitingTransformNodeUniqueId = null, this._skeleton = QY, this._localMatrix = lY?.clone() ?? vY.d.Identity(), this._restMatrix = HY ?? this._localMatrix.clone(), this._bindMatrix = qY ?? this._localMatrix.clone(), this._index = BY, this._absoluteMatrix = new vY.d, this._absoluteBindMatrix = new vY.d, this._absoluteInverseBindMatrix = new vY.d, this._finalMatrix = new vY.d, QY.bones.push(this), this.setParent(bY, !1), this._updateAbsoluteBindMatrices()
       }
       getClassName() {
         return "Bone"
@@ -2679,16 +2679,16 @@ export const modules = {
       getIndex() {
         return null === this._index ? this.getSkeleton().bones.indexOf(this) : this._index
       }
-      set parent(pp) {
-        this.setParent(pp)
+      set parent(YY) {
+        this.setParent(YY)
       }
-      setParent(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (this.parent !== pp) {
+      setParent(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (this.parent !== YY) {
           if (this.parent) {
-            const pp = this.parent.children.indexOf(this); - 1 !== pp && this.parent.children.splice(pp, 1)
+            const YY = this.parent.children.indexOf(this); - 1 !== YY && this.parent.children.splice(YY, 1)
           }
-          this._parentNode = pp, this.parent && this.parent.children.push(this), op && this._updateAbsoluteBindMatrices(), this.LZp()
+          this._parentNode = YY, this.parent && this.parent.children.push(this), QY && this._updateAbsoluteBindMatrices(), this.pHY()
         }
       }
       getLocalMatrix() {
@@ -2706,20 +2706,20 @@ export const modules = {
       getRestPose() {
         return this.getRestMatrix()
       }
-      setRestMatrix(pp) {
-        this._restMatrix.Ix(pp)
+      setRestMatrix(YY) {
+        this._restMatrix.K3(YY)
       }
-      setRestPose(pp) {
-        this.setRestMatrix(pp)
+      setRestPose(YY) {
+        this.setRestMatrix(YY)
       }
       getBindPose() {
         return this.getBindMatrix()
       }
-      setBindMatrix(pp) {
-        this.cZp(pp)
+      setBindMatrix(YY) {
+        this.KHY(YY)
       }
-      setBindPose(pp) {
-        this.setBindMatrix(pp)
+      setBindPose(YY) {
+        this.setBindMatrix(YY)
       }
       getFinalMatrix() {
         return this._finalMatrix
@@ -2729,10 +2729,10 @@ export const modules = {
       }
       returnToRest() {
         if (this._linkedTransformNode) {
-          const pp = zp.l.Gy[0],
-            op = zp.l.Quaternion[0],
-            gp = zp.l.Gy[1];
-          this.getRestMatrix().decompose(pp, op, gp), this._linkedTransformNode.position.Ix(gp), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? zp.d.Identity(), this._linkedTransformNode.rotationQuaternion.Ix(op), this._linkedTransformNode.Al.Ix(pp)
+          const YY = vY.h.Rm[0],
+            QY = vY.h.Quaternion[0],
+            bY = vY.h.Rm[1];
+          this.getRestMatrix().decompose(YY, QY, bY), this._linkedTransformNode.position.K3(bY), this._linkedTransformNode.rotationQuaternion = this._linkedTransformNode.rotationQuaternion ?? vY.f.Identity(), this._linkedTransformNode.rotationQuaternion.K3(QY), this._linkedTransformNode.KZ.K3(YY)
         } else this._matrix = this._restMatrix
       }
       getAbsoluteInverseBindMatrix() {
@@ -2747,565 +2747,565 @@ export const modules = {
       getAbsoluteTransform() {
         return this.getAbsoluteMatrix()
       }
-      linkTransformNode(pp) {
-        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = pp, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
+      linkTransformNode(YY) {
+        this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode--, this._linkedTransformNode = YY, this._linkedTransformNode && this._skeleton._numBonesWithLinkedTransformNode++
       }
       getTransformNode() {
         return this._linkedTransformNode
       }
       get position() {
-        return this._decompose(), this.BTp
+        return this._decompose(), this.IHY
       }
-      set position(pp) {
-        this._decompose(), this.BTp.Ix(pp), this._markAsDirtyAndCompose()
+      set position(YY) {
+        this._decompose(), this.IHY.K3(YY), this._markAsDirtyAndCompose()
       }
       get rotation() {
         return this.getRotation()
       }
-      set rotation(pp) {
-        this.setRotation(pp)
+      set rotation(YY) {
+        this.setRotation(YY)
       }
       get rotationQuaternion() {
         return this._decompose(), this._localRotation
       }
-      set rotationQuaternion(pp) {
-        this.setRotationQuaternion(pp)
+      set rotationQuaternion(YY) {
+        this.setRotationQuaternion(YY)
       }
-      get Al() {
+      get KZ() {
         return this.getScale()
       }
-      set Al(pp) {
-        this.setScale(pp)
+      set KZ(YY) {
+        this.setScale(YY)
       }
       get animationPropertiesOverride() {
         return this._skeleton.animationPropertiesOverride
       }
       _decompose() {
-        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = zp.r.Zero(), this._localRotation = zp.d.Zero(), this.BTp = zp.r.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.BTp))
+        this._needToDecompose && (this._needToDecompose = !1, this._localScaling || (this._localScaling = vY.l.Zero(), this._localRotation = vY.f.Zero(), this.IHY = vY.l.Zero()), this._localMatrix.decompose(this._localScaling, this._localRotation, this.IHY))
       }
       _compose() {
-        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, zp.c.ComposeToRef(this._localScaling, this._localRotation, this.BTp, this._localMatrix)) : this._needToCompose = !1)
+        this._needToCompose && (this._localScaling ? (this._needToCompose = !1, vY.d.ComposeToRef(this._localScaling, this._localRotation, this.IHY, this._localMatrix)) : this._needToCompose = !1)
       }
-      cZp(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          gp = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this._bindMatrix.Ix(pp), op && this._updateAbsoluteBindMatrices(), gp ? this._matrix = pp : this.LZp()
+      KHY(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          bY = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this._bindMatrix.K3(YY), QY && this._updateAbsoluteBindMatrices(), bY ? this._matrix = YY : this.pHY()
       }
-      _updateAbsoluteBindMatrices(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (pp || (pp = this._bindMatrix), this.parent ? pp.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.Ix(pp), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), op)
-          for (let gp = 0; gp < this.children.length; gp++) this.children[gp]._updateAbsoluteBindMatrices();
+      _updateAbsoluteBindMatrices(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (YY || (YY = this._bindMatrix), this.parent ? YY.multiplyToRef(this.parent._absoluteBindMatrix, this._absoluteBindMatrix) : this._absoluteBindMatrix.K3(YY), this._absoluteBindMatrix.invertToRef(this._absoluteInverseBindMatrix), QY)
+          for (let bY = 0; bY < this.children.length; bY++) this.children[bY]._updateAbsoluteBindMatrices();
         this._scalingDeterminant = this._absoluteBindMatrix.determinant() < 0 ? -1 : 1
       }
-      LZp() {
+      pHY() {
         return this._currentRenderId++, this._childUpdateId++, this._skeleton._markAsDirty(), this
       }
       _markAsDirtyAndCompose() {
-        this.LZp(), this._needToCompose = !0
+        this.pHY(), this._needToCompose = !0
       }
       _markAsDirtyAndDecompose() {
-        this.LZp(), this._needToDecompose = !0
+        this.pHY(), this._needToDecompose = !0
       }
-      _updatePosition(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0,
-          Zp = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const Tp = this.getLocalMatrix();
-        if (0 == op) Zp ? (Tp.addAtIndex(12, pp.x), Tp.addAtIndex(13, pp.y), Tp.addAtIndex(14, pp.z)) : Tp.setTranslationFromFloats(pp.x, pp.y, pp.z);
+      _updatePosition(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0,
+          lY = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const HY = this.getLocalMatrix();
+        if (0 == QY) lY ? (HY.addAtIndex(12, YY.x), HY.addAtIndex(13, YY.y), HY.addAtIndex(14, YY.z)) : HY.setTranslationFromFloats(YY.x, YY.y, YY.z);
         else {
-          const op = Gp._TmpMats[0],
-            Op = Gp._TmpVecs[0];
-          this.parent ? (op.Ix(this.parent.getAbsoluteMatrix()), gp && op.multiplyToRef(gp.getWorldMatrix(), op)) : zp.c.IdentityToRef(op), Zp && op.setTranslationFromFloats(0, 0, 0), op.invert(), zp.r.TransformCoordinatesToRef(pp, op, Op), Zp ? (Tp.addAtIndex(12, Op.x), Tp.addAtIndex(13, Op.y), Tp.addAtIndex(14, Op.z)) : Tp.setTranslationFromFloats(Op.x, Op.y, Op.z)
+          const QY = tY._TmpMats[0],
+            qY = tY._TmpVecs[0];
+          this.parent ? (QY.K3(this.parent.getAbsoluteMatrix()), bY && QY.multiplyToRef(bY.getWorldMatrix(), QY)) : vY.d.IdentityToRef(QY), lY && QY.setTranslationFromFloats(0, 0, 0), QY.invert(), vY.l.TransformCoordinatesToRef(YY, QY, qY), lY ? (HY.addAtIndex(12, qY.x), HY.addAtIndex(13, qY.y), HY.addAtIndex(14, qY.z)) : HY.setTranslationFromFloats(qY.x, qY.y, qY.z)
         }
         this._markAsDirtyAndDecompose()
       }
-      translate(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(pp, op, gp, !0)
+      translate(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(YY, QY, bY, !0)
       }
-      setPosition(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        this._updatePosition(pp, op, gp, !1)
+      setPosition(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        this._updatePosition(YY, QY, bY, !1)
       }
-      setAbsolutePosition(pp, op) {
-        this.setPosition(pp, 1, op)
+      setAbsolutePosition(YY, QY) {
+        this.setPosition(YY, 1, QY)
       }
-      scale(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Tp = this.getLocalMatrix(),
-          Op = Gp._TmpMats[0];
-        zp.c.ScalingToRef(pp, op, gp, Op), Op.multiplyToRef(Tp, Tp), Op.invert();
-        for (const zp of this.children) {
-          const Zp = zp.getLocalMatrix();
-          Zp.multiplyToRef(Op, Zp), Zp.multiplyAtIndex(12, pp), Zp.multiplyAtIndex(13, op), Zp.multiplyAtIndex(14, gp), zp._markAsDirtyAndDecompose()
+      scale(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const HY = this.getLocalMatrix(),
+          qY = tY._TmpMats[0];
+        vY.d.ScalingToRef(YY, QY, bY, qY), qY.multiplyToRef(HY, HY), qY.invert();
+        for (const vY of this.children) {
+          const lY = vY.getLocalMatrix();
+          lY.multiplyToRef(qY, lY), lY.multiplyAtIndex(12, YY), lY.multiplyAtIndex(13, QY), lY.multiplyAtIndex(14, bY), vY._markAsDirtyAndDecompose()
         }
-        if (this._markAsDirtyAndDecompose(), Zp)
-          for (const zp of this.children) zp.scale(pp, op, gp, Zp)
+        if (this._markAsDirtyAndDecompose(), lY)
+          for (const vY of this.children) vY.scale(YY, QY, bY, lY)
       }
-      setScale(pp) {
-        this._decompose(), this._localScaling.Ix(pp), this._markAsDirtyAndCompose()
+      setScale(YY) {
+        this._decompose(), this._localScaling.K3(YY), this._markAsDirtyAndCompose()
       }
       getScale() {
         return this._decompose(), this._localScaling
       }
-      getScaleToRef(pp) {
-        this._decompose(), pp.Ix(this._localScaling)
+      getScaleToRef(YY) {
+        this._decompose(), YY.K3(this._localScaling)
       }
-      setYawPitchRoll(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Tp = arguments.length > 4 ? arguments[4] : void 0;
-        if (0 === Zp) {
-          const Op = Gp._TmpQuat;
-          return zp.d.RotationYawPitchRollToRef(pp, op, gp, Op), void this.setRotationQuaternion(Op, Zp, Tp)
+      setYawPitchRoll(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          HY = arguments.length > 4 ? arguments[4] : void 0;
+        if (0 === lY) {
+          const qY = tY._TmpQuat;
+          return vY.f.RotationYawPitchRollToRef(YY, QY, bY, qY), void this.setRotationQuaternion(qY, lY, HY)
         }
-        const Op = Gp._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Op, Tp)) return;
-        const Dp = Gp._TmpMats[1];
-        zp.c.RotationYawPitchRollToRef(pp, op, gp, Dp), Op.multiplyToRef(Dp, Dp), this._rotateWithMatrix(Dp, Zp, Tp)
+        const qY = tY._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(qY, HY)) return;
+        const BY = tY._TmpMats[1];
+        vY.d.RotationYawPitchRollToRef(YY, QY, bY, BY), qY.multiplyToRef(BY, BY), this._rotateWithMatrix(BY, lY, HY)
       }
-      rotate(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Zp = arguments.length > 3 ? arguments[3] : void 0;
-        const Tp = Gp._TmpMats[0];
-        Tp.setTranslationFromFloats(0, 0, 0), zp.c.RotationAxisToRef(pp, op, Tp), this._rotateWithMatrix(Tp, gp, Zp)
+      rotate(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          lY = arguments.length > 3 ? arguments[3] : void 0;
+        const HY = tY._TmpMats[0];
+        HY.setTranslationFromFloats(0, 0, 0), vY.d.RotationAxisToRef(YY, QY, HY), this._rotateWithMatrix(HY, bY, lY)
       }
-      setAxisAngle(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Zp = arguments.length > 3 ? arguments[3] : void 0;
-        if (0 === gp) {
-          const Tp = Gp._TmpQuat;
-          return zp.d.RotationAxisToRef(pp, op, Tp), void this.setRotationQuaternion(Tp, gp, Zp)
+      setAxisAngle(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          lY = arguments.length > 3 ? arguments[3] : void 0;
+        if (0 === bY) {
+          const HY = tY._TmpQuat;
+          return vY.f.RotationAxisToRef(YY, QY, HY), void this.setRotationQuaternion(HY, bY, lY)
         }
-        const Tp = Gp._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Tp, Zp)) return;
-        const Op = Gp._TmpMats[1];
-        zp.c.RotationAxisToRef(pp, op, Op), Tp.multiplyToRef(Op, Op), this._rotateWithMatrix(Op, gp, Zp)
+        const HY = tY._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(HY, lY)) return;
+        const qY = tY._TmpMats[1];
+        vY.d.RotationAxisToRef(YY, QY, qY), HY.multiplyToRef(qY, qY), this._rotateWithMatrix(qY, bY, lY)
       }
-      setRotation(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        this.setYawPitchRoll(pp.y, pp.x, pp.z, op, gp)
+      setRotation(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        this.setYawPitchRoll(YY.y, YY.x, YY.z, QY, bY)
       }
-      setRotationQuaternion(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === op) return this._decompose(), this._localRotation.Ix(pp), void this._markAsDirtyAndCompose();
-        const Zp = Gp._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Zp, gp)) return;
-        const Tp = Gp._TmpMats[1];
-        zp.c.FromQuaternionToRef(pp, Tp), Zp.multiplyToRef(Tp, Tp), this._rotateWithMatrix(Tp, op, gp)
+      setRotationQuaternion(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === QY) return this._decompose(), this._localRotation.K3(YY), void this._markAsDirtyAndCompose();
+        const lY = tY._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(lY, bY)) return;
+        const HY = tY._TmpMats[1];
+        vY.d.FromQuaternionToRef(YY, HY), lY.multiplyToRef(HY, HY), this._rotateWithMatrix(HY, QY, bY)
       }
-      setRotationMatrix(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 === op) {
-          const Zp = Gp._TmpQuat;
-          return zp.d.FromRotationMatrixToRef(pp, Zp), void this.setRotationQuaternion(Zp, op, gp)
+      setRotationMatrix(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 === QY) {
+          const lY = tY._TmpQuat;
+          return vY.f.FromRotationMatrixToRef(YY, lY), void this.setRotationQuaternion(lY, QY, bY)
         }
-        const Zp = Gp._TmpMats[0];
-        if (!this._getAbsoluteInverseMatrixUnscaledToRef(Zp, gp)) return;
-        const Tp = Gp._TmpMats[1];
-        Tp.Ix(pp), Zp.multiplyToRef(pp, Tp), this._rotateWithMatrix(Tp, op, gp)
+        const lY = tY._TmpMats[0];
+        if (!this._getAbsoluteInverseMatrixUnscaledToRef(lY, bY)) return;
+        const HY = tY._TmpMats[1];
+        HY.K3(YY), lY.multiplyToRef(YY, HY), this._rotateWithMatrix(HY, QY, bY)
       }
-      _rotateWithMatrix(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        const Zp = this.getLocalMatrix(),
-          Tp = Zp.m[12],
-          zp = Zp.m[13],
-          Op = Zp.m[14],
-          Dp = this.getParent(),
-          ap = Gp._TmpMats[3],
-          Bp = Gp._TmpMats[4];
-        Dp && 1 == op ? (gp ? (ap.Ix(gp.getWorldMatrix()), Dp.getAbsoluteMatrix().multiplyToRef(ap, ap)) : ap.Ix(Dp.getAbsoluteMatrix()), Bp.Ix(ap), Bp.invert(), Zp.multiplyToRef(ap, Zp), Zp.multiplyToRef(pp, Zp), Zp.multiplyToRef(Bp, Zp)) : 1 == op && gp ? (ap.Ix(gp.getWorldMatrix()), Bp.Ix(ap), Bp.invert(), Zp.multiplyToRef(ap, Zp), Zp.multiplyToRef(pp, Zp), Zp.multiplyToRef(Bp, Zp)) : Zp.multiplyToRef(pp, Zp), Zp.setTranslationFromFloats(Tp, zp, Op), this._markAsDirtyAndDecompose()
+      _rotateWithMatrix(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        const lY = this.getLocalMatrix(),
+          HY = lY.m[12],
+          vY = lY.m[13],
+          qY = lY.m[14],
+          BY = this.getParent(),
+          VY = tY._TmpMats[3],
+          yY = tY._TmpMats[4];
+        BY && 1 == QY ? (bY ? (VY.K3(bY.getWorldMatrix()), BY.getAbsoluteMatrix().multiplyToRef(VY, VY)) : VY.K3(BY.getAbsoluteMatrix()), yY.K3(VY), yY.invert(), lY.multiplyToRef(VY, lY), lY.multiplyToRef(YY, lY), lY.multiplyToRef(yY, lY)) : 1 == QY && bY ? (VY.K3(bY.getWorldMatrix()), yY.K3(VY), yY.invert(), lY.multiplyToRef(VY, lY), lY.multiplyToRef(YY, lY), lY.multiplyToRef(yY, lY)) : lY.multiplyToRef(YY, lY), lY.setTranslationFromFloats(HY, vY, qY), this._markAsDirtyAndDecompose()
       }
-      _getAbsoluteInverseMatrixUnscaledToRef(pp, op) {
-        const gp = Gp._TmpMats[2];
-        return pp.Ix(this.getAbsoluteMatrix()), op ? (pp.multiplyToRef(op.getWorldMatrix(), pp), zp.c.ScalingToRef(op.Al.x, op.Al.y, op.Al.z, gp)) : zp.c.IdentityToRef(gp), pp.invert(), !isNaN(pp.m[0]) && (gp.multiplyAtIndex(0, this._scalingDeterminant), pp.multiplyToRef(gp, pp), !0)
+      _getAbsoluteInverseMatrixUnscaledToRef(YY, QY) {
+        const bY = tY._TmpMats[2];
+        return YY.K3(this.getAbsoluteMatrix()), QY ? (YY.multiplyToRef(QY.getWorldMatrix(), YY), vY.d.ScalingToRef(QY.KZ.x, QY.KZ.y, QY.KZ.z, bY)) : vY.d.IdentityToRef(bY), YY.invert(), !isNaN(YY.m[0]) && (bY.multiplyAtIndex(0, this._scalingDeterminant), YY.multiplyToRef(bY, YY), !0)
       }
-      kS() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const gp = zp.r.Zero();
-        return this.getPositionToRef(pp, op, gp), gp
+      PD() {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bY = vY.l.Zero();
+        return this.getPositionToRef(YY, QY, bY), bY
       }
       getPositionToRef() {
-        let pp = arguments.length > 1 ? arguments[1] : void 0,
-          op = arguments.length > 2 ? arguments[2] : void 0;
+        let YY = arguments.length > 1 ? arguments[1] : void 0,
+          QY = arguments.length > 2 ? arguments[2] : void 0;
         if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) {
-          const pp = this.getLocalMatrix();
-          op.x = pp.m[12], op.y = pp.m[13], op.z = pp.m[14]
+          const YY = this.getLocalMatrix();
+          QY.x = YY.m[12], QY.y = YY.m[13], QY.z = YY.m[14]
         } else {
-          const gp = Gp._TmpMats[0].Ix(this.getAbsoluteMatrix());
-          pp && gp.multiplyToRef(pp.getWorldMatrix(), gp), op.x = gp.m[12], op.y = gp.m[13], op.z = gp.m[14]
+          const bY = tY._TmpMats[0].K3(this.getAbsoluteMatrix());
+          YY && bY.multiplyToRef(YY.getWorldMatrix(), bY), QY.x = bY.m[12], QY.y = bY.m[13], QY.z = bY.m[14]
         }
       }
       getAbsolutePosition() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        const op = zp.r.Zero();
-        return this.getPositionToRef(1, pp, op), op
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        const QY = vY.l.Zero();
+        return this.getPositionToRef(1, YY, QY), QY
       }
-      getAbsolutePositionToRef(pp, op) {
-        this.getPositionToRef(1, pp, op)
+      getAbsolutePositionToRef(YY, QY) {
+        this.getPositionToRef(1, YY, QY)
       }
       computeAbsoluteMatrices() {
         if (this._compose(), this.parent) this._localMatrix.multiplyToRef(this.parent._absoluteMatrix, this._absoluteMatrix);
         else {
-          this._absoluteMatrix.Ix(this._localMatrix);
-          const pp = this._skeleton.getPoseMatrix();
-          pp && this._absoluteMatrix.multiplyToRef(pp, this._absoluteMatrix)
+          this._absoluteMatrix.K3(this._localMatrix);
+          const YY = this._skeleton.getPoseMatrix();
+          YY && this._absoluteMatrix.multiplyToRef(YY, this._absoluteMatrix)
         }
-        const pp = this.children,
-          op = pp.length;
-        for (let gp = 0; gp < op; gp++) pp[gp].computeAbsoluteMatrices()
+        const YY = this.children,
+          QY = YY.length;
+        for (let bY = 0; bY < QY; bY++) YY[bY].computeAbsoluteMatrices()
       }
       computeAbsoluteTransforms() {
         this.computeAbsoluteMatrices()
       }
-      nZp(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const gp = zp.r.Zero();
-        return this.getDirectionToRef(pp, op, gp), gp
+      CHY(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bY = vY.l.Zero();
+        return this.getDirectionToRef(YY, QY, bY), bY
       }
-      getDirectionToRef(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        const Zp = Gp._TmpMats[0].Ix(this.getAbsoluteMatrix());
-        op && Zp.multiplyToRef(op.getWorldMatrix(), Zp), zp.r.TransformNormalToRef(pp, Zp, gp), gp.normalize()
+      getDirectionToRef(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        const lY = tY._TmpMats[0].K3(this.getAbsoluteMatrix());
+        QY && lY.multiplyToRef(QY.getWorldMatrix(), lY), vY.l.TransformNormalToRef(YY, lY, bY), bY.normalize()
       }
       getRotation() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const gp = zp.r.Zero();
-        return this.getRotationToRef(pp, op, gp), gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bY = vY.l.Zero();
+        return this.getRotationToRef(YY, QY, bY), bY
       }
       getRotationToRef() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        const Zp = Gp._TmpQuat;
-        this.getRotationQuaternionToRef(pp, op, Zp), Zp.toEulerAnglesToRef(gp)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        const lY = tY._TmpQuat;
+        this.getRotationQuaternionToRef(YY, QY, lY), lY.toEulerAnglesToRef(bY)
       }
       getRotationQuaternion() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const gp = zp.d.Identity();
-        return this.getRotationQuaternionToRef(pp, op, gp), gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bY = vY.f.Identity();
+        return this.getRotationQuaternionToRef(YY, QY, bY), bY
       }
       getRotationQuaternionToRef() {
-        let pp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          op = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), op.Ix(this._localRotation);
+        let YY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          QY = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this._decompose(), QY.K3(this._localRotation);
         else {
-          const gp = Gp._TmpMats[0],
-            Zp = this.getAbsoluteMatrix();
-          pp ? Zp.multiplyToRef(pp.getWorldMatrix(), gp) : gp.Ix(Zp), gp.multiplyAtIndex(0, this._scalingDeterminant), gp.multiplyAtIndex(1, this._scalingDeterminant), gp.multiplyAtIndex(2, this._scalingDeterminant), gp.decompose(void 0, op, void 0)
+          const bY = tY._TmpMats[0],
+            lY = this.getAbsoluteMatrix();
+          YY ? lY.multiplyToRef(YY.getWorldMatrix(), bY) : bY.K3(lY), bY.multiplyAtIndex(0, this._scalingDeterminant), bY.multiplyAtIndex(1, this._scalingDeterminant), bY.multiplyAtIndex(2, this._scalingDeterminant), bY.decompose(void 0, QY, void 0)
         }
       }
       getRotationMatrix() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          op = arguments.length > 1 ? arguments[1] : void 0;
-        const gp = zp.c.Identity();
-        return this.getRotationMatrixToRef(pp, op, gp), gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          QY = arguments.length > 1 ? arguments[1] : void 0;
+        const bY = vY.d.Identity();
+        return this.getRotationMatrixToRef(YY, QY, bY), bY
       }
       getRotationMatrixToRef() {
-        let pp = arguments.length > 1 ? arguments[1] : void 0,
-          op = arguments.length > 2 ? arguments[2] : void 0;
-        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(op);
+        let YY = arguments.length > 1 ? arguments[1] : void 0,
+          QY = arguments.length > 2 ? arguments[2] : void 0;
+        if (0 == (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0)) this.getLocalMatrix().getRotationMatrixToRef(QY);
         else {
-          const gp = Gp._TmpMats[0],
-            Zp = this.getAbsoluteMatrix();
-          pp ? Zp.multiplyToRef(pp.getWorldMatrix(), gp) : gp.Ix(Zp), gp.multiplyAtIndex(0, this._scalingDeterminant), gp.multiplyAtIndex(1, this._scalingDeterminant), gp.multiplyAtIndex(2, this._scalingDeterminant), gp.getRotationMatrixToRef(op)
+          const bY = tY._TmpMats[0],
+            lY = this.getAbsoluteMatrix();
+          YY ? lY.multiplyToRef(YY.getWorldMatrix(), bY) : bY.K3(lY), bY.multiplyAtIndex(0, this._scalingDeterminant), bY.multiplyAtIndex(1, this._scalingDeterminant), bY.multiplyAtIndex(2, this._scalingDeterminant), bY.getRotationMatrixToRef(QY)
         }
       }
-      getAbsolutePositionFromLocal(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const gp = zp.r.Zero();
-        return this.getAbsolutePositionFromLocalToRef(pp, op, gp), gp
+      getAbsolutePositionFromLocal(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bY = vY.l.Zero();
+        return this.getAbsolutePositionFromLocalToRef(YY, QY, bY), bY
       }
-      getAbsolutePositionFromLocalToRef(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        const Zp = Gp._TmpMats[0].Ix(this.getAbsoluteMatrix());
-        op && Zp.multiplyToRef(op.getWorldMatrix(), Zp), zp.r.TransformCoordinatesToRef(pp, Zp, gp)
+      getAbsolutePositionFromLocalToRef(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        const lY = tY._TmpMats[0].K3(this.getAbsoluteMatrix());
+        QY && lY.multiplyToRef(QY.getWorldMatrix(), lY), vY.l.TransformCoordinatesToRef(YY, lY, bY)
       }
-      getLocalPositionFromAbsolute(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        const gp = zp.r.Zero();
-        return this.getLocalPositionFromAbsoluteToRef(pp, op, gp), gp
+      getLocalPositionFromAbsolute(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        const bY = vY.l.Zero();
+        return this.getLocalPositionFromAbsoluteToRef(YY, QY, bY), bY
       }
-      getLocalPositionFromAbsoluteToRef(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          gp = arguments.length > 2 ? arguments[2] : void 0;
-        const Zp = Gp._TmpMats[0].Ix(this.getAbsoluteMatrix());
-        op && Zp.multiplyToRef(op.getWorldMatrix(), Zp), Zp.invert(), zp.r.TransformCoordinatesToRef(pp, Zp, gp)
+      getLocalPositionFromAbsoluteToRef(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          bY = arguments.length > 2 ? arguments[2] : void 0;
+        const lY = tY._TmpMats[0].K3(this.getAbsoluteMatrix());
+        QY && lY.multiplyToRef(QY.getWorldMatrix(), lY), lY.invert(), vY.l.TransformCoordinatesToRef(YY, lY, bY)
       }
       setCurrentPoseAsRest() {
         this.setRestMatrix(this.getLocalMatrix())
       }
       dispose() {
         this._linkedTransformNode = null;
-        const pp = this._skeleton.bones.indexOf(this);
-        if (-1 !== pp && this._skeleton.bones.splice(pp, 1), this._parentNode && this._parentNode.children) {
-          const pp = this._parentNode.children,
-            op = pp.indexOf(this); - 1 !== op && pp.splice(op, 1)
+        const YY = this._skeleton.bones.indexOf(this);
+        if (-1 !== YY && this._skeleton.bones.splice(YY, 1), this._parentNode && this._parentNode.children) {
+          const YY = this._parentNode.children,
+            QY = YY.indexOf(this); - 1 !== QY && YY.splice(QY, 1)
         }
         super.dispose()
       }
     }
-    Gp._TmpVecs = (0, mp.c)(2, zp.r.Zero), Gp._TmpQuat = zp.d.Identity(), Gp._TmpMats = (0, mp.c)(5, zp.c.Identity), (Xp = Gp.prototype).copyAnimationRange ?? (Xp.copyAnimationRange = (0, cp.f)("Bone", "copyAnimationRange"));
-    var wp = gp(42432);
-    let Pp = !1;
-    var Hp = gp(42281),
-      Yp = gp(42693),
-      xp = gp(42701),
-      Qp = gp(42697),
-      Ep = gp(42464);
+    tY._TmpVecs = (0, uY.d)(2, vY.l.Zero), tY._TmpQuat = vY.f.Identity(), tY._TmpMats = (0, uY.d)(5, vY.d.Identity), (iY = tY.prototype).copyAnimationRange ?? (iY.copyAnimationRange = (0, WY.e)("Bone", "copyAnimationRange"));
+    var EY = bY(42699);
+    let UY = !1;
+    var NY = bY(42557),
+      IY = bY(42941),
+      sY = bY(42952),
+      nY = bY(42948),
+      MY = bY(42733);
 
-    function hp(pp, op) {
-      const gp = (0, jp.p)(0, 1);
-      Ip.c.LerpToRef(op.color1, op.color2, gp, pp.color)
+    function aY(YY, QY) {
+      const bY = (0, CY.r)(0, 1);
+      pY.f.LerpToRef(QY.color1, QY.color2, bY, YY.color)
     }
 
-    function tp(pp, op) {
-      op.colorDead.subtractToRef(pp.color, op._colorDiff), op._colorDiff.scaleToRef(1 / pp.lifeTime, pp.colorStep)
+    function XY(YY, QY) {
+      QY.colorDead.subtractToRef(YY.color, QY._colorDiff), QY._colorDiff.scaleToRef(1 / YY.lifeTime, YY.colorStep)
     }
 
-    function ep(pp, op) {
-      pp._properties.currentColorGradient = op._colorGradients[0], pp._properties.currentColorGradient.getColorToRef(pp.color), pp._properties.currentColor1.Ix(pp.color), op._colorGradients.length > 1 ? op._colorGradients[1].getColorToRef(pp._properties.currentColor2) : pp._properties.currentColor2.Ix(pp.color)
+    function TY(YY, QY) {
+      YY._properties.currentColorGradient = QY._colorGradients[0], YY._properties.currentColorGradient.getColorToRef(YY.color), YY._properties.currentColor1.K3(YY.color), QY._colorGradients.length > 1 ? QY._colorGradients[1].getColorToRef(YY._properties.currentColor2) : YY._properties.currentColor2.K3(YY.color)
     }
 
-    function fp(pp, op) {
-      const gp = op._colorGradients;
-      Zp.g.GetCurrentGradient(op._ratio, gp, ((op, gp, Zp) => {
-        op !== pp._properties.currentColorGradient && (pp._properties.currentColor1.Ix(pp._properties.currentColor2), gp.getColorToRef(pp._properties.currentColor2), pp._properties.currentColorGradient = op), Ip.c.LerpToRef(pp._properties.currentColor1, pp._properties.currentColor2, Zp, pp.color), pp.color.a < 0 && (pp.color.a = 0)
+    function RY(YY, QY) {
+      const bY = QY._colorGradients;
+      lY.k.GetCurrentGradient(QY._ratio, bY, ((QY, bY, lY) => {
+        QY !== YY._properties.currentColorGradient && (YY._properties.currentColor1.K3(YY._properties.currentColor2), bY.getColorToRef(YY._properties.currentColor2), YY._properties.currentColorGradient = QY), pY.f.LerpToRef(YY._properties.currentColor1, YY._properties.currentColor2, lY, YY.color), YY.color.a < 0 && (YY.color.a = 0)
       }))
     }
 
-    function Kp(pp, op) {
-      pp.colorStep.scaleToRef(op._scaledUpdateSpeed, op._scaledColorStep), pp.color.addInPlace(op._scaledColorStep), pp.color.a < 0 && (pp.color.a = 0)
+    function SY(YY, QY) {
+      YY.colorStep.scaleToRef(QY._scaledUpdateSpeed, QY._scaledColorStep), YY.color.addInPlace(QY._scaledColorStep), YY.color.a < 0 && (YY.color.a = 0)
     }
 
-    function Np(pp, op) {
-      Zp.g.GetCurrentGradient(op._ratio, op._angularSpeedGradients, ((op, gp, Zp) => {
-        op !== pp._properties.currentAngularSpeedGradient && (pp._properties.currentAngularSpeed1 = pp._properties.currentAngularSpeed2, pp._properties.currentAngularSpeed2 = gp.getFactor(), pp._properties.currentAngularSpeedGradient = op), pp.angularSpeed = (0, jp.k)(pp._properties.currentAngularSpeed1, pp._properties.currentAngularSpeed2, Zp)
+    function JY(YY, QY) {
+      lY.k.GetCurrentGradient(QY._ratio, QY._angularSpeedGradients, ((QY, bY, lY) => {
+        QY !== YY._properties.currentAngularSpeedGradient && (YY._properties.currentAngularSpeed1 = YY._properties.currentAngularSpeed2, YY._properties.currentAngularSpeed2 = bY.getFactor(), YY._properties.currentAngularSpeedGradient = QY), YY.angularSpeed = (0, CY.n)(YY._properties.currentAngularSpeed1, YY._properties.currentAngularSpeed2, lY)
       }))
     }
 
-    function po(pp, op) {
-      pp.angle += pp.angularSpeed * op._scaledUpdateSpeed
+    function kY(YY, QY) {
+      YY.angle += YY.angularSpeed * QY._scaledUpdateSpeed
     }
 
-    function oo(pp, op) {
-      op.particleEmitterType.startDirectionFunction(op._emitterWorldMatrix, pp.direction, pp, op.isLocal, op._emitterInverseWorldMatrix)
+    function YQ(YY, QY) {
+      QY.particleEmitterType.startDirectionFunction(QY._emitterWorldMatrix, YY.direction, YY, QY.isLocal, QY._emitterInverseWorldMatrix)
     }
 
-    function go(pp, op) {
-      op.startDirectionFunction(op._emitterWorldMatrix, pp.direction, pp, op.isLocal)
+    function QQ(YY, QY) {
+      QY.startDirectionFunction(QY._emitterWorldMatrix, YY.direction, YY, QY.isLocal)
     }
 
-    function Zo(pp, op) {
-      pp._properties.currentVelocityGradient = op._velocityGradients[0], pp._properties.currentVelocity1 = pp._properties.currentVelocityGradient.getFactor(), op._velocityGradients.length > 1 ? pp._properties.currentVelocity2 = op._velocityGradients[1].getFactor() : pp._properties.currentVelocity2 = pp._properties.currentVelocity1
+    function bQ(YY, QY) {
+      YY._properties.currentVelocityGradient = QY._velocityGradients[0], YY._properties.currentVelocity1 = YY._properties.currentVelocityGradient.getFactor(), QY._velocityGradients.length > 1 ? YY._properties.currentVelocity2 = QY._velocityGradients[1].getFactor() : YY._properties.currentVelocity2 = YY._properties.currentVelocity1
     }
 
-    function To(pp, op) {
-      pp._properties.currentLimitVelocityGradient = op._limitVelocityGradients[0], pp._properties.currentLimitVelocity1 = pp._properties.currentLimitVelocityGradient.getFactor(), op._limitVelocityGradients.length > 1 ? pp._properties.currentLimitVelocity2 = op._limitVelocityGradients[1].getFactor() : pp._properties.currentLimitVelocity2 = pp._properties.currentLimitVelocity1
+    function lQ(YY, QY) {
+      YY._properties.currentLimitVelocityGradient = QY._limitVelocityGradients[0], YY._properties.currentLimitVelocity1 = YY._properties.currentLimitVelocityGradient.getFactor(), QY._limitVelocityGradients.length > 1 ? YY._properties.currentLimitVelocity2 = QY._limitVelocityGradients[1].getFactor() : YY._properties.currentLimitVelocity2 = YY._properties.currentLimitVelocity1
     }
 
-    function zo(pp, op) {
-      Zp.g.GetCurrentGradient(op._ratio, op._velocityGradients, ((op, gp, Zp) => {
-        op !== pp._properties.currentVelocityGradient && (pp._properties.currentVelocity1 = pp._properties.currentVelocity2, pp._properties.currentVelocity2 = gp.getFactor(), pp._properties.currentVelocityGradient = op), pp._properties.directionScale *= (0, jp.k)(pp._properties.currentVelocity1, pp._properties.currentVelocity2, Zp)
+    function HQ(YY, QY) {
+      lY.k.GetCurrentGradient(QY._ratio, QY._velocityGradients, ((QY, bY, lY) => {
+        QY !== YY._properties.currentVelocityGradient && (YY._properties.currentVelocity1 = YY._properties.currentVelocity2, YY._properties.currentVelocity2 = bY.getFactor(), YY._properties.currentVelocityGradient = QY), YY._properties.directionScale *= (0, CY.n)(YY._properties.currentVelocity1, YY._properties.currentVelocity2, lY)
       }))
     }
 
-    function Oo(pp, op) {
-      Zp.g.GetCurrentGradient(op._ratio, op._limitVelocityGradients, ((gp, Zp, Tp) => {
-        gp !== pp._properties.currentLimitVelocityGradient && (pp._properties.currentLimitVelocity1 = pp._properties.currentLimitVelocity2, pp._properties.currentLimitVelocity2 = Zp.getFactor(), pp._properties.currentLimitVelocityGradient = gp);
-        const zp = (0, jp.k)(pp._properties.currentLimitVelocity1, pp._properties.currentLimitVelocity2, Tp);
-        pp.direction.length() > zp && pp.direction.scaleInPlace(op.limitVelocityDamping)
+    function vQ(YY, QY) {
+      lY.k.GetCurrentGradient(QY._ratio, QY._limitVelocityGradients, ((bY, lY, HY) => {
+        bY !== YY._properties.currentLimitVelocityGradient && (YY._properties.currentLimitVelocity1 = YY._properties.currentLimitVelocity2, YY._properties.currentLimitVelocity2 = lY.getFactor(), YY._properties.currentLimitVelocityGradient = bY);
+        const vY = (0, CY.n)(YY._properties.currentLimitVelocity1, YY._properties.currentLimitVelocity2, HY);
+        YY.direction.length() > vY && YY.direction.scaleInPlace(QY.limitVelocityDamping)
       }))
     }
 
-    function Do(pp) {
-      pp.direction.scaleToRef(pp._properties.directionScale, pp._properties.scaledDirection)
+    function qQ(YY) {
+      YY.direction.scaleToRef(YY._properties.directionScale, YY._properties.scaledDirection)
     }
 
-    function ao(pp, op) {
-      op.particleEmitterType.startPositionFunction(op._emitterWorldMatrix, pp.position, pp, op.isLocal)
+    function BQ(YY, QY) {
+      QY.particleEmitterType.startPositionFunction(QY._emitterWorldMatrix, YY.position, YY, QY.isLocal)
     }
 
-    function Bo(pp, op) {
-      op.startPositionFunction(op._emitterWorldMatrix, pp.position, pp, op.isLocal)
+    function VQ(YY, QY) {
+      QY.startPositionFunction(QY._emitterWorldMatrix, YY.position, YY, QY.isLocal)
     }
 
-    function Io(pp, op) {
-      pp._properties.localPosition ? pp._properties.localPosition.Ix(pp.position) : pp._properties.localPosition = pp.position.clone(), zp.r.TransformCoordinatesToRef(pp._properties.localPosition, op._emitterWorldMatrix, pp.position)
+    function yQ(YY, QY) {
+      YY._properties.localPosition ? YY._properties.localPosition.K3(YY.position) : YY._properties.localPosition = YY.position.clone(), vY.l.TransformCoordinatesToRef(YY._properties.localPosition, QY._emitterWorldMatrix, YY.position)
     }
 
-    function bo(pp, op) {
-      op.isLocal && pp._properties.localPosition ? (pp._properties.localPosition.addInPlace(pp._properties.scaledDirection), zp.r.TransformCoordinatesToRef(pp._properties.localPosition, op._emitterWorldMatrix, pp.position)) : pp.position.addInPlace(pp._properties.scaledDirection)
+    function pQ(YY, QY) {
+      QY.isLocal && YY._properties.localPosition ? (YY._properties.localPosition.addInPlace(YY._properties.scaledDirection), vY.l.TransformCoordinatesToRef(YY._properties.localPosition, QY._emitterWorldMatrix, YY.position)) : YY.position.addInPlace(YY._properties.scaledDirection)
     }
 
-    function jo(pp, op) {
-      pp._properties.currentDragGradient = op._dragGradients[0], pp._properties.currentDrag1 = pp._properties.currentDragGradient.getFactor(), op._dragGradients.length > 1 ? pp._properties.currentDrag2 = op._dragGradients[1].getFactor() : pp._properties.currentDrag2 = pp._properties.currentDrag1
+    function ZQ(YY, QY) {
+      YY._properties.currentDragGradient = QY._dragGradients[0], YY._properties.currentDrag1 = YY._properties.currentDragGradient.getFactor(), QY._dragGradients.length > 1 ? YY._properties.currentDrag2 = QY._dragGradients[1].getFactor() : YY._properties.currentDrag2 = YY._properties.currentDrag1
     }
 
-    function qo(pp, op) {
-      Zp.g.GetCurrentGradient(op._ratio, op._dragGradients, ((op, gp, Zp) => {
-        op !== pp._properties.currentDragGradient && (pp._properties.currentDrag1 = pp._properties.currentDrag2, pp._properties.currentDrag2 = gp.getFactor(), pp._properties.currentDragGradient = op);
-        const Tp = (0, jp.k)(pp._properties.currentDrag1, pp._properties.currentDrag2, Zp);
-        pp._properties.scaledDirection.scaleInPlace(1 - Tp)
+    function fQ(YY, QY) {
+      lY.k.GetCurrentGradient(QY._ratio, QY._dragGradients, ((QY, bY, lY) => {
+        QY !== YY._properties.currentDragGradient && (YY._properties.currentDrag1 = YY._properties.currentDrag2, YY._properties.currentDrag2 = bY.getFactor(), YY._properties.currentDragGradient = QY);
+        const HY = (0, CY.n)(YY._properties.currentDrag1, YY._properties.currentDrag2, lY);
+        YY._properties.scaledDirection.scaleInPlace(1 - HY)
       }))
     }
 
-    function Co(pp, op) {
-      pp._properties.randomNoiseCoordinates1 && pp._properties.randomNoiseCoordinates2 ? (pp._properties.randomNoiseCoordinates1.lgp(Math.random(), Math.random(), Math.random()), pp._properties.randomNoiseCoordinates2.lgp(Math.random(), Math.random(), Math.random())) : (pp._properties.randomNoiseCoordinates1 = new zp.r(Math.random(), Math.random(), Math.random()), pp._properties.randomNoiseCoordinates2 = new zp.r(Math.random(), Math.random(), Math.random()))
+    function CQ(YY, QY) {
+      YY._properties.randomNoiseCoordinates1 && YY._properties.randomNoiseCoordinates2 ? (YY._properties.randomNoiseCoordinates1.TbY(Math.random(), Math.random(), Math.random()), YY._properties.randomNoiseCoordinates2.TbY(Math.random(), Math.random(), Math.random())) : (YY._properties.randomNoiseCoordinates1 = new vY.l(Math.random(), Math.random(), Math.random()), YY._properties.randomNoiseCoordinates2 = new vY.l(Math.random(), Math.random(), Math.random()))
     }
 
-    function io(pp, op) {
-      const gp = op._noiseTextureData,
-        Zp = op._noiseTextureSize;
-      if (gp && Zp && pp._properties.randomNoiseCoordinates1 && pp._properties.randomNoiseCoordinates2) {
-        const Tp = op._fetchR(pp._properties.randomNoiseCoordinates1.x, pp._properties.randomNoiseCoordinates1.y, Zp.width, Zp.height, gp),
-          Op = op._fetchR(pp._properties.randomNoiseCoordinates1.z, pp._properties.randomNoiseCoordinates2.x, Zp.width, Zp.height, gp),
-          Dp = op._fetchR(pp._properties.randomNoiseCoordinates2.y, pp._properties.randomNoiseCoordinates2.z, Zp.width, Zp.height, gp),
-          ap = zp.l.Gy[0],
-          Bp = zp.l.Gy[1];
-        ap.lgp((2 * Tp - 1) * op.noiseStrength.x, (2 * Op - 1) * op.noiseStrength.y, (2 * Dp - 1) * op.noiseStrength.z), ap.scaleToRef(op._tempScaledUpdateSpeed, Bp), pp.direction.addInPlace(Bp)
+    function oQ(YY, QY) {
+      const bY = QY._noiseTextureData,
+        lY = QY._noiseTextureSize;
+      if (bY && lY && YY._properties.randomNoiseCoordinates1 && YY._properties.randomNoiseCoordinates2) {
+        const HY = QY._fetchR(YY._properties.randomNoiseCoordinates1.x, YY._properties.randomNoiseCoordinates1.y, lY.width, lY.height, bY),
+          qY = QY._fetchR(YY._properties.randomNoiseCoordinates1.z, YY._properties.randomNoiseCoordinates2.x, lY.width, lY.height, bY),
+          BY = QY._fetchR(YY._properties.randomNoiseCoordinates2.y, YY._properties.randomNoiseCoordinates2.z, lY.width, lY.height, bY),
+          VY = vY.h.Rm[0],
+          yY = vY.h.Rm[1];
+        VY.TbY((2 * HY - 1) * QY.noiseStrength.x, (2 * qY - 1) * QY.noiseStrength.y, (2 * BY - 1) * QY.noiseStrength.z), VY.scaleToRef(QY._tempScaledUpdateSpeed, yY), YY.direction.addInPlace(yY)
       }
     }
 
-    function Uo(pp, op) {
-      op.gravity.scaleToRef(op._tempScaledUpdateSpeed, op._scaledGravity), pp.direction.addInPlace(op._scaledGravity)
+    function FQ(YY, QY) {
+      QY.gravity.scaleToRef(QY._tempScaledUpdateSpeed, QY._scaledGravity), YY.direction.addInPlace(QY._scaledGravity)
     }
 
-    function ro(pp, op) {
-      pp.size = (0, jp.p)(op.minSize, op.maxSize), pp.scale.lgp((0, jp.p)(op.minScaleX, op.maxScaleX), (0, jp.p)(op.minScaleY, op.maxScaleY))
+    function xQ(YY, QY) {
+      YY.size = (0, CY.r)(QY.minSize, QY.maxSize), YY.scale.TbY((0, CY.r)(QY.minScaleX, QY.maxScaleX), (0, CY.r)(QY.minScaleY, QY.maxScaleY))
     }
 
-    function Vo(pp, op) {
-      pp._properties.currentSizeGradient = op._sizeGradients[0], pp._properties.currentSize1 = pp._properties.currentSizeGradient.getFactor(), pp.size = pp._properties.currentSize1, op._sizeGradients.length > 1 ? pp._properties.currentSize2 = op._sizeGradients[1].getFactor() : pp._properties.currentSize2 = pp._properties.currentSize1, pp.scale.lgp((0, jp.p)(op.minScaleX, op.maxScaleX), (0, jp.p)(op.minScaleY, op.maxScaleY))
+    function KQ(YY, QY) {
+      YY._properties.currentSizeGradient = QY._sizeGradients[0], YY._properties.currentSize1 = YY._properties.currentSizeGradient.getFactor(), YY.size = YY._properties.currentSize1, QY._sizeGradients.length > 1 ? YY._properties.currentSize2 = QY._sizeGradients[1].getFactor() : YY._properties.currentSize2 = YY._properties.currentSize1, YY.scale.TbY((0, CY.r)(QY.minScaleX, QY.maxScaleX), (0, CY.r)(QY.minScaleY, QY.maxScaleY))
     }
 
-    function vo(pp, op) {
-      const gp = op._actualFrame / op.targetStopDuration;
-      Zp.g.GetCurrentGradient(gp, op._startSizeGradients, ((gp, Zp, Tp) => {
-        gp !== op._currentStartSizeGradient && (op._currentStartSize1 = op._currentStartSize2, op._currentStartSize2 = Zp.getFactor(), op._currentStartSizeGradient = gp);
-        const zp = (0, jp.k)(op._currentStartSize1, op._currentStartSize2, Tp);
-        pp.scale.scaleInPlace(zp)
+    function eQ(YY, QY) {
+      const bY = QY._actualFrame / QY.targetStopDuration;
+      lY.k.GetCurrentGradient(bY, QY._startSizeGradients, ((bY, lY, HY) => {
+        bY !== QY._currentStartSizeGradient && (QY._currentStartSize1 = QY._currentStartSize2, QY._currentStartSize2 = lY.getFactor(), QY._currentStartSizeGradient = bY);
+        const vY = (0, CY.n)(QY._currentStartSize1, QY._currentStartSize2, HY);
+        YY.scale.scaleInPlace(vY)
       }))
     }
 
-    function So(pp, op) {
-      Zp.g.GetCurrentGradient(op._ratio, op._sizeGradients, ((op, gp, Zp) => {
-        op !== pp._properties.currentSizeGradient && (pp._properties.currentSize1 = pp._properties.currentSize2, pp._properties.currentSize2 = gp.getFactor(), pp._properties.currentSizeGradient = op), pp.size = (0, jp.k)(pp._properties.currentSize1, pp._properties.currentSize2, Zp)
+    function DQ(YY, QY) {
+      lY.k.GetCurrentGradient(QY._ratio, QY._sizeGradients, ((QY, bY, lY) => {
+        QY !== YY._properties.currentSizeGradient && (YY._properties.currentSize1 = YY._properties.currentSize2, YY._properties.currentSize2 = bY.getFactor(), YY._properties.currentSizeGradient = QY), YY.size = (0, CY.n)(YY._properties.currentSize1, YY._properties.currentSize2, lY)
       }))
     }
 
-    function Ro(pp, op) {
-      pp.remapData = new zp.s(0, 1, 0, 1)
+    function GQ(YY, QY) {
+      YY.remapData = new vY.o(0, 1, 0, 1)
     }
 
-    function Fo(pp, op) {
-      op._colorRemapGradients && op._colorRemapGradients.length > 0 && Zp.g.GetCurrentGradient(op._ratio, op._colorRemapGradients, ((op, gp, Zp) => {
-        const Tp = (0, jp.k)(op.factor1, gp.factor1, Zp),
-          zp = (0, jp.k)(op.factor2, gp.factor2, Zp);
-        pp.remapData.x = Tp, pp.remapData.y = zp - Tp
-      })), op._alphaRemapGradients && op._alphaRemapGradients.length > 0 && Zp.g.GetCurrentGradient(op._ratio, op._alphaRemapGradients, ((op, gp, Zp) => {
-        const Tp = (0, jp.k)(op.factor1, gp.factor1, Zp),
-          zp = (0, jp.k)(op.factor2, gp.factor2, Zp);
-        pp.remapData.z = Tp, pp.remapData.w = zp - Tp
+    function AQ(YY, QY) {
+      QY._colorRemapGradients && QY._colorRemapGradients.length > 0 && lY.k.GetCurrentGradient(QY._ratio, QY._colorRemapGradients, ((QY, bY, lY) => {
+        const HY = (0, CY.n)(QY.factor1, bY.factor1, lY),
+          vY = (0, CY.n)(QY.factor2, bY.factor2, lY);
+        YY.remapData.x = HY, YY.remapData.y = vY - HY
+      })), QY._alphaRemapGradients && QY._alphaRemapGradients.length > 0 && lY.k.GetCurrentGradient(QY._ratio, QY._alphaRemapGradients, ((QY, bY, lY) => {
+        const HY = (0, CY.n)(QY.factor1, bY.factor1, lY),
+          vY = (0, CY.n)(QY.factor2, bY.factor2, lY);
+        YY.remapData.z = HY, YY.remapData.w = vY - HY
       }))
     }
 
-    function Ao(pp, op) {
-      const gp = (0, jp.d)(op._actualFrame / op.targetStopDuration);
-      Zp.g.GetCurrentGradient(gp, op._lifeTimeGradients, ((op, Zp) => {
-        const Tp = op,
-          zp = Zp,
-          Op = Tp.getFactor(),
-          Dp = zp.getFactor(),
-          ap = (gp - Tp.gradient) / (zp.gradient - Tp.gradient);
-        pp.lifeTime = (0, jp.k)(Op, Dp, ap)
-      })), op._emitPower = (0, jp.p)(op.minEmitPower, op.maxEmitPower)
+    function LQ(YY, QY) {
+      const bY = (0, CY.e)(QY._actualFrame / QY.targetStopDuration);
+      lY.k.GetCurrentGradient(bY, QY._lifeTimeGradients, ((QY, lY) => {
+        const HY = QY,
+          vY = lY,
+          qY = HY.getFactor(),
+          BY = vY.getFactor(),
+          VY = (bY - HY.gradient) / (vY.gradient - HY.gradient);
+        YY.lifeTime = (0, CY.n)(qY, BY, VY)
+      })), QY._emitPower = (0, CY.r)(QY.minEmitPower, QY.maxEmitPower)
     }
 
-    function yo(pp, op) {
-      pp.lifeTime = (0, jp.p)(op.minLifeTime, op.maxLifeTime), op._emitPower = (0, jp.p)(op.minEmitPower, op.maxEmitPower)
+    function mQ(YY, QY) {
+      YY.lifeTime = (0, CY.r)(QY.minLifeTime, QY.maxLifeTime), QY._emitPower = (0, CY.r)(QY.minEmitPower, QY.maxEmitPower)
     }
 
-    function so(pp, op) {
-      0 === op._emitPower ? (pp._properties.initialDirection ? pp._properties.initialDirection.Ix(pp.direction) : pp._properties.initialDirection = pp.direction.clone(), pp.direction.set(0, 0, 0)) : (pp._properties.initialDirection = null, pp.direction.scaleInPlace(op._emitPower)), pp.direction.addInPlace(op._inheritedVelocityOffset)
+    function PQ(YY, QY) {
+      0 === QY._emitPower ? (YY._properties.initialDirection ? YY._properties.initialDirection.K3(YY.direction) : YY._properties.initialDirection = YY.direction.clone(), YY.direction.set(0, 0, 0)) : (YY._properties.initialDirection = null, YY.direction.scaleInPlace(QY._emitPower)), YY.direction.addInPlace(QY._inheritedVelocityOffset)
     }
 
-    function Jo(pp, op) {
-      pp.angularSpeed = (0, jp.p)(op.minAngularSpeed, op.maxAngularSpeed), pp.angle = (0, jp.p)(op.minInitialRotation, op.maxInitialRotation)
+    function rQ(YY, QY) {
+      YY.angularSpeed = (0, CY.r)(QY.minAngularSpeed, QY.maxAngularSpeed), YY.angle = (0, CY.r)(QY.minInitialRotation, QY.maxInitialRotation)
     }
 
-    function Lo(pp, op) {
-      pp._properties.currentAngularSpeedGradient = op._angularSpeedGradients[0], pp.angularSpeed = pp._properties.currentAngularSpeedGradient.getFactor(), pp._properties.currentAngularSpeed1 = pp.angularSpeed, op._angularSpeedGradients.length > 1 ? pp._properties.currentAngularSpeed2 = op._angularSpeedGradients[1].getFactor() : pp._properties.currentAngularSpeed2 = pp._properties.currentAngularSpeed1, pp.angle = (0, jp.p)(op.minInitialRotation, op.maxInitialRotation)
+    function jQ(YY, QY) {
+      YY._properties.currentAngularSpeedGradient = QY._angularSpeedGradients[0], YY.angularSpeed = YY._properties.currentAngularSpeedGradient.getFactor(), YY._properties.currentAngularSpeed1 = YY.angularSpeed, QY._angularSpeedGradients.length > 1 ? YY._properties.currentAngularSpeed2 = QY._angularSpeedGradients[1].getFactor() : YY._properties.currentAngularSpeed2 = YY._properties.currentAngularSpeed1, YY.angle = (0, CY.r)(QY.minInitialRotation, QY.maxInitialRotation)
     }
 
-    function ko(pp, op) {
-      pp._properties.initialStartSpriteCellId = op.startSpriteCellID, pp._properties.initialEndSpriteCellId = op.endSpriteCellID, pp._properties.initialSpriteCellLoop = op.spriteCellLoop
+    function cQ(YY, QY) {
+      YY._properties.initialStartSpriteCellId = QY.startSpriteCellID, YY._properties.initialEndSpriteCellId = QY.endSpriteCellID, YY._properties.initialSpriteCellLoop = QY.spriteCellLoop
     }
 
-    function Mo(pp, op) {
-      pp.previousItem = op.previousItem, pp.nextItem = op, op.previousItem && (op.previousItem.nextItem = pp), op.previousItem = pp
+    function hQ(YY, QY) {
+      YY.previousItem = QY.previousItem, YY.nextItem = QY, QY.previousItem && (QY.previousItem.nextItem = YY), QY.previousItem = YY
     }
 
-    function no(pp, op) {
-      pp.previousItem = op, pp.nextItem = op.nextItem, op.nextItem && (op.nextItem.previousItem = pp), op.nextItem = pp
+    function wQ(YY, QY) {
+      YY.previousItem = QY, YY.nextItem = QY.nextItem, QY.nextItem && (QY.nextItem.previousItem = YY), QY.nextItem = YY
     }
 
-    function Xo(pp) {
-      pp.previousItem && (pp.previousItem.nextItem = pp.nextItem), pp.nextItem && (pp.nextItem.previousItem = pp.previousItem)
+    function dQ(YY) {
+      YY.previousItem && (YY.previousItem.nextItem = YY.nextItem), YY.nextItem && (YY.nextItem.previousItem = YY.previousItem)
     }
-    var mo = gp(42734);
-    class Wo extends Rp {
+    var gQ = bY(42984);
+    class zQ extends mY {
       get startDirectionFunction() {
         return this._startDirectionFunction
       }
-      set startDirectionFunction(pp) {
-        this._startDirectionFunction !== pp && (this._startDirectionFunction = pp, this._directionCreation.process = pp ? go : oo)
+      set startDirectionFunction(YY) {
+        this._startDirectionFunction !== YY && (this._startDirectionFunction = YY, this._directionCreation.process = YY ? QQ : YQ)
       }
       get startPositionFunction() {
         return this._startPositionFunction
       }
-      set startPositionFunction(pp) {
-        this._startPositionFunction !== pp && (this._startPositionFunction = pp, this._positionCreation.process = pp ? Bo : ao)
+      set startPositionFunction(YY) {
+        this._startPositionFunction !== YY && (this._startPositionFunction = YY, this._positionCreation.process = YY ? VQ : BQ)
       }
-      set onDispose(pp) {
-        this._onDisposeObserver && this.NK.remove(this._onDisposeObserver), this._onDisposeObserver = this.NK.add(pp)
+      set onDispose(YY) {
+        this._onDisposeObserver && this.h_.remove(this._onDisposeObserver), this._onDisposeObserver = this.h_.add(YY)
       }
-      get Kx() {
+      get E1() {
         return this._isDisposed
       }
       get useRampGradients() {
         return this._useRampGradients
       }
-      set useRampGradients(pp) {
-        this._useRampGradients !== pp && (this._useRampGradients = pp, this._resetEffect(), pp ? (this._rampCreation = {
-          process: Ro,
+      set useRampGradients(YY) {
+        this._useRampGradients !== YY && (this._useRampGradients = YY, this._resetEffect(), YY ? (this._rampCreation = {
+          process: GQ,
           previousItem: null,
           nextItem: null
-        }, no(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
-          process: Fo,
+        }, wQ(this._rampCreation, this._colorDeadCreation), this._gravityProcessing && (this._remapGradientProcessing = {
+          process: AQ,
           previousItem: null,
           nextItem: null
-        }, no(this._remapGradientProcessing, this._gravityProcessing))) : (Xo(this._rampCreation), Xo(this._remapGradientProcessing)))
+        }, wQ(this._remapGradientProcessing, this._gravityProcessing))) : (dQ(this._rampCreation), dQ(this._remapGradientProcessing)))
       }
       get isLocal() {
         return this._isLocal
       }
-      set isLocal(pp) {
-        this._isLocal !== pp && (this._isLocal = pp, pp ? (this._isLocalCreation = {
-          process: Io,
+      set isLocal(YY) {
+        this._isLocal !== YY && (this._isLocal = YY, YY ? (this._isLocalCreation = {
+          process: yQ,
           previousItem: null,
           nextItem: null
-        }, no(this._isLocalCreation, this._positionCreation)) : Xo(this._isLocalCreation))
+        }, wQ(this._isLocalCreation, this._positionCreation)) : dQ(this._isLocalCreation))
       }
       get particles() {
         return this._particles
@@ -3316,12 +3316,12 @@ export const modules = {
       get _isAnimationSheetEnabled() {
         return this._animationSheetEnabled
       }
-      set _isAnimationSheetEnabled(pp) {
-        this._animationSheetEnabled !== pp && (this._animationSheetEnabled = pp, pp ? (this._sheetCreation = {
-          process: ko,
+      set _isAnimationSheetEnabled(YY) {
+        this._animationSheetEnabled !== YY && (this._animationSheetEnabled = YY, YY ? (this._sheetCreation = {
+          process: cQ,
           previousItem: null,
           nextItem: null
-        }, no(this._sheetCreation, this._colorDeadCreation)) : Xo(this._sheetCreation), this._reset())
+        }, wQ(this._sheetCreation, this._colorDeadCreation)) : dQ(this._sheetCreation), this._reset())
       }
       getActiveCount() {
         return this._particles.length
@@ -3333,19 +3333,19 @@ export const modules = {
         return this._stopped && this.isAlive()
       }
       getCustomEffect() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[pp]?.effect ?? this._customWrappers[0].effect
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[YY]?.effect ?? this._customWrappers[0].effect
       }
       _getCustomDrawWrapper() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return this._customWrappers[pp] ?? this._customWrappers[0]
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return this._customWrappers[YY] ?? this._customWrappers[0]
       }
-      setCustomEffect(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this._customWrappers[op] = new Yp.b(this._engine), this._customWrappers[op].effect = pp, this._customWrappers[op].drawContext && (this._customWrappers[op].drawContext.useInstancing = this._useInstancing)
+      setCustomEffect(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this._customWrappers[QY] = new IY.b(this._engine), this._customWrappers[QY].effect = YY, this._customWrappers[QY].drawContext && (this._customWrappers[QY].drawContext.useInstancing = this._useInstancing)
       }
       get onBeforeDrawParticlesObservable() {
-        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new Tp.d), this._onBeforeDrawParticlesObservable
+        return this._onBeforeDrawParticlesObservable || (this._onBeforeDrawParticlesObservable = new HY.d), this._onBeforeDrawParticlesObservable
       }
       get vertexShaderName() {
         return "particles"
@@ -3359,231 +3359,231 @@ export const modules = {
       get noiseTexture() {
         return this._noiseTexture
       }
-      set noiseTexture(pp) {
-        if (this.noiseTexture !== pp) {
-          if (this._noiseTexture = pp, !pp) return Xo(this._noiseCreation), void Xo(this._noiseProcessing);
+      set noiseTexture(YY) {
+        if (this.noiseTexture !== YY) {
+          if (this._noiseTexture = YY, !YY) return dQ(this._noiseCreation), void dQ(this._noiseProcessing);
           this._noiseCreation = {
-            process: Co,
+            process: CQ,
             previousItem: null,
             nextItem: null
-          }, no(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
-            process: io,
+          }, wQ(this._noiseCreation, this._colorDeadCreation), this._noiseProcessing = {
+            process: oQ,
             previousItem: null,
             nextItem: null
-          }, no(this._noiseProcessing, this._positionProcessing)
+          }, wQ(this._noiseProcessing, this._positionProcessing)
         }
       }
-      constructor(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          Op = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Dp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
-          Bp = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        Pp || (Pp = !0, np(wp.f, Gp)), (0, Hp.c)(), super(pp), this._emitterInverseWorldMatrix = zp.c.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new zp.r, this.NK = new Tp.d, this.onStoppedObservable = new Tp.d, this.onStartedObservable = new Tp.d, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new Ip.c(0, 0, 0, 0), this._colorDiff = new Ip.c(0, 0, 0, 0), this._scaledGravity = zp.r.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = pp => {}, this.recycleParticle = pp => {
-          const op = this._particles.pop();
-          op !== pp && op.copyTo(pp), op.metadata = null, this._stockParticles.push(op)
+      constructor(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          qY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          BY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : .01,
+          yY = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        UY || (UY = !0, zY(EY.i, tY)), (0, NY.d)(), super(YY), this._emitterInverseWorldMatrix = vY.d.Identity(), this._startDirectionFunction = null, this._startPositionFunction = null, this._inheritedVelocityOffset = new vY.l, this.h_ = new HY.d, this.onStoppedObservable = new HY.d, this.onStartedObservable = new HY.d, this._noiseTextureSize = null, this._noiseTextureData = null, this._particles = new Array, this._stockParticles = new Array, this._newPartsExcess = 0, this._vertexBuffers = {}, this._renderPassObserver = null, this._scaledColorStep = new pY.f(0, 0, 0, 0), this._colorDiff = new pY.f(0, 0, 0, 0), this._scaledGravity = vY.l.Zero(), this._currentRenderId = -1, this._useInstancing = !1, this._useFixedCapacityForSnapshot = !1, this._fixedCapacityHighWaterMark = 0, this._isDisposed = !1, this._started = !1, this._stopped = !1, this._actualFrame = 0, this._currentEmitRate1 = 0, this._currentEmitRate2 = 0, this._currentStartSize1 = 0, this._currentStartSize2 = 0, this.updateInAnimate = !0, this._rawTextureWidth = 256, this._useRampGradients = !1, this._updateQueueStart = null, this._startSizeCreation = null, this._createQueueStart = null, this._isLocal = !1, this.isGPU = !1, this._shaderLanguage = 0, this._onBeforeDrawParticlesObservable = null, this._emitFromParticle = YY => {}, this.recycleParticle = YY => {
+          const QY = this._particles.pop();
+          QY !== YY && QY.copyTo(YY), QY.metadata = null, this._stockParticles.push(QY)
         }, this._createParticle = () => {
-          let pp;
-          return 0 !== this._stockParticles.length ? (pp = this._stockParticles.pop(), pp._reset()) : pp = new Ap(this), this._prepareParticle(pp), pp
-        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = op, this._epsilon = Dp, gp && "Scene" !== gp.getClassName() ? (this._engine = gp, this.defaultProjectionMatrix = zp.c.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = gp || ap.c.LastCreatedScene, this._engine = this._scene.kU(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.gJ.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
-          process: yo,
+          let YY;
+          return 0 !== this._stockParticles.length ? (YY = this._stockParticles.pop(), YY._reset()) : YY = new rY(this), this._prepareParticle(YY), YY
+        }, this.paused = !1, this._shadersLoaded = !1, this._capacity = QY, this._epsilon = BY, bY && "Scene" !== bY.getClassName() ? (this._engine = bY, this.defaultProjectionMatrix = vY.d.PerspectiveFovLH(.8, 1, .1, 100, this._engine.isNDCHalfZRange)) : (this._scene = bY || VY.c.LastCreatedScene, this._engine = this._scene.GK(), this.uniqueId = this._scene.getUniqueId(), this.layerMask = this._scene.defaultRenderableLayerMask, this._scene.mw.push(this)), this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._initShaderSourceAsync(), this._lifeTimeCreation = {
+          process: mQ,
           previousItem: null,
           nextItem: null
         }, this._positionCreation = {
-          process: ao,
+          process: BQ,
           previousItem: null,
           nextItem: null
-        }, no(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
-          process: oo,
+        }, wQ(this._positionCreation, this._lifeTimeCreation), this._directionCreation = {
+          process: YQ,
           previousItem: null,
           nextItem: null
-        }, no(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
-          process: so,
+        }, wQ(this._directionCreation, this._positionCreation), this._emitPowerCreation = {
+          process: PQ,
           previousItem: null,
           nextItem: null
-        }, no(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
-          process: ro,
+        }, wQ(this._emitPowerCreation, this._directionCreation), this._sizeCreation = {
+          process: xQ,
           previousItem: null,
           nextItem: null
-        }, no(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
-          process: Jo,
+        }, wQ(this._sizeCreation, this._emitPowerCreation), this._angleCreation = {
+          process: rQ,
           previousItem: null,
           nextItem: null
-        }, no(this._angleCreation, this._sizeCreation), this._colorCreation = {
-          process: hp,
+        }, wQ(this._angleCreation, this._sizeCreation), this._colorCreation = {
+          process: aY,
           previousItem: null,
           nextItem: null
-        }, no(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
-          process: tp,
+        }, wQ(this._colorCreation, this._angleCreation), this._colorDeadCreation = {
+          process: XY,
           previousItem: null,
           nextItem: null
-        }, no(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, Bp || (this._colorProcessing = {
-          process: Kp,
+        }, wQ(this._colorDeadCreation, this._colorCreation), this._createQueueStart = this._lifeTimeCreation, yY || (this._colorProcessing = {
+          process: SY,
           previousItem: null,
           nextItem: null
         }, this._angularSpeedProcessing = {
-          process: po,
+          process: kY,
           previousItem: null,
           nextItem: null
-        }, no(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
-          process: Do,
+        }, wQ(this._angularSpeedProcessing, this._colorProcessing), this._directionProcessing = {
+          process: qQ,
           previousItem: null,
           nextItem: null
-        }, no(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
-          process: bo,
+        }, wQ(this._directionProcessing, this._angularSpeedProcessing), this._positionProcessing = {
+          process: pQ,
           previousItem: null,
           nextItem: null
-        }, no(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
-          process: Uo,
+        }, wQ(this._positionProcessing, this._directionProcessing), this._gravityProcessing = {
+          process: FQ,
           previousItem: null,
           nextItem: null
-        }, no(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = Op, this._attachImageProcessingConfiguration(null), this._customWrappers = {
-          0: new Yp.b(this._engine)
-        }, this._customWrappers[0].effect = Zp, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new lp.b, this.updateFunction = pp => {
-          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((pp => {
-            this._noiseTextureData = pp
+        }, wQ(this._gravityProcessing, this._positionProcessing), this._updateQueueStart = this._colorProcessing), this._isAnimationSheetEnabled = qY, this._attachImageProcessingConfiguration(null), this._customWrappers = {
+          0: new IY.b(this._engine)
+        }, this._customWrappers[0].effect = lY, this._drawWrappers = [], this._useInstancing = this._engine.getCaps().instancedArrays, this._createIndexBuffer(), this._createVertexBuffers(), this.particleEmitterType = new ZY.b, this.updateFunction = YY => {
+          this.noiseTexture && (this._noiseTextureSize = this.noiseTexture.getSize(), this.noiseTexture.getContent()?.then((YY => {
+            this._noiseTextureData = YY
           })));
-          const op = pp === this._particles;
-          for (let gp = 0; gp < pp.length; gp++) {
-            const Zp = pp[gp];
+          const QY = YY === this._particles;
+          for (let bY = 0; bY < YY.length; bY++) {
+            const lY = YY[bY];
             this._tempScaledUpdateSpeed = this._scaledUpdateSpeed;
-            const Tp = Zp.age;
-            if (Zp.age += this._tempScaledUpdateSpeed, Zp.age > Zp.lifeTime) {
-              const pp = Zp.age - Tp,
-                op = Zp.lifeTime - Tp;
-              this._tempScaledUpdateSpeed = op * this._tempScaledUpdateSpeed / pp, Zp.age = Zp.lifeTime
+            const HY = lY.age;
+            if (lY.age += this._tempScaledUpdateSpeed, lY.age > lY.lifeTime) {
+              const YY = lY.age - HY,
+                QY = lY.lifeTime - HY;
+              this._tempScaledUpdateSpeed = QY * this._tempScaledUpdateSpeed / YY, lY.age = lY.lifeTime
             }
-            this._ratio = Zp.age / Zp.lifeTime, Zp._properties.directionScale = this._tempScaledUpdateSpeed;
-            let zp = this._updateQueueStart;
-            for (; zp;) zp.process(Zp, this), zp = zp.nextItem;
-            if (this._isAnimationSheetEnabled && !Bp && Zp.updateCellIndex(), Zp._inheritParticleInfoToSubEmitters(), Zp.age >= Zp.lifeTime) {
-              if (this._emitFromParticle(Zp), Zp._properties.attachedSubEmitters) {
-                for (const pp of Zp._properties.attachedSubEmitters) pp.particleSystem.disposeOnStop = !0, pp.particleSystem.stop();
-                Zp._properties.attachedSubEmitters = null
+            this._ratio = lY.age / lY.lifeTime, lY._properties.directionScale = this._tempScaledUpdateSpeed;
+            let vY = this._updateQueueStart;
+            for (; vY;) vY.process(lY, this), vY = vY.nextItem;
+            if (this._isAnimationSheetEnabled && !yY && lY.updateCellIndex(), lY._inheritParticleInfoToSubEmitters(), lY.age >= lY.lifeTime) {
+              if (this._emitFromParticle(lY), lY._properties.attachedSubEmitters) {
+                for (const YY of lY._properties.attachedSubEmitters) YY.particleSystem.disposeOnStop = !0, YY.particleSystem.stop();
+                lY._properties.attachedSubEmitters = null
               }
-              this.recycleParticle(Zp), op && gp--
+              this.recycleParticle(lY), QY && bY--
             } else;
           }
         }
       }
-      serialize(pp) {
+      serialize(YY) {
         throw new Error("Method not implemented.")
       }
-      clone(pp, op) {
+      clone(YY, QY) {
         throw new Error("Method not implemented.")
       }
       _syncLifeTimeCreation() {
-        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = Ao : this._lifeTimeCreation.process = yo
+        this.targetStopDuration && this._lifeTimeGradients && this._lifeTimeGradients.length > 0 ? this._lifeTimeCreation.process = LQ : this._lifeTimeCreation.process = mQ
       }
       _syncStartSizeCreation() {
         this._startSizeGradients && this._startSizeGradients[0] && this.targetStopDuration ? this._startSizeCreation || (this._startSizeCreation = {
-          process: vo,
+          process: eQ,
           previousItem: null,
           nextItem: null
-        }, no(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (Xo(this._startSizeCreation), this._startSizeCreation = null)
+        }, wQ(this._startSizeCreation, this._sizeCreation)) : this._startSizeCreation && (dQ(this._startSizeCreation), this._startSizeCreation = null)
       }
       get targetStopDuration() {
         return this._targetStopDuration
       }
-      set targetStopDuration(pp) {
-        this.targetStopDuration !== pp && (this._targetStopDuration = pp, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
+      set targetStopDuration(YY) {
+        this.targetStopDuration !== YY && (this._targetStopDuration = YY, this._syncLifeTimeCreation(), this._syncStartSizeCreation())
       }
-      addLifeTimeGradient(pp, op, gp) {
-        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, pp, op, gp), this._syncLifeTimeCreation(), this
+      addLifeTimeGradient(YY, QY, bY) {
+        return this._lifeTimeGradients || (this._lifeTimeGradients = []), this._addFactorGradient(this._lifeTimeGradients, YY, QY, bY), this._syncLifeTimeCreation(), this
       }
-      removeLifeTimeGradient(pp) {
-        return this._removeFactorGradient(this._lifeTimeGradients, pp), this._syncLifeTimeCreation(), this
+      removeLifeTimeGradient(YY) {
+        return this._removeFactorGradient(this._lifeTimeGradients, YY), this._syncLifeTimeCreation(), this
       }
-      addSizeGradient(pp, op, gp) {
-        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = Vo, this._sizeGradientProcessing = {
-          process: So,
+      addSizeGradient(YY, QY, bY) {
+        return this._sizeGradients || (this._sizeGradients = []), 0 === this._sizeGradients.length && (this._sizeCreation.process = KQ, this._sizeGradientProcessing = {
+          process: DQ,
           previousItem: null,
           nextItem: null
-        }, Mo(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, pp, op, gp), this
+        }, hQ(this._sizeGradientProcessing, this._gravityProcessing)), this._addFactorGradient(this._sizeGradients, YY, QY, bY), this
       }
-      removeSizeGradient(pp) {
-        return this._removeFactorGradient(this._sizeGradients, pp), 0 === this._sizeGradients?.length && (Xo(this._sizeGradientProcessing), this._sizeCreation.process = ro), this
+      removeSizeGradient(YY) {
+        return this._removeFactorGradient(this._sizeGradients, YY), 0 === this._sizeGradients?.length && (dQ(this._sizeGradientProcessing), this._sizeCreation.process = xQ), this
       }
-      addColorRemapGradient(pp, op, gp) {
-        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, pp, op, gp), this
+      addColorRemapGradient(YY, QY, bY) {
+        return this._colorRemapGradients || (this._colorRemapGradients = []), this._addFactorGradient(this._colorRemapGradients, YY, QY, bY), this
       }
-      removeColorRemapGradient(pp) {
-        return this._removeFactorGradient(this._colorRemapGradients, pp), this
+      removeColorRemapGradient(YY) {
+        return this._removeFactorGradient(this._colorRemapGradients, YY), this
       }
-      addAlphaRemapGradient(pp, op, gp) {
-        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, pp, op, gp), this
+      addAlphaRemapGradient(YY, QY, bY) {
+        return this._alphaRemapGradients || (this._alphaRemapGradients = []), this._addFactorGradient(this._alphaRemapGradients, YY, QY, bY), this
       }
-      removeAlphaRemapGradient(pp) {
-        return this._removeFactorGradient(this._alphaRemapGradients, pp), this
+      removeAlphaRemapGradient(YY) {
+        return this._removeFactorGradient(this._alphaRemapGradients, YY), this
       }
-      addAngularSpeedGradient(pp, op, gp) {
-        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = Lo, this._angularSpeedGradientProcessing = {
-          process: Np,
+      addAngularSpeedGradient(YY, QY, bY) {
+        return this._angularSpeedGradients || (this._angularSpeedGradients = []), 0 === this._angularSpeedGradients.length && (this._angleCreation.process = jQ, this._angularSpeedGradientProcessing = {
+          process: JY,
           previousItem: null,
           nextItem: null
-        }, Mo(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, pp, op, gp), this
+        }, hQ(this._angularSpeedGradientProcessing, this._angularSpeedProcessing)), this._addFactorGradient(this._angularSpeedGradients, YY, QY, bY), this
       }
-      removeAngularSpeedGradient(pp) {
-        return this._removeFactorGradient(this._angularSpeedGradients, pp), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = Jo, Xo(this._angularSpeedGradientProcessing)), this
+      removeAngularSpeedGradient(YY) {
+        return this._removeFactorGradient(this._angularSpeedGradients, YY), 0 === this._angularSpeedGradients?.length && (this._angleCreation.process = rQ, dQ(this._angularSpeedGradientProcessing)), this
       }
-      addVelocityGradient(pp, op, gp) {
+      addVelocityGradient(YY, QY, bY) {
         return this._velocityGradients || (this._velocityGradients = []), 0 === this._velocityGradients.length && (this._velocityCreation = {
-          process: Zo,
+          process: bQ,
           previousItem: null,
           nextItem: null
-        }, no(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
-          process: zo,
+        }, wQ(this._velocityCreation, this._angleCreation), this._velocityGradientProcessing = {
+          process: HQ,
           previousItem: null,
           nextItem: null
-        }, Mo(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, pp, op, gp), this
+        }, hQ(this._velocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._velocityGradients, YY, QY, bY), this
       }
-      removeVelocityGradient(pp) {
-        return this._removeFactorGradient(this._velocityGradients, pp), 0 === this._velocityGradients?.length && (Xo(this._velocityCreation), Xo(this._velocityGradientProcessing)), this
+      removeVelocityGradient(YY) {
+        return this._removeFactorGradient(this._velocityGradients, YY), 0 === this._velocityGradients?.length && (dQ(this._velocityCreation), dQ(this._velocityGradientProcessing)), this
       }
-      addLimitVelocityGradient(pp, op, gp) {
+      addLimitVelocityGradient(YY, QY, bY) {
         return this._limitVelocityGradients || (this._limitVelocityGradients = []), 0 === this._limitVelocityGradients.length && (this._limitVelocityCreation = {
-          process: To,
+          process: lQ,
           previousItem: null,
           nextItem: null
-        }, no(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
-          process: Oo,
+        }, wQ(this._limitVelocityCreation, this._angleCreation), this._limitVelocityGradientProcessing = {
+          process: vQ,
           previousItem: null,
           nextItem: null
-        }, no(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, pp, op, gp), this
+        }, wQ(this._limitVelocityGradientProcessing, this._directionProcessing)), this._addFactorGradient(this._limitVelocityGradients, YY, QY, bY), this
       }
-      removeLimitVelocityGradient(pp) {
-        return this._removeFactorGradient(this._limitVelocityGradients, pp), 0 === this._limitVelocityGradients?.length && (Xo(this._limitVelocityCreation), Xo(this._limitVelocityGradientProcessing)), this
+      removeLimitVelocityGradient(YY) {
+        return this._removeFactorGradient(this._limitVelocityGradients, YY), 0 === this._limitVelocityGradients?.length && (dQ(this._limitVelocityCreation), dQ(this._limitVelocityGradientProcessing)), this
       }
-      addDragGradient(pp, op, gp) {
+      addDragGradient(YY, QY, bY) {
         return this._dragGradients || (this._dragGradients = []), 0 === this._dragGradients.length && (this._dragCreation = {
-          process: jo,
+          process: ZQ,
           previousItem: null,
           nextItem: null
-        }, Mo(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
-          process: qo,
+        }, hQ(this._dragCreation, this._colorDeadCreation), this._dragGradientProcessing = {
+          process: fQ,
           previousItem: null,
           nextItem: null
-        }, Mo(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, pp, op, gp), this
+        }, hQ(this._dragGradientProcessing, this._positionProcessing)), this._addFactorGradient(this._dragGradients, YY, QY, bY), this
       }
-      removeDragGradient(pp) {
-        return this._removeFactorGradient(this._dragGradients, pp), 0 === this._dragGradients?.length && (Xo(this._dragCreation), Xo(this._dragGradientProcessing)), this
+      removeDragGradient(YY) {
+        return this._removeFactorGradient(this._dragGradients, YY), 0 === this._dragGradients?.length && (dQ(this._dragCreation), dQ(this._dragGradientProcessing)), this
       }
-      addStartSizeGradient(pp, op, gp) {
-        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, pp, op, gp), this._syncStartSizeCreation(), this
+      addStartSizeGradient(YY, QY, bY) {
+        return this._startSizeGradients || (this._startSizeGradients = []), this._addFactorGradient(this._startSizeGradients, YY, QY, bY), this._syncStartSizeCreation(), this
       }
-      removeStartSizeGradient(pp) {
-        return this._removeFactorGradient(this._startSizeGradients, pp), this._syncStartSizeCreation(), this
+      removeStartSizeGradient(YY) {
+        return this._removeFactorGradient(this._startSizeGradients, YY), this._syncStartSizeCreation(), this
       }
       _createRampGradientTexture() {
         if (!this._rampGradients || !this._rampGradients.length || this._rampGradientsTexture || !this._scene) return;
-        const pp = new Uint8Array(4 * this._rawTextureWidth),
-          op = Ip.h.Color3[0];
-        for (let gp = 0; gp < this._rawTextureWidth; gp++) {
-          const Tp = gp / this._rawTextureWidth;
-          Zp.g.GetCurrentGradient(Tp, this._rampGradients, ((Zp, Tp, zp) => {
-            Ip.b.LerpToRef(Zp.color, Tp.color, zp, op), pp[4 * gp] = 255 * op.r, pp[4 * gp + 1] = 255 * op.g, pp[4 * gp + 2] = 255 * op.b, pp[4 * gp + 3] = 255
+        const YY = new Uint8Array(4 * this._rawTextureWidth),
+          QY = pY.m.Color3[0];
+        for (let bY = 0; bY < this._rawTextureWidth; bY++) {
+          const HY = bY / this._rawTextureWidth;
+          lY.k.GetCurrentGradient(HY, this._rampGradients, ((lY, HY, vY) => {
+            pY.d.LerpToRef(lY.color, HY.color, vY, QY), YY[4 * bY] = 255 * QY.r, YY[4 * bY + 1] = 255 * QY.g, YY[4 * bY + 2] = 255 * QY.b, YY[4 * bY + 3] = 255
           }))
         }
-        this._rampGradientsTexture = Dp.c.CreateRGBATexture(pp, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
+        this._rampGradientsTexture = BY.e.CreateRGBATexture(YY, this._rawTextureWidth, 1, this._scene, !1, !1, 1)
       }
       getRampGradients() {
         return this._rampGradients
@@ -3592,43 +3592,43 @@ export const modules = {
         this._syncRampGradientTexture()
       }
       _syncRampGradientTexture() {
-        this._rampGradients && (this._rampGradients.sort(((pp, op) => pp.gradient < op.gradient ? -1 : pp.gradient > op.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
+        this._rampGradients && (this._rampGradients.sort(((YY, QY) => YY.gradient < QY.gradient ? -1 : YY.gradient > QY.gradient ? 1 : 0)), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._createRampGradientTexture())
       }
-      addRampGradient(pp, op) {
+      addRampGradient(YY, QY) {
         this._rampGradients || (this._rampGradients = []);
-        const gp = new Zp.d(pp, op);
-        return this._rampGradients.push(gp), this._syncRampGradientTexture(), this
+        const bY = new lY.e(YY, QY);
+        return this._rampGradients.push(bY), this._syncRampGradientTexture(), this
       }
-      removeRampGradient(pp) {
-        return this._removeGradientAndTexture(pp, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
+      removeRampGradient(YY) {
+        return this._removeGradientAndTexture(YY, this._rampGradients, this._rampGradientsTexture), this._rampGradientsTexture = null, this._rampGradients && this._rampGradients.length > 0 && this._createRampGradientTexture(), this
       }
-      addColorGradient(pp, op, gp) {
-        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = ep, this._colorProcessing.process = fp);
-        const Tp = new Zp.b(pp, op, gp);
-        return this._colorGradients.push(Tp), this._colorGradients.sort(((pp, op) => pp.gradient < op.gradient ? -1 : pp.gradient > op.gradient ? 1 : 0)), this
+      addColorGradient(YY, QY, bY) {
+        this._colorGradients || (this._colorGradients = []), 0 === this._colorGradients.length && (this._colorCreation.process = TY, this._colorProcessing.process = RY);
+        const HY = new lY.b(YY, QY, bY);
+        return this._colorGradients.push(HY), this._colorGradients.sort(((YY, QY) => YY.gradient < QY.gradient ? -1 : YY.gradient > QY.gradient ? 1 : 0)), this
       }
-      removeColorGradient(pp) {
+      removeColorGradient(YY) {
         if (!this._colorGradients) return this;
-        let op = 0;
-        for (const gp of this._colorGradients) {
-          if (gp.gradient === pp) {
-            this._colorGradients.splice(op, 1);
+        let QY = 0;
+        for (const bY of this._colorGradients) {
+          if (bY.gradient === YY) {
+            this._colorGradients.splice(QY, 1);
             break
           }
-          op++
+          QY++
         }
-        return 0 === this._colorGradients.length && (this._colorCreation.process = hp, this._colorProcessing.process = Kp), this
+        return 0 === this._colorGradients.length && (this._colorCreation.process = aY, this._colorProcessing.process = SY), this
       }
       resetDrawCache() {
         if (this._drawWrappers) {
-          for (const pp of this._drawWrappers)
-            if (pp)
-              for (const op of pp) op?.dispose();
+          for (const YY of this._drawWrappers)
+            if (YY)
+              for (const QY of YY) QY?.dispose();
           this._drawWrappers = []
         }
       }
-      _fetchR(pp, op, gp, Zp, Tp) {
-        return Tp[4 * (((pp = .5 * Math.abs(pp) + .5) * gp % gp | 0) + ((op = .5 * Math.abs(op) + .5) * Zp % Zp | 0) * gp)] / 255
+      _fetchR(YY, QY, bY, lY, HY) {
+        return HY[4 * (((YY = .5 * Math.abs(YY) + .5) * bY % bY | 0) + ((QY = .5 * Math.abs(QY) + .5) * lY % lY | 0) * bY)] / 255
       }
       _reset() {
         this._resetEffect()
@@ -3638,43 +3638,43 @@ export const modules = {
       }
       _createVertexBuffers() {
         this._vertexBufferSize = this._useInstancing ? 10 : 12, this._isAnimationSheetEnabled && (this._vertexBufferSize += 1), this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexBufferSize += 3), this._useRampGradients && (this._vertexBufferSize += 4);
-        const pp = this._engine,
-          op = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData = new Float32Array(this._capacity * op), this._vertexBuffer = new Op.d(pp, this._vertexData, !0, op);
-        let gp = 0;
-        const Zp = this._vertexBuffer.createVertexBuffer(Op.i.PositionKind, gp, 3, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[Op.i.PositionKind] = Zp, gp += 3;
-        const Tp = this._vertexBuffer.createVertexBuffer(Op.i.ColorKind, gp, 4, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers[Op.i.ColorKind] = Tp, gp += 4;
-        const zp = this._vertexBuffer.createVertexBuffer("angle", gp, 1, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.angle = zp, gp += 1;
-        const Dp = this._vertexBuffer.createVertexBuffer("size", gp, 2, this._vertexBufferSize, this._useInstancing);
-        if (this._vertexBuffers.size = Dp, gp += 2, this._isAnimationSheetEnabled) {
-          const pp = this._vertexBuffer.createVertexBuffer("cellIndex", gp, 1, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.cellIndex = pp, gp += 1
+        const YY = this._engine,
+          QY = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData = new Float32Array(this._capacity * QY), this._vertexBuffer = new qY.c(YY, this._vertexData, !0, QY);
+        let bY = 0;
+        const lY = this._vertexBuffer.createVertexBuffer(qY.l.PositionKind, bY, 3, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[qY.l.PositionKind] = lY, bY += 3;
+        const HY = this._vertexBuffer.createVertexBuffer(qY.l.ColorKind, bY, 4, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers[qY.l.ColorKind] = HY, bY += 4;
+        const vY = this._vertexBuffer.createVertexBuffer("angle", bY, 1, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.angle = vY, bY += 1;
+        const BY = this._vertexBuffer.createVertexBuffer("size", bY, 2, this._vertexBufferSize, this._useInstancing);
+        if (this._vertexBuffers.size = BY, bY += 2, this._isAnimationSheetEnabled) {
+          const YY = this._vertexBuffer.createVertexBuffer("cellIndex", bY, 1, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.cellIndex = YY, bY += 1
         }
         if (!this._isBillboardBased || 8 === this.billboardMode || 9 === this.billboardMode) {
-          const pp = this._vertexBuffer.createVertexBuffer("direction", gp, 3, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.direction = pp, gp += 3
+          const YY = this._vertexBuffer.createVertexBuffer("direction", bY, 3, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.direction = YY, bY += 3
         }
         if (this._useRampGradients) {
-          const pp = this._vertexBuffer.createVertexBuffer("remapData", gp, 4, this._vertexBufferSize, this._useInstancing);
-          this._vertexBuffers.remapData = pp, gp += 4
+          const YY = this._vertexBuffer.createVertexBuffer("remapData", bY, 4, this._vertexBufferSize, this._useInstancing);
+          this._vertexBuffers.remapData = YY, bY += 4
         }
-        let ap;
+        let VY;
         if (this._useInstancing) {
-          const op = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
-          this._spriteBuffer = new Op.d(pp, op, !1, 2), ap = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
-        } else ap = this._vertexBuffer.createVertexBuffer("offset", gp, 2, this._vertexBufferSize, this._useInstancing);
-        this._vertexBuffers.offset = ap, this.resetDrawCache()
+          const QY = new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]);
+          this._spriteBuffer = new qY.c(YY, QY, !1, 2), VY = this._spriteBuffer.createVertexBuffer("offset", 0, 2)
+        } else VY = this._vertexBuffer.createVertexBuffer("offset", bY, 2, this._vertexBufferSize, this._useInstancing);
+        this._vertexBuffers.offset = VY, this.resetDrawCache()
       }
       _createIndexBuffer() {
         if (this._useInstancing) return void(this._linesIndexBufferUseInstancing = this._engine.createIndexBuffer(new Uint32Array([0, 1, 1, 3, 3, 2, 2, 0, 0, 3])));
-        const pp = [],
-          op = [];
-        let gp = 0;
-        for (let Zp = 0; Zp < this._capacity; Zp++) pp.push(gp), pp.push(gp + 1), pp.push(gp + 2), pp.push(gp), pp.push(gp + 2), pp.push(gp + 3), op.push(gp, gp + 1, gp + 1, gp + 2, gp + 2, gp + 3, gp + 3, gp, gp, gp + 3), gp += 4;
-        this._indexBuffer = this._engine.createIndexBuffer(pp), this._linesIndexBuffer = this._engine.createIndexBuffer(op)
+        const YY = [],
+          QY = [];
+        let bY = 0;
+        for (let lY = 0; lY < this._capacity; lY++) YY.push(bY), YY.push(bY + 1), YY.push(bY + 2), YY.push(bY), YY.push(bY + 2), YY.push(bY + 3), QY.push(bY, bY + 1, bY + 1, bY + 2, bY + 2, bY + 3, bY + 3, bY, bY, bY + 3), bY += 4;
+        this._indexBuffer = this._engine.createIndexBuffer(YY), this._linesIndexBuffer = this._engine.createIndexBuffer(QY)
       }
       getCapacity() {
         return this._capacity
@@ -3687,171 +3687,171 @@ export const modules = {
       }
       _preStart() {}
       start() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
         if (!this.targetStopDuration && this._hasTargetStopDurationDependantGradient()) throw "Particle system started with a targetStopDuration dependant gradient (eg. startSizeGradients) but no targetStopDuration set";
-        if (pp) return this.startDelay = pp, void setTimeout((() => {
+        if (YY) return this.startDelay = YY, void setTimeout((() => {
           this.start(0)
-        }), pp);
+        }), YY);
         if (this._started = !0, this._stopped = !1, this._actualFrame = 0, this._preStart(), this._emitRateGradients && (this._emitRateGradients.length > 0 && (this._currentEmitRateGradient = this._emitRateGradients[0], this._currentEmitRate1 = this._currentEmitRateGradient.getFactor(), this._currentEmitRate2 = this._currentEmitRate1), this._emitRateGradients.length > 1 && (this._currentEmitRate2 = this._emitRateGradients[1].getFactor())), this._startSizeGradients && (this._startSizeGradients.length > 0 && (this._currentStartSizeGradient = this._startSizeGradients[0], this._currentStartSize1 = this._currentStartSizeGradient.getFactor(), this._currentStartSize2 = this._currentStartSize1), this._startSizeGradients.length > 1 && (this._currentStartSize2 = this._startSizeGradients[1].getFactor())), this.preWarmCycles) {
           -1 !== this.emitter?.getClassName().indexOf("Mesh") && this.emitter.computeWorldMatrix(!0), this._scene?.updateTransformMatrix();
-          const pp = this.noiseTexture;
-          if (pp && pp.onGeneratedObservable) pp.onGeneratedObservable.addOnce((() => {
+          const YY = this.noiseTexture;
+          if (YY && YY.onGeneratedObservable) YY.onGeneratedObservable.addOnce((() => {
             setTimeout((() => {
-              for (let op = 0; op < this.preWarmCycles; op++) this.animate(!0), pp.render()
+              for (let QY = 0; QY < this.preWarmCycles; QY++) this.animate(!0), YY.render()
             }))
           }));
           else
-            for (let op = 0; op < this.preWarmCycles; op++) this.animate(!0)
+            for (let QY = 0; QY < this.preWarmCycles; QY++) this.animate(!0)
         }
         this.beginAnimationOnStart && this.animations && this.animations.length > 0 && this._scene && this._scene.beginAnimation(this, this.beginAnimationFrom, this.beginAnimationTo, this.beginAnimationLoop), this.onStartedObservable.notifyObservers(this)
       }
       stop() {
-        let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(pp))
+        let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this._stopped || (this.onStoppedObservable.notifyObservers(this), this._stopped = !0, this._postStop(YY))
       }
-      _postStop(pp) {}
+      _postStop(YY) {}
       reset() {
         this._stockParticles.length = 0, this._particles.length = 0
       }
-      _appendParticleVertex(pp, op, gp, Zp) {
-        let Tp = pp * this._vertexBufferSize;
-        const Op = zp.l.Gy[0].Ix(this._scene?.floatingOriginOffset || zp.r.ZeroReadOnly);
-        if (this._vertexData[Tp++] = op.position.x + this.worldOffset.x - Op.x, this._vertexData[Tp++] = op.position.y + this.worldOffset.y - Op.y, this._vertexData[Tp++] = op.position.z + this.worldOffset.z - Op.z, this._vertexData[Tp++] = op.color.r, this._vertexData[Tp++] = op.color.g, this._vertexData[Tp++] = op.color.b, this._vertexData[Tp++] = op.color.a, this._vertexData[Tp++] = op.angle, this._vertexData[Tp++] = op.scale.x * op.size, this._vertexData[Tp++] = op.scale.y * op.size, this._isAnimationSheetEnabled && (this._vertexData[Tp++] = op.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[Tp++] = op.direction.x, this._vertexData[Tp++] = op.direction.y, this._vertexData[Tp++] = op.direction.z);
-        else if (op._properties.initialDirection) {
-          let pp = op._properties.initialDirection;
-          this.isLocal && (zp.r.TransformNormalToRef(pp, this._emitterWorldMatrix, zp.l.Gy[0]), pp = zp.l.Gy[0]), 0 === pp.x && 0 === pp.z && (pp.x = .001), this._vertexData[Tp++] = pp.x, this._vertexData[Tp++] = pp.y, this._vertexData[Tp++] = pp.z
+      _appendParticleVertex(YY, QY, bY, lY) {
+        let HY = YY * this._vertexBufferSize;
+        const qY = vY.h.Rm[0].K3(this._scene?.floatingOriginOffset || vY.l.ZeroReadOnly);
+        if (this._vertexData[HY++] = QY.position.x + this.worldOffset.x - qY.x, this._vertexData[HY++] = QY.position.y + this.worldOffset.y - qY.y, this._vertexData[HY++] = QY.position.z + this.worldOffset.z - qY.z, this._vertexData[HY++] = QY.color.r, this._vertexData[HY++] = QY.color.g, this._vertexData[HY++] = QY.color.b, this._vertexData[HY++] = QY.color.a, this._vertexData[HY++] = QY.angle, this._vertexData[HY++] = QY.scale.x * QY.size, this._vertexData[HY++] = QY.scale.y * QY.size, this._isAnimationSheetEnabled && (this._vertexData[HY++] = QY.cellIndex), this._isBillboardBased) 8 !== this.billboardMode && 9 !== this.billboardMode || (this._vertexData[HY++] = QY.direction.x, this._vertexData[HY++] = QY.direction.y, this._vertexData[HY++] = QY.direction.z);
+        else if (QY._properties.initialDirection) {
+          let YY = QY._properties.initialDirection;
+          this.isLocal && (vY.l.TransformNormalToRef(YY, this._emitterWorldMatrix, vY.h.Rm[0]), YY = vY.h.Rm[0]), 0 === YY.x && 0 === YY.z && (YY.x = .001), this._vertexData[HY++] = YY.x, this._vertexData[HY++] = YY.y, this._vertexData[HY++] = YY.z
         } else {
-          let pp = op.direction;
-          this.isLocal && (zp.r.TransformNormalToRef(pp, this._emitterWorldMatrix, zp.l.Gy[0]), pp = zp.l.Gy[0]), 0 === pp.x && 0 === pp.z && (pp.x = .001), this._vertexData[Tp++] = pp.x, this._vertexData[Tp++] = pp.y, this._vertexData[Tp++] = pp.z
+          let YY = QY.direction;
+          this.isLocal && (vY.l.TransformNormalToRef(YY, this._emitterWorldMatrix, vY.h.Rm[0]), YY = vY.h.Rm[0]), 0 === YY.x && 0 === YY.z && (YY.x = .001), this._vertexData[HY++] = YY.x, this._vertexData[HY++] = YY.y, this._vertexData[HY++] = YY.z
         }
-        this._useRampGradients && op.remapData && (this._vertexData[Tp++] = op.remapData.x, this._vertexData[Tp++] = op.remapData.y, this._vertexData[Tp++] = op.remapData.z, this._vertexData[Tp++] = op.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === gp ? gp = this._epsilon : 1 === gp && (gp = 1 - this._epsilon), 0 === Zp ? Zp = this._epsilon : 1 === Zp && (Zp = 1 - this._epsilon)), this._vertexData[Tp++] = gp, this._vertexData[Tp] = Zp)
+        this._useRampGradients && QY.remapData && (this._vertexData[HY++] = QY.remapData.x, this._vertexData[HY++] = QY.remapData.y, this._vertexData[HY++] = QY.remapData.z, this._vertexData[HY++] = QY.remapData.w), this._useInstancing || (this._isAnimationSheetEnabled && (0 === bY ? bY = this._epsilon : 1 === bY && (bY = 1 - this._epsilon), 0 === lY ? lY = this._epsilon : 1 === lY && (lY = 1 - this._epsilon)), this._vertexData[HY++] = bY, this._vertexData[HY] = lY)
       }
-      _prepareParticle(pp) {}
-      _createNewOnes(pp) {
-        let op;
-        for (let gp = 0; gp < pp && this._particles.length !== this._capacity; gp++) {
-          op = this._createParticle(), this._particles.push(op);
-          let pp = this._createQueueStart;
-          for (; pp;) pp.process(op, this), pp = pp.nextItem;
-          op._inheritParticleInfoToSubEmitters()
+      _prepareParticle(YY) {}
+      _createNewOnes(YY) {
+        let QY;
+        for (let bY = 0; bY < YY && this._particles.length !== this._capacity; bY++) {
+          QY = this._createParticle(), this._particles.push(QY);
+          let YY = this._createQueueStart;
+          for (; YY;) YY.process(QY, this), YY = YY.nextItem;
+          QY._inheritParticleInfoToSubEmitters()
         }
       }
-      _update(pp) {
+      _update(YY) {
         if (this._alive = this._particles.length > 0, this.emitter.position) {
-          const pp = this.emitter;
-          this._emitterWorldMatrix = pp.getWorldMatrix()
+          const YY = this.emitter;
+          this._emitterWorldMatrix = YY.getWorldMatrix()
         } else {
-          const pp = this.emitter;
-          this._emitterWorldMatrix = zp.c.Translation(pp.x, pp.y, pp.z)
+          const YY = this.emitter;
+          this._emitterWorldMatrix = vY.d.Translation(YY.x, YY.y, YY.z)
         }
-        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(pp)
+        this._emitterWorldMatrix.invertToRef(this._emitterInverseWorldMatrix), this.updateFunction(this._particles), this._createNewOnes(YY)
       }
       static _GetAttributeNamesOrOptions() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Zp = [Op.i.PositionKind, Op.i.ColorKind, "angle", "offset", "size"];
-        return pp && Zp.push("cellIndex"), op || Zp.push("direction"), gp && Zp.push("remapData"), Zp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const lY = [qY.l.PositionKind, qY.l.ColorKind, "angle", "offset", "size"];
+        return YY && lY.push("cellIndex"), QY || lY.push("direction"), bY && lY.push("remapData"), lY
       }
       static _GetEffectCreationOptions() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Zp = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
-        return (0, xp.c)(Zp), pp && Zp.push("particlesInfos"), op && Zp.push("logarithmicDepthConstant"), gp && (Zp.push("vFogInfos"), Zp.push("vFogColor")), Zp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const lY = ["invView", "view", "projection", "textureMask", "translationPivot", "eyePosition"];
+        return (0, sY.e)(lY), YY && lY.push("particlesInfos"), QY && lY.push("logarithmicDepthConstant"), bY && (lY.push("vFogInfos"), lY.push("vFogColor")), lY
       }
-      fillDefines(pp, op) {
-        let gp = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        if (this._scene && ((0, xp.l)(this, this._scene, pp), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && pp.push("#define FOG")), this._isAnimationSheetEnabled && pp.push("#define ANIMATESHEET"), this.useLogarithmicDepth && pp.push("#define LOGARITHMICDEPTH"), op === Rp.BLENDMODE_MULTIPLY && pp.push("#define BLENDMULTIPLYMODE"), this.isLocal && pp.push("#define LOCAL"), this._useRampGradients && pp.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (pp.push("#define BILLBOARD"), this.billboardMode) {
+      fillDefines(YY, QY) {
+        let bY = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        if (this._scene && ((0, sY.j)(this, this._scene, YY), this.applyFog && this._scene.fogEnabled && 0 !== this._scene.fogMode && YY.push("#define FOG")), this._isAnimationSheetEnabled && YY.push("#define ANIMATESHEET"), this.useLogarithmicDepth && YY.push("#define LOGARITHMICDEPTH"), QY === mY.BLENDMODE_MULTIPLY && YY.push("#define BLENDMULTIPLYMODE"), this.isLocal && YY.push("#define LOCAL"), this._useRampGradients && YY.push("#define RAMPGRADIENT"), this._isBillboardBased) switch (YY.push("#define BILLBOARD"), this.billboardMode) {
           case 2:
-            pp.push("#define BILLBOARDY");
+            YY.push("#define BILLBOARDY");
             break;
           case 8:
           case 9:
-            pp.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && pp.push("#define BILLBOARDSTRETCHED_LOCAL");
+            YY.push("#define BILLBOARDSTRETCHED"), 9 === this.billboardMode && YY.push("#define BILLBOARDSTRETCHED_LOCAL");
             break;
           case 7:
-            pp.push("#define BILLBOARDMODE_ALL")
+            YY.push("#define BILLBOARDMODE_ALL")
         }
-        gp && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), pp.push(this._imageProcessingConfigurationDefines.toString()))
+        bY && this._imageProcessingConfiguration && (this._imageProcessingConfiguration.prepareDefines(this._imageProcessingConfigurationDefines), YY.push(this._imageProcessingConfigurationDefines.toString()))
       }
-      fillUniformsAttributesAndSamplerNames(pp, op, gp) {
-        op.push(...Wo._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), pp.push(...Wo._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), gp.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, Ep.f)(pp, this._imageProcessingConfigurationDefines), (0, Ep.e)(gp, this._imageProcessingConfigurationDefines))
+      fillUniformsAttributesAndSamplerNames(YY, QY, bY) {
+        QY.push(...zQ._GetAttributeNamesOrOptions(this._isAnimationSheetEnabled, this._isBillboardBased && 8 !== this.billboardMode && 9 !== this.billboardMode, this._useRampGradients)), YY.push(...zQ._GetEffectCreationOptions(this._isAnimationSheetEnabled, this.useLogarithmicDepth, this.applyFog)), bY.push("diffuseSampler", "rampSampler"), this._imageProcessingConfiguration && ((0, MY.e)(YY, this._imageProcessingConfigurationDefines), (0, MY.c)(bY, this._imageProcessingConfigurationDefines))
       }
-      _getWrapper(pp) {
-        var op;
-        const gp = this._getCustomDrawWrapper(pp);
-        if (gp?.effect) return gp;
-        const Zp = [];
-        this.fillDefines(Zp, pp);
-        const zp = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          Op = mo.d._PrepareStringDefines(zp, Zp),
-          Dp = Op ? mo.d.GetConfiguration(zp) : void 0;
-        let ap = this._drawWrappers[zp];
-        ap || (ap = this._drawWrappers[zp] = [], 0 === zp || this._renderPassObserver || (this._renderPassObserver = ((op = this._engine)._onReleaseRenderPassObservable ?? (op._onReleaseRenderPassObservable = new Tp.d)).add((pp => {
-          const op = this._drawWrappers[pp];
-          if (op) {
-            for (const pp of op) pp?.dispose();
-            delete this._drawWrappers[pp]
+      _getWrapper(YY) {
+        var QY;
+        const bY = this._getCustomDrawWrapper(YY);
+        if (bY?.effect) return bY;
+        const lY = [];
+        this.fillDefines(lY, YY);
+        const vY = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          qY = gQ.e._PrepareStringDefines(vY, lY),
+          BY = qY ? gQ.e.GetConfiguration(vY) : void 0;
+        let VY = this._drawWrappers[vY];
+        VY || (VY = this._drawWrappers[vY] = [], 0 === vY || this._renderPassObserver || (this._renderPassObserver = ((QY = this._engine)._onReleaseRenderPassObservable ?? (QY._onReleaseRenderPassObservable = new HY.d)).add((YY => {
+          const QY = this._drawWrappers[YY];
+          if (QY) {
+            for (const YY of QY) YY?.dispose();
+            delete this._drawWrappers[YY]
           }
         }))));
-        let Bp = ap[pp];
-        Bp || (Bp = new Yp.b(this._engine), Bp.drawContext && (Bp.drawContext.useInstancing = this._useInstancing), ap[pp] = Bp);
-        const Ip = Zp.join("\n");
-        if (Bp.defines !== Ip) {
-          const pp = [],
-            op = [],
-            gp = [];
-          this.fillUniformsAttributesAndSamplerNames(op, pp, gp), Op && (op.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== Dp?.defines.PREPASS_LOCAL_POSITION_INDEX && op.push("inverseEmitterWM", "geometryWorldOffset")), Bp.setEffect(this._engine.createEffect("particles", {
-            attributes: pp,
-            uniformsNames: op,
-            samplers: gp,
-            defines: Ip,
+        let yY = VY[YY];
+        yY || (yY = new IY.b(this._engine), yY.drawContext && (yY.drawContext.useInstancing = this._useInstancing), VY[YY] = yY);
+        const pY = lY.join("\n");
+        if (yY.defines !== pY) {
+          const YY = [],
+            QY = [],
+            bY = [];
+          this.fillUniformsAttributesAndSamplerNames(QY, YY, bY), qY && (QY.push("cameraInfo", "objectId", "meshBlendTag", "geometryZeroAlphaDiscard"), this.isLocal && void 0 !== BY?.defines.PREPASS_LOCAL_POSITION_INDEX && QY.push("inverseEmitterWM", "geometryWorldOffset")), yY.setEffect(this._engine.createEffect("particles", {
+            attributes: YY,
+            uniformsNames: QY,
+            samplers: bY,
+            defines: pY,
             shaderLanguage: this._shaderLanguage,
-            multiTarget: Op,
-            indexParameters: Op ? {
-              buffersCount: Dp?._mrtCount ?? 0
+            multiTarget: qY,
+            indexParameters: qY ? {
+              buffersCount: BY?._mrtCount ?? 0
             } : void 0
-          }, this._engine), Ip)
+          }, this._engine), pY)
         }
-        return Bp
+        return yY
       }
-      _bindGeometryRendering(pp) {
-        const op = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
-          gp = mo.d.GetConfiguration(op);
-        if (!gp?._defines) return;
-        pp.setFloat("objectId", 0), pp.setInt("meshBlendTag", 0);
-        const Zp = this._scene?.activeCamera;
-        if (pp.setFloat2("cameraInfo", Zp?.minZ ?? 0, Zp?.maxZ ?? 1), this.isLocal && void 0 !== gp.defines.PREPASS_LOCAL_POSITION_INDEX) {
-          pp.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
-          const op = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || zp.r.ZeroReadOnly, zp.l.Gy[0]);
-          pp.setVector3("geometryWorldOffset", op)
+      _bindGeometryRendering(YY) {
+        const QY = this._engine._features.supportRenderPasses ? this._engine.currentRenderPassId : 0,
+          bY = gQ.e.GetConfiguration(QY);
+        if (!bY?._defines) return;
+        YY.setFloat("objectId", 0), YY.setInt("meshBlendTag", 0);
+        const lY = this._scene?.activeCamera;
+        if (YY.setFloat2("cameraInfo", lY?.minZ ?? 0, lY?.maxZ ?? 1), this.isLocal && void 0 !== bY.defines.PREPASS_LOCAL_POSITION_INDEX) {
+          YY.setMatrix("inverseEmitterWM", this._emitterInverseWorldMatrix);
+          const QY = this.worldOffset.subtractToRef(this._scene?.floatingOriginOffset || vY.l.ZeroReadOnly, vY.h.Rm[0]);
+          YY.setVector3("geometryWorldOffset", QY)
         }
       }
       animate() {
-        let pp, op = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let YY, QY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this._started && !this.paused) {
-          if (!op && this._scene) {
+          if (!QY && this._scene) {
             if (!this.isReady()) return;
             if (this._currentRenderId === this._scene.getFrameId()) return;
             this._currentRenderId = this._scene.getFrameId()
           }
-          if (this._scaledUpdateSpeed = this.updateSpeed * (op ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) pp = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
+          if (this._scaledUpdateSpeed = this.updateSpeed * (QY ? this.preWarmStepOffset : this._scene?.getAnimationRatio() || 1), this.manualEmitCount > -1) YY = this.manualEmitCount, this._newPartsExcess = 0, this.manualEmitCount = 0;
           else {
-            const op = this._calculateEmitRate();
-            pp = op * this._scaledUpdateSpeed | 0, this._newPartsExcess += op * this._scaledUpdateSpeed - pp
+            const QY = this._calculateEmitRate();
+            YY = QY * this._scaledUpdateSpeed | 0, this._newPartsExcess += QY * this._scaledUpdateSpeed - YY
           }
-          if (this._newPartsExcess > 1 && (pp += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? pp = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(pp), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !op) {
-            let pp = 0;
-            for (let op = 0; op < this._particles.length; op++) {
-              const gp = this._particles[op];
-              this._appendParticleVertices(pp, gp), pp += this._useInstancing ? 1 : 4
+          if (this._newPartsExcess > 1 && (YY += this._newPartsExcess | 0, this._newPartsExcess -= this._newPartsExcess | 0), this._alive = !1, this._stopped ? YY = 0 : (this._actualFrame += this._scaledUpdateSpeed, this.targetStopDuration && this._actualFrame >= this.targetStopDuration && this.stop()), this._update(YY), this._stopped && (this._alive || (this._started = !1, this.onAnimationEnd && this.onAnimationEnd(), this.disposeOnStop && this._scene && this._scene._toBeDisposed.push(this))), !QY) {
+            let YY = 0;
+            for (let QY = 0; QY < this._particles.length; QY++) {
+              const bY = this._particles[QY];
+              this._appendParticleVertices(YY, bY), YY += this._useInstancing ? 1 : 4
             }
             if (this._vertexBuffer)
               if (this._useFixedCapacityForSnapshot) {
-                const pp = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
-                  op = this._particles.length;
-                op < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, op * pp, this._fixedCapacityHighWaterMark * pp), this._fixedCapacityHighWaterMark = op, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+                const YY = this._vertexBufferSize * (this._useInstancing ? 1 : 4),
+                  QY = this._particles.length;
+                QY < this._fixedCapacityHighWaterMark && this._vertexData.fill(0, QY * YY, this._fixedCapacityHighWaterMark * YY), this._fixedCapacityHighWaterMark = QY, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
               } else this._vertexBuffer.updateDirectly(this._vertexData, 0, this._particles.length)
           }
           0 === this.manualEmitCount && this.disposeOnStop && this.stop()
@@ -3862,151 +3862,151 @@ export const modules = {
       }
       _clearFixedCapacitySnapshotData() {
         if (!this._useFixedCapacityForSnapshot || !this._vertexBuffer || 0 === this._fixedCapacityHighWaterMark) return;
-        const pp = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
-        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * pp), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
+        const YY = this._vertexBufferSize * (this._useInstancing ? 1 : 4);
+        this._vertexData.fill(0, 0, this._fixedCapacityHighWaterMark * YY), this._fixedCapacityHighWaterMark = 0, this._vertexBuffer.updateDirectly(this._vertexData, 0, this._capacity)
       }
       _calculateEmitRate() {
-        let pp = this.emitRate;
+        let YY = this.emitRate;
         if (this._emitRateGradients && this._emitRateGradients.length > 0 && this.targetStopDuration) {
-          const op = this._actualFrame / this.targetStopDuration;
-          Zp.g.GetCurrentGradient(op, this._emitRateGradients, ((op, gp, Zp) => {
-            op !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = gp.getFactor(), this._currentEmitRateGradient = op), pp = (0, jp.k)(this._currentEmitRate1, this._currentEmitRate2, Zp)
+          const QY = this._actualFrame / this.targetStopDuration;
+          lY.k.GetCurrentGradient(QY, this._emitRateGradients, ((QY, bY, lY) => {
+            QY !== this._currentEmitRateGradient && (this._currentEmitRate1 = this._currentEmitRate2, this._currentEmitRate2 = bY.getFactor(), this._currentEmitRateGradient = QY), YY = (0, CY.n)(this._currentEmitRate1, this._currentEmitRate2, lY)
           }))
         }
-        return pp
+        return YY
       }
-      _appendParticleVertices(pp, op) {
-        this._appendParticleVertex(pp++, op, 0, 0), this._useInstancing || (this._appendParticleVertex(pp++, op, 1, 0), this._appendParticleVertex(pp++, op, 1, 1), this._appendParticleVertex(pp, op, 0, 1))
+      _appendParticleVertices(YY, QY) {
+        this._appendParticleVertex(YY++, QY, 0, 0), this._useInstancing || (this._appendParticleVertex(YY++, QY, 1, 0), this._appendParticleVertex(YY++, QY, 1, 1), this._appendParticleVertex(YY, QY, 0, 1))
       }
       rebuild() {
         this._engine.getCaps().vertexArrayObject && (this._vertexArrayObject = null), this._createIndexBuffer(), this._spriteBuffer?._rebuild(), this._createVertexBuffers(), this.resetDrawCache()
       }
       async _initShaderSourceAsync() {
-        this._engine.isWebGPU && !Wo.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([gp.e(386).then((() => gp(67788))), gp.e(381).then((() => gp(67790)))])) : await Promise.all([gp.e(376).then((() => gp(67796))), Promise.all([gp.e(371), gp.e(708)]).then((() => gp(67800)))]), this._shadersLoaded = !0
+        this._engine.isWebGPU && !zQ.ForceGLSL ? (this._shaderLanguage = 1, await Promise.all([bY.e(386).then((() => bY(68216))), bY.e(381).then((() => bY(68220)))])) : await Promise.all([bY.e(376).then((() => bY(68228))), Promise.all([bY.e(371), bY.e(708)]).then((() => bY(68231)))]), this._shadersLoaded = !0
       }
       isReady() {
         if (!this._shadersLoaded) return !1;
         if (!this.emitter || this._imageProcessingConfiguration && !this._imageProcessingConfiguration.isReady() || !this.particleTexture || !this.particleTexture.isReady()) return !1;
-        if (this.blendMode !== Rp.BLENDMODE_MULTIPLYADD) {
+        if (this.blendMode !== mY.BLENDMODE_MULTIPLYADD) {
           if (!this._getWrapper(this.blendMode).effect.isReady()) return !1
         } else {
-          if (!this._getWrapper(Rp.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
-          if (!this._getWrapper(Rp.BLENDMODE_ADD).effect.isReady()) return !1
+          if (!this._getWrapper(mY.BLENDMODE_MULTIPLY).effect.isReady()) return !1;
+          if (!this._getWrapper(mY.BLENDMODE_ADD).effect.isReady()) return !1
         }
         return !0
       }
-      _render(pp) {
-        const op = this._getWrapper(pp),
-          gp = op.effect,
-          Zp = this._engine;
-        Zp.enableEffect(op);
-        const Tp = this.defaultViewMatrix ?? this._scene.getViewMatrix();
-        gp.setTexture("diffuseSampler", this.particleTexture), gp.setMatrix("view", Tp);
-        const Op = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
-        if (gp.setMatrix("projection", Op), this._isAnimationSheetEnabled && this.particleTexture) {
-          const pp = this.particleTexture.getBaseSize();
-          gp.setFloat3("particlesInfos", this.spriteCellWidth / pp.width, this.spriteCellHeight / pp.height, this.spriteCellWidth / pp.width)
+      _render(YY) {
+        const QY = this._getWrapper(YY),
+          bY = QY.effect,
+          lY = this._engine;
+        lY.enableEffect(QY);
+        const HY = this.defaultViewMatrix ?? this._scene.getViewMatrix();
+        bY.setTexture("diffuseSampler", this.particleTexture), bY.setMatrix("view", HY);
+        const qY = this.defaultProjectionMatrix ?? this._scene.getProjectionMatrix();
+        if (bY.setMatrix("projection", qY), this._isAnimationSheetEnabled && this.particleTexture) {
+          const YY = this.particleTexture.getBaseSize();
+          bY.setFloat3("particlesInfos", this.spriteCellWidth / YY.width, this.spriteCellHeight / YY.height, this.spriteCellWidth / YY.width)
         }
-        if (gp.setVector2("translationPivot", this.translationPivot), gp.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
-          const pp = this._scene.activeCamera;
-          gp.setVector3("eyePosition", pp.globalPosition)
+        if (bY.setVector2("translationPivot", this.translationPivot), bY.setFloat4("textureMask", this.textureMask.r, this.textureMask.g, this.textureMask.b, this.textureMask.a), this._isBillboardBased && this._scene) {
+          const YY = this._scene.activeCamera;
+          bY.setVector3("eyePosition", YY.globalPosition)
         }
-        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), gp.setTexture("rampSampler", this._rampGradientsTexture));
-        const Dp = gp.defines;
-        this._scene && ((0, xp.f)(gp, this, this._scene), this.applyFog && (0, Qp.l)(this._scene, void 0, gp)), Dp.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (Tp.invertToRef(zp.l.Matrix[0]), gp.setMatrix("invView", zp.l.Matrix[0])), gp._multiTarget && this._bindGeometryRendering(gp), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? Zp.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, gp) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, gp)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? Zp.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, gp) : Zp.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, gp), this.useLogarithmicDepth && this._scene && (0, Qp.p)(Dp, gp, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(gp), this._setEngineBasedOnBlendMode(pp), gp._multiTarget && mo.d._BindZeroAlphaDiscard(Zp, gp);
-        let ap = !1;
+        this._rampGradientsTexture && (this._rampGradients && this._rampGradients.length || (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), bY.setTexture("rampSampler", this._rampGradientsTexture));
+        const BY = bY.defines;
+        this._scene && ((0, sY.f)(bY, this, this._scene), this.applyFog && (0, nY.h)(this._scene, void 0, bY)), BY.indexOf("#define BILLBOARDMODE_ALL") >= 0 && (HY.invertToRef(vY.h.Matrix[0]), bY.setMatrix("invView", vY.h.Matrix[0])), bY._multiTarget && this._bindGeometryRendering(bY), void 0 !== this._vertexArrayObject ? this._scene?.forceWireframe ? lY.bindBuffers(this._vertexBuffers, this._linesIndexBufferUseInstancing, bY) : (this._vertexArrayObject || (this._vertexArrayObject = this._engine.recordVertexArrayObject(this._vertexBuffers, this._indexBuffer, bY)), this._engine.bindVertexArrayObject(this._vertexArrayObject, this._indexBuffer)) : this._indexBuffer ? lY.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBuffer : this._indexBuffer, bY) : lY.bindBuffers(this._vertexBuffers, this._scene?.forceWireframe ? this._linesIndexBufferUseInstancing : null, bY), this.useLogarithmicDepth && this._scene && (0, nY.r)(BY, bY, this._scene), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(bY), this._setEngineBasedOnBlendMode(YY), bY._multiTarget && gQ.e._BindZeroAlphaDiscard(lY, bY);
+        let VY = !1;
         try {
-          mo.d._BindAttachmentsForEffect(Zp, gp) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(gp), this._useInstancing ? this._scene?.forceWireframe ? Zp.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : Zp.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? Zp.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : Zp.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), ap = !0)
+          gQ.e._BindAttachmentsForEffect(lY, bY) && (this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.notifyObservers(bY), this._useInstancing ? this._scene?.forceWireframe ? lY.drawElementsType(6, 0, 10, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : lY.drawArraysType(7, 0, 4, this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length) : this._scene?.forceWireframe ? lY.drawElementsType(1, 0, 10 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)) : lY.drawElementsType(0, 0, 6 * (this._useFixedCapacityForSnapshot ? this._capacity : this._particles.length)), VY = !0)
         } finally {
-          mo.d._RestoreAttachments(Zp)
+          gQ.e._RestoreAttachments(lY)
         }
-        return ap ? this._particles.length : 0
+        return VY ? this._particles.length : 0
       }
       render() {
         if (!this.isReady() || !this._particles.length && !this._useFixedCapacityForSnapshot) return 0;
-        const pp = this._engine;
-        let op;
-        return pp.setState && (pp.setState(!1), this.forceDepthWrite && pp.setDepthWrite(!0)), op = this.blendMode === Rp.BLENDMODE_MULTIPLYADD ? this._render(Rp.BLENDMODE_MULTIPLY) + this._render(Rp.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), op
+        const YY = this._engine;
+        let QY;
+        return YY.setState && (YY.setState(!1), this.forceDepthWrite && YY.setDepthWrite(!0)), QY = this.blendMode === mY.BLENDMODE_MULTIPLYADD ? this._render(mY.BLENDMODE_MULTIPLY) + this._render(mY.BLENDMODE_ADD) : this._render(this.blendMode), this._engine.unbindInstanceAttributes(), this._engine.setAlphaMode(0), QY
       }
       _onDispose() {}
       dispose() {
-        let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), pp && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), pp && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(op, gp), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
-          const pp = this._scene.gJ.indexOf(this);
-          pp > -1 && this._scene.gJ.splice(pp, 1), this._scene._activeParticleSystems.dispose()
+        let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this._engine._onReleaseRenderPassObservable?.remove(this._renderPassObserver), this._renderPassObserver = null, this.resetDrawCache(), this._vertexBuffer && (this._vertexBuffer.dispose(), this._vertexBuffer = null), this._spriteBuffer && (this._spriteBuffer.dispose(), this._spriteBuffer = null), this._indexBuffer && (this._engine._releaseBuffer(this._indexBuffer), this._indexBuffer = null), this._linesIndexBuffer && (this._engine._releaseBuffer(this._linesIndexBuffer), this._linesIndexBuffer = null), this._linesIndexBufferUseInstancing && (this._engine._releaseBuffer(this._linesIndexBufferUseInstancing), this._linesIndexBufferUseInstancing = null), this._vertexArrayObject && (this._engine.releaseVertexArrayObject(this._vertexArrayObject), this._vertexArrayObject = null), YY && this.particleTexture && (this.particleTexture.dispose(), this.particleTexture = null), YY && this.noiseTexture && (this.noiseTexture.dispose(), this.noiseTexture = null), this._rampGradientsTexture && (this._rampGradientsTexture.dispose(), this._rampGradientsTexture = null), this._onDispose(QY, bY), this._onBeforeDrawParticlesObservable && this._onBeforeDrawParticlesObservable.clear(), this._scene) {
+          const YY = this._scene.mw.indexOf(this);
+          YY > -1 && this._scene.mw.splice(YY, 1), this._scene._activeParticleSystems.dispose()
         }
-        this.NK.notifyObservers(this), this.NK.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
+        this.h_.notifyObservers(this), this.h_.clear(), this.onStoppedObservable.clear(), this.onStartedObservable.clear(), this.reset(), this._isDisposed = !0
       }
     }
-    Wo.ForceGLSL = !1;
-    var co, Go = gp(42347);
-    ! function(pp) {
-      pp[pp.ATTACHED = 0] = "ATTACHED", pp[pp.END = 1] = "END"
-    }(co || (co = {}));
-    class wo {
-      constructor(pp) {
-        if (this.particleSystem = pp, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !pp.emitter || !pp.emitter.dispose) {
-          const op = (0, Go.e)("BABYLON.AbstractMesh");
-          pp.emitter = new op("SubemitterSystemEmitter", pp.rK()), pp._disposeEmitterOnDispose = !0
+    zQ.ForceGLSL = !1;
+    var iQ, uQ = bY(42601);
+    ! function(YY) {
+      YY[YY.ATTACHED = 0] = "ATTACHED", YY[YY.END = 1] = "END"
+    }(iQ || (iQ = {}));
+    class OQ {
+      constructor(YY) {
+        if (this.particleSystem = YY, this.type = 1, this.inheritDirection = !1, this.inheritedVelocityAmount = 0, !YY.emitter || !YY.emitter.dispose) {
+          const QY = (0, uQ.d)("BABYLON.AbstractMesh");
+          YY.emitter = new QY("SubemitterSystemEmitter", YY.F_()), YY._disposeEmitterOnDispose = !0
         }
       }
       clone() {
-        let pp = this.particleSystem.emitter;
-        if (pp) {
-          if (pp instanceof zp.r) pp = pp.clone();
-          else if (-1 !== pp.getClassName().indexOf("Mesh")) {
-            pp = new((0, Go.e)("BABYLON.Mesh"))("", pp.rK()), pp.isVisible = !1
+        let YY = this.particleSystem.emitter;
+        if (YY) {
+          if (YY instanceof vY.l) YY = YY.clone();
+          else if (-1 !== YY.getClassName().indexOf("Mesh")) {
+            YY = new((0, uQ.d)("BABYLON.Mesh"))("", YY.F_()), YY.isVisible = !1
           }
-        } else pp = new zp.r;
-        const op = new wo(this.particleSystem.clone(this.particleSystem.name, pp));
-        return op.particleSystem.name += "Clone", op.type = this.type, op.inheritDirection = this.inheritDirection, op.inheritedVelocityAmount = this.inheritedVelocityAmount, op.particleSystem._disposeEmitterOnDispose = !0, op.particleSystem.disposeOnStop = !0, op
+        } else YY = new vY.l;
+        const QY = new OQ(this.particleSystem.clone(this.particleSystem.name, YY));
+        return QY.particleSystem.name += "Clone", QY.type = this.type, QY.inheritDirection = this.inheritDirection, QY.inheritedVelocityAmount = this.inheritedVelocityAmount, QY.particleSystem._disposeEmitterOnDispose = !0, QY.particleSystem.disposeOnStop = !0, QY
       }
       serialize() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const op = {};
-        return op.type = this.type, op.inheritDirection = this.inheritDirection, op.inheritedVelocityAmount = this.inheritedVelocityAmount, op.particleSystem = this.particleSystem.serialize(pp), op
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const QY = {};
+        return QY.type = this.type, QY.inheritDirection = this.inheritDirection, QY.inheritedVelocityAmount = this.inheritedVelocityAmount, QY.particleSystem = this.particleSystem.serialize(YY), QY
       }
-      static _ParseParticleSystem(pp, op, gp) {
-        throw (0, cp.h)("ParseParticle")
+      static _ParseParticleSystem(YY, QY, bY) {
+        throw (0, WY.g)("ParseParticle")
       }
-      static Parse(pp, op, gp) {
-        const Zp = pp.particleSystem,
-          Tp = new wo(wo._ParseParticleSystem(Zp, op, gp, !0));
-        return Tp.type = pp.type, Tp.inheritDirection = pp.inheritDirection, Tp.inheritedVelocityAmount = pp.inheritedVelocityAmount, Tp.particleSystem._isSubEmitter = !0, Tp
+      static Parse(YY, QY, bY) {
+        const lY = YY.particleSystem,
+          HY = new OQ(OQ._ParseParticleSystem(lY, QY, bY, !0));
+        return HY.type = YY.type, HY.inheritDirection = YY.inheritDirection, HY.inheritedVelocityAmount = YY.inheritedVelocityAmount, HY.particleSystem._isSubEmitter = !0, HY
       }
       dispose() {
         this.particleSystem.dispose()
       }
     }
-    var Po = gp(42199),
-      Ho = gp(42378);
-    const uo = () => {};
-    class Yo {
+    var WQ = bY(42493),
+      tQ = bY(42642);
+    const EQ = () => {};
+    class UQ {
       constructor() {
-        this.particlePositionGenerator = uo, this.particleDestinationGenerator = uo, this.particleDirectionGenerator = uo
+        this.particlePositionGenerator = EQ, this.particleDestinationGenerator = EQ, this.particleDirectionGenerator = EQ
       }
-      startDirectionFunction(pp, op, gp, Zp) {
-        const Tp = zp.l.Gy[0];
-        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== uo) this.particleDirectionGenerator(-1, gp, Tp);
-        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== uo) {
-          this.particleDestinationGenerator(-1, gp, Tp);
-          const pp = zp.l.Gy[1];
-          Tp.subtractToRef(gp.position, pp), pp.scaleToRef(1 / gp.lifeTime, Tp)
-        } else Tp.set(0, 0, 0);
-        Zp ? op.Ix(Tp) : zp.r.TransformNormalToRef(Tp, pp, op)
+      startDirectionFunction(YY, QY, bY, lY) {
+        const HY = vY.h.Rm[0];
+        if (this.particleDirectionGenerator && this.particleDirectionGenerator !== EQ) this.particleDirectionGenerator(-1, bY, HY);
+        else if (this.particleDestinationGenerator && this.particleDestinationGenerator !== EQ) {
+          this.particleDestinationGenerator(-1, bY, HY);
+          const YY = vY.h.Rm[1];
+          HY.subtractToRef(bY.position, YY), YY.scaleToRef(1 / bY.lifeTime, HY)
+        } else HY.set(0, 0, 0);
+        lY ? QY.K3(HY) : vY.l.TransformNormalToRef(HY, YY, QY)
       }
-      startPositionFunction(pp, op, gp, Zp) {
-        const Tp = zp.l.Gy[0];
-        this.particlePositionGenerator && this.particlePositionGenerator !== uo ? this.particlePositionGenerator(-1, gp, Tp) : Tp.set(0, 0, 0), Zp ? op.Ix(Tp) : zp.r.TransformCoordinatesToRef(Tp, pp, op)
+      startPositionFunction(YY, QY, bY, lY) {
+        const HY = vY.h.Rm[0];
+        this.particlePositionGenerator && this.particlePositionGenerator !== EQ ? this.particlePositionGenerator(-1, bY, HY) : HY.set(0, 0, 0), lY ? QY.K3(HY) : vY.l.TransformCoordinatesToRef(HY, YY, QY)
       }
       clone() {
-        const pp = new Yo;
-        return bp.b.DeepCopy(this, pp), pp
+        const YY = new UQ;
+        return fY.e.DeepCopy(this, YY), YY
       }
-      applyToShader(pp) {}
-      buildUniformLayout(pp) {}
+      applyToShader(YY) {}
+      buildUniformLayout(YY) {}
       getEffectDefines() {
         return "#define CUSTOMEMITTER"
       }
@@ -4014,42 +4014,42 @@ export const modules = {
         return "CustomParticleEmitter"
       }
       serialize() {
-        const pp = {};
-        return pp.type = this.getClassName(), pp.particlePositionGenerator = this.particlePositionGenerator, pp.particleDestinationGenerator = this.particleDestinationGenerator, pp
+        const YY = {};
+        return YY.type = this.getClassName(), YY.particlePositionGenerator = this.particlePositionGenerator, YY.particleDestinationGenerator = this.particleDestinationGenerator, YY
       }
-      parse(pp) {
-        pp.particlePositionGenerator && (this.particlePositionGenerator = pp.particlePositionGenerator), pp.particleDestinationGenerator && (this.particleDestinationGenerator = pp.particleDestinationGenerator)
+      parse(YY) {
+        YY.particlePositionGenerator && (this.particlePositionGenerator = YY.particlePositionGenerator), YY.particleDestinationGenerator && (this.particleDestinationGenerator = YY.particleDestinationGenerator)
       }
     }
-    const xo = zp.r.Zero(),
-      Qo = zp.r.Zero(),
-      Eo = zp.r.Zero();
-    class ho {
+    const NQ = vY.l.Zero(),
+      IQ = vY.l.Zero(),
+      sQ = vY.l.Zero();
+    class nQ {
       constructor() {
-        this.strength = 0, this.position = zp.r.Zero()
+        this.strength = 0, this.position = vY.l.Zero()
       }
-      _processParticle(pp, op) {
-        this.position.subtractToRef(pp.position, xo);
-        const gp = xo.lengthSquared() + 1;
-        xo.normalize().scaleToRef(this.strength / gp, Qo), Qo.scaleToRef(op._tempScaledUpdateSpeed, Eo), pp.direction.addInPlace(Eo)
+      _processParticle(YY, QY) {
+        this.position.subtractToRef(YY.position, NQ);
+        const bY = NQ.lengthSquared() + 1;
+        NQ.normalize().scaleToRef(this.strength / bY, IQ), IQ.scaleToRef(QY._tempScaledUpdateSpeed, sQ), YY.direction.addInPlace(sQ)
       }
       serialize() {
         return {
-          position: this.position.Dgp(),
+          position: this.position.nbY(),
           strength: this.strength
         }
       }
     }
-    const to = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
-    class eo extends Wo {
+    const MQ = ["level", "hasAlpha", "getAlphaFromRGB", "gammaSpace", "coordinatesIndex", "coordinatesMode", "wrapU", "wrapV", "wrapR", "anisotropicFilteringLevel", "uOffset", "vOffset", "uScale", "vScale", "uAng", "vAng", "wAng", "uRotationCenter", "vRotationCenter", "wRotationCenter"];
+    class aQ extends zQ {
       constructor() {
-        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = pp => {
+        super(...arguments), this._disposeEmitterOnDispose = !1, this.doNotSerialize = !1, this.canStart = () => !0, this._flowMap = null, this._flowMapUpdate = null, this._source = null, this._blockReference = 0, this.flowMapStrength = 1, this._attractorUpdate = null, this.metadata = null, this._emitFromParticle = YY => {
           if (!this._subEmitters || 0 === this._subEmitters.length) return;
-          const op = Math.floor(Math.random() * this._subEmitters.length);
-          for (const gp of this._subEmitters[op])
-            if (1 === gp.type) {
-              const op = gp.clone();
-              pp._inheritParticleInfoToSubEmitter(op), op.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(op.particleSystem), op.particleSystem.start()
+          const QY = Math.floor(Math.random() * this._subEmitters.length);
+          for (const bY of this._subEmitters[QY])
+            if (1 === bY.type) {
+              const QY = bY.clone();
+              YY._inheritParticleInfoToSubEmitter(QY), QY.particleSystem._rootParticleSystem = this, this.activeSubSystems.push(QY.particleSystem), QY.particleSystem.start()
             }
         }
       }
@@ -4062,465 +4062,465 @@ export const modules = {
       get flowMap() {
         return this._flowMap
       }
-      set flowMap(pp) {
-        this._flowMap !== pp && (this._flowMap = pp, this._flowMapUpdate && (Xo(this._flowMapUpdate), this._flowMapUpdate = null), pp && (this._flowMapUpdate = {
-          process: pp => {
-            const op = this.rK()?.getTransformMatrix();
-            this._flowMap._processParticle(pp, this.flowMapStrength * this._tempScaledUpdateSpeed, op)
+      set flowMap(YY) {
+        this._flowMap !== YY && (this._flowMap = YY, this._flowMapUpdate && (dQ(this._flowMapUpdate), this._flowMapUpdate = null), YY && (this._flowMapUpdate = {
+          process: YY => {
+            const QY = this.F_()?.getTransformMatrix();
+            this._flowMap._processParticle(YY, this.flowMapStrength * this._tempScaledUpdateSpeed, QY)
           },
           previousItem: null,
           nextItem: null
-        }, no(this._flowMapUpdate, this._directionProcessing)))
+        }, wQ(this._flowMapUpdate, this._directionProcessing)))
       }
-      addAttractor(pp) {
-        super.addAttractor(pp), 1 === this._attractors.length && (this._attractorUpdate = {
-          process: pp => {
-            for (const op of this._attractors) op._processParticle(pp, this)
+      addAttractor(YY) {
+        super.addAttractor(YY), 1 === this._attractors.length && (this._attractorUpdate = {
+          process: YY => {
+            for (const QY of this._attractors) QY._processParticle(YY, this)
           },
           previousItem: null,
           nextItem: null
-        }, no(this._attractorUpdate, this._directionProcessing))
+        }, wQ(this._attractorUpdate, this._directionProcessing))
       }
-      removeAttractor(pp) {
-        super.removeAttractor(pp), 0 === this._attractors.length && this._attractorUpdate && Xo(this._attractorUpdate)
+      removeAttractor(YY) {
+        super.removeAttractor(YY), 0 === this._attractors.length && this._attractorUpdate && dQ(this._attractorUpdate)
       }
       start() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
-        this.canStart() && super.start(pp)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.startDelay;
+        this.canStart() && super.start(YY)
       }
       _prepareSubEmitterInternalArray() {
         if (this._subEmitters = new Array, this.subEmitters)
-          for (const pp of this.subEmitters) pp instanceof eo ? this._subEmitters.push([new wo(pp)]) : pp instanceof wo ? this._subEmitters.push([pp]) : pp instanceof Array && this._subEmitters.push(pp)
+          for (const YY of this.subEmitters) YY instanceof aQ ? this._subEmitters.push([new OQ(YY)]) : YY instanceof OQ ? this._subEmitters.push([YY]) : YY instanceof Array && this._subEmitters.push(YY)
       }
       _stopSubEmitters() {
         if (this.activeSubSystems) {
-          for (const pp of this.activeSubSystems) pp.stop(!0);
+          for (const YY of this.activeSubSystems) YY.stop(!0);
           this.activeSubSystems = []
         }
       }
       _removeFromRoot() {
         if (!this._rootParticleSystem) return;
-        const pp = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== pp && this._rootParticleSystem.activeSubSystems.splice(pp, 1), this._rootParticleSystem = null
+        const YY = this._rootParticleSystem.activeSubSystems.indexOf(this); - 1 !== YY && this._rootParticleSystem.activeSubSystems.splice(YY, 1), this._rootParticleSystem = null
       }
       _preStart() {
         this._prepareSubEmitterInternalArray(), this._subEmitters && 0 != this._subEmitters.length && (this.activeSubSystems = [])
       }
-      _postStop(pp) {
-        pp && this._stopSubEmitters()
+      _postStop(YY) {
+        YY && this._stopSubEmitters()
       }
-      _prepareParticle(pp) {
+      _prepareParticle(YY) {
         if (this._subEmitters && this._subEmitters.length > 0) {
-          const op = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
-          pp._properties.attachedSubEmitters = [];
-          for (const gp of op)
-            if (0 === gp.type) {
-              const op = gp.clone();
-              pp._properties.attachedSubEmitters.push(op), op.particleSystem.start()
+          const QY = this._subEmitters[Math.floor(Math.random() * this._subEmitters.length)];
+          YY._properties.attachedSubEmitters = [];
+          for (const bY of QY)
+            if (0 === bY.type) {
+              const QY = bY.clone();
+              YY._properties.attachedSubEmitters.push(QY), QY.particleSystem.start()
             }
         }
       }
       _onDispose() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), pp && this.particles)
-          for (const gp of this.particles)
-            if (gp._properties.attachedSubEmitters)
-              for (let pp = gp._properties.attachedSubEmitters.length - 1; pp >= 0; pp -= 1) gp._properties.attachedSubEmitters[pp].dispose();
-        if (op && this.activeSubSystems)
-          for (let gp = this.activeSubSystems.length - 1; gp >= 0; gp -= 1) this.activeSubSystems[gp].dispose();
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this._removeFromRoot(), this.subEmitters && !this._subEmitters && this._prepareSubEmitterInternalArray(), YY && this.particles)
+          for (const bY of this.particles)
+            if (bY._properties.attachedSubEmitters)
+              for (let YY = bY._properties.attachedSubEmitters.length - 1; YY >= 0; YY -= 1) bY._properties.attachedSubEmitters[YY].dispose();
+        if (QY && this.activeSubSystems)
+          for (let bY = this.activeSubSystems.length - 1; bY >= 0; bY -= 1) this.activeSubSystems[bY].dispose();
         if (this._subEmitters && this._subEmitters.length) {
-          for (let pp = 0; pp < this._subEmitters.length; pp++)
-            for (const op of this._subEmitters[pp]) op.dispose();
+          for (let YY = 0; YY < this._subEmitters.length; YY++)
+            for (const QY of this._subEmitters[YY]) QY.dispose();
           this._subEmitters = [], this.subEmitters = []
         }
         this._disposeEmitterOnDispose && this.emitter && this.emitter.dispose && this.emitter.dispose(!0)
       }
-      static _Parse(pp, op, gp, Zp) {
-        let Tp;
-        Tp = gp instanceof Po.d ? null : gp;
-        const Op = (0, Go.e)("BABYLON.Texture");
-        if (Op && Tp)
-          if (pp.texture) op.particleTexture = Op.Parse(pp.texture, Tp, Zp);
-          else if (pp.textureName) {
-          const gp = pp.textureSettings;
-          if (op.particleTexture = new Op(Zp + pp.textureName, Tp, !1, void 0 === pp.invertY || pp.invertY, gp ? gp.samplingMode : void 0), op.particleTexture.name = pp.textureName, gp) {
-            const pp = op.particleTexture;
-            for (const op of to) void 0 !== gp[op] && (pp[op] = gp[op])
+      static _Parse(YY, QY, bY, lY) {
+        let HY;
+        HY = bY instanceof WQ.e ? null : bY;
+        const qY = (0, uQ.d)("BABYLON.Texture");
+        if (qY && HY)
+          if (YY.texture) QY.particleTexture = qY.Parse(YY.texture, HY, lY);
+          else if (YY.textureName) {
+          const bY = YY.textureSettings;
+          if (QY.particleTexture = new qY(lY + YY.textureName, HY, !1, void 0 === YY.invertY || YY.invertY, bY ? bY.samplingMode : void 0), QY.particleTexture.name = YY.textureName, bY) {
+            const YY = QY.particleTexture;
+            for (const QY of MQ) void 0 !== bY[QY] && (YY[QY] = bY[QY])
           }
         }
-        if (pp.emitterId || 0 === pp.emitterId || void 0 !== pp.emitter ? (pp.emitterId || 0 === pp.emitterId) && Tp ? (op.emitter = Tp.getLastMeshById(pp.emitterId), op.emitter || (op.emitter = zp.r.Zero())) : op.emitter = zp.r.FromArray(pp.emitter) : op.emitter = zp.r.Zero(), op.isLocal = !!pp.isLocal, void 0 !== pp.renderingGroupId && (op.renderingGroupId = pp.renderingGroupId), void 0 !== pp.isBillboardBased && (op.isBillboardBased = pp.isBillboardBased), void 0 !== pp.billboardMode && (op.billboardMode = pp.billboardMode), void 0 !== pp.useLogarithmicDepth && (op.useLogarithmicDepth = pp.useLogarithmicDepth), pp.animations) {
-          for (let gp = 0; gp < pp.animations.length; gp++) {
-            const Zp = pp.animations[gp],
-              Tp = (0, Go.e)("BABYLON.Animation");
-            Tp && op.animations.push(Tp.Parse(Zp))
+        if (YY.emitterId || 0 === YY.emitterId || void 0 !== YY.emitter ? (YY.emitterId || 0 === YY.emitterId) && HY ? (QY.emitter = HY.getLastMeshById(YY.emitterId), QY.emitter || (QY.emitter = vY.l.Zero())) : QY.emitter = vY.l.FromArray(YY.emitter) : QY.emitter = vY.l.Zero(), QY.isLocal = !!YY.isLocal, void 0 !== YY.renderingGroupId && (QY.renderingGroupId = YY.renderingGroupId), void 0 !== YY.isBillboardBased && (QY.isBillboardBased = YY.isBillboardBased), void 0 !== YY.billboardMode && (QY.billboardMode = YY.billboardMode), void 0 !== YY.useLogarithmicDepth && (QY.useLogarithmicDepth = YY.useLogarithmicDepth), YY.animations) {
+          for (let bY = 0; bY < YY.animations.length; bY++) {
+            const lY = YY.animations[bY],
+              HY = (0, uQ.d)("BABYLON.Animation");
+            HY && QY.animations.push(HY.Parse(lY))
           }
-          op.beginAnimationOnStart = pp.beginAnimationOnStart, op.beginAnimationFrom = pp.beginAnimationFrom, op.beginAnimationTo = pp.beginAnimationTo, op.beginAnimationLoop = pp.beginAnimationLoop
+          QY.beginAnimationOnStart = YY.beginAnimationOnStart, QY.beginAnimationFrom = YY.beginAnimationFrom, QY.beginAnimationTo = YY.beginAnimationTo, QY.beginAnimationLoop = YY.beginAnimationLoop
         }
-        if (pp.autoAnimate && Tp && Tp.beginAnimation(op, pp.autoAnimateFrom, pp.autoAnimateTo, pp.autoAnimateLoop, pp.autoAnimateSpeed || 1), op.startDelay = 0 | pp.startDelay, op.minAngularSpeed = pp.minAngularSpeed, op.maxAngularSpeed = pp.maxAngularSpeed, op.minSize = pp.minSize, op.maxSize = pp.maxSize, pp.minScaleX && (op.minScaleX = pp.minScaleX, op.maxScaleX = pp.maxScaleX, op.minScaleY = pp.minScaleY, op.maxScaleY = pp.maxScaleY), void 0 !== pp.preWarmCycles && (op.preWarmCycles = pp.preWarmCycles, op.preWarmStepOffset = pp.preWarmStepOffset), void 0 !== pp.minInitialRotation && (op.minInitialRotation = pp.minInitialRotation, op.maxInitialRotation = pp.maxInitialRotation), op.minLifeTime = pp.minLifeTime, op.maxLifeTime = pp.maxLifeTime, op.minEmitPower = pp.minEmitPower, op.maxEmitPower = pp.maxEmitPower, op.emitRate = pp.emitRate, op.gravity = zp.r.FromArray(pp.gravity), pp.noiseStrength && (op.noiseStrength = zp.r.FromArray(pp.noiseStrength)), op.color1 = Ip.c.FromArray(pp.color1), op.color2 = Ip.c.FromArray(pp.color2), op.colorDead = Ip.c.FromArray(pp.colorDead), op.updateSpeed = pp.updateSpeed, op.targetStopDuration = pp.targetStopDuration, op.blendMode = pp.blendMode, pp.colorGradients)
-          for (const zp of pp.colorGradients) op.addColorGradient(zp.gradient, Ip.c.FromArray(zp.color1), zp.color2 ? Ip.c.FromArray(zp.color2) : void 0);
-        if (pp.rampGradients) {
-          for (const gp of pp.rampGradients) op.addRampGradient(gp.gradient, Ip.b.FromArray(gp.color));
-          op.useRampGradients = pp.useRampGradients
+        if (YY.autoAnimate && HY && HY.beginAnimation(QY, YY.autoAnimateFrom, YY.autoAnimateTo, YY.autoAnimateLoop, YY.autoAnimateSpeed || 1), QY.startDelay = 0 | YY.startDelay, QY.minAngularSpeed = YY.minAngularSpeed, QY.maxAngularSpeed = YY.maxAngularSpeed, QY.minSize = YY.minSize, QY.maxSize = YY.maxSize, YY.minScaleX && (QY.minScaleX = YY.minScaleX, QY.maxScaleX = YY.maxScaleX, QY.minScaleY = YY.minScaleY, QY.maxScaleY = YY.maxScaleY), void 0 !== YY.preWarmCycles && (QY.preWarmCycles = YY.preWarmCycles, QY.preWarmStepOffset = YY.preWarmStepOffset), void 0 !== YY.minInitialRotation && (QY.minInitialRotation = YY.minInitialRotation, QY.maxInitialRotation = YY.maxInitialRotation), QY.minLifeTime = YY.minLifeTime, QY.maxLifeTime = YY.maxLifeTime, QY.minEmitPower = YY.minEmitPower, QY.maxEmitPower = YY.maxEmitPower, QY.emitRate = YY.emitRate, QY.gravity = vY.l.FromArray(YY.gravity), YY.noiseStrength && (QY.noiseStrength = vY.l.FromArray(YY.noiseStrength)), QY.color1 = pY.f.FromArray(YY.color1), QY.color2 = pY.f.FromArray(YY.color2), QY.colorDead = pY.f.FromArray(YY.colorDead), QY.updateSpeed = YY.updateSpeed, QY.targetStopDuration = YY.targetStopDuration, QY.blendMode = YY.blendMode, YY.colorGradients)
+          for (const vY of YY.colorGradients) QY.addColorGradient(vY.gradient, pY.f.FromArray(vY.color1), vY.color2 ? pY.f.FromArray(vY.color2) : void 0);
+        if (YY.rampGradients) {
+          for (const bY of YY.rampGradients) QY.addRampGradient(bY.gradient, pY.d.FromArray(bY.color));
+          QY.useRampGradients = YY.useRampGradients
         }
-        if (pp.colorRemapGradients)
-          for (const zp of pp.colorRemapGradients) op.addColorRemapGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.alphaRemapGradients)
-          for (const zp of pp.alphaRemapGradients) op.addAlphaRemapGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.sizeGradients)
-          for (const zp of pp.sizeGradients) op.addSizeGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.angularSpeedGradients)
-          for (const zp of pp.angularSpeedGradients) op.addAngularSpeedGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.velocityGradients)
-          for (const zp of pp.velocityGradients) op.addVelocityGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.dragGradients)
-          for (const zp of pp.dragGradients) op.addDragGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.emitRateGradients)
-          for (const zp of pp.emitRateGradients) op.addEmitRateGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.startSizeGradients)
-          for (const zp of pp.startSizeGradients) op.addStartSizeGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.lifeTimeGradients)
-          for (const zp of pp.lifeTimeGradients) op.addLifeTimeGradient(zp.gradient, void 0 !== zp.factor1 ? zp.factor1 : zp.factor, zp.factor2);
-        if (pp.limitVelocityGradients) {
-          for (const gp of pp.limitVelocityGradients) op.addLimitVelocityGradient(gp.gradient, void 0 !== gp.factor1 ? gp.factor1 : gp.factor, gp.factor2);
-          op.limitVelocityDamping = pp.limitVelocityDamping
+        if (YY.colorRemapGradients)
+          for (const vY of YY.colorRemapGradients) QY.addColorRemapGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.alphaRemapGradients)
+          for (const vY of YY.alphaRemapGradients) QY.addAlphaRemapGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.sizeGradients)
+          for (const vY of YY.sizeGradients) QY.addSizeGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.angularSpeedGradients)
+          for (const vY of YY.angularSpeedGradients) QY.addAngularSpeedGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.velocityGradients)
+          for (const vY of YY.velocityGradients) QY.addVelocityGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.dragGradients)
+          for (const vY of YY.dragGradients) QY.addDragGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.emitRateGradients)
+          for (const vY of YY.emitRateGradients) QY.addEmitRateGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.startSizeGradients)
+          for (const vY of YY.startSizeGradients) QY.addStartSizeGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.lifeTimeGradients)
+          for (const vY of YY.lifeTimeGradients) QY.addLifeTimeGradient(vY.gradient, void 0 !== vY.factor1 ? vY.factor1 : vY.factor, vY.factor2);
+        if (YY.limitVelocityGradients) {
+          for (const bY of YY.limitVelocityGradients) QY.addLimitVelocityGradient(bY.gradient, void 0 !== bY.factor1 ? bY.factor1 : bY.factor, bY.factor2);
+          QY.limitVelocityDamping = YY.limitVelocityDamping
         }
-        if (pp.noiseTexture && Tp) {
-          const gp = (0, Go.e)("BABYLON.ProceduralTexture");
-          op.noiseTexture = gp.Parse(pp.noiseTexture, Tp, Zp)
+        if (YY.noiseTexture && HY) {
+          const bY = (0, uQ.d)("BABYLON.ProceduralTexture");
+          QY.noiseTexture = bY.Parse(YY.noiseTexture, HY, lY)
         }
-        let Dp;
-        if (pp.particleEmitterType) {
-          switch (pp.particleEmitterType.type) {
+        let BY;
+        if (YY.particleEmitterType) {
+          switch (YY.particleEmitterType.type) {
             case "SphereParticleEmitter":
-              Dp = new ip;
+              BY = new xY;
               break;
             case "SphereDirectedParticleEmitter":
-              Dp = new Up;
+              BY = new KY;
               break;
             case "ConeEmitter":
             case "ConeParticleEmitter":
-              Dp = new Vp;
+              BY = new GY;
               break;
             case "ConeDirectedParticleEmitter":
-              Dp = new vp;
+              BY = new AY;
               break;
             case "CylinderParticleEmitter":
-              Dp = new rp;
+              BY = new eY;
               break;
             case "CylinderDirectedParticleEmitter":
-              Dp = new dp;
+              BY = new DY;
               break;
             case "HemisphericParticleEmitter":
-              Dp = new Cp;
+              BY = new FY;
               break;
             case "PointParticleEmitter":
-              Dp = new qp;
+              BY = new oY;
               break;
             case "MeshParticleEmitter":
-              Dp = new Sp;
+              BY = new LY;
               break;
             case "CustomParticleEmitter":
-              Dp = new Yo;
+              BY = new UQ;
               break;
             default:
-              Dp = new lp.b
+              BY = new ZY.b
           }
-          Dp.parse(pp.particleEmitterType, Tp)
-        } else Dp = new lp.b, Dp.parse(pp, Tp);
-        op.particleEmitterType = Dp, op.startSpriteCellID = pp.startSpriteCellID, op.endSpriteCellID = pp.endSpriteCellID, op.spriteCellLoop = pp.spriteCellLoop ?? !0, op.spriteCellWidth = pp.spriteCellWidth, op.spriteCellHeight = pp.spriteCellHeight, op.spriteCellChangeSpeed = pp.spriteCellChangeSpeed, op.spriteRandomStartCell = pp.spriteRandomStartCell, op.disposeOnStop = pp.disposeOnStop ?? !1, op.manualEmitCount = pp.manualEmitCount ?? -1
+          BY.parse(YY.particleEmitterType, HY)
+        } else BY = new ZY.b, BY.parse(YY, HY);
+        QY.particleEmitterType = BY, QY.startSpriteCellID = YY.startSpriteCellID, QY.endSpriteCellID = YY.endSpriteCellID, QY.spriteCellLoop = YY.spriteCellLoop ?? !0, QY.spriteCellWidth = YY.spriteCellWidth, QY.spriteCellHeight = YY.spriteCellHeight, QY.spriteCellChangeSpeed = YY.spriteCellChangeSpeed, QY.spriteRandomStartCell = YY.spriteRandomStartCell, QY.disposeOnStop = YY.disposeOnStop ?? !1, QY.manualEmitCount = YY.manualEmitCount ?? -1
       }
-      static Parse(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          Tp = arguments.length > 4 ? arguments[4] : void 0;
-        const Op = pp.name;
-        let Dp, ap, Bp = null,
-          lp = null;
-        if (op instanceof Po.d ? Dp = op : (ap = op, Dp = ap.kU()), pp.customShader && (0, cp.c)(Dp.createEffectForParticles)) {
-          lp = pp.customShader;
-          const op = lp.shaderOptions.defines.length > 0 ? lp.shaderOptions.defines.join("\n") : "";
-          Bp = Dp.createEffectForParticles(lp.shaderPath.fragmentElement, lp.shaderOptions.uniforms, lp.shaderOptions.samplers, op)
+      static Parse(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          HY = arguments.length > 4 ? arguments[4] : void 0;
+        const qY = YY.name;
+        let BY, VY, yY = null,
+          ZY = null;
+        if (QY instanceof WQ.e ? BY = QY : (VY = QY, BY = VY.GK()), YY.customShader && (0, WY.c)(BY.createEffectForParticles)) {
+          ZY = YY.customShader;
+          const QY = ZY.shaderOptions.defines.length > 0 ? ZY.shaderOptions.defines.join("\n") : "";
+          yY = BY.createEffectForParticles(ZY.shaderPath.fragmentElement, ZY.shaderOptions.uniforms, ZY.shaderOptions.samplers, QY)
         }
-        const bp = new eo(Op, Tp || pp.capacity, op, Bp, pp.isAnimationSheetEnabled);
-        if (bp.customShader = lp, bp._rootUrl = gp, pp.id && (bp.id = pp.id), pp.subEmitters) {
-          bp.subEmitters = [];
-          for (const Zp of pp.subEmitters) {
-            const pp = [];
-            for (const Tp of Zp) pp.push(wo.Parse(Tp, op, gp));
-            bp.subEmitters.push(pp)
+        const fY = new aQ(qY, HY || YY.capacity, QY, yY, YY.isAnimationSheetEnabled);
+        if (fY.customShader = ZY, fY._rootUrl = bY, YY.id && (fY.id = YY.id), YY.subEmitters) {
+          fY.subEmitters = [];
+          for (const lY of YY.subEmitters) {
+            const YY = [];
+            for (const HY of lY) YY.push(OQ.Parse(HY, QY, bY));
+            fY.subEmitters.push(YY)
           }
         }
-        if (pp.attractors)
-          for (const Ip of pp.attractors) {
-            const pp = new ho;
-            pp.position = zp.r.FromArray(Ip.position), pp.strength = Ip.strength, bp.addAttractor(pp)
+        if (YY.attractors)
+          for (const pY of YY.attractors) {
+            const YY = new nQ;
+            YY.position = vY.l.FromArray(pY.position), YY.strength = pY.strength, fY.addAttractor(YY)
           }
-        return eo._Parse(pp, bp, op, gp), pp.textureMask && (bp.textureMask = Ip.c.FromArray(pp.textureMask)), pp.worldOffset && (bp.worldOffset = zp.r.FromArray(pp.worldOffset)), pp.preventAutoStart && (bp.preventAutoStart = pp.preventAutoStart), pp.metadata && (bp.metadata = pp.metadata), Zp || bp.preventAutoStart || bp.start(), bp
+        return aQ._Parse(YY, fY, QY, bY), YY.textureMask && (fY.textureMask = pY.f.FromArray(YY.textureMask)), YY.worldOffset && (fY.worldOffset = vY.l.FromArray(YY.worldOffset)), YY.preventAutoStart && (fY.preventAutoStart = YY.preventAutoStart), YY.metadata && (fY.metadata = YY.metadata), lY || fY.preventAutoStart || fY.start(), fY
       }
       serialize() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const op = {};
-        if (eo._Serialize(op, this, pp), op.textureMask = this.textureMask.Dgp(), op.customShader = this.customShader, op.preventAutoStart = this.preventAutoStart, op.worldOffset = this.worldOffset.Dgp(), this.metadata && (op.metadata = this.metadata), this.subEmitters) {
-          op.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
-          for (const gp of this._subEmitters) {
-            const Zp = [];
-            for (const op of gp) op.particleSystem.doNotSerialize || Zp.push(op.serialize(pp));
-            op.subEmitters.push(Zp)
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const QY = {};
+        if (aQ._Serialize(QY, this, YY), QY.textureMask = this.textureMask.nbY(), QY.customShader = this.customShader, QY.preventAutoStart = this.preventAutoStart, QY.worldOffset = this.worldOffset.nbY(), this.metadata && (QY.metadata = this.metadata), this.subEmitters) {
+          QY.subEmitters = [], this._subEmitters || this._prepareSubEmitterInternalArray();
+          for (const bY of this._subEmitters) {
+            const lY = [];
+            for (const QY of bY) QY.particleSystem.doNotSerialize || lY.push(QY.serialize(YY));
+            QY.subEmitters.push(lY)
           }
         }
         if (this._attractors && this._attractors.length) {
-          op.attractors = [];
-          for (const pp of this._attractors) op.attractors.push(pp.serialize())
+          QY.attractors = [];
+          for (const YY of this._attractors) QY.attractors.push(YY.serialize())
         }
-        return op
+        return QY
       }
-      static _Serialize(pp, op, gp) {
-        if (pp.name = op.name, pp.id = op.id, pp.capacity = op.getCapacity(), pp.disposeOnStop = op.disposeOnStop, pp.manualEmitCount = op.manualEmitCount, op.emitter.position) {
-          const gp = op.emitter;
-          pp.emitterId = gp.id
+      static _Serialize(YY, QY, bY) {
+        if (YY.name = QY.name, YY.id = QY.id, YY.capacity = QY.getCapacity(), YY.disposeOnStop = QY.disposeOnStop, YY.manualEmitCount = QY.manualEmitCount, QY.emitter.position) {
+          const bY = QY.emitter;
+          YY.emitterId = bY.id
         } else {
-          const gp = op.emitter;
-          pp.emitter = gp.Dgp()
+          const bY = QY.emitter;
+          YY.emitter = bY.nbY()
         }
-        if (op.particleEmitterType && (pp.particleEmitterType = op.particleEmitterType.serialize()), op.particleTexture)
-          if (gp) pp.texture = op.particleTexture.serialize();
+        if (QY.particleEmitterType && (YY.particleEmitterType = QY.particleEmitterType.serialize()), QY.particleTexture)
+          if (bY) YY.texture = QY.particleTexture.serialize();
           else {
-            const gp = op.particleTexture;
-            pp.textureName = op.particleTexture.name, pp.invertY = !!gp._invertY;
-            const Zp = {};
-            for (const pp of to) Zp[pp] = gp[pp];
-            Zp.samplingMode = gp.samplingMode, pp.textureSettings = Zp
-          } pp.isLocal = op.isLocal, Ho.d.AppendSerializedAnimations(op, pp), pp.beginAnimationOnStart = op.beginAnimationOnStart, pp.beginAnimationFrom = op.beginAnimationFrom, pp.beginAnimationTo = op.beginAnimationTo, pp.beginAnimationLoop = op.beginAnimationLoop, pp.startDelay = op.startDelay, pp.renderingGroupId = op.renderingGroupId, pp.isBillboardBased = op.isBillboardBased, pp.billboardMode = op.billboardMode, pp.minAngularSpeed = op.minAngularSpeed, pp.maxAngularSpeed = op.maxAngularSpeed, pp.minSize = op.minSize, pp.maxSize = op.maxSize, pp.minScaleX = op.minScaleX, pp.maxScaleX = op.maxScaleX, pp.minScaleY = op.minScaleY, pp.maxScaleY = op.maxScaleY, pp.minEmitPower = op.minEmitPower, pp.maxEmitPower = op.maxEmitPower, pp.minLifeTime = op.minLifeTime, pp.maxLifeTime = op.maxLifeTime, pp.emitRate = op.emitRate, pp.gravity = op.gravity.Dgp(), pp.noiseStrength = op.noiseStrength.Dgp(), pp.color1 = op.color1.Dgp(), pp.color2 = op.color2.Dgp(), pp.colorDead = op.colorDead.Dgp(), pp.updateSpeed = op.updateSpeed, pp.targetStopDuration = op.targetStopDuration, pp.blendMode = op.blendMode, pp.preWarmCycles = op.preWarmCycles, pp.preWarmStepOffset = op.preWarmStepOffset, pp.minInitialRotation = op.minInitialRotation, pp.maxInitialRotation = op.maxInitialRotation, pp.startSpriteCellID = op.startSpriteCellID, pp.spriteCellLoop = op.spriteCellLoop, pp.endSpriteCellID = op.endSpriteCellID, pp.spriteCellChangeSpeed = op.spriteCellChangeSpeed, pp.spriteCellWidth = op.spriteCellWidth, pp.spriteCellHeight = op.spriteCellHeight, pp.spriteRandomStartCell = op.spriteRandomStartCell, pp.isAnimationSheetEnabled = op.isAnimationSheetEnabled, pp.useLogarithmicDepth = op.useLogarithmicDepth;
-        const Zp = op.getColorGradients();
-        if (Zp) {
-          pp.colorGradients = [];
-          for (const op of Zp) {
-            const gp = {
-              gradient: op.gradient,
-              color1: op.color1.Dgp()
+            const bY = QY.particleTexture;
+            YY.textureName = QY.particleTexture.name, YY.invertY = !!bY._invertY;
+            const lY = {};
+            for (const YY of MQ) lY[YY] = bY[YY];
+            lY.samplingMode = bY.samplingMode, YY.textureSettings = lY
+          } YY.isLocal = QY.isLocal, tQ.e.AppendSerializedAnimations(QY, YY), YY.beginAnimationOnStart = QY.beginAnimationOnStart, YY.beginAnimationFrom = QY.beginAnimationFrom, YY.beginAnimationTo = QY.beginAnimationTo, YY.beginAnimationLoop = QY.beginAnimationLoop, YY.startDelay = QY.startDelay, YY.renderingGroupId = QY.renderingGroupId, YY.isBillboardBased = QY.isBillboardBased, YY.billboardMode = QY.billboardMode, YY.minAngularSpeed = QY.minAngularSpeed, YY.maxAngularSpeed = QY.maxAngularSpeed, YY.minSize = QY.minSize, YY.maxSize = QY.maxSize, YY.minScaleX = QY.minScaleX, YY.maxScaleX = QY.maxScaleX, YY.minScaleY = QY.minScaleY, YY.maxScaleY = QY.maxScaleY, YY.minEmitPower = QY.minEmitPower, YY.maxEmitPower = QY.maxEmitPower, YY.minLifeTime = QY.minLifeTime, YY.maxLifeTime = QY.maxLifeTime, YY.emitRate = QY.emitRate, YY.gravity = QY.gravity.nbY(), YY.noiseStrength = QY.noiseStrength.nbY(), YY.color1 = QY.color1.nbY(), YY.color2 = QY.color2.nbY(), YY.colorDead = QY.colorDead.nbY(), YY.updateSpeed = QY.updateSpeed, YY.targetStopDuration = QY.targetStopDuration, YY.blendMode = QY.blendMode, YY.preWarmCycles = QY.preWarmCycles, YY.preWarmStepOffset = QY.preWarmStepOffset, YY.minInitialRotation = QY.minInitialRotation, YY.maxInitialRotation = QY.maxInitialRotation, YY.startSpriteCellID = QY.startSpriteCellID, YY.spriteCellLoop = QY.spriteCellLoop, YY.endSpriteCellID = QY.endSpriteCellID, YY.spriteCellChangeSpeed = QY.spriteCellChangeSpeed, YY.spriteCellWidth = QY.spriteCellWidth, YY.spriteCellHeight = QY.spriteCellHeight, YY.spriteRandomStartCell = QY.spriteRandomStartCell, YY.isAnimationSheetEnabled = QY.isAnimationSheetEnabled, YY.useLogarithmicDepth = QY.useLogarithmicDepth;
+        const lY = QY.getColorGradients();
+        if (lY) {
+          YY.colorGradients = [];
+          for (const QY of lY) {
+            const bY = {
+              gradient: QY.gradient,
+              color1: QY.color1.nbY()
             };
-            op.color2 ? gp.color2 = op.color2.Dgp() : gp.color2 = op.color1.Dgp(), pp.colorGradients.push(gp)
+            QY.color2 ? bY.color2 = QY.color2.nbY() : bY.color2 = QY.color1.nbY(), YY.colorGradients.push(bY)
           }
         }
-        const Tp = op.getRampGradients();
-        if (Tp) {
-          pp.rampGradients = [];
-          for (const op of Tp) {
-            const gp = {
-              gradient: op.gradient,
-              color: op.color.Dgp()
+        const HY = QY.getRampGradients();
+        if (HY) {
+          YY.rampGradients = [];
+          for (const QY of HY) {
+            const bY = {
+              gradient: QY.gradient,
+              color: QY.color.nbY()
             };
-            pp.rampGradients.push(gp)
+            YY.rampGradients.push(bY)
           }
-          pp.useRampGradients = op.useRampGradients
+          YY.useRampGradients = QY.useRampGradients
         }
-        const zp = op.getColorRemapGradients();
-        if (zp) {
-          pp.colorRemapGradients = [];
-          for (const op of zp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const vY = QY.getColorRemapGradients();
+        if (vY) {
+          YY.colorRemapGradients = [];
+          for (const QY of vY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.colorRemapGradients.push(gp)
-          }
-        }
-        const Op = op.getAlphaRemapGradients();
-        if (Op) {
-          pp.alphaRemapGradients = [];
-          for (const op of Op) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
-            };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.alphaRemapGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.colorRemapGradients.push(bY)
           }
         }
-        const Dp = op.getSizeGradients();
-        if (Dp) {
-          pp.sizeGradients = [];
-          for (const op of Dp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const qY = QY.getAlphaRemapGradients();
+        if (qY) {
+          YY.alphaRemapGradients = [];
+          for (const QY of qY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.sizeGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.alphaRemapGradients.push(bY)
           }
         }
-        const ap = op.getAngularSpeedGradients();
-        if (ap) {
-          pp.angularSpeedGradients = [];
-          for (const op of ap) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const BY = QY.getSizeGradients();
+        if (BY) {
+          YY.sizeGradients = [];
+          for (const QY of BY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.angularSpeedGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.sizeGradients.push(bY)
           }
         }
-        const Bp = op.getVelocityGradients();
-        if (Bp) {
-          pp.velocityGradients = [];
-          for (const op of Bp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const VY = QY.getAngularSpeedGradients();
+        if (VY) {
+          YY.angularSpeedGradients = [];
+          for (const QY of VY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.velocityGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.angularSpeedGradients.push(bY)
           }
         }
-        const Ip = op.getDragGradients();
-        if (Ip) {
-          pp.dragGradients = [];
-          for (const op of Ip) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const yY = QY.getVelocityGradients();
+        if (yY) {
+          YY.velocityGradients = [];
+          for (const QY of yY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.dragGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.velocityGradients.push(bY)
           }
         }
-        const lp = op.getEmitRateGradients();
-        if (lp) {
-          pp.emitRateGradients = [];
-          for (const op of lp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const pY = QY.getDragGradients();
+        if (pY) {
+          YY.dragGradients = [];
+          for (const QY of pY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.emitRateGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.dragGradients.push(bY)
           }
         }
-        const bp = op.getStartSizeGradients();
-        if (bp) {
-          pp.startSizeGradients = [];
-          for (const op of bp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const ZY = QY.getEmitRateGradients();
+        if (ZY) {
+          YY.emitRateGradients = [];
+          for (const QY of ZY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.startSizeGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.emitRateGradients.push(bY)
           }
         }
-        const jp = op.getLifeTimeGradients();
-        if (jp) {
-          pp.lifeTimeGradients = [];
-          for (const op of jp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const fY = QY.getStartSizeGradients();
+        if (fY) {
+          YY.startSizeGradients = [];
+          for (const QY of fY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.lifeTimeGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.startSizeGradients.push(bY)
           }
         }
-        const qp = op.getLimitVelocityGradients();
-        if (qp) {
-          pp.limitVelocityGradients = [];
-          for (const op of qp) {
-            const gp = {
-              gradient: op.gradient,
-              factor1: op.factor1
+        const CY = QY.getLifeTimeGradients();
+        if (CY) {
+          YY.lifeTimeGradients = [];
+          for (const QY of CY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
             };
-            void 0 !== op.factor2 ? gp.factor2 = op.factor2 : gp.factor2 = op.factor1, pp.limitVelocityGradients.push(gp)
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.lifeTimeGradients.push(bY)
           }
-          pp.limitVelocityDamping = op.limitVelocityDamping
         }
-        op.noiseTexture && (pp.noiseTexture = op.noiseTexture.serialize())
+        const oY = QY.getLimitVelocityGradients();
+        if (oY) {
+          YY.limitVelocityGradients = [];
+          for (const QY of oY) {
+            const bY = {
+              gradient: QY.gradient,
+              factor1: QY.factor1
+            };
+            void 0 !== QY.factor2 ? bY.factor2 = QY.factor2 : bY.factor2 = QY.factor1, YY.limitVelocityGradients.push(bY)
+          }
+          YY.limitVelocityDamping = QY.limitVelocityDamping
+        }
+        QY.noiseTexture && (YY.noiseTexture = QY.noiseTexture.serialize())
       }
-      clone(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Zp = {
+      clone(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const lY = {
           ...this._customWrappers
         };
-        let Tp = null;
-        const zp = this._engine;
-        if ((0, cp.c)(zp.createEffectForParticles) && null != this.customShader) {
-          Tp = this.customShader;
-          const pp = Tp.shaderOptions.defines.length > 0 ? Tp.shaderOptions.defines.join("\n") : "",
-            op = zp.createEffectForParticles(Tp.shaderPath.fragmentElement, Tp.shaderOptions.uniforms, Tp.shaderOptions.samplers, pp);
-          Zp[0] ? Zp[0].effect = op : this.setCustomEffect(op, 0)
+        let HY = null;
+        const vY = this._engine;
+        if ((0, WY.c)(vY.createEffectForParticles) && null != this.customShader) {
+          HY = this.customShader;
+          const YY = HY.shaderOptions.defines.length > 0 ? HY.shaderOptions.defines.join("\n") : "",
+            QY = vY.createEffectForParticles(HY.shaderPath.fragmentElement, HY.shaderOptions.uniforms, HY.shaderOptions.samplers, YY);
+          lY[0] ? lY[0].effect = QY : this.setCustomEffect(QY, 0)
         }
-        const Op = this.serialize(gp),
-          Dp = !1 === gp && this.particleTexture ? this.particleTexture.clone() : null;
-        Dp && (Op.textureName = void 0);
-        const ap = eo.Parse(Op, this._scene || this._engine, this._rootUrl);
-        return ap.name = pp, ap.customShader = Tp, ap._customWrappers = Zp, Dp && (ap.particleTexture = Dp), void 0 === op && (op = this.emitter), this.noiseTexture && (ap.noiseTexture = this.noiseTexture.clone()), ap.emitter = op, this.preventAutoStart || ap.start(), ap
+        const qY = this.serialize(bY),
+          BY = !1 === bY && this.particleTexture ? this.particleTexture.clone() : null;
+        BY && (qY.textureName = void 0);
+        const VY = aQ.Parse(qY, this._scene || this._engine, this._rootUrl);
+        return VY.name = YY, VY.customShader = HY, VY._customWrappers = lY, BY && (VY.particleTexture = BY), void 0 === QY && (QY = this.emitter), this.noiseTexture && (VY.noiseTexture = this.noiseTexture.clone()), VY.emitter = QY, this.preventAutoStart || VY.start(), VY
       }
     }
-    eo.BILLBOARDMODE_Y = 2, eo.BILLBOARDMODE_ALL = 7, eo.BILLBOARDMODE_STRETCHED = 8, eo.BILLBOARDMODE_STRETCHED_LOCAL = 9;
-    let fo = !1;
-    fo || (fo = !0, wo._ParseParticleSystem = eo.Parse)
+    aQ.BILLBOARDMODE_Y = 2, aQ.BILLBOARDMODE_ALL = 7, aQ.BILLBOARDMODE_STRETCHED = 8, aQ.BILLBOARDMODE_STRETCHED_LOCAL = 9;
+    let XQ = !1;
+    XQ || (XQ = !0, OQ._ParseParticleSystem = aQ.Parse)
   },
-  65267: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      SkyMaterial: () => dp,
-      _MaxColorValueForRenderTarget: () => rp
+  65565: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      SkyMaterial: () => DY,
+      _MaxColorValueForRenderTarget: () => eY
     });
-    var Zp = gp(42356),
-      Tp = gp(42358),
-      zp = gp(42378),
-      Op = gp(42747),
-      Dp = gp(42642),
-      ap = gp(42711),
-      Bp = gp(65239),
-      Ip = gp(44516),
-      lp = gp(42425),
-      bp = gp(42347),
-      jp = gp(42725),
-      qp = gp(42714),
-      Cp = gp(42701),
-      ip = gp(42697);
-    class Up extends Dp.b {
+    var lY = bY(42610),
+      HY = bY(42618),
+      vY = bY(42642),
+      qY = bY(42996),
+      BY = bY(42898),
+      VY = bY(42961),
+      yY = bY(65536),
+      pY = bY(44764),
+      ZY = bY(42690),
+      fY = bY(42601),
+      CY = bY(42981),
+      oY = bY(42963),
+      FY = bY(42952),
+      xY = bY(42948);
+    class KY extends BY.c {
       constructor() {
         super(), this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.POINTSIZE = !1, this.FOG = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.DITHER = !1, this.LOGARITHMICDEPTH = !1, this.SKY_RAW_HDR_OUTPUT = !1, this.rebuild()
       }
     }
 
-    function rp(pp) {
-      switch (pp) {
-        case Bp.d.TEXTURETYPE_HALF_FLOAT:
+    function eY(YY) {
+      switch (YY) {
+        case yY.e.TEXTURETYPE_HALF_FLOAT:
           return 65504;
-        case Bp.d.TEXTURETYPE_FLOAT:
+        case yY.e.TEXTURETYPE_FLOAT:
           return 3e38;
         default:
           return 1
       }
     }
-    let dp = (() => {
-      var pp;
-      let op, Dp, Bp, bp, dp, Vp, vp, Sp, Rp, Fp, Ap, yp, sp, Jp, Lp, kp = ap.d,
-        Mp = [],
-        np = [],
-        Xp = [],
-        mp = [],
-        Wp = [],
-        cp = [],
-        Gp = [],
-        wp = [],
-        Pp = [],
-        Hp = [],
-        Yp = [],
-        xp = [],
-        Qp = [],
-        Ep = [],
-        hp = [],
-        tp = [],
-        ep = [],
-        fp = [],
-        Kp = [],
-        Np = [],
-        po = [],
-        oo = [],
-        go = [],
-        Zo = [],
-        To = [],
-        zo = [],
-        Oo = [],
-        Do = [],
-        ao = [],
-        Bo = [];
-      return pp = class extends kp {
-        constructor(pp, op) {
-          super(pp, op, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, Zp.n)(this, Mp, 1), this.turbidity = ((0, Zp.n)(this, np), (0, Zp.n)(this, Xp, 10)), this.rayleigh = ((0, Zp.n)(this, mp), (0, Zp.n)(this, Wp, 2)), this.mieCoefficient = ((0, Zp.n)(this, cp), (0, Zp.n)(this, Gp, .005)), this.mieDirectionalG = ((0, Zp.n)(this, wp), (0, Zp.n)(this, Pp, .8)), this.distance = ((0, Zp.n)(this, Hp), (0, Zp.n)(this, Yp, 500)), this.inclination = ((0, Zp.n)(this, xp), (0, Zp.n)(this, Qp, .49)), this.azimuth = ((0, Zp.n)(this, Ep), (0, Zp.n)(this, hp, .25)), this.sunPosition = ((0, Zp.n)(this, tp), (0, Zp.n)(this, ep, new Op.j(0, 100, 0))), this.useSunPosition = ((0, Zp.n)(this, fp), (0, Zp.n)(this, Kp, !1)), this.cameraOffset = ((0, Zp.n)(this, Np), (0, Zp.n)(this, po, Op.j.Zero())), this.up = ((0, Zp.n)(this, oo), (0, Zp.n)(this, go, Op.j.Up())), this.dithering = ((0, Zp.n)(this, Zo), (0, Zp.n)(this, To, !1)), this.rawHdrOutput = ((0, Zp.n)(this, zo), (0, Zp.n)(this, Oo, !1)), this.cloudiness = ((0, Zp.n)(this, Do), (0, Zp.n)(this, ao, 0)), this._cameraPosition = ((0, Zp.n)(this, Bo), Op.j.Zero()), this._skyOrientation = new Op.d
+    let DY = (() => {
+      var YY;
+      let QY, BY, yY, fY, DY, GY, AY, LY, mY, PY, rY, jY, cY, hY, wY, dY = VY.b,
+        gY = [],
+        zY = [],
+        iY = [],
+        uY = [],
+        OY = [],
+        WY = [],
+        tY = [],
+        EY = [],
+        UY = [],
+        NY = [],
+        IY = [],
+        sY = [],
+        nY = [],
+        MY = [],
+        aY = [],
+        XY = [],
+        TY = [],
+        RY = [],
+        SY = [],
+        JY = [],
+        kY = [],
+        YQ = [],
+        QQ = [],
+        bQ = [],
+        lQ = [],
+        HQ = [],
+        vQ = [],
+        qQ = [],
+        BQ = [],
+        VQ = [];
+      return YY = class extends dY {
+        constructor(YY, QY) {
+          super(YY, QY, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.luminance = (0, lY.l)(this, gY, 1), this.turbidity = ((0, lY.l)(this, zY), (0, lY.l)(this, iY, 10)), this.rayleigh = ((0, lY.l)(this, uY), (0, lY.l)(this, OY, 2)), this.mieCoefficient = ((0, lY.l)(this, WY), (0, lY.l)(this, tY, .005)), this.mieDirectionalG = ((0, lY.l)(this, EY), (0, lY.l)(this, UY, .8)), this.distance = ((0, lY.l)(this, NY), (0, lY.l)(this, IY, 500)), this.inclination = ((0, lY.l)(this, sY), (0, lY.l)(this, nY, .49)), this.azimuth = ((0, lY.l)(this, MY), (0, lY.l)(this, aY, .25)), this.sunPosition = ((0, lY.l)(this, XY), (0, lY.l)(this, TY, new qY.l(0, 100, 0))), this.useSunPosition = ((0, lY.l)(this, RY), (0, lY.l)(this, SY, !1)), this.cameraOffset = ((0, lY.l)(this, JY), (0, lY.l)(this, kY, qY.l.Zero())), this.up = ((0, lY.l)(this, YQ), (0, lY.l)(this, QQ, qY.l.Up())), this.dithering = ((0, lY.l)(this, bQ), (0, lY.l)(this, lQ, !1)), this.rawHdrOutput = ((0, lY.l)(this, HQ), (0, lY.l)(this, vQ, !1)), this.cloudiness = ((0, lY.l)(this, qQ), (0, lY.l)(this, BQ, 0)), this._cameraPosition = ((0, lY.l)(this, VQ), qY.l.Zero()), this._skyOrientation = new qY.i
         }
         needAlphaBlending() {
           return this.alpha < 1
@@ -4531,287 +4531,287 @@ export const modules = {
         getAlphaTestTexture() {
           return null
         }
-        isReadyForSubMesh(op, gp) {
-          const Zp = gp._drawWrapper;
-          if (this.isFrozen && Zp.effect && Zp._wasPreviouslyReady) return !0;
-          gp.materialDefines || (gp.materialDefines = new Up);
-          const Tp = gp.materialDefines,
-            zp = this.rK();
-          if (this._isReadyForSubMesh(gp)) return !0;
-          if ((0, ip.Z)(op, zp, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, Tp, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, ip.N)(op, Tp, !0, !1), Tp.IMAGEPROCESSINGPOSTPROCESS !== zp.imageProcessingConfiguration.applyByPostProcess && Tp.markAsMiscDirty(), Tp.DITHER !== this.dithering && Tp.markAsMiscDirty(), Tp.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && Tp.markAsMiscDirty(), Tp.isDirty) {
-            Tp.markAsProcessed(), zp.resetCachedMaterial();
-            const op = new qp.b;
-            Tp.FOG && op.addFallback(1, "FOG"), Tp.IMAGEPROCESSINGPOSTPROCESS = zp.imageProcessingConfiguration.applyByPostProcess, Tp.DITHER = this.dithering, Tp.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
-            const Zp = [Ip.f.PositionKind];
-            Tp.VERTEXCOLOR && Zp.push(Ip.f.ColorKind);
-            const Op = "sky",
-              Dp = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
-            (0, Cp.c)(Dp);
-            const ap = Tp.toString();
-            gp.setEffect(zp.kU().createEffect(Op, {
-              attributes: Zp,
-              uniformsNames: Dp,
+        isReadyForSubMesh(QY, bY) {
+          const lY = bY._drawWrapper;
+          if (this.isFrozen && lY.effect && lY._wasPreviouslyReady) return !0;
+          bY.materialDefines || (bY.materialDefines = new KY);
+          const HY = bY.materialDefines,
+            vY = this.F_();
+          if (this._isReadyForSubMesh(bY)) return !0;
+          if ((0, xY.$)(QY, vY, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, !1, HY, void 0, void 0, void 0, this._isVertexOutputInvariant), (0, xY.P)(QY, HY, !0, !1), HY.IMAGEPROCESSINGPOSTPROCESS !== vY.imageProcessingConfiguration.applyByPostProcess && HY.markAsMiscDirty(), HY.DITHER !== this.dithering && HY.markAsMiscDirty(), HY.SKY_RAW_HDR_OUTPUT !== this.rawHdrOutput && HY.markAsMiscDirty(), HY.isDirty) {
+            HY.markAsProcessed(), vY.resetCachedMaterial();
+            const QY = new oY.e;
+            HY.FOG && QY.addFallback(1, "FOG"), HY.IMAGEPROCESSINGPOSTPROCESS = vY.imageProcessingConfiguration.applyByPostProcess, HY.DITHER = this.dithering, HY.SKY_RAW_HDR_OUTPUT = this.rawHdrOutput;
+            const lY = [pY.g.PositionKind];
+            HY.VERTEXCOLOR && lY.push(pY.g.ColorKind);
+            const qY = "sky",
+              BY = ["world", "viewProjection", "view", "vFogInfos", "vFogColor", "logarithmicDepthConstant", "pointSize", "luminance", "turbidity", "rayleigh", "mieCoefficient", "mieDirectionalG", "sunPosition", "cameraPosition", "cameraOffset", "up", "cloudiness", "maxColorValue"];
+            (0, FY.e)(BY);
+            const VY = HY.toString();
+            bY.setEffect(vY.GK().createEffect(qY, {
+              attributes: lY,
+              uniformsNames: BY,
               uniformBuffersNames: [],
               samplers: [],
-              defines: ap,
-              fallbacks: op,
+              defines: VY,
+              fallbacks: QY,
               onCompiled: this.onCompiled,
               onError: this.onError,
               shaderLanguage: this._shaderLanguage,
-              extraInitializationsAsync: pp._ShaderLoader.getLoadCallback(this._shaderLanguage)
-            }, zp.kU()), Tp, this._materialContext)
+              extraInitializationsAsync: YY._ShaderLoader.getLoadCallback(this._shaderLanguage)
+            }, vY.GK()), HY, this._materialContext)
           }
-          return !(!gp.effect || !gp.effect.isReady()) && (Tp._renderId = zp.getRenderId(), Zp._wasPreviouslyReady = !0, !0)
+          return !(!bY.effect || !bY.effect.isReady()) && (HY._renderId = vY.getRenderId(), lY._wasPreviouslyReady = !0, !0)
         }
-        bindForSubMesh(pp, op, gp) {
-          const Zp = this.rK(),
-            Tp = gp.materialDefines;
-          if (!Tp) return;
-          const zp = gp.effect;
-          if (!zp) return;
-          this._activeEffect = zp, this.bindOnlyWorldMatrix(pp), this._activeEffect.setMatrix("viewProjection", Zp.getTransformMatrix()), this._mustRebind(Zp, zp, gp) && ((0, Cp.f)(zp, this, Zp), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, ip.p)(Tp, zp, Zp)), Zp.fogEnabled && op.applyFog && Zp.fogMode !== lp.e.FOGMODE_NONE && this._activeEffect.setMatrix("view", Zp.getViewMatrix()), (0, ip.l)(Zp, op, this._activeEffect, this.rawHdrOutput);
-          const Dp = Zp.activeCamera;
-          if (Dp) {
-            const pp = Dp.getWorldMatrix();
-            this._cameraPosition.x = pp.m[12], this._cameraPosition.y = pp.m[13], this._cameraPosition.z = pp.m[14], this._activeEffect.setVector3("cameraPosition", Op.h.Gy[0].Ix(this._cameraPosition).Ngp(Zp.floatingOriginOffset))
+        bindForSubMesh(YY, QY, bY) {
+          const lY = this.F_(),
+            HY = bY.materialDefines;
+          if (!HY) return;
+          const vY = bY.effect;
+          if (!vY) return;
+          this._activeEffect = vY, this.bindOnlyWorldMatrix(YY), this._activeEffect.setMatrix("viewProjection", lY.getTransformMatrix()), this._mustRebind(lY, vY, bY) && ((0, FY.f)(vY, this, lY), this.pointsCloud && this._activeEffect.setFloat("pointSize", this.pointSize), this._useLogarithmicDepth && (0, xY.r)(HY, vY, lY)), lY.fogEnabled && QY.applyFog && lY.fogMode !== ZY.e.FOGMODE_NONE && this._activeEffect.setMatrix("view", lY.getViewMatrix()), (0, xY.h)(lY, QY, this._activeEffect, this.rawHdrOutput);
+          const BY = lY.activeCamera;
+          if (BY) {
+            const YY = BY.getWorldMatrix();
+            this._cameraPosition.x = YY.m[12], this._cameraPosition.y = YY.m[13], this._cameraPosition.z = YY.m[14], this._activeEffect.setVector3("cameraPosition", qY.k.Rm[0].K3(this._cameraPosition).ilY(lY.floatingOriginOffset))
           }
           if (this._activeEffect.setVector3("cameraOffset", this.cameraOffset), this._activeEffect.setVector3("up", this.up), (this.rawHdrOutput || this.luminance > 0) && this._activeEffect.setFloat("luminance", this.luminance), this._activeEffect.setFloat("turbidity", this.turbidity), this._activeEffect.setFloat("rayleigh", this.rayleigh), this._activeEffect.setFloat("mieCoefficient", this.mieCoefficient), this._activeEffect.setFloat("mieDirectionalG", this.mieDirectionalG), this._activeEffect.setFloat("cloudiness", this.cloudiness), this.rawHdrOutput) {
-            const pp = Zp.kU()._currentRenderTarget;
-            this._activeEffect.setFloat("maxColorValue", rp(pp?.texture?.type))
+            const YY = lY.GK()._currentRenderTarget;
+            this._activeEffect.setFloat("maxColorValue", eY(YY?.texture?.type))
           }
           if (!this.useSunPosition) {
-            const pp = Math.PI * (this.inclination - .5),
-              op = 2 * Math.PI * (this.azimuth - .5);
-            this.sunPosition.x = this.distance * Math.cos(op) * Math.cos(pp), this.sunPosition.y = this.distance * Math.sin(-pp), this.sunPosition.z = this.distance * Math.sin(op) * Math.cos(pp), Op.d.FromUnitVectorsToRef(Op.j.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
+            const YY = Math.PI * (this.inclination - .5),
+              QY = 2 * Math.PI * (this.azimuth - .5);
+            this.sunPosition.x = this.distance * Math.cos(QY) * Math.cos(YY), this.sunPosition.y = this.distance * Math.sin(-YY), this.sunPosition.z = this.distance * Math.sin(QY) * Math.cos(YY), qY.i.FromUnitVectorsToRef(qY.l.UpReadOnly, this.up, this._skyOrientation), this.sunPosition.rotateByQuaternionToRef(this._skyOrientation, this.sunPosition)
           }
-          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(op, this._activeEffect, gp)
+          this._activeEffect.setVector3("sunPosition", this.sunPosition), this._afterBind(QY, this._activeEffect, bY)
         }
         getAnimatables() {
           return []
         }
-        dispose(pp) {
-          super.dispose(pp)
+        dispose(YY) {
+          super.dispose(YY)
         }
-        clone(op) {
-          return zp.d.Clone((() => new pp(op, this.rK())), this)
+        clone(QY) {
+          return vY.e.Clone((() => new YY(QY, this.F_())), this)
         }
         serialize() {
-          const pp = super.serialize();
-          return pp.customType = "BABYLON.SkyMaterial", pp
+          const YY = super.serialize();
+          return YY.customType = "BABYLON.SkyMaterial", YY
         }
         getClassName() {
           return "SkyMaterial"
         }
-        static Parse(op, gp, Zp) {
-          return zp.d.Parse((() => new pp(op.name, gp)), op, gp, Zp)
+        static Parse(QY, bY, lY) {
+          return vY.e.Parse((() => new YY(QY.name, bY)), QY, bY, lY)
         }
       }, (() => {
-        const gp = "function" === typeof Symbol && Symbol.metadata ? Object.create(kp[Symbol.metadata] ?? null) : void 0;
-        op = [(0, Tp.J)()], Dp = [(0, Tp.J)()], Bp = [(0, Tp.J)()], bp = [(0, Tp.J)()], dp = [(0, Tp.J)()], Vp = [(0, Tp.J)()], vp = [(0, Tp.J)()], Sp = [(0, Tp.J)()], Rp = [(0, Tp.I)()], Fp = [(0, Tp.J)()], Ap = [(0, Tp.I)()], yp = [(0, Tp.I)()], sp = [(0, Tp.J)()], Jp = [(0, Tp.J)()], Lp = [(0, Tp.J)()], (0, Zp.j)(null, null, op, {
+        const bY = "function" === typeof Symbol && Symbol.metadata ? Object.create(dY[Symbol.metadata] ?? null) : void 0;
+        QY = [(0, HY.F)()], BY = [(0, HY.F)()], yY = [(0, HY.F)()], fY = [(0, HY.F)()], DY = [(0, HY.F)()], GY = [(0, HY.F)()], AY = [(0, HY.F)()], LY = [(0, HY.F)()], mY = [(0, HY.C)()], PY = [(0, HY.F)()], rY = [(0, HY.C)()], jY = [(0, HY.C)()], cY = [(0, HY.F)()], hY = [(0, HY.F)()], wY = [(0, HY.F)()], (0, lY.k)(null, null, QY, {
           kind: "field",
           name: "luminance",
           static: !1,
           private: !1,
           access: {
-            has: pp => "luminance" in pp,
-            get: pp => pp.luminance,
-            set: (pp, op) => {
-              pp.luminance = op
+            has: YY => "luminance" in YY,
+            get: YY => YY.luminance,
+            set: (YY, QY) => {
+              YY.luminance = QY
             }
           },
-          metadata: gp
-        }, Mp, np), (0, Zp.j)(null, null, Dp, {
+          metadata: bY
+        }, gY, zY), (0, lY.k)(null, null, BY, {
           kind: "field",
           name: "turbidity",
           static: !1,
           private: !1,
           access: {
-            has: pp => "turbidity" in pp,
-            get: pp => pp.turbidity,
-            set: (pp, op) => {
-              pp.turbidity = op
+            has: YY => "turbidity" in YY,
+            get: YY => YY.turbidity,
+            set: (YY, QY) => {
+              YY.turbidity = QY
             }
           },
-          metadata: gp
-        }, Xp, mp), (0, Zp.j)(null, null, Bp, {
+          metadata: bY
+        }, iY, uY), (0, lY.k)(null, null, yY, {
           kind: "field",
           name: "rayleigh",
           static: !1,
           private: !1,
           access: {
-            has: pp => "rayleigh" in pp,
-            get: pp => pp.rayleigh,
-            set: (pp, op) => {
-              pp.rayleigh = op
+            has: YY => "rayleigh" in YY,
+            get: YY => YY.rayleigh,
+            set: (YY, QY) => {
+              YY.rayleigh = QY
             }
           },
-          metadata: gp
-        }, Wp, cp), (0, Zp.j)(null, null, bp, {
+          metadata: bY
+        }, OY, WY), (0, lY.k)(null, null, fY, {
           kind: "field",
           name: "mieCoefficient",
           static: !1,
           private: !1,
           access: {
-            has: pp => "mieCoefficient" in pp,
-            get: pp => pp.mieCoefficient,
-            set: (pp, op) => {
-              pp.mieCoefficient = op
+            has: YY => "mieCoefficient" in YY,
+            get: YY => YY.mieCoefficient,
+            set: (YY, QY) => {
+              YY.mieCoefficient = QY
             }
           },
-          metadata: gp
-        }, Gp, wp), (0, Zp.j)(null, null, dp, {
+          metadata: bY
+        }, tY, EY), (0, lY.k)(null, null, DY, {
           kind: "field",
           name: "mieDirectionalG",
           static: !1,
           private: !1,
           access: {
-            has: pp => "mieDirectionalG" in pp,
-            get: pp => pp.mieDirectionalG,
-            set: (pp, op) => {
-              pp.mieDirectionalG = op
+            has: YY => "mieDirectionalG" in YY,
+            get: YY => YY.mieDirectionalG,
+            set: (YY, QY) => {
+              YY.mieDirectionalG = QY
             }
           },
-          metadata: gp
-        }, Pp, Hp), (0, Zp.j)(null, null, Vp, {
+          metadata: bY
+        }, UY, NY), (0, lY.k)(null, null, GY, {
           kind: "field",
           name: "distance",
           static: !1,
           private: !1,
           access: {
-            has: pp => "distance" in pp,
-            get: pp => pp.distance,
-            set: (pp, op) => {
-              pp.distance = op
+            has: YY => "distance" in YY,
+            get: YY => YY.distance,
+            set: (YY, QY) => {
+              YY.distance = QY
             }
           },
-          metadata: gp
-        }, Yp, xp), (0, Zp.j)(null, null, vp, {
+          metadata: bY
+        }, IY, sY), (0, lY.k)(null, null, AY, {
           kind: "field",
           name: "inclination",
           static: !1,
           private: !1,
           access: {
-            has: pp => "inclination" in pp,
-            get: pp => pp.inclination,
-            set: (pp, op) => {
-              pp.inclination = op
+            has: YY => "inclination" in YY,
+            get: YY => YY.inclination,
+            set: (YY, QY) => {
+              YY.inclination = QY
             }
           },
-          metadata: gp
-        }, Qp, Ep), (0, Zp.j)(null, null, Sp, {
+          metadata: bY
+        }, nY, MY), (0, lY.k)(null, null, LY, {
           kind: "field",
           name: "azimuth",
           static: !1,
           private: !1,
           access: {
-            has: pp => "azimuth" in pp,
-            get: pp => pp.azimuth,
-            set: (pp, op) => {
-              pp.azimuth = op
+            has: YY => "azimuth" in YY,
+            get: YY => YY.azimuth,
+            set: (YY, QY) => {
+              YY.azimuth = QY
             }
           },
-          metadata: gp
-        }, hp, tp), (0, Zp.j)(null, null, Rp, {
+          metadata: bY
+        }, aY, XY), (0, lY.k)(null, null, mY, {
           kind: "field",
           name: "sunPosition",
           static: !1,
           private: !1,
           access: {
-            has: pp => "sunPosition" in pp,
-            get: pp => pp.sunPosition,
-            set: (pp, op) => {
-              pp.sunPosition = op
+            has: YY => "sunPosition" in YY,
+            get: YY => YY.sunPosition,
+            set: (YY, QY) => {
+              YY.sunPosition = QY
             }
           },
-          metadata: gp
-        }, ep, fp), (0, Zp.j)(null, null, Fp, {
+          metadata: bY
+        }, TY, RY), (0, lY.k)(null, null, PY, {
           kind: "field",
           name: "useSunPosition",
           static: !1,
           private: !1,
           access: {
-            has: pp => "useSunPosition" in pp,
-            get: pp => pp.useSunPosition,
-            set: (pp, op) => {
-              pp.useSunPosition = op
+            has: YY => "useSunPosition" in YY,
+            get: YY => YY.useSunPosition,
+            set: (YY, QY) => {
+              YY.useSunPosition = QY
             }
           },
-          metadata: gp
-        }, Kp, Np), (0, Zp.j)(null, null, Ap, {
+          metadata: bY
+        }, SY, JY), (0, lY.k)(null, null, rY, {
           kind: "field",
           name: "cameraOffset",
           static: !1,
           private: !1,
           access: {
-            has: pp => "cameraOffset" in pp,
-            get: pp => pp.cameraOffset,
-            set: (pp, op) => {
-              pp.cameraOffset = op
+            has: YY => "cameraOffset" in YY,
+            get: YY => YY.cameraOffset,
+            set: (YY, QY) => {
+              YY.cameraOffset = QY
             }
           },
-          metadata: gp
-        }, po, oo), (0, Zp.j)(null, null, yp, {
+          metadata: bY
+        }, kY, YQ), (0, lY.k)(null, null, jY, {
           kind: "field",
           name: "up",
           static: !1,
           private: !1,
           access: {
-            has: pp => "up" in pp,
-            get: pp => pp.up,
-            set: (pp, op) => {
-              pp.up = op
+            has: YY => "up" in YY,
+            get: YY => YY.up,
+            set: (YY, QY) => {
+              YY.up = QY
             }
           },
-          metadata: gp
-        }, go, Zo), (0, Zp.j)(null, null, sp, {
+          metadata: bY
+        }, QQ, bQ), (0, lY.k)(null, null, cY, {
           kind: "field",
           name: "dithering",
           static: !1,
           private: !1,
           access: {
-            has: pp => "dithering" in pp,
-            get: pp => pp.dithering,
-            set: (pp, op) => {
-              pp.dithering = op
+            has: YY => "dithering" in YY,
+            get: YY => YY.dithering,
+            set: (YY, QY) => {
+              YY.dithering = QY
             }
           },
-          metadata: gp
-        }, To, zo), (0, Zp.j)(null, null, Jp, {
+          metadata: bY
+        }, lQ, HQ), (0, lY.k)(null, null, hY, {
           kind: "field",
           name: "rawHdrOutput",
           static: !1,
           private: !1,
           access: {
-            has: pp => "rawHdrOutput" in pp,
-            get: pp => pp.rawHdrOutput,
-            set: (pp, op) => {
-              pp.rawHdrOutput = op
+            has: YY => "rawHdrOutput" in YY,
+            get: YY => YY.rawHdrOutput,
+            set: (YY, QY) => {
+              YY.rawHdrOutput = QY
             }
           },
-          metadata: gp
-        }, Oo, Do), (0, Zp.j)(null, null, Lp, {
+          metadata: bY
+        }, vQ, qQ), (0, lY.k)(null, null, wY, {
           kind: "field",
           name: "cloudiness",
           static: !1,
           private: !1,
           access: {
-            has: pp => "cloudiness" in pp,
-            get: pp => pp.cloudiness,
-            set: (pp, op) => {
-              pp.cloudiness = op
+            has: YY => "cloudiness" in YY,
+            get: YY => YY.cloudiness,
+            set: (YY, QY) => {
+              YY.cloudiness = QY
             }
           },
-          metadata: gp
-        }, ao, Bo), gp && Object.defineProperty(pp, Symbol.metadata, {
+          metadata: bY
+        }, BQ, VQ), bY && Object.defineProperty(YY, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: gp
+          value: bY
         })
-      })(), pp._ShaderLoader = new jp.c((() => [gp.e(377).then((() => gp(67808))), gp.e(372).then((() => gp(67812)))]), (() => [gp.e(387).then((() => gp(67817))), gp.e(382).then((() => gp(67821)))])), pp
+      })(), YY._ShaderLoader = new CY.e((() => [bY.e(377).then((() => bY(68239))), bY.e(372).then((() => bY(68247)))]), (() => [bY.e(387).then((() => bY(68255))), bY.e(382).then((() => bY(68257)))])), YY
     })();
-    (0, bp.g)("BABYLON.SkyMaterial", dp)
+    (0, fY.h)("BABYLON.SkyMaterial", DY)
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,294 +1,294 @@
 export const id = 204;
 export const ids = [204];
 export const modules = {
-  41491: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ip,
-      f: () => rp,
-      h: () => jp,
-      k: () => Vp,
-      m: () => bp,
-      n: () => dp,
-      q: () => Up
+  41701: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => xY,
+      g: () => eY,
+      j: () => CY,
+      n: () => GY,
+      p: () => fY,
+      t: () => DY,
+      x: () => KY
     });
-    var Zp = gp(38201),
-      Tp = gp(4273),
-      zp = gp(4281),
-      Op = gp(11654),
-      Dp = gp(1946),
-      ap = gp(41109),
-      Bp = gp(64),
-      Ip = gp(79),
-      lp = gp(1620);
+    var lY = bY(38365),
+      HY = bY(4196),
+      vY = bY(4204),
+      qY = bY(11844),
+      BY = bY(1897),
+      VY = bY(41315),
+      yY = bY(64),
+      pY = bY(84),
+      ZY = bY(1418);
 
-    function bp() {
-      var pp;
-      return (0, Dp.h)(Tp.c, (0, Tp.C)()), (0, lp.jsx)(lp.Fragment, {
-        children: null === (pp = (0, Tp.C)()) || void 0 === pp ? void 0 : pp.content
+    function fY() {
+      var YY;
+      return (0, BY.f)(HY.g, (0, HY.I)()), (0, ZY.jsx)(ZY.Fragment, {
+        children: null === (YY = (0, HY.I)()) || void 0 === YY ? void 0 : YY.content
       })
     }
 
-    function jp(pp) {
-      var op;
+    function CY(YY) {
+      var QY;
       let {
-        show: gp
-      } = pp;
-      (0, Dp.h)(Tp.c, (0, Tp.C)());
-      const ap = null === (op = (0, Tp.C)()) || void 0 === op ? void 0 : op.menu;
-      return (0, Bp.useEffect)((() => {
-        var pp;
-        gp || (null === ap || void 0 === ap || null === (pp = ap.onClose) || void 0 === pp || pp.call(ap), (0, zp.p)())
-      }), [gp, ap]), (0, Bp.useEffect)((() => gp ? (0, Op.d)(zp.y, zp.g) : void 0), [gp]), (0, lp.jsx)(Zp.e, {
-        showing: gp,
+        show: bY
+      } = YY;
+      (0, BY.f)(HY.g, (0, HY.I)());
+      const VY = null === (QY = (0, HY.I)()) || void 0 === QY ? void 0 : QY.menu;
+      return (0, yY.useEffect)((() => {
+        var YY;
+        bY || (null === VY || void 0 === VY || null === (YY = VY.onClose) || void 0 === YY || YY.call(VY), (0, vY.l)())
+      }), [bY, VY]), (0, yY.useEffect)((() => bY ? (0, qY.f)(vY.v, vY.e) : void 0), [bY]), (0, ZY.jsx)(lY.b, {
+        showing: bY,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ap || void 0 === ap ? void 0 : ap.content
+        children: null === VY || void 0 === VY ? void 0 : VY.content
       })
     }
-    const qp = new Map;
+    const oY = new Map;
 
-    function Cp(pp) {
-      let op = qp.get(pp);
-      return op || (op = new ap.d, qp.set(pp, op)), op
+    function FY(YY) {
+      let QY = oY.get(YY);
+      return QY || (QY = new VY.e, oY.set(YY, QY)), QY
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        placement: op = "bottom"
-      } = pp;
-      const gp = (0, Bp.useRef)(null);
-      return (0, Bp.useLayoutEffect)((() => Cp(op).claim(gp.current)), [op]), (0, lp.jsx)("div", {
-        ref: gp,
-        id: `clientGameHud-${op}`,
+        placement: QY = "bottom"
+      } = YY;
+      const bY = (0, yY.useRef)(null);
+      return (0, yY.useLayoutEffect)((() => FY(QY).claim(bY.current)), [QY]), (0, ZY.jsx)("div", {
+        ref: bY,
+        id: `clientGameHud-${QY}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Up(pp) {
-      return (0, ap.e)(Cp(pp))
+    function KY(YY) {
+      return (0, VY.h)(FY(YY))
     }
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        children: op,
-        placement: gp = "bottom"
-      } = pp;
-      const Zp = Up(gp);
-      return Zp ? (0, Ip.createPortal)(op, Zp) : null
+        children: QY,
+        placement: bY = "bottom"
+      } = YY;
+      const lY = KY(bY);
+      return lY ? (0, pY.createPortal)(QY, lY) : null
     }
-    const dp = new ap.d;
+    const DY = new VY.e;
 
-    function Vp() {
-      const pp = (0, ap.e)(dp);
-      return (0, lp.jsx)("div", {
+    function GY() {
+      const YY = (0, VY.h)(DY);
+      return (0, ZY.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === pp ? void 0 : {
-          "--top-hud-floor": `${pp}px`
+        style: null === YY ? void 0 : {
+          "--top-hud-floor": `${YY}px`
         },
-        children: (0, lp.jsx)(ip, {
+        children: (0, ZY.jsx)(xY, {
           placement: "topCentre"
         })
       })
     }
   },
-  38201: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp
+  38365: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    var Zp = gp(6657),
-      Tp = gp(6651);
+    var lY = bY(6691),
+      HY = bY(6673);
 
-    function zp(pp) {
+    function vY(YY) {
       let {
-        children: op,
-        showing: gp,
-        globallyUniqueKey: zp,
-        alwaysMountChildren: Op = !1,
-        doGameplayStartStopOnShow: Dp = !0,
-        keepsMovement: ap = !1
-      } = pp;
-      return (0, Tp.d)(!0, gp, zp, ap), (0, Zp.e)(Dp, gp), gp || Op ? op : null
+        children: QY,
+        showing: bY,
+        globallyUniqueKey: vY,
+        alwaysMountChildren: qY = !1,
+        doGameplayStartStopOnShow: BY = !0,
+        keepsMovement: VY = !1
+      } = YY;
+      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
     }
   },
-  11654: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      d: () => Tp
+  11844: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY,
+      f: () => HY
     });
-    let Zp = null;
-    const Tp = function(pp) {
-        const op = {
-          cycle: pp,
+    let lY = null;
+    const HY = function(YY) {
+        const QY = {
+          cycle: YY,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zp = op, () => {
-          Zp === op && (Zp = null)
+        return lY = QY, () => {
+          lY === QY && (lY = null)
         }
       },
-      zp = () => {
-        var pp;
-        return null !== (pp = Zp) && void 0 !== pp && pp.canCycle() ? Zp.cycle : null
+      vY = () => {
+        var YY;
+        return null !== (YY = lY) && void 0 !== YY && YY.canCycle() ? lY.cycle : null
       }
   },
-  67828: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      Smp2OnboardingUi: () => ip
+  68263: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      Smp2OnboardingUi: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(65495),
-      Dp = gp(20),
-      ap = gp(41491),
-      Bp = gp(4015),
-      Ip = gp(2759),
-      lp = gp(1607),
-      bp = gp(5196),
-      jp = gp(1401),
-      qp = gp(65492),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(65790),
+      BY = bY(18),
+      VY = bY(41701),
+      yY = bY(3911),
+      pY = bY(2676),
+      ZY = bY(1587),
+      fY = bY(5098),
+      CY = bY(1393),
+      oY = bY(65786),
+      FY = bY(1418);
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        store: op
-      } = pp;
-      const gp = function(pp) {
-          const [op, gp] = (0, Zp.useState)((() => pp.get()));
-          return (0, Zp.useEffect)((() => {
-            const op = Dp.e.subscribe(qp.d, (pp => {
-              gp(pp)
+        store: QY
+      } = YY;
+      const bY = function(YY) {
+          const [QY, bY] = (0, lY.useState)((() => YY.get()));
+          return (0, lY.useEffect)((() => {
+            const QY = BY.n.subscribe(oY.e, (YY => {
+              bY(YY)
             }));
-            return gp(pp.get()), () => {
-              Dp.e.unsubscribe(op)
+            return bY(YY.get()), () => {
+              BY.n.unsubscribe(QY)
             }
-          }), [pp]), op
-        }(op),
-        Tp = (0, bp.c)(),
-        zp = (0, jp.h)().length > 0,
-        Op = !Tp && !zp;
-      (0, Zp.useEffect)((() => {
-        op.setShowing(Op)
-      }), [op, Op]);
-      const ip = Boolean(gp.path);
-      return (0, Zp.useEffect)((() => {
-        if (ip) return (0, Bp.f)()
-      }), [ip]), Op ? (0, Cp.jsxs)(Cp.Fragment, {
-        children: [gp.path && (0, Cp.jsx)(ap.f, {
+          }), [YY]), QY
+        }(QY),
+        HY = (0, fY.b)(),
+        vY = (0, CY.h)().length > 0,
+        qY = !HY && !vY;
+      (0, lY.useEffect)((() => {
+        QY.setShowing(qY)
+      }), [QY, qY]);
+      const xY = Boolean(bY.path);
+      return (0, lY.useEffect)((() => {
+        if (xY) return (0, yY.d)()
+      }), [xY]), qY ? (0, FY.jsxs)(FY.Fragment, {
+        children: [bY.path && (0, FY.jsx)(VY.g, {
           placement: "topRight",
-          children: (0, Cp.jsx)(Up, {
-            path: gp.path
+          children: (0, FY.jsx)(KY, {
+            path: bY.path
           })
-        }), gp.reward && (0, Cp.jsxs)(lp.b, {
+        }), bY.reward && (0, FY.jsxs)(ZY.c, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${qp.g}ms`
+            "--smp2-reward-show-ms": `${oY.f}ms`
           },
-          children: [(0, Cp.jsx)("span", {
+          children: [(0, FY.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Cp.jsx)("div", {
+          }), (0, FY.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Cp.jsx)(Ip.b, {
-              itemName: gp.reward.icon,
+            children: (0, FY.jsx)(pY.d, {
+              itemName: bY.reward.icon,
               amount: 1
             })
-          }), (0, Cp.jsxs)("div", {
+          }), (0, FY.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Cp.jsx)("strong", {
-              children: gp.reward.title
-            }), (0, Cp.jsx)("span", {
-              children: gp.reward.text
+            children: [(0, FY.jsx)("strong", {
+              children: bY.reward.title
+            }), (0, FY.jsx)("span", {
+              children: bY.reward.text
             })]
           })]
-        }, gp.reward.id)]
+        }, bY.reward.id)]
       }) : null
     }
 
-    function Up(pp) {
+    function KY(YY) {
       let {
-        path: op
-      } = pp;
-      const gp = op.steps[op.step],
-        Zp = (0, Op.m)(gp);
-      return (0, Cp.jsxs)(lp.b, {
+        path: QY
+      } = YY;
+      const bY = QY.steps[QY.step],
+        lY = (0, qY.j)(bY);
+      return (0, FY.jsxs)(ZY.c, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, Cp.jsx)("span", {
+        children: [(0, FY.jsx)("span", {
           className: "Smp2PathTitle",
-          children: op.title
-        }), (0, Cp.jsx)("div", {
+          children: QY.title
+        }), (0, FY.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: op.steps.map(((pp, gp) => (0, Cp.jsx)("span", {
-            className: zp()("Smp2PathSegment", {
-              Filled: gp < op.step,
-              Current: gp === op.step
+          children: QY.steps.map(((YY, bY) => (0, FY.jsx)("span", {
+            className: vY()("Smp2PathSegment", {
+              Filled: bY < QY.step,
+              Current: bY === QY.step
             })
-          }, pp.key)))
-        }), (0, Cp.jsxs)("div", {
+          }, YY.key)))
+        }), (0, FY.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Cp.jsx)(lp.b, {
+          children: [(0, FY.jsx)(ZY.c, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, Cp.jsx)(Ip.b, {
-              itemName: gp.icon,
+            children: (0, FY.jsx)(pY.d, {
+              itemName: bY.icon,
               amount: 1
             })
-          }), (0, Cp.jsx)("span", {
+          }), (0, FY.jsx)("span", {
             className: "Smp2PathStepText",
-            children: gp.text
-          }), Zp > 1 && (0, Cp.jsxs)("span", {
+            children: bY.text
+          }), lY > 1 && (0, FY.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [op.progress, "/", Zp]
+            children: [QY.progress, "/", lY]
           })]
-        }, `${op.step}`)]
+        }, `${QY.step}`)]
       })
     }
   },
-  41109: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => zp
+  41315: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY,
+      h: () => vY
     });
-    var Zp = gp(64);
-    class Tp {
+    var lY = bY(64);
+    class HY {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(pp) {
-        if (pp !== this.value) {
-          this.value = pp;
-          for (const pp of this.listeners) pp()
+      set(YY) {
+        if (YY !== this.value) {
+          this.value = YY;
+          for (const YY of this.listeners) YY()
         }
       }
-      claim(pp) {
-        return this.set(pp), () => {
-          this.value === pp && this.set(null)
+      claim(YY) {
+        return this.set(YY), () => {
+          this.value === YY && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
+      subscribe(YY) {
+        return this.listeners.add(YY), () => {
+          this.listeners.delete(YY)
         }
       }
     }
 
-    function zp(pp) {
-      const [op, gp] = (0, Zp.useState)((() => pp.get()));
-      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
-        gp(pp.get())
-      })))), [pp]), op
+    function vY(YY) {
+      const [QY, bY] = (0, lY.useState)((() => YY.get()));
+      return (0, lY.useEffect)((() => (bY(YY.get()), YY.subscribe((() => {
+        bY(YY.get())
+      })))), [YY]), QY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

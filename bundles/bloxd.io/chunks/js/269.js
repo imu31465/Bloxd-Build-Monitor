@@ -1,270 +1,270 @@
 export const id = 269;
 export const ids = [269];
 export const modules = {
-  41120: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      isMoreOptionsInFooter: () => tp,
-      isOnboardingShort: () => ep,
-      showOnboardingPopup: () => fp
+  41331: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      isMoreOptionsInFooter: () => XY,
+      isOnboardingShort: () => TY,
+      showOnboardingPopup: () => RY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(1521),
-      Dp = gp(1639),
-      ap = gp(1840),
-      Bp = gp(2893),
-      Ip = gp(1954),
-      lp = gp(1655),
-      bp = gp(1205),
-      jp = gp(6435),
-      qp = gp(2073),
-      Cp = gp(441),
-      ip = gp(2067),
-      Up = gp(3257),
-      rp = gp(1446),
-      dp = gp(38470),
-      Vp = gp(4191),
-      vp = gp(2958),
-      Sp = gp(1437),
-      Rp = gp(1875),
-      Fp = gp(1620);
-    const Ap = "OnboardingMorePanel";
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(1517),
+      BY = bY(1604),
+      VY = bY(1776),
+      yY = bY(2814),
+      pY = bY(1900),
+      ZY = bY(1621),
+      fY = bY(1197),
+      CY = bY(6405),
+      oY = bY(2004),
+      FY = bY(446),
+      xY = bY(2001),
+      KY = bY(3148),
+      eY = bY(1447),
+      DY = bY(38605),
+      GY = bY(4110),
+      AY = bY(2860),
+      LY = bY(1440),
+      mY = bY(1813),
+      PY = bY(1418);
+    const rY = "OnboardingMorePanel";
 
-    function yp(pp) {
+    function jY(YY) {
       let {
-        open: op,
-        onToggle: gp
-      } = pp;
+        open: QY,
+        onToggle: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)("button", {
+        t: lY
+      } = (0, qY.B)();
+      return (0, PY.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": op,
-        "aria-controls": op ? Ap : void 0,
+        "aria-expanded": QY,
+        "aria-controls": QY ? rY : void 0,
         onClick: () => {
-          op || (0, jp.k)("more"), gp()
+          QY || (0, CY.n)("more"), bY()
         },
-        children: [Zp("homePage:onboardingMoreOptions"), (0, Fp.jsx)(Rp.e, {
-          name: op ? "caret-up" : "caret-down"
+        children: [lY("homePage:onboardingMoreOptions"), (0, PY.jsx)(mY.e, {
+          name: QY ? "caret-up" : "caret-down"
         })]
       })
     }
-    const sp = Object.entries(qp.d).filter((pp => {
-      let [, op] = pp;
-      return "default" === op.cosmeticPack
+    const cY = Object.entries(oY.e).filter((YY => {
+      let [, QY] = YY;
+      return "default" === QY.cosmeticPack
     }));
 
-    function Jp(pp) {
-      return ip.d.default.colourGroups[pp].colours.map(((pp, op) => {
+    function hY(YY) {
+      return xY.c.default.colourGroups[YY].colours.map(((YY, QY) => {
         let {
-          rbg: gp,
-          order: Zp
-        } = pp;
+          rbg: bY,
+          order: lY
+        } = YY;
         return {
-          rbg: gp,
-          order: Zp,
-          index: op
+          rbg: bY,
+          order: lY,
+          index: QY
         }
-      })).sort(((pp, op) => pp.order - op.order))
+      })).sort(((YY, QY) => YY.order - QY.order))
     }
-    const Lp = Jp("eyes"),
-      kp = Jp("skin");
+    const wY = hY("eyes"),
+      dY = hY("skin");
 
-    function Mp(pp, op) {
-      var gp;
-      if (void 0 === op || "default" !== (null === (gp = (0, Up.j)(pp, op)) || void 0 === gp ? void 0 : gp.cosmeticPack)) return null;
-      const Zp = (0, Up.g)(op);
-      return Zp && [Zp[0], Number(Zp[1])]
-    }
-
-    function np(pp, op, gp) {
-      return `${pp}_${op}_${gp}`
+    function gY(YY, QY) {
+      var bY;
+      if (void 0 === QY || "default" !== (null === (bY = (0, KY.k)(YY, QY)) || void 0 === bY ? void 0 : bY.cosmeticPack)) return null;
+      const lY = (0, KY.h)(QY);
+      return lY && [lY[0], Number(lY[1])]
     }
 
-    function Xp(pp) {
+    function zY(YY, QY, bY) {
+      return `${YY}_${QY}_${bY}`
+    }
+
+    function iY(YY) {
       let {
-        label: op,
-        colours: gp,
-        picked: Zp,
-        onPick: Tp
-      } = pp;
+        label: QY,
+        colours: bY,
+        picked: lY,
+        onPick: HY
+      } = YY;
       const {
-        t: Dp
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)("div", {
+        t: BY
+      } = (0, qY.B)();
+      return (0, PY.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, Fp.jsx)("div", {
+        children: [(0, PY.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: op
-        }), (0, Fp.jsx)("div", {
+          children: QY
+        }), (0, PY.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": op,
-          children: gp.map(((pp, op) => {
+          "aria-label": QY,
+          children: bY.map(((YY, QY) => {
             let {
-              rbg: gp,
-              index: Op
-            } = pp;
-            return (0, Fp.jsx)("button", {
+              rbg: bY,
+              index: qY
+            } = YY;
+            return (0, PY.jsx)("button", {
               type: "button",
-              className: zp()("OnboardingSwatch", {
-                OnboardingSwatchSelected: Op === Zp
+              className: vY()("OnboardingSwatch", {
+                OnboardingSwatchSelected: qY === lY
               }),
               style: {
-                backgroundColor: `rgb(${gp.join(",")})`
+                backgroundColor: `rgb(${bY.join(",")})`
               },
               role: "radio",
-              "aria-checked": Op === Zp,
-              "aria-label": Dp("homePage:onboardingColour", {
-                number: op + 1
+              "aria-checked": qY === lY,
+              "aria-label": BY("homePage:onboardingColour", {
+                number: QY + 1
               }),
               onClick: () => {
-                Tp(Op)
+                HY(qY)
               }
-            }, Op)
+            }, qY)
           }))
         })]
       })
     }
 
-    function mp(pp) {
+    function uY(YY) {
       let {
-        moreOptions: op,
-        onToggleMoreOptions: gp,
-        moreOptionsBelowPresets: Tp
-      } = pp;
+        moreOptions: QY,
+        onToggleMoreOptions: bY,
+        moreOptionsBelowPresets: HY
+      } = YY;
       const {
-        t: Dp
-      } = (0, Op.D)(), {
-        userContext: ap,
-        isUserContextUpdating: Bp
-      } = (0, Sp.d)(), [, Ip] = (0, Zp.useReducer)((pp => pp + 1), 0), lp = (0, Zp.useRef)({}), bp = (0, Zp.useRef)(null), qp = (0, Zp.useRef)({}), ip = (0, vp.d)(), Up = {
-        ...ap.getPlayerCosmetics(),
-        ...bp.current
-      }, Rp = (0, Zp.useRef)(null);
-      (0, Zp.useEffect)((() => {
-        var pp;
-        op && (null === (pp = Rp.current) || void 0 === pp || pp.scrollIntoView({
+        t: BY
+      } = (0, qY.B)(), {
+        userContext: VY,
+        isUserContextUpdating: yY
+      } = (0, LY.c)(), [, pY] = (0, lY.useReducer)((YY => YY + 1), 0), ZY = (0, lY.useRef)({}), fY = (0, lY.useRef)(null), oY = (0, lY.useRef)({}), xY = (0, AY.e)(), KY = {
+        ...VY.getPlayerCosmetics(),
+        ...fY.current
+      }, mY = (0, lY.useRef)(null);
+      (0, lY.useEffect)((() => {
+        var YY;
+        QY && (null === (YY = mY.current) || void 0 === YY || YY.scrollIntoView({
           block: "nearest"
         }))
-      }), [op]);
-      const Jp = (pp, op) => {
-          (0, dp.c)(pp, Object.entries(op)), ip.current ? Ip() : pp.publishUpdateIfCurrent()
+      }), [QY]);
+      const hY = (YY, QY) => {
+          (0, DY.b)(YY, Object.entries(QY)), xY.current ? pY() : YY.publishUpdateIfCurrent()
         },
-        mp = function(pp) {
+        uY = function(YY) {
           let {
-            isDefault: op = !1
+            isDefault: QY = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const gp = {
-            ...!Bp && ap.isLoggedIn() ? qp.current : bp.current,
-            ...pp
+          const bY = {
+            ...!yY && VY.isLoggedIn() ? oY.current : fY.current,
+            ...YY
           };
-          if (!Bp) return bp.current = null, qp.current = {}, void Jp(ap, gp);
-          bp.current = gp, op || (qp.current = {
-            ...qp.current,
-            ...pp
-          }), Ip(), rp.userContextManager.getCurrentUserContext().then((pp => {
-            if (bp.current !== gp) return;
-            bp.current = null;
-            const op = qp.current;
-            qp.current = {};
-            const Zp = pp.isLoggedIn() ? op : gp;
-            0 !== Object.keys(Zp).length ? Jp(pp, Zp) : ip.current && Ip()
-          })).catch((pp => {
-            console.warn("Couldn't put on the onboarding look held for the account", pp), bp.current === gp && (bp.current = null, qp.current = {}, ip.current && Ip())
+          if (!yY) return fY.current = null, oY.current = {}, void hY(VY, bY);
+          fY.current = bY, QY || (oY.current = {
+            ...oY.current,
+            ...YY
+          }), pY(), eY.userContextManager.getCurrentUserContext().then((YY => {
+            if (fY.current !== bY) return;
+            fY.current = null;
+            const QY = oY.current;
+            oY.current = {};
+            const lY = YY.isLoggedIn() ? QY : bY;
+            0 !== Object.keys(lY).length ? hY(YY, lY) : xY.current && pY()
+          })).catch((YY => {
+            console.warn("Couldn't put on the onboarding look held for the account", YY), fY.current === bY && (fY.current = null, oY.current = {}, xY.current && pY())
           }))
         },
-        Wp = (0, Zp.useRef)(!1);
-      (0, Zp.useEffect)((() => {
-        Wp.current || (Wp.current = !0, !Bp && ap.isLoggedIn() || mp((0, Cp.ec)(sp)[1].cosmetics, {
+        OY = (0, lY.useRef)(!1);
+      (0, lY.useEffect)((() => {
+        OY.current || (OY.current = !0, !yY && VY.isLoggedIn() || uY((0, FY.jc)(cY)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, Zp.useEffect)((() => () => {
-        ap.publishUpdateIfCurrent()
-      }), [ap]);
-      const cp = Mp("eyes", Up.eyes),
-        Gp = Mp("skin", Up.skin);
-      return (0, Fp.jsxs)(Fp.Fragment, {
-        children: [(0, Fp.jsx)("div", {
+      }), []), (0, lY.useEffect)((() => () => {
+        VY.publishUpdateIfCurrent()
+      }), [VY]);
+      const WY = gY("eyes", KY.eyes),
+        tY = gY("skin", KY.skin);
+      return (0, PY.jsxs)(PY.Fragment, {
+        children: [(0, PY.jsx)("div", {
           className: "OnboardingPresets",
-          children: sp.map(((pp, op) => {
-            let [gp, {
-              cosmetics: Zp
-            }] = pp;
-            const Tp = function(pp, op) {
-              return Object.entries(op).every((op => {
-                let [gp, Zp] = op;
-                return "skin" === gp || ("eyes" === gp ? (null === (Tp = Mp("eyes", pp.eyes)) || void 0 === Tp ? void 0 : Tp[0]) === (null === (zp = Mp("eyes", Zp)) || void 0 === zp ? void 0 : zp[0]) : pp[gp] === Zp);
-                var Tp, zp
+          children: cY.map(((YY, QY) => {
+            let [bY, {
+              cosmetics: lY
+            }] = YY;
+            const HY = function(YY, QY) {
+              return Object.entries(QY).every((QY => {
+                let [bY, lY] = QY;
+                return "skin" === bY || ("eyes" === bY ? (null === (HY = gY("eyes", YY.eyes)) || void 0 === HY ? void 0 : HY[0]) === (null === (vY = gY("eyes", lY)) || void 0 === vY ? void 0 : vY[0]) : YY[bY] === lY);
+                var HY, vY
               }))
-            }(Up, Zp);
-            return (0, Fp.jsx)("button", {
+            }(KY, lY);
+            return (0, PY.jsx)("button", {
               type: "button",
-              className: zp()("OnboardingPreset", {
-                OnboardingPresetSelected: Tp
+              className: vY()("OnboardingPreset", {
+                OnboardingPresetSelected: HY
               }),
-              "aria-label": Dp("homePage:onboardingPreset", {
-                number: op + 1
+              "aria-label": BY("homePage:onboardingPreset", {
+                number: QY + 1
               }),
-              "aria-pressed": Tp,
+              "aria-pressed": HY,
               onClick: () => {
-                (0, jp.k)(`preset.${gp}`);
+                (0, CY.n)(`preset.${bY}`);
                 const {
-                  eyes: pp,
-                  skin: op
-                } = lp.current;
-                mp({
-                  ...Zp,
-                  ...void 0 !== pp && {
-                    eyes: np("eyes", Mp("eyes", Zp.eyes)[0], pp)
+                  eyes: YY,
+                  skin: QY
+                } = ZY.current;
+                uY({
+                  ...lY,
+                  ...void 0 !== YY && {
+                    eyes: zY("eyes", gY("eyes", lY.eyes)[0], YY)
                   },
-                  ...void 0 !== op && {
-                    skin: np("skin", "0", op)
+                  ...void 0 !== QY && {
+                    skin: zY("skin", "0", QY)
                   }
                 })
               },
-              children: (0, Fp.jsx)("div", {
+              children: (0, PY.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${gp}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${bY}_preview.png)`
                 }
               })
-            }, gp)
+            }, bY)
           }))
-        }), Tp && (0, Fp.jsx)(yp, {
-          open: op,
-          onToggle: gp
-        }), op && (0, Fp.jsxs)("div", {
-          ref: Rp,
-          id: Ap,
+        }), HY && (0, PY.jsx)(jY, {
+          open: QY,
+          onToggle: bY
+        }), QY && (0, PY.jsxs)("div", {
+          ref: mY,
+          id: rY,
           className: "OnboardingMore",
-          children: [(0, Fp.jsx)("div", {
+          children: [(0, PY.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, Fp.jsx)(Vp.d, {
-              cosmetics: Up
+            children: (0, PY.jsx)(GY.e, {
+              cosmetics: KY
             })
-          }), (0, Fp.jsxs)("div", {
+          }), (0, PY.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, Fp.jsx)(Xp, {
-              label: Dp("homePage:onboardingEyeColour"),
-              colours: Lp,
-              picked: null === cp || void 0 === cp ? void 0 : cp[1],
-              onPick: pp => {
-                var op;
-                (0, jp.k)("eyes"), lp.current.eyes = pp, mp({
-                  eyes: np("eyes", null !== (op = null === cp || void 0 === cp ? void 0 : cp[0]) && void 0 !== op ? op : "0", pp)
+            children: [(0, PY.jsx)(iY, {
+              label: BY("homePage:onboardingEyeColour"),
+              colours: wY,
+              picked: null === WY || void 0 === WY ? void 0 : WY[1],
+              onPick: YY => {
+                var QY;
+                (0, CY.n)("eyes"), ZY.current.eyes = YY, uY({
+                  eyes: zY("eyes", null !== (QY = null === WY || void 0 === WY ? void 0 : WY[0]) && void 0 !== QY ? QY : "0", YY)
                 })
               }
-            }), (0, Fp.jsx)(Xp, {
-              label: Dp("homePage:onboardingSkinColour"),
-              colours: kp,
-              picked: null === Gp || void 0 === Gp ? void 0 : Gp[1],
-              onPick: pp => {
-                (0, jp.k)("skin"), lp.current.skin = pp, mp({
-                  skin: np("skin", "0", pp)
+            }), (0, PY.jsx)(iY, {
+              label: BY("homePage:onboardingSkinColour"),
+              colours: dY,
+              picked: null === tY || void 0 === tY ? void 0 : tY[1],
+              onPick: YY => {
+                (0, CY.n)("skin"), ZY.current.skin = YY, uY({
+                  skin: zY("skin", "0", YY)
                 })
               }
             })]
@@ -272,494 +272,494 @@ export const modules = {
         })]
       })
     }
-    var Wp = gp(988),
-      cp = gp(106),
-      Gp = gp(2879);
+    var OY = bY(978),
+      WY = bY(105),
+      tY = bY(2806);
 
-    function wp(pp) {
+    function EY(YY) {
       let {
-        disabled: op,
-        loading: gp,
-        onPress: Zp,
-        withIcon: Tp
-      } = pp;
+        disabled: QY,
+        loading: bY,
+        onPress: lY,
+        withIcon: HY
+      } = YY;
       const {
-        t: zp
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)(Ip.d, {
+        t: vY
+      } = (0, qY.B)();
+      return (0, PY.jsxs)(pY.e, {
         className: "OnboardingSignInButton",
-        disabled: op,
-        loading: gp,
-        onClick: Zp,
-        children: [Tp && (0, Fp.jsx)(Rp.e, {
+        disabled: QY,
+        loading: bY,
+        onClick: lY,
+        children: [HY && (0, PY.jsx)(mY.e, {
           name: "user"
-        }), zp("appPrompts:signInAction")]
+        }), vY("appPrompts:signInAction")]
       })
     }
 
-    function Pp(pp) {
+    function UY(YY) {
       const {
-        t: op
-      } = (0, Op.D)();
-      return (0, Fp.jsxs)("div", {
+        t: QY
+      } = (0, qY.B)();
+      return (0, PY.jsxs)("div", {
         className: "OnboardingSignIn",
-        children: [(0, Fp.jsx)(Rp.e, {
+        children: [(0, PY.jsx)(mY.e, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, Fp.jsxs)("div", {
+        }), (0, PY.jsxs)("div", {
           className: "OnboardingSignInText",
-          children: [(0, Fp.jsx)("span", {
-            children: op("appPrompts:signInTitle")
-          }), (0, Fp.jsx)("span", {
+          children: [(0, PY.jsx)("span", {
+            children: QY("appPrompts:signInTitle")
+          }), (0, PY.jsx)("span", {
             className: "OnboardingSignInOptional",
-            children: op("appPrompts:optional")
+            children: QY("appPrompts:optional")
           })]
-        }), (0, Fp.jsx)(wp, {
-          ...pp,
+        }), (0, PY.jsx)(EY, {
+          ...YY,
           withIcon: !1
         })]
       })
     }
-    var Hp = gp(1597),
-      Yp = gp(18),
-      xp = gp(37906),
-      Qp = gp(1962),
-      Ep = gp(2279);
+    var NY = bY(1577),
+      IY = bY(16),
+      sY = bY(38081),
+      nY = bY(1914),
+      MY = bY(2213);
 
-    function hp(pp) {
+    function aY(YY) {
       const {
-        t: op
-      } = (0, Op.D)(), {
-        userContext: gp,
-        isUserContextUpdating: Tp
-      } = (0, Sp.d)(), zp = Tp ? null : gp.getPlayerName(), Dp = (0, Zp.useRef)(null), [ap, Bp] = (0, Zp.useState)((() => null === zp ? (0, Hp.h)() : null)), [lp, bp] = (0, Zp.useState)(null), [qp, Cp] = (0, Zp.useState)(!1), [ip, Up] = (0, Zp.useState)(!1), rp = (0, Zp.useRef)("Ol"), dp = (0, vp.d)(), Vp = (0, Zp.useRef)(null !== ap), Ap = (0, Zp.useRef)(!1), yp = (0, Zp.useRef)(null), sp = null !== ap && void 0 !== ap ? ap : zp, Jp = (0, Zp.useRef)(null), Lp = pp => {
-        Dp.current && (Dp.current.value = pp), Bp(pp)
-      }, kp = (0, Zp.useRef)(!1);
-      (0, Zp.useEffect)((() => {
-        var pp, op;
-        !ip && kp.current && (kp.current = !1, null === (pp = Dp.current) || void 0 === pp || pp.focus(), null === (op = Dp.current) || void 0 === op || op.select())
-      }), [ip]);
-      const Mp = (0, Zp.useRef)(null);
-      (0, Zp.useEffect)((() => {
-        var pp;
-        null !== lp && (null === (pp = Mp.current) || void 0 === pp || pp.scrollIntoView({
+        t: QY
+      } = (0, qY.B)(), {
+        userContext: bY,
+        isUserContextUpdating: HY
+      } = (0, LY.c)(), vY = HY ? null : bY.getPlayerName(), BY = (0, lY.useRef)(null), [VY, yY] = (0, lY.useState)((() => null === vY ? (0, NY.f)() : null)), [ZY, fY] = (0, lY.useState)(null), [oY, FY] = (0, lY.useState)(!1), [xY, KY] = (0, lY.useState)(!1), eY = (0, lY.useRef)("kp"), DY = (0, AY.e)(), GY = (0, lY.useRef)(null !== VY), rY = (0, lY.useRef)(!1), jY = (0, lY.useRef)(null), cY = null !== VY && void 0 !== VY ? VY : vY, hY = (0, lY.useRef)(null), wY = YY => {
+        BY.current && (BY.current.value = YY), yY(YY)
+      }, dY = (0, lY.useRef)(!1);
+      (0, lY.useEffect)((() => {
+        var YY, QY;
+        !xY && dY.current && (dY.current = !1, null === (YY = BY.current) || void 0 === YY || YY.focus(), null === (QY = BY.current) || void 0 === QY || QY.select())
+      }), [xY]);
+      const gY = (0, lY.useRef)(null);
+      (0, lY.useEffect)((() => {
+        var YY;
+        null !== ZY && (null === (YY = gY.current) || void 0 === YY || YY.scrollIntoView({
           block: "nearest"
         }))
-      }), [lp]);
-      const np = (pp, op) => {
-        const gp = document.activeElement === Dp.current || kp.current;
-        Up(!0), bp(null), pp.then((pp => {
-          dp.current && (Up(!1), kp.current = gp, op(pp))
+      }), [ZY]);
+      const zY = (YY, QY) => {
+        const bY = document.activeElement === BY.current || dY.current;
+        KY(!0), fY(null), YY.then((YY => {
+          DY.current && (KY(!1), dY.current = bY, QY(YY))
         }))
       };
-      (0, Zp.useEffect)((() => {
-        var pp, op;
-        Yp.b.get("isTouchScreen") || (null === (pp = Dp.current) || void 0 === pp || pp.focus(), null === (op = Dp.current) || void 0 === op || op.select())
+      (0, lY.useEffect)((() => {
+        var YY, QY;
+        IY.d.get("isTouchScreen") || (null === (YY = BY.current) || void 0 === YY || YY.focus(), null === (QY = BY.current) || void 0 === QY || QY.select())
       }), []);
-      const Xp = () => {
-          (0, jp.m)(rp.current), pp()
+      const iY = () => {
+          (0, CY.q)(eY.current), YY()
         },
-        mp = (pp, op) => {
-          var gp, Zp;
-          if (yp.current === pp) return rp.current = null !== (gp = null === (Zp = Jp.current) || void 0 === Zp ? void 0 : Zp.outcome) && void 0 !== gp ? gp : "Ol", void Xp();
-          yp.current = pp, bp(op)
+        uY = (YY, QY) => {
+          var bY, lY;
+          if (jY.current === YY) return eY.current = null !== (bY = null === (lY = hY.current) || void 0 === lY ? void 0 : lY.outcome) && void 0 !== bY ? bY : "kp", void iY();
+          jY.current = YY, fY(QY)
         },
-        Wp = pp => "refused" === pp.outcome ? pp.message : op((0, xp.g)(pp.failure)),
-        cp = pp => !(pp.length >= Hp.k) && (bp({
+        OY = YY => "refused" === YY.outcome ? YY.message : QY((0, sY.f)(YY.failure)),
+        WY = YY => !(YY.length >= NY.n) && (fY({
           kind: "error",
-          message: op("homePage:changeNameMinLengthError", {
-            length: Hp.k
+          message: QY("homePage:changeNameMinLengthError", {
+            length: NY.n
           })
         }), !0),
-        Gp = pp => {
-          var Zp, Tp, Op;
-          pp.toLowerCase() !== (null === (Zp = null !== (Tp = null === (Op = Jp.current) || void 0 === Op ? void 0 : Op.name) && void 0 !== Tp ? Tp : zp) || void 0 === Zp ? void 0 : Zp.toLowerCase()) ? cp(pp) || np((0, xp.d)(gp, pp), (gp => {
-            "taken" !== gp.outcome ? "refused" !== gp.outcome && "failed" !== gp.outcome ? gp.name !== pp ? (rp.current = "suffixed", Jp.current = {
-              name: gp.name,
-              outcome: rp.current
-            }, Lp(gp.name), bp({
+        tY = YY => {
+          var lY, HY, qY;
+          YY.toLowerCase() !== (null === (lY = null !== (HY = null === (qY = hY.current) || void 0 === qY ? void 0 : qY.name) && void 0 !== HY ? HY : vY) || void 0 === lY ? void 0 : lY.toLowerCase()) ? WY(YY) || zY((0, sY.b)(bY, YY), (bY => {
+            "taken" !== bY.outcome ? "refused" !== bY.outcome && "failed" !== bY.outcome ? bY.name !== YY ? (eY.current = "suffixed", hY.current = {
+              name: bY.name,
+              outcome: eY.current
+            }, wY(bY.name), fY({
               kind: "suffixed",
-              taken: pp,
-              name: gp.name
-            })) : Xp() : mp(pp, {
+              taken: YY,
+              name: bY.name
+            })) : iY() : uY(YY, {
               kind: "error",
-              message: Wp(gp)
-            }) : mp(pp, {
+              message: OY(bY)
+            }) : uY(YY, {
               kind: "error",
-              message: op("homePage:onboardingNameAllTaken")
+              message: QY("homePage:onboardingNameAllTaken")
             })
-          })) : Xp()
+          })) : iY()
         };
-      (0, Zp.useEffect)((() => {
-        if (!ip || null !== zp || !Ap.current) return;
-        const pp = setTimeout((() => {
-          Ap.current = !1, Up(!1), mp(sp, {
+      (0, lY.useEffect)((() => {
+        if (!xY || null !== vY || !rY.current) return;
+        const YY = setTimeout((() => {
+          rY.current = !1, KY(!1), uY(cY, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(pp)
+          clearTimeout(YY)
         }
-      }), [ip, zp]), (0, Zp.useEffect)((() => {
-        if (null === zp) return;
-        const pp = Vp.current && "Ol" === rp.current && gp.isLoggedIn();
-        Vp.current = !1, yp.current = null, "noAccount" === (null === lp || void 0 === lp ? void 0 : lp.kind) && bp(null), pp && Lp(zp), Ap.current && (Ap.current = !1, Up(!1), Gp(pp ? zp : sp))
-      }), [zp]);
-      const wp = "error" === (null === lp || void 0 === lp ? void 0 : lp.kind) ? lp.message : "noAccount" === (null === lp || void 0 === lp ? void 0 : lp.kind) ? op("homePage:onboardingNameNoAccount") : null;
+      }), [xY, vY]), (0, lY.useEffect)((() => {
+        if (null === vY) return;
+        const YY = GY.current && "kp" === eY.current && bY.isLoggedIn();
+        GY.current = !1, jY.current = null, "noAccount" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) && fY(null), YY && wY(vY), rY.current && (rY.current = !1, KY(!1), tY(YY ? vY : cY))
+      }), [vY]);
+      const EY = "error" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) ? ZY.message : "noAccount" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) ? QY("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, Fp.jsxs)("div", {
+        field: (0, PY.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: Mp,
-          onFocus: pp => {
-            pp.target === Dp.current && Cp(!0)
+          ref: gY,
+          onFocus: YY => {
+            YY.target === BY.current && FY(!0)
           },
-          children: [(0, Fp.jsx)("div", {
+          children: [(0, PY.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: op("general:name")
-          }), null === sp && (0, Fp.jsx)(Qp.d, {}), null !== sp && (0, Fp.jsxs)("div", {
+            children: QY("general:name")
+          }), null === cY && (0, PY.jsx)(nY.d, {}), null !== cY && (0, PY.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, Fp.jsx)(Ep.b, {
+            children: [(0, PY.jsx)(MY.b, {
               className: "OnboardingNameInput",
-              ariaLabel: op("general:name"),
-              maxLength: Hp.i,
-              defaultValue: sp,
-              domRef: Dp,
-              forcedText: ip ? sp : null,
+              ariaLabel: QY("general:name"),
+              maxLength: NY.j,
+              defaultValue: cY,
+              domRef: BY,
+              forcedText: xY ? cY : null,
               onEnter: () => {
-                var pp;
-                null === (pp = Dp.current) || void 0 === pp || pp.blur()
+                var YY;
+                null === (YY = BY.current) || void 0 === YY || YY.blur()
               },
-              onValueChange: pp => {
-                const gp = (0, Hp.m)(pp);
-                gp !== pp && Dp.current && (Dp.current.value = gp), bp(gp !== pp ? {
+              onValueChange: YY => {
+                const bY = (0, NY.v)(YY);
+                bY !== YY && BY.current && (BY.current.value = bY), fY(bY !== YY ? {
                   kind: "error",
-                  message: op("homePage:nameCharacters")
-                } : null), gp !== sp && (rp.current = "changed"), Bp(gp)
+                  message: QY("homePage:nameCharacters")
+                } : null), bY !== cY && (eY.current = "changed"), yY(bY)
               }
-            }), (0, Fp.jsx)(Ip.d, {
+            }), (0, PY.jsx)(pY.e, {
               className: "OnboardingRandomName",
-              ariaLabel: op("homePage:onboardingRandomName"),
-              disabled: ip,
+              ariaLabel: QY("homePage:onboardingRandomName"),
+              disabled: xY,
               onClick: () => {
                 (() => {
-                  if (bp(null), null === zp || gp.isLoggedIn()) return Lp((0, Hp.h)()), void(rp.current = "rolled");
-                  np((0, xp.k)(gp), (pp => {
-                    var op, Zp;
-                    if ("refused" === pp.outcome || "failed" === pp.outcome) return Lp(gp.getPlayerName()), rp.current = null !== (op = null === (Zp = Jp.current) || void 0 === Zp ? void 0 : Zp.outcome) && void 0 !== op ? op : "Ol", void bp({
+                  if (fY(null), null === vY || bY.isLoggedIn()) return wY((0, NY.f)()), void(eY.current = "rolled");
+                  zY((0, sY.h)(bY), (YY => {
+                    var QY, lY;
+                    if ("refused" === YY.outcome || "failed" === YY.outcome) return wY(bY.getPlayerName()), eY.current = null !== (QY = null === (lY = hY.current) || void 0 === lY ? void 0 : lY.outcome) && void 0 !== QY ? QY : "kp", void fY({
                       kind: "error",
-                      message: Wp(pp)
+                      message: OY(YY)
                     });
-                    rp.current = "rolled", Jp.current = {
-                      name: pp.name,
+                    eY.current = "rolled", hY.current = {
+                      name: YY.name,
                       outcome: "rolled"
-                    }, Lp(pp.name)
+                    }, wY(YY.name)
                   }))
                 })()
               },
-              children: (0, Fp.jsx)(Rp.e, {
+              children: (0, PY.jsx)(mY.e, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === lp || void 0 === lp ? void 0 : lp.kind) && (0, Fp.jsx)("div", {
+          }), "suffixed" === (null === ZY || void 0 === ZY ? void 0 : ZY.kind) && (0, PY.jsx)("div", {
             className: "OnboardingNameNote",
-            children: op("homePage:onboardingNameSuffixed", {
-              taken: lp.taken,
-              name: lp.name
+            children: QY("homePage:onboardingNameSuffixed", {
+              taken: ZY.taken,
+              name: ZY.name
             })
-          }), null !== wp && (0, Fp.jsx)("div", {
+          }), null !== EY && (0, PY.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: wp
+            children: EY
           })]
         }),
         submit: () => {
-          if (!ip && null !== sp) {
-            if (null === zp) {
-              if (cp(sp)) return;
-              return kp.current = document.activeElement === Dp.current, Ap.current = !0, Up(!0), void bp(null)
+          if (!xY && null !== cY) {
+            if (null === vY) {
+              if (WY(cY)) return;
+              return dY.current = document.activeElement === BY.current, rY.current = !0, KY(!0), void fY(null)
             }
-            Gp(sp)
+            tY(cY)
           }
         },
-        busy: ip,
-        ready: null !== sp,
-        hadFocus: qp
+        busy: xY,
+        ready: null !== cY,
+        hadFocus: oY
       }
     }
 
-    function tp(pp) {
-      return pp < 500
+    function XY(YY) {
+      return YY < 500
     }
 
-    function ep(pp) {
-      return pp < 320
+    function TY(YY) {
+      return YY < 320
     }
 
-    function fp() {
-      const pp = {
+    function RY() {
+      const YY = {
           finished: !1,
           signIn: !1
         },
-        op = {
+        QY = {
           press: null
         };
-      return ap.NotificationProvider.showCustomPopup({
-        body: gp => (0, Fp.jsx)(Kp, {
-          onFinish: op => {
-            pp.finished || ((0, jp.h)(), op && (0, jp.s)(), pp.finished = !0, pp.signIn = op, gp())
+      return VY.NotificationProvider.showCustomPopup({
+        body: bY => (0, PY.jsx)(SY, {
+          onFinish: QY => {
+            YY.finished || ((0, CY.k)(), QY && (0, CY.y)(), YY.finished = !0, YY.signIn = QY, bY())
           },
-          doneRef: op
+          doneRef: QY
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var pp;
-          null === (pp = op.press) || void 0 === pp || pp.call(op)
+          var YY;
+          null === (YY = QY.press) || void 0 === YY || YY.call(QY)
         },
         onClose: () => {
-          pp.finished || (0, jp.e)(), pp.signIn && (0, Bp.f)()
+          YY.finished || (0, CY.g)(), YY.signIn && (0, yY.e)()
         }
       })
     }
 
-    function Kp(pp) {
+    function SY(YY) {
       let {
-        onFinish: op,
-        doneRef: gp
-      } = pp;
+        onFinish: QY,
+        doneRef: bY
+      } = YY;
       const {
-        t: Tp
-      } = (0, Op.D)(), [ap, Bp] = (0, Zp.useState)(!1), qp = (0, Zp.useRef)(!1), Cp = hp((() => {
-        op(qp.current)
-      })), ip = pp => {
-        qp.current = pp, Bp(pp), Cp.submit()
+        t: HY
+      } = (0, qY.B)(), [VY, yY] = (0, lY.useState)(!1), oY = (0, lY.useRef)(!1), FY = aY((() => {
+        QY(oY.current)
+      })), xY = YY => {
+        oY.current = YY, yY(YY), FY.submit()
       };
-      (0, Zp.useEffect)((() => {
-        !Cp.busy && ap && Bp(!1)
-      }), [Cp.busy, ap]);
-      const Up = Cp.busy ? ap ? "signIn" : "done" : null,
-        rp = pp => ({
-          loading: Up === pp,
-          disabled: !Cp.ready || null !== Up && Up !== pp
+      (0, lY.useEffect)((() => {
+        !FY.busy && VY && yY(!1)
+      }), [FY.busy, VY]);
+      const KY = FY.busy ? VY ? "signIn" : "done" : null,
+        eY = YY => ({
+          loading: KY === YY,
+          disabled: !FY.ready || null !== KY && KY !== YY
         }),
-        dp = Cp.ready && !Cp.busy ? () => {
-          ip(!1)
+        DY = FY.ready && !FY.busy ? () => {
+          xY(!1)
         } : null,
-        Vp = function() {
-          const pp = "one_screen_signin" === Wp.c.onboarding_popup_v1 && (0, cp.isMobileApp)(),
-            [op, gp] = (0, Zp.useState)(!1),
-            Tp = (0, vp.d)();
-          (0, Zp.useEffect)((() => {
-            pp && (0, Gp.g)().then((pp => {
-              Tp.current && gp(pp)
+        GY = function() {
+          const YY = "one_screen_signin" === OY.b.onboarding_popup_v1 && (0, WY.isMobileApp)(),
+            [QY, bY] = (0, lY.useState)(!1),
+            HY = (0, AY.e)();
+          (0, lY.useEffect)((() => {
+            YY && (0, tY.e)().then((YY => {
+              HY.current && bY(YY)
             }))
-          }), [pp, Tp]);
+          }), [YY, HY]);
           const {
-            userContext: zp,
-            isUserContextUpdating: Op
-          } = (0, Sp.d)(), [Dp, ap] = (0, Zp.useState)(!Op);
-          (0, Zp.useEffect)((() => {
-            Op || ap(!0)
-          }), [Op]);
-          const Bp = pp && op && Dp && !zp.isLoggedIn(),
-            Ip = (0, Zp.useRef)(!1);
-          return (0, Zp.useEffect)((() => {
-            Bp && !Ip.current && (Ip.current = !0, (0, jp.r)())
-          }), [Bp]), Bp
+            userContext: vY,
+            isUserContextUpdating: qY
+          } = (0, LY.c)(), [BY, VY] = (0, lY.useState)(!qY);
+          (0, lY.useEffect)((() => {
+            qY || VY(!0)
+          }), [qY]);
+          const yY = YY && QY && BY && !vY.isLoggedIn(),
+            pY = (0, lY.useRef)(!1);
+          return (0, lY.useEffect)((() => {
+            yY && !pY.current && (pY.current = !0, (0, CY.v)())
+          }), [yY]), yY
         }(),
-        Rp = () => {
-          ip(!0)
+        mY = () => {
+          xY(!0)
         };
-      (0, Zp.useEffect)((() => (gp.press = dp, () => {
-        gp.press = null
+      (0, lY.useEffect)((() => (bY.press = DY, () => {
+        bY.press = null
       })));
-      const [Ap, sp] = (0, Zp.useState)(!1), Jp = function(pp) {
-        const [op, gp] = (0, Zp.useState)(!1);
-        return (0, Zp.useLayoutEffect)((() => {
-          if (pp) return (0, Dp.b)((pp => {
+      const [rY, cY] = (0, lY.useState)(!1), hY = function(YY) {
+        const [QY, bY] = (0, lY.useState)(!1);
+        return (0, lY.useLayoutEffect)((() => {
+          if (YY) return (0, BY.b)((YY => {
             let {
-              height: op
-            } = pp;
-            gp(ep(op))
+              height: QY
+            } = YY;
+            bY(TY(QY))
           }))
-        }), [pp]), pp && op
-      }(Cp.hadFocus), Lp = (0, Zp.useRef)(null);
-      (0, Zp.useLayoutEffect)((() => {
-        Jp && Lp.current && (Lp.current.scrollTop = 0)
-      }), [Jp]);
-      const kp = (0, bp.p)(((pp, op) => tp(op))) || Jp,
-        Mp = () => {
-          sp(!Ap)
+        }), [YY]), YY && QY
+      }(FY.hadFocus), wY = (0, lY.useRef)(null);
+      (0, lY.useLayoutEffect)((() => {
+        hY && wY.current && (wY.current.scrollTop = 0)
+      }), [hY]);
+      const dY = (0, fY.n)(((YY, QY) => XY(QY))) || hY,
+        gY = () => {
+          cY(!rY)
         };
-      return (0, Zp.useEffect)((() => {
-        (0, jp.n)()
-      }), []), (0, Fp.jsxs)("div", {
-        className: zp()("Onboarding", {
-          OnboardingShort: Jp
+      return (0, lY.useEffect)((() => {
+        (0, CY.r)()
+      }), []), (0, PY.jsxs)("div", {
+        className: vY()("Onboarding", {
+          OnboardingShort: hY
         }),
-        children: [(0, Fp.jsx)(lp.b, {
-          children: Tp("homePage:onboardingTitle")
-        }), (0, Fp.jsxs)("div", {
+        children: [(0, PY.jsx)(ZY.e, {
+          children: HY("homePage:onboardingTitle")
+        }), (0, PY.jsxs)("div", {
           className: "OnboardingBody",
-          ref: Lp,
-          children: [Cp.field, (0, Fp.jsx)(mp, {
-            moreOptions: Ap,
-            onToggleMoreOptions: Mp,
-            moreOptionsBelowPresets: !kp
+          ref: wY,
+          children: [FY.field, (0, PY.jsx)(uY, {
+            moreOptions: rY,
+            onToggleMoreOptions: gY,
+            moreOptionsBelowPresets: !dY
           })]
-        }), Vp && !kp && (0, Fp.jsx)(Pp, {
-          ...rp("signIn"),
-          onPress: Rp
-        }), (0, Fp.jsxs)("div", {
+        }), GY && !dY && (0, PY.jsx)(UY, {
+          ...eY("signIn"),
+          onPress: mY
+        }), (0, PY.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [kp && (0, Fp.jsx)(yp, {
-            open: Ap,
-            onToggle: Mp
-          }), Vp && kp && (0, Fp.jsx)(wp, {
-            ...rp("signIn"),
-            onPress: Rp,
+          children: [dY && (0, PY.jsx)(jY, {
+            open: rY,
+            onToggle: gY
+          }), GY && dY && (0, PY.jsx)(EY, {
+            ...eY("signIn"),
+            onPress: mY,
             withIcon: !0
-          }), (0, Fp.jsx)(Ip.m, {
+          }), (0, PY.jsx)(pY.n, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...rp("done"),
+            ...eY("done"),
             onClick: () => {
-              ip(!1)
+              xY(!1)
             },
-            children: Tp("homePage:onboardingDone")
+            children: HY("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  38470: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op
+  38605: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => qY
     });
-    var Zp = gp(2611),
-      Tp = gp(2011);
-    const zp = new class {
+    var lY = bY(2547),
+      HY = bY(1956);
+    const vY = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(pp, op) {
-        pp !== this.userContext && this.sendHeld(), this.userContext = pp;
-        for (const [Zp, Tp] of op) this.pending.set(Zp, Tp);
+      save(YY, QY) {
+        YY !== this.userContext && this.sendHeld(), this.userContext = YY;
+        for (const [lY, HY] of QY) this.pending.set(lY, HY);
         if (null !== this.timer) return;
-        const gp = this.lastSentAt + 1100 - Date.now();
-        gp <= 0 ? this.send(pp) : (this.timer = setTimeout((() => {
+        const bY = this.lastSentAt + 1100 - Date.now();
+        bY <= 0 ? this.send(YY) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), gp), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), bY), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(pp) {
-        const op = Array.from(this.pending, (pp => {
-          let [op, gp] = pp;
+      send(YY) {
+        const QY = Array.from(this.pending, (YY => {
+          let [QY, bY] = YY;
           return {
-            bZ: op,
-            jZ: gp
+            Yl: QY,
+            Ql: bY
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), Tp.d.updateCosmetics(pp, op).catch((pp => {
-          console.error("Failed to update cosmetics", pp)
+        this.pending.clear(), this.lastSentAt = Date.now(), HY.c.updateCosmetics(YY, QY).catch((YY => {
+          console.error("Failed to update cosmetics", YY)
         }))
       }
     };
 
-    function Op(pp, op) {
-      for (const [gp, Zp] of op) pp.setPlayerCosmetics(gp, Zp);
-      if (null === Zp.gameBridge.latest("connectedGame").websocketUrl) zp.save(pp, op);
+    function qY(YY, QY) {
+      for (const [bY, lY] of QY) YY.setPlayerCosmetics(bY, lY);
+      if (null === lY.gameBridge.latest("connectedGame").websocketUrl) vY.save(YY, QY);
       else
-        for (const [gp, Tp] of op) Zp.gameBridge.send("updateMyCosmetic", {
-          bZ: gp,
-          jZ: Tp
+        for (const [bY, HY] of QY) lY.gameBridge.send("updateMyCosmetic", {
+          Yl: bY,
+          Ql: HY
         })
     }
   },
-  37906: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => rp,
-      g: () => Bp,
-      h: () => Cp,
-      k: () => qp
+  38081: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => eY,
+      f: () => yY,
+      g: () => FY,
+      h: () => oY
     });
-    var Zp = gp(762),
-      Tp = gp(1597),
-      zp = gp(1531),
-      Op = gp(1446),
-      Dp = gp(2339);
-    const ap = {
+    var lY = bY(720),
+      HY = bY(1577),
+      vY = bY(1521),
+      qY = bY(1447),
+      BY = bY(2289);
+    const VY = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function Bp(pp) {
-      return ap[pp]
+    function yY(YY) {
+      return VY[YY]
     }
 
-    function Ip(pp) {
-      return (0, Dp.d)(pp) ? "outdated" : pp instanceof Zp.b ? 429 === pp.httpCode ? "busy" : "server" : "offline"
+    function pY(YY) {
+      return (0, BY.b)(YY) ? "outdated" : YY instanceof lY.d ? 429 === YY.httpCode ? "busy" : "server" : "offline"
     }
 
-    function lp(pp, op, gp) {
-      return (0, Op.postJsonWithMetricsCookiesAndJsonResponse)(`${zp.clientSideServerUrls.indexUrl}${op}`, gp, {
+    function ZY(YY, QY, bY) {
+      return (0, qY.postJsonWithMetricsCookiesAndJsonResponse)(`${vY.clientSideServerUrls.indexUrl}${QY}`, bY, {
         retries: 3
-      }, pp.getMetricsCookies()).catch((pp => (console.error("Bad response from the server when trying to change name:", op, pp), {
+      }, YY.getMetricsCookies()).catch((YY => (console.error("Bad response from the server when trying to change name:", QY, YY), {
         outcome: "failed",
-        failure: Ip(pp)
+        failure: pY(YY)
       })))
     }
 
-    function bp(pp) {
-      return "outcome" in pp && "failed" === pp.outcome
+    function fY(YY) {
+      return "outcome" in YY && "failed" === YY.outcome
     }
 
-    function jp(pp) {
-      return console.error("Error when trying to get with new name from DB", pp), {
+    function CY(YY) {
+      return console.error("Error when trying to get with new name from DB", YY), {
         outcome: "refused",
-        message: pp
+        message: YY
       }
     }
-    async function qp(pp) {
-      const op = await lp(pp, "/index/name/random", {});
-      return bp(op) ? op : "err" in op ? jp(op.err) : (pp.setPlayerName(op.name), {
+    async function oY(YY) {
+      const QY = await ZY(YY, "/index/name/random", {});
+      return fY(QY) ? QY : "err" in QY ? CY(QY.err) : (YY.setPlayerName(QY.name), {
         outcome: "changed",
-        name: op.name
+        name: QY.name
       })
     }
-    async function Cp(pp, op) {
-      const gp = await lp(pp, "/index/name/update", {
-        name: op
+    async function FY(YY, QY) {
+      const bY = await ZY(YY, "/index/name/update", {
+        name: QY
       });
-      return bp(gp) ? gp : "err" in gp ? jp(gp.err) : gp.nameExists ? {
+      return fY(bY) ? bY : "err" in bY ? CY(bY.err) : bY.nameExists ? {
         outcome: "taken"
-      } : (pp.setPlayerName(op), {
+      } : (YY.setPlayerName(QY), {
         outcome: "changed",
-        name: op
+        name: QY
       })
     }
 
-    function ip(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const Zp = 1 === op ? 1 : 10 ** (op - 1),
-        zp = String(Zp + Math.floor(gp() * (10 ** op - Zp)));
-      return `${pp.slice(0,Tp.i-op)}${zp}`
+    function xY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const lY = 1 === QY ? 1 : 10 ** (QY - 1),
+        vY = String(lY + Math.floor(bY() * (10 ** QY - lY)));
+      return `${YY.slice(0,HY.j-QY)}${vY}`
     }
-    const Up = [1, 2, 3, 4];
-    async function rp(pp, op) {
-      const gp = await Cp(pp, op);
-      if ("taken" !== gp.outcome) return gp;
-      for (const Zp of Up) {
-        const gp = ip(op, Zp),
-          Tp = await Cp(pp, gp);
-        if ("taken" !== Tp.outcome) return Tp
+    const KY = [1, 2, 3, 4];
+    async function eY(YY, QY) {
+      const bY = await FY(YY, QY);
+      if ("taken" !== bY.outcome) return bY;
+      for (const lY of KY) {
+        const bY = xY(QY, lY),
+          HY = await FY(YY, bY);
+        if ("taken" !== HY.outcome) return HY
       }
       return {
         outcome: "taken"
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

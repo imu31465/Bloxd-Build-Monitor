@@ -1,2445 +1,2445 @@
 export const id = 239;
 export const ids = [239];
 export const modules = {
-  12298: (pp, op) => {
-    op.discordURLBuilder = function(pp) {
-      var op;
-      const gp = (null === (op = null === window || void 0 === window ? void 0 : window.location) || void 0 === op ? void 0 : op.hostname) || "localhost",
-        Zp = pp.hostname.split("."),
-        Tp = !pp.hostname.includes("trycloudflare.com") && !pp.hostname.includes("discordsays.com") && Zp.length > 2 ? `/${Zp[0]}` : "";
-      return pp.pathname.startsWith("/.proxy") ? `${pp.protocol}//${gp}${Tp}${pp.pathname}${pp.search}` : `${pp.protocol}//${gp}/.proxy/colyseus${Tp}${pp.pathname}${pp.search}`
+  12494: (YY, QY) => {
+    QY.discordURLBuilder = function(YY) {
+      var QY;
+      const bY = (null === (QY = null === window || void 0 === window ? void 0 : window.location) || void 0 === QY ? void 0 : QY.hostname) || "localhost",
+        lY = YY.hostname.split("."),
+        HY = !YY.hostname.includes("trycloudflare.com") && !YY.hostname.includes("discordsays.com") && lY.length > 2 ? `/${lY[0]}` : "";
+      return YY.pathname.startsWith("/.proxy") ? `${YY.protocol}//${bY}${HY}${YY.pathname}${YY.search}` : `${YY.protocol}//${bY}/.proxy/colyseus${HY}${YY.pathname}${YY.search}`
     }
   },
-  12290: (pp, op, gp) => {
-    var Zp, Tp, zp, Op, Dp = gp(12186),
-      ap = gp(12296),
-      Bp = gp(12243);
-    Zp = new WeakMap, Tp = new WeakMap, zp = new WeakMap, Op = new WeakMap, op.Auth = class {
-      constructor(pp) {
-        this.http = pp, this.settings = {
+  12478: (YY, QY, bY) => {
+    var lY, HY, vY, qY, BY = bY(12404),
+      VY = bY(12487),
+      yY = bY(12445);
+    lY = new WeakMap, HY = new WeakMap, vY = new WeakMap, qY = new WeakMap, QY.Auth = class {
+      constructor(YY) {
+        this.http = YY, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, Zp.set(this, !1), Tp.set(this, void 0), zp.set(this, void 0), Op.set(this, Bp.createNanoEvents()), ap.getItem(this.settings.key, (pp => this.token = pp))
+        }, lY.set(this, !1), HY.set(this, void 0), vY.set(this, void 0), qY.set(this, yY.createNanoEvents()), VY.getItem(this.settings.key, (YY => this.token = YY))
       }
-      set token(pp) {
-        this.http.authToken = pp
+      set token(YY) {
+        this.http.authToken = YY
       }
       get token() {
         return this.http.authToken
       }
-      onChange(pp) {
-        const op = Dp.__classPrivateFieldGet(this, Op, "f").on("change", pp);
-        return Dp.__classPrivateFieldGet(this, Zp, "f") || Dp.__classPrivateFieldSet(this, Tp, new Promise(((pp, op) => {
-          this.getUserData().then((pp => {
-            this.emitChange(Object.assign(Object.assign({}, pp), {
+      onChange(YY) {
+        const QY = BY.__classPrivateFieldGet(this, qY, "f").on("change", YY);
+        return BY.__classPrivateFieldGet(this, lY, "f") || BY.__classPrivateFieldSet(this, HY, new Promise(((YY, QY) => {
+          this.getUserData().then((YY => {
+            this.emitChange(Object.assign(Object.assign({}, YY), {
               token: this.token
             }))
-          })).catch((pp => {
+          })).catch((YY => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            pp()
+            YY()
           }))
-        })), "f"), Dp.__classPrivateFieldSet(this, Zp, !0, "f"), op
+        })), "f"), BY.__classPrivateFieldSet(this, lY, !0, "f"), QY
       }
       getUserData() {
-        return Dp.__awaiter(this, void 0, void 0, (function*() {
+        return BY.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(pp, op, gp) {
-        return Dp.__awaiter(this, void 0, void 0, (function*() {
-          const Zp = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(YY, QY, bY) {
+        return BY.__awaiter(this, void 0, void 0, (function*() {
+          const lY = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: pp,
-              password: op,
-              options: gp
+              email: YY,
+              password: QY,
+              options: bY
             }
           })).data;
-          return this.emitChange(Zp), Zp
+          return this.emitChange(lY), lY
         }))
       }
-      signInWithEmailAndPassword(pp, op) {
-        return Dp.__awaiter(this, void 0, void 0, (function*() {
-          const gp = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(YY, QY) {
+        return BY.__awaiter(this, void 0, void 0, (function*() {
+          const bY = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: pp,
-              password: op
+              email: YY,
+              password: QY
             }
           })).data;
-          return this.emitChange(gp), gp
+          return this.emitChange(bY), bY
         }))
       }
-      signInAnonymously(pp) {
-        return Dp.__awaiter(this, void 0, void 0, (function*() {
-          const op = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(YY) {
+        return BY.__awaiter(this, void 0, void 0, (function*() {
+          const QY = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: pp
+              options: YY
             }
           })).data;
-          return this.emitChange(op), op
+          return this.emitChange(QY), QY
         }))
       }
-      sendPasswordResetEmail(pp) {
-        return Dp.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(YY) {
+        return BY.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: pp
+              email: YY
             }
           })).data
         }))
       }
-      signInWithProvider(pp) {
-        return Dp.__awaiter(this, arguments, void 0, (function*(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((gp, Zp) => {
-            const Tp = op.width || 480,
-              Op = op.height || 768,
-              ap = this.token ? `?token=${this.token}` : "",
-              Bp = `Login with ${pp[0].toUpperCase()+pp.substring(1)}`,
-              Ip = this.http.client.getHttpEndpoint(`${op.prefix||`${this.settings.path}/provider`}/${pp}${ap}`),
-              lp = screen.width / 2 - Tp / 2,
-              bp = screen.height / 2 - Op / 2;
-            Dp.__classPrivateFieldSet(this, zp, window.open(Ip, Bp, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + Tp + ", height=" + Op + ", top=" + bp + ", left=" + lp), "f");
-            const jp = pp => {
-                void 0 === pp.data.user && void 0 === pp.data.token || (clearInterval(qp), Dp.__classPrivateFieldGet(this, zp, "f").close(), Dp.__classPrivateFieldSet(this, zp, void 0, "f"), window.removeEventListener("message", jp), void 0 !== pp.data.error ? Zp(pp.data.error) : (gp(pp.data), this.emitChange(pp.data)))
+      signInWithProvider(YY) {
+        return BY.__awaiter(this, arguments, void 0, (function*(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((bY, lY) => {
+            const HY = QY.width || 480,
+              qY = QY.height || 768,
+              VY = this.token ? `?token=${this.token}` : "",
+              yY = `Login with ${YY[0].toUpperCase()+YY.substring(1)}`,
+              pY = this.http.client.getHttpEndpoint(`${QY.prefix||`${this.settings.path}/provider`}/${YY}${VY}`),
+              ZY = screen.width / 2 - HY / 2,
+              fY = screen.height / 2 - qY / 2;
+            BY.__classPrivateFieldSet(this, vY, window.open(pY, yY, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + HY + ", height=" + qY + ", top=" + fY + ", left=" + ZY), "f");
+            const CY = YY => {
+                void 0 === YY.data.user && void 0 === YY.data.token || (clearInterval(oY), BY.__classPrivateFieldGet(this, vY, "f").close(), BY.__classPrivateFieldSet(this, vY, void 0, "f"), window.removeEventListener("message", CY), void 0 !== YY.data.error ? lY(YY.data.error) : (bY(YY.data), this.emitChange(YY.data)))
               },
-              qp = setInterval((() => {
-                Dp.__classPrivateFieldGet(this, zp, "f") && !Dp.__classPrivateFieldGet(this, zp, "f").closed || (Dp.__classPrivateFieldSet(this, zp, void 0, "f"), Zp("Qo"), window.removeEventListener("message", jp))
+              oY = setInterval((() => {
+                BY.__classPrivateFieldGet(this, vY, "f") && !BY.__classPrivateFieldGet(this, vY, "f").closed || (BY.__classPrivateFieldSet(this, vY, void 0, "f"), lY("iQ"), window.removeEventListener("message", CY))
               }), 200);
-            window.addEventListener("message", jp)
+            window.addEventListener("message", CY)
           }))
         }))
       }
       signOut() {
-        return Dp.__awaiter(this, void 0, void 0, (function*() {
+        return BY.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(pp) {
-        void 0 !== pp.token && (this.token = pp.token, null === pp.token ? ap.removeItem(this.settings.key) : ap.setItem(this.settings.key, pp.token)), Dp.__classPrivateFieldGet(this, Op, "f").emit("change", pp)
+      emitChange(YY) {
+        void 0 !== YY.token && (this.token = YY.token, null === YY.token ? VY.removeItem(this.settings.key) : VY.setItem(this.settings.key, YY.token)), BY.__classPrivateFieldGet(this, qY, "f").emit("change", YY)
       }
     }
   },
-  12180: (pp, op, gp) => {
-    var Zp, Tp = gp(12186),
-      zp = gp(12192),
-      Op = gp(12199),
-      Dp = gp(12276),
-      ap = gp(12290),
-      Bp = gp(12298);
-    class Ip extends Error {
-      constructor(pp, op) {
-        super(pp), this.code = op, this.name = "MatchMakeError", Object.setPrototypeOf(this, Ip.prototype)
+  12401: (YY, QY, bY) => {
+    var lY, HY = bY(12404),
+      vY = bY(12408),
+      qY = bY(12413),
+      BY = bY(12469),
+      VY = bY(12478),
+      yY = bY(12494);
+    class pY extends Error {
+      constructor(YY, QY) {
+        super(YY), this.code = QY, this.name = "MatchMakeError", Object.setPrototypeOf(this, pY.prototype)
       }
     }
-    const lp = "undefined" !== typeof window && "undefined" !== typeof(null === (Zp = null === window || void 0 === window ? void 0 : window.location) || void 0 === Zp ? void 0 : Zp.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class bp {
+    const ZY = "undefined" !== typeof window && "undefined" !== typeof(null === (lY = null === window || void 0 === window ? void 0 : window.location) || void 0 === lY ? void 0 : lY.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class fY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : lp,
-          op = arguments.length > 1 ? arguments[1] : void 0;
-        var gp, Zp;
-        if ("string" === typeof pp) {
-          const op = pp.startsWith("/") ? new URL(pp, lp) : new URL(pp),
-            gp = "https:" === op.protocol || "wss:" === op.protocol,
-            Zp = Number(op.port || (gp ? 443 : 80));
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZY,
+          QY = arguments.length > 1 ? arguments[1] : void 0;
+        var bY, lY;
+        if ("string" === typeof YY) {
+          const QY = YY.startsWith("/") ? new URL(YY, ZY) : new URL(YY),
+            bY = "https:" === QY.protocol || "wss:" === QY.protocol,
+            lY = Number(QY.port || (bY ? 443 : 80));
           this.settings = {
-            hostname: op.hostname,
-            pathname: op.pathname,
-            port: Zp,
-            secure: gp,
-            searchParams: op.searchParams.toString() || void 0
+            hostname: QY.hostname,
+            pathname: QY.pathname,
+            port: lY,
+            secure: bY,
+            searchParams: QY.searchParams.toString() || void 0
           }
-        } else void 0 === pp.port && (pp.port = pp.secure ? 443 : 80), void 0 === pp.pathname && (pp.pathname = ""), this.settings = pp;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new Dp.HTTP(this, (null === op || void 0 === op ? void 0 : op.headers) || {}), this.auth = new ap.Auth(this.http), this.urlBuilder = null === op || void 0 === op ? void 0 : op.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (Zp = null === (gp = null === window || void 0 === window ? void 0 : window.location) || void 0 === gp ? void 0 : gp.hostname) || void 0 === Zp ? void 0 : Zp.includes("discordsays.com")) && (this.urlBuilder = Bp.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === YY.port && (YY.port = YY.secure ? 443 : 80), void 0 === YY.pathname && (YY.pathname = ""), this.settings = YY;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new BY.HTTP(this, (null === QY || void 0 === QY ? void 0 : QY.headers) || {}), this.auth = new VY.Auth(this.http), this.urlBuilder = null === QY || void 0 === QY ? void 0 : QY.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (lY = null === (bY = null === window || void 0 === window ? void 0 : window.location) || void 0 === bY ? void 0 : bY.hostname) || void 0 === lY ? void 0 : lY.includes("discordsays.com")) && (this.urlBuilder = yY.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(pp) {
-        return Tp.__awaiter(this, arguments, void 0, (function*(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            gp = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", pp, op, gp)
+      joinOrCreate(YY) {
+        return HY.__awaiter(this, arguments, void 0, (function*(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            bY = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", YY, QY, bY)
         }))
       }
-      create(pp) {
-        return Tp.__awaiter(this, arguments, void 0, (function*(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            gp = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", pp, op, gp)
+      create(YY) {
+        return HY.__awaiter(this, arguments, void 0, (function*(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            bY = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", YY, QY, bY)
         }))
       }
-      join(pp) {
-        return Tp.__awaiter(this, arguments, void 0, (function*(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            gp = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", pp, op, gp)
+      join(YY) {
+        return HY.__awaiter(this, arguments, void 0, (function*(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            bY = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", YY, QY, bY)
         }))
       }
-      joinById(pp) {
-        return Tp.__awaiter(this, arguments, void 0, (function*(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            gp = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", pp, op, gp)
+      joinById(YY) {
+        return HY.__awaiter(this, arguments, void 0, (function*(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            bY = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", YY, QY, bY)
         }))
       }
-      reconnect(pp, op) {
-        return Tp.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof pp && "string" === typeof op) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [gp, Zp] = pp.split(":");
-          if (!gp || !Zp) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", gp, {
-            reconnectionToken: Zp
-          }, op)
+      reconnect(YY, QY) {
+        return HY.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof YY && "string" === typeof QY) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [bY, lY] = YY.split(":");
+          if (!bY || !lY) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", bY, {
+            reconnectionToken: lY
+          }, QY)
         }))
       }
-      consumeSeatReservation(pp, op, gp) {
-        return Tp.__awaiter(this, void 0, void 0, (function*() {
-          const Zp = this.createRoom(pp.room.name, op);
-          Zp.roomId = pp.room.roomId, Zp.sessionId = pp.sessionId;
-          const Op = {
-            sessionId: Zp.sessionId
+      consumeSeatReservation(YY, QY, bY) {
+        return HY.__awaiter(this, void 0, void 0, (function*() {
+          const lY = this.createRoom(YY.room.name, QY);
+          lY.roomId = YY.room.roomId, lY.sessionId = YY.sessionId;
+          const qY = {
+            sessionId: lY.sessionId
           };
-          pp.reconnectionToken && (Op.reconnectionToken = pp.reconnectionToken);
-          const Dp = gp || Zp;
-          return Zp.connect(this.buildEndpoint(pp.room, Op, pp.protocol), pp.devMode && (() => Tp.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${Zp.roomId}'...`);
-            let gp = 0;
-            const zp = () => Tp.__awaiter(this, void 0, void 0, (function*() {
-              gp++;
+          YY.reconnectionToken && (qY.reconnectionToken = YY.reconnectionToken);
+          const BY = bY || lY;
+          return lY.connect(this.buildEndpoint(YY.room, qY, YY.protocol), YY.devMode && (() => HY.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${lY.roomId}'...`);
+            let bY = 0;
+            const vY = () => HY.__awaiter(this, void 0, void 0, (function*() {
+              bY++;
               try {
-                yield this.consumeSeatReservation(pp, op, Dp), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${Zp.roomId}'`)
-              } catch (Tp) {
-                gp < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${gp} out of 8)`), setTimeout(zp, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(YY, QY, BY), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${lY.roomId}'`)
+              } catch (HY) {
+                bY < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${bY} out of 8)`), setTimeout(vY, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(zp, 2e3)
-          }))), Dp, pp, this.http.headers), new Promise(((pp, op) => {
-            const gp = (pp, gp) => op(new zp.ServerError(pp, gp));
-            Dp.onError.once(gp), Dp.onJoin.once((() => {
-              Dp.onError.remove(gp), setTimeout((() => {
+            setTimeout(vY, 2e3)
+          }))), BY, YY, this.http.headers), new Promise(((YY, QY) => {
+            const bY = (YY, bY) => QY(new vY.ServerError(YY, bY));
+            BY.onError.once(bY), BY.onJoin.once((() => {
+              BY.onError.remove(bY), setTimeout((() => {
                 try {
-                  const pp = [248, 231, 238, 152, 242, 25, 102, 32, 117, 153, 68, 122, 209, 26, 46, 234, 47, 204, 186, 247];
-                  pp && Dp.JR(128, new Uint8Array(pp))
+                  const YY = [248, 231, 238, 152, 242, 25, 102, 32, 117, 153, 68, 122, 209, 26, 46, 234, 47, 204, 186, 247];
+                  YY && BY.rG(128, new Uint8Array(YY))
                 } catch {}
-              }), 3e3), pp(Dp)
+              }), 3e3), YY(BY)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(pp, op) {
-        return Tp.__awaiter(this, arguments, void 0, (function*(pp, op) {
-          let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            Zp = arguments.length > 3 ? arguments[3] : void 0,
-            Tp = arguments.length > 4 ? arguments[4] : void 0;
-          const zp = (yield this.http.post(`matchmake/${pp}/${op}`, {
+      createMatchMakeRequest(YY, QY) {
+        return HY.__awaiter(this, arguments, void 0, (function*(YY, QY) {
+          let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            lY = arguments.length > 3 ? arguments[3] : void 0,
+            HY = arguments.length > 4 ? arguments[4] : void 0;
+          const vY = (yield this.http.post(`matchmake/${YY}/${QY}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(gp)
+            body: JSON.stringify(bY)
           })).data;
-          if (zp.error) throw new Ip(zp.error, zp.code);
-          return "reconnect" === pp && (zp.reconnectionToken = gp.reconnectionToken), yield this.consumeSeatReservation(zp, Zp, Tp)
+          if (vY.error) throw new pY(vY.error, vY.code);
+          return "reconnect" === YY && (vY.reconnectionToken = bY.reconnectionToken), yield this.consumeSeatReservation(vY, lY, HY)
         }))
       }
-      createRoom(pp, op) {
-        return new Op.Qb(pp, op)
+      createRoom(YY, QY) {
+        return new qY.Rf(YY, QY)
       }
-      buildEndpoint(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          Zp = this.settings.searchParams || "";
-        this.http.authToken && (op._authToken = this.http.authToken);
-        for (const Op in op) op.hasOwnProperty(Op) && (Zp += (Zp ? "&" : "") + `${Op}=${op[Op]}`);
-        "h3" === gp && (gp = "http");
-        let Tp = this.settings.secure ? `${gp}s://` : `${gp}://`;
-        pp.publicAddress ? Tp += `${pp.publicAddress}` : Tp += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const zp = `${Tp}/${pp.processId}/${pp.roomId}?${Zp}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(zp)) : zp
+      buildEndpoint(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          lY = this.settings.searchParams || "";
+        this.http.authToken && (QY._authToken = this.http.authToken);
+        for (const qY in QY) QY.hasOwnProperty(qY) && (lY += (lY ? "&" : "") + `${qY}=${QY[qY]}`);
+        "h3" === bY && (bY = "http");
+        let HY = this.settings.secure ? `${bY}s://` : `${bY}://`;
+        YY.publicAddress ? HY += `${YY.publicAddress}` : HY += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const vY = `${HY}/${YY.processId}/${YY.roomId}?${lY}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(vY)) : vY
       }
       getHttpEndpoint() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const op = pp.startsWith("/") ? pp : `/${pp}`;
-        let gp = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${op}`;
-        return this.settings.searchParams && (gp += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(gp)) : gp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const QY = YY.startsWith("/") ? YY : `/${YY}`;
+        let bY = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${QY}`;
+        return this.settings.searchParams && (bY += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(bY)) : bY
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    bp.VERSION = "0.16.22", op.Client = bp, op.MatchMakeError = Ip
+    fY.VERSION = "0.16.22", QY.Client = fY, QY.MatchMakeError = pY
   },
-  12203: (pp, op, gp) => {
-    var Zp = gp(12212),
-      Tp = gp(12224);
-    op.Connection = class {
-      constructor(pp) {
-        if (this.events = {}, "h3" === pp) this.transport = new Zp.H3TransportTransport(this.events);
-        else this.transport = new Tp.WebSocketTransport(this.events)
+  12416: (YY, QY, bY) => {
+    var lY = bY(12419),
+      HY = bY(12426);
+    QY.Connection = class {
+      constructor(YY) {
+        if (this.events = {}, "h3" === YY) this.transport = new lY.H3TransportTransport(this.events);
+        else this.transport = new HY.WebSocketTransport(this.events)
       }
-      connect(pp, op) {
-        this.transport.connect.call(this.transport, pp, op)
+      connect(YY, QY) {
+        this.transport.connect.call(this.transport, YY, QY)
       }
-      send(pp) {
-        this.transport.send(pp)
+      send(YY) {
+        this.transport.send(YY)
       }
-      sendUnreliable(pp) {
-        this.transport.sendUnreliable(pp)
+      sendUnreliable(YY) {
+        this.transport.sendUnreliable(YY)
       }
-      close(pp, op) {
-        this.transport.close(pp, op)
+      close(YY, QY) {
+        this.transport.close(YY, QY)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  12276: (pp, op, gp) => {
-    var Zp = gp(12192);
+  12469: (YY, QY, bY) => {
+    var lY = bY(12408);
 
-    function Tp(pp) {
-      var op = Object.create(null);
-      return pp && Object.keys(pp).forEach((function(gp) {
-        if ("default" !== gp) {
-          var Zp = Object.getOwnPropertyDescriptor(pp, gp);
-          Object.defineProperty(op, gp, Zp.get ? Zp : {
+    function HY(YY) {
+      var QY = Object.create(null);
+      return YY && Object.keys(YY).forEach((function(bY) {
+        if ("default" !== bY) {
+          var lY = Object.getOwnPropertyDescriptor(YY, bY);
+          Object.defineProperty(QY, bY, lY.get ? lY : {
             enumerable: !0,
             get: function() {
-              return pp[gp]
+              return YY[bY]
             }
           })
         }
-      })), op.default = pp, Object.freeze(op)
+      })), QY.default = YY, Object.freeze(QY)
     }
-    var zp = Tp(gp(12282));
-    op.HTTP = class {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = pp, this.headers = op
+    var vY = HY(bY(12474));
+    QY.HTTP = class {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = YY, this.headers = QY
       }
-      get(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", pp, op)
+      get(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", YY, QY)
       }
-      post(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", pp, op)
+      post(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", YY, QY)
       }
-      del(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", pp, op)
+      del(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", YY, QY)
       }
-      put(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", pp, op)
+      put(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", YY, QY)
       }
-      request(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return zp[pp](this.client.getHttpEndpoint(op), this.getOptions(gp)).catch((pp => {
-          var op;
-          if (pp.aborted) throw new Zp.AbortError("Request aborted");
-          const gp = pp.statusCode,
-            Tp = (null === (op = pp.data) || void 0 === op ? void 0 : op.error) || pp.statusMessage || pp.message;
-          if (!gp && !Tp) throw pp;
-          throw new Zp.ServerError(gp, Tp)
+      request(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return vY[YY](this.client.getHttpEndpoint(QY), this.getOptions(bY)).catch((YY => {
+          var QY;
+          if (YY.aborted) throw new lY.AbortError("Request aborted");
+          const bY = YY.statusCode,
+            HY = (null === (QY = YY.data) || void 0 === QY ? void 0 : QY.error) || YY.statusMessage || YY.message;
+          if (!bY && !HY) throw YY;
+          throw new lY.ServerError(bY, HY)
         }))
       }
-      getOptions(pp) {
-        return pp.headers = Object.assign({}, this.headers, pp.headers), this.authToken && (pp.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (pp.withCredentials = !0), pp
+      getOptions(YY) {
+        return YY.headers = Object.assign({}, this.headers, YY.headers), this.authToken && (YY.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (YY.withCredentials = !0), YY
       }
     }
   },
-  12228: (pp, op) => {
-    var gp, Zp;
-    op.Protocol = void 0, (gp = op.Protocol || (op.Protocol = {}))[gp.HANDSHAKE = 9] = "HANDSHAKE", gp[gp.JOIN_ROOM = 10] = "JOIN_ROOM", gp[gp.ERROR = 11] = "ERROR", gp[gp.LEAVE_ROOM = 12] = "LEAVE_ROOM", gp[gp.ROOM_DATA = 13] = "ROOM_DATA", gp[gp.ROOM_STATE = 14] = "ROOM_STATE", gp[gp.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", gp[gp.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", gp[gp.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", op.ErrorCode = void 0, (Zp = op.ErrorCode || (op.ErrorCode = {}))[Zp.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", Zp[Zp.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", Zp[Zp.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", Zp[Zp.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", Zp[Zp.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", Zp[Zp.AUTH_FAILED = 4215] = "AUTH_FAILED", Zp[Zp.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  12430: (YY, QY) => {
+    var bY, lY;
+    QY.Protocol = void 0, (bY = QY.Protocol || (QY.Protocol = {}))[bY.HANDSHAKE = 9] = "HANDSHAKE", bY[bY.JOIN_ROOM = 10] = "JOIN_ROOM", bY[bY.ERROR = 11] = "ERROR", bY[bY.LEAVE_ROOM = 12] = "LEAVE_ROOM", bY[bY.ROOM_DATA = 13] = "ROOM_DATA", bY[bY.ROOM_STATE = 14] = "ROOM_STATE", bY[bY.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", bY[bY.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", bY[bY.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", QY.ErrorCode = void 0, (lY = QY.ErrorCode || (QY.ErrorCode = {}))[lY.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", lY[lY.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", lY[lY.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", lY[lY.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", lY[lY.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", lY[lY.AUTH_FAILED = 4215] = "AUTH_FAILED", lY[lY.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  12199: (pp, op, gp) => {
-    var Zp = gp(12203),
-      Tp = gp(12228),
-      zp = gp(12235),
-      Op = gp(12243),
-      Dp = gp(12252),
-      ap = gp(12221),
-      Bp = gp(12260),
-      Ip = gp(12192),
-      lp = gp(12268);
-    class bp {
-      constructor(pp, op) {
-        this.onStateChange = Dp.createSignal(), this.onError = Dp.createSignal(), this.oR = Dp.createSignal(), this.onJoin = Dp.createSignal(), this.hasJoined = !1, this.onMessageHandlers = Op.createNanoEvents(), this.roomId = null, this.name = pp, this.packr = new lp.Packr, this.packr.encode(void 0), op && (this.rU = new(zp.getSerializer("schema")), this.rootSchema = op, this.rU.state = new op), this.onError(((pp, op) => {
-          var gp;
-          return null === (gp = console.warn) || void 0 === gp ? void 0 : gp.call(console, `colyseus.js - onError => (${pp}) ${op}`)
-        })), this.oR((() => this.el()))
+  12413: (YY, QY, bY) => {
+    var lY = bY(12416),
+      HY = bY(12430),
+      vY = bY(12436),
+      qY = bY(12445),
+      BY = bY(12449),
+      VY = bY(12423),
+      yY = bY(12454),
+      pY = bY(12408),
+      ZY = bY(12462);
+    class fY {
+      constructor(YY, QY) {
+        this.onStateChange = BY.createSignal(), this.onError = BY.createSignal(), this.dD = BY.createSignal(), this.onJoin = BY.createSignal(), this.hasJoined = !1, this.onMessageHandlers = qY.createNanoEvents(), this.roomId = null, this.name = YY, this.packr = new ZY.Packr, this.packr.encode(void 0), QY && (this.lK = new(vY.getSerializer("schema")), this.rootSchema = QY, this.lK.state = new QY), this.onError(((YY, QY) => {
+          var bY;
+          return null === (bY = console.warn) || void 0 === bY ? void 0 : bY.call(console, `colyseus.js - onError => (${YY}) ${QY}`)
+        })), this.dD((() => this.RZ()))
       }
-      connect(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          Tp = arguments.length > 3 ? arguments[3] : void 0,
-          zp = arguments.length > 4 ? arguments[4] : void 0;
-        const Op = new Zp.Connection(Tp.protocol);
-        if (gp.connection = Op, Op.events.onmessage = bp.prototype.onMessageCallback.bind(gp), Op.events.onclose = function(pp) {
-            var Zp;
-            if (!gp.hasJoined) return null === (Zp = console.warn) || void 0 === Zp || Zp.call(console, `Room connection was closed unexpectedly (${pp.code}): ${pp.reason}`), void gp.onError.invoke(pp.code, pp.reason);
-            pp.code === Ip.CloseCode.DEVMODE_RESTART && op ? op() : (gp.oR.invoke(pp.code, pp.reason), gp.destroy())
-          }, Op.events.onerror = function(pp) {
-            var op;
-            null === (op = console.warn) || void 0 === op || op.call(console, `Room, onError (${pp.code}): ${pp.reason}`), gp.onError.invoke(pp.code, pp.reason)
-          }, "h3" === Tp.protocol) {
-          const op = new URL(pp);
-          Op.connect(op.origin, Tp)
-        } else Op.connect(pp, zp)
+      connect(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          HY = arguments.length > 3 ? arguments[3] : void 0,
+          vY = arguments.length > 4 ? arguments[4] : void 0;
+        const qY = new lY.Connection(HY.protocol);
+        if (bY.connection = qY, qY.events.onmessage = fY.prototype.onMessageCallback.bind(bY), qY.events.onclose = function(YY) {
+            var lY;
+            if (!bY.hasJoined) return null === (lY = console.warn) || void 0 === lY || lY.call(console, `Room connection was closed unexpectedly (${YY.code}): ${YY.reason}`), void bY.onError.invoke(YY.code, YY.reason);
+            YY.code === pY.CloseCode.DEVMODE_RESTART && QY ? QY() : (bY.dD.invoke(YY.code, YY.reason), bY.destroy())
+          }, qY.events.onerror = function(YY) {
+            var QY;
+            null === (QY = console.warn) || void 0 === QY || QY.call(console, `Room, onError (${YY.code}): ${YY.reason}`), bY.onError.invoke(YY.code, YY.reason)
+          }, "h3" === HY.protocol) {
+          const QY = new URL(YY);
+          qY.connect(QY.origin, HY)
+        } else qY.connect(YY, vY)
       }
       leave() {
-        let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((op => {
-          this.oR((pp => op(pp))), this.connection ? pp ? (this.packr.buffer[0] = Tp.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.oR.invoke(Ip.CloseCode.CONSENTED)
+        let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((QY => {
+          this.dD((YY => QY(YY))), this.connection ? YY ? (this.packr.buffer[0] = HY.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.dD.invoke(pY.CloseCode.CONSENTED)
         }))
       }
-      hl(pp, op) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(pp), op)
+      XZ(YY, QY) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(YY), QY)
       }
-      send(pp, op) {
-        const gp = {
+      send(YY, QY) {
+        const bY = {
           offset: 1
         };
-        this.packr.buffer[0] = Tp.Protocol.ROOM_DATA, "string" === typeof pp ? ap.encode.string(this.packr.buffer, pp, gp) : ap.encode.number(this.packr.buffer, pp, gp), this.packr.position = 0;
-        const Zp = void 0 !== op ? this.packr.pack(op, 2048 + gp.offset) : this.packr.buffer.subarray(0, gp.offset);
-        this.connection.send(Zp)
+        this.packr.buffer[0] = HY.Protocol.ROOM_DATA, "string" === typeof YY ? VY.encode.string(this.packr.buffer, YY, bY) : VY.encode.number(this.packr.buffer, YY, bY), this.packr.position = 0;
+        const lY = void 0 !== QY ? this.packr.pack(QY, 2048 + bY.offset) : this.packr.buffer.subarray(0, bY.offset);
+        this.connection.send(lY)
       }
-      sendUnreliable(pp, op) {
-        const gp = {
+      sendUnreliable(YY, QY) {
+        const bY = {
           offset: 1
         };
-        this.packr.buffer[0] = Tp.Protocol.ROOM_DATA, "string" === typeof pp ? ap.encode.string(this.packr.buffer, pp, gp) : ap.encode.number(this.packr.buffer, pp, gp), this.packr.position = 0;
-        const Zp = void 0 !== op ? this.packr.pack(op, 2048 + gp.offset) : this.packr.buffer.subarray(0, gp.offset);
-        this.connection.sendUnreliable(Zp)
+        this.packr.buffer[0] = HY.Protocol.ROOM_DATA, "string" === typeof YY ? VY.encode.string(this.packr.buffer, YY, bY) : VY.encode.number(this.packr.buffer, YY, bY), this.packr.position = 0;
+        const lY = void 0 !== QY ? this.packr.pack(QY, 2048 + bY.offset) : this.packr.buffer.subarray(0, bY.offset);
+        this.connection.sendUnreliable(lY)
       }
-      JR(pp, op) {
-        const gp = {
+      rG(YY, QY) {
+        const bY = {
           offset: 1
         };
-        if (this.packr.buffer[0] = Tp.Protocol.ROOM_DATA_BYTES, "string" === typeof pp ? ap.encode.string(this.packr.buffer, pp, gp) : ap.encode.number(this.packr.buffer, pp, gp), op.byteLength + gp.offset > this.packr.buffer.byteLength) {
-          const pp = new Uint8Array(gp.offset + op.byteLength);
-          pp.set(this.packr.buffer), this.packr.useBuffer(pp)
+        if (this.packr.buffer[0] = HY.Protocol.ROOM_DATA_BYTES, "string" === typeof YY ? VY.encode.string(this.packr.buffer, YY, bY) : VY.encode.number(this.packr.buffer, YY, bY), QY.byteLength + bY.offset > this.packr.buffer.byteLength) {
+          const YY = new Uint8Array(bY.offset + QY.byteLength);
+          YY.set(this.packr.buffer), this.packr.useBuffer(YY)
         }
-        this.packr.buffer.set(op, gp.offset), this.connection.send(this.packr.buffer.subarray(0, gp.offset + op.byteLength))
+        this.packr.buffer.set(QY, bY.offset), this.connection.send(this.packr.buffer.subarray(0, bY.offset + QY.byteLength))
       }
       get state() {
-        return this.rU.getState()
+        return this.lK.getState()
       }
-      el() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.oR.clear(), this.onMessageHandlers.events = {}, this.rU instanceof Bp.zW && (this.rU.jl.root.callbacks = {})
+      RZ() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.dD.clear(), this.onMessageHandlers.events = {}, this.lK instanceof yY.xI && (this.lK.vZ.root.callbacks = {})
       }
-      onMessageCallback(pp) {
-        const op = new Uint8Array(pp.data),
-          gp = {
+      onMessageCallback(YY) {
+        const QY = new Uint8Array(YY.data),
+          bY = {
             offset: 1
           },
-          Zp = op[0];
-        if (Zp === Tp.Protocol.JOIN_ROOM) {
-          const pp = ap.decode.utf8Read(op, gp, op[gp.offset++]);
-          if (this.serializerId = ap.decode.utf8Read(op, gp, op[gp.offset++]), !this.rU) {
-            const pp = zp.getSerializer(this.serializerId);
-            this.rU = new pp
+          lY = QY[0];
+        if (lY === HY.Protocol.JOIN_ROOM) {
+          const YY = VY.decode.utf8Read(QY, bY, QY[bY.offset++]);
+          if (this.serializerId = VY.decode.utf8Read(QY, bY, QY[bY.offset++]), !this.lK) {
+            const YY = vY.getSerializer(this.serializerId);
+            this.lK = new YY
           }
-          op.byteLength > gp.offset && this.rU.handshake && this.rU.handshake(op, gp), this.reconnectionToken = `${this.roomId}:${pp}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = Tp.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (Zp === Tp.Protocol.ERROR) {
-          const pp = ap.decode.number(op, gp),
-            Zp = ap.decode.string(op, gp);
-          this.onError.invoke(pp, Zp)
-        } else if (Zp === Tp.Protocol.LEAVE_ROOM) this.leave();
-        else if (Zp === Tp.Protocol.ROOM_STATE) this.rU.setState(op, gp), this.onStateChange.invoke(this.rU.getState());
-        else if (Zp === Tp.Protocol.ROOM_STATE_PATCH) this.rU.patch(op, gp), this.onStateChange.invoke(this.rU.getState());
-        else if (Zp === Tp.Protocol.ROOM_DATA) {
-          const pp = ap.decode.stringCheck(op, gp) ? ap.decode.string(op, gp) : ap.decode.number(op, gp),
-            Zp = op.byteLength > gp.offset ? lp.unpack(op, {
-              start: gp.offset
+          QY.byteLength > bY.offset && this.lK.handshake && this.lK.handshake(QY, bY), this.reconnectionToken = `${this.roomId}:${YY}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = HY.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (lY === HY.Protocol.ERROR) {
+          const YY = VY.decode.number(QY, bY),
+            lY = VY.decode.string(QY, bY);
+          this.onError.invoke(YY, lY)
+        } else if (lY === HY.Protocol.LEAVE_ROOM) this.leave();
+        else if (lY === HY.Protocol.ROOM_STATE) this.lK.setState(QY, bY), this.onStateChange.invoke(this.lK.getState());
+        else if (lY === HY.Protocol.ROOM_STATE_PATCH) this.lK.patch(QY, bY), this.onStateChange.invoke(this.lK.getState());
+        else if (lY === HY.Protocol.ROOM_DATA) {
+          const YY = VY.decode.stringCheck(QY, bY) ? VY.decode.string(QY, bY) : VY.decode.number(QY, bY),
+            lY = QY.byteLength > bY.offset ? ZY.unpack(QY, {
+              start: bY.offset
             }) : void 0;
-          this.dispatchMessage(pp, Zp)
-        } else if (Zp === Tp.Protocol.ROOM_DATA_BYTES) {
-          const pp = ap.decode.stringCheck(op, gp) ? ap.decode.string(op, gp) : ap.decode.number(op, gp);
-          this.dispatchMessage(pp, op.subarray(gp.offset))
+          this.dispatchMessage(YY, lY)
+        } else if (lY === HY.Protocol.ROOM_DATA_BYTES) {
+          const YY = VY.decode.stringCheck(QY, bY) ? VY.decode.string(QY, bY) : VY.decode.number(QY, bY);
+          this.dispatchMessage(YY, QY.subarray(bY.offset))
         }
       }
-      dispatchMessage(pp, op) {
-        var gp;
-        const Zp = this.getMessageHandlerKey(pp);
-        this.onMessageHandlers.events[Zp] ? this.onMessageHandlers.emit(Zp, op) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", pp, op) : null === (gp = console.warn) || void 0 === gp || gp.call(console, `colyseus.js: onMessage() not registered for type '${pp}'.`)
+      dispatchMessage(YY, QY) {
+        var bY;
+        const lY = this.getMessageHandlerKey(YY);
+        this.onMessageHandlers.events[lY] ? this.onMessageHandlers.emit(lY, QY) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", YY, QY) : null === (bY = console.warn) || void 0 === bY || bY.call(console, `colyseus.js: onMessage() not registered for type '${YY}'.`)
       }
       destroy() {
-        this.rU && this.rU.teardown()
+        this.lK && this.lK.teardown()
       }
-      getMessageHandlerKey(pp) {
-        switch (typeof pp) {
+      getMessageHandlerKey(YY) {
+        switch (typeof YY) {
           case "string":
-            return pp;
+            return YY;
           case "number":
-            return `i${pp}`;
+            return `i${YY}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    op.Qb = bp
+    QY.Rf = fY
   },
-  12296: (pp, op, gp) => {
-    var Zp = gp(12186);
-    let Tp;
+  12487: (YY, QY, bY) => {
+    var lY = bY(12404);
+    let HY;
 
-    function zp() {
-      if (!Tp) try {
-        Tp = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (pp) {}
-      return Tp || "undefined" === typeof globalThis.indexedDB || (Tp = new Op), Tp || (Tp = {
+    function vY() {
+      if (!HY) try {
+        HY = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (YY) {}
+      return HY || "undefined" === typeof globalThis.indexedDB || (HY = new qY), HY || (HY = {
         cache: {},
-        setItem: function(pp, op) {
-          this.cache[pp] = op
+        setItem: function(YY, QY) {
+          this.cache[YY] = QY
         },
-        getItem: function(pp) {
-          this.cache[pp]
+        getItem: function(YY) {
+          this.cache[YY]
         },
-        removeItem: function(pp) {
-          delete this.cache[pp]
+        removeItem: function(YY) {
+          delete this.cache[YY]
         }
-      }), Tp
+      }), HY
     }
-    class Op {
+    class qY {
       constructor() {
-        this.dbPromise = new Promise((pp => {
-          const op = indexedDB.open("_colyseus_storage", 1);
-          op.onupgradeneeded = () => op.result.createObjectStore("store"), op.onsuccess = () => pp(op.result)
+        this.dbPromise = new Promise((YY => {
+          const QY = indexedDB.open("_colyseus_storage", 1);
+          QY.onupgradeneeded = () => QY.result.createObjectStore("store"), QY.onsuccess = () => YY(QY.result)
         }))
       }
-      tx(pp, op) {
-        return Zp.__awaiter(this, void 0, void 0, (function*() {
-          const gp = (yield this.dbPromise).transaction("store", pp).objectStore("store");
-          return op(gp)
+      tx(YY, QY) {
+        return lY.__awaiter(this, void 0, void 0, (function*() {
+          const bY = (yield this.dbPromise).transaction("store", YY).objectStore("store");
+          return QY(bY)
         }))
       }
-      setItem(pp, op) {
-        return this.tx("readwrite", (gp => gp.put(op, pp))).then()
+      setItem(YY, QY) {
+        return this.tx("readwrite", (bY => bY.put(QY, YY))).then()
       }
-      getItem(pp) {
-        return Zp.__awaiter(this, void 0, void 0, (function*() {
-          const op = yield this.tx("readonly", (op => op.get(pp)));
-          return new Promise((pp => {
-            op.onsuccess = () => pp(op.result)
+      getItem(YY) {
+        return lY.__awaiter(this, void 0, void 0, (function*() {
+          const QY = yield this.tx("readonly", (QY => QY.get(YY)));
+          return new Promise((YY => {
+            QY.onsuccess = () => YY(QY.result)
           }))
         }))
       }
-      removeItem(pp) {
-        return this.tx("readwrite", (op => op.delete(pp))).then()
+      removeItem(YY) {
+        return this.tx("readwrite", (QY => QY.delete(YY))).then()
       }
     }
-    op.getItem = function(pp, op) {
-      const gp = zp().getItem(pp);
-      "undefined" !== typeof Promise && gp instanceof Promise ? gp.then((pp => op(pp))) : op(gp)
-    }, op.removeItem = function(pp) {
-      zp().removeItem(pp)
-    }, op.setItem = function(pp, op) {
-      zp().setItem(pp, op)
+    QY.getItem = function(YY, QY) {
+      const bY = vY().getItem(YY);
+      "undefined" !== typeof Promise && bY instanceof Promise ? bY.then((YY => QY(YY))) : QY(bY)
+    }, QY.removeItem = function(YY) {
+      vY().removeItem(YY)
+    }, QY.setItem = function(YY, QY) {
+      vY().setItem(YY, QY)
     }
   },
-  12243: (pp, op) => {
-    op.createNanoEvents = () => ({
-      emit(pp) {
-        let op = this.events[pp] || [];
-        for (var gp = arguments.length, Zp = new Array(gp > 1 ? gp - 1 : 0), Tp = 1; Tp < gp; Tp++) Zp[Tp - 1] = arguments[Tp];
-        for (let zp = 0, Op = op.length; zp < Op; zp++) op[zp](...Zp)
+  12445: (YY, QY) => {
+    QY.createNanoEvents = () => ({
+      emit(YY) {
+        let QY = this.events[YY] || [];
+        for (var bY = arguments.length, lY = new Array(bY > 1 ? bY - 1 : 0), HY = 1; HY < bY; HY++) lY[HY - 1] = arguments[HY];
+        for (let vY = 0, qY = QY.length; vY < qY; vY++) QY[vY](...lY)
       },
       events: {},
-      on(pp, op) {
-        var gp;
-        return (null === (gp = this.events[pp]) || void 0 === gp ? void 0 : gp.push(op)) || (this.events[pp] = [op]), () => {
-          var gp;
-          this.events[pp] = null === (gp = this.events[pp]) || void 0 === gp ? void 0 : gp.filter((pp => op !== pp))
+      on(YY, QY) {
+        var bY;
+        return (null === (bY = this.events[YY]) || void 0 === bY ? void 0 : bY.push(QY)) || (this.events[YY] = [QY]), () => {
+          var bY;
+          this.events[YY] = null === (bY = this.events[YY]) || void 0 === bY ? void 0 : bY.filter((YY => QY !== YY))
         }
       }
     })
   },
-  12252: (pp, op) => {
-    class gp {
+  12449: (YY, QY) => {
+    class bY {
       constructor() {
         this.handlers = []
       }
-      register(pp) {
-        return this.handlers.push(pp), this
+      register(YY) {
+        return this.handlers.push(YY), this
       }
       invoke() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        this.handlers.forEach((pp => pp.apply(this, op)))
+        for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
+        this.handlers.forEach((YY => YY.apply(this, QY)))
       }
       invokeAsync() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-        return Promise.all(this.handlers.map((pp => pp.apply(this, op))))
+        for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
+        return Promise.all(this.handlers.map((YY => YY.apply(this, QY))))
       }
-      remove(pp) {
-        const op = this.handlers.indexOf(pp);
-        this.handlers[op] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(YY) {
+        const QY = this.handlers.indexOf(YY);
+        this.handlers[QY] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    op.EventEmitter = gp, op.createSignal = function() {
-      const pp = new gp;
+    QY.EventEmitter = bY, QY.createSignal = function() {
+      const YY = new bY;
 
-      function op(op) {
-        return pp.register(op, null === this)
+      function QY(QY) {
+        return YY.register(QY, null === this)
       }
-      return op.once = op => {
-        const gp = function() {
-          for (var Zp = arguments.length, Tp = new Array(Zp), zp = 0; zp < Zp; zp++) Tp[zp] = arguments[zp];
-          op.apply(this, Tp), pp.remove(gp)
+      return QY.once = QY => {
+        const bY = function() {
+          for (var lY = arguments.length, HY = new Array(lY), vY = 0; vY < lY; vY++) HY[vY] = arguments[vY];
+          QY.apply(this, HY), YY.remove(bY)
         };
-        pp.register(gp)
-      }, op.remove = op => pp.remove(op), op.invoke = function() {
-        return pp.invoke(...arguments)
-      }, op.invokeAsync = function() {
-        return pp.invokeAsync(...arguments)
-      }, op.clear = () => pp.clear(), op
+        YY.register(bY)
+      }, QY.remove = QY => YY.remove(QY), QY.invoke = function() {
+        return YY.invoke(...arguments)
+      }, QY.invokeAsync = function() {
+        return YY.invokeAsync(...arguments)
+      }, QY.clear = () => YY.clear(), QY
     }
   },
-  12192: (pp, op) => {
-    var gp;
-    op.CloseCode = void 0, (gp = op.CloseCode || (op.CloseCode = {}))[gp.CONSENTED = 4e3] = "CONSENTED", gp[gp.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class Zp extends Error {
-      constructor(pp, op) {
-        super(op), this.name = "ServerError", this.code = pp
+  12408: (YY, QY) => {
+    var bY;
+    QY.CloseCode = void 0, (bY = QY.CloseCode || (QY.CloseCode = {}))[bY.CONSENTED = 4e3] = "CONSENTED", bY[bY.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class lY extends Error {
+      constructor(YY, QY) {
+        super(QY), this.name = "ServerError", this.code = YY
       }
     }
-    class Tp extends Error {
-      constructor(pp) {
-        super(pp), this.name = "AbortError"
+    class HY extends Error {
+      constructor(YY) {
+        super(YY), this.name = "AbortError"
       }
     }
-    op.AbortError = Tp, op.ServerError = Zp
+    QY.AbortError = HY, QY.ServerError = lY
   },
-  12170: (pp, op, gp) => {
-    gp(12174);
-    var Zp = gp(12180),
-      Tp = gp(12228),
-      zp = gp(12199),
-      Op = gp(12290),
-      Dp = gp(12192),
-      ap = gp(12260),
-      Bp = gp(12307),
-      Ip = gp(12235);
-    Ip.registerSerializer("schema", ap.zW), Ip.registerSerializer("none", Bp.NoneSerializer), op.Client = Zp.Client, op.MatchMakeError = Zp.MatchMakeError, Object.defineProperty(op, "ErrorCode", {
+  12384: (YY, QY, bY) => {
+    bY(12393);
+    var lY = bY(12401),
+      HY = bY(12430),
+      vY = bY(12413),
+      qY = bY(12478),
+      BY = bY(12408),
+      VY = bY(12454),
+      yY = bY(12497),
+      pY = bY(12436);
+    pY.registerSerializer("schema", VY.xI), pY.registerSerializer("none", yY.NoneSerializer), QY.Client = lY.Client, QY.MatchMakeError = lY.MatchMakeError, Object.defineProperty(QY, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return Tp.ErrorCode
+        return HY.ErrorCode
       }
-    }), Object.defineProperty(op, "Protocol", {
+    }), Object.defineProperty(QY, "Protocol", {
       enumerable: !0,
       get: function() {
-        return Tp.Protocol
+        return HY.Protocol
       }
-    }), op.Qb = zp.Qb, op.Auth = Op.Auth, op.ServerError = Dp.ServerError, op.zW = ap.zW, op.getStateCallbacks = ap.getStateCallbacks, op.registerSerializer = Ip.registerSerializer
+    }), QY.Rf = vY.Rf, QY.Auth = qY.Auth, QY.ServerError = BY.ServerError, QY.xI = VY.xI, QY.getStateCallbacks = VY.getStateCallbacks, QY.registerSerializer = pY.registerSerializer
   },
-  12174: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = pp => null !== pp && "object" === typeof pp && pp.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  12393: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = YY => null !== YY && "object" === typeof YY && YY.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  12307: (pp, op) => {
-    op.NoneSerializer = class {
-      setState(pp) {}
+  12497: (YY, QY) => {
+    QY.NoneSerializer = class {
+      setState(YY) {}
       getState() {
         return null
       }
-      patch(pp) {}
+      patch(YY) {}
       teardown() {}
-      handshake(pp) {}
+      handshake(YY) {}
     }
   },
-  12260: (pp, op, gp) => {
-    var Zp = gp(12221);
-    op.zW = class {
-      setState(pp, op) {
-        this.jl.decode(pp, op)
+  12454: (YY, QY, bY) => {
+    var lY = bY(12423);
+    QY.xI = class {
+      setState(YY, QY) {
+        this.vZ.decode(YY, QY)
       }
       getState() {
         return this.state
       }
-      patch(pp, op) {
-        return this.jl.decode(pp, op)
+      patch(YY, QY) {
+        return this.vZ.decode(YY, QY)
       }
       teardown() {
-        this.jl.root.clearRefs()
+        this.vZ.root.clearRefs()
       }
-      handshake(pp, op) {
-        this.state ? (Zp.Reflection.decode(pp, op), this.jl = new Zp.Decoder(this.state)) : (this.jl = Zp.Reflection.decode(pp, op), this.state = this.jl.state)
+      handshake(YY, QY) {
+        this.state ? (lY.Reflection.decode(YY, QY), this.vZ = new lY.Decoder(this.state)) : (this.vZ = lY.Reflection.decode(YY, QY), this.state = this.vZ.state)
       }
-    }, op.getStateCallbacks = function(pp) {
+    }, QY.getStateCallbacks = function(YY) {
       try {
-        return Zp.getDecoderStateCallbacks(pp.rU.jl)
-      } catch (op) {
+        return lY.getDecoderStateCallbacks(YY.lK.vZ)
+      } catch (QY) {
         return
       }
     }
   },
-  12235: (pp, op) => {
-    const gp = {};
-    op.getSerializer = function(pp) {
-      const op = gp[pp];
-      if (!op) throw new Error("missing serializer: " + pp);
-      return op
-    }, op.registerSerializer = function(pp, op) {
-      gp[pp] = op
+  12436: (YY, QY) => {
+    const bY = {};
+    QY.getSerializer = function(YY) {
+      const QY = bY[YY];
+      if (!QY) throw new Error("missing serializer: " + YY);
+      return QY
+    }, QY.registerSerializer = function(YY, QY) {
+      bY[YY] = QY
     }
   },
-  12212: (pp, op, gp) => {
-    var Zp = gp(12186),
-      Tp = gp(12221);
-    op.H3TransportTransport = class {
-      constructor(pp) {
-        this.events = pp, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  12419: (YY, QY, bY) => {
+    var lY = bY(12404),
+      HY = bY(12423);
+    QY.H3TransportTransport = class {
+      constructor(YY) {
+        this.events = YY, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const gp = op.fingerprint && {
+      connect(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const bY = QY.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(op.fingerprint).buffer
+            value: new Uint8Array(QY.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(pp, gp), this.wt.ready.then((pp => {
-          console.log("WebTransport ready!", pp), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((pp => {
-            this.reader = pp.value.readable.getReader(), this.writer = pp.value.writable.getWriter(), this.sendSeatReservation(op.room.roomId, op.sessionId, op.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((pp => {
-            console.error("failed to read incoming stream", pp), console.error("TODO: close the connection")
+        this.wt = new WebTransport(YY, bY), this.wt.ready.then((YY => {
+          console.log("WebTransport ready!", YY), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((YY => {
+            this.reader = YY.value.readable.getReader(), this.writer = YY.value.writable.getWriter(), this.sendSeatReservation(QY.room.roomId, QY.sessionId, QY.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((YY => {
+            console.error("failed to read incoming stream", YY), console.error("TODO: close the connection")
           }))
-        })).catch((pp => {
-          console.log("WebTransport not ready!", pp), this._close()
-        })), this.wt.closed.then((pp => {
-          console.log("WebTransport closed w/ success", pp), this.events.onclose({
-            code: pp.closeCode,
-            reason: pp.reason
+        })).catch((YY => {
+          console.log("WebTransport not ready!", YY), this._close()
+        })), this.wt.closed.then((YY => {
+          console.log("WebTransport closed w/ success", YY), this.events.onclose({
+            code: YY.closeCode,
+            reason: YY.reason
           })
-        })).catch((pp => {
-          console.log("WebTransport closed w/ error", pp), this.events.onerror(pp), this.events.onclose({
-            code: pp.closeCode,
-            reason: pp.reason
+        })).catch((YY => {
+          console.log("WebTransport closed w/ error", YY), this.events.onerror(YY), this.events.onclose({
+            code: YY.closeCode,
+            reason: YY.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(pp) {
-        const op = Tp.encode.number(this.lengthPrefixBuffer, pp.length, {
+      send(YY) {
+        const QY = HY.encode.number(this.lengthPrefixBuffer, YY.length, {
             offset: 0
           }),
-          gp = new Uint8Array(op + pp.length);
-        gp.set(this.lengthPrefixBuffer.subarray(0, op), 0), gp.set(pp, op), this.writer.write(gp)
+          bY = new Uint8Array(QY + YY.length);
+        bY.set(this.lengthPrefixBuffer.subarray(0, QY), 0), bY.set(YY, QY), this.writer.write(bY)
       }
-      sendUnreliable(pp) {
-        const op = Tp.encode.number(this.lengthPrefixBuffer, pp.length, {
+      sendUnreliable(YY) {
+        const QY = HY.encode.number(this.lengthPrefixBuffer, YY.length, {
             offset: 0
           }),
-          gp = new Uint8Array(op + pp.length);
-        gp.set(this.lengthPrefixBuffer.subarray(0, op), 0), gp.set(pp, op), this.unreliableWriter.write(gp)
+          bY = new Uint8Array(QY + YY.length);
+        bY.set(this.lengthPrefixBuffer.subarray(0, QY), 0), bY.set(YY, QY), this.unreliableWriter.write(bY)
       }
-      close(pp, op) {
+      close(YY, QY) {
         try {
           this.wt.close({
-            closeCode: pp,
-            reason: op
+            closeCode: YY,
+            reason: QY
           })
-        } catch (gp) {
-          console.error(gp)
+        } catch (bY) {
+          console.error(bY)
         }
       }
       readIncomingData() {
-        return Zp.__awaiter(this, void 0, void 0, (function*() {
-          let pp;
+        return lY.__awaiter(this, void 0, void 0, (function*() {
+          let YY;
           for (; this.isOpen;) {
             try {
-              pp = yield this.reader.read();
-              const op = pp.value,
-                gp = {
+              YY = yield this.reader.read();
+              const QY = YY.value,
+                bY = {
                   offset: 0
                 };
               do {
-                const pp = Tp.decode.number(op, gp);
+                const YY = HY.decode.number(QY, bY);
                 this.events.onmessage({
-                  data: op.subarray(gp.offset, gp.offset + pp)
-                }), gp.offset += pp
-              } while (gp.offset < op.length)
-            } catch (op) {
-              -1 === op.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", op);
+                  data: QY.subarray(bY.offset, bY.offset + YY)
+                }), bY.offset += YY
+              } while (bY.offset < QY.length)
+            } catch (QY) {
+              -1 === QY.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", QY);
               break
             }
-            if (pp.done) break
+            if (YY.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return Zp.__awaiter(this, void 0, void 0, (function*() {
-          let pp;
+        return lY.__awaiter(this, void 0, void 0, (function*() {
+          let YY;
           for (; this.isOpen;) {
             try {
-              pp = yield this.unreliableReader.read();
-              const op = pp.value,
-                gp = {
+              YY = yield this.unreliableReader.read();
+              const QY = YY.value,
+                bY = {
                   offset: 0
                 };
               do {
-                const pp = Tp.decode.number(op, gp);
+                const YY = HY.decode.number(QY, bY);
                 this.events.onmessage({
-                  data: op.subarray(gp.offset, gp.offset + pp)
-                }), gp.offset += pp
-              } while (gp.offset < op.length)
-            } catch (op) {
-              -1 === op.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", op);
+                  data: QY.subarray(bY.offset, bY.offset + YY)
+                }), bY.offset += YY
+              } while (bY.offset < QY.length)
+            } catch (QY) {
+              -1 === QY.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", QY);
               break
             }
-            if (pp.done) break
+            if (YY.done) break
           }
         }))
       }
-      sendSeatReservation(pp, op, gp) {
-        const Zp = {
+      sendSeatReservation(YY, QY, bY) {
+        const lY = {
             offset: 0
           },
-          zp = [];
-        Tp.encode.string(zp, pp, Zp), Tp.encode.string(zp, op, Zp), gp && Tp.encode.string(zp, gp, Zp), this.writer.write(new Uint8Array(zp).buffer)
+          vY = [];
+        HY.encode.string(vY, YY, lY), HY.encode.string(vY, QY, lY), bY && HY.encode.string(vY, bY, lY), this.writer.write(new Uint8Array(vY).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  12224: (pp, op, gp) => {
-    var Zp = gp(12226);
-    const Tp = globalThis.WebSocket || Zp;
-    op.WebSocketTransport = class {
-      constructor(pp) {
-        this.events = pp
+  12426: (YY, QY, bY) => {
+    var lY = bY(12428);
+    const HY = globalThis.WebSocket || lY;
+    QY.WebSocketTransport = class {
+      constructor(YY) {
+        this.events = YY
       }
-      send(pp) {
-        this.ws.send(pp)
+      send(YY) {
+        this.ws.send(YY)
       }
-      sendUnreliable(pp) {
+      sendUnreliable(YY) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(pp, op) {
+      connect(YY, QY) {
         try {
-          this.ws = new Tp(pp, {
-            headers: op,
+          this.ws = new HY(YY, {
+            headers: QY,
             protocols: this.protocols
           })
-        } catch (gp) {
-          this.ws = new Tp(pp, this.protocols)
+        } catch (bY) {
+          this.ws = new HY(YY, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(pp, op) {
-        this.ws.close(pp, op)
+      close(YY, QY) {
+        this.ws.close(YY, QY)
       }
       get isOpen() {
-        return this.ws.readyState === Tp.OPEN
+        return this.ws.readyState === HY.OPEN
       }
     }
   },
-  12226: pp => {
-    pp.exports = function() {
+  12428: YY => {
+    YY.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  12282: (pp, op, gp) => {
-    function Zp(pp, op) {
-      op.headers = pp.headers || {}, op.statusMessage = pp.statusText, op.statusCode = pp.status, op.data = pp.response
+  12474: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      QY.headers = YY.headers || {}, QY.statusMessage = YY.statusText, QY.statusCode = YY.status, QY.data = YY.response
     }
 
-    function Tp(pp, op, gp) {
-      return new Promise((function(Tp, zp) {
-        gp = gp || {};
-        var Op, Dp, ap, Bp = new XMLHttpRequest,
-          Ip = gp.body,
-          lp = gp.headers || {};
-        for (Op in gp.timeout && (Bp.timeout = gp.timeout), Bp.ontimeout = Bp.onerror = function(pp) {
-            pp.timeout = "timeout" == pp.type, zp(pp)
-          }, Bp.onabort = function(pp) {
-            pp.aborted = !0, zp(pp)
-          }, Bp.open(pp, op.href || op), Bp.onload = function() {
-            for (ap = Bp.getAllResponseHeaders().trim().split(/[\r\n]+/), Zp(Bp, Bp); Dp = ap.shift();) Dp = Dp.split(": "), Bp.headers[Dp.shift().toLowerCase()] = Dp.join(": ");
-            if ((Dp = Bp.headers["content-type"]) && ~Dp.indexOf("application/json")) try {
-              Bp.data = JSON.parse(Bp.data, gp.reviver)
-            } catch (pp) {
-              return Zp(Bp, pp), zp(pp)
-            }(Bp.status >= 400 ? zp : Tp)(Bp)
-          }, typeof FormData < "u" && Ip instanceof FormData || Ip && "object" == typeof Ip && (lp["content-type"] = "application/json", Ip = JSON.stringify(Ip)), Bp.withCredentials = !!gp.withCredentials, lp) Bp.setRequestHeader(Op, lp[Op]);
-        Bp.send(Ip), gp.signal && gp.signal.addEventListener("abort", (function() {
-          Bp.abort()
+    function HY(YY, QY, bY) {
+      return new Promise((function(HY, vY) {
+        bY = bY || {};
+        var qY, BY, VY, yY = new XMLHttpRequest,
+          pY = bY.body,
+          ZY = bY.headers || {};
+        for (qY in bY.timeout && (yY.timeout = bY.timeout), yY.ontimeout = yY.onerror = function(YY) {
+            YY.timeout = "timeout" == YY.type, vY(YY)
+          }, yY.onabort = function(YY) {
+            YY.aborted = !0, vY(YY)
+          }, yY.open(YY, QY.href || QY), yY.onload = function() {
+            for (VY = yY.getAllResponseHeaders().trim().split(/[\r\n]+/), lY(yY, yY); BY = VY.shift();) BY = BY.split(": "), yY.headers[BY.shift().toLowerCase()] = BY.join(": ");
+            if ((BY = yY.headers["content-type"]) && ~BY.indexOf("application/json")) try {
+              yY.data = JSON.parse(yY.data, bY.reviver)
+            } catch (YY) {
+              return lY(yY, YY), vY(YY)
+            }(yY.status >= 400 ? vY : HY)(yY)
+          }, typeof FormData < "u" && pY instanceof FormData || pY && "object" == typeof pY && (ZY["content-type"] = "application/json", pY = JSON.stringify(pY)), yY.withCredentials = !!bY.withCredentials, ZY) yY.setRequestHeader(qY, ZY[qY]);
+        yY.send(pY), bY.signal && bY.signal.addEventListener("abort", (function() {
+          yY.abort()
         }))
       }))
     }
-    gp.r(op), gp.d(op, {
-      del: () => ap,
-      get: () => zp,
-      patch: () => Dp,
-      post: () => Op,
-      put: () => Bp,
-      send: () => Tp
+    bY.r(QY), bY.d(QY, {
+      del: () => VY,
+      get: () => vY,
+      patch: () => BY,
+      post: () => qY,
+      put: () => yY,
+      send: () => HY
     });
-    var zp = Tp.bind(Tp, "GET"),
-      Op = Tp.bind(Tp, "POST"),
-      Dp = Tp.bind(Tp, "PATCH"),
-      ap = Tp.bind(Tp, "DELETE"),
-      Bp = Tp.bind(Tp, "PUT")
+    var vY = HY.bind(HY, "GET"),
+      qY = HY.bind(HY, "POST"),
+      BY = HY.bind(HY, "PATCH"),
+      VY = HY.bind(HY, "DELETE"),
+      yY = HY.bind(HY, "PUT")
   },
-  12268: (pp, op, gp) => {
-    var Zp, Tp, zp;
-    gp.r(op), gp.d(op, {
-      ALWAYS: () => eo,
-      C1: () => vp,
-      DECIMAL_FIT: () => Ko,
-      DECIMAL_ROUND: () => fo,
-      Decoder: () => Bo,
-      Encoder: () => ho,
-      FLOAT32_OPTIONS: () => Co,
-      NEVER: () => to,
-      Packr: () => co,
-      RESERVE_START_SPACE: () => og,
-      RESET_BUFFER_MODE: () => pg,
-      REUSE_BUFFER_MODE: () => No,
-      Unpackr: () => sp,
-      addExtension: () => uo,
-      clearSource: () => Do,
-      decode: () => qo,
-      decodeIter: () => gg,
-      encode: () => Eo,
-      encodeIter: () => Zg,
-      isNativeAccelerationEnabled: () => Pp,
-      mapsAsObjects: () => zg,
-      pack: () => Qo,
-      roundFloat32: () => So,
-      unpack: () => bo,
-      unpackMultiple: () => jo,
-      useRecords: () => Tg
+  12462: (YY, QY, bY) => {
+    var lY, HY, vY;
+    bY.r(QY), bY.d(QY, {
+      ALWAYS: () => aQ,
+      C1: () => AY,
+      DECIMAL_FIT: () => TQ,
+      DECIMAL_ROUND: () => XQ,
+      Decoder: () => VQ,
+      Encoder: () => nQ,
+      FLOAT32_OPTIONS: () => CQ,
+      NEVER: () => MQ,
+      Packr: () => iQ,
+      RESERVE_START_SPACE: () => JQ,
+      RESET_BUFFER_MODE: () => SQ,
+      REUSE_BUFFER_MODE: () => RQ,
+      Unpackr: () => cY,
+      addExtension: () => EQ,
+      clearSource: () => qQ,
+      decode: () => fQ,
+      decodeIter: () => kQ,
+      encode: () => sQ,
+      encodeIter: () => Yb,
+      isNativeAccelerationEnabled: () => UY,
+      mapsAsObjects: () => bb,
+      pack: () => IQ,
+      roundFloat32: () => DQ,
+      unpack: () => pQ,
+      unpackMultiple: () => ZQ,
+      useRecords: () => Qb
     });
     try {
-      Zp = new TextDecoder
-    } catch (Og) {}
-    var Op = 0;
-    const Dp = [];
-    var ap, Bp, Ip, lp, bp, jp = Dp,
-      qp = 0,
-      Cp = {},
-      ip = 0,
-      Up = 0,
-      rp = [],
-      dp = {
+      lY = new TextDecoder
+    } catch (lb) {}
+    var qY = 0;
+    const BY = [];
+    var VY, yY, pY, ZY, fY, CY = BY,
+      oY = 0,
+      FY = {},
+      xY = 0,
+      KY = 0,
+      eY = [],
+      DY = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class Vp {}
-    const vp = new Vp;
-    vp.name = "MessagePack 0xC1";
-    var Sp, Rp, Fp, Ap = !1,
-      yp = 2;
+    class GY {}
+    const AY = new GY;
+    AY.name = "MessagePack 0xC1";
+    var LY, mY, PY, rY = !1,
+      jY = 2;
     try {
       new Function("")
-    } catch (Og) {
-      yp = 1 / 0
+    } catch (lb) {
+      jY = 1 / 0
     }
-    class sp {
-      constructor(pp) {
-        pp && (!1 === pp.useRecords && void 0 === pp.mapsAsObjects && (pp.mapsAsObjects = !0), pp.sequential && !1 !== pp.trusted && (pp.trusted = !0, pp.structures || 0 == pp.useRecords || (pp.structures = [], pp.maxSharedStructures || (pp.maxSharedStructures = 0))), pp.structures ? pp.structures.sharedLength = pp.structures.length : pp.getStructures && ((pp.structures = []).uninitialized = !0, pp.structures.sharedLength = 0), pp.int64AsNumber && (pp.int64AsType = "number")), Object.assign(this, pp)
+    class cY {
+      constructor(YY) {
+        YY && (!1 === YY.useRecords && void 0 === YY.mapsAsObjects && (YY.mapsAsObjects = !0), YY.sequential && !1 !== YY.trusted && (YY.trusted = !0, YY.structures || 0 == YY.useRecords || (YY.structures = [], YY.maxSharedStructures || (YY.maxSharedStructures = 0))), YY.structures ? YY.structures.sharedLength = YY.structures.length : YY.getStructures && ((YY.structures = []).uninitialized = !0, YY.structures.sharedLength = 0), YY.int64AsNumber && (YY.int64AsType = "number")), Object.assign(this, YY)
       }
-      unpack(pp, op) {
-        if (Tp) return Oo((() => (Do(), this ? this.unpack(pp, op) : sp.prototype.unpack.call(dp, pp, op))));
-        pp.buffer || pp.constructor !== ArrayBuffer || (pp = "undefined" !== typeof Buffer ? Buffer.from(pp) : new Uint8Array(pp)), "object" === typeof op ? (zp = op.end || pp.length, Op = op.start || 0) : (Op = 0, zp = op > -1 ? op : pp.length), qp = 0, Up = 0, Bp = null, jp = Dp, Ip = null, Tp = pp;
+      unpack(YY, QY) {
+        if (HY) return vQ((() => (qQ(), this ? this.unpack(YY, QY) : cY.prototype.unpack.call(DY, YY, QY))));
+        YY.buffer || YY.constructor !== ArrayBuffer || (YY = "undefined" !== typeof Buffer ? Buffer.from(YY) : new Uint8Array(YY)), "object" === typeof QY ? (vY = QY.end || YY.length, qY = QY.start || 0) : (qY = 0, vY = QY > -1 ? QY : YY.length), oY = 0, KY = 0, yY = null, CY = BY, pY = null, HY = YY;
         try {
-          bp = pp.dataView || (pp.dataView = new DataView(pp.buffer, pp.byteOffset, pp.byteLength))
-        } catch (Og) {
-          if (Tp = null, pp instanceof Uint8Array) throw Og;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (pp && "object" == typeof pp ? pp.constructor.name : typeof pp))
+          fY = YY.dataView || (YY.dataView = new DataView(YY.buffer, YY.byteOffset, YY.byteLength))
+        } catch (lb) {
+          if (HY = null, YY instanceof Uint8Array) throw lb;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (YY && "object" == typeof YY ? YY.constructor.name : typeof YY))
         }
-        if (this instanceof sp) {
-          if (Cp = this, this.structures) return ap = this.structures, Jp(op);
-          (!ap || ap.length > 0) && (ap = [])
-        } else Cp = dp, (!ap || ap.length > 0) && (ap = []);
-        return Jp(op)
+        if (this instanceof cY) {
+          if (FY = this, this.structures) return VY = this.structures, hY(QY);
+          (!VY || VY.length > 0) && (VY = [])
+        } else FY = DY, (!VY || VY.length > 0) && (VY = []);
+        return hY(QY)
       }
-      unpackMultiple(pp, op) {
-        let gp, Zp = 0;
+      unpackMultiple(YY, QY) {
+        let bY, lY = 0;
         try {
-          Ap = !0;
-          let Tp = pp.length,
-            zp = this ? this.unpack(pp, Tp) : Io.unpack(pp, Tp);
-          if (!op) {
-            for (gp = [zp]; Op < Tp;) Zp = Op, gp.push(Jp());
-            return gp
+          rY = !0;
+          let HY = YY.length,
+            vY = this ? this.unpack(YY, HY) : yQ.unpack(YY, HY);
+          if (!QY) {
+            for (bY = [vY]; qY < HY;) lY = qY, bY.push(hY());
+            return bY
           }
-          if (!1 === op(zp, Zp, Op)) return;
-          for (; Op < Tp;)
-            if (Zp = Op, !1 === op(Jp(), Zp, Op)) return
-        } catch (Og) {
-          throw Og.lastPosition = Zp, Og.values = gp, Og
+          if (!1 === QY(vY, lY, qY)) return;
+          for (; qY < HY;)
+            if (lY = qY, !1 === QY(hY(), lY, qY)) return
+        } catch (lb) {
+          throw lb.lastPosition = lY, lb.values = bY, lb
         } finally {
-          Ap = !1, Do()
+          rY = !1, qQ()
         }
       }
-      _mergeStructures(pp, op) {
-        Rp && (pp = Rp.call(this, pp)), pp = pp || [], Object.isFrozen(pp) && (pp = pp.map((pp => pp.slice(0))));
-        for (let gp = 0, Zp = pp.length; gp < Zp; gp++) {
-          let op = pp[gp];
-          op && (op.isShared = !0, gp >= 32 && (op.highByte = gp - 32 >> 5))
+      _mergeStructures(YY, QY) {
+        mY && (YY = mY.call(this, YY)), YY = YY || [], Object.isFrozen(YY) && (YY = YY.map((YY => YY.slice(0))));
+        for (let bY = 0, lY = YY.length; bY < lY; bY++) {
+          let QY = YY[bY];
+          QY && (QY.isShared = !0, bY >= 32 && (QY.highByte = bY - 32 >> 5))
         }
-        pp.sharedLength = pp.length;
-        for (let gp in op || [])
-          if (gp >= 0) {
-            let Zp = pp[gp],
-              Tp = op[gp];
-            Tp && (Zp && ((pp.restoreStructures || (pp.restoreStructures = []))[gp] = Zp), pp[gp] = Tp)
-          } return this.structures = pp
+        YY.sharedLength = YY.length;
+        for (let bY in QY || [])
+          if (bY >= 0) {
+            let lY = YY[bY],
+              HY = QY[bY];
+            HY && (lY && ((YY.restoreStructures || (YY.restoreStructures = []))[bY] = lY), YY[bY] = HY)
+          } return this.structures = YY
       }
-      decode(pp, op) {
-        return this.unpack(pp, op)
+      decode(YY, QY) {
+        return this.unpack(YY, QY)
       }
     }
 
-    function Jp(pp) {
+    function hY(YY) {
       try {
-        if (!Cp.trusted && !Ap) {
-          let pp = ap.sharedLength || 0;
-          pp < ap.length && (ap.length = pp)
+        if (!FY.trusted && !rY) {
+          let YY = VY.sharedLength || 0;
+          YY < VY.length && (VY.length = YY)
         }
-        let op;
-        if (Cp.randomAccessStructure && Tp[Op] < 64 && Tp[Op] >= 32 && Sp ? (op = Sp(Tp, Op, zp, Cp), Tp = null, pp && pp.lazy || !op || (op = op.toJSON()), Op = zp) : op = kp(), Ip && (Op = Ip.postBundlePosition, Ip = null), Ap && (ap.restoreStructures = null), Op == zp) ap && ap.restoreStructures && Lp(), ap = null, Tp = null, lp && (lp = null);
+        let QY;
+        if (FY.randomAccessStructure && HY[qY] < 64 && HY[qY] >= 32 && LY ? (QY = LY(HY, qY, vY, FY), HY = null, YY && YY.lazy || !QY || (QY = QY.toJSON()), qY = vY) : QY = dY(), pY && (qY = pY.postBundlePosition, pY = null), rY && (VY.restoreStructures = null), qY == vY) VY && VY.restoreStructures && wY(), VY = null, HY = null, ZY && (ZY = null);
         else {
-          if (Op > zp) throw new Error("Unexpected end of MessagePack data");
-          if (!Ap) {
-            let pp;
+          if (qY > vY) throw new Error("Unexpected end of MessagePack data");
+          if (!rY) {
+            let YY;
             try {
-              pp = JSON.stringify(op, ((pp, op) => "bigint" === typeof op ? `${op}n` : op)).slice(0, 100)
-            } catch (Og) {
-              pp = "(JSON view not available " + Og + ")"
+              YY = JSON.stringify(QY, ((YY, QY) => "bigint" === typeof QY ? `${QY}n` : QY)).slice(0, 100)
+            } catch (lb) {
+              YY = "(JSON view not available " + lb + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + pp)
+            throw new Error("Data read, but end of buffer not reached " + YY)
           }
         }
-        return op
-      } catch (Og) {
-        throw ap && ap.restoreStructures && Lp(), Do(), (Og instanceof RangeError || Og.message.startsWith("Unexpected end of buffer") || Op > zp) && (Og.incomplete = !0), Og
+        return QY
+      } catch (lb) {
+        throw VY && VY.restoreStructures && wY(), qQ(), (lb instanceof RangeError || lb.message.startsWith("Unexpected end of buffer") || qY > vY) && (lb.incomplete = !0), lb
       }
     }
 
-    function Lp() {
-      for (let pp in ap.restoreStructures) ap[pp] = ap.restoreStructures[pp];
-      ap.restoreStructures = null
+    function wY() {
+      for (let YY in VY.restoreStructures) VY[YY] = VY.restoreStructures[YY];
+      VY.restoreStructures = null
     }
 
-    function kp() {
-      let pp = Tp[Op++];
-      if (pp < 160) {
-        if (pp < 128) {
-          if (pp < 64) return pp;
+    function dY() {
+      let YY = HY[qY++];
+      if (YY < 160) {
+        if (YY < 128) {
+          if (YY < 64) return YY;
           {
-            let op = ap[63 & pp] || Cp.getStructures && mp()[63 & pp];
-            return op ? (op.read || (op.read = np(op, 63 & pp)), op.read()) : pp
+            let QY = VY[63 & YY] || FY.getStructures && uY()[63 & YY];
+            return QY ? (QY.read || (QY.read = zY(QY, 63 & YY)), QY.read()) : YY
           }
         }
-        if (pp < 144) {
-          if (pp -= 128, Cp.mapsAsObjects) {
-            let op = {};
-            for (let gp = 0; gp < pp; gp++) {
-              let pp = Np();
-              "__proto__" === pp && (pp = "__proto_"), op[pp] = kp()
+        if (YY < 144) {
+          if (YY -= 128, FY.mapsAsObjects) {
+            let QY = {};
+            for (let bY = 0; bY < YY; bY++) {
+              let YY = JY();
+              "__proto__" === YY && (YY = "__proto_"), QY[YY] = dY()
             }
-            return op
+            return QY
           } {
-            let op = new Map;
-            for (let gp = 0; gp < pp; gp++) op.set(kp(), kp());
-            return op
+            let QY = new Map;
+            for (let bY = 0; bY < YY; bY++) QY.set(dY(), dY());
+            return QY
           }
         } {
-          pp -= 144;
-          let op = new Array(pp);
-          for (let gp = 0; gp < pp; gp++) op[gp] = kp();
-          return Cp.freezeData ? Object.freeze(op) : op
+          YY -= 144;
+          let QY = new Array(YY);
+          for (let bY = 0; bY < YY; bY++) QY[bY] = dY();
+          return FY.freezeData ? Object.freeze(QY) : QY
         }
       }
-      if (pp < 192) {
-        let op = pp - 160;
-        if (Up >= Op) return Bp.slice(Op - ip, (Op += op) - ip);
-        if (0 == Up && zp < 140) {
-          let pp = op < 16 ? hp(op) : Ep(op);
-          if (null != pp) return pp
+      if (YY < 192) {
+        let QY = YY - 160;
+        if (KY >= qY) return yY.slice(qY - xY, (qY += QY) - xY);
+        if (0 == KY && vY < 140) {
+          let YY = QY < 16 ? aY(QY) : MY(QY);
+          if (null != YY) return YY
         }
-        return Wp(op)
+        return OY(QY)
       } {
-        let op;
-        switch (pp) {
+        let QY;
+        switch (YY) {
           case 192:
             return null;
           case 193:
-            return Ip ? (op = kp(), op > 0 ? Ip[1].slice(Ip.position1, Ip.position1 += op) : Ip[0].slice(Ip.position0, Ip.position0 -= op)) : vp;
+            return pY ? (QY = dY(), QY > 0 ? pY[1].slice(pY.position1, pY.position1 += QY) : pY[0].slice(pY.position0, pY.position0 -= QY)) : AY;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (op = Tp[Op++], void 0 === op) throw new Error("Unexpected end of buffer");
-            return ep(op);
+            if (QY = HY[qY++], void 0 === QY) throw new Error("Unexpected end of buffer");
+            return TY(QY);
           case 197:
-            return op = bp.getUint16(Op), Op += 2, ep(op);
+            return QY = fY.getUint16(qY), qY += 2, TY(QY);
           case 198:
-            return op = bp.getUint32(Op), Op += 4, ep(op);
+            return QY = fY.getUint32(qY), qY += 4, TY(QY);
           case 199:
-            return fp(Tp[Op++]);
+            return RY(HY[qY++]);
           case 200:
-            return op = bp.getUint16(Op), Op += 2, fp(op);
+            return QY = fY.getUint16(qY), qY += 2, RY(QY);
           case 201:
-            return op = bp.getUint32(Op), Op += 4, fp(op);
+            return QY = fY.getUint32(qY), qY += 4, RY(QY);
           case 202:
-            if (op = bp.getFloat32(Op), Cp.useFloat32 > 2) {
-              let pp = ao[(127 & Tp[Op]) << 1 | Tp[Op + 1] >> 7];
-              return Op += 4, (pp * op + (op > 0 ? .5 : -.5) | 0) / pp
+            if (QY = fY.getFloat32(qY), FY.useFloat32 > 2) {
+              let YY = BQ[(127 & HY[qY]) << 1 | HY[qY + 1] >> 7];
+              return qY += 4, (YY * QY + (QY > 0 ? .5 : -.5) | 0) / YY
             }
-            return Op += 4, op;
+            return qY += 4, QY;
           case 203:
-            return op = bp.getFloat64(Op), Op += 8, op;
+            return QY = fY.getFloat64(qY), qY += 8, QY;
           case 204:
-            return Tp[Op++];
+            return HY[qY++];
           case 205:
-            return op = bp.getUint16(Op), Op += 2, op;
+            return QY = fY.getUint16(qY), qY += 2, QY;
           case 206:
-            return op = bp.getUint32(Op), Op += 4, op;
+            return QY = fY.getUint32(qY), qY += 4, QY;
           case 207:
-            return "number" === Cp.int64AsType ? (op = 4294967296 * bp.getUint32(Op), op += bp.getUint32(Op + 4)) : "string" === Cp.int64AsType ? op = bp.getBigUint64(Op).toString() : "auto" === Cp.int64AsType ? (op = bp.getBigUint64(Op), op <= BigInt(2) << BigInt(52) && (op = Number(op))) : op = bp.getBigUint64(Op), Op += 8, op;
+            return "number" === FY.int64AsType ? (QY = 4294967296 * fY.getUint32(qY), QY += fY.getUint32(qY + 4)) : "string" === FY.int64AsType ? QY = fY.getBigUint64(qY).toString() : "auto" === FY.int64AsType ? (QY = fY.getBigUint64(qY), QY <= BigInt(2) << BigInt(52) && (QY = Number(QY))) : QY = fY.getBigUint64(qY), qY += 8, QY;
           case 208:
-            return bp.getInt8(Op++);
+            return fY.getInt8(qY++);
           case 209:
-            return op = bp.getInt16(Op), Op += 2, op;
+            return QY = fY.getInt16(qY), qY += 2, QY;
           case 210:
-            return op = bp.getInt32(Op), Op += 4, op;
+            return QY = fY.getInt32(qY), qY += 4, QY;
           case 211:
-            return "number" === Cp.int64AsType ? (op = 4294967296 * bp.getInt32(Op), op += bp.getUint32(Op + 4)) : "string" === Cp.int64AsType ? op = bp.getBigInt64(Op).toString() : "auto" === Cp.int64AsType ? (op = bp.getBigInt64(Op), op >= BigInt(-2) << BigInt(52) && op <= BigInt(2) << BigInt(52) && (op = Number(op))) : op = bp.getBigInt64(Op), Op += 8, op;
+            return "number" === FY.int64AsType ? (QY = 4294967296 * fY.getInt32(qY), QY += fY.getUint32(qY + 4)) : "string" === FY.int64AsType ? QY = fY.getBigInt64(qY).toString() : "auto" === FY.int64AsType ? (QY = fY.getBigInt64(qY), QY >= BigInt(-2) << BigInt(52) && QY <= BigInt(2) << BigInt(52) && (QY = Number(QY))) : QY = fY.getBigInt64(qY), qY += 8, QY;
           case 212:
-            if (op = Tp[Op++], 114 == op) return oo(63 & Tp[Op++]);
+            if (QY = HY[qY++], 114 == QY) return YQ(63 & HY[qY++]);
             {
-              let pp = rp[op];
-              if (pp) return pp.read ? (Op++, pp.read(kp())) : pp.noBuffer ? (Op++, pp()) : pp(Tp.subarray(Op, ++Op));
-              throw new Error("Unknown extension " + op)
+              let YY = eY[QY];
+              if (YY) return YY.read ? (qY++, YY.read(dY())) : YY.noBuffer ? (qY++, YY()) : YY(HY.subarray(qY, ++qY));
+              throw new Error("Unknown extension " + QY)
             }
           case 213:
-            return op = Tp[Op], 114 == op ? (Op++, oo(63 & Tp[Op++], Tp[Op++])) : fp(2);
+            return QY = HY[qY], 114 == QY ? (qY++, YQ(63 & HY[qY++], HY[qY++])) : RY(2);
           case 214:
-            return fp(4);
+            return RY(4);
           case 215:
-            return fp(8);
+            return RY(8);
           case 216:
-            return fp(16);
+            return RY(16);
           case 217:
-            return op = Tp[Op++], Up >= Op ? Bp.slice(Op - ip, (Op += op) - ip) : cp(op);
+            return QY = HY[qY++], KY >= qY ? yY.slice(qY - xY, (qY += QY) - xY) : WY(QY);
           case 218:
-            return op = bp.getUint16(Op), Up >= (Op += 2) ? Bp.slice(Op - ip, (Op += op) - ip) : Gp(op);
+            return QY = fY.getUint16(qY), KY >= (qY += 2) ? yY.slice(qY - xY, (qY += QY) - xY) : tY(QY);
           case 219:
-            return op = bp.getUint32(Op), Up >= (Op += 4) ? Bp.slice(Op - ip, (Op += op) - ip) : wp(op);
+            return QY = fY.getUint32(qY), KY >= (qY += 4) ? yY.slice(qY - xY, (qY += QY) - xY) : EY(QY);
           case 220:
-            return op = bp.getUint16(Op), Op += 2, Yp(op);
+            return QY = fY.getUint16(qY), qY += 2, IY(QY);
           case 221:
-            return op = bp.getUint32(Op), Op += 4, Yp(op);
+            return QY = fY.getUint32(qY), qY += 4, IY(QY);
           case 222:
-            return op = bp.getUint16(Op), Op += 2, xp(op);
+            return QY = fY.getUint16(qY), qY += 2, sY(QY);
           case 223:
-            return op = bp.getUint32(Op), Op += 4, xp(op);
+            return QY = fY.getUint32(qY), qY += 4, sY(QY);
           default:
-            if (pp >= 224) return pp - 256;
-            if (void 0 === pp) {
-              let pp = new Error("Unexpected end of MessagePack data");
-              throw pp.incomplete = !0, pp
+            if (YY >= 224) return YY - 256;
+            if (void 0 === YY) {
+              let YY = new Error("Unexpected end of MessagePack data");
+              throw YY.incomplete = !0, YY
             }
-            throw new Error("Unknown MessagePack token " + pp)
+            throw new Error("Unknown MessagePack token " + YY)
         }
       }
     }
-    const Mp = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const gY = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function np(pp, op) {
-      function gp() {
-        if (gp.count++ > yp) {
-          let gp = pp.read = new Function("r", "return function(){return " + (Cp.freezeData ? "Object.freeze" : "") + "({" + pp.map((pp => "__proto__" === pp ? "__proto_:r()" : Mp.test(pp) ? pp + ":r()" : "[" + JSON.stringify(pp) + "]:r()")).join(",") + "})}")(kp);
-          return 0 === pp.highByte && (pp.read = Xp(op, pp.read)), gp()
+    function zY(YY, QY) {
+      function bY() {
+        if (bY.count++ > jY) {
+          let bY = YY.read = new Function("r", "return function(){return " + (FY.freezeData ? "Object.freeze" : "") + "({" + YY.map((YY => "__proto__" === YY ? "__proto_:r()" : gY.test(YY) ? YY + ":r()" : "[" + JSON.stringify(YY) + "]:r()")).join(",") + "})}")(dY);
+          return 0 === YY.highByte && (YY.read = iY(QY, YY.read)), bY()
         }
-        let Zp = {};
-        for (let op = 0, gp = pp.length; op < gp; op++) {
-          let gp = pp[op];
-          "__proto__" === gp && (gp = "__proto_"), Zp[gp] = kp()
+        let lY = {};
+        for (let QY = 0, bY = YY.length; QY < bY; QY++) {
+          let bY = YY[QY];
+          "__proto__" === bY && (bY = "__proto_"), lY[bY] = dY()
         }
-        return Cp.freezeData ? Object.freeze(Zp) : Zp
+        return FY.freezeData ? Object.freeze(lY) : lY
       }
-      return gp.count = 0, 0 === pp.highByte ? Xp(op, gp) : gp
+      return bY.count = 0, 0 === YY.highByte ? iY(QY, bY) : bY
     }
-    const Xp = (pp, op) => function() {
-      let gp = Tp[Op++];
-      if (0 === gp) return op();
-      let Zp = pp < 32 ? -(pp + (gp << 5)) : pp + (gp << 5),
-        zp = ap[Zp] || mp()[Zp];
-      if (!zp) throw new Error("Record id is not defined for " + Zp);
-      return zp.read || (zp.read = np(zp, pp)), zp.read()
+    const iY = (YY, QY) => function() {
+      let bY = HY[qY++];
+      if (0 === bY) return QY();
+      let lY = YY < 32 ? -(YY + (bY << 5)) : YY + (bY << 5),
+        vY = VY[lY] || uY()[lY];
+      if (!vY) throw new Error("Record id is not defined for " + lY);
+      return vY.read || (vY.read = zY(vY, YY)), vY.read()
     };
 
-    function mp() {
-      let pp = Oo((() => (Tp = null, Cp.getStructures())));
-      return ap = Cp._mergeStructures(pp, ap)
+    function uY() {
+      let YY = vQ((() => (HY = null, FY.getStructures())));
+      return VY = FY._mergeStructures(YY, VY)
     }
-    var Wp = Hp,
-      cp = Hp,
-      Gp = Hp,
-      wp = Hp;
-    let Pp = !1;
+    var OY = NY,
+      WY = NY,
+      tY = NY,
+      EY = NY;
+    let UY = !1;
 
-    function Hp(pp) {
-      let op;
-      if (pp < 16 && (op = hp(pp))) return op;
-      if (pp > 64 && Zp) return Zp.decode(Tp.subarray(Op, Op += pp));
-      const gp = Op + pp,
-        zp = [];
-      for (op = ""; Op < gp;) {
-        const pp = Tp[Op++];
-        if (0 === (128 & pp)) zp.push(pp);
-        else if (192 === (224 & pp)) {
-          const op = 63 & Tp[Op++];
-          zp.push((31 & pp) << 6 | op)
-        } else if (224 === (240 & pp)) {
-          const op = 63 & Tp[Op++],
-            gp = 63 & Tp[Op++];
-          zp.push((31 & pp) << 12 | op << 6 | gp)
-        } else if (240 === (248 & pp)) {
-          let op = (7 & pp) << 18 | (63 & Tp[Op++]) << 12 | (63 & Tp[Op++]) << 6 | 63 & Tp[Op++];
-          op > 65535 && (op -= 65536, zp.push(op >>> 10 & 1023 | 55296), op = 56320 | 1023 & op), zp.push(op)
-        } else zp.push(pp);
-        zp.length >= 4096 && (op += Qp.apply(String, zp), zp.length = 0)
+    function NY(YY) {
+      let QY;
+      if (YY < 16 && (QY = aY(YY))) return QY;
+      if (YY > 64 && lY) return lY.decode(HY.subarray(qY, qY += YY));
+      const bY = qY + YY,
+        vY = [];
+      for (QY = ""; qY < bY;) {
+        const YY = HY[qY++];
+        if (0 === (128 & YY)) vY.push(YY);
+        else if (192 === (224 & YY)) {
+          const QY = 63 & HY[qY++];
+          vY.push((31 & YY) << 6 | QY)
+        } else if (224 === (240 & YY)) {
+          const QY = 63 & HY[qY++],
+            bY = 63 & HY[qY++];
+          vY.push((31 & YY) << 12 | QY << 6 | bY)
+        } else if (240 === (248 & YY)) {
+          let QY = (7 & YY) << 18 | (63 & HY[qY++]) << 12 | (63 & HY[qY++]) << 6 | 63 & HY[qY++];
+          QY > 65535 && (QY -= 65536, vY.push(QY >>> 10 & 1023 | 55296), QY = 56320 | 1023 & QY), vY.push(QY)
+        } else vY.push(YY);
+        vY.length >= 4096 && (QY += nY.apply(String, vY), vY.length = 0)
       }
-      return zp.length > 0 && (op += Qp.apply(String, zp)), op
+      return vY.length > 0 && (QY += nY.apply(String, vY)), QY
     }
 
-    function Yp(pp) {
-      let op = new Array(pp);
-      for (let gp = 0; gp < pp; gp++) op[gp] = kp();
-      return Cp.freezeData ? Object.freeze(op) : op
+    function IY(YY) {
+      let QY = new Array(YY);
+      for (let bY = 0; bY < YY; bY++) QY[bY] = dY();
+      return FY.freezeData ? Object.freeze(QY) : QY
     }
 
-    function xp(pp) {
-      if (Cp.mapsAsObjects) {
-        let op = {};
-        for (let gp = 0; gp < pp; gp++) {
-          let pp = Np();
-          "__proto__" === pp && (pp = "__proto_"), op[pp] = kp()
+    function sY(YY) {
+      if (FY.mapsAsObjects) {
+        let QY = {};
+        for (let bY = 0; bY < YY; bY++) {
+          let YY = JY();
+          "__proto__" === YY && (YY = "__proto_"), QY[YY] = dY()
         }
-        return op
+        return QY
       } {
-        let op = new Map;
-        for (let gp = 0; gp < pp; gp++) op.set(kp(), kp());
-        return op
+        let QY = new Map;
+        for (let bY = 0; bY < YY; bY++) QY.set(dY(), dY());
+        return QY
       }
     }
-    var Qp = String.fromCharCode;
+    var nY = String.fromCharCode;
 
-    function Ep(pp) {
-      let op = Op,
-        gp = new Array(pp);
-      for (let Zp = 0; Zp < pp; Zp++) {
-        const pp = Tp[Op++];
-        if ((128 & pp) > 0) return void(Op = op);
-        gp[Zp] = pp
+    function MY(YY) {
+      let QY = qY,
+        bY = new Array(YY);
+      for (let lY = 0; lY < YY; lY++) {
+        const YY = HY[qY++];
+        if ((128 & YY) > 0) return void(qY = QY);
+        bY[lY] = YY
       }
-      return Qp.apply(String, gp)
+      return nY.apply(String, bY)
     }
 
-    function hp(pp) {
-      if (pp < 4) {
-        if (pp < 2) {
-          if (0 === pp) return "";
+    function aY(YY) {
+      if (YY < 4) {
+        if (YY < 2) {
+          if (0 === YY) return "";
           {
-            let pp = Tp[Op++];
-            return (128 & pp) > 1 ? void(Op -= 1) : Qp(pp)
+            let YY = HY[qY++];
+            return (128 & YY) > 1 ? void(qY -= 1) : nY(YY)
           }
         } {
-          let op = Tp[Op++],
-            gp = Tp[Op++];
-          if ((128 & op) > 0 || (128 & gp) > 0) return void(Op -= 2);
-          if (pp < 3) return Qp(op, gp);
-          let Zp = Tp[Op++];
-          return (128 & Zp) > 0 ? void(Op -= 3) : Qp(op, gp, Zp)
+          let QY = HY[qY++],
+            bY = HY[qY++];
+          if ((128 & QY) > 0 || (128 & bY) > 0) return void(qY -= 2);
+          if (YY < 3) return nY(QY, bY);
+          let lY = HY[qY++];
+          return (128 & lY) > 0 ? void(qY -= 3) : nY(QY, bY, lY)
         }
       } {
-        let op = Tp[Op++],
-          gp = Tp[Op++],
-          Zp = Tp[Op++],
-          zp = Tp[Op++];
-        if ((128 & op) > 0 || (128 & gp) > 0 || (128 & Zp) > 0 || (128 & zp) > 0) return void(Op -= 4);
-        if (pp < 6) {
-          if (4 === pp) return Qp(op, gp, Zp, zp);
+        let QY = HY[qY++],
+          bY = HY[qY++],
+          lY = HY[qY++],
+          vY = HY[qY++];
+        if ((128 & QY) > 0 || (128 & bY) > 0 || (128 & lY) > 0 || (128 & vY) > 0) return void(qY -= 4);
+        if (YY < 6) {
+          if (4 === YY) return nY(QY, bY, lY, vY);
           {
-            let pp = Tp[Op++];
-            return (128 & pp) > 0 ? void(Op -= 5) : Qp(op, gp, Zp, zp, pp)
+            let YY = HY[qY++];
+            return (128 & YY) > 0 ? void(qY -= 5) : nY(QY, bY, lY, vY, YY)
           }
         }
-        if (pp < 8) {
-          let Dp = Tp[Op++],
-            ap = Tp[Op++];
-          if ((128 & Dp) > 0 || (128 & ap) > 0) return void(Op -= 6);
-          if (pp < 7) return Qp(op, gp, Zp, zp, Dp, ap);
-          let Bp = Tp[Op++];
-          return (128 & Bp) > 0 ? void(Op -= 7) : Qp(op, gp, Zp, zp, Dp, ap, Bp)
+        if (YY < 8) {
+          let BY = HY[qY++],
+            VY = HY[qY++];
+          if ((128 & BY) > 0 || (128 & VY) > 0) return void(qY -= 6);
+          if (YY < 7) return nY(QY, bY, lY, vY, BY, VY);
+          let yY = HY[qY++];
+          return (128 & yY) > 0 ? void(qY -= 7) : nY(QY, bY, lY, vY, BY, VY, yY)
         } {
-          let Dp = Tp[Op++],
-            ap = Tp[Op++],
-            Bp = Tp[Op++],
-            Ip = Tp[Op++];
-          if ((128 & Dp) > 0 || (128 & ap) > 0 || (128 & Bp) > 0 || (128 & Ip) > 0) return void(Op -= 8);
-          if (pp < 10) {
-            if (8 === pp) return Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip);
+          let BY = HY[qY++],
+            VY = HY[qY++],
+            yY = HY[qY++],
+            pY = HY[qY++];
+          if ((128 & BY) > 0 || (128 & VY) > 0 || (128 & yY) > 0 || (128 & pY) > 0) return void(qY -= 8);
+          if (YY < 10) {
+            if (8 === YY) return nY(QY, bY, lY, vY, BY, VY, yY, pY);
             {
-              let pp = Tp[Op++];
-              return (128 & pp) > 0 ? void(Op -= 9) : Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, pp)
+              let YY = HY[qY++];
+              return (128 & YY) > 0 ? void(qY -= 9) : nY(QY, bY, lY, vY, BY, VY, yY, pY, YY)
             }
           }
-          if (pp < 12) {
-            let lp = Tp[Op++],
-              bp = Tp[Op++];
-            if ((128 & lp) > 0 || (128 & bp) > 0) return void(Op -= 10);
-            if (pp < 11) return Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, lp, bp);
-            let jp = Tp[Op++];
-            return (128 & jp) > 0 ? void(Op -= 11) : Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, lp, bp, jp)
+          if (YY < 12) {
+            let ZY = HY[qY++],
+              fY = HY[qY++];
+            if ((128 & ZY) > 0 || (128 & fY) > 0) return void(qY -= 10);
+            if (YY < 11) return nY(QY, bY, lY, vY, BY, VY, yY, pY, ZY, fY);
+            let CY = HY[qY++];
+            return (128 & CY) > 0 ? void(qY -= 11) : nY(QY, bY, lY, vY, BY, VY, yY, pY, ZY, fY, CY)
           } {
-            let lp = Tp[Op++],
-              bp = Tp[Op++],
-              jp = Tp[Op++],
-              qp = Tp[Op++];
-            if ((128 & lp) > 0 || (128 & bp) > 0 || (128 & jp) > 0 || (128 & qp) > 0) return void(Op -= 12);
-            if (pp < 14) {
-              if (12 === pp) return Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, lp, bp, jp, qp);
+            let ZY = HY[qY++],
+              fY = HY[qY++],
+              CY = HY[qY++],
+              oY = HY[qY++];
+            if ((128 & ZY) > 0 || (128 & fY) > 0 || (128 & CY) > 0 || (128 & oY) > 0) return void(qY -= 12);
+            if (YY < 14) {
+              if (12 === YY) return nY(QY, bY, lY, vY, BY, VY, yY, pY, ZY, fY, CY, oY);
               {
-                let pp = Tp[Op++];
-                return (128 & pp) > 0 ? void(Op -= 13) : Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, lp, bp, jp, qp, pp)
+                let YY = HY[qY++];
+                return (128 & YY) > 0 ? void(qY -= 13) : nY(QY, bY, lY, vY, BY, VY, yY, pY, ZY, fY, CY, oY, YY)
               }
             } {
-              let Cp = Tp[Op++],
-                ip = Tp[Op++];
-              if ((128 & Cp) > 0 || (128 & ip) > 0) return void(Op -= 14);
-              if (pp < 15) return Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, lp, bp, jp, qp, Cp, ip);
-              let Up = Tp[Op++];
-              return (128 & Up) > 0 ? void(Op -= 15) : Qp(op, gp, Zp, zp, Dp, ap, Bp, Ip, lp, bp, jp, qp, Cp, ip, Up)
+              let FY = HY[qY++],
+                xY = HY[qY++];
+              if ((128 & FY) > 0 || (128 & xY) > 0) return void(qY -= 14);
+              if (YY < 15) return nY(QY, bY, lY, vY, BY, VY, yY, pY, ZY, fY, CY, oY, FY, xY);
+              let KY = HY[qY++];
+              return (128 & KY) > 0 ? void(qY -= 15) : nY(QY, bY, lY, vY, BY, VY, yY, pY, ZY, fY, CY, oY, FY, xY, KY)
             }
           }
         }
       }
     }
 
-    function tp() {
-      let pp, op = Tp[Op++];
-      if (op < 192) pp = op - 160;
-      else switch (op) {
+    function XY() {
+      let YY, QY = HY[qY++];
+      if (QY < 192) YY = QY - 160;
+      else switch (QY) {
         case 217:
-          pp = Tp[Op++];
+          YY = HY[qY++];
           break;
         case 218:
-          pp = bp.getUint16(Op), Op += 2;
+          YY = fY.getUint16(qY), qY += 2;
           break;
         case 219:
-          pp = bp.getUint32(Op), Op += 4;
+          YY = fY.getUint32(qY), qY += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return Hp(pp)
+      return NY(YY)
     }
 
-    function ep(pp) {
-      return Cp.copyBuffers ? Uint8Array.prototype.slice.call(Tp, Op, Op += pp) : Tp.subarray(Op, Op += pp)
+    function TY(YY) {
+      return FY.copyBuffers ? Uint8Array.prototype.slice.call(HY, qY, qY += YY) : HY.subarray(qY, qY += YY)
     }
 
-    function fp(pp) {
-      let op = Tp[Op++];
-      if (rp[op]) {
-        let gp;
-        return rp[op](Tp.subarray(Op, gp = Op += pp), (pp => {
-          Op = pp;
+    function RY(YY) {
+      let QY = HY[qY++];
+      if (eY[QY]) {
+        let bY;
+        return eY[QY](HY.subarray(qY, bY = qY += YY), (YY => {
+          qY = YY;
           try {
-            return kp()
+            return dY()
           } finally {
-            Op = gp
+            qY = bY
           }
         }))
       }
-      throw new Error("Unknown extension type " + op)
+      throw new Error("Unknown extension type " + QY)
     }
-    var Kp = new Array(4096);
+    var SY = new Array(4096);
 
-    function Np() {
-      let pp = Tp[Op++];
-      if (!(pp >= 160 && pp < 192)) return Op--, po(kp());
-      if (pp -= 160, Up >= Op) return Bp.slice(Op - ip, (Op += pp) - ip);
-      if (!(0 == Up && zp < 180)) return Wp(pp);
-      let op, gp = 4095 & (pp << 5 ^ (pp > 1 ? bp.getUint16(Op) : pp > 0 ? Tp[Op] : 0)),
-        Zp = Kp[gp],
-        Dp = Op,
-        ap = Op + pp - 3,
-        Ip = 0;
-      if (Zp && Zp.bytes == pp) {
-        for (; Dp < ap;) {
-          if (op = bp.getUint32(Dp), op != Zp[Ip++]) {
-            Dp = 1879048192;
+    function JY() {
+      let YY = HY[qY++];
+      if (!(YY >= 160 && YY < 192)) return qY--, kY(dY());
+      if (YY -= 160, KY >= qY) return yY.slice(qY - xY, (qY += YY) - xY);
+      if (!(0 == KY && vY < 180)) return OY(YY);
+      let QY, bY = 4095 & (YY << 5 ^ (YY > 1 ? fY.getUint16(qY) : YY > 0 ? HY[qY] : 0)),
+        lY = SY[bY],
+        BY = qY,
+        VY = qY + YY - 3,
+        pY = 0;
+      if (lY && lY.bytes == YY) {
+        for (; BY < VY;) {
+          if (QY = fY.getUint32(BY), QY != lY[pY++]) {
+            BY = 1879048192;
             break
           }
-          Dp += 4
+          BY += 4
         }
-        for (ap += 3; Dp < ap;)
-          if (op = Tp[Dp++], op != Zp[Ip++]) {
-            Dp = 1879048192;
+        for (VY += 3; BY < VY;)
+          if (QY = HY[BY++], QY != lY[pY++]) {
+            BY = 1879048192;
             break
-          } if (Dp === ap) return Op = Dp, Zp.string;
-        ap -= 3, Dp = Op
+          } if (BY === VY) return qY = BY, lY.string;
+        VY -= 3, BY = qY
       }
-      for (Zp = [], Kp[gp] = Zp, Zp.bytes = pp; Dp < ap;) op = bp.getUint32(Dp), Zp.push(op), Dp += 4;
-      for (ap += 3; Dp < ap;) op = Tp[Dp++], Zp.push(op);
-      let lp = pp < 16 ? hp(pp) : Ep(pp);
-      return Zp.string = null != lp ? lp : Wp(pp)
+      for (lY = [], SY[bY] = lY, lY.bytes = YY; BY < VY;) QY = fY.getUint32(BY), lY.push(QY), BY += 4;
+      for (VY += 3; BY < VY;) QY = HY[BY++], lY.push(QY);
+      let ZY = YY < 16 ? aY(YY) : MY(YY);
+      return lY.string = null != ZY ? ZY : OY(YY)
     }
 
-    function po(pp) {
-      if ("string" === typeof pp) return pp;
-      if ("number" === typeof pp || "boolean" === typeof pp || "bigint" === typeof pp) return pp.toString();
-      if (null == pp) return pp + "";
-      if (Cp.allowArraysInMapKeys && Array.isArray(pp) && pp.flat().every((pp => ["string", "number", "boolean", "bigint"].includes(typeof pp)))) return pp.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof pp)
+    function kY(YY) {
+      if ("string" === typeof YY) return YY;
+      if ("number" === typeof YY || "boolean" === typeof YY || "bigint" === typeof YY) return YY.toString();
+      if (null == YY) return YY + "";
+      if (FY.allowArraysInMapKeys && Array.isArray(YY) && YY.flat().every((YY => ["string", "number", "boolean", "bigint"].includes(typeof YY)))) return YY.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof YY)
     }
-    const oo = (pp, op) => {
-      let gp = kp().map(po),
-        Zp = pp;
-      void 0 !== op && (pp = pp < 32 ? -((op << 5) + pp) : (op << 5) + pp, gp.highByte = op);
-      let Tp = ap[pp];
-      return Tp && (Tp.isShared || Ap) && ((ap.restoreStructures || (ap.restoreStructures = []))[pp] = Tp), ap[pp] = gp, gp.read = np(gp, Zp), gp.read()
+    const YQ = (YY, QY) => {
+      let bY = dY().map(kY),
+        lY = YY;
+      void 0 !== QY && (YY = YY < 32 ? -((QY << 5) + YY) : (QY << 5) + YY, bY.highByte = QY);
+      let HY = VY[YY];
+      return HY && (HY.isShared || rY) && ((VY.restoreStructures || (VY.restoreStructures = []))[YY] = HY), VY[YY] = bY, bY.read = zY(bY, lY), bY.read()
     };
-    rp[0] = () => {}, rp[0].noBuffer = !0, rp[66] = pp => {
-      let op = pp.length,
-        gp = BigInt(128 & pp[0] ? pp[0] - 256 : pp[0]);
-      for (let Zp = 1; Zp < op; Zp++) gp <<= BigInt(8), gp += BigInt(pp[Zp]);
-      return gp
+    eY[0] = () => {}, eY[0].noBuffer = !0, eY[66] = YY => {
+      let QY = YY.length,
+        bY = BigInt(128 & YY[0] ? YY[0] - 256 : YY[0]);
+      for (let lY = 1; lY < QY; lY++) bY <<= BigInt(8), bY += BigInt(YY[lY]);
+      return bY
     };
-    let go = {
+    let QQ = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    rp[101] = () => {
-      let pp = kp();
-      return (go[pp[0]] || Error)(pp[1], {
-        cause: pp[2]
+    eY[101] = () => {
+      let YY = dY();
+      return (QQ[YY[0]] || Error)(YY[1], {
+        cause: YY[2]
       })
-    }, rp[105] = pp => {
-      if (!1 === Cp.structuredClone) throw new Error("Structured clone extension is disabled");
-      let op = bp.getUint32(Op - 4);
-      lp || (lp = new Map);
-      let gp, Zp = Tp[Op];
-      gp = Zp >= 144 && Zp < 160 || 220 == Zp || 221 == Zp ? [] : {};
-      let zp = {
-        target: gp
+    }, eY[105] = YY => {
+      if (!1 === FY.structuredClone) throw new Error("Structured clone extension is disabled");
+      let QY = fY.getUint32(qY - 4);
+      ZY || (ZY = new Map);
+      let bY, lY = HY[qY];
+      bY = lY >= 144 && lY < 160 || 220 == lY || 221 == lY ? [] : {};
+      let vY = {
+        target: bY
       };
-      lp.set(op, zp);
-      let Dp = kp();
-      return zp.used ? Object.assign(gp, Dp) : (zp.target = Dp, Dp)
-    }, rp[112] = pp => {
-      if (!1 === Cp.structuredClone) throw new Error("Structured clone extension is disabled");
-      let op = bp.getUint32(Op - 4),
-        gp = lp.get(op);
-      return gp.used = !0, gp.target
-    }, rp[115] = () => new Set(kp());
-    const Zo = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((pp => pp + "Array"));
-    let To = "object" === typeof globalThis ? globalThis : window;
-    rp[116] = pp => {
-      let op = pp[0],
-        gp = Zo[op];
-      if (!gp) {
-        if (16 === op) {
-          let op = new ArrayBuffer(pp.length - 1);
-          return new Uint8Array(op).set(pp.subarray(1)), op
+      ZY.set(QY, vY);
+      let BY = dY();
+      return vY.used ? Object.assign(bY, BY) : (vY.target = BY, BY)
+    }, eY[112] = YY => {
+      if (!1 === FY.structuredClone) throw new Error("Structured clone extension is disabled");
+      let QY = fY.getUint32(qY - 4),
+        bY = ZY.get(QY);
+      return bY.used = !0, bY.target
+    }, eY[115] = () => new Set(dY());
+    const bQ = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((YY => YY + "Array"));
+    let lQ = "object" === typeof globalThis ? globalThis : window;
+    eY[116] = YY => {
+      let QY = YY[0],
+        bY = bQ[QY];
+      if (!bY) {
+        if (16 === QY) {
+          let QY = new ArrayBuffer(YY.length - 1);
+          return new Uint8Array(QY).set(YY.subarray(1)), QY
         }
-        throw new Error("Could not find typed array for code " + op)
+        throw new Error("Could not find typed array for code " + QY)
       }
-      return new To[gp](Uint8Array.prototype.slice.call(pp, 1).buffer)
-    }, rp[120] = () => {
-      let pp = kp();
-      return new RegExp(pp[0], pp[1])
+      return new lQ[bY](Uint8Array.prototype.slice.call(YY, 1).buffer)
+    }, eY[120] = () => {
+      let YY = dY();
+      return new RegExp(YY[0], YY[1])
     };
-    const zo = [];
+    const HQ = [];
 
-    function Oo(pp) {
-      Fp && Fp();
-      let op = zp,
-        gp = Op,
-        Zp = qp,
-        Dp = ip,
-        rp = Up,
-        dp = Bp,
-        Vp = jp,
-        vp = lp,
-        Sp = Ip,
-        Rp = new Uint8Array(Tp.slice(0, zp)),
-        yp = ap,
-        sp = ap.slice(0, ap.length),
-        Jp = Cp,
-        Lp = Ap,
-        kp = pp();
-      return zp = op, Op = gp, qp = Zp, ip = Dp, Up = rp, Bp = dp, jp = Vp, lp = vp, Ip = Sp, Tp = Rp, Ap = Lp, (ap = yp).splice(0, ap.length, ...sp), Cp = Jp, bp = new DataView(Tp.buffer, Tp.byteOffset, Tp.byteLength), kp
+    function vQ(YY) {
+      PY && PY();
+      let QY = vY,
+        bY = qY,
+        lY = oY,
+        BY = xY,
+        eY = KY,
+        DY = yY,
+        GY = CY,
+        AY = ZY,
+        LY = pY,
+        mY = new Uint8Array(HY.slice(0, vY)),
+        jY = VY,
+        cY = VY.slice(0, VY.length),
+        hY = FY,
+        wY = rY,
+        dY = YY();
+      return vY = QY, qY = bY, oY = lY, xY = BY, KY = eY, yY = DY, CY = GY, ZY = AY, pY = LY, HY = mY, rY = wY, (VY = jY).splice(0, VY.length, ...cY), FY = hY, fY = new DataView(HY.buffer, HY.byteOffset, HY.byteLength), dY
     }
 
-    function Do() {
-      Tp = null, lp = null, ap = null
+    function qQ() {
+      HY = null, ZY = null, VY = null
     }
-    rp[98] = pp => {
-      let op = (pp[0] << 24) + (pp[1] << 16) + (pp[2] << 8) + pp[3],
-        gp = Op;
-      return Op += op - pp.length, Ip = zo, (Ip = [tp(), tp()]).position0 = 0, Ip.position1 = 0, Ip.postBundlePosition = Op, Op = gp, kp()
-    }, rp[255] = pp => 4 == pp.length ? new Date(1e3 * (16777216 * pp[0] + (pp[1] << 16) + (pp[2] << 8) + pp[3])) : 8 == pp.length ? new Date(((pp[0] << 22) + (pp[1] << 14) + (pp[2] << 6) + (pp[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & pp[3]) + 16777216 * pp[4] + (pp[5] << 16) + (pp[6] << 8) + pp[7])) : 12 == pp.length ? new Date(((pp[0] << 24) + (pp[1] << 16) + (pp[2] << 8) + pp[3]) / 1e6 + 1e3 * ((128 & pp[4] ? -281474976710656 : 0) + 1099511627776 * pp[6] + 4294967296 * pp[7] + 16777216 * pp[8] + (pp[9] << 16) + (pp[10] << 8) + pp[11])) : new Date("invalid");
-    const ao = new Array(147);
-    for (let Dg = 0; Dg < 256; Dg++) ao[Dg] = +("1e" + Math.floor(45.15 - .30103 * Dg));
-    const Bo = sp;
-    var Io = new sp({
+    eY[98] = YY => {
+      let QY = (YY[0] << 24) + (YY[1] << 16) + (YY[2] << 8) + YY[3],
+        bY = qY;
+      return qY += QY - YY.length, pY = HQ, (pY = [XY(), XY()]).position0 = 0, pY.position1 = 0, pY.postBundlePosition = qY, qY = bY, dY()
+    }, eY[255] = YY => 4 == YY.length ? new Date(1e3 * (16777216 * YY[0] + (YY[1] << 16) + (YY[2] << 8) + YY[3])) : 8 == YY.length ? new Date(((YY[0] << 22) + (YY[1] << 14) + (YY[2] << 6) + (YY[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & YY[3]) + 16777216 * YY[4] + (YY[5] << 16) + (YY[6] << 8) + YY[7])) : 12 == YY.length ? new Date(((YY[0] << 24) + (YY[1] << 16) + (YY[2] << 8) + YY[3]) / 1e6 + 1e3 * ((128 & YY[4] ? -281474976710656 : 0) + 1099511627776 * YY[6] + 4294967296 * YY[7] + 16777216 * YY[8] + (YY[9] << 16) + (YY[10] << 8) + YY[11])) : new Date("invalid");
+    const BQ = new Array(147);
+    for (let Hb = 0; Hb < 256; Hb++) BQ[Hb] = +("1e" + Math.floor(45.15 - .30103 * Hb));
+    const VQ = cY;
+    var yQ = new cY({
       useRecords: !1
     });
-    const bo = Io.unpack,
-      jo = Io.unpackMultiple,
-      qo = Io.unpack,
-      Co = {
+    const pQ = yQ.unpack,
+      ZQ = yQ.unpackMultiple,
+      fQ = yQ.unpack,
+      CQ = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let io, Uo, ro, Vo = new Float32Array(1),
-      vo = new Uint8Array(Vo.buffer, 0, 4);
+    let oQ, FQ, xQ, KQ = new Float32Array(1),
+      eQ = new Uint8Array(KQ.buffer, 0, 4);
 
-    function So(pp) {
-      Vo[0] = pp;
-      let op = ao[(127 & vo[3]) << 1 | vo[2] >> 7];
-      return (op * pp + (pp > 0 ? .5 : -.5) | 0) / op
+    function DQ(YY) {
+      KQ[0] = YY;
+      let QY = BQ[(127 & eQ[3]) << 1 | eQ[2] >> 7];
+      return (QY * YY + (YY > 0 ? .5 : -.5) | 0) / QY
     }
     try {
-      io = new TextEncoder
-    } catch (Og) {}
-    const Ro = "undefined" !== typeof Buffer,
-      Fo = Ro ? function(pp) {
-        return Buffer.allocUnsafeSlow(pp)
+      oQ = new TextEncoder
+    } catch (lb) {}
+    const GQ = "undefined" !== typeof Buffer,
+      AQ = GQ ? function(YY) {
+        return Buffer.allocUnsafeSlow(YY)
       } : Uint8Array,
-      Ao = Ro ? Buffer : Uint8Array,
-      yo = Ro ? 4294967296 : 2144337920;
-    let so, Jo, Lo, ko, Mo, no = 0,
-      Xo = null;
-    const mo = /[\u0080-\uFFFF]/,
-      Wo = Symbol("record-id");
-    class co extends sp {
-      constructor(pp) {
-        let op, gp, Zp, Tp;
-        super(pp), this.offset = 0;
-        let zp = Ao.prototype.utf8Write ? function(pp, op) {
-            return so.utf8Write(pp, op, so.byteLength - op)
-          } : !(!io || !io.encodeInto) && function(pp, op) {
-            return io.encodeInto(pp, so.subarray(op)).written
+      LQ = GQ ? Buffer : Uint8Array,
+      mQ = GQ ? 4294967296 : 2144337920;
+    let PQ, rQ, jQ, cQ, hQ, wQ = 0,
+      dQ = null;
+    const gQ = /[\u0080-\uFFFF]/,
+      zQ = Symbol("record-id");
+    class iQ extends cY {
+      constructor(YY) {
+        let QY, bY, lY, HY;
+        super(YY), this.offset = 0;
+        let vY = LQ.prototype.utf8Write ? function(YY, QY) {
+            return PQ.utf8Write(YY, QY, PQ.byteLength - QY)
+          } : !(!oQ || !oQ.encodeInto) && function(YY, QY) {
+            return oQ.encodeInto(YY, PQ.subarray(QY)).written
           },
-          Op = this;
-        pp || (pp = {});
-        let Dp = pp && pp.sequential,
-          ap = pp.structures || pp.saveStructures,
-          Bp = pp.maxSharedStructures;
-        if (null == Bp && (Bp = ap ? 32 : 0), Bp > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        pp.structuredClone && void 0 == pp.moreTypes && (this.moreTypes = !0);
-        let Ip = pp.maxOwnStructures;
-        null == Ip && (Ip = ap ? 32 : 64), this.structures || 0 == pp.useRecords || (this.structures = []);
-        let lp = Bp > 32 || Ip + Bp > 64,
-          bp = Bp + 64,
-          jp = Bp + Ip + 64;
-        if (jp > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let qp = [],
-          Cp = 0,
-          ip = 0;
-        this.pack = this.encode = function(pp, zp) {
-          if (so || (so = new Fo(8192), Lo = so.dataView || (so.dataView = new DataView(so.buffer, 0, 8192)), no = 0), ko = so.length - 10, ko - no < 2048 ? (so = new Fo(so.length), Lo = so.dataView || (so.dataView = new DataView(so.buffer, 0, so.length)), ko = so.length - 10, no = 0) : no = no + 7 & 2147483640, op = no, zp & og && (no += 255 & zp), Tp = Op.structuredClone ? new Map : null, Op.bundleStrings && "string" !== typeof pp ? (Xo = [], Xo.size = 1 / 0) : Xo = null, Zp = Op.structures, Zp) {
-            Zp.uninitialized && (Zp = Op._mergeStructures(Op.getStructures()));
-            let pp = Zp.sharedLength || 0;
-            if (pp > Bp) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + Zp.sharedLength);
-            if (!Zp.transitions) {
-              Zp.transitions = Object.create(null);
-              for (let op = 0; op < pp; op++) {
-                let pp = Zp[op];
-                if (!pp) continue;
-                let gp, Tp = Zp.transitions;
-                for (let op = 0, Zp = pp.length; op < Zp; op++) {
-                  let Zp = pp[op];
-                  gp = Tp[Zp], gp || (gp = Tp[Zp] = Object.create(null)), Tp = gp
+          qY = this;
+        YY || (YY = {});
+        let BY = YY && YY.sequential,
+          VY = YY.structures || YY.saveStructures,
+          yY = YY.maxSharedStructures;
+        if (null == yY && (yY = VY ? 32 : 0), yY > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        YY.structuredClone && void 0 == YY.moreTypes && (this.moreTypes = !0);
+        let pY = YY.maxOwnStructures;
+        null == pY && (pY = VY ? 32 : 64), this.structures || 0 == YY.useRecords || (this.structures = []);
+        let ZY = yY > 32 || pY + yY > 64,
+          fY = yY + 64,
+          CY = yY + pY + 64;
+        if (CY > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let oY = [],
+          FY = 0,
+          xY = 0;
+        this.pack = this.encode = function(YY, vY) {
+          if (PQ || (PQ = new AQ(8192), jQ = PQ.dataView || (PQ.dataView = new DataView(PQ.buffer, 0, 8192)), wQ = 0), cQ = PQ.length - 10, cQ - wQ < 2048 ? (PQ = new AQ(PQ.length), jQ = PQ.dataView || (PQ.dataView = new DataView(PQ.buffer, 0, PQ.length)), cQ = PQ.length - 10, wQ = 0) : wQ = wQ + 7 & 2147483640, QY = wQ, vY & JQ && (wQ += 255 & vY), HY = qY.structuredClone ? new Map : null, qY.bundleStrings && "string" !== typeof YY ? (dQ = [], dQ.size = 1 / 0) : dQ = null, lY = qY.structures, lY) {
+            lY.uninitialized && (lY = qY._mergeStructures(qY.getStructures()));
+            let YY = lY.sharedLength || 0;
+            if (YY > yY) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + lY.sharedLength);
+            if (!lY.transitions) {
+              lY.transitions = Object.create(null);
+              for (let QY = 0; QY < YY; QY++) {
+                let YY = lY[QY];
+                if (!YY) continue;
+                let bY, HY = lY.transitions;
+                for (let QY = 0, lY = YY.length; QY < lY; QY++) {
+                  let lY = YY[QY];
+                  bY = HY[lY], bY || (bY = HY[lY] = Object.create(null)), HY = bY
                 }
-                Tp[Wo] = op + 64
+                HY[zQ] = QY + 64
               }
-              this.lastNamedStructuresLength = pp
+              this.lastNamedStructuresLength = YY
             }
-            Dp || (Zp.nextId = pp + 64)
+            BY || (lY.nextId = YY + 64)
           }
-          let ap;
-          gp && (gp = !1);
+          let VY;
+          bY && (bY = !1);
           try {
-            Op.randomAccessStructure && pp && pp.constructor && pp.constructor === Object ? sp(pp) : dp(pp);
-            let gp = Xo;
-            if (Xo && Ho(op, dp, 0), Tp && Tp.idsToInsert) {
-              let pp = Tp.idsToInsert.sort(((pp, op) => pp.offset > op.offset ? 1 : -1)),
-                Zp = pp.length,
-                zp = -1;
-              for (; gp && Zp > 0;) {
-                let Tp = pp[--Zp].offset + op;
-                Tp < gp.stringsPosition + op && -1 === zp && (zp = 0), Tp > gp.position + op ? zp >= 0 && (zp += 6) : (zp >= 0 && (Lo.setUint32(gp.position + op, Lo.getUint32(gp.position + op) + zp), zp = -1), gp = gp.previous, Zp++)
+            qY.randomAccessStructure && YY && YY.constructor && YY.constructor === Object ? cY(YY) : DY(YY);
+            let bY = dQ;
+            if (dQ && tQ(QY, DY, 0), HY && HY.idsToInsert) {
+              let YY = HY.idsToInsert.sort(((YY, QY) => YY.offset > QY.offset ? 1 : -1)),
+                lY = YY.length,
+                vY = -1;
+              for (; bY && lY > 0;) {
+                let HY = YY[--lY].offset + QY;
+                HY < bY.stringsPosition + QY && -1 === vY && (vY = 0), HY > bY.position + QY ? vY >= 0 && (vY += 6) : (vY >= 0 && (jQ.setUint32(bY.position + QY, jQ.getUint32(bY.position + QY) + vY), vY = -1), bY = bY.previous, lY++)
               }
-              zp >= 0 && gp && Lo.setUint32(gp.position + op, Lo.getUint32(gp.position + op) + zp), no += 6 * pp.length, no > ko && Fp(no), Op.offset = no;
-              let Dp = function(pp, op) {
-                let gp, Zp = 6 * op.length,
-                  Tp = pp.length - Zp;
-                for (; gp = op.pop();) {
-                  let op = gp.offset,
-                    zp = gp.id;
-                  pp.copyWithin(op + Zp, op, Tp), Zp -= 6;
-                  let Op = op + Zp;
-                  pp[Op++] = 214, pp[Op++] = 105, pp[Op++] = zp >> 24, pp[Op++] = zp >> 16 & 255, pp[Op++] = zp >> 8 & 255, pp[Op++] = 255 & zp, Tp = op
+              vY >= 0 && bY && jQ.setUint32(bY.position + QY, jQ.getUint32(bY.position + QY) + vY), wQ += 6 * YY.length, wQ > cQ && PY(wQ), qY.offset = wQ;
+              let BY = function(YY, QY) {
+                let bY, lY = 6 * QY.length,
+                  HY = YY.length - lY;
+                for (; bY = QY.pop();) {
+                  let QY = bY.offset,
+                    vY = bY.id;
+                  YY.copyWithin(QY + lY, QY, HY), lY -= 6;
+                  let qY = QY + lY;
+                  YY[qY++] = 214, YY[qY++] = 105, YY[qY++] = vY >> 24, YY[qY++] = vY >> 16 & 255, YY[qY++] = vY >> 8 & 255, YY[qY++] = 255 & vY, HY = QY
                 }
-                return pp
-              }(so.subarray(op, no), pp);
-              return Tp = null, Dp
+                return YY
+              }(PQ.subarray(QY, wQ), YY);
+              return HY = null, BY
             }
-            return Op.offset = no, zp & No ? (so.start = op, so.end = no, so) : so.subarray(op, no)
-          } catch (Og) {
-            throw ap = Og, Og
+            return qY.offset = wQ, vY & RQ ? (PQ.start = QY, PQ.end = wQ, PQ) : PQ.subarray(QY, wQ)
+          } catch (lb) {
+            throw VY = lb, lb
           } finally {
-            if (Zp && (Up(), gp && Op.saveStructures)) {
-              let gp = Zp.sharedLength || 0,
-                Tp = so.subarray(op, no),
-                Dp = Yo(Zp, Op);
-              if (!ap) return !1 === Op.saveStructures(Dp, Dp.isCompatible) ? Op.pack(pp, zp) : (Op.lastNamedStructuresLength = gp, so.length > 1073741824 && (so = null), Tp)
+            if (lY && (KY(), bY && qY.saveStructures)) {
+              let bY = lY.sharedLength || 0,
+                HY = PQ.subarray(QY, wQ),
+                BY = UQ(lY, qY);
+              if (!VY) return !1 === qY.saveStructures(BY, BY.isCompatible) ? qY.pack(YY, vY) : (qY.lastNamedStructuresLength = bY, PQ.length > 1073741824 && (PQ = null), HY)
             }
-            so.length > 1073741824 && (so = null), zp & pg && (no = op)
+            PQ.length > 1073741824 && (PQ = null), vY & SQ && (wQ = QY)
           }
         };
-        const Up = () => {
-            ip < 10 && ip++;
-            let pp = Zp.sharedLength || 0;
-            if (Zp.length > pp && !Dp && (Zp.length = pp), Cp > 1e4) Zp.transitions = null, ip = 0, Cp = 0, qp.length > 0 && (qp = []);
-            else if (qp.length > 0 && !Dp) {
-              for (let pp = 0, op = qp.length; pp < op; pp++) qp[pp][Wo] = 0;
-              qp = []
+        const KY = () => {
+            xY < 10 && xY++;
+            let YY = lY.sharedLength || 0;
+            if (lY.length > YY && !BY && (lY.length = YY), FY > 1e4) lY.transitions = null, xY = 0, FY = 0, oY.length > 0 && (oY = []);
+            else if (oY.length > 0 && !BY) {
+              for (let YY = 0, QY = oY.length; YY < QY; YY++) oY[YY][zQ] = 0;
+              oY = []
             }
           },
-          rp = pp => {
-            var op = pp.length;
-            op < 16 ? so[no++] = 144 | op : op < 65536 ? (so[no++] = 220, so[no++] = op >> 8, so[no++] = 255 & op) : (so[no++] = 221, Lo.setUint32(no, op), no += 4);
-            for (let gp = 0; gp < op; gp++) dp(pp[gp])
+          eY = YY => {
+            var QY = YY.length;
+            QY < 16 ? PQ[wQ++] = 144 | QY : QY < 65536 ? (PQ[wQ++] = 220, PQ[wQ++] = QY >> 8, PQ[wQ++] = 255 & QY) : (PQ[wQ++] = 221, jQ.setUint32(wQ, QY), wQ += 4);
+            for (let bY = 0; bY < QY; bY++) DY(YY[bY])
           },
-          dp = pp => {
-            no > ko && (so = Fp(no));
-            var gp, Zp = typeof pp;
-            if ("string" === Zp) {
-              let Zp, Tp = pp.length;
-              if (Xo && Tp >= 4 && Tp < 4096) {
-                if ((Xo.size += Tp) > 21760) {
-                  let pp, gp, Zp = (Xo[0] ? 3 * Xo[0].length + Xo[1].length : 0) + 10;
-                  no + Zp > ko && (so = Fp(no + Zp)), Xo.position ? (gp = Xo, so[no] = 200, no += 3, so[no++] = 98, pp = no - op, no += 4, Ho(op, dp, 0), Lo.setUint16(pp + op - 3, no - op - pp)) : (so[no++] = 214, so[no++] = 98, pp = no - op, no += 4), Xo = ["", ""], Xo.previous = gp, Xo.size = 0, Xo.position = pp
+          DY = YY => {
+            wQ > cQ && (PQ = PY(wQ));
+            var bY, lY = typeof YY;
+            if ("string" === lY) {
+              let lY, HY = YY.length;
+              if (dQ && HY >= 4 && HY < 4096) {
+                if ((dQ.size += HY) > 21760) {
+                  let YY, bY, lY = (dQ[0] ? 3 * dQ[0].length + dQ[1].length : 0) + 10;
+                  wQ + lY > cQ && (PQ = PY(wQ + lY)), dQ.position ? (bY = dQ, PQ[wQ] = 200, wQ += 3, PQ[wQ++] = 98, YY = wQ - QY, wQ += 4, tQ(QY, DY, 0), jQ.setUint16(YY + QY - 3, wQ - QY - YY)) : (PQ[wQ++] = 214, PQ[wQ++] = 98, YY = wQ - QY, wQ += 4), dQ = ["", ""], dQ.previous = bY, dQ.size = 0, dQ.position = YY
                 }
-                let gp = mo.test(pp);
-                return Xo[gp ? 0 : 1] += pp, so[no++] = 193, void dp(gp ? -Tp : Tp)
+                let bY = gQ.test(YY);
+                return dQ[bY ? 0 : 1] += YY, PQ[wQ++] = 193, void DY(bY ? -HY : HY)
               }
-              Zp = Tp < 32 ? 1 : Tp < 256 ? 2 : Tp < 65536 ? 3 : 5;
-              let Op = 3 * Tp;
-              if (no + Op > ko && (so = Fp(no + Op)), Tp < 64 || !zp) {
-                let op, zp, Op, Dp = no + Zp;
-                for (op = 0; op < Tp; op++) zp = pp.charCodeAt(op), zp < 128 ? so[Dp++] = zp : zp < 2048 ? (so[Dp++] = zp >> 6 | 192, so[Dp++] = 63 & zp | 128) : 55296 === (64512 & zp) && 56320 === (64512 & (Op = pp.charCodeAt(op + 1))) ? (zp = 65536 + ((1023 & zp) << 10) + (1023 & Op), op++, so[Dp++] = zp >> 18 | 240, so[Dp++] = zp >> 12 & 63 | 128, so[Dp++] = zp >> 6 & 63 | 128, so[Dp++] = 63 & zp | 128) : (so[Dp++] = zp >> 12 | 224, so[Dp++] = zp >> 6 & 63 | 128, so[Dp++] = 63 & zp | 128);
-                gp = Dp - no - Zp
-              } else gp = zp(pp, no + Zp);
-              gp < 32 ? so[no++] = 160 | gp : gp < 256 ? (Zp < 2 && so.copyWithin(no + 2, no + 1, no + 1 + gp), so[no++] = 217, so[no++] = gp) : gp < 65536 ? (Zp < 3 && so.copyWithin(no + 3, no + 2, no + 2 + gp), so[no++] = 218, so[no++] = gp >> 8, so[no++] = 255 & gp) : (Zp < 5 && so.copyWithin(no + 5, no + 3, no + 3 + gp), so[no++] = 219, Lo.setUint32(no, gp), no += 4), no += gp
-            } else if ("number" === Zp)
-              if (pp >>> 0 === pp) pp < 32 || pp < 128 && !1 === this.useRecords || pp < 64 && !this.randomAccessStructure ? so[no++] = pp : pp < 256 ? (so[no++] = 204, so[no++] = pp) : pp < 65536 ? (so[no++] = 205, so[no++] = pp >> 8, so[no++] = 255 & pp) : (so[no++] = 206, Lo.setUint32(no, pp), no += 4);
-              else if ((pp | 0) === pp) pp >= -32 ? so[no++] = 256 + pp : pp >= -128 ? (so[no++] = 208, so[no++] = pp + 256) : pp >= -32768 ? (so[no++] = 209, Lo.setInt16(no, pp), no += 2) : (so[no++] = 210, Lo.setInt32(no, pp), no += 4);
+              lY = HY < 32 ? 1 : HY < 256 ? 2 : HY < 65536 ? 3 : 5;
+              let qY = 3 * HY;
+              if (wQ + qY > cQ && (PQ = PY(wQ + qY)), HY < 64 || !vY) {
+                let QY, vY, qY, BY = wQ + lY;
+                for (QY = 0; QY < HY; QY++) vY = YY.charCodeAt(QY), vY < 128 ? PQ[BY++] = vY : vY < 2048 ? (PQ[BY++] = vY >> 6 | 192, PQ[BY++] = 63 & vY | 128) : 55296 === (64512 & vY) && 56320 === (64512 & (qY = YY.charCodeAt(QY + 1))) ? (vY = 65536 + ((1023 & vY) << 10) + (1023 & qY), QY++, PQ[BY++] = vY >> 18 | 240, PQ[BY++] = vY >> 12 & 63 | 128, PQ[BY++] = vY >> 6 & 63 | 128, PQ[BY++] = 63 & vY | 128) : (PQ[BY++] = vY >> 12 | 224, PQ[BY++] = vY >> 6 & 63 | 128, PQ[BY++] = 63 & vY | 128);
+                bY = BY - wQ - lY
+              } else bY = vY(YY, wQ + lY);
+              bY < 32 ? PQ[wQ++] = 160 | bY : bY < 256 ? (lY < 2 && PQ.copyWithin(wQ + 2, wQ + 1, wQ + 1 + bY), PQ[wQ++] = 217, PQ[wQ++] = bY) : bY < 65536 ? (lY < 3 && PQ.copyWithin(wQ + 3, wQ + 2, wQ + 2 + bY), PQ[wQ++] = 218, PQ[wQ++] = bY >> 8, PQ[wQ++] = 255 & bY) : (lY < 5 && PQ.copyWithin(wQ + 5, wQ + 3, wQ + 3 + bY), PQ[wQ++] = 219, jQ.setUint32(wQ, bY), wQ += 4), wQ += bY
+            } else if ("number" === lY)
+              if (YY >>> 0 === YY) YY < 32 || YY < 128 && !1 === this.useRecords || YY < 64 && !this.randomAccessStructure ? PQ[wQ++] = YY : YY < 256 ? (PQ[wQ++] = 204, PQ[wQ++] = YY) : YY < 65536 ? (PQ[wQ++] = 205, PQ[wQ++] = YY >> 8, PQ[wQ++] = 255 & YY) : (PQ[wQ++] = 206, jQ.setUint32(wQ, YY), wQ += 4);
+              else if ((YY | 0) === YY) YY >= -32 ? PQ[wQ++] = 256 + YY : YY >= -128 ? (PQ[wQ++] = 208, PQ[wQ++] = YY + 256) : YY >= -32768 ? (PQ[wQ++] = 209, jQ.setInt16(wQ, YY), wQ += 2) : (PQ[wQ++] = 210, jQ.setInt32(wQ, YY), wQ += 4);
             else {
-              let op;
-              if ((op = this.useFloat32) > 0 && pp < 4294967296 && pp >= -2147483648) {
-                let gp;
-                if (so[no++] = 202, Lo.setFloat32(no, pp), op < 4 || ((gp = pp * ao[(127 & so[no]) << 1 | so[no + 1] >> 7]) | 0) === gp) return void(no += 4);
-                no--
+              let QY;
+              if ((QY = this.useFloat32) > 0 && YY < 4294967296 && YY >= -2147483648) {
+                let bY;
+                if (PQ[wQ++] = 202, jQ.setFloat32(wQ, YY), QY < 4 || ((bY = YY * BQ[(127 & PQ[wQ]) << 1 | PQ[wQ + 1] >> 7]) | 0) === bY) return void(wQ += 4);
+                wQ--
               }
-              so[no++] = 203, Lo.setFloat64(no, pp), no += 8
-            } else if ("object" === Zp || "function" === Zp)
-              if (pp) {
-                if (Tp) {
-                  let gp = Tp.get(pp);
-                  if (gp) {
-                    if (!gp.id) {
-                      let pp = Tp.idsToInsert || (Tp.idsToInsert = []);
-                      gp.id = pp.push(gp)
+              PQ[wQ++] = 203, jQ.setFloat64(wQ, YY), wQ += 8
+            } else if ("object" === lY || "function" === lY)
+              if (YY) {
+                if (HY) {
+                  let bY = HY.get(YY);
+                  if (bY) {
+                    if (!bY.id) {
+                      let YY = HY.idsToInsert || (HY.idsToInsert = []);
+                      bY.id = YY.push(bY)
                     }
-                    return so[no++] = 214, so[no++] = 112, Lo.setUint32(no, gp.id), void(no += 4)
+                    return PQ[wQ++] = 214, PQ[wQ++] = 112, jQ.setUint32(wQ, bY.id), void(wQ += 4)
                   }
-                  Tp.set(pp, {
-                    offset: no - op
+                  HY.set(YY, {
+                    offset: wQ - QY
                   })
                 }
-                let zp = pp.constructor;
-                if (zp === Object) Rp(pp);
-                else if (zp === Array) rp(pp);
-                else if (zp === Map)
-                  if (this.mapAsEmptyObject) so[no++] = 128;
+                let vY = YY.constructor;
+                if (vY === Object) mY(YY);
+                else if (vY === Array) eY(YY);
+                else if (vY === Map)
+                  if (this.mapAsEmptyObject) PQ[wQ++] = 128;
                   else {
-                    (gp = pp.size) < 16 ? so[no++] = 128 | gp : gp < 65536 ? (so[no++] = 222, so[no++] = gp >> 8, so[no++] = 255 & gp) : (so[no++] = 223, Lo.setUint32(no, gp), no += 4);
-                    for (let [op, gp] of pp) dp(op), dp(gp)
+                    (bY = YY.size) < 16 ? PQ[wQ++] = 128 | bY : bY < 65536 ? (PQ[wQ++] = 222, PQ[wQ++] = bY >> 8, PQ[wQ++] = 255 & bY) : (PQ[wQ++] = 223, jQ.setUint32(wQ, bY), wQ += 4);
+                    for (let [QY, bY] of YY) DY(QY), DY(bY)
                   }
                 else {
-                  for (let op = 0, gp = Uo.length; op < gp; op++) {
-                    if (pp instanceof ro[op]) {
-                      let gp = Uo[op];
-                      if (gp.write) {
-                        gp.type && (so[no++] = 212, so[no++] = gp.type, so[no++] = 0);
-                        let op = gp.write.call(this, pp);
-                        return void(op === pp ? Array.isArray(pp) ? rp(pp) : Rp(pp) : dp(op))
+                  for (let QY = 0, bY = FQ.length; QY < bY; QY++) {
+                    if (YY instanceof xQ[QY]) {
+                      let bY = FQ[QY];
+                      if (bY.write) {
+                        bY.type && (PQ[wQ++] = 212, PQ[wQ++] = bY.type, PQ[wQ++] = 0);
+                        let QY = bY.write.call(this, YY);
+                        return void(QY === YY ? Array.isArray(YY) ? eY(YY) : mY(YY) : DY(QY))
                       }
-                      let Zp, Tp = so,
-                        zp = Lo,
-                        Op = no;
-                      so = null;
+                      let lY, HY = PQ,
+                        vY = jQ,
+                        qY = wQ;
+                      PQ = null;
                       try {
-                        Zp = gp.pack.call(this, pp, (pp => (so = Tp, Tp = null, no += pp, no > ko && Fp(no), {
-                          target: so,
-                          targetView: Lo,
-                          position: no - pp
-                        })), dp)
+                        lY = bY.pack.call(this, YY, (YY => (PQ = HY, HY = null, wQ += YY, wQ > cQ && PY(wQ), {
+                          target: PQ,
+                          targetView: jQ,
+                          position: wQ - YY
+                        })), DY)
                       } finally {
-                        Tp && (so = Tp, Lo = zp, no = Op, ko = so.length - 10)
+                        HY && (PQ = HY, jQ = vY, wQ = qY, cQ = PQ.length - 10)
                       }
-                      return void(Zp && (Zp.length + no > ko && Fp(Zp.length + no), no = Po(Zp, so, no, gp.type)))
+                      return void(lY && (lY.length + wQ > cQ && PY(lY.length + wQ), wQ = WQ(lY, PQ, wQ, bY.type)))
                     }
                   }
-                  if (Array.isArray(pp)) rp(pp);
+                  if (Array.isArray(YY)) eY(YY);
                   else {
-                    if (pp.toJSON) {
-                      const op = pp.toJSON();
-                      if (op !== pp) return dp(op)
+                    if (YY.toJSON) {
+                      const QY = YY.toJSON();
+                      if (QY !== YY) return DY(QY)
                     }
-                    if ("function" === Zp) return dp(this.writeFunction && this.writeFunction(pp));
-                    Rp(pp)
+                    if ("function" === lY) return DY(this.writeFunction && this.writeFunction(YY));
+                    mY(YY)
                   }
                 }
-              } else so[no++] = 192;
-            else if ("boolean" === Zp) so[no++] = pp ? 195 : 194;
-            else if ("bigint" === Zp) {
-              if (pp < BigInt(1) << BigInt(63) && pp >= -(BigInt(1) << BigInt(63))) so[no++] = 211, Lo.setBigInt64(no, pp);
-              else if (pp < BigInt(1) << BigInt(64) && pp > 0) so[no++] = 207, Lo.setBigUint64(no, pp);
+              } else PQ[wQ++] = 192;
+            else if ("boolean" === lY) PQ[wQ++] = YY ? 195 : 194;
+            else if ("bigint" === lY) {
+              if (YY < BigInt(1) << BigInt(63) && YY >= -(BigInt(1) << BigInt(63))) PQ[wQ++] = 211, jQ.setBigInt64(wQ, YY);
+              else if (YY < BigInt(1) << BigInt(64) && YY > 0) PQ[wQ++] = 207, jQ.setBigUint64(wQ, YY);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return dp(pp.toString());
-                  if (this.useBigIntExtension && pp < BigInt(2) ** BigInt(1023) && pp > -(BigInt(2) ** BigInt(1023))) {
-                    so[no++] = 199, no++, so[no++] = 66;
-                    let op, gp = [];
+                  if (this.largeBigIntToString) return DY(YY.toString());
+                  if (this.useBigIntExtension && YY < BigInt(2) ** BigInt(1023) && YY > -(BigInt(2) ** BigInt(1023))) {
+                    PQ[wQ++] = 199, wQ++, PQ[wQ++] = 66;
+                    let QY, bY = [];
                     do {
-                      let Zp = pp & BigInt(255);
-                      op = (Zp & BigInt(128)) === (pp < BigInt(0) ? BigInt(128) : BigInt(0)), gp.push(Zp), pp >>= BigInt(8)
-                    } while (pp !== BigInt(0) && pp !== BigInt(-1) || !op);
-                    so[no - 2] = gp.length;
-                    for (let pp = gp.length; pp > 0;) so[no++] = Number(gp[--pp]);
+                      let lY = YY & BigInt(255);
+                      QY = (lY & BigInt(128)) === (YY < BigInt(0) ? BigInt(128) : BigInt(0)), bY.push(lY), YY >>= BigInt(8)
+                    } while (YY !== BigInt(0) && YY !== BigInt(-1) || !QY);
+                    PQ[wQ - 2] = bY.length;
+                    for (let YY = bY.length; YY > 0;) PQ[wQ++] = Number(bY[--YY]);
                     return
                   }
-                  throw new RangeError(pp + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(YY + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                so[no++] = 203, Lo.setFloat64(no, Number(pp))
+                PQ[wQ++] = 203, jQ.setFloat64(wQ, Number(YY))
               }
-              no += 8
+              wQ += 8
             } else {
-              if ("undefined" !== Zp) throw new Error("Unknown type: " + Zp);
-              this.encodeUndefinedAsNil ? so[no++] = 192 : (so[no++] = 212, so[no++] = 0, so[no++] = 0)
+              if ("undefined" !== lY) throw new Error("Unknown type: " + lY);
+              this.encodeUndefinedAsNil ? PQ[wQ++] = 192 : (PQ[wQ++] = 212, PQ[wQ++] = 0, PQ[wQ++] = 0)
             }
           },
-          Vp = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? pp => {
-            let op;
+          GY = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? YY => {
+            let QY;
             if (this.skipValues) {
-              op = [];
-              for (let gp in pp) "function" === typeof pp.hasOwnProperty && !pp.hasOwnProperty(gp) || this.skipValues.includes(pp[gp]) || op.push(gp)
-            } else op = Object.keys(pp);
-            let gp, Zp = op.length;
-            if (Zp < 16 ? so[no++] = 128 | Zp : Zp < 65536 ? (so[no++] = 222, so[no++] = Zp >> 8, so[no++] = 255 & Zp) : (so[no++] = 223, Lo.setUint32(no, Zp), no += 4), this.coercibleKeyAsNumber)
-              for (let Tp = 0; Tp < Zp; Tp++) {
-                gp = op[Tp];
-                let Zp = Number(gp);
-                dp(isNaN(Zp) ? gp : Zp), dp(pp[gp])
+              QY = [];
+              for (let bY in YY) "function" === typeof YY.hasOwnProperty && !YY.hasOwnProperty(bY) || this.skipValues.includes(YY[bY]) || QY.push(bY)
+            } else QY = Object.keys(YY);
+            let bY, lY = QY.length;
+            if (lY < 16 ? PQ[wQ++] = 128 | lY : lY < 65536 ? (PQ[wQ++] = 222, PQ[wQ++] = lY >> 8, PQ[wQ++] = 255 & lY) : (PQ[wQ++] = 223, jQ.setUint32(wQ, lY), wQ += 4), this.coercibleKeyAsNumber)
+              for (let HY = 0; HY < lY; HY++) {
+                bY = QY[HY];
+                let lY = Number(bY);
+                DY(isNaN(lY) ? bY : lY), DY(YY[bY])
               } else
-                for (let Tp = 0; Tp < Zp; Tp++) dp(gp = op[Tp]), dp(pp[gp])
-          } : pp => {
-            so[no++] = 222;
-            let gp = no - op;
-            no += 2;
-            let Zp = 0;
-            for (let op in pp)("function" !== typeof pp.hasOwnProperty || pp.hasOwnProperty(op)) && (dp(op), dp(pp[op]), Zp++);
-            if (Zp > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            so[gp++ + op] = Zp >> 8, so[gp + op] = 255 & Zp
+                for (let HY = 0; HY < lY; HY++) DY(bY = QY[HY]), DY(YY[bY])
+          } : YY => {
+            PQ[wQ++] = 222;
+            let bY = wQ - QY;
+            wQ += 2;
+            let lY = 0;
+            for (let QY in YY)("function" !== typeof YY.hasOwnProperty || YY.hasOwnProperty(QY)) && (DY(QY), DY(YY[QY]), lY++);
+            if (lY > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            PQ[bY++ + QY] = lY >> 8, PQ[bY + QY] = 255 & lY
           },
-          vp = !1 === this.useRecords ? Vp : pp.progressiveRecords && !lp ? pp => {
-            let gp, Tp, zp = Zp.transitions || (Zp.transitions = Object.create(null)),
-              Op = no++ - op;
-            for (let Dp in pp)
-              if ("function" !== typeof pp.hasOwnProperty || pp.hasOwnProperty(Dp)) {
-                if (gp = zp[Dp], gp) zp = gp;
+          AY = !1 === this.useRecords ? GY : YY.progressiveRecords && !ZY ? YY => {
+            let bY, HY, vY = lY.transitions || (lY.transitions = Object.create(null)),
+              qY = wQ++ - QY;
+            for (let BY in YY)
+              if ("function" !== typeof YY.hasOwnProperty || YY.hasOwnProperty(BY)) {
+                if (bY = vY[BY], bY) vY = bY;
                 else {
-                  let ap = Object.keys(pp),
-                    Bp = zp;
-                  zp = Zp.transitions;
-                  let Ip = 0;
-                  for (let pp = 0, op = ap.length; pp < op; pp++) {
-                    let op = ap[pp];
-                    gp = zp[op], gp || (gp = zp[op] = Object.create(null), Ip++), zp = gp
+                  let VY = Object.keys(YY),
+                    yY = vY;
+                  vY = lY.transitions;
+                  let pY = 0;
+                  for (let YY = 0, QY = VY.length; YY < QY; YY++) {
+                    let QY = VY[YY];
+                    bY = vY[QY], bY || (bY = vY[QY] = Object.create(null), pY++), vY = bY
                   }
-                  Op + op + 1 == no ? (no--, Ap(zp, ap, Ip)) : yp(zp, ap, Op, Ip), Tp = !0, zp = Bp[Dp]
+                  qY + QY + 1 == wQ ? (wQ--, rY(vY, VY, pY)) : jY(vY, VY, qY, pY), HY = !0, vY = yY[BY]
                 }
-                dp(pp[Dp])
-              } if (!Tp) {
-              let gp = zp[Wo];
-              gp ? so[Op + op] = gp : yp(zp, Object.keys(pp), Op, 0)
+                DY(YY[BY])
+              } if (!HY) {
+              let bY = vY[zQ];
+              bY ? PQ[qY + QY] = bY : jY(vY, Object.keys(YY), qY, 0)
             }
-          } : pp => {
-            let op, gp = Zp.transitions || (Zp.transitions = Object.create(null)),
-              Tp = 0;
-            for (let Zp in pp)("function" !== typeof pp.hasOwnProperty || pp.hasOwnProperty(Zp)) && (op = gp[Zp], op || (op = gp[Zp] = Object.create(null), Tp++), gp = op);
-            let zp = gp[Wo];
-            zp ? zp >= 96 && lp ? (so[no++] = 96 + (31 & (zp -= 96)), so[no++] = zp >> 5) : so[no++] = zp : Ap(gp, gp.__keys__ || Object.keys(pp), Tp);
-            for (let Zp in pp)("function" !== typeof pp.hasOwnProperty || pp.hasOwnProperty(Zp)) && dp(pp[Zp])
+          } : YY => {
+            let QY, bY = lY.transitions || (lY.transitions = Object.create(null)),
+              HY = 0;
+            for (let lY in YY)("function" !== typeof YY.hasOwnProperty || YY.hasOwnProperty(lY)) && (QY = bY[lY], QY || (QY = bY[lY] = Object.create(null), HY++), bY = QY);
+            let vY = bY[zQ];
+            vY ? vY >= 96 && ZY ? (PQ[wQ++] = 96 + (31 & (vY -= 96)), PQ[wQ++] = vY >> 5) : PQ[wQ++] = vY : rY(bY, bY.__keys__ || Object.keys(YY), HY);
+            for (let lY in YY)("function" !== typeof YY.hasOwnProperty || YY.hasOwnProperty(lY)) && DY(YY[lY])
           },
-          Sp = "function" == typeof this.useRecords && this.useRecords,
-          Rp = Sp ? pp => {
-            Sp(pp) ? vp(pp) : Vp(pp)
-          } : vp,
-          Fp = pp => {
-            let gp;
-            if (pp > 16777216) {
-              if (pp - op > yo) throw new Error("Packed buffer would be larger than maximum buffer size");
-              gp = Math.min(yo, 4096 * Math.round(Math.max((pp - op) * (pp > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else gp = 1 + (Math.max(pp - op << 2, so.length - 1) >> 12) << 12;
-            let Zp = new Fo(gp);
-            return Lo = Zp.dataView || (Zp.dataView = new DataView(Zp.buffer, 0, gp)), pp = Math.min(pp, so.length), so.copy ? so.copy(Zp, 0, op, pp) : Zp.set(so.slice(op, pp)), no -= op, op = 0, ko = Zp.length - 10, so = Zp
+          LY = "function" == typeof this.useRecords && this.useRecords,
+          mY = LY ? YY => {
+            LY(YY) ? AY(YY) : GY(YY)
+          } : AY,
+          PY = YY => {
+            let bY;
+            if (YY > 16777216) {
+              if (YY - QY > mQ) throw new Error("Packed buffer would be larger than maximum buffer size");
+              bY = Math.min(mQ, 4096 * Math.round(Math.max((YY - QY) * (YY > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else bY = 1 + (Math.max(YY - QY << 2, PQ.length - 1) >> 12) << 12;
+            let lY = new AQ(bY);
+            return jQ = lY.dataView || (lY.dataView = new DataView(lY.buffer, 0, bY)), YY = Math.min(YY, PQ.length), PQ.copy ? PQ.copy(lY, 0, QY, YY) : lY.set(PQ.slice(QY, YY)), wQ -= QY, QY = 0, cQ = lY.length - 10, PQ = lY
           },
-          Ap = (pp, op, Tp) => {
-            let zp = Zp.nextId;
-            zp || (zp = 64), zp < bp && this.shouldShareStructure && !this.shouldShareStructure(op) ? (zp = Zp.nextOwnId, zp < jp || (zp = bp), Zp.nextOwnId = zp + 1) : (zp >= jp && (zp = bp), Zp.nextId = zp + 1);
-            let Op = op.highByte = zp >= 96 && lp ? zp - 96 >> 5 : -1;
-            pp[Wo] = zp, pp.__keys__ = op, Zp[zp - 64] = op, zp < bp ? (op.isShared = !0, Zp.sharedLength = zp - 63, gp = !0, Op >= 0 ? (so[no++] = 96 + (31 & zp), so[no++] = Op) : so[no++] = zp) : (Op >= 0 ? (so[no++] = 213, so[no++] = 114, so[no++] = 96 + (31 & zp), so[no++] = Op) : (so[no++] = 212, so[no++] = 114, so[no++] = zp), Tp && (Cp += ip * Tp), qp.length >= Ip && (qp.shift()[Wo] = 0), qp.push(pp), dp(op))
+          rY = (YY, QY, HY) => {
+            let vY = lY.nextId;
+            vY || (vY = 64), vY < fY && this.shouldShareStructure && !this.shouldShareStructure(QY) ? (vY = lY.nextOwnId, vY < CY || (vY = fY), lY.nextOwnId = vY + 1) : (vY >= CY && (vY = fY), lY.nextId = vY + 1);
+            let qY = QY.highByte = vY >= 96 && ZY ? vY - 96 >> 5 : -1;
+            YY[zQ] = vY, YY.__keys__ = QY, lY[vY - 64] = QY, vY < fY ? (QY.isShared = !0, lY.sharedLength = vY - 63, bY = !0, qY >= 0 ? (PQ[wQ++] = 96 + (31 & vY), PQ[wQ++] = qY) : PQ[wQ++] = vY) : (qY >= 0 ? (PQ[wQ++] = 213, PQ[wQ++] = 114, PQ[wQ++] = 96 + (31 & vY), PQ[wQ++] = qY) : (PQ[wQ++] = 212, PQ[wQ++] = 114, PQ[wQ++] = vY), HY && (FY += xY * HY), oY.length >= pY && (oY.shift()[zQ] = 0), oY.push(YY), DY(QY))
           },
-          yp = (pp, gp, Zp, Tp) => {
-            let zp = so,
-              Op = no,
-              Dp = ko,
-              ap = op;
-            so = Jo, no = 0, op = 0, so || (Jo = so = new Fo(8192)), ko = so.length - 10, Ap(pp, gp, Tp), Jo = so;
-            let Bp = no;
-            if (so = zp, no = Op, ko = Dp, op = ap, Bp > 1) {
-              let pp = no + Bp - 1;
-              pp > ko && Fp(pp);
-              let gp = Zp + op;
-              so.copyWithin(gp + Bp, gp + 1, no), so.set(Jo.slice(0, Bp), gp), no = pp
-            } else so[Zp + op] = Jo[0]
+          jY = (YY, bY, lY, HY) => {
+            let vY = PQ,
+              qY = wQ,
+              BY = cQ,
+              VY = QY;
+            PQ = rQ, wQ = 0, QY = 0, PQ || (rQ = PQ = new AQ(8192)), cQ = PQ.length - 10, rY(YY, bY, HY), rQ = PQ;
+            let yY = wQ;
+            if (PQ = vY, wQ = qY, cQ = BY, QY = VY, yY > 1) {
+              let YY = wQ + yY - 1;
+              YY > cQ && PY(YY);
+              let bY = lY + QY;
+              PQ.copyWithin(bY + yY, bY + 1, wQ), PQ.set(rQ.slice(0, yY), bY), wQ = YY
+            } else PQ[lY + QY] = rQ[0]
           },
-          sp = pp => {
-            let Tp = Mo(pp, so, op, no, Zp, Fp, ((pp, op, Zp) => {
-              if (Zp) return gp = !0;
-              no = op;
-              let Tp = so;
-              return dp(pp), Up(), Tp !== so ? {
-                position: no,
-                targetView: Lo,
-                target: so
-              } : no
+          cY = YY => {
+            let HY = hQ(YY, PQ, QY, wQ, lY, PY, ((YY, QY, lY) => {
+              if (lY) return bY = !0;
+              wQ = QY;
+              let HY = PQ;
+              return DY(YY), KY(), HY !== PQ ? {
+                position: wQ,
+                targetView: jQ,
+                target: PQ
+              } : wQ
             }), this);
-            if (0 === Tp) return Rp(pp);
-            no = Tp
+            if (0 === HY) return mY(YY);
+            wQ = HY
           }
       }
-      useBuffer(pp) {
-        so = pp, Lo = so.dataView || (so.dataView = new DataView(so.buffer, so.byteOffset, so.byteLength)), no = 0
+      useBuffer(YY) {
+        PQ = YY, jQ = PQ.dataView || (PQ.dataView = new DataView(PQ.buffer, PQ.byteOffset, PQ.byteLength)), wQ = 0
       }
-      set position(pp) {
-        no = pp
+      set position(YY) {
+        wQ = YY
       }
       get position() {
-        return no
+        return wQ
       }
-      set buffer(pp) {
-        so = pp
+      set buffer(YY) {
+        PQ = YY
       }
       get buffer() {
-        return so
+        return PQ
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function Go(pp, op, gp, Zp) {
-      let Tp = pp.byteLength;
-      if (Tp + 1 < 256) {
+    function uQ(YY, QY, bY, lY) {
+      let HY = YY.byteLength;
+      if (HY + 1 < 256) {
         var {
-          target: zp,
-          position: Op
-        } = gp(4 + Tp);
-        zp[Op++] = 199, zp[Op++] = Tp + 1
-      } else if (Tp + 1 < 65536) {
+          target: vY,
+          position: qY
+        } = bY(4 + HY);
+        vY[qY++] = 199, vY[qY++] = HY + 1
+      } else if (HY + 1 < 65536) {
         var {
-          target: zp,
-          position: Op
-        } = gp(5 + Tp);
-        zp[Op++] = 200, zp[Op++] = Tp + 1 >> 8, zp[Op++] = Tp + 1 & 255
+          target: vY,
+          position: qY
+        } = bY(5 + HY);
+        vY[qY++] = 200, vY[qY++] = HY + 1 >> 8, vY[qY++] = HY + 1 & 255
       } else {
         var {
-          target: zp,
-          position: Op,
-          targetView: Dp
-        } = gp(7 + Tp);
-        zp[Op++] = 201, Dp.setUint32(Op, Tp + 1), Op += 4
+          target: vY,
+          position: qY,
+          targetView: BY
+        } = bY(7 + HY);
+        vY[qY++] = 201, BY.setUint32(qY, HY + 1), qY += 4
       }
-      zp[Op++] = 116, zp[Op++] = op, pp.buffer || (pp = new Uint8Array(pp)), zp.set(new Uint8Array(pp.buffer, pp.byteOffset, pp.byteLength), Op)
+      vY[qY++] = 116, vY[qY++] = QY, YY.buffer || (YY = new Uint8Array(YY)), vY.set(new Uint8Array(YY.buffer, YY.byteOffset, YY.byteLength), qY)
     }
 
-    function wo(pp, op) {
-      let gp = pp.byteLength;
-      var Zp, Tp;
-      if (gp < 256) {
+    function OQ(YY, QY) {
+      let bY = YY.byteLength;
+      var lY, HY;
+      if (bY < 256) {
         var {
-          target: Zp,
-          position: Tp
-        } = op(gp + 2);
-        Zp[Tp++] = 196, Zp[Tp++] = gp
-      } else if (gp < 65536) {
+          target: lY,
+          position: HY
+        } = QY(bY + 2);
+        lY[HY++] = 196, lY[HY++] = bY
+      } else if (bY < 65536) {
         var {
-          target: Zp,
-          position: Tp
-        } = op(gp + 3);
-        Zp[Tp++] = 197, Zp[Tp++] = gp >> 8, Zp[Tp++] = 255 & gp
+          target: lY,
+          position: HY
+        } = QY(bY + 3);
+        lY[HY++] = 197, lY[HY++] = bY >> 8, lY[HY++] = 255 & bY
       } else {
         var {
-          target: Zp,
-          position: Tp,
-          targetView: zp
-        } = op(gp + 5);
-        Zp[Tp++] = 198, zp.setUint32(Tp, gp), Tp += 4
+          target: lY,
+          position: HY,
+          targetView: vY
+        } = QY(bY + 5);
+        lY[HY++] = 198, vY.setUint32(HY, bY), HY += 4
       }
-      Zp.set(pp, Tp)
+      lY.set(YY, HY)
     }
 
-    function Po(pp, op, gp, Zp) {
-      let Tp = pp.length;
-      switch (Tp) {
+    function WQ(YY, QY, bY, lY) {
+      let HY = YY.length;
+      switch (HY) {
         case 1:
-          op[gp++] = 212;
+          QY[bY++] = 212;
           break;
         case 2:
-          op[gp++] = 213;
+          QY[bY++] = 213;
           break;
         case 4:
-          op[gp++] = 214;
+          QY[bY++] = 214;
           break;
         case 8:
-          op[gp++] = 215;
+          QY[bY++] = 215;
           break;
         case 16:
-          op[gp++] = 216;
+          QY[bY++] = 216;
           break;
         default:
-          Tp < 256 ? (op[gp++] = 199, op[gp++] = Tp) : Tp < 65536 ? (op[gp++] = 200, op[gp++] = Tp >> 8, op[gp++] = 255 & Tp) : (op[gp++] = 201, op[gp++] = Tp >> 24, op[gp++] = Tp >> 16 & 255, op[gp++] = Tp >> 8 & 255, op[gp++] = 255 & Tp)
+          HY < 256 ? (QY[bY++] = 199, QY[bY++] = HY) : HY < 65536 ? (QY[bY++] = 200, QY[bY++] = HY >> 8, QY[bY++] = 255 & HY) : (QY[bY++] = 201, QY[bY++] = HY >> 24, QY[bY++] = HY >> 16 & 255, QY[bY++] = HY >> 8 & 255, QY[bY++] = 255 & HY)
       }
-      return op[gp++] = Zp, op.set(pp, gp), gp += Tp
+      return QY[bY++] = lY, QY.set(YY, bY), bY += HY
     }
 
-    function Ho(pp, op, gp) {
-      if (Xo.length > 0) {
-        Lo.setUint32(Xo.position + pp, no + gp - Xo.position - pp), Xo.stringsPosition = no - pp;
-        let Zp = Xo;
-        Xo = null, op(Zp[0]), op(Zp[1])
+    function tQ(YY, QY, bY) {
+      if (dQ.length > 0) {
+        jQ.setUint32(dQ.position + YY, wQ + bY - dQ.position - YY), dQ.stringsPosition = wQ - YY;
+        let lY = dQ;
+        dQ = null, QY(lY[0]), QY(lY[1])
       }
     }
 
-    function uo(pp) {
-      if (pp.Class) {
-        if (!pp.pack && !pp.write) throw new Error("Extension has no pack or write function");
-        if (pp.pack && !pp.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        ro.unshift(pp.Class), Uo.unshift(pp)
-      }! function(pp) {
-        pp.unpack ? rp[pp.type] = pp.unpack : rp[pp.type] = pp
-      }(pp)
+    function EQ(YY) {
+      if (YY.Class) {
+        if (!YY.pack && !YY.write) throw new Error("Extension has no pack or write function");
+        if (YY.pack && !YY.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        xQ.unshift(YY.Class), FQ.unshift(YY)
+      }! function(YY) {
+        YY.unpack ? eY[YY.type] = YY.unpack : eY[YY.type] = YY
+      }(YY)
     }
 
-    function Yo(pp, op) {
-      return pp.isCompatible = pp => {
-        let gp = !pp || (op.lastNamedStructuresLength || 0) === pp.length;
-        return gp || op._mergeStructures(pp), gp
-      }, pp
+    function UQ(YY, QY) {
+      return YY.isCompatible = YY => {
+        let bY = !YY || (QY.lastNamedStructuresLength || 0) === YY.length;
+        return bY || QY._mergeStructures(YY), bY
+      }, YY
     }
-    ro = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, Vp], Uo = [{
-      pack(pp, op, gp) {
-        let Zp = pp.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === pp.getMilliseconds()) && Zp >= 0 && Zp < 4294967296) {
+    xQ = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, GY], FQ = [{
+      pack(YY, QY, bY) {
+        let lY = YY.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === YY.getMilliseconds()) && lY >= 0 && lY < 4294967296) {
           let {
-            target: pp,
-            targetView: gp,
-            position: Tp
-          } = op(6);
-          pp[Tp++] = 214, pp[Tp++] = 255, gp.setUint32(Tp, Zp)
-        } else if (Zp > 0 && Zp < 4294967296) {
+            target: YY,
+            targetView: bY,
+            position: HY
+          } = QY(6);
+          YY[HY++] = 214, YY[HY++] = 255, bY.setUint32(HY, lY)
+        } else if (lY > 0 && lY < 4294967296) {
           let {
-            target: gp,
-            targetView: Tp,
-            position: zp
-          } = op(10);
-          gp[zp++] = 215, gp[zp++] = 255, Tp.setUint32(zp, 4e6 * pp.getMilliseconds() + (Zp / 1e3 / 4294967296 | 0)), Tp.setUint32(zp + 4, Zp)
-        } else if (isNaN(Zp)) {
-          if (this.onInvalidDate) return op(0), gp(this.onInvalidDate());
+            target: bY,
+            targetView: HY,
+            position: vY
+          } = QY(10);
+          bY[vY++] = 215, bY[vY++] = 255, HY.setUint32(vY, 4e6 * YY.getMilliseconds() + (lY / 1e3 / 4294967296 | 0)), HY.setUint32(vY + 4, lY)
+        } else if (isNaN(lY)) {
+          if (this.onInvalidDate) return QY(0), bY(this.onInvalidDate());
           let {
-            target: pp,
-            targetView: Zp,
-            position: Tp
-          } = op(3);
-          pp[Tp++] = 212, pp[Tp++] = 255, pp[Tp++] = 255
+            target: YY,
+            targetView: lY,
+            position: HY
+          } = QY(3);
+          YY[HY++] = 212, YY[HY++] = 255, YY[HY++] = 255
         } else {
           let {
-            target: gp,
-            targetView: Tp,
-            position: zp
-          } = op(15);
-          gp[zp++] = 199, gp[zp++] = 12, gp[zp++] = 255, Tp.setUint32(zp, 1e6 * pp.getMilliseconds()), Tp.setBigInt64(zp + 4, BigInt(Math.floor(Zp)))
+            target: bY,
+            targetView: HY,
+            position: vY
+          } = QY(15);
+          bY[vY++] = 199, bY[vY++] = 12, bY[vY++] = 255, HY.setUint32(vY, 1e6 * YY.getMilliseconds()), HY.setBigInt64(vY + 4, BigInt(Math.floor(lY)))
         }
       }
     }, {
-      pack(pp, op, gp) {
-        if (this.setAsEmptyObject) return op(0), gp({});
-        let Zp = Array.from(pp),
+      pack(YY, QY, bY) {
+        if (this.setAsEmptyObject) return QY(0), bY({});
+        let lY = Array.from(YY),
           {
-            target: Tp,
-            position: zp
-          } = op(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Tp[zp++] = 212, Tp[zp++] = 115, Tp[zp++] = 0), gp(Zp)
+            target: HY,
+            position: vY
+          } = QY(this.moreTypes ? 3 : 0);
+        this.moreTypes && (HY[vY++] = 212, HY[vY++] = 115, HY[vY++] = 0), bY(lY)
       }
     }, {
-      pack(pp, op, gp) {
+      pack(YY, QY, bY) {
         let {
-          target: Zp,
-          position: Tp
-        } = op(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Zp[Tp++] = 212, Zp[Tp++] = 101, Zp[Tp++] = 0), gp([pp.name, pp.message, pp.cause])
+          target: lY,
+          position: HY
+        } = QY(this.moreTypes ? 3 : 0);
+        this.moreTypes && (lY[HY++] = 212, lY[HY++] = 101, lY[HY++] = 0), bY([YY.name, YY.message, YY.cause])
       }
     }, {
-      pack(pp, op, gp) {
+      pack(YY, QY, bY) {
         let {
-          target: Zp,
-          position: Tp
-        } = op(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Zp[Tp++] = 212, Zp[Tp++] = 120, Zp[Tp++] = 0), gp([pp.source, pp.flags])
+          target: lY,
+          position: HY
+        } = QY(this.moreTypes ? 3 : 0);
+        this.moreTypes && (lY[HY++] = 212, lY[HY++] = 120, lY[HY++] = 0), bY([YY.source, YY.flags])
       }
     }, {
-      pack(pp, op) {
-        this.moreTypes ? Go(pp, 16, op) : wo(Ro ? Buffer.from(pp) : new Uint8Array(pp), op)
+      pack(YY, QY) {
+        this.moreTypes ? uQ(YY, 16, QY) : OQ(GQ ? Buffer.from(YY) : new Uint8Array(YY), QY)
       }
     }, {
-      pack(pp, op) {
-        let gp = pp.constructor;
-        gp !== Ao && this.moreTypes ? Go(pp, Zo.indexOf(gp.name), op) : wo(pp, op)
+      pack(YY, QY) {
+        let bY = YY.constructor;
+        bY !== LQ && this.moreTypes ? uQ(YY, bQ.indexOf(bY.name), QY) : OQ(YY, QY)
       }
     }, {
-      pack(pp, op) {
+      pack(YY, QY) {
         let {
-          target: gp,
-          position: Zp
-        } = op(1);
-        gp[Zp] = 193
+          target: bY,
+          position: lY
+        } = QY(1);
+        bY[lY] = 193
       }
     }];
-    let xo = new co({
+    let NQ = new iQ({
       useRecords: !1
     });
-    const Qo = xo.pack,
-      Eo = xo.pack,
-      ho = co,
+    const IQ = NQ.pack,
+      sQ = NQ.pack,
+      nQ = iQ,
       {
-        NEVER: to,
-        ALWAYS: eo,
-        DECIMAL_ROUND: fo,
-        DECIMAL_FIT: Ko
-      } = Co,
-      No = 512,
-      pg = 1024,
-      og = 2048;
-    const gg = function(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!pp || "object" !== typeof pp) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const gp = new sp(op);
-        let Zp;
-        const Tp = pp => {
-          let op;
-          Zp && (pp = Buffer.concat([Zp, pp]), Zp = void 0);
+        NEVER: MQ,
+        ALWAYS: aQ,
+        DECIMAL_ROUND: XQ,
+        DECIMAL_FIT: TQ
+      } = CQ,
+      RQ = 512,
+      SQ = 1024,
+      JQ = 2048;
+    const kQ = function(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!YY || "object" !== typeof YY) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const bY = new cY(QY);
+        let lY;
+        const HY = YY => {
+          let QY;
+          lY && (YY = Buffer.concat([lY, YY]), lY = void 0);
           try {
-            op = gp.unpackMultiple(pp)
-          } catch (Tp) {
-            if (!Tp.incomplete) throw Tp;
-            Zp = pp.slice(Tp.lastPosition), op = Tp.values
+            QY = bY.unpackMultiple(YY)
+          } catch (HY) {
+            if (!HY.incomplete) throw HY;
+            lY = YY.slice(HY.lastPosition), QY = HY.values
           }
-          return op
+          return QY
         };
-        return "function" === typeof pp[Symbol.iterator] ? function*() {
-          for (const op of pp) yield* Tp(op)
-        }() : "function" === typeof pp[Symbol.asyncIterator] ? async function*() {
-          for await (const op of pp) yield* Tp(op)
+        return "function" === typeof YY[Symbol.iterator] ? function*() {
+          for (const QY of YY) yield* HY(QY)
+        }() : "function" === typeof YY[Symbol.asyncIterator] ? async function*() {
+          for await (const QY of YY) yield* HY(QY)
         }(): void 0
       },
-      Zg = function(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (pp && "object" === typeof pp) {
-          if ("function" === typeof pp[Symbol.iterator]) return function*(pp, op) {
-            const gp = new co(op);
-            for (const Zp of pp) yield gp.pack(Zp)
-          }(pp, op);
-          if ("function" === typeof pp.then || "function" === typeof pp[Symbol.asyncIterator]) return async function*(pp, op) {
-            const gp = new co(op);
-            for await (const Zp of pp) yield gp.pack(Zp)
-          }(pp, op);
+      Yb = function(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (YY && "object" === typeof YY) {
+          if ("function" === typeof YY[Symbol.iterator]) return function*(YY, QY) {
+            const bY = new iQ(QY);
+            for (const lY of YY) yield bY.pack(lY)
+          }(YY, QY);
+          if ("function" === typeof YY.then || "function" === typeof YY[Symbol.asyncIterator]) return async function*(YY, QY) {
+            const bY = new iQ(QY);
+            for await (const lY of YY) yield bY.pack(lY)
+          }(YY, QY);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      Tg = !1,
-      zg = !0
+      Qb = !1,
+      bb = !0
   },
-  12221: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      $changes: () => Cp,
-      $childType: () => ip,
-      $decoder: () => Ip,
-      $deleteByIndex: () => jp,
-      $encoder: () => Bp,
-      $filter: () => lp,
-      $getByIndex: () => bp,
-      $numFields: () => yp,
-      $refId: () => Dp,
-      $track: () => ap,
-      $values: () => vp,
-      ArraySchema: () => zZ,
-      Callbacks: () => zT,
-      ChangeTree: () => ng,
-      CollectionSchema: () => aZ,
-      Decoder: () => fZ,
-      Encoder: () => EZ,
-      FieldBuilder: () => lZ,
-      MapSchema: () => DZ,
-      Metadata: () => fo,
-      OPERATION: () => Tp,
-      Reflection: () => oT,
-      ReflectionField: () => NZ,
-      ReflectionType: () => pT,
-      Root: () => XZ,
-      Schema: () => MZ,
-      SetSchema: () => BZ,
-      StateCallbackStrategy: () => TT,
-      StateView: () => wZ,
-      StreamSchema: () => IZ,
-      TypeContext: () => Yo,
-      createPool: () => DT,
-      decode: () => So,
-      decodeKeyValueOperation: () => Ng,
-      decodeSchemaOperation: () => Kg,
-      defineCustomTypes: () => yo,
-      defineTypes: () => JZ,
-      deprecated: () => yZ,
-      dumpChanges: () => kZ,
-      encode: () => go,
-      encodeArray: () => Hg,
-      encodeIndexedEntry: () => wg,
-      encodeKeyValueOperation: () => Pg,
-      encodeMapEntry: () => Gg,
-      encodeSchemaOperation: () => cg,
-      fl: () => rZ,
-      fullStateOnly: () => SZ,
-      getDecoderStateCallbacks: () => gT,
-      getEncodeDescriptor: () => Zg,
-      getRawChangesCallback: () => ZT,
-      isBuilder: () => bZ,
-      patchOnly: () => vZ,
-      registerType: () => Ao,
-      schema: () => LZ,
-      t: () => iZ,
-      type: () => RZ,
-      unreliable: () => VZ,
-      view: () => dZ
+  12423: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      $changes: () => FY,
+      $childType: () => xY,
+      $decoder: () => pY,
+      $deleteByIndex: () => CY,
+      $encoder: () => yY,
+      $filter: () => ZY,
+      $getByIndex: () => fY,
+      $numFields: () => jY,
+      $refId: () => BY,
+      $track: () => VY,
+      $values: () => AY,
+      ArraySchema: () => bl,
+      Callbacks: () => bH,
+      ChangeTree: () => wb,
+      CollectionSchema: () => vl,
+      Decoder: () => Xl,
+      Encoder: () => sl,
+      FieldBuilder: () => Vl,
+      MapSchema: () => Hl,
+      Metadata: () => XQ,
+      OPERATION: () => HY,
+      Reflection: () => Jl,
+      ReflectionField: () => Rl,
+      ReflectionType: () => Sl,
+      Root: () => dl,
+      Schema: () => hl,
+      SetSchema: () => ql,
+      StateCallbackStrategy: () => QH,
+      StateView: () => Ol,
+      StreamSchema: () => Bl,
+      TypeContext: () => UQ,
+      createPool: () => HH,
+      decode: () => DQ,
+      decodeKeyValueOperation: () => Rb,
+      decodeSchemaOperation: () => Tb,
+      defineCustomTypes: () => mQ,
+      defineTypes: () => rl,
+      deprecated: () => ml,
+      dumpChanges: () => cl,
+      encode: () => QQ,
+      encodeArray: () => tb,
+      encodeIndexedEntry: () => Ob,
+      encodeKeyValueOperation: () => Wb,
+      encodeMapEntry: () => ub,
+      encodeSchemaOperation: () => ib,
+      SZ: () => Fl,
+      fullStateOnly: () => Dl,
+      getDecoderStateCallbacks: () => kl,
+      getEncodeDescriptor: () => Yb,
+      getRawChangesCallback: () => YH,
+      isBuilder: () => yl,
+      patchOnly: () => el,
+      registerType: () => LQ,
+      schema: () => jl,
+      t: () => Cl,
+      type: () => Gl,
+      unreliable: () => Kl,
+      view: () => xl
     });
-    const Zp = 255;
-    var Tp;
+    const lY = 255;
+    var HY;
 
-    function zp(pp) {
-      Object.defineProperty(pp, Symbol.metadata, {
+    function vY(YY) {
+      Object.defineProperty(YY, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(pp) {
-      pp[pp.ADD = 128] = "ADD", pp[pp.REPLACE = 0] = "REPLACE", pp[pp.DELETE = 64] = "DELETE", pp[pp.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", pp[pp.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", pp[pp.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", pp[pp.CLEAR = 10] = "CLEAR", pp[pp.REVERSE = 15] = "REVERSE", pp[pp.MOVE = 32] = "MOVE", pp[pp.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", pp[pp.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(Tp || (Tp = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const Op = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(YY) {
+      YY[YY.ADD = 128] = "ADD", YY[YY.REPLACE = 0] = "REPLACE", YY[YY.DELETE = 64] = "DELETE", YY[YY.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", YY[YY.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", YY[YY.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", YY[YY.CLEAR = 10] = "CLEAR", YY[YY.REVERSE = 15] = "REVERSE", YY[YY.MOVE = 32] = "MOVE", YY[YY.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", YY[YY.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(HY || (HY = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const qY = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const pp = "colyseus.symbolRegistry",
-        op = Op[pp] || (Op[pp] = Object.create(null));
-      Symbol.for = function(pp) {
-        return op[pp] || (op[pp] = Symbol(pp))
-      }, Symbol.keyFor = function(pp) {
-        for (const gp in op)
-          if (op[gp] === pp) return gp
+      const YY = "colyseus.symbolRegistry",
+        QY = qY[YY] || (qY[YY] = Object.create(null));
+      Symbol.for = function(YY) {
+        return QY[YY] || (QY[YY] = Symbol(YY))
+      }, Symbol.keyFor = function(YY) {
+        for (const bY in QY)
+          if (QY[bY] === YY) return bY
       }
     }
-    const Dp = Symbol.for("$refId"),
-      ap = "~track",
-      Bp = "~encoder",
-      Ip = "~decoder",
-      lp = "~filter",
-      bp = "~getByIndex",
-      jp = "~deleteByIndex",
-      qp = "~resyncPrune",
-      Cp = Symbol.for("$changes"),
-      ip = Symbol.for("$childType"),
-      Up = Symbol.for("$proxyTarget"),
-      rp = "~onEncodeEnd",
-      dp = "~reset",
-      Vp = "~onDecodeEnd",
-      vp = Symbol.for("$values"),
-      Sp = "~builder",
-      Rp = "~descriptors",
-      Fp = "~__encodeDescriptor",
-      Ap = "~encoders",
-      yp = "~__numFields",
-      sp = "~__refTypeFieldIndexes",
-      Jp = "~__viewFieldIndexes",
-      Lp = "$__fieldIndexesByViewTag",
-      kp = "~__unreliableFieldIndexes",
-      Mp = "~__patchOnlyFieldIndexes",
-      np = "~__fullSyncSkipIndexes",
-      Xp = "~__fullStateOnlyFieldIndexes",
-      mp = "~__streamFieldIndexes",
-      Wp = "~__streamPriorities";
-    let cp;
+    const BY = Symbol.for("$refId"),
+      VY = "~track",
+      yY = "~encoder",
+      pY = "~decoder",
+      ZY = "~filter",
+      fY = "~getByIndex",
+      CY = "~deleteByIndex",
+      oY = "~resyncPrune",
+      FY = Symbol.for("$changes"),
+      xY = Symbol.for("$childType"),
+      KY = Symbol.for("$proxyTarget"),
+      eY = "~onEncodeEnd",
+      DY = "~reset",
+      GY = "~onDecodeEnd",
+      AY = Symbol.for("$values"),
+      LY = "~builder",
+      mY = "~descriptors",
+      PY = "~__encodeDescriptor",
+      rY = "~encoders",
+      jY = "~__numFields",
+      cY = "~__refTypeFieldIndexes",
+      hY = "~__viewFieldIndexes",
+      wY = "$__fieldIndexesByViewTag",
+      dY = "~__unreliableFieldIndexes",
+      gY = "~__patchOnlyFieldIndexes",
+      zY = "~__fullSyncSkipIndexes",
+      iY = "~__fullStateOnlyFieldIndexes",
+      uY = "~__streamFieldIndexes",
+      OY = "~__streamPriorities";
+    let WY;
     try {
-      cp = new TextEncoder
-    } catch (aT) {}
-    const Gp = new ArrayBuffer(8),
-      wp = new Int32Array(Gp),
-      Pp = new Float32Array(Gp),
-      Hp = new Float64Array(Gp),
-      Yp = new BigInt64Array(Gp),
-      xp = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(pp, op) {
-        for (var gp = 0, Zp = 0, Tp = 0, zp = pp.length; Tp < zp; Tp++)(gp = pp.charCodeAt(Tp)) < 128 ? Zp += 1 : gp < 2048 ? Zp += 2 : gp < 55296 || gp >= 57344 ? Zp += 3 : (Tp++, Zp += 4);
-        return Zp
+      WY = new TextEncoder
+    } catch (vH) {}
+    const tY = new ArrayBuffer(8),
+      EY = new Int32Array(tY),
+      UY = new Float32Array(tY),
+      NY = new Float64Array(tY),
+      IY = new BigInt64Array(tY),
+      sY = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(YY, QY) {
+        for (var bY = 0, lY = 0, HY = 0, vY = YY.length; HY < vY; HY++)(bY = YY.charCodeAt(HY)) < 128 ? lY += 1 : bY < 2048 ? lY += 2 : bY < 55296 || bY >= 57344 ? lY += 3 : (HY++, lY += 4);
+        return lY
       };
 
-    function Qp(pp, op, gp) {
-      for (var Zp = 0, Tp = 0, zp = op.length; Tp < zp; Tp++)(Zp = op.charCodeAt(Tp)) < 128 ? pp[gp.offset++] = Zp : Zp < 2048 ? (pp[gp.offset] = 192 | Zp >> 6, pp[gp.offset + 1] = 128 | 63 & Zp, gp.offset += 2) : Zp < 55296 || Zp >= 57344 ? (pp[gp.offset] = 224 | Zp >> 12, pp[gp.offset + 1] = 128 | Zp >> 6 & 63, pp[gp.offset + 2] = 128 | 63 & Zp, gp.offset += 3) : (Tp++, Zp = 65536 + ((1023 & Zp) << 10 | 1023 & op.charCodeAt(Tp)), pp[gp.offset] = 240 | Zp >> 18, pp[gp.offset + 1] = 128 | Zp >> 12 & 63, pp[gp.offset + 2] = 128 | Zp >> 6 & 63, pp[gp.offset + 3] = 128 | 63 & Zp, gp.offset += 4)
+    function nY(YY, QY, bY) {
+      for (var lY = 0, HY = 0, vY = QY.length; HY < vY; HY++)(lY = QY.charCodeAt(HY)) < 128 ? YY[bY.offset++] = lY : lY < 2048 ? (YY[bY.offset] = 192 | lY >> 6, YY[bY.offset + 1] = 128 | 63 & lY, bY.offset += 2) : lY < 55296 || lY >= 57344 ? (YY[bY.offset] = 224 | lY >> 12, YY[bY.offset + 1] = 128 | lY >> 6 & 63, YY[bY.offset + 2] = 128 | 63 & lY, bY.offset += 3) : (HY++, lY = 65536 + ((1023 & lY) << 10 | 1023 & QY.charCodeAt(HY)), YY[bY.offset] = 240 | lY >> 18, YY[bY.offset + 1] = 128 | lY >> 12 & 63, YY[bY.offset + 2] = 128 | lY >> 6 & 63, YY[bY.offset + 3] = 128 | 63 & lY, bY.offset += 4)
     }
 
-    function Ep(pp, op, gp) {
-      pp[gp.offset++] = 255 & op
+    function MY(YY, QY, bY) {
+      YY[bY.offset++] = 255 & QY
     }
 
-    function hp(pp, op, gp) {
-      pp[gp.offset++] = 255 & op, pp[gp.offset++] = op >> 8 & 255
+    function aY(YY, QY, bY) {
+      YY[bY.offset++] = 255 & QY, YY[bY.offset++] = QY >> 8 & 255
     }
 
-    function tp(pp, op, gp) {
-      pp[gp.offset++] = 255 & op, pp[gp.offset++] = op >> 8 & 255
+    function XY(YY, QY, bY) {
+      YY[bY.offset++] = 255 & QY, YY[bY.offset++] = QY >> 8 & 255
     }
 
-    function ep(pp, op, gp) {
-      pp[gp.offset++] = 255 & op, pp[gp.offset++] = op >> 8 & 255, pp[gp.offset++] = op >> 16 & 255, pp[gp.offset++] = op >> 24 & 255
+    function TY(YY, QY, bY) {
+      YY[bY.offset++] = 255 & QY, YY[bY.offset++] = QY >> 8 & 255, YY[bY.offset++] = QY >> 16 & 255, YY[bY.offset++] = QY >> 24 & 255
     }
 
-    function fp(pp, op, gp) {
-      const Zp = op >> 24,
-        Tp = op >> 16,
-        zp = op >> 8,
-        Op = op;
-      pp[gp.offset++] = 255 & Op, pp[gp.offset++] = 255 & zp, pp[gp.offset++] = 255 & Tp, pp[gp.offset++] = 255 & Zp
+    function RY(YY, QY, bY) {
+      const lY = QY >> 24,
+        HY = QY >> 16,
+        vY = QY >> 8,
+        qY = QY;
+      YY[bY.offset++] = 255 & qY, YY[bY.offset++] = 255 & vY, YY[bY.offset++] = 255 & HY, YY[bY.offset++] = 255 & lY
     }
 
-    function Kp(pp, op, gp) {
-      const Zp = Math.floor(op / Math.pow(2, 32));
-      fp(pp, op >>> 0, gp), fp(pp, Zp, gp)
+    function SY(YY, QY, bY) {
+      const lY = Math.floor(QY / Math.pow(2, 32));
+      RY(YY, QY >>> 0, bY), RY(YY, lY, bY)
     }
 
-    function Np(pp, op, gp) {
-      const Zp = op / Math.pow(2, 32) | 0;
-      fp(pp, op >>> 0, gp), fp(pp, Zp, gp)
+    function JY(YY, QY, bY) {
+      const lY = QY / Math.pow(2, 32) | 0;
+      RY(YY, QY >>> 0, bY), RY(YY, lY, bY)
     }
 
-    function po(pp, op, gp) {
-      Pp[0] = op, ep(pp, wp[0], gp)
+    function kY(YY, QY, bY) {
+      UY[0] = QY, TY(YY, EY[0], bY)
     }
 
-    function oo(pp, op, gp) {
-      Hp[0] = op, ep(pp, wp[0], gp), ep(pp, wp[1], gp)
+    function YQ(YY, QY, bY) {
+      NY[0] = QY, TY(YY, EY[0], bY), TY(YY, EY[1], bY)
     }
-    const go = {
-        int8: Ep,
-        uint8: function(pp, op, gp) {
-          pp[gp.offset++] = 255 & op
+    const QQ = {
+        int8: MY,
+        uint8: function(YY, QY, bY) {
+          YY[bY.offset++] = 255 & QY
         },
-        int16: hp,
-        uint16: tp,
-        int32: ep,
-        uint32: fp,
-        int64: Kp,
-        uint64: Np,
-        bigint64: function(pp, op, gp) {
-          Yp[0] = BigInt.asIntN(64, op), ep(pp, wp[0], gp), ep(pp, wp[1], gp)
+        int16: aY,
+        uint16: XY,
+        int32: TY,
+        uint32: RY,
+        int64: SY,
+        uint64: JY,
+        bigint64: function(YY, QY, bY) {
+          IY[0] = BigInt.asIntN(64, QY), TY(YY, EY[0], bY), TY(YY, EY[1], bY)
         },
-        biguint64: function(pp, op, gp) {
-          Yp[0] = BigInt.asIntN(64, op), ep(pp, wp[0], gp), ep(pp, wp[1], gp)
+        biguint64: function(YY, QY, bY) {
+          IY[0] = BigInt.asIntN(64, QY), TY(YY, EY[0], bY), TY(YY, EY[1], bY)
         },
-        float32: po,
-        float64: oo,
-        boolean: function(pp, op, gp) {
-          pp[gp.offset++] = op ? 1 : 0
+        float32: kY,
+        float64: YQ,
+        boolean: function(YY, QY, bY) {
+          YY[bY.offset++] = QY ? 1 : 0
         },
-        string: function(pp, op, gp) {
-          op || (op = "");
-          let Zp = xp(op, "utf8"),
-            Tp = 0;
-          if (Zp < 32) pp[gp.offset++] = 160 | Zp, Tp = 1;
-          else if (Zp < 256) pp[gp.offset++] = 217, pp[gp.offset++] = Zp, Tp = 2;
-          else if (Zp < 65536) pp[gp.offset++] = 218, tp(pp, Zp, gp), Tp = 3;
+        string: function(YY, QY, bY) {
+          QY || (QY = "");
+          let lY = sY(QY, "utf8"),
+            HY = 0;
+          if (lY < 32) YY[bY.offset++] = 160 | lY, HY = 1;
+          else if (lY < 256) YY[bY.offset++] = 217, YY[bY.offset++] = lY, HY = 2;
+          else if (lY < 65536) YY[bY.offset++] = 218, XY(YY, lY, bY), HY = 3;
           else {
-            if (!(Zp < 4294967296)) throw new Error("String too long");
-            pp[gp.offset++] = 219, fp(pp, Zp, gp), Tp = 5
+            if (!(lY < 4294967296)) throw new Error("String too long");
+            YY[bY.offset++] = 219, RY(YY, lY, bY), HY = 5
           }
-          return Qp(pp, op, gp), Tp + Zp
+          return nY(YY, QY, bY), HY + lY
         },
-        number: function pp(op, gp, Zp) {
-          return isNaN(gp) ? pp(op, 0, Zp) : isFinite(gp) ? gp !== (0 | gp) ? Math.abs(gp) <= 34028235e31 && (Pp[0] = gp, Math.abs(Math.abs(Pp[0]) - Math.abs(gp)) < 1e-4) ? (op[Zp.offset++] = 202, po(op, gp, Zp), 5) : (op[Zp.offset++] = 203, oo(op, gp, Zp), 9) : gp >= 0 ? gp < 128 ? (op[Zp.offset++] = 255 & gp, 1) : gp < 256 ? (op[Zp.offset++] = 204, op[Zp.offset++] = 255 & gp, 2) : gp < 65536 ? (op[Zp.offset++] = 205, tp(op, gp, Zp), 3) : gp < 4294967296 ? (op[Zp.offset++] = 206, fp(op, gp, Zp), 5) : (op[Zp.offset++] = 207, Np(op, gp, Zp), 9) : gp >= -32 ? (op[Zp.offset++] = 224 | gp + 32, 1) : gp >= -128 ? (op[Zp.offset++] = 208, Ep(op, gp, Zp), 2) : gp >= -32768 ? (op[Zp.offset++] = 209, hp(op, gp, Zp), 3) : gp >= -2147483648 ? (op[Zp.offset++] = 210, ep(op, gp, Zp), 5) : (op[Zp.offset++] = 211, Kp(op, gp, Zp), 9) : pp(op, gp > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, Zp)
+        number: function YY(QY, bY, lY) {
+          return isNaN(bY) ? YY(QY, 0, lY) : isFinite(bY) ? bY !== (0 | bY) ? Math.abs(bY) <= 34028235e31 && (UY[0] = bY, Math.abs(Math.abs(UY[0]) - Math.abs(bY)) < 1e-4) ? (QY[lY.offset++] = 202, kY(QY, bY, lY), 5) : (QY[lY.offset++] = 203, YQ(QY, bY, lY), 9) : bY >= 0 ? bY < 128 ? (QY[lY.offset++] = 255 & bY, 1) : bY < 256 ? (QY[lY.offset++] = 204, QY[lY.offset++] = 255 & bY, 2) : bY < 65536 ? (QY[lY.offset++] = 205, XY(QY, bY, lY), 3) : bY < 4294967296 ? (QY[lY.offset++] = 206, RY(QY, bY, lY), 5) : (QY[lY.offset++] = 207, JY(QY, bY, lY), 9) : bY >= -32 ? (QY[lY.offset++] = 224 | bY + 32, 1) : bY >= -128 ? (QY[lY.offset++] = 208, MY(QY, bY, lY), 2) : bY >= -32768 ? (QY[lY.offset++] = 209, aY(QY, bY, lY), 3) : bY >= -2147483648 ? (QY[lY.offset++] = 210, TY(QY, bY, lY), 5) : (QY[lY.offset++] = 211, SY(QY, bY, lY), 9) : YY(QY, bY > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, lY)
         },
-        utf8Write: Qp,
-        utf8Length: xp
+        utf8Write: nY,
+        utf8Length: sY
       },
-      Zo = new ArrayBuffer(8),
-      To = new Int32Array(Zo),
-      zo = new Float32Array(Zo),
-      Oo = new Float64Array(Zo),
-      Do = new BigUint64Array(Zo),
-      ao = new BigInt64Array(Zo);
+      bQ = new ArrayBuffer(8),
+      lQ = new Int32Array(bQ),
+      HQ = new Float32Array(bQ),
+      vQ = new Float64Array(bQ),
+      qQ = new BigUint64Array(bQ),
+      BQ = new BigInt64Array(bQ);
 
-    function Bo(pp, op, gp) {
-      gp > pp.length - op.offset && (gp = pp.length - op.offset);
-      for (var Zp = "", Tp = 0, zp = op.offset, Op = op.offset + gp; zp < Op; zp++) {
-        var Dp = pp[zp];
-        if (0 !== (128 & Dp))
-          if (192 !== (224 & Dp))
-            if (224 !== (240 & Dp)) {
-              if (240 !== (248 & Dp)) {
-                console.error("decode.utf8Read(): Invalid byte " + Dp + " at offset " + zp + ". Skip to end of string: " + (op.offset + gp));
+    function VQ(YY, QY, bY) {
+      bY > YY.length - QY.offset && (bY = YY.length - QY.offset);
+      for (var lY = "", HY = 0, vY = QY.offset, qY = QY.offset + bY; vY < qY; vY++) {
+        var BY = YY[vY];
+        if (0 !== (128 & BY))
+          if (192 !== (224 & BY))
+            if (224 !== (240 & BY)) {
+              if (240 !== (248 & BY)) {
+                console.error("decode.utf8Read(): Invalid byte " + BY + " at offset " + vY + ". Skip to end of string: " + (QY.offset + bY));
                 break
-              }(Tp = (7 & Dp) << 18 | (63 & pp[++zp]) << 12 | (63 & pp[++zp]) << 6 | 63 & pp[++zp]) >= 65536 ? (Tp -= 65536, Zp += String.fromCharCode(55296 + (Tp >>> 10), 56320 + (1023 & Tp))) : Zp += String.fromCharCode(Tp)
-            } else Zp += String.fromCharCode((15 & Dp) << 12 | (63 & pp[++zp]) << 6 | 63 & pp[++zp]);
-        else Zp += String.fromCharCode((31 & Dp) << 6 | 63 & pp[++zp]);
-        else Zp += String.fromCharCode(Dp)
+              }(HY = (7 & BY) << 18 | (63 & YY[++vY]) << 12 | (63 & YY[++vY]) << 6 | 63 & YY[++vY]) >= 65536 ? (HY -= 65536, lY += String.fromCharCode(55296 + (HY >>> 10), 56320 + (1023 & HY))) : lY += String.fromCharCode(HY)
+            } else lY += String.fromCharCode((15 & BY) << 12 | (63 & YY[++vY]) << 6 | 63 & YY[++vY]);
+        else lY += String.fromCharCode((31 & BY) << 6 | 63 & YY[++vY]);
+        else lY += String.fromCharCode(BY)
       }
-      return op.offset += gp, Zp
+      return QY.offset += bY, lY
     }
 
-    function Io(pp, op) {
-      return bo(pp, op) << 24 >> 24
+    function yQ(YY, QY) {
+      return pQ(YY, QY) << 24 >> 24
     }
 
-    function bo(pp, op) {
-      return pp[op.offset++]
+    function pQ(YY, QY) {
+      return YY[QY.offset++]
     }
 
-    function jo(pp, op) {
-      return qo(pp, op) << 16 >> 16
+    function ZQ(YY, QY) {
+      return fQ(YY, QY) << 16 >> 16
     }
 
-    function qo(pp, op) {
-      return pp[op.offset++] | pp[op.offset++] << 8
+    function fQ(YY, QY) {
+      return YY[QY.offset++] | YY[QY.offset++] << 8
     }
 
-    function Co(pp, op) {
-      return pp[op.offset++] | pp[op.offset++] << 8 | pp[op.offset++] << 16 | pp[op.offset++] << 24
+    function CQ(YY, QY) {
+      return YY[QY.offset++] | YY[QY.offset++] << 8 | YY[QY.offset++] << 16 | YY[QY.offset++] << 24
     }
 
-    function io(pp, op) {
-      return Co(pp, op) >>> 0
+    function oQ(YY, QY) {
+      return CQ(YY, QY) >>> 0
     }
 
-    function Uo(pp, op) {
-      return To[0] = Co(pp, op), zo[0]
+    function FQ(YY, QY) {
+      return lQ[0] = CQ(YY, QY), HQ[0]
     }
 
-    function ro(pp, op) {
-      return To[0] = Co(pp, op), To[1] = Co(pp, op), Oo[0]
+    function xQ(YY, QY) {
+      return lQ[0] = CQ(YY, QY), lQ[1] = CQ(YY, QY), vQ[0]
     }
 
-    function Vo(pp, op) {
-      const gp = io(pp, op);
-      return Co(pp, op) * Math.pow(2, 32) + gp
+    function KQ(YY, QY) {
+      const bY = oQ(YY, QY);
+      return CQ(YY, QY) * Math.pow(2, 32) + bY
     }
 
-    function vo(pp, op) {
-      const gp = io(pp, op);
-      return io(pp, op) * Math.pow(2, 32) + gp
+    function eQ(YY, QY) {
+      const bY = oQ(YY, QY);
+      return oQ(YY, QY) * Math.pow(2, 32) + bY
     }
-    const So = {
-        utf8Read: Bo,
-        int8: Io,
-        uint8: bo,
-        int16: jo,
-        uint16: qo,
-        int32: Co,
-        uint32: io,
-        float32: Uo,
-        float64: ro,
-        int64: Vo,
-        uint64: vo,
-        bigint64: function(pp, op) {
-          return To[0] = Co(pp, op), To[1] = Co(pp, op), ao[0]
+    const DQ = {
+        utf8Read: VQ,
+        int8: yQ,
+        uint8: pQ,
+        int16: ZQ,
+        uint16: fQ,
+        int32: CQ,
+        uint32: oQ,
+        float32: FQ,
+        float64: xQ,
+        int64: KQ,
+        uint64: eQ,
+        bigint64: function(YY, QY) {
+          return lQ[0] = CQ(YY, QY), lQ[1] = CQ(YY, QY), BQ[0]
         },
-        biguint64: function(pp, op) {
-          return To[0] = Co(pp, op), To[1] = Co(pp, op), Do[0]
+        biguint64: function(YY, QY) {
+          return lQ[0] = CQ(YY, QY), lQ[1] = CQ(YY, QY), qQ[0]
         },
-        boolean: function(pp, op) {
-          return bo(pp, op) > 0
+        boolean: function(YY, QY) {
+          return pQ(YY, QY) > 0
         },
-        string: function(pp, op) {
-          const gp = pp[op.offset++];
-          let Zp;
-          return gp < 192 ? Zp = 31 & gp : 217 === gp ? Zp = bo(pp, op) : 218 === gp ? Zp = qo(pp, op) : 219 === gp && (Zp = io(pp, op)), Bo(pp, op, Zp)
+        string: function(YY, QY) {
+          const bY = YY[QY.offset++];
+          let lY;
+          return bY < 192 ? lY = 31 & bY : 217 === bY ? lY = pQ(YY, QY) : 218 === bY ? lY = fQ(YY, QY) : 219 === bY && (lY = oQ(YY, QY)), VQ(YY, QY, lY)
         },
-        number: function(pp, op) {
-          const gp = pp[op.offset++];
-          return gp < 128 ? gp : 202 === gp ? Uo(pp, op) : 203 === gp ? ro(pp, op) : 204 === gp ? bo(pp, op) : 205 === gp ? qo(pp, op) : 206 === gp ? io(pp, op) : 207 === gp ? vo(pp, op) : 208 === gp ? Io(pp, op) : 209 === gp ? jo(pp, op) : 210 === gp ? Co(pp, op) : 211 === gp ? Vo(pp, op) : gp > 223 ? -1 * (255 - gp + 1) : void 0
+        number: function(YY, QY) {
+          const bY = YY[QY.offset++];
+          return bY < 128 ? bY : 202 === bY ? FQ(YY, QY) : 203 === bY ? xQ(YY, QY) : 204 === bY ? pQ(YY, QY) : 205 === bY ? fQ(YY, QY) : 206 === bY ? oQ(YY, QY) : 207 === bY ? eQ(YY, QY) : 208 === bY ? yQ(YY, QY) : 209 === bY ? ZQ(YY, QY) : 210 === bY ? CQ(YY, QY) : 211 === bY ? KQ(YY, QY) : bY > 223 ? -1 * (255 - bY + 1) : void 0
         },
-        stringCheck: function(pp, op) {
-          const gp = pp[op.offset];
-          return gp < 192 && gp > 160 || 217 === gp || 218 === gp || 219 === gp
+        stringCheck: function(YY, QY) {
+          const bY = YY[QY.offset];
+          return bY < 192 && bY > 160 || 217 === bY || 218 === bY || 219 === bY
         }
       },
-      Ro = {},
-      Fo = new Map;
+      GQ = {},
+      AQ = new Map;
 
-    function Ao(pp, op) {
-      op.constructor && (Object.prototype.hasOwnProperty.call(op, "constructor") && null == op.constructor[Symbol.metadata] && zp(op.constructor), Fo.set(op.constructor, pp), Ro[pp] = op), op.encode && (go[pp] = op.encode), op.decode && (So[pp] = op.decode)
+    function LQ(YY, QY) {
+      QY.constructor && (Object.prototype.hasOwnProperty.call(QY, "constructor") && null == QY.constructor[Symbol.metadata] && vY(QY.constructor), AQ.set(QY.constructor, YY), GQ[YY] = QY), QY.encode && (QQ[YY] = QY.encode), QY.decode && (DQ[YY] = QY.decode)
     }
 
-    function yo(pp) {
-      for (const op in pp) Ao(op, pp[op]);
-      return pp => RZ(pp)
+    function mQ(YY) {
+      for (const QY in YY) LQ(QY, YY[QY]);
+      return YY => Gl(YY)
     }
-    const so = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const PQ = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function Jo() {
+    function rQ() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2450,160 +2450,160 @@ export const modules = {
       }
     }
 
-    function Lo(pp) {
-      return pp._stream ??= Jo()
+    function jQ(YY) {
+      return YY._stream ??= rQ()
     }
 
-    function ko(pp, op, gp) {
-      0 === op.activeViews.size && Lo(pp).broadcastPending.add(gp)
+    function cQ(YY, QY, bY) {
+      0 === QY.activeViews.size && jQ(YY).broadcastPending.add(bY)
     }
 
-    function Mo(pp, op, gp, Zp) {
-      const zp = pp._stream;
-      if (void 0 === zp) return !0;
-      let Op = !1;
-      return zp.broadcastPending.delete(Zp) ? Op = !0 : zp.sentBroadcast.delete(Zp) && zp.broadcastDeletes.add(Zp), op.forEachActiveView((pp => {
-        const op = zp.pendingByView.get(pp.id);
-        if (op?.has(Zp)) return op.delete(Zp), void(Op = !0);
-        const Dp = zp.sentByView.get(pp.id);
-        if (Dp?.has(Zp)) {
-          Dp.delete(Zp);
-          let op = pp.changes.get(gp);
-          void 0 === op && (op = new Map, pp.changes.set(gp, op)), op.set(Zp, Tp.DELETE)
+    function hQ(YY, QY, bY, lY) {
+      const vY = YY._stream;
+      if (void 0 === vY) return !0;
+      let qY = !1;
+      return vY.broadcastPending.delete(lY) ? qY = !0 : vY.sentBroadcast.delete(lY) && vY.broadcastDeletes.add(lY), QY.forEachActiveView((YY => {
+        const QY = vY.pendingByView.get(YY.id);
+        if (QY?.has(lY)) return QY.delete(lY), void(qY = !0);
+        const BY = vY.sentByView.get(YY.id);
+        if (BY?.has(lY)) {
+          BY.delete(lY);
+          let QY = YY.changes.get(bY);
+          void 0 === QY && (QY = new Map, YY.changes.set(bY, QY)), QY.set(lY, HY.DELETE)
         }
-      })), Op
+      })), qY
     }
 
-    function no(pp, op) {
-      const gp = pp._stream?.pendingByView;
-      if (void 0 === gp) return !1;
-      for (const [Zp, Tp] of gp)
-        if (Tp.size > 0 && void 0 !== op.activeViews.get(Zp)?.deref()) return !0;
+    function wQ(YY, QY) {
+      const bY = YY._stream?.pendingByView;
+      if (void 0 === bY) return !1;
+      for (const [lY, HY] of bY)
+        if (HY.size > 0 && void 0 !== QY.activeViews.get(lY)?.deref()) return !0;
       return !1
     }
 
-    function Xo(pp) {
-      const op = pp._stream;
-      return void 0 !== op && (op.broadcastPending.size > 0 || op.broadcastDeletes.size > 0)
+    function dQ(YY) {
+      const QY = YY._stream;
+      return void 0 !== QY && (QY.broadcastPending.size > 0 || QY.broadcastDeletes.size > 0)
     }
 
-    function mo(pp, op, gp) {
-      const Zp = Lo(pp);
-      let Tp = Zp.pendingByView.get(op);
-      void 0 === Tp && (Tp = new Set, Zp.pendingByView.set(op, Tp)), Tp.add(gp)
+    function gQ(YY, QY, bY) {
+      const lY = jQ(YY);
+      let HY = lY.pendingByView.get(QY);
+      void 0 === HY && (HY = new Set, lY.pendingByView.set(QY, HY)), HY.add(bY)
     }
 
-    function Wo(pp, op) {
-      const gp = pp._stream;
-      void 0 !== gp && (gp.pendingByView.delete(op), gp.sentByView.delete(op), gp.priorityByView?.delete(op))
+    function zQ(YY, QY) {
+      const bY = YY._stream;
+      void 0 !== bY && (bY.pendingByView.delete(QY), bY.sentByView.delete(QY), bY.priorityByView?.delete(QY))
     }
-    const co = {
+    const iQ = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function Go(pp) {
-      if (null == pp || "object" !== typeof pp) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function uQ(YY) {
+      if (null == YY || "object" !== typeof YY) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: op,
-        max: gp
-      } = pp;
-      if ("number" !== typeof op || "number" !== typeof gp || !(gp > op) || !Number.isFinite(op) || !Number.isFinite(gp)) throw new Error(`t.quantized(): require finite min < max (got min=${op}, max=${gp}).`);
-      const Zp = pp.bits ?? 16;
-      if (8 !== Zp && 16 !== Zp && 32 !== Zp) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${Zp}).`);
-      const Tp = pp.mode ?? "clamp";
-      if ("clamp" !== Tp && "wrap" !== Tp) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(Tp)}).`);
-      const zp = "wrap" === Tp,
-        Op = Math.pow(2, Zp);
+        min: QY,
+        max: bY
+      } = YY;
+      if ("number" !== typeof QY || "number" !== typeof bY || !(bY > QY) || !Number.isFinite(QY) || !Number.isFinite(bY)) throw new Error(`t.quantized(): require finite min < max (got min=${QY}, max=${bY}).`);
+      const lY = YY.bits ?? 16;
+      if (8 !== lY && 16 !== lY && 32 !== lY) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${lY}).`);
+      const HY = YY.mode ?? "clamp";
+      if ("clamp" !== HY && "wrap" !== HY) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(HY)}).`);
+      const vY = "wrap" === HY,
+        qY = Math.pow(2, lY);
       return {
-        min: op,
-        max: gp,
-        bits: Zp,
-        wrap: zp,
-        wire: co[Zp],
-        range: gp - op,
-        span: zp ? Op : op === -gp ? Op - 2 : Op - 1
+        min: QY,
+        max: bY,
+        bits: lY,
+        wrap: vY,
+        wire: iQ[lY],
+        range: bY - QY,
+        span: vY ? qY : QY === -bY ? qY - 2 : qY - 1
       }
     }
 
-    function wo(pp) {
-      return null !== pp && "object" === typeof pp && void 0 !== pp.quantized
+    function OQ(YY) {
+      return null !== YY && "object" === typeof YY && void 0 !== YY.quantized
     }
 
-    function Po(pp, op) {
-      if (pp.wrap) {
-        if (!Number.isFinite(op)) return 0;
-        const gp = pp.range;
-        let Zp = (op - pp.min) % gp;
-        Zp < 0 && (Zp += gp);
-        const Tp = pp.span;
-        return Math.floor(Zp / gp * Tp + .5) % Tp
+    function WQ(YY, QY) {
+      if (YY.wrap) {
+        if (!Number.isFinite(QY)) return 0;
+        const bY = YY.range;
+        let lY = (QY - YY.min) % bY;
+        lY < 0 && (lY += bY);
+        const HY = YY.span;
+        return Math.floor(lY / bY * HY + .5) % HY
       }
-      if (op !== op) return 0;
-      const gp = op < pp.min ? pp.min : op > pp.max ? pp.max : op;
-      return Math.floor((gp - pp.min) / pp.range * pp.span + .5)
+      if (QY !== QY) return 0;
+      const bY = QY < YY.min ? YY.min : QY > YY.max ? YY.max : QY;
+      return Math.floor((bY - YY.min) / YY.range * YY.span + .5)
     }
 
-    function Ho(pp, op) {
-      return pp.min + op / pp.span * pp.range
+    function tQ(YY, QY) {
+      return YY.min + QY / YY.span * YY.range
     }
 
-    function uo(pp) {
-      const op = go[pp.wire];
-      return (gp, Zp, Tp) => op(gp, Po(pp, Zp), Tp)
+    function EQ(YY) {
+      const QY = QQ[YY.wire];
+      return (bY, lY, HY) => QY(bY, WQ(YY, lY), HY)
     }
-    class Yo {
+    class UQ {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(pp) {
-        const op = Object.getPrototypeOf(pp);
-        if (op !== MZ) {
-          let gp = Yo.inheritedTypes.get(op);
-          gp || (gp = new Set, Yo.inheritedTypes.set(op, gp)), gp.add(pp)
+      static register(YY) {
+        const QY = Object.getPrototypeOf(YY);
+        if (QY !== hl) {
+          let bY = UQ.inheritedTypes.get(QY);
+          bY || (bY = new Set, UQ.inheritedTypes.set(QY, bY)), bY.add(YY)
         }
       }
-      static cache(pp) {
-        let op = Yo.cachedContexts.get(pp);
-        return op || (op = new Yo(pp), Yo.cachedContexts.set(pp, op)), op
+      static cache(YY) {
+        let QY = UQ.cachedContexts.get(YY);
+        return QY || (QY = new UQ(YY), UQ.cachedContexts.set(YY, QY)), QY
       }
-      constructor(pp) {
-        pp && this.discoverTypes(pp)
+      constructor(YY) {
+        YY && this.discoverTypes(YY)
       }
-      has(pp) {
-        return this.schemas.has(pp)
+      has(YY) {
+        return this.schemas.has(YY)
       }
-      get(pp) {
-        return this.types[pp]
+      get(YY) {
+        return this.types[YY]
       }
-      add(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(pp) && (this.types[op] = pp, null == pp[Symbol.metadata] && fo.initialize(pp), this.schemas.set(pp, op), !0)
+      add(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(YY) && (this.types[QY] = YY, null == YY[Symbol.metadata] && XQ.initialize(YY), this.schemas.set(YY, QY), !0)
       }
-      getTypeId(pp) {
-        return this.schemas.get(pp)
+      getTypeId(YY) {
+        return this.schemas.get(YY)
       }
-      discoverTypes(pp) {
-        if (!this.add(pp)) return;
-        Yo.inheritedTypes.get(pp)?.forEach((pp => {
-          this.discoverTypes(pp)
+      discoverTypes(YY) {
+        if (!this.add(YY)) return;
+        UQ.inheritedTypes.get(YY)?.forEach((YY => {
+          this.discoverTypes(YY)
         }));
-        let op = pp;
+        let QY = YY;
         for (;
-          (op = Object.getPrototypeOf(op)) && op !== MZ && op !== Function.prototype;) this.discoverTypes(op);
-        const gp = pp[Symbol.metadata];
-        (gp[Jp] || gp[mp]) && (this.hasFilters = !0);
-        for (const Zp in gp) {
-          const pp = gp[Zp].type;
-          if ("string" !== typeof pp && !wo(pp))
-            if ("function" === typeof pp) this.discoverTypes(pp);
+          (QY = Object.getPrototypeOf(QY)) && QY !== hl && QY !== Function.prototype;) this.discoverTypes(QY);
+        const bY = YY[Symbol.metadata];
+        (bY[hY] || bY[uY]) && (this.hasFilters = !0);
+        for (const lY in bY) {
+          const YY = bY[lY].type;
+          if ("string" !== typeof YY && !OQ(YY))
+            if ("function" === typeof YY) this.discoverTypes(YY);
             else {
-              const op = Object.values(pp)[0];
-              if ("string" === typeof op) continue;
-              this.discoverTypes(op)
+              const QY = Object.values(YY)[0];
+              if ("string" === typeof QY) continue;
+              this.discoverTypes(QY)
             }
         }
       }
@@ -2612,303 +2612,303 @@ export const modules = {
       }
     }
 
-    function xo(pp) {
-      const op = Eo(pp);
-      return op ? {
-        complexTypeKlass: Ro[op],
-        childType: pp[op]
+    function NQ(YY) {
+      const QY = sQ(YY);
+      return QY ? {
+        complexTypeKlass: GQ[QY],
+        childType: YY[QY]
       } : {
         complexTypeKlass: !1,
-        childType: pp
+        childType: YY
       }
     }
 
-    function Qo(pp, op) {
-      const gp = ho(pp),
-        Zp = Eo(gp),
-        Tp = Zp && Eo(gp[Zp]);
-      if (Tp) throw new Error(`${op?`${op}: `:""}@colyseus/schema: nested collections are not supported ("${Zp}" of "${Tp}"). Collections can only hold primitive types or Schema classes, wrap the inner ${Tp} in a Schema class.`);
-      return gp
+    function IQ(YY, QY) {
+      const bY = nQ(YY),
+        lY = sQ(bY),
+        HY = lY && sQ(bY[lY]);
+      if (HY) throw new Error(`${QY?`${QY}: `:""}@colyseus/schema: nested collections are not supported ("${lY}" of "${HY}"). Collections can only hold primitive types or Schema classes, wrap the inner ${HY} in a Schema class.`);
+      return bY
     }
 
-    function Eo(pp) {
-      return "object" === typeof pp && null !== pp ? Object.keys(pp).find((pp => void 0 !== Ro[pp])) : void 0
+    function sQ(YY) {
+      return "object" === typeof YY && null !== YY ? Object.keys(YY).find((YY => void 0 !== GQ[YY])) : void 0
     }
 
-    function ho(pp) {
-      if ("object" !== typeof pp || null === pp) return pp;
-      if (Array.isArray(pp)) return {
-        array: ho(pp[0])
+    function nQ(YY) {
+      if ("object" !== typeof YY || null === YY) return YY;
+      if (Array.isArray(YY)) return {
+        array: nQ(YY[0])
       };
-      const op = function(pp) {
-        const op = Object.keys(pp),
-          gp = op.filter((pp => /\d+/.test(pp)));
-        if (gp.length > 0 && gp.length === op.length / 2 && pp[pp[gp[0]]] == gp[0]) return "number";
-        if (op.length > 0 && op.every((op => pp[op] === op))) return "string"
-      }(pp);
-      if (op) return op;
-      if (wo(pp)) return "string" === typeof pp.quantized.wire ? pp : {
-        quantized: Go(pp.quantized)
+      const QY = function(YY) {
+        const QY = Object.keys(YY),
+          bY = QY.filter((YY => /\d+/.test(YY)));
+        if (bY.length > 0 && bY.length === QY.length / 2 && YY[YY[bY[0]]] == bY[0]) return "number";
+        if (QY.length > 0 && QY.every((QY => YY[QY] === QY))) return "string"
+      }(YY);
+      if (QY) return QY;
+      if (OQ(YY)) return "string" === typeof YY.quantized.wire ? YY : {
+        quantized: uQ(YY.quantized)
       };
-      if (void 0 !== pp.type) return ho(pp.type);
-      const gp = Eo(pp);
-      return gp && (pp[gp] = ho(pp[gp])), pp
+      if (void 0 !== YY.type) return nQ(YY.type);
+      const bY = sQ(YY);
+      return bY && (YY[bY] = nQ(YY[bY])), YY
     }
-    const to = [sp, kp, Mp, np, Xp, mp, Ap];
+    const MQ = [cY, dY, gY, zY, iY, uY, rY];
 
-    function eo(pp, op, gp) {
-      pp[op] || Object.defineProperty(pp, op, {
+    function aQ(YY, QY, bY) {
+      YY[QY] || Object.defineProperty(YY, QY, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), pp[op].push(gp)
+      }), YY[QY].push(bY)
     }
-    const fo = {
-        addField(pp, op, gp, Zp, Tp) {
-          if (op >= 63) throw new Error(`Can't define field '${gp}'.\nSchema instances may only have up to 63 fields.`);
-          pp[op] = Object.assign(pp[op] || {}, {
-            type: Zp,
-            index: op,
-            name: gp
-          }), Object.defineProperty(pp, Rp, {
-            value: pp[Rp] || {},
+    const XQ = {
+        addField(YY, QY, bY, lY, HY) {
+          if (QY >= 63) throw new Error(`Can't define field '${bY}'.\nSchema instances may only have up to 63 fields.`);
+          YY[QY] = Object.assign(YY[QY] || {}, {
+            type: lY,
+            index: QY,
+            name: bY
+          }), Object.defineProperty(YY, mY, {
+            value: YY[mY] || {},
             enumerable: !1,
             configurable: !0
-          }), pp[Rp][gp] = Tp || {
+          }), YY[mY][bY] = HY || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(pp, yp, {
-            value: op,
+          }, Object.defineProperty(YY, jY, {
+            value: QY,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(pp, gp, {
-            value: op,
+          }), Object.defineProperty(YY, bY, {
+            value: QY,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof pp[op].type || wo(pp[op].type) || (void 0 === pp[sp] && Object.defineProperty(pp, sp, {
+          }), "string" === typeof YY[QY].type || OQ(YY[QY].type) || (void 0 === YY[cY] && Object.defineProperty(YY, cY, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), pp[sp].push(op));
-          const zp = pp[op].type;
-          if (zp && "object" === typeof zp && void 0 !== zp.stream) {
-            if (void 0 !== zp.array) throw new Error(so);
-            pp[op].stream = !0, pp[mp] || Object.defineProperty(pp, mp, {
+          }), YY[cY].push(QY));
+          const vY = YY[QY].type;
+          if (vY && "object" === typeof vY && void 0 !== vY.stream) {
+            if (void 0 !== vY.array) throw new Error(PQ);
+            YY[QY].stream = !0, YY[uY] || Object.defineProperty(YY, uY, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), pp[mp].includes(op) || pp[mp].push(op);
-            const Tp = Zp?.priority;
-            "function" === typeof Tp && fo.setStreamPriority(pp, gp, Tp)
+            }), YY[uY].includes(QY) || YY[uY].push(QY);
+            const HY = lY?.priority;
+            "function" === typeof HY && XQ.setStreamPriority(YY, bY, HY)
           }
         },
-        setTag(pp, op, gp) {
-          const Zp = pp[op];
-          if (pp[Zp].tag = gp, pp[Jp] || (Object.defineProperty(pp, Jp, {
+        setTag(YY, QY, bY) {
+          const lY = YY[QY];
+          if (YY[lY].tag = bY, YY[hY] || (Object.defineProperty(YY, hY, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(pp, Lp, {
+            }), Object.defineProperty(YY, wY, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), pp[Jp].push(Zp), gp < 0) pp[Lp][gp] || (pp[Lp][gp] = []), pp[Lp][gp].push(Zp);
+            })), YY[hY].push(lY), bY < 0) YY[wY][bY] || (YY[wY][bY] = []), YY[wY][bY].push(lY);
           else
-            for (let Tp = gp; Tp > 0; Tp &= Tp - 1) {
-              const op = Tp & -Tp;
-              pp[Lp][op] || (pp[Lp][op] = []), pp[Lp][op].push(Zp)
+            for (let HY = bY; HY > 0; HY &= HY - 1) {
+              const QY = HY & -HY;
+              YY[wY][QY] || (YY[wY][QY] = []), YY[wY][QY].push(lY)
             }
         },
-        setUnreliable(pp, op) {
-          const gp = pp[op];
-          if ("string" !== typeof pp[gp].type) throw new Error(`@unreliable cannot be applied to ref-type field "${op}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          pp[gp].unreliable = !0, pp[kp] || Object.defineProperty(pp, kp, {
+        setUnreliable(YY, QY) {
+          const bY = YY[QY];
+          if ("string" !== typeof YY[bY].type) throw new Error(`@unreliable cannot be applied to ref-type field "${QY}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          YY[bY].unreliable = !0, YY[dY] || Object.defineProperty(YY, dY, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), pp[kp].push(gp)
+          }), YY[dY].push(bY)
         },
-        setPatchOnly(pp, op) {
-          const gp = pp[op];
-          if (pp[gp].fullStateOnly) throw new Error(`field "${op}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          pp[gp].patchOnly = !0, eo(pp, Mp, gp), eo(pp, np, gp)
+        setPatchOnly(YY, QY) {
+          const bY = YY[QY];
+          if (YY[bY].fullStateOnly) throw new Error(`field "${QY}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          YY[bY].patchOnly = !0, aQ(YY, gY, bY), aQ(YY, zY, bY)
         },
-        setDeprecated(pp, op) {
-          const gp = pp[op];
-          pp[gp].deprecated = !0, eo(pp, np, gp), Object.defineProperty(pp, gp, {
-            value: pp[gp],
+        setDeprecated(YY, QY) {
+          const bY = YY[QY];
+          YY[bY].deprecated = !0, aQ(YY, zY, bY), Object.defineProperty(YY, bY, {
+            value: YY[bY],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(pp, op) {
-          const gp = pp[op];
-          if (pp[gp].patchOnly) throw new Error(`field "${op}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          pp[gp].fullStateOnly = !0, eo(pp, Xp, gp)
+        setFullStateOnly(YY, QY) {
+          const bY = YY[QY];
+          if (YY[bY].patchOnly) throw new Error(`field "${QY}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          YY[bY].fullStateOnly = !0, aQ(YY, iY, bY)
         },
-        setStream(pp, op) {
-          const gp = pp[op];
-          pp[gp].stream = !0, pp[mp] || Object.defineProperty(pp, mp, {
+        setStream(YY, QY) {
+          const bY = YY[QY];
+          YY[bY].stream = !0, YY[uY] || Object.defineProperty(YY, uY, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), pp[mp].push(gp)
+          }), YY[uY].push(bY)
         },
-        setStreamPriority(pp, op, gp) {
-          const Zp = pp[op];
-          pp[Wp] || Object.defineProperty(pp, Wp, {
+        setStreamPriority(YY, QY, bY) {
+          const lY = YY[QY];
+          YY[OY] || Object.defineProperty(YY, OY, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), pp[Wp][Zp] = gp
+          }), YY[OY][lY] = bY
         },
-        getStreamPriority: (pp, op) => pp?.[Wp]?.[op],
-        defineField(pp, op, gp, Zp, Tp) {
-          const zp = Qo(Tp, `${pp.name}.${Zp}`),
+        getStreamPriority: (YY, QY) => YY?.[OY]?.[QY],
+        defineField(YY, QY, bY, lY, HY) {
+          const vY = IQ(HY, `${YY.name}.${lY}`),
             {
-              complexTypeKlass: Op,
-              childType: Dp
-            } = xo(zp);
-          fo.addField(op, gp, Zp, zp, AZ(Zp, gp, Dp, Op)), op[Rp][Zp] && Object.defineProperty(pp.prototype, Zp, op[Rp][Zp]), ("string" === typeof zp || wo(zp)) && (op[Ap] || Object.defineProperty(op, Ap, {
+              complexTypeKlass: qY,
+              childType: BY
+            } = NQ(vY);
+          XQ.addField(QY, bY, lY, vY, Ll(lY, bY, BY, qY)), QY[mY][lY] && Object.defineProperty(YY.prototype, lY, QY[mY][lY]), ("string" === typeof vY || OQ(vY)) && (QY[rY] || Object.defineProperty(QY, rY, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), op[Ap][gp] = "string" === typeof zp ? go[zp] : uo(zp.quantized))
+          }), QY[rY][bY] = "string" === typeof vY ? QQ[vY] : EQ(vY.quantized))
         },
-        setFields(pp, op) {
-          const gp = pp.prototype.constructor;
-          Yo.register(gp);
-          const Zp = Object.getPrototypeOf(gp),
-            Tp = Zp && Zp[Symbol.metadata],
-            zp = fo.initialize(gp);
-          gp[ap] || (gp[ap] = MZ[ap]), gp[Bp] || (gp[Bp] = MZ[Bp]), gp[Ip] || (gp[Ip] = MZ[Ip]), gp.prototype.toJSON || (gp.prototype.toJSON = MZ.prototype.toJSON);
-          let Op = zp[yp] ?? (Tp && Tp[yp]) ?? -1;
-          Op++, zp[Ap] || Object.defineProperty(zp, Ap, {
-            value: Tp?.[Ap] ? [...Tp[Ap]] : [],
+        setFields(YY, QY) {
+          const bY = YY.prototype.constructor;
+          UQ.register(bY);
+          const lY = Object.getPrototypeOf(bY),
+            HY = lY && lY[Symbol.metadata],
+            vY = XQ.initialize(bY);
+          bY[VY] || (bY[VY] = hl[VY]), bY[yY] || (bY[yY] = hl[yY]), bY[pY] || (bY[pY] = hl[pY]), bY.prototype.toJSON || (bY.prototype.toJSON = hl.prototype.toJSON);
+          let qY = vY[jY] ?? (HY && HY[jY]) ?? -1;
+          qY++, vY[rY] || Object.defineProperty(vY, rY, {
+            value: HY?.[rY] ? [...HY[rY]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const Dp in op) {
-            if (void 0 !== zp[Dp]) throw new Error(`@colyseus/schema: Duplicate '${Dp}' definition on '${gp.name||"(anonymous)"}'.`);
-            fo.defineField(gp, zp, Op, Dp, op[Dp]), Op++
+          for (const BY in QY) {
+            if (void 0 !== vY[BY]) throw new Error(`@colyseus/schema: Duplicate '${BY}' definition on '${bY.name||"(anonymous)"}'.`);
+            XQ.defineField(bY, vY, qY, BY, QY[BY]), qY++
           }
-          return pp
+          return YY
         },
-        isDeprecated: (pp, op) => !0 === pp[op].deprecated,
-        initialize(pp) {
-          const op = Object.getPrototypeOf(pp),
-            gp = op[Symbol.metadata];
-          let Zp = pp[Symbol.metadata] ?? Object.create(null);
-          if (op !== MZ && Zp === gp && (Zp = Object.create(null), gp)) {
-            Object.setPrototypeOf(Zp, gp), Object.defineProperty(Zp, yp, {
-              value: gp[yp],
+        isDeprecated: (YY, QY) => !0 === YY[QY].deprecated,
+        initialize(YY) {
+          const QY = Object.getPrototypeOf(YY),
+            bY = QY[Symbol.metadata];
+          let lY = YY[Symbol.metadata] ?? Object.create(null);
+          if (QY !== hl && lY === bY && (lY = Object.create(null), bY)) {
+            Object.setPrototypeOf(lY, bY), Object.defineProperty(lY, jY, {
+              value: bY[jY],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== gp[Jp] && (Object.defineProperty(Zp, Jp, {
-              value: [...gp[Jp]],
+            }), void 0 !== bY[hY] && (Object.defineProperty(lY, hY, {
+              value: [...bY[hY]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(Zp, Lp, {
+            }), Object.defineProperty(lY, wY, {
               value: {
-                ...gp[Lp]
+                ...bY[wY]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const pp of to) {
-              const op = gp[pp];
-              void 0 !== op && Object.defineProperty(Zp, pp, {
-                value: [...op],
+            for (const YY of MQ) {
+              const QY = bY[YY];
+              void 0 !== QY && Object.defineProperty(lY, YY, {
+                value: [...QY],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(Zp, Rp, {
+            Object.defineProperty(lY, mY, {
               value: {
-                ...gp[Rp]
+                ...bY[mY]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(pp, Symbol.metadata, {
-            value: Zp,
+          return Object.defineProperty(YY, Symbol.metadata, {
+            value: lY,
             writable: !1,
             configurable: !0
-          }), Zp
+          }), lY
         },
-        isValidInstance: pp => pp.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(pp.constructor[Symbol.metadata], yp),
-        getFields(pp) {
-          const op = pp[Symbol.metadata],
-            gp = {};
-          for (let Zp = 0; Zp <= op[yp]; Zp++) gp[op[Zp].name] = op[Zp].type;
-          return gp
+        isValidInstance: YY => YY.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(YY.constructor[Symbol.metadata], jY),
+        getFields(YY) {
+          const QY = YY[Symbol.metadata],
+            bY = {};
+          for (let lY = 0; lY <= QY[jY]; lY++) bY[QY[lY].name] = QY[lY].type;
+          return bY
         },
-        hasViewTagAtIndex: (pp, op) => pp?.[Jp]?.includes(op),
-        hasUnreliableAtIndex: (pp, op) => pp?.[kp]?.includes(op),
-        hasPatchOnlyAtIndex: (pp, op) => pp?.[Mp]?.includes(op),
-        hasFullStateOnlyAtIndex: (pp, op) => pp?.[Xp]?.includes(op),
-        hasStreamAtIndex: (pp, op) => pp?.[mp]?.includes(op)
+        hasViewTagAtIndex: (YY, QY) => YY?.[hY]?.includes(QY),
+        hasUnreliableAtIndex: (YY, QY) => YY?.[dY]?.includes(QY),
+        hasPatchOnlyAtIndex: (YY, QY) => YY?.[gY]?.includes(QY),
+        hasFullStateOnlyAtIndex: (YY, QY) => YY?.[iY]?.includes(QY),
+        hasStreamAtIndex: (YY, QY) => YY?.[uY]?.includes(QY)
       },
-      Ko = (pp, op, gp) => pp(op, gp);
-    class No {
+      TQ = (YY, QY, bY) => YY(QY, bY);
+    class RQ {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(pp) {
-        this.ops = new Uint8Array(Math.max(pp + 1, 1))
+      constructor(YY) {
+        this.ops = new Uint8Array(Math.max(YY + 1, 1))
       }
-      record(pp, op) {
-        const gp = this.ops[pp];
-        0 === gp ? this.ops[pp] = op : (gp === Tp.DELETE || gp === Tp.ADD && op === Tp.DELETE_AND_ADD) && (this.ops[pp] = Tp.DELETE_AND_ADD), pp < 32 ? this.dirtyLow |= 1 << pp : this.dirtyHigh |= 1 << pp - 32
+      record(YY, QY) {
+        const bY = this.ops[YY];
+        0 === bY ? this.ops[YY] = QY : (bY === HY.DELETE || bY === HY.ADD && QY === HY.DELETE_AND_ADD) && (this.ops[YY] = HY.DELETE_AND_ADD), YY < 32 ? this.dirtyLow |= 1 << YY : this.dirtyHigh |= 1 << YY - 32
       }
-      recordDelete(pp, op) {
-        this.ops[pp] = op, pp < 32 ? this.dirtyLow |= 1 << pp : this.dirtyHigh |= 1 << pp - 32
+      recordDelete(YY, QY) {
+        this.ops[YY] = QY, YY < 32 ? this.dirtyLow |= 1 << YY : this.dirtyHigh |= 1 << YY - 32
       }
-      recordRaw(pp, op) {
-        this.record(pp, op)
+      recordRaw(YY, QY) {
+        this.record(YY, QY)
       }
-      operationAt(pp) {
-        const op = this.ops[pp];
-        return 0 === op ? void 0 : op
+      operationAt(YY) {
+        const QY = this.ops[YY];
+        return 0 === QY ? void 0 : QY
       }
-      setOperationAt(pp, op) {
-        this.ops[pp] = op
+      setOperationAt(YY, QY) {
+        this.ops[YY] = QY
       }
-      forEach(pp) {
-        this.forEachWithCtx(pp, Ko)
+      forEach(YY) {
+        this.forEachWithCtx(YY, TQ)
       }
-      forEachWithCtx(pp, op) {
-        let gp = this.dirtyLow,
-          Zp = this.dirtyHigh;
-        const Tp = this.ops;
-        for (; 0 !== gp;) {
-          const Zp = gp & -gp,
-            zp = 31 - Math.clz32(Zp);
-          gp ^= Zp, op(pp, zp, Tp[zp])
+      forEachWithCtx(YY, QY) {
+        let bY = this.dirtyLow,
+          lY = this.dirtyHigh;
+        const HY = this.ops;
+        for (; 0 !== bY;) {
+          const lY = bY & -bY,
+            vY = 31 - Math.clz32(lY);
+          bY ^= lY, QY(YY, vY, HY[vY])
         }
-        for (; 0 !== Zp;) {
-          const gp = Zp & -Zp,
-            zp = 31 - Math.clz32(gp) + 32;
-          Zp ^= gp, op(pp, zp, Tp[zp])
+        for (; 0 !== lY;) {
+          const bY = lY & -lY,
+            vY = 31 - Math.clz32(bY) + 32;
+          lY ^= bY, QY(YY, vY, HY[vY])
         }
       }
       size() {
-        return og(this.dirtyLow) + og(this.dirtyHigh)
+        return JQ(this.dirtyLow) + JQ(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2917,359 +2917,359 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class pg {
-      pM = new Map;
+    class SQ {
+      IU = new Map;
       pureOps = [];
-      record(pp, op) {
-        const gp = this.pM.get(pp);
-        void 0 === gp ? this.pM.set(pp, op) : (gp === Tp.DELETE || gp === Tp.ADD && op === Tp.DELETE_AND_ADD) && this.pM.set(pp, Tp.DELETE_AND_ADD)
+      record(YY, QY) {
+        const bY = this.IU.get(YY);
+        void 0 === bY ? this.IU.set(YY, QY) : (bY === HY.DELETE || bY === HY.ADD && QY === HY.DELETE_AND_ADD) && this.IU.set(YY, HY.DELETE_AND_ADD)
       }
-      recordDelete(pp, op) {
-        this.pM.set(pp, op)
+      recordDelete(YY, QY) {
+        this.IU.set(YY, QY)
       }
-      recordRaw(pp, op) {
-        this.pM.set(pp, op)
+      recordRaw(YY, QY) {
+        this.IU.set(YY, QY)
       }
-      recordPure(pp) {
-        this.pureOps.push([this.pM.size, pp])
+      recordPure(YY) {
+        this.pureOps.push([this.IU.size, YY])
       }
-      operationAt(pp) {
-        return this.pM.get(pp)
+      operationAt(YY) {
+        return this.IU.get(YY)
       }
-      setOperationAt(pp, op) {
-        this.pM.has(pp) && this.pM.set(pp, op)
+      setOperationAt(YY, QY) {
+        this.IU.has(YY) && this.IU.set(YY, QY)
       }
-      forEach(pp) {
-        this.forEachWithCtx(pp, Ko)
+      forEach(YY) {
+        this.forEachWithCtx(YY, TQ)
       }
-      forEachWithCtx(pp, op) {
-        const gp = this.pureOps;
-        if (gp.length > 0) {
-          let Zp = 0,
-            Tp = 0;
-          for (const [zp, Op] of this.pM) {
-            for (; Zp < gp.length && gp[Zp][0] <= Tp;) {
-              const Tp = gp[Zp++][1];
-              op(pp, -Tp, Tp)
+      forEachWithCtx(YY, QY) {
+        const bY = this.pureOps;
+        if (bY.length > 0) {
+          let lY = 0,
+            HY = 0;
+          for (const [vY, qY] of this.IU) {
+            for (; lY < bY.length && bY[lY][0] <= HY;) {
+              const HY = bY[lY++][1];
+              QY(YY, -HY, HY)
             }
-            op(pp, zp, Op), Tp++
+            QY(YY, vY, qY), HY++
           }
-          for (; Zp < gp.length;) {
-            const Tp = gp[Zp++][1];
-            op(pp, -Tp, Tp)
+          for (; lY < bY.length;) {
+            const HY = bY[lY++][1];
+            QY(YY, -HY, HY)
           }
         } else
-          for (const [Zp, Tp] of this.pM) op(pp, Zp, Tp)
+          for (const [lY, HY] of this.IU) QY(YY, lY, HY)
       }
       size() {
-        return this.pM.size + this.pureOps.length
+        return this.IU.size + this.pureOps.length
       }
       has() {
-        return this.pM.size > 0 || this.pureOps.length > 0
+        return this.IU.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.pM.clear(), this.pureOps.length = 0
+        this.IU.clear(), this.pureOps.length = 0
       }
-      shift(pp) {
-        const op = new Map;
-        for (const [gp, Zp] of this.pM) op.set(gp + pp, Zp);
-        this.pM = op
+      shift(YY) {
+        const QY = new Map;
+        for (const [bY, lY] of this.IU) QY.set(bY + YY, lY);
+        this.IU = QY
       }
     }
 
-    function og(pp) {
-      return 16843009 * ((pp = (858993459 & (pp -= pp >>> 1 & 1431655765)) + (pp >>> 2 & 858993459)) + (pp >>> 4) & 252645135) >>> 24
+    function JQ(YY) {
+      return 16843009 * ((YY = (858993459 & (YY -= YY >>> 1 & 1431655765)) + (YY >>> 2 & 858993459)) + (YY >>> 4) & 252645135) >>> 24
     }
 
-    function gg(pp) {
-      if (void 0 === pp) return 0;
-      let op = 0;
-      for (let gp = 0, Zp = pp.length; gp < Zp; gp++) {
-        const Zp = pp[gp];
-        Zp < 32 && (op |= 1 << Zp)
+    function kQ(YY) {
+      if (void 0 === YY) return 0;
+      let QY = 0;
+      for (let bY = 0, lY = YY.length; bY < lY; bY++) {
+        const lY = YY[bY];
+        lY < 32 && (QY |= 1 << lY)
       }
-      return op
+      return QY
     }
 
-    function Zg(pp) {
-      const op = pp.constructor;
-      if (Object.prototype.hasOwnProperty.call(op, Fp)) return op[Fp];
-      const gp = op[Symbol.metadata],
-        Zp = fo.isValidInstance(pp),
-        Tp = (gp?.[Jp]?.length ?? 0) > 0,
-        zp = function(pp) {
-          const op = [],
-            gp = [],
-            Zp = [],
-            Tp = [],
-            zp = pp?.[yp];
-          if (void 0 === zp) return {
-            names: op,
-            types: gp,
-            tags: Zp,
-            encoders: Tp
+    function Yb(YY) {
+      const QY = YY.constructor;
+      if (Object.prototype.hasOwnProperty.call(QY, PY)) return QY[PY];
+      const bY = QY[Symbol.metadata],
+        lY = XQ.isValidInstance(YY),
+        HY = (bY?.[hY]?.length ?? 0) > 0,
+        vY = function(YY) {
+          const QY = [],
+            bY = [],
+            lY = [],
+            HY = [],
+            vY = YY?.[jY];
+          if (void 0 === vY) return {
+            names: QY,
+            types: bY,
+            tags: lY,
+            encoders: HY
           };
-          const Op = pp[Ap];
-          for (let Dp = 0; Dp <= zp; Dp++) {
-            const zp = pp[Dp];
-            void 0 !== zp ? (op[Dp] = zp.name, gp[Dp] = zp.type, Zp[Dp] = zp.tag, Tp[Dp] = Op?.[Dp]) : (op[Dp] = void 0, gp[Dp] = void 0, Zp[Dp] = void 0, Tp[Dp] = void 0)
+          const qY = YY[rY];
+          for (let BY = 0; BY <= vY; BY++) {
+            const vY = YY[BY];
+            void 0 !== vY ? (QY[BY] = vY.name, bY[BY] = vY.type, lY[BY] = vY.tag, HY[BY] = qY?.[BY]) : (QY[BY] = void 0, bY[BY] = void 0, lY[BY] = void 0, HY[BY] = void 0)
           }
           return {
-            names: op,
-            types: gp,
-            tags: Zp,
-            encoders: Tp
+            names: QY,
+            types: bY,
+            tags: lY,
+            encoders: HY
           }
-        }(gp),
-        Op = Zp && !Tp ? void 0 : op[lp],
-        Dp = {
-          encoder: op[Bp],
-          filter: Op,
-          metadata: gp,
-          isSchema: Zp,
-          filterBitmask: Zp ? gg(gp?.[Jp]) : 0,
-          hasAnyFullStateOnly: (gp?.[Xp]?.length ?? 0) > 0,
-          hasAnyUnreliable: (gp?.[kp]?.length ?? 0) > 0,
-          hasAnyStream: (gp?.[mp]?.length ?? 0) > 0,
-          hasAnyView: Tp,
-          fullStateOnlyBitmask: gg(gp?.[Xp]),
-          unreliableBitmask: gg(gp?.[kp]),
-          streamBitmask: gg(gp?.[mp]),
-          names: zp.names,
-          types: zp.types,
-          tags: zp.tags,
-          encoders: zp.encoders
+        }(bY),
+        qY = lY && !HY ? void 0 : QY[ZY],
+        BY = {
+          encoder: QY[yY],
+          filter: qY,
+          metadata: bY,
+          isSchema: lY,
+          filterBitmask: lY ? kQ(bY?.[hY]) : 0,
+          hasAnyFullStateOnly: (bY?.[iY]?.length ?? 0) > 0,
+          hasAnyUnreliable: (bY?.[dY]?.length ?? 0) > 0,
+          hasAnyStream: (bY?.[uY]?.length ?? 0) > 0,
+          hasAnyView: HY,
+          fullStateOnlyBitmask: kQ(bY?.[iY]),
+          unreliableBitmask: kQ(bY?.[dY]),
+          streamBitmask: kQ(bY?.[uY]),
+          names: vY.names,
+          types: vY.types,
+          tags: vY.tags,
+          encoders: vY.encoders
         };
-      return Object.defineProperty(op, Fp, {
-        value: Dp,
+      return Object.defineProperty(QY, PY, {
+        value: BY,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), Dp
+      }), BY
     }
 
-    function Tg(pp, op) {
-      if (void 0 !== pp.parentRef && op(pp.parentRef, pp._parentIndex)) return !0;
-      for (let gp = pp.extraParents; void 0 !== gp; gp = gp.next)
-        if (op(gp.ref, gp.index)) return !0;
+    function Qb(YY, QY) {
+      if (void 0 !== YY.parentRef && QY(YY.parentRef, YY._parentIndex)) return !0;
+      for (let bY = YY.extraParents; void 0 !== bY; bY = bY.next)
+        if (QY(bY.ref, bY.index)) return !0;
       return !1
     }
-    const zg = (pp, op) => {
-        pp.isFieldUnreliable(op) ? pp.ensureUnreliableRecorder().record(op, Tp.ADD) : pp.record(op, Tp.ADD)
+    const bb = (YY, QY) => {
+        YY.isFieldUnreliable(QY) ? YY.ensureUnreliableRecorder().record(QY, HY.ADD) : YY.record(QY, HY.ADD)
       },
-      Og = (pp, op) => pp(op);
+      lb = (YY, QY) => YY(QY);
 
-    function Dg(pp, op, gp) {
-      const Zp = pp.refTarget;
-      if (void 0 !== Zp[ip]) {
-        if (pp.isPatchOnly) return;
-        if (Array.isArray(Zp.items)) {
-          const pp = Zp.items;
-          for (let Zp = 0, Tp = pp.length; Zp < Tp; Zp++) void 0 !== pp[Zp] && gp(op, Zp)
-        } else if (void 0 !== Zp.journal)
-          for (const [pp, Tp] of Zp.journal.keyByIndex) Zp.$items.has(Tp) && gp(op, pp);
-        else if (void 0 !== Zp.$items)
-          for (const pp of Zp.$items.keys()) gp(op, pp)
+    function Hb(YY, QY, bY) {
+      const lY = YY.refTarget;
+      if (void 0 !== lY[xY]) {
+        if (YY.isPatchOnly) return;
+        if (Array.isArray(lY.items)) {
+          const YY = lY.items;
+          for (let lY = 0, HY = YY.length; lY < HY; lY++) void 0 !== YY[lY] && bY(QY, lY)
+        } else if (void 0 !== lY.journal)
+          for (const [YY, HY] of lY.journal.keyByIndex) lY.$items.has(HY) && bY(QY, YY);
+        else if (void 0 !== lY.$items)
+          for (const YY of lY.$items.keys()) bY(QY, YY)
       } else {
-        const Tp = pp.metadata;
-        if (!Tp) return;
-        const zp = Tp[yp] ?? -1,
-          Op = Tp[np],
-          Dp = pp.encDescriptor.names;
-        for (let pp = 0; pp <= zp; pp++) {
-          const Tp = Dp[pp];
-          if (void 0 === Tp) continue;
-          if (Op && Op.includes(pp)) continue;
-          const zp = Zp[Tp];
-          void 0 !== zp && null !== zp && gp(op, pp)
+        const HY = YY.metadata;
+        if (!HY) return;
+        const vY = HY[jY] ?? -1,
+          qY = HY[zY],
+          BY = YY.encDescriptor.names;
+        for (let YY = 0; YY <= vY; YY++) {
+          const HY = BY[YY];
+          if (void 0 === HY) continue;
+          if (qY && qY.includes(YY)) continue;
+          const vY = lY[HY];
+          void 0 !== vY && null !== vY && bY(QY, YY)
         }
       }
     }
 
-    function ag(pp, op, gp, Zp) {
-      ! function(pp, op, gp) {
-        if (!op) return;
-        const Zp = op[Cp],
-          Tp = !Zp._isSchema;
-        let zp;
-        Tp ? (op = Zp.parent, gp = Zp.parentIndex, zp = op?.[Cp].metadata) : zp = Zp.metadata;
-        const Op = (zp?.[Mp]?.includes(gp) ? sg : 0) | (zp?.[Xp]?.includes(gp) ? Jg : 0),
-          Dp = Zp.flags & Mg | Op,
-          ap = pp.flags;
-        pp.flags = ap | Dp;
-        Dp & ~ap & Jg && (pp.reset(), pp.unreliableRecorder?.reset());
-        const Bp = pp.root?.types;
-        if (!Bp?.hasFilters) return;
-        const Ip = zp?.[Jp]?.includes(gp) ?? !1,
-          lp = zp?.[mp]?.includes(gp) ?? !1,
-          bp = Zp.isFiltered || Ip || lp;
-        if (pp.isFiltered = bp, lp && !Tp) {
-          pp.isStreamCollection = !0;
-          const op = Lo(pp.ref);
-          if (void 0 === op.priority) {
-            const pp = fo.getStreamPriority(zp, gp);
-            void 0 !== pp && (op.priority = pp)
+    function vb(YY, QY, bY, lY) {
+      ! function(YY, QY, bY) {
+        if (!QY) return;
+        const lY = QY[FY],
+          HY = !lY._isSchema;
+        let vY;
+        HY ? (QY = lY.parent, bY = lY.parentIndex, vY = QY?.[FY].metadata) : vY = lY.metadata;
+        const qY = (vY?.[gY]?.includes(bY) ? Pb : 0) | (vY?.[iY]?.includes(bY) ? rb : 0),
+          BY = lY.flags & hb | qY,
+          VY = YY.flags;
+        YY.flags = VY | BY;
+        BY & ~VY & rb && (YY.reset(), YY.unreliableRecorder?.reset());
+        const yY = YY.root?.types;
+        if (!yY?.hasFilters) return;
+        const pY = vY?.[hY]?.includes(bY) ?? !1,
+          ZY = vY?.[uY]?.includes(bY) ?? !1,
+          fY = lY.isFiltered || pY || ZY;
+        if (YY.isFiltered = fY, ZY && !HY) {
+          YY.isStreamCollection = !0;
+          const QY = jQ(YY.ref);
+          if (void 0 === QY.priority) {
+            const YY = XQ.getStreamPriority(vY, bY);
+            void 0 !== YY && (QY.priority = YY)
           }
-          pp.root?.registerStream(pp.ref)
+          YY.root?.registerStream(YY.ref)
         }
-        if (bp) {
-          const op = Ig(pp);
-          pp.isVisibilitySharedWithParent = Zp.isFiltered && op && !lp && (!Ip || Tp && zp[gp].tag !== UZ)
+        if (fY) {
+          const QY = Bb(YY);
+          YY.isVisibilitySharedWithParent = lY.isFiltered && QY && !ZY && (!pY || HY && vY[bY].tag !== ol)
         }
-      }(pp, op, gp), pp.isFullStateOnly || (pp.has() && pp.root?.enqueueChangeTree(pp), pp.unreliableRecorder?.has() && pp.root?.enqueueUnreliable(pp), pp.has() || pp.unreliableRecorder?.has() || pp.root?.enqueueChangeTree(pp))
+      }(YY, QY, bY), YY.isFullStateOnly || (YY.has() && YY.root?.enqueueChangeTree(YY), YY.unreliableRecorder?.has() && YY.root?.enqueueUnreliable(YY), YY.has() || YY.unreliableRecorder?.has() || YY.root?.enqueueChangeTree(YY))
     }
 
-    function Bg(pp) {
-      const op = pp.pendingFilterRefresh;
-      for (let gp = 0; gp < op.length; gp++) {
-        const pp = op[gp];
-        0 !== (pp.flags & kg) && lg(pp)
+    function qb(YY) {
+      const QY = YY.pendingFilterRefresh;
+      for (let bY = 0; bY < QY.length; bY++) {
+        const YY = QY[bY];
+        0 !== (YY.flags & cb) && Vb(YY)
       }
-      op.length = 0
+      QY.length = 0
     }
 
-    function Ig(pp) {
-      return pp._isSchema || "string" !== typeof pp.refTarget[ip]
+    function Bb(YY) {
+      return YY._isSchema || "string" !== typeof YY.refTarget[xY]
     }
 
-    function lg(pp) {
-      pp.flags &= ~kg;
-      const op = pp.root;
-      if (void 0 === op || void 0 === pp.parentRef) return;
-      const gp = Ig(pp);
-      let Zp = ig(pp, pp.parentRef, pp._parentIndex, gp);
-      for (let zp = pp.extraParents; void 0 !== zp && Zp !== Cg; zp = zp.next) Zp |= ig(pp, zp.ref, zp.index, gp);
-      if (0 === Zp) return;
-      pp.isVisibilitySharedWithParent = 0 !== (Zp & qg);
-      const Tp = 0 === (Zp & jg);
-      Tp !== pp.isFiltered && (pp.isFiltered = Tp, Tp || pp.isFullStateOnly || (pp.forEachLiveWithCtx(pp, zg), pp.has() && op.enqueueChangeTree(pp), pp.unreliableRecorder?.has() && op.enqueueUnreliable(pp)), pp.forEachChildWithCtx(pp, Ug))
+    function Vb(YY) {
+      YY.flags &= ~cb;
+      const QY = YY.root;
+      if (void 0 === QY || void 0 === YY.parentRef) return;
+      const bY = Bb(YY);
+      let lY = Cb(YY, YY.parentRef, YY._parentIndex, bY);
+      for (let vY = YY.extraParents; void 0 !== vY && lY !== fb; vY = vY.next) lY |= Cb(YY, vY.ref, vY.index, bY);
+      if (0 === lY) return;
+      YY.isVisibilitySharedWithParent = 0 !== (lY & Zb);
+      const HY = 0 === (lY & pb);
+      HY !== YY.isFiltered && (YY.isFiltered = HY, HY || YY.isFullStateOnly || (YY.forEachLiveWithCtx(YY, bb), YY.has() && QY.enqueueChangeTree(YY), YY.unreliableRecorder?.has() && QY.enqueueUnreliable(YY)), YY.forEachChildWithCtx(YY, ob))
     }
-    const bg = 1,
-      jg = 2,
-      qg = 4,
-      Cg = bg | jg | qg;
+    const yb = 1,
+      pb = 2,
+      Zb = 4,
+      fb = yb | pb | Zb;
 
-    function ig(pp, op, gp, Zp) {
-      const Tp = op[Cp];
-      if (Tp.root !== pp.root || ! function(pp, op, gp) {
-          const Zp = op.refTarget;
-          if (op.isArray) {
-            const op = Zp.items,
-              Tp = op[gp];
-            if (void 0 !== Tp && Tp[Cp] === pp) return !0;
-            for (let gp = 0, Zp = op.length; gp < Zp; gp++) {
-              const Zp = op[gp];
-              if (void 0 !== Zp && Zp[Cp] === pp) return !0
+    function Cb(YY, QY, bY, lY) {
+      const HY = QY[FY];
+      if (HY.root !== YY.root || ! function(YY, QY, bY) {
+          const lY = QY.refTarget;
+          if (QY.isArray) {
+            const QY = lY.items,
+              HY = QY[bY];
+            if (void 0 !== HY && HY[FY] === YY) return !0;
+            for (let bY = 0, lY = QY.length; bY < lY; bY++) {
+              const lY = QY[bY];
+              if (void 0 !== lY && lY[FY] === YY) return !0
             }
             return !1
           }
-          const Tp = op.getValue(gp);
-          return void 0 !== Tp && Tp[Cp] === pp
-        }(pp, Tp, gp)) return 0;
-      Tp.flags & kg && lg(Tp);
-      let zp = bg;
-      if (Tp._isSchema) {
-        void 0 !== Tp.encDescriptor.tags[gp] || Tp.isFieldStream(gp) || (Tp.isFiltered ? Zp && (zp |= qg) : zp |= jg)
-      } else if (Tp.isFiltered) {
-        if (Zp && !Tp.isStreamCollection) {
-          const pp = Tp.parent?.[Cp];
-          (pp?._isSchema ? pp.encDescriptor.tags[Tp.parentIndex] : void 0) !== UZ && (zp |= qg)
+          const HY = QY.getValue(bY);
+          return void 0 !== HY && HY[FY] === YY
+        }(YY, HY, bY)) return 0;
+      HY.flags & cb && Vb(HY);
+      let vY = yb;
+      if (HY._isSchema) {
+        void 0 !== HY.encDescriptor.tags[bY] || HY.isFieldStream(bY) || (HY.isFiltered ? lY && (vY |= Zb) : vY |= pb)
+      } else if (HY.isFiltered) {
+        if (lY && !HY.isStreamCollection) {
+          const YY = HY.parent?.[FY];
+          (YY?._isSchema ? YY.encDescriptor.tags[HY.parentIndex] : void 0) !== ol && (vY |= Zb)
         }
-      } else zp |= jg;
-      return zp
+      } else vY |= pb;
+      return vY
     }
-    const Ug = (pp, op, gp) => {
-      lg(op)
+    const ob = (YY, QY, bY) => {
+      Vb(QY)
     };
 
-    function rg(pp, op, gp, Zp) {
-      if (pp.addParent(op, Zp), !gp) return;
-      const Tp = gp.add(pp);
-      gp !== pp.root && (pp.root = gp, ag(pp, op, Zp));
-      const zp = op?.[Cp];
-      if (void 0 !== zp && void 0 !== zp.subscribedViews && void 0 !== op[ip] && function(pp, op, gp, Zp) {
-          const Tp = pp.subscribedViews;
-          if (void 0 === Tp) return;
-          const zp = pp.isStreamCollection,
-            Op = zp ? pp.ref : void 0,
-            Dp = zp ? void 0 : gp[Cp];
-          for (let ap = 0, Bp = Tp.length; ap < Bp; ap++) {
-            let pp = Tp[ap];
-            for (; 0 !== pp;) {
-              const gp = pp & -pp;
-              pp ^= gp;
-              const Bp = 32 * ap + (31 - Math.clz32(gp)),
-                Ip = Zp.activeViews.get(Bp),
-                lp = Ip?.deref();
-              void 0 !== lp ? zp ? mo(Op, Bp, op) : void 0 !== Dp && lp.markVisible(Dp) : Tp[ap] &= ~gp
+    function Fb(YY, QY, bY, lY) {
+      if (YY.addParent(QY, lY), !bY) return;
+      const HY = bY.add(YY);
+      bY !== YY.root && (YY.root = bY, vb(YY, QY, lY));
+      const vY = QY?.[FY];
+      if (void 0 !== vY && void 0 !== vY.subscribedViews && void 0 !== QY[xY] && function(YY, QY, bY, lY) {
+          const HY = YY.subscribedViews;
+          if (void 0 === HY) return;
+          const vY = YY.isStreamCollection,
+            qY = vY ? YY.ref : void 0,
+            BY = vY ? void 0 : bY[FY];
+          for (let VY = 0, yY = HY.length; VY < yY; VY++) {
+            let YY = HY[VY];
+            for (; 0 !== YY;) {
+              const bY = YY & -YY;
+              YY ^= bY;
+              const yY = 32 * VY + (31 - Math.clz32(bY)),
+                pY = lY.activeViews.get(yY),
+                ZY = pY?.deref();
+              void 0 !== ZY ? vY ? gQ(qY, yY, QY) : void 0 !== BY && ZY.markVisible(BY) : HY[VY] &= ~bY
             }
           }
-        }(zp, Zp, pp.ref, gp), Tp) {
-        let op = Sg[Rg];
-        void 0 === op && (op = {
+        }(vY, lY, YY.ref, bY), HY) {
+        let QY = Db[Gb];
+        void 0 === QY && (QY = {
           parentRef: void 0,
           root: void 0
-        }, Sg[Rg] = op), op.parentRef = pp.ref, op.root = gp, Rg++, Vg(pp, op, Fg), Rg--
+        }, Db[Gb] = QY), QY.parentRef = YY.ref, QY.root = bY, Gb++, Kb(YY, QY, Ab), Gb--
       }
     }
 
-    function dg(pp, op, gp) {
-      pp(op, gp)
+    function xb(YY, QY, bY) {
+      YY(QY, bY)
     }
 
-    function Vg(pp, op, gp) {
-      const Zp = pp.refTarget;
-      if (Zp[ip]) {
-        if ("string" !== typeof Zp[ip]) {
-          const pp = Zp.items;
-          if (void 0 !== pp)
-            for (let Zp = 0, Tp = pp.length; Zp < Tp; Zp++) {
-              const Tp = pp[Zp];
-              Tp && gp(op, Tp[Cp], Zp)
+    function Kb(YY, QY, bY) {
+      const lY = YY.refTarget;
+      if (lY[xY]) {
+        if ("string" !== typeof lY[xY]) {
+          const YY = lY.items;
+          if (void 0 !== YY)
+            for (let lY = 0, HY = YY.length; lY < HY; lY++) {
+              const HY = YY[lY];
+              HY && bY(QY, HY[FY], lY)
             } else {
-              const pp = Zp.$items,
-                Tp = Zp._collectionIndexes;
-              for (const Zp of pp.keys()) {
-                const zp = pp.get(Zp);
-                zp && gp(op, zp[Cp], Tp?.[Zp] ?? Zp)
+              const YY = lY.$items,
+                HY = lY._collectionIndexes;
+              for (const lY of YY.keys()) {
+                const vY = YY.get(lY);
+                vY && bY(QY, vY[FY], HY?.[lY] ?? lY)
               }
             }
         }
       } else {
-        const Tp = pp.metadata,
-          zp = Tp?.[sp];
-        if (!zp) return;
-        const Op = pp.encDescriptor.names;
-        for (let pp = 0, Dp = zp.length; pp < Dp; pp++) {
-          const Tp = zp[pp],
-            Dp = Zp[Op[Tp]];
-          Dp && gp(op, Dp[Cp], Tp)
+        const HY = YY.metadata,
+          vY = HY?.[cY];
+        if (!vY) return;
+        const qY = YY.encDescriptor.names;
+        for (let YY = 0, BY = vY.length; YY < BY; YY++) {
+          const HY = vY[YY],
+            BY = lY[qY[HY]];
+          BY && bY(QY, BY[FY], HY)
         }
       }
     }
 
-    function vg(pp, op, gp) {
-      op.root !== pp ? op.setRoot(pp) : pp.add(op)
+    function eb(YY, QY, bY) {
+      QY.root !== YY ? QY.setRoot(YY) : YY.add(QY)
     }
-    const Sg = [];
-    let Rg = 0;
+    const Db = [];
+    let Gb = 0;
 
-    function Fg(pp, op, gp) {
-      if (op.root === pp.root) return pp.root.add(op), void pp.root.moveNextToParent(op);
-      op.setParent(pp.parentRef, pp.root, gp)
+    function Ab(YY, QY, bY) {
+      if (QY.root === YY.root) return YY.root.add(QY), void YY.root.moveNextToParent(QY);
+      QY.setParent(YY.parentRef, YY.root, bY)
     }
 
-    function Ag(pp, op, gp) {
-      const Zp = (3 & gp) << 3;
-      return gp < 4 ? pp >>> Zp & 255 : op >>> Zp & 255
+    function Lb(YY, QY, bY) {
+      const lY = (3 & bY) << 3;
+      return bY < 4 ? YY >>> lY & 255 : QY >>> lY & 255
     }
-    const yg = (pp, op, gp) => pp(op, gp);
-    const sg = 16,
-      Jg = 32,
-      Lg = 128,
-      kg = 256,
-      Mg = sg | Jg;
-    class ng {
+    const mb = (YY, QY, bY) => YY(QY, bY);
+    const Pb = 16,
+      rb = 32,
+      jb = 128,
+      cb = 256,
+      hb = Pb | rb;
+    class wb {
       ref;
       refTarget;
       get isArray() {
@@ -3302,183 +3302,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(pp) {
-        this.flags = pp ? 1 | this.flags : -2 & this.flags
+      set isFiltered(YY) {
+        this.flags = YY ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(pp) {
-        this.flags = pp ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(YY) {
+        this.flags = YY ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(pp) {
-        this.flags = pp ? 4 | this.flags : -5 & this.flags
+      set isNew(YY) {
+        this.flags = YY ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(pp) {
-        this.flags = pp ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(YY) {
+        this.flags = YY ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & sg)
+        return 0 !== (this.flags & Pb)
       }
-      set isPatchOnly(pp) {
-        this.flags = pp ? this.flags | sg : this.flags & ~sg
+      set isPatchOnly(YY) {
+        this.flags = YY ? this.flags | Pb : this.flags & ~Pb
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & Jg)
+        return 0 !== (this.flags & rb)
       }
-      set isFullStateOnly(pp) {
-        this.flags = pp ? this.flags | Jg : this.flags & ~Jg
+      set isFullStateOnly(YY) {
+        this.flags = YY ? this.flags | rb : this.flags & ~rb
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(pp) {
-        this.flags = pp ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(YY) {
+        this.flags = YY ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & Lg)
+        return 0 !== (this.flags & jb)
       }
-      set needsRestage(pp) {
-        this.flags = pp ? this.flags | Lg : -129 & this.flags
+      set needsRestage(YY) {
+        this.flags = YY ? this.flags | jb : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new No(this.metadata?.[yp] ?? 0) : new pg), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new RQ(this.metadata?.[jY] ?? 0) : new SQ), this.unreliableRecorder
       }
-      isFieldUnreliable(pp) {
-        const op = this.encDescriptor;
-        return !!op.hasAnyUnreliable && (pp < 32 ? 0 !== (op.unreliableBitmask & 1 << pp) : fo.hasUnreliableAtIndex(this.metadata, pp))
+      isFieldUnreliable(YY) {
+        const QY = this.encDescriptor;
+        return !!QY.hasAnyUnreliable && (YY < 32 ? 0 !== (QY.unreliableBitmask & 1 << YY) : XQ.hasUnreliableAtIndex(this.metadata, YY))
       }
-      isFieldFullStateOnly(pp) {
+      isFieldFullStateOnly(YY) {
         if (this.isFullStateOnly) return !0;
-        const op = this.encDescriptor;
-        return !!op.hasAnyFullStateOnly && (pp < 32 ? 0 !== (op.fullStateOnlyBitmask & 1 << pp) : fo.hasFullStateOnlyAtIndex(this.metadata, pp))
+        const QY = this.encDescriptor;
+        return !!QY.hasAnyFullStateOnly && (YY < 32 ? 0 !== (QY.fullStateOnlyBitmask & 1 << YY) : XQ.hasFullStateOnlyAtIndex(this.metadata, YY))
       }
-      isFieldStream(pp) {
-        const op = this.encDescriptor;
-        return !!op.hasAnyStream && (pp < 32 ? 0 !== (op.streamBitmask & 1 << pp) : fo.hasStreamAtIndex(this.metadata, pp))
+      isFieldStream(YY) {
+        const QY = this.encDescriptor;
+        return !!QY.hasAnyStream && (YY < 32 ? 0 !== (QY.streamBitmask & 1 << YY) : XQ.hasStreamAtIndex(this.metadata, YY))
       }
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp;
-        this.ref = pp, this.refTarget = op;
-        const gp = Zg(pp);
-        this.encDescriptor = gp, this.metadata = gp.metadata;
-        const Zp = gp.isSchema;
-        if (this._isSchema = Zp, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, Zp) {
-          const pp = this.metadata?.[yp] ?? 0;
-          pp > 7 && (this.ops = new Uint8Array(pp + 1))
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY;
+        this.ref = YY, this.refTarget = QY;
+        const bY = Yb(YY);
+        this.encDescriptor = bY, this.metadata = bY.metadata;
+        const lY = bY.isSchema;
+        if (this._isSchema = lY, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, lY) {
+          const YY = this.metadata?.[jY] ?? 0;
+          YY > 7 && (this.ops = new Uint8Array(YY + 1))
         } else this.collDirty = new Map
       }
-      _opAt(pp) {
-        const op = this.ops;
-        if (void 0 !== op) return op[pp];
-        const gp = (3 & pp) << 3;
-        return pp < 4 ? this.opsLow >>> gp & 255 : this.opsHigh >>> gp & 255
+      _opAt(YY) {
+        const QY = this.ops;
+        if (void 0 !== QY) return QY[YY];
+        const bY = (3 & YY) << 3;
+        return YY < 4 ? this.opsLow >>> bY & 255 : this.opsHigh >>> bY & 255
       }
-      _opPut(pp, op) {
-        const gp = this.ops;
-        if (void 0 !== gp) return void(gp[pp] = op);
-        const Zp = (3 & pp) << 3,
-          Tp = ~(255 << Zp);
-        pp < 4 ? this.opsLow = this.opsLow & Tp | op << Zp : this.opsHigh = this.opsHigh & Tp | op << Zp
+      _opPut(YY, QY) {
+        const bY = this.ops;
+        if (void 0 !== bY) return void(bY[YY] = QY);
+        const lY = (3 & YY) << 3,
+          HY = ~(255 << lY);
+        YY < 4 ? this.opsLow = this.opsLow & HY | QY << lY : this.opsHigh = this.opsHigh & HY | QY << lY
       }
-      _markDirty(pp) {
-        pp < 32 ? this.dirtyLow |= 1 << pp : this.dirtyHigh |= 1 << pp - 32
+      _markDirty(YY) {
+        YY < 32 ? this.dirtyLow |= 1 << YY : this.dirtyHigh |= 1 << YY - 32
       }
-      record(pp, op) {
+      record(YY, QY) {
         if (this._isSchema) {
-          const gp = this._opAt(pp);
-          0 === gp ? this._opPut(pp, op) : (gp === Tp.DELETE || gp === Tp.ADD && op === Tp.DELETE_AND_ADD) && this._opPut(pp, Tp.DELETE_AND_ADD), this._markDirty(pp)
+          const bY = this._opAt(YY);
+          0 === bY ? this._opPut(YY, QY) : (bY === HY.DELETE || bY === HY.ADD && QY === HY.DELETE_AND_ADD) && this._opPut(YY, HY.DELETE_AND_ADD), this._markDirty(YY)
         } else {
-          const gp = this.collDirty,
-            Zp = gp.get(pp);
-          let zp;
-          zp = void 0 === Zp ? op : Zp === Tp.DELETE || Zp === Tp.ADD && op === Tp.DELETE_AND_ADD ? Tp.DELETE_AND_ADD : Zp, gp.set(pp, zp)
+          const bY = this.collDirty,
+            lY = bY.get(YY);
+          let vY;
+          vY = void 0 === lY ? QY : lY === HY.DELETE || lY === HY.ADD && QY === HY.DELETE_AND_ADD ? HY.DELETE_AND_ADD : lY, bY.set(YY, vY)
         }
       }
-      recordDelete(pp, op) {
-        this._isSchema ? (this._opPut(pp, op), this._markDirty(pp)) : this.collDirty.set(pp, op)
+      recordDelete(YY, QY) {
+        this._isSchema ? (this._opPut(YY, QY), this._markDirty(YY)) : this.collDirty.set(YY, QY)
       }
-      recordRaw(pp, op) {
-        this._isSchema ? (this._opPut(pp, op), this._markDirty(pp)) : this.collDirty.set(pp, op)
+      recordRaw(YY, QY) {
+        this._isSchema ? (this._opPut(YY, QY), this._markDirty(YY)) : this.collDirty.set(YY, QY)
       }
-      recordPure(pp) {
+      recordPure(YY) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, pp])
+        (this.collPureOps ??= []).push([this.collDirty.size, YY])
       }
-      operationAt(pp) {
+      operationAt(YY) {
         if (this._isSchema) {
-          const op = this._opAt(pp);
-          return 0 === op ? void 0 : op
+          const QY = this._opAt(YY);
+          return 0 === QY ? void 0 : QY
         }
-        return this.collDirty.get(pp)
+        return this.collDirty.get(YY)
       }
-      setOperationAt(pp, op) {
-        if (this._isSchema) this._opPut(pp, op);
+      setOperationAt(YY, QY) {
+        if (this._isSchema) this._opPut(YY, QY);
         else {
-          const gp = this.collDirty;
-          gp.has(pp) && gp.set(pp, op)
+          const bY = this.collDirty;
+          bY.has(YY) && bY.set(YY, QY)
         }
       }
-      forEach(pp) {
-        this.forEachWithCtx(pp, yg)
+      forEach(YY) {
+        this.forEachWithCtx(YY, mb)
       }
-      forEachWithCtx(pp, op) {
+      forEachWithCtx(YY, QY) {
         if (this._isSchema) {
-          let gp = this.dirtyLow,
-            Zp = this.dirtyHigh;
-          const Tp = this.ops;
-          if (void 0 !== Tp) {
-            for (; 0 !== gp;) {
-              const Zp = gp & -gp,
-                zp = 31 - Math.clz32(Zp);
-              gp ^= Zp, op(pp, zp, Tp[zp])
+          let bY = this.dirtyLow,
+            lY = this.dirtyHigh;
+          const HY = this.ops;
+          if (void 0 !== HY) {
+            for (; 0 !== bY;) {
+              const lY = bY & -bY,
+                vY = 31 - Math.clz32(lY);
+              bY ^= lY, QY(YY, vY, HY[vY])
             }
-            for (; 0 !== Zp;) {
-              const gp = Zp & -Zp,
-                zp = 31 - Math.clz32(gp) + 32;
-              Zp ^= gp, op(pp, zp, Tp[zp])
+            for (; 0 !== lY;) {
+              const bY = lY & -lY,
+                vY = 31 - Math.clz32(bY) + 32;
+              lY ^= bY, QY(YY, vY, HY[vY])
             }
           } else {
-            const Zp = this.opsLow,
-              Tp = this.opsHigh;
-            for (; 0 !== gp;) {
-              const zp = gp & -gp,
-                Op = 31 - Math.clz32(zp);
-              gp ^= zp, op(pp, Op, Ag(Zp, Tp, Op))
+            const lY = this.opsLow,
+              HY = this.opsHigh;
+            for (; 0 !== bY;) {
+              const vY = bY & -bY,
+                qY = 31 - Math.clz32(vY);
+              bY ^= vY, QY(YY, qY, Lb(lY, HY, qY))
             }
           }
           return
         }
-        const gp = this.collDirty,
-          Zp = this.collPureOps;
-        if (void 0 !== Zp && Zp.length > 0) {
-          let Tp = 0,
-            zp = 0;
-          for (const [Op, Dp] of gp) {
-            for (; Tp < Zp.length && Zp[Tp][0] <= zp;) {
-              const gp = Zp[Tp++][1];
-              op(pp, -gp, gp)
+        const bY = this.collDirty,
+          lY = this.collPureOps;
+        if (void 0 !== lY && lY.length > 0) {
+          let HY = 0,
+            vY = 0;
+          for (const [qY, BY] of bY) {
+            for (; HY < lY.length && lY[HY][0] <= vY;) {
+              const bY = lY[HY++][1];
+              QY(YY, -bY, bY)
             }
-            op(pp, Op, Dp), zp++
+            QY(YY, qY, BY), vY++
           }
-          for (; Tp < Zp.length;) {
-            const gp = Zp[Tp++][1];
-            op(pp, -gp, gp)
+          for (; HY < lY.length;) {
+            const bY = lY[HY++][1];
+            QY(YY, -bY, bY)
           }
         } else
-          for (const [Tp, zp] of gp) op(pp, Tp, zp)
+          for (const [HY, vY] of bY) QY(YY, HY, vY)
       }
       size() {
-        return this._isSchema ? og(this.dirtyLow) + og(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? JQ(this.dirtyLow) + JQ(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3491,81 +3491,81 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(pp, op) {
+      insertAt(YY, QY) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const gp = this.collDirty,
-          Zp = new Map,
-          zp = !this.paused && !this.isFullStateOnly;
-        if (pp > 0)
-          for (const [Tp, Op] of gp) Tp < pp && Zp.set(Tp, Op);
-        if (zp)
-          for (let Op = 0; Op < op; Op++) Zp.set(pp + Op, Tp.ADD);
-        for (const [Tp, Op] of gp) Tp >= pp && Zp.set(Tp + op, Op);
-        this.collDirty = Zp, zp && this.root?.enqueueChangeTree(this)
+        const bY = this.collDirty,
+          lY = new Map,
+          vY = !this.paused && !this.isFullStateOnly;
+        if (YY > 0)
+          for (const [HY, qY] of bY) HY < YY && lY.set(HY, qY);
+        if (vY)
+          for (let qY = 0; qY < QY; qY++) lY.set(YY + qY, HY.ADD);
+        for (const [HY, qY] of bY) HY >= YY && lY.set(HY + QY, qY);
+        this.collDirty = lY, vY && this.root?.enqueueChangeTree(this)
       }
-      removeAt(pp, op) {
+      removeAt(YY, QY) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const gp = this.collDirty,
-          Zp = pp + op;
-        let Tp = !1;
-        for (const Op of gp.keys())
-          if (Op >= Zp) {
-            Tp = !0;
+        const bY = this.collDirty,
+          lY = YY + QY;
+        let HY = !1;
+        for (const qY of bY.keys())
+          if (qY >= lY) {
+            HY = !0;
             break
-          } if (!Tp) {
-          for (let op = pp; op < Zp; op++) gp.delete(op);
+          } if (!HY) {
+          for (let QY = YY; QY < lY; QY++) bY.delete(QY);
           return
         }
-        const zp = new Map;
-        for (const [Op, Dp] of gp) Op < pp ? zp.set(Op, Dp) : Op >= Zp && zp.set(Op - op, Dp);
-        this.collDirty = zp
+        const vY = new Map;
+        for (const [qY, BY] of bY) qY < YY ? vY.set(qY, BY) : qY >= lY && vY.set(qY - QY, BY);
+        this.collDirty = vY
       }
-      unshift(pp) {
-        this.insertAt(0, pp)
+      unshift(YY) {
+        this.insertAt(0, YY)
       }
-      setRoot(pp) {
-        ! function(pp, op) {
-          pp.root = op;
-          const gp = op.add(pp);
-          ag(pp, pp.parent, pp.parentIndex), gp && Vg(pp, op, vg)
-        }(this, pp)
+      setRoot(YY) {
+        ! function(YY, QY) {
+          YY.root = QY;
+          const bY = QY.add(YY);
+          vb(YY, YY.parent, YY.parentIndex), bY && Kb(YY, QY, eb)
+        }(this, YY)
       }
-      setParent(pp, op, gp) {
-        rg(this, pp, op, gp)
+      setParent(YY, QY, bY) {
+        Fb(this, YY, QY, bY)
       }
-      forEachChild(pp) {
-        Vg(this, pp, dg)
+      forEachChild(YY) {
+        Kb(this, YY, xb)
       }
-      forEachChildWithCtx(pp, op) {
-        Vg(this, pp, op)
+      forEachChildWithCtx(YY, QY) {
+        Kb(this, YY, QY)
       }
-      forEachLive(pp) {
-        Dg(this, pp, Og)
+      forEachLive(YY) {
+        Hb(this, YY, lb)
       }
-      forEachLiveWithCtx(pp, op) {
-        Dg(this, pp, op)
+      forEachLiveWithCtx(YY, QY) {
+        Hb(this, YY, QY)
       }
-      operation(pp) {
-        this.paused || this.isFullStateOnly || (this.recordPure(pp), this.root?.enqueueChangeTree(this))
+      operation(YY) {
+        this.paused || this.isFullStateOnly || (this.recordPure(YY), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(pp, op, gp) {
-        if (!this.paused && !this.isFieldFullStateOnly(pp)) {
-          if (this.isFieldUnreliable(pp) && !this.isNew) {
-            const Zp = this.ensureUnreliableRecorder();
-            return gp ? Zp.recordRaw(pp, op) : Zp.record(pp, op), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(YY, QY, bY) {
+        if (!this.paused && !this.isFieldFullStateOnly(YY)) {
+          if (this.isFieldUnreliable(YY) && !this.isNew) {
+            const lY = this.ensureUnreliableRecorder();
+            return bY ? lY.recordRaw(YY, QY) : lY.record(YY, QY), void this.root?.enqueueUnreliable(this)
           }
-          gp ? this.recordRaw(pp, op) : this.record(pp, op), this.root?.enqueueChangeTree(this)
+          bY ? this.recordRaw(YY, QY) : this.record(YY, QY), this.root?.enqueueChangeTree(this)
         }
       }
-      change(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp.ADD;
-        this._routeAndRecord(pp, op, !1)
+      change(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HY.ADD;
+        this._routeAndRecord(YY, QY, !1)
       }
-      indexedOperation(pp, op) {
-        this._routeAndRecord(pp, op, !0)
+      indexedOperation(YY, QY) {
+        this._routeAndRecord(YY, QY, !0)
       }
-      getChange(pp) {
-        return this.operationAt(pp)
+      getChange(YY) {
+        return this.operationAt(YY)
       }
       pause() {
         this.paused = !0
@@ -3573,60 +3573,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(pp) {
-        const op = this.paused;
+      untracked(YY) {
+        const QY = this.paused;
         this.paused = !0;
         try {
-          return pp()
+          return YY()
         } finally {
-          this.paused = op
+          this.paused = QY
         }
       }
-      markDirty(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp.ADD;
-        const gp = this.paused;
+      markDirty(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HY.ADD;
+        const bY = this.paused;
         this.paused = !1;
         try {
-          this.change(pp, op)
+          this.change(YY, QY)
         } finally {
-          this.paused = gp
+          this.paused = bY
         }
       }
-      getValue(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[bp](pp, op)
+      getValue(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[fY](YY, QY)
       }
-      delete(pp, op) {
-        if (void 0 === pp) {
+      delete(YY, QY) {
+        if (void 0 === YY) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${pp}'`)
-          } catch (aT) {
-            console.warn(aT)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${YY}'`)
+          } catch (vH) {
+            console.warn(vH)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(pp)) return this.getValue(pp);
-        const gp = this.isFieldUnreliable(pp) && !this.isNew;
-        gp ? this.ensureUnreliableRecorder().recordDelete(pp, op ?? Tp.DELETE) : this.recordDelete(pp, op ?? Tp.DELETE);
-        const Zp = this.getValue(pp);
-        return Zp && Zp[Cp] && this.root?.remove(Zp[Cp]), gp ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), Zp
+        if (this.paused || this.isFieldFullStateOnly(YY)) return this.getValue(YY);
+        const bY = this.isFieldUnreliable(YY) && !this.isNew;
+        bY ? this.ensureUnreliableRecorder().recordDelete(YY, QY ?? HY.DELETE) : this.recordDelete(YY, QY ?? HY.DELETE);
+        const lY = this.getValue(YY);
+        return lY && lY[FY] && this.root?.remove(lY[FY]), bY ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), lY
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[rp]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[eY]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[rp]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[eY]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[rp]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[eY]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const pp = pp => {
-          if (pp < 0) return;
-          const op = this.getValue(pp);
-          op && op[Cp] && op[Cp].discardAll()
+        const YY = YY => {
+          if (YY < 0) return;
+          const QY = this.getValue(YY);
+          QY && QY[FY] && QY[FY].discardAll()
         };
-        this.forEach(pp), this.unreliableRecorder?.forEach(pp), this.discard()
+        this.forEach(YY), this.unreliableRecorder?.forEach(YY), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3637,89 +3637,89 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(pp, op) {
-        ! function(pp, op, gp) {
-          if (pp.parentRef) {
-            if (pp.parentRef[Cp] === op[Cp]) return void(pp._parentIndex = gp);
-            if (Tg(pp, ((pp, gp) => pp[Cp] === op[Cp]))) return void(pp._parentIndex = gp)
+      addParent(YY, QY) {
+        ! function(YY, QY, bY) {
+          if (YY.parentRef) {
+            if (YY.parentRef[FY] === QY[FY]) return void(YY._parentIndex = bY);
+            if (Qb(YY, ((YY, bY) => YY[FY] === QY[FY]))) return void(YY._parentIndex = bY)
           }
-          void 0 === pp.parentRef ? (pp.parentRef = op, pp._parentIndex = gp) : (pp.extraParents = {
-            ref: pp.parentRef,
-            index: pp._parentIndex,
-            next: pp.extraParents
-          }, pp.parentRef = op, pp._parentIndex = gp)
-        }(this, pp, op)
+          void 0 === YY.parentRef ? (YY.parentRef = QY, YY._parentIndex = bY) : (YY.extraParents = {
+            ref: YY.parentRef,
+            index: YY._parentIndex,
+            next: YY.extraParents
+          }, YY.parentRef = QY, YY._parentIndex = bY)
+        }(this, YY, QY)
       }
-      setParentIndex(pp, op) {
-        ! function(pp, op, gp) {
-          if (void 0 !== pp.extraParents)
-            if (pp.parentRef[Cp] !== op[Cp]) {
-              for (let Zp = pp.extraParents; void 0 !== Zp; Zp = Zp.next)
-                if (Zp.ref[Cp] === op[Cp]) return void(Zp.index = gp)
-            } else pp._parentIndex = gp;
-          else pp._parentIndex = gp
-        }(this, pp, op)
+      setParentIndex(YY, QY) {
+        ! function(YY, QY, bY) {
+          if (void 0 !== YY.extraParents)
+            if (YY.parentRef[FY] !== QY[FY]) {
+              for (let lY = YY.extraParents; void 0 !== lY; lY = lY.next)
+                if (lY.ref[FY] === QY[FY]) return void(lY.index = bY)
+            } else YY._parentIndex = bY;
+          else YY._parentIndex = bY
+        }(this, YY, QY)
       }
       removeParent() {
-        return function(pp, op) {
-          if (pp.parentRef && pp.parentRef[Cp] === op[Cp]) return pp.extraParents ? (pp.parentRef = pp.extraParents.ref, pp._parentIndex = pp.extraParents.index, pp.extraParents = pp.extraParents.next) : (pp.parentRef = void 0, pp._parentIndex = void 0), !0;
-          let gp = pp.extraParents,
-            Zp = null;
-          for (; gp;) {
-            if (gp.ref[Cp] === op[Cp]) return Zp ? Zp.next = gp.next : pp.extraParents = gp.next, !0;
-            Zp = gp, gp = gp.next
+        return function(YY, QY) {
+          if (YY.parentRef && YY.parentRef[FY] === QY[FY]) return YY.extraParents ? (YY.parentRef = YY.extraParents.ref, YY._parentIndex = YY.extraParents.index, YY.extraParents = YY.extraParents.next) : (YY.parentRef = void 0, YY._parentIndex = void 0), !0;
+          let bY = YY.extraParents,
+            lY = null;
+          for (; bY;) {
+            if (bY.ref[FY] === QY[FY]) return lY ? lY.next = bY.next : YY.extraParents = bY.next, !0;
+            lY = bY, bY = bY.next
           }
-          return void 0 === pp.parentRef
+          return void 0 === YY.parentRef
         }(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(pp) {
-        return function(pp, op) {
-          if (void 0 !== pp.parentRef && op(pp.parentRef, pp._parentIndex)) return {
-            ref: pp.parentRef,
-            index: pp._parentIndex
+      findParent(YY) {
+        return function(YY, QY) {
+          if (void 0 !== YY.parentRef && QY(YY.parentRef, YY._parentIndex)) return {
+            ref: YY.parentRef,
+            index: YY._parentIndex
           };
-          for (let gp = pp.extraParents; void 0 !== gp; gp = gp.next)
-            if (op(gp.ref, gp.index)) return {
-              ref: gp.ref,
-              index: gp.index
+          for (let bY = YY.extraParents; void 0 !== bY; bY = bY.next)
+            if (QY(bY.ref, bY.index)) return {
+              ref: bY.ref,
+              index: bY.index
             }
-        }(this, pp)
+        }(this, YY)
       }
-      hasParent(pp) {
-        return Tg(this, pp)
+      hasParent(YY) {
+        return Qb(this, YY)
       }
-      indexInParent(pp) {
-        return function(pp, op) {
-          if (pp.parentRef && pp.parentRef[Cp] === op[Cp]) return pp._parentIndex;
-          for (let gp = pp.extraParents; void 0 !== gp; gp = gp.next)
-            if (gp.ref[Cp] === op[Cp]) return gp.index
-        }(this, pp)
+      indexInParent(YY) {
+        return function(YY, QY) {
+          if (YY.parentRef && YY.parentRef[FY] === QY[FY]) return YY._parentIndex;
+          for (let bY = YY.extraParents; void 0 !== bY; bY = bY.next)
+            if (bY.ref[FY] === QY[FY]) return bY.index
+        }(this, YY)
       }
       getAllParents() {
-        return function(pp) {
-          const op = [];
-          pp.parentRef && op.push({
-            ref: pp.parentRef,
-            index: pp._parentIndex
+        return function(YY) {
+          const QY = [];
+          YY.parentRef && QY.push({
+            ref: YY.parentRef,
+            index: YY._parentIndex
           });
-          let gp = pp.extraParents;
-          for (; gp;) op.push({
-            ref: gp.ref,
-            index: gp.index
-          }), gp = gp.next;
-          return op
+          let bY = YY.extraParents;
+          for (; bY;) QY.push({
+            ref: bY.ref,
+            index: bY.index
+          }), bY = bY.next;
+          return QY
         }(this)
       }
     }
-    class Xg {
+    class db {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(pp) {
-        this.ref = pp
+      constructor(YY) {
+        this.ref = YY
       }
       change() {}
       delete() {}
@@ -3738,606 +3738,606 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(pp) {
-        return pp()
+      untracked(YY) {
+        return YY()
       }
       markDirty() {}
-      forEachChild(pp) {
-        const op = this.ref;
-        if (op[ip]) {
-          if ("string" !== typeof op[ip])
-            for (const [gp, Zp] of op.entries()) Zp && pp(Zp[Cp], op._collectionIndexes?.[gp] ?? gp);
+      forEachChild(YY) {
+        const QY = this.ref;
+        if (QY[xY]) {
+          if ("string" !== typeof QY[xY])
+            for (const [bY, lY] of QY.entries()) lY && YY(lY[FY], QY._collectionIndexes?.[bY] ?? bY);
           return
         }
-        const gp = op.constructor,
-          Zp = gp?.[Symbol.metadata];
-        if (!Zp) return;
-        const Tp = Zp[sp] ?? [];
-        for (let zp = 0; zp < Tp.length; zp++) {
-          const gp = Tp[zp],
-            Op = op[Zp[gp].name];
-          Op && pp(Op[Cp], gp)
+        const bY = QY.constructor,
+          lY = bY?.[Symbol.metadata];
+        if (!lY) return;
+        const HY = lY[cY] ?? [];
+        for (let vY = 0; vY < HY.length; vY++) {
+          const bY = HY[vY],
+            qY = QY[lY[bY].name];
+          qY && YY(qY[FY], bY)
         }
       }
-      forEachChildWithCtx(pp, op) {
-        this.forEachChild(((gp, Zp) => op(pp, gp, Zp)))
+      forEachChildWithCtx(YY, QY) {
+        this.forEachChild(((bY, lY) => QY(YY, bY, lY)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function mg(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp;
-      var gp;
-      Object.defineProperty(pp, Cp, {
-        value: (gp = op, new Xg(gp)),
+    function gb(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY;
+      var bY;
+      Object.defineProperty(YY, FY, {
+        value: (bY = QY, new db(bY)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function Wg(pp, op, gp, Zp, zp, Op, ap) {
-      void 0 !== ap ? ap(op, Zp, Op) : "string" === typeof gp ? go[gp]?.(op, Zp, Op) : null != gp[Symbol.metadata] ? (go.number(op, Zp[Dp], Op), (zp & Tp.ADD) === Tp.ADD && pp.tryEncodeTypeId(op, gp, Zp.constructor, Op)) : go.number(op, Zp[Dp], Op)
+    function zb(YY, QY, bY, lY, vY, qY, VY) {
+      void 0 !== VY ? VY(QY, lY, qY) : "string" === typeof bY ? QQ[bY]?.(QY, lY, qY) : null != bY[Symbol.metadata] ? (QQ.number(QY, lY[BY], qY), (vY & HY.ADD) === HY.ADD && YY.tryEncodeTypeId(QY, bY, lY.constructor, qY)) : QQ.number(QY, lY[BY], qY)
     }
-    const cg = function(pp, op, gp, Zp, zp, Op, Dp, ap) {
-        if (op[Op.offset++] = 255 & (Zp | zp), zp === Tp.DELETE) return;
-        const Bp = gp.encDescriptor,
-          Ip = gp.ref,
-          lp = Ip[vp][Zp] ?? Ip[Bp.names[Zp]];
-        Wg(pp, op, Bp.types[Zp], lp, zp, Op, Bp.encoders[Zp])
+    const ib = function(YY, QY, bY, lY, vY, qY, BY, VY) {
+        if (QY[qY.offset++] = 255 & (lY | vY), vY === HY.DELETE) return;
+        const yY = bY.encDescriptor,
+          pY = bY.ref,
+          ZY = pY[AY][lY] ?? pY[yY.names[lY]];
+        zb(YY, QY, yY.types[lY], ZY, vY, qY, yY.encoders[lY])
       },
-      Gg = function(pp, op, gp, Zp, zp, Op) {
-        if (op[Op.offset++] = 255 & zp, go.number(op, Zp, Op), zp === Tp.DELETE) return;
-        const Dp = gp.ref;
-        if ((zp & Tp.ADD) === Tp.ADD) {
-          const pp = Dp.$indexes.get(Zp);
-          go.string(op, pp, Op)
+      ub = function(YY, QY, bY, lY, vY, qY) {
+        if (QY[qY.offset++] = 255 & vY, QQ.number(QY, lY, qY), vY === HY.DELETE) return;
+        const BY = bY.ref;
+        if ((vY & HY.ADD) === HY.ADD) {
+          const YY = BY.$indexes.get(lY);
+          QQ.string(QY, YY, qY)
         }
-        Wg(pp, op, Dp[ip], Dp[bp](Zp), zp, Op)
+        zb(YY, QY, BY[xY], BY[fY](lY), vY, qY)
       },
-      wg = function(pp, op, gp, Zp, zp, Op) {
-        if (op[Op.offset++] = 255 & zp, go.number(op, Zp, Op), zp === Tp.DELETE) return;
-        const Dp = gp.ref;
-        Wg(pp, op, Dp[ip], Dp[bp](Zp), zp, Op)
+      Ob = function(YY, QY, bY, lY, vY, qY) {
+        if (QY[qY.offset++] = 255 & vY, QQ.number(QY, lY, qY), vY === HY.DELETE) return;
+        const BY = bY.ref;
+        zb(YY, QY, BY[xY], BY[fY](lY), vY, qY)
       },
-      Pg = function(pp, op, gp, Zp, zp, Op) {
-        const Dp = gp.ref;
-        (zp & Tp.ADD) === Tp.ADD && "function" === typeof Dp.set ? Gg(pp, op, gp, Zp, zp, Op) : wg(pp, op, gp, Zp, zp, Op)
+      Wb = function(YY, QY, bY, lY, vY, qY) {
+        const BY = bY.ref;
+        (vY & HY.ADD) === HY.ADD && "function" === typeof BY.set ? ub(YY, QY, bY, lY, vY, qY) : Ob(YY, QY, bY, lY, vY, qY)
       },
-      Hg = function(pp, op, gp, Zp, zp, Op, ap, Bp) {
-        const Ip = gp.refTarget,
-          lp = Ip[ip],
-          jp = "string" !== typeof lp;
-        let qp;
-        if (Bp && gp.isFiltered && jp) {
-          const pp = Ip.tmpItems[Zp];
-          if (!pp) return;
-          if (qp = pp[Dp], zp === Tp.DELETE) zp = Tp.DELETE_BY_REFID;
-          else if ((zp & Tp.ADD) === Tp.ADD) zp = Tp.ADD_BY_REFID;
-          else if ((zp & Tp.MOVE) === Tp.MOVE) return
-        } else if (zp === Tp.DELETE && jp) {
-          const pp = Ip.tmpItems[Zp];
-          if (!pp) return;
-          qp = pp[Dp], zp = Tp.DELETE_BY_REFID
-        } else qp = Zp;
-        if (op[Op.offset++] = 255 & zp, go.number(op, qp, Op), zp === Tp.DELETE || zp === Tp.DELETE_BY_REFID) return;
-        Wg(pp, op, lp, Ip[bp](Zp, ap), zp, Op)
+      tb = function(YY, QY, bY, lY, vY, qY, VY, yY) {
+        const pY = bY.refTarget,
+          ZY = pY[xY],
+          CY = "string" !== typeof ZY;
+        let oY;
+        if (yY && bY.isFiltered && CY) {
+          const YY = pY.tmpItems[lY];
+          if (!YY) return;
+          if (oY = YY[BY], vY === HY.DELETE) vY = HY.DELETE_BY_REFID;
+          else if ((vY & HY.ADD) === HY.ADD) vY = HY.ADD_BY_REFID;
+          else if ((vY & HY.MOVE) === HY.MOVE) return
+        } else if (vY === HY.DELETE && CY) {
+          const YY = pY.tmpItems[lY];
+          if (!YY) return;
+          oY = YY[BY], vY = HY.DELETE_BY_REFID
+        } else oY = lY;
+        if (QY[qY.offset++] = 255 & vY, QQ.number(QY, oY, qY), vY === HY.DELETE || vY === HY.DELETE_BY_REFID) return;
+        zb(YY, QY, ZY, pY[fY](lY, VY), vY, qY)
       };
 
-    function ug(pp, op, gp, Zp, zp, Op, ap) {
-      const Bp = pp.resyncVisited;
-      let Ip = Bp.get(pp.currentRefId);
-      if (void 0 === Ip && Bp.set(pp.currentRefId, Ip = new Set), Ip.add(Zp), void 0 !== zp && gp === Tp.ADD && zp !== Op) {
-        const gp = zp[Dp];
-        void 0 !== gp && (pp.root.removeRef(gp), ap?.push({
-          ref: op,
-          refId: pp.currentRefId,
-          op: Tp.DELETE,
-          dynamicIndex: Zp,
+    function Eb(YY, QY, bY, lY, vY, qY, VY) {
+      const yY = YY.resyncVisited;
+      let pY = yY.get(YY.currentRefId);
+      if (void 0 === pY && yY.set(YY.currentRefId, pY = new Set), pY.add(lY), void 0 !== vY && bY === HY.ADD && vY !== qY) {
+        const bY = vY[BY];
+        void 0 !== bY && (YY.root.removeRef(bY), VY?.push({
+          ref: QY,
+          refId: YY.currentRefId,
+          op: HY.DELETE,
+          dynamicIndex: lY,
           value: void 0,
-          previousValue: zp
+          previousValue: vY
         }))
       }
     }
 
-    function Yg(pp, op, gp, Zp) {
-      const Tp = op[Dp];
-      if (void 0 === Tp || gp.has(Tp)) return;
-      gp.add(Tp);
-      const zp = op.constructor[Symbol.metadata],
-        Op = zp?.[sp];
-      if (void 0 === Op) return;
-      const ap = zp[Mp];
-      for (let Dp = 0; Dp < Op.length; Dp++) {
-        const Tp = Op[Dp];
-        if (void 0 !== ap && ap.includes(Tp)) continue;
-        const Bp = zp[Tp],
-          Ip = op[Bp.name];
-        Ip && (MZ.is(Bp.type) ? Yg(pp, Ip, gp, Zp) : xg(pp, Ip, gp, Zp))
+    function Ub(YY, QY, bY, lY) {
+      const HY = QY[BY];
+      if (void 0 === HY || bY.has(HY)) return;
+      bY.add(HY);
+      const vY = QY.constructor[Symbol.metadata],
+        qY = vY?.[cY];
+      if (void 0 === qY) return;
+      const VY = vY[gY];
+      for (let BY = 0; BY < qY.length; BY++) {
+        const HY = qY[BY];
+        if (void 0 !== VY && VY.includes(HY)) continue;
+        const yY = vY[HY],
+          pY = QY[yY.name];
+        pY && (hl.is(yY.type) ? Ub(YY, pY, bY, lY) : Nb(YY, pY, bY, lY))
       }
     }
 
-    function xg(pp, op, gp, Zp) {
-      const zp = op[Up] ?? op,
-        Op = zp[Dp];
-      if (void 0 === Op || gp.has(Op)) return;
-      gp.add(Op);
-      const ap = pp.resyncVisited.get(Op);
-      if (void 0 === ap) return;
-      const Bp = pp.root;
-      zp[qp](ap, ((pp, gp) => {
-        Zp?.push({
-          ref: op,
-          refId: Op,
-          op: Tp.DELETE,
-          dynamicIndex: gp,
+    function Nb(YY, QY, bY, lY) {
+      const vY = QY[KY] ?? QY,
+        qY = vY[BY];
+      if (void 0 === qY || bY.has(qY)) return;
+      bY.add(qY);
+      const VY = YY.resyncVisited.get(qY);
+      if (void 0 === VY) return;
+      const yY = YY.root;
+      vY[oY](VY, ((YY, bY) => {
+        lY?.push({
+          ref: QY,
+          refId: qY,
+          op: HY.DELETE,
+          dynamicIndex: bY,
           value: void 0,
-          previousValue: pp
+          previousValue: YY
         });
-        const zp = pp?.[Dp];
-        void 0 !== zp && Bp.removeRef(zp)
-      }), (op => {
-        MZ.isSchema(op) && Yg(pp, op, gp, Zp)
+        const vY = YY?.[BY];
+        void 0 !== vY && yY.removeRef(vY)
+      }), (QY => {
+        hl.isSchema(QY) && Ub(YY, QY, bY, lY)
       }))
     }
-    const Qg = 1,
-      Eg = 2,
-      hg = 3,
-      tg = 4,
-      eg = 5;
+    const Ib = 1,
+      sb = 2,
+      nb = 3,
+      Mb = 4,
+      ab = 5;
 
-    function fg(pp, op, gp, Zp, zp, Op, ap, Bp, Ip) {
-      const lp = pp.root;
-      let bp;
-      if ((op & Tp.DELETE) === Tp.DELETE) {
-        const pp = zp?.[Dp];
-        void 0 !== pp && lp.removeRef(pp), op !== Tp.DELETE_AND_ADD && gp[jp](Zp), bp = void 0
+    function Xb(YY, QY, bY, lY, vY, qY, VY, yY, pY) {
+      const ZY = YY.root;
+      let fY;
+      if ((QY & HY.DELETE) === HY.DELETE) {
+        const YY = vY?.[BY];
+        void 0 !== YY && ZY.removeRef(YY), QY !== HY.DELETE_AND_ADD && bY[CY](lY), fY = void 0
       }
-      if (op === Tp.DELETE);
-      else if ("string" === typeof Op) bp = So[Op](ap, Bp);
-      else if (wo(Op)) bp = function(pp, op, gp) {
-        return Ho(pp, (0, So[pp.wire])(op, gp))
-      }(Op.quantized, ap, Bp);
-      else if (MZ.is(Op)) {
-        const gp = So.number(ap, Bp);
-        if (bp = lp.refs.get(gp), (op & Tp.ADD) === Tp.ADD) {
-          const Zp = pp.getInstanceType(ap, Bp, Op);
-          bp || (bp = pp.createInstanceOfType(Zp)), lp.addRef(gp, bp, bp !== zp || op === Tp.DELETE_AND_ADD && bp === zp)
+      if (QY === HY.DELETE);
+      else if ("string" === typeof qY) fY = DQ[qY](VY, yY);
+      else if (OQ(qY)) fY = function(YY, QY, bY) {
+        return tQ(YY, (0, DQ[YY.wire])(QY, bY))
+      }(qY.quantized, VY, yY);
+      else if (hl.is(qY)) {
+        const bY = DQ.number(VY, yY);
+        if (fY = ZY.refs.get(bY), (QY & HY.ADD) === HY.ADD) {
+          const lY = YY.getInstanceType(VY, yY, qY);
+          fY || (fY = YY.createInstanceOfType(lY)), ZY.addRef(bY, fY, fY !== vY || QY === HY.DELETE_AND_ADD && fY === vY)
         }
       } else {
-        const gp = (qp = Object.keys(Op)[0], Ro[qp]),
-          Zp = So.number(ap, Bp);
-        null !== pp.resyncVisited && function(pp, op) {
-          const gp = pp.resyncVisited;
-          gp.has(op) || gp.set(op, new Set)
-        }(pp, Zp);
-        const jp = lp.refs.has(Zp) ? zp || lp.refs.get(Zp) : gp.constructor.initializeForDecoder();
-        if (bp = jp.clone(!0), bp[ip] = Object.values(Op)[0], zp) {
-          let pp = zp[Dp];
-          if (void 0 !== pp && Zp !== pp) {
-            (op & Tp.DELETE) !== Tp.DELETE && lp.removeRef(pp);
-            const gp = zp.entries();
-            let Zp;
+        const bY = (oY = Object.keys(qY)[0], GQ[oY]),
+          lY = DQ.number(VY, yY);
+        null !== YY.resyncVisited && function(YY, QY) {
+          const bY = YY.resyncVisited;
+          bY.has(QY) || bY.set(QY, new Set)
+        }(YY, lY);
+        const CY = ZY.refs.has(lY) ? vY || ZY.refs.get(lY) : bY.constructor.initializeForDecoder();
+        if (fY = CY.clone(!0), fY[xY] = Object.values(qY)[0], vY) {
+          let YY = vY[BY];
+          if (void 0 !== YY && lY !== YY) {
+            (QY & HY.DELETE) !== HY.DELETE && ZY.removeRef(YY);
+            const bY = vY.entries();
+            let lY;
             for (;
-              (Zp = gp.next()) && !Zp.done;) {
-              const [op, gp] = Zp.value;
-              "object" === typeof gp && (pp = gp[Dp]), Ip?.push({
-                ref: zp,
-                refId: pp,
-                op: Tp.DELETE,
-                field: op,
+              (lY = bY.next()) && !lY.done;) {
+              const [QY, bY] = lY.value;
+              "object" === typeof bY && (YY = bY[BY]), pY?.push({
+                ref: vY,
+                refId: YY,
+                op: HY.DELETE,
+                field: QY,
                 value: void 0,
-                previousValue: gp
+                previousValue: bY
               })
             }
           }
         }
-        lp.addRef(Zp, bp, jp !== zp || op === Tp.DELETE_AND_ADD && jp === zp)
+        ZY.addRef(lY, fY, CY !== vY || QY === HY.DELETE_AND_ADD && CY === vY)
       }
-      var qp;
-      return bp
+      var oY;
+      return fY
     }
-    const Kg = function(pp, op, gp, Zp, Tp) {
-        const zp = op[gp.offset++],
-          Op = Zp.constructor[Symbol.metadata],
-          Dp = zp >> 6 << 6,
-          ap = zp % (Dp || 255),
-          Bp = Op[ap];
-        if (void 0 === Bp) return console.warn("@colyseus/schema: field not defined at", {
-          index: ap,
-          ref: Zp.constructor.name,
-          metadata: Op
+    const Tb = function(YY, QY, bY, lY, HY) {
+        const vY = QY[bY.offset++],
+          qY = lY.constructor[Symbol.metadata],
+          BY = vY >> 6 << 6,
+          VY = vY % (BY || 255),
+          yY = qY[VY];
+        if (void 0 === yY) return console.warn("@colyseus/schema: field not defined at", {
+          index: VY,
+          ref: lY.constructor.name,
+          metadata: qY
         }), -1;
-        const Ip = !0 === Bp.deprecated,
-          lp = Ip ? void 0 : Zp[bp](ap),
-          jp = fg(pp, Dp, Zp, ap, lp, Bp.type, op, gp, Tp);
-        Ip || (null !== jp && void 0 !== jp && (Zp[Bp.name] = jp), lp !== jp && Tp?.push({
-          ref: Zp,
-          refId: pp.currentRefId,
-          op: Dp,
-          field: Bp.name,
-          value: jp,
-          previousValue: lp
+        const pY = !0 === yY.deprecated,
+          ZY = pY ? void 0 : lY[fY](VY),
+          CY = Xb(YY, BY, lY, VY, ZY, yY.type, QY, bY, HY);
+        pY || (null !== CY && void 0 !== CY && (lY[yY.name] = CY), ZY !== CY && HY?.push({
+          ref: lY,
+          refId: YY.currentRefId,
+          op: BY,
+          field: yY.name,
+          value: CY,
+          previousValue: ZY
         }))
       },
-      Ng = function(pp, op, gp, Zp, zp) {
-        const Op = Zp[Up] ?? Zp,
-          Dp = op[gp.offset++];
-        if (Dp === Tp.CLEAR) return pp.removeChildRefs(Op, zp), void Op.clear();
-        const ap = So.number(op, gp),
-          Bp = Op[ip],
-          Ip = Op.constructor.COLLECTION_KIND;
-        let lp;
-        (Dp & Tp.ADD) === Tp.ADD ? Ip === Qg ? (lp = So.string(op, gp), Op.setIndex(ap, lp)) : lp = ap : lp = Op.getIndex(ap);
-        const jp = Op[bp](ap),
-          qp = fg(pp, Dp, Zp, ap, jp, Bp, op, gp, zp);
-        if (null !== pp.resyncVisited && ug(pp, Zp, Dp, lp, jp, qp, zp), null !== qp && void 0 !== qp) switch (Ip) {
-          case Qg:
-            Op.$items.set(lp, qp);
+      Rb = function(YY, QY, bY, lY, vY) {
+        const qY = lY[KY] ?? lY,
+          BY = QY[bY.offset++];
+        if (BY === HY.CLEAR) return YY.removeChildRefs(qY, vY), void qY.clear();
+        const VY = DQ.number(QY, bY),
+          yY = qY[xY],
+          pY = qY.constructor.COLLECTION_KIND;
+        let ZY;
+        (BY & HY.ADD) === HY.ADD ? pY === Ib ? (ZY = DQ.string(QY, bY), qY.setIndex(VY, ZY)) : ZY = VY : ZY = qY.getIndex(VY);
+        const CY = qY[fY](VY),
+          oY = Xb(YY, BY, lY, VY, CY, yY, QY, bY, vY);
+        if (null !== YY.resyncVisited && Eb(YY, lY, BY, ZY, CY, oY, vY), null !== oY && void 0 !== oY) switch (pY) {
+          case Ib:
+            qY.$items.set(ZY, oY);
             break;
-          case Eg:
-            Op.$setAt(ap, qp, null !== pp.resyncVisited && Dp === Tp.ADD ? Tp.REPLACE : Dp);
+          case sb:
+            qY.$setAt(VY, oY, null !== YY.resyncVisited && BY === HY.ADD ? HY.REPLACE : BY);
             break;
-          case hg:
-          case tg:
-          case eg:
-            Op.$items.has(ap) || (Op.$items.set(ap, qp), "number" === typeof Op.$refId && ap >= Op.$refId && (Op.$refId = ap + 1));
+          case nb:
+          case Mb:
+          case ab:
+            qY.$items.has(VY) || (qY.$items.set(VY, oY), "number" === typeof qY.$refId && VY >= qY.$refId && (qY.$refId = VY + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${Op.constructor?.name} \u2014 item at index ${ap} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${qY.constructor?.name} \u2014 item at index ${VY} was not stored.`)
         }
-        jp !== qp && zp?.push({
-          ref: Zp,
-          refId: pp.currentRefId,
-          op: Dp,
-          dynamicIndex: lp,
-          value: qp,
-          previousValue: jp
+        CY !== oY && vY?.push({
+          ref: lY,
+          refId: YY.currentRefId,
+          op: BY,
+          dynamicIndex: ZY,
+          value: oY,
+          previousValue: CY
         })
       },
-      pZ = function(pp, op, gp, Zp, zp) {
-        const Op = Zp[Up] ?? Zp;
-        let Dp, ap = op[gp.offset++];
-        if (ap === Tp.CLEAR) return pp.removeChildRefs(Op, zp), void Op.clear();
-        if (ap === Tp.REVERSE) return void Op.items.reverse();
-        if (ap === Tp.DELETE_BY_REFID) {
-          const ap = So.number(op, gp),
-            Bp = pp.root.refs.get(ap);
-          if (void 0 === Bp) return;
-          if (pp.root.removeRef(ap), Dp = Op.findIndex((pp => pp === Bp)), -1 === Dp) return;
-          return Op[jp](Dp), void zp?.push({
-            ref: Zp,
-            refId: pp.currentRefId,
-            op: Tp.DELETE,
-            dynamicIndex: Dp,
+      Sb = function(YY, QY, bY, lY, vY) {
+        const qY = lY[KY] ?? lY;
+        let BY, VY = QY[bY.offset++];
+        if (VY === HY.CLEAR) return YY.removeChildRefs(qY, vY), void qY.clear();
+        if (VY === HY.REVERSE) return void qY.items.reverse();
+        if (VY === HY.DELETE_BY_REFID) {
+          const VY = DQ.number(QY, bY),
+            yY = YY.root.refs.get(VY);
+          if (void 0 === yY) return;
+          if (YY.root.removeRef(VY), BY = qY.findIndex((YY => YY === yY)), -1 === BY) return;
+          return qY[CY](BY), void vY?.push({
+            ref: lY,
+            refId: YY.currentRefId,
+            op: HY.DELETE,
+            dynamicIndex: BY,
             value: void 0,
-            previousValue: Bp
+            previousValue: yY
           })
         }
-        if (ap === Tp.ADD_BY_REFID) {
-          const Zp = So.number(op, gp),
-            Tp = pp.root.refs.get(Zp);
-          Tp && (Dp = Op.findIndex((pp => pp === Tp))), -1 !== Dp && void 0 !== Dp || (Dp = Op.length)
-        } else Dp = So.number(op, gp);
-        const Bp = Op[ip];
-        let Ip = Dp;
-        const lp = Op.items[Dp],
-          bp = fg(pp, ap, Zp, Dp, lp, Bp, op, gp, zp);
-        null !== pp.resyncVisited && ug(pp, Zp, ap, Dp, lp, bp, zp), null !== bp && void 0 !== bp && bp !== lp && Op.$setAt(Dp, bp, null !== pp.resyncVisited && ap === Tp.ADD ? Tp.REPLACE : ap), lp !== bp && zp?.push({
-          ref: Zp,
-          refId: pp.currentRefId,
-          op: ap,
-          dynamicIndex: Ip,
-          value: bp,
-          previousValue: lp
+        if (VY === HY.ADD_BY_REFID) {
+          const lY = DQ.number(QY, bY),
+            HY = YY.root.refs.get(lY);
+          HY && (BY = qY.findIndex((YY => YY === HY))), -1 !== BY && void 0 !== BY || (BY = qY.length)
+        } else BY = DQ.number(QY, bY);
+        const yY = qY[xY];
+        let pY = BY;
+        const ZY = qY.items[BY],
+          fY = Xb(YY, VY, lY, BY, ZY, yY, QY, bY, vY);
+        null !== YY.resyncVisited && Eb(YY, lY, VY, BY, ZY, fY, vY), null !== fY && void 0 !== fY && fY !== ZY && qY.$setAt(BY, fY, null !== YY.resyncVisited && VY === HY.ADD ? HY.REPLACE : VY), ZY !== fY && vY?.push({
+          ref: lY,
+          refId: YY.currentRefId,
+          op: VY,
+          dynamicIndex: pY,
+          value: fY,
+          previousValue: ZY
         })
       };
-    class oZ extends Error {}
+    class Jb extends Error {}
 
-    function gZ(pp, op, gp, Zp) {
-      if (!(pp instanceof op)) throw new oZ(`a '${op.name}' was expected, but '${pp&&pp.constructor.name}' was provided in ${gp.constructor.name}#${Zp}`)
+    function kb(YY, QY, bY, lY) {
+      if (!(YY instanceof QY)) throw new Jb(`a '${QY.name}' was expected, but '${YY&&YY.constructor.name}' was provided in ${bY.constructor.name}#${lY}`)
     }
-    const ZZ = (pp, op) => {
-        const gp = pp.toString(),
-          Zp = op.toString();
-        return gp < Zp ? -1 : gp > Zp ? 1 : 0
+    const Yl = (YY, QY) => {
+        const bY = YY.toString(),
+          lY = QY.toString();
+        return bY < lY ? -1 : bY > lY ? 1 : 0
       },
-      TZ = {
-        get: (pp, op) => "symbol" === typeof op || isNaN(op) ? Reflect.get(pp, op) : pp.items[op],
-        set: (pp, op, gp) => {
-          if ("symbol" !== typeof op && !isNaN(op)) {
-            if (void 0 === gp || null === gp) pp.$deleteAt(op);
+      Ql = {
+        get: (YY, QY) => "symbol" === typeof QY || isNaN(QY) ? Reflect.get(YY, QY) : YY.items[QY],
+        set: (YY, QY, bY) => {
+          if ("symbol" !== typeof QY && !isNaN(QY)) {
+            if (void 0 === bY || null === bY) YY.$deleteAt(QY);
             else {
-              let Zp;
-              if (gp[Cp]) {
-                gZ(gp, pp[ip], pp, op);
-                const zp = pp.items[op];
-                pp.isMovingItems ? (Zp = pp.$wireIndex(Number(op)), void 0 !== zp ? gp[Cp].isNew ? pp[Cp].indexedOperation(Zp, Tp.MOVE_AND_ADD) : (pp[Cp].getChange(Zp) & Tp.DELETE) === Tp.DELETE ? pp[Cp].indexedOperation(Zp, Tp.DELETE_AND_MOVE) : pp[Cp].indexedOperation(Zp, Tp.MOVE) : gp[Cp].isNew && pp[Cp].indexedOperation(Zp, Tp.ADD), gp[Cp].setParent(pp, pp[Cp].root, Zp)) : Zp = pp.$changeAt(Number(op), gp), void 0 !== zp && zp[Cp].root?.remove(zp[Cp])
-              } else Zp = pp.$changeAt(Number(op), gp);
-              pp.items[op] = gp, void 0 !== Zp && (pp.tmpItems[Zp] = gp)
+              let lY;
+              if (bY[FY]) {
+                kb(bY, YY[xY], YY, QY);
+                const vY = YY.items[QY];
+                YY.isMovingItems ? (lY = YY.$wireIndex(Number(QY)), void 0 !== vY ? bY[FY].isNew ? YY[FY].indexedOperation(lY, HY.MOVE_AND_ADD) : (YY[FY].getChange(lY) & HY.DELETE) === HY.DELETE ? YY[FY].indexedOperation(lY, HY.DELETE_AND_MOVE) : YY[FY].indexedOperation(lY, HY.MOVE) : bY[FY].isNew && YY[FY].indexedOperation(lY, HY.ADD), bY[FY].setParent(YY, YY[FY].root, lY)) : lY = YY.$changeAt(Number(QY), bY), void 0 !== vY && vY[FY].root?.remove(vY[FY])
+              } else lY = YY.$changeAt(Number(QY), bY);
+              YY.items[QY] = bY, void 0 !== lY && (YY.tmpItems[lY] = bY)
             }
             return !0
           }
-          return Reflect.set(pp, op, gp)
+          return Reflect.set(YY, QY, bY)
         },
-        deleteProperty: (pp, op) => ("number" === typeof op ? pp.$deleteAt(op) : delete pp[op], !0),
-        has: (pp, op) => "symbol" === typeof op || isNaN(Number(op)) ? Reflect.has(pp, op) : Reflect.has(pp.items, op)
+        deleteProperty: (YY, QY) => ("number" === typeof QY ? YY.$deleteAt(QY) : delete YY[QY], !0),
+        has: (YY, QY) => "symbol" === typeof QY || isNaN(Number(QY)) ? Reflect.has(YY, QY) : Reflect.has(YY.items, QY)
       };
-    class zZ {
-      [Cp];
-      [Dp];
-      [Up];
-      [ip];
+    class bl {
+      [FY];
+      [BY];
+      [KY];
+      [xY];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[Bp] = Hg;
-      static[Ip] = pZ;
-      static COLLECTION_KIND = Eg;
-      static[lp](pp, op, gp) {
-        if (!gp) return !0;
-        const Zp = pp[Up] ?? pp;
-        return "string" === typeof Zp[ip] || gp.isChangeTreeVisible(Zp.tmpItems[op]?.[Cp])
+      static[yY] = tb;
+      static[pY] = Sb;
+      static COLLECTION_KIND = sb;
+      static[ZY](YY, QY, bY) {
+        if (!bY) return !0;
+        const lY = YY[KY] ?? YY;
+        return "string" === typeof lY[xY] || bY.isChangeTreeVisible(lY.tmpItems[QY]?.[FY])
       }
-      static is(pp) {
-        return Array.isArray(pp) || void 0 !== pp.array
+      static is(YY) {
+        return Array.isArray(YY) || void 0 !== YY.array
       }
-      static from(pp) {
-        return new zZ(...Array.from(pp))
+      static from(YY) {
+        return new bl(...Array.from(YY))
       }
       constructor() {
-        this[ip] = void 0, this[Up] = this;
-        const pp = new Proxy(this, TZ);
-        return Object.defineProperty(this, Cp, {
-          value: new ng(pp, this),
+        this[xY] = void 0, this[KY] = this;
+        const YY = new Proxy(this, Ql);
+        return Object.defineProperty(this, FY, {
+          value: new wb(YY, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), pp
+        }), arguments.length > 0 && this.push(...arguments), YY
       }
       static initializeForDecoder() {
-        const pp = Object.create(zZ.prototype);
-        pp.items = [], pp.isMovingItems = !1, pp._needsCompaction = !1, pp[ip] = void 0, pp[Up] = pp;
-        const op = new Proxy(pp, TZ);
-        return mg(pp, op), op
+        const YY = Object.create(bl.prototype);
+        YY.items = [], YY.isMovingItems = !1, YY._needsCompaction = !1, YY[xY] = void 0, YY[KY] = YY;
+        const QY = new Proxy(YY, Ql);
+        return gb(YY, QY), QY
       }
-      set length(pp) {
-        0 === pp ? this.clear() : pp < this.items.length ? this.splice(pp, this.length - pp) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(YY) {
+        0 === YY ? this.clear() : YY < this.items.length ? this.splice(YY, this.length - YY) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[Cp].pause()
+        this[FY].pause()
       }
       resumeTracking() {
-        this[Cp].resume()
+        this[FY].resume()
       }
-      untracked(pp) {
-        return this[Cp].untracked(pp)
+      untracked(YY) {
+        return this[FY].untracked(YY)
       }
       get isTrackingPaused() {
-        return this[Cp].paused
+        return this[FY].paused
       }
       push() {
-        const pp = this[Up],
-          op = pp.items,
-          gp = pp.tmpItems,
-          Zp = pp[Cp],
-          zp = pp[ip];
-        let Op = gp.length;
-        for (let Dp = 0, ap = arguments.length; Dp < ap; Dp++, Op++) {
-          const ap = Dp < 0 || arguments.length <= Dp ? void 0 : arguments[Dp];
-          if (void 0 === ap || null === ap) return;
-          "object" === typeof ap && zp && gZ(ap, zp, pp, Dp), Zp.indexedOperation(Op, Tp.ADD), op.push(ap), gp.push(ap), ap[Cp]?.setParent(this, Zp.root, Op)
+        const YY = this[KY],
+          QY = YY.items,
+          bY = YY.tmpItems,
+          lY = YY[FY],
+          vY = YY[xY];
+        let qY = bY.length;
+        for (let BY = 0, VY = arguments.length; BY < VY; BY++, qY++) {
+          const VY = BY < 0 || arguments.length <= BY ? void 0 : arguments[BY];
+          if (void 0 === VY || null === VY) return;
+          "object" === typeof VY && vY && kb(VY, vY, YY, BY), lY.indexedOperation(qY, HY.ADD), QY.push(VY), bY.push(VY), VY[FY]?.setParent(this, lY.root, qY)
         }
-        return Op
+        return qY
       }
       pop() {
-        const pp = this[Up],
-          op = pp.tmpItems,
-          gp = pp.deletedIndexes;
-        let Zp = -1;
-        for (let zp = op.length - 1; zp >= 0; zp--)
-          if (!0 !== gp[zp]) {
-            Zp = zp;
+        const YY = this[KY],
+          QY = YY.tmpItems,
+          bY = YY.deletedIndexes;
+        let lY = -1;
+        for (let vY = QY.length - 1; vY >= 0; vY--)
+          if (!0 !== bY[vY]) {
+            lY = vY;
             break
-          } if (Zp < 0) return;
-        const Tp = pp.$isUnsentAdd(Zp);
-        return pp[Cp].delete(Zp), Tp ? pp.$cancelAdd(Zp) : gp[Zp] = !0, pp.items.pop()
+          } if (lY < 0) return;
+        const HY = YY.$isUnsentAdd(lY);
+        return YY[FY].delete(lY), HY ? YY.$cancelAdd(lY) : bY[lY] = !0, YY.items.pop()
       }
-      at(pp) {
-        return pp < 0 && (pp += this.length), this.items[pp]
+      at(YY) {
+        return YY < 0 && (YY += this.length), this.items[YY]
       }
-      $wireIndex(pp) {
-        const op = this.deletedIndexes;
-        if (0 === op.length) return pp;
-        const gp = this.tmpItems;
-        let Zp = 0;
-        for (let Tp = 0; Tp < gp.length; Tp++)
-          if (!0 !== op[Tp]) {
-            if (Zp === pp) return Tp;
-            Zp++
-          } return gp.length + (pp - Zp)
+      $wireIndex(YY) {
+        const QY = this.deletedIndexes;
+        if (0 === QY.length) return YY;
+        const bY = this.tmpItems;
+        let lY = 0;
+        for (let HY = 0; HY < bY.length; HY++)
+          if (!0 !== QY[HY]) {
+            if (lY === YY) return HY;
+            lY++
+          } return bY.length + (YY - lY)
       }
-      $isUnsentAdd(pp) {
-        const op = this[Cp];
-        return 0 === (576 & op.flags) && !op.paused && "string" !== typeof this[ip] && op.operationAt(pp) === Tp.ADD
+      $isUnsentAdd(YY) {
+        const QY = this[FY];
+        return 0 === (576 & QY.flags) && !QY.paused && "string" !== typeof this[xY] && QY.operationAt(YY) === HY.ADD
       }
-      $cancelAdd(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const gp = this[Cp],
-          Zp = this.tmpItems[pp];
-        this.tmpItems.splice(pp, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(pp, 1), gp.removeAt(pp, 1);
-        const Tp = Zp?.[Cp];
-        void 0 !== Tp && void 0 === Tp.root && Tp.removeParent(this), op && this.$reindexChildren(pp)
+      $cancelAdd(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const bY = this[FY],
+          lY = this.tmpItems[YY];
+        this.tmpItems.splice(YY, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(YY, 1), bY.removeAt(YY, 1);
+        const HY = lY?.[FY];
+        void 0 !== HY && void 0 === HY.root && HY.removeParent(this), QY && this.$reindexChildren(YY)
       }
-      $reindexChildren(pp, op) {
-        if (!this[Cp].hasFilteredFields) return;
-        if ("string" === typeof this[ip]) return;
-        const gp = this.tmpItems,
-          Zp = gp.length;
-        if (void 0 !== op)
-          for (; pp < Zp && gp[pp] === op[pp];) pp++;
-        for (let Tp = pp; Tp < Zp; Tp++) gp[Tp]?.[Cp]?.setParentIndex(this, Tp)
+      $reindexChildren(YY, QY) {
+        if (!this[FY].hasFilteredFields) return;
+        if ("string" === typeof this[xY]) return;
+        const bY = this.tmpItems,
+          lY = bY.length;
+        if (void 0 !== QY)
+          for (; YY < lY && bY[YY] === QY[YY];) YY++;
+        for (let HY = YY; HY < lY; HY++) bY[HY]?.[FY]?.setParentIndex(this, HY)
       }
-      $changeAt(pp, op) {
-        if (void 0 === op || null === op) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[pp] === op) return;
-        const gp = void 0 !== this.items[pp] ? "object" === typeof op ? Tp.DELETE_AND_ADD : Tp.REPLACE : Tp.ADD,
-          Zp = this.$wireIndex(pp),
-          zp = this[Cp];
-        return zp.change(Zp, gp), op[Cp]?.setParent(this, zp.root, Zp), Zp
+      $changeAt(YY, QY) {
+        if (void 0 === QY || null === QY) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[YY] === QY) return;
+        const bY = void 0 !== this.items[YY] ? "object" === typeof QY ? HY.DELETE_AND_ADD : HY.REPLACE : HY.ADD,
+          lY = this.$wireIndex(YY),
+          vY = this[FY];
+        return vY.change(lY, bY), QY[FY]?.setParent(this, vY.root, lY), lY
       }
-      $deleteAt(pp, op) {
-        this[Cp].delete(this.$wireIndex(pp), op)
+      $deleteAt(YY, QY) {
+        this[FY].delete(this.$wireIndex(YY), QY)
       }
-      $setAt(pp, op, gp) {
-        gp === Tp.ADD && void 0 !== this.items[pp] ? this.items.splice(pp, 0, op) : gp === Tp.DELETE_AND_MOVE ? (this.items.splice(pp, 1), this.items[pp] = op) : (pp > this.items.length && (this._needsCompaction = !0), this.items[pp] = op)
+      $setAt(YY, QY, bY) {
+        bY === HY.ADD && void 0 !== this.items[YY] ? this.items.splice(YY, 0, QY) : bY === HY.DELETE_AND_MOVE ? (this.items.splice(YY, 1), this.items[YY] = QY) : (YY > this.items.length && (this._needsCompaction = !0), this.items[YY] = QY)
       }
       clear() {
-        const pp = this[Up];
-        if (0 === pp.items.length) return;
-        const op = pp[Cp];
-        op.forEachChild(((pp, gp) => {
-          op.root?.remove(pp)
-        })), op.discard(), op.operation(Tp.CLEAR), pp.items.length = 0, pp.tmpItems.length = 0
-      } [dp]() {
-        const pp = this[Up] ?? this,
-          op = pp[Cp];
-        if (op.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const gp = pp.items;
-        for (let Zp = 0; Zp < gp.length; Zp++) gp[Zp]?.[dp]?.();
-        pp.items.length = 0, pp.tmpItems.length = 0, pp.deletedIndexes.length = 0, op.recycle(), pp[Dp] = void 0
+        const YY = this[KY];
+        if (0 === YY.items.length) return;
+        const QY = YY[FY];
+        QY.forEachChild(((YY, bY) => {
+          QY.root?.remove(YY)
+        })), QY.discard(), QY.operation(HY.CLEAR), YY.items.length = 0, YY.tmpItems.length = 0
+      } [DY]() {
+        const YY = this[KY] ?? this,
+          QY = YY[FY];
+        if (QY.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const bY = YY.items;
+        for (let lY = 0; lY < bY.length; lY++) bY[lY]?.[DY]?.();
+        YY.items.length = 0, YY.tmpItems.length = 0, YY.deletedIndexes.length = 0, QY.recycle(), YY[BY] = void 0
       }
       concat() {
-        return new zZ(...this.items.concat(...arguments))
+        return new bl(...this.items.concat(...arguments))
       }
-      join(pp) {
-        return this.items.join(pp)
+      join(YY) {
+        return this.items.join(YY)
       }
       reverse() {
-        const pp = this[Up],
-          op = pp[Cp];
-        if (op.has() || pp.deletedIndexes.length > 0) {
-          const op = pp.items.slice().reverse();
-          return this.clear(), this.push(...op), this
+        const YY = this[KY],
+          QY = YY[FY];
+        if (QY.has() || YY.deletedIndexes.length > 0) {
+          const QY = YY.items.slice().reverse();
+          return this.clear(), this.push(...QY), this
         }
-        return op.operation(Tp.REVERSE), pp.items.reverse(), pp.tmpItems.reverse(), pp.$reindexChildren(0), this
+        return QY.operation(HY.REVERSE), YY.items.reverse(), YY.tmpItems.reverse(), YY.$reindexChildren(0), this
       }
       shift() {
-        const pp = this[Up],
-          op = pp.items;
-        if (0 === op.length) return;
-        const gp = pp[Cp],
-          Zp = pp.deletedIndexes;
-        let zp = 0;
-        for (; !0 === Zp[zp];) zp++;
-        const Op = pp.$isUnsentAdd(zp);
-        return gp.delete(zp, Tp.DELETE), Op ? pp.$cancelAdd(zp) : Zp[zp] = !0, op.shift()
+        const YY = this[KY],
+          QY = YY.items;
+        if (0 === QY.length) return;
+        const bY = YY[FY],
+          lY = YY.deletedIndexes;
+        let vY = 0;
+        for (; !0 === lY[vY];) vY++;
+        const qY = YY.$isUnsentAdd(vY);
+        return bY.delete(vY, HY.DELETE), qY ? YY.$cancelAdd(vY) : lY[vY] = !0, QY.shift()
       }
-      slice(pp, op) {
-        const gp = new zZ;
-        return gp.push(...this.items.slice(pp, op)), gp
+      slice(YY, QY) {
+        const bY = new bl;
+        return bY.push(...this.items.slice(YY, QY)), bY
       }
       sort() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZZ;
-        const op = this[Up];
-        op.isMovingItems = !0;
-        const gp = op[Cp];
-        return op.items.sort(pp).forEach(((pp, op) => gp.change(op, Tp.REPLACE))), op.tmpItems.sort(pp), op.$reindexChildren(0), op.isMovingItems = !1, this
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Yl;
+        const QY = this[KY];
+        QY.isMovingItems = !0;
+        const bY = QY[FY];
+        return QY.items.sort(YY).forEach(((YY, QY) => bY.change(QY, HY.REPLACE))), QY.tmpItems.sort(YY), QY.$reindexChildren(0), QY.isMovingItems = !1, this
       }
-      splice(pp, op) {
-        const gp = this[Up],
-          Zp = gp[Cp],
-          zp = gp.items,
-          Op = gp.tmpItems,
-          Dp = gp.deletedIndexes,
-          ap = zp.length,
-          Bp = Op.length;
-        for (var Ip = arguments.length, lp = new Array(Ip > 2 ? Ip - 2 : 0), bp = 2; bp < Ip; bp++) lp[bp - 2] = arguments[bp];
-        const jp = lp.length,
-          qp = [];
-        for (let Tp = 0; Tp < Bp; Tp++) !0 !== Dp[Tp] && qp.push(Tp);
-        let ip;
-        if (ap > pp) {
-          void 0 === op && (op = ap - pp);
-          for (let zp = pp; zp < pp + op; zp++) {
-            const pp = qp[zp],
-              op = gp.$isUnsentAdd(pp);
-            Zp.delete(pp, Tp.DELETE), op ? (ip ??= []).push(pp) : Dp[pp] = !0
+      splice(YY, QY) {
+        const bY = this[KY],
+          lY = bY[FY],
+          vY = bY.items,
+          qY = bY.tmpItems,
+          BY = bY.deletedIndexes,
+          VY = vY.length,
+          yY = qY.length;
+        for (var pY = arguments.length, ZY = new Array(pY > 2 ? pY - 2 : 0), fY = 2; fY < pY; fY++) ZY[fY - 2] = arguments[fY];
+        const CY = ZY.length,
+          oY = [];
+        for (let HY = 0; HY < yY; HY++) !0 !== BY[HY] && oY.push(HY);
+        let xY;
+        if (VY > YY) {
+          void 0 === QY && (QY = VY - YY);
+          for (let vY = YY; vY < YY + QY; vY++) {
+            const YY = oY[vY],
+              QY = bY.$isUnsentAdd(YY);
+            lY.delete(YY, HY.DELETE), QY ? (xY ??= []).push(YY) : BY[YY] = !0
           }
-        } else op = 0;
-        if (jp > 0) {
-          const zp = qp[pp] ?? ap,
-            Bp = Math.min(jp, op);
-          for (let pp = 0; pp < Bp; pp++) {
-            const op = zp + pp;
-            let gp;
-            const ap = void 0 !== ip ? ip.indexOf(op) : -1; - 1 !== ap ? (ip.splice(ap, 1), gp = Tp.ADD) : gp = Dp[op] ? Tp.DELETE_AND_ADD : Tp.ADD, Zp.indexedOperation(op, gp), Op[op] = lp[pp], Dp[op] = !1, lp[pp][Cp]?.setParent(this, Zp.root, op)
+        } else QY = 0;
+        if (CY > 0) {
+          const vY = oY[YY] ?? VY,
+            yY = Math.min(CY, QY);
+          for (let YY = 0; YY < yY; YY++) {
+            const QY = vY + YY;
+            let bY;
+            const VY = void 0 !== xY ? xY.indexOf(QY) : -1; - 1 !== VY ? (xY.splice(VY, 1), bY = HY.ADD) : bY = BY[QY] ? HY.DELETE_AND_ADD : HY.ADD, lY.indexedOperation(QY, bY), qY[QY] = ZY[YY], BY[QY] = !1, ZY[YY][FY]?.setParent(this, lY.root, QY)
           }
-          const Ip = jp - Bp;
-          if (Ip > 0) {
-            const pp = zp + Bp;
-            Zp.insertAt(pp, Ip);
-            for (let op = 0; op < Ip; op++) lp[Bp + op][Cp]?.setParent(this, Zp.root, pp + op);
-            Dp.length > 0 && Dp.splice(pp, 0, ...new Array(Ip).fill(!1)), Op.splice(pp, 0, ...lp.slice(Bp)), gp.$reindexChildren(pp + Ip)
+          const pY = CY - yY;
+          if (pY > 0) {
+            const YY = vY + yY;
+            lY.insertAt(YY, pY);
+            for (let QY = 0; QY < pY; QY++) ZY[yY + QY][FY]?.setParent(this, lY.root, YY + QY);
+            BY.length > 0 && BY.splice(YY, 0, ...new Array(pY).fill(!1)), qY.splice(YY, 0, ...ZY.slice(yY)), bY.$reindexChildren(YY + pY)
           }
         }
-        if (void 0 !== ip && ip.length > 0) {
-          for (let pp = ip.length - 1; pp >= 0; pp--) gp.$cancelAdd(ip[pp], !1);
-          gp.$reindexChildren(ip[0])
+        if (void 0 !== xY && xY.length > 0) {
+          for (let YY = xY.length - 1; YY >= 0; YY--) bY.$cancelAdd(xY[YY], !1);
+          bY.$reindexChildren(xY[0])
         }
-        return Zp.root?.enqueueChangeTree(Zp), zp.splice(pp, op, ...lp)
+        return lY.root?.enqueueChangeTree(lY), vY.splice(YY, QY, ...ZY)
       }
       unshift() {
-        const pp = this[Up],
-          op = pp[Cp];
-        op.unshift(arguments.length);
-        for (let Zp = 0; Zp < arguments.length; Zp++)(Zp < 0 || arguments.length <= Zp ? void 0 : arguments[Zp])?.[Cp]?.setParent(this, op.root, Zp);
-        const gp = pp.deletedIndexes;
-        return gp.length > 0 && gp.unshift(...new Array(arguments.length).fill(!1)), pp.tmpItems.unshift(...arguments), pp.$reindexChildren(arguments.length), pp.items.unshift(...arguments)
+        const YY = this[KY],
+          QY = YY[FY];
+        QY.unshift(arguments.length);
+        for (let lY = 0; lY < arguments.length; lY++)(lY < 0 || arguments.length <= lY ? void 0 : arguments[lY])?.[FY]?.setParent(this, QY.root, lY);
+        const bY = YY.deletedIndexes;
+        return bY.length > 0 && bY.unshift(...new Array(arguments.length).fill(!1)), YY.tmpItems.unshift(...arguments), YY.$reindexChildren(arguments.length), YY.items.unshift(...arguments)
       }
-      indexOf(pp, op) {
-        return this.items.indexOf(pp, op)
+      indexOf(YY, QY) {
+        return this.items.indexOf(YY, QY)
       }
-      lastIndexOf(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(pp, op)
+      lastIndexOf(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(YY, QY)
       }
-      every(pp, op) {
-        return this.items.every(pp, op)
+      every(YY, QY) {
+        return this.items.every(YY, QY)
       }
-      some(pp, op) {
-        return this.items.some(pp, op)
+      some(YY, QY) {
+        return this.items.some(YY, QY)
       }
-      forEach(pp, op) {
-        return this.items.forEach(pp, op)
+      forEach(YY, QY) {
+        return this.items.forEach(YY, QY)
       }
-      map(pp, op) {
-        return this.items.map(pp, op)
+      map(YY, QY) {
+        return this.items.map(YY, QY)
       }
-      filter(pp, op) {
-        return this.items.filter(pp, op)
+      filter(YY, QY) {
+        return this.items.filter(YY, QY)
       }
-      reduce(pp, op) {
+      reduce(YY, QY) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(pp, op) {
+      reduceRight(YY, QY) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(pp, op) {
-        return this.items.find(pp, op)
+      find(YY, QY) {
+        return this.items.find(YY, QY)
       }
-      findIndex(pp, op) {
-        return this.items.findIndex(pp, op)
+      findIndex(YY, QY) {
+        return this.items.findIndex(YY, QY)
       }
-      fill(pp, op, gp) {
+      fill(YY, QY, bY) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(pp, op, gp) {
+      copyWithin(YY, QY, bY) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4349,7 +4349,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return zZ
+        return bl
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4360,118 +4360,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(pp, op) {
-        return this.items.includes(pp, op)
+      includes(YY, QY) {
+        return this.items.includes(YY, QY)
       }
-      flatMap(pp, op) {
+      flatMap(YY, QY) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(pp) {
+      flat(YY) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
+        for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(pp, op) {
-        const gp = this.items.slice();
-        return pp < 0 && (pp += this.length), gp[pp] = op, new zZ(...gp)
+      with(YY, QY) {
+        const bY = this.items.slice();
+        return YY < 0 && (YY += this.length), bY[YY] = QY, new bl(...bY)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(pp) {
-        return this.items.slice().sort(pp)
+      toSorted(YY) {
+        return this.items.slice().sort(YY)
       }
-      toSpliced(pp, op) {
-        for (var gp = arguments.length, Zp = new Array(gp > 2 ? gp - 2 : 0), Tp = 2; Tp < gp; Tp++) Zp[Tp - 2] = arguments[Tp];
-        const zp = this.items.slice();
-        return zp.splice.apply(zp, arguments), zp
+      toSpliced(YY, QY) {
+        for (var bY = arguments.length, lY = new Array(bY > 2 ? bY - 2 : 0), HY = 2; HY < bY; HY++) lY[HY - 2] = arguments[HY];
+        const vY = this.items.slice();
+        return vY.splice.apply(vY, arguments), vY
       }
       shuffle() {
-        return this.move((pp => {
-          let op = this.items.length;
-          for (; 0 != op;) {
-            let pp = Math.floor(Math.random() * op);
-            op--, [this[op], this[pp]] = [this[pp], this[op]]
+        return this.move((YY => {
+          let QY = this.items.length;
+          for (; 0 != QY;) {
+            let YY = Math.floor(Math.random() * QY);
+            QY--, [this[QY], this[YY]] = [this[YY], this[QY]]
           }
         }))
       }
-      move(pp) {
-        return this.isMovingItems = !0, pp(this), this.isMovingItems = !1, this
-      } [bp](pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const gp = this[Up] ?? this;
-        return op || gp.deletedIndexes[pp] ? gp.items[pp] : gp.tmpItems[pp] || gp.items[pp]
-      } [jp](pp) {
-        const op = this[Up] ?? this;
-        op.items[pp] = void 0, op._needsCompaction = !0
-      } [rp]() {
-        const pp = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, pp), this.deletedIndexes.length = 0)
-      } [Vp]() {
-        const pp = this[Up] ?? this;
-        pp._needsCompaction && (pp._needsCompaction = !1, pp.items = pp.items.filter((pp => void 0 !== pp)))
-      } [qp](pp, op, gp) {
-        const Zp = this[Up] ?? this,
-          Tp = Zp.items;
-        let zp = !1;
-        for (let Op = 0; Op < Tp.length; Op++) {
-          const Dp = Tp[Op];
-          pp.has(Op) ? gp(Dp) : (zp = !0, op(Dp, Op), Zp[jp](Op))
+      move(YY) {
+        return this.isMovingItems = !0, YY(this), this.isMovingItems = !1, this
+      } [fY](YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const bY = this[KY] ?? this;
+        return QY || bY.deletedIndexes[YY] ? bY.items[YY] : bY.tmpItems[YY] || bY.items[YY]
+      } [CY](YY) {
+        const QY = this[KY] ?? this;
+        QY.items[YY] = void 0, QY._needsCompaction = !0
+      } [eY]() {
+        const YY = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, YY), this.deletedIndexes.length = 0)
+      } [GY]() {
+        const YY = this[KY] ?? this;
+        YY._needsCompaction && (YY._needsCompaction = !1, YY.items = YY.items.filter((YY => void 0 !== YY)))
+      } [oY](YY, QY, bY) {
+        const lY = this[KY] ?? this,
+          HY = lY.items;
+        let vY = !1;
+        for (let qY = 0; qY < HY.length; qY++) {
+          const BY = HY[qY];
+          YY.has(qY) ? bY(BY) : (vY = !0, QY(BY, qY), lY[CY](qY))
         }
-        zp && Zp[Vp]()
+        vY && lY[GY]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((pp => "function" === typeof pp.toJSON ? pp.toJSON() : pp))
+        return this.toArray().map((YY => "function" === typeof YY.toJSON ? YY.toJSON() : YY))
       }
-      clone(pp) {
-        let op;
-        return pp ? (op = new zZ, op.push(...this.items)) : op = new zZ(...this.map((pp => pp[Cp] ? pp.clone() : pp))), op
+      clone(YY) {
+        let QY;
+        return YY ? (QY = new bl, QY.push(...this.items)) : QY = new bl(...this.map((YY => YY[FY] ? YY.clone() : YY))), QY
       }
     }
-    Ao("array", {
-      constructor: zZ
+    LQ("array", {
+      constructor: bl
     });
-    class OZ {
+    class ll {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(pp) {
-        const op = this.indexByKey[pp];
-        return void 0 === op ? void 0 : op
+      indexOf(YY) {
+        const QY = this.indexByKey[YY];
+        return void 0 === QY ? void 0 : QY
       }
-      assign(pp) {
-        const op = this.nextIndex++;
-        return this.indexByKey[pp] = op, this.keyByIndex.set(op, pp), op
+      assign(YY) {
+        const QY = this.nextIndex++;
+        return this.indexByKey[YY] = QY, this.keyByIndex.set(QY, YY), QY
       }
-      snapshot(pp, op) {
-        (this.snapshots ??= new Map).set(pp, op)
+      snapshot(YY, QY) {
+        (this.snapshots ??= new Map).set(YY, QY)
       }
-      forgetSnapshot(pp) {
-        this.snapshots?.delete(pp)
+      forgetSnapshot(YY) {
+        this.snapshots?.delete(YY)
       }
-      snapshotAt(pp) {
-        return this.snapshots?.get(pp)
+      snapshotAt(YY) {
+        return this.snapshots?.get(YY)
       }
-      setIndex(pp, op) {
-        this.keyByIndex.set(pp, op), this.indexByKey[op] = pp
+      setIndex(YY, QY) {
+        this.keyByIndex.set(YY, QY), this.indexByKey[QY] = YY
       }
-      keyOf(pp) {
-        return this.keyByIndex.get(pp)
+      keyOf(YY) {
+        return this.keyByIndex.get(YY)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [pp] of this.snapshots) {
-            const op = this.keyByIndex.get(pp);
-            void 0 !== op && (delete this.indexByKey[op], this.keyByIndex.delete(pp))
+          for (const [YY] of this.snapshots) {
+            const QY = this.keyByIndex.get(YY);
+            void 0 !== QY && (delete this.indexByKey[QY], this.keyByIndex.delete(YY))
           }
           this.snapshots.clear()
         }
@@ -4480,25 +4480,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class DZ {
-      [Cp];
-      [Dp];
+    class Hl {
+      [FY];
+      [BY];
       childType;
-      [ip];
+      [xY];
       $items = new Map;
-      journal = new OZ;
+      journal = new ll;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(pp) {
-        (this._stream ??= Jo()).maxPerTick = pp
+      set maxPerTick(YY) {
+        (this._stream ??= rQ()).maxPerTick = YY
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(pp) {
-        (this._stream ??= Jo()).priority = pp
+      set priority(YY) {
+        (this._stream ??= rQ()).priority = YY
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4506,30 +4506,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[Bp] = Gg;
-      static[Ip] = Ng;
-      static COLLECTION_KIND = Qg;
-      static[lp](pp, op, gp) {
-        if (!gp || "string" === typeof pp[ip]) return !0;
-        const Zp = pp[bp](op) ?? pp.journal.snapshotAt(op);
-        return gp.isChangeTreeVisible(Zp[Cp])
+      static[yY] = ub;
+      static[pY] = Rb;
+      static COLLECTION_KIND = Ib;
+      static[ZY](YY, QY, bY) {
+        if (!bY || "string" === typeof YY[xY]) return !0;
+        const lY = YY[fY](QY) ?? YY.journal.snapshotAt(QY);
+        return bY.isChangeTreeVisible(lY[FY])
       }
-      static is(pp) {
-        return void 0 !== pp.map
+      static is(YY) {
+        return void 0 !== YY.map
       }
-      constructor(pp) {
-        if (Object.defineProperty(this, Cp, {
-            value: new ng(this),
+      constructor(YY) {
+        if (Object.defineProperty(this, FY, {
+            value: new wb(this),
             enumerable: !1,
             writable: !0
-          }), this[ip] = void 0, pp)
-          if (pp instanceof Map || pp instanceof DZ) pp.forEach(((pp, op) => this.set(op, pp)));
+          }), this[xY] = void 0, YY)
+          if (YY instanceof Map || YY instanceof Hl) YY.forEach(((YY, QY) => this.set(QY, YY)));
           else
-            for (const op in pp) this.set(op, pp[op])
+            for (const QY in YY) this.set(QY, YY[QY])
       }
       static initializeForDecoder() {
-        const pp = Object.create(DZ.prototype);
-        return pp.$items = new Map, pp.journal = new OZ, pp[ip] = void 0, mg(pp), pp
+        const YY = Object.create(Hl.prototype);
+        return YY.$items = new Map, YY.journal = new ll, YY[xY] = void 0, gb(YY), YY
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4537,61 +4537,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return DZ
+        return Hl
       }
-      set(pp, op) {
-        if (void 0 === op || null === op) throw new Error(`MapSchema#set('${pp}', ${op}): trying to set ${op} value on '${pp}'.`);
-        "object" === typeof op && this[ip] && gZ(op, this[ip], this, pp), pp = pp.toString();
-        const gp = this[Cp],
-          Zp = void 0 !== op[Cp],
-          zp = this.journal;
-        let Op, Dp = zp.indexOf(pp);
-        if (void 0 !== Dp) {
-          Op = Tp.REPLACE;
-          const gp = this.$items.get(pp);
-          if (gp === op) return;
-          Zp && (Op = Tp.DELETE_AND_ADD, void 0 !== gp && gp[Cp].root?.remove(gp[Cp])), void 0 !== zp.snapshotAt(Dp) && zp.forgetSnapshot(Dp)
-        } else Dp = zp.assign(pp), Op = Tp.ADD;
-        return this.$items.set(pp, op), Op === Tp.ADD && gp.isStreamCollection ? void 0 !== gp.root && ko(this, gp.root, Dp) : gp.change(Dp, Op), Zp && op[Cp].setParent(this, gp.root, Dp), this
+      set(YY, QY) {
+        if (void 0 === QY || null === QY) throw new Error(`MapSchema#set('${YY}', ${QY}): trying to set ${QY} value on '${YY}'.`);
+        "object" === typeof QY && this[xY] && kb(QY, this[xY], this, YY), YY = YY.toString();
+        const bY = this[FY],
+          lY = void 0 !== QY[FY],
+          vY = this.journal;
+        let qY, BY = vY.indexOf(YY);
+        if (void 0 !== BY) {
+          qY = HY.REPLACE;
+          const bY = this.$items.get(YY);
+          if (bY === QY) return;
+          lY && (qY = HY.DELETE_AND_ADD, void 0 !== bY && bY[FY].root?.remove(bY[FY])), void 0 !== vY.snapshotAt(BY) && vY.forgetSnapshot(BY)
+        } else BY = vY.assign(YY), qY = HY.ADD;
+        return this.$items.set(YY, QY), qY === HY.ADD && bY.isStreamCollection ? void 0 !== bY.root && cQ(this, bY.root, BY) : bY.change(BY, qY), lY && QY[FY].setParent(this, bY.root, BY), this
       }
-      get(pp) {
-        return this.$items.get(pp)
+      get(YY) {
+        return this.$items.get(YY)
       }
-      getOrInsert(pp, op) {
-        return this.$items.has(pp) ? this.$items.get(pp) : (this.set(pp, op), op)
+      getOrInsert(YY, QY) {
+        return this.$items.has(YY) ? this.$items.get(YY) : (this.set(YY, QY), QY)
       }
-      getOrInsertComputed(pp, op) {
-        if (this.$items.has(pp)) return this.$items.get(pp);
-        const gp = op(pp);
-        return this.set(pp, gp), gp
+      getOrInsertComputed(YY, QY) {
+        if (this.$items.has(YY)) return this.$items.get(YY);
+        const bY = QY(YY);
+        return this.set(YY, bY), bY
       }
-      delete(pp) {
-        if (!this.$items.has(pp)) return !1;
-        const op = this.journal.indexOf(pp),
-          gp = this.$items.get(pp),
-          Zp = this[Cp];
-        if (Zp.isStreamCollection) {
-          const Tp = Zp.root;
-          let zp = !1;
-          return void 0 !== Tp && (zp = Mo(this, Tp, this[Dp], op)), void 0 !== gp?.[Cp] && Tp?.remove(gp[Cp]), this.$items.delete(pp), zp || this.journal.snapshot(op, gp), !0
+      delete(YY) {
+        if (!this.$items.has(YY)) return !1;
+        const QY = this.journal.indexOf(YY),
+          bY = this.$items.get(YY),
+          lY = this[FY];
+        if (lY.isStreamCollection) {
+          const HY = lY.root;
+          let vY = !1;
+          return void 0 !== HY && (vY = hQ(this, HY, this[BY], QY)), void 0 !== bY?.[FY] && HY?.remove(bY[FY]), this.$items.delete(YY), vY || this.journal.snapshot(QY, bY), !0
         }
-        return this.journal.snapshot(op, gp), Zp.delete(op), this.$items.delete(pp)
+        return this.journal.snapshot(QY, bY), lY.delete(QY), this.$items.delete(YY)
       }
       clear() {
-        const pp = this[Cp];
-        pp.discard(), pp.forEachChild(((op, gp) => {
-          pp.root?.remove(op)
-        })), this.journal.reset(), this.$items.clear(), pp.operation(Tp.CLEAR)
-      } [dp]() {
-        const pp = this[Cp];
-        if (pp.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((pp => pp?.[dp]?.())), this.$items.clear(), this.journal.reset(), pp.recycle(), this[Dp] = void 0
+        const YY = this[FY];
+        YY.discard(), YY.forEachChild(((QY, bY) => {
+          YY.root?.remove(QY)
+        })), this.journal.reset(), this.$items.clear(), YY.operation(HY.CLEAR)
+      } [DY]() {
+        const YY = this[FY];
+        if (YY.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((YY => YY?.[DY]?.())), this.$items.clear(), this.journal.reset(), YY.recycle(), this[BY] = void 0
       }
-      has(pp) {
-        return this.$items.has(pp)
+      has(YY) {
+        return this.$items.has(YY)
       }
-      forEach(pp) {
-        this.$items.forEach(pp)
+      forEach(YY) {
+        this.$items.forEach(YY)
       }
       entries() {
         return this.$items.entries()
@@ -4606,69 +4606,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Cp].pause()
+        this[FY].pause()
       }
       resumeTracking() {
-        this[Cp].resume()
+        this[FY].resume()
       }
-      untracked(pp) {
-        return this[Cp].untracked(pp)
+      untracked(YY) {
+        return this[FY].untracked(YY)
       }
       get isTrackingPaused() {
-        return this[Cp].paused
+        return this[FY].paused
       }
-      setIndex(pp, op) {
-        this.journal.setIndex(pp, op)
+      setIndex(YY, QY) {
+        this.journal.setIndex(YY, QY)
       }
-      getIndex(pp) {
-        return this.journal.keyOf(pp)
-      } [bp](pp) {
-        const op = this.journal.keyOf(pp);
-        return void 0 !== op ? this.$items.get(op) : void 0
-      } [jp](pp) {
-        const op = this.journal.keyOf(pp);
-        void 0 !== op && (this.$items.delete(op), this.journal.keyByIndex.delete(pp))
-      } [qp](pp, op, gp) {
-        let Zp = null;
-        if (this.$items.forEach(((Tp, zp) => {
-            pp.has(zp) ? gp(Tp) : ((Zp ??= new Set).add(zp), op(Tp, zp))
-          })), null !== Zp) {
-          Zp.forEach((pp => {
-            this.$items.delete(pp), delete this.journal.indexByKey[pp]
+      getIndex(YY) {
+        return this.journal.keyOf(YY)
+      } [fY](YY) {
+        const QY = this.journal.keyOf(YY);
+        return void 0 !== QY ? this.$items.get(QY) : void 0
+      } [CY](YY) {
+        const QY = this.journal.keyOf(YY);
+        void 0 !== QY && (this.$items.delete(QY), this.journal.keyByIndex.delete(YY))
+      } [oY](YY, QY, bY) {
+        let lY = null;
+        if (this.$items.forEach(((HY, vY) => {
+            YY.has(vY) ? bY(HY) : ((lY ??= new Set).add(vY), QY(HY, vY))
+          })), null !== lY) {
+          lY.forEach((YY => {
+            this.$items.delete(YY), delete this.journal.indexByKey[YY]
           }));
-          const pp = [];
-          this.journal.keyByIndex.forEach(((op, gp) => {
-            Zp.has(op) && pp.push(gp)
+          const YY = [];
+          this.journal.keyByIndex.forEach(((QY, bY) => {
+            lY.has(QY) && YY.push(bY)
           }));
-          for (let op = 0; op < pp.length; op++) this.journal.keyByIndex.delete(pp[op])
+          for (let QY = 0; QY < YY.length; QY++) this.journal.keyByIndex.delete(YY[QY])
         }
-      } [rp]() {
+      } [eY]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(pp) {
-        Wo(this, pp)
+      _dropView(YY) {
+        zQ(this, YY)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (pp => {
-          let [op, gp] = pp;
-          return [op, "function" === typeof gp.toJSON ? gp.toJSON() : gp]
+        return Object.fromEntries(Array.from(this, (YY => {
+          let [QY, bY] = YY;
+          return [QY, "function" === typeof bY.toJSON ? bY.toJSON() : bY]
         })))
       }
-      clone(pp) {
-        let op;
-        return pp ? op = Object.assign(new DZ, this) : (op = new DZ, this.forEach(((pp, gp) => {
-          pp[Cp] ? op.set(gp, pp.clone()) : op.set(gp, pp)
-        }))), op
+      clone(YY) {
+        let QY;
+        return YY ? QY = Object.assign(new Hl, this) : (QY = new Hl, this.forEach(((YY, bY) => {
+          YY[FY] ? QY.set(bY, YY.clone()) : QY.set(bY, YY)
+        }))), QY
       }
     }
-    Ao("map", {
-      constructor: DZ
+    LQ("map", {
+      constructor: Hl
     });
-    class aZ {
-      [Cp];
-      [Dp];
-      [ip];
+    class vl {
+      [FY];
+      [BY];
+      [xY];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4676,79 +4676,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(pp) {
-        (this._stream ??= Jo()).maxPerTick = pp
+      set maxPerTick(YY) {
+        (this._stream ??= rQ()).maxPerTick = YY
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(pp) {
-        (this._stream ??= Jo()).priority = pp
+      set priority(YY) {
+        (this._stream ??= rQ()).priority = YY
       }
-      static[Bp] = wg;
-      static[Ip] = Ng;
-      static COLLECTION_KIND = tg;
-      static[lp](pp, op, gp) {
-        return !gp || "string" === typeof pp[ip] || gp.isChangeTreeVisible((pp[bp](op) ?? pp.deletedItems[op])[Cp])
+      static[yY] = Ob;
+      static[pY] = Rb;
+      static COLLECTION_KIND = Mb;
+      static[ZY](YY, QY, bY) {
+        return !bY || "string" === typeof YY[xY] || bY.isChangeTreeVisible((YY[fY](QY) ?? YY.deletedItems[QY])[FY])
       }
-      static is(pp) {
-        return void 0 !== pp.collection
+      static is(YY) {
+        return void 0 !== YY.collection
       }
-      constructor(pp) {
-        Object.defineProperty(this, Cp, {
-          value: new ng(this),
+      constructor(YY) {
+        Object.defineProperty(this, FY, {
+          value: new wb(this),
           enumerable: !1,
           writable: !0
-        }), this[ip] = void 0, pp && pp.forEach((pp => this.add(pp)))
+        }), this[xY] = void 0, YY && YY.forEach((YY => this.add(YY)))
       }
       static initializeForDecoder() {
-        const pp = Object.create(aZ.prototype);
-        return pp.$items = new Map, pp.deletedItems = {}, pp.$refId = 0, pp[ip] = void 0, mg(pp), pp
+        const YY = Object.create(vl.prototype);
+        return YY.$items = new Map, YY.deletedItems = {}, YY.$refId = 0, YY[xY] = void 0, gb(YY), YY
       }
-      add(pp) {
-        const op = this.$refId++,
-          gp = this[Cp];
-        return this.$items.set(op, pp), gp.isStreamCollection ? void 0 !== gp.root && ko(this, gp.root, op) : gp.change(op), void 0 !== pp[Cp] && pp[Cp].setParent(this, gp.root, op), op
+      add(YY) {
+        const QY = this.$refId++,
+          bY = this[FY];
+        return this.$items.set(QY, YY), bY.isStreamCollection ? void 0 !== bY.root && cQ(this, bY.root, QY) : bY.change(QY), void 0 !== YY[FY] && YY[FY].setParent(this, bY.root, QY), QY
       }
-      at(pp) {
-        const op = Array.from(this.$items.keys())[pp];
-        return this.$items.get(op)
+      at(YY) {
+        const QY = Array.from(this.$items.keys())[YY];
+        return this.$items.get(QY)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(pp) {
-        const op = this.$items.entries();
-        let gp, Zp;
+      delete(YY) {
+        const QY = this.$items.entries();
+        let bY, lY;
         for (;
-          (Zp = op.next()) && !Zp.done;)
-          if (pp === Zp.value[1]) {
-            gp = Zp.value[0];
+          (lY = QY.next()) && !lY.done;)
+          if (YY === lY.value[1]) {
+            bY = lY.value[0];
             break
-          } if (void 0 === gp) return !1;
-        const Tp = this[Cp];
-        if (Tp.isStreamCollection) {
-          const pp = Tp.root,
-            op = this.$items.get(gp);
-          return void 0 !== pp && Mo(this, pp, this[Dp], gp), void 0 !== op?.[Cp] && pp?.remove(op[Cp]), this.deletedItems[gp] = op, this.$items.delete(gp)
+          } if (void 0 === bY) return !1;
+        const HY = this[FY];
+        if (HY.isStreamCollection) {
+          const YY = HY.root,
+            QY = this.$items.get(bY);
+          return void 0 !== YY && hQ(this, YY, this[BY], bY), void 0 !== QY?.[FY] && YY?.remove(QY[FY]), this.deletedItems[bY] = QY, this.$items.delete(bY)
         }
-        return this.deletedItems[gp] = Tp.delete(gp), this.$items.delete(gp)
+        return this.deletedItems[bY] = HY.delete(bY), this.$items.delete(bY)
       }
       clear() {
-        const pp = this[Cp];
-        pp.discard(), pp.forEachChild(((op, gp) => {
-          pp.root?.remove(op)
-        })), this.$items.clear(), pp.operation(Tp.CLEAR)
-      } [dp]() {
-        const pp = this[Cp];
-        if (pp.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((pp => pp?.[dp]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, pp.recycle(), this[Dp] = void 0
+        const YY = this[FY];
+        YY.discard(), YY.forEachChild(((QY, bY) => {
+          YY.root?.remove(QY)
+        })), this.$items.clear(), YY.operation(HY.CLEAR)
+      } [DY]() {
+        const YY = this[FY];
+        if (YY.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((YY => YY?.[DY]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, YY.recycle(), this[BY] = void 0
       }
-      has(pp) {
-        return Array.from(this.$items.values()).some((op => op === pp))
+      has(YY) {
+        return Array.from(this.$items.values()).some((QY => QY === YY))
       }
-      forEach(pp) {
-        this.$items.forEach(((op, gp, Zp) => pp(op, gp, this)))
+      forEach(YY) {
+        this.$items.forEach(((QY, bY, lY) => YY(QY, bY, this)))
       }
       values() {
         return this.$items.values()
@@ -4757,62 +4757,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Cp].pause()
+        this[FY].pause()
       }
       resumeTracking() {
-        this[Cp].resume()
+        this[FY].resume()
       }
-      untracked(pp) {
-        return this[Cp].untracked(pp)
+      untracked(YY) {
+        return this[FY].untracked(YY)
       }
       get isTrackingPaused() {
-        return this[Cp].paused
+        return this[FY].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(pp, op) {}
-      getIndex(pp) {
-        return pp
-      } [bp](pp) {
-        return this.$items.get(pp)
-      } [jp](pp) {
-        this.$items.delete(pp)
-      } [qp](pp, op, gp) {
-        let Zp = null;
-        if (this.$items.forEach(((Tp, zp) => {
-            pp.has(zp) ? gp(Tp) : ((Zp ??= []).push(zp), op(Tp, zp))
-          })), null !== Zp)
-          for (let Tp = 0; Tp < Zp.length; Tp++) this[jp](Zp[Tp])
-      } [rp]() {
-        for (const pp in this.deletedItems) delete this.deletedItems[pp]
+      setIndex(YY, QY) {}
+      getIndex(YY) {
+        return YY
+      } [fY](YY) {
+        return this.$items.get(YY)
+      } [CY](YY) {
+        this.$items.delete(YY)
+      } [oY](YY, QY, bY) {
+        let lY = null;
+        if (this.$items.forEach(((HY, vY) => {
+            YY.has(vY) ? bY(HY) : ((lY ??= []).push(vY), QY(HY, vY))
+          })), null !== lY)
+          for (let HY = 0; HY < lY.length; HY++) this[CY](lY[HY])
+      } [eY]() {
+        for (const YY in this.deletedItems) delete this.deletedItems[YY]
       }
-      _dropView(pp) {
-        Wo(this, pp)
+      _dropView(YY) {
+        zQ(this, YY)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const pp = [];
-        return this.forEach(((op, gp) => {
-          pp.push("function" === typeof op.toJSON ? op.toJSON() : op)
-        })), pp
+        const YY = [];
+        return this.forEach(((QY, bY) => {
+          YY.push("function" === typeof QY.toJSON ? QY.toJSON() : QY)
+        })), YY
       }
-      clone(pp) {
-        let op;
-        return pp ? op = Object.assign(new aZ, this) : (op = new aZ, this.forEach((pp => {
-          pp[Cp] ? op.add(pp.clone()) : op.add(pp)
-        }))), op
+      clone(YY) {
+        let QY;
+        return YY ? QY = Object.assign(new vl, this) : (QY = new vl, this.forEach((YY => {
+          YY[FY] ? QY.add(YY.clone()) : QY.add(YY)
+        }))), QY
       }
     }
-    Ao("collection", {
-      constructor: aZ
+    LQ("collection", {
+      constructor: vl
     });
-    class BZ {
-      [Cp];
-      [Dp];
-      [ip];
+    class ql {
+      [FY];
+      [BY];
+      [xY];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4820,81 +4820,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(pp) {
-        (this._stream ??= Jo()).maxPerTick = pp
+      set maxPerTick(YY) {
+        (this._stream ??= rQ()).maxPerTick = YY
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(pp) {
-        (this._stream ??= Jo()).priority = pp
+      set priority(YY) {
+        (this._stream ??= rQ()).priority = YY
       }
-      static[Bp] = wg;
-      static[Ip] = Ng;
-      static COLLECTION_KIND = hg;
-      static[lp](pp, op, gp) {
-        return !gp || "string" === typeof pp[ip] || gp.isVisible((pp[bp](op) ?? pp.deletedItems[op])[Cp])
+      static[yY] = Ob;
+      static[pY] = Rb;
+      static COLLECTION_KIND = nb;
+      static[ZY](YY, QY, bY) {
+        return !bY || "string" === typeof YY[xY] || bY.isVisible((YY[fY](QY) ?? YY.deletedItems[QY])[FY])
       }
-      static is(pp) {
-        return void 0 !== pp.set
+      static is(YY) {
+        return void 0 !== YY.set
       }
-      constructor(pp) {
-        Object.defineProperty(this, Cp, {
-          value: new ng(this),
+      constructor(YY) {
+        Object.defineProperty(this, FY, {
+          value: new wb(this),
           enumerable: !1,
           writable: !0
-        }), this[ip] = void 0, pp && pp.forEach((pp => this.add(pp)))
+        }), this[xY] = void 0, YY && YY.forEach((YY => this.add(YY)))
       }
       static initializeForDecoder() {
-        const pp = Object.create(BZ.prototype);
-        return pp.$items = new Map, pp.deletedItems = {}, pp.$refId = 0, pp[ip] = void 0, mg(pp), pp
+        const YY = Object.create(ql.prototype);
+        return YY.$items = new Map, YY.deletedItems = {}, YY.$refId = 0, YY[xY] = void 0, gb(YY), YY
       }
-      add(pp) {
-        if (this.has(pp)) return !1;
-        const op = this.$refId++,
-          gp = this[Cp];
-        return this.$items.set(op, pp), gp.isStreamCollection ? void 0 !== gp.root && ko(this, gp.root, op) : gp.change(op, Tp.ADD), void 0 !== pp[Cp] && pp[Cp].setParent(this, gp.root, op), op
+      add(YY) {
+        if (this.has(YY)) return !1;
+        const QY = this.$refId++,
+          bY = this[FY];
+        return this.$items.set(QY, YY), bY.isStreamCollection ? void 0 !== bY.root && cQ(this, bY.root, QY) : bY.change(QY, HY.ADD), void 0 !== YY[FY] && YY[FY].setParent(this, bY.root, QY), QY
       }
       entries() {
         return this.$items.entries()
       }
-      delete(pp) {
-        const op = this.$items.entries();
-        let gp, Zp;
+      delete(YY) {
+        const QY = this.$items.entries();
+        let bY, lY;
         for (;
-          (Zp = op.next()) && !Zp.done;)
-          if (pp === Zp.value[1]) {
-            gp = Zp.value[0];
+          (lY = QY.next()) && !lY.done;)
+          if (YY === lY.value[1]) {
+            bY = lY.value[0];
             break
-          } if (void 0 === gp) return !1;
-        const Tp = this[Cp];
-        if (Tp.isStreamCollection) {
-          const pp = Tp.root,
-            op = this.$items.get(gp);
-          return void 0 !== pp && Mo(this, pp, this[Dp], gp), void 0 !== op?.[Cp] && pp?.remove(op[Cp]), this.deletedItems[gp] = op, this.$items.delete(gp)
+          } if (void 0 === bY) return !1;
+        const HY = this[FY];
+        if (HY.isStreamCollection) {
+          const YY = HY.root,
+            QY = this.$items.get(bY);
+          return void 0 !== YY && hQ(this, YY, this[BY], bY), void 0 !== QY?.[FY] && YY?.remove(QY[FY]), this.deletedItems[bY] = QY, this.$items.delete(bY)
         }
-        return this.deletedItems[gp] = Tp.delete(gp), this.$items.delete(gp)
+        return this.deletedItems[bY] = HY.delete(bY), this.$items.delete(bY)
       }
       clear() {
-        const pp = this[Cp];
-        pp.discard(), this.$items.clear(), pp.operation(Tp.CLEAR)
-      } [dp]() {
-        const pp = this[Cp];
-        if (pp.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((pp => pp?.[dp]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, pp.recycle(), this[Dp] = void 0
+        const YY = this[FY];
+        YY.discard(), this.$items.clear(), YY.operation(HY.CLEAR)
+      } [DY]() {
+        const YY = this[FY];
+        if (YY.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((YY => YY?.[DY]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, YY.recycle(), this[BY] = void 0
       }
-      has(pp) {
-        const op = this.$items.values();
-        let gp, Zp = !1;
+      has(YY) {
+        const QY = this.$items.values();
+        let bY, lY = !1;
         for (;
-          (gp = op.next()) && !gp.done;)
-          if (pp === gp.value) {
-            Zp = !0;
+          (bY = QY.next()) && !bY.done;)
+          if (YY === bY.value) {
+            lY = !0;
             break
-          } return Zp
+          } return lY
       }
-      forEach(pp) {
-        this.$items.forEach(((op, gp, Zp) => pp(op, gp, this)))
+      forEach(YY) {
+        this.$items.forEach(((QY, bY, lY) => YY(QY, bY, this)))
       }
       values() {
         return this.$items.values()
@@ -4903,62 +4903,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Cp].pause()
+        this[FY].pause()
       }
       resumeTracking() {
-        this[Cp].resume()
+        this[FY].resume()
       }
-      untracked(pp) {
-        return this[Cp].untracked(pp)
+      untracked(YY) {
+        return this[FY].untracked(YY)
       }
       get isTrackingPaused() {
-        return this[Cp].paused
+        return this[FY].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(pp, op) {}
-      getIndex(pp) {
-        return pp
-      } [bp](pp) {
-        return this.$items.get(pp)
-      } [jp](pp) {
-        this.$items.delete(pp)
-      } [qp](pp, op, gp) {
-        let Zp = null;
-        if (this.$items.forEach(((Tp, zp) => {
-            pp.has(zp) ? gp(Tp) : ((Zp ??= []).push(zp), op(Tp, zp))
-          })), null !== Zp)
-          for (let Tp = 0; Tp < Zp.length; Tp++) this[jp](Zp[Tp])
-      } [rp]() {
-        for (const pp in this.deletedItems) delete this.deletedItems[pp]
+      setIndex(YY, QY) {}
+      getIndex(YY) {
+        return YY
+      } [fY](YY) {
+        return this.$items.get(YY)
+      } [CY](YY) {
+        this.$items.delete(YY)
+      } [oY](YY, QY, bY) {
+        let lY = null;
+        if (this.$items.forEach(((HY, vY) => {
+            YY.has(vY) ? bY(HY) : ((lY ??= []).push(vY), QY(HY, vY))
+          })), null !== lY)
+          for (let HY = 0; HY < lY.length; HY++) this[CY](lY[HY])
+      } [eY]() {
+        for (const YY in this.deletedItems) delete this.deletedItems[YY]
       }
-      _dropView(pp) {
-        Wo(this, pp)
+      _dropView(YY) {
+        zQ(this, YY)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const pp = [];
-        return this.forEach(((op, gp) => {
-          pp.push("function" === typeof op.toJSON ? op.toJSON() : op)
-        })), pp
+        const YY = [];
+        return this.forEach(((QY, bY) => {
+          YY.push("function" === typeof QY.toJSON ? QY.toJSON() : QY)
+        })), YY
       }
-      clone(pp) {
-        let op;
-        return pp ? op = Object.assign(new BZ, this) : (op = new BZ, this.forEach((pp => {
-          pp[Cp] ? op.add(pp.clone()) : op.add(pp)
-        }))), op
+      clone(YY) {
+        let QY;
+        return YY ? QY = Object.assign(new ql, this) : (QY = new ql, this.forEach((YY => {
+          YY[FY] ? QY.add(YY.clone()) : QY.add(YY)
+        }))), QY
       }
     }
-    Ao("set", {
-      constructor: BZ
+    LQ("set", {
+      constructor: ql
     });
-    class IZ {
-      [Cp];
-      [Dp];
-      [ip];
+    class Bl {
+      [FY];
+      [BY];
+      [xY];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -4966,81 +4966,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(pp) {
-        (this._stream ??= Jo()).maxPerTick = pp
+      set maxPerTick(YY) {
+        (this._stream ??= rQ()).maxPerTick = YY
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(pp) {
-        (this._stream ??= Jo()).priority = pp
+      set priority(YY) {
+        (this._stream ??= rQ()).priority = YY
       }
       static $isStream = !0;
-      static[Bp] = wg;
-      static[Ip] = Ng;
-      static COLLECTION_KIND = eg;
-      static[lp](pp, op, gp) {
-        if (!gp) return !0;
-        const Zp = pp[bp](op);
-        return void 0 !== Zp && gp.isVisible(Zp[Cp])
+      static[yY] = Ob;
+      static[pY] = Rb;
+      static COLLECTION_KIND = ab;
+      static[ZY](YY, QY, bY) {
+        if (!bY) return !0;
+        const lY = YY[fY](QY);
+        return void 0 !== lY && bY.isVisible(lY[FY])
       }
-      static is(pp) {
-        return pp && void 0 !== pp.stream
+      static is(YY) {
+        return YY && void 0 !== YY.stream
       }
       constructor() {
-        Object.defineProperty(this, Cp, {
-          value: new ng(this),
+        Object.defineProperty(this, FY, {
+          value: new wb(this),
           enumerable: !1,
           writable: !0
-        }), this[ip] = void 0
+        }), this[xY] = void 0
       }
       static initializeForDecoder() {
-        const pp = Object.create(IZ.prototype);
-        return pp.$items = new Map, pp.$nextPosition = 0, pp._itemIndex = new Map, pp[ip] = void 0, mg(pp), pp
+        const YY = Object.create(Bl.prototype);
+        return YY.$items = new Map, YY.$nextPosition = 0, YY._itemIndex = new Map, YY[xY] = void 0, gb(YY), YY
       }
-      add(pp) {
-        if (this._itemIndex.has(pp)) return -1;
-        const op = this.$nextPosition++;
-        this.$items.set(op, pp), this._itemIndex.set(pp, op);
-        const gp = this[Cp].root;
-        return void 0 !== pp[Cp] && pp[Cp].setParent(this, gp, op), void 0 !== gp && ko(this, gp, op), op
+      add(YY) {
+        if (this._itemIndex.has(YY)) return -1;
+        const QY = this.$nextPosition++;
+        this.$items.set(QY, YY), this._itemIndex.set(YY, QY);
+        const bY = this[FY].root;
+        return void 0 !== YY[FY] && YY[FY].setParent(this, bY, QY), void 0 !== bY && cQ(this, bY, QY), QY
       }
-      remove(pp) {
-        const op = this._itemIndex.get(pp);
-        if (void 0 === op) return !1;
-        this._itemIndex.delete(pp), this.$items.delete(op);
-        const gp = this[Cp].root;
-        return void 0 !== gp && (Mo(this, gp, this[Dp], op), void 0 !== pp[Cp] && gp.remove(pp[Cp])), !0
+      remove(YY) {
+        const QY = this._itemIndex.get(YY);
+        if (void 0 === QY) return !1;
+        this._itemIndex.delete(YY), this.$items.delete(QY);
+        const bY = this[FY].root;
+        return void 0 !== bY && (hQ(this, bY, this[BY], QY), void 0 !== YY[FY] && bY.remove(YY[FY])), !0
       }
-      has(pp) {
-        return this._itemIndex.has(pp)
+      has(YY) {
+        return this._itemIndex.has(YY)
       }
       clear() {
-        const pp = this[Cp].root;
-        if (void 0 !== pp) {
-          ! function(pp, op, gp) {
-            const Zp = pp._stream;
-            if (void 0 !== Zp) {
-              Zp.broadcastPending.clear();
-              for (const pp of Zp.sentBroadcast) Zp.broadcastDeletes.add(pp);
-              Zp.sentBroadcast.clear(), op.forEachActiveView((pp => {
-                Zp.pendingByView.get(pp.id)?.clear();
-                const op = Zp.sentByView.get(pp.id);
-                if (void 0 !== op && op.size > 0) {
-                  let Zp = pp.changes.get(gp);
-                  void 0 === Zp && (Zp = new Map, pp.changes.set(gp, Zp));
-                  for (const pp of op) Zp.set(pp, Tp.DELETE);
-                  op.clear()
+        const YY = this[FY].root;
+        if (void 0 !== YY) {
+          ! function(YY, QY, bY) {
+            const lY = YY._stream;
+            if (void 0 !== lY) {
+              lY.broadcastPending.clear();
+              for (const YY of lY.sentBroadcast) lY.broadcastDeletes.add(YY);
+              lY.sentBroadcast.clear(), QY.forEachActiveView((YY => {
+                lY.pendingByView.get(YY.id)?.clear();
+                const QY = lY.sentByView.get(YY.id);
+                if (void 0 !== QY && QY.size > 0) {
+                  let lY = YY.changes.get(bY);
+                  void 0 === lY && (lY = new Map, YY.changes.set(bY, lY));
+                  for (const YY of QY) lY.set(YY, HY.DELETE);
+                  QY.clear()
                 }
               }))
             }
-          }(this, pp, this[Dp]);
-          for (const op of this.$items.values()) void 0 !== op[Cp] && pp.remove(op[Cp])
+          }(this, YY, this[BY]);
+          for (const QY of this.$items.values()) void 0 !== QY[FY] && YY.remove(QY[FY])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(pp) {
-        for (const [op, gp] of this.$items) pp(gp, op, this)
+      forEach(YY) {
+        for (const [QY, bY] of this.$items) YY(bY, QY, this)
       }
       values() {
         return this.$items.values()
@@ -5056,43 +5056,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(pp, op) {}
-      getIndex(pp) {
-        return pp
-      } [bp](pp) {
-        return this.$items.get(pp)
-      } [jp](pp) {
-        const op = this.$items.get(pp);
-        void 0 !== op && (this._itemIndex.delete(op), this.$items.delete(pp))
-      } [qp]() {} [rp]() {}
+      setIndex(YY, QY) {}
+      getIndex(YY) {
+        return YY
+      } [fY](YY) {
+        return this.$items.get(YY)
+      } [CY](YY) {
+        const QY = this.$items.get(YY);
+        void 0 !== QY && (this._itemIndex.delete(QY), this.$items.delete(YY))
+      } [oY]() {} [eY]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const pp = [];
-        return this.forEach((op => {
-          pp.push("function" === typeof op?.toJSON ? op.toJSON() : op)
-        })), pp
+        const YY = [];
+        return this.forEach((QY => {
+          YY.push("function" === typeof QY?.toJSON ? QY.toJSON() : QY)
+        })), YY
       }
-      clone(pp) {
-        if (pp) {
-          return Object.assign(new IZ, this)
+      clone(YY) {
+        if (YY) {
+          return Object.assign(new Bl, this)
         }
-        const op = new IZ;
-        return op.maxPerTick = this.maxPerTick, this.forEach((pp => {
-          op.add("function" === typeof pp?.clone ? pp.clone() : pp)
-        })), op
+        const QY = new Bl;
+        return QY.maxPerTick = this.maxPerTick, this.forEach((YY => {
+          QY.add("function" === typeof YY?.clone ? YY.clone() : YY)
+        })), QY
       }
-      _dropView(pp) {
-        Wo(this, pp)
+      _dropView(YY) {
+        zQ(this, YY)
       }
       _unregister() {}
     }
-    Ao("stream", {
-      constructor: IZ
+    LQ("stream", {
+      constructor: Bl
     });
-    class lZ {
-      [Sp] = !0;
+    class Vl {
+      [LY] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5106,14 +5106,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(pp) {
-        this._type = pp
+      constructor(YY) {
+        this._type = YY
       }
-      default (pp) {
-        return this._default = pp, this._hasDefault = !0, this
+      default (YY) {
+        return this._default = YY, this._hasDefault = !0, this
       }
-      view(pp) {
-        return this._view = pp ?? -1, this
+      view(YY) {
+        return this._view = YY ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5128,16 +5128,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const pp = this._type;
-        if (pp && "object" === typeof pp && void 0 !== pp.array) throw new Error(so);
+        const YY = this._type;
+        if (YY && "object" === typeof YY && void 0 !== YY.array) throw new Error(PQ);
         return this._stream = !0, this
       }
-      priority(pp) {
-        return this._streamPriority = pp, this
+      priority(YY) {
+        return this._streamPriority = YY, this
       }
       deprecated() {
-        let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = pp, this
+        let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = YY, this
       }
       optional() {
         return this._optional = !0, this
@@ -5161,135 +5161,135 @@ export const modules = {
       }
     }
 
-    function bZ(pp) {
-      return null != pp && !0 === pp[Sp]
+    function yl(YY) {
+      return null != YY && !0 === YY[LY]
     }
 
-    function jZ(pp) {
-      return () => new lZ(pp)
+    function pl(YY) {
+      return () => new Vl(YY)
     }
 
-    function qZ(pp) {
-      if (bZ(pp)) {
-        const op = pp._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof op?`use the type name instead: t.array("${op}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function Zl(YY) {
+      if (yl(YY)) {
+        const QY = YY._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof QY?`use the type name instead: t.array("${QY}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return pp
+      return YY
     }
 
-    function CZ(pp) {
-      return new lZ({
-        quantized: Go(pp)
+    function fl(YY) {
+      return new Vl({
+        quantized: uQ(YY)
       })
     }
-    const iZ = Object.freeze({
-        string: jZ("string"),
-        number: jZ("number"),
-        boolean: jZ("boolean"),
-        int8: jZ("int8"),
-        uint8: jZ("uint8"),
-        int16: jZ("int16"),
-        uint16: jZ("uint16"),
-        int32: jZ("int32"),
-        uint32: jZ("uint32"),
-        int64: jZ("int64"),
-        uint64: jZ("uint64"),
-        float32: jZ("float32"),
-        float64: jZ("float64"),
-        bigint64: jZ("bigint64"),
-        biguint64: jZ("biguint64"),
-        ref: pp => new lZ(pp),
-        array: pp => new lZ({
-          array: qZ(pp)
+    const Cl = Object.freeze({
+        string: pl("string"),
+        number: pl("number"),
+        boolean: pl("boolean"),
+        int8: pl("int8"),
+        uint8: pl("uint8"),
+        int16: pl("int16"),
+        uint16: pl("uint16"),
+        int32: pl("int32"),
+        uint32: pl("uint32"),
+        int64: pl("int64"),
+        uint64: pl("uint64"),
+        float32: pl("float32"),
+        float64: pl("float64"),
+        bigint64: pl("bigint64"),
+        biguint64: pl("biguint64"),
+        ref: YY => new Vl(YY),
+        array: YY => new Vl({
+          array: Zl(YY)
         }),
-        map: pp => new lZ({
-          map: qZ(pp)
+        map: YY => new Vl({
+          map: Zl(YY)
         }),
-        set: pp => new lZ({
-          set: qZ(pp)
+        set: YY => new Vl({
+          set: Zl(YY)
         }),
-        collection: pp => new lZ({
-          collection: qZ(pp)
+        collection: YY => new Vl({
+          collection: Zl(YY)
         }),
-        stream: pp => {
-          const op = new lZ({
-            stream: qZ(pp)
+        stream: YY => {
+          const QY = new Vl({
+            stream: Zl(YY)
           });
-          return op._stream = !0, op
+          return QY._stream = !0, QY
         },
-        quantized: CZ,
-        angle: pp => CZ({
+        quantized: fl,
+        angle: YY => fl({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: pp?.bits ?? 16
+          bits: YY?.bits ?? 16
         })
       }),
-      UZ = -1;
+      ol = -1;
 
-    function rZ(pp) {
-      return Yo.register(pp), pp
+    function Fl(YY) {
+      return UQ.register(YY), YY
     }
 
-    function dZ() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : UZ;
-      return function(op, gp) {
-        const Zp = fo.initialize(op.constructor);
-        fo.setTag(Zp, gp, pp)
+    function xl() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ol;
+      return function(QY, bY) {
+        const lY = XQ.initialize(QY.constructor);
+        XQ.setTag(lY, bY, YY)
       }
     }
 
-    function VZ(pp, op) {
-      const gp = fo.initialize(pp.constructor);
-      fo.setUnreliable(gp, op)
+    function Kl(YY, QY) {
+      const bY = XQ.initialize(YY.constructor);
+      XQ.setUnreliable(bY, QY)
     }
 
-    function vZ(pp, op) {
-      const gp = fo.initialize(pp.constructor);
-      fo.setPatchOnly(gp, op)
+    function el(YY, QY) {
+      const bY = XQ.initialize(YY.constructor);
+      XQ.setPatchOnly(bY, QY)
     }
 
-    function SZ(pp, op) {
-      const gp = fo.initialize(pp.constructor);
-      fo.setFullStateOnly(gp, op)
+    function Dl(YY, QY) {
+      const bY = XQ.initialize(YY.constructor);
+      XQ.setFullStateOnly(bY, QY)
     }
 
-    function RZ(pp, op) {
-      return function(gp, Zp) {
-        const Tp = gp.constructor;
-        if (!pp) throw new Error(`${Tp.name}: @type() reference provided for "${Zp}" is undefined. Make sure you don't have any circular dependencies.`);
-        pp = Qo(pp, `${Tp.name}.${Zp}`), Yo.register(Tp);
-        const zp = Object.getPrototypeOf(Tp)[Symbol.metadata],
-          Op = fo.initialize(Tp);
-        let Dp = Op[Zp];
-        if (void 0 !== Op[Dp]) {
-          if (Op[Dp].deprecated) return;
-          if (void 0 !== Op[Dp].type) {
-            const pp = new Error(`@colyseus/schema: Duplicate '${Zp}' definition on '${Tp.name}'.\nCheck @type() annotation`);
-            throw new Error(`${pp.message} ${pp.stack.split("\n")[4].trim()}`)
+    function Gl(YY, QY) {
+      return function(bY, lY) {
+        const HY = bY.constructor;
+        if (!YY) throw new Error(`${HY.name}: @type() reference provided for "${lY}" is undefined. Make sure you don't have any circular dependencies.`);
+        YY = IQ(YY, `${HY.name}.${lY}`), UQ.register(HY);
+        const vY = Object.getPrototypeOf(HY)[Symbol.metadata],
+          qY = XQ.initialize(HY);
+        let BY = qY[lY];
+        if (void 0 !== qY[BY]) {
+          if (qY[BY].deprecated) return;
+          if (void 0 !== qY[BY].type) {
+            const YY = new Error(`@colyseus/schema: Duplicate '${lY}' definition on '${HY.name}'.\nCheck @type() annotation`);
+            throw new Error(`${YY.message} ${YY.stack.split("\n")[4].trim()}`)
           }
-        } else Dp = Op[yp] ?? (zp && zp[yp]) ?? -1, Dp++;
-        if (op && op.manual) fo.addField(Op, Dp, Zp, pp, {
+        } else BY = qY[jY] ?? (vY && vY[jY]) ?? -1, BY++;
+        if (QY && QY.manual) XQ.addField(qY, BY, lY, YY, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: op,
-            childType: gp
-          } = xo(pp);
-          fo.addField(Op, Dp, Zp, pp, AZ(Zp, Dp, gp, op))
+            complexTypeKlass: QY,
+            childType: bY
+          } = NQ(YY);
+          XQ.addField(qY, BY, lY, YY, Ll(lY, BY, bY, QY))
         }
-        Op[Rp][Zp] && Object.defineProperty(gp, Zp, Op[Rp][Zp]), ("string" === typeof pp || wo(pp)) && (Op[Ap] || Object.defineProperty(Op, Ap, {
+        qY[mY][lY] && Object.defineProperty(bY, lY, qY[mY][lY]), ("string" === typeof YY || OQ(YY)) && (qY[rY] || Object.defineProperty(qY, rY, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), Op[Ap][Dp] = "string" === typeof pp ? go[pp] : uo(pp.quantized))
+        }), qY[rY][BY] = "string" === typeof YY ? QQ[YY] : EQ(YY.quantized))
       }
     }
-    const FZ = {
+    const Al = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5307,432 +5307,432 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function AZ(pp, op, gp, Zp) {
-      let zp;
-      return zp = Zp ? function(pp, op, gp, Zp) {
-        const zp = Zp.constructor === zZ,
-          Op = Zp.constructor === DZ;
-        return function(pp) {
-          const Zp = this[vp],
-            Dp = Zp[op];
-          if (pp !== Dp) {
-            if (void 0 !== pp && null !== pp) {
-              if (!zp || pp instanceof zZ)
-                if (!Op || pp instanceof DZ) pp[ip] = gp;
+    function Ll(YY, QY, bY, lY) {
+      let vY;
+      return vY = lY ? function(YY, QY, bY, lY) {
+        const vY = lY.constructor === bl,
+          qY = lY.constructor === Hl;
+        return function(YY) {
+          const lY = this[AY],
+            BY = lY[QY];
+          if (YY !== BY) {
+            if (void 0 !== YY && null !== YY) {
+              if (!vY || YY instanceof bl)
+                if (!qY || YY instanceof Hl) YY[xY] = bY;
                 else {
-                  const op = new DZ;
-                  if (op[ip] = gp, pp instanceof Map) pp.forEach(((pp, gp) => op.set(gp, pp)));
+                  const QY = new Hl;
+                  if (QY[xY] = bY, YY instanceof Map) YY.forEach(((YY, bY) => QY.set(bY, YY)));
                   else
-                    for (const gp in pp) op.set(gp, pp[gp]);
-                  pp = op
+                    for (const bY in YY) QY.set(bY, YY[bY]);
+                  YY = QY
                 }
               else {
-                const op = new zZ;
-                op[ip] = gp, op.push(...pp), pp = op
+                const QY = new bl;
+                QY[xY] = bY, QY.push(...YY), YY = QY
               }
-              const Zp = this[Cp],
-                Bp = this.constructor;
-              void 0 !== Dp && null !== Dp && Dp[Cp] ? (Zp.root?.remove(Dp[Cp]), Bp[ap](Zp, op, Tp.DELETE_AND_ADD)) : Bp[ap](Zp, op, Tp.ADD), pp[Cp]?.setParent(this, Zp.root, op)
-            } else void 0 !== Dp && null !== Dp && this[Cp].delete(op);
-            Zp[op] = pp
+              const lY = this[FY],
+                yY = this.constructor;
+              void 0 !== BY && null !== BY && BY[FY] ? (lY.root?.remove(BY[FY]), yY[VY](lY, QY, HY.DELETE_AND_ADD)) : yY[VY](lY, QY, HY.ADD), YY[FY]?.setParent(this, lY.root, QY)
+            } else void 0 !== BY && null !== BY && this[FY].delete(QY);
+            lY[QY] = YY
           }
         }
-      }(0, op, gp, Zp) : "string" === typeof gp ? function(pp, op, gp) {
-        const Zp = FZ[gp],
-          zp = "string" === gp,
-          Op = "boolean" === gp;
-        return function(gp) {
-          const Dp = this[vp],
-            Bp = Dp[op];
-          if (gp !== Bp) {
-            if (void 0 !== gp && null !== gp) {
-              if (!Op && void 0 !== Zp && typeof gp !== Zp && (!zp || null !== gp)) {
-                const op = gp && gp.constructor ? ` (${gp.constructor.name})` : "";
-                throw new oZ(`a '${Zp}' was expected, but '${JSON.stringify(gp)}'${op} was provided in ${this.constructor.name}#${pp}`)
+      }(0, QY, bY, lY) : "string" === typeof bY ? function(YY, QY, bY) {
+        const lY = Al[bY],
+          vY = "string" === bY,
+          qY = "boolean" === bY;
+        return function(bY) {
+          const BY = this[AY],
+            yY = BY[QY];
+          if (bY !== yY) {
+            if (void 0 !== bY && null !== bY) {
+              if (!qY && void 0 !== lY && typeof bY !== lY && (!vY || null !== bY)) {
+                const QY = bY && bY.constructor ? ` (${bY.constructor.name})` : "";
+                throw new Jb(`a '${lY}' was expected, but '${JSON.stringify(bY)}'${QY} was provided in ${this.constructor.name}#${YY}`)
               }
-              this.constructor[ap](this[Cp], op, Tp.ADD)
-            } else void 0 !== Bp && null !== Bp && this[Cp].delete(op);
-            Dp[op] = gp
+              this.constructor[VY](this[FY], QY, HY.ADD)
+            } else void 0 !== yY && null !== yY && this[FY].delete(QY);
+            BY[QY] = bY
           }
         }
-      }(pp, op, gp) : wo(gp) ? function(pp, op, gp) {
-        return function(Zp) {
-          const zp = this[vp],
-            Op = zp[op];
-          if (void 0 !== Zp && null !== Zp) {
-            if ("number" !== typeof Zp) throw new oZ(`a 'number' was expected, but '${JSON.stringify(Zp)}' was provided in ${this.constructor.name}#${pp}`);
-            if ((Zp = Ho(gp, Po(gp, Zp))) === Op) return;
-            this.constructor[ap](this[Cp], op, Tp.ADD)
+      }(YY, QY, bY) : OQ(bY) ? function(YY, QY, bY) {
+        return function(lY) {
+          const vY = this[AY],
+            qY = vY[QY];
+          if (void 0 !== lY && null !== lY) {
+            if ("number" !== typeof lY) throw new Jb(`a 'number' was expected, but '${JSON.stringify(lY)}' was provided in ${this.constructor.name}#${YY}`);
+            if ((lY = tQ(bY, WQ(bY, lY))) === qY) return;
+            this.constructor[VY](this[FY], QY, HY.ADD)
           } else {
-            if (Zp === Op) return;
-            void 0 !== Op && null !== Op && this[Cp].delete(op)
+            if (lY === qY) return;
+            void 0 !== qY && null !== qY && this[FY].delete(QY)
           }
-          zp[op] = Zp
+          vY[QY] = lY
         }
-      }(pp, op, gp.quantized) : function(pp, op, gp) {
-        return function(Zp) {
-          const zp = this[vp],
-            Op = zp[op];
-          if (Zp !== Op) {
-            if (void 0 !== Zp && null !== Zp) {
-              gZ(Zp, gp, this, pp);
-              const zp = this[Cp],
-                Dp = this.constructor;
-              void 0 !== Op && null !== Op && Op[Cp] ? (zp.root?.remove(Op[Cp]), Dp[ap](zp, op, Tp.DELETE_AND_ADD)) : Dp[ap](zp, op, Tp.ADD), Zp[Cp]?.setParent(this, zp.root, op)
-            } else void 0 !== Op && null !== Op && this[Cp].delete(op);
-            zp[op] = Zp
+      }(YY, QY, bY.quantized) : function(YY, QY, bY) {
+        return function(lY) {
+          const vY = this[AY],
+            qY = vY[QY];
+          if (lY !== qY) {
+            if (void 0 !== lY && null !== lY) {
+              kb(lY, bY, this, YY);
+              const vY = this[FY],
+                BY = this.constructor;
+              void 0 !== qY && null !== qY && qY[FY] ? (vY.root?.remove(qY[FY]), BY[VY](vY, QY, HY.DELETE_AND_ADD)) : BY[VY](vY, QY, HY.ADD), lY[FY]?.setParent(this, vY.root, QY)
+            } else void 0 !== qY && null !== qY && this[FY].delete(QY);
+            vY[QY] = lY
           }
         }
-      }(pp, op, gp), {
+      }(YY, QY, bY), {
         get: function() {
-          return this[vp][op]
+          return this[AY][QY]
         },
-        set: zp,
+        set: vY,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function yZ() {
-      let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(op, gp) {
-        const Zp = fo.initialize(op.constructor);
-        fo.setDeprecated(Zp, gp), pp && (Zp[Rp] ??= {}, Zp[Rp][gp] = {
+    function ml() {
+      let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(QY, bY) {
+        const lY = XQ.initialize(QY.constructor);
+        XQ.setDeprecated(lY, bY), YY && (lY[mY] ??= {}, lY[mY][bY] = {
           get: function() {
-            throw new Error(`${gp} is deprecated.`)
+            throw new Error(`${bY} is deprecated.`)
           },
-          set: function(pp) {},
+          set: function(YY) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(op, gp, Zp[Rp][gp]))
+        }, Object.defineProperty(QY, bY, lY[mY][bY]))
       }
     }
-    let sZ = !1;
+    let Pl = !1;
 
-    function JZ(pp, op, gp) {
-      sZ || (sZ = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let Zp in op) RZ(op[Zp], gp)(pp.prototype, Zp);
-      return pp
+    function rl(YY, QY, bY) {
+      Pl || (Pl = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let lY in QY) Gl(QY[lY], bY)(YY.prototype, lY);
+      return YY
     }
 
-    function LZ(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : MZ;
-      if (null == pp || "object" !== typeof pp) throw new Error(`schema(): first argument must be a fields object (got ${typeof pp}).`);
-      const Zp = {},
-        Tp = {},
-        zp = {},
-        Op = {},
-        Dp = (pp, op) => {
-          if (op.hasDefault)((pp, op) => {
-            "function" === typeof op ? Op[pp] = op : op && "function" === typeof op.clone ? Op[pp] = () => op.clone() : zp[pp] = op
-          })(pp, op.default);
-          else if (!op.optional) {
-            const gp = function(pp) {
-              if (pp && "object" === typeof pp) {
-                if (void 0 !== pp.array) return () => new zZ;
-                if (void 0 !== pp.map) return () => new DZ;
-                if (void 0 !== pp.set) return () => new BZ;
-                if (void 0 !== pp.collection) return () => new aZ;
-                if (void 0 !== pp.stream) return () => new IZ
-              } else if ("function" === typeof pp && MZ.is(pp) && (!pp.prototype.initialize || 0 === pp.prototype.initialize.length)) return () => new pp
-            }(op.type);
-            gp && (Op[pp] = gp)
+    function jl(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hl;
+      if (null == YY || "object" !== typeof YY) throw new Error(`schema(): first argument must be a fields object (got ${typeof YY}).`);
+      const lY = {},
+        HY = {},
+        vY = {},
+        qY = {},
+        BY = (YY, QY) => {
+          if (QY.hasDefault)((YY, QY) => {
+            "function" === typeof QY ? qY[YY] = QY : QY && "function" === typeof QY.clone ? qY[YY] = () => QY.clone() : vY[YY] = QY
+          })(YY, QY.default);
+          else if (!QY.optional) {
+            const bY = function(YY) {
+              if (YY && "object" === typeof YY) {
+                if (void 0 !== YY.array) return () => new bl;
+                if (void 0 !== YY.map) return () => new Hl;
+                if (void 0 !== YY.set) return () => new ql;
+                if (void 0 !== YY.collection) return () => new vl;
+                if (void 0 !== YY.stream) return () => new Bl
+              } else if ("function" === typeof YY && hl.is(YY) && (!YY.prototype.initialize || 0 === YY.prototype.initialize.length)) return () => new YY
+            }(QY.type);
+            bY && (qY[YY] = bY)
           }
         },
-        ap = {},
-        Bp = [],
-        Ip = [],
-        lp = {},
-        bp = [],
-        jp = [],
-        qp = {},
-        Cp = [];
-      for (const vp in pp) {
-        const gp = pp[vp],
-          zp = `schema(${op?`'${op}'`:""}): field '${vp}'`;
-        if (bZ(gp)) {
-          const pp = gp.toDefinition();
-          if (pp.noSync) {
-            if (void 0 !== pp.view || pp.unreliable || pp.patchOnly || pp.fullStateOnly || pp.stream) throw new Error(`${zp} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            Dp(vp, pp);
+        VY = {},
+        yY = [],
+        pY = [],
+        ZY = {},
+        fY = [],
+        CY = [],
+        oY = {},
+        FY = [];
+      for (const AY in YY) {
+        const bY = YY[AY],
+          vY = `schema(${QY?`'${QY}'`:""}): field '${AY}'`;
+        if (yl(bY)) {
+          const YY = bY.toDefinition();
+          if (YY.noSync) {
+            if (void 0 !== YY.view || YY.unreliable || YY.patchOnly || YY.fullStateOnly || YY.stream) throw new Error(`${vY} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            BY(AY, YY);
             continue
           }
-          if (pp.patchOnly && pp.fullStateOnly) throw new Error(`${zp} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const op = Qo(pp.type, zp);
-          if ("function" === typeof op && !MZ.is(op)) throw new Error(`${zp} is a synced ref to non-Schema class '${op.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          Zp[vp] = op, void 0 !== pp.view && (ap[vp] = pp.view), pp.unreliable && Bp.push(vp), pp.patchOnly && Ip.push(vp), pp.deprecated && (lp[vp] = pp.deprecatedThrows), pp.fullStateOnly && bp.push(vp), pp.stream && jp.push(vp), void 0 !== pp.streamPriority && (qp[vp] = pp.streamPriority), pp.optional && Cp.push(vp), Dp(vp, pp)
+          if (YY.patchOnly && YY.fullStateOnly) throw new Error(`${vY} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const QY = IQ(YY.type, vY);
+          if ("function" === typeof QY && !hl.is(QY)) throw new Error(`${vY} is a synced ref to non-Schema class '${QY.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          lY[AY] = QY, void 0 !== YY.view && (VY[AY] = YY.view), YY.unreliable && yY.push(AY), YY.patchOnly && pY.push(AY), YY.deprecated && (ZY[AY] = YY.deprecatedThrows), YY.fullStateOnly && fY.push(AY), YY.stream && CY.push(AY), void 0 !== YY.streamPriority && (oY[AY] = YY.streamPriority), YY.optional && FY.push(AY), BY(AY, YY)
         } else {
-          if ("function" !== typeof gp) throw new Error(`${zp} must be a t.* builder, Schema subclass, or method (got ${typeof gp}).`);
-          MZ.is(gp) ? (Zp[vp] = gp, gp.prototype.initialize && 0 !== gp.prototype.initialize.length || (Op[vp] = () => new gp)) : Tp[vp] = gp
+          if ("function" !== typeof bY) throw new Error(`${vY} must be a t.* builder, Schema subclass, or method (got ${typeof bY}).`);
+          hl.is(bY) ? (lY[AY] = bY, bY.prototype.initialize && 0 !== bY.prototype.initialize.length || (qY[AY] = () => new bY)) : HY[AY] = bY
         }
       }
-      const ip = pp => {
-          for (const op in zp) pp[op] = zp[op];
-          for (const op in Op) pp[op] = Op[op]()
+      const xY = YY => {
+          for (const QY in vY) YY[QY] = vY[QY];
+          for (const QY in qY) YY[QY] = qY[QY]()
         },
-        Up = () => {
-          const pp = {};
-          return ip(pp), pp
+        KY = () => {
+          const YY = {};
+          return xY(YY), YY
         },
-        rp = "function" === typeof Tp.initialize,
-        dp = Tp.initialize ?? gp._initialize,
-        Vp = class extends gp {
+        eY = "function" === typeof HY.initialize,
+        DY = HY.initialize ?? bY._initialize,
+        GY = class extends bY {
           constructor() {
-            for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
-            const Tp = op[0];
-            void 0 === Tp ? (super(), ip(this)) : super(Object.assign(Up(), rp ? (pp => {
-              const op = Object.keys(Zp),
-                gp = {};
-              for (const Zp in pp) op.includes(Zp) || (gp[Zp] = pp[Zp]);
-              return gp
-            })(Tp) : Tp)), dp && new.target === Vp && dp.apply(this, op)
+            for (var YY = arguments.length, QY = new Array(YY), bY = 0; bY < YY; bY++) QY[bY] = arguments[bY];
+            const HY = QY[0];
+            void 0 === HY ? (super(), xY(this)) : super(Object.assign(KY(), eY ? (YY => {
+              const QY = Object.keys(lY),
+                bY = {};
+              for (const lY in YY) QY.includes(lY) || (bY[lY] = YY[lY]);
+              return bY
+            })(HY) : HY)), DY && new.target === GY && DY.apply(this, QY)
           }
         };
-      op && Object.defineProperty(Vp, "name", {
-        value: op
-      }), fo.setFields(Vp, Zp), Vp._getDefaultValues = Up, Vp._initialize = dp, Object.assign(Vp.prototype, Tp);
-      for (const vp in ap) dZ(ap[vp])(Vp.prototype, vp);
-      for (const vp of Bp) VZ(Vp.prototype, vp);
-      for (const vp of Ip) vZ(Vp.prototype, vp);
-      for (const vp in lp) yZ(lp[vp])(Vp.prototype, vp);
-      if (bp.length > 0 || jp.length > 0) {
-        const pp = Vp[Symbol.metadata];
-        for (const op of bp) fo.setFullStateOnly(pp, op);
-        for (const op of jp) fo.setStream(pp, op);
-        for (const op in qp) fo.setStreamPriority(pp, op, qp[op])
+      QY && Object.defineProperty(GY, "name", {
+        value: QY
+      }), XQ.setFields(GY, lY), GY._getDefaultValues = KY, GY._initialize = DY, Object.assign(GY.prototype, HY);
+      for (const AY in VY) xl(VY[AY])(GY.prototype, AY);
+      for (const AY of yY) Kl(GY.prototype, AY);
+      for (const AY of pY) el(GY.prototype, AY);
+      for (const AY in ZY) ml(ZY[AY])(GY.prototype, AY);
+      if (fY.length > 0 || CY.length > 0) {
+        const YY = GY[Symbol.metadata];
+        for (const QY of fY) XQ.setFullStateOnly(YY, QY);
+        for (const QY of CY) XQ.setStream(YY, QY);
+        for (const QY in oY) XQ.setStreamPriority(YY, QY, oY[QY])
       }
-      if (Cp.length > 0) {
-        const pp = Vp[Symbol.metadata];
-        for (const op of Cp) pp[pp[op]].optional = !0
+      if (FY.length > 0) {
+        const YY = GY[Symbol.metadata];
+        for (const QY of FY) YY[YY[QY]].optional = !0
       }
-      return Vp.extend = (pp, op) => LZ(pp, op, Vp), Vp
+      return GY.extend = (YY, QY) => jl(YY, QY, GY), GY
     }
 
-    function kZ(pp) {
-      const op = pp[Cp].root,
-        gp = {
+    function cl(YY) {
+      const QY = YY[FY].root,
+        bY = {
           ops: {},
           refs: []
         };
-      let Zp = op.changes.next;
-      for (; Zp;) {
-        const pp = Zp.changeTree;
-        void 0 !== pp ? (gp.refs.push(`refId#${pp.ref[Dp]}`), pp.forEach(((pp, op) => {
-          if (pp < 0 || !op) return;
-          const Zp = Tp[op];
-          gp.ops[Zp] || (gp.ops[Zp] = 0), gp.ops[Zp]++
-        })), Zp = Zp.next) : Zp = Zp.next
+      let lY = QY.changes.next;
+      for (; lY;) {
+        const YY = lY.changeTree;
+        void 0 !== YY ? (bY.refs.push(`refId#${YY.ref[BY]}`), YY.forEach(((YY, QY) => {
+          if (YY < 0 || !QY) return;
+          const lY = HY[QY];
+          bY.ops[lY] || (bY.ops[lY] = 0), bY.ops[lY]++
+        })), lY = lY.next) : lY = lY.next
       }
-      return gp
+      return bY
     }
-    class MZ {
-      static[Bp] = cg;
-      static[Ip] = Kg;
-      [Dp];
-      [vp];
-      static initialize(pp) {
-        Object.defineProperty(pp, Cp, {
-          value: new ng(pp),
+    class hl {
+      static[yY] = ib;
+      static[pY] = Tb;
+      [BY];
+      [AY];
+      static initialize(YY) {
+        Object.defineProperty(YY, FY, {
+          value: new wb(YY),
           enumerable: !1,
           writable: !0
-        }), pp[vp] = []
+        }), YY[AY] = []
       }
       static initializeForDecoder() {
-        const pp = Object.create(this.prototype);
-        return mg(pp), pp[vp] = [], pp
+        const YY = Object.create(this.prototype);
+        return gb(YY), YY[AY] = [], YY
       }
-      static reset(pp) {
-        const op = pp?.[Cp];
-        if (void 0 === op || "function" !== typeof op.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== op.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${pp.constructor.name}) with multiple parents.`);
-        pp[dp]()
-      } [dp]() {
-        const pp = this.constructor[Symbol.metadata],
-          op = pp?.[sp] ?? [],
-          gp = this[vp];
-        for (let Zp = 0; Zp < op.length; Zp++) {
-          const pp = gp[op[Zp]];
-          pp?.[dp]?.()
+      static reset(YY) {
+        const QY = YY?.[FY];
+        if (void 0 === QY || "function" !== typeof QY.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== QY.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${YY.constructor.name}) with multiple parents.`);
+        YY[DY]()
+      } [DY]() {
+        const YY = this.constructor[Symbol.metadata],
+          QY = YY?.[cY] ?? [],
+          bY = this[AY];
+        for (let lY = 0; lY < QY.length; lY++) {
+          const YY = bY[QY[lY]];
+          YY?.[DY]?.()
         }
-        this[Cp].recycle(), this[Dp] = void 0
+        this[FY].recycle(), this[BY] = void 0
       }
-      static is(pp) {
-        const op = pp[Symbol.metadata];
-        return "object" === typeof op && null !== op
+      static is(YY) {
+        const QY = YY[Symbol.metadata];
+        return "object" === typeof QY && null !== QY
       }
-      static isSchema(pp) {
-        return "function" === typeof pp?.assign
+      static isSchema(YY) {
+        return "function" === typeof YY?.assign
       }
-      static[ap](pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Tp.ADD;
-        pp.change(op, gp)
+      static[VY](YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HY.ADD;
+        YY.change(QY, bY)
       }
-      static[lp](pp, op, gp) {
-        const Zp = pp.constructor[Symbol.metadata],
-          Tp = Zp[op]?.tag;
-        return void 0 === gp ? void 0 === Tp : void 0 === Tp || (Tp === UZ ? gp.isChangeTreeVisible(pp[Cp]) : gp.hasTagOnTree(pp[Cp], Tp))
+      static[ZY](YY, QY, bY) {
+        const lY = YY.constructor[Symbol.metadata],
+          HY = lY[QY]?.tag;
+        return void 0 === bY ? void 0 === HY : void 0 === HY || (HY === ol ? bY.isChangeTreeVisible(YY[FY]) : bY.hasTagOnTree(YY[FY], HY))
       }
-      constructor(pp) {
-        MZ.initialize(this), pp && MZ.assignProps(this, pp)
+      constructor(YY) {
+        hl.initialize(this), YY && hl.assignProps(this, YY)
       }
-      assign(pp) {
-        return MZ.assignProps(this, pp), this
+      assign(YY) {
+        return hl.assignProps(this, YY), this
       }
-      static assignProps(pp, op) {
-        const gp = pp.constructor[Symbol.metadata];
-        if (gp && void 0 !== gp[yp])
-          for (let Tp = 0; Tp <= gp[yp]; Tp++) {
-            const Zp = gp[Tp];
-            if (!Zp) continue;
-            const zp = op[Zp.name];
-            void 0 !== zp && (pp[Zp.name] = zp)
+      static assignProps(YY, QY) {
+        const bY = YY.constructor[Symbol.metadata];
+        if (bY && void 0 !== bY[jY])
+          for (let HY = 0; HY <= bY[jY]; HY++) {
+            const lY = bY[HY];
+            if (!lY) continue;
+            const vY = QY[lY.name];
+            void 0 !== vY && (YY[lY.name] = vY)
           }
-        const Zp = Object.keys(op);
-        for (let Tp = 0; Tp < Zp.length; Tp++) {
-          const zp = Zp[Tp];
-          gp && void 0 !== gp[zp] || (pp[zp] = op[zp])
+        const lY = Object.keys(QY);
+        for (let HY = 0; HY < lY.length; HY++) {
+          const vY = lY[HY];
+          bY && void 0 !== bY[vY] || (YY[vY] = QY[vY])
         }
       }
-      restore(pp) {
-        const op = this.constructor[Symbol.metadata];
-        for (const gp in op) {
-          const Zp = op[gp],
-            Tp = Zp.name,
-            zp = Zp.type,
-            Op = pp[Tp];
-          if (void 0 !== Op && null !== Op)
-            if ("string" === typeof zp) this[Tp] = Op;
-            else if (MZ.is(zp)) {
-            const pp = new zp;
-            pp.restore(Op), this[Tp] = pp
-          } else if ("object" === typeof zp) {
-            const pp = Object.keys(zp)[0],
-              op = zp[pp];
-            if ("map" === pp) {
-              const pp = this[Tp];
-              for (const gp in Op)
-                if (MZ.is(op)) {
-                  const Zp = new op;
-                  Zp.restore(Op[gp]), pp.set(gp, Zp)
-                } else pp.set(gp, Op[gp])
-            } else if ("array" === pp) {
-              const pp = this[Tp];
-              for (let gp = 0; gp < Op.length; gp++)
-                if (MZ.is(op)) {
-                  const Zp = new op;
-                  Zp.restore(Op[gp]), pp.push(Zp)
-                } else pp.push(Op[gp])
+      restore(YY) {
+        const QY = this.constructor[Symbol.metadata];
+        for (const bY in QY) {
+          const lY = QY[bY],
+            HY = lY.name,
+            vY = lY.type,
+            qY = YY[HY];
+          if (void 0 !== qY && null !== qY)
+            if ("string" === typeof vY) this[HY] = qY;
+            else if (hl.is(vY)) {
+            const YY = new vY;
+            YY.restore(qY), this[HY] = YY
+          } else if ("object" === typeof vY) {
+            const YY = Object.keys(vY)[0],
+              QY = vY[YY];
+            if ("map" === YY) {
+              const YY = this[HY];
+              for (const bY in qY)
+                if (hl.is(QY)) {
+                  const lY = new QY;
+                  lY.restore(qY[bY]), YY.set(bY, lY)
+                } else YY.set(bY, qY[bY])
+            } else if ("array" === YY) {
+              const YY = this[HY];
+              for (let bY = 0; bY < qY.length; bY++)
+                if (hl.is(QY)) {
+                  const lY = new QY;
+                  lY.restore(qY[bY]), YY.push(lY)
+                } else YY.push(qY[bY])
             }
           }
         }
         return this
       }
-      setDirty(pp, op) {
-        const gp = this.constructor[Symbol.metadata];
-        this[Cp].change(gp[gp[pp]].index, op)
+      setDirty(YY, QY) {
+        const bY = this.constructor[Symbol.metadata];
+        this[FY].change(bY[bY[YY]].index, QY)
       }
       pauseTracking() {
-        this[Cp].pause()
+        this[FY].pause()
       }
       resumeTracking() {
-        this[Cp].resume()
+        this[FY].resume()
       }
-      untracked(pp) {
-        return this[Cp].untracked(pp)
+      untracked(YY) {
+        return this[FY].untracked(YY)
       }
       get isTrackingPaused() {
-        return this[Cp].paused
+        return this[FY].paused
       }
       clone() {
-        const pp = Object.create(this.constructor.prototype);
-        MZ.initialize(pp);
-        const op = this.constructor[Symbol.metadata];
-        for (const gp in op) {
-          const Zp = op[gp].name;
-          "object" === typeof this[Zp] && "function" === typeof this[Zp]?.clone ? pp[Zp] = this[Zp].clone() : pp[Zp] = this[Zp]
+        const YY = Object.create(this.constructor.prototype);
+        hl.initialize(YY);
+        const QY = this.constructor[Symbol.metadata];
+        for (const bY in QY) {
+          const lY = QY[bY].name;
+          "object" === typeof this[lY] && "function" === typeof this[lY]?.clone ? YY[lY] = this[lY].clone() : YY[lY] = this[lY]
         }
-        return pp
+        return YY
       }
       toJSON() {
-        const pp = {},
-          op = this.constructor[Symbol.metadata];
-        for (const gp in op) {
-          const Zp = op[gp],
-            Tp = Zp.name;
-          Zp.deprecated || null === this[Tp] || "undefined" === typeof this[Tp] || (pp[Tp] = "function" === typeof this[Tp].toJSON ? this[Tp].toJSON() : this[Tp])
+        const YY = {},
+          QY = this.constructor[Symbol.metadata];
+        for (const bY in QY) {
+          const lY = QY[bY],
+            HY = lY.name;
+          lY.deprecated || null === this[HY] || "undefined" === typeof this[HY] || (YY[HY] = "function" === typeof this[HY].toJSON ? this[HY].toJSON() : this[HY])
         }
-        return pp
+        return YY
       }
       discardAllChanges() {
-        this[Cp].discardAll()
-      } [bp](pp) {
-        return this[this.constructor[Symbol.metadata][pp].name]
-      } [jp](pp) {
-        this[this.constructor[Symbol.metadata][pp].name] = void 0
+        this[FY].discardAll()
+      } [fY](YY) {
+        return this[this.constructor[Symbol.metadata][YY].name]
+      } [CY](YY) {
+        this[this.constructor[Symbol.metadata][YY].name] = void 0
       }
-      static debugRefIds(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          Zp = arguments.length > 3 ? arguments[3] : void 0,
-          Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const zp = op ? ` - ${JSON.stringify(pp.toJSON())}` : "",
-          Op = pp[Cp],
-          ap = pp[Dp],
-          Bp = Zp ? Zp.root.refCount[ap] : Op.refCount,
-          Ip = Bp > 1 ? ` [\xd7${Bp}]` : "";
-        let lp = `${function(pp){return new Array(pp).fill(0).map(((op,gp)=>gp===pp-1?"\u2514\u2500 ":"   ")).join("")}(gp)}${Tp}${pp.constructor.name} (refId: ${ap})${Ip}${zp}\n`;
-        return Op.forEachChild(((Tp, zp) => {
-          let Op = zp;
-          "number" === typeof zp && pp.$indexes && (Op = pp.$indexes.get(zp) ?? zp);
-          const Dp = void 0 !== pp.forEach && void 0 !== Op ? `["${Op}"]: ` : "";
-          lp += this.debugRefIds(Tp.ref, op, gp + 1, Zp, Dp)
-        })), lp
+      static debugRefIds(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          lY = arguments.length > 3 ? arguments[3] : void 0,
+          HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const vY = QY ? ` - ${JSON.stringify(YY.toJSON())}` : "",
+          qY = YY[FY],
+          VY = YY[BY],
+          yY = lY ? lY.root.refCount[VY] : qY.refCount,
+          pY = yY > 1 ? ` [\xd7${yY}]` : "";
+        let ZY = `${function(YY){return new Array(YY).fill(0).map(((QY,bY)=>bY===YY-1?"\u2514\u2500 ":"   ")).join("")}(bY)}${HY}${YY.constructor.name} (refId: ${VY})${pY}${vY}\n`;
+        return qY.forEachChild(((HY, vY) => {
+          let qY = vY;
+          "number" === typeof vY && YY.$indexes && (qY = YY.$indexes.get(vY) ?? vY);
+          const BY = void 0 !== YY.forEach && void 0 !== qY ? `["${qY}"]: ` : "";
+          ZY += this.debugRefIds(HY.ref, QY, bY + 1, lY, BY)
+        })), ZY
       }
-      static debugRefIdEncodingOrder(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const gp = [],
-          Zp = pp[Cp];
-        if ("changes" === op) {
-          let pp = Zp.root.changes?.next;
-          for (; pp;) pp.changeTree && gp.push(pp.changeTree.ref[Dp]), pp = pp.next;
-          return gp
+      static debugRefIdEncodingOrder(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const bY = [],
+          lY = YY[FY];
+        if ("changes" === QY) {
+          let YY = lY.root.changes?.next;
+          for (; YY;) YY.changeTree && bY.push(YY.changeTree.ref[BY]), YY = YY.next;
+          return bY
         }
-        const Tp = "allFilteredChanges" === op,
-          zp = new Set,
-          Op = pp => {
-            zp.has(pp) || (zp.add(pp), pp.isFiltered === Tp && gp.push(pp.ref[Dp]), pp.forEachChild(((pp, op) => Op(pp))))
+        const HY = "allFilteredChanges" === QY,
+          vY = new Set,
+          qY = YY => {
+            vY.has(YY) || (vY.add(YY), YY.isFiltered === HY && bY.push(YY.ref[BY]), YY.forEachChild(((YY, QY) => qY(YY))))
           };
-        return Op(Zp), gp
+        return qY(lY), bY
       }
-      static debugRefIdsFromDecoder(pp) {
-        return this.debugRefIds(pp.state, !1, 0, pp)
+      static debugRefIdsFromDecoder(YY) {
+        return this.debugRefIds(YY.state, !1, 0, YY)
       }
-      static debugChanges(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const gp = pp[Cp],
-          Zp = op ? "allChanges" : "changes";
-        let zp = `${pp.constructor.name} (${pp[Dp]}) -> .${Zp}:\n`;
-        return op ? gp.forEachLive((pp => {
-          zp += `- [${pp}]: ADD (${JSON.stringify(gp.getValue(Number(pp),!0))})\n`
-        })) : gp.forEach(((pp, op) => {
-          pp < 0 || !op || (zp += `- [${pp}]: ${Tp[op]} (${JSON.stringify(gp.getValue(Number(pp),!1))})\n`)
-        })), zp
+      static debugChanges(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const bY = YY[FY],
+          lY = QY ? "allChanges" : "changes";
+        let vY = `${YY.constructor.name} (${YY[BY]}) -> .${lY}:\n`;
+        return QY ? bY.forEachLive((YY => {
+          vY += `- [${YY}]: ADD (${JSON.stringify(bY.getValue(Number(YY),!0))})\n`
+        })) : bY.forEach(((YY, QY) => {
+          YY < 0 || !QY || (vY += `- [${YY}]: ${HY[QY]} (${JSON.stringify(bY.getValue(Number(YY),!1))})\n`)
+        })), vY
       }
     }
-    zp(MZ);
-    const nZ = {
+    vY(hl);
+    const wl = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class XZ {
+    class dl {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const pp = {};
-        for (const op in this.changeTrees) pp[op] = this.changeTrees[op].refCount;
-        return pp
+        const YY = {};
+        for (const QY in this.changeTrees) YY[QY] = this.changeTrees[QY].refCount;
+        return YY
       }
       changes = {
         next: void 0,
@@ -5745,8 +5745,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(pp) {
-        this.types.hasFilters && (pp.flags & kg || (pp.flags |= kg, this.pendingFilterRefresh.push(pp)))
+      enqueueFilterRefresh(YY) {
+        this.types.hasFilters && (YY.flags & cb || (YY.flags |= cb, this.pendingFilterRefresh.push(YY)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5754,144 +5754,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(pp) {
-        this._freeViewIds.push(pp)
+      releaseViewId(YY) {
+        this._freeViewIds.push(YY)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(pp) {
-        this.activeViews.set(pp.id, new WeakRef(pp))
+      registerView(YY) {
+        this.activeViews.set(YY.id, new WeakRef(YY))
       }
-      unregisterView(pp) {
-        this.activeViews.delete(pp.id);
-        const op = pp.id;
-        for (const gp of this.streamTrees) gp._dropView(op)
+      unregisterView(YY) {
+        this.activeViews.delete(YY.id);
+        const QY = YY.id;
+        for (const bY of this.streamTrees) bY._dropView(QY)
       }
-      forEachActiveView(pp) {
-        for (const [op, gp] of this.activeViews) {
-          const Zp = gp.deref();
-          if (void 0 !== Zp) pp(Zp);
+      forEachActiveView(YY) {
+        for (const [QY, bY] of this.activeViews) {
+          const lY = bY.deref();
+          if (void 0 !== lY) YY(lY);
           else {
-            this.activeViews.delete(op);
-            for (const pp of this.streamTrees) pp._dropView(op)
+            this.activeViews.delete(QY);
+            for (const YY of this.streamTrees) YY._dropView(QY)
           }
         }
       }
-      registerStream(pp) {
-        this.streamTrees.add(pp)
+      registerStream(YY) {
+        this.streamTrees.add(YY)
       }
-      unregisterStream(pp) {
-        this.streamTrees.delete(pp)
+      unregisterStream(YY) {
+        this.streamTrees.delete(YY)
       }
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = pp, this.nextUniqueId = op
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = YY, this.nextUniqueId = QY
       }
-      add(pp) {
-        const op = pp.ref;
-        void 0 === op[Dp] && (nZ.value = this.nextUniqueId++, Object.defineProperty(op, Dp, nZ));
-        const gp = op[Dp],
-          Zp = void 0 === this.changeTrees[gp];
-        Zp && (this.changeTrees[gp] = pp), pp.needsRestage && (pp.needsRestage = !1, pp.forEachLiveWithCtx(pp, zg));
-        const Tp = Zp ? 0 : pp.refCount;
-        return pp.refCount = Tp + 1, Tp > 0 && this.enqueueFilterRefresh(pp), Zp
+      add(YY) {
+        const QY = YY.ref;
+        void 0 === QY[BY] && (wl.value = this.nextUniqueId++, Object.defineProperty(QY, BY, wl));
+        const bY = QY[BY],
+          lY = void 0 === this.changeTrees[bY];
+        lY && (this.changeTrees[bY] = YY), YY.needsRestage && (YY.needsRestage = !1, YY.forEachLiveWithCtx(YY, bb));
+        const HY = lY ? 0 : YY.refCount;
+        return YY.refCount = HY + 1, HY > 0 && this.enqueueFilterRefresh(YY), lY
       }
-      remove(pp) {
-        const op = pp.refCount - 1;
-        if (op <= 0) {
-          if (pp.root = void 0, delete this.changeTrees[pp.ref[Dp]], pp.isStreamCollection) {
-            const op = pp.ref;
-            op._unregister?.(), this.unregisterStream(op)
+      remove(YY) {
+        const QY = YY.refCount - 1;
+        if (QY <= 0) {
+          if (YY.root = void 0, delete this.changeTrees[YY.ref[BY]], YY.isStreamCollection) {
+            const QY = YY.ref;
+            QY._unregister?.(), this.unregisterStream(QY)
           }
-          this.removeFromQueue(pp), this.removeFromUnreliableQueue(pp), pp.refCount = 0, pp.needsRestage = !0, pp.forEachChild(((op, gp) => {
-            op.removeParent(pp.ref) && (void 0 === op.parentRef || op.refCount > 0 ? this.remove(op) : this.moveNextToParent(op))
+          this.removeFromQueue(YY), this.removeFromUnreliableQueue(YY), YY.refCount = 0, YY.needsRestage = !0, YY.forEachChild(((QY, bY) => {
+            QY.removeParent(YY.ref) && (void 0 === QY.parentRef || QY.refCount > 0 ? this.remove(QY) : this.moveNextToParent(QY))
           }))
-        } else pp.refCount = op, this.enqueueFilterRefresh(pp), this.recursivelyMoveNextToParent(pp);
-        return op
+        } else YY.refCount = QY, this.enqueueFilterRefresh(YY), this.recursivelyMoveNextToParent(YY);
+        return QY
       }
-      recursivelyMoveNextToParent(pp) {
-        this.moveNextToParent(pp), pp.forEachChild(((pp, op) => this.recursivelyMoveNextToParent(pp)))
+      recursivelyMoveNextToParent(YY) {
+        this.moveNextToParent(YY), YY.forEachChild(((YY, QY) => this.recursivelyMoveNextToParent(YY)))
       }
-      moveNextToParent(pp) {
-        pp.changesNode && this._moveNextToParentInList(this.changes, pp, pp.changesNode, "changesNode"), pp.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, pp, pp.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(YY) {
+        YY.changesNode && this._moveNextToParentInList(this.changes, YY, YY.changesNode, "changesNode"), YY.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, YY, YY.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(pp, op, gp, Zp) {
-        const Tp = op.parent;
-        if (!Tp || !Tp[Cp]) return;
-        const zp = Tp[Cp][Zp];
-        zp && zp !== gp && (gp.position > zp.position || (gp.prev ? gp.prev.next = gp.next : pp.next = gp.next, gp.next ? gp.next.prev = gp.prev : pp.tail = gp.prev, gp.prev = pp.tail, gp.next = void 0, pp.tail.next = gp, pp.tail = gp, gp.position = pp.nextPosition++))
+      _moveNextToParentInList(YY, QY, bY, lY) {
+        const HY = QY.parent;
+        if (!HY || !HY[FY]) return;
+        const vY = HY[FY][lY];
+        vY && vY !== bY && (bY.position > vY.position || (bY.prev ? bY.prev.next = bY.next : YY.next = bY.next, bY.next ? bY.next.prev = bY.prev : YY.tail = bY.prev, bY.prev = YY.tail, bY.next = void 0, YY.tail.next = bY, YY.tail = bY, bY.position = YY.nextPosition++))
       }
-      enqueueChangeTree(pp) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp.changesNode) || (pp.changesNode = this._appendToList(this.changes, pp))
+      enqueueChangeTree(YY) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY.changesNode) || (YY.changesNode = this._appendToList(this.changes, YY))
       }
-      enqueueUnreliable(pp) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp.unreliableChangesNode) || (pp.unreliableChangesNode = this._appendToList(this.unreliableChanges, pp))
+      enqueueUnreliable(YY) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY.unreliableChangesNode) || (YY.unreliableChangesNode = this._appendToList(this.unreliableChanges, YY))
       }
-      _appendToList(pp, op) {
-        const gp = this._nodePool;
-        let Zp;
-        return gp.length > 0 ? (Zp = gp.pop(), Zp.changeTree = op, Zp.next = void 0, Zp.prev = void 0) : Zp = {
-          changeTree: op,
+      _appendToList(YY, QY) {
+        const bY = this._nodePool;
+        let lY;
+        return bY.length > 0 ? (lY = bY.pop(), lY.changeTree = QY, lY.next = void 0, lY.prev = void 0) : lY = {
+          changeTree: QY,
           next: void 0,
           prev: void 0,
           position: 0
-        }, pp.next ? (Zp.prev = pp.tail, pp.tail.next = Zp, pp.tail = Zp) : (pp.nextPosition = 0, pp.next = Zp, pp.tail = Zp), Zp.position = pp.nextPosition++, Zp
+        }, YY.next ? (lY.prev = YY.tail, YY.tail.next = lY, YY.tail = lY) : (YY.nextPosition = 0, YY.next = lY, YY.tail = lY), lY.position = YY.nextPosition++, lY
       }
-      releaseNode(pp) {
-        pp.changeTree = void 0, pp.prev = void 0, pp.next = void 0, this._nodePool.push(pp)
+      releaseNode(YY) {
+        YY.changeTree = void 0, YY.prev = void 0, YY.next = void 0, this._nodePool.push(YY)
       }
-      removeFromQueue(pp) {
-        return this._removeNode(this.changes, pp, pp.changesNode, "changesNode")
+      removeFromQueue(YY) {
+        return this._removeNode(this.changes, YY, YY.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(pp) {
-        return this._removeNode(this.unreliableChanges, pp, pp.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(YY) {
+        return this._removeNode(this.unreliableChanges, YY, YY.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(pp, op, gp, Zp) {
-        return !(!gp || gp.changeTree !== op) && (gp.prev ? gp.prev.next = gp.next : pp.next = gp.next, gp.next ? gp.next.prev = gp.prev : pp.tail = gp.prev, op[Zp] = void 0, this.releaseNode(gp), !0)
+      _removeNode(YY, QY, bY, lY) {
+        return !(!bY || bY.changeTree !== QY) && (bY.prev ? bY.prev.next = bY.next : YY.next = bY.next, bY.next ? bY.next.prev = bY.prev : YY.tail = bY.prev, QY[lY] = void 0, this.releaseNode(bY), !0)
       }
     }
 
-    function mZ(pp, op) {
-      if (-1 === op || op >= pp.length) return !1;
-      const gp = pp.length - 1;
-      for (let Zp = op; Zp < gp; Zp++) pp[Zp] = pp[Zp + 1];
-      return pp.length = gp, !0
+    function gl(YY, QY) {
+      if (-1 === QY || QY >= YY.length) return !1;
+      const bY = YY.length - 1;
+      for (let lY = QY; lY < bY; lY++) YY[lY] = YY[lY + 1];
+      return YY.length = bY, !0
     }
 
-    function WZ(pp, op, gp) {
-      const Zp = ~gp,
-        Tp = pp.changeTrees;
-      for (const zp in Tp) {
-        const pp = Tp[zp],
-          gp = pp.visibleViews;
-        void 0 !== gp && op < gp.length && (gp[op] &= Zp);
-        const Op = pp.subscribedViews;
-        void 0 !== Op && op < Op.length && (Op[op] &= Zp);
-        const Dp = pp.tagViews;
-        void 0 !== Dp && Dp.forEach((pp => {
-          op < pp.length && (pp[op] &= Zp)
+    function zl(YY, QY, bY) {
+      const lY = ~bY,
+        HY = YY.changeTrees;
+      for (const vY in HY) {
+        const YY = HY[vY],
+          bY = YY.visibleViews;
+        void 0 !== bY && QY < bY.length && (bY[QY] &= lY);
+        const qY = YY.subscribedViews;
+        void 0 !== qY && QY < qY.length && (qY[QY] &= lY);
+        const BY = YY.tagViews;
+        void 0 !== BY && BY.forEach((YY => {
+          QY < YY.length && (YY[QY] &= lY)
         }))
       }
     }
-    const cZ = new FinalizationRegistry((pp => {
+    const il = new FinalizationRegistry((YY => {
       let {
-        root: op,
-        id: gp,
-        slot: Zp,
-        bit: Tp
-      } = pp;
-      WZ(op, Zp, Tp), op.activeViews.delete(gp);
-      for (const zp of op.streamTrees) zp._dropView(gp);
-      op.releaseViewId(gp)
+        root: QY,
+        id: bY,
+        slot: lY,
+        bit: HY
+      } = YY;
+      zl(QY, lY, HY), QY.activeViews.delete(bY);
+      for (const vY of QY.streamTrees) vY._dropView(bY);
+      QY.releaseViewId(bY)
     }));
 
-    function GZ(pp) {
-      if (void 0 === pp) return "undefined";
-      if (null === pp) return "null";
-      const op = typeof pp;
-      return "string" === op ? JSON.stringify(pp.length > 30 ? `${pp.slice(0,30)}\u2026` : pp) : "object" !== op && "function" !== op ? `${op} ${String(pp)}` : Array.isArray(pp) ? `Array(${pp.length})` : pp.constructor?.name ?? "Object"
+    function ul(YY) {
+      if (void 0 === YY) return "undefined";
+      if (null === YY) return "null";
+      const QY = typeof YY;
+      return "string" === QY ? JSON.stringify(YY.length > 30 ? `${YY.slice(0,30)}\u2026` : YY) : "object" !== QY && "function" !== QY ? `${QY} ${String(YY)}` : Array.isArray(YY) ? `Array(${YY.length})` : YY.constructor?.name ?? "Object"
     }
-    class wZ {
+    class Ol {
       iterable;
       items;
       id = -1;
@@ -5900,385 +5900,385 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = pp, pp && (this.items = [])
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = YY, YY && (this.items = [])
       }
-      _bindRoot(pp) {
-        void 0 === this._root && (this._root = pp, this.id = pp.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), pp.registerView(this), cZ.register(this, {
-          root: pp,
+      _bindRoot(YY) {
+        void 0 === this._root && (this._root = YY, this.id = YY.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), YY.registerView(this), il.register(this, {
+          root: YY,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), WZ(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), cZ.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), zl(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), il.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(pp) {
-        const op = pp.visibleViews,
-          gp = this._slot;
-        return void 0 !== op && gp < op.length && 0 !== (op[gp] & this._bit)
+      isVisible(YY) {
+        const QY = YY.visibleViews,
+          bY = this._slot;
+        return void 0 !== QY && bY < QY.length && 0 !== (QY[bY] & this._bit)
       }
-      markVisible(pp) {
-        const op = this._slot;
-        let gp = pp.visibleViews;
-        for (void 0 === gp && (gp = pp.visibleViews = []); gp.length <= op;) gp.push(0);
-        gp[op] |= this._bit
+      markVisible(YY) {
+        const QY = this._slot;
+        let bY = YY.visibleViews;
+        for (void 0 === bY && (bY = YY.visibleViews = []); bY.length <= QY;) bY.push(0);
+        bY[QY] |= this._bit
       }
-      unmarkVisible(pp) {
-        const op = pp.visibleViews;
-        if (void 0 === op) return;
-        const gp = this._slot;
-        gp < op.length && (op[gp] &= ~this._bit)
+      unmarkVisible(YY) {
+        const QY = YY.visibleViews;
+        if (void 0 === QY) return;
+        const bY = this._slot;
+        bY < QY.length && (QY[bY] &= ~this._bit)
       }
-      isSubscribed(pp) {
-        const op = pp.subscribedViews,
-          gp = this._slot;
-        return void 0 !== op && gp < op.length && 0 !== (op[gp] & this._bit)
+      isSubscribed(YY) {
+        const QY = YY.subscribedViews,
+          bY = this._slot;
+        return void 0 !== QY && bY < QY.length && 0 !== (QY[bY] & this._bit)
       }
-      _setSubscribed(pp) {
-        const op = this._slot;
-        let gp = pp.subscribedViews;
-        for (void 0 === gp && (gp = pp.subscribedViews = []); gp.length <= op;) gp.push(0);
-        gp[op] |= this._bit
+      _setSubscribed(YY) {
+        const QY = this._slot;
+        let bY = YY.subscribedViews;
+        for (void 0 === bY && (bY = YY.subscribedViews = []); bY.length <= QY;) bY.push(0);
+        bY[QY] |= this._bit
       }
-      _clearSubscribed(pp) {
-        const op = pp.subscribedViews;
-        if (void 0 === op) return;
-        const gp = this._slot;
-        gp < op.length && (op[gp] &= ~this._bit)
+      _clearSubscribed(YY) {
+        const QY = YY.subscribedViews;
+        if (void 0 === QY) return;
+        const bY = this._slot;
+        bY < QY.length && (QY[bY] &= ~this._bit)
       }
-      hasTagOnTree(pp, op) {
-        const gp = pp.tagViews;
-        if (void 0 === gp) return !1;
-        const Zp = this._slot,
-          Tp = this._bit;
-        for (let zp = op; 0 !== zp; zp &= zp - 1) {
-          const pp = gp.get(zp & -zp);
-          if (void 0 !== pp && Zp < pp.length && 0 !== (pp[Zp] & Tp)) return !0
+      hasTagOnTree(YY, QY) {
+        const bY = YY.tagViews;
+        if (void 0 === bY) return !1;
+        const lY = this._slot,
+          HY = this._bit;
+        for (let vY = QY; 0 !== vY; vY &= vY - 1) {
+          const YY = bY.get(vY & -vY);
+          if (void 0 !== YY && lY < YY.length && 0 !== (YY[lY] & HY)) return !0
         }
         return !1
       }
-      addTag(pp, op) {
-        if (op === UZ) return;
-        let gp = pp.tagViews;
-        void 0 === gp && (gp = pp.tagViews = new Map);
-        const Zp = this._slot,
-          Tp = this._bit;
-        for (let zp = op; zp > 0; zp &= zp - 1) {
-          const pp = zp & -zp;
-          let op = gp.get(pp);
-          for (void 0 === op && (op = [], gp.set(pp, op)); op.length <= Zp;) op.push(0);
-          op[Zp] |= Tp
+      addTag(YY, QY) {
+        if (QY === ol) return;
+        let bY = YY.tagViews;
+        void 0 === bY && (bY = YY.tagViews = new Map);
+        const lY = this._slot,
+          HY = this._bit;
+        for (let vY = QY; vY > 0; vY &= vY - 1) {
+          const YY = vY & -vY;
+          let QY = bY.get(YY);
+          for (void 0 === QY && (QY = [], bY.set(YY, QY)); QY.length <= lY;) QY.push(0);
+          QY[lY] |= HY
         }
       }
-      removeTag(pp, op) {
-        if (op === UZ) return;
-        const gp = pp.tagViews;
-        if (void 0 === gp) return;
-        const Zp = this._slot,
-          Tp = ~this._bit;
-        for (let zp = op; zp > 0; zp &= zp - 1) {
-          const pp = gp.get(zp & -zp);
-          void 0 !== pp && Zp < pp.length && (pp[Zp] &= Tp)
+      removeTag(YY, QY) {
+        if (QY === ol) return;
+        const bY = YY.tagViews;
+        if (void 0 === bY) return;
+        const lY = this._slot,
+          HY = ~this._bit;
+        for (let vY = QY; vY > 0; vY &= vY - 1) {
+          const YY = bY.get(vY & -vY);
+          void 0 !== YY && lY < YY.length && (YY[lY] &= HY)
         }
       }
-      removeAllTagsOnTree(pp) {
-        const op = pp.tagViews;
-        if (void 0 === op) return;
-        const gp = this._slot,
-          Zp = ~this._bit;
-        op.forEach((pp => {
-          gp < pp.length && (pp[gp] &= Zp)
+      removeAllTagsOnTree(YY) {
+        const QY = YY.tagViews;
+        if (void 0 === QY) return;
+        const bY = this._slot,
+          lY = ~this._bit;
+        QY.forEach((YY => {
+          bY < YY.length && (YY[bY] &= lY)
         }))
       }
-      add(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UZ,
-          gp = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(pp, op, gp, !1)
+      add(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ol,
+          bY = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(YY, QY, bY, !1)
       }
-      _addImmediate(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UZ;
-        this._add(pp, op, !0, !0)
+      _addImmediate(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ol;
+        this._add(YY, QY, !0, !0)
       }
-      _add(pp, op, gp, Zp) {
-        const zp = pp?.[Cp];
-        if (!zp) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${GZ(pp)}`), !1;
-        const Op = zp.parent;
-        if (!Op && 0 !== pp[Dp]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${zp.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== zp.root && this._bindRoot(zp.root);
-        const ap = Op?.[Cp];
-        if (!Zp && ap?.isStreamCollection) return mo(Op, this.id, zp.parentIndex), !0;
-        const Bp = pp.constructor[Symbol.metadata],
-          Ip = this.isVisible(zp);
-        if (!this.iterable || !gp || Ip && -1 !== this.items.indexOf(pp) || this.items.push(pp), this.markVisible(zp), gp && Op && this.addParentOf(zp, op), !Zp && zp.isStreamCollection) return !0;
-        if (op === UZ && zp.isNew) return this._markSubtreeVisible(zp, op), !1;
-        let lp = this.changes.get(pp[Dp]);
-        void 0 === lp && (lp = new Map, this.changes.set(pp[Dp], lp));
-        let bp = !1;
-        const jp = zp.encDescriptor.tags;
-        if (zp.forEachChild(((pp, gp) => {
-            const Zp = jp[gp];
-            if (void 0 !== Zp) {
-              if (!(Zp === UZ || op !== UZ && 0 !== (Zp & op))) return
+      _add(YY, QY, bY, lY) {
+        const vY = YY?.[FY];
+        if (!vY) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${ul(YY)}`), !1;
+        const qY = vY.parent;
+        if (!qY && 0 !== YY[BY]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${vY.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== vY.root && this._bindRoot(vY.root);
+        const VY = qY?.[FY];
+        if (!lY && VY?.isStreamCollection) return gQ(qY, this.id, vY.parentIndex), !0;
+        const yY = YY.constructor[Symbol.metadata],
+          pY = this.isVisible(vY);
+        if (!this.iterable || !bY || pY && -1 !== this.items.indexOf(YY) || this.items.push(YY), this.markVisible(vY), bY && qY && this.addParentOf(vY, QY), !lY && vY.isStreamCollection) return !0;
+        if (QY === ol && vY.isNew) return this._markSubtreeVisible(vY, QY), !1;
+        let ZY = this.changes.get(YY[BY]);
+        void 0 === ZY && (ZY = new Map, this.changes.set(YY[BY], ZY));
+        let fY = !1;
+        const CY = vY.encDescriptor.tags;
+        if (vY.forEachChild(((YY, bY) => {
+            const lY = CY[bY];
+            if (void 0 !== lY) {
+              if (!(lY === ol || QY !== ol && 0 !== (lY & QY))) return
             }
-            this.add(pp.ref, op, !1) && (bp = !0)
-          })), op !== UZ) {
-          this.addTag(zp, op);
-          const pp = Bp?.[Lp];
-          if (void 0 !== pp)
-            for (let gp = op; gp > 0; gp &= gp - 1) pp[gp & -gp]?.forEach((pp => {
-              zp.getChange(pp) !== Tp.DELETE && lp.set(pp, Tp.ADD)
+            this.add(YY.ref, QY, !1) && (fY = !0)
+          })), QY !== ol) {
+          this.addTag(vY, QY);
+          const YY = yY?.[wY];
+          if (void 0 !== YY)
+            for (let bY = QY; bY > 0; bY &= bY - 1) YY[bY & -bY]?.forEach((YY => {
+              vY.getChange(YY) !== HY.DELETE && ZY.set(YY, HY.ADD)
             }))
         }
-        if ((op === UZ || !Ip) && (!zp.isNew || bp))
-          if (zp.isArray && "string" !== typeof zp.refTarget[ip]) zp.refTarget.items.length > 0 && (lp.set(-1, Tp.ADD), bp = !0);
+        if ((QY === ol || !pY) && (!vY.isNew || fY))
+          if (vY.isArray && "string" !== typeof vY.refTarget[xY]) vY.refTarget.items.length > 0 && (ZY.set(-1, HY.ADD), fY = !0);
           else {
-            const pp = zp.encDescriptor.tags;
-            zp.forEachLive((gp => {
-              const Zp = pp[gp];
-              (void 0 === Zp || Zp === UZ || op !== UZ && 0 !== (Zp & op)) && (lp.set(gp, Tp.ADD), bp = !0)
+            const YY = vY.encDescriptor.tags;
+            vY.forEachLive((bY => {
+              const lY = YY[bY];
+              (void 0 === lY || lY === ol || QY !== ol && 0 !== (lY & QY)) && (ZY.set(bY, HY.ADD), fY = !0)
             }))
-          } return bp
+          } return fY
       }
-      _markSubtreeVisible(pp, op) {
-        const gp = pp.encDescriptor.tags;
-        pp.forEachChild(((pp, Zp) => {
-          const Tp = gp[Zp];
-          if (void 0 !== Tp) {
-            if (!(Tp === UZ || op !== UZ && 0 !== (Tp & op))) return
+      _markSubtreeVisible(YY, QY) {
+        const bY = YY.encDescriptor.tags;
+        YY.forEachChild(((YY, lY) => {
+          const HY = bY[lY];
+          if (void 0 !== HY) {
+            if (!(HY === ol || QY !== ol && 0 !== (HY & QY))) return
           }
-          pp.isNew ? (this.markVisible(pp), this._markSubtreeVisible(pp, op)) : this._add(pp.ref, op, !1, !1)
+          YY.isNew ? (this.markVisible(YY), this._markSubtreeVisible(YY, QY)) : this._add(YY.ref, QY, !1, !1)
         }))
       }
-      addParentOf(pp, op) {
-        const gp = pp.parent[Cp],
-          Zp = pp.parentIndex;
-        this.isVisible(gp) || this.markVisible(gp);
-        const zp = gp.parent?.[Cp];
-        if (zp && this.addParentOf(gp, op), gp.hasFilteredFields && gp.getChange(Zp) !== Tp.DELETE) {
-          let zp = this.changes.get(gp.ref[Dp]);
-          void 0 === zp && (zp = new Map, this.changes.set(gp.ref[Dp], zp));
-          const Op = gp.encDescriptor.tags[Zp];
-          void 0 !== Op && Op !== UZ && 0 !== (Op & op) && this.addTag(gp, op), zp.set(gp.isArray ? pp : Zp, Tp.ADD)
+      addParentOf(YY, QY) {
+        const bY = YY.parent[FY],
+          lY = YY.parentIndex;
+        this.isVisible(bY) || this.markVisible(bY);
+        const vY = bY.parent?.[FY];
+        if (vY && this.addParentOf(bY, QY), bY.hasFilteredFields && bY.getChange(lY) !== HY.DELETE) {
+          let vY = this.changes.get(bY.ref[BY]);
+          void 0 === vY && (vY = new Map, this.changes.set(bY.ref[BY], vY));
+          const qY = bY.encDescriptor.tags[lY];
+          void 0 !== qY && qY !== ol && 0 !== (qY & QY) && this.addTag(bY, QY), vY.set(bY.isArray ? YY : lY, HY.ADD)
         }
       }
-      _touchAncestorsOf(pp) {
-        let op = pp.parent?.[Cp];
-        if (void 0 === op) return;
-        const gp = [];
-        for (; void 0 !== op;) {
-          if (op.hasFilteredFields) {
-            const pp = op.ref[Dp];
-            if (this.changes.has(pp)) break;
-            gp.push(op)
+      _touchAncestorsOf(YY) {
+        let QY = YY.parent?.[FY];
+        if (void 0 === QY) return;
+        const bY = [];
+        for (; void 0 !== QY;) {
+          if (QY.hasFilteredFields) {
+            const YY = QY.ref[BY];
+            if (this.changes.has(YY)) break;
+            bY.push(QY)
           }
-          op = op.parent?.[Cp]
+          QY = QY.parent?.[FY]
         }
-        for (let Zp = gp.length - 1; Zp >= 0; Zp--) this.changes.set(gp[Zp].ref[Dp], new Map)
+        for (let lY = bY.length - 1; lY >= 0; lY--) this.changes.set(bY[lY].ref[BY], new Map)
       }
-      remove(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UZ,
-          gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Zp = pp?.[Cp];
-        if (!Zp) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${GZ(pp)}`), this;
-        const zp = Zp.parent?.[Cp];
-        if (zp?.isStreamCollection) return this.unmarkVisible(Zp), this.iterable && !gp && mZ(this.items, this.items.indexOf(pp)),
-          function(pp, op, gp, Zp, zp) {
-            const Op = pp._stream;
-            if (void 0 === Op) return !1;
-            const Dp = Op.pendingByView.get(op);
-            if (Dp?.has(Zp)) return Dp.delete(Zp), !1;
-            const ap = Op.sentByView.get(op);
-            if (ap?.has(Zp)) {
-              ap.delete(Zp);
-              let pp = zp.get(gp);
-              return void 0 === pp && (pp = new Map, zp.set(gp, pp)), pp.set(Zp, Tp.DELETE), !0
+      remove(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ol,
+          bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const lY = YY?.[FY];
+        if (!lY) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${ul(YY)}`), this;
+        const vY = lY.parent?.[FY];
+        if (vY?.isStreamCollection) return this.unmarkVisible(lY), this.iterable && !bY && gl(this.items, this.items.indexOf(YY)),
+          function(YY, QY, bY, lY, vY) {
+            const qY = YY._stream;
+            if (void 0 === qY) return !1;
+            const BY = qY.pendingByView.get(QY);
+            if (BY?.has(lY)) return BY.delete(lY), !1;
+            const VY = qY.sentByView.get(QY);
+            if (VY?.has(lY)) {
+              VY.delete(lY);
+              let YY = vY.get(bY);
+              return void 0 === YY && (YY = new Map, vY.set(bY, YY)), YY.set(lY, HY.DELETE), !0
             }
-          }(Zp.parent, this.id, Zp.parent[Dp], Zp.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(Zp), this;
-        if (Zp.isStreamCollection) {
-          this.unmarkVisible(Zp), this.iterable && !gp && mZ(this.items, this.items.indexOf(pp));
-          const op = Zp.ref,
-            zp = op._stream;
-          if (void 0 !== zp) {
-            zp.pendingByView.get(this.id)?.clear();
-            const pp = zp.sentByView.get(this.id);
-            if (void 0 !== pp && pp.size > 0) {
-              const gp = op[Dp];
-              let Zp = this.changes.get(gp);
-              void 0 === Zp && (Zp = new Map, this.changes.set(gp, Zp));
-              for (const op of pp) Zp.set(op, Tp.DELETE);
-              pp.clear()
+          }(lY.parent, this.id, lY.parent[BY], lY.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(lY), this;
+        if (lY.isStreamCollection) {
+          this.unmarkVisible(lY), this.iterable && !bY && gl(this.items, this.items.indexOf(YY));
+          const QY = lY.ref,
+            vY = QY._stream;
+          if (void 0 !== vY) {
+            vY.pendingByView.get(this.id)?.clear();
+            const YY = vY.sentByView.get(this.id);
+            if (void 0 !== YY && YY.size > 0) {
+              const bY = QY[BY];
+              let lY = this.changes.get(bY);
+              void 0 === lY && (lY = new Map, this.changes.set(bY, lY));
+              for (const QY of YY) lY.set(QY, HY.DELETE);
+              YY.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(Zp), this.iterable && !gp && mZ(this.items, this.items.indexOf(pp));
-        const Op = Zp.ref,
-          ap = Op.constructor[Symbol.metadata],
-          Bp = Op[Dp];
-        this._touchAncestorsOf(Zp);
-        let Ip = this.changes.get(Bp);
-        if (void 0 === Ip && (Ip = new Map, this.changes.set(Bp, Ip)), op === UZ) {
-          const pp = Zp.parent;
-          if (pp && !fo.isValidInstance(pp) && Zp.isFiltered) {
-            const op = zp.isArray ? Zp : Zp.parentIndex,
-              gp = pp[Dp];
-            let Op = this.changes.get(gp);
-            void 0 === Op ? (Op = new Map, this.changes.set(gp, Op)) : Op.get(op) === Tp.ADD && this._dropPendingEntries(Zp), Op.set(op, Tp.DELETE), this._recursiveDeleteVisibleChangeTree(Zp)
-          } else ap?.[Jp]?.forEach((pp => this._removeViewField(Zp, Ip, pp)))
+        this.unmarkVisible(lY), this.iterable && !bY && gl(this.items, this.items.indexOf(YY));
+        const qY = lY.ref,
+          VY = qY.constructor[Symbol.metadata],
+          yY = qY[BY];
+        this._touchAncestorsOf(lY);
+        let pY = this.changes.get(yY);
+        if (void 0 === pY && (pY = new Map, this.changes.set(yY, pY)), QY === ol) {
+          const YY = lY.parent;
+          if (YY && !XQ.isValidInstance(YY) && lY.isFiltered) {
+            const QY = vY.isArray ? lY : lY.parentIndex,
+              bY = YY[BY];
+            let qY = this.changes.get(bY);
+            void 0 === qY ? (qY = new Map, this.changes.set(bY, qY)) : qY.get(QY) === HY.ADD && this._dropPendingEntries(lY), qY.set(QY, HY.DELETE), this._recursiveDeleteVisibleChangeTree(lY)
+          } else VY?.[hY]?.forEach((YY => this._removeViewField(lY, pY, YY)))
         } else {
-          const pp = ap?.[Lp];
-          if (void 0 !== pp)
-            for (let gp = op; gp > 0; gp &= gp - 1) pp[gp & -gp]?.forEach((pp => this._removeViewField(Zp, Ip, pp)))
+          const YY = VY?.[wY];
+          if (void 0 !== YY)
+            for (let bY = QY; bY > 0; bY &= bY - 1) YY[bY & -bY]?.forEach((YY => this._removeViewField(lY, pY, YY)))
         }
-        return void 0 === op ? this.removeAllTagsOnTree(Zp) : this.removeTag(Zp, op), this
+        return void 0 === QY ? this.removeAllTagsOnTree(lY) : this.removeTag(lY, QY), this
       }
-      has(pp) {
-        return this.isVisible(pp[Cp])
+      has(YY) {
+        return this.isVisible(YY[FY])
       }
-      hasTag(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : UZ;
-        return this.hasTagOnTree(pp[Cp], op)
+      hasTag(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ol;
+        return this.hasTagOnTree(YY[FY], QY)
       }
-      subscribe(pp, op) {
-        const gp = pp?.[Cp];
-        if (!gp) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${GZ(pp)}`), this;
-        if (void 0 === this._root && void 0 !== gp.root && this._bindRoot(gp.root), void 0 !== op)
-          if (gp.isStreamCollection) {
-            const gp = Lo(pp);
-            null === op ? gp.priorityByView?.delete(this.id) : (gp.priorityByView ??= new Map).set(this.id, op)
+      subscribe(YY, QY) {
+        const bY = YY?.[FY];
+        if (!bY) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${ul(YY)}`), this;
+        if (void 0 === this._root && void 0 !== bY.root && this._bindRoot(bY.root), void 0 !== QY)
+          if (bY.isStreamCollection) {
+            const bY = jQ(YY);
+            null === QY ? bY.priorityByView?.delete(this.id) : (bY.priorityByView ??= new Map).set(this.id, QY)
           } else {
-            const op = pp?.constructor?.name ?? "collection",
-              Zp = gp.parent;
-            if (void 0 === Zp) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${op} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const QY = YY?.constructor?.name ?? "collection",
+              lY = bY.parent;
+            if (void 0 === lY) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${QY} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const pp = Zp?.constructor?.[Symbol.metadata]?.[gp.parentIndex]?.name,
-                Tp = pp ? `${Zp.constructor.name}#${pp}` : op;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${Tp} is a ${op}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const YY = lY?.constructor?.[Symbol.metadata]?.[bY.parentIndex]?.name,
+                HY = YY ? `${lY.constructor.name}#${YY}` : QY;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${HY} is a ${QY}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(gp)) return this;
-        const Zp = void 0 !== gp.parent && !this.isVisible(gp);
-        if (Zp ? (this.addParentOf(gp, UZ), this._add(pp, UZ, !1, !1)) : this.markVisible(gp), this._setSubscribed(gp), gp.isStreamCollection) {
-          const op = pp;
-          gp.forEachChild(((pp, gp) => {
-            mo(op, this.id, gp)
+          } if (this.isSubscribed(bY)) return this;
+        const lY = void 0 !== bY.parent && !this.isVisible(bY);
+        if (lY ? (this.addParentOf(bY, ol), this._add(YY, ol, !1, !1)) : this.markVisible(bY), this._setSubscribed(bY), bY.isStreamCollection) {
+          const QY = YY;
+          bY.forEachChild(((YY, bY) => {
+            gQ(QY, this.id, bY)
           }))
-        } else Zp || gp.forEachChild((pp => {
-          this.markVisible(pp)
+        } else lY || bY.forEachChild((YY => {
+          this.markVisible(YY)
         }));
         return this
       }
-      unsubscribe(pp) {
-        const op = pp?.[Cp];
-        if (!op) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${GZ(pp)}`), this;
-        if (!this.isSubscribed(op)) return this;
-        this._clearSubscribed(op);
-        const gp = op.ref[Dp];
-        if (op.isStreamCollection) {
-          const op = pp._stream;
-          if (void 0 !== op) {
-            op.pendingByView.get(this.id)?.clear();
-            const pp = op.sentByView.get(this.id);
-            if (void 0 !== pp && pp.size > 0) {
-              let op = this.changes.get(gp);
-              void 0 === op && (op = new Map, this.changes.set(gp, op));
-              for (const gp of pp) op.set(gp, Tp.DELETE);
-              pp.clear()
+      unsubscribe(YY) {
+        const QY = YY?.[FY];
+        if (!QY) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${ul(YY)}`), this;
+        if (!this.isSubscribed(QY)) return this;
+        this._clearSubscribed(QY);
+        const bY = QY.ref[BY];
+        if (QY.isStreamCollection) {
+          const QY = YY._stream;
+          if (void 0 !== QY) {
+            QY.pendingByView.get(this.id)?.clear();
+            const YY = QY.sentByView.get(this.id);
+            if (void 0 !== YY && YY.size > 0) {
+              let QY = this.changes.get(bY);
+              void 0 === QY && (QY = new Map, this.changes.set(bY, QY));
+              for (const bY of YY) QY.set(bY, HY.DELETE);
+              YY.clear()
             }
           }
         } else {
-          const pp = op.isArray;
-          let Zp = this.changes.get(gp);
-          op.forEachChild(((op, zp) => {
-            void 0 === Zp && (Zp = new Map, this.changes.set(gp, Zp)), Zp.set(pp ? op : zp, Tp.DELETE), this.unmarkVisible(op)
+          const YY = QY.isArray;
+          let lY = this.changes.get(bY);
+          QY.forEachChild(((QY, vY) => {
+            void 0 === lY && (lY = new Map, this.changes.set(bY, lY)), lY.set(YY ? QY : vY, HY.DELETE), this.unmarkVisible(QY)
           }))
         }
-        return this.unmarkVisible(op), this
+        return this.unmarkVisible(QY), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let pp = 0, op = this.items.length; pp < op; pp++) this.remove(this.items[pp], UZ, !0);
+        for (let YY = 0, QY = this.items.length; YY < QY; YY++) this.remove(this.items[YY], ol, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(pp) {
-        let op = this.isVisible(pp);
-        if (!op && pp.isVisibilitySharedWithParent)
-          if (this.isVisible(pp.parent[Cp])) this.markVisible(pp), op = !0;
+      isChangeTreeVisible(YY) {
+        let QY = this.isVisible(YY);
+        if (!QY && YY.isVisibilitySharedWithParent)
+          if (this.isVisible(YY.parent[FY])) this.markVisible(YY), QY = !0;
           else
-            for (let gp = pp.extraParents; void 0 !== gp; gp = gp.next) {
-              const Zp = gp.ref[Cp];
-              if (Zp.isFiltered && this.isVisible(Zp)) {
-                this.markVisible(pp), op = !0;
+            for (let bY = YY.extraParents; void 0 !== bY; bY = bY.next) {
+              const lY = bY.ref[FY];
+              if (lY.isFiltered && this.isVisible(lY)) {
+                this.markVisible(YY), QY = !0;
                 break
               }
             }
-        return op
+        return QY
       }
-      _recursiveDeleteVisibleChangeTree(pp) {
-        pp.forEachChild((pp => {
-          this.unmarkVisible(pp), this._recursiveDeleteVisibleChangeTree(pp)
+      _recursiveDeleteVisibleChangeTree(YY) {
+        YY.forEachChild((YY => {
+          this.unmarkVisible(YY), this._recursiveDeleteVisibleChangeTree(YY)
         }))
       }
-      _dropPendingEntries(pp) {
-        this.changes.delete(pp.ref[Dp]), pp.forEachChild((pp => this._dropPendingEntries(pp)))
+      _dropPendingEntries(YY) {
+        this.changes.delete(YY.ref[BY]), YY.forEachChild((YY => this._dropPendingEntries(YY)))
       }
-      _removeViewField(pp, op, gp) {
-        const Zp = op.get(gp) === Tp.ADD;
-        op.set(gp, Tp.DELETE);
-        const zp = pp.ref[pp.encDescriptor.names[gp]],
-          Op = zp?.[Cp];
-        Op && (this.unmarkVisible(Op), this._recursiveDeleteVisibleChangeTree(Op), Zp && this._dropPendingEntries(Op))
+      _removeViewField(YY, QY, bY) {
+        const lY = QY.get(bY) === HY.ADD;
+        QY.set(bY, HY.DELETE);
+        const vY = YY.ref[YY.encDescriptor.names[bY]],
+          qY = vY?.[FY];
+        qY && (this.unmarkVisible(qY), this._recursiveDeleteVisibleChangeTree(qY), lY && this._dropPendingEntries(qY))
       }
     }
 
-    function PZ(pp) {
-      pp.structSwitchEmitted || (pp.shouldEmitSwitch && (pp.buffer[pp.it.offset++] = 255, go.number(pp.buffer, pp.ref[Dp], pp.it)), pp.structSwitchEmitted = !0)
+    function Wl(YY) {
+      YY.structSwitchEmitted || (YY.shouldEmitSwitch && (YY.buffer[YY.it.offset++] = 255, QQ.number(YY.buffer, YY.ref[BY], YY.it)), YY.structSwitchEmitted = !0)
     }
 
-    function HZ(pp, op) {
-      xZ(pp, op, Tp.ADD)
+    function tl(YY, QY) {
+      Nl(YY, QY, HY.ADD)
     }
 
-    function uZ(pp, op) {
-      if (op._fullSyncGen === pp.gen) return;
-      op._fullSyncGen = pp.gen;
-      if (!pp.hasView || pp.view.isChangeTreeVisible(op)) {
-        const gp = op.encDescriptor;
-        pp.changeTree = op, pp.ref = op.ref, pp.encoder = gp.encoder, pp.filter = gp.filter, pp.metadata = gp.metadata, pp.treeIsFiltered = op.isFiltered, pp.isSchema = gp.isSchema, pp.filterBitmask = gp.filterBitmask, pp.tags = gp.tags, pp.structSwitchEmitted = !1, pp.shouldEmitSwitch = pp.hasView || pp.it.offset > pp.initialOffset || op !== pp.rootChangeTree, op.isArray && op.collDirty.size > 0 && (op.flags |= 512), Dg(op, pp, HZ)
+    function El(YY, QY) {
+      if (QY._fullSyncGen === YY.gen) return;
+      QY._fullSyncGen = YY.gen;
+      if (!YY.hasView || YY.view.isChangeTreeVisible(QY)) {
+        const bY = QY.encDescriptor;
+        YY.changeTree = QY, YY.ref = QY.ref, YY.encoder = bY.encoder, YY.filter = bY.filter, YY.metadata = bY.metadata, YY.treeIsFiltered = QY.isFiltered, YY.isSchema = bY.isSchema, YY.filterBitmask = bY.filterBitmask, YY.tags = bY.tags, YY.structSwitchEmitted = !1, YY.shouldEmitSwitch = YY.hasView || YY.it.offset > YY.initialOffset || QY !== YY.rootChangeTree, QY.isArray && QY.collDirty.size > 0 && (QY.flags |= 512), Hb(QY, YY, tl)
       }
-      Vg(op, pp, YZ)
+      Kb(QY, YY, Ul)
     }
 
-    function YZ(pp, op, gp) {
-      uZ(pp, op)
+    function Ul(YY, QY, bY) {
+      El(YY, QY)
     }
 
-    function xZ(pp, op, gp) {
-      if (op < 0) {
-        if (pp.treeIsFiltered !== pp.emitFiltered) return;
-        return PZ(pp), void(pp.buffer[pp.it.offset++] = 255 & Math.abs(op))
+    function Nl(YY, QY, bY) {
+      if (QY < 0) {
+        if (YY.treeIsFiltered !== YY.emitFiltered) return;
+        return Wl(YY), void(YY.buffer[YY.it.offset++] = 255 & Math.abs(QY))
       }
-      if ((pp.isSchema ? pp.treeIsFiltered || (op < 32 ? 0 !== (pp.filterBitmask & 1 << op) : void 0 !== pp.tags[op]) : pp.treeIsFiltered) !== pp.emitFiltered) return;
-      const Zp = pp.isEncodeAll ? Tp.ADD : gp;
-      void 0 !== Zp && (void 0 === pp.filter || pp.filter(pp.ref, op, pp.view)) && (PZ(pp), pp.encoder(pp.self, pp.buffer, pp.changeTree, op, Zp, pp.it, pp.isEncodeAll, pp.hasView, pp.metadata))
+      if ((YY.isSchema ? YY.treeIsFiltered || (QY < 32 ? 0 !== (YY.filterBitmask & 1 << QY) : void 0 !== YY.tags[QY]) : YY.treeIsFiltered) !== YY.emitFiltered) return;
+      const lY = YY.isEncodeAll ? HY.ADD : bY;
+      void 0 !== lY && (void 0 === YY.filter || YY.filter(YY.ref, QY, YY.view)) && (Wl(YY), YY.encoder(YY.self, YY.buffer, YY.changeTree, QY, lY, YY.it, YY.isEncodeAll, YY.hasView, YY.metadata))
     }
 
-    function QZ(pp, op) {
-      const gp = new Uint8Array(pp.length + op.length);
-      return gp.set(pp, 0), gp.set(op, pp.length), gp
+    function Il(YY, QY) {
+      const bY = new Uint8Array(YY.length + QY.length);
+      return bY.set(YY, 0), bY.set(QY, YY.length), bY
     }
-    class EZ {
+    class sl {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(EZ.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(sl.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(pp, op) {
-        this.context = Yo.cache(pp.constructor), this.root = op ?? new XZ(this.context), this.setState(pp)
+      constructor(YY, QY) {
+        this.context = UQ.cache(YY.constructor), this.root = QY ?? new dl(this.context), this.setState(YY)
       }
-      setState(pp) {
-        this.state = pp, this.state[Cp].setRoot(this.root)
+      setState(YY) {
+        this.state = YY, this.state[FY].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6306,271 +6306,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          op = arguments.length > 1 ? arguments[1] : void 0,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pp.offset;
-        return this._encodeChannel(pp, op, gp, Zp, !1)
+          QY = arguments.length > 1 ? arguments[1] : void 0,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : YY.offset;
+        return this._encodeChannel(YY, QY, bY, lY, !1)
       }
       encodeUnreliable() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          op = arguments.length > 1 ? arguments[1] : void 0,
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pp.offset;
-        return this._encodeChannel(pp, op, gp, Zp, !0)
+          QY = arguments.length > 1 ? arguments[1] : void 0,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : YY.offset;
+        return this._encodeChannel(YY, QY, bY, lY, !0)
       }
-      _encodeChannel(pp, op, gp, Zp, Tp) {
-        this.root.pendingFilterRefresh.length > 0 && Bg(this.root);
-        const zp = void 0 !== op,
-          Op = this.state[Cp],
-          Dp = this._encodeCtx;
-        Dp.self = this, Dp.buffer = gp, Dp.it = pp, Dp.view = op, Dp.isEncodeAll = !1, Dp.hasView = zp, Dp.emitFiltered = zp;
-        let ap = Tp ? this.root.unreliableChanges : this.root.changes;
-        for (; ap = ap.next;) {
-          const gp = ap.changeTree;
-          if (zp && !op.isChangeTreeVisible(gp)) continue;
-          const Bp = Tp ? gp.unreliableRecorder : gp;
-          if (!Bp || !Bp.has()) continue;
-          const Ip = gp.encDescriptor;
-          Dp.changeTree = gp, Dp.ref = gp.ref, Dp.encoder = Ip.encoder, Dp.filter = Ip.filter, Dp.metadata = Ip.metadata, Dp.treeIsFiltered = gp.isFiltered, Dp.isSchema = Ip.isSchema, Dp.filterBitmask = Ip.filterBitmask, Dp.tags = Ip.tags, Dp.structSwitchEmitted = !1, Dp.isRootTree = gp === Op, Dp.shouldEmitSwitch = zp || pp.offset > Zp || !Dp.isRootTree, Bp.forEachWithCtx(Dp, xZ)
+      _encodeChannel(YY, QY, bY, lY, HY) {
+        this.root.pendingFilterRefresh.length > 0 && qb(this.root);
+        const vY = void 0 !== QY,
+          qY = this.state[FY],
+          BY = this._encodeCtx;
+        BY.self = this, BY.buffer = bY, BY.it = YY, BY.view = QY, BY.isEncodeAll = !1, BY.hasView = vY, BY.emitFiltered = vY;
+        let VY = HY ? this.root.unreliableChanges : this.root.changes;
+        for (; VY = VY.next;) {
+          const bY = VY.changeTree;
+          if (vY && !QY.isChangeTreeVisible(bY)) continue;
+          const yY = HY ? bY.unreliableRecorder : bY;
+          if (!yY || !yY.has()) continue;
+          const pY = bY.encDescriptor;
+          BY.changeTree = bY, BY.ref = bY.ref, BY.encoder = pY.encoder, BY.filter = pY.filter, BY.metadata = pY.metadata, BY.treeIsFiltered = bY.isFiltered, BY.isSchema = pY.isSchema, BY.filterBitmask = pY.filterBitmask, BY.tags = pY.tags, BY.structSwitchEmitted = !1, BY.isRootTree = bY === qY, BY.shouldEmitSwitch = vY || YY.offset > lY || !BY.isRootTree, yY.forEachWithCtx(BY, Nl)
         }
-        return Tp || zp || !this._isStreamBroadcastMode || this._emitStreamBroadcast(gp, pp), pp.offset > gp.byteLength ? (gp = this._resizeBuffer(gp, pp.offset), pp.offset = Zp, this._encodeChannel(pp, op, gp, Zp, Tp)) : gp.subarray(0, pp.offset)
+        return HY || vY || !this._isStreamBroadcastMode || this._emitStreamBroadcast(bY, YY), YY.offset > bY.byteLength ? (bY = this._resizeBuffer(bY, YY.offset), YY.offset = lY, this._encodeChannel(YY, QY, bY, lY, HY)) : bY.subarray(0, YY.offset)
       }
-      encodeFullSync(pp, op, gp, Zp) {
-        let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pp.offset;
-        this.root.pendingFilterRefresh.length > 0 && Bg(this.root);
-        const zp = void 0 !== Zp,
-          Op = this.state[Cp],
-          Dp = this._encodeCtx;
-        return Dp.self = this, Dp.buffer = op, Dp.it = pp, Dp.view = Zp, Dp.isEncodeAll = !0, Dp.hasView = zp, Dp.emitFiltered = gp, Dp.gen = ++this._fullSyncGen, Dp.initialOffset = Tp, Dp.rootChangeTree = Op, uZ(Dp, Op), pp.offset > op.byteLength ? (op = this._resizeBuffer(op, pp.offset), pp.offset = Tp, this.encodeFullSync(pp, op, gp, Zp, Tp)) : op.subarray(0, pp.offset)
+      encodeFullSync(YY, QY, bY, lY) {
+        let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : YY.offset;
+        this.root.pendingFilterRefresh.length > 0 && qb(this.root);
+        const vY = void 0 !== lY,
+          qY = this.state[FY],
+          BY = this._encodeCtx;
+        return BY.self = this, BY.buffer = QY, BY.it = YY, BY.view = lY, BY.isEncodeAll = !0, BY.hasView = vY, BY.emitFiltered = bY, BY.gen = ++this._fullSyncGen, BY.initialOffset = HY, BY.rootChangeTree = qY, El(BY, qY), YY.offset > QY.byteLength ? (QY = this._resizeBuffer(QY, YY.offset), YY.offset = HY, this.encodeFullSync(YY, QY, bY, lY, HY)) : QY.subarray(0, YY.offset)
       }
-      _resizeBuffer(pp, op) {
-        const gp = Math.ceil(op / EZ.BUFFER_SIZE) * EZ.BUFFER_SIZE,
-          Zp = new Uint8Array(gp);
-        return Zp.set(pp), pp === this.sharedBuffer && (this.sharedBuffer = Zp), Zp
+      _resizeBuffer(YY, QY) {
+        const bY = Math.ceil(QY / sl.BUFFER_SIZE) * sl.BUFFER_SIZE,
+          lY = new Uint8Array(bY);
+        return lY.set(YY), YY === this.sharedBuffer && (this.sharedBuffer = lY), lY
       }
       encodeAll() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(pp, op, !1)
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(YY, QY, !1)
       }
-      encodeAllView(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const Tp = gp.offset;
-        return Zp = this.encodeFullSync(gp, Zp, !0, pp, Tp), QZ(Zp.subarray(0, op), Zp.subarray(Tp, gp.offset))
+      encodeAllView(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const HY = bY.offset;
+        return lY = this.encodeFullSync(bY, lY, !0, YY, HY), Il(lY.subarray(0, QY), lY.subarray(HY, bY.offset))
       }
-      ensureCapacity(pp, op) {
-        if (op + EZ.BUFFER_SIZE <= pp.byteLength) return pp;
-        const gp = Math.ceil((op + EZ.BUFFER_SIZE) / EZ.BUFFER_SIZE) * EZ.BUFFER_SIZE,
-          Zp = new Uint8Array(gp);
-        return Zp.set(pp.subarray(0, op)), pp === this.sharedBuffer && (this.sharedBuffer = Zp), Zp
+      ensureCapacity(YY, QY) {
+        if (QY + sl.BUFFER_SIZE <= YY.byteLength) return YY;
+        const bY = Math.ceil((QY + sl.BUFFER_SIZE) / sl.BUFFER_SIZE) * sl.BUFFER_SIZE,
+          lY = new Uint8Array(bY);
+        return lY.set(YY.subarray(0, QY)), YY === this.sharedBuffer && (this.sharedBuffer = lY), lY
       }
-      encodeView(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          zp = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const Op = gp.offset;
-        this._emitStreamPriority(pp);
-        for (const ap of pp.changes.keys()) {
-          const op = pp.changes.get(ap),
-            zp = this.root.changeTrees[ap];
-          if (void 0 === zp) {
-            pp.changes.delete(ap);
+      encodeView(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          vY = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const qY = bY.offset;
+        this._emitStreamPriority(YY);
+        for (const VY of YY.changes.keys()) {
+          const QY = YY.changes.get(VY),
+            vY = this.root.changeTrees[VY];
+          if (void 0 === vY) {
+            YY.changes.delete(VY);
             continue
           }
-          if (0 === op.size) continue;
-          const Op = zp.encDescriptor,
-            Bp = Op.encoder,
-            Ip = Op.metadata,
-            lp = zp.ref,
-            jp = zp.refTarget;
-          Zp = this.ensureCapacity(Zp, gp.offset), Zp[gp.offset++] = 255, go.number(Zp, lp[Dp], gp);
-          for (const [ap, qp] of op) {
-            let op;
-            if (-1 === ap) {
-              const pp = jp.tmpItems,
-                op = jp.deletedIndexes;
-              for (let Op = 0; Op < pp.length; Op++) void 0 !== pp[Op] && !0 !== op[Op] && Bp(this, Zp, zp, Op, Tp.ADD, gp, !1, !0, Ip);
+          if (0 === QY.size) continue;
+          const qY = vY.encDescriptor,
+            yY = qY.encoder,
+            pY = qY.metadata,
+            ZY = vY.ref,
+            CY = vY.refTarget;
+          lY = this.ensureCapacity(lY, bY.offset), lY[bY.offset++] = 255, QQ.number(lY, ZY[BY], bY);
+          for (const [VY, oY] of QY) {
+            let QY;
+            if (-1 === VY) {
+              const YY = CY.tmpItems,
+                QY = CY.deletedIndexes;
+              for (let qY = 0; qY < YY.length; qY++) void 0 !== YY[qY] && !0 !== QY[qY] && yY(this, lY, vY, qY, HY.ADD, bY, !1, !0, pY);
               continue
             }
-            if ("number" === typeof ap) op = ap;
+            if ("number" === typeof VY) QY = VY;
             else {
-              const gp = ap.indexInParent(lp);
-              if (void 0 === gp) continue;
-              if (op = gp, qp === Tp.ADD && zp.getChange(op) === Tp.DELETE) {
-                pp.changes.delete(ap.ref[Dp]);
+              const bY = VY.indexInParent(ZY);
+              if (void 0 === bY) continue;
+              if (QY = bY, oY === HY.ADD && vY.getChange(QY) === HY.DELETE) {
+                YY.changes.delete(VY.ref[BY]);
                 continue
               }
             }
-            Bp(this, Zp, zp, op, void 0 !== jp[bp](op) && qp || Tp.DELETE, gp, !1, !0, Ip)
+            yY(this, lY, vY, QY, void 0 !== CY[fY](QY) && oY || HY.DELETE, bY, !1, !0, pY)
           }
         }
-        return pp.changes.clear(), Zp = this.encode(gp, pp, Zp), zp ? QZ(Zp.subarray(0, op), Zp.subarray(Op, gp.offset)) : Zp.subarray(Op, gp.offset)
+        return YY.changes.clear(), lY = this.encode(bY, YY, lY), vY ? Il(lY.subarray(0, QY), lY.subarray(qY, bY.offset)) : lY.subarray(qY, bY.offset)
       }
-      encodeUnreliableView(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const Tp = gp.offset;
-        return Zp = this.encodeUnreliable(gp, pp, Zp, Tp), QZ(Zp.subarray(0, op), Zp.subarray(Tp, gp.offset))
+      encodeUnreliableView(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const HY = bY.offset;
+        return lY = this.encodeUnreliable(bY, YY, lY, HY), Il(lY.subarray(0, QY), lY.subarray(HY, bY.offset))
       }
-      _emitStreamBroadcast(pp, op) {
-        const gp = this.root.streamTrees;
-        for (const Zp of gp) {
-          const gp = Zp,
-            zp = gp[Cp],
-            Op = gp[Dp];
-          if (void 0 === Op) continue;
-          const ap = gp._stream,
-            Bp = ap.broadcastDeletes,
-            Ip = ap.broadcastPending,
-            lp = ap.sentBroadcast,
-            jp = Bp.size > 0,
-            qp = Ip.size > 0,
-            ip = zp.encDescriptor,
-            Up = ip.encoder,
-            rp = ip.metadata;
-          if (jp || qp) {
-            if (pp[op.offset++] = 255, go.number(pp, Op, op), jp) {
-              for (const gp of Bp) Up(this, pp, zp, gp, Tp.DELETE, op, !1, !1, rp);
-              Bp.clear()
+      _emitStreamBroadcast(YY, QY) {
+        const bY = this.root.streamTrees;
+        for (const lY of bY) {
+          const bY = lY,
+            vY = bY[FY],
+            qY = bY[BY];
+          if (void 0 === qY) continue;
+          const VY = bY._stream,
+            yY = VY.broadcastDeletes,
+            pY = VY.broadcastPending,
+            ZY = VY.sentBroadcast,
+            CY = yY.size > 0,
+            oY = pY.size > 0,
+            xY = vY.encDescriptor,
+            KY = xY.encoder,
+            eY = xY.metadata;
+          if (CY || oY) {
+            if (YY[QY.offset++] = 255, QQ.number(YY, qY, QY), CY) {
+              for (const bY of yY) KY(this, YY, vY, bY, HY.DELETE, QY, !1, !1, eY);
+              yY.clear()
             }
-            const Zp = ap.maxPerTick,
-              qp = [];
-            let ip = 0;
-            const dp = [];
-            for (const Op of Ip) {
-              if (ip >= Zp) break;
-              const Dp = gp[bp](Op);
-              void 0 !== Dp ? (Up(this, pp, zp, Op, Tp.ADD, op, !1, !1, rp), lp.add(Op), qp.push(Dp), dp.push(Op), ip++) : dp.push(Op)
+            const lY = VY.maxPerTick,
+              oY = [];
+            let xY = 0;
+            const DY = [];
+            for (const qY of pY) {
+              if (xY >= lY) break;
+              const BY = bY[fY](qY);
+              void 0 !== BY ? (KY(this, YY, vY, qY, HY.ADD, QY, !1, !1, eY), ZY.add(qY), oY.push(BY), DY.push(qY), xY++) : DY.push(qY)
             }
-            for (const pp of dp) Ip.delete(pp);
-            for (const gp of qp) {
-              const Zp = gp[Cp];
-              if (void 0 === Zp) continue;
-              const zp = gp[Dp];
-              if (void 0 === zp) continue;
-              pp[op.offset++] = 255, go.number(pp, zp, op);
-              const Op = Zp.encDescriptor,
-                ap = Op.encoder,
-                Bp = Op.metadata;
-              Zp.forEachLive((gp => {
-                fo.hasUnreliableAtIndex(Bp, gp) || ap(this, pp, Zp, gp, Tp.ADD, op, !1, !1, Bp)
+            for (const YY of DY) pY.delete(YY);
+            for (const bY of oY) {
+              const lY = bY[FY];
+              if (void 0 === lY) continue;
+              const vY = bY[BY];
+              if (void 0 === vY) continue;
+              YY[QY.offset++] = 255, QQ.number(YY, vY, QY);
+              const qY = lY.encDescriptor,
+                VY = qY.encoder,
+                yY = qY.metadata;
+              lY.forEachLive((bY => {
+                XQ.hasUnreliableAtIndex(yY, bY) || VY(this, YY, lY, bY, HY.ADD, QY, !1, !1, yY)
               }))
             }
           }
-          for (const Zp of lp) {
-            const Tp = gp[bp](Zp);
-            if (void 0 === Tp) continue;
-            const zp = Tp[Cp];
-            if (void 0 === zp || !zp.has()) continue;
-            const Op = Tp[Dp];
-            if (void 0 === Op) continue;
-            pp[op.offset++] = 255, go.number(pp, Op, op);
-            const ap = zp.encDescriptor,
-              Bp = ap.encoder,
-              Ip = ap.metadata;
-            zp.forEach(((gp, Zp) => {
-              gp < 0 || fo.hasUnreliableAtIndex(Ip, gp) || Bp(this, pp, zp, gp, Zp, op, !1, !1, Ip)
+          for (const lY of ZY) {
+            const HY = bY[fY](lY);
+            if (void 0 === HY) continue;
+            const vY = HY[FY];
+            if (void 0 === vY || !vY.has()) continue;
+            const qY = HY[BY];
+            if (void 0 === qY) continue;
+            YY[QY.offset++] = 255, QQ.number(YY, qY, QY);
+            const VY = vY.encDescriptor,
+              yY = VY.encoder,
+              pY = VY.metadata;
+            vY.forEach(((bY, lY) => {
+              bY < 0 || XQ.hasUnreliableAtIndex(pY, bY) || yY(this, YY, vY, bY, lY, QY, !1, !1, pY)
             }))
           }
         }
       }
-      _emitStreamPriority(pp) {
-        const op = this.root.streamTrees;
-        if (0 === op.size) return;
-        const gp = pp.id;
-        for (const Zp of op) {
-          const op = Zp,
-            zp = op._stream,
-            Op = zp.pendingByView.get(gp);
-          if (void 0 === Op || 0 === Op.size) continue;
-          const ap = zp.priorityByView?.get(gp),
-            Bp = void 0 !== ap,
-            Ip = zp.priority,
-            lp = zp.maxPerTick,
-            jp = [],
-            qp = [];
-          if (Bp || void 0 !== Ip) {
-            const gp = [],
-              Zp = [];
-            let Tp = 0;
-            for (const zp of Op) {
-              const Op = op[bp](zp);
-              if (void 0 === Op) {
-                qp.push(zp);
+      _emitStreamPriority(YY) {
+        const QY = this.root.streamTrees;
+        if (0 === QY.size) return;
+        const bY = YY.id;
+        for (const lY of QY) {
+          const QY = lY,
+            vY = QY._stream,
+            qY = vY.pendingByView.get(bY);
+          if (void 0 === qY || 0 === qY.size) continue;
+          const VY = vY.priorityByView?.get(bY),
+            yY = void 0 !== VY,
+            pY = vY.priority,
+            ZY = vY.maxPerTick,
+            CY = [],
+            oY = [];
+          if (yY || void 0 !== pY) {
+            const bY = [],
+              lY = [];
+            let HY = 0;
+            for (const vY of qY) {
+              const qY = QY[fY](vY);
+              if (void 0 === qY) {
+                oY.push(vY);
                 continue
               }
-              const Dp = Bp ? ap(Op) : Ip(pp, Op);
-              if (Tp < lp) {
-                let pp = Tp++;
-                for (; pp > 0 && Zp[pp - 1] < Dp;) Zp[pp] = Zp[pp - 1], gp[pp] = gp[pp - 1], pp--;
-                Zp[pp] = Dp, gp[pp] = zp
-              } else if (Dp > Zp[lp - 1]) {
-                let pp = lp - 1;
-                for (; pp > 0 && Zp[pp - 1] < Dp;) Zp[pp] = Zp[pp - 1], gp[pp] = gp[pp - 1], pp--;
-                Zp[pp] = Dp, gp[pp] = zp
+              const BY = yY ? VY(qY) : pY(YY, qY);
+              if (HY < ZY) {
+                let YY = HY++;
+                for (; YY > 0 && lY[YY - 1] < BY;) lY[YY] = lY[YY - 1], bY[YY] = bY[YY - 1], YY--;
+                lY[YY] = BY, bY[YY] = vY
+              } else if (BY > lY[ZY - 1]) {
+                let YY = ZY - 1;
+                for (; YY > 0 && lY[YY - 1] < BY;) lY[YY] = lY[YY - 1], bY[YY] = bY[YY - 1], YY--;
+                lY[YY] = BY, bY[YY] = vY
               }
             }
-            for (let pp = 0; pp < Tp; pp++) jp.push(gp[pp])
+            for (let YY = 0; YY < HY; YY++) CY.push(bY[YY])
           } else
-            for (const pp of Op) {
-              if (jp.length >= lp) break;
-              jp.push(pp)
+            for (const YY of qY) {
+              if (CY.length >= ZY) break;
+              CY.push(YY)
             }
-          for (const pp of qp) Op.delete(pp);
-          const ip = jp.length;
-          let Up = zp.sentByView.get(gp);
-          void 0 === Up && (Up = new Set, zp.sentByView.set(gp, Up));
-          for (let gp = 0; gp < ip; gp++) {
-            const Zp = jp[gp],
-              zp = op[bp](Zp);
-            if (void 0 === zp) {
-              Op.delete(Zp);
+          for (const YY of oY) qY.delete(YY);
+          const xY = CY.length;
+          let KY = vY.sentByView.get(bY);
+          void 0 === KY && (KY = new Set, vY.sentByView.set(bY, KY));
+          for (let bY = 0; bY < xY; bY++) {
+            const lY = CY[bY],
+              vY = QY[fY](lY);
+            if (void 0 === vY) {
+              qY.delete(lY);
               continue
             }
-            pp._addImmediate(zp);
-            const ap = zp[Cp];
-            if (void 0 !== ap) {
-              const op = zp[Dp];
-              let gp = pp.changes.get(op);
-              void 0 === gp && (gp = new Map, pp.changes.set(op, gp));
-              const Zp = ap.metadata;
-              ap.forEachLive((pp => {
-                fo.hasUnreliableAtIndex(Zp, pp) || gp.set(pp, Tp.ADD)
+            YY._addImmediate(vY);
+            const VY = vY[FY];
+            if (void 0 !== VY) {
+              const QY = vY[BY];
+              let bY = YY.changes.get(QY);
+              void 0 === bY && (bY = new Map, YY.changes.set(QY, bY));
+              const lY = VY.metadata;
+              VY.forEachLive((YY => {
+                XQ.hasUnreliableAtIndex(lY, YY) || bY.set(YY, HY.ADD)
               }))
             }
-            Op.delete(Zp), Up.add(Zp)
+            qY.delete(lY), KY.add(lY)
           }
         }
       }
       discardChanges() {
-        const pp = this.root.changes;
-        let op = pp.next;
-        const gp = this.root;
-        for (; op;) {
-          const pp = op.next;
-          op.changeTree.endEncode(), gp.releaseNode(op), op = pp
+        const YY = this.root.changes;
+        let QY = YY.next;
+        const bY = this.root;
+        for (; QY;) {
+          const YY = QY.next;
+          QY.changeTree.endEncode(), bY.releaseNode(QY), QY = YY
         }
-        pp.next = void 0, pp.tail = void 0
+        YY.next = void 0, YY.tail = void 0
       }
       discardUnreliableChanges() {
-        const pp = this.root.unreliableChanges;
-        let op = pp.next;
-        const gp = this.root;
-        for (; op;) {
-          const pp = op.next;
-          op.changeTree.endEncodeUnreliable(), gp.releaseNode(op), op = pp
+        const YY = this.root.unreliableChanges;
+        let QY = YY.next;
+        const bY = this.root;
+        for (; QY;) {
+          const YY = QY.next;
+          QY.changeTree.endEncodeUnreliable(), bY.releaseNode(QY), QY = YY
         }
-        pp.next = void 0, pp.tail = void 0
+        YY.next = void 0, YY.tail = void 0
       }
-      tryEncodeTypeId(pp, op, gp, Zp) {
-        const Tp = this.context.getTypeId(op),
-          zp = this.context.getTypeId(gp);
-        void 0 !== zp ? Tp !== zp && (pp[Zp.offset++] = 213, go.number(pp, zp, Zp)) : console.warn(`@colyseus/schema WARNING: Class "${gp.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(YY, QY, bY, lY) {
+        const HY = this.context.getTypeId(QY),
+          vY = this.context.getTypeId(bY);
+        void 0 !== vY ? HY !== vY && (YY[lY.offset++] = 213, QQ.number(YY, vY, lY)) : console.warn(`@colyseus/schema WARNING: Class "${bY.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6579,28 +6579,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const pp = this.root;
-        if (0 === pp.streamTrees.size) return !1;
-        const op = 0 === pp.activeViews.size;
-        for (const gp of pp.streamTrees)
-          if (op ? Xo(gp) : no(gp, pp)) return !0;
+        const YY = this.root;
+        if (0 === YY.streamTrees.size) return !1;
+        const QY = 0 === YY.activeViews.size;
+        for (const bY of YY.streamTrees)
+          if (QY ? dQ(bY) : wQ(bY, YY)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class hZ extends Error {
-      constructor(pp) {
-        super(pp), this.name = "DecodingWarning"
+    class nl extends Error {
+      constructor(YY) {
+        super(YY), this.name = "DecodingWarning"
       }
     }
-    const tZ = {
+    const Ml = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class eZ {
+    class al {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6609,1181 +6609,1181 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(pp, op) {
-        let gp = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(pp, op), void 0 === op[Dp] ? (tZ.value = pp, Object.defineProperty(op, Dp, tZ)) : op[Dp] !== pp && (op[Dp] = pp), gp && (this.refCount[pp] = (this.refCount[pp] || 0) + 1), this.deletedRefs.has(pp) && this.deletedRefs.delete(pp)
+      addRef(YY, QY) {
+        let bY = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(YY, QY), void 0 === QY[BY] ? (Ml.value = YY, Object.defineProperty(QY, BY, Ml)) : QY[BY] !== YY && (QY[BY] = YY), bY && (this.refCount[YY] = (this.refCount[YY] || 0) + 1), this.deletedRefs.has(YY) && this.deletedRefs.delete(YY)
       }
-      removeRef(pp) {
-        const op = this.refCount[pp];
-        if (void 0 !== op)
-          if (0 !== op)(this.refCount[pp] = op - 1) <= 0 && this.deletedRefs.add(pp);
+      removeRef(YY) {
+        const QY = this.refCount[YY];
+        if (void 0 !== QY)
+          if (0 !== QY)(this.refCount[YY] = QY - 1) <= 0 && this.deletedRefs.add(YY);
           else try {
-            const op = this.refs.get(pp);
-            throw new hZ(`trying to remove refId '${pp}' with 0 refCount (${op.constructor.name}: ${JSON.stringify(op)})`)
-          } catch (aT) {
-            console.warn(aT)
+            const QY = this.refs.get(YY);
+            throw new nl(`trying to remove refId '${YY}' with 0 refCount (${QY.constructor.name}: ${JSON.stringify(QY)})`)
+          } catch (vH) {
+            console.warn(vH)
           } else try {
-            throw new hZ("trying to remove refId that doesn't exist: " + pp)
-          } catch (aT) {
-            console.warn(aT)
+            throw new nl("trying to remove refId that doesn't exist: " + YY)
+          } catch (vH) {
+            console.warn(vH)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((pp => {
-          if (this.refCount[pp] > 0) return;
-          const op = this.refs.get(pp),
-            gp = op.constructor[Symbol.metadata];
-          if (null != gp)
-            for (const Zp in gp) {
-              const pp = op[gp[Zp].name];
-              if ("object" === typeof pp && pp) {
-                const op = pp[Dp];
-                void 0 === op || this.deletedRefs.has(op) || this.removeRef(op)
+        this.deletedRefs.forEach((YY => {
+          if (this.refCount[YY] > 0) return;
+          const QY = this.refs.get(YY),
+            bY = QY.constructor[Symbol.metadata];
+          if (null != bY)
+            for (const lY in bY) {
+              const YY = QY[bY[lY].name];
+              if ("object" === typeof YY && YY) {
+                const QY = YY[BY];
+                void 0 === QY || this.deletedRefs.has(QY) || this.removeRef(QY)
               }
-            } else "function" === typeof op[ip] && Array.from(op.values()).forEach((pp => {
-              const op = pp[Dp];
-              void 0 === op || this.deletedRefs.has(op) || this.removeRef(op)
+            } else "function" === typeof QY[xY] && Array.from(QY.values()).forEach((YY => {
+              const QY = YY[BY];
+              void 0 === QY || this.deletedRefs.has(QY) || this.removeRef(QY)
             }));
-          this.refs.delete(pp), delete this.refCount[pp], delete this.callbacks[pp]
+          this.refs.delete(YY), delete this.refCount[YY], delete this.callbacks[YY]
         })), this.deletedRefs.clear()
       }
-      addCallback(pp, op, gp) {
-        if (void 0 === pp) {
-          const pp = "number" === typeof op ? Tp[op] : op;
-          throw new Error(`Can't addCallback on '${pp}' (refId is undefined)`)
+      addCallback(YY, QY, bY) {
+        if (void 0 === YY) {
+          const YY = "number" === typeof QY ? HY[QY] : QY;
+          throw new Error(`Can't addCallback on '${YY}' (refId is undefined)`)
         }
-        return this.callbacks[pp] || (this.callbacks[pp] = {}), this.callbacks[pp][op] || (this.callbacks[pp][op] = []), this.callbacks[pp][op].push(gp), () => this.removeCallback(pp, op, gp)
+        return this.callbacks[YY] || (this.callbacks[YY] = {}), this.callbacks[YY][QY] || (this.callbacks[YY][QY] = []), this.callbacks[YY][QY].push(bY), () => this.removeCallback(YY, QY, bY)
       }
-      removeCallback(pp, op, gp) {
-        const Zp = this.callbacks?.[pp]?.[op]?.indexOf(gp);
-        void 0 !== Zp && -1 !== Zp && mZ(this.callbacks[pp][op], Zp)
+      removeCallback(YY, QY, bY) {
+        const lY = this.callbacks?.[YY]?.[QY]?.indexOf(bY);
+        void 0 !== lY && -1 !== lY && gl(this.callbacks[YY][QY], lY)
       }
     }
-    class fZ {
+    class Xl {
       context;
       state;
       root;
       currentRefId = 0;
-      DW;
+      mI;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(pp, op) {
-        this.setState(pp), this.context = op || new Yo(pp.constructor)
+      constructor(YY, QY) {
+        this.setState(YY), this.context = QY || new UQ(YY.constructor)
       }
-      setState(pp) {
-        this.state = pp, this.root = new eZ, this.root.addRef(0, pp)
+      setState(YY) {
+        this.state = YY, this.root = new al, this.root.addRef(0, YY)
       }
-      decode(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const Tp = void 0 !== this.DW ? [] : null,
-          zp = this.root,
-          Op = pp.byteLength;
-        let Dp = gp.constructor[Ip];
-        for (this.currentRefId = 0; op.offset < Op;) {
-          if (pp[op.offset] == Zp) {
-            op.offset++, gp[Vp]?.();
-            const Zp = So.number(pp, op),
-              Tp = zp.refs.get(Zp);
-            Tp ? (gp = Tp, Dp = gp.constructor[Ip], this.currentRefId = Zp) : (console.error(`"refId" not found: ${Zp}`, {
-              previousRef: gp,
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const HY = void 0 !== this.mI ? [] : null,
+          vY = this.root,
+          qY = YY.byteLength;
+        let BY = bY.constructor[pY];
+        for (this.currentRefId = 0; QY.offset < qY;) {
+          if (YY[QY.offset] == lY) {
+            QY.offset++, bY[GY]?.();
+            const lY = DQ.number(YY, QY),
+              HY = vY.refs.get(lY);
+            HY ? (bY = HY, BY = bY.constructor[pY], this.currentRefId = lY) : (console.error(`"refId" not found: ${lY}`, {
+              previousRef: bY,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(pp, op, Op));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(YY, QY, qY));
             continue
-          } - 1 !== Dp(this, pp, op, gp, Tp) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(pp, op, Op))
+          } - 1 !== BY(this, YY, QY, bY, HY) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(YY, QY, qY))
         }
-        return gp[Vp]?.(), null !== this.resyncVisited && function(pp, op) {
-          pp.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : Yg(pp, pp.state, new Set, op)
-        }(this, Tp), null !== Tp && this.DW?.(Tp), zp.garbageCollectDeletedRefs(), Tp
+        return bY[GY]?.(), null !== this.resyncVisited && function(YY, QY) {
+          YY.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : Ub(YY, YY.state, new Set, QY)
+        }(this, HY), null !== HY && this.mI?.(HY), vY.garbageCollectDeletedRefs(), HY
       }
-      decodeResync(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(pp, op)
+          return this.decode(YY, QY)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(pp, op, gp) {
+      skipCurrentStructure(YY, QY, bY) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const Tp = {
-          offset: op.offset
+        const HY = {
+          offset: QY.offset
         };
-        for (; op.offset < gp && (pp[op.offset] !== Zp || (Tp.offset = op.offset + 1, !this.root.refs.has(So.number(pp, Tp))));) op.offset++
+        for (; QY.offset < bY && (YY[QY.offset] !== lY || (HY.offset = QY.offset + 1, !this.root.refs.has(DQ.number(YY, HY))));) QY.offset++
       }
-      getInstanceType(pp, op, gp) {
-        let Zp;
-        if (213 === pp[op.offset]) {
-          op.offset++;
-          const gp = So.number(pp, op);
-          Zp = this.context.get(gp)
+      getInstanceType(YY, QY, bY) {
+        let lY;
+        if (213 === YY[QY.offset]) {
+          QY.offset++;
+          const bY = DQ.number(YY, QY);
+          lY = this.context.get(bY)
         }
-        return Zp || gp
+        return lY || bY
       }
-      createInstanceOfType(pp) {
-        return pp.initializeForDecoder()
+      createInstanceOfType(YY) {
+        return YY.initializeForDecoder()
       }
-      removeChildRefs(pp, op) {
-        const gp = "string" !== typeof pp[ip],
-          Zp = pp[Dp];
-        pp.forEach(((zp, Op) => {
-          op?.push({
-            ref: pp,
-            refId: Zp,
-            op: Tp.DELETE,
-            field: Op,
+      removeChildRefs(YY, QY) {
+        const bY = "string" !== typeof YY[xY],
+          lY = YY[BY];
+        YY.forEach(((vY, qY) => {
+          QY?.push({
+            ref: YY,
+            refId: lY,
+            op: HY.DELETE,
+            field: qY,
             value: void 0,
-            previousValue: zp
-          }), gp && this.root.removeRef(zp[Dp])
+            previousValue: vY
+          }), bY && this.root.removeRef(vY[BY])
         }))
       }
     }
-    const KZ = LZ({
-        min: iZ.float64(),
-        max: iZ.float64(),
-        bits: iZ.uint8(),
-        mode: iZ.uint8()
+    const Tl = jl({
+        min: Cl.float64(),
+        max: Cl.float64(),
+        bits: Cl.uint8(),
+        mode: Cl.uint8()
       }, "QuantizedDescriptor"),
-      NZ = LZ({
-        name: iZ.string(),
-        type: iZ.string(),
-        referencedType: iZ.number(),
-        childPrimitive: iZ.string(),
-        quantized: iZ.ref(KZ).optional()
+      Rl = jl({
+        name: Cl.string(),
+        type: Cl.string(),
+        referencedType: Cl.number(),
+        childPrimitive: Cl.string(),
+        quantized: Cl.ref(Tl).optional()
       }, "ReflectionField"),
-      pT = LZ({
-        id: iZ.number(),
-        extendsId: iZ.number(),
-        fields: iZ.array(NZ)
+      Sl = jl({
+        id: Cl.number(),
+        extendsId: Cl.number(),
+        fields: Cl.array(Rl)
       }, "ReflectionType"),
-      oT = LZ({
-        types: iZ.array(pT),
-        rootType: iZ.number()
+      Jl = jl({
+        types: Cl.array(Sl),
+        rootType: Cl.number()
       }, "Reflection");
 
-    function gT(pp) {
-      const op = pp.root,
-        gp = op.callbacks,
-        Zp = new WeakMap;
-      let zp;
+    function kl(YY) {
+      const QY = YY.root,
+        bY = QY.callbacks,
+        lY = new WeakMap;
+      let vY;
 
-      function Op(pp, gp) {
-        let Bp = gp.instance?.constructor[Symbol.metadata] || pp,
-          Ip = gp.instance && "function" === typeof gp.instance.forEach || pp && !MZ.is(pp);
-        if (Bp && !Ip) {
-          const pp = function(pp, Tp, Op, ap) {
-            return ap && void 0 !== gp.instance[Tp] && !Zp.has(zp) && Op(gp.instance[Tp], void 0), op.addCallback(pp[Dp], Tp, Op)
+      function qY(YY, bY) {
+        let yY = bY.instance?.constructor[Symbol.metadata] || YY,
+          pY = bY.instance && "function" === typeof bY.instance.forEach || YY && !hl.is(YY);
+        if (yY && !pY) {
+          const YY = function(YY, HY, qY, VY) {
+            return VY && void 0 !== bY.instance[HY] && !lY.has(vY) && qY(bY.instance[HY], void 0), QY.addCallback(YY[BY], HY, qY)
           };
           return new Proxy({
-            listen: function(op, Tp) {
-              let Op = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (gp.instance) return pp(gp.instance, op, Tp, Op);
+            listen: function(QY, HY) {
+              let qY = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (bY.instance) return YY(bY.instance, QY, HY, qY);
               {
-                let Dp = () => {};
-                return gp.onInstanceAvailable(((gp, ap) => {
-                  Dp = pp(gp, op, Tp, Op && ap && !Zp.has(zp))
-                })), () => Dp()
+                let BY = () => {};
+                return bY.onInstanceAvailable(((bY, VY) => {
+                  BY = YY(bY, QY, HY, qY && VY && !lY.has(vY))
+                })), () => BY()
               }
             },
-            onChange: function(pp) {
-              return op.addCallback(gp.instance[Dp], Tp.REPLACE, pp)
+            onChange: function(YY) {
+              return QY.addCallback(bY.instance[BY], HY.REPLACE, YY)
             },
-            bindTo: function(pp, Zp) {
-              return Zp || (Zp = Object.keys(Bp).map((pp => Bp[pp].name))), op.addCallback(gp.instance[Dp], Tp.REPLACE, (() => {
-                Zp.forEach((op => pp[op] = gp.instance[op]))
+            bindTo: function(YY, lY) {
+              return lY || (lY = Object.keys(yY).map((YY => yY[YY].name))), QY.addCallback(bY.instance[BY], HY.REPLACE, (() => {
+                lY.forEach((QY => YY[QY] = bY.instance[QY]))
               }))
             }
           }, {
-            get(pp, op) {
-              const Zp = Bp[Bp[op]];
-              if (Zp) {
-                const pp = gp.instance?.[op],
-                  Tp = Zp => {
-                    const Tp = ap(gp.instance).listen(op, ((pp, op) => {
-                      Zp(pp, !1), Tp?.()
+            get(YY, QY) {
+              const lY = yY[yY[QY]];
+              if (lY) {
+                const YY = bY.instance?.[QY],
+                  HY = lY => {
+                    const HY = VY(bY.instance).listen(QY, ((YY, QY) => {
+                      lY(YY, !1), HY?.()
                     }), !1);
-                    void 0 !== pp?.[Dp] && Zp(pp, !0)
+                    void 0 !== YY?.[BY] && lY(YY, !0)
                   };
-                return Op(Zp.type, {
-                  instance: void 0 !== pp?.[Dp] && pp,
-                  parentInstance: gp.instance,
-                  onInstanceAvailable: Tp
+                return qY(lY.type, {
+                  instance: void 0 !== YY?.[BY] && YY,
+                  parentInstance: bY.instance,
+                  onInstanceAvailable: HY
                 })
               }
-              return pp[op]
+              return YY[QY]
             },
-            has: (pp, op) => void 0 !== Bp[op],
-            set(pp, op, gp) {
+            has: (YY, QY) => void 0 !== yY[QY],
+            set(YY, QY, bY) {
               throw new Error("not allowed")
             },
-            deleteProperty(pp, op) {
+            deleteProperty(YY, QY) {
               throw new Error("not allowed")
             }
           })
         } {
-          const pp = function(pp, gp, Op) {
-              return Op && pp.forEach(((pp, op) => gp(pp, op))), op.addCallback(pp[Dp], Tp.ADD, ((pp, op) => {
-                Zp.set(gp, !0), zp = gp, gp(pp, op), Zp.delete(gp), zp = void 0
+          const YY = function(YY, bY, qY) {
+              return qY && YY.forEach(((YY, QY) => bY(YY, QY))), QY.addCallback(YY[BY], HY.ADD, ((YY, QY) => {
+                lY.set(bY, !0), vY = bY, bY(YY, QY), lY.delete(bY), vY = void 0
               }))
             },
-            Op = function(pp, gp) {
-              return op.addCallback(pp[Dp], Tp.DELETE, gp)
+            qY = function(YY, bY) {
+              return QY.addCallback(YY[BY], HY.DELETE, bY)
             },
-            ap = function(pp, gp) {
-              return op.addCallback(pp[Dp], Tp.REPLACE, gp)
+            VY = function(YY, bY) {
+              return QY.addCallback(YY[BY], HY.REPLACE, bY)
             };
           return new Proxy({
-            Qy: function(op) {
-              let Tp = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (gp.instance) return pp(gp.instance, op, Tp && !Zp.has(zp));
-              if (gp.onInstanceAvailable) {
-                let Op = () => {};
-                return gp.onInstanceAvailable(((gp, Dp) => {
-                  Op = pp(gp, op, Tp && Dp && !Zp.has(zp))
-                })), () => Op()
+            RP: function(QY) {
+              let HY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (bY.instance) return YY(bY.instance, QY, HY && !lY.has(vY));
+              if (bY.onInstanceAvailable) {
+                let qY = () => {};
+                return bY.onInstanceAvailable(((bY, BY) => {
+                  qY = YY(bY, QY, HY && BY && !lY.has(vY))
+                })), () => qY()
               }
             },
-            BX: function(pp) {
-              if (gp.instance) return Op(gp.instance, pp);
-              if (gp.onInstanceAvailable) {
-                let op = () => {};
-                return gp.onInstanceAvailable((gp => {
-                  op = Op(gp, pp)
-                })), () => op()
+            fN: function(YY) {
+              if (bY.instance) return qY(bY.instance, YY);
+              if (bY.onInstanceAvailable) {
+                let QY = () => {};
+                return bY.onInstanceAvailable((bY => {
+                  QY = qY(bY, YY)
+                })), () => QY()
               }
             },
-            onChange: function(pp) {
-              if (gp.instance) return ap(gp.instance, pp);
-              if (gp.onInstanceAvailable) {
-                let op = () => {};
-                return gp.onInstanceAvailable((gp => {
-                  op = ap(gp, pp)
-                })), () => op()
+            onChange: function(YY) {
+              if (bY.instance) return VY(bY.instance, YY);
+              if (bY.onInstanceAvailable) {
+                let QY = () => {};
+                return bY.onInstanceAvailable((bY => {
+                  QY = VY(bY, YY)
+                })), () => QY()
               }
             }
           }, {
-            get(pp, op) {
-              if (!pp[op]) throw new Error(`Can't access '${op}' through callback proxy. access the instance directly.`);
-              return pp[op]
+            get(YY, QY) {
+              if (!YY[QY]) throw new Error(`Can't access '${QY}' through callback proxy. access the instance directly.`);
+              return YY[QY]
             },
-            has: (pp, op) => void 0 !== pp[op],
-            set(pp, op, gp) {
+            has: (YY, QY) => void 0 !== YY[QY],
+            set(YY, QY, bY) {
               throw new Error("not allowed")
             },
-            deleteProperty(pp, op) {
+            deleteProperty(YY, QY) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function ap(pp) {
-        return Op(void 0, {
-          instance: pp
+      function VY(YY) {
+        return qY(void 0, {
+          instance: YY
         })
       }
-      return pp.DW = function(pp) {
-        const op = new Set;
-        for (let Zp = 0, zp = pp.length; Zp < zp; Zp++) {
-          const zp = pp[Zp],
-            Op = zp.refId,
-            ap = zp.ref,
-            Bp = gp[Op];
-          if (Bp) {
-            if ((zp.op & Tp.DELETE) === Tp.DELETE && MZ.isSchema(zp.previousValue)) {
-              const pp = gp[zp.previousValue[Dp]]?.[Tp.DELETE];
-              for (let op = pp?.length - 1; op >= 0; op--) pp[op]()
+      return YY.mI = function(YY) {
+        const QY = new Set;
+        for (let lY = 0, vY = YY.length; lY < vY; lY++) {
+          const vY = YY[lY],
+            qY = vY.refId,
+            VY = vY.ref,
+            yY = bY[qY];
+          if (yY) {
+            if ((vY.op & HY.DELETE) === HY.DELETE && hl.isSchema(vY.previousValue)) {
+              const YY = bY[vY.previousValue[BY]]?.[HY.DELETE];
+              for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY]()
             }
-            if (MZ.isSchema(ap)) {
-              if (!op.has(Op)) {
-                const pp = Bp?.[Tp.REPLACE];
-                for (let op = pp?.length - 1; op >= 0; op--) pp[op]()
+            if (hl.isSchema(VY)) {
+              if (!QY.has(qY)) {
+                const YY = yY?.[HY.REPLACE];
+                for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY]()
               }
-              if (Bp.hasOwnProperty(zp.field)) {
-                const pp = Bp[zp.field];
-                for (let op = pp?.length - 1; op >= 0; op--) pp[op](zp.value, zp.previousValue)
+              if (yY.hasOwnProperty(vY.field)) {
+                const YY = yY[vY.field];
+                for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY](vY.value, vY.previousValue)
               }
             } else {
-              if ((zp.op & Tp.DELETE) === Tp.DELETE) {
-                if (void 0 !== zp.previousValue) {
-                  const pp = Bp[Tp.DELETE];
-                  for (let op = pp?.length - 1; op >= 0; op--) pp[op](zp.previousValue, zp.dynamicIndex ?? zp.field)
+              if ((vY.op & HY.DELETE) === HY.DELETE) {
+                if (void 0 !== vY.previousValue) {
+                  const YY = yY[HY.DELETE];
+                  for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY](vY.previousValue, vY.dynamicIndex ?? vY.field)
                 }
-                if ((zp.op & Tp.ADD) === Tp.ADD) {
-                  const pp = Bp[Tp.ADD];
-                  for (let op = pp?.length - 1; op >= 0; op--) pp[op](zp.value, zp.dynamicIndex ?? zp.field)
+                if ((vY.op & HY.ADD) === HY.ADD) {
+                  const YY = yY[HY.ADD];
+                  for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY](vY.value, vY.dynamicIndex ?? vY.field)
                 }
-              } else if ((zp.op & Tp.ADD) === Tp.ADD && zp.previousValue !== zp.value) {
-                const pp = Bp[Tp.ADD];
-                for (let op = pp?.length - 1; op >= 0; op--) pp[op](zp.value, zp.dynamicIndex ?? zp.field)
+              } else if ((vY.op & HY.ADD) === HY.ADD && vY.previousValue !== vY.value) {
+                const YY = yY[HY.ADD];
+                for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY](vY.value, vY.dynamicIndex ?? vY.field)
               }
-              if (zp.value !== zp.previousValue && (void 0 !== zp.value || void 0 !== zp.previousValue)) {
-                const pp = Bp[Tp.REPLACE];
-                for (let op = pp?.length - 1; op >= 0; op--) pp[op](zp.value, zp.dynamicIndex ?? zp.field)
+              if (vY.value !== vY.previousValue && (void 0 !== vY.value || void 0 !== vY.previousValue)) {
+                const YY = yY[HY.REPLACE];
+                for (let QY = YY?.length - 1; QY >= 0; QY--) YY[QY](vY.value, vY.dynamicIndex ?? vY.field)
               }
             }
-            op.add(Op)
+            QY.add(qY)
           }
         }
-      }, ap
+      }, VY
     }
 
-    function ZT(pp, op) {
-      pp.DW = op
+    function YH(YY, QY) {
+      YY.mI = QY
     }
-    oT.encode = function(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    Jl.encode = function(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const gp = pp.context,
-        Zp = new oT,
-        Tp = new EZ(Zp),
-        zp = gp.schemas.get(pp.state.constructor);
-      zp > 0 && (Zp.rootType = zp);
-      const Op = new Set,
-        Dp = {},
-        ap = pp => {
-          if (void 0 === pp.extendsId || Op.has(pp.extendsId)) {
-            Op.add(pp.id), Zp.types.push(pp);
-            const op = Dp[pp.id];
-            void 0 !== op && (delete Dp[pp.id], op.forEach((pp => ap(pp))))
-          } else void 0 === Dp[pp.extendsId] && (Dp[pp.extendsId] = []), Dp[pp.extendsId].push(pp)
+      const bY = YY.context,
+        lY = new Jl,
+        HY = new sl(lY),
+        vY = bY.schemas.get(YY.state.constructor);
+      vY > 0 && (lY.rootType = vY);
+      const qY = new Set,
+        BY = {},
+        VY = YY => {
+          if (void 0 === YY.extendsId || qY.has(YY.extendsId)) {
+            qY.add(YY.id), lY.types.push(YY);
+            const QY = BY[YY.id];
+            void 0 !== QY && (delete BY[YY.id], QY.forEach((YY => VY(YY))))
+          } else void 0 === BY[YY.extendsId] && (BY[YY.extendsId] = []), BY[YY.extendsId].push(YY)
         };
-      gp.schemas.forEach(((pp, op) => {
-        const Zp = new pT;
-        Zp.id = Number(pp);
-        const Tp = Object.getPrototypeOf(op);
-        Tp !== MZ && (Zp.extendsId = gp.schemas.get(Tp));
-        const zp = op[Symbol.metadata];
-        if (zp !== Tp[Symbol.metadata]) {
-          const pp = zp[yp] ?? -1;
-          for (let op = 0; op <= pp; op++) {
-            const pp = zp[op];
-            if (void 0 === pp) continue;
-            const Tp = pp.name;
-            if (!Object.prototype.hasOwnProperty.call(zp, Tp)) continue;
-            const Op = new NZ;
-            let Dp;
-            if (Op.name = Tp, "string" === typeof pp.type) Dp = pp.type;
-            else if (wo(pp.type)) {
-              const op = pp.type.quantized;
-              Dp = "quantized";
-              const gp = new KZ;
-              gp.min = op.min, gp.max = op.max, gp.bits = op.bits, gp.mode = op.wrap ? 1 : 0, Op.quantized = gp
+      bY.schemas.forEach(((YY, QY) => {
+        const lY = new Sl;
+        lY.id = Number(YY);
+        const HY = Object.getPrototypeOf(QY);
+        HY !== hl && (lY.extendsId = bY.schemas.get(HY));
+        const vY = QY[Symbol.metadata];
+        if (vY !== HY[Symbol.metadata]) {
+          const YY = vY[jY] ?? -1;
+          for (let QY = 0; QY <= YY; QY++) {
+            const YY = vY[QY];
+            if (void 0 === YY) continue;
+            const HY = YY.name;
+            if (!Object.prototype.hasOwnProperty.call(vY, HY)) continue;
+            const qY = new Rl;
+            let BY;
+            if (qY.name = HY, "string" === typeof YY.type) BY = YY.type;
+            else if (OQ(YY.type)) {
+              const QY = YY.type.quantized;
+              BY = "quantized";
+              const bY = new Tl;
+              bY.min = QY.min, bY.max = QY.max, bY.bits = QY.bits, bY.mode = QY.wrap ? 1 : 0, qY.quantized = bY
             } else {
-              let op;
-              MZ.is(pp.type) ? (Dp = "ref", op = pp.type) : (Dp = Object.keys(pp.type)[0], "string" === typeof pp.type[Dp] ? Op.childPrimitive = pp.type[Dp] : op = pp.type[Dp]), Op.referencedType = op ? gp.getTypeId(op) : -1
+              let QY;
+              hl.is(YY.type) ? (BY = "ref", QY = YY.type) : (BY = Object.keys(YY.type)[0], "string" === typeof YY.type[BY] ? qY.childPrimitive = YY.type[BY] : QY = YY.type[BY]), qY.referencedType = QY ? bY.getTypeId(QY) : -1
             }
-            Op.type = Dp, Zp.fields.push(Op)
+            qY.type = BY, lY.fields.push(qY)
           }
         }
-        ap(Zp)
+        VY(lY)
       }));
-      for (const Bp in Dp) Dp[Bp].forEach((pp => Zp.types.push(pp)));
-      return Tp.encodeAll(op).slice(0, op.offset)
-    }, oT.decode = function(pp, op) {
-      const gp = new oT;
-      new fZ(gp).decode(pp, op);
-      const Zp = new Yo;
-      gp.types.forEach((pp => {
-        const op = Zp.get(pp.extendsId) ?? MZ,
-          gp = class extends op {};
-        Yo.register(gp), Zp.add(gp, pp.id)
+      for (const yY in BY) BY[yY].forEach((YY => lY.types.push(YY)));
+      return HY.encodeAll(QY).slice(0, QY.offset)
+    }, Jl.decode = function(YY, QY) {
+      const bY = new Jl;
+      new Xl(bY).decode(YY, QY);
+      const lY = new UQ;
+      bY.types.forEach((YY => {
+        const QY = lY.get(YY.extendsId) ?? hl,
+          bY = class extends QY {};
+        UQ.register(bY), lY.add(bY, YY.id)
       }), {});
-      gp.types.forEach((pp => {
-        const op = Zp.get(pp.id),
-          Tp = fo.initialize(op),
-          zp = [];
-        let Op = pp;
+      bY.types.forEach((YY => {
+        const QY = lY.get(YY.id),
+          HY = XQ.initialize(QY),
+          vY = [];
+        let qY = YY;
         do {
-          zp.push(Op), Op = gp.types.find((pp => pp.id === Op.extendsId))
-        } while (Op);
-        let Dp = 0;
-        zp.reverse().forEach((pp => {
-          ((pp, op, gp) => {
-            op.fields.forEach(((op, Tp) => {
-              const zp = gp + Tp;
-              if (void 0 !== op.quantized) {
-                const gp = op.quantized;
-                fo.addField(pp, zp, op.name, {
-                  quantized: Go({
-                    min: gp.min,
-                    max: gp.max,
-                    bits: gp.bits,
-                    mode: 1 === gp.mode ? "wrap" : "clamp"
+          vY.push(qY), qY = bY.types.find((YY => YY.id === qY.extendsId))
+        } while (qY);
+        let BY = 0;
+        vY.reverse().forEach((YY => {
+          ((YY, QY, bY) => {
+            QY.fields.forEach(((QY, HY) => {
+              const vY = bY + HY;
+              if (void 0 !== QY.quantized) {
+                const bY = QY.quantized;
+                XQ.addField(YY, vY, QY.name, {
+                  quantized: uQ({
+                    min: bY.min,
+                    max: bY.max,
+                    bits: bY.bits,
+                    mode: 1 === bY.mode ? "wrap" : "clamp"
                   })
                 })
-              } else if (void 0 !== op.referencedType) {
-                const gp = op.type,
-                  Tp = Zp.get(op.referencedType) ?? op.childPrimitive;
-                "ref" === gp ? fo.addField(pp, zp, op.name, Tp) : fo.addField(pp, zp, op.name, {
-                  [gp]: Tp
+              } else if (void 0 !== QY.referencedType) {
+                const bY = QY.type,
+                  HY = lY.get(QY.referencedType) ?? QY.childPrimitive;
+                "ref" === bY ? XQ.addField(YY, vY, QY.name, HY) : XQ.addField(YY, vY, QY.name, {
+                  [bY]: HY
                 })
-              } else fo.addField(pp, zp, op.name, op.type)
+              } else XQ.addField(YY, vY, QY.name, QY.type)
             }))
-          })(Tp, pp, Dp), Dp += pp.fields.length
+          })(HY, YY, BY), BY += YY.fields.length
         }))
       }));
-      const Tp = new(Zp.get(gp.rootType || 0));
-      return new fZ(Tp, Zp)
-    }, oT.makeEncodable = function(pp) {
-      const op = pp[Symbol.metadata];
-      if (!op) return pp;
-      const gp = op[yp];
-      if (void 0 === gp) return pp;
-      for (let Zp = 0; Zp <= gp; Zp++) {
-        const gp = op[Zp];
-        gp && fo.defineField(pp, op, Zp, gp.name, gp.type)
+      const HY = new(lY.get(bY.rootType || 0));
+      return new Xl(HY, lY)
+    }, Jl.makeEncodable = function(YY) {
+      const QY = YY[Symbol.metadata];
+      if (!QY) return YY;
+      const bY = QY[jY];
+      if (void 0 === bY) return YY;
+      for (let lY = 0; lY <= bY; lY++) {
+        const bY = QY[lY];
+        bY && XQ.defineField(YY, QY, lY, bY.name, bY.type)
       }
-      return Object.prototype.hasOwnProperty.call(pp, Fp) && delete pp[Fp], pp
+      return Object.prototype.hasOwnProperty.call(YY, PY) && delete YY[PY], YY
     };
-    class TT {
-      jl;
+    class QH {
+      vZ;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(pp) {
-        this.jl = pp, this.jl.DW = this.DW.bind(this)
+      constructor(YY) {
+        this.vZ = YY, this.vZ.mI = this.mI.bind(this)
       }
       get callbacks() {
-        return this.jl.root.callbacks
+        return this.vZ.root.callbacks
       }
       get state() {
-        return this.jl.state
+        return this.vZ.state
       }
-      addCallback(pp, op, gp) {
-        return this.jl.root.addCallback(pp, op, gp)
+      addCallback(YY, QY, bY) {
+        return this.vZ.root.addCallback(YY, QY, bY)
       }
-      addCallbackOrWaitCollectionAvailable(pp, op, gp, Zp) {
-        let zp = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          Op = () => {};
-        const ap = () => Op(),
-          Bp = pp[op];
-        if (Bp && void 0 !== Bp[Dp]) return zp = zp && !1 === this.isTriggering, gp === Tp.ADD && zp && Bp.forEach(((pp, op) => {
-          Zp(pp, op)
-        })), this.addCallback(Bp[Dp], gp, Zp);
+      addCallbackOrWaitCollectionAvailable(YY, QY, bY, lY) {
+        let vY = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          qY = () => {};
+        const VY = () => qY(),
+          yY = YY[QY];
+        if (yY && void 0 !== yY[BY]) return vY = vY && !1 === this.isTriggering, bY === HY.ADD && vY && yY.forEach(((YY, QY) => {
+          lY(YY, QY)
+        })), this.addCallback(yY[BY], bY, lY);
         {
-          let Tp;
-          return Tp = this.addCallback(pp[Dp], op, ((pp, op) => {
-            null !== pp && void 0 !== pp && (Tp(), Op = this.addCallback(pp[Dp], gp, Zp))
-          })), Op = Tp, ap
+          let HY;
+          return HY = this.addCallback(YY[BY], QY, ((YY, QY) => {
+            null !== YY && void 0 !== YY && (HY(), qY = this.addCallback(YY[BY], bY, lY))
+          })), qY = HY, VY
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(pp, op, gp) {
-        let Zp = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        Zp = Zp && !1 === this.isTriggering;
-        const Tp = pp[op];
-        return Zp && null !== Tp && void 0 !== Tp && gp(Tp, void 0), this.addCallback(pp[Dp], op, gp)
+      listenInstance(YY, QY, bY) {
+        let lY = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        lY = lY && !1 === this.isTriggering;
+        const HY = YY[QY];
+        return lY && null !== HY && void 0 !== HY && bY(HY, void 0), this.addCallback(YY[BY], QY, bY)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const pp = arguments.length <= 0 ? void 0 : arguments[0],
-            op = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(pp[Dp], Tp.REPLACE, op)
+          const YY = arguments.length <= 0 ? void 0 : arguments[0],
+            QY = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(YY[BY], HY.REPLACE, QY)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Tp.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Tp.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], HY.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], HY.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      Qy() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Tp.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Tp.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      RP() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], HY.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], HY.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      BX() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Tp.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Tp.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      fN() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], HY.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], HY.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(pp, op, gp) {
-        let Zp = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const zp = pp.constructor[Symbol.metadata];
-        gp || (gp = Object.keys(zp).filter((pp => !isNaN(Number(pp)))).map((pp => zp[pp].name)));
-        const Op = () => {
-          for (const Zp of gp) {
-            const gp = pp[Zp];
-            void 0 !== gp && (op[Zp] = gp)
+      bindTo(YY, QY, bY) {
+        let lY = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const vY = YY.constructor[Symbol.metadata];
+        bY || (bY = Object.keys(vY).filter((YY => !isNaN(Number(YY)))).map((YY => vY[YY].name)));
+        const qY = () => {
+          for (const lY of bY) {
+            const bY = YY[lY];
+            void 0 !== bY && (QY[lY] = bY)
           }
         };
-        return Zp && Op(), this.addCallback(pp[Dp], Tp.REPLACE, Op)
+        return lY && qY(), this.addCallback(YY[BY], HY.REPLACE, qY)
       }
-      DW(pp) {
+      mI(YY) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let op = 0, gp = pp.length; op < gp; op++) {
-          const gp = pp[op],
-            Zp = gp.refId,
-            zp = gp.ref,
-            Op = this.callbacks[Zp];
-          if (Op) {
-            if ((gp.op & Tp.DELETE) === Tp.DELETE && MZ.isSchema(gp.previousValue)) {
-              const pp = gp.previousValue[Dp],
-                op = this.callbacks[pp]?.[Tp.DELETE];
-              if (op)
-                for (let gp = op.length - 1; gp >= 0; gp--) try {
-                  op[gp]()
-                } catch (aT) {
-                  console.error(aT)
+        for (let QY = 0, bY = YY.length; QY < bY; QY++) {
+          const bY = YY[QY],
+            lY = bY.refId,
+            vY = bY.ref,
+            qY = this.callbacks[lY];
+          if (qY) {
+            if ((bY.op & HY.DELETE) === HY.DELETE && hl.isSchema(bY.previousValue)) {
+              const YY = bY.previousValue[BY],
+                QY = this.callbacks[YY]?.[HY.DELETE];
+              if (QY)
+                for (let bY = QY.length - 1; bY >= 0; bY--) try {
+                  QY[bY]()
+                } catch (vH) {
+                  console.error(vH)
                 }
             }
-            if (MZ.isSchema(zp)) {
-              if (!this.uniqueRefIds.has(Zp)) {
-                const pp = Op[Tp.REPLACE];
-                if (pp)
-                  for (let op = pp.length - 1; op >= 0; op--) try {
-                    pp[op]()
-                  } catch (aT) {
-                    console.error(aT)
+            if (hl.isSchema(vY)) {
+              if (!this.uniqueRefIds.has(lY)) {
+                const YY = qY[HY.REPLACE];
+                if (YY)
+                  for (let QY = YY.length - 1; QY >= 0; QY--) try {
+                    YY[QY]()
+                  } catch (vH) {
+                    console.error(vH)
                   }
               }
-              const pp = Op[gp.field];
-              if (pp)
-                for (let op = pp.length - 1; op >= 0; op--) try {
-                  pp[op](gp.value, gp.previousValue)
-                } catch (aT) {
-                  console.error(aT)
+              const YY = qY[bY.field];
+              if (YY)
+                for (let QY = YY.length - 1; QY >= 0; QY--) try {
+                  YY[QY](bY.value, bY.previousValue)
+                } catch (vH) {
+                  console.error(vH)
                 }
             } else {
-              const pp = gp.dynamicIndex ?? gp.field;
-              if ((gp.op & Tp.DELETE) === Tp.DELETE) {
-                if (void 0 !== gp.previousValue) {
-                  const op = Op[Tp.DELETE];
-                  if (op)
-                    for (let Zp = op.length - 1; Zp >= 0; Zp--) try {
-                      op[Zp](gp.previousValue, pp)
-                    } catch (aT) {
-                      console.error(aT)
+              const YY = bY.dynamicIndex ?? bY.field;
+              if ((bY.op & HY.DELETE) === HY.DELETE) {
+                if (void 0 !== bY.previousValue) {
+                  const QY = qY[HY.DELETE];
+                  if (QY)
+                    for (let lY = QY.length - 1; lY >= 0; lY--) try {
+                      QY[lY](bY.previousValue, YY)
+                    } catch (vH) {
+                      console.error(vH)
                     }
                 }
-                if ((gp.op & Tp.ADD) === Tp.ADD) {
-                  const op = Op[Tp.ADD];
-                  if (op)
-                    for (let Zp = op.length - 1; Zp >= 0; Zp--) try {
-                      op[Zp](gp.value, pp)
-                    } catch (aT) {
-                      console.error(aT)
+                if ((bY.op & HY.ADD) === HY.ADD) {
+                  const QY = qY[HY.ADD];
+                  if (QY)
+                    for (let lY = QY.length - 1; lY >= 0; lY--) try {
+                      QY[lY](bY.value, YY)
+                    } catch (vH) {
+                      console.error(vH)
                     }
                 }
-              } else if ((gp.op & Tp.ADD) === Tp.ADD && gp.previousValue !== gp.value) {
-                const op = Op[Tp.ADD];
-                if (op)
-                  for (let Zp = op.length - 1; Zp >= 0; Zp--) try {
-                    op[Zp](gp.value, pp)
-                  } catch (aT) {
-                    console.error(aT)
+              } else if ((bY.op & HY.ADD) === HY.ADD && bY.previousValue !== bY.value) {
+                const QY = qY[HY.ADD];
+                if (QY)
+                  for (let lY = QY.length - 1; lY >= 0; lY--) try {
+                    QY[lY](bY.value, YY)
+                  } catch (vH) {
+                    console.error(vH)
                   }
               }
-              if (gp.value !== gp.previousValue) {
-                const op = Op[Tp.REPLACE];
-                if (op)
-                  for (let Zp = op.length - 1; Zp >= 0; Zp--) try {
-                    op[Zp](pp, gp.value)
-                  } catch (aT) {
-                    console.error(aT)
+              if (bY.value !== bY.previousValue) {
+                const QY = qY[HY.REPLACE];
+                if (QY)
+                  for (let lY = QY.length - 1; lY >= 0; lY--) try {
+                    QY[lY](YY, bY.value)
+                  } catch (vH) {
+                    console.error(vH)
                   }
               }
             }
-            this.uniqueRefIds.add(Zp)
+            this.uniqueRefIds.add(lY)
           }
         }
         this.isTriggering = !1
       }
     }
-    const zT = {
-      get(pp) {
-        if (pp instanceof fZ) return new TT(pp);
-        if ("jl" in pp.rU) return new TT(pp.rU.jl);
+    const bH = {
+      get(YY) {
+        if (YY instanceof Xl) return new QH(YY);
+        if ("vZ" in YY.lK) return new QH(YY.lK.vZ);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(pp) {
-        if (pp instanceof fZ) return gT(pp);
-        if ("jl" in pp.rU) return gT(pp.rU.jl);
+      getLegacy(YY) {
+        if (YY instanceof Xl) return kl(YY);
+        if ("vZ" in YY.lK) return kl(YY.lK.vZ);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (pp, op) => ZT(pp, op)
+      getRawChanges: (YY, QY) => YH(YY, QY)
     };
-    class OT {
+    class lH {
       _free = [];
       _factory;
       _maxSize;
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = pp, this._maxSize = op.maxSize ?? 1 / 0;
-        const gp = op.preallocate ?? 0;
-        for (let Zp = 0; Zp < gp; Zp++) this._free.push(pp())
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = YY, this._maxSize = QY.maxSize ?? 1 / 0;
+        const bY = QY.preallocate ?? 0;
+        for (let lY = 0; lY < bY; lY++) this._free.push(YY())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(pp) {
-        MZ.reset(pp), this._free.length < this._maxSize && this._free.push(pp)
+      release(YY) {
+        hl.reset(YY), this._free.length < this._maxSize && this._free.push(YY)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function DT(pp) {
-      return new OT((() => new pp), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function HH(YY) {
+      return new lH((() => new YY), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    Ao("map", {
-      constructor: DZ
-    }), Ao("array", {
-      constructor: zZ
-    }), Ao("set", {
-      constructor: BZ
-    }), Ao("collection", {
-      constructor: aZ
+    LQ("map", {
+      constructor: Hl
+    }), LQ("array", {
+      constructor: bl
+    }), LQ("set", {
+      constructor: ql
+    }), LQ("collection", {
+      constructor: vl
     })
   },
-  12186: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      __addDisposableResource: () => Wp,
-      __assign: () => zp,
-      __asyncDelegator: () => Ap,
-      __asyncGenerator: () => Fp,
-      __asyncValues: () => yp,
-      __await: () => Rp,
-      __awaiter: () => qp,
-      __classPrivateFieldGet: () => np,
-      __classPrivateFieldIn: () => mp,
-      __classPrivateFieldSet: () => Xp,
-      __createBinding: () => ip,
-      __decorate: () => Dp,
-      __disposeResources: () => Gp,
-      __esDecorate: () => Bp,
-      __exportStar: () => Up,
-      __extends: () => Tp,
-      __generator: () => Cp,
-      __importDefault: () => Mp,
-      __importStar: () => kp,
-      __makeTemplateObject: () => sp,
-      __metadata: () => jp,
-      __param: () => ap,
-      __propKey: () => lp,
-      __read: () => dp,
-      __rest: () => Op,
-      __rewriteRelativeImportExtension: () => wp,
-      __runInitializers: () => Ip,
-      __setFunctionName: () => bp,
-      __spread: () => Vp,
-      __spreadArray: () => Sp,
-      __spreadArrays: () => vp,
-      __values: () => rp,
-      default: () => Pp
+  12404: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      __addDisposableResource: () => OY,
+      __assign: () => vY,
+      __asyncDelegator: () => rY,
+      __asyncGenerator: () => PY,
+      __asyncValues: () => jY,
+      __await: () => mY,
+      __awaiter: () => oY,
+      __classPrivateFieldGet: () => zY,
+      __classPrivateFieldIn: () => uY,
+      __classPrivateFieldSet: () => iY,
+      __createBinding: () => xY,
+      __decorate: () => BY,
+      __disposeResources: () => tY,
+      __esDecorate: () => yY,
+      __exportStar: () => KY,
+      __extends: () => HY,
+      __generator: () => FY,
+      __importDefault: () => gY,
+      __importStar: () => dY,
+      __makeTemplateObject: () => cY,
+      __metadata: () => CY,
+      __param: () => VY,
+      __propKey: () => ZY,
+      __read: () => DY,
+      __rest: () => qY,
+      __rewriteRelativeImportExtension: () => EY,
+      __runInitializers: () => pY,
+      __setFunctionName: () => fY,
+      __spread: () => GY,
+      __spreadArray: () => LY,
+      __spreadArrays: () => AY,
+      __values: () => eY,
+      default: () => UY
     });
-    var Zp = function(pp, op) {
-      return Zp = Object.setPrototypeOf || {
+    var lY = function(YY, QY) {
+      return lY = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(pp, op) {
-        pp.__proto__ = op
-      } || function(pp, op) {
-        for (var gp in op) Object.prototype.hasOwnProperty.call(op, gp) && (pp[gp] = op[gp])
-      }, Zp(pp, op)
+      instanceof Array && function(YY, QY) {
+        YY.__proto__ = QY
+      } || function(YY, QY) {
+        for (var bY in QY) Object.prototype.hasOwnProperty.call(QY, bY) && (YY[bY] = QY[bY])
+      }, lY(YY, QY)
     };
 
-    function Tp(pp, op) {
-      if ("function" !== typeof op && null !== op) throw new TypeError("Class extends value " + String(op) + " is not a constructor or null");
+    function HY(YY, QY) {
+      if ("function" !== typeof QY && null !== QY) throw new TypeError("Class extends value " + String(QY) + " is not a constructor or null");
 
-      function gp() {
-        this.constructor = pp
+      function bY() {
+        this.constructor = YY
       }
-      Zp(pp, op), pp.prototype = null === op ? Object.create(op) : (gp.prototype = op.prototype, new gp)
+      lY(YY, QY), YY.prototype = null === QY ? Object.create(QY) : (bY.prototype = QY.prototype, new bY)
     }
-    var zp = function() {
-      return zp = Object.assign || function(pp) {
-        for (var op, gp = 1, Zp = arguments.length; gp < Zp; gp++)
-          for (var Tp in op = arguments[gp]) Object.prototype.hasOwnProperty.call(op, Tp) && (pp[Tp] = op[Tp]);
-        return pp
-      }, zp.apply(this, arguments)
+    var vY = function() {
+      return vY = Object.assign || function(YY) {
+        for (var QY, bY = 1, lY = arguments.length; bY < lY; bY++)
+          for (var HY in QY = arguments[bY]) Object.prototype.hasOwnProperty.call(QY, HY) && (YY[HY] = QY[HY]);
+        return YY
+      }, vY.apply(this, arguments)
     };
 
-    function Op(pp, op) {
-      var gp = {};
-      for (var Zp in pp) Object.prototype.hasOwnProperty.call(pp, Zp) && op.indexOf(Zp) < 0 && (gp[Zp] = pp[Zp]);
-      if (null != pp && "function" === typeof Object.getOwnPropertySymbols) {
-        var Tp = 0;
-        for (Zp = Object.getOwnPropertySymbols(pp); Tp < Zp.length; Tp++) op.indexOf(Zp[Tp]) < 0 && Object.prototype.propertyIsEnumerable.call(pp, Zp[Tp]) && (gp[Zp[Tp]] = pp[Zp[Tp]])
+    function qY(YY, QY) {
+      var bY = {};
+      for (var lY in YY) Object.prototype.hasOwnProperty.call(YY, lY) && QY.indexOf(lY) < 0 && (bY[lY] = YY[lY]);
+      if (null != YY && "function" === typeof Object.getOwnPropertySymbols) {
+        var HY = 0;
+        for (lY = Object.getOwnPropertySymbols(YY); HY < lY.length; HY++) QY.indexOf(lY[HY]) < 0 && Object.prototype.propertyIsEnumerable.call(YY, lY[HY]) && (bY[lY[HY]] = YY[lY[HY]])
       }
-      return gp
+      return bY
     }
 
-    function Dp(pp, op, gp, Zp) {
-      var Tp, zp = arguments.length,
-        Op = zp < 3 ? op : null === Zp ? Zp = Object.getOwnPropertyDescriptor(op, gp) : Zp;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) Op = Reflect.decorate(pp, op, gp, Zp);
+    function BY(YY, QY, bY, lY) {
+      var HY, vY = arguments.length,
+        qY = vY < 3 ? QY : null === lY ? lY = Object.getOwnPropertyDescriptor(QY, bY) : lY;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) qY = Reflect.decorate(YY, QY, bY, lY);
       else
-        for (var Dp = pp.length - 1; Dp >= 0; Dp--)(Tp = pp[Dp]) && (Op = (zp < 3 ? Tp(Op) : zp > 3 ? Tp(op, gp, Op) : Tp(op, gp)) || Op);
-      return zp > 3 && Op && Object.defineProperty(op, gp, Op), Op
+        for (var BY = YY.length - 1; BY >= 0; BY--)(HY = YY[BY]) && (qY = (vY < 3 ? HY(qY) : vY > 3 ? HY(QY, bY, qY) : HY(QY, bY)) || qY);
+      return vY > 3 && qY && Object.defineProperty(QY, bY, qY), qY
     }
 
-    function ap(pp, op) {
-      return function(gp, Zp) {
-        op(gp, Zp, pp)
+    function VY(YY, QY) {
+      return function(bY, lY) {
+        QY(bY, lY, YY)
       }
     }
 
-    function Bp(pp, op, gp, Zp, Tp, zp) {
-      function Op(pp) {
-        if (void 0 !== pp && "function" !== typeof pp) throw new TypeError("Function expected");
-        return pp
+    function yY(YY, QY, bY, lY, HY, vY) {
+      function qY(YY) {
+        if (void 0 !== YY && "function" !== typeof YY) throw new TypeError("Function expected");
+        return YY
       }
-      for (var Dp, ap = Zp.kind, Bp = "getter" === ap ? "get" : "setter" === ap ? "set" : "value", Ip = !op && pp ? Zp.static ? pp : pp.prototype : null, lp = op || (Ip ? Object.getOwnPropertyDescriptor(Ip, Zp.name) : {}), bp = !1, jp = gp.length - 1; jp >= 0; jp--) {
-        var qp = {};
-        for (var Cp in Zp) qp[Cp] = "access" === Cp ? {} : Zp[Cp];
-        for (var Cp in Zp.access) qp.access[Cp] = Zp.access[Cp];
-        qp.addInitializer = function(pp) {
-          if (bp) throw new TypeError("Cannot add initializers after decoration has completed");
-          zp.push(Op(pp || null))
+      for (var BY, VY = lY.kind, yY = "getter" === VY ? "get" : "setter" === VY ? "set" : "value", pY = !QY && YY ? lY.static ? YY : YY.prototype : null, ZY = QY || (pY ? Object.getOwnPropertyDescriptor(pY, lY.name) : {}), fY = !1, CY = bY.length - 1; CY >= 0; CY--) {
+        var oY = {};
+        for (var FY in lY) oY[FY] = "access" === FY ? {} : lY[FY];
+        for (var FY in lY.access) oY.access[FY] = lY.access[FY];
+        oY.addInitializer = function(YY) {
+          if (fY) throw new TypeError("Cannot add initializers after decoration has completed");
+          vY.push(qY(YY || null))
         };
-        var ip = (0, gp[jp])("accessor" === ap ? {
-          get: lp.get,
-          set: lp.set
-        } : lp[Bp], qp);
-        if ("accessor" === ap) {
-          if (void 0 === ip) continue;
-          if (null === ip || "object" !== typeof ip) throw new TypeError("Object expected");
-          (Dp = Op(ip.get)) && (lp.get = Dp), (Dp = Op(ip.set)) && (lp.set = Dp), (Dp = Op(ip.init)) && Tp.unshift(Dp)
-        } else(Dp = Op(ip)) && ("field" === ap ? Tp.unshift(Dp) : lp[Bp] = Dp)
+        var xY = (0, bY[CY])("accessor" === VY ? {
+          get: ZY.get,
+          set: ZY.set
+        } : ZY[yY], oY);
+        if ("accessor" === VY) {
+          if (void 0 === xY) continue;
+          if (null === xY || "object" !== typeof xY) throw new TypeError("Object expected");
+          (BY = qY(xY.get)) && (ZY.get = BY), (BY = qY(xY.set)) && (ZY.set = BY), (BY = qY(xY.init)) && HY.unshift(BY)
+        } else(BY = qY(xY)) && ("field" === VY ? HY.unshift(BY) : ZY[yY] = BY)
       }
-      Ip && Object.defineProperty(Ip, Zp.name, lp), bp = !0
+      pY && Object.defineProperty(pY, lY.name, ZY), fY = !0
     }
 
-    function Ip(pp, op, gp) {
-      for (var Zp = arguments.length > 2, Tp = 0; Tp < op.length; Tp++) gp = Zp ? op[Tp].call(pp, gp) : op[Tp].call(pp);
-      return Zp ? gp : void 0
+    function pY(YY, QY, bY) {
+      for (var lY = arguments.length > 2, HY = 0; HY < QY.length; HY++) bY = lY ? QY[HY].call(YY, bY) : QY[HY].call(YY);
+      return lY ? bY : void 0
     }
 
-    function lp(pp) {
-      return "symbol" === typeof pp ? pp : "".concat(pp)
+    function ZY(YY) {
+      return "symbol" === typeof YY ? YY : "".concat(YY)
     }
 
-    function bp(pp, op, gp) {
-      return "symbol" === typeof op && (op = op.description ? "[".concat(op.description, "]") : ""), Object.defineProperty(pp, "name", {
+    function fY(YY, QY, bY) {
+      return "symbol" === typeof QY && (QY = QY.description ? "[".concat(QY.description, "]") : ""), Object.defineProperty(YY, "name", {
         configurable: !0,
-        value: gp ? "".concat(gp, " ", op) : op
+        value: bY ? "".concat(bY, " ", QY) : QY
       })
     }
 
-    function jp(pp, op) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(pp, op)
+    function CY(YY, QY) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(YY, QY)
     }
 
-    function qp(pp, op, gp, Zp) {
-      return new(gp || (gp = Promise))((function(Tp, zp) {
-        function Op(pp) {
+    function oY(YY, QY, bY, lY) {
+      return new(bY || (bY = Promise))((function(HY, vY) {
+        function qY(YY) {
           try {
-            ap(Zp.next(pp))
-          } catch (op) {
-            zp(op)
+            VY(lY.next(YY))
+          } catch (QY) {
+            vY(QY)
           }
         }
 
-        function Dp(pp) {
+        function BY(YY) {
           try {
-            ap(Zp.throw(pp))
-          } catch (op) {
-            zp(op)
+            VY(lY.throw(YY))
+          } catch (QY) {
+            vY(QY)
           }
         }
 
-        function ap(pp) {
-          var op;
-          pp.done ? Tp(pp.value) : (op = pp.value, op instanceof gp ? op : new gp((function(pp) {
-            pp(op)
-          }))).then(Op, Dp)
+        function VY(YY) {
+          var QY;
+          YY.done ? HY(YY.value) : (QY = YY.value, QY instanceof bY ? QY : new bY((function(YY) {
+            YY(QY)
+          }))).then(qY, BY)
         }
-        ap((Zp = Zp.apply(pp, op || [])).next())
+        VY((lY = lY.apply(YY, QY || [])).next())
       }))
     }
 
-    function Cp(pp, op) {
-      var gp, Zp, Tp, zp = {
+    function FY(YY, QY) {
+      var bY, lY, HY, vY = {
           label: 0,
           sent: function() {
-            if (1 & Tp[0]) throw Tp[1];
-            return Tp[1]
+            if (1 & HY[0]) throw HY[1];
+            return HY[1]
           },
           trys: [],
           ops: []
         },
-        Op = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return Op.next = Dp(0), Op.throw = Dp(1), Op.return = Dp(2), "function" === typeof Symbol && (Op[Symbol.iterator] = function() {
+        qY = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return qY.next = BY(0), qY.throw = BY(1), qY.return = BY(2), "function" === typeof Symbol && (qY[Symbol.iterator] = function() {
         return this
-      }), Op;
+      }), qY;
 
-      function Dp(Dp) {
-        return function(ap) {
-          return function(Dp) {
-            if (gp) throw new TypeError("Generator is already executing.");
-            for (; Op && (Op = 0, Dp[0] && (zp = 0)), zp;) try {
-              if (gp = 1, Zp && (Tp = 2 & Dp[0] ? Zp.return : Dp[0] ? Zp.throw || ((Tp = Zp.return) && Tp.call(Zp), 0) : Zp.next) && !(Tp = Tp.call(Zp, Dp[1])).done) return Tp;
-              switch (Zp = 0, Tp && (Dp = [2 & Dp[0], Tp.value]), Dp[0]) {
+      function BY(BY) {
+        return function(VY) {
+          return function(BY) {
+            if (bY) throw new TypeError("Generator is already executing.");
+            for (; qY && (qY = 0, BY[0] && (vY = 0)), vY;) try {
+              if (bY = 1, lY && (HY = 2 & BY[0] ? lY.return : BY[0] ? lY.throw || ((HY = lY.return) && HY.call(lY), 0) : lY.next) && !(HY = HY.call(lY, BY[1])).done) return HY;
+              switch (lY = 0, HY && (BY = [2 & BY[0], HY.value]), BY[0]) {
                 case 0:
                 case 1:
-                  Tp = Dp;
+                  HY = BY;
                   break;
                 case 4:
-                  return zp.label++, {
-                    value: Dp[1],
+                  return vY.label++, {
+                    value: BY[1],
                     done: !1
                   };
                 case 5:
-                  zp.label++, Zp = Dp[1], Dp = [0];
+                  vY.label++, lY = BY[1], BY = [0];
                   continue;
                 case 7:
-                  Dp = zp.ops.pop(), zp.trys.pop();
+                  BY = vY.ops.pop(), vY.trys.pop();
                   continue;
                 default:
-                  if (!(Tp = (Tp = zp.trys).length > 0 && Tp[Tp.length - 1]) && (6 === Dp[0] || 2 === Dp[0])) {
-                    zp = 0;
+                  if (!(HY = (HY = vY.trys).length > 0 && HY[HY.length - 1]) && (6 === BY[0] || 2 === BY[0])) {
+                    vY = 0;
                     continue
                   }
-                  if (3 === Dp[0] && (!Tp || Dp[1] > Tp[0] && Dp[1] < Tp[3])) {
-                    zp.label = Dp[1];
+                  if (3 === BY[0] && (!HY || BY[1] > HY[0] && BY[1] < HY[3])) {
+                    vY.label = BY[1];
                     break
                   }
-                  if (6 === Dp[0] && zp.label < Tp[1]) {
-                    zp.label = Tp[1], Tp = Dp;
+                  if (6 === BY[0] && vY.label < HY[1]) {
+                    vY.label = HY[1], HY = BY;
                     break
                   }
-                  if (Tp && zp.label < Tp[2]) {
-                    zp.label = Tp[2], zp.ops.push(Dp);
+                  if (HY && vY.label < HY[2]) {
+                    vY.label = HY[2], vY.ops.push(BY);
                     break
                   }
-                  Tp[2] && zp.ops.pop(), zp.trys.pop();
+                  HY[2] && vY.ops.pop(), vY.trys.pop();
                   continue
               }
-              Dp = op.call(pp, zp)
-            } catch (ap) {
-              Dp = [6, ap], Zp = 0
+              BY = QY.call(YY, vY)
+            } catch (VY) {
+              BY = [6, VY], lY = 0
             } finally {
-              gp = Tp = 0
+              bY = HY = 0
             }
-            if (5 & Dp[0]) throw Dp[1];
+            if (5 & BY[0]) throw BY[1];
             return {
-              value: Dp[0] ? Dp[1] : void 0,
+              value: BY[0] ? BY[1] : void 0,
               done: !0
             }
-          }([Dp, ap])
+          }([BY, VY])
         }
       }
     }
-    var ip = Object.create ? function(pp, op, gp, Zp) {
-      void 0 === Zp && (Zp = gp);
-      var Tp = Object.getOwnPropertyDescriptor(op, gp);
-      Tp && !("get" in Tp ? !op.__esModule : Tp.writable || Tp.configurable) || (Tp = {
+    var xY = Object.create ? function(YY, QY, bY, lY) {
+      void 0 === lY && (lY = bY);
+      var HY = Object.getOwnPropertyDescriptor(QY, bY);
+      HY && !("get" in HY ? !QY.__esModule : HY.writable || HY.configurable) || (HY = {
         enumerable: !0,
         get: function() {
-          return op[gp]
+          return QY[bY]
         }
-      }), Object.defineProperty(pp, Zp, Tp)
-    } : function(pp, op, gp, Zp) {
-      void 0 === Zp && (Zp = gp), pp[Zp] = op[gp]
+      }), Object.defineProperty(YY, lY, HY)
+    } : function(YY, QY, bY, lY) {
+      void 0 === lY && (lY = bY), YY[lY] = QY[bY]
     };
 
-    function Up(pp, op) {
-      for (var gp in pp) "default" === gp || Object.prototype.hasOwnProperty.call(op, gp) || ip(op, pp, gp)
+    function KY(YY, QY) {
+      for (var bY in YY) "default" === bY || Object.prototype.hasOwnProperty.call(QY, bY) || xY(QY, YY, bY)
     }
 
-    function rp(pp) {
-      var op = "function" === typeof Symbol && Symbol.iterator,
-        gp = op && pp[op],
-        Zp = 0;
-      if (gp) return gp.call(pp);
-      if (pp && "number" === typeof pp.length) return {
+    function eY(YY) {
+      var QY = "function" === typeof Symbol && Symbol.iterator,
+        bY = QY && YY[QY],
+        lY = 0;
+      if (bY) return bY.call(YY);
+      if (YY && "number" === typeof YY.length) return {
         next: function() {
-          return pp && Zp >= pp.length && (pp = void 0), {
-            value: pp && pp[Zp++],
-            done: !pp
+          return YY && lY >= YY.length && (YY = void 0), {
+            value: YY && YY[lY++],
+            done: !YY
           }
         }
       };
-      throw new TypeError(op ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(QY ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function dp(pp, op) {
-      var gp = "function" === typeof Symbol && pp[Symbol.iterator];
-      if (!gp) return pp;
-      var Zp, Tp, zp = gp.call(pp),
-        Op = [];
+    function DY(YY, QY) {
+      var bY = "function" === typeof Symbol && YY[Symbol.iterator];
+      if (!bY) return YY;
+      var lY, HY, vY = bY.call(YY),
+        qY = [];
       try {
         for (;
-          (void 0 === op || op-- > 0) && !(Zp = zp.next()).done;) Op.push(Zp.value)
-      } catch (Dp) {
-        Tp = {
-          error: Dp
+          (void 0 === QY || QY-- > 0) && !(lY = vY.next()).done;) qY.push(lY.value)
+      } catch (BY) {
+        HY = {
+          error: BY
         }
       } finally {
         try {
-          Zp && !Zp.done && (gp = zp.return) && gp.call(zp)
+          lY && !lY.done && (bY = vY.return) && bY.call(vY)
         } finally {
-          if (Tp) throw Tp.error
+          if (HY) throw HY.error
         }
       }
-      return Op
+      return qY
     }
 
-    function Vp() {
-      for (var pp = [], op = 0; op < arguments.length; op++) pp = pp.concat(dp(arguments[op]));
-      return pp
+    function GY() {
+      for (var YY = [], QY = 0; QY < arguments.length; QY++) YY = YY.concat(DY(arguments[QY]));
+      return YY
     }
 
-    function vp() {
-      for (var pp = 0, op = 0, gp = arguments.length; op < gp; op++) pp += arguments[op].length;
-      var Zp = Array(pp),
-        Tp = 0;
-      for (op = 0; op < gp; op++)
-        for (var zp = arguments[op], Op = 0, Dp = zp.length; Op < Dp; Op++, Tp++) Zp[Tp] = zp[Op];
-      return Zp
+    function AY() {
+      for (var YY = 0, QY = 0, bY = arguments.length; QY < bY; QY++) YY += arguments[QY].length;
+      var lY = Array(YY),
+        HY = 0;
+      for (QY = 0; QY < bY; QY++)
+        for (var vY = arguments[QY], qY = 0, BY = vY.length; qY < BY; qY++, HY++) lY[HY] = vY[qY];
+      return lY
     }
 
-    function Sp(pp, op, gp) {
-      if (gp || 2 === arguments.length)
-        for (var Zp, Tp = 0, zp = op.length; Tp < zp; Tp++) !Zp && Tp in op || (Zp || (Zp = Array.prototype.slice.call(op, 0, Tp)), Zp[Tp] = op[Tp]);
-      return pp.concat(Zp || Array.prototype.slice.call(op))
+    function LY(YY, QY, bY) {
+      if (bY || 2 === arguments.length)
+        for (var lY, HY = 0, vY = QY.length; HY < vY; HY++) !lY && HY in QY || (lY || (lY = Array.prototype.slice.call(QY, 0, HY)), lY[HY] = QY[HY]);
+      return YY.concat(lY || Array.prototype.slice.call(QY))
     }
 
-    function Rp(pp) {
-      return this instanceof Rp ? (this.v = pp, this) : new Rp(pp)
+    function mY(YY) {
+      return this instanceof mY ? (this.v = YY, this) : new mY(YY)
     }
 
-    function Fp(pp, op, gp) {
+    function PY(YY, QY, bY) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var Zp, Tp = gp.apply(pp, op || []),
-        zp = [];
-      return Zp = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), Op("next"), Op("throw"), Op("return", (function(pp) {
-        return function(op) {
-          return Promise.resolve(op).then(pp, Bp)
+      var lY, HY = bY.apply(YY, QY || []),
+        vY = [];
+      return lY = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), qY("next"), qY("throw"), qY("return", (function(YY) {
+        return function(QY) {
+          return Promise.resolve(QY).then(YY, yY)
         }
-      })), Zp[Symbol.asyncIterator] = function() {
+      })), lY[Symbol.asyncIterator] = function() {
         return this
-      }, Zp;
+      }, lY;
 
-      function Op(pp, op) {
-        Tp[pp] && (Zp[pp] = function(op) {
-          return new Promise((function(gp, Zp) {
-            zp.push([pp, op, gp, Zp]) > 1 || Dp(pp, op)
+      function qY(YY, QY) {
+        HY[YY] && (lY[YY] = function(QY) {
+          return new Promise((function(bY, lY) {
+            vY.push([YY, QY, bY, lY]) > 1 || BY(YY, QY)
           }))
-        }, op && (Zp[pp] = op(Zp[pp])))
+        }, QY && (lY[YY] = QY(lY[YY])))
       }
 
-      function Dp(pp, op) {
+      function BY(YY, QY) {
         try {
-          (gp = Tp[pp](op)).value instanceof Rp ? Promise.resolve(gp.value.v).then(ap, Bp) : Ip(zp[0][2], gp)
-        } catch (Zp) {
-          Ip(zp[0][3], Zp)
+          (bY = HY[YY](QY)).value instanceof mY ? Promise.resolve(bY.value.v).then(VY, yY) : pY(vY[0][2], bY)
+        } catch (lY) {
+          pY(vY[0][3], lY)
         }
-        var gp
+        var bY
       }
 
-      function ap(pp) {
-        Dp("next", pp)
+      function VY(YY) {
+        BY("next", YY)
       }
 
-      function Bp(pp) {
-        Dp("throw", pp)
+      function yY(YY) {
+        BY("throw", YY)
       }
 
-      function Ip(pp, op) {
-        pp(op), zp.shift(), zp.length && Dp(zp[0][0], zp[0][1])
+      function pY(YY, QY) {
+        YY(QY), vY.shift(), vY.length && BY(vY[0][0], vY[0][1])
       }
     }
 
-    function Ap(pp) {
-      var op, gp;
-      return op = {}, Zp("next"), Zp("throw", (function(pp) {
-        throw pp
-      })), Zp("return"), op[Symbol.iterator] = function() {
+    function rY(YY) {
+      var QY, bY;
+      return QY = {}, lY("next"), lY("throw", (function(YY) {
+        throw YY
+      })), lY("return"), QY[Symbol.iterator] = function() {
         return this
-      }, op;
+      }, QY;
 
-      function Zp(Zp, Tp) {
-        op[Zp] = pp[Zp] ? function(op) {
-          return (gp = !gp) ? {
-            value: Rp(pp[Zp](op)),
+      function lY(lY, HY) {
+        QY[lY] = YY[lY] ? function(QY) {
+          return (bY = !bY) ? {
+            value: mY(YY[lY](QY)),
             done: !1
-          } : Tp ? Tp(op) : op
-        } : Tp
+          } : HY ? HY(QY) : QY
+        } : HY
       }
     }
 
-    function yp(pp) {
+    function jY(YY) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var op, gp = pp[Symbol.asyncIterator];
-      return gp ? gp.call(pp) : (pp = rp(pp), op = {}, Zp("next"), Zp("throw"), Zp("return"), op[Symbol.asyncIterator] = function() {
+      var QY, bY = YY[Symbol.asyncIterator];
+      return bY ? bY.call(YY) : (YY = eY(YY), QY = {}, lY("next"), lY("throw"), lY("return"), QY[Symbol.asyncIterator] = function() {
         return this
-      }, op);
+      }, QY);
 
-      function Zp(gp) {
-        op[gp] = pp[gp] && function(op) {
-          return new Promise((function(Zp, Tp) {
-            (function(pp, op, gp, Zp) {
-              Promise.resolve(Zp).then((function(op) {
-                pp({
-                  value: op,
-                  done: gp
+      function lY(bY) {
+        QY[bY] = YY[bY] && function(QY) {
+          return new Promise((function(lY, HY) {
+            (function(YY, QY, bY, lY) {
+              Promise.resolve(lY).then((function(QY) {
+                YY({
+                  value: QY,
+                  done: bY
                 })
-              }), op)
-            })(Zp, Tp, (op = pp[gp](op)).done, op.value)
+              }), QY)
+            })(lY, HY, (QY = YY[bY](QY)).done, QY.value)
           }))
         }
       }
     }
 
-    function sp(pp, op) {
-      return Object.defineProperty ? Object.defineProperty(pp, "raw", {
-        value: op
-      }) : pp.raw = op, pp
+    function cY(YY, QY) {
+      return Object.defineProperty ? Object.defineProperty(YY, "raw", {
+        value: QY
+      }) : YY.raw = QY, YY
     }
-    var Jp = Object.create ? function(pp, op) {
-        Object.defineProperty(pp, "default", {
+    var hY = Object.create ? function(YY, QY) {
+        Object.defineProperty(YY, "default", {
           enumerable: !0,
-          value: op
+          value: QY
         })
-      } : function(pp, op) {
-        pp.default = op
+      } : function(YY, QY) {
+        YY.default = QY
       },
-      Lp = function(pp) {
-        return Lp = Object.getOwnPropertyNames || function(pp) {
-          var op = [];
-          for (var gp in pp) Object.prototype.hasOwnProperty.call(pp, gp) && (op[op.length] = gp);
-          return op
-        }, Lp(pp)
+      wY = function(YY) {
+        return wY = Object.getOwnPropertyNames || function(YY) {
+          var QY = [];
+          for (var bY in YY) Object.prototype.hasOwnProperty.call(YY, bY) && (QY[QY.length] = bY);
+          return QY
+        }, wY(YY)
       };
 
-    function kp(pp) {
-      if (pp && pp.__esModule) return pp;
-      var op = {};
-      if (null != pp)
-        for (var gp = Lp(pp), Zp = 0; Zp < gp.length; Zp++) "default" !== gp[Zp] && ip(op, pp, gp[Zp]);
-      return Jp(op, pp), op
+    function dY(YY) {
+      if (YY && YY.__esModule) return YY;
+      var QY = {};
+      if (null != YY)
+        for (var bY = wY(YY), lY = 0; lY < bY.length; lY++) "default" !== bY[lY] && xY(QY, YY, bY[lY]);
+      return hY(QY, YY), QY
     }
 
-    function Mp(pp) {
-      return pp && pp.__esModule ? pp : {
-        default: pp
+    function gY(YY) {
+      return YY && YY.__esModule ? YY : {
+        default: YY
       }
     }
 
-    function np(pp, op, gp, Zp) {
-      if ("a" === gp && !Zp) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof op ? pp !== op || !Zp : !op.has(pp)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === gp ? Zp : "a" === gp ? Zp.call(pp) : Zp ? Zp.value : op.get(pp)
+    function zY(YY, QY, bY, lY) {
+      if ("a" === bY && !lY) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof QY ? YY !== QY || !lY : !QY.has(YY)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === bY ? lY : "a" === bY ? lY.call(YY) : lY ? lY.value : QY.get(YY)
     }
 
-    function Xp(pp, op, gp, Zp, Tp) {
-      if ("m" === Zp) throw new TypeError("Private method is not writable");
-      if ("a" === Zp && !Tp) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof op ? pp !== op || !Tp : !op.has(pp)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === Zp ? Tp.call(pp, gp) : Tp ? Tp.value = gp : op.set(pp, gp), gp
+    function iY(YY, QY, bY, lY, HY) {
+      if ("m" === lY) throw new TypeError("Private method is not writable");
+      if ("a" === lY && !HY) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof QY ? YY !== QY || !HY : !QY.has(YY)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === lY ? HY.call(YY, bY) : HY ? HY.value = bY : QY.set(YY, bY), bY
     }
 
-    function mp(pp, op) {
-      if (null === op || "object" !== typeof op && "function" !== typeof op) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof pp ? op === pp : pp.has(op)
+    function uY(YY, QY) {
+      if (null === QY || "object" !== typeof QY && "function" !== typeof QY) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof YY ? QY === YY : YY.has(QY)
     }
 
-    function Wp(pp, op, gp) {
-      if (null !== op && void 0 !== op) {
-        if ("object" !== typeof op && "function" !== typeof op) throw new TypeError("Object expected.");
-        var Zp, Tp;
-        if (gp) {
+    function OY(YY, QY, bY) {
+      if (null !== QY && void 0 !== QY) {
+        if ("object" !== typeof QY && "function" !== typeof QY) throw new TypeError("Object expected.");
+        var lY, HY;
+        if (bY) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          Zp = op[Symbol.asyncDispose]
+          lY = QY[Symbol.asyncDispose]
         }
-        if (void 0 === Zp) {
+        if (void 0 === lY) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          Zp = op[Symbol.dispose], gp && (Tp = Zp)
+          lY = QY[Symbol.dispose], bY && (HY = lY)
         }
-        if ("function" !== typeof Zp) throw new TypeError("Object not disposable.");
-        Tp && (Zp = function() {
+        if ("function" !== typeof lY) throw new TypeError("Object not disposable.");
+        HY && (lY = function() {
           try {
-            Tp.call(this)
-          } catch (pp) {
-            return Promise.reject(pp)
+            HY.call(this)
+          } catch (YY) {
+            return Promise.reject(YY)
           }
-        }), pp.stack.push({
-          value: op,
-          dispose: Zp,
-          async: gp
+        }), YY.stack.push({
+          value: QY,
+          dispose: lY,
+          async: bY
         })
-      } else gp && pp.stack.push({
+      } else bY && YY.stack.push({
         async: !0
       });
-      return op
+      return QY
     }
-    var cp = "function" === typeof SuppressedError ? SuppressedError : function(pp, op, gp) {
-      var Zp = new Error(gp);
-      return Zp.name = "SuppressedError", Zp.error = pp, Zp.suppressed = op, Zp
+    var WY = "function" === typeof SuppressedError ? SuppressedError : function(YY, QY, bY) {
+      var lY = new Error(bY);
+      return lY.name = "SuppressedError", lY.error = YY, lY.suppressed = QY, lY
     };
 
-    function Gp(pp) {
-      function op(op) {
-        pp.error = pp.hasError ? new cp(op, pp.error, "An error was suppressed during disposal.") : op, pp.hasError = !0
+    function tY(YY) {
+      function QY(QY) {
+        YY.error = YY.hasError ? new WY(QY, YY.error, "An error was suppressed during disposal.") : QY, YY.hasError = !0
       }
-      var gp, Zp = 0;
-      return function Tp() {
-        for (; gp = pp.stack.pop();) try {
-          if (!gp.async && 1 === Zp) return Zp = 0, pp.stack.push(gp), Promise.resolve().then(Tp);
-          if (gp.dispose) {
-            var zp = gp.dispose.call(gp.value);
-            if (gp.async) return Zp |= 2, Promise.resolve(zp).then(Tp, (function(pp) {
-              return op(pp), Tp()
+      var bY, lY = 0;
+      return function HY() {
+        for (; bY = YY.stack.pop();) try {
+          if (!bY.async && 1 === lY) return lY = 0, YY.stack.push(bY), Promise.resolve().then(HY);
+          if (bY.dispose) {
+            var vY = bY.dispose.call(bY.value);
+            if (bY.async) return lY |= 2, Promise.resolve(vY).then(HY, (function(YY) {
+              return QY(YY), HY()
             }))
-          } else Zp |= 1
-        } catch (Op) {
-          op(Op)
+          } else lY |= 1
+        } catch (qY) {
+          QY(qY)
         }
-        if (1 === Zp) return pp.hasError ? Promise.reject(pp.error) : Promise.resolve();
-        if (pp.hasError) throw pp.error
+        if (1 === lY) return YY.hasError ? Promise.reject(YY.error) : Promise.resolve();
+        if (YY.hasError) throw YY.error
       }()
     }
 
-    function wp(pp, op) {
-      return "string" === typeof pp && /^\.\.?\//.test(pp) ? pp.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(pp, gp, Zp, Tp, zp) {
-        return gp ? op ? ".jsx" : ".js" : !Zp || Tp && zp ? Zp + Tp + "." + zp.toLowerCase() + "js" : pp
-      })) : pp
+    function EY(YY, QY) {
+      return "string" === typeof YY && /^\.\.?\//.test(YY) ? YY.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(YY, bY, lY, HY, vY) {
+        return bY ? QY ? ".jsx" : ".js" : !lY || HY && vY ? lY + HY + "." + vY.toLowerCase() + "js" : YY
+      })) : YY
     }
-    const Pp = {
-      __extends: Tp,
-      __assign: zp,
-      __rest: Op,
-      __decorate: Dp,
-      __param: ap,
-      __esDecorate: Bp,
-      __runInitializers: Ip,
-      __propKey: lp,
-      __setFunctionName: bp,
-      __metadata: jp,
-      __awaiter: qp,
-      __generator: Cp,
-      __createBinding: ip,
-      __exportStar: Up,
-      __values: rp,
-      __read: dp,
-      __spread: Vp,
-      __spreadArrays: vp,
-      __spreadArray: Sp,
-      __await: Rp,
-      __asyncGenerator: Fp,
-      __asyncDelegator: Ap,
-      __asyncValues: yp,
-      __makeTemplateObject: sp,
-      __importStar: kp,
-      __importDefault: Mp,
-      __classPrivateFieldGet: np,
-      __classPrivateFieldSet: Xp,
-      __classPrivateFieldIn: mp,
-      __addDisposableResource: Wp,
-      __disposeResources: Gp,
-      __rewriteRelativeImportExtension: wp
+    const UY = {
+      __extends: HY,
+      __assign: vY,
+      __rest: qY,
+      __decorate: BY,
+      __param: VY,
+      __esDecorate: yY,
+      __runInitializers: pY,
+      __propKey: ZY,
+      __setFunctionName: fY,
+      __metadata: CY,
+      __awaiter: oY,
+      __generator: FY,
+      __createBinding: xY,
+      __exportStar: KY,
+      __values: eY,
+      __read: DY,
+      __spread: GY,
+      __spreadArrays: AY,
+      __spreadArray: LY,
+      __await: mY,
+      __asyncGenerator: PY,
+      __asyncDelegator: rY,
+      __asyncValues: jY,
+      __makeTemplateObject: cY,
+      __importStar: dY,
+      __importDefault: gY,
+      __classPrivateFieldGet: zY,
+      __classPrivateFieldSet: iY,
+      __classPrivateFieldIn: uY,
+      __addDisposableResource: OY,
+      __disposeResources: tY,
+      __rewriteRelativeImportExtension: EY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

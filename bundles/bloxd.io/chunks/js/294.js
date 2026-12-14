@@ -1,223 +1,223 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  40627: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      rasterNametag: () => Op
+  40865: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      rasterNametag: () => qY
     });
-    var Zp = gp(40636),
-      Tp = gp(40642),
-      zp = gp(40728);
-    async function Op(pp) {
-      var op;
-      await zp.j.load();
-      const gp = {
-          name: pp.name,
+    var lY = bY(40873),
+      HY = bY(40878),
+      vY = bY(40951);
+    async function qY(YY) {
+      var QY;
+      await vY.j.load();
+      const bY = {
+          name: YY.name,
           info: null,
-          colour: null !== (op = pp.nameColour) && void 0 !== op ? op : "default",
-          ranks: pp.ranks,
+          colour: null !== (QY = YY.nameColour) && void 0 !== QY ? QY : "default",
+          ranks: YY.ranks,
           effects: [],
           health: null,
-          Wa: null,
+          GV: null,
           hideNameSeed: null,
-          player: !pp.isYou && void 0 === pp.relation
+          player: !YY.isYou && void 0 === YY.relation
         },
-        Op = document.createElement("canvas");
-      Op.getContext("2d", {
+        qY = document.createElement("canvas");
+      qY.getContext("2d", {
         willReadFrequently: !0
       });
-      const [Dp, ap] = (0, Tp.b)((0, Tp.d)(Zp.c.Nametag, gp), Op, !0);
-      return 0 === Dp || 0 === ap ? null : {
-        src: Op.toDataURL("image/png"),
-        width: Dp,
-        height: ap
+      const [BY, VY] = (0, HY.b)((0, HY.c)(lY.d.Nametag, bY), qY, !0);
+      return 0 === BY || 0 === VY ? null : {
+        src: qY.toDataURL("image/png"),
+        width: BY,
+        height: VY
       }
     }
   },
-  40594: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      capturePreviewPicture: () => Ap,
-      holdPreviewsLow: () => zp.e,
-      openLiveFigure: () => Fp,
-      pageRenderBackend: () => Vp.R,
-      rasterNametag: () => dp.rasterNametag,
-      yoursOnly: () => vp
+  40834: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      capturePreviewPicture: () => rY,
+      holdPreviewsLow: () => vY.f,
+      openLiveFigure: () => PY,
+      pageRenderBackend: () => GY.M,
+      rasterNametag: () => DY.rasterNametag,
+      yoursOnly: () => AY
     });
-    var Zp = gp(38399),
-      Tp = gp(38382),
-      zp = gp(40600),
-      Op = gp(40606),
-      Dp = gp(5498),
-      ap = gp(6216);
-    var Bp = gp(40615),
-      Ip = gp(40619);
-    const lp = 16,
-      bp = 40;
-    let jp = null;
+    var lY = bY(38525),
+      HY = bY(38514),
+      vY = bY(40842),
+      qY = bY(40844),
+      BY = bY(5383),
+      VY = bY(6121);
+    var yY = bY(40847),
+      pY = bY(40856);
+    const ZY = 16,
+      fY = 40;
+    let CY = null;
 
-    function qp(pp, op) {
+    function oY(YY, QY) {
       let {
-        canvas: gp,
-        x: Zp,
-        width: Tp
-      } = pp;
-      if (0 === Tp || 0 === gp.height) return null;
-      if (jp ??= document.createElement("canvas").getContext("2d", {
+        canvas: bY,
+        x: lY,
+        width: HY
+      } = YY;
+      if (0 === HY || 0 === bY.height) return null;
+      if (CY ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === jp) return null;
-      const zp = jp.canvas;
-      zp.height = Math.min(gp.height, op), zp.width = Math.max(1, Math.round(Tp * zp.height / gp.height));
-      const Op = jp;
-      return Op.imageSmoothingQuality = "high", Op.drawImage(gp, Zp, 0, Tp, gp.height, 0, 0, zp.width, zp.height), {
-        cols: zp.width,
-        rows: zp.height,
-        pixels: Op.getImageData(0, 0, zp.width, zp.height).data
+        }), null === CY) return null;
+      const vY = CY.canvas;
+      vY.height = Math.min(bY.height, QY), vY.width = Math.max(1, Math.round(HY * vY.height / bY.height));
+      const qY = CY;
+      return qY.imageSmoothingQuality = "high", qY.drawImage(bY, lY, 0, HY, bY.height, 0, 0, vY.width, vY.height), {
+        cols: vY.width,
+        rows: vY.height,
+        pixels: qY.getImageData(0, 0, vY.width, vY.height).data
       }
     }
-    var Cp = gp(812),
-      ip = gp(4494);
-    const Up = 30,
-      rp = 1e4;
-    var dp = gp(40627),
-      Vp = gp(40776);
-    const vp = !1,
-      Sp = {
+    var FY = bY(769),
+      xY = bY(4447);
+    const KY = 30,
+      eY = 1e4;
+    var DY = bY(40865),
+      GY = bY(40987);
+    const AY = !1,
+      LY = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: zp.v
+        skip: vY.z
       },
-      Rp = Op.d * ap.g / ap.c;
+      mY = qY.e * VY.e / VY.b;
 
-    function Fp(pp, op, gp, ap) {
-      const jp = Tp.j.openCharacter(pp, "player");
-      let dp = !1,
-        Vp = !1,
-        vp = null,
-        Fp = {
-          alpha: Zp.c.player.yaw,
-          beta: Zp.c.player.pitch
+    function PY(YY, QY, bY, VY) {
+      const CY = HY.f.openCharacter(YY, "player");
+      let DY = !1,
+        GY = !1,
+        AY = null,
+        PY = {
+          alpha: lY.b.player.yaw,
+          beta: lY.b.player.pitch
         };
-      let Ap = null,
-        yp = null;
-      const sp = async () => {
-        const pp = jp.dev.canvas(),
-          op = await (Zp = () => pp.isConnected && function(pp) {
-            const op = qp((0, Bp.b)(pp), lp);
-            return null !== op && (0, Ip.b)(op.pixels)
-          }(pp), Tp = zp.c, Op = () => !dp && jp.isReady(), Dp = Sp, new Promise((pp => {
-            let op = Number.NEGATIVE_INFINITY;
-            const gp = () => {
-              Tp((() => {
+      let rY = null,
+        jY = null;
+      const cY = async () => {
+        const YY = CY.dev.canvas(),
+          QY = await (lY = () => YY.isConnected && function(YY) {
+            const QY = oY((0, yY.e)(YY), ZY);
+            return null !== QY && (0, pY.b)(QY.pixels)
+          }(YY), HY = vY.b, qY = () => !DY && CY.isReady(), BY = LY, new Promise((YY => {
+            let QY = Number.NEGATIVE_INFINITY;
+            const bY = () => {
+              HY((() => {
                 try {
-                  if (!Op()) return void pp(!1);
-                  if (Dp.skip()) return void pp(!0);
-                  const Tp = Dp.now();
-                  if (Tp - op >= Dp.minGapMs && (op = Tp, Zp())) return void pp(!0);
-                  gp()
-                } catch (Tp) {
-                  console.warn("[loading-character] couldn't read a figure's frame", Tp), pp(!1)
+                  if (!qY()) return void YY(!1);
+                  if (BY.skip()) return void YY(!0);
+                  const HY = BY.now();
+                  if (HY - QY >= BY.minGapMs && (QY = HY, lY())) return void YY(!0);
+                  bY()
+                } catch (HY) {
+                  console.warn("[loading-character] couldn't read a figure's frame", HY), YY(!1)
                 }
               }))
             };
-            gp()
+            bY()
           })));
-        var Zp, Tp, Op, Dp;
-        return !op || dp || Vp || (Vp = !0, gp(!0)), op
+        var lY, HY, qY, BY;
+        return !QY || DY || GY || (GY = !0, bY(!0)), QY
       };
-      return jp.ready.then((() => !dp && function(pp, op, gp) {
-        for (const Op of Cp.n) {
-          var Zp;
-          pp.setCosmetic(Op, null !== (Zp = op.cosmetics[Op]) && void 0 !== Zp ? Zp : (0, ip.c)(Op))
+      return CY.ready.then((() => !DY && function(YY, QY, bY) {
+        for (const qY of FY.q) {
+          var lY;
+          YY.setCosmetic(qY, null !== (lY = QY.cosmetics[qY]) && void 0 !== lY ? lY : (0, xY.e)(qY))
         }
-        const Tp = Promise.all(Cp.n.map((op => pp.untilDrawn(op)))).then((() => !0)),
-          zp = new Promise((pp => {
+        const HY = Promise.all(FY.q.map((QY => YY.untilDrawn(QY)))).then((() => !0)),
+          vY = new Promise((YY => {
             setTimeout((() => {
-              gp((() => {
-                pp(!1)
+              bY((() => {
+                YY(!1)
               }))
-            }), rp)
+            }), eY)
           }));
-        return Promise.race([Tp, zp])
-      }(jp, op, zp.c))).then((async pp => {
-        if (!dp && jp.isReady() && await sp() && pp) return (0, Bp.c)(jp.dev.canvas(), (() => !dp && jp.isReady()), ap, Up)
-      })).catch((pp => {
-        console.warn("[loading-character] a figure couldn't draw", pp)
+        return Promise.race([HY, vY])
+      }(CY, QY, vY.b))).then((async YY => {
+        if (!DY && CY.isReady() && await cY() && YY) return (0, yY.h)(CY.dev.canvas(), (() => !DY && CY.isReady()), VY, KY)
+      })).catch((YY => {
+        console.warn("[loading-character] a figure couldn't draw", YY)
       })), {
-        resize: (pp, op) => {
-          const Zp = (0, Op.g)(pp, op, window.devicePixelRatio, void 0, Rp),
-            Tp = null !== vp && (vp[0] !== Zp[0] || vp[1] !== Zp[1]);
-          vp = Zp, jp.resize(pp, op, Rp), Tp && Vp && (Vp = !1, gp(!1), sp())
+        resize: (YY, QY) => {
+          const lY = (0, qY.f)(YY, QY, window.devicePixelRatio, void 0, mY),
+            HY = null !== AY && (AY[0] !== lY[0] || AY[1] !== lY[1]);
+          AY = lY, CY.resize(YY, QY, mY), HY && GY && (GY = !1, bY(!1), cY())
         },
-        turn: (pp, op) => {
-          !dp && jp.isReady() && ((pp, op) => {
-            Fp = (0, Dp.j)(Fp, pp, op), jp.setOrbit({
-              yaw: Fp.alpha,
-              pitch: Fp.beta
+        turn: (YY, QY) => {
+          !DY && CY.isReady() && ((YY, QY) => {
+            PY = (0, BY.i)(PY, YY, QY), CY.setOrbit({
+              yaw: PY.alpha,
+              pitch: PY.beta
             })
-          })(pp, op)
+          })(YY, QY)
         },
         readHitMask: () => {
-          var pp;
-          null === (pp = yp) || void 0 === pp || pp();
-          const op = pp => {
-            yp = (0, zp.c)((() => {
-              yp = null;
-              const gp = jp.dev.canvas(),
-                Zp = !dp && jp.isReady() && gp.isConnected ? function(pp) {
-                  const op = qp({
-                    canvas: pp,
+          var YY;
+          null === (YY = jY) || void 0 === YY || YY();
+          const QY = YY => {
+            jY = (0, vY.b)((() => {
+              jY = null;
+              const bY = CY.dev.canvas(),
+                lY = !DY && CY.isReady() && bY.isConnected ? function(YY) {
+                  const QY = oY({
+                    canvas: YY,
                     x: 0,
-                    width: pp.width
-                  }, bp);
-                  if (null === op || !(0, Ip.b)(op.pixels)) return null;
-                  const gp = new Uint8Array(op.cols * op.rows);
-                  for (let Zp = 0; Zp < gp.length; Zp++) gp[Zp] = 0 !== op.pixels[4 * Zp + 3] ? 1 : 0;
+                    width: YY.width
+                  }, fY);
+                  if (null === QY || !(0, pY.b)(QY.pixels)) return null;
+                  const bY = new Uint8Array(QY.cols * QY.rows);
+                  for (let lY = 0; lY < bY.length; lY++) bY[lY] = 0 !== QY.pixels[4 * lY + 3] ? 1 : 0;
                   return {
-                    cols: op.cols,
-                    rows: op.rows,
-                    drawn: gp
+                    cols: QY.cols,
+                    rows: QY.rows,
+                    drawn: bY
                   }
-                }(gp) : null;
-              null !== Zp ? Ap = Zp : pp > 1 && !dp && op(pp - 1)
+                }(bY) : null;
+              null !== lY ? rY = lY : YY > 1 && !DY && QY(YY - 1)
             }))
           };
-          op(Up)
+          QY(KY)
         },
-        hitMask: () => Ap,
+        hitMask: () => rY,
         close: () => {
-          var pp;
-          dp = !0, null === (pp = yp) || void 0 === pp || pp(), jp.close()
+          var YY;
+          DY = !0, null === (YY = jY) || void 0 === YY || YY(), CY.close()
         }
       }
     }
 
-    function Ap(pp, op) {
-      return new Promise((gp => {
-        const Zp = Tp => {
-          (0, zp.c)((() => {
-            if (!op()) return void gp(null);
-            const zp = pp.isConnected ? (0, Bp.g)((0, Bp.b)(pp)) : null;
-            null !== zp || Tp <= 1 || !pp.isConnected ? gp(zp) : Zp(Tp - 1)
+    function rY(YY, QY) {
+      return new Promise((bY => {
+        const lY = HY => {
+          (0, vY.b)((() => {
+            if (!QY()) return void bY(null);
+            const vY = YY.isConnected ? (0, yY.l)((0, yY.e)(YY)) : null;
+            null !== vY || HY <= 1 || !YY.isConnected ? bY(vY) : lY(HY - 1)
           }))
         };
-        Zp(Up)
+        lY(KY)
       }))
     }
   },
-  40606: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      g: () => zp
+  40844: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY,
+      f: () => vY
     });
-    const Zp = 4e5,
-      Tp = 2;
+    const lY = 4e5,
+      HY = 2;
 
-    function zp(pp, op, gp) {
-      let [zp, Op] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [pp, op], Dp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Zp, ap = Math.min(Number.isFinite(gp) && gp > 0 ? gp : 1, Tp);
-      const Bp = Math.max(0, zp, pp) * Math.max(0, Op, op) * ap * ap;
-      return Bp > Dp && (ap *= Math.sqrt(Dp / Bp)), [Math.max(1, Math.floor(Math.max(0, pp) * ap)), Math.max(1, Math.floor(Math.max(0, op) * ap))]
+    function vY(YY, QY, bY) {
+      let [vY, qY] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [YY, QY], BY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lY, VY = Math.min(Number.isFinite(bY) && bY > 0 ? bY : 1, HY);
+      const yY = Math.max(0, vY, YY) * Math.max(0, qY, QY) * VY * VY;
+      return yY > BY && (VY *= Math.sqrt(BY / yY)), [Math.max(1, Math.floor(Math.max(0, YY) * VY)), Math.max(1, Math.floor(Math.max(0, QY) * VY))]
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

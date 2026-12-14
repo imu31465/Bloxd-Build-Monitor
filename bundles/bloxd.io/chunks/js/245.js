@@ -1,164 +1,164 @@
 export const id = 245;
 export const ids = [245];
 export const modules = {
-  12340: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      LegacyTouchCodeEditorIcon: () => Up,
-      LegacyTouchMenusRightOfCamera: () => ip
+  12529: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      LegacyTouchCodeEditorIcon: () => KY,
+      LegacyTouchMenusRightOfCamera: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(1401),
-      Dp = gp(20),
-      ap = gp(2819),
-      Bp = gp(4227),
-      Ip = gp(4291),
-      lp = gp(4338),
-      bp = gp(4344),
-      jp = gp(12344),
-      qp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(1393),
+      BY = bY(18),
+      VY = bY(2743),
+      yY = bY(4141),
+      pY = bY(4217),
+      ZY = bY(4283),
+      fY = bY(4293),
+      CY = bY(12532),
+      oY = bY(1418);
 
-    function Cp(pp) {
+    function FY(YY) {
       let {
-        menuIcon: op
-      } = pp;
-      return (0, qp.jsx)(Bp.e, {
-        menuIcon: op,
+        menuIcon: QY
+      } = YY;
+      return (0, oY.jsx)(yY.d, {
+        menuIcon: QY,
         className: "TopRightIcon"
       })
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        placed: op,
-        column: gp,
-        movedKey: Tp
-      } = pp;
-      const [ip, Up] = (0, Zp.useState)(!1), rp = (0, Op.j)(), dp = (0, Ip.gb)().hudLayouts.portrait, Vp = (0, jp.b)(), vp = (0, jp.d)(), Sp = (0, lp.P)(dp, vp.map((pp => pp.hudId))), Rp = vp.filter((pp => Sp.inTray.includes(pp.hudId))), Fp = vp.filter((pp => Sp.outOfTray.includes(pp.hudId)));
-      (0, Zp.useLayoutEffect)((() => {
-        Up(!1)
-      }), [gp, rp]);
-      const Ap = vp.map((pp => pp.hudId)).join();
-      (0, Zp.useLayoutEffect)((() => {
-        if ("" !== Tp) return Dp.e.Zl(bp.u), () => {
-          Dp.e.Zl(bp.u)
+        placed: QY,
+        column: bY,
+        movedKey: HY
+      } = YY;
+      const [xY, KY] = (0, lY.useState)(!1), eY = (0, qY.j)(), DY = (0, pY.ab)().hudLayouts.portrait, GY = (0, CY.c)(), AY = (0, CY.g)(), LY = (0, ZY.C)(DY, AY.map((YY => YY.hudId))), mY = AY.filter((YY => LY.inTray.includes(YY.hudId))), PY = AY.filter((YY => LY.outOfTray.includes(YY.hudId)));
+      (0, lY.useLayoutEffect)((() => {
+        KY(!1)
+      }), [bY, eY]);
+      const rY = AY.map((YY => YY.hudId)).join();
+      (0, lY.useLayoutEffect)((() => {
+        if ("" !== HY) return BY.n.Rp(fY.x), () => {
+          BY.n.Rp(fY.x)
         }
-      }), [Tp, Ap, gp]);
-      const yp = pp => gp => (0, qp.jsx)(Bp.e, {
-          menuIcon: gp,
-          className: zp()("TopRightIcon", bp.o[gp.hudId], pp),
-          showPress: !(0, lp.H)(gp.hudId, op.hudElements[gp.hudId])
-        }, gp.id),
-        sp = yp(),
-        Jp = yp("OutOfTray");
-      return (0, qp.jsxs)(qp.Fragment, {
-        children: [!gp && [...vp].reverse().map(sp), gp && vp.length > 0 && (0, qp.jsxs)("div", {
-          className: zp()("TopRightIcon TopRightTrayToggle", {
-            Open: ip && "filled" === Sp.state,
-            Empty: "empty" === Sp.state,
-            [lp.o]: "gone" === Sp.state
+      }), [HY, rY, bY]);
+      const jY = YY => bY => (0, oY.jsx)(yY.d, {
+          menuIcon: bY,
+          className: vY()("TopRightIcon", fY.q[bY.hudId], YY),
+          showPress: !(0, ZY.u)(bY.hudId, QY.hudElements[bY.hudId])
+        }, bY.id),
+        cY = jY(),
+        hY = jY("OutOfTray");
+      return (0, oY.jsxs)(oY.Fragment, {
+        children: [!bY && [...AY].reverse().map(cY), bY && AY.length > 0 && (0, oY.jsxs)("div", {
+          className: vY()("TopRightIcon TopRightTrayToggle", {
+            Open: xY && "filled" === LY.state,
+            Empty: "empty" === LY.state,
+            [ZY.i]: "gone" === LY.state
           }),
-          children: [(0, qp.jsx)(ap.b, {
+          children: [(0, oY.jsx)(VY.c, {
             icon: "ellipsis",
             touchPressOn: "pointerup",
             onClick: () => {
-              Up(!ip)
+              KY(!xY)
             }
-          }), ip && "filled" === Sp.state && (0, qp.jsx)("div", {
+          }), xY && "filled" === LY.state && (0, oY.jsx)("div", {
             className: "TopRightTray",
-            children: Rp.map(sp)
+            children: mY.map(cY)
           })]
-        }), gp && Fp.map(Jp), Vp.rightOfCamera && (0, qp.jsx)(Cp, {
-          menuIcon: Vp.rightOfCamera
+        }), bY && PY.map(hY), GY.rightOfCamera && (0, oY.jsx)(FY, {
+          menuIcon: GY.rightOfCamera
         })]
       })
     }
 
-    function Up() {
+    function KY() {
       const {
-        leftEnd: pp
-      } = (0, jp.b)();
-      return pp && (0, qp.jsx)(Cp, {
-        menuIcon: pp
+        leftEnd: YY
+      } = (0, CY.c)();
+      return YY && (0, oY.jsx)(FY, {
+        menuIcon: YY
       })
     }
   },
-  12344: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Sp,
-      d: () => Vp,
-      h: () => vp
+  12532: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => LY,
+      g: () => GY,
+      i: () => AY
     });
-    var Zp = gp(2611),
-      Tp = gp(2670),
-      zp = gp(4286),
-      Op = gp(4232),
-      Dp = gp(4291),
-      ap = gp(4338),
-      Bp = gp(4227),
-      Ip = gp(4253),
-      lp = gp(4239),
-      bp = gp(4289);
-    const jp = {
-        ...Bp.t,
+    var lY = bY(2547),
+      HY = bY(2596),
+      vY = bY(4210),
+      qY = bY(4148),
+      BY = bY(4217),
+      VY = bY(4283),
+      yY = bY(4141),
+      pY = bY(4179),
+      ZY = bY(4158),
+      fY = bY(4214);
+    const CY = {
+        ...yY.x,
         hudId: "tasks"
       },
-      qp = {
-        ...Bp.f,
+      oY = {
+        ...yY.h,
         hudId: "cosmetics"
       },
-      Cp = {
-        ...Bp.n,
+      FY = {
+        ...yY.r,
         hudId: "scoreboard"
       },
-      ip = {
-        ...Bp.h,
+      xY = {
+        ...yY.l,
         hudId: "emotes"
       },
-      Up = {
-        ...Bp.k,
+      KY = {
+        ...yY.o,
         hudId: "invite"
       },
-      rp = {
-        ...Bp.C,
+      eY = {
+        ...yY.E,
         hudId: "invite"
       },
-      dp = {
+      DY = {
         id: "CodeEditor",
         icon: "code",
         noaAction: null,
         open: () => {
-          (0, Op.m)(Zp.gameBridge.lookup("localPos", null), "touch_button")
+          (0, qY.k)(lY.gameBridge.lookup("localPos", null), "touch_button")
         }
       };
 
-    function Vp() {
-      return function(pp, op) {
-        const gp = [...pp, ...op];
-        return (0, ap.N)(Dp.E).flatMap((pp => gp.filter((op => op.hudId === pp))))
+    function GY() {
+      return function(YY, QY) {
+        const bY = [...YY, ...QY];
+        return (0, VY.B)(BY.B).flatMap((YY => bY.filter((QY => QY.hudId === YY))))
       }(function() {
-        const pp = !!(0, lp.h)("canCustomiseChar"),
-          op = [];
-        return (0, Bp.y)() && op.push(jp), pp && op.push(qp), op.push(Cp, ip), op
+        const YY = !!(0, ZY.k)("canCustomiseChar"),
+          QY = [];
+        return (0, yY.B)() && QY.push(CY), YY && QY.push(oY), QY.push(FY, xY), QY
       }(), function() {
-        const pp = (0, Tp.h)("connectedGame", bp.b);
-        return (0, zp.b)() ? [Up] : pp ? [rp] : []
+        const YY = (0, HY.h)("connectedGame", fY.d);
+        return (0, vY.e)() ? [KY] : YY ? [eY] : []
       }())
     }
 
-    function vp() {
-      const pp = Vp();
-      return Dp.E.filter((op => !ap.s.has(op) || pp.some((pp => pp.hudId === op))))
+    function AY() {
+      const YY = GY();
+      return BY.B.filter((QY => !VY.k.has(QY) || YY.some((YY => YY.hudId === QY))))
     }
 
-    function Sp() {
+    function LY() {
       return {
-        rightOfCamera: (0, Ip.e)() ? Bp.q : null,
-        leftEnd: null === (0, Bp.x)() ? null : dp
+        rightOfCamera: (0, pY.b)() ? yY.t : null,
+        leftEnd: null === (0, yY.A)() ? null : DY
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

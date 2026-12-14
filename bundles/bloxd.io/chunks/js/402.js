@@ -1,19 +1,19 @@
 export const id = 402;
 export const ids = [402];
 export const modules = {
-  66126: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      passPixelShaderWGSL: () => Op
+  66430: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      passPixelShaderWGSL: () => qY
     });
-    var Zp = gp(42170);
-    const Tp = "passPixelShader",
-      zp = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    Zp.d.ShadersStoreWGSL[Tp] || (Zp.d.ShadersStoreWGSL[Tp] = zp);
-    const Op = {
-      name: Tp,
-      shader: zp
+    var lY = bY(42448);
+    const HY = "passPixelShader",
+      vY = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    lY.c.ShadersStoreWGSL[HY] || (lY.c.ShadersStoreWGSL[HY] = vY);
+    const qY = {
+      name: HY,
+      shader: vY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,338 +1,338 @@
 export const id = 300;
 export const ids = [300];
 export const modules = {
-  42956: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Zp,
-      d: () => Tp
+  43204: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY,
+      d: () => HY
     });
-    const Zp = "The world isn't loaded, so no blocks can be seen.",
-      Tp = "The world isn't loaded, so nothing in it can be seen."
+    const lY = "The world isn't loaded, so no blocks can be seen.",
+      HY = "The world isn't loaded, so nothing in it can be seen."
   },
-  42897: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Cp,
-      e: () => dp,
-      g: () => rp,
-      j: () => ip
+  43160: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => FY,
+      g: () => DY,
+      j: () => eY,
+      m: () => xY
     });
-    var Zp = gp(20),
-      Tp = gp(42906),
-      zp = gp(40925),
-      Op = gp(42912),
-      Dp = gp(42892),
-      ap = gp(42921),
-      Bp = gp(42936);
+    var lY = bY(18),
+      HY = bY(43167),
+      vY = bY(41137),
+      qY = bY(43171),
+      BY = bY(43156),
+      VY = bY(43175),
+      yY = bY(43187);
 
-    function Ip(pp) {
-      var op, gp;
-      const Zp = (0, zp.h)();
-      return Zp ? null === (op = (0, Tp.b)(Zp.api, pp[0], pp[1], pp[2])) || void 0 === op || null === (gp = op.persisted) || void 0 === gp ? void 0 : gp.shared : void 0
+    function pY(YY) {
+      var QY, bY;
+      const lY = (0, vY.i)();
+      return lY ? null === (QY = (0, HY.d)(lY.api, YY[0], YY[1], YY[2])) || void 0 === QY || null === (bY = QY.persisted) || void 0 === bY ? void 0 : bY.shared : void 0
     }
 
-    function lp(pp) {
-      return `${pp[0]},${pp[1]},${pp[2]}`
+    function ZY(YY) {
+      return `${YY[0]},${YY[1]},${YY[2]}`
     }
-    const bp = new Map;
-    let jp = null,
-      qp = 0;
+    const fY = new Map;
+    let CY = null,
+      oY = 0;
 
-    function Cp() {
-      return qp
+    function FY() {
+      return oY
     }
 
-    function ip(pp) {
-      const op = null !== jp && jp.key === lp(pp.pos) ? jp.type : null;
-      if (null === op) return pp;
-      let gp = null;
-      if ("Iron" === op) {
+    function xY(YY) {
+      const QY = null !== CY && CY.key === ZY(YY.pos) ? CY.type : null;
+      if (null === QY) return YY;
+      let bY = null;
+      if ("Iron" === QY) {
         const {
-          cachedPasskey: op,
-          ...Zp
-        } = Up(pp.pos);
-        gp = {
-          Ga: null !== op && void 0 !== op ? op : [0, 0, 0, 0],
-          ...Zp
+          cachedPasskey: QY,
+          ...lY
+        } = KY(YY.pos);
+        bY = {
+          LV: null !== QY && void 0 !== QY ? QY : [0, 0, 0, 0],
+          ...lY
         }
       }
       return {
-        ...pp,
-        type: op,
-        ironChest: gp
+        ...YY,
+        type: QY,
+        ironChest: bY
       }
     }
 
-    function Up(pp) {
-      const op = Ip(pp),
-        gp = null === op || void 0 === op ? void 0 : op.ownerDbId,
-        Zp = function(pp) {
-          var op;
-          let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ip(pp);
-          const Zp = lp(pp),
-            Tp = bp.get(Zp);
-          return Tp ? Tp.lastOpened < (null !== (op = null === gp || void 0 === gp ? void 0 : gp.passkeyLastUpdated) && void 0 !== op ? op : 0) ? (bp.delete(Zp), null) : [...Tp.Ga] : null
-        }(pp, op);
-      return void 0 === gp ? {
-        cachedPasskey: Zp
+    function KY(YY) {
+      const QY = pY(YY),
+        bY = null === QY || void 0 === QY ? void 0 : QY.ownerDbId,
+        lY = function(YY) {
+          var QY;
+          let bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pY(YY);
+          const lY = ZY(YY),
+            HY = fY.get(lY);
+          return HY ? HY.lastOpened < (null !== (QY = null === bY || void 0 === bY ? void 0 : bY.passkeyLastUpdated) && void 0 !== QY ? QY : 0) ? (fY.delete(lY), null) : [...HY.LV] : null
+        }(YY, QY);
+      return void 0 === bY ? {
+        cachedPasskey: lY
       } : {
-        ownerDbId: gp,
-        cachedPasskey: Zp
+        ownerDbId: bY,
+        cachedPasskey: lY
       }
-    }(0, Bp.l)(Op.d, (pp => {
-      const op = (0, ap.f)(Op.d, pp);
-      if (!(0, ap.e)(op) || op.yg) return;
-      if (qp++, !op.vg || null === op.Fg) return void(jp = null);
-      const gp = lp(op.Fg);
-      jp = {
-        key: gp,
-        type: op.Rg
-      }, null !== op.Ag && bp.set(gp, {
-        Ga: [...op.Ag],
+    }(0, yY.k)(qY.d, (YY => {
+      const QY = (0, VY.d)(qY.d, YY);
+      if (!(0, VY.b)(QY) || QY.Fb) return;
+      if (oY++, !QY.pb || null === QY.Cb) return void(CY = null);
+      const bY = ZY(QY.Cb);
+      CY = {
+        key: bY,
+        type: QY.fb
+      }, null !== QY.ob && fY.set(bY, {
+        LV: [...QY.ob],
         lastOpened: Date.now()
       })
-    })), (0, Bp.f)((() => {
-      bp.clear(), jp = null, qp++
-    })), (0, Bp.h)((() => {
-      Zp.e.Zl("gameConnectionResumed"), null !== jp && (jp = null, qp++, Zp.e.Zl("chestToggleFromServer", !1, !0))
+    })), (0, yY.f)((() => {
+      fY.clear(), CY = null, oY++
+    })), (0, yY.i)((() => {
+      lY.n.Rp("gameConnectionResumed"), null !== CY && (CY = null, oY++, lY.n.Rp("chestToggleFromServer", !1, !0))
     }));
-    const rp = {
+    const eY = {
         boardEditRequested: {
-          watch: pp => (0, Zp.f)("EditBoard", (op => {
+          watch: YY => (0, lY.p)("EditBoard", (QY => {
             let {
-              pos: gp
-            } = op;
-            if (null === gp) return void pp(null);
-            const Zp = (0, zp.h)(),
-              Tp = (0, zp.t)();
-            Zp && Tp && pp(Tp.readBoardToEdit(Zp.api, Zp.chunks, gp))
+              pos: bY
+            } = QY;
+            if (null === bY) return void YY(null);
+            const lY = (0, vY.i)(),
+              HY = (0, vY.q)();
+            lY && HY && YY(HY.readBoardToEdit(lY.api, lY.chunks, bY))
           }))
         },
         ironChestOpenRequested: {
-          watch: pp => (0, Zp.f)("OpenIronChest", (op => {
+          watch: YY => (0, lY.p)("OpenIronChest", (QY => {
             let {
-              pos: gp
-            } = op;
-            pp(function(pp) {
+              pos: bY
+            } = QY;
+            YY(function(YY) {
               return {
-                pos: pp,
-                ...Up(pp)
+                pos: YY,
+                ...KY(YY)
               }
-            }(gp))
+            }(bY))
           }))
         }
       },
-      dp = {
-        writeOnBoard(pp) {
-          var op;
+      DY = {
+        writeOnBoard(YY) {
+          var QY;
           let {
-            pos: gp,
-            text: Zp,
-            nD: Tp,
-            textSize: Op
-          } = pp;
-          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateBoard, (0, Dp.$)({
-            kD: gp,
-            MD: Zp,
-            nD: Tp,
-            XD: Op
+            pos: bY,
+            text: lY,
+            eB: HY,
+            textSize: qY
+          } = YY;
+          null === (QY = (0, vY.i)()) || void 0 === QY || QY.send(BY.c.UpdateBoard, (0, BY.$)({
+            FB: bY,
+            xB: lY,
+            eB: HY,
+            DB: qY
           }))
         },
-        writeBook(pp) {
-          var op;
+        writeBook(YY) {
+          var QY;
           let {
-            pages: gp,
-            title: Zp,
-            published: Tp
-          } = pp;
-          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateBook, (0, Dp.ab)({
-            oB: gp,
-            gB: Zp,
-            ZB: Tp
+            pages: bY,
+            title: lY,
+            published: HY
+          } = YY;
+          null === (QY = (0, vY.i)()) || void 0 === QY || QY.send(BY.c.UpdateBook, (0, BY.ab)({
+            EV: bY,
+            NV: lY,
+            IV: HY
           }))
         },
-        writeNameTag(pp) {
-          var op;
-          null === (op = (0, zp.h)()) || void 0 === op || op.send(Dp.c.UpdateNameTag, pp)
+        writeNameTag(YY) {
+          var QY;
+          null === (QY = (0, vY.i)()) || void 0 === QY || QY.send(BY.c.UpdateNameTag, YY)
         },
-        setCustomLobbyBlock(pp) {
+        setCustomLobbyBlock(YY) {
           let {
-            pos: op,
-            blockName: gp
-          } = pp;
-          const Zp = (0, zp.t)(),
-            Tp = (0, zp.h)();
-          Zp && Tp && Tp.send(Dp.c.SetCustomLobbyBlock, (0, Dp.M)({
-            SO: Zp.blockIdOf(gp),
-            vO: op
+            pos: QY,
+            blockName: bY
+          } = YY;
+          const lY = (0, vY.q)(),
+            HY = (0, vY.i)();
+          lY && HY && HY.send(BY.c.SetCustomLobbyBlock, (0, BY.N)({
+            yq: lY.blockIdOf(bY),
+            Vq: QY
           }))
         }
       }
   },
-  42942: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => lp,
-      f: () => Op,
-      j: () => Ip
+  43192: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => ZY,
+      h: () => qY,
+      l: () => pY
     });
-    var Zp = gp(42882),
-      Tp = gp(7407),
-      zp = gp(40925);
+    var lY = bY(43147),
+      HY = bY(7443),
+      vY = bY(41137);
 
-    function Op() {
-      var pp;
-      const op = null === (pp = (0, zp.h)()) || void 0 === pp ? void 0 : pp.api.localId;
-      return void 0 === op || op === Zp.Sc ? null : String(op)
+    function qY() {
+      var YY;
+      const QY = null === (YY = (0, vY.i)()) || void 0 === YY ? void 0 : YY.api.localId;
+      return void 0 === QY || QY === lY.gd ? null : String(QY)
     }
-    const Dp = new Set;
-    let ap = null;
+    const BY = new Set;
+    let VY = null;
 
-    function Bp() {
-      const pp = (0, zp.h)();
-      if (null === pp) return;
-      let op = null;
-      for (const Zp of Dp) try {
-        Zp.follow(pp)
-      } catch (gp) {
-        op ??= {
-          error: gp
+    function yY() {
+      const YY = (0, vY.i)();
+      if (null === YY) return;
+      let QY = null;
+      for (const lY of BY) try {
+        lY.follow(YY)
+      } catch (bY) {
+        QY ??= {
+          error: bY
         }
       }
-      if (null !== op) throw op.error
+      if (null !== QY) throw QY.error
     }
 
-    function Ip(pp) {
-      let op = null,
-        gp = null,
-        Zp = !1;
-      const Op = {
-        follow(Tp) {
-          if (Zp || Tp === op) return;
-          const zp = gp;
-          if (op = Tp, gp = null, null === zp || void 0 === zp || zp(), Zp) return;
-          const Op = pp(Tp);
-          Zp ? Op() : gp = Op
+    function pY(YY) {
+      let QY = null,
+        bY = null,
+        lY = !1;
+      const qY = {
+        follow(HY) {
+          if (lY || HY === QY) return;
+          const vY = bY;
+          if (QY = HY, bY = null, null === vY || void 0 === vY || vY(), lY) return;
+          const qY = YY(HY);
+          lY ? qY() : bY = qY
         }
       };
-      Dp.add(Op), ap ??= (0, Tp.v)(Bp);
-      const Ip = () => {
-          var pp;
-          (Zp = !0, Dp.delete(Op), 0 === Dp.size) && (null === (pp = ap) || void 0 === pp || pp(), ap = null);
-          const Tp = gp;
-          op = null, gp = null, null === Tp || void 0 === Tp || Tp()
+      BY.add(qY), VY ??= (0, HY.t)(yY);
+      const pY = () => {
+          var YY;
+          (lY = !0, BY.delete(qY), 0 === BY.size) && (null === (YY = VY) || void 0 === YY || YY(), VY = null);
+          const HY = bY;
+          QY = null, bY = null, null === HY || void 0 === HY || HY()
         },
-        lp = (0, zp.h)();
-      if (null !== lp) try {
-        Op.follow(lp)
-      } catch (bp) {
-        throw Ip(), bp
+        ZY = (0, vY.i)();
+      if (null !== ZY) try {
+        qY.follow(ZY)
+      } catch (fY) {
+        throw pY(), fY
       }
-      return Ip
+      return pY
     }
 
-    function lp(pp, op, gp) {
+    function ZY(YY, QY, bY) {
       return {
         current: () => {
-          const gp = (0, zp.h)();
-          return null === gp ? op : pp(gp)()
+          const bY = (0, vY.i)();
+          return null === bY ? QY : YY(bY)()
         },
-        watch: op => Ip((Zp => {
-          const Tp = pp(Zp);
-          let zp = Tp();
-          return op(zp), gp((() => {
-            const pp = Tp();
-            pp !== zp && (zp = pp, op(pp))
+        watch: QY => pY((lY => {
+          const HY = YY(lY);
+          let vY = HY();
+          return QY(vY), bY((() => {
+            const YY = HY();
+            YY !== vY && (vY = YY, QY(YY))
           }))
         }))
       }
     }
   },
-  42940: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp
+  43190: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => yY
     });
-    var Zp = gp(40925),
-      Tp = gp(42942),
-      zp = gp(42950);
+    var lY = bY(41137),
+      HY = bY(43192),
+      vY = bY(43195);
 
-    function Op() {
-      var pp, op;
-      return null !== (pp = null === (op = (0, Zp.h)()) || void 0 === op ? void 0 : op.itemBridgeSources) && void 0 !== pp ? pp : zp.e
+    function qY() {
+      var YY, QY;
+      return null !== (YY = null === (QY = (0, lY.i)()) || void 0 === QY ? void 0 : QY.itemBridgeSources) && void 0 !== YY ? YY : vY.d
     }
 
-    function Dp(pp) {
+    function BY(YY) {
       return {
-        current: () => Op().states[pp].current(),
-        watch: op => (0, Tp.j)((gp => {
-          const Zp = gp.itemBridgeSources.states[pp];
-          return op(Zp.current()), Zp.watch(op)
+        current: () => qY().states[YY].current(),
+        watch: QY => (0, HY.l)((bY => {
+          const lY = bY.itemBridgeSources.states[YY];
+          return QY(lY.current()), lY.watch(QY)
         }))
       }
     }
 
-    function ap(pp) {
+    function VY(YY) {
       return {
-        watch: op => (0, Tp.j)((gp => gp.itemBridgeSources.events[pp].watch(op)))
+        watch: QY => (0, HY.l)((bY => bY.itemBridgeSources.events[YY].watch(QY)))
       }
     }
-    const Bp = {
+    const yY = {
       states: {
-        inventory: Dp("inventory"),
-        hotbar: Dp("hotbar"),
-        crafting: Dp("crafting"),
-        heldItemAim: Dp("heldItemAim")
+        inventory: BY("inventory"),
+        hotbar: BY("hotbar"),
+        crafting: BY("crafting"),
+        heldItemAim: BY("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: ap("hotbarSlotRequested"),
-        hotbarScrolled: ap("hotbarScrolled"),
-        numberKeyPressed: ap("numberKeyPressed"),
-        inventoryDropRequested: ap("inventoryDropRequested"),
-        chestToggled: ap("chestToggled"),
-        chestRefreshed: ap("chestRefreshed"),
-        inventorySynced: ap("inventorySynced"),
-        enchantingTableOpened: ap("enchantingTableOpened")
+        hotbarSlotRequested: VY("hotbarSlotRequested"),
+        hotbarScrolled: VY("hotbarScrolled"),
+        numberKeyPressed: VY("numberKeyPressed"),
+        inventoryDropRequested: VY("inventoryDropRequested"),
+        chestToggled: VY("chestToggled"),
+        chestRefreshed: VY("chestRefreshed"),
+        inventorySynced: VY("inventorySynced"),
+        enchantingTableOpened: VY("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: pp => Op().commands.selectHotbarSlot(pp),
-        removeInventoryItem: pp => Op().commands.removeInventoryItem(pp),
-        swapInventorySlots: pp => Op().commands.swapInventorySlots(pp),
-        moveInventoryItem: pp => Op().commands.moveInventoryItem(pp),
-        quickMoveInventoryItem: pp => Op().commands.quickMoveInventoryItem(pp),
-        closeChest: pp => Op().commands.closeChest(pp),
-        focusCrafting: pp => Op().commands.focusCrafting(pp),
-        craftRecipe: pp => Op().commands.craftRecipe(pp),
-        salvageItem: pp => Op().commands.salvageItem(pp),
-        enchantItem: pp => Op().commands.enchantItem(pp)
+        selectHotbarSlot: YY => qY().commands.selectHotbarSlot(YY),
+        removeInventoryItem: YY => qY().commands.removeInventoryItem(YY),
+        swapInventorySlots: YY => qY().commands.swapInventorySlots(YY),
+        moveInventoryItem: YY => qY().commands.moveInventoryItem(YY),
+        quickMoveInventoryItem: YY => qY().commands.quickMoveInventoryItem(YY),
+        closeChest: YY => qY().commands.closeChest(YY),
+        focusCrafting: YY => qY().commands.focusCrafting(YY),
+        craftRecipe: YY => qY().commands.craftRecipe(YY),
+        salvageItem: YY => qY().commands.salvageItem(YY),
+        enchantItem: YY => qY().commands.enchantItem(YY)
       },
       queries: {
-        enchantingOffer: pp => Op().queries.enchantingOffer(pp)
+        enchantingOffer: YY => qY().queries.enchantingOffer(YY)
       }
     }
   },
-  42950: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap
+  43195: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => VY
     });
-    var Zp = gp(42956),
-      Tp = gp(41605);
+    var lY = bY(43204),
+      HY = bY(41818);
 
-    function zp(pp) {
+    function vY(YY) {
       return {
-        current: () => pp,
+        current: () => YY,
         watch: () => () => {}
       }
     }
 
-    function Op() {}
-    const Dp = Object.freeze([0, 0, 0]),
-      ap = {
+    function qY() {}
+    const BY = Object.freeze([0, 0, 0]),
+      VY = {
         states: {
-          health: zp({
+          health: vY({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: zp({
+          inventory: vY({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -340,59 +340,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: zp({
+          hotbar: vY({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: zp({
+          stationItems: vY({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: zp({}),
-          creativeVisibility: zp({
+          itemInfo: vY({}),
+          creativeVisibility: vY({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: zp(null),
-          heldItemAim: zp({
+          aura: vY(null),
+          heldItemAim: vY({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: zp(!1),
-          gliderBoostFuel: zp(0),
-          flight: zp({
+          crouching: vY(!1),
+          gliderBoostFuel: vY(0),
+          flight: vY({
             canFly: !1,
             flying: !1
           }),
-          crafting: zp({
+          crafting: vY({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: zp({
+          players: vY({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: zp({}),
-          fullInventory: zp(!1),
-          crosshairTarget: zp({
+          lobbyLeaderboardRows: vY({}),
+          fullInventory: vY(!1),
+          crosshairTarget: vY({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: zp(!0),
-          freeCamera: zp({
+          localPlayerAlive: vY(!0),
+          freeCamera: vY({
             allowed: !1,
             movesFly: !1
           }),
-          replay: zp(null),
-          replayEdits: zp(null),
-          replayRecorder: zp(Tp.c),
-          replayVideoExporting: zp(!1)
+          replay: vY(null),
+          replayEdits: vY(null),
+          replayRecorder: vY(HY.e),
+          replayVideoExporting: vY(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -457,89 +457,89 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: Op,
+          selectHotbarSlot: qY,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: Op,
-          setInventoryOpen: Op,
-          changeIronChestPasskey: Op,
-          dragReplayCamera: Op,
-          applyTemporaryThirdPerson: Op,
-          holdEmoteWheel: Op,
-          recordFlyingMiddleText: Op,
-          focusCrafting: Op,
+          closeChest: qY,
+          setInventoryOpen: qY,
+          changeIronChestPasskey: qY,
+          dragReplayCamera: qY,
+          applyTemporaryThirdPerson: qY,
+          holdEmoteWheel: qY,
+          recordFlyingMiddleText: qY,
+          focusCrafting: qY,
           craftRecipe: () => ({
-            xD: 0,
-            kO: null,
+            hB: 0,
+            eq: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: Op,
-          setShopOpen: Op,
-          buyShopItem: Op,
-          saveBedwarsQuickBuy: Op,
-          lobbyManage: Op,
+          enchantItem: qY,
+          setShopOpen: qY,
+          buyShopItem: qY,
+          saveBedwarsQuickBuy: qY,
+          lobbyManage: qY,
           sendChatMessage: () => !1,
-          ignorePlayer: Op,
-          reportPlayer: Op,
-          reportWorldCodeChat: Op,
-          requestDiscordReportKey: Op,
-          reportLobbyOrGame: Op,
-          playEmote: Op,
-          updateMyCosmetic: Op,
-          writeOnBoard: Op,
-          writeBook: Op,
-          writeNameTag: Op,
-          setCustomLobbyBlock: Op,
-          openIronChest: Op,
-          sendCodeCollab: Op,
-          clickCodeBlock: Op,
-          bindCustomButtonKeys: Op,
-          pressCustomButton: Op,
-          moveReplayFreecam: Op,
-          holdReplayFreecamVertical: Op,
-          respawn: Op,
-          wakeUp: Op,
-          requestLeaderboard: Op,
-          completeTask: Op,
-          setServerCookie: Op,
-          achievementRequest: Op,
-          answerUiRequest: Op,
-          chooseRewardedAd: Op,
-          setCameraZoom: Op,
-          setFreeCameraMovesFly: Op,
-          setBlockHighlight: Op,
-          setCrosshairInteractPrompt: Op,
-          setLookSensitivity: Op,
-          replayAction: Op,
-          setReplayPlaying: Op,
-          seekReplay: Op,
-          setReplayCameraMode: Op,
-          syncReplayCameraMode: Op,
-          setReplayCameraKeyframe: Op,
-          moveReplayCameraKeyframe: Op,
-          deleteReplayCameraKeyframes: Op,
-          setReplayPlaybackMark: Op,
+          ignorePlayer: qY,
+          reportPlayer: qY,
+          reportWorldCodeChat: qY,
+          requestDiscordReportKey: qY,
+          reportLobbyOrGame: qY,
+          playEmote: qY,
+          updateMyCosmetic: qY,
+          writeOnBoard: qY,
+          writeBook: qY,
+          writeNameTag: qY,
+          setCustomLobbyBlock: qY,
+          openIronChest: qY,
+          sendCodeCollab: qY,
+          clickCodeBlock: qY,
+          bindCustomButtonKeys: qY,
+          pressCustomButton: qY,
+          moveReplayFreecam: qY,
+          holdReplayFreecamVertical: qY,
+          respawn: qY,
+          wakeUp: qY,
+          requestLeaderboard: qY,
+          completeTask: qY,
+          setServerCookie: qY,
+          achievementRequest: qY,
+          answerUiRequest: qY,
+          chooseRewardedAd: qY,
+          setCameraZoom: qY,
+          setFreeCameraMovesFly: qY,
+          setBlockHighlight: qY,
+          setCrosshairInteractPrompt: qY,
+          setLookSensitivity: qY,
+          replayAction: qY,
+          setReplayPlaying: qY,
+          seekReplay: qY,
+          setReplayCameraMode: qY,
+          syncReplayCameraMode: qY,
+          setReplayCameraKeyframe: qY,
+          moveReplayCameraKeyframe: qY,
+          deleteReplayCameraKeyframes: qY,
+          setReplayPlaybackMark: qY,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Op,
-          exportReplayVideo: Op,
-          toggleRecording: Op,
-          saveClip: Op,
-          setRecorderPrefs: Op,
-          setReplayViewerOpen: Op
+          holdReplayForShaderPackFailure: qY,
+          exportReplayVideo: qY,
+          toggleRecording: qY,
+          saveClip: qY,
+          setRecorderPrefs: qY,
+          setReplayViewerOpen: qY
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => Zp.b,
-          worldCodeAiGameState: () => Zp.d
+          worldCodeAiChunk: () => lY.c,
+          worldCodeAiGameState: () => lY.d
         },
         lookups: {
-          localPos: () => Dp,
+          localPos: () => BY,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -557,316 +557,316 @@ export const modules = {
         }
       }
   },
-  42887: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ap,
-      e: () => Fp,
-      f: () => yp,
-      i: () => Rp,
-      j: () => vp
+  43150: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => rY,
+      i: () => PY,
+      k: () => jY,
+      m: () => mY,
+      q: () => AY
     });
-    var Zp = gp(42964),
-      Tp = gp(421),
-      zp = gp(2637),
-      Op = gp(2652),
-      Dp = gp(6047),
-      ap = gp(41613),
-      Bp = gp(1817),
-      Ip = gp(40925),
-      lp = gp(7443),
-      bp = gp(4213),
-      jp = gp(42892),
-      qp = gp(42897),
-      Cp = gp(42940);
-    let ip = null;
+    var lY = bY(43208),
+      HY = bY(425),
+      vY = bY(2569),
+      qY = bY(2579),
+      BY = bY(5916),
+      VY = bY(41825),
+      yY = bY(1765),
+      pY = bY(41137),
+      ZY = bY(7484),
+      fY = bY(4127),
+      CY = bY(43156),
+      oY = bY(43160),
+      FY = bY(43190);
+    let xY = null;
 
-    function Up(pp) {
-      const op = new Map,
-        gp = gp => {
-          if ("string" !== typeof gp) return;
-          let Zp = op.get(gp);
-          return void 0 === Zp && (Zp = pp(gp), void 0 !== Zp && op.set(gp, Zp)), Zp
+    function KY(YY) {
+      const QY = new Map,
+        bY = bY => {
+          if ("string" !== typeof bY) return;
+          let lY = QY.get(bY);
+          return void 0 === lY && (lY = YY(bY), void 0 !== lY && QY.set(bY, lY)), lY
         };
       return new Proxy({}, {
-        get: (pp, op) => gp(op),
-        has: (pp, op) => void 0 !== gp(op)
+        get: (YY, QY) => bY(QY),
+        has: (YY, QY) => void 0 !== bY(QY)
       })
     }
 
-    function rp(pp) {
-      const op = (0, Dp.d)(pp);
-      return void 0 !== op && (0, Dp.f)(op) === pp
+    function eY(YY) {
+      const QY = (0, BY.c)(YY);
+      return void 0 !== QY && (0, BY.g)(QY) === YY
     }
 
-    function dp(pp) {
-      var op;
-      const gp = null === (op = (0, Ip.h)()) || void 0 === op ? void 0 : op.tables;
-      if (void 0 === gp || !rp(pp)) return;
-      const Zp = {
-          displayName: gp.getDisplayName(pp)
+    function DY(YY) {
+      var QY;
+      const bY = null === (QY = (0, pY.i)()) || void 0 === QY ? void 0 : QY.tables;
+      if (void 0 === bY || !eY(YY)) return;
+      const lY = {
+          displayName: bY.getDisplayName(YY)
         },
-        Tp = gp.getItemStat(pp, "description");
-      void 0 !== Tp && null !== Tp && (Zp.description = Tp);
+        HY = bY.getItemStat(YY, "description");
+      void 0 !== HY && null !== HY && (lY.description = HY);
       const {
-        rootName: zp
-      } = gp.getMetaInfo(pp);
-      zp !== pp && (Zp.rootName = zp);
-      const Op = gp.getItemStat(pp, "armourReduction");
-      return void 0 !== Op && null !== Op && (Zp.armourReduction = Op), Zp
-    }(0, Ip.v)((pp => {
-      ip = pp
+        rootName: vY
+      } = bY.getMetaInfo(YY);
+      vY !== YY && (lY.rootName = vY);
+      const qY = bY.getItemStat(YY, "armourReduction");
+      return void 0 !== qY && null !== qY && (lY.armourReduction = qY), lY
+    }(0, pY.s)((YY => {
+      xY = YY
     }));
-    const Vp = (0, Op.f)("DisplayName", "Description");
+    const GY = (0, qY.f)("DisplayName", "Description");
 
-    function vp() {
-      return Boolean(zp.d.get("useInventory") && zp.d.get("useFullInventory"))
+    function AY() {
+      return Boolean(vY.c.get("useInventory") && vY.c.get("useFullInventory"))
     }
-    let Sp = null;
-    const Rp = {
+    let LY = null;
+    const mY = {
         inventory: function() {
-          const pp = Cp.d.states.inventory;
-          let op = null;
-          const gp = pp => {
-            var gp;
-            return null === pp.chest ? pp : ((null === (gp = op) || void 0 === gp ? void 0 : gp.from) === pp && op.chestVersion === (0, qp.b)() || (op = {
-              from: pp,
-              chestVersion: (0, qp.b)(),
+          const YY = FY.c.states.inventory;
+          let QY = null;
+          const bY = YY => {
+            var bY;
+            return null === YY.chest ? YY : ((null === (bY = QY) || void 0 === bY ? void 0 : bY.from) === YY && QY.chestVersion === (0, oY.d)() || (QY = {
+              from: YY,
+              chestVersion: (0, oY.d)(),
               view: {
-                ...pp,
-                chest: (0, qp.j)(pp.chest)
+                ...YY,
+                chest: (0, oY.m)(YY.chest)
               }
-            }), op.view)
+            }), QY.view)
           };
           return {
-            current: () => gp(pp.current()),
-            watch: op => pp.watch((pp => {
-              op(gp(pp))
+            current: () => bY(YY.current()),
+            watch: QY => YY.watch((YY => {
+              QY(bY(YY))
             }))
           }
         }(),
-        crafting: Cp.d.states.crafting,
+        crafting: FY.c.states.crafting,
         stationItems: {
           current() {
-            var pp;
-            return (null === (pp = Sp) || void 0 === pp ? void 0 : pp.namesVersion) !== (0, Dp.i)() && (Sp = {
-              namesVersion: (0, Dp.i)(),
+            var YY;
+            return (null === (YY = LY) || void 0 === YY ? void 0 : YY.namesVersion) !== (0, BY.h)() && (LY = {
+              namesVersion: (0, BY.h)(),
               items: {
-                enchantable: Up((pp => {
-                  const op = (0, Dp.d)(pp);
-                  return void 0 !== op && null !== ip && ip.enchantmentPerksOf(op).length > 0 || void 0
+                enchantable: KY((YY => {
+                  const QY = (0, BY.c)(YY);
+                  return void 0 !== QY && null !== xY && xY.enchantmentPerksOf(QY).length > 0 || void 0
                 })),
-                salvageable: Up((pp => !(!rp(pp) || null === (0, ap.e)(pp)) || void 0))
+                salvageable: KY((YY => !(!eY(YY) || null === (0, VY.b)(YY)) || void 0))
               }
-            }), Sp.items
+            }), LY.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let pp = null;
-          const op = () => {
-            var op;
-            return (null === (op = pp) || void 0 === op ? void 0 : op.namesVersion) !== (0, Dp.i)() && (pp = {
-              namesVersion: (0, Dp.i)(),
-              infos: Up(dp)
-            }), pp.infos
+          let YY = null;
+          const QY = () => {
+            var QY;
+            return (null === (QY = YY) || void 0 === QY ? void 0 : QY.namesVersion) !== (0, BY.h)() && (YY = {
+              namesVersion: (0, BY.h)(),
+              infos: KY(DY)
+            }), YY.infos
           };
           return {
-            current: op,
-            watch: gp => (0, Op.t)((Zp => {
-              Zp.some(Vp) && (pp = null, gp(op()))
+            current: QY,
+            watch: bY => (0, qY.n)((lY => {
+              lY.some(GY) && (YY = null, bY(QY()))
             }))
           }
         }(),
-        creativeVisibility: (0, Op.n)((function() {
-          const pp = {};
-          for (const Tp of null !== (op = null === (gp = ip) || void 0 === gp ? void 0 : gp.creativeItemIds()) && void 0 !== op ? op : []) {
-            var op, gp, Op, ap;
-            const Bp = (0, Dp.f)(Tp);
-            if (void 0 === Bp) continue;
-            const Ip = null !== (Op = zp.d.get((0, Zp.e)(Bp, "showInCreativeInven"))) && void 0 !== Op ? Op : null === (ap = ip) || void 0 === ap ? void 0 : ap.showInCreativeInvenOf(Tp);
-            "boolean" === typeof Ip && (pp[Bp] = Ip)
+        creativeVisibility: (0, qY.k)((function() {
+          const YY = {};
+          for (const HY of null !== (QY = null === (bY = xY) || void 0 === bY ? void 0 : bY.creativeItemIds()) && void 0 !== QY ? QY : []) {
+            var QY, bY, qY, VY;
+            const yY = (0, BY.g)(HY);
+            if (void 0 === yY) continue;
+            const pY = null !== (qY = vY.c.get((0, lY.d)(yY, "showInCreativeInven"))) && void 0 !== qY ? qY : null === (VY = xY) || void 0 === VY ? void 0 : VY.showInCreativeInvenOf(HY);
+            "boolean" === typeof pY && (YY[yY] = pY)
           }
           return {
-            publicLobby: (0, Tp.y)((0, Bp.b)().lobbyName),
-            shownInGame: pp
+            publicLobby: (0, HY.B)((0, yY.e)().lobbyName),
+            shownInGame: YY
           }
-        }), ["connectedGameChanged"], (0, Op.f)("ShowInCreativeInven")),
-        fullInventory: (0, Op.n)(vp, [], (0, Op.j)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, qY.f)("ShowInCreativeInven")),
+        fullInventory: (0, qY.k)(AY, [], (0, qY.g)("useInventory", "useFullInventory"))
       },
-      Fp = {
-        inventoryDropRequested: Cp.d.events.inventoryDropRequested,
-        chestToggled: Cp.d.events.chestToggled,
-        chestRefreshed: Cp.d.events.chestRefreshed,
-        inventorySynced: Cp.d.events.inventorySynced,
-        enchantingTableOpened: Cp.d.events.enchantingTableOpened
+      PY = {
+        inventoryDropRequested: FY.c.events.inventoryDropRequested,
+        chestToggled: FY.c.events.chestToggled,
+        chestRefreshed: FY.c.events.chestRefreshed,
+        inventorySynced: FY.c.events.inventorySynced,
+        enchantingTableOpened: FY.c.events.enchantingTableOpened
       },
-      Ap = {
-        removeInventoryItem: Cp.d.commands.removeInventoryItem,
-        swapInventorySlots: Cp.d.commands.swapInventorySlots,
-        moveInventoryItem: Cp.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: Cp.d.commands.quickMoveInventoryItem,
-        closeChest: Cp.d.commands.closeChest,
-        setInventoryOpen(pp) {
-          (0, lp.k)(bp.q.InventoryOpen, pp ? bp.q.InventoryOpen : 0)
+      rY = {
+        removeInventoryItem: FY.c.commands.removeInventoryItem,
+        swapInventorySlots: FY.c.commands.swapInventorySlots,
+        moveInventoryItem: FY.c.commands.moveInventoryItem,
+        quickMoveInventoryItem: FY.c.commands.quickMoveInventoryItem,
+        closeChest: FY.c.commands.closeChest,
+        setInventoryOpen(YY) {
+          (0, ZY.f)(fY.x.InventoryOpen, YY ? fY.x.InventoryOpen : 0)
         },
-        focusCrafting: Cp.d.commands.focusCrafting,
-        craftRecipe: Cp.d.commands.craftRecipe,
-        salvageItem: Cp.d.commands.salvageItem,
-        enchantItem: Cp.d.commands.enchantItem,
-        changeIronChestPasskey(pp) {
-          var op;
+        focusCrafting: FY.c.commands.focusCrafting,
+        craftRecipe: FY.c.commands.craftRecipe,
+        salvageItem: FY.c.commands.salvageItem,
+        enchantItem: FY.c.commands.enchantItem,
+        changeIronChestPasskey(YY) {
+          var QY;
           let {
-            pos: gp,
-            Ga: Zp
-          } = pp;
-          null === (op = (0, Ip.h)()) || void 0 === op || op.send(jp.c.ChangeIronChestPasskey, (0, jp.i)({
-            Fg: gp,
-            Ga: Zp
+            pos: bY,
+            LV: lY
+          } = YY;
+          null === (QY = (0, pY.i)()) || void 0 === QY || QY.send(CY.c.ChangeIronChestPasskey, (0, CY.k)({
+            Cb: bY,
+            LV: lY
           }))
         },
-        openIronChest(pp) {
-          var op;
+        openIronChest(YY) {
+          var QY;
           let {
-            pos: gp,
-            Ga: Zp
-          } = pp;
-          null === (op = (0, Ip.h)()) || void 0 === op || op.send(jp.c.OpenIronChest, (0, jp.E)({
-            Fg: gp,
-            Ga: Zp
+            pos: bY,
+            LV: lY
+          } = YY;
+          null === (QY = (0, pY.i)()) || void 0 === QY || QY.send(CY.c.OpenIronChest, (0, CY.G)({
+            Cb: bY,
+            LV: lY
           }))
         }
       },
-      yp = {
-        enchantingOffer: Cp.d.queries.enchantingOffer
+      jY = {
+        enchantingOffer: FY.c.queries.enchantingOffer
       }
   },
-  40894: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      g: () => Ip,
-      i: () => Op,
-      k: () => Tp,
-      n: () => Dp,
-      q: () => Bp
+  41092: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY,
+      f: () => pY,
+      i: () => qY,
+      j: () => HY,
+      m: () => BY,
+      p: () => yY
     });
-    class Zp extends Error {
+    class lY extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function Tp(pp) {
-      return pp instanceof RangeError && /call stack/i.test(pp.message) || pp instanceof Error && "InternalError" === pp.name && /recursion/i.test(pp.message)
+    function HY(YY) {
+      return YY instanceof RangeError && /call stack/i.test(YY.message) || YY instanceof Error && "InternalError" === YY.name && /recursion/i.test(YY.message)
     }
-    const zp = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const vY = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Op(pp) {
-      var op;
-      return pp instanceof WebAssembly.RuntimeError || pp instanceof Zp || Tp(pp) && zp.test(null !== (op = pp.stack) && void 0 !== op ? op : "")
-    }
-
-    function Dp(pp, op) {
-      if (Op(pp)) throw pp;
-      console.error(op, pp)
+    function qY(YY) {
+      var QY;
+      return YY instanceof WebAssembly.RuntimeError || YY instanceof lY || HY(YY) && vY.test(null !== (QY = YY.stack) && void 0 !== QY ? QY : "")
     }
 
-    function ap(pp, op, gp, Tp, zp) {
-      if (op % Tp !== 0 || op + gp > pp.byteLength) throw new Zp(`${zp}: ${gp} bytes at ${op}, ${Tp}-aligned, outside ${pp.byteLength} bytes of memory`)
+    function BY(YY, QY) {
+      if (qY(YY)) throw YY;
+      console.error(QY, YY)
     }
 
-    function Bp(pp, op, gp, Zp, Tp) {
-      return 0 === gp ? null : (ap(op, gp, Zp * pp.BYTES_PER_ELEMENT, pp.BYTES_PER_ELEMENT, Tp), new pp(op, gp, Zp))
+    function VY(YY, QY, bY, HY, vY) {
+      if (QY % HY !== 0 || QY + bY > YY.byteLength) throw new lY(`${vY}: ${bY} bytes at ${QY}, ${HY}-aligned, outside ${YY.byteLength} bytes of memory`)
     }
 
-    function Ip(pp, op, gp, Zp, Tp) {
-      return 0 === op ? null : (ap(pp, op, gp, Zp, Tp), new DataView(pp, op, gp))
+    function yY(YY, QY, bY, lY, HY) {
+      return 0 === bY ? null : (VY(QY, bY, lY * YY.BYTES_PER_ELEMENT, YY.BYTES_PER_ELEMENT, HY), new YY(QY, bY, lY))
+    }
+
+    function pY(YY, QY, bY, lY, HY) {
+      return 0 === QY ? null : (VY(YY, QY, bY, lY, HY), new DataView(YY, QY, bY))
     }
   },
-  40925: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Zp,
-      d: () => Up,
-      h: () => Cp,
-      l: () => ip,
-      p: () => bp,
-      s: () => jp,
-      t: () => Ip,
-      v: () => lp,
-      z: () => qp
+  41137: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY,
+      e: () => KY,
+      i: () => FY,
+      j: () => xY,
+      n: () => fY,
+      o: () => CY,
+      q: () => pY,
+      s: () => ZY,
+      t: () => oY
     });
-    class Zp extends Error {
-      constructor(pp) {
-        super(`the join's code did not load: ${pp instanceof Error?pp.message:String(pp)}`, {
-          cause: pp
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === pp || void 0 === pp ? void 0 : pp.request
+    class lY extends Error {
+      constructor(YY) {
+        super(`the join's code did not load: ${YY instanceof Error?YY.message:String(YY)}`, {
+          cause: YY
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === YY || void 0 === YY ? void 0 : YY.request
       }
     }
-    let Tp = null,
-      zp = null,
-      Op = null;
-    const Dp = [];
-    let ap = null;
+    let HY = null,
+      vY = null,
+      qY = null;
+    const BY = [];
+    let VY = null;
 
-    function Bp(pp, op) {
+    function yY(YY, QY) {
       try {
-        pp(op)
-      } catch (gp) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", gp)
+        YY(QY)
+      } catch (bY) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", bY)
       }
     }
 
-    function Ip() {
-      return ap
+    function pY() {
+      return VY
     }
 
-    function lp(pp) {
-      null === ap ? Dp.push(pp) : Bp(pp, ap)
+    function ZY(YY) {
+      null === VY ? BY.push(YY) : yY(YY, VY)
     }
 
-    function bp(pp) {
-      return Tp ??= Promise.all([gp.e(132), gp.e(97), gp.e(199), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(292), gp.e(125), gp.e(329), gp.e(270), gp.e(330), gp.e(118), gp.e(107), gp.e(56), gp.e(122), gp.e(208), gp.e(311), gp.e(154), gp.e(331), gp.e(79)]).then((() => gp(45335))).then((op => {
-        op.loadAudio(pp), ap = op;
-        for (const pp of Dp.splice(0)) Bp(pp, op);
-        return op
-      })).catch((pp => {
-        throw Tp = null, pp
-      })), Tp
+    function fY(YY) {
+      return HY ??= Promise.all([bY.e(132), bY.e(97), bY.e(199), bY.e(104), bY.e(241), bY.e(273), bY.e(130), bY.e(292), bY.e(125), bY.e(329), bY.e(270), bY.e(330), bY.e(118), bY.e(107), bY.e(56), bY.e(122), bY.e(208), bY.e(311), bY.e(154), bY.e(331), bY.e(79)]).then((() => bY(45533))).then((QY => {
+        QY.loadAudio(YY), VY = QY;
+        for (const YY of BY.splice(0)) yY(YY, QY);
+        return QY
+      })).catch((YY => {
+        throw HY = null, YY
+      })), HY
     }
-    async function jp(pp, op) {
+    async function CY(YY, QY) {
       try {
-        const gp = await bp(pp);
-        await gp.loadClientGame(op)
-      } catch (gp) {
-        throw new Zp(gp)
+        const bY = await fY(YY);
+        await bY.loadClientGame(QY)
+      } catch (bY) {
+        throw new lY(bY)
       }
     }
 
-    function qp(pp, op) {
-      zp = {
-        running: pp,
-        shell: op
+    function oY(YY, QY) {
+      vY = {
+        running: YY,
+        shell: QY
       }
     }
 
-    function Cp() {
-      return Op
+    function FY() {
+      return qY
     }
-    async function ip(pp) {
-      const op = zp;
-      if ((null === op || void 0 === op ? void 0 : op.running) !== pp) throw new Error("the core's session has ended");
-      const gp = await bp(op.shell.audio).catch((pp => {
-        throw new Zp(pp)
+    async function xY(YY) {
+      const QY = vY;
+      if ((null === QY || void 0 === QY ? void 0 : QY.running) !== YY) throw new Error("the core's session has ended");
+      const bY = await fY(QY.shell.audio).catch((YY => {
+        throw new lY(YY)
       }));
-      if (null !== Op) return Op;
-      if (zp !== op || pp.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Op = gp.startGameHost(pp, op.shell), null === Op) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Op
+      if (null !== qY) return qY;
+      if (vY !== QY || YY.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (qY = bY.startGameHost(YY, QY.shell), null === qY) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return qY
     }
 
-    function Up() {
-      null !== Op && (null !== ap ? ap.endGameHost(Op) : Op.closeGame()), Op = null, zp = null
+    function KY() {
+      null !== qY && (null !== VY ? VY.endGameHost(qY) : qY.closeGame()), qY = null, vY = null
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

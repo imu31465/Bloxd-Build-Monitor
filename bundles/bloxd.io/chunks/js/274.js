@@ -1,307 +1,307 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  40615: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Rp,
-      c: () => Fp,
-      g: () => yp
+  40847: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => mY,
+      h: () => PY,
+      l: () => jY
     });
-    var Zp = gp(40600),
-      Tp = gp(6216),
-      zp = gp(40619),
-      Op = gp(6225);
-    const Dp = new(gp(40621).d)(new URL(gp.p + gp.u(44), gp.b), {
+    var lY = bY(40842),
+      HY = bY(6121),
+      vY = bY(40856),
+      qY = bY(6137);
+    const BY = new(bY(40861).d)(new URL(bY.p + bY.u(44), bY.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var ap = gp(1190),
-      Bp = gp(106);
-    const Ip = 3e4,
-      lp = 1e4;
-    let bp = null,
-      jp = !1,
-      qp = 0;
-    const Cp = new Map;
-    const ip = !1;
+    var VY = bY(1180),
+      yY = bY(105);
+    const pY = 3e4,
+      ZY = 1e4;
+    let fY = null,
+      CY = !1,
+      oY = 0;
+    const FY = new Map;
+    const xY = !1;
 
-    function Up() {
-      return !jp && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Bp.isWebKit)()
+    function KY() {
+      return !CY && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, yY.isWebKit)()
     }
 
-    function rp(pp) {
-      var op;
-      jp || console.warn(`[loading-character] pictures are taken on the page, as their worker ${pp}`), jp = !0, null === (op = bp) || void 0 === op || op.then((pp => {
-        pp.terminate()
-      }), (() => {})), bp = null;
-      for (const gp of Cp.values()) gp("failed");
-      Cp.clear()
+    function eY(YY) {
+      var QY;
+      CY || console.warn(`[loading-character] pictures are taken on the page, as their worker ${YY}`), CY = !0, null === (QY = fY) || void 0 === QY || QY.then((YY => {
+        YY.terminate()
+      }), (() => {})), fY = null;
+      for (const bY of FY.values()) bY("failed");
+      FY.clear()
     }
 
-    function dp() {
-      return bp ??= (async () => {
-        const pp = await async function() {
-          return await Dp.ready(), Dp.start()
-        }(), op = new Promise(((op, gp) => {
-          pp.onmessage = gp => {
-            var Zp;
+    function DY() {
+      return fY ??= (async () => {
+        const YY = await async function() {
+          return await BY.ready(), BY.start()
+        }(), QY = new Promise(((QY, bY) => {
+          YY.onmessage = bY => {
+            var lY;
             let {
-              data: Tp
-            } = gp;
-            "started" !== Tp.type ? "failed" !== Tp.type ? (null === (Zp = Cp.get(Tp.id)) || void 0 === Zp || Zp(Tp.url), Cp.delete(Tp.id)) : rp(`failed a picture (${Tp.message})`) : op(pp)
-          }, pp.onerror = pp => {
-            pp.preventDefault();
-            const op = pp.message || "its script did not load or run";
-            rp(`stopped (${op})`), gp(new Error(op))
+              data: HY
+            } = bY;
+            "started" !== HY.type ? "failed" !== HY.type ? (null === (lY = FY.get(HY.id)) || void 0 === lY || lY(HY.url), FY.delete(HY.id)) : eY(`failed a picture (${HY.message})`) : QY(YY)
+          }, YY.onerror = YY => {
+            YY.preventDefault();
+            const QY = YY.message || "its script did not load or run";
+            eY(`stopped (${QY})`), bY(new Error(QY))
           }
         }));
-        return (0, ap.m)(op, Ip, `did not start in ${Ip/1e3} s`).catch((op => {
-          throw pp.terminate(), op
+        return (0, VY.h)(QY, pY, `did not start in ${pY/1e3} s`).catch((QY => {
+          throw YY.terminate(), QY
         }))
-      })(), bp
+      })(), fY
     }
-    const Vp = 480,
-      vp = {
+    const GY = 480,
+      AY = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function Sp(pp, op) {
+    function LY(YY, QY) {
       try {
-        performance.measure(pp, {
-          start: op,
+        performance.measure(YY, {
+          start: QY,
           end: performance.now()
         })
       } catch {}
     }
 
-    function Rp(pp) {
-      const op = Math.min(pp.width, Math.round(pp.height * Tp.g));
+    function mY(YY) {
+      const QY = Math.min(YY.width, Math.round(YY.height * HY.e));
       return {
-        canvas: pp,
-        x: Math.round((pp.width - op) / 2),
-        width: op,
+        canvas: YY,
+        x: Math.round((YY.width - QY) / 2),
+        width: QY,
         y: 0,
-        height: pp.height
+        height: YY.height
       }
     }
 
-    function Fp(pp, op, gp, Tp) {
-      return new Promise((zp => {
-        let Dp = !1;
-        const Ip = Tp => {
-          (0, Zp.c)((() => {
-            if (!op() || !pp.isConnected) return void zp();
-            const Zp = Rp(pp),
-              bp = Ap(Zp);
-            if (null === bp) return void zp();
-            if ("Ol" === gp.wanted(bp.height)) return gp.Ol(), void zp();
-            const Vp = (0, Op.o)(),
-              Fp = () => {
-                Tp > 1 && op() ? Ip(Tp - 1) : zp()
+    function PY(YY, QY, bY, HY) {
+      return new Promise((vY => {
+        let BY = !1;
+        const pY = HY => {
+          (0, lY.b)((() => {
+            if (!QY() || !YY.isConnected) return void vY();
+            const lY = mY(YY),
+              fY = rY(lY);
+            if (null === fY) return void vY();
+            if ("kp" === bY.wanted(fY.height)) return bY.kp(), void vY();
+            const GY = (0, qY.k)(),
+              PY = () => {
+                HY > 1 && QY() ? pY(HY - 1) : vY()
               },
-              sp = pp => {
-                const op = performance.now();
-                gp.taken(pp, bp.height, Vp), Sp(vp.keep, op)
+              cY = YY => {
+                const QY = performance.now();
+                bY.taken(YY, fY.height, GY), LY(AY.keep, QY)
               },
-              Jp = performance.now(),
-              Lp = !Dp && ip && Up() ? function(pp, op) {
+              hY = performance.now(),
+              wY = !BY && xY && KY() ? function(YY, QY) {
                 const {
-                  canvas: gp,
-                  x: Zp,
-                  width: Tp
-                } = pp;
+                  canvas: bY,
+                  x: lY,
+                  width: HY
+                } = YY;
                 try {
-                  if ((0, Bp.isBlink)()) {
-                    const pp = {
-                      resizeWidth: op.width,
-                      resizeHeight: op.height,
+                  if ((0, yY.isBlink)()) {
+                    const YY = {
+                      resizeWidth: QY.width,
+                      resizeHeight: QY.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(gp, Zp, 0, Tp, gp.height, pp).then((pp => ({
-                      bitmap: pp,
+                    return createImageBitmap(bY, lY, 0, HY, bY.height, YY).then((YY => ({
+                      bitmap: YY,
                       crop: {
                         x: 0,
-                        width: pp.width
+                        width: YY.width
                       }
                     })))
                   }
-                  return createImageBitmap(gp).then((pp => ({
-                    bitmap: pp,
+                  return createImageBitmap(bY).then((YY => ({
+                    bitmap: YY,
                     crop: {
-                      x: Zp,
-                      width: Tp
+                      x: lY,
+                      width: HY
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(Zp, bp) : null;
-            if (null === Lp) {
-              const pp = yp(Zp);
-              return Sp(vp.page, Jp), null === pp ? void Fp() : (sp(pp), void zp())
+              }(lY, fY) : null;
+            if (null === wY) {
+              const YY = jY(lY);
+              return LY(AY.page, hY), null === YY ? void PY() : (cY(YY), void vY())
             }
-            Sp(vp.snapshot, Jp);
+            LY(AY.snapshot, hY);
             (async () => {
-              let pp;
+              let YY;
               try {
-                pp = await Lp
+                YY = await wY
               } catch {
-                return Dp = !0, void Fp()
+                return BY = !0, void PY()
               }
-              const op = await async function(pp, op, gp, Zp) {
-                let Tp = null;
-                if (!jp) try {
-                  Tp = await dp()
-                } catch (Ip) {
-                  rp(`did not start (${String(Ip)})`)
+              const QY = await async function(YY, QY, bY, lY) {
+                let HY = null;
+                if (!CY) try {
+                  HY = await DY()
+                } catch (pY) {
+                  eY(`did not start (${String(pY)})`)
                 }
-                if (null === Tp || jp) return pp.close(), "failed";
-                const zp = ++qp,
-                  Op = new Promise((pp => {
-                    Cp.set(zp, pp)
+                if (null === HY || CY) return YY.close(), "failed";
+                const vY = ++oY,
+                  qY = new Promise((YY => {
+                    FY.set(vY, YY)
                   })),
-                  Dp = {
+                  BY = {
                     type: "picture",
-                    id: zp,
-                    bitmap: pp,
-                    crop: op,
-                    width: gp,
-                    height: Zp
+                    id: vY,
+                    bitmap: YY,
+                    crop: QY,
+                    width: bY,
+                    height: lY
                   };
                 try {
-                  Tp.postMessage(Dp, [pp])
-                } catch (Ip) {
-                  return Cp.delete(zp), pp.close(), rp(`refused a picture (${String(Ip)})`), "failed"
+                  HY.postMessage(BY, [YY])
+                } catch (pY) {
+                  return FY.delete(vY), YY.close(), eY(`refused a picture (${String(pY)})`), "failed"
                 }
-                const Bp = `did not answer in ${lp/1e3} s`;
-                return (0, ap.m)(Op, lp, Bp).catch((() => (rp(Bp), "failed")))
-              }(pp.bitmap, pp.crop, bp.width, bp.height).catch((() => "failed"));
-              Sp(vp.worker, Jp), null !== op && "failed" !== op ? (sp(op), zp()) : Fp()
+                const yY = `did not answer in ${ZY/1e3} s`;
+                return (0, VY.h)(qY, ZY, yY).catch((() => (eY(yY), "failed")))
+              }(YY.bitmap, YY.crop, fY.width, fY.height).catch((() => "failed"));
+              LY(AY.worker, hY), null !== QY && "failed" !== QY ? (cY(QY), vY()) : PY()
             })()
           }))
         };
-        Ip(Tp)
+        pY(HY)
       }))
     }
 
-    function Ap(pp) {
+    function rY(YY) {
       let {
-        width: op,
-        height: gp
-      } = pp;
-      if (op <= 0 || gp <= 0) return null;
-      const Zp = Math.min(1, Vp / gp);
+        width: QY,
+        height: bY
+      } = YY;
+      if (QY <= 0 || bY <= 0) return null;
+      const lY = Math.min(1, GY / bY);
       return {
-        width: Math.max(1, Math.round(op * Zp)),
-        height: Math.max(1, Math.round(gp * Zp))
+        width: Math.max(1, Math.round(QY * lY)),
+        height: Math.max(1, Math.round(bY * lY))
       }
     }
 
-    function yp(pp) {
-      const op = Ap(pp);
-      if (null === op) return null;
+    function jY(YY) {
+      const QY = rY(YY);
+      if (null === QY) return null;
       const {
-        canvas: gp,
-        x: Zp,
-        width: Tp,
-        y: Op,
-        height: Dp
-      } = pp, ap = document.createElement("canvas");
-      ap.width = op.width, ap.height = op.height;
-      const Bp = ap.getContext("2d", {
+        canvas: bY,
+        x: lY,
+        width: HY,
+        y: qY,
+        height: BY
+      } = YY, VY = document.createElement("canvas");
+      VY.width = QY.width, VY.height = QY.height;
+      const yY = VY.getContext("2d", {
         willReadFrequently: !0
       });
-      return Bp ? (Bp.drawImage(gp, Zp, Op, Tp, Dp, 0, 0, ap.width, ap.height), (0, zp.b)(Bp.getImageData(0, 0, ap.width, ap.height).data) ? ap.toDataURL("image/webp", .85) : null) : null
+      return yY ? (yY.drawImage(bY, lY, qY, HY, BY, 0, 0, VY.width, VY.height), (0, vY.b)(yY.getImageData(0, 0, VY.width, VY.height).data) ? VY.toDataURL("image/webp", .85) : null) : null
     }
   },
-  40619: (pp, op, gp) => {
-    function Zp(pp) {
-      for (let op = 3; op < pp.length; op += 4)
-        if (0 !== pp[op]) return !0;
+  40856: (YY, QY, bY) => {
+    function lY(YY) {
+      for (let QY = 3; QY < YY.length; QY += 4)
+        if (0 !== YY[QY]) return !0;
       return !1
     }
-    gp.d(op, {
-      b: () => Zp
+    bY.d(QY, {
+      b: () => lY
     })
   },
-  38399: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  38525: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    const Zp = {
+    const lY = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Tp = {
-        ...Zp,
+      HY = {
+        ...lY,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      zp = {
-        player: Zp,
-        store: Tp,
+      vY = {
+        player: lY,
+        store: HY,
         showcase: {
-          ...Tp,
+          ...HY,
           target: [0, 1.9, 0]
         }
       }
   },
-  38390: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      f: () => Bp
+  38520: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY,
+      f: () => yY
     });
-    var Zp = gp(2073),
-      Tp = gp(38399);
+    var lY = bY(2004),
+      HY = bY(38525);
 
-    function zp(pp) {
-      var op;
+    function vY(YY) {
+      var QY;
       return {
-        ...Tp.c.store,
-        yaw: Tp.c.store.yaw + (null !== (op = Zp.d[pp].previewYaw) && void 0 !== op ? op : 0)
+        ...HY.b.store,
+        yaw: HY.b.store.yaw + (null !== (QY = lY.e[YY].previewYaw) && void 0 !== QY ? QY : 0)
       }
     }
 
-    function Op(pp, op) {
-      pp instanceof Promise ? pp.then(op).catch((pp => {
-        console.error("Couldn't open the preview", pp)
-      })) : op(pp)
+    function qY(YY, QY) {
+      YY instanceof Promise ? YY.then(QY).catch((YY => {
+        console.error("Couldn't open the preview", YY)
+      })) : QY(YY)
     }
-    class Dp {
-      constructor(pp) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Op(pp, (pp => {
-          this.closed ? pp.close() : (this.opened = pp, null !== this.size && pp.resize(this.size.width, this.size.height), null !== this.view && pp.show(this.view))
+    class BY {
+      constructor(YY) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, qY(YY, (YY => {
+          this.closed ? YY.close() : (this.opened = YY, null !== this.size && YY.resize(this.size.width, this.size.height), null !== this.view && YY.show(this.view))
         }))
       }
-      show(pp) {
-        var op;
-        this.view = pp, null === (op = this.opened) || void 0 === op || op.show(pp)
+      show(YY) {
+        var QY;
+        this.view = YY, null === (QY = this.opened) || void 0 === QY || QY.show(YY)
       }
-      resize(pp, op) {
-        var gp;
+      resize(YY, QY) {
+        var bY;
         this.size = {
-          width: pp,
-          height: op
-        }, null === (gp = this.opened) || void 0 === gp || gp.resize(pp, op)
+          width: YY,
+          height: QY
+        }, null === (bY = this.opened) || void 0 === bY || bY.resize(YY, QY)
       }
       close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+        var YY;
+        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
       }
     }
-    class ap {
-      constructor(pp) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(pp).then((pp => pp.ready)), Op(pp, (pp => {
-          if (this.closed) pp.close();
+    class VY {
+      constructor(YY) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(YY).then((YY => YY.ready)), qY(YY, (YY => {
+          if (this.closed) YY.close();
           else {
-            this.opened = pp, null !== this.size && pp.resize(...this.size);
-            for (const [op, gp] of this.cosmetics) pp.setCosmetic(op, gp);
-            null !== this.armour && pp.setArmour(this.armour), this.still && pp.setStill(!0), this.parked && pp.setParked(!0)
+            this.opened = YY, null !== this.size && YY.resize(...this.size);
+            for (const [QY, bY] of this.cosmetics) YY.setCosmetic(QY, bY);
+            null !== this.armour && YY.setArmour(this.armour), this.still && YY.setStill(!0), this.parked && YY.setParked(!0)
           }
         }))
       }
@@ -309,67 +309,67 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var pp, op;
-        return null !== (pp = null === (op = this.opened) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
+        var YY, QY;
+        return null !== (YY = null === (QY = this.opened) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
       }
-      setCosmetic(pp, op) {
-        var gp;
-        this.cosmetics.set(pp, op), null === (gp = this.opened) || void 0 === gp || gp.setCosmetic(pp, op)
+      setCosmetic(YY, QY) {
+        var bY;
+        this.cosmetics.set(YY, QY), null === (bY = this.opened) || void 0 === bY || bY.setCosmetic(YY, QY)
       }
-      setNametag(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setNametag(pp)
+      setNametag(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setNametag(YY)
       }
-      playEmote(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.playEmote(pp)
+      playEmote(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.playEmote(YY)
       }
-      setArmour(pp) {
-        var op;
-        this.armour = pp, null === (op = this.opened) || void 0 === op || op.setArmour(pp)
+      setArmour(YY) {
+        var QY;
+        this.armour = YY, null === (QY = this.opened) || void 0 === QY || QY.setArmour(YY)
       }
-      setParked(pp) {
-        var op;
-        this.parked = pp, null === (op = this.opened) || void 0 === op || op.setParked(pp)
+      setParked(YY) {
+        var QY;
+        this.parked = YY, null === (QY = this.opened) || void 0 === QY || QY.setParked(YY)
       }
-      setStill(pp) {
-        var op;
-        this.still = pp, null === (op = this.opened) || void 0 === op || op.setStill(pp)
+      setStill(YY) {
+        var QY;
+        this.still = YY, null === (QY = this.opened) || void 0 === QY || QY.setStill(YY)
       }
-      setOrbit(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setOrbit(pp)
+      setOrbit(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setOrbit(YY)
       }
       resetCamera() {
-        var pp;
-        null === (pp = this.opened) || void 0 === pp || pp.resetCamera()
+        var YY;
+        null === (YY = this.opened) || void 0 === YY || YY.resetCamera()
       }
-      setZoom(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setZoom(pp)
+      setZoom(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setZoom(YY)
       }
-      async untilDrawn(pp) {
-        var op;
-        await this.ready, await (null === (op = this.opened) || void 0 === op ? void 0 : op.untilDrawn(pp))
+      async untilDrawn(YY) {
+        var QY;
+        await this.ready, await (null === (QY = this.opened) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
       }
       resize() {
-        for (var pp, op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
-        this.size = gp, null === (pp = this.opened) || void 0 === pp || pp.resize(...gp)
+        for (var YY, QY = arguments.length, bY = new Array(QY), lY = 0; lY < QY; lY++) bY[lY] = arguments[lY];
+        this.size = bY, null === (YY = this.opened) || void 0 === YY || YY.resize(...bY)
       }
       close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+        var YY;
+        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
       }
     }
-    const Bp = new class {
+    const yY = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(pp) {
-        this.host = pp
+      setHost(YY) {
+        this.host = YY
       }
-      setDefaultHost(pp) {
-        this.makeDefault = pp
+      setDefaultHost(YY) {
+        this.makeDefault = YY
       }
       current() {
         if (null === this.host) {
@@ -378,14 +378,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(pp) {
-        return new Dp(this.current().openMob(pp))
+      openMob(YY) {
+        return new BY(this.current().openMob(YY))
       }
-      openPet(pp) {
-        return new Dp(this.current().openPet(pp))
+      openPet(YY) {
+        return new BY(this.current().openPet(YY))
       }
-      openMobLineup(pp) {
-        return new Dp(this.current().openMobLineup(pp))
+      openMobLineup(YY) {
+        return new BY(this.current().openMobLineup(YY))
       }
       client() {
         return this.current().client
@@ -393,152 +393,152 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(pp, op) {
-        return new ap(this.current().openCharacter(pp, op))
+      openCharacter(YY, QY) {
+        return new VY(this.current().openCharacter(YY, QY))
       }
     }
   },
-  38382: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp.d,
-      f: () => Op,
-      j: () => Zp.f
+  38514: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.b,
+      d: () => qY,
+      f: () => lY.f
     });
-    var Zp = gp(38390);
-    class Tp {
-      constructor(pp) {
-        this.load = pp, this.loaded = null, this.loading = null
+    var lY = bY(38520);
+    class HY {
+      constructor(YY) {
+        this.load = YY, this.loaded = null, this.loading = null
       }
-      run(pp) {
-        return null !== this.loaded ? pp(this.loaded) : (this.loading ??= this.load().then((pp => (this.loaded = pp, pp)), (pp => {
-          throw this.loading = null, pp
-        })), this.loading.then(pp))
+      run(YY) {
+        return null !== this.loaded ? YY(this.loaded) : (this.loading ??= this.load().then((YY => (this.loaded = YY, YY)), (YY => {
+          throw this.loading = null, YY
+        })), this.loading.then(YY))
       }
     }
-    class zp {
+    class vY {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(130), gp.e(308), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(298)]).then((() => gp(43549))))), this.characterScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(199), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(308), gp.e(125), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(206)]).then((() => gp(44543)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(130), bY.e(308), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(298)]).then((() => bY(43803))))), this.characterScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(199), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(273), bY.e(130), bY.e(308), bY.e(125), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(206)]).then((() => bY(44786)))))
       }
-      openMob(pp) {
-        return this.mobScene.run((op => op.openMobPreview(pp)))
+      openMob(YY) {
+        return this.mobScene.run((QY => QY.openMobPreview(YY)))
       }
-      openPet(pp) {
-        return this.mobScene.run((op => op.openPetPreview(pp)))
+      openPet(YY) {
+        return this.mobScene.run((QY => QY.openPetPreview(YY)))
       }
-      openMobLineup(pp) {
-        return this.mobScene.run((op => op.openMobLineupPreview(pp)))
+      openMobLineup(YY) {
+        return this.mobScene.run((QY => QY.openMobLineupPreview(YY)))
       }
-      openCharacter(pp, op) {
-        return this.characterScene.run((gp => gp.openCharacterPreview(pp, op)))
+      openCharacter(YY, QY) {
+        return this.characterScene.run((bY => bY.openCharacterPreview(YY, QY)))
       }
     }
 
-    function Op(pp) {
-      return Zp.f.openMobLineup(pp)
+    function qY(YY) {
+      return lY.f.openMobLineup(YY)
     }
-    Zp.f.setDefaultHost((() => new zp))
+    lY.f.setDefaultHost((() => new vY))
   },
-  40600: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => dp,
-      e: () => bp,
-      i: () => ip,
-      l: () => qp,
-      n: () => jp,
-      q: () => Vp,
-      r: () => Up,
-      t: () => rp,
-      v: () => Cp
+  40842: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => DY,
+      f: () => fY,
+      h: () => xY,
+      j: () => oY,
+      l: () => CY,
+      p: () => GY,
+      r: () => KY,
+      v: () => eY,
+      z: () => FY
     });
-    var Zp = gp(6827);
-    const Tp = 30,
-      zp = 4;
-    let Op = 0,
-      Dp = [],
-      ap = !1,
-      Bp = !1,
-      Ip = Number.NEGATIVE_INFINITY,
-      lp = [];
+    var lY = bY(6861);
+    const HY = 30,
+      vY = 4;
+    let qY = 0,
+      BY = [],
+      VY = !1,
+      yY = !1,
+      pY = Number.NEGATIVE_INFINITY,
+      ZY = [];
 
-    function bp() {
-      0 === Op && (ap = !1, Bp = !1), Op++;
-      let pp = !1;
+    function fY() {
+      0 === qY && (VY = !1, yY = !1), qY++;
+      let YY = !1;
       return () => {
-        pp || (pp = !0, Op--)
+        YY || (YY = !0, qY--)
       }
     }
 
-    function jp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Tp;
-      Op + Dp.length === 0 && (ap = !1);
-      const op = {
-        fps: pp
+    function CY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HY;
+      qY + BY.length === 0 && (VY = !1);
+      const QY = {
+        fps: YY
       };
-      return Dp.push(op), () => {
-        const pp = Dp.indexOf(op);
-        pp >= 0 && Dp.splice(pp, 1)
+      return BY.push(QY), () => {
+        const YY = BY.indexOf(QY);
+        YY >= 0 && BY.splice(YY, 1)
       }
     }
 
-    function qp(pp) {
-      pp && (Bp = !0)
+    function oY(YY) {
+      YY && (yY = !0)
     }
 
-    function Cp() {
-      return Bp
+    function FY() {
+      return yY
     }
 
-    function ip(pp) {
-      ap = pp
+    function xY(YY) {
+      VY = YY
     }
 
-    function Up() {
-      return Op > 0
+    function KY() {
+      return qY > 0
     }
 
-    function rp(pp) {
-      return (0, Zp.e)(pp), !(Op + Dp.length > 0 && (ap || pp - Ip < 1e3 / Math.min(Op > 0 ? Tp : 1 / 0, ...Dp.map((pp => pp.fps))) - zp)) && (Ip = pp, !0)
+    function eY(YY) {
+      return (0, lY.e)(YY), !(qY + BY.length > 0 && (VY || YY - pY < 1e3 / Math.min(qY > 0 ? HY : 1 / 0, ...BY.map((YY => YY.fps))) - vY)) && (pY = YY, !0)
     }
 
-    function dp(pp) {
-      return lp.push(pp), () => {
-        lp = lp.filter((op => op !== pp))
+    function DY(YY) {
+      return ZY.push(YY), () => {
+        ZY = ZY.filter((QY => QY !== YY))
       }
     }
 
-    function Vp() {
-      if (0 === lp.length) return;
-      const pp = lp;
-      lp = [];
-      for (const gp of pp) try {
-        gp()
-      } catch (op) {
-        console.warn("[bloxd-previews] an after-draw callback threw", op)
+    function GY() {
+      if (0 === ZY.length) return;
+      const YY = ZY;
+      ZY = [];
+      for (const bY of YY) try {
+        bY()
+      } catch (QY) {
+        console.warn("[bloxd-previews] an after-draw callback threw", QY)
       }
     }
   },
-  40621: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp
+  40861: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    const Zp = {
-      wait: function(pp) {
-        return new Promise((op => {
-          setTimeout(op, pp)
+    const lY = {
+      wait: function(YY) {
+        return new Promise((QY => {
+          setTimeout(QY, YY)
         }))
       },
       stallMs: 2e4
     };
-    class Tp {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zp;
-        this.url = pp, this.options = op, this.timing = gp, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = pp
+    class HY {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lY;
+        this.url = YY, this.options = QY, this.timing = bY, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = YY
       }
       ready() {
         if (null === this.fetched) {
-          const pp = new AbortController;
-          this.fetchAbort = pp, this.fetched = this.fetchWithRetries(pp.signal).then((op => (this.fetchAbort === pp && (this.fetchAbort = null), op)))
+          const YY = new AbortController;
+          this.fetchAbort = YY, this.fetched = this.fetchWithRetries(YY.signal).then((QY => (this.fetchAbort === YY && (this.fetchAbort = null), QY)))
         }
         return this.fetched
       }
@@ -554,51 +554,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(pp) {
-        for (let op = 0;; op++) {
-          const gp = new URL(this.url);
-          if (op > 0 && gp.searchParams.set("cache-bust", `${Date.now()}-${op}`), await this.fetchWhole(gp, pp)) return this.scriptUrl = gp, !0;
-          if (op >= 3 || pp.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** op), pp.aborted) return !1
+      async fetchWithRetries(YY) {
+        for (let QY = 0;; QY++) {
+          const bY = new URL(this.url);
+          if (QY > 0 && bY.searchParams.set("cache-bust", `${Date.now()}-${QY}`), await this.fetchWhole(bY, YY)) return this.scriptUrl = bY, !0;
+          if (QY >= 3 || YY.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** QY), YY.aborted) return !1
         }
       }
-      async fetchWhole(pp, op) {
-        const gp = new AbortController;
-        let Zp;
-        const Tp = () => {
-            clearTimeout(Zp), Zp = setTimeout((() => {
-              gp.abort()
+      async fetchWhole(YY, QY) {
+        const bY = new AbortController;
+        let lY;
+        const HY = () => {
+            clearTimeout(lY), lY = setTimeout((() => {
+              bY.abort()
             }), this.timing.stallMs)
           },
-          zp = () => {
-            gp.abort()
+          vY = () => {
+            bY.abort()
           };
-        op.addEventListener("abort", zp, {
+        QY.addEventListener("abort", vY, {
           once: !0
-        }), Tp();
+        }), HY();
         try {
-          var Op;
-          const op = await fetch(pp, {
-            signal: gp.signal
+          var qY;
+          const QY = await fetch(YY, {
+            signal: bY.signal
           });
-          if (!op.ok) return !1;
-          const Zp = null === (Op = op.body) || void 0 === Op ? void 0 : Op.getReader();
-          if (!Zp) return !1;
+          if (!QY.ok) return !1;
+          const lY = null === (qY = QY.body) || void 0 === qY ? void 0 : qY.getReader();
+          if (!lY) return !1;
           for (;;) {
             const {
-              done: pp
-            } = await Zp.read();
-            if (pp) return !0;
-            Tp()
+              done: YY
+            } = await lY.read();
+            if (YY) return !0;
+            HY()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(Zp), op.removeEventListener("abort", zp)
+          clearTimeout(lY), QY.removeEventListener("abort", vY)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

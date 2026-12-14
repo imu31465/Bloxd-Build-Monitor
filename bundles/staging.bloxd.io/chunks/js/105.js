@@ -1,148 +1,148 @@
 export const id = 105;
 export const ids = [105, 267, 268];
 export const modules = {
-  38214: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      h: () => Op,
-      l: () => Dp,
-      p: () => zp
+  38383: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      f: () => qY,
+      h: () => BY,
+      i: () => vY
     });
-    var Zp = gp(441),
-      Tp = gp(38223);
+    var lY = bY(446),
+      HY = bY(38385);
 
-    function zp(pp) {
-      return Object.entries(pp).sort(((pp, op) => op[1] - pp[1]))
+    function vY(YY) {
+      return Object.entries(YY).sort(((YY, QY) => QY[1] - YY[1]))
     }
 
-    function Op(pp, op) {
-      var gp, Zp;
-      return null !== (gp = null === op || void 0 === op || null === (Zp = op[pp]) || void 0 === Zp ? void 0 : Zp.icon) && void 0 !== gp ? gp : `${pp} Enchantment`
+    function qY(YY, QY) {
+      var bY, lY;
+      return null !== (bY = null === QY || void 0 === QY || null === (lY = QY[YY]) || void 0 === lY ? void 0 : lY.icon) && void 0 !== bY ? bY : `${YY} Enchantment`
     }
 
-    function Dp(pp, op) {
-      var gp;
-      return `${pp}\xa0${null!==(gp=(0,Zp.O)(op))&&void 0!==gp?gp:op}`
+    function BY(YY, QY) {
+      var bY;
+      return `${YY}\xa0${null!==(bY=(0,lY.M)(QY))&&void 0!==bY?bY:QY}`
     }
 
-    function ap(pp, op, gp) {
-      const ap = zp(op),
-        Bp = (0, Zp.xb)(pp);
-      Bp.push(pp ? "\n\n" : "\n");
-      for (const [Zp, Tp] of ap) Bp.push({
-        icon: Op(Zp, gp),
+    function VY(YY, QY, bY) {
+      const VY = vY(QY),
+        yY = (0, lY.vb)(YY);
+      yY.push(YY ? "\n\n" : "\n");
+      for (const [lY, HY] of VY) yY.push({
+        icon: qY(lY, bY),
         style: {
           fontSize: "1.5rem"
         }
-      }), Bp.push({
-        str: `${Dp(Zp,Tp)}\n`
+      }), yY.push({
+        str: `${BY(lY,HY)}\n`
       });
-      Bp.push({
+      yY.push({
         str: "\n"
       });
-      for (const [Zp, zp] of ap) {
-        var Ip, lp;
-        const pp = Op(Zp, gp),
-          op = null !== (Ip = null === gp || void 0 === gp || null === (lp = gp[Zp]) || void 0 === lp ? void 0 : lp.description) && void 0 !== Ip ? Ip : (0, Tp.g)(Zp);
-        Bp.push({
-          icon: pp,
+      for (const [lY, vY] of VY) {
+        var pY, ZY;
+        const YY = qY(lY, bY),
+          QY = null !== (pY = null === bY || void 0 === bY || null === (ZY = bY[lY]) || void 0 === ZY ? void 0 : ZY.description) && void 0 !== pY ? pY : (0, HY.i)(lY);
+        yY.push({
+          icon: YY,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), Bp.push({
-          str: op,
+        }), yY.push({
+          str: QY,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), Bp.push({
+        }), yY.push({
           str: "\n"
         })
       }
-      return Bp
+      return yY
     }
   },
-  38231: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp,
-      g: () => rp,
-      h: () => ip,
-      l: () => ap,
-      m: () => Up,
-      o: () => Ip,
-      p: () => bp,
-      s: () => Cp,
-      v: () => lp
+  38394: (YY, QY, bY) => {
+    bY.d(QY, {
+      D: () => ZY,
+      e: () => yY,
+      f: () => eY,
+      h: () => xY,
+      l: () => VY,
+      o: () => KY,
+      s: () => pY,
+      v: () => fY,
+      z: () => FY
     });
-    var Zp = gp(432),
-      Tp = gp(776),
-      zp = gp(441),
-      Op = gp(3929),
-      Dp = gp(38214);
+    var lY = bY(438),
+      HY = bY(739),
+      vY = bY(446),
+      qY = bY(3840),
+      BY = bY(38383);
 
-    function ap(pp, op) {
-      var gp;
+    function VY(YY, QY) {
+      var bY;
       let {
-        player: Zp,
-        chestOrCreative: Tp
-      } = pp;
-      var zp;
-      return op < Zp.length ? null !== (zp = Zp[op]) && void 0 !== zp ? zp : null : null !== (gp = Tp[op - Zp.length]) && void 0 !== gp ? gp : null
+        player: lY,
+        chestOrCreative: HY
+      } = YY;
+      var vY;
+      return QY < lY.length ? null !== (vY = lY[QY]) && void 0 !== vY ? vY : null : null !== (bY = HY[QY - lY.length]) && void 0 !== bY ? bY : null
     }
 
-    function Bp(pp) {
-      var op;
-      return null !== (op = pp.amount) && void 0 !== op ? op : 0
+    function yY(YY) {
+      var QY;
+      return null !== (QY = YY.amount) && void 0 !== QY ? QY : 0
     }
 
-    function Ip(pp) {
-      return 0 === pp.button || void 0 === pp.button
+    function pY(YY) {
+      return 0 === YY.button || void 0 === YY.button
     }
 
-    function lp(pp) {
-      return !!pp.shiftKey
+    function ZY(YY) {
+      return !!YY.shiftKey
     }
 
-    function bp(pp) {
-      return "touches" in pp || "touch" === pp.pointerType || "pen" === pp.pointerType
+    function fY(YY) {
+      return "touches" in YY || "touch" === YY.pointerType || "pen" === YY.pointerType
     }
-    const jp = new Set,
-      qp = 50;
+    const CY = new Set,
+      oY = 50;
 
-    function Cp(pp, op) {
-      var gp;
-      const Zp = null === (gp = pp[op]) || void 0 === gp ? void 0 : gp.displayName;
-      return (0, Tp.G)(Zp) ? "string" !== typeof op ? "" : (!jp.has(op) && jp.size < qp && (jp.add(op), console.warn(`No item called "${op}", so its hover shows the name as given`)), op) : Zp
+    function FY(YY, QY) {
+      var bY;
+      const lY = null === (bY = YY[QY]) || void 0 === bY ? void 0 : bY.displayName;
+      return (0, HY.E)(lY) ? "string" !== typeof QY ? "" : (!CY.has(QY) && CY.size < oY && (CY.add(QY), console.warn(`No item called "${QY}", so its hover shows the name as given`)), QY) : lY
     }
 
-    function ip(pp, op, gp) {
-      var ap, Bp, Ip, lp, bp, jp, qp, ip, Up, rp, dp, Vp, vp, Sp;
-      const Rp = pp.attributes,
-        Fp = null !== (ap = null === (Bp = op[pp.name]) || void 0 === Bp ? void 0 : Bp.rootName) && void 0 !== ap ? ap : pp.name,
-        Ap = null !== (Ip = null !== (lp = Rp.customDisplayName) && void 0 !== lp ? lp : null === (bp = op[pp.name]) || void 0 === bp ? void 0 : bp.displayName) && void 0 !== Ip ? Ip : Cp(op, Fp);
-      let yp = Ap;
-      const sp = null === (jp = Rp.customAttributes) || void 0 === jp ? void 0 : jp.enchantmentTier;
-      sp && (yp = (0, zp.xb)(Ap, {
-        colour: zp.ob[sp]
+    function xY(YY, QY, bY) {
+      var VY, yY, pY, ZY, fY, CY, oY, xY, KY, eY, DY, GY, AY, LY;
+      const mY = YY.attributes,
+        PY = null !== (VY = null === (yY = QY[YY.name]) || void 0 === yY ? void 0 : yY.rootName) && void 0 !== VY ? VY : YY.name,
+        rY = null !== (pY = null !== (ZY = mY.customDisplayName) && void 0 !== ZY ? ZY : null === (fY = QY[YY.name]) || void 0 === fY ? void 0 : fY.displayName) && void 0 !== pY ? pY : FY(QY, PY);
+      let jY = rY;
+      const cY = null === (CY = mY.customAttributes) || void 0 === CY ? void 0 : CY.enchantmentTier;
+      cY && (jY = (0, vY.vb)(rY, {
+        colour: vY.mb[cY]
       }));
-      const Jp = null !== (qp = null !== (ip = null !== (Up = function(pp, op) {
-        var gp;
-        if (void 0 === pp || null !== (gp = op.customAttributes) && void 0 !== gp && gp.author) return pp;
-        const Tp = (0, Zp.gc)(pp);
-        return Tp.every((pp => "string" === typeof pp)) ? pp : Tp.map((pp => "string" === typeof pp ? pp : {
-          icon: pp.icon,
+      const hY = null !== (oY = null !== (xY = null !== (KY = function(YY, QY) {
+        var bY;
+        if (void 0 === YY || null !== (bY = QY.customAttributes) && void 0 !== bY && bY.author) return YY;
+        const HY = (0, lY.pc)(YY);
+        return HY.every((YY => "string" === typeof YY)) ? YY : HY.map((YY => "string" === typeof YY ? YY : {
+          icon: YY.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(Rp.customDescription, Rp)) && void 0 !== Up ? Up : null === (rp = op[pp.name]) || void 0 === rp ? void 0 : rp.description) && void 0 !== ip ? ip : null === (dp = op[Fp]) || void 0 === dp ? void 0 : dp.description) && void 0 !== qp ? qp : "";
-      let Lp = Jp;
-      if (null !== (Vp = Rp.customAttributes) && void 0 !== Vp && Vp.enchantments) Lp = (0, Dp.e)(Jp, Rp.customAttributes.enchantments, Rp.customAttributes.enchantmentData);
-      else if (gp[Fp]) Lp = (0, zp.xb)(Jp), Lp.push({
+      }(mY.customDescription, mY)) && void 0 !== KY ? KY : null === (eY = QY[YY.name]) || void 0 === eY ? void 0 : eY.description) && void 0 !== xY ? xY : null === (DY = QY[PY]) || void 0 === DY ? void 0 : DY.description) && void 0 !== oY ? oY : "";
+      let wY = hY;
+      if (null !== (GY = mY.customAttributes) && void 0 !== GY && GY.enchantments) wY = (0, BY.c)(hY, mY.customAttributes.enchantments, mY.customAttributes.enchantmentData);
+      else if (bY[PY]) wY = (0, vY.vb)(hY), wY.push({
         str: "\n"
-      }), Lp.push({
+      }), wY.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -150,810 +150,810 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (vp = Rp.customAttributes) && void 0 !== vp && vp.mobSettings) {
-        var kp, Mp;
-        const pp = Rp.customAttributes.mobSettings;
-        var np, Xp;
-        if (Lp = [], (0, Tp.G)(Rp.customAttributes.health) || (Lp.push({
+      else if (null !== (AY = mY.customAttributes) && void 0 !== AY && AY.mobSettings) {
+        var dY, gY;
+        const YY = mY.customAttributes.mobSettings;
+        var zY, iY;
+        if (wY = [], (0, HY.E)(mY.customAttributes.health) || (wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
-          }), Lp.push({
-            str: Rp.customAttributes.health.toString()
-          }), (0, Tp.G)(pp.maxHealth) || (Lp.push({
+          }), wY.push({
+            str: mY.customAttributes.health.toString()
+          }), (0, HY.E)(YY.maxHealth) || (wY.push({
             str: "/"
-          }), Lp.push({
-            str: pp.maxHealth.toString()
-          }))), !(0, Tp.G)(pp.attackDamage) && pp.attackDamage > 0 && (Lp.push({
+          }), wY.push({
+            str: YY.maxHealth.toString()
+          }))), !(0, HY.E)(YY.attackDamage) && YY.attackDamage > 0 && (wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
-          }), Lp.push({
-            str: pp.attackDamage.toString()
-          })), !(0, Tp.G)(pp.secondaryAttackDamage) && pp.secondaryAttackDamage > 0 && (Lp.push({
+          }), wY.push({
+            str: YY.attackDamage.toString()
+          })), !(0, HY.E)(YY.secondaryAttackDamage) && YY.secondaryAttackDamage > 0 && (wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
-          }), Lp.push({
-            str: pp.secondaryAttackDamage.toString()
-          })), (0, Tp.G)(pp.baseRunningSpeed) || (Lp.push({
+          }), wY.push({
+            str: YY.secondaryAttackDamage.toString()
+          })), (0, HY.E)(YY.baseRunningSpeed) || (wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
-          }), Lp.push({
-            str: pp.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === pp.metaInfo) Lp.push({
+          }), wY.push({
+            str: YY.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === YY.metaInfo) wY.push({
           str: "\n"
-        }), Lp.push({
+        }), wY.push({
           str: {
             translationKey: "general:has"
           }
-        }), Lp.push({
+        }), wY.push({
           str: " "
-        }), Lp.push({
-          icon: null !== (np = null === (Xp = pp.tameInfo) || void 0 === Xp ? void 0 : Xp.saddleItemName) && void 0 !== np ? np : "Saddle",
+        }), wY.push({
+          icon: null !== (zY = null === (iY = YY.tameInfo) || void 0 === iY ? void 0 : iY.saddleItemName) && void 0 !== zY ? zY : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (Lp.push({
+        if (wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             str: "\n"
-          }), pp.petInfo && null !== (kp = pp.tameInfo) && void 0 !== kp && kp.supportsFriendship) {
-          const op = Op.c.getIconsFromFriendshipPoints(pp.petInfo.friendshipPoints);
-          for (const pp of op) Lp.push({
-            icon: pp,
+          }), YY.petInfo && null !== (dY = YY.tameInfo) && void 0 !== dY && dY.supportsFriendship) {
+          const QY = qY.b.getIconsFromFriendshipPoints(YY.petInfo.friendshipPoints);
+          for (const YY of QY) wY.push({
+            icon: YY,
             style: {
               fontSize: "1.5em"
             }
           });
-          Lp.push({
+          wY.push({
             str: "\n"
           });
-          const gp = Op.c.getMobHungerLevel(pp.petInfo.lastFedAt);
-          for (const pp of Op.c.hungerLevelIcons[gp]) Lp.push({
-            icon: pp,
+          const bY = qY.b.getMobHungerLevel(YY.petInfo.lastFedAt);
+          for (const YY of qY.b.hungerLevelIcons[bY]) wY.push({
+            icon: YY,
             style: {
               fontSize: "1.5em"
             }
           });
-          Lp.push({
+          wY.push({
             str: " "
-          }), Lp.push({
-            str: Op.c.hungerLevelTranslations[gp],
+          }), wY.push({
+            str: qY.b.hungerLevelTranslations[bY],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (pp.tameInfo && null !== (Mp = pp.tameInfo) && void 0 !== Mp && Mp.supportsFriendship) {
-          var mp, Wp;
-          let op = null !== (mp = pp.tameInfo.likedFoods) && void 0 !== mp ? mp : [];
-          Lp.push({
+        if (YY.tameInfo && null !== (gY = YY.tameInfo) && void 0 !== gY && gY.supportsFriendship) {
+          var uY, OY;
+          let QY = null !== (uY = YY.tameInfo.likedFoods) && void 0 !== uY ? uY : [];
+          wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Op.c.feedTextColours[Op.c.MobFoodType.Superliked]
+              color: qY.b.feedTextColours[qY.b.MobFoodType.Superliked]
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
-          }), null !== (Wp = pp.petInfo) && void 0 !== Wp && Wp.superlikedFoodKnown ? (Lp.push({
-            icon: pp.petInfo.superlikedFood,
+          }), null !== (OY = YY.petInfo) && void 0 !== OY && OY.superlikedFoodKnown ? (wY.push({
+            icon: YY.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), op = op.filter((op => op !== pp.petInfo.superlikedFood))) : Lp.push({
+          }), QY = QY.filter((QY => QY !== YY.petInfo.superlikedFood))) : wY.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), Lp.push({
+          }), wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Op.c.feedTextColours[Op.c.MobFoodType.Liked]
+              color: qY.b.feedTextColours[qY.b.MobFoodType.Liked]
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
           });
-          for (const pp of op) Lp.push({
-            icon: pp,
+          for (const YY of QY) wY.push({
+            icon: YY,
             style: {
               fontSize: "1.5em"
             }
           });
-          Lp.push({
+          wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Op.c.feedTextColours[Op.c.MobFoodType.Neutral]
+              color: qY.b.feedTextColours[qY.b.MobFoodType.Neutral]
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
           });
-          for (const gp of null !== (cp = pp.tameInfo.neutralFoods) && void 0 !== cp ? cp : []) {
-            var cp;
-            Lp.push({
-              icon: gp,
+          for (const bY of null !== (WY = YY.tameInfo.neutralFoods) && void 0 !== WY ? WY : []) {
+            var WY;
+            wY.push({
+              icon: bY,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          Lp.push({
+          wY.push({
             str: "\n"
-          }), Lp.push({
+          }), wY.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: Op.c.feedTextColours[Op.c.MobFoodType.Disliked]
+              color: qY.b.feedTextColours[qY.b.MobFoodType.Disliked]
             }
-          }), Lp.push({
+          }), wY.push({
             str: " "
           });
-          for (const gp of null !== (Gp = pp.tameInfo.dislikedFoods) && void 0 !== Gp ? Gp : []) {
-            var Gp;
-            Lp.push({
-              icon: gp,
+          for (const bY of null !== (tY = YY.tameInfo.dislikedFoods) && void 0 !== tY ? tY : []) {
+            var tY;
+            wY.push({
+              icon: bY,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        Lp.length > 0 ? (Lp.shift(), Lp.unshift(...(0, zp.xb)(Jp))) : Lp = (0, zp.xb)(Jp)
+        wY.length > 0 ? (wY.shift(), wY.unshift(...(0, vY.vb)(hY))) : wY = (0, vY.vb)(hY)
       }
       return {
-        name: yp,
-        desc: Lp,
-        fontStyle: null !== (Sp = Rp.customAttributes) && void 0 !== Sp && Sp.author ? "italic" : "normal"
+        name: jY,
+        desc: wY,
+        fontStyle: null !== (LY = mY.customAttributes) && void 0 !== LY && LY.author ? "italic" : "normal"
       }
     }
 
-    function Up(pp, op, gp, Zp) {
-      const Tp = ap(pp, gp),
-        zp = ap(pp, Zp);
-      if (!Tp) return !1;
-      const Op = op[Tp.name].armourReduction,
-        Dp = op[zp.name].armourReduction;
-      if (Dp === Op) {
-        var Bp, Ip, lp, bp;
-        const pp = null !== (Bp = null === (Ip = Tp.attributes.customAttributes) || void 0 === Ip ? void 0 : Ip.enchantmentTier) && void 0 !== Bp ? Bp : "Tier 0",
-          op = null !== (lp = null === (bp = zp.attributes.customAttributes) || void 0 === bp ? void 0 : bp.enchantmentTier) && void 0 !== lp ? lp : "Tier 0";
-        return parseInt(pp.replace("Tier ", "")) >= parseInt(op.replace("Tier ", ""))
+    function KY(YY, QY, bY, lY) {
+      const HY = VY(YY, bY),
+        vY = VY(YY, lY);
+      if (!HY) return !1;
+      const qY = QY[HY.name].armourReduction,
+        BY = QY[vY.name].armourReduction;
+      if (BY === qY) {
+        var yY, pY, ZY, fY;
+        const YY = null !== (yY = null === (pY = HY.attributes.customAttributes) || void 0 === pY ? void 0 : pY.enchantmentTier) && void 0 !== yY ? yY : "Tier 0",
+          QY = null !== (ZY = null === (fY = vY.attributes.customAttributes) || void 0 === fY ? void 0 : fY.enchantmentTier) && void 0 !== ZY ? ZY : "Tier 0";
+        return parseInt(YY.replace("Tier ", "")) >= parseInt(QY.replace("Tier ", ""))
       }
-      return Op > Dp
+      return qY > BY
     }
 
-    function rp(pp) {
-      let op;
-      if ("number" === typeof pp) {
-        const gp = document.querySelector(`[data-inven-idx="${pp}"]`);
-        if (!gp) return null;
-        op = gp.getBoundingClientRect()
-      } else op = pp.getBoundingClientRect();
+    function eY(YY) {
+      let QY;
+      if ("number" === typeof YY) {
+        const bY = document.querySelector(`[data-inven-idx="${YY}"]`);
+        if (!bY) return null;
+        QY = bY.getBoundingClientRect()
+      } else QY = YY.getBoundingClientRect();
       return {
-        x: op.left + op.width / 2,
-        y: op.top + op.height / 2
+        x: QY.left + QY.width / 2,
+        y: QY.top + QY.height / 2
       }
     }
   },
-  37975: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => jp,
-      h: () => qp,
-      l: () => Cp
+  38144: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => CY,
+      h: () => oY,
+      j: () => FY
     });
-    var Zp = gp(1607),
-      Tp = gp(64),
-      zp = gp(37983),
-      Op = gp(1803),
-      Dp = gp(6654),
-      ap = gp(4185),
-      Bp = gp(106),
-      Ip = gp(2670),
-      lp = gp(1962),
-      bp = gp(1620);
+    var lY = bY(1587),
+      HY = bY(64),
+      vY = bY(38152),
+      qY = bY(1760),
+      BY = bY(6682),
+      VY = bY(4103),
+      yY = bY(105),
+      pY = bY(2596),
+      ZY = bY(1914),
+      fY = bY(1418);
 
-    function jp(pp) {
+    function CY(YY) {
       let {
-        show: op,
-        onClose: gp
-      } = pp;
+        show: QY,
+        onClose: bY
+      } = YY;
       const {
-        requestedGameNameWithVariation: Tp,
-        lobbyName: zp,
-        shownLobbyName: Op
-      } = (0, Ip.i)("connectedGame"), jp = (0, ap.d)(Tp, zp, !1);
-      return Bp.featureFlags.canUseInviteLinks && (0, bp.jsx)(Dp.c, {
+        requestedGameNameWithVariation: HY,
+        lobbyName: vY,
+        shownLobbyName: qY
+      } = (0, pY.k)("connectedGame"), CY = (0, VY.e)(HY, vY, !1);
+      return yY.featureFlags.canUseInviteLinks && (0, fY.jsx)(BY.c, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: op,
-        close: gp,
+        show: QY,
+        close: bY,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, bp.jsxs)(Zp.b, {
+        children: (0, fY.jsxs)(lY.c, {
           level: 3,
           surface: "page",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, bp.jsx)("div", {
+          children: [(0, fY.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, bp.jsxs)("div", {
+          }), (0, fY.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, bp.jsx)("div", {
+            children: [(0, fY.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === jp ? (0, bp.jsx)(lp.d, {}) : jp, (0, bp.jsx)("br", {}), "Lobby Name: ", Op, (0, bp.jsx)("br", {}), (0, bp.jsx)("br", {}), (0, bp.jsx)("br", {}), (0, bp.jsx)("div", {
+            }), "Game: ", null === CY ? (0, fY.jsx)(ZY.d, {}) : CY, (0, fY.jsx)("br", {}), "Lobby Name: ", qY, (0, fY.jsx)("br", {}), (0, fY.jsx)("br", {}), (0, fY.jsx)("br", {}), (0, fY.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, bp.jsx)(qp, {})]
+          }), (0, fY.jsx)(oY, {})]
         })
       })
     }
 
-    function qp() {
-      var pp;
-      const op = null !== (pp = Cp(Bp.featureFlags.canUseInviteLinks)) && void 0 !== pp ? pp : "Loading Link...";
-      return Bp.featureFlags.canUseInviteLinks && (0, bp.jsx)(zp.c, {
-        text: op
+    function oY() {
+      var YY;
+      const QY = null !== (YY = FY(yY.featureFlags.canUseInviteLinks)) && void 0 !== YY ? YY : "Loading Link...";
+      return yY.featureFlags.canUseInviteLinks && (0, fY.jsx)(vY.c, {
+        text: QY
       })
     }
 
-    function Cp(pp) {
-      const [op, gp] = (0, Tp.useState)(null);
-      return (0, Tp.useEffect)((() => {
-        if (!pp) return;
-        let op = !0;
-        return (0, Op.z)().then((pp => {
-          op && gp(pp)
-        })).catch((pp => {
-          console.error("Failed to get invite link:", pp)
+    function FY(YY) {
+      const [QY, bY] = (0, HY.useState)(null);
+      return (0, HY.useEffect)((() => {
+        if (!YY) return;
+        let QY = !0;
+        return (0, qY.z)().then((YY => {
+          QY && bY(YY)
+        })).catch((YY => {
+          console.error("Failed to get invite link:", YY)
         })), () => {
-          op = !1
+          QY = !1
         }
-      }), [pp]), op
+      }), [YY]), QY
     }
   },
-  37855: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Up
+  38046: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => KY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(64),
-      Op = gp(79),
-      Dp = gp(37864),
-      ap = gp(37845),
-      Bp = gp(9364),
-      Ip = gp(5319),
-      lp = gp(4904),
-      bp = gp(1432),
-      jp = gp(37868),
-      qp = gp(1205),
-      Cp = gp(37874),
-      ip = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(64),
+      qY = bY(84),
+      BY = bY(38052),
+      VY = bY(38036),
+      yY = bY(9520),
+      pY = bY(5223),
+      ZY = bY(4846),
+      fY = bY(1436),
+      CY = bY(38055),
+      oY = bY(1197),
+      FY = bY(38064),
+      xY = bY(1418);
 
-    function Up(pp) {
+    function KY(YY) {
       let {
-        tabs: op,
-        value: gp,
-        onChange: Zp,
-        ariaLabel: Up,
-        reselectable: rp,
-        rowRef: dp,
-        swipeable: Vp = !1,
-        dropdown: vp = !1
-      } = pp;
-      const Sp = (0, zp.useRef)(null),
-        Rp = null !== dp && void 0 !== dp ? dp : Sp,
+        tabs: QY,
+        value: bY,
+        onChange: lY,
+        ariaLabel: KY,
+        reselectable: eY,
+        rowRef: DY,
+        swipeable: GY = !1,
+        dropdown: AY = !1
+      } = YY;
+      const LY = (0, vY.useRef)(null),
+        mY = null !== DY && void 0 !== DY ? DY : LY,
         {
-          tabs: Fp,
-          body: Ap
-        } = (0, zp.useContext)(ap.l);
-      (0, Bp.h)(Ap, Vp && null !== Fp, (pp => {
-        const Tp = op.findIndex((pp => pp.value === gp)),
-          zp = op[Tp + pp];
-        void 0 !== zp && Zp(zp.value)
+          tabs: PY,
+          body: rY
+        } = (0, vY.useContext)(VY.m);
+      (0, yY.g)(rY, GY && null !== PY, (YY => {
+        const HY = QY.findIndex((YY => YY.value === bY)),
+          vY = QY[HY + YY];
+        void 0 !== vY && lY(vY.value)
       }));
-      const yp = (0, qp.p)(bp.g) || vp;
-      if ((0, jp.e)(Rp, {
-          attached: null !== Fp
-        }), (0, zp.useLayoutEffect)((() => {
-          const pp = Rp.current,
-            op = null === pp || void 0 === pp ? void 0 : pp.querySelector(".SegmentedToggleOptionSelected");
-          pp && op && (0, Cp.d)(pp, op, "x")
-        }), [gp, Fp, Rp, yp]), null === Fp) return null;
-      const sp = op.map((pp => ({
-        value: pp.value,
-        label: (0, ip.jsxs)("span", {
+      const jY = (0, oY.n)(fY.p) || AY;
+      if ((0, CY.d)(mY, {
+          attached: null !== PY
+        }), (0, vY.useLayoutEffect)((() => {
+          const YY = mY.current,
+            QY = null === YY || void 0 === YY ? void 0 : YY.querySelector(".SegmentedToggleOptionSelected");
+          YY && QY && (0, FY.c)(YY, QY, "x")
+        }), [bY, PY, mY, jY]), null === PY) return null;
+      const cY = QY.map((YY => ({
+        value: YY.value,
+        label: (0, xY.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": pp.value,
-          children: [(0, ip.jsx)(Dp.c, {
-            icon: pp.icon
-          }), (0, ip.jsx)("span", {
+          "data-menu-tab": YY.value,
+          children: [(0, xY.jsx)(BY.c, {
+            icon: YY.icon
+          }), (0, xY.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: pp.label
+            children: YY.label
           })]
         }),
-        ariaLabel: pp.label
+        ariaLabel: YY.label
       })));
-      return (0, Op.createPortal)((0, ip.jsxs)("div", {
-        ref: Rp,
-        className: Tp()({
-          MenuBarTabsDropdown: yp,
-          MenuBarTabs: !yp
+      return (0, qY.createPortal)((0, xY.jsxs)("div", {
+        ref: mY,
+        className: HY()({
+          MenuBarTabsDropdown: jY,
+          MenuBarTabs: !jY
         }),
-        children: [yp && (0, ip.jsx)(Ip.d, {
-          options: sp,
-          value: gp,
+        children: [jY && (0, xY.jsx)(pY.d, {
+          options: cY,
+          value: bY,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: pp => {
-            Zp(pp.value)
+          onChange: YY => {
+            lY(YY.value)
           }
-        }), !yp && (0, ip.jsx)(lp.d, {
-          options: sp,
-          value: gp,
+        }), !jY && (0, xY.jsx)(ZY.e, {
+          options: cY,
+          value: bY,
           padTabs: "2",
-          ariaLabel: Up,
-          reselectable: rp,
-          onChange: Zp
+          ariaLabel: KY,
+          reselectable: eY,
+          onChange: lY
         })]
-      }), Fp)
+      }), PY)
     }
   },
-  37850: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => jp,
-      h: () => qp
+  38038: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => CY,
+      d: () => oY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(64),
-      Op = gp(37845),
-      Dp = gp(37855),
-      ap = gp(37878),
-      Bp = gp(1432),
-      Ip = gp(1205),
-      lp = gp(37874),
-      bp = gp(1620);
-    const jp = (0, zp.forwardRef)((function(pp, op) {
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(64),
+      qY = bY(38036),
+      BY = bY(38046),
+      VY = bY(38068),
+      yY = bY(1436),
+      pY = bY(1197),
+      ZY = bY(38064),
+      fY = bY(1418);
+    const CY = (0, vY.forwardRef)((function(YY, QY) {
       let {
-        className: gp,
-        bleed: Zp = !1,
-        ...zp
-      } = pp;
-      return (0, bp.jsx)("div", {
-        ref: op,
-        className: Tp()("FullScreenMenu", {
-          FullScreenMenuBleed: Zp
-        }, gp),
-        ...zp
+        className: bY,
+        bleed: lY = !1,
+        ...vY
+      } = YY;
+      return (0, fY.jsx)("div", {
+        ref: QY,
+        className: HY()("FullScreenMenu", {
+          FullScreenMenuBleed: lY
+        }, bY),
+        ...vY
       })
     }));
 
-    function qp(pp) {
+    function oY(YY) {
       let {
-        tabs: op,
-        value: gp,
-        onChange: Zp,
-        ariaLabel: jp,
-        reselectable: qp = !1,
-        swipeable: Cp = !1,
-        tabsRef: ip,
-        children: Up
-      } = pp;
-      const rp = (0, Ip.p)(Bp.c);
-      (0, Op.m)(!rp);
-      const dp = (0, zp.useRef)(null),
-        Vp = (0, zp.useCallback)((pp => {
-          dp.current = pp, null === ip || void 0 === ip || ip(pp)
-        }), [ip]);
-      return (0, zp.useLayoutEffect)((() => {
-        const pp = dp.current,
-          op = null === pp || void 0 === pp ? void 0 : pp.querySelector(".ActiveMenuSideBarBodyTab");
-        pp && op && (0, lp.d)(pp, op, "y")
-      }), [gp, rp]), (0, bp.jsxs)("div", {
-        className: Tp()("TabbedMenu", {
-          TabbedMenuTabsInBar: rp
+        tabs: QY,
+        value: bY,
+        onChange: lY,
+        ariaLabel: CY,
+        reselectable: oY = !1,
+        swipeable: FY = !1,
+        tabsRef: xY,
+        children: KY
+      } = YY;
+      const eY = (0, pY.n)(yY.f);
+      (0, qY.p)(!eY);
+      const DY = (0, vY.useRef)(null),
+        GY = (0, vY.useCallback)((YY => {
+          DY.current = YY, null === xY || void 0 === xY || xY(YY)
+        }), [xY]);
+      return (0, vY.useLayoutEffect)((() => {
+        const YY = DY.current,
+          QY = null === YY || void 0 === YY ? void 0 : YY.querySelector(".ActiveMenuSideBarBodyTab");
+        YY && QY && (0, ZY.c)(YY, QY, "y")
+      }), [bY, eY]), (0, fY.jsxs)("div", {
+        className: HY()("TabbedMenu", {
+          TabbedMenuTabsInBar: eY
         }),
-        children: [rp && (0, bp.jsx)(Dp.b, {
-          tabs: op,
-          value: gp,
-          onChange: Zp,
-          ariaLabel: jp,
-          reselectable: qp,
-          swipeable: Cp,
+        children: [eY && (0, fY.jsx)(BY.c, {
+          tabs: QY,
+          value: bY,
+          onChange: lY,
+          ariaLabel: CY,
+          reselectable: oY,
+          swipeable: FY,
           dropdown: !0
-        }), !rp && (0, bp.jsx)("div", {
-          ref: Vp,
+        }), !eY && (0, fY.jsx)("div", {
+          ref: GY,
           className: "TabbedMenuTabs",
-          children: (0, bp.jsx)(ap.b, {
-            items: op.map((pp => ({
-              id: pp.value,
-              title: pp.label,
-              icon: pp.icon,
+          children: (0, fY.jsx)(VY.c, {
+            items: QY.map((YY => ({
+              id: YY.value,
+              title: YY.label,
+              icon: YY.icon,
               redDot: !1
             }))),
-            selectedItemId: gp,
-            ariaLabel: jp,
-            onClick: pp => {
-              (pp !== gp || qp) && Zp(pp)
+            selectedItemId: bY,
+            ariaLabel: CY,
+            onClick: YY => {
+              (YY !== bY || oY) && lY(YY)
             }
           })
-        }), (0, bp.jsx)("div", {
+        }), (0, fY.jsx)("div", {
           className: "TabbedMenuContent",
-          children: Up
+          children: KY
         })]
       })
     }
   },
-  38151: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp
+  38307: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(2670),
-      Dp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(2596),
+      BY = bY(1418);
 
-    function ap(pp) {
-      const op = Math.floor(pp / 3600),
-        gp = Math.floor(pp % 3600 / 60),
-        Zp = Math.floor(pp % 60),
-        Tp = `${gp.toString().padStart(2,"0")}:${Zp.toString().padStart(2,"0")}`;
-      return op > 0 ? `${op}:${Tp}` : Tp
+    function VY(YY) {
+      const QY = Math.floor(YY / 3600),
+        bY = Math.floor(YY % 3600 / 60),
+        lY = Math.floor(YY % 60),
+        HY = `${bY.toString().padStart(2,"0")}:${lY.toString().padStart(2,"0")}`;
+      return QY > 0 ? `${QY}:${HY}` : HY
     }
-    const Bp = (0, Zp.memo)((function(pp) {
+    const yY = (0, lY.memo)((function(YY) {
       let {
-        className: op
-      } = pp;
+        className: QY
+      } = YY;
       const {
-        recording: gp,
-        seconds: Zp
-      } = (0, Op.i)("replayRecorder");
-      return gp ? (0, Dp.jsxs)("div", {
-        className: zp()("RecordingIndicator", op),
+        recording: bY,
+        seconds: lY
+      } = (0, qY.k)("replayRecorder");
+      return bY ? (0, BY.jsxs)("div", {
+        className: vY()("RecordingIndicator", QY),
         "data-camera-keeper": "",
-        children: [(0, Dp.jsx)("span", {
+        children: [(0, BY.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, Dp.jsx)("span", {
+        }), (0, BY.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, Dp.jsx)("span", {
+        }), (0, BY.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: ap(Zp)
+          children: VY(lY)
         })]
       }) : null
     }))
   },
-  38481: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap
+  38620: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1620);
-    const Op = 21,
-      Dp = 2 * Math.PI * Op;
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1418);
+    const qY = 21,
+      BY = 2 * Math.PI * qY;
 
-    function ap(pp) {
+    function VY(YY) {
       let {
-        tier: op,
-        state: gp,
-        progress: Zp,
-        size: ap = "large"
-      } = pp;
-      const Bp = Tp()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === ap,
-        SeasonPassTierNodeLarge: "large" === ap,
-        SeasonPassTierNodeReached: "reached" === gp,
-        SeasonPassTierNodeEarning: "earning" === gp
+        tier: QY,
+        state: bY,
+        progress: lY,
+        size: VY = "large"
+      } = YY;
+      const yY = HY()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === VY,
+        SeasonPassTierNodeLarge: "large" === VY,
+        SeasonPassTierNodeReached: "reached" === bY,
+        SeasonPassTierNodeEarning: "earning" === bY
       });
-      if ("earning" !== gp || "large" === ap) return (0, zp.jsx)("span", {
-        className: Bp,
-        children: (0, zp.jsx)("span", {
+      if ("earning" !== bY || "large" === VY) return (0, vY.jsx)("span", {
+        className: yY,
+        children: (0, vY.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: op
+          children: QY
         })
       });
-      const Ip = Math.max(0, Math.min(1, Zp));
-      return (0, zp.jsxs)("span", {
-        className: Bp,
+      const pY = Math.max(0, Math.min(1, lY));
+      return (0, vY.jsxs)("span", {
+        className: yY,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Ip),
-        children: [(0, zp.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * pY),
+        children: [(0, vY.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, zp.jsx)("circle", {
+          children: [(0, vY.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, zp.jsx)("circle", {
+          }), (0, vY.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: Op
-          }), (0, zp.jsx)("circle", {
+            r: qY
+          }), (0, vY.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: Op,
-            strokeDasharray: `${Ip*Dp} ${Dp}`,
+            r: qY,
+            strokeDasharray: `${pY*BY} ${BY}`,
             transform: "rotate(-90 28 28)"
-          }), (0, zp.jsx)("circle", {
+          }), (0, vY.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, zp.jsx)("span", {
+        }), (0, vY.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: op
+          children: QY
         })]
       })
     }
   },
-  7631: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ip
+  7664: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(7593),
-      Dp = gp(1962),
-      ap = gp(1521),
-      Bp = gp(5936),
-      Ip = gp(6059),
-      lp = gp(1875),
-      bp = gp(5942),
-      jp = gp(7634),
-      qp = gp(7642),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(7630),
+      BY = bY(1914),
+      VY = bY(1517),
+      yY = bY(5805),
+      pY = bY(5929),
+      ZY = bY(1813),
+      fY = bY(5811),
+      CY = bY(7667),
+      oY = bY(7670),
+      FY = bY(1418);
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        folderName: op,
-        onTexturePackUpdated: Tp,
-        disabled: ip = !1,
-        maxFileSizeMb: Up,
-        packOwner: rp
-      } = pp;
+        folderName: QY,
+        onTexturePackUpdated: HY,
+        disabled: xY = !1,
+        maxFileSizeMb: KY,
+        packOwner: eY
+      } = YY;
       const {
-        t: dp
-      } = (0, ap.D)(), [Vp, vp] = (0, Zp.useState)(!1), [Sp, Rp] = (0, Zp.useState)(null), [Fp, Ap] = (0, Zp.useState)(null), yp = (0, Zp.useRef)(null);
-      async function sp(pp) {
-        vp(!0);
+        t: DY
+      } = (0, VY.B)(), [GY, AY] = (0, lY.useState)(!1), [LY, mY] = (0, lY.useState)(null), [PY, rY] = (0, lY.useState)(null), jY = (0, lY.useRef)(null);
+      async function cY(YY) {
+        AY(!0);
         try {
-          const op = await (0, Bp.o)(pp);
-          if ("customGame" === rp && (0, Ip.h)(op)) return void Rp(dp(Ip.c));
-          if (void 0 !== Up) {
-            const pp = JSON.stringify(op).length / 1048576;
-            if (pp > Up) return void Rp(dp("customTexturePack:packTooBig", {
-              size: pp.toFixed(1),
-              max: Up
+          const QY = await (0, yY.o)(YY);
+          if ("customGame" === eY && (0, pY.p)(QY)) return void mY(DY(pY.e));
+          if (void 0 !== KY) {
+            const YY = JSON.stringify(QY).length / 1048576;
+            if (YY > KY) return void mY(DY("customTexturePack:packTooBig", {
+              size: YY.toFixed(1),
+              max: KY
             }))
           }
-          Rp(null), Ap(null), Tp(op), yp.current = op,
-            function(pp, op) {
-              const Zp = pp.modelOverrides;
-              Zp && Promise.all([gp.e(287), gp.e(286)]).then((() => gp(38626))).then((gp => {
+          mY(null), rY(null), HY(QY), jY.current = QY,
+            function(YY, QY) {
+              const lY = YY.modelOverrides;
+              lY && Promise.all([bY.e(287), bY.e(286)]).then((() => bY(38758))).then((bY => {
                 let {
-                  packDisplayName: Tp,
-                  refusedPackModels: zp,
-                  packModelSummary: Op
-                } = gp;
-                const Dp = Tp(pp.metaData);
-                op(Op(Dp, zp(Dp, Zp, !1)))
-              })).catch((pp => {
-                console.error("Checking the texture pack's models failed:", pp)
+                  packDisplayName: HY,
+                  refusedPackModels: vY,
+                  packModelSummary: qY
+                } = bY;
+                const BY = HY(YY.metaData);
+                QY(qY(BY, vY(BY, lY, !1)))
+              })).catch((YY => {
+                console.error("Checking the texture pack's models failed:", YY)
               }))
-            }(op, (pp => {
-              yp.current === op && Ap(pp)
+            }(QY, (YY => {
+              jY.current === QY && rY(YY)
             }))
-        } catch (op) {
-          if (op instanceof bp.d) {
-            const pp = "customTexturePack:invalidPack" !== op.translationKey || (0, qp.d)() ? op.translationKey : "customTexturePack:invalidPackZip";
-            Rp((0, jp.m)(dp, pp, op.params))
-          } else console.error("Couldn't read the texture pack", op), Rp(dp("customTexturePack:errorTitle"))
+        } catch (QY) {
+          if (QY instanceof fY.e) {
+            const YY = "customTexturePack:invalidPack" !== QY.translationKey || (0, oY.f)() ? QY.translationKey : "customTexturePack:invalidPackZip";
+            mY((0, CY.h)(DY, YY, QY.params))
+          } else console.error("Couldn't read the texture pack", QY), mY(DY("customTexturePack:errorTitle"))
         } finally {
-          vp(!1)
+          AY(!1)
         }
       }
       const {
-        getRootProps: Jp,
-        getInputProps: Lp,
-        isDragActive: kp,
-        open: Mp
-      } = (0, Op.d)({
-        onDrop: sp,
+        getRootProps: hY,
+        getInputProps: wY,
+        isDragActive: dY,
+        open: gY
+      } = (0, qY.e)({
+        onDrop: cY,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: ip
+        disabled: xY
       });
-      return (0, Cp.jsxs)("div", {
+      return (0, FY.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Cp.jsxs)("div", {
+        children: [(0, FY.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [dp("settingsMenu:customTextureWarning"), ".", (0, Cp.jsx)("br", {}), dp("settingsMenu:viewDocumentation"), ":", " ", (0, Cp.jsx)("a", {
+          children: [DY("settingsMenu:customTextureWarning"), ".", (0, FY.jsx)("br", {}), DY("settingsMenu:viewDocumentation"), ":", " ", (0, FY.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Sp && (0, Cp.jsxs)("div", {
+        }), LY && (0, FY.jsxs)("div", {
           className: "CustomTextureError",
-          children: [dp("general:error"), ": ", Sp]
-        }), Fp && (0, Cp.jsx)("div", {
+          children: [DY("general:error"), ": ", LY]
+        }), PY && (0, FY.jsx)("div", {
           className: "CustomTextureError",
-          children: Fp
-        }), (0, Cp.jsxs)("div", {
-          ...Jp({
-            className: zp()("CustomTextureFolderUpload", {
-              ActiveDrag: kp,
-              Disabled: ip
+          children: PY
+        }), (0, FY.jsxs)("div", {
+          ...hY({
+            className: vY()("CustomTextureFolderUpload", {
+              ActiveDrag: dY,
+              Disabled: xY
             })
           }),
-          children: [(0, Cp.jsx)("input", {
-            ...Lp({
+          children: [(0, FY.jsx)("input", {
+            ...wY({
               webkitdirectory: "true"
             })
-          }), Vp && (0, Cp.jsx)("div", {
+          }), GY && (0, FY.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Cp.jsx)(Dp.d, {})
-          }), !Vp && !kp && op && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+            children: (0, FY.jsx)(BY.d, {})
+          }), !GY && !dY && QY && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Cp.jsx)(lp.e, {
+              children: (0, FY.jsx)(ZY.e, {
                 name: "folder-image"
               })
-            }), (0, Cp.jsx)("div", {
+            }), (0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: op
+              children: QY
             })]
-          }), !Vp && (kp || !op) && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+          }), !GY && (dY || !QY) && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Cp.jsx)(lp.e, {
+              children: (0, FY.jsx)(ZY.e, {
                 name: "up-from-bracket"
               })
-            }), (0, Cp.jsx)("div", {
+            }), (0, FY.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: dp((0, qp.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: DY((0, oY.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Vp && (0, Cp.jsx)(qp.b, {
-            disabled: ip,
-            openFolderPicker: Mp,
-            onFiles: pp => {
-              sp(pp)
+          }), !GY && (0, FY.jsx)(oY.d, {
+            disabled: xY,
+            openFolderPicker: gY,
+            onFiles: YY => {
+              cY(YY)
             }
           })]
         })]
       })
     }
   },
-  7642: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip,
-      d: () => Bp
+  7670: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      f: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(1954),
-      zp = gp(1521),
-      Op = gp(106),
-      Dp = gp(5889),
-      ap = gp(1620);
+    var lY = bY(64),
+      HY = bY(1900),
+      vY = bY(1517),
+      qY = bY(105),
+      BY = bY(5767),
+      VY = bY(1418);
 
-    function Bp() {
-      return !(0, Op.isMobile)()
+    function yY() {
+      return !(0, qY.isMobile)()
     }
 
-    function Ip(pp) {
+    function pY(YY) {
       let {
-        disabled: op,
-        openFolderPicker: gp,
-        onFiles: Op
-      } = pp;
+        disabled: QY,
+        openFolderPicker: bY,
+        onFiles: qY
+      } = YY;
       const {
-        t: Ip
-      } = (0, zp.D)(), lp = (0, Zp.useRef)(null);
-      return (0, ap.jsxs)("div", {
+        t: pY
+      } = (0, vY.B)(), ZY = (0, lY.useRef)(null);
+      return (0, VY.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, ap.jsx)("input", {
-          ref: lp,
+        children: [(0, VY.jsx)("input", {
+          ref: ZY,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(pp) {
-            const op = Array.from(pp.target.files);
-            pp.target.value = "", Op(op)
+          onChange: function(YY) {
+            const QY = Array.from(YY.target.files);
+            YY.target.value = "", qY(QY)
           }
-        }), Bp() && (0, ap.jsx)(Tp.d, {
-          disabled: op,
-          onClick: gp,
-          children: Ip("general:chooseFolder")
-        }), (0, ap.jsx)(Tp.d, {
-          disabled: op,
+        }), yY() && (0, VY.jsx)(HY.e, {
+          disabled: QY,
+          onClick: bY,
+          children: pY("general:chooseFolder")
+        }), (0, VY.jsx)(HY.e, {
+          disabled: QY,
           onClick: () => {
-            (0, Dp.f)(lp.current)
+            (0, BY.e)(ZY.current)
           },
-          children: Ip("general:chooseZip")
+          children: pY("general:chooseZip")
         })]
       })
     }
   },
-  7625: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Cp,
-      f: () => ip
+  7660: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      e: () => xY
     });
-    var Zp = gp(5936),
-      Tp = gp(2994),
-      zp = gp(64),
-      Op = gp(1396),
-      Dp = gp.n(Op),
-      ap = gp(1607),
-      Bp = gp(1962),
-      Ip = gp(5932),
-      lp = gp(1840),
-      bp = gp(7631),
-      jp = gp(7646),
-      qp = gp(1620);
+    var lY = bY(5805),
+      HY = bY(2900),
+      vY = bY(64),
+      qY = bY(1391),
+      BY = bY.n(qY),
+      VY = bY(1587),
+      yY = bY(1914),
+      pY = bY(5796),
+      ZY = bY(1776),
+      fY = bY(7664),
+      CY = bY(7674),
+      oY = bY(1418);
 
-    function Cp() {
-      var pp;
-      const [, op] = (0, zp.useReducer)((pp => pp + 1), 0);
+    function FY() {
+      var YY;
+      const [, QY] = (0, vY.useReducer)((YY => YY + 1), 0);
 
-      function gp(pp) {
-        Ip.c.setFromJson(pp, "player");
-        const gp = Ip.c.saveTexturePack(),
-          Zp = Ip.c.toJson();
-        gp.then((pp => {
-          pp && (0, jp.b)(Zp)
-        })), op()
+      function bY(YY) {
+        pY.e.setFromJson(YY, "player");
+        const bY = pY.e.saveTexturePack(),
+          lY = pY.e.toJson();
+        bY.then((YY => {
+          YY && (0, CY.e)(lY)
+        })), QY()
       }
-      async function Op(pp) {
-        if (Ip.c.getId() !== pp.metaData.id) {
-          if (Ip.c.getId() === Tp.o.CUSTOM && Ip.c.getFromFolderName()) {
-            const pp = lp.NotificationProvider.showPromptPopup({
+      async function qY(YY) {
+        if (pY.e.getId() !== YY.metaData.id) {
+          if (pY.e.getId() === HY.n.CUSTOM && pY.e.getFromFolderName()) {
+            const YY = ZY.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -962,27 +962,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await pp.getResult()) return
+            if (!0 !== await YY.getResult()) return
           }
-          gp(pp)
+          bY(YY)
         }
       }
-      const Dp = Zp.b,
-        ap = [Dp, ...Object.values(Tp.o).filter((pp => pp !== Dp))];
-      return (0, qp.jsx)(qp.Fragment, {
-        children: (0, qp.jsxs)("div", {
+      const BY = lY.c,
+        VY = [BY, ...Object.values(HY.n).filter((YY => YY !== BY))];
+      return (0, oY.jsx)(oY.Fragment, {
+        children: (0, oY.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, qp.jsx)("div", {
+          children: [(0, oY.jsx)("div", {
             className: "TexturePackList",
-            children: ap.map((pp => (0, qp.jsx)(ip, {
-              id: pp,
-              isSelected: pp === Ip.c.getId(),
-              setSelected: Op
-            }, pp)))
-          }), Ip.c.getId() === Tp.o.CUSTOM && (0, qp.jsx)(bp.d, {
-            folderName: null !== (pp = Ip.c.getFromFolderName()) && void 0 !== pp ? pp : null,
-            onTexturePackUpdated: function(pp) {
-              gp(pp)
+            children: VY.map((YY => (0, oY.jsx)(xY, {
+              id: YY,
+              isSelected: YY === pY.e.getId(),
+              setSelected: qY
+            }, YY)))
+          }), pY.e.getId() === HY.n.CUSTOM && (0, oY.jsx)(fY.b, {
+            folderName: null !== (YY = pY.e.getFromFolderName()) && void 0 !== YY ? YY : null,
+            onTexturePackUpdated: function(YY) {
+              bY(YY)
             },
             packOwner: "player"
           })]
@@ -990,216 +990,216 @@ export const modules = {
       })
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        id: op,
-        isSelected: gp,
-        setSelected: Op,
-        disabled: Ip = !1
-      } = pp;
-      const [lp, bp] = (0, zp.useState)(!0), [jp, Cp] = (0, zp.useState)(""), [ip, Up] = (0, zp.useState)(""), [rp, dp] = (0, zp.useState)(""), Vp = (0, zp.useRef)({});
-      return (0, zp.useEffect)((() => {
-        (0, Zp.l)(op).then((pp => {
-          var op;
-          pp && (Vp.current = pp, bp(!1), Cp(Vp.current.metaData.name), Up(Vp.current.metaData.author), dp(null !== (op = Vp.current.metaData.previewImage) && void 0 !== op ? op : ""))
-        })).catch((pp => {
-          console.warn(`Failed to fetch texture pack ${op}`, pp)
+        id: QY,
+        isSelected: bY,
+        setSelected: qY,
+        disabled: pY = !1
+      } = YY;
+      const [ZY, fY] = (0, vY.useState)(!0), [CY, FY] = (0, vY.useState)(""), [xY, KY] = (0, vY.useState)(""), [eY, DY] = (0, vY.useState)(""), GY = (0, vY.useRef)({});
+      return (0, vY.useEffect)((() => {
+        (0, lY.k)(QY).then((YY => {
+          var QY;
+          YY && (GY.current = YY, fY(!1), FY(GY.current.metaData.name), KY(GY.current.metaData.author), DY(null !== (QY = GY.current.metaData.previewImage) && void 0 !== QY ? QY : ""))
+        })).catch((YY => {
+          console.warn(`Failed to fetch texture pack ${QY}`, YY)
         }))
-      }), [op]), (0, qp.jsxs)(ap.b, {
+      }), [QY]), (0, oY.jsxs)(VY.c, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Ip || void 0,
-        className: Dp()("TexturePack", {
-          Selected: gp,
-          Custom: op === Tp.o.CUSTOM,
-          Disabled: Ip
+        "aria-disabled": pY || void 0,
+        className: BY()("TexturePack", {
+          Selected: bY,
+          Custom: QY === HY.n.CUSTOM,
+          Disabled: pY
         }),
         onClick: () => {
-          lp || Ip || Op(Vp.current)
+          ZY || pY || qY(GY.current)
         },
-        children: [(0, qp.jsx)("div", {
+        children: [(0, oY.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: rp ? `url(${rp})` : void 0
+            backgroundImage: eY ? `url(${eY})` : void 0
           }
-        }), lp && (0, qp.jsx)("div", {
+        }), ZY && (0, oY.jsx)("div", {
           className: "TexturePackName",
-          children: (0, qp.jsx)(Bp.d, {})
-        }), !lp && jp && (0, qp.jsx)("div", {
+          children: (0, oY.jsx)(yY.d, {})
+        }), !ZY && CY && (0, oY.jsx)("div", {
           className: "TexturePackName",
-          children: jp
-        }), !lp && ip && (0, qp.jsx)("div", {
+          children: CY
+        }), !ZY && xY && (0, oY.jsx)("div", {
           className: "TexturePackAuthor",
-          children: ip
+          children: xY
         })]
       })
     }
   },
-  7634: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      i: () => Op,
-      m: () => zp
+  7667: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => BY,
+      e: () => qY,
+      h: () => vY
     });
-    var Zp = gp(5607);
-    const Tp = [pp => pp.strict ? "strict" : "nonStrict", pp => pp.program];
+    var lY = bY(5517);
+    const HY = [YY => YY.strict ? "strict" : "nonStrict", YY => YY.program];
 
-    function zp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Zp = {};
-      for (const Tp in gp) Zp[Tp] = `\0${Tp}\0`;
-      return pp(op, Zp).replace(/\0(\w+)\0/g, ((pp, op) => gp[op]))
+    function vY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const lY = {};
+      for (const HY in bY) lY[HY] = `\0${HY}\0`;
+      return YY(QY, lY).replace(/\0(\w+)\0/g, ((YY, QY) => bY[QY]))
     }
 
-    function Op(pp) {
-      return null === pp.file ? null : pp.line > 0 ? `${pp.file}:${pp.line}` : pp.file
+    function qY(YY) {
+      return null === YY.file ? null : YY.line > 0 ? `${YY.file}:${YY.line}` : YY.file
     }
 
-    function Dp(pp) {
-      const op = new Map(pp.map((pp => [ap(pp).join("."), pp])));
-      if (0 === op.size) return [];
-      const gp = Ip([...op.values()]);
-      return 0 === gp[0].length ? [] : gp
+    function BY(YY) {
+      const QY = new Map(YY.map((YY => [VY(YY).join("."), YY])));
+      if (0 === QY.size) return [];
+      const bY = pY([...QY.values()]);
+      return 0 === bY[0].length ? [] : bY
     }
 
-    function ap(pp) {
-      return Tp.map((op => op(pp)))
+    function VY(YY) {
+      return HY.map((QY => QY(YY)))
     }
-    const Bp = Tp.map((pp => new Set(Zp.d.map(pp)).size));
+    const yY = HY.map((YY => new Set(lY.g.map(YY)).size));
 
-    function Ip(pp) {
-      const op = Tp.map((op => new Set(pp.map(op)))),
-        gp = op.reduce(((pp, op) => pp * op.size), 1),
-        Zp = op.every(((pp, op) => 1 === pp.size || pp.size === Bp[op]));
-      if (gp === pp.length && Zp) return [Tp.filter(((pp, gp) => 1 === op[gp].size)).map((op => op(pp[0])))];
-      let zp = null;
-      for (let Op = 0; Op < Tp.length; Op++) {
-        if (1 === op[Op].size) continue;
-        const gp = lp(pp, Tp[Op]).flatMap(Ip);
-        (null === zp || gp.length < zp.length) && (zp = gp)
+    function pY(YY) {
+      const QY = HY.map((QY => new Set(YY.map(QY)))),
+        bY = QY.reduce(((YY, QY) => YY * QY.size), 1),
+        lY = QY.every(((YY, QY) => 1 === YY.size || YY.size === yY[QY]));
+      if (bY === YY.length && lY) return [HY.filter(((YY, bY) => 1 === QY[bY].size)).map((QY => QY(YY[0])))];
+      let vY = null;
+      for (let qY = 0; qY < HY.length; qY++) {
+        if (1 === QY[qY].size) continue;
+        const bY = ZY(YY, HY[qY]).flatMap(pY);
+        (null === vY || bY.length < vY.length) && (vY = bY)
       }
-      return zp
+      return vY
     }
 
-    function lp(pp, op) {
-      const gp = new Map;
-      for (const Tp of pp) {
-        var Zp;
-        const pp = op(Tp);
-        gp.set(pp, [...null !== (Zp = gp.get(pp)) && void 0 !== Zp ? Zp : [], Tp])
+    function ZY(YY, QY) {
+      const bY = new Map;
+      for (const HY of YY) {
+        var lY;
+        const YY = QY(HY);
+        bY.set(YY, [...null !== (lY = bY.get(YY)) && void 0 !== lY ? lY : [], HY])
       }
-      return [...gp.values()]
+      return [...bY.values()]
     }
   },
-  37983: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ap
+  38152: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY
     });
-    var Zp = gp(5225),
-      Tp = gp(1521),
-      zp = gp(5257),
-      Op = gp(1954),
-      Dp = gp(1620);
+    var lY = bY(5126),
+      HY = bY(1517),
+      vY = bY(5163),
+      qY = bY(1900),
+      BY = bY(1418);
 
-    function ap(pp) {
+    function VY(YY) {
       let {
-        text: op,
-        shareLabel: gp
-      } = pp;
+        text: QY,
+        shareLabel: bY
+      } = YY;
       const {
-        t: ap
-      } = (0, Tp.D)(), [Bp, Ip] = (0, zp.g)(), lp = void 0 !== gp && (0, zp.b)();
-      return (0, Dp.jsxs)("div", {
+        t: VY
+      } = (0, HY.B)(), [yY, pY] = (0, vY.j)(), ZY = void 0 !== bY && (0, vY.d)();
+      return (0, BY.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, Dp.jsx)("div", {
+        children: [(0, BY.jsx)("div", {
           className: "CopyTextRowText",
-          children: op
-        }), (0, Dp.jsx)(Op.d, {
+          children: QY
+        }), (0, BY.jsx)(qY.e, {
           className: "CopyTextRowButton",
           onClick: () => {
-            lp ? (0, zp.f)(op, {
+            ZY ? (0, vY.g)(QY, {
               useShareSheet: !0,
-              onOutcome: pp => {
-                "copied" === pp && Ip()
+              onOutcome: YY => {
+                "copied" === YY && pY()
               }
-            }) : ((0, Zp.h)(op).catch((pp => {
-              console.error("Failed to copy text:", pp)
-            })), Ip())
+            }) : ((0, lY.k)(QY).catch((YY => {
+              console.error("Failed to copy text:", YY)
+            })), pY())
           },
-          disabled: Bp,
-          children: Bp ? ap("general:copied") : lp ? gp : ap("general:copy")
+          disabled: yY,
+          children: yY ? VY("general:copied") : ZY ? bY : VY("general:copy")
         })]
       })
     }
   },
-  37878: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip
+  38068: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1875),
-      Op = gp(2823),
-      Dp = gp(1954),
-      ap = gp(37864),
-      Bp = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1813),
+      qY = bY(2750),
+      BY = bY(1900),
+      VY = bY(38052),
+      yY = bY(1418);
 
-    function Ip(pp) {
+    function pY(YY) {
       let {
-        items: op,
-        link: gp,
-        onClick: Zp,
-        selectedItemId: Ip,
-        padStartsOnTab: lp = !0,
-        ariaLabel: bp
-      } = pp;
-      return (0, Bp.jsxs)("div", {
+        items: QY,
+        link: bY,
+        onClick: lY,
+        selectedItemId: pY,
+        padStartsOnTab: ZY = !0,
+        ariaLabel: fY
+      } = YY;
+      return (0, yY.jsxs)("div", {
         className: "MenuSideBarBody",
         "data-pad-tabs": "2",
-        children: [(0, Bp.jsx)("div", {
+        children: [(0, yY.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": bp,
-          children: op.map((pp => (0, Bp.jsxs)("button", {
+          "aria-label": fY,
+          children: QY.map((YY => (0, yY.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": pp.id,
-            "data-pad-selected": Ip === pp.id ? "true" : void 0,
-            "data-pad-default-focus": lp && Ip === pp.id || void 0,
-            "aria-pressed": Ip === pp.id,
-            className: Tp()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: Ip === pp.id
+            "data-menu-tab": YY.id,
+            "data-pad-selected": pY === YY.id ? "true" : void 0,
+            "data-pad-default-focus": ZY && pY === YY.id || void 0,
+            "aria-pressed": pY === YY.id,
+            className: HY()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: pY === YY.id
             }),
-            onMouseDown: Dp.db,
+            onMouseDown: BY.db,
             onClick: () => {
-              Zp(pp.id)
+              lY(YY.id)
             },
-            children: [void 0 !== pp.icon && (0, Bp.jsx)("div", {
+            children: [void 0 !== YY.icon && (0, yY.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, Bp.jsx)(ap.c, {
-                icon: pp.icon
+              children: (0, yY.jsx)(VY.c, {
+                icon: YY.icon
               })
-            }), (0, Bp.jsx)("div", {
+            }), (0, yY.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: pp.title
-            }), pp.redDot && (0, Bp.jsx)(Op.e, {
+              children: YY.title
+            }), YY.redDot && (0, yY.jsx)(qY.c, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, pp.id)))
-        }), gp && (0, Bp.jsxs)("div", {
-          ...(0, Dp.fb)(),
+          }, YY.id)))
+        }), bY && (0, yY.jsxs)("div", {
+          ...(0, BY.fb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: gp.onClick,
-          children: [(0, Bp.jsx)("div", {
+          onClick: bY.onClick,
+          children: [(0, yY.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, Bp.jsx)(zp.e, {
-              name: gp.faIcon
+            children: (0, yY.jsx)(vY.e, {
+              name: bY.faIcon
             })
-          }), (0, Bp.jsx)("div", {
-            children: gp.title
-          }), (0, Bp.jsx)(zp.e, {
+          }), (0, yY.jsx)("div", {
+            children: bY.title
+          }), (0, yY.jsx)(vY.e, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1207,490 +1207,490 @@ export const modules = {
       })
     }
   },
-  9249: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  9403: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    var Zp = gp(64),
-      Tp = gp(33);
+    var lY = bY(64),
+      HY = bY(29);
 
-    function zp(pp, op) {
-      var gp;
-      const [zp, Op] = (0, Zp.useState)(null !== (gp = Tp.j.getItem(pp)) && void 0 !== gp ? gp : op);
-      return [zp, op => {
-        Tp.j.setItem(pp, op), Op(op)
+    function vY(YY, QY) {
+      var bY;
+      const [vY, qY] = (0, lY.useState)(null !== (bY = HY.k.getItem(YY)) && void 0 !== bY ? bY : QY);
+      return [vY, QY => {
+        HY.k.setItem(YY, QY), qY(QY)
       }]
     }
   },
-  37868: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  38055: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    var Zp = gp(64);
+    var lY = bY(64);
 
-    function Tp(pp) {
+    function HY(YY) {
       let {
-        attached: op = !0,
-        onWheel: gp
+        attached: QY = !0,
+        onWheel: bY
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Tp = (0, Zp.useRef)(gp);
-      Tp.current = gp, (0, Zp.useEffect)((() => {
-        if (!op) return;
-        const gp = pp.current;
+      const HY = (0, lY.useRef)(bY);
+      HY.current = bY, (0, lY.useEffect)((() => {
+        if (!QY) return;
+        const bY = YY.current;
 
-        function Zp(pp) {
-          var op;
-          null === (op = Tp.current) || void 0 === op || op.call(Tp), Math.abs(pp.deltaY) <= Math.abs(pp.deltaX) || gp.scrollWidth <= gp.clientWidth || (pp.preventDefault(), gp.scrollLeft += pp.deltaY)
+        function lY(YY) {
+          var QY;
+          null === (QY = HY.current) || void 0 === QY || QY.call(HY), Math.abs(YY.deltaY) <= Math.abs(YY.deltaX) || bY.scrollWidth <= bY.clientWidth || (YY.preventDefault(), bY.scrollLeft += YY.deltaY)
         }
-        return gp.addEventListener("wheel", Zp, {
+        return bY.addEventListener("wheel", lY, {
           passive: !1
         }), () => {
-          gp.removeEventListener("wheel", Zp)
+          bY.removeEventListener("wheel", lY)
         }
-      }), [pp, op])
+      }), [YY, QY])
     }
   },
-  38272: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ip,
-      g: () => lp
+  38430: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY,
+      e: () => ZY
     });
-    var Zp = gp(11718),
-      Tp = gp(20),
-      zp = gp(1946),
-      Op = gp(38244),
-      Dp = gp(38265);
-    const ap = "bedwarsShopKey";
-    let Bp = null;
+    var lY = bY(11898),
+      HY = bY(18),
+      vY = bY(1897),
+      qY = bY(38403),
+      BY = bY(38419);
+    const VY = "bedwarsShopKey";
+    let yY = null;
 
-    function Ip(pp, op) {
-      const gp = (0, Dp.C)(pp, (pp => (0, Op.g)(op, pp, (0, Zp.c)(pp, null))));
-      JSON.stringify(gp) !== JSON.stringify(Bp) && (Bp = gp, Tp.e.Zl(ap, gp, !0))
+    function pY(YY, QY) {
+      const bY = (0, BY.E)(YY, (YY => (0, qY.f)(QY, YY, (0, lY.e)(YY, null))));
+      JSON.stringify(bY) !== JSON.stringify(yY) && (yY = bY, HY.n.Rp(VY, bY, !0))
     }
 
-    function lp() {
-      return (0, zp.h)(ap, Bp)
+    function ZY() {
+      return (0, vY.f)(VY, yY)
     }
   },
-  38265: (pp, op, gp) => {
-    gp.d(op, {
-      C: () => yp,
-      E: () => Vp,
-      H: () => dp,
-      J: () => Up,
-      b: () => Cp,
-      d: () => ap,
-      g: () => lp,
-      h: () => vp,
-      j: () => bp,
-      l: () => rp,
-      o: () => Ip,
-      s: () => Bp,
-      u: () => Rp,
-      y: () => ip
+  38419: (YY, QY, bY) => {
+    bY.d(QY, {
+      C: () => xY,
+      E: () => jY,
+      I: () => GY,
+      J: () => DY,
+      N: () => KY,
+      d: () => FY,
+      g: () => VY,
+      j: () => ZY,
+      l: () => AY,
+      p: () => fY,
+      t: () => eY,
+      x: () => pY,
+      y: () => yY,
+      z: () => mY
     });
-    var Zp = gp(38270),
-      Tp = gp(38244),
-      zp = gp(1432);
-    const Op = {
+    var lY = bY(38421),
+      HY = bY(38403),
+      vY = bY(1436);
+    const qY = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      Dp = {
+      BY = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function ap(pp, op) {
-      return (0, zp.g)(pp, op) ? "upright" : (0, zp.d)(pp, op) ? "phone" : "wide"
+    function VY(YY, QY) {
+      return (0, vY.p)(YY, QY) ? "upright" : (0, vY.i)(YY, QY) ? "phone" : "wide"
     }
 
-    function Bp(pp) {
-      return null === pp || "recycle" === pp
+    function yY(YY) {
+      return null === YY || "recycle" === YY
     }
 
-    function Ip(pp) {
-      return Object.keys(pp).some((op => !!pp[op].bedwars))
+    function pY(YY) {
+      return Object.keys(YY).some((QY => !!YY[QY].bedwars))
     }
 
-    function lp(pp) {
-      const op = [],
-        gp = [];
-      for (const Zp of (0, Tp.o)(pp)) {
-        const Tp = pp[Zp].bedwars;
-        Tp ? op.push({
-          categoryKey: Zp,
-          tab: Tp.tab
-        }) : gp.push({
-          categoryKey: Zp,
+    function ZY(YY) {
+      const QY = [],
+        bY = [];
+      for (const lY of (0, HY.r)(YY)) {
+        const HY = YY[lY].bedwars;
+        HY ? QY.push({
+          categoryKey: lY,
+          tab: HY.tab
+        }) : bY.push({
+          categoryKey: lY,
           tab: null
         })
       }
-      return [...op, ...gp]
+      return [...QY, ...bY]
     }
 
-    function bp(pp) {
-      return lp(pp).map((pp => {
+    function fY(YY) {
+      return ZY(YY).map((YY => {
         let {
-          categoryKey: op
-        } = pp;
-        return op
+          categoryKey: QY
+        } = YY;
+        return QY
       }))
     }
 
-    function jp(pp, op) {
-      var gp, Zp;
-      return null !== (gp = null === (Zp = lp(pp).find((pp => {
+    function CY(YY, QY) {
+      var bY, lY;
+      return null !== (bY = null === (lY = ZY(YY).find((YY => {
         let {
-          tab: gp
-        } = pp;
-        return op(gp)
-      }))) || void 0 === Zp ? void 0 : Zp.categoryKey) && void 0 !== gp ? gp : null
+          tab: bY
+        } = YY;
+        return QY(bY)
+      }))) || void 0 === lY ? void 0 : lY.categoryKey) && void 0 !== bY ? bY : null
     }
 
-    function qp(pp) {
-      for (const gp in pp) {
-        var op;
-        const Zp = null === (op = pp[gp].bedwars) || void 0 === op ? void 0 : op.grid;
-        if (Zp) return Zp
+    function oY(YY) {
+      for (const bY in YY) {
+        var QY;
+        const lY = null === (QY = YY[bY].bedwars) || void 0 === QY ? void 0 : QY.grid;
+        if (lY) return lY
       }
       return null
     }
 
-    function Cp(pp, op) {
-      const gp = qp(pp);
-      return gp ? "upright" === op ? {
-        ...Dp,
-        columns: gp.uprightColumns,
+    function FY(YY, QY) {
+      const bY = oY(YY);
+      return bY ? "upright" === QY ? {
+        ...BY,
+        columns: bY.uprightColumns,
         fullTiles: !0
-      } : "phone" === op ? {
-        columns: gp.columns,
+      } : "phone" === QY ? {
+        columns: bY.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...Op,
-        columns: gp.columns
-      } : "upright" === op ? Dp : Op
+        ...qY,
+        columns: bY.columns
+      } : "upright" === QY ? BY : qY
     }
 
-    function ip(pp, op) {
-      const gp = function(pp, op) {
+    function xY(YY, QY) {
+      const bY = function(YY, QY) {
         let {
-          columns: gp
-        } = op, Zp = 1;
+          columns: bY
+        } = QY, lY = 1;
         for (const {
-            categoryKey: Tp,
-            tab: zp
+            categoryKey: HY,
+            tab: vY
           }
-          of lp(pp)) {
-          if (Bp(zp)) continue;
-          const op = pp[Tp].items,
-            Op = Math.ceil(Vp(op).length / gp);
-          Zp = Math.max(Zp, vp(op).length > 0 ? Op + 1 : Op)
+          of ZY(YY)) {
+          if (yY(vY)) continue;
+          const QY = YY[HY].items,
+            qY = Math.ceil(GY(QY).length / bY);
+          lY = Math.max(lY, AY(QY).length > 0 ? qY + 1 : qY)
         }
-        return Zp
-      }(pp, op);
-      return qp(pp) ? {
-        rows: op.maxRows,
-        scrolls: op.fullTiles || gp > op.maxRows
+        return lY
+      }(YY, QY);
+      return oY(YY) ? {
+        rows: QY.maxRows,
+        scrolls: QY.fullTiles || bY > QY.maxRows
       } : {
-        rows: Math.min(op.maxRows, gp),
-        scrolls: gp > op.maxRows
+        rows: Math.min(QY.maxRows, bY),
+        scrolls: bY > QY.maxRows
       }
     }
 
-    function Up(pp, op, gp) {
-      var Zp;
-      const Tp = qp(pp);
-      return "upright" === gp && Tp && null !== (Zp = pp[op].bedwars) && void 0 !== Zp && Zp.transposeUpright ? Tp.columns : null
+    function KY(YY, QY, bY) {
+      var lY;
+      const HY = oY(YY);
+      return "upright" === bY && HY && null !== (lY = YY[QY].bedwars) && void 0 !== lY && lY.transposeUpright ? HY.columns : null
     }
 
-    function rp(pp) {
-      return Object.values(pp).some((pp => {
-        var op;
-        return void 0 !== (null === (op = pp.bedwars) || void 0 === op ? void 0 : op.chipIn)
+    function eY(YY) {
+      return Object.values(YY).some((YY => {
+        var QY;
+        return void 0 !== (null === (QY = YY.bedwars) || void 0 === QY ? void 0 : QY.chipIn)
       }))
     }
 
-    function dp(pp, op) {
-      const gp = pp.bedwars;
-      return null !== gp && void 0 !== gp && gp.lost ? "lost" : !1 === pp.canBuy || null !== gp && void 0 !== gp && gp.tiers && gp.tiers.owned >= gp.tiers.total ? "done" : op ? "buy" : "short"
+    function DY(YY, QY) {
+      const bY = YY.bedwars;
+      return null !== bY && void 0 !== bY && bY.lost ? "lost" : !1 === YY.canBuy || null !== bY && void 0 !== bY && bY.tiers && bY.tiers.owned >= bY.tiers.total ? "done" : QY ? "buy" : "short"
     }
 
-    function Vp(pp) {
-      return (0, Tp.o)(pp).filter((op => {
-        var gp;
-        return !(null !== (gp = pp[op].bedwars) && void 0 !== gp && gp.board)
+    function GY(YY) {
+      return (0, HY.r)(YY).filter((QY => {
+        var bY;
+        return !(null !== (bY = YY[QY].bedwars) && void 0 !== bY && bY.board)
       }))
     }
 
-    function vp(pp) {
-      const op = [];
-      for (const Tp of Zp.e)
-        for (const Zp in pp) {
-          var gp;
-          (null === (gp = pp[Zp].bedwars) || void 0 === gp ? void 0 : gp.board) === Tp && op.push({
-            stat: Tp,
-            itemKey: Zp
+    function AY(YY) {
+      const QY = [];
+      for (const HY of lY.f)
+        for (const lY in YY) {
+          var bY;
+          (null === (bY = YY[lY].bedwars) || void 0 === bY ? void 0 : bY.board) === HY && QY.push({
+            stat: HY,
+            itemKey: lY
           })
         }
-      return op
+      return QY
     }
-    const Sp = ["quickBuy", "luckyBlocks"];
+    const LY = ["quickBuy", "luckyBlocks"];
 
-    function Rp(pp) {
-      return null !== pp && Sp.includes(pp)
-    }
-
-    function Fp(pp) {
-      var op;
-      return null !== (op = jp(pp, Rp)) && void 0 !== op ? op : jp(pp, (pp => "upgrades" === pp))
+    function mY(YY) {
+      return null !== YY && LY.includes(YY)
     }
 
-    function Ap(pp, op) {
-      const gp = jp(pp, Rp);
-      return null !== gp && Object.values(pp[gp].items).some(op)
+    function PY(YY) {
+      var QY;
+      return null !== (QY = CY(YY, mY)) && void 0 !== QY ? QY : CY(YY, (YY => "upgrades" === YY))
     }
 
-    function yp(pp, op) {
-      return Ip(pp) ? {
-        opens: Fp(pp),
-        goldDot: Ap(pp, op)
+    function rY(YY, QY) {
+      const bY = CY(YY, mY);
+      return null !== bY && Object.values(YY[bY].items).some(QY)
+    }
+
+    function jY(YY, QY) {
+      return pY(YY) ? {
+        opens: PY(YY),
+        goldDot: rY(YY, QY)
       } : null
     }
   },
-  38111: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Cp,
-      g: () => qp
+  38267: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => FY,
+      g: () => oY
     });
-    gp(38115);
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(64),
-      Op = gp(38088);
+    bY(38275);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(64),
+      qY = bY(38251);
 
-    function Dp(pp, op) {
-      return Math.max(1, Math.round(pp * op))
+    function BY(YY, QY) {
+      return Math.max(1, Math.round(YY * QY))
     }
 
-    function ap(pp, op) {
-      const gp = op * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        Zp = function(pp, op) {
-          if (pp.lines) return Dp(pp.lineThickness, op) % 2;
-          if (pp.dot) return Dp(pp.dotSize, op) % 2;
-          return Bp(pp, op) % 2
-        }(pp, op),
-        Tp = Ip(pp.lineThickness * gp, Zp),
-        zp = Dp(pp.lineLength, gp),
-        Op = Math.round(pp.gap * gp),
-        ap = pp.outline > 0 ? Dp(pp.outline, gp) : 0,
-        bp = [];
-      if (pp.lines && (bp.push({
-          x: Tp + Op,
+    function VY(YY, QY) {
+      const bY = QY * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        lY = function(YY, QY) {
+          if (YY.lines) return BY(YY.lineThickness, QY) % 2;
+          if (YY.dot) return BY(YY.dotSize, QY) % 2;
+          return yY(YY, QY) % 2
+        }(YY, QY),
+        HY = pY(YY.lineThickness * bY, lY),
+        vY = BY(YY.lineLength, bY),
+        qY = Math.round(YY.gap * bY),
+        VY = YY.outline > 0 ? BY(YY.outline, bY) : 0,
+        fY = [];
+      if (YY.lines && (fY.push({
+          x: HY + qY,
           y: 0,
-          w: zp,
-          h: Tp,
+          w: vY,
+          h: HY,
           arm: "right"
-        }), bp.push({
-          x: -Op - zp,
+        }), fY.push({
+          x: -qY - vY,
           y: 0,
-          w: zp,
-          h: Tp,
+          w: vY,
+          h: HY,
           arm: "left"
-        }), bp.push({
+        }), fY.push({
           x: 0,
-          y: Tp + Op,
-          w: Tp,
-          h: zp,
+          y: HY + qY,
+          w: HY,
+          h: vY,
           arm: "down"
-        }), pp.tStyle || bp.push({
+        }), YY.tStyle || fY.push({
           x: 0,
-          y: -Op - zp,
-          w: Tp,
-          h: zp,
+          y: -qY - vY,
+          w: HY,
+          h: vY,
           arm: "up"
-        }), 0 === Op && bp.push({
+        }), 0 === qY && fY.push({
           x: 0,
           y: 0,
-          w: Tp,
-          h: Tp
-        })), pp.dot) {
-        const op = Ip(pp.dotSize * gp, Zp),
-          zp = pp.lines && 0 === Op && pp.dotSize > pp.lineThickness ? Math.max(op, Tp + 2) : op,
-          Dp = (Tp - zp) / 2;
-        bp.push({
-          x: Dp,
-          y: Dp,
-          w: zp,
-          h: zp
+          w: HY,
+          h: HY
+        })), YY.dot) {
+        const QY = pY(YY.dotSize * bY, lY),
+          vY = YY.lines && 0 === qY && YY.dotSize > YY.lineThickness ? Math.max(QY, HY + 2) : QY,
+          BY = (HY - vY) / 2;
+        fY.push({
+          x: BY,
+          y: BY,
+          w: vY,
+          h: vY
         })
       }
-      const jp = bp.map((pp => ({
-        ...pp,
-        x: pp.x - ap,
-        y: pp.y - ap,
-        w: pp.w + 2 * ap,
-        h: pp.h + 2 * ap
+      const CY = fY.map((YY => ({
+        ...YY,
+        x: YY.x - VY,
+        y: YY.y - VY,
+        w: YY.w + 2 * VY,
+        h: YY.h + 2 * VY
       })));
-      let qp = null,
-        Cp = null;
-      if (pp.circle) {
-        const op = Dp(pp.circleThickness, gp),
-          zp = function(pp, op) {
-            return pp + (pp % 2 === op ? 0 : 1)
-          }(Bp(pp, gp), Zp),
-          Op = (Tp - zp) / 2;
-        qp = lp(Op, zp, op), ap > 0 && (Cp = lp(Op - ap, zp + 2 * ap, op + 2 * ap))
+      let oY = null,
+        FY = null;
+      if (YY.circle) {
+        const QY = BY(YY.circleThickness, bY),
+          vY = function(YY, QY) {
+            return YY + (YY % 2 === QY ? 0 : 1)
+          }(yY(YY, bY), lY),
+          qY = (HY - vY) / 2;
+        oY = ZY(qY, vY, QY), VY > 0 && (FY = ZY(qY - VY, vY + 2 * VY, QY + 2 * VY))
       }
       return {
-        cell: Tp,
-        fills: bp,
-        outlines: ap > 0 ? jp : [],
-        ring: qp,
-        ringOutline: Cp
+        cell: HY,
+        fills: fY,
+        outlines: VY > 0 ? CY : [],
+        ring: oY,
+        ringOutline: FY
       }
     }
 
-    function Bp(pp, op) {
-      return Math.round(pp.circleRadius * op * 2 + Dp(pp.circleThickness, op))
+    function yY(YY, QY) {
+      return Math.round(YY.circleRadius * QY * 2 + BY(YY.circleThickness, QY))
     }
 
-    function Ip(pp, op) {
-      return Math.max(2 - op, 2 * Math.round((pp - op) / 2) + op)
+    function pY(YY, QY) {
+      return Math.max(2 - QY, 2 * Math.round((YY - QY) / 2) + QY)
     }
 
-    function lp(pp, op, gp) {
-      const Zp = 2 * gp >= op - 1;
+    function ZY(YY, QY, bY) {
+      const lY = 2 * bY >= QY - 1;
       return {
-        x: pp,
-        y: pp,
-        size: op,
-        border: Math.min(gp, Math.floor(op / 2)),
-        filled: Zp
+        x: YY,
+        y: YY,
+        size: QY,
+        border: Math.min(bY, Math.floor(QY / 2)),
+        filled: lY
       }
     }
-    var bp = gp(1620);
-    const jp = 1.4;
+    var fY = bY(1418);
+    const CY = 1.4;
 
-    function qp(pp, op) {
-      return pp && op ? `scale(${jp})` : "scale(1)"
+    function oY(YY, QY) {
+      return YY && QY ? `scale(${CY})` : "scale(1)"
     }
 
-    function Cp(pp) {
-      return "classic" === pp.settings.style ? (0, bp.jsx)(rp, {
-        ...pp
-      }) : (0, bp.jsx)(Ap, {
-        ...pp
+    function FY(YY) {
+      return "classic" === YY.settings.style ? (0, fY.jsx)(eY, {
+        ...YY
+      }) : (0, fY.jsx)(rY, {
+        ...YY
       })
     }
-    const ip = .125;
+    const xY = .125;
 
-    function Up(pp, op) {
-      const gp = {};
-      if (pp.color !== Op.f.color && (gp.color = (0, Op.m)(pp.color)), pp.opacity !== Op.f.opacity && (gp.opacity = pp.opacity / 100), pp.outline !== Op.f.outline || pp.outlineColor !== Op.f.outlineColor) {
-        const op = pp.outline,
-          Zp = (0, Op.m)(pp.outlineColor);
-        gp.textShadow = op > 0 ? `-${op}px 0 ${Zp}, 0 ${op}px ${Zp}, ${op}px 0 ${Zp}, 0 -${op}px ${Zp}` : "none"
+    function KY(YY, QY) {
+      const bY = {};
+      if (YY.color !== qY.g.color && (bY.color = (0, qY.l)(YY.color)), YY.opacity !== qY.g.opacity && (bY.opacity = YY.opacity / 100), YY.outline !== qY.g.outline || YY.outlineColor !== qY.g.outlineColor) {
+        const QY = YY.outline,
+          lY = (0, qY.l)(YY.outlineColor);
+        bY.textShadow = QY > 0 ? `-${QY}px 0 ${lY}, 0 ${QY}px ${lY}, ${QY}px 0 ${lY}, 0 -${QY}px ${lY}` : "none"
       }
-      if (pp.size !== Op.f.size) {
-        const Zp = pp.size / 100;
-        gp.fontSize = op ? `calc(max(1.3rem, 18px) * ${Zp})` : `calc(1.3rem * ${Zp})`, gp.marginTop = `-${ip}em`, gp.transformOrigin = `50% calc(50% + ${ip}em)`
+      if (YY.size !== qY.g.size) {
+        const lY = YY.size / 100;
+        bY.fontSize = QY ? `calc(max(1.3rem, 18px) * ${lY})` : `calc(1.3rem * ${lY})`, bY.marginTop = `-${xY}em`, bY.transformOrigin = `50% calc(50% + ${xY}em)`
       }
-      return gp
+      return bY
     }
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        settings: op,
-        touch: gp,
-        inPreview: Zp,
-        inEditor: zp,
-        pressed: Op = !1,
-        pressRef: Dp
-      } = pp;
-      return (0, bp.jsx)("div", {
-        className: Tp()("Crosshair", {
-          Touch: gp,
-          CrosshairInPreview: Zp,
-          CrosshairInEditor: zp || Zp
+        settings: QY,
+        touch: bY,
+        inPreview: lY,
+        inEditor: vY,
+        pressed: qY = !1,
+        pressRef: BY
+      } = YY;
+      return (0, fY.jsx)("div", {
+        className: HY()("Crosshair", {
+          Touch: bY,
+          CrosshairInPreview: lY,
+          CrosshairInEditor: vY || lY
         }),
-        ref: Dp,
+        ref: BY,
         style: {
-          transform: qp(Op, op.growOnClick),
-          ...Up(op, gp)
+          transform: oY(qY, QY.growOnClick),
+          ...KY(QY, bY)
         },
         children: "+"
       })
     }
 
-    function dp(pp, op) {
-      return pp / op + "px"
+    function DY(YY, QY) {
+      return YY / QY + "px"
     }
 
-    function Vp(pp, op, gp, Zp) {
+    function GY(YY, QY, bY, lY) {
       return {
-        ...Rp(pp, op, gp),
-        width: dp(pp.w, gp),
-        height: dp(pp.h, gp),
-        background: Zp
+        ...mY(YY, QY, bY),
+        width: DY(YY.w, bY),
+        height: DY(YY.h, bY),
+        background: lY
       }
     }
 
-    function vp(pp, op, gp) {
+    function AY(YY, QY, bY) {
       return {
-        left: dp(pp.x, op),
-        top: dp(pp.y, op),
-        width: dp(pp.size, op),
-        height: dp(pp.size, op),
-        borderWidth: dp(pp.border, op),
-        borderColor: gp,
-        background: pp.filled ? gp : void 0
+        left: DY(YY.x, QY),
+        top: DY(YY.y, QY),
+        width: DY(YY.size, QY),
+        height: DY(YY.size, QY),
+        borderWidth: DY(YY.border, QY),
+        borderColor: bY,
+        background: YY.filled ? bY : void 0
       }
     }
-    const Sp = {
+    const LY = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Rp(pp, op, gp) {
-      const [Zp, Tp] = pp.arm ? Sp[pp.arm] : [0, 0], zp = Math.round(op * gp);
+    function mY(YY, QY, bY) {
+      const [lY, HY] = YY.arm ? LY[YY.arm] : [0, 0], vY = Math.round(QY * bY);
       return {
-        left: dp(pp.x + Zp * zp, gp),
-        top: dp(pp.y + Tp * zp, gp)
+        left: DY(YY.x + lY * vY, bY),
+        top: DY(YY.y + HY * vY, bY)
       }
     }
 
-    function Fp(pp) {
-      return pp.arm ? {
-        "data-arm": pp.arm,
-        "data-x": pp.x,
-        "data-y": pp.y
+    function PY(YY) {
+      return YY.arm ? {
+        "data-arm": YY.arm,
+        "data-x": YY.x,
+        "data-y": YY.y
       } : {}
     }
 
-    function Ap(pp) {
+    function rY(YY) {
       let {
-        settings: op,
-        inPreview: gp,
-        inEditor: Zp,
-        pressed: Dp = !1,
-        spread: Bp,
-        spreadRef: Ip
-      } = pp;
-      const lp = (0, zp.useRef)(null),
+        settings: QY,
+        inPreview: bY,
+        inEditor: lY,
+        pressed: BY = !1,
+        spread: yY,
+        spreadRef: pY
+      } = YY;
+      const ZY = (0, vY.useRef)(null),
         {
-          box: qp,
-          dpr: Cp
-        } = function(pp) {
-          const [op, gp] = (0, zp.useState)({
+          box: oY,
+          dpr: FY
+        } = function(YY) {
+          const [QY, bY] = (0, vY.useState)({
             box: {
               left: 0,
               top: 0,
@@ -1699,200 +1699,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, zp.useLayoutEffect)((() => {
-            const op = pp.current;
-            if (!op) return;
-            const Zp = () => {
-              const pp = op.getBoundingClientRect(),
-                Zp = window.devicePixelRatio || 1;
-              gp((op => op.dpr === Zp && op.box.left === pp.left && op.box.top === pp.top && op.box.width === pp.width && op.box.height === pp.height ? op : {
+          return (0, vY.useLayoutEffect)((() => {
+            const QY = YY.current;
+            if (!QY) return;
+            const lY = () => {
+              const YY = QY.getBoundingClientRect(),
+                lY = window.devicePixelRatio || 1;
+              bY((QY => QY.dpr === lY && QY.box.left === YY.left && QY.box.top === YY.top && QY.box.width === YY.width && QY.box.height === YY.height ? QY : {
                 box: {
-                  left: pp.left,
-                  top: pp.top,
-                  width: pp.width,
-                  height: pp.height
+                  left: YY.left,
+                  top: YY.top,
+                  width: YY.width,
+                  height: YY.height
                 },
-                dpr: Zp
+                dpr: lY
               }))
             };
-            Zp();
-            const Tp = new ResizeObserver(Zp);
-            return Tp.observe(op), window.addEventListener("resize", Zp), window.addEventListener("scroll", Zp, !0), () => {
-              Tp.disconnect(), window.removeEventListener("resize", Zp), window.removeEventListener("scroll", Zp, !0)
+            lY();
+            const HY = new ResizeObserver(lY);
+            return HY.observe(QY), window.addEventListener("resize", lY), window.addEventListener("scroll", lY, !0), () => {
+              HY.disconnect(), window.removeEventListener("resize", lY), window.removeEventListener("scroll", lY, !0)
             }
-          }), [pp]), op
-        }(lp),
-        ip = (0, zp.useRef)(Cp);
-      ip.current = Cp;
-      const Up = ap(op, Cp, Dp && op.growOnClick ? jp : 1),
-        rp = function(pp, op, gp) {
-          const Zp = Math.round((pp.left + pp.width / 2) * gp - op / 2),
-            Tp = Math.round((pp.top + pp.height / 2) * gp - op / 2);
+          }), [YY]), QY
+        }(ZY),
+        xY = (0, vY.useRef)(FY);
+      xY.current = FY;
+      const KY = VY(QY, FY, BY && QY.growOnClick ? CY : 1),
+        eY = function(YY, QY, bY) {
+          const lY = Math.round((YY.left + YY.width / 2) * bY - QY / 2),
+            HY = Math.round((YY.top + YY.height / 2) * bY - QY / 2);
           return {
-            x: Zp / gp - pp.left,
-            y: Tp / gp - pp.top
+            x: lY / bY - YY.left,
+            y: HY / bY - YY.top
           }
-        }(qp, Up.cell, Cp),
-        dp = (0, Op.m)(op.color),
-        Sp = (0, Op.m)(op.outlineColor),
-        Ap = (0, zp.useRef)(0);
-      (0, zp.useLayoutEffect)((() => {
-        if (Ip) return Ip.current = pp => {
-          var op;
-          Ap.current = pp, null === (op = lp.current) || void 0 === op || op.querySelectorAll("[data-arm]").forEach((op => {
-            Object.assign(op.style, Rp(function(pp) {
+        }(oY, KY.cell, FY),
+        DY = (0, qY.l)(QY.color),
+        LY = (0, qY.l)(QY.outlineColor),
+        rY = (0, vY.useRef)(0);
+      (0, vY.useLayoutEffect)((() => {
+        if (pY) return pY.current = YY => {
+          var QY;
+          rY.current = YY, null === (QY = ZY.current) || void 0 === QY || QY.querySelectorAll("[data-arm]").forEach((QY => {
+            Object.assign(QY.style, mY(function(YY) {
               return {
-                x: Number(pp.dataset.x),
-                y: Number(pp.dataset.y),
-                arm: pp.dataset.arm
+                x: Number(YY.dataset.x),
+                y: Number(YY.dataset.y),
+                arm: YY.dataset.arm
               }
-            }(op), pp, ip.current))
+            }(QY), YY, xY.current))
           }))
         }, () => {
-          Ip.current = null
+          pY.current = null
         }
-      }), [Ip]);
-      const yp = null !== Bp && void 0 !== Bp ? Bp : Ap.current;
-      return (0, bp.jsx)("div", {
-        ref: lp,
-        className: Tp()("CrosshairShapes", {
-          CrosshairInPreview: gp,
-          CrosshairInEditor: Zp || gp,
-          CrosshairSpreads: void 0 !== Ip
+      }), [pY]);
+      const jY = null !== yY && void 0 !== yY ? yY : rY.current;
+      return (0, fY.jsx)("div", {
+        ref: ZY,
+        className: HY()("CrosshairShapes", {
+          CrosshairInPreview: bY,
+          CrosshairInEditor: lY || bY,
+          CrosshairSpreads: void 0 !== pY
         }),
-        children: (0, bp.jsx)("div", {
+        children: (0, fY.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: rp.x,
-            top: rp.y,
-            opacity: op.opacity / 100
+            left: eY.x,
+            top: eY.y,
+            opacity: QY.opacity / 100
           },
-          children: (0, bp.jsxs)("div", {
+          children: (0, fY.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [Up.ringOutline && (0, bp.jsx)("div", {
+            children: [KY.ringOutline && (0, fY.jsx)("div", {
               className: "CrosshairRing",
-              style: vp(Up.ringOutline, Cp, Sp)
-            }), Up.outlines.map(((pp, op) => (0, bp.jsx)("div", {
+              style: AY(KY.ringOutline, FY, LY)
+            }), KY.outlines.map(((YY, QY) => (0, fY.jsx)("div", {
               className: "CrosshairPart",
-              ...Fp(pp),
-              style: Vp(pp, yp, Cp, Sp)
-            }, `o${op}`))), Up.ring && (0, bp.jsx)("div", {
+              ...PY(YY),
+              style: GY(YY, jY, FY, LY)
+            }, `o${QY}`))), KY.ring && (0, fY.jsx)("div", {
               className: "CrosshairRing",
-              style: vp(Up.ring, Cp, dp)
-            }), Up.fills.map(((pp, op) => (0, bp.jsx)("div", {
+              style: AY(KY.ring, FY, DY)
+            }), KY.fills.map(((YY, QY) => (0, fY.jsx)("div", {
               className: "CrosshairPart",
-              ...Fp(pp),
-              style: Vp(pp, yp, Cp, dp)
-            }, `f${op}`)))]
+              ...PY(YY),
+              style: GY(YY, jY, FY, DY)
+            }, `f${QY}`)))]
           })
         })
       })
     }
   },
-  38132: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Ip,
-      g: () => ip,
-      j: () => Cp
+  38294: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY,
+      d: () => xY,
+      f: () => FY
     });
-    var Zp = gp(38088);
-    const Tp = "XH1-",
-      zp = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      Op = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      Dp = ["color", "outlineColor"],
-      ap = 1 + 3 * Dp.length + Op.length + 1,
-      Bp = Math.ceil(8 * ap / Math.log2(62)),
-      Ip = Tp.length + Bp;
+    var lY = bY(38251);
+    const HY = "XH1-",
+      vY = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      qY = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      BY = ["color", "outlineColor"],
+      VY = 1 + 3 * BY.length + qY.length + 1,
+      yY = Math.ceil(8 * VY / Math.log2(62)),
+      pY = HY.length + yY;
 
-    function lp(pp) {
-      let op = 90;
-      for (const gp of pp) op = 31 * op + gp & 255;
-      return op
+    function ZY(YY) {
+      let QY = 90;
+      for (const bY of YY) QY = 31 * QY + bY & 255;
+      return QY
     }
-    const bp = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      jp = BigInt(bp.length);
+    const fY = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      CY = BigInt(fY.length);
 
-    function qp(pp, op) {
-      let gp = 0n;
-      for (const Tp of pp) {
-        const pp = bp.indexOf(Tp);
-        if (pp < 0) return null;
-        gp = gp * jp + BigInt(pp)
+    function oY(YY, QY) {
+      let bY = 0n;
+      for (const HY of YY) {
+        const YY = fY.indexOf(HY);
+        if (YY < 0) return null;
+        bY = bY * CY + BigInt(YY)
       }
-      if (gp >> BigInt(8 * op) !== 0n) return null;
-      const Zp = [];
-      for (let Tp = 0; Tp < op; Tp++) Zp.unshift(Number(0xffn & gp)), gp >>= 8n;
-      return Zp
+      if (bY >> BigInt(8 * QY) !== 0n) return null;
+      const lY = [];
+      for (let HY = 0; HY < QY; HY++) lY.unshift(Number(0xffn & bY)), bY >>= 8n;
+      return lY
     }
 
-    function Cp(pp) {
-      let op = "shapes" === pp.style ? 1 : 0;
-      zp.forEach(((gp, Zp) => {
-        pp[gp] && (op |= 1 << Zp + 1)
+    function FY(YY) {
+      let QY = "shapes" === YY.style ? 1 : 0;
+      vY.forEach(((bY, lY) => {
+        YY[bY] && (QY |= 1 << lY + 1)
       }));
-      const gp = [op];
-      for (const Tp of Dp) {
-        const op = (0, Zp.j)(Tp, pp[Tp]);
-        gp.push(op >> 16 & 255, op >> 8 & 255, 255 & op)
+      const bY = [QY];
+      for (const HY of BY) {
+        const QY = (0, lY.h)(HY, YY[HY]);
+        bY.push(QY >> 16 & 255, QY >> 8 & 255, 255 & QY)
       }
-      for (const Tp of Op) {
+      for (const HY of qY) {
         const {
-          min: op,
-          step: zp
-        } = Zp.e[Tp];
-        gp.push(Math.round(((0, Zp.j)(Tp, pp[Tp]) - op) / zp))
+          min: QY,
+          step: vY
+        } = lY.c[HY];
+        bY.push(Math.round(((0, lY.h)(HY, YY[HY]) - QY) / vY))
       }
-      return gp.push(lp(gp)), Tp + function(pp, op) {
-        let gp = 0n;
-        for (const Tp of pp) gp = gp << 8n | BigInt(Tp);
-        let Zp = "";
-        for (let Tp = 0; Tp < op; Tp++) Zp = bp[Number(gp % jp)] + Zp, gp /= jp;
-        return Zp
-      }(gp, Bp)
+      return bY.push(ZY(bY)), HY + function(YY, QY) {
+        let bY = 0n;
+        for (const HY of YY) bY = bY << 8n | BigInt(HY);
+        let lY = "";
+        for (let HY = 0; HY < QY; HY++) lY = fY[Number(bY % CY)] + lY, bY /= CY;
+        return lY
+      }(bY, yY)
     }
 
-    function ip(pp) {
-      for (const op of pp.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${Bp}})`, "gi"))) {
-        const pp = Up(qp(op[1], ap));
-        if (pp) return pp
+    function xY(YY) {
+      for (const QY of YY.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${yY}})`, "gi"))) {
+        const YY = KY(oY(QY[1], VY));
+        if (YY) return YY
       }
       return null
     }
 
-    function Up(pp) {
-      if (!pp || pp.length !== ap || lp(pp.slice(0, -1)) !== pp[pp.length - 1]) return null;
-      const op = pp[0],
-        gp = {
-          ...Zp.f,
-          style: 1 & op ? "shapes" : "classic"
+    function KY(YY) {
+      if (!YY || YY.length !== VY || ZY(YY.slice(0, -1)) !== YY[YY.length - 1]) return null;
+      const QY = YY[0],
+        bY = {
+          ...lY.g,
+          style: 1 & QY ? "shapes" : "classic"
         };
-      zp.forEach(((pp, Zp) => {
-        gp[pp] = 0 !== (op & 1 << Zp + 1)
+      vY.forEach(((YY, lY) => {
+        bY[YY] = 0 !== (QY & 1 << lY + 1)
       }));
-      let Tp = 1;
-      for (const Zp of Dp) gp[Zp] = pp[Tp] << 16 | pp[Tp + 1] << 8 | pp[Tp + 2], Tp += 3;
-      for (const zp of Op) {
+      let HY = 1;
+      for (const lY of BY) bY[lY] = YY[HY] << 16 | YY[HY + 1] << 8 | YY[HY + 2], HY += 3;
+      for (const vY of qY) {
         const {
-          min: op,
-          step: Op
-        } = Zp.e[zp];
-        gp[zp] = (0, Zp.j)(zp, op + pp[Tp] * Op), Tp++
+          min: QY,
+          step: qY
+        } = lY.c[vY];
+        bY[vY] = (0, lY.h)(vY, QY + YY[HY] * qY), HY++
       }
-      return gp
+      return bY
     }
   },
-  38088: (pp, op, gp) => {
-    gp.d(op, {
-      A: () => Op,
-      e: () => Zp,
-      f: () => Tp,
-      j: () => zp,
-      m: () => Bp,
-      q: () => ap,
-      t: () => Ip,
-      x: () => Dp
+  38251: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY,
+      g: () => HY,
+      h: () => vY,
+      l: () => yY,
+      m: () => VY,
+      o: () => pY,
+      s: () => BY,
+      t: () => qY
     });
-    const Zp = {
+    const lY = {
         opacity: {
           min: 5,
           max: 100,
@@ -1949,7 +1949,7 @@ export const modules = {
           step: 1
         }
       },
-      Tp = Object.freeze({
+      HY = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -1970,432 +1970,432 @@ export const modules = {
         forGuns: !1
       });
 
-    function zp(pp, op) {
-      var gp;
+    function vY(YY, QY) {
+      var bY;
       const {
-        min: zp,
-        max: Op,
-        step: Dp
-      } = Zp[pp];
-      if (!Number.isFinite(op)) return Tp[pp];
-      const ap = (null !== (gp = String(Dp).split(".")[1]) && void 0 !== gp ? gp : "").length,
-        Bp = Number((Math.round(op / Dp) * Dp).toFixed(ap));
-      return Math.min(Op, Math.max(zp, Bp))
+        min: vY,
+        max: qY,
+        step: BY
+      } = lY[YY];
+      if (!Number.isFinite(QY)) return HY[YY];
+      const VY = (null !== (bY = String(BY).split(".")[1]) && void 0 !== bY ? bY : "").length,
+        yY = Number((Math.round(QY / BY) * BY).toFixed(VY));
+      return Math.min(qY, Math.max(vY, yY))
     }
 
-    function Op(pp, op, gp) {
-      const Zp = "number" === typeof gp ? zp(op, gp) : gp;
+    function qY(YY, QY, bY) {
+      const lY = "number" === typeof bY ? vY(QY, bY) : bY;
       return {
-        ...pp,
-        [op]: Zp
+        ...YY,
+        [QY]: lY
       }
     }
 
-    function Dp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Tp).every((Zp => gp.includes(Zp) || pp[Zp] === op[Zp]))
+    function BY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(HY).every((lY => bY.includes(lY) || YY[lY] === QY[lY]))
     }
 
-    function ap(pp) {
-      return Dp(pp, Tp)
+    function VY(YY) {
+      return BY(YY, HY)
     }
 
-    function Bp(pp) {
-      return `#${pp.toString(16).padStart(6,"0")}`
+    function yY(YY) {
+      return `#${YY.toString(16).padStart(6,"0")}`
     }
 
-    function Ip(pp) {
-      const op = /^#?([0-9a-f]{6})$/i.exec(pp.trim());
-      return op ? parseInt(op[1], 16) : null
+    function pY(YY) {
+      const QY = /^#?([0-9a-f]{6})$/i.exec(YY.trim());
+      return QY ? parseInt(QY[1], 16) : null
     }
   },
-  38140: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip,
-      c: () => lp,
-      e: () => bp,
-      h: () => jp
+  38296: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      e: () => ZY,
+      h: () => fY,
+      l: () => CY
     });
-    var Zp = gp(64),
-      Tp = gp(33),
-      zp = gp(38132),
-      Op = gp(38088);
-    const Dp = "crosshairCode";
-    let ap = null;
-    const Bp = new Set;
+    var lY = bY(64),
+      HY = bY(29),
+      vY = bY(38294),
+      qY = bY(38251);
+    const BY = "crosshairCode";
+    let VY = null;
+    const yY = new Set;
 
-    function Ip() {
-      if (null === ap) {
-        var pp;
-        const op = Tp.j.getItem(Dp);
-        ap = null !== (pp = "string" === typeof op ? (0, zp.g)(op) : null) && void 0 !== pp ? pp : Op.f
+    function pY() {
+      if (null === VY) {
+        var YY;
+        const QY = HY.k.getItem(BY);
+        VY = null !== (YY = "string" === typeof QY ? (0, vY.d)(QY) : null) && void 0 !== YY ? YY : qY.g
       }
-      return ap
+      return VY
     }
 
-    function lp(pp) {
-      ap = pp, (0, Op.q)(pp) ? Tp.j.removeItem(Dp) : Tp.j.setItem(Dp, (0, zp.j)(pp));
-      for (const op of Bp) op()
+    function ZY(YY) {
+      VY = YY, (0, qY.m)(YY) ? HY.k.removeItem(BY) : HY.k.setItem(BY, (0, vY.f)(YY));
+      for (const QY of yY) QY()
     }
 
-    function bp(pp) {
-      return Bp.add(pp), () => {
-        Bp.delete(pp)
+    function fY(YY) {
+      return yY.add(YY), () => {
+        yY.delete(YY)
       }
     }
 
-    function jp() {
-      const [pp, op] = (0, Zp.useState)(Ip);
-      return (0, Zp.useEffect)((() => {
-        const pp = () => {
-          op(Ip())
+    function CY() {
+      const [YY, QY] = (0, lY.useState)(pY);
+      return (0, lY.useEffect)((() => {
+        const YY = () => {
+          QY(pY())
         };
-        return pp(), bp(pp)
-      }), []), pp
+        return YY(), fY(YY)
+      }), []), YY
     }
   },
-  37845: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      f: () => Op,
-      j: () => ap,
-      l: () => zp,
-      m: () => Ip,
-      o: () => Bp
+  38036: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY,
+      f: () => qY,
+      i: () => VY,
+      m: () => vY,
+      p: () => pY,
+      q: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(79);
-    const zp = (0, Zp.createContext)({
+    var lY = bY(64),
+      HY = bY(84);
+    const vY = (0, lY.createContext)({
         page: null,
         tabs: null,
         body: {
           current: null
         }
       }),
-      Op = (0, Zp.createContext)((() => {
+      qY = (0, lY.createContext)((() => {
         console.warn("useMenuBarPlayer outside EverythingMenu")
       })),
-      Dp = (0, Zp.createContext)((() => {
+      BY = (0, lY.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function ap(pp) {
+    function VY(YY) {
       let {
-        children: op
-      } = pp;
-      const gp = (0, Zp.useContext)(zp).page;
-      return null === gp ? null : (0, Tp.createPortal)(op, gp)
+        children: QY
+      } = YY;
+      const bY = (0, lY.useContext)(vY).page;
+      return null === bY ? null : (0, HY.createPortal)(QY, bY)
     }
 
-    function Bp(pp) {
-      lp((0, Zp.useContext)(Op), pp)
+    function yY(YY) {
+      ZY((0, lY.useContext)(qY), YY)
     }
 
-    function Ip(pp) {
-      lp((0, Zp.useContext)(Dp), pp)
+    function pY(YY) {
+      ZY((0, lY.useContext)(BY), YY)
     }
 
-    function lp(pp, op) {
-      (0, Zp.useLayoutEffect)((() => {
-        if (op) return pp((pp => pp + 1)), () => {
-          pp((pp => pp - 1))
+    function ZY(YY, QY) {
+      (0, lY.useLayoutEffect)((() => {
+        if (QY) return YY((YY => YY + 1)), () => {
+          YY((YY => YY - 1))
         }
-      }), [op, pp])
+      }), [QY, YY])
     }
   },
-  37864: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  38052: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY
     });
-    var Zp = gp(1875),
-      Tp = gp(1620);
+    var lY = bY(1813),
+      HY = bY(1418);
 
-    function zp(pp) {
+    function vY(YY) {
       let {
-        icon: op
-      } = pp;
-      return "string" === typeof op ? (0, Tp.jsx)(Zp.e, {
-        name: op
-      }) : (0, Tp.jsx)(op, {})
+        icon: QY
+      } = YY;
+      return "string" === typeof QY ? (0, HY.jsx)(lY.e, {
+        name: QY
+      }) : (0, HY.jsx)(QY, {})
     }
   },
-  38005: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      e: () => Zp
+  38163: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY,
+      h: () => lY
     });
-    const Zp = "image/jpeg",
-      Tp = "jpg"
+    const lY = "image/jpeg",
+      HY = "jpg"
   },
-  38010: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ap,
-      f: () => Bp,
-      h: () => Ip
+  38169: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => VY,
+      i: () => yY,
+      l: () => pY
     });
-    var Zp = gp(2287),
-      Tp = gp(5979),
-      zp = gp(106),
-      Op = gp(2360),
-      Dp = gp(38005);
+    var lY = bY(2235),
+      HY = bY(5849),
+      vY = bY(105),
+      qY = bY(2310),
+      BY = bY(38163);
 
-    function ap() {
-      return !(0, zp.isMobileApp)() || Zp.appBridge.supports("photos")
+    function VY() {
+      return !(0, vY.isMobileApp)() || lY.appBridge.supports("photos")
     }
-    async function Bp(pp) {
-      var op, gp;
-      if ((0, zp.isMobileApp)()) {
+    async function yY(YY) {
+      var QY, bY;
+      if ((0, vY.isMobileApp)()) {
         const {
-          saved: op
-        } = await Zp.appBridge.request("photos.save", {
-          data: await (0, Tp.c)(pp),
-          mimeType: Dp.e
+          saved: QY
+        } = await lY.appBridge.request("photos.save", {
+          data: await (0, HY.f)(YY),
+          mimeType: BY.h
         });
-        return op ? "saved" : "denied"
+        return QY ? "saved" : "denied"
       }
-      return (0, zp.isIOS)() && null !== (op = (gp = navigator).canShare) && void 0 !== op && op.call(gp, {
-        files: [pp]
-      }) ? Ip(pp) : ((0, Op.b)(pp, pp.name), "saved")
+      return (0, vY.isIOS)() && null !== (QY = (bY = navigator).canShare) && void 0 !== QY && QY.call(bY, {
+        files: [YY]
+      }) ? pY(YY) : ((0, qY.b)(YY, YY.name), "saved")
     }
-    async function Ip(pp) {
+    async function pY(YY) {
       try {
         return await navigator.share({
-          files: [pp]
+          files: [YY]
         }), "shared"
-      } catch (op) {
-        if (op instanceof DOMException && "AbortError" === op.name) return "Qo";
-        if (op instanceof DOMException && "NotAllowedError" === op.name) return "needsTap";
-        throw op
+      } catch (QY) {
+        if (QY instanceof DOMException && "AbortError" === QY.name) return "iQ";
+        if (QY instanceof DOMException && "NotAllowedError" === QY.name) return "needsTap";
+        throw QY
       }
     }
   },
-  37997: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => qp,
-      e: () => Cp,
-      i: () => ip,
-      m: () => Up
+  38157: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => oY,
+      g: () => FY,
+      i: () => xY,
+      j: () => KY
     });
-    var Zp = gp(18),
-      Tp = gp(37887),
-      zp = gp(2147),
-      Op = gp(11791);
-    const Dp = 64,
-      ap = 8;
-    async function Bp(pp) {
+    var lY = bY(16),
+      HY = bY(38071),
+      vY = bY(2092),
+      qY = bY(11963);
+    const BY = 64,
+      VY = 8;
+    async function yY(YY) {
       try {
-        const op = await createImageBitmap(pp, {
-          resizeWidth: Dp,
-          resizeHeight: Dp,
+        const QY = await createImageBitmap(YY, {
+          resizeWidth: BY,
+          resizeHeight: BY,
           resizeQuality: "high"
         });
         try {
-          const pp = document.createElement("canvas");
-          pp.width = Dp, pp.height = Dp;
-          const gp = pp.getContext("2d", {
+          const YY = document.createElement("canvas");
+          YY.width = BY, YY.height = BY;
+          const bY = YY.getContext("2d", {
             willReadFrequently: !0
           });
-          return gp.drawImage(op, 0, 0, Dp, Dp),
-            function(pp) {
-              for (let op = 0; op < pp.length; op += 4)
-                if (pp[op] > ap || pp[op + 1] > ap || pp[op + 2] > ap) return !1;
+          return bY.drawImage(QY, 0, 0, BY, BY),
+            function(YY) {
+              for (let QY = 0; QY < YY.length; QY += 4)
+                if (YY[QY] > VY || YY[QY + 1] > VY || YY[QY + 2] > VY) return !1;
               return !0
-            }(gp.getImageData(0, 0, Dp, Dp).data)
+            }(bY.getImageData(0, 0, BY, BY).data)
         } finally {
-          op.close()
+          QY.close()
         }
-      } catch (op) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", op), !1
+      } catch (QY) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", QY), !1
       }
     }
-    var Ip = gp(38005);
-    const lp = 8294400,
-      bp = .92,
-      jp = 3;
-    class qp extends Error {
-      constructor(pp) {
-        super(`The photo came out blank ${pp} times`), this.name = "BlankPhotoError"
+    var pY = bY(38163);
+    const ZY = 8294400,
+      fY = .92,
+      CY = 3;
+    class oY extends Error {
+      constructor(YY) {
+        super(`The photo came out blank ${YY} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Cp() {
-      (0, zp.j)(), Zp.b.set({
+    function FY() {
+      (0, vY.l)(), lY.d.set({
         screenshotMode: !0
       })
     }
 
-    function ip() {
-      Zp.b.set({
+    function xY() {
+      lY.d.set({
         screenshotMode: !1
       })
     }
-    async function Up() {
-      const pp = performance.now(),
-        op = await async function(pp, op) {
-          let gp = 0;
-          for (; gp < jp;) {
-            let Tp;
+    async function KY() {
+      const YY = performance.now(),
+        QY = await async function(YY, QY) {
+          let bY = 0;
+          for (; bY < CY;) {
+            let HY;
             try {
-              Tp = await pp()
-            } catch (Zp) {
-              if (0 === gp) throw Zp;
+              HY = await YY()
+            } catch (lY) {
+              if (0 === bY) throw lY;
               return {
                 outcome: "failed",
-                error: Zp,
-                blanks: gp
+                error: lY,
+                blanks: bY
               }
             }
-            if (!await op(Tp)) return {
+            if (!await QY(HY)) return {
               outcome: "saved",
-              blob: Tp,
-              blanks: gp
+              blob: HY,
+              blanks: bY
             };
-            gp++
+            bY++
           }
           return {
             outcome: "refused",
-            blanks: gp
+            blanks: bY
           }
         }((async () => {
           const {
-            width: pp,
-            height: op,
-            scale: gp
-          } = function(pp, op, gp) {
-            const Zp = Math.max(1, pp),
-              Tp = Math.max(1, op),
-              zp = Math.min(Math.max(1, gp), Math.sqrt(lp / (Zp * Tp)));
+            width: YY,
+            height: QY,
+            scale: bY
+          } = function(YY, QY, bY) {
+            const lY = Math.max(1, YY),
+              HY = Math.max(1, QY),
+              vY = Math.min(Math.max(1, bY), Math.sqrt(ZY / (lY * HY)));
             return {
-              width: Math.round(Zp * zp),
-              height: Math.round(Tp * zp),
-              scale: zp
+              width: Math.round(lY * vY),
+              height: Math.round(HY * vY),
+              scale: vY
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await Tp.devTools.capturePhoto(pp, op, {
-            scale: gp,
-            type: Ip.e,
-            quality: bp
+          return (await HY.devTools.capturePhoto(YY, QY, {
+            scale: bY,
+            type: pY.h,
+            quality: fY
           })).blob
-        }), Bp);
-      if (op.blanks > 0) {
-        const Zp = (0, Op.b)();
-        gp.e(340).then((() => gp(43449))).then((gp => {
+        }), yY);
+      if (QY.blanks > 0) {
+        const lY = (0, qY.e)();
+        bY.e(340).then((() => bY(43698))).then((bY => {
           let {
-            reportBlankPhoto: Tp
-          } = gp;
-          Tp(op.blanks, op.outcome, pp, Zp)
-        })).catch((pp => {
-          console.warn("Screenshot mode: couldn't report a blank photo", pp)
+            reportBlankPhoto: HY
+          } = bY;
+          HY(QY.blanks, QY.outcome, YY, lY)
+        })).catch((YY => {
+          console.warn("Screenshot mode: couldn't report a blank photo", YY)
         }))
       }
-      switch (op.outcome) {
+      switch (QY.outcome) {
         case "saved":
-          return new File([op.blob], function(pp) {
-            const op = pp => String(pp).padStart(2, "0"),
-              gp = `${pp.getFullYear()}${op(pp.getMonth()+1)}${op(pp.getDate())}`,
-              Zp = `${op(pp.getHours())}${op(pp.getMinutes())}${op(pp.getSeconds())}`;
-            return `bloxd-${gp}-${Zp}.${Ip.c}`
+          return new File([QY.blob], function(YY) {
+            const QY = YY => String(YY).padStart(2, "0"),
+              bY = `${YY.getFullYear()}${QY(YY.getMonth()+1)}${QY(YY.getDate())}`,
+              lY = `${QY(YY.getHours())}${QY(YY.getMinutes())}${QY(YY.getSeconds())}`;
+            return `bloxd-${bY}-${lY}.${pY.d}`
           }(new Date), {
-            type: Ip.e
+            type: pY.h
           });
         case "refused":
-          throw new qp(op.blanks);
+          throw new oY(QY.blanks);
         case "failed":
-          throw op.error
+          throw QY.error
       }
     }
   },
-  38244: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      g: () => zp,
-      j: () => Tp,
-      n: () => ap,
-      o: () => Op
+  38403: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY,
+      f: () => vY,
+      j: () => HY,
+      n: () => VY,
+      r: () => qY
     });
-    var Zp = gp(776);
+    var lY = bY(739);
 
-    function Tp(pp, op) {
-      return !(0, Zp.G)(op) && !(0, Zp.G)(pp) && op in pp
+    function HY(YY, QY) {
+      return !(0, lY.E)(QY) && !(0, lY.E)(YY) && QY in YY
     }
 
-    function zp(pp, op, gp) {
-      var Tp, zp;
-      return (isNaN(gp) || (0, Zp.G)(op.currency) || !(0, Zp.G)(pp) && op.currency in pp && gp <= pp[op.currency].amount) && (null === (Tp = op.canBuy) || void 0 === Tp || Tp) && !(null !== (zp = op.hidden) && void 0 !== zp && zp)
+    function vY(YY, QY, bY) {
+      var HY, vY;
+      return (isNaN(bY) || (0, lY.E)(QY.currency) || !(0, lY.E)(YY) && QY.currency in YY && bY <= YY[QY.currency].amount) && (null === (HY = QY.canBuy) || void 0 === HY || HY) && !(null !== (vY = QY.hidden) && void 0 !== vY && vY)
     }
 
-    function Op(pp) {
-      return pp ? Object.keys(pp).sort(((op, gp) => {
-        var Zp, Tp, zp, Op;
-        const Dp = (null !== (Zp = null === (Tp = pp[gp]) || void 0 === Tp ? void 0 : Tp.sortPriority) && void 0 !== Zp ? Zp : 0) - (null !== (zp = null === (Op = pp[op]) || void 0 === Op ? void 0 : Op.sortPriority) && void 0 !== zp ? zp : 0);
-        return 0 !== Dp ? Dp : op.localeCompare(gp)
+    function qY(YY) {
+      return YY ? Object.keys(YY).sort(((QY, bY) => {
+        var lY, HY, vY, qY;
+        const BY = (null !== (lY = null === (HY = YY[bY]) || void 0 === HY ? void 0 : HY.sortPriority) && void 0 !== lY ? lY : 0) - (null !== (vY = null === (qY = YY[QY]) || void 0 === qY ? void 0 : qY.sortPriority) && void 0 !== vY ? vY : 0);
+        return 0 !== BY ? BY : QY.localeCompare(bY)
       })) : []
     }
-    const Dp = 3e3,
-      ap = "openShopOnCategory"
+    const BY = 3e3,
+      VY = "openShopOnCategory"
   },
-  38522: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap,
-      f: () => Dp
+  38660: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => VY,
+      g: () => BY
     });
-    var Zp = gp(64),
-      Tp = gp(7268),
-      zp = gp(106),
-      Op = gp(2670);
+    var lY = bY(64),
+      HY = bY(7315),
+      vY = bY(105),
+      qY = bY(2596);
 
-    function Dp(pp, op, gp, Op) {
-      (0, Zp.useEffect)((() => {
-        var Zp;
-        const Dp = (0, Tp.c)();
-        if (!op || null === Dp || (0, zp.isMobileApp)()) return;
-        const ap = null === (Zp = pp.current) || void 0 === Zp ? void 0 : Zp.querySelector(gp);
-        return ap ? Dp(ap, Op) : void 0
-      }), [pp, op, gp, Op])
+    function BY(YY, QY, bY, qY) {
+      (0, lY.useEffect)((() => {
+        var lY;
+        const BY = (0, HY.c)();
+        if (!QY || null === BY || (0, vY.isMobileApp)()) return;
+        const VY = null === (lY = YY.current) || void 0 === lY ? void 0 : lY.querySelector(bY);
+        return VY ? BY(VY, qY) : void 0
+      }), [YY, QY, bY, qY])
     }
 
-    function ap(pp) {
-      const op = (0, Zp.useRef)(null);
-      return Dp(op, pp, ".InvenBody", (0, Op.h)("inventory", (pp => null !== pp.chest)) ? "chest" : "inventory"), op
-    }
-  },
-  38154: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      g: () => Op,
-      i: () => ap,
-      k: () => Bp,
-      m: () => Dp
-    });
-    var Zp = gp(106),
-      Tp = gp(2360);
-    const zp = ".bloxdreplay",
-      Op = "application/octet-stream";
-
-    function Dp() {
-      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${zp}`
-    }
-
-    function ap() {
-      return !(0, Zp.isMobileApp)()
-    }
-
-    function Bp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dp();
-      return (0, Tp.b)(new Blob([pp], {
-        type: Op
-      }), op), op
+    function VY(YY) {
+      const QY = (0, lY.useRef)(null);
+      return BY(QY, YY, ".InvenBody", (0, qY.h)("inventory", (YY => null !== YY.chest)) ? "chest" : "inventory"), QY
     }
   },
-  38556: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      f: () => zp
+  38313: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY,
+      f: () => qY,
+      j: () => VY,
+      n: () => yY,
+      q: () => BY
     });
-    var Zp = gp(11990);
-    let Tp = {
+    var lY = bY(105),
+      HY = bY(2310);
+    const vY = ".bloxdreplay",
+      qY = "application/octet-stream";
+
+    function BY() {
+      return `game-recording-${(arguments.length>0&&void 0!==arguments[0]?arguments[0]:new Date).toISOString()}${vY}`
+    }
+
+    function VY() {
+      return !(0, lY.isMobileApp)()
+    }
+
+    function yY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : BY();
+      return (0, HY.b)(new Blob([YY], {
+        type: qY
+      }), QY), QY
+    }
+  },
+  38686: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      g: () => vY
+    });
+    var lY = bY(12191);
+    let HY = {
       open: async () => {
-        throw new Error(Zp.c.viewerLoadFailed.text)
+        throw new Error(lY.e.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -2403,25 +2403,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function zp(pp) {
-      Tp = pp
+    function vY(YY) {
+      HY = YY
     }
 
-    function Op() {
-      return Tp
+    function qY() {
+      return HY
     }
   },
-  11990: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      d: () => Bp,
-      h: () => Ip,
-      k: () => ap
+  12191: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      i: () => yY,
+      k: () => pY,
+      l: () => VY
     });
-    var Zp = gp(20);
-    const Tp = 1500,
-      zp = 1e3,
-      Op = {
+    var lY = bY(18);
+    const HY = 1500,
+      vY = 1e3,
+      qY = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -2530,94 +2530,94 @@ export const modules = {
           type: "Error"
         }
       },
-      Dp = new Set(Object.values(Op).filter((pp => "Error" === pp.type)).map((pp => pp.text)));
+      BY = new Set(Object.values(qY).filter((YY => "Error" === YY.type)).map((YY => YY.text)));
 
-    function ap(pp) {
-      return pp instanceof Error && Dp.has(pp.message) ? pp.message : void 0
+    function VY(YY) {
+      return YY instanceof Error && BY.has(YY.message) ? YY.message : void 0
     }
 
-    function Bp(pp) {
-      Zp.e.Zl("hideBottomMessage", pp.text)
+    function yY(YY) {
+      lY.n.Rp("hideBottomMessage", YY.text)
     }
 
-    function Ip(pp) {
-      var op;
-      const gp = null !== (op = pp.timeoutMs) && void 0 !== op ? op : "Error" === pp.type ? Tp : zp;
-      Zp.e.Zl("showBottomMessage", {
-        message: pp.text,
-        timeoutLength: gp,
-        type: pp.type
+    function pY(YY) {
+      var QY;
+      const bY = null !== (QY = YY.timeoutMs) && void 0 !== QY ? QY : "Error" === YY.type ? HY : vY;
+      lY.n.Rp("showBottomMessage", {
+        message: YY.text,
+        timeoutLength: bY,
+        type: YY.type
       })
     }
   },
-  38078: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      g: () => Tp
+  38244: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY,
+      e: () => HY
     });
-    var Zp = gp(18);
+    var lY = bY(16);
 
-    function Tp(pp, op) {
-      return pp && !op
+    function HY(YY, QY) {
+      return YY && !QY
     }
 
-    function zp() {
-      return Tp(Zp.b.get("isTouchScreen"), Zp.b.get("clientEscMenuOptions").touchActionButtons)
+    function vY() {
+      return HY(lY.d.get("isTouchScreen"), lY.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  7268: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      g: () => Tp
+  7315: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY,
+      e: () => HY
     });
-    let Zp = null;
+    let lY = null;
 
-    function Tp(pp) {
-      Zp = pp
+    function HY(YY) {
+      lY = YY
     }
 
-    function zp() {
-      return Zp
+    function vY() {
+      return lY
     }
   },
-  38399: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  38525: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    const Zp = {
+    const lY = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Tp = {
-        ...Zp,
+      HY = {
+        ...lY,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      zp = {
-        player: Zp,
-        store: Tp,
+      vY = {
+        player: lY,
+        store: HY,
         showcase: {
-          ...Tp,
+          ...HY,
           target: [0, 1.9, 0]
         }
       }
   },
-  37892: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp
+  38074: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY
     });
-    const Zp = new Set(["chunkBorders"])
+    const lY = new Set(["chunkBorders"])
   },
-  37887: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      coreDevTools: () => Tp,
-      devTools: () => zp
+  38071: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      coreDevTools: () => HY,
+      devTools: () => vY
     });
-    var Zp = gp(1678);
-    const Tp = {
-      tools: gp(37892).d,
+    var lY = bY(1636);
+    const HY = {
+      tools: bY(38074).e,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -2631,84 +2631,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const zp = new class {
+    const vY = new class {
       constructor() {
-        this.host = Tp
+        this.host = HY
       }
-      setHost(pp) {
-        this.host = null !== pp && void 0 !== pp ? pp : Tp
+      setHost(YY) {
+        this.host = null !== YY && void 0 !== YY ? YY : HY
       }
-      supports(pp) {
-        return this.host.tools.has(pp)
+      supports(YY) {
+        return this.host.tools.has(YY)
       }
-      downloadScene(pp, op) {
-        return this.host.downloadScene(pp, op)
+      downloadScene(YY, QY) {
+        return this.host.downloadScene(YY, QY)
       }
-      setAmbientLightIntensity(pp) {
-        return this.host.setAmbientLightIntensity(pp)
+      setAmbientLightIntensity(YY) {
+        return this.host.setAmbientLightIntensity(YY)
       }
-      capturePhoto(pp, op, gp) {
-        return this.host.capturePhoto(pp, op, gp)
+      capturePhoto(YY, QY, bY) {
+        return this.host.capturePhoto(YY, QY, bY)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, Zp.G)((() => {
-      zp.setHost(Tp)
+    (0, lY.R)((() => {
+      vY.setHost(HY)
     }))
   },
-  38390: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      f: () => Bp
+  38520: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY,
+      f: () => yY
     });
-    var Zp = gp(2073),
-      Tp = gp(38399);
+    var lY = bY(2004),
+      HY = bY(38525);
 
-    function zp(pp) {
-      var op;
+    function vY(YY) {
+      var QY;
       return {
-        ...Tp.c.store,
-        yaw: Tp.c.store.yaw + (null !== (op = Zp.d[pp].previewYaw) && void 0 !== op ? op : 0)
+        ...HY.b.store,
+        yaw: HY.b.store.yaw + (null !== (QY = lY.e[YY].previewYaw) && void 0 !== QY ? QY : 0)
       }
     }
 
-    function Op(pp, op) {
-      pp instanceof Promise ? pp.then(op).catch((pp => {
-        console.error("Couldn't open the preview", pp)
-      })) : op(pp)
+    function qY(YY, QY) {
+      YY instanceof Promise ? YY.then(QY).catch((YY => {
+        console.error("Couldn't open the preview", YY)
+      })) : QY(YY)
     }
-    class Dp {
-      constructor(pp) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Op(pp, (pp => {
-          this.closed ? pp.close() : (this.opened = pp, null !== this.size && pp.resize(this.size.width, this.size.height), null !== this.view && pp.show(this.view))
+    class BY {
+      constructor(YY) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, qY(YY, (YY => {
+          this.closed ? YY.close() : (this.opened = YY, null !== this.size && YY.resize(this.size.width, this.size.height), null !== this.view && YY.show(this.view))
         }))
       }
-      show(pp) {
-        var op;
-        this.view = pp, null === (op = this.opened) || void 0 === op || op.show(pp)
+      show(YY) {
+        var QY;
+        this.view = YY, null === (QY = this.opened) || void 0 === QY || QY.show(YY)
       }
-      resize(pp, op) {
-        var gp;
+      resize(YY, QY) {
+        var bY;
         this.size = {
-          width: pp,
-          height: op
-        }, null === (gp = this.opened) || void 0 === gp || gp.resize(pp, op)
+          width: YY,
+          height: QY
+        }, null === (bY = this.opened) || void 0 === bY || bY.resize(YY, QY)
       }
       close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+        var YY;
+        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
       }
     }
-    class ap {
-      constructor(pp) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(pp).then((pp => pp.ready)), Op(pp, (pp => {
-          if (this.closed) pp.close();
+    class VY {
+      constructor(YY) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(YY).then((YY => YY.ready)), qY(YY, (YY => {
+          if (this.closed) YY.close();
           else {
-            this.opened = pp, null !== this.size && pp.resize(...this.size);
-            for (const [op, gp] of this.cosmetics) pp.setCosmetic(op, gp);
-            null !== this.armour && pp.setArmour(this.armour), this.still && pp.setStill(!0), this.parked && pp.setParked(!0)
+            this.opened = YY, null !== this.size && YY.resize(...this.size);
+            for (const [QY, bY] of this.cosmetics) YY.setCosmetic(QY, bY);
+            null !== this.armour && YY.setArmour(this.armour), this.still && YY.setStill(!0), this.parked && YY.setParked(!0)
           }
         }))
       }
@@ -2716,67 +2716,67 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var pp, op;
-        return null !== (pp = null === (op = this.opened) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
+        var YY, QY;
+        return null !== (YY = null === (QY = this.opened) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
       }
-      setCosmetic(pp, op) {
-        var gp;
-        this.cosmetics.set(pp, op), null === (gp = this.opened) || void 0 === gp || gp.setCosmetic(pp, op)
+      setCosmetic(YY, QY) {
+        var bY;
+        this.cosmetics.set(YY, QY), null === (bY = this.opened) || void 0 === bY || bY.setCosmetic(YY, QY)
       }
-      setNametag(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setNametag(pp)
+      setNametag(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setNametag(YY)
       }
-      playEmote(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.playEmote(pp)
+      playEmote(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.playEmote(YY)
       }
-      setArmour(pp) {
-        var op;
-        this.armour = pp, null === (op = this.opened) || void 0 === op || op.setArmour(pp)
+      setArmour(YY) {
+        var QY;
+        this.armour = YY, null === (QY = this.opened) || void 0 === QY || QY.setArmour(YY)
       }
-      setParked(pp) {
-        var op;
-        this.parked = pp, null === (op = this.opened) || void 0 === op || op.setParked(pp)
+      setParked(YY) {
+        var QY;
+        this.parked = YY, null === (QY = this.opened) || void 0 === QY || QY.setParked(YY)
       }
-      setStill(pp) {
-        var op;
-        this.still = pp, null === (op = this.opened) || void 0 === op || op.setStill(pp)
+      setStill(YY) {
+        var QY;
+        this.still = YY, null === (QY = this.opened) || void 0 === QY || QY.setStill(YY)
       }
-      setOrbit(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setOrbit(pp)
+      setOrbit(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setOrbit(YY)
       }
       resetCamera() {
-        var pp;
-        null === (pp = this.opened) || void 0 === pp || pp.resetCamera()
+        var YY;
+        null === (YY = this.opened) || void 0 === YY || YY.resetCamera()
       }
-      setZoom(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setZoom(pp)
+      setZoom(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setZoom(YY)
       }
-      async untilDrawn(pp) {
-        var op;
-        await this.ready, await (null === (op = this.opened) || void 0 === op ? void 0 : op.untilDrawn(pp))
+      async untilDrawn(YY) {
+        var QY;
+        await this.ready, await (null === (QY = this.opened) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
       }
       resize() {
-        for (var pp, op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
-        this.size = gp, null === (pp = this.opened) || void 0 === pp || pp.resize(...gp)
+        for (var YY, QY = arguments.length, bY = new Array(QY), lY = 0; lY < QY; lY++) bY[lY] = arguments[lY];
+        this.size = bY, null === (YY = this.opened) || void 0 === YY || YY.resize(...bY)
       }
       close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+        var YY;
+        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
       }
     }
-    const Bp = new class {
+    const yY = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(pp) {
-        this.host = pp
+      setHost(YY) {
+        this.host = YY
       }
-      setDefaultHost(pp) {
-        this.makeDefault = pp
+      setDefaultHost(YY) {
+        this.makeDefault = YY
       }
       current() {
         if (null === this.host) {
@@ -2785,14 +2785,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(pp) {
-        return new Dp(this.current().openMob(pp))
+      openMob(YY) {
+        return new BY(this.current().openMob(YY))
       }
-      openPet(pp) {
-        return new Dp(this.current().openPet(pp))
+      openPet(YY) {
+        return new BY(this.current().openPet(YY))
       }
-      openMobLineup(pp) {
-        return new Dp(this.current().openMobLineup(pp))
+      openMobLineup(YY) {
+        return new BY(this.current().openMobLineup(YY))
       }
       client() {
         return this.current().client
@@ -2800,124 +2800,124 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(pp, op) {
-        return new ap(this.current().openCharacter(pp, op))
+      openCharacter(YY, QY) {
+        return new VY(this.current().openCharacter(YY, QY))
       }
     }
   },
-  38382: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp.d,
-      f: () => Op,
-      j: () => Zp.f
+  38514: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.b,
+      d: () => qY,
+      f: () => lY.f
     });
-    var Zp = gp(38390);
-    class Tp {
-      constructor(pp) {
-        this.load = pp, this.loaded = null, this.loading = null
+    var lY = bY(38520);
+    class HY {
+      constructor(YY) {
+        this.load = YY, this.loaded = null, this.loading = null
       }
-      run(pp) {
-        return null !== this.loaded ? pp(this.loaded) : (this.loading ??= this.load().then((pp => (this.loaded = pp, pp)), (pp => {
-          throw this.loading = null, pp
-        })), this.loading.then(pp))
+      run(YY) {
+        return null !== this.loaded ? YY(this.loaded) : (this.loading ??= this.load().then((YY => (this.loaded = YY, YY)), (YY => {
+          throw this.loading = null, YY
+        })), this.loading.then(YY))
       }
     }
-    class zp {
+    class vY {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(130), gp.e(308), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(298)]).then((() => gp(43549))))), this.characterScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(199), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(308), gp.e(125), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(206)]).then((() => gp(44543)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(130), bY.e(308), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(298)]).then((() => bY(43803))))), this.characterScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(199), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(273), bY.e(130), bY.e(308), bY.e(125), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(206)]).then((() => bY(44786)))))
       }
-      openMob(pp) {
-        return this.mobScene.run((op => op.openMobPreview(pp)))
+      openMob(YY) {
+        return this.mobScene.run((QY => QY.openMobPreview(YY)))
       }
-      openPet(pp) {
-        return this.mobScene.run((op => op.openPetPreview(pp)))
+      openPet(YY) {
+        return this.mobScene.run((QY => QY.openPetPreview(YY)))
       }
-      openMobLineup(pp) {
-        return this.mobScene.run((op => op.openMobLineupPreview(pp)))
+      openMobLineup(YY) {
+        return this.mobScene.run((QY => QY.openMobLineupPreview(YY)))
       }
-      openCharacter(pp, op) {
-        return this.characterScene.run((gp => gp.openCharacterPreview(pp, op)))
+      openCharacter(YY, QY) {
+        return this.characterScene.run((bY => bY.openCharacterPreview(YY, QY)))
       }
     }
 
-    function Op(pp) {
-      return Zp.f.openMobLineup(pp)
+    function qY(YY) {
+      return lY.f.openMobLineup(YY)
     }
-    Zp.f.setDefaultHost((() => new zp))
+    lY.f.setDefaultHost((() => new vY))
   },
-  37874: (pp, op, gp) => {
-    function Zp(pp, op, gp) {
-      "x" === gp ? pp.scrollLeft = Math.min(op.offsetLeft, Math.max(pp.scrollLeft, op.offsetLeft + op.offsetWidth - pp.clientWidth)) : pp.scrollTop = Math.min(op.offsetTop, Math.max(pp.scrollTop, op.offsetTop + op.offsetHeight - pp.clientHeight))
+  38064: (YY, QY, bY) => {
+    function lY(YY, QY, bY) {
+      "x" === bY ? YY.scrollLeft = Math.min(QY.offsetLeft, Math.max(YY.scrollLeft, QY.offsetLeft + QY.offsetWidth - YY.clientWidth)) : YY.scrollTop = Math.min(QY.offsetTop, Math.max(YY.scrollTop, QY.offsetTop + QY.offsetHeight - YY.clientHeight))
     }
-    gp.d(op, {
-      d: () => Zp
+    bY.d(QY, {
+      c: () => lY
     })
   },
-  7649: (pp, op, gp) => {
-    function Zp(pp, op) {
-      return Op(pp, op)
+  7679: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      return qY(YY, QY)
     }
 
-    function Tp(pp, op) {
-      return Op(zp(pp), zp(op))
+    function HY(YY, QY) {
+      return qY(vY(YY), vY(QY))
     }
 
-    function zp(pp) {
-      var op, gp, Zp, Tp, zp;
+    function vY(YY) {
+      var QY, bY, lY, HY, vY;
       return {
-        textureOverrides: null !== (op = pp.textureOverrides) && void 0 !== op ? op : {},
-        modelOverrides: null !== (gp = pp.modelOverrides) && void 0 !== gp ? gp : {},
-        skyBoxes: null !== (Zp = pp.skyBoxes) && void 0 !== Zp ? Zp : {},
-        customCss: null !== (Tp = pp.customCss) && void 0 !== Tp ? Tp : {
+        textureOverrides: null !== (QY = YY.textureOverrides) && void 0 !== QY ? QY : {},
+        modelOverrides: null !== (bY = YY.modelOverrides) && void 0 !== bY ? bY : {},
+        skyBoxes: null !== (lY = YY.skyBoxes) && void 0 !== lY ? lY : {},
+        customCss: null !== (HY = YY.customCss) && void 0 !== HY ? HY : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (zp = pp.animations) && void 0 !== zp ? zp : {}
+        animations: null !== (vY = YY.animations) && void 0 !== vY ? vY : {}
       }
     }
 
-    function Op(pp, op) {
-      if (pp === op) return !0;
-      if ("object" !== typeof pp || "object" !== typeof op || null === pp || null === op || Array.isArray(pp) !== Array.isArray(op)) return !1;
-      const gp = pp,
-        Zp = op,
-        Tp = Object.keys(gp);
-      return Tp.length === Object.keys(Zp).length && Tp.every((pp => Object.prototype.hasOwnProperty.call(Zp, pp) && Op(gp[pp], Zp[pp])))
+    function qY(YY, QY) {
+      if (YY === QY) return !0;
+      if ("object" !== typeof YY || "object" !== typeof QY || null === YY || null === QY || Array.isArray(YY) !== Array.isArray(QY)) return !1;
+      const bY = YY,
+        lY = QY,
+        HY = Object.keys(bY);
+      return HY.length === Object.keys(lY).length && HY.every((YY => Object.prototype.hasOwnProperty.call(lY, YY) && qY(bY[YY], lY[YY])))
     }
-    gp.d(op, {
-      b: () => Tp,
-      c: () => Zp
+    bY.d(QY, {
+      d: () => HY,
+      h: () => lY
     })
   },
-  7646: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op,
-      e: () => Dp
+  7674: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      f: () => BY
     });
-    var Zp = gp(2994),
-      Tp = gp(7649);
-    let zp = null;
+    var lY = bY(2900),
+      HY = bY(7679);
+    let vY = null;
 
-    function Op(pp) {
-      zp = {
-        pack: pp.metaData.id === Zp.e ? null : pp
+    function qY(YY) {
+      vY = {
+        pack: YY.metaData.id === lY.c ? null : YY
       }
     }
 
-    function Dp(pp) {
-      return !(null === zp || !(0, Tp.c)(zp.pack, pp)) && (zp = null, !0)
+    function BY(YY) {
+      return !(null === vY || !(0, HY.h)(vY.pack, YY)) && (vY = null, !0)
     }
   },
-  38223: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => lp,
-      g: () => Op,
-      j: () => Bp,
-      n: () => ap
+  38385: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => ZY,
+      i: () => qY,
+      m: () => yY,
+      p: () => VY
     });
-    var Zp = gp(441);
-    const Tp = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      zp = {
+    var lY = bY(446);
+    const HY = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
+      vY = {
         Damage: {
           translationKey: "enchantments:damageDescription"
         },
@@ -2992,13 +2992,13 @@ export const modules = {
         }
       };
 
-    function Op(pp) {
-      var op;
-      return null !== (op = zp[pp]) && void 0 !== op ? op : {
+    function qY(YY) {
+      var QY;
+      return null !== (QY = vY[YY]) && void 0 !== QY ? QY : {
         translationKey: ""
       }
     }
-    const Dp = {
+    const BY = {
       "Wood Enchanting Table": [{
         min: 1,
         max: 2
@@ -3051,65 +3051,65 @@ export const modules = {
       }]
     };
 
-    function ap(pp) {
-      return Tp.includes(pp)
+    function VY(YY) {
+      return HY.includes(YY)
     }
 
-    function Bp(pp) {
-      var op;
-      return !0 === (null === pp || void 0 === pp || null === (op = pp.customAttributes) || void 0 === op ? void 0 : op.cannotEnchant)
+    function yY(YY) {
+      var QY;
+      return !0 === (null === YY || void 0 === YY || null === (QY = YY.customAttributes) || void 0 === QY ? void 0 : QY.cannotEnchant)
     }
 
-    function Ip(pp) {
-      const op = Math.sin(pp / 80),
-        gp = pp => {
-          if (pp <= 0) return 0;
-          if (pp > 1) return 1;
-          let op = 0;
-          const gp = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let Zp = 0; Zp < gp.length; Zp++) {
-            op += (Zp % 2 === 0 ? 1 : -1) * gp[Zp] * Math.pow(pp, 2 + Zp) / (2 + Zp)
+    function pY(YY) {
+      const QY = Math.sin(YY / 80),
+        bY = YY => {
+          if (YY <= 0) return 0;
+          if (YY > 1) return 1;
+          let QY = 0;
+          const bY = [1, 7, 21, 35, 35, 21, 7, 1];
+          for (let lY = 0; lY < bY.length; lY++) {
+            QY += (lY % 2 === 0 ? 1 : -1) * bY[lY] * Math.pow(YY, 2 + lY) / (2 + lY)
           }
-          return 72 * op
+          return 72 * QY
         },
-        Zp = .3 - .78 * op,
-        Tp = .5 - .78 * op,
-        zp = .6 - .7 * op,
-        Op = .8 - .6 * op;
-      let Dp = gp(Zp),
-        ap = gp(Tp) - Dp,
-        Bp = gp(zp) - ap - Dp,
-        Ip = gp(Op) - Bp - ap - Dp;
-      Zp < .041 && (ap /= 1 - Dp, Bp /= 1 - Dp, Ip /= 1 - Dp, Dp = 0), Tp < .041 && (Dp /= 1 - ap, Bp /= 1 - ap, Ip /= 1 - ap, ap = 0), zp < .041 && (Dp /= 1 - Bp, ap /= 1 - Bp, Ip /= 1 - Bp, Bp = 0), Op < .041 && (Dp /= 1 - Ip, ap /= 1 - Ip, Bp /= 1 - Ip, Ip = 0);
+        lY = .3 - .78 * QY,
+        HY = .5 - .78 * QY,
+        vY = .6 - .7 * QY,
+        qY = .8 - .6 * QY;
+      let BY = bY(lY),
+        VY = bY(HY) - BY,
+        yY = bY(vY) - VY - BY,
+        pY = bY(qY) - yY - VY - BY;
+      lY < .041 && (VY /= 1 - BY, yY /= 1 - BY, pY /= 1 - BY, BY = 0), HY < .041 && (BY /= 1 - VY, yY /= 1 - VY, pY /= 1 - VY, VY = 0), vY < .041 && (BY /= 1 - yY, VY /= 1 - yY, pY /= 1 - yY, yY = 0), qY < .041 && (BY /= 1 - pY, VY /= 1 - pY, yY /= 1 - pY, pY = 0);
       return {
-        commonProb: Dp,
-        uncommonProb: ap,
-        rareProb: Bp,
-        epicProb: Ip,
-        legendaryProb: 1 - (Ip + Bp + ap + Dp)
+        commonProb: BY,
+        uncommonProb: VY,
+        rareProb: yY,
+        epicProb: pY,
+        legendaryProb: 1 - (pY + yY + VY + BY)
       }
     }
 
-    function lp(pp, op) {
+    function ZY(YY, QY) {
       const {
-        min: gp,
-        max: Tp
-      } = Dp[pp][op], zp = Zp.d.sampleUniformIntDistribution(gp, Tp, "includeMax");
+        min: bY,
+        max: HY
+      } = BY[YY][QY], vY = lY.d.sampleUniformIntDistribution(bY, HY, "includeMax");
       return {
-        ...Ip(zp),
-        level: zp
+        ...pY(vY),
+        level: vY
       }
     }
   },
-  38270: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Zp,
-      e: () => Tp
+  38421: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => lY,
+      f: () => HY
     });
-    const Zp = "bedwarsQuickBuy",
-      Tp = ["damage", "protection", "generator"]
+    const lY = "bedwarsQuickBuy",
+      HY = ["damage", "protection", "generator"]
   },
-  38115: () => {}
+  38275: () => {}
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,162 +1,162 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  41323: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Ip,
-      g: () => ap
+  41540: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY,
+      g: () => VY
     });
-    var Zp = gp(1981),
-      Tp = gp(2637),
-      zp = gp(2611);
-    const Op = 1e4;
-    let Dp = 0;
+    var lY = bY(1932),
+      HY = bY(2569),
+      vY = bY(2547);
+    const qY = 1e4;
+    let BY = 0;
 
-    function ap(pp) {
-      const op = ++Dp;
-      return new Promise((gp => {
-        const Dp = op => {
-            ap(), clearTimeout(Bp), !1 === (null === op || void 0 === op ? void 0 : op.ok) && (0, Zp.reportAnalyticsClick)({
+    function VY(YY) {
+      const QY = ++BY;
+      return new Promise((bY => {
+        const BY = QY => {
+            VY(), clearTimeout(yY), !1 === (null === QY || void 0 === QY ? void 0 : QY.ok) && (0, lY.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: pp.type
-            }), gp(op)
+              value: YY.type
+            }), bY(QY)
           },
-          ap = Tp.d.subscribe("lobbyManage", (pp => {
-            const gp = function(pp, op) {
-              var gp;
-              return null !== (gp = null === pp || void 0 === pp ? void 0 : pp.results.find((pp => pp.requestId === op))) && void 0 !== gp ? gp : null
-            }(pp, op);
-            null !== gp && Dp(gp)
+          VY = HY.c.subscribe("lobbyManage", (YY => {
+            const bY = function(YY, QY) {
+              var bY;
+              return null !== (bY = null === YY || void 0 === YY ? void 0 : YY.results.find((YY => YY.requestId === QY))) && void 0 !== bY ? bY : null
+            }(YY, QY);
+            null !== bY && BY(bY)
           })),
-          Bp = setTimeout((() => {
-            Dp(null)
-          }), Op);
-        zp.gameBridge.send("lobbyManage", {
-          ...pp,
-          requestId: op
+          yY = setTimeout((() => {
+            BY(null)
+          }), qY);
+        vY.gameBridge.send("lobbyManage", {
+          ...YY,
+          requestId: QY
         })
       }))
     }
-    const Bp = [{
+    const yY = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class Ip {
-      constructor(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ap;
-        this.onChange = pp, this.sendAction = op, this.pending = new Map, this.statuses = new Map
+    class pY {
+      constructor(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : VY;
+        this.onChange = YY, this.sendAction = QY, this.pending = new Map, this.statuses = new Map
       }
-      send(pp, op, gp) {
-        var Zp;
-        return this.statuses.delete(op), this.pending.set(op, (null !== (Zp = this.pending.get(op)) && void 0 !== Zp ? Zp : 0) + 1), this.sendAction(pp).then((pp => {
-          var Zp;
-          const Tp = null !== pp && void 0 !== pp ? pp : {
+      send(YY, QY, bY) {
+        var lY;
+        return this.statuses.delete(QY), this.pending.set(QY, (null !== (lY = this.pending.get(QY)) && void 0 !== lY ? lY : 0) + 1), this.sendAction(YY).then((YY => {
+          var lY;
+          const HY = null !== YY && void 0 !== YY ? YY : {
               requestId: -1,
               ok: !1,
-              message: Bp
+              message: yY
             },
-            zp = (null !== (Zp = this.pending.get(op)) && void 0 !== Zp ? Zp : 1) - 1;
-          zp > 0 ? this.pending.set(op, zp) : this.pending.delete(op);
-          const Op = !Tp.ok || Tp.message.length > 0 ? Tp.message : null === gp ? null : [gp];
-          return null !== Op && this.statuses.set(op, {
-            ok: Tp.ok,
-            text: Op,
+            vY = (null !== (lY = this.pending.get(QY)) && void 0 !== lY ? lY : 1) - 1;
+          vY > 0 ? this.pending.set(QY, vY) : this.pending.delete(QY);
+          const qY = !HY.ok || HY.message.length > 0 ? HY.message : null === bY ? null : [bY];
+          return null !== qY && this.statuses.set(QY, {
+            ok: HY.ok,
+            text: qY,
             until: Date.now() + 4e3
-          }), this.onChange(), Tp
+          }), this.onChange(), HY
         }))
       }
-      show(pp, op) {
-        this.statuses.set(pp, {
-          ...op,
+      show(YY, QY) {
+        this.statuses.set(YY, {
+          ...QY,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(pp) {
-        for (const [op, gp] of this.statuses) gp.until <= pp && this.statuses.delete(op)
+      expire(YY) {
+        for (const [QY, bY] of this.statuses) bY.until <= YY && this.statuses.delete(QY)
       }
       nextDeadline() {
-        let pp = null;
-        for (const gp of this.statuses.values()) {
-          var op;
-          pp = Math.min(null !== (op = pp) && void 0 !== op ? op : 1 / 0, gp.until)
+        let YY = null;
+        for (const bY of this.statuses.values()) {
+          var QY;
+          YY = Math.min(null !== (QY = YY) && void 0 !== QY ? QY : 1 / 0, bY.until)
         }
-        return pp
+        return YY
       }
-      statusOf(pp, op) {
-        const gp = this.statuses.get(pp);
-        return !gp || gp.until <= op ? null : {
-          ok: gp.ok,
-          text: gp.text
+      statusOf(YY, QY) {
+        const bY = this.statuses.get(YY);
+        return !bY || bY.until <= QY ? null : {
+          ok: bY.ok,
+          text: bY.text
         }
       }
-      isPending(pp) {
-        return this.pending.has(pp)
+      isPending(YY) {
+        return this.pending.has(YY)
       }
     }
   },
-  41327: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      i: () => lp,
-      j: () => Ip,
-      k: () => Bp,
-      o: () => Op,
-      p: () => Zp,
-      t: () => zp
+  41543: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      d: () => ZY,
+      h: () => pY,
+      l: () => yY,
+      n: () => qY,
+      o: () => lY,
+      r: () => vY
     });
-    const Zp = 2;
+    const lY = 2;
 
-    function Tp(pp, op, gp) {
-      const Zp = pp.filter((pp => pp.name !== op)),
-        Tp = Zp.filter((pp => "none" === pp.role)).sort(((pp, op) => op.at - pp.at)),
-        zp = Zp.filter((pp => "none" !== pp.role)).sort(((pp, op) => gp.indexOf(pp.role) - gp.indexOf(op.role) || op.at - pp.at));
-      return [...pp.some((pp => pp.name === op)) && null !== op ? [op] : [], ...[...Tp, ...zp].map((pp => pp.name))]
+    function HY(YY, QY, bY) {
+      const lY = YY.filter((YY => YY.name !== QY)),
+        HY = lY.filter((YY => "none" === YY.role)).sort(((YY, QY) => QY.at - YY.at)),
+        vY = lY.filter((YY => "none" !== YY.role)).sort(((YY, QY) => bY.indexOf(YY.role) - bY.indexOf(QY.role) || QY.at - YY.at));
+      return [...YY.some((YY => YY.name === QY)) && null !== QY ? [QY] : [], ...[...HY, ...vY].map((YY => YY.name))]
     }
 
-    function zp(pp, op) {
-      const gp = pp.banned.map((pp => pp.name)),
-        Zp = new Set(gp);
+    function vY(YY, QY) {
+      const bY = YY.banned.map((YY => YY.name)),
+        lY = new Set(bY);
       return {
-        here: Tp(pp.here, op, pp.roles.map((pp => pp.role))),
-        away: pp.away.filter((pp => !Zp.has(pp.name))).map((pp => pp.name)),
-        banned: gp
+        here: HY(YY.here, QY, YY.roles.map((YY => YY.role))),
+        away: YY.away.filter((YY => !lY.has(YY.name))).map((YY => YY.name)),
+        banned: bY
       }
     }
 
-    function Op(pp, op, gp) {
-      const Zp = new Set([...pp.here, ...pp.away, ...pp.banned]),
-        Tp = zp(op, gp),
-        Op = op => {
-          const gp = Tp[op].filter((pp => !Zp.has(pp)));
-          for (const pp of gp) Zp.add(pp);
-          return [...pp[op], ...gp]
+    function qY(YY, QY, bY) {
+      const lY = new Set([...YY.here, ...YY.away, ...YY.banned]),
+        HY = vY(QY, bY),
+        qY = QY => {
+          const bY = HY[QY].filter((YY => !lY.has(YY)));
+          for (const YY of bY) lY.add(YY);
+          return [...YY[QY], ...bY]
         };
       return {
-        here: Op("here"),
-        away: Op("away"),
-        banned: Op("banned")
+        here: qY("here"),
+        away: qY("away"),
+        banned: qY("banned")
       }
     }
 
-    function Dp(pp, op) {
-      const gp = pp.here.find((pp => pp.name === op));
-      if (gp) return {
+    function BY(YY, QY) {
+      const bY = YY.here.find((YY => YY.name === QY));
+      if (bY) return {
         section: "here",
-        player: gp
+        player: bY
       };
-      const Zp = pp.banned.find((pp => pp.name === op));
-      if (Zp) return {
+      const lY = YY.banned.find((YY => YY.name === QY));
+      if (lY) return {
         section: "banned",
-        bannedAt: Zp.at
+        bannedAt: lY.at
       };
-      const Tp = pp.away.find((pp => pp.name === op));
-      return Tp ? {
+      const HY = YY.away.find((YY => YY.name === QY));
+      return HY ? {
         section: "away",
-        player: Tp
+        player: HY
       } : {
         section: "gone"
       }
     }
-    const ap = {
+    const VY = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -165,221 +165,221 @@ export const modules = {
       unban: !1
     };
 
-    function Bp(pp) {
-      const op = pp.can.roles.filter((op => "none" !== op || "none" !== pp.role));
-      return op.some((op => op !== pp.role)) ? op : []
+    function yY(YY) {
+      const QY = YY.can.roles.filter((QY => "none" !== QY || "none" !== YY.role));
+      return QY.some((QY => QY !== YY.role)) ? QY : []
     }
 
-    function Ip(pp, op) {
-      if ("banned" === pp.section) return {
-        ...ap,
+    function pY(YY, QY) {
+      if ("banned" === YY.section) return {
+        ...VY,
         unban: !0
       };
-      if ("gone" === pp.section) return ap;
+      if ("gone" === YY.section) return VY;
       const {
-        player: gp
-      } = pp, Zp = "here" === pp.section, Tp = Bp(gp), zp = Zp && op && null !== gp.gamemode && gp.can.gamemode;
+        player: bY
+      } = YY, lY = "here" === YY.section, HY = yY(bY), vY = lY && QY && null !== bY.gamemode && bY.can.gamemode;
       return {
-        gamemode: zp,
-        roles: Tp,
-        fixedRole: 0 !== Tp.length || "none" === gp.role && !zp ? null : gp.role,
-        kick: Zp && gp.can.kick,
-        ban: gp.can.ban,
+        gamemode: vY,
+        roles: HY,
+        fixedRole: 0 !== HY.length || "none" === bY.role && !vY ? null : bY.role,
+        kick: lY && bY.can.kick,
+        ban: bY.can.ban,
         unban: !1
       }
     }
 
-    function lp(pp, op) {
-      return pp.here.filter((pp => pp.name !== op && "none" === pp.role && pp.can.kick)).length
+    function ZY(YY, QY) {
+      return YY.here.filter((YY => YY.name !== QY && "none" === YY.role && YY.can.kick)).length
     }
   },
-  41598: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => lp
+  41816: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => ZY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(2279),
-      Dp = gp(1954),
-      ap = gp(1962),
-      Bp = gp(1875),
-      Ip = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(2213),
+      BY = bY(1900),
+      VY = bY(1914),
+      yY = bY(1813),
+      pY = bY(1418);
 
-    function lp(pp) {
+    function ZY(YY) {
       let {
-        label: op,
-        icon: gp,
-        placeholder: Tp,
-        onSubmit: lp
-      } = pp;
-      const bp = (0, Zp.useRef)(null),
-        [jp, qp] = (0, Zp.useState)(""),
-        [Cp, ip] = (0, Zp.useState)("Enter"),
-        [Up, rp] = (0, Zp.useState)(null);
-      (0, Zp.useEffect)((() => {
-        if ("Success" !== Cp && "Error" !== Cp) return;
-        const pp = setTimeout((() => {
-          "Success" === Cp && bp.current && (bp.current.value = "", qp("")), ip("Enter")
-        }), "Success" === Cp ? 1e3 : 4e3);
+        label: QY,
+        icon: bY,
+        placeholder: HY,
+        onSubmit: ZY
+      } = YY;
+      const fY = (0, lY.useRef)(null),
+        [CY, oY] = (0, lY.useState)(""),
+        [FY, xY] = (0, lY.useState)("Enter"),
+        [KY, eY] = (0, lY.useState)(null);
+      (0, lY.useEffect)((() => {
+        if ("Success" !== FY && "Error" !== FY) return;
+        const YY = setTimeout((() => {
+          "Success" === FY && fY.current && (fY.current.value = "", oY("")), xY("Enter")
+        }), "Success" === FY ? 1e3 : 4e3);
         return () => {
-          clearTimeout(pp)
+          clearTimeout(YY)
         }
-      }), [Cp]);
-      const dp = () => {
-        const pp = jp.trim();
-        "" !== pp && "Enter" === Cp && (ip("Loading"), lp(pp).then((pp => {
-          bp.current && ("error" in pp ? null === pp.error ? ip("Enter") : (rp(pp.error), ip("Error")) : ip("Success"))
+      }), [FY]);
+      const DY = () => {
+        const YY = CY.trim();
+        "" !== YY && "Enter" === FY && (xY("Loading"), ZY(YY).then((YY => {
+          fY.current && ("error" in YY ? null === YY.error ? xY("Enter") : (eY(YY.error), xY("Error")) : xY("Success"))
         })))
       };
-      return (0, Ip.jsxs)("div", {
+      return (0, pY.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: pp => {
-          pp.target === bp.current && "Escape" !== pp.key && pp.stopPropagation()
+        onKeyDown: YY => {
+          YY.target === fY.current && "Escape" !== YY.key && YY.stopPropagation()
         },
-        children: [(0, Ip.jsxs)("div", {
-          className: zp()("AddFriendBodyOverlay", `AddFriendBodyOverlay${Cp}`),
-          children: ["Loading" === Cp && (0, Ip.jsx)(ap.d, {}), "Success" === Cp && (0, Ip.jsx)(Bp.e, {
+        children: [(0, pY.jsxs)("div", {
+          className: vY()("AddFriendBodyOverlay", `AddFriendBodyOverlay${FY}`),
+          children: ["Loading" === FY && (0, pY.jsx)(VY.d, {}), "Success" === FY && (0, pY.jsx)(yY.e, {
             name: "check"
-          }), "Error" === Cp && Up]
-        }), (0, Ip.jsxs)("div", {
+          }), "Error" === FY && KY]
+        }), (0, pY.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, Ip.jsx)(Op.b, {
+          children: [(0, pY.jsx)(qY.b, {
             className: "PlayerSearchInput",
-            domRef: bp,
+            domRef: fY,
             maxLength: 32,
-            placeholderText: Tp,
-            ariaLabel: Tp,
+            placeholderText: HY,
+            ariaLabel: HY,
             stopPropagation: !1,
-            onValueChange: pp => {
-              qp(pp)
+            onValueChange: YY => {
+              oY(YY)
             },
-            onEnter: dp
-          }), (0, Ip.jsxs)(Dp.d, {
+            onEnter: DY
+          }), (0, pY.jsxs)(BY.e, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== Cp || "" === jp.trim(),
-            onClick: dp,
-            children: [(0, Ip.jsx)(Bp.e, {
-              name: gp
-            }), " ", op]
+            disabled: "Enter" !== FY || "" === CY.trim(),
+            onClick: DY,
+            children: [(0, pY.jsx)(yY.e, {
+              name: bY
+            }), " ", QY]
           })]
         })]
       })
     }
   },
-  41580: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => lp
+  41800: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => ZY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(1521),
-      Dp = gp(1875),
-      ap = gp(1620);
-    const Bp = {
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(1517),
+      BY = bY(1813),
+      VY = bY(1418);
+    const yY = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      Ip = ["unlisted", "public", "whitelist", "private"];
+      pY = ["unlisted", "public", "whitelist", "private"];
 
-    function lp(pp) {
+    function ZY(YY) {
       let {
-        visibility: op,
-        onPick: gp
-      } = pp;
+        visibility: QY,
+        onPick: bY
+      } = YY;
       const {
-        t: Tp
-      } = (0, Op.D)(), lp = (0, Zp.useRef)([]);
-      return (0, ap.jsx)("div", {
+        t: HY
+      } = (0, qY.B)(), ZY = (0, lY.useRef)([]);
+      return (0, VY.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": Tp("worldSocial:whoCanJoin"),
-        children: Ip.map(((pp, Zp) => {
-          const Op = pp === op;
-          return (0, ap.jsxs)("button", {
-            ref: pp => {
-              lp.current[Zp] = pp
+        "aria-label": HY("worldSocial:whoCanJoin"),
+        children: pY.map(((YY, lY) => {
+          const qY = YY === QY;
+          return (0, VY.jsxs)("button", {
+            ref: YY => {
+              ZY.current[lY] = YY
             },
             type: "button",
-            className: zp()("WorldSocialTile", {
-              WorldSocialTileSelected: Op
+            className: vY()("WorldSocialTile", {
+              WorldSocialTileSelected: qY
             }),
-            "aria-pressed": Op,
-            tabIndex: Op ? 0 : -1,
-            onKeyDown: pp => {
-              ((pp, op) => {
-                const gp = "ArrowRight" === pp.key || "ArrowDown" === pp.key ? 1 : "ArrowLeft" === pp.key || "ArrowUp" === pp.key ? -1 : 0;
-                var Zp;
-                0 !== gp && (pp.preventDefault(), null === (Zp = lp.current[(op + gp + Ip.length) % Ip.length]) || void 0 === Zp || Zp.focus())
-              })(pp, Zp)
+            "aria-pressed": qY,
+            tabIndex: qY ? 0 : -1,
+            onKeyDown: YY => {
+              ((YY, QY) => {
+                const bY = "ArrowRight" === YY.key || "ArrowDown" === YY.key ? 1 : "ArrowLeft" === YY.key || "ArrowUp" === YY.key ? -1 : 0;
+                var lY;
+                0 !== bY && (YY.preventDefault(), null === (lY = ZY.current[(QY + bY + pY.length) % pY.length]) || void 0 === lY || lY.focus())
+              })(YY, lY)
             },
             onClick: () => {
-              gp(pp)
+              bY(YY)
             },
-            children: [(0, ap.jsx)("span", {
+            children: [(0, VY.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, ap.jsx)(Dp.e, {
-                name: Bp[pp]
+              children: (0, VY.jsx)(BY.e, {
+                name: yY[YY]
               })
-            }), (0, ap.jsxs)("span", {
+            }), (0, VY.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, ap.jsx)("span", {
+              children: [(0, VY.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: Tp(`worldSocial:${pp}`)
-              }), (0, ap.jsx)("span", {
+                children: HY(`worldSocial:${YY}`)
+              }), (0, VY.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: Tp(`worldSocial:${pp}Description`)
+                children: HY(`worldSocial:${YY}Description`)
               })]
             })]
-          }, pp)
+          }, YY)
         }))
       })
     }
   },
-  41594: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp
+  41809: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY
     });
-    var Zp = gp(1521),
-      Tp = gp(5219),
-      zp = gp(6499),
-      Op = gp(1620);
+    var lY = bY(1517),
+      HY = bY(5119),
+      vY = bY(6488),
+      qY = bY(1418);
 
-    function Dp(pp) {
+    function BY(YY) {
       let {
-        Ll: op,
-        children: gp,
-        ...Dp
-      } = pp;
+        AZ: QY,
+        children: bY,
+        ...BY
+      } = YY;
       const {
-        t: ap
-      } = (0, Zp.D)();
-      return (0, Op.jsx)("div", {
+        t: VY
+      } = (0, lY.B)();
+      return (0, qY.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          op.onChange(!op.on)
+          QY.onChange(!QY.on)
         },
-        children: (0, Op.jsx)(Tp.i, {
-          ...Dp,
+        children: (0, qY.jsx)(HY.e, {
+          ...BY,
           opensProfileCard: !1,
-          children: (0, Op.jsxs)("div", {
+          children: (0, qY.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: pp => {
-              pp.stopPropagation()
+            onClick: YY => {
+              YY.stopPropagation()
             },
-            children: [gp, (0, Op.jsx)("label", {
+            children: [bY, (0, qY.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, Op.jsx)(zp.d, {
-                checked: op.on,
+              children: (0, qY.jsx)(vY.c, {
+                checked: QY.on,
                 disabled: !1,
-                ariaLabel: ap("worldSocial:letJoin", {
-                  playerName: Dp.playerSocialPreview.name
+                ariaLabel: VY("worldSocial:letJoin", {
+                  playerName: BY.playerSocialPreview.name
                 }),
-                onChange: pp => {
-                  op.onChange(pp.target.checked)
+                onChange: YY => {
+                  QY.onChange(YY.target.checked)
                 }
               })
             })]
@@ -388,385 +388,385 @@ export const modules = {
       })
     }
   },
-  41575: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ip
+  41792: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(1521),
-      zp = gp(2167),
-      Op = gp(106),
-      Dp = gp(18),
-      ap = gp(1981),
-      Bp = gp(5257),
-      Ip = gp(6429),
-      lp = gp(37975),
-      bp = gp(1954),
-      jp = gp(1875),
-      qp = gp(1607),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1517),
+      vY = bY(2116),
+      qY = bY(105),
+      BY = bY(16),
+      VY = bY(1932),
+      yY = bY(5163),
+      pY = bY(6394),
+      ZY = bY(38144),
+      fY = bY(1900),
+      CY = bY(1813),
+      oY = bY(1587),
+      FY = bY(1418);
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        worldCode: op,
-        message: gp,
-        discordInvite: ip
-      } = pp;
+        worldCode: QY,
+        message: bY,
+        discordInvite: xY
+      } = YY;
       const {
-        t: Up
-      } = (0, Tp.D)(), {
-        isTouchScreen: rp
-      } = (0, Dp.m)(["isTouchScreen"]), dp = Op.featureFlags.canUseInviteLinks, Vp = (0, lp.l)(dp && null === gp), [vp, Sp] = (0, Bp.g)(), Rp = (0, Zp.useRef)(null);
-      if (null !== gp) return (0, Cp.jsxs)("div", {
+        t: KY
+      } = (0, HY.B)(), {
+        isTouchScreen: eY
+      } = (0, BY.o)(["isTouchScreen"]), DY = qY.featureFlags.canUseInviteLinks, GY = (0, ZY.j)(DY && null === bY), [AY, LY] = (0, yY.j)(), mY = (0, lY.useRef)(null);
+      if (null !== bY) return (0, FY.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, Cp.jsx)(jp.e, {
+        children: [(0, FY.jsx)(CY.e, {
           name: "lock"
-        }), (0, Cp.jsx)("span", {
-          children: gp
+        }), (0, FY.jsx)("span", {
+          children: bY
         })]
       });
-      const Fp = dp ? Vp : op,
-        Ap = rp && dp && (0, Bp.b)();
-      return (0, Cp.jsxs)("div", {
+      const PY = DY ? GY : QY,
+        rY = eY && DY && (0, yY.d)();
+      return (0, FY.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!dp && (0, Cp.jsx)("span", {
+        children: [!DY && (0, FY.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: Up("worldSocial:worldCode")
-        }), (0, Cp.jsx)(qp.b, {
+          children: KY("worldSocial:worldCode")
+        }), (0, FY.jsx)(oY.c, {
           as: "input",
           level: 2,
           surface: "input",
-          ref: Rp,
+          ref: mY,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== Fp && void 0 !== Fp ? Fp : "",
-          "aria-label": Up(dp ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: pp => {
-            pp.currentTarget.select()
+          value: null !== PY && void 0 !== PY ? PY : "",
+          "aria-label": KY(DY ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: YY => {
+            YY.currentTarget.select()
           }
-        }), (0, Cp.jsxs)(bp.d, {
+        }), (0, FY.jsxs)(fY.e, {
           className: "WorldSocialCopy",
-          disabled: null === Fp,
+          disabled: null === PY,
           onClick: () => {
-            null !== Fp && (0, Bp.f)(Fp, {
-              useShareSheet: Ap,
-              onOutcome: pp => {
-                if ((0, ap.reportAnalyticsClick)({
+            null !== PY && (0, yY.g)(PY, {
+              useShareSheet: rY,
+              onOutcome: YY => {
+                if ((0, VY.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== pp || dp ? pp : "code"
-                  }), "copied" === pp) Sp();
-                else if ("failed" === pp) {
-                  var op;
-                  null === (op = Rp.current) || void 0 === op || op.focus(), zp.i.showMessage({
+                    value: "copied" !== YY || DY ? YY : "code"
+                  }), "copied" === YY) LY();
+                else if ("failed" === YY) {
+                  var QY;
+                  null === (QY = mY.current) || void 0 === QY || QY.focus(), vY.j.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, Cp.jsx)(jp.e, {
-            name: vp ? "check" : Ap ? "up-from-bracket" : "copy"
-          }), " ", Up(vp ? "general:copied" : Ap ? "worldSocial:share" : "general:copy")]
-        }), ip && (0, Cp.jsxs)(bp.d, {
+          children: [(0, FY.jsx)(CY.e, {
+            name: AY ? "check" : rY ? "up-from-bracket" : "copy"
+          }), " ", KY(AY ? "general:copied" : rY ? "worldSocial:share" : "general:copy")]
+        }), xY && (0, FY.jsxs)(fY.e, {
           className: "WorldSocialCopy",
-          onClick: Ip.openDiscordInvite,
-          children: [(0, Cp.jsx)(jp.e, {
+          onClick: pY.openDiscordInvite,
+          children: [(0, FY.jsx)(CY.e, {
             name: "user-plus"
-          }), " ", Up("general:invite")]
+          }), " ", KY("general:invite")]
         })]
       })
     }
   },
-  41588: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => jp,
-      h: () => bp,
-      k: () => lp
+  41802: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => CY,
+      c: () => fY,
+      d: () => ZY
     });
-    var Zp = gp(756),
-      Tp = gp(1521),
-      zp = gp(2153),
-      Op = gp(5219),
-      Dp = gp(4782),
-      ap = gp(1954),
-      Bp = gp(41594),
-      Ip = gp(1620);
+    var lY = bY(717),
+      HY = bY(1517),
+      vY = bY(2107),
+      qY = bY(5119),
+      BY = bY(4734),
+      VY = bY(1900),
+      yY = bY(41809),
+      pY = bY(1418);
 
-    function lp(pp, op) {
-      var gp;
+    function ZY(YY, QY) {
+      var bY;
       return {
         isError: !1,
-        name: pp,
+        name: YY,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== op && void 0 !== op ? op : {},
-        nameColour: null !== (gp = null === op || void 0 === op ? void 0 : op.nameColour) && void 0 !== gp ? gp : Zp.c,
+        cosmetics: null !== QY && void 0 !== QY ? QY : {},
+        nameColour: null !== (bY = null === QY || void 0 === QY ? void 0 : QY.nameColour) && void 0 !== bY ? bY : lY.e,
         location: {
           status: "offline"
         }
       }
     }
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        player: op,
-        isFriend: gp = !1,
-        status: Zp,
-        showLocation: ap = void 0 === Zp,
-        Ll: lp,
-        onSendFriendRequest: bp,
-        actions: jp,
-        zIndex: qp
-      } = pp;
+        player: QY,
+        isFriend: bY = !1,
+        status: lY,
+        showLocation: VY = void 0 === lY,
+        AZ: ZY,
+        onSendFriendRequest: fY,
+        actions: CY,
+        zIndex: oY
+      } = YY;
       const {
-        t: Cp
-      } = (0, Tp.D)();
-      let ip = Zp;
-      null !== lp && void 0 !== lp && lp.on && (ip = (0, Ip.jsxs)(Ip.Fragment, {
-        children: [null !== Zp && void 0 !== Zp ? Zp : (0, Ip.jsx)(Dp.e, {
-          socialPreview: op
-        }), (0, Ip.jsxs)("span", {
+        t: FY
+      } = (0, HY.B)();
+      let xY = lY;
+      null !== ZY && void 0 !== ZY && ZY.on && (xY = (0, pY.jsxs)(pY.Fragment, {
+        children: [null !== lY && void 0 !== lY ? lY : (0, pY.jsx)(BY.e, {
+          socialPreview: QY
+        }), (0, pY.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", Cp("worldSocial:canJoin")]
+          children: [" \xb7 ", FY("worldSocial:canJoin")]
         })]
       }));
-      const Up = {
-        playerSocialPreview: op,
-        isFriend: gp,
+      const KY = {
+        playerSocialPreview: QY,
+        isFriend: bY,
         hideFriendBadge: !0,
-        onFriendRemoved: gp ? pp => {
-          zp.e.removeFriendFromState(pp)
+        onFriendRemoved: bY ? YY => {
+          vY.b.removeFriendFromState(YY)
         } : void 0,
-        status: ip,
-        showLocation: ap,
-        onSendFriendRequest: bp,
-        zIndex: qp
+        status: xY,
+        showLocation: VY,
+        onSendFriendRequest: fY,
+        zIndex: oY
       };
-      return lp ? (0, Ip.jsx)(Bp.e, {
-        ...Up,
-        Ll: lp,
-        children: jp
-      }) : (0, Ip.jsx)(Op.i, {
-        ...Up,
+      return ZY ? (0, pY.jsx)(yY.e, {
+        ...KY,
+        AZ: ZY,
+        children: CY
+      }) : (0, pY.jsx)(qY.e, {
+        ...KY,
         opensProfileCard: !1,
-        children: jp || void 0
+        children: CY || void 0
       })
     }
 
-    function jp(pp) {
+    function CY(YY) {
       let {
-        row: op,
-        Ll: gp,
-        canInvite: Zp,
-        invited: zp,
-        onInvite: Op,
-        zIndex: Dp
-      } = pp;
+        row: QY,
+        AZ: bY,
+        canInvite: lY,
+        invited: vY,
+        onInvite: qY,
+        zIndex: BY
+      } = YY;
       const {
-        t: Bp
-      } = (0, Tp.D)(), lp = "online" === op.place ? ap.d : ap.f;
-      return (0, Ip.jsx)(bp, {
-        player: op.friend,
+        t: yY
+      } = (0, HY.B)(), ZY = "online" === QY.place ? VY.e : VY.g;
+      return (0, pY.jsx)(fY, {
+        player: QY.friend,
         isFriend: !0,
-        status: "here" === op.place ? Bp("worldSocial:inThisWorld") : void 0,
+        status: "here" === QY.place ? yY("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        Ll: gp,
-        zIndex: Dp,
-        actions: Zp && (0, Ip.jsx)(lp, {
+        AZ: bY,
+        zIndex: BY,
+        actions: lY && (0, pY.jsx)(ZY, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: zp,
-          onClick: Op,
-          ariaLabel: `${Bp("worldSocial:invite")} ${op.friend.name}`,
-          children: Bp(zp ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: vY,
+          onClick: qY,
+          ariaLabel: `${yY("worldSocial:invite")} ${QY.friend.name}`,
+          children: yY(vY ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  41567: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      h: () => Op,
-      k: () => Bp
+  41780: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      f: () => qY,
+      h: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(3033),
-      zp = gp(2167);
+    var lY = bY(64),
+      HY = bY(2953),
+      vY = bY(2116);
 
-    function Op(pp) {
-      const op = {
-        lobbyName: pp,
+    function qY(YY) {
+      const QY = {
+        lobbyName: YY,
         answer: null,
-        response: Tp.e.getSocialSettings(pp)
+        response: HY.e.getSocialSettings(YY)
       };
-      return op.response.then((pp => {
-        op.answer = pp
-      })), op
+      return QY.response.then((YY => {
+        QY.answer = YY
+      })), QY
     }
-    const Dp = new Map;
+    const BY = new Map;
 
-    function ap(pp) {
-      Dp.set(pp.lobbyName, pp)
+    function VY(YY) {
+      BY.set(YY.lobbyName, YY)
     }
 
-    function Bp(pp) {
-      const [op] = (0, Zp.useState)((() => function(pp) {
-        var op;
-        const gp = null !== (op = Dp.get(pp)) && void 0 !== op ? op : null;
-        return null !== gp && void 0 !== gp && gp.answer && "error" in gp.answer ? null : gp
-      }(pp))), [gp, Op] = (0, Zp.useState)((() => null !== op && void 0 !== op && op.answer && "settings" in op.answer ? op.answer.settings : null)), [ap, Bp] = (0, Zp.useState)(!0), [Ip, lp] = (0, Zp.useState)(null !== gp), bp = (0, Zp.useRef)(gp);
-      bp.current = gp;
-      const jp = (0, Zp.useRef)(0),
-        qp = (0, Zp.useRef)(0),
-        Cp = (0, Zp.useRef)(!1),
-        ip = (0, Zp.useRef)(!0),
-        Up = (0, Zp.useCallback)((async op => {
-          const gp = ++jp.current,
-            Zp = await (null !== op && void 0 !== op ? op : Tp.e.getSocialSettings(pp));
-          ip.current && gp === jp.current && (lp(!0), Bp(!1), "error" in Zp || Op(Zp.settings))
-        }), [pp]),
-        rp = (0, Zp.useCallback)((() => {
-          Bp(!0), Up()
-        }), [Up]),
-        dp = (0, Zp.useCallback)((() => {
-          qp.current > 0 ? Cp.current = !0 : Up()
-        }), [Up]);
-      (0, Zp.useEffect)((() => (ip.current = !0, Dp.delete(pp), Bp(!0), Up(null === op || void 0 === op ? void 0 : op.response), () => {
-        ip.current = !1
-      })), [Up, pp, op]);
-      const Vp = pp => {
-        jp.current++, Bp(!1), bp.current = pp, Op(pp)
+    function yY(YY) {
+      const [QY] = (0, lY.useState)((() => function(YY) {
+        var QY;
+        const bY = null !== (QY = BY.get(YY)) && void 0 !== QY ? QY : null;
+        return null !== bY && void 0 !== bY && bY.answer && "error" in bY.answer ? null : bY
+      }(YY))), [bY, qY] = (0, lY.useState)((() => null !== QY && void 0 !== QY && QY.answer && "settings" in QY.answer ? QY.answer.settings : null)), [VY, yY] = (0, lY.useState)(!0), [pY, ZY] = (0, lY.useState)(null !== bY), fY = (0, lY.useRef)(bY);
+      fY.current = bY;
+      const CY = (0, lY.useRef)(0),
+        oY = (0, lY.useRef)(0),
+        FY = (0, lY.useRef)(!1),
+        xY = (0, lY.useRef)(!0),
+        KY = (0, lY.useCallback)((async QY => {
+          const bY = ++CY.current,
+            lY = await (null !== QY && void 0 !== QY ? QY : HY.e.getSocialSettings(YY));
+          xY.current && bY === CY.current && (ZY(!0), yY(!1), "error" in lY || qY(lY.settings))
+        }), [YY]),
+        eY = (0, lY.useCallback)((() => {
+          yY(!0), KY()
+        }), [KY]),
+        DY = (0, lY.useCallback)((() => {
+          oY.current > 0 ? FY.current = !0 : KY()
+        }), [KY]);
+      (0, lY.useEffect)((() => (xY.current = !0, BY.delete(YY), yY(!0), KY(null === QY || void 0 === QY ? void 0 : QY.response), () => {
+        xY.current = !1
+      })), [KY, YY, QY]);
+      const GY = YY => {
+        CY.current++, yY(!1), fY.current = YY, qY(YY)
       };
       return {
-        settings: gp,
-        loading: ap,
-        answered: Ip,
-        retry: rp,
-        refresh: dp,
-        change: async function(op, gp) {
+        settings: bY,
+        loading: VY,
+        answered: pY,
+        retry: eY,
+        refresh: DY,
+        change: async function(QY, bY) {
           let {
-            quiet: Zp = !1,
-            onAnswer: Op
+            quiet: lY = !1,
+            onAnswer: qY
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const Dp = bp.current;
-          if (null === Dp) return !1;
-          Vp(gp(Dp)), qp.current > 0 && (Cp.current = !0), qp.current++;
-          const ap = await Tp.e.setSocialSettings(pp, op);
-          qp.current--;
-          const Bp = !("error" in ap);
-          if (!ip.current) return Bp;
-          if (null === Op || void 0 === Op || Op(ap), Zp);
-          else if ("error" in ap) zp.i.showMessage({
-            translationKey: ap.error
+          const BY = fY.current;
+          if (null === BY) return !1;
+          GY(bY(BY)), oY.current > 0 && (FY.current = !0), oY.current++;
+          const VY = await HY.e.setSocialSettings(YY, QY);
+          oY.current--;
+          const yY = !("error" in VY);
+          if (!xY.current) return yY;
+          if (null === qY || void 0 === qY || qY(VY), lY);
+          else if ("error" in VY) vY.j.showMessage({
+            translationKey: VY.error
           });
           else
-            for (const pp of ap.notFound) zp.i.showMessage({
+            for (const YY of VY.notFound) vY.j.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: pp
+                playerName: YY
               }
             });
-          if (qp.current > 0) return Bp;
-          const Ip = Cp.current;
-          return Cp.current = !1, !Ip && "settings" in ap ? Vp(ap.settings) : (Ip || Vp(Dp), Up()), Bp
+          if (oY.current > 0) return yY;
+          const pY = FY.current;
+          return FY.current = !1, !pY && "settings" in VY ? GY(VY.settings) : (pY || GY(BY), KY()), yY
         }
       }
     }
   },
-  41572: (pp, op, gp) => {
-    function Zp(pp, op) {
-      const gp = op.toLowerCase();
-      for (const Zp of pp)
-        if (Zp.toLowerCase() === gp) return !0;
+  41784: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      const bY = QY.toLowerCase();
+      for (const lY of YY)
+        if (lY.toLowerCase() === bY) return !0;
       return !1
     }
 
-    function Tp(pp, op, gp) {
-      const Tp = [],
-        zp = [],
-        Op = [];
-      for (const Dp of pp) !Dp.isError && Dp.name && ("inGame" === Dp.location.status && Dp.location.inLobbyName === op || Zp(gp, Dp.name) ? zp.push({
-        friend: Dp,
+    function HY(YY, QY, bY) {
+      const HY = [],
+        vY = [],
+        qY = [];
+      for (const BY of YY) !BY.isError && BY.name && ("inGame" === BY.location.status && BY.location.inLobbyName === QY || lY(bY, BY.name) ? vY.push({
+        friend: BY,
         place: "here"
-      }) : "offline" === Dp.location.status ? Op.push({
-        friend: Dp,
+      }) : "offline" === BY.location.status ? qY.push({
+        friend: BY,
         place: "offline"
-      }) : Tp.push({
-        friend: Dp,
+      }) : HY.push({
+        friend: BY,
         place: "online"
       }));
-      return [...Tp, ...zp, ...Op]
+      return [...HY, ...vY, ...qY]
     }
 
-    function zp(pp, op, gp) {
-      const Tp = [],
-        zp = pp.flatMap((pp => "here" === pp.place ? [pp.friend.name] : []));
-      for (const Op of [...zp, ...op]) Zp(Tp, Op) || Zp(gp, Op) || Tp.push(Op);
-      return Tp
+    function vY(YY, QY, bY) {
+      const HY = [],
+        vY = YY.flatMap((YY => "here" === YY.place ? [YY.friend.name] : []));
+      for (const qY of [...vY, ...QY]) lY(HY, qY) || lY(bY, qY) || HY.push(qY);
+      return HY
     }
 
-    function Op(pp, op) {
-      return null === pp || void 0 === pp || !pp.canManage || Zp(pp.whitelist, op) ? "none" : "whitelist" === pp.visibility ? "required" : "quiet"
+    function qY(YY, QY) {
+      return null === YY || void 0 === YY || !YY.canManage || lY(YY.whitelist, QY) ? "none" : "whitelist" === YY.visibility ? "required" : "quiet"
     }
 
-    function Dp(pp) {
-      if (null === pp) return !0;
+    function BY(YY) {
+      if (null === YY) return !0;
       const {
-        visibility: op
-      } = pp;
-      return "public" === op || "unlisted" === op || "whitelist" === op && pp.canManage
+        visibility: QY
+      } = YY;
+      return "public" === QY || "unlisted" === QY || "whitelist" === QY && YY.canManage
     }
 
-    function ap(pp, op, gp) {
-      if (gp) {
-        const gp = op.filter((op => !Zp(pp.whitelist, op)));
+    function VY(YY, QY, bY) {
+      if (bY) {
+        const bY = QY.filter((QY => !lY(YY.whitelist, QY)));
         return {
-          ...pp,
-          whitelist: [...pp.whitelist, ...gp]
+          ...YY,
+          whitelist: [...YY.whitelist, ...bY]
         }
       }
       return {
-        ...pp,
-        whitelist: pp.whitelist.filter((pp => !Zp(op, pp)))
+        ...YY,
+        whitelist: YY.whitelist.filter((YY => !lY(QY, YY)))
       }
     }
 
-    function Bp(pp, op) {
-      const gp = [];
-      for (let Zp = 0; Zp < pp.length; Zp += op) gp.push(pp.slice(Zp, Zp + op));
-      return gp
+    function yY(YY, QY) {
+      const bY = [];
+      for (let lY = 0; lY < YY.length; lY += QY) bY.push(YY.slice(lY, lY + QY));
+      return bY
     }
-    gp.d(op, {
-      d: () => Dp,
-      e: () => zp,
-      i: () => Tp,
-      m: () => Zp,
-      p: () => Bp,
-      r: () => Op,
-      u: () => ap
+    bY.d(QY, {
+      c: () => BY,
+      f: () => vY,
+      g: () => HY,
+      i: () => lY,
+      k: () => yY,
+      n: () => qY,
+      q: () => VY
     })
   },
-  41785: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  42036: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY
     });
-    var Zp = gp(64),
-      Tp = gp(4239);
+    var lY = bY(64),
+      HY = bY(4158);
 
-    function zp() {
-      const pp = (0, Tp.h)("lobbyLeaderboardInfo");
-      return (0, Zp.useMemo)((() => function(pp) {
-        if (null === pp) return null;
-        const op = Object.entries(pp),
-          gp = op.filter((pp => {
-            let [, op] = pp;
-            return void 0 !== op
+    function vY() {
+      const YY = (0, HY.k)("lobbyLeaderboardInfo");
+      return (0, lY.useMemo)((() => function(YY) {
+        if (null === YY) return null;
+        const QY = Object.entries(YY),
+          bY = QY.filter((YY => {
+            let [, QY] = YY;
+            return void 0 !== QY
           }));
-        if (gp.length === op.length) return pp;
-        const Zp = Object.fromEntries(gp),
-          Tp = Object.keys(pp).filter((pp => !Object.hasOwn(Zp, pp)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Tp.join(", ")}`), Zp
-      }(pp)), [pp])
+        if (bY.length === QY.length) return YY;
+        const lY = Object.fromEntries(bY),
+          HY = Object.keys(YY).filter((YY => !Object.hasOwn(lY, YY)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${HY.join(", ")}`), lY
+      }(YY)), [YY])
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

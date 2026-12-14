@@ -1,1603 +1,1603 @@
-/*! For license information please see wzxp2c.319.3ffc0040.chunk.js.LICENSE.txt */
+/*! For license information please see v5qzeo.319.f687caf4.chunk.js.LICENSE.txt */
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  44320: pp => {
-    pp.exports = function(pp) {
-      return null != pp && null != pp.constructor && "function" === typeof pp.constructor.isBuffer && pp.constructor.isBuffer(pp)
+  44575: YY => {
+    YY.exports = function(YY) {
+      return null != YY && null != YY.constructor && "function" === typeof YY.constructor.isBuffer && YY.constructor.isBuffer(YY)
     }
   },
-  44300: (pp, op, gp) => {
-    var Zp = gp(44302),
-      Tp = gp(44311),
-      zp = gp(44320);
-    gp.g.__TYPEDARRAY_POOL || (gp.g.__TYPEDARRAY_POOL = {
-      UINT8: Tp([32, 0]),
-      UINT16: Tp([32, 0]),
-      UINT32: Tp([32, 0]),
-      INT8: Tp([32, 0]),
-      INT16: Tp([32, 0]),
-      INT32: Tp([32, 0]),
-      FLOAT: Tp([32, 0]),
-      DOUBLE: Tp([32, 0]),
-      DATA: Tp([32, 0]),
-      UINT8C: Tp([32, 0]),
-      BUFFER: Tp([32, 0])
+  44560: (YY, QY, bY) => {
+    var lY = bY(44566),
+      HY = bY(44572),
+      vY = bY(44575);
+    bY.g.__TYPEDARRAY_POOL || (bY.g.__TYPEDARRAY_POOL = {
+      UINT8: HY([32, 0]),
+      UINT16: HY([32, 0]),
+      UINT32: HY([32, 0]),
+      INT8: HY([32, 0]),
+      INT16: HY([32, 0]),
+      INT32: HY([32, 0]),
+      FLOAT: HY([32, 0]),
+      DOUBLE: HY([32, 0]),
+      DATA: HY([32, 0]),
+      UINT8C: HY([32, 0]),
+      BUFFER: HY([32, 0])
     });
-    var Op = "undefined" !== typeof Uint8ClampedArray,
-      Dp = gp.g.__TYPEDARRAY_POOL;
-    Dp.UINT8C || (Dp.UINT8C = Tp([32, 0])), Dp.BUFFER || (Dp.BUFFER = Tp([32, 0]));
-    var ap = Dp.DATA,
-      Bp = Dp.BUFFER;
+    var qY = "undefined" !== typeof Uint8ClampedArray,
+      BY = bY.g.__TYPEDARRAY_POOL;
+    BY.UINT8C || (BY.UINT8C = HY([32, 0])), BY.BUFFER || (BY.BUFFER = HY([32, 0]));
+    var VY = BY.DATA,
+      yY = BY.BUFFER;
 
-    function Ip(pp) {
-      if (pp) {
-        var op = pp.length || pp.byteLength,
-          gp = Zp.log2(op);
-        ap[gp].push(pp)
+    function pY(YY) {
+      if (YY) {
+        var QY = YY.length || YY.byteLength,
+          bY = lY.log2(QY);
+        VY[bY].push(YY)
       }
     }
 
-    function lp(pp) {
-      pp = Zp.nextPow2(pp);
-      var op = Zp.log2(pp),
-        gp = ap[op];
-      return gp.length > 0 ? gp.pop() : new ArrayBuffer(pp)
+    function ZY(YY) {
+      YY = lY.nextPow2(YY);
+      var QY = lY.log2(YY),
+        bY = VY[QY];
+      return bY.length > 0 ? bY.pop() : new ArrayBuffer(YY)
     }
 
-    function bp(pp) {
-      return new Uint8Array(lp(pp), 0, pp)
+    function fY(YY) {
+      return new Uint8Array(ZY(YY), 0, YY)
     }
 
-    function jp(pp) {
-      return new Uint16Array(lp(2 * pp), 0, pp)
+    function CY(YY) {
+      return new Uint16Array(ZY(2 * YY), 0, YY)
     }
 
-    function qp(pp) {
-      return new Uint32Array(lp(4 * pp), 0, pp)
+    function oY(YY) {
+      return new Uint32Array(ZY(4 * YY), 0, YY)
     }
 
-    function Cp(pp) {
-      return new Int8Array(lp(pp), 0, pp)
+    function FY(YY) {
+      return new Int8Array(ZY(YY), 0, YY)
     }
 
-    function ip(pp) {
-      return new Int16Array(lp(2 * pp), 0, pp)
+    function xY(YY) {
+      return new Int16Array(ZY(2 * YY), 0, YY)
     }
 
-    function Up(pp) {
-      return new Int32Array(lp(4 * pp), 0, pp)
+    function KY(YY) {
+      return new Int32Array(ZY(4 * YY), 0, YY)
     }
 
-    function rp(pp) {
-      return new Float32Array(lp(4 * pp), 0, pp)
+    function eY(YY) {
+      return new Float32Array(ZY(4 * YY), 0, YY)
     }
 
-    function dp(pp) {
-      return new Float64Array(lp(8 * pp), 0, pp)
+    function DY(YY) {
+      return new Float64Array(ZY(8 * YY), 0, YY)
     }
 
-    function Vp(pp) {
-      return Op ? new Uint8ClampedArray(lp(pp), 0, pp) : bp(pp)
+    function GY(YY) {
+      return qY ? new Uint8ClampedArray(ZY(YY), 0, YY) : fY(YY)
     }
 
-    function vp(pp) {
-      return new DataView(lp(pp), 0, pp)
+    function AY(YY) {
+      return new DataView(ZY(YY), 0, YY)
     }
-    op.free = function(pp) {
-      if (zp(pp)) Bp[Zp.log2(pp.length)].push(pp);
+    QY.free = function(YY) {
+      if (vY(YY)) yY[lY.log2(YY.length)].push(YY);
       else {
-        if ("[object ArrayBuffer]" !== Object.prototype.toString.call(pp) && (pp = pp.buffer), !pp) return;
-        var op = pp.length || pp.byteLength,
-          gp = 0 | Zp.log2(op);
-        ap[gp].push(pp)
+        if ("[object ArrayBuffer]" !== Object.prototype.toString.call(YY) && (YY = YY.buffer), !YY) return;
+        var QY = YY.length || YY.byteLength,
+          bY = 0 | lY.log2(QY);
+        VY[bY].push(YY)
       }
-    }, op.freeUint8 = op.freeUint16 = op.freeUint32 = op.freeInt8 = op.freeInt16 = op.freeInt32 = op.freeFloat32 = op.freeFloat = op.freeFloat64 = op.freeDouble = op.freeUint8Clamped = op.freeDataView = function(pp) {
-      Ip(pp.buffer)
-    }, op.freeArrayBuffer = Ip, op.freeBuffer = function(pp) {
-      Bp[Zp.log2(pp.length)].push(pp)
-    }, op.malloc = function(pp, op) {
-      if (void 0 === op || "arraybuffer" === op) return lp(pp);
-      switch (op) {
+    }, QY.freeUint8 = QY.freeUint16 = QY.freeUint32 = QY.freeInt8 = QY.freeInt16 = QY.freeInt32 = QY.freeFloat32 = QY.freeFloat = QY.freeFloat64 = QY.freeDouble = QY.freeUint8Clamped = QY.freeDataView = function(YY) {
+      pY(YY.buffer)
+    }, QY.freeArrayBuffer = pY, QY.freeBuffer = function(YY) {
+      yY[lY.log2(YY.length)].push(YY)
+    }, QY.malloc = function(YY, QY) {
+      if (void 0 === QY || "arraybuffer" === QY) return ZY(YY);
+      switch (QY) {
         case "uint8":
-          return bp(pp);
+          return fY(YY);
         case "uint16":
-          return jp(pp);
+          return CY(YY);
         case "uint32":
-          return qp(pp);
+          return oY(YY);
         case "int8":
-          return Cp(pp);
+          return FY(YY);
         case "int16":
-          return ip(pp);
+          return xY(YY);
         case "int32":
-          return Up(pp);
+          return KY(YY);
         case "float":
         case "float32":
-          return rp(pp);
+          return eY(YY);
         case "double":
         case "float64":
-          return dp(pp);
+          return DY(YY);
         case "uint8_clamped":
-          return Vp(pp);
+          return GY(YY);
         case "buffer":
           throw "Buffer not supported";
         case "data":
         case "dataview":
-          return vp(pp);
+          return AY(YY);
         default:
           return null
       }
       return null
-    }, op.mallocArrayBuffer = lp, op.mallocUint8 = bp, op.mallocUint16 = jp, op.mallocUint32 = qp, op.mallocInt8 = Cp, op.mallocInt16 = ip, op.mallocInt32 = Up, op.mallocFloat32 = op.mallocFloat = rp, op.mallocFloat64 = op.mallocDouble = dp, op.mallocUint8Clamped = Vp, op.mallocDataView = vp, op.clearCache = function() {
-      for (var pp = 0; pp < 32; ++pp) Dp.UINT8[pp].length = 0, Dp.UINT16[pp].length = 0, Dp.UINT32[pp].length = 0, Dp.INT8[pp].length = 0, Dp.INT16[pp].length = 0, Dp.INT32[pp].length = 0, Dp.FLOAT[pp].length = 0, Dp.DOUBLE[pp].length = 0, Dp.UINT8C[pp].length = 0, ap[pp].length = 0, Bp[pp].length = 0
+    }, QY.mallocArrayBuffer = ZY, QY.mallocUint8 = fY, QY.mallocUint16 = CY, QY.mallocUint32 = oY, QY.mallocInt8 = FY, QY.mallocInt16 = xY, QY.mallocInt32 = KY, QY.mallocFloat32 = QY.mallocFloat = eY, QY.mallocFloat64 = QY.mallocDouble = DY, QY.mallocUint8Clamped = GY, QY.mallocDataView = AY, QY.clearCache = function() {
+      for (var YY = 0; YY < 32; ++YY) BY.UINT8[YY].length = 0, BY.UINT16[YY].length = 0, BY.UINT32[YY].length = 0, BY.INT8[YY].length = 0, BY.INT16[YY].length = 0, BY.INT32[YY].length = 0, BY.FLOAT[YY].length = 0, BY.DOUBLE[YY].length = 0, BY.UINT8C[YY].length = 0, VY[YY].length = 0, yY[YY].length = 0
     }
   },
-  44302: (pp, op) => {
-    function gp(pp) {
-      var op = 32;
-      return (pp &= -pp) && op--, 65535 & pp && (op -= 16), 16711935 & pp && (op -= 8), 252645135 & pp && (op -= 4), 858993459 & pp && (op -= 2), 1431655765 & pp && (op -= 1), op
+  44566: (YY, QY) => {
+    function bY(YY) {
+      var QY = 32;
+      return (YY &= -YY) && QY--, 65535 & YY && (QY -= 16), 16711935 & YY && (QY -= 8), 252645135 & YY && (QY -= 4), 858993459 & YY && (QY -= 2), 1431655765 & YY && (QY -= 1), QY
     }
-    op.INT_BITS = 32, op.INT_MAX = 2147483647, op.INT_MIN = -1 << 31, op.sign = function(pp) {
-      return (pp > 0) - (pp < 0)
-    }, op.abs = function(pp) {
-      var op = pp >> 31;
-      return (pp ^ op) - op
-    }, op.min = function(pp, op) {
-      return op ^ (pp ^ op) & -(pp < op)
-    }, op.max = function(pp, op) {
-      return pp ^ (pp ^ op) & -(pp < op)
-    }, op.isPow2 = function(pp) {
-      return !(pp & pp - 1) && !!pp
-    }, op.log2 = function(pp) {
-      var op, gp;
-      return op = (pp > 65535) << 4, op |= gp = ((pp >>>= op) > 255) << 3, op |= gp = ((pp >>>= gp) > 15) << 2, (op |= gp = ((pp >>>= gp) > 3) << 1) | (pp >>>= gp) >> 1
-    }, op.log10 = function(pp) {
-      return pp >= 1e9 ? 9 : pp >= 1e8 ? 8 : pp >= 1e7 ? 7 : pp >= 1e6 ? 6 : pp >= 1e5 ? 5 : pp >= 1e4 ? 4 : pp >= 1e3 ? 3 : pp >= 100 ? 2 : pp >= 10 ? 1 : 0
-    }, op.popCount = function(pp) {
-      return 16843009 * ((pp = (858993459 & (pp -= pp >>> 1 & 1431655765)) + (pp >>> 2 & 858993459)) + (pp >>> 4) & 252645135) >>> 24
-    }, op.countTrailingZeros = gp, op.nextPow2 = function(pp) {
-      return pp += 0 === pp, --pp, pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) + 1
-    }, op.prevPow2 = function(pp) {
-      return pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) - (pp >>> 1)
-    }, op.parity = function(pp) {
-      return pp ^= pp >>> 16, pp ^= pp >>> 8, pp ^= pp >>> 4, 27030 >>> (pp &= 15) & 1
+    QY.INT_BITS = 32, QY.INT_MAX = 2147483647, QY.INT_MIN = -1 << 31, QY.sign = function(YY) {
+      return (YY > 0) - (YY < 0)
+    }, QY.abs = function(YY) {
+      var QY = YY >> 31;
+      return (YY ^ QY) - QY
+    }, QY.min = function(YY, QY) {
+      return QY ^ (YY ^ QY) & -(YY < QY)
+    }, QY.max = function(YY, QY) {
+      return YY ^ (YY ^ QY) & -(YY < QY)
+    }, QY.isPow2 = function(YY) {
+      return !(YY & YY - 1) && !!YY
+    }, QY.log2 = function(YY) {
+      var QY, bY;
+      return QY = (YY > 65535) << 4, QY |= bY = ((YY >>>= QY) > 255) << 3, QY |= bY = ((YY >>>= bY) > 15) << 2, (QY |= bY = ((YY >>>= bY) > 3) << 1) | (YY >>>= bY) >> 1
+    }, QY.log10 = function(YY) {
+      return YY >= 1e9 ? 9 : YY >= 1e8 ? 8 : YY >= 1e7 ? 7 : YY >= 1e6 ? 6 : YY >= 1e5 ? 5 : YY >= 1e4 ? 4 : YY >= 1e3 ? 3 : YY >= 100 ? 2 : YY >= 10 ? 1 : 0
+    }, QY.popCount = function(YY) {
+      return 16843009 * ((YY = (858993459 & (YY -= YY >>> 1 & 1431655765)) + (YY >>> 2 & 858993459)) + (YY >>> 4) & 252645135) >>> 24
+    }, QY.countTrailingZeros = bY, QY.nextPow2 = function(YY) {
+      return YY += 0 === YY, --YY, YY |= YY >>> 1, YY |= YY >>> 2, YY |= YY >>> 4, YY |= YY >>> 8, (YY |= YY >>> 16) + 1
+    }, QY.prevPow2 = function(YY) {
+      return YY |= YY >>> 1, YY |= YY >>> 2, YY |= YY >>> 4, YY |= YY >>> 8, (YY |= YY >>> 16) - (YY >>> 1)
+    }, QY.parity = function(YY) {
+      return YY ^= YY >>> 16, YY ^= YY >>> 8, YY ^= YY >>> 4, 27030 >>> (YY &= 15) & 1
     };
-    var Zp = new Array(256);
-    ! function(pp) {
-      for (var op = 0; op < 256; ++op) {
-        var gp = op,
-          Zp = op,
-          Tp = 7;
-        for (gp >>>= 1; gp; gp >>>= 1) Zp <<= 1, Zp |= 1 & gp, --Tp;
-        pp[op] = Zp << Tp & 255
+    var lY = new Array(256);
+    ! function(YY) {
+      for (var QY = 0; QY < 256; ++QY) {
+        var bY = QY,
+          lY = QY,
+          HY = 7;
+        for (bY >>>= 1; bY; bY >>>= 1) lY <<= 1, lY |= 1 & bY, --HY;
+        YY[QY] = lY << HY & 255
       }
-    }(Zp), op.reverse = function(pp) {
-      return Zp[255 & pp] << 24 | Zp[pp >>> 8 & 255] << 16 | Zp[pp >>> 16 & 255] << 8 | Zp[pp >>> 24 & 255]
-    }, op.interleave2 = function(pp, op) {
-      return (pp = 1431655765 & ((pp = 858993459 & ((pp = 252645135 & ((pp = 16711935 & ((pp &= 65535) | pp << 8)) | pp << 4)) | pp << 2)) | pp << 1)) | (op = 1431655765 & ((op = 858993459 & ((op = 252645135 & ((op = 16711935 & ((op &= 65535) | op << 8)) | op << 4)) | op << 2)) | op << 1)) << 1
-    }, op.deinterleave2 = function(pp, op) {
-      return (pp = 65535 & ((pp = 16711935 & ((pp = 252645135 & ((pp = 858993459 & ((pp = pp >>> op & 1431655765) | pp >>> 1)) | pp >>> 2)) | pp >>> 4)) | pp >>> 16)) << 16 >> 16
-    }, op.interleave3 = function(pp, op, gp) {
-      return pp = 1227133513 & ((pp = 3272356035 & ((pp = 251719695 & ((pp = 4278190335 & ((pp &= 1023) | pp << 16)) | pp << 8)) | pp << 4)) | pp << 2), (pp |= (op = 1227133513 & ((op = 3272356035 & ((op = 251719695 & ((op = 4278190335 & ((op &= 1023) | op << 16)) | op << 8)) | op << 4)) | op << 2)) << 1) | (gp = 1227133513 & ((gp = 3272356035 & ((gp = 251719695 & ((gp = 4278190335 & ((gp &= 1023) | gp << 16)) | gp << 8)) | gp << 4)) | gp << 2)) << 2
-    }, op.deinterleave3 = function(pp, op) {
-      return (pp = 1023 & ((pp = 4278190335 & ((pp = 251719695 & ((pp = 3272356035 & ((pp = pp >>> op & 1227133513) | pp >>> 2)) | pp >>> 4)) | pp >>> 8)) | pp >>> 16)) << 22 >> 22
-    }, op.nextCombination = function(pp) {
-      var op = pp | pp - 1;
-      return op + 1 | (~op & -~op) - 1 >>> gp(pp) + 1
+    }(lY), QY.reverse = function(YY) {
+      return lY[255 & YY] << 24 | lY[YY >>> 8 & 255] << 16 | lY[YY >>> 16 & 255] << 8 | lY[YY >>> 24 & 255]
+    }, QY.interleave2 = function(YY, QY) {
+      return (YY = 1431655765 & ((YY = 858993459 & ((YY = 252645135 & ((YY = 16711935 & ((YY &= 65535) | YY << 8)) | YY << 4)) | YY << 2)) | YY << 1)) | (QY = 1431655765 & ((QY = 858993459 & ((QY = 252645135 & ((QY = 16711935 & ((QY &= 65535) | QY << 8)) | QY << 4)) | QY << 2)) | QY << 1)) << 1
+    }, QY.deinterleave2 = function(YY, QY) {
+      return (YY = 65535 & ((YY = 16711935 & ((YY = 252645135 & ((YY = 858993459 & ((YY = YY >>> QY & 1431655765) | YY >>> 1)) | YY >>> 2)) | YY >>> 4)) | YY >>> 16)) << 16 >> 16
+    }, QY.interleave3 = function(YY, QY, bY) {
+      return YY = 1227133513 & ((YY = 3272356035 & ((YY = 251719695 & ((YY = 4278190335 & ((YY &= 1023) | YY << 16)) | YY << 8)) | YY << 4)) | YY << 2), (YY |= (QY = 1227133513 & ((QY = 3272356035 & ((QY = 251719695 & ((QY = 4278190335 & ((QY &= 1023) | QY << 16)) | QY << 8)) | QY << 4)) | QY << 2)) << 1) | (bY = 1227133513 & ((bY = 3272356035 & ((bY = 251719695 & ((bY = 4278190335 & ((bY &= 1023) | bY << 16)) | bY << 8)) | bY << 4)) | bY << 2)) << 2
+    }, QY.deinterleave3 = function(YY, QY) {
+      return (YY = 1023 & ((YY = 4278190335 & ((YY = 251719695 & ((YY = 3272356035 & ((YY = YY >>> QY & 1227133513) | YY >>> 2)) | YY >>> 4)) | YY >>> 8)) | YY >>> 16)) << 22 >> 22
+    }, QY.nextCombination = function(YY) {
+      var QY = YY | YY - 1;
+      return QY + 1 | (~QY & -~QY) - 1 >>> bY(YY) + 1
     }
   },
-  44291: (pp, op, gp) => {
-    pp.exports = function(pp, op, gp) {
+  44553: (YY, QY, bY) => {
+    YY.exports = function(YY, QY, bY) {
       switch (arguments.length) {
         case 1:
-          return Zp = [], Bp(Tp = pp, Tp, Ip, !0), Zp;
+          return lY = [], yY(HY = YY, HY, pY, !0), lY;
         case 2:
-          return "function" === typeof op ? Bp(pp, pp, op, !0) : function(pp, op) {
-            return Zp = [], Bp(pp, op, Ip, !1), Zp
-          }(pp, op);
+          return "function" === typeof QY ? yY(YY, YY, QY, !0) : function(YY, QY) {
+            return lY = [], yY(YY, QY, pY, !1), lY
+          }(YY, QY);
         case 3:
-          return Bp(pp, op, gp, !1);
+          return yY(YY, QY, bY, !1);
         default:
           throw new Error("box-intersect: Invalid arguments")
       }
-      var Tp
+      var HY
     };
-    var Zp, Tp = gp(44300),
-      zp = gp(44324),
-      Op = gp(44336);
+    var lY, HY = bY(44560),
+      vY = bY(44579),
+      qY = bY(44589);
 
-    function Dp(pp, op) {
-      for (var gp = 0; gp < pp; ++gp)
-        if (!(op[gp] <= op[gp + pp])) return !0;
+    function BY(YY, QY) {
+      for (var bY = 0; bY < YY; ++bY)
+        if (!(QY[bY] <= QY[bY + YY])) return !0;
       return !1
     }
 
-    function ap(pp, op, gp, Zp) {
-      for (var Tp = 0, zp = 0, Op = 0, ap = pp.length; Op < ap; ++Op) {
-        var Bp = pp[Op];
-        if (!Dp(op, Bp)) {
-          for (var Ip = 0; Ip < 2 * op; ++Ip) gp[Tp++] = Bp[Ip];
-          Zp[zp++] = Op
+    function VY(YY, QY, bY, lY) {
+      for (var HY = 0, vY = 0, qY = 0, VY = YY.length; qY < VY; ++qY) {
+        var yY = YY[qY];
+        if (!BY(QY, yY)) {
+          for (var pY = 0; pY < 2 * QY; ++pY) bY[HY++] = yY[pY];
+          lY[vY++] = qY
         }
       }
-      return zp
+      return vY
     }
 
-    function Bp(pp, op, gp, Zp) {
-      var Dp = pp.length,
-        Bp = op.length;
-      if (!(Dp <= 0 || Bp <= 0)) {
-        var Ip = pp[0].length >>> 1;
-        if (!(Ip <= 0)) {
-          var lp, bp = Tp.mallocDouble(2 * Ip * Dp),
-            jp = Tp.mallocInt32(Dp);
-          if ((Dp = ap(pp, Ip, bp, jp)) > 0) {
-            if (1 === Ip && Zp) zp.init(Dp), lp = zp.sweepComplete(Ip, gp, 0, Dp, bp, jp, 0, Dp, bp, jp);
+    function yY(YY, QY, bY, lY) {
+      var BY = YY.length,
+        yY = QY.length;
+      if (!(BY <= 0 || yY <= 0)) {
+        var pY = YY[0].length >>> 1;
+        if (!(pY <= 0)) {
+          var ZY, fY = HY.mallocDouble(2 * pY * BY),
+            CY = HY.mallocInt32(BY);
+          if ((BY = VY(YY, pY, fY, CY)) > 0) {
+            if (1 === pY && lY) vY.init(BY), ZY = vY.sweepComplete(pY, bY, 0, BY, fY, CY, 0, BY, fY, CY);
             else {
-              var qp = Tp.mallocDouble(2 * Ip * Bp),
-                Cp = Tp.mallocInt32(Bp);
-              (Bp = ap(op, Ip, qp, Cp)) > 0 && (zp.init(Dp + Bp), lp = 1 === Ip ? zp.sweepBipartite(Ip, gp, 0, Dp, bp, jp, 0, Bp, qp, Cp) : Op(Ip, gp, Zp, Dp, bp, jp, Bp, qp, Cp), Tp.free(qp), Tp.free(Cp))
+              var oY = HY.mallocDouble(2 * pY * yY),
+                FY = HY.mallocInt32(yY);
+              (yY = VY(QY, pY, oY, FY)) > 0 && (vY.init(BY + yY), ZY = 1 === pY ? vY.sweepBipartite(pY, bY, 0, BY, fY, CY, 0, yY, oY, FY) : qY(pY, bY, lY, BY, fY, CY, yY, oY, FY), HY.free(oY), HY.free(FY))
             }
-            Tp.free(bp), Tp.free(jp)
+            HY.free(fY), HY.free(CY)
           }
-          return lp
+          return ZY
         }
       }
     }
 
-    function Ip(pp, op) {
-      Zp.push([pp, op])
+    function pY(YY, QY) {
+      lY.push([YY, QY])
     }
   },
-  44341: (pp, op) => {
-    var gp = "d",
-      Zp = "ax",
-      Tp = "fp",
-      zp = "es",
-      Op = "rs",
-      Dp = "re",
-      ap = "rb",
-      Bp = "bs",
-      Ip = "be",
-      lp = "bb",
-      bp = [gp, Zp, "vv", Op, Dp, ap, "ri", Bp, Ip, lp, "bi"];
+  44592: (YY, QY) => {
+    var bY = "d",
+      lY = "ax",
+      HY = "fp",
+      vY = "es",
+      qY = "rs",
+      BY = "re",
+      VY = "rb",
+      yY = "bs",
+      pY = "be",
+      ZY = "bb",
+      fY = [bY, lY, "vv", qY, BY, VY, "ri", yY, pY, ZY, "bi"];
 
-    function jp(pp) {
-      var op = "bruteForce" + (pp ? "Full" : "Partial"),
-        Zp = [],
-        Op = bp.slice();
-      pp || Op.splice(3, 0, Tp);
-      var Dp = ["function " + op + "(" + Op.join() + "){"];
+    function CY(YY) {
+      var QY = "bruteForce" + (YY ? "Full" : "Partial"),
+        lY = [],
+        qY = fY.slice();
+      YY || qY.splice(3, 0, HY);
+      var BY = ["function " + QY + "(" + qY.join() + "){"];
 
-      function ap(op, Tp) {
-        var Op = function(pp, op, Zp) {
-          var Tp = "bruteForce" + (pp ? "Red" : "Blue") + (op ? "Flip" : "") + (Zp ? "Full" : ""),
-            Op = ["function ", Tp, "(", bp.join(), "){", "var ", zp, "=2*", gp, ";"],
-            Dp = "for(var i=rs,rp=es*rs;i<re;++i,rp+=es){var x0=rb[ax+rp],x1=rb[ax+rp+d],xi=ri[i];",
-            ap = "for(var j=bs,bp=es*bs;j<be;++j,bp+=es){var y0=bb[ax+bp]," + (Zp ? "y1=bb[ax+bp+d]," : "") + "yi=bi[j];";
-          return pp ? Op.push(Dp, "Q", ":", ap) : Op.push(ap, "Q", ":", Dp), Zp ? Op.push("if(y1<x0||x1<y0)continue;") : op ? Op.push("if(y0<=x0||x1<y0)continue;") : Op.push("if(y0<x0||x1<y0)continue;"), Op.push("for(var k=ax+1;k<d;++k){var r0=rb[k+rp],r1=rb[k+d+rp],b0=bb[k+bp],b1=bb[k+d+bp];if(r1<b0||b1<r0)continue Q;}var rv=vv("), op ? Op.push("yi,xi") : Op.push("xi,yi"), Op.push(");if(rv!==void 0)return rv;}}}"), {
-            name: Tp,
-            code: Op.join("")
+      function VY(QY, HY) {
+        var qY = function(YY, QY, lY) {
+          var HY = "bruteForce" + (YY ? "Red" : "Blue") + (QY ? "Flip" : "") + (lY ? "Full" : ""),
+            qY = ["function ", HY, "(", fY.join(), "){", "var ", vY, "=2*", bY, ";"],
+            BY = "for(var i=rs,rp=es*rs;i<re;++i,rp+=es){var x0=rb[ax+rp],x1=rb[ax+rp+d],xi=ri[i];",
+            VY = "for(var j=bs,bp=es*bs;j<be;++j,bp+=es){var y0=bb[ax+bp]," + (lY ? "y1=bb[ax+bp+d]," : "") + "yi=bi[j];";
+          return YY ? qY.push(BY, "Q", ":", VY) : qY.push(VY, "Q", ":", BY), lY ? qY.push("if(y1<x0||x1<y0)continue;") : QY ? qY.push("if(y0<=x0||x1<y0)continue;") : qY.push("if(y0<x0||x1<y0)continue;"), qY.push("for(var k=ax+1;k<d;++k){var r0=rb[k+rp],r1=rb[k+d+rp],b0=bb[k+bp],b1=bb[k+d+bp];if(r1<b0||b1<r0)continue Q;}var rv=vv("), QY ? qY.push("yi,xi") : qY.push("xi,yi"), qY.push(");if(rv!==void 0)return rv;}}}"), {
+            name: HY,
+            code: qY.join("")
           }
-        }(op, Tp, pp);
-        Zp.push(Op.code), Dp.push("return " + Op.name + "(" + bp.join() + ");")
+        }(QY, HY, YY);
+        lY.push(qY.code), BY.push("return " + qY.name + "(" + fY.join() + ");")
       }
-      Dp.push("if(re-rs>be-bs){"), pp ? (ap(!0, !1), Dp.push("}else{"), ap(!1, !1)) : (Dp.push("if(fp){"), ap(!0, !0), Dp.push("}else{"), ap(!0, !1), Dp.push("}}else{if(fp){"), ap(!1, !0), Dp.push("}else{"), ap(!1, !1), Dp.push("}")), Dp.push("}}return " + op);
-      var Bp = Zp.join("") + Dp.join("");
-      return new Function(Bp)()
+      BY.push("if(re-rs>be-bs){"), YY ? (VY(!0, !1), BY.push("}else{"), VY(!1, !1)) : (BY.push("if(fp){"), VY(!0, !0), BY.push("}else{"), VY(!0, !1), BY.push("}}else{if(fp){"), VY(!1, !0), BY.push("}else{"), VY(!1, !1), BY.push("}")), BY.push("}}return " + QY);
+      var yY = lY.join("") + BY.join("");
+      return new Function(yY)()
     }
-    op.partial = jp(!1), op.full = jp(!0)
+    QY.partial = CY(!1), QY.full = CY(!0)
   },
-  44336: (pp, op, gp) => {
-    pp.exports = function(pp, op, gp, zp, Ip, sp, Jp, Lp, kp) {
-      ! function(pp, op) {
-        var gp = 8 * Tp.log2(op + 1) * (pp + 1) | 0,
-          zp = Tp.nextPow2(Vp * gp);
-        Sp.length < zp && (Zp.free(Sp), Sp = Zp.mallocInt32(zp));
-        var Op = Tp.nextPow2(vp * gp);
-        Rp.length < Op && (Zp.free(Rp), Rp = Zp.mallocDouble(Op))
-      }(pp, zp + Jp);
-      var Mp, np = 0,
-        Xp = 2 * pp;
-      Fp(np++, 0, 0, zp, 0, Jp, gp ? 16 : 0, -1 / 0, 1 / 0), gp || Fp(np++, 0, 0, Jp, 0, zp, 1, -1 / 0, 1 / 0);
-      for (; np > 0;) {
-        var mp = (np -= 1) * Vp,
-          Wp = Sp[mp],
-          cp = Sp[mp + 1],
-          Gp = Sp[mp + 2],
-          wp = Sp[mp + 3],
-          Pp = Sp[mp + 4],
-          Hp = Sp[mp + 5],
-          Yp = np * vp,
-          xp = Rp[Yp],
-          Qp = Rp[Yp + 1],
-          Ep = 1 & Hp,
-          hp = !!(16 & Hp),
-          tp = Ip,
-          ep = sp,
-          fp = Lp,
-          Kp = kp;
-        if (Ep && (tp = Lp, ep = kp, fp = Ip, Kp = sp), !(2 & Hp && cp >= (Gp = ip(pp, Wp, cp, Gp, tp, ep, Qp))) && !(4 & Hp && (cp = Up(pp, Wp, cp, Gp, tp, ep, xp)) >= Gp)) {
-          var Np = Gp - cp,
-            po = Pp - wp;
-          if (hp) {
-            if (pp * Np * (Np + po) < jp) {
-              if (void 0 !== (Mp = ap.scanComplete(pp, Wp, op, cp, Gp, tp, ep, wp, Pp, fp, Kp))) return Mp;
+  44589: (YY, QY, bY) => {
+    YY.exports = function(YY, QY, bY, vY, pY, cY, hY, wY, dY) {
+      ! function(YY, QY) {
+        var bY = 8 * HY.log2(QY + 1) * (YY + 1) | 0,
+          vY = HY.nextPow2(GY * bY);
+        LY.length < vY && (lY.free(LY), LY = lY.mallocInt32(vY));
+        var qY = HY.nextPow2(AY * bY);
+        mY.length < qY && (lY.free(mY), mY = lY.mallocDouble(qY))
+      }(YY, vY + hY);
+      var gY, zY = 0,
+        iY = 2 * YY;
+      PY(zY++, 0, 0, vY, 0, hY, bY ? 16 : 0, -1 / 0, 1 / 0), bY || PY(zY++, 0, 0, hY, 0, vY, 1, -1 / 0, 1 / 0);
+      for (; zY > 0;) {
+        var uY = (zY -= 1) * GY,
+          OY = LY[uY],
+          WY = LY[uY + 1],
+          tY = LY[uY + 2],
+          EY = LY[uY + 3],
+          UY = LY[uY + 4],
+          NY = LY[uY + 5],
+          IY = zY * AY,
+          sY = mY[IY],
+          nY = mY[IY + 1],
+          MY = 1 & NY,
+          aY = !!(16 & NY),
+          XY = pY,
+          TY = cY,
+          RY = wY,
+          SY = dY;
+        if (MY && (XY = wY, TY = dY, RY = pY, SY = cY), !(2 & NY && WY >= (tY = xY(YY, OY, WY, tY, XY, TY, nY))) && !(4 & NY && (WY = KY(YY, OY, WY, tY, XY, TY, sY)) >= tY)) {
+          var JY = tY - WY,
+            kY = UY - EY;
+          if (aY) {
+            if (YY * JY * (JY + kY) < CY) {
+              if (void 0 !== (gY = VY.scanComplete(YY, OY, QY, WY, tY, XY, TY, EY, UY, RY, SY))) return gY;
               continue
             }
           } else {
-            if (pp * Math.min(Np, po) < lp) {
-              if (void 0 !== (Mp = Op(pp, Wp, op, Ep, cp, Gp, tp, ep, wp, Pp, fp, Kp))) return Mp;
+            if (YY * Math.min(JY, kY) < ZY) {
+              if (void 0 !== (gY = qY(YY, OY, QY, MY, WY, tY, XY, TY, EY, UY, RY, SY))) return gY;
               continue
             }
-            if (pp * Np * po < bp) {
-              if (void 0 !== (Mp = ap.scanBipartite(pp, Wp, op, Ep, cp, Gp, tp, ep, wp, Pp, fp, Kp))) return Mp;
+            if (YY * JY * kY < fY) {
+              if (void 0 !== (gY = VY.scanBipartite(YY, OY, QY, MY, WY, tY, XY, TY, EY, UY, RY, SY))) return gY;
               continue
             }
           }
-          var oo = qp(pp, Wp, cp, Gp, tp, ep, xp, Qp);
-          if (cp < oo)
-            if (pp * (oo - cp) < lp) {
-              if (void 0 !== (Mp = Dp(pp, Wp + 1, op, cp, oo, tp, ep, wp, Pp, fp, Kp))) return Mp
-            } else if (Wp === pp - 2) {
-            if (void 0 !== (Mp = Ep ? ap.sweepBipartite(pp, op, wp, Pp, fp, Kp, cp, oo, tp, ep) : ap.sweepBipartite(pp, op, cp, oo, tp, ep, wp, Pp, fp, Kp))) return Mp
-          } else Fp(np++, Wp + 1, cp, oo, wp, Pp, Ep, -1 / 0, 1 / 0), Fp(np++, Wp + 1, wp, Pp, cp, oo, 1 ^ Ep, -1 / 0, 1 / 0);
-          if (oo < Gp) {
-            var go = Bp(pp, Wp, wp, Pp, fp, Kp),
-              Zo = fp[Xp * go + Wp],
-              To = Cp(pp, Wp, go, Pp, fp, Kp, Zo);
-            if (To < Pp && Fp(np++, Wp, oo, Gp, To, Pp, (4 | Ep) + (hp ? 16 : 0), Zo, Qp), wp < go && Fp(np++, Wp, oo, Gp, wp, go, (2 | Ep) + (hp ? 16 : 0), xp, Zo), go + 1 === To) {
-              if (void 0 !== (Mp = hp ? yp(pp, Wp, op, oo, Gp, tp, ep, go, fp, Kp[go]) : Ap(pp, Wp, op, Ep, oo, Gp, tp, ep, go, fp, Kp[go]))) return Mp
-            } else if (go < To) {
-              var zo;
-              if (hp) {
-                if (oo < (zo = rp(pp, Wp, oo, Gp, tp, ep, Zo))) {
-                  var Oo = Cp(pp, Wp, oo, zo, tp, ep, Zo);
-                  if (Wp === pp - 2) {
-                    if (oo < Oo && void 0 !== (Mp = ap.sweepComplete(pp, op, oo, Oo, tp, ep, go, To, fp, Kp))) return Mp;
-                    if (Oo < zo && void 0 !== (Mp = ap.sweepBipartite(pp, op, Oo, zo, tp, ep, go, To, fp, Kp))) return Mp
-                  } else oo < Oo && Fp(np++, Wp + 1, oo, Oo, go, To, 16, -1 / 0, 1 / 0), Oo < zo && (Fp(np++, Wp + 1, Oo, zo, go, To, 0, -1 / 0, 1 / 0), Fp(np++, Wp + 1, go, To, Oo, zo, 1, -1 / 0, 1 / 0))
+          var YQ = oY(YY, OY, WY, tY, XY, TY, sY, nY);
+          if (WY < YQ)
+            if (YY * (YQ - WY) < ZY) {
+              if (void 0 !== (gY = BY(YY, OY + 1, QY, WY, YQ, XY, TY, EY, UY, RY, SY))) return gY
+            } else if (OY === YY - 2) {
+            if (void 0 !== (gY = MY ? VY.sweepBipartite(YY, QY, EY, UY, RY, SY, WY, YQ, XY, TY) : VY.sweepBipartite(YY, QY, WY, YQ, XY, TY, EY, UY, RY, SY))) return gY
+          } else PY(zY++, OY + 1, WY, YQ, EY, UY, MY, -1 / 0, 1 / 0), PY(zY++, OY + 1, EY, UY, WY, YQ, 1 ^ MY, -1 / 0, 1 / 0);
+          if (YQ < tY) {
+            var QQ = yY(YY, OY, EY, UY, RY, SY),
+              bQ = RY[iY * QQ + OY],
+              lQ = FY(YY, OY, QQ, UY, RY, SY, bQ);
+            if (lQ < UY && PY(zY++, OY, YQ, tY, lQ, UY, (4 | MY) + (aY ? 16 : 0), bQ, nY), EY < QQ && PY(zY++, OY, YQ, tY, EY, QQ, (2 | MY) + (aY ? 16 : 0), sY, bQ), QQ + 1 === lQ) {
+              if (void 0 !== (gY = aY ? jY(YY, OY, QY, YQ, tY, XY, TY, QQ, RY, SY[QQ]) : rY(YY, OY, QY, MY, YQ, tY, XY, TY, QQ, RY, SY[QQ]))) return gY
+            } else if (QQ < lQ) {
+              var HQ;
+              if (aY) {
+                if (YQ < (HQ = eY(YY, OY, YQ, tY, XY, TY, bQ))) {
+                  var vQ = FY(YY, OY, YQ, HQ, XY, TY, bQ);
+                  if (OY === YY - 2) {
+                    if (YQ < vQ && void 0 !== (gY = VY.sweepComplete(YY, QY, YQ, vQ, XY, TY, QQ, lQ, RY, SY))) return gY;
+                    if (vQ < HQ && void 0 !== (gY = VY.sweepBipartite(YY, QY, vQ, HQ, XY, TY, QQ, lQ, RY, SY))) return gY
+                  } else YQ < vQ && PY(zY++, OY + 1, YQ, vQ, QQ, lQ, 16, -1 / 0, 1 / 0), vQ < HQ && (PY(zY++, OY + 1, vQ, HQ, QQ, lQ, 0, -1 / 0, 1 / 0), PY(zY++, OY + 1, QQ, lQ, vQ, HQ, 1, -1 / 0, 1 / 0))
                 }
-              } else oo < (zo = Ep ? dp(pp, Wp, oo, Gp, tp, ep, Zo) : rp(pp, Wp, oo, Gp, tp, ep, Zo)) && (Wp === pp - 2 ? Mp = Ep ? ap.sweepBipartite(pp, op, go, To, fp, Kp, oo, zo, tp, ep) : ap.sweepBipartite(pp, op, oo, zo, tp, ep, go, To, fp, Kp) : (Fp(np++, Wp + 1, oo, zo, go, To, Ep, -1 / 0, 1 / 0), Fp(np++, Wp + 1, go, To, oo, zo, 1 ^ Ep, -1 / 0, 1 / 0)))
+              } else YQ < (HQ = MY ? DY(YY, OY, YQ, tY, XY, TY, bQ) : eY(YY, OY, YQ, tY, XY, TY, bQ)) && (OY === YY - 2 ? gY = MY ? VY.sweepBipartite(YY, QY, QQ, lQ, RY, SY, YQ, HQ, XY, TY) : VY.sweepBipartite(YY, QY, YQ, HQ, XY, TY, QQ, lQ, RY, SY) : (PY(zY++, OY + 1, YQ, HQ, QQ, lQ, MY, -1 / 0, 1 / 0), PY(zY++, OY + 1, QQ, lQ, YQ, HQ, 1 ^ MY, -1 / 0, 1 / 0)))
             }
           }
         }
       }
     };
-    var Zp = gp(44300),
-      Tp = gp(44302),
-      zp = gp(44341),
-      Op = zp.partial,
-      Dp = zp.full,
-      ap = gp(44324),
-      Bp = gp(44350),
-      Ip = gp(44354),
-      lp = 128,
-      bp = 1 << 22,
-      jp = 1 << 22,
-      qp = Ip("!(lo>=p0)&&!(p1>=hi)", ["p0", "p1"]),
-      Cp = Ip("lo===p0", ["p0"]),
-      ip = Ip("lo<p0", ["p0"]),
-      Up = Ip("hi<=p0", ["p0"]),
-      rp = Ip("lo<=p0&&p0<=hi", ["p0"]),
-      dp = Ip("lo<p0&&p0<=hi", ["p0"]),
-      Vp = 6,
-      vp = 2,
-      Sp = Zp.mallocInt32(1024),
-      Rp = Zp.mallocDouble(1024);
+    var lY = bY(44560),
+      HY = bY(44566),
+      vY = bY(44592),
+      qY = vY.partial,
+      BY = vY.full,
+      VY = bY(44579),
+      yY = bY(44599),
+      pY = bY(44603),
+      ZY = 128,
+      fY = 1 << 22,
+      CY = 1 << 22,
+      oY = pY("!(lo>=p0)&&!(p1>=hi)", ["p0", "p1"]),
+      FY = pY("lo===p0", ["p0"]),
+      xY = pY("lo<p0", ["p0"]),
+      KY = pY("hi<=p0", ["p0"]),
+      eY = pY("lo<=p0&&p0<=hi", ["p0"]),
+      DY = pY("lo<p0&&p0<=hi", ["p0"]),
+      GY = 6,
+      AY = 2,
+      LY = lY.mallocInt32(1024),
+      mY = lY.mallocDouble(1024);
 
-    function Fp(pp, op, gp, Zp, Tp, zp, Op, Dp, ap) {
-      var Bp = Vp * pp;
-      Sp[Bp] = op, Sp[Bp + 1] = gp, Sp[Bp + 2] = Zp, Sp[Bp + 3] = Tp, Sp[Bp + 4] = zp, Sp[Bp + 5] = Op;
-      var Ip = vp * pp;
-      Rp[Ip] = Dp, Rp[Ip + 1] = ap
+    function PY(YY, QY, bY, lY, HY, vY, qY, BY, VY) {
+      var yY = GY * YY;
+      LY[yY] = QY, LY[yY + 1] = bY, LY[yY + 2] = lY, LY[yY + 3] = HY, LY[yY + 4] = vY, LY[yY + 5] = qY;
+      var pY = AY * YY;
+      mY[pY] = BY, mY[pY + 1] = VY
     }
 
-    function Ap(pp, op, gp, Zp, Tp, zp, Op, Dp, ap, Bp, Ip) {
-      var lp = 2 * pp,
-        bp = ap * lp,
-        jp = Bp[bp + op];
-      pp: for (var qp = Tp, Cp = Tp * lp; qp < zp; ++qp, Cp += lp) {
-        var ip = Op[Cp + op],
-          Up = Op[Cp + op + pp];
-        if (!(jp < ip || Up < jp) && (!Zp || jp !== ip)) {
-          for (var rp, dp = Dp[qp], Vp = op + 1; Vp < pp; ++Vp) {
-            ip = Op[Cp + Vp], Up = Op[Cp + Vp + pp];
-            var vp = Bp[bp + Vp],
-              Sp = Bp[bp + Vp + pp];
-            if (Up < vp || Sp < ip) continue pp
+    function rY(YY, QY, bY, lY, HY, vY, qY, BY, VY, yY, pY) {
+      var ZY = 2 * YY,
+        fY = VY * ZY,
+        CY = yY[fY + QY];
+      YY: for (var oY = HY, FY = HY * ZY; oY < vY; ++oY, FY += ZY) {
+        var xY = qY[FY + QY],
+          KY = qY[FY + QY + YY];
+        if (!(CY < xY || KY < CY) && (!lY || CY !== xY)) {
+          for (var eY, DY = BY[oY], GY = QY + 1; GY < YY; ++GY) {
+            xY = qY[FY + GY], KY = qY[FY + GY + YY];
+            var AY = yY[fY + GY],
+              LY = yY[fY + GY + YY];
+            if (KY < AY || LY < xY) continue YY
           }
-          if (void 0 !== (rp = Zp ? gp(Ip, dp) : gp(dp, Ip))) return rp
+          if (void 0 !== (eY = lY ? bY(pY, DY) : bY(DY, pY))) return eY
         }
       }
     }
 
-    function yp(pp, op, gp, Zp, Tp, zp, Op, Dp, ap, Bp) {
-      var Ip = 2 * pp,
-        lp = Dp * Ip,
-        bp = ap[lp + op];
-      pp: for (var jp = Zp, qp = Zp * Ip; jp < Tp; ++jp, qp += Ip) {
-        var Cp = Op[jp];
-        if (Cp !== Bp) {
-          var ip = zp[qp + op],
-            Up = zp[qp + op + pp];
-          if (!(bp < ip || Up < bp)) {
-            for (var rp = op + 1; rp < pp; ++rp) {
-              ip = zp[qp + rp], Up = zp[qp + rp + pp];
-              var dp = ap[lp + rp],
-                Vp = ap[lp + rp + pp];
-              if (Up < dp || Vp < ip) continue pp
+    function jY(YY, QY, bY, lY, HY, vY, qY, BY, VY, yY) {
+      var pY = 2 * YY,
+        ZY = BY * pY,
+        fY = VY[ZY + QY];
+      YY: for (var CY = lY, oY = lY * pY; CY < HY; ++CY, oY += pY) {
+        var FY = qY[CY];
+        if (FY !== yY) {
+          var xY = vY[oY + QY],
+            KY = vY[oY + QY + YY];
+          if (!(fY < xY || KY < fY)) {
+            for (var eY = QY + 1; eY < YY; ++eY) {
+              xY = vY[oY + eY], KY = vY[oY + eY + YY];
+              var DY = VY[ZY + eY],
+                GY = VY[ZY + eY + YY];
+              if (KY < DY || GY < xY) continue YY
             }
-            var vp = gp(Cp, Bp);
-            if (void 0 !== vp) return vp
+            var AY = bY(FY, yY);
+            if (void 0 !== AY) return AY
           }
         }
       }
     }
   },
-  44350: (pp, op, gp) => {
-    pp.exports = function(pp, op, gp, Op, Dp, ap) {
-      if (Op <= gp + 1) return gp;
-      var Bp = gp,
-        Ip = Op,
-        lp = Op + gp >>> 1,
-        bp = 2 * pp,
-        jp = lp,
-        qp = Dp[bp * lp + op];
-      for (; Bp < Ip;) {
-        if (Ip - Bp < Tp) {
-          zp(pp, op, Bp, Ip, Dp, ap), qp = Dp[bp * lp + op];
+  44599: (YY, QY, bY) => {
+    YY.exports = function(YY, QY, bY, qY, BY, VY) {
+      if (qY <= bY + 1) return bY;
+      var yY = bY,
+        pY = qY,
+        ZY = qY + bY >>> 1,
+        fY = 2 * YY,
+        CY = ZY,
+        oY = BY[fY * ZY + QY];
+      for (; yY < pY;) {
+        if (pY - yY < HY) {
+          vY(YY, QY, yY, pY, BY, VY), oY = BY[fY * ZY + QY];
           break
         }
-        var Cp = Ip - Bp,
-          ip = Math.random() * Cp + Bp | 0,
-          Up = Dp[bp * ip + op],
-          rp = Math.random() * Cp + Bp | 0,
-          dp = Dp[bp * rp + op],
-          Vp = Math.random() * Cp + Bp | 0,
-          vp = Dp[bp * Vp + op];
-        Up <= dp ? vp >= dp ? (jp = rp, qp = dp) : Up >= vp ? (jp = ip, qp = Up) : (jp = Vp, qp = vp) : dp >= vp ? (jp = rp, qp = dp) : vp >= Up ? (jp = ip, qp = Up) : (jp = Vp, qp = vp);
-        for (var Sp = bp * (Ip - 1), Rp = bp * jp, Fp = 0; Fp < bp; ++Fp, ++Sp, ++Rp) {
-          var Ap = Dp[Sp];
-          Dp[Sp] = Dp[Rp], Dp[Rp] = Ap
+        var FY = pY - yY,
+          xY = Math.random() * FY + yY | 0,
+          KY = BY[fY * xY + QY],
+          eY = Math.random() * FY + yY | 0,
+          DY = BY[fY * eY + QY],
+          GY = Math.random() * FY + yY | 0,
+          AY = BY[fY * GY + QY];
+        KY <= DY ? AY >= DY ? (CY = eY, oY = DY) : KY >= AY ? (CY = xY, oY = KY) : (CY = GY, oY = AY) : DY >= AY ? (CY = eY, oY = DY) : AY >= KY ? (CY = xY, oY = KY) : (CY = GY, oY = AY);
+        for (var LY = fY * (pY - 1), mY = fY * CY, PY = 0; PY < fY; ++PY, ++LY, ++mY) {
+          var rY = BY[LY];
+          BY[LY] = BY[mY], BY[mY] = rY
         }
-        var yp = ap[Ip - 1];
-        ap[Ip - 1] = ap[jp], ap[jp] = yp;
-        for (Sp = bp * (Ip - 1), Rp = bp * (jp = Zp(pp, op, Bp, Ip - 1, Dp, ap, qp)), Fp = 0; Fp < bp; ++Fp, ++Sp, ++Rp) {
-          Ap = Dp[Sp];
-          Dp[Sp] = Dp[Rp], Dp[Rp] = Ap
+        var jY = VY[pY - 1];
+        VY[pY - 1] = VY[CY], VY[CY] = jY;
+        for (LY = fY * (pY - 1), mY = fY * (CY = lY(YY, QY, yY, pY - 1, BY, VY, oY)), PY = 0; PY < fY; ++PY, ++LY, ++mY) {
+          rY = BY[LY];
+          BY[LY] = BY[mY], BY[mY] = rY
         }
-        yp = ap[Ip - 1];
-        if (ap[Ip - 1] = ap[jp], ap[jp] = yp, lp < jp) {
-          for (Ip = jp - 1; Bp < Ip && Dp[bp * (Ip - 1) + op] === qp;) Ip -= 1;
-          Ip += 1
+        jY = VY[pY - 1];
+        if (VY[pY - 1] = VY[CY], VY[CY] = jY, ZY < CY) {
+          for (pY = CY - 1; yY < pY && BY[fY * (pY - 1) + QY] === oY;) pY -= 1;
+          pY += 1
         } else {
-          if (!(jp < lp)) break;
-          for (Bp = jp + 1; Bp < Ip && Dp[bp * Bp + op] === qp;) Bp += 1
+          if (!(CY < ZY)) break;
+          for (yY = CY + 1; yY < pY && BY[fY * yY + QY] === oY;) yY += 1
         }
       }
-      return Zp(pp, op, gp, lp, Dp, ap, Dp[bp * lp + op])
+      return lY(YY, QY, bY, ZY, BY, VY, BY[fY * ZY + QY])
     };
-    var Zp = gp(44354)("lo<p0", ["p0"]),
-      Tp = 8;
+    var lY = bY(44603)("lo<p0", ["p0"]),
+      HY = 8;
 
-    function zp(pp, op, gp, Zp, Tp, zp) {
-      for (var Op = 2 * pp, Dp = Op * (gp + 1) + op, ap = gp + 1; ap < Zp; ++ap, Dp += Op)
-        for (var Bp = Tp[Dp], Ip = ap, lp = Op * (ap - 1); Ip > gp && Tp[lp + op] > Bp; --Ip, lp -= Op) {
-          for (var bp = lp, jp = lp + Op, qp = 0; qp < Op; ++qp, ++bp, ++jp) {
-            var Cp = Tp[bp];
-            Tp[bp] = Tp[jp], Tp[jp] = Cp
+    function vY(YY, QY, bY, lY, HY, vY) {
+      for (var qY = 2 * YY, BY = qY * (bY + 1) + QY, VY = bY + 1; VY < lY; ++VY, BY += qY)
+        for (var yY = HY[BY], pY = VY, ZY = qY * (VY - 1); pY > bY && HY[ZY + QY] > yY; --pY, ZY -= qY) {
+          for (var fY = ZY, CY = ZY + qY, oY = 0; oY < qY; ++oY, ++fY, ++CY) {
+            var FY = HY[fY];
+            HY[fY] = HY[CY], HY[CY] = FY
           }
-          var ip = zp[Ip];
-          zp[Ip] = zp[Ip - 1], zp[Ip - 1] = ip
+          var xY = vY[pY];
+          vY[pY] = vY[pY - 1], vY[pY - 1] = xY
         }
     }
   },
-  44354: pp => {
-    pp.exports = function(pp, gp) {
-      var Zp = "abcdef".split("").concat(gp),
-        Tp = [];
-      pp.indexOf("lo") >= 0 && Tp.push("lo=e[k+n]");
-      pp.indexOf("hi") >= 0 && Tp.push("hi=e[k+o]");
-      return Zp.push(op.replace("_", Tp.join()).replace("$", pp)), Function.apply(void 0, Zp)
+  44603: YY => {
+    YY.exports = function(YY, bY) {
+      var lY = "abcdef".split("").concat(bY),
+        HY = [];
+      YY.indexOf("lo") >= 0 && HY.push("lo=e[k+n]");
+      YY.indexOf("hi") >= 0 && HY.push("hi=e[k+o]");
+      return lY.push(QY.replace("_", HY.join()).replace("$", YY)), Function.apply(void 0, lY)
     };
-    var op = "for(var j=2*a,k=j*c,l=k,m=c,n=b,o=a+b,p=c;d>p;++p,k+=j){var _;if($)if(m===p)m+=1,l+=j;else{for(var s=0;j>s;++s){var t=e[k+s];e[k+s]=e[l],e[l++]=t}var u=f[p];f[p]=f[m],f[m++]=u}}return m"
+    var QY = "for(var j=2*a,k=j*c,l=k,m=c,n=b,o=a+b,p=c;d>p;++p,k+=j){var _;if($)if(m===p)m+=1,l+=j;else{for(var s=0;j>s;++s){var t=e[k+s];e[k+s]=e[l],e[l++]=t}var u=f[p];f[p]=f[m],f[m++]=u}}return m"
   },
-  44332: pp => {
-    pp.exports = function(pp, Zp) {
-      Zp <= 4 * op ? gp(0, Zp - 1, pp) : Bp(0, Zp - 1, pp)
+  44586: YY => {
+    YY.exports = function(YY, lY) {
+      lY <= 4 * QY ? bY(0, lY - 1, YY) : yY(0, lY - 1, YY)
     };
-    var op = 32;
+    var QY = 32;
 
-    function gp(pp, op, gp) {
-      for (var Zp = 2 * (pp + 1), Tp = pp + 1; Tp <= op; ++Tp) {
-        for (var zp = gp[Zp++], Op = gp[Zp++], Dp = Tp, ap = Zp - 2; Dp-- > pp;) {
-          var Bp = gp[ap - 2],
-            Ip = gp[ap - 1];
-          if (Bp < zp) break;
-          if (Bp === zp && Ip < Op) break;
-          gp[ap] = Bp, gp[ap + 1] = Ip, ap -= 2
+    function bY(YY, QY, bY) {
+      for (var lY = 2 * (YY + 1), HY = YY + 1; HY <= QY; ++HY) {
+        for (var vY = bY[lY++], qY = bY[lY++], BY = HY, VY = lY - 2; BY-- > YY;) {
+          var yY = bY[VY - 2],
+            pY = bY[VY - 1];
+          if (yY < vY) break;
+          if (yY === vY && pY < qY) break;
+          bY[VY] = yY, bY[VY + 1] = pY, VY -= 2
         }
-        gp[ap] = zp, gp[ap + 1] = Op
+        bY[VY] = vY, bY[VY + 1] = qY
       }
     }
 
-    function Zp(pp, op, gp) {
-      op *= 2;
-      var Zp = gp[pp *= 2],
-        Tp = gp[pp + 1];
-      gp[pp] = gp[op], gp[pp + 1] = gp[op + 1], gp[op] = Zp, gp[op + 1] = Tp
+    function lY(YY, QY, bY) {
+      QY *= 2;
+      var lY = bY[YY *= 2],
+        HY = bY[YY + 1];
+      bY[YY] = bY[QY], bY[YY + 1] = bY[QY + 1], bY[QY] = lY, bY[QY + 1] = HY
     }
 
-    function Tp(pp, op, gp) {
-      op *= 2, gp[pp *= 2] = gp[op], gp[pp + 1] = gp[op + 1]
+    function HY(YY, QY, bY) {
+      QY *= 2, bY[YY *= 2] = bY[QY], bY[YY + 1] = bY[QY + 1]
     }
 
-    function zp(pp, op, gp, Zp) {
-      op *= 2, gp *= 2;
-      var Tp = Zp[pp *= 2],
-        zp = Zp[pp + 1];
-      Zp[pp] = Zp[op], Zp[pp + 1] = Zp[op + 1], Zp[op] = Zp[gp], Zp[op + 1] = Zp[gp + 1], Zp[gp] = Tp, Zp[gp + 1] = zp
+    function vY(YY, QY, bY, lY) {
+      QY *= 2, bY *= 2;
+      var HY = lY[YY *= 2],
+        vY = lY[YY + 1];
+      lY[YY] = lY[QY], lY[YY + 1] = lY[QY + 1], lY[QY] = lY[bY], lY[QY + 1] = lY[bY + 1], lY[bY] = HY, lY[bY + 1] = vY
     }
 
-    function Op(pp, op, gp, Zp, Tp) {
-      op *= 2, Tp[pp *= 2] = Tp[op], Tp[op] = gp, Tp[pp + 1] = Tp[op + 1], Tp[op + 1] = Zp
+    function qY(YY, QY, bY, lY, HY) {
+      QY *= 2, HY[YY *= 2] = HY[QY], HY[QY] = bY, HY[YY + 1] = HY[QY + 1], HY[QY + 1] = lY
     }
 
-    function Dp(pp, op, gp) {
-      op *= 2;
-      var Zp = gp[pp *= 2],
-        Tp = gp[op];
-      return !(Zp < Tp) && (Zp !== Tp || gp[pp + 1] > gp[op + 1])
+    function BY(YY, QY, bY) {
+      QY *= 2;
+      var lY = bY[YY *= 2],
+        HY = bY[QY];
+      return !(lY < HY) && (lY !== HY || bY[YY + 1] > bY[QY + 1])
     }
 
-    function ap(pp, op, gp, Zp) {
-      var Tp = Zp[pp *= 2];
-      return Tp < op || Tp === op && Zp[pp + 1] < gp
+    function VY(YY, QY, bY, lY) {
+      var HY = lY[YY *= 2];
+      return HY < QY || HY === QY && lY[YY + 1] < bY
     }
 
-    function Bp(pp, Ip, lp) {
-      var bp = (Ip - pp + 1) / 6 | 0,
-        jp = pp + bp,
-        qp = Ip - bp,
-        Cp = pp + Ip >> 1,
-        ip = Cp - bp,
-        Up = Cp + bp,
-        rp = jp,
-        dp = ip,
-        Vp = Cp,
-        vp = Up,
-        Sp = qp,
-        Rp = pp + 1,
-        Fp = Ip - 1,
-        Ap = 0;
-      Dp(rp, dp, lp) && (Ap = rp, rp = dp, dp = Ap), Dp(vp, Sp, lp) && (Ap = vp, vp = Sp, Sp = Ap), Dp(rp, Vp, lp) && (Ap = rp, rp = Vp, Vp = Ap), Dp(dp, Vp, lp) && (Ap = dp, dp = Vp, Vp = Ap), Dp(rp, vp, lp) && (Ap = rp, rp = vp, vp = Ap), Dp(Vp, vp, lp) && (Ap = Vp, Vp = vp, vp = Ap), Dp(dp, Sp, lp) && (Ap = dp, dp = Sp, Sp = Ap), Dp(dp, Vp, lp) && (Ap = dp, dp = Vp, Vp = Ap), Dp(vp, Sp, lp) && (Ap = vp, vp = Sp, Sp = Ap);
-      for (var yp = lp[2 * dp], sp = lp[2 * dp + 1], Jp = lp[2 * vp], Lp = lp[2 * vp + 1], kp = 2 * rp, Mp = 2 * Vp, np = 2 * Sp, Xp = 2 * jp, mp = 2 * Cp, Wp = 2 * qp, cp = 0; cp < 2; ++cp) {
-        var Gp = lp[kp + cp],
-          wp = lp[Mp + cp],
-          Pp = lp[np + cp];
-        lp[Xp + cp] = Gp, lp[mp + cp] = wp, lp[Wp + cp] = Pp
+    function yY(YY, pY, ZY) {
+      var fY = (pY - YY + 1) / 6 | 0,
+        CY = YY + fY,
+        oY = pY - fY,
+        FY = YY + pY >> 1,
+        xY = FY - fY,
+        KY = FY + fY,
+        eY = CY,
+        DY = xY,
+        GY = FY,
+        AY = KY,
+        LY = oY,
+        mY = YY + 1,
+        PY = pY - 1,
+        rY = 0;
+      BY(eY, DY, ZY) && (rY = eY, eY = DY, DY = rY), BY(AY, LY, ZY) && (rY = AY, AY = LY, LY = rY), BY(eY, GY, ZY) && (rY = eY, eY = GY, GY = rY), BY(DY, GY, ZY) && (rY = DY, DY = GY, GY = rY), BY(eY, AY, ZY) && (rY = eY, eY = AY, AY = rY), BY(GY, AY, ZY) && (rY = GY, GY = AY, AY = rY), BY(DY, LY, ZY) && (rY = DY, DY = LY, LY = rY), BY(DY, GY, ZY) && (rY = DY, DY = GY, GY = rY), BY(AY, LY, ZY) && (rY = AY, AY = LY, LY = rY);
+      for (var jY = ZY[2 * DY], cY = ZY[2 * DY + 1], hY = ZY[2 * AY], wY = ZY[2 * AY + 1], dY = 2 * eY, gY = 2 * GY, zY = 2 * LY, iY = 2 * CY, uY = 2 * FY, OY = 2 * oY, WY = 0; WY < 2; ++WY) {
+        var tY = ZY[dY + WY],
+          EY = ZY[gY + WY],
+          UY = ZY[zY + WY];
+        ZY[iY + WY] = tY, ZY[uY + WY] = EY, ZY[OY + WY] = UY
       }
-      Tp(ip, pp, lp), Tp(Up, Ip, lp);
-      for (var Hp = Rp; Hp <= Fp; ++Hp)
-        if (ap(Hp, yp, sp, lp)) Hp !== Rp && Zp(Hp, Rp, lp), ++Rp;
-        else if (!ap(Hp, Jp, Lp, lp))
+      HY(xY, YY, ZY), HY(KY, pY, ZY);
+      for (var NY = mY; NY <= PY; ++NY)
+        if (VY(NY, jY, cY, ZY)) NY !== mY && lY(NY, mY, ZY), ++mY;
+        else if (!VY(NY, hY, wY, ZY))
         for (;;) {
-          if (ap(Fp, Jp, Lp, lp)) {
-            ap(Fp, yp, sp, lp) ? (zp(Hp, Rp, Fp, lp), ++Rp, --Fp) : (Zp(Hp, Fp, lp), --Fp);
+          if (VY(PY, hY, wY, ZY)) {
+            VY(PY, jY, cY, ZY) ? (vY(NY, mY, PY, ZY), ++mY, --PY) : (lY(NY, PY, ZY), --PY);
             break
           }
-          if (--Fp < Hp) break
+          if (--PY < NY) break
         }
-      Op(pp, Rp - 1, yp, sp, lp), Op(Ip, Fp + 1, Jp, Lp, lp), Rp - 2 - pp <= op ? gp(pp, Rp - 2, lp) : Bp(pp, Rp - 2, lp), Ip - (Fp + 2) <= op ? gp(Fp + 2, Ip, lp) : Bp(Fp + 2, Ip, lp), Fp - Rp <= op ? gp(Rp, Fp, lp) : Bp(Rp, Fp, lp)
+      qY(YY, mY - 1, jY, cY, ZY), qY(pY, PY + 1, hY, wY, ZY), mY - 2 - YY <= QY ? bY(YY, mY - 2, ZY) : yY(YY, mY - 2, ZY), pY - (PY + 2) <= QY ? bY(PY + 2, pY, ZY) : yY(PY + 2, pY, ZY), PY - mY <= QY ? bY(mY, PY, ZY) : yY(mY, PY, ZY)
     }
   },
-  44324: (pp, op, gp) => {
-    pp.exports = {
-      init: function(pp) {
-        var op = Tp.nextPow2(pp);
-        ap.length < op && (Zp.free(ap), ap = Zp.mallocInt32(op));
-        Bp.length < op && (Zp.free(Bp), Bp = Zp.mallocInt32(op));
-        Ip.length < op && (Zp.free(Ip), Ip = Zp.mallocInt32(op));
-        lp.length < op && (Zp.free(lp), lp = Zp.mallocInt32(op));
-        bp.length < op && (Zp.free(bp), bp = Zp.mallocInt32(op));
-        jp.length < op && (Zp.free(jp), jp = Zp.mallocInt32(op));
-        var gp = 8 * op;
-        qp.length < gp && (Zp.free(qp), qp = Zp.mallocDouble(gp))
+  44579: (YY, QY, bY) => {
+    YY.exports = {
+      init: function(YY) {
+        var QY = HY.nextPow2(YY);
+        VY.length < QY && (lY.free(VY), VY = lY.mallocInt32(QY));
+        yY.length < QY && (lY.free(yY), yY = lY.mallocInt32(QY));
+        pY.length < QY && (lY.free(pY), pY = lY.mallocInt32(QY));
+        ZY.length < QY && (lY.free(ZY), ZY = lY.mallocInt32(QY));
+        fY.length < QY && (lY.free(fY), fY = lY.mallocInt32(QY));
+        CY.length < QY && (lY.free(CY), CY = lY.mallocInt32(QY));
+        var bY = 8 * QY;
+        oY.length < bY && (lY.free(oY), oY = lY.mallocDouble(bY))
       },
-      sweepBipartite: function(pp, op, gp, Zp, Tp, Dp, bp, jp, Up, rp) {
-        for (var dp = 0, Vp = 2 * pp, vp = pp - 1, Sp = Vp - 1, Rp = gp; Rp < Zp; ++Rp) {
-          var Fp = Dp[Rp],
-            Ap = Vp * Rp;
-          qp[dp++] = Tp[Ap + vp], qp[dp++] = -(Fp + 1), qp[dp++] = Tp[Ap + Sp], qp[dp++] = Fp
+      sweepBipartite: function(YY, QY, bY, lY, HY, BY, fY, CY, KY, eY) {
+        for (var DY = 0, GY = 2 * YY, AY = YY - 1, LY = GY - 1, mY = bY; mY < lY; ++mY) {
+          var PY = BY[mY],
+            rY = GY * mY;
+          oY[DY++] = HY[rY + AY], oY[DY++] = -(PY + 1), oY[DY++] = HY[rY + LY], oY[DY++] = PY
         }
-        for (Rp = bp; Rp < jp; ++Rp) {
-          Fp = rp[Rp] + Op;
-          var yp = Vp * Rp;
-          qp[dp++] = Up[yp + vp], qp[dp++] = -Fp, qp[dp++] = Up[yp + Sp], qp[dp++] = Fp
+        for (mY = fY; mY < CY; ++mY) {
+          PY = eY[mY] + qY;
+          var jY = GY * mY;
+          oY[DY++] = KY[jY + AY], oY[DY++] = -PY, oY[DY++] = KY[jY + LY], oY[DY++] = PY
         }
-        var sp = dp >>> 1;
-        zp(qp, sp);
-        var Jp = 0,
-          Lp = 0;
-        for (Rp = 0; Rp < sp; ++Rp) {
-          var kp = 0 | qp[2 * Rp + 1];
-          if (kp >= Op) Cp(Ip, lp, Lp--, kp = kp - Op | 0);
-          else if (kp >= 0) Cp(ap, Bp, Jp--, kp);
-          else if (kp <= -Op) {
-            kp = -kp - Op | 0;
-            for (var Mp = 0; Mp < Jp; ++Mp) {
-              if (void 0 !== (np = op(ap[Mp], kp))) return np
+        var cY = DY >>> 1;
+        vY(oY, cY);
+        var hY = 0,
+          wY = 0;
+        for (mY = 0; mY < cY; ++mY) {
+          var dY = 0 | oY[2 * mY + 1];
+          if (dY >= qY) FY(pY, ZY, wY--, dY = dY - qY | 0);
+          else if (dY >= 0) FY(VY, yY, hY--, dY);
+          else if (dY <= -qY) {
+            dY = -dY - qY | 0;
+            for (var gY = 0; gY < hY; ++gY) {
+              if (void 0 !== (zY = QY(VY[gY], dY))) return zY
             }
-            ip(Ip, lp, Lp++, kp)
+            xY(pY, ZY, wY++, dY)
           } else {
-            kp = -kp - 1 | 0;
-            for (Mp = 0; Mp < Lp; ++Mp) {
-              var np;
-              if (void 0 !== (np = op(kp, Ip[Mp]))) return np
+            dY = -dY - 1 | 0;
+            for (gY = 0; gY < wY; ++gY) {
+              var zY;
+              if (void 0 !== (zY = QY(dY, pY[gY]))) return zY
             }
-            ip(ap, Bp, Jp++, kp)
+            xY(VY, yY, hY++, dY)
           }
         }
       },
-      sweepComplete: function(pp, op, gp, Zp, Tp, Op, Dp, Up, rp, dp) {
-        for (var Vp = 0, vp = 2 * pp, Sp = pp - 1, Rp = vp - 1, Fp = gp; Fp < Zp; ++Fp) {
-          var Ap = Op[Fp] + 1 << 1,
-            yp = vp * Fp;
-          qp[Vp++] = Tp[yp + Sp], qp[Vp++] = -Ap, qp[Vp++] = Tp[yp + Rp], qp[Vp++] = Ap
+      sweepComplete: function(YY, QY, bY, lY, HY, qY, BY, KY, eY, DY) {
+        for (var GY = 0, AY = 2 * YY, LY = YY - 1, mY = AY - 1, PY = bY; PY < lY; ++PY) {
+          var rY = qY[PY] + 1 << 1,
+            jY = AY * PY;
+          oY[GY++] = HY[jY + LY], oY[GY++] = -rY, oY[GY++] = HY[jY + mY], oY[GY++] = rY
         }
-        for (Fp = Dp; Fp < Up; ++Fp) {
-          Ap = dp[Fp] + 1 << 1;
-          var sp = vp * Fp;
-          qp[Vp++] = rp[sp + Sp], qp[Vp++] = 1 | -Ap, qp[Vp++] = rp[sp + Rp], qp[Vp++] = 1 | Ap
+        for (PY = BY; PY < KY; ++PY) {
+          rY = DY[PY] + 1 << 1;
+          var cY = AY * PY;
+          oY[GY++] = eY[cY + LY], oY[GY++] = 1 | -rY, oY[GY++] = eY[cY + mY], oY[GY++] = 1 | rY
         }
-        var Jp = Vp >>> 1;
-        zp(qp, Jp);
-        var Lp = 0,
-          kp = 0,
-          Mp = 0;
-        for (Fp = 0; Fp < Jp; ++Fp) {
-          var np = 0 | qp[2 * Fp + 1],
-            Xp = 1 & np;
-          if (Fp < Jp - 1 && np >> 1 === qp[2 * Fp + 3] >> 1 && (Xp = 2, Fp += 1), np < 0) {
-            for (var mp = -(np >> 1) - 1, Wp = 0; Wp < Mp; ++Wp) {
-              if (void 0 !== (cp = op(bp[Wp], mp))) return cp
+        var hY = GY >>> 1;
+        vY(oY, hY);
+        var wY = 0,
+          dY = 0,
+          gY = 0;
+        for (PY = 0; PY < hY; ++PY) {
+          var zY = 0 | oY[2 * PY + 1],
+            iY = 1 & zY;
+          if (PY < hY - 1 && zY >> 1 === oY[2 * PY + 3] >> 1 && (iY = 2, PY += 1), zY < 0) {
+            for (var uY = -(zY >> 1) - 1, OY = 0; OY < gY; ++OY) {
+              if (void 0 !== (WY = QY(fY[OY], uY))) return WY
             }
-            if (0 !== Xp)
-              for (Wp = 0; Wp < Lp; ++Wp) {
-                if (void 0 !== (cp = op(ap[Wp], mp))) return cp
+            if (0 !== iY)
+              for (OY = 0; OY < wY; ++OY) {
+                if (void 0 !== (WY = QY(VY[OY], uY))) return WY
               }
-            if (1 !== Xp)
-              for (Wp = 0; Wp < kp; ++Wp) {
-                var cp;
-                if (void 0 !== (cp = op(Ip[Wp], mp))) return cp
+            if (1 !== iY)
+              for (OY = 0; OY < dY; ++OY) {
+                var WY;
+                if (void 0 !== (WY = QY(pY[OY], uY))) return WY
               }
-            0 === Xp ? ip(ap, Bp, Lp++, mp) : 1 === Xp ? ip(Ip, lp, kp++, mp) : 2 === Xp && ip(bp, jp, Mp++, mp)
+            0 === iY ? xY(VY, yY, wY++, uY) : 1 === iY ? xY(pY, ZY, dY++, uY) : 2 === iY && xY(fY, CY, gY++, uY)
           } else {
-            mp = (np >> 1) - 1;
-            0 === Xp ? Cp(ap, Bp, Lp--, mp) : 1 === Xp ? Cp(Ip, lp, kp--, mp) : 2 === Xp && Cp(bp, jp, Mp--, mp)
+            uY = (zY >> 1) - 1;
+            0 === iY ? FY(VY, yY, wY--, uY) : 1 === iY ? FY(pY, ZY, dY--, uY) : 2 === iY && FY(fY, CY, gY--, uY)
           }
         }
       },
-      scanBipartite: function(pp, op, gp, Zp, Tp, Dp, Ip, lp, bp, jp, Up, rp) {
-        var dp = 0,
-          Vp = 2 * pp,
-          vp = op,
-          Sp = op + pp,
-          Rp = 1,
-          Fp = 1;
-        Zp ? Fp = Op : Rp = Op;
-        for (var Ap = Tp; Ap < Dp; ++Ap) {
-          var yp = Ap + Rp,
-            sp = Vp * Ap;
-          qp[dp++] = Ip[sp + vp], qp[dp++] = -yp, qp[dp++] = Ip[sp + Sp], qp[dp++] = yp
+      scanBipartite: function(YY, QY, bY, lY, HY, BY, pY, ZY, fY, CY, KY, eY) {
+        var DY = 0,
+          GY = 2 * YY,
+          AY = QY,
+          LY = QY + YY,
+          mY = 1,
+          PY = 1;
+        lY ? PY = qY : mY = qY;
+        for (var rY = HY; rY < BY; ++rY) {
+          var jY = rY + mY,
+            cY = GY * rY;
+          oY[DY++] = pY[cY + AY], oY[DY++] = -jY, oY[DY++] = pY[cY + LY], oY[DY++] = jY
         }
-        for (Ap = bp; Ap < jp; ++Ap) {
-          yp = Ap + Fp;
-          var Jp = Vp * Ap;
-          qp[dp++] = Up[Jp + vp], qp[dp++] = -yp
+        for (rY = fY; rY < CY; ++rY) {
+          jY = rY + PY;
+          var hY = GY * rY;
+          oY[DY++] = KY[hY + AY], oY[DY++] = -jY
         }
-        var Lp = dp >>> 1;
-        zp(qp, Lp);
-        var kp = 0;
-        for (Ap = 0; Ap < Lp; ++Ap) {
-          var Mp = 0 | qp[2 * Ap + 1];
-          if (Mp < 0) {
-            var np = !1;
-            if ((yp = -Mp) >= Op ? (np = !Zp, yp -= Op) : (np = !!Zp, yp -= 1), np) ip(ap, Bp, kp++, yp);
+        var wY = DY >>> 1;
+        vY(oY, wY);
+        var dY = 0;
+        for (rY = 0; rY < wY; ++rY) {
+          var gY = 0 | oY[2 * rY + 1];
+          if (gY < 0) {
+            var zY = !1;
+            if ((jY = -gY) >= qY ? (zY = !lY, jY -= qY) : (zY = !!lY, jY -= 1), zY) xY(VY, yY, dY++, jY);
             else {
-              var Xp = rp[yp],
-                mp = Vp * yp,
-                Wp = Up[mp + op + 1],
-                cp = Up[mp + op + 1 + pp];
-              pp: for (var Gp = 0; Gp < kp; ++Gp) {
-                var wp = ap[Gp],
-                  Pp = Vp * wp;
-                if (!(cp < Ip[Pp + op + 1] || Ip[Pp + op + 1 + pp] < Wp)) {
-                  for (var Hp = op + 2; Hp < pp; ++Hp)
-                    if (Up[mp + Hp + pp] < Ip[Pp + Hp] || Ip[Pp + Hp + pp] < Up[mp + Hp]) continue pp;
-                  var Yp, xp = lp[wp];
-                  if (void 0 !== (Yp = Zp ? gp(Xp, xp) : gp(xp, Xp))) return Yp
+              var iY = eY[jY],
+                uY = GY * jY,
+                OY = KY[uY + QY + 1],
+                WY = KY[uY + QY + 1 + YY];
+              YY: for (var tY = 0; tY < dY; ++tY) {
+                var EY = VY[tY],
+                  UY = GY * EY;
+                if (!(WY < pY[UY + QY + 1] || pY[UY + QY + 1 + YY] < OY)) {
+                  for (var NY = QY + 2; NY < YY; ++NY)
+                    if (KY[uY + NY + YY] < pY[UY + NY] || pY[UY + NY + YY] < KY[uY + NY]) continue YY;
+                  var IY, sY = ZY[EY];
+                  if (void 0 !== (IY = lY ? bY(iY, sY) : bY(sY, iY))) return IY
                 }
               }
             }
-          } else Cp(ap, Bp, kp--, Mp - Rp)
+          } else FY(VY, yY, dY--, gY - mY)
         }
       },
-      scanComplete: function(pp, op, gp, Zp, Tp, Dp, Bp, Ip, lp, bp, jp) {
-        for (var Cp = 0, ip = 2 * pp, Up = op, rp = op + pp, dp = Zp; dp < Tp; ++dp) {
-          var Vp = dp + Op,
-            vp = ip * dp;
-          qp[Cp++] = Dp[vp + Up], qp[Cp++] = -Vp, qp[Cp++] = Dp[vp + rp], qp[Cp++] = Vp
+      scanComplete: function(YY, QY, bY, lY, HY, BY, yY, pY, ZY, fY, CY) {
+        for (var FY = 0, xY = 2 * YY, KY = QY, eY = QY + YY, DY = lY; DY < HY; ++DY) {
+          var GY = DY + qY,
+            AY = xY * DY;
+          oY[FY++] = BY[AY + KY], oY[FY++] = -GY, oY[FY++] = BY[AY + eY], oY[FY++] = GY
         }
-        for (dp = Ip; dp < lp; ++dp) {
-          Vp = dp + 1;
-          var Sp = ip * dp;
-          qp[Cp++] = bp[Sp + Up], qp[Cp++] = -Vp
+        for (DY = pY; DY < ZY; ++DY) {
+          GY = DY + 1;
+          var LY = xY * DY;
+          oY[FY++] = fY[LY + KY], oY[FY++] = -GY
         }
-        var Rp = Cp >>> 1;
-        zp(qp, Rp);
-        var Fp = 0;
-        for (dp = 0; dp < Rp; ++dp) {
-          var Ap = 0 | qp[2 * dp + 1];
-          if (Ap < 0) {
-            if ((Vp = -Ap) >= Op) ap[Fp++] = Vp - Op;
+        var mY = FY >>> 1;
+        vY(oY, mY);
+        var PY = 0;
+        for (DY = 0; DY < mY; ++DY) {
+          var rY = 0 | oY[2 * DY + 1];
+          if (rY < 0) {
+            if ((GY = -rY) >= qY) VY[PY++] = GY - qY;
             else {
-              var yp = jp[Vp -= 1],
-                sp = ip * Vp,
-                Jp = bp[sp + op + 1],
-                Lp = bp[sp + op + 1 + pp];
-              pp: for (var kp = 0; kp < Fp; ++kp) {
-                var Mp = ap[kp],
-                  np = Bp[Mp];
-                if (np === yp) break;
-                var Xp = ip * Mp;
-                if (!(Lp < Dp[Xp + op + 1] || Dp[Xp + op + 1 + pp] < Jp)) {
-                  for (var mp = op + 2; mp < pp; ++mp)
-                    if (bp[sp + mp + pp] < Dp[Xp + mp] || Dp[Xp + mp + pp] < bp[sp + mp]) continue pp;
-                  var Wp = gp(np, yp);
-                  if (void 0 !== Wp) return Wp
+              var jY = CY[GY -= 1],
+                cY = xY * GY,
+                hY = fY[cY + QY + 1],
+                wY = fY[cY + QY + 1 + YY];
+              YY: for (var dY = 0; dY < PY; ++dY) {
+                var gY = VY[dY],
+                  zY = yY[gY];
+                if (zY === jY) break;
+                var iY = xY * gY;
+                if (!(wY < BY[iY + QY + 1] || BY[iY + QY + 1 + YY] < hY)) {
+                  for (var uY = QY + 2; uY < YY; ++uY)
+                    if (fY[cY + uY + YY] < BY[iY + uY] || BY[iY + uY + YY] < fY[cY + uY]) continue YY;
+                  var OY = bY(zY, jY);
+                  if (void 0 !== OY) return OY
                 }
               }
             }
           } else {
-            for (Vp = Ap - Op, kp = Fp - 1; kp >= 0; --kp)
-              if (ap[kp] === Vp) {
-                for (mp = kp + 1; mp < Fp; ++mp) ap[mp - 1] = ap[mp];
+            for (GY = rY - qY, dY = PY - 1; dY >= 0; --dY)
+              if (VY[dY] === GY) {
+                for (uY = dY + 1; uY < PY; ++uY) VY[uY - 1] = VY[uY];
                 break
-              }-- Fp
+              }-- PY
           }
         }
       }
     };
-    var Zp = gp(44300),
-      Tp = gp(44302),
-      zp = gp(44332),
-      Op = 1 << 28,
-      Dp = 1024,
-      ap = Zp.mallocInt32(Dp),
-      Bp = Zp.mallocInt32(Dp),
-      Ip = Zp.mallocInt32(Dp),
-      lp = Zp.mallocInt32(Dp),
-      bp = Zp.mallocInt32(Dp),
-      jp = Zp.mallocInt32(Dp),
-      qp = Zp.mallocDouble(8192);
+    var lY = bY(44560),
+      HY = bY(44566),
+      vY = bY(44586),
+      qY = 1 << 28,
+      BY = 1024,
+      VY = lY.mallocInt32(BY),
+      yY = lY.mallocInt32(BY),
+      pY = lY.mallocInt32(BY),
+      ZY = lY.mallocInt32(BY),
+      fY = lY.mallocInt32(BY),
+      CY = lY.mallocInt32(BY),
+      oY = lY.mallocDouble(8192);
 
-    function Cp(pp, op, gp, Zp) {
-      var Tp = op[Zp],
-        zp = pp[gp - 1];
-      pp[Tp] = zp, op[zp] = Tp
+    function FY(YY, QY, bY, lY) {
+      var HY = QY[lY],
+        vY = YY[bY - 1];
+      YY[HY] = vY, QY[vY] = HY
     }
 
-    function ip(pp, op, gp, Zp) {
-      pp[gp] = Zp, op[Zp] = gp
+    function xY(YY, QY, bY, lY) {
+      YY[bY] = lY, QY[lY] = bY
     }
   },
-  44311: pp => {
-    function op(pp, gp, Zp) {
-      var Tp = 0 | pp[Zp];
-      if (Tp <= 0) return [];
-      var zp, Op = new Array(Tp);
-      if (Zp === pp.length - 1)
-        for (zp = 0; zp < Tp; ++zp) Op[zp] = gp;
+  44572: YY => {
+    function QY(YY, bY, lY) {
+      var HY = 0 | YY[lY];
+      if (HY <= 0) return [];
+      var vY, qY = new Array(HY);
+      if (lY === YY.length - 1)
+        for (vY = 0; vY < HY; ++vY) qY[vY] = bY;
       else
-        for (zp = 0; zp < Tp; ++zp) Op[zp] = op(pp, gp, Zp + 1);
-      return Op
+        for (vY = 0; vY < HY; ++vY) qY[vY] = QY(YY, bY, lY + 1);
+      return qY
     }
-    pp.exports = function(pp, gp) {
-      switch ("undefined" === typeof gp && (gp = 0), typeof pp) {
+    YY.exports = function(YY, bY) {
+      switch ("undefined" === typeof bY && (bY = 0), typeof YY) {
         case "number":
-          if (pp > 0) return function(pp, op) {
-            var gp, Zp;
-            for (gp = new Array(pp), Zp = 0; Zp < pp; ++Zp) gp[Zp] = op;
-            return gp
-          }(0 | pp, gp);
+          if (YY > 0) return function(YY, QY) {
+            var bY, lY;
+            for (bY = new Array(YY), lY = 0; lY < YY; ++lY) bY[lY] = QY;
+            return bY
+          }(0 | YY, bY);
           break;
         case "object":
-          if ("number" === typeof pp.length) return op(pp, gp, 0)
+          if ("number" === typeof YY.length) return QY(YY, bY, 0)
       }
       return []
     }
   },
-  44257: (pp, op, gp) => {
-    pp.exports = function() {
-      var pp = this;
+  44524: (YY, QY, bY) => {
+    YY.exports = function() {
+      var YY = this;
       this.components = {}, this.comps = this.components;
-      var op = this.components,
-        gp = 1,
-        Tp = {},
-        zp = [],
-        Op = [],
-        Dp = {
+      var QY = this.components,
+        bY = 1,
+        HY = {},
+        vY = [],
+        qY = [],
+        BY = {
           timeout: !1,
           removals: [],
           multiComps: []
         };
 
-      function ap(pp, gp) {
-        var Zp = op[gp],
-          zp = Tp[gp],
-          Op = zp.hash[pp];
-        Op && (zp.remove(pp), Zp.BX && (Zp.multi ? (Op.forEach((op => {
-          op && Zp.BX(pp, op)
-        })), Op.length = 0) : Zp.BX(pp, Op)), Dp.removals.push(zp), Bp())
+      function VY(YY, bY) {
+        var lY = QY[bY],
+          vY = HY[bY],
+          qY = vY.hash[YY];
+        qY && (vY.remove(YY), lY.fN && (lY.multi ? (qY.forEach((QY => {
+          QY && lY.fN(YY, QY)
+        })), qY.length = 0) : lY.fN(YY, qY)), BY.removals.push(vY), yY())
       }
 
-      function Bp() {
-        Dp.timeout || (Dp.timeout = !0, setTimeout(Ip, 1))
+      function yY() {
+        BY.timeout || (BY.timeout = !0, setTimeout(pY, 1))
       }
 
-      function Ip() {
-        Dp.timeout = !1, lp()
+      function pY() {
+        BY.timeout = !1, ZY()
       }
 
-      function lp() {
-        Dp.multiComps.length && function(pp) {
-          for (var op = 0; op < pp.length; op++) {
+      function ZY() {
+        BY.multiComps.length && function(YY) {
+          for (var QY = 0; QY < YY.length; QY++) {
             var {
-              entID: gp,
-              data: Zp
-            } = pp[op], Tp = Zp.hash[gp];
-            if (Tp) {
-              for (var zp = 0; zp < Tp.length; zp++) Tp[zp] || (Tp.splice(zp, 1), zp--);
-              0 === Tp.length && (Zp.remove(gp), Dp.removals.push(Zp))
+              entID: bY,
+              data: lY
+            } = YY[QY], HY = lY.hash[bY];
+            if (HY) {
+              for (var vY = 0; vY < HY.length; vY++) HY[vY] || (HY.splice(vY, 1), vY--);
+              0 === HY.length && (lY.remove(bY), BY.removals.push(lY))
             }
           }
-          pp.length = 0
-        }(Dp.multiComps), Dp.removals.length && function(pp) {
-          for (var op = 0; op < pp.length; op++) {
-            pp[op].flush()
+          YY.length = 0
+        }(BY.multiComps), BY.removals.length && function(YY) {
+          for (var QY = 0; QY < YY.length; QY++) {
+            YY[QY].flush()
           }
-          pp.length = 0
-        }(Dp.removals)
+          YY.length = 0
+        }(BY.removals)
       }
-      this.NZp = Tp, this._systems = zp, this._renderSystems = Op, this.oTp = function(op) {
-        var Zp = gp++;
-        return Array.isArray(op) && op.forEach((op => pp.YK(Zp, op))), Zp
-      }, this.deleteEntity = function(op) {
-        return Object.keys(Tp).forEach((pp => {
-          Tp[pp].hash[op] && ap(op, pp)
-        })), pp
-      }, this.pTp = function(pp) {
-        if (!pp) throw new Error("Missing component definition");
-        var gp = pp.name;
-        if (!gp) throw new Error("Component definition must have a name property.");
-        if ("string" !== typeof gp) throw new Error("Component name must be a string.");
-        if ("" === gp) throw new Error("Component name must be a non-empty string.");
-        if (Tp[gp]) throw new Error(`Component ${gp} already exists.`);
-        var Dp = {};
-        return Dp.name = gp, Dp.multi = !!pp.multi, Dp.order = isNaN(pp.order) ? 99 : pp.order, Dp.stateConstructor = pp.stateConstructor || null, Dp.state = pp.state || {}, Dp.Qy = pp.Qy || null, Dp.BX = pp.BX || null, Dp.system = pp.system || null, Dp.dJ = pp.dJ || null, op[gp] = Dp, Tp[gp] = new Zp, Tp[gp]._pendingMultiCleanup = !1, Tp[gp]._multiCleanupIDs = Dp.multi ? [] : null, Dp.system && (zp.push(gp), zp.sort(((pp, gp) => op[pp].order - op[gp].order))), Dp.dJ && (Op.push(gp), Op.sort(((pp, gp) => op[pp].order - op[gp].order))), gp
-      }, this.overwriteComponent = function(pp, gp) {
-        var Zp = op[pp];
-        if (!Zp) throw new Error(`Unknown component: ${pp}`);
-        if (!gp) throw new Error("Missing component definition");
-        if (Zp.name !== gp.name) throw new Error("Overwriting component must use the same name property.");
-        var Dp = {};
-        Dp.name = pp, Dp.multi = !!gp.multi, Dp.order = isNaN(gp.order) ? 99 : gp.order, Dp.state = gp.state || {}, Dp.Qy = gp.Qy || null, Dp.BX = gp.BX || null, Dp.system = gp.system || null, Dp.dJ = gp.dJ || null, op[pp] = Dp, Tp[pp]._pendingMultiCleanup = !1, Tp[pp]._multiCleanupIDs = Dp.multi ? [] : null;
-        var ap = zp.indexOf(pp);
-        Dp.system && ap < 0 && zp.push(pp), !Dp.system && ap >= 0 && zp.splice(ap, 1), zp.sort(((pp, gp) => op[pp].order - op[gp].order));
-        var Bp = Op.indexOf(pp);
-        Dp.dJ && Bp < 0 && Op.push(pp), !Dp.dJ && Bp >= 0 && Op.splice(Bp, 1), Op.sort(((pp, gp) => op[pp].order - op[gp].order));
-        var Ip = Dp.state;
-        return this.ZTp(pp).forEach((pp => {
-          for (var op in Ip) op in pp || (pp[op] = Ip[op]);
-          Dp.Qy && Dp.Qy(pp.TTp, pp)
-        })), pp
-      }, this.deleteComponent = function(gp) {
-        var Zp = Tp[gp];
-        if (!Zp) throw new Error(`Unknown component: ${gp}`);
-        Zp.flush(), Zp.list.forEach((pp => {
-          pp && ap(pp.TTp || pp[0].TTp, gp)
+      this.zHY = HY, this._systems = vY, this._renderSystems = qY, this.uHY = function(QY) {
+        var lY = bY++;
+        return Array.isArray(QY) && QY.forEach((QY => YY.r_(lY, QY))), lY
+      }, this.deleteEntity = function(QY) {
+        return Object.keys(HY).forEach((YY => {
+          HY[YY].hash[QY] && VY(QY, YY)
+        })), YY
+      }, this.iHY = function(YY) {
+        if (!YY) throw new Error("Missing component definition");
+        var bY = YY.name;
+        if (!bY) throw new Error("Component definition must have a name property.");
+        if ("string" !== typeof bY) throw new Error("Component name must be a string.");
+        if ("" === bY) throw new Error("Component name must be a non-empty string.");
+        if (HY[bY]) throw new Error(`Component ${bY} already exists.`);
+        var BY = {};
+        return BY.name = bY, BY.multi = !!YY.multi, BY.order = isNaN(YY.order) ? 99 : YY.order, BY.stateConstructor = YY.stateConstructor || null, BY.state = YY.state || {}, BY.RP = YY.RP || null, BY.fN = YY.fN || null, BY.system = YY.system || null, BY.Cz = YY.Cz || null, QY[bY] = BY, HY[bY] = new lY, HY[bY]._pendingMultiCleanup = !1, HY[bY]._multiCleanupIDs = BY.multi ? [] : null, BY.system && (vY.push(bY), vY.sort(((YY, bY) => QY[YY].order - QY[bY].order))), BY.Cz && (qY.push(bY), qY.sort(((YY, bY) => QY[YY].order - QY[bY].order))), bY
+      }, this.overwriteComponent = function(YY, bY) {
+        var lY = QY[YY];
+        if (!lY) throw new Error(`Unknown component: ${YY}`);
+        if (!bY) throw new Error("Missing component definition");
+        if (lY.name !== bY.name) throw new Error("Overwriting component must use the same name property.");
+        var BY = {};
+        BY.name = YY, BY.multi = !!bY.multi, BY.order = isNaN(bY.order) ? 99 : bY.order, BY.state = bY.state || {}, BY.RP = bY.RP || null, BY.fN = bY.fN || null, BY.system = bY.system || null, BY.Cz = bY.Cz || null, QY[YY] = BY, HY[YY]._pendingMultiCleanup = !1, HY[YY]._multiCleanupIDs = BY.multi ? [] : null;
+        var VY = vY.indexOf(YY);
+        BY.system && VY < 0 && vY.push(YY), !BY.system && VY >= 0 && vY.splice(VY, 1), vY.sort(((YY, bY) => QY[YY].order - QY[bY].order));
+        var yY = qY.indexOf(YY);
+        BY.Cz && yY < 0 && qY.push(YY), !BY.Cz && yY >= 0 && qY.splice(yY, 1), qY.sort(((YY, bY) => QY[YY].order - QY[bY].order));
+        var pY = BY.state;
+        return this.WHY(YY).forEach((YY => {
+          for (var QY in pY) QY in YY || (YY[QY] = pY[QY]);
+          BY.RP && BY.RP(YY.tHY, YY)
+        })), YY
+      }, this.deleteComponent = function(bY) {
+        var lY = HY[bY];
+        if (!lY) throw new Error(`Unknown component: ${bY}`);
+        lY.flush(), lY.list.forEach((YY => {
+          YY && VY(YY.tHY || YY[0].tHY, bY)
         }));
-        var Dp = zp.indexOf(gp),
-          Bp = Op.indexOf(gp);
-        return Dp > -1 && zp.splice(Dp, 1), Bp > -1 && Op.splice(Bp, 1), Tp[gp].dispose(), delete Tp[gp], delete op[gp], pp
-      }, this.YK = function(pp, gp, Zp) {
-        var zp, Op = op[gp],
-          Dp = Tp[gp];
-        if (!Dp) throw new Error(`Unknown component: ${gp}.`);
-        if (Dp.hash[pp] && !Op.multi) throw new Error(`Entity ${pp} already has component: ${gp}.`);
-        if (Op.stateConstructor) {
-          if (!(zp = new Op.stateConstructor).hasOwnProperty("TTp")) throw new Error(`Component ${Op.name} stateConstructor type does not have property __id`);
-          Object.assign(zp, Op.state, Zp)
-        } else zp = {
-          TTp: pp,
-          ...Op.state,
-          ...Zp
+        var BY = vY.indexOf(bY),
+          yY = qY.indexOf(bY);
+        return BY > -1 && vY.splice(BY, 1), yY > -1 && qY.splice(yY, 1), HY[bY].dispose(), delete HY[bY], delete QY[bY], YY
+      }, this.r_ = function(YY, bY, lY) {
+        var vY, qY = QY[bY],
+          BY = HY[bY];
+        if (!BY) throw new Error(`Unknown component: ${bY}.`);
+        if (BY.hash[YY] && !qY.multi) throw new Error(`Entity ${YY} already has component: ${bY}.`);
+        if (qY.stateConstructor) {
+          if (!(vY = new qY.stateConstructor).hasOwnProperty("tHY")) throw new Error(`Component ${qY.name} stateConstructor type does not have property __id`);
+          Object.assign(vY, qY.state, lY)
+        } else vY = {
+          tHY: YY,
+          ...qY.state,
+          ...lY
         };
-        if (zp.TTp = pp, Op.multi) {
-          var ap = Dp.hash[pp];
-          ap || (ap = [], Dp.add(pp, ap)), ap.push(zp)
-        } else Dp.add(pp, zp);
-        return Op.Qy && Op.Qy(pp, zp), this
-      }, this.zTp = function(pp, op) {
-        var gp = Tp[op];
-        if (!gp) throw new Error(`Unknown component: ${op}.`);
-        return !!gp.hash[pp]
-      }, this.gTp = function(op, gp) {
-        if (!Tp[gp]) throw new Error(`Unknown component: ${gp}.`);
-        return ap(op, gp), pp
-      }, this.getState = function(pp, op) {
-        var gp = Tp[op];
-        if (!gp) throw new Error(`Unknown component: ${op}.`);
-        return gp.hash[pp]
-      }, this.ZTp = function(pp) {
-        var op = Tp[pp];
-        if (!op) throw new Error(`Unknown component: ${pp}.`);
-        return lp(), op.list
-      }, this.DTp = function(pp) {
-        if (!Tp[pp]) throw new Error(`Unknown component: ${pp}.`);
-        var op = Tp[pp].hash;
-        return pp => op[pp]
-      }, this.aTp = function(pp) {
-        if (!Tp[pp]) throw new Error(`Unknown component: ${pp}.`);
-        var op = Tp[pp].hash;
-        return pp => !!op[pp]
-      }, this.Ll = function(gp) {
-        lp();
-        for (var Zp = 0; Zp < zp.length; Zp++) {
-          var Op = zp[Zp],
-            Dp = op[Op],
-            ap = Tp[Op];
-          Dp.system(gp, ap.list), lp()
+        if (vY.tHY = YY, qY.multi) {
+          var VY = BY.hash[YY];
+          VY || (VY = [], BY.add(YY, VY)), VY.push(vY)
+        } else BY.add(YY, vY);
+        return qY.RP && qY.RP(YY, vY), this
+      }, this.EHY = function(YY, QY) {
+        var bY = HY[QY];
+        if (!bY) throw new Error(`Unknown component: ${QY}.`);
+        return !!bY.hash[YY]
+      }, this.OHY = function(QY, bY) {
+        if (!HY[bY]) throw new Error(`Unknown component: ${bY}.`);
+        return VY(QY, bY), YY
+      }, this.getState = function(YY, QY) {
+        var bY = HY[QY];
+        if (!bY) throw new Error(`Unknown component: ${QY}.`);
+        return bY.hash[YY]
+      }, this.WHY = function(YY) {
+        var QY = HY[YY];
+        if (!QY) throw new Error(`Unknown component: ${YY}.`);
+        return ZY(), QY.list
+      }, this.UHY = function(YY) {
+        if (!HY[YY]) throw new Error(`Unknown component: ${YY}.`);
+        var QY = HY[YY].hash;
+        return YY => QY[YY]
+      }, this.NHY = function(YY) {
+        if (!HY[YY]) throw new Error(`Unknown component: ${YY}.`);
+        var QY = HY[YY].hash;
+        return YY => !!QY[YY]
+      }, this.AZ = function(bY) {
+        ZY();
+        for (var lY = 0; lY < vY.length; lY++) {
+          var qY = vY[lY],
+            BY = QY[qY],
+            VY = HY[qY];
+          BY.system(bY, VY.list), ZY()
         }
-        return pp
-      }, this.render = function(gp) {
-        lp();
-        for (var Zp = 0; Zp < Op.length; Zp++) {
-          var zp = Op[Zp],
-            Dp = op[zp],
-            ap = Tp[zp];
-          Dp.dJ(gp, ap.list), lp()
+        return YY
+      }, this.render = function(bY) {
+        ZY();
+        for (var lY = 0; lY < qY.length; lY++) {
+          var vY = qY[lY],
+            BY = QY[vY],
+            VY = HY[vY];
+          BY.Cz(bY, VY.list), ZY()
         }
-        return pp
-      }, this.removeMultiComponent = function(gp, Zp, zp) {
-        var Op = op[Zp],
-          ap = Tp[Zp];
-        if (!ap) throw new Error(`Unknown component: ${Zp}.`);
-        if (!Op.multi) throw new Error("removeMultiComponent called on non-multi component");
-        return function(pp, op, gp, Zp) {
-          var Tp = gp.hash[pp];
-          if (Tp) {
-            var zp = Tp[Zp];
-            zp && (Tp[Zp] = null, op.BX && op.BX(pp, zp), Dp.multiComps.push({
-              entID: pp,
-              data: gp
-            }), Bp())
+        return YY
+      }, this.removeMultiComponent = function(bY, lY, vY) {
+        var qY = QY[lY],
+          VY = HY[lY];
+        if (!VY) throw new Error(`Unknown component: ${lY}.`);
+        if (!qY.multi) throw new Error("removeMultiComponent called on non-multi component");
+        return function(YY, QY, bY, lY) {
+          var HY = bY.hash[YY];
+          if (HY) {
+            var vY = HY[lY];
+            vY && (HY[lY] = null, QY.fN && QY.fN(YY, vY), BY.multiComps.push({
+              entID: YY,
+              data: bY
+            }), yY())
           }
-        }(gp, Op, ap, zp), pp
+        }(bY, qY, VY, vY), YY
       }
     };
-    var Zp = gp(44259)
+    var lY = bY(44531)
   },
-  44259: pp => {
-    function op(pp, op) {
-      var gp = pp._map[op];
-      if (delete pp.hash[op], delete pp._map[op], gp === pp.list.length - 1) pp.list.pop(), pp._idList.pop();
+  44531: YY => {
+    function QY(YY, QY) {
+      var bY = YY._map[QY];
+      if (delete YY.hash[QY], delete YY._map[QY], bY === YY.list.length - 1) YY.list.pop(), YY._idList.pop();
       else {
-        var Zp = pp.list.pop();
-        pp.list[gp] = Zp;
-        var Tp = pp._idList.pop();
-        pp._idList[gp] = Tp, pp._map[Tp] = gp
+        var lY = YY.list.pop();
+        YY.list[bY] = lY;
+        var HY = YY._idList.pop();
+        YY._idList[bY] = HY, YY._map[HY] = bY
       }
     }
-    pp.exports = class {
+    YY.exports = class {
       constructor() {
         this.list = [], this.hash = {}, this._map = {}, this._idList = [], this._pendingRemovals = []
       }
-      add(pp, op) {
-        if ("number" === typeof this._map[pp]) {
-          var gp = this._map[pp];
-          this.hash[pp] = op, this.list[gp] = op, this._idList[gp] = pp
-        } else this._map[pp] = this.list.length, this.hash[pp] = op, this.list.push(op), this._idList.push(pp)
+      add(YY, QY) {
+        if ("number" === typeof this._map[YY]) {
+          var bY = this._map[YY];
+          this.hash[YY] = QY, this.list[bY] = QY, this._idList[bY] = YY
+        } else this._map[YY] = this.list.length, this.hash[YY] = QY, this.list.push(QY), this._idList.push(YY)
       }
-      remove(pp) {
-        var op = this._map[pp];
-        this.hash[pp] = null, this.list[op] = null, this._pendingRemovals.push(pp)
+      remove(YY) {
+        var QY = this._map[YY];
+        this.hash[YY] = null, this.list[QY] = null, this._pendingRemovals.push(YY)
       }
       dispose() {
         this.list = null, this.hash = null, this._map = null, this._idList = null, this._pendingRemovals.length = 0
       }
       flush() {
-        for (var pp = 0; pp < this._pendingRemovals.length; pp++) {
-          var gp = this._pendingRemovals[pp];
-          null === this.hash[gp] && op(this, gp)
+        for (var YY = 0; YY < this._pendingRemovals.length; YY++) {
+          var bY = this._pendingRemovals[YY];
+          null === this.hash[bY] && QY(this, bY)
         }
         this._pendingRemovals.length = 0
       }
     }
   },
-  44199: pp => {
-    pp.exports = function(pp) {
-      for (var op = new Array(pp), gp = 0; gp < pp; ++gp) op[gp] = gp;
-      return op
+  44469: YY => {
+    YY.exports = function(YY) {
+      for (var QY = new Array(YY), bY = 0; bY < YY; ++bY) QY[bY] = bY;
+      return QY
     }
   },
-  44201: pp => {
-    function op(pp) {
-      return !!pp.constructor && "function" === typeof pp.constructor.isBuffer && pp.constructor.isBuffer(pp)
+  44476: YY => {
+    function QY(YY) {
+      return !!YY.constructor && "function" === typeof YY.constructor.isBuffer && YY.constructor.isBuffer(YY)
     }
-    pp.exports = function(pp) {
-      return null != pp && (op(pp) || function(pp) {
-        return "function" === typeof pp.readFloatLE && "function" === typeof pp.slice && op(pp.slice(0, 0))
-      }(pp) || !!pp._isBuffer)
+    YY.exports = function(YY) {
+      return null != YY && (QY(YY) || function(YY) {
+        return "function" === typeof YY.readFloatLE && "function" === typeof YY.slice && QY(YY.slice(0, 0))
+      }(YY) || !!YY._isBuffer)
     }
   },
-  44411: (pp, op, gp) => {
-    pp = gp.nmd(pp);
-    var Zp = "__lodash_hash_undefined__",
-      Tp = 9007199254740991,
-      zp = "[object Arguments]",
-      Op = "[object Boolean]",
-      Dp = "[object Date]",
-      ap = "[object Function]",
-      Bp = "[object GeneratorFunction]",
-      Ip = "[object Map]",
-      lp = "[object Number]",
-      bp = "[object Object]",
-      jp = "[object Promise]",
-      qp = "[object RegExp]",
-      Cp = "[object Set]",
-      ip = "[object String]",
-      Up = "[object Symbol]",
-      rp = "[object WeakMap]",
-      dp = "[object ArrayBuffer]",
-      Vp = "[object DataView]",
-      vp = "[object Float32Array]",
-      Sp = "[object Float64Array]",
-      Rp = "[object Int8Array]",
-      Fp = "[object Int16Array]",
-      Ap = "[object Int32Array]",
-      yp = "[object Uint8Array]",
-      sp = "[object Uint8ClampedArray]",
-      Jp = "[object Uint16Array]",
-      Lp = "[object Uint32Array]",
-      kp = /\w*$/,
-      Mp = /^\[object .+?Constructor\]$/,
-      np = /^(?:0|[1-9]\d*)$/,
-      Xp = {};
-    Xp[zp] = Xp["[object Array]"] = Xp[dp] = Xp[Vp] = Xp[Op] = Xp[Dp] = Xp[vp] = Xp[Sp] = Xp[Rp] = Xp[Fp] = Xp[Ap] = Xp[Ip] = Xp[lp] = Xp[bp] = Xp[qp] = Xp[Cp] = Xp[ip] = Xp[Up] = Xp[yp] = Xp[sp] = Xp[Jp] = Xp[Lp] = !0, Xp["[object Error]"] = Xp[ap] = Xp[rp] = !1;
-    var mp = "object" == typeof gp.g && gp.g && gp.g.Object === Object && gp.g,
-      Wp = "object" == typeof self && self && self.Object === Object && self,
-      cp = mp || Wp || Function("return this")(),
-      Gp = op && !op.nodeType && op,
-      wp = Gp && pp && !pp.nodeType && pp,
-      Pp = wp && wp.exports === Gp;
+  44657: (YY, QY, bY) => {
+    YY = bY.nmd(YY);
+    var lY = "__lodash_hash_undefined__",
+      HY = 9007199254740991,
+      vY = "[object Arguments]",
+      qY = "[object Boolean]",
+      BY = "[object Date]",
+      VY = "[object Function]",
+      yY = "[object GeneratorFunction]",
+      pY = "[object Map]",
+      ZY = "[object Number]",
+      fY = "[object Object]",
+      CY = "[object Promise]",
+      oY = "[object RegExp]",
+      FY = "[object Set]",
+      xY = "[object String]",
+      KY = "[object Symbol]",
+      eY = "[object WeakMap]",
+      DY = "[object ArrayBuffer]",
+      GY = "[object DataView]",
+      AY = "[object Float32Array]",
+      LY = "[object Float64Array]",
+      mY = "[object Int8Array]",
+      PY = "[object Int16Array]",
+      rY = "[object Int32Array]",
+      jY = "[object Uint8Array]",
+      cY = "[object Uint8ClampedArray]",
+      hY = "[object Uint16Array]",
+      wY = "[object Uint32Array]",
+      dY = /\w*$/,
+      gY = /^\[object .+?Constructor\]$/,
+      zY = /^(?:0|[1-9]\d*)$/,
+      iY = {};
+    iY[vY] = iY["[object Array]"] = iY[DY] = iY[GY] = iY[qY] = iY[BY] = iY[AY] = iY[LY] = iY[mY] = iY[PY] = iY[rY] = iY[pY] = iY[ZY] = iY[fY] = iY[oY] = iY[FY] = iY[xY] = iY[KY] = iY[jY] = iY[cY] = iY[hY] = iY[wY] = !0, iY["[object Error]"] = iY[VY] = iY[eY] = !1;
+    var uY = "object" == typeof bY.g && bY.g && bY.g.Object === Object && bY.g,
+      OY = "object" == typeof self && self && self.Object === Object && self,
+      WY = uY || OY || Function("return this")(),
+      tY = QY && !QY.nodeType && QY,
+      EY = tY && YY && !YY.nodeType && YY,
+      UY = EY && EY.exports === tY;
 
-    function Hp(pp, op) {
-      return pp.set(op[0], op[1]), pp
+    function NY(YY, QY) {
+      return YY.set(QY[0], QY[1]), YY
     }
 
-    function Yp(pp, op) {
-      return pp.add(op), pp
+    function IY(YY, QY) {
+      return YY.add(QY), YY
     }
 
-    function xp(pp, op, gp, Zp) {
-      var Tp = -1,
-        zp = pp ? pp.length : 0;
-      for (Zp && zp && (gp = pp[++Tp]); ++Tp < zp;) gp = op(gp, pp[Tp], Tp, pp);
-      return gp
+    function sY(YY, QY, bY, lY) {
+      var HY = -1,
+        vY = YY ? YY.length : 0;
+      for (lY && vY && (bY = YY[++HY]); ++HY < vY;) bY = QY(bY, YY[HY], HY, YY);
+      return bY
     }
 
-    function Qp(pp) {
-      var op = !1;
-      if (null != pp && "function" != typeof pp.toString) try {
-        op = !!(pp + "")
-      } catch (gp) {}
-      return op
+    function nY(YY) {
+      var QY = !1;
+      if (null != YY && "function" != typeof YY.toString) try {
+        QY = !!(YY + "")
+      } catch (bY) {}
+      return QY
     }
 
-    function Ep(pp) {
-      var op = -1,
-        gp = Array(pp.size);
-      return pp.forEach((function(pp, Zp) {
-        gp[++op] = [Zp, pp]
-      })), gp
+    function MY(YY) {
+      var QY = -1,
+        bY = Array(YY.size);
+      return YY.forEach((function(YY, lY) {
+        bY[++QY] = [lY, YY]
+      })), bY
     }
 
-    function hp(pp, op) {
-      return function(gp) {
-        return pp(op(gp))
+    function aY(YY, QY) {
+      return function(bY) {
+        return YY(QY(bY))
       }
     }
 
-    function tp(pp) {
-      var op = -1,
-        gp = Array(pp.size);
-      return pp.forEach((function(pp) {
-        gp[++op] = pp
-      })), gp
+    function XY(YY) {
+      var QY = -1,
+        bY = Array(YY.size);
+      return YY.forEach((function(YY) {
+        bY[++QY] = YY
+      })), bY
     }
-    var ep = Array.prototype,
-      fp = Function.prototype,
-      Kp = Object.prototype,
-      Np = cp["__core-js_shared__"],
-      po = function() {
-        var pp = /[^.]+$/.exec(Np && Np.keys && Np.keys.IE_PROTO || "");
-        return pp ? "Symbol(src)_1." + pp : ""
+    var TY = Array.prototype,
+      RY = Function.prototype,
+      SY = Object.prototype,
+      JY = WY["__core-js_shared__"],
+      kY = function() {
+        var YY = /[^.]+$/.exec(JY && JY.keys && JY.keys.IE_PROTO || "");
+        return YY ? "Symbol(src)_1." + YY : ""
       }(),
-      oo = fp.toString,
-      go = Kp.hasOwnProperty,
-      Zo = Kp.toString,
-      To = RegExp("^" + oo.call(go).replace(/[\\^$.*+?()[\]{}|]/g, "\\$&").replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, "$1.*?") + "$"),
-      zo = Pp ? cp.Tl : void 0,
-      Oo = cp.Symbol,
-      Do = cp.Uint8Array,
-      ao = hp(Object.getPrototypeOf, Object),
-      Bo = Object.create,
-      Io = Kp.propertyIsEnumerable,
-      bo = ep.splice,
-      jo = Object.getOwnPropertySymbols,
-      qo = zo ? zo.isBuffer : void 0,
-      Co = hp(Object.keys, Object),
-      io = Yo(cp, "DataView"),
-      Uo = Yo(cp, "Map"),
-      ro = Yo(cp, "Promise"),
-      Vo = Yo(cp, "Set"),
-      vo = Yo(cp, "WeakMap"),
-      So = Yo(Object, "create"),
-      Ro = to(io),
-      Fo = to(Uo),
-      Ao = to(ro),
-      yo = to(Vo),
-      so = to(vo),
-      Jo = Oo ? Oo.prototype : void 0,
-      Lo = Jo ? Jo.valueOf : void 0;
+      YQ = RY.toString,
+      QQ = SY.hasOwnProperty,
+      bQ = SY.toString,
+      lQ = RegExp("^" + YQ.call(QQ).replace(/[\\^$.*+?()[\]{}|]/g, "\\$&").replace(/hasOwnProperty|(function).*?(?=\\\()| for .+?(?=\\\])/g, "$1.*?") + "$"),
+      HQ = UY ? WY.Sp : void 0,
+      vQ = WY.Symbol,
+      qQ = WY.Uint8Array,
+      BQ = aY(Object.getPrototypeOf, Object),
+      VQ = Object.create,
+      yQ = SY.propertyIsEnumerable,
+      pQ = TY.splice,
+      ZQ = Object.getOwnPropertySymbols,
+      fQ = HQ ? HQ.isBuffer : void 0,
+      CQ = aY(Object.keys, Object),
+      oQ = UQ(WY, "DataView"),
+      FQ = UQ(WY, "Map"),
+      xQ = UQ(WY, "Promise"),
+      KQ = UQ(WY, "Set"),
+      eQ = UQ(WY, "WeakMap"),
+      DQ = UQ(Object, "create"),
+      GQ = MQ(oQ),
+      AQ = MQ(FQ),
+      LQ = MQ(xQ),
+      mQ = MQ(KQ),
+      PQ = MQ(eQ),
+      rQ = vQ ? vQ.prototype : void 0,
+      jQ = rQ ? rQ.valueOf : void 0;
 
-    function ko(pp) {
-      var op = -1,
-        gp = pp ? pp.length : 0;
-      for (this.clear(); ++op < gp;) {
-        var Zp = pp[op];
-        this.set(Zp[0], Zp[1])
+    function cQ(YY) {
+      var QY = -1,
+        bY = YY ? YY.length : 0;
+      for (this.clear(); ++QY < bY;) {
+        var lY = YY[QY];
+        this.set(lY[0], lY[1])
       }
     }
 
-    function Mo(pp) {
-      var op = -1,
-        gp = pp ? pp.length : 0;
-      for (this.clear(); ++op < gp;) {
-        var Zp = pp[op];
-        this.set(Zp[0], Zp[1])
+    function hQ(YY) {
+      var QY = -1,
+        bY = YY ? YY.length : 0;
+      for (this.clear(); ++QY < bY;) {
+        var lY = YY[QY];
+        this.set(lY[0], lY[1])
       }
     }
 
-    function no(pp) {
-      var op = -1,
-        gp = pp ? pp.length : 0;
-      for (this.clear(); ++op < gp;) {
-        var Zp = pp[op];
-        this.set(Zp[0], Zp[1])
+    function wQ(YY) {
+      var QY = -1,
+        bY = YY ? YY.length : 0;
+      for (this.clear(); ++QY < bY;) {
+        var lY = YY[QY];
+        this.set(lY[0], lY[1])
       }
     }
 
-    function Xo(pp) {
-      this.__data__ = new Mo(pp)
+    function dQ(YY) {
+      this.__data__ = new hQ(YY)
     }
 
-    function mo(pp, op) {
-      var gp = fo(pp) || function(pp) {
-          return function(pp) {
-            return function(pp) {
-              return !!pp && "object" == typeof pp
-            }(pp) && Ko(pp)
-          }(pp) && go.call(pp, "callee") && (!Io.call(pp, "callee") || Zo.call(pp) == zp)
-        }(pp) ? function(pp, op) {
-          for (var gp = -1, Zp = Array(pp); ++gp < pp;) Zp[gp] = op(gp);
-          return Zp
-        }(pp.length, String) : [],
-        Zp = gp.length,
-        Tp = !!Zp;
-      for (var Op in pp) !op && !go.call(pp, Op) || Tp && ("length" == Op || Eo(Op, Zp)) || gp.push(Op);
-      return gp
+    function gQ(YY, QY) {
+      var bY = XQ(YY) || function(YY) {
+          return function(YY) {
+            return function(YY) {
+              return !!YY && "object" == typeof YY
+            }(YY) && TQ(YY)
+          }(YY) && QQ.call(YY, "callee") && (!yQ.call(YY, "callee") || bQ.call(YY) == vY)
+        }(YY) ? function(YY, QY) {
+          for (var bY = -1, lY = Array(YY); ++bY < YY;) lY[bY] = QY(bY);
+          return lY
+        }(YY.length, String) : [],
+        lY = bY.length,
+        HY = !!lY;
+      for (var qY in YY) !QY && !QQ.call(YY, qY) || HY && ("length" == qY || sQ(qY, lY)) || bY.push(qY);
+      return bY
     }
 
-    function Wo(pp, op, gp) {
-      var Zp = pp[op];
-      go.call(pp, op) && eo(Zp, gp) && (void 0 !== gp || op in pp) || (pp[op] = gp)
+    function zQ(YY, QY, bY) {
+      var lY = YY[QY];
+      QQ.call(YY, QY) && aQ(lY, bY) && (void 0 !== bY || QY in YY) || (YY[QY] = bY)
     }
 
-    function co(pp, op) {
-      for (var gp = pp.length; gp--;)
-        if (eo(pp[gp][0], op)) return gp;
+    function iQ(YY, QY) {
+      for (var bY = YY.length; bY--;)
+        if (aQ(YY[bY][0], QY)) return bY;
       return -1
     }
 
-    function Go(pp, op, gp, Zp, Tp, jp, rp) {
-      var Mp;
-      if (Zp && (Mp = jp ? Zp(pp, Tp, jp, rp) : Zp(pp)), void 0 !== Mp) return Mp;
-      if (!og(pp)) return pp;
-      var np = fo(pp);
-      if (np) {
-        if (Mp = function(pp) {
-            var op = pp.length,
-              gp = pp.constructor(op);
-            op && "string" == typeof pp[0] && go.call(pp, "index") && (gp.index = pp.index, gp.input = pp.input);
-            return gp
-          }(pp), !op) return function(pp, op) {
-          var gp = -1,
-            Zp = pp.length;
-          op || (op = Array(Zp));
-          for (; ++gp < Zp;) op[gp] = pp[gp];
-          return op
-        }(pp, Mp)
+    function uQ(YY, QY, bY, lY, HY, CY, eY) {
+      var gY;
+      if (lY && (gY = CY ? lY(YY, HY, CY, eY) : lY(YY)), void 0 !== gY) return gY;
+      if (!JQ(YY)) return YY;
+      var zY = XQ(YY);
+      if (zY) {
+        if (gY = function(YY) {
+            var QY = YY.length,
+              bY = YY.constructor(QY);
+            QY && "string" == typeof YY[0] && QQ.call(YY, "index") && (bY.index = YY.index, bY.input = YY.input);
+            return bY
+          }(YY), !QY) return function(YY, QY) {
+          var bY = -1,
+            lY = YY.length;
+          QY || (QY = Array(lY));
+          for (; ++bY < lY;) QY[bY] = YY[bY];
+          return QY
+        }(YY, gY)
       } else {
-        var mp = Qo(pp),
-          Wp = mp == ap || mp == Bp;
-        if (No(pp)) return function(pp, op) {
-          if (op) return pp.slice();
-          var gp = new pp.constructor(pp.length);
-          return pp.copy(gp), gp
-        }(pp, op);
-        if (mp == bp || mp == zp || Wp && !jp) {
-          if (Qp(pp)) return jp ? pp : {};
-          if (Mp = function(pp) {
-              return "function" != typeof pp.constructor || ho(pp) ? {} : (op = ao(pp), og(op) ? Bo(op) : {});
-              var op
-            }(Wp ? {} : pp), !op) return function(pp, op) {
-            return Ho(pp, xo(pp), op)
-          }(pp, function(pp, op) {
-            return pp && Ho(op, gg(op), pp)
-          }(Mp, pp))
+        var uY = IQ(YY),
+          OY = uY == VY || uY == yY;
+        if (RQ(YY)) return function(YY, QY) {
+          if (QY) return YY.slice();
+          var bY = new YY.constructor(YY.length);
+          return YY.copy(bY), bY
+        }(YY, QY);
+        if (uY == fY || uY == vY || OY && !CY) {
+          if (nY(YY)) return CY ? YY : {};
+          if (gY = function(YY) {
+              return "function" != typeof YY.constructor || nQ(YY) ? {} : (QY = BQ(YY), JQ(QY) ? VQ(QY) : {});
+              var QY
+            }(OY ? {} : YY), !QY) return function(YY, QY) {
+            return tQ(YY, NQ(YY), QY)
+          }(YY, function(YY, QY) {
+            return YY && tQ(QY, kQ(QY), YY)
+          }(gY, YY))
         } else {
-          if (!Xp[mp]) return jp ? pp : {};
-          Mp = function(pp, op, gp, Zp) {
-            var Tp = pp.constructor;
-            switch (op) {
-              case dp:
-                return Po(pp);
-              case Op:
-              case Dp:
-                return new Tp(+pp);
-              case Vp:
-                return function(pp, op) {
-                  var gp = op ? Po(pp.buffer) : pp.buffer;
-                  return new pp.constructor(gp, pp.byteOffset, pp.byteLength)
-                }(pp, Zp);
-              case vp:
-              case Sp:
-              case Rp:
-              case Fp:
-              case Ap:
-              case yp:
-              case sp:
-              case Jp:
-              case Lp:
-                return function(pp, op) {
-                  var gp = op ? Po(pp.buffer) : pp.buffer;
-                  return new pp.constructor(gp, pp.byteOffset, pp.length)
-                }(pp, Zp);
-              case Ip:
-                return function(pp, op, gp) {
-                  var Zp = op ? gp(Ep(pp), !0) : Ep(pp);
-                  return xp(Zp, Hp, new pp.constructor)
-                }(pp, Zp, gp);
-              case lp:
-              case ip:
-                return new Tp(pp);
-              case qp:
-                return function(pp) {
-                  var op = new pp.constructor(pp.source, kp.exec(pp));
-                  return op.lastIndex = pp.lastIndex, op
-                }(pp);
-              case Cp:
-                return function(pp, op, gp) {
-                  var Zp = op ? gp(tp(pp), !0) : tp(pp);
-                  return xp(Zp, Yp, new pp.constructor)
-                }(pp, Zp, gp);
-              case Up:
-                return zp = pp, Lo ? Object(Lo.call(zp)) : {}
+          if (!iY[uY]) return CY ? YY : {};
+          gY = function(YY, QY, bY, lY) {
+            var HY = YY.constructor;
+            switch (QY) {
+              case DY:
+                return WQ(YY);
+              case qY:
+              case BY:
+                return new HY(+YY);
+              case GY:
+                return function(YY, QY) {
+                  var bY = QY ? WQ(YY.buffer) : YY.buffer;
+                  return new YY.constructor(bY, YY.byteOffset, YY.byteLength)
+                }(YY, lY);
+              case AY:
+              case LY:
+              case mY:
+              case PY:
+              case rY:
+              case jY:
+              case cY:
+              case hY:
+              case wY:
+                return function(YY, QY) {
+                  var bY = QY ? WQ(YY.buffer) : YY.buffer;
+                  return new YY.constructor(bY, YY.byteOffset, YY.length)
+                }(YY, lY);
+              case pY:
+                return function(YY, QY, bY) {
+                  var lY = QY ? bY(MY(YY), !0) : MY(YY);
+                  return sY(lY, NY, new YY.constructor)
+                }(YY, lY, bY);
+              case ZY:
+              case xY:
+                return new HY(YY);
+              case oY:
+                return function(YY) {
+                  var QY = new YY.constructor(YY.source, dY.exec(YY));
+                  return QY.lastIndex = YY.lastIndex, QY
+                }(YY);
+              case FY:
+                return function(YY, QY, bY) {
+                  var lY = QY ? bY(XY(YY), !0) : XY(YY);
+                  return sY(lY, IY, new YY.constructor)
+                }(YY, lY, bY);
+              case KY:
+                return vY = YY, jQ ? Object(jQ.call(vY)) : {}
             }
-            var zp
-          }(pp, mp, Go, op)
+            var vY
+          }(YY, uY, uQ, QY)
         }
       }
-      rp || (rp = new Xo);
-      var cp = rp.get(pp);
-      if (cp) return cp;
-      if (rp.set(pp, Mp), !np) var Gp = gp ? function(pp) {
-        return function(pp, op, gp) {
-          var Zp = op(pp);
-          return fo(pp) ? Zp : function(pp, op) {
-            for (var gp = -1, Zp = op.length, Tp = pp.length; ++gp < Zp;) pp[Tp + gp] = op[gp];
-            return pp
-          }(Zp, gp(pp))
-        }(pp, gg, xo)
-      }(pp) : gg(pp);
-      return function(pp, op) {
-        for (var gp = -1, Zp = pp ? pp.length : 0; ++gp < Zp && !1 !== op(pp[gp], gp, pp););
-      }(Gp || pp, (function(Tp, zp) {
-        Gp && (Tp = pp[zp = Tp]), Wo(Mp, zp, Go(Tp, op, gp, Zp, zp, pp, rp))
-      })), Mp
+      eY || (eY = new dQ);
+      var WY = eY.get(YY);
+      if (WY) return WY;
+      if (eY.set(YY, gY), !zY) var tY = bY ? function(YY) {
+        return function(YY, QY, bY) {
+          var lY = QY(YY);
+          return XQ(YY) ? lY : function(YY, QY) {
+            for (var bY = -1, lY = QY.length, HY = YY.length; ++bY < lY;) YY[HY + bY] = QY[bY];
+            return YY
+          }(lY, bY(YY))
+        }(YY, kQ, NQ)
+      }(YY) : kQ(YY);
+      return function(YY, QY) {
+        for (var bY = -1, lY = YY ? YY.length : 0; ++bY < lY && !1 !== QY(YY[bY], bY, YY););
+      }(tY || YY, (function(HY, vY) {
+        tY && (HY = YY[vY = HY]), zQ(gY, vY, uQ(HY, QY, bY, lY, vY, YY, eY))
+      })), gY
     }
 
-    function wo(pp) {
-      return !(!og(pp) || (op = pp, po && po in op)) && (pg(pp) || Qp(pp) ? To : Mp).test(to(pp));
-      var op
+    function OQ(YY) {
+      return !(!JQ(YY) || (QY = YY, kY && kY in QY)) && (SQ(YY) || nY(YY) ? lQ : gY).test(MQ(YY));
+      var QY
     }
 
-    function Po(pp) {
-      var op = new pp.constructor(pp.byteLength);
-      return new Do(op).set(new Do(pp)), op
+    function WQ(YY) {
+      var QY = new YY.constructor(YY.byteLength);
+      return new qQ(QY).set(new qQ(YY)), QY
     }
 
-    function Ho(pp, op, gp, Zp) {
-      gp || (gp = {});
-      for (var Tp = -1, zp = op.length; ++Tp < zp;) {
-        var Op = op[Tp],
-          Dp = Zp ? Zp(gp[Op], pp[Op], Op, gp, pp) : void 0;
-        Wo(gp, Op, void 0 === Dp ? pp[Op] : Dp)
+    function tQ(YY, QY, bY, lY) {
+      bY || (bY = {});
+      for (var HY = -1, vY = QY.length; ++HY < vY;) {
+        var qY = QY[HY],
+          BY = lY ? lY(bY[qY], YY[qY], qY, bY, YY) : void 0;
+        zQ(bY, qY, void 0 === BY ? YY[qY] : BY)
       }
-      return gp
+      return bY
     }
 
-    function uo(pp, op) {
-      var gp = pp.__data__;
-      return function(pp) {
-        var op = typeof pp;
-        return "string" == op || "number" == op || "symbol" == op || "boolean" == op ? "__proto__" !== pp : null === pp
-      }(op) ? gp["string" == typeof op ? "string" : "hash"] : gp.map
+    function EQ(YY, QY) {
+      var bY = YY.__data__;
+      return function(YY) {
+        var QY = typeof YY;
+        return "string" == QY || "number" == QY || "symbol" == QY || "boolean" == QY ? "__proto__" !== YY : null === YY
+      }(QY) ? bY["string" == typeof QY ? "string" : "hash"] : bY.map
     }
 
-    function Yo(pp, op) {
-      var gp = function(pp, op) {
-        return null == pp ? void 0 : pp[op]
-      }(pp, op);
-      return wo(gp) ? gp : void 0
+    function UQ(YY, QY) {
+      var bY = function(YY, QY) {
+        return null == YY ? void 0 : YY[QY]
+      }(YY, QY);
+      return OQ(bY) ? bY : void 0
     }
-    ko.prototype.clear = function() {
-      this.__data__ = So ? So(null) : {}
-    }, ko.prototype.delete = function(pp) {
-      return this.has(pp) && delete this.__data__[pp]
-    }, ko.prototype.get = function(pp) {
-      var op = this.__data__;
-      if (So) {
-        var gp = op[pp];
-        return gp === Zp ? void 0 : gp
+    cQ.prototype.clear = function() {
+      this.__data__ = DQ ? DQ(null) : {}
+    }, cQ.prototype.delete = function(YY) {
+      return this.has(YY) && delete this.__data__[YY]
+    }, cQ.prototype.get = function(YY) {
+      var QY = this.__data__;
+      if (DQ) {
+        var bY = QY[YY];
+        return bY === lY ? void 0 : bY
       }
-      return go.call(op, pp) ? op[pp] : void 0
-    }, ko.prototype.has = function(pp) {
-      var op = this.__data__;
-      return So ? void 0 !== op[pp] : go.call(op, pp)
-    }, ko.prototype.set = function(pp, op) {
-      return this.__data__[pp] = So && void 0 === op ? Zp : op, this
-    }, Mo.prototype.clear = function() {
+      return QQ.call(QY, YY) ? QY[YY] : void 0
+    }, cQ.prototype.has = function(YY) {
+      var QY = this.__data__;
+      return DQ ? void 0 !== QY[YY] : QQ.call(QY, YY)
+    }, cQ.prototype.set = function(YY, QY) {
+      return this.__data__[YY] = DQ && void 0 === QY ? lY : QY, this
+    }, hQ.prototype.clear = function() {
       this.__data__ = []
-    }, Mo.prototype.delete = function(pp) {
-      var op = this.__data__,
-        gp = co(op, pp);
-      return !(gp < 0) && (gp == op.length - 1 ? op.pop() : bo.call(op, gp, 1), !0)
-    }, Mo.prototype.get = function(pp) {
-      var op = this.__data__,
-        gp = co(op, pp);
-      return gp < 0 ? void 0 : op[gp][1]
-    }, Mo.prototype.has = function(pp) {
-      return co(this.__data__, pp) > -1
-    }, Mo.prototype.set = function(pp, op) {
-      var gp = this.__data__,
-        Zp = co(gp, pp);
-      return Zp < 0 ? gp.push([pp, op]) : gp[Zp][1] = op, this
-    }, no.prototype.clear = function() {
+    }, hQ.prototype.delete = function(YY) {
+      var QY = this.__data__,
+        bY = iQ(QY, YY);
+      return !(bY < 0) && (bY == QY.length - 1 ? QY.pop() : pQ.call(QY, bY, 1), !0)
+    }, hQ.prototype.get = function(YY) {
+      var QY = this.__data__,
+        bY = iQ(QY, YY);
+      return bY < 0 ? void 0 : QY[bY][1]
+    }, hQ.prototype.has = function(YY) {
+      return iQ(this.__data__, YY) > -1
+    }, hQ.prototype.set = function(YY, QY) {
+      var bY = this.__data__,
+        lY = iQ(bY, YY);
+      return lY < 0 ? bY.push([YY, QY]) : bY[lY][1] = QY, this
+    }, wQ.prototype.clear = function() {
       this.__data__ = {
-        hash: new ko,
-        map: new(Uo || Mo),
-        string: new ko
+        hash: new cQ,
+        map: new(FQ || hQ),
+        string: new cQ
       }
-    }, no.prototype.delete = function(pp) {
-      return uo(this, pp).delete(pp)
-    }, no.prototype.get = function(pp) {
-      return uo(this, pp).get(pp)
-    }, no.prototype.has = function(pp) {
-      return uo(this, pp).has(pp)
-    }, no.prototype.set = function(pp, op) {
-      return uo(this, pp).set(pp, op), this
-    }, Xo.prototype.clear = function() {
-      this.__data__ = new Mo
-    }, Xo.prototype.delete = function(pp) {
-      return this.__data__.delete(pp)
-    }, Xo.prototype.get = function(pp) {
-      return this.__data__.get(pp)
-    }, Xo.prototype.has = function(pp) {
-      return this.__data__.has(pp)
-    }, Xo.prototype.set = function(pp, op) {
-      var gp = this.__data__;
-      if (gp instanceof Mo) {
-        var Zp = gp.__data__;
-        if (!Uo || Zp.length < 199) return Zp.push([pp, op]), this;
-        gp = this.__data__ = new no(Zp)
+    }, wQ.prototype.delete = function(YY) {
+      return EQ(this, YY).delete(YY)
+    }, wQ.prototype.get = function(YY) {
+      return EQ(this, YY).get(YY)
+    }, wQ.prototype.has = function(YY) {
+      return EQ(this, YY).has(YY)
+    }, wQ.prototype.set = function(YY, QY) {
+      return EQ(this, YY).set(YY, QY), this
+    }, dQ.prototype.clear = function() {
+      this.__data__ = new hQ
+    }, dQ.prototype.delete = function(YY) {
+      return this.__data__.delete(YY)
+    }, dQ.prototype.get = function(YY) {
+      return this.__data__.get(YY)
+    }, dQ.prototype.has = function(YY) {
+      return this.__data__.has(YY)
+    }, dQ.prototype.set = function(YY, QY) {
+      var bY = this.__data__;
+      if (bY instanceof hQ) {
+        var lY = bY.__data__;
+        if (!FQ || lY.length < 199) return lY.push([YY, QY]), this;
+        bY = this.__data__ = new wQ(lY)
       }
-      return gp.set(pp, op), this
+      return bY.set(YY, QY), this
     };
-    var xo = jo ? hp(jo, Object) : function() {
+    var NQ = ZQ ? aY(ZQ, Object) : function() {
         return []
       },
-      Qo = function(pp) {
-        return Zo.call(pp)
+      IQ = function(YY) {
+        return bQ.call(YY)
       };
 
-    function Eo(pp, op) {
-      return !!(op = null == op ? Tp : op) && ("number" == typeof pp || np.test(pp)) && pp > -1 && pp % 1 == 0 && pp < op
+    function sQ(YY, QY) {
+      return !!(QY = null == QY ? HY : QY) && ("number" == typeof YY || zY.test(YY)) && YY > -1 && YY % 1 == 0 && YY < QY
     }
 
-    function ho(pp) {
-      var op = pp && pp.constructor;
-      return pp === ("function" == typeof op && op.prototype || Kp)
+    function nQ(YY) {
+      var QY = YY && YY.constructor;
+      return YY === ("function" == typeof QY && QY.prototype || SY)
     }
 
-    function to(pp) {
-      if (null != pp) {
+    function MQ(YY) {
+      if (null != YY) {
         try {
-          return oo.call(pp)
-        } catch (op) {}
+          return YQ.call(YY)
+        } catch (QY) {}
         try {
-          return pp + ""
-        } catch (op) {}
+          return YY + ""
+        } catch (QY) {}
       }
       return ""
     }
 
-    function eo(pp, op) {
-      return pp === op || pp !== pp && op !== op
-    }(io && Qo(new io(new ArrayBuffer(1))) != Vp || Uo && Qo(new Uo) != Ip || ro && Qo(ro.resolve()) != jp || Vo && Qo(new Vo) != Cp || vo && Qo(new vo) != rp) && (Qo = function(pp) {
-      var op = Zo.call(pp),
-        gp = op == bp ? pp.constructor : void 0,
-        Zp = gp ? to(gp) : void 0;
-      if (Zp) switch (Zp) {
-        case Ro:
-          return Vp;
-        case Fo:
-          return Ip;
-        case Ao:
-          return jp;
-        case yo:
-          return Cp;
-        case so:
-          return rp
+    function aQ(YY, QY) {
+      return YY === QY || YY !== YY && QY !== QY
+    }(oQ && IQ(new oQ(new ArrayBuffer(1))) != GY || FQ && IQ(new FQ) != pY || xQ && IQ(xQ.resolve()) != CY || KQ && IQ(new KQ) != FY || eQ && IQ(new eQ) != eY) && (IQ = function(YY) {
+      var QY = bQ.call(YY),
+        bY = QY == fY ? YY.constructor : void 0,
+        lY = bY ? MQ(bY) : void 0;
+      if (lY) switch (lY) {
+        case GQ:
+          return GY;
+        case AQ:
+          return pY;
+        case LQ:
+          return CY;
+        case mQ:
+          return FY;
+        case PQ:
+          return eY
       }
-      return op
+      return QY
     });
-    var fo = Array.isArray;
+    var XQ = Array.isArray;
 
-    function Ko(pp) {
-      return null != pp && function(pp) {
-        return "number" == typeof pp && pp > -1 && pp % 1 == 0 && pp <= Tp
-      }(pp.length) && !pg(pp)
+    function TQ(YY) {
+      return null != YY && function(YY) {
+        return "number" == typeof YY && YY > -1 && YY % 1 == 0 && YY <= HY
+      }(YY.length) && !SQ(YY)
     }
-    var No = qo || function() {
+    var RQ = fQ || function() {
       return !1
     };
 
-    function pg(pp) {
-      var op = og(pp) ? Zo.call(pp) : "";
-      return op == ap || op == Bp
+    function SQ(YY) {
+      var QY = JQ(YY) ? bQ.call(YY) : "";
+      return QY == VY || QY == yY
     }
 
-    function og(pp) {
-      var op = typeof pp;
-      return !!pp && ("object" == op || "function" == op)
+    function JQ(YY) {
+      var QY = typeof YY;
+      return !!YY && ("object" == QY || "function" == QY)
     }
 
-    function gg(pp) {
-      return Ko(pp) ? mo(pp) : function(pp) {
-        if (!ho(pp)) return Co(pp);
-        var op = [];
-        for (var gp in Object(pp)) go.call(pp, gp) && "constructor" != gp && op.push(gp);
-        return op
-      }(pp)
+    function kQ(YY) {
+      return TQ(YY) ? gQ(YY) : function(YY) {
+        if (!nQ(YY)) return CQ(YY);
+        var QY = [];
+        for (var bY in Object(YY)) QQ.call(YY, bY) && "constructor" != bY && QY.push(bY);
+        return QY
+      }(YY)
     }
-    pp.exports = function(pp) {
-      return Go(pp, !0, !0)
+    YY.exports = function(YY) {
+      return uQ(YY, !0, !0)
     }
   },
-  44190: (pp, op, gp) => {
-    var Zp = gp(44199),
-      Tp = gp(44201),
-      zp = "undefined" !== typeof Float64Array;
+  44460: (YY, QY, bY) => {
+    var lY = bY(44469),
+      HY = bY(44476),
+      vY = "undefined" !== typeof Float64Array;
 
-    function Op(pp, op) {
-      return pp[0] - op[0]
+    function qY(YY, QY) {
+      return YY[0] - QY[0]
     }
 
-    function Dp() {
-      var pp, op = this.stride,
-        gp = new Array(op.length);
-      for (pp = 0; pp < gp.length; ++pp) gp[pp] = [Math.abs(op[pp]), pp];
-      gp.sort(Op);
-      var Zp = new Array(gp.length);
-      for (pp = 0; pp < Zp.length; ++pp) Zp[pp] = gp[pp][1];
-      return Zp
+    function BY() {
+      var YY, QY = this.stride,
+        bY = new Array(QY.length);
+      for (YY = 0; YY < bY.length; ++YY) bY[YY] = [Math.abs(QY[YY]), YY];
+      bY.sort(qY);
+      var lY = new Array(bY.length);
+      for (YY = 0; YY < lY.length; ++YY) lY[YY] = bY[YY][1];
+      return lY
     }
 
-    function ap(pp, op) {
-      var gp = ["View", op, "d", pp].join("");
-      op < 0 && (gp = "View_Nil" + pp);
-      var Tp = "generic" === pp;
-      if (-1 === op) {
-        var zp = "function " + gp + "(a){this.data=a;};var proto=" + gp + ".prototype;proto.dtype='" + pp + "';proto.index=function(){return -1};proto.size=0;proto.dimension=-1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function(){return new " + gp + "(this.data);};proto.get=proto.set=function(){};proto.pick=function(){return null};return function construct_" + gp + "(a){return new " + gp + "(a);}";
-        return new Function(zp)()
+    function VY(YY, QY) {
+      var bY = ["View", QY, "d", YY].join("");
+      QY < 0 && (bY = "View_Nil" + YY);
+      var HY = "generic" === YY;
+      if (-1 === QY) {
+        var vY = "function " + bY + "(a){this.data=a;};var proto=" + bY + ".prototype;proto.dtype='" + YY + "';proto.index=function(){return -1};proto.size=0;proto.dimension=-1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function(){return new " + bY + "(this.data);};proto.get=proto.set=function(){};proto.pick=function(){return null};return function construct_" + bY + "(a){return new " + bY + "(a);}";
+        return new Function(vY)()
       }
-      if (0 === op) {
-        zp = "function " + gp + "(a,d) {this.data = a;this.offset = d};var proto=" + gp + ".prototype;proto.dtype='" + pp + "';proto.index=function(){return this.offset};proto.dimension=0;proto.size=1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function " + gp + "_copy() {return new " + gp + "(this.data,this.offset)};proto.pick=function " + gp + "_pick(){return TrivialArray(this.data);};proto.valueOf=proto.get=function " + gp + "_get(){return " + (Tp ? "this.data.get(this.offset)" : "this.data[this.offset]") + "};proto.set=function " + gp + "_set(v){return " + (Tp ? "this.data.set(this.offset,v)" : "this.data[this.offset]=v") + "};return function construct_" + gp + "(a,b,c,d){return new " + gp + "(a,d)}";
-        return new Function("TrivialArray", zp)(Bp[pp][0])
+      if (0 === QY) {
+        vY = "function " + bY + "(a,d) {this.data = a;this.offset = d};var proto=" + bY + ".prototype;proto.dtype='" + YY + "';proto.index=function(){return this.offset};proto.dimension=0;proto.size=1;proto.shape=proto.stride=proto.order=[];proto.lo=proto.hi=proto.transpose=proto.step=function " + bY + "_copy() {return new " + bY + "(this.data,this.offset)};proto.pick=function " + bY + "_pick(){return TrivialArray(this.data);};proto.valueOf=proto.get=function " + bY + "_get(){return " + (HY ? "this.data.get(this.offset)" : "this.data[this.offset]") + "};proto.set=function " + bY + "_set(v){return " + (HY ? "this.data.set(this.offset,v)" : "this.data[this.offset]=v") + "};return function construct_" + bY + "(a,b,c,d){return new " + bY + "(a,d)}";
+        return new Function("TrivialArray", vY)(yY[YY][0])
       }
-      zp = ["'use strict'"];
-      var Op = Zp(op),
-        ap = Op.map((function(pp) {
-          return "i" + pp
+      vY = ["'use strict'"];
+      var qY = lY(QY),
+        VY = qY.map((function(YY) {
+          return "i" + YY
         })),
-        Ip = "this.offset+" + Op.map((function(pp) {
-          return "this.stride[" + pp + "]*i" + pp
+        pY = "this.offset+" + qY.map((function(YY) {
+          return "this.stride[" + YY + "]*i" + YY
         })).join("+"),
-        lp = Op.map((function(pp) {
-          return "b" + pp
+        ZY = qY.map((function(YY) {
+          return "b" + YY
         })).join(","),
-        bp = Op.map((function(pp) {
-          return "c" + pp
+        fY = qY.map((function(YY) {
+          return "c" + YY
         })).join(",");
-      zp.push("function " + gp + "(a," + lp + "," + bp + ",d){this.data=a", "this.shape=[" + lp + "]", "this.stride=[" + bp + "]", "this.offset=d|0}", "var proto=" + gp + ".prototype", "proto.dtype='" + pp + "'", "proto.dimension=" + op), zp.push("Object.defineProperty(proto,'size',{get:function " + gp + "_size(){return " + Op.map((function(pp) {
-        return "this.shape[" + pp + "]"
-      })).join("*"), "}})"), 1 === op ? zp.push("proto.order=[0]") : (zp.push("Object.defineProperty(proto,'order',{get:"), op < 4 ? (zp.push("function " + gp + "_order(){"), 2 === op ? zp.push("return (Math.abs(this.stride[0])>Math.abs(this.stride[1]))?[1,0]:[0,1]}})") : 3 === op && zp.push("var s0=Math.abs(this.stride[0]),s1=Math.abs(this.stride[1]),s2=Math.abs(this.stride[2]);if(s0>s1){if(s1>s2){return [2,1,0];}else if(s0>s2){return [1,2,0];}else{return [1,0,2];}}else if(s0>s2){return [2,0,1];}else if(s2>s1){return [0,1,2];}else{return [0,2,1];}}})")) : zp.push("ORDER})")), zp.push("proto.set=function " + gp + "_set(" + ap.join(",") + ",v){"), Tp ? zp.push("return this.data.set(" + Ip + ",v)}") : zp.push("return this.data[" + Ip + "]=v}"), zp.push("proto.get=function " + gp + "_get(" + ap.join(",") + "){"), Tp ? zp.push("return this.data.get(" + Ip + ")}") : zp.push("return this.data[" + Ip + "]}"), zp.push("proto.index=function " + gp + "_index(", ap.join(), "){return " + Ip + "}"), zp.push("proto.hi=function " + gp + "_hi(" + ap.join(",") + "){return new " + gp + "(this.data," + Op.map((function(pp) {
-        return ["(typeof i", pp, "!=='number'||i", pp, "<0)?this.shape[", pp, "]:i", pp, "|0"].join("")
-      })).join(",") + "," + Op.map((function(pp) {
-        return "this.stride[" + pp + "]"
+      vY.push("function " + bY + "(a," + ZY + "," + fY + ",d){this.data=a", "this.shape=[" + ZY + "]", "this.stride=[" + fY + "]", "this.offset=d|0}", "var proto=" + bY + ".prototype", "proto.dtype='" + YY + "'", "proto.dimension=" + QY), vY.push("Object.defineProperty(proto,'size',{get:function " + bY + "_size(){return " + qY.map((function(YY) {
+        return "this.shape[" + YY + "]"
+      })).join("*"), "}})"), 1 === QY ? vY.push("proto.order=[0]") : (vY.push("Object.defineProperty(proto,'order',{get:"), QY < 4 ? (vY.push("function " + bY + "_order(){"), 2 === QY ? vY.push("return (Math.abs(this.stride[0])>Math.abs(this.stride[1]))?[1,0]:[0,1]}})") : 3 === QY && vY.push("var s0=Math.abs(this.stride[0]),s1=Math.abs(this.stride[1]),s2=Math.abs(this.stride[2]);if(s0>s1){if(s1>s2){return [2,1,0];}else if(s0>s2){return [1,2,0];}else{return [1,0,2];}}else if(s0>s2){return [2,0,1];}else if(s2>s1){return [0,1,2];}else{return [0,2,1];}}})")) : vY.push("ORDER})")), vY.push("proto.set=function " + bY + "_set(" + VY.join(",") + ",v){"), HY ? vY.push("return this.data.set(" + pY + ",v)}") : vY.push("return this.data[" + pY + "]=v}"), vY.push("proto.get=function " + bY + "_get(" + VY.join(",") + "){"), HY ? vY.push("return this.data.get(" + pY + ")}") : vY.push("return this.data[" + pY + "]}"), vY.push("proto.index=function " + bY + "_index(", VY.join(), "){return " + pY + "}"), vY.push("proto.hi=function " + bY + "_hi(" + VY.join(",") + "){return new " + bY + "(this.data," + qY.map((function(YY) {
+        return ["(typeof i", YY, "!=='number'||i", YY, "<0)?this.shape[", YY, "]:i", YY, "|0"].join("")
+      })).join(",") + "," + qY.map((function(YY) {
+        return "this.stride[" + YY + "]"
       })).join(",") + ",this.offset)}");
-      var jp = Op.map((function(pp) {
-          return "a" + pp + "=this.shape[" + pp + "]"
+      var CY = qY.map((function(YY) {
+          return "a" + YY + "=this.shape[" + YY + "]"
         })),
-        qp = Op.map((function(pp) {
-          return "c" + pp + "=this.stride[" + pp + "]"
+        oY = qY.map((function(YY) {
+          return "c" + YY + "=this.stride[" + YY + "]"
         }));
-      zp.push("proto.lo=function " + gp + "_lo(" + ap.join(",") + "){var b=this.offset,d=0," + jp.join(",") + "," + qp.join(","));
-      for (var Cp = 0; Cp < op; ++Cp) zp.push("if(typeof i" + Cp + "==='number'&&i" + Cp + ">=0){d=i" + Cp + "|0;b+=c" + Cp + "*d;a" + Cp + "-=d}");
-      zp.push("return new " + gp + "(this.data," + Op.map((function(pp) {
-        return "a" + pp
-      })).join(",") + "," + Op.map((function(pp) {
-        return "c" + pp
-      })).join(",") + ",b)}"), zp.push("proto.step=function " + gp + "_step(" + ap.join(",") + "){var " + Op.map((function(pp) {
-        return "a" + pp + "=this.shape[" + pp + "]"
-      })).join(",") + "," + Op.map((function(pp) {
-        return "b" + pp + "=this.stride[" + pp + "]"
+      vY.push("proto.lo=function " + bY + "_lo(" + VY.join(",") + "){var b=this.offset,d=0," + CY.join(",") + "," + oY.join(","));
+      for (var FY = 0; FY < QY; ++FY) vY.push("if(typeof i" + FY + "==='number'&&i" + FY + ">=0){d=i" + FY + "|0;b+=c" + FY + "*d;a" + FY + "-=d}");
+      vY.push("return new " + bY + "(this.data," + qY.map((function(YY) {
+        return "a" + YY
+      })).join(",") + "," + qY.map((function(YY) {
+        return "c" + YY
+      })).join(",") + ",b)}"), vY.push("proto.step=function " + bY + "_step(" + VY.join(",") + "){var " + qY.map((function(YY) {
+        return "a" + YY + "=this.shape[" + YY + "]"
+      })).join(",") + "," + qY.map((function(YY) {
+        return "b" + YY + "=this.stride[" + YY + "]"
       })).join(",") + ",c=this.offset,d=0,ceil=Math.ceil");
-      for (Cp = 0; Cp < op; ++Cp) zp.push("if(typeof i" + Cp + "==='number'){d=i" + Cp + "|0;if(d<0){c+=b" + Cp + "*(a" + Cp + "-1);a" + Cp + "=ceil(-a" + Cp + "/d)}else{a" + Cp + "=ceil(a" + Cp + "/d)}b" + Cp + "*=d}");
-      zp.push("return new " + gp + "(this.data," + Op.map((function(pp) {
-        return "a" + pp
-      })).join(",") + "," + Op.map((function(pp) {
-        return "b" + pp
+      for (FY = 0; FY < QY; ++FY) vY.push("if(typeof i" + FY + "==='number'){d=i" + FY + "|0;if(d<0){c+=b" + FY + "*(a" + FY + "-1);a" + FY + "=ceil(-a" + FY + "/d)}else{a" + FY + "=ceil(a" + FY + "/d)}b" + FY + "*=d}");
+      vY.push("return new " + bY + "(this.data," + qY.map((function(YY) {
+        return "a" + YY
+      })).join(",") + "," + qY.map((function(YY) {
+        return "b" + YY
       })).join(",") + ",c)}");
-      var ip = new Array(op),
-        Up = new Array(op);
-      for (Cp = 0; Cp < op; ++Cp) ip[Cp] = "a[i" + Cp + "]", Up[Cp] = "b[i" + Cp + "]";
-      zp.push("proto.transpose=function " + gp + "_transpose(" + ap + "){" + ap.map((function(pp, op) {
-        return pp + "=(" + pp + "===undefined?" + op + ":" + pp + "|0)"
-      })).join(";"), "var a=this.shape,b=this.stride;return new " + gp + "(this.data," + ip.join(",") + "," + Up.join(",") + ",this.offset)}"), zp.push("proto.pick=function " + gp + "_pick(" + ap + "){var a=[],b=[],c=this.offset");
-      for (Cp = 0; Cp < op; ++Cp) zp.push("if(typeof i" + Cp + "==='number'&&i" + Cp + ">=0){c=(c+this.stride[" + Cp + "]*i" + Cp + ")|0}else{a.push(this.shape[" + Cp + "]);b.push(this.stride[" + Cp + "])}");
-      return zp.push("var ctor=CTOR_LIST[a.length+1];return ctor(this.data,a,b,c)}"), zp.push("return function construct_" + gp + "(data,shape,stride,offset){return new " + gp + "(data," + Op.map((function(pp) {
-        return "shape[" + pp + "]"
-      })).join(",") + "," + Op.map((function(pp) {
-        return "stride[" + pp + "]"
-      })).join(",") + ",offset)}"), new Function("CTOR_LIST", "ORDER", zp.join("\n"))(Bp[pp], Dp)
+      var xY = new Array(QY),
+        KY = new Array(QY);
+      for (FY = 0; FY < QY; ++FY) xY[FY] = "a[i" + FY + "]", KY[FY] = "b[i" + FY + "]";
+      vY.push("proto.transpose=function " + bY + "_transpose(" + VY + "){" + VY.map((function(YY, QY) {
+        return YY + "=(" + YY + "===undefined?" + QY + ":" + YY + "|0)"
+      })).join(";"), "var a=this.shape,b=this.stride;return new " + bY + "(this.data," + xY.join(",") + "," + KY.join(",") + ",this.offset)}"), vY.push("proto.pick=function " + bY + "_pick(" + VY + "){var a=[],b=[],c=this.offset");
+      for (FY = 0; FY < QY; ++FY) vY.push("if(typeof i" + FY + "==='number'&&i" + FY + ">=0){c=(c+this.stride[" + FY + "]*i" + FY + ")|0}else{a.push(this.shape[" + FY + "]);b.push(this.stride[" + FY + "])}");
+      return vY.push("var ctor=CTOR_LIST[a.length+1];return ctor(this.data,a,b,c)}"), vY.push("return function construct_" + bY + "(data,shape,stride,offset){return new " + bY + "(data," + qY.map((function(YY) {
+        return "shape[" + YY + "]"
+      })).join(",") + "," + qY.map((function(YY) {
+        return "stride[" + YY + "]"
+      })).join(",") + ",offset)}"), new Function("CTOR_LIST", "ORDER", vY.join("\n"))(yY[YY], BY)
     }
-    var Bp = {
+    var yY = {
       float32: [],
       float64: [],
       int8: [],
@@ -1613,21 +1613,21 @@ export const modules = {
       buffer: [],
       generic: []
     };
-    pp.exports = function(pp, op, gp, Zp) {
-      if (void 0 === pp) return (0, Bp.array[0])([]);
-      "number" === typeof pp && (pp = [pp]), void 0 === op && (op = [pp.length]);
-      var Op = op.length;
-      if (void 0 === gp) {
-        gp = new Array(Op);
-        for (var Dp = Op - 1, Ip = 1; Dp >= 0; --Dp) gp[Dp] = Ip, Ip *= op[Dp]
+    YY.exports = function(YY, QY, bY, lY) {
+      if (void 0 === YY) return (0, yY.array[0])([]);
+      "number" === typeof YY && (YY = [YY]), void 0 === QY && (QY = [YY.length]);
+      var qY = QY.length;
+      if (void 0 === bY) {
+        bY = new Array(qY);
+        for (var BY = qY - 1, pY = 1; BY >= 0; --BY) bY[BY] = pY, pY *= QY[BY]
       }
-      if (void 0 === Zp) {
-        Zp = 0;
-        for (Dp = 0; Dp < Op; ++Dp) gp[Dp] < 0 && (Zp -= (op[Dp] - 1) * gp[Dp])
+      if (void 0 === lY) {
+        lY = 0;
+        for (BY = 0; BY < qY; ++BY) bY[BY] < 0 && (lY -= (QY[BY] - 1) * bY[BY])
       }
-      for (var lp = function(pp) {
-          if (Tp(pp)) return "buffer";
-          if (zp) switch (Object.prototype.toString.call(pp)) {
+      for (var ZY = function(YY) {
+          if (HY(YY)) return "buffer";
+          if (vY) switch (Object.prototype.toString.call(YY)) {
             case "[object Float64Array]":
               return "float64";
             case "[object Float32Array]":
@@ -1651,532 +1651,532 @@ export const modules = {
             case "[object BigUint64Array]":
               return "biguint64"
           }
-          return Array.isArray(pp) ? "array" : "generic"
-        }(pp), bp = Bp[lp]; bp.length <= Op + 1;) bp.push(ap(lp, bp.length - 1));
-      return (0, bp[Op + 1])(pp, op, gp, Zp)
+          return Array.isArray(YY) ? "array" : "generic"
+        }(YY), fY = yY[ZY]; fY.length <= qY + 1;) fY.push(VY(ZY, fY.length - 1));
+      return (0, fY[qY + 1])(YY, QY, bY, lY)
     }
   },
-  44446: pp => {
-    function op(pp, op, gp) {
-      for (var Zp = pp.length, Tp = -1 / 0, zp = 1 / 0, Op = 0; Op < Zp; Op++) {
-        var Dp = (gp[0][Op] - pp[Op]) / op[Op],
-          ap = (gp[1][Op] - pp[Op]) / op[Op];
-        if (Dp > ap) {
-          var Bp = Dp;
-          Dp = ap, ap = Bp
+  44690: YY => {
+    function QY(YY, QY, bY) {
+      for (var lY = YY.length, HY = -1 / 0, vY = 1 / 0, qY = 0; qY < lY; qY++) {
+        var BY = (bY[0][qY] - YY[qY]) / QY[qY],
+          VY = (bY[1][qY] - YY[qY]) / QY[qY];
+        if (BY > VY) {
+          var yY = BY;
+          BY = VY, VY = yY
         }
-        if (ap < Tp || Dp > zp) return 1 / 0;
-        Dp > Tp && (Tp = Dp), ap < zp && (zp = ap)
+        if (VY < HY || BY > vY) return 1 / 0;
+        BY > HY && (HY = BY), VY < vY && (vY = VY)
       }
-      return Tp > zp ? 1 / 0 : Tp
+      return HY > vY ? 1 / 0 : HY
     }
-    pp.exports = function(pp, gp, Zp, Tp) {
-      var zp = op(gp, Zp, Tp);
-      if (zp === 1 / 0) pp = null;
+    YY.exports = function(YY, bY, lY, HY) {
+      var vY = QY(bY, lY, HY);
+      if (vY === 1 / 0) YY = null;
       else {
-        pp = pp || [];
-        for (var Op = 0; Op < gp.length; Op++) pp[Op] = gp[Op] + Zp[Op] * zp
+        YY = YY || [];
+        for (var qY = 0; qY < bY.length; qY++) YY[qY] = bY[qY] + lY[qY] * vY
       }
-      return pp
-    }, pp.exports.distance = op
+      return YY
+    }, YY.exports.distance = QY
   },
-  42114: (pp, op, gp) => {
-    var Zp = gp(42116);
+  42381: (YY, QY, bY) => {
+    var lY = bY(42389);
 
-    function Tp(pp) {
-      for (var op, gp, Tp = 0, zp = pp.length, Op = 0; Op < pp.length;) {
-        for (op = pp[Op], gp = 0; Op < zp && pp[Op] === op;) ++Op, ++gp;
-        Tp += Zp.log2(gp) / 7 | 0, Tp += Zp.log2(op >>> 0) / 7 | 0, Tp += 2
+    function HY(YY) {
+      for (var QY, bY, HY = 0, vY = YY.length, qY = 0; qY < YY.length;) {
+        for (QY = YY[qY], bY = 0; qY < vY && YY[qY] === QY;) ++qY, ++bY;
+        HY += lY.log2(bY) / 7 | 0, HY += lY.log2(QY >>> 0) / 7 | 0, HY += 2
       }
-      return Tp
+      return HY
     }
-    op.size = Tp, op.encode = function(pp, op) {
-      op || (op = new Uint8Array(Tp(pp)));
-      for (var gp, Zp, zp = 0, Op = op.length, Dp = 0; Dp < pp.length;) {
-        for (gp = pp[Dp], Zp = 0; Dp < pp.length && pp[Dp] === gp;) ++Dp, ++Zp;
-        for (; zp < Op && Zp >= 128;) op[zp++] = 128 + (127 & Zp), Zp >>>= 7;
-        if (zp >= Op) throw new Error("RLE buffer overflow");
-        for (op[zp++] = Zp, gp >>>= 0; zp < Op && gp >= 128;) op[zp++] = 128 + (127 & gp), gp >>>= 7;
-        if (zp >= Op) throw new Error("RLE buffer overflow");
-        op[zp++] = gp
+    QY.size = HY, QY.encode = function(YY, QY) {
+      QY || (QY = new Uint8Array(HY(YY)));
+      for (var bY, lY, vY = 0, qY = QY.length, BY = 0; BY < YY.length;) {
+        for (bY = YY[BY], lY = 0; BY < YY.length && YY[BY] === bY;) ++BY, ++lY;
+        for (; vY < qY && lY >= 128;) QY[vY++] = 128 + (127 & lY), lY >>>= 7;
+        if (vY >= qY) throw new Error("RLE buffer overflow");
+        for (QY[vY++] = lY, bY >>>= 0; vY < qY && bY >= 128;) QY[vY++] = 128 + (127 & bY), bY >>>= 7;
+        if (vY >= qY) throw new Error("RLE buffer overflow");
+        QY[vY++] = bY
       }
-      return op
-    }, op.decode = function(pp, op) {
-      for (var gp, Zp, Tp, zp, Op = op.length, Dp = pp.length, ap = 0, Bp = 0; Bp < Dp;) {
-        for (gp = 0, Zp = 0; Bp < Dp && pp[Bp] >= 128;) gp += (127 & pp[Bp++]) << Zp, Zp += 7;
-        if (gp += pp[Bp++] << Zp, Bp >= Dp) throw new Error("RLE buffer underrun");
-        if (ap + gp > Op) throw new Error("Chunk buffer overflow");
-        for (Tp = 0, Zp = 0; Bp < Dp && pp[Bp] >= 128;) Tp += (127 & pp[Bp++]) << Zp, Zp += 7;
-        if (Bp >= Dp) throw new Error("RLE buffer underrun");
-        for (Tp += pp[Bp++] << Zp, zp = 0; zp < gp; ++zp) op[ap++] = Tp
+      return QY
+    }, QY.decode = function(YY, QY) {
+      for (var bY, lY, HY, vY, qY = QY.length, BY = YY.length, VY = 0, yY = 0; yY < BY;) {
+        for (bY = 0, lY = 0; yY < BY && YY[yY] >= 128;) bY += (127 & YY[yY++]) << lY, lY += 7;
+        if (bY += YY[yY++] << lY, yY >= BY) throw new Error("RLE buffer underrun");
+        if (VY + bY > qY) throw new Error("Chunk buffer overflow");
+        for (HY = 0, lY = 0; yY < BY && YY[yY] >= 128;) HY += (127 & YY[yY++]) << lY, lY += 7;
+        if (yY >= BY) throw new Error("RLE buffer underrun");
+        for (HY += YY[yY++] << lY, vY = 0; vY < bY; ++vY) QY[VY++] = HY
       }
-      return op
+      return QY
     }
   },
-  42116: (pp, op) => {
-    function gp(pp) {
-      var op = 32;
-      return (pp &= -pp) && op--, 65535 & pp && (op -= 16), 16711935 & pp && (op -= 8), 252645135 & pp && (op -= 4), 858993459 & pp && (op -= 2), 1431655765 & pp && (op -= 1), op
+  42389: (YY, QY) => {
+    function bY(YY) {
+      var QY = 32;
+      return (YY &= -YY) && QY--, 65535 & YY && (QY -= 16), 16711935 & YY && (QY -= 8), 252645135 & YY && (QY -= 4), 858993459 & YY && (QY -= 2), 1431655765 & YY && (QY -= 1), QY
     }
-    op.INT_BITS = 32, op.INT_MAX = 2147483647, op.INT_MIN = -1 << 31, op.sign = function(pp) {
-      return (pp > 0) - (pp < 0)
-    }, op.abs = function(pp) {
-      var op = pp >> 31;
-      return (pp ^ op) - op
-    }, op.min = function(pp, op) {
-      return op ^ (pp ^ op) & -(pp < op)
-    }, op.max = function(pp, op) {
-      return pp ^ (pp ^ op) & -(pp < op)
-    }, op.isPow2 = function(pp) {
-      return !(pp & pp - 1) && !!pp
-    }, op.log2 = function(pp) {
-      var op, gp;
-      return op = (pp > 65535) << 4, op |= gp = ((pp >>>= op) > 255) << 3, op |= gp = ((pp >>>= gp) > 15) << 2, (op |= gp = ((pp >>>= gp) > 3) << 1) | (pp >>>= gp) >> 1
-    }, op.log10 = function(pp) {
-      return pp >= 1e9 ? 9 : pp >= 1e8 ? 8 : pp >= 1e7 ? 7 : pp >= 1e6 ? 6 : pp >= 1e5 ? 5 : pp >= 1e4 ? 4 : pp >= 1e3 ? 3 : pp >= 100 ? 2 : pp >= 10 ? 1 : 0
-    }, op.popCount = function(pp) {
-      return 16843009 * ((pp = (858993459 & (pp -= pp >>> 1 & 1431655765)) + (pp >>> 2 & 858993459)) + (pp >>> 4) & 252645135) >>> 24
-    }, op.countTrailingZeros = gp, op.nextPow2 = function(pp) {
-      return pp += 0 === pp, --pp, pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) + 1
-    }, op.prevPow2 = function(pp) {
-      return pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) - (pp >>> 1)
-    }, op.parity = function(pp) {
-      return pp ^= pp >>> 16, pp ^= pp >>> 8, pp ^= pp >>> 4, 27030 >>> (pp &= 15) & 1
+    QY.INT_BITS = 32, QY.INT_MAX = 2147483647, QY.INT_MIN = -1 << 31, QY.sign = function(YY) {
+      return (YY > 0) - (YY < 0)
+    }, QY.abs = function(YY) {
+      var QY = YY >> 31;
+      return (YY ^ QY) - QY
+    }, QY.min = function(YY, QY) {
+      return QY ^ (YY ^ QY) & -(YY < QY)
+    }, QY.max = function(YY, QY) {
+      return YY ^ (YY ^ QY) & -(YY < QY)
+    }, QY.isPow2 = function(YY) {
+      return !(YY & YY - 1) && !!YY
+    }, QY.log2 = function(YY) {
+      var QY, bY;
+      return QY = (YY > 65535) << 4, QY |= bY = ((YY >>>= QY) > 255) << 3, QY |= bY = ((YY >>>= bY) > 15) << 2, (QY |= bY = ((YY >>>= bY) > 3) << 1) | (YY >>>= bY) >> 1
+    }, QY.log10 = function(YY) {
+      return YY >= 1e9 ? 9 : YY >= 1e8 ? 8 : YY >= 1e7 ? 7 : YY >= 1e6 ? 6 : YY >= 1e5 ? 5 : YY >= 1e4 ? 4 : YY >= 1e3 ? 3 : YY >= 100 ? 2 : YY >= 10 ? 1 : 0
+    }, QY.popCount = function(YY) {
+      return 16843009 * ((YY = (858993459 & (YY -= YY >>> 1 & 1431655765)) + (YY >>> 2 & 858993459)) + (YY >>> 4) & 252645135) >>> 24
+    }, QY.countTrailingZeros = bY, QY.nextPow2 = function(YY) {
+      return YY += 0 === YY, --YY, YY |= YY >>> 1, YY |= YY >>> 2, YY |= YY >>> 4, YY |= YY >>> 8, (YY |= YY >>> 16) + 1
+    }, QY.prevPow2 = function(YY) {
+      return YY |= YY >>> 1, YY |= YY >>> 2, YY |= YY >>> 4, YY |= YY >>> 8, (YY |= YY >>> 16) - (YY >>> 1)
+    }, QY.parity = function(YY) {
+      return YY ^= YY >>> 16, YY ^= YY >>> 8, YY ^= YY >>> 4, 27030 >>> (YY &= 15) & 1
     };
-    var Zp = new Array(256);
-    ! function(pp) {
-      for (var op = 0; op < 256; ++op) {
-        var gp = op,
-          Zp = op,
-          Tp = 7;
-        for (gp >>>= 1; gp; gp >>>= 1) Zp <<= 1, Zp |= 1 & gp, --Tp;
-        pp[op] = Zp << Tp & 255
+    var lY = new Array(256);
+    ! function(YY) {
+      for (var QY = 0; QY < 256; ++QY) {
+        var bY = QY,
+          lY = QY,
+          HY = 7;
+        for (bY >>>= 1; bY; bY >>>= 1) lY <<= 1, lY |= 1 & bY, --HY;
+        YY[QY] = lY << HY & 255
       }
-    }(Zp), op.reverse = function(pp) {
-      return Zp[255 & pp] << 24 | Zp[pp >>> 8 & 255] << 16 | Zp[pp >>> 16 & 255] << 8 | Zp[pp >>> 24 & 255]
-    }, op.interleave2 = function(pp, op) {
-      return (pp = 1431655765 & ((pp = 858993459 & ((pp = 252645135 & ((pp = 16711935 & ((pp &= 65535) | pp << 8)) | pp << 4)) | pp << 2)) | pp << 1)) | (op = 1431655765 & ((op = 858993459 & ((op = 252645135 & ((op = 16711935 & ((op &= 65535) | op << 8)) | op << 4)) | op << 2)) | op << 1)) << 1
-    }, op.deinterleave2 = function(pp, op) {
-      return (pp = 65535 & ((pp = 16711935 & ((pp = 252645135 & ((pp = 858993459 & ((pp = pp >>> op & 1431655765) | pp >>> 1)) | pp >>> 2)) | pp >>> 4)) | pp >>> 16)) << 16 >> 16
-    }, op.interleave3 = function(pp, op, gp) {
-      return pp = 1227133513 & ((pp = 3272356035 & ((pp = 251719695 & ((pp = 4278190335 & ((pp &= 1023) | pp << 16)) | pp << 8)) | pp << 4)) | pp << 2), (pp |= (op = 1227133513 & ((op = 3272356035 & ((op = 251719695 & ((op = 4278190335 & ((op &= 1023) | op << 16)) | op << 8)) | op << 4)) | op << 2)) << 1) | (gp = 1227133513 & ((gp = 3272356035 & ((gp = 251719695 & ((gp = 4278190335 & ((gp &= 1023) | gp << 16)) | gp << 8)) | gp << 4)) | gp << 2)) << 2
-    }, op.deinterleave3 = function(pp, op) {
-      return (pp = 1023 & ((pp = 4278190335 & ((pp = 251719695 & ((pp = 3272356035 & ((pp = pp >>> op & 1227133513) | pp >>> 2)) | pp >>> 4)) | pp >>> 8)) | pp >>> 16)) << 22 >> 22
-    }, op.nextCombination = function(pp) {
-      var op = pp | pp - 1;
-      return op + 1 | (~op & -~op) - 1 >>> gp(pp) + 1
+    }(lY), QY.reverse = function(YY) {
+      return lY[255 & YY] << 24 | lY[YY >>> 8 & 255] << 16 | lY[YY >>> 16 & 255] << 8 | lY[YY >>> 24 & 255]
+    }, QY.interleave2 = function(YY, QY) {
+      return (YY = 1431655765 & ((YY = 858993459 & ((YY = 252645135 & ((YY = 16711935 & ((YY &= 65535) | YY << 8)) | YY << 4)) | YY << 2)) | YY << 1)) | (QY = 1431655765 & ((QY = 858993459 & ((QY = 252645135 & ((QY = 16711935 & ((QY &= 65535) | QY << 8)) | QY << 4)) | QY << 2)) | QY << 1)) << 1
+    }, QY.deinterleave2 = function(YY, QY) {
+      return (YY = 65535 & ((YY = 16711935 & ((YY = 252645135 & ((YY = 858993459 & ((YY = YY >>> QY & 1431655765) | YY >>> 1)) | YY >>> 2)) | YY >>> 4)) | YY >>> 16)) << 16 >> 16
+    }, QY.interleave3 = function(YY, QY, bY) {
+      return YY = 1227133513 & ((YY = 3272356035 & ((YY = 251719695 & ((YY = 4278190335 & ((YY &= 1023) | YY << 16)) | YY << 8)) | YY << 4)) | YY << 2), (YY |= (QY = 1227133513 & ((QY = 3272356035 & ((QY = 251719695 & ((QY = 4278190335 & ((QY &= 1023) | QY << 16)) | QY << 8)) | QY << 4)) | QY << 2)) << 1) | (bY = 1227133513 & ((bY = 3272356035 & ((bY = 251719695 & ((bY = 4278190335 & ((bY &= 1023) | bY << 16)) | bY << 8)) | bY << 4)) | bY << 2)) << 2
+    }, QY.deinterleave3 = function(YY, QY) {
+      return (YY = 1023 & ((YY = 4278190335 & ((YY = 251719695 & ((YY = 3272356035 & ((YY = YY >>> QY & 1227133513) | YY >>> 2)) | YY >>> 4)) | YY >>> 8)) | YY >>> 16)) << 22 >> 22
+    }, QY.nextCombination = function(YY) {
+      var QY = YY | YY - 1;
+      return QY + 1 | (~QY & -~QY) - 1 >>> bY(YY) + 1
     }
   },
-  43557: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Cp,
-      g: () => bp,
-      j: () => jp,
-      n: () => ap,
-      o: () => lp,
-      s: () => Ip,
-      v: () => Bp
+  43816: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      g: () => fY,
+      h: () => CY,
+      j: () => VY,
+      m: () => ZY,
+      p: () => pY,
+      q: () => yY
     });
-    var Zp = gp(42311),
-      Tp = gp(42390),
-      zp = gp(42337);
-    class Op {
-      constructor(pp, op, gp) {
-        this.name = pp, this.from = op, this.to = gp
+    var lY = bY(42582),
+      HY = bY(42659),
+      vY = bY(42597);
+    class qY {
+      constructor(YY, QY, bY) {
+        this.name = YY, this.from = QY, this.to = bY
       }
       clone() {
-        return new Op(this.name, this.from, this.to)
+        return new qY(this.name, this.from, this.to)
       }
     }
-    var Dp = gp(42376);
-    const ap = Object.freeze(new Zp.d(0, 0, 0, 0)),
-      Bp = Object.freeze(Zp.r.Zero()),
-      Ip = Object.freeze(Zp.n.Zero()),
-      lp = Object.freeze(Dp.b.Zero()),
-      bp = Object.freeze(Tp.b.Black()),
-      jp = Object.freeze(new Tp.c(0, 0, 0, 0)),
-      qp = {
+    var BY = bY(42633);
+    const VY = Object.freeze(new lY.f(0, 0, 0, 0)),
+      yY = Object.freeze(lY.l.Zero()),
+      pY = Object.freeze(lY.i.Zero()),
+      ZY = Object.freeze(BY.b.Zero()),
+      fY = Object.freeze(HY.d.Black()),
+      CY = Object.freeze(new HY.f(0, 0, 0, 0)),
+      oY = {
         key: 0,
         repeatCount: 0,
-        fz: 2
+        tv: 2
       };
-    class Cp {
-      static _PrepareAnimation(pp, op, gp, zp, Op, ap, Bp, Ip) {
-        let lp;
-        if (!isNaN(parseFloat(Op)) && isFinite(Op) ? lp = Cp.ANIMATIONTYPE_FLOAT : Op instanceof Zp.d ? lp = Cp.ANIMATIONTYPE_QUATERNION : Op instanceof Zp.r ? lp = Cp.ANIMATIONTYPE_VECTOR3 : Op instanceof Zp.n ? lp = Cp.ANIMATIONTYPE_VECTOR2 : Op instanceof Tp.b ? lp = Cp.ANIMATIONTYPE_COLOR3 : Op instanceof Tp.c ? lp = Cp.ANIMATIONTYPE_COLOR4 : Op instanceof Dp.b && (lp = Cp.ANIMATIONTYPE_SIZE), void 0 == lp) return null;
-        const bp = new Cp(pp, op, gp, lp, Bp),
-          jp = [{
+    class FY {
+      static _PrepareAnimation(YY, QY, bY, vY, qY, VY, yY, pY) {
+        let ZY;
+        if (!isNaN(parseFloat(qY)) && isFinite(qY) ? ZY = FY.ANIMATIONTYPE_FLOAT : qY instanceof lY.f ? ZY = FY.ANIMATIONTYPE_QUATERNION : qY instanceof lY.l ? ZY = FY.ANIMATIONTYPE_VECTOR3 : qY instanceof lY.i ? ZY = FY.ANIMATIONTYPE_VECTOR2 : qY instanceof HY.d ? ZY = FY.ANIMATIONTYPE_COLOR3 : qY instanceof HY.f ? ZY = FY.ANIMATIONTYPE_COLOR4 : qY instanceof BY.b && (ZY = FY.ANIMATIONTYPE_SIZE), void 0 == ZY) return null;
+        const fY = new FY(YY, QY, bY, ZY, yY),
+          CY = [{
             frame: 0,
-            value: Op
+            value: qY
           }, {
-            frame: zp,
-            value: ap
+            frame: vY,
+            value: VY
           }];
-        return bp.setKeys(jp), void 0 !== Ip && bp.setEasingFunction(Ip), bp
+        return fY.setKeys(CY), void 0 !== pY && fY.setEasingFunction(pY), fY
       }
       get runtimeAnimations() {
         return this._runtimeAnimations
       }
       get hasRunningRuntimeAnimations() {
-        for (const pp of this._runtimeAnimations)
-          if (!pp.isStopped()) return !0;
+        for (const YY of this._runtimeAnimations)
+          if (!YY.isStopped()) return !0;
         return !1
       }
-      constructor(pp, op, gp, Zp, Tp, zp) {
-        this.name = pp, this.targetProperty = op, this.framePerSecond = gp, this.dataType = Zp, this.fz = Tp, this.enableBlending = zp, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = op.split("."), this.dataType = Zp, this.fz = void 0 === Tp ? Cp.ANIMATIONLOOPMODE_CYCLE : Tp, this.uniqueId = Cp._UniqueIdGenerator++
+      constructor(YY, QY, bY, lY, HY, vY) {
+        this.name = YY, this.targetProperty = QY, this.framePerSecond = bY, this.dataType = lY, this.tv = HY, this.enableBlending = vY, this._easingFunction = null, this._runtimeAnimations = new Array, this._events = new Array, this.blendingSpeed = .01, this._ranges = {}, this._coreAnimation = null, this.targetPropertyPath = QY.split("."), this.dataType = lY, this.tv = void 0 === HY ? FY.ANIMATIONLOOPMODE_CYCLE : HY, this.uniqueId = FY._UniqueIdGenerator++
       }
-      toString(pp) {
-        let op = "Name: " + this.name + ", property: " + this.targetProperty;
-        if (op += ", datatype: " + ["Float", "Gy", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], op += ", nKeys: " + (this._keys ? this._keys.length : "none"), op += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), pp) {
-          op += ", Ranges: {";
-          let pp = !0;
-          for (const gp in this._ranges) pp || (op += ", "), pp = !1, op += gp;
-          op += "}"
+      toString(YY) {
+        let QY = "Name: " + this.name + ", property: " + this.targetProperty;
+        if (QY += ", datatype: " + ["Float", "Rm", "Quaternion", "Matrix", "Color3", "Vector2"][this.dataType], QY += ", nKeys: " + (this._keys ? this._keys.length : "none"), QY += ", nRanges: " + (this._ranges ? Object.keys(this._ranges).length : "none"), YY) {
+          QY += ", Ranges: {";
+          let YY = !0;
+          for (const bY in this._ranges) YY || (QY += ", "), YY = !1, QY += bY;
+          QY += "}"
         }
-        return op
+        return QY
       }
-      addEvent(pp) {
-        this._events.push(pp), this._events.sort(((pp, op) => pp.frame - op.frame))
+      addEvent(YY) {
+        this._events.push(YY), this._events.sort(((YY, QY) => YY.frame - QY.frame))
       }
-      removeEvents(pp) {
-        for (let op = 0; op < this._events.length; op++) this._events[op].frame === pp && (this._events.splice(op, 1), op--)
+      removeEvents(YY) {
+        for (let QY = 0; QY < this._events.length; QY++) this._events[QY].frame === YY && (this._events.splice(QY, 1), QY--)
       }
       getEvents() {
         return this._events
       }
-      createRange(pp, op, gp) {
-        this._ranges[pp] || (this._ranges[pp] = new Op(pp, op, gp))
+      createRange(YY, QY, bY) {
+        this._ranges[YY] || (this._ranges[YY] = new qY(YY, QY, bY))
       }
-      deleteRange(pp) {
-        let op = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const gp = this._ranges[pp];
-        if (gp) {
-          if (op) {
-            const pp = gp.from,
-              op = gp.to;
-            for (let gp = this._keys.length - 1; gp >= 0; gp--) this._keys[gp].frame >= pp && this._keys[gp].frame <= op && this._keys.splice(gp, 1)
+      deleteRange(YY) {
+        let QY = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const bY = this._ranges[YY];
+        if (bY) {
+          if (QY) {
+            const YY = bY.from,
+              QY = bY.to;
+            for (let bY = this._keys.length - 1; bY >= 0; bY--) this._keys[bY].frame >= YY && this._keys[bY].frame <= QY && this._keys.splice(bY, 1)
           }
-          this._ranges[pp] = null
+          this._ranges[YY] = null
         }
       }
-      getRange(pp) {
-        return this._ranges[pp]
+      getRange(YY) {
+        return this._ranges[YY]
       }
       getKeys() {
         return this._keys
       }
       getHighestFrame() {
-        let pp = 0;
-        for (let op = 0, gp = this._keys.length; op < gp; op++) pp < this._keys[op].frame && (pp = this._keys[op].frame);
-        return pp
+        let YY = 0;
+        for (let QY = 0, bY = this._keys.length; QY < bY; QY++) YY < this._keys[QY].frame && (YY = this._keys[QY].frame);
+        return YY
       }
       getEasingFunction() {
         return this._easingFunction
       }
-      setEasingFunction(pp) {
-        this._easingFunction = pp
+      setEasingFunction(YY) {
+        this._easingFunction = YY
       }
-      floatInterpolateFunction(pp, op, gp) {
-        return (0, zp.k)(pp, op, gp)
+      floatInterpolateFunction(YY, QY, bY) {
+        return (0, vY.n)(YY, QY, bY)
       }
-      floatInterpolateFunctionWithTangents(pp, op, gp, Zp, Tp) {
-        return (0, zp.g)(pp, op, gp, Zp, Tp)
+      floatInterpolateFunctionWithTangents(YY, QY, bY, lY, HY) {
+        return (0, vY.g)(YY, QY, bY, lY, HY)
       }
-      quaternionInterpolateFunction(pp, op, gp) {
-        return Zp.d.Slerp(pp, op, gp)
+      quaternionInterpolateFunction(YY, QY, bY) {
+        return lY.f.Slerp(YY, QY, bY)
       }
-      quaternionInterpolateFunctionWithTangents(pp, op, gp, Tp, zp) {
-        return Zp.d.Hermite(pp, op, gp, Tp, zp).normalize()
+      quaternionInterpolateFunctionWithTangents(YY, QY, bY, HY, vY) {
+        return lY.f.Hermite(YY, QY, bY, HY, vY).normalize()
       }
-      vector3InterpolateFunction(pp, op, gp) {
-        return Zp.r.Lerp(pp, op, gp)
+      vector3InterpolateFunction(YY, QY, bY) {
+        return lY.l.Lerp(YY, QY, bY)
       }
-      vector3InterpolateFunctionWithTangents(pp, op, gp, Tp, zp) {
-        return Zp.r.Hermite(pp, op, gp, Tp, zp)
+      vector3InterpolateFunctionWithTangents(YY, QY, bY, HY, vY) {
+        return lY.l.Hermite(YY, QY, bY, HY, vY)
       }
-      vector2InterpolateFunction(pp, op, gp) {
-        return Zp.n.Lerp(pp, op, gp)
+      vector2InterpolateFunction(YY, QY, bY) {
+        return lY.i.Lerp(YY, QY, bY)
       }
-      vector2InterpolateFunctionWithTangents(pp, op, gp, Tp, zp) {
-        return Zp.n.Hermite(pp, op, gp, Tp, zp)
+      vector2InterpolateFunctionWithTangents(YY, QY, bY, HY, vY) {
+        return lY.i.Hermite(YY, QY, bY, HY, vY)
       }
-      sizeInterpolateFunction(pp, op, gp) {
-        return Dp.b.Lerp(pp, op, gp)
+      sizeInterpolateFunction(YY, QY, bY) {
+        return BY.b.Lerp(YY, QY, bY)
       }
-      color3InterpolateFunction(pp, op, gp) {
-        return Tp.b.Lerp(pp, op, gp)
+      color3InterpolateFunction(YY, QY, bY) {
+        return HY.d.Lerp(YY, QY, bY)
       }
-      color3InterpolateFunctionWithTangents(pp, op, gp, Zp, zp) {
-        return Tp.b.Hermite(pp, op, gp, Zp, zp)
+      color3InterpolateFunctionWithTangents(YY, QY, bY, lY, vY) {
+        return HY.d.Hermite(YY, QY, bY, lY, vY)
       }
-      color4InterpolateFunction(pp, op, gp) {
-        return Tp.c.Lerp(pp, op, gp)
+      color4InterpolateFunction(YY, QY, bY) {
+        return HY.f.Lerp(YY, QY, bY)
       }
-      color4InterpolateFunctionWithTangents(pp, op, gp, Zp, zp) {
-        return Tp.c.Hermite(pp, op, gp, Zp, zp)
+      color4InterpolateFunctionWithTangents(YY, QY, bY, lY, vY) {
+        return HY.f.Hermite(YY, QY, bY, lY, vY)
       }
-      _getKeyValue(pp) {
-        return "function" === typeof pp ? pp() : pp
+      _getKeyValue(YY) {
+        return "function" === typeof YY ? YY() : YY
       }
-      evaluate(pp) {
-        return qp.key = 0, this._interpolate(pp, qp)
+      evaluate(YY) {
+        return oY.key = 0, this._interpolate(YY, oY)
       }
-      _interpolate(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (op.fz === Cp.ANIMATIONLOOPMODE_CONSTANT && op.repeatCount > 0) return op.highLimitValue.clone ? op.highLimitValue.clone() : op.highLimitValue;
-        const Zp = this._keys;
-        let Tp;
-        if (this._coreAnimation) Tp = this._coreAnimation._key;
+      _interpolate(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (QY.tv === FY.ANIMATIONLOOPMODE_CONSTANT && QY.repeatCount > 0) return QY.highLimitValue.clone ? QY.highLimitValue.clone() : QY.highLimitValue;
+        const lY = this._keys;
+        let HY;
+        if (this._coreAnimation) HY = this._coreAnimation._key;
         else {
-          const zp = Zp.length;
-          for (Tp = op.key; Tp >= 0 && pp < Zp[Tp].frame;) --Tp;
-          for (; Tp + 1 <= zp - 1 && pp >= Zp[Tp + 1].frame;) ++Tp;
-          if (op.key = Tp, Tp < 0) return gp ? void 0 : this._getKeyValue(Zp[0].value);
-          if (Tp + 1 > zp - 1) return gp ? void 0 : this._getKeyValue(Zp[zp - 1].value);
-          this._key = Tp
+          const vY = lY.length;
+          for (HY = QY.key; HY >= 0 && YY < lY[HY].frame;) --HY;
+          for (; HY + 1 <= vY - 1 && YY >= lY[HY + 1].frame;) ++HY;
+          if (QY.key = HY, HY < 0) return bY ? void 0 : this._getKeyValue(lY[0].value);
+          if (HY + 1 > vY - 1) return bY ? void 0 : this._getKeyValue(lY[vY - 1].value);
+          this._key = HY
         }
-        const zp = Zp[Tp],
-          Op = Zp[Tp + 1];
-        if (gp && (pp === zp.frame || pp === Op.frame)) return;
-        const Dp = this._getKeyValue(zp.value),
-          qp = this._getKeyValue(Op.value);
-        if (1 === zp.interpolation) return Op.frame > pp ? Dp : qp;
-        const ip = void 0 !== zp.outTangent && void 0 !== Op.inTangent,
-          Up = Op.frame - zp.frame;
-        let rp = (pp - zp.frame) / Up;
-        const dp = zp.easingFunction || this.getEasingFunction();
-        switch (dp && (rp = dp.ease(rp)), this.dataType) {
-          case Cp.ANIMATIONTYPE_FLOAT: {
-            const pp = ip ? this.floatInterpolateFunctionWithTangents(Dp, zp.outTangent * Up, qp, Op.inTangent * Up, rp) : this.floatInterpolateFunction(Dp, qp, rp);
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return pp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return (op.offsetValue ?? 0) * op.repeatCount + pp
+        const vY = lY[HY],
+          qY = lY[HY + 1];
+        if (bY && (YY === vY.frame || YY === qY.frame)) return;
+        const BY = this._getKeyValue(vY.value),
+          oY = this._getKeyValue(qY.value);
+        if (1 === vY.interpolation) return qY.frame > YY ? BY : oY;
+        const xY = void 0 !== vY.outTangent && void 0 !== qY.inTangent,
+          KY = qY.frame - vY.frame;
+        let eY = (YY - vY.frame) / KY;
+        const DY = vY.easingFunction || this.getEasingFunction();
+        switch (DY && (eY = DY.ease(eY)), this.dataType) {
+          case FY.ANIMATIONTYPE_FLOAT: {
+            const YY = xY ? this.floatInterpolateFunctionWithTangents(BY, vY.outTangent * KY, oY, qY.inTangent * KY, eY) : this.floatInterpolateFunction(BY, oY, eY);
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return YY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return (QY.offsetValue ?? 0) * QY.repeatCount + YY
             }
             break
           }
-          case Cp.ANIMATIONTYPE_QUATERNION: {
-            const pp = ip ? this.quaternionInterpolateFunctionWithTangents(Dp, zp.outTangent.scale(Up), qp, Op.inTangent.scale(Up), rp) : this.quaternionInterpolateFunction(Dp, qp, rp);
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return pp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return pp.addInPlace((op.offsetValue || ap).scale(op.repeatCount))
+          case FY.ANIMATIONTYPE_QUATERNION: {
+            const YY = xY ? this.quaternionInterpolateFunctionWithTangents(BY, vY.outTangent.scale(KY), oY, qY.inTangent.scale(KY), eY) : this.quaternionInterpolateFunction(BY, oY, eY);
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return YY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return YY.addInPlace((QY.offsetValue || VY).scale(QY.repeatCount))
             }
-            return pp
+            return YY
           }
-          case Cp.ANIMATIONTYPE_VECTOR3: {
-            const pp = ip ? this.vector3InterpolateFunctionWithTangents(Dp, zp.outTangent.scale(Up), qp, Op.inTangent.scale(Up), rp) : this.vector3InterpolateFunction(Dp, qp, rp);
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return pp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return pp.add((op.offsetValue || Bp).scale(op.repeatCount))
-            }
-            break
-          }
-          case Cp.ANIMATIONTYPE_VECTOR2: {
-            const pp = ip ? this.vector2InterpolateFunctionWithTangents(Dp, zp.outTangent.scale(Up), qp, Op.inTangent.scale(Up), rp) : this.vector2InterpolateFunction(Dp, qp, rp);
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return pp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return pp.add((op.offsetValue || Ip).scale(op.repeatCount))
+          case FY.ANIMATIONTYPE_VECTOR3: {
+            const YY = xY ? this.vector3InterpolateFunctionWithTangents(BY, vY.outTangent.scale(KY), oY, qY.inTangent.scale(KY), eY) : this.vector3InterpolateFunction(BY, oY, eY);
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return YY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return YY.add((QY.offsetValue || yY).scale(QY.repeatCount))
             }
             break
           }
-          case Cp.ANIMATIONTYPE_SIZE:
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return this.sizeInterpolateFunction(Dp, qp, rp);
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return this.sizeInterpolateFunction(Dp, qp, rp).add((op.offsetValue || lp).scale(op.repeatCount))
+          case FY.ANIMATIONTYPE_VECTOR2: {
+            const YY = xY ? this.vector2InterpolateFunctionWithTangents(BY, vY.outTangent.scale(KY), oY, qY.inTangent.scale(KY), eY) : this.vector2InterpolateFunction(BY, oY, eY);
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return YY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return YY.add((QY.offsetValue || pY).scale(QY.repeatCount))
+            }
+            break
+          }
+          case FY.ANIMATIONTYPE_SIZE:
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return this.sizeInterpolateFunction(BY, oY, eY);
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return this.sizeInterpolateFunction(BY, oY, eY).add((QY.offsetValue || ZY).scale(QY.repeatCount))
             }
             break;
-          case Cp.ANIMATIONTYPE_COLOR3: {
-            const pp = ip ? this.color3InterpolateFunctionWithTangents(Dp, zp.outTangent.scale(Up), qp, Op.inTangent.scale(Up), rp) : this.color3InterpolateFunction(Dp, qp, rp);
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return pp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return pp.add((op.offsetValue || bp).scale(op.repeatCount))
+          case FY.ANIMATIONTYPE_COLOR3: {
+            const YY = xY ? this.color3InterpolateFunctionWithTangents(BY, vY.outTangent.scale(KY), oY, qY.inTangent.scale(KY), eY) : this.color3InterpolateFunction(BY, oY, eY);
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return YY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return YY.add((QY.offsetValue || fY).scale(QY.repeatCount))
             }
             break
           }
-          case Cp.ANIMATIONTYPE_COLOR4: {
-            const pp = ip ? this.color4InterpolateFunctionWithTangents(Dp, zp.outTangent.scale(Up), qp, Op.inTangent.scale(Up), rp) : this.color4InterpolateFunction(Dp, qp, rp);
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return pp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return pp.add((op.offsetValue || jp).scale(op.repeatCount))
+          case FY.ANIMATIONTYPE_COLOR4: {
+            const YY = xY ? this.color4InterpolateFunctionWithTangents(BY, vY.outTangent.scale(KY), oY, qY.inTangent.scale(KY), eY) : this.color4InterpolateFunction(BY, oY, eY);
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return YY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return YY.add((QY.offsetValue || CY).scale(QY.repeatCount))
             }
             break
           }
-          case Cp.ANIMATIONTYPE_MATRIX:
-            switch (op.fz) {
-              case Cp.ANIMATIONLOOPMODE_CYCLE:
-              case Cp.ANIMATIONLOOPMODE_CONSTANT:
-              case Cp.ANIMATIONLOOPMODE_YOYO:
-                return Cp.AllowMatricesInterpolation ? this.matrixInterpolateFunction(Dp, qp, rp, op.workValue) : Dp;
-              case Cp.ANIMATIONLOOPMODE_RELATIVE:
-              case Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
-                return Dp
+          case FY.ANIMATIONTYPE_MATRIX:
+            switch (QY.tv) {
+              case FY.ANIMATIONLOOPMODE_CYCLE:
+              case FY.ANIMATIONLOOPMODE_CONSTANT:
+              case FY.ANIMATIONLOOPMODE_YOYO:
+                return FY.AllowMatricesInterpolation ? this.matrixInterpolateFunction(BY, oY, eY, QY.workValue) : BY;
+              case FY.ANIMATIONLOOPMODE_RELATIVE:
+              case FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT:
+                return BY
             }
         }
         return 0
       }
-      matrixInterpolateFunction(pp, op, gp, Tp) {
-        return Cp.AllowMatrixDecomposeForInterpolation ? Tp ? (Zp.c.DecomposeLerpToRef(pp, op, gp, Tp), Tp) : Zp.c.DecomposeLerp(pp, op, gp) : Tp ? (Zp.c.LerpToRef(pp, op, gp, Tp), Tp) : Zp.c.Lerp(pp, op, gp)
+      matrixInterpolateFunction(YY, QY, bY, HY) {
+        return FY.AllowMatrixDecomposeForInterpolation ? HY ? (lY.d.DecomposeLerpToRef(YY, QY, bY, HY), HY) : lY.d.DecomposeLerp(YY, QY, bY) : HY ? (lY.d.LerpToRef(YY, QY, bY, HY), HY) : lY.d.Lerp(YY, QY, bY)
       }
       clone() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const op = new Cp(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.fz);
-        if (op.enableBlending = this.enableBlending, op.blendingSpeed = this.blendingSpeed, this._keys && op.setKeys(this._keys, !1, pp), this._ranges) {
-          op._ranges = {};
-          for (const pp in this._ranges) {
-            const gp = this._ranges[pp];
-            gp && (op._ranges[pp] = gp.clone())
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const QY = new FY(this.name, this.targetPropertyPath.join("."), this.framePerSecond, this.dataType, this.tv);
+        if (QY.enableBlending = this.enableBlending, QY.blendingSpeed = this.blendingSpeed, this._keys && QY.setKeys(this._keys, !1, YY), this._ranges) {
+          QY._ranges = {};
+          for (const YY in this._ranges) {
+            const bY = this._ranges[YY];
+            bY && (QY._ranges[YY] = bY.clone())
           }
         }
-        return op
+        return QY
       }
-      setKeys(pp) {
-        let op = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = pp;
-        else if (this._keys = pp.slice(0), op)
-          for (let gp = 0; gp < this._keys.length; gp++) {
-            const pp = this._keys[gp];
-            this._keys[gp] = {
-              frame: pp.frame,
-              value: pp.value.clone ? pp.value.clone() : pp.value,
-              inTangent: pp.inTangent && pp.inTangent.clone ? pp.inTangent.clone() : pp.inTangent,
-              outTangent: pp.outTangent && pp.outTangent.clone ? pp.outTangent.clone() : pp.outTangent,
-              interpolation: pp.interpolation,
-              lockedTangent: pp.lockedTangent,
-              easingFunction: pp.easingFunction
+      setKeys(YY) {
+        let QY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) this._keys = YY;
+        else if (this._keys = YY.slice(0), QY)
+          for (let bY = 0; bY < this._keys.length; bY++) {
+            const YY = this._keys[bY];
+            this._keys[bY] = {
+              frame: YY.frame,
+              value: YY.value.clone ? YY.value.clone() : YY.value,
+              inTangent: YY.inTangent && YY.inTangent.clone ? YY.inTangent.clone() : YY.inTangent,
+              outTangent: YY.outTangent && YY.outTangent.clone ? YY.outTangent.clone() : YY.outTangent,
+              interpolation: YY.interpolation,
+              lockedTangent: YY.lockedTangent,
+              easingFunction: YY.easingFunction
             }
           }
       }
-      createKeyForFrame(pp) {
-        qp.key = 0;
-        const op = this._interpolate(pp, qp, !0);
-        if (!op) return this._keys[qp.key].frame === pp ? qp.key : qp.key + 1;
-        const gp = {
-          frame: pp,
-          value: op.clone ? op.clone() : op
+      createKeyForFrame(YY) {
+        oY.key = 0;
+        const QY = this._interpolate(YY, oY, !0);
+        if (!QY) return this._keys[oY.key].frame === YY ? oY.key : oY.key + 1;
+        const bY = {
+          frame: YY,
+          value: QY.clone ? QY.clone() : QY
         };
-        return this._keys.splice(qp.key + 1, 0, gp), qp.key + 1
+        return this._keys.splice(oY.key + 1, 0, bY), oY.key + 1
       }
       serialize() {
-        const pp = {};
-        pp.name = this.name, pp.property = this.targetProperty, pp.framePerSecond = this.framePerSecond, pp.dataType = this.dataType, pp.loopBehavior = this.fz, pp.enableBlending = this.enableBlending, pp.blendingSpeed = this.blendingSpeed;
-        const op = this.dataType;
-        pp.keys = [];
-        const gp = this.getKeys();
-        for (let Zp = 0; Zp < gp.length; Zp++) {
-          const Tp = gp[Zp],
-            zp = {};
-          switch (zp.frame = Tp.frame, op) {
-            case Cp.ANIMATIONTYPE_FLOAT:
-              zp.values = [Tp.value], void 0 !== Tp.inTangent && zp.values.push(Tp.inTangent), void 0 !== Tp.outTangent && (void 0 === Tp.inTangent && zp.values.push(void 0), zp.values.push(Tp.outTangent)), void 0 !== Tp.interpolation && (void 0 === Tp.inTangent && zp.values.push(void 0), void 0 === Tp.outTangent && zp.values.push(void 0), zp.values.push(Tp.interpolation));
+        const YY = {};
+        YY.name = this.name, YY.property = this.targetProperty, YY.framePerSecond = this.framePerSecond, YY.dataType = this.dataType, YY.loopBehavior = this.tv, YY.enableBlending = this.enableBlending, YY.blendingSpeed = this.blendingSpeed;
+        const QY = this.dataType;
+        YY.keys = [];
+        const bY = this.getKeys();
+        for (let lY = 0; lY < bY.length; lY++) {
+          const HY = bY[lY],
+            vY = {};
+          switch (vY.frame = HY.frame, QY) {
+            case FY.ANIMATIONTYPE_FLOAT:
+              vY.values = [HY.value], void 0 !== HY.inTangent && vY.values.push(HY.inTangent), void 0 !== HY.outTangent && (void 0 === HY.inTangent && vY.values.push(void 0), vY.values.push(HY.outTangent)), void 0 !== HY.interpolation && (void 0 === HY.inTangent && vY.values.push(void 0), void 0 === HY.outTangent && vY.values.push(void 0), vY.values.push(HY.interpolation));
               break;
-            case Cp.ANIMATIONTYPE_QUATERNION:
-            case Cp.ANIMATIONTYPE_MATRIX:
-            case Cp.ANIMATIONTYPE_VECTOR3:
-            case Cp.ANIMATIONTYPE_COLOR3:
-            case Cp.ANIMATIONTYPE_COLOR4:
-              zp.values = Tp.value.Dgp(), void 0 != Tp.inTangent && zp.values.push(Tp.inTangent.Dgp()), void 0 != Tp.outTangent && (void 0 === Tp.inTangent && zp.values.push(void 0), zp.values.push(Tp.outTangent.Dgp())), void 0 !== Tp.interpolation && (void 0 === Tp.inTangent && zp.values.push(void 0), void 0 === Tp.outTangent && zp.values.push(void 0), zp.values.push(Tp.interpolation))
+            case FY.ANIMATIONTYPE_QUATERNION:
+            case FY.ANIMATIONTYPE_MATRIX:
+            case FY.ANIMATIONTYPE_VECTOR3:
+            case FY.ANIMATIONTYPE_COLOR3:
+            case FY.ANIMATIONTYPE_COLOR4:
+              vY.values = HY.value.nbY(), void 0 != HY.inTangent && vY.values.push(HY.inTangent.nbY()), void 0 != HY.outTangent && (void 0 === HY.inTangent && vY.values.push(void 0), vY.values.push(HY.outTangent.nbY())), void 0 !== HY.interpolation && (void 0 === HY.inTangent && vY.values.push(void 0), void 0 === HY.outTangent && vY.values.push(void 0), vY.values.push(HY.interpolation))
           }
-          pp.keys.push(zp)
+          YY.keys.push(vY)
         }
-        pp.tl = [];
-        for (const Zp in this._ranges) {
-          const op = this._ranges[Zp];
-          if (!op) continue;
-          const gp = {};
-          gp.name = Zp, gp.from = op.from, gp.to = op.to, pp.tl.push(gp)
+        YY.TZ = [];
+        for (const lY in this._ranges) {
+          const QY = this._ranges[lY];
+          if (!QY) continue;
+          const bY = {};
+          bY.name = lY, bY.from = QY.from, bY.to = QY.to, YY.TZ.push(bY)
         }
-        return pp
+        return YY
       }
-      static _UniversalLerp(pp, op, gp) {
-        const Zp = pp.constructor;
-        return Zp.Lerp ? Zp.Lerp(pp, op, gp) : Zp.Slerp ? Zp.Slerp(pp, op, gp) : pp.toFixed ? pp * (1 - gp) + gp * op : op
+      static _UniversalLerp(YY, QY, bY) {
+        const lY = YY.constructor;
+        return lY.Lerp ? lY.Lerp(YY, QY, bY) : lY.Slerp ? lY.Slerp(YY, QY, bY) : YY.toFixed ? YY * (1 - bY) + bY * QY : QY
       }
     }
-    Cp._UniqueIdGenerator = 0, Cp.AllowMatricesInterpolation = !1, Cp.AllowMatrixDecomposeForInterpolation = !0, Cp.InheritOriginalValueFromActiveAnimations = !1, Cp.SnippetUrl = "https://snippet.babylonjs.com", Cp.ANIMATIONTYPE_FLOAT = 0, Cp.ANIMATIONTYPE_VECTOR3 = 1, Cp.ANIMATIONTYPE_QUATERNION = 2, Cp.ANIMATIONTYPE_MATRIX = 3, Cp.ANIMATIONTYPE_COLOR3 = 4, Cp.ANIMATIONTYPE_COLOR4 = 7, Cp.ANIMATIONTYPE_VECTOR2 = 5, Cp.ANIMATIONTYPE_SIZE = 6, Cp.ANIMATIONLOOPMODE_RELATIVE = 0, Cp.ANIMATIONLOOPMODE_CYCLE = 1, Cp.ANIMATIONLOOPMODE_CONSTANT = 2, Cp.ANIMATIONLOOPMODE_YOYO = 4, Cp.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5
+    FY._UniqueIdGenerator = 0, FY.AllowMatricesInterpolation = !1, FY.AllowMatrixDecomposeForInterpolation = !0, FY.InheritOriginalValueFromActiveAnimations = !1, FY.SnippetUrl = "https://snippet.babylonjs.com", FY.ANIMATIONTYPE_FLOAT = 0, FY.ANIMATIONTYPE_VECTOR3 = 1, FY.ANIMATIONTYPE_QUATERNION = 2, FY.ANIMATIONTYPE_MATRIX = 3, FY.ANIMATIONTYPE_COLOR3 = 4, FY.ANIMATIONTYPE_COLOR4 = 7, FY.ANIMATIONTYPE_VECTOR2 = 5, FY.ANIMATIONTYPE_SIZE = 6, FY.ANIMATIONLOOPMODE_RELATIVE = 0, FY.ANIMATIONLOOPMODE_CYCLE = 1, FY.ANIMATIONLOOPMODE_CONSTANT = 2, FY.ANIMATIONLOOPMODE_YOYO = 4, FY.ANIMATIONLOOPMODE_RELATIVE_FROM_CURRENT = 5
   },
-  44516: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp.d,
-      f: () => Zp.i
+  44764: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.c,
+      g: () => lY.l
     });
-    var Zp = gp(42482);
-    (0, Zp.e)()
+    var lY = bY(42751);
+    (0, lY.g)()
   },
-  43555: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Hp
+  43811: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => NY
     });
-    var Zp, Tp = gp(42356),
-      zp = gp(42358),
-      Op = gp(42143),
-      Dp = gp(42311),
-      ap = gp(42337),
-      Bp = gp(42581),
-      Ip = gp(42751),
-      lp = gp(42518),
-      bp = gp(42213),
-      jp = gp(42319);
-    class qp {
+    var lY, HY = bY(42610),
+      vY = bY(42618),
+      qY = bY(42421),
+      BY = bY(42582),
+      VY = bY(42597),
+      yY = bY(42849),
+      pY = bY(43003),
+      ZY = bY(42792),
+      fY = bY(42502),
+      CY = bY(42584);
+    class oY {
       constructor() {
         this._zoomStopsAnimation = !1, this._idleRotationSpeed = .05, this._idleRotationWaitTime = 2e3, this._idleRotationSpinupTime = 2e3, this.targetAlpha = null, this._attachedCamera = null, this._isPointerDown = !1, this._lastFrameTime = null, this._lastInteractionTime = -1 / 0, this._cameraRotationSpeed = 0, this._lastFrameRadius = 0
       }
       get name() {
         return "AutoRotation"
       }
-      set zoomStopsAnimation(pp) {
-        this._zoomStopsAnimation = pp
+      set zoomStopsAnimation(YY) {
+        this._zoomStopsAnimation = YY
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set idleRotationSpeed(pp) {
-        this._idleRotationSpeed = pp
+      set idleRotationSpeed(YY) {
+        this._idleRotationSpeed = YY
       }
       get idleRotationSpeed() {
         return this._idleRotationSpeed
       }
-      set idleRotationWaitTime(pp) {
-        this._idleRotationWaitTime = pp
+      set idleRotationWaitTime(YY) {
+        this._idleRotationWaitTime = YY
       }
       get idleRotationWaitTime() {
         return this._idleRotationWaitTime
       }
-      set idleRotationSpinupTime(pp) {
-        this._idleRotationSpinupTime = pp
+      set idleRotationSpinupTime(YY) {
+        this._idleRotationSpinupTime = YY
       }
       get idleRotationSpinupTime() {
         return this._idleRotationSpinupTime
@@ -2188,76 +2188,76 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(pp) {
-        this._attachedCamera = pp;
-        const op = this._attachedCamera.rK();
-        this._onPrePointerObservableObserver = op.onPrePointerObservable.add((pp => {
-          pp.type !== lp.b.POINTERDOWN ? pp.type === lp.b.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onAfterCheckInputsObserver = pp.onAfterCheckInputsObservable.add((() => {
+      attach(YY) {
+        this._attachedCamera = YY;
+        const QY = this._attachedCamera.F_();
+        this._onPrePointerObservableObserver = QY.onPrePointerObservable.add((YY => {
+          YY.type !== ZY.c.POINTERDOWN ? YY.type === ZY.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onAfterCheckInputsObserver = YY.onAfterCheckInputsObservable.add((() => {
           if (this._reachTargetAlpha()) return;
-          const pp = bp.c.Now;
-          let op = 0;
-          null != this._lastFrameTime && (op = pp - this._lastFrameTime), this._lastFrameTime = pp, this._applyUserInteraction();
-          const gp = pp - this._lastInteractionTime - this._idleRotationWaitTime,
-            Zp = Math.max(Math.min(gp / this._idleRotationSpinupTime, 1), 0);
-          this._cameraRotationSpeed = this._idleRotationSpeed * Zp, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (op / 1e3))
+          const YY = fY.e.Now;
+          let QY = 0;
+          null != this._lastFrameTime && (QY = YY - this._lastFrameTime), this._lastFrameTime = YY, this._applyUserInteraction();
+          const bY = YY - this._lastInteractionTime - this._idleRotationWaitTime,
+            lY = Math.max(Math.min(bY / this._idleRotationSpinupTime, 1), 0);
+          this._cameraRotationSpeed = this._idleRotationSpeed * lY, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (QY / 1e3))
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const pp = this._attachedCamera.rK();
-        this._onPrePointerObservableObserver && pp.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
+        const YY = this._attachedCamera.F_();
+        this._onPrePointerObservableObserver && YY.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
       }
-      resetLastInteractionTime(pp) {
-        this._lastInteractionTime = pp ?? bp.c.Now
+      resetLastInteractionTime(YY) {
+        this._lastInteractionTime = YY ?? fY.e.Now
       }
       _reachTargetAlpha() {
-        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < jp.d
+        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < CY.e
       }
       _userIsZooming() {
         return !!this._attachedCamera && 0 !== this._attachedCamera.inertialRadiusOffset
       }
       _shouldAnimationStopForInteraction() {
         if (!this._attachedCamera) return !1;
-        let pp = !1;
-        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (pp = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? pp : this._userIsZooming()
+        let YY = !1;
+        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (YY = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? YY : this._userIsZooming()
       }
       _applyUserInteraction() {
-        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = bp.c.Now)
+        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = fY.e.Now)
       }
       _userIsMoving() {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
-    }! function(pp) {
-      pp[pp.CW = 0] = "CW", pp[pp.CCW = 1] = "CCW"
-    }(Zp || (Zp = {}));
-    class Cp {
+    }! function(YY) {
+      YY[YY.CW = 0] = "CW", YY[YY.CCW = 1] = "CCW"
+    }(lY || (lY = {}));
+    class FY {
       constructor() {
-        this._easingMode = Cp.EASINGMODE_EASEIN
+        this._easingMode = FY.EASINGMODE_EASEIN
       }
-      setEasingMode(pp) {
-        const op = Math.min(Math.max(pp, 0), 2);
-        this._easingMode = op
+      setEasingMode(YY) {
+        const QY = Math.min(Math.max(YY, 0), 2);
+        this._easingMode = QY
       }
       getEasingMode() {
         return this._easingMode
       }
-      easeInCore(pp) {
+      easeInCore(YY) {
         throw new Error("You must implement this method")
       }
-      ease(pp) {
+      ease(YY) {
         switch (this._easingMode) {
-          case Cp.EASINGMODE_EASEIN:
-            return this.easeInCore(pp);
-          case Cp.EASINGMODE_EASEOUT:
-            return 1 - this.easeInCore(1 - pp)
+          case FY.EASINGMODE_EASEIN:
+            return this.easeInCore(YY);
+          case FY.EASINGMODE_EASEOUT:
+            return 1 - this.easeInCore(1 - YY)
         }
-        return pp >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - pp))) + .5 : .5 * this.easeInCore(2 * pp)
+        return YY >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - YY))) + .5 : .5 * this.easeInCore(2 * YY)
       }
     }
-    Cp.EASINGMODE_EASEIN = 0, Cp.EASINGMODE_EASEOUT = 1, Cp.EASINGMODE_EASEINOUT = 2;
-    var ip = gp(43557);
-    class Up {
+    FY.EASINGMODE_EASEIN = 0, FY.EASINGMODE_EASEOUT = 1, FY.EASINGMODE_EASEINOUT = 2;
+    var xY = bY(43816);
+    class KY {
       constructor() {
         this.transitionDuration = 450, this.lowerRadiusTransitionRange = 2, this.upperRadiusTransitionRange = -2, this._autoTransitionRange = !1, this._attachedCamera = null, this._radiusIsAnimating = !1, this._radiusBounceTransition = null, this._animatables = new Array
       }
@@ -2267,37 +2267,37 @@ export const modules = {
       get autoTransitionRange() {
         return this._autoTransitionRange
       }
-      set autoTransitionRange(pp) {
-        if (this._autoTransitionRange === pp) return;
-        this._autoTransitionRange = pp;
-        const op = this._attachedCamera;
-        op && (pp ? this._onMeshTargetChangedObserver = op.onMeshTargetChangedObservable.add((pp => {
-          if (pp && (pp.computeWorldMatrix(!0), pp.sK)) {
-            const op = pp.sK().diagonalLength;
-            this.lowerRadiusTransitionRange = .05 * op, this.upperRadiusTransitionRange = .05 * op
+      set autoTransitionRange(YY) {
+        if (this._autoTransitionRange === YY) return;
+        this._autoTransitionRange = YY;
+        const QY = this._attachedCamera;
+        QY && (YY ? this._onMeshTargetChangedObserver = QY.onMeshTargetChangedObservable.add((YY => {
+          if (YY && (YY.computeWorldMatrix(!0), YY.x_)) {
+            const QY = YY.x_().diagonalLength;
+            this.lowerRadiusTransitionRange = .05 * QY, this.upperRadiusTransitionRange = .05 * QY
           }
-        })) : this._onMeshTargetChangedObserver && op.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
+        })) : this._onMeshTargetChangedObserver && QY.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
       }
       get attachedNode() {
         return this._attachedCamera
       }
       init() {}
-      attach(pp) {
-        this._attachedCamera = pp, this._onAfterCheckInputsObserver = pp.onAfterCheckInputsObservable.add((() => {
+      attach(YY) {
+        this._attachedCamera = YY, this._onAfterCheckInputsObserver = YY.onAfterCheckInputsObservable.add((() => {
           this._attachedCamera && (this._isRadiusAtLimit(this._attachedCamera.lowerRadiusLimit) && this._applyBoundRadiusAnimation(this.lowerRadiusTransitionRange), this._isRadiusAtLimit(this._attachedCamera.upperRadiusLimit) && this._applyBoundRadiusAnimation(this.upperRadiusTransitionRange))
         }))
       }
       detach() {
         this._attachedCamera && (this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null)
       }
-      _isRadiusAtLimit(pp) {
-        return !!this._attachedCamera && (this._attachedCamera.radius === pp && !this._radiusIsAnimating)
+      _isRadiusAtLimit(YY) {
+        return !!this._attachedCamera && (this._attachedCamera.radius === YY && !this._radiusIsAnimating)
       }
-      _applyBoundRadiusAnimation(pp) {
+      _applyBoundRadiusAnimation(YY) {
         if (!this._attachedCamera) return;
-        this._radiusBounceTransition || (Up.EasingFunction.setEasingMode(Up.EasingMode), this._radiusBounceTransition = ip.c.CreateAnimation("radius", ip.c.ANIMATIONTYPE_FLOAT, 60, Up.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
-        const op = ip.c.TransitionTo("radius", this._attachedCamera.radius + pp, this._attachedCamera, this._attachedCamera.rK(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
-        op && this._animatables.push(op)
+        this._radiusBounceTransition || (KY.EasingFunction.setEasingMode(KY.EasingMode), this._radiusBounceTransition = xY.c.CreateAnimation("radius", xY.c.ANIMATIONTYPE_FLOAT, 60, KY.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
+        const QY = xY.c.TransitionTo("radius", this._attachedCamera.radius + YY, this._attachedCamera, this._attachedCamera.F_(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
+        QY && this._animatables.push(QY)
       }
       _clearAnimationLocks() {
         this._radiusIsAnimating = !1, this._attachedCamera && (this._attachedCamera.wheelPrecision = this._cachedWheelPrecision)
@@ -2306,67 +2306,67 @@ export const modules = {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0].onAnimationEnd = null, this._animatables[0].stop(), this._animatables.shift()
       }
     }
-    Up.EasingFunction = new class extends Cp {
+    KY.EasingFunction = new class extends FY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        super(), this.amplitude = pp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        super(), this.amplitude = YY
       }
-      easeInCore(pp) {
-        const op = Math.max(0, this.amplitude);
-        return Math.pow(pp, 3) - pp * op * Math.sin(3.141592653589793 * pp)
+      easeInCore(YY) {
+        const QY = Math.max(0, this.amplitude);
+        return Math.pow(YY, 3) - YY * QY * Math.sin(3.141592653589793 * YY)
       }
-    }(.3), Up.EasingMode = Cp.EASINGMODE_EASEOUT;
-    class rp {
+    }(.3), KY.EasingMode = FY.EASINGMODE_EASEOUT;
+    class eY {
       constructor() {
-        this.onTargetFramingAnimationEndObservable = new Op.d, this._mode = rp.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
+        this.onTargetFramingAnimationEndObservable = new qY.d, this._mode = eY.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
       }
       get name() {
         return "Framing"
       }
-      set mode(pp) {
-        this._mode = pp
+      set mode(YY) {
+        this._mode = YY
       }
       get mode() {
         return this._mode
       }
-      set radiusScale(pp) {
-        this._radiusScale = pp
+      set radiusScale(YY) {
+        this._radiusScale = YY
       }
       get radiusScale() {
         return this._radiusScale
       }
-      set positionScale(pp) {
-        this._positionScale = pp
+      set positionScale(YY) {
+        this._positionScale = YY
       }
       get positionScale() {
         return this._positionScale
       }
-      set defaultElevation(pp) {
-        this._defaultElevation = pp
+      set defaultElevation(YY) {
+        this._defaultElevation = YY
       }
       get defaultElevation() {
         return this._defaultElevation
       }
-      set elevationReturnTime(pp) {
-        this._elevationReturnTime = pp
+      set elevationReturnTime(YY) {
+        this._elevationReturnTime = YY
       }
       get elevationReturnTime() {
         return this._elevationReturnTime
       }
-      set elevationReturnWaitTime(pp) {
-        this._elevationReturnWaitTime = pp
+      set elevationReturnWaitTime(YY) {
+        this._elevationReturnWaitTime = YY
       }
       get elevationReturnWaitTime() {
         return this._elevationReturnWaitTime
       }
-      set zoomStopsAnimation(pp) {
-        this._zoomStopsAnimation = pp
+      set zoomStopsAnimation(YY) {
+        this._zoomStopsAnimation = YY
       }
       get zoomStopsAnimation() {
         return this._zoomStopsAnimation
       }
-      set framingTime(pp) {
-        this._framingTime = pp
+      set framingTime(YY) {
+        this._framingTime = YY
       }
       get framingTime() {
         return this._framingTime
@@ -2375,102 +2375,102 @@ export const modules = {
         return this._attachedCamera
       }
       init() {}
-      attach(pp) {
-        this._attachedCamera = pp;
-        const op = this._attachedCamera.rK();
-        rp.EasingFunction.setEasingMode(rp.EasingMode), this._onPrePointerObservableObserver = op.onPrePointerObservable.add((pp => {
-          pp.type !== lp.b.POINTERDOWN ? pp.type === lp.b.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onMeshTargetChangedObserver = pp.onMeshTargetChangedObservable.add((pp => {
-          pp && pp.sK && this.zoomOnMesh(pp, void 0, (() => {
+      attach(YY) {
+        this._attachedCamera = YY;
+        const QY = this._attachedCamera.F_();
+        eY.EasingFunction.setEasingMode(eY.EasingMode), this._onPrePointerObservableObserver = QY.onPrePointerObservable.add((YY => {
+          YY.type !== ZY.c.POINTERDOWN ? YY.type === ZY.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
+        })), this._onMeshTargetChangedObserver = YY.onMeshTargetChangedObservable.add((YY => {
+          YY && YY.x_ && this.zoomOnMesh(YY, void 0, (() => {
             this.onTargetFramingAnimationEndObservable.notifyObservers()
           }))
-        })), this._onAfterCheckInputsObserver = pp.onAfterCheckInputsObservable.add((() => {
+        })), this._onAfterCheckInputsObserver = YY.onAfterCheckInputsObservable.add((() => {
           this._applyUserInteraction(), this._maintainCameraAboveGround()
         }))
       }
       detach() {
         if (!this._attachedCamera) return;
-        const pp = this._attachedCamera.rK();
-        this._onPrePointerObservableObserver && pp.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
+        const YY = this._attachedCamera.F_();
+        this._onPrePointerObservableObserver && YY.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
       }
-      zoomOnMesh(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        pp.computeWorldMatrix(!0);
-        const Zp = pp.sK().boundingBox;
-        this.zoomOnBoundingInfo(Zp.minimumWorld, Zp.maximumWorld, op, gp)
+      zoomOnMesh(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        YY.computeWorldMatrix(!0);
+        const lY = YY.x_().boundingBox;
+        this.zoomOnBoundingInfo(lY.minimumWorld, lY.maximumWorld, QY, bY)
       }
-      zoomOnMeshHierarchy(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        pp.computeWorldMatrix(!0);
-        const Zp = pp.getHierarchyBoundingVectors(!0);
-        this.zoomOnBoundingInfo(Zp.min, Zp.max, op, gp)
+      zoomOnMeshHierarchy(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        YY.computeWorldMatrix(!0);
+        const lY = YY.getHierarchyBoundingVectors(!0);
+        this.zoomOnBoundingInfo(lY.min, lY.max, QY, bY)
       }
-      zoomOnMeshesHierarchy(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const Zp = new Dp.r(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          Tp = new Dp.r(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        for (let zp = 0; zp < pp.length; zp++) {
-          const op = pp[zp].getHierarchyBoundingVectors(!0);
-          Dp.r.CheckExtends(op.min, Zp, Tp), Dp.r.CheckExtends(op.max, Zp, Tp)
+      zoomOnMeshesHierarchy(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const lY = new BY.l(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
+          HY = new BY.l(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
+        for (let vY = 0; vY < YY.length; vY++) {
+          const QY = YY[vY].getHierarchyBoundingVectors(!0);
+          BY.l.CheckExtends(QY.min, lY, HY), BY.l.CheckExtends(QY.max, lY, HY)
         }
-        this.zoomOnBoundingInfo(Zp, Tp, op, gp)
+        this.zoomOnBoundingInfo(lY, HY, QY, bY)
       }
-      zoomOnBoundingInfo(pp, op) {
-        let gp, Zp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      zoomOnBoundingInfo(YY, QY) {
+        let bY, lY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
         if (!this._attachedCamera) return !1;
-        const zp = pp.y,
-          Op = zp + (op.y - zp) * this._positionScale,
-          ap = op.subtract(pp).scale(.5);
-        if (!isFinite(Op)) return !1;
-        if (Zp) gp = new Dp.r(0, Op, 0);
+        const vY = YY.y,
+          qY = vY + (QY.y - vY) * this._positionScale,
+          VY = QY.subtract(YY).scale(.5);
+        if (!isFinite(qY)) return !1;
+        if (lY) bY = new BY.l(0, qY, 0);
         else {
-          const op = pp.add(ap);
-          gp = new Dp.r(op.x, Op, op.z)
+          const QY = YY.add(VY);
+          bY = new BY.l(QY.x, qY, QY.z)
         }
-        this._vectorTransition || (this._vectorTransition = ip.c.CreateAnimation("target", ip.c.ANIMATIONTYPE_VECTOR3, 60, rp.EasingFunction)), this._betaIsAnimating = !0;
-        let Bp = ip.c.TransitionTo("target", gp, this._attachedCamera, this._attachedCamera.rK(), 60, this._vectorTransition, this._framingTime);
-        Bp && this._animatables.push(Bp);
-        let Ip = 0;
-        if (this._mode === rp.FitFrustumSidesMode) {
-          const gp = this._calculateLowerRadiusFromModelBoundingSphere(pp, op);
-          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = ap.length() + this._attachedCamera.minZ), Ip = gp
-        } else this._mode === rp.IgnoreBoundsSizeMode && (Ip = this._calculateLowerRadiusFromModelBoundingSphere(pp, op), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
+        this._vectorTransition || (this._vectorTransition = xY.c.CreateAnimation("target", xY.c.ANIMATIONTYPE_VECTOR3, 60, eY.EasingFunction)), this._betaIsAnimating = !0;
+        let yY = xY.c.TransitionTo("target", bY, this._attachedCamera, this._attachedCamera.F_(), 60, this._vectorTransition, this._framingTime);
+        yY && this._animatables.push(yY);
+        let pY = 0;
+        if (this._mode === eY.FitFrustumSidesMode) {
+          const bY = this._calculateLowerRadiusFromModelBoundingSphere(YY, QY);
+          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = VY.length() + this._attachedCamera.minZ), pY = bY
+        } else this._mode === eY.IgnoreBoundsSizeMode && (pY = this._calculateLowerRadiusFromModelBoundingSphere(YY, QY), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
         if (this.autoCorrectCameraLimitsAndSensibility) {
-          const gp = op.subtract(pp).length();
-          this._attachedCamera.panningSensibility = 5e3 / gp, this._attachedCamera.wheelPrecision = 100 / Ip
+          const bY = QY.subtract(YY).length();
+          this._attachedCamera.panningSensibility = 5e3 / bY, this._attachedCamera.wheelPrecision = 100 / pY
         }
-        return this._radiusTransition || (this._radiusTransition = ip.c.CreateAnimation("radius", ip.c.ANIMATIONTYPE_FLOAT, 60, rp.EasingFunction)), Bp = ip.c.TransitionTo("radius", Ip, this._attachedCamera, this._attachedCamera.rK(), 60, this._radiusTransition, this._framingTime, (() => {
-          this.stopAllAnimations(), Tp && Tp(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
-        })), Bp && this._animatables.push(Bp), !0
+        return this._radiusTransition || (this._radiusTransition = xY.c.CreateAnimation("radius", xY.c.ANIMATIONTYPE_FLOAT, 60, eY.EasingFunction)), yY = xY.c.TransitionTo("radius", pY, this._attachedCamera, this._attachedCamera.F_(), 60, this._radiusTransition, this._framingTime, (() => {
+          this.stopAllAnimations(), HY && HY(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
+        })), yY && this._animatables.push(yY), !0
       }
-      _calculateLowerRadiusFromModelBoundingSphere(pp, op) {
-        const gp = this._attachedCamera;
-        if (!gp) return 0;
-        let Zp = gp._calculateLowerRadiusFromModelBoundingSphere(pp, op, this._radiusScale);
-        return gp.lowerRadiusLimit && this._mode === rp.IgnoreBoundsSizeMode && (Zp = Zp < gp.lowerRadiusLimit ? gp.lowerRadiusLimit : Zp), gp.upperRadiusLimit && (Zp = Zp > gp.upperRadiusLimit ? gp.upperRadiusLimit : Zp), Zp
+      _calculateLowerRadiusFromModelBoundingSphere(YY, QY) {
+        const bY = this._attachedCamera;
+        if (!bY) return 0;
+        let lY = bY._calculateLowerRadiusFromModelBoundingSphere(YY, QY, this._radiusScale);
+        return bY.lowerRadiusLimit && this._mode === eY.IgnoreBoundsSizeMode && (lY = lY < bY.lowerRadiusLimit ? bY.lowerRadiusLimit : lY), bY.upperRadiusLimit && (lY = lY > bY.upperRadiusLimit ? bY.upperRadiusLimit : lY), lY
       }
       _maintainCameraAboveGround() {
         if (this._elevationReturnTime < 0) return;
-        const pp = bp.c.Now - this._lastInteractionTime,
-          op = .5 * Math.PI - this._defaultElevation,
-          gp = .5 * Math.PI;
-        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > gp && pp >= this._elevationReturnWaitTime) {
-          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = ip.c.CreateAnimation("beta", ip.c.ANIMATIONTYPE_FLOAT, 60, rp.EasingFunction));
-          const pp = ip.c.TransitionTo("beta", op, this._attachedCamera, this._attachedCamera.rK(), 60, this._betaTransition, this._elevationReturnTime, (() => {
+        const YY = fY.e.Now - this._lastInteractionTime,
+          QY = .5 * Math.PI - this._defaultElevation,
+          bY = .5 * Math.PI;
+        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > bY && YY >= this._elevationReturnWaitTime) {
+          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = xY.c.CreateAnimation("beta", xY.c.ANIMATIONTYPE_FLOAT, 60, eY.EasingFunction));
+          const YY = xY.c.TransitionTo("beta", QY, this._attachedCamera, this._attachedCamera.F_(), 60, this._betaTransition, this._elevationReturnTime, (() => {
             this._clearAnimationLocks(), this.stopAllAnimations()
           }));
-          pp && this._animatables.push(pp)
+          YY && this._animatables.push(YY)
         }
       }
       _clearAnimationLocks() {
         this._betaIsAnimating = !1
       }
       _applyUserInteraction() {
-        this.isUserIsMoving && (this._lastInteractionTime = bp.c.Now, this.stopAllAnimations(), this._clearAnimationLocks())
+        this.isUserIsMoving && (this._lastInteractionTime = fY.e.Now, this.stopAllAnimations(), this._clearAnimationLocks())
       }
       stopAllAnimations() {
         for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0] && (this._animatables[0].onAnimationEnd = null, this._animatables[0].stop()), this._animatables.shift()
@@ -2479,115 +2479,115 @@ export const modules = {
         return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
       }
     }
-    rp.EasingFunction = new class extends Cp {
+    eY.EasingFunction = new class extends FY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
-        super(), this.exponent = pp
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
+        super(), this.exponent = YY
       }
-      easeInCore(pp) {
-        return this.exponent <= 0 ? pp : (Math.exp(this.exponent * pp) - 1) / (Math.exp(this.exponent) - 1)
+      easeInCore(YY) {
+        return this.exponent <= 0 ? YY : (Math.exp(this.exponent * YY) - 1) / (Math.exp(this.exponent) - 1)
       }
-    }, rp.EasingMode = Cp.EASINGMODE_EASEINOUT, rp.IgnoreBoundsSizeMode = 0, rp.FitFrustumSidesMode = 1;
-    var dp = gp(42576),
-      Vp = gp(42569),
-      vp = gp(42617),
-      Sp = gp(42436);
-    let Rp = (() => {
-        var pp;
-        let op, gp = [],
-          Zp = [];
-        return pp = class {
+    }, eY.EasingMode = FY.EASINGMODE_EASEINOUT, eY.IgnoreBoundsSizeMode = 0, eY.FitFrustumSidesMode = 1;
+    var DY = bY(42843),
+      GY = bY(42839),
+      AY = bY(42871),
+      LY = bY(42706);
+    let mY = (() => {
+        var YY;
+        let QY, bY = [],
+          lY = [];
+        return YY = class {
           constructor() {
-            this._currentMousePointerIdDown = -1, this.buttons = (0, Tp.n)(this, gp, [0, 1, 2]), this._pointerInput = (0, Tp.n)(this, Zp)
+            this._currentMousePointerIdDown = -1, this.buttons = (0, HY.l)(this, bY, [0, 1, 2]), this._pointerInput = (0, HY.l)(this, lY)
           }
-          attachControl(pp) {
-            pp = Sp.f.BackCompatCameraNoPreventDefault(arguments);
-            const op = this.camera.kU(),
-              gp = op.getInputElement();
-            let Zp = 0,
-              Tp = null;
-            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = zp => {
-              const Op = zp.event,
-                Dp = "touch" === Op.pointerType;
-              if (zp.type !== lp.b.POINTERMOVE && -1 === this.buttons.indexOf(Op.button)) return;
-              const ap = Op.target;
-              if (this._altKey = Op.altKey, this._ctrlKey = Op.ctrlKey, this._metaKey = Op.metaKey, this._shiftKey = Op.shiftKey, this._buttonsPressed = Op.buttons, op.isPointerLock) {
-                const pp = Op.movementX,
-                  op = Op.movementY;
-                this.onTouch(null, pp, op), this._pointA = null, this._pointB = null
+          attachControl(YY) {
+            YY = LY.f.BackCompatCameraNoPreventDefault(arguments);
+            const QY = this.camera.GK(),
+              bY = QY.getInputElement();
+            let lY = 0,
+              HY = null;
+            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = vY => {
+              const qY = vY.event,
+                BY = "touch" === qY.pointerType;
+              if (vY.type !== ZY.c.POINTERMOVE && -1 === this.buttons.indexOf(qY.button)) return;
+              const VY = qY.target;
+              if (this._altKey = qY.altKey, this._ctrlKey = qY.ctrlKey, this._metaKey = qY.metaKey, this._shiftKey = qY.shiftKey, this._buttonsPressed = qY.buttons, QY.isPointerLock) {
+                const YY = qY.movementX,
+                  QY = qY.movementY;
+                this.onTouch(null, YY, QY), this._pointA = null, this._pointB = null
               } else {
-                if (zp.type !== lp.b.POINTERDOWN && zp.type !== lp.b.POINTERDOUBLETAP && Dp && this._pointA?.pointerId !== Op.pointerId && this._pointB?.pointerId !== Op.pointerId) return;
-                if (zp.type !== lp.b.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !Dp)
-                  if (zp.type === lp.b.POINTERDOUBLETAP) this.onDoubleTap(Op.pointerType, Op);
-                  else if (zp.type !== lp.b.POINTERUP || this._currentMousePointerIdDown !== Op.pointerId && !Dp) {
-                  if (zp.type === lp.b.POINTERMOVE)
-                    if (pp || Op.preventDefault(), this._pointA && null === this._pointB) {
-                      const pp = Op.clientX - this._pointA.x,
-                        op = Op.clientY - this._pointA.y;
-                      this._pointA.x = Op.clientX, this._pointA.y = Op.clientY, this.onTouch(this._pointA, pp, op)
+                if (vY.type !== ZY.c.POINTERDOWN && vY.type !== ZY.c.POINTERDOUBLETAP && BY && this._pointA?.pointerId !== qY.pointerId && this._pointB?.pointerId !== qY.pointerId) return;
+                if (vY.type !== ZY.c.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !BY)
+                  if (vY.type === ZY.c.POINTERDOUBLETAP) this.onDoubleTap(qY.pointerType, qY);
+                  else if (vY.type !== ZY.c.POINTERUP || this._currentMousePointerIdDown !== qY.pointerId && !BY) {
+                  if (vY.type === ZY.c.POINTERMOVE)
+                    if (YY || qY.preventDefault(), this._pointA && null === this._pointB) {
+                      const YY = qY.clientX - this._pointA.x,
+                        QY = qY.clientY - this._pointA.y;
+                      this._pointA.x = qY.clientX, this._pointA.y = qY.clientY, this.onTouch(this._pointA, YY, QY)
                     } else if (this._pointA && this._pointB) {
-                    const pp = this._pointA.pointerId === Op.pointerId ? this._pointA : this._pointB;
-                    pp.x = Op.clientX, pp.y = Op.clientY;
-                    const op = this._pointA.x - this._pointB.x,
-                      gp = this._pointA.y - this._pointB.y,
-                      Dp = op * op + gp * gp,
-                      ap = {
+                    const YY = this._pointA.pointerId === qY.pointerId ? this._pointA : this._pointB;
+                    YY.x = qY.clientX, YY.y = qY.clientY;
+                    const QY = this._pointA.x - this._pointB.x,
+                      bY = this._pointA.y - this._pointB.y,
+                      BY = QY * QY + bY * bY,
+                      VY = {
                         x: (this._pointA.x + this._pointB.x) / 2,
                         y: (this._pointA.y + this._pointB.y) / 2,
-                        pointerId: Op.pointerId,
-                        type: zp.type
+                        pointerId: qY.pointerId,
+                        type: vY.type
                       };
-                    this.onMultiTouch(this._pointA, this._pointB, Zp, Dp, Tp, ap), Tp = ap, Zp = Dp
+                    this.onMultiTouch(this._pointA, this._pointB, lY, BY, HY, VY), HY = VY, lY = BY
                   }
                 } else {
                   try {
-                    ap?.releasePointerCapture(Op.pointerId)
-                  } catch (Bp) {}
-                  Dp || (this._pointB = null), op._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == Op.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == Op.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== Zp || Tp) && (this.onMultiTouch(this._pointA, this._pointB, Zp, 0, Tp, null), Zp = 0, Tp = null), this._currentMousePointerIdDown = -1, this.onButtonUp(Op), pp || Op.preventDefault()
+                    VY?.releasePointerCapture(qY.pointerId)
+                  } catch (yY) {}
+                  BY || (this._pointB = null), QY._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == qY.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == qY.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== lY || HY) && (this.onMultiTouch(this._pointA, this._pointB, lY, 0, HY, null), lY = 0, HY = null), this._currentMousePointerIdDown = -1, this.onButtonUp(qY), YY || qY.preventDefault()
                 } else {
                   try {
-                    ap?.setPointerCapture(Op.pointerId)
-                  } catch (Bp) {}
+                    VY?.setPointerCapture(qY.pointerId)
+                  } catch (yY) {}
                   if (null === this._pointA) this._pointA = {
-                    x: Op.clientX,
-                    y: Op.clientY,
-                    pointerId: Op.pointerId,
-                    type: Op.pointerType,
-                    button: Op.button
+                    x: qY.clientX,
+                    y: qY.clientY,
+                    pointerId: qY.pointerId,
+                    type: qY.pointerType,
+                    button: qY.button
                   };
                   else {
                     if (null !== this._pointB) return;
                     this._pointB = {
-                      x: Op.clientX,
-                      y: Op.clientY,
-                      pointerId: Op.pointerId,
-                      type: Op.pointerType,
-                      button: Op.button
+                      x: qY.clientX,
+                      y: qY.clientY,
+                      pointerId: qY.pointerId,
+                      type: qY.pointerType,
+                      button: qY.button
                     }
-                  } - 1 !== this._currentMousePointerIdDown || Dp || (this._currentMousePointerIdDown = Op.pointerId), this.onButtonDown(Op), pp || (Op.preventDefault(), gp && gp.focus())
+                  } - 1 !== this._currentMousePointerIdDown || BY || (this._currentMousePointerIdDown = qY.pointerId), this.onButtonDown(qY), YY || (qY.preventDefault(), bY && bY.focus())
                 }
               }
-            }, this._observer = this.camera.rK()._inputManager._addCameraPointerObserver(this._pointerInput, lp.b.POINTERDOWN | lp.b.POINTERUP | lp.b.POINTERMOVE | lp.b.POINTERDOUBLETAP), this._onLostFocus = () => {
-              this._pointA = this._pointB = null, Zp = 0, Tp = null, this.onLostFocus()
-            }, this._contextMenuBind = pp => this.onContextMenu(pp), gp && gp.addEventListener("contextmenu", this._contextMenuBind, !1);
-            const zp = this.camera.rK().kU().getHostWindow();
-            zp && Sp.f.RegisterTopRootEvents(zp, [{
+            }, this._observer = this.camera.F_()._inputManager._addCameraPointerObserver(this._pointerInput, ZY.c.POINTERDOWN | ZY.c.POINTERUP | ZY.c.POINTERMOVE | ZY.c.POINTERDOUBLETAP), this._onLostFocus = () => {
+              this._pointA = this._pointB = null, lY = 0, HY = null, this.onLostFocus()
+            }, this._contextMenuBind = YY => this.onContextMenu(YY), bY && bY.addEventListener("contextmenu", this._contextMenuBind, !1);
+            const vY = this.camera.F_().GK().getHostWindow();
+            vY && LY.f.RegisterTopRootEvents(vY, [{
               name: "blur",
               handler: this._onLostFocus
             }])
           }
           detachControl() {
             if (this._onLostFocus) {
-              const pp = this.camera.rK().kU().getHostWindow();
-              pp && Sp.f.UnregisterTopRootEvents(pp, [{
+              const YY = this.camera.F_().GK().getHostWindow();
+              YY && LY.f.UnregisterTopRootEvents(YY, [{
                 name: "blur",
                 handler: this._onLostFocus
               }])
             }
             if (this._observer) {
-              if (this.camera.rK()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
-                const pp = this.camera.rK().kU().getInputElement();
-                pp && pp.removeEventListener("contextmenu", this._contextMenuBind)
+              if (this.camera.F_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
+                const YY = this.camera.F_().GK().getInputElement();
+                YY && YY.removeEventListener("contextmenu", this._contextMenuBind)
               }
               this._onLostFocus = null
             }
@@ -2599,131 +2599,131 @@ export const modules = {
           getSimpleName() {
             return "pointers"
           }
-          onDoubleTap(pp, op) {}
-          onTouch(pp, op, gp) {}
-          onMultiTouch(pp, op, gp, Zp, Tp, zp) {}
-          onContextMenu(pp) {
-            pp.preventDefault()
+          onDoubleTap(YY, QY) {}
+          onTouch(YY, QY, bY) {}
+          onMultiTouch(YY, QY, bY, lY, HY, vY) {}
+          onContextMenu(YY) {
+            YY.preventDefault()
           }
-          onButtonDown(pp) {}
-          onButtonUp(pp) {}
+          onButtonDown(YY) {}
+          onButtonUp(YY) {}
           onLostFocus() {}
         }, (() => {
-          const Op = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          op = [(0, zp.J)()], (0, Tp.j)(null, null, op, {
+          const qY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          QY = [(0, vY.F)()], (0, HY.k)(null, null, QY, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: pp => "buttons" in pp,
-              get: pp => pp.buttons,
-              set: (pp, op) => {
-                pp.buttons = op
+              has: YY => "buttons" in YY,
+              get: YY => YY.buttons,
+              set: (YY, QY) => {
+                YY.buttons = QY
               }
             },
-            metadata: Op
-          }, gp, Zp), Op && Object.defineProperty(pp, Symbol.metadata, {
+            metadata: qY
+          }, bY, lY), qY && Object.defineProperty(YY, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Op
+            value: qY
           })
-        })(), pp
+        })(), YY
       })(),
-      Fp = (() => {
-        var pp;
-        let op, gp, Zp, Op = Rp,
-          Dp = [],
-          ap = [],
-          Bp = [],
-          Ip = [],
-          lp = [],
-          bp = [];
-        return pp = class extends Op {
+      PY = (() => {
+        var YY;
+        let QY, bY, lY, qY = mY,
+          BY = [],
+          VY = [],
+          yY = [],
+          pY = [],
+          ZY = [],
+          fY = [];
+        return YY = class extends qY {
           constructor() {
-            super(...arguments), this.pinchZoom = (0, Tp.n)(this, Dp, !0), this.multiTouchPanning = ((0, Tp.n)(this, ap), (0, Tp.n)(this, Bp, !0)), this.multiTouchPanAndZoom = ((0, Tp.n)(this, Ip), (0, Tp.n)(this, lp, !0)), this._isPinching = ((0, Tp.n)(this, bp), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
+            super(...arguments), this.pinchZoom = (0, HY.l)(this, BY, !0), this.multiTouchPanning = ((0, HY.l)(this, VY), (0, HY.l)(this, yY, !0)), this.multiTouchPanAndZoom = ((0, HY.l)(this, pY), (0, HY.l)(this, ZY, !0)), this._isPinching = ((0, HY.l)(this, fY), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
           }
-          _computePinchZoom(pp, op) {}
-          _computeMultiTouchPanning(pp, op) {}
-          onMultiTouch(pp, op, gp, Zp, Tp, zp) {
-            0 === gp && null === Tp || 0 === Zp && null === zp || (this.multiTouchPanAndZoom ? (this._computePinchZoom(gp, Zp), this._computeMultiTouchPanning(Tp, zp)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(gp, Zp), this._isPinching = !0) : this._computeMultiTouchPanning(Tp, zp)) : this.multiTouchPanning ? this._computeMultiTouchPanning(Tp, zp) : this.pinchZoom && this._computePinchZoom(gp, Zp))
+          _computePinchZoom(YY, QY) {}
+          _computeMultiTouchPanning(YY, QY) {}
+          onMultiTouch(YY, QY, bY, lY, HY, vY) {
+            0 === bY && null === HY || 0 === lY && null === vY || (this.multiTouchPanAndZoom ? (this._computePinchZoom(bY, lY), this._computeMultiTouchPanning(HY, vY)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(bY, lY), this._isPinching = !0) : this._computeMultiTouchPanning(HY, vY)) : this.multiTouchPanning ? this._computeMultiTouchPanning(HY, vY) : this.pinchZoom && this._computePinchZoom(bY, lY))
           }
-          onButtonUp(pp) {
+          onButtonUp(YY) {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
           onLostFocus() {
             this._twoFingerActivityCount = 0, this._isPinching = !1
           }
         }, (() => {
-          const jp = "function" === typeof Symbol && Symbol.metadata ? Object.create(Op[Symbol.metadata] ?? null) : void 0;
-          op = [(0, zp.J)()], gp = [(0, zp.J)()], Zp = [(0, zp.J)()], (0, Tp.j)(null, null, op, {
+          const CY = "function" === typeof Symbol && Symbol.metadata ? Object.create(qY[Symbol.metadata] ?? null) : void 0;
+          QY = [(0, vY.F)()], bY = [(0, vY.F)()], lY = [(0, vY.F)()], (0, HY.k)(null, null, QY, {
             kind: "field",
             name: "pinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: pp => "pinchZoom" in pp,
-              get: pp => pp.pinchZoom,
-              set: (pp, op) => {
-                pp.pinchZoom = op
+              has: YY => "pinchZoom" in YY,
+              get: YY => YY.pinchZoom,
+              set: (YY, QY) => {
+                YY.pinchZoom = QY
               }
             },
-            metadata: jp
-          }, Dp, ap), (0, Tp.j)(null, null, gp, {
+            metadata: CY
+          }, BY, VY), (0, HY.k)(null, null, bY, {
             kind: "field",
             name: "multiTouchPanning",
             static: !1,
             private: !1,
             access: {
-              has: pp => "multiTouchPanning" in pp,
-              get: pp => pp.multiTouchPanning,
-              set: (pp, op) => {
-                pp.multiTouchPanning = op
+              has: YY => "multiTouchPanning" in YY,
+              get: YY => YY.multiTouchPanning,
+              set: (YY, QY) => {
+                YY.multiTouchPanning = QY
               }
             },
-            metadata: jp
-          }, Bp, Ip), (0, Tp.j)(null, null, Zp, {
+            metadata: CY
+          }, yY, pY), (0, HY.k)(null, null, lY, {
             kind: "field",
             name: "multiTouchPanAndZoom",
             static: !1,
             private: !1,
             access: {
-              has: pp => "multiTouchPanAndZoom" in pp,
-              get: pp => pp.multiTouchPanAndZoom,
-              set: (pp, op) => {
-                pp.multiTouchPanAndZoom = op
+              has: YY => "multiTouchPanAndZoom" in YY,
+              get: YY => YY.multiTouchPanAndZoom,
+              set: (YY, QY) => {
+                YY.multiTouchPanAndZoom = QY
               }
             },
-            metadata: jp
-          }, lp, bp), jp && Object.defineProperty(pp, Symbol.metadata, {
+            metadata: CY
+          }, ZY, fY), CY && Object.defineProperty(YY, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: jp
+            value: CY
           })
-        })(), pp
+        })(), YY
       })(),
-      Ap = (() => {
-        var pp;
-        let op, gp, Zp, Op, Dp, ap, Bp, Ip = Fp,
-          lp = [],
-          bp = [],
-          jp = [],
-          qp = [],
-          Cp = [],
-          ip = [],
-          Up = [],
-          rp = [],
-          dp = [],
-          Vp = [],
-          vp = [],
-          Sp = [],
-          Rp = [],
-          Ap = [];
-        return pp = class extends Ip {
+      rY = (() => {
+        var YY;
+        let QY, bY, lY, qY, BY, VY, yY, pY = PY,
+          ZY = [],
+          fY = [],
+          CY = [],
+          oY = [],
+          FY = [],
+          xY = [],
+          KY = [],
+          eY = [],
+          DY = [],
+          GY = [],
+          AY = [],
+          LY = [],
+          mY = [],
+          rY = [];
+        return YY = class extends pY {
           constructor() {
-            super(...arguments), this.buttons = (0, Tp.n)(this, lp, [0, 1, 2]), this.angularSensibilityX = ((0, Tp.n)(this, bp), (0, Tp.n)(this, jp, 1e3)), this.angularSensibilityY = ((0, Tp.n)(this, qp), (0, Tp.n)(this, Cp, 1e3)), this.pinchPrecision = ((0, Tp.n)(this, ip), (0, Tp.n)(this, Up, 12)), this.pinchDeltaPercentage = ((0, Tp.n)(this, rp), (0, Tp.n)(this, dp, 0)), this.useNaturalPinchZoom = ((0, Tp.n)(this, Vp), (0, Tp.n)(this, vp, !1)), this.panningSensibility = ((0, Tp.n)(this, Sp), (0, Tp.n)(this, Rp, 1e3)), this.pinchInwards = ((0, Tp.n)(this, Ap), !0), this._activeEntry = null, this._pointerLockConditions = {
+            super(...arguments), this.buttons = (0, HY.l)(this, ZY, [0, 1, 2]), this.angularSensibilityX = ((0, HY.l)(this, fY), (0, HY.l)(this, CY, 1e3)), this.angularSensibilityY = ((0, HY.l)(this, oY), (0, HY.l)(this, FY, 1e3)), this.pinchPrecision = ((0, HY.l)(this, xY), (0, HY.l)(this, KY, 12)), this.pinchDeltaPercentage = ((0, HY.l)(this, eY), (0, HY.l)(this, DY, 0)), this.useNaturalPinchZoom = ((0, HY.l)(this, GY), (0, HY.l)(this, AY, !1)), this.panningSensibility = ((0, HY.l)(this, LY), (0, HY.l)(this, mY, 1e3)), this.pinchInwards = ((0, HY.l)(this, rY), !0), this._activeEntry = null, this._pointerLockConditions = {
               button: 0,
               modifiers: {}
             }, this._pointerModifiers = {
@@ -2737,203 +2737,203 @@ export const modules = {
           getClassName() {
             return "ArcRotateCameraPointersInput"
           }
-          _computeMultiTouchPanning(pp, op) {
-            if (pp && op) {
-              const gp = op.x - pp.x,
-                Zp = op.y - pp.y,
-                Tp = this.camera.movement.input.getEntry("pointer", "pan"),
-                zp = Tp?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-              0 !== zp && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -gp * zp, this.camera.movement.panAccumulatedPixels.y += Zp * zp)
+          _computeMultiTouchPanning(YY, QY) {
+            if (YY && QY) {
+              const bY = QY.x - YY.x,
+                lY = QY.y - YY.y,
+                HY = this.camera.movement.input.getEntry("pointer", "pan"),
+                vY = HY?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+              0 !== vY && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -bY * vY, this.camera.movement.panAccumulatedPixels.y += lY * vY)
             }
           }
-          _computePinchZoom(op, gp) {
-            const Zp = this.camera.radius || pp.MinimumRadiusForPinch;
-            if (this.useNaturalPinchZoom) this.camera.radius = Zp * Math.sqrt(op) / Math.sqrt(gp);
+          _computePinchZoom(QY, bY) {
+            const lY = this.camera.radius || YY.MinimumRadiusForPinch;
+            if (this.useNaturalPinchZoom) this.camera.radius = lY * Math.sqrt(QY) / Math.sqrt(bY);
             else if (this.pinchDeltaPercentage) {
-              const pp = .001 * (gp - op) * Zp * this.pinchDeltaPercentage;
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += pp
+              const YY = .001 * (bY - QY) * lY * this.pinchDeltaPercentage;
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += YY
             } else {
-              const pp = (gp - op) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += pp
+              const YY = (bY - QY) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
+              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += YY
             }
           }
-          onTouch(pp, op, gp) {
-            const Zp = this._activeEntry ?? (this.camera.kU().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
-            if (Zp)
-              if ("pan" === Zp.interaction) {
-                const pp = Zp.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-                0 !== pp && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -op * pp, this.camera.movement.panAccumulatedPixels.y += gp * pp)
-              } else if ("rotate" === Zp.interaction) {
-              const pp = Zp.pH ?? Zp.sensitivity ?? 1 / this.angularSensibilityX,
-                Tp = Zp.DH ?? Zp.sensitivity ?? 1 / this.angularSensibilityY;
-              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -op * pp, this.camera.movement.rotationAccumulatedPixels.y += -gp * Tp
+          onTouch(YY, QY, bY) {
+            const lY = this._activeEntry ?? (this.camera.GK().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
+            if (lY)
+              if ("pan" === lY.interaction) {
+                const YY = lY.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
+                0 !== YY && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -QY * YY, this.camera.movement.panAccumulatedPixels.y += bY * YY)
+              } else if ("rotate" === lY.interaction) {
+              const YY = lY.xJ ?? lY.sensitivity ?? 1 / this.angularSensibilityX,
+                HY = lY.LJ ?? lY.sensitivity ?? 1 / this.angularSensibilityY;
+              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -QY * YY, this.camera.movement.rotationAccumulatedPixels.y += -bY * HY
             }
           }
           onDoubleTap() {
             this.camera.useInputToRestoreState && this.camera.restoreState()
           }
-          onMultiTouch(pp, op, gp, Zp, Tp, zp) {
-            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(Zp) - Math.sqrt(gp)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(pp, op, gp, Zp, Tp, zp)
+          onMultiTouch(YY, QY, bY, lY, HY, vY) {
+            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(lY) - Math.sqrt(bY)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(YY, QY, bY, lY, HY, vY)
           }
-          onButtonDown(pp) {
-            this._pointerConditions.button = pp.button, this._pointerModifiers.ctrl = pp.ctrlKey, this._pointerModifiers.alt = pp.altKey, this._pointerModifiers.shift = pp.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(pp)
+          onButtonDown(YY) {
+            this._pointerConditions.button = YY.button, this._pointerModifiers.ctrl = YY.ctrlKey, this._pointerModifiers.alt = YY.altKey, this._pointerModifiers.shift = YY.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(YY)
           }
-          onButtonUp(pp) {
-            this._activeEntry = null, super.onButtonUp(pp)
+          onButtonUp(YY) {
+            this._activeEntry = null, super.onButtonUp(YY)
           }
           onLostFocus() {
             this._activeEntry = null, super.onLostFocus()
           }
         }, (() => {
-          const Fp = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ip[Symbol.metadata] ?? null) : void 0;
-          op = [(0, zp.J)()], gp = [(0, zp.J)()], Zp = [(0, zp.J)()], Op = [(0, zp.J)()], Dp = [(0, zp.J)()], ap = [(0, zp.J)()], Bp = [(0, zp.J)()], (0, Tp.j)(null, null, op, {
+          const PY = "function" === typeof Symbol && Symbol.metadata ? Object.create(pY[Symbol.metadata] ?? null) : void 0;
+          QY = [(0, vY.F)()], bY = [(0, vY.F)()], lY = [(0, vY.F)()], qY = [(0, vY.F)()], BY = [(0, vY.F)()], VY = [(0, vY.F)()], yY = [(0, vY.F)()], (0, HY.k)(null, null, QY, {
             kind: "field",
             name: "buttons",
             static: !1,
             private: !1,
             access: {
-              has: pp => "buttons" in pp,
-              get: pp => pp.buttons,
-              set: (pp, op) => {
-                pp.buttons = op
+              has: YY => "buttons" in YY,
+              get: YY => YY.buttons,
+              set: (YY, QY) => {
+                YY.buttons = QY
               }
             },
-            metadata: Fp
-          }, lp, bp), (0, Tp.j)(null, null, gp, {
+            metadata: PY
+          }, ZY, fY), (0, HY.k)(null, null, bY, {
             kind: "field",
             name: "angularSensibilityX",
             static: !1,
             private: !1,
             access: {
-              has: pp => "angularSensibilityX" in pp,
-              get: pp => pp.angularSensibilityX,
-              set: (pp, op) => {
-                pp.angularSensibilityX = op
+              has: YY => "angularSensibilityX" in YY,
+              get: YY => YY.angularSensibilityX,
+              set: (YY, QY) => {
+                YY.angularSensibilityX = QY
               }
             },
-            metadata: Fp
-          }, jp, qp), (0, Tp.j)(null, null, Zp, {
+            metadata: PY
+          }, CY, oY), (0, HY.k)(null, null, lY, {
             kind: "field",
             name: "angularSensibilityY",
             static: !1,
             private: !1,
             access: {
-              has: pp => "angularSensibilityY" in pp,
-              get: pp => pp.angularSensibilityY,
-              set: (pp, op) => {
-                pp.angularSensibilityY = op
+              has: YY => "angularSensibilityY" in YY,
+              get: YY => YY.angularSensibilityY,
+              set: (YY, QY) => {
+                YY.angularSensibilityY = QY
               }
             },
-            metadata: Fp
-          }, Cp, ip), (0, Tp.j)(null, null, Op, {
+            metadata: PY
+          }, FY, xY), (0, HY.k)(null, null, qY, {
             kind: "field",
             name: "pinchPrecision",
             static: !1,
             private: !1,
             access: {
-              has: pp => "pinchPrecision" in pp,
-              get: pp => pp.pinchPrecision,
-              set: (pp, op) => {
-                pp.pinchPrecision = op
+              has: YY => "pinchPrecision" in YY,
+              get: YY => YY.pinchPrecision,
+              set: (YY, QY) => {
+                YY.pinchPrecision = QY
               }
             },
-            metadata: Fp
-          }, Up, rp), (0, Tp.j)(null, null, Dp, {
+            metadata: PY
+          }, KY, eY), (0, HY.k)(null, null, BY, {
             kind: "field",
             name: "pinchDeltaPercentage",
             static: !1,
             private: !1,
             access: {
-              has: pp => "pinchDeltaPercentage" in pp,
-              get: pp => pp.pinchDeltaPercentage,
-              set: (pp, op) => {
-                pp.pinchDeltaPercentage = op
+              has: YY => "pinchDeltaPercentage" in YY,
+              get: YY => YY.pinchDeltaPercentage,
+              set: (YY, QY) => {
+                YY.pinchDeltaPercentage = QY
               }
             },
-            metadata: Fp
-          }, dp, Vp), (0, Tp.j)(null, null, ap, {
+            metadata: PY
+          }, DY, GY), (0, HY.k)(null, null, VY, {
             kind: "field",
             name: "useNaturalPinchZoom",
             static: !1,
             private: !1,
             access: {
-              has: pp => "useNaturalPinchZoom" in pp,
-              get: pp => pp.useNaturalPinchZoom,
-              set: (pp, op) => {
-                pp.useNaturalPinchZoom = op
+              has: YY => "useNaturalPinchZoom" in YY,
+              get: YY => YY.useNaturalPinchZoom,
+              set: (YY, QY) => {
+                YY.useNaturalPinchZoom = QY
               }
             },
-            metadata: Fp
-          }, vp, Sp), (0, Tp.j)(null, null, Bp, {
+            metadata: PY
+          }, AY, LY), (0, HY.k)(null, null, yY, {
             kind: "field",
             name: "panningSensibility",
             static: !1,
             private: !1,
             access: {
-              has: pp => "panningSensibility" in pp,
-              get: pp => pp.panningSensibility,
-              set: (pp, op) => {
-                pp.panningSensibility = op
+              has: YY => "panningSensibility" in YY,
+              get: YY => YY.panningSensibility,
+              set: (YY, QY) => {
+                YY.panningSensibility = QY
               }
             },
-            metadata: Fp
-          }, Rp, Ap), Fp && Object.defineProperty(pp, Symbol.metadata, {
+            metadata: PY
+          }, mY, rY), PY && Object.defineProperty(YY, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Fp
+            value: PY
           })
-        })(), pp.MinimumRadiusForPinch = .001, pp
+        })(), YY.MinimumRadiusForPinch = .001, YY
       })();
-    vp.b.ArcRotateCameraPointersInput = Ap;
-    var yp = gp(42521);
-    let sp = (() => {
-      var pp;
-      let op, gp, Zp, Op, ap, Bp, Ip, lp, bp, jp, qp, Cp = [],
-        ip = [],
-        Up = [],
-        rp = [],
-        dp = [],
-        Vp = [],
-        vp = [],
-        Rp = [],
-        Fp = [],
-        Ap = [],
-        sp = [],
-        Jp = [],
-        Lp = [],
-        kp = [],
-        Mp = [],
-        np = [],
-        Xp = [],
-        mp = [],
-        Wp = [],
-        cp = [],
-        Gp = [];
-      return pp = class {
+    AY.b.ArcRotateCameraPointersInput = rY;
+    var jY = bY(42801);
+    let cY = (() => {
+      var YY;
+      let QY, bY, lY, qY, VY, yY, pY, ZY, fY, CY, oY, FY = [],
+        xY = [],
+        KY = [],
+        eY = [],
+        DY = [],
+        GY = [],
+        AY = [],
+        mY = [],
+        PY = [],
+        rY = [],
+        cY = [],
+        hY = [],
+        wY = [],
+        dY = [],
+        gY = [],
+        zY = [],
+        iY = [],
+        uY = [],
+        OY = [],
+        WY = [],
+        tY = [];
+      return YY = class {
         constructor() {
-          this.camera = (0, Tp.n)(this, Cp), this.keysUp = (0, Tp.n)(this, ip, [38]), this.keysDown = ((0, Tp.n)(this, Up), (0, Tp.n)(this, rp, [40])), this.keysLeft = ((0, Tp.n)(this, dp), (0, Tp.n)(this, Vp, [37])), this.keysRight = ((0, Tp.n)(this, vp), (0, Tp.n)(this, Rp, [39])), this.keysReset = ((0, Tp.n)(this, Fp), (0, Tp.n)(this, Ap, [220])), this.keysZoomIn = ((0, Tp.n)(this, sp), (0, Tp.n)(this, Jp, [187, 107])), this.keysZoomOut = ((0, Tp.n)(this, Lp), (0, Tp.n)(this, kp, [189, 109])), this.panningSensibility = ((0, Tp.n)(this, Mp), (0, Tp.n)(this, np, 50)), this.zoomingSensibility = ((0, Tp.n)(this, Xp), (0, Tp.n)(this, mp, 25)), this.angularSpeed = ((0, Tp.n)(this, Wp), (0, Tp.n)(this, cp, .01)), this._useAltToZoom = ((0, Tp.n)(this, Gp), !0), this._keys = new Array, this._keyboardModifiers = {
+          this.camera = (0, HY.l)(this, FY), this.keysUp = (0, HY.l)(this, xY, [38]), this.keysDown = ((0, HY.l)(this, KY), (0, HY.l)(this, eY, [40])), this.keysLeft = ((0, HY.l)(this, DY), (0, HY.l)(this, GY, [37])), this.keysRight = ((0, HY.l)(this, AY), (0, HY.l)(this, mY, [39])), this.keysReset = ((0, HY.l)(this, PY), (0, HY.l)(this, rY, [220])), this.keysZoomIn = ((0, HY.l)(this, cY), (0, HY.l)(this, hY, [187, 107])), this.keysZoomOut = ((0, HY.l)(this, wY), (0, HY.l)(this, dY, [189, 109])), this.panningSensibility = ((0, HY.l)(this, gY), (0, HY.l)(this, zY, 50)), this.zoomingSensibility = ((0, HY.l)(this, iY), (0, HY.l)(this, uY, 25)), this.angularSpeed = ((0, HY.l)(this, OY), (0, HY.l)(this, WY, .01)), this._useAltToZoom = ((0, HY.l)(this, tY), !0), this._keys = new Array, this._keyboardModifiers = {
             ctrl: !1,
             alt: !1
           }, this._keyboardConditions = {
             modifiers: this._keyboardModifiers
-          }, this._rotateDirection = new Dp.n, this._panDirection = new Dp.n
+          }, this._rotateDirection = new BY.i, this._panDirection = new BY.i
         }
         get useAltToZoom() {
           return this._useAltToZoom
         }
-        set useAltToZoom(pp) {
-          this._useAltToZoom = pp, this._applyUseAltToZoomToInputMap()
+        set useAltToZoom(YY) {
+          this._useAltToZoom = YY, this._applyUseAltToZoomToInputMap()
         }
         _applyUseAltToZoomToInputMap() {
           if (!this.camera?.movement) return;
-          const pp = this.camera.movement.input,
-            op = pp.getEntry("keyboard", "zoom", {
+          const YY = this.camera.movement.input,
+            QY = YY.getEntry("keyboard", "zoom", {
               modifiers: {
                 alt: !0
               }
             });
-          !this._useAltToZoom && op ? pp.inputMap.splice(pp.inputMap.indexOf(op), 1) : this._useAltToZoom && !op && pp.addEntry({
+          !this._useAltToZoom && QY ? YY.inputMap.splice(YY.inputMap.indexOf(QY), 1) : this._useAltToZoom && !QY && YY.addEntry({
             source: "keyboard",
             modifiers: {
               alt: !0
@@ -2941,19 +2941,19 @@ export const modules = {
             interaction: "zoom"
           })
         }
-        attachControl(pp) {
-          pp = Sp.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.rK(), this._engine = this._scene.kU(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
+        attachControl(YY) {
+          YY = LY.f.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.F_(), this._engine = this._scene.GK(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
             this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((op => {
-            const gp = op.event;
-            if (!gp.metaKey)
-              if (op.type === yp.d.KEYDOWN) {
-                if (this._ctrlPressed = gp.ctrlKey, this._altPressed = gp.altKey, -1 !== this.keysUp.indexOf(gp.keyCode) || -1 !== this.keysDown.indexOf(gp.keyCode) || -1 !== this.keysLeft.indexOf(gp.keyCode) || -1 !== this.keysRight.indexOf(gp.keyCode) || -1 !== this.keysReset.indexOf(gp.keyCode) || -1 !== this.keysZoomIn.indexOf(gp.keyCode) || -1 !== this.keysZoomOut.indexOf(gp.keyCode)) {
-                  -1 === this._keys.indexOf(gp.keyCode) && this._keys.push(gp.keyCode), gp.preventDefault && (pp || gp.preventDefault())
+          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((QY => {
+            const bY = QY.event;
+            if (!bY.metaKey)
+              if (QY.type === jY.b.KEYDOWN) {
+                if (this._ctrlPressed = bY.ctrlKey, this._altPressed = bY.altKey, -1 !== this.keysUp.indexOf(bY.keyCode) || -1 !== this.keysDown.indexOf(bY.keyCode) || -1 !== this.keysLeft.indexOf(bY.keyCode) || -1 !== this.keysRight.indexOf(bY.keyCode) || -1 !== this.keysReset.indexOf(bY.keyCode) || -1 !== this.keysZoomIn.indexOf(bY.keyCode) || -1 !== this.keysZoomOut.indexOf(bY.keyCode)) {
+                  -1 === this._keys.indexOf(bY.keyCode) && this._keys.push(bY.keyCode), bY.preventDefault && (YY || bY.preventDefault())
                 }
-              } else if (-1 !== this.keysUp.indexOf(gp.keyCode) || -1 !== this.keysDown.indexOf(gp.keyCode) || -1 !== this.keysLeft.indexOf(gp.keyCode) || -1 !== this.keysRight.indexOf(gp.keyCode) || -1 !== this.keysReset.indexOf(gp.keyCode) || -1 !== this.keysZoomIn.indexOf(gp.keyCode) || -1 !== this.keysZoomOut.indexOf(gp.keyCode)) {
-              const op = this._keys.indexOf(gp.keyCode);
-              op >= 0 && this._keys.splice(op, 1), gp.preventDefault && (pp || gp.preventDefault())
+              } else if (-1 !== this.keysUp.indexOf(bY.keyCode) || -1 !== this.keysDown.indexOf(bY.keyCode) || -1 !== this.keysLeft.indexOf(bY.keyCode) || -1 !== this.keysRight.indexOf(bY.keyCode) || -1 !== this.keysReset.indexOf(bY.keyCode) || -1 !== this.keysZoomIn.indexOf(bY.keyCode) || -1 !== this.keysZoomOut.indexOf(bY.keyCode)) {
+              const QY = this._keys.indexOf(bY.keyCode);
+              QY >= 0 && this._keys.splice(QY, 1), bY.preventDefault && (YY || bY.preventDefault())
             }
           })))
         }
@@ -2962,25 +2962,25 @@ export const modules = {
         }
         checkInputs() {
           if (this._onKeyboardObserver) {
-            const pp = this.camera,
-              op = pp.movement.input;
+            const YY = this.camera,
+              QY = YY.movement.input;
             this._keyboardModifiers.ctrl = this._ctrlPressed, this._keyboardModifiers.alt = this._altPressed;
-            const gp = this._rotateDirection.set(0, 0),
-              Zp = this._panDirection.set(0, 0);
-            let Tp = 0,
-              zp = 0;
-            for (let Op = 0; Op < this._keys.length; Op++) {
-              const Dp = this._keys[Op];
-              if (this._keyboardConditions.key = Dp, -1 === this.keysReset.indexOf(Dp)) {
-                const pp = op.resolveInteraction("keyboard", this._keyboardConditions);
-                if (pp)
-                  if ("pan" === pp.interaction) zp = Math.max(zp, pp.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(Dp) ? Zp.x -= 1 : -1 !== this.keysRight.indexOf(Dp) ? Zp.x += 1 : -1 !== this.keysUp.indexOf(Dp) ? Zp.y += 1 : -1 !== this.keysDown.indexOf(Dp) && (Zp.y -= 1);
-                  else if ("zoom" === pp.interaction) {
-                  const gp = pp.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(Dp) || -1 !== this.keysZoomIn.indexOf(Dp) ? op.handlers.zoom(gp) : -1 === this.keysDown.indexOf(Dp) && -1 === this.keysZoomOut.indexOf(Dp) || op.handlers.zoom(-gp)
-                } else "rotate" === pp.interaction && (Tp = Math.max(Tp, pp.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(Dp) ? gp.x -= 1 : -1 !== this.keysRight.indexOf(Dp) ? gp.x += 1 : -1 !== this.keysUp.indexOf(Dp) ? gp.y -= 1 : -1 !== this.keysDown.indexOf(Dp) && (gp.y += 1))
-              } - 1 !== this.keysReset.indexOf(Dp) && pp.useInputToRestoreState && pp.restoreState()
+            const bY = this._rotateDirection.set(0, 0),
+              lY = this._panDirection.set(0, 0);
+            let HY = 0,
+              vY = 0;
+            for (let qY = 0; qY < this._keys.length; qY++) {
+              const BY = this._keys[qY];
+              if (this._keyboardConditions.key = BY, -1 === this.keysReset.indexOf(BY)) {
+                const YY = QY.resolveInteraction("keyboard", this._keyboardConditions);
+                if (YY)
+                  if ("pan" === YY.interaction) vY = Math.max(vY, YY.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(BY) ? lY.x -= 1 : -1 !== this.keysRight.indexOf(BY) ? lY.x += 1 : -1 !== this.keysUp.indexOf(BY) ? lY.y += 1 : -1 !== this.keysDown.indexOf(BY) && (lY.y -= 1);
+                  else if ("zoom" === YY.interaction) {
+                  const bY = YY.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(BY) || -1 !== this.keysZoomIn.indexOf(BY) ? QY.handlers.zoom(bY) : -1 === this.keysDown.indexOf(BY) && -1 === this.keysZoomOut.indexOf(BY) || QY.handlers.zoom(-bY)
+                } else "rotate" === YY.interaction && (HY = Math.max(HY, YY.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(BY) ? bY.x -= 1 : -1 !== this.keysRight.indexOf(BY) ? bY.x += 1 : -1 !== this.keysUp.indexOf(BY) ? bY.y -= 1 : -1 !== this.keysDown.indexOf(BY) && (bY.y += 1))
+              } - 1 !== this.keysReset.indexOf(BY) && YY.useInputToRestoreState && YY.restoreState()
             }
-            0 === gp.x && 0 === gp.y || (gp.normalize().scaleInPlace(Tp), op.handlers.rotate(gp.x, gp.y)), 0 === Zp.x && 0 === Zp.y || (Zp.normalize().scaleInPlace(zp), op.handlers.pan(Zp.x, Zp.y))
+            0 === bY.x && 0 === bY.y || (bY.normalize().scaleInPlace(HY), QY.handlers.rotate(bY.x, bY.y)), 0 === lY.x && 0 === lY.y || (lY.normalize().scaleInPlace(vY), QY.handlers.pan(lY.x, lY.y))
           }
         }
         getClassName() {
@@ -2990,208 +2990,208 @@ export const modules = {
           return "keyboard"
         }
       }, (() => {
-        const Dp = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        op = [(0, zp.J)()], gp = [(0, zp.J)()], Zp = [(0, zp.J)()], Op = [(0, zp.J)()], ap = [(0, zp.J)()], Bp = [(0, zp.J)()], Ip = [(0, zp.J)()], lp = [(0, zp.J)()], bp = [(0, zp.J)()], jp = [(0, zp.J)()], qp = [(0, zp.J)()], (0, Tp.j)(pp, null, qp, {
+        const BY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        QY = [(0, vY.F)()], bY = [(0, vY.F)()], lY = [(0, vY.F)()], qY = [(0, vY.F)()], VY = [(0, vY.F)()], yY = [(0, vY.F)()], pY = [(0, vY.F)()], ZY = [(0, vY.F)()], fY = [(0, vY.F)()], CY = [(0, vY.F)()], oY = [(0, vY.F)()], (0, HY.k)(YY, null, oY, {
           kind: "getter",
           name: "useAltToZoom",
           static: !1,
           private: !1,
           access: {
-            has: pp => "useAltToZoom" in pp,
-            get: pp => pp.useAltToZoom
+            has: YY => "useAltToZoom" in YY,
+            get: YY => YY.useAltToZoom
           },
-          metadata: Dp
-        }, null, Cp), (0, Tp.j)(null, null, op, {
+          metadata: BY
+        }, null, FY), (0, HY.k)(null, null, QY, {
           kind: "field",
           name: "keysUp",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysUp" in pp,
-            get: pp => pp.keysUp,
-            set: (pp, op) => {
-              pp.keysUp = op
+            has: YY => "keysUp" in YY,
+            get: YY => YY.keysUp,
+            set: (YY, QY) => {
+              YY.keysUp = QY
             }
           },
-          metadata: Dp
-        }, ip, Up), (0, Tp.j)(null, null, gp, {
+          metadata: BY
+        }, xY, KY), (0, HY.k)(null, null, bY, {
           kind: "field",
           name: "keysDown",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysDown" in pp,
-            get: pp => pp.keysDown,
-            set: (pp, op) => {
-              pp.keysDown = op
+            has: YY => "keysDown" in YY,
+            get: YY => YY.keysDown,
+            set: (YY, QY) => {
+              YY.keysDown = QY
             }
           },
-          metadata: Dp
-        }, rp, dp), (0, Tp.j)(null, null, Zp, {
+          metadata: BY
+        }, eY, DY), (0, HY.k)(null, null, lY, {
           kind: "field",
           name: "keysLeft",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysLeft" in pp,
-            get: pp => pp.keysLeft,
-            set: (pp, op) => {
-              pp.keysLeft = op
+            has: YY => "keysLeft" in YY,
+            get: YY => YY.keysLeft,
+            set: (YY, QY) => {
+              YY.keysLeft = QY
             }
           },
-          metadata: Dp
-        }, Vp, vp), (0, Tp.j)(null, null, Op, {
+          metadata: BY
+        }, GY, AY), (0, HY.k)(null, null, qY, {
           kind: "field",
           name: "keysRight",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysRight" in pp,
-            get: pp => pp.keysRight,
-            set: (pp, op) => {
-              pp.keysRight = op
+            has: YY => "keysRight" in YY,
+            get: YY => YY.keysRight,
+            set: (YY, QY) => {
+              YY.keysRight = QY
             }
           },
-          metadata: Dp
-        }, Rp, Fp), (0, Tp.j)(null, null, ap, {
+          metadata: BY
+        }, mY, PY), (0, HY.k)(null, null, VY, {
           kind: "field",
           name: "keysReset",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysReset" in pp,
-            get: pp => pp.keysReset,
-            set: (pp, op) => {
-              pp.keysReset = op
+            has: YY => "keysReset" in YY,
+            get: YY => YY.keysReset,
+            set: (YY, QY) => {
+              YY.keysReset = QY
             }
           },
-          metadata: Dp
-        }, Ap, sp), (0, Tp.j)(null, null, Bp, {
+          metadata: BY
+        }, rY, cY), (0, HY.k)(null, null, yY, {
           kind: "field",
           name: "keysZoomIn",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysZoomIn" in pp,
-            get: pp => pp.keysZoomIn,
-            set: (pp, op) => {
-              pp.keysZoomIn = op
+            has: YY => "keysZoomIn" in YY,
+            get: YY => YY.keysZoomIn,
+            set: (YY, QY) => {
+              YY.keysZoomIn = QY
             }
           },
-          metadata: Dp
-        }, Jp, Lp), (0, Tp.j)(null, null, Ip, {
+          metadata: BY
+        }, hY, wY), (0, HY.k)(null, null, pY, {
           kind: "field",
           name: "keysZoomOut",
           static: !1,
           private: !1,
           access: {
-            has: pp => "keysZoomOut" in pp,
-            get: pp => pp.keysZoomOut,
-            set: (pp, op) => {
-              pp.keysZoomOut = op
+            has: YY => "keysZoomOut" in YY,
+            get: YY => YY.keysZoomOut,
+            set: (YY, QY) => {
+              YY.keysZoomOut = QY
             }
           },
-          metadata: Dp
-        }, kp, Mp), (0, Tp.j)(null, null, lp, {
+          metadata: BY
+        }, dY, gY), (0, HY.k)(null, null, ZY, {
           kind: "field",
           name: "panningSensibility",
           static: !1,
           private: !1,
           access: {
-            has: pp => "panningSensibility" in pp,
-            get: pp => pp.panningSensibility,
-            set: (pp, op) => {
-              pp.panningSensibility = op
+            has: YY => "panningSensibility" in YY,
+            get: YY => YY.panningSensibility,
+            set: (YY, QY) => {
+              YY.panningSensibility = QY
             }
           },
-          metadata: Dp
-        }, np, Xp), (0, Tp.j)(null, null, bp, {
+          metadata: BY
+        }, zY, iY), (0, HY.k)(null, null, fY, {
           kind: "field",
           name: "zoomingSensibility",
           static: !1,
           private: !1,
           access: {
-            has: pp => "zoomingSensibility" in pp,
-            get: pp => pp.zoomingSensibility,
-            set: (pp, op) => {
-              pp.zoomingSensibility = op
+            has: YY => "zoomingSensibility" in YY,
+            get: YY => YY.zoomingSensibility,
+            set: (YY, QY) => {
+              YY.zoomingSensibility = QY
             }
           },
-          metadata: Dp
-        }, mp, Wp), (0, Tp.j)(null, null, jp, {
+          metadata: BY
+        }, uY, OY), (0, HY.k)(null, null, CY, {
           kind: "field",
           name: "angularSpeed",
           static: !1,
           private: !1,
           access: {
-            has: pp => "angularSpeed" in pp,
-            get: pp => pp.angularSpeed,
-            set: (pp, op) => {
-              pp.angularSpeed = op
+            has: YY => "angularSpeed" in YY,
+            get: YY => YY.angularSpeed,
+            set: (YY, QY) => {
+              YY.angularSpeed = QY
             }
           },
-          metadata: Dp
-        }, cp, Gp), Dp && Object.defineProperty(pp, Symbol.metadata, {
+          metadata: BY
+        }, WY, tY), BY && Object.defineProperty(YY, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Dp
+          value: BY
         })
-      })(), pp
+      })(), YY
     })();
-    vp.b.ArcRotateCameraKeyboardMoveInput = sp;
-    var Jp = gp(42544),
-      Lp = gp(42525);
-    let kp = (() => {
-      var pp;
-      let op, gp, Zp, Op = [],
-        Bp = [],
-        Ip = [],
-        bp = [],
-        qp = [],
-        Cp = [];
-      return pp = class {
+    AY.b.ArcRotateCameraKeyboardMoveInput = cY;
+    var hY = bY(42820),
+      wY = bY(42806);
+    let dY = (() => {
+      var YY;
+      let QY, bY, lY, qY = [],
+        yY = [],
+        pY = [],
+        fY = [],
+        oY = [],
+        FY = [];
+      return YY = class {
         constructor() {
-          this.wheelPrecision = (0, Tp.n)(this, Op, 3), this.zoomToMouseLocation = ((0, Tp.n)(this, Bp), (0, Tp.n)(this, Ip, !1)), this.wheelDeltaPercentage = ((0, Tp.n)(this, bp), (0, Tp.n)(this, qp, 0)), this.customComputeDeltaFromMouseWheel = ((0, Tp.n)(this, Cp), null), this._viewOffset = new Dp.r(0, 0, 0), this._globalOffset = new Dp.r(0, 0, 0), this._inertialPanning = Dp.r.Zero(), this._zoomToMouseRadiusOffset = 0
+          this.wheelPrecision = (0, HY.l)(this, qY, 3), this.zoomToMouseLocation = ((0, HY.l)(this, yY), (0, HY.l)(this, pY, !1)), this.wheelDeltaPercentage = ((0, HY.l)(this, fY), (0, HY.l)(this, oY, 0)), this.customComputeDeltaFromMouseWheel = ((0, HY.l)(this, FY), null), this._viewOffset = new BY.l(0, 0, 0), this._globalOffset = new BY.l(0, 0, 0), this._inertialPanning = BY.l.Zero(), this._zoomToMouseRadiusOffset = 0
         }
-        _computeDeltaFromMouseWheelLegacyEvent(pp, op) {
-          let gp;
-          const Zp = .01 * pp * this.wheelDeltaPercentage * op;
-          return gp = pp > 0 ? Zp / (1 + this.wheelDeltaPercentage) : Zp * (1 + this.wheelDeltaPercentage), gp
+        _computeDeltaFromMouseWheelLegacyEvent(YY, QY) {
+          let bY;
+          const lY = .01 * YY * this.wheelDeltaPercentage * QY;
+          return bY = YY > 0 ? lY / (1 + this.wheelDeltaPercentage) : lY * (1 + this.wheelDeltaPercentage), bY
         }
-        attachControl(pp) {
-          pp = Sp.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = op => {
-            if (op.type !== lp.b.POINTERWHEEL) return;
-            const gp = op.event;
-            let Zp;
-            const Tp = gp.deltaMode === Lp.c.DOM_DELTA_LINE ? 40 : 1,
-              zp = -gp.deltaY * Tp;
-            if (this.customComputeDeltaFromMouseWheel) Zp = this.customComputeDeltaFromMouseWheel(zp, this, gp);
+        attachControl(YY) {
+          YY = LY.f.BackCompatCameraNoPreventDefault(arguments), this._wheel = QY => {
+            if (QY.type !== ZY.c.POINTERWHEEL) return;
+            const bY = QY.event;
+            let lY;
+            const HY = bY.deltaMode === wY.e.DOM_DELTA_LINE ? 40 : 1,
+              vY = -bY.deltaY * HY;
+            if (this.customComputeDeltaFromMouseWheel) lY = this.customComputeDeltaFromMouseWheel(vY, this, bY);
             else if (this.wheelDeltaPercentage) {
-              if (Zp = this._computeDeltaFromMouseWheelLegacyEvent(zp, this.camera.radius), Zp > 0) {
-                const pp = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
-                let op = this.camera.radius,
-                  gp = pp + Zp;
-                for (let Zp = 0; Zp < 20 && !(op <= gp) && !(Math.abs(gp * this.camera.inertia) < .001); Zp++) op -= gp, gp *= this.camera.inertia;
-                op = (0, ap.d)(op, 0, Number.MAX_VALUE), Zp = this._computeDeltaFromMouseWheelLegacyEvent(zp, op)
+              if (lY = this._computeDeltaFromMouseWheelLegacyEvent(vY, this.camera.radius), lY > 0) {
+                const YY = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
+                let QY = this.camera.radius,
+                  bY = YY + lY;
+                for (let lY = 0; lY < 20 && !(QY <= bY) && !(Math.abs(bY * this.camera.inertia) < .001); lY++) QY -= bY, bY *= this.camera.inertia;
+                QY = (0, VY.e)(QY, 0, Number.MAX_VALUE), lY = this._computeDeltaFromMouseWheelLegacyEvent(vY, QY)
               }
             } else {
-              const pp = this.camera.movement.input.getEntry("wheel", "zoom");
-              Zp = zp * (pp?.sensitivity ?? 1 / (40 * this.wheelPrecision))
+              const YY = this.camera.movement.input.getEntry("wheel", "zoom");
+              lY = vY * (YY?.sensitivity ?? 1 / (40 * this.wheelPrecision))
             }
-            Zp && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(Zp)) : this.camera.movement.zoomAccumulatedPixels += Zp), gp.preventDefault && (pp || gp.preventDefault())
-          }, this._observer = this.camera.rK()._inputManager._addCameraPointerObserver(this._wheel, lp.b.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.FQ(0)
+            lY && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(lY)) : this.camera.movement.zoomAccumulatedPixels += lY), bY.preventDefault && (YY || bY.preventDefault())
+          }, this._observer = this.camera.F_()._inputManager._addCameraPointerObserver(this._wheel, ZY.c.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.W8(0)
         }
         detachControl() {
-          this._observer && (this.camera.rK()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
+          this._observer && (this.camera.F_()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
         }
         checkInputs() {
           if (!this.zoomToMouseLocation) return;
-          const pp = this.camera;
-          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(pp.inertialAlphaOffset) + Math.abs(pp.inertialBetaOffset) + Math.abs(pp.inertialRadiusOffset)) {
-            this._updateHitPlane(), pp.target.addInPlace(this._inertialPanning), pp.radius -= this._zoomToMouseRadiusOffset;
-            const op = pp.movement.getFrameIndependentDecay(pp.inertia);
-            this._inertialPanning.scaleInPlace(op), this._zoomToMouseRadiusOffset *= op, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < jp.d && (this._zoomToMouseRadiusOffset = 0)
+          const YY = this.camera;
+          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(YY.inertialAlphaOffset) + Math.abs(YY.inertialBetaOffset) + Math.abs(YY.inertialRadiusOffset)) {
+            this._updateHitPlane(), YY.target.addInPlace(this._inertialPanning), YY.radius -= this._zoomToMouseRadiusOffset;
+            const QY = YY.movement.getFrameIndependentDecay(YY.inertia);
+            this._inertialPanning.scaleInPlace(QY), this._zoomToMouseRadiusOffset *= QY, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < CY.e && (this._zoomToMouseRadiusOffset = 0)
           }
         }
         getClassName() {
@@ -3201,117 +3201,117 @@ export const modules = {
           return "mousewheel"
         }
         _updateHitPlane() {
-          const pp = this.camera,
-            op = pp.target.subtract(pp.position);
-          this._hitPlane = Jp.b.FromPositionAndNormal(pp.target, op)
+          const YY = this.camera,
+            QY = YY.target.subtract(YY.position);
+          this._hitPlane = hY.b.FromPositionAndNormal(YY.target, QY)
         }
         _getPosition() {
-          const pp = this.camera,
-            op = pp.rK(),
-            gp = op.createPickingRay(op.pointerX, op.pointerY, Dp.c.Identity(), pp, !1);
-          0 === pp.targetScreenOffset.x && 0 === pp.targetScreenOffset.y || (this._viewOffset.set(pp.targetScreenOffset.x, pp.targetScreenOffset.y, 0), pp.getViewMatrix().invertToRef(pp._cameraTransformMatrix), this._globalOffset = Dp.r.TransformNormal(this._viewOffset, pp._cameraTransformMatrix), gp.origin.addInPlace(this._globalOffset));
-          let Zp = 0;
-          return this._hitPlane && (Zp = gp.intersectsPlane(this._hitPlane) ?? 0), gp.origin.addInPlace(gp.direction.scaleInPlace(Zp))
+          const YY = this.camera,
+            QY = YY.F_(),
+            bY = QY.createPickingRay(QY.pointerX, QY.pointerY, BY.d.Identity(), YY, !1);
+          0 === YY.targetScreenOffset.x && 0 === YY.targetScreenOffset.y || (this._viewOffset.set(YY.targetScreenOffset.x, YY.targetScreenOffset.y, 0), YY.getViewMatrix().invertToRef(YY._cameraTransformMatrix), this._globalOffset = BY.l.TransformNormal(this._viewOffset, YY._cameraTransformMatrix), bY.origin.addInPlace(this._globalOffset));
+          let lY = 0;
+          return this._hitPlane && (lY = bY.intersectsPlane(this._hitPlane) ?? 0), bY.origin.addInPlace(bY.direction.scaleInPlace(lY))
         }
-        _zoomToMouse(pp) {
-          const op = this.camera,
-            gp = 1 - op.inertia,
-            Zp = op.movement.getFrameIndependentInputScale(op.inertia);
-          if (op.lowerRadiusLimit) {
-            const Tp = op.lowerRadiusLimit ?? 0;
-            op.radius - (this._zoomToMouseRadiusOffset + pp * Zp) / gp < Tp && (pp = ((op.radius - Tp) * gp - this._zoomToMouseRadiusOffset) / Zp)
+        _zoomToMouse(YY) {
+          const QY = this.camera,
+            bY = 1 - QY.inertia,
+            lY = QY.movement.getFrameIndependentInputScale(QY.inertia);
+          if (QY.lowerRadiusLimit) {
+            const HY = QY.lowerRadiusLimit ?? 0;
+            QY.radius - (this._zoomToMouseRadiusOffset + YY * lY) / bY < HY && (YY = ((QY.radius - HY) * bY - this._zoomToMouseRadiusOffset) / lY)
           }
-          if (op.upperRadiusLimit) {
-            const Tp = op.upperRadiusLimit ?? 0;
-            op.radius - (this._zoomToMouseRadiusOffset + pp * Zp) / gp > Tp && (pp = ((op.radius - Tp) * gp - this._zoomToMouseRadiusOffset) / Zp)
+          if (QY.upperRadiusLimit) {
+            const HY = QY.upperRadiusLimit ?? 0;
+            QY.radius - (this._zoomToMouseRadiusOffset + YY * lY) / bY > HY && (YY = ((QY.radius - HY) * bY - this._zoomToMouseRadiusOffset) / lY)
           }
-          const Tp = pp / gp / op.radius,
-            zp = this._getPosition(),
-            Op = Dp.l.Gy[6];
-          zp.subtractToRef(op.target, Op), Op.scaleInPlace(Tp), Op.scaleInPlace(gp), Op.scaleInPlace(Zp), this._inertialPanning.addInPlace(Op), this._zoomToMouseRadiusOffset += pp * Zp
+          const HY = YY / bY / QY.radius,
+            vY = this._getPosition(),
+            qY = BY.h.Rm[6];
+          vY.subtractToRef(QY.target, qY), qY.scaleInPlace(HY), qY.scaleInPlace(bY), qY.scaleInPlace(lY), this._inertialPanning.addInPlace(qY), this._zoomToMouseRadiusOffset += YY * lY
         }
-        _zeroIfClose(pp) {
-          Math.abs(pp.x) < jp.d && (pp.x = 0), Math.abs(pp.y) < jp.d && (pp.y = 0), Math.abs(pp.z) < jp.d && (pp.z = 0)
+        _zeroIfClose(YY) {
+          Math.abs(YY.x) < CY.e && (YY.x = 0), Math.abs(YY.y) < CY.e && (YY.y = 0), Math.abs(YY.z) < CY.e && (YY.z = 0)
         }
       }, (() => {
-        const Dp = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        op = [(0, zp.J)()], gp = [(0, zp.J)()], Zp = [(0, zp.J)()], (0, Tp.j)(null, null, op, {
+        const BY = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        QY = [(0, vY.F)()], bY = [(0, vY.F)()], lY = [(0, vY.F)()], (0, HY.k)(null, null, QY, {
           kind: "field",
           name: "wheelPrecision",
           static: !1,
           private: !1,
           access: {
-            has: pp => "wheelPrecision" in pp,
-            get: pp => pp.wheelPrecision,
-            set: (pp, op) => {
-              pp.wheelPrecision = op
+            has: YY => "wheelPrecision" in YY,
+            get: YY => YY.wheelPrecision,
+            set: (YY, QY) => {
+              YY.wheelPrecision = QY
             }
           },
-          metadata: Dp
-        }, Op, Bp), (0, Tp.j)(null, null, gp, {
+          metadata: BY
+        }, qY, yY), (0, HY.k)(null, null, bY, {
           kind: "field",
           name: "zoomToMouseLocation",
           static: !1,
           private: !1,
           access: {
-            has: pp => "zoomToMouseLocation" in pp,
-            get: pp => pp.zoomToMouseLocation,
-            set: (pp, op) => {
-              pp.zoomToMouseLocation = op
+            has: YY => "zoomToMouseLocation" in YY,
+            get: YY => YY.zoomToMouseLocation,
+            set: (YY, QY) => {
+              YY.zoomToMouseLocation = QY
             }
           },
-          metadata: Dp
-        }, Ip, bp), (0, Tp.j)(null, null, Zp, {
+          metadata: BY
+        }, pY, fY), (0, HY.k)(null, null, lY, {
           kind: "field",
           name: "wheelDeltaPercentage",
           static: !1,
           private: !1,
           access: {
-            has: pp => "wheelDeltaPercentage" in pp,
-            get: pp => pp.wheelDeltaPercentage,
-            set: (pp, op) => {
-              pp.wheelDeltaPercentage = op
+            has: YY => "wheelDeltaPercentage" in YY,
+            get: YY => YY.wheelDeltaPercentage,
+            set: (YY, QY) => {
+              YY.wheelDeltaPercentage = QY
             }
           },
-          metadata: Dp
-        }, qp, Cp), Dp && Object.defineProperty(pp, Symbol.metadata, {
+          metadata: BY
+        }, oY, FY), BY && Object.defineProperty(YY, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: Dp
+          value: BY
         })
-      })(), pp
+      })(), YY
     })();
-    vp.b.ArcRotateCameraMouseWheelInput = kp;
-    var Mp, np, Xp = gp(42190);
-    class mp extends vp.f {
-      constructor(pp) {
-        super(pp)
+    AY.b.ArcRotateCameraMouseWheelInput = dY;
+    var gY, zY, iY = bY(42479);
+    class uY extends AY.d {
+      constructor(YY) {
+        super(YY)
       }
       addMouseWheel() {
-        return this.add(new kp), this
+        return this.add(new dY), this
       }
       addPointers() {
-        return this.add(new Ap), this
+        return this.add(new rY), this
       }
       addKeyboard() {
-        return this.add(new sp), this
+        return this.add(new cY), this
       }
-    }(Mp = mp.prototype).addVRDeviceOrientation ?? (Mp.addVRDeviceOrientation = (0, Xp.f)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (np = mp.prototype).addGamepad ?? (np.addGamepad = (0, Xp.f)("ArcRotateCameraInputsManager", "addGamepad"));
-    var Wp = gp(42347),
-      cp = gp(42600),
-      Gp = gp(42609);
-    class wp extends cp.c {
-      constructor(pp, op, gp) {
-        super(pp, op, gp), this.input = new Gp.d({
-          pan: (pp, op) => {
-            this.panAccumulatedPixels.x += pp, this.panAccumulatedPixels.y += op
+    }(gY = uY.prototype).addVRDeviceOrientation ?? (gY.addVRDeviceOrientation = (0, iY.e)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (zY = uY.prototype).addGamepad ?? (zY.addGamepad = (0, iY.e)("ArcRotateCameraInputsManager", "addGamepad"));
+    var OY = bY(42601),
+      WY = bY(42860),
+      tY = bY(42865);
+    class EY extends WY.d {
+      constructor(YY, QY, bY) {
+        super(YY, QY, bY), this.input = new tY.d({
+          pan: (YY, QY) => {
+            this.panAccumulatedPixels.x += YY, this.panAccumulatedPixels.y += QY
           },
-          rotate: (pp, op) => {
-            this.rotationAccumulatedPixels.x += pp, this.rotationAccumulatedPixels.y += op
+          rotate: (YY, QY) => {
+            this.rotationAccumulatedPixels.x += YY, this.rotationAccumulatedPixels.y += QY
           },
-          zoom: pp => {
-            this.zoomAccumulatedPixels += pp
+          zoom: YY => {
+            this.zoomAccumulatedPixels += YY
           }
         }, (() => this._createDefaultInputMap()))
       }
@@ -3357,71 +3357,71 @@ export const modules = {
       }
     }
 
-    function Pp(pp, op) {
-      return isNaN(pp) ? op : pp
+    function UY(YY, QY) {
+      return isNaN(YY) ? QY : YY
     }
-    let Hp = (() => {
-        var pp;
-        let op, gp, Zp, Bp, lp, bp, Cp, ip, vp, Rp, Fp, Ap, yp, sp, Jp, Lp, kp, Mp, np, Xp, Wp, cp, Gp, Hp, Yp, xp, Qp, Ep, hp = Vp.c,
-          tp = [],
-          ep = [],
-          fp = [],
-          Kp = [],
-          Np = [],
-          po = [],
-          oo = [],
-          go = [],
-          Zo = [],
-          To = [],
-          zo = [],
-          Oo = [],
-          Do = [],
-          ao = [],
-          Bo = [],
-          Io = [],
-          bo = [],
-          jo = [],
-          qo = [],
-          Co = [],
-          io = [],
-          Uo = [],
-          ro = [],
-          Vo = [],
-          vo = [],
-          So = [],
-          Ro = [],
-          Fo = [],
-          Ao = [],
-          yo = [],
-          so = [],
-          Jo = [],
-          Lo = [],
-          ko = [],
-          Mo = [],
-          no = [],
-          Xo = [],
-          mo = [],
-          Wo = [],
-          co = [],
-          Go = [],
-          wo = [],
-          Po = [],
-          Ho = [],
-          uo = [],
-          Yo = [],
-          xo = [];
-        return pp = class extends hp {
+    let NY = (() => {
+        var YY;
+        let QY, bY, lY, yY, ZY, fY, FY, xY, AY, mY, PY, rY, jY, cY, hY, wY, dY, gY, zY, iY, OY, WY, tY, NY, IY, sY, nY, MY, aY = GY.c,
+          XY = [],
+          TY = [],
+          RY = [],
+          SY = [],
+          JY = [],
+          kY = [],
+          YQ = [],
+          QQ = [],
+          bQ = [],
+          lQ = [],
+          HQ = [],
+          vQ = [],
+          qQ = [],
+          BQ = [],
+          VQ = [],
+          yQ = [],
+          pQ = [],
+          ZQ = [],
+          fQ = [],
+          CQ = [],
+          oQ = [],
+          FQ = [],
+          xQ = [],
+          KQ = [],
+          eQ = [],
+          DQ = [],
+          GQ = [],
+          AQ = [],
+          LQ = [],
+          mQ = [],
+          PQ = [],
+          rQ = [],
+          jQ = [],
+          cQ = [],
+          hQ = [],
+          wQ = [],
+          dQ = [],
+          gQ = [],
+          zQ = [],
+          iQ = [],
+          uQ = [],
+          OQ = [],
+          WQ = [],
+          tQ = [],
+          EQ = [],
+          UQ = [],
+          NQ = [];
+        return YY = class extends aY {
           get target() {
-            return this.kl
+            return this.LZ
           }
-          set target(pp) {
-            this.setTarget(pp)
+          set target(YY) {
+            this.setTarget(YY)
           }
           get targetHost() {
             return this._targetHost
           }
-          set targetHost(pp) {
-            pp && this.setTarget(pp)
+          set targetHost(YY) {
+            YY && this.setTarget(YY)
           }
           getTarget() {
             return this.target
@@ -3429,185 +3429,185 @@ export const modules = {
           get position() {
             return this._position
           }
-          set position(pp) {
-            this.setPosition(pp)
+          set position(YY) {
+            this.setPosition(YY)
           }
-          set upVector(pp) {
-            this._upToYMatrix || (this._yToUpMatrix = new Dp.c, this._upToYMatrix = new Dp.c, this._upVector = Dp.r.Zero()), pp.normalize(), this._upVector.Ix(pp), this.setMatUp()
+          set upVector(YY) {
+            this._upToYMatrix || (this._yToUpMatrix = new BY.d, this._upToYMatrix = new BY.d, this._upVector = BY.l.Zero()), YY.normalize(), this._upVector.K3(YY), this.setMatUp()
           }
           get upVector() {
             return this._upVector
           }
           setMatUp() {
-            Dp.c.RotationAlignToRef(Dp.r.UpReadOnly, this._upVector, this._yToUpMatrix), Dp.c.RotationAlignToRef(this._upVector, Dp.r.UpReadOnly, this._upToYMatrix)
+            BY.d.RotationAlignToRef(BY.l.UpReadOnly, this._upVector, this._yToUpMatrix), BY.d.RotationAlignToRef(this._upVector, BY.l.UpReadOnly, this._upToYMatrix)
           }
           get inertialAlphaOffset() {
             if (0 !== this._inertialAlphaOffset) return this._inertialAlphaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.x) return this.movement.rotationAccumulatedPixels.x;
-            const pp = this.movement.rotationDeltaCurrentFrame.x;
-            return Math.abs(pp) < this._rotationEpsilon ? 0 : pp
+            const YY = this.movement.rotationDeltaCurrentFrame.x;
+            return Math.abs(YY) < this._rotationEpsilon ? 0 : YY
           }
-          set inertialAlphaOffset(pp) {
-            this._inertialAlphaOffset = pp, 0 === pp && this.movement.resetRotationVelocity()
+          set inertialAlphaOffset(YY) {
+            this._inertialAlphaOffset = YY, 0 === YY && this.movement.resetRotationVelocity()
           }
           get inertialBetaOffset() {
             if (0 !== this._inertialBetaOffset) return this._inertialBetaOffset;
             if (0 !== this.movement.rotationAccumulatedPixels.y) return this.movement.rotationAccumulatedPixels.y;
-            const pp = this.movement.rotationDeltaCurrentFrame.y;
-            return Math.abs(pp) < this._rotationEpsilon ? 0 : pp
+            const YY = this.movement.rotationDeltaCurrentFrame.y;
+            return Math.abs(YY) < this._rotationEpsilon ? 0 : YY
           }
-          set inertialBetaOffset(pp) {
-            this._inertialBetaOffset = pp, 0 === pp && this.movement.resetRotationVelocity()
+          set inertialBetaOffset(YY) {
+            this._inertialBetaOffset = YY, 0 === YY && this.movement.resetRotationVelocity()
           }
           get inertialRadiusOffset() {
             if (0 !== this._inertialRadiusOffset) return this._inertialRadiusOffset;
             if (0 !== this.movement.zoomAccumulatedPixels) return this.movement.zoomAccumulatedPixels;
-            const pp = this.movement.zoomDeltaCurrentFrame;
-            return Math.abs(pp) < this._rotationEpsilon ? 0 : pp
+            const YY = this.movement.zoomDeltaCurrentFrame;
+            return Math.abs(YY) < this._rotationEpsilon ? 0 : YY
           }
-          set inertialRadiusOffset(pp) {
-            this._inertialRadiusOffset = pp, 0 === pp && this.movement.resetZoomVelocity()
+          set inertialRadiusOffset(YY) {
+            this._inertialRadiusOffset = YY, 0 === YY && this.movement.resetZoomVelocity()
           }
           get panningInertia() {
             return this._panningInertia
           }
-          set panningInertia(pp) {
-            this._panningInertia = pp, this.movement && (this.movement.panInertia = pp)
+          set panningInertia(YY) {
+            this._panningInertia = YY, this.movement && (this.movement.panInertia = YY)
           }
           get inertia() {
             return this._inertia
           }
-          set inertia(pp) {
-            this._inertia = pp, this.movement && (this.movement.rotationInertia = pp, this.movement.zoomInertia = pp)
+          set inertia(YY) {
+            this._inertia = YY, this.movement && (this.movement.rotationInertia = YY, this.movement.zoomInertia = YY)
           }
           get angularSensibilityX() {
-            const pp = this.inputs.attached.pointers;
-            return pp ? pp.angularSensibilityX : 0
+            const YY = this.inputs.attached.pointers;
+            return YY ? YY.angularSensibilityX : 0
           }
-          set angularSensibilityX(pp) {
-            const op = this.inputs.attached.pointers;
-            op && (op.angularSensibilityX = pp)
+          set angularSensibilityX(YY) {
+            const QY = this.inputs.attached.pointers;
+            QY && (QY.angularSensibilityX = YY)
           }
           get angularSensibilityY() {
-            const pp = this.inputs.attached.pointers;
-            return pp ? pp.angularSensibilityY : 0
+            const YY = this.inputs.attached.pointers;
+            return YY ? YY.angularSensibilityY : 0
           }
-          set angularSensibilityY(pp) {
-            const op = this.inputs.attached.pointers;
-            op && (op.angularSensibilityY = pp)
+          set angularSensibilityY(YY) {
+            const QY = this.inputs.attached.pointers;
+            QY && (QY.angularSensibilityY = YY)
           }
           get pinchPrecision() {
-            const pp = this.inputs.attached.pointers;
-            return pp ? pp.pinchPrecision : 0
+            const YY = this.inputs.attached.pointers;
+            return YY ? YY.pinchPrecision : 0
           }
-          set pinchPrecision(pp) {
-            const op = this.inputs.attached.pointers;
-            op && (op.pinchPrecision = pp)
+          set pinchPrecision(YY) {
+            const QY = this.inputs.attached.pointers;
+            QY && (QY.pinchPrecision = YY)
           }
           get pinchDeltaPercentage() {
-            const pp = this.inputs.attached.pointers;
-            return pp ? pp.pinchDeltaPercentage : 0
+            const YY = this.inputs.attached.pointers;
+            return YY ? YY.pinchDeltaPercentage : 0
           }
-          set pinchDeltaPercentage(pp) {
-            const op = this.inputs.attached.pointers;
-            op && (op.pinchDeltaPercentage = pp)
+          set pinchDeltaPercentage(YY) {
+            const QY = this.inputs.attached.pointers;
+            QY && (QY.pinchDeltaPercentage = YY)
           }
           get useNaturalPinchZoom() {
-            const pp = this.inputs.attached.pointers;
-            return !!pp && pp.useNaturalPinchZoom
+            const YY = this.inputs.attached.pointers;
+            return !!YY && YY.useNaturalPinchZoom
           }
-          set useNaturalPinchZoom(pp) {
-            const op = this.inputs.attached.pointers;
-            op && (op.useNaturalPinchZoom = pp)
+          set useNaturalPinchZoom(YY) {
+            const QY = this.inputs.attached.pointers;
+            QY && (QY.useNaturalPinchZoom = YY)
           }
           get panningSensibility() {
-            const pp = this.inputs.attached.pointers;
-            return pp ? pp.panningSensibility : 0
+            const YY = this.inputs.attached.pointers;
+            return YY ? YY.panningSensibility : 0
           }
-          set panningSensibility(pp) {
-            const op = this.inputs.attached.pointers;
-            op && (op.panningSensibility = pp)
+          set panningSensibility(YY) {
+            const QY = this.inputs.attached.pointers;
+            QY && (QY.panningSensibility = YY)
           }
           get keysUp() {
-            const pp = this.inputs.attached.keyboard;
-            return pp ? pp.keysUp : []
+            const YY = this.inputs.attached.keyboard;
+            return YY ? YY.keysUp : []
           }
-          set keysUp(pp) {
-            const op = this.inputs.attached.keyboard;
-            op && (op.keysUp = pp)
+          set keysUp(YY) {
+            const QY = this.inputs.attached.keyboard;
+            QY && (QY.keysUp = YY)
           }
           get keysDown() {
-            const pp = this.inputs.attached.keyboard;
-            return pp ? pp.keysDown : []
+            const YY = this.inputs.attached.keyboard;
+            return YY ? YY.keysDown : []
           }
-          set keysDown(pp) {
-            const op = this.inputs.attached.keyboard;
-            op && (op.keysDown = pp)
+          set keysDown(YY) {
+            const QY = this.inputs.attached.keyboard;
+            QY && (QY.keysDown = YY)
           }
           get keysLeft() {
-            const pp = this.inputs.attached.keyboard;
-            return pp ? pp.keysLeft : []
+            const YY = this.inputs.attached.keyboard;
+            return YY ? YY.keysLeft : []
           }
-          set keysLeft(pp) {
-            const op = this.inputs.attached.keyboard;
-            op && (op.keysLeft = pp)
+          set keysLeft(YY) {
+            const QY = this.inputs.attached.keyboard;
+            QY && (QY.keysLeft = YY)
           }
           get keysRight() {
-            const pp = this.inputs.attached.keyboard;
-            return pp ? pp.keysRight : []
+            const YY = this.inputs.attached.keyboard;
+            return YY ? YY.keysRight : []
           }
-          set keysRight(pp) {
-            const op = this.inputs.attached.keyboard;
-            op && (op.keysRight = pp)
+          set keysRight(YY) {
+            const QY = this.inputs.attached.keyboard;
+            QY && (QY.keysRight = YY)
           }
           get wheelPrecision() {
-            const pp = this.inputs.attached.mousewheel;
-            return pp ? pp.wheelPrecision : 0
+            const YY = this.inputs.attached.mousewheel;
+            return YY ? YY.wheelPrecision : 0
           }
-          set wheelPrecision(pp) {
-            const op = this.inputs.attached.mousewheel;
-            op && (op.wheelPrecision = pp)
+          set wheelPrecision(YY) {
+            const QY = this.inputs.attached.mousewheel;
+            QY && (QY.wheelPrecision = YY)
           }
           get zoomToMouseLocation() {
-            const pp = this.inputs.attached.mousewheel;
-            return !!pp && pp.zoomToMouseLocation
+            const YY = this.inputs.attached.mousewheel;
+            return !!YY && YY.zoomToMouseLocation
           }
-          set zoomToMouseLocation(pp) {
-            const op = this.inputs.attached.mousewheel;
-            op && (op.zoomToMouseLocation = pp)
+          set zoomToMouseLocation(YY) {
+            const QY = this.inputs.attached.mousewheel;
+            QY && (QY.zoomToMouseLocation = YY)
           }
           get wheelDeltaPercentage() {
-            const pp = this.inputs.attached.mousewheel;
-            return pp ? pp.wheelDeltaPercentage : 0
+            const YY = this.inputs.attached.mousewheel;
+            return YY ? YY.wheelDeltaPercentage : 0
           }
-          set wheelDeltaPercentage(pp) {
-            const op = this.inputs.attached.mousewheel;
-            op && (op.wheelDeltaPercentage = pp)
+          set wheelDeltaPercentage(YY) {
+            const QY = this.inputs.attached.mousewheel;
+            QY && (QY.wheelDeltaPercentage = YY)
           }
           get _useCtrlForPanning() {
             return this._useCtrlForPanningInternal
           }
-          set _useCtrlForPanning(pp) {
-            this._useCtrlForPanningInternal = pp;
-            const op = this.movement.input,
-              gp = op.getEntry("keyboard", "pan", {
+          set _useCtrlForPanning(YY) {
+            this._useCtrlForPanningInternal = YY;
+            const QY = this.movement.input,
+              bY = QY.getEntry("keyboard", "pan", {
                 modifiers: {
                   ctrl: !0
                 }
               });
-            !pp && gp ? op.inputMap.splice(op.inputMap.indexOf(gp), 1) : pp && !gp && op.addEntry({
+            !YY && bY ? QY.inputMap.splice(QY.inputMap.indexOf(bY), 1) : YY && !bY && QY.addEntry({
               source: "keyboard",
               modifiers: {
                 ctrl: !0
               },
               interaction: "pan"
             });
-            const Zp = op.getEntry("pointer", "pan", {
+            const lY = QY.getEntry("pointer", "pan", {
               modifiers: {
                 ctrl: !0
               }
             });
-            !pp && Zp ? op.inputMap.splice(op.inputMap.indexOf(Zp), 1) : pp && !Zp && op.addEntry({
+            !YY && lY ? QY.inputMap.splice(QY.inputMap.indexOf(lY), 1) : YY && !lY && QY.addEntry({
               source: "pointer",
               button: 0,
               modifiers: {
@@ -3619,12 +3619,12 @@ export const modules = {
           get _panningMouseButton() {
             return this._panningMouseButtonInternal
           }
-          set _panningMouseButton(pp) {
-            this._panningMouseButtonInternal = pp;
-            const op = this.movement.input.getEntry("pointer", "pan", {
+          set _panningMouseButton(YY) {
+            this._panningMouseButtonInternal = YY;
+            const QY = this.movement.input.getEntry("pointer", "pan", {
               modifiers: {}
             });
-            op && (op.button = pp)
+            QY && (QY.button = YY)
           }
           get isInterpolating() {
             return this._isInterpolating
@@ -3635,8 +3635,8 @@ export const modules = {
           get useBouncingBehavior() {
             return null != this._bouncingBehavior
           }
-          set useBouncingBehavior(pp) {
-            pp !== this.useBouncingBehavior && (pp ? (this._bouncingBehavior = new Up, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
+          set useBouncingBehavior(YY) {
+            YY !== this.useBouncingBehavior && (YY ? (this._bouncingBehavior = new KY, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
           }
           get framingBehavior() {
             return this._framingBehavior
@@ -3644,8 +3644,8 @@ export const modules = {
           get useFramingBehavior() {
             return null != this._framingBehavior
           }
-          set useFramingBehavior(pp) {
-            pp !== this.useFramingBehavior && (pp ? (this._framingBehavior = new rp, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
+          set useFramingBehavior(YY) {
+            YY !== this.useFramingBehavior && (YY ? (this._framingBehavior = new eY, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
           }
           get autoRotationBehavior() {
             return this._autoRotationBehavior
@@ -3653,136 +3653,136 @@ export const modules = {
           get useAutoRotationBehavior() {
             return null != this._autoRotationBehavior
           }
-          set useAutoRotationBehavior(pp) {
-            pp !== this.useAutoRotationBehavior && (pp ? (this._autoRotationBehavior = new qp, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
+          set useAutoRotationBehavior(YY) {
+            YY !== this.useAutoRotationBehavior && (YY ? (this._autoRotationBehavior = new oY, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
           }
-          constructor(pp, op, gp, Zp, zp, ap) {
-            var Bp;
-            let Ip = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-            super(pp, Dp.r.Zero(), ap, Ip), Bp = this, this.alpha = ((0, Tp.n)(this, tp), (0, Tp.n)(this, ep, void 0)), this.beta = ((0, Tp.n)(this, fp), (0, Tp.n)(this, Kp, void 0)), this.radius = ((0, Tp.n)(this, Np), (0, Tp.n)(this, po, void 0)), this.overrideCloneAlphaBetaRadius = ((0, Tp.n)(this, oo), (0, Tp.n)(this, go, void 0)), this.kl = ((0, Tp.n)(this, Zo), (0, Tp.n)(this, To, void 0)), this._targetHost = ((0, Tp.n)(this, zo), (0, Tp.n)(this, Oo, void 0)), this._upToYMatrix = (0, Tp.n)(this, Do), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, Tp.n)(this, ao, null), this.upperAlphaLimit = ((0, Tp.n)(this, Bo), (0, Tp.n)(this, Io, null)), this.lowerBetaLimit = ((0, Tp.n)(this, bo), (0, Tp.n)(this, jo, .01)), this.upperBetaLimit = ((0, Tp.n)(this, qo), (0, Tp.n)(this, Co, Math.PI - .01)), this.lowerRadiusLimit = ((0, Tp.n)(this, io), (0, Tp.n)(this, Uo, null)), this.upperRadiusLimit = ((0, Tp.n)(this, ro), (0, Tp.n)(this, Vo, null)), this.lowerTargetYLimit = ((0, Tp.n)(this, vo), (0, Tp.n)(this, So, -1 / 0)), this.inertialPanningX = ((0, Tp.n)(this, Ro), (0, Tp.n)(this, Fo, 0)), this.inertialPanningY = ((0, Tp.n)(this, Ao), (0, Tp.n)(this, yo, 0)), this.pinchToPanMaxDistance = ((0, Tp.n)(this, so), (0, Tp.n)(this, Jo, 20)), this.panningDistanceLimit = ((0, Tp.n)(this, Lo), (0, Tp.n)(this, ko, null)), this.panningOriginTarget = ((0, Tp.n)(this, Mo), (0, Tp.n)(this, no, Dp.r.Zero())), this._panningInertia = ((0, Tp.n)(this, Xo), .9), this._inertia = .9, this.zoomOnFactor = (0, Tp.n)(this, mo, 1), this.targetScreenOffset = ((0, Tp.n)(this, Wo), (0, Tp.n)(this, co, Dp.n.Zero())), this.allowUpsideDown = ((0, Tp.n)(this, Go), (0, Tp.n)(this, wo, !0)), this.useInputToRestoreState = ((0, Tp.n)(this, Po), (0, Tp.n)(this, Ho, !0)), this.restoreStateInterpolationFactor = ((0, Tp.n)(this, uo), (0, Tp.n)(this, Yo, 0)), this._currentInterpolationFactor = ((0, Tp.n)(this, xo), 0), this._viewMatrix = new Dp.c, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new Dp.r(1, 1, 0), this._transformedDirection = new Dp.r, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new Op.d, this.checkCollisions = !1, this.collisionRadius = new Dp.r(.5, .5, .5), this._previousPosition = Dp.r.Zero(), this._collisionVelocity = Dp.r.Zero(), this._newPosition = Dp.r.Zero(), this._computationVector = Dp.r.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new Dp.r(NaN, NaN, NaN), this._goalTargetScreenOffset = new Dp.n(NaN, NaN), this._onCollisionPositionChange = function(pp, op) {
-              let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              gp ? (Bp.setPosition(op), Bp.zq && Bp.zq(gp)) : Bp._previousPosition.Ix(Bp._position);
-              const Zp = Math.cos(Bp.alpha),
-                Tp = Math.sin(Bp.alpha),
-                zp = Math.cos(Bp.beta);
-              let Op = Math.sin(Bp.beta);
-              0 === Op && (Op = 1e-4);
-              const Dp = Bp._getTargetPosition();
-              Bp._computationVector.lgp(Bp.radius * Zp * Op, Bp.radius * zp, Bp.radius * Tp * Op), Dp.addToRef(Bp._computationVector, Bp._newPosition), Bp._position.Ix(Bp._newPosition);
-              let ap = Bp.upVector;
-              Bp.allowUpsideDown && Bp.beta < 0 && (ap = ap.clone(), ap = ap.pj()), Bp._computeViewMatrix(Bp._position, Dp, ap), Bp._viewMatrix.addAtIndex(12, Bp.targetScreenOffset.x), Bp._viewMatrix.addAtIndex(13, Bp.targetScreenOffset.y), Bp._collisionTriggered = !1
-            }, this.kl = Dp.r.Zero(), zp && this.setTarget(zp), this.alpha = op, this.beta = gp, this.radius = Zp, this.getViewMatrix(), this.inputs = new mp(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new wp(this.rK(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
+          constructor(YY, QY, bY, lY, vY, VY) {
+            var yY;
+            let pY = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+            super(YY, BY.l.Zero(), VY, pY), yY = this, this.alpha = ((0, HY.l)(this, XY), (0, HY.l)(this, TY, void 0)), this.beta = ((0, HY.l)(this, RY), (0, HY.l)(this, SY, void 0)), this.radius = ((0, HY.l)(this, JY), (0, HY.l)(this, kY, void 0)), this.overrideCloneAlphaBetaRadius = ((0, HY.l)(this, YQ), (0, HY.l)(this, QQ, void 0)), this.LZ = ((0, HY.l)(this, bQ), (0, HY.l)(this, lQ, void 0)), this._targetHost = ((0, HY.l)(this, HQ), (0, HY.l)(this, vQ, void 0)), this._upToYMatrix = (0, HY.l)(this, qQ), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, HY.l)(this, BQ, null), this.upperAlphaLimit = ((0, HY.l)(this, VQ), (0, HY.l)(this, yQ, null)), this.lowerBetaLimit = ((0, HY.l)(this, pQ), (0, HY.l)(this, ZQ, .01)), this.upperBetaLimit = ((0, HY.l)(this, fQ), (0, HY.l)(this, CQ, Math.PI - .01)), this.lowerRadiusLimit = ((0, HY.l)(this, oQ), (0, HY.l)(this, FQ, null)), this.upperRadiusLimit = ((0, HY.l)(this, xQ), (0, HY.l)(this, KQ, null)), this.lowerTargetYLimit = ((0, HY.l)(this, eQ), (0, HY.l)(this, DQ, -1 / 0)), this.inertialPanningX = ((0, HY.l)(this, GQ), (0, HY.l)(this, AQ, 0)), this.inertialPanningY = ((0, HY.l)(this, LQ), (0, HY.l)(this, mQ, 0)), this.pinchToPanMaxDistance = ((0, HY.l)(this, PQ), (0, HY.l)(this, rQ, 20)), this.panningDistanceLimit = ((0, HY.l)(this, jQ), (0, HY.l)(this, cQ, null)), this.panningOriginTarget = ((0, HY.l)(this, hQ), (0, HY.l)(this, wQ, BY.l.Zero())), this._panningInertia = ((0, HY.l)(this, dQ), .9), this._inertia = .9, this.zoomOnFactor = (0, HY.l)(this, gQ, 1), this.targetScreenOffset = ((0, HY.l)(this, zQ), (0, HY.l)(this, iQ, BY.i.Zero())), this.allowUpsideDown = ((0, HY.l)(this, uQ), (0, HY.l)(this, OQ, !0)), this.useInputToRestoreState = ((0, HY.l)(this, WQ), (0, HY.l)(this, tQ, !0)), this.restoreStateInterpolationFactor = ((0, HY.l)(this, EQ), (0, HY.l)(this, UQ, 0)), this._currentInterpolationFactor = ((0, HY.l)(this, NQ), 0), this._viewMatrix = new BY.d, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new BY.l(1, 1, 0), this._transformedDirection = new BY.l, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new qY.d, this.checkCollisions = !1, this.collisionRadius = new BY.l(.5, .5, .5), this._previousPosition = BY.l.Zero(), this._collisionVelocity = BY.l.Zero(), this._newPosition = BY.l.Zero(), this._computationVector = BY.l.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new BY.l(NaN, NaN, NaN), this._goalTargetScreenOffset = new BY.i(NaN, NaN), this._onCollisionPositionChange = function(YY, QY) {
+              let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+              bY ? (yY.setPosition(QY), yY.Vo && yY.Vo(bY)) : yY._previousPosition.K3(yY._position);
+              const lY = Math.cos(yY.alpha),
+                HY = Math.sin(yY.alpha),
+                vY = Math.cos(yY.beta);
+              let qY = Math.sin(yY.beta);
+              0 === qY && (qY = 1e-4);
+              const BY = yY._getTargetPosition();
+              yY._computationVector.TbY(yY.radius * lY * qY, yY.radius * vY, yY.radius * HY * qY), BY.addToRef(yY._computationVector, yY._newPosition), yY._position.K3(yY._newPosition);
+              let VY = yY.upVector;
+              yY.allowUpsideDown && yY.beta < 0 && (VY = VY.clone(), VY = VY.bC()), yY._computeViewMatrix(yY._position, BY, VY), yY._viewMatrix.addAtIndex(12, yY.targetScreenOffset.x), yY._viewMatrix.addAtIndex(13, yY.targetScreenOffset.y), yY._collisionTriggered = !1
+            }, this.LZ = BY.l.Zero(), vY && this.setTarget(vY), this.alpha = QY, this.beta = bY, this.radius = lY, this.getViewMatrix(), this.inputs = new uY(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new EY(this.F_(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
           }
           _initCache() {
-            super._initCache(), this._cache.kl = new Dp.r(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = Dp.n.Zero()
+            super._initCache(), this._cache.LZ = new BY.l(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = BY.i.Zero()
           }
-          _updateCache(pp) {
-            pp || super._updateCache(), this._cache.kl.Ix(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.Ix(this.targetScreenOffset)
+          _updateCache(YY) {
+            YY || super._updateCache(), this._cache.LZ.K3(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.K3(this.targetScreenOffset)
           }
           _getTargetPosition() {
             if (this._targetHost && this._targetHost.getAbsolutePosition) {
-              const pp = this._targetHost.getAbsolutePosition();
-              this._targetBoundingCenter ? pp.addToRef(this._targetBoundingCenter, this.kl) : this.kl.Ix(pp)
+              const YY = this._targetHost.getAbsolutePosition();
+              this._targetBoundingCenter ? YY.addToRef(this._targetBoundingCenter, this.LZ) : this.LZ.K3(YY)
             }
-            const pp = this._getLockedTargetPosition();
-            return pp || this.kl
+            const YY = this._getLockedTargetPosition();
+            return YY || this.LZ
           }
           storeState() {
             return this._storedAlpha = this.alpha, this._storedBeta = this.beta, this._storedRadius = this.radius, this._storedTarget = this._getTargetPosition().clone(), this._storedTargetScreenOffset = this.targetScreenOffset.clone(), super.storeState()
           }
           _restoreStateValues() {
-            return this.hasStateStored() && this.restoreStateInterpolationFactor > jp.d && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
+            return this.hasStateStored() && this.restoreStateInterpolationFactor > CY.e && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
           }
           stopInterpolation() {
             this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget.set(NaN, NaN, NaN), this._goalTargetScreenOffset.set(NaN, NaN)
           }
           interpolateTo() {
-            let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
-              op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
-              gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
-              Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
-              Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
-              zp = arguments.length > 5 ? arguments[5] : void 0;
-            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != zp ? this._currentInterpolationFactor = zp : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = Pp(pp, this._goalAlpha), this._goalBeta = Pp(op, this._goalBeta), this._goalRadius = Pp(gp, this._goalRadius), this._goalTarget.set(Pp(Zp.x, this._goalTarget.x), Pp(Zp.y, this._goalTarget.y), Pp(Zp.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(Pp(Tp.x, this._goalTargetScreenOffset.x), Pp(Tp.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, ap.d)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, ap.d)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, ap.d)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, ap.d)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
+            let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
+              QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
+              bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
+              lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
+              HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
+              vY = arguments.length > 5 ? arguments[5] : void 0;
+            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != vY ? this._currentInterpolationFactor = vY : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = UY(YY, this._goalAlpha), this._goalBeta = UY(QY, this._goalBeta), this._goalRadius = UY(bY, this._goalRadius), this._goalTarget.set(UY(lY.x, this._goalTarget.x), UY(lY.y, this._goalTarget.y), UY(lY.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(UY(HY.x, this._goalTargetScreenOffset.x), UY(HY.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, VY.e)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, VY.e)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, VY.e)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, VY.e)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
           }
           _isSynchronizedViewMatrix() {
-            return !!super._isSynchronizedViewMatrix() && (this._cache.kl.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
+            return !!super._isSynchronizedViewMatrix() && (this._cache.LZ.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
           }
-          attachControl(pp, op) {
-            let gp = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-              Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
-            const Tp = arguments;
-            op = Sp.f.BackCompatCameraNoPreventDefault(Tp), this._useCtrlForPanning = gp, this._panningMouseButton = Zp, "boolean" === typeof Tp[0] && (Tp.length > 1 && (this._useCtrlForPanning = Tp[1]), Tp.length > 2 && (this._panningMouseButton = Tp[2])), this.inputs.attachElement(op), this._reset = () => {
+          attachControl(YY, QY) {
+            let bY = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+              lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
+            const HY = arguments;
+            QY = LY.f.BackCompatCameraNoPreventDefault(HY), this._useCtrlForPanning = bY, this._panningMouseButton = lY, "boolean" === typeof HY[0] && (HY.length > 1 && (this._useCtrlForPanning = HY[1]), HY.length > 2 && (this._panningMouseButton = HY[2])), this.inputs.attachElement(QY), this._reset = () => {
               this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0
             }
           }
           detachControl() {
             this.inputs.detachElement(), this._reset && this._reset()
           }
-          _applyRotationAndZoomDelta(pp, op, gp) {
-            const Zp = this.invertRotation ? -1 : 1;
-            let Tp = pp * this._calculateHandednessMultiplier();
-            this.beta < 0 && (Tp *= -1), this.alpha += Tp * Zp, this.beta += op * Zp, this.radius -= gp
+          _applyRotationAndZoomDelta(YY, QY, bY) {
+            const lY = this.invertRotation ? -1 : 1;
+            let HY = YY * this._calculateHandednessMultiplier();
+            this.beta < 0 && (HY *= -1), this.alpha += HY * lY, this.beta += QY * lY, this.radius -= bY
           }
-          _applyPanDelta(pp, op) {
-            const gp = Dp.l.Gy[0].lgp(pp, op, op);
-            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), gp.multiplyInPlace(this.panningAxis), Dp.r.TransformNormalToRef(gp, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
-              const pp = this.upVector,
-                op = Dp.r.CrossToRef(this._transformedDirection, pp, this._transformedDirection);
-              Dp.r.CrossToRef(pp, op, this._transformedDirection)
+          _applyPanDelta(YY, QY) {
+            const bY = BY.h.Rm[0].TbY(YY, QY, QY);
+            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), bY.multiplyInPlace(this.panningAxis), BY.l.TransformNormalToRef(bY, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
+              const YY = this.upVector,
+                QY = BY.l.CrossToRef(this._transformedDirection, YY, this._transformedDirection);
+              BY.l.CrossToRef(YY, QY, this._transformedDirection)
             } else this.panningAxis.y || (this._transformedDirection.y = 0);
             if (!this._targetHost)
               if (null !== this.panningDistanceLimit) {
-                this._transformedDirection.addInPlace(this.kl);
-                Dp.r.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.kl.Ix(this._transformedDirection)
+                this._transformedDirection.addInPlace(this.LZ);
+                BY.l.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.LZ.K3(this._transformedDirection)
               } else {
                 if (this.parent) {
-                  const pp = Dp.l.Matrix[0];
-                  this.parent.getWorldMatrix().getRotationMatrixToRef(pp), pp.transposeToRef(pp), Dp.r.TransformCoordinatesToRef(this._transformedDirection, pp, this._transformedDirection)
+                  const YY = BY.h.Matrix[0];
+                  this.parent.getWorldMatrix().getRotationMatrixToRef(YY), YY.transposeToRef(YY), BY.l.TransformCoordinatesToRef(this._transformedDirection, YY, this._transformedDirection)
                 }
-                this.kl.addInPlace(this._transformedDirection)
+                this.LZ.addInPlace(this._transformedDirection)
               }
           }
           _checkInputs() {
             if (this._collisionTriggered) return;
             this.inputs.checkInputs();
-            let pp = !1;
+            let YY = !1;
             this.movement.computeCurrentFrameDeltas();
-            const op = this.movement.rotationDeltaCurrentFrame,
-              gp = this.movement.zoomDeltaCurrentFrame,
-              Zp = this.movement.panDeltaCurrentFrame;
-            if (0 === op.x && 0 === op.y && 0 === gp && 0 === Zp.x && 0 === Zp.y || (pp = !0, 0 === op.x && 0 === op.y && 0 === gp || this._applyRotationAndZoomDelta(op.x, op.y, gp), 0 === Zp.x && 0 === Zp.y || this._applyPanDelta(Zp.x, Zp.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), pp = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
+            const QY = this.movement.rotationDeltaCurrentFrame,
+              bY = this.movement.zoomDeltaCurrentFrame,
+              lY = this.movement.panDeltaCurrentFrame;
+            if (0 === QY.x && 0 === QY.y && 0 === bY && 0 === lY.x && 0 === lY.y || (YY = !0, 0 === QY.x && 0 === QY.y && 0 === bY || this._applyRotationAndZoomDelta(QY.x, QY.y, bY), 0 === lY.x && 0 === lY.y || this._applyPanDelta(lY.x, lY.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), YY = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
               this._applyPanDelta(this.inertialPanningX, this.inertialPanningY), this.inertialPanningX *= this.panningInertia, this.inertialPanningY *= this.panningInertia;
-              const op = this._panningEpsilon;
-              Math.abs(this.inertialPanningX) < op && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < op && (this.inertialPanningY = 0), pp = !0
+              const QY = this._panningEpsilon;
+              Math.abs(this.inertialPanningX) < QY && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < QY && (this.inertialPanningY = 0), YY = !0
             }
-            if (pp) this.stopInterpolation();
+            if (YY) this.stopInterpolation();
             else if (this._isInterpolating) {
-              let pp = !1;
-              const op = this._scene.kU().getDeltaTime() / 1e3,
-                gp = 1 - Math.pow(2, -op / this._currentInterpolationFactor),
-                Zp = Pp(this._goalRadius, this.radius);
+              let YY = !1;
+              const QY = this._scene.GK().getDeltaTime() / 1e3,
+                bY = 1 - Math.pow(2, -QY / this._currentInterpolationFactor),
+                lY = UY(this._goalRadius, this.radius);
               if (!isNaN(this._goalTarget.x) || !isNaN(this._goalTarget.y) || !isNaN(this._goalTarget.z)) {
-                const op = Dp.l.Gy[0].set(Pp(this._goalTarget.x, this.kl.x), Pp(this._goalTarget.y, this.kl.y), Pp(this._goalTarget.z, this.kl.z));
-                Dp.r.LerpToRef(this.target, op, gp, this.kl), 10 * Dp.r.Distance(this.target, op) / Zp < jp.d ? (this._goalTarget.set(NaN, NaN, NaN), this.target.Ix(op), this.setTarget(this.target, !1, !0, !0)) : pp = !0
+                const QY = BY.h.Rm[0].set(UY(this._goalTarget.x, this.LZ.x), UY(this._goalTarget.y, this.LZ.y), UY(this._goalTarget.z, this.LZ.z));
+                BY.l.LerpToRef(this.target, QY, bY, this.LZ), 10 * BY.l.Distance(this.target, QY) / lY < CY.e ? (this._goalTarget.set(NaN, NaN, NaN), this.target.K3(QY), this.setTarget(this.target, !1, !0, !0)) : YY = !0
               }
               if (!isNaN(this._goalAlpha) || !isNaN(this._goalBeta)) {
-                const op = Dp.d.RotationAlphaBetaGammaToRef(Pp(this._goalAlpha, this.alpha), Pp(this._goalBeta, this.beta), 0, Dp.l.Quaternion[0]),
-                  Zp = Dp.d.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, Dp.l.Quaternion[1]),
-                  Tp = Dp.d.SlerpToRef(Zp, op, gp, Dp.l.Quaternion[2]);
-                Tp.normalize();
-                const zp = Tp.toAlphaBetaGammaToRef(Dp.l.Gy[0]);
-                if (this.alpha = zp.x, this.beta = zp.y, Tp.isApprox(op, jp.d / 5)) {
+                const QY = BY.f.RotationAlphaBetaGammaToRef(UY(this._goalAlpha, this.alpha), UY(this._goalBeta, this.beta), 0, BY.h.Quaternion[0]),
+                  lY = BY.f.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, BY.h.Quaternion[1]),
+                  HY = BY.f.SlerpToRef(lY, QY, bY, BY.h.Quaternion[2]);
+                HY.normalize();
+                const vY = HY.toAlphaBetaGammaToRef(BY.h.Rm[0]);
+                if (this.alpha = vY.x, this.beta = vY.y, HY.isApprox(QY, CY.e / 5)) {
                   this._goalAlpha = NaN, this._goalBeta = NaN;
-                  const pp = op.toAlphaBetaGammaToRef(Dp.l.Gy[0]);
-                  this.alpha = pp.x, this.beta = pp.y
-                } else pp = !0
+                  const YY = QY.toAlphaBetaGammaToRef(BY.h.Rm[0]);
+                  this.alpha = YY.x, this.beta = YY.y
+                } else YY = !0
               }
-              if (isNaN(this._goalRadius) || (this.radius += (Zp - this.radius) * gp, Math.abs(Zp / this.radius - 1) < jp.d ? (this._goalRadius = NaN, this.radius = Zp) : pp = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
-                const op = Dp.l.Vector2[0].set(Pp(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), Pp(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
-                Dp.n.LerpToRef(this.targetScreenOffset, op, gp, this.targetScreenOffset), Dp.n.Distance(this.targetScreenOffset, op) < jp.d ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.Ix(op)) : pp = !0
+              if (isNaN(this._goalRadius) || (this.radius += (lY - this.radius) * bY, Math.abs(lY / this.radius - 1) < CY.e ? (this._goalRadius = NaN, this.radius = lY) : YY = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
+                const QY = BY.h.Vector2[0].set(UY(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), UY(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
+                BY.i.LerpToRef(this.targetScreenOffset, QY, bY, this.targetScreenOffset), BY.i.Distance(this.targetScreenOffset, QY) < CY.e ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.K3(QY)) : YY = !0
               }
-              this._isInterpolating = pp
+              this._isInterpolating = YY
             }
             this._checkLimits(), super._checkInputs()
           }
@@ -3790,117 +3790,117 @@ export const modules = {
             null === this.lowerBetaLimit || void 0 === this.lowerBetaLimit ? this.allowUpsideDown && this.beta > Math.PI && (this.beta = this.beta - 2 * Math.PI) : this.beta < this.lowerBetaLimit && (this.beta = this.lowerBetaLimit), null === this.upperBetaLimit || void 0 === this.upperBetaLimit ? this.allowUpsideDown && this.beta < -Math.PI && (this.beta = this.beta + 2 * Math.PI) : this.beta > this.upperBetaLimit && (this.beta = this.upperBetaLimit), null !== this.lowerAlphaLimit && this.alpha < this.lowerAlphaLimit && (this.alpha = this.lowerAlphaLimit), null !== this.upperAlphaLimit && this.alpha > this.upperAlphaLimit && (this.alpha = this.upperAlphaLimit), null !== this.lowerRadiusLimit && this.radius < this.lowerRadiusLimit && (this.radius = this.lowerRadiusLimit, this.inertialRadiusOffset = 0), null !== this.upperRadiusLimit && this.radius > this.upperRadiusLimit && (this.radius = this.upperRadiusLimit, this.inertialRadiusOffset = 0), this.target.y = Math.max(this.target.y, this.lowerTargetYLimit)
           }
           rebuildAnglesAndRadius() {
-            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || Dp.r.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
-            const pp = this.alpha;
-            var op, gp;
-            this.alpha = function(pp) {
-              let op = Math.PI / 2;
-              return 0 === pp.x && 0 === pp.z || (op = Math.acos(pp.x / Math.sqrt(Math.pow(pp.x, 2) + Math.pow(pp.z, 2)))), pp.z < 0 && (op = 2 * Math.PI - op), op
-            }(this._computationVector), this.beta = (op = this._computationVector.y, gp = this.radius, Math.acos(op / gp));
-            const Zp = Math.round((pp - this.alpha) / (2 * Math.PI));
-            this.alpha += 2 * Zp * Math.PI, this._checkLimits()
+            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || BY.l.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
+            const YY = this.alpha;
+            var QY, bY;
+            this.alpha = function(YY) {
+              let QY = Math.PI / 2;
+              return 0 === YY.x && 0 === YY.z || (QY = Math.acos(YY.x / Math.sqrt(Math.pow(YY.x, 2) + Math.pow(YY.z, 2)))), YY.z < 0 && (QY = 2 * Math.PI - QY), QY
+            }(this._computationVector), this.beta = (QY = this._computationVector.y, bY = this.radius, Math.acos(QY / bY));
+            const lY = Math.round((YY - this.alpha) / (2 * Math.PI));
+            this.alpha += 2 * lY * Math.PI, this._checkLimits()
           }
-          setPosition(pp) {
-            this._position.equals(pp) || (this._position.Ix(pp), this.rebuildAnglesAndRadius())
+          setPosition(YY) {
+            this._position.equals(YY) || (this._position.K3(YY), this.rebuildAnglesAndRadius())
           }
-          setTarget(pp) {
-            let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-              Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (Zp = this.overrideCloneAlphaBetaRadius ?? Zp, pp.computeWorldMatrix) op && pp.sK ? this._targetBoundingCenter = pp.sK().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, pp.computeWorldMatrix(), this._targetHost = pp, this.kl = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
+          setTarget(YY) {
+            let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+              lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (lY = this.overrideCloneAlphaBetaRadius ?? lY, YY.computeWorldMatrix) QY && YY.x_ ? this._targetBoundingCenter = YY.x_().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, YY.computeWorldMatrix(), this._targetHost = YY, this.LZ = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
             else {
-              const op = pp,
-                Zp = this._getTargetPosition();
-              if (Zp && !gp && Zp.equals(op)) return;
-              this._targetHost = null, this.kl = op, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
+              const QY = YY,
+                lY = this._getTargetPosition();
+              if (lY && !bY && lY.equals(QY)) return;
+              this._targetHost = null, this.LZ = QY, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
             }
-            Zp || this.rebuildAnglesAndRadius()
+            lY || this.rebuildAnglesAndRadius()
           }
           _getViewMatrix() {
-            const pp = Math.cos(this.alpha),
-              op = Math.sin(this.alpha),
-              gp = Math.cos(this.beta);
-            let Zp = Math.sin(this.beta);
-            0 === Zp && (Zp = 1e-4), 0 === this.radius && (this.radius = 1e-4);
-            const Tp = this._getTargetPosition();
-            if (this._computationVector.lgp(this.radius * pp * Zp, this.radius * gp, this.radius * op * Zp), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || Dp.r.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), Tp.addToRef(this._computationVector, this._newPosition), this.rK().collisionsEnabled && this.checkCollisions) {
-              const pp = this.rK().collisionCoordinator;
-              this._collider || (this._collider = pp.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, pp.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
+            const YY = Math.cos(this.alpha),
+              QY = Math.sin(this.alpha),
+              bY = Math.cos(this.beta);
+            let lY = Math.sin(this.beta);
+            0 === lY && (lY = 1e-4), 0 === this.radius && (this.radius = 1e-4);
+            const HY = this._getTargetPosition();
+            if (this._computationVector.TbY(this.radius * YY * lY, this.radius * bY, this.radius * QY * lY), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || BY.l.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), HY.addToRef(this._computationVector, this._newPosition), this.F_().collisionsEnabled && this.checkCollisions) {
+              const YY = this.F_().collisionCoordinator;
+              this._collider || (this._collider = YY.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, YY.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
             } else {
-              this._position.Ix(this._newPosition);
-              let pp = this.upVector;
-              this.allowUpsideDown && Zp < 0 && (pp = pp.pj()), this._computeViewMatrix(this._position, Tp, pp), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
+              this._position.K3(this._newPosition);
+              let YY = this.upVector;
+              this.allowUpsideDown && lY < 0 && (YY = YY.bC()), this._computeViewMatrix(this._position, HY, YY), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
             }
-            return this._currentTarget.Ix(Tp), this._viewMatrix
+            return this._currentTarget.K3(HY), this._viewMatrix
           }
-          zoomOn(pp) {
-            let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            pp = pp || this.rK().meshes;
-            const gp = Ip.c.MinMax(pp);
-            let Zp = this._calculateLowerRadiusFromModelBoundingSphere(gp.min, gp.max);
-            if (Zp = Math.max(Math.min(Zp, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = Zp * this.zoomOnFactor, this.mode === dp.c.ORTHOGRAPHIC_CAMERA) {
-              const pp = this.rK().kU().getAspectRatio(this),
-                op = Zp * this.zoomOnFactor / 2;
-              this.orthoLeft = -op * pp, this.orthoRight = op * pp, this.orthoBottom = -op, this.orthoTop = op
+          zoomOn(YY) {
+            let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            YY = YY || this.F_().meshes;
+            const bY = pY.d.MinMax(YY);
+            let lY = this._calculateLowerRadiusFromModelBoundingSphere(bY.min, bY.max);
+            if (lY = Math.max(Math.min(lY, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = lY * this.zoomOnFactor, this.mode === DY.e.ORTHOGRAPHIC_CAMERA) {
+              const YY = this.F_().GK().getAspectRatio(this),
+                QY = lY * this.zoomOnFactor / 2;
+              this.orthoLeft = -QY * YY, this.orthoRight = QY * YY, this.orthoBottom = -QY, this.orthoTop = QY
             }
             this.focusOn({
-              min: gp.min,
-              max: gp.max,
-              distance: Zp
-            }, op)
+              min: bY.min,
+              max: bY.max,
+              distance: lY
+            }, QY)
           }
-          focusOn(pp) {
-            let op, gp, Zp = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (void 0 === pp.min) {
-              const Zp = pp || this.rK().meshes;
-              op = Ip.c.MinMax(Zp), gp = Dp.r.Distance(op.min, op.max)
+          focusOn(YY) {
+            let QY, bY, lY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (void 0 === YY.min) {
+              const lY = YY || this.F_().meshes;
+              QY = pY.d.MinMax(lY), bY = BY.l.Distance(QY.min, QY.max)
             } else {
-              op = pp, gp = pp.distance
+              QY = YY, bY = YY.distance
             }
-            this.kl = Ip.c.Center(op), Zp || (this.maxZ = 2 * gp)
+            this.LZ = pY.d.Center(QY), lY || (this.maxZ = 2 * bY)
           }
-          createRigCamera(op, gp) {
-            let Zp = 0;
+          createRigCamera(QY, bY) {
+            let lY = 0;
             switch (this.cameraRigMode) {
-              case dp.c.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case dp.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case dp.c.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case dp.c.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case dp.c.RIG_MODE_VR:
-                Zp = this._cameraRigParams.stereoHalfAngle * (0 === gp ? 1 : -1);
+              case DY.e.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case DY.e.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case DY.e.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case DY.e.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case DY.e.RIG_MODE_VR:
+                lY = this._cameraRigParams.stereoHalfAngle * (0 === bY ? 1 : -1);
                 break;
-              case dp.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                Zp = this._cameraRigParams.stereoHalfAngle * (0 === gp ? -1 : 1)
+              case DY.e.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                lY = this._cameraRigParams.stereoHalfAngle * (0 === bY ? -1 : 1)
             }
-            const Tp = new pp(op, this.alpha + Zp, this.beta, this.radius, this.kl, this.rK());
-            return Tp._cameraRigParams = {}, Tp.isRigCamera = !0, Tp.rigParent = this, Tp.upVector = this.upVector, Tp.mode = this.mode, Tp.orthoLeft = this.orthoLeft, Tp.orthoRight = this.orthoRight, Tp.orthoBottom = this.orthoBottom, Tp.orthoTop = this.orthoTop, Tp
+            const HY = new YY(QY, this.alpha + lY, this.beta, this.radius, this.LZ, this.F_());
+            return HY._cameraRigParams = {}, HY.isRigCamera = !0, HY.rigParent = this, HY.upVector = this.upVector, HY.mode = this.mode, HY.orthoLeft = this.orthoLeft, HY.orthoRight = this.orthoRight, HY.orthoBottom = this.orthoBottom, HY.orthoTop = this.orthoTop, HY
           }
           _updateRigCameras() {
-            const pp = this._rigCameras[0],
-              op = this._rigCameras[1];
-            switch (pp.beta = op.beta = this.beta, this.cameraRigMode) {
-              case dp.c.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case dp.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case dp.c.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case dp.c.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case dp.c.RIG_MODE_VR:
-                pp.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, op.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
+            const YY = this._rigCameras[0],
+              QY = this._rigCameras[1];
+            switch (YY.beta = QY.beta = this.beta, this.cameraRigMode) {
+              case DY.e.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
+              case DY.e.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
+              case DY.e.RIG_MODE_STEREOSCOPIC_OVERUNDER:
+              case DY.e.RIG_MODE_STEREOSCOPIC_INTERLACED:
+              case DY.e.RIG_MODE_VR:
+                YY.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, QY.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
                 break;
-              case dp.c.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                pp.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, op.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
+              case DY.e.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
+                YY.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, QY.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
             }
             super._updateRigCameras()
           }
-          _calculateLowerRadiusFromModelBoundingSphere(pp, op) {
-            let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            const Zp = Dp.r.Distance(pp, op),
-              Tp = this.rK().kU().getAspectRatio(this),
-              zp = Math.tan(this.fov / 2),
-              Op = zp * Tp,
-              ap = .5 * Zp * gp,
-              Bp = ap * Math.sqrt(1 + 1 / (Op * Op)),
-              Ip = ap * Math.sqrt(1 + 1 / (zp * zp));
-            return Math.max(Bp, Ip)
+          _calculateLowerRadiusFromModelBoundingSphere(YY, QY) {
+            let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+            const lY = BY.l.Distance(YY, QY),
+              HY = this.F_().GK().getAspectRatio(this),
+              vY = Math.tan(this.fov / 2),
+              qY = vY * HY,
+              VY = .5 * lY * bY,
+              yY = VY * Math.sqrt(1 + 1 / (qY * qY)),
+              pY = VY * Math.sqrt(1 + 1 / (vY * vY));
+            return Math.max(yY, pY)
           }
           dispose() {
             this.inputs.clear(), super.dispose()
@@ -3909,417 +3909,417 @@ export const modules = {
             return "ArcRotateCamera"
           }
         }, (() => {
-          const Op = "function" === typeof Symbol && Symbol.metadata ? Object.create(hp[Symbol.metadata] ?? null) : void 0;
-          op = [(0, zp.J)()], gp = [(0, zp.J)()], Zp = [(0, zp.J)()], Bp = [(0, zp.J)()], lp = [(0, zp.I)("target")], bp = [(0, zp.A)("targetHost")], Cp = [(0, zp.J)()], ip = [(0, zp.J)()], vp = [(0, zp.J)()], Rp = [(0, zp.J)()], Fp = [(0, zp.J)()], Ap = [(0, zp.J)()], yp = [(0, zp.J)()], sp = [(0, zp.J)()], Jp = [(0, zp.J)()], Lp = [(0, zp.J)()], kp = [(0, zp.J)()], Mp = [(0, zp.J)()], np = [(0, zp.J)()], Xp = [(0, zp.J)()], Wp = [(0, zp.I)()], cp = [(0, zp.J)()], Gp = [(0, zp.J)()], Hp = [(0, zp.J)()], Yp = [(0, zp.H)()], xp = [(0, zp.J)()], Qp = [(0, zp.J)()], Ep = [(0, zp.J)()], (0, Tp.j)(pp, null, Cp, {
+          const qY = "function" === typeof Symbol && Symbol.metadata ? Object.create(aY[Symbol.metadata] ?? null) : void 0;
+          QY = [(0, vY.F)()], bY = [(0, vY.F)()], lY = [(0, vY.F)()], yY = [(0, vY.F)()], ZY = [(0, vY.C)("target")], fY = [(0, vY.u)("targetHost")], FY = [(0, vY.F)()], xY = [(0, vY.F)()], AY = [(0, vY.F)()], mY = [(0, vY.F)()], PY = [(0, vY.F)()], rY = [(0, vY.F)()], jY = [(0, vY.F)()], cY = [(0, vY.F)()], hY = [(0, vY.F)()], wY = [(0, vY.F)()], dY = [(0, vY.F)()], gY = [(0, vY.F)()], zY = [(0, vY.F)()], iY = [(0, vY.F)()], OY = [(0, vY.C)()], WY = [(0, vY.F)()], tY = [(0, vY.F)()], NY = [(0, vY.F)()], IY = [(0, vY.B)()], sY = [(0, vY.F)()], nY = [(0, vY.F)()], MY = [(0, vY.F)()], (0, HY.k)(YY, null, FY, {
             kind: "getter",
             name: "inertialAlphaOffset",
             static: !1,
             private: !1,
             access: {
-              has: pp => "inertialAlphaOffset" in pp,
-              get: pp => pp.inertialAlphaOffset
+              has: YY => "inertialAlphaOffset" in YY,
+              get: YY => YY.inertialAlphaOffset
             },
-            metadata: Op
-          }, null, tp), (0, Tp.j)(pp, null, ip, {
+            metadata: qY
+          }, null, XY), (0, HY.k)(YY, null, xY, {
             kind: "getter",
             name: "inertialBetaOffset",
             static: !1,
             private: !1,
             access: {
-              has: pp => "inertialBetaOffset" in pp,
-              get: pp => pp.inertialBetaOffset
+              has: YY => "inertialBetaOffset" in YY,
+              get: YY => YY.inertialBetaOffset
             },
-            metadata: Op
-          }, null, tp), (0, Tp.j)(pp, null, vp, {
+            metadata: qY
+          }, null, XY), (0, HY.k)(YY, null, AY, {
             kind: "getter",
             name: "inertialRadiusOffset",
             static: !1,
             private: !1,
             access: {
-              has: pp => "inertialRadiusOffset" in pp,
-              get: pp => pp.inertialRadiusOffset
+              has: YY => "inertialRadiusOffset" in YY,
+              get: YY => YY.inertialRadiusOffset
             },
-            metadata: Op
-          }, null, tp), (0, Tp.j)(pp, null, cp, {
+            metadata: qY
+          }, null, XY), (0, HY.k)(YY, null, WY, {
             kind: "getter",
             name: "panningInertia",
             static: !1,
             private: !1,
             access: {
-              has: pp => "panningInertia" in pp,
-              get: pp => pp.panningInertia
+              has: YY => "panningInertia" in YY,
+              get: YY => YY.panningInertia
             },
-            metadata: Op
-          }, null, tp), (0, Tp.j)(pp, null, Gp, {
+            metadata: qY
+          }, null, XY), (0, HY.k)(YY, null, tY, {
             kind: "getter",
             name: "zoomToMouseLocation",
             static: !1,
             private: !1,
             access: {
-              has: pp => "zoomToMouseLocation" in pp,
-              get: pp => pp.zoomToMouseLocation
+              has: YY => "zoomToMouseLocation" in YY,
+              get: YY => YY.zoomToMouseLocation
             },
-            metadata: Op
-          }, null, tp), (0, Tp.j)(null, null, op, {
+            metadata: qY
+          }, null, XY), (0, HY.k)(null, null, QY, {
             kind: "field",
             name: "alpha",
             static: !1,
             private: !1,
             access: {
-              has: pp => "alpha" in pp,
-              get: pp => pp.alpha,
-              set: (pp, op) => {
-                pp.alpha = op
+              has: YY => "alpha" in YY,
+              get: YY => YY.alpha,
+              set: (YY, QY) => {
+                YY.alpha = QY
               }
             },
-            metadata: Op
-          }, ep, fp), (0, Tp.j)(null, null, gp, {
+            metadata: qY
+          }, TY, RY), (0, HY.k)(null, null, bY, {
             kind: "field",
             name: "beta",
             static: !1,
             private: !1,
             access: {
-              has: pp => "beta" in pp,
-              get: pp => pp.beta,
-              set: (pp, op) => {
-                pp.beta = op
+              has: YY => "beta" in YY,
+              get: YY => YY.beta,
+              set: (YY, QY) => {
+                YY.beta = QY
               }
             },
-            metadata: Op
-          }, Kp, Np), (0, Tp.j)(null, null, Zp, {
+            metadata: qY
+          }, SY, JY), (0, HY.k)(null, null, lY, {
             kind: "field",
             name: "radius",
             static: !1,
             private: !1,
             access: {
-              has: pp => "radius" in pp,
-              get: pp => pp.radius,
-              set: (pp, op) => {
-                pp.radius = op
+              has: YY => "radius" in YY,
+              get: YY => YY.radius,
+              set: (YY, QY) => {
+                YY.radius = QY
               }
             },
-            metadata: Op
-          }, po, oo), (0, Tp.j)(null, null, Bp, {
+            metadata: qY
+          }, kY, YQ), (0, HY.k)(null, null, yY, {
             kind: "field",
             name: "overrideCloneAlphaBetaRadius",
             static: !1,
             private: !1,
             access: {
-              has: pp => "overrideCloneAlphaBetaRadius" in pp,
-              get: pp => pp.overrideCloneAlphaBetaRadius,
-              set: (pp, op) => {
-                pp.overrideCloneAlphaBetaRadius = op
+              has: YY => "overrideCloneAlphaBetaRadius" in YY,
+              get: YY => YY.overrideCloneAlphaBetaRadius,
+              set: (YY, QY) => {
+                YY.overrideCloneAlphaBetaRadius = QY
               }
             },
-            metadata: Op
-          }, go, Zo), (0, Tp.j)(null, null, lp, {
+            metadata: qY
+          }, QQ, bQ), (0, HY.k)(null, null, ZY, {
             kind: "field",
-            name: "kl",
+            name: "LZ",
             static: !1,
             private: !1,
             access: {
-              has: pp => "kl" in pp,
-              get: pp => pp.kl,
-              set: (pp, op) => {
-                pp.kl = op
+              has: YY => "LZ" in YY,
+              get: YY => YY.LZ,
+              set: (YY, QY) => {
+                YY.LZ = QY
               }
             },
-            metadata: Op
-          }, To, zo), (0, Tp.j)(null, null, bp, {
+            metadata: qY
+          }, lQ, HQ), (0, HY.k)(null, null, fY, {
             kind: "field",
             name: "_targetHost",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_targetHost" in pp,
-              get: pp => pp._targetHost,
-              set: (pp, op) => {
-                pp._targetHost = op
+              has: YY => "_targetHost" in YY,
+              get: YY => YY._targetHost,
+              set: (YY, QY) => {
+                YY._targetHost = QY
               }
             },
-            metadata: Op
-          }, Oo, Do), (0, Tp.j)(null, null, Rp, {
+            metadata: qY
+          }, vQ, qQ), (0, HY.k)(null, null, mY, {
             kind: "field",
             name: "lowerAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "lowerAlphaLimit" in pp,
-              get: pp => pp.lowerAlphaLimit,
-              set: (pp, op) => {
-                pp.lowerAlphaLimit = op
+              has: YY => "lowerAlphaLimit" in YY,
+              get: YY => YY.lowerAlphaLimit,
+              set: (YY, QY) => {
+                YY.lowerAlphaLimit = QY
               }
             },
-            metadata: Op
-          }, ao, Bo), (0, Tp.j)(null, null, Fp, {
+            metadata: qY
+          }, BQ, VQ), (0, HY.k)(null, null, PY, {
             kind: "field",
             name: "upperAlphaLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "upperAlphaLimit" in pp,
-              get: pp => pp.upperAlphaLimit,
-              set: (pp, op) => {
-                pp.upperAlphaLimit = op
+              has: YY => "upperAlphaLimit" in YY,
+              get: YY => YY.upperAlphaLimit,
+              set: (YY, QY) => {
+                YY.upperAlphaLimit = QY
               }
             },
-            metadata: Op
-          }, Io, bo), (0, Tp.j)(null, null, Ap, {
+            metadata: qY
+          }, yQ, pQ), (0, HY.k)(null, null, rY, {
             kind: "field",
             name: "lowerBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "lowerBetaLimit" in pp,
-              get: pp => pp.lowerBetaLimit,
-              set: (pp, op) => {
-                pp.lowerBetaLimit = op
+              has: YY => "lowerBetaLimit" in YY,
+              get: YY => YY.lowerBetaLimit,
+              set: (YY, QY) => {
+                YY.lowerBetaLimit = QY
               }
             },
-            metadata: Op
-          }, jo, qo), (0, Tp.j)(null, null, yp, {
+            metadata: qY
+          }, ZQ, fQ), (0, HY.k)(null, null, jY, {
             kind: "field",
             name: "upperBetaLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "upperBetaLimit" in pp,
-              get: pp => pp.upperBetaLimit,
-              set: (pp, op) => {
-                pp.upperBetaLimit = op
+              has: YY => "upperBetaLimit" in YY,
+              get: YY => YY.upperBetaLimit,
+              set: (YY, QY) => {
+                YY.upperBetaLimit = QY
               }
             },
-            metadata: Op
-          }, Co, io), (0, Tp.j)(null, null, sp, {
+            metadata: qY
+          }, CQ, oQ), (0, HY.k)(null, null, cY, {
             kind: "field",
             name: "lowerRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "lowerRadiusLimit" in pp,
-              get: pp => pp.lowerRadiusLimit,
-              set: (pp, op) => {
-                pp.lowerRadiusLimit = op
+              has: YY => "lowerRadiusLimit" in YY,
+              get: YY => YY.lowerRadiusLimit,
+              set: (YY, QY) => {
+                YY.lowerRadiusLimit = QY
               }
             },
-            metadata: Op
-          }, Uo, ro), (0, Tp.j)(null, null, Jp, {
+            metadata: qY
+          }, FQ, xQ), (0, HY.k)(null, null, hY, {
             kind: "field",
             name: "upperRadiusLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "upperRadiusLimit" in pp,
-              get: pp => pp.upperRadiusLimit,
-              set: (pp, op) => {
-                pp.upperRadiusLimit = op
+              has: YY => "upperRadiusLimit" in YY,
+              get: YY => YY.upperRadiusLimit,
+              set: (YY, QY) => {
+                YY.upperRadiusLimit = QY
               }
             },
-            metadata: Op
-          }, Vo, vo), (0, Tp.j)(null, null, Lp, {
+            metadata: qY
+          }, KQ, eQ), (0, HY.k)(null, null, wY, {
             kind: "field",
             name: "lowerTargetYLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "lowerTargetYLimit" in pp,
-              get: pp => pp.lowerTargetYLimit,
-              set: (pp, op) => {
-                pp.lowerTargetYLimit = op
+              has: YY => "lowerTargetYLimit" in YY,
+              get: YY => YY.lowerTargetYLimit,
+              set: (YY, QY) => {
+                YY.lowerTargetYLimit = QY
               }
             },
-            metadata: Op
-          }, So, Ro), (0, Tp.j)(null, null, kp, {
+            metadata: qY
+          }, DQ, GQ), (0, HY.k)(null, null, dY, {
             kind: "field",
             name: "inertialPanningX",
             static: !1,
             private: !1,
             access: {
-              has: pp => "inertialPanningX" in pp,
-              get: pp => pp.inertialPanningX,
-              set: (pp, op) => {
-                pp.inertialPanningX = op
+              has: YY => "inertialPanningX" in YY,
+              get: YY => YY.inertialPanningX,
+              set: (YY, QY) => {
+                YY.inertialPanningX = QY
               }
             },
-            metadata: Op
-          }, Fo, Ao), (0, Tp.j)(null, null, Mp, {
+            metadata: qY
+          }, AQ, LQ), (0, HY.k)(null, null, gY, {
             kind: "field",
             name: "inertialPanningY",
             static: !1,
             private: !1,
             access: {
-              has: pp => "inertialPanningY" in pp,
-              get: pp => pp.inertialPanningY,
-              set: (pp, op) => {
-                pp.inertialPanningY = op
+              has: YY => "inertialPanningY" in YY,
+              get: YY => YY.inertialPanningY,
+              set: (YY, QY) => {
+                YY.inertialPanningY = QY
               }
             },
-            metadata: Op
-          }, yo, so), (0, Tp.j)(null, null, np, {
+            metadata: qY
+          }, mQ, PQ), (0, HY.k)(null, null, zY, {
             kind: "field",
             name: "pinchToPanMaxDistance",
             static: !1,
             private: !1,
             access: {
-              has: pp => "pinchToPanMaxDistance" in pp,
-              get: pp => pp.pinchToPanMaxDistance,
-              set: (pp, op) => {
-                pp.pinchToPanMaxDistance = op
+              has: YY => "pinchToPanMaxDistance" in YY,
+              get: YY => YY.pinchToPanMaxDistance,
+              set: (YY, QY) => {
+                YY.pinchToPanMaxDistance = QY
               }
             },
-            metadata: Op
-          }, Jo, Lo), (0, Tp.j)(null, null, Xp, {
+            metadata: qY
+          }, rQ, jQ), (0, HY.k)(null, null, iY, {
             kind: "field",
             name: "panningDistanceLimit",
             static: !1,
             private: !1,
             access: {
-              has: pp => "panningDistanceLimit" in pp,
-              get: pp => pp.panningDistanceLimit,
-              set: (pp, op) => {
-                pp.panningDistanceLimit = op
+              has: YY => "panningDistanceLimit" in YY,
+              get: YY => YY.panningDistanceLimit,
+              set: (YY, QY) => {
+                YY.panningDistanceLimit = QY
               }
             },
-            metadata: Op
-          }, ko, Mo), (0, Tp.j)(null, null, Wp, {
+            metadata: qY
+          }, cQ, hQ), (0, HY.k)(null, null, OY, {
             kind: "field",
             name: "panningOriginTarget",
             static: !1,
             private: !1,
             access: {
-              has: pp => "panningOriginTarget" in pp,
-              get: pp => pp.panningOriginTarget,
-              set: (pp, op) => {
-                pp.panningOriginTarget = op
+              has: YY => "panningOriginTarget" in YY,
+              get: YY => YY.panningOriginTarget,
+              set: (YY, QY) => {
+                YY.panningOriginTarget = QY
               }
             },
-            metadata: Op
-          }, no, Xo), (0, Tp.j)(null, null, Hp, {
+            metadata: qY
+          }, wQ, dQ), (0, HY.k)(null, null, NY, {
             kind: "field",
             name: "zoomOnFactor",
             static: !1,
             private: !1,
             access: {
-              has: pp => "zoomOnFactor" in pp,
-              get: pp => pp.zoomOnFactor,
-              set: (pp, op) => {
-                pp.zoomOnFactor = op
+              has: YY => "zoomOnFactor" in YY,
+              get: YY => YY.zoomOnFactor,
+              set: (YY, QY) => {
+                YY.zoomOnFactor = QY
               }
             },
-            metadata: Op
-          }, mo, Wo), (0, Tp.j)(null, null, Yp, {
+            metadata: qY
+          }, gQ, zQ), (0, HY.k)(null, null, IY, {
             kind: "field",
             name: "targetScreenOffset",
             static: !1,
             private: !1,
             access: {
-              has: pp => "targetScreenOffset" in pp,
-              get: pp => pp.targetScreenOffset,
-              set: (pp, op) => {
-                pp.targetScreenOffset = op
+              has: YY => "targetScreenOffset" in YY,
+              get: YY => YY.targetScreenOffset,
+              set: (YY, QY) => {
+                YY.targetScreenOffset = QY
               }
             },
-            metadata: Op
-          }, co, Go), (0, Tp.j)(null, null, xp, {
+            metadata: qY
+          }, iQ, uQ), (0, HY.k)(null, null, sY, {
             kind: "field",
             name: "allowUpsideDown",
             static: !1,
             private: !1,
             access: {
-              has: pp => "allowUpsideDown" in pp,
-              get: pp => pp.allowUpsideDown,
-              set: (pp, op) => {
-                pp.allowUpsideDown = op
+              has: YY => "allowUpsideDown" in YY,
+              get: YY => YY.allowUpsideDown,
+              set: (YY, QY) => {
+                YY.allowUpsideDown = QY
               }
             },
-            metadata: Op
-          }, wo, Po), (0, Tp.j)(null, null, Qp, {
+            metadata: qY
+          }, OQ, WQ), (0, HY.k)(null, null, nY, {
             kind: "field",
             name: "useInputToRestoreState",
             static: !1,
             private: !1,
             access: {
-              has: pp => "useInputToRestoreState" in pp,
-              get: pp => pp.useInputToRestoreState,
-              set: (pp, op) => {
-                pp.useInputToRestoreState = op
+              has: YY => "useInputToRestoreState" in YY,
+              get: YY => YY.useInputToRestoreState,
+              set: (YY, QY) => {
+                YY.useInputToRestoreState = QY
               }
             },
-            metadata: Op
-          }, Ho, uo), (0, Tp.j)(null, null, Ep, {
+            metadata: qY
+          }, tQ, EQ), (0, HY.k)(null, null, MY, {
             kind: "field",
             name: "restoreStateInterpolationFactor",
             static: !1,
             private: !1,
             access: {
-              has: pp => "restoreStateInterpolationFactor" in pp,
-              get: pp => pp.restoreStateInterpolationFactor,
-              set: (pp, op) => {
-                pp.restoreStateInterpolationFactor = op
+              has: YY => "restoreStateInterpolationFactor" in YY,
+              get: YY => YY.restoreStateInterpolationFactor,
+              set: (YY, QY) => {
+                YY.restoreStateInterpolationFactor = QY
               }
             },
-            metadata: Op
-          }, Yo, xo), Op && Object.defineProperty(pp, Symbol.metadata, {
+            metadata: qY
+          }, UQ, NQ), qY && Object.defineProperty(YY, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: Op
+            value: qY
           })
-        })(), pp
+        })(), YY
       })(),
-      Yp = !1;
-    Yp || (Yp = !0, Bp.e.AddNodeConstructor("ArcRotateCamera", ((pp, op) => () => new Hp(pp, 0, 0, 1, Dp.r.Zero(), op))), (0, Wp.g)("BABYLON.ArcRotateCamera", Hp))
+      IY = !1;
+    IY || (IY = !0, yY.e.AddNodeConstructor("ArcRotateCamera", ((YY, QY) => () => new NY(YY, 0, 0, 1, BY.l.Zero(), QY))), (0, OY.h)("BABYLON.ArcRotateCamera", NY))
   },
-  44485: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => dp
+  44737: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => DY
     });
-    var Zp = gp(42356),
-      Tp = gp(42358),
-      zp = gp(42197),
-      Op = gp(42311),
-      Dp = gp(42350),
-      ap = gp(44493),
-      Bp = gp(42347),
-      Ip = gp(42143),
-      lp = gp(42378),
-      bp = gp(42136),
-      jp = gp(42162),
-      qp = gp(42398),
-      Cp = gp(42373),
-      ip = gp(42421);
-    var Up = gp(42199);
-    let rp = !1;
-    let dp = (() => {
-        var pp;
-        let op, gp, Bp, dp, Vp, vp, Sp, Rp, Fp, Ap = Dp.c,
-          yp = [],
-          sp = [],
-          Jp = [],
-          Lp = [],
-          kp = [],
-          Mp = [],
-          np = [],
-          Xp = [],
-          mp = [],
-          Wp = [],
-          cp = [],
-          Gp = [],
-          wp = [],
-          Pp = [],
-          Hp = [];
-        return pp = class extends Ap {
-          set boundingBoxSize(pp) {
-            if (this._boundingBoxSize && this._boundingBoxSize.equals(pp)) return;
-            this._boundingBoxSize = pp;
-            const op = this.rK();
-            op && op.markAllMaterialsAsDirty(1)
+    var lY = bY(42610),
+      HY = bY(42618),
+      vY = bY(42490),
+      qY = bY(42582),
+      BY = bY(42603),
+      VY = bY(44742),
+      yY = bY(42601),
+      pY = bY(42421),
+      ZY = bY(42642),
+      fY = bY(42414),
+      CY = bY(42441),
+      oY = bY(42665),
+      FY = bY(42628),
+      xY = bY(42686);
+    var KY = bY(42493);
+    let eY = !1;
+    let DY = (() => {
+        var YY;
+        let QY, bY, yY, DY, GY, AY, LY, mY, PY, rY = BY.d,
+          jY = [],
+          cY = [],
+          hY = [],
+          wY = [],
+          dY = [],
+          gY = [],
+          zY = [],
+          iY = [],
+          uY = [],
+          OY = [],
+          WY = [],
+          tY = [],
+          EY = [],
+          UY = [],
+          NY = [];
+        return YY = class extends rY {
+          set boundingBoxSize(YY) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(YY)) return;
+            this._boundingBoxSize = YY;
+            const QY = this.F_();
+            QY && QY.markAllMaterialsAsDirty(1)
           }
           get boundingBoxSize() {
             return this._boundingBoxSize
           }
-          set rotationY(pp) {
-            this._rotationY = pp, this.setReflectionTextureMatrix(Op.c.RotationY(this._rotationY))
+          set rotationY(YY) {
+            this._rotationY = YY, this.setReflectionTextureMatrix(qY.d.RotationY(this._rotationY))
           }
           get rotationY() {
             return this._rotationY
@@ -4330,362 +4330,362 @@ export const modules = {
           get forcedExtension() {
             return this._forcedExtension
           }
-          constructor(pp, op) {
-            let gp, Tp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              Dp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              Bp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              lp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-              dp = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
-              Vp = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-              vp = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              Sp = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-              Rp = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
-              Fp = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
-              Ap = arguments.length > 13 ? arguments[13] : void 0,
-              Yp = arguments.length > 14 ? arguments[14] : void 0;
-            super(op), this._delayedOnLoad = (0, Zp.n)(this, yp), this.onLoadObservable = new Ip.d, this.url = (0, Zp.n)(this, sp, void 0), this.boundingBoxPosition = ((0, Zp.n)(this, Jp), (0, Zp.n)(this, Lp, Op.r.Zero())), this._boundingBoxSize = (0, Zp.n)(this, kp), this._rotationY = 0, this._files = (0, Zp.n)(this, Mp, null), this._forcedExtension = ((0, Zp.n)(this, np), (0, Zp.n)(this, Xp, null)), this._extensions = ((0, Zp.n)(this, mp), (0, Zp.n)(this, Wp, null)), this._textureMatrix = ((0, Zp.n)(this, cp), (0, Zp.n)(this, Gp, void 0)), this._textureMatrixRefraction = ((0, Zp.n)(this, wp), (0, Zp.n)(this, Pp, new Op.c)), this._format = (0, Zp.n)(this, Hp), this._buffer = null, rp || (rp = !0, Up.d.prototype._partialLoadFile = function(pp, op, gp, Zp) {
-              let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-              this._loadFile(pp, (pp => {
-                gp[op] = pp, gp._internalCount++, 6 === gp._internalCount && Zp(gp)
-              }), void 0, void 0, !0, ((pp, op) => {
-                Tp && pp && Tp(pp.status + " " + pp.statusText, op)
+          constructor(YY, QY) {
+            let bY, HY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              vY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              BY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              yY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              ZY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              DY = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              GY = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              AY = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              LY = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              mY = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              PY = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              rY = arguments.length > 13 ? arguments[13] : void 0,
+              IY = arguments.length > 14 ? arguments[14] : void 0;
+            super(QY), this._delayedOnLoad = (0, lY.l)(this, jY), this.onLoadObservable = new pY.d, this.url = (0, lY.l)(this, cY, void 0), this.boundingBoxPosition = ((0, lY.l)(this, hY), (0, lY.l)(this, wY, qY.l.Zero())), this._boundingBoxSize = (0, lY.l)(this, dY), this._rotationY = 0, this._files = (0, lY.l)(this, gY, null), this._forcedExtension = ((0, lY.l)(this, zY), (0, lY.l)(this, iY, null)), this._extensions = ((0, lY.l)(this, uY), (0, lY.l)(this, OY, null)), this._textureMatrix = ((0, lY.l)(this, WY), (0, lY.l)(this, tY, void 0)), this._textureMatrixRefraction = ((0, lY.l)(this, EY), (0, lY.l)(this, UY, new qY.d)), this._format = (0, lY.l)(this, NY), this._buffer = null, eY || (eY = !0, KY.e.prototype._partialLoadFile = function(YY, QY, bY, lY) {
+              let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(YY, (YY => {
+                bY[QY] = YY, bY._internalCount++, 6 === bY._internalCount && lY(bY)
+              }), void 0, void 0, !0, ((YY, QY) => {
+                HY && YY && HY(YY.status + " " + YY.statusText, QY)
               }))
-            }, Up.d.prototype._cascadeLoadFiles = function(pp, op, gp) {
-              let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-              const Tp = [];
-              Tp._internalCount = 0;
-              for (let zp = 0; zp < 6; zp++) this._partialLoadFile(gp[zp], zp, Tp, op, Zp)
-            }, Up.d.prototype._cascadeLoadImgs = function(pp, op, gp, Zp) {
-              let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                zp = arguments.length > 5 ? arguments[5] : void 0;
-              const Op = [];
-              Op._internalCount = 0;
-              for (let Dp = 0; Dp < 6; Dp++) this._partialLoadImg(Zp[Dp], Dp, Op, pp, op, gp, Tp, zp)
-            }, Up.d.prototype._partialLoadImg = function(pp, op, gp, Zp, Tp, zp) {
-              let Op = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
-                Dp = arguments.length > 7 ? arguments[7] : void 0;
-              const ap = (0, Cp.c)();
-              (0, qp.l)(pp, (pp => {
-                gp[op] = pp, gp._internalCount++, Zp && Zp.removePendingData(ap), 6 === gp._internalCount && zp && zp(Tp, gp)
-              }), ((pp, op) => {
-                Zp && Zp.removePendingData(ap), Op && Op(pp, op)
-              }), Zp ? Zp.offlineProvider : null, Dp), Zp && Zp.addPendingData(ap)
-            }, Up.d.prototype.createCubeTextureBase = function(pp, op, gp, Zp) {
-              let Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-                zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-                Op = arguments.length > 6 ? arguments[6] : void 0,
-                Dp = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-                ap = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
-                Bp = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-                Ip = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-                lp = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
-                qp = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
-                Cp = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
-                Up = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
-                rp = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
-              const dp = lp || new bp.d(this, 7);
-              dp.isCube = !0, dp.url = pp, dp.generateMipMaps = !Zp, dp._lodGenerationScale = Bp, dp._lodGenerationOffset = Ip, dp._useSRGBBuffer = !!Up && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!Zp), dp !== lp && (dp.label = pp.substring(0, 60)), this._doNotHandleContextLost || (dp._extension = Dp, dp._files = gp, dp._buffer = rp);
-              const Vp = pp;
-              this._transformTextureUrl && !lp && (pp = this._transformTextureUrl(pp));
-              const vp = Dp ?? function(pp) {
-                  const op = pp.split("?")[0],
-                    gp = op.lastIndexOf(".");
-                  return gp > -1 ? op.substring(gp).toLowerCase() : ""
-                }(pp),
-                Sp = (0, ip.b)(vp),
-                Rp = (pp, op) => {
-                  dp.dispose(), zp ? zp(pp, op) : pp && jp.c.Warn(pp)
+            }, KY.e.prototype._cascadeLoadFiles = function(YY, QY, bY) {
+              let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const HY = [];
+              HY._internalCount = 0;
+              for (let vY = 0; vY < 6; vY++) this._partialLoadFile(bY[vY], vY, HY, QY, lY)
+            }, KY.e.prototype._cascadeLoadImgs = function(YY, QY, bY, lY) {
+              let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                vY = arguments.length > 5 ? arguments[5] : void 0;
+              const qY = [];
+              qY._internalCount = 0;
+              for (let BY = 0; BY < 6; BY++) this._partialLoadImg(lY[BY], BY, qY, YY, QY, bY, HY, vY)
+            }, KY.e.prototype._partialLoadImg = function(YY, QY, bY, lY, HY, vY) {
+              let qY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                BY = arguments.length > 7 ? arguments[7] : void 0;
+              const VY = (0, FY.c)();
+              (0, oY.i)(YY, (YY => {
+                bY[QY] = YY, bY._internalCount++, lY && lY.removePendingData(VY), 6 === bY._internalCount && vY && vY(HY, bY)
+              }), ((YY, QY) => {
+                lY && lY.removePendingData(VY), qY && qY(YY, QY)
+              }), lY ? lY.offlineProvider : null, BY), lY && lY.addPendingData(VY)
+            }, KY.e.prototype.createCubeTextureBase = function(YY, QY, bY, lY) {
+              let HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                qY = arguments.length > 6 ? arguments[6] : void 0,
+                BY = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                VY = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                yY = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                pY = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                ZY = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                oY = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                FY = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                KY = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                eY = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const DY = ZY || new fY.b(this, 7);
+              DY.isCube = !0, DY.url = YY, DY.generateMipMaps = !lY, DY._lodGenerationScale = yY, DY._lodGenerationOffset = pY, DY._useSRGBBuffer = !!KY && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!lY), DY !== ZY && (DY.label = YY.substring(0, 60)), this._doNotHandleContextLost || (DY._extension = BY, DY._files = bY, DY._buffer = eY);
+              const GY = YY;
+              this._transformTextureUrl && !ZY && (YY = this._transformTextureUrl(YY));
+              const AY = BY ?? function(YY) {
+                  const QY = YY.split("?")[0],
+                    bY = QY.lastIndexOf(".");
+                  return bY > -1 ? QY.substring(bY).toLowerCase() : ""
+                }(YY),
+                LY = (0, xY.d)(AY),
+                mY = (YY, QY) => {
+                  DY.dispose(), vY ? vY(YY, QY) : YY && CY.e.Warn(YY)
                 },
-                Fp = (zp, lp) => {
-                  pp === Vp ? zp && Rp(zp.status + " " + zp.statusText, lp) : (jp.c.Warn(`Failed to load ${pp}, falling back to the ${Vp}`), this.createCubeTextureBase(Vp, op, gp, !!Zp, Tp, Rp, Op, Dp, ap, Bp, Ip, dp, qp, Cp, Up, rp))
+                PY = (vY, ZY) => {
+                  YY === GY ? vY && mY(vY.status + " " + vY.statusText, ZY) : (CY.e.Warn(`Failed to load ${YY}, falling back to the ${GY}`), this.createCubeTextureBase(GY, QY, bY, !!lY, HY, mY, qY, BY, VY, yY, pY, DY, oY, FY, KY, eY))
                 };
-              if (Sp) Sp.then((Zp => {
-                const zp = pp => {
-                  qp && qp(dp, pp), Zp.loadCubeData(pp, dp, ap, Tp, ((pp, op) => {
-                    Rp(pp, op)
+              if (LY) LY.then((lY => {
+                const vY = YY => {
+                  oY && oY(DY, YY), lY.loadCubeData(YY, DY, VY, HY, ((YY, QY) => {
+                    mY(YY, QY)
                   }))
                 };
-                rp ? zp(rp) : gp && 6 === gp.length ? Zp.supportCascades ? this._cascadeLoadFiles(op, (pp => zp(pp.map((pp => new Uint8Array(pp))))), gp, Rp) : Rp("Textures type does not support cascades.") : this._loadFile(pp, (pp => zp(new Uint8Array(pp))), void 0, op ? op.offlineProvider || null : void 0, !0, Fp)
+                eY ? vY(eY) : bY && 6 === bY.length ? lY.supportCascades ? this._cascadeLoadFiles(QY, (YY => vY(YY.map((YY => new Uint8Array(YY))))), bY, mY) : mY("Textures type does not support cascades.") : this._loadFile(YY, (YY => vY(new Uint8Array(YY))), void 0, QY ? QY.offlineProvider || null : void 0, !0, PY)
               }));
               else {
-                if (!gp || 0 === gp.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
-                this._cascadeLoadImgs(op, dp, ((pp, op) => {
-                  Cp && Cp(pp, op)
-                }), gp, Rp)
+                if (!bY || 0 === bY.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(QY, DY, ((YY, QY) => {
+                  FY && FY(YY, QY)
+                }), bY, mY)
               }
-              return this._internalTexturesCache.push(dp), dp
-            }), this.name = pp, this.url = pp, this._noMipmap = zp, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = Op.c.Identity(), this.coordinatesMode = ap.d.CUBIC_MODE;
-            let xp = null;
-            null === Tp || Array.isArray(Tp) ? (this._noMipmap = zp, this._format = dp, this._createPolynomials = Sp, gp = Tp, this._loaderOptions = Ap, this._useSRGBBuffer = Yp, this._lodScale = Rp, this._lodOffset = Fp) : (gp = Tp.extensions ?? null, this._noMipmap = Tp.noMipmap ?? !1, Dp = Tp.files ?? null, xp = Tp.buffer ?? null, this._format = Tp.format ?? 5, Vp = Tp.prefiltered ?? !1, vp = Tp.forcedExtension ?? null, this._createPolynomials = Tp.createPolynomials ?? !1, this._lodScale = Tp.lodScale ?? .8, this._lodOffset = Tp.lodOffset ?? 0, this._loaderOptions = Tp.loaderOptions, this._useSRGBBuffer = Tp.useSRGBBuffer, this._sphericalPolynomialTargetSize = Tp.sphericalPolynomialTargetSize ?? 0, Bp = Tp.onLoad ?? null, lp = Tp.onError ?? null), (pp || Dp) && this.updateURL(pp, vp, Bp, Vp, lp, gp, this.rK()?.useDelayedTextureLoading, Dp, xp)
+              return this._internalTexturesCache.push(DY), DY
+            }), this.name = YY, this.url = YY, this._noMipmap = vY, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = qY.d.Identity(), this.coordinatesMode = VY.f.CUBIC_MODE;
+            let sY = null;
+            null === HY || Array.isArray(HY) ? (this._noMipmap = vY, this._format = DY, this._createPolynomials = LY, bY = HY, this._loaderOptions = rY, this._useSRGBBuffer = IY, this._lodScale = mY, this._lodOffset = PY) : (bY = HY.extensions ?? null, this._noMipmap = HY.noMipmap ?? !1, BY = HY.files ?? null, sY = HY.buffer ?? null, this._format = HY.format ?? 5, GY = HY.prefiltered ?? !1, AY = HY.forcedExtension ?? null, this._createPolynomials = HY.createPolynomials ?? !1, this._lodScale = HY.lodScale ?? .8, this._lodOffset = HY.lodOffset ?? 0, this._loaderOptions = HY.loaderOptions, this._useSRGBBuffer = HY.useSRGBBuffer, this._sphericalPolynomialTargetSize = HY.sphericalPolynomialTargetSize ?? 0, yY = HY.onLoad ?? null, ZY = HY.onError ?? null), (YY || BY) && this.updateURL(YY, AY, yY, GY, ZY, bY, this.F_()?.useDelayedTextureLoading, BY, sY)
           }
           getClassName() {
             return "CubeTexture"
           }
-          updateURL(pp) {
-            let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              Tp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-              zp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-              Op = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-              Dp = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
-              ap = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
-            this.name && !this.name.startsWith("data:") || (this.name = pp), this.url = pp, op && (this._forcedExtension = op);
-            const Bp = pp.lastIndexOf("."),
-              Ip = op || (Bp > -1 ? pp.substring(Bp).toLowerCase() : ""),
-              lp = 0 === Ip.indexOf(".dds"),
-              bp = 0 === Ip.indexOf(".env"),
-              jp = 0 === Ip.indexOf(".basis");
-            if (bp ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = Zp, Zp && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), Dp) this._files = Dp;
-            else if (jp || bp || lp || zp || (zp = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, zp) {
-              for (let op = 0; op < zp.length; op++) this._files.push(pp + zp[op]);
-              this._extensions = zp
+          updateURL(YY) {
+            let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              HY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              vY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              qY = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              BY = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              VY = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = YY), this.url = YY, QY && (this._forcedExtension = QY);
+            const yY = YY.lastIndexOf("."),
+              pY = QY || (yY > -1 ? YY.substring(yY).toLowerCase() : ""),
+              ZY = 0 === pY.indexOf(".dds"),
+              fY = 0 === pY.indexOf(".env"),
+              CY = 0 === pY.indexOf(".basis");
+            if (fY ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = lY, lY && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), BY) this._files = BY;
+            else if (CY || fY || ZY || vY || (vY = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, vY) {
+              for (let QY = 0; QY < vY.length; QY++) this._files.push(YY + vY[QY]);
+              this._extensions = vY
             }
-            this._buffer = ap, Op ? (this.delayLoadState = 4, this._delayedOnLoad = gp, this._delayedOnError = Tp) : this._loadTexture(gp, Tp)
+            this._buffer = VY, qY ? (this.delayLoadState = 4, this._delayedOnLoad = bY, this._delayedOnError = HY) : this._loadTexture(bY, HY)
           }
-          delayLoad(pp) {
-            4 === this.delayLoadState && (pp && (this._forcedExtension = pp), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          delayLoad(YY) {
+            4 === this.delayLoadState && (YY && (this._forcedExtension = YY), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
           }
           getReflectionTextureMatrix() {
             return this._textureMatrix
           }
-          setReflectionTextureMatrix(pp) {
-            if (pp.updateFlag === this._textureMatrix.updateFlag) return;
-            if (pp.isIdentity() !== this._textureMatrix.isIdentity() && this.rK()?.markAllMaterialsAsDirty(1, (pp => -1 !== pp.getActiveTextures().indexOf(this))), this._textureMatrix = pp, !this.rK()?.useRightHandedSystem) return;
-            const op = Op.l.Gy[0],
-              gp = Op.l.Quaternion[0],
-              Zp = Op.l.Gy[1];
-            this._textureMatrix.decompose(op, gp, Zp), gp.z *= -1, gp.w *= -1, Op.c.ComposeToRef(op, gp, Zp, this._textureMatrixRefraction)
+          setReflectionTextureMatrix(YY) {
+            if (YY.updateFlag === this._textureMatrix.updateFlag) return;
+            if (YY.isIdentity() !== this._textureMatrix.isIdentity() && this.F_()?.markAllMaterialsAsDirty(1, (YY => -1 !== YY.getActiveTextures().indexOf(this))), this._textureMatrix = YY, !this.F_()?.useRightHandedSystem) return;
+            const QY = qY.h.Rm[0],
+              bY = qY.h.Quaternion[0],
+              lY = qY.h.Rm[1];
+            this._textureMatrix.decompose(QY, bY, lY), bY.z *= -1, bY.w *= -1, qY.d.ComposeToRef(QY, bY, lY, this._textureMatrixRefraction)
           }
           getRefractionTextureMatrix() {
-            return this.rK()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+            return this.F_()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
           }
           _loadTexture() {
-            let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-            const gp = this.rK(),
-              Zp = this._texture;
+            let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const bY = this.F_(),
+              lY = this._texture;
             this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
-            const Tp = () => {
-                this.onLoadObservable.notifyObservers(this), Zp && (Zp.dispose(), this.rK()?.markAllMaterialsAsDirty(1)), pp && pp()
+            const HY = () => {
+                this.onLoadObservable.notifyObservers(this), lY && (lY.dispose(), this.F_()?.markAllMaterialsAsDirty(1)), YY && YY()
               },
-              Op = (pp, gp) => {
+              qY = (YY, bY) => {
                 this._loadingError = !0, this._errorObject = {
-                  message: pp,
-                  exception: gp
-                }, op && op(pp, gp), ap.d.OnTextureLoadErrorObservable.notifyObservers(this)
+                  message: YY,
+                  exception: bY
+                }, QY && QY(YY, bY), VY.f.OnTextureLoadErrorObservable.notifyObservers(this)
               };
-            this._texture ? this._texture.isReady ? zp.d.SetImmediate((() => Tp())) : this._texture.onLoadedObservable.add((() => Tp())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, gp, this._lodScale, this._lodOffset, pp, Op, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, gp, this._files, this._noMipmap, pp, Op, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+            this._texture ? this._texture.isReady ? vY.c.SetImmediate((() => HY())) : this._texture.onLoadedObservable.add((() => HY())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, bY, this._lodScale, this._lodOffset, YY, qY, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, bY, this._files, this._noMipmap, YY, qY, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
           }
           clone() {
-            let op = 0;
-            const gp = this.irradianceTexture,
-              Zp = lp.d.Clone((() => {
-                const gp = new pp(this.url, this.rK() || this._getEngine(), this._extensions, this._noMipmap, this._files);
-                return op = gp.uniqueId, gp
+            let QY = 0;
+            const bY = this.irradianceTexture,
+              lY = ZY.e.Clone((() => {
+                const bY = new YY(this.url, this.F_() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return QY = bY.uniqueId, bY
               }), this);
-            return Zp.uniqueId = op, gp && !this.irradianceTexture && (this.irradianceTexture = gp), Zp
+            return lY.uniqueId = QY, bY && !this.irradianceTexture && (this.irradianceTexture = bY), lY
           }
         }, (() => {
-          const zp = "function" === typeof Symbol && Symbol.metadata ? Object.create(Ap[Symbol.metadata] ?? null) : void 0;
-          op = [(0, Tp.J)()], gp = [(0, Tp.I)()], Bp = [(0, Tp.I)()], dp = [(0, Tp.J)("rotationY")], Vp = [(0, Tp.J)("files")], vp = [(0, Tp.J)("forcedExtension")], Sp = [(0, Tp.J)("extensions")], Rp = [(0, Tp.w)("textureMatrix")], Fp = [(0, Tp.w)("textureMatrixRefraction")], (0, Zp.j)(pp, null, Bp, {
+          const vY = "function" === typeof Symbol && Symbol.metadata ? Object.create(rY[Symbol.metadata] ?? null) : void 0;
+          QY = [(0, HY.F)()], bY = [(0, HY.C)()], yY = [(0, HY.C)()], DY = [(0, HY.F)("rotationY")], GY = [(0, HY.F)("files")], AY = [(0, HY.F)("forcedExtension")], LY = [(0, HY.F)("extensions")], mY = [(0, HY.t)("textureMatrix")], PY = [(0, HY.t)("textureMatrixRefraction")], (0, lY.k)(YY, null, yY, {
             kind: "getter",
             name: "boundingBoxSize",
             static: !1,
             private: !1,
             access: {
-              has: pp => "boundingBoxSize" in pp,
-              get: pp => pp.boundingBoxSize
+              has: YY => "boundingBoxSize" in YY,
+              get: YY => YY.boundingBoxSize
             },
-            metadata: zp
-          }, null, yp), (0, Zp.j)(pp, null, dp, {
+            metadata: vY
+          }, null, jY), (0, lY.k)(YY, null, DY, {
             kind: "setter",
             name: "rotationY",
             static: !1,
             private: !1,
             access: {
-              has: pp => "rotationY" in pp,
-              set: (pp, op) => {
-                pp.rotationY = op
+              has: YY => "rotationY" in YY,
+              set: (YY, QY) => {
+                YY.rotationY = QY
               }
             },
-            metadata: zp
-          }, null, yp), (0, Zp.j)(null, null, op, {
+            metadata: vY
+          }, null, jY), (0, lY.k)(null, null, QY, {
             kind: "field",
             name: "url",
             static: !1,
             private: !1,
             access: {
-              has: pp => "url" in pp,
-              get: pp => pp.url,
-              set: (pp, op) => {
-                pp.url = op
+              has: YY => "url" in YY,
+              get: YY => YY.url,
+              set: (YY, QY) => {
+                YY.url = QY
               }
             },
-            metadata: zp
-          }, sp, Jp), (0, Zp.j)(null, null, gp, {
+            metadata: vY
+          }, cY, hY), (0, lY.k)(null, null, bY, {
             kind: "field",
             name: "boundingBoxPosition",
             static: !1,
             private: !1,
             access: {
-              has: pp => "boundingBoxPosition" in pp,
-              get: pp => pp.boundingBoxPosition,
-              set: (pp, op) => {
-                pp.boundingBoxPosition = op
+              has: YY => "boundingBoxPosition" in YY,
+              get: YY => YY.boundingBoxPosition,
+              set: (YY, QY) => {
+                YY.boundingBoxPosition = QY
               }
             },
-            metadata: zp
-          }, Lp, kp), (0, Zp.j)(null, null, Vp, {
+            metadata: vY
+          }, wY, dY), (0, lY.k)(null, null, GY, {
             kind: "field",
             name: "_files",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_files" in pp,
-              get: pp => pp._files,
-              set: (pp, op) => {
-                pp._files = op
+              has: YY => "_files" in YY,
+              get: YY => YY._files,
+              set: (YY, QY) => {
+                YY._files = QY
               }
             },
-            metadata: zp
-          }, Mp, np), (0, Zp.j)(null, null, vp, {
+            metadata: vY
+          }, gY, zY), (0, lY.k)(null, null, AY, {
             kind: "field",
             name: "_forcedExtension",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_forcedExtension" in pp,
-              get: pp => pp._forcedExtension,
-              set: (pp, op) => {
-                pp._forcedExtension = op
+              has: YY => "_forcedExtension" in YY,
+              get: YY => YY._forcedExtension,
+              set: (YY, QY) => {
+                YY._forcedExtension = QY
               }
             },
-            metadata: zp
-          }, Xp, mp), (0, Zp.j)(null, null, Sp, {
+            metadata: vY
+          }, iY, uY), (0, lY.k)(null, null, LY, {
             kind: "field",
             name: "_extensions",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_extensions" in pp,
-              get: pp => pp._extensions,
-              set: (pp, op) => {
-                pp._extensions = op
+              has: YY => "_extensions" in YY,
+              get: YY => YY._extensions,
+              set: (YY, QY) => {
+                YY._extensions = QY
               }
             },
-            metadata: zp
-          }, Wp, cp), (0, Zp.j)(null, null, Rp, {
+            metadata: vY
+          }, OY, WY), (0, lY.k)(null, null, mY, {
             kind: "field",
             name: "_textureMatrix",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_textureMatrix" in pp,
-              get: pp => pp._textureMatrix,
-              set: (pp, op) => {
-                pp._textureMatrix = op
+              has: YY => "_textureMatrix" in YY,
+              get: YY => YY._textureMatrix,
+              set: (YY, QY) => {
+                YY._textureMatrix = QY
               }
             },
-            metadata: zp
-          }, Gp, wp), (0, Zp.j)(null, null, Fp, {
+            metadata: vY
+          }, tY, EY), (0, lY.k)(null, null, PY, {
             kind: "field",
             name: "_textureMatrixRefraction",
             static: !1,
             private: !1,
             access: {
-              has: pp => "_textureMatrixRefraction" in pp,
-              get: pp => pp._textureMatrixRefraction,
-              set: (pp, op) => {
-                pp._textureMatrixRefraction = op
+              has: YY => "_textureMatrixRefraction" in YY,
+              get: YY => YY._textureMatrixRefraction,
+              set: (YY, QY) => {
+                YY._textureMatrixRefraction = QY
               }
             },
-            metadata: zp
-          }, Pp, Hp), zp && Object.defineProperty(pp, Symbol.metadata, {
+            metadata: vY
+          }, UY, NY), vY && Object.defineProperty(YY, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: zp
+            value: vY
           })
-        })(), pp
+        })(), YY
       })(),
-      Vp = !1;
+      GY = !1;
 
-    function vp(pp, op, gp) {
-      let Zp = "";
-      for (const Tp of pp) Zp += Tp;
-      return new dp(Zp, op, null, gp, pp)
+    function AY(YY, QY, bY) {
+      let lY = "";
+      for (const HY of YY) lY += HY;
+      return new DY(lY, QY, null, bY, YY)
     }
 
-    function Sp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-        Zp = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const Tp = op.useDelayedTextureLoading;
-      op.useDelayedTextureLoading = !1;
-      const zp = new dp(pp, op, null, !1, null, null, null, void 0, !0, gp, Zp);
-      return op.useDelayedTextureLoading = Tp, zp
+    function LY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        lY = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const HY = QY.useDelayedTextureLoading;
+      QY.useDelayedTextureLoading = !1;
+      const vY = new DY(YY, QY, null, !1, null, null, null, void 0, !0, bY, lY);
+      return QY.useDelayedTextureLoading = HY, vY
     }
 
-    function Rp(pp, op, gp) {
-      const Zp = lp.d.Parse((() => {
-        let Zp = !1;
-        return pp.prefiltered && (Zp = pp.prefiltered), new dp(gp + (pp.url ?? pp.name), op, pp.extensions, !1, pp.files || null, null, null, void 0, Zp, pp.forcedExtension)
-      }), pp, op);
-      if (pp.boundingBoxPosition && (Zp.boundingBoxPosition = Op.r.FromArray(pp.boundingBoxPosition)), pp.boundingBoxSize && (Zp.boundingBoxSize = Op.r.FromArray(pp.boundingBoxSize)), pp.animations)
-        for (let Tp = 0; Tp < pp.animations.length; Tp++) {
-          const op = pp.animations[Tp],
-            gp = (0, Bp.e)("BABYLON.Animation");
-          gp && Zp.animations.push(gp.Parse(op))
+    function mY(YY, QY, bY) {
+      const lY = ZY.e.Parse((() => {
+        let lY = !1;
+        return YY.prefiltered && (lY = YY.prefiltered), new DY(bY + (YY.url ?? YY.name), QY, YY.extensions, !1, YY.files || null, null, null, void 0, lY, YY.forcedExtension)
+      }), YY, QY);
+      if (YY.boundingBoxPosition && (lY.boundingBoxPosition = qY.l.FromArray(YY.boundingBoxPosition)), YY.boundingBoxSize && (lY.boundingBoxSize = qY.l.FromArray(YY.boundingBoxSize)), YY.animations)
+        for (let HY = 0; HY < YY.animations.length; HY++) {
+          const QY = YY.animations[HY],
+            bY = (0, yY.d)("BABYLON.Animation");
+          bY && lY.animations.push(bY.Parse(QY))
         }
-      return Zp
+      return lY
     }
-    Vp || (Vp = !0, dp.CreateFromImages = vp, dp.CreateFromPrefilteredData = Sp, dp.Parse = Rp, ap.d._CubeTextureParser = Rp, (0, Bp.g)("BABYLON.CubeTexture", dp))
+    GY || (GY = !0, DY.CreateFromImages = AY, DY.CreateFromPrefilteredData = LY, DY.Parse = mY, VY.f._CubeTextureParser = mY, (0, yY.h)("BABYLON.CubeTexture", DY))
   },
-  44536: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Bp
+  44778: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => yY
     });
-    var Zp = gp(42162),
-      Tp = gp(44493),
-      zp = gp(42247),
-      Op = gp(42148),
-      Dp = gp(42136);
-    let ap = !1;
-    class Bp extends Tp.d {
-      constructor(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          Bp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
-          Ip = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
-          lp = arguments.length > 6 ? arguments[6] : void 0;
-        const bp = !gp || gp._isScene;
-        super(null, bp ? gp : gp?.ip, bp ? !Zp : gp, lp, Bp, void 0, void 0, void 0, void 0, Ip), ap || (ap = !0, Op.ThinEngine.prototype.createDynamicTexture = function(pp, op, gp, Zp) {
-          const Tp = new Dp.d(this, 4);
-          return Tp.baseWidth = pp, Tp.baseHeight = op, gp && (pp = this.needPOTTextures ? (0, zp.d)(pp, this._caps.maxTextureSize) : pp, op = this.needPOTTextures ? (0, zp.d)(op, this._caps.maxTextureSize) : op), Tp.width = pp, Tp.height = op, Tp.isReady = !1, Tp.generateMipMaps = gp, Tp.samplingMode = Zp, this.updateTextureSamplingMode(Zp, Tp), this._internalTexturesCache.push(Tp), Tp
-        }, Op.ThinEngine.prototype.updateDynamicTexture = function(pp, op, gp) {
-          let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-            Tp = arguments.length > 4 ? arguments[4] : void 0,
-            zp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-          if (!pp) return;
-          const Op = this._gl,
-            Dp = Op.TEXTURE_2D,
-            ap = this._bindTextureDirectly(Dp, pp, !0, zp);
-          this._unpackFlipY(void 0 === gp ? pp.invertY : gp), Zp && Op.pixelStorei(Op.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
-          const Bp = this._getWebGLTextureType(pp.type),
-            Ip = this._getInternalFormat(Tp || pp.format),
-            lp = this._getRGBABufferInternalSizedFormat(pp.type, Ip);
-          Op.texImage2D(Dp, 0, lp, Ip, Bp, op), pp.generateMipMaps && Op.generateMipmap(Dp), ap || this._bindTextureDirectly(Dp, null), Zp && Op.pixelStorei(Op.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), Tp && (pp.format = Tp), pp._dynamicTextureSource = op, pp._premulAlpha = Zp, pp.invertY = gp || !1, pp.isReady = !0
-        }), this.name = pp, this.wrapU = Tp.d.CLAMP_ADDRESSMODE, this.wrapV = Tp.d.CLAMP_ADDRESSMODE, this._generateMipMaps = Zp;
-        const jp = this._getEngine();
-        if (!jp) return;
-        if (op.getContext) this._canvas = op, this._ownCanvas = !1, this._texture = jp.createDynamicTexture(this._canvas.width, this._canvas.height, Zp, Bp);
+    var lY = bY(42441),
+      HY = bY(44742),
+      vY = bY(42524),
+      qY = bY(42430),
+      BY = bY(42414);
+    let VY = !1;
+    class yY extends HY.f {
+      constructor(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          yY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          pY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          ZY = arguments.length > 6 ? arguments[6] : void 0;
+        const fY = !bY || bY._isScene;
+        super(null, fY ? bY : bY?.KB, fY ? !lY : bY, ZY, yY, void 0, void 0, void 0, void 0, pY), VY || (VY = !0, qY.ThinEngine.prototype.createDynamicTexture = function(YY, QY, bY, lY) {
+          const HY = new BY.b(this, 4);
+          return HY.baseWidth = YY, HY.baseHeight = QY, bY && (YY = this.needPOTTextures ? (0, vY.f)(YY, this._caps.maxTextureSize) : YY, QY = this.needPOTTextures ? (0, vY.f)(QY, this._caps.maxTextureSize) : QY), HY.width = YY, HY.height = QY, HY.isReady = !1, HY.generateMipMaps = bY, HY.samplingMode = lY, this.updateTextureSamplingMode(lY, HY), this._internalTexturesCache.push(HY), HY
+        }, qY.ThinEngine.prototype.updateDynamicTexture = function(YY, QY, bY) {
+          let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            HY = arguments.length > 4 ? arguments[4] : void 0,
+            vY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!YY) return;
+          const qY = this._gl,
+            BY = qY.TEXTURE_2D,
+            VY = this._bindTextureDirectly(BY, YY, !0, vY);
+          this._unpackFlipY(void 0 === bY ? YY.invertY : bY), lY && qY.pixelStorei(qY.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const yY = this._getWebGLTextureType(YY.type),
+            pY = this._getInternalFormat(HY || YY.format),
+            ZY = this._getRGBABufferInternalSizedFormat(YY.type, pY);
+          qY.texImage2D(BY, 0, ZY, pY, yY, QY), YY.generateMipMaps && qY.generateMipmap(BY), VY || this._bindTextureDirectly(BY, null), lY && qY.pixelStorei(qY.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), HY && (YY.format = HY), YY._dynamicTextureSource = QY, YY._premulAlpha = lY, YY.invertY = bY || !1, YY.isReady = !0
+        }), this.name = YY, this.wrapU = HY.f.CLAMP_ADDRESSMODE, this.wrapV = HY.f.CLAMP_ADDRESSMODE, this._generateMipMaps = lY;
+        const CY = this._getEngine();
+        if (!CY) return;
+        if (QY.getContext) this._canvas = QY, this._ownCanvas = !1, this._texture = CY.createDynamicTexture(this._canvas.width, this._canvas.height, lY, yY);
         else {
-          this._canvas = jp.createCanvas(1, 1), this._ownCanvas = !0;
-          const pp = op;
-          pp.width || 0 === pp.width ? this._texture = jp.createDynamicTexture(pp.width, pp.height, Zp, Bp) : this._texture = jp.createDynamicTexture(op, op, Zp, Bp)
+          this._canvas = CY.createCanvas(1, 1), this._ownCanvas = !0;
+          const YY = QY;
+          YY.width || 0 === YY.width ? this._texture = CY.createDynamicTexture(YY.width, YY.height, lY, yY) : this._texture = CY.createDynamicTexture(QY, QY, lY, yY)
         }
-        const qp = this.getSize();
-        this._canvas.width !== qp.width && (this._canvas.width = qp.width), this._canvas.height !== qp.height && (this._canvas.height = qp.height), this._context = this._canvas.getContext("2d")
+        const oY = this.getSize();
+        this._canvas.width !== oY.width && (this._canvas.width = oY.width), this._canvas.height !== oY.height && (this._canvas.height = oY.height), this._context = this._canvas.getContext("2d")
       }
       getClassName() {
         return "DynamicTexture"
@@ -4693,126 +4693,126 @@ export const modules = {
       get canRescale() {
         return !0
       }
-      _recreate(pp) {
-        this._canvas.width = pp.width, this._canvas.height = pp.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(pp.width, pp.height, this._generateMipMaps, this.samplingMode)
+      _recreate(YY) {
+        this._canvas.width = YY.width, this._canvas.height = YY.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(YY.width, YY.height, this._generateMipMaps, this.samplingMode)
       }
-      scale(pp) {
-        const op = this.getSize();
-        op.width *= pp, op.height *= pp, this._recreate(op)
+      scale(YY) {
+        const QY = this.getSize();
+        QY.width *= YY, QY.height *= YY, this._recreate(QY)
       }
-      scaleTo(pp, op) {
-        const gp = this.getSize();
-        gp.width = pp, gp.height = op, this._recreate(gp)
+      scaleTo(YY, QY) {
+        const bY = this.getSize();
+        bY.width = YY, bY.height = QY, this._recreate(bY)
       }
       getContext() {
         return this._context
       }
-      clear(pp) {
-        const op = this.getSize();
-        pp && (this._context.fillStyle = pp), this._context.clearRect(0, 0, op.width, op.height)
+      clear(YY) {
+        const QY = this.getSize();
+        YY && (this._context.fillStyle = YY), this._context.clearRect(0, 0, QY.width, QY.height)
       }
-      update(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === pp || pp, op, this._format || void 0, void 0, gp)
+      update(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === YY || YY, QY, this._format || void 0, void 0, bY)
       }
-      drawText(pp, op, gp, Zp, Tp, zp, Op) {
-        let Dp = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
-        const ap = this.getSize();
-        if (zp && (this._context.fillStyle = zp, this._context.fillRect(0, 0, ap.width, ap.height)), this._context.font = Zp, null === op || void 0 === op) {
-          const gp = this._context.measureText(pp);
-          op = (ap.width - gp.width) / 2
+      drawText(YY, QY, bY, lY, HY, vY, qY) {
+        let BY = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const VY = this.getSize();
+        if (vY && (this._context.fillStyle = vY, this._context.fillRect(0, 0, VY.width, VY.height)), this._context.font = lY, null === QY || void 0 === QY) {
+          const bY = this._context.measureText(YY);
+          QY = (VY.width - bY.width) / 2
         }
-        if (null === gp || void 0 === gp) {
-          const pp = parseInt(Zp.replace(/\D/g, ""));
-          gp = ap.height / 2 + pp / 3.65
+        if (null === bY || void 0 === bY) {
+          const YY = parseInt(lY.replace(/\D/g, ""));
+          bY = VY.height / 2 + YY / 3.65
         }
-        this._context.fillStyle = Tp || "", this._context.fillText(pp, op, gp), Dp && this.update(Op)
+        this._context.fillStyle = HY || "", this._context.fillText(YY, QY, bY), BY && this.update(qY)
       }
       dispose() {
         super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
       }
       clone() {
-        const pp = this.rK();
-        if (!pp) return this;
-        const op = this.getSize(),
-          gp = new Bp(this.name, op, pp, this._generateMipMaps);
-        return gp.hasAlpha = this.hasAlpha, gp.level = this.level, gp.wrapU = this.wrapU, gp.wrapV = this.wrapV, gp
+        const YY = this.F_();
+        if (!YY) return this;
+        const QY = this.getSize(),
+          bY = new yY(this.name, QY, YY, this._generateMipMaps);
+        return bY.hasAlpha = this.hasAlpha, bY.level = this.level, bY.wrapU = this.wrapU, bY.wrapV = this.wrapV, bY
       }
       serialize() {
-        const pp = this.rK();
-        pp && !pp.isReady() && Zp.c.Warn("The scene must be ready before serializing the dynamic texture");
-        const op = super.serialize();
-        return Bp._IsCanvasElement(this._canvas) && (op.base64String = this._canvas.toDataURL()), op.invertY = this._invertY, op.samplingMode = this.samplingMode, op
+        const YY = this.F_();
+        YY && !YY.isReady() && lY.e.Warn("The scene must be ready before serializing the dynamic texture");
+        const QY = super.serialize();
+        return yY._IsCanvasElement(this._canvas) && (QY.base64String = this._canvas.toDataURL()), QY.invertY = this._invertY, QY.samplingMode = this.samplingMode, QY
       }
-      static _IsCanvasElement(pp) {
-        return void 0 !== pp.toDataURL
+      static _IsCanvasElement(YY) {
+        return void 0 !== YY.toDataURL
       }
       _rebuild() {
         this.update()
       }
     }
   },
-  44510: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  44756: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => HY
     });
-    var Zp = gp(44493);
-    class Tp extends Zp.d {
+    var lY = bY(44742);
+    class HY extends lY.f {
       get depth() {
         return this._depth
       }
-      constructor(pp, op, gp, Tp, zp, Op) {
-        let Dp = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          ap = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          Bp = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Zp.d.TRILINEAR_SAMPLINGMODE,
-          Ip = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
-          lp = arguments.length > 10 ? arguments[10] : void 0,
-          bp = arguments.length > 11 ? arguments[11] : void 0;
-        super(null, Op, !Dp, ap), this.format = zp, this._texture = Op.kU().createRawTexture2DArray(pp, op, gp, Tp, zp, Dp, ap, Bp, null, Ip, lp ?? 0, bp), this._depth = Tp, this.is2DArray = !0
+      constructor(YY, QY, bY, HY, vY, qY) {
+        let BY = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          VY = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          yY = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : lY.f.TRILINEAR_SAMPLINGMODE,
+          pY = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          ZY = arguments.length > 10 ? arguments[10] : void 0,
+          fY = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, qY, !BY, VY), this.format = vY, this._texture = qY.GK().createRawTexture2DArray(YY, QY, bY, HY, vY, BY, VY, yY, null, pY, ZY ?? 0, fY), this._depth = HY, this.is2DArray = !0
       }
-      update(pp) {
-        this.updateMipLevel(pp, 0)
+      update(YY) {
+        this.updateMipLevel(YY, 0)
       }
-      updateMipLevel(pp, op) {
-        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, pp, this._texture.format, this._texture.invertY, null, this._texture.type, op)
+      updateMipLevel(YY, QY) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, YY, this._texture.format, this._texture.invertY, null, this._texture.type, QY)
       }
-      static CreateRGBATexture(pp, op, gp, Zp, zp) {
-        return new Tp(pp, op, gp, Zp, 5, zp, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
+      static CreateRGBATexture(YY, QY, bY, lY, vY) {
+        return new HY(YY, QY, bY, lY, 5, vY, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
       }
     }
   },
-  44500: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp.d
+  44745: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.f
     });
-    var Zp = gp(44493);
-    (0, Zp.b)()
+    var lY = bY(44742);
+    (0, lY.b)()
   },
-  44507: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp.e
+  44747: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY.c
     });
-    var Zp = gp(42716);
-    (0, Zp.i)()
+    var lY = bY(42967);
+    (0, lY.g)()
   },
-  44471: (pp, op, gp) => {
-    (0, gp(42806).f)()
+  44719: (YY, QY, bY) => {
+    (0, bY(43050).f)()
   },
-  44525: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp.c
+  44768: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.d
     });
-    var Zp = gp(42751);
-    (0, Zp.d)()
+    var lY = bY(43003);
+    (0, lY.e)()
   },
-  43565: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp.e
+  43822: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => lY.f
     });
-    var Zp = gp(42796);
-    (0, Zp.b)()
+    var lY = bY(43042);
+    (0, lY.c)()
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

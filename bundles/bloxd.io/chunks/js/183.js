@@ -1,187 +1,187 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  9314: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      forgetOwnShaderPack: () => vp,
-      forgetShaderPackActiveHint: () => mp,
-      isOtherApiVersion: () => kp,
-      isShaderPackActive: () => Jp,
-      loadOwnShaderPack: () => Vp,
-      pageShaderPackValidationVersion: () => Mp,
-      reconcileStoredShaderPackHint: () => Xp,
-      removeShaderPack: () => yp,
-      removeShaderPackIf: () => sp,
-      replaceShaderPack: () => Rp,
-      restoreOwnShaderPack: () => dp,
-      saveShaderPack: () => Up,
-      saveShaderPackIfNone: () => Sp,
-      shaderPackNeedsCheck: () => np,
-      storedPackOutcome: () => Lp,
-      storedShaderPackFiles: () => qp,
-      switchShaderPack: () => rp,
-      toStoredShaderPack: () => jp
+  9471: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      forgetOwnShaderPack: () => AY,
+      forgetShaderPackActiveHint: () => uY,
+      isOtherApiVersion: () => dY,
+      isShaderPackActive: () => hY,
+      loadOwnShaderPack: () => GY,
+      pageShaderPackValidationVersion: () => gY,
+      reconcileStoredShaderPackHint: () => iY,
+      removeShaderPack: () => jY,
+      removeShaderPackIf: () => cY,
+      replaceShaderPack: () => mY,
+      restoreOwnShaderPack: () => DY,
+      saveShaderPack: () => KY,
+      saveShaderPackIfNone: () => LY,
+      shaderPackNeedsCheck: () => zY,
+      storedPackOutcome: () => wY,
+      storedShaderPackFiles: () => oY,
+      switchShaderPack: () => eY,
+      toStoredShaderPack: () => CY
     });
-    var Zp = gp(5610),
-      Tp = gp(5607),
-      zp = gp(33),
-      Op = gp(5583),
-      Dp = gp(1150),
-      ap = gp(5626),
-      Bp = gp(5617),
-      Ip = gp(5635);
-    const lp = "shaderPackOwn";
-    let bp = null;
+    var lY = bY(5525),
+      HY = bY(5517),
+      vY = bY(29),
+      qY = bY(5481),
+      BY = bY(1124),
+      VY = bY(5542),
+      yY = bY(5536),
+      pY = bY(5552);
+    const ZY = "shaderPackOwn";
+    let fY = null;
 
-    function jp(pp, op, gp) {
+    function CY(YY, QY, bY) {
       return {
-        manifest: pp.manifest,
-        files: (0, Zp.C)(pp.files),
-        validation: op,
-        ...gp && {
-          listing: gp
+        manifest: YY.manifest,
+        files: (0, lY.v)(YY.files),
+        validation: QY,
+        ...bY && {
+          listing: bY
         }
       }
     }
 
-    function qp(pp) {
-      return Object.keys(pp.files).map((op => ({
-        path: op,
-        source: pp.files[op]
+    function oY(YY) {
+      return Object.keys(YY.files).map((QY => ({
+        path: QY,
+        source: YY.files[QY]
       })))
     }
-    let Cp = Promise.resolve();
+    let FY = Promise.resolve();
 
-    function ip(pp) {
-      const op = Cp.then(pp);
-      return Cp = op.catch((() => {})), op
+    function xY(YY) {
+      const QY = FY.then(YY);
+      return FY = QY.catch((() => {})), QY
     }
 
-    function Up(pp, op) {
-      return ip((async () => {
-        const gp = await Fp(pp, op);
-        return gp && void 0 === pp.preset && await zp.h.removeItem(lp), gp
+    function KY(YY, QY) {
+      return xY((async () => {
+        const bY = await PY(YY, QY);
+        return bY && void 0 === YY.preset && await vY.h.removeItem(ZY), bY
       }))
     }
 
-    function rp(pp, op) {
-      return ip((async () => {
-        const gp = await (0, Bp.c)(!0);
-        return !(null !== gp && void 0 === gp.preset && !await zp.h.setItem(lp, gp)) && (null === pp ? (await Ap(), !0) : Fp(pp, op))
+    function eY(YY, QY) {
+      return xY((async () => {
+        const bY = await (0, yY.g)(!0);
+        return !(null !== bY && void 0 === bY.preset && !await vY.h.setItem(ZY, bY)) && (null === YY ? (await rY(), !0) : PY(YY, QY))
       }))
     }
 
-    function dp(pp) {
-      return ip((async () => {
-        var op;
-        const gp = null !== (op = await zp.h.getItem(lp)) && void 0 !== op ? op : null;
-        return null !== gp && await Fp(gp, pp) ? (await zp.h.removeItem(lp), gp) : null
+    function DY(YY) {
+      return xY((async () => {
+        var QY;
+        const bY = null !== (QY = await vY.h.getItem(ZY)) && void 0 !== QY ? QY : null;
+        return null !== bY && await PY(bY, YY) ? (await vY.h.removeItem(ZY), bY) : null
       }))
     }
-    async function Vp() {
-      var pp;
-      return null !== (pp = await zp.h.getItem(lp)) && void 0 !== pp ? pp : null
+    async function GY() {
+      var YY;
+      return null !== (YY = await vY.h.getItem(ZY)) && void 0 !== YY ? YY : null
     }
 
-    function vp() {
-      return ip((async () => {
-        await zp.h.removeItem(lp)
-      }))
-    }
-
-    function Sp(pp, op) {
-      return ip((async () => null === await (0, Bp.c)(!0) && Fp(pp, op)))
-    }
-
-    function Rp(pp, op, gp) {
-      return ip((async () => JSON.stringify(await (0, Bp.c)()) === JSON.stringify(pp) && (null === op ? (await Ap(), !0) : Fp(op, gp))))
-    }
-    async function Fp(pp, op) {
-      const gp = await zp.h.setItem(Bp.b, pp);
-      return gp && Wp(pp, op), gp
-    }
-    async function Ap() {
-      await zp.h.removeItem(Bp.b), (0, Dp.f)(null)
-    }
-
-    function yp() {
-      return ip(Ap)
-    }
-
-    function sp(pp) {
-      return ip((async () => {
-        const op = await (0, Bp.c)(!0);
-        return !(null === op || !pp(op)) && (await Ap(), !0)
+    function AY() {
+      return xY((async () => {
+        await vY.h.removeItem(ZY)
       }))
     }
 
-    function Jp(pp, op) {
-      return "active" === Lp(pp, op).kind
+    function LY(YY, QY) {
+      return xY((async () => null === await (0, yY.g)(!0) && PY(YY, QY)))
     }
 
-    function Lp(pp, op) {
-      var gp;
-      if (null === pp) return {
+    function mY(YY, QY, bY) {
+      return xY((async () => JSON.stringify(await (0, yY.g)()) === JSON.stringify(YY) && (null === QY ? (await rY(), !0) : PY(QY, bY))))
+    }
+    async function PY(YY, QY) {
+      const bY = await vY.h.setItem(yY.c, YY);
+      return bY && OY(YY, QY), bY
+    }
+    async function rY() {
+      await vY.h.removeItem(yY.c), (0, BY.k)(null)
+    }
+
+    function jY() {
+      return xY(rY)
+    }
+
+    function cY(YY) {
+      return xY((async () => {
+        const QY = await (0, yY.g)(!0);
+        return !(null === QY || !YY(QY)) && (await rY(), !0)
+      }))
+    }
+
+    function hY(YY, QY) {
+      return "active" === wY(YY, QY).kind
+    }
+
+    function wY(YY, QY) {
+      var bY;
+      if (null === YY) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, Op.c)(pp)) return {
+      if ((0, qY.f)(YY)) return {
         kind: "active"
       };
-      if (kp(pp)) return {
+      if (dY(YY)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (gp = pp.validation) || void 0 === gp ? void 0 : gp.ok) && (pp.validation.failedInGame || !pp.validation.fromRecheck)) return {
+      if (!1 === (null === (bY = YY.validation) || void 0 === bY ? void 0 : bY.ok) && (YY.validation.failedInGame || !YY.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === op) return {
+      if (null === QY) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const Zp = np(pp, op);
-      return !Zp && pp.validation.ok ? {
+      const lY = zY(YY, QY);
+      return !lY && YY.validation.ok ? {
         kind: "active"
-      } : void 0 !== pp.preset ? {
+      } : void 0 !== YY.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: Zp ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: lY ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function kp(pp) {
-      return !(0, Tp.e)(pp.manifest.apiVersion)
+    function dY(YY) {
+      return !(0, HY.h)(YY.manifest.apiVersion)
     }
 
-    function Mp(pp) {
-      return bp ??= pp.eW((0, Ip.shaderPackTextures)()), bp
+    function gY(YY) {
+      return fY ??= YY.BX((0, pY.shaderPackTextures)()), fY
     }
 
-    function np(pp, op) {
-      var gp;
-      return (null === (gp = pp.validation) || void 0 === gp ? void 0 : gp.headerVersion) !== Mp(op)
+    function zY(YY, QY) {
+      var bY;
+      return (null === (bY = YY.validation) || void 0 === bY ? void 0 : bY.headerVersion) !== gY(QY)
     }
 
-    function Xp(pp) {
-      return ip((async () => {
-        const op = await (0, Bp.c)(!0);
-        (null !== pp || null !== op && null !== (0, Op.g)(op)) && Wp(op, pp)
+    function iY(YY) {
+      return xY((async () => {
+        const QY = await (0, yY.g)(!0);
+        (null !== YY || null !== QY && null !== (0, qY.h)(QY)) && OY(QY, YY)
       }))
     }
 
-    function mp() {
-      return ip((async () => {
-        (0, Dp.f)(null)
+    function uY() {
+      return xY((async () => {
+        (0, BY.k)(null)
       }))
     }
 
-    function Wp(pp, op) {
-      null !== pp && Jp(pp, op) && !(0, ap.shaderPackPresetTestStopsForcing)(pp) ? (0, Dp.f)(null !== (0, Op.g)(pp) ? "builtIn" : "active") : (0, Dp.f)(null)
+    function OY(YY, QY) {
+      null !== YY && hY(YY, QY) && !(0, VY.shaderPackPresetTestStopsForcing)(YY) ? (0, BY.k)(null !== (0, qY.h)(YY) ? "builtIn" : "active") : (0, BY.k)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

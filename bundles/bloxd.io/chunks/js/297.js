@@ -1,30 +1,30 @@
 export const id = 297;
 export const ids = [297];
 export const modules = {
-  40735: (pp, op, gp) => {
-    function Zp() {
-      return gp(40739)
+  40964: (YY, QY, bY) => {
+    function lY() {
+      return bY(40967)
     }
 
-    function Tp() {
-      return gp(40744)
+    function HY() {
+      return bY(40972)
     }
 
-    function zp(pp) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(pp)
+    function vY(YY) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(YY)
     }
-    gp.d(op, {
-      c: () => zp,
-      f: () => Zp,
-      g: () => Tp
+    bY.d(QY, {
+      c: () => vY,
+      g: () => lY,
+      j: () => HY
     })
   },
-  40739: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  40967: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  40744: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  40972: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

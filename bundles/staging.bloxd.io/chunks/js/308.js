@@ -1,394 +1,394 @@
 export const id = 308;
 export const ids = [308];
 export const modules = {
-  41200: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      h: () => Op,
-      j: () => Tp
+  41393: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      e: () => qY,
+      f: () => HY
     });
-    const Zp = 1024,
-      Tp = 16,
-      zp = 36e4;
-    class Op {
-      constructor(pp) {
-        this.boneCount = pp, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * pp), this.position = new Float64Array(3 * pp), this.scale = new Float64Array(3 * pp).fill(1), this.touched = new Uint8Array(pp)
+    const lY = 1024,
+      HY = 16,
+      vY = 36e4;
+    class qY {
+      constructor(YY) {
+        this.boneCount = YY, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * YY), this.position = new Float64Array(3 * YY), this.scale = new Float64Array(3 * YY).fill(1), this.touched = new Uint8Array(YY)
       }
       clampToLimits() {
-        for (let pp = 0; pp < this.boneCount; pp++)
-          if (0 !== this.touched[pp])
-            for (let op = 3 * pp; op < 3 * pp + 3; op++) {
-              const pp = this.rotation[op],
-                gp = this.position[op],
-                Op = this.scale[op];
-              pp >= -36e4 && pp <= zp || (this.rotation[op] = ap(pp, zp)), gp >= -1024 && gp <= Zp || (this.position[op] = ap(gp, Zp)), Op >= -Tp && Op <= Tp || (this.scale[op] = ap(Op, Tp, 1))
+        for (let YY = 0; YY < this.boneCount; YY++)
+          if (0 !== this.touched[YY])
+            for (let QY = 3 * YY; QY < 3 * YY + 3; QY++) {
+              const YY = this.rotation[QY],
+                bY = this.position[QY],
+                qY = this.scale[QY];
+              YY >= -36e4 && YY <= vY || (this.rotation[QY] = VY(YY, vY)), bY >= -1024 && bY <= lY || (this.position[QY] = VY(bY, lY)), qY >= -HY && qY <= HY || (this.scale[QY] = VY(qY, HY, 1))
             }
       }
       reset() {
-        for (let pp = 0; pp < this.boneCount; pp++)
-          if (0 !== this.touched[pp]) {
-            this.touched[pp] = 0;
-            for (let op = 3 * pp; op < 3 * pp + 3; op++) this.rotation[op] = 0, this.position[op] = 0, this.scale[op] = 1
+        for (let YY = 0; YY < this.boneCount; YY++)
+          if (0 !== this.touched[YY]) {
+            this.touched[YY] = 0;
+            for (let QY = 3 * YY; QY < 3 * YY + 3; QY++) this.rotation[QY] = 0, this.position[QY] = 0, this.scale[QY] = 1
           }
       }
     }
-    class Dp {
-      constructor(pp) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * pp), this.position = new Float64Array(3 * pp), this.scaleDelta = new Float64Array(3 * pp), this.boneWeight = new Float64Array(pp), this.touched = new Uint8Array(pp), this.overrides = new Uint8Array(pp), this.touchedBones = new Int32Array(pp)
+    class BY {
+      constructor(YY) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * YY), this.position = new Float64Array(3 * YY), this.scaleDelta = new Float64Array(3 * YY), this.boneWeight = new Float64Array(YY), this.touched = new Uint8Array(YY), this.overrides = new Uint8Array(YY), this.touchedBones = new Int32Array(YY)
       }
-      touch(pp, op, gp) {
-        0 === this.touched[pp] && (this.touched[pp] = 1, this.touchedBones[this.touchedCount++] = pp), this.boneWeight[pp] += op, gp && (this.overrides[pp] = 1)
+      touch(YY, QY, bY) {
+        0 === this.touched[YY] && (this.touched[YY] = 1, this.touchedBones[this.touchedCount++] = YY), this.boneWeight[YY] += QY, bY && (this.overrides[YY] = 1)
       }
-      applyTo(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let Tp = 0; Tp < this.touchedCount; Tp++) {
-          const zp = this.touchedBones[Tp],
-            Op = this.boneWeight[zp];
-          if (gp || 1 === this.overrides[zp]) {
-            const gp = op * Math.min(1, Op);
-            for (let op = 3 * zp; op < 3 * zp + 3; op++) pp.rotation[op] += (this.rotation[op] / Op - pp.rotation[op]) * gp, pp.position[op] += (this.position[op] / Op - pp.position[op]) * gp, pp.scale[op] += (1 + this.scaleDelta[op] / Op - pp.scale[op]) * gp
+      applyTo(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let HY = 0; HY < this.touchedCount; HY++) {
+          const vY = this.touchedBones[HY],
+            qY = this.boneWeight[vY];
+          if (bY || 1 === this.overrides[vY]) {
+            const bY = QY * Math.min(1, qY);
+            for (let QY = 3 * vY; QY < 3 * vY + 3; QY++) YY.rotation[QY] += (this.rotation[QY] / qY - YY.rotation[QY]) * bY, YY.position[QY] += (this.position[QY] / qY - YY.position[QY]) * bY, YY.scale[QY] += (1 + this.scaleDelta[QY] / qY - YY.scale[QY]) * bY
           } else {
-            const gp = Zp && Op > 1 ? op / Op : op;
-            for (let op = 3 * zp; op < 3 * zp + 3; op++) pp.rotation[op] += this.rotation[op] * gp, pp.position[op] += this.position[op] * gp, pp.scale[op] *= 1 + this.scaleDelta[op] * gp
+            const bY = lY && qY > 1 ? QY / qY : QY;
+            for (let QY = 3 * vY; QY < 3 * vY + 3; QY++) YY.rotation[QY] += this.rotation[QY] * bY, YY.position[QY] += this.position[QY] * bY, YY.scale[QY] *= 1 + this.scaleDelta[QY] * bY
           }
-          pp.touched[zp] = 1
+          YY.touched[vY] = 1
         }
       }
       clear() {
-        for (let pp = 0; pp < this.touchedCount; pp++) {
-          const op = this.touchedBones[pp];
-          this.touched[op] = 0, this.overrides[op] = 0, this.boneWeight[op] = 0;
-          for (let pp = 3 * op; pp < 3 * op + 3; pp++) this.rotation[pp] = 0, this.position[pp] = 0, this.scaleDelta[pp] = 0
+        for (let YY = 0; YY < this.touchedCount; YY++) {
+          const QY = this.touchedBones[YY];
+          this.touched[QY] = 0, this.overrides[QY] = 0, this.boneWeight[QY] = 0;
+          for (let YY = 3 * QY; YY < 3 * QY + 3; YY++) this.rotation[YY] = 0, this.position[YY] = 0, this.scaleDelta[YY] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function ap(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(pp) ? gp : Math.min(op, Math.max(-op, pp))
+    function VY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(YY) ? bY : Math.min(QY, Math.max(-QY, YY))
     }
   },
-  41198: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      h: () => Dp
+  41388: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => VY,
+      h: () => BY
     });
-    var Zp = gp(41204),
-      Tp = gp(441),
-      zp = gp(2550),
-      Op = gp(41200);
+    var lY = bY(41402),
+      HY = bY(446),
+      vY = bY(2494),
+      qY = bY(41393);
 
-    function Dp(pp) {
-      if ("ez" in pp) return Ap.createAnimationScript(pp);
-      return new Ip(pp).createAnimationScript()
+    function BY(YY) {
+      if ("Wv" in YY) return rY.createAnimationScript(YY);
+      return new pY(YY).createAnimationScript()
     }
 
-    function ap(pp, op, gp, Tp) {
-      const zp = pp.ez <= 0 ? 1 : op + gp * Math.max(0, Tp) / pp.ez;
-      return pp.fz === Zp.g.LoopOnLastFrame ? zp % 1 : pp.fz === Zp.g.NoLoop && zp >= 1 ? null : Math.min(1, zp)
+    function VY(YY, QY, bY, HY) {
+      const vY = YY.Wv <= 0 ? 1 : QY + bY * Math.max(0, HY) / YY.Wv;
+      return YY.tv === lY.l.LoopOnLastFrame ? vY % 1 : YY.tv === lY.l.NoLoop && vY >= 1 ? null : Math.min(1, vY)
     }
-    class Bp {
-      createAnimationScript(pp) {
+    class yY {
+      createAnimationScript(YY) {
         const {
-          ez: op,
-          loop: gp,
-          Kz: Zp
-        } = pp;
+          Wv: QY,
+          loop: bY,
+          Ev: lY
+        } = YY;
         return {
-          ez: Math.round(op),
-          fz: this.createLoopMode(null !== gp && void 0 !== gp && gp),
-          Kz: this.createNodeSkeletonAnimationScript(null !== Zp && void 0 !== Zp ? Zp : null)
+          Wv: Math.round(QY),
+          tv: this.createLoopMode(null !== bY && void 0 !== bY && bY),
+          Ev: this.createNodeSkeletonAnimationScript(null !== lY && void 0 !== lY ? lY : null)
         }
       }
-      createLoopMode(pp) {
-        switch (pp) {
+      createLoopMode(YY) {
+        switch (YY) {
           case !1:
-            return Zp.g.NoLoop;
+            return lY.l.NoLoop;
           case !0:
-            return Zp.g.LoopOnLastFrame;
+            return lY.l.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return Zp.g.HoldOnLastFrame
+            return lY.l.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${pp}`)
+        throw new Error(`Invalid loop mode schema: ${YY}`)
       }
-      createNodeSkeletonAnimationScript(pp) {
-        if (null === pp) return null;
-        const op = {};
-        for (const gp in pp) {
-          const Zp = pp[gp];
-          op[gp] = this.createNodeAnimationScript(Zp)
+      createNodeSkeletonAnimationScript(YY) {
+        if (null === YY) return null;
+        const QY = {};
+        for (const bY in YY) {
+          const lY = YY[bY];
+          QY[bY] = this.createNodeAnimationScript(lY)
         }
-        return op
+        return QY
       }
-      createNodeAnimationScript(pp) {
+      createNodeAnimationScript(YY) {
         const {
-          timeline: op
-        } = pp, gp = op.filter((pp => Number.isFinite(pp.timeFraction)));
-        return gp.sort(((pp, op) => pp.timeFraction - op.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(gp, "rotation", jp),
-          position: this.createTimelineFromKeyframes(gp, "position", Cp),
-          scale: this.createTimelineFromKeyframes(gp, "scale", Cp, Up)
+          timeline: QY
+        } = YY, bY = QY.filter((YY => Number.isFinite(YY.timeFraction)));
+        return bY.sort(((YY, QY) => YY.timeFraction - QY.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(bY, "rotation", CY),
+          position: this.createTimelineFromKeyframes(bY, "position", FY),
+          scale: this.createTimelineFromKeyframes(bY, "scale", FY, KY)
         }
       }
-      createTimelineFromKeyframes(pp, op, gp) {
-        let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pp => pp;
-        const Tp = [];
-        for (const Bp of pp) {
-          const pp = Bp[op];
-          if (pp) {
-            const op = this.createAnimationFrameWithoutPrecomputes(Bp.timeFraction, pp, Zp);
-            lp(op) && Tp.push(op)
+      createTimelineFromKeyframes(YY, QY, bY) {
+        let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : YY => YY;
+        const HY = [];
+        for (const yY of YY) {
+          const YY = yY[QY];
+          if (YY) {
+            const QY = this.createAnimationFrameWithoutPrecomputes(yY.timeFraction, YY, lY);
+            ZY(QY) && HY.push(QY)
           }
         }
-        const zp = [];
-        for (let Bp = 0; Bp < Tp.length; Bp++) {
-          var Op, Dp, ap;
-          const pp = Tp[Bp],
-            op = null !== (Op = Tp[Bp - 1]) && void 0 !== Op ? Op : pp,
-            Zp = null !== (Dp = Tp[Bp + 1]) && void 0 !== Dp ? Dp : pp,
-            Ip = null !== (ap = Tp[Bp + 2]) && void 0 !== ap ? ap : Zp;
-          zp.push({
-            ...pp,
-            ...gp(op.post, op.timeFraction, pp.post, pp.timeFraction, Zp.pre, Zp.timeFraction, Ip.pre, Ip.timeFraction)
+        const vY = [];
+        for (let yY = 0; yY < HY.length; yY++) {
+          var qY, BY, VY;
+          const YY = HY[yY],
+            QY = null !== (qY = HY[yY - 1]) && void 0 !== qY ? qY : YY,
+            lY = null !== (BY = HY[yY + 1]) && void 0 !== BY ? BY : YY,
+            pY = null !== (VY = HY[yY + 2]) && void 0 !== VY ? VY : lY;
+          vY.push({
+            ...YY,
+            ...bY(QY.post, QY.timeFraction, YY.post, YY.timeFraction, lY.pre, lY.timeFraction, pY.pre, pY.timeFraction)
           })
         }
-        return zp
+        return vY
       }
-      createAnimationFrameWithoutPrecomputes(pp, op, gp) {
-        let Zp, Tp, zp = null;
-        var Op;
-        if ("object" === typeof op && "point" in op) zp = null !== (Op = op.oO) && void 0 !== Op ? Op : null, Zp = op.point, Tp = op.point;
-        else if ("object" === typeof op && "pre" in op) {
-          var Dp;
-          zp = null !== (Dp = op.oO) && void 0 !== Dp ? Dp : null, Zp = op.pre, Tp = op.post
-        } else Zp = op, Tp = op;
+      createAnimationFrameWithoutPrecomputes(YY, QY, bY) {
+        let lY, HY, vY = null;
+        var qY;
+        if ("object" === typeof QY && "point" in QY) vY = null !== (qY = QY.Iv) && void 0 !== qY ? qY : null, lY = QY.point, HY = QY.point;
+        else if ("object" === typeof QY && "pre" in QY) {
+          var BY;
+          vY = null !== (BY = QY.Iv) && void 0 !== BY ? BY : null, lY = QY.pre, HY = QY.post
+        } else lY = QY, HY = QY;
         return {
-          timeFraction: pp,
-          oO: this.createLerpMode(zp),
-          pre: gp(Zp),
-          post: gp(Tp)
+          timeFraction: YY,
+          Iv: this.createLerpMode(vY),
+          pre: bY(lY),
+          post: bY(HY)
         }
       }
-      createLerpMode(pp) {
-        return null === pp ? Zp.e.Linear : Bp.LERP_MODE_SCHEMA_MAPPING[pp]
+      createLerpMode(YY) {
+        return null === YY ? lY.k.Linear : yY.LERP_MODE_SCHEMA_MAPPING[YY]
       }
     }
-    Bp.LERP_MODE_SCHEMA_MAPPING = {
-      linear: Zp.e.Linear,
-      "catmull-rom-spline": Zp.e.CatmullRomSpline
+    yY.LERP_MODE_SCHEMA_MAPPING = {
+      linear: lY.k.Linear,
+      "catmull-rom-spline": lY.k.CatmullRomSpline
     };
-    class Ip {
-      constructor(pp) {
-        this.animationSchema = pp
+    class pY {
+      constructor(YY) {
+        this.animationSchema = YY
       }
       createAnimationScript() {
         const {
-          animation_length: pp,
-          loop: op,
-          bones: gp
+          animation_length: YY,
+          loop: QY,
+          bones: bY
         } = this.animationSchema;
         return {
-          ez: Math.round(1e3 * pp),
-          fz: this.createLoopMode(null !== op && void 0 !== op && op),
-          Kz: this.createNodeSkeletonAnimationScript(null !== gp && void 0 !== gp ? gp : null)
+          Wv: Math.round(1e3 * YY),
+          tv: this.createLoopMode(null !== QY && void 0 !== QY && QY),
+          Ev: this.createNodeSkeletonAnimationScript(null !== bY && void 0 !== bY ? bY : null)
         }
       }
-      createLoopMode(pp) {
-        switch (pp) {
+      createLoopMode(YY) {
+        switch (YY) {
           case !1:
-            return Zp.g.NoLoop;
+            return lY.l.NoLoop;
           case !0:
-            return Zp.g.LoopOnLastFrame;
+            return lY.l.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return Zp.g.HoldOnLastFrame
+            return lY.l.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${pp}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${YY}`)
       }
-      createNodeSkeletonAnimationScript(pp) {
-        if (null === pp) return null;
-        const op = {};
-        for (const gp in pp) {
-          const Zp = pp[gp];
-          op[gp] = this.createNodeAnimationScript(Zp)
+      createNodeSkeletonAnimationScript(YY) {
+        if (null === YY) return null;
+        const QY = {};
+        for (const bY in YY) {
+          const lY = YY[bY];
+          QY[bY] = this.createNodeAnimationScript(lY)
         }
-        return op
+        return QY
       }
-      createNodeAnimationScript(pp) {
+      createNodeAnimationScript(YY) {
         const {
-          rotation: op,
-          position: gp,
-          scale: Zp
-        } = pp;
+          rotation: QY,
+          position: bY,
+          scale: lY
+        } = YY;
         return {
-          rotation: this.createAnimationTimeline(null !== op && void 0 !== op ? op : null, dp, jp, !0),
-          position: this.createAnimationTimeline(null !== gp && void 0 !== gp ? gp : null, vp, Cp, !1),
-          scale: this.createAnimationTimeline(null !== Zp && void 0 !== Zp ? Zp : null, ip, Cp, !1)
+          rotation: this.createAnimationTimeline(null !== QY && void 0 !== QY ? QY : null, DY, CY, !0),
+          position: this.createAnimationTimeline(null !== bY && void 0 !== bY ? bY : null, AY, FY, !1),
+          scale: this.createAnimationTimeline(null !== lY && void 0 !== lY ? lY : null, xY, FY, !1)
         }
       }
-      createAnimationTimeline(pp, op, gp, Zp) {
-        if (null === pp) return [];
-        (Array.isArray(pp) || "number" === typeof pp) && (pp = {
-          "0.0": pp
+      createAnimationTimeline(YY, QY, bY, lY) {
+        if (null === YY) return [];
+        (Array.isArray(YY) || "number" === typeof YY) && (YY = {
+          "0.0": YY
         });
-        const Tp = Object.entries(pp).map((pp => {
-          let [gp, Zp] = pp;
-          const Tp = Number(gp) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(Tp, Zp, op)
-        })).filter(lp);
-        Tp.sort(((pp, op) => pp.timeFraction - op.timeFraction)), Zp && function(pp) {
-          for (let op = 1; op < pp.length; op++) {
-            const gp = pp[op - 1].post,
-              Zp = pp[op],
-              Tp = Sp(Zp.pre),
-              zp = Sp(Zp.post),
-              Op = Fp(gp, Zp.pre);
-            Fp(gp, Tp) < Op && (pp[op] = {
-              ...Zp,
-              pre: Tp,
-              post: zp
+        const HY = Object.entries(YY).map((YY => {
+          let [bY, lY] = YY;
+          const HY = Number(bY) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(HY, lY, QY)
+        })).filter(ZY);
+        HY.sort(((YY, QY) => YY.timeFraction - QY.timeFraction)), lY && function(YY) {
+          for (let QY = 1; QY < YY.length; QY++) {
+            const bY = YY[QY - 1].post,
+              lY = YY[QY],
+              HY = LY(lY.pre),
+              vY = LY(lY.post),
+              qY = PY(bY, lY.pre);
+            PY(bY, HY) < qY && (YY[QY] = {
+              ...lY,
+              pre: HY,
+              post: vY
             })
           }
-        }(Tp);
-        const zp = [];
-        for (let Bp = 0; Bp < Tp.length; Bp++) {
-          var Op, Dp, ap;
-          const pp = Tp[Bp],
-            op = null !== (Op = Tp[Bp - 1]) && void 0 !== Op ? Op : pp,
-            Zp = null !== (Dp = Tp[Bp + 1]) && void 0 !== Dp ? Dp : pp,
-            Ip = null !== (ap = Tp[Bp + 2]) && void 0 !== ap ? ap : Zp;
-          zp.push({
-            ...pp,
-            ...gp(op.post, op.timeFraction, pp.post, pp.timeFraction, Zp.pre, Zp.timeFraction, Ip.pre, Ip.timeFraction)
+        }(HY);
+        const vY = [];
+        for (let yY = 0; yY < HY.length; yY++) {
+          var qY, BY, VY;
+          const YY = HY[yY],
+            QY = null !== (qY = HY[yY - 1]) && void 0 !== qY ? qY : YY,
+            lY = null !== (BY = HY[yY + 1]) && void 0 !== BY ? BY : YY,
+            pY = null !== (VY = HY[yY + 2]) && void 0 !== VY ? VY : lY;
+          vY.push({
+            ...YY,
+            ...bY(QY.post, QY.timeFraction, YY.post, YY.timeFraction, lY.pre, lY.timeFraction, pY.pre, pY.timeFraction)
           })
         }
-        return zp
+        return vY
       }
-      createAnimationFrameWithoutPrecomputes(pp, op, gp) {
-        let Zp, Tp, zp = null;
-        if ("object" === typeof op && "post" in op) {
-          var Op;
-          zp = null !== (Op = op.lerp_mode) && void 0 !== Op ? Op : null, Tp = gp(op.post), Zp = void 0 !== op.pre ? gp(op.pre) : Tp
+      createAnimationFrameWithoutPrecomputes(YY, QY, bY) {
+        let lY, HY, vY = null;
+        if ("object" === typeof QY && "post" in QY) {
+          var qY;
+          vY = null !== (qY = QY.lerp_mode) && void 0 !== qY ? qY : null, HY = bY(QY.post), lY = void 0 !== QY.pre ? bY(QY.pre) : HY
         } else {
-          const pp = gp(op);
-          Tp = pp, Zp = pp
+          const YY = bY(QY);
+          HY = YY, lY = YY
         }
         return {
-          timeFraction: pp,
-          oO: this.createLerpMode(zp),
-          pre: Zp,
-          post: Tp
+          timeFraction: YY,
+          Iv: this.createLerpMode(vY),
+          pre: lY,
+          post: HY
         }
       }
-      createLerpMode(pp) {
-        return null === pp ? Zp.e.Linear : Ip.LERP_MODE_SCHEMA_MAPPING[pp]
+      createLerpMode(YY) {
+        return null === YY ? lY.k.Linear : pY.LERP_MODE_SCHEMA_MAPPING[YY]
       }
     }
 
-    function lp(pp) {
-      return Number.isFinite(pp.timeFraction) && bp(pp.pre) && bp(pp.post)
+    function ZY(YY) {
+      return Number.isFinite(YY.timeFraction) && fY(YY.pre) && fY(YY.post)
     }
 
-    function bp(pp) {
-      return Number.isFinite(pp[0]) && Number.isFinite(pp[1]) && Number.isFinite(pp[2])
+    function fY(YY) {
+      return Number.isFinite(YY[0]) && Number.isFinite(YY[1]) && Number.isFinite(YY[2])
     }
 
-    function jp(pp, op, gp, Zp, Tp, zp, Op, Dp) {
-      const ap = zp - op,
-        Bp = zp - Zp,
-        Ip = Dp - Zp,
-        lp = [null, null, null];
-      for (let bp = 0; bp < lp.length; bp++) lp[bp] = qp(pp[bp], gp[bp], Tp[bp], Op[bp], ap, Ip);
+    function CY(YY, QY, bY, lY, HY, vY, qY, BY) {
+      const VY = vY - QY,
+        yY = vY - lY,
+        pY = BY - lY,
+        ZY = [null, null, null];
+      for (let fY = 0; fY < ZY.length; fY++) ZY[fY] = oY(YY[fY], bY[fY], HY[fY], qY[fY], VY, pY);
       return {
-        gO: Bp,
-        ZO: lp
+        sv: yY,
+        nv: ZY
       }
     }
 
-    function qp(pp, op, gp, Zp, zp, Op) {
+    function oY(YY, QY, bY, lY, vY, qY) {
       return {
-        OO: Tp.d.computeShortestRotation(pp, gp) / zp,
-        DO: Tp.d.computeShortestRotation(op, Zp) / Op,
-        delta: Tp.d.computeShortestRotation(op, gp)
+        av: HY.d.computeShortestRotation(YY, bY) / vY,
+        Xv: HY.d.computeShortestRotation(QY, lY) / qY,
+        delta: HY.d.computeShortestRotation(QY, bY)
       }
     }
 
-    function Cp(pp, op, gp, Zp, Tp, zp, Op, Dp) {
-      const ap = zp - op,
-        Bp = zp - Zp,
-        Ip = Dp - Zp,
-        lp = [null, null, null];
-      for (let bp = 0; bp < lp.length; bp++) lp[bp] = {
-        OO: (Tp[bp] - pp[bp]) / ap,
-        DO: (Op[bp] - gp[bp]) / Ip,
-        delta: Tp[bp] - gp[bp]
+    function FY(YY, QY, bY, lY, HY, vY, qY, BY) {
+      const VY = vY - QY,
+        yY = vY - lY,
+        pY = BY - lY,
+        ZY = [null, null, null];
+      for (let fY = 0; fY < ZY.length; fY++) ZY[fY] = {
+        av: (HY[fY] - YY[fY]) / VY,
+        Xv: (qY[fY] - bY[fY]) / pY,
+        delta: HY[fY] - bY[fY]
       };
       return {
-        gO: Bp,
-        ZO: lp
+        sv: yY,
+        nv: ZY
       }
     }
 
-    function ip(pp) {
-      return Up("number" === typeof pp ? [pp, pp, pp] : pp)
+    function xY(YY) {
+      return KY("number" === typeof YY ? [YY, YY, YY] : YY)
     }
 
-    function Up(pp) {
-      return [rp(pp[0]), rp(pp[1]), rp(pp[2])]
+    function KY(YY) {
+      return [eY(YY[0]), eY(YY[1]), eY(YY[2])]
     }
 
-    function rp(pp) {
-      return Number.isFinite(pp) ? Math.min(Op.j, Math.max(-Op.j, pp)) : pp
+    function eY(YY) {
+      return Number.isFinite(YY) ? Math.min(qY.f, Math.max(-qY.f, YY)) : YY
     }
 
-    function dp(pp) {
-      const [op, gp, Zp] = pp, Op = -(0, zp.e)(op), Dp = -(0, zp.e)(gp), ap = (0, zp.e)(Zp), Bp = Tp.d.quaternionFromEulerZYX(Op, Dp, ap);
-      return Tp.d.eulerYXZFromQuaternion(Bp)
+    function DY(YY) {
+      const [QY, bY, lY] = YY, qY = -(0, vY.j)(QY), BY = -(0, vY.j)(bY), VY = (0, vY.j)(lY), yY = HY.d.quaternionFromEulerZYX(qY, BY, VY);
+      return HY.d.eulerYXZFromQuaternion(yY)
     }
-    Ip.LERP_MODE_SCHEMA_MAPPING = {
-      linear: Zp.e.Linear,
-      catmullrom: Zp.e.CatmullRomSpline
+    pY.LERP_MODE_SCHEMA_MAPPING = {
+      linear: lY.k.Linear,
+      catmullrom: lY.k.CatmullRomSpline
     };
-    const Vp = 1 / 16;
+    const GY = 1 / 16;
 
-    function vp(pp) {
-      return [-pp[0] * Vp, pp[1] * Vp, pp[2] * Vp]
+    function AY(YY) {
+      return [-YY[0] * GY, YY[1] * GY, YY[2] * GY]
     }
 
-    function Sp(pp) {
-      const [op, gp, Zp] = pp;
-      return [op >= 0 ? Math.PI - op : -Math.PI - op, Rp(gp + Math.PI), Rp(Zp + Math.PI)]
+    function LY(YY) {
+      const [QY, bY, lY] = YY;
+      return [QY >= 0 ? Math.PI - QY : -Math.PI - QY, mY(bY + Math.PI), mY(lY + Math.PI)]
     }
 
-    function Rp(pp) {
-      return Tp.d.mod(pp + Math.PI, 2 * Math.PI) - Math.PI
+    function mY(YY) {
+      return HY.d.mod(YY + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function Fp(pp, op) {
-      return Math.abs(Tp.d.computeShortestRotation(pp[0], op[0])) + Math.abs(Tp.d.computeShortestRotation(pp[1], op[1])) + Math.abs(Tp.d.computeShortestRotation(pp[2], op[2]))
+    function PY(YY, QY) {
+      return Math.abs(HY.d.computeShortestRotation(YY[0], QY[0])) + Math.abs(HY.d.computeShortestRotation(YY[1], QY[1])) + Math.abs(HY.d.computeShortestRotation(YY[2], QY[2]))
     }
-    const Ap = new Bp
+    const rY = new yY
   },
-  41204: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      d: () => zp,
-      e: () => Zp,
-      g: () => Tp
+  41402: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      g: () => vY,
+      k: () => lY,
+      l: () => HY
     });
-    let Zp = function(pp) {
-        return pp[pp.Linear = 0] = "Linear", pp[pp.CatmullRomSpline = 1] = "CatmullRomSpline", pp
+    let lY = function(YY) {
+        return YY[YY.Linear = 0] = "Linear", YY[YY.CatmullRomSpline = 1] = "CatmullRomSpline", YY
       }({}),
-      Tp = function(pp) {
-        return pp[pp.NoLoop = 0] = "NoLoop", pp[pp.LoopOnLastFrame = 1] = "LoopOnLastFrame", pp[pp.HoldOnLastFrame = 2] = "HoldOnLastFrame", pp
+      HY = function(YY) {
+        return YY[YY.NoLoop = 0] = "NoLoop", YY[YY.LoopOnLastFrame = 1] = "LoopOnLastFrame", YY[YY.HoldOnLastFrame = 2] = "HoldOnLastFrame", YY
       }({}),
-      zp = function(pp) {
-        return pp[pp.Movement = 0] = "Movement", pp[pp.Action = 1] = "Action", pp[pp.Emote = 2] = "Emote", pp[pp.Custom = 3] = "Custom", pp
+      vY = function(YY) {
+        return YY[YY.Movement = 0] = "Movement", YY[YY.Action = 1] = "Action", YY[YY.Emote = 2] = "Emote", YY[YY.Custom = 3] = "Custom", YY
       }({}),
-      Op = function(pp) {
-        return pp[pp.Start = 0] = "Start", pp[pp.Stop = 1] = "Stop", pp
+      qY = function(YY) {
+        return YY[YY.Start = 0] = "Start", YY[YY.Stop = 1] = "Stop", YY
       }({})
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

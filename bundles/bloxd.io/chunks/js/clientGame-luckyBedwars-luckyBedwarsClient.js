@@ -1,11 +1,11 @@
 export const id = 25;
 export const ids = [25];
 export const modules = {
-  65784: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => go
+  66089: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => QQ
     });
-    const Zp = {
+    const lY = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,279 +15,279 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var Tp = gp(64),
-      zp = gp(65335),
-      Op = gp(441);
-    const Dp = ["Basic", "Rare", "Super"];
+    var HY = bY(64),
+      vY = bY(65618),
+      qY = bY(446);
+    const BY = ["Basic", "Rare", "Super"];
 
-    function ap(pp, op) {
-      return `${"Basic"===op?"":`${op} `}${"Simple"===pp?"":`${pp} `}Lucky Block`
+    function VY(YY, QY) {
+      return `${"Basic"===QY?"":`${QY} `}${"Simple"===YY?"":`${YY} `}Lucky Block`
     }
-    const Bp = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((pp => Dp.map((op => [ap(pp, op), {
-      category: pp,
-      rarity: op
+    const yY = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((YY => BY.map((QY => [VY(YY, QY), {
+      category: YY,
+      rarity: QY
     }])))));
-    Bp.keys();
+    yY.keys();
 
-    function Ip(pp) {
-      return Bp.get(pp)
+    function pY(YY) {
+      return yY.get(YY)
     }
-    const lp = "Obsidian",
-      bp = ["Cobweb"],
-      jp = [...["Red", "Blue", "Green", "Yellow"].map((pp => `${(0,Op.U)(pp)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", lp, ...bp];
+    const ZY = "Obsidian",
+      fY = ["Cobweb"],
+      CY = [...["Red", "Blue", "Green", "Yellow"].map((YY => `${(0,qY.R)(YY)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", ZY, ...fY];
 
-    function qp(pp) {
-      return jp.includes(pp)
+    function oY(YY) {
+      return CY.includes(YY)
     }
-    var Cp = gp(776);
+    var FY = bY(739);
 
-    function ip(pp, op) {
-      const gp = Ip(pp);
-      if (gp) {
-        const pp = Ip(op);
-        if (!pp) return;
-        const Zp = Dp.length - 1 - Dp.indexOf(pp.rarity);
-        return (pp.category === gp.category ? 0 : 1) * Dp.length + Zp
+    function xY(YY, QY) {
+      const bY = pY(YY);
+      if (bY) {
+        const YY = pY(QY);
+        if (!YY) return;
+        const lY = BY.length - 1 - BY.indexOf(YY.rarity);
+        return (YY.category === bY.category ? 0 : 1) * BY.length + lY
       }
-      if (!qp(pp)) return;
-      if (op === pp) return 0;
-      const Zp = pp => qp(pp) && !bp.includes(pp) && pp !== lp;
-      return Zp(pp) && Zp(op) ? 1 : void 0
+      if (!oY(YY)) return;
+      if (QY === YY) return 0;
+      const lY = YY => oY(YY) && !fY.includes(YY) && YY !== ZY;
+      return lY(YY) && lY(QY) ? 1 : void 0
     }
-    const Up = [...Array.from({
-      length: Cp.m - Cp.k
-    }, ((pp, op) => Cp.k + op)), ...Array.from({
-      length: Cp.k
-    }, ((pp, op) => op))];
-    class rp {
-      constructor(pp) {
-        this.inventory = pp, this.pending = new Map
+    const KY = [...Array.from({
+      length: FY.p - FY.n
+    }, ((YY, QY) => FY.n + QY)), ...Array.from({
+      length: FY.n
+    }, ((YY, QY) => QY))];
+    class eY {
+      constructor(YY) {
+        this.inventory = YY, this.pending = new Map
       }
-      onPlace(pp) {
-        var op;
-        const gp = this.inventory.selectedSlot(),
-          Zp = this.inventory.itemAt(gp);
-        (null === Zp || void 0 === Zp ? void 0 : Zp.name) === pp && (null !== (op = Zp.amount) && void 0 !== op ? op : 1) <= 1 && dp(pp) && this.pending.set(gp, pp)
+      onPlace(YY) {
+        var QY;
+        const bY = this.inventory.selectedSlot(),
+          lY = this.inventory.itemAt(bY);
+        (null === lY || void 0 === lY ? void 0 : lY.name) === YY && (null !== (QY = lY.amount) && void 0 !== QY ? QY : 1) <= 1 && DY(YY) && this.pending.set(bY, YY)
       }
-      onDrop(pp, op) {
-        op < Cp.k && null === this.inventory.itemAt(op) && dp(pp) && this.refill(op, pp)
+      onDrop(YY, QY) {
+        QY < FY.n && null === this.inventory.itemAt(QY) && DY(YY) && this.refill(QY, YY)
       }
-      Ll() {
-        const pp = [...this.pending];
+      AZ() {
+        const YY = [...this.pending];
         this.pending.clear();
-        for (const [op, gp] of pp) null === this.inventory.itemAt(op) && this.refill(op, gp)
+        for (const [QY, bY] of YY) null === this.inventory.itemAt(QY) && this.refill(QY, bY)
       }
-      refill(pp, op) {
-        const gp = function(pp, op, gp, Zp) {
-          let Tp, zp = 1 / 0;
-          for (const Op of Up) {
-            if (Op === op) continue;
-            const Dp = Zp(Op);
-            if (!Dp || Op < Cp.k && op !== gp) continue;
-            const ap = ip(pp, Dp.name);
-            void 0 !== ap && ap < zp && (Tp = Op, zp = ap)
+      refill(YY, QY) {
+        const bY = function(YY, QY, bY, lY) {
+          let HY, vY = 1 / 0;
+          for (const qY of KY) {
+            if (qY === QY) continue;
+            const BY = lY(qY);
+            if (!BY || qY < FY.n && QY !== bY) continue;
+            const VY = xY(YY, BY.name);
+            void 0 !== VY && VY < vY && (HY = qY, vY = VY)
           }
-          return Tp
-        }(op, pp, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== gp && this.inventory.swap(pp, gp)
+          return HY
+        }(QY, YY, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== bY && this.inventory.swap(YY, bY)
       }
     }
 
-    function dp(pp) {
-      return !!Ip(pp) || qp(pp)
+    function DY(YY) {
+      return !!pY(YY) || oY(YY)
     }
-    var Vp = gp(65339),
-      vp = gp(79),
-      Sp = gp(1396),
-      Rp = gp.n(Sp);
-    const Fp = "Lucky Clover",
-      Ap = {
+    var GY = bY(65624),
+      AY = bY(84),
+      LY = bY(1391),
+      mY = bY.n(LY);
+    const PY = "Lucky Clover",
+      rY = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function yp(pp) {
-      return Ap[pp][0]
+    function jY(YY) {
+      return rY[YY][0]
     }
 
-    function sp(pp) {
-      return Dp.filter((op => pp >= yp(op)))
+    function cY(YY) {
+      return BY.filter((QY => YY >= jY(QY)))
     }
-    var Jp = gp(432),
-      Lp = gp(4239),
-      kp = gp(1401),
-      Mp = gp(1415),
-      np = gp(5196),
-      Xp = gp(2759),
-      mp = gp(41491),
-      Wp = gp(1875);
-    var cp = gp(4674),
-      Gp = gp(1620);
-    const wp = {
-      Basic: Op.E.whiteUiText,
-      Rare: Op.E.goldUiText,
-      Super: Op.E.cyanUiText
+    var hY = bY(438),
+      wY = bY(4158),
+      dY = bY(1393),
+      gY = bY(1406),
+      zY = bY(5098),
+      iY = bY(2676),
+      uY = bY(41701),
+      OY = bY(1813);
+    var WY = bY(4630),
+      tY = bY(1418);
+    const EY = {
+      Basic: qY.C.whiteUiText,
+      Rare: qY.C.goldUiText,
+      Super: qY.C.cyanUiText
     };
-    let Pp = 1;
+    let UY = 1;
 
-    function Hp() {
-      const pp = (0, Lp.h)("currencyAmounts"),
-        op = null === pp || void 0 === pp ? void 0 : pp.Clovers;
-      return !op || op.hidden ? null : (0, Gp.jsx)(mp.f, {
-        children: (0, Gp.jsx)(Yp, {
-          amount: op.amount
+    function NY() {
+      const YY = (0, wY.k)("currencyAmounts"),
+        QY = null === YY || void 0 === YY ? void 0 : YY.Clovers;
+      return !QY || QY.hidden ? null : (0, tY.jsx)(uY.g, {
+        children: (0, tY.jsx)(IY, {
+          amount: QY.amount
         })
       })
     }
 
-    function Yp(pp) {
-      var op, gp, Zp;
+    function IY(YY) {
+      var QY, bY, lY;
       let {
-        amount: zp
-      } = pp;
-      const ap = (0, kp.h)(),
-        Bp = (0, np.c)(),
-        [Ip, lp] = (0, Tp.useState)(zp),
-        [bp, jp] = (0, Tp.useState)(null),
-        [qp, Cp] = (0, Tp.useState)(0),
-        [ip, Up] = (0, Tp.useState)([]),
-        rp = (0, Tp.useRef)(zp),
-        dp = (0, Tp.useRef)(!1),
-        Vp = (0, Tp.useRef)(null),
-        Sp = (0, Mp.m)(ap, Jp.t.SHOP);
-      (0, Tp.useEffect)((() => {
-        const pp = rp.current;
-        if (rp.current = zp, zp <= pp || Sp) return void lp(zp);
-        const op = Bp || ip.length > 0 || (0, cp.b)() ? 0 : (gp = zp - pp, Zp = !dp.current, gp <= 0 || !Zp && gp < 40 ? 0 : Math.min(4, Math.ceil(gp / 30)));
-        var gp, Zp;
-        if (dp.current = !0, sp(zp).length > sp(pp).length && Cp(Pp++), op > 0) {
-          const pp = [];
-          for (let gp = 0; gp < op; gp++) pp.push({
-            id: Pp++,
+        amount: vY
+      } = YY;
+      const VY = (0, dY.h)(),
+        yY = (0, zY.b)(),
+        [pY, ZY] = (0, HY.useState)(vY),
+        [fY, CY] = (0, HY.useState)(null),
+        [oY, FY] = (0, HY.useState)(0),
+        [xY, KY] = (0, HY.useState)([]),
+        eY = (0, HY.useRef)(vY),
+        DY = (0, HY.useRef)(!1),
+        GY = (0, HY.useRef)(null),
+        LY = (0, gY.k)(VY, hY.n.SHOP);
+      (0, HY.useEffect)((() => {
+        const YY = eY.current;
+        if (eY.current = vY, vY <= YY || LY) return void ZY(vY);
+        const QY = yY || xY.length > 0 || (0, WY.e)() ? 0 : (bY = vY - YY, lY = !DY.current, bY <= 0 || !lY && bY < 40 ? 0 : Math.min(4, Math.ceil(bY / 30)));
+        var bY, lY;
+        if (DY.current = !0, cY(vY).length > cY(YY).length && FY(UY++), QY > 0) {
+          const YY = [];
+          for (let bY = 0; bY < QY; bY++) YY.push({
+            id: UY++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * gp
+            delayMs: 70 * bY
           });
-          Up((op => [...op, ...pp]))
+          KY((QY => [...QY, ...YY]))
         }
-        const Tp = op > 0 ? 600 : 0;
-        jp({
-          id: Pp++,
-          delayMs: Tp
+        const HY = QY > 0 ? 600 : 0;
+        CY({
+          id: UY++,
+          delayMs: HY
         });
-        const Dp = performance.now() + Tp;
-        let ap = 0;
-        const Ip = op => {
-          const gp = Op.d.clamp((op - Dp) / 600, 0, 1);
-          lp(Math.round(pp + (zp - pp) * gp)), gp < 1 && (ap = requestAnimationFrame(Ip))
+        const BY = performance.now() + HY;
+        let VY = 0;
+        const pY = QY => {
+          const bY = qY.d.clamp((QY - BY) / 600, 0, 1);
+          ZY(Math.round(YY + (vY - YY) * bY)), bY < 1 && (VY = requestAnimationFrame(pY))
         };
-        return ap = requestAnimationFrame(Ip), () => {
-          cancelAnimationFrame(ap)
+        return VY = requestAnimationFrame(pY), () => {
+          cancelAnimationFrame(VY)
         }
-      }), [zp, Sp]);
-      const Ap = function(pp) {
-          var op;
-          const gp = null !== (op = Dp.find((op => pp < yp(op)))) && void 0 !== op ? op : "Super";
+      }), [vY, LY]);
+      const rY = function(YY) {
+          var QY;
+          const bY = null !== (QY = BY.find((QY => YY < jY(QY)))) && void 0 !== QY ? QY : "Super";
           return {
-            rarity: gp,
-            progress: Op.d.clamp(pp / yp(gp), 0, 1)
+            rarity: bY,
+            progress: qY.d.clamp(YY / jY(bY), 0, 1)
           }
-        }(Ip),
-        Lp = sp(Ip).at(-1);
-      return (0, Gp.jsxs)(Gp.Fragment, {
-        children: [(0, Gp.jsx)("div", {
+        }(pY),
+        wY = cY(pY).at(-1);
+      return (0, tY.jsxs)(tY.Fragment, {
+        children: [(0, tY.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, Gp.jsxs)("div", {
-            className: Rp()("LuckyCloverWallet", {
-              Capped: Lp && "Basic" !== Lp
+          children: (0, tY.jsxs)("div", {
+            className: mY()("LuckyCloverWallet", {
+              Capped: wY && "Basic" !== wY
             }),
-            style: Lp && {
-              "--luckyTierColour": wp[Lp]
+            style: wY && {
+              "--luckyTierColour": EY[wY]
             },
-            children: [(0, Gp.jsx)("div", {
+            children: [(0, tY.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${Ap.progress})`
+                transform: `scaleX(${rY.progress})`
               }
-            }), qp > 0 && (0, Gp.jsx)("div", {
+            }), oY > 0 && (0, tY.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(op=null===bp||void 0===bp?void 0:bp.delayMs)&&void 0!==op?op:0}ms`
+                animationDelay: `${null!==(QY=null===fY||void 0===fY?void 0:fY.delayMs)&&void 0!==QY?QY:0}ms`
               }
-            }, qp), (0, Gp.jsx)("div", {
-              ref: Vp,
-              className: Rp()("LuckyCloverWalletIcon", bp && "Bounce"),
+            }, oY), (0, tY.jsx)("div", {
+              ref: GY,
+              className: mY()("LuckyCloverWalletIcon", fY && "Bounce"),
               style: {
-                animationDelay: `${null!==(Zp=null===bp||void 0===bp?void 0:bp.delayMs)&&void 0!==Zp?Zp:0}ms`
+                animationDelay: `${null!==(lY=null===fY||void 0===fY?void 0:fY.delayMs)&&void 0!==lY?lY:0}ms`
               },
-              children: (0, Gp.jsx)(Xp.b, {
-                itemName: Fp,
+              children: (0, tY.jsx)(iY.d, {
+                itemName: PY,
                 amount: 0
               })
-            }, null !== (gp = null === bp || void 0 === bp ? void 0 : bp.id) && void 0 !== gp ? gp : 0), (0, Gp.jsx)("span", {
+            }, null !== (bY = null === fY || void 0 === fY ? void 0 : fY.id) && void 0 !== bY ? bY : 0), (0, tY.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: Ip
-            }), Lp && (0, Gp.jsx)(Wp.e, {
+              children: pY
+            }), wY && (0, tY.jsx)(OY.e, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, vp.createPortal)(ip.map((pp => (0, Gp.jsx)(xp, {
-          flyer: pp,
-          target: Vp,
+        }), (0, AY.createPortal)(xY.map((YY => (0, tY.jsx)(sY, {
+          flyer: YY,
+          target: GY,
           onDone: () => {
-            Up((op => op.filter((op => op.id !== pp.id))))
+            KY((QY => QY.filter((QY => QY.id !== YY.id))))
           }
-        }, pp.id))), document.body)]
+        }, YY.id))), document.body)]
       })
     }
 
-    function xp(pp) {
+    function sY(YY) {
       let {
-        flyer: op,
-        target: gp,
-        onDone: Zp
-      } = pp;
-      const zp = (0, Tp.useRef)(null);
-      return (0, Tp.useEffect)((() => {
-        var pp;
-        const Tp = null === (pp = gp.current) || void 0 === pp ? void 0 : pp.getBoundingClientRect();
-        if (!zp.current || !Tp) return void Zp();
+        flyer: QY,
+        target: bY,
+        onDone: lY
+      } = YY;
+      const vY = (0, HY.useRef)(null);
+      return (0, HY.useEffect)((() => {
+        var YY;
+        const HY = null === (YY = bY.current) || void 0 === YY ? void 0 : YY.getBoundingClientRect();
+        if (!vY.current || !HY) return void lY();
         const {
-          x: Op,
-          y: Dp
-        } = op, ap = Op + 140 * (Math.random() - .5), Bp = Dp - 30 - 40 * Math.random(), Ip = zp.current.animate([{
-          transform: `translate(${Op}px, ${Dp}px) scale(0.3)`,
+          x: qY,
+          y: BY
+        } = QY, VY = qY + 140 * (Math.random() - .5), yY = BY - 30 - 40 * Math.random(), pY = vY.current.animate([{
+          transform: `translate(${qY}px, ${BY}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${ap}px, ${Bp}px) scale(1.3)`,
+          transform: `translate(${VY}px, ${yY}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${Tp.left}px, ${Tp.top}px) scale(0.8)`,
+          transform: `translate(${HY.left}px, ${HY.top}px) scale(0.8)`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: op.delayMs,
+          delay: QY.delayMs,
           fill: "backwards"
         });
-        return Ip.onfinish = Zp, () => {
-          Ip.cancel()
+        return pY.onfinish = lY, () => {
+          pY.cancel()
         }
-      }), []), (0, Gp.jsx)("div", {
-        ref: zp,
+      }), []), (0, tY.jsx)("div", {
+        ref: vY,
         className: "LuckyCloverFlying",
-        children: (0, Gp.jsx)(Xp.b, {
-          itemName: Fp,
+        children: (0, tY.jsx)(iY.d, {
+          itemName: PY,
           amount: 0
         })
       })
     }
-    var Qp = gp(20);
-    const Ep = "luckyGearUpgradeView",
-      hp = {
+    var nY = bY(18);
+    const MY = "luckyGearUpgradeView",
+      aY = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -295,13 +295,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function tp(pp) {
-      var op;
-      return null !== (op = hp[pp.split(" ")[0]]) && void 0 !== op ? op : "#e07bff"
+    function XY(YY) {
+      var QY;
+      return null !== (QY = aY[YY.split(" ")[0]]) && void 0 !== QY ? QY : "#e07bff"
     }
-    class ep {
-      constructor(pp, op) {
-        this.selectedSlot = pp, this.itemAt = op, this.rings = [], this.unseen = new Map, this.view = {
+    class TY {
+      constructor(YY, QY) {
+        this.selectedSlot = YY, this.itemAt = QY, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -309,167 +309,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      yl(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [gp, Zp, Tp] of pp) this.rings.push({
+      eZ(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [bY, lY, HY] of YY) this.rings.push({
           id: this.nextId++,
-          slot: gp,
-          colour: tp(Tp),
-          until: op + 1200
-        }), gp !== this.selectedSlot() && this.unseen.set(gp, {
-          from: Zp,
-          to: Tp
+          slot: bY,
+          colour: XY(HY),
+          until: QY + 1200
+        }), bY !== this.selectedSlot() && this.unseen.set(bY, {
+          from: lY,
+          to: HY
         });
-        this.Zl()
+        this.Rp()
       }
-      Ll() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      AZ() {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const op = this.rings.filter((op => op.until > pp));
-        let gp = op.length !== this.rings.length;
-        this.rings = op;
-        for (const [Zp, {
-            from: Tp,
-            to: zp
+        const QY = this.rings.filter((QY => QY.until > YY));
+        let bY = QY.length !== this.rings.length;
+        this.rings = QY;
+        for (const [lY, {
+            from: HY,
+            to: vY
           }] of this.unseen) {
-          const pp = this.itemAt(Zp);
-          (Zp === this.selectedSlot() || pp !== zp && pp !== Tp) && (this.unseen.delete(Zp), gp = !0)
+          const YY = this.itemAt(lY);
+          (lY === this.selectedSlot() || YY !== vY && YY !== HY) && (this.unseen.delete(lY), bY = !0)
         }
-        gp && this.Zl()
+        bY && this.Rp()
       }
-      Zl() {
+      Rp() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, Qp.e.Zl(Ep, this.view)
+        }, nY.n.Rp(MY, this.view)
       }
     }
-    var fp = gp(1946),
-      Kp = gp(65695);
+    var RY = bY(1897),
+      SY = bY(66002);
 
-    function Np(pp) {
+    function JY(YY) {
       let {
-        ring: op
-      } = pp;
-      const [gp, Zp] = (0, Tp.useState)(null);
-      return (0, Tp.useLayoutEffect)((() => {
-        var pp, gp;
-        Zp(null !== (pp = null === (gp = (0, Kp.e)(op.slot)) || void 0 === gp ? void 0 : gp.getBoundingClientRect()) && void 0 !== pp ? pp : null)
-      }), [op]), gp ? (0, Gp.jsx)("div", {
+        ring: QY
+      } = YY;
+      const [bY, lY] = (0, HY.useState)(null);
+      return (0, HY.useLayoutEffect)((() => {
+        var YY, bY;
+        lY(null !== (YY = null === (bY = (0, SY.c)(QY.slot)) || void 0 === bY ? void 0 : bY.getBoundingClientRect()) && void 0 !== YY ? YY : null)
+      }), [QY]), bY ? (0, tY.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: gp.left,
-          top: gp.top,
-          width: gp.width,
-          height: gp.height,
-          "--ringColour": op.colour,
+          left: bY.left,
+          top: bY.top,
+          width: bY.width,
+          height: bY.height,
+          "--ringColour": QY.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function po(pp) {
+    function kY(YY) {
       let {
-        slot: op
-      } = pp;
-      const [gp, Zp] = (0, Tp.useState)(null);
-      return (0, Tp.useLayoutEffect)((() => {
-        const pp = new MutationObserver((() => {
-          Tp()
+        slot: QY
+      } = YY;
+      const [bY, lY] = (0, HY.useState)(null);
+      return (0, HY.useLayoutEffect)((() => {
+        const YY = new MutationObserver((() => {
+          HY()
         }));
-        let gp = null;
-        const Tp = () => {
-          var Tp, zp;
-          const Op = null !== (Tp = null !== (zp = document.querySelector(".BottomMiddleElements")) && void 0 !== zp ? zp : document.querySelector(".InGameUi")) && void 0 !== Tp ? Tp : document.body;
-          Op !== gp && (pp.disconnect(), pp.observe(Op, {
+        let bY = null;
+        const HY = () => {
+          var HY, vY;
+          const qY = null !== (HY = null !== (vY = document.querySelector(".BottomMiddleElements")) && void 0 !== vY ? vY : document.querySelector(".InGameUi")) && void 0 !== HY ? HY : document.body;
+          qY !== bY && (YY.disconnect(), YY.observe(qY, {
             childList: !0,
             subtree: !0
-          }), gp = Op), Zp((0, Kp.e)(op))
+          }), bY = qY), lY((0, SY.c)(QY))
         };
-        return Tp(), () => {
-          pp.disconnect()
+        return HY(), () => {
+          YY.disconnect()
         }
-      }), [op]), gp ? (0, vp.createPortal)((0, Gp.jsx)("div", {
+      }), [QY]), bY ? (0, AY.createPortal)((0, tY.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), gp) : null
+      }), bY) : null
     }
 
-    function oo(pp) {
+    function YQ(YY) {
       let {
-        controller: op
-      } = pp;
-      const gp = (0, fp.h)(Ep, op.getView());
-      return (0, Gp.jsxs)(Gp.Fragment, {
-        children: [gp.rings.map((pp => (0, Gp.jsx)(Np, {
-          ring: pp
-        }, pp.id))), gp.unseenSlots.map((pp => (0, Gp.jsx)(po, {
-          slot: pp
-        }, pp)))]
+        controller: QY
+      } = YY;
+      const bY = (0, RY.f)(MY, QY.getView());
+      return (0, tY.jsxs)(tY.Fragment, {
+        children: [bY.rings.map((YY => (0, tY.jsx)(JY, {
+          ring: YY
+        }, YY.id))), bY.unseenSlots.map((YY => (0, tY.jsx)(kY, {
+          slot: YY
+        }, YY)))]
       })
     }
-    const go = function(pp, op, gp, Op) {
-      let Dp, {
-        localPlayerId: ap
-      } = Op;
-      const Bp = new Vp.b({
+    const QQ = function(YY, QY, bY, qY) {
+      let BY, {
+        localPlayerId: VY
+      } = qY;
+      const yY = new GY.c({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        Ip = new rp({
-          itemAt: pp => Dp.getItemSlot(ap, pp),
-          selectedSlot: () => Dp.getSelectedInventorySlotI(ap),
-          swap: (pp, op) => {
-            Dp.swapInventorySlots(pp, op)
+        pY = new eY({
+          itemAt: YY => BY.getItemSlot(VY, YY),
+          selectedSlot: () => BY.getSelectedInventorySlotI(VY),
+          swap: (YY, QY) => {
+            BY.swapInventorySlots(YY, QY)
           }
         }),
-        lp = new ep((() => Dp.getSelectedInventorySlotI(ap)), (pp => {
-          var op;
-          return null === (op = Dp.getItemSlot(ap, pp)) || void 0 === op ? void 0 : op.name
+        ZY = new TY((() => BY.getSelectedInventorySlotI(VY)), (YY => {
+          var QY;
+          return null === (QY = BY.getItemSlot(VY, YY)) || void 0 === QY ? void 0 : QY.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, zp.c)()
+          placeAgainstBeds: (0, vY.c)()
         },
-        onCreate: pp => {
-          Dp = pp, Bp.open(Dp, (0, Tp.createElement)(Tp.Fragment, null, (0, Tp.createElement)(Hp), (0, Tp.createElement)(oo, {
-            controller: lp
+        onCreate: YY => {
+          BY = YY, yY.open(BY, (0, HY.createElement)(HY.Fragment, null, (0, HY.createElement)(NY), (0, HY.createElement)(YQ, {
+            controller: ZY
           })))
         },
         onClose: () => {
-          Bp.close()
+          yY.close()
         },
-        Ll: () => {
-          Ip.Ll(), lp.Ll()
+        AZ: () => {
+          pY.AZ(), ZY.AZ()
         },
-        onReceivedMessageFromServer: (pp, op) => {
-          "luckyGearUpgrade" !== pp ? Bp.yl(pp, op) : lp.yl(op)
+        onReceivedMessageFromServer: (YY, QY) => {
+          "luckyGearUpgrade" !== YY ? yY.eZ(YY, QY) : ZY.eZ(QY)
         },
-        onPlayerChangeBlock: (pp, op, gp, Zp, Tp, zp) => {
-          "Air" !== zp && Ip.onPlace(zp)
+        onPlayerChangeBlock: (YY, QY, bY, lY, HY, vY) => {
+          "Air" !== vY && pY.onPlace(vY)
         },
-        onPlayerDropItem: (pp, op, gp, Zp) => {
-          Ip.onDrop(op, Zp)
+        onPlayerDropItem: (YY, QY, bY, lY) => {
+          pY.onDrop(QY, lY)
         },
-        onPlayerAltAction: (pp, op, gp, Tp, zp, Op) => {
-          if (!Op || "Mesh" !== Dp.getEntityType(Op)) return;
-          const ap = Dp.getEntityName(Op),
-            Bp = Object.values(Zp).find((pp => pp.name === ap));
-          Bp && Dp.openShop(pp, !1, Bp.shopTab)
+        onPlayerAltAction: (YY, QY, bY, HY, vY, qY) => {
+          if (!qY || "Mesh" !== BY.getEntityType(qY)) return;
+          const VY = BY.getEntityName(qY),
+            yY = Object.values(lY).find((YY => YY.name === VY));
+          yY && BY.openShop(YY, !1, yY.shopTab)
         }
       }
     }
   },
-  65695: (pp, op, gp) => {
-    function Zp(pp) {
-      return document.querySelector(`.HotBar [data-inven-idx="${pp}"]`)
+  66002: (YY, QY, bY) => {
+    function lY(YY) {
+      return document.querySelector(`.HotBar [data-inven-idx="${YY}"]`)
     }
-    gp.d(op, {
-      e: () => Zp
+    bY.d(QY, {
+      c: () => lY
     })
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

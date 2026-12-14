@@ -1,17 +1,17 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  65492: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      g: () => Op,
-      i: () => Dp
+  65786: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY,
+      f: () => qY,
+      h: () => BY
     });
-    var Zp = gp(65495),
-      Tp = gp(20);
-    const zp = "smp2OnboardingView",
-      Op = 5e3;
-    class Dp {
+    var lY = bY(65790),
+      HY = bY(18);
+    const vY = "smp2OnboardingView",
+      qY = 5e3;
+    class BY {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(pp) {
-        let [op, gp, Tp] = pp;
-        const zp = Zp.h[op];
-        if (void 0 === zp) return;
+      receivePath(YY) {
+        let [QY, bY, HY] = YY;
+        const vY = lY.g[QY];
+        if (void 0 === vY) return;
         const {
-          title: Op,
-          steps: Dp
-        } = Zp.e[zp];
-        this.Zl({
+          title: qY,
+          steps: BY
+        } = lY.e[vY];
+        this.Rp({
           ...this.view,
-          path: gp < Dp.length ? {
-            title: Op,
-            steps: Dp,
-            step: gp,
-            progress: Tp
+          path: bY < BY.length ? {
+            title: qY,
+            steps: BY,
+            step: bY,
+            progress: HY
           } : null
         })
       }
-      receiveReward(pp) {
-        let [op, gp] = pp;
-        const Tp = Zp.l[op];
-        if (void 0 !== Tp && !this.seenRewardIds.has(gp)) {
-          var zp;
-          if (this.seenRewardIds.add(gp), this.queued.push({
-              ...Tp,
-              id: gp
-            }), null === this.view.reward) this.Zl({
+      receiveReward(YY) {
+        let [QY, bY] = YY;
+        const HY = lY.i[QY];
+        if (void 0 !== HY && !this.seenRewardIds.has(bY)) {
+          var vY;
+          if (this.seenRewardIds.add(bY), this.queued.push({
+              ...HY,
+              id: bY
+            }), null === this.view.reward) this.Rp({
             ...this.view,
-            reward: null !== (zp = this.queued.shift()) && void 0 !== zp ? zp : null
+            reward: null !== (vY = this.queued.shift()) && void 0 !== vY ? vY : null
           });
           this.runTimers()
         }
       }
-      setShowing(pp) {
-        this.showing = pp, this.runTimers()
+      setShowing(YY) {
+        this.showing = YY, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var pp;
-          this.rewardTimer = null, this.Zl({
+          var YY;
+          this.rewardTimer = null, this.Rp({
             ...this.view,
-            reward: null !== (pp = this.queued.shift()) && void 0 !== pp ? pp : null
+            reward: null !== (YY = this.queued.shift()) && void 0 !== YY ? YY : null
           }), this.runTimers()
-        }), Op)) : this.clearTimers()
+        }), qY)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      Zl(pp) {
-        this.view = pp, Tp.e.Zl(zp, pp)
+      Rp(YY) {
+        this.view = YY, HY.n.Rp(vY, YY)
       }
     }
   },
-  65484: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      makeSmp2ClientGame: () => lp
+  65777: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      makeSmp2ClientGame: () => ZY
     });
-    var Zp = gp(64);
-    const Tp = "smp2FirstSpawn",
-      zp = "smp2Path",
-      Op = "smp2Reward";
-    var Dp = gp(2246),
-      ap = gp(4773),
-      Bp = gp(4273),
-      Ip = gp(65492);
+    var lY = bY(64);
+    const HY = "smp2FirstSpawn",
+      vY = "smp2Path",
+      qY = "smp2Reward";
+    var BY = bY(2185),
+      VY = bY(4723),
+      yY = bY(4196),
+      pY = bY(65786);
 
-    function lp() {
-      let pp = !1,
-        op = !1,
-        lp = "loading",
-        bp = !1;
-      const jp = () => {
-          !pp || op || bp || "loading" === lp || (op = !0, (0, Dp.f)({
+    function ZY() {
+      let YY = !1,
+        QY = !1,
+        ZY = "loading",
+        fY = !1;
+      const CY = () => {
+          !YY || QY || fY || "loading" === ZY || (QY = !0, (0, BY.g)({
             id: "smp2.first_spawn",
-            value: lp
+            value: ZY
           }))
         },
-        qp = new Ip.i;
-      let Cp = null;
+        oY = new pY.h;
+      let FY = null;
       return {
         onCreate: () => {
-          gp.e(204).then((() => gp(67828))).then((pp => {
+          bY.e(204).then((() => bY(68263))).then((YY => {
             let {
-              Smp2OnboardingUi: op
-            } = pp;
-            bp || (Cp = (0, Bp.Q)((0, Zp.createElement)(op, {
-              store: qp
-            })), lp = "cards")
-          })).catch((pp => {
-            bp || (lp = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, ap.f)(pp) ? " (chunk load failed)" : ""), pp))
-          })).finally(jp)
+              Smp2OnboardingUi: QY
+            } = YY;
+            fY || (FY = (0, yY.X)((0, lY.createElement)(QY, {
+              store: oY
+            })), ZY = "cards")
+          })).catch((YY => {
+            fY || (ZY = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, VY.g)(YY) ? " (chunk load failed)" : ""), YY))
+          })).finally(CY)
         },
         onClose: () => {
-          var pp;
-          "loading" === lp && (lp = "no_cards"), jp(), bp = !0, null === (pp = Cp) || void 0 === pp || pp(), qp.dispose()
+          var YY;
+          "loading" === ZY && (ZY = "no_cards"), CY(), fY = !0, null === (YY = FY) || void 0 === YY || YY(), oY.dispose()
         },
-        onReceivedMessageFromServer: (op, gp) => {
-          op === Tp ? (pp = !0, jp()) : op === zp ? qp.receivePath(gp) : op === Op && qp.receiveReward(gp)
+        onReceivedMessageFromServer: (QY, bY) => {
+          QY === HY ? (YY = !0, CY()) : QY === vY ? oY.receivePath(bY) : QY === qY && oY.receiveReward(bY)
         }
       }
     }
   },
-  65495: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp,
-      h: () => Zp,
-      l: () => Dp,
-      m: () => Op
+  65790: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY,
+      g: () => lY,
+      i: () => BY,
+      j: () => qY
     });
-    const Zp = ["starter_path", "portal_first"],
-      Tp = "Iron Pickaxe",
-      zp = {
+    const lY = ["starter_path", "portal_first"],
+      HY = "Iron Pickaxe",
+      vY = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function Op(pp) {
-      return "logs" === pp.goal ? pp.amount : 1
+    function qY(YY) {
+      return "logs" === YY.goal ? YY.amount : 1
     }
-    const Dp = [{
+    const BY = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${Tp} is waiting for you`,
-      icon: Tp
+      text: `A free ${HY} is waiting for you`,
+      icon: HY
     }, {
       title: "Welcome back!",
-      text: `Here's your ${Tp}`,
-      icon: Tp
+      text: `Here's your ${HY}`,
+      icon: HY
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    Zp.flatMap((pp => [...zp[pp].steps.map((op => `${pp}:${op.key}`)), `${pp}:done`]))
+    lY.flatMap((YY => [...vY[YY].steps.map((QY => `${YY}:${QY.key}`)), `${YY}:done`]))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

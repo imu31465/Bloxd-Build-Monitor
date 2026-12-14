@@ -1,157 +1,157 @@
 export const id = 290;
 export const ids = [290];
 export const modules = {
-  65177: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      loadGlbAsset: () => Lo,
-      loadGlbTree: () => Jo
+  65467: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      loadGlbAsset: () => jQ,
+      loadGlbTree: () => rQ
     });
-    var Zp = gp(42373),
-      Tp = gp(848),
-      zp = gp(1536);
+    var lY = bY(42628),
+      HY = bY(802),
+      vY = bY(1529);
 
-    function Op(pp) {
-      return (0, Tp.isThroughDiscordProxy)() ? `https://${zp.e.discordDomain}/${pp.href}` : pp.href
+    function qY(YY) {
+      return (0, HY.isThroughDiscordProxy)() ? `https://${vY.c.discordDomain}/${YY.href}` : YY.href
     }
-    const Dp = {
-      scriptUrl: Op(new gp.U(gp(65179))),
-      wasmBinaryUrl: Op(new gp.U(gp(65181)))
+    const BY = {
+      scriptUrl: qY(new bY.U(bY(65472))),
+      wasmBinaryUrl: qY(new bY.U(bY(65477)))
     };
-    var ap = gp(3341),
-      Bp = gp(40553),
-      Ip = gp.n(Bp);
+    var VY = bY(3230),
+      yY = bY(40798),
+      pY = bY.n(yY);
 
-    function lp() {
-      return Ip()('(()=>{class pp extends Error{}function op(op,gp){const Zp=op._malloc(gp);if(0===Zp)throw new pp(`Draco: the decoder\'s heap refused ${gp} bytes`);return Zp}function gp(gp,Zp,Tp,zp){let Op=null,Dp=null,ap=null;try{Op=new gp.Decoder,Dp=new gp.DecoderBuffer,Dp.Init(Zp,Zp.byteLength);let Bp=0;const Ip=Op.GetEncodedGeometryType(Dp);if(Ip===gp.TRIANGULAR_MESH){const op=new gp.Mesh;ap=op;const Zp=Op.DecodeBufferToMesh(Dp,op);if(!Zp.ok()||0===op.ptr)throw new pp(Zp.error_msg());Bp=3*op.num_faces()}else{if(Ip!==gp.POINT_CLOUD)throw new pp(`Draco: Cannot decode invalid geometry type ${Ip}`);{const op=new gp.PointCloud;ap=op;const Zp=Op.DecodeBufferToPointCloud(Dp,op);if(!Zp.ok()||!op.ptr)throw new pp(Zp.error_msg())}}const lp=ap.num_points();if(lp!==zp.vertices||Bp!==zp.indices)throw new pp(`Draco: decoded ${lp} vertices and ${Bp} indices, the accessors declare ${zp.vertices} and ${zp.indices}`);const bp=function(pp){return{[pp.DT_FLOAT32]:Float32Array,[pp.DT_INT8]:Int8Array,[pp.DT_INT16]:Int16Array,[pp.DT_INT32]:Int32Array,[pp.DT_UINT8]:Uint8Array,[pp.DT_UINT16]:Uint16Array,[pp.DT_UINT32]:Uint32Array}}(gp),jp=[];for(const op of Object.keys(Tp)){const gp=Tp[op],Zp=zp.components[op],Dp=Op.GetAttributeByUniqueId(ap,gp);if(!Dp||0===Dp.ptr)throw new pp(`Draco: no attribute with id ${gp} (${op})`);const Bp=Dp.data_type();if(!bp[Bp])throw new pp(`Draco: Cannot decode invalid data type ${Bp}`);if(Dp.num_components()!==Zp)throw new pp(`Draco: ${op} decodes to ${Dp.num_components()} components, its accessor declares ${Zp}`);jp.push([op,Dp,bp[Bp]])}let qp=null;if(Ip===gp.TRIANGULAR_MESH){const pp=4*Bp,Zp=op(gp,pp);try{Op.GetTrianglesUInt32Array(ap,pp,Zp),qp=new Uint32Array(Bp),qp.set(new Uint32Array(gp.HEAPF32.buffer,Zp,Bp))}finally{gp._free(Zp)}}const Cp=[];for(const[pp,Zp,Tp]of jp){const zp=Zp.num_components(),Dp=lp*zp,Bp=Dp*Tp.BYTES_PER_ELEMENT,Ip=op(gp,Bp);try{Op.GetAttributeDataArrayForAllPoints(ap,Zp,Zp.data_type(),Bp,Ip),Cp.push({kind:pp,data:new Tp(gp.HEAPF32.buffer,Ip,Dp).slice(),size:zp,byteOffset:Zp.byte_offset(),byteStride:Zp.byte_stride(),normalized:Zp.normalized()})}finally{gp._free(Ip)}}return{indices:qp,attributes:Cp,totalVertices:lp}}finally{ap&&gp.destroy(ap),Dp&&gp.destroy(Dp),Op&&gp.destroy(Op)}}const Zp=self;let Tp=null;self.onmessage=pp=>{let{data:op}=pp;if("init"===op.id){try{importScripts(op.url),Tp=DracoDecoderModule({wasmBinary:op.wasmBinary}),Zp.postMessage({id:"initDone"})}catch(Bp){Zp.postMessage({id:"initError",message:Bp instanceof Error?Bp.message:String(Bp)})}return}const{seq:zp,data:Op,attributeIds:Dp,expected:ap}=op;Tp?Tp.then((pp=>{try{const op=gp(pp,Op,Dp,ap),Tp=op.attributes.map((pp=>pp.data.buffer));op.indices&&Tp.push(op.indices.buffer),Zp.postMessage({id:"decoded",seq:zp,...op},Tp)}catch(Bp){Zp.postMessage({id:"decodeError",seq:zp,message:Bp instanceof Error?Bp.message:String(Bp)})}}),(pp=>{Zp.postMessage({id:"decodeError",seq:zp,message:pp instanceof Error?pp.message:String(pp)})})):Zp.postMessage({id:"decodeError",seq:zp,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, gp.p + "dracoDecode.worker.8244a834.worker.js")
+    function ZY() {
+      return pY()('(()=>{class YY extends Error{}function QY(QY,bY){const lY=QY._malloc(bY);if(0===lY)throw new YY(`Draco: the decoder\'s heap refused ${bY} bytes`);return lY}function bY(bY,lY,HY,vY){let qY=null,BY=null,VY=null;try{qY=new bY.Decoder,BY=new bY.DecoderBuffer,BY.Init(lY,lY.byteLength);let yY=0;const pY=qY.GetEncodedGeometryType(BY);if(pY===bY.TRIANGULAR_MESH){const QY=new bY.Mesh;VY=QY;const lY=qY.DecodeBufferToMesh(BY,QY);if(!lY.ok()||0===QY.ptr)throw new YY(lY.error_msg());yY=3*QY.num_faces()}else{if(pY!==bY.POINT_CLOUD)throw new YY(`Draco: Cannot decode invalid geometry type ${pY}`);{const QY=new bY.PointCloud;VY=QY;const lY=qY.DecodeBufferToPointCloud(BY,QY);if(!lY.ok()||!QY.ptr)throw new YY(lY.error_msg())}}const ZY=VY.num_points();if(ZY!==vY.vertices||yY!==vY.indices)throw new YY(`Draco: decoded ${ZY} vertices and ${yY} indices, the accessors declare ${vY.vertices} and ${vY.indices}`);const fY=function(YY){return{[YY.DT_FLOAT32]:Float32Array,[YY.DT_INT8]:Int8Array,[YY.DT_INT16]:Int16Array,[YY.DT_INT32]:Int32Array,[YY.DT_UINT8]:Uint8Array,[YY.DT_UINT16]:Uint16Array,[YY.DT_UINT32]:Uint32Array}}(bY),CY=[];for(const QY of Object.keys(HY)){const bY=HY[QY],lY=vY.components[QY],BY=qY.GetAttributeByUniqueId(VY,bY);if(!BY||0===BY.ptr)throw new YY(`Draco: no attribute with id ${bY} (${QY})`);const yY=BY.data_type();if(!fY[yY])throw new YY(`Draco: Cannot decode invalid data type ${yY}`);if(BY.num_components()!==lY)throw new YY(`Draco: ${QY} decodes to ${BY.num_components()} components, its accessor declares ${lY}`);CY.push([QY,BY,fY[yY]])}let oY=null;if(pY===bY.TRIANGULAR_MESH){const YY=4*yY,lY=QY(bY,YY);try{qY.GetTrianglesUInt32Array(VY,YY,lY),oY=new Uint32Array(yY),oY.set(new Uint32Array(bY.HEAPF32.buffer,lY,yY))}finally{bY._free(lY)}}const FY=[];for(const[YY,lY,HY]of CY){const vY=lY.num_components(),BY=ZY*vY,yY=BY*HY.BYTES_PER_ELEMENT,pY=QY(bY,yY);try{qY.GetAttributeDataArrayForAllPoints(VY,lY,lY.data_type(),yY,pY),FY.push({kind:YY,data:new HY(bY.HEAPF32.buffer,pY,BY).slice(),size:vY,byteOffset:lY.byte_offset(),byteStride:lY.byte_stride(),normalized:lY.normalized()})}finally{bY._free(pY)}}return{indices:oY,attributes:FY,totalVertices:ZY}}finally{VY&&bY.destroy(VY),BY&&bY.destroy(BY),qY&&bY.destroy(qY)}}const lY=self;let HY=null;self.onmessage=YY=>{let{data:QY}=YY;if("init"===QY.id){try{importScripts(QY.url),HY=DracoDecoderModule({wasmBinary:QY.wasmBinary}),lY.postMessage({id:"initDone"})}catch(yY){lY.postMessage({id:"initError",message:yY instanceof Error?yY.message:String(yY)})}return}const{seq:vY,data:qY,attributeIds:BY,expected:VY}=QY;HY?HY.then((YY=>{try{const QY=bY(YY,qY,BY,VY),HY=QY.attributes.map((YY=>YY.data.buffer));QY.indices&&HY.push(QY.indices.buffer),lY.postMessage({id:"decoded",seq:vY,...QY},HY)}catch(yY){lY.postMessage({id:"decodeError",seq:vY,message:yY instanceof Error?yY.message:String(yY)})}}),(YY=>{lY.postMessage({id:"decodeError",seq:vY,message:YY instanceof Error?YY.message:String(YY)})})):lY.postMessage({id:"decodeError",seq:vY,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, bY.p + "dracoDecode.worker.8fe3daa0.worker.js")
     }
-    var bp = gp(106),
-      jp = gp(6558),
-      qp = gp(1050);
-    const Cp = 2;
-    const ip = 1e3;
-    let Up = null,
-      rp = null;
-    const dp = [],
-      Vp = [];
-    let vp = 0;
-    const Sp = {
+    var fY = bY(105),
+      CY = bY(6546),
+      oY = bY(1021);
+    const FY = 2;
+    const xY = 1e3;
+    let KY = null,
+      eY = null;
+    const DY = [],
+      GY = [];
+    let AY = 0;
+    const LY = {
       decodes: 0,
       workersStarted: 0,
       mostWorkers: 0
     };
-    let Rp = null;
+    let mY = null;
 
-    function Fp() {
-      if (!Up) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+    function PY() {
+      if (!KY) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
       const {
-        scriptUrl: pp,
-        wasmBinaryUrl: op
-      } = Up;
-      return rp ??= (0, ap.E)(op), rp.catch((() => {
-        rp = null
-      })), Sp.workersStarted++, Promise.all([rp, (0, qp.o)()]).then((op => {
-        let [gp] = op;
-        return new Promise(((op, Zp) => {
-          const Tp = new lp;
-          Tp.onerror = pp => {
-            Tp.onmessage = null, Tp.onerror = null, Tp.terminate(), Zp(new Error("Draco: the decode worker failed to start" + (pp.message ? `: ${pp.message}` : " (its script did not load)")))
-          }, Tp.onmessage = pp => {
+        scriptUrl: YY,
+        wasmBinaryUrl: QY
+      } = KY;
+      return eY ??= (0, VY.E)(QY), eY.catch((() => {
+        eY = null
+      })), LY.workersStarted++, Promise.all([eY, (0, oY.k)()]).then((QY => {
+        let [bY] = QY;
+        return new Promise(((QY, lY) => {
+          const HY = new ZY;
+          HY.onerror = YY => {
+            HY.onmessage = null, HY.onerror = null, HY.terminate(), lY(new Error("Draco: the decode worker failed to start" + (YY.message ? `: ${YY.message}` : " (its script did not load)")))
+          }, HY.onmessage = YY => {
             let {
-              data: gp
-            } = pp;
-            Tp.onmessage = null, Tp.onerror = null, "initDone" === gp.id ? op(Tp) : (Tp.terminate(), Zp(new Error(`Draco: ${"initError"===gp.id?gp.message:"the worker did not start"}`)))
+              data: bY
+            } = YY;
+            HY.onmessage = null, HY.onerror = null, "initDone" === bY.id ? QY(HY) : (HY.terminate(), lY(new Error(`Draco: ${"initError"===bY.id?bY.message:"the worker did not start"}`)))
           };
-          const zp = gp.slice().buffer,
-            Op = {
+          const vY = bY.slice().buffer,
+            qY = {
               id: "init",
-              url: pp,
-              wasmBinary: zp
+              url: YY,
+              wasmBinary: vY
             };
-          Tp.postMessage(Op, [zp])
+          HY.postMessage(qY, [vY])
         }))
       }))
     }
 
-    function Ap(pp) {
-      const op = dp.indexOf(pp); - 1 !== op && dp.splice(op, 1);
-      const gp = Vp.shift();
-      gp && sp(gp)
+    function rY(YY) {
+      const QY = DY.indexOf(YY); - 1 !== QY && DY.splice(QY, 1);
+      const bY = GY.shift();
+      bY && cY(bY)
     }
 
-    function yp(pp, op) {
-      pp.busy = !0, pp.releaseTimer && (clearTimeout(pp.releaseTimer), pp.releaseTimer = null);
-      pp.worker.then((gp => {
-        const Zp = vp++;
-        gp.onmessage = Tp => {
+    function jY(YY, QY) {
+      YY.busy = !0, YY.releaseTimer && (clearTimeout(YY.releaseTimer), YY.releaseTimer = null);
+      YY.worker.then((bY => {
+        const lY = AY++;
+        bY.onmessage = HY => {
           let {
-            data: zp
-          } = Tp;
-          if (("decoded" === zp.id || "decodeError" === zp.id) && zp.seq === Zp) {
-            if (gp.onmessage = null, gp.onerror = null, "decoded" === zp.id) return Sp.decodes++, op.resolve({
-              indices: zp.indices,
-              attributes: zp.attributes,
-              totalVertices: zp.totalVertices
+            data: vY
+          } = HY;
+          if (("decoded" === vY.id || "decodeError" === vY.id) && vY.seq === lY) {
+            if (bY.onmessage = null, bY.onerror = null, "decoded" === vY.id) return LY.decodes++, QY.resolve({
+              indices: vY.indices,
+              attributes: vY.attributes,
+              totalVertices: vY.totalVertices
             }), void(() => {
-              const op = Vp.shift();
-              op ? yp(pp, op) : (pp.busy = !1, pp.releaseTimer = setTimeout((() => {
-                const op = dp.indexOf(pp); - 1 !== op && dp.splice(op, 1), pp.worker.then((pp => {
-                  pp.terminate()
+              const QY = GY.shift();
+              QY ? jY(YY, QY) : (YY.busy = !1, YY.releaseTimer = setTimeout((() => {
+                const QY = DY.indexOf(YY); - 1 !== QY && DY.splice(QY, 1), YY.worker.then((YY => {
+                  YY.terminate()
                 }))
-              }), ip))
+              }), xY))
             })();
-            gp.terminate(), op.reject(new Error(zp.message)), Ap(pp)
+            bY.terminate(), QY.reject(new Error(vY.message)), rY(YY)
           }
-        }, gp.onerror = Zp => {
-          gp.onmessage = null, gp.onerror = null, gp.terminate(), op.reject(new Error(`Draco: the decode worker failed: ${Zp.message}`)), Ap(pp)
+        }, bY.onerror = lY => {
+          bY.onmessage = null, bY.onerror = null, bY.terminate(), QY.reject(new Error(`Draco: the decode worker failed: ${lY.message}`)), rY(YY)
         };
-        const Tp = {
+        const HY = {
           id: "decode",
-          seq: Zp,
-          data: op.data,
-          attributeIds: op.attributeIds,
-          expected: op.expected
+          seq: lY,
+          data: QY.data,
+          attributeIds: QY.attributeIds,
+          expected: QY.expected
         };
-        gp.postMessage(Tp, [op.data.buffer])
-      }), (gp => {
-        op.reject(gp instanceof Error ? gp : new Error(String(gp))), Ap(pp)
+        bY.postMessage(HY, [QY.data.buffer])
+      }), (bY => {
+        QY.reject(bY instanceof Error ? bY : new Error(String(bY))), rY(YY)
       }))
     }
 
-    function sp(pp) {
-      const op = dp.find((pp => !pp.busy));
-      if (op) yp(op, pp);
+    function cY(YY) {
+      const QY = DY.find((YY => !YY.busy));
+      if (QY) jY(QY, YY);
       else {
-        if (Rp ??= (0, jp.e)() ? 1 : function(pp, op) {
-            const gp = pp ? Math.max(1, Math.min(Math.floor(.5 * pp), 4)) : 1;
-            return op ? Math.min(gp, Cp) : gp
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, bp.isMobile)()), dp.length < Rp) {
-          const op = {
-            worker: Fp(),
+        if (mY ??= (0, CY.g)() ? 1 : function(YY, QY) {
+            const bY = YY ? Math.max(1, Math.min(Math.floor(.5 * YY), 4)) : 1;
+            return QY ? Math.min(bY, FY) : bY
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, fY.isMobile)()), DY.length < mY) {
+          const QY = {
+            worker: PY(),
             busy: !0,
             releaseTimer: null
           };
-          return dp.push(op), Sp.mostWorkers = Math.max(Sp.mostWorkers, dp.length), void yp(op, pp)
+          return DY.push(QY), LY.mostWorkers = Math.max(LY.mostWorkers, DY.length), void jY(QY, YY)
         }
-        Vp.push(pp)
+        GY.push(YY)
       }
     }
 
-    function Jp(pp, op, gp) {
-      return new Promise(((Zp, Tp) => {
-        sp({
-          data: new Int8Array(pp.buffer, pp.byteOffset, pp.byteLength).slice(),
-          attributeIds: op,
-          expected: gp,
-          resolve: Zp,
-          reject: Tp
+    function hY(YY, QY, bY) {
+      return new Promise(((lY, HY) => {
+        cY({
+          data: new Int8Array(YY.buffer, YY.byteOffset, YY.byteLength).slice(),
+          attributeIds: QY,
+          expected: bY,
+          resolve: lY,
+          reject: HY
         })
       }))
     }
-    var Lp = gp(43824),
-      kp = gp(43839),
-      Mp = gp(38635),
-      np = gp(38631);
-    const Xp = {
+    var wY = bY(44052),
+      dY = bY(44060),
+      gY = bY(38764),
+      zY = bY(38762);
+    const iY = {
       index: -1,
       magFilter: void 0,
       minFilter: void 0,
@@ -159,323 +159,323 @@ export const modules = {
       wrapT: void 0
     };
 
-    function mp(pp) {
-      const op = (0, np.i)(pp.byteLength);
-      if (op) throw new Mp.q(op);
+    function uY(YY) {
+      const QY = (0, zY.g)(YY.byteLength);
+      if (QY) throw new gY.o(QY);
       const {
-        json: gp,
-        bin: Zp
-      } = (0, Mp.I)(pp), Tp = (0, np.g)(gp, Zp);
-      if (Tp) throw new Mp.q(Tp);
+        json: bY,
+        bin: lY
+      } = (0, gY.A)(YY), HY = (0, zY.f)(bY, lY);
+      if (HY) throw new gY.o(HY);
       try {
-        return function(pp, op) {
-          var gp, Zp, Tp, zp, Op, Dp, ap, Bp, Ip, lp, bp, jp, qp, Cp, ip;
-          const Up = new Map,
-            rp = gp => {
-              let Zp = Up.get(gp);
-              if (!Zp) {
-                var Tp;
-                const zp = pp.bufferViews[gp],
-                  Op = null !== (Tp = zp.byteOffset) && void 0 !== Tp ? Tp : 0;
-                Zp = {
-                  index: gp,
-                  bytes: op.subarray(Op, Op + zp.byteLength),
-                  byteStride: zp.byteStride
-                }, Up.set(gp, Zp)
+        return function(YY, QY) {
+          var bY, lY, HY, vY, qY, BY, VY, yY, pY, ZY, fY, CY, oY, FY, xY;
+          const KY = new Map,
+            eY = bY => {
+              let lY = KY.get(bY);
+              if (!lY) {
+                var HY;
+                const vY = YY.bufferViews[bY],
+                  qY = null !== (HY = vY.byteOffset) && void 0 !== HY ? HY : 0;
+                lY = {
+                  index: bY,
+                  bytes: QY.subarray(qY, qY + vY.byteLength),
+                  byteStride: vY.byteStride
+                }, KY.set(bY, lY)
               }
-              return Zp
+              return lY
             },
-            dp = new Map,
-            Vp = op => {
-              let gp = dp.get(op);
-              if (!gp) {
-                var Zp;
-                const Tp = pp.accessors[op];
-                gp = {
-                  index: op,
-                  count: Tp.count,
-                  type: Tp.type,
-                  numComponents: Mp.u[Tp.type],
-                  componentType: Tp.componentType,
-                  normalized: null !== (Zp = Tp.normalized) && void 0 !== Zp && Zp,
-                  byteOffset: Tp.byteOffset,
-                  bufferView: void 0 === Tp.bufferView ? null : rp(Tp.bufferView),
-                  min: Tp.min,
-                  max: Tp.max
-                }, dp.set(op, gp)
+            DY = new Map,
+            GY = QY => {
+              let bY = DY.get(QY);
+              if (!bY) {
+                var lY;
+                const HY = YY.accessors[QY];
+                bY = {
+                  index: QY,
+                  count: HY.count,
+                  type: HY.type,
+                  numComponents: gY.q[HY.type],
+                  componentType: HY.componentType,
+                  normalized: null !== (lY = HY.normalized) && void 0 !== lY && lY,
+                  byteOffset: HY.byteOffset,
+                  bufferView: void 0 === HY.bufferView ? null : eY(HY.bufferView),
+                  min: HY.min,
+                  max: HY.max
+                }, DY.set(QY, bY)
               }
-              return gp
+              return bY
             },
-            vp = null !== (gp = null === (Zp = pp.extensionsUsed) || void 0 === Zp ? void 0 : Zp.includes("KHR_draco_mesh_compression")) && void 0 !== gp && gp,
-            Sp = (null !== (Tp = pp.meshes) && void 0 !== Tp ? Tp : []).map(((op, gp) => {
-              const Zp = op.primitives.map(((op, gp) => {
-                var Zp, Tp, zp;
-                const Op = vp ? null === (Zp = op.extensions) || void 0 === Zp ? void 0 : Zp.KHR_draco_mesh_compression : void 0;
-                let Dp = null;
-                const ap = [];
-                if (Op) {
-                  const gp = {
-                    vertices: pp.accessors[op.attributes.POSITION].count,
-                    indices: void 0 === op.indices ? 0 : pp.accessors[op.indices].count,
+            AY = null !== (bY = null === (lY = YY.extensionsUsed) || void 0 === lY ? void 0 : lY.includes("KHR_draco_mesh_compression")) && void 0 !== bY && bY,
+            LY = (null !== (HY = YY.meshes) && void 0 !== HY ? HY : []).map(((QY, bY) => {
+              const lY = QY.primitives.map(((QY, bY) => {
+                var lY, HY, vY;
+                const qY = AY ? null === (lY = QY.extensions) || void 0 === lY ? void 0 : lY.KHR_draco_mesh_compression : void 0;
+                let BY = null;
+                const VY = [];
+                if (qY) {
+                  const bY = {
+                    vertices: YY.accessors[QY.attributes.POSITION].count,
+                    indices: void 0 === QY.indices ? 0 : YY.accessors[QY.indices].count,
                     components: {}
                   };
-                  Dp = {
-                    bufferView: rp(Op.bufferView),
+                  BY = {
+                    bufferView: eY(qY.bufferView),
                     attributeIds: {},
                     normalized: {},
-                    expected: gp
+                    expected: bY
                   };
-                  for (const [Zp, Tp] of Mp.i) {
-                    const zp = Op.attributes[Zp];
-                    if (void 0 === zp) continue;
-                    Dp.attributeIds[Tp] = zp;
-                    const ap = op.attributes[Zp];
-                    var Bp;
-                    if (void 0 !== ap) Dp.normalized[Tp] = null !== (Bp = pp.accessors[ap].normalized) && void 0 !== Bp && Bp, gp.components[Tp] = Mp.u[pp.accessors[ap].type]
+                  for (const [lY, HY] of gY.h) {
+                    const vY = qY.attributes[lY];
+                    if (void 0 === vY) continue;
+                    BY.attributeIds[HY] = vY;
+                    const VY = QY.attributes[lY];
+                    var yY;
+                    if (void 0 !== VY) BY.normalized[HY] = null !== (yY = YY.accessors[VY].normalized) && void 0 !== yY && yY, bY.components[HY] = gY.q[YY.accessors[VY].type]
                   }
                 } else
-                  for (const [pp, Ip] of Mp.i) {
-                    const gp = op.attributes[pp];
-                    void 0 !== gp && ap.push({
-                      semantic: pp,
-                      kind: Ip,
-                      accessor: Vp(gp)
+                  for (const [YY, pY] of gY.h) {
+                    const bY = QY.attributes[YY];
+                    void 0 !== bY && VY.push({
+                      semantic: YY,
+                      kind: pY,
+                      accessor: GY(bY)
                     })
                   }
                 return {
-                  index: gp,
-                  mode: null !== (Tp = op.mode) && void 0 !== Tp ? Tp : 4,
-                  attributes: ap,
-                  indices: Op || void 0 === op.indices ? null : Vp(op.indices),
-                  position: void 0 === op.attributes.POSITION ? null : Vp(op.attributes.POSITION),
-                  material: null !== (zp = op.material) && void 0 !== zp ? zp : null,
-                  draco: Dp
+                  index: bY,
+                  mode: null !== (HY = QY.mode) && void 0 !== HY ? HY : 4,
+                  attributes: VY,
+                  indices: qY || void 0 === QY.indices ? null : GY(QY.indices),
+                  position: void 0 === QY.attributes.POSITION ? null : GY(QY.attributes.POSITION),
+                  material: null !== (vY = QY.material) && void 0 !== vY ? vY : null,
+                  draco: BY
                 }
               }));
               return {
-                index: gp,
-                name: op.name,
-                primitives: Zp,
-                extras: op.extras
+                index: bY,
+                name: QY.name,
+                primitives: lY,
+                extras: QY.extras
               }
             })),
-            Rp = (null !== (zp = pp.nodes) && void 0 !== zp ? zp : []).map(((pp, op) => {
-              var gp, Zp;
+            mY = (null !== (vY = YY.nodes) && void 0 !== vY ? vY : []).map(((YY, QY) => {
+              var bY, lY;
               return {
-                index: op,
-                name: pp.name,
-                children: null !== (gp = pp.children) && void 0 !== gp ? gp : [],
-                mesh: null !== (Zp = pp.mesh) && void 0 !== Zp ? Zp : null,
-                translation: pp.translation,
-                rotation: pp.rotation,
-                scale: pp.scale,
-                hasCamera: void 0 !== pp.camera,
-                extras: pp.extras
+                index: QY,
+                name: YY.name,
+                children: null !== (bY = YY.children) && void 0 !== bY ? bY : [],
+                mesh: null !== (lY = YY.mesh) && void 0 !== lY ? lY : null,
+                translation: YY.translation,
+                rotation: YY.rotation,
+                scale: YY.scale,
+                hasCamera: void 0 !== YY.camera,
+                extras: YY.extras
               }
             })),
-            Fp = null !== (Op = null === (Dp = pp.extensionsUsed) || void 0 === Dp ? void 0 : Dp.includes("KHR_materials_unlit")) && void 0 !== Op && Op,
-            Ap = null !== (ap = null === (Bp = pp.extensionsUsed) || void 0 === Bp ? void 0 : Bp.includes("KHR_texture_transform")) && void 0 !== ap && ap,
-            yp = (null !== (Ip = pp.materials) && void 0 !== Ip ? Ip : []).map(((pp, op) => {
-              var gp, Zp, Tp, zp;
-              const Op = pp.pbrMetallicRoughness,
-                Dp = null === Op || void 0 === Op ? void 0 : Op.baseColorTexture;
+            PY = null !== (qY = null === (BY = YY.extensionsUsed) || void 0 === BY ? void 0 : BY.includes("KHR_materials_unlit")) && void 0 !== qY && qY,
+            rY = null !== (VY = null === (yY = YY.extensionsUsed) || void 0 === yY ? void 0 : yY.includes("KHR_texture_transform")) && void 0 !== VY && VY,
+            jY = (null !== (pY = YY.materials) && void 0 !== pY ? pY : []).map(((YY, QY) => {
+              var bY, lY, HY, vY;
+              const qY = YY.pbrMetallicRoughness,
+                BY = null === qY || void 0 === qY ? void 0 : qY.baseColorTexture;
               return {
-                index: op,
-                name: pp.name,
-                extras: pp.extras,
-                unlit: Fp && void 0 !== (null === (gp = pp.extensions) || void 0 === gp ? void 0 : gp.KHR_materials_unlit),
-                pbr: Op ? {
-                  baseColorFactor: Op.baseColorFactor,
-                  metallicFactor: Op.metallicFactor,
-                  roughnessFactor: Op.roughnessFactor
+                index: QY,
+                name: YY.name,
+                extras: YY.extras,
+                unlit: PY && void 0 !== (null === (bY = YY.extensions) || void 0 === bY ? void 0 : bY.KHR_materials_unlit),
+                pbr: qY ? {
+                  baseColorFactor: qY.baseColorFactor,
+                  metallicFactor: qY.metallicFactor,
+                  roughnessFactor: qY.roughnessFactor
                 } : null,
-                baseColorTexture: Dp ? {
-                  texture: Dp.index,
-                  transform: Ap && (null === (Zp = Dp.extensions) || void 0 === Zp ? void 0 : Zp.KHR_texture_transform) || null
+                baseColorTexture: BY ? {
+                  texture: BY.index,
+                  transform: rY && (null === (lY = BY.extensions) || void 0 === lY ? void 0 : lY.KHR_texture_transform) || null
                 } : null,
-                emissiveFactor: pp.emissiveFactor,
-                alphaMode: null !== (Tp = pp.alphaMode) && void 0 !== Tp ? Tp : "OPAQUE",
-                alphaCutoff: pp.alphaCutoff,
-                doubleSided: null !== (zp = pp.doubleSided) && void 0 !== zp && zp
+                emissiveFactor: YY.emissiveFactor,
+                alphaMode: null !== (HY = YY.alphaMode) && void 0 !== HY ? HY : "OPAQUE",
+                alphaCutoff: YY.alphaCutoff,
+                doubleSided: null !== (vY = YY.doubleSided) && void 0 !== vY && vY
               }
             })),
-            sp = (null !== (lp = pp.textures) && void 0 !== lp ? lp : []).map(((op, gp) => {
-              var Zp, Tp;
-              const zp = void 0 === op.sampler ? Xp : {
-                index: op.sampler,
-                ...null === (Zp = pp.samplers) || void 0 === Zp ? void 0 : Zp[op.sampler]
+            cY = (null !== (ZY = YY.textures) && void 0 !== ZY ? ZY : []).map(((QY, bY) => {
+              var lY, HY;
+              const vY = void 0 === QY.sampler ? iY : {
+                index: QY.sampler,
+                ...null === (lY = YY.samplers) || void 0 === lY ? void 0 : lY[QY.sampler]
               };
               return {
-                index: gp,
+                index: bY,
                 sampler: {
-                  index: zp.index,
-                  magFilter: zp.magFilter,
-                  minFilter: zp.minFilter,
-                  wrapS: zp.wrapS,
-                  wrapT: zp.wrapT
+                  index: vY.index,
+                  magFilter: vY.magFilter,
+                  minFilter: vY.minFilter,
+                  wrapS: vY.wrapS,
+                  wrapT: vY.wrapT
                 },
-                image: null !== (Tp = op.source) && void 0 !== Tp ? Tp : -1
+                image: null !== (HY = QY.source) && void 0 !== HY ? HY : -1
               }
             })),
-            Jp = (null !== (bp = pp.images) && void 0 !== bp ? bp : []).map(((pp, op) => ({
-              index: op,
-              name: pp.name,
-              mimeType: pp.mimeType,
-              bufferView: rp(pp.bufferView)
+            hY = (null !== (fY = YY.images) && void 0 !== fY ? fY : []).map(((YY, QY) => ({
+              index: QY,
+              name: YY.name,
+              mimeType: YY.mimeType,
+              bufferView: eY(YY.bufferView)
             }))),
-            Lp = null !== (jp = (0, Mp.E)(pp)) && void 0 !== jp ? jp : 0;
+            wY = null !== (CY = (0, gY.x)(YY)) && void 0 !== CY ? CY : 0;
           return {
-            json: pp,
-            rootNodes: null !== (qp = null === (Cp = pp.scenes) || void 0 === Cp || null === (ip = Cp[Lp]) || void 0 === ip ? void 0 : ip.nodes) && void 0 !== qp ? qp : [],
-            nodes: Rp,
-            meshes: Sp,
-            materials: yp,
-            textures: sp,
-            images: Jp
+            json: YY,
+            rootNodes: null !== (oY = null === (FY = YY.scenes) || void 0 === FY || null === (xY = FY[wY]) || void 0 === xY ? void 0 : xY.nodes) && void 0 !== oY ? oY : [],
+            nodes: mY,
+            meshes: LY,
+            materials: jY,
+            textures: cY,
+            images: hY
           }
-        }(gp, Zp)
-      } catch (zp) {
-        throw zp instanceof Mp.k ? zp : new Mp.k(`reading the GLB failed: ${zp instanceof Error?zp.message:String(zp)}`)
+        }(bY, lY)
+      } catch (vY) {
+        throw vY instanceof gY.k ? vY : new gY.k(`reading the GLB failed: ${vY instanceof Error?vY.message:String(vY)}`)
       }
     }
-    async function Wp(pp, op) {
-      var gp, Zp;
-      const Tp = pp.draco;
-      if (!Tp) throw new Mp.k("not a Draco primitive");
-      let zp;
+    async function OY(YY, QY) {
+      var bY, lY;
+      const HY = YY.draco;
+      if (!HY) throw new gY.k("not a Draco primitive");
+      let vY;
       try {
-        zp = await op(Tp.bufferView.bytes, Tp.attributeIds, Tp.expected)
-      } catch (Bp) {
-        throw new Mp.k(`Draco decoding failed: ${Bp instanceof Error?Bp.message:String(Bp)}`)
+        vY = await QY(HY.bufferView.bytes, HY.attributeIds, HY.expected)
+      } catch (yY) {
+        throw new gY.k(`Draco decoding failed: ${yY instanceof Error?yY.message:String(yY)}`)
       }
       const {
-        vertices: Op,
-        indices: Dp,
-        components: ap
-      } = Tp.expected;
-      if (zp.totalVertices !== Op || (null !== (gp = null === (Zp = zp.indices) || void 0 === Zp ? void 0 : Zp.length) && void 0 !== gp ? gp : 0) !== Dp || zp.attributes.some((pp => pp.size !== ap[pp.kind] || pp.data.length !== Op * pp.size))) throw new Mp.k("Draco decoding gave other counts than the accessors declare");
-      for (const Ip of zp.attributes) {
-        const pp = Tp.normalized[Ip.kind];
-        void 0 !== pp && (Ip.normalized = pp)
+        vertices: qY,
+        indices: BY,
+        components: VY
+      } = HY.expected;
+      if (vY.totalVertices !== qY || (null !== (bY = null === (lY = vY.indices) || void 0 === lY ? void 0 : lY.length) && void 0 !== bY ? bY : 0) !== BY || vY.attributes.some((YY => YY.size !== VY[YY.kind] || YY.data.length !== qY * YY.size))) throw new gY.k("Draco decoding gave other counts than the accessors declare");
+      for (const pY of vY.attributes) {
+        const YY = HY.normalized[pY.kind];
+        void 0 !== YY && (pY.normalized = YY)
       }
-      return zp
+      return vY
     }
-    const cp = new WeakMap;
+    const WY = new WeakMap;
 
-    function Gp(pp, op) {
-      var gp;
-      const Zp = null !== (gp = cp.get(pp)) && void 0 !== gp ? gp : op(pp);
-      return cp.set(pp, Zp), Zp
-    }
-
-    function wp(pp) {
-      const op = pp.bufferView,
-        gp = 5125 === pp.componentType ? Uint32Array : Uint16Array,
-        Zp = op.bytes.buffer,
-        Tp = op.bytes.byteOffset + (pp.byteOffset || 0);
-      return Tp % gp.BYTES_PER_ELEMENT !== 0 ? new gp(Zp.slice(Tp, Tp + pp.count * gp.BYTES_PER_ELEMENT), 0) : new gp(Zp, Tp, pp.count)
+    function tY(YY, QY) {
+      var bY;
+      const lY = null !== (bY = WY.get(YY)) && void 0 !== bY ? bY : QY(YY);
+      return WY.set(YY, lY), lY
     }
 
-    function Pp(pp, op) {
-      if (pp.min && pp.max) return [new Float64Array(pp.min), new Float64Array(pp.max)];
-      const gp = op.find((pp => {
+    function EY(YY) {
+      const QY = YY.bufferView,
+        bY = 5125 === YY.componentType ? Uint32Array : Uint16Array,
+        lY = QY.bytes.buffer,
+        HY = QY.bytes.byteOffset + (YY.byteOffset || 0);
+      return HY % bY.BYTES_PER_ELEMENT !== 0 ? new bY(lY.slice(HY, HY + YY.count * bY.BYTES_PER_ELEMENT), 0) : new bY(lY, HY, YY.count)
+    }
+
+    function UY(YY, QY) {
+      if (YY.min && YY.max) return [new Float64Array(YY.min), new Float64Array(YY.max)];
+      const bY = QY.find((YY => {
           let {
-            kind: op
-          } = pp;
-          return "position" === op
+            kind: QY
+          } = YY;
+          return "position" === QY
         })),
-        Zp = gp ? (0, kp.i)(gp, pp.count) : new Float32Array(0);
-      return (0, kp.r)(Zp.length / 3, ((pp, op) => Zp[3 * pp + op]))
+        lY = bY ? (0, dY.d)(bY, YY.count) : new Float32Array(0);
+      return (0, dY.o)(lY.length / 3, ((YY, QY) => lY[3 * YY + QY]))
     }
 
-    function Hp(pp) {
-      const op = pp.attributes.map((pp => {
-          var op, gp;
+    function NY(YY) {
+      const QY = YY.attributes.map((YY => {
+          var QY, bY;
           let {
-            kind: Zp,
-            accessor: Tp
-          } = pp;
+            kind: lY,
+            accessor: HY
+          } = YY;
           const {
-            bufferView: zp,
-            numComponents: Op
-          } = Tp;
-          if (!zp) {
+            bufferView: vY,
+            numComponents: qY
+          } = HY;
+          if (!vY) {
             return {
-              kind: Zp,
-              data: Gp(Tp, (() => new Float32Array(Op * Tp.count))),
+              kind: lY,
+              data: tY(HY, (() => new Float32Array(qY * HY.count))),
               offset: 0,
-              stride: 4 * Op,
-              components: Op,
+              stride: 4 * qY,
+              components: qY,
               glType: 5126,
               isNormalized: !1
             }
           }
-          const Dp = null !== (op = zp.byteStride) && void 0 !== op ? op : Op * Mp.c[Tp.componentType];
+          const BY = null !== (QY = vY.byteStride) && void 0 !== QY ? QY : qY * gY.e[HY.componentType];
           return {
-            kind: Zp,
-            data: zp.bytes,
-            offset: null !== (gp = Tp.byteOffset) && void 0 !== gp ? gp : 0,
-            stride: Dp,
-            components: Op,
-            glType: Tp.componentType,
-            isNormalized: Tp.normalized
+            kind: lY,
+            data: vY.bytes,
+            offset: null !== (bY = HY.byteOffset) && void 0 !== bY ? bY : 0,
+            stride: BY,
+            components: qY,
+            glType: HY.componentType,
+            isNormalized: HY.normalized
           }
         })),
-        gp = pp.indices,
-        Zp = gp && Gp(gp, wp),
-        Tp = pp.position;
-      return new kp.f(op, Zp, Tp.count, ...Pp(Tp, op))
+        bY = YY.indices,
+        lY = bY && tY(bY, EY),
+        HY = YY.position;
+      return new dY.c(QY, lY, HY.count, ...UY(HY, QY))
     }
-    const Yp = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+    const IY = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
 
-    function xp(pp, op) {
-      const gp = op.attributes.map((pp => {
+    function sY(YY, QY) {
+      const bY = QY.attributes.map((YY => {
         let {
-          kind: op,
-          data: gp,
-          size: Zp,
-          byteOffset: Tp,
-          byteStride: zp,
-          normalized: Op
-        } = pp;
+          kind: QY,
+          data: bY,
+          size: lY,
+          byteOffset: HY,
+          byteStride: vY,
+          normalized: qY
+        } = YY;
         return {
-          kind: op,
-          data: gp,
-          offset: Tp,
-          stride: zp,
-          components: Zp,
-          glType: 5120 + Yp.indexOf(gp.constructor),
-          isNormalized: Op
+          kind: QY,
+          data: bY,
+          offset: HY,
+          stride: vY,
+          components: lY,
+          glType: 5120 + IY.indexOf(bY.constructor),
+          isNormalized: qY
         }
       }));
-      return new kp.f(gp, op.indices, op.totalVertices, ...Pp(pp.position, gp))
+      return new dY.c(bY, QY.indices, QY.totalVertices, ...UY(YY.position, bY))
     }
 
-    function Qp(pp) {
-      const op = pp.lastIndexOf("/");
-      return op < 0 ? pp : pp.substring(op + 1)
+    function nY(YY) {
+      const QY = YY.lastIndexOf("/");
+      return QY < 0 ? YY : YY.substring(QY + 1)
     }
 
-    function Ep(pp) {
-      const op = pp.lastIndexOf("/");
-      return op < 0 ? "" : pp.substring(0, op + 1)
+    function MY(YY) {
+      const QY = YY.lastIndexOf("/");
+      return QY < 0 ? "" : YY.substring(0, QY + 1)
     }
 
-    function hp(pp) {
-      return pp.name || `node${pp.index}`
+    function aY(YY) {
+      return YY.name || `node${YY.index}`
     }
-    const tp = {
+    const XY = {
         rotation: [0, 1, 0, 0],
         scale: [1, 1, -1]
       },
-      ep = {
+      TY = {
         9728: 12,
         9729: 2,
         9984: 9,
         9985: 11,
         9986: 10
       },
-      fp = {
+      RY = {
         9728: 1,
         9729: 7,
         9984: 4,
@@ -484,353 +484,353 @@ export const modules = {
         9987: 6
       };
 
-    function Kp(pp) {
-      var op, gp, Zp, Tp;
-      const zp = null !== (op = pp.minFilter) && void 0 !== op ? op : 9987;
-      return 9729 === (null !== (gp = pp.magFilter) && void 0 !== gp ? gp : 9729) ? null !== (Zp = ep[zp]) && void 0 !== Zp ? Zp : 3 : null !== (Tp = fp[zp]) && void 0 !== Tp ? Tp : 4
+    function SY(YY) {
+      var QY, bY, lY, HY;
+      const vY = null !== (QY = YY.minFilter) && void 0 !== QY ? QY : 9987;
+      return 9729 === (null !== (bY = YY.magFilter) && void 0 !== bY ? bY : 9729) ? null !== (lY = TY[vY]) && void 0 !== lY ? lY : 3 : null !== (HY = RY[vY]) && void 0 !== HY ? HY : 4
     }
-    const Np = {
+    const JY = {
       33071: 0,
       33648: 2
     };
 
-    function po(pp) {
-      var op;
-      return null !== (op = Np[null !== pp && void 0 !== pp ? pp : 10497]) && void 0 !== op ? op : 1
+    function kY(YY) {
+      var QY;
+      return null !== (QY = JY[null !== YY && void 0 !== YY ? YY : 10497]) && void 0 !== QY ? QY : 1
     }
 
-    function oo(pp) {
-      return 9728 === pp.minFilter || 9729 === pp.minFilter
+    function YQ(YY) {
+      return 9728 === YY.minFilter || 9729 === YY.minFilter
     }
 
-    function go(pp) {
-      var op, gp, Zp;
-      const Tp = Float64Array.from(null !== (op = pp.scale) && void 0 !== op ? op : [1, 1, 1]);
-      return pp.hasCamera && (Tp[0] = -1), {
-        translation: Float64Array.from(null !== (gp = pp.translation) && void 0 !== gp ? gp : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (Zp = pp.rotation) && void 0 !== Zp ? Zp : [0, 0, 0, 1]),
-        scale: Tp
+    function QQ(YY) {
+      var QY, bY, lY;
+      const HY = Float64Array.from(null !== (QY = YY.scale) && void 0 !== QY ? QY : [1, 1, 1]);
+      return YY.hasCamera && (HY[0] = -1), {
+        translation: Float64Array.from(null !== (bY = YY.translation) && void 0 !== bY ? bY : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (lY = YY.rotation) && void 0 !== lY ? lY : [0, 0, 0, 1]),
+        scale: HY
       }
     }
 
-    function Zo(pp, op) {
+    function bQ(YY, QY) {
       let {
-        translation: gp,
-        rotation: Zp,
-        scale: Tp
-      } = pp;
-      const zp = new Float32Array(16);
-      return (0, Lp.c)(Tp, 0, Zp, 0, gp, 0, zp), op && (0, Lp.i)(zp, op, 0, zp), zp
+        translation: bY,
+        rotation: lY,
+        scale: HY
+      } = YY;
+      const vY = new Float32Array(16);
+      return (0, wY.c)(HY, 0, lY, 0, bY, 0, vY), QY && (0, wY.i)(vY, QY, 0, vY), vY
     }
-    class To {
-      constructor(pp, op, gp, Zp) {
-        this.model = pp, this.decode = op, this.fileInfo = gp, this.uniqueRootUrl = Zp, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const Tp = new Set,
-          zp = (op, gp) => {
-            const Zp = pp.nodes[op];
-            if (this.parents.has(Zp)) throw new Mp.k(`/nodes/${op}: Invalid recursive node hierarchy`);
-            this.parents.set(Zp, gp);
-            const Op = null === Zp.mesh ? [] : pp.meshes[Zp.mesh].primitives,
-              Dp = Op.map((pp => {
-                const op = Op.length > 1;
+    class lQ {
+      constructor(YY, QY, bY, lY) {
+        this.model = YY, this.decode = QY, this.fileInfo = bY, this.uniqueRootUrl = lY, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const HY = new Set,
+          vY = (QY, bY) => {
+            const lY = YY.nodes[QY];
+            if (this.parents.has(lY)) throw new gY.k(`/nodes/${QY}: Invalid recursive node hierarchy`);
+            this.parents.set(lY, bY);
+            const qY = null === lY.mesh ? [] : YY.meshes[lY.mesh].primitives,
+              BY = qY.map((YY => {
+                const QY = qY.length > 1;
                 return {
-                  name: op ? `${hp(Zp)}_primitive${pp.index}` : hp(Zp),
-                  node: Zp,
-                  primitive: pp,
-                  part: op,
+                  name: QY ? `${aY(lY)}_primitive${YY.index}` : aY(lY),
+                  node: lY,
+                  primitive: YY,
+                  part: QY,
                   geometry: null
                 }
               }));
-            this.uses.set(Zp, Dp);
-            const ap = null !== Zp.mesh && Tp.has(Zp.mesh);
-            Tp.add(Zp.mesh), this.own.set(Zp, ap ? [] : Dp);
-            for (const pp of Zp.children) zp(pp, Zp)
+            this.uses.set(lY, BY);
+            const VY = null !== lY.mesh && HY.has(lY.mesh);
+            HY.add(lY.mesh), this.own.set(lY, VY ? [] : BY);
+            for (const YY of lY.children) vY(YY, lY)
           };
-        for (const Op of pp.rootNodes) zp(Op, null);
-        this.primitives = pp.nodes.flatMap((pp => {
-          var op;
-          return null !== (op = this.own.get(pp)) && void 0 !== op ? op : []
+        for (const qY of YY.rootNodes) vY(qY, null);
+        this.primitives = YY.nodes.flatMap((YY => {
+          var QY;
+          return null !== (QY = this.own.get(YY)) && void 0 !== QY ? QY : []
         }))
       }
       decodeGeometries() {
-        const pp = new Map;
-        return Promise.all(this.primitives.map((async op => {
+        const YY = new Map;
+        return Promise.all(this.primitives.map((async QY => {
           const {
-            primitive: gp
-          } = op, Zp = gp.draco;
-          let Tp = Zp ? pp.get(Zp.bufferView.index) : Promise.resolve(Hp(gp));
-          Tp || (Tp = Wp(gp, this.decode).then((pp => xp(gp, pp))), pp.set(Zp.bufferView.index, Tp)), op.geometry = await Tp
+            primitive: bY
+          } = QY, lY = bY.draco;
+          let HY = lY ? YY.get(lY.bufferView.index) : Promise.resolve(NY(bY));
+          HY || (HY = OY(bY, this.decode).then((YY => sY(bY, YY))), YY.set(lY.bufferView.index, HY)), QY.geometry = await HY
         })))
       }
-      parentOf(pp) {
-        var op;
-        return null !== (op = this.parents.get(pp)) && void 0 !== op ? op : null
+      parentOf(YY) {
+        var QY;
+        return null !== (QY = this.parents.get(YY)) && void 0 !== QY ? QY : null
       }
-      meshesUnder(pp) {
-        const op = this.model.nodes.filter((pp => this.uses.has(pp)));
-        for (const Zp of op) {
-          const op = this.uses.get(Zp),
-            gp = op.find((op => op.name === pp));
-          if (gp) return 1 === op.length ? this.subtree(Zp) : this.own.get(Zp).includes(gp) ? [gp] : []
+      meshesUnder(YY) {
+        const QY = this.model.nodes.filter((YY => this.uses.has(YY)));
+        for (const lY of QY) {
+          const QY = this.uses.get(lY),
+            bY = QY.find((QY => QY.name === YY));
+          if (bY) return 1 === QY.length ? this.subtree(lY) : this.own.get(lY).includes(bY) ? [bY] : []
         }
-        const gp = op.find((op => 1 !== this.uses.get(op).length && hp(op) === pp));
-        return gp ? this.subtree(gp) : null
+        const bY = QY.find((QY => 1 !== this.uses.get(QY).length && aY(QY) === YY));
+        return bY ? this.subtree(bY) : null
       }
-      subtree(pp) {
-        return [...this.own.get(pp), ...pp.children.flatMap((pp => this.subtree(this.model.nodes[pp])))]
+      subtree(YY) {
+        return [...this.own.get(YY), ...YY.children.flatMap((YY => this.subtree(this.model.nodes[YY])))]
       }
-      worldMatrix(pp, op, gp) {
-        let Zp = Zo(go(op ? tp : {}), null);
-        const Tp = [];
-        for (let Op = pp.part ? pp.node : this.parentOf(pp.node); Op; Op = this.parentOf(Op)) Tp.unshift(Op);
-        for (const Op of Tp) Zp = Zo(go(Op), Zp);
-        const zp = go(pp.part ? {} : pp.node);
-        return void 0 !== gp && zp.scale.fill(gp), Zo(zp, Zp)
+      worldMatrix(YY, QY, bY) {
+        let lY = bQ(QQ(QY ? XY : {}), null);
+        const HY = [];
+        for (let qY = YY.part ? YY.node : this.parentOf(YY.node); qY; qY = this.parentOf(qY)) HY.unshift(qY);
+        for (const qY of HY) lY = bQ(QQ(qY), lY);
+        const vY = QQ(YY.part ? {} : YY.node);
+        return void 0 !== bY && vY.scale.fill(bY), bQ(vY, lY)
       }
-      floats(pp) {
+      floats(YY) {
         const {
-          vertexAttributes: op,
-          vertexCount: gp
-        } = pp.geometry;
-        return new Map(op.map((pp => [pp.kind, (0, kp.i)(pp, gp)])))
+          vertexAttributes: QY,
+          vertexCount: bY
+        } = YY.geometry;
+        return new Map(QY.map((YY => [YY.kind, (0, dY.d)(YY, bY)])))
       }
-      imageUrl(pp) {
-        return function(pp, op, gp) {
+      imageUrl(YY) {
+        return function(YY, QY, bY) {
           let {
-            name: Zp
-          } = op;
-          return `data:${pp}${Zp}#image${gp}`
-        }(this.uniqueRootUrl, this.fileInfo, pp)
+            name: lY
+          } = QY;
+          return `data:${YY}${lY}#image${bY}`
+        }(this.uniqueRootUrl, this.fileInfo, YY)
       }
-      textureDesc(pp, op) {
-        var gp;
+      textureDesc(YY, QY) {
+        var bY;
         let {
-          texture: Zp,
-          transform: Tp
-        } = pp;
+          texture: lY,
+          transform: HY
+        } = YY;
         const {
-          sampler: zp,
-          image: Op
-        } = this.model.textures[Zp], {
-          bufferView: Dp,
-          mimeType: ap,
-          name: Bp
-        } = this.model.images[Op], Ip = Tp && {
-          ...Tp.offset ? {
-            uOffset: Tp.offset[0],
-            vOffset: Tp.offset[1]
+          sampler: vY,
+          image: qY
+        } = this.model.textures[lY], {
+          bufferView: BY,
+          mimeType: VY,
+          name: yY
+        } = this.model.images[qY], pY = HY && {
+          ...HY.offset ? {
+            uOffset: HY.offset[0],
+            vOffset: HY.offset[1]
           } : {},
           uRotationCenter: 0,
           vRotationCenter: 0,
-          ...Tp.rotation ? {
-            wAng: -Tp.rotation
+          ...HY.rotation ? {
+            wAng: -HY.rotation
           } : {},
-          ...Tp.scale ? {
-            uScale: Tp.scale[0],
-            vScale: Tp.scale[1]
+          ...HY.scale ? {
+            uScale: HY.scale[0],
+            vScale: HY.scale[1]
           } : {}
         };
         return {
-          url: this.imageUrl(Op),
-          noMipmap: oo(zp),
+          url: this.imageUrl(qY),
+          noMipmap: YQ(vY),
           invertY: !1,
-          samplingMode: Kp(zp),
+          samplingMode: SY(vY),
           data: {
-            bytes: Dp.bytes,
-            mimeType: ap,
-            label: Bp,
-            context: `/textures/${Zp}`
+            bytes: BY.bytes,
+            mimeType: VY,
+            label: yY,
+            context: `/textures/${lY}`
           },
           sets: {
-            wrapU: po(zp.wrapS),
-            wrapV: po(zp.wrapT),
-            ...Ip,
-            coordinatesIndex: null !== (gp = null === Tp || void 0 === Tp ? void 0 : Tp.texCoord) && void 0 !== gp ? gp : 0,
-            hasAlpha: op
+            wrapU: kY(vY.wrapS),
+            wrapV: kY(vY.wrapT),
+            ...pY,
+            coordinatesIndex: null !== (bY = null === HY || void 0 === HY ? void 0 : HY.texCoord) && void 0 !== bY ? bY : 0,
+            hasAlpha: QY
           }
         }
       }
     }
-    async function zo(pp, op, gp, Zp, Tp, zp) {
-      let Op = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const Dp = function(pp, op, gp) {
-          return "string" !== typeof op ? {
+    async function HQ(YY, QY, bY, lY, HY, vY) {
+      let qY = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const BY = function(YY, QY, bY) {
+          return "string" !== typeof QY ? {
             url: "",
-            rootUrl: pp,
-            name: gp()
-          } : op ? op.startsWith("data:") ? {
-            url: op,
-            rootUrl: pp,
+            rootUrl: YY,
+            name: bY()
+          } : QY ? QY.startsWith("data:") ? {
+            url: QY,
+            rootUrl: YY,
             name: ""
-          } : pp ? {
-            url: pp + op,
-            rootUrl: pp,
-            name: op
+          } : YY ? {
+            url: YY + QY,
+            rootUrl: YY,
+            name: QY
           } : {
-            url: op,
-            rootUrl: Ep(op),
-            name: Qp(op)
+            url: QY,
+            rootUrl: MY(QY),
+            name: nY(QY)
           } : {
-            url: pp,
-            rootUrl: Ep(pp),
-            name: Qp(pp)
+            url: YY,
+            rootUrl: MY(YY),
+            name: nY(YY)
           }
-        }(gp, pp, Tp),
-        ap = {};
-      op.addPendingData(ap);
+        }(bY, YY, HY),
+        VY = {};
+      QY.addPendingData(VY);
       try {
-        const gp = mp(await async function(pp, op) {
-            return "string" !== typeof op ? op : pp.url.startsWith("data:") ? (0, Mp.x)(pp.url) : await (0, Mp.A)(pp.url)
-          }(Dp, pp)),
-          ap = new To(gp, Zp, Dp, function(pp, op) {
+        const bY = uY(await async function(YY, QY) {
+            return "string" !== typeof QY ? QY : YY.url.startsWith("data:") ? (0, gY.s)(YY.url) : await (0, gY.t)(YY.url)
+          }(BY, YY)),
+          VY = new lQ(bY, lY, BY, function(YY, QY) {
             let {
-              rootUrl: gp,
-              name: Zp
-            } = pp;
-            return !gp.startsWith("file:") && Zp ? gp : `${gp}${op()}/`
-          }(Dp, Tp));
-        return await zp(ap), op.importedMeshesFiles && (op.loadingPluginName = "jW", Op && op.importedMeshesFiles.push(Dp.url)), ap
+              rootUrl: bY,
+              name: lY
+            } = YY;
+            return !bY.startsWith("file:") && lY ? bY : `${bY}${QY()}/`
+          }(BY, HY));
+        return await vY(VY), QY.importedMeshesFiles && (QY.loadingPluginName = "fn", qY && QY.importedMeshesFiles.push(BY.url)), VY
       } finally {
-        op.removePendingData(ap)
+        QY.removePendingData(VY)
       }
     }
-    var Oo = gp(43881),
-      Do = gp(43786),
-      ao = gp(44139);
+    var vQ = bY(44100),
+      qQ = bY(44031),
+      BQ = bY(44402);
 
-    function Bo(pp) {
-      if (null === pp || void 0 === pp || !pp.min || !pp.max) return null;
-      const [op, gp, Zp] = pp.min, [Tp, zp, Op] = pp.max, {
-        BoundingInfo: Dp,
-        Gy: ap
-      } = (0, Oo.b)();
-      return new Dp(new ap(op, gp, Zp), new ap(Tp, zp, Op))
+    function VQ(YY) {
+      if (null === YY || void 0 === YY || !YY.min || !YY.max) return null;
+      const [QY, bY, lY] = YY.min, [HY, vY, qY] = YY.max, {
+        BoundingInfo: BY,
+        Rm: VY
+      } = (0, vQ.e)();
+      return new BY(new VY(QY, bY, lY), new VY(HY, vY, qY))
     }
 
-    function Io(pp) {
-      (0, Do.g)(pp) || (pp.geometry && pp.geometry.useBoundingInfoFromGeometry ? pp._updateBoundingInfo() : pp.refreshBoundingInfo(!0, !0))
+    function yQ(YY) {
+      (0, qQ.f)(YY) || (YY.geometry && YY.geometry.useBoundingInfoFromGeometry ? YY._updateBoundingInfo() : YY.refreshBoundingInfo(!0, !0))
     }
-    class bo {
-      constructor(pp, op) {
-        this.ip = pp, this.decode = op, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+    class pQ {
+      constructor(YY, QY) {
+        this.KB = YY, this.decode = QY, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
       }
-      viewBytes(pp) {
-        let op = this.viewData.get(pp.index);
-        return op || (op = this.bufferData.then((() => pp.bytes)), this.viewData.set(pp.index, op)), op
+      viewBytes(YY) {
+        let QY = this.viewData.get(YY.index);
+        return QY || (QY = this.bufferData.then((() => YY.bytes)), this.viewData.set(YY.index, QY)), QY
       }
-      viewBuffer(pp) {
-        let op = this.viewBuffers.get(pp.index);
-        return op || (op = this.viewBytes(pp).then((pp => new((0, Oo.b)().Tl)(this.ip.kU(), pp, !1))), this.viewBuffers.set(pp.index, op)), op
+      viewBuffer(YY) {
+        let QY = this.viewBuffers.get(YY.index);
+        return QY || (QY = this.viewBytes(YY).then((YY => new((0, vQ.e)().Sp)(this.KB.GK(), YY, !1))), this.viewBuffers.set(YY.index, QY)), QY
       }
-      vertexBuffer(pp, op) {
+      vertexBuffer(YY, QY) {
         const {
-          kind: gp,
-          data: Zp
-        } = op, Tp = `${pp.index}:${gp}`;
-        let zp = this.vertexBuffers.get(Tp);
-        if (!zp) {
-          const Op = pp.bufferView;
-          zp = Op ? this.viewBuffer(Op).then((pp => this.layoutVertexBuffer(pp, op))) : Promise.resolve(Zp).then((pp => new((0, Oo.b)().VertexBuffer)(this.ip.kU(), pp, gp, !1))), this.vertexBuffers.set(Tp, zp)
+          kind: bY,
+          data: lY
+        } = QY, HY = `${YY.index}:${bY}`;
+        let vY = this.vertexBuffers.get(HY);
+        if (!vY) {
+          const qY = YY.bufferView;
+          vY = qY ? this.viewBuffer(qY).then((YY => this.layoutVertexBuffer(YY, QY))) : Promise.resolve(lY).then((YY => new((0, vQ.e)().VertexBuffer)(this.KB.GK(), YY, bY, !1))), this.vertexBuffers.set(HY, vY)
         }
-        return zp
+        return vY
       }
-      layoutVertexBuffer(pp, op) {
+      layoutVertexBuffer(YY, QY) {
         let {
-          kind: gp,
-          offset: Zp,
-          stride: Tp,
-          components: zp,
-          glType: Op,
-          isNormalized: Dp
-        } = op;
-        const ap = this.ip.kU();
-        return new((0, Oo.b)().VertexBuffer)(ap, pp, gp, !1, void 0, Tp, void 0, Zp, zp, Op, Dp, !0, void 0, !0)
+          kind: bY,
+          offset: lY,
+          stride: HY,
+          components: vY,
+          glType: qY,
+          isNormalized: BY
+        } = QY;
+        const VY = this.KB.GK();
+        return new((0, vQ.e)().VertexBuffer)(VY, YY, bY, !1, void 0, HY, void 0, lY, vY, qY, BY, !0, void 0, !0)
       }
-      load(pp, op, gp) {
-        const Zp = (0, Do.g)(gp),
-          Tp = pp => {
-            Zp || (gp._delayInfo = gp._delayInfo || [], -1 === gp._delayInfo.indexOf(pp) && gp._delayInfo.push(pp))
+      load(YY, QY, bY) {
+        const lY = (0, qQ.f)(bY),
+          HY = YY => {
+            lY || (bY._delayInfo = bY._delayInfo || [], -1 === bY._delayInfo.indexOf(YY) && bY._delayInfo.push(YY))
           },
-          zp = op.draco;
-        if (zp) {
-          for (const pp in zp.attributeIds) Tp(pp);
-          let Op = this.dracoGeometry.get(zp.bufferView.index);
-          return Op || (Op = this.viewBytes(zp.bufferView).then((async () => {
-            let Tp;
+          vY = QY.draco;
+        if (vY) {
+          for (const YY in vY.attributeIds) HY(YY);
+          let qY = this.dracoGeometry.get(vY.bufferView.index);
+          return qY || (qY = this.viewBytes(vY.bufferView).then((async () => {
+            let HY;
             try {
-              Tp = await Wp(op, this.decode)
-            } catch (ap) {
-              throw new Mp.k(`${pp}: ${ap instanceof Error?ap.message:String(ap)}`)
+              HY = await OY(QY, this.decode)
+            } catch (VY) {
+              throw new gY.k(`${YY}: ${VY instanceof Error?VY.message:String(VY)}`)
             }
-            const zp = xp(op, Tp);
-            if (Zp) return zp;
-            const Op = Bo(op.position),
-              Dp = new((0, Oo.b)().MirroredGeometry)(gp.name, this.ip);
-            Op && (Dp._boundingInfo = Op, Dp.useBoundingInfoFromGeometry = !0), zp.indexData && Dp.setIndices(zp.indexData);
-            for (const pp of zp.vertexAttributes) Dp.setVerticesBuffer(this.layoutVertexBuffer(pp.data, pp), zp.vertexCount);
-            return Dp.link(zp), Dp
-          })), this.dracoGeometry.set(zp.bufferView.index, Op)), Op
+            const vY = sY(QY, HY);
+            if (lY) return vY;
+            const qY = VQ(QY.position),
+              BY = new((0, vQ.e)().MirroredGeometry)(bY.name, this.KB);
+            qY && (BY._boundingInfo = qY, BY.useBoundingInfoFromGeometry = !0), vY.indexData && BY.setIndices(vY.indexData);
+            for (const YY of vY.vertexAttributes) BY.setVerticesBuffer(this.layoutVertexBuffer(YY.data, YY), vY.vertexCount);
+            return BY.link(vY), BY
+          })), this.dracoGeometry.set(vY.bufferView.index, qY)), qY
         }
-        const Op = [],
-          Dp = Hp(op);
-        if (Zp) return gp.isUnIndexed = !Dp.indexData, gp.hasVertexAlpha = (0, ao.f)(op), Promise.resolve(Dp);
-        const ap = new((0, Oo.b)().MirroredGeometry)(gp.name, this.ip),
+        const qY = [],
+          BY = NY(QY);
+        if (lY) return bY.isUnIndexed = !BY.indexData, bY.hasVertexAlpha = (0, BQ.i)(QY), Promise.resolve(BY);
+        const VY = new((0, vQ.e)().MirroredGeometry)(bY.name, this.KB),
           {
-            indexData: Bp
-          } = Dp;
-        Bp ? Op.push(this.viewBytes(op.indices.bufferView).then((() => {
-          ap.setIndices(Bp)
-        }))) : gp.isUnIndexed = !0;
-        for (const [Ip, {
-            kind: lp,
-            accessor: bp
-          }] of op.attributes.entries()) Tp(lp), Op.push(this.vertexBuffer(bp, Dp.vertexAttributes[Ip]).then((pp => {
-          if ("position" === pp.getKind()) {
-            const pp = Bo(bp);
-            pp && (ap._boundingInfo = pp, ap.useBoundingInfoFromGeometry = !0)
+            indexData: yY
+          } = BY;
+        yY ? qY.push(this.viewBytes(QY.indices.bufferView).then((() => {
+          VY.setIndices(yY)
+        }))) : bY.isUnIndexed = !0;
+        for (const [pY, {
+            kind: ZY,
+            accessor: fY
+          }] of QY.attributes.entries()) HY(ZY), qY.push(this.vertexBuffer(fY, BY.vertexAttributes[pY]).then((YY => {
+          if ("position" === YY.getKind()) {
+            const YY = VQ(fY);
+            YY && (VY._boundingInfo = YY, VY.useBoundingInfoFromGeometry = !0)
           }
-          ap.setVerticesBuffer(pp, Dp.vertexCount)
+          VY.setVerticesBuffer(YY, BY.vertexCount)
         })));
-        return (0, ao.f)(op) && (gp.hasVertexAlpha = !0), Promise.all(Op).then((() => (ap.link(Dp), ap)))
+        return (0, BQ.i)(QY) && (bY.hasVertexAlpha = !0), Promise.all(qY).then((() => (VY.link(BY), VY)))
       }
     }
-    var jo, qo = gp(43715),
-      Co = gp(42747),
-      io = gp(44050),
-      Uo = gp(43640),
-      ro = gp(43698),
-      Vo = gp(3329),
-      vo = gp(43675);
+    var ZQ, fQ = bY(43964),
+      CQ = bY(42996),
+      oQ = bY(44305),
+      FQ = bY(43893),
+      xQ = bY(43945),
+      KQ = bY(3213),
+      eQ = bY(43928);
 
-    function So(pp, op) {
-      pp.metadata = pp.metadata || {};
-      const gp = pp._internalMetadata = pp._internalMetadata || {},
-        Zp = gp.jW = gp.jW || {};
-      (Zp.pointers = Zp.pointers || []).push(op)
+    function DQ(YY, QY) {
+      YY.metadata = YY.metadata || {};
+      const bY = YY._internalMetadata = YY._internalMetadata || {},
+        lY = bY.fn = bY.fn || {};
+      (lY.pointers = lY.pointers || []).push(QY)
     }
 
-    function Ro(pp, op) {
-      if (op && Object.keys(op).length > 0) {
-        const gp = pp.metadata = pp.metadata || {};
-        (gp.jW = gp.jW || {}).extras = op
+    function GQ(YY, QY) {
+      if (QY && Object.keys(QY).length > 0) {
+        const bY = YY.metadata = YY.metadata || {};
+        (bY.fn = bY.fn || {}).extras = QY
       }
     }
 
-    function Fo(pp, op) {
-      op.position = pp.translation ? Co.j.FromArray(pp.translation) : Co.j.Zero(), op.rotationQuaternion = pp.rotation ? Co.d.FromArray(pp.rotation) : Co.d.Identity(), op.Al = pp.scale ? Co.j.FromArray(pp.scale) : Co.j.One()
+    function AQ(YY, QY) {
+      QY.position = YY.translation ? CQ.l.FromArray(YY.translation) : CQ.l.Zero(), QY.rotationQuaternion = YY.rotation ? CQ.i.FromArray(YY.rotation) : CQ.i.Identity(), QY.KZ = YY.scale ? CQ.l.FromArray(YY.scale) : CQ.l.One()
     }
-    class Ao {
-      constructor(pp, op) {
-        if (this.ip = pp, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, op) {
-          const op = pp.kU(),
-            gp = pp.NK.add((() => {
+    class LQ {
+      constructor(YY, QY) {
+        if (this.KB = YY, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, QY) {
+          const QY = YY.GK(),
+            bY = YY.h_.add((() => {
               this.dispose()
             })),
-            Zp = op.Ugp.add((() => {
-              for (const pp of [...this.geometries, ...this.meshes, ...this.textures]) pp._rebuild()
+            lY = QY.YlY.add((() => {
+              for (const YY of [...this.geometries, ...this.meshes, ...this.textures]) YY._rebuild()
             }));
           this.release = () => {
-            pp.NK.remove(gp), op.Ugp.remove(Zp)
+            YY.h_.remove(bY), QY.YlY.remove(lY)
           }
         }
       }
@@ -840,252 +840,252 @@ export const modules = {
       addAllToScene() {
         if (this.release) {
           this.release(), this.release = null;
-          for (const pp of this.meshes) this.ip.Vgp(pp);
-          for (const pp of this.materials) this.ip.addMaterial(pp);
-          for (const pp of this.geometries) this.ip.addGeometry(pp);
-          for (const pp of this.transformNodes) this.ip.addTransformNode(pp);
-          for (const pp of this.textures) this.ip.addTexture(pp)
+          for (const YY of this.meshes) this.KB.llY(YY);
+          for (const YY of this.materials) this.KB.addMaterial(YY);
+          for (const YY of this.geometries) this.KB.addGeometry(YY);
+          for (const YY of this.transformNodes) this.KB.addTransformNode(YY);
+          for (const YY of this.textures) this.KB.addTexture(YY)
         }
       }
       dispose() {
-        var pp;
-        for (const op of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const pp of op.slice()) pp.dispose();
-          op.length = 0
+        var YY;
+        for (const QY of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const YY of QY.slice()) YY.dispose();
+          QY.length = 0
         }
-        null === (pp = this.release) || void 0 === pp || pp.call(this), this.release = null
+        null === (YY = this.release) || void 0 === YY || YY.call(this), this.release = null
       }
     }
-    class yo {
-      constructor(pp, op, gp, Zp, Tp, zp, Op) {
-        this.asset = pp, this.ip = op, this.tree = gp, this.geometryData = Tp, this.materials = zp, this.lite = Op, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = Zp ? gp : null
+    class mQ {
+      constructor(YY, QY, bY, lY, HY, vY, qY) {
+        this.asset = YY, this.KB = QY, this.tree = bY, this.geometryData = HY, this.materials = vY, this.lite = qY, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = lY ? bY : null
       }
-      create(pp) {
-        if (this.lite) return pp();
-        const op = this.ip;
-        op._blockEntityCollection = !!this.container;
+      create(YY) {
+        if (this.lite) return YY();
+        const QY = this.KB;
+        QY._blockEntityCollection = !!this.container;
         try {
-          const op = pp();
-          return this.container && (op._parentContainer = this.container), op
+          const QY = YY();
+          return this.container && (QY._parentContainer = this.container), QY
         } finally {
-          op._blockEntityCollection = !1
+          QY._blockEntityCollection = !1
         }
       }
-      node(pp, op) {
-        return this.create((() => this.lite ? op ? (0, io.c)(this.lite, pp) : (0, io.i)(this.lite, pp) : op ? new((0, Oo.b)().Mesh)(pp, this.ip) : new((0, Oo.b)().TransformNode)(pp, this.ip)))
+      node(YY, QY) {
+        return this.create((() => this.lite ? QY ? (0, oQ.e)(this.lite, YY) : (0, oQ.m)(this.lite, YY) : QY ? new((0, vQ.e)().Mesh)(YY, this.KB) : new((0, vQ.e)().TransformNode)(YY, this.KB)))
       }
       async load() {
-        var pp;
+        var YY;
         this.asset.model.json.nodes && this.createRoot();
-        const op = this.lite ? null : this.ip,
-          gp = null !== (pp = null === op || void 0 === op ? void 0 : op.blockMaterialDirtyMechanism) && void 0 !== pp && pp;
-        let Zp;
-        op && (op.blockMaterialDirtyMechanism = !0);
+        const QY = this.lite ? null : this.KB,
+          bY = null !== (YY = null === QY || void 0 === QY ? void 0 : QY.blockMaterialDirtyMechanism) && void 0 !== YY && YY;
+        let lY;
+        QY && (QY.blockMaterialDirtyMechanism = !0);
         try {
-          Zp = this.loadScene()
+          lY = this.loadScene()
         } finally {
-          null === op || void 0 === op || op._forceBlockMaterialDirtyMechanism(gp)
+          null === QY || void 0 === QY || QY._forceBlockMaterialDirtyMechanism(bY)
         }
-        await Zp;
+        await lY;
         const {
-          root: Tp,
-          tree: zp
+          root: HY,
+          tree: vY
         } = this;
-        Tp && (Tp.dF(!0), zp.meshes.push(Tp), zp.rootNodes.push(Tp));
-        for (const Dp of this.asset.model.nodes) {
-          const pp = this.nodeObjects.get(Dp.index);
-          pp && ["TransformNode", "LiteNode"].includes(pp.getClassName()) && zp.transformNodes.push(pp);
-          for (const op of null !== (Op = this.nodePrimitives.get(Dp.index)) && void 0 !== Op ? Op : []) {
-            var Op;
-            zp.meshes.push(op);
-            const pp = op.geometry;
-            pp && !zp.geometries.includes(pp) && zp.geometries.push(pp)
+        HY && (HY.sG(!0), vY.meshes.push(HY), vY.rootNodes.push(HY));
+        for (const BY of this.asset.model.nodes) {
+          const YY = this.nodeObjects.get(BY.index);
+          YY && ["TransformNode", "LiteNode"].includes(YY.getClassName()) && vY.transformNodes.push(YY);
+          for (const QY of null !== (qY = this.nodePrimitives.get(BY.index)) && void 0 !== qY ? qY : []) {
+            var qY;
+            vY.meshes.push(QY);
+            const YY = QY.geometry;
+            YY && !vY.geometries.includes(YY) && vY.geometries.push(YY)
           }
         }
       }
       createRoot() {
-        const pp = this.node("__root__", !0);
-        this.root = pp, pp.dF(!1), this.ip.useRightHandedSystem || Fo(tp, pp)
+        const YY = this.node("__root__", !0);
+        this.root = YY, YY.sG(!1), this.KB.useRightHandedSystem || AQ(XY, YY)
       }
       loadScene() {
-        const pp = [];
-        for (const op of this.asset.model.rootNodes) pp.push(this.loadNode(this.asset.model.nodes[op], (pp => {
-          pp.parent = this.root
+        const YY = [];
+        for (const QY of this.asset.model.rootNodes) YY.push(this.loadNode(this.asset.model.nodes[QY], (YY => {
+          YY.parent = this.root
         })));
-        return pp.push(Promise.resolve()), Promise.all(pp).then((() => {}))
+        return YY.push(Promise.resolve()), Promise.all(YY).then((() => {}))
       }
-      loadNode(pp, op) {
-        const gp = `/nodes/${pp.index}`,
-          Zp = [],
-          Tp = Tp => {
-            if (So(Tp, gp), Fo(pp, Tp), pp.hasCamera && !this.ip.useRightHandedSystem) {
+      loadNode(YY, QY) {
+        const bY = `/nodes/${YY.index}`,
+          lY = [],
+          HY = HY => {
+            if (DQ(HY, bY), AQ(YY, HY), YY.hasCamera && !this.KB.useRightHandedSystem) {
               const {
-                Al: pp
-              } = Tp;
-              pp.set(-1, pp.y, pp.z)
+                KZ: YY
+              } = HY;
+              YY.set(-1, YY.y, YY.z)
             }
-            for (const op of pp.children) Zp.push(this.loadNode(this.asset.model.nodes[op], (pp => {
-              pp.parent = Tp
+            for (const QY of YY.children) lY.push(this.loadNode(this.asset.model.nodes[QY], (YY => {
+              YY.parent = HY
             })));
-            (gp => {
-              Ro(gp, pp.extras), op(gp)
-            })(Tp)
+            (bY => {
+              GQ(bY, YY.extras), QY(bY)
+            })(HY)
           };
-        if (null === pp.mesh) {
-          const op = this.node(hp(pp), !1);
-          this.nodeObjects.set(pp.index, op), Tp(op)
+        if (null === YY.mesh) {
+          const QY = this.node(aY(YY), !1);
+          this.nodeObjects.set(YY.index, QY), HY(QY)
         } else {
-          const op = this.asset.model.meshes[pp.mesh];
-          Zp.push(this.loadMesh(`/meshes/${op.index}`, pp, op, Tp))
+          const QY = this.asset.model.meshes[YY.mesh];
+          lY.push(this.loadMesh(`/meshes/${QY.index}`, YY, QY, HY))
         }
-        return Promise.all(Zp).then((() => {
-          for (const gp of null !== (op = this.nodePrimitives.get(pp.index)) && void 0 !== op ? op : []) {
-            var op;
-            Io(gp)
+        return Promise.all(lY).then((() => {
+          for (const bY of null !== (QY = this.nodePrimitives.get(YY.index)) && void 0 !== QY ? QY : []) {
+            var QY;
+            yQ(bY)
           }
-          return this.nodeObjects.get(pp.index)
+          return this.nodeObjects.get(YY.index)
         }))
       }
-      loadMesh(pp, op, gp, Zp) {
-        const Tp = [],
-          zp = hp(op);
-        if (1 === gp.primitives.length) {
-          const Zp = gp.primitives[0];
-          Tp.push(this.loadPrimitive(`${pp}/primitives/${Zp.index}`, zp, Zp, (pp => {
-            this.nodeObjects.set(op.index, pp), this.nodePrimitives.set(op.index, [pp])
+      loadMesh(YY, QY, bY, lY) {
+        const HY = [],
+          vY = aY(QY);
+        if (1 === bY.primitives.length) {
+          const lY = bY.primitives[0];
+          HY.push(this.loadPrimitive(`${YY}/primitives/${lY.index}`, vY, lY, (YY => {
+            this.nodeObjects.set(QY.index, YY), this.nodePrimitives.set(QY.index, [YY])
           })))
         } else {
-          const Zp = this.node(zp, !1);
-          this.nodeObjects.set(op.index, Zp);
-          const Op = [];
-          this.nodePrimitives.set(op.index, Op);
-          for (const op of gp.primitives) Tp.push(this.loadPrimitive(`${pp}/primitives/${op.index}`, `${zp}_primitive${op.index}`, op, (pp => {
-            pp.parent = Zp, Op.push(pp)
+          const lY = this.node(vY, !1);
+          this.nodeObjects.set(QY.index, lY);
+          const qY = [];
+          this.nodePrimitives.set(QY.index, qY);
+          for (const QY of bY.primitives) HY.push(this.loadPrimitive(`${YY}/primitives/${QY.index}`, `${vY}_primitive${QY.index}`, QY, (YY => {
+            YY.parent = lY, qY.push(YY)
           })))
         }
-        const Op = this.nodeObjects.get(op.index);
-        return Zp(Op), Promise.all(Tp).then((() => Op))
+        const qY = this.nodeObjects.get(QY.index);
+        return lY(qY), Promise.all(HY).then((() => qY))
       }
-      loadPrimitive(pp, op, gp, Zp) {
-        const Tp = [],
-          zp = this.node(op, !0);
-        if (zp.sideOrientation = this.ip.useRightHandedSystem ? Uo.e.CounterClockWiseSideOrientation : Uo.e.ClockWiseSideOrientation, Tp.push(this.geometryData.load(pp, gp, zp).then((pp => {
-            if ((0, Do.g)(zp)) {
-              var op, gp;
-              const Zp = pp;
-              zp.replaceModel(Zp, Int32Array.of(0, null !== (op = null === (gp = Zp.indexData) || void 0 === gp ? void 0 : gp.length) && void 0 !== op ? op : Zp.vertexCount, 0, Zp.vertexCount))
-            } else this.create((() => (pp.applyToMesh(zp), pp)))
+      loadPrimitive(YY, QY, bY, lY) {
+        const HY = [],
+          vY = this.node(QY, !0);
+        if (vY.sideOrientation = this.KB.useRightHandedSystem ? FQ.e.CounterClockWiseSideOrientation : FQ.e.ClockWiseSideOrientation, HY.push(this.geometryData.load(YY, bY, vY).then((YY => {
+            if ((0, qQ.f)(vY)) {
+              var QY, bY;
+              const lY = YY;
+              vY.replaceModel(lY, Int32Array.of(0, null !== (QY = null === (bY = lY.indexData) || void 0 === bY ? void 0 : bY.length) && void 0 !== QY ? QY : lY.vertexCount, 0, lY.vertexCount))
+            } else this.create((() => (YY.applyToMesh(vY), YY)))
           }))), this.materials) {
-          const pp = 0 === gp.mode ? Uo.e.PointListDrawMode : Uo.e.TriangleFillMode,
-            op = null === gp.material ? null : this.asset.model.materials[gp.material];
-          Tp.push(this.loadMaterial(op, pp, (pp => {
-            zp.material = pp
+          const YY = 0 === bY.mode ? FQ.e.PointListDrawMode : FQ.e.TriangleFillMode,
+            QY = null === bY.material ? null : this.asset.model.materials[bY.material];
+          HY.push(this.loadMaterial(QY, YY, (YY => {
+            vY.material = YY
           })))
         }
-        return So(zp, pp), Zp(zp), Promise.all(Tp).then((() => zp))
+        return DQ(vY, YY), lY(vY), Promise.all(HY).then((() => vY))
       }
-      loadMaterial(pp, op, gp) {
-        var Zp;
-        const Tp = `${null!==(Zp=null===pp||void 0===pp?void 0:pp.index)&&void 0!==Zp?Zp:"default"}:${op}`;
-        let zp = this.materialData.get(Tp);
-        return zp || (zp = this.createMaterial(pp, op), this.materialData.set(Tp, zp)), gp(zp.material), zp.promise
+      loadMaterial(YY, QY, bY) {
+        var lY;
+        const HY = `${null!==(lY=null===YY||void 0===YY?void 0:YY.index)&&void 0!==lY?lY:"default"}:${QY}`;
+        let vY = this.materialData.get(HY);
+        return vY || (vY = this.createMaterial(YY, QY), this.materialData.set(HY, vY)), bY(vY.material), vY.promise
       }
-      createMaterial(pp, op) {
-        const gp = pp ? pp.name || `material${pp.index}` : "__GLTFLoader._default",
+      createMaterial(YY, QY) {
+        const bY = YY ? YY.name || `material${YY.index}` : "__GLTFLoader._default",
           {
-            style: Zp,
-            unlit: Tp
+            style: lY,
+            unlit: HY
           } = this.materials;
-        let zp;
-        const Op = this.create((() => {
-          const Op = (0, vo.b)({
-            name: gp,
-            ip: this.ip,
+        let vY;
+        const qY = this.create((() => {
+          const qY = (0, eQ.c)({
+            name: bY,
+            KB: this.KB,
             sets: {
-              ...(0, ao.b)(this.asset, pp, Zp, Tp),
-              fillMode: op
+              ...(0, BQ.e)(this.asset, YY, lY, HY),
+              fillMode: QY
             },
             unrendered: !0
           });
-          return zp = Op.model, Op.mirror
+          return vY = qY.model, qY.mirror
         }));
-        let Dp = Promise.resolve();
-        if (pp) {
-          const op = `/materials/${pp.index}`,
-            Zp = zp.diffuseTexture;
-          if (Zp && !Zp.mirror) Dp = new Promise((pp => setTimeout(pp)));
-          else if (Zp) {
-            const Tp = Zp.mirror;
-            Tp._parentContainer = this.container, Tp.name = `${gp} (Base Color)`, So(Tp, `${op}${pp.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(Tp), Dp = (0, ro.l)(Zp)
+        let BY = Promise.resolve();
+        if (YY) {
+          const QY = `/materials/${YY.index}`,
+            lY = vY.diffuseTexture;
+          if (lY && !lY.mirror) BY = new Promise((YY => setTimeout(YY)));
+          else if (lY) {
+            const HY = lY.mirror;
+            HY._parentContainer = this.container, HY.name = `${bY} (Base Color)`, DQ(HY, `${QY}${YY.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(HY), BY = (0, xQ.m)(lY)
           }
-          Ro(Op, pp.extras), So(Op, op)
+          GQ(qY, YY.extras), DQ(qY, QY)
         }
-        return this.tree.materials.push(Op), {
-          material: Op,
-          promise: Dp
+        return this.tree.materials.push(qY), {
+          material: qY,
+          promise: BY
         }
       }
     }
 
-    function so() {
-      qo.d.dracoDecodes = Sp.decodes, qo.d.dracoWorkersStarted = Sp.workersStarted, qo.d.dracoMostWorkers = Sp.mostWorkers
+    function PQ() {
+      fQ.g.dracoDecodes = LY.decodes, fQ.g.dracoWorkersStarted = LY.workersStarted, fQ.g.dracoMostWorkers = LY.mostWorkers
     }
-    async function Jo(pp, op, gp, Tp, zp) {
+    async function rQ(YY, QY, bY, HY, vY) {
       try {
-        return await async function(pp, op, gp, Tp, zp, Op) {
-          var Dp;
-          let ap;
-          const Bp = null === (Dp = (0, Vo.g)()) || void 0 === Dp ? void 0 : Dp.sl,
-            Ip = null !== Bp && void 0 !== Bp && Bp.pL && op === Bp.rK() ? Bp : null,
-            lp = zp && !Ip;
-          return await zo(pp, op, gp, Tp, Zp.c, (pp => (ap = new Ao(op, lp), new yo(pp, op, ap, lp, new bo(op, Tp), Op, Ip).load())), !zp), ap
-        }(pp, op, gp, Jp, Tp, zp)
+        return await async function(YY, QY, bY, HY, vY, qY) {
+          var BY;
+          let VY;
+          const yY = null === (BY = (0, KQ.d)()) || void 0 === BY ? void 0 : BY.DZ,
+            pY = null !== yY && void 0 !== yY && yY.zW && QY === yY.F_() ? yY : null,
+            ZY = vY && !pY;
+          return await HQ(YY, QY, bY, HY, lY.c, (YY => (VY = new LQ(QY, ZY), new mQ(YY, QY, VY, ZY, new pQ(QY, HY), qY, pY).load())), !vY), VY
+        }(YY, QY, bY, hY, HY, vY)
       } finally {
-        so()
+        PQ()
       }
     }
-    async function Lo(pp, op, gp, Tp) {
+    async function jQ(YY, QY, bY, HY) {
       try {
-        return await zo(pp, op, gp, Jp, Zp.c, (pp => Tp(pp, new bo(op, Jp))))
+        return await HQ(YY, QY, bY, hY, lY.c, (YY => HY(YY, new pQ(QY, hY))))
       } finally {
-        so()
+        PQ()
       }
     }
-    jo = Dp, Up || (Up = {
-      scriptUrl: new URL(jo.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(jo.wasmBinaryUrl, location.href).href
+    ZQ = BY, KY || (KY = {
+      scriptUrl: new URL(ZQ.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(ZQ.wasmBinaryUrl, location.href).href
     })
   },
-  40553: pp => {
-    pp.exports = function(pp, op, gp, Zp) {
-      var Tp = self || window;
+  40798: YY => {
+    YY.exports = function(YY, QY, bY, lY) {
+      var HY = self || window;
       try {
         try {
-          var zp;
+          var vY;
           try {
-            zp = new Tp.Blob([pp])
-          } catch (Bp) {
-            (zp = new(Tp.BlobBuilder || Tp.WebKitBlobBuilder || Tp.MozBlobBuilder || Tp.MSBlobBuilder)).append(pp), zp = zp.getBlob()
+            vY = new HY.Blob([YY])
+          } catch (yY) {
+            (vY = new(HY.BlobBuilder || HY.WebKitBlobBuilder || HY.MozBlobBuilder || HY.MSBlobBuilder)).append(YY), vY = vY.getBlob()
           }
-          var Op = Tp.URL || Tp.webkitURL,
-            Dp = Op.createObjectURL(zp),
-            ap = new Tp[op](Dp, gp);
-          return Op.revokeObjectURL(Dp), ap
-        } catch (Bp) {
-          return new Tp[op]("data:application/javascript,".concat(encodeURIComponent(pp)), gp)
+          var qY = HY.URL || HY.webkitURL,
+            BY = qY.createObjectURL(vY),
+            VY = new HY[QY](BY, bY);
+          return qY.revokeObjectURL(BY), VY
+        } catch (yY) {
+          return new HY[QY]("data:application/javascript,".concat(encodeURIComponent(YY)), bY)
         }
-      } catch (Bp) {
-        if (!Zp) throw Error("Inline worker is not supported");
-        return new Tp[op](Zp, gp)
+      } catch (yY) {
+        if (!lY) throw Error("Inline worker is not supported");
+        return new HY[QY](lY, bY)
       }
     }
   },
-  65181: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  65472: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   },
-  65179: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  65477: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

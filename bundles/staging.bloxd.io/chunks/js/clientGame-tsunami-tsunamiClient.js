@@ -1,116 +1,116 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  66029: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Dp
+  66325: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => BY
     });
-    var Zp = gp(38292);
-    const Tp = 1e3 / 3;
+    var lY = bY(38443);
+    const HY = 1e3 / 3;
 
-    function zp(pp, op, gp) {
-      if ("parenthetical-seconds" === op) return ` (${pp}s)`;
-      const Zp = `${Math.floor(pp/60)}:${(pp%60).toString().padStart(2,"0")}`;
-      return gp ? `${gp}${Zp}` : Zp
+    function vY(YY, QY, bY) {
+      if ("parenthetical-seconds" === QY) return ` (${YY}s)`;
+      const lY = `${Math.floor(YY/60)}:${(YY%60).toString().padStart(2,"0")}`;
+      return bY ? `${bY}${lY}` : lY
     }
 
-    function Op(pp, op, gp, Tp, zp) {
-      var Op;
-      const Dp = {
-        ...Tp.baseNametag
+    function qY(YY, QY, bY, HY, vY) {
+      var qY;
+      const BY = {
+        ...HY.baseNametag
       };
-      Dp.content = [...null !== (Op = Tp.baseNametag.content) && void 0 !== Op ? Op : [], {
+      BY.content = [...null !== (qY = HY.baseNametag.content) && void 0 !== qY ? qY : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,Zp.d)(zp)}`
-      }], pp.setOtherEntitySetting(op, gp, "nameTagInfo", Dp)
+        str: `: ${(0,lY.c)(vY)}`
+      }], YY.setOtherEntitySetting(QY, bY, "nameTagInfo", BY)
     }
-    const Dp = function(pp, op, gp, Zp) {
-      let Dp, {
-        localPlayerId: ap
-      } = Zp;
-      const Bp = new Map,
-        Ip = new Map;
-      let lp = 0,
-        bp = 0;
+    const BY = function(YY, QY, bY, lY) {
+      let BY, {
+        localPlayerId: VY
+      } = lY;
+      const yY = new Map,
+        pY = new Map;
+      let ZY = 0,
+        fY = 0;
       return {
-        onCreate: pp => {
-          Dp = pp
+        onCreate: YY => {
+          BY = YY
         },
-        Ll: pp => {
-          const op = Date.now();
-          for (const [Zp, Tp] of Bp) {
-            const pp = Math.floor((op - Tp.startTime) / 1e3),
-              Op = Math.max(0, Tp.remainingSeconds - pp);
-            if (Op === Tp.lastRenderedSecond) continue;
-            Tp.lastRenderedSecond = Op;
-            const Ip = {
-                str: zp(Op, Tp.format, Tp.prefix),
-                style: Tp.style
+        AZ: YY => {
+          const QY = Date.now();
+          for (const [lY, HY] of yY) {
+            const YY = Math.floor((QY - HY.startTime) / 1e3),
+              qY = Math.max(0, HY.remainingSeconds - YY);
+            if (qY === HY.lastRenderedSecond) continue;
+            HY.lastRenderedSecond = qY;
+            const pY = {
+                str: vY(qY, HY.format, HY.prefix),
+                style: HY.style
               },
-              lp = {
-                ...Tp.baseNametag
+              ZY = {
+                ...HY.baseNametag
               };
-            var gp;
-            if ("content" === Tp.location) lp.content = [...null !== (gp = Tp.baseNametag.content) && void 0 !== gp ? gp : [], Ip];
-            else lp.subtitle = [Ip];
-            Dp.setOtherEntitySetting(ap, Zp, "nameTagInfo", lp), Op <= 0 && Bp.delete(Zp)
+            var bY;
+            if ("content" === HY.location) ZY.content = [...null !== (bY = HY.baseNametag.content) && void 0 !== bY ? bY : [], pY];
+            else ZY.subtitle = [pY];
+            BY.setOtherEntitySetting(VY, lY, "nameTagInfo", ZY), qY <= 0 && yY.delete(lY)
           }
-          if (Ip.size > 0 && op - lp >= Tp) {
-            lp = op, bp = (bp + 1) % 3;
-            let pp = 0;
-            for (const [gp, Zp] of Ip) {
-              if (pp++ % 3 !== bp) continue;
-              const Tp = Math.floor((op - Zp.startTime) / 1e3);
-              if (Tp === Zp.lastRenderedSecond) continue;
-              Zp.lastRenderedSecond = Tp;
-              const zp = Zp.accumulatedIncome + Zp.incomePerSecond * BigInt(Tp);
-              Op(Dp, ap, gp, Zp, zp)
+          if (pY.size > 0 && QY - ZY >= HY) {
+            ZY = QY, fY = (fY + 1) % 3;
+            let YY = 0;
+            for (const [bY, lY] of pY) {
+              if (YY++ % 3 !== fY) continue;
+              const HY = Math.floor((QY - lY.startTime) / 1e3);
+              if (HY === lY.lastRenderedSecond) continue;
+              lY.lastRenderedSecond = HY;
+              const vY = lY.accumulatedIncome + lY.incomePerSecond * BigInt(HY);
+              qY(BY, VY, bY, lY, vY)
             }
           }
         },
-        onReceivedMessageFromServer: (pp, op) => {
-          if ("startCountdown" === pp) Bp.set(op.eId, {
-            baseNametag: op.baseNametag,
-            remainingSeconds: op.remainingSeconds,
+        onReceivedMessageFromServer: (YY, QY) => {
+          if ("startCountdown" === YY) yY.set(QY.eId, {
+            baseNametag: QY.baseNametag,
+            remainingSeconds: QY.remainingSeconds,
             startTime: Date.now(),
-            format: op.format,
-            location: op.location,
-            prefix: op.prefix,
-            style: op.style,
+            format: QY.format,
+            location: QY.location,
+            prefix: QY.prefix,
+            style: QY.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === pp) Bp.delete(op.eId);
-          else if ("startIncomeTicking" === pp) {
-            const pp = {
-              baseNametag: op.baseNametag,
-              accumulatedIncome: BigInt(op.accumulatedIncome),
-              incomePerSecond: BigInt(op.incomePerSecond),
+          else if ("stopCountdown" === YY) yY.delete(QY.eId);
+          else if ("startIncomeTicking" === YY) {
+            const YY = {
+              baseNametag: QY.baseNametag,
+              accumulatedIncome: BigInt(QY.accumulatedIncome),
+              incomePerSecond: BigInt(QY.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            Ip.set(op.eId, pp), Op(Dp, ap, op.eId, pp, pp.accumulatedIncome)
-          } else "stopIncomeTicking" === pp && Ip.delete(op.eId) && Dp.setOtherEntitySetting(ap, op.eId, "nameTagInfo", {
+            pY.set(QY.eId, YY), qY(BY, VY, QY.eId, YY, YY.accumulatedIncome)
+          } else "stopIncomeTicking" === YY && pY.delete(QY.eId) && BY.setOtherEntitySetting(VY, QY.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (pp, op, gp, Zp, Tp, zp) => {
-          if (zp && "Mesh" === Dp.getEntityType(zp)) {
-            const op = Dp.getEntityName(zp);
-            "Upgrades" === op ? Dp.openShop(pp, !1, "Upgrades") : "Items" === op ? Dp.openShop(pp, !1, "Items") : "Prestige" === op ? Dp.openShop(pp, !1, "Prestige") : "Collections" === op ? Dp.openShop(pp, !1, "Collections") : "Base Skins" === op ? Dp.openShop(pp, !1, "Base Skins") : "Gauntlet" === op ? Dp.openShop(pp, !1, "Gauntlet") : "Diamond Shop" === op && Dp.openShop(pp, !1, "Diamond Shop")
+        onPlayerAltAction: (YY, QY, bY, lY, HY, vY) => {
+          if (vY && "Mesh" === BY.getEntityType(vY)) {
+            const QY = BY.getEntityName(vY);
+            "Upgrades" === QY ? BY.openShop(YY, !1, "Upgrades") : "Items" === QY ? BY.openShop(YY, !1, "Items") : "Prestige" === QY ? BY.openShop(YY, !1, "Prestige") : "Collections" === QY ? BY.openShop(YY, !1, "Collections") : "Base Skins" === QY ? BY.openShop(YY, !1, "Base Skins") : "Gauntlet" === QY ? BY.openShop(YY, !1, "Gauntlet") : "Diamond Shop" === QY && BY.openShop(YY, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  38292: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      g: () => Op
+  38443: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => HY,
+      g: () => qY
     });
-    const Zp = [{
+    const lY = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Tp(pp) {
-      let op, gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof pp) {
-        if (!Number.isFinite(pp)) return "0";
-        if (Math.abs(pp) < 100) {
-          const op = pp < 0 ? "-" : "",
-            gp = Math.abs(pp);
-          return gp >= 10 ? `${op}${gp.toFixed(1).replace(/\.0$/,"")}` : `${op}${gp.toFixed(2).replace(/\.?0+$/,"")}`
+    function HY(YY) {
+      let QY, bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof YY) {
+        if (!Number.isFinite(YY)) return "0";
+        if (Math.abs(YY) < 100) {
+          const QY = YY < 0 ? "-" : "",
+            bY = Math.abs(YY);
+          return bY >= 10 ? `${QY}${bY.toFixed(1).replace(/\.0$/,"")}` : `${QY}${bY.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        op = BigInt(Math.floor(pp))
-      } else op = pp;
-      const Tp = op < 0n ? -op : op,
-        zp = op < 0n ? "-" : "",
-        Op = Tp.toString();
-      if (Op.length <= gp) return `${zp}${Op}`;
-      const Dp = 3 * Math.floor((Op.length - 1) / 3);
-      if (Dp < 3) return `${zp}${Op}`;
-      if (Dp > 3 * Zp.length) {
-        const pp = Op[0],
-          op = Op.slice(1, 3).replace(/0+$/, "");
-        return `${zp}${op?`${pp}.${op}`:pp}e${Op.length-1}`
+        QY = BigInt(Math.floor(YY))
+      } else QY = YY;
+      const HY = QY < 0n ? -QY : QY,
+        vY = QY < 0n ? "-" : "",
+        qY = HY.toString();
+      if (qY.length <= bY) return `${vY}${qY}`;
+      const BY = 3 * Math.floor((qY.length - 1) / 3);
+      if (BY < 3) return `${vY}${qY}`;
+      if (BY > 3 * lY.length) {
+        const YY = qY[0],
+          QY = qY.slice(1, 3).replace(/0+$/, "");
+        return `${vY}${QY?`${YY}.${QY}`:YY}e${qY.length-1}`
       }
       const {
-        threshold: ap,
-        suffix: Bp
-      } = Zp[Zp.length - Dp / 3], Ip = Tp / ap, lp = Number(1000n * (Tp % ap) / ap), bp = Number(Ip) + lp / 1e3;
-      let jp;
-      return jp = bp >= 100 ? Math.floor(bp).toString() : bp >= 10 ? bp.toFixed(1).replace(/\.0$/, "") : bp.toFixed(2).replace(/\.?0+$/, ""), `${zp}${jp}${Bp}`
+        threshold: VY,
+        suffix: yY
+      } = lY[lY.length - BY / 3], pY = HY / VY, ZY = Number(1000n * (HY % VY) / VY), fY = Number(pY) + ZY / 1e3;
+      let CY;
+      return CY = fY >= 100 ? Math.floor(fY).toString() : fY >= 10 ? fY.toFixed(1).replace(/\.0$/, "") : fY.toFixed(2).replace(/\.?0+$/, ""), `${vY}${CY}${yY}`
     }
-    const zp = Zp.map((pp => {
+    const vY = lY.map((YY => {
       let {
-        threshold: op,
-        suffix: gp
-      } = pp;
+        threshold: QY,
+        suffix: bY
+      } = YY;
       return {
-        threshold: Number(op),
-        suffix: gp
+        threshold: Number(QY),
+        suffix: bY
       }
-    })).filter((pp => {
+    })).filter((YY => {
       let {
-        threshold: op
-      } = pp;
-      return Number.isFinite(op)
+        threshold: QY
+      } = YY;
+      return Number.isFinite(QY)
     }));
 
-    function Op(pp) {
-      const op = Math.abs(pp),
-        gp = pp < 0 ? "-" : "";
+    function qY(YY) {
+      const QY = Math.abs(YY),
+        bY = YY < 0 ? "-" : "";
       for (const {
-          threshold: Zp,
-          suffix: Tp
+          threshold: lY,
+          suffix: HY
         }
-        of zp)
-        if (op >= Zp) {
-          const pp = op / Zp;
-          if (pp >= 1e3) return `${gp}${op.toExponential(2).replace("e+","e")}`;
-          let zp;
-          return zp = pp >= 100 ? Math.floor(pp).toString() : pp >= 10 ? pp.toFixed(1).replace(/\.0$/, "") : pp.toFixed(2).replace(/\.?0+$/, ""), `${gp}${zp}${Tp}`
-        } return `${gp}${op}`
+        of vY)
+        if (QY >= lY) {
+          const YY = QY / lY;
+          if (YY >= 1e3) return `${bY}${QY.toExponential(2).replace("e+","e")}`;
+          let vY;
+          return vY = YY >= 100 ? Math.floor(YY).toString() : YY >= 10 ? YY.toFixed(1).replace(/\.0$/, "") : YY.toFixed(2).replace(/\.?0+$/, ""), `${bY}${vY}${HY}`
+        } return `${bY}${QY}`
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

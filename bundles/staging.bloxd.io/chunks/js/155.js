@@ -1,97 +1,97 @@
 export const id = 155;
 export const ids = [155, 255];
 export const modules = {
-  41524: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ip,
-      i: () => Fp
+  41732: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => xY,
+      d: () => PY
     });
-    gp(38115);
-    var Zp = gp(64),
-      Tp = gp(1946),
-      zp = gp(2611),
-      Op = gp(2670),
-      Dp = gp(18),
-      ap = gp(4239),
-      Bp = gp(41531),
-      Ip = gp(41537),
-      lp = gp(38078),
-      bp = gp(38111),
-      jp = gp(38140),
-      qp = gp(38132);
-    var Cp = gp(1620);
-    const ip = (0, Zp.memo)((function() {
-      var pp;
+    bY(38275);
+    var lY = bY(64),
+      HY = bY(1897),
+      vY = bY(2547),
+      qY = bY(2596),
+      BY = bY(16),
+      VY = bY(4158),
+      yY = bY(41737),
+      pY = bY(41744),
+      ZY = bY(38244),
+      fY = bY(38267),
+      CY = bY(38296),
+      oY = bY(38294);
+    var FY = bY(1418);
+    const xY = (0, lY.memo)((function() {
+      var YY;
       const {
-        isTouchScreen: op,
-        clientEscMenuOptions: gp,
-        scriptedCameraFacing: zp,
-        crosshairShownOverride: ip,
-        crosshairGameView: rp
-      } = (0, Dp.m)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), dp = (0, ap.h)("gunshotOrigin"), Vp = (0, Zp.useRef)(null), vp = (0, Zp.useRef)(!1), [Sp, Rp] = (0, Zp.useState)(Up);
-      (0, Tp.f)("cameraZoomSet", Rp), (0, Zp.useEffect)((() => {
-        Rp(Up())
+        isTouchScreen: QY,
+        clientEscMenuOptions: bY,
+        scriptedCameraFacing: vY,
+        crosshairShownOverride: xY,
+        crosshairGameView: eY
+      } = (0, BY.o)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), DY = (0, VY.k)("gunshotOrigin"), GY = (0, lY.useRef)(null), AY = (0, lY.useRef)(!1), [LY, mY] = (0, lY.useState)(KY);
+      (0, HY.e)("cameraZoomSet", mY), (0, lY.useEffect)((() => {
+        mY(KY())
       }), []);
-      const Ap = (0, Op.i)("heldItemAim"),
-        yp = (0, jp.h)(),
-        sp = (0, ap.h)("_spectatorHud"),
-        Lp = null !== (pp = null === sp || void 0 === sp ? void 0 : sp.watchingId) && void 0 !== pp ? pp : null,
-        kp = !0 === (null === sp || void 0 === sp ? void 0 : sp.close),
-        Mp = null === sp || void 0 === sp ? void 0 : sp.viewedCrosshair,
-        np = null === sp || void 0 === sp ? void 0 : sp.holdsGun,
-        Xp = (0, Zp.useMemo)((() => function(pp, op) {
-          if (null === pp || void 0 === pp || null === pp.watchingId || !pp.close) return null;
-          const gp = void 0 === pp.viewedCrosshair ? null : (0, qp.g)(pp.viewedCrosshair);
+      const rY = (0, qY.k)("heldItemAim"),
+        jY = (0, CY.l)(),
+        cY = (0, VY.k)("_spectatorHud"),
+        wY = null !== (YY = null === cY || void 0 === cY ? void 0 : cY.watchingId) && void 0 !== YY ? YY : null,
+        dY = !0 === (null === cY || void 0 === cY ? void 0 : cY.close),
+        gY = null === cY || void 0 === cY ? void 0 : cY.viewedCrosshair,
+        zY = null === cY || void 0 === cY ? void 0 : cY.holdsGun,
+        iY = (0, lY.useMemo)((() => function(YY, QY) {
+          if (null === YY || void 0 === YY || null === YY.watchingId || !YY.close) return null;
+          const bY = void 0 === YY.viewedCrosshair ? null : (0, oY.d)(YY.viewedCrosshair);
           return {
-            settings: null !== gp && void 0 !== gp ? gp : op,
-            gun: !0 === pp.holdsGun
+            settings: null !== bY && void 0 !== bY ? bY : QY,
+            gun: !0 === YY.holdsGun
           }
         }({
-          watchingId: Lp,
-          close: kp,
-          viewedCrosshair: Mp,
-          holdsGun: np
-        }, yp)), [Lp, kp, Mp, np, yp]),
-        mp = null === Xp ? Ap.gun : Xp.gun,
-        Wp = null === Xp ? yp : Xp.settings,
-        cp = (0, Zp.useRef)(Wp);
-      cp.current = Wp;
-      const Gp = (0, Zp.useRef)(!0);
-      Gp.current = null === Xp;
-      const [wp, Pp] = (0, Zp.useState)(!1);
-      (0, Zp.useEffect)((() => (0, Ip.e)("crosshairAccuracy", Fp)), []), (0, Tp.f)("mouseState", (pp => {
+          watchingId: wY,
+          close: dY,
+          viewedCrosshair: gY,
+          holdsGun: zY
+        }, jY)), [wY, dY, gY, zY, jY]),
+        uY = null === iY ? rY.gun : iY.gun,
+        OY = null === iY ? jY : iY.settings,
+        WY = (0, lY.useRef)(OY);
+      WY.current = OY;
+      const tY = (0, lY.useRef)(!0);
+      tY.current = null === iY;
+      const [EY, UY] = (0, lY.useState)(!1);
+      (0, lY.useEffect)((() => (0, pY.c)("crosshairAccuracy", PY)), []), (0, HY.e)("mouseState", (YY => {
         let {
-          isDown: op
-        } = pp;
-        const gp = op && Gp.current;
-        vp.current = gp, Vp.current && (Vp.current.style.transform = (0, bp.g)(gp, cp.current.growOnClick)), "shapes" === cp.current.style && Pp(gp)
+          isDown: QY
+        } = YY;
+        const bY = QY && tY.current;
+        AY.current = bY, GY.current && (GY.current.style.transform = (0, fY.g)(bY, WY.current.growOnClick)), "shapes" === WY.current.style && UY(bY)
       }));
-      const Hp = (0, lp.g)(op, gp.touchActionButtons),
-        Yp = (0, Bp.d)(rp, ip);
-      if (null !== Xp) {
-        if (!1 === Yp) return null
+      const NY = (0, ZY.e)(QY, bY.touchActionButtons),
+        IY = (0, yY.c)(eY, xY);
+      if (null !== iY) {
+        if (!1 === IY) return null
       } else {
-        if (!(null !== Yp && void 0 !== Yp ? Yp : (0, Bp.i)(Ap, Sp > 1, Hp, dp))) return null;
-        if ("movement" === zp || "cursor" === zp) return null
+        if (!(null !== IY && void 0 !== IY ? IY : (0, yY.h)(rY, LY > 1, NY, DY))) return null;
+        if ("movement" === vY || "cursor" === vY) return null
       }
-      return (0, Cp.jsxs)(Cp.Fragment, {
-        children: [mp && (0, Cp.jsx)(Jp, {
-          custom: Wp.forGuns && "shapes" === Wp.style ? Wp : null,
-          touch: op,
-          watched: null !== Xp
-        }), !mp && (0, Cp.jsx)(bp.d, {
-          settings: Wp,
-          touch: op,
-          pressRef: Vp,
-          pressed: "shapes" === Wp.style ? wp : vp.current
+      return (0, FY.jsxs)(FY.Fragment, {
+        children: [uY && (0, FY.jsx)(hY, {
+          custom: OY.forGuns && "shapes" === OY.style ? OY : null,
+          touch: QY,
+          watched: null !== iY
+        }), !uY && (0, FY.jsx)(fY.d, {
+          settings: OY,
+          touch: QY,
+          pressRef: GY,
+          pressed: "shapes" === OY.style ? EY : AY.current
         })]
       })
     }));
 
-    function Up() {
-      return zp.gameBridge.lookup("cameraZoom", null)
+    function KY() {
+      return vY.gameBridge.lookup("cameraZoom", null)
     }
-    const rp = [{
+    const eY = [{
         current: null
       }, {
         current: null
@@ -100,329 +100,329 @@ export const modules = {
       }, {
         current: null
       }],
-      dp = {
+      DY = {
         current: null
       },
-      Vp = {
+      GY = {
         current: null
       };
-    let vp = 0,
-      Sp = 0,
-      Rp = !1;
+    let AY = 0,
+      LY = 0,
+      mY = !1;
 
-    function Fp(pp) {
-      Sp = pp, rp[0].current || dp.current || Vp.current ? sp(Ap()) : vp = pp
+    function PY(YY) {
+      LY = YY, eY[0].current || DY.current || GY.current ? cY(rY()) : AY = YY
     }
 
-    function Ap() {
-      return Rp ? 0 : Sp
+    function rY() {
+      return mY ? 0 : LY
     }
 
-    function yp(pp) {
-      return ((0, Bp.h)(pp) - (0, Bp.h)(0)) * window.innerHeight / 100
+    function jY(YY) {
+      return ((0, yY.f)(YY) - (0, yY.f)(0)) * window.innerHeight / 100
     }
 
-    function sp(pp) {
-      var op;
-      if (null === (op = Vp.current) || void 0 === op || op.call(Vp, yp(pp)), rp[0].current) {
-        const op = `${(0,Bp.h)(pp)}vh`;
-        rp[0].current.style.transform = `translateX(calc(0px - ${op}))`, rp[1].current.style.transform = `translateX(calc(0px + ${op}))`, rp[2].current.style.transform = `translateY(calc(0px - ${op}))`, rp[3].current.style.transform = `translateY(calc(0px + ${op}))`
+    function cY(YY) {
+      var QY;
+      if (null === (QY = GY.current) || void 0 === QY || QY.call(GY, jY(YY)), eY[0].current) {
+        const QY = `${(0,yY.f)(YY)}vh`;
+        eY[0].current.style.transform = `translateX(calc(0px - ${QY}))`, eY[1].current.style.transform = `translateX(calc(0px + ${QY}))`, eY[2].current.style.transform = `translateY(calc(0px - ${QY}))`, eY[3].current.style.transform = `translateY(calc(0px + ${QY}))`
       }
-      dp.current && (dp.current.style.filter = `blur(${Math.round(pp/10)}px)`)
+      DY.current && (DY.current.style.filter = `blur(${Math.round(YY/10)}px)`)
     }
 
-    function Jp(pp) {
+    function hY(YY) {
       let {
-        custom: op,
-        touch: gp,
-        watched: zp
-      } = pp;
-      const Op = (0, Tp.h)("aimingOverlay", "none"),
-        Dp = "1.2vh",
-        ap = "0.3vh";
-      (0, Zp.useEffect)((() => {
-        vp && !Rp && sp(vp)
+        custom: QY,
+        touch: bY,
+        watched: vY
+      } = YY;
+      const qY = (0, HY.f)("aimingOverlay", "none"),
+        BY = "1.2vh",
+        VY = "0.3vh";
+      (0, lY.useEffect)((() => {
+        AY && !mY && cY(AY)
       }), []);
-      const Bp = (0, Zp.useRef)(null !== op),
-        Ip = (0, Zp.useRef)(!1);
-      return (0, Zp.useLayoutEffect)((() => {
-        var pp;
-        (Rp = zp, op) ? null === (pp = Vp.current) || void 0 === pp || pp.call(Vp, yp(Ap())): (Bp.current || zp || Ip.current) && sp(Ap());
-        Bp.current = null !== op, Ip.current = zp
-      }), [op, zp]), (0, Zp.useLayoutEffect)((() => () => {
-        Rp = !1
-      }), []), (0, Cp.jsxs)(Cp.Fragment, {
-        children: ["sniper" === Op && (0, Cp.jsxs)("div", {
-          ref: dp,
+      const yY = (0, lY.useRef)(null !== QY),
+        pY = (0, lY.useRef)(!1);
+      return (0, lY.useLayoutEffect)((() => {
+        var YY;
+        (mY = vY, QY) ? null === (YY = GY.current) || void 0 === YY || YY.call(GY, jY(rY())): (yY.current || vY || pY.current) && cY(rY());
+        yY.current = null !== QY, pY.current = vY
+      }), [QY, vY]), (0, lY.useLayoutEffect)((() => () => {
+        mY = !1
+      }), []), (0, FY.jsxs)(FY.Fragment, {
+        children: ["sniper" === qY && (0, FY.jsxs)("div", {
+          ref: DY,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, Cp.jsx)("div", {
+          children: [(0, FY.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, Cp.jsx)("div", {
+          }), (0, FY.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, Cp.jsx)("div", {
+          }), (0, FY.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, Cp.jsx)("div", {
+          }), (0, FY.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, Cp.jsxs)("div", {
+        }), (0, FY.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === Op ? 0 : 1
+            opacity: "sniper" === qY ? 0 : 1
           },
-          children: [op && (0, Cp.jsx)(bp.d, {
-            settings: op,
-            touch: gp,
-            spreadRef: Vp
-          }), !op && (0, Cp.jsxs)(Cp.Fragment, {
-            children: [(0, Cp.jsx)("div", {
+          children: [QY && (0, FY.jsx)(fY.d, {
+            settings: QY,
+            touch: bY,
+            spreadRef: GY
+          }), !QY && (0, FY.jsxs)(FY.Fragment, {
+            children: [(0, FY.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Dp,
-                height: ap,
+                width: BY,
+                height: VY,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: rp[0]
-            }), (0, Cp.jsx)("div", {
+              ref: eY[0]
+            }), (0, FY.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: Dp,
-                height: ap,
+                width: BY,
+                height: VY,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: rp[1]
-            }), (0, Cp.jsx)("div", {
+              ref: eY[1]
+            }), (0, FY.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: ap,
-                height: Dp,
+                width: VY,
+                height: BY,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: rp[2]
-            }), (0, Cp.jsx)("div", {
+              ref: eY[2]
+            }), (0, FY.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: ap,
-                height: Dp,
+                width: VY,
+                height: BY,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: rp[3]
+              ref: eY[3]
             })]
           })]
         })]
       })
     }
   },
-  41531: (pp, op, gp) => {
-    function Zp(pp, op, gp, Zp) {
-      return !(gp && !pp.aimable) && (!op || pp.gun && "head" !== Zp)
+  41737: (YY, QY, bY) => {
+    function lY(YY, QY, bY, lY) {
+      return !(bY && !YY.aimable) && (!QY || YY.gun && "head" !== lY)
     }
 
-    function Tp(pp) {
-      return Math.max(.1 * pp, 1)
+    function HY(YY) {
+      return Math.max(.1 * YY, 1)
     }
 
-    function zp(pp, op) {
-      return !pp && op
+    function vY(YY, QY) {
+      return !YY && QY
     }
-    gp.d(op, {
-      d: () => zp,
-      h: () => Tp,
-      i: () => Zp
+    bY.d(QY, {
+      c: () => vY,
+      f: () => HY,
+      h: () => lY
     })
   },
-  41537: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      e: () => Op
+  41744: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY,
+      c: () => qY
     });
-    let Zp = null;
-    const Tp = {
+    let lY = null;
+    const HY = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      zp = {
-        crosshairAccuracy: pp => {
-          const op = Tp.crosshairAccuracy.at(-1);
-          op ? op.hook(pp) : Zp = pp
+      vY = {
+        crosshairAccuracy: YY => {
+          const QY = HY.crosshairAccuracy.at(-1);
+          QY ? QY.hook(YY) : lY = YY
         },
-        turnDamageIndicators: pp => {
-          var op;
-          null === (op = Tp.turnDamageIndicators.at(-1)) || void 0 === op || op.hook(pp)
+        turnDamageIndicators: YY => {
+          var QY;
+          null === (QY = HY.turnDamageIndicators.at(-1)) || void 0 === QY || QY.hook(YY)
         },
-        turnSoundCues: pp => {
-          var op;
-          null === (op = Tp.turnSoundCues.at(-1)) || void 0 === op || op.hook(pp)
+        turnSoundCues: YY => {
+          var QY;
+          null === (QY = HY.turnSoundCues.at(-1)) || void 0 === QY || QY.hook(YY)
         }
       };
 
-    function Op(pp, op) {
-      const gp = {
-          hook: op
+    function qY(YY, QY) {
+      const bY = {
+          hook: QY
         },
-        Op = Tp[pp];
-      if (Op.push(gp), "crosshairAccuracy" === pp && null !== Zp) {
-        const pp = Zp;
-        Zp = null, zp.crosshairAccuracy(pp)
+        qY = HY[YY];
+      if (qY.push(bY), "crosshairAccuracy" === YY && null !== lY) {
+        const YY = lY;
+        lY = null, vY.crosshairAccuracy(YY)
       }
       return () => {
-        const pp = Op.indexOf(gp); - 1 !== pp && Op.splice(pp, 1)
+        const YY = qY.indexOf(bY); - 1 !== YY && qY.splice(YY, 1)
       }
     }
 
-    function Dp() {
-      return zp
+    function BY() {
+      return vY
     }
   },
-  11797: (pp, op, gp) => {
-    function Zp(pp, op) {
-      return 0 === pp.length ? 0 : pp[Math.min(pp.length - 1, Math.floor(op * pp.length))]
+  11968: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      return 0 === YY.length ? 0 : YY[Math.min(YY.length - 1, Math.floor(QY * YY.length))]
     }
 
-    function Tp(pp) {
-      return pp.toFixed(1)
+    function HY(YY) {
+      return YY.toFixed(1)
     }
-    gp.d(op, {
-      d: () => Tp,
-      e: () => Zp
+    bY.d(QY, {
+      d: () => HY,
+      e: () => lY
     })
   },
-  37643: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  37830: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    var Zp = gp(3329);
+    var lY = bY(3213);
 
-    function Tp(pp) {
-      return pp === (0, Zp.g)().iW ? (0, Zp.g)().dW : pp
+    function HY(YY) {
+      return YY === (0, lY.d)().YM ? (0, lY.d)().pM : YY
     }
   },
-  37630: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      soundManager: () => sp,
-      soundVolumes: () => Fp
+  37820: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      soundManager: () => cY,
+      soundVolumes: () => PY
     });
-    var Zp = gp(12324),
-      Tp = gp(937),
-      zp = gp(7501),
-      Op = gp(12316),
-      Dp = gp(37639),
-      ap = gp(37691),
-      Bp = gp(37643),
-      Ip = gp(455),
-      lp = gp.n(Ip),
-      bp = gp(3329),
-      jp = gp(37686),
-      qp = gp(20),
-      Cp = gp(18),
-      ip = gp(37648),
-      Up = gp(37651),
-      rp = gp(37653),
-      dp = gp(37658),
-      Vp = gp(37664),
-      vp = gp(37671),
-      Sp = gp(37680);
-    const Rp = new Set(["note"]),
-      Fp = {
+    var lY = bY(12515),
+      HY = bY(912),
+      vY = bY(7544),
+      qY = bY(12510),
+      BY = bY(37822),
+      VY = bY(37895),
+      yY = bY(37830),
+      pY = bY(457),
+      ZY = bY.n(pY),
+      fY = bY(3213),
+      CY = bY(37887),
+      oY = bY(18),
+      FY = bY(16),
+      xY = bY(37837),
+      KY = bY(37839),
+      eY = bY(37846),
+      DY = bY(37855),
+      GY = bY(37868),
+      AY = bY(37873),
+      LY = bY(37882);
+    const mY = new Set(["note"]),
+      PY = {
         gunHeadshot: .96,
         bulletShellBounce: .18,
         firstPersonReload: .24,
         thirdPersonReload: .08,
         gunShot: .4
       };
-    const Ap = {
-      stop: () => Ap,
-      fade: () => Ap,
-      rate: () => Ap,
+    const rY = {
+      stop: () => rY,
+      fade: () => rY,
+      rate: () => rY,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => Ap,
-      setPannerAttr: () => Ap,
-      setPosition: () => Ap,
-      setMuffle: () => Ap
+      setRelativeVolume: () => rY,
+      setPannerAttr: () => rY,
+      setPosition: () => rY,
+      setMuffle: () => rY
     };
-    class yp {
-      constructor(pp, op) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new ap.f, this._volumeMultiplier.setMultiplierType("globalVolume", op), this._howl = (0, Dp.countDecodesAs)(new zp.Howl({
-          src: [...(0, Zp.u)(pp).src],
+    class jY {
+      constructor(YY, QY) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new VY.f, this._volumeMultiplier.setMultiplierType("globalVolume", QY), this._howl = (0, BY.countDecodesAs)(new vY.Howl({
+          src: [...(0, lY.s)(YY).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const op = this._howl.play(Op.e);
-        pp && this._howl.loop(!0, op);
-        let gp = 1;
-        (0, Op.h)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), op);
-        const Zp = {
+        let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const QY = this._howl.play(qY.c);
+        YY && this._howl.loop(!0, QY);
+        let bY = 1;
+        (0, qY.d)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), QY);
+        const lY = {
           stop: () => {
-            var pp;
-            return null === (pp = this.liveHowl()) || void 0 === pp || pp.stop(op), Zp
+            var YY;
+            return null === (YY = this.liveHowl()) || void 0 === YY || YY.stop(QY), lY
           },
-          fade: (pp, gp, Tp) => {
-            var zp;
-            return null === (zp = this.liveHowl()) || void 0 === zp || zp.fade(pp, gp, Tp, op), Zp
+          fade: (YY, bY, HY) => {
+            var vY;
+            return null === (vY = this.liveHowl()) || void 0 === vY || vY.fade(YY, bY, HY, QY), lY
           },
-          rate: pp => {
-            var gp;
-            return null === (gp = this.liveHowl()) || void 0 === gp || gp.rate(pp, op), Zp
+          rate: YY => {
+            var bY;
+            return null === (bY = this.liveHowl()) || void 0 === bY || bY.rate(YY, QY), lY
           },
-          stopsAtOnce: () => this._howl.playing(op) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(QY) && !this._howl._playLock,
           isAlive: () => {
-            const pp = this._howl._soundById(op);
-            return !this._loadFailed && !!pp && !pp._ended
+            const YY = this._howl._soundById(QY);
+            return !this._loadFailed && !!YY && !YY._ended
           },
-          getDurationMs: () => this._howl._soundById(op) ? 1e3 * this._howl.duration(op) / this._howl.rate(op) : 0,
-          getVolume: () => gp * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => gp,
-          setRelativeVolume: pp => {
-            if (pp > 1) throw new Error("Volume should be <= 1");
-            gp = Cp.b.get("soundOnFromAd") ? pp : 0;
-            const Tp = this.liveHowl();
-            return Tp && (0, Op.h)(Tp, Math.min(1, gp * this._volumeMultiplier.getTotalMultipliedVal()), op), Zp
+          getDurationMs: () => this._howl._soundById(QY) ? 1e3 * this._howl.duration(QY) / this._howl.rate(QY) : 0,
+          getVolume: () => bY * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => bY,
+          setRelativeVolume: YY => {
+            if (YY > 1) throw new Error("Volume should be <= 1");
+            bY = FY.d.get("soundOnFromAd") ? YY : 0;
+            const HY = this.liveHowl();
+            return HY && (0, qY.d)(HY, Math.min(1, bY * this._volumeMultiplier.getTotalMultipliedVal()), QY), lY
           },
-          setPannerAttr: pp => {
+          setPannerAttr: YY => {
             let {
-              coneInnerAngle: gp,
-              coneOuterAngle: Tp = 360,
-              coneOuterGain: zp,
-              distanceModel: Op,
-              maxDistance: Dp,
-              panningModel: ap,
-              refDistance: Bp,
-              rolloffFactor: Ip
-            } = pp;
+              coneInnerAngle: bY,
+              coneOuterAngle: HY = 360,
+              coneOuterGain: vY,
+              distanceModel: qY,
+              maxDistance: BY,
+              panningModel: VY,
+              refDistance: yY,
+              rolloffFactor: pY
+            } = YY;
             return this._setPannerAttr({
-              id: op,
-              coneInnerAngle: gp,
-              coneOuterAngle: Tp,
-              coneOuterGain: zp,
-              distanceModel: Op,
-              maxDistance: Dp,
-              panningModel: ap,
-              refDistance: Bp,
-              rolloffFactor: Ip
-            }), Zp
+              id: QY,
+              coneInnerAngle: bY,
+              coneOuterAngle: HY,
+              coneOuterGain: vY,
+              distanceModel: qY,
+              maxDistance: BY,
+              panningModel: VY,
+              refDistance: yY,
+              rolloffFactor: pY
+            }), lY
           },
-          setPosition: pp => {
-            var gp;
-            return null === (gp = this.liveHowl()) || void 0 === gp || gp.pos(pp[2], pp[1], pp[0], op), Zp
+          setPosition: YY => {
+            var bY;
+            return null === (bY = this.liveHowl()) || void 0 === bY || bY.pos(YY[2], YY[1], YY[0], QY), lY
           },
-          setMuffle: pp => {
-            const gp = this.liveHowl();
-            return gp && (0, Sp.e)(gp, op, pp), Zp
+          setMuffle: YY => {
+            const bY = this.liveHowl();
+            return bY && (0, LY.c)(bY, QY, YY), lY
           }
         };
-        return Zp
+        return lY
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -431,261 +431,261 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Op.l)(this._howl, (() => {
+        (0, qY.e)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(pp) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", pp), this._howl.volume(pp)
+      setGlobalVolume(YY) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", YY), this._howl.volume(YY)
       }
-      _setPannerAttr(pp) {
+      _setPannerAttr(YY) {
         let {
-          id: op,
-          coneInnerAngle: gp = 360,
-          coneOuterAngle: Zp = 360,
-          coneOuterGain: Tp = 0,
-          distanceModel: zp = "inverse",
-          maxDistance: Op = 1e3,
-          panningModel: Dp = "HRTF",
-          refDistance: ap = jp.g,
-          rolloffFactor: Bp = 1
-        } = pp;
-        const Ip = this.liveHowl();
-        if (null === Ip) return;
-        Ip.pannerAttr({
-          coneOuterAngle: Zp
-        }, op);
-        const lp = {
-          coneInnerAngle: gp,
-          coneOuterAngle: Zp,
-          coneOuterGain: Tp,
-          distanceModel: zp,
-          maxDistance: Op,
-          panningModel: Dp,
-          refDistance: ap,
-          rolloffFactor: Bp
+          id: QY,
+          coneInnerAngle: bY = 360,
+          coneOuterAngle: lY = 360,
+          coneOuterGain: HY = 0,
+          distanceModel: vY = "inverse",
+          maxDistance: qY = 1e3,
+          panningModel: BY = "HRTF",
+          refDistance: VY = CY.f,
+          rolloffFactor: yY = 1
+        } = YY;
+        const pY = this.liveHowl();
+        if (null === pY) return;
+        pY.pannerAttr({
+          coneOuterAngle: lY
+        }, QY);
+        const ZY = {
+          coneInnerAngle: bY,
+          coneOuterAngle: lY,
+          coneOuterGain: HY,
+          distanceModel: vY,
+          maxDistance: qY,
+          panningModel: BY,
+          refDistance: VY,
+          rolloffFactor: yY
         };
-        Ip.pannerAttr(lp, op)
+        pY.pannerAttr(ZY, QY)
       }
     }
-    const sp = new class {
+    const cY = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new ip.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, qp.e.subscribe("appManagerUpdated|soundVolume", (pp => {
-          const op = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const gp of op) gp.setGlobalVolume(pp)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xY.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, oY.n.subscribe("appManagerUpdated|soundVolume", (YY => {
+          const QY = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const bY of QY) bY.setGlobalVolume(YY)
         }))
       }
-      play(pp, op) {
-        var gp;
-        let zp, Op = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (gp = (0, bp.g)()) || void 0 === gp ? void 0 : gp.dW,
-          Dp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : jp.e,
-          ap = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : jp.g,
-          Ip = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var qp;
-        (0, bp.g)() ? zp = !!Array.isArray(Op) || (0, Bp.e)(Op) !== (null === (qp = (0, bp.g)()) || void 0 === qp ? void 0 : qp.dW): zp = !1;
-        const Cp = (0, Zp.j)(pp),
-          Up = this.loadSound(zp ? this.spatialSounds : this.stereoSounds, pp);
-        if (!zp) {
-          const pp = Up.play(Ip);
-          return pp.setRelativeVolume(op), pp
+      play(YY, QY) {
+        var bY;
+        let vY, qY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (bY = (0, fY.d)()) || void 0 === bY ? void 0 : bY.pM,
+          BY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CY.c,
+          VY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CY.f,
+          pY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var oY;
+        (0, fY.d)() ? vY = !!Array.isArray(qY) || (0, yY.d)(qY) !== (null === (oY = (0, fY.d)()) || void 0 === oY ? void 0 : oY.pM): vY = !1;
+        const FY = (0, lY.k)(YY),
+          KY = this.loadSound(vY ? this.spatialSounds : this.stereoSounds, YY);
+        if (!vY) {
+          const YY = KY.play(pY);
+          return YY.setRelativeVolume(QY), YY
         }
-        const rp = (0, bp.g)(),
-          dp = Array.isArray(Op) ? Op : rp.iJ.kS(Op),
-          Vp = rp.iJ.kS(rp.dW);
-        if (!dp || lp().sqrDist(dp, Vp) > Dp * Dp) return Ap;
-        let Sp;
-        if (!Ip) {
+        const eY = (0, fY.d)(),
+          DY = Array.isArray(qY) ? qY : eY.Xw.PD(qY),
+          GY = eY.Xw.PD(eY.pM);
+        if (!DY || ZY().sqrDist(DY, GY) > BY * BY) return rY;
+        let LY;
+        if (!pY) {
           if (!this.spatialVoices.admit({
-              group: Rp.has(Cp) ? null : (0, ip.i)(pp),
-              loudness: (0, ip.f)(op, lp().Wa(dp, Vp), ap),
+              group: mY.has(FY) ? null : (0, xY.j)(YY),
+              loudness: (0, xY.g)(QY, ZY().GV(DY, GY), VY),
               startMs: performance.now(),
               getDurationMs: () => {
-                var pp, op;
-                return null !== (pp = null === (op = Sp) || void 0 === op ? void 0 : op.getDurationMs()) && void 0 !== pp ? pp : 0
+                var YY, QY;
+                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.getDurationMs()) && void 0 !== YY ? YY : 0
               },
               isAlive: () => {
-                var pp, op;
-                return null !== (pp = null === (op = Sp) || void 0 === op ? void 0 : op.isAlive()) && void 0 !== pp && pp
+                var YY, QY;
+                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.isAlive()) && void 0 !== YY && YY
               },
               canStop: () => {
-                var pp, op;
-                return null !== (pp = null === (op = Sp) || void 0 === op ? void 0 : op.stopsAtOnce()) && void 0 !== pp && pp
+                var YY, QY;
+                return null !== (YY = null === (QY = LY) || void 0 === QY ? void 0 : QY.stopsAtOnce()) && void 0 !== YY && YY
               },
               stop: () => {
-                var pp;
-                null === (pp = Sp) || void 0 === pp || pp.stop()
+                var YY;
+                null === (YY = LY) || void 0 === YY || YY.stop()
               }
-            })) return Ap
+            })) return rY
         }
-        return Sp = Up.play(Ip), Sp.setRelativeVolume(op), Sp.setPannerAttr({
-          refDistance: ap
-        }), Sp.setPosition([dp[0], dp[1] + Tp.e.Hb * Tp.e.playerEyeToHeightRatio, dp[2]]), !Ip && (0, vp.l)() && (0, vp.i)(Cp, pp, dp[0] - Vp[0], dp[2] - Vp[2]), Sp
+        return LY = KY.play(pY), LY.setRelativeVolume(QY), LY.setPannerAttr({
+          refDistance: VY
+        }), LY.setPosition([DY[0], DY[1] + HY.f.Mf * HY.f.playerEyeToHeightRatio, DY[2]]), !pY && (0, AY.j)() && (0, AY.g)(FY, YY, DY[0] - GY[0], DY[2] - GY[2]), LY
       }
-      preload(pp) {
-        const op = (0, Zp.n)(pp) ? [pp] : (0, Zp.w)(pp);
-        if (0 === op.length) throw new Error(`Invalid sound name ${pp} (no sound has it or starts with it)`);
-        for (const gp of op) this.loadSound(this.stereoSounds, gp)
+      preload(YY) {
+        const QY = (0, lY.q)(YY) ? [YY] : (0, lY.w)(YY);
+        if (0 === QY.length) throw new Error(`Invalid sound name ${YY} (no sound has it or starts with it)`);
+        for (const bY of QY) this.loadSound(this.stereoSounds, bY)
       }
-      preloadAtIdle(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dp.d;
-        const gp = pp.filter((pp => !this.idlePreloads.has(pp)));
-        for (const Tp of gp) this.idlePreloads.add(Tp);
-        const Zp = this.idlePreloadGeneration;
-        (0, rp.c)(gp, {
-          ...op,
-          Qo: () => Zp !== this.idlePreloadGeneration,
-          fetchFile: pp => {
-            this.idlePreloads.delete(pp);
+      preloadAtIdle(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DY.d;
+        const bY = YY.filter((YY => !this.idlePreloads.has(YY)));
+        for (const HY of bY) this.idlePreloads.add(HY);
+        const lY = this.idlePreloadGeneration;
+        (0, eY.e)(bY, {
+          ...QY,
+          iQ: () => lY !== this.idlePreloadGeneration,
+          fetchFile: YY => {
+            this.idlePreloads.delete(YY);
             try {
-              return this.preload(pp), Promise.resolve()
-            } catch (op) {
-              return Promise.reject(op)
+              return this.preload(YY), Promise.resolve()
+            } catch (QY) {
+              return Promise.reject(QY)
             }
           }
         })
       }
-      loadSound(pp, op) {
-        const gp = pp[op];
-        if (gp) return gp;
-        const Tp = this.makeSound(pp, op);
-        for (const Op of null !== (zp = (0, Zp.r)(op)) && void 0 !== zp ? zp : []) {
-          var zp;
-          pp[Op] || this.makeSound(pp, Op)
+      loadSound(YY, QY) {
+        const bY = YY[QY];
+        if (bY) return bY;
+        const HY = this.makeSound(YY, QY);
+        for (const qY of null !== (vY = (0, lY.r)(QY)) && void 0 !== vY ? vY : []) {
+          var vY;
+          YY[qY] || this.makeSound(YY, qY)
         }
-        return Tp
+        return HY
       }
-      makeSound(pp, op) {
-        (0, dp.g)(op);
-        const gp = new yp(op, Cp.b.get("soundVolume"));
-        return pp[op] = gp, gp
+      makeSound(YY, QY) {
+        (0, DY.e)(QY);
+        const bY = new jY(QY, FY.d.get("soundVolume"));
+        return YY[QY] = bY, bY
       }
       freeSoundsAfterGame() {
-        (0, Vp.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, GY.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const pp of [this.stereoSounds, this.spatialSounds])
-          for (const [op, gp] of Object.entries(pp)) !Up.b.has((0, Zp.j)(op)) && gp.loaded() && (gp.unloadOnceIdle(), delete pp[op])
+        for (const YY of [this.stereoSounds, this.spatialSounds])
+          for (const [QY, bY] of Object.entries(YY)) !KY.e.has((0, lY.k)(QY)) && bY.loaded() && (bY.unloadOnceIdle(), delete YY[QY])
       }
     }
   },
-  38319: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  38465: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    var Zp = gp(133);
-    const Tp = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
+    var lY = bY(139);
+    const HY = JSON.parse('{"cherry_ponytail":{"frameMs":142.85714285714286,"frames":11,"glow":false,"rows":16},"infernal_attachables":{"frameMs":50,"frames":12,"glow":true,"rows":16},"infernal_wings":{"frameMs":50,"frames":12,"glow":true,"rows":16},"rin_attachables":{"frameMs":50,"frames":16,"glow":true,"rows":16}}');
 
-    function zp(pp) {
-      return (0, Zp.b)(Tp, pp)
+    function vY(YY) {
+      return (0, lY.e)(HY, YY)
     }
   },
-  41635: (pp, op, gp) => {
-    function Zp(pp, op) {
-      var gp, Zp, Tp, zp, Op, Dp, ap, Bp;
-      return pp.name === op.name && ((null === (gp = pp.attributes) || void 0 === gp || null === (Zp = gp.customAttributes) || void 0 === Zp ? void 0 : Zp.stackKey) === (null === (Tp = op.attributes) || void 0 === Tp || null === (zp = Tp.customAttributes) || void 0 === zp ? void 0 : zp.stackKey) && (!0 !== (null === (Op = pp.attributes) || void 0 === Op || null === (Dp = Op.customAttributes) || void 0 === Dp ? void 0 : Dp.unstackable) && !0 !== (null === (ap = op.attributes) || void 0 === ap || null === (Bp = ap.customAttributes) || void 0 === Bp ? void 0 : Bp.unstackable)))
+  41859: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      var bY, lY, HY, vY, qY, BY, VY, yY;
+      return YY.name === QY.name && ((null === (bY = YY.attributes) || void 0 === bY || null === (lY = bY.customAttributes) || void 0 === lY ? void 0 : lY.stackKey) === (null === (HY = QY.attributes) || void 0 === HY || null === (vY = HY.customAttributes) || void 0 === vY ? void 0 : vY.stackKey) && (!0 !== (null === (qY = YY.attributes) || void 0 === qY || null === (BY = qY.customAttributes) || void 0 === BY ? void 0 : BY.unstackable) && !0 !== (null === (VY = QY.attributes) || void 0 === VY || null === (yY = VY.customAttributes) || void 0 === yY ? void 0 : yY.unstackable)))
     }
-    gp.d(op, {
-      b: () => Zp
+    bY.d(QY, {
+      e: () => lY
     })
   },
-  41747: (pp, op, gp) => {
-    function Zp(pp) {
-      return pp.includes("Leaf Bed")
+  41980: (YY, QY, bY) => {
+    function lY(YY) {
+      return YY.includes("Leaf Bed")
     }
 
-    function Tp(pp) {
-      return / Bed(?: Head)?(?:\||$)/.test(pp) && !Zp(pp)
+    function HY(YY) {
+      return / Bed(?: Head)?(?:\||$)/.test(YY) && !lY(YY)
     }
 
-    function zp(pp) {
-      return pp.includes(" Strongbed")
+    function vY(YY) {
+      return YY.includes(" Strongbed")
     }
 
-    function Op(pp) {
-      return Zp(pp) || Tp(pp) || zp(pp)
+    function qY(YY) {
+      return lY(YY) || HY(YY) || vY(YY)
     }
-    gp.d(op, {
-      b: () => Op,
-      e: () => Zp,
-      i: () => zp,
-      l: () => Tp
+    bY.d(QY, {
+      c: () => qY,
+      g: () => lY,
+      j: () => vY,
+      m: () => HY
     })
   },
-  41740: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp
+  41974: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY
     });
-    var Zp = gp(41747),
-      Tp = gp(12357);
-    let zp = null;
+    var lY = bY(41980),
+      HY = bY(12541);
+    let vY = null;
 
-    function Op() {
-      if (null !== zp) return zp;
-      const pp = [],
-        op = [],
-        gp = [],
-        Op = [];
-      for (const zp of Object.keys(Tp.q))(0, Zp.e)(zp) ? pp.push(zp) : (0, Zp.l)(zp) && op.push(zp), (0, Zp.i)(zp) && gp.push(zp), (zp.includes(" Bed Head") || zp.includes(" Strongbed Head")) && Op.push(zp);
-      return zp = {
-        leafBeds: pp,
-        woolBeds: op,
-        strongBeds: gp,
-        beds: [...pp, ...op, ...gp],
-        bedHeads: Op
-      }, zp
+    function qY() {
+      if (null !== vY) return vY;
+      const YY = [],
+        QY = [],
+        bY = [],
+        qY = [];
+      for (const vY of Object.keys(HY.k))(0, lY.g)(vY) ? YY.push(vY) : (0, lY.m)(vY) && QY.push(vY), (0, lY.j)(vY) && bY.push(vY), (vY.includes(" Bed Head") || vY.includes(" Strongbed Head")) && qY.push(vY);
+      return vY = {
+        leafBeds: YY,
+        woolBeds: QY,
+        strongBeds: bY,
+        beds: [...YY, ...QY, ...bY],
+        bedHeads: qY
+      }, vY
     }
-    const Dp = {
+    const BY = {
       get leafBeds() {
-        return Op().leafBeds
+        return qY().leafBeds
       },
       get woolBeds() {
-        return Op().woolBeds
+        return qY().woolBeds
       },
       get strongBeds() {
-        return Op().strongBeds
+        return qY().strongBeds
       },
       get beds() {
-        return Op().beds
+        return qY().beds
       },
       get bedHeads() {
-        return Op().bedHeads
+        return qY().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  9068: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      e: () => Tp,
-      f: () => ap,
-      h: () => zp,
-      i: () => Bp,
-      l: () => Zp,
-      o: () => Dp
+  9232: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      i: () => HY,
+      k: () => VY,
+      n: () => vY,
+      q: () => yY,
+      r: () => lY,
+      v: () => BY
     });
-    let Zp = function(pp) {
-        return pp[pp.DEFAULT = 0] = "DEFAULT", pp[pp.BOAT = 1] = "BOAT", pp[pp.GLIDER = 2] = "GLIDER", pp[pp.BALLOON = 3] = "BALLOON", pp[pp.SLEEPING = 4] = "SLEEPING", pp[pp.RIDING_MOB = 5] = "RIDING_MOB", pp[pp.CAR = 6] = "CAR", pp[pp.HOVERCRAFT = 7] = "HOVERCRAFT", pp
+    let lY = function(YY) {
+        return YY[YY.DEFAULT = 0] = "DEFAULT", YY[YY.BOAT = 1] = "BOAT", YY[YY.GLIDER = 2] = "GLIDER", YY[YY.BALLOON = 3] = "BALLOON", YY[YY.SLEEPING = 4] = "SLEEPING", YY[YY.RIDING_MOB = 5] = "RIDING_MOB", YY[YY.CAR = 6] = "CAR", YY[YY.HOVERCRAFT = 7] = "HOVERCRAFT", YY
       }({}),
-      Tp = function(pp) {
-        return pp[pp.WOOD = 0] = "WOOD", pp[pp.OBSIDIAN = 1] = "OBSIDIAN", pp[pp.SPEED = 2] = "SPEED", pp
+      HY = function(YY) {
+        return YY[YY.WOOD = 0] = "WOOD", YY[YY.OBSIDIAN = 1] = "OBSIDIAN", YY[YY.SPEED = 2] = "SPEED", YY
       }({}),
-      zp = function(pp) {
-        return pp[pp.WOOD = 0] = "WOOD", pp[pp.IRON = 1] = "IRON", pp[pp.GOLD = 2] = "GOLD", pp[pp.DIAMOND = 3] = "DIAMOND", pp
+      vY = function(YY) {
+        return YY[YY.WOOD = 0] = "WOOD", YY[YY.IRON = 1] = "IRON", YY[YY.GOLD = 2] = "GOLD", YY[YY.DIAMOND = 3] = "DIAMOND", YY
       }({}),
-      Op = function(pp) {
-        return pp[pp.YELLOW = 0] = "YELLOW", pp[pp.WHITE = 1] = "WHITE", pp[pp.RED = 2] = "RED", pp[pp.PURPLE = 3] = "PURPLE", pp[pp.PINK = 4] = "PINK", pp[pp.ORANGE = 5] = "ORANGE", pp[pp.MAGENTA = 6] = "MAGENTA", pp[pp.LIME = 7] = "LIME", pp[pp.LIGHT_GRAY = 8] = "LIGHT_GRAY", pp[pp.LIGHT_BLUE = 9] = "LIGHT_BLUE", pp[pp.GREEN = 10] = "GREEN", pp[pp.GRAY = 11] = "GRAY", pp[pp.CYAN = 12] = "CYAN", pp[pp.BROWN = 13] = "BROWN", pp[pp.BLUE = 14] = "BLUE", pp[pp.BLACK = 15] = "BLACK", pp
+      qY = function(YY) {
+        return YY[YY.YELLOW = 0] = "YELLOW", YY[YY.WHITE = 1] = "WHITE", YY[YY.RED = 2] = "RED", YY[YY.PURPLE = 3] = "PURPLE", YY[YY.PINK = 4] = "PINK", YY[YY.ORANGE = 5] = "ORANGE", YY[YY.MAGENTA = 6] = "MAGENTA", YY[YY.LIME = 7] = "LIME", YY[YY.LIGHT_GRAY = 8] = "LIGHT_GRAY", YY[YY.LIGHT_BLUE = 9] = "LIGHT_BLUE", YY[YY.GREEN = 10] = "GREEN", YY[YY.GRAY = 11] = "GRAY", YY[YY.CYAN = 12] = "CYAN", YY[YY.BROWN = 13] = "BROWN", YY[YY.BLUE = 14] = "BLUE", YY[YY.BLACK = 15] = "BLACK", YY
       }({}),
-      Dp = function(pp) {
-        return pp[pp.ROTATION_1 = 0] = "ROTATION_1", pp[pp.ROTATION_2 = 1] = "ROTATION_2", pp[pp.ROTATION_3 = 2] = "ROTATION_3", pp[pp.ROTATION_4 = 3] = "ROTATION_4", pp
+      BY = function(YY) {
+        return YY[YY.ROTATION_1 = 0] = "ROTATION_1", YY[YY.ROTATION_2 = 1] = "ROTATION_2", YY[YY.ROTATION_3 = 2] = "ROTATION_3", YY[YY.ROTATION_4 = 3] = "ROTATION_4", YY
       }({}),
-      ap = function(pp) {
-        return pp[pp.KART = 0] = "KART", pp[pp.OFF_ROADER = 1] = "OFF_ROADER", pp[pp.CAR = 2] = "CAR", pp[pp.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", pp[pp.ARMORED_CAR = 4] = "ARMORED_CAR", pp[pp.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", pp[pp.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", pp[pp.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", pp
+      VY = function(YY) {
+        return YY[YY.KART = 0] = "KART", YY[YY.OFF_ROADER = 1] = "OFF_ROADER", YY[YY.CAR = 2] = "CAR", YY[YY.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", YY[YY.ARMORED_CAR = 4] = "ARMORED_CAR", YY[YY.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", YY[YY.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", YY[YY.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", YY
       }({});
-    Zp.DEFAULT, Zp.BOAT, Tp.SPEED, Zp.GLIDER, zp.DIAMOND, Zp.BALLOON, Op.BLACK, Zp.SLEEPING, Dp.ROTATION_4, Zp.RIDING_MOB, Zp.CAR, ap.MOONSTONE_MINING_DRILL, Zp.HOVERCRAFT;
-    let Bp = function(pp) {
-      return pp[pp.NORMAL = 0] = "NORMAL", pp[pp.GLIDING = 1] = "GLIDING", pp[pp.FLOATING = 2] = "FLOATING", pp
+    lY.DEFAULT, lY.BOAT, HY.SPEED, lY.GLIDER, vY.DIAMOND, lY.BALLOON, qY.BLACK, lY.SLEEPING, BY.ROTATION_4, lY.RIDING_MOB, lY.CAR, VY.MOONSTONE_MINING_DRILL, lY.HOVERCRAFT;
+    let yY = function(YY) {
+      return YY[YY.NORMAL = 0] = "NORMAL", YY[YY.GLIDING = 1] = "GLIDING", YY[YY.FLOATING = 2] = "FLOATING", YY
     }({})
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

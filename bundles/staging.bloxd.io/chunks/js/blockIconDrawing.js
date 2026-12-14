@@ -1,311 +1,311 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  65160: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      drawBlockIcon: () => dp,
-      drawBlockIconUrl: () => Vp,
-      getDrawnBlockIcon: () => rp,
-      resetBlockIconDrawingForTests: () => Cp
+  65448: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      drawBlockIcon: () => DY,
+      drawBlockIconUrl: () => GY,
+      getDrawnBlockIcon: () => eY,
+      resetBlockIconDrawingForTests: () => FY
     });
-    var Zp = gp(54998);
-    const Tp = {
+    var lY = bY(55183);
+    const HY = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      zp = {
+      vY = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      Op = {
+      qY = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const Dp = 1e-6;
+    const BY = 1e-6;
 
-    function ap(pp, op, gp, Zp) {
+    function VY(YY, QY, bY, lY) {
       let {
-        origin: Tp,
-        across: zp,
-        down: Op,
-        texture: ap,
-        rect: [Bp, Ip, lp, bp],
-        shade: jp
-      } = Zp;
-      const qp = zp.x * Op.y - zp.y * Op.x;
-      if (Math.abs(qp) < 1e-9) return;
-      const Cp = [Tp.x, Tp.x + zp.x, Tp.x + Op.x, Tp.x + zp.x + Op.x],
-        ip = [Tp.y, Tp.y + zp.y, Tp.y + Op.y, Tp.y + zp.y + Op.y],
-        Up = Math.max(0, Math.floor(Math.min(...Cp))),
-        rp = Math.min(gp - 1, Math.ceil(Math.max(...Cp))),
-        dp = Math.max(0, Math.floor(Math.min(...ip))),
-        Vp = Math.min(gp - 1, Math.ceil(Math.max(...ip)));
-      for (let vp = dp; vp <= Vp; vp++)
-        for (let Zp = Up; Zp <= rp; Zp++) {
-          const Cp = Zp + .5 - Tp.x,
-            ip = vp + .5 - Tp.y,
-            Up = (Cp * Op.y - ip * Op.x) / qp,
-            rp = (zp.x * ip - zp.y * Cp) / qp;
-          if (Up < -Dp || Up > 1 + Dp || rp < -Dp || rp > 1 + Dp) continue;
-          const dp = vp * gp + Zp;
-          op[dp] = 1;
-          const Vp = Bp + Math.min(Math.max(Up, 0), 1) * (lp - Bp),
-            Sp = Ip + Math.min(Math.max(rp, 0), 1) * (bp - Ip),
-            Rp = Math.min(ap.width - 1, Math.floor(Vp * ap.width)),
-            Fp = 4 * (Math.min(ap.height - 1, Math.floor(Sp * ap.height)) * ap.width + Rp),
-            Ap = ap.pixels[Fp + 3] / 255;
-          if (0 === Ap) continue;
-          const yp = 4 * dp,
-            sp = pp[yp + 3] / 255 * (1 - Ap),
-            Jp = Ap + sp;
-          for (let op = 0; op < 3; op++) pp[yp + op] = (ap.pixels[Fp + op] * jp * Ap + pp[yp + op] * sp) / Jp;
-          pp[yp + 3] = 255 * Jp
+        origin: HY,
+        across: vY,
+        down: qY,
+        texture: VY,
+        rect: [yY, pY, ZY, fY],
+        shade: CY
+      } = lY;
+      const oY = vY.x * qY.y - vY.y * qY.x;
+      if (Math.abs(oY) < 1e-9) return;
+      const FY = [HY.x, HY.x + vY.x, HY.x + qY.x, HY.x + vY.x + qY.x],
+        xY = [HY.y, HY.y + vY.y, HY.y + qY.y, HY.y + vY.y + qY.y],
+        KY = Math.max(0, Math.floor(Math.min(...FY))),
+        eY = Math.min(bY - 1, Math.ceil(Math.max(...FY))),
+        DY = Math.max(0, Math.floor(Math.min(...xY))),
+        GY = Math.min(bY - 1, Math.ceil(Math.max(...xY)));
+      for (let AY = DY; AY <= GY; AY++)
+        for (let lY = KY; lY <= eY; lY++) {
+          const FY = lY + .5 - HY.x,
+            xY = AY + .5 - HY.y,
+            KY = (FY * qY.y - xY * qY.x) / oY,
+            eY = (vY.x * xY - vY.y * FY) / oY;
+          if (KY < -BY || KY > 1 + BY || eY < -BY || eY > 1 + BY) continue;
+          const DY = AY * bY + lY;
+          QY[DY] = 1;
+          const GY = yY + Math.min(Math.max(KY, 0), 1) * (ZY - yY),
+            LY = pY + Math.min(Math.max(eY, 0), 1) * (fY - pY),
+            mY = Math.min(VY.width - 1, Math.floor(GY * VY.width)),
+            PY = 4 * (Math.min(VY.height - 1, Math.floor(LY * VY.height)) * VY.width + mY),
+            rY = VY.pixels[PY + 3] / 255;
+          if (0 === rY) continue;
+          const jY = 4 * DY,
+            cY = YY[jY + 3] / 255 * (1 - rY),
+            hY = rY + cY;
+          for (let QY = 0; QY < 3; QY++) YY[jY + QY] = (VY.pixels[PY + QY] * CY * rY + YY[jY + QY] * cY) / hY;
+          YY[jY + 3] = 255 * hY
         }
     }
-    var Bp = gp(43249),
-      Ip = gp(37772);
-    const lp = new Map,
-      bp = new Map,
-      jp = new Map,
-      qp = new Map;
+    var yY = bY(43500),
+      pY = bY(37969);
+    const ZY = new Map,
+      fY = new Map,
+      CY = new Map,
+      oY = new Map;
 
-    function Cp() {
-      lp.clear(), bp.clear(), jp.clear(), qp.clear()
+    function FY() {
+      ZY.clear(), fY.clear(), CY.clear(), oY.clear()
     }
 
-    function ip(pp, op, gp) {
-      return `${op}|${gp}|${pp}`
+    function xY(YY, QY, bY) {
+      return `${QY}|${bY}|${YY}`
     }
 
-    function Up(pp, op, gp) {
-      let Zp = pp.get(op);
-      return void 0 === Zp && (Zp = gp().catch((gp => {
-        throw pp.delete(op), gp
-      })), pp.set(op, Zp)), Zp
+    function KY(YY, QY, bY) {
+      let lY = YY.get(QY);
+      return void 0 === lY && (lY = bY().catch((bY => {
+        throw YY.delete(QY), bY
+      })), YY.set(QY, lY)), lY
     }
 
-    function rp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return bp.get(ip(pp, op, gp))
+    function eY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return fY.get(xY(YY, QY, bY))
     }
 
-    function dp(pp, op, gp, Zp) {
-      const Tp = ip(pp, op, gp);
-      return Up(lp, Tp, (async () => {
-        const zp = await vp(Zp(pp), op, gp);
-        return bp.set(Tp, zp), zp
+    function DY(YY, QY, bY, lY) {
+      const HY = xY(YY, QY, bY);
+      return KY(ZY, HY, (async () => {
+        const vY = await AY(lY(YY), QY, bY);
+        return fY.set(HY, vY), vY
       }))
     }
 
-    function Vp(pp, op, gp, Zp) {
-      return Up(jp, ip(pp, op, gp), (async () => {
-        const Tp = Zp(pp),
-          zp = await (0, Bp.d)(Tp, op, gp);
-        if (null !== zp) return zp;
-        const Op = await vp(Tp, op, gp);
-        return (0, Ip.n)("encodeMs", (() => Op.toDataURL()))
+    function GY(YY, QY, bY, lY) {
+      return KY(CY, xY(YY, QY, bY), (async () => {
+        const HY = lY(YY),
+          vY = await (0, yY.d)(HY, QY, bY);
+        if (null !== vY) return vY;
+        const qY = await AY(HY, QY, bY);
+        return (0, pY.q)("encodeMs", (() => qY.toDataURL()))
       }))
     }
-    async function vp(pp, op, gp) {
+    async function AY(YY, QY, bY) {
       let {
-        top: Dp,
-        left: Bp,
-        right: lp,
-        itemType: bp
-      } = pp;
-      const [jp, qp, Cp] = await Promise.all([Sp(Dp), Sp(Bp), Sp(lp)]);
-      return (0, Ip.l)(!1), (0, Ip.n)("rasterMs", (() => {
-        const pp = function(pp, op, gp, Tp) {
-            const zp = (0, Zp.j)(gp, Tp),
-              Op = zp * Zp.d.across,
-              Dp = zp * Zp.d.down,
-              Bp = zp * Zp.d.up,
-              Ip = Math.max(...op.boxes.map((pp => pp[4]))),
-              lp = gp / 2,
-              bp = Dp + (gp - Dp - Dp - Ip * Bp) / 2,
-              jp = (pp, op, gp) => ({
-                x: lp + (pp - gp) * Op,
-                y: bp - Dp + (pp + gp) * Dp + (Ip - op) * Bp
+        top: BY,
+        left: yY,
+        right: ZY,
+        itemType: fY
+      } = YY;
+      const [CY, oY, FY] = await Promise.all([LY(BY), LY(yY), LY(ZY)]);
+      return (0, pY.l)(!1), (0, pY.q)("rasterMs", (() => {
+        const YY = function(YY, QY, bY, HY) {
+            const vY = (0, lY.e)(bY, HY),
+              qY = vY * lY.b.across,
+              BY = vY * lY.b.down,
+              yY = vY * lY.b.up,
+              pY = Math.max(...QY.boxes.map((YY => YY[4]))),
+              ZY = bY / 2,
+              fY = BY + (bY - BY - BY - pY * yY) / 2,
+              CY = (YY, QY, bY) => ({
+                x: ZY + (YY - bY) * qY,
+                y: fY - BY + (YY + bY) * BY + (pY - QY) * yY
               }),
-              qp = (pp, gp, Zp, Tp, zp, Op) => ({
-                origin: pp,
+              oY = (YY, bY, lY, HY, vY, qY) => ({
+                origin: YY,
                 across: {
-                  x: gp.x - pp.x,
-                  y: gp.y - pp.y
+                  x: bY.x - YY.x,
+                  y: bY.y - YY.y
                 },
                 down: {
-                  x: Zp.x - pp.x,
-                  y: Zp.y - pp.y
+                  x: lY.x - YY.x,
+                  y: lY.y - YY.y
                 },
-                texture: Tp,
-                rect: op.cropFaces ? zp : [0, 0, 1, 1],
-                shade: Op
+                texture: HY,
+                rect: QY.cropFaces ? vY : [0, 0, 1, 1],
+                shade: qY
               }),
-              Cp = new Uint8ClampedArray(gp * gp * 4),
-              ip = new Uint8Array(gp * gp),
-              Up = Zp.g;
-            for (const [Zp, rp, dp, Vp, vp, Sp] of op.boxes) {
-              const op = qp(jp(Vp, vp, Sp), jp(Vp, vp, dp), jp(Vp, rp, Sp), pp.right, [1 - Sp, 1 - vp, 1 - dp, 1 - rp], Up.right),
-                Tp = qp(jp(Zp, vp, Sp), jp(Vp, vp, Sp), jp(Zp, rp, Sp), pp.left, [Zp, 1 - vp, Vp, 1 - rp], Up.left),
-                zp = qp(jp(Zp, vp, dp), jp(Vp, vp, dp), jp(Zp, vp, Sp), pp.top, [Zp, dp, Vp, Sp], Up.top);
-              for (const pp of [op, Tp, zp]) ap(Cp, ip, gp, pp)
+              FY = new Uint8ClampedArray(bY * bY * 4),
+              xY = new Uint8Array(bY * bY),
+              KY = lY.d;
+            for (const [lY, eY, DY, GY, AY, LY] of QY.boxes) {
+              const QY = oY(CY(GY, AY, LY), CY(GY, AY, DY), CY(GY, eY, LY), YY.right, [1 - LY, 1 - AY, 1 - DY, 1 - eY], KY.right),
+                HY = oY(CY(lY, AY, LY), CY(GY, AY, LY), CY(lY, eY, LY), YY.left, [lY, 1 - AY, GY, 1 - eY], KY.left),
+                vY = oY(CY(lY, AY, DY), CY(GY, AY, DY), CY(lY, AY, LY), YY.top, [lY, DY, GY, LY], KY.top);
+              for (const YY of [QY, HY, vY]) VY(FY, xY, bY, YY)
             }
-            return (0, Zp.l)(Cp, gp, Tp, (pp => 1 === ip[pp])), Cp
+            return (0, lY.f)(FY, bY, HY, (YY => 1 === xY[YY])), FY
           }({
-            top: jp,
-            left: qp,
-            right: Cp
-          }, function(pp) {
-            return "SlabBlock" === pp ? zp : "StairsBlock" === pp ? Op : Tp
-          }(bp), op, gp),
-          Dp = document.createElement("canvas");
-        Dp.width = op, Dp.height = op;
-        const Bp = Dp.getContext("2d", {
+            top: CY,
+            left: oY,
+            right: FY
+          }, function(YY) {
+            return "SlabBlock" === YY ? vY : "StairsBlock" === YY ? qY : HY
+          }(fY), QY, bY),
+          BY = document.createElement("canvas");
+        BY.width = QY, BY.height = QY;
+        const yY = BY.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!Bp) throw new Error("Failed to get 2D context");
-        return Bp.putImageData(new ImageData(pp, op, op), 0, 0), Dp
+        if (!yY) throw new Error("Failed to get 2D context");
+        return yY.putImageData(new ImageData(YY, QY, QY), 0, 0), BY
       }))
     }
 
-    function Sp(pp) {
-      return Up(qp, pp, (async () => {
-        const op = await (0, Bp.k)(pp);
-        return (0, Ip.n)("textureMs", (() => {
-          const pp = document.createElement("canvas");
-          pp.width = op.width, pp.height = op.height;
-          const gp = pp.getContext("2d", {
+    function LY(YY) {
+      return KY(oY, YY, (async () => {
+        const QY = await (0, yY.g)(YY);
+        return (0, pY.q)("textureMs", (() => {
+          const YY = document.createElement("canvas");
+          YY.width = QY.width, YY.height = QY.height;
+          const bY = YY.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!gp) throw new Error("Failed to get 2D context");
-          return gp.drawImage(op, 0, 0), {
-            width: op.width,
-            height: op.height,
-            pixels: gp.getImageData(0, 0, op.width, op.height).data
+          if (!bY) throw new Error("Failed to get 2D context");
+          return bY.drawImage(QY, 0, 0), {
+            width: QY.width,
+            height: QY.height,
+            pixels: bY.getImageData(0, 0, QY.width, QY.height).data
           }
         }))
       }))
     }
   },
-  54998: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp,
-      g: () => ap,
-      j: () => Op,
-      l: () => bp,
-      p: () => Bp
+  55183: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY,
+      d: () => VY,
+      e: () => qY,
+      f: () => fY,
+      j: () => yY
     });
-    const Zp = {
+    const lY = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      Tp = .6,
-      zp = {
-        width: 2 * Zp.across,
-        height: 2 * Zp.down + Zp.up
+      HY = .6,
+      vY = {
+        width: 2 * lY.across,
+        height: 2 * lY.down + lY.up
       };
 
-    function Op(pp, op) {
-      const gp = op > 0 ? op + 1 : 0,
-        Op = pp * Tp - op / Zp.across;
-      return Math.max(0, Math.min(Op, (pp - 2 * gp) / zp.height))
+    function qY(YY, QY) {
+      const bY = QY > 0 ? QY + 1 : 0,
+        qY = YY * HY - QY / lY.across;
+      return Math.max(0, Math.min(qY, (YY - 2 * bY) / vY.height))
     }
-    const Dp = [15, 15, 15],
-      ap = {
+    const BY = [15, 15, 15],
+      VY = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function Bp(pp, op, gp, Zp) {
+    function yY(YY, QY, bY, lY) {
       const {
-        vertices: Tp,
-        uvs: Dp,
-        indices: ap,
-        shades: Bp
-      } = pp, Ip = function(pp, op) {
-        const gp = Op(pp, op),
-          Zp = zp.width * gp,
-          Tp = zp.height * gp;
+        vertices: HY,
+        uvs: BY,
+        indices: VY,
+        shades: yY
+      } = YY, pY = function(YY, QY) {
+        const bY = qY(YY, QY),
+          lY = vY.width * bY,
+          HY = vY.height * bY;
         return {
-          left: (pp - Zp) / 2,
-          top: (pp - Tp) / 2,
-          width: Zp,
-          height: Tp
+          left: (YY - lY) / 2,
+          top: (YY - HY) / 2,
+          width: lY,
+          height: HY
         }
-      }(gp, Zp), lp = new Float32Array(Tp.length);
-      for (let zp = 0; zp < Tp.length; zp += 3) lp[zp] = Ip.left + Tp[zp] * Ip.width, lp[zp + 1] = Ip.top + Tp[zp + 1] * Ip.height, lp[zp + 2] = Tp[zp + 2];
-      const jp = new Float32Array(gp * gp).fill(-1 / 0),
-        qp = new Uint8ClampedArray(gp * gp * 4),
-        Cp = 255 * pp.alphaCutoff;
-      for (let zp = 0; zp < ap.length; zp += 3) {
-        const [pp, Zp, Tp] = [ap[zp], ap[zp + 1], ap[zp + 2]], [Op, Ip, bp] = [3 * pp, 3 * Zp, 3 * Tp], [ip, Up, rp, dp, Vp, vp] = [lp[Op], lp[Op + 1], lp[Ip], lp[Ip + 1], lp[bp], lp[bp + 1]], Sp = (rp - ip) * (vp - Up) - (Vp - ip) * (dp - Up);
-        if (Math.abs(Sp) < 1e-9) continue;
-        const Rp = Bp[zp / 3],
-          [Fp, Ap, yp, sp, Jp, Lp] = [Dp[2 * pp], Dp[2 * pp + 1], Dp[2 * Zp], Dp[2 * Zp + 1], Dp[2 * Tp], Dp[2 * Tp + 1]],
-          kp = Math.max(0, Math.floor(Math.min(ip, rp, Vp))),
-          Mp = Math.min(gp - 1, Math.ceil(Math.max(ip, rp, Vp))),
-          np = Math.max(0, Math.floor(Math.min(Up, dp, vp))),
-          Xp = Math.min(gp - 1, Math.ceil(Math.max(Up, dp, vp)));
-        for (let zp = np; zp <= Xp; zp++)
-          for (let pp = kp; pp <= Mp; pp++) {
-            const [Zp, Tp] = [pp + .5, zp + .5], Dp = ((Zp - ip) * (vp - Up) - (Vp - ip) * (Tp - Up)) / Sp, ap = ((rp - ip) * (Tp - Up) - (Zp - ip) * (dp - Up)) / Sp, Bp = 1 - Dp - ap;
-            if (Bp < 0 || Dp < 0 || ap < 0) continue;
-            const kp = Bp * lp[Op + 2] + Dp * lp[Ip + 2] + ap * lp[bp + 2],
-              Mp = zp * gp + pp;
-            if (kp <= jp[Mp]) continue;
-            const np = Math.max(0, Math.min(op.width - 1, Math.floor((Bp * Fp + Dp * yp + ap * Jp) * op.width))),
-              Xp = 4 * (Math.max(0, Math.min(op.height - 1, Math.floor((Bp * Ap + Dp * sp + ap * Lp) * op.height))) * op.width + np);
-            op.pixels[Xp + 3] < Cp || (jp[Mp] = kp, qp[4 * Mp] = op.pixels[Xp] * Rp, qp[4 * Mp + 1] = op.pixels[Xp + 1] * Rp, qp[4 * Mp + 2] = op.pixels[Xp + 2] * Rp, qp[4 * Mp + 3] = 255)
+      }(bY, lY), ZY = new Float32Array(HY.length);
+      for (let vY = 0; vY < HY.length; vY += 3) ZY[vY] = pY.left + HY[vY] * pY.width, ZY[vY + 1] = pY.top + HY[vY + 1] * pY.height, ZY[vY + 2] = HY[vY + 2];
+      const CY = new Float32Array(bY * bY).fill(-1 / 0),
+        oY = new Uint8ClampedArray(bY * bY * 4),
+        FY = 255 * YY.alphaCutoff;
+      for (let vY = 0; vY < VY.length; vY += 3) {
+        const [YY, lY, HY] = [VY[vY], VY[vY + 1], VY[vY + 2]], [qY, pY, fY] = [3 * YY, 3 * lY, 3 * HY], [xY, KY, eY, DY, GY, AY] = [ZY[qY], ZY[qY + 1], ZY[pY], ZY[pY + 1], ZY[fY], ZY[fY + 1]], LY = (eY - xY) * (AY - KY) - (GY - xY) * (DY - KY);
+        if (Math.abs(LY) < 1e-9) continue;
+        const mY = yY[vY / 3],
+          [PY, rY, jY, cY, hY, wY] = [BY[2 * YY], BY[2 * YY + 1], BY[2 * lY], BY[2 * lY + 1], BY[2 * HY], BY[2 * HY + 1]],
+          dY = Math.max(0, Math.floor(Math.min(xY, eY, GY))),
+          gY = Math.min(bY - 1, Math.ceil(Math.max(xY, eY, GY))),
+          zY = Math.max(0, Math.floor(Math.min(KY, DY, AY))),
+          iY = Math.min(bY - 1, Math.ceil(Math.max(KY, DY, AY)));
+        for (let vY = zY; vY <= iY; vY++)
+          for (let YY = dY; YY <= gY; YY++) {
+            const [lY, HY] = [YY + .5, vY + .5], BY = ((lY - xY) * (AY - KY) - (GY - xY) * (HY - KY)) / LY, VY = ((eY - xY) * (HY - KY) - (lY - xY) * (DY - KY)) / LY, yY = 1 - BY - VY;
+            if (yY < 0 || BY < 0 || VY < 0) continue;
+            const dY = yY * ZY[qY + 2] + BY * ZY[pY + 2] + VY * ZY[fY + 2],
+              gY = vY * bY + YY;
+            if (dY <= CY[gY]) continue;
+            const zY = Math.max(0, Math.min(QY.width - 1, Math.floor((yY * PY + BY * jY + VY * hY) * QY.width))),
+              iY = 4 * (Math.max(0, Math.min(QY.height - 1, Math.floor((yY * rY + BY * cY + VY * wY) * QY.height))) * QY.width + zY);
+            QY.pixels[iY + 3] < FY || (CY[gY] = dY, oY[4 * gY] = QY.pixels[iY] * mY, oY[4 * gY + 1] = QY.pixels[iY + 1] * mY, oY[4 * gY + 2] = QY.pixels[iY + 2] * mY, oY[4 * gY + 3] = 255)
           }
       }
-      return bp(qp, gp, Zp), qp
+      return fY(oY, bY, lY), oY
     }
-    let Ip = NaN,
-      lp = new Int32Array(0);
+    let pY = NaN,
+      ZY = new Int32Array(0);
 
-    function bp(pp, op, gp) {
-      let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : op => 0 !== pp[4 * op + 3];
-      const Tp = new Uint8Array(op * op);
-      for (let Dp = 0; Dp < op * op; Dp++) Tp[Dp] = Zp(Dp) ? 1 : 0;
-      const zp = (pp, gp) => pp >= 0 && gp >= 0 && pp < op && gp < op && 0 === Tp[gp * op + pp],
-        Op = new Float32Array(op * op).fill(1 / 0),
-        ap = function(pp) {
-          if (pp !== Ip) {
-            const op = Math.ceil(pp + 1),
-              gp = [];
-            for (let Zp = -op; Zp <= op; Zp++)
-              for (let Tp = -op; Tp <= op; Tp++) {
-                const op = Tp * Tp + Zp * Zp;
-                op > 0 && op < (pp + 1) ** 2 && gp.push(Tp, Zp, op)
+    function fY(YY, QY, bY) {
+      let lY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : QY => 0 !== YY[4 * QY + 3];
+      const HY = new Uint8Array(QY * QY);
+      for (let BY = 0; BY < QY * QY; BY++) HY[BY] = lY(BY) ? 1 : 0;
+      const vY = (YY, bY) => YY >= 0 && bY >= 0 && YY < QY && bY < QY && 0 === HY[bY * QY + YY],
+        qY = new Float32Array(QY * QY).fill(1 / 0),
+        VY = function(YY) {
+          if (YY !== pY) {
+            const QY = Math.ceil(YY + 1),
+              bY = [];
+            for (let lY = -QY; lY <= QY; lY++)
+              for (let HY = -QY; HY <= QY; HY++) {
+                const QY = HY * HY + lY * lY;
+                QY > 0 && QY < (YY + 1) ** 2 && bY.push(HY, lY, QY)
               }
-            Ip = pp, lp = Int32Array.from(gp)
+            pY = YY, ZY = Int32Array.from(bY)
           }
-          return lp
-        }(gp);
-      for (let Dp = 0; Dp < op; Dp++)
-        for (let pp = 0; pp < op; pp++) {
-          if (1 === Tp[Dp * op + pp] && (zp(pp - 1, Dp) || zp(pp + 1, Dp) || zp(pp, Dp - 1) || zp(pp, Dp + 1)))
-            for (let gp = 0; gp < ap.length; gp += 3) {
-              const Zp = pp + ap[gp],
-                Tp = Dp + ap[gp + 1];
-              if (Zp >= 0 && Tp >= 0 && Zp < op && Tp < op) {
-                const pp = Tp * op + Zp;
-                Op[pp] = Math.min(Op[pp], ap[gp + 2])
+          return ZY
+        }(bY);
+      for (let BY = 0; BY < QY; BY++)
+        for (let YY = 0; YY < QY; YY++) {
+          if (1 === HY[BY * QY + YY] && (vY(YY - 1, BY) || vY(YY + 1, BY) || vY(YY, BY - 1) || vY(YY, BY + 1)))
+            for (let bY = 0; bY < VY.length; bY += 3) {
+              const lY = YY + VY[bY],
+                HY = BY + VY[bY + 1];
+              if (lY >= 0 && HY >= 0 && lY < QY && HY < QY) {
+                const YY = HY * QY + lY;
+                qY[YY] = Math.min(qY[YY], VY[bY + 2])
               }
             }
         }
-      for (let Bp = 0; Bp < op * op; Bp++) 1 !== Tp[Bp] && Op[Bp] !== 1 / 0 && (pp.set(Dp, 4 * Bp), pp[4 * Bp + 3] = Math.round(255 * Math.min(1, gp + 1 - Math.sqrt(Op[Bp]))))
+      for (let yY = 0; yY < QY * QY; yY++) 1 !== HY[yY] && qY[yY] !== 1 / 0 && (YY.set(BY, 4 * yY), YY[4 * yY + 3] = Math.round(255 * Math.min(1, bY + 1 - Math.sqrt(qY[yY]))))
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

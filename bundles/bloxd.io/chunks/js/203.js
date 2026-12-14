@@ -1,473 +1,473 @@
 export const id = 203;
 export const ids = [203];
 export const modules = {
-  41491: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ip,
-      f: () => rp,
-      h: () => jp,
-      k: () => Vp,
-      m: () => bp,
-      n: () => dp,
-      q: () => Up
+  41701: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => xY,
+      g: () => eY,
+      j: () => CY,
+      n: () => GY,
+      p: () => fY,
+      t: () => DY,
+      x: () => KY
     });
-    var Zp = gp(38201),
-      Tp = gp(4273),
-      zp = gp(4281),
-      Op = gp(11654),
-      Dp = gp(1946),
-      ap = gp(41109),
-      Bp = gp(64),
-      Ip = gp(79),
-      lp = gp(1620);
+    var lY = bY(38365),
+      HY = bY(4196),
+      vY = bY(4204),
+      qY = bY(11844),
+      BY = bY(1897),
+      VY = bY(41315),
+      yY = bY(64),
+      pY = bY(84),
+      ZY = bY(1418);
 
-    function bp() {
-      var pp;
-      return (0, Dp.h)(Tp.c, (0, Tp.C)()), (0, lp.jsx)(lp.Fragment, {
-        children: null === (pp = (0, Tp.C)()) || void 0 === pp ? void 0 : pp.content
+    function fY() {
+      var YY;
+      return (0, BY.f)(HY.g, (0, HY.I)()), (0, ZY.jsx)(ZY.Fragment, {
+        children: null === (YY = (0, HY.I)()) || void 0 === YY ? void 0 : YY.content
       })
     }
 
-    function jp(pp) {
-      var op;
+    function CY(YY) {
+      var QY;
       let {
-        show: gp
-      } = pp;
-      (0, Dp.h)(Tp.c, (0, Tp.C)());
-      const ap = null === (op = (0, Tp.C)()) || void 0 === op ? void 0 : op.menu;
-      return (0, Bp.useEffect)((() => {
-        var pp;
-        gp || (null === ap || void 0 === ap || null === (pp = ap.onClose) || void 0 === pp || pp.call(ap), (0, zp.p)())
-      }), [gp, ap]), (0, Bp.useEffect)((() => gp ? (0, Op.d)(zp.y, zp.g) : void 0), [gp]), (0, lp.jsx)(Zp.e, {
-        showing: gp,
+        show: bY
+      } = YY;
+      (0, BY.f)(HY.g, (0, HY.I)());
+      const VY = null === (QY = (0, HY.I)()) || void 0 === QY ? void 0 : QY.menu;
+      return (0, yY.useEffect)((() => {
+        var YY;
+        bY || (null === VY || void 0 === VY || null === (YY = VY.onClose) || void 0 === YY || YY.call(VY), (0, vY.l)())
+      }), [bY, VY]), (0, yY.useEffect)((() => bY ? (0, qY.f)(vY.v, vY.e) : void 0), [bY]), (0, ZY.jsx)(lY.b, {
+        showing: bY,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ap || void 0 === ap ? void 0 : ap.content
+        children: null === VY || void 0 === VY ? void 0 : VY.content
       })
     }
-    const qp = new Map;
+    const oY = new Map;
 
-    function Cp(pp) {
-      let op = qp.get(pp);
-      return op || (op = new ap.d, qp.set(pp, op)), op
+    function FY(YY) {
+      let QY = oY.get(YY);
+      return QY || (QY = new VY.e, oY.set(YY, QY)), QY
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        placement: op = "bottom"
-      } = pp;
-      const gp = (0, Bp.useRef)(null);
-      return (0, Bp.useLayoutEffect)((() => Cp(op).claim(gp.current)), [op]), (0, lp.jsx)("div", {
-        ref: gp,
-        id: `clientGameHud-${op}`,
+        placement: QY = "bottom"
+      } = YY;
+      const bY = (0, yY.useRef)(null);
+      return (0, yY.useLayoutEffect)((() => FY(QY).claim(bY.current)), [QY]), (0, ZY.jsx)("div", {
+        ref: bY,
+        id: `clientGameHud-${QY}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Up(pp) {
-      return (0, ap.e)(Cp(pp))
+    function KY(YY) {
+      return (0, VY.h)(FY(YY))
     }
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        children: op,
-        placement: gp = "bottom"
-      } = pp;
-      const Zp = Up(gp);
-      return Zp ? (0, Ip.createPortal)(op, Zp) : null
+        children: QY,
+        placement: bY = "bottom"
+      } = YY;
+      const lY = KY(bY);
+      return lY ? (0, pY.createPortal)(QY, lY) : null
     }
-    const dp = new ap.d;
+    const DY = new VY.e;
 
-    function Vp() {
-      const pp = (0, ap.e)(dp);
-      return (0, lp.jsx)("div", {
+    function GY() {
+      const YY = (0, VY.h)(DY);
+      return (0, ZY.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === pp ? void 0 : {
-          "--top-hud-floor": `${pp}px`
+        style: null === YY ? void 0 : {
+          "--top-hud-floor": `${YY}px`
         },
-        children: (0, lp.jsx)(ip, {
+        children: (0, ZY.jsx)(xY, {
           placement: "topCentre"
         })
       })
     }
   },
-  38201: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp
+  38365: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    var Zp = gp(6657),
-      Tp = gp(6651);
+    var lY = bY(6691),
+      HY = bY(6673);
 
-    function zp(pp) {
+    function vY(YY) {
       let {
-        children: op,
-        showing: gp,
-        globallyUniqueKey: zp,
-        alwaysMountChildren: Op = !1,
-        doGameplayStartStopOnShow: Dp = !0,
-        keepsMovement: ap = !1
-      } = pp;
-      return (0, Tp.d)(!0, gp, zp, ap), (0, Zp.e)(Dp, gp), gp || Op ? op : null
+        children: QY,
+        showing: bY,
+        globallyUniqueKey: vY,
+        alwaysMountChildren: qY = !1,
+        doGameplayStartStopOnShow: BY = !0,
+        keepsMovement: VY = !1
+      } = YY;
+      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
     }
   },
-  38592: (pp, op, gp) => {
-    gp.d(op, {
-      D: () => vp,
-      G: () => bp,
-      I: () => Ap,
-      d: () => rp,
-      e: () => Up,
-      i: () => Cp,
-      j: () => ip,
-      n: () => ap,
-      o: () => Bp,
-      q: () => Ip,
-      u: () => lp,
-      y: () => dp,
-      z: () => Vp
+  38720: (YY, QY, bY) => {
+    bY.d(QY, {
+      B: () => DY,
+      D: () => GY,
+      H: () => AY,
+      J: () => fY,
+      N: () => rY,
+      d: () => eY,
+      e: () => KY,
+      h: () => FY,
+      l: () => xY,
+      p: () => VY,
+      t: () => yY,
+      x: () => pY,
+      y: () => ZY
     });
-    var Zp = gp(64),
-      Tp = gp(4870),
-      zp = gp(4344),
-      Op = gp(20),
-      Dp = gp(6386);
-    const ap = 8,
-      Bp = "InGameHeaderContainer",
-      Ip = "TopRightElements",
-      lp = "TopRightAlerts";
+    var lY = bY(64),
+      HY = bY(4809),
+      vY = bY(4293),
+      qY = bY(18),
+      BY = bY(6335);
+    const VY = 8,
+      yY = "InGameHeaderContainer",
+      pY = "TopRightElements",
+      ZY = "TopRightAlerts";
 
-    function bp(pp) {
-      const [op] = (0, Tp.c)(), [gp, zp] = (0, Zp.useState)(!1);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const op = document.querySelector(`.${Bp}`),
-          gp = document.querySelector(`.${Ip}`),
-          Zp = () => {
-            const Zp = pp.getBoundingClientRect(),
-              Tp = op ? op.getBoundingClientRect().right : 0,
-              Op = gp ? gp.getBoundingClientRect().left : window.innerWidth,
-              Dp = Zp.left < Tp + ap,
-              Bp = Zp.right > Op - ap;
-            zp(Dp || Bp)
+    function fY(YY) {
+      const [QY] = (0, HY.c)(), [bY, vY] = (0, lY.useState)(!1);
+      return (0, lY.useLayoutEffect)((() => {
+        if (!YY) return;
+        const QY = document.querySelector(`.${yY}`),
+          bY = document.querySelector(`.${pY}`),
+          lY = () => {
+            const lY = YY.getBoundingClientRect(),
+              HY = QY ? QY.getBoundingClientRect().right : 0,
+              qY = bY ? bY.getBoundingClientRect().left : window.innerWidth,
+              BY = lY.left < HY + VY,
+              yY = lY.right > qY - VY;
+            vY(BY || yY)
           };
-        Zp();
-        const Tp = new ResizeObserver(Zp);
-        return Tp.observe(pp), op && Tp.observe(op), gp && Tp.observe(gp), () => {
-          Tp.disconnect()
+        lY();
+        const HY = new ResizeObserver(lY);
+        return HY.observe(YY), QY && HY.observe(QY), bY && HY.observe(bY), () => {
+          HY.disconnect()
         }
-      }), [pp, op]), gp
+      }), [YY, QY]), bY
     }
-    const jp = `.InGameUi .${Bp}`,
-      qp = [jp, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Cp = `.InGameUi .${Ip}`,
-      ip = `${Cp} .${Dp.b}`,
-      Up = "cornerPushed",
-      rp = 1e3;
+    const CY = `.InGameUi .${yY}`,
+      oY = [CY, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      FY = `.InGameUi .${pY}`,
+      xY = `${FY} .${BY.b}`,
+      KY = "cornerPushed",
+      eY = 1e3;
 
-    function dp(pp, op, gp) {
-      for (const Zp of gp) op.includes(Zp) || pp.observe(Zp);
-      for (const Zp of op) gp.includes(Zp) || pp.unobserve(Zp);
-      return gp
-    }
-
-    function Vp(pp, op) {
-      return Sp(pp).some((pp => Rp(pp, op)))
+    function DY(YY, QY, bY) {
+      for (const lY of bY) QY.includes(lY) || YY.observe(lY);
+      for (const lY of QY) bY.includes(lY) || YY.unobserve(lY);
+      return bY
     }
 
-    function vp(pp, op) {
-      return Sp(pp).some((pp => {
-        var gp;
-        return pp.getBoundingClientRect().bottom > op.top && 0 !== (null === (gp = pp.closest(`.${Dp.g}-exit`)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().height) && Rp(pp, op)
+    function GY(YY, QY) {
+      return LY(YY).some((YY => mY(YY, QY)))
+    }
+
+    function AY(YY, QY) {
+      return LY(YY).some((YY => {
+        var bY;
+        return YY.getBoundingClientRect().bottom > QY.top && 0 !== (null === (bY = YY.closest(`.${BY.f}-exit`)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().height) && mY(YY, QY)
       }))
     }
 
-    function Sp(pp) {
-      return Array.from(pp.querySelectorAll(`:scope > .${Dp.g} .NotificationToast`))
+    function LY(YY) {
+      return Array.from(YY.querySelectorAll(`:scope > .${BY.f} .NotificationToast`))
     }
 
-    function Rp(pp, op) {
-      const gp = pp.getBoundingClientRect(),
-        Zp = new DOMMatrixReadOnly(getComputedStyle(pp).transform).m41;
-      return gp.width > 0 && op.left < gp.right - Zp + ap && op.right > gp.left - Zp - ap
+    function mY(YY, QY) {
+      const bY = YY.getBoundingClientRect(),
+        lY = new DOMMatrixReadOnly(getComputedStyle(YY).transform).m41;
+      return bY.width > 0 && QY.left < bY.right - lY + VY && QY.right > bY.left - lY - VY
     }
-    const Fp = {
+    const PY = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function Ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp,
-        gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Dp, Bp] = (0, Zp.useState)(Fp), Ip = (0, Zp.useRef)(null);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const Zp = new ResizeObserver((() => {
-          Sp()
+    function rY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY,
+        bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        HY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [BY, yY] = (0, lY.useState)(PY), pY = (0, lY.useRef)(null);
+      return (0, lY.useLayoutEffect)((() => {
+        if (!YY) return;
+        const lY = new ResizeObserver((() => {
+          LY()
         }));
-        Zp.observe(pp), op && op !== pp && Zp.observe(op);
-        let Dp = [],
-          bp = null;
+        lY.observe(YY), QY && QY !== YY && lY.observe(QY);
+        let BY = [],
+          fY = null;
 
-        function Up(pp, op, gp) {
-          Bp((Zp => Zp.top === pp && Zp.bottom === op && Zp.belowToasts === gp ? Zp : {
-            top: pp,
-            bottom: op,
-            belowToasts: gp
+        function KY(YY, QY, bY) {
+          yY((lY => lY.top === YY && lY.bottom === QY && lY.belowToasts === bY ? lY : {
+            top: YY,
+            bottom: QY,
+            belowToasts: bY
           }))
         }
 
-        function vp(pp) {
-          var gp, Zp;
-          const Tp = null !== (gp = null === op || void 0 === op || null === (Zp = op.offsetParent) || void 0 === Zp ? void 0 : Zp.getBoundingClientRect().top) && void 0 !== gp ? gp : 0;
-          return Math.ceil(pp + ap / 2) - Math.round(Tp)
+        function AY(YY) {
+          var bY, lY;
+          const HY = null !== (bY = null === QY || void 0 === QY || null === (lY = QY.offsetParent) || void 0 === lY ? void 0 : lY.getBoundingClientRect().top) && void 0 !== bY ? bY : 0;
+          return Math.ceil(YY + VY / 2) - Math.round(HY)
         }
 
-        function Sp() {
-          var op;
-          const zp = pp.getBoundingClientRect(),
-            Op = Math.ceil(zp.bottom),
-            Bp = function() {
-              var pp, op;
-              const gp = qp.map((pp => document.querySelector(pp))).filter((pp => null !== pp));
-              bp = Tp ? document.querySelector(ip) : null;
-              const zp = null === (pp = bp) || void 0 === pp ? void 0 : pp.closest(Cp),
-                Op = null === (op = bp) || void 0 === op ? void 0 : op.closest(`.${lp}`);
-              return Dp = dp(Zp, Dp, bp && zp && Op ? [...gp, bp, zp, Op] : gp), gp
+        function LY() {
+          var QY;
+          const vY = YY.getBoundingClientRect(),
+            qY = Math.ceil(vY.bottom),
+            yY = function() {
+              var YY, QY;
+              const bY = oY.map((YY => document.querySelector(YY))).filter((YY => null !== YY));
+              fY = HY ? document.querySelector(xY) : null;
+              const vY = null === (YY = fY) || void 0 === YY ? void 0 : YY.closest(FY),
+                qY = null === (QY = fY) || void 0 === QY ? void 0 : QY.closest(`.${ZY}`);
+              return BY = DY(lY, BY, fY && vY && qY ? [...bY, fY, vY, qY] : bY), bY
             }(),
-            Ip = function(pp) {
-              if (!bp) return null;
-              const op = bp.getBoundingClientRect();
-              return op.height <= 0 ? null : Vp(bp, pp) ? vp(op.bottom) : null
-            }(zp),
-            rp = Bp.filter((pp => {
-              const op = pp.getBoundingClientRect();
-              return op.width > 0 && op.height > 0 && zp.left < op.right + ap && zp.right > op.left - ap
+            pY = function(YY) {
+              if (!fY) return null;
+              const QY = fY.getBoundingClientRect();
+              return QY.height <= 0 ? null : GY(fY, YY) ? AY(QY.bottom) : null
+            }(vY),
+            eY = yY.filter((YY => {
+              const QY = YY.getBoundingClientRect();
+              return QY.width > 0 && QY.height > 0 && vY.left < QY.right + VY && vY.right > QY.left - VY
             }));
-          if (0 === rp.length && !gp) return void Up(null, Op, Ip);
-          const Sp = Bp.find((pp => pp.matches(jp)));
-          Up(vp(Math.max(null !== (op = null === Sp || void 0 === Sp ? void 0 : Sp.getBoundingClientRect().bottom) && void 0 !== op ? op : 0, ...rp.map((pp => pp.getBoundingClientRect().bottom)))), Op, Ip)
+          if (0 === eY.length && !bY) return void KY(null, qY, pY);
+          const LY = yY.find((YY => YY.matches(CY)));
+          KY(AY(Math.max(null !== (QY = null === LY || void 0 === LY ? void 0 : LY.getBoundingClientRect().bottom) && void 0 !== QY ? QY : 0, ...eY.map((YY => YY.getBoundingClientRect().bottom)))), qY, pY)
         }
-        Ip.current = Sp;
-        const Rp = setInterval(Sp, rp);
-        Sp(), window.addEventListener("resize", Sp);
-        const Fp = (0, Op.f)(zp.f, Sp);
+        pY.current = LY;
+        const mY = setInterval(LY, eY);
+        LY(), window.addEventListener("resize", LY);
+        const PY = (0, qY.p)(vY.f, LY);
         return () => {
-          Ip.current = null, Zp.disconnect(), clearInterval(Rp), window.removeEventListener("resize", Sp), Fp()
+          pY.current = null, lY.disconnect(), clearInterval(mY), window.removeEventListener("resize", LY), PY()
         }
-      }), [pp, op, gp, Tp]), (0, Zp.useLayoutEffect)((() => {
-        var pp;
-        null === (pp = Ip.current) || void 0 === pp || pp.call(Ip)
-      }), [Dp.top, Dp.belowToasts]), Dp
+      }), [YY, QY, bY, HY]), (0, lY.useLayoutEffect)((() => {
+        var YY;
+        null === (YY = pY.current) || void 0 === YY || YY.call(pY)
+      }), [BY.top, BY.belowToasts]), BY
     }
   },
-  11654: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      d: () => Tp
+  11844: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY,
+      f: () => HY
     });
-    let Zp = null;
-    const Tp = function(pp) {
-        const op = {
-          cycle: pp,
+    let lY = null;
+    const HY = function(YY) {
+        const QY = {
+          cycle: YY,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zp = op, () => {
-          Zp === op && (Zp = null)
+        return lY = QY, () => {
+          lY === QY && (lY = null)
         }
       },
-      zp = () => {
-        var pp;
-        return null !== (pp = Zp) && void 0 !== pp && pp.canCycle() ? Zp.cycle : null
+      vY = () => {
+        var YY;
+        return null !== (YY = lY) && void 0 !== YY && YY.canCycle() ? lY.cycle : null
       }
   },
-  65295: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => ap,
-      f: () => Op,
-      j: () => Dp,
-      m: () => Bp,
-      n: () => lp,
-      o: () => bp,
-      r: () => Ip
+  65589: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      d: () => qY,
+      e: () => BY,
+      i: () => yY,
+      j: () => ZY,
+      m: () => fY,
+      n: () => pY
     });
-    const Zp = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Tp = [0, 1, 2, 0, 2, 3],
-      zp = [4, 5];
+    const lY = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      HY = [0, 1, 2, 0, 2, 3],
+      vY = [4, 5];
 
-    function Op(pp, op, gp, Zp, Tp) {
-      for (let Op = 0; Op < 6; Op++) zp.includes(Op) === Tp && jp(pp, op, gp, Zp, Op)
+    function qY(YY, QY, bY, lY, HY) {
+      for (let qY = 0; qY < 6; qY++) vY.includes(qY) === HY && CY(YY, QY, bY, lY, qY)
     }
 
-    function Dp(pp, op, gp, Zp) {
-      for (let Tp = 0; Tp < 6; Tp++) jp(pp, op, gp, Zp, Tp)
+    function BY(YY, QY, bY, lY) {
+      for (let HY = 0; HY < 6; HY++) CY(YY, QY, bY, lY, HY)
     }
 
-    function ap(pp, op, gp, Zp, Tp) {
-      for (let zp = 0; zp < 3; zp++) {
-        const [Op, ap] = [(zp + 1) % 3, (zp + 2) % 3];
-        for (const Bp of [-1, 1])
-          for (const Ip of [-1, 1]) {
-            const lp = [gp[0], gp[1], gp[2]];
-            lp[Op] += Bp * Zp[Op] / 2, lp[ap] += Ip * Zp[ap] / 2;
-            const bp = [Tp, Tp, Tp];
-            bp[zp] = Zp[zp] + Tp, Dp(pp, op, lp, bp)
+    function VY(YY, QY, bY, lY, HY) {
+      for (let vY = 0; vY < 3; vY++) {
+        const [qY, VY] = [(vY + 1) % 3, (vY + 2) % 3];
+        for (const yY of [-1, 1])
+          for (const pY of [-1, 1]) {
+            const ZY = [bY[0], bY[1], bY[2]];
+            ZY[qY] += yY * lY[qY] / 2, ZY[VY] += pY * lY[VY] / 2;
+            const fY = [HY, HY, HY];
+            fY[vY] = lY[vY] + HY, BY(YY, QY, ZY, fY)
           }
       }
     }
 
-    function Bp(pp, op, gp, zp, Op) {
-      for (let Dp = 0; Dp < 6; Dp++)
-        for (const ap of [0, 1]) {
-          const [Bp, Ip, lp] = [ap + 2, ap + 1, (ap + 3) % 4], bp = pp.length / 3;
-          for (const [op, Tp] of [
-              [ap, Ip],
-              [Bp, Ip],
-              [Bp, lp],
-              [ap, lp]
+    function yY(YY, QY, bY, vY, qY) {
+      for (let BY = 0; BY < 6; BY++)
+        for (const VY of [0, 1]) {
+          const [yY, pY, ZY] = [VY + 2, VY + 1, (VY + 3) % 4], fY = YY.length / 3;
+          for (const [QY, HY] of [
+              [VY, pY],
+              [yY, pY],
+              [yY, ZY],
+              [VY, ZY]
             ])
-            for (let ap = 0; ap < 3; ap++) {
-              const Bp = Zp[3 * (4 * Dp + op) + ap],
-                Ip = Zp[3 * (4 * Dp + Tp) + ap];
-              pp.push((Bp + (Ip - Bp) * Op) * zp / 2 + gp[ap])
+            for (let VY = 0; VY < 3; VY++) {
+              const yY = lY[3 * (4 * BY + QY) + VY],
+                pY = lY[3 * (4 * BY + HY) + VY];
+              YY.push((yY + (pY - yY) * qY) * vY / 2 + bY[VY])
             }
-          for (const pp of Tp) op.push(bp + pp)
+          for (const YY of HY) QY.push(fY + YY)
         }
     }
 
-    function Ip(pp, op, gp) {
-      const Zp = [op[0] - pp[0], op[1] - pp[1], op[2] - pp[2]],
-        Tp = [(pp[0] + op[0]) / 2, (pp[1] + op[1]) / 2, (pp[2] + op[2]) / 2],
-        zp = [];
-      for (let Op = 0; Op < 3; Op++) {
-        const Dp = (Op + 1) % 3,
-          ap = (Op + 2) % 3;
-        for (const Bp of [pp[Dp], op[Dp]])
-          for (const Ip of [pp[ap], op[ap]]) {
-            const pp = [0, 0, 0],
-              op = [gp, gp, gp];
-            pp[Op] = Tp[Op], op[Op] = Zp[Op] + gp, pp[Dp] = Bp, pp[ap] = Ip, zp.push([pp, op])
+    function pY(YY, QY, bY) {
+      const lY = [QY[0] - YY[0], QY[1] - YY[1], QY[2] - YY[2]],
+        HY = [(YY[0] + QY[0]) / 2, (YY[1] + QY[1]) / 2, (YY[2] + QY[2]) / 2],
+        vY = [];
+      for (let qY = 0; qY < 3; qY++) {
+        const BY = (qY + 1) % 3,
+          VY = (qY + 2) % 3;
+        for (const yY of [YY[BY], QY[BY]])
+          for (const pY of [YY[VY], QY[VY]]) {
+            const YY = [0, 0, 0],
+              QY = [bY, bY, bY];
+            YY[qY] = HY[qY], QY[qY] = lY[qY] + bY, YY[BY] = yY, YY[VY] = pY, vY.push([YY, QY])
           }
       }
-      return zp
+      return vY
     }
 
-    function lp(pp, op, gp) {
-      const Zp = op[0][0],
-        Tp = [],
-        zp = [];
-      for (const [Op, ap] of op) Dp(Tp, zp, [Op[0] - Zp[0], Op[1] - Zp[1], Op[2] - Zp[2]], ap);
-      return pp.createGameMesh({
-        positions: Tp,
-        indices: zp
-      }, gp, Zp)
+    function ZY(YY, QY, bY) {
+      const lY = QY[0][0],
+        HY = [],
+        vY = [];
+      for (const [qY, VY] of QY) BY(HY, vY, [qY[0] - lY[0], qY[1] - lY[1], qY[2] - lY[2]], VY);
+      return YY.createGameMesh({
+        positions: HY,
+        indices: vY
+      }, bY, lY)
     }
 
-    function bp(pp, op, gp, Zp) {
-      const Tp = [],
-        zp = [];
-      for (const [Op, ap, Bp, Ip, lp, bp] of op) Dp(Tp, zp, [Ip + .5, lp + .5, bp + .5], [Op, ap, Bp]);
-      return pp.createGameMesh({
-        positions: Tp,
-        indices: zp
-      }, gp, Zp)
+    function fY(YY, QY, bY, lY) {
+      const HY = [],
+        vY = [];
+      for (const [qY, VY, yY, pY, ZY, fY] of QY) BY(HY, vY, [pY + .5, ZY + .5, fY + .5], [qY, VY, yY]);
+      return YY.createGameMesh({
+        positions: HY,
+        indices: vY
+      }, bY, lY)
     }
 
-    function jp(pp, op, gp, zp, Op) {
-      let [Dp, ap, Bp] = gp, [Ip, lp, bp] = zp;
-      const jp = pp.length / 3;
-      for (let Tp = 4 * Op; Tp < 4 * Op + 4; Tp++) pp.push(Zp[3 * Tp] * Ip / 2 + Dp, Zp[3 * Tp + 1] * lp / 2 + ap, Zp[3 * Tp + 2] * bp / 2 + Bp);
-      for (const Zp of Tp) op.push(jp + Zp)
+    function CY(YY, QY, bY, vY, qY) {
+      let [BY, VY, yY] = bY, [pY, ZY, fY] = vY;
+      const CY = YY.length / 3;
+      for (let HY = 4 * qY; HY < 4 * qY + 4; HY++) YY.push(lY[3 * HY] * pY / 2 + BY, lY[3 * HY + 1] * ZY / 2 + VY, lY[3 * HY + 2] * fY / 2 + yY);
+      for (const lY of HY) QY.push(CY + lY)
     }
   },
-  65461: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp
+  65736: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => BY
     });
-    var Zp = gp(65455);
-    const Tp = 5,
-      zp = [0, 0, 0],
-      Op = {
+    var lY = bY(65734);
+    const HY = 5,
+      vY = [0, 0, 0],
+      qY = {
         x: 0,
         y: 0,
         distSq: 0
       };
 
-    function Dp(pp, op, gp, Dp, ap, Bp) {
-      let [Ip, lp, bp] = Dp;
-      const jp = (Ip + .5 - gp[0]) ** 2 + (lp - gp[1]) ** 2 + (bp + .5 - gp[2]) ** 2;
-      let qp = null;
-      jp <= Bp ** 2 && (zp[0] = Ip + .5, zp[1] = lp + ap, zp[2] = bp + .5, qp = op.projectWorldPosToViewport(zp));
-      const Cp = null !== qp && qp.x > -Tp && qp.x < 100 + Tp && qp.y > -Tp && qp.y < 100 + Tp;
-      return (0, Zp.d)(pp, !Cp), Cp ? (Op.x = qp.x, Op.y = qp.y, Op.distSq = jp, Op) : null
+    function BY(YY, QY, bY, BY, VY, yY) {
+      let [pY, ZY, fY] = BY;
+      const CY = (pY + .5 - bY[0]) ** 2 + (ZY - bY[1]) ** 2 + (fY + .5 - bY[2]) ** 2;
+      let oY = null;
+      CY <= yY ** 2 && (vY[0] = pY + .5, vY[1] = ZY + VY, vY[2] = fY + .5, oY = QY.projectWorldPosToViewport(vY));
+      const FY = null !== oY && oY.x > -HY && oY.x < 100 + HY && oY.y > -HY && oY.y < 100 + HY;
+      return (0, lY.h)(YY, !FY), FY ? (qY.x = oY.x, qY.y = oY.y, qY.distSq = CY, qY) : null
     }
   },
-  41109: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => zp
+  41315: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY,
+      h: () => vY
     });
-    var Zp = gp(64);
-    class Tp {
+    var lY = bY(64);
+    class HY {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(pp) {
-        if (pp !== this.value) {
-          this.value = pp;
-          for (const pp of this.listeners) pp()
+      set(YY) {
+        if (YY !== this.value) {
+          this.value = YY;
+          for (const YY of this.listeners) YY()
         }
       }
-      claim(pp) {
-        return this.set(pp), () => {
-          this.value === pp && this.set(null)
+      claim(YY) {
+        return this.set(YY), () => {
+          this.value === YY && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
+      subscribe(YY) {
+        return this.listeners.add(YY), () => {
+          this.listeners.delete(YY)
         }
       }
     }
 
-    function zp(pp) {
-      const [op, gp] = (0, Zp.useState)((() => pp.get()));
-      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
-        gp(pp.get())
-      })))), [pp]), op
+    function vY(YY) {
+      const [QY, bY] = (0, lY.useState)((() => YY.get()));
+      return (0, lY.useEffect)((() => (bY(YY.get()), YY.subscribe((() => {
+        bY(YY.get())
+      })))), [YY]), QY
     }
   },
-  65455: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      d: () => zp
+  65734: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      h: () => vY
     });
-    const Zp = new WeakMap;
+    const lY = new WeakMap;
 
-    function Tp(pp) {
-      let op = Zp.get(pp);
-      return op || (op = {
-        hidden: pp.hidden,
+    function HY(YY) {
+      let QY = lY.get(YY);
+      return QY || (QY = {
+        hidden: YY.hidden,
         x: NaN,
         y: NaN
-      }, Zp.set(pp, op)), op
+      }, lY.set(YY, QY)), QY
     }
 
-    function zp(pp, op) {
-      const gp = Tp(pp);
-      gp.hidden !== op && (gp.hidden = op, pp.hidden = op)
+    function vY(YY, QY) {
+      const bY = HY(YY);
+      bY.hidden !== QY && (bY.hidden = QY, YY.hidden = QY)
     }
 
-    function Op(pp, op, gp) {
-      const Zp = Tp(pp);
-      Zp.x === op && Zp.y === gp || (Zp.x = op, Zp.y = gp, pp.style.translate = `${op}vw ${gp}vh`)
+    function qY(YY, QY, bY) {
+      const lY = HY(YY);
+      lY.x === QY && lY.y === bY || (lY.x = QY, lY.y = bY, YY.style.translate = `${QY}vw ${bY}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,78 +1,78 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  42101: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      playDocsSound: () => ap
+  42366: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      playDocsSound: () => VY
     });
-    var Zp = gp(7501),
-      Tp = gp(12324),
-      zp = gp(1531),
-      Op = gp(12316);
-    const Dp = new Map;
+    var lY = bY(7544),
+      HY = bY(12515),
+      vY = bY(1521),
+      qY = bY(12510);
+    const BY = new Map;
 
-    function ap(pp, op, gp, ap, Bp) {
-      let Ip, lp = 0;
-      if (op) Ip = new Zp.Howl({
-        src: [`${zp.clientSideServerUrls.staticUrl}/sounds/music/${pp}.mp3`],
+    function VY(YY, QY, bY, VY, yY) {
+      let pY, ZY = 0;
+      if (QY) pY = new lY.Howl({
+        src: [`${vY.clientSideServerUrls.staticUrl}/sounds/music/${YY}.mp3`],
         html5: !0,
-        volume: gp
+        volume: bY
       });
       else {
-        const op = (0, Tp.u)(pp);
-        lp = op.ms / 1e3, Ip = Dp.get(pp), Ip || (Ip = new Zp.Howl({
-          src: [...op.src],
+        const QY = (0, HY.s)(YY);
+        ZY = QY.ms / 1e3, pY = BY.get(YY), pY || (pY = new lY.Howl({
+          src: [...QY.src],
           volume: 1
-        }), Dp.set(pp, Ip))
+        }), BY.set(YY, pY))
       }
-      const bp = op ? Ip.play() : Ip.play(Op.e);
-      (0, Op.h)(Ip, gp, bp), ap > 0 && Ip.seek(ap, bp);
-      const jp = () => {
-        const pp = Ip.duration();
-        return op || pp > 0 ? pp : lp
+      const fY = QY ? pY.play() : pY.play(qY.c);
+      (0, qY.d)(pY, bY, fY), VY > 0 && pY.seek(VY, fY);
+      const CY = () => {
+        const YY = pY.duration();
+        return QY || YY > 0 ? YY : ZY
       };
-      let qp = !1;
-      const Cp = pp => {
-          qp || (qp = !0, Ip.off("play", ip, bp), Ip.off("end", Up, bp), Ip.off("loaderror", dp), Ip.off("playerror", rp, bp), op && Ip.unload(), Bp.onEnd(pp))
+      let oY = !1;
+      const FY = YY => {
+          oY || (oY = !0, pY.off("play", xY, fY), pY.off("end", KY, fY), pY.off("loaderror", DY), pY.off("playerror", eY, fY), QY && pY.unload(), yY.onEnd(YY))
         },
-        ip = () => {
-          Bp.onPlay(jp())
+        xY = () => {
+          yY.onPlay(CY())
         },
-        Up = () => {
-          Cp(!1)
+        KY = () => {
+          FY(!1)
         },
-        rp = (op, gp) => {
-          console.error(`Could not play docs sound ${pp}`, gp), Cp(!0)
+        eY = (QY, bY) => {
+          console.error(`Could not play docs sound ${YY}`, bY), FY(!0)
         },
-        dp = (gp, Zp) => {
-          op || Dp.get(pp) !== Ip || (Dp.delete(pp), Ip.unload()), rp(gp, Zp)
+        DY = (bY, lY) => {
+          QY || BY.get(YY) !== pY || (BY.delete(YY), pY.unload()), eY(bY, lY)
         };
-      return Ip.on("play", ip, bp), Ip.once("end", Up, bp), Ip.once("loaderror", dp), Ip.once("playerror", rp, bp), {
+      return pY.on("play", xY, fY), pY.once("end", KY, fY), pY.once("loaderror", DY), pY.once("playerror", eY, fY), {
         pause: () => {
-          Ip.pause(bp)
+          pY.pause(fY)
         },
         resume: () => {
-          Ip.play(bp)
+          pY.play(fY)
         },
-        seek: pp => {
-          const op = jp(),
-            gp = Math.max(pp, 0);
-          Ip.seek(op > 0 ? Math.min(gp, op) : gp, bp)
+        seek: YY => {
+          const QY = CY(),
+            bY = Math.max(YY, 0);
+          pY.seek(QY > 0 ? Math.min(bY, QY) : bY, fY)
         },
-        kS: () => {
-          const pp = Ip.seek(bp);
-          return "number" === typeof pp ? Math.max(0, pp) : 0
+        PD: () => {
+          const YY = pY.seek(fY);
+          return "number" === typeof YY ? Math.max(0, YY) : 0
         },
-        getDuration: jp,
-        setVolume: pp => {
-          (0, Op.h)(Ip, pp, bp)
+        getDuration: CY,
+        setVolume: YY => {
+          (0, qY.d)(pY, YY, fY)
         },
         stop: () => {
-          qp || (Ip.stop(bp), Cp(!1))
+          oY || (pY.stop(fY), FY(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,1036 +1,1036 @@
 export const id = 138;
 export const ids = [138];
 export const modules = {
-  38531: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Wp,
-      g: () => cp,
-      j: () => wp,
-      l: () => Gp
+  38665: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => OY,
+      g: () => WY,
+      i: () => EY,
+      m: () => tY
     });
-    var Zp = gp(64),
-      Tp = gp(432),
-      zp = gp(4239),
-      Op = gp(1607),
-      Dp = gp(1954),
-      ap = gp(1875),
-      Bp = gp(1521),
-      Ip = gp(18),
-      lp = gp(1415),
-      bp = gp(38536),
-      jp = gp(38543),
-      qp = gp(38577);
-    const Cp = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var lY = bY(64),
+      HY = bY(438),
+      vY = bY(4158),
+      qY = bY(1587),
+      BY = bY(1900),
+      VY = bY(1813),
+      yY = bY(1517),
+      pY = bY(16),
+      ZY = bY(1406),
+      fY = bY(38667),
+      CY = bY(38673),
+      oY = bY(38713);
+    const FY = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function ip(pp, op) {
-      const gp = 0 === pp.kills ? null : op(1 === pp.kills && pp.finalKill ? "postMatch:potgFinalKill" : Cp[Math.min(pp.kills, Cp.length - 1)]);
-      if (0 === pp.beds) return null !== gp && void 0 !== gp ? gp : "";
-      if (null === gp) return 1 === pp.beds ? op("postMatch:potgBedBreak") : op("postMatch:potgBedBreaks", {
-        count: String(pp.beds)
+    function xY(YY, QY) {
+      const bY = 0 === YY.kills ? null : QY(1 === YY.kills && YY.finalKill ? "postMatch:potgFinalKill" : FY[Math.min(YY.kills, FY.length - 1)]);
+      if (0 === YY.beds) return null !== bY && void 0 !== bY ? bY : "";
+      if (null === bY) return 1 === YY.beds ? QY("postMatch:potgBedBreak") : QY("postMatch:potgBedBreaks", {
+        count: String(YY.beds)
       });
-      const Zp = 1 === pp.beds ? op("postMatch:potgBedBreakJoined") : op("postMatch:potgBedBreaks", {
-        count: String(pp.beds)
+      const lY = 1 === YY.beds ? QY("postMatch:potgBedBreakJoined") : QY("postMatch:potgBedBreaks", {
+        count: String(YY.beds)
       });
-      return op("postMatch:potgKillsAndBeds", {
-        kills: gp,
-        beds: Zp
+      return QY("postMatch:potgKillsAndBeds", {
+        kills: bY,
+        beds: lY
       })
     }
-    var Up = gp(38586),
-      rp = gp(1946),
-      dp = gp(38592),
-      Vp = gp(4344),
-      vp = gp(6386),
-      Sp = gp(20);
-    const Rp = "--below-hud",
-      Fp = `.InGameUi .${dp.q}`,
-      Ap = [`${Fp} .UiRequests`, `${Fp} .${vp.b}`, `body > .${vp.d}`, ".InGameUi .ChatInputWrapper"],
-      yp = [".InGameUi .Chat"],
-      sp = "data-hidden-under-hud";
+    var KY = bY(38718),
+      eY = bY(1897),
+      DY = bY(38720),
+      GY = bY(4293),
+      AY = bY(6335),
+      LY = bY(18);
+    const mY = "--below-hud",
+      PY = `.InGameUi .${DY.x}`,
+      rY = [`${PY} .UiRequests`, `${PY} .${AY.b}`, `body > .${AY.c}`, ".InGameUi .ChatInputWrapper"],
+      jY = [".InGameUi .Chat"],
+      cY = "data-hidden-under-hud";
 
-    function Jp(pp, op) {
-      (0, Zp.useLayoutEffect)((() => {
-        const gp = pp.current;
-        if (!op || null === gp) return;
-        const Zp = new ResizeObserver((() => {
-          Op()
+    function hY(YY, QY) {
+      (0, lY.useLayoutEffect)((() => {
+        const bY = YY.current;
+        if (!QY || null === bY) return;
+        const lY = new ResizeObserver((() => {
+          qY()
         }));
-        let Tp = [];
+        let HY = [];
 
-        function zp(pp) {
-          return pp.map((pp => document.querySelector(pp))).filter((pp => null !== pp))
+        function vY(YY) {
+          return YY.map((YY => document.querySelector(YY))).filter((YY => null !== YY))
         }
 
-        function Op() {
-          var pp;
-          const op = function() {
-              const pp = zp(Ap),
-                op = [...pp, ...zp(yp)];
-              for (const gp of op) Tp.includes(gp) || Zp.observe(gp);
-              for (const gp of Tp) op.includes(gp) || Zp.unobserve(gp);
-              return Tp = op, pp
+        function qY() {
+          var YY;
+          const QY = function() {
+              const YY = vY(rY),
+                QY = [...YY, ...vY(jY)];
+              for (const bY of QY) HY.includes(bY) || lY.observe(bY);
+              for (const bY of HY) QY.includes(bY) || lY.unobserve(bY);
+              return HY = QY, YY
             }(),
-            Op = gp.offsetParent;
-          if (gp.style.removeProperty(Rp), gp.removeAttribute(sp), null === Op) return;
-          const Dp = gp.getBoundingClientRect(),
-            ap = Op.getBoundingClientRect(),
-            Bp = function(pp, op, gp) {
-              const Zp = op.filter((op => op.height > 0 && op.left < pp.right && op.right > pp.left));
-              let Tp = pp.top,
-                zp = !1;
-              for (let Op = 0; Op <= Zp.length; Op++) {
-                const op = Tp + pp.height,
-                  gp = Zp.filter((pp => pp.top < op && pp.bottom + dp.n > Tp));
-                if (0 === gp.length) break;
-                Tp = Math.max(...gp.map((pp => pp.bottom + dp.n))), zp = !0
+            qY = bY.offsetParent;
+          if (bY.style.removeProperty(mY), bY.removeAttribute(cY), null === qY) return;
+          const BY = bY.getBoundingClientRect(),
+            VY = qY.getBoundingClientRect(),
+            yY = function(YY, QY, bY) {
+              const lY = QY.filter((QY => QY.height > 0 && QY.left < YY.right && QY.right > YY.left));
+              let HY = YY.top,
+                vY = !1;
+              for (let qY = 0; qY <= lY.length; qY++) {
+                const QY = HY + YY.height,
+                  bY = lY.filter((YY => YY.top < QY && YY.bottom + DY.p > HY));
+                if (0 === bY.length) break;
+                HY = Math.max(...bY.map((YY => YY.bottom + DY.p))), vY = !0
               }
-              return zp ? Math.ceil(Tp - gp.top) : null
-            }(Dp, op.map((pp => pp.getBoundingClientRect())), ap);
-          if (null === Bp) return;
-          gp.style.setProperty(Rp, `${Bp}px`);
-          const Ip = null === (pp = document.querySelector(".InGameUi .JoystickBase")) || void 0 === pp ? void 0 : pp.getBoundingClientRect(),
-            lp = ap.top + Bp;
-          (void 0 !== Ip && Ip.height > 0 && Ip.left < Dp.right && Ip.right > Dp.left && Ip.top < lp + Dp.height && Ip.bottom > lp || Bp + Dp.height > .5 * ap.height + dp.n) && gp.setAttribute(sp, "")
+              return vY ? Math.ceil(HY - bY.top) : null
+            }(BY, QY.map((YY => YY.getBoundingClientRect())), VY);
+          if (null === yY) return;
+          bY.style.setProperty(mY, `${yY}px`);
+          const pY = null === (YY = document.querySelector(".InGameUi .JoystickBase")) || void 0 === YY ? void 0 : YY.getBoundingClientRect(),
+            ZY = VY.top + yY;
+          (void 0 !== pY && pY.height > 0 && pY.left < BY.right && pY.right > BY.left && pY.top < ZY + BY.height && pY.bottom > ZY || yY + BY.height > .5 * VY.height + DY.p) && bY.setAttribute(cY, "")
         }
-        Zp.observe(gp);
-        for (const pp of document.querySelectorAll(`${Fp}, ${Fp} .${dp.u}`)) Zp.observe(pp);
-        Op();
-        const Dp = setInterval(Op, 1e3);
-        window.addEventListener("resize", Op);
-        const ap = (0, Sp.f)(Vp.f, Op);
+        lY.observe(bY);
+        for (const YY of document.querySelectorAll(`${PY}, ${PY} .${DY.y}`)) lY.observe(YY);
+        qY();
+        const BY = setInterval(qY, 1e3);
+        window.addEventListener("resize", qY);
+        const VY = (0, LY.p)(GY.f, qY);
         return () => {
-          Zp.disconnect(), clearInterval(Dp), window.removeEventListener("resize", Op), ap(), gp.style.removeProperty(Rp), gp.removeAttribute(sp)
+          lY.disconnect(), clearInterval(BY), window.removeEventListener("resize", qY), VY(), bY.style.removeProperty(mY), bY.removeAttribute(cY)
         }
-      }), [pp, op])
+      }), [YY, QY])
     }
-    gp(2564);
-    var Lp = gp(1620);
-    let kp = null;
-    const Mp = new Set;
+    bY(2512);
+    var wY = bY(1418);
+    let dY = null;
+    const gY = new Set;
 
-    function np(pp) {
-      kp = pp;
-      for (const op of Mp) op()
+    function zY(YY) {
+      dY = YY;
+      for (const QY of gY) QY()
     }
 
-    function Xp() {
-      const pp = Gp(),
-        op = function() {
-          const [pp, op] = (0, Zp.useState)(kp);
-          return (0, Zp.useEffect)((() => {
-            const pp = () => {
-              op(kp)
+    function iY() {
+      const YY = tY(),
+        QY = function() {
+          const [YY, QY] = (0, lY.useState)(dY);
+          return (0, lY.useEffect)((() => {
+            const YY = () => {
+              QY(dY)
             };
-            return Mp.add(pp), pp(), () => {
-              Mp.delete(pp)
+            return gY.add(YY), YY(), () => {
+              gY.delete(YY)
             }
-          }), []), pp
+          }), []), YY
         }(),
-        gp = (0, Up.i)(),
-        Tp = (0, bp.c)(),
+        bY = (0, KY.k)(),
+        HY = (0, fY.c)(),
         {
-          isUiHidden: zp
-        } = (0, Ip.m)(["isUiHidden"]);
-      return null === pp || op === pp.key || gp || Tp || zp ? null : pp
+          isUiHidden: vY
+        } = (0, pY.o)(["isUiHidden"]);
+      return null === YY || QY === YY.key || bY || HY || vY ? null : YY
     }
 
-    function mp() {
+    function uY() {
       const {
-        isTouchScreen: pp,
-        menuStack: op
-      } = (0, Ip.m)(["isTouchScreen", "menuStack"]);
-      return !pp && (0, lp.j)(op) && !(0, lp.m)(op, Tp.t.SHOP) && !(0, lp.m)(op, Tp.t.WORLD_CODE)
+        isTouchScreen: YY,
+        menuStack: QY
+      } = (0, pY.o)(["isTouchScreen", "menuStack"]);
+      return !YY && (0, ZY.j)(QY) && !(0, ZY.k)(QY, HY.n.SHOP) && !(0, ZY.k)(QY, HY.n.WORLD_CODE)
     }
-    const Wp = (0, Zp.memo)((function() {
-      const pp = Xp(),
-        op = mp(),
-        gp = null !== pp && !op,
-        Tp = (0, Zp.useRef)(null);
-      return Jp(Tp, gp), gp ? (0, Lp.jsx)("div", {
-        ref: Tp,
+    const OY = (0, lY.memo)((function() {
+      const YY = iY(),
+        QY = uY(),
+        bY = null !== YY && !QY,
+        HY = (0, lY.useRef)(null);
+      return hY(HY, bY), bY ? (0, wY.jsx)("div", {
+        ref: HY,
         className: "MatchReplayCardStandalone",
-        children: (0, Lp.jsx)(wp, {
-          offer: pp,
+        children: (0, wY.jsx)(EY, {
+          offer: YY,
           escHint: !0,
           close: () => {
-            np(pp.key)
+            zY(YY.key)
           }
         })
       }) : null
     }));
 
-    function cp() {
-      const pp = Xp(),
-        op = mp(),
+    function WY() {
+      const YY = iY(),
+        QY = uY(),
         {
-          crosshairGameView: gp
-        } = (0, Ip.m)(["crosshairGameView"]);
-      return null === pp || !op || gp ? null : (0, Lp.jsx)("div", {
+          crosshairGameView: bY
+        } = (0, pY.o)(["crosshairGameView"]);
+      return null === YY || !QY || bY ? null : (0, wY.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, Lp.jsx)(wp, {
-          offer: pp,
+        children: (0, wY.jsx)(EY, {
+          offer: YY,
           close: () => {
-            np(pp.key)
+            zY(YY.key)
           }
         })
       })
     }
 
-    function Gp() {
-      const pp = (0, zp.h)("matchReplay");
-      return null !== pp && (0, jp.c)(pp.key) ? null : pp
+    function tY() {
+      const YY = (0, vY.k)("matchReplay");
+      return null !== YY && (0, CY.d)(YY.key) ? null : YY
     }
 
-    function wp(pp) {
+    function EY(YY) {
       let {
-        offer: op,
-        close: gp,
-        escHint: Zp = !1
-      } = pp;
+        offer: QY,
+        close: bY,
+        escHint: lY = !1
+      } = YY;
       const {
-        t: Tp
-      } = (0, Bp.D)(), zp = (0, rp.h)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
-        isTouchScreen: lp
-      } = (0, Ip.m)(["isTouchScreen"]);
-      return (0, Lp.jsxs)(Op.b, {
+        t: HY
+      } = (0, yY.B)(), vY = (0, eY.f)("pointerLockUpdate", Boolean(document.pointerLockElement)), {
+        isTouchScreen: ZY
+      } = (0, pY.o)(["isTouchScreen"]);
+      return (0, wY.jsxs)(qY.c, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== op.play && (0, Lp.jsxs)("div", {
+        children: [null !== QY.play && (0, wY.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, Lp.jsx)("div", {
+          children: [(0, wY.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: Tp("postMatch:playOfTheGame", {
-              name: op.play.name
+            children: HY("postMatch:playOfTheGame", {
+              name: QY.play.name
             })
-          }), (0, Lp.jsx)("div", {
+          }), (0, wY.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: ip(op.play, Tp)
+            children: xY(QY.play, HY)
           })]
-        }), (0, Lp.jsxs)(Dp.f, {
+        }), (0, wY.jsxs)(BY.g, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var pp, gp;
-            (0, jp.i)(op.key, null !== (pp = null === (gp = op.play) || void 0 === gp ? void 0 : gp.playerEntityId) && void 0 !== pp ? pp : null).catch(qp.f)
+            var YY, bY;
+            (0, CY.j)(QY.key, null !== (YY = null === (bY = QY.play) || void 0 === bY ? void 0 : bY.playerEntityId) && void 0 !== YY ? YY : null).catch(oY.d)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [Zp && zp && !lp && (0, Lp.jsx)("div", {
+          children: [lY && vY && !ZY && (0, wY.jsx)("div", {
             className: "KeyboardButtonRepresentation MatchReplayCardKey",
             children: "Esc"
-          }), (0, Lp.jsx)(ap.e, {
+          }), (0, wY.jsx)(VY.e, {
             name: "play"
-          }), " ", null !== op.play ? Tp("postMatch:watch") : Tp("postMatch:watchMatch")]
-        }), void 0 !== gp && (0, Lp.jsx)(Dp.i, {
+          }), " ", null !== QY.play ? HY("postMatch:watch") : HY("postMatch:watchMatch")]
+        }), void 0 !== bY && (0, wY.jsx)(BY.j, {
           className: "MatchReplayCardClose",
-          onClick: gp,
+          onClick: bY,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  38586: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => qp,
-      g: () => Cp,
-      i: () => ap,
-      j: () => Ip,
-      l: () => jp
+  38718: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => oY,
+      g: () => FY,
+      k: () => VY,
+      o: () => pY,
+      r: () => CY
     });
-    var Zp = gp(64),
-      Tp = gp(1670),
-      zp = gp(18);
-    let Op = !1;
-    const Dp = new Tp.b;
+    var lY = bY(64),
+      HY = bY(1628),
+      vY = bY(16);
+    let qY = !1;
+    const BY = new HY.d;
 
-    function ap() {
-      const [pp, op] = (0, Zp.useState)(Op);
-      return (0, Zp.useEffect)((() => (op(Op), Dp.add(op))), []), pp
+    function VY() {
+      const [YY, QY] = (0, lY.useState)(qY);
+      return (0, lY.useEffect)((() => (QY(qY), BY.add(QY))), []), YY
     }
-    const Bp = 800;
+    const yY = 800;
 
-    function Ip(pp) {
-      return function(pp) {
-        const [op, gp] = (0, Zp.useState)((() => performance.now() >= pp));
-        return (0, Zp.useEffect)((() => {
-          const op = pp - performance.now();
-          if (op <= 0) return void gp(!0);
-          const Zp = window.setTimeout((() => {
-            gp(!0)
-          }), op);
+    function pY(YY) {
+      return function(YY) {
+        const [QY, bY] = (0, lY.useState)((() => performance.now() >= YY));
+        return (0, lY.useEffect)((() => {
+          const QY = YY - performance.now();
+          if (QY <= 0) return void bY(!0);
+          const lY = window.setTimeout((() => {
+            bY(!0)
+          }), QY);
           return () => {
-            window.clearTimeout(Zp)
+            window.clearTimeout(lY)
           }
-        }), [pp]), op
-      }(pp + Bp)
+        }), [YY]), QY
+      }(YY + yY)
     }
-    let lp = 0,
-      bp = 0;
+    let ZY = 0,
+      fY = 0;
 
-    function jp(pp) {
-      (0, Zp.useEffect)((() => {
-        if (pp) return ip(lp + 1, bp), () => {
-          ip(lp - 1, bp)
+    function CY(YY) {
+      (0, lY.useEffect)((() => {
+        if (YY) return xY(ZY + 1, fY), () => {
+          xY(ZY - 1, fY)
         }
-      }), [pp])
+      }), [YY])
     }
 
-    function qp(pp) {
-      (0, Zp.useEffect)((() => {
-        if (pp) return zp.b.set({
+    function oY(YY) {
+      (0, lY.useEffect)((() => {
+        if (YY) return vY.d.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          zp.b.set({
+          vY.d.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [pp])
+      }), [YY])
     }
 
-    function Cp(pp) {
-      (0, Zp.useEffect)((() => {
-        if (pp) return ip(lp, bp + 1), () => {
-          ip(lp, bp - 1)
+    function FY(YY) {
+      (0, lY.useEffect)((() => {
+        if (YY) return xY(ZY, fY + 1), () => {
+          xY(ZY, fY - 1)
         }
-      }), [pp])
+      }), [YY])
     }
 
-    function ip(pp, op) {
-      lp = pp, bp = op, zp.b.set({
-        isUiHiddenByPostMatch: pp > 0
+    function xY(YY, QY) {
+      ZY = YY, fY = QY, vY.d.set({
+        isUiHiddenByPostMatch: YY > 0
       });
-      const gp = pp + op > 0;
-      gp !== Op && (Op = gp, Dp.forEach((pp => {
-        pp(gp)
+      const bY = YY + QY > 0;
+      bY !== qY && (qY = bY, BY.forEach((YY => {
+        YY(bY)
       })))
     }
   },
-  38558: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp
+  38690: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => HY
     });
-    var Zp = gp(38565);
+    var lY = bY(38699);
 
-    function Tp() {
-      return (0, Zp.e)("Leave current game and play recording?")
+    function HY() {
+      return (0, lY.i)("Leave current game and play recording?")
     }
   },
-  38577: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      f: () => Dp,
-      i: () => Op
+  38713: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY,
+      d: () => BY,
+      f: () => qY
     });
-    var Zp = gp(1840),
-      Tp = gp(11990);
-    const zp = "Failed to load recording";
+    var lY = bY(1776),
+      HY = bY(12191);
+    const vY = "Failed to load recording";
 
-    function Op(pp, op, gp) {
-      var zp;
-      console.error(op), Zp.NotificationProvider.showAlertPopup({
-        title: pp,
-        subtitle: null !== (zp = (0, Tp.k)(op)) && void 0 !== zp ? zp : gp,
+    function qY(YY, QY, bY) {
+      var vY;
+      console.error(QY), lY.NotificationProvider.showAlertPopup({
+        title: YY,
+        subtitle: null !== (vY = (0, HY.l)(QY)) && void 0 !== vY ? vY : bY,
         confirmText: "OK"
       })
     }
 
-    function Dp(pp) {
-      Op(zp, pp, Tp.c.cantOpen.text)
+    function BY(YY) {
+      qY(vY, YY, HY.e.cantOpen.text)
     }
   },
-  38547: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => bp,
-      e: () => lp,
-      g: () => jp
+  38678: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => fY,
+      e: () => ZY,
+      f: () => CY
     });
-    var Zp = gp(64),
-      Tp = gp(2611),
-      zp = gp(38556),
-      Op = gp(441);
-    const Dp = "Someone";
-    class ap {
-      constructor(pp, op) {
-        this.found = pp, this.scope = op, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = pp.me, this.myTeam = null === pp.me ? void 0 : pp.teams.get(pp.me), this.subject = pp.ownRecording || "me" === op ? pp.me : null
+    var lY = bY(64),
+      HY = bY(2547),
+      vY = bY(38686),
+      qY = bY(446);
+    const BY = "Someone";
+    class VY {
+      constructor(YY, QY) {
+        this.found = YY, this.scope = QY, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = YY.me, this.myTeam = null === YY.me ? void 0 : YY.teams.get(YY.me), this.subject = YY.ownRecording || "me" === QY ? YY.me : null
       }
-      shows(pp) {
+      shows(YY) {
         const {
-          me: op,
-          myTeam: gp
-        } = this, Zp = "me" === this.scope;
-        switch (pp.kind) {
+          me: QY,
+          myTeam: bY
+        } = this, lY = "me" === this.scope;
+        switch (YY.kind) {
           case "kill":
-            return !Zp || pp.killer === op || pp.victim === op;
+            return !lY || YY.killer === QY || YY.victim === QY;
           case "death":
-            return !Zp || pp.victim === op;
+            return !lY || YY.victim === QY;
           case "bed":
-            return !Zp || pp.breaker === op || pp.team === gp;
+            return !lY || YY.breaker === QY || YY.team === bY;
           case "feed":
-            return !Zp || pp.actor === op || pp.targetId === op;
+            return !lY || YY.actor === QY || YY.targetId === QY;
           case "armour":
-            return !Zp && !this.found.ownRecording || pp.player === op;
+            return !lY && !this.found.ownRecording || YY.player === QY;
           case "upgrade":
-            return !Zp && !this.found.ownRecording || pp.team === gp
+            return !lY && !this.found.ownRecording || YY.team === bY
         }
       }
-      marker(pp) {
+      marker(YY) {
         const {
-          subject: op
-        } = this, gp = null === op ? void 0 : this.myTeam;
-        switch (pp.kind) {
+          subject: QY
+        } = this, bY = null === QY ? void 0 : this.myTeam;
+        switch (YY.kind) {
           case "kill": {
-            const gp = pp.streak > 0 ? ` \xb7 ${pp.streak} kill streak` : "",
-              Zp = `${pp.finalKill?"Final kill: ":""}${this.name(pp.killer)} eliminated ${this.name(pp.victim,"you")}${gp}`;
-            if (pp.victim === op) return {
-              Ll: pp.Ll,
+            const bY = YY.streak > 0 ? ` \xb7 ${YY.streak} kill streak` : "",
+              lY = `${YY.finalKill?"Final kill: ":""}${this.name(YY.killer)} eliminated ${this.name(YY.victim,"you")}${bY}`;
+            if (YY.victim === QY) return {
+              AZ: YY.AZ,
               icon: "skull",
               tone: "bad",
-              label: Zp
+              label: lY
             };
-            const Tp = pp.finalKill ? "star" : pp.streak > 0 ? "fire" : "swords";
+            const HY = YY.finalKill ? "star" : YY.streak > 0 ? "fire" : "swords";
             return {
-              Ll: pp.Ll,
-              icon: Tp,
-              tone: pp.killer === op ? "good" : "neutral",
-              label: Zp
+              AZ: YY.AZ,
+              icon: HY,
+              tone: YY.killer === QY ? "good" : "neutral",
+              label: lY
             }
           }
           case "death":
             return {
-              Ll: pp.Ll, icon: "skull", tone: pp.victim === op ? "bad" : "neutral", label: `${this.name(pp.victim)} died`
+              AZ: YY.AZ, icon: "skull", tone: YY.victim === QY ? "bad" : "neutral", label: `${this.name(YY.victim)} died`
             };
           case "bed": {
-            var Zp;
-            const Tp = null === pp.breaker ? null !== (Zp = pp.breakerName) && void 0 !== Zp ? Zp : "Something" : this.name(pp.breaker),
-              zp = pp.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,Op.L)(pp.team)} bed`,
-              Dp = pp.team === gp ? "bad" : pp.breaker === op && null !== op ? "good" : "neutral";
+            var lY;
+            const HY = null === YY.breaker ? null !== (lY = YY.breakerName) && void 0 !== lY ? lY : "Something" : this.name(YY.breaker),
+              vY = YY.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,qY.J)(YY.team)} bed`,
+              BY = YY.team === bY ? "bad" : YY.breaker === QY && null !== QY ? "good" : "neutral";
             return {
-              Ll: pp.Ll,
+              AZ: YY.AZ,
               icon: "hammer",
-              tone: Dp,
-              label: `${Tp} broke ${zp}`
+              tone: BY,
+              label: `${HY} broke ${vY}`
             }
           }
           case "feed": {
-            const op = null === pp.targetId ? pp.targetName : this.name(pp.targetId, "you"),
-              gp = null === op ? "" : ` \u2192 ${op}`,
-              Zp = "" === pp.withItem ? "" : ` (${pp.withItem})`;
+            const QY = null === YY.targetId ? YY.targetName : this.name(YY.targetId, "you"),
+              bY = null === QY ? "" : ` \u2192 ${QY}`,
+              lY = "" === YY.withItem ? "" : ` (${YY.withItem})`;
             return {
-              Ll: pp.Ll,
+              AZ: YY.AZ,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(pp.actor)}${gp}${Zp}`
+              label: `${this.name(YY.actor)}${bY}${lY}`
             }
           }
           case "armour":
             return {
-              Ll: pp.Ll, icon: "shield", tone: pp.player === op ? "good" : "neutral", label: `${this.name(pp.player)} got ${pp.material} armour`
+              AZ: YY.AZ, icon: "shield", tone: YY.player === QY ? "good" : "neutral", label: `${this.name(YY.player)} got ${YY.material} armour`
             };
           case "upgrade": {
-            const op = pp.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,Op.L)(pp.team)} team`;
+            const QY = YY.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,qY.J)(YY.team)} team`;
             return {
-              Ll: pp.Ll,
+              AZ: YY.AZ,
               icon: "angles-up",
-              tone: pp.team === gp ? "good" : "neutral",
-              label: `${op} upgraded armour to ${pp.tier}`
+              tone: YY.team === bY ? "good" : "neutral",
+              label: `${QY} upgraded armour to ${YY.tier}`
             }
           }
         }
       }
-      name(pp) {
-        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return pp === this.me && this.found.ownRecording ? op : this.found.names.get(pp) || Dp
+      name(YY) {
+        let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return YY === this.me && this.found.ownRecording ? QY : this.found.names.get(YY) || BY
       }
     }
-    var Bp = gp(1670);
-    const Ip = new class {
-      constructor(pp, op, gp) {
-        this.scan = pp, this.replayId = op, this.playbackMark = gp, this.listeners = new Bp.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var yY = bY(1628);
+    const pY = new class {
+      constructor(YY, QY, bY) {
+        this.scan = YY, this.replayId = QY, this.playbackMark = bY, this.listeners = new yY.d, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(pp, op) {
-        var gp, Zp;
-        const Tp = ++this.opens;
-        this.opening.add(Tp), this.crop = null;
-        const zp = this.startScan(pp, Tp);
+      async open(YY, QY) {
+        var bY, lY;
+        const HY = ++this.opens;
+        this.opening.add(HY), this.crop = null;
+        const vY = this.startScan(YY, HY);
         try {
-          await op()
-        } catch (Bp) {
-          var Op;
-          throw this.opening.delete(Tp), null === (Op = this.scanning.get(Tp)) || void 0 === Op || Op.abort(), this.showSettled(), Bp
+          await QY()
+        } catch (yY) {
+          var qY;
+          throw this.opening.delete(HY), null === (qY = this.scanning.get(HY)) || void 0 === qY || qY.abort(), this.showSettled(), yY
         }
-        this.opening.delete(Tp);
-        const Dp = this.replayId(),
-          ap = this.playbackMark();
-        null !== Dp && Tp > (null !== (gp = null === (Zp = this.settled) || void 0 === Zp ? void 0 : Zp.open) && void 0 !== gp ? gp : this.shownOpen) && (this.settled = {
-          open: Tp,
-          replayId: Dp,
-          scan: zp,
-          openedMark: ap
+        this.opening.delete(HY);
+        const BY = this.replayId(),
+          VY = this.playbackMark();
+        null !== BY && HY > (null !== (bY = null === (lY = this.settled) || void 0 === lY ? void 0 : lY.open) && void 0 !== bY ? bY : this.shownOpen) && (this.settled = {
+          open: HY,
+          replayId: BY,
+          scan: vY,
+          openedMark: VY
         }), this.showSettled()
       }
-      noteCrop(pp, op, gp) {
-        var Zp;
-        const Tp = (null === (Zp = this.shown) || void 0 === Zp ? void 0 : Zp.replayId) === pp ? this.shown : null;
-        this.crop = Tp && {
-          fromId: pp,
-          scan: Tp.scan,
-          crops: [...Tp.crops, {
-            start: op,
-            end: gp
+      noteCrop(YY, QY, bY) {
+        var lY;
+        const HY = (null === (lY = this.shown) || void 0 === lY ? void 0 : lY.replayId) === YY ? this.shown : null;
+        this.crop = HY && {
+          fromId: YY,
+          scan: HY.scan,
+          crops: [...HY.crops, {
+            start: QY,
+            end: bY
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(pp) {
+      noteReplayId(YY) {
         const {
-          crop: op
+          crop: QY
         } = this;
-        null !== op && null !== pp && pp !== op.fromId && (this.crop = null, this.show(pp, op.scan, op.crops, null))
+        null !== QY && null !== YY && YY !== QY.fromId && (this.crop = null, this.show(YY, QY.scan, QY.crops, null))
       }
-      momentsFor(pp) {
-        return null !== this.shown && this.shown.replayId === pp ? this.shown.moments : null
+      momentsFor(YY) {
+        return null !== this.shown && this.shown.replayId === YY ? this.shown.moments : null
       }
-      scopeFor(pp) {
-        return null !== this.shown && this.shown.replayId === pp ? this.shown.scan.scope : null
+      scopeFor(YY) {
+        return null !== this.shown && this.shown.replayId === YY ? this.shown.scan.scope : null
       }
-      openedMarkFor(pp) {
-        return null !== this.shown && this.shown.replayId === pp ? this.shown.openedMark : null
+      openedMarkFor(YY) {
+        return null !== this.shown && this.shown.replayId === YY ? this.shown.openedMark : null
       }
-      chooseScope(pp, op) {
-        var gp;
-        (null === (gp = this.shown) || void 0 === gp ? void 0 : gp.replayId) === pp && (this.shown.scan.scope = op, this.changed())
+      chooseScope(YY, QY) {
+        var bY;
+        (null === (bY = this.shown) || void 0 === bY ? void 0 : bY.replayId) === YY && (this.shown.scan.scope = QY, this.changed())
       }
-      subscribe(pp) {
-        return this.listeners.add(pp)
+      subscribe(YY) {
+        return this.listeners.add(YY)
       }
-      startScan(pp, op) {
-        const gp = {
+      startScan(YY, QY) {
+        const bY = {
             found: null,
             scope: null
           },
-          Zp = new AbortController;
-        return this.scanning.set(op, Zp), this.scan(pp, Zp.signal).then((pp => {
-          var op;
-          gp.found = pp, (null === (op = this.shown) || void 0 === op ? void 0 : op.scan) === gp && this.show(this.shown.replayId, gp, this.shown.crops, this.shown.openedMark)
-        }), (pp => {
-          console.error(pp)
+          lY = new AbortController;
+        return this.scanning.set(QY, lY), this.scan(YY, lY.signal).then((YY => {
+          var QY;
+          bY.found = YY, (null === (QY = this.shown) || void 0 === QY ? void 0 : QY.scan) === bY && this.show(this.shown.replayId, bY, this.shown.crops, this.shown.openedMark)
+        }), (YY => {
+          console.error(YY)
         })).finally((() => {
-          this.scanning.delete(op)
-        })), gp
+          this.scanning.delete(QY)
+        })), bY
       }
       showSettled() {
         const {
-          settled: pp
+          settled: YY
         } = this;
-        if (null !== pp && ![...this.opening].some((op => op > pp.open)) && (this.settled = null, this.replayId() === pp.replayId)) {
-          for (const [op, gp] of this.scanning) op < pp.open && gp.abort();
-          this.shownOpen = pp.open, this.show(pp.replayId, pp.scan, [], pp.openedMark)
+        if (null !== YY && ![...this.opening].some((QY => QY > YY.open)) && (this.settled = null, this.replayId() === YY.replayId)) {
+          for (const [QY, bY] of this.scanning) QY < YY.open && bY.abort();
+          this.shownOpen = YY.open, this.show(YY.replayId, YY.scan, [], YY.openedMark)
         }
       }
-      show(pp, op, gp, Zp) {
-        const Tp = op.found && gp.reduce(((pp, op) => function(pp, op, gp) {
-          const Zp = pp.moments.filter((pp => pp.Ll >= op && pp.Ll <= gp)).map((pp => ({
-            ...pp,
-            Ll: pp.Ll - op
+      show(YY, QY, bY, lY) {
+        const HY = QY.found && bY.reduce(((YY, QY) => function(YY, QY, bY) {
+          const lY = YY.moments.filter((YY => YY.AZ >= QY && YY.AZ <= bY)).map((YY => ({
+            ...YY,
+            AZ: YY.AZ - QY
           })));
           return {
-            ...pp,
-            moments: Zp
+            ...YY,
+            moments: lY
           }
-        }(pp, op.start, op.end)), op.found);
+        }(YY, QY.start, QY.end)), QY.found);
         this.shown = {
-          replayId: pp,
-          scan: op,
-          crops: gp,
-          moments: Tp,
-          openedMark: Zp
+          replayId: YY,
+          scan: QY,
+          crops: bY,
+          moments: HY,
+          openedMark: lY
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((pp => {
-          pp()
+        this.listeners.forEach((YY => {
+          YY()
         }))
       }
-    }((async function(pp, op) {
-      var Zp;
-      if (pp.byteLength > (null !== (Zp = (0, zp.d)().maxBytes) && void 0 !== Zp ? Zp : 1 / 0)) return null;
-      const Tp = pp.slice(),
-        Op = await gp.e(289).then((() => gp(44581)));
-      if (op.aborted) return null;
-      const Dp = new Op.default;
-      return new Promise(((pp, gp) => {
-        op.addEventListener("abort", (() => {
-          Dp.terminate(), pp(null)
-        })), Dp.onmessage = op => {
-          Dp.terminate(), pp(op.data)
-        }, Dp.onerror = pp => {
-          Dp.terminate(), gp(new Error(`Reading the replay's moments failed: ${pp.message}`))
-        }, Dp.postMessage(Tp, [Tp.buffer])
+    }((async function(YY, QY) {
+      var lY;
+      if (YY.byteLength > (null !== (lY = (0, vY.e)().maxBytes) && void 0 !== lY ? lY : 1 / 0)) return null;
+      const HY = YY.slice(),
+        qY = await bY.e(289).then((() => bY(44818)));
+      if (QY.aborted) return null;
+      const BY = new qY.default;
+      return new Promise(((YY, bY) => {
+        QY.addEventListener("abort", (() => {
+          BY.terminate(), YY(null)
+        })), BY.onmessage = QY => {
+          BY.terminate(), YY(QY.data)
+        }, BY.onerror = YY => {
+          BY.terminate(), bY(new Error(`Reading the replay's moments failed: ${YY.message}`))
+        }, BY.postMessage(HY, [HY.buffer])
       }))
     }), (() => {
-      var pp, op;
-      return null !== (pp = null === (op = Tp.gameBridge.latest("replay")) || void 0 === op ? void 0 : op.id) && void 0 !== pp ? pp : null
+      var YY, QY;
+      return null !== (YY = null === (QY = HY.gameBridge.latest("replay")) || void 0 === QY ? void 0 : QY.id) && void 0 !== YY ? YY : null
     }), (() => {
-      var pp, op;
-      return null !== (pp = null === (op = Tp.gameBridge.latest("replayEdits")) || void 0 === op ? void 0 : op.playbackMark) && void 0 !== pp ? pp : null
+      var YY, QY;
+      return null !== (YY = null === (QY = HY.gameBridge.latest("replayEdits")) || void 0 === QY ? void 0 : QY.playbackMark) && void 0 !== YY ? YY : null
     }));
 
-    function lp(pp, op) {
-      return Ip.open(pp, (() => (0, zp.d)().open(pp, op)))
+    function ZY(YY, QY) {
+      return pY.open(YY, (() => (0, vY.e)().open(YY, QY)))
     }
 
-    function bp(pp, op, gp) {
-      Ip.noteCrop(pp, op, gp)
+    function fY(YY, QY, bY) {
+      pY.noteCrop(YY, QY, bY)
     }
 
-    function jp(pp) {
-      const [, op] = (0, Zp.useReducer)((pp => pp + 1), 0);
-      (0, Zp.useEffect)((() => (op(), Ip.subscribe(op))), []), (0, Zp.useEffect)((() => {
-        Ip.noteReplayId(pp)
-      }), [pp]);
-      const gp = Ip.momentsFor(pp),
-        Tp = Ip.openedMarkFor(pp),
-        zp = Ip.scopeFor(pp),
-        Op = null === gp || null === gp.me ? "all" : null !== zp && void 0 !== zp ? zp : gp.ownRecording ? "me" : "all",
-        Bp = (0, Zp.useMemo)((() => null === gp ? [] : function(pp, op) {
-          const gp = new ap(pp, null === pp.me ? "all" : op);
-          return pp.moments.filter((pp => gp.shows(pp))).map((pp => gp.marker(pp)))
-        }(gp, Op)), [gp, Op]),
-        lp = (0, Zp.useCallback)((op => {
-          null !== pp && Ip.chooseScope(pp, op)
-        }), [pp]);
-      return (0, Zp.useMemo)((() => {
-        if (null === gp || 0 === gp.moments.length) return null;
-        const pp = null === gp.me ? null : gp.ownRecording ? "Me" : gp.names.get(gp.me) || Dp,
-          op = gp.ownRecording ? null : Tp;
+    function CY(YY) {
+      const [, QY] = (0, lY.useReducer)((YY => YY + 1), 0);
+      (0, lY.useEffect)((() => (QY(), pY.subscribe(QY))), []), (0, lY.useEffect)((() => {
+        pY.noteReplayId(YY)
+      }), [YY]);
+      const bY = pY.momentsFor(YY),
+        HY = pY.openedMarkFor(YY),
+        vY = pY.scopeFor(YY),
+        qY = null === bY || null === bY.me ? "all" : null !== vY && void 0 !== vY ? vY : bY.ownRecording ? "me" : "all",
+        yY = (0, lY.useMemo)((() => null === bY ? [] : function(YY, QY) {
+          const bY = new VY(YY, null === YY.me ? "all" : QY);
+          return YY.moments.filter((YY => bY.shows(YY))).map((YY => bY.marker(YY)))
+        }(bY, qY)), [bY, qY]),
+        ZY = (0, lY.useCallback)((QY => {
+          null !== YY && pY.chooseScope(YY, QY)
+        }), [YY]);
+      return (0, lY.useMemo)((() => {
+        if (null === bY || 0 === bY.moments.length) return null;
+        const YY = null === bY.me ? null : bY.ownRecording ? "Me" : bY.names.get(bY.me) || BY,
+          QY = bY.ownRecording ? null : HY;
         return {
-          markers: Bp,
-          followed: pp,
-          scope: Op,
-          onScopeChange: lp,
-          gameMark: op
+          markers: yY,
+          followed: YY,
+          scope: qY,
+          onScopeChange: ZY,
+          gameMark: QY
         }
-      }), [gp, Bp, lp, Tp, Op])
+      }), [bY, yY, ZY, HY, qY])
     }
   },
-  38536: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  38667: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY
     });
-    var Zp = gp(2670),
-      Tp = gp(6370);
+    var lY = bY(2596),
+      HY = bY(6310);
 
-    function zp() {
-      const pp = (0, Tp.o)(),
-        op = (0, Zp.h)("replay", (pp => null !== pp));
-      return pp || op
+    function vY() {
+      const YY = (0, HY.j)(),
+        QY = (0, lY.h)("replay", (YY => null !== YY));
+      return YY || QY
     }
   },
-  38543: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => qp,
-      f: () => Cp,
-      i: () => ip
+  38673: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => oY,
+      h: () => FY,
+      j: () => xY
     });
-    var Zp = gp(2611),
-      Tp = gp(2637),
-      zp = gp(11983),
-      Op = gp(11990),
-      Dp = gp(6370),
-      ap = gp(38547),
-      Bp = gp(38558),
-      Ip = gp(38568),
-      lp = gp(2147);
-    let bp = !1;
-    const jp = new Set;
+    var lY = bY(2547),
+      HY = bY(2569),
+      vY = bY(12185),
+      qY = bY(12191),
+      BY = bY(6310),
+      VY = bY(38678),
+      yY = bY(38690),
+      pY = bY(38704),
+      ZY = bY(2092);
+    let fY = !1;
+    const CY = new Set;
 
-    function qp(pp) {
-      return jp.has(pp)
+    function oY(YY) {
+      return CY.has(YY)
     }
-    async function Cp(pp) {
-      await dp(await (0, zp.e)(pp))
+    async function FY(YY) {
+      await DY(await (0, vY.b)(YY))
     }
-    async function ip(pp, op) {
-      if (!bp && Up(pp)) {
-        bp = !0;
+    async function xY(YY, QY) {
+      if (!fY && KY(YY)) {
+        fY = !0;
         try {
-          if (!await (0, Bp.d)() || !Up(pp)) return;
-          const Zp = await (0, zp.e)(pp).catch((op => {
-            var gp;
-            op instanceof Error && op.message === Op.c.matchNotKept.text && (jp.add(pp), (null === (gp = Tp.d.values.matchReplay) || void 0 === gp ? void 0 : gp.key) === pp && Tp.d.apply({
+          if (!await (0, yY.b)() || !KY(YY)) return;
+          const lY = await (0, vY.b)(YY).catch((QY => {
+            var bY;
+            QY instanceof Error && QY.message === qY.e.matchNotKept.text && (CY.add(YY), (null === (bY = HY.c.values.matchReplay) || void 0 === bY ? void 0 : bY.key) === YY && HY.c.apply({
               matchReplay: null
             }));
-            throw op
+            throw QY
           }));
-          if (!Up(pp)) return;
-          (0, lp.j)();
+          if (!KY(YY)) return;
+          (0, ZY.l)();
           const {
-            pathname: Dp,
-            search: ap
+            pathname: BY,
+            search: VY
           } = window.location;
-          Dp.startsWith("/play/") && (0, Ip.f)(Dp + ap);
+          BY.startsWith("/play/") && (0, pY.h)(BY + VY);
           try {
-            await dp({
-              bytes: Zp.bytes,
+            await DY({
+              bytes: lY.bytes,
               source: {
-                ...Zp.source,
-                followEntityId: op
+                ...lY.source,
+                followEntityId: QY
               }
             })
-          } catch (gp) {
-            throw rp() && (0, Ip.f)("/"), gp
+          } catch (bY) {
+            throw eY() && (0, pY.h)("/"), bY
           }
         } finally {
-          bp = !1
+          fY = !1
         }
       }
     }
 
-    function Up(pp) {
-      var op;
-      return (null === (op = Tp.d.values.matchReplay) || void 0 === op ? void 0 : op.key) === pp && rp() && !(0, Dp.h)()
+    function KY(YY) {
+      var QY;
+      return (null === (QY = HY.c.values.matchReplay) || void 0 === QY ? void 0 : QY.key) === YY && eY() && !(0, BY.e)()
     }
 
-    function rp() {
+    function eY() {
       const {
-        websocketUrl: pp,
-        replay: op
-      } = Zp.gameBridge.latest("connectedGame");
-      return null !== pp && !op
+        websocketUrl: YY,
+        replay: QY
+      } = lY.gameBridge.latest("connectedGame");
+      return null !== YY && !QY
     }
-    async function dp(pp) {
-      (0, Dp.k)(!0), await (0, ap.e)(pp.bytes, pp.source), Zp.gameBridge.send("setReplayPlaying", !0)
+    async function DY(YY) {
+      (0, BY.h)(!0), await (0, VY.e)(YY.bytes, YY.source), lY.gameBridge.send("setReplayPlaying", !0)
     }
   },
-  7537: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp
+  7568: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1875),
-      Op = gp(1962),
-      Dp = gp(5043),
-      ap = gp(848),
-      Bp = gp(4986),
-      Ip = gp(6288),
-      lp = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1813),
+      qY = bY(1914),
+      BY = bY(4969),
+      VY = bY(802),
+      yY = bY(4918),
+      pY = bY(6216),
+      ZY = bY(1418);
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        game: op
-      } = pp;
-      const gp = (0, ap.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Zp = (0, Bp.f)(op, gp),
-        bp = (0, Dp.c)(Zp),
-        jp = void 0 !== bp.blurhash;
-      return (0, lp.jsxs)("div", {
+        game: QY
+      } = YY;
+      const bY = (0, VY.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        lY = (0, yY.f)(QY, bY),
+        fY = (0, BY.e)(lY),
+        CY = void 0 !== fY.blurhash;
+      return (0, ZY.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [bp.isLoading && !jp && (0, lp.jsx)(Op.d, {
+        children: [fY.isLoading && !CY && (0, ZY.jsx)(qY.d, {
           loaderType: "Secondary"
-        }), !bp.failed && (null !== bp.src || jp) && (0, lp.jsx)("div", {
-          className: Tp()("SchematicImage", Ip.j, {
-            SchematicImageFadeIn: bp.fadeIn && !jp
+        }), !fY.failed && (null !== fY.src || CY) && (0, ZY.jsx)("div", {
+          className: HY()("SchematicImage", pY.j, {
+            SchematicImageFadeIn: fY.fadeIn && !CY
           }),
-          style: (0, Ip.f)(bp),
-          children: (0, lp.jsx)(Ip.c, {
-            image: bp
+          style: (0, pY.h)(fY),
+          children: (0, ZY.jsx)(pY.d, {
+            image: fY
           })
-        }), bp.failed && (0, lp.jsx)("div", {
+        }), fY.failed && (0, ZY.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, lp.jsx)(zp.e, {
+          children: (0, ZY.jsx)(vY.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  38201: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp
+  38365: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    var Zp = gp(6657),
-      Tp = gp(6651);
+    var lY = bY(6691),
+      HY = bY(6673);
 
-    function zp(pp) {
+    function vY(YY) {
       let {
-        children: op,
-        showing: gp,
-        globallyUniqueKey: zp,
-        alwaysMountChildren: Op = !1,
-        doGameplayStartStopOnShow: Dp = !0,
-        keepsMovement: ap = !1
-      } = pp;
-      return (0, Tp.d)(!0, gp, zp, ap), (0, Zp.e)(Dp, gp), gp || Op ? op : null
+        children: QY,
+        showing: bY,
+        globallyUniqueKey: vY,
+        alwaysMountChildren: qY = !1,
+        doGameplayStartStopOnShow: BY = !0,
+        keepsMovement: VY = !1
+      } = YY;
+      return (0, HY.d)(!0, bY, vY, VY), (0, lY.b)(BY, bY), bY || qY ? QY : null
     }
   },
-  38592: (pp, op, gp) => {
-    gp.d(op, {
-      D: () => vp,
-      G: () => bp,
-      I: () => Ap,
-      d: () => rp,
-      e: () => Up,
-      i: () => Cp,
-      j: () => ip,
-      n: () => ap,
-      o: () => Bp,
-      q: () => Ip,
-      u: () => lp,
-      y: () => dp,
-      z: () => Vp
+  38720: (YY, QY, bY) => {
+    bY.d(QY, {
+      B: () => DY,
+      D: () => GY,
+      H: () => AY,
+      J: () => fY,
+      N: () => rY,
+      d: () => eY,
+      e: () => KY,
+      h: () => FY,
+      l: () => xY,
+      p: () => VY,
+      t: () => yY,
+      x: () => pY,
+      y: () => ZY
     });
-    var Zp = gp(64),
-      Tp = gp(4870),
-      zp = gp(4344),
-      Op = gp(20),
-      Dp = gp(6386);
-    const ap = 8,
-      Bp = "InGameHeaderContainer",
-      Ip = "TopRightElements",
-      lp = "TopRightAlerts";
+    var lY = bY(64),
+      HY = bY(4809),
+      vY = bY(4293),
+      qY = bY(18),
+      BY = bY(6335);
+    const VY = 8,
+      yY = "InGameHeaderContainer",
+      pY = "TopRightElements",
+      ZY = "TopRightAlerts";
 
-    function bp(pp) {
-      const [op] = (0, Tp.c)(), [gp, zp] = (0, Zp.useState)(!1);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const op = document.querySelector(`.${Bp}`),
-          gp = document.querySelector(`.${Ip}`),
-          Zp = () => {
-            const Zp = pp.getBoundingClientRect(),
-              Tp = op ? op.getBoundingClientRect().right : 0,
-              Op = gp ? gp.getBoundingClientRect().left : window.innerWidth,
-              Dp = Zp.left < Tp + ap,
-              Bp = Zp.right > Op - ap;
-            zp(Dp || Bp)
+    function fY(YY) {
+      const [QY] = (0, HY.c)(), [bY, vY] = (0, lY.useState)(!1);
+      return (0, lY.useLayoutEffect)((() => {
+        if (!YY) return;
+        const QY = document.querySelector(`.${yY}`),
+          bY = document.querySelector(`.${pY}`),
+          lY = () => {
+            const lY = YY.getBoundingClientRect(),
+              HY = QY ? QY.getBoundingClientRect().right : 0,
+              qY = bY ? bY.getBoundingClientRect().left : window.innerWidth,
+              BY = lY.left < HY + VY,
+              yY = lY.right > qY - VY;
+            vY(BY || yY)
           };
-        Zp();
-        const Tp = new ResizeObserver(Zp);
-        return Tp.observe(pp), op && Tp.observe(op), gp && Tp.observe(gp), () => {
-          Tp.disconnect()
+        lY();
+        const HY = new ResizeObserver(lY);
+        return HY.observe(YY), QY && HY.observe(QY), bY && HY.observe(bY), () => {
+          HY.disconnect()
         }
-      }), [pp, op]), gp
+      }), [YY, QY]), bY
     }
-    const jp = `.InGameUi .${Bp}`,
-      qp = [jp, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Cp = `.InGameUi .${Ip}`,
-      ip = `${Cp} .${Dp.b}`,
-      Up = "cornerPushed",
-      rp = 1e3;
+    const CY = `.InGameUi .${yY}`,
+      oY = [CY, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      FY = `.InGameUi .${pY}`,
+      xY = `${FY} .${BY.b}`,
+      KY = "cornerPushed",
+      eY = 1e3;
 
-    function dp(pp, op, gp) {
-      for (const Zp of gp) op.includes(Zp) || pp.observe(Zp);
-      for (const Zp of op) gp.includes(Zp) || pp.unobserve(Zp);
-      return gp
-    }
-
-    function Vp(pp, op) {
-      return Sp(pp).some((pp => Rp(pp, op)))
+    function DY(YY, QY, bY) {
+      for (const lY of bY) QY.includes(lY) || YY.observe(lY);
+      for (const lY of QY) bY.includes(lY) || YY.unobserve(lY);
+      return bY
     }
 
-    function vp(pp, op) {
-      return Sp(pp).some((pp => {
-        var gp;
-        return pp.getBoundingClientRect().bottom > op.top && 0 !== (null === (gp = pp.closest(`.${Dp.g}-exit`)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().height) && Rp(pp, op)
+    function GY(YY, QY) {
+      return LY(YY).some((YY => mY(YY, QY)))
+    }
+
+    function AY(YY, QY) {
+      return LY(YY).some((YY => {
+        var bY;
+        return YY.getBoundingClientRect().bottom > QY.top && 0 !== (null === (bY = YY.closest(`.${BY.f}-exit`)) || void 0 === bY ? void 0 : bY.getBoundingClientRect().height) && mY(YY, QY)
       }))
     }
 
-    function Sp(pp) {
-      return Array.from(pp.querySelectorAll(`:scope > .${Dp.g} .NotificationToast`))
+    function LY(YY) {
+      return Array.from(YY.querySelectorAll(`:scope > .${BY.f} .NotificationToast`))
     }
 
-    function Rp(pp, op) {
-      const gp = pp.getBoundingClientRect(),
-        Zp = new DOMMatrixReadOnly(getComputedStyle(pp).transform).m41;
-      return gp.width > 0 && op.left < gp.right - Zp + ap && op.right > gp.left - Zp - ap
+    function mY(YY, QY) {
+      const bY = YY.getBoundingClientRect(),
+        lY = new DOMMatrixReadOnly(getComputedStyle(YY).transform).m41;
+      return bY.width > 0 && QY.left < bY.right - lY + VY && QY.right > bY.left - lY - VY
     }
-    const Fp = {
+    const PY = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function Ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp,
-        gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Tp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [Dp, Bp] = (0, Zp.useState)(Fp), Ip = (0, Zp.useRef)(null);
-      return (0, Zp.useLayoutEffect)((() => {
-        if (!pp) return;
-        const Zp = new ResizeObserver((() => {
-          Sp()
+    function rY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY,
+        bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        HY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [BY, yY] = (0, lY.useState)(PY), pY = (0, lY.useRef)(null);
+      return (0, lY.useLayoutEffect)((() => {
+        if (!YY) return;
+        const lY = new ResizeObserver((() => {
+          LY()
         }));
-        Zp.observe(pp), op && op !== pp && Zp.observe(op);
-        let Dp = [],
-          bp = null;
+        lY.observe(YY), QY && QY !== YY && lY.observe(QY);
+        let BY = [],
+          fY = null;
 
-        function Up(pp, op, gp) {
-          Bp((Zp => Zp.top === pp && Zp.bottom === op && Zp.belowToasts === gp ? Zp : {
-            top: pp,
-            bottom: op,
-            belowToasts: gp
+        function KY(YY, QY, bY) {
+          yY((lY => lY.top === YY && lY.bottom === QY && lY.belowToasts === bY ? lY : {
+            top: YY,
+            bottom: QY,
+            belowToasts: bY
           }))
         }
 
-        function vp(pp) {
-          var gp, Zp;
-          const Tp = null !== (gp = null === op || void 0 === op || null === (Zp = op.offsetParent) || void 0 === Zp ? void 0 : Zp.getBoundingClientRect().top) && void 0 !== gp ? gp : 0;
-          return Math.ceil(pp + ap / 2) - Math.round(Tp)
+        function AY(YY) {
+          var bY, lY;
+          const HY = null !== (bY = null === QY || void 0 === QY || null === (lY = QY.offsetParent) || void 0 === lY ? void 0 : lY.getBoundingClientRect().top) && void 0 !== bY ? bY : 0;
+          return Math.ceil(YY + VY / 2) - Math.round(HY)
         }
 
-        function Sp() {
-          var op;
-          const zp = pp.getBoundingClientRect(),
-            Op = Math.ceil(zp.bottom),
-            Bp = function() {
-              var pp, op;
-              const gp = qp.map((pp => document.querySelector(pp))).filter((pp => null !== pp));
-              bp = Tp ? document.querySelector(ip) : null;
-              const zp = null === (pp = bp) || void 0 === pp ? void 0 : pp.closest(Cp),
-                Op = null === (op = bp) || void 0 === op ? void 0 : op.closest(`.${lp}`);
-              return Dp = dp(Zp, Dp, bp && zp && Op ? [...gp, bp, zp, Op] : gp), gp
+        function LY() {
+          var QY;
+          const vY = YY.getBoundingClientRect(),
+            qY = Math.ceil(vY.bottom),
+            yY = function() {
+              var YY, QY;
+              const bY = oY.map((YY => document.querySelector(YY))).filter((YY => null !== YY));
+              fY = HY ? document.querySelector(xY) : null;
+              const vY = null === (YY = fY) || void 0 === YY ? void 0 : YY.closest(FY),
+                qY = null === (QY = fY) || void 0 === QY ? void 0 : QY.closest(`.${ZY}`);
+              return BY = DY(lY, BY, fY && vY && qY ? [...bY, fY, vY, qY] : bY), bY
             }(),
-            Ip = function(pp) {
-              if (!bp) return null;
-              const op = bp.getBoundingClientRect();
-              return op.height <= 0 ? null : Vp(bp, pp) ? vp(op.bottom) : null
-            }(zp),
-            rp = Bp.filter((pp => {
-              const op = pp.getBoundingClientRect();
-              return op.width > 0 && op.height > 0 && zp.left < op.right + ap && zp.right > op.left - ap
+            pY = function(YY) {
+              if (!fY) return null;
+              const QY = fY.getBoundingClientRect();
+              return QY.height <= 0 ? null : GY(fY, YY) ? AY(QY.bottom) : null
+            }(vY),
+            eY = yY.filter((YY => {
+              const QY = YY.getBoundingClientRect();
+              return QY.width > 0 && QY.height > 0 && vY.left < QY.right + VY && vY.right > QY.left - VY
             }));
-          if (0 === rp.length && !gp) return void Up(null, Op, Ip);
-          const Sp = Bp.find((pp => pp.matches(jp)));
-          Up(vp(Math.max(null !== (op = null === Sp || void 0 === Sp ? void 0 : Sp.getBoundingClientRect().bottom) && void 0 !== op ? op : 0, ...rp.map((pp => pp.getBoundingClientRect().bottom)))), Op, Ip)
+          if (0 === eY.length && !bY) return void KY(null, qY, pY);
+          const LY = yY.find((YY => YY.matches(CY)));
+          KY(AY(Math.max(null !== (QY = null === LY || void 0 === LY ? void 0 : LY.getBoundingClientRect().bottom) && void 0 !== QY ? QY : 0, ...eY.map((YY => YY.getBoundingClientRect().bottom)))), qY, pY)
         }
-        Ip.current = Sp;
-        const Rp = setInterval(Sp, rp);
-        Sp(), window.addEventListener("resize", Sp);
-        const Fp = (0, Op.f)(zp.f, Sp);
+        pY.current = LY;
+        const mY = setInterval(LY, eY);
+        LY(), window.addEventListener("resize", LY);
+        const PY = (0, qY.p)(vY.f, LY);
         return () => {
-          Ip.current = null, Zp.disconnect(), clearInterval(Rp), window.removeEventListener("resize", Sp), Fp()
+          pY.current = null, lY.disconnect(), clearInterval(mY), window.removeEventListener("resize", LY), PY()
         }
-      }), [pp, op, gp, Tp]), (0, Zp.useLayoutEffect)((() => {
-        var pp;
-        null === (pp = Ip.current) || void 0 === pp || pp.call(Ip)
-      }), [Dp.top, Dp.belowToasts]), Dp
+      }), [YY, QY, bY, HY]), (0, lY.useLayoutEffect)((() => {
+        var YY;
+        null === (YY = pY.current) || void 0 === YY || YY.call(pY)
+      }), [BY.top, BY.belowToasts]), BY
     }
   },
-  11983: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Cp,
-      h: () => qp,
-      j: () => jp,
-      k: () => bp
+  12185: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => FY,
+      e: () => oY,
+      h: () => CY,
+      j: () => fY
     });
-    const Zp = {
+    const lY = {
       reason: "matchNotKept"
     };
-    const Tp = "replays/m/",
-      zp = "A-Za-z0-9_",
-      Op = new RegExp(`^${Tp.replace(/\//g,"\\/")}\\d{8}\\/[${zp}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var Dp = gp(762),
-      ap = gp(2011),
-      Bp = gp(120),
-      Ip = gp(1446),
-      lp = gp(11990);
+    const HY = "replays/m/",
+      vY = "A-Za-z0-9_",
+      qY = new RegExp(`^${HY.replace(/\//g,"\\/")}\\d{8}\\/[${vY}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var BY = bY(720),
+      VY = bY(1956),
+      yY = bY(118),
+      pY = bY(1447),
+      ZY = bY(12191);
 
-    function bp() {
-      const pp = Bp.currentUrl.getSearchParam(Bp.MATCH_REPLAY_PARAM);
-      return null === pp ? null : (Bp.currentUrl.removeSearchParam(Bp.MATCH_REPLAY_PARAM), function(pp) {
-        return "string" === typeof pp && Op.test(pp)
-      }(pp) ? pp : null)
+    function fY() {
+      const YY = yY.currentUrl.getSearchParam(yY.MATCH_REPLAY_PARAM);
+      return null === YY ? null : (yY.currentUrl.removeSearchParam(yY.MATCH_REPLAY_PARAM), function(YY) {
+        return "string" === typeof YY && qY.test(YY)
+      }(YY) ? YY : null)
     }
 
-    function jp() {
-      return Bp.currentUrl.getSearchParam(Bp.MATCH_REPLAY_PARAM)
+    function CY() {
+      return yY.currentUrl.getSearchParam(yY.MATCH_REPLAY_PARAM)
     }
 
-    function qp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jp();
-      if (null === op) return pp;
-      const gp = new URL(pp, window.location.origin);
-      return gp.searchParams.set(Bp.MATCH_REPLAY_PARAM, op), gp.pathname + gp.search + gp.hash
+    function oY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CY();
+      if (null === QY) return YY;
+      const bY = new URL(YY, window.location.origin);
+      return bY.searchParams.set(yY.MATCH_REPLAY_PARAM, QY), bY.pathname + bY.search + bY.hash
     }
-    async function Cp(pp) {
-      (0, lp.h)(lp.c.matchDownloading);
+    async function FY(YY) {
+      (0, ZY.k)(ZY.e.matchDownloading);
       try {
         return {
-          bytes: await ap.d.getMatchReplay(await Ip.userContextManager.getCurrentUserContext(), pp),
+          bytes: await VY.c.getMatchReplay(await pY.userContextManager.getCurrentUserContext(), YY),
           source: {
-            fileName: pp.slice(pp.lastIndexOf("/") + 1)
+            fileName: YY.slice(YY.lastIndexOf("/") + 1)
           }
         }
-      } catch (gp) {
-        const pp = gp instanceof Dp.b && 435 === gp.httpCode && ("object" === typeof(op = gp.responseBody) && null !== op && op.reason === Zp.reason) ? lp.c.matchNotKept : lp.c.matchDownloadFailed;
-        throw new Error(pp.text, {
-          cause: gp
+      } catch (bY) {
+        const YY = bY instanceof BY.d && 435 === bY.httpCode && ("object" === typeof(QY = bY.responseBody) && null !== QY && QY.reason === lY.reason) ? ZY.e.matchNotKept : ZY.e.matchDownloadFailed;
+        throw new Error(YY.text, {
+          cause: bY
         })
       } finally {
-        (0, lp.d)(lp.c.matchDownloading)
+        (0, ZY.i)(ZY.e.matchDownloading)
       }
-      var op
+      var QY
     }
   },
-  38568: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      d: () => zp,
-      f: () => Tp
+  38704: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      g: () => vY,
+      h: () => HY
     });
-    let Zp = "/";
+    let lY = "/";
 
-    function Tp(pp) {
-      Zp = pp
+    function HY(YY) {
+      lY = YY
     }
 
-    function zp() {
-      return Zp
+    function vY() {
+      return lY
     }
-    let Op = !1;
-    async function Dp(pp, op) {
-      if (!Op) {
-        Op = !0;
+    let qY = !1;
+    async function BY(YY, QY) {
+      if (!qY) {
+        qY = !0;
         try {
           const [{
-            reloadBloxd: Zp
+            reloadBloxd: lY
           }, {
-            NotificationProvider: Tp
-          }] = await Promise.all([Promise.resolve().then((() => gp(2348))), Promise.resolve().then((() => gp(1840)))]);
-          if (!pp || !0 === await Tp.showPromptPopup({
+            NotificationProvider: HY
+          }] = await Promise.all([Promise.resolve().then((() => bY(2297))), Promise.resolve().then((() => bY(1776)))]);
+          if (!YY || !0 === await HY.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Zp(op)
-        } catch (Zp) {
-          console.error("Leaving the replay failed", Zp)
+            }).getResult()) return void lY(QY)
+        } catch (lY) {
+          console.error("Leaving the replay failed", lY)
         }
-        Op = !1
+        qY = !1
       }
     }
   },
-  38565: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      e: () => Op
+  38699: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY,
+      i: () => qY
     });
-    var Zp = gp(2611),
-      Tp = gp(1840);
-    async function zp(pp) {
-      return !0 === await Tp.NotificationProvider.showPromptPopup({
-        title: pp,
+    var lY = bY(2547),
+      HY = bY(1776);
+    async function vY(YY) {
+      return !0 === await HY.NotificationProvider.showPromptPopup({
+        title: YY,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function Op(pp) {
-      return null === Zp.gameBridge.latest("connectedGame").websocketUrl || zp(pp)
+    async function qY(YY) {
+      return null === lY.gameBridge.latest("connectedGame").websocketUrl || vY(YY)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

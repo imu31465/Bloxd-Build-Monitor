@@ -1,280 +1,280 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  43039: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      e: () => Op
+  43268: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY,
+      e: () => qY
     });
-    var Zp = gp(20);
-    let Tp = !1;
+    var lY = bY(18);
+    let HY = !1;
 
-    function zp() {
-      return Tp
+    function vY() {
+      return HY
     }
 
-    function Op(pp) {
-      Tp !== pp && (Tp = pp, Zp.e.Zl("replayViewer|videoExportChanged"))
+    function qY(YY) {
+      HY !== YY && (HY = YY, lY.n.Rp("replayViewer|videoExportChanged"))
     }
   },
-  38568: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      d: () => zp,
-      f: () => Tp
+  38704: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      g: () => vY,
+      h: () => HY
     });
-    let Zp = "/";
+    let lY = "/";
 
-    function Tp(pp) {
-      Zp = pp
+    function HY(YY) {
+      lY = YY
     }
 
-    function zp() {
-      return Zp
+    function vY() {
+      return lY
     }
-    let Op = !1;
-    async function Dp(pp, op) {
-      if (!Op) {
-        Op = !0;
+    let qY = !1;
+    async function BY(YY, QY) {
+      if (!qY) {
+        qY = !0;
         try {
           const [{
-            reloadBloxd: Zp
+            reloadBloxd: lY
           }, {
-            NotificationProvider: Tp
-          }] = await Promise.all([Promise.resolve().then((() => gp(2348))), Promise.resolve().then((() => gp(1840)))]);
-          if (!pp || !0 === await Tp.showPromptPopup({
+            NotificationProvider: HY
+          }] = await Promise.all([Promise.resolve().then((() => bY(2297))), Promise.resolve().then((() => bY(1776)))]);
+          if (!YY || !0 === await HY.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Zp(op)
-        } catch (Zp) {
-          console.error("Leaving the replay failed", Zp)
+            }).getResult()) return void lY(QY)
+        } catch (lY) {
+          console.error("Leaving the replay failed", lY)
         }
-        Op = !1
+        qY = !1
       }
     }
   },
-  41241: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      e: () => Ip,
-      f: () => jp,
-      h: () => lp
+  41448: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY,
+      e: () => pY,
+      i: () => CY,
+      m: () => ZY
     });
-    var Zp = gp(441),
-      Tp = gp(1184),
-      zp = gp(1274),
-      Op = gp(33);
-    const Dp = {
+    var lY = bY(446),
+      HY = bY(1171),
+      vY = bY(1271),
+      qY = bY(29);
+    const BY = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      ap = "playSessionGameNameWithVariation",
-      Bp = "wasMatchmakePlayer";
+      VY = "playSessionGameNameWithVariation",
+      yY = "wasMatchmakePlayer";
 
-    function Ip() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      (0, zp.h)(pp, Dp)
+    function pY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
+      (0, vY.i)(YY, BY)
     }
 
-    function lp() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).setItem(Bp, !0)
+    function ZY() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).setItem(yY, !0)
     }
 
-    function bp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      return (0, zp.b)(pp, Dp)
+    function fY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
+      return (0, vY.d)(YY, BY)
     }
 
-    function jp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op.n;
-      const gp = (0, zp.b)(op, Dp),
-        Ip = function(pp) {
-          const op = pp.getItem(ap);
-          return "string" !== typeof op ? null : op
-        }(op),
-        lp = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).getItem(Bp)
-        }(op);
-      let bp;
-      return bp = null !== gp && null !== Ip && (0, zp.e)(op, Dp) && function(pp, op, gp) {
-          const Tp = (0, Zp.Ob)(pp),
-            zp = (0, Zp.Ob)(op),
-            Op = (0, Zp.Lb)(pp),
-            Dp = (0, Zp.Lb)(op);
-          return !(Tp !== zp || !gp) || Tp === zp && Op === Dp
-        }(Ip, pp, lp) ? gp : (0, Tp.g)(), (0, zp.l)(op, Dp, bp), op.setItem(ap, pp),
+    function CY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qY.m;
+      const bY = (0, vY.d)(QY, BY),
+        pY = function(YY) {
+          const QY = YY.getItem(VY);
+          return "string" !== typeof QY ? null : QY
+        }(QY),
+        ZY = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).getItem(yY)
+        }(QY);
+      let fY;
+      return fY = null !== bY && null !== pY && (0, vY.g)(QY, BY) && function(YY, QY, bY) {
+          const HY = (0, lY.Wb)(YY),
+            vY = (0, lY.Wb)(QY),
+            qY = (0, lY.Pb)(YY),
+            BY = (0, lY.Pb)(QY);
+          return !(HY !== vY || !bY) || HY === vY && qY === BY
+        }(pY, YY, ZY) ? bY : (0, HY.f)(), (0, vY.k)(QY, BY, fY), QY.setItem(VY, YY),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).removeItem(Bp)
-        }(op), bp
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).removeItem(yY)
+        }(QY), fY
     }
   },
-  43089: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp,
-      f: () => Dp,
-      j: () => Ip,
-      n: () => Op,
-      o: () => ap,
-      s: () => lp
+  43336: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => fY,
+      f: () => BY,
+      i: () => pY,
+      j: () => qY,
+      m: () => VY,
+      p: () => ZY
     });
-    var Zp = gp(5657);
-    let Tp = null,
-      zp = null;
+    var lY = bY(5570);
+    let HY = null,
+      vY = null;
 
-    function Op(pp, op) {
-      return Tp = pp, zp = null, ap(op), () => {
-        Tp === pp && (Tp = null, zp = null)
+    function qY(YY, QY) {
+      return HY = YY, vY = null, VY(QY), () => {
+        HY === YY && (HY = null, vY = null)
       }
     }
 
-    function Dp() {
-      return null === zp ? null : {
-        ...zp
+    function BY() {
+      return null === vY ? null : {
+        ...vY
       }
     }
 
-    function ap(pp) {
-      var op;
-      null !== (op = Tp) && void 0 !== op && op(pp) && (zp = {
-        ...pp
+    function VY(YY) {
+      var QY;
+      null !== (QY = HY) && void 0 !== QY && QY(YY) && (vY = {
+        ...YY
       })
     }
-    const Bp = 1;
+    const yY = 1;
 
-    function Ip() {
-      return function(pp, op) {
-        return null === pp ? op : null === op ? pp : Math.min(pp, op)
-      }("undefined" === typeof location ? null : function(pp) {
-        const op = new URLSearchParams(pp).get("renderDistanceMax");
-        if (null === op || !/^\d{1,2}$/.test(op)) return null;
-        const gp = Number(op);
-        return gp >= 1 && gp <= 64 ? gp : null
-      }(location.search), (0, Zp.l)() ? Bp : null)
+    function pY() {
+      return function(YY, QY) {
+        return null === YY ? QY : null === QY ? YY : Math.min(YY, QY)
+      }("undefined" === typeof location ? null : function(YY) {
+        const QY = new URLSearchParams(YY).get("renderDistanceMax");
+        if (null === QY || !/^\d{1,2}$/.test(QY)) return null;
+        const bY = Number(QY);
+        return bY >= 1 && bY <= 64 ? bY : null
+      }(location.search), (0, lY.k)() ? yY : null)
     }
 
-    function lp(pp, op) {
-      return null === op ? pp : {
-        horizontal: Math.min(pp.horizontal, op),
-        vertical: pp.vertical
+    function ZY(YY, QY) {
+      return null === QY ? YY : {
+        horizontal: Math.min(YY.horizontal, QY),
+        vertical: YY.vertical
       }
     }
 
-    function bp(pp, op) {
-      return null === op ? pp : lp(null !== pp && void 0 !== pp ? pp : {
+    function fY(YY, QY) {
+      return null === QY ? YY : ZY(null !== YY && void 0 !== YY ? YY : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, op)
+      }, QY)
     }
   },
-  7427: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap,
-      e: () => zp,
-      f: () => Dp
+  7471: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      e: () => vY,
+      h: () => BY
     });
-    var Zp = gp(4213),
-      Tp = gp(7435);
+    var lY = bY(4127),
+      HY = bY(7479);
 
-    function zp(pp) {
+    function vY(YY) {
       let {
-        action: op,
-        flags: gp
-      } = pp;
-      return "mid-fire" === op && 0 !== (gp & Zp.c.AltLeftClick)
+        action: QY,
+        flags: bY
+      } = YY;
+      return "mid-fire" === QY && 0 !== (bY & lY.d.AltLeftClick)
     }
-    const Op = new Set;
+    const qY = new Set;
 
-    function Dp(pp) {
-      return Op.add(pp), () => {
-        Op.delete(pp)
+    function BY(YY) {
+      return qY.add(YY), () => {
+        qY.delete(YY)
       }
     }
 
-    function ap(pp) {
-      const op = Tp.c[255 & pp];
-      if (void 0 === op) return;
-      const gp = pp >>> 8 & 255,
-        zp = {
-          action: op,
-          down: 0 !== (gp & Zp.c.Down),
-          flags: gp,
-          press: pp >>> 16
+    function VY(YY) {
+      const QY = HY.c[255 & YY];
+      if (void 0 === QY) return;
+      const bY = YY >>> 8 & 255,
+        vY = {
+          action: QY,
+          down: 0 !== (bY & lY.d.Down),
+          flags: bY,
+          press: YY >>> 16
         };
-      for (const Zp of Op) Zp(zp)
+      for (const lY of qY) lY(vY)
     }
   },
-  43107: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      f: () => zp
+  43359: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => HY,
+      e: () => vY
     });
-    let Zp = null;
+    let lY = null;
 
-    function Tp(pp, op) {
-      Zp = {
-        conn: pp,
-        reason: op
+    function HY(YY, QY) {
+      lY = {
+        conn: YY,
+        reason: QY
       }
     }
 
-    function zp(pp) {
-      var op;
-      const gp = (null === (op = Zp) || void 0 === op ? void 0 : op.conn) === pp ? Zp.reason : null;
-      return Zp = null, gp
+    function vY(YY) {
+      var QY;
+      const bY = (null === (QY = lY) || void 0 === QY ? void 0 : QY.conn) === YY ? lY.reason : null;
+      return lY = null, bY
     }
   },
-  40731: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Ip,
-      e: () => ap,
-      f: () => Dp,
-      h: () => Bp
+  40960: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      h: () => VY,
+      i: () => BY,
+      m: () => yY
     });
-    var Zp = gp(2623);
-    let Tp = null,
-      zp = 0;
-    const Op = new Set;
+    var lY = bY(2561);
+    let HY = null,
+      vY = 0;
+    const qY = new Set;
 
-    function Dp() {
-      return Tp
+    function BY() {
+      return HY
     }
 
-    function ap() {
-      return zp
+    function VY() {
+      return vY
     }
 
-    function Bp(pp) {
-      Tp = pp, zp++, (0, Zp.d)();
-      for (const op of Op) op()
+    function yY(YY) {
+      HY = YY, vY++, (0, lY.c)();
+      for (const QY of qY) QY()
     }
 
-    function Ip(pp) {
-      Op.add(pp)
+    function pY(YY) {
+      qY.add(YY)
     }
   },
-  43190: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      e: () => Tp
+  43439: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY,
+      g: () => HY
     });
-    let Zp = {
+    let lY = {
       fire: () => {},
       close: () => {}
     };
 
-    function Tp(pp) {
-      Zp = pp
+    function HY(YY) {
+      lY = YY
     }
 
-    function zp() {
-      return Zp
+    function vY() {
+      return lY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

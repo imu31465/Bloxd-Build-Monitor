@@ -1,66 +1,66 @@
 export const id = 349;
 export const ids = [349];
 export const modules = {
-  54597: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Ko
+  54791: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => TQ
     });
-    var Zp = gp(54599),
-      Tp = gp(54643),
-      zp = gp(54645),
-      Op = gp(64),
-      Dp = gp(79),
-      ap = gp(54669),
-      Bp = gp(54672),
-      Ip = gp(7392),
-      lp = gp(54674),
-      bp = gp(2552),
-      jp = gp(54680),
-      qp = gp(54693),
-      Cp = gp.n(qp),
-      ip = gp(54654),
-      Up = gp(54661),
-      rp = gp(1962),
-      dp = gp(41666),
-      Vp = gp(812),
-      vp = gp(4234),
-      Sp = gp(40725),
-      Rp = gp(1946),
-      Fp = gp(776),
-      Ap = gp(1571),
-      yp = gp(54754),
-      sp = gp(54601),
-      Jp = gp(54607),
-      Lp = gp(2611),
-      kp = gp(3415),
-      Mp = gp(20),
-      np = gp(1446);
-    const Xp = 1e4,
-      mp = 250,
-      Wp = 250;
-    var cp = gp(54629);
-    const Gp = 50,
-      wp = 100;
-    const Pp = 2e3,
-      Hp = sp.O.define(),
-      Yp = sp.O.define(),
-      xp = sp.O.define();
-    class Qp extends Jp.q {
-      constructor(pp, op, gp) {
-        super(), this.colour = pp, this.playerName = op, this.showName = gp
+    var lY = bY(54795),
+      HY = bY(54834),
+      vY = bY(54838),
+      qY = bY(64),
+      BY = bY(84),
+      VY = bY(54855),
+      yY = bY(54864),
+      pY = bY(7430),
+      ZY = bY(54869),
+      fY = bY(2503),
+      CY = bY(54877),
+      oY = bY(54896),
+      FY = bY.n(oY),
+      xY = bY(54846),
+      KY = bY(54848),
+      eY = bY(1914),
+      DY = bY(41884),
+      GY = bY(769),
+      AY = bY(4151),
+      LY = bY(40946),
+      mY = bY(1897),
+      PY = bY(739),
+      rY = bY(1555),
+      jY = bY(54944),
+      cY = bY(54799),
+      hY = bY(54805),
+      wY = bY(2547),
+      dY = bY(3302),
+      gY = bY(18),
+      zY = bY(1447);
+    const iY = 1e4,
+      uY = 250,
+      OY = 250;
+    var WY = bY(54822);
+    const tY = 50,
+      EY = 100;
+    const UY = 2e3,
+      NY = cY.F.define(),
+      IY = cY.F.define(),
+      sY = cY.F.define();
+    class nY extends hY.r {
+      constructor(YY, QY, bY) {
+        super(), this.colour = YY, this.playerName = QY, this.showName = bY
       }
       toDOM() {
-        const pp = document.createElement("span");
-        pp.className = "cm-remote-cursor-wrapper", pp.style.borderLeftColor = this.colour;
-        const op = document.createElement("span");
-        if (op.className = "cm-remote-cursor", op.style.borderLeftColor = this.colour, pp.appendChild(op), this.showName) {
-          const op = document.createElement("span");
-          op.className = "cm-remote-cursor-name", op.style.backgroundColor = this.colour, op.textContent = this.playerName, pp.appendChild(op)
+        const YY = document.createElement("span");
+        YY.className = "cm-remote-cursor-wrapper", YY.style.borderLeftColor = this.colour;
+        const QY = document.createElement("span");
+        if (QY.className = "cm-remote-cursor", QY.style.borderLeftColor = this.colour, YY.appendChild(QY), this.showName) {
+          const QY = document.createElement("span");
+          QY.className = "cm-remote-cursor-name", QY.style.backgroundColor = this.colour, QY.textContent = this.playerName, YY.appendChild(QY)
         }
-        return pp
+        return YY
       }
-      eq(pp) {
-        return this.colour === pp.colour && this.playerName === pp.playerName && this.showName === pp.showName
+      eq(YY) {
+        return this.colour === YY.colour && this.playerName === YY.playerName && this.showName === YY.showName
       }
       get estimatedHeight() {
         return -1
@@ -70,270 +70,270 @@ export const modules = {
       }
     }
 
-    function Ep(pp, op) {
-      const gp = [],
-        Zp = [];
-      for (const [, Op] of pp) {
-        const pp = op - Op.lastMoved < Pp;
-        if (gp.push({
-            pos: Op.head,
-            decoration: Jp.c.widget({
-              widget: new Qp(Op.colour, Op.playerName, pp),
+    function MY(YY, QY) {
+      const bY = [],
+        lY = [];
+      for (const [, qY] of YY) {
+        const YY = QY - qY.lastMoved < UY;
+        if (bY.push({
+            pos: qY.head,
+            decoration: hY.d.widget({
+              widget: new nY(qY.colour, qY.playerName, YY),
               side: 1
             })
-          }), Op.anchor !== Op.head) {
-          const pp = Math.min(Op.anchor, Op.head),
-            op = Math.max(Op.anchor, Op.head);
-          Zp.push({
-            from: pp,
-            to: op,
-            decoration: Jp.c.mark({
+          }), qY.anchor !== qY.head) {
+          const YY = Math.min(qY.anchor, qY.head),
+            QY = Math.max(qY.anchor, qY.head);
+          lY.push({
+            from: YY,
+            to: QY,
+            decoration: hY.d.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${Op.colour}33`
+                style: `background-color: ${qY.colour}33`
               }
             })
           })
         }
       }
-      const Tp = new sp.C,
-        zp = [];
-      for (const Op of gp) zp.push({
+      const HY = new cY.y,
+        vY = [];
+      for (const qY of bY) vY.push({
         bias: 1,
-        deco: Op.decoration,
-        from: Op.pos,
-        to: Op.pos
+        deco: qY.decoration,
+        from: qY.pos,
+        to: qY.pos
       });
-      for (const Op of Zp) zp.push({
+      for (const qY of lY) vY.push({
         bias: 0,
-        deco: Op.decoration,
-        from: Op.from,
-        to: Op.to
+        deco: qY.decoration,
+        from: qY.from,
+        to: qY.to
       });
-      zp.sort(((pp, op) => pp.from - op.from || pp.deco.startSide - op.deco.startSide || pp.bias - op.bias));
-      for (const Op of zp) Tp.add(Op.from, Op.to, Op.deco);
-      return Tp.finish()
+      vY.sort(((YY, QY) => YY.from - QY.from || YY.deco.startSide - QY.deco.startSide || YY.bias - QY.bias));
+      for (const qY of vY) HY.add(qY.from, qY.to, qY.deco);
+      return HY.finish()
     }
-    const hp = sp.S.define({
+    const aY = cY.G.define({
       create: () => ({
         cursors: new Map,
-        wZ: Jp.c.none
+        cl: hY.d.none
       }),
-      update(pp, op) {
-        let gp = pp.cursors,
-          Zp = !1;
-        if (op.docChanged) {
-          const pp = new Map;
-          for (const [Zp, Tp] of gp) pp.set(Zp, {
-            ...Tp,
-            anchor: op.changes.mapPos(Tp.anchor, 1),
-            head: op.changes.mapPos(Tp.head, 1)
+      update(YY, QY) {
+        let bY = YY.cursors,
+          lY = !1;
+        if (QY.docChanged) {
+          const YY = new Map;
+          for (const [lY, HY] of bY) YY.set(lY, {
+            ...HY,
+            anchor: QY.changes.mapPos(HY.anchor, 1),
+            head: QY.changes.mapPos(HY.head, 1)
           });
-          gp = pp, Zp = !0
+          bY = YY, lY = !0
         }
-        for (const Tp of op.effects)
-          if (Tp.is(Hp)) {
-            if (!Number.isInteger(Tp.value.anchor) || !Number.isInteger(Tp.value.head)) {
-              console.warn(`Code Editor: ignored player ${Tp.value.playerId}'s cursor at ${Tp.value.anchor}-${Tp.value.head}`);
+        for (const HY of QY.effects)
+          if (HY.is(NY)) {
+            if (!Number.isInteger(HY.value.anchor) || !Number.isInteger(HY.value.head)) {
+              console.warn(`Code Editor: ignored player ${HY.value.playerId}'s cursor at ${HY.value.anchor}-${HY.value.head}`);
               continue
             }
-            const zp = op.state.doc.length,
-              Op = {
-                ...Tp.value,
-                anchor: Math.min(Tp.value.anchor, zp),
-                head: Math.min(Tp.value.head, zp)
+            const vY = QY.state.doc.length,
+              qY = {
+                ...HY.value,
+                anchor: Math.min(HY.value.anchor, vY),
+                head: Math.min(HY.value.head, vY)
               };
-            gp === pp.cursors && (gp = new Map(gp)), gp.set(Op.playerId, Op), Zp = !0
-          } else Tp.is(Yp) ? gp.has(Tp.value) && (gp === pp.cursors && (gp = new Map(gp)), gp.delete(Tp.value), Zp = !0) : Tp.is(xp) && (Zp = !0);
-        return Zp ? {
-          cursors: gp,
-          wZ: Ep(gp, Date.now())
-        } : pp
+            bY === YY.cursors && (bY = new Map(bY)), bY.set(qY.playerId, qY), lY = !0
+          } else HY.is(IY) ? bY.has(HY.value) && (bY === YY.cursors && (bY = new Map(bY)), bY.delete(HY.value), lY = !0) : HY.is(sY) && (lY = !0);
+        return lY ? {
+          cursors: bY,
+          cl: MY(bY, Date.now())
+        } : YY
       },
-      provide: pp => Jp.h.wZ.from(pp, (pp => pp.wZ))
+      provide: YY => hY.i.cl.from(YY, (YY => YY.cl))
     });
-    const tp = sp.O.define(),
-      ep = Jp.c.mark({
+    const XY = cY.F.define(),
+      TY = hY.d.mark({
         class: "CodeInsertFlash"
       }),
-      fp = sp.S.define({
-        create: () => Jp.c.none,
-        update(pp, op) {
-          let gp = pp.map(op.changes);
-          for (const Zp of op.effects) Zp.is(tp) && (gp = Zp.value ? Jp.c.set(ep.range(Zp.value.from, Zp.value.to)) : Jp.c.none);
-          return gp
+      RY = cY.G.define({
+        create: () => hY.d.none,
+        update(YY, QY) {
+          let bY = YY.map(QY.changes);
+          for (const lY of QY.effects) lY.is(XY) && (bY = lY.value ? hY.d.set(TY.range(lY.value.from, lY.value.to)) : hY.d.none);
+          return bY
         },
-        provide: pp => Jp.h.wZ.from(pp)
+        provide: YY => hY.i.cl.from(YY)
       }),
-      Kp = sp.S.define({
+      SY = cY.G.define({
         create: () => !1,
-        update: (pp, op) => pp || void 0 !== op.annotation(sp.W.userEvent) && !op.annotation(sp.W.remote)
+        update: (YY, QY) => YY || void 0 !== QY.annotation(cY.L.userEvent) && !QY.annotation(cY.L.remote)
       }),
-      Np = [fp, Kp];
+      JY = [RY, SY];
 
-    function po(pp) {
-      return pp.field(Kp)
+    function kY(YY) {
+      return YY.field(SY)
     }
-    const oo = 3e4;
+    const YQ = 3e4;
 
-    function go(pp, op) {
-      const gp = (0, Op.useRef)(null);
-      (0, Op.useEffect)((() => {
-        var pp;
-        (null === (pp = gp.current) || void 0 === pp ? void 0 : pp.path) !== op && (gp.current = null)
-      }), [op]);
-      const Zp = pp => {
-        var Zp;
-        const Tp = gp.current;
-        if (null === pp || void 0 === pp || !pp.dom.isConnected || !Tp || Tp.path !== op) return;
-        gp.current = null;
+    function QQ(YY, QY) {
+      const bY = (0, qY.useRef)(null);
+      (0, qY.useEffect)((() => {
+        var YY;
+        (null === (YY = bY.current) || void 0 === YY ? void 0 : YY.path) !== QY && (bY.current = null)
+      }), [QY]);
+      const lY = YY => {
+        var lY;
+        const HY = bY.current;
+        if (null === YY || void 0 === YY || !YY.dom.isConnected || !HY || HY.path !== QY) return;
+        bY.current = null;
         const {
-          Ol: Op
-        } = Tp;
-        if (Op && null !== Op.text && performance.now() - Op.at < oo) {
-          const op = function(pp, op) {
-            if (pp === op) return null;
-            const gp = Math.min(pp.length, op.length);
-            let Zp = 0;
-            for (; Zp < gp && pp[Zp] === op[Zp];) Zp++;
-            let Tp = 0;
-            for (; Tp < gp - Zp && pp[pp.length - 1 - Tp] === op[op.length - 1 - Tp];) Tp++;
+          kp: qY
+        } = HY;
+        if (qY && null !== qY.text && performance.now() - qY.at < YQ) {
+          const QY = function(YY, QY) {
+            if (YY === QY) return null;
+            const bY = Math.min(YY.length, QY.length);
+            let lY = 0;
+            for (; lY < bY && YY[lY] === QY[lY];) lY++;
+            let HY = 0;
+            for (; HY < bY - lY && YY[YY.length - 1 - HY] === QY[QY.length - 1 - HY];) HY++;
             return {
-              from: Zp,
-              to: pp.length - Tp,
-              insert: op.slice(Zp, op.length - Tp)
+              from: lY,
+              to: YY.length - HY,
+              insert: QY.slice(lY, QY.length - HY)
             }
-          }(pp.state.doc.toString(), Op.text);
-          null !== op && pp.dispatch({
-            changes: op,
-            userEvent: Op.placed ? "input" : void 0
+          }(YY.state.doc.toString(), qY.text);
+          null !== QY && YY.dispatch({
+            changes: QY,
+            userEvent: qY.placed ? "input" : void 0
           })
         }
         const {
-          doc: Dp
-        } = pp.state, ap = Dp.line(Math.min(Math.max(Tp.line, 1), Dp.lines)), Bp = ap.from + Math.min(null !== (Zp = Tp.column) && void 0 !== Zp ? Zp : 0, ap.length);
-        pp.dispatch({
+          doc: BY
+        } = YY.state, VY = BY.line(Math.min(Math.max(HY.line, 1), BY.lines)), yY = VY.from + Math.min(null !== (lY = HY.column) && void 0 !== lY ? lY : 0, VY.length);
+        YY.dispatch({
           selection: {
-            anchor: Bp
+            anchor: yY
           },
-          effects: zp.c.scrollIntoView(Bp, {
+          effects: vY.e.scrollIntoView(yY, {
             y: "center"
           }),
-          userEvent: null !== Op && void 0 !== Op && Op.placed ? "select" : void 0
-        }), !1 !== (null === Op || void 0 === Op ? void 0 : Op.focused) && pp.focus()
+          userEvent: null !== qY && void 0 !== qY && qY.placed ? "select" : void 0
+        }), !1 !== (null === qY || void 0 === qY ? void 0 : qY.focused) && YY.focus()
       };
-      return (0, Rp.f)("CodeEditorGoToLine", (op => {
-        gp.current = op, Zp(pp.current)
-      })), (0, Rp.f)("CodeEditorKeepEdits", (() => {
-        const Zp = pp.current;
-        if (null === Zp || !Zp.dom.isConnected || null === op) return;
+      return (0, mY.e)("CodeEditorGoToLine", (QY => {
+        bY.current = QY, lY(YY.current)
+      })), (0, mY.e)("CodeEditorKeepEdits", (() => {
+        const lY = YY.current;
+        if (null === lY || !lY.dom.isConnected || null === QY) return;
         const {
-          doc: Tp,
-          selection: zp
-        } = Zp.state, {
-          head: Op
-        } = zp.main, Dp = Tp.lineAt(Op), ap = {
-          text: (0, yp.l)(Zp.state).length > 0 ? Tp.toString() : null,
+          doc: HY,
+          selection: vY
+        } = lY.state, {
+          head: qY
+        } = vY.main, BY = HY.lineAt(qY), VY = {
+          text: (0, jY.l)(lY.state).length > 0 ? HY.toString() : null,
           at: performance.now(),
-          focused: Zp.hasFocus,
-          placed: po(Zp.state)
+          focused: lY.hasFocus,
+          placed: kY(lY.state)
         };
-        gp.current = {
-          path: op,
-          line: Dp.number,
-          column: Op - Dp.from,
-          Ol: ap
+        bY.current = {
+          path: QY,
+          line: BY.number,
+          column: qY - BY.from,
+          kp: VY
         }
-      })), pp => {
-        var Tp;
-        const zp = gp.current;
-        !1 === (null === zp || void 0 === zp || null === (Tp = zp.Ol) || void 0 === Tp ? void 0 : Tp.focused) && zp.path === op || pp.focus(), Zp(pp)
+      })), YY => {
+        var HY;
+        const vY = bY.current;
+        !1 === (null === vY || void 0 === vY || null === (HY = vY.kp) || void 0 === HY ? void 0 : HY.focused) && vY.path === QY || YY.focus(), lY(YY)
       }
     }
-    var Zo = gp(5225),
-      To = gp(1521);
+    var bQ = bY(5126),
+      lQ = bY(1517);
 
-    function zo(pp, op) {
+    function HQ(YY, QY) {
       const {
-        t: gp
-      } = (0, To.D)();
-      (0, Rp.f)("CodeEditorInsertText", (Zp => {
+        t: bY
+      } = (0, lQ.B)();
+      (0, mY.e)("CodeEditorInsertText", (lY => {
         let {
-          text: Tp,
-          focus: zp
-        } = Zp;
-        const Op = pp.current,
-          Dp = null !== Op && void 0 !== Op && Op.dom.isConnected ? function(pp, op) {
-            if (!po(pp)) return null;
+          text: HY,
+          focus: vY
+        } = lY;
+        const qY = YY.current,
+          BY = null !== qY && void 0 !== qY && qY.dom.isConnected ? function(YY, QY) {
+            if (!kY(YY)) return null;
             const {
-              from: gp,
-              to: Zp
-            } = pp.selection.main, Tp = gp + op.length;
+              from: bY,
+              to: lY
+            } = YY.selection.main, HY = bY + QY.length;
             return {
               changes: {
-                from: gp,
-                to: Zp,
-                insert: op
+                from: bY,
+                to: lY,
+                insert: QY
               },
               selection: {
-                anchor: Tp
+                anchor: HY
               },
-              effects: [Jp.h.scrollIntoView(Tp, {
+              effects: [hY.i.scrollIntoView(HY, {
                 y: "center"
-              }), tp.of({
-                from: gp,
-                to: Tp
+              }), XY.of({
+                from: bY,
+                to: HY
               })],
               userEvent: "input"
             }
-          }(Op.state, Tp) : null;
-        null !== Op && null !== Dp ? (Op.dispatch(Dp), zp && Op.focus(), setTimeout((() => {
-          Op.dom.isConnected && Op.dispatch({
-            effects: tp.of(null)
+          }(qY.state, HY) : null;
+        null !== qY && null !== BY ? (qY.dispatch(BY), vY && qY.focus(), setTimeout((() => {
+          qY.dom.isConnected && qY.dispatch({
+            effects: XY.of(null)
           })
-        }), 1500)) : (0, Zo.h)(Tp).then((() => {
-          op({
-            message: gp("codeEditorWorld:pickCopied", {
-              coords: Tp
+        }), 1500)) : (0, bQ.k)(HY).then((() => {
+          QY({
+            message: bY("codeEditorWorld:pickCopied", {
+              coords: HY
             }),
             type: "success"
           })
-        }), (pp => {
-          console.error("Pick could not copy the coordinates", pp), op({
-            message: gp("codeEditorWorld:pickPlaceCursor", {
-              coords: Tp
+        }), (YY => {
+          console.error("Pick could not copy the coordinates", YY), QY({
+            message: bY("codeEditorWorld:pickPlaceCursor", {
+              coords: HY
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Oo = gp(54638);
-    const Do = "#e45649",
-      ao = "#383a42",
-      Bo = "#696c77",
-      Io = "#986801",
-      bo = "#e5e5e6",
-      jo = "#fafafa",
-      qo = "#eaeaeb",
-      Co = "#526fff",
-      io = Jp.h.theme({
+    var vQ = bY(54832);
+    const qQ = "#e45649",
+      BQ = "#383a42",
+      VQ = "#696c77",
+      yQ = "#986801",
+      pQ = "#e5e5e6",
+      ZQ = "#fafafa",
+      fQ = "#eaeaeb",
+      CQ = "#526fff",
+      oQ = hY.i.theme({
         "&": {
-          color: ao,
-          backgroundColor: jo
+          color: BQ,
+          backgroundColor: ZQ
         },
         ".cm-content": {
-          caretColor: Co
+          caretColor: CQ
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Co
+          borderLeftColor: CQ
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: ao
+          color: BQ
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -358,12 +358,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: jo,
-          color: Bo,
+          backgroundColor: ZQ,
+          color: VQ,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: bo
+          backgroundColor: pQ
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -372,88 +372,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: qo
+          backgroundColor: fQ
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: qo,
-          borderBottomColor: qo
+          borderTopColor: fQ,
+          borderBottomColor: fQ
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: bo,
-            color: ao
+            backgroundColor: pQ,
+            color: BQ
           }
         }
       }, {
         dark: !1
       }),
-      Uo = cp.c.define([{
-        tag: Oo.i.keyword,
+      FQ = WY.b.define([{
+        tag: vQ.g.keyword,
         color: "#a626a4"
       }, {
-        tag: [Oo.i.name, Oo.i.deleted, Oo.i.character, Oo.i.propertyName, Oo.i.macroName],
-        color: Do
+        tag: [vQ.g.name, vQ.g.deleted, vQ.g.character, vQ.g.propertyName, vQ.g.macroName],
+        color: qQ
       }, {
-        tag: [Oo.i.function(Oo.i.variableName), Oo.i.labelName],
+        tag: [vQ.g.function(vQ.g.variableName), vQ.g.labelName],
         color: "#4078f2"
       }, {
-        tag: [Oo.i.color, Oo.i.constant(Oo.i.name), Oo.i.standard(Oo.i.name)],
-        color: Io
+        tag: [vQ.g.color, vQ.g.constant(vQ.g.name), vQ.g.standard(vQ.g.name)],
+        color: yQ
       }, {
-        tag: [Oo.i.definition(Oo.i.name), Oo.i.separator],
-        color: ao
+        tag: [vQ.g.definition(vQ.g.name), vQ.g.separator],
+        color: BQ
       }, {
-        tag: [Oo.i.typeName, Oo.i.className, Oo.i.number, Oo.i.changed, Oo.i.annotation, Oo.i.modifier, Oo.i.self, Oo.i.namespace],
+        tag: [vQ.g.typeName, vQ.g.className, vQ.g.number, vQ.g.changed, vQ.g.annotation, vQ.g.modifier, vQ.g.self, vQ.g.namespace],
         color: "#c18401"
       }, {
-        tag: [Oo.i.operator, Oo.i.operatorKeyword, Oo.i.url, Oo.i.escape, Oo.i.regexp, Oo.i.link, Oo.i.special(Oo.i.string)],
+        tag: [vQ.g.operator, vQ.g.operatorKeyword, vQ.g.url, vQ.g.escape, vQ.g.regexp, vQ.g.link, vQ.g.special(vQ.g.string)],
         color: "#0184bc"
       }, {
-        tag: [Oo.i.meta, Oo.i.comment],
-        color: Bo
+        tag: [vQ.g.meta, vQ.g.comment],
+        color: VQ
       }, {
-        tag: Oo.i.strong,
+        tag: vQ.g.strong,
         fontWeight: "bold"
       }, {
-        tag: Oo.i.emphasis,
+        tag: vQ.g.emphasis,
         fontStyle: "italic"
       }, {
-        tag: Oo.i.strikethrough,
+        tag: vQ.g.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: Oo.i.link,
-        color: Bo,
+        tag: vQ.g.link,
+        color: VQ,
         textDecoration: "underline"
       }, {
-        tag: Oo.i.heading,
+        tag: vQ.g.heading,
         fontWeight: "bold",
-        color: Do
+        color: qQ
       }, {
-        tag: [Oo.i.atom, Oo.i.bool, Oo.i.special(Oo.i.variableName)],
-        color: Io
+        tag: [vQ.g.atom, vQ.g.bool, vQ.g.special(vQ.g.variableName)],
+        color: yQ
       }, {
-        tag: [Oo.i.processingInstruction, Oo.i.string, Oo.i.inserted],
+        tag: [vQ.g.processingInstruction, vQ.g.string, vQ.g.inserted],
         color: "#50a14f"
       }, {
-        tag: Oo.i.invalid,
+        tag: vQ.g.invalid,
         color: "#000000"
       }]),
-      ro = [io, (0, cp.kb)(Uo)];
-    var Vo = gp(41724),
-      vo = gp(54761);
-    const So = zp.i.define(),
-      Ro = zp.m.define({
+      xQ = [oQ, (0, WY.cb)(FQ)];
+    var KQ = bY(41966),
+      eQ = bY(54948);
+    const DQ = vY.j.define(),
+      GQ = vY.k.define({
         create: () => !1,
-        update(pp, op) {
-          for (const gp of op.effects) gp.is(So) && (pp = gp.value);
-          return pp
+        update(YY, QY) {
+          for (const bY of QY.effects) bY.is(DQ) && (YY = bY.value);
+          return YY
         }
       }),
-      Fo = [{
+      AQ = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -464,165 +464,165 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function Ao(pp, op) {
-      return [Ro, zp.p.fromClass(class {
-        constructor(pp) {
-          this.view = pp, this.onDown = pp => {
-            const op = pp.target instanceof Element && null !== pp.target.closest(".cm-tooltip");
-            0 !== pp.button || op || this.view.state.field(Ro) || this.view.dispatch({
-              effects: So.of(!0)
+    function LQ(YY, QY) {
+      return [GQ, vY.m.fromClass(class {
+        constructor(YY) {
+          this.view = YY, this.onDown = YY => {
+            const QY = YY.target instanceof Element && null !== YY.target.closest(".cm-tooltip");
+            0 !== YY.button || QY || this.view.state.field(GQ) || this.view.dispatch({
+              effects: DQ.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(Ro) && this.view.dispatch({
-              effects: So.of(!1)
+            this.view.state.field(GQ) && this.view.dispatch({
+              effects: DQ.of(!1)
             })
-          }, pp.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, YY.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), zp.v.compute(["selection", Ro], (gp => function(pp, op, gp) {
-        const Zp = pp.selection.main;
-        return Zp.empty || pp.field(Ro) || pp.sliceDoc(Zp.from, Zp.to).trim().length < 2 ? null : {
-          pos: Zp.from,
+      }), vY.t.compute(["selection", GQ], (bY => function(YY, QY, bY) {
+        const lY = YY.selection.main;
+        return lY.empty || YY.field(GQ) || YY.sliceDoc(lY.from, lY.to).trim().length < 2 ? null : {
+          pos: lY.from,
           above: !0,
-          create: pp => {
-            const Zp = document.createElement("div");
-            Zp.className = "CodeSelectionActions", Zp.setAttribute("role", "toolbar"), Zp.setAttribute("aria-label", "AI Helper: picked code");
+          create: YY => {
+            const lY = document.createElement("div");
+            lY.className = "CodeSelectionActions", lY.setAttribute("role", "toolbar"), lY.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: Tp,
-                label: zp
+                action: HY,
+                label: vY
               }
-              of Fo) {
-              if (!gp && "explain" !== Tp) continue;
-              const Op = document.createElement("button");
-              Op.type = "button", Op.textContent = zp, "change" !== Tp && (Op.title = vo.b, Op.dataset.asksAi = "true"), Op.addEventListener("mousedown", (pp => {
-                pp.preventDefault()
-              })), Op.addEventListener("click", (() => {
-                const gp = pp.state.selection.main;
-                if (gp.empty) return;
-                const Zp = {
-                  action: Tp,
-                  path: op,
-                  fromLine: pp.state.doc.lineAt(gp.from).number,
-                  toLine: pp.state.doc.lineAt(gp.to > gp.from && pp.state.doc.lineAt(gp.to).from === gp.to ? gp.to - 1 : gp.to).number,
-                  text: pp.state.sliceDoc(gp.from, gp.to)
+              of AQ) {
+              if (!bY && "explain" !== HY) continue;
+              const qY = document.createElement("button");
+              qY.type = "button", qY.textContent = vY, "change" !== HY && (qY.title = eQ.d, qY.dataset.asksAi = "true"), qY.addEventListener("mousedown", (YY => {
+                YY.preventDefault()
+              })), qY.addEventListener("click", (() => {
+                const bY = YY.state.selection.main;
+                if (bY.empty) return;
+                const lY = {
+                  action: HY,
+                  path: QY,
+                  fromLine: YY.state.doc.lineAt(bY.from).number,
+                  toLine: YY.state.doc.lineAt(bY.to > bY.from && YY.state.doc.lineAt(bY.to).from === bY.to ? bY.to - 1 : bY.to).number,
+                  text: YY.state.sliceDoc(bY.from, bY.to)
                 };
-                Mp.e.Zl("WorldCodeAiSelection", Zp), pp.dispatch({
+                gY.n.Rp("WorldCodeAiSelection", lY), YY.dispatch({
                   selection: {
-                    anchor: gp.to
+                    anchor: bY.to
                   }
                 })
-              })), Zp.appendChild(Op)
+              })), lY.appendChild(qY)
             }
             return {
-              dom: Zp
+              dom: lY
             }
           }
         }
-      }(gp, pp, op)))]
+      }(bY, YY, QY)))]
     }
 
-    function yo(pp, op, gp) {
-      const Zp = gp || "\n",
-        Tp = pp.getSourceFile(op);
-      (null === Tp || void 0 === Tp ? void 0 : Tp.text) !== Zp && (Tp && pp.deleteFile(op), pp.createFile(op, Zp))
+    function mQ(YY, QY, bY) {
+      const lY = bY || "\n",
+        HY = YY.getSourceFile(QY);
+      (null === HY || void 0 === HY ? void 0 : HY.text) !== lY && (HY && YY.deleteFile(QY), YY.createFile(QY, lY))
     }
-    const so = new WeakMap;
+    const PQ = new WeakMap;
 
-    function Jo(pp, op) {
-      let gp;
-      const Zp = new Map;
-      return Tp => {
-        var zp, Op, Dp;
-        null === (zp = gp) || void 0 === zp || zp.disconnect(), gp = new ko;
-        const ap = gp.whenVisible,
-          Bp = pp.languageService.getCompletionsAtPosition(op, Tp.pos, {}),
-          Ip = pp.getSourceFile(op);
-        if (!Bp) return {
-          from: Tp.pos,
+    function rQ(YY, QY) {
+      let bY;
+      const lY = new Map;
+      return HY => {
+        var vY, qY, BY;
+        null === (vY = bY) || void 0 === vY || vY.disconnect(), bY = new cQ;
+        const VY = bY.whenVisible,
+          yY = YY.languageService.getCompletionsAtPosition(QY, HY.pos, {}),
+          pY = YY.getSourceFile(QY);
+        if (!yY) return {
+          from: HY.pos,
           options: []
         };
-        let lp = null !== (Op = null === (Dp = Bp.optionalReplacementSpan) || void 0 === Dp ? void 0 : Dp.start) && void 0 !== Op ? Op : Tp.pos;
-        if (!Bp.optionalReplacementSpan) {
-          const pp = Tp.state.doc.sliceString(0, Tp.pos);
-          for (; lp > 0 && /[\w$]/.test(pp[lp - 1]);) lp--
+        let ZY = null !== (qY = null === (BY = yY.optionalReplacementSpan) || void 0 === BY ? void 0 : BY.start) && void 0 !== qY ? qY : HY.pos;
+        if (!yY.optionalReplacementSpan) {
+          const YY = HY.state.doc.sliceString(0, HY.pos);
+          for (; ZY > 0 && /[\w$]/.test(YY[ZY - 1]);) ZY--
         }
-        const bp = Bp.entries.filter((pp => pp.kind !== Cp().ScriptElementKind.warning));
+        const fY = yY.entries.filter((YY => YY.kind !== FY().ScriptElementKind.warning));
         return {
-          from: lp,
-          options: bp.map((gp => {
-            var zp, Op, Dp, Bp;
-            const bp = null !== (zp = null === (Op = gp.replacementSpan) || void 0 === Op ? void 0 : Op.start) && void 0 !== zp ? zp : lp,
-              jp = gp.replacementSpan ? gp.replacementSpan.start + gp.replacementSpan.length : Tp.pos,
-              qp = null !== (Dp = gp.insertText) && void 0 !== Dp ? Dp : gp.name;
-            let ip;
-            const Up = () => (ip || pp.getSourceFile(op) !== Ip || (ip = pp.languageService.getCompletionEntryDetails(op, Tp.pos, gp.name, {}, gp.source, {}, gp.data)), ip),
-              rp = {
-                label: gp.name,
+          from: ZY,
+          options: fY.map((bY => {
+            var vY, qY, BY, yY;
+            const fY = null !== (vY = null === (qY = bY.replacementSpan) || void 0 === qY ? void 0 : qY.start) && void 0 !== vY ? vY : ZY,
+              CY = bY.replacementSpan ? bY.replacementSpan.start + bY.replacementSpan.length : HY.pos,
+              oY = null !== (BY = bY.insertText) && void 0 !== BY ? BY : bY.name;
+            let xY;
+            const KY = () => (xY || YY.getSourceFile(QY) !== pY || (xY = YY.languageService.getCompletionEntryDetails(QY, HY.pos, bY.name, {}, bY.source, {}, bY.data)), xY),
+              eY = {
+                label: bY.name,
                 info: () => {
-                  var pp;
-                  const op = Cp().displayPartsToString(null === (pp = Up()) || void 0 === pp ? void 0 : pp.documentation);
-                  return op ? document.createTextNode(op) : null
+                  var YY;
+                  const QY = FY().displayPartsToString(null === (YY = KY()) || void 0 === YY ? void 0 : YY.documentation);
+                  return QY ? document.createTextNode(QY) : null
                 },
-                apply: pp => {
-                  pp.dispatch({
+                apply: YY => {
+                  YY.dispatch({
                     changes: {
-                      from: bp,
-                      to: jp,
-                      insert: qp
+                      from: fY,
+                      to: CY,
+                      insert: oY
                     },
                     selection: {
-                      anchor: bp + qp.length
+                      anchor: fY + oY.length
                     }
                   })
                 }
               };
-            return so.set(rp, {
-              details: Up,
-              whenVisible: ap,
-              knownType: Zp,
-              typeKey: `${gp.name}\0${null!==(Bp=gp.source)&&void 0!==Bp?Bp:""}`
-            }), rp
+            return PQ.set(eY, {
+              details: KY,
+              whenVisible: VY,
+              knownType: lY,
+              typeKey: `${bY.name}\0${null!==(yY=bY.source)&&void 0!==yY?yY:""}`
+            }), eY
           }))
         }
       }
     }
-    const Lo = {
+    const jQ = {
       position: 80,
-      render(pp) {
-        const op = so.get(pp);
-        if (!op) return null;
-        const gp = document.createElement("span");
-        return gp.className = "cm-completionDetail", gp.textContent = op.knownType.get(op.typeKey) || "\xa0", op.whenVisible(gp, (() => {
-          const pp = op.details();
-          if (pp) {
-            const Zp = Cp().displayPartsToString(pp.displayParts);
-            op.knownType.set(op.typeKey, Zp), gp.textContent = Zp || "\xa0"
+      render(YY) {
+        const QY = PQ.get(YY);
+        if (!QY) return null;
+        const bY = document.createElement("span");
+        return bY.className = "cm-completionDetail", bY.textContent = QY.knownType.get(QY.typeKey) || "\xa0", QY.whenVisible(bY, (() => {
+          const YY = QY.details();
+          if (YY) {
+            const lY = FY().displayPartsToString(YY.displayParts);
+            QY.knownType.set(QY.typeKey, lY), bY.textContent = lY || "\xa0"
           }
-        })), gp
+        })), bY
       }
     };
-    class ko {
+    class cQ {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((pp => {
-          for (const Zp of pp) {
-            var op, gp;
-            if (Zp.isIntersecting) null === (op = this.observer) || void 0 === op || op.unobserve(Zp.target), null === (gp = this.callbacks.get(Zp.target)) || void 0 === gp || gp()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((YY => {
+          for (const lY of YY) {
+            var QY, bY;
+            if (lY.isIntersecting) null === (QY = this.observer) || void 0 === QY || QY.unobserve(lY.target), null === (bY = this.callbacks.get(lY.target)) || void 0 === bY || bY()
           }
-        })), this.whenVisible = (pp, op) => {
-          this.observer ? (this.callbacks.set(pp, op), this.observer.observe(pp)) : op()
+        })), this.whenVisible = (YY, QY) => {
+          this.observer ? (this.callbacks.set(YY, QY), this.observer.observe(YY)) : QY()
         }
       }
       disconnect() {
-        var pp;
-        null === (pp = this.observer) || void 0 === pp || pp.disconnect()
+        var YY;
+        null === (YY = this.observer) || void 0 === YY || YY.disconnect()
       }
     }
-    var Mo = gp(1620);
-    const no = new Set(["(", "{", "[", "<"]),
-      Xo = new Set([")", "}", "]", ">"]),
-      mo = {
+    var hQ = bY(1418);
+    const wQ = new Set(["(", "{", "[", "<"]),
+      dQ = new Set([")", "}", "]", ">"]),
+      gQ = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -630,170 +630,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function Wo(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function zQ(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function gp(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Zp = [];
-        for (const Tp of pp) {
-          let pp;
-          pp = "punctuation" === Tp.kind ? mo.text : "parameterName" === Tp.kind ? mo.parameterName : op, Zp.push({
-            str: Tp.text,
+      function bY(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const lY = [];
+        for (const HY of YY) {
+          let YY;
+          YY = "punctuation" === HY.kind ? gQ.text : "parameterName" === HY.kind ? gQ.parameterName : QY, lY.push({
+            str: HY.text,
             style: {
-              color: pp,
-              opacity: gp ? .5 : void 0
+              color: YY,
+              opacity: bY ? .5 : void 0
             }
           })
         }
-        return Zp
+        return lY
       }
-      const Zp = [];
-      if (Zp.push(...gp(pp.prefixDisplayParts, mo.text)), pp.parameters.length > 0) {
-        Zp.push("\n");
-        for (let Tp = 0; Tp < pp.parameters.length; Tp++) {
-          const zp = pp.parameters[Tp];
-          Zp.push("\t"), Zp.push(...gp(zp.displayParts, mo.parameter, null !== op && Tp !== op)), Zp.push("\n")
+      const lY = [];
+      if (lY.push(...bY(YY.prefixDisplayParts, gQ.text)), YY.parameters.length > 0) {
+        lY.push("\n");
+        for (let HY = 0; HY < YY.parameters.length; HY++) {
+          const vY = YY.parameters[HY];
+          lY.push("\t"), lY.push(...bY(vY.displayParts, gQ.parameter, null !== QY && HY !== QY)), lY.push("\n")
         }
       }
-      return Zp.push(...gp(pp.suffixDisplayParts, mo.suffix)), pp.documentation && (Zp.push("\n\n"), Zp.push(...gp(pp.documentation, mo.docs))), Zp
+      return lY.push(...bY(YY.suffixDisplayParts, gQ.suffix)), YY.documentation && (lY.push("\n\n"), lY.push(...bY(YY.documentation, gQ.docs))), lY
     }
-    var co = function(pp) {
-      return pp[pp.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", pp[pp.DuplicateIdentifier = 2300] = "DuplicateIdentifier", pp
-    }(co || {});
-    const Go = new Set([co.DuplicateIdentifier]),
-      wo = new Set([co.VariableDefinedElsewhere]),
-      Po = new Set([]),
-      Ho = "/index.js";
+    var iQ = function(YY) {
+      return YY[YY.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", YY[YY.DuplicateIdentifier = 2300] = "DuplicateIdentifier", YY
+    }(iQ || {});
+    const uQ = new Set([iQ.DuplicateIdentifier]),
+      OQ = new Set([iQ.VariableDefinedElsewhere]),
+      WQ = new Set([]),
+      tQ = "/index.js";
 
-    function uo(pp) {
-      return "/" + pp
-    }
-
-    function Yo(pp) {
-      return !!pp && ((0, vp.o)(pp) || (0, vp.k)(pp))
+    function EQ(YY) {
+      return "/" + YY
     }
 
-    function xo(pp, op, gp) {
+    function UQ(YY) {
+      return !!YY && ((0, AY.m)(YY) || (0, AY.i)(YY))
+    }
+
+    function NQ(YY, QY, bY) {
       return () => {
-        let Zp = [...op.languageService.getSemanticDiagnostics(gp), ...op.languageService.getSyntacticDiagnostics(gp)];
-        return Zp = Zp.filter((pp => !(0, Fp.G)(pp.start) && !(0, Fp.G)(pp.length) && !Go.has(pp.code))), pp || (Zp = Zp.filter((pp => !wo.has(pp.code)))), Zp.map((pp => ({
-          from: pp.start,
-          to: pp.start + pp.length,
-          message: "string" === typeof pp.messageText ? pp.messageText : pp.messageText.messageText,
-          severity: Po.has(pp.code) ? "warning" : "error"
+        let lY = [...QY.languageService.getSemanticDiagnostics(bY), ...QY.languageService.getSyntacticDiagnostics(bY)];
+        return lY = lY.filter((YY => !(0, PY.E)(YY.start) && !(0, PY.E)(YY.length) && !uQ.has(YY.code))), YY || (lY = lY.filter((YY => !OQ.has(YY.code)))), lY.map((YY => ({
+          from: YY.start,
+          to: YY.start + YY.length,
+          message: "string" === typeof YY.messageText ? YY.messageText : YY.messageText.messageText,
+          severity: WQ.has(YY.code) ? "warning" : "error"
         })))
       }
     }
 
-    function Qo(pp) {
-      return op => {
-        const gp = document.createElement("div");
-        gp.className = "CodeEditorTooltip";
-        let Zp = !1;
+    function IQ(YY) {
+      return QY => {
+        const bY = document.createElement("div");
+        bY.className = "CodeEditorTooltip";
+        let lY = !1;
         return queueMicrotask((() => {
-          Zp || (Dp.render((0, Mo.jsx)(bp.d, {
-            text: pp
-          }), gp), op.requestMeasure())
+          lY || (BY.render((0, hQ.jsx)(fY.b, {
+            text: YY
+          }), bY), QY.requestMeasure())
         })), {
-          dom: gp,
+          dom: bY,
           destroy() {
-            Zp = !0, queueMicrotask((() => {
-              Dp.unmountComponentAtNode(gp)
+            lY = !0, queueMicrotask((() => {
+              BY.unmountComponentAtNode(bY)
             }))
           }
         }
       }
     }
 
-    function Eo(pp, op, gp) {
-      return Zp => {
-        var Tp;
-        if (!op) return [];
-        const zp = null === (Tp = Zp.selection.tl[0]) || void 0 === Tp ? void 0 : Tp.head;
-        if (void 0 === zp) return [];
-        const Op = pp.languageService.getSignatureHelpItems(gp, zp, {});
-        if (!Op || !Op.items.length) return [];
-        const Dp = Op.applicableSpan.start - Op.items[0].prefixDisplayParts.map((pp => pp.text)).join("").length,
-          ap = Op.applicableSpan.start,
-          Bp = Zp.doc.lineAt(zp),
-          Ip = Bp.from,
-          lp = Math.min(Bp.to, zp);
-        let bp, jp;
-        return Dp < Ip ? (bp = Ip, jp = lp) : (bp = Dp, jp = ap), [{
-          pos: bp,
-          end: jp,
+    function sQ(YY, QY, bY) {
+      return lY => {
+        var HY;
+        if (!QY) return [];
+        const vY = null === (HY = lY.selection.TZ[0]) || void 0 === HY ? void 0 : HY.head;
+        if (void 0 === vY) return [];
+        const qY = YY.languageService.getSignatureHelpItems(bY, vY, {});
+        if (!qY || !qY.items.length) return [];
+        const BY = qY.applicableSpan.start - qY.items[0].prefixDisplayParts.map((YY => YY.text)).join("").length,
+          VY = qY.applicableSpan.start,
+          yY = lY.doc.lineAt(vY),
+          pY = yY.from,
+          ZY = Math.min(yY.to, vY);
+        let fY, CY;
+        return BY < pY ? (fY = pY, CY = ZY) : (fY = BY, CY = VY), [{
+          pos: fY,
+          end: CY,
           above: !1,
-          create: Qo(Wo(Op.items[0], Op.argumentIndex))
+          create: IQ(zQ(qY.items[0], qY.argumentIndex))
         }]
       }
     }
 
-    function ho(pp, op) {
-      return (gp, Zp, Tp) => {
-        const zp = pp.languageService.getQuickInfoAtPosition(op, Zp);
-        if (!zp) return [];
-        const Op = zp.textSpan.start,
-          Dp = zp.textSpan.start + zp.textSpan.length;
-        if (Zp < Op || Zp >= Dp) return [];
-        if (zp.kind === Cp().ScriptElementKind.memberFunctionElement || zp.kind === Cp().ScriptElementKind.variableElement && "declare" === zp.kindModifiers) {
-          const pp = zp.displayParts.findIndex((pp => "space" === pp.kind)); - 1 !== pp && (zp.displayParts = zp.displayParts.slice(pp));
-          const op = {
+    function nQ(YY, QY) {
+      return (bY, lY, HY) => {
+        const vY = YY.languageService.getQuickInfoAtPosition(QY, lY);
+        if (!vY) return [];
+        const qY = vY.textSpan.start,
+          BY = vY.textSpan.start + vY.textSpan.length;
+        if (lY < qY || lY >= BY) return [];
+        if (vY.kind === FY().ScriptElementKind.memberFunctionElement || vY.kind === FY().ScriptElementKind.variableElement && "declare" === vY.kindModifiers) {
+          const YY = vY.displayParts.findIndex((YY => "space" === YY.kind)); - 1 !== YY && (vY.displayParts = vY.displayParts.slice(YY));
+          const QY = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            gp = zp.displayParts.findIndex((pp => "punctuation" === pp.kind && "(" === pp.text)); - 1 !== gp && (op.prefixDisplayParts = zp.displayParts.slice(0, gp + 1), zp.displayParts = zp.displayParts.slice(gp + 1));
-          const Zp = zp.displayParts.findLastIndex((pp => "punctuation" === pp.kind && ")" === pp.text)); - 1 !== Zp && (op.suffixDisplayParts = zp.displayParts.slice(Zp), zp.displayParts = zp.displayParts.slice(0, Zp));
-          let Tp = 0,
-            ap = [];
-          for (const Op of zp.displayParts)
-            if (no.has(Op.text) ? Tp++ : Xo.has(Op.text) && Tp--, "lineBreak" !== Op.kind) {
-              if ("space" === Op.kind) {
-                if (0 === ap.length) continue;
-                ap.push({
+            bY = vY.displayParts.findIndex((YY => "punctuation" === YY.kind && "(" === YY.text)); - 1 !== bY && (QY.prefixDisplayParts = vY.displayParts.slice(0, bY + 1), vY.displayParts = vY.displayParts.slice(bY + 1));
+          const lY = vY.displayParts.findLastIndex((YY => "punctuation" === YY.kind && ")" === YY.text)); - 1 !== lY && (QY.suffixDisplayParts = vY.displayParts.slice(lY), vY.displayParts = vY.displayParts.slice(0, lY));
+          let HY = 0,
+            VY = [];
+          for (const qY of vY.displayParts)
+            if (wQ.has(qY.text) ? HY++ : dQ.has(qY.text) && HY--, "lineBreak" !== qY.kind) {
+              if ("space" === qY.kind) {
+                if (0 === VY.length) continue;
+                VY.push({
                   kind: "space",
                   text: " "
                 })
-              } else ap.push(Op);
-              0 === Tp && "," === Op.text && (op.parameters.push({
-                displayParts: ap
-              }), ap = [])
-            } return ap.length > 0 && op.parameters.push({
-            displayParts: ap
-          }), op.documentation = zp.documentation, [{
-            pos: Op,
-            end: Dp,
+              } else VY.push(qY);
+              0 === HY && "," === qY.text && (QY.parameters.push({
+                displayParts: VY
+              }), VY = [])
+            } return VY.length > 0 && QY.parameters.push({
+            displayParts: VY
+          }), QY.documentation = vY.documentation, [{
+            pos: qY,
+            end: BY,
             above: !0,
-            create: Qo(Wo(op))
+            create: IQ(zQ(QY))
           }]
         }
-        const ap = [];
-        for (const pp of zp.displayParts) ap.push({
-          str: pp.text,
+        const VY = [];
+        for (const YY of vY.displayParts) VY.push({
+          str: YY.text,
           style: {
-            color: mo.text
+            color: gQ.text
           }
         });
-        if (zp.documentation) {
-          ap.push("\n\n");
-          for (const pp of zp.documentation) ap.push({
-            str: pp.text,
+        if (vY.documentation) {
+          VY.push("\n\n");
+          for (const YY of vY.documentation) VY.push({
+            str: YY.text,
             style: {
-              color: mo.docs
+              color: gQ.docs
             }
           })
         }
         return [{
-          pos: Op,
-          end: Dp,
+          pos: qY,
+          end: BY,
           above: !0,
-          create: Qo(ap)
+          create: IQ(VY)
         }]
       }
     }
-    const to = {
+    const MQ = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -812,212 +812,212 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Cp().SemicolonPreference.Insert
+      semicolons: FY().SemicolonPreference.Insert
     };
-    const eo = zp.i.define(),
-      fo = {
+    const aQ = vY.j.define(),
+      XQ = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function Ko(pp) {
+    function TQ(YY) {
       let {
-        isLobbyCode: op,
-        code: gp,
-        onChange: Dp,
-        canEditCode: bp,
-        setTemporaryMessage: qp,
-        onEscape: Fp,
-        showTooltips: Qp,
-        lightMode: Ep,
-        collabState: tp,
-        onRemoteDocChange: ep,
-        files: fp,
-        activePath: Kp,
-        pluginName: po,
-        pluginFile: oo,
-        pluginSource: Zo,
-        setActiveDocReplacer: To,
-        showAiHints: Oo,
-        canAiChangeCode: Do = bp
-      } = pp;
-      const [ao, Bo] = (0, Op.useState)(null), Io = null === tp || void 0 === tp ? void 0 : tp.version, bo = null === tp || void 0 === tp ? void 0 : tp.clientID, jo = (0, Op.useRef)({
-        isLobbyCode: op,
-        files: fp,
-        code: gp,
-        activePath: Kp
-      }), qo = (0, Op.useRef)(ep);
-      qo.current = ep;
-      const Co = (0, Op.useRef)(null),
-        io = (0, Op.useRef)(tp);
-      io.current = tp;
-      const Uo = (0, Op.useRef)(null),
-        vo = (0, Op.useRef)(null),
-        So = (0, Op.useRef)(null),
-        Ro = (0, Op.useRef)(Fp);
-      Ro.current = Fp;
-      const Fo = (0, Op.useRef)(gp);
-      Fo.current = gp;
-      const so = (0, Op.useRef)(Zo);
-      so.current = Zo;
-      const ko = function(pp, op, gp, Zp) {
-        return gp ? `/plugin-preview/${gp}/${null!==Zp&&void 0!==Zp?Zp:"index.ts"}` : pp ? uo(null !== op && void 0 !== op ? op : Vp.f) : Ho
-      }(op, Kp, po, oo);
-      (0, Op.useEffect)((() => {
+        isLobbyCode: QY,
+        code: bY,
+        onChange: BY,
+        canEditCode: fY,
+        setTemporaryMessage: oY,
+        onEscape: PY,
+        showTooltips: nY,
+        lightMode: MY,
+        collabState: XY,
+        onRemoteDocChange: TY,
+        files: RY,
+        activePath: SY,
+        pluginName: kY,
+        pluginFile: YQ,
+        pluginSource: bQ,
+        setActiveDocReplacer: lQ,
+        showAiHints: vQ,
+        canAiChangeCode: qQ = fY
+      } = YY;
+      const [BQ, VQ] = (0, qY.useState)(null), yQ = null === XY || void 0 === XY ? void 0 : XY.version, pQ = null === XY || void 0 === XY ? void 0 : XY.clientID, ZQ = (0, qY.useRef)({
+        isLobbyCode: QY,
+        files: RY,
+        code: bY,
+        activePath: SY
+      }), fQ = (0, qY.useRef)(TY);
+      fQ.current = TY;
+      const CQ = (0, qY.useRef)(null),
+        oQ = (0, qY.useRef)(XY);
+      oQ.current = XY;
+      const FQ = (0, qY.useRef)(null),
+        eQ = (0, qY.useRef)(null),
+        DQ = (0, qY.useRef)(null),
+        GQ = (0, qY.useRef)(PY);
+      GQ.current = PY;
+      const AQ = (0, qY.useRef)(bY);
+      AQ.current = bY;
+      const PQ = (0, qY.useRef)(bQ);
+      PQ.current = bQ;
+      const cQ = function(YY, QY, bY, lY) {
+        return bY ? `/plugin-preview/${bY}/${null!==lY&&void 0!==lY?lY:"index.ts"}` : YY ? EQ(null !== QY && void 0 !== QY ? QY : GY.i) : tQ
+      }(QY, SY, kY, YQ);
+      (0, qY.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: pp,
-            files: op,
-            code: gp,
-            activePath: Zp
-          } = jo.current, Tp = {
+            isLobbyCode: YY,
+            files: QY,
+            code: bY,
+            activePath: lY
+          } = ZQ.current, HY = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: Cp().ModuleKind.ESNext,
-            moduleResolution: Cp().ModuleResolutionKind.Bundler,
-            target: Cp().ScriptTarget.ES2015,
+            module: FY().ModuleKind.ESNext,
+            moduleResolution: FY().ModuleResolutionKind.Bundler,
+            target: FY().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(dp.c).map((pp => [pp.specifier, [pp.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(DY.i).map((YY => [YY.specifier, [YY.typesVfsPath]])))
             }
-          }, zp = new Map, Op = [];
-          if (pp) {
-            const pp = null !== op && void 0 !== op ? op : {
-              [Vp.f]: gp || "\n"
+          }, vY = new Map, qY = [];
+          if (YY) {
+            const YY = null !== QY && void 0 !== QY ? QY : {
+              [GY.i]: bY || "\n"
             };
-            for (const [op, gp] of Object.entries(pp)) {
-              const pp = uo(op);
-              zp.set(pp, gp || "\n"), Op.push(pp)
+            for (const [QY, bY] of Object.entries(YY)) {
+              const YY = EQ(QY);
+              vY.set(YY, bY || "\n"), qY.push(YY)
             }
-            const Tp = uo(null !== Zp && void 0 !== Zp ? Zp : Vp.f);
-            zp.has(Tp) ? zp.set(Tp, gp || "\n") : (zp.set(Tp, gp || "\n"), Op.push(Tp)), zp.set("/node_modules/@bloxd/index.d.ts", Ip.default), Op.push("/node_modules/@bloxd/index.d.ts");
-            for (const op of Object.values(dp.c)) {
-              zp.set(op.typesVfsPath, op.types), Op.push(op.typesVfsPath);
-              for (const [pp, gp] of Object.entries(op.files)) {
-                const Zp = `/plugin-preview/${op.name}/${pp}`;
-                zp.set(Zp, gp || "\n"), Op.push(Zp)
+            const HY = EQ(null !== lY && void 0 !== lY ? lY : GY.i);
+            vY.has(HY) ? vY.set(HY, bY || "\n") : (vY.set(HY, bY || "\n"), qY.push(HY)), vY.set("/node_modules/@bloxd/index.d.ts", pY.default), qY.push("/node_modules/@bloxd/index.d.ts");
+            for (const QY of Object.values(DY.i)) {
+              vY.set(QY.typesVfsPath, QY.types), qY.push(QY.typesVfsPath);
+              for (const [YY, bY] of Object.entries(QY.files)) {
+                const lY = `/plugin-preview/${QY.name}/${YY}`;
+                vY.set(lY, bY || "\n"), qY.push(lY)
               }
             }
-          } else zp.set(Ho, gp || "\n"), Op.push(Ho);
-          zp.set("/globals.d.ts", pp ? Bp.b : ap.d), zp.set("/lib.d.ts", lp.d), Op.push("/globals.d.ts", "/lib.d.ts");
-          const Dp = jp.e(zp),
-            bp = jp.h(Dp, Op, Cp(), Tp);
-          Bo({
-            Sl: bp,
-            fsMap: zp
+          } else vY.set(tQ, bY || "\n"), qY.push(tQ);
+          vY.set("/globals.d.ts", YY ? yY.b : VY.e), vY.set("/lib.d.ts", ZY.c), qY.push("/globals.d.ts", "/lib.d.ts");
+          const BY = CY.d(vY),
+            fY = CY.e(BY, qY, FY(), HY);
+          VQ({
+            oZ: fY,
+            fsMap: vY
           })
         }()
-      }), []), (0, Op.useEffect)((() => {
-        var pp, Zp;
-        if (!ao || !op) return;
+      }), []), (0, qY.useEffect)((() => {
+        var YY, lY;
+        if (!BQ || !QY) return;
         const {
-          Sl: Tp,
-          fsMap: zp
-        } = ao;
-        if (function(pp, op, gp) {
-            const Zp = new Set;
-            for (const [Tp, zp] of Object.entries(gp)) {
-              const gp = uo(Tp);
-              Zp.add(gp);
-              const Op = zp || "\n";
-              op.get(gp) !== Op && (op.set(gp, Op), yo(pp, gp, Op))
+          oZ: HY,
+          fsMap: vY
+        } = BQ;
+        if (function(YY, QY, bY) {
+            const lY = new Set;
+            for (const [HY, vY] of Object.entries(bY)) {
+              const bY = EQ(HY);
+              lY.add(bY);
+              const qY = vY || "\n";
+              QY.get(bY) !== qY && (QY.set(bY, qY), mQ(YY, bY, qY))
             }
-            for (const Tp of [...op.keys()]) "/globals.d.ts" === Tp || "/lib.d.ts" === Tp || Tp.startsWith("/node_modules/") || Tp.startsWith("/plugin-preview/") || Zp.has(Tp) || (op.delete(Tp), pp.getSourceFile(Tp) && pp.deleteFile(Tp))
-          }(Tp, zp, null !== fp && void 0 !== fp ? fp : {
-            [Vp.f]: gp || "\n"
-          }), po) return void yo(Tp, ko, Zo || "\n");
-        const Op = null !== (pp = null === (Zp = Co.current) || void 0 === Zp ? void 0 : Zp.state.doc.toString()) && void 0 !== pp ? pp : gp;
-        yo(Tp, ko, Op || "\n")
-      }), [fp, Kp, ao, po, Zo, ko, gp, op]), (0, Op.useEffect)((() => {
-        if (!ao) return;
+            for (const HY of [...QY.keys()]) "/globals.d.ts" === HY || "/lib.d.ts" === HY || HY.startsWith("/node_modules/") || HY.startsWith("/plugin-preview/") || lY.has(HY) || (QY.delete(HY), YY.getSourceFile(HY) && YY.deleteFile(HY))
+          }(HY, vY, null !== RY && void 0 !== RY ? RY : {
+            [GY.i]: bY || "\n"
+          }), kY) return void mQ(HY, cQ, bQ || "\n");
+        const qY = null !== (YY = null === (lY = CQ.current) || void 0 === lY ? void 0 : lY.state.doc.toString()) && void 0 !== YY ? YY : bY;
+        mQ(HY, cQ, qY || "\n")
+      }), [RY, SY, BQ, kY, bQ, cQ, bY, QY]), (0, qY.useEffect)((() => {
+        if (!BQ) return;
         const {
-          Sl: pp
-        } = ao;
-        yo(pp, ko, (po ? Zo : gp) || "\n")
-      }), [gp, po, Zo, ko, ao]), (0, Op.useEffect)((() => () => {
-        vo.current && (vo.current(), vo.current = null)
-      }), []), (0, Op.useEffect)((() => (To(((pp, op) => {
-        if (po) return !1;
-        const gp = Co.current,
-          Zp = io.current,
-          Tp = Zp ? (0, vp.y)(Zp.docKey) : null;
-        if (!gp || !Zp || Uo.current !== Zp.clientID || pp !== Tp) return !1;
-        const zp = gp.state.doc.toString();
-        return zp !== op && gp.dispatch({
+          oZ: YY
+        } = BQ;
+        mQ(YY, cQ, (kY ? bQ : bY) || "\n")
+      }), [bY, kY, bQ, cQ, BQ]), (0, qY.useEffect)((() => () => {
+        eQ.current && (eQ.current(), eQ.current = null)
+      }), []), (0, qY.useEffect)((() => (lQ(((YY, QY) => {
+        if (kY) return !1;
+        const bY = CQ.current,
+          lY = oQ.current,
+          HY = lY ? (0, AY.t)(lY.docKey) : null;
+        if (!bY || !lY || FQ.current !== lY.clientID || YY !== HY) return !1;
+        const vY = bY.state.doc.toString();
+        return vY !== QY && bY.dispatch({
           changes: {
             from: 0,
-            to: zp.length,
-            insert: op
+            to: vY.length,
+            insert: QY
           }
         }), !0
       })), () => {
-        Co.current = null, Uo.current = null, To(null)
-      })), [To, po]);
-      const no = op ? po ? null : null !== Kp && void 0 !== Kp ? Kp : Vp.f : Vo.d,
-        Xo = go(Co, no);
-      zo(Co, qp), (0, Rp.f)("FormatCode", (() => {
-        if (!ao || !Co.current || po) return;
+        CQ.current = null, FQ.current = null, lQ(null)
+      })), [lQ, kY]);
+      const wQ = QY ? kY ? null : null !== SY && void 0 !== SY ? SY : GY.i : KQ.b,
+        dQ = QQ(CQ, wQ);
+      HQ(CQ, oY), (0, mY.e)("FormatCode", (() => {
+        if (!BQ || !CQ.current || kY) return;
         const {
-          Sl: pp,
-          fsMap: gp
-        } = ao, Zp = pp.getSourceFile(ko).getFullText();
-        let Tp = 0;
-        if (op && fp)
-          for (const [op, Dp] of Object.entries(fp)) op !== (null !== Kp && void 0 !== Kp ? Kp : Vp.f) && (Tp += Dp.length);
-        const zp = function(pp, op, gp, Zp, Tp) {
-          const zp = pp.languageService.getFormattingEditsForDocument(Zp, to);
-          if (!zp.length) return Ap.b.error("Code is already formatted.");
-          zp.sort(((pp, op) => op.span.start - pp.span.start));
-          let Op = pp.getSourceFile(Zp).getFullText();
-          for (const Dp of zp) Op = Op.slice(0, Dp.span.start) + Dp.MD + Op.slice(Dp.span.start + Dp.span.length);
-          return Op !== (gp ? (0, Sp.h)(Op, Tp) : (0, Sp.f)(Op)) ? Ap.b.error("Formatting the code will go beyond the character limit.") : Ap.b.value(Op)
-        }(pp, 0, op, ko, Tp);
-        if (zp.isError()) return void qp({
-          message: zp.asError().message,
+          oZ: YY,
+          fsMap: bY
+        } = BQ, lY = YY.getSourceFile(cQ).getFullText();
+        let HY = 0;
+        if (QY && RY)
+          for (const [QY, BY] of Object.entries(RY)) QY !== (null !== SY && void 0 !== SY ? SY : GY.i) && (HY += BY.length);
+        const vY = function(YY, QY, bY, lY, HY) {
+          const vY = YY.languageService.getFormattingEditsForDocument(lY, MQ);
+          if (!vY.length) return rY.d.error("Code is already formatted.");
+          vY.sort(((YY, QY) => QY.span.start - YY.span.start));
+          let qY = YY.getSourceFile(lY).getFullText();
+          for (const BY of vY) qY = qY.slice(0, BY.span.start) + BY.xB + qY.slice(BY.span.start + BY.span.length);
+          return qY !== (bY ? (0, LY.j)(qY, HY) : (0, LY.f)(qY)) ? rY.d.error("Formatting the code will go beyond the character limit.") : rY.d.value(qY)
+        }(YY, 0, QY, cQ, HY);
+        if (vY.isError()) return void oY({
+          message: vY.asError().message,
           type: "warning"
         });
-        const Op = zp.getValue();
-        Op && (Co.current.dispatch({
+        const qY = vY.getValue();
+        qY && (CQ.current.dispatch({
           changes: {
             from: 0,
-            to: Zp.length,
-            insert: Op
+            to: lY.length,
+            insert: qY
           },
           selection: {
-            anchor: Op.length
+            anchor: qY.length
           }
-        }), yo(pp, ko, Op), Dp(Op))
+        }), mQ(YY, cQ, qY), BY(qY))
       }));
-      const mo = (0, Op.useMemo)((() => {
-        if (!ao) return [];
+      const gQ = (0, qY.useMemo)((() => {
+        if (!BQ) return [];
         const {
-          Sl: pp,
-          fsMap: gp
-        } = ao;
-        ! function(pp, op, gp, Zp) {
-          if (pp.getSourceFile(gp)) return;
-          const Tp = Zp || "\n";
-          op.set(gp, Tp), pp.createFile(gp, Tp)
-        }(pp, gp, ko, (po ? so.current : Fo.current) || "\n");
-        const Op = op && Yo(po ? null !== oo && void 0 !== oo ? oo : "index.ts" : Kp),
-          Dp = [(0, Tp.d)({
+          oZ: YY,
+          fsMap: bY
+        } = BQ;
+        ! function(YY, QY, bY, lY) {
+          if (YY.getSourceFile(bY)) return;
+          const HY = lY || "\n";
+          QY.set(bY, HY), YY.createFile(bY, HY)
+        }(YY, bY, cQ, (kY ? PQ.current : AQ.current) || "\n");
+        const qY = QY && UQ(kY ? null !== YQ && void 0 !== YQ ? YQ : "index.ts" : SY),
+          BY = [(0, HY.b)({
             jsx: !1,
-            typescript: Op
-          }), zp.e.highest(zp.c.domEventHandlers({
-            keydown: pp => (pp.stopPropagation(), !1)
-          })), zp.e.lowest(zp.c.domEventHandlers({
-            keydown: pp => "Escape" === pp.key && (Ro.current(), !0)
-          })), (0, Zp.d)({
-            override: [Jo(pp, ko)],
-            addToOptions: [Lo]
-          }), Jp.o.fromClass(class {
-            constructor(pp) {
-              this.view = pp, this.timeout = null, this.scheduleParse()
+            typescript: qY
+          }), vY.f.highest(vY.e.domEventHandlers({
+            keydown: YY => (YY.stopPropagation(), !1)
+          })), vY.f.lowest(vY.e.domEventHandlers({
+            keydown: YY => "Escape" === YY.key && (GQ.current(), !0)
+          })), (0, lY.e)({
+            override: [rQ(YY, cQ)],
+            addToOptions: [jQ]
+          }), hY.p.fromClass(class {
+            constructor(YY) {
+              this.view = YY, this.timeout = null, this.scheduleParse()
             }
-            update(pp) {
-              (pp.docChanged || pp.viewportChanged) && this.scheduleParse()
+            update(YY) {
+              (YY.docChanged || YY.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1025,215 +1025,215 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const pp = this.view.viewport.to;
-                (0, cp.mb)(this.view.state, pp) || (0, cp.O)(this.view, pp, Gp) || this.scheduleParse()
-              }), wp))
+                const YY = this.view.viewport.to;
+                (0, WY.db)(this.view.state, YY) || (0, WY.E)(this.view, YY, tY) || this.scheduleParse()
+              }), EY))
             }
-          }), ...Np, zp.c.lineWrapping, zp.m.define({
-            create: Eo(pp, Qp, ko),
-            update(op, gp) {
-              const Zp = gp.effects.some((pp => pp.is(eo)));
-              return gp.docChanged || gp.selection || Zp ? (yo(pp, ko, gp.state.doc.toString()), Eo(pp, Qp, ko)(gp.state)) : op
+          }), ...JY, vY.e.lineWrapping, vY.k.define({
+            create: sQ(YY, nY, cQ),
+            update(QY, bY) {
+              const lY = bY.effects.some((YY => YY.is(aQ)));
+              return bY.docChanged || bY.selection || lY ? (mQ(YY, cQ, bY.state.doc.toString()), sQ(YY, nY, cQ)(bY.state)) : QY
             },
-            provide: pp => zp.v.computeN([pp], (op => op.field(pp)))
-          }), (0, zp.t)(ho(pp, ko)), (0, Up.f)(xo(op, pp, ko)), zp.p.fromClass(class {
-            constructor(pp) {
-              this.view = pp, this.searchPanel = null
+            provide: YY => vY.t.computeN([YY], (QY => QY.field(YY)))
+          }), (0, vY.s)(nQ(YY, cQ)), (0, KY.h)(NQ(QY, YY, cQ)), vY.m.fromClass(class {
+            constructor(YY) {
+              this.view = YY, this.searchPanel = null
             }
-            update(pp) {
-              const op = pp.view.dom.querySelector(".cm-search");
-              if (op !== this.searchPanel) {
-                if (this.searchPanel = op, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (pp => {
-                  "Escape" === pp.key && (0, ip.e)(this.view), pp.stopPropagation()
+            update(YY) {
+              const QY = YY.view.dom.querySelector(".cm-search");
+              if (QY !== this.searchPanel) {
+                if (this.searchPanel = QY, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (YY => {
+                  "Escape" === YY.key && (0, xY.d)(this.view), YY.stopPropagation()
                 }))
               }
             }
           })];
-        Oo && !po && Dp.push(Ao(op ? null !== Kp && void 0 !== Kp ? Kp : Vp.f : Vo.d, Do));
-        const ap = io.current;
-        if (ap && !po) {
-          Dp.push(... function(pp, op, gp, Zp, Tp) {
-            let zp = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const Op = (0, vp.y)(gp),
-              Dp = Jp.o.fromClass(class {
-                constructor(pp) {
-                  this.view = pp, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = Mp.e.subscribe("codeCollab", (pp => {
-                    pp.docKey === Op && pp.type === vp.f.Updates && (pp.updates ? this.applyUpdates(pp.updates) : this.pull())
+        vQ && !kY && BY.push(LQ(QY ? null !== SY && void 0 !== SY ? SY : GY.i : KQ.b, qQ));
+        const VY = oQ.current;
+        if (VY && !kY) {
+          BY.push(... function(YY, QY, bY, lY, HY) {
+            let vY = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const qY = (0, AY.t)(bY),
+              BY = hY.p.fromClass(class {
+                constructor(YY) {
+                  this.view = YY, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = gY.n.subscribe("codeCollab", (YY => {
+                    YY.docKey === qY && YY.type === AY.c.Updates && (YY.updates ? this.applyUpdates(YY.updates) : this.pull())
                   })), this.pull()
                 }
-                applyUpdates(pp) {
-                  const op = JSON.parse(pp).map((pp => ({
-                    clientID: pp.clientID,
-                    changes: sp.ChangeSet.fromJSON(pp.changes)
+                applyUpdates(YY) {
+                  const QY = JSON.parse(YY).map((YY => ({
+                    clientID: YY.clientID,
+                    changes: cY.ChangeSet.fromJSON(YY.changes)
                   })));
-                  op.length > 0 && (this.view.dispatch((0, yp.k)(this.view.state, op)), Tp && Tp(this.view.state.doc.toString())), this.clearPushState(), this.push()
+                  QY.length > 0 && (this.view.dispatch((0, jY.j)(this.view.state, QY)), HY && HY(this.view.state.doc.toString())), this.clearPushState(), this.push()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(pp) {
-                  zp && (pp.docChanged && this.push(), this.sendCursor())
+                update(YY) {
+                  vY && (YY.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const pp = (0, yp.l)(this.view.state);
-                  if (this.pushing || !pp.length) return;
-                  const op = Date.now() - this.lastPushTime;
-                  if (op < Wp) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const YY = (0, jY.l)(this.view.state);
+                  if (this.pushing || !YY.length) return;
+                  const QY = Date.now() - this.lastPushTime;
+                  if (QY < OY) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), Wp - op)));
+                  }), OY - QY)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), Xp);
-                  const gp = (0, yp.h)(this.view.state),
-                    Tp = pp.map((pp => ({
-                      clientID: pp.clientID,
-                      changes: pp.changes.toJSON()
+                  }), iY);
+                  const bY = (0, jY.g)(this.view.state),
+                    HY = YY.map((YY => ({
+                      clientID: YY.clientID,
+                      changes: YY.changes.toJSON()
                     }))),
-                    zp = JSON.stringify(Tp);
-                  zp.length <= vp.g ? Lp.gameBridge.send("sendCodeCollab", {
-                    dz: vp.c.Push,
-                    Vz: Op,
-                    vz: gp,
-                    Fz: zp
-                  }) : (0, np.postJsonWithMetricsCookiesAndJsonResponse)(`${Zp.gsUrl}/code/collab-push`, kp.j["collab-push"].toBuffer({
-                    gameNameWithVariation: Zp.gameNameWithVariation,
-                    lobbyName: Zp.lobbyName,
-                    docKey: Op,
-                    version: gp,
-                    updates: zp
+                    vY = JSON.stringify(HY);
+                  vY.length <= AY.f ? wY.gameBridge.send("sendCodeCollab", {
+                    Vv: AY.b.Push,
+                    yv: qY,
+                    pv: bY,
+                    Cv: vY
+                  }) : (0, zY.postJsonWithMetricsCookiesAndJsonResponse)(`${lY.gsUrl}/code/collab-push`, dY.h["collab-push"].toBuffer({
+                    gameNameWithVariation: lY.gameNameWithVariation,
+                    lobbyName: lY.lobbyName,
+                    docKey: qY,
+                    version: bY,
+                    updates: vY
                   }), {
                     retries: 0
-                  }).catch((pp => {
-                    console.error("[CodeCollab] HTTP push failed", pp)
+                  }).catch((YY => {
+                    console.error("[CodeCollab] HTTP push failed", YY)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const pp = (0, yp.h)(this.view.state);
-                  (0, np.postJsonWithMetricsCookiesAndJsonResponse)(`${Zp.gsUrl}/code/collab-pull`, kp.j["collab-pull"].toBuffer({
-                    gameNameWithVariation: Zp.gameNameWithVariation,
-                    lobbyName: Zp.lobbyName,
-                    docKey: Op,
-                    fromVersion: pp
+                  const YY = (0, jY.g)(this.view.state);
+                  (0, zY.postJsonWithMetricsCookiesAndJsonResponse)(`${lY.gsUrl}/code/collab-pull`, dY.h["collab-pull"].toBuffer({
+                    gameNameWithVariation: lY.gameNameWithVariation,
+                    lobbyName: lY.lobbyName,
+                    docKey: qY,
+                    fromVersion: YY
                   }), {
                     retries: 1
-                  }).then((pp => {
-                    this.destroyed || (pp.fullDoc ? Mp.e.Zl("codeCollabRejoin", {
-                      docKey: Op,
-                      doc: pp.fullDoc,
-                      version: pp.version
-                    }) : this.applyUpdates(pp.updates))
-                  })).catch((pp => {
-                    console.error("[CodeCollab] Pull failed", pp)
+                  }).then((YY => {
+                    this.destroyed || (YY.fullDoc ? gY.n.Rp("codeCollabRejoin", {
+                      docKey: qY,
+                      doc: YY.fullDoc,
+                      version: YY.version
+                    }) : this.applyUpdates(YY.updates))
+                  })).catch((YY => {
+                    console.error("[CodeCollab] Pull failed", YY)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const pp = Date.now();
-                  if (pp - this.lastCursorSent < mp) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const YY = Date.now();
+                  if (YY - this.lastCursorSent < uY) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), mp)));
-                  this.lastCursorSent = pp;
-                  const op = this.view.state.selection.main;
-                  Lp.gameBridge.send("sendCodeCollab", {
-                    dz: vp.c.Cursor,
-                    Vz: Op,
-                    Jz: op.anchor,
-                    Lz: op.head
+                  }), uY)));
+                  this.lastCursorSent = YY;
+                  const QY = this.view.state.selection.main;
+                  wY.gameBridge.send("sendCodeCollab", {
+                    Vv: AY.b.Cursor,
+                    yv: qY,
+                    Kv: QY.anchor,
+                    ev: QY.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, Mp.e.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, gY.n.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, yp.e)({
-              startVersion: pp,
-              clientID: op
-            }), Dp]
-          }(Io, bo, ap.docKey, ap.httpConfig, (pp => {
-            var op;
-            null === (op = qo.current) || void 0 === op || op.call(qo, pp)
-          }), bp));
-          const pp = function(pp, op) {
-            const gp = (0, vp.y)(pp);
+            return [(0, jY.d)({
+              startVersion: YY,
+              clientID: QY
+            }), BY]
+          }(yQ, pQ, VY.docKey, VY.httpConfig, (YY => {
+            var QY;
+            null === (QY = fQ.current) || void 0 === QY || QY.call(fQ, YY)
+          }), fY));
+          const YY = function(YY, QY) {
+            const bY = (0, AY.t)(YY);
             return {
-              extensions: [hp],
-              connect(pp) {
-                if (op) {
-                  const gp = op.map((pp => Hp.of({
-                    playerId: pp.playerId,
-                    playerName: pp.playerName,
-                    colour: pp.colour,
-                    anchor: pp.anchor,
-                    head: pp.head,
+              extensions: [aY],
+              connect(YY) {
+                if (QY) {
+                  const bY = QY.map((YY => NY.of({
+                    playerId: YY.playerId,
+                    playerName: YY.playerName,
+                    colour: YY.colour,
+                    anchor: YY.anchor,
+                    head: YY.head,
                     lastMoved: Date.now()
                   })));
-                  gp.length > 0 && pp.dispatch({
-                    effects: gp
+                  bY.length > 0 && YY.dispatch({
+                    effects: bY
                   })
                 }
-                const Zp = Mp.e.subscribe("codeCollab", (op => {
-                    if (op.docKey === gp)
-                      if (op.type === vp.f.RemoteCursor) pp.dispatch({
-                        effects: Hp.of({
-                          playerId: op.playerId,
-                          playerName: op.playerName,
-                          colour: op.colour,
-                          anchor: op.anchor,
-                          head: op.head,
+                const lY = gY.n.subscribe("codeCollab", (QY => {
+                    if (QY.docKey === bY)
+                      if (QY.type === AY.c.RemoteCursor) YY.dispatch({
+                        effects: NY.of({
+                          playerId: QY.playerId,
+                          playerName: QY.playerName,
+                          colour: QY.colour,
+                          anchor: QY.anchor,
+                          head: QY.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (op.type === vp.f.Presence) {
-                      const gp = JSON.parse(op.peers),
-                        Zp = new Set(gp.map((pp => pp.playerId))),
-                        Tp = pp.state.field(hp),
-                        zp = [];
-                      for (const [pp] of Tp.cursors) Zp.has(pp) || zp.push(Yp.of(pp));
-                      zp.length > 0 && pp.dispatch({
-                        effects: zp
+                      else if (QY.type === AY.c.Presence) {
+                      const bY = JSON.parse(QY.peers),
+                        lY = new Set(bY.map((YY => YY.playerId))),
+                        HY = YY.state.field(aY),
+                        vY = [];
+                      for (const [YY] of HY.cursors) lY.has(YY) || vY.push(IY.of(YY));
+                      vY.length > 0 && YY.dispatch({
+                        effects: vY
                       })
                     }
                   })),
-                  Tp = setInterval((() => {
-                    pp.dom.isConnected ? pp.dispatch({
-                      effects: xp.of(Date.now())
-                    }) : clearInterval(Tp)
-                  }), Pp);
+                  HY = setInterval((() => {
+                    YY.dom.isConnected ? YY.dispatch({
+                      effects: sY.of(Date.now())
+                    }) : clearInterval(HY)
+                  }), UY);
                 return () => {
-                  Mp.e.unsubscribe(Zp), clearInterval(Tp)
+                  gY.n.unsubscribe(lY), clearInterval(HY)
                 }
               }
             }
-          }(ap.docKey, ap.existingCursors);
-          Dp.push(...pp.extensions), So.current = pp.connect
-        } else So.current = null;
-        return Dp
-      }), [op, ao, Qp, Io, bo, ko, Kp, po, oo, bp, Oo, Do]);
-      if (!ao || !tp && !po) return (0, Mo.jsx)("div", {
+          }(VY.docKey, VY.existingCursors);
+          BY.push(...YY.extensions), DQ.current = YY.connect
+        } else DQ.current = null;
+        return BY
+      }), [QY, BQ, nY, yQ, pQ, cQ, SY, kY, YQ, fY, vQ, qQ]);
+      if (!BQ || !XY && !kY) return (0, hQ.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, Mo.jsx)(rp.d, {})
+        children: (0, hQ.jsx)(eY.d, {})
       });
-      const Wo = po ? `plugin-${po}-${null!==oo&&void 0!==oo?oo:"index.ts"}` : tp ? `collab-${tp.clientID}` : `local-${op}`;
-      return (0, Mo.jsx)(zp.q, {
-        value: po ? null !== Zo && void 0 !== Zo ? Zo : "" : gp,
-        onChange: Dp,
-        extensions: mo,
+      const zQ = kY ? `plugin-${kY}-${null!==YQ&&void 0!==YQ?YQ:"index.ts"}` : XY ? `collab-${XY.clientID}` : `local-${QY}`;
+      return (0, hQ.jsx)(vY.p, {
+        value: kY ? null !== bQ && void 0 !== bQ ? bQ : "" : bY,
+        onChange: BY,
+        extensions: gQ,
         className: "CodeEditorContent",
-        theme: Ep ? ro : "dark",
-        editable: bp && !po,
-        basicSetup: fo,
-        onCreateEditor: pp => {
-          var op;
-          Co.current = pp, Uo.current = null !== (op = null === tp || void 0 === tp ? void 0 : tp.clientID) && void 0 !== op ? op : null, Xo(pp), vo.current && vo.current(), So.current && (vo.current = So.current(pp))
+        theme: MY ? xQ : "dark",
+        editable: fY && !kY,
+        basicSetup: XQ,
+        onCreateEditor: YY => {
+          var QY;
+          CQ.current = YY, FQ.current = null !== (QY = null === XY || void 0 === XY ? void 0 : XY.clientID) && void 0 !== QY ? QY : null, dQ(YY), eQ.current && eQ.current(), DQ.current && (eQ.current = DQ.current(YY))
         }
-      }, Wo)
+      }, zQ)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

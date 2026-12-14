@@ -1,16 +1,16 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  11939: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Bp,
-      f: () => ap,
-      j: () => jp,
-      l: () => Ip
+  12125: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => yY,
+      g: () => VY,
+      h: () => CY,
+      i: () => pY
     });
-    var Zp = gp(11907),
-      Tp = gp(4344);
-    const zp = [{
+    var lY = bY(12088),
+      HY = bY(4293);
+    const vY = [{
         id: "shop",
         key: ".TouchInventoryKey.ShopKey",
         x: "--touch-shop-onscreen-x",
@@ -23,1164 +23,1164 @@ export const modules = {
         y: "--touch-bag-onscreen-y",
         on: null
       }],
-      Op = ".HotBarContainer.Touch .TouchInventoryKeys";
+      qY = ".HotBarContainer.Touch .TouchInventoryKeys";
 
-    function Dp(pp) {
-      return zp.find((op => pp.matches(op.key)))
+    function BY(YY) {
+      return vY.find((QY => YY.matches(QY.key)))
     }
 
-    function ap(pp) {
-      var op, gp;
-      return null !== (op = null === (gp = Dp(pp)) || void 0 === gp ? void 0 : gp.id) && void 0 !== op ? op : null
+    function VY(YY) {
+      var QY, bY;
+      return null !== (QY = null === (bY = BY(YY)) || void 0 === bY ? void 0 : bY.id) && void 0 !== QY ? QY : null
     }
 
-    function Bp(pp) {
-      const op = pp.getBoundingClientRect(),
-        gp = function(pp) {
-          var op;
-          const gp = Dp(pp),
-            Zp = null === (op = pp.parentElement) || void 0 === op ? void 0 : op.style;
-          return gp && Zp ? {
-            x: parseFloat(Zp.getPropertyValue(gp.x)) || 0,
-            y: parseFloat(Zp.getPropertyValue(gp.y)) || 0
+    function yY(YY) {
+      const QY = YY.getBoundingClientRect(),
+        bY = function(YY) {
+          var QY;
+          const bY = BY(YY),
+            lY = null === (QY = YY.parentElement) || void 0 === QY ? void 0 : QY.style;
+          return bY && lY ? {
+            x: parseFloat(lY.getPropertyValue(bY.x)) || 0,
+            y: parseFloat(lY.getPropertyValue(bY.y)) || 0
           } : {
             x: 0,
             y: 0
           }
-        }(pp);
+        }(YY);
       return {
-        left: op.left - gp.x,
-        top: op.top - gp.y,
-        right: op.right - gp.x,
-        bottom: op.bottom - gp.y,
-        width: op.width,
-        height: op.height,
-        move: gp
+        left: QY.left - bY.x,
+        top: QY.top - bY.y,
+        right: QY.right - bY.x,
+        bottom: QY.bottom - bY.y,
+        width: QY.width,
+        height: QY.height,
+        move: bY
       }
     }
 
-    function Ip(pp, op) {
-      return pp.classList.contains((0, Tp.I)(op))
+    function pY(YY, QY) {
+      return YY.classList.contains((0, HY.M)(QY))
     }
 
-    function lp(pp, op) {
-      return ["hotbar", "inventory", op].some((op => pp.classList.contains((0, Tp.I)(op)) || "" !== pp.style.getPropertyValue((0, Tp.O)(op))))
+    function ZY(YY, QY) {
+      return ["hotbar", "inventory", QY].some((QY => YY.classList.contains((0, HY.M)(QY)) || "" !== YY.style.getPropertyValue((0, HY.P)(QY))))
     }
 
-    function bp(pp) {
-      return Math.abs(pp) < 1 ? 0 : Math.round(pp)
+    function fY(YY) {
+      return Math.abs(YY) < 1 ? 0 : Math.round(YY)
     }
 
-    function jp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(pp) {
-        var op;
-        const gp = pp.defaultView;
-        if (!gp || !pp.body) return null;
-        let Zp = qp.get(pp);
-        null !== (op = Zp) && void 0 !== op && op.isConnected || (Zp = pp.createElement("div"), Zp.setAttribute("aria-hidden", "true"), Zp.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", pp.body.appendChild(Zp), qp.set(pp, Zp));
-        const Tp = Zp.getBoundingClientRect();
-        if (Tp.width <= 0 || Tp.height <= 0) return null;
+    function CY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(YY) {
+        var QY;
+        const bY = YY.defaultView;
+        if (!bY || !YY.body) return null;
+        let lY = oY.get(YY);
+        null !== (QY = lY) && void 0 !== QY && QY.isConnected || (lY = YY.createElement("div"), lY.setAttribute("aria-hidden", "true"), lY.style.cssText = "position: fixed; inset: var(--hud-inset-top) var(--hud-inset-right) var(--hud-inset-bottom) var(--hud-inset-left); visibility: hidden; pointer-events: none", YY.body.appendChild(lY), oY.set(YY, lY));
+        const HY = lY.getBoundingClientRect();
+        if (HY.width <= 0 || HY.height <= 0) return null;
         return {
-          top: Tp.top,
-          right: gp.innerWidth - Tp.right,
-          bottom: gp.innerHeight - Tp.bottom,
-          left: Tp.left
+          top: HY.top,
+          right: bY.innerWidth - HY.right,
+          bottom: bY.innerHeight - HY.bottom,
+          left: HY.left
         }
-      }(pp);
-      const gp = pp.querySelector(Op),
-        Tp = pp.defaultView;
-      if (!gp || !Tp || null === op || gp.classList.contains("InventoryOpen") || gp.closest(".TouchInventoryOpen") || gp.querySelector("[data-pressing]")) return;
-      const Dp = (0, Zp.K)(Tp.innerWidth, Tp.innerHeight, op),
-        ap = zp.map((op => {
-          var Zp;
-          const Tp = gp.querySelector(op.key),
-            zp = Tp ? Bp(Tp) : null;
+      }(YY);
+      const bY = YY.querySelector(qY),
+        HY = YY.defaultView;
+      if (!bY || !HY || null === QY || bY.classList.contains("InventoryOpen") || bY.closest(".TouchInventoryOpen") || bY.querySelector("[data-pressing]")) return;
+      const BY = (0, lY.B)(HY.innerWidth, HY.innerHeight, QY),
+        VY = vY.map((QY => {
+          var lY;
+          const HY = bY.querySelector(QY.key),
+            vY = HY ? yY(HY) : null;
           return {
-            vars: op,
-            was: null !== (Zp = null === zp || void 0 === zp ? void 0 : zp.move) && void 0 !== Zp ? Zp : {
+            vars: QY,
+            was: null !== (lY = null === vY || void 0 === vY ? void 0 : vY.move) && void 0 !== lY ? lY : {
               x: 0,
               y: 0
             },
-            box: zp && zp.width > 0 && zp.height > 0 ? zp : null,
-            placed: lp(pp.documentElement, op.id),
-            ownMove: Ip(pp.documentElement, op.id)
+            box: vY && vY.width > 0 && vY.height > 0 ? vY : null,
+            placed: ZY(YY.documentElement, QY.id),
+            ownMove: pY(YY.documentElement, QY.id)
           }
         })),
-        [jp, Cp] = ap,
-        ip = jp.box && Cp.box && !jp.ownMove && !Cp.ownMove && (jp.placed || Cp.placed) && jp.box.left < Cp.box.right && Cp.box.left < jp.box.right ? (0, Zp.N)([jp.box, Cp.box]) : null;
+        [CY, FY] = VY,
+        xY = CY.box && FY.box && !CY.ownMove && !FY.ownMove && (CY.placed || FY.placed) && CY.box.left < FY.box.right && FY.box.left < CY.box.right ? (0, lY.F)([CY.box, FY.box]) : null;
       for (const {
-          vars: zp,
-          was: Op,
-          box: Bp,
-          placed: Ip
+          vars: vY,
+          was: qY,
+          box: yY,
+          placed: pY
         }
-        of ap) {
-        let pp = {
+        of VY) {
+        let YY = {
           x: 0,
           y: 0
         };
-        if (Ip && !Bp) continue;
-        const op = null !== ip && void 0 !== ip ? ip : Ip ? Bp : null;
-        if (op) {
-          const gp = (0, Zp.M)(op, Dp);
-          pp = {
-            x: bp(gp.x),
-            y: bp(gp.y)
+        if (pY && !yY) continue;
+        const QY = null !== xY && void 0 !== xY ? xY : pY ? yY : null;
+        if (QY) {
+          const bY = (0, lY.E)(QY, BY);
+          YY = {
+            x: fY(bY.x),
+            y: fY(bY.y)
           }
         }
-        pp.x === Op.x && pp.y === Op.y || (0 === pp.x && 0 === pp.y ? (gp.style.removeProperty(zp.x), gp.style.removeProperty(zp.y), zp.on && gp.style.removeProperty(zp.on)) : (gp.style.setProperty(zp.x, `${pp.x}px`), gp.style.setProperty(zp.y, `${pp.y}px`), zp.on && gp.style.setProperty(zp.on, "1")))
+        YY.x === qY.x && YY.y === qY.y || (0 === YY.x && 0 === YY.y ? (bY.style.removeProperty(vY.x), bY.style.removeProperty(vY.y), vY.on && bY.style.removeProperty(vY.on)) : (bY.style.setProperty(vY.x, `${YY.x}px`), bY.style.setProperty(vY.y, `${YY.y}px`), vY.on && bY.style.setProperty(vY.on, "1")))
       }
     }
-    const qp = new WeakMap
+    const oY = new WeakMap
   },
-  11930: (pp, op, gp) => {
-    gp.d(op, {
-      A: () => Vp,
-      B: () => ip,
-      C: () => qp,
-      E: () => Ip,
-      I: () => Cp,
-      K: () => Fp,
-      L: () => Ap,
-      N: () => lp,
-      b: () => Tp,
-      d: () => zp,
-      f: () => Up,
-      i: () => ap,
-      k: () => Dp,
-      n: () => Op,
-      o: () => vp,
-      p: () => bp,
-      s: () => Rp,
-      w: () => Bp
+  12109: (YY, QY, bY) => {
+    bY.d(QY, {
+      A: () => xY,
+      B: () => oY,
+      E: () => pY,
+      I: () => FY,
+      J: () => PY,
+      M: () => rY,
+      N: () => ZY,
+      d: () => HY,
+      g: () => vY,
+      h: () => KY,
+      j: () => VY,
+      k: () => BY,
+      m: () => qY,
+      n: () => AY,
+      o: () => fY,
+      q: () => mY,
+      t: () => yY,
+      x: () => GY
     });
-    var Zp = gp(11935);
-    const Tp = 6,
-      zp = 4,
-      Op = ["HudMove-inventory", "HudLocked-inventory"],
-      Dp = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"],
-      ap = [...Op, "HudMove-shop", "HudMove-bag"];
+    var lY = bY(12118);
+    const HY = 6,
+      vY = 4,
+      qY = ["HudMove-inventory", "HudLocked-inventory"],
+      BY = ["HudMove-inventory", "HudMove-shop", "HudMove-bag"],
+      VY = [...qY, "HudMove-shop", "HudMove-bag"];
 
-    function Bp(pp) {
-      return pp.contains("TouchHotbar") && !pp.contains("TouchHotbarKeysAbove") && !Op.some((op => pp.contains(op)))
+    function yY(YY) {
+      return YY.contains("TouchHotbar") && !YY.contains("TouchHotbarKeysAbove") && !qY.some((QY => YY.contains(QY)))
     }
 
-    function Ip(pp) {
+    function pY(YY) {
       let {
-        left: op,
-        right: gp,
-        height: Zp,
-        rowTop: Op,
-        besideBottom: Dp,
-        obstacles: ap
-      } = pp;
-      const Bp = ap.filter((pp => pp.left < gp + Tp && pp.right > op - Tp));
-      let Ip = Dp;
-      for (let Tp = 0; Tp <= Bp.length; Tp++) {
-        const pp = Bp.filter((pp => pp.top < Ip + zp && pp.bottom > Ip - Zp - zp));
-        if (0 === pp.length) break;
-        Ip = Math.min(...pp.map((pp => pp.top))) - zp
+        left: QY,
+        right: bY,
+        height: lY,
+        rowTop: qY,
+        besideBottom: BY,
+        obstacles: VY
+      } = YY;
+      const yY = VY.filter((YY => YY.left < bY + HY && YY.right > QY - HY));
+      let pY = BY;
+      for (let HY = 0; HY <= yY.length; HY++) {
+        const YY = yY.filter((YY => YY.top < pY + vY && YY.bottom > pY - lY - vY));
+        if (0 === YY.length) break;
+        pY = Math.min(...YY.map((YY => YY.top))) - vY
       }
-      return Ip === Dp ? null : Math.ceil(Op - Ip)
+      return pY === BY ? null : Math.ceil(qY - pY)
     }
 
-    function lp(pp) {
+    function ZY(YY) {
       let {
-        start: op,
-        end: gp,
-        width: Zp,
-        zoneRight: zp
-      } = pp;
-      const Op = Math.max(0, Math.floor(gp - op - Zp));
-      return null === zp ? 0 : Math.min(Op, Math.max(0, Math.ceil(zp + Tp - op)))
+        start: QY,
+        end: bY,
+        width: lY,
+        zoneRight: vY
+      } = YY;
+      const qY = Math.max(0, Math.floor(bY - QY - lY));
+      return null === vY ? 0 : Math.min(qY, Math.max(0, Math.ceil(vY + HY - QY)))
     }
 
-    function bp(pp) {
-      var op;
-      const gp = pp.querySelector(".JoystickZone"),
-        Zp = null === gp || void 0 === gp ? void 0 : gp.getBoundingClientRect();
-      if (!gp || !Zp || 0 === Zp.width) return null;
-      const Tp = null === (op = gp.parentElement) || void 0 === op ? void 0 : op.getBoundingClientRect();
-      return Tp && Tp.width > 0 ? Math.min(Zp.right, Tp.left + Tp.width * jp) : Zp.right
+    function fY(YY) {
+      var QY;
+      const bY = YY.querySelector(".JoystickZone"),
+        lY = null === bY || void 0 === bY ? void 0 : bY.getBoundingClientRect();
+      if (!bY || !lY || 0 === lY.width) return null;
+      const HY = null === (QY = bY.parentElement) || void 0 === QY ? void 0 : QY.getBoundingClientRect();
+      return HY && HY.width > 0 ? Math.min(lY.right, HY.left + HY.width * CY) : lY.right
     }
-    const jp = .35;
+    const CY = .35;
 
-    function qp(pp) {
-      return Array.from(pp.children).filter((pp => !pp.classList.contains("HotBarRow")))
+    function oY(YY) {
+      return Array.from(YY.children).filter((YY => !YY.classList.contains("HotBarRow")))
     }
 
-    function Cp(pp, op, gp, Zp) {
-      let Tp = pp;
-      for (let zp = 0; zp < op.length; zp++) {
-        const pp = gp(Tp),
-          zp = op.filter((op => op.left < pp.right && op.right > pp.left && op.top < pp.bottom && op.bottom > pp.top));
-        if (0 === zp.length) break;
-        Tp = Zp(Math.min(...zp.map((pp => pp.top))))
+    function FY(YY, QY, bY, lY) {
+      let HY = YY;
+      for (let vY = 0; vY < QY.length; vY++) {
+        const YY = bY(HY),
+          vY = QY.filter((QY => QY.left < YY.right && QY.right > YY.left && QY.top < YY.bottom && QY.bottom > YY.top));
+        if (0 === vY.length) break;
+        HY = lY(Math.min(...vY.map((YY => YY.top))))
       }
-      return Tp
+      return HY
     }
 
-    function ip(pp) {
-      return function(pp) {
-        const op = [],
-          gp = (pp, Zp) => {
-            const Tp = pp.getBoundingClientRect();
-            if (Tp.width > 0 && Tp.height > 0) op.push(pp);
-            else if (Zp < 2)
-              for (const op of Array.from(pp.children)) gp(op, Zp + 1)
+    function xY(YY) {
+      return function(YY) {
+        const QY = [],
+          bY = (YY, lY) => {
+            const HY = YY.getBoundingClientRect();
+            if (HY.width > 0 && HY.height > 0) QY.push(YY);
+            else if (lY < 2)
+              for (const QY of Array.from(YY.children)) bY(QY, lY + 1)
           };
-        for (const Zp of pp) gp(Zp, 0);
-        return op
-      }(qp(pp).flatMap((pp => pp.classList.contains("AuraBarWrapper") ? [] : pp.classList.contains("BottomScreenStatBarList") ? Array.from(pp.children) : [pp]))).filter((pp => !pp.matches(Up)))
+        for (const lY of YY) bY(lY, 0);
+        return QY
+      }(oY(YY).flatMap((YY => YY.classList.contains("AuraBarWrapper") ? [] : YY.classList.contains("BottomScreenStatBarList") ? Array.from(YY.children) : [YY]))).filter((YY => !YY.matches(KY)))
     }
-    const Up = "[data-over-keys]",
-      rp = 8;
+    const KY = "[data-over-keys]",
+      eY = 8;
 
-    function dp(pp, op, gp) {
-      const Zp = (pp.top + pp.bottom) / 2;
-      let Tp = pp.bottom;
-      for (let Op = 0; Op <= op.length; Op++) {
-        const gp = Tp - (pp.bottom - pp.top),
-          zp = op.filter((op => op.left < pp.right && op.right > pp.left && op.top < Tp + rp && op.bottom > gp));
-        if (0 === zp.length) break;
-        const Op = zp.reduce(((pp, op) => op.top < pp.top ? op : pp));
-        if (Op.top < Zp && Op.bottom < pp.bottom) return 0;
-        Tp = Op.top - rp
+    function DY(YY, QY, bY) {
+      const lY = (YY.top + YY.bottom) / 2;
+      let HY = YY.bottom;
+      for (let qY = 0; qY <= QY.length; qY++) {
+        const bY = HY - (YY.bottom - YY.top),
+          vY = QY.filter((QY => QY.left < YY.right && QY.right > YY.left && QY.top < HY + eY && QY.bottom > bY));
+        if (0 === vY.length) break;
+        const qY = vY.reduce(((YY, QY) => QY.top < YY.top ? QY : YY));
+        if (qY.top < lY && qY.bottom < YY.bottom) return 0;
+        HY = qY.top - eY
       }
-      const zp = Math.ceil(pp.bottom - Tp);
-      return pp.top - zp < gp ? 0 : zp
+      const vY = Math.ceil(YY.bottom - HY);
+      return YY.top - vY < bY ? 0 : vY
     }
 
-    function Vp(pp) {
-      const op = pp.querySelector(".BottomMiddleElements"),
-        gp = op ? Array.from(op.querySelectorAll(Up)) : [];
-      if (0 === gp.length || pp.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const Tp = Array.from(pp.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(Zp.f).filter((pp => null !== pp));
-      for (const Zp of gp) {
-        const pp = Zp.getBoundingClientRect(),
-          op = parseFloat(Zp.style.getPropertyValue("--over-keys-lift")) || 0,
-          gp = pp.width > 0 ? dp({
-            left: pp.left,
-            top: pp.top + op,
-            right: pp.right,
-            bottom: pp.bottom + op
-          }, Tp, 0) : 0;
-        gp !== op && (0 === gp ? Zp.style.removeProperty("--over-keys-lift") : Zp.style.setProperty("--over-keys-lift", `${gp}px`))
+    function GY(YY) {
+      const QY = YY.querySelector(".BottomMiddleElements"),
+        bY = QY ? Array.from(QY.querySelectorAll(KY)) : [];
+      if (0 === bY.length || YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const HY = Array.from(YY.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey")).map(lY.g).filter((YY => null !== YY));
+      for (const lY of bY) {
+        const YY = lY.getBoundingClientRect(),
+          QY = parseFloat(lY.style.getPropertyValue("--over-keys-lift")) || 0,
+          bY = YY.width > 0 ? DY({
+            left: YY.left,
+            top: YY.top + QY,
+            right: YY.right,
+            bottom: YY.bottom + QY
+          }, HY, 0) : 0;
+        bY !== QY && (0 === bY ? lY.style.removeProperty("--over-keys-lift") : lY.style.setProperty("--over-keys-lift", `${bY}px`))
       }
     }
 
-    function vp(pp, op) {
-      var gp;
-      const Zp = null === (gp = pp.querySelector(":scope > .AuraBarWrapper")) || void 0 === gp ? void 0 : gp.getBoundingClientRect();
-      return (Zp && Zp.height > 0 ? Zp.top : op) - zp
+    function AY(YY, QY) {
+      var bY;
+      const lY = null === (bY = YY.querySelector(":scope > .AuraBarWrapper")) || void 0 === bY ? void 0 : bY.getBoundingClientRect();
+      return (lY && lY.height > 0 ? lY.top : QY) - vY
     }
-    const Sp = ".BottomScreenMessage, [data-passing-over-row]";
+    const LY = ".BottomScreenMessage, [data-passing-over-row]";
 
-    function Rp(pp, op, gp, Zp, Tp) {
-      const zp = pp => pp.map((pp => pp.getBoundingClientRect())),
-        Op = Ip({
-          ...gp,
-          obstacles: zp(gp.obstacles.filter((pp => !pp.matches(Sp))))
+    function mY(YY, QY, bY, lY, HY) {
+      const vY = YY => YY.map((YY => YY.getBoundingClientRect())),
+        qY = pY({
+          ...bY,
+          obstacles: vY(bY.obstacles.filter((YY => !YY.matches(LY))))
         }),
-        Dp = op.ownerDocument.defaultView,
-        ap = `${null===Dp||void 0===Dp?void 0:Dp.innerWidth}x${null===Dp||void 0===Dp?void 0:Dp.innerHeight}:${Zp}:${Math.round(gp.rowTop)}`,
-        Bp = pp.get(op),
-        lp = (null === Bp || void 0 === Bp ? void 0 : Bp.at) === ap ? (bp = Bp.rise, jp = Op, null === bp ? jp : null === jp ? bp : Math.max(bp, jp)) : Op;
-      var bp, jp;
-      const qp = Ip({
-        ...gp,
-        besideBottom: null === lp ? gp.besideBottom : gp.rowTop - lp,
-        obstacles: zp(gp.obstacles)
+        BY = QY.ownerDocument.defaultView,
+        VY = `${null===BY||void 0===BY?void 0:BY.innerWidth}x${null===BY||void 0===BY?void 0:BY.innerHeight}:${lY}:${Math.round(bY.rowTop)}`,
+        yY = YY.get(QY),
+        ZY = (null === yY || void 0 === yY ? void 0 : yY.at) === VY ? (fY = yY.rise, CY = qY, null === fY ? CY : null === CY ? fY : Math.max(fY, CY)) : qY;
+      var fY, CY;
+      const oY = pY({
+        ...bY,
+        besideBottom: null === ZY ? bY.besideBottom : bY.rowTop - ZY,
+        obstacles: vY(bY.obstacles)
       });
-      return Tp && pp.set(op, {
-        at: ap,
-        rise: lp
-      }), null !== qp && void 0 !== qp ? qp : lp
+      return HY && YY.set(QY, {
+        at: VY,
+        rise: ZY
+      }), null !== oY && void 0 !== oY ? oY : ZY
     }
 
-    function Fp(pp, op, gp, Zp) {
-      var Tp;
-      return (null === op || void 0 === op ? void 0 : op.shift) !== gp.shift && pp.style.setProperty(Zp.shift, `${gp.shift}px`), (null === op || void 0 === op ? void 0 : op.rise) !== gp.rise && Ap(pp, Zp.riseClass, Zp.rise, gp.rise), (null !== (Tp = null === op || void 0 === op ? void 0 : op.shift) && void 0 !== Tp ? Tp : 0) !== gp.shift
+    function PY(YY, QY, bY, lY) {
+      var HY;
+      return (null === QY || void 0 === QY ? void 0 : QY.shift) !== bY.shift && YY.style.setProperty(lY.shift, `${bY.shift}px`), (null === QY || void 0 === QY ? void 0 : QY.rise) !== bY.rise && rY(YY, lY.riseClass, lY.rise, bY.rise), (null !== (HY = null === QY || void 0 === QY ? void 0 : QY.shift) && void 0 !== HY ? HY : 0) !== bY.shift
     }
 
-    function Ap(pp, op, gp, Zp) {
-      pp.classList.toggle(op, null !== Zp), null === Zp ? pp.style.removeProperty(gp) : pp.style.setProperty(gp, `${Zp}px`)
+    function rY(YY, QY, bY, lY) {
+      YY.classList.toggle(QY, null !== lY), null === lY ? YY.style.removeProperty(bY) : YY.style.setProperty(bY, `${lY}px`)
     }
   },
-  11927: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Ip,
-      d: () => lp
+  12106: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY,
+      f: () => ZY
     });
-    var Zp = gp(11930),
-      Tp = gp(4344),
-      zp = gp(11939);
-    const Op = new WeakMap,
-      Dp = new WeakMap,
-      ap = new WeakMap,
-      Bp = 1.9,
-      Ip = "(orientation: portrait) and (max-width: 600px)";
+    var lY = bY(12109),
+      HY = bY(4293),
+      vY = bY(12125);
+    const qY = new WeakMap,
+      BY = new WeakMap,
+      VY = new WeakMap,
+      yY = 1.9,
+      pY = "(orientation: portrait) and (max-width: 600px)";
 
-    function lp(pp) {
-      bp(pp) && bp(pp)
+    function ZY(YY) {
+      fY(YY) && fY(YY)
     }
 
-    function bp(pp) {
-      var op, gp, lp;
-      const bp = pp.documentElement,
-        jp = bp.classList;
-      if (!jp.contains("TouchHotbar") || !jp.contains("TouchHotbarKeysAbove") || Zp.n.some((pp => jp.contains(pp))) || !1 !== (null === (op = pp.defaultView) || void 0 === op || null === (gp = op.matchMedia) || void 0 === gp ? void 0 : gp.call(op, Ip).matches)) return !1;
-      const qp = pp.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
-        Cp = null === qp || void 0 === qp ? void 0 : qp.closest(".BottomMiddleElements"),
-        ip = null === qp || void 0 === qp ? void 0 : qp.parentElement,
-        Up = null === ip || void 0 === ip ? void 0 : ip.querySelector(".HotBarGameItemsContainer");
-      if (!qp || !Cp || !ip || !Up || Cp.classList.contains("TouchInventoryOpen") || qp.querySelector("[data-pressing]")) return !1;
-      const rp = function(pp, op) {
-          const gp = pp.getBoundingClientRect();
-          if (0 === gp.width) return null;
-          const Zp = [gp, ...Array.from(pp.children).filter((pp => {
-            const gp = (0, zp.f)(pp);
-            return null !== gp && !(0, zp.l)(op, gp)
-          })).map((pp => (0, zp.b)(pp))).filter((pp => pp.width > 0))];
+    function fY(YY) {
+      var QY, bY, ZY;
+      const fY = YY.documentElement,
+        CY = fY.classList;
+      if (!CY.contains("TouchHotbar") || !CY.contains("TouchHotbarKeysAbove") || lY.m.some((YY => CY.contains(YY))) || !1 !== (null === (QY = YY.defaultView) || void 0 === QY || null === (bY = QY.matchMedia) || void 0 === bY ? void 0 : bY.call(QY, pY).matches)) return !1;
+      const oY = YY.querySelector(".HotBarContainer.Touch.KeysAbove .TouchInventoryKeys"),
+        FY = null === oY || void 0 === oY ? void 0 : oY.closest(".BottomMiddleElements"),
+        xY = null === oY || void 0 === oY ? void 0 : oY.parentElement,
+        KY = null === xY || void 0 === xY ? void 0 : xY.querySelector(".HotBarGameItemsContainer");
+      if (!oY || !FY || !xY || !KY || FY.classList.contains("TouchInventoryOpen") || oY.querySelector("[data-pressing]")) return !1;
+      const eY = function(YY, QY) {
+          const bY = YY.getBoundingClientRect();
+          if (0 === bY.width) return null;
+          const lY = [bY, ...Array.from(YY.children).filter((YY => {
+            const bY = (0, vY.g)(YY);
+            return null !== bY && !(0, vY.i)(QY, bY)
+          })).map((YY => (0, vY.c)(YY))).filter((YY => YY.width > 0))];
           return {
-            left: Math.min(...Zp.map((pp => pp.left))),
-            top: Math.min(...Zp.map((pp => pp.top))),
-            right: Math.max(...Zp.map((pp => pp.right))),
-            bottom: Math.max(...Zp.map((pp => pp.bottom)))
+            left: Math.min(...lY.map((YY => YY.left))),
+            top: Math.min(...lY.map((YY => YY.top))),
+            right: Math.max(...lY.map((YY => YY.right))),
+            bottom: Math.max(...lY.map((YY => YY.bottom)))
           }
-        }(qp, bp),
-        dp = Dp.get(Cp),
-        Vp = {
+        }(oY, fY),
+        DY = BY.get(FY),
+        GY = {
           shift: 0,
           rise: null
         };
-      let vp = 0;
-      if (rp) {
-        var Sp;
-        const op = Up.getBoundingClientRect(),
-          gp = rp.right - rp.left,
-          Dp = rp.bottom - rp.top;
-        Vp.shift = (0, Zp.N)({
-          start: op.left,
-          end: op.right,
-          width: gp,
-          zoneRight: (0, Zp.p)(pp)
+      let AY = 0;
+      if (eY) {
+        var LY;
+        const QY = KY.getBoundingClientRect(),
+          bY = eY.right - eY.left,
+          BY = eY.bottom - eY.top;
+        GY.shift = (0, lY.N)({
+          start: QY.left,
+          end: QY.right,
+          width: bY,
+          zoneRight: (0, lY.o)(YY)
         });
-        const ap = ip.getBoundingClientRect().top,
-          Ip = (0, Zp.o)(Cp, ap),
-          lp = (0, Zp.B)(Cp).filter((pp => !pp.classList.contains("BottomScreenMessage"))),
-          jp = op.left + Vp.shift;
-        if (Vp.rise = (0, Zp.s)(Op, Cp, {
-            left: jp,
-            right: jp + gp,
-            height: Dp,
-            rowTop: ap,
-            besideBottom: Ip,
-            obstacles: lp
-          }, `${Math.round(op.left)}+${Vp.shift}:${Math.round(gp)}x${Math.round(Dp)}`, (null !== (Sp = null === dp || void 0 === dp ? void 0 : dp.shift) && void 0 !== Sp ? Sp : 0) === Vp.shift), (0, zp.l)(bp, "shop") || (0, zp.l)(bp, "bag")) {
-          const op = Bp * (0, Tp.T)(pp),
-            gp = null !== Vp.rise ? ap - Vp.rise : ap - Zp.d - (qp.classList.contains("NoAuraBar") ? 0 : op);
-          vp = Math.round(ap - Zp.d - op - gp)
+        const VY = xY.getBoundingClientRect().top,
+          pY = (0, lY.n)(FY, VY),
+          ZY = (0, lY.A)(FY).filter((YY => !YY.classList.contains("BottomScreenMessage"))),
+          CY = QY.left + GY.shift;
+        if (GY.rise = (0, lY.q)(qY, FY, {
+            left: CY,
+            right: CY + bY,
+            height: BY,
+            rowTop: VY,
+            besideBottom: pY,
+            obstacles: ZY
+          }, `${Math.round(QY.left)}+${GY.shift}:${Math.round(bY)}x${Math.round(BY)}`, (null !== (LY = null === DY || void 0 === DY ? void 0 : DY.shift) && void 0 !== LY ? LY : 0) === GY.shift), (0, vY.i)(fY, "shop") || (0, vY.i)(fY, "bag")) {
+          const QY = yY * (0, HY.X)(YY),
+            bY = null !== GY.rise ? VY - GY.rise : VY - lY.g - (oY.classList.contains("NoAuraBar") ? 0 : QY);
+          AY = Math.round(VY - lY.g - QY - bY)
         }
       }
-      return Dp.set(Cp, Vp), (null !== (lp = ap.get(Cp)) && void 0 !== lp ? lp : 0) !== vp && (0 === vp ? Cp.style.removeProperty("--touch-keys-above-moved-drop") : Cp.style.setProperty("--touch-keys-above-moved-drop", `${vp}px`), ap.set(Cp, vp)), (0, Zp.K)(Cp, dp, Vp, {
+      return BY.set(FY, GY), (null !== (ZY = VY.get(FY)) && void 0 !== ZY ? ZY : 0) !== AY && (0 === AY ? FY.style.removeProperty("--touch-keys-above-moved-drop") : FY.style.setProperty("--touch-keys-above-moved-drop", `${AY}px`), VY.set(FY, AY)), (0, lY.J)(FY, DY, GY, {
         shift: "--touch-keys-above-shift",
         riseClass: "KeysAboveUp",
         rise: "--touch-keys-above-rise"
       })
     }
   },
-  11941: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => yp,
-      g: () => Mp
+  12134: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => jY,
+      g: () => gY
     });
-    var Zp = gp(64),
-      Tp = gp(20),
-      zp = gp(11907),
-      Op = gp(4344),
-      Dp = gp(11935),
-      ap = gp(6167),
-      Bp = gp(1432),
-      Ip = gp(11930),
-      lp = gp(11939),
-      bp = gp(11927);
-    const jp = 8,
-      qp = 10,
-      Cp = 6.5;
+    var lY = bY(64),
+      HY = bY(18),
+      vY = bY(12088),
+      qY = bY(4293),
+      BY = bY(12118),
+      VY = bY(6046),
+      yY = bY(1436),
+      pY = bY(12109),
+      ZY = bY(12125),
+      fY = bY(12106);
+    const CY = 8,
+      oY = 10,
+      FY = 6.5;
 
-    function ip(pp) {
-      var op, gp, Zp, Tp;
-      const zp = pp.querySelector(".BottomMiddleElements"),
-        Op = null === zp || void 0 === zp || null === (op = zp.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === op ? void 0 : op.getBoundingClientRect();
-      if (!zp || !Op || 0 === Op.width || zp.classList.contains("TouchInventoryOpen")) return;
-      const ap = null === (gp = zp.querySelector(":scope > .AuraBarWrapper")) || void 0 === gp ? void 0 : gp.getBoundingClientRect(),
-        Bp = parseFloat(null !== (Zp = null === (Tp = pp.defaultView) || void 0 === Tp ? void 0 : Tp.getComputedStyle(pp.documentElement).fontSize) && void 0 !== Zp ? Zp : "") || 16,
-        lp = [...(0, Ip.B)(zp), ...Array.from(zp.querySelectorAll(Ip.f)), ...Array.from(zp.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((pp => pp.classList.contains("TouchInventoryKey") ? (0, Dp.f)(pp) : pp.getBoundingClientRect())).filter((pp => null !== pp && pp.right > pp.left && pp.bottom > pp.top)),
-        bp = ap && ap.height > 0 ? null : function(pp) {
+    function xY(YY) {
+      var QY, bY, lY, HY;
+      const vY = YY.querySelector(".BottomMiddleElements"),
+        qY = null === vY || void 0 === vY || null === (QY = vY.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer")) || void 0 === QY ? void 0 : QY.getBoundingClientRect();
+      if (!vY || !qY || 0 === qY.width || vY.classList.contains("TouchInventoryOpen")) return;
+      const VY = null === (bY = vY.querySelector(":scope > .AuraBarWrapper")) || void 0 === bY ? void 0 : bY.getBoundingClientRect(),
+        yY = parseFloat(null !== (lY = null === (HY = YY.defaultView) || void 0 === HY ? void 0 : HY.getComputedStyle(YY.documentElement).fontSize) && void 0 !== lY ? lY : "") || 16,
+        ZY = [...(0, pY.A)(vY), ...Array.from(vY.querySelectorAll(pY.h)), ...Array.from(vY.querySelectorAll(".HotBarContainer.Touch .TouchInventoryKey"))].map((YY => YY.classList.contains("TouchInventoryKey") ? (0, BY.g)(YY) : YY.getBoundingClientRect())).filter((YY => null !== YY && YY.right > YY.left && YY.bottom > YY.top)),
+        fY = VY && VY.height > 0 ? null : function(YY) {
           let {
-            slotsLeft: op,
-            slotsRight: gp,
-            slotsTop: Zp,
-            reach: Tp,
-            minRoom: zp,
-            boxes: Op
-          } = pp, Dp = gp + jp;
-          for (const Bp of Op) Bp.left < gp && Bp.right > op && Bp.top < Zp && Bp.bottom > Zp - Tp && (Dp = Math.min(Dp, Bp.left));
-          const ap = Math.floor(Dp - jp - op);
-          return ap >= zp ? ap : null
+            slotsLeft: QY,
+            slotsRight: bY,
+            slotsTop: lY,
+            reach: HY,
+            minRoom: vY,
+            boxes: qY
+          } = YY, BY = bY + CY;
+          for (const yY of qY) yY.left < bY && yY.right > QY && yY.top < lY && yY.bottom > lY - HY && (BY = Math.min(BY, yY.left));
+          const VY = Math.floor(BY - CY - QY);
+          return VY >= vY ? VY : null
         }({
-          slotsLeft: Op.left,
-          slotsRight: Op.right,
-          slotsTop: Op.top,
-          reach: Cp * Bp,
-          minRoom: qp * Bp,
-          boxes: lp
+          slotsLeft: qY.left,
+          slotsRight: qY.right,
+          slotsTop: qY.top,
+          reach: FY * yY,
+          minRoom: oY * yY,
+          boxes: ZY
         }),
-        ip = null === bp ? "" : `${bp}px`;
-      zp.style.getPropertyValue("--selected-name-room") !== ip && (0, Ip.L)(zp, "NameOverSlots", "--selected-name-room", bp)
+        xY = null === fY ? "" : `${fY}px`;
+      vY.style.getPropertyValue("--selected-name-room") !== xY && (0, pY.M)(vY, "NameOverSlots", "--selected-name-room", fY)
     }
-    var Up = gp(11949);
+    var KY = bY(12138);
 
-    function rp(pp) {
-      var op, gp, Zp, Tp;
-      let zp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : op => (0, Ip.E)({
-        ...pp,
-        ...op
+    function eY(YY) {
+      var QY, bY, lY, HY;
+      let vY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : QY => (0, pY.E)({
+        ...YY,
+        ...QY
       });
-      if (pp.shopMoved) return {
+      if (YY.shopMoved) return {
         overSlots: !0,
-        shift: (0, Ip.N)({
-          start: pp.slotsLeft,
-          end: pp.slotsRight,
-          width: pp.width,
-          zoneRight: pp.zoneRight
+        shift: (0, pY.N)({
+          start: YY.slotsLeft,
+          end: YY.slotsRight,
+          width: YY.width,
+          zoneRight: YY.zoneRight
         }),
         rise: null
       };
-      const Op = null !== (op = pp.endLift) && void 0 !== op ? op : 0,
-        Dp = Math.min(null !== (gp = pp.roomWidth) && void 0 !== gp ? gp : pp.width, pp.width),
-        ap = Math.min(null !== (Zp = pp.roomHeight) && void 0 !== Zp ? Zp : pp.height, pp.height),
-        Bp = Op > 0 || Dp !== pp.width || ap !== pp.height,
-        lp = {
-          left: pp.endRight - Dp,
-          right: pp.endRight,
-          height: ap,
-          besideBottom: pp.endBottom,
-          judge: Bp
+      const qY = null !== (QY = YY.endLift) && void 0 !== QY ? QY : 0,
+        BY = Math.min(null !== (bY = YY.roomWidth) && void 0 !== bY ? bY : YY.width, YY.width),
+        VY = Math.min(null !== (lY = YY.roomHeight) && void 0 !== lY ? lY : YY.height, YY.height),
+        yY = qY > 0 || BY !== YY.width || VY !== YY.height,
+        ZY = {
+          left: YY.endRight - BY,
+          right: YY.endRight,
+          height: VY,
+          besideBottom: YY.endBottom,
+          judge: yY
         },
-        bp = function(pp, op, gp, Zp) {
-          const Tp = Ip.b;
-          return vp(pp, op, gp, Zp, pp.touchKeys, Tp, (pp => ({
-            left: op.left - Tp,
-            top: pp - op.height - Tp,
-            right: op.right + Tp,
-            bottom: pp + Tp
+        fY = function(YY, QY, bY, lY) {
+          const HY = pY.d;
+          return AY(YY, QY, bY, lY, YY.touchKeys, HY, (YY => ({
+            left: QY.left - HY,
+            top: YY - QY.height - HY,
+            right: QY.right + HY,
+            bottom: YY + HY
           })))
-        }(pp, lp, zp(lp), zp);
-      if (!Bp) return {
+        }(YY, ZY, vY(ZY), vY);
+      if (!yY) return {
         overSlots: !1,
         shift: 0,
-        rise: dp(pp, Vp(pp, lp, bp, zp))
+        rise: DY(YY, GY(YY, ZY, fY, vY))
       };
-      const jp = pp.endBottom - Op,
-        qp = null === bp ? jp : Math.min(jp, pp.rowTop - bp),
-        Cp = {
-          left: pp.endRight - pp.width,
-          right: pp.endRight,
-          height: pp.height,
-          besideBottom: qp
+      const CY = YY.endBottom - qY,
+        oY = null === fY ? CY : Math.min(CY, YY.rowTop - fY),
+        FY = {
+          left: YY.endRight - YY.width,
+          right: YY.endRight,
+          height: YY.height,
+          besideBottom: oY
         },
-        ip = qp === jp ? zp(Cp) : null !== (Tp = zp(Cp)) && void 0 !== Tp ? Tp : Math.ceil(pp.rowTop - qp);
+        xY = oY === CY ? vY(FY) : null !== (HY = vY(FY)) && void 0 !== HY ? HY : Math.ceil(YY.rowTop - oY);
       return {
         overSlots: !1,
         shift: 0,
-        rise: dp(pp, Vp(pp, Cp, ip, zp))
+        rise: DY(YY, GY(YY, FY, xY, vY))
       }
     }
 
-    function dp(pp, op) {
-      return null === op ? null : Math.min(op, Math.max(0, Math.floor(pp.rowTop - pp.height)))
+    function DY(YY, QY) {
+      return null === QY ? null : Math.min(QY, Math.max(0, Math.floor(YY.rowTop - YY.height)))
     }
 
-    function Vp(pp, op, gp, Zp) {
-      var Tp;
-      const zp = op.right - Math.max(pp.width, Sp);
-      return vp(pp, op, gp, Zp, null !== (Tp = pp.keyFaces) && void 0 !== Tp ? Tp : [], Ip.d, (gp => ({
-        left: zp,
-        top: gp - Math.max(pp.height, Sp),
-        right: op.right,
-        bottom: gp
+    function GY(YY, QY, bY, lY) {
+      var HY;
+      const vY = QY.right - Math.max(YY.width, LY);
+      return AY(YY, QY, bY, lY, null !== (HY = YY.keyFaces) && void 0 !== HY ? HY : [], pY.g, (bY => ({
+        left: vY,
+        top: bY - Math.max(YY.height, LY),
+        right: QY.right,
+        bottom: bY
       })))
     }
 
-    function vp(pp, op, gp, Zp, Tp, zp, Op) {
-      return (0, Ip.I)(gp, Tp, (gp => Op(null === gp ? op.besideBottom : pp.rowTop - gp)), (gp => {
-        var Tp;
-        const Op = gp - zp;
-        return null !== (Tp = Zp({
-          ...op,
-          besideBottom: Op,
+    function AY(YY, QY, bY, lY, HY, vY, qY) {
+      return (0, pY.I)(bY, HY, (bY => qY(null === bY ? QY.besideBottom : YY.rowTop - bY)), (bY => {
+        var HY;
+        const qY = bY - vY;
+        return null !== (HY = lY({
+          ...QY,
+          besideBottom: qY,
           judge: !0
-        })) && void 0 !== Tp ? Tp : Math.ceil(pp.rowTop - Op)
+        })) && void 0 !== HY ? HY : Math.ceil(YY.rowTop - qY)
       }))
     }
-    const Sp = 36,
-      Rp = 6,
-      Fp = new WeakMap,
-      Ap = new WeakMap;
+    const LY = 36,
+      mY = 6,
+      PY = new WeakMap,
+      rY = new WeakMap;
 
-    function yp(pp) {
+    function jY(YY) {
       let {
-        inGame: op = !0
+        inGame: QY = !0
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      sp(pp) && sp(pp), (0, bp.d)(pp), (0, Up.b)(pp), op && (0, lp.j)(pp), (0, Ip.A)(pp), ip(pp)
+      cY(YY) && cY(YY), (0, fY.f)(YY), (0, KY.d)(YY), QY && (0, ZY.h)(YY), (0, pY.x)(YY), xY(YY)
     }
 
-    function sp(pp) {
-      var op, gp, Zp;
-      const Tp = pp.documentElement.classList,
-        zp = (0, lp.l)(pp.documentElement, "shop");
-      if (!(0, Ip.w)(Tp) || zp && (null === (op = pp.defaultView) || void 0 === op || null === (gp = op.matchMedia) || void 0 === gp || !gp.call(op, Bp.b).matches)) return !1;
-      const Op = pp.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        Dp = null === Op || void 0 === Op ? void 0 : Op.parentElement,
-        ap = null === Op || void 0 === Op ? void 0 : Op.closest(".BottomMiddleElements"),
-        bp = null === ap || void 0 === ap ? void 0 : ap.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
-      if (!Op || !Dp || !ap || !bp || ap.classList.contains("TouchInventoryOpen")) return !1;
-      const jp = Op.getBoundingClientRect(),
-        qp = function(pp) {
-          const op = pp.querySelector(".BagKey"),
-            gp = op.offsetHeight;
-          if (0 === gp) return null;
-          const Zp = pp.getBoundingClientRect(),
-            Tp = Math.max(0, op.getBoundingClientRect().height - gp);
+    function cY(YY) {
+      var QY, bY, lY;
+      const HY = YY.documentElement.classList,
+        vY = (0, ZY.i)(YY.documentElement, "shop");
+      if (!(0, pY.t)(HY) || vY && (null === (QY = YY.defaultView) || void 0 === QY || null === (bY = QY.matchMedia) || void 0 === bY || !bY.call(QY, yY.b).matches)) return !1;
+      const qY = YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        BY = null === qY || void 0 === qY ? void 0 : qY.parentElement,
+        VY = null === qY || void 0 === qY ? void 0 : qY.closest(".BottomMiddleElements"),
+        fY = null === VY || void 0 === VY ? void 0 : VY.querySelector(".HotBarContainer.Touch .HotBarGameItemsContainer");
+      if (!qY || !BY || !VY || !fY || VY.classList.contains("TouchInventoryOpen")) return !1;
+      const CY = qY.getBoundingClientRect(),
+        oY = function(YY) {
+          const QY = YY.querySelector(".BagKey"),
+            bY = QY.offsetHeight;
+          if (0 === bY) return null;
+          const lY = YY.getBoundingClientRect(),
+            HY = Math.max(0, QY.getBoundingClientRect().height - bY);
           return {
-            right: Zp.right,
-            bottom: Zp.bottom - gp - Rp,
-            lift: Tp
+            right: lY.right,
+            bottom: lY.bottom - bY - mY,
+            lift: HY
           }
-        }(Dp);
-      if (0 === jp.width || null === qp) return !1;
-      const Cp = bp.getBoundingClientRect(),
-        ip = Dp.getBoundingClientRect().top,
-        Up = Fp.get(ap),
-        dp = (0, Ip.B)(ap),
-        Vp = rp({
-          slotsLeft: Cp.left,
-          slotsRight: Cp.right,
-          width: jp.width,
-          height: jp.height,
-          roomWidth: Op.offsetWidth || jp.width,
-          roomHeight: Op.offsetHeight || jp.height,
-          zoneRight: (0, Ip.p)(pp),
-          rowTop: ip,
+        }(BY);
+      if (0 === CY.width || null === oY) return !1;
+      const FY = fY.getBoundingClientRect(),
+        xY = BY.getBoundingClientRect().top,
+        KY = PY.get(VY),
+        DY = (0, pY.A)(VY),
+        GY = eY({
+          slotsLeft: FY.left,
+          slotsRight: FY.right,
+          width: CY.width,
+          height: CY.height,
+          roomWidth: qY.offsetWidth || CY.width,
+          roomHeight: qY.offsetHeight || CY.height,
+          zoneRight: (0, pY.o)(YY),
+          rowTop: xY,
           obstacles: [],
-          endRight: qp.right,
-          endBottom: qp.bottom,
-          endLift: qp.lift,
-          touchKeys: kp(pp),
-          keyFaces: Jp(pp),
-          shopMoved: zp
-        }, (pp => {
-          var op, gp;
-          return (0, Ip.s)(Ap, ap, {
-            ...pp,
-            rowTop: ip,
-            obstacles: dp
-          }, `end ${Math.round(qp.bottom-pp.besideBottom)}:${Math.round(pp.right-pp.left)}x${Math.round(pp.height)}`, !(null !== (op = pp.judge) && void 0 !== op && op) && !(null !== (gp = null === Up || void 0 === Up ? void 0 : Up.overSlots) && void 0 !== gp && gp))
+          endRight: oY.right,
+          endBottom: oY.bottom,
+          endLift: oY.lift,
+          touchKeys: dY(YY),
+          keyFaces: hY(YY),
+          shopMoved: vY
+        }, (YY => {
+          var QY, bY;
+          return (0, pY.q)(rY, VY, {
+            ...YY,
+            rowTop: xY,
+            obstacles: DY
+          }, `end ${Math.round(oY.bottom-YY.besideBottom)}:${Math.round(YY.right-YY.left)}x${Math.round(YY.height)}`, !(null !== (QY = YY.judge) && void 0 !== QY && QY) && !(null !== (bY = null === KY || void 0 === KY ? void 0 : KY.overSlots) && void 0 !== bY && bY))
         }));
-      Fp.set(ap, Vp), (null === Up || void 0 === Up ? void 0 : Up.overSlots) !== Vp.overSlots && ap.classList.toggle("ShopOverSlots", Vp.overSlots);
-      return (0, Ip.K)(ap, Up, Vp, {
+      PY.set(VY, GY), (null === KY || void 0 === KY ? void 0 : KY.overSlots) !== GY.overSlots && VY.classList.toggle("ShopOverSlots", GY.overSlots);
+      return (0, pY.J)(VY, KY, GY, {
         shift: "--touch-shop-above-shift",
         riseClass: "ShopAboveUp",
         rise: "--touch-shop-above-rise"
-      }) || (null !== (Zp = null === Up || void 0 === Up ? void 0 : Up.overSlots) && void 0 !== Zp && Zp) !== Vp.overSlots
+      }) || (null !== (lY = null === KY || void 0 === KY ? void 0 : KY.overSlots) && void 0 !== lY && lY) !== GY.overSlots
     }
 
-    function Jp(pp) {
-      return Array.from(pp.querySelectorAll(Lp)).flatMap((pp => {
-        const op = pp.firstElementChild ? (0, Dp.b)(pp) : null;
-        return op && op.right > op.left && op.bottom > op.top ? [op] : []
+    function hY(YY) {
+      return Array.from(YY.querySelectorAll(wY)).flatMap((YY => {
+        const QY = YY.firstElementChild ? (0, BY.c)(YY) : null;
+        return QY && QY.right > QY.left && QY.bottom > QY.top ? [QY] : []
       }))
     }
-    const Lp = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
+    const wY = ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)";
 
-    function kp(pp) {
-      return Array.from(pp.querySelectorAll(Lp)).flatMap((pp => {
-        const op = pp.getBoundingClientRect();
-        return op.width > 0 && op.height > 0 ? [(0, zp.l)(op)] : []
+    function dY(YY) {
+      return Array.from(YY.querySelectorAll(wY)).flatMap((YY => {
+        const QY = YY.getBoundingClientRect();
+        return QY.width > 0 && QY.height > 0 ? [(0, vY.j)(QY)] : []
       }))
     }
 
-    function Mp(pp, op, gp) {
-      (0, Zp.useLayoutEffect)((() => {
-        var op;
-        const Zp = null === (op = pp.current) || void 0 === op ? void 0 : op.closest(".BottomMiddleElements");
-        if (!Zp || gp) return;
-        const zp = new ResizeObserver((() => {
-          qp(!1)
+    function gY(YY, QY, bY) {
+      (0, lY.useLayoutEffect)((() => {
+        var QY;
+        const lY = null === (QY = YY.current) || void 0 === QY ? void 0 : QY.closest(".BottomMiddleElements");
+        if (!lY || bY) return;
+        const vY = new ResizeObserver((() => {
+          oY(!1)
         }));
-        let Dp = "";
-        const Bp = new MutationObserver((pp => {
-            const op = (0, Up.d)(pp[0].target);
-            op !== Dp && (Dp = op, qp(!1))
+        let BY = "";
+        const yY = new MutationObserver((YY => {
+            const QY = (0, KY.e)(YY[0].target);
+            QY !== BY && (BY = QY, oY(!1))
           })),
-          lp = () => {
-            zp.disconnect(), Bp.disconnect();
-            const pp = document.querySelector(".JoystickZone"),
-              op = null === pp || void 0 === pp ? void 0 : pp.querySelector(".Joystick");
-            op && (Dp = (0, Up.d)(op), Bp.observe(op, {
+          ZY = () => {
+            vY.disconnect(), yY.disconnect();
+            const YY = document.querySelector(".JoystickZone"),
+              QY = null === YY || void 0 === YY ? void 0 : YY.querySelector(".Joystick");
+            QY && (BY = (0, KY.e)(QY), yY.observe(QY, {
               attributes: !0,
               attributeFilter: ["class", "style"]
             }));
-            for (const gp of [pp, document.querySelector(".BottomRightElements"), Zp, Zp.querySelector(".HotBarGameItemsContainer"), ...(0, Ip.B)(Zp), ...Zp.querySelectorAll(Ip.f)]) gp && zp.observe(gp)
+            for (const bY of [YY, document.querySelector(".BottomRightElements"), lY, lY.querySelector(".HotBarGameItemsContainer"), ...(0, pY.A)(lY), ...lY.querySelectorAll(pY.h)]) bY && vY.observe(bY)
           };
-        let bp = null,
-          jp = !1;
-        const qp = pp => {
-            jp ||= pp, bp ??= requestAnimationFrame((() => {
-              bp = null, jp && (jp = !1, lp()), yp(document)
+        let fY = null,
+          CY = !1;
+        const oY = YY => {
+            CY ||= YY, fY ??= requestAnimationFrame((() => {
+              fY = null, CY && (CY = !1, ZY()), jY(document)
             }))
           },
-          Cp = new MutationObserver((() => {
-            qp(!0)
+          FY = new MutationObserver((() => {
+            oY(!0)
           }));
-        Cp.observe(Zp, {
+        FY.observe(lY, {
           childList: !0
         });
-        for (const pp of (0, Ip.C)(Zp)) Cp.observe(pp, {
+        for (const YY of (0, pY.B)(lY)) FY.observe(YY, {
           childList: !0,
           subtree: !0
         });
-        yp(document), lp();
-        const ip = () => {
-            qp(!0)
+        jY(document), ZY();
+        const xY = () => {
+            oY(!0)
           },
-          rp = [(0, Tp.f)(Op.f, ip), (0, Tp.f)(ap.c, ip)],
-          dp = new MutationObserver((() => {
-            qp(!1)
+          eY = [(0, HY.p)(qY.f, xY), (0, HY.p)(VY.c, xY)],
+          DY = new MutationObserver((() => {
+            oY(!1)
           }));
-        return pp.current && dp.observe(pp.current, {
+        return YY.current && DY.observe(YY.current, {
           attributes: !0,
           attributeFilter: ["data-pressing"],
           subtree: !0
         }), () => {
-          dp.disconnect(), null !== bp && cancelAnimationFrame(bp), zp.disconnect(), Bp.disconnect(), Cp.disconnect();
-          for (const pp of rp) pp()
+          DY.disconnect(), null !== fY && cancelAnimationFrame(fY), vY.disconnect(), yY.disconnect(), FY.disconnect();
+          for (const YY of eY) YY()
         }
-      }), [pp, op, gp])
+      }), [YY, QY, bY])
     }
   },
-  11949: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ip,
-      d: () => Cp
+  12138: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => xY,
+      e: () => FY
     });
-    var Zp = gp(11907),
-      Tp = gp(11930),
-      zp = gp(11939),
-      Op = gp(11927),
-      Dp = gp(6585);
-    const ap = 36;
+    var lY = bY(12088),
+      HY = bY(12109),
+      vY = bY(12125),
+      qY = bY(12106),
+      BY = bY(6583);
+    const VY = 36;
 
-    function Bp(pp, op, gp, zp) {
-      var Op, Dp;
-      let ap = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Tp.b;
-      if (!op) return {
+    function yY(YY, QY, bY, vY) {
+      var qY, BY;
+      let VY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : HY.d;
+      if (!QY) return {
         x: 0,
         y: 0
       };
-      const Bp = {
-        left: op.left - ap,
-        top: op.top - ap,
-        right: op.right + ap,
-        bottom: op.bottom + ap
+      const yY = {
+        left: QY.left - VY,
+        top: QY.top - VY,
+        right: QY.right + VY,
+        bottom: QY.bottom + VY
       };
-      if (!(0, Zp.s)(pp, Bp, 0)) return {
+      if (!(0, lY.o)(YY, yY, 0)) return {
         x: 0,
         y: 0
       };
-      const Ip = [{
+      const pY = [{
           x: 0,
-          y: Bp.top - pp.bottom
+          y: yY.top - YY.bottom
         }, {
           x: 0,
-          y: Bp.bottom - pp.top
+          y: yY.bottom - YY.top
         }, {
-          x: Bp.left - pp.right,
+          x: yY.left - YY.right,
           y: 0
         }, {
-          x: Bp.right - pp.left,
+          x: yY.right - YY.left,
           y: 0
-        }].sort(((pp, op) => Math.abs(pp.x) + Math.abs(pp.y) - (Math.abs(op.x) + Math.abs(op.y)))),
-        lp = op => ({
-          left: pp.left + op.x,
-          top: pp.top + op.y,
-          right: pp.right + op.x,
-          bottom: pp.bottom + op.y
+        }].sort(((YY, QY) => Math.abs(YY.x) + Math.abs(YY.y) - (Math.abs(QY.x) + Math.abs(QY.y)))),
+        ZY = QY => ({
+          left: YY.left + QY.x,
+          top: YY.top + QY.y,
+          right: YY.right + QY.x,
+          bottom: YY.bottom + QY.y
         }),
-        bp = pp => {
-          const op = lp(pp);
-          return op.left >= gp.left && op.top >= gp.top && op.right <= gp.right && op.bottom <= gp.bottom
+        fY = YY => {
+          const QY = ZY(YY);
+          return QY.left >= bY.left && QY.top >= bY.top && QY.right <= bY.right && QY.bottom <= bY.bottom
         },
-        jp = null !== (Op = null !== (Dp = Ip.find((pp => bp(pp) && (pp => !zp.some((op => (0, Zp.s)(lp(pp), op, 0))))(pp)))) && void 0 !== Dp ? Dp : Ip.find(bp)) && void 0 !== Op ? Op : Ip[0];
+        CY = null !== (qY = null !== (BY = pY.find((YY => fY(YY) && (YY => !vY.some((QY => (0, lY.o)(ZY(YY), QY, 0))))(YY)))) && void 0 !== BY ? BY : pY.find(fY)) && void 0 !== qY ? qY : pY[0];
       return {
-        x: Math.round(jp.x),
-        y: Math.round(jp.y)
+        x: Math.round(CY.x),
+        y: Math.round(CY.y)
       }
     }
 
-    function Ip(pp, op, gp, zp) {
-      let Op = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Tp.b;
-      if (!op || !(0, Zp.s)(pp, {
-          left: op.left - Op,
-          top: op.top - Op,
-          right: op.right + Op,
-          bottom: op.bottom + Op
+    function pY(YY, QY, bY, vY) {
+      let qY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : HY.d;
+      if (!QY || !(0, lY.o)(YY, {
+          left: QY.left - qY,
+          top: QY.top - qY,
+          right: QY.right + qY,
+          bottom: QY.bottom + qY
         }, 0)) return {
         x: 0,
         y: 0
       };
-      const Dp = (0, Tp.I)(Math.floor(op.top - Op - pp.bottom), zp, (op => ({
-        left: pp.left,
-        top: pp.top + op,
-        right: pp.right,
-        bottom: pp.bottom + op
-      })), (op => Math.floor(op - Op - pp.bottom)));
-      return pp.top + Dp >= gp.top ? {
+      const BY = (0, HY.I)(Math.floor(QY.top - qY - YY.bottom), vY, (QY => ({
+        left: YY.left,
+        top: YY.top + QY,
+        right: YY.right,
+        bottom: YY.bottom + QY
+      })), (QY => Math.floor(QY - qY - YY.bottom)));
+      return YY.top + BY >= bY.top ? {
         x: 0,
-        y: Dp
+        y: BY
       } : {
         x: 0,
         y: 0
       }
     }
-    const lp = new WeakMap,
-      bp = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
+    const ZY = new WeakMap,
+      fY = ["--shop-ring-clear-x", "--shop-ring-clear-y", "--shop-ring-clear-on"];
 
-    function jp(pp, op) {
-      var gp;
-      const Zp = `${op.x},${op.y}`;
-      if ((null !== (gp = lp.get(pp)) && void 0 !== gp ? gp : "0,0") !== Zp) {
-        lp.set(pp, Zp);
-        for (const [gp, Tp] of [
-            [bp[0], 0 === op.x ? "" : `${op.x}px`],
-            [bp[1], 0 === op.y ? "" : `${op.y}px`],
-            [bp[2], "0,0" === Zp ? "" : "1"]
-          ]) "" === Tp ? pp.style.removeProperty(gp) : pp.style.setProperty(gp, Tp)
+    function CY(YY, QY) {
+      var bY;
+      const lY = `${QY.x},${QY.y}`;
+      if ((null !== (bY = ZY.get(YY)) && void 0 !== bY ? bY : "0,0") !== lY) {
+        ZY.set(YY, lY);
+        for (const [bY, HY] of [
+            [fY[0], 0 === QY.x ? "" : `${QY.x}px`],
+            [fY[1], 0 === QY.y ? "" : `${QY.y}px`],
+            [fY[2], "0,0" === lY ? "" : "1"]
+          ]) "" === HY ? YY.style.removeProperty(bY) : YY.style.setProperty(bY, HY)
       }
     }
-    const qp = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
+    const oY = [".HotBarContainer.Touch .HotBarGameItemsContainer", ".TouchComponentsButtons .TouchKeyHit:not(.HudPreviewGhost):not(.HudPreviewContextSlot)", ".TouchSprintHit:not(.HudPreviewGhost)"].join(", ");
 
-    function Cp(pp) {
+    function FY(YY) {
       const {
-        classList: op,
-        style: gp
-      } = pp, Zp = op.contains("Resting") || op.contains("AutorunHome");
-      return [op.contains("Resting"), Zp, gp.display, gp.width, Zp ? gp.transform : "" !== gp.transform].join("|")
+        classList: QY,
+        style: bY
+      } = YY, lY = QY.contains("Resting") || QY.contains("AutorunHome");
+      return [QY.contains("Resting"), lY, bY.display, bY.width, lY ? bY.transform : "" !== bY.transform].join("|")
     }
 
-    function ip(pp) {
-      var op;
-      const gp = pp.documentElement.classList,
-        Zp = pp.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
-        lp = null === Zp || void 0 === Zp ? void 0 : Zp.closest(".BottomMiddleElements"),
-        bp = null !== lp && void 0 !== lp ? lp : pp.querySelector(".BottomMiddleElements"),
-        Cp = pp.defaultView,
-        ip = (0, zp.l)(pp.documentElement, "shop"),
-        Up = (0, Tp.w)(gp) && !ip;
-      if (!Zp || !lp || !Cp || !gp.contains("TouchHotbar") || ip || !Up && (!gp.contains("TouchHotbarKeysAbove") || !0 !== (null === (op = Cp.matchMedia) || void 0 === op ? void 0 : op.call(Cp, Op.c).matches)) || "hidden" === getComputedStyle(Zp).visibility) return void(bp && jp(bp, {
+    function xY(YY) {
+      var QY;
+      const bY = YY.documentElement.classList,
+        lY = YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey.ShopKey"),
+        ZY = null === lY || void 0 === lY ? void 0 : lY.closest(".BottomMiddleElements"),
+        fY = null !== ZY && void 0 !== ZY ? ZY : YY.querySelector(".BottomMiddleElements"),
+        FY = YY.defaultView,
+        xY = (0, vY.i)(YY.documentElement, "shop"),
+        KY = (0, HY.t)(bY) && !xY;
+      if (!lY || !ZY || !FY || !bY.contains("TouchHotbar") || xY || !KY && (!bY.contains("TouchHotbarKeysAbove") || !0 !== (null === (QY = FY.matchMedia) || void 0 === QY ? void 0 : QY.call(FY, qY.c).matches)) || "hidden" === getComputedStyle(lY).visibility) return void(fY && CY(fY, {
         x: 0,
         y: 0
       }));
-      if (Zp.closest(".InventoryOpen") || pp.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
-      const rp = function(pp, op) {
-        const gp = pp.querySelector(".JoystickZone .Joystick"),
-          Zp = null === gp || void 0 === gp ? void 0 : gp.closest(".JoystickZone");
-        if (!gp || !Zp) return null;
-        const Tp = gp.classList.contains("Resting"),
-          zp = Tp && pp.documentElement.classList.contains(Dp.e),
-          Op = function(pp) {
+      if (lY.closest(".InventoryOpen") || YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey[data-pressing]")) return;
+      const eY = function(YY, QY) {
+        const bY = YY.querySelector(".JoystickZone .Joystick"),
+          lY = null === bY || void 0 === bY ? void 0 : bY.closest(".JoystickZone");
+        if (!bY || !lY) return null;
+        const HY = bY.classList.contains("Resting"),
+          vY = HY && YY.documentElement.classList.contains(BY.c),
+          qY = function(YY) {
             let {
-              resting: op,
-              shown: gp,
-              placed: Zp
-            } = pp;
-            return op ? gp ? "drawn" : "none" : gp ? Zp ? "hold" : "drawn" : "placeholder"
+              resting: QY,
+              shown: bY,
+              placed: lY
+            } = YY;
+            return QY ? bY ? "drawn" : "none" : bY ? lY ? "hold" : "drawn" : "placeholder"
           }({
-            resting: Tp || gp.classList.contains("AutorunHome"),
-            shown: !zp && "none" !== op.getComputedStyle(gp).display,
-            placed: "" !== gp.style.transform
+            resting: HY || bY.classList.contains("AutorunHome"),
+            shown: !vY && "none" !== QY.getComputedStyle(bY).display,
+            placed: "" !== bY.style.transform
           });
-        if ("hold" === Op || "none" === Op) return "hold" === Op ? "hold" : null;
-        const ap = Zp.getBoundingClientRect();
-        if (0 === ap.width || 0 === ap.height) return null;
-        const Bp = "drawn" === Op && (Tp || gp.classList.contains("AutorunHome")) ? function(pp, op) {
-          const gp = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(pp.style.transform),
-            Zp = parseFloat(pp.style.width);
-          if (!gp || !(Zp > 0)) return null;
-          const Tp = op.left + Number(gp[1]),
-            zp = op.top + Number(gp[2]);
+        if ("hold" === qY || "none" === qY) return "hold" === qY ? "hold" : null;
+        const VY = lY.getBoundingClientRect();
+        if (0 === VY.width || 0 === VY.height) return null;
+        const yY = "drawn" === qY && (HY || bY.classList.contains("AutorunHome")) ? function(YY, QY) {
+          const bY = /^translate\((-?[\d.]+)px, (-?[\d.]+)px\)$/.exec(YY.style.transform),
+            lY = parseFloat(YY.style.width);
+          if (!bY || !(lY > 0)) return null;
+          const HY = QY.left + Number(bY[1]),
+            vY = QY.top + Number(bY[2]);
           return {
-            left: Tp,
-            top: zp,
-            right: Tp + Zp,
-            bottom: zp + Zp
+            left: HY,
+            top: vY,
+            right: HY + lY,
+            bottom: vY + lY
           }
-        }(gp, ap) : null;
-        if (Bp) return Bp;
-        if ("drawn" === Op) {
-          var Ip;
-          const pp = (null !== (Ip = gp.querySelector(".JoystickBase")) && void 0 !== Ip ? Ip : gp).getBoundingClientRect();
-          return pp.width > 0 ? {
-            left: pp.left,
-            top: pp.top,
-            right: pp.right,
-            bottom: pp.bottom
+        }(bY, VY) : null;
+        if (yY) return yY;
+        if ("drawn" === qY) {
+          var pY;
+          const YY = (null !== (pY = bY.querySelector(".JoystickBase")) && void 0 !== pY ? pY : bY).getBoundingClientRect();
+          return YY.width > 0 ? {
+            left: YY.left,
+            top: YY.top,
+            right: YY.right,
+            bottom: YY.bottom
           } : null
         }
-        const lp = parseFloat(gp.style.width);
-        if (!(lp > 0)) return null;
-        const bp = ap.left + .15 * op.innerWidth,
-          jp = ap.top + .5 * op.innerHeight;
+        const ZY = parseFloat(bY.style.width);
+        if (!(ZY > 0)) return null;
+        const fY = VY.left + .15 * QY.innerWidth,
+          CY = VY.top + .5 * QY.innerHeight;
         return {
-          left: bp,
-          top: jp,
-          right: bp + lp,
-          bottom: jp + lp
+          left: fY,
+          top: CY,
+          right: fY + ZY,
+          bottom: CY + ZY
         }
-      }(pp, Cp);
-      if ("hold" === rp) return;
-      jp(lp, {
+      }(YY, FY);
+      if ("hold" === eY) return;
+      CY(ZY, {
         x: 0,
         y: 0
       });
-      const dp = (0, zp.b)(Zp);
-      if (0 === dp.width) return;
-      const Vp = {
-          left: Math.min(dp.left, dp.right - ap),
-          top: Math.min(dp.top, dp.bottom - ap),
-          right: dp.right,
-          bottom: dp.bottom
+      const DY = (0, vY.c)(lY);
+      if (0 === DY.width) return;
+      const GY = {
+          left: Math.min(DY.left, DY.right - VY),
+          top: Math.min(DY.top, DY.bottom - VY),
+          right: DY.right,
+          bottom: DY.bottom
         },
-        vp = pp.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
-        Sp = vp && "hidden" !== getComputedStyle(vp).visibility ? (0, zp.b)(vp) : null,
-        Rp = Sp && Sp.width > 0 && Sp.height > 0 ? [{
-          left: Sp.left,
-          top: Math.min(Sp.top, Sp.bottom - ap),
-          right: Math.max(Sp.right, Sp.left + ap),
-          bottom: Sp.bottom
+        AY = YY.querySelector(".HotBarContainer.Touch .TouchInventoryKey.BagKey"),
+        LY = AY && "hidden" !== getComputedStyle(AY).visibility ? (0, vY.c)(AY) : null,
+        mY = LY && LY.width > 0 && LY.height > 0 ? [{
+          left: LY.left,
+          top: Math.min(LY.top, LY.bottom - VY),
+          right: Math.max(LY.right, LY.left + VY),
+          bottom: LY.bottom
         }] : [],
-        Fp = Up ? (0, Tp.B)(lp) : [],
-        Ap = Rp.concat(Array.from(pp.querySelectorAll(qp)).concat(Fp).flatMap((pp => {
-          const op = pp.getBoundingClientRect();
-          return op.width > 0 && op.height > 0 ? [{
-            left: op.left,
-            top: op.top,
-            right: op.right,
-            bottom: op.bottom
+        PY = KY ? (0, HY.A)(ZY) : [],
+        rY = mY.concat(Array.from(YY.querySelectorAll(oY)).concat(PY).flatMap((YY => {
+          const QY = YY.getBoundingClientRect();
+          return QY.width > 0 && QY.height > 0 ? [{
+            left: QY.left,
+            top: QY.top,
+            right: QY.right,
+            bottom: QY.bottom
           }] : []
         })));
-      jp(lp, (Up ? Ip : Bp)(Vp, rp, {
+      CY(ZY, (KY ? pY : yY)(GY, eY, {
         left: 0,
         top: 0,
-        right: Cp.innerWidth,
-        bottom: Cp.innerHeight
-      }, Ap))
+        right: FY.innerWidth,
+        bottom: FY.innerHeight
+      }, rY))
     }
   },
-  11935: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      f: () => lp,
-      h: () => Cp
+  12118: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY,
+      g: () => ZY,
+      j: () => FY
     });
-    var Zp = gp(64),
-      Tp = gp(20),
-      zp = gp(11907),
-      Op = gp(4344),
-      Dp = gp(11922),
-      ap = gp(11913),
-      Bp = gp(6167);
+    var lY = bY(64),
+      HY = bY(18),
+      vY = bY(12088),
+      qY = bY(4293),
+      BY = bY(12100),
+      VY = bY(12097),
+      yY = bY(6046);
 
-    function Ip(pp) {
-      const op = pp.getBoundingClientRect();
-      return op.width > 0 && op.height > 0 ? (0, zp.l)(op) : null
+    function pY(YY) {
+      const QY = YY.getBoundingClientRect();
+      return QY.width > 0 && QY.height > 0 ? (0, vY.j)(QY) : null
     }
 
-    function lp(pp) {
-      if (pp.classList.contains("TouchInventoryKey") && pp.classList.contains("Hidden")) return null;
-      const op = pp.ownerDocument.documentElement.classList,
-        gp = pp.classList.contains("ShopKey") ? "HudHide-shop" : pp.classList.contains("BagKey") ? "HudHide-bag" : null;
-      return null !== gp && (op.contains(gp) || op.contains("HudHide-inventory")) ? null : Ip(pp)
+    function ZY(YY) {
+      if (YY.classList.contains("TouchInventoryKey") && YY.classList.contains("Hidden")) return null;
+      const QY = YY.ownerDocument.documentElement.classList,
+        bY = YY.classList.contains("ShopKey") ? "HudHide-shop" : YY.classList.contains("BagKey") ? "HudHide-bag" : null;
+      return null !== bY && (QY.contains(bY) || QY.contains("HudHide-inventory")) ? null : pY(YY)
     }
 
-    function bp(pp) {
-      const op = Ip(pp),
-        gp = pp.firstElementChild;
-      if (null === op) return null;
+    function fY(YY) {
+      const QY = pY(YY),
+        bY = YY.firstElementChild;
+      if (null === QY) return null;
       const {
-        x: Zp,
-        y: Tp
-      } = (0, zp.e)(op), Op = gp.offsetWidth / 2, Dp = gp.offsetHeight / 2;
+        x: lY,
+        y: HY
+      } = (0, vY.e)(QY), qY = bY.offsetWidth / 2, BY = bY.offsetHeight / 2;
       return {
-        left: Zp - Op,
-        top: Tp - Dp,
-        right: Zp + Op,
-        bottom: Tp + Dp
+        left: lY - qY,
+        top: HY - BY,
+        right: lY + qY,
+        bottom: HY + BY
       }
     }
-    const jp = `.TouchInventoryKey, .TouchSprintKey, ${Op.c}`;
+    const CY = `.TouchInventoryKey, .TouchSprintKey, ${qY.b}`;
 
-    function qp(pp, op) {
-      const gp = op.map((op => {
-        const gp = pp.ownerDocument.createElement("div");
-        return gp.className = `TouchSlotProbe TouchSlot${op}`, {
-          slot: op,
-          probe: gp
+    function oY(YY, QY) {
+      const bY = QY.map((QY => {
+        const bY = YY.ownerDocument.createElement("div");
+        return bY.className = `TouchSlotProbe TouchSlot${QY}`, {
+          slot: QY,
+          probe: bY
         }
       }));
-      pp.append(...gp.map((pp => {
+      YY.append(...bY.map((YY => {
         let {
-          probe: op
-        } = pp;
-        return op
+          probe: QY
+        } = YY;
+        return QY
       })));
       try {
-        const Zp = gp.map((pp => {
+        const lY = bY.map((YY => {
           let {
-            slot: op,
-            probe: gp
-          } = pp;
+            slot: QY,
+            probe: bY
+          } = YY;
           return {
-            slot: op,
-            face: Ip(gp)
+            slot: QY,
+            face: pY(bY)
           }
         }));
-        if (Zp.every((pp => {
+        if (lY.every((YY => {
             let {
-              face: op
-            } = pp;
-            return null === op
+              face: QY
+            } = YY;
+            return null === QY
           }))) return null;
-        const Tp = [...pp.querySelectorAll(":scope > .TouchKeyHit")].filter((pp => pp.classList.contains("BoostKey") || !op.some((op => pp.classList.contains(`TouchSlot${op}`))))).map(bp),
-          Op = [...pp.ownerDocument.querySelectorAll(jp)].map(lp);
-        return function(pp, op) {
-          const gp = [...op],
-            Zp = [],
-            Tp = [];
+        const HY = [...YY.querySelectorAll(":scope > .TouchKeyHit")].filter((YY => YY.classList.contains("BoostKey") || !QY.some((QY => YY.classList.contains(`TouchSlot${QY}`))))).map(fY),
+          qY = [...YY.ownerDocument.querySelectorAll(CY)].map(ZY);
+        return function(YY, QY) {
+          const bY = [...QY],
+            lY = [],
+            HY = [];
           for (const {
-              face: Dp,
-              slot: Bp
+              face: BY,
+              slot: yY
             }
-            of pp) null !== Dp && (gp.some((pp => (0, zp.s)(Dp, pp, ap.d))) ? Tp.push(Bp) : (Zp.push(Bp), gp.push(Dp)));
-          const Op = [...Zp, ...Tp];
-          return pp.map((pp => {
+            of YY) null !== BY && (bY.some((YY => (0, vY.o)(BY, YY, VY.e))) ? HY.push(yY) : (lY.push(yY), bY.push(BY)));
+          const qY = [...lY, ...HY];
+          return YY.map((YY => {
             let {
-              slot: op,
-              face: gp
-            } = pp;
-            return null === gp ? op : Op.shift()
+              slot: QY,
+              face: bY
+            } = YY;
+            return null === bY ? QY : qY.shift()
           }))
-        }(Zp, [...Tp, ...Op].filter((pp => null !== pp)))
+        }(lY, [...HY, ...qY].filter((YY => null !== YY)))
       } finally {
         for (const {
-            probe: pp
+            probe: YY
           }
-          of gp) pp.remove()
+          of bY) YY.remove()
       }
     }
 
-    function Cp(pp, op) {
-      const [gp, zp] = (0, Zp.useState)((() => (0, Dp.j)(pp)));
-      return (0, Zp.useLayoutEffect)((() => {
-        var gp;
-        const Zp = op.current;
-        if (!Zp) return;
-        const ap = (0, Dp.j)(pp),
-          Ip = () => {
-            const pp = qp(Zp, ap);
-            zp((op => {
-              const gp = null !== pp && void 0 !== pp ? pp : op.length === ap.length ? op : ap;
-              return gp.join() === op.join() ? op : gp
+    function FY(YY, QY) {
+      const [bY, vY] = (0, lY.useState)((() => (0, BY.i)(YY)));
+      return (0, lY.useLayoutEffect)((() => {
+        var bY;
+        const lY = QY.current;
+        if (!lY) return;
+        const VY = (0, BY.i)(YY),
+          pY = () => {
+            const YY = oY(lY, VY);
+            vY((QY => {
+              const bY = null !== YY && void 0 !== YY ? YY : QY.length === VY.length ? QY : VY;
+              return bY.join() === QY.join() ? QY : bY
             }))
           };
-        Ip(), window.addEventListener("resize", Ip);
-        const lp = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(Ip);
-        null === lp || void 0 === lp || lp.observe(null !== (gp = Zp.closest(".BottomRightElements")) && void 0 !== gp ? gp : Zp);
-        const bp = [(0, Tp.f)(Op.f, Ip), (0, Tp.f)(Bp.c, Ip), (0, Tp.f)(Op.u, Ip)];
+        pY(), window.addEventListener("resize", pY);
+        const ZY = "undefined" === typeof ResizeObserver ? null : new ResizeObserver(pY);
+        null === ZY || void 0 === ZY || ZY.observe(null !== (bY = lY.closest(".BottomRightElements")) && void 0 !== bY ? bY : lY);
+        const fY = [(0, HY.p)(qY.f, pY), (0, HY.p)(yY.c, pY), (0, HY.p)(qY.x, pY)];
         return () => {
-          window.removeEventListener("resize", Ip), null === lp || void 0 === lp || lp.disconnect();
-          for (const pp of bp) pp()
+          window.removeEventListener("resize", pY), null === ZY || void 0 === ZY || ZY.disconnect();
+          for (const YY of fY) YY()
         }
-      }), [pp, op]), gp.length === (0, Dp.j)(pp).length ? gp : (0, Dp.j)(pp)
+      }), [YY, QY]), bY.length === (0, BY.i)(YY).length ? bY : (0, BY.i)(YY)
     }
   },
-  11907: (pp, op, gp) => {
-    gp.d(op, {
-      A: () => Op,
-      B: () => ip,
-      F: () => lp,
-      G: () => ap,
-      J: () => bp,
-      K: () => Bp,
-      M: () => qp,
-      N: () => zp,
-      e: () => Tp,
-      i: () => Dp,
-      l: () => Zp,
-      p: () => Cp,
-      s: () => jp,
-      w: () => Ip
+  12088: (YY, QY, bY) => {
+    bY.d(QY, {
+      A: () => fY,
+      B: () => yY,
+      E: () => oY,
+      F: () => vY,
+      e: () => HY,
+      g: () => BY,
+      j: () => lY,
+      m: () => FY,
+      o: () => CY,
+      r: () => pY,
+      s: () => qY,
+      t: () => xY,
+      v: () => ZY,
+      w: () => VY
     });
-    const Zp = pp => ({
-      left: pp.left,
-      top: pp.top,
-      right: pp.right,
-      bottom: pp.bottom
+    const lY = YY => ({
+      left: YY.left,
+      top: YY.top,
+      right: YY.right,
+      bottom: YY.bottom
     });
 
-    function Tp(pp) {
+    function HY(YY) {
       return {
-        x: (pp.left + pp.right) / 2,
-        y: (pp.top + pp.bottom) / 2
+        x: (YY.left + YY.right) / 2,
+        y: (YY.top + YY.bottom) / 2
       }
     }
 
-    function zp(pp) {
-      return 0 === pp.length ? null : pp.reduce(((pp, op) => ({
-        left: Math.min(pp.left, op.left),
-        top: Math.min(pp.top, op.top),
-        right: Math.max(pp.right, op.right),
-        bottom: Math.max(pp.bottom, op.bottom)
+    function vY(YY) {
+      return 0 === YY.length ? null : YY.reduce(((YY, QY) => ({
+        left: Math.min(YY.left, QY.left),
+        top: Math.min(YY.top, QY.top),
+        right: Math.max(YY.right, QY.right),
+        bottom: Math.max(YY.bottom, QY.bottom)
       })))
     }
 
-    function Op(pp, op) {
-      const gp = Math.max(0, (op - (pp.right - pp.left)) / 2),
-        Zp = Math.max(0, (op - (pp.bottom - pp.top)) / 2);
+    function qY(YY, QY) {
+      const bY = Math.max(0, (QY - (YY.right - YY.left)) / 2),
+        lY = Math.max(0, (QY - (YY.bottom - YY.top)) / 2);
       return {
-        left: pp.left - gp,
-        top: pp.top - Zp,
-        right: pp.right + gp,
-        bottom: pp.bottom + Zp
+        left: YY.left - bY,
+        top: YY.top - lY,
+        right: YY.right + bY,
+        bottom: YY.bottom + lY
       }
     }
 
-    function Dp(pp, op) {
-      return op.x >= pp.left && op.x <= pp.right && op.y >= pp.top && op.y <= pp.bottom
+    function BY(YY, QY) {
+      return QY.x >= YY.left && QY.x <= YY.right && QY.y >= YY.top && QY.y <= YY.bottom
     }
 
-    function ap(pp, op, gp) {
-      let Zp = null,
-        zp = 1 / 0;
+    function VY(YY, QY, bY) {
+      let lY = null,
+        vY = 1 / 0;
       for (const {
-          id: Tp,
-          box: Op
+          id: HY,
+          box: qY
         }
-        of op) {
-        const op = (Op.right - Op.left) * (Op.bottom - Op.top);
-        Dp(Op, pp) && op < zp && (zp = op, Zp = Tp)
+        of QY) {
+        const QY = (qY.right - qY.left) * (qY.bottom - qY.top);
+        BY(qY, YY) && QY < vY && (vY = QY, lY = HY)
       }
-      if (null !== Zp) return Zp;
-      let ap = 1 / 0;
+      if (null !== lY) return lY;
+      let VY = 1 / 0;
       for (const {
-          id: Bp,
-          box: Ip
+          id: yY,
+          box: pY
         }
-        of op) {
-        if (!Dp(Op(Ip, gp), pp)) continue;
-        const op = Tp(Ip),
-          zp = Math.hypot(pp.x - op.x, pp.y - op.y);
-        zp < ap && (ap = zp, Zp = Bp)
+        of QY) {
+        if (!BY(qY(pY, bY), YY)) continue;
+        const QY = HY(pY),
+          vY = Math.hypot(YY.x - QY.x, YY.y - QY.y);
+        vY < VY && (VY = vY, lY = yY)
       }
-      return Zp
+      return lY
     }
 
-    function Bp(pp, op, gp) {
+    function yY(YY, QY, bY) {
       return {
-        left: gp.left,
-        top: gp.top,
-        right: pp - gp.right,
-        bottom: op - gp.bottom
+        left: bY.left,
+        top: bY.top,
+        right: YY - bY.right,
+        bottom: QY - bY.bottom
       }
     }
 
-    function Ip(pp, op, gp, Zp) {
-      const Tp = (pp, op, gp) => Math.max(Math.min(op, 0), Math.min(Math.max(gp, 0), pp));
+    function pY(YY, QY, bY, lY) {
+      const HY = (YY, QY, bY) => Math.max(Math.min(QY, 0), Math.min(Math.max(bY, 0), YY));
       return {
-        x: Tp(op, Zp.left - pp.left, Zp.right - pp.right),
-        y: Tp(gp, Zp.top - pp.top, Zp.bottom - pp.bottom)
+        x: HY(QY, lY.left - YY.left, lY.right - YY.right),
+        y: HY(bY, lY.top - YY.top, lY.bottom - YY.bottom)
       }
     }
 
-    function lp(pp, op, gp, Zp, Tp) {
-      const zp = pp.dx * Zp + op,
-        Op = pp.dy * Tp + gp,
-        Dp = pp => Math.max(-1, Math.min(1, pp));
+    function ZY(YY, QY, bY, lY, HY) {
+      const vY = YY.dx * lY + QY,
+        qY = YY.dy * HY + bY,
+        BY = YY => Math.max(-1, Math.min(1, YY));
       return {
-        dx: Dp(zp / Zp),
-        dy: Dp(Op / Tp)
+        dx: BY(vY / lY),
+        dy: BY(qY / HY)
       }
     }
 
-    function bp(pp, op, gp, Zp) {
-      return op <= 0 || gp <= 0 ? 1 : Math.max(.05, Math.min(1, pp / op, Zp / gp))
+    function fY(YY, QY, bY, lY) {
+      return QY <= 0 || bY <= 0 ? 1 : Math.max(.05, Math.min(1, YY / QY, lY / bY))
     }
 
-    function jp(pp, op, gp) {
-      return Math.min(pp.right, op.right) - Math.max(pp.left, op.left) > gp && Math.min(pp.bottom, op.bottom) - Math.max(pp.top, op.top) > gp
+    function CY(YY, QY, bY) {
+      return Math.min(YY.right, QY.right) - Math.max(YY.left, QY.left) > bY && Math.min(YY.bottom, QY.bottom) - Math.max(YY.top, QY.top) > bY
     }
 
-    function qp(pp, op) {
-      const gp = (pp, op, gp, Zp) => op - pp > Zp - gp ? gp - pp > op - Zp ? Zp - op : gp - pp : pp < gp ? gp - pp : op > Zp ? Zp - op : 0;
+    function oY(YY, QY) {
+      const bY = (YY, QY, bY, lY) => QY - YY > lY - bY ? bY - YY > QY - lY ? lY - QY : bY - YY : YY < bY ? bY - YY : QY > lY ? lY - QY : 0;
       return {
-        x: gp(pp.left, pp.right, op.left, op.right),
-        y: gp(pp.top, pp.bottom, op.top, op.bottom)
+        x: bY(YY.left, YY.right, QY.left, QY.right),
+        y: bY(YY.top, YY.bottom, QY.top, QY.bottom)
       }
     }
 
-    function Cp(pp, op, gp) {
-      return jp(pp, {
+    function FY(YY, QY, bY) {
+      return CY(YY, {
         left: 0,
         top: 0,
-        right: op,
-        bottom: gp
+        right: QY,
+        bottom: bY
       }, 0)
     }
 
-    function ip(pp, op) {
+    function xY(YY, QY) {
       let {
-        avoid: gp = null,
-        bounds: Zp = null
-      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, Tp = 0, zp = 1 / 0;
-      return pp.forEach(((pp, Op) => {
-        const Dp = op.filter((op => jp(pp, op, 0))).length,
-          ap = null !== Zp && (pp.left < Zp.left || pp.top < Zp.top || pp.right > Zp.right || pp.bottom > Zp.bottom),
-          Bp = Dp + (gp && jp(pp, gp, 0) ? 1e3 : 0) + (ap ? 1e6 : 0);
-        Bp < zp && (Tp = Op, zp = Bp)
-      })), Tp
+        avoid: bY = null,
+        bounds: lY = null
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}, HY = 0, vY = 1 / 0;
+      return YY.forEach(((YY, qY) => {
+        const BY = QY.filter((QY => CY(YY, QY, 0))).length,
+          VY = null !== lY && (YY.left < lY.left || YY.top < lY.top || YY.right > lY.right || YY.bottom > lY.bottom),
+          yY = BY + (bY && CY(YY, bY, 0) ? 1e3 : 0) + (VY ? 1e6 : 0);
+        yY < vY && (HY = qY, vY = yY)
+      })), HY
     }
   },
-  11905: (pp, op, gp) => {
-    gp.d(op, {
-      C: () => Bp,
-      D: () => jp,
-      F: () => bp,
-      I: () => lp,
-      b: () => Dp,
-      e: () => Vp,
-      g: () => dp,
-      h: () => rp,
-      l: () => ap,
-      n: () => qp,
-      q: () => Ip,
-      u: () => Sp,
-      y: () => vp
+  12080: (YY, QY, bY) => {
+    bY.d(QY, {
+      B: () => yY,
+      E: () => CY,
+      F: () => fY,
+      G: () => ZY,
+      c: () => BY,
+      f: () => GY,
+      i: () => DY,
+      l: () => eY,
+      o: () => VY,
+      q: () => oY,
+      r: () => pY,
+      v: () => LY,
+      x: () => AY
     });
-    var Zp = gp(11907),
-      Tp = gp(4291);
-    const zp = {
+    var lY = bY(12088),
+      HY = bY(4217);
+    const vY = {
         sprint: "joystick",
         quickChat: "chat",
         jump: "cluster",
@@ -1194,89 +1194,89 @@ export const modules = {
         inventory: "hotbar",
         shop: "inventory",
         bag: "inventory",
-        ...Object.fromEntries(Tp.E.map((pp => [pp, "menu"])))
+        ...Object.fromEntries(HY.B.map((YY => [YY, "menu"])))
       },
-      Op = pp => Tp.v.filter((op => zp[op] === pp)),
-      Dp = new Set(Op("cluster")),
-      ap = new Set(Op("inventory")),
-      Bp = pp => "inventory" === pp || ap.has(pp),
-      Ip = pp => {
-        const op = zp[pp];
-        return void 0 === op ? [] : [op, ...Ip(op)]
+      qY = YY => HY.u.filter((QY => vY[QY] === YY)),
+      BY = new Set(qY("cluster")),
+      VY = new Set(qY("inventory")),
+      yY = YY => "inventory" === YY || VY.has(YY),
+      pY = YY => {
+        const QY = vY[YY];
+        return void 0 === QY ? [] : [QY, ...pY(QY)]
       },
-      lp = pp => [pp, ...Ip(pp)],
-      bp = (pp, op, gp) => "bag" === pp && op ? gp("inventory") ? ["inventory"] : gp("shop") ? [pp, "shop"] : [pp] : [pp],
-      jp = (pp, op, gp, Tp) => {
-        const zp = pp => {
-          const zp = op[pp],
+      ZY = YY => [YY, ...pY(YY)],
+      fY = (YY, QY, bY) => "bag" === YY && QY ? bY("inventory") ? ["inventory"] : bY("shop") ? [YY, "shop"] : [YY] : [YY],
+      CY = (YY, QY, bY, HY) => {
+        const vY = YY => {
+          const vY = QY[YY],
             {
-              x: Op,
-              y: Dp
-            } = zp && Tp(pp) ? (0, Zp.M)(zp, gp) : {
+              x: qY,
+              y: BY
+            } = vY && HY(YY) ? (0, lY.E)(vY, bY) : {
               x: 0,
               y: 0
             };
-          return zp && {
-            left: zp.left + Op,
-            top: zp.top + Dp,
-            right: zp.right + Op,
-            bottom: zp.bottom + Dp
+          return vY && {
+            left: vY.left + qY,
+            top: vY.top + BY,
+            right: vY.right + qY,
+            bottom: vY.bottom + BY
           }
         };
-        return pp.flatMap((pp => {
-          const Op = op[pp];
-          if ("inventory" !== pp || !Op || Op.right - Op.left <= gp.right - gp.left && Op.bottom - Op.top <= gp.bottom - gp.top) return [pp];
-          const [Dp, ap] = [zp("shop"), zp("bag")];
-          return Dp && ap && !(0, Zp.s)(Dp, ap, 0) ? ["shop", "bag"].filter(Tp) : [pp]
+        return YY.flatMap((YY => {
+          const qY = QY[YY];
+          if ("inventory" !== YY || !qY || qY.right - qY.left <= bY.right - bY.left && qY.bottom - qY.top <= bY.bottom - bY.top) return [YY];
+          const [BY, VY] = [vY("shop"), vY("bag")];
+          return BY && VY && !(0, lY.o)(BY, VY, 0) ? ["shop", "bag"].filter(HY) : [YY]
         }))
       },
-      qp = new Map([
-        ["cluster", Dp],
-        ["inventory", ap]
+      oY = new Map([
+        ["cluster", BY],
+        ["inventory", VY]
       ]),
-      Cp = ["cluster"],
-      ip = [...Cp, ...Tp.v.filter((pp => !Cp.includes(pp) && !zp[pp]))],
-      Up = pp => [pp, ...Op(pp).flatMap(Up)],
-      rp = ip.flatMap(Up).map((pp => ({
-        id: pp,
-        label: `hudLayout:${pp}`,
-        ...Tp.t[pp],
-        parent: zp[pp]
+      FY = ["cluster"],
+      xY = [...FY, ...HY.u.filter((YY => !FY.includes(YY) && !vY[YY]))],
+      KY = YY => [YY, ...qY(YY).flatMap(KY)],
+      eY = xY.flatMap(KY).map((YY => ({
+        id: YY,
+        label: `hudLayout:${YY}`,
+        ...HY.r[YY],
+        parent: vY[YY]
       }))),
-      dp = Object.fromEntries(rp.map((pp => [pp.id, pp]))),
-      Vp = "data-hud-el";
+      DY = Object.fromEntries(eY.map((YY => [YY.id, YY]))),
+      GY = "data-hud-el";
 
-    function vp(pp, op, gp, Zp) {
-      const Tp = gp(function(pp, op) {
-          return "attack" !== pp || op ? dp[pp].label : "hudLayout:attackContext"
-        }(pp, op)),
-        zp = Zp[pp];
-      return zp ? gp("hudLayout:slotWithKey", {
-        slot: Tp,
-        key: zp
-      }) : Tp
+    function AY(YY, QY, bY, lY) {
+      const HY = bY(function(YY, QY) {
+          return "attack" !== YY || QY ? DY[YY].label : "hudLayout:attackContext"
+        }(YY, QY)),
+        vY = lY[YY];
+      return vY ? bY("hudLayout:slotWithKey", {
+        slot: HY,
+        key: vY
+      }) : HY
     }
 
-    function Sp(pp, op, gp, Zp) {
-      return pp.map((pp => vp(pp, op, gp, Zp))).join(", ")
+    function LY(YY, QY, bY, lY) {
+      return YY.map((YY => AY(YY, QY, bY, lY))).join(", ")
     }
   },
-  11922: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ap,
-      e: () => Op,
-      f: () => zp,
-      j: () => Dp,
-      m: () => jp,
-      n: () => Ip,
-      r: () => bp,
-      v: () => lp,
-      w: () => Bp
+  12100: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => VY,
+      e: () => qY,
+      h: () => vY,
+      i: () => BY,
+      j: () => CY,
+      m: () => pY,
+      n: () => fY,
+      o: () => ZY,
+      r: () => yY
     });
-    var Zp = gp(1407),
-      Tp = gp(4291);
-    const zp = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
-      Op = {
+    var lY = bY(1400),
+      HY = bY(4217);
+    const vY = ["J", "C", "A", "P", "U", "X", "G", "Z", "D"],
+      qY = {
         J: "jump",
         C: "crouch",
         A: "attack",
@@ -1288,18 +1288,18 @@ export const modules = {
         D: "drop"
       };
 
-    function Dp(pp) {
-      return pp ? ["X"] : ["P", "X"]
+    function BY(YY) {
+      return YY ? ["X"] : ["P", "X"]
     }
-    const ap = Object.freeze({
+    const VY = Object.freeze({
       faces: null,
       names: Object.freeze({}),
       shop: !0,
       bag: !0,
       sprint: !0,
       items: null,
-      legacyRow: Zp.c ? null : Object.freeze({
-        rowIcons: Tp.E,
+      legacyRow: lY.b ? null : Object.freeze({
+        rowIcons: HY.B,
         pinnedIcons: Object.freeze({
           rightOfCamera: null,
           leftEnd: null
@@ -1307,201 +1307,201 @@ export const modules = {
       })
     });
 
-    function Bp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const gp = pp.querySelector(".InGameUi .TouchComponentsButtons");
-      if (!gp) return ap;
-      const Zp = {},
-        Tp = {};
-      for (const ap of zp) {
-        const pp = gp.querySelector(`.TouchSlot${ap} > .TouchKey`);
-        if (pp) {
-          var Op, Dp;
-          Zp[ap] = pp.cloneNode(!0);
-          const op = (null !== (Op = null === (Dp = pp.querySelector(".TouchKeyLabel")) || void 0 === Dp ? void 0 : Dp.textContent) && void 0 !== Op ? Op : "").split(/\s+/).filter((pp => !/[\d\xd7]/.test(pp))).join(" ");
-          op && (Tp[ap] = op)
+    function yY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const bY = YY.querySelector(".InGameUi .TouchComponentsButtons");
+      if (!bY) return VY;
+      const lY = {},
+        HY = {};
+      for (const VY of vY) {
+        const YY = bY.querySelector(`.TouchSlot${VY} > .TouchKey`);
+        if (YY) {
+          var qY, BY;
+          lY[VY] = YY.cloneNode(!0);
+          const QY = (null !== (qY = null === (BY = YY.querySelector(".TouchKeyLabel")) || void 0 === BY ? void 0 : BY.textContent) && void 0 !== qY ? qY : "").split(/\s+/).filter((YY => !/[\d\xd7]/.test(YY))).join(" ");
+          QY && (HY[VY] = QY)
         }
       }
-      const Bp = op => {
-          const gp = pp.querySelector(`.InGameUi ${op}`);
-          return null !== gp && !gp.classList.contains("Hidden")
+      const yY = QY => {
+          const bY = YY.querySelector(`.InGameUi ${QY}`);
+          return null !== bY && !bY.classList.contains("Hidden")
         },
-        Ip = [...pp.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((pp => pp.cloneNode(!0)));
+        pY = [...YY.querySelectorAll(".InGameUi .HotBarContainer.Touch .HotBarGameItemsContainer .InvenItem")].map((YY => YY.cloneNode(!0)));
       return {
-        faces: Object.keys(Zp).length > 0 ? Zp : null,
-        names: Tp,
-        shop: Bp(".TouchInventoryKey.ShopKey"),
-        bag: Bp(".TouchInventoryKey.BagKey"),
-        sprint: Bp(".TouchSprintHit"),
-        items: Ip.length > 0 ? Ip : null,
-        legacyRow: op
+        faces: Object.keys(lY).length > 0 ? lY : null,
+        names: HY,
+        shop: yY(".TouchInventoryKey.ShopKey"),
+        bag: yY(".TouchInventoryKey.BagKey"),
+        sprint: yY(".TouchSprintHit"),
+        items: pY.length > 0 ? pY : null,
+        legacyRow: QY
       }
     }
 
-    function Ip(pp, op) {
+    function pY(YY, QY) {
       const {
-        faces: gp
-      } = pp;
-      return null === gp || zp.some((pp => Op[pp] === op && void 0 !== gp[pp]))
+        faces: bY
+      } = YY;
+      return null === bY || vY.some((YY => qY[YY] === QY && void 0 !== bY[YY]))
     }
 
-    function lp(pp, op) {
-      const gp = {};
-      for (const Zp of [...Dp(op), "G"]) {
-        const op = pp.names[Zp];
-        op && (gp[Op[Zp]] = op)
+    function ZY(YY, QY) {
+      const bY = {};
+      for (const lY of [...BY(QY), "G"]) {
+        const QY = YY.names[lY];
+        QY && (bY[qY[lY]] = QY)
       }
-      return gp
+      return bY
     }
 
-    function bp(pp, op) {
+    function fY(YY, QY) {
       const {
-        faces: gp
-      } = pp;
-      if (null === gp) return [];
-      const Zp = new Set(Object.keys(gp).map((pp => Op[pp])));
-      return Dp(op).filter((pp => !Zp.has(Op[pp])))
+        faces: bY
+      } = YY;
+      if (null === bY) return [];
+      const lY = new Set(Object.keys(bY).map((YY => qY[YY])));
+      return BY(QY).filter((YY => !lY.has(qY[YY])))
     }
 
-    function jp(pp, op) {
-      pp.replaceChildren(...[...op.childNodes].map((pp => pp.cloneNode(!0))))
+    function CY(YY, QY) {
+      YY.replaceChildren(...[...QY.childNodes].map((YY => YY.cloneNode(!0))))
     }
   },
-  11913: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      f: () => Ip
+  12097: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY,
+      f: () => pY
     });
-    var Zp = gp(11907),
-      Tp = gp(11905),
-      zp = gp(4291),
-      Op = gp(4338);
-    const Dp = 2,
-      ap = new Set(["effects"]),
-      Bp = (pp, op, gp) => {
-        const Zp = (0, Tp.q)(op).includes(pp) ? pp : (0, Tp.q)(pp).includes(op) ? op : null;
-        if (null === Zp || "joystick" === Zp || "chat" === Zp) return !1;
-        const Dp = Zp === pp ? op : pp;
-        if ("menu" === Zp) return (0, Op.H)(Dp, gp.hudElements[Dp]);
-        if ("hotbar" !== Zp || !(0, Tp.C)(Dp)) return !0;
-        if ((0, zp.N)(gp.hudElements[Dp]) || (0, zp.N)(gp.hudElements.inventory)) return !1;
-        return !(gp.hudLocked.includes(Dp) || gp.hudLocked.includes("inventory")) || (0, zp.K)(gp.hudElements.hotbar)
+    var lY = bY(12088),
+      HY = bY(12080),
+      vY = bY(4217),
+      qY = bY(4283);
+    const BY = 2,
+      VY = new Set(["effects"]),
+      yY = (YY, QY, bY) => {
+        const lY = (0, HY.r)(QY).includes(YY) ? YY : (0, HY.r)(YY).includes(QY) ? QY : null;
+        if (null === lY || "joystick" === lY || "chat" === lY) return !1;
+        const BY = lY === YY ? QY : YY;
+        if ("menu" === lY) return (0, qY.u)(BY, bY.hudElements[BY]);
+        if ("hotbar" !== lY || !(0, HY.B)(BY)) return !0;
+        if ((0, vY.F)(bY.hudElements[BY]) || (0, vY.F)(bY.hudElements.inventory)) return !1;
+        return !(bY.hudLocked.includes(BY) || bY.hudLocked.includes("inventory")) || (0, vY.D)(bY.hudElements.hotbar)
       };
 
-    function Ip(pp, op, gp) {
-      let Ip = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const lp = pp => (0, Tp.I)(pp).some((pp => (0, zp.q)(gp.hudElements, pp) || (0, Op.D)(pp, gp, Ip)));
-      if (lp(pp) || ap.has(pp)) return [];
-      const bp = pp => {
-          var op, Zp;
-          return "shop" === pp && 1 !== (null !== (op = null === (Zp = gp.hudElements.bag) || void 0 === Zp ? void 0 : Zp[2]) && void 0 !== op ? op : 1) || (0, Tp.I)(pp).some((pp => void 0 !== gp.hudElements[pp]))
+    function pY(YY, QY, bY) {
+      let pY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const ZY = YY => (0, HY.G)(YY).some((YY => (0, vY.o)(bY.hudElements, YY) || (0, qY.t)(YY, bY, pY)));
+      if (ZY(YY) || VY.has(YY)) return [];
+      const fY = YY => {
+          var QY, lY;
+          return "shop" === YY && 1 !== (null !== (QY = null === (lY = bY.hudElements.bag) || void 0 === lY ? void 0 : lY[2]) && void 0 !== QY ? QY : 1) || (0, HY.G)(YY).some((YY => void 0 !== bY.hudElements[YY]))
         },
-        jp = Tp.n.get(pp),
-        qp = op.filter((op => {
+        CY = HY.q.get(YY),
+        oY = QY.filter((QY => {
           let {
-            id: gp
-          } = op;
-          return jp ? jp.has(gp) && !lp(gp) : gp === pp
+            id: bY
+          } = QY;
+          return CY ? CY.has(bY) && !ZY(bY) : bY === YY
         })),
-        Cp = new Set;
-      for (const Tp of op) Tp.id === pp || null !== jp && void 0 !== jp && jp.has(Tp.id) || Cp.has(Tp.id) || lp(Tp.id) || ap.has(Tp.id) || qp.some((pp => {
+        FY = new Set;
+      for (const HY of QY) HY.id === YY || null !== CY && void 0 !== CY && CY.has(HY.id) || FY.has(HY.id) || ZY(HY.id) || VY.has(HY.id) || oY.some((YY => {
         let {
-          id: op,
-          box: zp
-        } = pp;
-        return !Bp(op, Tp.id, gp) && (bp(op) || bp(Tp.id)) && (0, Zp.s)(zp, Tp.box, Dp)
-      })) && Cp.add(Tp.id);
-      return [...Cp]
+          id: QY,
+          box: vY
+        } = YY;
+        return !yY(QY, HY.id, bY) && (fY(QY) || fY(HY.id)) && (0, lY.o)(vY, HY.box, BY)
+      })) && FY.add(HY.id);
+      return [...FY]
     }
   },
-  9364: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      h: () => lp
+  9520: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY,
+      g: () => ZY
     });
-    var Zp = gp(64);
-    const Tp = "data-tab-swipe-ignore",
-      zp = {
-        [Tp]: ""
+    var lY = bY(64);
+    const HY = "data-tab-swipe-ignore",
+      vY = {
+        [HY]: ""
       },
-      Op = 60,
-      Dp = 2.5,
-      ap = 700,
-      Bp = 24,
-      Ip = `input, textarea, select, [contenteditable], [${Tp}]`;
+      qY = 60,
+      BY = 2.5,
+      VY = 700,
+      yY = 24,
+      pY = `input, textarea, select, [contenteditable], [${HY}]`;
 
-    function lp(pp, op, gp) {
-      const Tp = (0, Zp.useRef)(gp);
-      Tp.current = gp, (0, Zp.useEffect)((() => {
-        const gp = pp.current;
-        if (!op || null === gp) return;
-        let Zp = null;
-        const zp = pp => {
-            Zp = null;
-            const op = pp.touches[0];
-            1 !== pp.touches.length || !(pp.target instanceof Element) || op.clientX < Bp || op.clientX > window.innerWidth - Bp || null !== pp.target.closest(Ip) || (Zp = {
-              x: op.clientX,
-              y: op.clientY,
-              time: pp.timeStamp,
-              target: pp.target
+    function ZY(YY, QY, bY) {
+      const HY = (0, lY.useRef)(bY);
+      HY.current = bY, (0, lY.useEffect)((() => {
+        const bY = YY.current;
+        if (!QY || null === bY) return;
+        let lY = null;
+        const vY = YY => {
+            lY = null;
+            const QY = YY.touches[0];
+            1 !== YY.touches.length || !(YY.target instanceof Element) || QY.clientX < yY || QY.clientX > window.innerWidth - yY || null !== YY.target.closest(pY) || (lY = {
+              x: QY.clientX,
+              y: QY.clientY,
+              time: YY.timeStamp,
+              target: YY.target
             })
           },
-          lp = pp => {
-            const op = Zp;
-            if (Zp = null, null === op || pp.touches.length > 0 || pp.timeStamp - op.time > ap) return;
-            const zp = pp.changedTouches[0],
-              Bp = zp.clientX - op.x,
-              Ip = zp.clientY - op.y;
-            Math.abs(Bp) >= Op && Math.abs(Bp) >= Dp * Math.abs(Ip) && ! function(pp, op) {
-              for (let gp = pp; null !== gp && gp !== op; gp = gp.parentElement)
-                if (gp.scrollWidth > gp.clientWidth + 1) {
-                  const pp = getComputedStyle(gp).overflowX;
-                  if ("auto" === pp || "scroll" === pp) return !0
+          ZY = YY => {
+            const QY = lY;
+            if (lY = null, null === QY || YY.touches.length > 0 || YY.timeStamp - QY.time > VY) return;
+            const vY = YY.changedTouches[0],
+              yY = vY.clientX - QY.x,
+              pY = vY.clientY - QY.y;
+            Math.abs(yY) >= qY && Math.abs(yY) >= BY * Math.abs(pY) && ! function(YY, QY) {
+              for (let bY = YY; null !== bY && bY !== QY; bY = bY.parentElement)
+                if (bY.scrollWidth > bY.clientWidth + 1) {
+                  const YY = getComputedStyle(bY).overflowX;
+                  if ("auto" === YY || "scroll" === YY) return !0
                 } return !1
-            }(op.target, gp) && Tp.current(Bp < 0 ? 1 : -1)
+            }(QY.target, bY) && HY.current(yY < 0 ? 1 : -1)
           },
-          bp = () => {
-            Zp = null
+          fY = () => {
+            lY = null
           };
-        return gp.addEventListener("touchstart", zp, {
+        return bY.addEventListener("touchstart", vY, {
           passive: !0
-        }), gp.addEventListener("touchend", lp, {
+        }), bY.addEventListener("touchend", ZY, {
           passive: !0
-        }), gp.addEventListener("touchcancel", bp, {
+        }), bY.addEventListener("touchcancel", fY, {
           passive: !0
         }), () => {
-          gp.removeEventListener("touchstart", zp), gp.removeEventListener("touchend", lp), gp.removeEventListener("touchcancel", bp)
+          bY.removeEventListener("touchstart", vY), bY.removeEventListener("touchend", ZY), bY.removeEventListener("touchcancel", fY)
         }
-      }), [pp, op])
+      }), [YY, QY])
     }
   },
-  11594: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      f: () => Zp
+  11806: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY,
+      f: () => lY
     });
-    const Zp = "controllerOpenKeyboard",
-      Tp = "controllerKeyboardVisible"
+    const lY = "controllerOpenKeyboard",
+      HY = "controllerKeyboardVisible"
   },
-  11725: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Up,
-      f: () => vp,
-      i: () => Vp,
-      j: () => dp,
-      n: () => Sp,
-      p: () => Rp
+  11905: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => KY,
+      f: () => AY,
+      g: () => GY,
+      i: () => DY,
+      j: () => LY,
+      n: () => mY
     });
-    var Zp = gp(441),
-      Tp = gp(64),
-      zp = gp(1946),
-      Op = gp(1521),
-      Dp = gp(20),
-      ap = gp(33),
-      Bp = gp(11722);
-    const Ip = "quickChatPhrases",
-      lp = "quickChatCustomPhrasesChanged",
-      bp = {
+    var lY = bY(446),
+      HY = bY(64),
+      vY = bY(1897),
+      qY = bY(1517),
+      BY = bY(18),
+      VY = bY(29),
+      yY = bY(11903);
+    const pY = "quickChatPhrases",
+      ZY = "quickChatCustomPhrasesChanged",
+      fY = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -1511,106 +1511,106 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      jp = pp => {
-        if ("string" !== typeof pp) return null;
-        const op = pp.trim().slice(0, Zp.Tc).trim();
-        return "" === op || op.startsWith("/") ? null : op
+      CY = YY => {
+        if ("string" !== typeof YY) return null;
+        const QY = YY.trim().slice(0, lY._c).trim();
+        return "" === QY || QY.startsWith("/") ? null : QY
       },
-      qp = pp => {
-        const op = {};
-        if (!Array.isArray(pp)) return op;
-        for (const gp of pp) {
-          if (!Array.isArray(gp)) continue;
-          const pp = Bp.f.find((pp => bp[pp] === gp[0])),
-            Zp = jp(gp[1]);
-          void 0 !== pp && null !== Zp && (op[pp] = Zp)
+      oY = YY => {
+        const QY = {};
+        if (!Array.isArray(YY)) return QY;
+        for (const bY of YY) {
+          if (!Array.isArray(bY)) continue;
+          const YY = yY.e.find((YY => fY[YY] === bY[0])),
+            lY = CY(bY[1]);
+          void 0 !== YY && null !== lY && (QY[YY] = lY)
         }
-        return op
+        return QY
       };
-    let Cp = qp(ap.j.getItem(Ip));
-    const ip = () => {
-      Cp = qp(ap.j.getItem(Ip))
+    let FY = oY(VY.k.getItem(pY));
+    const xY = () => {
+      FY = oY(VY.k.getItem(pY))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (pp => {
-      pp.key !== ap.j.userKeyToStorageKey(Ip) && null !== pp.key || (ip(), Dp.e.Zl(lp, Cp))
+    "undefined" !== typeof window && window.addEventListener("storage", (YY => {
+      YY.key !== VY.k.userKeyToStorageKey(pY) && null !== YY.key || (xY(), BY.n.Rp(ZY, FY))
     }));
-    const Up = () => Cp,
-      rp = pp => {
-        Cp = pp;
-        const op = (pp => Bp.f.flatMap((op => {
-          const gp = pp[op];
-          return void 0 === gp ? [] : [
-            [bp[op], gp]
+    const KY = () => FY,
+      eY = YY => {
+        FY = YY;
+        const QY = (YY => yY.e.flatMap((QY => {
+          const bY = YY[QY];
+          return void 0 === bY ? [] : [
+            [fY[QY], bY]
           ]
-        })))(pp);
-        0 === op.length ? ap.j.removeItem(Ip) : ap.j.setItem(Ip, op), Dp.e.Zl(lp, pp)
+        })))(YY);
+        0 === QY.length ? VY.k.removeItem(pY) : VY.k.setItem(pY, QY), BY.n.Rp(ZY, YY)
       },
-      dp = (pp, op, gp) => {
-        const Zp = jp(op),
-          Tp = {
-            ...Cp
+      DY = (YY, QY, bY) => {
+        const lY = CY(QY),
+          HY = {
+            ...FY
           };
-        null === Zp || Zp === gp ? delete Tp[pp] : Tp[pp] = Zp, Tp[pp] !== Cp[pp] && rp(Tp)
+        null === lY || lY === bY ? delete HY[YY] : HY[YY] = lY, HY[YY] !== FY[YY] && eY(HY)
       },
-      Vp = pp => {
-        if (void 0 !== Cp[pp]) {
-          const op = {
-            ...Cp
+      GY = YY => {
+        if (void 0 !== FY[YY]) {
+          const QY = {
+            ...FY
           };
-          delete op[pp], rp(op)
+          delete QY[YY], eY(QY)
         }
       },
-      vp = () => {
-        Object.keys(Cp).length > 0 && rp({})
+      AY = () => {
+        Object.keys(FY).length > 0 && eY({})
       },
-      Sp = () => (0, zp.h)(lp, Cp),
-      Rp = () => {
+      LY = () => (0, vY.f)(ZY, FY),
+      mY = () => {
         const {
-          t: pp
-        } = (0, Op.D)(), op = Sp();
-        return (0, Tp.useMemo)((() => Bp.f.map((gp => {
-          var Zp;
-          return null !== (Zp = op[gp]) && void 0 !== Zp ? Zp : pp(gp)
-        }))), [pp, op])
+          t: YY
+        } = (0, qY.B)(), QY = LY();
+        return (0, HY.useMemo)((() => yY.e.map((bY => {
+          var lY;
+          return null !== (lY = QY[bY]) && void 0 !== lY ? lY : YY(bY)
+        }))), [YY, QY])
       }
   },
-  11722: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      f: () => Zp,
-      h: () => Tp
+  11903: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY,
+      e: () => lY,
+      f: () => HY
     });
-    const Zp = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const Tp = new class {
+    const lY = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const HY = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(pp) {
-          return !(pp - this.lastSendMs < 2e3) && (this.lastSendMs = pp, !0)
+        claim(YY) {
+          return !(YY - this.lastSendMs < 2e3) && (this.lastSendMs = YY, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      zp = (pp, op, gp) => {
-        if (!pp.startsWith("/")) return [];
-        const Zp = [];
-        for (let Tp = op.length - 1; Tp >= 0 && Zp.length < gp; Tp--) {
-          const gp = op[Tp].trim();
-          gp.startsWith(pp) && gp !== pp && !Zp.includes(gp) && Zp.push(gp)
+      vY = (YY, QY, bY) => {
+        if (!YY.startsWith("/")) return [];
+        const lY = [];
+        for (let HY = QY.length - 1; HY >= 0 && lY.length < bY; HY--) {
+          const bY = QY[HY].trim();
+          bY.startsWith(YY) && bY !== YY && !lY.includes(bY) && lY.push(bY)
         }
-        return Zp
+        return lY
       }
   },
-  11882: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      c: () => ap
+  12062: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY,
+      h: () => VY
     });
-    var Zp = gp(18),
-      Tp = gp(1817),
-      zp = gp(106);
-    const Op = {
+    var lY = bY(16),
+      HY = bY(1765),
+      vY = bY(105);
+    const qY = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -1658,99 +1658,99 @@ export const modules = {
       }
     };
 
-    function Dp() {
-      return (0, zp.isMobile)() && "function" === typeof navigator.vibrate
+    function BY() {
+      return (0, vY.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const ap = new class {
-      constructor(pp) {
-        this.deps = pp, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const VY = new class {
+      constructor(YY) {
+        this.deps = YY, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(pp, op) {
-        var gp;
+      play(YY, QY) {
+        var bY;
         if (!this.deps.enabled()) return;
-        const Zp = Op[pp],
-          Tp = null !== op && void 0 !== op ? op : Zp.pattern;
-        if (null === Tp) return void console.warn("No vibration pattern for", pp);
-        const zp = this.deps.now();
-        zp - this.lastAnyAt < 40 && Zp.priority < this.playingPriority || zp - (null !== (gp = this.lastAt.get(pp)) && void 0 !== gp ? gp : -1 / 0) < Zp.minGapMs || zp < this.playingUntil && Zp.priority < this.playingPriority || (this.lastAt.set(pp, zp), this.lastAnyAt = zp, this.playingUntil = zp + Tp.reduce(((pp, op) => pp + op), 0), this.playingPriority = Zp.priority, this.deps.vibrate(Tp))
+        const lY = qY[YY],
+          HY = null !== QY && void 0 !== QY ? QY : lY.pattern;
+        if (null === HY) return void console.warn("No vibration pattern for", YY);
+        const vY = this.deps.now();
+        vY - this.lastAnyAt < 40 && lY.priority < this.playingPriority || vY - (null !== (bY = this.lastAt.get(YY)) && void 0 !== bY ? bY : -1 / 0) < lY.minGapMs || vY < this.playingUntil && lY.priority < this.playingPriority || (this.lastAt.set(YY, vY), this.lastAnyAt = vY, this.playingUntil = vY + HY.reduce(((YY, QY) => YY + QY), 0), this.playingPriority = lY.priority, this.deps.vibrate(HY))
       }
     }({
-      vibrate: pp => {
-        navigator.vibrate([...pp])
+      vibrate: YY => {
+        navigator.vibrate([...YY])
       },
       now: () => performance.now(),
-      enabled: () => Dp() && Zp.b.get("isTouchScreen") && Zp.b.get("clientEscMenuOptions").vibration && !(0, Tp.f)()
+      enabled: () => BY() && lY.d.get("isTouchScreen") && lY.d.get("clientEscMenuOptions").vibration && !(0, HY.g)()
     })
   },
-  11791: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => zp,
-      d: () => Tp
+  11963: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY,
+      f: () => HY
     });
-    let Zp = null;
+    let lY = null;
 
-    function Tp() {
-      Zp = performance.now()
+    function HY() {
+      lY = performance.now()
     }
 
-    function zp() {
-      return Zp
+    function vY() {
+      return lY
     }
   },
-  11867: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp,
-      i: () => Op,
-      k: () => Dp,
-      n: () => ap
+  12052: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY,
+      h: () => qY,
+      i: () => BY,
+      j: () => VY
     });
-    var Zp = gp(20);
-    const Tp = "touchSprintChanged";
-    let zp = !0;
+    var lY = bY(18);
+    const HY = "touchSprintChanged";
+    let vY = !0;
 
-    function Op() {
-      return zp
+    function qY() {
+      return vY
     }
 
-    function Dp(pp) {
-      pp !== zp && (zp = pp, Zp.e.Zl(Tp, pp))
+    function BY(YY) {
+      YY !== vY && (vY = YY, lY.n.Rp(HY, YY))
     }
 
-    function ap(pp, op) {
-      return null !== pp && null !== op && pp > op
+    function VY(YY, QY) {
+      return null !== YY && null !== QY && YY > QY
     }
   },
-  11718: (pp, op, gp) => {
-    function Zp(pp, op) {
-      return !pp.hidden && (op || !pp.isRewardedAd)
+  11898: (YY, QY, bY) => {
+    function lY(YY, QY) {
+      return !YY.hidden && (QY || !YY.isRewardedAd)
     }
 
-    function Tp(pp) {
-      return "object" === typeof pp ? pp.option : pp
+    function HY(YY) {
+      return "object" === typeof YY ? YY.option : YY
     }
 
-    function zp(pp, op) {
-      var gp;
-      if ("dropdown" === (null === (gp = pp.userInput) || void 0 === gp ? void 0 : gp.type) && "object" === typeof pp.userInput.dropdownOptions[0]) {
-        for (const gp of pp.userInput.dropdownOptions)
-          if (Tp(gp) === op) return "object" === typeof gp ? gp.cost : pp.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", pp, "input:", op)
+    function vY(YY, QY) {
+      var bY;
+      if ("dropdown" === (null === (bY = YY.userInput) || void 0 === bY ? void 0 : bY.type) && "object" === typeof YY.userInput.dropdownOptions[0]) {
+        for (const bY of YY.userInput.dropdownOptions)
+          if (HY(bY) === QY) return "object" === typeof bY ? bY.cost : YY.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", YY, "input:", QY)
       }
-      return pp.cost
+      return YY.cost
     }
 
-    function Op(pp, op, gp) {
-      var Zp;
-      const Tp = null !== (Zp = gp.excludedPlayers) && void 0 !== Zp ? Zp : [op];
-      return pp.filter((pp => !Tp.includes(pp)))
+    function qY(YY, QY, bY) {
+      var lY;
+      const HY = null !== (lY = bY.excludedPlayers) && void 0 !== lY ? lY : [QY];
+      return YY.filter((YY => !HY.includes(YY)))
     }
-    gp.d(op, {
-      c: () => zp,
-      d: () => Tp,
-      h: () => Op,
-      k: () => Zp
+    bY.d(QY, {
+      e: () => vY,
+      i: () => HY,
+      l: () => qY,
+      n: () => lY
     })
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,503 +1,503 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  7247: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => rg,
-      g: () => Zg,
-      j: () => pg,
-      n: () => Wo,
-      q: () => Ug,
-      r: () => ig,
-      u: () => Yo
+  7289: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => Fb,
+      d: () => Yb,
+      g: () => SQ,
+      i: () => zQ,
+      m: () => ob,
+      o: () => Cb,
+      q: () => UQ
     });
-    var Zp = gp(3339);
-    const Tp = Function.prototype.toString,
-      zp = RegExp.prototype.exec,
-      Op = Reflect.apply,
-      Dp = Function.prototype.call,
-      ap = Function.prototype.apply,
-      Bp = Function.prototype.bind,
-      Ip = Object.defineProperty,
-      lp = Uint8Array;
-    let bp, jp;
+    var lY = bY(3224);
+    const HY = Function.prototype.toString,
+      vY = RegExp.prototype.exec,
+      qY = Reflect.apply,
+      BY = Function.prototype.call,
+      VY = Function.prototype.apply,
+      yY = Function.prototype.bind,
+      pY = Object.defineProperty,
+      ZY = Uint8Array;
+    let fY, CY;
     try {
-      bp = globalThis.crypto, jp = void 0 === bp || null === bp ? void 0 : bp.getRandomValues
+      fY = globalThis.crypto, CY = void 0 === fY || null === fY ? void 0 : fY.getRandomValues
     } catch {}
-    const qp = "bloxdBindApply";
-    let Cp;
+    const oY = "bloxdBindApply";
+    let FY;
     try {
-      const pp = Dp;
-      Ip(pp, qp, {
+      const YY = BY;
+      pY(YY, oY, {
         __proto__: null,
-        value: Bp,
+        value: yY,
         configurable: !0
       });
       try {
-        Cp = pp[qp](ap)
+        FY = YY[oY](VY)
       } finally {
-        delete pp[qp]
+        delete YY[oY]
       }
     } catch {}
-    const ip = 16,
-      Up = 256,
-      rp = 0,
-      dp = 1,
-      Vp = 2,
-      vp = 3;
-    let Sp, Rp = rp,
-      Fp = Op,
-      Ap = 0;
+    const xY = 16,
+      KY = 256,
+      eY = 0,
+      DY = 1,
+      GY = 2,
+      AY = 3;
+    let LY, mY = eY,
+      PY = qY,
+      rY = 0;
 
-    function yp(pp, op) {
-      return pp === `function ${op}() { [native code] }` || pp === `function ${op}() {\n    [native code]\n}`
+    function jY(YY, QY) {
+      return YY === `function ${QY}() { [native code] }` || YY === `function ${QY}() {\n    [native code]\n}`
     }
-    const sp = 0,
-      Jp = 1,
-      Lp = 2;
-    let kp = sp;
+    const cY = 0,
+      hY = 1,
+      wY = 2;
+    let dY = cY;
 
-    function Mp(pp, op, gp) {
-      if (kp === Lp && Rp === dp && ! function() {
-          const pp = Sp;
-          return Ap >= Up && (Fp(jp, bp, [pp]), Ap = 0), pp[Ap++] < 256 / ip
-        }()) return function(pp, op, gp) {
-        return Fp(pp, op, gp ?? 0)
+    function gY(YY, QY, bY) {
+      if (dY === wY && mY === DY && ! function() {
+          const YY = LY;
+          return rY >= KY && (PY(CY, fY, [YY]), rY = 0), YY[rY++] < 256 / xY
+        }()) return function(YY, QY, bY) {
+        return PY(YY, QY, bY ?? 0)
       }(...arguments);
-      if (kp === sp || Rp === Vp) return Op(pp, op, gp);
-      let Zp;
-      kp = sp;
+      if (dY === cY || mY === GY) return qY(YY, QY, bY);
+      let lY;
+      dY = cY;
       try {
-        Rp === rp && (Rp = vp, Rp = function() {
-          const pp = Op(Tp, Op, []);
-          if (yp(pp, "apply")) return Vp;
-          if (null === Op(zp, /\(\.\.\.arguments\)/, [pp]) && null === Op(zp, /^function\s*\(\.\.\.[\w$]+\)/, [pp])) return Vp;
-          if ("function" !== typeof Cp || "function" !== typeof Dp || "function" !== typeof ap || "function" !== typeof Bp || "function" !== typeof Ip || "function" !== typeof jp || "function" !== typeof lp || !yp(Op(Tp, Dp, []), "call") || !yp(Op(Tp, ap, []), "apply") || !yp(Op(Tp, Bp, []), "bind") || !yp(Op(Tp, Ip, []), "defineProperty") || !yp(Op(Tp, jp, []), "getRandomValues") || !yp(Op(Tp, lp, []), "Uint8Array")) return Vp;
-          const op = Cp,
-            gp = {},
-            Zp = function(pp) {
-              return this === gp && pp === gp
+        mY === eY && (mY = AY, mY = function() {
+          const YY = qY(HY, qY, []);
+          if (jY(YY, "apply")) return GY;
+          if (null === qY(vY, /\(\.\.\.arguments\)/, [YY]) && null === qY(vY, /^function\s*\(\.\.\.[\w$]+\)/, [YY])) return GY;
+          if ("function" !== typeof FY || "function" !== typeof BY || "function" !== typeof VY || "function" !== typeof yY || "function" !== typeof pY || "function" !== typeof CY || "function" !== typeof ZY || !jY(qY(HY, BY, []), "call") || !jY(qY(HY, VY, []), "apply") || !jY(qY(HY, yY, []), "bind") || !jY(qY(HY, pY, []), "defineProperty") || !jY(qY(HY, CY, []), "getRandomValues") || !jY(qY(HY, ZY, []), "Uint8Array")) return GY;
+          const QY = FY,
+            bY = {},
+            lY = function(YY) {
+              return this === bY && YY === bY
             };
           try {
-            if (!0 !== op(Zp, gp, [gp])) return Vp;
-            const pp = new lp(Up);
-            op(jp, bp, [pp]), Sp = pp
+            if (!0 !== QY(lY, bY, [bY])) return GY;
+            const YY = new ZY(KY);
+            QY(CY, fY, [YY]), LY = YY
           } catch {
-            return Vp
+            return GY
           }
-          return Fp = op, dp
-        }()), Zp = Op(pp, op, gp)
-      } catch (qp) {
-        throw Rp = Vp, qp
+          return PY = QY, DY
+        }()), lY = qY(YY, QY, bY)
+      } catch (oY) {
+        throw mY = GY, oY
       }
-      return kp = Lp, Zp
+      return dY = wY, lY
     }
-    let np = Op;
+    let zY = qY;
 
-    function Xp() {
-      return (np === Op ? 0 : 3) + kp
-    }
-
-    function mp() {
-      const pp = Xp();
-      return np = Op, pp
+    function iY() {
+      return (zY === qY ? 0 : 3) + dY
     }
 
-    function Wp(pp) {
-      np = pp >= 3 ? Mp : Op, kp = pp % 3
-    }
-    const cp = Function.prototype.toString,
-      Gp = Object.getOwnPropertyDescriptor,
-      wp = Object.prototype.hasOwnProperty,
-      Pp = RegExp.prototype.exec,
-      Hp = TextEncoder.prototype.encodeInto,
-      Yp = String.prototype.startsWith,
-      xp = Number.prototype.toString,
-      Qp = WeakMap.prototype.get,
-      Ep = WeakMap.prototype.set,
-      hp = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      tp = new TextEncoder,
-      ep = new Uint8Array(1024),
-      fp = 9999999,
-      Kp = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      Np = new WeakMap;
-
-    function po(pp) {
-      if ("function" !== typeof pp) return "#a0.0";
-      const op = np(Qp, Np, [pp]);
-      if (void 0 !== op) return op;
-      const gp = np(cp, pp, []),
-        Zp = gp.length > fp ? fp : gp.length,
-        Tp = `#${function(pp,op){const gp=np(Pp,hp,[op]);if(null===gp)return"s";const Zp=gp[1];if("ProxyObject"===Zp)return"p";if(""!==Zp)return np(Yp,Zp,["bound "])?"b":"n";try{const op=Gp(pp,"name"),gp=void 0!==op&&np(wp,op,["value"])?op.value:void 0;return"string"===typeof gp&&np(Yp,gp,["bound "])?"b":"p"}catch{return"p"}}(pp,gp)}${Zp}.${function(pp){const{written:op}=np(Hp,tp,[pp,ep]);let gp=2166136261;for(let Zp=0;Zp<op;Zp++)gp=(gp^ep[Zp])>>>0,gp=gp+(gp<<1)+(gp<<4)+(gp<<7)+(gp<<8)+(gp<<24)>>>0;return np(xp,gp,[36])}(gp)}`;
-      return np(Ep, Np, [pp, Tp]), Tp
-    }
-    var oo = gp(3350);
-
-    function go(pp, op) {
-      return "load" === op ? `wb:${pp}` : `wb:${pp}:${op}`
+    function uY() {
+      const YY = iY();
+      return zY = qY, YY
     }
 
-    function Zo(pp) {
-      if (pp.length < 2 || "w" !== pp[0] || "b" !== pp[1]) return null;
-      if (2 === pp.length) return "load";
-      if (3 === pp.length || ":" !== pp[2]) return null;
-      let op = 3;
-      for (; op < pp.length && ":" !== pp[op];) op++;
-      return op === pp.length ? "load" : To(pp, op + 1, "ahead") ? "ahead" : To(pp, op + 1, "reload") ? "reload" : "optional"
+    function OY(YY) {
+      zY = YY >= 3 ? gY : qY, dY = YY % 3
+    }
+    const WY = Function.prototype.toString,
+      tY = Object.getOwnPropertyDescriptor,
+      EY = Object.prototype.hasOwnProperty,
+      UY = RegExp.prototype.exec,
+      NY = TextEncoder.prototype.encodeInto,
+      IY = String.prototype.startsWith,
+      sY = Number.prototype.toString,
+      nY = WeakMap.prototype.get,
+      MY = WeakMap.prototype.set,
+      aY = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      XY = new TextEncoder,
+      TY = new Uint8Array(1024),
+      RY = 9999999,
+      SY = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      JY = new WeakMap;
+
+    function kY(YY) {
+      if ("function" !== typeof YY) return "#a0.0";
+      const QY = zY(nY, JY, [YY]);
+      if (void 0 !== QY) return QY;
+      const bY = zY(WY, YY, []),
+        lY = bY.length > RY ? RY : bY.length,
+        HY = `#${function(YY,QY){const bY=zY(UY,aY,[QY]);if(null===bY)return"s";const lY=bY[1];if("ProxyObject"===lY)return"p";if(""!==lY)return zY(IY,lY,["bound "])?"b":"n";try{const QY=tY(YY,"name"),bY=void 0!==QY&&zY(EY,QY,["value"])?QY.value:void 0;return"string"===typeof bY&&zY(IY,bY,["bound "])?"b":"p"}catch{return"p"}}(YY,bY)}${lY}.${function(YY){const{written:QY}=zY(NY,XY,[YY,TY]);let bY=2166136261;for(let lY=0;lY<QY;lY++)bY=(bY^TY[lY])>>>0,bY=bY+(bY<<1)+(bY<<4)+(bY<<7)+(bY<<8)+(bY<<24)>>>0;return zY(sY,bY,[36])}(bY)}`;
+      return zY(MY, JY, [YY, HY]), HY
+    }
+    var YQ = bY(3242);
+
+    function QQ(YY, QY) {
+      return "load" === QY ? `wb:${YY}` : `wb:${YY}:${QY}`
     }
 
-    function To(pp, op, gp) {
-      if (pp.length - op !== gp.length) return !1;
-      for (let Zp = 0; Zp < gp.length; Zp++)
-        if (pp[op + Zp] !== gp[Zp]) return !1;
+    function bQ(YY) {
+      if (YY.length < 2 || "w" !== YY[0] || "b" !== YY[1]) return null;
+      if (2 === YY.length) return "load";
+      if (3 === YY.length || ":" !== YY[2]) return null;
+      let QY = 3;
+      for (; QY < YY.length && ":" !== YY[QY];) QY++;
+      return QY === YY.length ? "load" : lQ(YY, QY + 1, "ahead") ? "ahead" : lQ(YY, QY + 1, "reload") ? "reload" : "optional"
+    }
+
+    function lQ(YY, QY, bY) {
+      if (YY.length - QY !== bY.length) return !1;
+      for (let lY = 0; lY < bY.length; lY++)
+        if (YY[QY + lY] !== bY[lY]) return !1;
       return !0
     }
 
-    function zo(pp) {
-      return "load" === Zo(pp)
+    function HQ(YY) {
+      return "load" === bQ(YY)
     }
-    const Oo = Function.prototype.toString,
-      Do = Object.getOwnPropertyDescriptor,
-      ao = RegExp.prototype.exec,
-      Bo = Object.prototype.hasOwnProperty,
-      Io = Set.prototype.has,
-      bo = WeakMap.prototype.get,
-      jo = WeakMap.prototype.set,
-      qo = Reflect.get,
-      Co = Object.getPrototypeOf,
-      io = Date.now,
-      Uo = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const vQ = Function.prototype.toString,
+      qQ = Object.getOwnPropertyDescriptor,
+      BQ = RegExp.prototype.exec,
+      VQ = Object.prototype.hasOwnProperty,
+      yQ = Set.prototype.has,
+      pQ = WeakMap.prototype.get,
+      ZQ = WeakMap.prototype.set,
+      fQ = Reflect.get,
+      CQ = Object.getPrototypeOf,
+      oQ = Date.now,
+      FQ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
 
-    function ro(pp, op, gp) {
+    function xQ(YY, QY, bY) {
       return {
-        code: pp,
-        holder: op,
-        key: gp,
+        code: YY,
+        holder: QY,
+        key: bY,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${gp}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${bY}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function Vo() {
-      return Uo
+    function KQ() {
+      return FQ
     }
-    const vo = Uo?.Instance.prototype,
-      So = Uo?.Memory.prototype;
+    const eQ = FQ?.Instance.prototype,
+      DQ = FQ?.Memory.prototype;
 
-    function Ro() {
-      return So
+    function GQ() {
+      return DQ
     }
-    let Fo, Ao;
+    let AQ, LQ;
     try {
-      const pp = globalThis.crypto,
-        op = pp?.subtle;
-      Fo = pp ? Co(pp) : void 0, Ao = op ? Co(op) : void 0
+      const YY = globalThis.crypto,
+        QY = YY?.subtle;
+      AQ = YY ? CQ(YY) : void 0, LQ = QY ? CQ(QY) : void 0
     } catch {}
 
-    function yo(pp, op) {
-      for (let gp = pp; void 0 !== gp && null !== gp; gp = Co(gp)) {
-        const pp = Do(gp, op);
-        if (pp) return pp
+    function mQ(YY, QY) {
+      for (let bY = YY; void 0 !== bY && null !== bY; bY = CQ(bY)) {
+        const YY = qQ(bY, QY);
+        if (YY) return YY
       }
     }
-    const so = [ro("in", Vo, "instantiate", {
+    const PQ = [xQ("in", KQ, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), ro("is", Vo, "instantiateStreaming", {
+    }), xQ("is", KQ, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), ro("co", Vo, "compile", {
+    }), xQ("co", KQ, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), ro("cs", Vo, "compileStreaming", {
+    }), xQ("cs", KQ, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), ro("mo", Vo, "Module", {
+    }), xQ("mo", KQ, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), ro("it", Vo, "Instance", {
+    }), xQ("it", KQ, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), ro("me", Vo, "Memory", {
+    }), xQ("me", KQ, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), ro("ex", (function() {
-      return vo
+    }), xQ("ex", (function() {
+      return eQ
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), ro("bu", Ro, "buffer", {
+    }), xQ("bu", GQ, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), ro("gr", Ro, "grow", {
+    }), xQ("gr", GQ, "grow", {
       tier: "punished"
-    }), ro("rc", (function() {
+    }), xQ("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), ro("cr", (function() {
+    }), "clone"), xQ("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), ro("su", (function() {
-      return Fo
+    }), xQ("su", (function() {
+      return AQ
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), ro("dg", (function() {
-      return Ao
+    }), xQ("dg", (function() {
+      return LQ
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function Jo(pp) {
-      let op;
+    function rQ(YY) {
+      let QY;
       try {
-        const gp = qo(globalThis, pp);
-        op = "function" === typeof gp ? gp.prototype : void 0
+        const bY = fQ(globalThis, YY);
+        QY = "function" === typeof bY ? bY.prototype : void 0
       } catch {}
-      return () => op
+      return () => QY
     }
 
-    function Lo(pp, op, gp) {
-      return gp.map((gp => ro(pp, op, gp)))
+    function jQ(YY, QY, bY) {
+      return bY.map((bY => xQ(YY, QY, bY)))
     }
-    const ko = ro("rx", Jo("HTMLCanvasElement"), "getContext"),
-      Mo = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      no = {
-        webgpu: [...Lo("gd", Jo("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...Lo("gq", Jo("GPUQueue"), ["submit", "writeBuffer"]), ...Lo("ge", Jo("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...Lo("gp", Jo("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), ko],
-        webgl: [...Lo("g2", Jo("WebGL2RenderingContext"), [...Mo, "drawArraysInstanced", "drawElementsInstanced"]), ko],
-        webgl1: [...Lo("g1", Jo("WebGLRenderingContext"), Mo), ko]
+    const cQ = xQ("rx", rQ("HTMLCanvasElement"), "getContext"),
+      hQ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      wQ = {
+        webgpu: [...jQ("gd", rQ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...jQ("gq", rQ("GPUQueue"), ["submit", "writeBuffer"]), ...jQ("ge", rQ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...jQ("gp", rQ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), cQ],
+        webgl: [...jQ("g2", rQ("WebGL2RenderingContext"), [...hQ, "drawArraysInstanced", "drawElementsInstanced"]), cQ],
+        webgl1: [...jQ("g1", rQ("WebGLRenderingContext"), hQ), cQ]
       };
-    let Xo = [];
-    const mo = new WeakMap;
+    let dQ = [];
+    const gQ = new WeakMap;
 
-    function Wo(pp, op) {
-      const gp = mp();
+    function zQ(YY, QY) {
+      const bY = uY();
       try {
-        np(jo, mo, [pp, op])
+        zY(ZQ, gQ, [YY, QY])
       } finally {
-        Wp(gp)
+        OY(bY)
       }
     }
 
-    function co(pp) {
+    function iQ(YY) {
       try {
-        const op = qg(pp),
-          gp = np(bo, mo, [op]);
-        return gg(gp, pp) ? Go(pp, !0) : `${Go(pp,!1)}${po(gp??op)}`
+        const QY = Zb(YY),
+          bY = zY(pQ, gQ, [QY]);
+        return kQ(bY, YY) ? uQ(YY, !0) : `${uQ(YY,!1)}${kY(bY??QY)}`
       } catch {
-        return `${Go(pp,!1)}${po(void 0)}`
+        return `${uQ(YY,!1)}${kY(void 0)}`
       }
     }
 
-    function Go(pp, op) {
+    function uQ(YY, QY) {
       let {
-        code: gp,
-        key: Zp
-      } = pp;
-      return `wh:${gp}${op?"-dbg":""}:${Zp}`
+        code: bY,
+        key: lY
+      } = YY;
+      return `wh:${bY}${QY?"-dbg":""}:${lY}`
     }
 
-    function wo(pp) {
-      return Object.values(no).flatMap((op => op.map((op => Go(op, pp)))))
+    function OQ(YY) {
+      return Object.values(wQ).flatMap((QY => QY.map((QY => uQ(QY, YY)))))
     }
-    const Po = new Set(wo(!0)),
-      Ho = new Set([...wo(!1), ...Po]),
-      uo = Go(ko, !1);
+    const WQ = new Set(OQ(!0)),
+      tQ = new Set([...OQ(!1), ...WQ]),
+      EQ = uQ(cQ, !1);
 
-    function Yo(pp) {
-      Xo = no[pp]
-    }
-
-    function xo(pp) {
-      return np(Io, Ho, [pp])
+    function UQ(YY) {
+      dQ = wQ[YY]
     }
 
-    function Qo(pp) {
-      return new Set(so.filter((op => op.tier === pp)).map((pp => `wh:${pp.code}`)))
-    }
-    const Eo = Qo("punished"),
-      ho = !1,
-      to = new Set(oo.b),
-      eo = Qo("weighted");
-
-    function fo(pp) {
-      return np(Io, eo, [pp])
+    function NQ(YY) {
+      return zY(yQ, tQ, [YY])
     }
 
-    function Ko(pp) {
-      return np(Io, to, [pp])
+    function IQ(YY) {
+      return new Set(PQ.filter((QY => QY.tier === YY)).map((YY => `wh:${YY.code}`)))
+    }
+    const sQ = IQ("punished"),
+      nQ = !1,
+      MQ = new Set(YQ.d),
+      aQ = IQ("weighted");
+
+    function XQ(YY) {
+      return zY(yQ, aQ, [YY])
     }
 
-    function No(pp) {
-      return zo(pp) || np(Io, Eo, [pp])
+    function TQ(YY) {
+      return zY(yQ, MQ, [YY])
     }
 
-    function pg(pp) {
-      const op = mp();
+    function RQ(YY) {
+      return HQ(YY) || zY(yQ, sQ, [YY])
+    }
+
+    function SQ(YY) {
+      const QY = uY();
       try {
-        return zo(pp) || ho && No(pp)
+        return HQ(YY) || nQ && RQ(YY)
       } finally {
-        Wp(op)
+        OY(QY)
       }
     }
 
-    function og(pp, op) {
+    function JQ(YY, QY) {
       let {
-        isGetter: gp
-      } = op;
-      const Zp = Do(pp, gp ? "get" : "value");
-      return void 0 === Zp ? void 0 : Zp.value
+        isGetter: bY
+      } = QY;
+      const lY = qQ(YY, bY ? "get" : "value");
+      return void 0 === lY ? void 0 : lY.value
     }
 
-    function gg(pp, op) {
+    function kQ(YY, QY) {
       let {
-        isConstructor: gp,
-        native: Zp
-      } = op;
-      return "function" === typeof pp && (!(!gp && np(Bo, pp, ["prototype"])) && null !== np(ao, Zp, [np(Oo, pp, [])]))
+        isConstructor: bY,
+        native: lY
+      } = QY;
+      return "function" === typeof YY && (!(!bY && zY(VQ, YY, ["prototype"])) && null !== zY(BQ, lY, [zY(vQ, YY, [])]))
     }
 
-    function Zg(pp, op) {
-      return gg(pp, ro("", (() => {}), op, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function Yb(YY, QY) {
+      return kQ(YY, xQ("", (() => {}), QY, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let Tg = null,
-      zg = null;
-    const Og = {
+    let Qb = null,
+      bb = null;
+    const lb = {
       __proto__: null
     };
-    let Dg = 0,
-      ag = null;
-    const Bg = 24,
-      Ig = 2e4;
+    let Hb = 0,
+      vb = null;
+    const qb = 24,
+      Bb = 2e4;
 
-    function lg() {
+    function Vb() {
       try {
-        return globalThis.WebAssembly === Uo
+        return globalThis.WebAssembly === FQ
       } catch {
         return !1
       }
     }
 
-    function bg(pp) {
+    function yb(YY) {
       try {
-        return function(pp) {
+        return function(YY) {
           const {
-            holder: op,
-            key: gp,
-            onNamespace: Zp,
-            inSecureContext: Tp
-          } = pp, zp = op(), Op = yo(zp, gp);
-          if (!Op) return !(Tp && !0 === globalThis.isSecureContext);
-          const Dp = og(Op, pp);
-          if (!gg(Dp, pp)) return !1;
-          if (Zp) {
-            const op = globalThis.WebAssembly;
-            if (op !== zp && null !== op && ("object" === typeof op || "function" === typeof op)) {
-              const Zp = qo(op, gp);
-              return Zp === Dp || void 0 === Zp || gg(Zp, pp)
+            holder: QY,
+            key: bY,
+            onNamespace: lY,
+            inSecureContext: HY
+          } = YY, vY = QY(), qY = mQ(vY, bY);
+          if (!qY) return !(HY && !0 === globalThis.isSecureContext);
+          const BY = JQ(qY, YY);
+          if (!kQ(BY, YY)) return !1;
+          if (lY) {
+            const QY = globalThis.WebAssembly;
+            if (QY !== vY && null !== QY && ("object" === typeof QY || "function" === typeof QY)) {
+              const lY = fQ(QY, bY);
+              return lY === BY || void 0 === lY || kQ(lY, YY)
             }
           }
           return !0
-        }(pp)
+        }(YY)
       } catch {
         return !1
       }
     }
 
-    function jg(pp) {
-      const op = `wh:${pp.code}`;
-      if ("punished" === pp.tier) return op;
+    function pb(YY) {
+      const QY = `wh:${YY.code}`;
+      if ("punished" === YY.tier) return QY;
       try {
-        return `${op}${po(qg(pp))}`
+        return `${QY}${kY(Zb(YY))}`
       } catch {
-        return `${op}${po(void 0)}`
+        return `${QY}${kY(void 0)}`
       }
     }
 
-    function qg(pp) {
-      const op = yo(pp.holder(), pp.key),
-        gp = void 0 === op ? void 0 : og(op, pp);
-      return pp.onNamespace && !lg() && gg(gp, pp) ? qo(globalThis.WebAssembly, pp.key) : gp
+    function Zb(YY) {
+      const QY = mQ(YY.holder(), YY.key),
+        bY = void 0 === QY ? void 0 : JQ(QY, YY);
+      return YY.onNamespace && !Vb() && kQ(bY, YY) ? fQ(globalThis.WebAssembly, YY.key) : bY
     }
 
-    function Cg(pp) {
-      if (No(pp)) return 5;
-      const op = function(pp) {
-        const op = np(Pp, Kp, [pp]);
-        return null === op ? pp : op[1]
-      }(pp);
-      return fo(op) ? 4 : Ko(pp) ? 3 : xo(op) ? function(pp) {
-        return np(Io, Po, [pp])
-      }(op) ? -1 : op === uo ? 0 : 1 : 2
+    function fb(YY) {
+      if (RQ(YY)) return 5;
+      const QY = function(YY) {
+        const QY = zY(UY, SY, [YY]);
+        return null === QY ? YY : QY[1]
+      }(YY);
+      return XQ(QY) ? 4 : TQ(YY) ? 3 : NQ(QY) ? function(YY) {
+        return zY(yQ, WQ, [YY])
+      }(QY) ? -1 : QY === EQ ? 0 : 1 : 2
     }
 
-    function ig() {
-      const pp = function() {
-        const pp = Xp();
-        return Rp === rp || Rp === dp ? (np = Mp, kp = Jp) : np = Op, pp
+    function Cb() {
+      const YY = function() {
+        const YY = iY();
+        return mY === eY || mY === DY ? (zY = gY, dY = hY) : zY = qY, YY
       }();
       try {
-        if (null === Tg || !No(Tg)) {
-          const pp = function() {
-            if (void 0 === Uo) return null;
-            let pp = lg() ? null : "wh:wa";
-            const op = op => {
-              null !== op && (null === pp || Cg(op) > Cg(pp)) && (pp = op)
+        if (null === Qb || !RQ(Qb)) {
+          const YY = function() {
+            if (void 0 === FQ) return null;
+            let YY = Vb() ? null : "wh:wa";
+            const QY = QY => {
+              null !== QY && (null === YY || fb(QY) > fb(YY)) && (YY = QY)
             };
-            for (let gp = 0; gp < so.length; gp++) {
-              const pp = so[gp];
-              void 0 === pp || bg(pp) || op(jg(pp))
+            for (let bY = 0; bY < PQ.length; bY++) {
+              const YY = PQ[bY];
+              void 0 === YY || yb(YY) || QY(pb(YY))
             }
-            op((0, oo.m)());
-            for (let gp = 0; gp < Xo.length; gp++) {
-              const pp = Xo[gp];
-              void 0 === pp || bg(pp) || op(co(pp))
+            QY((0, YQ.m)());
+            for (let bY = 0; bY < dQ.length; bY++) {
+              const YY = dQ[bY];
+              void 0 === YY || yb(YY) || QY(iQ(YY))
             }
-            return pp
+            return YY
           }();
-          (null === Tg || null !== pp && Cg(pp) > Cg(Tg)) && (Tg = pp)
+          (null === Qb || null !== YY && fb(YY) > fb(Qb)) && (Qb = YY)
         }
       } finally {
-        Wp(pp)
+        OY(YY)
       }
     }
 
-    function Ug(pp, op) {
-      if ("load" === op) return void(zg ??= go(pp, op));
-      const gp = go(pp, op);
-      for (let Zp = 0; Zp < Dg; Zp++)
-        if (Og[Zp] === gp) return;
-      Dg < Bg && (Og[Dg++] = gp)
+    function ob(YY, QY) {
+      if ("load" === QY) return void(bb ??= QQ(YY, QY));
+      const bY = QQ(YY, QY);
+      for (let lY = 0; lY < Hb; lY++)
+        if (lb[lY] === bY) return;
+      Hb < qb && (lb[Hb++] = bY)
     }
 
-    function rg() {
-      let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      if (null !== zg) return zg;
-      if (pp && ig(), null !== Tg) return Tg;
-      if (void 0 === Uo) return "wn:unsupported";
-      const op = (0, Zp.n)();
-      return null === op ? function(pp) {
-        if (0 === Dg) return null;
-        if (pp || null === ag) {
-          let pp = 0;
+    function Fb() {
+      let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      if (null !== bb) return bb;
+      if (YY && Cb(), null !== Qb) return Qb;
+      if (void 0 === FQ) return "wn:unsupported";
+      const QY = (0, lY.m)();
+      return null === QY ? function(YY) {
+        if (0 === Hb) return null;
+        if (YY || null === vb) {
+          let YY = 0;
           try {
-            pp = (io() / Ig | 0) % Dg
+            YY = (oQ() / Bb | 0) % Hb
           } catch {}
-          ag = Og[pp] ?? Og[0]
+          vb = lb[YY] ?? lb[0]
         }
-        return ag
-      }(pp) : `wn:${op}`
+        return vb
+      }(YY) : `wn:${QY}`
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

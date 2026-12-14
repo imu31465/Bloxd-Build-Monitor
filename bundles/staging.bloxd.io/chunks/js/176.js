@@ -1,766 +1,766 @@
 export const id = 176;
 export const ids = [176];
 export const modules = {
-  9287: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      loadPageShaderPackCompiler: () => io
+  9432: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      loadPageShaderPackCompiler: () => oQ
     });
-    var Zp = {};
-    gp.r(Zp), gp.d(Zp, {
-      oN: () => Tp,
-      FW: () => zp,
-      default: () => Ep,
-      zN: () => Op,
-      lN: () => Dp,
-      initSync: () => Qp,
-      Do: () => ap,
-      wW: () => Bp,
-      qN: () => Ip,
-      dN: () => lp,
-      dL: () => bp,
-      yN: () => jp,
-      eW: () => qp,
-      kN: () => Cp
+    var lY = {};
+    bY.r(lY), bY.d(lY, {
+      E_: () => HY,
+      rM: () => vY,
+      default: () => MY,
+      U_: () => qY,
+      N_: () => BY,
+      initSync: () => nY,
+      XQ: () => VY,
+      gM: () => yY,
+      n_: () => pY,
+      T_: () => ZY,
+      UW: () => fY,
+      S_: () => CY,
+      BX: () => oY,
+      J_: () => FY
     });
-    class Tp {
-      static __wrap(pp) {
-        const op = Object.create(Tp.prototype);
-        return op.__wbg_ptr = pp, Up.register(op, op.__wbg_ptr, op), op
+    class HY {
+      static __wrap(YY) {
+        const QY = Object.create(HY.prototype);
+        return QY.__wbg_ptr = YY, KY.register(QY, QY.__wbg_ptr, QY), QY
       }
       __destroy_into_raw() {
-        const pp = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Up.unregister(this), pp
+        const YY = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, KY.unregister(this), YY
       }
       free() {
-        const pp = this.__destroy_into_raw();
-        Hp.lDo3(pp, 0)
+        const YY = this.__destroy_into_raw();
+        NY.sRCA(YY, 0)
       }
-      get fN() {
-        let pp, op;
+      get k_() {
+        let YY, QY;
         try {
-          const gp = Hp.JnBz(this.__wbg_ptr);
-          return pp = gp[0], op = gp[1], Rp(gp[0], gp[1])
+          const bY = NY.pqJ8(this.__wbg_ptr);
+          return YY = bY[0], QY = bY[1], mY(bY[0], bY[1])
         } finally {
-          Hp.XwSw(pp, op, 1)
+          NY.oVTb(YY, QY, 1)
         }
       }
       get features() {
-        const pp = Hp.Lw2f(this.__wbg_ptr);
-        var op = dp(pp[0], pp[1]);
-        return Hp.XwSw(pp[0], 4 * pp[1], 4), op
+        const YY = NY.H5aU(this.__wbg_ptr);
+        var QY = DY(YY[0], YY[1]);
+        return NY.oVTb(YY[0], 4 * YY[1], 4), QY
       }
       get hooks() {
-        const pp = Hp.yFce(this.__wbg_ptr);
-        var op = Vp(pp[0], pp[1]).slice();
-        return Hp.XwSw(pp[0], 1 * pp[1], 1), op
+        const YY = NY.I49C(this.__wbg_ptr);
+        var QY = GY(YY[0], YY[1]).slice();
+        return NY.oVTb(YY[0], 1 * YY[1], 1), QY
       }
-      mapValidationMessage(pp, op, gp, Zp, Tp) {
-        let zp, Op;
+      mapValidationMessage(YY, QY, bY, lY, HY) {
+        let vY, qY;
         try {
-          const Bp = Hp.q3Ip(this.__wbg_ptr, pp, op, gp, rp(Zp), rp(Tp));
-          var Dp = Bp[0],
-            ap = Bp[1];
-          if (Bp[3]) throw Dp = 0, ap = 0, Xp(Bp[2]);
-          return zp = Dp, Op = ap, Rp(Dp, ap)
+          const yY = NY.e7s8(this.__wbg_ptr, YY, QY, bY, eY(lY), eY(HY));
+          var BY = yY[0],
+            VY = yY[1];
+          if (yY[3]) throw BY = 0, VY = 0, iY(yY[2]);
+          return vY = BY, qY = VY, mY(BY, VY)
         } finally {
-          Hp.XwSw(zp, Op, 1)
+          NY.oVTb(vY, qY, 1)
         }
       }
       get moduleCodes() {
-        const pp = Hp.DVPI(this.__wbg_ptr);
-        var op = dp(pp[0], pp[1]);
-        return Hp.XwSw(pp[0], 4 * pp[1], 4), op
+        const YY = NY.vyGn(this.__wbg_ptr);
+        var QY = DY(YY[0], YY[1]);
+        return NY.oVTb(YY[0], 4 * YY[1], 4), QY
       }
-      get O4() {
-        let pp, op;
+      get N7() {
+        let YY, QY;
         try {
-          const gp = Hp.JU0h(this.__wbg_ptr);
-          return pp = gp[0], op = gp[1], Rp(gp[0], gp[1])
+          const bY = NY.rKiP(this.__wbg_ptr);
+          return YY = bY[0], QY = bY[1], mY(bY[0], bY[1])
         } finally {
-          Hp.XwSw(pp, op, 1)
+          NY.oVTb(YY, QY, 1)
         }
       }
       get reads() {
-        const pp = Hp.pEnr(this.__wbg_ptr);
-        var op = dp(pp[0], pp[1]);
-        return Hp.XwSw(pp[0], 4 * pp[1], 4), op
+        const YY = NY.e5bH(this.__wbg_ptr);
+        var QY = DY(YY[0], YY[1]);
+        return NY.oVTb(YY[0], 4 * YY[1], 4), QY
       }
       get validationModuleCodes() {
-        const pp = Hp.Bgf2(this.__wbg_ptr);
-        var op = dp(pp[0], pp[1]);
-        return Hp.XwSw(pp[0], 4 * pp[1], 4), op
+        const YY = NY.ASLJ(this.__wbg_ptr);
+        var QY = DY(YY[0], YY[1]);
+        return NY.oVTb(YY[0], 4 * YY[1], 4), QY
       }
       get validationModuleKeys() {
-        const pp = Hp.fkGh(this.__wbg_ptr);
-        var op = Vp(pp[0], pp[1]).slice();
-        return Hp.XwSw(pp[0], 1 * pp[1], 1), op
+        const YY = NY.H5dK(this.__wbg_ptr);
+        var QY = GY(YY[0], YY[1]).slice();
+        return NY.oVTb(YY[0], 1 * YY[1], 1), QY
       }
       get variantFlags() {
-        const pp = Hp.en0r(this.__wbg_ptr);
-        var op, gp, Zp = (op = pp[0], gp = pp[1], op >>>= 0, (null !== Fp && 0 !== Fp.byteLength || (Fp = new Uint16Array(Hp.memory.buffer)), Fp).subarray(op / 2, op / 2 + gp)).slice();
-        return Hp.XwSw(pp[0], 2 * pp[1], 2), Zp
+        const YY = NY.rv1H(this.__wbg_ptr);
+        var QY, bY, lY = (QY = YY[0], bY = YY[1], QY >>>= 0, (null !== PY && 0 !== PY.byteLength || (PY = new Uint16Array(NY.memory.buffer)), PY).subarray(QY / 2, QY / 2 + bY)).slice();
+        return NY.oVTb(YY[0], 2 * YY[1], 2), lY
       }
-      get q4() {
-        let pp, op;
+      get YYY() {
+        let YY, QY;
         try {
-          const gp = Hp.gTXi(this.__wbg_ptr);
-          return pp = gp[0], op = gp[1], Rp(gp[0], gp[1])
+          const bY = NY.VfAD(this.__wbg_ptr);
+          return YY = bY[0], QY = bY[1], mY(bY[0], bY[1])
         } finally {
-          Hp.XwSw(pp, op, 1)
+          NY.oVTb(YY, QY, 1)
         }
       }
     }
 
-    function zp(pp, op, gp, Zp, zp, Op, Dp) {
-      const ap = np(pp, Hp.wzp2),
-        Bp = Yp,
-        Ip = np(op, Hp.wzp2),
-        lp = Yp,
-        bp = np(gp, Hp.wzp2),
-        jp = Yp,
-        qp = Mp(Zp, Hp.wzp2),
-        Cp = Yp,
-        ip = np(zp, Hp.wzp2),
-        Up = Yp,
-        rp = np(Op, Hp.wzp2),
-        dp = Yp,
-        Vp = np(Dp, Hp.wzp2),
-        vp = Yp,
-        Sp = Hp.cPBY(ap, Bp, Ip, lp, bp, jp, qp, Cp, ip, Up, rp, dp, Vp, vp);
-      if (Sp[2]) throw Xp(Sp[1]);
-      return Tp.__wrap(Sp[0])
+    function vY(YY, QY, bY, lY, vY, qY, BY) {
+      const VY = zY(YY, NY.Z1e1),
+        yY = IY,
+        pY = zY(QY, NY.Z1e1),
+        ZY = IY,
+        fY = zY(bY, NY.Z1e1),
+        CY = IY,
+        oY = gY(lY, NY.Z1e1),
+        FY = IY,
+        xY = zY(vY, NY.Z1e1),
+        KY = IY,
+        eY = zY(qY, NY.Z1e1),
+        DY = IY,
+        GY = zY(BY, NY.Z1e1),
+        AY = IY,
+        LY = NY.kGD4(VY, yY, pY, ZY, fY, CY, oY, FY, xY, KY, eY, DY, GY, AY);
+      if (LY[2]) throw iY(LY[1]);
+      return HY.__wrap(LY[0])
     }
 
-    function Op() {
-      const pp = Hp.ZGC0();
-      var op = dp(pp[0], pp[1]);
-      return Hp.XwSw(pp[0], 4 * pp[1], 4), op
+    function qY() {
+      const YY = NY.yMF4();
+      var QY = DY(YY[0], YY[1]);
+      return NY.oVTb(YY[0], 4 * YY[1], 4), QY
     }
 
-    function Dp() {
-      const pp = Hp.rVla();
-      var op = dp(pp[0], pp[1]);
-      return Hp.XwSw(pp[0], 4 * pp[1], 4), op
+    function BY() {
+      const YY = NY.xoNa();
+      var QY = DY(YY[0], YY[1]);
+      return NY.oVTb(YY[0], 4 * YY[1], 4), QY
     }
 
-    function ap() {
-      Hp.pRnX()
+    function VY() {
+      NY.G5F7()
     }
 
-    function Bp(pp, op, gp, Zp, Tp) {
-      let zp, Op;
+    function yY(YY, QY, bY, lY, HY) {
+      let vY, qY;
       try {
-        const Bp = np(pp, Hp.wzp2),
-          Ip = Yp,
-          lp = Mp(op, Hp.wzp2),
-          bp = Yp,
-          jp = np(gp, Hp.wzp2),
-          qp = Yp,
-          Cp = Mp(Zp, Hp.wzp2),
-          ip = Yp,
-          Up = function(pp, op) {
-            const gp = op(1 * pp.length, 1) >>> 0;
-            return sp().set(pp, gp / 1), Yp = pp.length, gp
-          }(Tp, Hp.wzp2),
-          rp = Yp,
-          dp = Hp.wad5(Bp, Ip, lp, bp, jp, qp, Cp, ip, Up, rp);
-        var Dp = dp[0],
-          ap = dp[1];
-        if (dp[3]) throw Dp = 0, ap = 0, Xp(dp[2]);
-        return zp = Dp, Op = ap, Rp(Dp, ap)
+        const yY = zY(YY, NY.Z1e1),
+          pY = IY,
+          ZY = gY(QY, NY.Z1e1),
+          fY = IY,
+          CY = zY(bY, NY.Z1e1),
+          oY = IY,
+          FY = gY(lY, NY.Z1e1),
+          xY = IY,
+          KY = function(YY, QY) {
+            const bY = QY(1 * YY.length, 1) >>> 0;
+            return cY().set(YY, bY / 1), IY = YY.length, bY
+          }(HY, NY.Z1e1),
+          eY = IY,
+          DY = NY.KTtM(yY, pY, ZY, fY, CY, oY, FY, xY, KY, eY);
+        var BY = DY[0],
+          VY = DY[1];
+        if (DY[3]) throw BY = 0, VY = 0, iY(DY[2]);
+        return vY = BY, qY = VY, mY(BY, VY)
       } finally {
-        Hp.XwSw(zp, Op, 1)
+        NY.oVTb(vY, qY, 1)
       }
     }
 
-    function Ip() {
-      let pp, op;
+    function pY() {
+      let YY, QY;
       try {
-        const gp = Hp.sWlx();
-        return pp = gp[0], op = gp[1], Rp(gp[0], gp[1])
+        const bY = NY.eyb9();
+        return YY = bY[0], QY = bY[1], mY(bY[0], bY[1])
       } finally {
-        Hp.XwSw(pp, op, 1)
+        NY.oVTb(YY, QY, 1)
       }
     }
 
-    function lp(pp) {
-      let op, gp;
+    function ZY(YY) {
+      let QY, bY;
       try {
-        const zp = Hp.hIlO(pp);
-        var Zp = zp[0],
-          Tp = zp[1];
-        if (zp[3]) throw Zp = 0, Tp = 0, Xp(zp[2]);
-        return op = Zp, gp = Tp, Rp(Zp, Tp)
+        const vY = NY.lWiV(YY);
+        var lY = vY[0],
+          HY = vY[1];
+        if (vY[3]) throw lY = 0, HY = 0, iY(vY[2]);
+        return QY = lY, bY = HY, mY(lY, HY)
       } finally {
-        Hp.XwSw(op, gp, 1)
+        NY.oVTb(QY, bY, 1)
       }
     }
 
-    function bp() {
-      return Hp.EUrQ() >>> 0
+    function fY() {
+      return NY.x0S2() >>> 0
     }
 
-    function jp() {
-      let pp, op;
+    function CY() {
+      let YY, QY;
       try {
-        const gp = Hp.xAw9();
-        return pp = gp[0], op = gp[1], Rp(gp[0], gp[1])
+        const bY = NY.lgxp();
+        return YY = bY[0], QY = bY[1], mY(bY[0], bY[1])
       } finally {
-        Hp.XwSw(pp, op, 1)
+        NY.oVTb(YY, QY, 1)
       }
     }
 
-    function qp(pp, op) {
-      let gp, Zp;
+    function oY(YY, QY) {
+      let bY, lY;
       try {
-        const Op = np(pp, Hp.wzp2),
-          Dp = Yp,
-          ap = Mp(op, Hp.wzp2),
-          Bp = Yp,
-          Ip = Hp.gp1A(Op, Dp, ap, Bp);
-        var Tp = Ip[0],
-          zp = Ip[1];
-        if (Ip[3]) throw Tp = 0, zp = 0, Xp(Ip[2]);
-        return gp = Tp, Zp = zp, Rp(Tp, zp)
+        const qY = zY(YY, NY.Z1e1),
+          BY = IY,
+          VY = gY(QY, NY.Z1e1),
+          yY = IY,
+          pY = NY.u3v3(qY, BY, VY, yY);
+        var HY = pY[0],
+          vY = pY[1];
+        if (pY[3]) throw HY = 0, vY = 0, iY(pY[2]);
+        return bY = HY, lY = vY, mY(HY, vY)
       } finally {
-        Hp.XwSw(gp, Zp, 1)
+        NY.oVTb(bY, lY, 1)
       }
     }
 
-    function Cp(pp) {
-      let op, gp;
+    function FY(YY) {
+      let QY, bY;
       try {
-        const zp = Hp.QKwD(rp(pp));
-        var Zp = zp[0],
-          Tp = zp[1];
-        if (zp[3]) throw Zp = 0, Tp = 0, Xp(zp[2]);
-        return op = Zp, gp = Tp, Rp(Zp, Tp)
+        const vY = NY.FzOM(eY(YY));
+        var lY = vY[0],
+          HY = vY[1];
+        if (vY[3]) throw lY = 0, HY = 0, iY(vY[2]);
+        return QY = lY, bY = HY, mY(lY, HY)
       } finally {
-        Hp.XwSw(op, gp, 1)
+        NY.oVTb(QY, bY, 1)
       }
     }
 
-    function ip() {
+    function xY() {
       return {
         __proto__: null,
-        vqLT: {
+        zcJg: {
           __proto__: null,
-          kt14: function(pp, op) {
-            return rp(Error(Rp(pp, op)))
+          oPcO: function(YY, QY) {
+            return eY(Error(mY(YY, QY)))
           },
-          Bqte: function(pp) {
-            return null === Jp(pp)
+          XudV: function(YY) {
+            return null === hY(YY)
           },
-          iSZB: function(pp) {
-            return "string" === typeof Jp(pp)
+          GRQ1: function(YY) {
+            return "string" === typeof hY(YY)
           },
-          JDXB: function(pp, op) {
-            const gp = Jp(op),
-              Zp = "string" === typeof gp ? gp : void 0;
-            var Tp, zp = void 0 === (Tp = Zp) || null === Tp ? 0 : function(pp, op, gp) {
-                if (void 0 === gp) {
-                  const gp = Gp.encode(pp),
-                    Zp = op(gp.length, 1) >>> 0;
-                  return sp().subarray(Zp, Zp + gp.length).set(gp), Yp = gp.length, Zp
+          O2so: function(YY, QY) {
+            const bY = hY(QY),
+              lY = "string" === typeof bY ? bY : void 0;
+            var HY, vY = void 0 === (HY = lY) || null === HY ? 0 : function(YY, QY, bY) {
+                if (void 0 === bY) {
+                  const bY = tY.encode(YY),
+                    lY = QY(bY.length, 1) >>> 0;
+                  return cY().subarray(lY, lY + bY.length).set(bY), IY = bY.length, lY
                 }
-                let Zp = pp.length,
-                  Tp = op(Zp, 1) >>> 0;
-                const zp = sp();
-                let Op = 0;
-                for (; Op < Zp; Op++) {
-                  const op = pp.charCodeAt(Op);
-                  if (op > 127) break;
-                  zp[Tp + Op] = op
+                let lY = YY.length,
+                  HY = QY(lY, 1) >>> 0;
+                const vY = cY();
+                let qY = 0;
+                for (; qY < lY; qY++) {
+                  const QY = YY.charCodeAt(qY);
+                  if (QY > 127) break;
+                  vY[HY + qY] = QY
                 }
-                if (Op !== Zp) {
-                  0 !== Op && (pp = pp.slice(Op)), Tp = gp(Tp, Zp, Zp = Op + 3 * pp.length, 1) >>> 0;
-                  const op = sp().subarray(Tp + Op, Tp + Zp);
-                  Op += Gp.encodeInto(pp, op).written, Tp = gp(Tp, Zp, Op, 1) >>> 0
+                if (qY !== lY) {
+                  0 !== qY && (YY = YY.slice(qY)), HY = bY(HY, lY, lY = qY + 3 * YY.length, 1) >>> 0;
+                  const QY = cY().subarray(HY + qY, HY + lY);
+                  qY += tY.encodeInto(YY, QY).written, HY = bY(HY, lY, qY, 1) >>> 0
                 }
-                return Yp = Op, Tp
-              }(Zp, Hp.wzp2, Hp.X4AV),
-              Op = Yp;
-            Sp().setInt32(pp + 4, Op, !0), Sp().setInt32(pp + 0, zp, !0)
+                return IY = qY, HY
+              }(lY, NY.Z1e1, NY.rB10),
+              qY = IY;
+            LY().setInt32(YY + 4, qY, !0), LY().setInt32(YY + 0, vY, !0)
           },
-          Tlyx: function(pp, op) {
-            throw new Error(Rp(pp, op))
+          VztI: function(YY, QY) {
+            throw new Error(mY(YY, QY))
           },
-          xdQx: function(pp, op) {
-            return Jp(pp).charCodeAt(op >>> 0)
+          HSl5: function(YY, QY) {
+            return hY(YY).charCodeAt(QY >>> 0)
           },
-          zvta: function(pp, op) {
-            console.error(Rp(pp, op))
+          sRRh: function(YY, QY) {
+            console.error(mY(YY, QY))
           },
-          vNIe: function(pp) {
-            return Jp(pp).length
+          MCvr: function(YY) {
+            return hY(YY).length
           },
-          xFYw: function(pp, op) {
-            return rp(Rp(pp, op))
+          xZS5: function(YY, QY) {
+            return eY(mY(YY, QY))
           },
-          Re9I: function(pp) {
-            Xp(pp)
+          LguC: function(YY) {
+            iY(YY)
           }
         }
       }
     }
-    Symbol.dispose && (Tp.prototype[Symbol.dispose] = Tp.prototype.free);
-    const Up = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (HY.prototype[Symbol.dispose] = HY.prototype.free);
+    const KY = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((pp => Hp.lDo3(pp, 1)));
+    } : new FinalizationRegistry((YY => NY.sRCA(YY, 1)));
 
-    function rp(pp) {
-      kp === Lp.length && Lp.push(Lp.length + 1);
-      const op = kp;
-      return kp = Lp[op], Lp[op] = pp, op
+    function eY(YY) {
+      dY === wY.length && wY.push(wY.length + 1);
+      const QY = dY;
+      return dY = wY[QY], wY[QY] = YY, QY
     }
 
-    function dp(pp, op) {
-      pp >>>= 0;
-      const gp = Sp(),
-        Zp = [];
-      for (let Tp = pp; Tp < pp + 4 * op; Tp += 4) Zp.push(Xp(gp.getUint32(Tp, !0)));
-      return Zp
+    function DY(YY, QY) {
+      YY >>>= 0;
+      const bY = LY(),
+        lY = [];
+      for (let HY = YY; HY < YY + 4 * QY; HY += 4) lY.push(iY(bY.getUint32(HY, !0)));
+      return lY
     }
 
-    function Vp(pp, op) {
-      return pp >>>= 0, sp().subarray(pp / 1, pp / 1 + op)
+    function GY(YY, QY) {
+      return YY >>>= 0, cY().subarray(YY / 1, YY / 1 + QY)
     }
-    let vp = null;
+    let AY = null;
 
-    function Sp() {
-      return null !== vp && vp.buffer === Hp.memory.buffer || (vp = new DataView(Hp.memory.buffer)), vp
+    function LY() {
+      return null !== AY && AY.buffer === NY.memory.buffer || (AY = new DataView(NY.memory.buffer)), AY
     }
 
-    function Rp(pp, op) {
-      return function(pp, op) {
-        cp += op, cp >= Wp && (mp = new TextDecoder("utf-8", {
+    function mY(YY, QY) {
+      return function(YY, QY) {
+        WY += QY, WY >= OY && (uY = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), mp.decode(), cp = op);
-        return mp.decode(sp().subarray(pp, pp + op))
-      }(pp >>> 0, op)
+        }), uY.decode(), WY = QY);
+        return uY.decode(cY().subarray(YY, YY + QY))
+      }(YY >>> 0, QY)
     }
-    let Fp = null;
-    let Ap = null;
-    let yp = null;
+    let PY = null;
+    let rY = null;
+    let jY = null;
 
-    function sp() {
-      return null !== yp && 0 !== yp.byteLength || (yp = new Uint8Array(Hp.memory.buffer)), yp
-    }
-
-    function Jp(pp) {
-      return Lp[pp]
-    }
-    let Lp = new Array(1024).fill(void 0);
-    Lp.push(void 0, null, !0, !1);
-    let kp = Lp.length;
-
-    function Mp(pp, op) {
-      const gp = op(4 * pp.length, 4) >>> 0;
-      return (null !== Ap && 0 !== Ap.byteLength || (Ap = new Uint32Array(Hp.memory.buffer)), Ap).set(pp, gp / 4), Yp = pp.length, gp
+    function cY() {
+      return null !== jY && 0 !== jY.byteLength || (jY = new Uint8Array(NY.memory.buffer)), jY
     }
 
-    function np(pp, op) {
-      const gp = op(4 * pp.length, 4) >>> 0,
-        Zp = Sp();
-      for (let Tp = 0; Tp < pp.length; Tp++) Zp.setUint32(gp + 4 * Tp, rp(pp[Tp]), !0);
-      return Yp = pp.length, gp
+    function hY(YY) {
+      return wY[YY]
+    }
+    let wY = new Array(1024).fill(void 0);
+    wY.push(void 0, null, !0, !1);
+    let dY = wY.length;
+
+    function gY(YY, QY) {
+      const bY = QY(4 * YY.length, 4) >>> 0;
+      return (null !== rY && 0 !== rY.byteLength || (rY = new Uint32Array(NY.memory.buffer)), rY).set(YY, bY / 4), IY = YY.length, bY
     }
 
-    function Xp(pp) {
-      const op = Jp(pp);
-      return function(pp) {
-        pp < 1028 || (Lp[pp] = kp, kp = pp)
-      }(pp), op
+    function zY(YY, QY) {
+      const bY = QY(4 * YY.length, 4) >>> 0,
+        lY = LY();
+      for (let HY = 0; HY < YY.length; HY++) lY.setUint32(bY + 4 * HY, eY(YY[HY]), !0);
+      return IY = YY.length, bY
     }
-    let mp = new TextDecoder("utf-8", {
+
+    function iY(YY) {
+      const QY = hY(YY);
+      return function(YY) {
+        YY < 1028 || (wY[YY] = dY, dY = YY)
+      }(YY), QY
+    }
+    let uY = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    mp.decode();
-    const Wp = 2146435072;
-    let cp = 0;
-    const Gp = new TextEncoder;
-    "encodeInto" in Gp || (Gp.encodeInto = function(pp, op) {
-      const gp = Gp.encode(pp);
-      return op.set(gp), {
-        read: pp.length,
-        written: gp.length
+    uY.decode();
+    const OY = 2146435072;
+    let WY = 0;
+    const tY = new TextEncoder;
+    "encodeInto" in tY || (tY.encodeInto = function(YY, QY) {
+      const bY = tY.encode(YY);
+      return QY.set(bY), {
+        read: YY.length,
+        written: bY.length
       }
     });
-    let wp, Pp, Hp, Yp = 0;
+    let EY, UY, NY, IY = 0;
 
-    function xp(pp, op) {
-      return Pp = pp, Hp = pp.exports, wp = op, vp = null, Fp = null, Ap = null, yp = null, Hp.t8Vk(), Hp
+    function sY(YY, QY) {
+      return UY = YY, NY = YY.exports, EY = QY, AY = null, PY = null, rY = null, jY = null, NY.jmSi(), NY
     }
 
-    function Qp(pp) {
-      if (void 0 !== Hp) return Hp;
-      void 0 !== pp && (Object.getPrototypeOf(pp) === Object.prototype ? ({
-        module: pp
-      } = pp) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const op = ip();
-      pp instanceof WebAssembly.Module || (pp = new WebAssembly.Module(pp));
-      return xp(new WebAssembly.Instance(pp, op), pp)
+    function nY(YY) {
+      if (void 0 !== NY) return NY;
+      void 0 !== YY && (Object.getPrototypeOf(YY) === Object.prototype ? ({
+        module: YY
+      } = YY) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const QY = xY();
+      YY instanceof WebAssembly.Module || (YY = new WebAssembly.Module(YY));
+      return sY(new WebAssembly.Instance(YY, QY), YY)
     }
-    async function Ep(pp) {
-      if (void 0 !== Hp) return Hp;
-      void 0 !== pp && (Object.getPrototypeOf(pp) === Object.prototype ? ({
-        module_or_path: pp
-      } = pp) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const op = ip();
-      ("string" === typeof pp || "function" === typeof Request && pp instanceof Request || "function" === typeof URL && pp instanceof URL) && (pp = fetch(pp));
+    async function MY(YY) {
+      if (void 0 !== NY) return NY;
+      void 0 !== YY && (Object.getPrototypeOf(YY) === Object.prototype ? ({
+        module_or_path: YY
+      } = YY) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const QY = xY();
+      ("string" === typeof YY || "function" === typeof Request && YY instanceof Request || "function" === typeof URL && YY instanceof URL) && (YY = fetch(YY));
       const {
-        instance: gp,
-        module: Zp
-      } = await async function(pp, op) {
-        if ("function" === typeof Response && pp instanceof Response) {
-          if (!pp.ok) throw new Error(`failed to fetch Wasm: ${pp.status} ${pp.statusText} fetching '${pp.url}'`);
+        instance: bY,
+        module: lY
+      } = await async function(YY, QY) {
+        if ("function" === typeof Response && YY instanceof Response) {
+          if (!YY.ok) throw new Error(`failed to fetch Wasm: ${YY.status} ${YY.statusText} fetching '${YY.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(pp, op)
-          } catch (gp) {
-            if (! function(pp) {
-                switch (pp) {
+            return await WebAssembly.instantiateStreaming(YY, QY)
+          } catch (bY) {
+            if (! function(YY) {
+                switch (YY) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(pp.type) || "application/wasm" === pp.headers.get("Content-Type")) throw gp;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", gp)
+              }(YY.type) || "application/wasm" === YY.headers.get("Content-Type")) throw bY;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", bY)
           }
-          const Zp = await pp.arrayBuffer();
-          return await WebAssembly.instantiate(Zp, op)
+          const lY = await YY.arrayBuffer();
+          return await WebAssembly.instantiate(lY, QY)
         } {
-          const gp = await WebAssembly.instantiate(pp, op);
-          return gp instanceof WebAssembly.Instance ? {
-            instance: gp,
-            module: pp
-          } : gp
+          const bY = await WebAssembly.instantiate(YY, QY);
+          return bY instanceof WebAssembly.Instance ? {
+            instance: bY,
+            module: YY
+          } : bY
         }
-      }(await pp, op);
-      return xp(gp, Zp)
+      }(await YY, QY);
+      return sY(bY, lY)
     }
-    var hp = gp(3341),
-      tp = gp(9293);
-    class ep extends Error {
+    var aY = bY(3230),
+      XY = bY(9438);
+    class TY extends Error {
       stage;
-      constructor(pp, op) {
-        super((0, hp.w)(pp, op), {
-          cause: op
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = pp
+      constructor(YY, QY) {
+        super((0, aY.z)(YY, QY), {
+          cause: QY
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = YY
       }
     }
-    let fp = null,
-      Kp = null;
+    let RY = null,
+      SY = null;
 
-    function Np() {
-      return fp ? Promise.resolve(fp) : (Kp || (Kp = async function() {
-        let pp;
+    function JY() {
+      return RY ? Promise.resolve(RY) : (SY || (SY = async function() {
+        let YY;
         try {
-          pp = await (0, hp.A)(new gp.U(gp(9297)), (0, tp.b)("bloxd_wasm_shader_pack", "optional"))
-        } catch (op) {
-          throw new ep((0, hp.G)(op), op)
+          YY = await (0, aY.B)(new bY.U(bY(9445)), (0, XY.c)("bloxd_wasm_shader_pack", "optional"))
+        } catch (QY) {
+          throw new TY((0, aY.I)(QY), QY)
         }
         try {
-          await Ep({
-            module_or_path: pp
+          await MY({
+            module_or_path: YY
           })
-        } catch (op) {
-          throw new ep("instantiate", op)
+        } catch (QY) {
+          throw new TY("instantiate", QY)
         }
-        return fp = Zp, fp
-      }(), Kp.then(void 0, (() => {
-        Kp = null
-      }))), Kp)
+        return RY = lY, RY
+      }(), SY.then(void 0, (() => {
+        SY = null
+      }))), SY)
     }
-    var po = gp(9301);
+    var kY = bY(9448);
 
-    function oo(pp) {
-      let [op, gp, Zp, Tp] = pp;
-      const zp = {
-        file: op,
-        line: gp,
-        message: Zp
+    function YQ(YY) {
+      let [QY, bY, lY, HY] = YY;
+      const vY = {
+        file: QY,
+        line: bY,
+        message: lY
       };
-      return Tp && (zp.variants = Tp.map(po.i)), zp
+      return HY && (vY.variants = HY.map(kY.l)), vY
     }
 
-    function go(pp) {
-      return JSON.parse(pp).map(oo)
+    function QQ(YY) {
+      return JSON.parse(YY).map(YQ)
     }
 
-    function Zo(pp, op) {
-      if (!Number.isInteger(pp) || pp < 0 || pp > 4294967295) throw new Error(`${op} ${pp} is not a whole number from 0 to 4294967295`);
-      return pp
+    function bQ(YY, QY) {
+      if (!Number.isInteger(YY) || YY < 0 || YY > 4294967295) throw new Error(`${QY} ${YY} is not a whole number from 0 to 4294967295`);
+      return YY
     }
 
-    function To(pp) {
-      return [pp.named.map((pp => pp.name)), Uint32Array.from(pp.named, (pp => Zo(pp.id, "Texture ID")))]
+    function lQ(YY) {
+      return [YY.named.map((YY => YY.name)), Uint32Array.from(YY.named, (YY => bQ(YY.id, "Texture ID")))]
     }
-    const zo = new WeakMap;
-    const Oo = new WeakMap,
-      Do = new WeakSet;
+    const HQ = new WeakMap;
+    const vQ = new WeakMap,
+      qQ = new WeakSet;
 
-    function ao(pp, op) {
-      if (Do.has(pp)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function BQ(YY, QY) {
+      if (qQ.has(YY)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return op()
-      } catch (gp) {
-        throw gp instanceof WebAssembly.RuntimeError && Do.add(pp), gp
+        return QY()
+      } catch (bY) {
+        throw bY instanceof WebAssembly.RuntimeError && qQ.add(YY), bY
       }
     }
 
-    function Bo(pp) {
-      let op = Oo.get(pp);
-      if (!op) {
-        let gp, Zp;
-        op = {
-          FW: (op, gp) => ao(pp, (() => function(pp, op, gp) {
-            const Zp = pp.FW(op.map((pp => pp.path)), op.map((pp => pp.source)), ...To(gp), gp.aliases.map((pp => pp.name)), gp.aliases.map((pp => pp.texture)), gp.aliases.map((pp => pp.kind)));
-            let Tp = !1;
+    function VQ(YY) {
+      let QY = vQ.get(YY);
+      if (!QY) {
+        let bY, lY;
+        QY = {
+          rM: (QY, bY) => BQ(YY, (() => function(YY, QY, bY) {
+            const lY = YY.rM(QY.map((YY => YY.path)), QY.map((YY => YY.source)), ...lQ(bY), bY.aliases.map((YY => YY.name)), bY.aliases.map((YY => YY.texture)), bY.aliases.map((YY => YY.kind)));
+            let HY = !1;
             try {
-              const pp = Zp.validationModuleCodes,
-                op = Array.from(Zp.validationModuleKeys, ((op, gp) => ({
-                  key: (0, po.i)(op),
-                  code: pp[gp]
+              const YY = lY.validationModuleCodes,
+                QY = Array.from(lY.validationModuleKeys, ((QY, bY) => ({
+                  key: (0, kY.l)(QY),
+                  code: YY[bY]
                 }))),
-                gp = {
-                  errors: go(Zp.fN),
-                  offInStrict: go(Zp.O4),
-                  warnings: go(Zp.q4),
-                  variants: (0, po.e)(Zp),
-                  validationModules: op,
-                  features: Zp.features
+                bY = {
+                  errors: QQ(lY.k_),
+                  offInStrict: QQ(lY.N7),
+                  warnings: QQ(lY.YYY),
+                  variants: (0, kY.g)(lY),
+                  validationModules: QY,
+                  features: lY.features
                 };
-              return op.forEach(((pp, op) => {
-                zo.set(pp, {
-                  pack: Zp,
-                  index: op
+              return QY.forEach(((YY, QY) => {
+                HQ.set(YY, {
+                  pack: lY,
+                  index: QY
                 })
-              })), Tp = op.length > 0, gp
+              })), HY = QY.length > 0, bY
             } finally {
-              Tp || Zp.free()
+              HY || lY.free()
             }
-          }(pp, op, gp))),
-          mapValidationMessage: (op, gp) => {
-            const Zp = zo.get(op);
-            if (!Zp) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return oo(JSON.parse(ao(pp, (() => Zp.pack.mapValidationMessage(Zp.index, gp.lineNum, gp.linePos, gp.message, gp.type)))))
+          }(YY, QY, bY))),
+          mapValidationMessage: (QY, bY) => {
+            const lY = HQ.get(QY);
+            if (!lY) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return YQ(JSON.parse(BQ(YY, (() => lY.pack.mapValidationMessage(lY.index, bY.lineNum, bY.linePos, bY.message, bY.type)))))
           },
-          wW: op => ao(pp, (() => function(pp, op) {
-            const gp = new Int32Array(op.length),
-              Zp = [];
-            return op.forEach(((pp, op) => {
-              gp[op] = pp.variants ? pp.variants.length : -1;
-              for (const gp of pp.variants ?? []) Zp.push((0, po.g)(gp))
-            })), go(pp.wW(op.map((pp => pp.file)), Uint32Array.from(op, (pp => Zo(pp.line, "Diagnostic line"))), op.map((pp => pp.message)), gp, Uint8Array.from(Zp)))
-          }(pp, op))),
-          eW: op => ao(pp, (() => pp.eW(...To(op)))),
+          gM: QY => BQ(YY, (() => function(YY, QY) {
+            const bY = new Int32Array(QY.length),
+              lY = [];
+            return QY.forEach(((YY, QY) => {
+              bY[QY] = YY.variants ? YY.variants.length : -1;
+              for (const bY of YY.variants ?? []) lY.push((0, kY.j)(bY))
+            })), QQ(YY.gM(QY.map((YY => YY.file)), Uint32Array.from(QY, (YY => bQ(YY.line, "Diagnostic line"))), QY.map((YY => YY.message)), bY, Uint8Array.from(lY)))
+          }(YY, QY))),
+          BX: QY => BQ(YY, (() => YY.BX(...lQ(QY)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return gp ??= ao(pp, (() => pp.yN())), gp
+            return bY ??= BQ(YY, (() => YY.S_())), bY
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return Zp ??= ao(pp, (() => {
-              const op = pp.lN();
-              return pp.zN().map(((pp, gp) => ({
-                path: pp,
-                source: op[gp]
+            return lY ??= BQ(YY, (() => {
+              const QY = YY.N_();
+              return YY.U_().map(((YY, bY) => ({
+                path: YY,
+                source: QY[bY]
               })))
-            })), Zp
+            })), lY
           },
-          kN: op => ao(pp, (() => pp.kN(op))),
-          resolveHeader: op => ao(pp, (() => pp.dN((0, po.g)(op)))),
-          qN: () => ao(pp, (() => pp.qN()))
-        }, Oo.set(pp, op)
+          J_: QY => BQ(YY, (() => YY.J_(QY))),
+          resolveHeader: QY => BQ(YY, (() => YY.T_((0, kY.j)(QY)))),
+          n_: () => BQ(YY, (() => YY.n_()))
+        }, vQ.set(YY, QY)
       }
-      return op
+      return QY
     }
-    var Io = gp(5993),
-      bo = gp(1050),
-      jo = gp(5635);
-    const qo = "bloxdShaderPackWasmFailureReported";
-    let Co = null;
+    var yQ = bY(5866),
+      pQ = bY(1021),
+      ZQ = bY(5552);
+    const fQ = "bloxdShaderPackWasmFailureReported";
+    let CQ = null;
 
-    function io() {
-      return Co ??= async function() {
-        if ("undefined" === typeof WebAssembly) return Uo("unsupported", "This browser has no WebAssembly"), null;
-        const pp = (0, jo.e)().then((() => !0), (pp => (console.error("Could not load the shader pack textures, so shader packs can't run", pp), !1)));
+    function oQ() {
+      return CQ ??= async function() {
+        if ("undefined" === typeof WebAssembly) return FQ("unsupported", "This browser has no WebAssembly"), null;
+        const YY = (0, ZQ.e)().then((() => !0), (YY => (console.error("Could not load the shader pack textures, so shader packs can't run", YY), !1)));
         try {
-          await (0, bo.o)();
-          const op = await async function() {
-            let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Np;
-            return Bo(await pp())
+          await (0, pQ.k)();
+          const QY = await async function() {
+            let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : JY;
+            return VQ(await YY())
           }();
-          return await pp ? op : null
-        } catch (op) {
-          const pp = op instanceof Error ? op.message : String(op);
-          return Uo(Io.c[op instanceof ep ? op.stage : "instantiate"], pp), null
+          return await YY ? QY : null
+        } catch (QY) {
+          const YY = QY instanceof Error ? QY.message : String(QY);
+          return FQ(yQ.b[QY instanceof TY ? QY.stage : "instantiate"], YY), null
         }
-      }(), Co
+      }(), CQ
     }
 
-    function Uo(pp, op) {
-      (0, Io.g)(qo, `Shader pack wasm ${pp}, so shader packs can't run: ${op}`, op, `shader_pack_${pp}`)
+    function FQ(YY, QY) {
+      (0, yQ.f)(fQ, `Shader pack wasm ${YY}, so shader packs can't run: ${QY}`, QY, `shader_pack_${YY}`)
     }
   },
-  9297: (pp, op, gp) => {
-    pp.exports = gp.p + "static/media/bloxd_wasm_shader_pack_bg.d6b14f155c88e944d884.wasm"
+  9445: (YY, QY, bY) => {
+    YY.exports = bY.p + "static/media/bloxd_wasm_shader_pack_bg.82513cbeeb1a7f364ec0.wasm"
   },
-  9293: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
+  9438: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY
     });
-    var Zp = gp(3341);
-    const Tp = {
-      bloxd_wasm: () => "55fdb021467d36a07712fe136c0c80dd0450a34a7ddfbc2abb48f78265fb37f5",
-      bloxd_wasm_client: () => "8b297022599d52e29b8a0d0980090f094ec2b07948c0bc5fdf5a21e1d25d6d3f",
-      bloxd_wasm_workers: () => "c770fd42c79efd6c4991b154ecafdf0518e2b3d77e6a84784d0b0d9820e5495d",
-      bloxd_wasm_models: () => "bdffb2cbeabc3ab55c8806f78f63bd530efe0a0e94623504f59264f7709959f5",
-      bloxd_wasm_webgpu: () => "de6d6369c90d8911c865893bc37a0280d65b1999a747bd9f334eec26275447ed",
-      bloxd_wasm_webgl: () => "982aa9c3cfbd6ed204b778535cbf7a698dfa5a72cd138f4f6082a9ec21672dc2",
-      bloxd_wasm_webgl1: () => "4615864545992fbf9bfaa5170ecb052cb228af9577d0c8e233dfa3d6a8ad4355",
-      bloxd_wasm_replay: () => "ccf207f8bf8ca12e5243cdec6b380199b3904725f065ef2e84bebcb11c1d97b0",
-      bloxd_wasm_recorder: () => "b770fe20fb1b1280c1317ce4816e5b769992031aeb79ec90f9af6d4b883cf9d4",
-      bloxd_wasm_anim: () => "4939c3a337ccc020cdf13410737fe79f04ccd8b257bee4916a4f5997c01599bb",
-      bloxd_wasm_textures: () => "cf1858202e8af4636fc6726370d503264042a1758c31a35f28da180be60b8ea6",
-      bloxd_wasm_shader_pack: () => "9bc3d7b9a6a557d2fc0a5196a839697ff6e186b74e20ed04c7ad59eeae0d9070"
+    var lY = bY(3230);
+    const HY = {
+      bloxd_wasm: () => "7f3573e9f7afb2acc6caf120b21c301267375724720917da1b7d4b5d4a507a3c",
+      bloxd_wasm_client: () => "b1922ffd6621a4bdfc5eba8176433a765fd6a90e0c07f00b5903cbfb80a43d92",
+      bloxd_wasm_workers: () => "09ce7ac5f10604816afc4d1c358e313dc81cc176bea6b865bd32d2f5e6919482",
+      bloxd_wasm_models: () => "f6fdaacc81b87fcad534b8ad013367032a7ab86194ccbe669c3a9b5bdff185c0",
+      bloxd_wasm_webgpu: () => "ad528ce1cc5e237aa43b21e66ed3cc1c26e70c2652a358ce0f4f09b3c03e5844",
+      bloxd_wasm_webgl: () => "5d7fb9495aa4c42817a1f5df99d92aa647bff4db45f9b4c4164509f4d5b57581",
+      bloxd_wasm_webgl1: () => "9897639cdbff287b19f3d7158671449eda890a2a49f13d5d451035707a3c8673",
+      bloxd_wasm_replay: () => "c110ba8ebef9c6e368bf946fd3b7972f562da29c4bd2e9e930434cde319a9837",
+      bloxd_wasm_recorder: () => "e5c9f1ee3f6ed8b915104df993984debe2790995d152e3edbf2787257da970d9",
+      bloxd_wasm_anim: () => "4100e1505bc1179a4f171de0a8090658374565b9556afc282f0edfcb6e80649e",
+      bloxd_wasm_textures: () => "aeb95a1281ad2e0a85565344bd0b5321c2fb4d9e9564df7be27b8e6c495e7bd9",
+      bloxd_wasm_shader_pack: () => "3229dd24b229d54bc5e00b51770ceec933bc2c2591f16cfc04138bdfbad33aff"
     };
-    var zp = gp(7247);
+    var vY = bY(7289);
 
-    function Op(pp, op) {
-      const gp = Object.prototype.hasOwnProperty.call(Tp, pp) ? Tp[pp]() : void 0;
-      if (void 0 !== gp) return {
-        sha256: gp,
+    function qY(YY, QY) {
+      const bY = Object.prototype.hasOwnProperty.call(HY, YY) ? HY[YY]() : void 0;
+      if (void 0 !== bY) return {
+        sha256: bY,
         onMismatch: () => {
-          (0, zp.q)(pp, op)
+          (0, vY.m)(YY, QY)
         },
         onReloaded: () => {
-          (0, zp.q)(pp, "reload")
+          (0, vY.m)(YY, "reload")
         }
       };
-      throw new Zp.g(`${pp} has no release digest, so this build refuses it`)
+      throw new lY.k(`${YY} has no release digest, so this build refuses it`)
     }
   },
-  9301: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => sp,
-      e: () => Jp,
-      g: () => Fp,
-      i: () => Rp
+  9448: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => cY,
+      g: () => hY,
+      j: () => PY,
+      l: () => mY
     });
-    var Zp = gp(5600);
-    const Tp = 8,
-      zp = 3,
-      Op = 1,
-      Dp = 2,
-      ap = 4,
-      Bp = 8,
-      Ip = 16,
-      lp = 32,
-      bp = 64,
-      jp = 128,
-      qp = 256,
-      Cp = 512,
-      ip = 1024,
-      Up = 2048,
-      rp = 16384,
-      dp = 32768,
-      Vp = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Zp.h, Zp.g];
+    var lY = bY(5501);
+    const HY = 8,
+      vY = 3,
+      qY = 1,
+      BY = 2,
+      VY = 4,
+      yY = 8,
+      pY = 16,
+      ZY = 32,
+      fY = 64,
+      CY = 128,
+      oY = 256,
+      FY = 512,
+      xY = 1024,
+      KY = 2048,
+      eY = 16384,
+      DY = 32768,
+      GY = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", lY.g, lY.f];
 
-    function vp(pp) {
-      if (!pp) return 0;
-      const op = Vp.indexOf(pp);
-      if (op <= 0) throw new Error(`"${pp}" is not a shader pack hook function`);
-      return op
+    function AY(YY) {
+      if (!YY) return 0;
+      const QY = GY.indexOf(YY);
+      if (QY <= 0) throw new Error(`"${YY}" is not a shader pack hook function`);
+      return QY
     }
 
-    function Sp(pp) {
-      if (0 === pp) return null;
-      const op = Vp[pp];
-      if (void 0 === op) throw new Error(`${pp} is not a shader pack hook function id`);
-      return op
+    function LY(YY) {
+      if (0 === YY) return null;
+      const QY = GY[YY];
+      if (void 0 === QY) throw new Error(`${YY} is not a shader pack hook function id`);
+      return QY
     }
 
-    function Rp(pp) {
-      const op = Zp.c.length;
+    function mY(YY) {
+      const QY = lY.b.length;
       return {
-        strict: pp >= op,
-        program: Zp.c[pp % op]
+        strict: YY >= QY,
+        program: lY.b[YY % QY]
       }
     }
 
-    function Fp(pp) {
-      return Number(pp.strict) * Zp.c.length + Zp.c.indexOf(pp.program)
+    function PY(YY) {
+      return Number(YY.strict) * lY.b.length + lY.b.indexOf(YY.program)
     }
 
-    function Ap(pp) {
-      return "" === pp ? [] : pp.split(" ")
+    function rY(YY) {
+      return "" === YY ? [] : YY.split(" ")
     }
 
-    function yp(pp) {
-      if (null === pp) return 0;
-      if (pp === Zp.h) return qp;
-      if (pp === Zp.g) return Cp;
-      throw new Error(`"${pp}" is not what bloxdSky calls`)
+    function jY(YY) {
+      if (null === YY) return 0;
+      if (YY === lY.g) return oY;
+      if (YY === lY.f) return FY;
+      throw new Error(`"${YY}" is not what bloxdSky calls`)
     }
 
-    function sp(pp) {
-      const op = {
-        variantFlags: new Uint16Array(Tp),
-        hooks: new Uint8Array(Tp * zp),
-        moduleCodes: Array(Tp).fill(""),
-        reads: Array(2 * Tp).fill("")
+    function cY(YY) {
+      const QY = {
+        variantFlags: new Uint16Array(HY),
+        hooks: new Uint8Array(HY * vY),
+        moduleCodes: Array(HY).fill(""),
+        reads: Array(2 * HY).fill("")
       };
-      for (const gp of pp) {
-        const pp = Fp(gp.key),
-          Zp = (pp, op) => null === gp.hooks.surface || gp.reads.fragment.includes(pp) ? 0 : op;
-        op.variantFlags[pp] = (gp.sceneDepth ? Op : 0) | (gp.movesVertices ? Dp : 0) | (gp.sunShadow ? ap : 0) | (gp.airShadow ? Bp : 0) | (gp.discards ? Ip : 0) | Zp("localPosition", lp) | Zp("enchantSpeed", bp) | Zp("enchantTier", jp) | yp(gp.sky) | (gp.noise ? ip : 0) | (gp.stars ? Up : 0) | (gp.texel ? rp : 0) | (gp.skyCells ? dp : 0), op.hooks[pp * zp] = vp(gp.hooks.vertex), op.hooks[pp * zp + 1] = vp(gp.hooks.surface), op.hooks[pp * zp + 2] = vp(gp.hooks.light), op.moduleCodes[pp] = gp.moduleCode, op.reads[2 * pp] = gp.reads.vertex.join(" "), op.reads[2 * pp + 1] = gp.reads.fragment.join(" ")
+      for (const bY of YY) {
+        const YY = PY(bY.key),
+          lY = (YY, QY) => null === bY.hooks.surface || bY.reads.fragment.includes(YY) ? 0 : QY;
+        QY.variantFlags[YY] = (bY.sceneDepth ? qY : 0) | (bY.movesVertices ? BY : 0) | (bY.sunShadow ? VY : 0) | (bY.airShadow ? yY : 0) | (bY.discards ? pY : 0) | lY("localPosition", ZY) | lY("enchantSpeed", fY) | lY("enchantTier", CY) | jY(bY.sky) | (bY.noise ? xY : 0) | (bY.stars ? KY : 0) | (bY.texel ? eY : 0) | (bY.skyCells ? DY : 0), QY.hooks[YY * vY] = AY(bY.hooks.vertex), QY.hooks[YY * vY + 1] = AY(bY.hooks.surface), QY.hooks[YY * vY + 2] = AY(bY.hooks.light), QY.moduleCodes[YY] = bY.moduleCode, QY.reads[2 * YY] = bY.reads.vertex.join(" "), QY.reads[2 * YY + 1] = bY.reads.fragment.join(" ")
       }
-      if (pp.some((pp => void 0 !== pp.retryModuleCode))) {
-        const gp = Array(Tp).fill("");
-        for (const op of pp) gp[Fp(op.key)] = op.retryModuleCode ?? "";
-        op.moduleCodes.push(...gp)
+      if (YY.some((YY => void 0 !== YY.retryModuleCode))) {
+        const bY = Array(HY).fill("");
+        for (const QY of YY) bY[PY(QY.key)] = QY.retryModuleCode ?? "";
+        QY.moduleCodes.push(...bY)
       }
-      return op
+      return QY
     }
 
-    function Jp(pp) {
+    function hY(YY) {
       const {
-        hooks: op,
-        moduleCodes: gp,
-        reads: lp
-      } = pp;
-      return Array.from(pp.variantFlags, ((pp, bp) => {
-        const jp = bp * zp,
-          Vp = gp[Tp + bp];
+        hooks: QY,
+        moduleCodes: bY,
+        reads: ZY
+      } = YY;
+      return Array.from(YY.variantFlags, ((YY, fY) => {
+        const CY = fY * vY,
+          GY = bY[HY + fY];
         return {
-          key: Rp(bp),
+          key: mY(fY),
           hooks: {
-            vertex: Sp(op[jp]),
-            surface: Sp(op[jp + 1]),
-            light: Sp(op[jp + 2])
+            vertex: LY(QY[CY]),
+            surface: LY(QY[CY + 1]),
+            light: LY(QY[CY + 2])
           },
-          moduleCode: gp[bp],
-          sceneDepth: 0 !== (pp & Op),
-          sunShadow: 0 !== (pp & ap),
-          airShadow: 0 !== (pp & Bp),
-          movesVertices: 0 !== (pp & Dp),
-          discards: 0 !== (pp & Ip),
-          sky: 0 !== (pp & qp) ? Zp.h : 0 !== (pp & Cp) ? Zp.g : null,
-          noise: 0 !== (pp & ip),
-          stars: 0 !== (pp & Up),
-          texel: 0 !== (pp & rp),
-          skyCells: 0 !== (pp & dp),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(gp[bp]),
+          moduleCode: bY[fY],
+          sceneDepth: 0 !== (YY & qY),
+          sunShadow: 0 !== (YY & VY),
+          airShadow: 0 !== (YY & yY),
+          movesVertices: 0 !== (YY & BY),
+          discards: 0 !== (YY & pY),
+          sky: 0 !== (YY & oY) ? lY.g : 0 !== (YY & FY) ? lY.f : null,
+          noise: 0 !== (YY & xY),
+          stars: 0 !== (YY & KY),
+          texel: 0 !== (YY & eY),
+          skyCells: 0 !== (YY & DY),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(bY[fY]),
           reads: {
-            vertex: Ap(lp[2 * bp]),
-            fragment: Ap(lp[2 * bp + 1])
+            vertex: rY(ZY[2 * fY]),
+            fragment: rY(ZY[2 * fY + 1])
           },
-          ...Vp ? {
-            retryModuleCode: Vp
+          ...GY ? {
+            retryModuleCode: GY
           } : {}
         }
       }))
@@ -768,4 +768,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,196 +1,196 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  43219: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => bp,
-      h: () => ap,
-      k: () => Ip
+  43477: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => fY,
+      f: () => VY,
+      i: () => pY
     });
-    var Zp = gp(2616),
-      Tp = gp(1670),
-      zp = gp(42912),
-      Op = gp(42921),
-      Dp = gp(42936);
-    const ap = new class {
+    var lY = bY(2553),
+      HY = bY(1628),
+      vY = bY(43171),
+      qY = bY(43175),
+      BY = bY(43187);
+    const VY = new class {
       constructor() {
         this.members = new Map
       }
-      apply(pp) {
-        const op = {
+      apply(YY) {
+        const QY = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const Zp of pp.Vp) {
-          let pp = this.members.get(Zp.vp);
-          if (pp || (pp = {
+        for (const lY of YY.eY) {
+          let YY = this.members.get(lY.DY);
+          if (YY || (YY = {
               name: null,
               settings: {}
-            }, this.members.set(Zp.vp, pp), op.added.push(Zp.vp)), null !== Zp.Sp && (pp.name = Zp.Sp), null !== Zp.Rp || Zp.Fp.length > 0) {
-            const gp = null === Zp.Rp ? {} : JSON.parse(Zp.Rp);
-            Object.assign(pp.settings, gp);
-            for (const op of Zp.Fp) delete pp.settings[op], gp[op] = void 0;
-            op.settingChanges.push({
-              playerId: Zp.vp,
-              settings: gp
+            }, this.members.set(lY.DY, YY), QY.added.push(lY.DY)), null !== lY.GY && (YY.name = lY.GY), null !== lY.AY || lY.LY.length > 0) {
+            const bY = null === lY.AY ? {} : JSON.parse(lY.AY);
+            Object.assign(YY.settings, bY);
+            for (const QY of lY.LY) delete YY.settings[QY], bY[QY] = void 0;
+            QY.settingChanges.push({
+              playerId: lY.DY,
+              settings: bY
             })
           }
         }
-        for (const Zp of pp.Ap) {
-          const pp = this.members.get(Zp);
-          var gp;
-          if (pp) this.members.delete(Zp), op.removed.push({
-            playerId: Zp,
-            name: null !== (gp = pp.name) && void 0 !== gp ? gp : void 0
+        for (const lY of YY.mY) {
+          const YY = this.members.get(lY);
+          var bY;
+          if (YY) this.members.delete(lY), QY.removed.push({
+            playerId: lY,
+            name: null !== (bY = YY.name) && void 0 !== bY ? bY : void 0
           })
         }
-        return op
+        return QY
       }
-      has(pp) {
-        return this.members.has(pp)
+      has(YY) {
+        return this.members.has(YY)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(pp) {
-        var op, gp;
-        return null !== (op = null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : void 0
+      getName(YY) {
+        var QY, bY;
+        return null !== (QY = null === (bY = this.members.get(YY)) || void 0 === bY ? void 0 : bY.name) && void 0 !== QY ? QY : void 0
       }
-      getSettings(pp) {
-        var op;
-        return null === (op = this.members.get(pp)) || void 0 === op ? void 0 : op.settings
+      getSettings(YY) {
+        var QY;
+        return null === (QY = this.members.get(YY)) || void 0 === QY ? void 0 : QY.settings
       }
-      getSetting(pp, op) {
-        var gp;
-        return null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.settings[op]
+      getSetting(YY, QY) {
+        var bY;
+        return null === (bY = this.members.get(YY)) || void 0 === bY ? void 0 : bY.settings[QY]
       }
       clear() {
         this.members.clear()
       }
     };
-    let Bp = {};
+    let yY = {};
 
-    function Ip(pp) {
-      return Bp[pp]
+    function pY(YY) {
+      return yY[YY]
     }
-    const lp = new Tp.b;
+    const ZY = new HY.d;
 
-    function bp(pp) {
-      return lp.add(pp)
+    function fY(YY) {
+      return ZY.add(YY)
     }
 
-    function jp(pp) {
-      lp.callEach(pp, "a roster listener")
-    }(0, Dp.l)(zp.V, (pp => {
-      const op = (0, Op.f)(zp.V, pp);
-      if (void 0 === op) return;
-      const gp = op.Vp.some((pp => {
+    function CY(YY) {
+      ZY.callEach(YY, "a roster listener")
+    }(0, BY.k)(vY.Z, (YY => {
+      const QY = (0, qY.d)(vY.Z, YY);
+      if (void 0 === QY) return;
+      const bY = QY.eY.some((YY => {
           let {
-            vp: op,
-            Sp: gp
-          } = pp;
-          return null !== gp && ap.has(op) && ap.getName(op) !== gp
+            DY: QY,
+            GY: bY
+          } = YY;
+          return null !== bY && VY.has(QY) && VY.getName(QY) !== bY
         })),
         {
-          added: Tp,
-          removed: Dp,
-          settingChanges: Bp
-        } = ap.apply(op),
-        Ip = new Set;
-      for (const Zp of Bp)
-        for (const pp in Zp.settings) Ip.add(pp);
-      const lp = gp || Tp.length > 0 || Dp.length > 0;
-      (lp || Ip.has("hideNameSeed")) && function() {
-        const pp = new Map;
-        for (const op of ap.ids()) {
-          const gp = ap.getName(op),
-            Zp = ap.getSetting(op, "hideNameSeed");
-          void 0 !== gp && void 0 !== Zp && null !== Zp && pp.set(gp, Zp)
+          added: HY,
+          removed: BY,
+          settingChanges: yY
+        } = VY.apply(QY),
+        pY = new Set;
+      for (const lY of yY)
+        for (const YY in lY.settings) pY.add(YY);
+      const ZY = bY || HY.length > 0 || BY.length > 0;
+      (ZY || pY.has("hideNameSeed")) && function() {
+        const YY = new Map;
+        for (const QY of VY.ids()) {
+          const bY = VY.getName(QY),
+            lY = VY.getSetting(QY, "hideNameSeed");
+          void 0 !== bY && void 0 !== lY && null !== lY && YY.set(bY, lY)
         }
-        Zp.b.replaceAll(pp)
-      }(), jp({
+        lY.d.replaceAll(YY)
+      }(), CY({
         kind: "roster",
-        members: lp,
-        settings: Ip
+        members: ZY,
+        settings: pY
       })
-    })), (0, Dp.l)(zp.L, (pp => {
-      const op = (0, Op.f)(zp.L, pp);
-      if (void 0 !== op) {
+    })), (0, BY.k)(vY.L, (YY => {
+      const QY = (0, qY.d)(vY.L, YY);
+      if (void 0 !== QY) {
         for (const {
-            lZ: pp,
-            bZ: gp,
-            jZ: Zp
+            kb: YY,
+            Yl: bY,
+            Ql: lY
           }
-          of op) Bp[pp] = {
-          ...Bp[pp],
-          [gp]: Zp
+          of QY) yY[YY] = {
+          ...yY[YY],
+          [bY]: lY
         };
-        jp({
+        CY({
           kind: "cosmetics",
-          updates: op
+          updates: QY
         })
       }
-    })), (0, Dp.f)((() => {
-      ap.clear(), Bp = {}, Zp.b.clear(), jp({
+    })), (0, BY.f)((() => {
+      VY.clear(), yY = {}, lY.d.clear(), CY({
         kind: "reset",
         resume: !1
       })
-    })), (0, Dp.h)((() => {
-      ap.clear(), jp({
+    })), (0, BY.i)((() => {
+      VY.clear(), CY({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  55590: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      packetTapSource: () => bp
+  55789: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      packetTapSource: () => fY
     });
-    var Zp = gp(2637),
-      Tp = gp(42882),
-      zp = gp(7407),
-      Op = gp(43219),
-      Dp = gp(40925),
-      ap = gp(18),
-      Bp = (gp(1817), gp(41474), gp(7417));
+    var lY = bY(2569),
+      HY = bY(43147),
+      vY = bY(7443),
+      qY = bY(43477),
+      BY = bY(41137),
+      VY = bY(16),
+      yY = (bY(1765), bY(41691), bY(7455));
 
-    function Ip(pp) {
-      const op = pp.host(),
-        gp = [],
-        Zp = [NaN, NaN, NaN];
-      let zp = Number.MAX_SAFE_INTEGER,
-        Op = !1;
-      if (null !== op && void 0 !== op && op.isCoreRunning)
-        if (op.api.readPosition(op.api.localId, Zp)) {
-          Op = op.chunks.isLoaded(Zp[0], Zp[1], Zp[2]);
-          const pp = op.api.apiView;
-          zp = Math.max(Math.abs(Tp.u.localVel(pp, 0, 0)), Math.abs(Tp.u.localVel(pp, 0, 1)), Math.abs(Tp.u.localVel(pp, 0, 2))), Op || gp.push("the player's chunk isn't stored")
-        } else gp.push("the local player hasn't spawned");
-      else gp.push("no game session");
-      const Dp = pp.header();
-      let Ip = !0;
-      if (pp.rendererBound()) {
-        var lp, bp;
-        const pp = null !== (lp = null === Dp || void 0 === Dp ? void 0 : Dp.firstView) && void 0 !== lp ? lp : Bp.eb.NotYet,
-          op = null !== (bp = null === Dp || void 0 === Dp ? void 0 : Dp.renderPending) && void 0 !== bp ? bp : 0;
-        pp === Bp.eb.NotYet && (Ip = !1, gp.push("the first view hasn't drawn")), 0 !== op && (Ip = !1, gp.push(`${op} renderer jobs pending`))
+    function pY(YY) {
+      const QY = YY.host(),
+        bY = [],
+        lY = [NaN, NaN, NaN];
+      let vY = Number.MAX_SAFE_INTEGER,
+        qY = !1;
+      if (null !== QY && void 0 !== QY && QY.isCoreRunning)
+        if (QY.api.readPosition(QY.api.localId, lY)) {
+          qY = QY.chunks.isLoaded(lY[0], lY[1], lY[2]);
+          const YY = QY.api.apiView;
+          vY = Math.max(Math.abs(HY.v.localVel(YY, 0, 0)), Math.abs(HY.v.localVel(YY, 0, 1)), Math.abs(HY.v.localVel(YY, 0, 2))), qY || bY.push("the player's chunk isn't stored")
+        } else bY.push("the local player hasn't spawned");
+      else bY.push("no game session");
+      const BY = YY.header();
+      let pY = !0;
+      if (YY.rendererBound()) {
+        var ZY, fY;
+        const YY = null !== (ZY = null === BY || void 0 === BY ? void 0 : BY.firstView) && void 0 !== ZY ? ZY : yY.R.NotYet,
+          QY = null !== (fY = null === BY || void 0 === BY ? void 0 : BY.renderPending) && void 0 !== fY ? fY : 0;
+        YY === yY.R.NotYet && (pY = !1, bY.push("the first view hasn't drawn")), 0 !== QY && (pY = !1, bY.push(`${QY} renderer jobs pending`))
       }
-      const jp = Op ? 0 : 1;
+      const CY = qY ? 0 : 1;
       return {
-        gameState: ap.b.get("gameState"),
-        playerChunkReady: Op,
-        pendingChunks: jp,
+        gameState: VY.d.get("gameState"),
+        playerChunkReady: qY,
+        pendingChunks: CY,
         pendingByQueue: {
-          playerChunk: jp
+          playerChunk: CY
         },
-        sceneReady: Ip,
-        notReady: gp,
-        playerPosition: Zp,
-        playerSpeed: zp
+        sceneReady: pY,
+        notReady: bY,
+        playerPosition: lY,
+        playerSpeed: vY
       }
     }
-    const lp = [
+    const ZY = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function bp(pp) {
-      const op = () => {
-          const pp = (0, Dp.h)();
-          return null !== pp && void 0 !== pp && pp.isCoreRunning ? pp : null
+    function fY(YY) {
+      const QY = () => {
+          const YY = (0, BY.i)();
+          return null !== YY && void 0 !== YY && YY.isCoreRunning ? YY : null
         },
-        gp = [0, 0, 0];
+        bY = [0, 0, 0];
       return {
         loadState: () => {
-          const gp = Ip({
-              host: Dp.h,
-              ...pp
+          const bY = pY({
+              host: BY.i,
+              ...YY
             }),
-            Zp = op(),
-            [zp, Op, ap] = gp.playerPosition;
-          let Bp = 0;
-          if (Zp && Number.isFinite(zp) && Number.isFinite(Op) && Number.isFinite(ap))
-            for (const [pp, op, Dp] of lp) Zp.chunks.isLoaded(zp + pp * Tp.D, Op + op * Tp.D, ap + Dp * Tp.D) || Bp++;
-          else Bp = 1;
+            lY = QY(),
+            [vY, qY, VY] = bY.playerPosition;
+          let yY = 0;
+          if (lY && Number.isFinite(vY) && Number.isFinite(qY) && Number.isFinite(VY))
+            for (const [YY, QY, BY] of ZY) lY.chunks.isLoaded(vY + YY * HY.F, qY + QY * HY.F, VY + BY * HY.F) || yY++;
+          else yY = 1;
           return {
-            ...gp,
-            pendingChunks: Bp,
+            ...bY,
+            pendingChunks: yY,
             pendingByQueue: {
-              ...gp.pendingByQueue,
-              toRequest: Bp,
+              ...bY.pendingByQueue,
+              toRequest: yY,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var op, gp;
-          return null !== (op = null === (gp = pp.header()) || void 0 === gp ? void 0 : gp.tickIndex) && void 0 !== op ? op : null
+          var QY, bY;
+          return null !== (QY = null === (bY = YY.header()) || void 0 === bY ? void 0 : bY.tickIndex) && void 0 !== QY ? QY : null
         },
         pose: () => {
-          const pp = op();
-          if (null === pp || void 0 === pp || !pp.api.readPosition(pp.api.localId, gp)) return null;
-          const Zp = pp.api.apiView;
+          const YY = QY();
+          if (null === YY || void 0 === YY || !YY.api.readPosition(YY.api.localId, bY)) return null;
+          const lY = YY.api.apiView;
           return {
-            p: [gp[0], gp[1], gp[2]],
-            h: Tp.u.heading(Zp, 0),
-            pi: Tp.u.pitch(Zp, 0)
+            p: [bY[0], bY[1], bY[2]],
+            h: HY.v.heading(lY, 0),
+            pi: HY.v.pitch(lY, 0)
           }
         },
         eye: () => {
-          const pp = op();
-          if (!pp) return null;
-          const gp = pp.api.apiView;
-          return [Tp.u.Vop(gp, 0, 0), Tp.u.Vop(gp, 0, 1), Tp.u.Vop(gp, 0, 2)]
+          const YY = QY();
+          if (!YY) return null;
+          const bY = YY.api.apiView;
+          return [HY.v.ZbY(bY, 0, 0), HY.v.ZbY(bY, 0, 1), HY.v.ZbY(bY, 0, 2)]
         },
-        look: pp => {
-          const gp = op();
-          return !!gp && (gp.clientApi.turnCamera([pp[0], pp[1], pp[2]], 0), !0)
+        look: YY => {
+          const bY = QY();
+          return !!bY && (bY.clientApi.turnCamera([YY[0], YY[1], YY[2]], 0), !0)
         },
-        move: pp => {
-          var gp;
-          const Zp = op();
-          return null !== (gp = null === Zp || void 0 === Zp ? void 0 : Zp.padMove(pp.x, pp.y, pp.speed, pp.headingOffset, pp.padBits, 0)) && void 0 !== gp && gp
+        move: YY => {
+          var bY;
+          const lY = QY();
+          return null !== (bY = null === lY || void 0 === lY ? void 0 : lY.padMove(YY.x, YY.y, YY.speed, YY.headingOffset, YY.padBits, 0)) && void 0 !== bY && bY
         },
-        blockAt: (pp, gp, Zp) => {
-          const Tp = op();
-          return Tp ? Tp.chunks.SO(pp, gp, Zp) : null
+        blockAt: (YY, bY, lY) => {
+          const HY = QY();
+          return HY ? HY.chunks.yq(YY, bY, lY) : null
         },
-        roomPlayers: () => Op.h.ids().length,
+        roomPlayers: () => qY.f.ids().length,
         otherPlayerNames: () => {
-          var pp;
-          const gp = null === (pp = op()) || void 0 === pp ? void 0 : pp.api.localId;
-          return Op.h.ids().filter((pp => +pp !== gp)).map((pp => Op.h.getName(pp))).filter((pp => !!pp))
+          var YY;
+          const bY = null === (YY = QY()) || void 0 === YY ? void 0 : YY.api.localId;
+          return qY.f.ids().filter((YY => +YY !== bY)).map((YY => qY.f.getName(YY))).filter((YY => !!YY))
         },
-        clientOption: pp => Zp.d.values[pp],
-        onTicks: pp => (0, zp.D)((op => {
-          op > 0 && pp()
+        clientOption: YY => lY.c.values[YY],
+        onTicks: YY => (0, vY.A)((QY => {
+          QY > 0 && YY()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,11 +1,11 @@
 export const id = 26;
 export const ids = [26];
 export const modules = {
-  65787: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Zp
+  66093: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => lY
     });
-    const Zp = () => ({
+    const lY = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

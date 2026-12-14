@@ -1,677 +1,677 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  41138: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => zo
+  41343: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => HQ
     });
-    var Zp = gp(64);
-    const Tp = "newPlayerDeal",
-      zp = 36e5,
-      Op = [4, 12, 20, 20, 30];
-    const Dp = 12 * zp;
+    var lY = bY(64);
+    const HY = "newPlayerDeal",
+      vY = 36e5,
+      qY = [4, 12, 20, 20, 30];
+    const BY = 12 * vY;
 
-    function ap(pp) {
-      return pp - Dp
+    function VY(YY) {
+      return YY - BY
     }
 
-    function Bp(pp, op, gp) {
-      const Zp = ap(gp);
-      return op >= Zp && op < gp && (null === pp.lastShownAt || pp.lastShownAt < Zp)
+    function yY(YY, QY, bY) {
+      const lY = VY(bY);
+      return QY >= lY && QY < bY && (null === YY.lastShownAt || YY.lastShownAt < lY)
     }
 
-    function Ip(pp, op) {
+    function pY(YY, QY) {
       const {
-        arrival: gp,
-        now: Zp,
-        endsAt: Tp,
-        playedOnDevice: Dp
-      } = op;
-      return !(Zp >= Tp || !Dp) && (!(!Bp(pp, Zp, Tp) && 0 !== pp.shownCount && null !== pp.lastShownAt) || "open" === gp && Zp - pp.lastShownAt >= (ap = pp.shownCount, Op[Math.min(Math.max(ap, 1), Op.length) - 1] * zp));
-      var ap
+        arrival: bY,
+        now: lY,
+        endsAt: HY,
+        playedOnDevice: BY
+      } = QY;
+      return !(lY >= HY || !BY) && (!(!yY(YY, lY, HY) && 0 !== YY.shownCount && null !== YY.lastShownAt) || "open" === bY && lY - YY.lastShownAt >= (VY = YY.shownCount, qY[Math.min(Math.max(VY, 1), qY.length) - 1] * vY));
+      var VY
     }
-    var lp = gp(432),
-      bp = gp(1981),
-      jp = gp(18),
-      qp = gp(2147),
-      Cp = gp(2707),
-      ip = gp(4613),
-      Up = gp(4615),
-      rp = gp(2629),
-      dp = gp(1531),
-      Vp = gp(1446);
-    var vp = gp(1840),
-      Sp = gp(33),
-      Rp = gp(1265),
-      Fp = gp(4459),
-      Ap = gp(1844),
-      yp = gp(4462),
-      sp = gp(3170),
-      Jp = gp(1437),
-      Lp = gp(6455),
-      kp = gp(4515),
-      Mp = gp(4521),
-      np = gp(1521),
-      Xp = gp(1954),
-      mp = gp(1655),
-      Wp = gp(4897),
-      cp = gp(38427),
-      Gp = gp(4524),
-      wp = gp(38439),
-      Pp = gp(1620);
+    var ZY = bY(438),
+      fY = bY(1932),
+      CY = bY(16),
+      oY = bY(2092),
+      FY = bY(2623),
+      xY = bY(4564),
+      KY = bY(4570),
+      eY = bY(2566),
+      DY = bY(1521),
+      GY = bY(1447);
+    var AY = bY(1776),
+      LY = bY(29),
+      mY = bY(1263),
+      PY = bY(4400),
+      rY = bY(1785),
+      jY = bY(4406),
+      cY = bY(3059),
+      hY = bY(1440),
+      wY = bY(6437),
+      dY = bY(4460),
+      gY = bY(4462),
+      zY = bY(1517),
+      iY = bY(1900),
+      uY = bY(1621),
+      OY = bY(4830),
+      WY = bY(38555),
+      tY = bY(4466),
+      EY = bY(38565),
+      UY = bY(1418);
 
-    function Hp(pp) {
+    function NY(YY) {
       let {
-        shownView: op,
-        close: gp,
-        shownAt: Tp
-      } = pp;
+        shownView: QY,
+        close: bY,
+        shownAt: HY
+      } = YY;
       const {
-        t: zp
-      } = (0, np.D)(), Op = (0, kp.T)(), {
-        purchaseUnderWay: Dp,
-        notice: ap,
-        needsLogin: Bp,
-        buyPack: Ip
-      } = (0, wp.e)("popup", (() => {
-        gp(!1)
-      })), lp = null === Op;
-      (0, Zp.useEffect)((() => {
-        lp && gp(!1)
-      }), [lp, gp]);
-      const bp = null !== Op && void 0 !== Op ? Op : op;
-      (0, Zp.useLayoutEffect)((() => {
-        Tp.current = performance.now()
-      }), [Tp]);
-      const jp = pp => {
-        (0, Gp.j)(Tp.current, performance.now()) || pp()
+        t: vY
+      } = (0, zY.B)(), qY = (0, dY.O)(), {
+        purchaseUnderWay: BY,
+        notice: VY,
+        needsLogin: yY,
+        buyPack: pY
+      } = (0, EY.i)("popup", (() => {
+        bY(!1)
+      })), ZY = null === qY;
+      (0, lY.useEffect)((() => {
+        ZY && bY(!1)
+      }), [ZY, bY]);
+      const fY = null !== qY && void 0 !== qY ? qY : QY;
+      (0, lY.useLayoutEffect)((() => {
+        HY.current = performance.now()
+      }), [HY]);
+      const CY = YY => {
+        (0, tY.n)(HY.current, performance.now()) || YY()
       };
-      return (0, Pp.jsxs)("div", {
+      return (0, UY.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, Pp.jsx)(mp.b, {
-          children: zp("newPlayerDeal:title")
-        }), (0, Pp.jsx)("div", {
+        children: [(0, UY.jsx)(uY.e, {
+          children: vY("newPlayerDeal:title")
+        }), (0, UY.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: zp("newPlayerDeal:samePrice")
-        }), (0, Pp.jsx)(cp.c, {
+          children: vY("newPlayerDeal:samePrice")
+        }), (0, UY.jsx)(WY.c, {
           className: "NewPlayerDealClockBig",
-          endsAt: bp.endsAt,
-          children: (0, Pp.jsx)("span", {
+          endsAt: fY.endsAt,
+          children: (0, UY.jsx)("span", {
             className: "NewPlayerDealClockLimit",
-            children: zp("newPlayerDeal:limit")
+            children: vY("newPlayerDeal:limit")
           })
-        }), (0, Pp.jsx)(cp.e, {
-          view: bp,
-          needsLogin: Bp,
-          busy: Dp,
+        }), (0, UY.jsx)(WY.f, {
+          view: fY,
+          needsLogin: yY,
+          busy: BY,
           highlight: null,
           lit: !0,
           limitBelow: !1,
-          onBuy: pp => {
-            jp((() => {
-              Ip(bp, pp)
+          onBuy: YY => {
+            CY((() => {
+              pY(fY, YY)
             }))
           }
-        }), (0, Pp.jsx)(Wp.f, {
-          notice: ap,
+        }), (0, UY.jsx)(OY.f, {
+          notice: VY,
           className: "SmallTextBold NewPlayerDealNotice",
           boxed: !0
-        }), (0, Pp.jsx)(Xp.f, {
+        }), (0, UY.jsx)(iY.g, {
           className: "NewPlayerDealNoThanks",
           padDestructive: !0,
           onClick: () => {
-            jp((() => {
-              gp(!0)
+            CY((() => {
+              bY(!0)
             }))
           },
-          children: zp("newPlayerDeal:noThanks")
+          children: vY("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function Yp(pp) {
+    function IY(YY) {
       let {
-        arm: op,
-        children: gp
-      } = pp;
-      return (0, Zp.useEffect)((() => {
-        (0, kp.L)(!0)
-      }), []), (0, kp.X)(op, "popup"), gp
+        arm: QY,
+        children: bY
+      } = YY;
+      return (0, lY.useEffect)((() => {
+        (0, dY.E)(!0)
+      }), []), (0, dY.R)(QY, "popup"), bY
     }
 
-    function xp(pp) {
-      let op = null;
-      const gp = {
+    function sY(YY) {
+      let QY = null;
+      const bY = {
         current: 1 / 0
       };
-      let Zp = () => {};
-      vp.NotificationProvider.showCustomPopup({
-        body: Tp => (Zp = Tp, (0, Pp.jsx)(Yp, {
-          arm: pp.arm,
-          children: (0, Pp.jsx)(Hp, {
-            shownView: pp,
-            close: pp => {
-              op ??= pp, Tp()
+      let lY = () => {};
+      AY.NotificationProvider.showCustomPopup({
+        body: HY => (lY = HY, (0, UY.jsx)(IY, {
+          arm: YY.arm,
+          children: (0, UY.jsx)(NY, {
+            shownView: YY,
+            close: YY => {
+              QY ??= YY, HY()
             },
-            shownAt: gp
+            shownAt: bY
           })
         })),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         dismiss: () => {
-          (0, Gp.j)(gp.current, performance.now()) || Zp()
+          (0, tY.n)(bY.current, performance.now()) || lY()
         },
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((gp => {
-        (0, kp.L)(!1), !1 !== op && "notificationTornDown" !== gp && (0, kp.H)("new_player_deal.close", (0, Gp.e)(pp.arm, "popup"))
+      }).getResult().then((bY => {
+        (0, dY.E)(!1), !1 !== QY && "notificationTornDown" !== bY && (0, dY.B)("new_player_deal.close", (0, tY.e)(YY.arm, "popup"))
       }))
     }
-    const Qp = 2500,
-      Ep = 6e4;
-    const hp = 500,
-      tp = 6e4;
+    const nY = 2500,
+      MY = 6e4;
+    const aY = 500,
+      XY = 6e4;
 
-    function ep(pp) {
-      const op = Date.now() + tp;
-      return new Promise((gp => {
-        const Zp = () => {
-          pp() ? (0, yp.g)() || vp.NotificationProvider.hasPopup() || (0, Ap.k)() || (0, kp.u)() || (0, qp.v)() ? Date.now() > op ? gp(!1) : setTimeout(Zp, hp) : gp(!0) : gp(!1)
+    function TY(YY) {
+      const QY = Date.now() + XY;
+      return new Promise((bY => {
+        const lY = () => {
+          YY() ? (0, jY.f)() || AY.NotificationProvider.hasPopup() || (0, rY.l)() || (0, dY.q)() || (0, oY.x)() ? Date.now() > QY ? bY(!1) : setTimeout(lY, aY) : bY(!0) : bY(!1)
         };
-        Zp()
+        lY()
       }))
     }
-    const fp = "newPlayerDealPointerDeferred_";
-    let Kp = !1,
-      Np = null;
+    const RY = "newPlayerDealPointerDeferred_";
+    let SY = !1,
+      JY = null;
 
-    function po(pp, op) {
-      var gp;
-      return (null === (gp = Np) || void 0 === gp ? void 0 : gp.accountId) === op && Np.shownCount === pp.shownCount
+    function kY(YY, QY) {
+      var bY;
+      return (null === (bY = JY) || void 0 === bY ? void 0 : bY.accountId) === QY && JY.shownCount === YY.shownCount
     }
 
-    function oo(pp, op, gp) {
-      return !!po(op, gp) && (Np = null, (0, kp.A)(gp), xp(pp), !0)
+    function YQ(YY, QY, bY) {
+      return !!kY(QY, bY) && (JY = null, (0, dY.t)(bY), sY(YY), !0)
     }
-    async function go(pp, op, gp, Zp) {
-      if (Kp) return !1;
-      let Tp;
-      Kp = !0;
+    async function QQ(YY, QY, bY, lY) {
+      if (SY) return !1;
+      let HY;
+      SY = !0;
       try {
-        Tp = await async function(pp) {
+        HY = await async function(YY) {
           const {
-            newPlayerDeal: op,
-            counted: gp
-          } = await (0, Vp.postJsonWithMetricsCookiesAndJsonResponse)(`${dp.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: pp
+            newPlayerDeal: QY,
+            counted: bY
+          } = await (0, GY.postJsonWithMetricsCookiesAndJsonResponse)(`${DY.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: YY
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: op,
-            counted: !0 === gp
+            newPlayerDeal: QY,
+            counted: !0 === bY
           }
-        }(op.shownCount)
-      } catch (zp) {
-        return console.error("New player deal: counting a showing of its popup failed", zp), !1
+        }(QY.shownCount)
+      } catch (vY) {
+        return console.error("New player deal: counting a showing of its popup failed", vY), !1
       } finally {
-        Kp = !1
+        SY = !1
       }
-      return (0, kp.P)(gp, Tp.newPlayerDeal), Tp.counted && null !== Tp.newPlayerDeal && (Np = {
-        accountId: Zp,
-        shownCount: Tp.newPlayerDeal.shownCount
-      }, "landingPage" === jp.b.get("gameState") && oo(pp, Tp.newPlayerDeal, Zp)), !0
+      return (0, dY.I)(bY, HY.newPlayerDeal), HY.counted && null !== HY.newPlayerDeal && (JY = {
+        accountId: lY,
+        shownCount: HY.newPlayerDeal.shownCount
+      }, "landingPage" === CY.d.get("gameState") && YQ(YY, HY.newPlayerDeal, lY)), !0
     }
-    let Zo = null;
+    let bQ = null;
 
-    function To(pp, op, gp, Tp, zp) {
-      var Op;
+    function lQ(YY, QY, bY, HY, vY) {
+      var qY;
       const {
-        gameState: Dp
-      } = (0, jp.m)(["gameState"]), bp = "landingPage" === Dp, {
-        pointing: qp
-      } = (0, Fp.l)(), Cp = (0, Zp.useRef)(qp);
-      Cp.current = qp;
-      const ip = (0, Zp.useRef)(pp);
-      ip.current = pp;
-      const Up = (0, Zp.useRef)(op);
-      Up.current = op;
-      const dp = (0, Zp.useRef)(gp);
-      dp.current = gp;
-      const [Vp, vp] = (0, Zp.useState)(null), Ap = (0, Zp.useRef)(0), yp = (0, Zp.useRef)(0), sp = (0, Zp.useRef)(!1), Jp = (0, Zp.useCallback)((pp => {
-        "open" === function(pp) {
-          const op = pp ? (0, Rp.getVisitSessionId)() : (0, Rp.peekVisitSessionId)(),
-            gp = null !== op && op === Zo ? "return" : "open";
-          return Zo = op, gp
-        }(pp) && (sp.current = !0), Ap.current++, vp({
-          seq: Ap.current,
-          kind: sp.current ? "open" : "return"
+        gameState: BY
+      } = (0, CY.o)(["gameState"]), fY = "landingPage" === BY, {
+        pointing: oY
+      } = (0, PY.g)(), FY = (0, lY.useRef)(oY);
+      FY.current = oY;
+      const xY = (0, lY.useRef)(YY);
+      xY.current = YY;
+      const KY = (0, lY.useRef)(QY);
+      KY.current = QY;
+      const DY = (0, lY.useRef)(bY);
+      DY.current = bY;
+      const [GY, AY] = (0, lY.useState)(null), rY = (0, lY.useRef)(0), jY = (0, lY.useRef)(0), cY = (0, lY.useRef)(!1), hY = (0, lY.useCallback)((YY => {
+        "open" === function(YY) {
+          const QY = YY ? (0, mY.getVisitSessionId)() : (0, mY.peekVisitSessionId)(),
+            bY = null !== QY && QY === bQ ? "return" : "open";
+          return bQ = QY, bY
+        }(YY) && (cY.current = !0), rY.current++, AY({
+          seq: rY.current,
+          kind: cY.current ? "open" : "return"
         })
       }), []);
-      (0, Zp.useEffect)((() => {
-        if (!bp) return void vp(null);
-        Jp(!0);
-        const pp = () => {
-          "visible" === document.visibilityState && Jp(!0)
+      (0, lY.useEffect)((() => {
+        if (!fY) return void AY(null);
+        hY(!0);
+        const YY = () => {
+          "visible" === document.visibilityState && hY(!0)
         };
-        return document.addEventListener("visibilitychange", pp), () => {
-          document.removeEventListener("visibilitychange", pp)
+        return document.addEventListener("visibilitychange", YY), () => {
+          document.removeEventListener("visibilitychange", YY)
         }
-      }), [bp, Jp]);
-      const Lp = null !== (Op = null === pp || void 0 === pp ? void 0 : pp.endsAt) && void 0 !== Op ? Op : null;
-      (0, Zp.useEffect)((() => {
-        if (!bp || null === Lp) return;
-        const pp = ap(Lp) - Date.now();
-        if (pp <= 0 || pp > rp.d) return;
-        const op = setTimeout((() => {
-          Jp(!1)
-        }), pp);
+      }), [fY, hY]);
+      const wY = null !== (qY = null === YY || void 0 === YY ? void 0 : YY.endsAt) && void 0 !== qY ? qY : null;
+      (0, lY.useEffect)((() => {
+        if (!fY || null === wY) return;
+        const YY = VY(wY) - Date.now();
+        if (YY <= 0 || YY > eY.b) return;
+        const QY = setTimeout((() => {
+          hY(!1)
+        }), YY);
         return () => {
-          clearTimeout(op)
+          clearTimeout(QY)
         }
-      }), [bp, Lp, Jp]);
-      const kp = null !== pp && null !== Tp && null === zp;
-      (0, Zp.useEffect)((() => {
-        if (null === Vp || !kp || yp.current >= Vp.seq) return;
-        const pp = () => Ap.current === Vp.seq && "landingPage" === jp.b.get("gameState"),
-          op = setTimeout((() => {
-            const op = ip.current,
-              gp = Up.current;
-            if (null === op || null === gp || !pp()) return;
-            yp.current = Vp.seq;
-            const Zp = Date.now(),
-              zp = po(gp, Tp);
-            if (!(zp || Ip(gp, {
-                arrival: Vp.kind,
-                now: Zp,
-                endsAt: op.endsAt,
-                playedOnDevice: Sp.j.getItem(lp.Hb) > 0
-              }))) return void(sp.current = !1);
-            const Op = Bp(gp, Zp, op.endsAt);
-            ep(pp).then((async pp => {
-              const op = ip.current;
-              pp && null !== op && Up.current === gp && (!Cp.current || Op || function(pp, op) {
-                return Sp.j.getItem(fp + pp) === op
-              }(Tp, gp.shownCount) ? zp ? oo(op, gp, Tp) && (sp.current = !1) : await go(op, gp, dp.current, Tp) && (sp.current = !1) : function(pp, op) {
-                Sp.j.setItem(fp + pp, op)
-              }(Tp, gp.shownCount))
+      }), [fY, wY, hY]);
+      const dY = null !== YY && null !== HY && null === vY;
+      (0, lY.useEffect)((() => {
+        if (null === GY || !dY || jY.current >= GY.seq) return;
+        const YY = () => rY.current === GY.seq && "landingPage" === CY.d.get("gameState"),
+          QY = setTimeout((() => {
+            const QY = xY.current,
+              bY = KY.current;
+            if (null === QY || null === bY || !YY()) return;
+            jY.current = GY.seq;
+            const lY = Date.now(),
+              vY = kY(bY, HY);
+            if (!(vY || pY(bY, {
+                arrival: GY.kind,
+                now: lY,
+                endsAt: QY.endsAt,
+                playedOnDevice: LY.k.getItem(ZY.Sb) > 0
+              }))) return void(cY.current = !1);
+            const qY = yY(bY, lY, QY.endsAt);
+            TY(YY).then((async YY => {
+              const QY = xY.current;
+              YY && null !== QY && KY.current === bY && (!FY.current || qY || function(YY, QY) {
+                return LY.k.getItem(RY + YY) === QY
+              }(HY, bY.shownCount) ? vY ? YQ(QY, bY, HY) && (cY.current = !1) : await QQ(QY, bY, DY.current, HY) && (cY.current = !1) : function(YY, QY) {
+                LY.k.setItem(RY + YY, QY)
+              }(HY, bY.shownCount))
             }))
-          }), Qp);
+          }), nY);
         return () => {
-          clearTimeout(op)
+          clearTimeout(QY)
         }
-      }), [Vp, kp, Tp])
+      }), [GY, dY, HY])
     }
 
-    function zo() {
+    function HQ() {
       const {
-        userContext: pp
-      } = (0, Jp.d)(), op = (0, Cp.usePurchasesAllowed)(), [gp, zp] = (0, Zp.useState)(Mp.k);
-      (0, Zp.useEffect)((() => (zp((0, Mp.k)()), (0, Mp.m)(zp))), []);
-      const Op = (0, kp.c)(pp);
-      ! function(pp, op, gp) {
-        const [zp, Op] = (0, Zp.useState)(0);
-        (0, Zp.useEffect)((() => {
-          if (!op || null === pp) return;
-          if (null !== gp) return void(0, kp.J)(pp, (0, Mp.g)());
-          if (null !== (0, kp.g)(pp)) return;
-          let Zp, zp = !1;
-          return (0, Up.getBillingClient)().getOfferings(Tp).then((op => {
+        userContext: YY
+      } = (0, hY.c)(), QY = (0, FY.usePurchasesAllowed)(), [bY, vY] = (0, lY.useState)(gY.n);
+      (0, lY.useEffect)((() => (vY((0, gY.n)()), (0, gY.q)(vY))), []);
+      const qY = (0, dY.b)(YY);
+      ! function(YY, QY, bY) {
+        const [vY, qY] = (0, lY.useState)(0);
+        (0, lY.useEffect)((() => {
+          if (!QY || null === YY) return;
+          if (null !== bY) return void(0, dY.C)(YY, (0, gY.g)());
+          if (null !== (0, dY.f)(YY)) return;
+          let lY, vY = !1;
+          return (0, KY.getBillingClient)().getOfferings(HY).then((QY => {
             let {
-              offering: gp
-            } = op;
-            (0, kp.J)(pp, null === gp ? [] : gp.packages.filter(ip.isPricedPackage))
-          }), (pp => {
-            console.error("New player deal: loading its prices failed", pp), zp || (Zp = setTimeout((() => {
-              Op((pp => pp + 1))
-            }), Ep))
+              offering: bY
+            } = QY;
+            (0, dY.C)(YY, null === bY ? [] : bY.packages.filter(xY.isPricedPackage))
+          }), (YY => {
+            console.error("New player deal: loading its prices failed", YY), vY || (lY = setTimeout((() => {
+              qY((YY => YY + 1))
+            }), MY))
           })), () => {
-            zp = !0, clearTimeout(Zp)
+            vY = !0, clearTimeout(lY)
           }
-        }), [pp, op, gp, zp])
-      }(Op, null !== (0, kp.k)(pp) && (op || null !== gp), gp);
-      const Dp = (0, kp.T)();
-      return To(Dp, (0, kp.k)(pp), pp, Op, gp),
+        }), [YY, QY, bY, vY])
+      }(qY, null !== (0, dY.j)(YY) && (QY || null !== bY), bY);
+      const BY = (0, dY.O)();
+      return lQ(BY, (0, dY.j)(YY), YY, qY, bY),
         function() {
           const {
-            userContext: pp
-          } = (0, Jp.d)(), {
-            gameState: op
-          } = (0, jp.m)(["gameState"]);
-          (0, Zp.useEffect)((() => {
-            if ("landingPage" !== op || !pp.isLoggedIn()) return;
-            const gp = (0, kp.f)(pp),
-              Zp = (0, sp.v)((pp => gp.includes(pp.item)));
-            null !== Zp && ((0, bp.reportAnalyticsClick)({
+            userContext: YY
+          } = (0, hY.c)(), {
+            gameState: QY
+          } = (0, CY.o)(["gameState"]);
+          (0, lY.useEffect)((() => {
+            if ("landingPage" !== QY || !YY.isLoggedIn()) return;
+            const bY = (0, dY.d)(YY),
+              lY = (0, cY.A)((YY => bY.includes(YY.item)));
+            null !== lY && ((0, fY.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: Zp.item
-            }), (0, sp.l)({
+              value: lY.item
+            }), (0, cY.o)({
               mode: "self",
               source: "loginResume",
-              highlight: Zp.item
+              highlight: lY.item
             }))
-          }), [pp, op])
+          }), [YY, QY])
         }(),
-        function(pp, op, gp) {
-          const Tp = (0, Zp.useRef)(null);
-          (0, Zp.useEffect)((() => {
-            if (null === gp || null === pp || null === op || Tp.current === gp) return;
-            Tp.current = gp;
-            const Zp = pp.packs[0].pack;
-            switch (gp.show) {
+        function(YY, QY, bY) {
+          const HY = (0, lY.useRef)(null);
+          (0, lY.useEffect)((() => {
+            if (null === bY || null === YY || null === QY || HY.current === bY) return;
+            HY.current = bY;
+            const lY = YY.packs[0].pack;
+            switch (bY.show) {
               case "popup":
-                (0, kp.A)(op), xp(pp);
+                (0, dY.t)(QY), sY(YY);
                 break;
               case "store":
-                (0, sp.l)({
+                (0, cY.o)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, sp.l)({
+                (0, cY.o)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: Zp.packageId
+                  highlight: lY.packageId
                 });
                 break;
               case "bought":
-                (0, sp.l)({
+                (0, cY.o)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, kp.y)(op), (0, wp.c)(Zp.gems);
+                }), (0, dY.r)(QY), (0, EY.e)(lY.gems);
                 break;
               case "gift":
-                (0, sp.l)({
+                (0, cY.o)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 });
                 break;
               case "notNew":
-                (0, Lp.g)()
+                (0, wY.e)()
             }
-          }), [gp, pp, op])
-        }(Dp, Op, gp), null
+          }), [bY, YY, QY])
+        }(BY, qY, bY), null
     }
   },
-  38427: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Cp,
-      e: () => Up
+  38555: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      f: () => KY
     });
-    gp(38435);
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(1521),
-      Dp = gp(1607),
-      ap = gp(1954),
-      Bp = gp(4537),
-      Ip = gp(1875),
-      lp = gp(4208),
-      bp = gp(4876),
-      jp = gp(3176),
-      qp = gp(1620);
+    bY(38557);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(1517),
+      BY = bY(1587),
+      VY = bY(1900),
+      yY = bY(4476),
+      pY = bY(1813),
+      ZY = bY(4120),
+      fY = bY(4815),
+      CY = bY(3067),
+      oY = bY(1418);
 
-    function Cp(pp) {
+    function FY(YY) {
       let {
-        endsAt: op,
-        className: gp,
-        children: Zp
-      } = pp;
-      return (0, qp.jsxs)(Dp.b, {
+        endsAt: QY,
+        className: bY,
+        children: lY
+      } = YY;
+      return (0, oY.jsxs)(BY.c, {
         level: 2,
         as: "span",
-        className: zp()("NewPlayerDealClock", gp),
-        children: [(0, qp.jsx)(Ip.e, {
+        className: vY()("NewPlayerDealClock", bY),
+        children: [(0, oY.jsx)(pY.e, {
           name: "hourglass"
-        }), (0, qp.jsx)(Bp.f, {
-          toTime: op
-        }), Zp]
+        }), (0, oY.jsx)(yY.g, {
+          toTime: QY
+        }), lY]
       })
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        offered: op,
-        needsLogin: gp,
-        busy: Zp,
-        highlight: Tp,
-        lit: Bp,
-        onBuy: Ip
-      } = pp;
+        offered: QY,
+        needsLogin: bY,
+        busy: lY,
+        highlight: HY,
+        lit: yY,
+        onBuy: pY
+      } = YY;
       const {
-        t: Cp
-      } = (0, Op.D)(), {
-        pack: ip
-      } = op, Up = (0, bp.h)(op.package), rp = Cp("newPlayerDeal:split", {
-        usual: ip.usualGems.toLocaleString(),
-        bonus: (ip.gems - ip.usualGems).toLocaleString()
+        t: FY
+      } = (0, qY.B)(), {
+        pack: xY
+      } = QY, KY = (0, fY.g)(QY.package), eY = FY("newPlayerDeal:split", {
+        usual: xY.usualGems.toLocaleString(),
+        bonus: (xY.gems - xY.usualGems).toLocaleString()
       });
-      return (0, qp.jsxs)(Dp.b, {
+      return (0, oY.jsxs)(BY.c, {
         level: 2,
-        className: zp()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: Tp
+        className: vY()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: HY
         }),
-        children: [(0, qp.jsxs)("div", {
+        children: [(0, oY.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [Bp && (0, qp.jsxs)("span", {
+          children: [yY && (0, oY.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, qp.jsx)("span", {
+            children: [(0, oY.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, qp.jsx)("i", {
+            }), (0, oY.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, qp.jsx)("i", {
+            }), (0, oY.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, qp.jsx)("i", {
+            }), (0, oY.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, qp.jsx)("img", {
-            src: jp.c[op.tier],
+          }), (0, oY.jsx)("img", {
+            src: CY.b[QY.tier],
             alt: "",
             draggable: !1
-          }), (0, qp.jsx)(Dp.b, {
+          }), (0, oY.jsx)(BY.c, {
             level: 3,
             as: "span",
             className: "NewPlayerDealTag",
-            children: Cp("newPlayerDeal:tag")
+            children: FY("newPlayerDeal:tag")
           })]
-        }), (0, qp.jsxs)("div", {
+        }), (0, oY.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, qp.jsx)(lp.b, {
+          children: [(0, oY.jsx)(ZY.c, {
             className: "NewPlayerDealPackAmount",
-            amount: ip.gems
-          }), Bp && (0, qp.jsx)(Dp.b, {
+            amount: xY.gems
+          }), yY && (0, oY.jsx)(BY.c, {
             level: 2,
             as: "span",
             className: "NewPlayerDealSplit",
-            children: rp
-          }), !Bp && (0, qp.jsx)("span", {
+            children: eY
+          }), !yY && (0, oY.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: rp
+            children: eY
           })]
-        }), (0, qp.jsx)(ap.m, {
+        }), (0, oY.jsx)(VY.n, {
           className: "NewPlayerDealBuy",
-          loading: Zp,
-          onClick: Ip,
-          ariaLabel: Cp("newPlayerDeal:buyLabel", {
-            amount: ip.gems.toLocaleString(),
-            price: Up
+          loading: lY,
+          onClick: pY,
+          ariaLabel: FY("newPlayerDeal:buyLabel", {
+            amount: xY.gems.toLocaleString(),
+            price: KY
           }),
-          children: Cp(gp ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: Up
+          children: FY(bY ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: KY
           })
         })]
       })
     }
 
-    function Up(pp) {
+    function KY(YY) {
       let {
-        view: op,
-        needsLogin: gp,
-        busy: Tp,
-        highlight: ap,
-        lit: Bp = !1,
-        limitBelow: Ip = !0,
-        onBuy: lp
-      } = pp;
+        view: QY,
+        needsLogin: bY,
+        busy: HY,
+        highlight: VY,
+        lit: yY = !1,
+        limitBelow: pY = !0,
+        onBuy: ZY
+      } = YY;
       const {
-        t: bp
-      } = (0, Op.D)();
-      return (0, qp.jsxs)("div", {
-        className: zp()("NewPlayerDealPacks", op.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [op.packs.map(((pp, op) => (0, qp.jsxs)(Zp.Fragment, {
-          children: [op > 0 && (0, qp.jsx)("div", {
+        t: fY
+      } = (0, qY.B)();
+      return (0, oY.jsxs)("div", {
+        className: vY()("NewPlayerDealPacks", QY.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [QY.packs.map(((YY, QY) => (0, oY.jsxs)(lY.Fragment, {
+          children: [QY > 0 && (0, oY.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, qp.jsx)("i", {})
-          }), (0, qp.jsx)(ip, {
-            offered: pp,
-            needsLogin: gp,
-            busy: Tp,
-            highlight: ap === pp.pack.packageId,
-            lit: Bp,
+            children: (0, oY.jsx)("i", {})
+          }), (0, oY.jsx)(xY, {
+            offered: YY,
+            needsLogin: bY,
+            busy: HY,
+            highlight: VY === YY.pack.packageId,
+            lit: yY,
             onBuy: () => {
-              lp(pp)
+              ZY(YY)
             }
           })]
-        }, pp.pack.packageId))), Ip && (0, qp.jsx)("div", {
+        }, YY.pack.packageId))), pY && (0, oY.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, qp.jsx)(Dp.b, {
+          children: (0, oY.jsx)(BY.c, {
             level: 2,
             as: "span",
             className: "NewPlayerDealLimit",
-            children: bp("newPlayerDeal:limit")
+            children: fY("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  38439: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Rp,
-      e: () => Ap
+  38565: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => mY,
+      i: () => rY
     });
-    gp(38435);
-    var Zp = gp(4596),
-      Tp = gp(1981),
-      zp = gp(4585),
-      Op = gp(4636),
-      Dp = gp(4681),
-      ap = gp(4615),
-      Bp = gp(1521),
-      Ip = gp(1840),
-      lp = gp(1437),
-      bp = gp(1954),
-      jp = gp(1875),
-      qp = gp(4208),
-      Cp = gp(4544),
-      ip = gp(4652),
-      Up = gp(4515),
-      rp = gp(4521),
-      dp = gp(4524),
-      Vp = gp(1620);
-    const vp = new Dp.e(ap.getBillingClient, ap.addPurchaseRecordListener);
+    bY(38557);
+    var lY = bY(4550),
+      HY = bY(1932),
+      vY = bY(4539),
+      qY = bY(4584),
+      BY = bY(4639),
+      VY = bY(4570),
+      yY = bY(1517),
+      pY = bY(1776),
+      ZY = bY(1440),
+      fY = bY(1900),
+      CY = bY(1813),
+      oY = bY(4120),
+      FY = bY(4492),
+      xY = bY(4608),
+      KY = bY(4460),
+      eY = bY(4462),
+      DY = bY(4466),
+      GY = bY(1418);
+    const AY = new BY.d(VY.getBillingClient, VY.addPurchaseRecordListener);
 
-    function Sp(pp, op) {
-      return (null === pp || !(0, Up.r)(pp)) && ((0, Tp.reportAnalyticsClick)({
+    function LY(YY, QY) {
+      return (null === YY || !(0, KY.p)(YY)) && ((0, HY.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${op.pack.packageId}`
-      }), null !== pp && (0, Up.y)(pp), (0, ip.u)() || Rp(op.pack.gems), !0)
+        value: `self:${QY.pack.packageId}`
+      }), null !== YY && (0, KY.r)(YY), (0, xY.r)() || mY(QY.pack.gems), !0)
     }
 
-    function Rp(pp) {
-      Ip.NotificationProvider.showCustomPopup({
-        body: op => (0, Vp.jsx)(Fp, {
-          gems: pp,
-          close: op
+    function mY(YY) {
+      pY.NotificationProvider.showCustomPopup({
+        body: QY => (0, GY.jsx)(PY, {
+          gems: YY,
+          close: QY
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function Fp(pp) {
+    function PY(YY) {
       let {
-        gems: op,
-        close: gp
-      } = pp;
+        gems: QY,
+        close: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Bp.D)();
-      return (0, Vp.jsxs)("div", {
+        t: lY
+      } = (0, yY.B)();
+      return (0, GY.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, Vp.jsxs)("div", {
+        children: [(0, GY.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, Vp.jsx)(jp.e, {
+          children: [(0, GY.jsx)(CY.e, {
             name: "circle-check"
-          }), (0, Vp.jsx)(qp.b, {
-            amount: op
-          }), (0, Vp.jsx)("span", {
-            children: Zp("newPlayerDeal:added")
+          }), (0, GY.jsx)(oY.c, {
+            amount: QY
+          }), (0, GY.jsx)("span", {
+            children: lY("newPlayerDeal:added")
           })]
-        }), (0, Vp.jsx)(bp.m, {
+        }), (0, GY.jsx)(fY.n, {
           className: "NewPlayerDealAddedOk",
-          onClick: gp,
-          children: Zp("general:ok")
+          onClick: bY,
+          children: lY("general:ok")
         })]
       })
     }
 
-    function Ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function rY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: gp
-      } = (0, lp.d)(), Tp = (pp, gp) => {
-        op(), (0, zp.d)(pp, gp, {
+        userContext: bY
+      } = (0, ZY.c)(), HY = (YY, bY) => {
+        QY(), (0, vY.c)(YY, bY, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: Dp,
-        notice: Bp,
-        buy: Ip
-      } = (0, Op.e)(Tp), bp = (0, ap.usePageBillingEligible)(gp), jp = (0, rp.k)(), qp = null === jp ? !bp : jp.guest && !gp.isLoggedIn();
+        purchaseUnderWay: BY,
+        notice: yY,
+        buy: pY
+      } = (0, qY.d)(HY), fY = (0, VY.usePageBillingEligible)(bY), CY = (0, eY.n)(), oY = null === CY ? !fY : CY.guest && !bY.isLoggedIn();
       return {
-        purchaseUnderWay: Dp,
-        notice: Bp,
-        needsLogin: qp,
-        buyPack: function(op, zp) {
-          (0, Up.H)("new_player_deal.buy", (0, dp.e)(op.arm, pp, zp.pack.packageId)), null === jp ? Ip(function(pp) {
+        purchaseUnderWay: BY,
+        notice: yY,
+        needsLogin: oY,
+        buyPack: function(QY, vY) {
+          (0, KY.B)("new_player_deal.buy", (0, DY.e)(QY.arm, YY, vY.pack.packageId)), null === CY ? pY(function(YY) {
             return {
-              sku: pp.pack.packageId,
-              tier: pp.tier,
-              amount: pp.pack.gems,
+              sku: YY.pack.packageId,
+              tier: YY.tier,
+              amount: YY.pack.gems,
               bonusPercent: 0,
-              package: pp.package
+              package: YY.package
             }
-          }(zp), null, "newPlayerDeal", {
+          }(vY), null, "newPlayerDeal", {
             followPending: !1
-          }).then((pp => {
-            ! function(pp, op, gp) {
-              const Tp = (0, Up.c)(op);
-              switch (pp.kind) {
+          }).then((YY => {
+            ! function(YY, QY, bY) {
+              const HY = (0, KY.b)(QY);
+              switch (YY.kind) {
                 case "completed":
-                  Sp(Tp, gp);
+                  LY(HY, bY);
                   break;
                 case "pending":
                 case "blocked":
-                  vp.followForPage(pp.intentId, (() => {
-                    Cp.premiumCurrencyWalletStore.refresh(), Sp(Tp, gp)
+                  AY.followForPage(YY.intentId, (() => {
+                    FY.premiumCurrencyWalletStore.refresh(), LY(HY, bY)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, Up.P)(op, null);
+                  (0, KY.I)(QY, null);
                   break;
                 case "failed":
-                  pp.errorKey === Zp.d.newPlayerDealUnavailable && (0, Up.P)(op, null)
+                  YY.errorKey === lY.c.newPlayerDealUnavailable && (0, KY.I)(QY, null)
               }
-            }(pp, gp, zp)
-          })) : qp ? Tp(zp.pack.packageId, null) : Sp((0, Up.c)(gp), zp) && (0, ip.u)() && (0, ip.D)({
-            amount: zp.pack.gems,
+            }(YY, bY, vY)
+          })) : oY ? HY(vY.pack.packageId, null) : LY((0, KY.b)(bY), vY) && (0, xY.r)() && (0, xY.y)({
+            amount: vY.pack.gems,
             bonus: 0,
             bonusTrack: null,
-            tier: zp.tier,
+            tier: vY.tier,
             key: null,
             heldInWallet: 0
           })
@@ -679,7 +679,7 @@ export const modules = {
       }
     }
   },
-  38435: () => {}
+  38557: () => {}
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

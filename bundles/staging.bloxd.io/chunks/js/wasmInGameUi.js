@@ -1,22 +1,22 @@
 export const id = 85;
 export const ids = [85];
 export const modules = {
-  41270: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      evaluateInGameUi: () => Tp
+  41488: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      evaluateInGameUi: () => HY
     });
-    const Zp = [() => gp(41279)];
-    async function Tp(pp) {
-      for (const gp of Zp) await pp(), gp();
-      await pp();
-      const op = gp(41281).d;
-      return await pp(), {
-        InGameUi: op,
-        LobbyLeaderboard: gp(41776).b,
-        JoinWaitPrewarm: gp(41789).d
+    const lY = [() => bY(41491)];
+    async function HY(YY) {
+      for (const bY of lY) await YY(), bY();
+      await YY();
+      const QY = bY(41500).e;
+      return await YY(), {
+        InGameUi: QY,
+        LobbyLeaderboard: bY(42030).c,
+        JoinWaitPrewarm: bY(42038).b
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

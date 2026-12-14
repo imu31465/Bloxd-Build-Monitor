@@ -344,24 +344,6 @@
   position: relative
 }
 
-.SettingsMenu .SettingsMenuRight .SettingsSections {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  isolation: isolate
-}
-
-.SettingsMenu .SettingsMenuRight .SettingsSections .SettingsSection {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  scroll-margin-top: 1rem
-}
-
-.SettingsMenu .SettingsMenuRight .SettingsSections .SettingsSectionPending {
-  min-height: 50vh
-}
-
 .SettingsMenu .SettingsMenuRight .SettingsMenuRightInner {
   box-sizing: border-box;
   display: flex;

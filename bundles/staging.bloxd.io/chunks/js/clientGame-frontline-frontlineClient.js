@@ -1,147 +1,147 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  41491: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ip,
-      f: () => rp,
-      h: () => jp,
-      k: () => Vp,
-      m: () => bp,
-      n: () => dp,
-      q: () => Up
+  41701: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => xY,
+      g: () => eY,
+      j: () => CY,
+      n: () => GY,
+      p: () => fY,
+      t: () => DY,
+      x: () => KY
     });
-    var Zp = gp(38201),
-      Tp = gp(4273),
-      zp = gp(4281),
-      Op = gp(11654),
-      Dp = gp(1946),
-      ap = gp(41109),
-      Bp = gp(64),
-      Ip = gp(79),
-      lp = gp(1620);
+    var lY = bY(38365),
+      HY = bY(4196),
+      vY = bY(4204),
+      qY = bY(11844),
+      BY = bY(1897),
+      VY = bY(41315),
+      yY = bY(64),
+      pY = bY(84),
+      ZY = bY(1418);
 
-    function bp() {
-      var pp;
-      return (0, Dp.h)(Tp.c, (0, Tp.C)()), (0, lp.jsx)(lp.Fragment, {
-        children: null === (pp = (0, Tp.C)()) || void 0 === pp ? void 0 : pp.content
+    function fY() {
+      var YY;
+      return (0, BY.f)(HY.g, (0, HY.I)()), (0, ZY.jsx)(ZY.Fragment, {
+        children: null === (YY = (0, HY.I)()) || void 0 === YY ? void 0 : YY.content
       })
     }
 
-    function jp(pp) {
-      var op;
+    function CY(YY) {
+      var QY;
       let {
-        show: gp
-      } = pp;
-      (0, Dp.h)(Tp.c, (0, Tp.C)());
-      const ap = null === (op = (0, Tp.C)()) || void 0 === op ? void 0 : op.menu;
-      return (0, Bp.useEffect)((() => {
-        var pp;
-        gp || (null === ap || void 0 === ap || null === (pp = ap.onClose) || void 0 === pp || pp.call(ap), (0, zp.p)())
-      }), [gp, ap]), (0, Bp.useEffect)((() => gp ? (0, Op.d)(zp.y, zp.g) : void 0), [gp]), (0, lp.jsx)(Zp.e, {
-        showing: gp,
+        show: bY
+      } = YY;
+      (0, BY.f)(HY.g, (0, HY.I)());
+      const VY = null === (QY = (0, HY.I)()) || void 0 === QY ? void 0 : QY.menu;
+      return (0, yY.useEffect)((() => {
+        var YY;
+        bY || (null === VY || void 0 === VY || null === (YY = VY.onClose) || void 0 === YY || YY.call(VY), (0, vY.l)())
+      }), [bY, VY]), (0, yY.useEffect)((() => bY ? (0, qY.f)(vY.v, vY.e) : void 0), [bY]), (0, ZY.jsx)(lY.b, {
+        showing: bY,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ap || void 0 === ap ? void 0 : ap.content
+        children: null === VY || void 0 === VY ? void 0 : VY.content
       })
     }
-    const qp = new Map;
+    const oY = new Map;
 
-    function Cp(pp) {
-      let op = qp.get(pp);
-      return op || (op = new ap.d, qp.set(pp, op)), op
+    function FY(YY) {
+      let QY = oY.get(YY);
+      return QY || (QY = new VY.e, oY.set(YY, QY)), QY
     }
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        placement: op = "bottom"
-      } = pp;
-      const gp = (0, Bp.useRef)(null);
-      return (0, Bp.useLayoutEffect)((() => Cp(op).claim(gp.current)), [op]), (0, lp.jsx)("div", {
-        ref: gp,
-        id: `clientGameHud-${op}`,
+        placement: QY = "bottom"
+      } = YY;
+      const bY = (0, yY.useRef)(null);
+      return (0, yY.useLayoutEffect)((() => FY(QY).claim(bY.current)), [QY]), (0, ZY.jsx)("div", {
+        ref: bY,
+        id: `clientGameHud-${QY}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Up(pp) {
-      return (0, ap.e)(Cp(pp))
+    function KY(YY) {
+      return (0, VY.h)(FY(YY))
     }
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        children: op,
-        placement: gp = "bottom"
-      } = pp;
-      const Zp = Up(gp);
-      return Zp ? (0, Ip.createPortal)(op, Zp) : null
+        children: QY,
+        placement: bY = "bottom"
+      } = YY;
+      const lY = KY(bY);
+      return lY ? (0, pY.createPortal)(QY, lY) : null
     }
-    const dp = new ap.d;
+    const DY = new VY.e;
 
-    function Vp() {
-      const pp = (0, ap.e)(dp);
-      return (0, lp.jsx)("div", {
+    function GY() {
+      const YY = (0, VY.h)(DY);
+      return (0, ZY.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === pp ? void 0 : {
-          "--top-hud-floor": `${pp}px`
+        style: null === YY ? void 0 : {
+          "--top-hud-floor": `${YY}px`
         },
-        children: (0, lp.jsx)(ip, {
+        children: (0, ZY.jsx)(xY, {
           placement: "topCentre"
         })
       })
     }
   },
-  41516: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op,
-      e: () => Tp,
-      i: () => zp
+  41727: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY,
+      e: () => HY,
+      f: () => vY
     });
-    var Zp = gp(64);
+    var lY = bY(64);
 
-    function Tp(pp) {
-      return Dp(pp, ap)
+    function HY(YY) {
+      return BY(YY, VY)
     }
 
-    function zp(pp) {
-      return Dp(pp, Bp)
+    function vY(YY) {
+      return BY(YY, yY)
     }
 
-    function Op(pp) {
-      return `${Math.floor(pp/60)}:${String(pp%60).padStart(2,"0")}`
+    function qY(YY) {
+      return `${Math.floor(YY/60)}:${String(YY%60).padStart(2,"0")}`
     }
 
-    function Dp(pp, op) {
-      const [, gp] = (0, Zp.useState)(null);
-      return (0, Zp.useEffect)((() => {
-        if (0 === pp) return;
-        const Zp = window.setInterval((() => {
-          const Zp = op(pp);
-          gp((op => (null === op || void 0 === op ? void 0 : op.endsAt) === pp && op.value === Zp ? op : {
-            endsAt: pp,
-            value: Zp
+    function BY(YY, QY) {
+      const [, bY] = (0, lY.useState)(null);
+      return (0, lY.useEffect)((() => {
+        if (0 === YY) return;
+        const lY = window.setInterval((() => {
+          const lY = QY(YY);
+          bY((QY => (null === QY || void 0 === QY ? void 0 : QY.endsAt) === YY && QY.value === lY ? QY : {
+            endsAt: YY,
+            value: lY
           }))
         }), 250);
         return () => {
-          window.clearInterval(Zp)
+          window.clearInterval(lY)
         }
-      }), [pp, op]), op(pp)
+      }), [YY, QY]), QY(YY)
     }
 
-    function ap(pp) {
-      return (pp - performance.now()) / 1e3
+    function VY(YY) {
+      return (YY - performance.now()) / 1e3
     }
 
-    function Bp(pp) {
-      return Math.max(0, Math.ceil(ap(pp)))
+    function yY(YY) {
+      return Math.max(0, Math.ceil(VY(YY)))
     }
   },
-  41550: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
+  41759: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    const Zp = [{
+    const lY = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -158,152 +158,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function Tp(pp, op, gp) {
-      const Tp = Math.abs(pp - op),
-        zp = Date.now() - gp;
-      for (const Op of Zp)
-        if (pp < Op.maxDist) return Tp >= Op.hardUpdateDist || zp > Op.timeBetweenSoftChecks && Tp >= Op.softUpdateDist;
+    function HY(YY, QY, bY) {
+      const HY = Math.abs(YY - QY),
+        vY = Date.now() - bY;
+      for (const qY of lY)
+        if (YY < qY.maxDist) return HY >= qY.hardUpdateDist || vY > qY.timeBetweenSoftChecks && HY >= qY.softUpdateDist;
       return !1
     }
   },
-  11654: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp,
-      d: () => Tp
+  11844: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY,
+      f: () => HY
     });
-    let Zp = null;
-    const Tp = function(pp) {
-        const op = {
-          cycle: pp,
+    let lY = null;
+    const HY = function(YY) {
+        const QY = {
+          cycle: YY,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Zp = op, () => {
-          Zp === op && (Zp = null)
+        return lY = QY, () => {
+          lY === QY && (lY = null)
         }
       },
-      zp = () => {
-        var pp;
-        return null !== (pp = Zp) && void 0 !== pp && pp.canCycle() ? Zp.cycle : null
+      vY = () => {
+        var YY;
+        return null !== (YY = lY) && void 0 !== YY && YY.canCycle() ? lY.cycle : null
       }
   },
-  65671: (pp, op, gp) => {
-    function Zp(pp, op, gp) {
-      var Zp;
+  65978: (YY, QY, bY) => {
+    function lY(YY, QY, bY) {
+      var lY;
       const {
-        width: Tp,
-        height: zp
-      } = gp, Op = null !== (Zp = pp.text) && void 0 !== Zp ? Zp : pp, Dp = (Op.x / 100 - .5) * Tp, ap = (Op.y / 100 - .5) * zp, Bp = Tp / 2 - op.x;
-      if (null !== pp.text && Math.abs(Dp) <= Bp && ap >= op.top - zp / 2 && ap <= zp / 2 - op.bottom) return {
-        x: Op.x,
-        y: Op.y
+        width: HY,
+        height: vY
+      } = bY, qY = null !== (lY = YY.text) && void 0 !== lY ? lY : YY, BY = (qY.x / 100 - .5) * HY, VY = (qY.y / 100 - .5) * vY, yY = HY / 2 - QY.x;
+      if (null !== YY.text && Math.abs(BY) <= yY && VY >= QY.top - vY / 2 && VY <= vY / 2 - QY.bottom) return {
+        x: qY.x,
+        y: qY.y
       };
-      const Ip = Math.min(0 === Dp ? 1 / 0 : Bp / Math.abs(Dp), ap > 0 ? (zp / 2 - op.bottom) / ap : ap < 0 ? (op.top - zp / 2) / ap : 1 / 0);
-      return !Number.isFinite(Ip) || Ip < 0 ? {
+      const pY = Math.min(0 === BY ? 1 / 0 : yY / Math.abs(BY), VY > 0 ? (vY / 2 - QY.bottom) / VY : VY < 0 ? (QY.top - vY / 2) / VY : 1 / 0);
+      return !Number.isFinite(pY) || pY < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + Dp * Ip / Tp * 100,
-        y: 50 + ap * Ip / zp * 100
+        x: 50 + BY * pY / HY * 100,
+        y: 50 + VY * pY / vY * 100
       }
     }
-    gp.d(op, {
-      b: () => Zp
+    bY.d(QY, {
+      e: () => lY
     })
   },
-  65367: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp
+  65649: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    const Zp = 1e3;
+    const lY = 1e3;
 
-    function Tp(pp, op) {
-      const gp = performance.now() + pp;
-      return 0 !== op && Math.abs(gp - op) < Zp ? op : gp
+    function HY(YY, QY) {
+      const bY = performance.now() + YY;
+      return 0 !== QY && Math.abs(bY - QY) < lY ? QY : bY
     }
   },
-  65666: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => ap
+  65973: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => VY
     });
-    var Zp = gp(41550),
-      Tp = gp(1521),
-      zp = gp(1574),
-      Op = gp(65455),
-      Dp = gp(65671);
-    class ap {
-      constructor(pp, op) {
-        var gp;
-        this.classes = pp, this.distanceKey = op, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var lY = bY(41759),
+      HY = bY(1517),
+      vY = bY(1561),
+      qY = bY(65734),
+      BY = bY(65978);
+    class VY {
+      constructor(YY, QY) {
+        var bY;
+        this.classes = YY, this.distanceKey = QY, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.Eb = !1, this.rV = () => {
+        }, this.render = null, this.Sf = !1, this.WK = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.rV), null === (gp = window.visualViewport) || void 0 === gp || gp.addEventListener("resize", this.rV)
+        }, window.addEventListener("resize", this.WK), null === (bY = window.visualViewport) || void 0 === bY || bY.addEventListener("resize", this.WK)
       }
-      bindMarker(pp) {
-        const op = this.refs.get(pp);
-        if (op) return op;
-        const gp = op => {
-          var Zp;
-          null === (Zp = this.markers.get(pp)) || void 0 === Zp || Zp.stopObserving(), this.markers.delete(pp), op && !this.Eb ? (this.markers.set(pp, this.mount(op)), this.refs.set(pp, gp)) : this.refs.delete(pp)
+      bindMarker(YY) {
+        const QY = this.refs.get(YY);
+        if (QY) return QY;
+        const bY = QY => {
+          var lY;
+          null === (lY = this.markers.get(YY)) || void 0 === lY || lY.stopObserving(), this.markers.delete(YY), QY && !this.Sf ? (this.markers.set(YY, this.mount(QY)), this.refs.set(YY, bY)) : this.refs.delete(YY)
         };
-        return this.refs.set(pp, gp), gp
+        return this.refs.set(YY, bY), bY
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(pp) {
-        this.render = pp
+      setRender(YY) {
+        this.render = YY
       }
-      update(pp, op, gp, Zp, Tp) {
-        const zp = this.markers.get(pp);
-        zp && (zp.target ??= [0, 0, 0], zp.target[0] = op, zp.target[1] = gp, zp.target[2] = Zp, this.place(zp), this.qp(zp, Tp && Math.hypot(op - Tp[0], gp - Tp[1], Zp - Tp[2])))
+      update(YY, QY, bY, lY, HY) {
+        const vY = this.markers.get(YY);
+        vY && (vY.target ??= [0, 0, 0], vY.target[0] = QY, vY.target[1] = bY, vY.target[2] = lY, this.place(vY), this.CY(vY, HY && Math.hypot(QY - HY[0], bY - HY[1], lY - HY[2])))
       }
-      toggleClass(pp, op, gp) {
-        var Zp;
-        null === (Zp = this.markers.get(pp)) || void 0 === Zp || Zp.root.classList.toggle(op, gp)
+      toggleClass(YY, QY, bY) {
+        var lY;
+        null === (lY = this.markers.get(YY)) || void 0 === lY || lY.root.classList.toggle(QY, bY)
       }
       dispose() {
-        var pp;
-        this.Eb = !0, window.removeEventListener("resize", this.rV), null === (pp = window.visualViewport) || void 0 === pp || pp.removeEventListener("resize", this.rV);
-        for (const op of this.markers.values()) op.stopObserving();
+        var YY;
+        this.Sf = !0, window.removeEventListener("resize", this.WK), null === (YY = window.visualViewport) || void 0 === YY || YY.removeEventListener("resize", this.WK);
+        for (const QY of this.markers.values()) QY.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(pp) {
+      place(YY) {
         const {
-          render: op,
-          viewport: gp
+          render: QY,
+          viewport: bY
         } = this;
-        if (!op || !pp.target) return;
-        const Zp = (50 - op.screenBandPct.y) / 100 * gp.height,
-          Tp = {
-            x: pp.halfSize.width + 8,
-            top: pp.halfSize.height + 8,
-            bottom: pp.halfSize.height + pp.labelsBelow + Zp
+        if (!QY || !YY.target) return;
+        const lY = (50 - QY.screenBandPct.y) / 100 * bY.height,
+          HY = {
+            x: YY.halfSize.width + 8,
+            top: YY.halfSize.height + 8,
+            bottom: YY.halfSize.height + YY.labelsBelow + lY
           },
-          zp = op.projectWorldPosToViewport(pp.target),
-          ap = null !== zp && void 0 !== zp ? zp : op.projectWorldPosToScreenPos(pp.target),
-          Bp = (0, Dp.b)({
-            x: ap.x,
-            y: ap.y,
-            text: zp
-          }, Tp, gp);
-        (0, Op.c)(pp.root, Math.round(100 * Bp.x) / 100, Math.round(100 * Bp.y) / 100)
+          vY = QY.projectWorldPosToViewport(YY.target),
+          VY = null !== vY && void 0 !== vY ? vY : QY.projectWorldPosToScreenPos(YY.target),
+          yY = (0, BY.e)({
+            x: VY.x,
+            y: VY.y,
+            text: vY
+          }, HY, bY);
+        (0, qY.e)(YY.root, Math.round(100 * yY.x) / 100, Math.round(100 * yY.y) / 100)
       }
-      qp(pp, op) {
-        if (null === op) return void(null !== pp.metres && (pp.metres = null, pp.distance.textContent = ""));
-        const gp = Date.now();
-        (null === pp.metres || (0, Zp.b)(op, pp.metres, pp.metresShownAt)) && (pp.metres = Math.round(op), pp.metresShownAt = gp, pp.distance.textContent = (0, Tp.y)(zp.f.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(pp.metres)
+      CY(YY, QY) {
+        if (null === QY) return void(null !== YY.metres && (YY.metres = null, YY.distance.textContent = ""));
+        const bY = Date.now();
+        (null === YY.metres || (0, lY.d)(QY, YY.metres, YY.metresShownAt)) && (YY.metres = Math.round(QY), YY.metresShownAt = bY, YY.distance.textContent = (0, HY.w)(vY.g.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(YY.metres)
         }))
       }
-      mount(pp) {
-        const op = {
-            root: pp,
-            distance: pp.querySelector(`.${this.classes.distance}`),
+      mount(YY) {
+        const QY = {
+            root: YY,
+            distance: YY.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -314,36 +314,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          gp = pp.querySelector(`.${this.classes.labels}`),
-          Zp = new ResizeObserver((() => {
-            op.halfSize = {
-              width: Math.max(pp.offsetWidth, gp.offsetWidth) / 2,
-              height: pp.offsetHeight / 2
-            }, op.labelsBelow = gp.offsetTop + gp.offsetHeight - pp.offsetHeight, this.place(op)
+          bY = YY.querySelector(`.${this.classes.labels}`),
+          lY = new ResizeObserver((() => {
+            QY.halfSize = {
+              width: Math.max(YY.offsetWidth, bY.offsetWidth) / 2,
+              height: YY.offsetHeight / 2
+            }, QY.labelsBelow = bY.offsetTop + bY.offsetHeight - YY.offsetHeight, this.place(QY)
           }));
-        return Zp.observe(pp, {
+        return lY.observe(YY, {
           box: "border-box"
-        }), Zp.observe(gp, {
+        }), lY.observe(bY, {
           box: "border-box"
-        }), op.stopObserving = () => {
-          Zp.disconnect()
-        }, op
+        }), QY.stopObserving = () => {
+          lY.disconnect()
+        }, QY
       }
     }
   },
-  65651: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Io
+  65960: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => yQ
     });
-    const Zp = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var Tp = gp(64),
-      zp = gp(4273),
-      Op = gp(65659),
-      Dp = gp(42061),
-      ap = gp(41531),
-      Bp = gp(2348),
-      Ip = gp(20);
-    const lp = {
+    const lY = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var HY = bY(64),
+      vY = bY(4196),
+      qY = bY(65966),
+      BY = bY(42321),
+      VY = bY(41737),
+      yY = bY(2297),
+      pY = bY(18);
+    const ZY = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -369,187 +369,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const bp = 32;
+    const fY = 32;
 
-    function jp(pp, op, gp, Zp) {
+    function CY(YY, QY, bY, lY) {
       return {
         tag: "line",
         attrs: {
-          x1: pp,
-          y1: op,
-          x2: gp,
-          y2: Zp,
+          x1: YY,
+          y1: QY,
+          x2: bY,
+          y2: lY,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function qp(pp) {
+    function oY(YY) {
       return {
         tag: "circle",
         attrs: {
-          cx: bp,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bp,
-          r: pp,
+          cx: fY,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fY,
+          r: YY,
           class: "Fill"
         }
       }
     }
 
-    function Cp(pp, op) {
+    function FY(YY, QY) {
       return {
         tag: "path",
         attrs: {
-          d: pp,
-          "stroke-width": op
+          d: YY,
+          "stroke-width": QY
         }
       }
     }
 
-    function ip(pp, op, gp) {
+    function xY(YY, QY, bY) {
       return {
         tag: "circle",
         attrs: {
-          cx: bp,
-          cy: bp,
-          r: pp,
-          "stroke-width": op,
-          class: gp
+          cx: fY,
+          cy: fY,
+          r: YY,
+          "stroke-width": QY,
+          class: bY
         }
       }
     }
 
-    function Up(pp, op, gp) {
+    function KY(YY, QY, bY) {
       return {
         tag: "text",
         attrs: {
-          x: pp,
-          y: op,
+          x: YY,
+          y: QY,
           class: "Fill Label"
         },
-        text: gp
+        text: bY
       }
     }
-    const rp = {
-      pistol: pp => [jp(bp, bp - pp - 5, bp, bp - pp), jp(bp - pp - 5, bp, bp - pp, bp), jp(bp + pp, bp, bp + pp + 5, bp), qp(1.4)],
-      rifle: pp => [jp(bp, bp - pp - 8, bp, bp - pp), jp(bp, bp + pp, bp, bp + pp + 8), jp(bp - pp - 8, bp, bp - pp, bp), jp(bp + pp, bp, bp + pp + 8, bp), qp(1)],
-      smg: pp => {
-        const op = Math.PI / 2,
-          gp = [];
-        for (let Op = 0; Op < 4; Op++) gp.push((Tp = Op * op + .35, zp = (Op + 1) * op - .35, Cp(`M${bp+(Zp=6+pp)*Math.cos(Tp)} ${bp+Zp*Math.sin(Tp)} A${Zp} ${Zp} 0 0 1 ${bp+Zp*Math.cos(zp)} ${bp+Zp*Math.sin(zp)}`, 2)));
-        var Zp, Tp, zp;
-        return [...gp, qp(1.4)]
+    const eY = {
+      pistol: YY => [CY(fY, fY - YY - 5, fY, fY - YY), CY(fY - YY - 5, fY, fY - YY, fY), CY(fY + YY, fY, fY + YY + 5, fY), oY(1.4)],
+      rifle: YY => [CY(fY, fY - YY - 8, fY, fY - YY), CY(fY, fY + YY, fY, fY + YY + 8), CY(fY - YY - 8, fY, fY - YY, fY), CY(fY + YY, fY, fY + YY + 8, fY), oY(1)],
+      smg: YY => {
+        const QY = Math.PI / 2,
+          bY = [];
+        for (let qY = 0; qY < 4; qY++) bY.push((HY = qY * QY + .35, vY = (qY + 1) * QY - .35, FY(`M${fY+(lY=6+YY)*Math.cos(HY)} ${fY+lY*Math.sin(HY)} A${lY} ${lY} 0 0 1 ${fY+lY*Math.cos(vY)} ${fY+lY*Math.sin(vY)}`, 2)));
+        var lY, HY, vY;
+        return [...bY, oY(1.4)]
       },
-      shotgun: pp => [ip(pp, 3, "Ring Outline"), ip(pp, 1.5, "Ring")],
-      marksman: pp => [Cp(`M${26-pp/2} ${39+pp/2} L32 33 L${38+pp/2} ${39+pp/2}`, 2), jp(14 - pp, bp, 24 - pp, bp, 1.5), jp(40 + pp, bp, 50 + pp, bp, 1.5), jp(14 - pp, 30, 14 - pp, 34, 1.5), jp(50 + pp, 30, 50 + pp, 34, 1.5)],
-      machineGun: pp => {
-        const op = 10 + pp,
-          gp = [];
-        for (const [Zp, Tp] of [
+      shotgun: YY => [xY(YY, 3, "Ring Outline"), xY(YY, 1.5, "Ring")],
+      marksman: YY => [FY(`M${26-YY/2} ${39+YY/2} L32 33 L${38+YY/2} ${39+YY/2}`, 2), CY(14 - YY, fY, 24 - YY, fY, 1.5), CY(40 + YY, fY, 50 + YY, fY, 1.5), CY(14 - YY, 30, 14 - YY, 34, 1.5), CY(50 + YY, 30, 50 + YY, 34, 1.5)],
+      machineGun: YY => {
+        const QY = 10 + YY,
+          bY = [];
+        for (const [lY, HY] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) gp.push(Cp(`M${bp+Zp*op} ${bp+Tp*(op-5)} L${bp+Zp*op} ${bp+Tp*op} L${bp+Zp*(op-5)} ${bp+Tp*op}`, 2));
-        return [...gp, jp(bp, 28, bp, 36, 1.5), jp(28, bp, 36, bp, 1.5)]
+          ]) bY.push(FY(`M${fY+lY*QY} ${fY+HY*(QY-5)} L${fY+lY*QY} ${fY+HY*QY} L${fY+lY*(QY-5)} ${fY+HY*QY}`, 2));
+        return [...bY, CY(fY, 28, fY, 36, 1.5), CY(28, fY, 36, fY, 1.5)]
       },
-      launcher: () => [jp(14, 30, 50, 30, 1.5), jp(bp, 24, bp, 52, 1.5), jp(28, 38, 36, 38, 1.5), jp(29, 44, 35, 44, 1.5), jp(30, 50, 34, 50, 1.5), Up(38, 40, "100"), Up(37, 46, "200"), qp(1.4, 30)],
-      melee: () => [Cp("M32 26 L38 32 L32 38 L26 32 Z", 1.5), qp(1.2)],
-      throwable: () => [qp(1.6)]
+      launcher: () => [CY(14, 30, 50, 30, 1.5), CY(fY, 24, fY, 52, 1.5), CY(28, 38, 36, 38, 1.5), CY(29, 44, 35, 44, 1.5), CY(30, 50, 34, 50, 1.5), KY(38, 40, "100"), KY(37, 46, "200"), oY(1.4, 30)],
+      melee: () => [FY("M32 26 L38 32 L32 38 L26 32 Z", 1.5), oY(1.2)],
+      throwable: () => [oY(1.6)]
     };
 
-    function dp(pp) {
+    function DY(YY) {
       let {
-        tag: op,
-        attrs: gp,
-        text: Zp
-      } = pp, Tp = `<${op}`;
-      for (const [zp, Op] of Object.entries(gp)) Tp += ` ${zp}="${Op}"`;
-      return void 0 === Zp ? `${Tp}/>` : `${Tp}>${Zp}</${op}>`
+        tag: QY,
+        attrs: bY,
+        text: lY
+      } = YY, HY = `<${QY}`;
+      for (const [vY, qY] of Object.entries(bY)) HY += ` ${vY}="${qY}"`;
+      return void 0 === lY ? `${HY}/>` : `${HY}>${lY}</${QY}>`
     }
-    class Vp {
-      constructor(pp, op) {
-        this.api = pp, this.localPlayerId = op, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = pp => {
-          this.element = pp, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, pp && !this.enabled && (pp.style.display = "none")
+    class GY {
+      constructor(YY, QY) {
+        this.api = YY, this.localPlayerId = QY, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = YY => {
+          this.element = YY, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, YY && !this.enabled && (YY.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, Bp.getRemInPx)()))
-        }, this.tokens = [Ip.e.subscribe("aimingOverlay", (pp => {
-          this.sniperOverlay = "sniper" === pp
-        })), Ip.e.subscribe("mouseState", (pp => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, yY.getRemInPx)()))
+        }, this.tokens = [pY.n.subscribe("aimingOverlay", (YY => {
+          this.sniperOverlay = "sniper" === YY
+        })), pY.n.subscribe("mouseState", (YY => {
           let {
-            isDown: op
-          } = pp;
-          this.mouseDown = op
+            isDown: QY
+          } = YY;
+          this.mouseDown = QY
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      dF(pp) {
-        pp !== this.enabled && (this.enabled = pp, this.drawnVisible = null, pp || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      sG(YY) {
+        YY !== this.enabled && (this.enabled = YY, this.drawnVisible = null, YY || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(pp, op) {
-        var gp, Zp;
+      frame(YY, QY) {
+        var bY, lY;
         if (!this.enabled) return;
         const {
-          api: Tp
-        } = this, zp = Tp.isAlive(this.localPlayerId) && null !== (gp = null === (Zp = Tp.xG(this.localPlayerId)) || void 0 === Zp ? void 0 : Zp.name) && void 0 !== gp ? gp : null, Op = (Dp = zp) && lp[Dp] || null;
-        var Dp;
-        if (this.setOwnsCrosshair(null !== Op), !this.element) return;
-        const ap = Tp.getHeldGunInaccuracy(),
-          Bp = null !== ap,
-          Ip = null !== Op && !this.sniperOverlay && Tp.isCrosshairShown();
-        if (Ip !== this.drawnVisible && (this.drawnVisible = Ip, this.element.style.display = Ip ? "block" : "none"), !Ip) return;
-        const bp = Bp ? function(pp) {
-            return "launcher" === pp || "melee" === pp || "throwable" === pp ? "none" : "shotgun" === pp ? "cone" : "offset"
-          }(Op) : "none",
-          jp = null !== ap && void 0 !== ap ? ap : 0;
-        "cone" === bp ? this.drawCone(Op, this.coneRadiusVh(jp, op) * this.gapPerVh, pp) : (this.coneDrawn = !1, this.draw(Op, "none" === bp ? 2 : this.offsetGap(jp)));
-        const qp = !Bp && this.mouseDown;
-        qp !== this.drawnPressed && (this.drawnPressed = qp, this.element.classList.toggle("Pressed", qp))
+          api: HY
+        } = this, vY = HY.isAlive(this.localPlayerId) && null !== (bY = null === (lY = HY.wR(this.localPlayerId)) || void 0 === lY ? void 0 : lY.name) && void 0 !== bY ? bY : null, qY = (BY = vY) && ZY[BY] || null;
+        var BY;
+        if (this.setOwnsCrosshair(null !== qY), !this.element) return;
+        const VY = HY.getHeldGunInaccuracy(),
+          yY = null !== VY,
+          pY = null !== qY && !this.sniperOverlay && HY.isCrosshairShown();
+        if (pY !== this.drawnVisible && (this.drawnVisible = pY, this.element.style.display = pY ? "block" : "none"), !pY) return;
+        const fY = yY ? function(YY) {
+            return "launcher" === YY || "melee" === YY || "throwable" === YY ? "none" : "shotgun" === YY ? "cone" : "offset"
+          }(qY) : "none",
+          CY = null !== VY && void 0 !== VY ? VY : 0;
+        "cone" === fY ? this.drawCone(qY, this.coneRadiusVh(CY, QY) * this.gapPerVh, YY) : (this.coneDrawn = !1, this.draw(qY, "none" === fY ? 2 : this.offsetGap(CY)));
+        const oY = !yY && this.mouseDown;
+        oY !== this.drawnPressed && (this.drawnPressed = oY, this.element.classList.toggle("Pressed", oY))
       }
       dispose() {
-        for (const pp of this.tokens) Ip.e.unsubscribe(pp);
+        for (const YY of this.tokens) pY.n.unsubscribe(YY);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(pp, op) {
-        var gp, Zp;
-        pp !== this.drawnFamily ? (this.drawnFamily = pp, this.drawnGap = op, this.element.innerHTML = function(pp, op) {
-          return `<svg viewBox="0 0 64 64">${rp[pp](op).map(dp).join("")}</svg>`
-        }(pp, op), this.shapes = Array.from(null !== (gp = null === (Zp = this.element.firstElementChild) || void 0 === Zp ? void 0 : Zp.children) && void 0 !== gp ? gp : [])) : op !== this.drawnGap && (this.drawnGap = op, function(pp, op, gp) {
-          const Zp = rp[op](gp);
-          for (let Tp = 0; Tp < Zp.length; Tp++)
-            for (const [op, gp] of Object.entries(Zp[Tp].attrs)) {
-              const Zp = String(gp);
-              pp[Tp].getAttribute(op) !== Zp && pp[Tp].setAttribute(op, Zp)
+      draw(YY, QY) {
+        var bY, lY;
+        YY !== this.drawnFamily ? (this.drawnFamily = YY, this.drawnGap = QY, this.element.innerHTML = function(YY, QY) {
+          return `<svg viewBox="0 0 64 64">${eY[YY](QY).map(DY).join("")}</svg>`
+        }(YY, QY), this.shapes = Array.from(null !== (bY = null === (lY = this.element.firstElementChild) || void 0 === lY ? void 0 : lY.children) && void 0 !== bY ? bY : [])) : QY !== this.drawnGap && (this.drawnGap = QY, function(YY, QY, bY) {
+          const lY = eY[QY](bY);
+          for (let HY = 0; HY < lY.length; HY++)
+            for (const [QY, bY] of Object.entries(lY[HY].attrs)) {
+              const lY = String(bY);
+              YY[HY].getAttribute(QY) !== lY && YY[HY].setAttribute(QY, lY)
             }
-        }(this.shapes, pp, op))
+        }(this.shapes, YY, QY))
       }
-      drawCone(pp, op, gp) {
-        pp === this.drawnFamily && this.coneDrawn ? this.shownRadius += (op - this.shownRadius) * (1 - Math.exp(-gp / 80)) : this.shownRadius = op, this.coneDrawn = !0, this.draw(pp, Math.round(4 * this.shownRadius) / 4)
+      drawCone(YY, QY, bY) {
+        YY === this.drawnFamily && this.coneDrawn ? this.shownRadius += (QY - this.shownRadius) * (1 - Math.exp(-bY / 80)) : this.shownRadius = QY, this.coneDrawn = !0, this.draw(YY, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(pp, op) {
-        if (!(op > 0)) return 1;
-        const gp = pp * Dp.e / 2;
-        return Math.max(50 * Math.tan(gp) / op, 1)
+      coneRadiusVh(YY, QY) {
+        if (!(QY > 0)) return 1;
+        const bY = YY * BY.h / 2;
+        return Math.max(50 * Math.tan(bY) / QY, 1)
       }
-      offsetGap(pp) {
-        const op = 2 + ((0, ap.h)(pp) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * op) / 2)
+      offsetGap(YY) {
+        const QY = 2 + ((0, VY.f)(YY) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * QY) / 2)
       }
-      setOwnsCrosshair(pp) {
-        pp !== this.ownsCrosshair && (this.ownsCrosshair = pp, document.body.classList.toggle("FrontlineCustomCrosshair", pp))
+      setOwnsCrosshair(YY) {
+        YY !== this.ownsCrosshair && (this.ownsCrosshair = YY, document.body.classList.toggle("FrontlineCustomCrosshair", YY))
       }
     }
-    var vp = gp(1396),
-      Sp = gp.n(vp),
-      Rp = gp(41491),
-      Fp = gp(38592),
-      Ap = gp(1521),
-      yp = gp(1946),
-      sp = gp(41516),
-      Jp = gp(65661),
-      Lp = gp(65367);
-    const kp = "frontlineHudChanged",
-      Mp = "frontlineScoreboardChanged";
-    class np {
+    var AY = bY(1391),
+      LY = bY.n(AY),
+      mY = bY(41701),
+      PY = bY(38720),
+      rY = bY(1517),
+      jY = bY(1897),
+      cY = bY(41727),
+      hY = bY(65971),
+      wY = bY(65649);
+    const dY = "frontlineHudChanged",
+      gY = "frontlineScoreboardChanged";
+    class zY {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -562,85 +562,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      yl(pp) {
-        this.wire = pp, Ip.e.Zl(kp, pp, !0)
+      eZ(YY) {
+        this.wire = YY, pY.n.Rp(dY, YY, !0)
       }
-      receiveScoreboard(pp) {
-        const op = "scoreboard" === pp[0] ? (0, Lp.c)(pp[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(YY) {
+        const QY = "scoreboard" === YY[0] ? (0, wY.e)(YY[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: pp,
-          endsAt: op
-        }, Ip.e.Zl(Mp, this.scoreboard, !0)
+          wire: YY,
+          endsAt: QY
+        }, pY.n.Rp(gY, this.scoreboard, !0)
       }
     }
-    var Xp = gp(1620);
-    const mp = {
+    var iY = bY(1418);
+    const uY = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function Wp(pp) {
+    function OY(YY) {
       let {
-        className: op,
-        point: gp
-      } = pp;
-      const [Zp, Tp, zp, Op, Dp, ap] = gp;
-      return (0, Xp.jsxs)("div", {
-        className: Sp()(op, `Owner-${Tp||"None"}`, `Leader-${Op||"None"}`, {
-          Contested: Dp,
-          Here: ap
+        className: QY,
+        point: bY
+      } = YY;
+      const [lY, HY, vY, qY, BY, VY] = bY;
+      return (0, iY.jsxs)("div", {
+        className: LY()(QY, `Owner-${HY||"None"}`, `Leader-${qY||"None"}`, {
+          Contested: BY,
+          Here: VY
         }),
-        children: [(0, Xp.jsx)("span", {
+        children: [(0, iY.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: Zp
-        }), (0, Xp.jsx)("i", {
+          children: lY
+        }), (0, iY.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${zp}%`
+            width: `${vY}%`
           }
         })]
       })
     }
-    const cp = (0, Tp.memo)((function(pp) {
+    const WY = (0, HY.memo)((function(YY) {
         let {
-          points: op,
-          markers: gp
-        } = pp;
+          points: QY,
+          markers: bY
+        } = YY;
         const {
-          t: Zp
-        } = (0, Ap.D)();
-        return op ? (0, Xp.jsx)("div", {
+          t: lY
+        } = (0, rY.B)();
+        return QY ? (0, iY.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: op.map((pp => {
-            const [op, , , , , , , Tp] = pp;
-            return (0, Xp.jsxs)("div", {
-              ref: gp.points.bindMarker(op),
+          children: QY.map((YY => {
+            const [QY, , , , , , , HY] = YY;
+            return (0, iY.jsxs)("div", {
+              ref: bY.points.bindMarker(QY),
               className: "FrontlinePointMarker",
-              children: [(0, Xp.jsx)(Wp, {
+              children: [(0, iY.jsx)(OY, {
                 className: "FrontlinePointMarkerTile",
-                point: pp
-              }), (0, Xp.jsxs)("div", {
+                point: YY
+              }), (0, iY.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [Tp && (0, Xp.jsx)("span", {
-                  className: Sp()("FrontlinePointMarkerHomeTurf", `Team-${Tp}`),
-                  children: Zp("frontlineHud:homeTurf", {
-                    team: Zp(mp[Tp])
+                children: [HY && (0, iY.jsx)("span", {
+                  className: LY()("FrontlinePointMarkerHomeTurf", `Team-${HY}`),
+                  children: lY("frontlineHud:homeTurf", {
+                    team: lY(uY[HY])
                   })
-                }), (0, Xp.jsx)("span", {
+                }), (0, iY.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, op)
+            }, QY)
           }))
         }) : null
       })),
-      Gp = {
+      tY = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      wp = {
+      EY = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -648,252 +648,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function Pp(pp) {
+    function UY(YY) {
       let {
-        hud: op,
-        crosshair: gp,
-        damage: Zp,
-        markers: Tp
-      } = pp;
-      const zp = (0, yp.h)(kp, op.getWire()),
-        Op = (0, yp.h)(Mp, op.getScoreboard());
-      return (0, Xp.jsxs)(Xp.Fragment, {
-        children: [(0, Xp.jsx)(Jp.c, {
-          controller: Zp
-        }), (0, Xp.jsx)(cp, {
-          points: "scoreboard" === Op.wire[0] ? Op.wire[6] : null,
-          markers: Tp
-        }), (0, Xp.jsx)(Yp, {
-          view: Op
-        }), (0, Xp.jsx)("div", {
+        hud: QY,
+        crosshair: bY,
+        damage: lY,
+        markers: HY
+      } = YY;
+      const vY = (0, jY.f)(dY, QY.getWire()),
+        qY = (0, jY.f)(gY, QY.getScoreboard());
+      return (0, iY.jsxs)(iY.Fragment, {
+        children: [(0, iY.jsx)(hY.c, {
+          controller: lY
+        }), (0, iY.jsx)(WY, {
+          points: "scoreboard" === qY.wire[0] ? qY.wire[6] : null,
+          markers: HY
+        }), (0, iY.jsx)(IY, {
+          view: qY
+        }), (0, iY.jsx)("div", {
           className: "FrontlineReticle",
-          ref: gp.bindElement
-        }), (0, Xp.jsx)(Rp.f, {
-          children: (0, Xp.jsx)(Hp, {
-            wire: zp
+          ref: bY.bindElement
+        }), (0, iY.jsx)(mY.g, {
+          children: (0, iY.jsx)(NY, {
+            wire: vY
           })
         })]
       })
     }
-    const Hp = (0, Tp.memo)((function(pp) {
+    const NY = (0, HY.memo)((function(YY) {
         let {
-          wire: op
-        } = pp;
+          wire: QY
+        } = YY;
         const {
-          t: gp
-        } = (0, Ap.D)();
-        if ("capture" === op[0]) {
-          const [, pp, Zp, Tp, zp, Op, Dp] = op, ap = Math.round(Tp / 100 * 24);
-          return (0, Xp.jsxs)("div", {
-            className: Sp()("FrontlinePlate", `Status-${Zp}`, `Leader-${zp||"None"}`),
-            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsxs)("div", {
+          t: bY
+        } = (0, rY.B)();
+        if ("capture" === QY[0]) {
+          const [, YY, lY, HY, vY, qY, BY] = QY, VY = Math.round(HY / 100 * 24);
+          return (0, iY.jsxs)("div", {
+            className: LY()("FrontlinePlate", `Status-${lY}`, `Leader-${vY||"None"}`),
+            children: [(0, iY.jsx)(aY, {}), (0, iY.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, Xp.jsx)("span", {
+              children: [(0, iY.jsx)("span", {
                 className: "FrontlineObjective",
-                children: pp
-              }), (0, Xp.jsxs)("div", {
+                children: YY
+              }), (0, iY.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, Xp.jsx)("div", {
+                children: [(0, iY.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: gp("frontlineHud:objective", {
-                    point: pp,
-                    friendly: Op,
-                    enemy: Dp
+                  children: bY("frontlineHud:objective", {
+                    point: YY,
+                    friendly: qY,
+                    enemy: BY
                   })
-                }), (0, Xp.jsx)("div", {
+                }), (0, iY.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: gp(Gp[Zp])
+                  children: bY(tY[lY])
                 })]
-              }), (0, Xp.jsxs)("span", {
+              }), (0, iY.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(Tp).padStart(3, "0"), (0, Xp.jsx)("small", {
+                children: [String(HY).padStart(3, "0"), (0, iY.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, Xp.jsx)(Qp, {
+            }), (0, iY.jsx)(nY, {
               segments: 24,
-              lit: ap
+              lit: VY
             })]
           })
         }
-        if ("alert" === op[0]) {
-          const [, pp, Zp, Tp] = op;
-          return (0, Xp.jsxs)("div", {
-            className: Sp()("FrontlinePlate", "FrontlineAlert", `Tone-${Tp}`),
-            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsx)("div", {
+        if ("alert" === QY[0]) {
+          const [, YY, lY, HY] = QY;
+          return (0, iY.jsxs)("div", {
+            className: LY()("FrontlinePlate", "FrontlineAlert", `Tone-${HY}`),
+            children: [(0, iY.jsx)(aY, {}), (0, iY.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: gp(wp[pp])
-            }), (0, Xp.jsx)("div", {
+              children: bY(EY[YY])
+            }), (0, iY.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: Zp
+              children: lY
             })]
           })
         }
         return null
       })),
-      Yp = (0, Tp.memo)((function(pp) {
+      IY = (0, HY.memo)((function(YY) {
         let {
-          view: op
-        } = pp;
+          view: QY
+        } = YY;
         const {
-          t: gp
-        } = (0, Ap.D)(), Zp = (0, Tp.useRef)(null), zp = function(pp, op) {
-          const [gp, Zp] = (0, Tp.useState)(!1);
-          return (0, Tp.useLayoutEffect)((() => {
-            const op = pp.current;
-            if (!op) return;
-            const gp = document.querySelector(`.${Fp.o}`),
-              Tp = document.querySelector(`.${Fp.q}`),
-              zp = () => {
-                var pp;
-                const zp = op.querySelector(".FrontlineTeamTrack"),
-                  Op = (0, Bp.getRemInPx)(),
-                  Dp = op.getBoundingClientRect().width - 2 * (null !== (pp = null === zp || void 0 === zp ? void 0 : zp.getBoundingClientRect().width) && void 0 !== pp ? pp : 0),
-                  ap = window.innerWidth / 2,
-                  Ip = gp ? gp.getBoundingClientRect().right : 0,
-                  lp = Tp ? Tp.getBoundingClientRect().left : window.innerWidth,
-                  bp = Math.min(ap - Ip, lp - ap) - Fp.n - Dp / 2,
-                  jp = bp < 6 * Op,
-                  qp = jp ? (window.innerWidth - Dp) / 2 - Fp.n : bp;
-                op.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(qp,14*Op)))}px`), Zp(jp)
+          t: bY
+        } = (0, rY.B)(), lY = (0, HY.useRef)(null), vY = function(YY, QY) {
+          const [bY, lY] = (0, HY.useState)(!1);
+          return (0, HY.useLayoutEffect)((() => {
+            const QY = YY.current;
+            if (!QY) return;
+            const bY = document.querySelector(`.${PY.t}`),
+              HY = document.querySelector(`.${PY.x}`),
+              vY = () => {
+                var YY;
+                const vY = QY.querySelector(".FrontlineTeamTrack"),
+                  qY = (0, yY.getRemInPx)(),
+                  BY = QY.getBoundingClientRect().width - 2 * (null !== (YY = null === vY || void 0 === vY ? void 0 : vY.getBoundingClientRect().width) && void 0 !== YY ? YY : 0),
+                  VY = window.innerWidth / 2,
+                  pY = bY ? bY.getBoundingClientRect().right : 0,
+                  ZY = HY ? HY.getBoundingClientRect().left : window.innerWidth,
+                  fY = Math.min(VY - pY, ZY - VY) - PY.p - BY / 2,
+                  CY = fY < 6 * qY,
+                  oY = CY ? (window.innerWidth - BY) / 2 - PY.p : fY;
+                QY.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(oY,14*qY)))}px`), lY(CY)
               };
-            zp();
-            const Op = new ResizeObserver(zp);
-            for (const pp of [op, gp, Tp]) pp && Op.observe(pp);
-            return window.addEventListener("resize", zp), () => {
-              Op.disconnect(), window.removeEventListener("resize", zp)
+            vY();
+            const qY = new ResizeObserver(vY);
+            for (const YY of [QY, bY, HY]) YY && qY.observe(YY);
+            return window.addEventListener("resize", vY), () => {
+              qY.disconnect(), window.removeEventListener("resize", vY)
             }
-          }), [pp, op]), gp
-        }(Zp, "scoreboard" === op.wire[0]);
-        if ("scoreboard" !== op.wire[0]) return null;
-        const [, Op, Dp, ap, Ip, , lp] = op.wire, bp = "Red" === Op ? "Blue" : "Red";
-        return (0, Xp.jsxs)("div", {
-          className: Sp()("FrontlineScoreboardContainer", {
-            Below: zp
+          }), [YY, QY]), bY
+        }(lY, "scoreboard" === QY.wire[0]);
+        if ("scoreboard" !== QY.wire[0]) return null;
+        const [, qY, BY, VY, pY, , ZY] = QY.wire, fY = "Red" === qY ? "Blue" : "Red";
+        return (0, iY.jsxs)("div", {
+          className: LY()("FrontlineScoreboardContainer", {
+            Below: vY
           }),
-          children: [(0, Xp.jsxs)("div", {
-            ref: Zp,
+          children: [(0, iY.jsxs)("div", {
+            ref: lY,
             className: "FrontlineScoreboard",
-            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsx)(xp, {
-              team: Op,
-              tickets: Dp,
-              goal: Ip,
+            children: [(0, iY.jsx)(aY, {}), (0, iY.jsx)(sY, {
+              team: qY,
+              tickets: BY,
+              goal: pY,
               side: "Friendly"
-            }), (0, Xp.jsx)("div", {
+            }), (0, iY.jsx)("div", {
               className: "FrontlinePoints",
-              children: lp.map((pp => (0, Xp.jsx)(Wp, {
+              children: ZY.map((YY => (0, iY.jsx)(OY, {
                 className: "FrontlinePoint",
-                point: pp
-              }, pp[0])))
-            }), (0, Xp.jsx)(xp, {
-              team: bp,
-              tickets: ap,
-              goal: Ip,
+                point: YY
+              }, YY[0])))
+            }), (0, iY.jsx)(sY, {
+              team: fY,
+              tickets: VY,
+              goal: pY,
               side: "Enemy"
             })]
-          }), (0, Xp.jsxs)("div", {
+          }), (0, iY.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, Xp.jsx)(Ep, {
-              endsAt: op.endsAt
-            }), (0, Xp.jsx)("div", {
+            children: [(0, iY.jsx)(MY, {
+              endsAt: QY.endsAt
+            }), (0, iY.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: gp("frontlineHud:ticketGoal", {
-                goal: Ip
+              children: bY("frontlineHud:ticketGoal", {
+                goal: pY
               })
             })]
           })]
         })
       }));
 
-    function xp(pp) {
+    function sY(YY) {
       let {
-        team: op,
-        tickets: gp,
-        goal: Zp,
-        side: Tp
-      } = pp;
+        team: QY,
+        tickets: bY,
+        goal: lY,
+        side: HY
+      } = YY;
       const {
-        t: zp
-      } = (0, Ap.D)(), Op = String(gp).padStart(3, "0"), Dp = Op.search(/[1-9]/), ap = -1 === Dp ? Op : Op.slice(0, Dp), Bp = Math.min(20, Math.floor(gp / Zp * 20));
-      return (0, Xp.jsxs)("div", {
-        className: Sp()("FrontlineTeamScore", Tp, `Team-${op}`),
-        children: [(0, Xp.jsxs)("div", {
+        t: vY
+      } = (0, rY.B)(), qY = String(bY).padStart(3, "0"), BY = qY.search(/[1-9]/), VY = -1 === BY ? qY : qY.slice(0, BY), yY = Math.min(20, Math.floor(bY / lY * 20));
+      return (0, iY.jsxs)("div", {
+        className: LY()("FrontlineTeamScore", HY, `Team-${QY}`),
+        children: [(0, iY.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, Xp.jsx)("span", {
+          children: [(0, iY.jsx)("span", {
             className: "Lead",
-            children: ap
-          }), -1 !== Dp && Op.slice(Dp)]
-        }), (0, Xp.jsxs)("div", {
+            children: VY
+          }), -1 !== BY && qY.slice(BY)]
+        }), (0, iY.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, Xp.jsx)("div", {
+          children: [(0, iY.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: zp(mp[op])
-          }), (0, Xp.jsx)(Qp, {
+            children: vY(uY[QY])
+          }), (0, iY.jsx)(nY, {
             segments: 20,
-            lit: Bp
+            lit: yY
           })]
         })]
       })
     }
 
-    function Qp(pp) {
+    function nY(YY) {
       let {
-        segments: op,
-        lit: gp
-      } = pp;
-      return (0, Xp.jsx)("div", {
+        segments: QY,
+        lit: bY
+      } = YY;
+      return (0, iY.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: op
-        }, ((pp, op) => (0, Xp.jsx)("i", {
-          className: Sp()({
-            Lit: op < gp
+          length: QY
+        }, ((YY, QY) => (0, iY.jsx)("i", {
+          className: LY()({
+            Lit: QY < bY
           })
-        }, op)))
+        }, QY)))
       })
     }
 
-    function Ep(pp) {
+    function MY(YY) {
       let {
-        endsAt: op
-      } = pp;
-      const gp = (0, sp.i)(op);
-      return (0, Xp.jsx)("div", {
-        className: Sp()("FrontlineClock", {
-          Urgent: gp <= 60
+        endsAt: QY
+      } = YY;
+      const bY = (0, cY.f)(QY);
+      return (0, iY.jsx)("div", {
+        className: LY()("FrontlineClock", {
+          Urgent: bY <= 60
         }),
-        children: (0, sp.d)(gp)
+        children: (0, cY.c)(bY)
       })
     }
 
-    function hp() {
-      return (0, Xp.jsxs)(Xp.Fragment, {
-        children: [(0, Xp.jsx)("i", {
+    function aY() {
+      return (0, iY.jsxs)(iY.Fragment, {
+        children: [(0, iY.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, Xp.jsx)("i", {
+        }), (0, iY.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var tp = gp(65666);
-    class ep {
-      constructor(pp) {
-        this.hud = pp, this.points = new tp.b({
+    var XY = bY(65973);
+    class TY {
+      constructor(YY) {
+        this.hud = YY, this.points = new XY.e({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(pp, op) {
-        this.points.setRender(pp);
-        const gp = this.hud.getScoreboard().wire;
-        if ("scoreboard" === gp[0] && this.points.hasMarkers())
-          for (const [Zp, , , , , , Tp] of gp[6]) Tp && this.points.update(Zp, Tp[0], Tp[1] + 2.5, Tp[2], op)
+      frame(YY, QY) {
+        this.points.setRender(YY);
+        const bY = this.hud.getScoreboard().wire;
+        if ("scoreboard" === bY[0] && this.points.hasMarkers())
+          for (const [lY, , , , , , HY] of bY[6]) HY && this.points.update(lY, HY[0], HY[1] + 2.5, HY[2], QY)
       }
     }
-    var fp = gp(9044),
-      Kp = gp(4773);
-    const Np = "frontlineRoundEndChanged";
-    class po {
+    var RY = bY(9202),
+      SY = bY(4723);
+    const JY = "frontlineRoundEndChanged";
+    class kY {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -904,286 +904,286 @@ export const modules = {
       getView() {
         return this.view
       }
-      yl(pp) {
-        const op = "roundEnd" === pp[0] ? performance.now() + pp[5] : 0;
+      eZ(YY) {
+        const QY = "roundEnd" === YY[0] ? performance.now() + YY[5] : 0;
         this.view = {
-          wire: pp,
+          wire: YY,
           key: this.view.key + 1,
-          endsAt: op
-        }, Ip.e.Zl(Np, this.view, !0)
+          endsAt: QY
+        }, pY.n.Rp(JY, this.view, !0)
       }
     }
-    var oo = gp(4015);
-    const go = (0, Tp.lazy)((() => (0, Kp.d)(Promise.all([gp.e(308), gp.e(275)]).then((() => gp(67830))), (pp => pp.FrontlineMvpLineup)))),
-      Zo = [4800, 4e3, 3200],
-      To = [1, 0, 2],
-      zo = {
+    var YQ = bY(3911);
+    const QQ = (0, HY.lazy)((() => (0, SY.d)(Promise.all([bY.e(308), bY.e(275)]).then((() => bY(68272))), (YY => YY.FrontlineMvpLineup)))),
+      bQ = [4800, 4e3, 3200],
+      lQ = [1, 0, 2],
+      HQ = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      Oo = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      vQ = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function Do(pp) {
+    function qQ(YY) {
       let {
-        controller: op
-      } = pp;
-      const gp = (0, yp.h)(Np, op.getView()),
-        Zp = (0, sp.e)(gp.endsAt);
-      return "roundEnd" !== gp.wire[0] || 1e3 * Zp < -2e3 ? null : (0, Xp.jsx)(ao, {
-        wire: gp.wire,
-        secondsLeft: Math.max(0, Math.ceil(Zp))
-      }, gp.key)
+        controller: QY
+      } = YY;
+      const bY = (0, jY.f)(JY, QY.getView()),
+        lY = (0, cY.e)(bY.endsAt);
+      return "roundEnd" !== bY.wire[0] || 1e3 * lY < -2e3 ? null : (0, iY.jsx)(BQ, {
+        wire: bY.wire,
+        secondsLeft: Math.max(0, Math.ceil(lY))
+      }, bY.key)
     }
-    const ao = (0, Tp.memo)((function(pp) {
+    const BQ = (0, HY.memo)((function(YY) {
       let {
-        wire: op,
-        secondsLeft: gp
-      } = pp;
+        wire: QY,
+        secondsLeft: bY
+      } = YY;
       const {
-        t: zp
-      } = (0, Ap.D)();
-      (0, Tp.useEffect)((() => (0, oo.f)()), []);
-      const [, Op, Dp, ap, Bp, , Ip, lp] = op, bp = (0, Tp.useMemo)((() => To.filter((pp => pp < lp.length))), [lp]), jp = (0, Tp.useMemo)((() => bp.map((pp => {
-        const [, , , , , op, gp] = lp[pp];
+        t: vY
+      } = (0, rY.B)();
+      (0, HY.useEffect)((() => (0, YQ.d)()), []);
+      const [, qY, BY, VY, yY, , pY, ZY] = QY, fY = (0, HY.useMemo)((() => lQ.filter((YY => YY < ZY.length))), [ZY]), CY = (0, HY.useMemo)((() => fY.map((YY => {
+        const [, , , , , QY, bY] = ZY[YY];
         return {
-          cosmetics: Zp.map(((pp, gp) => [pp, op[gp]])),
-          size: 0 === pp ? 1.15 : .85,
+          cosmetics: lY.map(((YY, bY) => [YY, QY[bY]])),
+          size: 0 === YY ? 1.15 : .85,
           heldGun: {
-            name: gp,
-            aimed: 0 === pp
+            name: bY,
+            aimed: 0 === YY
           },
-          showAfterMs: Zo[pp]
+          showAfterMs: bQ[YY]
         }
-      }))), [lp, bp]);
-      return (0, Xp.jsxs)("div", {
-        className: Sp()("FrontlineRoundEnd", `Result-${Op}`),
+      }))), [ZY, fY]);
+      return (0, iY.jsxs)("div", {
+        className: LY()("FrontlineRoundEnd", `Result-${qY}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, Xp.jsx)("div", {
+        children: [(0, iY.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, Xp.jsxs)("div", {
+        }), (0, iY.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, Xp.jsxs)("div", {
+          children: [(0, iY.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, Xp.jsx)("i", {
+            children: [(0, iY.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, Xp.jsx)("i", {
+            }), (0, iY.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (qp = zp(zo[Op]), /\p{Script=Arabic}/u.test(qp) ? [qp] : (0, fp.d)(qp)).map(((pp, op) => (0, Xp.jsx)("span", {
+            }), (oY = vY(HQ[qY]), /\p{Script=Arabic}/u.test(oY) ? [oY] : (0, RY.e)(oY)).map(((YY, QY) => (0, iY.jsx)("span", {
               style: {
-                "--letter": op
+                "--letter": QY
               },
-              children: pp
-            }, op)))]
-          }), (0, Xp.jsxs)("div", {
+              children: YY
+            }, QY)))]
+          }), (0, iY.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [Dp && "victory" === Op && (0, Xp.jsx)("span", {
+            children: [BY && "victory" === qY && (0, iY.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: zp("frontlineRoundEnd:comeback")
-            }), (0, Xp.jsxs)("span", {
+              children: vY("frontlineRoundEnd:comeback")
+            }), (0, iY.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, Xp.jsx)("b", {
+              children: [(0, iY.jsx)("b", {
                 className: "Friendly",
-                children: ap
-              }), " \u2013 ", (0, Xp.jsx)("b", {
+                children: VY
+              }), " \u2013 ", (0, iY.jsx)("b", {
                 className: "Enemy",
-                children: Bp
+                children: yY
               })]
             })]
           })]
-        }), bp.length > 0 && (0, Xp.jsxs)("div", {
+        }), fY.length > 0 && (0, iY.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": bp.length
+            "--columns": fY.length
           },
-          children: [(0, Xp.jsx)(Tp.Suspense, {
+          children: [(0, iY.jsx)(HY.Suspense, {
             fallback: null,
-            children: (0, Xp.jsx)(go, {
+            children: (0, iY.jsx)(QQ, {
               className: "FrontlineRoundEndLineup",
-              players: jp
+              players: CY
             })
-          }), bp.map((pp => (0, Xp.jsx)(Bo, {
-            mvp: lp[pp],
-            place: pp
-          }, pp)))]
-        }), (0, Xp.jsx)("div", {
+          }), fY.map((YY => (0, iY.jsx)(VQ, {
+            mvp: ZY[YY],
+            place: YY
+          }, YY)))]
+        }), (0, iY.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: zp("frontlineRoundEnd:nextFront", {
-            map: Ip,
-            seconds: String(gp)
+          children: vY("frontlineRoundEnd:nextFront", {
+            map: pY,
+            seconds: String(bY)
           })
         })]
       });
-      var qp
+      var oY
     }));
 
-    function Bo(pp) {
+    function VQ(YY) {
       let {
-        mvp: op,
-        place: gp
-      } = pp;
+        mvp: QY,
+        place: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Ap.D)(), [Tp, zp, Op, Dp, ap] = op, [Bp, Ip] = Zp(function(pp, op) {
-        return 1 === op && "damage" !== pp ? `frontlineRoundEnd:${pp}One` : `frontlineRoundEnd:${pp}`
-      }(Op, Dp), {
+        t: lY
+      } = (0, rY.B)(), [HY, vY, qY, BY, VY] = QY, [yY, pY] = lY(function(YY, QY) {
+        return 1 === QY && "damage" !== YY ? `frontlineRoundEnd:${YY}One` : `frontlineRoundEnd:${YY}`
+      }(qY, BY), {
         name: "\0",
-        count: Dp.toLocaleString()
+        count: BY.toLocaleString()
       }).split("\0");
-      return (0, Xp.jsxs)("div", {
-        className: Sp()("FrontlineMvpCard", `Place-${gp+1}`, `Team-${zp}`),
+      return (0, iY.jsxs)("div", {
+        className: LY()("FrontlineMvpCard", `Place-${bY+1}`, `Team-${vY}`),
         style: {
-          "--revealMs": `${Zo[gp]}ms`
+          "--revealMs": `${bQ[bY]}ms`
         },
-        children: [(0, Xp.jsx)("i", {
+        children: [(0, iY.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, Xp.jsx)("i", {
+        }), (0, iY.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, Xp.jsx)("div", {
+        }), (0, iY.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: Zp(Oo[gp])
-        }), (0, Xp.jsxs)("div", {
+          children: lY(vQ[bY])
+        }), (0, iY.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [Bp, (0, Xp.jsx)("span", {
+          children: [yY, (0, iY.jsx)("span", {
             className: "FrontlineMvpName",
-            children: Tp
-          }), Ip]
-        }), (0, Xp.jsx)("div", {
+            children: HY
+          }), pY]
+        }), (0, iY.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: ap
+          children: VY
         })]
       })
     }
-    const Io = function(pp, op, gp, Zp) {
+    const yQ = function(YY, QY, bY, lY) {
       let {
-        localPlayerId: Dp
-      } = Zp;
-      const ap = new np,
-        Bp = new po;
-      let Ip = null,
-        lp = null,
-        bp = null,
-        jp = null,
-        qp = null,
-        Cp = [!1, !1];
-      const ip = () => {
-        var pp, op;
-        const [gp, Zp] = Cp;
-        null === (pp = lp) || void 0 === pp || pp.dF(!gp), null === (op = bp) || void 0 === op || op.dF(!Zp)
+        localPlayerId: BY
+      } = lY;
+      const VY = new zY,
+        yY = new kY;
+      let pY = null,
+        ZY = null,
+        fY = null,
+        CY = null,
+        oY = null,
+        FY = [!1, !1];
+      const xY = () => {
+        var YY, QY;
+        const [bY, lY] = FY;
+        null === (YY = ZY) || void 0 === YY || YY.sG(!bY), null === (QY = fY) || void 0 === QY || QY.sG(!lY)
       };
       return {
-        onCreate: pp => {
-          Ip = pp, lp = new Vp(pp, Dp), bp = new Op.c(pp, Dp), jp = new ep(ap), ip(), qp = (0, zp.Q)((0, Tp.createElement)(Tp.Fragment, null, (0, Tp.createElement)(Pp, {
-            hud: ap,
-            crosshair: lp,
-            damage: bp,
-            markers: jp
-          }), (0, Tp.createElement)(Do, {
-            controller: Bp
+        onCreate: YY => {
+          pY = YY, ZY = new GY(YY, BY), fY = new qY.b(YY, BY), CY = new TY(VY), xY(), oY = (0, vY.X)((0, HY.createElement)(HY.Fragment, null, (0, HY.createElement)(UY, {
+            hud: VY,
+            crosshair: ZY,
+            damage: fY,
+            markers: CY
+          }), (0, HY.createElement)(qQ, {
+            controller: yY
           })))
         },
         onClose: () => {
-          var pp, op, gp, Zp;
-          null === (pp = qp) || void 0 === pp || pp(), null === (op = lp) || void 0 === op || op.dispose(), lp = null, null === (gp = bp) || void 0 === gp || gp.dispose(), bp = null, null === (Zp = jp) || void 0 === Zp || Zp.points.dispose(), jp = null, Ip = null
+          var YY, QY, bY, lY;
+          null === (YY = oY) || void 0 === YY || YY(), null === (QY = ZY) || void 0 === QY || QY.dispose(), ZY = null, null === (bY = fY) || void 0 === bY || bY.dispose(), fY = null, null === (lY = CY) || void 0 === lY || lY.points.dispose(), CY = null, pY = null
         },
-        onAfterRender: (pp, op) => {
-          var gp, Zp, Tp, zp, Op;
-          null === (gp = lp) || void 0 === gp || gp.frame(pp, op.tanHalfFovY), null === (Zp = bp) || void 0 === Zp || Zp.frame(op.cameraHeading), null === (Tp = jp) || void 0 === Tp || Tp.frame(op, null !== (zp = null === (Op = Ip) || void 0 === Op ? void 0 : Op.getPositionView(Dp)) && void 0 !== zp ? zp : null)
+        onAfterRender: (YY, QY) => {
+          var bY, lY, HY, vY, qY;
+          null === (bY = ZY) || void 0 === bY || bY.frame(YY, QY.tanHalfFovY), null === (lY = fY) || void 0 === lY || lY.frame(QY.cameraHeading), null === (HY = CY) || void 0 === HY || HY.frame(QY, null !== (vY = null === (qY = pY) || void 0 === qY ? void 0 : qY.getPositionView(BY)) && void 0 !== vY ? vY : null)
         },
-        onReceivedMessageFromServer: (pp, op) => {
-          "frontlineHud" === pp ? ap.yl(op) : "frontlineScoreboard" === pp ? ap.receiveScoreboard(op) : "frontlineRoundEnd" === pp ? Bp.yl(op) : "frontlinePrefs" === pp && (Cp = op, ip())
+        onReceivedMessageFromServer: (YY, QY) => {
+          "frontlineHud" === YY ? VY.eZ(QY) : "frontlineScoreboard" === YY ? VY.receiveScoreboard(QY) : "frontlineRoundEnd" === YY ? yY.eZ(QY) : "frontlinePrefs" === YY && (FY = QY, xY())
         }
       }
     }
   },
-  41109: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp,
-      e: () => zp
+  41315: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY,
+      h: () => vY
     });
-    var Zp = gp(64);
-    class Tp {
+    var lY = bY(64);
+    class HY {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(pp) {
-        if (pp !== this.value) {
-          this.value = pp;
-          for (const pp of this.listeners) pp()
+      set(YY) {
+        if (YY !== this.value) {
+          this.value = YY;
+          for (const YY of this.listeners) YY()
         }
       }
-      claim(pp) {
-        return this.set(pp), () => {
-          this.value === pp && this.set(null)
+      claim(YY) {
+        return this.set(YY), () => {
+          this.value === YY && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
+      subscribe(YY) {
+        return this.listeners.add(YY), () => {
+          this.listeners.delete(YY)
         }
       }
     }
 
-    function zp(pp) {
-      const [op, gp] = (0, Zp.useState)((() => pp.get()));
-      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
-        gp(pp.get())
-      })))), [pp]), op
+    function vY(YY) {
+      const [QY, bY] = (0, lY.useState)((() => YY.get()));
+      return (0, lY.useEffect)((() => (bY(YY.get()), YY.subscribe((() => {
+        bY(YY.get())
+      })))), [YY]), QY
     }
   },
-  9044: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Tp
+  9202: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    const Zp = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const lY = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function Tp(pp) {
-      return null === Zp ? Array.from(pp) : Array.from(Zp.segment(pp), (pp => {
+    function HY(YY) {
+      return null === lY ? Array.from(YY) : Array.from(lY.segment(YY), (YY => {
         let {
-          segment: op
-        } = pp;
-        return op
+          segment: QY
+        } = YY;
+        return QY
       }))
     }
   },
-  65455: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      d: () => zp
+  65734: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY,
+      h: () => vY
     });
-    const Zp = new WeakMap;
+    const lY = new WeakMap;
 
-    function Tp(pp) {
-      let op = Zp.get(pp);
-      return op || (op = {
-        hidden: pp.hidden,
+    function HY(YY) {
+      let QY = lY.get(YY);
+      return QY || (QY = {
+        hidden: YY.hidden,
         x: NaN,
         y: NaN
-      }, Zp.set(pp, op)), op
+      }, lY.set(YY, QY)), QY
     }
 
-    function zp(pp, op) {
-      const gp = Tp(pp);
-      gp.hidden !== op && (gp.hidden = op, pp.hidden = op)
+    function vY(YY, QY) {
+      const bY = HY(YY);
+      bY.hidden !== QY && (bY.hidden = QY, YY.hidden = QY)
     }
 
-    function Op(pp, op, gp) {
-      const Zp = Tp(pp);
-      Zp.x === op && Zp.y === gp || (Zp.x = op, Zp.y = gp, pp.style.translate = `${op}vw ${gp}vh`)
+    function qY(YY, QY, bY) {
+      const lY = HY(YY);
+      lY.x === QY && lY.y === bY || (lY.x = QY, lY.y = bY, YY.style.translate = `${QY}vw ${bY}vh`)
     }
   },
-  42087: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Zp
+  42349: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => lY
     });
-    const Zp = {
+    const lY = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1345,4 +1345,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

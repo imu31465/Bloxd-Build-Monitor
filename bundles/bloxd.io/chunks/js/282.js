@@ -1,116 +1,116 @@
 export const id = 282;
 export const ids = [279, 282];
 export const modules = {
-  54237: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      GameAchievementsPanel: () => kp,
-      default: () => Lp
+  54416: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      GameAchievementsPanel: () => dY,
+      default: () => wY
     });
-    gp(41039);
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(1362),
-      Dp = gp(41060),
-      ap = gp(43315),
-      Bp = gp(1521),
-      Ip = gp(43301),
-      lp = gp(1607),
-      bp = gp(1954),
-      jp = gp(1875),
-      qp = gp(43322),
-      Cp = gp(43388),
-      ip = (gp(43406), gp(4406)),
-      Up = gp(41056),
-      rp = gp(43356),
-      dp = gp(43374),
-      Vp = gp(43396),
-      vp = gp(41077),
-      Sp = gp(1620);
+    bY(41250);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(1354),
+      BY = bY(41265),
+      VY = bY(43560),
+      yY = bY(1517),
+      pY = bY(43546),
+      ZY = bY(1587),
+      fY = bY(1900),
+      CY = bY(1813),
+      oY = bY(43572),
+      FY = bY(43628),
+      xY = (bY(43645), bY(4343)),
+      KY = bY(41260),
+      eY = bY(43601),
+      DY = bY(43612),
+      GY = bY(43634),
+      AY = bY(41278),
+      LY = bY(1418);
 
-    function Rp(pp) {
+    function mY(YY) {
       let {
-        view: op,
-        className: gp
-      } = pp;
+        view: QY,
+        className: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Bp.D)(), Tp = (0, vp.q)(Zp, op);
-      return null !== Tp && (0, Sp.jsx)("span", {
-        className: zp()("AchievementProgressNote", gp),
-        title: Zp("achievements:progressLimitDetail"),
-        children: Tp
+        t: lY
+      } = (0, yY.B)(), HY = (0, AY.u)(lY, QY);
+      return null !== HY && (0, LY.jsx)("span", {
+        className: vY()("AchievementProgressNote", bY),
+        title: lY("achievements:progressLimitDetail"),
+        children: HY
       })
     }
-    var Fp = gp(43343);
+    var PY = bY(43587);
 
-    function Ap(pp) {
+    function rY(YY) {
       let {
-        view: op,
-        context: gp
-      } = pp;
+        view: QY,
+        context: bY
+      } = YY;
       const {
-        t: Zp,
-        selectedLanguage: Tp
-      } = (0, Bp.D)(), Op = null === op.unlockedAt, Dp = (0, vp.l)(Zp, op), ap = Op || op.toClaim ? (0, vp.L)(Zp, Tp.code, op.xp) : null, Ip = gp.rarities.get(op.key), bp = (0, dp.h)(Zp, Tp.code, op, Date.now()), qp = null === gp.claims && op.scope !== ip.kb ? Zp("achievements:claimIn", {
-        game: (0, vp.v)(Zp, op.scope)
-      }) : Zp("achievements:toClaimTag");
-      return (0, Sp.jsxs)(lp.b, {
+        t: lY,
+        selectedLanguage: HY
+      } = (0, yY.B)(), qY = null === QY.unlockedAt, BY = (0, AY.j)(lY, QY), VY = qY || QY.toClaim ? (0, AY.R)(lY, HY.code, QY.xp) : null, pY = bY.rarities.get(QY.key), fY = (0, DY.i)(lY, HY.code, QY, Date.now()), oY = null === bY.claims && QY.scope !== xY.bb ? lY("achievements:claimIn", {
+        game: (0, AY.B)(lY, QY.scope)
+      }) : lY("achievements:toClaimTag");
+      return (0, LY.jsxs)(ZY.c, {
         level: 2,
-        surface: Op ? "panel" : "card",
-        className: zp()("AchievementRow", (0, rp.h)(op.difficulty), {
-          Locked: Op
+        surface: qY ? "panel" : "card",
+        className: vY()("AchievementRow", (0, eY.d)(QY.difficulty), {
+          Locked: qY
         }),
-        children: [(0, Sp.jsx)(Up.b, {
+        children: [(0, LY.jsx)(KY.b, {
           className: "AchievementRowIcon",
-          scope: op.scope,
-          id: op.id,
-          locked: Op,
-          hidden: op.hidden
-        }), (0, Sp.jsxs)("div", {
+          scope: QY.scope,
+          id: QY.id,
+          locked: qY,
+          hidden: QY.hidden
+        }), (0, LY.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Sp.jsxs)("div", {
+          children: [(0, LY.jsxs)("div", {
             className: "AchievementRowHeading",
-            children: [(0, Sp.jsxs)("span", {
+            children: [(0, LY.jsxs)("span", {
               className: "AchievementRowTitle",
-              children: [(0, vp.C)(Zp, op), op.tier && (0, Sp.jsx)("span", {
+              children: [(0, AY.J)(lY, QY), QY.tier && (0, LY.jsx)("span", {
                 className: "AchievementRowTier",
-                title: (0, vp.z)(Zp, op.tier),
-                children: `${(0,Fp.z)(op.tier.index)}/${(0,Fp.z)(op.tier.count)}`
+                title: (0, AY.F)(lY, QY.tier),
+                children: `${(0,PY.z)(QY.tier.index)}/${(0,PY.z)(QY.tier.count)}`
               })]
-            }), null !== ap && (0, Sp.jsx)("span", {
+            }), null !== VY && (0, LY.jsx)("span", {
               className: "AchievementRowXp",
-              children: ap
-            }), (0, Sp.jsx)(rp.e, {
-              difficulty: op.difficulty
+              children: VY
+            }), (0, LY.jsx)(eY.b, {
+              difficulty: QY.difficulty
             })]
-          }), Dp && (0, Sp.jsx)("span", {
+          }), BY && (0, LY.jsx)("span", {
             className: "AchievementRowDescription",
-            children: Dp
-          }), (0, Sp.jsx)(Rp, {
-            view: op
-          }), (0, Sp.jsxs)("div", {
+            children: BY
+          }), (0, LY.jsx)(mY, {
+            view: QY
+          }), (0, LY.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [op.progress && (0, Sp.jsx)(Cp.c, {
-              value: op.progress.value,
-              target: op.progress.target
-            }), !Op && (0, Sp.jsx)("span", {
-              children: Zp("achievements:unlockedOn", {
-                date: (0, vp.d)(Tp.code, op.unlockedAt)
+            children: [QY.progress && (0, LY.jsx)(FY.c, {
+              value: QY.progress.value,
+              target: QY.progress.target
+            }), !qY && (0, LY.jsx)("span", {
+              children: lY("achievements:unlockedOn", {
+                date: (0, AY.d)(HY.code, QY.unlockedAt)
               })
-            }), op.toClaim && (0, Sp.jsx)("span", {
+            }), QY.toClaim && (0, LY.jsx)("span", {
               className: "AchievementRowToClaim",
-              children: qp
-            }), null !== bp && (0, Sp.jsx)("span", {
-              children: bp
-            }), Ip && (0, Sp.jsx)(Vp.c, {
-              rarity: Ip
-            }), null !== op.companion && (0, Sp.jsxs)("span", {
+              children: oY
+            }), null !== fY && (0, LY.jsx)("span", {
+              children: fY
+            }), pY && (0, LY.jsx)(GY.d, {
+              rarity: pY
+            }), null !== QY.companion && (0, LY.jsxs)("span", {
               className: "AchievementRowCompanion",
-              children: [(0, Sp.jsx)(jp.e, {
+              children: [(0, LY.jsx)(CY.e, {
                 name: "user-group"
-              }), Zp("achievements:earnedWith", {
-                name: op.companion
+              }), lY("achievements:earnedWith", {
+                name: QY.companion
               })]
             })]
           })]
@@ -118,153 +118,153 @@ export const modules = {
       })
     }
 
-    function yp(pp) {
+    function jY(YY) {
       let {
-        secrets: op
-      } = pp;
+        secrets: QY
+      } = YY;
       const {
-        t: gp,
-        selectedLanguage: Zp
-      } = (0, Bp.D)();
-      return (0, Sp.jsxs)(lp.b, {
+        t: bY,
+        selectedLanguage: lY
+      } = (0, yY.B)();
+      return (0, LY.jsxs)(ZY.c, {
         level: 2,
         surface: "panel",
         className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, Sp.jsx)(Up.b, {
+        children: [(0, LY.jsx)(KY.b, {
           className: "AchievementRowIcon",
-          scope: op[0].scope,
-          id: op[0].id,
+          scope: QY[0].scope,
+          id: QY[0].id,
           locked: !0,
           hidden: !0
-        }), (0, Sp.jsxs)("div", {
+        }), (0, LY.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Sp.jsx)("span", {
+          children: [(0, LY.jsx)("span", {
             className: "AchievementRowTitle",
-            children: 1 === op.length ? gp("achievements:secretCountOne") : gp("achievements:secretCountMany", {
-              count: op.length.toLocaleString(Zp.code)
+            children: 1 === QY.length ? bY("achievements:secretCountOne") : bY("achievements:secretCountMany", {
+              count: QY.length.toLocaleString(lY.code)
             })
-          }), (0, Fp.o)(op).map((pp => {
-            let [op, Tp] = pp;
-            return (0, Sp.jsx)("span", {
+          }), (0, PY.p)(QY).map((YY => {
+            let [QY, HY] = YY;
+            return (0, LY.jsx)("span", {
               className: "AchievementRowDescription",
-              children: 1 === Tp ? gp("achievements:secretHint", {
-                hint: op
-              }) : gp("achievements:secretHintShared", {
-                hint: op,
-                count: Tp.toLocaleString(Zp.code)
+              children: 1 === HY ? bY("achievements:secretHint", {
+                hint: QY
+              }) : bY("achievements:secretHintShared", {
+                hint: QY,
+                count: HY.toLocaleString(lY.code)
               })
-            }, op)
+            }, QY)
           }))]
         })]
       })
     }
-    var sp = gp(41085);
-    const Jp = 6;
+    var cY = bY(41292);
+    const hY = 6;
 
-    function Lp(pp) {
-      var op;
+    function wY(YY) {
+      var QY;
       let {
-        gameNameWithVariation: gp,
-        inEventPanel: Zp
-      } = pp;
-      const Tp = function(pp) {
-          var op;
-          return null !== (op = Dp.f.getAchievementSetsForGame((0, Op.e)(pp, !0))[0]) && void 0 !== op ? op : null
-        }(gp),
-        zp = (0, sp.i)(Tp && {
-          achScope: Tp.scope
+        gameNameWithVariation: bY,
+        inEventPanel: lY
+      } = YY;
+      const HY = function(YY) {
+          var QY;
+          return null !== (QY = BY.f.getAchievementSetsForGame((0, qY.i)(YY, !0))[0]) && void 0 !== QY ? QY : null
+        }(bY),
+        vY = (0, cY.h)(HY && {
+          achScope: HY.scope
         }),
-        Bp = "loaded" === zp.status ? zp.response : null;
-      return Tp && null !== (null === Bp || void 0 === Bp ? void 0 : Bp.achView) && (0, ap.h)(null !== (op = null === Bp || void 0 === Bp ? void 0 : Bp.achReleasedScopes) && void 0 !== op ? op : ap.e.releasedSets, Tp.scope) ? (0, Sp.jsx)(kp, {
-        set: Tp,
-        response: Bp,
-        inEventPanel: Zp
+        yY = "loaded" === vY.status ? vY.response : null;
+      return HY && null !== (null === yY || void 0 === yY ? void 0 : yY.achView) && (0, VY.d)(null !== (QY = null === yY || void 0 === yY ? void 0 : yY.achReleasedScopes) && void 0 !== QY ? QY : VY.b.releasedSets, HY.scope) ? (0, LY.jsx)(dY, {
+        set: HY,
+        response: yY,
+        inEventPanel: lY
       }) : null
     }
 
-    function kp(pp) {
+    function dY(YY) {
       let {
-        set: op,
-        response: gp,
-        inEventPanel: Tp
-      } = pp;
+        set: QY,
+        response: bY,
+        inEventPanel: HY
+      } = YY;
       const {
-        t: Op,
-        selectedLanguage: Dp
-      } = (0, Bp.D)(), [ip, Up] = (0, Zp.useState)(!1), rp = (0, Zp.useMemo)((() => function(pp) {
-        var op, gp, Zp, Tp, zp, Op, Dp, Bp;
-        return (0, Ip.c)({
-          hasRecord: null !== pp,
-          releasedScopes: null !== (op = null === pp || void 0 === pp ? void 0 : pp.achReleasedScopes) && void 0 !== op ? op : ap.e.releasedSets,
+        t: qY,
+        selectedLanguage: BY
+      } = (0, yY.B)(), [xY, KY] = (0, lY.useState)(!1), eY = (0, lY.useMemo)((() => function(YY) {
+        var QY, bY, lY, HY, vY, qY, BY, yY;
+        return (0, pY.d)({
+          hasRecord: null !== YY,
+          releasedScopes: null !== (QY = null === YY || void 0 === YY ? void 0 : YY.achReleasedScopes) && void 0 !== QY ? QY : VY.b.releasedSets,
           scopes: [],
           rewardScopes: [],
-          unlocks: null !== (gp = null === pp || void 0 === pp || null === (Zp = pp.achOwnSet) || void 0 === Zp ? void 0 : Zp.achUnlocks) && void 0 !== gp ? gp : {},
-          claims: null !== (Tp = null === pp || void 0 === pp || null === (zp = pp.achOwnSet) || void 0 === zp ? void 0 : zp.achClaims) && void 0 !== Tp ? Tp : {},
-          counters: null !== (Op = null === pp || void 0 === pp || null === (Dp = pp.achOwnSet) || void 0 === Dp ? void 0 : Dp.achCounters) && void 0 !== Op ? Op : {},
-          showcase: null !== (Bp = null === pp || void 0 === pp ? void 0 : pp.achView.achShowcase) && void 0 !== Bp ? Bp : [],
+          unlocks: null !== (bY = null === YY || void 0 === YY || null === (lY = YY.achOwnSet) || void 0 === lY ? void 0 : lY.achUnlocks) && void 0 !== bY ? bY : {},
+          claims: null !== (HY = null === YY || void 0 === YY || null === (vY = YY.achOwnSet) || void 0 === vY ? void 0 : vY.achClaims) && void 0 !== HY ? HY : {},
+          counters: null !== (qY = null === YY || void 0 === YY || null === (BY = YY.achOwnSet) || void 0 === BY ? void 0 : BY.achCounters) && void 0 !== qY ? qY : {},
+          showcase: null !== (yY = null === YY || void 0 === YY ? void 0 : YY.achView.achShowcase) && void 0 !== yY ? yY : [],
           creatorGames: [],
           creatorSet: null,
           companions: {}
         })
-      }(gp)), [gp]), dp = (0, Fp.r)(rp, op), Vp = dp.filter((pp => !pp.hidden)), vp = dp.filter((pp => pp.hidden)), Rp = (0, Fp.y)(rp, op), sp = {
+      }(bY)), [bY]), DY = (0, PY.r)(eY, QY), GY = DY.filter((YY => !YY.hidden)), AY = DY.filter((YY => YY.hidden)), mY = (0, PY.y)(eY, QY), cY = {
         claims: null,
         saveShowcase: null,
-        rarities: (0, qp.e)(),
+        rarities: (0, oY.d)(),
         friends: null
-      }, Lp = Vp.length > Jp || vp.length > 0;
-      return 0 === dp.length ? null : (0, Sp.jsx)("section", {
-        className: zp()("GameAchievementsPanel", {
-          InEventPanel: Tp
+      }, wY = GY.length > hY || AY.length > 0;
+      return 0 === DY.length ? null : (0, LY.jsx)("section", {
+        className: vY()("GameAchievementsPanel", {
+          InEventPanel: HY
         }),
-        children: (0, Sp.jsxs)(lp.b, {
+        children: (0, LY.jsxs)(ZY.c, {
           level: 3,
           size: "medium",
           surface: "panel",
           className: "GameAchievementsPanelCard",
-          children: [(0, Sp.jsxs)("div", {
+          children: [(0, LY.jsxs)("div", {
             className: "GameAchievementsPanelHeader",
-            children: [(0, Sp.jsxs)("h2", {
+            children: [(0, LY.jsxs)("h2", {
               className: "GameAchievementsPanelTitle",
-              children: [(0, Sp.jsx)(jp.e, {
+              children: [(0, LY.jsx)(CY.e, {
                 name: "trophy"
-              }), Op("achievements:tab")]
-            }), null !== gp && Rp.total > 0 && (0, Sp.jsx)(Cp.c, {
-              value: Rp.unlocked,
-              target: Rp.total,
+              }), qY("achievements:tab")]
+            }), null !== bY && mY.total > 0 && (0, LY.jsx)(FY.c, {
+              value: mY.unlocked,
+              target: mY.total,
               compact: !0
-            }), null === gp && Rp.total > 0 && (0, Sp.jsx)("span", {
+            }), null === bY && mY.total > 0 && (0, LY.jsx)("span", {
               className: "GameAchievementsPanelCount",
-              children: Op("achievements:gameToEarn", {
-                count: Rp.total.toLocaleString(Dp.code)
+              children: qY("achievements:gameToEarn", {
+                count: mY.total.toLocaleString(BY.code)
               })
             })]
-          }), (0, Sp.jsxs)("div", {
+          }), (0, LY.jsxs)("div", {
             className: "GameAchievementsPanelList",
-            children: [(ip ? Vp : Vp.slice(0, Jp)).map((pp => (0, Sp.jsx)(Ap, {
-              view: pp,
-              context: sp
-            }, pp.key))), ip && vp.length > 0 && (0, Sp.jsx)(yp, {
-              secrets: vp
+            children: [(xY ? GY : GY.slice(0, hY)).map((YY => (0, LY.jsx)(rY, {
+              view: YY,
+              context: cY
+            }, YY.key))), xY && AY.length > 0 && (0, LY.jsx)(jY, {
+              secrets: AY
             })]
-          }), Lp && (0, Sp.jsx)(bp.Y, {
+          }), wY && (0, LY.jsx)(fY.Y, {
             className: "GameAchievementsPanelMore SmallTextLight",
             onClick: () => {
-              Up(!ip)
+              KY(!xY)
             },
-            children: ip ? Op("achievements:showLess") : Op("achievements:showAll", {
-              count: dp.length.toLocaleString(Dp.code)
+            children: xY ? qY("achievements:showLess") : qY("achievements:showAll", {
+              count: DY.length.toLocaleString(BY.code)
             })
           })]
         })
       })
     }
   },
-  38460: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp
+  38588: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY
     });
-    const Zp = 10
+    const lY = 10
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

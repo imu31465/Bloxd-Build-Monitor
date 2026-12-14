@@ -1,291 +1,291 @@
 export const id = 260;
 export const ids = [260];
 export const modules = {
-  37703: function(pp) {
-    var op;
-    "undefined" !== typeof self && self, op = function() {
-      return function(pp) {
-        var op = {};
+  37905: function(YY) {
+    var QY;
+    "undefined" !== typeof self && self, QY = function() {
+      return function(YY) {
+        var QY = {};
 
-        function gp(Zp) {
-          if (op[Zp]) return op[Zp].exports;
-          var Tp = op[Zp] = {
-            i: Zp,
+        function bY(lY) {
+          if (QY[lY]) return QY[lY].exports;
+          var HY = QY[lY] = {
+            i: lY,
             l: !1,
             exports: {}
           };
-          return pp[Zp].call(Tp.exports, Tp, Tp.exports, gp), Tp.l = !0, Tp.exports
+          return YY[lY].call(HY.exports, HY, HY.exports, bY), HY.l = !0, HY.exports
         }
-        return gp.m = pp, gp.c = op, gp.d = function(pp, op, Zp) {
-          gp.o(pp, op) || Object.defineProperty(pp, op, {
+        return bY.m = YY, bY.c = QY, bY.d = function(YY, QY, lY) {
+          bY.o(YY, QY) || Object.defineProperty(YY, QY, {
             configurable: !1,
             enumerable: !0,
-            get: Zp
+            get: lY
           })
-        }, gp.n = function(pp) {
-          var op = pp && pp.__esModule ? function() {
-            return pp.default
+        }, bY.n = function(YY) {
+          var QY = YY && YY.__esModule ? function() {
+            return YY.default
           } : function() {
-            return pp
+            return YY
           };
-          return gp.d(op, "a", op), op
-        }, gp.o = function(pp, op) {
-          return Object.prototype.hasOwnProperty.call(pp, op)
-        }, gp.p = "", gp(gp.s = 3)
-      }([function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+          return bY.d(QY, "a", QY), QY
+        }, bY.o = function(YY, QY) {
+          return Object.prototype.hasOwnProperty.call(YY, QY)
+        }, bY.p = "", bY(bY.s = 3)
+      }([function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = function() {
-          function pp(pp, op) {
-            this.width = op, this.height = pp.length / op, this.data = pp
+        var lY = function() {
+          function YY(YY, QY) {
+            this.width = QY, this.height = YY.length / QY, this.data = YY
           }
-          return pp.createEmpty = function(op, gp) {
-            return new pp(new Uint8ClampedArray(op * gp), op)
-          }, pp.prototype.get = function(pp, op) {
-            return !(pp < 0 || pp >= this.width || op < 0 || op >= this.height) && !!this.data[op * this.width + pp]
-          }, pp.prototype.set = function(pp, op, gp) {
-            this.data[op * this.width + pp] = gp ? 1 : 0
-          }, pp.prototype.setRegion = function(pp, op, gp, Zp, Tp) {
-            for (var zp = op; zp < op + Zp; zp++)
-              for (var Op = pp; Op < pp + gp; Op++) this.set(Op, zp, !!Tp)
-          }, pp
+          return YY.createEmpty = function(QY, bY) {
+            return new YY(new Uint8ClampedArray(QY * bY), QY)
+          }, YY.prototype.get = function(YY, QY) {
+            return !(YY < 0 || YY >= this.width || QY < 0 || QY >= this.height) && !!this.data[QY * this.width + YY]
+          }, YY.prototype.set = function(YY, QY, bY) {
+            this.data[QY * this.width + YY] = bY ? 1 : 0
+          }, YY.prototype.setRegion = function(YY, QY, bY, lY, HY) {
+            for (var vY = QY; vY < QY + lY; vY++)
+              for (var qY = YY; qY < YY + bY; qY++) this.set(qY, vY, !!HY)
+          }, YY
         }();
-        op.BitMatrix = Zp
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+        QY.BitMatrix = lY
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(2);
-        op.addOrSubtractGF = function(pp, op) {
-          return pp ^ op
+        var lY = bY(2);
+        QY.addOrSubtractGF = function(YY, QY) {
+          return YY ^ QY
         };
-        var Tp = function() {
-          function pp(pp, op, gp) {
-            this.primitive = pp, this.size = op, this.generatorBase = gp, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var Tp = 1, zp = 0; zp < this.size; zp++) this.expTable[zp] = Tp, (Tp *= 2) >= this.size && (Tp = (Tp ^ this.primitive) & this.size - 1);
-            for (zp = 0; zp < this.size - 1; zp++) this.logTable[this.expTable[zp]] = zp;
-            this.zero = new Zp.default(this, Uint8ClampedArray.from([0])), this.one = new Zp.default(this, Uint8ClampedArray.from([1]))
+        var HY = function() {
+          function YY(YY, QY, bY) {
+            this.primitive = YY, this.size = QY, this.generatorBase = bY, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var HY = 1, vY = 0; vY < this.size; vY++) this.expTable[vY] = HY, (HY *= 2) >= this.size && (HY = (HY ^ this.primitive) & this.size - 1);
+            for (vY = 0; vY < this.size - 1; vY++) this.logTable[this.expTable[vY]] = vY;
+            this.zero = new lY.default(this, Uint8ClampedArray.from([0])), this.one = new lY.default(this, Uint8ClampedArray.from([1]))
           }
-          return pp.prototype.multiply = function(pp, op) {
-            return 0 === pp || 0 === op ? 0 : this.expTable[(this.logTable[pp] + this.logTable[op]) % (this.size - 1)]
-          }, pp.prototype.inverse = function(pp) {
-            if (0 === pp) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[pp] - 1]
-          }, pp.prototype.buildMonomial = function(pp, op) {
-            if (pp < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === op) return this.zero;
-            var gp = new Uint8ClampedArray(pp + 1);
-            return gp[0] = op, new Zp.default(this, gp)
-          }, pp.prototype.log = function(pp) {
-            if (0 === pp) throw new Error("Can't take log(0)");
-            return this.logTable[pp]
-          }, pp.prototype.exp = function(pp) {
-            return this.expTable[pp]
-          }, pp
+          return YY.prototype.multiply = function(YY, QY) {
+            return 0 === YY || 0 === QY ? 0 : this.expTable[(this.logTable[YY] + this.logTable[QY]) % (this.size - 1)]
+          }, YY.prototype.inverse = function(YY) {
+            if (0 === YY) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[YY] - 1]
+          }, YY.prototype.buildMonomial = function(YY, QY) {
+            if (YY < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === QY) return this.zero;
+            var bY = new Uint8ClampedArray(YY + 1);
+            return bY[0] = QY, new lY.default(this, bY)
+          }, YY.prototype.log = function(YY) {
+            if (0 === YY) throw new Error("Can't take log(0)");
+            return this.logTable[YY]
+          }, YY.prototype.exp = function(YY) {
+            return this.expTable[YY]
+          }, YY
         }();
-        op.default = Tp
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+        QY.default = HY
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(1),
-          Tp = function() {
-            function pp(pp, op) {
-              if (0 === op.length) throw new Error("No coefficients.");
-              this.field = pp;
-              var gp = op.length;
-              if (gp > 1 && 0 === op[0]) {
-                for (var Zp = 1; Zp < gp && 0 === op[Zp];) Zp++;
-                if (Zp === gp) this.coefficients = pp.zero.coefficients;
+        var lY = bY(1),
+          HY = function() {
+            function YY(YY, QY) {
+              if (0 === QY.length) throw new Error("No coefficients.");
+              this.field = YY;
+              var bY = QY.length;
+              if (bY > 1 && 0 === QY[0]) {
+                for (var lY = 1; lY < bY && 0 === QY[lY];) lY++;
+                if (lY === bY) this.coefficients = YY.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(gp - Zp);
-                  for (var Tp = 0; Tp < this.coefficients.length; Tp++) this.coefficients[Tp] = op[Zp + Tp]
+                  this.coefficients = new Uint8ClampedArray(bY - lY);
+                  for (var HY = 0; HY < this.coefficients.length; HY++) this.coefficients[HY] = QY[lY + HY]
                 }
-              } else this.coefficients = op
+              } else this.coefficients = QY
             }
-            return pp.prototype.degree = function() {
+            return YY.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, pp.prototype.isZero = function() {
+            }, YY.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, pp.prototype.getCoefficient = function(pp) {
-              return this.coefficients[this.coefficients.length - 1 - pp]
-            }, pp.prototype.addOrSubtract = function(op) {
-              var gp;
-              if (this.isZero()) return op;
-              if (op.isZero()) return this;
-              var Tp = this.coefficients,
-                zp = op.coefficients;
-              Tp.length > zp.length && (Tp = (gp = [zp, Tp])[0], zp = gp[1]);
-              for (var Op = new Uint8ClampedArray(zp.length), Dp = zp.length - Tp.length, ap = 0; ap < Dp; ap++) Op[ap] = zp[ap];
-              for (ap = Dp; ap < zp.length; ap++) Op[ap] = Zp.addOrSubtractGF(Tp[ap - Dp], zp[ap]);
-              return new pp(this.field, Op)
-            }, pp.prototype.multiply = function(op) {
-              if (0 === op) return this.field.zero;
-              if (1 === op) return this;
-              for (var gp = this.coefficients.length, Zp = new Uint8ClampedArray(gp), Tp = 0; Tp < gp; Tp++) Zp[Tp] = this.field.multiply(this.coefficients[Tp], op);
-              return new pp(this.field, Zp)
-            }, pp.prototype.multiplyPoly = function(op) {
-              if (this.isZero() || op.isZero()) return this.field.zero;
-              for (var gp = this.coefficients, Tp = gp.length, zp = op.coefficients, Op = zp.length, Dp = new Uint8ClampedArray(Tp + Op - 1), ap = 0; ap < Tp; ap++)
-                for (var Bp = gp[ap], Ip = 0; Ip < Op; Ip++) Dp[ap + Ip] = Zp.addOrSubtractGF(Dp[ap + Ip], this.field.multiply(Bp, zp[Ip]));
-              return new pp(this.field, Dp)
-            }, pp.prototype.multiplyByMonomial = function(op, gp) {
-              if (op < 0) throw new Error("Invalid degree less than 0");
-              if (0 === gp) return this.field.zero;
-              for (var Zp = this.coefficients.length, Tp = new Uint8ClampedArray(Zp + op), zp = 0; zp < Zp; zp++) Tp[zp] = this.field.multiply(this.coefficients[zp], gp);
-              return new pp(this.field, Tp)
-            }, pp.prototype.evaluateAt = function(pp) {
-              var op = 0;
-              if (0 === pp) return this.getCoefficient(0);
-              var gp = this.coefficients.length;
-              if (1 === pp) return this.coefficients.forEach((function(pp) {
-                op = Zp.addOrSubtractGF(op, pp)
-              })), op;
-              op = this.coefficients[0];
-              for (var Tp = 1; Tp < gp; Tp++) op = Zp.addOrSubtractGF(this.field.multiply(pp, op), this.coefficients[Tp]);
-              return op
-            }, pp
+            }, YY.prototype.getCoefficient = function(YY) {
+              return this.coefficients[this.coefficients.length - 1 - YY]
+            }, YY.prototype.addOrSubtract = function(QY) {
+              var bY;
+              if (this.isZero()) return QY;
+              if (QY.isZero()) return this;
+              var HY = this.coefficients,
+                vY = QY.coefficients;
+              HY.length > vY.length && (HY = (bY = [vY, HY])[0], vY = bY[1]);
+              for (var qY = new Uint8ClampedArray(vY.length), BY = vY.length - HY.length, VY = 0; VY < BY; VY++) qY[VY] = vY[VY];
+              for (VY = BY; VY < vY.length; VY++) qY[VY] = lY.addOrSubtractGF(HY[VY - BY], vY[VY]);
+              return new YY(this.field, qY)
+            }, YY.prototype.multiply = function(QY) {
+              if (0 === QY) return this.field.zero;
+              if (1 === QY) return this;
+              for (var bY = this.coefficients.length, lY = new Uint8ClampedArray(bY), HY = 0; HY < bY; HY++) lY[HY] = this.field.multiply(this.coefficients[HY], QY);
+              return new YY(this.field, lY)
+            }, YY.prototype.multiplyPoly = function(QY) {
+              if (this.isZero() || QY.isZero()) return this.field.zero;
+              for (var bY = this.coefficients, HY = bY.length, vY = QY.coefficients, qY = vY.length, BY = new Uint8ClampedArray(HY + qY - 1), VY = 0; VY < HY; VY++)
+                for (var yY = bY[VY], pY = 0; pY < qY; pY++) BY[VY + pY] = lY.addOrSubtractGF(BY[VY + pY], this.field.multiply(yY, vY[pY]));
+              return new YY(this.field, BY)
+            }, YY.prototype.multiplyByMonomial = function(QY, bY) {
+              if (QY < 0) throw new Error("Invalid degree less than 0");
+              if (0 === bY) return this.field.zero;
+              for (var lY = this.coefficients.length, HY = new Uint8ClampedArray(lY + QY), vY = 0; vY < lY; vY++) HY[vY] = this.field.multiply(this.coefficients[vY], bY);
+              return new YY(this.field, HY)
+            }, YY.prototype.evaluateAt = function(YY) {
+              var QY = 0;
+              if (0 === YY) return this.getCoefficient(0);
+              var bY = this.coefficients.length;
+              if (1 === YY) return this.coefficients.forEach((function(YY) {
+                QY = lY.addOrSubtractGF(QY, YY)
+              })), QY;
+              QY = this.coefficients[0];
+              for (var HY = 1; HY < bY; HY++) QY = lY.addOrSubtractGF(this.field.multiply(YY, QY), this.coefficients[HY]);
+              return QY
+            }, YY
           }();
-        op.default = Tp
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+        QY.default = HY
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(4),
-          Tp = gp(5),
-          zp = gp(11),
-          Op = gp(12);
+        var lY = bY(4),
+          HY = bY(5),
+          vY = bY(11),
+          qY = bY(12);
 
-        function Dp(pp) {
-          var op = Op.locate(pp);
-          if (!op) return null;
-          for (var gp = 0, Zp = op; gp < Zp.length; gp++) {
-            var Dp = Zp[gp],
-              ap = zp.extract(pp, Dp),
-              Bp = Tp.decode(ap.matrix);
-            if (Bp) return {
-              binaryData: Bp.bytes,
-              data: Bp.text,
-              chunks: Bp.chunks,
-              version: Bp.version,
+        function BY(YY) {
+          var QY = qY.locate(YY);
+          if (!QY) return null;
+          for (var bY = 0, lY = QY; bY < lY.length; bY++) {
+            var BY = lY[bY],
+              VY = vY.extract(YY, BY),
+              yY = HY.decode(VY.matrix);
+            if (yY) return {
+              binaryData: yY.bytes,
+              data: yY.text,
+              chunks: yY.chunks,
+              version: yY.version,
               location: {
-                topRightCorner: ap.mappingFunction(Dp.dimension, 0),
-                topLeftCorner: ap.mappingFunction(0, 0),
-                bottomRightCorner: ap.mappingFunction(Dp.dimension, Dp.dimension),
-                bottomLeftCorner: ap.mappingFunction(0, Dp.dimension),
-                topRightFinderPattern: Dp.topRight,
-                topLeftFinderPattern: Dp.topLeft,
-                bottomLeftFinderPattern: Dp.bottomLeft,
-                bottomRightAlignmentPattern: Dp.alignmentPattern
+                topRightCorner: VY.mappingFunction(BY.dimension, 0),
+                topLeftCorner: VY.mappingFunction(0, 0),
+                bottomRightCorner: VY.mappingFunction(BY.dimension, BY.dimension),
+                bottomLeftCorner: VY.mappingFunction(0, BY.dimension),
+                topRightFinderPattern: BY.topRight,
+                topLeftFinderPattern: BY.topLeft,
+                bottomLeftFinderPattern: BY.bottomLeft,
+                bottomRightAlignmentPattern: BY.alignmentPattern
               }
             }
           }
           return null
         }
-        var ap = {
+        var VY = {
           inversionAttempts: "attemptBoth"
         };
 
-        function Bp(pp, op, gp, Tp) {
-          void 0 === Tp && (Tp = {});
-          var zp = ap;
-          Object.keys(zp || {}).forEach((function(pp) {
-            zp[pp] = Tp[pp] || zp[pp]
+        function yY(YY, QY, bY, HY) {
+          void 0 === HY && (HY = {});
+          var vY = VY;
+          Object.keys(vY || {}).forEach((function(YY) {
+            vY[YY] = HY[YY] || vY[YY]
           }));
-          var Op = "attemptBoth" === zp.inversionAttempts || "invertFirst" === zp.inversionAttempts,
-            Bp = "onlyInvert" === zp.inversionAttempts || "invertFirst" === zp.inversionAttempts,
-            Ip = Zp.binarize(pp, op, gp, Op),
-            lp = Ip.binarized,
-            bp = Ip.inverted,
-            jp = Dp(Bp ? bp : lp);
-          return jp || "attemptBoth" !== zp.inversionAttempts && "invertFirst" !== zp.inversionAttempts || (jp = Dp(Bp ? lp : bp)), jp
+          var qY = "attemptBoth" === vY.inversionAttempts || "invertFirst" === vY.inversionAttempts,
+            yY = "onlyInvert" === vY.inversionAttempts || "invertFirst" === vY.inversionAttempts,
+            pY = lY.binarize(YY, QY, bY, qY),
+            ZY = pY.binarized,
+            fY = pY.inverted,
+            CY = BY(yY ? fY : ZY);
+          return CY || "attemptBoth" !== vY.inversionAttempts && "invertFirst" !== vY.inversionAttempts || (CY = BY(yY ? ZY : fY)), CY
         }
-        Bp.default = Bp, op.default = Bp
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+        yY.default = yY, QY.default = yY
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(0);
+        var lY = bY(0);
 
-        function Tp(pp, op, gp) {
-          return pp < op ? op : pp > gp ? gp : pp
+        function HY(YY, QY, bY) {
+          return YY < QY ? QY : YY > bY ? bY : YY
         }
-        var zp = function() {
-          function pp(pp, op) {
-            this.width = pp, this.data = new Uint8ClampedArray(pp * op)
+        var vY = function() {
+          function YY(YY, QY) {
+            this.width = YY, this.data = new Uint8ClampedArray(YY * QY)
           }
-          return pp.prototype.get = function(pp, op) {
-            return this.data[op * this.width + pp]
-          }, pp.prototype.set = function(pp, op, gp) {
-            this.data[op * this.width + pp] = gp
-          }, pp
+          return YY.prototype.get = function(YY, QY) {
+            return this.data[QY * this.width + YY]
+          }, YY.prototype.set = function(YY, QY, bY) {
+            this.data[QY * this.width + YY] = bY
+          }, YY
         }();
-        op.binarize = function(pp, op, gp, Op) {
-          if (pp.length !== op * gp * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var Dp = new zp(op, gp), ap = 0; ap < op; ap++)
-            for (var Bp = 0; Bp < gp; Bp++) {
-              var Ip = pp[4 * (Bp * op + ap) + 0],
-                lp = pp[4 * (Bp * op + ap) + 1],
-                bp = pp[4 * (Bp * op + ap) + 2];
-              Dp.set(ap, Bp, .2126 * Ip + .7152 * lp + .0722 * bp)
+        QY.binarize = function(YY, QY, bY, qY) {
+          if (YY.length !== QY * bY * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var BY = new vY(QY, bY), VY = 0; VY < QY; VY++)
+            for (var yY = 0; yY < bY; yY++) {
+              var pY = YY[4 * (yY * QY + VY) + 0],
+                ZY = YY[4 * (yY * QY + VY) + 1],
+                fY = YY[4 * (yY * QY + VY) + 2];
+              BY.set(VY, yY, .2126 * pY + .7152 * ZY + .0722 * fY)
             }
-          for (var jp = Math.ceil(op / 8), qp = Math.ceil(gp / 8), Cp = new zp(jp, qp), ip = 0; ip < qp; ip++)
-            for (var Up = 0; Up < jp; Up++) {
-              var rp = 0,
-                dp = 1 / 0,
-                Vp = 0;
-              for (Bp = 0; Bp < 8; Bp++)
-                for (ap = 0; ap < 8; ap++) {
-                  var vp = Dp.get(8 * Up + ap, 8 * ip + Bp);
-                  rp += vp, dp = Math.min(dp, vp), Vp = Math.max(Vp, vp)
+          for (var CY = Math.ceil(QY / 8), oY = Math.ceil(bY / 8), FY = new vY(CY, oY), xY = 0; xY < oY; xY++)
+            for (var KY = 0; KY < CY; KY++) {
+              var eY = 0,
+                DY = 1 / 0,
+                GY = 0;
+              for (yY = 0; yY < 8; yY++)
+                for (VY = 0; VY < 8; VY++) {
+                  var AY = BY.get(8 * KY + VY, 8 * xY + yY);
+                  eY += AY, DY = Math.min(DY, AY), GY = Math.max(GY, AY)
                 }
-              var Sp = rp / Math.pow(8, 2);
-              if (Vp - dp <= 24 && (Sp = dp / 2, ip > 0 && Up > 0)) {
-                var Rp = (Cp.get(Up, ip - 1) + 2 * Cp.get(Up - 1, ip) + Cp.get(Up - 1, ip - 1)) / 4;
-                dp < Rp && (Sp = Rp)
+              var LY = eY / Math.pow(8, 2);
+              if (GY - DY <= 24 && (LY = DY / 2, xY > 0 && KY > 0)) {
+                var mY = (FY.get(KY, xY - 1) + 2 * FY.get(KY - 1, xY) + FY.get(KY - 1, xY - 1)) / 4;
+                DY < mY && (LY = mY)
               }
-              Cp.set(Up, ip, Sp)
+              FY.set(KY, xY, LY)
             }
-          var Fp = Zp.BitMatrix.createEmpty(op, gp),
-            Ap = null;
-          for (Op && (Ap = Zp.BitMatrix.createEmpty(op, gp)), ip = 0; ip < qp; ip++)
-            for (Up = 0; Up < jp; Up++) {
-              for (var yp = Tp(Up, 2, jp - 3), sp = Tp(ip, 2, qp - 3), Jp = (rp = 0, -2); Jp <= 2; Jp++)
-                for (var Lp = -2; Lp <= 2; Lp++) rp += Cp.get(yp + Jp, sp + Lp);
-              var kp = rp / 25;
-              for (Jp = 0; Jp < 8; Jp++)
-                for (Lp = 0; Lp < 8; Lp++) {
-                  ap = 8 * Up + Jp, Bp = 8 * ip + Lp;
-                  var Mp = Dp.get(ap, Bp);
-                  Fp.set(ap, Bp, Mp <= kp), Op && Ap.set(ap, Bp, !(Mp <= kp))
+          var PY = lY.BitMatrix.createEmpty(QY, bY),
+            rY = null;
+          for (qY && (rY = lY.BitMatrix.createEmpty(QY, bY)), xY = 0; xY < oY; xY++)
+            for (KY = 0; KY < CY; KY++) {
+              for (var jY = HY(KY, 2, CY - 3), cY = HY(xY, 2, oY - 3), hY = (eY = 0, -2); hY <= 2; hY++)
+                for (var wY = -2; wY <= 2; wY++) eY += FY.get(jY + hY, cY + wY);
+              var dY = eY / 25;
+              for (hY = 0; hY < 8; hY++)
+                for (wY = 0; wY < 8; wY++) {
+                  VY = 8 * KY + hY, yY = 8 * xY + wY;
+                  var gY = BY.get(VY, yY);
+                  PY.set(VY, yY, gY <= dY), qY && rY.set(VY, yY, !(gY <= dY))
                 }
             }
-          return Op ? {
-            binarized: Fp,
-            inverted: Ap
+          return qY ? {
+            binarized: PY,
+            inverted: rY
           } : {
-            binarized: Fp
+            binarized: PY
           }
         }
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(0),
-          Tp = gp(6),
-          zp = gp(9),
-          Op = gp(10);
+        var lY = bY(0),
+          HY = bY(6),
+          vY = bY(9),
+          qY = bY(10);
 
-        function Dp(pp, op) {
-          for (var gp = pp ^ op, Zp = 0; gp;) Zp++, gp &= gp - 1;
-          return Zp
+        function BY(YY, QY) {
+          for (var bY = YY ^ QY, lY = 0; bY;) lY++, bY &= bY - 1;
+          return lY
         }
 
-        function ap(pp, op) {
-          return op << 1 | pp
+        function VY(YY, QY) {
+          return QY << 1 | YY
         }
-        var Bp = [{
+        var yY = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          Ip = [function(pp) {
-            return (pp.y + pp.x) % 2 === 0
-          }, function(pp) {
-            return pp.y % 2 === 0
-          }, function(pp) {
-            return pp.x % 3 === 0
-          }, function(pp) {
-            return (pp.y + pp.x) % 3 === 0
-          }, function(pp) {
-            return (Math.floor(pp.y / 2) + Math.floor(pp.x / 3)) % 2 === 0
-          }, function(pp) {
-            return pp.x * pp.y % 2 + pp.x * pp.y % 3 === 0
-          }, function(pp) {
-            return (pp.y * pp.x % 2 + pp.y * pp.x % 3) % 2 === 0
-          }, function(pp) {
-            return ((pp.y + pp.x) % 2 + pp.y * pp.x % 3) % 2 === 0
+          pY = [function(YY) {
+            return (YY.y + YY.x) % 2 === 0
+          }, function(YY) {
+            return YY.y % 2 === 0
+          }, function(YY) {
+            return YY.x % 3 === 0
+          }, function(YY) {
+            return (YY.y + YY.x) % 3 === 0
+          }, function(YY) {
+            return (Math.floor(YY.y / 2) + Math.floor(YY.x / 3)) % 2 === 0
+          }, function(YY) {
+            return YY.x * YY.y % 2 + YY.x * YY.y % 3 === 0
+          }, function(YY) {
+            return (YY.y * YY.x % 2 + YY.y * YY.x % 3) % 2 === 0
+          }, function(YY) {
+            return ((YY.y + YY.x) % 2 + YY.y * YY.x % 3) % 2 === 0
           }];
 
-        function lp(pp, op, gp) {
-          for (var Tp = Ip[gp.dataMask], zp = pp.height, Op = function(pp) {
-              var op = 17 + 4 * pp.versionNumber,
-                gp = Zp.BitMatrix.createEmpty(op, op);
-              gp.setRegion(0, 0, 9, 9, !0), gp.setRegion(op - 8, 0, 8, 9, !0), gp.setRegion(0, op - 8, 9, 8, !0);
-              for (var Tp = 0, zp = pp.alignmentPatternCenters; Tp < zp.length; Tp++)
-                for (var Op = zp[Tp], Dp = 0, ap = pp.alignmentPatternCenters; Dp < ap.length; Dp++) {
-                  var Bp = ap[Dp];
-                  6 === Op && 6 === Bp || 6 === Op && Bp === op - 7 || Op === op - 7 && 6 === Bp || gp.setRegion(Op - 2, Bp - 2, 5, 5, !0)
+        function ZY(YY, QY, bY) {
+          for (var HY = pY[bY.dataMask], vY = YY.height, qY = function(YY) {
+              var QY = 17 + 4 * YY.versionNumber,
+                bY = lY.BitMatrix.createEmpty(QY, QY);
+              bY.setRegion(0, 0, 9, 9, !0), bY.setRegion(QY - 8, 0, 8, 9, !0), bY.setRegion(0, QY - 8, 9, 8, !0);
+              for (var HY = 0, vY = YY.alignmentPatternCenters; HY < vY.length; HY++)
+                for (var qY = vY[HY], BY = 0, VY = YY.alignmentPatternCenters; BY < VY.length; BY++) {
+                  var yY = VY[BY];
+                  6 === qY && 6 === yY || 6 === qY && yY === QY - 7 || qY === QY - 7 && 6 === yY || bY.setRegion(qY - 2, yY - 2, 5, 5, !0)
                 }
-              return gp.setRegion(6, 9, 1, op - 17, !0), gp.setRegion(9, 6, op - 17, 1, !0), pp.versionNumber > 6 && (gp.setRegion(op - 11, 0, 3, 6, !0), gp.setRegion(0, op - 11, 6, 3, !0)), gp
-            }(op), Dp = [], Bp = 0, lp = 0, bp = !0, jp = zp - 1; jp > 0; jp -= 2) {
-            6 === jp && jp--;
-            for (var qp = 0; qp < zp; qp++)
-              for (var Cp = bp ? zp - 1 - qp : qp, ip = 0; ip < 2; ip++) {
-                var Up = jp - ip;
-                if (!Op.get(Up, Cp)) {
-                  lp++;
-                  var rp = pp.get(Up, Cp);
-                  Tp({
-                    y: Cp,
-                    x: Up
-                  }) && (rp = !rp), Bp = ap(rp, Bp), 8 === lp && (Dp.push(Bp), lp = 0, Bp = 0)
+              return bY.setRegion(6, 9, 1, QY - 17, !0), bY.setRegion(9, 6, QY - 17, 1, !0), YY.versionNumber > 6 && (bY.setRegion(QY - 11, 0, 3, 6, !0), bY.setRegion(0, QY - 11, 6, 3, !0)), bY
+            }(QY), BY = [], yY = 0, ZY = 0, fY = !0, CY = vY - 1; CY > 0; CY -= 2) {
+            6 === CY && CY--;
+            for (var oY = 0; oY < vY; oY++)
+              for (var FY = fY ? vY - 1 - oY : oY, xY = 0; xY < 2; xY++) {
+                var KY = CY - xY;
+                if (!qY.get(KY, FY)) {
+                  ZY++;
+                  var eY = YY.get(KY, FY);
+                  HY({
+                    y: FY,
+                    x: KY
+                  }) && (eY = !eY), yY = VY(eY, yY), 8 === ZY && (BY.push(yY), ZY = 0, yY = 0)
                 }
               }
-            bp = !bp
+            fY = !fY
           }
-          return Dp
+          return BY
         }
 
-        function bp(pp) {
-          var op = function(pp) {
-            var op = pp.height,
-              gp = Math.floor((op - 17) / 4);
-            if (gp <= 6) return Op.VERSIONS[gp - 1];
-            for (var Zp = 0, Tp = 5; Tp >= 0; Tp--)
-              for (var zp = op - 9; zp >= op - 11; zp--) Zp = ap(pp.get(zp, Tp), Zp);
-            var Bp = 0;
-            for (zp = 5; zp >= 0; zp--)
-              for (Tp = op - 9; Tp >= op - 11; Tp--) Bp = ap(pp.get(zp, Tp), Bp);
-            for (var Ip, lp = 1 / 0, bp = 0, jp = Op.VERSIONS; bp < jp.length; bp++) {
-              var qp = jp[bp];
-              if (qp.infoBits === Zp || qp.infoBits === Bp) return qp;
-              var Cp = Dp(Zp, qp.infoBits);
-              Cp < lp && (Ip = qp, lp = Cp), (Cp = Dp(Bp, qp.infoBits)) < lp && (Ip = qp, lp = Cp)
+        function fY(YY) {
+          var QY = function(YY) {
+            var QY = YY.height,
+              bY = Math.floor((QY - 17) / 4);
+            if (bY <= 6) return qY.VERSIONS[bY - 1];
+            for (var lY = 0, HY = 5; HY >= 0; HY--)
+              for (var vY = QY - 9; vY >= QY - 11; vY--) lY = VY(YY.get(vY, HY), lY);
+            var yY = 0;
+            for (vY = 5; vY >= 0; vY--)
+              for (HY = QY - 9; HY >= QY - 11; HY--) yY = VY(YY.get(vY, HY), yY);
+            for (var pY, ZY = 1 / 0, fY = 0, CY = qY.VERSIONS; fY < CY.length; fY++) {
+              var oY = CY[fY];
+              if (oY.infoBits === lY || oY.infoBits === yY) return oY;
+              var FY = BY(lY, oY.infoBits);
+              FY < ZY && (pY = oY, ZY = FY), (FY = BY(yY, oY.infoBits)) < ZY && (pY = oY, ZY = FY)
             }
-            return lp <= 3 ? Ip : void 0
-          }(pp);
-          if (!op) return null;
-          var gp = function(pp) {
-            for (var op = 0, gp = 0; gp <= 8; gp++) 6 !== gp && (op = ap(pp.get(gp, 8), op));
-            for (var Zp = 7; Zp >= 0; Zp--) 6 !== Zp && (op = ap(pp.get(8, Zp), op));
-            var Tp = pp.height,
-              zp = 0;
-            for (Zp = Tp - 1; Zp >= Tp - 7; Zp--) zp = ap(pp.get(8, Zp), zp);
-            for (gp = Tp - 8; gp < Tp; gp++) zp = ap(pp.get(gp, 8), zp);
-            for (var Op = 1 / 0, Ip = null, lp = 0, bp = Bp; lp < bp.length; lp++) {
-              var jp = bp[lp],
-                qp = jp.bits,
-                Cp = jp.formatInfo;
-              if (qp === op || qp === zp) return Cp;
-              var ip = Dp(op, qp);
-              ip < Op && (Ip = Cp, Op = ip), op !== zp && (ip = Dp(zp, qp)) < Op && (Ip = Cp, Op = ip)
+            return ZY <= 3 ? pY : void 0
+          }(YY);
+          if (!QY) return null;
+          var bY = function(YY) {
+            for (var QY = 0, bY = 0; bY <= 8; bY++) 6 !== bY && (QY = VY(YY.get(bY, 8), QY));
+            for (var lY = 7; lY >= 0; lY--) 6 !== lY && (QY = VY(YY.get(8, lY), QY));
+            var HY = YY.height,
+              vY = 0;
+            for (lY = HY - 1; lY >= HY - 7; lY--) vY = VY(YY.get(8, lY), vY);
+            for (bY = HY - 8; bY < HY; bY++) vY = VY(YY.get(bY, 8), vY);
+            for (var qY = 1 / 0, pY = null, ZY = 0, fY = yY; ZY < fY.length; ZY++) {
+              var CY = fY[ZY],
+                oY = CY.bits,
+                FY = CY.formatInfo;
+              if (oY === QY || oY === vY) return FY;
+              var xY = BY(QY, oY);
+              xY < qY && (pY = FY, qY = xY), QY !== vY && (xY = BY(vY, oY)) < qY && (pY = FY, qY = xY)
             }
-            return Op <= 3 ? Ip : null
-          }(pp);
-          if (!gp) return null;
-          var Zp = function(pp, op, gp) {
-            var Zp = op.errorCorrectionLevels[gp],
-              Tp = [],
-              zp = 0;
-            if (Zp.ecBlocks.forEach((function(pp) {
-                for (var op = 0; op < pp.numBlocks; op++) Tp.push({
-                  numDataCodewords: pp.dataCodewordsPerBlock,
+            return qY <= 3 ? pY : null
+          }(YY);
+          if (!bY) return null;
+          var lY = function(YY, QY, bY) {
+            var lY = QY.errorCorrectionLevels[bY],
+              HY = [],
+              vY = 0;
+            if (lY.ecBlocks.forEach((function(YY) {
+                for (var QY = 0; QY < YY.numBlocks; QY++) HY.push({
+                  numDataCodewords: YY.dataCodewordsPerBlock,
                   codewords: []
-                }), zp += pp.dataCodewordsPerBlock + Zp.ecCodewordsPerBlock
-              })), pp.length < zp) return null;
-            pp = pp.slice(0, zp);
-            for (var Op = Zp.ecBlocks[0].dataCodewordsPerBlock, Dp = 0; Dp < Op; Dp++)
-              for (var ap = 0, Bp = Tp; ap < Bp.length; ap++) Bp[ap].codewords.push(pp.shift());
-            if (Zp.ecBlocks.length > 1) {
-              var Ip = Zp.ecBlocks[0].numBlocks,
-                lp = Zp.ecBlocks[1].numBlocks;
-              for (Dp = 0; Dp < lp; Dp++) Tp[Ip + Dp].codewords.push(pp.shift())
+                }), vY += YY.dataCodewordsPerBlock + lY.ecCodewordsPerBlock
+              })), YY.length < vY) return null;
+            YY = YY.slice(0, vY);
+            for (var qY = lY.ecBlocks[0].dataCodewordsPerBlock, BY = 0; BY < qY; BY++)
+              for (var VY = 0, yY = HY; VY < yY.length; VY++) yY[VY].codewords.push(YY.shift());
+            if (lY.ecBlocks.length > 1) {
+              var pY = lY.ecBlocks[0].numBlocks,
+                ZY = lY.ecBlocks[1].numBlocks;
+              for (BY = 0; BY < ZY; BY++) HY[pY + BY].codewords.push(YY.shift())
             }
-            for (; pp.length > 0;)
-              for (var bp = 0, jp = Tp; bp < jp.length; bp++) jp[bp].codewords.push(pp.shift());
-            return Tp
-          }(lp(pp, op, gp), op, gp.errorCorrectionLevel);
-          if (!Zp) return null;
-          for (var Ip = Zp.reduce((function(pp, op) {
-              return pp + op.numDataCodewords
-            }), 0), bp = new Uint8ClampedArray(Ip), jp = 0, qp = 0, Cp = Zp; qp < Cp.length; qp++) {
-            var ip = Cp[qp],
-              Up = zp.decode(ip.codewords, ip.codewords.length - ip.numDataCodewords);
-            if (!Up) return null;
-            for (var rp = 0; rp < ip.numDataCodewords; rp++) bp[jp++] = Up[rp]
+            for (; YY.length > 0;)
+              for (var fY = 0, CY = HY; fY < CY.length; fY++) CY[fY].codewords.push(YY.shift());
+            return HY
+          }(ZY(YY, QY, bY), QY, bY.errorCorrectionLevel);
+          if (!lY) return null;
+          for (var pY = lY.reduce((function(YY, QY) {
+              return YY + QY.numDataCodewords
+            }), 0), fY = new Uint8ClampedArray(pY), CY = 0, oY = 0, FY = lY; oY < FY.length; oY++) {
+            var xY = FY[oY],
+              KY = vY.decode(xY.codewords, xY.codewords.length - xY.numDataCodewords);
+            if (!KY) return null;
+            for (var eY = 0; eY < xY.numDataCodewords; eY++) fY[CY++] = KY[eY]
           }
           try {
-            return Tp.decode(bp, op.versionNumber)
-          } catch (dp) {
+            return HY.decode(fY, QY.versionNumber)
+          } catch (DY) {
             return null
           }
         }
-        op.decode = function(pp) {
-          if (null == pp) return null;
-          var op = bp(pp);
-          if (op) return op;
-          for (var gp = 0; gp < pp.width; gp++)
-            for (var Zp = gp + 1; Zp < pp.height; Zp++) pp.get(gp, Zp) !== pp.get(Zp, gp) && (pp.set(gp, Zp, !pp.get(gp, Zp)), pp.set(Zp, gp, !pp.get(Zp, gp)));
-          return bp(pp)
+        QY.decode = function(YY) {
+          if (null == YY) return null;
+          var QY = fY(YY);
+          if (QY) return QY;
+          for (var bY = 0; bY < YY.width; bY++)
+            for (var lY = bY + 1; lY < YY.height; lY++) YY.get(bY, lY) !== YY.get(lY, bY) && (YY.set(bY, lY, !YY.get(bY, lY)), YY.set(lY, bY, !YY.get(lY, bY)));
+          return fY(YY)
         }
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp, Tp, zp = gp(7),
-          Op = gp(8);
+        var lY, HY, vY = bY(7),
+          qY = bY(8);
 
-        function Dp(pp, op) {
-          for (var gp = [], Zp = "", Tp = [10, 12, 14][op], zp = pp.readBits(Tp); zp >= 3;) {
-            if ((Bp = pp.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var Op = Math.floor(Bp / 100),
-              Dp = Math.floor(Bp / 10) % 10,
-              ap = Bp % 10;
-            gp.push(48 + Op, 48 + Dp, 48 + ap), Zp += Op.toString() + Dp.toString() + ap.toString(), zp -= 3
+        function BY(YY, QY) {
+          for (var bY = [], lY = "", HY = [10, 12, 14][QY], vY = YY.readBits(HY); vY >= 3;) {
+            if ((yY = YY.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var qY = Math.floor(yY / 100),
+              BY = Math.floor(yY / 10) % 10,
+              VY = yY % 10;
+            bY.push(48 + qY, 48 + BY, 48 + VY), lY += qY.toString() + BY.toString() + VY.toString(), vY -= 3
           }
-          if (2 === zp) {
-            if ((Bp = pp.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            Op = Math.floor(Bp / 10), Dp = Bp % 10, gp.push(48 + Op, 48 + Dp), Zp += Op.toString() + Dp.toString()
-          } else if (1 === zp) {
-            var Bp;
-            if ((Bp = pp.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            gp.push(48 + Bp), Zp += Bp.toString()
+          if (2 === vY) {
+            if ((yY = YY.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            qY = Math.floor(yY / 10), BY = yY % 10, bY.push(48 + qY, 48 + BY), lY += qY.toString() + BY.toString()
+          } else if (1 === vY) {
+            var yY;
+            if ((yY = YY.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            bY.push(48 + yY), lY += yY.toString()
           }
           return {
-            bytes: gp,
-            text: Zp
+            bytes: bY,
+            text: lY
           }
-        }! function(pp) {
-          pp.Numeric = "numeric", pp.Alphanumeric = "alphanumeric", pp.Byte = "byte", pp.Kanji = "kanji", pp.ECI = "eci"
-        }(Zp = op.Mode || (op.Mode = {})),
-        function(pp) {
-          pp[pp.Terminator = 0] = "Terminator", pp[pp.Numeric = 1] = "Numeric", pp[pp.Alphanumeric = 2] = "Alphanumeric", pp[pp.Byte = 4] = "Byte", pp[pp.Kanji = 8] = "Kanji", pp[pp.ECI = 7] = "ECI"
-        }(Tp || (Tp = {}));
-        var ap = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(YY) {
+          YY.Numeric = "numeric", YY.Alphanumeric = "alphanumeric", YY.Byte = "byte", YY.Kanji = "kanji", YY.ECI = "eci"
+        }(lY = QY.Mode || (QY.Mode = {})),
+        function(YY) {
+          YY[YY.Terminator = 0] = "Terminator", YY[YY.Numeric = 1] = "Numeric", YY[YY.Alphanumeric = 2] = "Alphanumeric", YY[YY.Byte = 4] = "Byte", YY[YY.Kanji = 8] = "Kanji", YY[YY.ECI = 7] = "ECI"
+        }(HY || (HY = {}));
+        var VY = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function Bp(pp, op) {
-          for (var gp = [], Zp = "", Tp = [9, 11, 13][op], zp = pp.readBits(Tp); zp >= 2;) {
-            var Op = pp.readBits(11),
-              Dp = Math.floor(Op / 45),
-              Bp = Op % 45;
-            gp.push(ap[Dp].charCodeAt(0), ap[Bp].charCodeAt(0)), Zp += ap[Dp] + ap[Bp], zp -= 2
+        function yY(YY, QY) {
+          for (var bY = [], lY = "", HY = [9, 11, 13][QY], vY = YY.readBits(HY); vY >= 2;) {
+            var qY = YY.readBits(11),
+              BY = Math.floor(qY / 45),
+              yY = qY % 45;
+            bY.push(VY[BY].charCodeAt(0), VY[yY].charCodeAt(0)), lY += VY[BY] + VY[yY], vY -= 2
           }
-          return 1 === zp && (Dp = pp.readBits(6), gp.push(ap[Dp].charCodeAt(0)), Zp += ap[Dp]), {
-            bytes: gp,
-            text: Zp
+          return 1 === vY && (BY = YY.readBits(6), bY.push(VY[BY].charCodeAt(0)), lY += VY[BY]), {
+            bytes: bY,
+            text: lY
           }
         }
 
-        function Ip(pp, op) {
-          for (var gp = [], Zp = "", Tp = [8, 16, 16][op], zp = pp.readBits(Tp), Op = 0; Op < zp; Op++) {
-            var Dp = pp.readBits(8);
-            gp.push(Dp)
+        function pY(YY, QY) {
+          for (var bY = [], lY = "", HY = [8, 16, 16][QY], vY = YY.readBits(HY), qY = 0; qY < vY; qY++) {
+            var BY = YY.readBits(8);
+            bY.push(BY)
           }
           try {
-            Zp += decodeURIComponent(gp.map((function(pp) {
-              return "%" + ("0" + pp.toString(16)).substr(-2)
+            lY += decodeURIComponent(bY.map((function(YY) {
+              return "%" + ("0" + YY.toString(16)).substr(-2)
             })).join(""))
-          } catch (ap) {}
+          } catch (VY) {}
           return {
-            bytes: gp,
-            text: Zp
+            bytes: bY,
+            text: lY
           }
         }
 
-        function lp(pp, op) {
-          for (var gp = [], Zp = "", Tp = [8, 10, 12][op], zp = pp.readBits(Tp), Dp = 0; Dp < zp; Dp++) {
-            var ap = pp.readBits(13),
-              Bp = Math.floor(ap / 192) << 8 | ap % 192;
-            Bp += Bp < 7936 ? 33088 : 49472, gp.push(Bp >> 8, 255 & Bp), Zp += String.fromCharCode(Op.shiftJISTable[Bp])
+        function ZY(YY, QY) {
+          for (var bY = [], lY = "", HY = [8, 10, 12][QY], vY = YY.readBits(HY), BY = 0; BY < vY; BY++) {
+            var VY = YY.readBits(13),
+              yY = Math.floor(VY / 192) << 8 | VY % 192;
+            yY += yY < 7936 ? 33088 : 49472, bY.push(yY >> 8, 255 & yY), lY += String.fromCharCode(qY.shiftJISTable[yY])
           }
           return {
-            bytes: gp,
-            text: Zp
+            bytes: bY,
+            text: lY
           }
         }
-        op.decode = function(pp, op) {
-          for (var gp, Op, ap, bp, jp = new zp.BitStream(pp), qp = op <= 9 ? 0 : op <= 26 ? 1 : 2, Cp = {
+        QY.decode = function(YY, QY) {
+          for (var bY, qY, VY, fY, CY = new vY.BitStream(YY), oY = QY <= 9 ? 0 : QY <= 26 ? 1 : 2, FY = {
               text: "",
               bytes: [],
               chunks: [],
-              version: op
-            }; jp.available() >= 4;) {
-            var ip = jp.readBits(4);
-            if (ip === Tp.Terminator) return Cp;
-            if (ip === Tp.ECI) 0 === jp.readBits(1) ? Cp.chunks.push({
-              type: Zp.ECI,
-              assignmentNumber: jp.readBits(7)
-            }) : 0 === jp.readBits(1) ? Cp.chunks.push({
-              type: Zp.ECI,
-              assignmentNumber: jp.readBits(14)
-            }) : 0 === jp.readBits(1) ? Cp.chunks.push({
-              type: Zp.ECI,
-              assignmentNumber: jp.readBits(21)
-            }) : Cp.chunks.push({
-              type: Zp.ECI,
+              version: QY
+            }; CY.available() >= 4;) {
+            var xY = CY.readBits(4);
+            if (xY === HY.Terminator) return FY;
+            if (xY === HY.ECI) 0 === CY.readBits(1) ? FY.chunks.push({
+              type: lY.ECI,
+              assignmentNumber: CY.readBits(7)
+            }) : 0 === CY.readBits(1) ? FY.chunks.push({
+              type: lY.ECI,
+              assignmentNumber: CY.readBits(14)
+            }) : 0 === CY.readBits(1) ? FY.chunks.push({
+              type: lY.ECI,
+              assignmentNumber: CY.readBits(21)
+            }) : FY.chunks.push({
+              type: lY.ECI,
               assignmentNumber: -1
             });
-            else if (ip === Tp.Numeric) {
-              var Up = Dp(jp, qp);
-              Cp.text += Up.text, (gp = Cp.bytes).push.apply(gp, Up.bytes), Cp.chunks.push({
-                type: Zp.Numeric,
-                text: Up.text
+            else if (xY === HY.Numeric) {
+              var KY = BY(CY, oY);
+              FY.text += KY.text, (bY = FY.bytes).push.apply(bY, KY.bytes), FY.chunks.push({
+                type: lY.Numeric,
+                text: KY.text
               })
-            } else if (ip === Tp.Alphanumeric) {
-              var rp = Bp(jp, qp);
-              Cp.text += rp.text, (Op = Cp.bytes).push.apply(Op, rp.bytes), Cp.chunks.push({
-                type: Zp.Alphanumeric,
-                text: rp.text
+            } else if (xY === HY.Alphanumeric) {
+              var eY = yY(CY, oY);
+              FY.text += eY.text, (qY = FY.bytes).push.apply(qY, eY.bytes), FY.chunks.push({
+                type: lY.Alphanumeric,
+                text: eY.text
               })
-            } else if (ip === Tp.Byte) {
-              var dp = Ip(jp, qp);
-              Cp.text += dp.text, (ap = Cp.bytes).push.apply(ap, dp.bytes), Cp.chunks.push({
-                type: Zp.Byte,
-                bytes: dp.bytes,
-                text: dp.text
+            } else if (xY === HY.Byte) {
+              var DY = pY(CY, oY);
+              FY.text += DY.text, (VY = FY.bytes).push.apply(VY, DY.bytes), FY.chunks.push({
+                type: lY.Byte,
+                bytes: DY.bytes,
+                text: DY.text
               })
-            } else if (ip === Tp.Kanji) {
-              var Vp = lp(jp, qp);
-              Cp.text += Vp.text, (bp = Cp.bytes).push.apply(bp, Vp.bytes), Cp.chunks.push({
-                type: Zp.Kanji,
-                bytes: Vp.bytes,
-                text: Vp.text
+            } else if (xY === HY.Kanji) {
+              var GY = ZY(CY, oY);
+              FY.text += GY.text, (fY = FY.bytes).push.apply(fY, GY.bytes), FY.chunks.push({
+                type: lY.Kanji,
+                bytes: GY.bytes,
+                text: GY.text
               })
             }
           }
-          if (0 === jp.available() || 0 === jp.readBits(jp.available())) return Cp
+          if (0 === CY.available() || 0 === CY.readBits(CY.available())) return FY
         }
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = function() {
-          function pp(pp) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = pp
+        var lY = function() {
+          function YY(YY) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = YY
           }
-          return pp.prototype.readBits = function(pp) {
-            if (pp < 1 || pp > 32 || pp > this.available()) throw new Error("Cannot read " + pp.toString() + " bits");
-            var op = 0;
+          return YY.prototype.readBits = function(YY) {
+            if (YY < 1 || YY > 32 || YY > this.available()) throw new Error("Cannot read " + YY.toString() + " bits");
+            var QY = 0;
             if (this.bitOffset > 0) {
-              var gp = 8 - this.bitOffset,
-                Zp = pp < gp ? pp : gp,
-                Tp = 255 >> 8 - Zp << (zp = gp - Zp);
-              op = (this.bytes[this.byteOffset] & Tp) >> zp, pp -= Zp, this.bitOffset += Zp, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var bY = 8 - this.bitOffset,
+                lY = YY < bY ? YY : bY,
+                HY = 255 >> 8 - lY << (vY = bY - lY);
+              QY = (this.bytes[this.byteOffset] & HY) >> vY, YY -= lY, this.bitOffset += lY, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (pp > 0) {
-              for (; pp >= 8;) op = op << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, pp -= 8;
-              var zp;
-              if (pp > 0) Tp = 255 >> (zp = 8 - pp) << zp, op = op << pp | (this.bytes[this.byteOffset] & Tp) >> zp, this.bitOffset += pp
+            if (YY > 0) {
+              for (; YY >= 8;) QY = QY << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, YY -= 8;
+              var vY;
+              if (YY > 0) HY = 255 >> (vY = 8 - YY) << vY, QY = QY << YY | (this.bytes[this.byteOffset] & HY) >> vY, this.bitOffset += YY
             }
-            return op
-          }, pp.prototype.available = function() {
+            return QY
+          }, YY.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, pp
+          }, YY
         }();
-        op.BitStream = Zp
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+        QY.BitStream = lY
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
-        }), op.shiftJISTable = {
+        }), QY.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(1),
-          Tp = gp(2);
-        op.decode = function(pp, op) {
-          var gp = new Uint8ClampedArray(pp.length);
-          gp.set(pp);
-          for (var zp = new Zp.default(285, 256, 0), Op = new Tp.default(zp, gp), Dp = new Uint8ClampedArray(op), ap = !1, Bp = 0; Bp < op; Bp++) {
-            var Ip = Op.evaluateAt(zp.exp(Bp + zp.generatorBase));
-            Dp[Dp.length - 1 - Bp] = Ip, 0 !== Ip && (ap = !0)
+        var lY = bY(1),
+          HY = bY(2);
+        QY.decode = function(YY, QY) {
+          var bY = new Uint8ClampedArray(YY.length);
+          bY.set(YY);
+          for (var vY = new lY.default(285, 256, 0), qY = new HY.default(vY, bY), BY = new Uint8ClampedArray(QY), VY = !1, yY = 0; yY < QY; yY++) {
+            var pY = qY.evaluateAt(vY.exp(yY + vY.generatorBase));
+            BY[BY.length - 1 - yY] = pY, 0 !== pY && (VY = !0)
           }
-          if (!ap) return gp;
-          var lp = new Tp.default(zp, Dp),
-            bp = function(pp, op, gp, Zp) {
-              var Tp;
-              op.degree() < gp.degree() && (op = (Tp = [gp, op])[0], gp = Tp[1]);
-              for (var zp = op, Op = gp, Dp = pp.zero, ap = pp.one; Op.degree() >= Zp / 2;) {
-                var Bp = zp,
-                  Ip = Dp;
-                if (Dp = ap, (zp = Op).isZero()) return null;
-                Op = Bp;
-                for (var lp = pp.zero, bp = zp.getCoefficient(zp.degree()), jp = pp.inverse(bp); Op.degree() >= zp.degree() && !Op.isZero();) {
-                  var qp = Op.degree() - zp.degree(),
-                    Cp = pp.multiply(Op.getCoefficient(Op.degree()), jp);
-                  lp = lp.addOrSubtract(pp.buildMonomial(qp, Cp)), Op = Op.addOrSubtract(zp.multiplyByMonomial(qp, Cp))
+          if (!VY) return bY;
+          var ZY = new HY.default(vY, BY),
+            fY = function(YY, QY, bY, lY) {
+              var HY;
+              QY.degree() < bY.degree() && (QY = (HY = [bY, QY])[0], bY = HY[1]);
+              for (var vY = QY, qY = bY, BY = YY.zero, VY = YY.one; qY.degree() >= lY / 2;) {
+                var yY = vY,
+                  pY = BY;
+                if (BY = VY, (vY = qY).isZero()) return null;
+                qY = yY;
+                for (var ZY = YY.zero, fY = vY.getCoefficient(vY.degree()), CY = YY.inverse(fY); qY.degree() >= vY.degree() && !qY.isZero();) {
+                  var oY = qY.degree() - vY.degree(),
+                    FY = YY.multiply(qY.getCoefficient(qY.degree()), CY);
+                  ZY = ZY.addOrSubtract(YY.buildMonomial(oY, FY)), qY = qY.addOrSubtract(vY.multiplyByMonomial(oY, FY))
                 }
-                if (ap = lp.multiplyPoly(Dp).addOrSubtract(Ip), Op.degree() >= zp.degree()) return null
+                if (VY = ZY.multiplyPoly(BY).addOrSubtract(pY), qY.degree() >= vY.degree()) return null
               }
-              var ip = ap.getCoefficient(0);
-              if (0 === ip) return null;
-              var Up = pp.inverse(ip);
-              return [ap.multiply(Up), Op.multiply(Up)]
-            }(zp, zp.buildMonomial(op, 1), lp, op);
-          if (null === bp) return null;
-          var jp = function(pp, op) {
-            var gp = op.degree();
-            if (1 === gp) return [op.getCoefficient(1)];
-            for (var Zp = new Array(gp), Tp = 0, zp = 1; zp < pp.size && Tp < gp; zp++) 0 === op.evaluateAt(zp) && (Zp[Tp] = pp.inverse(zp), Tp++);
-            return Tp !== gp ? null : Zp
-          }(zp, bp[0]);
-          if (null == jp) return null;
-          for (var qp = function(pp, op, gp) {
-              for (var Tp = gp.length, zp = new Array(Tp), Op = 0; Op < Tp; Op++) {
-                for (var Dp = pp.inverse(gp[Op]), ap = 1, Bp = 0; Bp < Tp; Bp++) Op !== Bp && (ap = pp.multiply(ap, Zp.addOrSubtractGF(1, pp.multiply(gp[Bp], Dp))));
-                zp[Op] = pp.multiply(op.evaluateAt(Dp), pp.inverse(ap)), 0 !== pp.generatorBase && (zp[Op] = pp.multiply(zp[Op], Dp))
+              var xY = VY.getCoefficient(0);
+              if (0 === xY) return null;
+              var KY = YY.inverse(xY);
+              return [VY.multiply(KY), qY.multiply(KY)]
+            }(vY, vY.buildMonomial(QY, 1), ZY, QY);
+          if (null === fY) return null;
+          var CY = function(YY, QY) {
+            var bY = QY.degree();
+            if (1 === bY) return [QY.getCoefficient(1)];
+            for (var lY = new Array(bY), HY = 0, vY = 1; vY < YY.size && HY < bY; vY++) 0 === QY.evaluateAt(vY) && (lY[HY] = YY.inverse(vY), HY++);
+            return HY !== bY ? null : lY
+          }(vY, fY[0]);
+          if (null == CY) return null;
+          for (var oY = function(YY, QY, bY) {
+              for (var HY = bY.length, vY = new Array(HY), qY = 0; qY < HY; qY++) {
+                for (var BY = YY.inverse(bY[qY]), VY = 1, yY = 0; yY < HY; yY++) qY !== yY && (VY = YY.multiply(VY, lY.addOrSubtractGF(1, YY.multiply(bY[yY], BY))));
+                vY[qY] = YY.multiply(QY.evaluateAt(BY), YY.inverse(VY)), 0 !== YY.generatorBase && (vY[qY] = YY.multiply(vY[qY], BY))
               }
-              return zp
-            }(zp, bp[1], jp), Cp = 0; Cp < jp.length; Cp++) {
-            var ip = gp.length - 1 - zp.log(jp[Cp]);
-            if (ip < 0) return null;
-            gp[ip] = Zp.addOrSubtractGF(gp[ip], qp[Cp])
+              return vY
+            }(vY, fY[1], CY), FY = 0; FY < CY.length; FY++) {
+            var xY = bY.length - 1 - vY.log(CY[FY]);
+            if (xY < 0) return null;
+            bY[xY] = lY.addOrSubtractGF(bY[xY], oY[FY])
           }
-          return gp
+          return bY
         }
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
-        }), op.VERSIONS = [{
+        }), QY.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = gp(0);
+        var lY = bY(0);
 
-        function Tp(pp, op, gp, Zp) {
-          var Tp = pp.x - op.x + gp.x - Zp.x,
-            zp = pp.y - op.y + gp.y - Zp.y;
-          if (0 === Tp && 0 === zp) return {
-            a11: op.x - pp.x,
-            a12: op.y - pp.y,
+        function HY(YY, QY, bY, lY) {
+          var HY = YY.x - QY.x + bY.x - lY.x,
+            vY = YY.y - QY.y + bY.y - lY.y;
+          if (0 === HY && 0 === vY) return {
+            a11: QY.x - YY.x,
+            a12: QY.y - YY.y,
             a13: 0,
-            a21: gp.x - op.x,
-            a22: gp.y - op.y,
+            a21: bY.x - QY.x,
+            a22: bY.y - QY.y,
             a23: 0,
-            a31: pp.x,
-            a32: pp.y,
+            a31: YY.x,
+            a32: YY.y,
             a33: 1
           };
-          var Op = op.x - gp.x,
-            Dp = Zp.x - gp.x,
-            ap = op.y - gp.y,
-            Bp = Zp.y - gp.y,
-            Ip = Op * Bp - Dp * ap,
-            lp = (Tp * Bp - Dp * zp) / Ip,
-            bp = (Op * zp - Tp * ap) / Ip;
+          var qY = QY.x - bY.x,
+            BY = lY.x - bY.x,
+            VY = QY.y - bY.y,
+            yY = lY.y - bY.y,
+            pY = qY * yY - BY * VY,
+            ZY = (HY * yY - BY * vY) / pY,
+            fY = (qY * vY - HY * VY) / pY;
           return {
-            a11: op.x - pp.x + lp * op.x,
-            a12: op.y - pp.y + lp * op.y,
-            a13: lp,
-            a21: Zp.x - pp.x + bp * Zp.x,
-            a22: Zp.y - pp.y + bp * Zp.y,
-            a23: bp,
-            a31: pp.x,
-            a32: pp.y,
+            a11: QY.x - YY.x + ZY * QY.x,
+            a12: QY.y - YY.y + ZY * QY.y,
+            a13: ZY,
+            a21: lY.x - YY.x + fY * lY.x,
+            a22: lY.y - YY.y + fY * lY.y,
+            a23: fY,
+            a31: YY.x,
+            a32: YY.y,
             a33: 1
           }
         }
-        op.extract = function(pp, op) {
-          for (var gp, zp, Op = function(pp, op, gp, Zp) {
-              var zp = Tp(pp, op, gp, Zp);
+        QY.extract = function(YY, QY) {
+          for (var bY, vY, qY = function(YY, QY, bY, lY) {
+              var vY = HY(YY, QY, bY, lY);
               return {
-                a11: zp.a22 * zp.a33 - zp.a23 * zp.a32,
-                a12: zp.a13 * zp.a32 - zp.a12 * zp.a33,
-                a13: zp.a12 * zp.a23 - zp.a13 * zp.a22,
-                a21: zp.a23 * zp.a31 - zp.a21 * zp.a33,
-                a22: zp.a11 * zp.a33 - zp.a13 * zp.a31,
-                a23: zp.a13 * zp.a21 - zp.a11 * zp.a23,
-                a31: zp.a21 * zp.a32 - zp.a22 * zp.a31,
-                a32: zp.a12 * zp.a31 - zp.a11 * zp.a32,
-                a33: zp.a11 * zp.a22 - zp.a12 * zp.a21
+                a11: vY.a22 * vY.a33 - vY.a23 * vY.a32,
+                a12: vY.a13 * vY.a32 - vY.a12 * vY.a33,
+                a13: vY.a12 * vY.a23 - vY.a13 * vY.a22,
+                a21: vY.a23 * vY.a31 - vY.a21 * vY.a33,
+                a22: vY.a11 * vY.a33 - vY.a13 * vY.a31,
+                a23: vY.a13 * vY.a21 - vY.a11 * vY.a23,
+                a31: vY.a21 * vY.a32 - vY.a22 * vY.a31,
+                a32: vY.a12 * vY.a31 - vY.a11 * vY.a32,
+                a33: vY.a11 * vY.a22 - vY.a12 * vY.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: op.dimension - 3.5,
+              x: QY.dimension - 3.5,
               y: 3.5
             }, {
-              x: op.dimension - 6.5,
-              y: op.dimension - 6.5
+              x: QY.dimension - 6.5,
+              y: QY.dimension - 6.5
             }, {
               x: 3.5,
-              y: op.dimension - 3.5
-            }), Dp = Tp(op.topLeft, op.topRight, op.alignmentPattern, op.bottomLeft), ap = (zp = Op, {
-              a11: (gp = Dp).a11 * zp.a11 + gp.a21 * zp.a12 + gp.a31 * zp.a13,
-              a12: gp.a12 * zp.a11 + gp.a22 * zp.a12 + gp.a32 * zp.a13,
-              a13: gp.a13 * zp.a11 + gp.a23 * zp.a12 + gp.a33 * zp.a13,
-              a21: gp.a11 * zp.a21 + gp.a21 * zp.a22 + gp.a31 * zp.a23,
-              a22: gp.a12 * zp.a21 + gp.a22 * zp.a22 + gp.a32 * zp.a23,
-              a23: gp.a13 * zp.a21 + gp.a23 * zp.a22 + gp.a33 * zp.a23,
-              a31: gp.a11 * zp.a31 + gp.a21 * zp.a32 + gp.a31 * zp.a33,
-              a32: gp.a12 * zp.a31 + gp.a22 * zp.a32 + gp.a32 * zp.a33,
-              a33: gp.a13 * zp.a31 + gp.a23 * zp.a32 + gp.a33 * zp.a33
-            }), Bp = Zp.BitMatrix.createEmpty(op.dimension, op.dimension), Ip = function(pp, op) {
-              var gp = ap.a13 * pp + ap.a23 * op + ap.a33;
+              y: QY.dimension - 3.5
+            }), BY = HY(QY.topLeft, QY.topRight, QY.alignmentPattern, QY.bottomLeft), VY = (vY = qY, {
+              a11: (bY = BY).a11 * vY.a11 + bY.a21 * vY.a12 + bY.a31 * vY.a13,
+              a12: bY.a12 * vY.a11 + bY.a22 * vY.a12 + bY.a32 * vY.a13,
+              a13: bY.a13 * vY.a11 + bY.a23 * vY.a12 + bY.a33 * vY.a13,
+              a21: bY.a11 * vY.a21 + bY.a21 * vY.a22 + bY.a31 * vY.a23,
+              a22: bY.a12 * vY.a21 + bY.a22 * vY.a22 + bY.a32 * vY.a23,
+              a23: bY.a13 * vY.a21 + bY.a23 * vY.a22 + bY.a33 * vY.a23,
+              a31: bY.a11 * vY.a31 + bY.a21 * vY.a32 + bY.a31 * vY.a33,
+              a32: bY.a12 * vY.a31 + bY.a22 * vY.a32 + bY.a32 * vY.a33,
+              a33: bY.a13 * vY.a31 + bY.a23 * vY.a32 + bY.a33 * vY.a33
+            }), yY = lY.BitMatrix.createEmpty(QY.dimension, QY.dimension), pY = function(YY, QY) {
+              var bY = VY.a13 * YY + VY.a23 * QY + VY.a33;
               return {
-                x: (ap.a11 * pp + ap.a21 * op + ap.a31) / gp,
-                y: (ap.a12 * pp + ap.a22 * op + ap.a32) / gp
+                x: (VY.a11 * YY + VY.a21 * QY + VY.a31) / bY,
+                y: (VY.a12 * YY + VY.a22 * QY + VY.a32) / bY
               }
-            }, lp = 0; lp < op.dimension; lp++)
-            for (var bp = 0; bp < op.dimension; bp++) {
-              var jp = Ip(bp + .5, lp + .5);
-              Bp.set(bp, lp, pp.get(Math.floor(jp.x), Math.floor(jp.y)))
+            }, ZY = 0; ZY < QY.dimension; ZY++)
+            for (var fY = 0; fY < QY.dimension; fY++) {
+              var CY = pY(fY + .5, ZY + .5);
+              yY.set(fY, ZY, YY.get(Math.floor(CY.x), Math.floor(CY.y)))
             }
           return {
-            matrix: Bp,
-            mappingFunction: Ip
+            matrix: yY,
+            mappingFunction: pY
           }
         }
-      }, function(pp, op, gp) {
-        Object.defineProperty(op, "__esModule", {
+      }, function(YY, QY, bY) {
+        Object.defineProperty(QY, "__esModule", {
           value: !0
         });
-        var Zp = function(pp, op) {
-          return Math.sqrt(Math.pow(op.x - pp.x, 2) + Math.pow(op.y - pp.y, 2))
+        var lY = function(YY, QY) {
+          return Math.sqrt(Math.pow(QY.x - YY.x, 2) + Math.pow(QY.y - YY.y, 2))
         };
 
-        function Tp(pp) {
-          return pp.reduce((function(pp, op) {
-            return pp + op
+        function HY(YY) {
+          return YY.reduce((function(YY, QY) {
+            return YY + QY
           }))
         }
 
-        function zp(pp, op, gp, Tp) {
-          var zp, Op, Dp, ap, Bp = [{
-              x: Math.floor(pp.x),
-              y: Math.floor(pp.y)
+        function vY(YY, QY, bY, HY) {
+          var vY, qY, BY, VY, yY = [{
+              x: Math.floor(YY.x),
+              y: Math.floor(YY.y)
             }],
-            Ip = Math.abs(op.y - pp.y) > Math.abs(op.x - pp.x);
-          Ip ? (zp = Math.floor(pp.y), Op = Math.floor(pp.x), Dp = Math.floor(op.y), ap = Math.floor(op.x)) : (zp = Math.floor(pp.x), Op = Math.floor(pp.y), Dp = Math.floor(op.x), ap = Math.floor(op.y));
-          for (var lp = Math.abs(Dp - zp), bp = Math.abs(ap - Op), jp = Math.floor(-lp / 2), qp = zp < Dp ? 1 : -1, Cp = Op < ap ? 1 : -1, ip = !0, Up = zp, rp = Op; Up !== Dp + qp; Up += qp) {
-            var dp = Ip ? rp : Up,
-              Vp = Ip ? Up : rp;
-            if (gp.get(dp, Vp) !== ip && (ip = !ip, Bp.push({
-                x: dp,
-                y: Vp
-              }), Bp.length === Tp + 1)) break;
-            if ((jp += bp) > 0) {
-              if (rp === ap) break;
-              rp += Cp, jp -= lp
+            pY = Math.abs(QY.y - YY.y) > Math.abs(QY.x - YY.x);
+          pY ? (vY = Math.floor(YY.y), qY = Math.floor(YY.x), BY = Math.floor(QY.y), VY = Math.floor(QY.x)) : (vY = Math.floor(YY.x), qY = Math.floor(YY.y), BY = Math.floor(QY.x), VY = Math.floor(QY.y));
+          for (var ZY = Math.abs(BY - vY), fY = Math.abs(VY - qY), CY = Math.floor(-ZY / 2), oY = vY < BY ? 1 : -1, FY = qY < VY ? 1 : -1, xY = !0, KY = vY, eY = qY; KY !== BY + oY; KY += oY) {
+            var DY = pY ? eY : KY,
+              GY = pY ? KY : eY;
+            if (bY.get(DY, GY) !== xY && (xY = !xY, yY.push({
+                x: DY,
+                y: GY
+              }), yY.length === HY + 1)) break;
+            if ((CY += fY) > 0) {
+              if (eY === VY) break;
+              eY += FY, CY -= ZY
             }
           }
-          for (var vp = [], Sp = 0; Sp < Tp; Sp++) Bp[Sp] && Bp[Sp + 1] ? vp.push(Zp(Bp[Sp], Bp[Sp + 1])) : vp.push(0);
-          return vp
+          for (var AY = [], LY = 0; LY < HY; LY++) yY[LY] && yY[LY + 1] ? AY.push(lY(yY[LY], yY[LY + 1])) : AY.push(0);
+          return AY
         }
 
-        function Op(pp, op, gp, Zp) {
-          var Tp, Op = op.y - pp.y,
-            Dp = op.x - pp.x,
-            ap = zp(pp, op, gp, Math.ceil(Zp / 2)),
-            Bp = zp(pp, {
-              x: pp.x - Dp,
-              y: pp.y - Op
-            }, gp, Math.ceil(Zp / 2)),
-            Ip = ap.shift() + Bp.shift() - 1;
-          return (Tp = Bp.concat(Ip)).concat.apply(Tp, ap)
+        function qY(YY, QY, bY, lY) {
+          var HY, qY = QY.y - YY.y,
+            BY = QY.x - YY.x,
+            VY = vY(YY, QY, bY, Math.ceil(lY / 2)),
+            yY = vY(YY, {
+              x: YY.x - BY,
+              y: YY.y - qY
+            }, bY, Math.ceil(lY / 2)),
+            pY = VY.shift() + yY.shift() - 1;
+          return (HY = yY.concat(pY)).concat.apply(HY, VY)
         }
 
-        function Dp(pp, op) {
-          var gp = Tp(pp) / Tp(op),
-            Zp = 0;
-          return op.forEach((function(op, Tp) {
-            Zp += Math.pow(pp[Tp] - op * gp, 2)
+        function BY(YY, QY) {
+          var bY = HY(YY) / HY(QY),
+            lY = 0;
+          return QY.forEach((function(QY, HY) {
+            lY += Math.pow(YY[HY] - QY * bY, 2)
           })), {
-            averageSize: gp,
-            error: Zp
+            averageSize: bY,
+            error: lY
           }
         }
 
-        function ap(pp, op, gp) {
+        function VY(YY, QY, bY) {
           try {
-            var Zp = Op(pp, {
+            var lY = qY(YY, {
                 x: -1,
-                y: pp.y
-              }, gp, op.length),
-              Tp = Op(pp, {
-                x: pp.x,
+                y: YY.y
+              }, bY, QY.length),
+              HY = qY(YY, {
+                x: YY.x,
                 y: -1
-              }, gp, op.length),
-              zp = Op(pp, {
-                x: Math.max(0, pp.x - pp.y) - 1,
-                y: Math.max(0, pp.y - pp.x) - 1
-              }, gp, op.length),
-              ap = Op(pp, {
-                x: Math.min(gp.width, pp.x + pp.y) + 1,
-                y: Math.min(gp.height, pp.y + pp.x) + 1
-              }, gp, op.length),
-              Bp = Dp(Zp, op),
-              Ip = Dp(Tp, op),
-              lp = Dp(zp, op),
-              bp = Dp(ap, op),
-              jp = Math.sqrt(Bp.error * Bp.error + Ip.error * Ip.error + lp.error * lp.error + bp.error * bp.error),
-              qp = (Bp.averageSize + Ip.averageSize + lp.averageSize + bp.averageSize) / 4;
-            return jp + (Math.pow(Bp.averageSize - qp, 2) + Math.pow(Ip.averageSize - qp, 2) + Math.pow(lp.averageSize - qp, 2) + Math.pow(bp.averageSize - qp, 2)) / qp
-          } catch (Cp) {
+              }, bY, QY.length),
+              vY = qY(YY, {
+                x: Math.max(0, YY.x - YY.y) - 1,
+                y: Math.max(0, YY.y - YY.x) - 1
+              }, bY, QY.length),
+              VY = qY(YY, {
+                x: Math.min(bY.width, YY.x + YY.y) + 1,
+                y: Math.min(bY.height, YY.y + YY.x) + 1
+              }, bY, QY.length),
+              yY = BY(lY, QY),
+              pY = BY(HY, QY),
+              ZY = BY(vY, QY),
+              fY = BY(VY, QY),
+              CY = Math.sqrt(yY.error * yY.error + pY.error * pY.error + ZY.error * ZY.error + fY.error * fY.error),
+              oY = (yY.averageSize + pY.averageSize + ZY.averageSize + fY.averageSize) / 4;
+            return CY + (Math.pow(yY.averageSize - oY, 2) + Math.pow(pY.averageSize - oY, 2) + Math.pow(ZY.averageSize - oY, 2) + Math.pow(fY.averageSize - oY, 2)) / oY
+          } catch (FY) {
             return 1 / 0
           }
         }
 
-        function Bp(pp, op) {
-          for (var gp = Math.round(op.x); pp.get(gp, Math.round(op.y));) gp--;
-          for (var Zp = Math.round(op.x); pp.get(Zp, Math.round(op.y));) Zp++;
-          for (var Tp = (gp + Zp) / 2, zp = Math.round(op.y); pp.get(Math.round(Tp), zp);) zp--;
-          for (var Op = Math.round(op.y); pp.get(Math.round(Tp), Op);) Op++;
+        function yY(YY, QY) {
+          for (var bY = Math.round(QY.x); YY.get(bY, Math.round(QY.y));) bY--;
+          for (var lY = Math.round(QY.x); YY.get(lY, Math.round(QY.y));) lY++;
+          for (var HY = (bY + lY) / 2, vY = Math.round(QY.y); YY.get(Math.round(HY), vY);) vY--;
+          for (var qY = Math.round(QY.y); YY.get(Math.round(HY), qY);) qY++;
           return {
-            x: Tp,
-            y: (zp + Op) / 2
+            x: HY,
+            y: (vY + qY) / 2
           }
         }
 
-        function Ip(pp, op, gp, zp, Dp) {
-          var Bp, Ip, lp;
+        function pY(YY, QY, bY, vY, BY) {
+          var yY, pY, ZY;
           try {
-            Bp = function(pp, op, gp, zp) {
-              var Dp = (Tp(Op(pp, gp, zp, 5)) / 7 + Tp(Op(pp, op, zp, 5)) / 7 + Tp(Op(gp, pp, zp, 5)) / 7 + Tp(Op(op, pp, zp, 5)) / 7) / 4;
-              if (Dp < 1) throw new Error("Invalid module size");
-              var ap = Math.round(Zp(pp, op) / Dp),
-                Bp = Math.round(Zp(pp, gp) / Dp),
-                Ip = Math.floor((ap + Bp) / 2) + 7;
-              switch (Ip % 4) {
+            yY = function(YY, QY, bY, vY) {
+              var BY = (HY(qY(YY, bY, vY, 5)) / 7 + HY(qY(YY, QY, vY, 5)) / 7 + HY(qY(bY, YY, vY, 5)) / 7 + HY(qY(QY, YY, vY, 5)) / 7) / 4;
+              if (BY < 1) throw new Error("Invalid module size");
+              var VY = Math.round(lY(YY, QY) / BY),
+                yY = Math.round(lY(YY, bY) / BY),
+                pY = Math.floor((VY + yY) / 2) + 7;
+              switch (pY % 4) {
                 case 0:
-                  Ip++;
+                  pY++;
                   break;
                 case 2:
-                  Ip--
+                  pY--
               }
               return {
-                dimension: Ip,
-                moduleSize: Dp
+                dimension: pY,
+                moduleSize: BY
               }
-            }(zp, gp, Dp, pp), Ip = Bp.dimension, lp = Bp.moduleSize
-          } catch (rp) {
+            }(vY, bY, BY, YY), pY = yY.dimension, ZY = yY.moduleSize
+          } catch (eY) {
             return null
           }
-          var bp = gp.x - zp.x + Dp.x,
-            jp = gp.y - zp.y + Dp.y,
-            qp = (Zp(zp, Dp) + Zp(zp, gp)) / 2 / lp,
-            Cp = 1 - 3 / qp,
-            ip = {
-              x: zp.x + Cp * (bp - zp.x),
-              y: zp.y + Cp * (jp - zp.y)
+          var fY = bY.x - vY.x + BY.x,
+            CY = bY.y - vY.y + BY.y,
+            oY = (lY(vY, BY) + lY(vY, bY)) / 2 / ZY,
+            FY = 1 - 3 / oY,
+            xY = {
+              x: vY.x + FY * (fY - vY.x),
+              y: vY.y + FY * (CY - vY.y)
             },
-            Up = op.map((function(op) {
-              var gp = (op.top.startX + op.top.endX + op.bottom.startX + op.bottom.endX) / 4,
-                zp = (op.top.y + op.bottom.y + 1) / 2;
-              if (pp.get(Math.floor(gp), Math.floor(zp))) {
-                var Op = [op.top.endX - op.top.startX, op.bottom.endX - op.bottom.startX, op.bottom.y - op.top.y + 1];
-                return Tp(Op), {
-                  x: gp,
-                  y: zp,
-                  score: ap({
-                    x: Math.floor(gp),
-                    y: Math.floor(zp)
-                  }, [1, 1, 1], pp) + Zp({
-                    x: gp,
-                    y: zp
-                  }, ip)
+            KY = QY.map((function(QY) {
+              var bY = (QY.top.startX + QY.top.endX + QY.bottom.startX + QY.bottom.endX) / 4,
+                vY = (QY.top.y + QY.bottom.y + 1) / 2;
+              if (YY.get(Math.floor(bY), Math.floor(vY))) {
+                var qY = [QY.top.endX - QY.top.startX, QY.bottom.endX - QY.bottom.startX, QY.bottom.y - QY.top.y + 1];
+                return HY(qY), {
+                  x: bY,
+                  y: vY,
+                  score: VY({
+                    x: Math.floor(bY),
+                    y: Math.floor(vY)
+                  }, [1, 1, 1], YY) + lY({
+                    x: bY,
+                    y: vY
+                  }, xY)
                 }
               }
-            })).filter((function(pp) {
-              return !!pp
-            })).sort((function(pp, op) {
-              return pp.score - op.score
+            })).filter((function(YY) {
+              return !!YY
+            })).sort((function(YY, QY) {
+              return YY.score - QY.score
             }));
           return {
-            alignmentPattern: qp >= 15 && Up.length ? Up[0] : ip,
-            dimension: Ip
+            alignmentPattern: oY >= 15 && KY.length ? KY[0] : xY,
+            dimension: pY
           }
         }
-        op.locate = function(pp) {
-          for (var op = [], gp = [], zp = [], Op = [], Dp = function(Zp) {
-              for (var Dp = 0, ap = !1, Bp = [0, 0, 0, 0, 0], Ip = function(op) {
-                  var zp = pp.get(op, Zp);
-                  if (zp === ap) Dp++;
+        QY.locate = function(YY) {
+          for (var QY = [], bY = [], vY = [], qY = [], BY = function(lY) {
+              for (var BY = 0, VY = !1, yY = [0, 0, 0, 0, 0], pY = function(QY) {
+                  var vY = YY.get(QY, lY);
+                  if (vY === VY) BY++;
                   else {
-                    Bp = [Bp[1], Bp[2], Bp[3], Bp[4], Dp], Dp = 1, ap = zp;
-                    var Ip = Tp(Bp) / 7,
-                      lp = Math.abs(Bp[0] - Ip) < Ip && Math.abs(Bp[1] - Ip) < Ip && Math.abs(Bp[2] - 3 * Ip) < 3 * Ip && Math.abs(Bp[3] - Ip) < Ip && Math.abs(Bp[4] - Ip) < Ip && !zp,
-                      bp = Tp(Bp.slice(-3)) / 3,
-                      jp = Math.abs(Bp[2] - bp) < bp && Math.abs(Bp[3] - bp) < bp && Math.abs(Bp[4] - bp) < bp && zp;
-                    if (lp) {
-                      var qp = op - Bp[3] - Bp[4],
-                        Cp = qp - Bp[2],
-                        ip = {
-                          startX: Cp,
-                          endX: qp,
-                          y: Zp
+                    yY = [yY[1], yY[2], yY[3], yY[4], BY], BY = 1, VY = vY;
+                    var pY = HY(yY) / 7,
+                      ZY = Math.abs(yY[0] - pY) < pY && Math.abs(yY[1] - pY) < pY && Math.abs(yY[2] - 3 * pY) < 3 * pY && Math.abs(yY[3] - pY) < pY && Math.abs(yY[4] - pY) < pY && !vY,
+                      fY = HY(yY.slice(-3)) / 3,
+                      CY = Math.abs(yY[2] - fY) < fY && Math.abs(yY[3] - fY) < fY && Math.abs(yY[4] - fY) < fY && vY;
+                    if (ZY) {
+                      var oY = QY - yY[3] - yY[4],
+                        FY = oY - yY[2],
+                        xY = {
+                          startX: FY,
+                          endX: oY,
+                          y: lY
                         };
-                      (Up = gp.filter((function(pp) {
-                        return Cp >= pp.bottom.startX && Cp <= pp.bottom.endX || qp >= pp.bottom.startX && Cp <= pp.bottom.endX || Cp <= pp.bottom.startX && qp >= pp.bottom.endX && Bp[2] / (pp.bottom.endX - pp.bottom.startX) < 1.5 && Bp[2] / (pp.bottom.endX - pp.bottom.startX) > .5
-                      }))).length > 0 ? Up[0].bottom = ip : gp.push({
-                        top: ip,
-                        bottom: ip
+                      (KY = bY.filter((function(YY) {
+                        return FY >= YY.bottom.startX && FY <= YY.bottom.endX || oY >= YY.bottom.startX && FY <= YY.bottom.endX || FY <= YY.bottom.startX && oY >= YY.bottom.endX && yY[2] / (YY.bottom.endX - YY.bottom.startX) < 1.5 && yY[2] / (YY.bottom.endX - YY.bottom.startX) > .5
+                      }))).length > 0 ? KY[0].bottom = xY : bY.push({
+                        top: xY,
+                        bottom: xY
                       })
                     }
-                    if (jp) {
-                      var Up, rp = op - Bp[4],
-                        dp = rp - Bp[3];
-                      ip = {
-                        startX: dp,
-                        y: Zp,
-                        endX: rp
-                      }, (Up = Op.filter((function(pp) {
-                        return dp >= pp.bottom.startX && dp <= pp.bottom.endX || rp >= pp.bottom.startX && dp <= pp.bottom.endX || dp <= pp.bottom.startX && rp >= pp.bottom.endX && Bp[2] / (pp.bottom.endX - pp.bottom.startX) < 1.5 && Bp[2] / (pp.bottom.endX - pp.bottom.startX) > .5
-                      }))).length > 0 ? Up[0].bottom = ip : Op.push({
-                        top: ip,
-                        bottom: ip
+                    if (CY) {
+                      var KY, eY = QY - yY[4],
+                        DY = eY - yY[3];
+                      xY = {
+                        startX: DY,
+                        y: lY,
+                        endX: eY
+                      }, (KY = qY.filter((function(YY) {
+                        return DY >= YY.bottom.startX && DY <= YY.bottom.endX || eY >= YY.bottom.startX && DY <= YY.bottom.endX || DY <= YY.bottom.startX && eY >= YY.bottom.endX && yY[2] / (YY.bottom.endX - YY.bottom.startX) < 1.5 && yY[2] / (YY.bottom.endX - YY.bottom.startX) > .5
+                      }))).length > 0 ? KY[0].bottom = xY : qY.push({
+                        top: xY,
+                        bottom: xY
                       })
                     }
                   }
-                }, lp = -1; lp <= pp.width; lp++) Ip(lp);
-              op.push.apply(op, gp.filter((function(pp) {
-                return pp.bottom.y !== Zp && pp.bottom.y - pp.top.y >= 2
-              }))), gp = gp.filter((function(pp) {
-                return pp.bottom.y === Zp
-              })), zp.push.apply(zp, Op.filter((function(pp) {
-                return pp.bottom.y !== Zp
-              }))), Op = Op.filter((function(pp) {
-                return pp.bottom.y === Zp
+                }, ZY = -1; ZY <= YY.width; ZY++) pY(ZY);
+              QY.push.apply(QY, bY.filter((function(YY) {
+                return YY.bottom.y !== lY && YY.bottom.y - YY.top.y >= 2
+              }))), bY = bY.filter((function(YY) {
+                return YY.bottom.y === lY
+              })), vY.push.apply(vY, qY.filter((function(YY) {
+                return YY.bottom.y !== lY
+              }))), qY = qY.filter((function(YY) {
+                return YY.bottom.y === lY
               }))
-            }, lp = 0; lp <= pp.height; lp++) Dp(lp);
-          op.push.apply(op, gp.filter((function(pp) {
-            return pp.bottom.y - pp.top.y >= 2
-          }))), zp.push.apply(zp, Op);
-          var bp = op.filter((function(pp) {
-            return pp.bottom.y - pp.top.y >= 2
-          })).map((function(op) {
-            var gp = (op.top.startX + op.top.endX + op.bottom.startX + op.bottom.endX) / 4,
-              Zp = (op.top.y + op.bottom.y + 1) / 2;
-            if (pp.get(Math.round(gp), Math.round(Zp))) {
-              var zp = [op.top.endX - op.top.startX, op.bottom.endX - op.bottom.startX, op.bottom.y - op.top.y + 1],
-                Op = Tp(zp) / zp.length;
+            }, ZY = 0; ZY <= YY.height; ZY++) BY(ZY);
+          QY.push.apply(QY, bY.filter((function(YY) {
+            return YY.bottom.y - YY.top.y >= 2
+          }))), vY.push.apply(vY, qY);
+          var fY = QY.filter((function(YY) {
+            return YY.bottom.y - YY.top.y >= 2
+          })).map((function(QY) {
+            var bY = (QY.top.startX + QY.top.endX + QY.bottom.startX + QY.bottom.endX) / 4,
+              lY = (QY.top.y + QY.bottom.y + 1) / 2;
+            if (YY.get(Math.round(bY), Math.round(lY))) {
+              var vY = [QY.top.endX - QY.top.startX, QY.bottom.endX - QY.bottom.startX, QY.bottom.y - QY.top.y + 1],
+                qY = HY(vY) / vY.length;
               return {
-                score: ap({
-                  x: Math.round(gp),
-                  y: Math.round(Zp)
-                }, [1, 1, 3, 1, 1], pp),
-                x: gp,
-                y: Zp,
-                size: Op
+                score: VY({
+                  x: Math.round(bY),
+                  y: Math.round(lY)
+                }, [1, 1, 3, 1, 1], YY),
+                x: bY,
+                y: lY,
+                size: qY
               }
             }
-          })).filter((function(pp) {
-            return !!pp
-          })).sort((function(pp, op) {
-            return pp.score - op.score
-          })).map((function(pp, op, gp) {
-            if (op > 4) return null;
-            var Zp = gp.filter((function(pp, gp) {
-              return op !== gp
-            })).map((function(op) {
+          })).filter((function(YY) {
+            return !!YY
+          })).sort((function(YY, QY) {
+            return YY.score - QY.score
+          })).map((function(YY, QY, bY) {
+            if (QY > 4) return null;
+            var lY = bY.filter((function(YY, bY) {
+              return QY !== bY
+            })).map((function(QY) {
               return {
-                x: op.x,
-                y: op.y,
-                score: op.score + Math.pow(op.size - pp.size, 2) / pp.size,
-                size: op.size
+                x: QY.x,
+                y: QY.y,
+                score: QY.score + Math.pow(QY.size - YY.size, 2) / YY.size,
+                size: QY.size
               }
-            })).sort((function(pp, op) {
-              return pp.score - op.score
+            })).sort((function(YY, QY) {
+              return YY.score - QY.score
             }));
-            if (Zp.length < 2) return null;
-            var Tp = pp.score + Zp[0].score + Zp[1].score;
+            if (lY.length < 2) return null;
+            var HY = YY.score + lY[0].score + lY[1].score;
             return {
-              points: [pp].concat(Zp.slice(0, 2)),
-              score: Tp
+              points: [YY].concat(lY.slice(0, 2)),
+              score: HY
             }
-          })).filter((function(pp) {
-            return !!pp
-          })).sort((function(pp, op) {
-            return pp.score - op.score
+          })).filter((function(YY) {
+            return !!YY
+          })).sort((function(YY, QY) {
+            return YY.score - QY.score
           }));
-          if (0 === bp.length) return null;
-          var jp = function(pp, op, gp) {
-              var Tp, zp, Op, Dp, ap, Bp, Ip, lp = Zp(pp, op),
-                bp = Zp(op, gp),
-                jp = Zp(pp, gp);
-              return bp >= lp && bp >= jp ? (ap = (Tp = [op, pp, gp])[0], Bp = Tp[1], Ip = Tp[2]) : jp >= bp && jp >= lp ? (ap = (zp = [pp, op, gp])[0], Bp = zp[1], Ip = zp[2]) : (ap = (Op = [pp, gp, op])[0], Bp = Op[1], Ip = Op[2]), (Ip.x - Bp.x) * (ap.y - Bp.y) - (Ip.y - Bp.y) * (ap.x - Bp.x) < 0 && (ap = (Dp = [Ip, ap])[0], Ip = Dp[1]), {
-                bottomLeft: ap,
-                topLeft: Bp,
-                topRight: Ip
+          if (0 === fY.length) return null;
+          var CY = function(YY, QY, bY) {
+              var HY, vY, qY, BY, VY, yY, pY, ZY = lY(YY, QY),
+                fY = lY(QY, bY),
+                CY = lY(YY, bY);
+              return fY >= ZY && fY >= CY ? (VY = (HY = [QY, YY, bY])[0], yY = HY[1], pY = HY[2]) : CY >= fY && CY >= ZY ? (VY = (vY = [YY, QY, bY])[0], yY = vY[1], pY = vY[2]) : (VY = (qY = [YY, bY, QY])[0], yY = qY[1], pY = qY[2]), (pY.x - yY.x) * (VY.y - yY.y) - (pY.y - yY.y) * (VY.x - yY.x) < 0 && (VY = (BY = [pY, VY])[0], pY = BY[1]), {
+                bottomLeft: VY,
+                topLeft: yY,
+                topRight: pY
               }
-            }(bp[0].points[0], bp[0].points[1], bp[0].points[2]),
-            qp = jp.topRight,
-            Cp = jp.topLeft,
-            ip = jp.bottomLeft,
-            Up = Ip(pp, zp, qp, Cp, ip),
-            rp = [];
-          Up && rp.push({
+            }(fY[0].points[0], fY[0].points[1], fY[0].points[2]),
+            oY = CY.topRight,
+            FY = CY.topLeft,
+            xY = CY.bottomLeft,
+            KY = pY(YY, vY, oY, FY, xY),
+            eY = [];
+          KY && eY.push({
             alignmentPattern: {
-              x: Up.alignmentPattern.x,
-              y: Up.alignmentPattern.y
+              x: KY.alignmentPattern.x,
+              y: KY.alignmentPattern.y
             },
             bottomLeft: {
-              x: ip.x,
-              y: ip.y
+              x: xY.x,
+              y: xY.y
             },
-            dimension: Up.dimension,
+            dimension: KY.dimension,
             topLeft: {
-              x: Cp.x,
-              y: Cp.y
+              x: FY.x,
+              y: FY.y
             },
             topRight: {
-              x: qp.x,
-              y: qp.y
+              x: oY.x,
+              y: oY.y
             }
           });
-          var dp = Bp(pp, qp),
-            Vp = Bp(pp, Cp),
-            vp = Bp(pp, ip),
-            Sp = Ip(pp, zp, dp, Vp, vp);
-          return Sp && rp.push({
+          var DY = yY(YY, oY),
+            GY = yY(YY, FY),
+            AY = yY(YY, xY),
+            LY = pY(YY, vY, DY, GY, AY);
+          return LY && eY.push({
             alignmentPattern: {
-              x: Sp.alignmentPattern.x,
-              y: Sp.alignmentPattern.y
+              x: LY.alignmentPattern.x,
+              y: LY.alignmentPattern.y
             },
             bottomLeft: {
-              x: vp.x,
-              y: vp.y
+              x: AY.x,
+              y: AY.y
             },
             topLeft: {
-              x: Vp.x,
-              y: Vp.y
+              x: GY.x,
+              y: GY.y
             },
             topRight: {
-              x: dp.x,
-              y: dp.y
+              x: DY.x,
+              y: DY.y
             },
-            dimension: Sp.dimension
-          }), 0 === rp.length ? null : rp
+            dimension: LY.dimension
+          }), 0 === eY.length ? null : eY
         }
       }]).default
-    }, pp.exports = op()
+    }, YY.exports = QY()
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

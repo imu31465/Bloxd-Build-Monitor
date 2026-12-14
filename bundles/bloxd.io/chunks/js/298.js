@@ -1,335 +1,335 @@
 export const id = 298;
 export const ids = [298];
 export const modules = {
-  43549: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      openMobLineupPreview: () => Qp,
-      openMobPreview: () => xp,
-      openPetPreview: () => Ep
+  43803: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      openMobLineupPreview: () => nY,
+      openMobPreview: () => sY,
+      openPetPreview: () => MY
     });
-    var Zp = gp(42133),
-      Tp = gp(42425),
-      zp = gp(43555),
-      Op = gp(42738),
-      Dp = gp(42747),
-      ap = gp(42625),
-      Bp = gp(43565),
-      Ip = gp(44455),
-      lp = gp(44464),
-      bp = gp(41204),
-      jp = gp(43570),
-      qp = gp(43585),
-      Cp = gp(43600),
-      ip = gp(43603),
-      Up = gp(43744),
-      rp = gp(43613),
-      dp = gp(3329),
-      Vp = gp(44467),
-      vp = gp(3257);
-    const Sp = new Map;
+    var lY = bY(42412),
+      HY = bY(42690),
+      vY = bY(43811),
+      qY = bY(42991),
+      BY = bY(42996),
+      VY = bY(42880),
+      yY = bY(43822),
+      pY = bY(44706),
+      ZY = bY(44712),
+      fY = bY(41402),
+      CY = bY(43829),
+      oY = bY(43843),
+      FY = bY(43863),
+      xY = bY(43867),
+      KY = bY(43988),
+      eY = bY(43876),
+      DY = bY(3213),
+      GY = bY(44717),
+      AY = bY(3148);
+    const LY = new Map;
 
-    function Rp(pp, op) {
-      const gp = function(pp) {
-        return pp.flatMap((pp => {
-          var op;
-          let [gp, Zp] = pp;
-          const Tp = void 0 === Zp || null === (op = (0, vp.j)(gp, Zp)) || void 0 === op ? void 0 : op.attachments;
-          return null !== Tp && void 0 !== Tp ? Tp : []
+    function mY(YY, QY) {
+      const bY = function(YY) {
+        return YY.flatMap((YY => {
+          var QY;
+          let [bY, lY] = YY;
+          const HY = void 0 === lY || null === (QY = (0, AY.k)(bY, lY)) || void 0 === QY ? void 0 : QY.attachments;
+          return null !== HY && void 0 !== HY ? HY : []
         }))
-      }(op).map((op => function(pp, op) {
+      }(QY).map((QY => function(YY, QY) {
         const {
-          modelGlb: gp,
-          texture: Zp
-        } = op, Tp = (0, Up.d)(op), zp = `${(0,rp.e)(gp,Zp)}|${Tp.keepTransforms}`;
-        let Op = Sp.get(zp);
-        return Op || (Op = (0, Vp.e)(pp, gp, Zp, Tp).then(Vp.i, (pp => {
-          throw Sp.delete(zp), pp
-        })), Sp.set(zp, Op)), Op
-      }(pp, op).then((pp => ({
-        attachment: op,
-        nodes: pp
-      })), (pp => (console.error(`Mob preview: could not load ${op.modelGlb}`, pp), null)))));
-      return Promise.all(gp).then((pp => pp.filter((pp => null !== pp))))
+          modelGlb: bY,
+          texture: lY
+        } = QY, HY = (0, KY.g)(QY), vY = `${(0,eY.j)(bY,lY)}|${HY.keepTransforms}`;
+        let qY = LY.get(vY);
+        return qY || (qY = (0, GY.e)(YY, bY, lY, HY).then(GY.f, (YY => {
+          throw LY.delete(vY), YY
+        })), LY.set(vY, qY)), qY
+      }(YY, QY).then((YY => ({
+        attachment: QY,
+        nodes: YY
+      })), (YY => (console.error(`Mob preview: could not load ${QY.modelGlb}`, YY), null)))));
+      return Promise.all(bY).then((YY => YY.filter((YY => null !== YY))))
     }
-    var Fp = gp(6849),
-      Ap = gp(44066),
-      yp = gp(44017),
-      sp = gp(44071),
-      Jp = gp(44004);
-    gp(44471), gp(42812), gp(44475);
-    const Lp = Math.PI - Math.PI / 16,
-      kp = 6,
-      Mp = Math.PI / 4;
-    let np = null;
-    const Xp = {},
-      mp = new Map;
+    var PY = bY(6883),
+      rY = bY(44319),
+      jY = bY(44253),
+      cY = bY(44321),
+      hY = bY(44239);
+    bY(44719), bY(43059), bY(44726);
+    const wY = Math.PI - Math.PI / 16,
+      dY = 6,
+      gY = Math.PI / 4;
+    let zY = null;
+    const iY = {},
+      uY = new Map;
 
-    function Wp() {
-      if (null !== np) return np;
-      const pp = document.createElement("canvas");
-      pp.classList.add("MobPreviewCanvas");
-      const op = new Zp.c(pp, !0, {
+    function OY() {
+      if (null !== zY) return zY;
+      const YY = document.createElement("canvas");
+      YY.classList.add("MobPreviewCanvas");
+      const QY = new lY.c(YY, !0, {
         preserveDrawingBuffer: !0
       });
-      op.Bx = (0, dp.g)().sl.engine.Bx;
-      const gp = new Tp.e(op);
-      gp.clearColor = new Op.e(0, 0, 0, 0), gp.ambientColor = new Op.c(1, 1, 1);
-      const Bp = new zp.b("Xb", Math.PI / 2, Math.PI / 2, 1, Dp.j.Zero(), gp),
-        Ip = new ap.c("light", new Dp.j(-.1, 1, -.3), gp);
-      return Ip.diffuse = new Op.c(1, 1, 1), Ip.specular = new Op.c(1, 1, 1), Ip.groundColor = new Op.c(.5, .5, .5), gp.onBeforeCameraRenderObservable.add((() => {
-        const pp = (0, dp.g)();
-        pp.Jl && pp.sl.fY.flushWithoutCulling()
-      })), np = {
-        engine: op,
-        ip: gp,
-        canvas: pp,
-        camera: Bp
-      }, np
+      QY.B3 = (0, DY.d)().DZ.engine.B3;
+      const bY = new HY.e(QY);
+      bY.clearColor = new qY.g(0, 0, 0, 0), bY.ambientColor = new qY.d(1, 1, 1);
+      const yY = new vY.d("Wf", Math.PI / 2, Math.PI / 2, 1, BY.l.Zero(), bY),
+        pY = new VY.c("light", new BY.l(-.1, 1, -.3), bY);
+      return pY.diffuse = new qY.d(1, 1, 1), pY.specular = new qY.d(1, 1, 1), pY.groundColor = new qY.d(.5, .5, .5), bY.onBeforeCameraRenderObservable.add((() => {
+        const YY = (0, DY.d)();
+        YY.GZ && YY.DZ.O4.flushWithoutCulling()
+      })), zY = {
+        engine: QY,
+        KB: bY,
+        canvas: YY,
+        camera: yY
+      }, zY
     }
 
-    function cp(pp) {
-      return Xp[pp] ??= (0, ip.o)(pp, Wp().ip, !0).catch((op => {
-        throw delete Xp[pp], op
-      })), Xp[pp]
+    function WY(YY) {
+      return iY[YY] ??= (0, xY.q)(YY, OY().KB, !0).catch((QY => {
+        throw delete iY[YY], QY
+      })), iY[YY]
     }
 
-    function Gp(pp) {
-      let op = mp.get(pp);
-      return op || (op = sp.q[pp].loadModel(Wp().ip, !1).then((pp => (pp.dF(!1), pp)), (op => {
-        throw mp.delete(pp), op
-      })), mp.set(pp, op)), op
+    function tY(YY) {
+      let QY = uY.get(YY);
+      return QY || (QY = cY.s[YY].loadModel(OY().KB, !1).then((YY => (YY.sG(!1), YY)), (QY => {
+        throw uY.delete(YY), QY
+      })), uY.set(YY, QY)), QY
     }
 
-    function wp(pp) {
-      var op, gp, Zp;
+    function EY(YY) {
+      var QY, bY, lY;
       let {
-        mobType: Tp,
-        variation: zp,
-        animation: Op
-      } = pp, ap = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, Up = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, vp = arguments.length > 3 ? arguments[3] : void 0;
-      const Sp = null !== (op = null === ap || void 0 === ap ? void 0 : ap.size) && void 0 !== op ? op : 1,
-        kp = null !== (gp = null === ap || void 0 === ap ? void 0 : ap.cosmetics) && void 0 !== gp ? gp : [],
-        Mp = null !== (Zp = null === ap || void 0 === ap ? void 0 : ap.Fy) && void 0 !== Zp ? Zp : null;
-      let np = !1,
-        Xp = null,
-        mp = null;
+        mobType: HY,
+        variation: vY,
+        animation: qY
+      } = YY, VY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, KY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, AY = arguments.length > 3 ? arguments[3] : void 0;
+      const LY = null !== (QY = null === VY || void 0 === VY ? void 0 : VY.size) && void 0 !== QY ? QY : 1,
+        dY = null !== (bY = null === VY || void 0 === VY ? void 0 : VY.cosmetics) && void 0 !== bY ? bY : [],
+        gY = null !== (lY = null === VY || void 0 === VY ? void 0 : VY.Um) && void 0 !== lY ? lY : null;
+      let zY = !1,
+        iY = null,
+        uY = null;
       const {
-        engine: wp,
-        ip: Pp
-      } = Wp(), Hp = Pp.onBeforeRenderObservable.add((() => {
-        var pp;
-        null === (pp = mp) || void 0 === pp || pp.render(wp.getDeltaTime())
-      })), Yp = null === Mp ? null : Gp(Mp).catch((pp => (console.error(`Mob preview: could not load ${Mp}`, pp), null)));
-      return Promise.all([cp(Tp), Yp, Rp(Wp().ip, kp)]).then((pp => {
-        var op, gp, Zp, Rp;
-        let [cp, Gp, wp] = pp;
-        if (np) return;
-        const Pp = (0, dp.g)().sl.fY,
+        engine: EY,
+        KB: UY
+      } = OY(), NY = UY.onBeforeRenderObservable.add((() => {
+        var YY;
+        null === (YY = uY) || void 0 === YY || YY.render(EY.getDeltaTime())
+      })), IY = null === gY ? null : tY(gY).catch((YY => (console.error(`Mob preview: could not load ${gY}`, YY), null)));
+      return Promise.all([WY(HY), IY, mY(OY().KB, dY)]).then((YY => {
+        var QY, bY, lY, mY;
+        let [WY, tY, EY] = YY;
+        if (zY) return;
+        const UY = (0, DY.d)().DZ.O4,
           {
-            hitBoxDimensions: Hp
-          } = (0, Ip.d)(Tp),
-          Yp = Fp.d / Math.max(Hp.height, Hp.width);
-        if (Xp = (0, ip.g)(Tp, Yp * Sp, !0, !0), Pp.setPosition(Xp, Up, -Hp.height * Yp / 2 + (null !== (op = null === ap || void 0 === ap ? void 0 : ap.lift) && void 0 !== op ? op : 0) * Fp.e, 0), Pp.setRotationEulerY(Xp, Lp), cp.meshApi instanceof yp.e && kp.length > 0) {
-          for (const [pp, op] of kp) cp.meshApi.updatePlayerCosmetic(null, Xp, pp, op, !0);
-          ! function(pp, op) {
-            const gp = (0, dp.g)().sl.fY;
+            hitBoxDimensions: NY
+          } = (0, pY.c)(HY),
+          IY = PY.e / Math.max(NY.height, NY.width);
+        if (iY = (0, xY.g)(HY, IY * LY, !0, !0), UY.setPosition(iY, KY, -NY.height * IY / 2 + (null !== (QY = null === VY || void 0 === VY ? void 0 : VY.lift) && void 0 !== QY ? QY : 0) * PY.g, 0), UY.setRotationEulerY(iY, wY), WY.meshApi instanceof jY.c && dY.length > 0) {
+          for (const [YY, QY] of dY) WY.meshApi.updatePlayerCosmetic(null, iY, YY, QY, !0);
+          ! function(YY, QY) {
+            const bY = (0, DY.d)().DZ.O4;
             for (const {
-                attachment: zp,
-                nodes: Op
+                attachment: vY,
+                nodes: qY
               }
-              of pp) {
-              const pp = Op.get(zp.modelNode);
-              if (!pp) {
-                console.error(`Mob preview: attachment node ${zp.modelNode} not found in ${zp.modelGlb}`);
+              of YY) {
+              const YY = qY.get(vY.modelNode);
+              if (!YY) {
+                console.error(`Mob preview: attachment node ${vY.modelNode} not found in ${vY.modelGlb}`);
                 continue
               }
-              let Dp = null;
+              let BY = null;
               try {
-                Dp = (0, rp.c)(pp, `${pp.name}Worn`), (0, Vp.m)(Dp, zp, gp, op)
-              } catch (Tp) {
-                var Zp;
-                console.error(`Mob preview: could not wear ${zp.modelNode} of ${zp.modelGlb}`, Tp), null === (Zp = Dp) || void 0 === Zp || Zp.dispose()
+                BY = (0, eY.e)(YY, `${YY.name}Worn`), (0, GY.n)(BY, vY, bY, QY)
+              } catch (HY) {
+                var lY;
+                console.error(`Mob preview: could not wear ${vY.modelNode} of ${vY.modelGlb}`, HY), null === (lY = BY) || void 0 === lY || lY.dispose()
               }
             }
-          }(wp, Xp)
-        } else cp.meshApi.updateVariation(Xp, Tp, null !== zp && void 0 !== zp ? zp : "default");
-        null !== Mp && null !== Gp && function(pp, op, gp, Zp) {
-          var Tp;
-          const zp = sp.q[pp],
-            Op = (0, qp.o)();
-          (0, qp.i)(zp, null === (Tp = (0, Ap.c)(gp).meshMetadata.heldItemPositionParams) || void 0 === Tp ? void 0 : Tp.itemOffset, Op);
-          const ap = Jp.c * Op.Al.y,
-            Ip = Op.usesQuaternion ? Op.quaternion : Dp.d.FromEulerVector(Op.rotation),
-            lp = new Bp.d(`${op.name}Hand`, Wp().ip);
-          lp.position.Ix((0, Cp.d)(Op.position, Ip, ap, zp.heldModelOffsetY())), lp.rotationQuaternion = Ip, lp.Al.set(Op.Al.x, ap, Op.Al.z), op.clone(`${op.name}Held`, lp).dF(!0);
-          const bp = (0, dp.g)().sl.fY;
-          bp.attachTransformNode(lp, Zp, bp.getNamedNode(Zp, "ArmRightMesh"))
-        }(Mp, Gp, Tp, Xp), Pp.set(Xp, "aOpacity", 1);
-        const xp = null !== (gp = (0, Ap.c)(Tp).meshMetadata.lifeformTypeForModelOverride) && void 0 !== gp ? gp : Tp;
-        mp = new jp.d, mp.thinInstMgr = Pp, mp.EY = Xp, mp.Cx = Pp.iG(Xp, 0), mp.modelLifeformType = xp, mp.nodeNameAliases = null !== (Zp = null === (Rp = (0, lp.d)(xp)) || void 0 === Rp ? void 0 : Rp.nodeNameAliases) && void 0 !== Zp ? Zp : null, mp.startAnimation(Op, bp.d.Movement), null === vp || void 0 === vp || vp()
-      })).catch((pp => {
-        console.error(`Mob preview: could not load ${Tp}`, pp)
+          }(EY, iY)
+        } else WY.meshApi.updateVariation(iY, HY, null !== vY && void 0 !== vY ? vY : "default");
+        null !== gY && null !== tY && function(YY, QY, bY, lY) {
+          var HY;
+          const vY = cY.s[YY],
+            qY = (0, oY.j)();
+          (0, oY.e)(vY, null === (HY = (0, rY.d)(bY).meshMetadata.heldItemPositionParams) || void 0 === HY ? void 0 : HY.itemOffset, qY);
+          const VY = hY.c * qY.KZ.y,
+            pY = qY.usesQuaternion ? qY.quaternion : BY.i.FromEulerVector(qY.rotation),
+            ZY = new yY.d(`${QY.name}Hand`, OY().KB);
+          ZY.position.K3((0, FY.c)(qY.position, pY, VY, vY.heldModelOffsetY())), ZY.rotationQuaternion = pY, ZY.KZ.set(qY.KZ.x, VY, qY.KZ.z), QY.clone(`${QY.name}Held`, ZY).sG(!0);
+          const fY = (0, DY.d)().DZ.O4;
+          fY.attachTransformNode(ZY, lY, fY.getNamedNode(lY, "ArmRightMesh"))
+        }(gY, tY, HY, iY), UY.set(iY, "aOpacity", 1);
+        const sY = null !== (bY = (0, rY.d)(HY).meshMetadata.lifeformTypeForModelOverride) && void 0 !== bY ? bY : HY;
+        uY = new CY.e, uY.thinInstMgr = UY, uY.K4 = iY, uY.J3 = UY.eT(iY, 0), uY.modelLifeformType = sY, uY.nodeNameAliases = null !== (lY = null === (mY = (0, ZY.d)(sY)) || void 0 === mY ? void 0 : mY.nodeNameAliases) && void 0 !== lY ? lY : null, uY.startAnimation(qY, fY.g.Movement), null === AY || void 0 === AY || AY()
+      })).catch((YY => {
+        console.error(`Mob preview: could not load ${HY}`, YY)
       })), () => {
-        np = !0, Pp.onBeforeRenderObservable.remove(Hp), null !== Xp && (0, dp.g)().sl.fY.delete(Xp)
+        zY = !0, UY.onBeforeRenderObservable.remove(NY), null !== iY && (0, DY.d)().DZ.O4.delete(iY)
       }
     }
 
-    function Pp(pp) {
+    function UY(YY) {
       let {
-        mobType: op,
-        variation: gp,
-        metaInfo: Zp,
-        tamed: Tp
-      } = pp, zp = !1, Op = null, Dp = 0;
-      const ap = (0, dp.g)(),
-        Bp = ap.sl.fY,
-        Ip = pp => {
-          Dp += Mp * (pp / 1e3) % (2 * Math.PI), Bp.setRotationEulerY(Op, Dp)
+        mobType: QY,
+        variation: bY,
+        metaInfo: lY,
+        tamed: HY
+      } = YY, vY = !1, qY = null, BY = 0;
+      const VY = (0, DY.d)(),
+        yY = VY.DZ.O4,
+        pY = YY => {
+          BY += gY * (YY / 1e3) % (2 * Math.PI), yY.setRotationEulerY(qY, BY)
         };
-      return cp(op).then((pp => {
-        if (zp) return;
-        Op = (0, ip.g)(op, kp, !0, !0), Bp.setPosition(Op, 0, -kp, 0), pp.meshApi.updateVariation(Op, op, gp);
-        const Dp = {
-          wool: "Sheared" !== Zp,
-          saddle: "Saddled" === Zp,
-          antlers: "Antlers" === Zp,
-          collar: Tp
+      return WY(QY).then((YY => {
+        if (vY) return;
+        qY = (0, xY.g)(QY, dY, !0, !0), yY.setPosition(qY, 0, -dY, 0), YY.meshApi.updateVariation(qY, QY, bY);
+        const BY = {
+          wool: "Sheared" !== lY,
+          saddle: "Saddled" === lY,
+          antlers: "Antlers" === lY,
+          collar: HY
         };
-        for (const [op, gp] of Object.entries(Dp)) Bp.hasGroup(Op, op) && pp.meshApi.setMeshGroupVisibility(Op, op, gp);
-        Bp.set(Op, "aOpacity", 1), ap.on("renderTickBegin", Ip)
-      })).catch((pp => {
-        console.error(`Pet preview: could not load ${op}`, pp)
+        for (const [QY, bY] of Object.entries(BY)) yY.hasGroup(qY, QY) && YY.meshApi.setMeshGroupVisibility(qY, QY, bY);
+        yY.set(qY, "aOpacity", 1), VY.on("renderTickBegin", pY)
+      })).catch((YY => {
+        console.error(`Pet preview: could not load ${QY}`, YY)
       })), () => {
-        zp = !0, ap.off("renderTickBegin", Ip), null !== Op && Bp.delete(Op)
+        vY = !0, VY.off("renderTickBegin", pY), null !== qY && yY.delete(qY)
       }
     }
-    class Hp {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
-        this.place = op, this.remove = null;
+    class NY {
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = QY, this.remove = null;
         const {
-          engine: Zp,
-          ip: Tp,
-          canvas: zp,
-          camera: Op
-        } = Wp();
-        pp.appendChild(zp), Op.fov = gp, Op.radius = Fp.e / (2 * Math.tan(gp / 2)), Zp.resize(), Zp.runRenderLoop((() => {
-          Tp.render()
+          engine: lY,
+          KB: HY,
+          canvas: vY,
+          camera: qY
+        } = OY();
+        YY.appendChild(vY), qY.fov = bY, qY.radius = PY.g / (2 * Math.tan(bY / 2)), lY.resize(), lY.runRenderLoop((() => {
+          HY.render()
         }))
       }
-      show(pp) {
-        var op;
-        null === (op = this.remove) || void 0 === op || op.call(this), this.remove = this.place(pp)
+      show(YY) {
+        var QY;
+        null === (QY = this.remove) || void 0 === QY || QY.call(this), this.remove = this.place(YY)
       }
-      resize(pp, op) {
+      resize(YY, QY) {
         const {
-          engine: gp,
-          canvas: Zp
-        } = Wp();
-        Zp.width = pp, Zp.height = op, gp.resize()
+          engine: bY,
+          canvas: lY
+        } = OY();
+        lY.width = YY, lY.height = QY, bY.resize()
       }
       close() {
-        var pp;
-        Wp().engine.stopRenderLoop(), null === (pp = this.remove) || void 0 === pp || pp.call(this), this.remove = null
+        var YY;
+        OY().engine.stopRenderLoop(), null === (YY = this.remove) || void 0 === YY || YY.call(this), this.remove = null
       }
     }
-    class Yp {
-      constructor(pp) {
+    class IY {
+      constructor(YY) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new Hp(pp, (() => () => {}), .3)
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new NY(YY, (() => () => {}), .3)
       }
-      show(pp) {
-        pp.figures !== this.view.figures && this.preload(pp.figures), this.view = pp, this.place()
+      show(YY) {
+        YY.figures !== this.view.figures && this.preload(YY.figures), this.view = YY, this.place()
       }
-      resize(pp, op) {
-        this.preview.resize(pp, op), this.aspect = pp / op, this.place()
+      resize(YY, QY) {
+        this.preview.resize(YY, QY), this.aspect = YY / QY, this.place()
       }
       close() {
         this.preview.close();
-        for (const pp of this.placed) null === pp || void 0 === pp || pp.remove();
+        for (const YY of this.placed) null === YY || void 0 === YY || YY.remove();
         this.placed = [], this.drawnView = null
       }
-      preload(pp) {
-        const op = () => {};
-        cp("NPC").catch(op);
+      preload(YY) {
+        const QY = () => {};
+        WY("NPC").catch(QY);
         for (const {
-            Fy: gp,
-            cosmetics: Zp
+            Um: bY,
+            cosmetics: lY
           }
-          of pp) null !== gp && Gp(gp).catch(op), Rp(Wp().ip, Zp).catch(op)
+          of YY) null !== bY && tY(bY).catch(QY), mY(OY().KB, lY).catch(QY)
       }
       place() {
         const {
-          figures: pp,
-          shown: op
-        } = this.view, gp = pp.map(((gp, Zp) => {
-          var Tp;
-          const zp = null !== (Tp = this.placed[Zp]) && void 0 !== Tp ? Tp : null;
-          if (!op[Zp]) return null === zp || void 0 === zp || zp.remove(), null;
-          const Op = (Dp = (Zp + .5) / pp.length, ap = this.aspect, (.5 - Dp) * Fp.e * ap);
-          var Dp, ap;
-          if (null !== zp && zp.figure === gp && zp.x === Op) return zp;
-          null === zp || void 0 === zp || zp.remove();
-          const Bp = {
-            figure: gp,
-            x: Op,
+          figures: YY,
+          shown: QY
+        } = this.view, bY = YY.map(((bY, lY) => {
+          var HY;
+          const vY = null !== (HY = this.placed[lY]) && void 0 !== HY ? HY : null;
+          if (!QY[lY]) return null === vY || void 0 === vY || vY.remove(), null;
+          const qY = (BY = (lY + .5) / YY.length, VY = this.aspect, (.5 - BY) * PY.g * VY);
+          var BY, VY;
+          if (null !== vY && vY.figure === bY && vY.x === qY) return vY;
+          null === vY || void 0 === vY || vY.remove();
+          const yY = {
+            figure: bY,
+            x: qY,
             placed: !1,
             remove: () => {}
           };
-          return Bp.remove = function(pp, op, gp) {
-            return wp({
+          return yY.remove = function(YY, QY, bY) {
+            return EY({
               mobType: "NPC",
               variation: null,
-              animation: pp.animation
-            }, pp, op, gp)
-          }(gp, Op, (() => {
-            Bp.placed = !0, this.checkDrawn()
-          })), Bp
+              animation: YY.animation
+            }, YY, QY, bY)
+          }(bY, qY, (() => {
+            yY.placed = !0, this.checkDrawn()
+          })), yY
         }));
-        for (const Zp of this.placed.slice(pp.length)) null === Zp || void 0 === Zp || Zp.remove();
-        this.placed = gp, this.checkDrawn()
+        for (const lY of this.placed.slice(YY.length)) null === lY || void 0 === lY || lY.remove();
+        this.placed = bY, this.checkDrawn()
       }
       checkDrawn() {
         const {
-          view: pp
+          view: YY
         } = this;
-        this.placed.every(((op, gp) => !pp.shown[gp] || !0 === (null === op || void 0 === op ? void 0 : op.placed))) && this.drawnView !== pp && (this.drawnView = pp, Wp().ip.onAfterRenderObservable.addOnce((() => {
-          var op;
-          this.view === pp && this.drawnView === pp && (null === (op = pp.onDrawn) || void 0 === op || op.call(pp))
+        this.placed.every(((QY, bY) => !YY.shown[bY] || !0 === (null === QY || void 0 === QY ? void 0 : QY.placed))) && this.drawnView !== YY && (this.drawnView = YY, OY().KB.onAfterRenderObservable.addOnce((() => {
+          var QY;
+          this.view === YY && this.drawnView === YY && (null === (QY = YY.onDrawn) || void 0 === QY || QY.call(YY))
         })))
       }
     }
 
-    function xp(pp) {
-      return new Hp(pp, wp)
+    function sY(YY) {
+      return new NY(YY, EY)
     }
 
-    function Qp(pp) {
-      return new Yp(pp)
+    function nY(YY) {
+      return new IY(YY)
     }
 
-    function Ep(pp) {
-      return new Hp(pp, Pp)
+    function MY(YY) {
+      return new NY(YY, UY)
     }
   },
-  40769: (pp, op, gp) => {
-    function Zp(pp) {
-      let op = zp[pp];
-      const gp = pp.split(" ");
-      if (gp.splice(gp.length - 2, 2), gp.length > 0) {
-        const pp = gp.join(" "),
-          Zp = Tp[pp];
-        Zp && (op = Zp)
+  40981: (YY, QY, bY) => {
+    function lY(YY) {
+      let QY = vY[YY];
+      const bY = YY.split(" ");
+      if (bY.splice(bY.length - 2, 2), bY.length > 0) {
+        const YY = bY.join(" "),
+          lY = HY[YY];
+        lY && (QY = lY)
       }
-      return op
+      return QY
     }
-    gp.d(op, {
-      c: () => zp,
-      f: () => Zp
+    bY.d(QY, {
+      d: () => vY,
+      e: () => lY
     });
-    const Tp = {
+    const HY = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -347,7 +347,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      zp = {
+      vY = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -357,4 +357,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

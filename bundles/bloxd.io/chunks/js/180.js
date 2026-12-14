@@ -1,176 +1,176 @@
 export const id = 180;
 export const ids = [180];
 export const modules = {
-  9301: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => sp,
-      e: () => Jp,
-      g: () => Fp,
-      i: () => Rp
+  9448: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => cY,
+      g: () => hY,
+      j: () => PY,
+      l: () => mY
     });
-    var Zp = gp(5600);
-    const Tp = 8,
-      zp = 3,
-      Op = 1,
-      Dp = 2,
-      ap = 4,
-      Bp = 8,
-      Ip = 16,
-      lp = 32,
-      bp = 64,
-      jp = 128,
-      qp = 256,
-      Cp = 512,
-      ip = 1024,
-      Up = 2048,
-      rp = 16384,
-      dp = 32768,
-      Vp = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", Zp.h, Zp.g];
+    var lY = bY(5501);
+    const HY = 8,
+      vY = 3,
+      qY = 1,
+      BY = 2,
+      VY = 4,
+      yY = 8,
+      pY = 16,
+      ZY = 32,
+      fY = 64,
+      CY = 128,
+      oY = 256,
+      FY = 512,
+      xY = 1024,
+      KY = 2048,
+      eY = 16384,
+      DY = 32768,
+      GY = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", lY.g, lY.f];
 
-    function vp(pp) {
-      if (!pp) return 0;
-      const op = Vp.indexOf(pp);
-      if (op <= 0) throw new Error(`"${pp}" is not a shader pack hook function`);
-      return op
+    function AY(YY) {
+      if (!YY) return 0;
+      const QY = GY.indexOf(YY);
+      if (QY <= 0) throw new Error(`"${YY}" is not a shader pack hook function`);
+      return QY
     }
 
-    function Sp(pp) {
-      if (0 === pp) return null;
-      const op = Vp[pp];
-      if (void 0 === op) throw new Error(`${pp} is not a shader pack hook function id`);
-      return op
+    function LY(YY) {
+      if (0 === YY) return null;
+      const QY = GY[YY];
+      if (void 0 === QY) throw new Error(`${YY} is not a shader pack hook function id`);
+      return QY
     }
 
-    function Rp(pp) {
-      const op = Zp.c.length;
+    function mY(YY) {
+      const QY = lY.b.length;
       return {
-        strict: pp >= op,
-        program: Zp.c[pp % op]
+        strict: YY >= QY,
+        program: lY.b[YY % QY]
       }
     }
 
-    function Fp(pp) {
-      return Number(pp.strict) * Zp.c.length + Zp.c.indexOf(pp.program)
+    function PY(YY) {
+      return Number(YY.strict) * lY.b.length + lY.b.indexOf(YY.program)
     }
 
-    function Ap(pp) {
-      return "" === pp ? [] : pp.split(" ")
+    function rY(YY) {
+      return "" === YY ? [] : YY.split(" ")
     }
 
-    function yp(pp) {
-      if (null === pp) return 0;
-      if (pp === Zp.h) return qp;
-      if (pp === Zp.g) return Cp;
-      throw new Error(`"${pp}" is not what bloxdSky calls`)
+    function jY(YY) {
+      if (null === YY) return 0;
+      if (YY === lY.g) return oY;
+      if (YY === lY.f) return FY;
+      throw new Error(`"${YY}" is not what bloxdSky calls`)
     }
 
-    function sp(pp) {
-      const op = {
-        variantFlags: new Uint16Array(Tp),
-        hooks: new Uint8Array(Tp * zp),
-        moduleCodes: Array(Tp).fill(""),
-        reads: Array(2 * Tp).fill("")
+    function cY(YY) {
+      const QY = {
+        variantFlags: new Uint16Array(HY),
+        hooks: new Uint8Array(HY * vY),
+        moduleCodes: Array(HY).fill(""),
+        reads: Array(2 * HY).fill("")
       };
-      for (const gp of pp) {
-        const pp = Fp(gp.key),
-          Zp = (pp, op) => null === gp.hooks.surface || gp.reads.fragment.includes(pp) ? 0 : op;
-        op.variantFlags[pp] = (gp.sceneDepth ? Op : 0) | (gp.movesVertices ? Dp : 0) | (gp.sunShadow ? ap : 0) | (gp.airShadow ? Bp : 0) | (gp.discards ? Ip : 0) | Zp("localPosition", lp) | Zp("enchantSpeed", bp) | Zp("enchantTier", jp) | yp(gp.sky) | (gp.noise ? ip : 0) | (gp.stars ? Up : 0) | (gp.texel ? rp : 0) | (gp.skyCells ? dp : 0), op.hooks[pp * zp] = vp(gp.hooks.vertex), op.hooks[pp * zp + 1] = vp(gp.hooks.surface), op.hooks[pp * zp + 2] = vp(gp.hooks.light), op.moduleCodes[pp] = gp.moduleCode, op.reads[2 * pp] = gp.reads.vertex.join(" "), op.reads[2 * pp + 1] = gp.reads.fragment.join(" ")
+      for (const bY of YY) {
+        const YY = PY(bY.key),
+          lY = (YY, QY) => null === bY.hooks.surface || bY.reads.fragment.includes(YY) ? 0 : QY;
+        QY.variantFlags[YY] = (bY.sceneDepth ? qY : 0) | (bY.movesVertices ? BY : 0) | (bY.sunShadow ? VY : 0) | (bY.airShadow ? yY : 0) | (bY.discards ? pY : 0) | lY("localPosition", ZY) | lY("enchantSpeed", fY) | lY("enchantTier", CY) | jY(bY.sky) | (bY.noise ? xY : 0) | (bY.stars ? KY : 0) | (bY.texel ? eY : 0) | (bY.skyCells ? DY : 0), QY.hooks[YY * vY] = AY(bY.hooks.vertex), QY.hooks[YY * vY + 1] = AY(bY.hooks.surface), QY.hooks[YY * vY + 2] = AY(bY.hooks.light), QY.moduleCodes[YY] = bY.moduleCode, QY.reads[2 * YY] = bY.reads.vertex.join(" "), QY.reads[2 * YY + 1] = bY.reads.fragment.join(" ")
       }
-      if (pp.some((pp => void 0 !== pp.retryModuleCode))) {
-        const gp = Array(Tp).fill("");
-        for (const op of pp) gp[Fp(op.key)] = op.retryModuleCode ?? "";
-        op.moduleCodes.push(...gp)
+      if (YY.some((YY => void 0 !== YY.retryModuleCode))) {
+        const bY = Array(HY).fill("");
+        for (const QY of YY) bY[PY(QY.key)] = QY.retryModuleCode ?? "";
+        QY.moduleCodes.push(...bY)
       }
-      return op
+      return QY
     }
 
-    function Jp(pp) {
+    function hY(YY) {
       const {
-        hooks: op,
-        moduleCodes: gp,
-        reads: lp
-      } = pp;
-      return Array.from(pp.variantFlags, ((pp, bp) => {
-        const jp = bp * zp,
-          Vp = gp[Tp + bp];
+        hooks: QY,
+        moduleCodes: bY,
+        reads: ZY
+      } = YY;
+      return Array.from(YY.variantFlags, ((YY, fY) => {
+        const CY = fY * vY,
+          GY = bY[HY + fY];
         return {
-          key: Rp(bp),
+          key: mY(fY),
           hooks: {
-            vertex: Sp(op[jp]),
-            surface: Sp(op[jp + 1]),
-            light: Sp(op[jp + 2])
+            vertex: LY(QY[CY]),
+            surface: LY(QY[CY + 1]),
+            light: LY(QY[CY + 2])
           },
-          moduleCode: gp[bp],
-          sceneDepth: 0 !== (pp & Op),
-          sunShadow: 0 !== (pp & ap),
-          airShadow: 0 !== (pp & Bp),
-          movesVertices: 0 !== (pp & Dp),
-          discards: 0 !== (pp & Ip),
-          sky: 0 !== (pp & qp) ? Zp.h : 0 !== (pp & Cp) ? Zp.g : null,
-          noise: 0 !== (pp & ip),
-          stars: 0 !== (pp & Up),
-          texel: 0 !== (pp & rp),
-          skyCells: 0 !== (pp & dp),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(gp[bp]),
+          moduleCode: bY[fY],
+          sceneDepth: 0 !== (YY & qY),
+          sunShadow: 0 !== (YY & VY),
+          airShadow: 0 !== (YY & yY),
+          movesVertices: 0 !== (YY & BY),
+          discards: 0 !== (YY & pY),
+          sky: 0 !== (YY & oY) ? lY.g : 0 !== (YY & FY) ? lY.f : null,
+          noise: 0 !== (YY & xY),
+          stars: 0 !== (YY & KY),
+          texel: 0 !== (YY & eY),
+          skyCells: 0 !== (YY & DY),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(bY[fY]),
           reads: {
-            vertex: Ap(lp[2 * bp]),
-            fragment: Ap(lp[2 * bp + 1])
+            vertex: rY(ZY[2 * fY]),
+            fragment: rY(ZY[2 * fY + 1])
           },
-          ...Vp ? {
-            retryModuleCode: Vp
+          ...GY ? {
+            retryModuleCode: GY
           } : {}
         }
       }))
     }
   },
-  40959: (pp, op, gp) => {
-    gp.d(op, {
-      C: () => dp,
-      F: () => ip,
-      H: () => Up,
-      J: () => rp,
-      d: () => Tp,
-      f: () => Zp,
-      h: () => Cp,
-      j: () => jp,
-      k: () => Vp,
-      m: () => Ip,
-      n: () => lp,
-      p: () => zp,
-      r: () => Bp,
-      u: () => Dp,
-      v: () => ap,
-      y: () => Op
+  41176: (YY, QY, bY) => {
+    bY.d(QY, {
+      B: () => DY,
+      F: () => xY,
+      J: () => KY,
+      L: () => eY,
+      c: () => HY,
+      d: () => lY,
+      e: () => FY,
+      i: () => CY,
+      k: () => GY,
+      m: () => pY,
+      p: () => ZY,
+      q: () => vY,
+      r: () => yY,
+      u: () => BY,
+      w: () => VY,
+      y: () => qY
     });
-    const Zp = 3,
-      Tp = 0,
-      zp = 1,
-      Op = 2,
-      Dp = {
+    const lY = 3,
+      HY = 0,
+      vY = 1,
+      qY = 2,
+      BY = {
         uniform: 3,
-        Cb: 4,
+        Kf: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      ap = 10,
-      Bp = {
+      VY = 10,
+      yY = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      Ip = {
+      pY = {
         texture: 14,
         sampler: 15
       },
-      lp = 256,
-      bp = "BloxdPackInputs",
-      jp = "bloxdPackInputs",
-      qp = [{
+      ZY = 256,
+      fY = "BloxdPackInputs",
+      CY = "bloxdPackInputs",
+      oY = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -195,93 +195,93 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      Cp = 80;
+      FY = 80;
 
-    function ip() {
-      const pp = qp.map((pp => {
+    function xY() {
+      const YY = oY.map((YY => {
           let {
-            name: op,
-            type: gp
-          } = pp;
-          return `    ${op}: ${gp},\n`
+            name: QY,
+            type: bY
+          } = YY;
+          return `    ${QY}: ${bY},\n`
         })).join(""),
-        op = `@group(${Zp})`,
-        gp = Ip;
-      return `struct ${bp} {\n${pp}}\n${op} @binding(${Tp}) var<uniform> ${jp}: ${bp};\n${op} @binding(${gp.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${op} @binding(${gp.sampler}) var bloxdNoiseSampler: sampler;\n`
+        QY = `@group(${lY})`,
+        bY = pY;
+      return `struct ${fY} {\n${YY}}\n${QY} @binding(${HY}) var<uniform> ${CY}: ${fY};\n${QY} @binding(${bY.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${QY} @binding(${bY.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function Up() {
-      const pp = new Uint8Array(lp * lp * 4);
-      for (let op = 0; op < pp.length; op++) {
-        let gp = op ^ op >>> 16;
-        gp = Math.imul(gp, 2146121005), gp ^= gp >>> 15, gp = Math.imul(gp, 2221713035), pp[op] = (gp ^ gp >>> 16) >>> 24
+    function KY() {
+      const YY = new Uint8Array(ZY * ZY * 4);
+      for (let QY = 0; QY < YY.length; QY++) {
+        let bY = QY ^ QY >>> 16;
+        bY = Math.imul(bY, 2146121005), bY ^= bY >>> 15, bY = Math.imul(bY, 2221713035), YY[QY] = (bY ^ bY >>> 16) >>> 24
       }
-      return pp
+      return YY
     }
 
-    function rp(pp, op) {
-      const gp = new DataView(pp, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Cp),
-        [Zp, Tp, zp, Op, Dp, ap] = qp;
-      gp.setFloat32(Zp.offset, op.seconds, !0), gp.setUint32(Tp.offset, op.lit ? 1 : 0, !0);
-      for (let Bp = 0; Bp < 3; Bp++) gp.setInt32(zp.offset + 4 * Bp, op.renderOffset[Bp], !0), gp.setFloat32(Op.offset + 4 * Bp, op.sunDirection[Bp], !0), gp.setFloat32(Dp.offset + 4 * Bp, op.eyePosition[Bp], !0), gp.setFloat32(ap.offset + 4 * Bp, op.shadowDirection[Bp], !0)
+    function eY(YY, QY) {
+      const bY = new DataView(YY, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, FY),
+        [lY, HY, vY, qY, BY, VY] = oY;
+      bY.setFloat32(lY.offset, QY.seconds, !0), bY.setUint32(HY.offset, QY.lit ? 1 : 0, !0);
+      for (let yY = 0; yY < 3; yY++) bY.setInt32(vY.offset + 4 * yY, QY.renderOffset[yY], !0), bY.setFloat32(qY.offset + 4 * yY, QY.sunDirection[yY], !0), bY.setFloat32(BY.offset + 4 * yY, QY.eyePosition[yY], !0), bY.setFloat32(VY.offset + 4 * yY, QY.shadowDirection[yY], !0)
     }
 
-    function dp(pp) {
-      const op = new Uint32Array(Math.max(1, pp.length));
-      return pp.forEach(((pp, gp) => {
+    function DY(YY) {
+      const QY = new Uint32Array(Math.max(1, YY.length));
+      return YY.forEach(((YY, bY) => {
         let {
-          id: Zp,
-          rotation: Tp
-        } = pp;
-        op[gp] = 65535 & Zp | (3 & Tp) << 16
-      })), op
+          id: lY,
+          rotation: HY
+        } = YY;
+        QY[bY] = 65535 & lY | (3 & HY) << 16
+      })), QY
     }
-    const Vp = {
+    const GY = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  54557: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      SHADER_PACK_BUILT_IN_PRESETS: () => Tp.c,
-      SHADER_PACK_INPUTS_BINDING: () => Op.d,
-      SHADER_PACK_INPUTS_GROUP: () => Op.f,
-      SHADER_PACK_INPUTS_SIZE: () => Op.h,
-      SHADER_PACK_INPUTS_VAR: () => Op.j,
-      SHADER_PACK_MODES: () => Op.k,
-      SHADER_PACK_NOISE_BINDINGS: () => Op.m,
-      SHADER_PACK_NOISE_SIZE: () => Op.n,
-      SHADER_PACK_PROGRAMS: () => Zp.c,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => Op.p,
-      SHADER_PACK_SKY_BINDINGS: () => Op.r,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Op.u,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Op.v,
-      SHADER_PACK_TEXTURES_BINDING: () => Op.y,
-      SKY_ACCESSOR: () => Zp.e,
-      SKY_DEFAULT_ACCESSOR: () => Zp.g,
-      SKY_HOOK: () => Zp.h,
-      builtInPresetId: () => Tp.f,
-      builtInPresetLevers: () => Tp.h,
-      builtInPresetRunsIn: () => Tp.l,
-      encodeTextureLayers: () => Op.C,
-      flattenVariants: () => zp.c,
-      hasPlantlessTwin: () => Tp.m,
-      isBuiltInPreset: () => Tp.n,
-      isVariantOff: () => Zp.k,
-      packRunsIn: () => Zp.n,
-      pagePackRunsIn: () => Tp.r,
-      shaderPackInputsWgsl: () => Op.F,
-      shaderPackNoiseTexels: () => Op.H,
-      shaderPackVariantKeys: () => Zp.o,
-      variantKeyId: () => Zp.p,
-      writeShaderPackInputs: () => Op.J
+  54737: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => HY.b,
+      SHADER_PACK_INPUTS_BINDING: () => qY.c,
+      SHADER_PACK_INPUTS_GROUP: () => qY.d,
+      SHADER_PACK_INPUTS_SIZE: () => qY.e,
+      SHADER_PACK_INPUTS_VAR: () => qY.i,
+      SHADER_PACK_MODES: () => qY.k,
+      SHADER_PACK_NOISE_BINDINGS: () => qY.m,
+      SHADER_PACK_NOISE_SIZE: () => qY.p,
+      SHADER_PACK_PROGRAMS: () => lY.b,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => qY.q,
+      SHADER_PACK_SKY_BINDINGS: () => qY.r,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => qY.u,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => qY.w,
+      SHADER_PACK_TEXTURES_BINDING: () => qY.y,
+      SKY_ACCESSOR: () => lY.d,
+      SKY_DEFAULT_ACCESSOR: () => lY.f,
+      SKY_HOOK: () => lY.g,
+      builtInPresetId: () => HY.f,
+      builtInPresetLevers: () => HY.i,
+      builtInPresetRunsIn: () => HY.m,
+      encodeTextureLayers: () => qY.B,
+      flattenVariants: () => vY.c,
+      hasPlantlessTwin: () => HY.q,
+      isBuiltInPreset: () => HY.s,
+      isVariantOff: () => lY.h,
+      packRunsIn: () => lY.k,
+      pagePackRunsIn: () => HY.v,
+      shaderPackInputsWgsl: () => qY.F,
+      shaderPackNoiseTexels: () => qY.J,
+      shaderPackVariantKeys: () => lY.l,
+      variantKeyId: () => lY.o,
+      writeShaderPackInputs: () => qY.L
     });
-    var Zp = gp(5600),
-      Tp = gp(5598),
-      zp = gp(9301),
-      Op = gp(40959)
+    var lY = bY(5501),
+      HY = bY(5493),
+      vY = bY(9448),
+      qY = bY(41176)
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

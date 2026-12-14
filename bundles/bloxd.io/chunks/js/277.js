@@ -1,335 +1,335 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  54572: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      CharacterPreview: () => Up
+  54748: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      CharacterPreview: () => KY
     });
-    var Zp = gp(64),
-      Tp = gp(5545),
-      zp = gp(812),
-      Op = gp(4494),
-      Dp = gp(38399),
-      ap = gp(38382),
-      Bp = gp(5504),
-      Ip = gp(4674),
-      lp = gp(1682),
-      bp = gp(1620);
+    var lY = bY(64),
+      HY = bY(5439),
+      vY = bY(769),
+      qY = bY(4447),
+      BY = bY(38525),
+      VY = bY(38514),
+      yY = bY(5386),
+      pY = bY(4630),
+      ZY = bY(1644),
+      fY = bY(1418);
 
-    function jp(pp, op, gp) {
+    function CY(YY, QY, bY) {
       let {
-        framing: Zp,
-        owner: Tp
-      } = gp;
+        framing: lY,
+        owner: HY
+      } = bY;
       try {
-        (0, lp.logClientErrorFromEveryPage)(op, {
+        (0, ZY.logClientErrorFromEveryPage)(QY, {
           site: "characterPreview",
-          step: pp,
-          framing: Zp,
-          owner: Tp,
-          client: ap.j.client()
+          step: YY,
+          framing: lY,
+          owner: HY,
+          client: VY.f.client()
         })
-      } catch (zp) {
-        console.warn("Failed to log the character preview's failure", zp)
+      } catch (vY) {
+        console.warn("Failed to log the character preview's failure", vY)
       }
     }
-    let qp = null;
-    const Cp = [],
-      ip = .6 * Math.PI,
-      Up = (0, Zp.memo)((0, Zp.forwardRef)((function(pp, op) {
+    let oY = null;
+    const FY = [],
+      xY = .6 * Math.PI,
+      KY = (0, lY.memo)((0, lY.forwardRef)((function(YY, QY) {
         let {
-          onReady: gp,
-          onDrawn: lp,
-          onSetupFailed: Up,
-          owner: rp = "other",
-          framing: dp = "player",
-          forcedCosmetics: Vp,
-          vD: vp,
-          emotePlaySeq: Sp,
-          turntableFromYaw: Rp = null,
-          nametag: Fp,
-          zoom: Ap,
-          still: yp = !1
-        } = pp;
-        const sp = (0, Zp.useRef)(null),
+          onReady: bY,
+          onDrawn: ZY,
+          onSetupFailed: KY,
+          owner: eY = "other",
+          framing: DY = "player",
+          forcedCosmetics: GY,
+          BB: AY,
+          emotePlaySeq: LY,
+          turntableFromYaw: mY = null,
+          nametag: PY,
+          zoom: rY,
+          still: jY = !1
+        } = YY;
+        const cY = (0, lY.useRef)(null),
           {
-            width: Jp,
-            height: Lp
-          } = (0, Tp.c)(sp),
-          kp = (0, Zp.useRef)({
-            width: Jp,
-            height: Lp
+            width: hY,
+            height: wY
+          } = (0, HY.b)(cY),
+          dY = (0, lY.useRef)({
+            width: hY,
+            height: wY
           });
-        kp.current = {
-          width: Jp,
-          height: Lp
+        dY.current = {
+          width: hY,
+          height: wY
         };
-        const Mp = (0, Zp.useRef)(null),
-          np = (0, Zp.useRef)({}),
-          Xp = (0, Zp.useRef)({}),
-          [mp, Wp] = (0, Zp.useState)(!1),
-          cp = (0, Zp.useRef)(gp);
-        cp.current = gp;
-        const Gp = (0, Zp.useRef)(lp);
-        Gp.current = lp;
-        const wp = (0, Zp.useRef)(Up);
-        wp.current = Up;
-        const Pp = (0, Zp.useRef)(null),
-          Hp = (0, Zp.useRef)(!1),
-          Yp = (0, Zp.useRef)(Fp);
-        Yp.current = Fp;
-        const xp = (0, Zp.useRef)(Ap);
-        xp.current = Ap;
-        const Qp = (0, Zp.useRef)(Ap),
-          Ep = (0, Zp.useRef)(0),
-          hp = (0, Zp.useRef)(!1),
-          tp = (0, Zp.useRef)({
-            framing: dp,
-            owner: rp
+        const gY = (0, lY.useRef)(null),
+          zY = (0, lY.useRef)({}),
+          iY = (0, lY.useRef)({}),
+          [uY, OY] = (0, lY.useState)(!1),
+          WY = (0, lY.useRef)(bY);
+        WY.current = bY;
+        const tY = (0, lY.useRef)(ZY);
+        tY.current = ZY;
+        const EY = (0, lY.useRef)(KY);
+        EY.current = KY;
+        const UY = (0, lY.useRef)(null),
+          NY = (0, lY.useRef)(!1),
+          IY = (0, lY.useRef)(PY);
+        IY.current = PY;
+        const sY = (0, lY.useRef)(rY);
+        sY.current = rY;
+        const nY = (0, lY.useRef)(rY),
+          MY = (0, lY.useRef)(0),
+          aY = (0, lY.useRef)(!1),
+          XY = (0, lY.useRef)({
+            framing: DY,
+            owner: eY
           }),
-          ep = (0, Zp.useCallback)((() => {
-            const pp = Mp.current;
-            if (!pp || !Gp.current || Hp.current || !hp.current) return;
-            const op = {};
-            Pp.current = op, queueMicrotask((() => {
-              if (Pp.current !== op) return;
-              const gp = Promise.all(zp.n.map((op => pp.untilDrawn(op)))).then((() => !0), (op => (console.error("Failed to draw the character preview", op), Mp.current === pp && pp.isReady() && jp("draw", op, tp.current), !1))),
-                Zp = new Promise((pp => {
+          TY = (0, lY.useCallback)((() => {
+            const YY = gY.current;
+            if (!YY || !tY.current || NY.current || !aY.current) return;
+            const QY = {};
+            UY.current = QY, queueMicrotask((() => {
+              if (UY.current !== QY) return;
+              const bY = Promise.all(vY.q.map((QY => YY.untilDrawn(QY)))).then((() => !0), (QY => (console.error("Failed to draw the character preview", QY), gY.current === YY && YY.isReady() && CY("draw", QY, XY.current), !1))),
+                lY = new Promise((YY => {
                   setTimeout((() => {
-                    pp(!1)
+                    YY(!1)
                   }), 1e4)
                 }));
-              Promise.race([gp, Zp]).then((gp => {
-                const Zp = Gp.current;
-                Mp.current === pp && Pp.current === op && !Hp.current && Zp && (Hp.current = !0, Zp(gp))
+              Promise.race([bY, lY]).then((bY => {
+                const lY = tY.current;
+                gY.current === YY && UY.current === QY && !NY.current && lY && (NY.current = !0, lY(bY))
               }))
             }))
           }), []);
-        return (0, Zp.useImperativeHandle)(op, (() => {
-          const pp = (pp, op) => {
-            var gp;
-            (np.current[pp] = op, null !== Vp && void 0 !== Vp && Vp[pp]) || (null === (gp = Mp.current) || void 0 === gp || gp.setCosmetic(pp, op), ep())
+        return (0, lY.useImperativeHandle)(QY, (() => {
+          const YY = (YY, QY) => {
+            var bY;
+            (zY.current[YY] = QY, null !== GY && void 0 !== GY && GY[YY]) || (null === (bY = gY.current) || void 0 === bY || bY.setCosmetic(YY, QY), TY())
           };
           return {
-            updateCosmetic: pp,
-            setAllCosmetics(op) {
-              for (const Zp of zp.n) {
-                var gp;
-                pp(Zp, null !== (gp = op[Zp]) && void 0 !== gp ? gp : (0, Op.c)(Zp))
+            updateCosmetic: YY,
+            setAllCosmetics(QY) {
+              for (const lY of vY.q) {
+                var bY;
+                YY(lY, null !== (bY = QY[lY]) && void 0 !== bY ? bY : (0, qY.e)(lY))
               }
             },
             isReady() {
-              var pp, op;
-              return null !== (pp = null === (op = Mp.current) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
+              var YY, QY;
+              return null !== (YY = null === (QY = gY.current) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
             },
             resetCamera() {
-              var pp;
-              null === (pp = Mp.current) || void 0 === pp || pp.resetCamera()
+              var YY;
+              null === (YY = gY.current) || void 0 === YY || YY.resetCamera()
             },
-            setOrbit(pp) {
-              var op;
-              null === (op = Mp.current) || void 0 === op || op.setOrbit(pp)
+            setOrbit(YY) {
+              var QY;
+              null === (QY = gY.current) || void 0 === QY || QY.setOrbit(YY)
             },
-            turnCamera(pp) {
-              var op;
-              const gp = Dp.c[dp];
-              null === (op = Mp.current) || void 0 === op || op.setOrbit({
-                ...gp,
-                yaw: gp.yaw + pp
+            turnCamera(YY) {
+              var QY;
+              const bY = BY.b[DY];
+              null === (QY = gY.current) || void 0 === QY || QY.setOrbit({
+                ...bY,
+                yaw: bY.yaw + YY
               })
             },
-            async ensureReadyForCapture(pp) {
-              var op;
-              await (null === (op = Mp.current) || void 0 === op ? void 0 : op.untilDrawn(pp))
+            async ensureReadyForCapture(YY) {
+              var QY;
+              await (null === (QY = gY.current) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
             },
             getDevTools() {
-              var pp;
-              return null !== (pp = Mp.current) && void 0 !== pp && pp.isReady() ? Mp.current.dev : null
+              var YY;
+              return null !== (YY = gY.current) && void 0 !== YY && YY.isReady() ? gY.current.dev : null
             },
             hideNametag() {
-              var pp;
-              return Ep.current++, null === (pp = Mp.current) || void 0 === pp || pp.setNametag(null), () => {
-                var pp, op;
-                (Ep.current--, 0 === Ep.current) && (null === (pp = Mp.current) || void 0 === pp || pp.setNametag(null !== (op = Yp.current) && void 0 !== op ? op : null))
+              var YY;
+              return MY.current++, null === (YY = gY.current) || void 0 === YY || YY.setNametag(null), () => {
+                var YY, QY;
+                (MY.current--, 0 === MY.current) && (null === (YY = gY.current) || void 0 === YY || YY.setNametag(null !== (QY = IY.current) && void 0 !== QY ? QY : null))
               }
             }
           }
-        }), [Vp, dp, ep]), (0, Zp.useEffect)((() => {
-          const pp = Bp.e.register(rp);
-          let op = !0;
-          const gp = pp => {
-            const gp = Mp.current,
-              Zp = ap.j.openCharacter(sp.current, dp);
-            if (Mp.current = Zp, qp = Zp, gp) {
-              gp.close();
+        }), [GY, DY, TY]), (0, lY.useEffect)((() => {
+          const YY = yY.d.register(eY);
+          let QY = !0;
+          const bY = YY => {
+            const bY = gY.current,
+              lY = VY.f.openCharacter(cY.current, DY);
+            if (gY.current = lY, oY = lY, bY) {
+              bY.close();
               const {
-                width: pp,
-                height: op
-              } = kp.current;
-              pp > 0 && op > 0 && Zp.resize(pp, op)
+                width: YY,
+                height: QY
+              } = dY.current;
+              YY > 0 && QY > 0 && lY.resize(YY, QY)
             }
-            Xp.current = {}, Wp(!1), Zp.ready.then((() => {
-              if (op && Mp.current === Zp)
-                if (Wp(!0), Qp.current = xp.current, pp && Zp.resetCamera(), void 0 !== xp.current && Zp.setZoom(xp.current), pp)
-                  for (const pp of zp.n) {
-                    var gp;
-                    Zp.setCosmetic(pp, null !== (gp = np.current[pp]) && void 0 !== gp ? gp : (0, Op.c)(pp))
-                  } else cp.current()
-            })).catch((pp => {
-              var gp;
-              (console.error("Failed to set up the character preview", pp), op && Mp.current === Zp) && (jp("setup", pp, tp.current), null === (gp = wp.current) || void 0 === gp || gp.call(wp))
+            iY.current = {}, OY(!1), lY.ready.then((() => {
+              if (QY && gY.current === lY)
+                if (OY(!0), nY.current = sY.current, YY && lY.resetCamera(), void 0 !== sY.current && lY.setZoom(sY.current), YY)
+                  for (const YY of vY.q) {
+                    var bY;
+                    lY.setCosmetic(YY, null !== (bY = zY.current[YY]) && void 0 !== bY ? bY : (0, qY.e)(YY))
+                  } else WY.current()
+            })).catch((YY => {
+              var bY;
+              (console.error("Failed to set up the character preview", YY), QY && gY.current === lY) && (CY("setup", YY, XY.current), null === (bY = EY.current) || void 0 === bY || bY.call(EY))
             }))
           };
-          gp(!1);
-          const Zp = {
+          bY(!1);
+          const lY = {
             reopen: () => {
-              gp(!0)
+              bY(!0)
             }
           };
-          return Cp.push(Zp), () => {
-            op = !1, pp();
-            const gp = Mp.current;
-            qp === gp && (gp.resetCamera(), qp = null), gp.close(), Mp.current = null;
-            const Tp = Cp.indexOf(Zp);
-            if (Cp.splice(Tp, 1), Tp === Cp.length && Tp > 0) {
-              const pp = Cp[Tp - 1];
+          return FY.push(lY), () => {
+            QY = !1, YY();
+            const bY = gY.current;
+            oY === bY && (bY.resetCamera(), oY = null), bY.close(), gY.current = null;
+            const HY = FY.indexOf(lY);
+            if (FY.splice(HY, 1), HY === FY.length && HY > 0) {
+              const YY = FY[HY - 1];
               queueMicrotask((() => {
-                Cp.at(-1) === pp && null === qp && ap.j.sharesCharacter() && pp.reopen()
+                FY.at(-1) === YY && null === oY && VY.f.sharesCharacter() && YY.reopen()
               }))
             }
           }
-        }), []), (0, Zp.useEffect)((() => {
-          Mp.current.setStill(yp)
-        }), [yp]), (0, Zp.useEffect)((() => {
-          Jp <= 0 || Lp <= 0 || Mp.current.resize(Jp, Lp)
-        }), [Jp, Lp]), (0, Zp.useEffect)((() => {
-          const pp = ap.j.sharesCharacter() && qp !== Mp.current;
-          if (!mp || Qp.current === Ap || pp) return;
-          Qp.current = Ap;
-          const op = Mp.current;
-          void 0 === Ap ? (op.resetCamera(), op.setOrbit(Dp.c[dp])) : op.setZoom(Ap)
-        }), [Ap, mp, dp]), (0, Zp.useEffect)((() => {
-          if (!mp) return;
-          const pp = Xp.current;
-          for (const op of zp.n) {
-            const gp = null === Vp || void 0 === Vp ? void 0 : Vp[op],
-              Zp = pp[op];
-            gp && gp !== Zp ? Mp.current.setCosmetic(op, gp) : !gp && Zp && np.current[op] && Mp.current.setCosmetic(op, np.current[op])
+        }), []), (0, lY.useEffect)((() => {
+          gY.current.setStill(jY)
+        }), [jY]), (0, lY.useEffect)((() => {
+          hY <= 0 || wY <= 0 || gY.current.resize(hY, wY)
+        }), [hY, wY]), (0, lY.useEffect)((() => {
+          const YY = VY.f.sharesCharacter() && oY !== gY.current;
+          if (!uY || nY.current === rY || YY) return;
+          nY.current = rY;
+          const QY = gY.current;
+          void 0 === rY ? (QY.resetCamera(), QY.setOrbit(BY.b[DY])) : QY.setZoom(rY)
+        }), [rY, uY, DY]), (0, lY.useEffect)((() => {
+          if (!uY) return;
+          const YY = iY.current;
+          for (const QY of vY.q) {
+            const bY = null === GY || void 0 === GY ? void 0 : GY[QY],
+              lY = YY[QY];
+            bY && bY !== lY ? gY.current.setCosmetic(QY, bY) : !bY && lY && zY.current[QY] && gY.current.setCosmetic(QY, zY.current[QY])
           }
-          Xp.current = {
-            ...Vp
-          }, hp.current = !0, ep()
-        }), [Vp, mp, ep]), (0, Zp.useEffect)((() => {
-          mp && Mp.current.playEmote(null !== vp && void 0 !== vp ? vp : null)
-        }), [vp, Sp, mp]), (0, Zp.useEffect)((() => {
-          mp && 0 === Ep.current && Mp.current.setNametag(null !== Fp && void 0 !== Fp ? Fp : null)
-        }), [Fp, mp]), (0, Zp.useEffect)((() => {
-          if (!mp || null === Rp) return;
-          const pp = Mp.current,
+          iY.current = {
+            ...GY
+          }, aY.current = !0, TY()
+        }), [GY, uY, TY]), (0, lY.useEffect)((() => {
+          uY && gY.current.playEmote(null !== AY && void 0 !== AY ? AY : null)
+        }), [AY, LY, uY]), (0, lY.useEffect)((() => {
+          uY && 0 === MY.current && gY.current.setNametag(null !== PY && void 0 !== PY ? PY : null)
+        }), [PY, uY]), (0, lY.useEffect)((() => {
+          if (!uY || null === mY) return;
+          const YY = gY.current,
             {
-              pitch: op,
-              radius: gp
-            } = Dp.c[dp];
-          if ((0, Ip.b)()) return pp.setOrbit({
-            yaw: Rp + ip,
-            pitch: op,
-            radius: gp
+              pitch: QY,
+              radius: bY
+            } = BY.b[DY];
+          if ((0, pY.e)()) return YY.setOrbit({
+            yaw: mY + xY,
+            pitch: QY,
+            radius: bY
           }), () => {
-            qp === pp && pp.resetCamera()
+            oY === YY && YY.resetCamera()
           };
-          const Zp = performance.now();
-          let Tp = 0;
-          const zp = Op => {
-            Mp.current === pp && (pp.setOrbit({
-              yaw: Rp + (Op - Zp) / 6e3 * 2 * Math.PI,
-              pitch: op,
-              radius: gp
-            }), Tp = requestAnimationFrame(zp))
+          const lY = performance.now();
+          let HY = 0;
+          const vY = qY => {
+            gY.current === YY && (YY.setOrbit({
+              yaw: mY + (qY - lY) / 6e3 * 2 * Math.PI,
+              pitch: QY,
+              radius: bY
+            }), HY = requestAnimationFrame(vY))
           };
-          return Tp = requestAnimationFrame(zp), () => {
-            cancelAnimationFrame(Tp), qp === pp && pp.resetCamera()
+          return HY = requestAnimationFrame(vY), () => {
+            cancelAnimationFrame(HY), oY === YY && YY.resetCamera()
           }
-        }), [mp, Rp]), (0, bp.jsx)("div", {
+        }), [uY, mY]), (0, fY.jsx)("div", {
           className: "CharCustomisationPreview",
-          ref: sp
+          ref: cY
         })
       })))
   },
-  38399: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => zp
+  38525: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY
     });
-    const Zp = {
+    const lY = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      Tp = {
-        ...Zp,
+      HY = {
+        ...lY,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      zp = {
-        player: Zp,
-        store: Tp,
+      vY = {
+        player: lY,
+        store: HY,
         showcase: {
-          ...Tp,
+          ...HY,
           target: [0, 1.9, 0]
         }
       }
   },
-  38390: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp,
-      f: () => Bp
+  38520: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => vY,
+      f: () => yY
     });
-    var Zp = gp(2073),
-      Tp = gp(38399);
+    var lY = bY(2004),
+      HY = bY(38525);
 
-    function zp(pp) {
-      var op;
+    function vY(YY) {
+      var QY;
       return {
-        ...Tp.c.store,
-        yaw: Tp.c.store.yaw + (null !== (op = Zp.d[pp].previewYaw) && void 0 !== op ? op : 0)
+        ...HY.b.store,
+        yaw: HY.b.store.yaw + (null !== (QY = lY.e[YY].previewYaw) && void 0 !== QY ? QY : 0)
       }
     }
 
-    function Op(pp, op) {
-      pp instanceof Promise ? pp.then(op).catch((pp => {
-        console.error("Couldn't open the preview", pp)
-      })) : op(pp)
+    function qY(YY, QY) {
+      YY instanceof Promise ? YY.then(QY).catch((YY => {
+        console.error("Couldn't open the preview", YY)
+      })) : QY(YY)
     }
-    class Dp {
-      constructor(pp) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Op(pp, (pp => {
-          this.closed ? pp.close() : (this.opened = pp, null !== this.size && pp.resize(this.size.width, this.size.height), null !== this.view && pp.show(this.view))
+    class BY {
+      constructor(YY) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, qY(YY, (YY => {
+          this.closed ? YY.close() : (this.opened = YY, null !== this.size && YY.resize(this.size.width, this.size.height), null !== this.view && YY.show(this.view))
         }))
       }
-      show(pp) {
-        var op;
-        this.view = pp, null === (op = this.opened) || void 0 === op || op.show(pp)
+      show(YY) {
+        var QY;
+        this.view = YY, null === (QY = this.opened) || void 0 === QY || QY.show(YY)
       }
-      resize(pp, op) {
-        var gp;
+      resize(YY, QY) {
+        var bY;
         this.size = {
-          width: pp,
-          height: op
-        }, null === (gp = this.opened) || void 0 === gp || gp.resize(pp, op)
+          width: YY,
+          height: QY
+        }, null === (bY = this.opened) || void 0 === bY || bY.resize(YY, QY)
       }
       close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+        var YY;
+        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
       }
     }
-    class ap {
-      constructor(pp) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(pp).then((pp => pp.ready)), Op(pp, (pp => {
-          if (this.closed) pp.close();
+    class VY {
+      constructor(YY) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(YY).then((YY => YY.ready)), qY(YY, (YY => {
+          if (this.closed) YY.close();
           else {
-            this.opened = pp, null !== this.size && pp.resize(...this.size);
-            for (const [op, gp] of this.cosmetics) pp.setCosmetic(op, gp);
-            null !== this.armour && pp.setArmour(this.armour), this.still && pp.setStill(!0), this.parked && pp.setParked(!0)
+            this.opened = YY, null !== this.size && YY.resize(...this.size);
+            for (const [QY, bY] of this.cosmetics) YY.setCosmetic(QY, bY);
+            null !== this.armour && YY.setArmour(this.armour), this.still && YY.setStill(!0), this.parked && YY.setParked(!0)
           }
         }))
       }
@@ -337,67 +337,67 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var pp, op;
-        return null !== (pp = null === (op = this.opened) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
+        var YY, QY;
+        return null !== (YY = null === (QY = this.opened) || void 0 === QY ? void 0 : QY.isReady()) && void 0 !== YY && YY
       }
-      setCosmetic(pp, op) {
-        var gp;
-        this.cosmetics.set(pp, op), null === (gp = this.opened) || void 0 === gp || gp.setCosmetic(pp, op)
+      setCosmetic(YY, QY) {
+        var bY;
+        this.cosmetics.set(YY, QY), null === (bY = this.opened) || void 0 === bY || bY.setCosmetic(YY, QY)
       }
-      setNametag(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setNametag(pp)
+      setNametag(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setNametag(YY)
       }
-      playEmote(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.playEmote(pp)
+      playEmote(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.playEmote(YY)
       }
-      setArmour(pp) {
-        var op;
-        this.armour = pp, null === (op = this.opened) || void 0 === op || op.setArmour(pp)
+      setArmour(YY) {
+        var QY;
+        this.armour = YY, null === (QY = this.opened) || void 0 === QY || QY.setArmour(YY)
       }
-      setParked(pp) {
-        var op;
-        this.parked = pp, null === (op = this.opened) || void 0 === op || op.setParked(pp)
+      setParked(YY) {
+        var QY;
+        this.parked = YY, null === (QY = this.opened) || void 0 === QY || QY.setParked(YY)
       }
-      setStill(pp) {
-        var op;
-        this.still = pp, null === (op = this.opened) || void 0 === op || op.setStill(pp)
+      setStill(YY) {
+        var QY;
+        this.still = YY, null === (QY = this.opened) || void 0 === QY || QY.setStill(YY)
       }
-      setOrbit(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setOrbit(pp)
+      setOrbit(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setOrbit(YY)
       }
       resetCamera() {
-        var pp;
-        null === (pp = this.opened) || void 0 === pp || pp.resetCamera()
+        var YY;
+        null === (YY = this.opened) || void 0 === YY || YY.resetCamera()
       }
-      setZoom(pp) {
-        var op;
-        null === (op = this.opened) || void 0 === op || op.setZoom(pp)
+      setZoom(YY) {
+        var QY;
+        null === (QY = this.opened) || void 0 === QY || QY.setZoom(YY)
       }
-      async untilDrawn(pp) {
-        var op;
-        await this.ready, await (null === (op = this.opened) || void 0 === op ? void 0 : op.untilDrawn(pp))
+      async untilDrawn(YY) {
+        var QY;
+        await this.ready, await (null === (QY = this.opened) || void 0 === QY ? void 0 : QY.untilDrawn(YY))
       }
       resize() {
-        for (var pp, op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
-        this.size = gp, null === (pp = this.opened) || void 0 === pp || pp.resize(...gp)
+        for (var YY, QY = arguments.length, bY = new Array(QY), lY = 0; lY < QY; lY++) bY[lY] = arguments[lY];
+        this.size = bY, null === (YY = this.opened) || void 0 === YY || YY.resize(...bY)
       }
       close() {
-        var pp;
-        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+        var YY;
+        this.closed = !0, null === (YY = this.opened) || void 0 === YY || YY.close(), this.opened = null
       }
     }
-    const Bp = new class {
+    const yY = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(pp) {
-        this.host = pp
+      setHost(YY) {
+        this.host = YY
       }
-      setDefaultHost(pp) {
-        this.makeDefault = pp
+      setDefaultHost(YY) {
+        this.makeDefault = YY
       }
       current() {
         if (null === this.host) {
@@ -406,14 +406,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(pp) {
-        return new Dp(this.current().openMob(pp))
+      openMob(YY) {
+        return new BY(this.current().openMob(YY))
       }
-      openPet(pp) {
-        return new Dp(this.current().openPet(pp))
+      openPet(YY) {
+        return new BY(this.current().openPet(YY))
       }
-      openMobLineup(pp) {
-        return new Dp(this.current().openMobLineup(pp))
+      openMobLineup(YY) {
+        return new BY(this.current().openMobLineup(YY))
       }
       client() {
         return this.current().client
@@ -421,51 +421,51 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(pp, op) {
-        return new ap(this.current().openCharacter(pp, op))
+      openCharacter(YY, QY) {
+        return new VY(this.current().openCharacter(YY, QY))
       }
     }
   },
-  38382: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp.d,
-      f: () => Op,
-      j: () => Zp.f
+  38514: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => lY.b,
+      d: () => qY,
+      f: () => lY.f
     });
-    var Zp = gp(38390);
-    class Tp {
-      constructor(pp) {
-        this.load = pp, this.loaded = null, this.loading = null
+    var lY = bY(38520);
+    class HY {
+      constructor(YY) {
+        this.load = YY, this.loaded = null, this.loading = null
       }
-      run(pp) {
-        return null !== this.loaded ? pp(this.loaded) : (this.loading ??= this.load().then((pp => (this.loaded = pp, pp)), (pp => {
-          throw this.loading = null, pp
-        })), this.loading.then(pp))
+      run(YY) {
+        return null !== this.loaded ? YY(this.loaded) : (this.loading ??= this.load().then((YY => (this.loaded = YY, YY)), (YY => {
+          throw this.loading = null, YY
+        })), this.loading.then(YY))
       }
     }
-    class zp {
+    class vY {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(130), gp.e(308), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(298)]).then((() => gp(43549))))), this.characterScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(199), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(308), gp.e(125), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(206)]).then((() => gp(44543)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(130), bY.e(308), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(298)]).then((() => bY(43803))))), this.characterScene = new HY((() => Promise.all([bY.e(132), bY.e(97), bY.e(98), bY.e(101), bY.e(100), bY.e(102), bY.e(99), bY.e(199), bY.e(344), bY.e(320), bY.e(319), bY.e(104), bY.e(241), bY.e(273), bY.e(130), bY.e(308), bY.e(125), bY.e(247), bY.e(155), bY.e(208), bY.e(103), bY.e(343), bY.e(121), bY.e(206)]).then((() => bY(44786)))))
       }
-      openMob(pp) {
-        return this.mobScene.run((op => op.openMobPreview(pp)))
+      openMob(YY) {
+        return this.mobScene.run((QY => QY.openMobPreview(YY)))
       }
-      openPet(pp) {
-        return this.mobScene.run((op => op.openPetPreview(pp)))
+      openPet(YY) {
+        return this.mobScene.run((QY => QY.openPetPreview(YY)))
       }
-      openMobLineup(pp) {
-        return this.mobScene.run((op => op.openMobLineupPreview(pp)))
+      openMobLineup(YY) {
+        return this.mobScene.run((QY => QY.openMobLineupPreview(YY)))
       }
-      openCharacter(pp, op) {
-        return this.characterScene.run((gp => gp.openCharacterPreview(pp, op)))
+      openCharacter(YY, QY) {
+        return this.characterScene.run((bY => bY.openCharacterPreview(YY, QY)))
       }
     }
 
-    function Op(pp) {
-      return Zp.f.openMobLineup(pp)
+    function qY(YY) {
+      return lY.f.openMobLineup(YY)
     }
-    Zp.f.setDefaultHost((() => new zp))
+    lY.f.setDefaultHost((() => new vY))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

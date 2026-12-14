@@ -1,427 +1,427 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  37694: (pp, op, gp) => {
-    gp.d(op, {
-      encode: () => mp
+  37900: (YY, QY, bY) => {
+    bY.d(QY, {
+      encode: () => uY
     });
-    var Zp = (pp => (pp[pp.Border = -1] = "Border", pp[pp.Data = 0] = "Data", pp[pp.Function = 1] = "Function", pp[pp.Position = 2] = "Position", pp[pp.Timing = 3] = "Timing", pp[pp.Alignment = 4] = "Alignment", pp))(Zp || {});
-    const Tp = [1, 0],
-      zp = [2, 3],
-      Op = [3, 2],
-      Dp = {
+    var lY = (YY => (YY[YY.Border = -1] = "Border", YY[YY.Data = 0] = "Data", YY[YY.Function = 1] = "Function", YY[YY.Position = 2] = "Position", YY[YY.Timing = 3] = "Timing", YY[YY.Alignment = 4] = "Alignment", YY))(lY || {});
+    const HY = [1, 0],
+      vY = [2, 3],
+      qY = [3, 2],
+      BY = {
         L: [0, 1],
-        M: Tp,
-        Q: zp,
-        H: Op
+        M: HY,
+        Q: vY,
+        H: qY
       },
-      ap = /^\d*$/,
-      Bp = /^[A-Z0-9 $%*+./:-]*$/,
-      Ip = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      lp = 1,
-      bp = 40,
-      jp = [
+      VY = /^\d*$/,
+      yY = /^[A-Z0-9 $%*+./:-]*$/,
+      pY = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      ZY = 1,
+      fY = 40,
+      CY = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      qp = [
+      oY = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class Cp {
-      constructor(pp, op, gp, Zp) {
-        if (this.version = pp, this.ecc = op, pp < lp || pp > bp) throw new RangeError("Version value out of range");
-        if (Zp < -1 || Zp > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * pp + 17;
-        const Tp = Array.from({
+    class FY {
+      constructor(YY, QY, bY, lY) {
+        if (this.version = YY, this.ecc = QY, YY < ZY || YY > fY) throw new RangeError("Version value out of range");
+        if (lY < -1 || lY > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * YY + 17;
+        const HY = Array.from({
           length: this.size
         }).fill(!1);
-        for (let Op = 0; Op < this.size; Op++) this.modules.push(Tp.slice()), this.types.push(Tp.map((() => 0)));
+        for (let qY = 0; qY < this.size; qY++) this.modules.push(HY.slice()), this.types.push(HY.map((() => 0)));
         this.drawFunctionPatterns();
-        const zp = this.addEccAndInterleave(gp);
-        if (this.drawCodewords(zp), -1 === Zp) {
-          let pp = 1e9;
-          for (let op = 0; op < 8; op++) {
-            this.applyMask(op), this.drawFormatBits(op);
-            const gp = this.getPenaltyScore();
-            gp < pp && (Zp = op, pp = gp), this.applyMask(op)
+        const vY = this.addEccAndInterleave(bY);
+        if (this.drawCodewords(vY), -1 === lY) {
+          let YY = 1e9;
+          for (let QY = 0; QY < 8; QY++) {
+            this.applyMask(QY), this.drawFormatBits(QY);
+            const bY = this.getPenaltyScore();
+            bY < YY && (lY = QY, YY = bY), this.applyMask(QY)
           }
         }
-        this.mask = Zp, this.applyMask(Zp), this.drawFormatBits(Zp)
+        this.mask = lY, this.applyMask(lY), this.drawFormatBits(lY)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(pp, op) {
-        return pp >= 0 && pp < this.size && op >= 0 && op < this.size && this.modules[op][pp]
+      getModule(YY, QY) {
+        return YY >= 0 && YY < this.size && QY >= 0 && QY < this.size && this.modules[QY][YY]
       }
       drawFunctionPatterns() {
-        for (let gp = 0; gp < this.size; gp++) this.setFunctionModule(6, gp, gp % 2 === 0, Zp.Timing), this.setFunctionModule(gp, 6, gp % 2 === 0, Zp.Timing);
+        for (let bY = 0; bY < this.size; bY++) this.setFunctionModule(6, bY, bY % 2 === 0, lY.Timing), this.setFunctionModule(bY, 6, bY % 2 === 0, lY.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const pp = this.getAlignmentPatternPositions(),
-          op = pp.length;
-        for (let gp = 0; gp < op; gp++)
-          for (let Zp = 0; Zp < op; Zp++) 0 === gp && 0 === Zp || 0 === gp && Zp === op - 1 || gp === op - 1 && 0 === Zp || this.drawAlignmentPattern(pp[gp], pp[Zp]);
+        const YY = this.getAlignmentPatternPositions(),
+          QY = YY.length;
+        for (let bY = 0; bY < QY; bY++)
+          for (let lY = 0; lY < QY; lY++) 0 === bY && 0 === lY || 0 === bY && lY === QY - 1 || bY === QY - 1 && 0 === lY || this.drawAlignmentPattern(YY[bY], YY[lY]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(pp) {
-        const op = this.ecc[1] << 3 | pp;
-        let gp = op;
-        for (let Tp = 0; Tp < 10; Tp++) gp = gp << 1 ^ 1335 * (gp >>> 9);
-        const Zp = 21522 ^ (op << 10 | gp);
-        for (let Tp = 0; Tp <= 5; Tp++) this.setFunctionModule(8, Tp, Up(Zp, Tp));
-        this.setFunctionModule(8, 7, Up(Zp, 6)), this.setFunctionModule(8, 8, Up(Zp, 7)), this.setFunctionModule(7, 8, Up(Zp, 8));
-        for (let Tp = 9; Tp < 15; Tp++) this.setFunctionModule(14 - Tp, 8, Up(Zp, Tp));
-        for (let Tp = 0; Tp < 8; Tp++) this.setFunctionModule(this.size - 1 - Tp, 8, Up(Zp, Tp));
-        for (let Tp = 8; Tp < 15; Tp++) this.setFunctionModule(8, this.size - 15 + Tp, Up(Zp, Tp));
+      drawFormatBits(YY) {
+        const QY = this.ecc[1] << 3 | YY;
+        let bY = QY;
+        for (let HY = 0; HY < 10; HY++) bY = bY << 1 ^ 1335 * (bY >>> 9);
+        const lY = 21522 ^ (QY << 10 | bY);
+        for (let HY = 0; HY <= 5; HY++) this.setFunctionModule(8, HY, KY(lY, HY));
+        this.setFunctionModule(8, 7, KY(lY, 6)), this.setFunctionModule(8, 8, KY(lY, 7)), this.setFunctionModule(7, 8, KY(lY, 8));
+        for (let HY = 9; HY < 15; HY++) this.setFunctionModule(14 - HY, 8, KY(lY, HY));
+        for (let HY = 0; HY < 8; HY++) this.setFunctionModule(this.size - 1 - HY, 8, KY(lY, HY));
+        for (let HY = 8; HY < 15; HY++) this.setFunctionModule(8, this.size - 15 + HY, KY(lY, HY));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let pp = this.version;
-        for (let gp = 0; gp < 12; gp++) pp = pp << 1 ^ 7973 * (pp >>> 11);
-        const op = this.version << 12 | pp;
-        for (let gp = 0; gp < 18; gp++) {
-          const pp = Up(op, gp),
-            Zp = this.size - 11 + gp % 3,
-            Tp = Math.floor(gp / 3);
-          this.setFunctionModule(Zp, Tp, pp), this.setFunctionModule(Tp, Zp, pp)
+        let YY = this.version;
+        for (let bY = 0; bY < 12; bY++) YY = YY << 1 ^ 7973 * (YY >>> 11);
+        const QY = this.version << 12 | YY;
+        for (let bY = 0; bY < 18; bY++) {
+          const YY = KY(QY, bY),
+            lY = this.size - 11 + bY % 3,
+            HY = Math.floor(bY / 3);
+          this.setFunctionModule(lY, HY, YY), this.setFunctionModule(HY, lY, YY)
         }
       }
-      drawFinderPattern(pp, op) {
-        for (let gp = -4; gp <= 4; gp++)
-          for (let Tp = -4; Tp <= 4; Tp++) {
-            const zp = Math.max(Math.abs(Tp), Math.abs(gp)),
-              Op = pp + Tp,
-              Dp = op + gp;
-            Op >= 0 && Op < this.size && Dp >= 0 && Dp < this.size && this.setFunctionModule(Op, Dp, 2 !== zp && 4 !== zp, Zp.Position)
+      drawFinderPattern(YY, QY) {
+        for (let bY = -4; bY <= 4; bY++)
+          for (let HY = -4; HY <= 4; HY++) {
+            const vY = Math.max(Math.abs(HY), Math.abs(bY)),
+              qY = YY + HY,
+              BY = QY + bY;
+            qY >= 0 && qY < this.size && BY >= 0 && BY < this.size && this.setFunctionModule(qY, BY, 2 !== vY && 4 !== vY, lY.Position)
           }
       }
-      drawAlignmentPattern(pp, op) {
-        for (let gp = -2; gp <= 2; gp++)
-          for (let Tp = -2; Tp <= 2; Tp++) this.setFunctionModule(pp + Tp, op + gp, 1 !== Math.max(Math.abs(Tp), Math.abs(gp)), Zp.Alignment)
+      drawAlignmentPattern(YY, QY) {
+        for (let bY = -2; bY <= 2; bY++)
+          for (let HY = -2; HY <= 2; HY++) this.setFunctionModule(YY + HY, QY + bY, 1 !== Math.max(Math.abs(HY), Math.abs(bY)), lY.Alignment)
       }
-      setFunctionModule(pp, op, gp) {
-        let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Zp.Function;
-        this.modules[op][pp] = gp, this.types[op][pp] = Tp
+      setFunctionModule(YY, QY, bY) {
+        let HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lY.Function;
+        this.modules[QY][YY] = bY, this.types[QY][YY] = HY
       }
-      addEccAndInterleave(pp) {
-        const op = this.version,
-          gp = this.ecc;
-        if (pp.length !== Mp(op, gp)) throw new RangeError("Invalid argument");
-        const Zp = qp[gp[0]][op],
-          Tp = jp[gp[0]][op],
-          zp = Math.floor(kp(op) / 8),
-          Op = Zp - zp % Zp,
-          Dp = Math.floor(zp / Zp),
-          ap = [],
-          Bp = function(pp) {
-            if (pp < 1 || pp > 255) throw new RangeError("Degree out of range");
-            const op = [];
-            for (let Zp = 0; Zp < pp - 1; Zp++) op.push(0);
-            op.push(1);
-            let gp = 1;
-            for (let Zp = 0; Zp < pp; Zp++) {
-              for (let pp = 0; pp < op.length; pp++) op[pp] = Xp(op[pp], gp), pp + 1 < op.length && (op[pp] ^= op[pp + 1]);
-              gp = Xp(gp, 2)
+      addEccAndInterleave(YY) {
+        const QY = this.version,
+          bY = this.ecc;
+        if (YY.length !== gY(QY, bY)) throw new RangeError("Invalid argument");
+        const lY = oY[bY[0]][QY],
+          HY = CY[bY[0]][QY],
+          vY = Math.floor(dY(QY) / 8),
+          qY = lY - vY % lY,
+          BY = Math.floor(vY / lY),
+          VY = [],
+          yY = function(YY) {
+            if (YY < 1 || YY > 255) throw new RangeError("Degree out of range");
+            const QY = [];
+            for (let lY = 0; lY < YY - 1; lY++) QY.push(0);
+            QY.push(1);
+            let bY = 1;
+            for (let lY = 0; lY < YY; lY++) {
+              for (let YY = 0; YY < QY.length; YY++) QY[YY] = iY(QY[YY], bY), YY + 1 < QY.length && (QY[YY] ^= QY[YY + 1]);
+              bY = iY(bY, 2)
             }
-            return op
-          }(Tp);
-        for (let lp = 0, bp = 0; lp < Zp; lp++) {
-          const op = pp.slice(bp, bp + Dp - Tp + (lp < Op ? 0 : 1));
-          bp += op.length;
-          const gp = np(op, Bp);
-          lp < Op && op.push(0), ap.push(op.concat(gp))
+            return QY
+          }(HY);
+        for (let ZY = 0, fY = 0; ZY < lY; ZY++) {
+          const QY = YY.slice(fY, fY + BY - HY + (ZY < qY ? 0 : 1));
+          fY += QY.length;
+          const bY = zY(QY, yY);
+          ZY < qY && QY.push(0), VY.push(QY.concat(bY))
         }
-        const Ip = [];
-        for (let lp = 0; lp < ap[0].length; lp++) ap.forEach(((pp, op) => {
-          (lp !== Dp - Tp || op >= Op) && Ip.push(pp[lp])
+        const pY = [];
+        for (let ZY = 0; ZY < VY[0].length; ZY++) VY.forEach(((YY, QY) => {
+          (ZY !== BY - HY || QY >= qY) && pY.push(YY[ZY])
         }));
-        return Ip
+        return pY
       }
-      drawCodewords(pp) {
-        if (pp.length !== Math.floor(kp(this.version) / 8)) throw new RangeError("Invalid argument");
-        let op = 0;
-        for (let gp = this.size - 1; gp >= 1; gp -= 2) {
-          6 === gp && (gp = 5);
-          for (let Zp = 0; Zp < this.size; Zp++)
-            for (let Tp = 0; Tp < 2; Tp++) {
-              const zp = gp - Tp,
-                Op = 0 === (gp + 1 & 2) ? this.size - 1 - Zp : Zp;
-              !this.types[Op][zp] && op < 8 * pp.length && (this.modules[Op][zp] = Up(pp[op >>> 3], 7 - (7 & op)), op++)
+      drawCodewords(YY) {
+        if (YY.length !== Math.floor(dY(this.version) / 8)) throw new RangeError("Invalid argument");
+        let QY = 0;
+        for (let bY = this.size - 1; bY >= 1; bY -= 2) {
+          6 === bY && (bY = 5);
+          for (let lY = 0; lY < this.size; lY++)
+            for (let HY = 0; HY < 2; HY++) {
+              const vY = bY - HY,
+                qY = 0 === (bY + 1 & 2) ? this.size - 1 - lY : lY;
+              !this.types[qY][vY] && QY < 8 * YY.length && (this.modules[qY][vY] = KY(YY[QY >>> 3], 7 - (7 & QY)), QY++)
             }
         }
       }
-      applyMask(pp) {
-        if (pp < 0 || pp > 7) throw new RangeError("Mask value out of range");
-        for (let op = 0; op < this.size; op++)
-          for (let gp = 0; gp < this.size; gp++) {
-            let Zp;
-            switch (pp) {
+      applyMask(YY) {
+        if (YY < 0 || YY > 7) throw new RangeError("Mask value out of range");
+        for (let QY = 0; QY < this.size; QY++)
+          for (let bY = 0; bY < this.size; bY++) {
+            let lY;
+            switch (YY) {
               case 0:
-                Zp = (gp + op) % 2 === 0;
+                lY = (bY + QY) % 2 === 0;
                 break;
               case 1:
-                Zp = op % 2 === 0;
+                lY = QY % 2 === 0;
                 break;
               case 2:
-                Zp = gp % 3 === 0;
+                lY = bY % 3 === 0;
                 break;
               case 3:
-                Zp = (gp + op) % 3 === 0;
+                lY = (bY + QY) % 3 === 0;
                 break;
               case 4:
-                Zp = (Math.floor(gp / 3) + Math.floor(op / 2)) % 2 === 0;
+                lY = (Math.floor(bY / 3) + Math.floor(QY / 2)) % 2 === 0;
                 break;
               case 5:
-                Zp = gp * op % 2 + gp * op % 3 === 0;
+                lY = bY * QY % 2 + bY * QY % 3 === 0;
                 break;
               case 6:
-                Zp = (gp * op % 2 + gp * op % 3) % 2 === 0;
+                lY = (bY * QY % 2 + bY * QY % 3) % 2 === 0;
                 break;
               case 7:
-                Zp = ((gp + op) % 2 + gp * op % 3) % 2 === 0;
+                lY = ((bY + QY) % 2 + bY * QY % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[op][gp] && Zp && (this.modules[op][gp] = !this.modules[op][gp])
+            }!this.types[QY][bY] && lY && (this.modules[QY][bY] = !this.modules[QY][bY])
           }
       }
       getPenaltyScore() {
-        let pp = 0;
-        for (let Zp = 0; Zp < this.size; Zp++) {
-          let op = !1,
-            gp = 0;
-          const Tp = [0, 0, 0, 0, 0, 0, 0];
-          for (let zp = 0; zp < this.size; zp++) this.modules[Zp][zp] === op ? (gp++, 5 === gp ? pp += 3 : gp > 5 && pp++) : (this.finderPenaltyAddHistory(gp, Tp), op || (pp += 40 * this.finderPenaltyCountPatterns(Tp)), op = this.modules[Zp][zp], gp = 1);
-          pp += 40 * this.finderPenaltyTerminateAndCount(op, gp, Tp)
+        let YY = 0;
+        for (let lY = 0; lY < this.size; lY++) {
+          let QY = !1,
+            bY = 0;
+          const HY = [0, 0, 0, 0, 0, 0, 0];
+          for (let vY = 0; vY < this.size; vY++) this.modules[lY][vY] === QY ? (bY++, 5 === bY ? YY += 3 : bY > 5 && YY++) : (this.finderPenaltyAddHistory(bY, HY), QY || (YY += 40 * this.finderPenaltyCountPatterns(HY)), QY = this.modules[lY][vY], bY = 1);
+          YY += 40 * this.finderPenaltyTerminateAndCount(QY, bY, HY)
         }
-        for (let Zp = 0; Zp < this.size; Zp++) {
-          let op = !1,
-            gp = 0;
-          const Tp = [0, 0, 0, 0, 0, 0, 0];
-          for (let zp = 0; zp < this.size; zp++) this.modules[zp][Zp] === op ? (gp++, 5 === gp ? pp += 3 : gp > 5 && pp++) : (this.finderPenaltyAddHistory(gp, Tp), op || (pp += 40 * this.finderPenaltyCountPatterns(Tp)), op = this.modules[zp][Zp], gp = 1);
-          pp += 40 * this.finderPenaltyTerminateAndCount(op, gp, Tp)
+        for (let lY = 0; lY < this.size; lY++) {
+          let QY = !1,
+            bY = 0;
+          const HY = [0, 0, 0, 0, 0, 0, 0];
+          for (let vY = 0; vY < this.size; vY++) this.modules[vY][lY] === QY ? (bY++, 5 === bY ? YY += 3 : bY > 5 && YY++) : (this.finderPenaltyAddHistory(bY, HY), QY || (YY += 40 * this.finderPenaltyCountPatterns(HY)), QY = this.modules[vY][lY], bY = 1);
+          YY += 40 * this.finderPenaltyTerminateAndCount(QY, bY, HY)
         }
-        for (let Zp = 0; Zp < this.size - 1; Zp++)
-          for (let op = 0; op < this.size - 1; op++) {
-            const gp = this.modules[Zp][op];
-            gp === this.modules[Zp][op + 1] && gp === this.modules[Zp + 1][op] && gp === this.modules[Zp + 1][op + 1] && (pp += 3)
+        for (let lY = 0; lY < this.size - 1; lY++)
+          for (let QY = 0; QY < this.size - 1; QY++) {
+            const bY = this.modules[lY][QY];
+            bY === this.modules[lY][QY + 1] && bY === this.modules[lY + 1][QY] && bY === this.modules[lY + 1][QY + 1] && (YY += 3)
           }
-        let op = 0;
-        for (const Zp of this.modules) op = Zp.reduce(((pp, op) => pp + (op ? 1 : 0)), op);
-        const gp = this.size * this.size;
-        return pp += 10 * (Math.ceil(Math.abs(20 * op - 10 * gp) / gp) - 1), pp
+        let QY = 0;
+        for (const lY of this.modules) QY = lY.reduce(((YY, QY) => YY + (QY ? 1 : 0)), QY);
+        const bY = this.size * this.size;
+        return YY += 10 * (Math.ceil(Math.abs(20 * QY - 10 * bY) / bY) - 1), YY
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const pp = Math.floor(this.version / 7) + 2,
-            op = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * pp - 2)),
-            gp = [6];
-          for (let Zp = this.size - 7; gp.length < pp; Zp -= op) gp.splice(1, 0, Zp);
-          return gp
+          const YY = Math.floor(this.version / 7) + 2,
+            QY = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * YY - 2)),
+            bY = [6];
+          for (let lY = this.size - 7; bY.length < YY; lY -= QY) bY.splice(1, 0, lY);
+          return bY
         }
       }
-      finderPenaltyCountPatterns(pp) {
-        const op = pp[1],
-          gp = op > 0 && pp[2] === op && pp[3] === 3 * op && pp[4] === op && pp[5] === op;
-        return (gp && pp[0] >= 4 * op && pp[6] >= op ? 1 : 0) + (gp && pp[6] >= 4 * op && pp[0] >= op ? 1 : 0)
+      finderPenaltyCountPatterns(YY) {
+        const QY = YY[1],
+          bY = QY > 0 && YY[2] === QY && YY[3] === 3 * QY && YY[4] === QY && YY[5] === QY;
+        return (bY && YY[0] >= 4 * QY && YY[6] >= QY ? 1 : 0) + (bY && YY[6] >= 4 * QY && YY[0] >= QY ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(pp, op, gp) {
-        return pp && (this.finderPenaltyAddHistory(op, gp), op = 0), op += this.size, this.finderPenaltyAddHistory(op, gp), this.finderPenaltyCountPatterns(gp)
+      finderPenaltyTerminateAndCount(YY, QY, bY) {
+        return YY && (this.finderPenaltyAddHistory(QY, bY), QY = 0), QY += this.size, this.finderPenaltyAddHistory(QY, bY), this.finderPenaltyCountPatterns(bY)
       }
-      finderPenaltyAddHistory(pp, op) {
-        0 === op[0] && (pp += this.size), op.pop(), op.unshift(pp)
+      finderPenaltyAddHistory(YY, QY) {
+        0 === QY[0] && (YY += this.size), QY.pop(), QY.unshift(YY)
       }
     }
 
-    function ip(pp, op, gp) {
-      if (op < 0 || op > 31 || pp >>> op !== 0) throw new RangeError("Value out of range");
-      for (let Zp = op - 1; Zp >= 0; Zp--) gp.push(pp >>> Zp & 1)
+    function xY(YY, QY, bY) {
+      if (QY < 0 || QY > 31 || YY >>> QY !== 0) throw new RangeError("Value out of range");
+      for (let lY = QY - 1; lY >= 0; lY--) bY.push(YY >>> lY & 1)
     }
 
-    function Up(pp, op) {
-      return 0 !== (pp >>> op & 1)
+    function KY(YY, QY) {
+      return 0 !== (YY >>> QY & 1)
     }
-    class rp {
-      constructor(pp, op, gp) {
-        if (this.mode = pp, this.numChars = op, this.bitData = gp, op < 0) throw new RangeError("Invalid argument");
-        this.bitData = gp.slice()
+    class eY {
+      constructor(YY, QY, bY) {
+        if (this.mode = YY, this.numChars = QY, this.bitData = bY, QY < 0) throw new RangeError("Invalid argument");
+        this.bitData = bY.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const dp = [1, 10, 12, 14],
-      Vp = [2, 9, 11, 13],
-      vp = [4, 8, 16, 16];
+    const DY = [1, 10, 12, 14],
+      GY = [2, 9, 11, 13],
+      AY = [4, 8, 16, 16];
 
-    function Sp(pp, op) {
-      return pp[Math.floor((op + 7) / 17) + 1]
+    function LY(YY, QY) {
+      return YY[Math.floor((QY + 7) / 17) + 1]
     }
 
-    function Rp(pp) {
-      const op = [];
-      for (const gp of pp) ip(gp, 8, op);
-      return new rp(vp, pp.length, op)
+    function mY(YY) {
+      const QY = [];
+      for (const bY of YY) xY(bY, 8, QY);
+      return new eY(AY, YY.length, QY)
     }
 
-    function Fp(pp) {
-      if (!yp(pp)) throw new RangeError("String contains non-numeric characters");
-      const op = [];
-      for (let gp = 0; gp < pp.length;) {
-        const Zp = Math.min(pp.length - gp, 3);
-        ip(Number.parseInt(pp.substring(gp, gp + Zp), 10), 3 * Zp + 1, op), gp += Zp
+    function PY(YY) {
+      if (!jY(YY)) throw new RangeError("String contains non-numeric characters");
+      const QY = [];
+      for (let bY = 0; bY < YY.length;) {
+        const lY = Math.min(YY.length - bY, 3);
+        xY(Number.parseInt(YY.substring(bY, bY + lY), 10), 3 * lY + 1, QY), bY += lY
       }
-      return new rp(dp, pp.length, op)
+      return new eY(DY, YY.length, QY)
     }
 
-    function Ap(pp) {
-      if (!sp(pp)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const op = [];
-      let gp;
-      for (gp = 0; gp + 2 <= pp.length; gp += 2) {
-        let Zp = 45 * Ip.indexOf(pp.charAt(gp));
-        Zp += Ip.indexOf(pp.charAt(gp + 1)), ip(Zp, 11, op)
+    function rY(YY) {
+      if (!cY(YY)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const QY = [];
+      let bY;
+      for (bY = 0; bY + 2 <= YY.length; bY += 2) {
+        let lY = 45 * pY.indexOf(YY.charAt(bY));
+        lY += pY.indexOf(YY.charAt(bY + 1)), xY(lY, 11, QY)
       }
-      return gp < pp.length && ip(Ip.indexOf(pp.charAt(gp)), 6, op), new rp(Vp, pp.length, op)
+      return bY < YY.length && xY(pY.indexOf(YY.charAt(bY)), 6, QY), new eY(GY, YY.length, QY)
     }
 
-    function yp(pp) {
-      return ap.test(pp)
+    function jY(YY) {
+      return VY.test(YY)
     }
 
-    function sp(pp) {
-      return Bp.test(pp)
+    function cY(YY) {
+      return yY.test(YY)
     }
 
-    function Jp(pp, op) {
-      let gp = 0;
-      for (const Zp of pp) {
-        const pp = Sp(Zp.mode, op);
-        if (Zp.numChars >= 1 << pp) return Number.POSITIVE_INFINITY;
-        gp += 4 + pp + Zp.bitData.length
+    function hY(YY, QY) {
+      let bY = 0;
+      for (const lY of YY) {
+        const YY = LY(lY.mode, QY);
+        if (lY.numChars >= 1 << YY) return Number.POSITIVE_INFINITY;
+        bY += 4 + YY + lY.bitData.length
       }
-      return gp
+      return bY
     }
 
-    function Lp(pp) {
-      pp = encodeURI(pp);
-      const op = [];
-      for (let gp = 0; gp < pp.length; gp++) "%" !== pp.charAt(gp) ? op.push(pp.charCodeAt(gp)) : (op.push(Number.parseInt(pp.substring(gp + 1, gp + 3), 16)), gp += 2);
-      return op
+    function wY(YY) {
+      YY = encodeURI(YY);
+      const QY = [];
+      for (let bY = 0; bY < YY.length; bY++) "%" !== YY.charAt(bY) ? QY.push(YY.charCodeAt(bY)) : (QY.push(Number.parseInt(YY.substring(bY + 1, bY + 3), 16)), bY += 2);
+      return QY
     }
 
-    function kp(pp) {
-      if (pp < lp || pp > bp) throw new RangeError("Version number out of range");
-      let op = (16 * pp + 128) * pp + 64;
-      if (pp >= 2) {
-        const gp = Math.floor(pp / 7) + 2;
-        op -= (25 * gp - 10) * gp - 55, pp >= 7 && (op -= 36)
+    function dY(YY) {
+      if (YY < ZY || YY > fY) throw new RangeError("Version number out of range");
+      let QY = (16 * YY + 128) * YY + 64;
+      if (YY >= 2) {
+        const bY = Math.floor(YY / 7) + 2;
+        QY -= (25 * bY - 10) * bY - 55, YY >= 7 && (QY -= 36)
       }
-      return op
+      return QY
     }
 
-    function Mp(pp, op) {
-      return Math.floor(kp(pp) / 8) - jp[op[0]][pp] * qp[op[0]][pp]
+    function gY(YY, QY) {
+      return Math.floor(dY(YY) / 8) - CY[QY[0]][YY] * oY[QY[0]][YY]
     }
 
-    function np(pp, op) {
-      const gp = op.map((pp => 0));
-      for (const Zp of pp) {
-        const pp = Zp ^ gp.shift();
-        gp.push(0), op.forEach(((op, Zp) => gp[Zp] ^= Xp(op, pp)))
+    function zY(YY, QY) {
+      const bY = QY.map((YY => 0));
+      for (const lY of YY) {
+        const YY = lY ^ bY.shift();
+        bY.push(0), QY.forEach(((QY, lY) => bY[lY] ^= iY(QY, YY)))
       }
-      return gp
+      return bY
     }
 
-    function Xp(pp, op) {
-      if (pp >>> 8 !== 0 || op >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let gp = 0;
-      for (let Zp = 7; Zp >= 0; Zp--) gp = gp << 1 ^ 285 * (gp >>> 7), gp ^= (op >>> Zp & 1) * pp;
-      return gp
+    function iY(YY, QY) {
+      if (YY >>> 8 !== 0 || QY >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let bY = 0;
+      for (let lY = 7; lY >= 0; lY--) bY = bY << 1 ^ 285 * (bY >>> 7), bY ^= (QY >>> lY & 1) * YY;
+      return bY
     }
 
-    function mp(pp, op) {
+    function uY(YY, QY) {
       const {
-        ecc: gp = "L",
-        boostEcc: ap = !1,
-        minVersion: Bp = 1,
-        maxVersion: Ip = 40,
-        maskPattern: jp = -1,
-        border: qp = 1
-      } = op || {}, Up = "string" === typeof pp ? "" === (rp = pp) ? [] : yp(rp) ? [Fp(rp)] : sp(rp) ? [Ap(rp)] : [Rp(Lp(rp))] : Array.isArray(pp) ? [Rp(pp)] : void 0;
-      var rp;
-      if (!Up) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof pp);
-      const dp = function(pp, op) {
-          let gp, Zp, Dp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            ap = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            Bp = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Ip = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(lp <= Dp && Dp <= ap && ap <= bp) || Bp < -1 || Bp > 7) throw new RangeError("Invalid value");
-          for (gp = Dp;; gp++) {
-            const Tp = 8 * Mp(gp, op),
-              zp = Jp(pp, gp);
-            if (zp <= Tp) {
-              Zp = zp;
+        ecc: bY = "L",
+        boostEcc: VY = !1,
+        minVersion: yY = 1,
+        maxVersion: pY = 40,
+        maskPattern: CY = -1,
+        border: oY = 1
+      } = QY || {}, KY = "string" === typeof YY ? "" === (eY = YY) ? [] : jY(eY) ? [PY(eY)] : cY(eY) ? [rY(eY)] : [mY(wY(eY))] : Array.isArray(YY) ? [mY(YY)] : void 0;
+      var eY;
+      if (!KY) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof YY);
+      const DY = function(YY, QY) {
+          let bY, lY, BY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            VY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            yY = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            pY = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(ZY <= BY && BY <= VY && VY <= fY) || yY < -1 || yY > 7) throw new RangeError("Invalid value");
+          for (bY = BY;; bY++) {
+            const HY = 8 * gY(bY, QY),
+              vY = hY(YY, bY);
+            if (vY <= HY) {
+              lY = vY;
               break
             }
-            if (gp >= ap) throw new RangeError("Data too long")
+            if (bY >= VY) throw new RangeError("Data too long")
           }
-          for (const lp of [Tp, zp, Op]) Ip && Zp <= 8 * Mp(gp, lp) && (op = lp);
-          const jp = [];
-          for (const Tp of pp) {
-            ip(Tp.mode[0], 4, jp), ip(Tp.numChars, Sp(Tp.mode, gp), jp);
-            for (const pp of Tp.getData()) jp.push(pp)
+          for (const ZY of [HY, vY, qY]) pY && lY <= 8 * gY(bY, ZY) && (QY = ZY);
+          const CY = [];
+          for (const HY of YY) {
+            xY(HY.mode[0], 4, CY), xY(HY.numChars, LY(HY.mode, bY), CY);
+            for (const YY of HY.getData()) CY.push(YY)
           }
-          const qp = 8 * Mp(gp, op);
-          ip(0, Math.min(4, qp - jp.length), jp), ip(0, (8 - jp.length % 8) % 8, jp);
-          for (let Tp = 236; jp.length < qp; Tp ^= 253) ip(Tp, 8, jp);
-          const Up = Array.from({
-            length: Math.ceil(jp.length / 8)
+          const oY = 8 * gY(bY, QY);
+          xY(0, Math.min(4, oY - CY.length), CY), xY(0, (8 - CY.length % 8) % 8, CY);
+          for (let HY = 236; CY.length < oY; HY ^= 253) xY(HY, 8, CY);
+          const KY = Array.from({
+            length: Math.ceil(CY.length / 8)
           }, (() => 0));
-          return jp.forEach(((pp, op) => Up[op >>> 3] |= pp << 7 - (7 & op))), new Cp(gp, op, Up, Bp)
-        }(Up, Dp[gp], Bp, Ip, jp, ap),
-        Vp = function(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!op) return pp;
+          return CY.forEach(((YY, QY) => KY[QY >>> 3] |= YY << 7 - (7 & QY))), new FY(bY, QY, KY, yY)
+        }(KY, BY[bY], yY, pY, CY, VY),
+        GY = function(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!QY) return YY;
           const {
-            size: gp
-          } = pp, Tp = gp + 2 * op;
-          pp.size = Tp, pp.data.forEach((pp => {
-            for (let gp = 0; gp < op; gp++) pp.unshift(!1), pp.push(!1)
+            size: bY
+          } = YY, HY = bY + 2 * QY;
+          YY.size = HY, YY.data.forEach((YY => {
+            for (let bY = 0; bY < QY; bY++) YY.unshift(!1), YY.push(!1)
           }));
-          for (let Zp = 0; Zp < op; Zp++) pp.data.unshift(Array.from({
-            length: Tp
-          }, (pp => !1))), pp.data.push(Array.from({
-            length: Tp
-          }, (pp => !1)));
-          const zp = Zp.Border;
-          pp.types.forEach((pp => {
-            for (let gp = 0; gp < op; gp++) pp.unshift(zp), pp.push(zp)
+          for (let lY = 0; lY < QY; lY++) YY.data.unshift(Array.from({
+            length: HY
+          }, (YY => !1))), YY.data.push(Array.from({
+            length: HY
+          }, (YY => !1)));
+          const vY = lY.Border;
+          YY.types.forEach((YY => {
+            for (let bY = 0; bY < QY; bY++) YY.unshift(vY), YY.push(vY)
           }));
-          for (let Zp = 0; Zp < op; Zp++) pp.types.unshift(Array.from({
-            length: Tp
-          }, (pp => zp))), pp.types.push(Array.from({
-            length: Tp
-          }, (pp => zp)));
-          return pp
+          for (let lY = 0; lY < QY; lY++) YY.types.unshift(Array.from({
+            length: HY
+          }, (YY => vY))), YY.types.push(Array.from({
+            length: HY
+          }, (YY => vY)));
+          return YY
         }({
-          version: dp.version,
-          maskPattern: dp.mask,
-          size: dp.size,
-          data: dp.modules,
-          types: dp.types
-        }, qp);
-      return op?.invert && (Vp.data = Vp.data.map((pp => pp.map((pp => !pp))))), op?.onEncoded?.(Vp), Vp
+          version: DY.version,
+          maskPattern: DY.mask,
+          size: DY.size,
+          data: DY.modules,
+          types: DY.types
+        }, oY);
+      return QY?.invert && (GY.data = GY.data.map((YY => YY.map((YY => !YY))))), QY?.onEncoded?.(GY), GY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

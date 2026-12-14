@@ -1,24 +1,24 @@
 export const id = 33;
 export const ids = [33];
 export const modules = {
-  65922: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      default: () => Zp
+  66219: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      default: () => lY
     });
-    const Zp = function() {
-      let pp;
+    const lY = function() {
+      let YY;
       return {
-        onCreate: op => {
-          pp = op
+        onCreate: QY => {
+          YY = QY
         },
-        onPlayerAltAction: (op, gp, Zp, Tp, zp, Op) => {
-          if (!Op || "Mesh" !== pp.getEntityType(Op)) return;
-          const Dp = pp.getEntityName(Op);
-          "Perks" === Dp ? pp.openShop(op, !1, "Perks") : "Returning Bonus" === Dp && pp.openShop(op, !1, "Returning Player Bonus")
+        onPlayerAltAction: (QY, bY, lY, HY, vY, qY) => {
+          if (!qY || "Mesh" !== YY.getEntityType(qY)) return;
+          const BY = YY.getEntityName(qY);
+          "Perks" === BY ? YY.openShop(QY, !1, "Perks") : "Returning Bonus" === BY && YY.openShop(QY, !1, "Returning Player Bonus")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

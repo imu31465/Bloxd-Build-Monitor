@@ -1,107 +1,107 @@
 export const id = 249;
 export const ids = [249];
 export const modules = {
-  42114: (pp, op, gp) => {
-    var Zp = gp(42116);
+  42381: (YY, QY, bY) => {
+    var lY = bY(42389);
 
-    function Tp(pp) {
-      for (var op, gp, Tp = 0, zp = pp.length, Op = 0; Op < pp.length;) {
-        for (op = pp[Op], gp = 0; Op < zp && pp[Op] === op;) ++Op, ++gp;
-        Tp += Zp.log2(gp) / 7 | 0, Tp += Zp.log2(op >>> 0) / 7 | 0, Tp += 2
+    function HY(YY) {
+      for (var QY, bY, HY = 0, vY = YY.length, qY = 0; qY < YY.length;) {
+        for (QY = YY[qY], bY = 0; qY < vY && YY[qY] === QY;) ++qY, ++bY;
+        HY += lY.log2(bY) / 7 | 0, HY += lY.log2(QY >>> 0) / 7 | 0, HY += 2
       }
-      return Tp
+      return HY
     }
-    op.size = Tp, op.encode = function(pp, op) {
-      op || (op = new Uint8Array(Tp(pp)));
-      for (var gp, Zp, zp = 0, Op = op.length, Dp = 0; Dp < pp.length;) {
-        for (gp = pp[Dp], Zp = 0; Dp < pp.length && pp[Dp] === gp;) ++Dp, ++Zp;
-        for (; zp < Op && Zp >= 128;) op[zp++] = 128 + (127 & Zp), Zp >>>= 7;
-        if (zp >= Op) throw new Error("RLE buffer overflow");
-        for (op[zp++] = Zp, gp >>>= 0; zp < Op && gp >= 128;) op[zp++] = 128 + (127 & gp), gp >>>= 7;
-        if (zp >= Op) throw new Error("RLE buffer overflow");
-        op[zp++] = gp
+    QY.size = HY, QY.encode = function(YY, QY) {
+      QY || (QY = new Uint8Array(HY(YY)));
+      for (var bY, lY, vY = 0, qY = QY.length, BY = 0; BY < YY.length;) {
+        for (bY = YY[BY], lY = 0; BY < YY.length && YY[BY] === bY;) ++BY, ++lY;
+        for (; vY < qY && lY >= 128;) QY[vY++] = 128 + (127 & lY), lY >>>= 7;
+        if (vY >= qY) throw new Error("RLE buffer overflow");
+        for (QY[vY++] = lY, bY >>>= 0; vY < qY && bY >= 128;) QY[vY++] = 128 + (127 & bY), bY >>>= 7;
+        if (vY >= qY) throw new Error("RLE buffer overflow");
+        QY[vY++] = bY
       }
-      return op
-    }, op.decode = function(pp, op) {
-      for (var gp, Zp, Tp, zp, Op = op.length, Dp = pp.length, ap = 0, Bp = 0; Bp < Dp;) {
-        for (gp = 0, Zp = 0; Bp < Dp && pp[Bp] >= 128;) gp += (127 & pp[Bp++]) << Zp, Zp += 7;
-        if (gp += pp[Bp++] << Zp, Bp >= Dp) throw new Error("RLE buffer underrun");
-        if (ap + gp > Op) throw new Error("Chunk buffer overflow");
-        for (Tp = 0, Zp = 0; Bp < Dp && pp[Bp] >= 128;) Tp += (127 & pp[Bp++]) << Zp, Zp += 7;
-        if (Bp >= Dp) throw new Error("RLE buffer underrun");
-        for (Tp += pp[Bp++] << Zp, zp = 0; zp < gp; ++zp) op[ap++] = Tp
+      return QY
+    }, QY.decode = function(YY, QY) {
+      for (var bY, lY, HY, vY, qY = QY.length, BY = YY.length, VY = 0, yY = 0; yY < BY;) {
+        for (bY = 0, lY = 0; yY < BY && YY[yY] >= 128;) bY += (127 & YY[yY++]) << lY, lY += 7;
+        if (bY += YY[yY++] << lY, yY >= BY) throw new Error("RLE buffer underrun");
+        if (VY + bY > qY) throw new Error("Chunk buffer overflow");
+        for (HY = 0, lY = 0; yY < BY && YY[yY] >= 128;) HY += (127 & YY[yY++]) << lY, lY += 7;
+        if (yY >= BY) throw new Error("RLE buffer underrun");
+        for (HY += YY[yY++] << lY, vY = 0; vY < bY; ++vY) QY[VY++] = HY
       }
-      return op
+      return QY
     }
   },
-  42116: (pp, op) => {
-    function gp(pp) {
-      var op = 32;
-      return (pp &= -pp) && op--, 65535 & pp && (op -= 16), 16711935 & pp && (op -= 8), 252645135 & pp && (op -= 4), 858993459 & pp && (op -= 2), 1431655765 & pp && (op -= 1), op
+  42389: (YY, QY) => {
+    function bY(YY) {
+      var QY = 32;
+      return (YY &= -YY) && QY--, 65535 & YY && (QY -= 16), 16711935 & YY && (QY -= 8), 252645135 & YY && (QY -= 4), 858993459 & YY && (QY -= 2), 1431655765 & YY && (QY -= 1), QY
     }
-    op.INT_BITS = 32, op.INT_MAX = 2147483647, op.INT_MIN = -1 << 31, op.sign = function(pp) {
-      return (pp > 0) - (pp < 0)
-    }, op.abs = function(pp) {
-      var op = pp >> 31;
-      return (pp ^ op) - op
-    }, op.min = function(pp, op) {
-      return op ^ (pp ^ op) & -(pp < op)
-    }, op.max = function(pp, op) {
-      return pp ^ (pp ^ op) & -(pp < op)
-    }, op.isPow2 = function(pp) {
-      return !(pp & pp - 1) && !!pp
-    }, op.log2 = function(pp) {
-      var op, gp;
-      return op = (pp > 65535) << 4, op |= gp = ((pp >>>= op) > 255) << 3, op |= gp = ((pp >>>= gp) > 15) << 2, (op |= gp = ((pp >>>= gp) > 3) << 1) | (pp >>>= gp) >> 1
-    }, op.log10 = function(pp) {
-      return pp >= 1e9 ? 9 : pp >= 1e8 ? 8 : pp >= 1e7 ? 7 : pp >= 1e6 ? 6 : pp >= 1e5 ? 5 : pp >= 1e4 ? 4 : pp >= 1e3 ? 3 : pp >= 100 ? 2 : pp >= 10 ? 1 : 0
-    }, op.popCount = function(pp) {
-      return 16843009 * ((pp = (858993459 & (pp -= pp >>> 1 & 1431655765)) + (pp >>> 2 & 858993459)) + (pp >>> 4) & 252645135) >>> 24
-    }, op.countTrailingZeros = gp, op.nextPow2 = function(pp) {
-      return pp += 0 === pp, --pp, pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) + 1
-    }, op.prevPow2 = function(pp) {
-      return pp |= pp >>> 1, pp |= pp >>> 2, pp |= pp >>> 4, pp |= pp >>> 8, (pp |= pp >>> 16) - (pp >>> 1)
-    }, op.parity = function(pp) {
-      return pp ^= pp >>> 16, pp ^= pp >>> 8, pp ^= pp >>> 4, 27030 >>> (pp &= 15) & 1
+    QY.INT_BITS = 32, QY.INT_MAX = 2147483647, QY.INT_MIN = -1 << 31, QY.sign = function(YY) {
+      return (YY > 0) - (YY < 0)
+    }, QY.abs = function(YY) {
+      var QY = YY >> 31;
+      return (YY ^ QY) - QY
+    }, QY.min = function(YY, QY) {
+      return QY ^ (YY ^ QY) & -(YY < QY)
+    }, QY.max = function(YY, QY) {
+      return YY ^ (YY ^ QY) & -(YY < QY)
+    }, QY.isPow2 = function(YY) {
+      return !(YY & YY - 1) && !!YY
+    }, QY.log2 = function(YY) {
+      var QY, bY;
+      return QY = (YY > 65535) << 4, QY |= bY = ((YY >>>= QY) > 255) << 3, QY |= bY = ((YY >>>= bY) > 15) << 2, (QY |= bY = ((YY >>>= bY) > 3) << 1) | (YY >>>= bY) >> 1
+    }, QY.log10 = function(YY) {
+      return YY >= 1e9 ? 9 : YY >= 1e8 ? 8 : YY >= 1e7 ? 7 : YY >= 1e6 ? 6 : YY >= 1e5 ? 5 : YY >= 1e4 ? 4 : YY >= 1e3 ? 3 : YY >= 100 ? 2 : YY >= 10 ? 1 : 0
+    }, QY.popCount = function(YY) {
+      return 16843009 * ((YY = (858993459 & (YY -= YY >>> 1 & 1431655765)) + (YY >>> 2 & 858993459)) + (YY >>> 4) & 252645135) >>> 24
+    }, QY.countTrailingZeros = bY, QY.nextPow2 = function(YY) {
+      return YY += 0 === YY, --YY, YY |= YY >>> 1, YY |= YY >>> 2, YY |= YY >>> 4, YY |= YY >>> 8, (YY |= YY >>> 16) + 1
+    }, QY.prevPow2 = function(YY) {
+      return YY |= YY >>> 1, YY |= YY >>> 2, YY |= YY >>> 4, YY |= YY >>> 8, (YY |= YY >>> 16) - (YY >>> 1)
+    }, QY.parity = function(YY) {
+      return YY ^= YY >>> 16, YY ^= YY >>> 8, YY ^= YY >>> 4, 27030 >>> (YY &= 15) & 1
     };
-    var Zp = new Array(256);
-    ! function(pp) {
-      for (var op = 0; op < 256; ++op) {
-        var gp = op,
-          Zp = op,
-          Tp = 7;
-        for (gp >>>= 1; gp; gp >>>= 1) Zp <<= 1, Zp |= 1 & gp, --Tp;
-        pp[op] = Zp << Tp & 255
+    var lY = new Array(256);
+    ! function(YY) {
+      for (var QY = 0; QY < 256; ++QY) {
+        var bY = QY,
+          lY = QY,
+          HY = 7;
+        for (bY >>>= 1; bY; bY >>>= 1) lY <<= 1, lY |= 1 & bY, --HY;
+        YY[QY] = lY << HY & 255
       }
-    }(Zp), op.reverse = function(pp) {
-      return Zp[255 & pp] << 24 | Zp[pp >>> 8 & 255] << 16 | Zp[pp >>> 16 & 255] << 8 | Zp[pp >>> 24 & 255]
-    }, op.interleave2 = function(pp, op) {
-      return (pp = 1431655765 & ((pp = 858993459 & ((pp = 252645135 & ((pp = 16711935 & ((pp &= 65535) | pp << 8)) | pp << 4)) | pp << 2)) | pp << 1)) | (op = 1431655765 & ((op = 858993459 & ((op = 252645135 & ((op = 16711935 & ((op &= 65535) | op << 8)) | op << 4)) | op << 2)) | op << 1)) << 1
-    }, op.deinterleave2 = function(pp, op) {
-      return (pp = 65535 & ((pp = 16711935 & ((pp = 252645135 & ((pp = 858993459 & ((pp = pp >>> op & 1431655765) | pp >>> 1)) | pp >>> 2)) | pp >>> 4)) | pp >>> 16)) << 16 >> 16
-    }, op.interleave3 = function(pp, op, gp) {
-      return pp = 1227133513 & ((pp = 3272356035 & ((pp = 251719695 & ((pp = 4278190335 & ((pp &= 1023) | pp << 16)) | pp << 8)) | pp << 4)) | pp << 2), (pp |= (op = 1227133513 & ((op = 3272356035 & ((op = 251719695 & ((op = 4278190335 & ((op &= 1023) | op << 16)) | op << 8)) | op << 4)) | op << 2)) << 1) | (gp = 1227133513 & ((gp = 3272356035 & ((gp = 251719695 & ((gp = 4278190335 & ((gp &= 1023) | gp << 16)) | gp << 8)) | gp << 4)) | gp << 2)) << 2
-    }, op.deinterleave3 = function(pp, op) {
-      return (pp = 1023 & ((pp = 4278190335 & ((pp = 251719695 & ((pp = 3272356035 & ((pp = pp >>> op & 1227133513) | pp >>> 2)) | pp >>> 4)) | pp >>> 8)) | pp >>> 16)) << 22 >> 22
-    }, op.nextCombination = function(pp) {
-      var op = pp | pp - 1;
-      return op + 1 | (~op & -~op) - 1 >>> gp(pp) + 1
+    }(lY), QY.reverse = function(YY) {
+      return lY[255 & YY] << 24 | lY[YY >>> 8 & 255] << 16 | lY[YY >>> 16 & 255] << 8 | lY[YY >>> 24 & 255]
+    }, QY.interleave2 = function(YY, QY) {
+      return (YY = 1431655765 & ((YY = 858993459 & ((YY = 252645135 & ((YY = 16711935 & ((YY &= 65535) | YY << 8)) | YY << 4)) | YY << 2)) | YY << 1)) | (QY = 1431655765 & ((QY = 858993459 & ((QY = 252645135 & ((QY = 16711935 & ((QY &= 65535) | QY << 8)) | QY << 4)) | QY << 2)) | QY << 1)) << 1
+    }, QY.deinterleave2 = function(YY, QY) {
+      return (YY = 65535 & ((YY = 16711935 & ((YY = 252645135 & ((YY = 858993459 & ((YY = YY >>> QY & 1431655765) | YY >>> 1)) | YY >>> 2)) | YY >>> 4)) | YY >>> 16)) << 16 >> 16
+    }, QY.interleave3 = function(YY, QY, bY) {
+      return YY = 1227133513 & ((YY = 3272356035 & ((YY = 251719695 & ((YY = 4278190335 & ((YY &= 1023) | YY << 16)) | YY << 8)) | YY << 4)) | YY << 2), (YY |= (QY = 1227133513 & ((QY = 3272356035 & ((QY = 251719695 & ((QY = 4278190335 & ((QY &= 1023) | QY << 16)) | QY << 8)) | QY << 4)) | QY << 2)) << 1) | (bY = 1227133513 & ((bY = 3272356035 & ((bY = 251719695 & ((bY = 4278190335 & ((bY &= 1023) | bY << 16)) | bY << 8)) | bY << 4)) | bY << 2)) << 2
+    }, QY.deinterleave3 = function(YY, QY) {
+      return (YY = 1023 & ((YY = 4278190335 & ((YY = 251719695 & ((YY = 3272356035 & ((YY = YY >>> QY & 1227133513) | YY >>> 2)) | YY >>> 4)) | YY >>> 8)) | YY >>> 16)) << 22 >> 22
+    }, QY.nextCombination = function(YY) {
+      var QY = YY | YY - 1;
+      return QY + 1 | (~QY & -~QY) - 1 >>> bY(YY) + 1
     }
   },
-  42110: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      emptyColumnHeight: () => dp,
-      loadHeatmapSchematic: () => Vp,
-      readSchematicBlocks: () => vp
+  42372: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      emptyColumnHeight: () => DY,
+      loadHeatmapSchematic: () => GY,
+      readSchematicBlocks: () => AY
     });
-    var Zp = gp(3417),
-      Tp = gp.n(Zp),
-      zp = gp(3384),
-      Op = gp(42114),
-      Dp = gp(937),
-      ap = gp(12357),
-      Bp = gp(42119);
-    const Ip = [{
+    var lY = bY(3310),
+      HY = bY.n(lY),
+      vY = bY(3267),
+      qY = bY(42381),
+      BY = bY(912),
+      VY = bY(12541),
+      yY = bY(42393);
+    const pY = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      lp = [{
+      ZY = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: Ip
+          fields: pY
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: Ip
+          fields: pY
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...Ip, {
+            fields: [...pY, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      bp = Tp().Type.forSchema({
+      fY = HY().Type.forSchema({
         type: "record",
-        fields: lp
+        fields: ZY
       }),
-      jp = Tp().Type.forSchema({
+      CY = HY().Type.forSchema({
         type: "record",
-        fields: [...lp, {
+        fields: [...ZY, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...Ip, {
+              fields: [...pY, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,222 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: Ip
+            fields: pY
           }
         }]
       }),
-      qp = 2,
-      Cp = 6,
-      ip = 16,
-      Up = 4096,
-      rp = Dp.e.dl,
-      dp = -2147483648;
-    async function Vp(pp) {
-      const op = await (0, Bp.e)(),
-        gp = await vp(new Uint8Array(await pp.arrayBuffer()), (pp => op.get(pp)));
+      oY = 2,
+      FY = 6,
+      xY = 16,
+      KY = 4096,
+      eY = BY.f.ZZ,
+      DY = -2147483648;
+    async function GY(YY) {
+      const QY = await (0, yY.d)(),
+        bY = await AY(new Uint8Array(await YY.arrayBuffer()), (YY => QY.get(YY)));
       return {
-        surface: gp.surface,
-        topDown: Rp(gp.columnTops)
+        surface: bY.surface,
+        topDown: mY(bY.columnTops)
       }
     }
-    async function vp(pp, op) {
-      var gp;
-      if (pp.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const Zp = new DataView(pp.buffer, pp.byteOffset, pp.byteLength).getUint32(0, !0);
-      if (Zp > Cp) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const Tp = (Zp >= qp ? jp : bp).decode(zp.Tl.from(pp.subarray(4)), 0).value;
-      if (!Tp) throw new Error("The file isn't a schematic.");
-      if (0 === Tp.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const Dp = null !== (gp = Tp.pasteOffset) && void 0 !== gp ? gp : {
+    async function AY(YY, QY) {
+      var bY;
+      if (YY.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const lY = new DataView(YY.buffer, YY.byteOffset, YY.byteLength).getUint32(0, !0);
+      if (lY > FY) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const HY = (lY >= oY ? CY : fY).decode(vY.Sp.from(YY.subarray(4)), 0).value;
+      if (!HY) throw new Error("The file isn't a schematic.");
+      if (0 === HY.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const BY = null !== (bY = HY.pasteOffset) && void 0 !== bY ? bY : {
           x: 0,
           y: 0,
           z: 0
         },
-        ap = [Dp.x, Dp.y, Dp.z].map((pp => Math.floor(pp / rp))),
-        Bp = Tp.chunkData.map((pp => ({
-          x: pp.x + ap[0],
-          y: pp.y + ap[1],
-          z: pp.z + ap[2],
-          rle: pp.rle
+        VY = [BY.x, BY.y, BY.z].map((YY => Math.floor(YY / eY))),
+        yY = HY.chunkData.map((YY => ({
+          x: YY.x + VY[0],
+          y: YY.y + VY[1],
+          z: YY.z + VY[2],
+          rle: YY.rle
         }))),
-        Ip = new Map;
-      for (const [zp, bp] of Bp.entries()) {
-        const pp = new Uint16Array(rp ** 3);
-        Op.decode(bp.rle, pp), Ip.set(`${bp.x},${bp.y},${bp.z}`, pp), zp % ip === ip - 1 && await Fp()
+        pY = new Map;
+      for (const [vY, fY] of yY.entries()) {
+        const YY = new Uint16Array(eY ** 3);
+        qY.decode(fY.rle, YY), pY.set(`${fY.x},${fY.y},${fY.z}`, YY), vY % xY === xY - 1 && await PY()
       }
-      const lp = (pp, op, gp) => pp * rp * rp + op * rp + gp,
-        Up = (pp, op, gp) => {
-          var Zp, Tp;
-          const zp = Math.floor(pp / rp),
-            Op = Math.floor(op / rp),
-            Dp = Math.floor(gp / rp);
-          return null !== (Zp = null === (Tp = Ip.get(`${zp},${Op},${Dp}`)) || void 0 === Tp ? void 0 : Tp[lp(pp - zp * rp, op - Op * rp, gp - Dp * rp)]) && void 0 !== Zp ? Zp : 0
+      const ZY = (YY, QY, bY) => YY * eY * eY + QY * eY + bY,
+        KY = (YY, QY, bY) => {
+          var lY, HY;
+          const vY = Math.floor(YY / eY),
+            qY = Math.floor(QY / eY),
+            BY = Math.floor(bY / eY);
+          return null !== (lY = null === (HY = pY.get(`${vY},${qY},${BY}`)) || void 0 === HY ? void 0 : HY[ZY(YY - vY * eY, QY - qY * eY, bY - BY * eY)]) && void 0 !== lY ? lY : 0
         },
-        Vp = new Map,
-        vp = [],
-        Rp = [];
-      for (const [zp, Op] of Bp.entries()) {
-        const pp = Ip.get(`${Op.x},${Op.y},${Op.z}`),
-          gp = [Op.x * rp, Op.y * rp, Op.z * rp],
-          Zp = (op, Zp, Tp) => op < 0 || Zp < 0 || Tp < 0 || op >= rp || Zp >= rp || Tp >= rp ? Up(gp[0] + op, gp[1] + Zp, gp[2] + Tp) : pp[lp(op, Zp, Tp)],
-          Tp = `${Op.x},${Op.z}`;
-        let Dp = Vp.get(Tp);
-        void 0 === Dp && (Dp = {
-          chunkX: Op.x,
-          chunkZ: Op.z,
-          heights: new Int32Array(rp * rp).fill(dp),
-          colours: new Uint8Array(rp * rp * 3)
-        }, Vp.set(Tp, Dp));
-        for (let zp = 0; zp < rp; zp++)
-          for (let Tp = 0; Tp < rp; Tp++)
-            for (let Op = 0; Op < rp; Op++) {
-              const ap = pp[lp(zp, Tp, Op)];
-              if (0 === ap) continue;
-              const Bp = gp[0] + zp,
-                Ip = gp[1] + Tp,
-                bp = gp[2] + Op,
-                jp = op(ap);
-              if (null === jp) continue;
-              const qp = Op * rp + zp;
-              Ip > Dp.heights[qp] && (Dp.heights[qp] = Ip, Dp.colours.set(jp, 3 * qp));
-              !Sp(ap) && (Sp(Zp(zp + 1, Tp, Op)) || Sp(Zp(zp - 1, Tp, Op)) || Sp(Zp(zp, Tp + 1, Op)) || Sp(Zp(zp, Tp - 1, Op)) || Sp(Zp(zp, Tp, Op + 1)) || Sp(Zp(zp, Tp, Op - 1))) && (vp.push(Bp, Ip, bp), Rp.push(jp[0], jp[1], jp[2]))
+        GY = new Map,
+        AY = [],
+        mY = [];
+      for (const [vY, qY] of yY.entries()) {
+        const YY = pY.get(`${qY.x},${qY.y},${qY.z}`),
+          bY = [qY.x * eY, qY.y * eY, qY.z * eY],
+          lY = (QY, lY, HY) => QY < 0 || lY < 0 || HY < 0 || QY >= eY || lY >= eY || HY >= eY ? KY(bY[0] + QY, bY[1] + lY, bY[2] + HY) : YY[ZY(QY, lY, HY)],
+          HY = `${qY.x},${qY.z}`;
+        let BY = GY.get(HY);
+        void 0 === BY && (BY = {
+          chunkX: qY.x,
+          chunkZ: qY.z,
+          heights: new Int32Array(eY * eY).fill(DY),
+          colours: new Uint8Array(eY * eY * 3)
+        }, GY.set(HY, BY));
+        for (let vY = 0; vY < eY; vY++)
+          for (let HY = 0; HY < eY; HY++)
+            for (let qY = 0; qY < eY; qY++) {
+              const VY = YY[ZY(vY, HY, qY)];
+              if (0 === VY) continue;
+              const yY = bY[0] + vY,
+                pY = bY[1] + HY,
+                fY = bY[2] + qY,
+                CY = QY(VY);
+              if (null === CY) continue;
+              const oY = qY * eY + vY;
+              pY > BY.heights[oY] && (BY.heights[oY] = pY, BY.colours.set(CY, 3 * oY));
+              !LY(VY) && (LY(lY(vY + 1, HY, qY)) || LY(lY(vY - 1, HY, qY)) || LY(lY(vY, HY + 1, qY)) || LY(lY(vY, HY - 1, qY)) || LY(lY(vY, HY, qY + 1)) || LY(lY(vY, HY, qY - 1))) && (AY.push(yY, pY, fY), mY.push(CY[0], CY[1], CY[2]))
             }
-        zp % ip === ip - 1 && await Fp()
+        vY % xY === xY - 1 && await PY()
       }
-      if (0 === vp.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === AY.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: Tp.name,
+        name: HY.name,
         surface: {
-          positions: Int32Array.from(vp),
-          colours: Uint8Array.from(Rp),
-          count: vp.length / 3
+          positions: Int32Array.from(AY),
+          colours: Uint8Array.from(mY),
+          count: AY.length / 3
         },
-        columnTops: [...Vp.values()]
+        columnTops: [...GY.values()]
       }
     }
 
-    function Sp(pp) {
-      if (0 === pp) return !0;
-      const op = ap.k[pp];
-      return void 0 === op || op.El || op.transTex || !1 === op.solid
+    function LY(YY) {
+      if (0 === YY) return !0;
+      const QY = VY.f[YY];
+      return void 0 === QY || QY.aZ || QY.transTex || !1 === QY.solid
     }
 
-    function Rp(pp) {
-      let op = 1 / 0,
-        gp = -1 / 0,
-        Zp = 1 / 0,
-        Tp = -1 / 0;
+    function mY(YY) {
+      let QY = 1 / 0,
+        bY = -1 / 0,
+        lY = 1 / 0,
+        HY = -1 / 0;
       for (const {
-          chunkX: qp,
-          chunkZ: Cp,
-          heights: ip
+          chunkX: oY,
+          chunkZ: FY,
+          heights: xY
         }
-        of pp) ip.forEach(((pp, zp) => {
-        if (pp === dp) return;
-        const Op = qp * rp + zp % rp,
-          Dp = Cp * rp + Math.floor(zp / rp);
-        op = Math.min(op, Op), gp = Math.max(gp, Op), Zp = Math.min(Zp, Dp), Tp = Math.max(Tp, Dp)
+        of YY) xY.forEach(((YY, vY) => {
+        if (YY === DY) return;
+        const qY = oY * eY + vY % eY,
+          BY = FY * eY + Math.floor(vY / eY);
+        QY = Math.min(QY, qY), bY = Math.max(bY, qY), lY = Math.min(lY, BY), HY = Math.max(HY, BY)
       }));
-      const zp = gp - op + 1,
-        Op = Tp - Zp + 1,
-        Dp = Math.max(1, Math.ceil(zp / Up), Math.ceil(Op / Up)),
-        ap = Math.ceil(zp / Dp),
-        Bp = Math.ceil(Op / Dp),
-        Ip = document.createElement("canvas");
-      Ip.width = ap, Ip.height = Bp;
-      const lp = Ip.getContext("2d");
-      if (!lp) throw new Error("Couldn't draw the schematic from above.");
-      const bp = lp.createImageData(ap, Bp),
-        jp = new Int32Array(ap * Bp).fill(dp);
+      const vY = bY - QY + 1,
+        qY = HY - lY + 1,
+        BY = Math.max(1, Math.ceil(vY / KY), Math.ceil(qY / KY)),
+        VY = Math.ceil(vY / BY),
+        yY = Math.ceil(qY / BY),
+        pY = document.createElement("canvas");
+      pY.width = VY, pY.height = yY;
+      const ZY = pY.getContext("2d");
+      if (!ZY) throw new Error("Couldn't draw the schematic from above.");
+      const fY = ZY.createImageData(VY, yY),
+        CY = new Int32Array(VY * yY).fill(DY);
       for (const {
-          chunkX: qp,
-          chunkZ: Cp,
-          heights: ip,
-          colours: Up
+          chunkX: oY,
+          chunkZ: FY,
+          heights: xY,
+          colours: KY
         }
-        of pp) ip.forEach(((pp, op) => {
-        const Tp = qp * rp + op % rp,
-          zp = Cp * rp + Math.floor(op / rp),
-          Op = Math.floor((zp - Zp) / Dp) * ap + Math.floor((gp - Tp) / Dp);
-        pp === dp || pp <= jp[Op] || (jp[Op] = pp, bp.data.set(Up.subarray(3 * op, 3 * op + 3), 4 * Op), bp.data[4 * Op + 3] = 255)
+        of YY) xY.forEach(((YY, QY) => {
+        const HY = oY * eY + QY % eY,
+          vY = FY * eY + Math.floor(QY / eY),
+          qY = Math.floor((vY - lY) / BY) * VY + Math.floor((bY - HY) / BY);
+        YY === DY || YY <= CY[qY] || (CY[qY] = YY, fY.data.set(KY.subarray(3 * QY, 3 * QY + 3), 4 * qY), fY.data[4 * qY + 3] = 255)
       }));
-      return lp.putImageData(bp, 0, 0), {
-        maxX: gp,
-        minZ: Zp,
-        width: ap * Dp,
-        depth: Bp * Dp,
-        canvas: Ip
+      return ZY.putImageData(fY, 0, 0), {
+        maxX: bY,
+        minZ: lY,
+        width: VY * BY,
+        depth: yY * BY,
+        canvas: pY
       }
     }
 
-    function Fp() {
-      return new Promise((pp => {
-        setTimeout(pp, 0)
+    function PY() {
+      return new Promise((YY => {
+        setTimeout(YY, 0)
       }))
     }
   },
-  42119: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  42393: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    var Zp = gp(42122);
-    async function Tp() {
+    var lY = bY(42396);
+    async function HY() {
       const {
-        averageColors: pp
-      } = await gp.e(10).then((() => gp(38640)));
-      return new Zp.c(pp)
+        averageColors: YY
+      } = await bY.e(10).then((() => bY(38768)));
+      return new lY.b(YY)
     }
   },
-  42122: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Dp,
-      e: () => Op
+  42396: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY,
+      c: () => qY
     });
-    var Zp = gp(12357);
-    const Tp = {
+    var lY = bY(12541);
+    const HY = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      zp = [150, 150, 150],
-      Op = -2147483648;
-    class Dp {
-      constructor(pp) {
-        this.averages = pp, this.byId = new Map
+      vY = [150, 150, 150],
+      qY = -2147483648;
+    class BY {
+      constructor(YY) {
+        this.averages = YY, this.byId = new Map
       }
-      get(pp) {
-        var op, gp, Op, Dp, ap;
-        const Bp = this.byId.get(pp);
-        if (void 0 !== Bp) return Bp;
-        const Ip = null !== (op = null === (gp = Zp.k[pp]) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : "",
-          lp = Ip.split("|")[0],
-          bp = null !== (Op = this.averages[Ip]) && void 0 !== Op ? Op : this.averages[lp],
-          jp = null !== (Dp = null !== (ap = null === bp || void 0 === bp ? void 0 : bp[0]) && void 0 !== ap ? ap : Tp[lp]) && void 0 !== Dp ? Dp : 0 === (null === bp || void 0 === bp ? void 0 : bp.length) ? null : zp;
-        return this.byId.set(pp, jp), jp
+      get(YY) {
+        var QY, bY, qY, BY, VY;
+        const yY = this.byId.get(YY);
+        if (void 0 !== yY) return yY;
+        const pY = null !== (QY = null === (bY = lY.f[YY]) || void 0 === bY ? void 0 : bY.name) && void 0 !== QY ? QY : "",
+          ZY = pY.split("|")[0],
+          fY = null !== (qY = this.averages[pY]) && void 0 !== qY ? qY : this.averages[ZY],
+          CY = null !== (BY = null !== (VY = null === fY || void 0 === fY ? void 0 : fY[0]) && void 0 !== VY ? VY : HY[ZY]) && void 0 !== BY ? BY : 0 === (null === fY || void 0 === fY ? void 0 : fY.length) ? null : vY;
+        return this.byId.set(YY, CY), CY
       }
       getDrawnIds() {
-        const pp = new Uint8Array(65536);
-        for (let op = 1; op < 65536; op++) void 0 !== Zp.k[op] && null !== this.get(op) && (pp[op] = 1);
-        return pp
+        const YY = new Uint8Array(65536);
+        for (let QY = 1; QY < 65536; QY++) void 0 !== lY.f[QY] && null !== this.get(QY) && (YY[QY] = 1);
+        return YY
       }
-      drawPixel(pp, op, gp, Zp, Tp, zp) {
-        const Dp = function(pp, op, gp) {
-            const Zp = pp - op + (pp - gp);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * Zp))
-          }(Zp, Tp === Op ? Zp : Tp, zp === Op ? Zp : zp),
-          ap = this.get(gp);
-        pp[op] = ap[0] * Dp, pp[op + 1] = ap[1] * Dp, pp[op + 2] = ap[2] * Dp, pp[op + 3] = 255
+      drawPixel(YY, QY, bY, lY, HY, vY) {
+        const BY = function(YY, QY, bY) {
+            const lY = YY - QY + (YY - bY);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * lY))
+          }(lY, HY === qY ? lY : HY, vY === qY ? lY : vY),
+          VY = this.get(bY);
+        YY[QY] = VY[0] * BY, YY[QY + 1] = VY[1] * BY, YY[QY + 2] = VY[2] * BY, YY[QY + 3] = 255
       }
     }
   },
-  12488: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      g: () => zp
+  12684: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY,
+      e: () => vY
     });
-    var Zp = gp(12404);
-    const Tp = "Air",
-      zp = Object.freeze(new Zp.g(Tp, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var lY = bY(12597);
+    const HY = "Air",
+      vY = Object.freeze(new lY.g(HY, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

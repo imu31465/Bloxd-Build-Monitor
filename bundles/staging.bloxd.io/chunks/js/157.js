@@ -1,160 +1,160 @@
 export const id = 157;
 export const ids = [157];
 export const modules = {
-  9408: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Op,
-      f: () => Dp
+  9559: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => qY,
+      f: () => BY
     });
-    var Zp = gp(106);
-    const Tp = "AW-16469618203",
-      zp = !(0, Zp.isMobileApp)();
+    var lY = bY(105);
+    const HY = "AW-16469618203",
+      vY = !(0, lY.isMobileApp)();
 
-    function Op() {
-      zp && window.gtag("config", Tp)
+    function qY() {
+      vY && window.gtag("config", HY)
     }
 
-    function Dp() {
-      zp && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Tp}/ipUBCJKWoJUZEJvcqa09`
+    function BY() {
+      vY && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${HY}/ipUBCJKWoJUZEJvcqa09`
       }) : console.error("window.gtag not defined"))
     }
   },
-  41261: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => zp,
-      h: () => Op,
-      l: () => Dp
+  41476: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => vY,
+      h: () => qY,
+      j: () => BY
     });
-    let Zp = !1;
-    const Tp = [];
+    let lY = !1;
+    const HY = [];
 
-    function zp() {
-      return Zp
+    function vY() {
+      return lY
     }
 
-    function Op(pp) {
-      if (Zp === pp) return !1;
-      Zp = pp;
-      for (const op of Tp) op();
+    function qY(YY) {
+      if (lY === YY) return !1;
+      lY = YY;
+      for (const QY of HY) QY();
       return !0
     }
 
-    function Dp(pp) {
-      Tp.push(pp)
+    function BY(YY) {
+      HY.push(YY)
     }
   },
-  41244: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      h: () => Op,
-      i: () => ap
+  41454: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY,
+      f: () => qY,
+      h: () => VY
     });
-    var Zp = gp(41246);
-    let Tp = 0;
-    const zp = new Set;
+    var lY = bY(41461);
+    let HY = 0;
+    const vY = new Set;
 
-    function Op(pp) {
-      Tp++;
-      const op = (0, Zp.f)(),
-        gp = () => {
-          if (op(), Tp--, 0 === Tp)
-            for (const pp of [...zp]) pp()
+    function qY(YY) {
+      HY++;
+      const QY = (0, lY.g)(),
+        bY = () => {
+          if (QY(), HY--, 0 === HY)
+            for (const YY of [...vY]) YY()
         };
-      return pp.then(gp, gp), pp
+      return YY.then(bY, bY), YY
     }
 
-    function Dp() {
-      return Tp > 0
+    function BY() {
+      return HY > 0
     }
 
-    function ap(pp) {
-      return new Promise((op => {
-        let gp = !1;
-        const Zp = () => {
-            gp || (gp = !0, clearTimeout(Op), zp.delete(Zp), setTimeout(op, 0))
+    function VY(YY) {
+      return new Promise((QY => {
+        let bY = !1;
+        const lY = () => {
+            bY || (bY = !0, clearTimeout(qY), vY.delete(lY), setTimeout(QY, 0))
           },
-          Op = setTimeout(Zp, pp);
-        0 !== Tp ? zp.add(Zp) : Zp()
+          qY = setTimeout(lY, YY);
+        0 !== HY ? vY.add(lY) : lY()
       }))
     }
   },
-  41227: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op,
-      i: () => zp
+  41431: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => qY,
+      e: () => vY
     });
-    const Zp = 2;
+    const lY = 2;
 
-    function Tp(pp) {
-      var op;
-      return !0 !== (null === pp || void 0 === pp ? void 0 : pp.saveData) && !/2g$/.test(null !== (op = null === pp || void 0 === pp ? void 0 : pp.effectiveType) && void 0 !== op ? op : "")
+    function HY(YY) {
+      var QY;
+      return !0 !== (null === YY || void 0 === YY ? void 0 : YY.saveData) && !/2g$/.test(null !== (QY = null === YY || void 0 === YY ? void 0 : YY.effectiveType) && void 0 !== QY ? QY : "")
     }
 
-    function zp() {
-      return Tp(navigator.connection)
+    function vY() {
+      return HY(navigator.connection)
     }
 
-    function Op(pp) {
-      return function(pp, op, gp) {
-        return void 0 !== pp && Tp(pp) && "cellular" !== pp.type && (gp || void 0 !== op && op > 0 && op <= Zp)
-      }(navigator.connection, navigator.hardwareConcurrency, pp)
+    function qY(YY) {
+      return function(YY, QY, bY) {
+        return void 0 !== YY && HY(YY) && "cellular" !== YY.type && (bY || void 0 !== QY && QY > 0 && QY <= lY)
+      }(navigator.connection, navigator.hardwareConcurrency, YY)
     }
   },
-  41224: (pp, op, gp) => {
-    gp.r(op), gp.d(op, {
-      loadCharacterCustomisationUI: () => co,
-      loadCharacterPreview: () => Go,
-      loadGameAheadOfCode: () => Wo,
-      matchmakeAndPlay: () => uo,
-      matchmakeForAhead: () => Oo,
-      setUpGame: () => wo
+  41427: (YY, QY, bY) => {
+    bY.r(QY), bY.d(QY, {
+      loadCharacterCustomisationUI: () => uQ,
+      loadCharacterPreview: () => OQ,
+      loadGameAheadOfCode: () => iQ,
+      matchmakeAndPlay: () => UQ,
+      matchmakeForAhead: () => vQ,
+      setUpGame: () => WQ
     });
-    var Zp = gp(1571),
-      Tp = gp(762),
-      zp = gp(18),
-      Op = gp(6898),
-      Dp = gp(41227),
-      ap = gp(1050),
-      Bp = gp(6298),
-      Ip = gp(5604),
-      lp = gp(5614),
-      bp = gp(5574),
-      jp = gp(5626);
-    var qp = gp(106),
-      Cp = gp(33),
-      ip = gp(5617);
-    const Up = "shaderPackListingCheckedAt",
-      rp = 36e5;
-    var dp = gp(776),
-      Vp = gp(430),
-      vp = gp(9096),
-      Sp = gp(421),
-      Rp = gp(41252),
-      Fp = gp(20),
-      Ap = gp(1549),
-      yp = gp(2425),
-      sp = gp(2233),
-      Jp = gp(2470),
-      Lp = gp(5843),
-      kp = gp(1803),
-      Mp = gp(1817),
-      np = gp(2011),
-      Xp = gp(1531),
-      mp = gp(41232),
-      Wp = gp(9088),
-      cp = gp(2318),
-      Gp = gp(9408),
-      wp = gp(6240),
-      Pp = gp(12016),
-      Hp = gp(41244),
-      Yp = gp(12023),
-      xp = gp(937),
-      Qp = gp(1036),
-      Ep = gp(12007),
-      hp = gp(1780),
-      tp = gp(2389);
-    const ep = {
+    var lY = bY(1555),
+      HY = bY(720),
+      vY = bY(16),
+      qY = bY(6946),
+      BY = bY(41431),
+      VY = bY(1021),
+      yY = bY(6228),
+      pY = bY(5508),
+      ZY = bY(5529),
+      fY = bY(5470),
+      CY = bY(5542);
+    var oY = bY(105),
+      FY = bY(29),
+      xY = bY(5536);
+    const KY = "shaderPackListingCheckedAt",
+      eY = 36e5;
+    var DY = bY(739),
+      GY = bY(432),
+      AY = bY(9274),
+      LY = bY(425),
+      mY = bY(41468),
+      PY = bY(18),
+      rY = bY(1538),
+      jY = bY(2371),
+      cY = bY(2178),
+      hY = bY(2411),
+      wY = bY(5733),
+      dY = bY(1760),
+      gY = bY(1765),
+      zY = bY(1956),
+      iY = bY(1521),
+      uY = bY(41439),
+      OY = bY(9263),
+      WY = bY(2280),
+      tY = bY(9559),
+      EY = bY(6152),
+      UY = bY(12218),
+      NY = bY(41454),
+      IY = bY(12220),
+      sY = bY(912),
+      nY = bY(1011),
+      MY = bY(12212),
+      aY = bY(1730),
+      XY = bY(2336);
+    const TY = {
         timeout: {
           ok: "retry_ok:timeout",
           failed: "retry_failed:timeout",
@@ -176,528 +176,529 @@ export const modules = {
           unreadable: "retry_skipped_flag_unreadable:place_gone"
         }
       },
-      fp = new Set([...Wp.c, "seat_timeout"]);
+      RY = new Set([...OY.d, "seat_timeout"]);
 
-    function Kp(pp, op) {
-      if (!pp.isError() || op.direct || op.review) return null;
+    function SY(YY, QY) {
+      if (!YY.isError() || QY.direct || QY.review) return null;
       const {
-        code: gp,
-        debugResult: Zp
-      } = pp.asError(), {
-        Qo: zp,
-        gameRefused: Op,
-        rematch: Dp,
-        gameServerUnreachable: ap,
-        joinFailure: Bp,
-        error: Ip
-      } = Zp;
-      return !0 === zp || !0 === Op || !0 === Dp ? null : gp === Tp.o.REQUEST_TO_MATCHMAKING ? (0, tp.f)(Ip) && !op.updateRejoin && !0 !== Zp.serverWaitEnded ? "matchmake" : null : gp !== Tp.o.CONNECT_TO_GAME_SERVER || void 0 === Bp ? null : "refused" === Bp.at ? Bp.code === xp.d.lobbyIsFull.code && op.quickPlay ? "place_gone" : null : void 0 !== ap && fp.has(Bp.at) ? "timedOut" === ap ? "timeout" : "network" : null
+        code: bY,
+        debugResult: lY
+      } = YY.asError(), {
+        iQ: vY,
+        gameRefused: qY,
+        rematch: BY,
+        gameServerUnreachable: VY,
+        joinFailure: yY,
+        error: pY
+      } = lY;
+      return !0 === vY || !0 === qY || !0 === BY ? null : bY === HY.l.REQUEST_TO_MATCHMAKING ? (0, XY.c)(pY) && !QY.updateRejoin && !0 !== lY.serverWaitEnded ? "matchmake" : null : bY !== HY.l.CONNECT_TO_GAME_SERVER || void 0 === yY ? null : "refused" === yY.at ? yY.code === sY.e.lobbyIsFull.code && QY.quickPlay ? "place_gone" : null : void 0 !== VY && RY.has(yY.at) ? "timedOut" === VY ? "timeout" : "network" : null
     }
-    const Np = {
-      readFlag: () => (0, hp.i)(Qp.b, {
+    const JY = {
+      readFlag: () => (0, aY.i)(nY.b, {
         timeoutMs: 2e3,
         maxAgeMs: 3e4
       }),
       pageHidden: () => "hidden" === document.visibilityState,
-      route: Wp.f,
-      reportFailure: Ep.f,
-      reportOutcome: yp.t,
+      route: OY.g,
+      reportFailure: MY.c,
+      reportOutcome: jY.v,
       now: () => performance.now()
     };
-    async function po(pp, op, gp) {
-      var Zp;
-      let Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Np;
-      const zp = await pp(!1),
-        Op = Kp(zp, op);
-      if (null === Op || !0 === (null === (Zp = op.matchmadeAgain) || void 0 === Zp ? void 0 : Zp.call(op))) return zp;
-      Tp.reportFailure(zp);
-      const Dp = Tp.now();
-      if (!await async function(pp, op, gp, Zp) {
+    async function kY(YY, QY, bY) {
+      var lY;
+      let HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JY;
+      const vY = await YY(!1),
+        qY = SY(vY, QY);
+      if (null === qY || !0 === (null === (lY = QY.matchmadeAgain) || void 0 === lY ? void 0 : lY.call(QY))) return vY;
+      HY.reportFailure(vY);
+      const BY = HY.now();
+      if (!await async function(YY, QY, bY, lY) {
           const {
-            route: Tp
-          } = gp;
-          if (op.aborted || gp.pageHidden() || Tp.holdsAlias() || Tp.aliasFailurePending() || !Tp.hasAutoRetry()) return !1;
-          let zp = await gp.readFlag();
-          if (!1 === zp || op.aborted) return !1;
-          if (!await Tp.waitToRetry(op) || gp.pageHidden()) return !1;
-          if (null === zp) {
-            if (zp = await gp.readFlag(), op.aborted) return !1;
-            null === zp && gp.reportOutcome(ep[pp].unreadable, gp.now() - Zp)
+            route: HY
+          } = bY;
+          if (QY.aborted || bY.pageHidden() || HY.holdsAlias() || HY.aliasFailurePending() || !HY.hasAutoRetry()) return !1;
+          let vY = await bY.readFlag();
+          if (!1 === vY || QY.aborted) return !1;
+          if (!await HY.waitToRetry(QY) || bY.pageHidden()) return !1;
+          if (null === vY) {
+            if (vY = await bY.readFlag(), QY.aborted) return !1;
+            null === vY && bY.reportOutcome(TY[YY].unreadable, bY.now() - lY)
           }
-          return !0 === zp && !gp.pageHidden() && Tp.takeAutoRetry()
-        }(Op, gp, Tp, Dp)) return zp;
-      console.log(`Joining again after a ${Op} failure`);
-      const ap = await pp(!0);
-      return gp.aborted ? ap.isError() ? zp : ap : ap.isError() && !(0, Ep.c)(ap.asError().debugResult) ? ap : (Tp.reportOutcome(ap.isError() ? ep[Op].failed : ep[Op].ok, Tp.now() - Dp), ap.isError() && function(pp, op) {
-        return null !== Kp(pp, {
-          ...op,
+          return !0 === vY && !bY.pageHidden() && HY.takeAutoRetry()
+        }(qY, bY, HY, BY)) return vY;
+      console.log(`Joining again after a ${qY} failure`);
+      const VY = await YY(!0);
+      return bY.aborted ? VY.isError() ? vY : VY : VY.isError() && !(0, MY.b)(VY.asError().debugResult) ? VY : (HY.reportOutcome(VY.isError() ? TY[qY].failed : TY[qY].ok, HY.now() - BY), VY.isError() && function(YY, QY) {
+        return null !== SY(YY, {
+          ...QY,
           updateRejoin: !1
-        }) || !0 === pp.asError().debugResult.rematch
-      }(ap, op) ? zp : ap)
+        }) || !0 === YY.asError().debugResult.rematch
+      }(VY, QY) ? vY : VY)
     }
 
-    function oo(pp) {
-      null !== pp && Wp.f.afterAliasJoinLeft(performance.now() - pp)
+    function YQ(YY) {
+      null !== YY && OY.g.afterAliasJoinLeft(performance.now() - YY)
     }
 
-    function go() {
-      return Zp.b.errorWithCode("Left the game while it loaded", Tp.o.REQUEST_TO_MATCHMAKING, {
+    function QQ() {
+      return lY.d.errorWithCode("Left the game while it loaded", HY.l.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        Qo: !0
+        iQ: !0
       })
     }
 
-    function Zo(pp, op, gp, Zp, Tp) {
-      const zp = To(pp);
-      !(0, dp.G)(zp) && (0, wp.g)() && np.d.getLobbyKnownPlayers(gp, op, zp).then((pp => {
-        !0 !== (null === Zp || void 0 === Zp ? void 0 : Zp.aborted) && (0, wp.j)(pp.knownPlayers, Tp)
-      })).catch((pp => {
-        console.warn("Couldn't read the lobby's friends and network players", pp), !0 !== (null === Zp || void 0 === Zp ? void 0 : Zp.aborted) && (0, wp.j)([], Tp)
+    function bQ(YY, QY, bY, lY, HY) {
+      const vY = lQ(YY);
+      !(0, DY.E)(vY) && (0, EY.h)() && zY.c.getLobbyKnownPlayers(bY, QY, vY).then((YY => {
+        !0 !== (null === lY || void 0 === lY ? void 0 : lY.aborted) && (0, EY.j)(YY.knownPlayers, HY)
+      })).catch((YY => {
+        console.warn("Couldn't read the lobby's friends and network players", YY), !0 !== (null === lY || void 0 === lY ? void 0 : lY.aborted) && (0, EY.j)([], HY)
       }))
     }
 
-    function To(pp) {
-      return pp instanceof Vp.h ? pp.getLobbyName() : pp
+    function lQ(YY) {
+      return YY instanceof GY.e ? YY.getLobbyName() : YY
     }
     setTimeout((() => {
       window.initialD ? Date.now = window.initialD : console.error("window.initialD not defined")
     }), 3e3);
-    const zo = 1e4;
+    const HQ = 1e4;
 
-    function Oo(pp, op, gp, zp) {
-      let Op = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        Dp = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Op,
-        ap = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-        Bp = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      (0, sp.k)();
-      const Ip = performance.now();
-      return (0, Hp.h)(async function(pp, op, gp, zp) {
-        let Op = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Dp = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          ap = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          Bp = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-        if (!(0, dp.G)(pp) && !(pp instanceof Vp.h) && pp.length > Sp.E) return console.error("Invalid lobby ID:", pp), Zp.b.errorWithCode("This lobby link's name is too long. Ask for a new link.", Tp.o.REQUEST_TO_MATCHMAKING, {
+    function vQ(YY, QY, bY, vY) {
+      let qY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        BY = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : qY,
+        VY = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+        yY = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      (0, cY.g)();
+      const pY = performance.now();
+      return (0, NY.f)(async function(YY, QY, bY, vY) {
+        let qY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          BY = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          VY = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          yY = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+        if (!(0, DY.E)(YY) && !(YY instanceof GY.e) && YY.length > LY.H) return console.error("Invalid lobby ID:", YY), lY.d.errorWithCode("This lobby link's name is too long. Ask for a new link.", HY.l.REQUEST_TO_MATCHMAKING, {
           severity: "low"
         });
-        let Ip = (0, wp.d)(Op);
-        const lp = () => {
-          (0, wp.f)(Ip) && (0, wp.d)(Dp)
+        let pY = (0, EY.c)(qY);
+        const ZY = () => {
+          (0, EY.g)(pY) && (0, EY.c)(BY)
         };
-        ap && Zo(pp, op, gp, zp, Ip);
-        return await np.d.matchmakePlayer(gp, pp, op, (0, mp.b)(), Bp, (0, Mp.j)()).then((Tp => {
-          if (!1 === Tp.succeeded) return lp(), (0, Yp.e)(Tp.failReason, Tp.retryAfterMs);
+        VY && bQ(YY, QY, bY, vY, pY);
+        return await zY.c.matchmakePlayer(bY, YY, QY, (0, uY.d)(), yY, (0, gY.l)()).then((HY => {
+          if (!1 === HY.succeeded) return ZY(), (0, IY.c)(HY.failReason, HY.retryAfterMs);
           const {
-            gameServerHost: Op,
-            lobbyName: Dp,
-            gameNameWithVariation: Bp
-          } = Tp, bp = To(pp);
-          if (void 0 !== Tp.knownPlayers || (0, dp.G)(bp)) {
-            var jp;
-            (0, wp.j)(null !== (jp = Tp.knownPlayers) && void 0 !== jp ? jp : [], Ip)
+            gameServerHost: qY,
+            lobbyName: BY,
+            gameNameWithVariation: yY
+          } = HY, fY = lQ(YY);
+          if (void 0 !== HY.knownPlayers || (0, DY.E)(fY)) {
+            var CY;
+            (0, EY.j)(null !== (CY = HY.knownPlayers) && void 0 !== CY ? CY : [], pY)
           } else {
-            ((0, Sp.db)(bp) !== (0, Sp.db)(Dp) || !(0, Sp.u)(Dp) && (0, Rp.e)(Bp) !== (0, Rp.e)(op)) && !0 !== (null === zp || void 0 === zp ? void 0 : zp.aborted) && (0, wp.f)(Ip) ? (Ip = (0, wp.d)(), Zo(Dp, Bp, gp, zp, Ip)) : !ap && !0 !== (null === zp || void 0 === zp ? void 0 : zp.aborted) && (0, wp.f)(Ip) && Zo(pp, op, gp, zp, Ip)
+            ((0, LY.jb)(fY) !== (0, LY.jb)(BY) || !(0, LY.x)(BY) && (0, mY.d)(yY) !== (0, mY.d)(QY)) && !0 !== (null === vY || void 0 === vY ? void 0 : vY.aborted) && (0, EY.g)(pY) ? (pY = (0, EY.c)(), bQ(BY, yY, bY, vY, pY)) : !VY && !0 !== (null === vY || void 0 === vY ? void 0 : vY.aborted) && (0, EY.g)(pY) && bQ(YY, QY, bY, vY, pY)
           }
-          const qp = Do(Wp.f.hostFor(Op));
-          return qp.isError() ? (lp(), qp.asError().forward()) : Zp.b.value({
-            endpoint: qp.getValue(),
-            gameNameWithVariation: Bp,
-            lobbyName: Dp
+          const oY = qQ(OY.g.hostFor(qY));
+          return oY.isError() ? (ZY(), oY.asError().forward()) : lY.d.value({
+            endpoint: oY.getValue(),
+            gameNameWithVariation: yY,
+            lobbyName: BY
           })
-        })).catch((pp => (console.error("Bad response from the matchmaking server:", pp), lp(), (0, Yp.f)(pp))))
-      }(pp, op, gp, zp, Dp, Op, ap, Bp).then((pp => ({
-        result: pp,
+        })).catch((YY => (console.error("Bad response from the matchmaking server:", YY), ZY(), (0, IY.d)(YY))))
+      }(YY, QY, bY, vY, BY, qY, VY, yY).then((YY => ({
+        result: YY,
         at: performance.now(),
-        askedAt: Ip
+        askedAt: pY
       }))))
     }
 
-    function Do(pp) {
-      const op = Xp.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(pp);
-      return op.isError() ? Zp.b.errorWithCode(op.asError().message, Tp.o.CONNECT_TO_GAME_SERVER, {
+    function qQ(YY) {
+      const QY = iY.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(YY);
+      return QY.isError() ? lY.d.errorWithCode(QY.asError().message, HY.l.CONNECT_TO_GAME_SERVER, {
         severity: "medium"
-      }) : Zp.b.value(op.getValue())
+      }) : lY.d.value(QY.getValue())
     }
     window.leaveGame = () => {
-      (0, Mp.m)("/")
+      (0, gY.n)("/")
     };
-    var ao = gp(2637),
-      Bo = gp(432),
-      Io = gp(41261),
-      bo = gp(2353),
-      jo = gp(2147),
-      qo = gp(2573);
+    var BQ = bY(2569),
+      VQ = bY(438),
+      yQ = bY(41476),
+      pQ = bY(2305),
+      ZQ = bY(2092),
+      fQ = bY(2520),
+      CQ = bY(1400);
 
-    function Co() {
-      return !1 !== ao.d.get("canCustomiseChar")
+    function oQ() {
+      return !1 !== BQ.c.get("canCustomiseChar")
     }
-    let io = !1;
-    var Uo = gp(6900),
-      ro = gp(1574),
-      Vo = gp(961),
-      vo = gp(41265),
-      So = gp(1730),
-      Ro = gp(11992);
-    let Fo = !1;
+    let FQ = !1;
+    var xQ = bY(6951),
+      KQ = bY(1561),
+      eQ = bY(945),
+      DQ = bY(41481),
+      GQ = bY(1684),
+      AQ = bY(12199);
+    let LQ = !1;
 
-    function Ao() {
+    function mQ() {
       return {
-        joinStarted: Op.d,
-        language: ro.f.get().getCurrentLanguageCode()
+        joinStarted: qY.d,
+        language: KQ.g.get().getCurrentLanguageCode()
       }
     }
 
-    function yo() {
-      return new Promise((pp => {
-        (0, Uo.r)(pp)
+    function PQ() {
+      return new Promise((YY => {
+        (0, xQ.q)(YY)
       }))
     }
 
-    function so() {
-      (0, Op.d)() || (0, Ro.loadWasmPlayAhead)().catch((pp => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", pp)
+    function rQ() {
+      (0, qY.d)() || (0, AQ.loadWasmPlayAhead)().catch((YY => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", YY)
       }))
     }
 
-    function Jo(pp) {
-      Fo || (0, vo.c)({
+    function jQ(YY) {
+      LQ || (0, DQ.d)({
         step: "skip",
-        reason: pp
+        reason: YY
       })
     }
 
-    function Lo() {
-      (0, Op.d)() ? Jo("join_first"): (0, Ro.importClientLoad)().then((async pp => {
-        if ((0, Op.d)()) return void Jo("join_first");
-        Fo = !0, (0, So.r)("prefetch");
-        const op = pp.startLoadAheadOfJoin(Ao());
-        (0, Vo.d)((() => {
-          (0, Op.d)() || pp.probeWebgl2AheadOfJoin()
-        })), await op, (0, Vo.d)(so)
-      }), (pp => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", pp), Jo("chunk_failed")
+    function cQ() {
+      (0, qY.d)() ? jQ("join_first"): (0, AQ.importClientLoad)().then((async YY => {
+        if ((0, qY.d)()) return void jQ("join_first");
+        LQ = !0, (0, GQ.r)("prefetch");
+        const QY = YY.startLoadAheadOfJoin(mQ());
+        (0, eQ.d)((() => {
+          (0, qY.d)() || YY.probeWebgl2AheadOfJoin()
+        })), await QY, (0, eQ.d)(rQ)
+      }), (YY => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", YY), jQ("chunk_failed")
       }))
     }
-    var ko = gp(6194),
-      Mo = gp(1314),
-      no = gp(1446);
+    var hQ = bY(6080),
+      wQ = bY(1296),
+      dQ = bY(1447);
 
-    function Xo() {
-      no.userContextManager.getCurrentUserContext().then((pp => {
-        pp.markTrafficCodeWanted()
+    function gQ() {
+      dQ.userContextManager.getCurrentUserContext().then((YY => {
+        YY.markTrafficCodeWanted()
       }), (() => {}))
     }
-    let mo = null;
+    let zQ = null;
 
-    function Wo(pp, op) {
-      (mo ??= (0, hp.i)(Qp.q).then((pp => !0 === pp), (() => !1)), mo).then((async gp => {
-        if (!gp || !op()) return;
-        const Zp = await (0, Ro.loadWasmPlay)();
-        op() && Zp.loadGameAheadOfCode(pp, op)
+    function iQ(YY, QY) {
+      (zQ ??= (0, aY.i)(nY.r).then((YY => !0 === YY), (() => !1)), zQ).then((async bY => {
+        if (!bY || !QY()) return;
+        const lY = await (0, AQ.loadWasmPlay)();
+        QY() && lY.loadGameAheadOfCode(YY, QY)
       })).catch((() => {}))
     }
 
-    function co() {
-      return Promise.all([gp.e(277), gp.e(284)]).then((() => gp(54565)))
+    function uQ() {
+      return Promise.all([bY.e(277), bY.e(284)]).then((() => bY(54746)))
     }
 
-    function Go() {
-      return gp.e(277).then((() => gp(54572)))
+    function OQ() {
+      return bY.e(277).then((() => bY(54748)))
     }
-    async function wo() {
+    async function WQ() {
       return await async function() {
-        if ((0, Uo.f)()) {
-          if ((0, Dp.i)()) try {
-            await (0, Uo.n)("wasm loads ahead");
-            const pp = await (0, Ro.importClientLoad)();
-            Fo = !0, await Promise.race([pp.startLoadAheadOfJoin(Ao()), yo()]), await (0, Uo.n)("wasm previews");
+        if ((0, xQ.d)()) {
+          if ((0, BY.e)()) try {
+            await (0, xQ.o)("wasm loads ahead");
+            const YY = await (0, AQ.importClientLoad)();
+            LQ = !0, await Promise.race([YY.startLoadAheadOfJoin(mQ()), PQ()]), await (0, xQ.o)("wasm previews");
             const {
-              pagePreviews: op
-            } = await Promise.all([gp.e(199), gp.e(104), gp.e(119), gp.e(273), gp.e(292), gp.e(179), gp.e(125), gp.e(270), gp.e(271), gp.e(107), gp.e(56), gp.e(178), gp.e(295), gp.e(82)]).then((() => gp(54578)));
-            op().prefetch((0, Uo.f)() ? Uo.n : void 0)
-          } catch (pp) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", pp)
+              pagePreviews: QY
+            } = await Promise.all([bY.e(199), bY.e(104), bY.e(119), bY.e(273), bY.e(292), bY.e(179), bY.e(125), bY.e(270), bY.e(271), bY.e(107), bY.e(56), bY.e(178), bY.e(295), bY.e(82)]).then((() => bY(54759)));
+            QY().prefetch((0, xQ.d)() ? xQ.o : void 0)
+          } catch (YY) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", YY)
           }
-          await yo()
+          await PQ()
         }
-      }(), (0, Ro.loadWasmPreviews)()
+      }(), (0, AQ.loadWasmPreviews)()
     }
-    io || (io = !0, document.addEventListener("keydown", (pp => {
-      ! function(pp, op) {
-        var gp, Zp, Tp;
-        if (!zp.b.get("isKeydownEnabled") || pp.repeat || (0, bo.b)(pp)) return;
-        if ("Escape" !== pp.key && (0, bo.d)(pp.target)) return;
-        const Op = pp.code;
-        "Escape" === pp.key ? (0, jo.k)(pp) : null !== (gp = qo.x.OpenSettings) && void 0 !== gp && gp.includes(Op) ? (0, jo.Q)(pp, Bo.t.SETTINGS) : null !== (Zp = qo.x.OpenCharacterCustomization) && void 0 !== Zp && Zp.includes(Op) ? (0, Io.e)() || (0, jo.Q)(pp, Bo.t.CUSTOMISATION, op()) : null !== (Tp = qo.x.ShowDebugOverlay) && void 0 !== Tp && Tp.includes(Op) && zp.b.set({
-          showDebugOverlay: !zp.b.get("showDebugOverlay")
+    FQ || (FQ = !0, document.addEventListener("keydown", (YY => {
+      ! function(YY, QY) {
+        var bY, lY, HY;
+        if (!vY.d.get("isKeydownEnabled") || YY.repeat || (0, pQ.e)(YY)) return;
+        if ("Escape" !== YY.key && (0, pQ.i)(YY.target)) return;
+        const qY = YY.code;
+        "Escape" === YY.key ? (0, ZQ.n)(YY) : null !== (bY = fQ.v.OpenSettings) && void 0 !== bY && bY.includes(qY) ? CQ.b ? (0, ZQ.N)(YY) : (0, ZQ.O)(YY, VQ.n.SETTINGS) : null !== (lY = fQ.v.OpenCharacterCustomization) && void 0 !== lY && lY.includes(qY) ? (0, yQ.e)() || (0, ZQ.O)(YY, VQ.n.CUSTOMISATION, QY()) : null !== (HY = fQ.v.ShowDebugOverlay) && void 0 !== HY && HY.includes(qY) && vY.d.set({
+          showDebugOverlay: !vY.d.get("showDebugOverlay")
         })
-      }(pp, Co)
-    }))), (0, Dp.i)() ? (0, So.f)((() => {
-      (0, Bp.g)(Lo)
-    })) : Jo("save_data");
-    const Po = zp.b.get("router");
-    null === Po ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function pp(op) {
-        if ((0, Mo.f)(op.state.location.pathname)) return Xo(), void(0, Ro.loadWasmPlay)().catch((() => {}));
-        const gp = op.subscribe((Zp => {
-          (0, Mo.f)(Zp.location.pathname) && (gp(), Xo(), (0, ko.f)().then((() => {
-            pp(op)
+      }(YY, oQ)
+    }))), (0, BY.e)() ? (0, GQ.g)((() => {
+      (0, yY.f)(cQ)
+    })) : jQ("save_data");
+    const tQ = vY.d.get("router");
+    null === tQ ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function YY(QY) {
+        if ((0, wQ.g)(QY.state.location.pathname)) return gQ(), void(0, AQ.loadWasmPlay)().catch((() => {}));
+        const bY = QY.subscribe((lY => {
+          (0, wQ.g)(lY.location.pathname) && (bY(), gQ(), (0, hQ.f)().then((() => {
+            YY(QY)
           })))
         }))
-      }(Po),
+      }(tQ),
       function() {
         const {
-          canUseShaderPacks: pp
-        } = qp.featureFlags.settings;
-        var op, Zp;
-        (0, lp.j)(pp) && !(0, lp.h)(pp) && (op = Cp.j.getItem(Up), Zp = Date.now(), "number" !== typeof op || Zp < op || Zp - op >= rp) && (0, Bp.g)((() => {
+          canUseShaderPacks: YY
+        } = oY.featureFlags.settings;
+        var QY, lY;
+        (0, ZY.k)(YY) && !(0, ZY.j)(YY) && (QY = FY.k.getItem(KY), lY = Date.now(), "number" !== typeof QY || lY < QY || lY - QY >= eY) && (0, yY.f)((() => {
           (async function() {
-            if ("landingPage" !== zp.b.get("gameState")) return;
-            const pp = await (0, ip.c)();
-            if (void 0 === (null === pp || void 0 === pp ? void 0 : pp.listing)) return;
-            Cp.j.setItem(Up, Date.now());
+            if ("landingPage" !== vY.d.get("gameState")) return;
+            const YY = await (0, xY.g)();
+            if (void 0 === (null === YY || void 0 === YY ? void 0 : YY.listing)) return;
+            FY.k.setItem(KY, Date.now());
             const {
-              followListingUpdates: op
-            } = await Promise.all([gp.e(104), gp.e(176), gp.e(175), gp.e(173)]).then((() => gp(54575)));
-            await op(pp, pp.listing) || Cp.j.removeItem(Up)
-          })().catch((pp => {
-            console.error("Failed to check the shader pack listing for an update", pp)
+              followListingUpdates: QY
+            } = await Promise.all([bY.e(104), bY.e(176), bY.e(175), bY.e(173)]).then((() => bY(54756)));
+            await QY(YY, YY.listing) || FY.k.removeItem(KY)
+          })().catch((YY => {
+            console.error("Failed to check the shader pack listing for an update", YY)
           }))
         }))
-      }(), bp.shaderPackPage.prefetchHint() && (0, Dp.i)() && (0, Bp.g)((() => {
-        (0, Op.d)() || (0, Ip.e)() || (0, jp.shaderPackPresetTestUndecided)() || (0, jp.shaderPackPresetTestLeftHere)() || (0, ap.e)() || ((0, lp.b)(!0), bp.shaderPackPage.loadAhead().finally((() => {
-          (0, lp.b)(!1)
+      }(), fY.shaderPackPage.prefetchHint() && (0, BY.e)() && (0, yY.f)((() => {
+        (0, qY.d)() || (0, pY.c)() || (0, CY.shaderPackPresetTestUndecided)() || (0, CY.shaderPackPresetTestLeftHere)() || (0, VY.c)() || ((0, ZY.e)(!0), fY.shaderPackPage.loadAhead().finally((() => {
+          (0, ZY.e)(!1)
         })))
       }));
-    const Ho = function(pp) {
-      const op = function(pp) {
-        return async function(op, gp, zp, Op, Dp, ap, Bp) {
+    const EQ = function(YY) {
+      const QY = function(YY) {
+        return async function(QY, bY, vY, qY, BY, VY, yY) {
           let {
-            retrying: Ip,
-            state: lp
-          } = op;
-          const bp = Ip ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
-          let jp, qp = performance.now();
-          ap.addEventListener("abort", (() => {
-            (0, wp.d)()
+            retrying: pY,
+            state: ZY
+          } = QY;
+          const fY = pY ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
+          let CY, oY = performance.now();
+          VY.addEventListener("abort", (() => {
+            (0, EY.c)()
           }), {
             once: !0
           });
           const {
-            serverWait: Cp
-          } = lp, ip = function() {
-            let pp = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            return Oo(gp, zp, Dp, ap, pp, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pp, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
+            serverWait: FY
+          } = ZY, xY = function() {
+            let YY = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            return vQ(bY, vY, BY, VY, YY, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YY, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
           };
-          if ((0, dp.G)(Op)) {
-            if (ap.aborted) return go();
-            const pp = gp instanceof Vp.h || Ip ? null : (0, Pp.j)((0, Pp.f)(gp, zp));
-            let op = await (null !== pp && void 0 !== pp ? pp : ip(!1, Ip)),
-              Zp = null === pp ? op : null;
-            if (null !== pp && performance.now() - op.at > zo && !ap.aborted) {
-              const pp = await ip(!0);
-              Zp = pp, pp.result.isError() && !op.result.isError() || (op = pp)
+          if ((0, DY.E)(qY)) {
+            if (VY.aborted) return QQ();
+            const YY = bY instanceof GY.e || pY ? null : (0, UY.l)((0, UY.d)(bY, vY));
+            let QY = await (null !== YY && void 0 !== YY ? YY : xY(!1, pY)),
+              lY = null === YY ? QY : null;
+            if (null !== YY && performance.now() - QY.at > HQ && !VY.aborted) {
+              const YY = await xY(!0);
+              lY = YY, YY.result.isError() && !QY.result.isError() || (QY = YY)
             }
-            const Tp = await (0, Yp.k)(op, (pp => ip(!1, !1, !0, pp)), Cp);
-            if (null === Tp) return go();
-            Tp !== op && (Zp = Tp), null !== Zp && (null === bp || void 0 === bp || bp.markAnswer("own", Zp)), op = Tp;
-            const Op = op.result;
-            if (qp = op.at, ap.aborted || Lp.g.matchmakingEnded(Op.isError() ? null : op.at), Op.isError()) {
-              const pp = Op.asError();
-              return console.log("Join room did not succeed, reason:", pp.message), pp.forward()
+            const HY = await (0, IY.j)(QY, (YY => xY(!1, !1, !0, YY)), FY);
+            if (null === HY) return QQ();
+            HY !== QY && (lY = HY), null !== lY && (null === fY || void 0 === fY || fY.markAnswer("own", lY)), QY = HY;
+            const qY = QY.result;
+            if (oY = QY.at, VY.aborted || wY.g.matchmakingEnded(qY.isError() ? null : QY.at), qY.isError()) {
+              const YY = qY.asError();
+              return console.log("Join room did not succeed, reason:", YY.message), YY.forward()
             }
-            jp = Op.getValue(), Wp.f.afterMatchmade(jp.endpoint)
+            CY = qY.getValue(), OY.g.afterMatchmade(CY.endpoint)
           } else {
-            Lp.g.skipPlayWait(), Zo(gp, zp, Dp, ap, (0, wp.d)());
-            const pp = Do(Op.replace("https://", "").replace("http://", ""));
-            if (pp.isError()) return pp.asError().forward();
-            jp = {
-              endpoint: pp.getValue(),
-              gameNameWithVariation: zp,
-              lobbyName: gp instanceof Vp.h ? gp.getLobbyName() : gp
+            wY.g.skipPlayWait(), bQ(bY, vY, BY, VY, (0, EY.c)());
+            const YY = qQ(qY.replace("https://", "").replace("http://", ""));
+            if (YY.isError()) return YY.asError().forward();
+            CY = {
+              endpoint: YY.getValue(),
+              gameNameWithVariation: vY,
+              lobbyName: bY instanceof GY.e ? bY.getLobbyName() : bY
             }
           }
-          if (ap.aborted) return go();
-          console.log(`Connecting to ${jp.gameNameWithVariation} in lobby ${jp.lobbyName} on game server ${jp.endpoint}`), Fp.e.Zl("matchmakeAndPlayStepCompleted", {
-            step: Tp.o.REQUEST_TO_MATCHMAKING,
+          if (VY.aborted) return QQ();
+          console.log(`Connecting to ${CY.gameNameWithVariation} in lobby ${CY.lobbyName} on game server ${CY.endpoint}`), PY.n.Rp("matchmakeAndPlayStepCompleted", {
+            step: HY.l.REQUEST_TO_MATCHMAKING,
             totalSubSteps: 1
-          }), (0, yp.m)((0, dp.G)(Op) ? bp : null), lp.loadStartMarked || (Jp.d.markGameLoadStart((0, cp.f)()), lp.loadStartMarked = !0), (0, Mp.o)({
-            websocketUrl: jp.endpoint,
-            gameNameWithVariation: jp.gameNameWithVariation,
-            lobbyName: jp.lobbyName
-          }), Fp.e.Zl("loadingScreenState", "loadingPage:loadingGame");
-          const Up = async () => {
-            const pp = await async function(pp, op, gp) {
-              const Zp = await (0, Yp.k)(await pp(!1, !1), (op => pp(!0, op)), gp);
-              if (null === Zp) return go();
-              const Tp = Zp.result;
-              if (!Tp.isError() && !op.aborted) {
+          }), (0, jY.j)((0, DY.E)(qY) ? fY : null), ZY.loadStartMarked || (hY.b.markGameLoadStart((0, WY.f)()), ZY.loadStartMarked = !0), (0, gY.r)({
+            websocketUrl: CY.endpoint,
+            gameNameWithVariation: CY.gameNameWithVariation,
+            lobbyName: CY.lobbyName
+          }), PY.n.Rp("loadingScreenState", "loadingPage:loadingGame");
+          const KY = async () => {
+            const YY = await async function(YY, QY, bY) {
+              const lY = await (0, IY.j)(await YY(!1, !1), (QY => YY(!0, QY)), bY);
+              if (null === lY) return QQ();
+              const HY = lY.result;
+              if (!HY.isError() && !QY.aborted) {
                 const {
-                  endpoint: pp,
-                  gameNameWithVariation: op,
-                  lobbyName: gp
-                } = Tp.getValue();
-                (0, Mp.o)({
-                  websocketUrl: pp,
-                  gameNameWithVariation: op,
-                  lobbyName: gp
+                  endpoint: YY,
+                  gameNameWithVariation: QY,
+                  lobbyName: bY
+                } = HY.getValue();
+                (0, gY.r)({
+                  websocketUrl: YY,
+                  gameNameWithVariation: QY,
+                  lobbyName: bY
                 })
               }
-              return Tp
-            }(((pp, op) => ip(!1, !0, pp, op)), ap, Cp);
-            return pp.isError() || (jp = pp.getValue(), qp = performance.now()), pp
-          }, rp = !(0, dp.G)(Op), Sp = op => pp({
-            place: jp,
-            userContext: Dp,
-            direct: rp,
-            matchedAt: qp,
-            rematch: Up
-          }, op), Rp = () => (0, vp.j)(new URL(jp.endpoint).hostname), sp = Rp() ? performance.now() : null, np = rp ? {
-            result: await Sp(ap),
+              return HY
+            }(((YY, QY) => xY(!1, !0, YY, QY)), VY, FY);
+            return YY.isError() || (CY = YY.getValue(), oY = performance.now()), YY
+          }, eY = !(0, DY.E)(qY), LY = QY => YY({
+            place: CY,
+            userContext: BY,
+            direct: eY,
+            matchedAt: oY,
+            rematch: KY
+          }, QY), mY = () => (0, AY.j)(new URL(CY.endpoint).hostname), cY = mY() ? performance.now() : null, zY = eY ? {
+            result: await LY(VY),
             blockedAt: null,
             failureChecked: !1
-          } : await async function(pp, op, gp) {
-            const Zp = new Ap.b(gp),
-              Tp = new AbortController;
-            let zp = null,
-              Op = !1,
-              Dp = null;
-            const ap = Wp.f.checkStalledJoin(pp, Tp.signal, (() => Op)).then((pp => {
-              Dp = pp, "blocked" === pp && (zp = performance.now(), Zp.controller.abort())
+          } : await async function(YY, QY, bY) {
+            const lY = new rY.d(bY),
+              HY = new AbortController;
+            let vY = null,
+              qY = !1,
+              BY = null;
+            const VY = OY.g.checkStalledJoin(YY, HY.signal, (() => qY)).then((YY => {
+              BY = YY, "blocked" === YY && (vY = performance.now(), lY.controller.abort())
             }));
             try {
-              const pp = await op(Zp.signal);
-              return Op = pp.isError() && void 0 !== pp.asError().debugResult.gameServerUnreachable, Tp.abort(), Op && await ap, {
-                result: pp,
-                blockedAt: zp,
-                failureChecked: "reported" === Dp
+              const YY = await QY(lY.signal);
+              return qY = YY.isError() && void 0 !== YY.asError().debugResult.gameServerUnreachable, HY.abort(), qY && await VY, {
+                result: YY,
+                blockedAt: vY,
+                failureChecked: "reported" === BY
               }
             } finally {
-              Tp.abort(), Zp.unfollow()
+              HY.abort(), lY.unfollow()
             }
-          }(jp.endpoint, Sp, ap);
-          let Xp = null !== sp && void 0 !== sp ? sp : np.blockedAt,
-            mp = np.result;
-          const Hp = () => null === Xp ? null : performance.now() - Xp,
-            xp = mp.isError() && !0 === mp.asError().debugResult.rematch,
-            Qp = xp && !Ip;
-          let Ep = null;
-          if (!mp.isError() || rp || ap.aborted || xp || null !== np.blockedAt || np.failureChecked || (Ep = await Wp.f.afterJoinFailed(jp.endpoint, mp.asError().debugResult, Hp())), mp.isError() && !rp && ("reroute" === Ep || !ap.aborted && (Qp || null !== np.blockedAt))) {
-            if (xp || (Xp ??= performance.now(), Fp.e.Zl("gameServerRouteSwitched")), ap.aborted) return oo(Xp), go();
-            console.log("Matchmaking again"), lp.matchmadeAgain = !0;
-            const pp = await Up();
-            if (pp.isError()) return pp.asError().forward();
-            if (ap.aborted) return oo(Xp), go();
-            mp = await Sp(ap), Ep = null, !mp.isError() || ap.aborted || xp && !Rp() || (Ep = await Wp.f.afterJoinFailed(jp.endpoint, mp.asError().debugResult, Hp()))
+          }(CY.endpoint, LY, VY);
+          let iY = null !== cY && void 0 !== cY ? cY : zY.blockedAt,
+            uY = zY.result;
+          const NY = () => null === iY ? null : performance.now() - iY,
+            sY = uY.isError() && !0 === uY.asError().debugResult.rematch,
+            nY = sY && !pY;
+          let MY = null;
+          if (!uY.isError() || eY || VY.aborted || sY || null !== zY.blockedAt || zY.failureChecked || (MY = await OY.g.afterJoinFailed(CY.endpoint, uY.asError().debugResult, NY())), uY.isError() && !eY && ("reroute" === MY || !VY.aborted && (nY || null !== zY.blockedAt))) {
+            if (sY || (iY ??= performance.now(), PY.n.Rp("gameServerRouteSwitched")), VY.aborted) return YQ(iY), QQ();
+            console.log("Matchmaking again"), ZY.matchmadeAgain = !0;
+            const YY = await KY();
+            if (YY.isError()) return YY.asError().forward();
+            if (VY.aborted) return YQ(iY), QQ();
+            uY = await LY(VY), MY = null, !uY.isError() || VY.aborted || sY && !mY() || (MY = await OY.g.afterJoinFailed(CY.endpoint, uY.asError().debugResult, NY()))
           }
-          if (mp.isError() && "retry" === Ep && !ap.aborted && Wp.f.takeAutoRetry()) {
-            if (!await Wp.f.waitToRetry(ap)) return go();
-            console.log("Joining through Cloudflare again"), lp.matchmadeAgain = !0;
-            const pp = await Up();
-            if (ap.aborted) return go();
-            if (pp.isError()) return Wp.f.afterAutoRetryFailed(null), mp.asError().forward();
-            if (mp = await Sp(ap), mp.isError() && !ap.aborted) {
-              const pp = mp.asError().debugResult;
-              await Wp.f.afterJoinFailed(jp.endpoint, pp, null), Wp.f.afterAutoRetryFailed(pp)
-            } else if (!mp.isError()) {
-              var hp;
-              Wp.f.afterAutoRetryJoined(null !== (hp = Hp()) && void 0 !== hp ? hp : 0)
+          if (uY.isError() && "retry" === MY && !VY.aborted && OY.g.takeAutoRetry()) {
+            if (!await OY.g.waitToRetry(VY)) return QQ();
+            console.log("Joining through Cloudflare again"), ZY.matchmadeAgain = !0;
+            const YY = await KY();
+            if (VY.aborted) return QQ();
+            if (YY.isError()) return OY.g.afterAutoRetryFailed(null), uY.asError().forward();
+            if (uY = await LY(VY), uY.isError() && !VY.aborted) {
+              const YY = uY.asError().debugResult;
+              await OY.g.afterJoinFailed(CY.endpoint, YY, null), OY.g.afterAutoRetryFailed(YY)
+            } else if (!uY.isError()) {
+              var aY;
+              OY.g.afterAutoRetryJoined(null !== (aY = NY()) && void 0 !== aY ? aY : 0)
             }
           }
-          return mp.isError() ? (!0 === mp.asError().debugResult.Qo && ap.aborted && oo(Xp), mp.asError().forward()) : (Wp.f.afterJoined(jp.endpoint), Fp.e.Zl("joinedGame", {
-            gameNameWithVariation: jp.gameNameWithVariation,
-            lobbyName: jp.lobbyName
-          }), (0, kp.Z)(), (0, Gp.f)(), Zp.b.value({
-            gameNameWithVariation: jp.gameNameWithVariation,
-            lobbyName: jp.lobbyName
+          return uY.isError() ? (!0 === uY.asError().debugResult.iQ && VY.aborted && YQ(iY), uY.asError().forward()) : (OY.g.afterJoined(CY.endpoint), PY.n.Rp("joinedGame", {
+            gameNameWithVariation: CY.gameNameWithVariation,
+            lobbyName: CY.lobbyName
+          }), (0, dY.bb)(), (0, tY.f)(), lY.d.value({
+            gameNameWithVariation: CY.gameNameWithVariation,
+            lobbyName: CY.lobbyName
           }))
         }
-      }(pp);
+      }(YY);
       return function() {
-        for (var pp = arguments.length, gp = new Array(pp), Zp = 0; Zp < pp; Zp++) gp[Zp] = arguments[Zp];
-        const [Tp, , zp, , Op, Dp] = gp, ap = {
+        for (var YY = arguments.length, bY = new Array(YY), lY = 0; lY < YY; lY++) bY[lY] = arguments[lY];
+        const [HY, , vY, , qY, BY] = bY, VY = {
           loadStartMarked: !1,
           matchmadeAgain: !1,
-          serverWait: new Yp.d(Op, (pp => {
-            Fp.e.Zl("waitingForServer", pp)
+          serverWait: new IY.b(qY, (YY => {
+            PY.n.Rp("waitingForServer", YY)
           }))
         };
-        return po((pp => op({
-          retrying: pp,
-          state: ap
-        }, ...gp)), {
-          direct: !(0, dp.G)(zp),
-          quickPlay: (0, dp.G)(Tp),
-          updateRejoin: Dp,
-          review: (0, Mp.j)(),
-          matchmadeAgain: () => ap.matchmadeAgain
-        }, Op)
+        return kY((YY => QY({
+          retrying: YY,
+          state: VY
+        }, ...bY)), {
+          direct: !(0, DY.E)(vY),
+          quickPlay: (0, DY.E)(HY),
+          updateRejoin: BY,
+          review: (0, gY.l)(),
+          matchmadeAgain: () => VY.matchmadeAgain
+        }, qY)
       }
-    }((async function(pp, op) {
+    }((async function(YY, QY) {
       let {
-        place: gp,
-        userContext: zp,
-        direct: Op,
-        matchedAt: Dp,
-        rematch: ap
-      } = pp;
-      const Bp = Op ? 1 / 0 : Dp;
-      let Ip;
+        place: bY,
+        userContext: vY,
+        direct: qY,
+        matchedAt: BY,
+        rematch: VY
+      } = YY;
+      const yY = qY ? 1 / 0 : BY;
+      let pY;
       try {
-        Ip = await (0, Ro.loadWasmPlay)()
-      } catch (lp) {
-        return console.error("The wasm client did not load:", lp), (0, Mp.o)({
+        pY = await (0, AQ.loadWasmPlay)()
+      } catch (ZY) {
+        return console.error("The wasm client did not load:", ZY), (0, gY.r)({
           websocketUrl: null
-        }), Zp.b.errorWithCode(String(lp), Tp.o.CONNECT_TO_GAME_SERVER, {
-          error: lp,
-          severity: op.aborted ? "low" : "medium",
-          Qo: op.aborted
+        }), lY.d.errorWithCode(String(ZY), HY.l.CONNECT_TO_GAME_SERVER, {
+          error: ZY,
+          severity: QY.aborted ? "low" : "medium",
+          iQ: QY.aborted
         })
       }
-      return Ip.playWasmGame({
-        userContext: zp,
-        place: gp,
-        matchedAt: Bp,
-        rematch: ap
-      }, op)
+      return pY.playWasmGame({
+        userContext: vY,
+        place: bY,
+        matchedAt: yY,
+        rematch: VY
+      }, QY)
     }));
 
-    function uo() {
-      return (0, Ro.loadWasmPlay)().catch((() => {})), Ho(...arguments)
+    function UQ() {
+      return (0, AQ.loadWasmPlay)().catch((() => {})), EQ(...arguments)
     }
   },
-  9088: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Ip,
-      f: () => jp
+  9263: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => pY,
+      g: () => CY
     });
-    var Zp = gp(9096),
-      Tp = gp(33),
-      zp = gp(848),
-      Op = gp(1549),
-      Dp = gp(2478),
-      ap = gp(9091),
-      Bp = gp(2425);
-    const Ip = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      lp = "gameServerRoute";
-    async function bp(pp) {
-      if (!pp.ok) {
-        const op = await pp.text().catch((() => ""));
-        return 403 === pp.status && op === Zp.c ? "ipv6Refused" : "other"
+    var lY = bY(9274),
+      HY = bY(29),
+      vY = bY(802),
+      qY = bY(1538),
+      BY = bY(2421),
+      VY = bY(9267),
+      yY = bY(2371);
+    const pY = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
+      ZY = "gameServerRoute";
+    async function fY(YY) {
+      if (!YY.ok) {
+        const QY = await YY.text().catch((() => ""));
+        return 403 === YY.status && QY === lY.c ? "ipv6Refused" : "other"
       }
-      const op = await pp.json().catch((() => null));
-      return "object" === typeof op && null !== op && Number.isFinite(op.version) ? "ours" : "other"
+      const QY = await YY.json().catch((() => null));
+      return "object" === typeof QY && null !== QY && Number.isFinite(QY.version) ? "ours" : "other"
     }
-    const jp = new class {
-      constructor(pp) {
-        this.deps = pp, this.autoRetriesLeft = 1, this.aliasFailedAt = null
+    const CY = new class {
+      constructor(YY) {
+        this.deps = YY, this.autoRetriesLeft = 1, this.aliasFailedAt = null
       }
-      hostFor(pp) {
-        return (0, Zp.m)(pp) && this.holdsAlias() ? (0, Zp.e)(pp) : pp
+      hostFor(YY) {
+        return (0, lY.m)(YY) && this.holdsAlias() ? (0, lY.f)(YY) : YY
       }
-      async afterJoinFailed(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async afterJoinFailed(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         if (!this.deps.enabled) return null;
-        const Tp = new URL(pp).hostname;
-        return (0, Zp.j)(Tp) ? await this.afterAliasJoinFailed(Tp, op, gp) : void 0 !== op.gameServerUnreachable && this.checksJoinsTo(Tp) && this.settle(await this.check(Tp)) ? "reroute" : null
+        const HY = new URL(YY).hostname;
+        return (0, lY.j)(HY) ? await this.afterAliasJoinFailed(HY, QY, bY) : void 0 !== QY.gameServerUnreachable && this.checksJoinsTo(HY) && this.settle(await this.check(HY)) ? "reroute" : null
       }
       holdsAlias() {
         return this.deps.enabled && "cloudflare" === this.heldRoute()
@@ -711,352 +712,352 @@ export const modules = {
       takeAutoRetry() {
         return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
       }
-      async waitToRetry(pp) {
-        const op = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(op, pp).then((() => !0), (() => !1))
+      async waitToRetry(YY) {
+        const QY = 1e3 + 2e3 * this.deps.random();
+        return await this.deps.sleep(QY, YY).then((() => !0), (() => !1))
       }
-      afterAutoRetryJoined(pp) {
-        this.deps.enabled && this.deps.bl("game_server_route", "cf_retry_joined", pp)
+      afterAutoRetryJoined(YY) {
+        this.deps.enabled && this.deps.HZ("game_server_route", "cf_retry_joined", YY)
       }
-      afterAutoRetryFailed(pp) {
+      afterAutoRetryFailed(YY) {
         if (!this.deps.enabled) return;
-        if (null === pp) return void this.deps.bl("game_server_route", "cf_retry_failed:matchmake", 0);
+        if (null === YY) return void this.deps.HZ("game_server_route", "cf_retry_failed:matchmake", 0);
         const {
-          joinFailure: op
-        } = pp;
-        void 0 === op ? this.deps.bl("game_server_route", "cf_retry_failed:other", 0) : "refused" === op.at ? this.deps.bl("game_server_route", "cf_retry_failed:refused", op.code) : this.deps.bl("game_server_route", `cf_retry_failed:${op.at}`, op.code)
+          joinFailure: QY
+        } = YY;
+        void 0 === QY ? this.deps.HZ("game_server_route", "cf_retry_failed:other", 0) : "refused" === QY.at ? this.deps.HZ("game_server_route", "cf_retry_failed:refused", QY.code) : this.deps.HZ("game_server_route", `cf_retry_failed:${QY.at}`, QY.code)
       }
-      afterMatchmade(pp) {
+      afterMatchmade(YY) {
         if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const op = (0, Zp.j)(new URL(pp).hostname);
-        this.deps.bl("game_server_route", op ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
+        const QY = (0, lY.j)(new URL(YY).hostname);
+        this.deps.HZ("game_server_route", QY ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
       }
-      async checkStalledJoin(pp, op, gp) {
-        const Zp = new URL(pp).hostname;
-        if (!this.deps.enabled || !this.checksJoinsTo(Zp) || !await this.deps.seatLegs.whenSlow(op)) return null;
-        const Tp = this.deps.seatLegs.answered,
-          zp = await this.check(Zp);
-        return gp() ? this.settle(zp) ? "blocked" : "reported" : "blocked" !== zp.outcome || op.aborted || this.deps.seatLegs.answered !== Tp ? null : (this.settle(zp), "blocked")
+      async checkStalledJoin(YY, QY, bY) {
+        const lY = new URL(YY).hostname;
+        if (!this.deps.enabled || !this.checksJoinsTo(lY) || !await this.deps.seatLegs.whenSlow(QY)) return null;
+        const HY = this.deps.seatLegs.answered,
+          vY = await this.check(lY);
+        return bY() ? this.settle(vY) ? "blocked" : "reported" : "blocked" !== vY.outcome || QY.aborted || this.deps.seatLegs.answered !== HY ? null : (this.settle(vY), "blocked")
       }
-      afterAliasJoinLeft(pp) {
-        this.deps.enabled && this.deps.bl("game_server_route", "cf_join_left", pp)
+      afterAliasJoinLeft(YY) {
+        this.deps.enabled && this.deps.HZ("game_server_route", "cf_join_left", YY)
       }
-      afterJoined(pp) {
+      afterJoined(YY) {
         if (!this.deps.enabled) return;
         this.aliasFailedAt = null;
-        const op = new URL(pp).hostname,
-          gp = (0, Zp.j)(op);
-        if (gp) this.deps.bl("game_server_route", "cf_join", 0);
-        else if (!(0, Zp.m)(op) || this.deps.random() >= .01) return;
-        const Tp = gp ? (0, Zp.f)(op) : op;
+        const QY = new URL(YY).hostname,
+          bY = (0, lY.j)(QY);
+        if (bY) this.deps.HZ("game_server_route", "cf_join", 0);
+        else if (!(0, lY.m)(QY) || this.deps.random() >= .01) return;
+        const HY = bY ? (0, lY.i)(QY) : QY;
         this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(Tp, "direct", "direct_failed"), await this.reportRtt((0, Zp.e)(Tp), "cf", "cf_failed")
+          await this.reportRtt(HY, "direct", "direct_failed"), await this.reportRtt((0, lY.f)(HY), "cf", "cf_failed")
         }))
       }
-      async afterAliasJoinFailed(pp, op, gp) {
-        var Zp;
+      async afterAliasJoinFailed(YY, QY, bY) {
+        var lY;
         let {
-          gameServerUnreachable: Tp,
-          joinFailure: zp
-        } = op;
-        return void 0 === zp ? null : "refused" === zp.at ? (this.deps.bl("game_server_route", "cf_join_refused", zp.code), null) : (this.deps.bl("game_server_route", `cf_join_failed:${zp.at}`, zp.code), null !== gp && this.deps.bl("game_server_route", "cf_failed_since_route", gp), this.aliasFailedAt = this.deps.now(), void 0 === Tp ? null : "cloudflare" === (null === (Zp = this.stored()) || void 0 === Zp ? void 0 : Zp.route) && "ours" === (await this.probeHost(pp)).answer ? "cloudflare" === this.heldRoute() && Ip.has(zp.at) ? "retry" : null : (this.store({
+          gameServerUnreachable: HY,
+          joinFailure: vY
+        } = QY;
+        return void 0 === vY ? null : "refused" === vY.at ? (this.deps.HZ("game_server_route", "cf_join_refused", vY.code), null) : (this.deps.HZ("game_server_route", `cf_join_failed:${vY.at}`, vY.code), null !== bY && this.deps.HZ("game_server_route", "cf_failed_since_route", bY), this.aliasFailedAt = this.deps.now(), void 0 === HY ? null : "cloudflare" === (null === (lY = this.stored()) || void 0 === lY ? void 0 : lY.route) && "ours" === (await this.probeHost(YY)).answer ? "cloudflare" === this.heldRoute() && pY.has(vY.at) ? "retry" : null : (this.store({
           route: "direct",
           until: this.deps.now() + 36e5
         }), null))
       }
-      checksJoinsTo(pp) {
-        return (0, Zp.m)(pp) && "direct" !== this.heldRoute()
+      checksJoinsTo(YY) {
+        return (0, lY.m)(YY) && "direct" !== this.heldRoute()
       }
-      settle(pp) {
+      settle(YY) {
         let {
-          outcome: op,
-          cfMs: gp
-        } = pp;
-        return this.deps.bl("game_server_route", op, gp), "blocked" === op && (this.store({
+          outcome: QY,
+          cfMs: bY
+        } = YY;
+        return this.deps.HZ("game_server_route", QY, bY), "blocked" === QY && (this.store({
           route: "cloudflare",
           until: this.deps.now() + 1728e5
         }), !0)
       }
-      async check(pp) {
-        const op = this.probeHost((0, Zp.e)(pp));
-        if ("none" !== (await this.probeHost(pp)).answer) return {
+      async check(YY) {
+        const QY = this.probeHost((0, lY.f)(YY));
+        if ("none" !== (await this.probeHost(YY)).answer) return {
           outcome: "direct_reachable",
           cfMs: 0
         };
         const {
-          answer: gp,
-          ms: Tp
-        } = await op;
-        return "ours" !== gp && "ipv6Refused" !== gp ? {
+          answer: bY,
+          ms: HY
+        } = await QY;
+        return "ours" !== bY && "ipv6Refused" !== bY ? {
           outcome: "cf_unreachable",
           cfMs: 0
-        } : "none" !== (await this.probeHost(pp)).answer ? {
+        } : "none" !== (await this.probeHost(YY)).answer ? {
           outcome: "direct_reachable",
-          cfMs: Tp
+          cfMs: HY
         } : {
-          outcome: "ipv6Refused" === gp ? "blocked_ipv6" : "blocked",
-          cfMs: Tp
+          outcome: "ipv6Refused" === bY ? "blocked_ipv6" : "blocked",
+          cfMs: HY
         }
       }
-      async reportRtt(pp, op, gp) {
-        const Zp = "ours" === (await this.probeHost(pp)).answer ? await this.probeHost(pp) : null;
-        "ours" === (null === Zp || void 0 === Zp ? void 0 : Zp.answer) ? this.deps.bl("game_server_rtt", op, Zp.ms): this.deps.bl("game_server_rtt", gp, 0)
+      async reportRtt(YY, QY, bY) {
+        const lY = "ours" === (await this.probeHost(YY)).answer ? await this.probeHost(YY) : null;
+        "ours" === (null === lY || void 0 === lY ? void 0 : lY.answer) ? this.deps.HZ("game_server_rtt", QY, lY.ms): this.deps.HZ("game_server_rtt", bY, 0)
       }
-      probeHost(pp) {
-        return this.deps.probe(`https://${pp}/version`, 8e3)
+      probeHost(YY) {
+        return this.deps.probe(`https://${YY}/version`, 8e3)
       }
       stored() {
-        return function(pp) {
-          if ("object" !== typeof pp || null === pp) return null;
+        return function(YY) {
+          if ("object" !== typeof YY || null === YY) return null;
           const {
-            route: op,
-            until: gp
-          } = pp;
-          return "cloudflare" !== op && "direct" !== op || "number" !== typeof gp ? null : {
-            route: op,
-            until: gp
+            route: QY,
+            until: bY
+          } = YY;
+          return "cloudflare" !== QY && "direct" !== QY || "number" !== typeof bY ? null : {
+            route: QY,
+            until: bY
           }
-        }(this.deps.storage.getItem(lp))
+        }(this.deps.storage.getItem(ZY))
       }
       heldRoute() {
-        const pp = this.stored();
-        return null !== pp && pp.until > this.deps.now() ? pp.route : null
+        const YY = this.stored();
+        return null !== YY && YY.until > this.deps.now() ? YY.route : null
       }
-      store(pp) {
-        this.deps.storage.setItem(lp, pp)
+      store(YY) {
+        this.deps.storage.setItem(ZY, YY)
       }
     }({
-      storage: Tp.j,
-      probe: async function(pp, op) {
-        const gp = performance.now(),
-          Zp = await (0, Op.p)(pp, {
+      storage: HY.k,
+      probe: async function(YY, QY) {
+        const bY = performance.now(),
+          lY = await (0, qY.m)(YY, {
             cache: "no-store"
-          }, op, (async pp => {
-            const op = Math.round(performance.now() - gp);
+          }, QY, (async YY => {
+            const QY = Math.round(performance.now() - bY);
             return {
-              answer: await bp(pp),
-              ms: op
+              answer: await fY(YY),
+              ms: QY
             }
           }));
-        return null !== Zp && void 0 !== Zp ? Zp : {
+        return null !== lY && void 0 !== lY ? lY : {
           answer: "none",
           ms: 0
         }
       },
-      bl: Bp.F,
-      enabled: !(0, zp.isDiscordClient)(),
+      HZ: yY.I,
+      enabled: !(0, vY.isDiscordClient)(),
       now: Date.now,
       random: Math.random,
-      delay: pp => new Promise((op => {
-        setTimeout(op, pp)
+      delay: YY => new Promise((QY => {
+        setTimeout(QY, YY)
       })),
-      sleep: Dp.d,
-      seatLegs: ap.h
+      sleep: BY.b,
+      seatLegs: VY.e
     })
   },
-  41241: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => bp,
-      e: () => Ip,
-      f: () => jp,
-      h: () => lp
+  41448: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => fY,
+      e: () => pY,
+      i: () => CY,
+      m: () => ZY
     });
-    var Zp = gp(441),
-      Tp = gp(1184),
-      zp = gp(1274),
-      Op = gp(33);
-    const Dp = {
+    var lY = bY(446),
+      HY = bY(1171),
+      vY = bY(1271),
+      qY = bY(29);
+    const BY = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      ap = "playSessionGameNameWithVariation",
-      Bp = "wasMatchmakePlayer";
+      VY = "playSessionGameNameWithVariation",
+      yY = "wasMatchmakePlayer";
 
-    function Ip() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      (0, zp.h)(pp, Dp)
+    function pY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
+      (0, vY.i)(YY, BY)
     }
 
-    function lp() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).setItem(Bp, !0)
+    function ZY() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).setItem(yY, !0)
     }
 
-    function bp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n;
-      return (0, zp.b)(pp, Dp)
+    function fY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m;
+      return (0, vY.d)(YY, BY)
     }
 
-    function jp(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Op.n;
-      const gp = (0, zp.b)(op, Dp),
-        Ip = function(pp) {
-          const op = pp.getItem(ap);
-          return "string" !== typeof op ? null : op
-        }(op),
-        lp = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).getItem(Bp)
-        }(op);
-      let bp;
-      return bp = null !== gp && null !== Ip && (0, zp.e)(op, Dp) && function(pp, op, gp) {
-          const Tp = (0, Zp.Ob)(pp),
-            zp = (0, Zp.Ob)(op),
-            Op = (0, Zp.Lb)(pp),
-            Dp = (0, Zp.Lb)(op);
-          return !(Tp !== zp || !gp) || Tp === zp && Op === Dp
-        }(Ip, pp, lp) ? gp : (0, Tp.g)(), (0, zp.l)(op, Dp, bp), op.setItem(ap, pp),
+    function CY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qY.m;
+      const bY = (0, vY.d)(QY, BY),
+        pY = function(YY) {
+          const QY = YY.getItem(VY);
+          return "string" !== typeof QY ? null : QY
+        }(QY),
+        ZY = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).getItem(yY)
+        }(QY);
+      let fY;
+      return fY = null !== bY && null !== pY && (0, vY.g)(QY, BY) && function(YY, QY, bY) {
+          const HY = (0, lY.Wb)(YY),
+            vY = (0, lY.Wb)(QY),
+            qY = (0, lY.Pb)(YY),
+            BY = (0, lY.Pb)(QY);
+          return !(HY !== vY || !bY) || HY === vY && qY === BY
+        }(pY, YY, ZY) ? bY : (0, HY.f)(), (0, vY.k)(QY, BY, fY), QY.setItem(VY, YY),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op.n).removeItem(Bp)
-        }(op), bp
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY.m).removeItem(yY)
+        }(QY), fY
     }
   },
-  41232: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Fp,
-      f: () => Ap
+  41439: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => PY,
+      g: () => rY
     });
-    var Zp = gp(792),
-      Tp = gp(133),
-      zp = gp(1077),
-      Op = gp(784),
-      Dp = gp(3917),
-      ap = gp(441),
-      Bp = gp(798),
-      Ip = gp(2453),
-      lp = gp(1689),
-      bp = gp(6639),
-      jp = gp(106),
-      qp = gp(848),
-      Cp = gp(2348),
-      ip = gp(828),
-      Up = gp(41241),
-      rp = gp(33),
-      dp = gp(1265),
-      Vp = gp(2160),
-      vp = gp(1086),
-      Sp = gp(40831),
-      Rp = gp(1817);
+    var lY = bY(753),
+      HY = bY(139),
+      vY = bY(1048),
+      qY = bY(745),
+      BY = bY(3833),
+      VY = bY(446),
+      yY = bY(760),
+      pY = bY(2393),
+      ZY = bY(1649),
+      fY = bY(6655),
+      CY = bY(105),
+      oY = bY(802),
+      FY = bY(2297),
+      xY = bY(781),
+      KY = bY(41448),
+      eY = bY(29),
+      DY = bY(1263),
+      GY = bY(2113),
+      AY = bY(1052),
+      LY = bY(41041),
+      mY = bY(1765);
 
-    function Fp() {
-      var pp, op;
-      return [...null !== (pp = navigator.languages) && void 0 !== pp ? pp : [null !== (op = navigator.language) && void 0 !== op ? op : "none"], "En-GB"]
+    function PY() {
+      var YY, QY;
+      return [...null !== (YY = navigator.languages) && void 0 !== YY ? YY : [null !== (QY = navigator.language) && void 0 !== QY ? QY : "none"], "En-GB"]
     }
 
-    function Ap(pp, op, gp, Ap, yp) {
-      const sp = (0, Zp.l)(op) ? (0, Zp.t)(op) : null,
-        Jp = pp.isLoggedIn() && void 0 !== (0, Tp.b)(zp.n, qp.siteUsed) ? (0, vp.h)() : null,
+    function rY(YY, QY, bY, rY, jY) {
+      const cY = (0, lY.m)(QY) ? (0, lY.x)(QY) : null,
+        hY = YY.isLoggedIn() && void 0 !== (0, HY.e)(vY.n, oY.siteUsed) ? (0, AY.f)() : null,
         {
-          review: Lp
-        } = (0, Rp.b)(),
-        kp = {
-          cookies: (0, Cp.getAllCookiesForGameNameWithVariation)(op),
-          isMobile: (0, jp.isMobile)(),
-          isUsingCustomGameTexturePack: null !== sp && yp(sp),
+          review: wY
+        } = (0, mY.e)(),
+        dY = {
+          cookies: (0, FY.getAllCookiesForGameNameWithVariation)(QY),
+          isMobile: (0, CY.isMobile)(),
+          isUsingCustomGameTexturePack: null !== cY && jY(cY),
           generalCookies: {
-            joinDiscord: !!rp.j.getItem("DiscordPressed"),
-            newGo: bp.d,
-            ...(0, Vp.f)(pp.getMetricsCookies()),
-            trafficCode: Ap,
-            compliance: jp.compliance
+            joinDiscord: !!eY.k.getItem("DiscordPressed"),
+            newGo: fY.c,
+            ...(0, GY.g)(YY.getMetricsCookies()),
+            trafficCode: rY,
+            compliance: CY.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, jp.getBrowserName)(),
-            version: (0, jp.getBrowserVersion)(),
+            name: (0, CY.getBrowserName)(),
+            version: (0, CY.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, jp.getPlatformType)(),
-            deviceType: (0, ip.e)()
+            platformType: (0, CY.getPlatformType)(),
+            deviceType: (0, xY.c)()
           },
-          isLoggedIn: pp.isLoggedIn(),
-          lobbyName: gp,
-          languages: Fp(),
-          version: Op.e,
-          siteUsed: qp.siteUsed,
-          subsiteUsed: qp.subsiteUsed,
-          playSessionId: (0, Up.f)(op),
-          visitSessionId: (0, dp.getVisitSessionId)(),
-          clientReason: Ip.l.reason,
-          budgetBasis: (0, Sp.j)(),
-          utcOffsetMinutes: (0, Dp.h)(),
-          ...null !== lp.m && {
-            diagClaim: lp.m.claimId
+          isLoggedIn: YY.isLoggedIn(),
+          lobbyName: bY,
+          languages: PY(),
+          version: qY.e,
+          siteUsed: oY.siteUsed,
+          subsiteUsed: oY.subsiteUsed,
+          playSessionId: (0, KY.i)(QY),
+          visitSessionId: (0, DY.getVisitSessionId)(),
+          clientReason: pY.p.reason,
+          budgetBasis: (0, LY.j)(),
+          utcOffsetMinutes: (0, BY.j)(),
+          ...null !== ZY.n && {
+            diagClaim: ZY.n.claimId
           },
-          ...null !== Jp && {
-            webGpuLoss: Jp
+          ...null !== hY && {
+            webGpuLoss: hY
           },
-          ...null !== Lp && {
-            review: Lp
+          ...null !== wY && {
+            review: wY
           }
         };
-      return null !== sp && (0, ap.Kc)(sp) ? (kp.lobbyName = (0, Zp.h)(sp, (0, Zp.s)(op), gp), {
-        roomName: `classic_${Bp.c}`,
-        joinOptions: kp
+      return null !== cY && (0, VY.Mc)(cY) ? (dY.lobbyName = (0, lY.i)(cY, (0, lY.w)(QY), bY), {
+        roomName: `classic_${yY.h}`,
+        joinOptions: dY
       }) : {
-        roomName: op,
-        joinOptions: kp
+        roomName: QY,
+        joinOptions: dY
       }
     }
   },
-  41265: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp
+  41481: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    var Zp = gp(1682);
+    var lY = bY(1644);
 
-    function Tp(pp) {
-      const op = Math.round(performance.now());
-      if ("finish" === pp.step) {
+    function HY(YY) {
+      const QY = Math.round(performance.now());
+      if ("finish" === YY.step) {
         const {
-          tookMs: gp,
-          ...Tp
-        } = pp;
-        (0, Zp.logClientMeasurement)("wasm_load_ahead", {
-          ms: op,
-          took: Math.round(gp)
-        }, Tp)
-      } else(0, Zp.logClientMeasurement)("wasm_load_ahead", {
-        ms: op
-      }, pp)
+          tookMs: bY,
+          ...HY
+        } = YY;
+        (0, lY.logClientMeasurement)("wasm_load_ahead", {
+          ms: QY,
+          took: Math.round(bY)
+        }, HY)
+      } else(0, lY.logClientMeasurement)("wasm_load_ahead", {
+        ms: QY
+      }, YY)
     }
   },
-  9096: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => ap,
-      e: () => Tp,
-      f: () => zp,
-      j: () => Op,
-      m: () => Dp
+  9274: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      f: () => HY,
+      i: () => vY,
+      j: () => qY,
+      m: () => BY
     });
-    const Zp = "cf-";
+    const lY = "cf-";
 
-    function Tp(pp) {
-      return `${Zp}${pp}`
+    function HY(YY) {
+      return `${lY}${YY}`
     }
 
-    function zp(pp) {
-      return pp.slice(Zp.length)
+    function vY(YY) {
+      return YY.slice(lY.length)
     }
 
-    function Op(pp) {
-      return pp.startsWith(Tp("game-server-"))
+    function qY(YY) {
+      return YY.startsWith(HY("game-server-"))
     }
 
-    function Dp(pp) {
-      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(pp)
+    function BY(YY) {
+      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(YY)
     }
-    const ap = "ipv6_unsupported"
+    const VY = "ipv6_unsupported"
   },
-  41252: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Tp
+  41468: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY
     });
-    var Zp = gp(129);
+    var lY = bY(131);
 
-    function Tp(pp) {
-      var op, gp;
-      return null !== (op = null === (gp = (0, Zp.o)(pp)) || void 0 === gp ? void 0 : gp.defaultListedVariation) && void 0 !== op ? op : pp
+    function HY(YY) {
+      var QY, bY;
+      return null !== (QY = null === (bY = (0, lY.o)(YY)) || void 0 === bY ? void 0 : bY.defaultListedVariation) && void 0 !== QY ? QY : YY
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

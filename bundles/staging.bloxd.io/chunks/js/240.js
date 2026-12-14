@@ -1,21 +1,21 @@
 export const id = 240;
 export const ids = [240];
 export const modules = {
-  12314: (pp, op, gp) => {
-    gp.r(op);
-    var Zp = gp(7501),
-      Tp = gp(12316),
-      zp = gp(12324),
-      Op = gp(2271);
-    let Dp = null;
-    (0, Op.e)((pp => {
-      Dp ??= new Zp.Howl({
-        src: [...(0, zp.u)("uiClick").src]
+  12503: (YY, QY, bY) => {
+    bY.r(QY);
+    var lY = bY(7544),
+      HY = bY(12510),
+      vY = bY(12515),
+      qY = bY(2205);
+    let BY = null;
+    (0, qY.b)((YY => {
+      BY ??= new lY.Howl({
+        src: [...(0, vY.s)("uiClick").src]
       });
-      const op = Dp.play(Tp.e);
-      (0, Tp.h)(Dp, .5 * pp, op)
+      const QY = BY.play(HY.c);
+      (0, HY.d)(BY, .5 * YY, QY)
     }))
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

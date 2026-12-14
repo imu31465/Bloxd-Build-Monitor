@@ -1,12 +1,12 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  38460: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp
+  38588: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY
     });
-    const Zp = 10
+    const lY = 10
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

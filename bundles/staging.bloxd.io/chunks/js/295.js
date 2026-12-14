@@ -1,114 +1,114 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  43186: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op,
-      f: () => zp
+  43435: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => qY,
+      d: () => vY
     });
-    var Zp = gp(2994),
-      Tp = gp(792);
+    var lY = bY(2900),
+      HY = bY(753);
 
-    function zp(pp, op) {
-      return null !== pp.gameSource && (0, Zp.m)(op, pp.gameSource)
+    function vY(YY, QY) {
+      return null !== YY.gameSource && (0, lY.m)(QY, YY.gameSource)
     }
 
-    function Op(pp, op) {
-      if (null === pp.gameSource || "" === pp.gameSource || null === op) return !0;
-      const gp = (0, Tp.l)(op) ? (0, Tp.t)(op) : null;
-      return null !== gp && zp(pp, gp)
+    function qY(YY, QY) {
+      if (null === YY.gameSource || "" === YY.gameSource || null === QY) return !0;
+      const bY = (0, HY.m)(QY) ? (0, HY.x)(QY) : null;
+      return null !== bY && vY(YY, bY)
     }
   },
-  43129: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp
+  43377: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY
     });
-    var Zp = gp(767),
-      Tp = gp(43132),
-      zp = gp(40992);
-    async function Op(pp) {
-      const op = await (0, Tp.h)({
-        Helmet: gp(43141),
-        Chestplate: gp(43143),
-        Gauntlets: gp(43152),
-        Leggings: gp(43161),
-        Boots: gp(43169)
-      } [Zp.d[pp]]);
+    var lY = bY(722),
+      HY = bY(43383),
+      vY = bY(41200);
+    async function qY(YY) {
+      const QY = await (0, HY.e)({
+        Helmet: bY(43392),
+        Chestplate: bY(43394),
+        Gauntlets: bY(43399),
+        Leggings: bY(43404),
+        Boots: bY(43413)
+      } [lY.b[YY]]);
       try {
-        return (0, zp.q)(op)
+        return (0, vY.o)(QY)
       } finally {
-        op.close()
+        QY.close()
       }
     }
-    const Dp = new class {
+    const BY = new class {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op,
-          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp.m;
-        this.decode = pp, this.register = op, this.decoded = new Map
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : qY,
+          QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HY.l;
+        this.decode = YY, this.register = QY, this.decoded = new Map
       }
       warm() {
-        for (let pp = 0; pp < Zp.d.length; pp++) this.part(pp).catch((op => {
-          console.warn(`The grayscale armour ${Zp.d[pp]} image didn't decode ahead of use`, op)
+        for (let YY = 0; YY < lY.b.length; YY++) this.part(YY).catch((QY => {
+          console.warn(`The grayscale armour ${lY.b[YY]} image didn't decode ahead of use`, QY)
         }))
       }
-      async load(pp, op) {
+      async load(YY, QY) {
         const {
-          width: gp,
-          height: zp,
-          pixels: Op
-        } = await this.part(pp), Dp = new ImageData(function(pp, op) {
-          const gp = new Uint8ClampedArray(pp.length);
-          for (let Zp = 0; Zp < pp.length; Zp += 4) gp[Zp] = Math.round(pp[Zp] * op[0] / 255), gp[Zp + 1] = Math.round(pp[Zp + 1] * op[1] / 255), gp[Zp + 2] = Math.round(pp[Zp + 2] * op[2] / 255), gp[Zp + 3] = pp[Zp + 3];
-          return gp
-        }(Op, function(pp) {
-          return [pp >>> 16 & 255, pp >>> 8 & 255, 255 & pp]
-        }(op)), gp, zp);
-        let ap;
+          width: bY,
+          height: vY,
+          pixels: qY
+        } = await this.part(YY), BY = new ImageData(function(YY, QY) {
+          const bY = new Uint8ClampedArray(YY.length);
+          for (let lY = 0; lY < YY.length; lY += 4) bY[lY] = Math.round(YY[lY] * QY[0] / 255), bY[lY + 1] = Math.round(YY[lY + 1] * QY[1] / 255), bY[lY + 2] = Math.round(YY[lY + 2] * QY[2] / 255), bY[lY + 3] = YY[lY + 3];
+          return bY
+        }(qY, function(YY) {
+          return [YY >>> 16 & 255, YY >>> 8 & 255, 255 & YY]
+        }(QY)), bY, vY);
+        let VY;
         try {
-          ap = await createImageBitmap(Dp, {
+          VY = await createImageBitmap(BY, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (Bp) {
-          throw new Tp.d("decode", `grayscale armour ${Zp.d[pp]}`, {
-            cause: Bp
+        } catch (yY) {
+          throw new HY.b("decode", `grayscale armour ${lY.b[YY]}`, {
+            cause: yY
           })
         }
         return {
-          id: this.register(ap),
-          width: gp,
-          height: zp
+          id: this.register(VY),
+          width: bY,
+          height: vY
         }
       }
-      part(pp) {
-        const op = this.decoded.get(pp);
-        if (void 0 !== op) return op;
-        const gp = this.decode(pp).catch((op => {
-          throw this.decoded.delete(pp), op instanceof Tp.d ? op : new Tp.d("decode", `grayscale armour ${Zp.d[pp]}`, {
-            cause: op
+      part(YY) {
+        const QY = this.decoded.get(YY);
+        if (void 0 !== QY) return QY;
+        const bY = this.decode(YY).catch((QY => {
+          throw this.decoded.delete(YY), QY instanceof HY.b ? QY : new HY.b("decode", `grayscale armour ${lY.b[YY]}`, {
+            cause: QY
           })
         }));
-        return this.decoded.set(pp, gp), gp
+        return this.decoded.set(YY, bY), bY
       }
     }
   },
-  43120: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      g: () => Up,
-      h: () => lp,
-      j: () => bp,
-      n: () => ip
+  43372: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => BY,
+      h: () => KY,
+      i: () => ZY,
+      j: () => fY,
+      n: () => xY
     });
-    var Zp = gp(40980),
-      Tp = gp(40976),
-      zp = gp(43129),
-      Op = gp(43132);
-    const Dp = 396,
-      ap = 1,
-      Bp = 2,
-      Ip = 3,
-      lp = {
+    var lY = bY(41190),
+      HY = bY(41185),
+      vY = bY(43377),
+      qY = bY(43383);
+    const BY = 396,
+      VY = 1,
+      yY = 2,
+      pY = 3,
+      ZY = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -119,42 +119,42 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      bp = {
+      fY = {
         File: 0,
         Item: 1
       },
-      jp = 0,
-      qp = 1,
-      Cp = 2;
+      CY = 0,
+      oY = 1,
+      FY = 2;
 
-    function ip(pp) {
-      const op = (0, Zp.p)();
-      op.catch((() => {}));
-      let Tp = null;
+    function xY(YY) {
+      const QY = (0, lY.n)();
+      QY.catch((() => {}));
+      let HY = null;
       return {
-        glbUrl: pp,
-        lifeformAtlasUrl: async pp => (await op).lifeformAtlasUrl(pp),
-        armourAtlasUrl: async () => (await gp.e(10).then((() => gp(38640)))).armourAtlasUrl,
-        capeUrl: async pp => (await op).capeUrl(pp),
-        attachmentImageUrl: async pp => (await op).attachmentImageUrl(pp),
-        blockImageUrl: async pp => (await op).blockImageUrl(pp),
-        groupAtlasUrl: async pp => (await op).groupAtlasUrl(pp),
-        particleTextureUrl: async pp => (await op).particleTextureUrl(pp),
-        particleItemUrl: async pp => (Tp ??= gp.e(50).then((() => gp(55627))).catch((pp => {
-          throw Tp = null, pp
-        })), (await Tp).particleItemUrl(pp))
+        glbUrl: YY,
+        lifeformAtlasUrl: async YY => (await QY).lifeformAtlasUrl(YY),
+        armourAtlasUrl: async () => (await bY.e(10).then((() => bY(38768)))).armourAtlasUrl,
+        capeUrl: async YY => (await QY).capeUrl(YY),
+        attachmentImageUrl: async YY => (await QY).attachmentImageUrl(YY),
+        blockImageUrl: async YY => (await QY).blockImageUrl(YY),
+        groupAtlasUrl: async YY => (await QY).groupAtlasUrl(YY),
+        particleTextureUrl: async YY => (await QY).particleTextureUrl(YY),
+        particleItemUrl: async YY => (HY ??= bY.e(50).then((() => bY(55833))).catch((YY => {
+          throw HY = null, YY
+        })), (await HY).particleItemUrl(YY))
       }
     }
-    class Up {
-      constructor(pp, op) {
-        var gp, Dp, ap, Bp, Ip;
-        let lp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = pp, this.onFailure = op, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Eb = !1;
-        const bp = null !== (gp = lp.pace) && void 0 !== gp ? gp : Tp.g,
-          jp = null !== (Dp = lp.load) && void 0 !== Dp ? Dp : (pp, op, gp) => (0, Op.i)(this, pp, lp.fetchImage, op, gp);
-        this.load = (pp, op, gp) => bp((() => jp(pp, op, gp))), this.release = null !== (ap = lp.release) && void 0 !== ap ? ap : pp => {
-          (0, Op.p)(this, pp)
-        }, this.fetchFile = null !== (Bp = lp.fetchFile) && void 0 !== Bp ? Bp : pp => (0, Zp.j)(pp), this.greyscaleArmour = null !== (Ip = lp.greyscaleArmour) && void 0 !== Ip ? Ip : zp.d
+    class KY {
+      constructor(YY, QY) {
+        var bY, BY, VY, yY, pY;
+        let ZY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = YY, this.onFailure = QY, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Sf = !1;
+        const fY = null !== (bY = ZY.pace) && void 0 !== bY ? bY : HY.d,
+          CY = null !== (BY = ZY.load) && void 0 !== BY ? BY : (YY, QY, bY) => (0, qY.g)(this, YY, ZY.fetchImage, QY, bY);
+        this.load = (YY, QY, bY) => fY((() => CY(YY, QY, bY))), this.release = null !== (VY = ZY.release) && void 0 !== VY ? VY : YY => {
+          (0, qY.q)(this, YY)
+        }, this.fetchFile = null !== (yY = ZY.fetchFile) && void 0 !== yY ? yY : YY => (0, lY.h)(YY), this.greyscaleArmour = null !== (pY = ZY.greyscaleArmour) && void 0 !== pY ? pY : vY.b
       }
       get waiting() {
         return this.ready.length
@@ -162,795 +162,795 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(pp, op) {
-        this.glbWrittenImages.set(pp, Fp(op))
+      glbWritten(YY, QY) {
+        this.glbWrittenImages.set(YY, PY(QY))
       }
-      glbTaken(pp, op) {
-        const gp = this.glbWrittenImages.get(pp);
-        this.glbWrittenImages.delete(pp), op && this.setGlbImages(pp, void 0 !== gp && gp.length > 0 ? gp : void 0)
+      glbTaken(YY, QY) {
+        const bY = this.glbWrittenImages.get(YY);
+        this.glbWrittenImages.delete(YY), QY && this.setGlbImages(YY, void 0 !== bY && bY.length > 0 ? bY : void 0)
       }
-      setGlbImages(pp, op) {
-        var gp;
-        this.glbTakenCount.set(pp, (null !== (gp = this.glbTakenCount.get(pp)) && void 0 !== gp ? gp : 0) + 1), void 0 === op ? this.glbImages.delete(pp) : this.glbImages.set(pp, op);
-        const Zp = [];
+      setGlbImages(YY, QY) {
+        var bY;
+        this.glbTakenCount.set(YY, (null !== (bY = this.glbTakenCount.get(YY)) && void 0 !== bY ? bY : 0) + 1), void 0 === QY ? this.glbImages.delete(YY) : this.glbImages.set(YY, QY);
+        const lY = [];
         for (const {
-            key: Tp
+            key: HY
           }
-          of this.loading.values()) Tp.kind === lp.Glb && Tp.word === pp && Zp.push(Tp);
-        for (let Tp = this.ready.length - 1; Tp >= 0; Tp--) {
+          of this.loading.values()) HY.kind === ZY.Glb && HY.word === YY && lY.push(HY);
+        for (let HY = this.ready.length - 1; HY >= 0; HY--) {
           const {
-            key: op,
-            id: gp
-          } = this.ready[Tp];
-          op.kind === lp.Glb && op.word === pp && (this.ready.splice(Tp, 1), null !== gp && (this.answered.delete(gp), this.release(gp)), Zp.push(op))
+            key: QY,
+            id: bY
+          } = this.ready[HY];
+          QY.kind === ZY.Glb && QY.word === YY && (this.ready.splice(HY, 1), null !== bY && (this.answered.delete(bY), this.release(bY)), lY.push(QY))
         }
-        this.loadAgain(Zp)
+        this.loadAgain(lY)
       }
-      onEvent(pp) {
-        if (this.Eb) return;
-        const op = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
-        for (let gp = 0; gp + 8 <= pp.byteLength; gp += 8) {
-          const pp = op.getUint8(gp),
-            Zp = op.getUint32(gp + 4, !0);
-          if (pp === Ip) {
-            this.answered.delete(Zp), this.release(Zp);
+      onEvent(YY) {
+        if (this.Sf) return;
+        const QY = new DataView(YY.buffer, YY.byteOffset, YY.byteLength);
+        for (let bY = 0; bY + 8 <= YY.byteLength; bY += 8) {
+          const YY = QY.getUint8(bY),
+            lY = QY.getUint32(bY + 4, !0);
+          if (YY === pY) {
+            this.answered.delete(lY), this.release(lY);
             continue
           }
-          const Tp = {
-            kind: op.getUint8(gp + 1),
-            index: op.getUint8(gp + 2),
-            word: Zp
+          const HY = {
+            kind: QY.getUint8(bY + 1),
+            index: QY.getUint8(bY + 2),
+            word: lY
           };
-          pp === ap ? this.want(Tp) : pp === Bp && this.loading.delete(rp(Tp))
+          YY === VY ? this.want(HY) : YY === yY && this.loading.delete(eY(HY))
         }
       }
-      reload(pp, op) {
-        const gp = gp => pp.includes(gp.kind) && (void 0 === op || op(gp)),
-          Zp = new Map;
-        for (const Tp of this.answered.values()) gp(Tp) && Zp.set(rp(Tp), Tp);
-        for (const [Tp, {
-            key: zp
-          }] of this.loading) gp(zp) && Zp.set(Tp, zp);
-        this.loadAgain(Zp.values())
+      reload(YY, QY) {
+        const bY = bY => YY.includes(bY.kind) && (void 0 === QY || QY(bY)),
+          lY = new Map;
+        for (const HY of this.answered.values()) bY(HY) && lY.set(eY(HY), HY);
+        for (const [HY, {
+            key: vY
+          }] of this.loading) bY(vY) && lY.set(HY, vY);
+        this.loadAgain(lY.values())
       }
-      loadAgain(pp) {
-        for (const op of pp) this.loading.delete(rp(op)), this.want(op)
+      loadAgain(YY) {
+        for (const QY of YY) this.loading.delete(eY(QY)), this.want(QY)
       }
-      drain(pp) {
-        if (null !== pp)
+      drain(YY) {
+        if (null !== YY)
           for (; this.ready.length > 0;) {
-            if (!pp(Dp, 0, this.ready[0].record)) return;
+            if (!YY(BY, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.Eb = !0, this.loading.clear(), this.ready.length = 0;
-        for (const pp of this.answered.keys()) this.release(pp);
+        this.Sf = !0, this.loading.clear(), this.ready.length = 0;
+        for (const YY of this.answered.keys()) this.release(YY);
         this.answered.clear()
       }
-      want(pp) {
-        const op = rp(pp);
-        if (this.loading.has(op)) return;
-        const gp = {
-          key: pp
+      want(YY) {
+        const QY = eY(YY);
+        if (this.loading.has(QY)) return;
+        const bY = {
+          key: YY
         };
-        this.loading.set(op, gp), this.loadKey(pp).then((Zp => {
-          this.Eb || this.loading.get(op) !== gp ? this.release(Zp.id) : (this.loading.delete(op), this.answered.set(Zp.id, pp), this.ready.push({
-            record: Vp(pp, jp, Zp),
-            key: pp,
-            id: Zp.id
+        this.loading.set(QY, bY), this.loadKey(YY).then((lY => {
+          this.Sf || this.loading.get(QY) !== bY ? this.release(lY.id) : (this.loading.delete(QY), this.answered.set(lY.id, YY), this.ready.push({
+            record: GY(YY, CY, lY),
+            key: YY,
+            id: lY.id
           }))
-        }), (Zp => {
-          if (this.Eb || this.loading.get(op) !== gp) return;
-          this.loading.delete(op), this.onFailure({
-            key: pp,
-            error: Zp
+        }), (lY => {
+          if (this.Sf || this.loading.get(QY) !== bY) return;
+          this.loading.delete(QY), this.onFailure({
+            key: YY,
+            error: lY
           });
-          const Tp = Zp instanceof Op.d && "decode" === Zp.stage ? qp : Cp;
+          const HY = lY instanceof qY.b && "decode" === lY.stage ? oY : FY;
           this.ready.push({
-            record: Vp(pp, Tp, null),
-            key: pp,
+            record: GY(YY, HY, null),
+            key: YY,
             id: null
           })
         }))
       }
-      async loadKey(pp) {
-        switch (pp.kind) {
-          case lp.Glb:
-            return this.load(await this.glbImage(pp), "none");
-          case lp.LifeformAtlas:
-            return this.load(dp(await this.sources.lifeformAtlasUrl(pp.word), pp), "none", !0);
-          case lp.ArmourAtlas:
-            return this.load(dp(await this.sources.armourAtlasUrl(), pp), "none");
-          case lp.Cape:
-            return this.load(dp(await this.sources.capeUrl(pp.word), pp), "none");
-          case lp.AttachmentImage:
-            return this.load(dp(await this.sources.attachmentImageUrl(pp.word), pp), "none");
-          case lp.GroupAtlas:
-            return this.load(dp(await this.sources.groupAtlasUrl(pp.word), pp), "none");
-          case lp.BlockImage:
-            return this.load(dp(await this.sources.blockImageUrl(pp.word), pp), "none");
-          case lp.Particle: {
-            const op = await (pp.index === bp.Item ? this.sources.particleItemUrl(pp.word) : this.sources.particleTextureUrl(pp.word));
-            return this.load(dp(op, pp), "flipY")
+      async loadKey(YY) {
+        switch (YY.kind) {
+          case ZY.Glb:
+            return this.load(await this.glbImage(YY), "none");
+          case ZY.LifeformAtlas:
+            return this.load(DY(await this.sources.lifeformAtlasUrl(YY.word), YY), "none", !0);
+          case ZY.ArmourAtlas:
+            return this.load(DY(await this.sources.armourAtlasUrl(), YY), "none");
+          case ZY.Cape:
+            return this.load(DY(await this.sources.capeUrl(YY.word), YY), "none");
+          case ZY.AttachmentImage:
+            return this.load(DY(await this.sources.attachmentImageUrl(YY.word), YY), "none");
+          case ZY.GroupAtlas:
+            return this.load(DY(await this.sources.groupAtlasUrl(YY.word), YY), "none");
+          case ZY.BlockImage:
+            return this.load(DY(await this.sources.blockImageUrl(YY.word), YY), "none");
+          case ZY.Particle: {
+            const QY = await (YY.index === fY.Item ? this.sources.particleItemUrl(YY.word) : this.sources.particleTextureUrl(YY.word));
+            return this.load(DY(QY, YY), "flipY")
           }
-          case lp.GreyscaleArmour:
-            return this.greyscaleArmour.load(pp.index, pp.word);
+          case ZY.GreyscaleArmour:
+            return this.greyscaleArmour.load(YY.index, YY.word);
           default:
-            throw new Op.d("fetch", `image kind ${pp.kind}`, {
+            throw new qY.b("fetch", `image kind ${YY.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(pp) {
-        var op;
-        let gp = this.glbImages.get(pp.word);
-        if (void 0 === gp) {
-          const op = this.glbTakenCount.get(pp.word),
-            Zp = dp(await this.sources.glbUrl(pp.word), pp);
+      async glbImage(YY) {
+        var QY;
+        let bY = this.glbImages.get(YY.word);
+        if (void 0 === bY) {
+          const QY = this.glbTakenCount.get(YY.word),
+            lY = DY(await this.sources.glbUrl(YY.word), YY);
           try {
-            gp = Fp(await this.fetchFile(Zp))
-          } catch (Tp) {
-            throw new Op.d("fetch", Zp, {
-              cause: Tp
+            bY = PY(await this.fetchFile(lY))
+          } catch (HY) {
+            throw new qY.b("fetch", lY, {
+              cause: HY
             })
           }
-          this.glbTakenCount.get(pp.word) === op && this.glbImages.set(pp.word, gp)
+          this.glbTakenCount.get(YY.word) === QY && this.glbImages.set(YY.word, bY)
         }
-        const Zp = null === (op = gp) || void 0 === op ? void 0 : op[pp.index];
-        if (!Zp) throw new Op.d("decode", `image ${pp.index} of file ${2147483647&pp.word}`, {
+        const lY = null === (QY = bY) || void 0 === QY ? void 0 : QY[YY.index];
+        if (!lY) throw new qY.b("decode", `image ${YY.index} of file ${2147483647&YY.word}`, {
           cause: null
         });
-        return Zp
+        return lY
       }
     }
 
-    function rp(pp) {
+    function eY(YY) {
       let {
-        kind: op,
-        index: gp,
-        word: Zp
-      } = pp;
-      return `${op}:${gp}:${Zp}`
+        kind: QY,
+        index: bY,
+        word: lY
+      } = YY;
+      return `${QY}:${bY}:${lY}`
     }
 
-    function dp(pp, op) {
-      if (null === pp) throw new Op.d("fetch", `no URL for image ${rp(op)}`, {
+    function DY(YY, QY) {
+      if (null === YY) throw new qY.b("fetch", `no URL for image ${eY(QY)}`, {
         cause: null
       });
-      return pp
+      return YY
     }
 
-    function Vp(pp, op, gp) {
-      var Zp, Tp, zp;
-      const Op = new Uint8Array(16),
-        Dp = new DataView(Op.buffer);
-      return Dp.setUint8(0, pp.kind), Dp.setUint8(1, pp.index), Dp.setUint8(2, op), Dp.setUint32(4, pp.word, !0), Dp.setUint32(8, null !== (Zp = null === gp || void 0 === gp ? void 0 : gp.id) && void 0 !== Zp ? Zp : 0, !0), Dp.setUint16(12, Math.min(null !== (Tp = null === gp || void 0 === gp ? void 0 : gp.width) && void 0 !== Tp ? Tp : 0, 65535), !0), Dp.setUint16(14, Math.min(null !== (zp = null === gp || void 0 === gp ? void 0 : gp.height) && void 0 !== zp ? zp : 0, 65535), !0), Op
+    function GY(YY, QY, bY) {
+      var lY, HY, vY;
+      const qY = new Uint8Array(16),
+        BY = new DataView(qY.buffer);
+      return BY.setUint8(0, YY.kind), BY.setUint8(1, YY.index), BY.setUint8(2, QY), BY.setUint32(4, YY.word, !0), BY.setUint32(8, null !== (lY = null === bY || void 0 === bY ? void 0 : bY.id) && void 0 !== lY ? lY : 0, !0), BY.setUint16(12, Math.min(null !== (HY = null === bY || void 0 === bY ? void 0 : bY.width) && void 0 !== HY ? HY : 0, 65535), !0), BY.setUint16(14, Math.min(null !== (vY = null === bY || void 0 === bY ? void 0 : bY.height) && void 0 !== vY ? vY : 0, 65535), !0), qY
     }
-    const vp = 1179937895,
-      Sp = 1313821514,
-      Rp = 5130562;
+    const AY = 1179937895,
+      LY = 1313821514,
+      mY = 5130562;
 
-    function Fp(pp) {
-      var op;
-      const gp = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
-      if (pp.byteLength < 20 || gp.getUint32(0, !0) !== vp || gp.getUint32(16, !0) !== Sp) return [];
-      let Zp, Tp = 20 + gp.getUint32(12, !0);
+    function PY(YY) {
+      var QY;
+      const bY = new DataView(YY.buffer, YY.byteOffset, YY.byteLength);
+      if (YY.byteLength < 20 || bY.getUint32(0, !0) !== AY || bY.getUint32(16, !0) !== LY) return [];
+      let lY, HY = 20 + bY.getUint32(12, !0);
       try {
-        Zp = JSON.parse((new TextDecoder).decode(pp.subarray(20, Tp)))
+        lY = JSON.parse((new TextDecoder).decode(YY.subarray(20, HY)))
       } catch {
         return []
       }
-      for (; Tp + 8 <= pp.byteLength && gp.getUint32(Tp + 4, !0) !== Rp;) Tp += 8 + gp.getUint32(Tp, !0);
-      const zp = null !== (op = Zp.images) && void 0 !== op ? op : [];
-      if (0 === zp.length || Tp + 8 > pp.byteLength) return zp.map((() => null));
-      const Op = pp.subarray(Tp + 8, Math.min(pp.byteLength, Tp + 8 + gp.getUint32(Tp, !0)));
-      return zp.map((pp => {
-        var op, gp, Tp;
-        const zp = void 0 === pp.bufferView || null === (op = Zp.bufferViews) || void 0 === op ? void 0 : op[pp.bufferView];
-        if (!zp || 0 !== (null !== (gp = zp.buffer) && void 0 !== gp ? gp : 0) || void 0 === zp.byteLength) return null;
-        const Dp = null !== (Tp = zp.byteOffset) && void 0 !== Tp ? Tp : 0,
-          ap = Dp + zp.byteLength;
-        return ap <= Op.byteLength ? Op.slice(Dp, ap) : null
+      for (; HY + 8 <= YY.byteLength && bY.getUint32(HY + 4, !0) !== mY;) HY += 8 + bY.getUint32(HY, !0);
+      const vY = null !== (QY = lY.images) && void 0 !== QY ? QY : [];
+      if (0 === vY.length || HY + 8 > YY.byteLength) return vY.map((() => null));
+      const qY = YY.subarray(HY + 8, Math.min(YY.byteLength, HY + 8 + bY.getUint32(HY, !0)));
+      return vY.map((YY => {
+        var QY, bY, HY;
+        const vY = void 0 === YY.bufferView || null === (QY = lY.bufferViews) || void 0 === QY ? void 0 : QY[YY.bufferView];
+        if (!vY || 0 !== (null !== (bY = vY.buffer) && void 0 !== bY ? bY : 0) || void 0 === vY.byteLength) return null;
+        const BY = null !== (HY = vY.byteOffset) && void 0 !== HY ? HY : 0,
+          VY = BY + vY.byteLength;
+        return VY <= qY.byteLength ? qY.slice(BY, VY) : null
       }))
     }
   },
-  43176: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Ip,
-      e: () => zp,
-      f: () => lp,
-      j: () => Op
+  43421: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY,
+      d: () => vY,
+      f: () => ZY,
+      i: () => qY
     });
-    var Zp = gp(43120),
-      Tp = gp(40980);
-    const zp = new class {
+    var lY = bY(43372),
+      HY = bY(41190);
+    const vY = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(pp) {
+      setPageFiles(YY) {
         this.change((() => {
-          this.page = pp
+          this.page = YY
         }))
       }
-      setSessionFiles(pp) {
-        const op = void 0 !== this.session && void 0 === pp;
+      setSessionFiles(YY) {
+        const QY = void 0 !== this.session && void 0 === YY;
         if (this.change((() => {
-            this.session = pp
-          })), op)
-          for (const gp of [...this.pageListeners]) gp()
+            this.session = YY
+          })), QY)
+          for (const bY of [...this.pageListeners]) bY()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(pp) {
-        return this.pageListeners.add(pp), () => {
-          this.pageListeners.delete(pp)
+      onPageShown(YY) {
+        return this.pageListeners.add(YY), () => {
+          this.pageListeners.delete(YY)
         }
       }
-      setFollower(pp) {
-        this.follower = pp, this.startFollower()
+      setFollower(YY) {
+        this.follower = YY, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const pp of [...this.wantedListeners]) pp();
+        for (const YY of [...this.wantedListeners]) YY();
         this.startFollower()
       }
-      onWanted(pp) {
-        return this.wantedListeners.add(pp), () => {
-          this.wantedListeners.delete(pp)
+      onWanted(YY) {
+        return this.wantedListeners.add(YY), () => {
+          this.wantedListeners.delete(YY)
         }
       }
-      onChange(pp) {
-        return this.listeners.add(pp), () => {
-          this.listeners.delete(pp)
+      onChange(YY) {
+        return this.listeners.add(YY), () => {
+          this.listeners.delete(YY)
         }
       }
       startFollower() {
-        const pp = this.follower;
-        this.isWanted && null !== pp && (this.follower = null, pp((() => {
-          this.follower = pp
+        const YY = this.follower;
+        this.isWanted && null !== YY && (this.follower = null, YY((() => {
+          this.follower = YY
         })))
       }
-      change(pp) {
-        const op = this.current;
-        if (pp(), this.current !== op)
-          for (const gp of this.listeners) gp()
+      change(YY) {
+        const QY = this.current;
+        if (YY(), this.current !== QY)
+          for (const bY of this.listeners) bY()
       }
     };
 
-    function Op(pp, op) {
+    function qY(YY, QY) {
       return {
-        ...pp,
+        ...YY,
         armourAtlasUrl: () => {
-          var gp, Zp;
-          return null !== (gp = null === (Zp = op()) || void 0 === Zp ? void 0 : Zp.armourAtlasUrl()) && void 0 !== gp ? gp : pp.armourAtlasUrl()
+          var bY, lY;
+          return null !== (bY = null === (lY = QY()) || void 0 === lY ? void 0 : lY.armourAtlasUrl()) && void 0 !== bY ? bY : YY.armourAtlasUrl()
         },
-        lifeformAtlasUrl: gp => ap(op(), (pp => pp.LIFEFORM_ATLAS_PATHS[gp]), (() => pp.lifeformAtlasUrl(gp))),
-        groupAtlasUrl: gp => ap(op(), (pp => pp.GROUP_ATLAS_PATHS[gp]), (() => pp.groupAtlasUrl(gp))),
-        particleItemUrl: Zp => Bp(op(), (async () => {
-          const pp = await gp.e(50).then((() => gp(55627))).catch((() => null));
-          return (null === pp || void 0 === pp ? void 0 : pp.particleItemSprite(Zp)) || null
-        }), (() => pp.particleItemUrl(Zp))),
-        blockImageUrl: gp => Bp(op(), (async () => {
-          var pp, op;
-          return null !== (pp = null === (op = await Dp()) || void 0 === op ? void 0 : op.blockImageName(gp)) && void 0 !== pp ? pp : null
-        }), (() => pp.blockImageUrl(gp)))
+        lifeformAtlasUrl: bY => VY(QY(), (YY => YY.LIFEFORM_ATLAS_PATHS[bY]), (() => YY.lifeformAtlasUrl(bY))),
+        groupAtlasUrl: bY => VY(QY(), (YY => YY.GROUP_ATLAS_PATHS[bY]), (() => YY.groupAtlasUrl(bY))),
+        particleItemUrl: lY => yY(QY(), (async () => {
+          const YY = await bY.e(50).then((() => bY(55833))).catch((() => null));
+          return (null === YY || void 0 === YY ? void 0 : YY.particleItemSprite(lY)) || null
+        }), (() => YY.particleItemUrl(lY))),
+        blockImageUrl: bY => yY(QY(), (async () => {
+          var YY, QY;
+          return null !== (YY = null === (QY = await BY()) || void 0 === QY ? void 0 : QY.blockImageName(bY)) && void 0 !== YY ? YY : null
+        }), (() => YY.blockImageUrl(bY)))
       }
     }
 
-    function Dp() {
-      return (0, Tp.p)().catch((() => null))
+    function BY() {
+      return (0, HY.n)().catch((() => null))
     }
 
-    function ap(pp, op, gp) {
-      return Bp(pp, (async () => {
-        var pp;
-        const gp = await Dp(),
-          Zp = null === gp ? null : op(gp),
-          Tp = null !== (pp = null === Zp || void 0 === Zp ? void 0 : Zp.slice(Zp.lastIndexOf("/") + 1)) && void 0 !== pp ? pp : null;
-        return "Player_Atlas" === Tp ? null : Tp
-      }), gp)
+    function VY(YY, QY, bY) {
+      return yY(YY, (async () => {
+        var YY;
+        const bY = await BY(),
+          lY = null === bY ? null : QY(bY),
+          HY = null !== (YY = null === lY || void 0 === lY ? void 0 : lY.slice(lY.lastIndexOf("/") + 1)) && void 0 !== YY ? YY : null;
+        return "Player_Atlas" === HY ? null : HY
+      }), bY)
     }
-    async function Bp(pp, op, gp) {
-      if (null !== pp) {
-        const gp = await op(),
-          Zp = null === gp ? null : pp.textureUrl(gp);
-        if (null !== Zp) return Zp
+    async function yY(YY, QY, bY) {
+      if (null !== YY) {
+        const bY = await QY(),
+          lY = null === bY ? null : YY.textureUrl(bY);
+        if (null !== lY) return lY
       }
-      return gp()
+      return bY()
     }
-    const Ip = 0;
+    const pY = 0;
 
-    function lp(pp) {
-      const op = [Zp.h.ArmourAtlas, Zp.h.LifeformAtlas, Zp.h.GroupAtlas, Zp.h.BlockImage, Zp.h.Particle];
-      pp.reload(op, (pp => {
-        switch (pp.kind) {
-          case Zp.h.Particle:
-            return pp.index === Zp.j.Item;
-          case Zp.h.LifeformAtlas:
-            return pp.word !== Ip;
+    function ZY(YY) {
+      const QY = [lY.i.ArmourAtlas, lY.i.LifeformAtlas, lY.i.GroupAtlas, lY.i.BlockImage, lY.i.Particle];
+      YY.reload(QY, (YY => {
+        switch (YY.kind) {
+          case lY.i.Particle:
+            return YY.index === lY.j.Item;
+          case lY.i.LifeformAtlas:
+            return YY.word !== pY;
           default:
             return !0
         }
       }))
     }
   },
-  43065: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Zp,
-      f: () => Dp,
-      j: () => Tp,
-      m: () => zp
+  43290: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => lY,
+      e: () => BY,
+      i: () => HY,
+      j: () => vY
     });
-    const Zp = 1e3;
+    const lY = 1e3;
 
-    function Tp() {
-      ap((() => {
+    function HY() {
+      VY((() => {
         window.location.reload()
       }))
     }
 
-    function zp() {
+    function vY() {
       return new Promise((() => {}))
     }
 
-    function Op(pp) {
-      ap((() => {
-        window.location.replace(pp(window.location.href))
+    function qY(YY) {
+      VY((() => {
+        window.location.replace(YY(window.location.href))
       }))
     }
 
-    function Dp(pp) {
-      Promise.resolve().then((() => gp(120))).then((op => {
+    function BY(YY) {
+      Promise.resolve().then((() => bY(118))).then((QY => {
         let {
-          currentUrl: gp
-        } = op;
-        Op((() => gp.mergeSearchParamsInto(pp)))
+          currentUrl: bY
+        } = QY;
+        qY((() => bY.mergeSearchParamsInto(YY)))
       }), (() => {
-        Op((() => pp))
+        qY((() => YY))
       }))
     }
 
-    function ap(pp) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => gp(2348))).then((op => {
+    function VY(YY) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => bY(2297))).then((QY => {
         let {
-          prepareForUnloadWithoutConfirmation: gp
-        } = op;
+          prepareForUnloadWithoutConfirmation: bY
+        } = QY;
         try {
-          gp()
-        } catch (Zp) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Zp), window.onbeforeunload = null
+          bY()
+        } catch (lY) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", lY), window.onbeforeunload = null
         }
-        pp()
+        YY()
       }), (() => {
-        window.onbeforeunload = null, pp()
-      })) : pp()
+        window.onbeforeunload = null, YY()
+      })) : YY()
     }
   },
-  40600: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => dp,
-      e: () => bp,
-      i: () => ip,
-      l: () => qp,
-      n: () => jp,
-      q: () => Vp,
-      r: () => Up,
-      t: () => rp,
-      v: () => Cp
+  40842: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => DY,
+      f: () => fY,
+      h: () => xY,
+      j: () => oY,
+      l: () => CY,
+      p: () => GY,
+      r: () => KY,
+      v: () => eY,
+      z: () => FY
     });
-    var Zp = gp(6827);
-    const Tp = 30,
-      zp = 4;
-    let Op = 0,
-      Dp = [],
-      ap = !1,
-      Bp = !1,
-      Ip = Number.NEGATIVE_INFINITY,
-      lp = [];
+    var lY = bY(6861);
+    const HY = 30,
+      vY = 4;
+    let qY = 0,
+      BY = [],
+      VY = !1,
+      yY = !1,
+      pY = Number.NEGATIVE_INFINITY,
+      ZY = [];
 
-    function bp() {
-      0 === Op && (ap = !1, Bp = !1), Op++;
-      let pp = !1;
+    function fY() {
+      0 === qY && (VY = !1, yY = !1), qY++;
+      let YY = !1;
       return () => {
-        pp || (pp = !0, Op--)
+        YY || (YY = !0, qY--)
       }
     }
 
-    function jp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Tp;
-      Op + Dp.length === 0 && (ap = !1);
-      const op = {
-        fps: pp
+    function CY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HY;
+      qY + BY.length === 0 && (VY = !1);
+      const QY = {
+        fps: YY
       };
-      return Dp.push(op), () => {
-        const pp = Dp.indexOf(op);
-        pp >= 0 && Dp.splice(pp, 1)
+      return BY.push(QY), () => {
+        const YY = BY.indexOf(QY);
+        YY >= 0 && BY.splice(YY, 1)
       }
     }
 
-    function qp(pp) {
-      pp && (Bp = !0)
+    function oY(YY) {
+      YY && (yY = !0)
     }
 
-    function Cp() {
-      return Bp
+    function FY() {
+      return yY
     }
 
-    function ip(pp) {
-      ap = pp
+    function xY(YY) {
+      VY = YY
     }
 
-    function Up() {
-      return Op > 0
+    function KY() {
+      return qY > 0
     }
 
-    function rp(pp) {
-      return (0, Zp.e)(pp), !(Op + Dp.length > 0 && (ap || pp - Ip < 1e3 / Math.min(Op > 0 ? Tp : 1 / 0, ...Dp.map((pp => pp.fps))) - zp)) && (Ip = pp, !0)
+    function eY(YY) {
+      return (0, lY.e)(YY), !(qY + BY.length > 0 && (VY || YY - pY < 1e3 / Math.min(qY > 0 ? HY : 1 / 0, ...BY.map((YY => YY.fps))) - vY)) && (pY = YY, !0)
     }
 
-    function dp(pp) {
-      return lp.push(pp), () => {
-        lp = lp.filter((op => op !== pp))
+    function DY(YY) {
+      return ZY.push(YY), () => {
+        ZY = ZY.filter((QY => QY !== YY))
       }
     }
 
-    function Vp() {
-      if (0 === lp.length) return;
-      const pp = lp;
-      lp = [];
-      for (const gp of pp) try {
-        gp()
-      } catch (op) {
-        console.warn("[bloxd-previews] an after-draw callback threw", op)
+    function GY() {
+      if (0 === ZY.length) return;
+      const YY = ZY;
+      ZY = [];
+      for (const bY of YY) try {
+        bY()
+      } catch (QY) {
+        console.warn("[bloxd-previews] an after-draw callback threw", QY)
       }
     }
   },
-  43072: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Sp,
-      d: () => bp,
-      f: () => dp,
-      h: () => vp,
-      j: () => Vp,
-      n: () => Rp
+  43302: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => LY,
+      g: () => fY,
+      j: () => DY,
+      l: () => AY,
+      p: () => GY,
+      s: () => mY
     });
-    var Zp = gp(897),
-      Tp = gp(18),
-      zp = gp(20),
-      Op = gp(5707),
-      Dp = gp(1678),
-      ap = gp(38046),
-      Bp = gp(1017),
-      Ip = gp(106),
-      lp = gp(890);
+    var lY = bY(878),
+      HY = bY(16),
+      vY = bY(18),
+      qY = bY(5615),
+      BY = bY(1636),
+      VY = bY(38210),
+      yY = bY(997),
+      pY = bY(105),
+      ZY = bY(869);
 
-    function bp() {
-      var pp;
-      const op = (0, Op.F)(),
-        gp = function(pp, op) {
+    function fY() {
+      var YY;
+      const QY = (0, qY.z)(),
+        bY = function(YY, QY) {
           return {
-            sampleCount: pp.antiAliasing ? 4 : 1,
-            n: (0, Op.s)(pp.pixelScale, op),
-            pixelated: (0, Op.r)(pp.pixelSmoothing)
+            sampleCount: YY.antiAliasing ? 4 : 1,
+            n: (0, qY.q)(YY.pixelScale, QY),
+            pixelated: (0, qY.o)(YY.pixelSmoothing)
           }
-        }(Tp.b.get("clientEscMenuOptions"), op);
-      return gp.sampleCount > 1 && (0, ap.d)() && (gp.sampleCount = 1), gp.n = null !== (pp = (0, ap.p)()) && void 0 !== pp ? pp : gp.n, Zp.i.includes((0, Ip.getSoftwareRenderer)()) && (gp.sampleCount = 1, gp.n = Math.max(gp.n, (0, Op.s)(lp.s.pixelScale, op))), gp
+        }(HY.d.get("clientEscMenuOptions"), QY);
+      return bY.sampleCount > 1 && (0, VY.b)() && (bY.sampleCount = 1), bY.n = null !== (YY = (0, VY.s)()) && void 0 !== YY ? YY : bY.n, lY.k.includes((0, pY.getSoftwareRenderer)()) && (bY.sampleCount = 1, bY.n = Math.max(bY.n, (0, qY.q)(ZY.o.pixelScale, QY))), bY
     }
-    let jp = null,
-      qp = null;
-    const Cp = new Set;
-    let ip = null;
+    let CY = null,
+      oY = null;
+    const FY = new Set;
+    let xY = null;
 
-    function Up() {
-      for (const pp of Cp) pp()
+    function KY() {
+      for (const YY of FY) YY()
     }
 
-    function rp() {
-      if (null === jp) {
-        const pp = document.createElement("div");
-        pp.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", pp.setAttribute("aria-hidden", "true"), document.body.append(pp), qp = pp, jp = new Op.e(pp, Up)
+    function eY() {
+      if (null === CY) {
+        const YY = document.createElement("div");
+        YY.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", YY.setAttribute("aria-hidden", "true"), document.body.append(YY), oY = YY, CY = new qY.b(YY, KY)
       }
-      return jp
+      return CY
     }
 
-    function dp(pp) {
-      const op = (0, Op.k)(),
-        [gp, Zp] = rp().size(op);
-      return (0, Op.j)(gp, Zp, op, pp.n)
+    function DY(YY) {
+      const QY = (0, qY.k)(),
+        [bY, lY] = eY().size(QY);
+      return (0, qY.h)(bY, lY, QY, YY.n)
     }
 
-    function Vp(pp) {
-      var op, gp, Zp, Tp;
-      const zp = (0, Op.k)(),
-        [ap, Bp] = rp().size(zp);
-      if (ap <= 0 || Bp <= 0) return null;
-      const Ip = (0, Op.j)(ap, Bp, zp, bp().n);
-      return (0, Op.i)(pp, Ip), pp.style.left = `${null!==(op=null===(gp=ip)||void 0===gp?void 0:gp.rect.left)&&void 0!==op?op:0}px`, pp.style.top = `${null!==(Zp=null===(Tp=ip)||void 0===Tp?void 0:Tp.rect.top)&&void 0!==Zp?Zp:0}px`, (0, Dp._)(pp.style, ip), Ip
+    function GY(YY) {
+      var QY, bY, lY, HY;
+      const vY = (0, qY.k)(),
+        [VY, yY] = eY().size(vY);
+      if (VY <= 0 || yY <= 0) return null;
+      const pY = (0, qY.h)(VY, yY, vY, fY().n);
+      return (0, qY.d)(YY, pY), YY.style.left = `${null!==(QY=null===(bY=xY)||void 0===bY?void 0:bY.rect.left)&&void 0!==QY?QY:0}px`, YY.style.top = `${null!==(lY=null===(HY=xY)||void 0===HY?void 0:HY.rect.top)&&void 0!==lY?lY:0}px`, (0, BY.jb)(YY.style, xY), pY
     }
 
-    function vp(pp) {
-      ip = pp, rp(), (0, Dp.Q)(qp.style, pp, ""), Up()
+    function AY(YY) {
+      xY = YY, eY(), (0, BY.ab)(oY.style, YY, ""), KY()
     }
 
-    function Sp(pp, op) {
-      pp.style.imageRendering = (0, Op.G)(op.pixelated)
+    function LY(YY, QY) {
+      YY.style.imageRendering = (0, qY.C)(QY.pixelated)
     }
 
-    function Rp(pp, op) {
-      const gp = (0, zp.f)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Sp(pp, bp()), op()
+    function mY(YY, QY) {
+      const bY = (0, vY.p)("appManagerUpdated|clientEscMenuOptions", (() => {
+          LY(YY, fY()), QY()
         })),
-        Zp = (0, ap.C)(op),
-        Tp = (0, Bp.s)(op);
-      return rp(), Cp.add(op), () => {
-        gp(), Zp(), Tp(), Cp.delete(op)
+        lY = (0, VY.A)(QY),
+        HY = (0, yY.q)(QY);
+      return eY(), FY.add(QY), () => {
+        bY(), lY(), HY(), FY.delete(QY)
       }
     }
   },
-  43180: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => zp
+  43428: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => vY
     });
-    var Zp = gp(43186),
-      Tp = gp(43176);
-    const zp = new class {
-      constructor(pp) {
-        this.pack = pp, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, pp.onWanted((() => {
+    var lY = bY(43435),
+      HY = bY(43421);
+    const vY = new class {
+      constructor(YY) {
+        this.pack = YY, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, YY.onWanted((() => {
           this.release()
         }))
       }
-      setGame(pp) {
-        if (void 0 === pp && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(YY) {
+        if (void 0 === YY && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const op = this.inGame();
-        if (this.game = pp, this.update(), this.inGame() !== op)
-          for (const gp of this.gameListeners) gp()
+        const QY = this.inGame();
+        if (this.game = YY, this.update(), this.inGame() !== QY)
+          for (const bY of this.gameListeners) bY()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(pp) {
-        return this.gameListeners.add(pp), () => {
-          this.gameListeners.delete(pp)
+      onGameChange(YY) {
+        return this.gameListeners.add(YY), () => {
+          this.gameListeners.delete(YY)
         }
       }
-      unwantedLeave(pp) {
-        pp && void 0 !== this.game ? this.hold = {
+      unwantedLeave(YY) {
+        YY && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(pp) {
-        null !== pp && pp === this.hold && this.release()
+      releaseHold(YY) {
+        null !== YY && YY === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const pp = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, pp && this.setGame(void 0)
+        const YY = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, YY && this.setGame(void 0)
       }
-      setSettled(pp) {
-        this.settle = pp, this.update()
+      setSettled(YY) {
+        this.settle = YY, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Zp.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, lY.c)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(Tp.e)
+    }(HY.d)
   },
-  43132: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp,
-      e: () => Sp,
-      h: () => Ip,
-      i: () => Lp,
-      j: () => jp,
-      m: () => Jp,
-      n: () => sp,
-      p: () => Mp,
-      t: () => np,
-      w: () => yp
+  43383: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => yY,
+      c: () => LY,
+      e: () => pY,
+      g: () => wY,
+      k: () => CY,
+      l: () => hY,
+      n: () => cY,
+      q: () => gY,
+      s: () => zY,
+      u: () => jY
     });
-    var Zp = gp(3341),
-      Tp = gp(5657);
-    const zp = 8388608,
-      Op = 65536;
-    const Dp = 1e3,
-      ap = 3e4;
-    class Bp extends Error {
-      constructor(pp, op, gp) {
-        super(`${"fetch"===pp?"fetching":"decoding"} ${op} failed`, gp), this.stage = pp, this.source = op, this.name = "ShellImageError"
+    var lY = bY(3230),
+      HY = bY(5570);
+    const vY = 8388608,
+      qY = 65536;
+    const BY = 1e3,
+      VY = 3e4;
+    class yY extends Error {
+      constructor(YY, QY, bY) {
+        super(`${"fetch"===YY?"fetching":"decoding"} ${QY} failed`, bY), this.stage = YY, this.source = QY, this.name = "ShellImageError"
       }
     }
-    async function Ip(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zp.E,
-        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return qp(await lp(pp, op), "string" === typeof pp ? pp : null, gp)
+    async function pY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : lY.E,
+        bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return oY(await ZY(YY, QY), "string" === typeof YY ? YY : null, bY)
     }
-    async function lp(pp, op) {
-      if ("string" !== typeof pp) return pp;
+    async function ZY(YY, QY) {
+      if ("string" !== typeof YY) return YY;
       try {
-        return await op(pp)
-      } catch (gp) {
-        throw new Bp("fetch", pp, {
-          cause: gp
+        return await QY(YY)
+      } catch (bY) {
+        throw new yY("fetch", YY, {
+          cause: bY
         })
       }
     }
-    let bp = null;
+    let fY = null;
 
-    function jp(pp) {
-      bp = pp
+    function CY(YY) {
+      fY = YY
     }
-    async function qp(pp, op, gp) {
-      const Zp = bp,
-        Tp = null === Zp ? 0 : performance.now();
-      let zp, Op = 0;
+    async function oY(YY, QY, bY) {
+      const lY = fY,
+        HY = null === lY ? 0 : performance.now();
+      let vY, qY = 0;
       try {
-        const op = new Blob([pp.slice()], {
+        const QY = new Blob([YY.slice()], {
             type: "image/png"
           }),
-          Tp = createImageBitmap(op, {
+          HY = createImageBitmap(QY, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: gp
+            imageOrientation: bY
           });
-        Op = null === Zp ? 0 : performance.now(), zp = await Tp
-      } catch (Dp) {
-        throw new Bp("decode", null !== op && void 0 !== op ? op : `${pp.byteLength} bytes`, {
-          cause: Dp
+        qY = null === lY ? 0 : performance.now(), vY = await HY
+      } catch (BY) {
+        throw new yY("decode", null !== QY && void 0 !== QY ? QY : `${YY.byteLength} bytes`, {
+          cause: BY
         })
       }
-      if (null !== Zp) try {
-        Zp({
-          url: op,
-          bytes: pp.byteLength,
-          width: zp.width,
-          height: zp.height,
-          startMs: Tp,
-          returnedMs: Op,
+      if (null !== lY) try {
+        lY({
+          url: QY,
+          bytes: YY.byteLength,
+          width: vY.width,
+          height: vY.height,
+          startMs: HY,
+          returnedMs: qY,
           resolvedMs: performance.now()
         })
-      } catch (ap) {
-        console.warn("an image decode listener threw", ap)
+      } catch (VY) {
+        console.warn("an image decode listener threw", VY)
       }
-      return zp
+      return vY
     }
-    let Cp = null;
-    const ip = new Map;
-    let Up = 1;
-    const rp = new Map,
-      dp = new Map,
-      Vp = new Map;
-    let vp = null;
+    let FY = null;
+    const xY = new Map;
+    let KY = 1;
+    const eY = new Map,
+      DY = new Map,
+      GY = new Map;
+    let AY = null;
 
-    function Sp(pp) {
-      var op;
-      if (Cp = pp, null !== pp) {
-        null === (op = pp.f4) || void 0 === op || op.call(pp, Ap);
-        for (const [op, gp] of ip) Rp(pp, op, gp);
-        ip.clear()
+    function LY(YY) {
+      var QY;
+      if (FY = YY, null !== YY) {
+        null === (QY = YY.bYY) || void 0 === QY || QY.call(YY, rY);
+        for (const [QY, bY] of xY) mY(YY, QY, bY);
+        xY.clear()
       }
     }
 
-    function Rp(pp, op, gp) {
-      rp.has(op) && void 0 !== pp.N7 ? pp.N7(op, gp) : pp.K4(op, gp)
+    function mY(YY, QY, bY) {
+      eY.has(QY) && void 0 !== YY.vYY ? YY.vYY(QY, bY) : YY.lYY(QY, bY)
     }
 
-    function Fp(pp, op) {
-      Cp ? Rp(Cp, pp, op) : ip.set(pp, op)
+    function PY(YY, QY) {
+      FY ? mY(FY, YY, QY) : xY.set(YY, QY)
     }
 
-    function Ap(pp) {
-      const op = rp.get(pp);
-      void 0 === op || op.decoding || (op.decoding = !0, qp(op.bytes, op.url, op.orientation).then((gp => {
-        op.decoding = !1, rp.get(pp) === op ? (op.failures = 0, Fp(pp, gp)) : gp.close()
-      }), (gp => {
-        op.decoding = !1, op.failures++, 1 === op.failures && console.warn(`shellImages: decoding image ${pp} again failed; trying again until it decodes`, gp), setTimeout((() => {
-          Ap(pp)
-        }), Math.min(Dp * 2 ** (op.failures - 1), ap))
+    function rY(YY) {
+      const QY = eY.get(YY);
+      void 0 === QY || QY.decoding || (QY.decoding = !0, oY(QY.bytes, QY.url, QY.orientation).then((bY => {
+        QY.decoding = !1, eY.get(YY) === QY ? (QY.failures = 0, PY(YY, bY)) : bY.close()
+      }), (bY => {
+        QY.decoding = !1, QY.failures++, 1 === QY.failures && console.warn(`shellImages: decoding image ${YY} again failed; trying again until it decodes`, bY), setTimeout((() => {
+          rY(YY)
+        }), Math.min(BY * 2 ** (QY.failures - 1), VY))
       })))
     }
 
-    function yp() {
-      var pp;
-      return "function" === typeof(null === (pp = Cp) || void 0 === pp ? void 0 : pp.aop)
+    function jY() {
+      var YY;
+      return "function" === typeof(null === (YY = FY) || void 0 === YY ? void 0 : YY.bbY)
     }
 
-    function sp(pp, op, gp) {
-      const Zp = Cp;
-      if (void 0 === (null === Zp || void 0 === Zp ? void 0 : Zp.aop)) return null;
-      const Tp = Up++;
-      return Zp.aop(Tp, op, gp, pp), Tp
+    function cY(YY, QY, bY) {
+      const lY = FY;
+      if (void 0 === (null === lY || void 0 === lY ? void 0 : lY.bbY)) return null;
+      const HY = KY++;
+      return lY.bbY(HY, QY, bY, YY), HY
     }
 
-    function Jp(pp) {
-      const op = Up++;
-      return Fp(op, pp), op
+    function hY(YY) {
+      const QY = KY++;
+      return PY(QY, YY), QY
     }
-    async function Lp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zp.E,
-        Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        zp = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (zp && "string" === typeof op && function() {
-          if (null === vp) {
+    async function wY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : lY.E,
+        HY = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        vY = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (vY && "string" === typeof QY && function() {
+          if (null === AY) {
             if ("undefined" === typeof window) return !1;
-            let pp = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === pp) try {
-              pp = window.localStorage.getItem("labAtlasReuse")
+            let YY = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === YY) try {
+              YY = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            vp = "off" !== pp
+            AY = "off" !== YY
           }
-          return vp
+          return AY
         }()) {
-        const Zp = function(pp, op, gp, Zp) {
-          const Tp = `${gp} ${pp}`,
-            zp = dp.get(Tp);
-          if (void 0 === zp) {
-            const zp = {
-              key: Tp,
-              holders: new Set([Zp]),
-              loaded: kp(pp, op, gp, !0)
+        const lY = function(YY, QY, bY, lY) {
+          const HY = `${bY} ${YY}`,
+            vY = DY.get(HY);
+          if (void 0 === vY) {
+            const vY = {
+              key: HY,
+              holders: new Set([lY]),
+              loaded: dY(YY, QY, bY, !0)
             };
-            return dp.set(Tp, zp), zp.loaded.then((pp => {
-              Vp.set(pp.id, zp)
+            return DY.set(HY, vY), vY.loaded.then((YY => {
+              GY.set(YY.id, vY)
             }), (() => {
-              dp.get(Tp) === zp && dp.delete(Tp)
-            })), zp.loaded
+              DY.get(HY) === vY && DY.delete(HY)
+            })), vY.loaded
           }
-          if (zp.holders.has(Zp)) return null;
-          return zp.holders.add(Zp), zp.loaded.catch((() => kp(pp, op, gp, !0)))
-        }(op, gp, Tp, pp);
-        if (null !== Zp) return Zp
+          if (vY.holders.has(lY)) return null;
+          return vY.holders.add(lY), vY.loaded.catch((() => dY(YY, QY, bY, !0)))
+        }(QY, bY, HY, YY);
+        if (null !== lY) return lY
       }
-      return kp(op, gp, Tp, zp)
+      return dY(QY, bY, HY, vY)
     }
-    async function kp(pp, op, gp, Zp) {
-      const Dp = "string" === typeof pp ? pp : null,
-        ap = await lp(pp, op),
-        Bp = await qp(ap, Dp, gp),
+    async function dY(YY, QY, bY, lY) {
+      const BY = "string" === typeof YY ? YY : null,
+        VY = await ZY(YY, QY),
+        yY = await oY(VY, BY, bY),
         {
-          width: Ip,
-          height: bp
-        } = Bp,
-        jp = Up++;
-      return Zp && Ip * bp * 4 >= ((0, Tp.k)() ? Op : zp) && rp.set(jp, {
-        bytes: ap.slice(),
-        url: Dp,
-        orientation: gp,
+          width: pY,
+          height: fY
+        } = yY,
+        CY = KY++;
+      return lY && pY * fY * 4 >= ((0, HY.g)() ? qY : vY) && eY.set(CY, {
+        bytes: VY.slice(),
+        url: BY,
+        orientation: bY,
         decoding: !1,
         failures: 0
-      }), Fp(jp, Bp), {
-        id: jp,
-        width: Ip,
-        height: bp
+      }), PY(CY, yY), {
+        id: CY,
+        width: pY,
+        height: fY
       }
     }
 
-    function Mp(pp, op) {
-      const gp = Vp.get(op);
-      void 0 !== gp && (!gp.holders.delete(pp) || gp.holders.size > 0) || Xp(op)
+    function gY(YY, QY) {
+      const bY = GY.get(QY);
+      void 0 !== bY && (!bY.holders.delete(YY) || bY.holders.size > 0) || iY(QY)
     }
 
-    function np(pp) {
-      const op = Vp.get(pp);
-      void 0 !== op && op.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${pp} is shared: releaseHeldImage releases it once its last holder does`) : Xp(pp)
+    function zY(YY) {
+      const QY = GY.get(YY);
+      void 0 !== QY && QY.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${YY} is shared: releaseHeldImage releases it once its last holder does`) : iY(YY)
     }
 
-    function Xp(pp) {
-      var op;
-      const gp = Vp.get(pp);
-      void 0 !== gp && (Vp.delete(pp), dp.get(gp.key) === gp && dp.delete(gp.key)), rp.delete(pp);
-      const Zp = ip.get(pp);
-      if (Zp) return Zp.close(), void ip.delete(pp);
-      null === (op = Cp) || void 0 === op || op.p_(pp)
+    function iY(YY) {
+      var QY;
+      const bY = GY.get(YY);
+      void 0 !== bY && (GY.delete(YY), DY.get(bY.key) === bY && DY.delete(bY.key)), eY.delete(YY);
+      const lY = xY.get(YY);
+      if (lY) return lY.close(), void xY.delete(YY);
+      null === (QY = FY) || void 0 === QY || QY.qYY(YY)
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

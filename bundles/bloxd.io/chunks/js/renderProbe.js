@@ -1,17 +1,17 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  55583: (pp, op, gp) => {
-    gp.d(op, {
-      startRenderProbe: () => lp
+  55786: (YY, QY, bY) => {
+    bY.d(QY, {
+      startRenderProbe: () => ZY
     });
-    var Zp = gp(784),
-      Tp = gp(6534),
-      zp = gp(1735),
-      Op = gp(6619);
-    const Dp = 1e3,
-      ap = 36e5,
-      Bp = [{
+    var lY = bY(745),
+      HY = bY(6524),
+      vY = bY(1688),
+      qY = bY(6626);
+    const BY = 1e3,
+      VY = 36e5,
+      yY = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function Ip(pp, op, gp) {
-      var Tp, zp;
-      return `${pp}; ${gp?`os ${gp.os}, gpu ${null!==(Tp=gp.gpuFamily)&&void 0!==Tp?Tp:"unknown"} ${null!==(zp=gp.gpuModel)&&void 0!==zp?zp:"unknown"}`:"device unknown"}, version ${Zp.e}; ${op}`
+    function pY(YY, QY, bY) {
+      var HY, vY;
+      return `${YY}; ${bY?`os ${bY.os}, gpu ${null!==(HY=bY.gpuFamily)&&void 0!==HY?HY:"unknown"} ${null!==(vY=bY.gpuModel)&&void 0!==vY?vY:"unknown"}`:"device unknown"}, version ${lY.e}; ${QY}`
     }
 
-    function lp(pp) {
-      var op;
-      const gp = null !== (op = null === pp || void 0 === pp ? void 0 : pp.backend) && void 0 !== op ? op : "none";
-      if ("webgl" !== gp) {
-        const pp = (0, Op.i)();
+    function ZY(YY) {
+      var QY;
+      const bY = null !== (QY = null === YY || void 0 === YY ? void 0 : YY.backend) && void 0 !== QY ? QY : "none";
+      if ("webgl" !== bY) {
+        const YY = (0, qY.f)();
         for (const {
-            field: op
+            field: QY
           }
-          of Bp) delete pp[op];
-        return void(0, zp.l)("renderprobe", `decode and particle probes not run: the renderer is ${gp}, and they read WebGL2's draws`)
+          of yY) delete YY[QY];
+        return void(0, vY.j)("renderprobe", `decode and particle probes not run: the renderer is ${bY}, and they read WebGL2's draws`)
       }
-      const Zp = (0, Op.i)();
+      const lY = (0, qY.f)();
       for (const {
-          field: lp,
-          name: bp
+          field: ZY,
+          name: fY
         }
-        of Bp)(0, Op.k)(Zp, lp, ["1", "pending"], ap, Dp).then((pp => {
-        void 0 !== pp && (0, zp.l)("renderprobe", Ip(bp, pp, (0, Tp.b)(!1)))
+        of yY)(0, qY.g)(lY, ZY, ["1", "pending"], VY, BY).then((YY => {
+        void 0 !== YY && (0, vY.j)("renderprobe", pY(fY, YY, (0, HY.b)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

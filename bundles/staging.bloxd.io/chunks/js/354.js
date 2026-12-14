@@ -1,26 +1,26 @@
 export const id = 354;
 export const ids = [354];
 export const modules = {
-  54680: (pp, op, gp) => {
-    function Zp() {
-      return Zp = Object.assign ? Object.assign.bind() : function(pp) {
-        for (var op = 1; op < arguments.length; op++) {
-          var gp = arguments[op];
-          for (var Zp in gp)({}).hasOwnProperty.call(gp, Zp) && (pp[Zp] = gp[Zp])
+  54877: (YY, QY, bY) => {
+    function lY() {
+      return lY = Object.assign ? Object.assign.bind() : function(YY) {
+        for (var QY = 1; QY < arguments.length; QY++) {
+          var bY = arguments[QY];
+          for (var lY in bY)({}).hasOwnProperty.call(bY, lY) && (YY[lY] = bY[lY])
         }
-        return pp
-      }, Zp.apply(null, arguments)
+        return YY
+      }, lY.apply(null, arguments)
     }
-    gp.d(op, {
-      e: () => bp,
-      h: () => Dp
+    bY.d(QY, {
+      d: () => fY,
+      e: () => BY
     });
-    var Tp = !1;
+    var HY = !1;
     try {
-      Tp = "undefined" !== typeof localStorage
-    } catch (qp) {}
-    var zp = "undefined" !== typeof process,
-      Op = Tp && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || zp && {
+      HY = "undefined" !== typeof localStorage
+    } catch (oY) {}
+    var vY = "undefined" !== typeof process,
+      qY = HY && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || vY && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(pp) {
+      }.DEBUG ? console.log : function(YY) {
         return ""
       };
 
-    function Dp(pp, op, gp, Tp, zp) {
-      void 0 === Tp && (Tp = {});
-      var Op = Zp({}, Ip(gp), Tp),
-        Dp = function(pp, op, gp, Tp, zp) {
-          var Op = [].concat(op),
-            Dp = jp(pp, gp, Tp),
-            ap = Dp.compilerHost,
-            Bp = Dp.updateFile,
-            Ip = Dp.deleteFile,
-            lp = new Map,
-            bp = 0,
-            qp = Zp({}, ap, {
+    function BY(YY, QY, bY, HY, vY) {
+      void 0 === HY && (HY = {});
+      var qY = lY({}, pY(bY), HY),
+        BY = function(YY, QY, bY, HY, vY) {
+          var qY = [].concat(QY),
+            BY = CY(YY, bY, HY),
+            VY = BY.compilerHost,
+            yY = BY.updateFile,
+            pY = BY.deleteFile,
+            ZY = new Map,
+            fY = 0,
+            oY = lY({}, VY, {
               getProjectVersion: function() {
-                return bp.toString()
+                return fY.toString()
               },
               getCompilationSettings: function() {
-                return gp
+                return bY
               },
               getCustomTransformers: function() {
-                return zp
+                return vY
               },
               getScriptFileNames: function() {
-                return Op.slice()
+                return qY.slice()
               },
-              getScriptSnapshot: function(op) {
-                var gp = pp.readFile(op);
-                if (gp && "string" === typeof gp) return Tp.ScriptSnapshot.fromString(gp)
+              getScriptSnapshot: function(QY) {
+                var bY = YY.readFile(QY);
+                if (bY && "string" === typeof bY) return HY.ScriptSnapshot.fromString(bY)
               },
-              getScriptVersion: function(pp) {
-                return lp.get(pp) || "0"
+              getScriptVersion: function(YY) {
+                return ZY.get(YY) || "0"
               },
-              writeFile: pp.writeFile
+              writeFile: YY.writeFile
             }),
-            Cp = {
-              languageServiceHost: qp,
-              updateFile: function(pp) {
-                bp++, lp.set(pp.fileName, bp.toString()), Op.includes(pp.fileName) || Op.push(pp.fileName), Bp(pp)
+            FY = {
+              languageServiceHost: oY,
+              updateFile: function(YY) {
+                fY++, ZY.set(YY.fileName, fY.toString()), qY.includes(YY.fileName) || qY.push(YY.fileName), yY(YY)
               },
-              deleteFile: function(pp) {
-                bp++, lp.set(pp.fileName, bp.toString());
-                var op = Op.indexOf(pp.fileName); - 1 !== op && Op.splice(op, 1), Ip(pp)
+              deleteFile: function(YY) {
+                fY++, ZY.set(YY.fileName, fY.toString());
+                var QY = qY.indexOf(YY.fileName); - 1 !== QY && qY.splice(QY, 1), pY(YY)
               }
             };
-          return Cp
-        }(pp, op, Op, gp, zp),
-        ap = Dp.languageServiceHost,
-        Bp = Dp.updateFile,
-        lp = Dp.deleteFile,
-        bp = gp.createLanguageService(ap),
-        qp = bp.getCompilerOptionsDiagnostics();
-      if (qp.length) {
-        var Cp = jp(pp, Tp, gp);
-        throw new Error(gp.formatDiagnostics(qp, Cp.compilerHost))
+          return FY
+        }(YY, QY, qY, bY, vY),
+        VY = BY.languageServiceHost,
+        yY = BY.updateFile,
+        ZY = BY.deleteFile,
+        fY = bY.createLanguageService(VY),
+        oY = fY.getCompilerOptionsDiagnostics();
+      if (oY.length) {
+        var FY = CY(YY, HY, bY);
+        throw new Error(bY.formatDiagnostics(oY, FY.compilerHost))
       }
       return {
         name: "vfs",
-        sys: pp,
-        languageService: bp,
-        getSourceFile: function(pp) {
-          var op;
-          return null == (op = bp.getProgram()) ? void 0 : op.getSourceFile(pp)
+        sys: YY,
+        languageService: fY,
+        getSourceFile: function(YY) {
+          var QY;
+          return null == (QY = fY.getProgram()) ? void 0 : QY.getSourceFile(YY)
         },
-        createFile: function(pp, op) {
-          Bp(gp.createSourceFile(pp, op, Op.target, !1))
+        createFile: function(YY, QY) {
+          yY(bY.createSourceFile(YY, QY, qY.target, !1))
         },
-        updateFile: function(pp, op, Zp) {
-          var Tp = bp.getProgram().getSourceFile(pp);
-          if (!Tp) throw new Error("Did not find a source file for " + pp);
-          var zp = Tp.text,
-            Op = null != Zp ? Zp : gp.createTextSpan(0, zp.length),
-            Dp = zp.slice(0, Op.start) + op + zp.slice(Op.start + Op.length),
-            ap = gp.updateSourceFile(Tp, Dp, {
-              span: Op,
-              newLength: op.length
+        updateFile: function(YY, QY, lY) {
+          var HY = fY.getProgram().getSourceFile(YY);
+          if (!HY) throw new Error("Did not find a source file for " + YY);
+          var vY = HY.text,
+            qY = null != lY ? lY : bY.createTextSpan(0, vY.length),
+            BY = vY.slice(0, qY.start) + QY + vY.slice(qY.start + qY.length),
+            VY = bY.updateSourceFile(HY, BY, {
+              span: qY,
+              newLength: QY.length
             });
-          Bp(ap)
+          yY(VY)
         },
-        deleteFile: function(pp) {
-          var op = bp.getProgram().getSourceFile(pp);
-          op && lp(op)
+        deleteFile: function(YY) {
+          var QY = fY.getProgram().getSourceFile(YY);
+          QY && ZY(QY)
         }
       }
     }
 
-    function ap(pp) {
-      throw new Error("Method '" + pp + "' is not implemented.")
+    function VY(YY) {
+      throw new Error("Method '" + YY + "' is not implemented.")
     }
 
-    function Bp(pp, op) {
+    function yY(YY, QY) {
       return function() {
-        for (var gp = arguments.length, Zp = new Array(gp), Tp = 0; Tp < gp; Tp++) Zp[Tp] = arguments[Tp];
-        var zp = op.apply(void 0, Zp),
-          Dp = "string" === typeof zp ? zp.slice(0, 80) + "..." : zp;
-        return Op.apply(void 0, ["> " + pp].concat(Zp)), Op("< " + Dp), zp
+        for (var bY = arguments.length, lY = new Array(bY), HY = 0; HY < bY; HY++) lY[HY] = arguments[HY];
+        var vY = QY.apply(void 0, lY),
+          BY = "string" === typeof vY ? vY.slice(0, 80) + "..." : vY;
+        return qY.apply(void 0, ["> " + YY].concat(lY)), qY("< " + BY), vY
       }
     }
-    var Ip = function(pp) {
-        return Zp({}, pp.getDefaultCompilerOptions(), {
-          jsx: pp.JsxEmit.React,
+    var pY = function(YY) {
+        return lY({}, YY.getDefaultCompilerOptions(), {
+          jsx: YY.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: pp.ModuleKind.ESNext,
+          module: YY.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, pp.versionMajorMinor && Number(pp.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, YY.versionMajorMinor && Number(YY.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: pp.ModuleResolutionKind.NodeJs
+          moduleResolution: YY.ModuleResolutionKind.NodeJs
         })
       },
-      lp = function(pp) {
-        return pp.replace("/", "/lib.").toLowerCase()
+      ZY = function(YY) {
+        return YY.replace("/", "/lib.").toLowerCase()
       };
 
-    function bp(pp) {
+    function fY(YY) {
       return {
         args: [],
         createDirectory: function() {
-          return ap("createDirectory")
+          return VY("createDirectory")
         },
-        directoryExists: Bp("directoryExists", (function(op) {
-          return Array.from(pp.keys()).some((function(pp) {
-            return pp.startsWith(op)
+        directoryExists: yY("directoryExists", (function(QY) {
+          return Array.from(YY.keys()).some((function(YY) {
+            return YY.startsWith(QY)
           }))
         })),
         exit: function() {
-          return ap("exit")
+          return VY("exit")
         },
-        fileExists: Bp("fileExists", (function(op) {
-          return pp.has(op) || pp.has(lp(op))
+        fileExists: yY("fileExists", (function(QY) {
+          return YY.has(QY) || YY.has(ZY(QY))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return ap("getExecutingFilePath")
+          return VY("getExecutingFilePath")
         },
-        readDirectory: Bp("readDirectory", (function(op) {
-          return "/" === op ? Array.from(pp.keys()) : []
+        readDirectory: yY("readDirectory", (function(QY) {
+          return "/" === QY ? Array.from(YY.keys()) : []
         })),
-        readFile: Bp("readFile", (function(op) {
-          var gp;
-          return null != (gp = pp.get(op)) ? gp : pp.get(lp(op))
+        readFile: yY("readFile", (function(QY) {
+          var bY;
+          return null != (bY = YY.get(QY)) ? bY : YY.get(ZY(QY))
         })),
-        resolvePath: function(pp) {
-          return pp
+        resolvePath: function(YY) {
+          return YY
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return ap("write")
+          return VY("write")
         },
-        writeFile: function(op, gp) {
-          pp.set(op, gp)
+        writeFile: function(QY, bY) {
+          YY.set(QY, bY)
         },
-        deleteFile: function(op) {
-          pp.delete(op)
+        deleteFile: function(QY) {
+          YY.delete(QY)
         }
       }
     }
 
-    function jp(pp, op, gp) {
-      var Tp = new Map;
+    function CY(YY, QY, bY) {
+      var HY = new Map;
       return {
-        compilerHost: Zp({}, pp, {
-          getCanonicalFileName: function(pp) {
-            return pp
+        compilerHost: lY({}, YY, {
+          getCanonicalFileName: function(YY) {
+            return YY
           },
           getDefaultLibFileName: function() {
-            return "/" + gp.getDefaultLibFileName(op)
+            return "/" + bY.getDefaultLibFileName(QY)
           },
           getNewLine: function() {
-            return pp.newLine
+            return YY.newLine
           },
-          getSourceFile: function(Zp, zp) {
-            var Op, Dp;
-            return Tp.get(Zp) || (Dp = gp.createSourceFile(Zp, pp.readFile(Zp), null != (Op = null != zp ? zp : op.target) ? Op : Ip(gp).target, !1), Tp.set(Dp.fileName, Dp), Dp)
+          getSourceFile: function(lY, vY) {
+            var qY, BY;
+            return HY.get(lY) || (BY = bY.createSourceFile(lY, YY.readFile(lY), null != (qY = null != vY ? vY : QY.target) ? qY : pY(bY).target, !1), HY.set(BY.fileName, BY), BY)
           },
           useCaseSensitiveFileNames: function() {
-            return pp.useCaseSensitiveFileNames
+            return YY.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(op) {
-          var gp = Tp.has(op.fileName);
-          return pp.writeFile(op.fileName, op.text), Tp.set(op.fileName, op), gp
+        updateFile: function(QY) {
+          var bY = HY.has(QY.fileName);
+          return YY.writeFile(QY.fileName, QY.text), HY.set(QY.fileName, QY), bY
         },
-        deleteFile: function(op) {
-          var gp = Tp.has(op.fileName);
-          return Tp.delete(op.fileName), pp.deleteFile(op.fileName), gp
+        deleteFile: function(QY) {
+          var bY = HY.has(QY.fileName);
+          return HY.delete(QY.fileName), YY.deleteFile(QY.fileName), bY
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

@@ -1,193 +1,193 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  7561: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => bp,
-      i: () => lp,
-      j: () => jp
+  7595: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => fY,
+      g: () => ZY,
+      i: () => CY
     });
-    var Zp = gp(1607),
-      Tp = (gp(7569), gp(1521)),
-      zp = gp(1396),
-      Op = gp.n(zp),
-      Dp = gp(1847),
-      ap = (gp(64), gp(6499)),
-      Bp = gp(1875),
-      Ip = gp(1620);
+    var lY = bY(1587),
+      HY = (bY(7600), bY(1517)),
+      vY = bY(1391),
+      qY = bY.n(vY),
+      BY = bY(1792),
+      VY = (bY(64), bY(6488)),
+      yY = bY(1813),
+      pY = bY(1418);
 
-    function lp(pp) {
+    function ZY(YY) {
       let {
-        children: op,
-        label: gp,
-        className: zp,
-        circleInfoText: ap,
-        disabled: lp,
-        onLabelClick: bp
-      } = pp;
+        children: QY,
+        label: bY,
+        className: vY,
+        circleInfoText: VY,
+        disabled: ZY,
+        onLabelClick: fY
+      } = YY;
       const {
-        t: jp
-      } = (0, Tp.D)(), qp = (0, Ip.jsxs)(Zp.b, {
+        t: CY
+      } = (0, HY.B)(), oY = (0, pY.jsxs)(lY.c, {
         level: 2,
         surface: "panel",
-        className: Op()("Label", {
-          ClickableLabel: void 0 !== bp
+        className: qY()("Label", {
+          ClickableLabel: void 0 !== fY
         }),
-        onClick: bp,
-        children: [jp(gp), ap && (0, Ip.jsx)(Bp.e, {
+        onClick: fY,
+        children: [CY(bY), VY && (0, pY.jsx)(yY.e, {
           name: "circle-info"
         })]
       });
-      return (0, Ip.jsxs)("div", {
-        className: Op()("LabeledInput", {
-          [zp]: zp,
-          DisabledLabelInput: lp
+      return (0, pY.jsxs)("div", {
+        className: qY()("LabeledInput", {
+          [vY]: vY,
+          DisabledLabelInput: ZY
         }),
-        children: [ap && (0, Ip.jsx)(Dp.d, {
-          tooltipInner: (0, Ip.jsx)("div", {
+        children: [VY && (0, pY.jsx)(BY.g, {
+          tooltipInner: (0, pY.jsx)("div", {
             className: "LabeledInputTooltip",
-            children: jp(ap)
+            children: CY(VY)
           }),
-          children: qp
-        }), !ap && qp, op]
+          children: oY
+        }), !VY && oY, QY]
       })
     }
 
-    function bp(pp) {
+    function fY(YY) {
       let {
-        checked: op,
-        setChecked: gp,
-        disabled: Tp = !1
-      } = pp;
-      return (0, Ip.jsx)(Zp.b, {
+        checked: QY,
+        setChecked: bY,
+        disabled: HY = !1
+      } = YY;
+      return (0, pY.jsx)(lY.c, {
         level: 2,
         surface: "panel",
         className: "OtherInput ClickableOtherInput",
         "data-pad-focusable": !0,
-        "aria-disabled": Tp || void 0,
-        onClick: pp => {
-          Tp || gp(!op)
+        "aria-disabled": HY || void 0,
+        onClick: YY => {
+          HY || bY(!QY)
         },
-        children: (0, Ip.jsx)(ap.d, {
-          checked: op,
-          onChange: pp => {
-            gp(pp.target.checked)
+        children: (0, pY.jsx)(VY.c, {
+          checked: QY,
+          onChange: YY => {
+            bY(YY.target.checked)
           },
-          disabled: Tp
+          disabled: HY
         })
       })
     }
 
-    function jp(pp) {
+    function CY(YY) {
       let {
-        checked: op,
-        setChecked: gp,
-        disabled: Zp
-      } = pp;
-      return (0, Ip.jsx)("div", {
-        className: Op()("SwitchContainer", {
-          SwitchContainerDisabled: Zp
+        checked: QY,
+        setChecked: bY,
+        disabled: lY
+      } = YY;
+      return (0, pY.jsx)("div", {
+        className: qY()("SwitchContainer", {
+          SwitchContainerDisabled: lY
         }),
         onClick: () => {
-          Zp || gp(!op)
+          lY || bY(!QY)
         },
-        children: (0, Ip.jsx)(ap.d, {
-          checked: op,
-          onChange: pp => {
-            gp(pp.target.checked)
+        children: (0, pY.jsx)(VY.c, {
+          checked: QY,
+          onChange: YY => {
+            bY(YY.target.checked)
           },
-          disabled: !!Zp
+          disabled: !!lY
         })
       })
     }
   },
-  7574: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Ip
+  7604: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => pY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(6752),
-      Op = gp(1521),
-      Dp = gp(1607),
-      ap = gp(1620);
-    const Bp = [...zp.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(6793),
+      qY = bY(1517),
+      BY = bY(1587),
+      VY = bY(1418);
+    const yY = [...vY.n, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function Ip(pp) {
+    function pY(YY) {
       const {
-        disabled: op,
-        hideWrapper: gp
-      } = pp, {
-        t: Zp
-      } = (0, Op.D)(), Tp = (pp.advancedMode ? Bp.map((op => [op, pp.callbacks[op]])) : zp.i.map((op => [op, pp.callbacks[op]]))).map((pp => {
-        let [gp, Zp] = pp;
-        return (0, ap.jsx)(lp, {
-          plugin: gp,
-          callbacks: Zp,
-          disabled: op
-        }, gp)
+        disabled: QY,
+        hideWrapper: bY
+      } = YY, {
+        t: lY
+      } = (0, qY.B)(), HY = (YY.advancedMode ? yY.map((QY => [QY, YY.callbacks[QY]])) : vY.n.map((QY => [QY, YY.callbacks[QY]]))).map((YY => {
+        let [bY, lY] = YY;
+        return (0, VY.jsx)(ZY, {
+          plugin: bY,
+          callbacks: lY,
+          disabled: QY
+        }, bY)
       }));
-      return gp ? (0, ap.jsx)("div", {
+      return bY ? (0, VY.jsx)("div", {
         className: "PluginsGrid",
-        children: Tp
-      }) : (0, ap.jsxs)("div", {
+        children: HY
+      }) : (0, VY.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, ap.jsx)("div", {
+        children: [(0, VY.jsx)("div", {
           className: "SectionTitle",
-          children: Zp("worldBuilder:pluginsSection")
-        }), (0, ap.jsx)(Dp.b, {
+          children: lY("worldBuilder:pluginsSection")
+        }), (0, VY.jsx)(BY.c, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: Tp
+          children: HY
         })]
       })
     }
 
-    function lp(pp) {
+    function ZY(YY) {
       let {
-        plugin: op,
+        plugin: QY,
         callbacks: {
-          isEnabled: gp,
-          dF: Zp
+          isEnabled: bY,
+          sG: lY
         },
-        disabled: zp
-      } = pp;
+        disabled: vY
+      } = YY;
       const {
-        t: Bp
-      } = (0, Op.D)(), Ip = gp();
-      return (0, ap.jsxs)(Dp.b, {
+        t: yY
+      } = (0, qY.B)(), pY = bY();
+      return (0, VY.jsxs)(BY.c, {
         level: 2,
-        className: Tp()("PluginCard", {
-          PluginCardEnabled: Ip,
-          PluginCardDisabledForm: zp
+        className: HY()("PluginCard", {
+          PluginCardEnabled: pY,
+          PluginCardDisabledForm: vY
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": zp || void 0,
+        "aria-disabled": vY || void 0,
         onClick: () => {
-          zp || Zp(!Ip)
+          vY || lY(!pY)
         },
-        children: [(0, ap.jsx)("div", {
+        children: [(0, VY.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, ap.jsx)("img", {
-            src: `/textures/games/classic/customGames/${op}.png`,
-            alt: op
+          children: (0, VY.jsx)("img", {
+            src: `/textures/games/classic/customGames/${QY}.png`,
+            alt: QY
           })
-        }), (0, ap.jsxs)("div", {
+        }), (0, VY.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, ap.jsx)("div", {
+          children: [(0, VY.jsx)("div", {
             className: "PluginCardTitle",
-            children: Bp(bp[op])
-          }), (0, ap.jsx)("div", {
+            children: yY(fY[QY])
+          }), (0, VY.jsx)("div", {
             className: "PluginCardDescription",
-            children: Bp(jp[op])
+            children: yY(CY[QY])
           })]
-        }), (0, ap.jsx)("span", {
+        }), (0, VY.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Bp(Ip ? "general:on" : "general:off")
+          children: yY(pY ? "general:on" : "general:off")
         })]
       })
     }
-    const bp = {
+    const fY = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -196,7 +196,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      jp = {
+      CY = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -206,588 +206,588 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  7585: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp
+  7615: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => yY
     });
-    var Zp = gp(1396),
-      Tp = gp.n(Zp),
-      zp = gp(1521),
-      Op = gp(1875),
-      Dp = gp(1620);
+    var lY = bY(1391),
+      HY = bY.n(lY),
+      vY = bY(1517),
+      qY = bY(1813),
+      BY = bY(1418);
 
-    function ap(pp) {
+    function VY(YY) {
       let {
-        textKey: op,
-        allowed: gp
-      } = pp;
+        textKey: QY,
+        allowed: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, zp.D)();
-      return (0, Dp.jsxs)("li", {
-        className: Tp()("PolicyListItem", gp ? "Allowed" : "NotAllowed"),
-        children: [(0, Dp.jsx)(Op.e, {
-          name: gp ? "check" : "x"
-        }), (0, Dp.jsx)("span", {
-          children: Zp(op)
+        t: lY
+      } = (0, vY.B)();
+      return (0, BY.jsxs)("li", {
+        className: HY()("PolicyListItem", bY ? "Allowed" : "NotAllowed"),
+        children: [(0, BY.jsx)(qY.e, {
+          name: bY ? "check" : "x"
+        }), (0, BY.jsx)("span", {
+          children: lY(QY)
         })]
       })
     }
 
-    function Bp(pp) {
+    function yY(YY) {
       let {
-        allowed: op,
-        notAllowed: gp
-      } = pp;
-      return (0, Dp.jsxs)("ul", {
+        allowed: QY,
+        notAllowed: bY
+      } = YY;
+      return (0, BY.jsxs)("ul", {
         className: "PolicyList",
-        children: [op.map((pp => (0, Dp.jsx)(ap, {
-          textKey: pp,
+        children: [QY.map((YY => (0, BY.jsx)(VY, {
+          textKey: YY,
           allowed: !0
-        }, pp))), gp.map((pp => (0, Dp.jsx)(ap, {
-          textKey: pp,
+        }, YY))), bY.map((YY => (0, BY.jsx)(VY, {
+          textKey: YY,
           allowed: !1
-        }, pp)))]
+        }, YY)))]
       })
     }
   },
-  7579: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Vp,
-      f: () => vp
+  7611: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => GY,
+      d: () => AY
     });
-    var Zp = gp(64),
-      Tp = gp(1396),
-      zp = gp.n(Tp),
-      Op = gp(79),
-      Dp = gp(3957),
-      ap = gp(1521),
-      Bp = gp(7561),
-      Ip = gp(1875),
-      lp = gp(1844),
-      bp = gp(1954),
-      jp = gp(6706),
-      qp = gp(7585),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1391),
+      vY = bY.n(HY),
+      qY = bY(84),
+      BY = bY(3857),
+      VY = bY(1517),
+      yY = bY(7595),
+      pY = bY(1813),
+      ZY = bY(1785),
+      fY = bY(1900),
+      CY = bY(6744),
+      oY = bY(7615),
+      FY = bY(1418);
 
-    function ip(pp) {
-      return (0, Op.createPortal)((0, Cp.jsx)(lp.c, {
-        ...pp
+    function xY(YY) {
+      return (0, qY.createPortal)((0, FY.jsx)(ZY.d, {
+        ...YY
       }), document.body)
     }
-    const Up = Dp.C.map((pp => `worldBuilder:publishingPolicy_${pp}`)),
-      rp = Object.keys(Dp.G).map((pp => `worldBuilder:publishingPolicy_${pp}`));
+    const KY = BY.B.map((YY => `worldBuilder:publishingPolicy_${YY}`)),
+      eY = Object.keys(BY.E).map((YY => `worldBuilder:publishingPolicy_${YY}`));
 
-    function dp(pp) {
+    function DY(YY) {
       let {
-        onScrolledToEnd: op
-      } = pp;
-      const gp = (0, Zp.useRef)(null),
+        onScrolledToEnd: QY
+      } = YY;
+      const bY = (0, lY.useRef)(null),
         {
-          after: Tp
-        } = (0, jp.e)(gp, "y");
-      return (0, Zp.useEffect)((() => {
-        Tp || null === op || void 0 === op || op()
-      }), [Tp, op]), (0, Cp.jsx)("div", {
-        ref: gp,
-        className: zp()("PublishingPolicyRows", {
-          PublishingPolicyRowsMoreBelow: Tp
+          after: HY
+        } = (0, CY.f)(bY, "y");
+      return (0, lY.useEffect)((() => {
+        HY || null === QY || void 0 === QY || QY()
+      }), [HY, QY]), (0, FY.jsx)("div", {
+        ref: bY,
+        className: vY()("PublishingPolicyRows", {
+          PublishingPolicyRowsMoreBelow: HY
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
-        children: (0, Cp.jsx)(qp.d, {
-          allowed: Up,
-          notAllowed: rp
+        children: (0, FY.jsx)(oY.b, {
+          allowed: KY,
+          notAllowed: eY
         })
       })
     }
 
-    function Vp(pp) {
+    function GY(YY) {
       let {
-        onAnswer: op
-      } = pp;
-      const [gp, Tp] = (0, Zp.useState)(!1), [zp, Op] = (0, Zp.useState)(!1), Dp = (0, Zp.useCallback)((() => {
-        Op(!0)
+        onAnswer: QY
+      } = YY;
+      const [bY, HY] = (0, lY.useState)(!1), [vY, qY] = (0, lY.useState)(!1), BY = (0, lY.useCallback)((() => {
+        qY(!0)
       }), []);
-      return (0, Cp.jsx)(ip, {
+      return (0, FY.jsx)(xY, {
         close: () => {
-          op(!1)
+          QY(!1)
         },
         disableExitButton: !0,
-        body: (0, Cp.jsxs)(lp.i, {
+        body: (0, FY.jsxs)(ZY.h, {
           className: "PublishingPolicyPopup",
           title: "worldBuilder:publishingPolicy",
           padStartsOn: "content",
           confirm: {
             text: "worldBuilder:publishAsGame",
-            disabled: !gp,
+            disabled: !bY,
             onClick: () => {
-              op(!0)
+              QY(!0)
             }
           },
           cancel: {
             text: "general:cancel",
             onClick: () => {
-              op(!1)
+              QY(!1)
             }
           },
-          children: [(0, Cp.jsx)(dp, {
-            onScrolledToEnd: Dp
-          }), (0, Cp.jsx)(Bp.i, {
+          children: [(0, FY.jsx)(DY, {
+            onScrolledToEnd: BY
+          }), (0, FY.jsx)(yY.g, {
             className: "PublishingPolicyAgree",
-            label: zp ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
-            disabled: !zp,
+            label: vY ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+            disabled: !vY,
             onLabelClick: () => {
-              Tp(!gp)
+              HY(!bY)
             },
-            children: (0, Cp.jsx)(Bp.e, {
-              checked: gp,
-              setChecked: Tp,
-              disabled: !zp
+            children: (0, FY.jsx)(yY.e, {
+              checked: bY,
+              setChecked: HY,
+              disabled: !vY
             })
           })]
         })
       })
     }
 
-    function vp() {
+    function AY() {
       const {
-        t: pp
-      } = (0, ap.D)(), [op, gp] = (0, Zp.useState)(!1);
-      return (0, Cp.jsxs)(Cp.Fragment, {
-        children: [(0, Cp.jsxs)(bp.Y, {
+        t: YY
+      } = (0, VY.B)(), [QY, bY] = (0, lY.useState)(!1);
+      return (0, FY.jsxs)(FY.Fragment, {
+        children: [(0, FY.jsxs)(fY.Y, {
           className: "PublishingPolicyLink",
           onClick: () => {
-            gp(!0)
+            bY(!0)
           },
-          children: [(0, Cp.jsx)(Ip.e, {
+          children: [(0, FY.jsx)(pY.e, {
             name: "shield-halved"
-          }), " ", pp("worldBuilder:publishingPolicy")]
-        }), op && (0, Cp.jsx)(ip, {
+          }), " ", YY("worldBuilder:publishingPolicy")]
+        }), QY && (0, FY.jsx)(xY, {
           close: () => {
-            gp(!1)
+            bY(!1)
           },
-          body: (0, Cp.jsx)(lp.i, {
+          body: (0, FY.jsx)(ZY.h, {
             className: "PublishingPolicyPopup",
             title: "worldBuilder:publishingPolicy",
-            children: (0, Cp.jsx)(dp, {})
+            children: (0, FY.jsx)(DY, {})
           })
         })]
       })
     }
   },
-  7556: (pp, op, gp) => {
-    gp.d(op, {
-      l: () => Ao,
-      e: () => Fo,
-      i: () => Ro,
-      n: () => yo
+  7588: (YY, QY, bY) => {
+    bY.d(QY, {
+      j: () => LQ,
+      e: () => AQ,
+      i: () => GQ,
+      k: () => mQ
     });
-    var Zp = gp(64),
-      Tp = gp(1840),
-      zp = gp(1954),
-      Op = gp(2279),
-      Dp = gp(1521),
-      ap = gp(1962),
-      Bp = gp(1847),
-      Ip = gp(1875),
-      lp = gp(421),
-      bp = gp(1396),
-      jp = gp.n(bp),
-      qp = gp(432),
-      Cp = gp(6752),
-      ip = gp(812),
-      Up = gp(7561),
-      rp = gp(5319),
-      dp = gp(7574),
-      Vp = gp(1607),
-      vp = gp(1620);
+    var lY = bY(64),
+      HY = bY(1776),
+      vY = bY(1900),
+      qY = bY(2213),
+      BY = bY(1517),
+      VY = bY(1914),
+      yY = bY(1792),
+      pY = bY(1813),
+      ZY = bY(425),
+      fY = bY(1391),
+      CY = bY.n(fY),
+      oY = bY(438),
+      FY = bY(6793),
+      xY = bY(769),
+      KY = bY(7595),
+      eY = bY(5223),
+      DY = bY(7604),
+      GY = bY(1587),
+      AY = bY(1418);
 
-    function Sp(pp) {
+    function LY(YY) {
       let {
-        icon: op,
-        title: gp,
-        disabled: Zp,
-        children: Tp
-      } = pp;
-      return (0, vp.jsxs)(Vp.b, {
+        icon: QY,
+        title: bY,
+        disabled: lY,
+        children: HY
+      } = YY;
+      return (0, AY.jsxs)(GY.c, {
         level: 3,
         surface: "control",
-        className: jp()("ManageCard", {
-          ManageCardDisabled: Zp
+        className: CY()("ManageCard", {
+          ManageCardDisabled: lY
         }),
-        children: [(0, vp.jsxs)("div", {
+        children: [(0, AY.jsxs)("div", {
           className: "ManageCardHead",
-          children: [(0, vp.jsx)("div", {
+          children: [(0, AY.jsx)("div", {
             className: "ManageCardIcon",
-            children: (0, vp.jsx)(Ip.e, {
-              name: op
+            children: (0, AY.jsx)(pY.e, {
+              name: QY
             })
-          }), (0, vp.jsx)("div", {
-            children: (0, vp.jsx)("h2", {
+          }), (0, AY.jsx)("div", {
+            children: (0, AY.jsx)("h2", {
               className: "ManageCardTitle",
-              children: gp
+              children: bY
             })
           })]
-        }), (0, vp.jsxs)("div", {
+        }), (0, AY.jsxs)("div", {
           className: "ManageCardBody",
-          children: [Tp, Zp && (0, vp.jsx)("div", {
+          children: [HY, lY && (0, AY.jsx)("div", {
             className: "ManageCardDisabledOverlay"
           })]
         })]
       })
     }
 
-    function Rp(pp) {
+    function mY(YY) {
       let {
-        label: op,
-        caption: gp,
-        children: Zp
-      } = pp;
-      return (0, vp.jsxs)("div", {
+        label: QY,
+        caption: bY,
+        children: lY
+      } = YY;
+      return (0, AY.jsxs)("div", {
         className: "ManageStackedField",
-        children: [(0, vp.jsx)("div", {
+        children: [(0, AY.jsx)("div", {
           className: "ManageStackedFieldLabel",
-          children: op
-        }), Zp, gp && (0, vp.jsx)("div", {
+          children: QY
+        }), lY, bY && (0, AY.jsx)("div", {
           className: "ManageStackedFieldCaption",
-          children: gp
+          children: bY
         })]
       })
     }
 
-    function Fp(pp) {
+    function PY(YY) {
       let {
-        label: op,
-        caption: gp,
-        disabled: Zp,
-        children: Tp
-      } = pp;
-      return (0, vp.jsxs)("div", {
-        className: jp()("ManageField", {
-          ManageFieldDisabled: Zp
+        label: QY,
+        caption: bY,
+        disabled: lY,
+        children: HY
+      } = YY;
+      return (0, AY.jsxs)("div", {
+        className: CY()("ManageField", {
+          ManageFieldDisabled: lY
         }),
-        children: [(0, vp.jsxs)("div", {
+        children: [(0, AY.jsxs)("div", {
           className: "ManageFieldText",
-          children: [(0, vp.jsx)("div", {
+          children: [(0, AY.jsx)("div", {
             className: "ManageFieldLabel",
-            children: op
-          }), (0, vp.jsx)("div", {
+            children: QY
+          }), (0, AY.jsx)("div", {
             className: "ManageFieldCaption",
-            children: gp
+            children: bY
           })]
-        }), (0, vp.jsx)("div", {
+        }), (0, AY.jsx)("div", {
           className: "ManageFieldControl",
-          children: Tp
+          children: HY
         })]
       })
     }
 
-    function Ap(pp) {
-      var op, gp;
+    function rY(YY) {
+      var QY, bY;
       let {
-        schematicData: Zp,
-        updateSchematicData: Tp,
-        publishFormEnabled: zp,
-        formEnabled: Op
-      } = pp;
+        schematicData: lY,
+        updateSchematicData: HY,
+        publishFormEnabled: vY,
+        formEnabled: qY
+      } = YY;
       const {
-        t: ap
-      } = (0, Dp.D)(), Bp = !zp, Ip = {
+        t: VY
+      } = (0, BY.B)(), yY = !vY, pY = {
         tpRequests: {
-          isEnabled: () => !Zp.disableTpRequests,
-          dF: pp => Tp("disableTpRequests", !pp)
+          isEnabled: () => !lY.disableTpRequests,
+          sG: YY => HY("disableTpRequests", !YY)
         },
         spawnProtection: {
-          isEnabled: () => !Zp.disableSpawnProtection,
-          dF: pp => Tp("disableSpawnProtection", !pp)
+          isEnabled: () => !lY.disableSpawnProtection,
+          sG: YY => HY("disableSpawnProtection", !YY)
         },
         spawnReset: {
-          isEnabled: () => !!Zp.enableSpawnReset,
-          dF: pp => Tp("enableSpawnReset", pp)
+          isEnabled: () => !!lY.enableSpawnReset,
+          sG: YY => HY("enableSpawnReset", YY)
         },
         smpMarketplace: {
-          isEnabled: () => !!Zp.enableSmpMarketplace,
-          dF: pp => Tp("enableSmpMarketplace", pp)
+          isEnabled: () => !!lY.enableSmpMarketplace,
+          sG: YY => HY("enableSmpMarketplace", YY)
         },
         survivalGuns: {
-          isEnabled: () => !!Zp.enableSurvivalGuns,
-          dF: pp => Tp("enableSurvivalGuns", pp)
+          isEnabled: () => !!lY.enableSurvivalGuns,
+          sG: YY => HY("enableSurvivalGuns", YY)
         },
         fallDamage: {
-          isEnabled: () => !Zp.disableFallDamage,
-          dF: pp => Tp("disableFallDamage", !pp)
+          isEnabled: () => !lY.disableFallDamage,
+          sG: YY => HY("disableFallDamage", !YY)
         },
         dayNight: {
-          isEnabled: () => !!Zp.enableDayNight,
-          dF: pp => Tp("enableDayNight", pp)
+          isEnabled: () => !!lY.enableDayNight,
+          sG: YY => HY("enableDayNight", YY)
         }
       };
-      return (0, vp.jsxs)(vp.Fragment, {
-        children: [!1 === Zp.schematicContainsSpawnBlock && (0, vp.jsx)("div", {
+      return (0, AY.jsxs)(AY.Fragment, {
+        children: [!1 === lY.schematicContainsSpawnBlock && (0, AY.jsx)("div", {
           className: "ManageWarningBanner",
-          children: ap("worldBuilder:mustContainSpawnBlock")
-        }), (0, vp.jsxs)("div", {
+          children: VY("worldBuilder:mustContainSpawnBlock")
+        }), (0, AY.jsxs)("div", {
           className: "ManageSettingsGrid",
-          children: [(0, vp.jsxs)(Sp, {
+          children: [(0, AY.jsxs)(LY, {
             icon: "globe",
-            title: ap("worldBuilder:worldRulesSection"),
-            disabled: !Op,
-            children: [(0, vp.jsx)(Fp, {
-              label: ap("classic:defaultGamemode"),
-              caption: ap("classic:defaultGamemodeDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(rp.d, {
+            title: VY("worldBuilder:worldRulesSection"),
+            disabled: !qY,
+            children: [(0, AY.jsx)(PY, {
+              label: VY("classic:defaultGamemode"),
+              caption: VY("classic:defaultGamemodeDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(eY.d, {
                 controlClassName: "ManageDropdown",
-                options: Cp.C.map((pp => ({
-                  value: pp,
-                  label: qp.y[pp]
+                options: FY.D.map((YY => ({
+                  value: YY,
+                  label: oY.r[YY]
                 }))),
-                value: Zp.defaultGamemode,
-                onChange: pp => Tp("defaultGamemode", pp.value)
+                value: lY.defaultGamemode,
+                onChange: YY => HY("defaultGamemode", YY.value)
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:voidDeathHeight"),
-              caption: ap("classic:voidDeathHeightDescription"),
-              disabled: Bp,
-              children: (0, vp.jsxs)("div", {
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:voidDeathHeight"),
+              caption: VY("classic:voidDeathHeightDescription"),
+              disabled: yY,
+              children: (0, AY.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, vp.jsx)("input", {
+                children: [(0, AY.jsx)("input", {
                   type: "number",
-                  max: ip.B,
-                  value: null !== (op = Zp.voidDeathHeight) && void 0 !== op ? op : "",
-                  onChange: pp => {
-                    const op = parseInt(pp.target.value);
-                    Tp("voidDeathHeight", op)
+                  max: xY.A,
+                  value: null !== (QY = lY.voidDeathHeight) && void 0 !== QY ? QY : "",
+                  onChange: YY => {
+                    const QY = parseInt(YY.target.value);
+                    HY("voidDeathHeight", QY)
                   }
-                }), (0, vp.jsx)("span", {
+                }), (0, AY.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: ap("worldBuilder:blocksUnit")
+                  children: VY("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:worldBorder"),
-              caption: ap("classic:worldBorderDescription"),
-              disabled: Bp,
-              children: (0, vp.jsxs)("div", {
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:worldBorder"),
+              caption: VY("classic:worldBorderDescription"),
+              disabled: yY,
+              children: (0, AY.jsxs)("div", {
                 className: "ManageNumberField",
-                children: [(0, vp.jsx)("input", {
+                children: [(0, AY.jsx)("input", {
                   type: "number",
-                  min: ip.L,
-                  max: ip.F,
-                  placeholder: ap("worldBuilder:noWorldBorderLimit"),
-                  value: null !== (gp = Zp.worldBorder) && void 0 !== gp ? gp : "",
-                  onChange: pp => {
-                    const op = parseInt(pp.target.value);
-                    Tp("worldBorder", isNaN(op) ? null : op)
+                  min: xY.H,
+                  max: xY.B,
+                  placeholder: VY("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (bY = lY.worldBorder) && void 0 !== bY ? bY : "",
+                  onChange: YY => {
+                    const QY = parseInt(YY.target.value);
+                    HY("worldBorder", isNaN(QY) ? null : QY)
                   }
-                }), (0, vp.jsx)("span", {
+                }), (0, AY.jsx)("span", {
                   className: "ManageFieldUnit",
-                  children: ap("worldBuilder:blocksUnit")
+                  children: VY("worldBuilder:blocksUnit")
                 })]
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:disableMobs"),
-              caption: ap("classic:disableMobsDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(Up.j, {
-                checked: Zp.disableMobs,
-                setChecked: pp => Tp("disableMobs", pp),
-                disabled: Bp
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:disableMobs"),
+              caption: VY("classic:disableMobsDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(KY.i, {
+                checked: lY.disableMobs,
+                setChecked: YY => HY("disableMobs", YY),
+                disabled: yY
               })
             })]
-          }), (0, vp.jsxs)(Sp, {
+          }), (0, AY.jsxs)(LY, {
             icon: "user-group",
-            title: ap("worldBuilder:playerAndLobbySection"),
-            disabled: !Op,
-            children: [(0, vp.jsx)(Fp, {
-              label: ap("classic:disableKeepInventory"),
-              caption: ap("classic:disableKeepInventoryDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(Up.j, {
-                checked: Zp.disableKeepInventory,
-                setChecked: pp => Tp("disableKeepInventory", pp),
-                disabled: Bp
+            title: VY("worldBuilder:playerAndLobbySection"),
+            disabled: !qY,
+            children: [(0, AY.jsx)(PY, {
+              label: VY("classic:disableKeepInventory"),
+              caption: VY("classic:disableKeepInventoryDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(KY.i, {
+                checked: lY.disableKeepInventory,
+                setChecked: YY => HY("disableKeepInventory", YY),
+                disabled: yY
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:persistInventory"),
-              caption: ap("classic:persistInventoryDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(rp.d, {
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:persistInventory"),
+              caption: VY("classic:persistInventoryDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(eY.d, {
                 controlClassName: "ManageDropdown",
-                options: Cp.m.map((pp => ({
-                  value: pp,
-                  label: qp.k[pp]
+                options: FY.o.map((YY => ({
+                  value: YY,
+                  label: oY.k[YY]
                 }))),
-                value: Zp.persistInventory,
-                onChange: pp => Tp("persistInventory", pp.value)
+                value: lY.persistInventory,
+                onChange: YY => HY("persistInventory", YY.value)
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:persistWorld"),
-              caption: ap("classic:persistWorldDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(Up.j, {
-                checked: Zp.persistWorld,
-                setChecked: pp => Tp("persistWorld", pp),
-                disabled: Bp
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:persistWorld"),
+              caption: VY("classic:persistWorldDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(KY.i, {
+                checked: lY.persistWorld,
+                setChecked: YY => HY("persistWorld", YY),
+                disabled: yY
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:disableLobbySpawn"),
-              caption: ap("classic:disableLobbySpawnDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(Up.j, {
-                checked: Zp.disableLobbySpawn,
-                setChecked: pp => Tp("disableLobbySpawn", pp),
-                disabled: Bp
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:disableLobbySpawn"),
+              caption: VY("classic:disableLobbySpawnDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(KY.i, {
+                checked: lY.disableLobbySpawn,
+                setChecked: YY => HY("disableLobbySpawn", YY),
+                disabled: yY
               })
-            }), (0, vp.jsx)(Fp, {
-              label: ap("classic:hideLobbyCode"),
-              caption: ap("classic:hideLobbyCodeDescription"),
-              disabled: Bp,
-              children: (0, vp.jsx)(Up.j, {
-                checked: Zp.hideLobbyCode,
-                setChecked: pp => Tp("hideLobbyCode", pp),
-                disabled: Bp
+            }), (0, AY.jsx)(PY, {
+              label: VY("classic:hideLobbyCode"),
+              caption: VY("classic:hideLobbyCodeDescription"),
+              disabled: yY,
+              children: (0, AY.jsx)(KY.i, {
+                checked: lY.hideLobbyCode,
+                setChecked: YY => HY("hideLobbyCode", YY),
+                disabled: yY
               })
             })]
           })]
-        }), (0, vp.jsx)(Sp, {
+        }), (0, AY.jsx)(LY, {
           icon: "layer-group",
-          title: ap("worldBuilder:pluginsSection"),
-          disabled: !Op,
-          children: (0, vp.jsx)(dp.c, {
-            callbacks: Ip,
-            disabled: Bp,
+          title: VY("worldBuilder:pluginsSection"),
+          disabled: !qY,
+          children: (0, AY.jsx)(DY.c, {
+            callbacks: pY,
+            disabled: yY,
             advancedMode: !0,
             hideWrapper: !0
           })
         })]
       })
     }
-    var yp = gp(7577),
-      sp = gp(2096),
-      Jp = gp(2011),
-      Lp = gp(2958),
-      kp = gp(1437),
-      Mp = gp(7537),
-      np = gp(7593),
-      Xp = gp(6499),
-      mp = gp(1958),
-      Wp = gp(7590),
-      cp = gp(7585),
-      Gp = gp(1655),
-      wp = gp(2397),
-      Pp = gp(762),
-      Hp = gp(2216);
-    const Yp = 2048,
-      xp = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
-      Qp = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
-    class Ep extends Error {}
-    class hp extends Error {}
-    class tp extends Error {}
-    const ep = 50,
-      fp = .3;
+    var jY = bY(7609),
+      cY = bY(2025),
+      hY = bY(1956),
+      wY = bY(2860),
+      dY = bY(1440),
+      gY = bY(7568),
+      zY = bY(7630),
+      iY = bY(6488),
+      uY = bY(1905),
+      OY = bY(7621),
+      WY = bY(7615),
+      tY = bY(1621),
+      EY = bY(2345),
+      UY = bY(720),
+      NY = bY(2163);
+    const IY = 2048,
+      sY = [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"],
+      nY = new Set(["image/png", "image/jpeg", "image/webp", "image/gif", "image/bmp"]);
+    class MY extends Error {}
+    class aY extends Error {}
+    class XY extends Error {}
+    const TY = 50,
+      RY = .3;
 
-    function Kp(pp, op) {
-      const gp = document.createElement("canvas"),
+    function SY(YY, QY) {
+      const bY = document.createElement("canvas"),
         {
-          width: Zp,
-          height: Tp
-        } = function(pp, op) {
-          const gp = Math.min(1, Yp / Math.max(pp, op));
+          width: lY,
+          height: HY
+        } = function(YY, QY) {
+          const bY = Math.min(1, IY / Math.max(YY, QY));
           return {
-            width: Math.max(1, Math.round(pp * gp)),
-            height: Math.max(1, Math.round(op * gp))
+            width: Math.max(1, Math.round(YY * bY)),
+            height: Math.max(1, Math.round(QY * bY))
           }
-        }(pp.naturalWidth, pp.naturalHeight);
-      gp.width = Zp, gp.height = Tp;
-      const zp = gp.getContext("2d");
-      if (!zp) throw new Error(`No 2d context for a ${Zp}x${Tp} canvas`);
-      zp.imageSmoothingQuality = "high", zp.drawImage(pp, 0, 0, Zp, Tp);
-      let Op = .92,
-        Dp = gp.toDataURL("image/jpeg", Op);
-      for (; .75 * Dp.length > op && Op > .05;) Op -= .05, Dp = gp.toDataURL("image/jpeg", Op);
-      if (!Dp.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${Zp}x${Tp} canvas`);
+        }(YY.naturalWidth, YY.naturalHeight);
+      bY.width = lY, bY.height = HY;
+      const vY = bY.getContext("2d");
+      if (!vY) throw new Error(`No 2d context for a ${lY}x${HY} canvas`);
+      vY.imageSmoothingQuality = "high", vY.drawImage(YY, 0, 0, lY, HY);
+      let qY = .92,
+        BY = bY.toDataURL("image/jpeg", qY);
+      for (; .75 * BY.length > QY && qY > .05;) qY -= .05, BY = bY.toDataURL("image/jpeg", qY);
+      if (!BY.startsWith("data:image/jpeg")) throw new Error(`No JPEG from a ${lY}x${HY} canvas`);
       return {
-        dataUrl: Dp,
-        finalQuality: Op
+        dataUrl: BY,
+        finalQuality: qY
       }
     }
-    async function Np(pp) {
-      const op = await
-      function(pp) {
-        return new Promise(((op, gp) => {
-          const Zp = new FileReader;
-          Zp.onload = () => op(Zp.result), Zp.onerror = () => {
-            var pp;
-            return gp(null !== (pp = Zp.error) && void 0 !== pp ? pp : new Error("Couldn't read the file"))
-          }, Zp.readAsDataURL(pp)
+    async function JY(YY) {
+      const QY = await
+      function(YY) {
+        return new Promise(((QY, bY) => {
+          const lY = new FileReader;
+          lY.onload = () => QY(lY.result), lY.onerror = () => {
+            var YY;
+            return bY(null !== (YY = lY.error) && void 0 !== YY ? YY : new Error("Couldn't read the file"))
+          }, lY.readAsDataURL(YY)
         }))
-      }(pp), gp = await
-      function(pp) {
-        return new Promise(((op, gp) => {
-          const Zp = new Image;
-          Zp.onload = () => op(Zp), Zp.onerror = () => gp(new tp("Failed to load image")), Zp.src = pp
+      }(YY), bY = await
+      function(YY) {
+        return new Promise(((QY, bY) => {
+          const lY = new Image;
+          lY.onload = () => QY(lY), lY.onerror = () => bY(new XY("Failed to load image")), lY.src = YY
         }))
-      }(op);
-      if (0 === gp.naturalWidth || 0 === gp.naturalHeight) throw new tp(`Image has no size (${gp.naturalWidth}x${gp.naturalHeight})`);
-      if (gp.naturalHeight > gp.naturalWidth) throw new Ep;
-      const Zp = 1024 * ep,
+      }(QY);
+      if (0 === bY.naturalWidth || 0 === bY.naturalHeight) throw new XY(`Image has no size (${bY.naturalWidth}x${bY.naturalHeight})`);
+      if (bY.naturalHeight > bY.naturalWidth) throw new MY;
+      const lY = 1024 * TY,
         {
-          dataUrl: Tp,
-          finalQuality: zp
-        } = Kp(gp, Zp);
-      if (Math.ceil(.75 * Tp.length) > Zp) throw new hp;
+          dataUrl: HY,
+          finalQuality: vY
+        } = SY(bY, lY);
+      if (Math.ceil(.75 * HY.length) > lY) throw new aY;
       return {
-        base64Jpg: Tp,
-        heavilyCompressed: zp < fp
+        base64Jpg: HY,
+        heavilyCompressed: vY < RY
       }
     }
 
-    function po(pp) {
-      var op;
+    function kY(YY) {
+      var QY;
       let {
-        schematicId: gp,
-        hasReadUploadPolicy: Tp,
-        onPolicyValidationError: ap,
-        onThumbnailReady: Bp
-      } = pp;
+        schematicId: bY,
+        hasReadUploadPolicy: HY,
+        onPolicyValidationError: VY,
+        onThumbnailReady: yY
+      } = YY;
       const {
-        t: bp
-      } = (0, Dp.D)(), [qp, Cp] = (0, Zp.useState)(null), [ip, Up] = (0, Zp.useState)(""), [rp, dp] = (0, Zp.useState)(""), [Vp, Sp] = (0, Zp.useState)(!0), [Rp, Fp] = (0, Zp.useState)(!1), Ap = (0, Zp.useRef)(!1), [yp, sp] = (0, Zp.useState)(null), [Jp, Lp] = (0, Zp.useState)(!1), [kp, Mp] = (0, Zp.useState)(!1), mp = (0, Zp.useRef)(0), Wp = pp => (sp(null), Lp(!1), Cp(null), Up(pp), ++mp.current), {
-        getRootProps: cp,
-        getInputProps: Gp,
-        isDragActive: Yp
-      } = (0, np.d)({
+        t: fY
+      } = (0, BY.B)(), [oY, FY] = (0, lY.useState)(null), [xY, KY] = (0, lY.useState)(""), [eY, DY] = (0, lY.useState)(""), [GY, LY] = (0, lY.useState)(!0), [mY, PY] = (0, lY.useState)(!1), rY = (0, lY.useRef)(!1), [jY, cY] = (0, lY.useState)(null), [hY, wY] = (0, lY.useState)(!1), [dY, gY] = (0, lY.useState)(!1), uY = (0, lY.useRef)(0), OY = YY => (cY(null), wY(!1), FY(null), KY(YY), ++uY.current), {
+        getRootProps: WY,
+        getInputProps: tY,
+        isDragActive: IY
+      } = (0, zY.e)({
         accept: {
-          "image/*": xp
+          "image/*": sY
         },
         multiple: !1,
-        onDropRejected: pp => {
-          pp.some((pp => pp.errors.some((pp => "file-invalid-type" === pp.code)))) && (Wp(""), sp(bp("feedback:fileTypeImages")))
+        onDropRejected: YY => {
+          YY.some((YY => YY.errors.some((YY => "file-invalid-type" === YY.code)))) && (OY(""), cY(fY("feedback:fileTypeImages")))
         },
-        onDrop: async pp => {
-          if (0 === pp.length) return;
-          const op = pp[0],
-            gp = Wp(op.name);
+        onDrop: async YY => {
+          if (0 === YY.length) return;
+          const QY = YY[0],
+            bY = OY(QY.name);
           try {
-            const pp = await Np(op);
-            if (gp !== mp.current) return;
-            Cp(pp), Lp(pp.heavilyCompressed)
-          } catch (Zp) {
-            if (gp !== mp.current) return;
-            const pp = function(pp, op) {
-              if (pp instanceof Ep) return {
+            const YY = await JY(QY);
+            if (bY !== uY.current) return;
+            FY(YY), wY(YY.heavilyCompressed)
+          } catch (lY) {
+            if (bY !== uY.current) return;
+            const YY = function(YY, QY) {
+              if (YY instanceof MY) return {
                 key: "thumbnail:portraitImagesNotAllowed",
                 reportCode: null
               };
-              if (pp instanceof hp) return {
+              if (YY instanceof aY) return {
                 key: "thumbnail:couldNotCompressImage",
                 reportCode: null
               };
-              if (pp instanceof tp) {
-                const pp = op.name.toLowerCase();
-                return Qp.has(op.type) || xp.some((op => pp.endsWith(op))) ? {
+              if (YY instanceof XY) {
+                const YY = QY.name.toLowerCase();
+                return nY.has(QY.type) || sY.some((QY => YY.endsWith(QY))) ? {
                   key: "thumbnail:failedToUploadImage",
                   reportCode: "thumbnail_decode"
                 } : {
@@ -799,254 +799,254 @@ export const modules = {
                 key: "thumbnail:failedToUploadImage",
                 reportCode: "thumbnail_process"
               }
-            }(Zp, op);
-            null !== pp.reportCode && (0, wp.reportClientError)("uncaught", Zp, pp.reportCode), sp(bp(pp.key, pp.params))
+            }(lY, QY);
+            null !== YY.reportCode && (0, EY.reportClientError)("uncaught", lY, YY.reportCode), cY(fY(YY.key, YY.params))
           }
         },
         useFsAccessApi: !1
-      }), ep = ip.length <= 30 ? ip : `${ip.slice(0,27)}...`, fp = null !== (op = null === qp || void 0 === qp ? void 0 : qp.base64Jpg) && void 0 !== op ? op : null, Kp = rp.trim(), po = Kp.length >= lp.g && Kp.length <= lp.d, oo = kp && !qp && !yp, go = kp && !po;
-      return (0, vp.jsxs)("div", {
+      }), TY = xY.length <= 30 ? xY : `${xY.slice(0,27)}...`, RY = null !== (QY = null === oY || void 0 === oY ? void 0 : oY.base64Jpg) && void 0 !== QY ? QY : null, SY = eY.trim(), kY = SY.length >= ZY.k && SY.length <= ZY.g, YQ = dY && !oY && !jY, QQ = dY && !kY;
+      return (0, AY.jsxs)("div", {
         className: "ThumbnailUploadContainer",
-        children: [(0, vp.jsxs)("div", {
-          ...cp({
-            className: jp()("ThumbnailUploadDropzone", {
-              ActiveDrag: Yp,
-              ValidationError: oo
+        children: [(0, AY.jsxs)("div", {
+          ...WY({
+            className: CY()("ThumbnailUploadDropzone", {
+              ActiveDrag: IY,
+              ValidationError: YQ
             })
           }),
-          children: [(0, vp.jsx)("input", {
-            ...Gp()
-          }), !Yp && fp ? (0, vp.jsxs)(vp.Fragment, {
-            children: [(0, vp.jsxs)("div", {
+          children: [(0, AY.jsx)("input", {
+            ...tY()
+          }), !IY && RY ? (0, AY.jsxs)(AY.Fragment, {
+            children: [(0, AY.jsxs)("div", {
               className: "ThumbnailAspectPreviews",
-              children: [(0, vp.jsxs)("div", {
+              children: [(0, AY.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, vp.jsx)("div", {
+                children: [(0, AY.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "1:1"
-                }), (0, vp.jsx)("div", {
+                }), (0, AY.jsx)("div", {
                   className: "ThumbnailAspectFrame Square",
-                  children: (0, vp.jsx)("img", {
-                    src: fp,
+                  children: (0, AY.jsx)("img", {
+                    src: RY,
                     alt: "1:1 preview"
                   })
                 })]
-              }), (0, vp.jsxs)("div", {
+              }), (0, AY.jsxs)("div", {
                 className: "ThumbnailAspectPreview",
-                children: [(0, vp.jsx)("div", {
+                children: [(0, AY.jsx)("div", {
                   className: "ThumbnailAspectLabel",
                   children: "16:9"
-                }), (0, vp.jsx)("div", {
+                }), (0, AY.jsx)("div", {
                   className: "ThumbnailAspectFrame Wide",
-                  children: (0, vp.jsx)("img", {
-                    src: fp,
+                  children: (0, AY.jsx)("img", {
+                    src: RY,
                     alt: "16:9 preview"
                   })
                 })]
               })]
-            }), (0, vp.jsxs)("div", {
-              children: [(0, vp.jsx)("div", {
+            }), (0, AY.jsxs)("div", {
+              children: [(0, AY.jsx)("div", {
                 className: "ThumbnailUploadInstructions Active",
-                children: ep
-              }), (0, vp.jsx)("div", {
+                children: TY
+              }), (0, AY.jsx)("div", {
                 className: "ThumbnailUploadInstructions Preview",
-                children: bp("thumbnail:preview")
+                children: fY("thumbnail:preview")
               })]
             })]
-          }) : (0, vp.jsxs)(vp.Fragment, {
-            children: [(0, vp.jsx)("div", {
+          }) : (0, AY.jsxs)(AY.Fragment, {
+            children: [(0, AY.jsx)("div", {
               className: "ThumbnailUploadIcon",
-              children: (0, vp.jsx)(Ip.e, {
+              children: (0, AY.jsx)(pY.e, {
                 name: "image"
               })
-            }), (0, vp.jsx)("div", {
+            }), (0, AY.jsx)("div", {
               className: "ThumbnailUploadInstructions",
-              children: bp("thumbnail:dragImageHere")
+              children: fY("thumbnail:dragImageHere")
             })]
           })]
-        }), oo && (0, vp.jsx)("div", {
+        }), YQ && (0, AY.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: bp("thumbnail:imageRequired")
-        }), (0, vp.jsx)(Op.b, {
-          className: jp()("ThumbnailUploadNameInput", {
-            ValidationError: go
+          children: fY("thumbnail:imageRequired")
+        }), (0, AY.jsx)(qY.b, {
+          className: CY()("ThumbnailUploadNameInput", {
+            ValidationError: QQ
           }),
-          placeholderText: bp("thumbnail:thumbnailName"),
-          defaultValue: rp,
-          onValueChange: pp => {
-            dp(pp)
+          placeholderText: fY("thumbnail:thumbnailName"),
+          defaultValue: eY,
+          onValueChange: YY => {
+            DY(YY)
           },
-          maxLength: lp.d
-        }), go && (0, vp.jsx)("div", {
+          maxLength: ZY.g
+        }), QQ && (0, AY.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: bp("thumbnail:nameRequired", {
-            min: lp.g,
-            max: lp.d
+          children: fY("thumbnail:nameRequired", {
+            min: ZY.k,
+            max: ZY.g
           })
-        }), (0, vp.jsxs)("label", {
+        }), (0, AY.jsxs)("label", {
           className: "ThumbnailUploadCheckbox",
-          children: [(0, vp.jsx)(Xp.d, {
-            checked: Vp,
-            onChange: pp => {
-              Sp(pp.target.checked)
+          children: [(0, AY.jsx)(iY.c, {
+            checked: GY,
+            onChange: YY => {
+              LY(YY.target.checked)
             }
-          }), bp("thumbnail:setAsThumbnailOnceApproved")]
-        }), Jp && (0, vp.jsx)("div", {
+          }), fY("thumbnail:setAsThumbnailOnceApproved")]
+        }), hY && (0, AY.jsx)("div", {
           className: "ThumbnailUploadWarning",
-          children: bp("thumbnail:heavyCompressionWarning")
-        }), yp && (0, vp.jsx)("div", {
+          children: fY("thumbnail:heavyCompressionWarning")
+        }), jY && (0, AY.jsx)("div", {
           className: "ThumbnailUploadError",
-          children: yp
-        }), (0, vp.jsx)(zp.m, {
-          disabled: Rp,
+          children: jY
+        }), (0, AY.jsx)(vY.n, {
+          disabled: mY,
           className: "ThumbnailUploadButton",
           onClick: async () => {
-            if (Mp(!0), !Ap.current && qp && po && Tp) {
-              Ap.current = !0, Fp(!0), sp(null);
+            if (gY(!0), !rY.current && oY && kY && HY) {
+              rY.current = !0, PY(!0), cY(null);
               try {
-                await Bp(qp.base64Jpg, Kp, Vp ? gp : null)
-              } catch (pp) {
-                const op = function(pp) {
-                  var op;
-                  if (pp instanceof Pp.b && pp.errorMessageForUser) return {
-                    key: pp.errorMessageForUser,
-                    params: null !== (op = pp.errorMessageTranslationParams) && void 0 !== op ? op : void 0,
+                await yY(oY.base64Jpg, SY, GY ? bY : null)
+              } catch (YY) {
+                const QY = function(YY) {
+                  var QY;
+                  if (YY instanceof UY.d && YY.errorMessageForUser) return {
+                    key: YY.errorMessageForUser,
+                    params: null !== (QY = YY.errorMessageTranslationParams) && void 0 !== QY ? QY : void 0,
                     reportCode: null
                   };
-                  const gp = `thumbnail_upload_${(0,Hp.i)(pp)}`;
-                  return pp instanceof Pp.b && 429 === pp.httpCode ? {
+                  const bY = `thumbnail_upload_${(0,NY.h)(YY)}`;
+                  return YY instanceof UY.d && 429 === YY.httpCode ? {
                     key: "homePage:changeNameTooFast",
-                    reportCode: gp
-                  } : (0, Hp.e)(pp) ? {
+                    reportCode: bY
+                  } : (0, NY.c)(YY) ? {
                     key: "homePage:onboardingNameNoAccount",
-                    reportCode: gp
+                    reportCode: bY
                   } : {
                     key: "thumbnail:failedToUploadImage",
-                    reportCode: gp
+                    reportCode: bY
                   }
-                }(pp);
-                null !== op.reportCode && (0, wp.reportClientError)("uncaught", pp, op.reportCode), sp(bp(op.key, op.params))
+                }(YY);
+                null !== QY.reportCode && (0, EY.reportClientError)("uncaught", YY, QY.reportCode), cY(fY(QY.key, QY.params))
               } finally {
-                Ap.current = !1, Fp(!1)
+                rY.current = !1, PY(!1)
               }
-            } else Tp || ap()
+            } else HY || VY()
           },
-          children: bp(Rp ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+          children: fY(mY ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
         })]
       })
     }
-    const oo = 2e3;
+    const YQ = 2e3;
 
-    function go(pp) {
+    function QQ(YY) {
       let {
-        schematicId: op,
-        ownedThumbnailCount: gp,
-        onClose: Tp,
-        onThumbnailReady: zp
-      } = pp;
+        schematicId: QY,
+        ownedThumbnailCount: bY,
+        onClose: HY,
+        onThumbnailReady: vY
+      } = YY;
       const {
-        t: Op
-      } = (0, Dp.D)(), {
-        userContext: Bp
-      } = (0, kp.d)(), [bp, qp] = (0, Zp.useState)(!1), [Cp, ip] = (0, Zp.useState)(!1), [Up, rp] = (0, Zp.useState)(!1), dp = (0, Zp.useRef)(), {
-        loading: Vp,
-        eligibility: Sp
-      } = (0, Wp.e)(), Rp = (0, Wp.f)();
-      (0, Zp.useEffect)((() => () => {
-        clearTimeout(dp.current)
+        t: qY
+      } = (0, BY.B)(), {
+        userContext: yY
+      } = (0, dY.c)(), [fY, oY] = (0, lY.useState)(!1), [FY, xY] = (0, lY.useState)(!1), [KY, eY] = (0, lY.useState)(!1), DY = (0, lY.useRef)(), {
+        loading: GY,
+        eligibility: LY
+      } = (0, OY.c)(), mY = (0, OY.d)();
+      (0, lY.useEffect)((() => () => {
+        clearTimeout(DY.current)
       }), []);
-      const Fp = [];
-      Bp.isLoggedIn() || Fp.push(Op("thumbnail:mustBeLoggedInToUpload")), gp >= lp.M && Fp.push(Op("thumbnail:thumbnailLimitReachedPleaseDelete", {
-        max: lp.M
+      const PY = [];
+      yY.isLoggedIn() || PY.push(qY("thumbnail:mustBeLoggedInToUpload")), bY >= ZY.P && PY.push(qY("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: ZY.P
       }));
-      const Ap = null === Sp || void 0 === Sp ? void 0 : Sp.thumbnailUploadWait;
-      if (Ap && Fp.push(Rp("accountAge" === Ap.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", Ap.until)), !bp && Fp.length > 0) return (0, vp.jsxs)(vp.Fragment, {
-        children: [(0, vp.jsx)(Gp.b, {
+      const rY = null === LY || void 0 === LY ? void 0 : LY.thumbnailUploadWait;
+      if (rY && PY.push(mY("accountAge" === rY.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", rY.until)), !fY && PY.length > 0) return (0, AY.jsxs)(AY.Fragment, {
+        children: [(0, AY.jsx)(tY.e, {
           role: "heading",
           "aria-level": 1,
-          children: Op("thumbnail:cannotUploadThumbnail")
-        }), (0, vp.jsx)("div", {
+          children: qY("thumbnail:cannotUploadThumbnail")
+        }), (0, AY.jsx)("div", {
           className: "ThumbnailUploaderInner",
-          children: Fp.map((pp => (0, vp.jsxs)("div", {
+          children: PY.map((YY => (0, AY.jsxs)("div", {
             className: "CannotUploadThumbnailItem",
-            children: [(0, vp.jsx)(Ip.e, {
+            children: [(0, AY.jsx)(pY.e, {
               name: "triangle-exclamation"
-            }), (0, vp.jsx)("span", {
-              children: pp
+            }), (0, AY.jsx)("span", {
+              children: YY
             })]
-          }, pp)))
+          }, YY)))
         })]
       });
-      if (Vp) return (0, vp.jsxs)(vp.Fragment, {
-        children: [(0, vp.jsx)(Gp.b, {
+      if (GY) return (0, AY.jsxs)(AY.Fragment, {
+        children: [(0, AY.jsx)(tY.e, {
           role: "heading",
           "aria-level": 1,
-          children: Op("thumbnail:uploadThumbnail")
-        }), (0, vp.jsx)("div", {
+          children: qY("thumbnail:uploadThumbnail")
+        }), (0, AY.jsx)("div", {
           className: "ThumbnailUploaderInner",
-          children: (0, vp.jsx)(ap.d, {})
+          children: (0, AY.jsx)(VY.d, {})
         })]
       });
-      return (0, vp.jsxs)(vp.Fragment, {
-        children: [(0, vp.jsx)(Gp.b, {
+      return (0, AY.jsxs)(AY.Fragment, {
+        children: [(0, AY.jsx)(tY.e, {
           role: "heading",
           "aria-level": 1,
-          children: Op("thumbnail:uploadThumbnail")
-        }), (0, vp.jsxs)("div", {
-          className: jp()("ThumbnailUploaderInner", {
-            ThumbnailUploaderSuccess: bp
+          children: qY("thumbnail:uploadThumbnail")
+        }), (0, AY.jsxs)("div", {
+          className: CY()("ThumbnailUploaderInner", {
+            ThumbnailUploaderSuccess: fY
           }),
-          children: [bp && (0, vp.jsxs)("div", {
+          children: [fY && (0, AY.jsxs)("div", {
             className: "ThumbnailUploadSuccessOverlay",
-            children: [(0, vp.jsxs)("div", {
+            children: [(0, AY.jsxs)("div", {
               className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
-              children: [(0, vp.jsx)(Ip.e, {
+              children: [(0, AY.jsx)(pY.e, {
                 name: "check"
-              }), (0, vp.jsx)(mp.d, {})]
-            }), (0, vp.jsx)("div", {
+              }), (0, AY.jsx)(uY.c, {})]
+            }), (0, AY.jsx)("div", {
               className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
-              children: Op("thumbnail:thumbnailUploaded")
+              children: qY("thumbnail:thumbnailUploaded")
             })]
-          }), (0, vp.jsxs)("div", {
+          }), (0, AY.jsxs)("div", {
             className: "ThumbnailUploaderBody",
-            children: [(0, vp.jsxs)("div", {
+            children: [(0, AY.jsxs)("div", {
               className: "ThumbnailUploaderLeft",
-              children: [(0, vp.jsx)("h3", {
+              children: [(0, AY.jsx)("h3", {
                 className: "SchematicPopupSubtitle",
-                children: Op("thumbnail:chooseImage", {
-                  maxSizeKb: ep
+                children: qY("thumbnail:chooseImage", {
+                  maxSizeKb: TY
                 })
-              }), (0, vp.jsx)(po, {
-                schematicId: op,
-                hasReadUploadPolicy: Cp,
+              }), (0, AY.jsx)(kY, {
+                schematicId: QY,
+                hasReadUploadPolicy: FY,
                 onPolicyValidationError: () => {
-                  rp(!0)
+                  eY(!0)
                 },
-                onThumbnailReady: async (pp, op, gp) => {
-                  await zp(pp, op, gp), qp(!0), dp.current = setTimeout(Tp, oo)
+                onThumbnailReady: async (YY, QY, bY) => {
+                  await vY(YY, QY, bY), oY(!0), DY.current = setTimeout(HY, YQ)
                 }
               })]
-            }), (0, vp.jsxs)("div", {
+            }), (0, AY.jsxs)("div", {
               className: "ThumbnailUploadPolicy",
-              children: [(0, vp.jsx)("h3", {
+              children: [(0, AY.jsx)("h3", {
                 className: "ThumbnailUploadPolicyTitle",
-                children: Op("thumbnail:uploadPolicy")
-              }), (0, vp.jsx)(cp.d, {
+                children: qY("thumbnail:uploadPolicy")
+              }), (0, AY.jsx)(WY.b, {
                 allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
                 notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
-              }), (0, vp.jsxs)("label", {
-                className: jp()("ThumbnailUploadCheckbox Policy", {
-                  ValidationError: Up && !Cp
+              }), (0, AY.jsxs)("label", {
+                className: CY()("ThumbnailUploadCheckbox Policy", {
+                  ValidationError: KY && !FY
                 }),
-                children: [(0, vp.jsx)(Xp.d, {
-                  checked: Cp,
-                  onChange: pp => {
-                    ip(pp.target.checked)
+                children: [(0, AY.jsx)(iY.c, {
+                  checked: FY,
+                  onChange: YY => {
+                    xY(YY.target.checked)
                   }
-                }), Op("thumbnail:agreeToUploadPolicy")]
-              }), Up && !Cp && (0, vp.jsx)("div", {
+                }), qY("thumbnail:agreeToUploadPolicy")]
+              }), KY && !FY && (0, AY.jsx)("div", {
                 className: "ThumbnailPolicyError",
-                children: Op("thumbnail:policyRequired")
+                children: qY("thumbnail:policyRequired")
               })]
             })]
           })]
@@ -1054,52 +1054,52 @@ export const modules = {
       })
     }
 
-    function Zo(pp) {
+    function bQ(YY) {
       let {
-        imageUrl: op,
-        thumbnailName: gp,
-        onClose: Zp
-      } = pp;
+        imageUrl: QY,
+        thumbnailName: bY,
+        onClose: lY
+      } = YY;
       const {
-        t: Tp
-      } = (0, Dp.D)();
-      return (0, vp.jsxs)("div", {
+        t: HY
+      } = (0, BY.B)();
+      return (0, AY.jsxs)("div", {
         className: "ThumbnailDeleteConfirm",
-        children: [(0, vp.jsx)(Gp.b, {
-          children: Tp("thumbnail:deleteThumbnail")
-        }), (0, vp.jsxs)(Vp.b, {
+        children: [(0, AY.jsx)(tY.e, {
+          children: HY("thumbnail:deleteThumbnail")
+        }), (0, AY.jsxs)(GY.c, {
           level: 3,
           className: "ThumbnailDeleteConfirmImageContainer",
-          children: [null !== op && (0, vp.jsx)("img", {
+          children: [null !== QY && (0, AY.jsx)("img", {
             className: "ThumbnailDeleteConfirmImage",
-            src: op,
-            alt: gp
-          }), (0, vp.jsx)("div", {
+            src: QY,
+            alt: bY
+          }), (0, AY.jsx)("div", {
             className: "ThumbnailGridItemLabel",
-            children: gp
+            children: bY
           })]
-        }), (0, vp.jsx)("div", {
+        }), (0, AY.jsx)("div", {
           className: "ThumbnailDeleteConfirmSubtitle",
-          children: Tp("thumbnail:deleteThumbnailConfirmation")
-        }), (0, vp.jsxs)("div", {
+          children: HY("thumbnail:deleteThumbnailConfirmation")
+        }), (0, AY.jsxs)("div", {
           className: "ThumbnailDeleteConfirmButtons",
-          children: [(0, vp.jsxs)(zp.T, {
+          children: [(0, AY.jsxs)(vY.R, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => Zp(!0),
-            children: [(0, vp.jsx)(Ip.e, {
+            onClick: () => lY(!0),
+            children: [(0, AY.jsx)(pY.e, {
               name: "trash-can"
-            }), " ", Tp("general:delete")]
-          }), (0, vp.jsx)(zp.f, {
+            }), " ", HY("general:delete")]
+          }), (0, AY.jsx)(vY.g, {
             className: "ThumbnailDeleteConfirmButton",
-            onClick: () => Zp(!1),
-            children: Tp("general:cancel")
+            onClick: () => lY(!1),
+            children: HY("general:cancel")
           })]
         })]
       })
     }
-    var To = gp(133);
-    const zo = ["thumbnail:policyFollowGuidelines"],
-      Oo = {
+    var lQ = bY(139);
+    const HQ = ["thumbnail:policyFollowGuidelines"],
+      vQ = {
         "custom-game-bad-thumbnail": {
           policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
           example: null,
@@ -1121,837 +1121,837 @@ export const modules = {
           fix: "thumbnail:rejectionUnauthorisedBrandingFix"
         },
         "thumbnail-sexual-content": {
-          policyRows: zo,
+          policyRows: HQ,
           example: "thumbnail:rejectionSexualExample",
           fix: "thumbnail:rejectionSexualFix"
         },
         "thumbnail-substances-content": {
-          policyRows: zo,
+          policyRows: HQ,
           example: "thumbnail:rejectionSubstancesExample",
           fix: "thumbnail:rejectionSubstancesFix"
         },
         "thumbnail-violent-gore-content": {
-          policyRows: zo,
+          policyRows: HQ,
           example: "thumbnail:rejectionViolenceExample",
           fix: "thumbnail:rejectionViolenceFix"
         }
       };
 
-    function Do(pp) {
+    function qQ(YY) {
       let {
-        rejectedThumbnails: op,
-        isAcknowledging: gp,
-        onAcknowledge: Zp
-      } = pp;
+        rejectedThumbnails: QY,
+        isAcknowledging: bY,
+        onAcknowledge: lY
+      } = YY;
       const {
-        t: Tp
-      } = (0, Dp.D)();
-      return (0, vp.jsxs)("div", {
+        t: HY
+      } = (0, BY.B)();
+      return (0, AY.jsxs)("div", {
         className: "ManageWarningBanner ThumbnailRejectionNotice",
-        children: [(0, vp.jsx)("div", {
+        children: [(0, AY.jsx)("div", {
           className: "ThumbnailRejectionNoticeTitle",
-          children: Tp("thumbnail:rejectedByModerators")
-        }), op.map((pp => (0, vp.jsx)(ao, {
-          rejected: pp
-        }, pp.thumbnail.id))), (0, vp.jsx)(zp.m, {
+          children: HY("thumbnail:rejectedByModerators")
+        }), QY.map((YY => (0, AY.jsx)(BQ, {
+          rejected: YY
+        }, YY.thumbnail.id))), (0, AY.jsx)(vY.n, {
           className: "ThumbnailRejectionNoticeButton",
-          onClick: Zp,
-          disabled: gp,
-          children: gp ? (0, vp.jsx)(ap.d, {}) : Tp("thumbnail:gotIt")
+          onClick: lY,
+          disabled: bY,
+          children: bY ? (0, AY.jsx)(VY.d, {}) : HY("thumbnail:gotIt")
         })]
       })
     }
 
-    function ao(pp) {
-      var op;
+    function BQ(YY) {
+      var QY;
       let {
         rejected: {
-          thumbnail: gp,
-          rejection: Zp
+          thumbnail: bY,
+          rejection: lY
         }
-      } = pp;
+      } = YY;
       const {
-        t: Tp
-      } = (0, Dp.D)(), zp = null !== (op = (0, To.b)(Oo, Zp.policyId)) && void 0 !== op ? op : Oo["custom-game-bad-thumbnail"], Op = new Date(Zp.at).toLocaleDateString();
-      return (0, vp.jsxs)("div", {
+        t: HY
+      } = (0, BY.B)(), vY = null !== (QY = (0, lQ.e)(vQ, lY.policyId)) && void 0 !== QY ? QY : vQ["custom-game-bad-thumbnail"], qY = new Date(lY.at).toLocaleDateString();
+      return (0, AY.jsxs)("div", {
         className: "RejectedThumbnail",
-        children: [(0, vp.jsxs)("div", {
+        children: [(0, AY.jsxs)("div", {
           className: "RejectedThumbnailImage",
-          children: [null !== gp.preview && (0, vp.jsx)("img", {
-            src: gp.preview,
-            alt: gp.name
-          }), null === gp.preview && (0, vp.jsx)(Ip.e, {
+          children: [null !== bY.preview && (0, AY.jsx)("img", {
+            src: bY.preview,
+            alt: bY.name
+          }), null === bY.preview && (0, AY.jsx)(pY.e, {
             name: "image-slash"
           })]
-        }), (0, vp.jsxs)("div", {
+        }), (0, AY.jsxs)("div", {
           className: "RejectedThumbnailDetails",
-          children: [(0, vp.jsx)("div", {
+          children: [(0, AY.jsx)("div", {
             className: "RejectedThumbnailName",
-            children: gp.name
-          }), (0, vp.jsx)("div", {
-            children: null !== Zp.gameName ? Tp("thumbnail:rejectedGameAndDate", {
-              game: Zp.gameName,
-              date: Op
-            }) : Op
-          }), null !== Zp.reason && (0, vp.jsx)("div", {
-            children: Tp("creatorModeration:moderatorNote", {
-              reason: Zp.reason
+            children: bY.name
+          }), (0, AY.jsx)("div", {
+            children: null !== lY.gameName ? HY("thumbnail:rejectedGameAndDate", {
+              game: lY.gameName,
+              date: qY
+            }) : qY
+          }), null !== lY.reason && (0, AY.jsx)("div", {
+            children: HY("creatorModeration:moderatorNote", {
+              reason: lY.reason
             })
-          }), zp.policyRows.length > 0 && (0, vp.jsx)("ul", {
+          }), vY.policyRows.length > 0 && (0, AY.jsx)("ul", {
             className: "RejectedThumbnailPolicyRows",
-            children: zp.policyRows.map((pp => (0, vp.jsxs)("li", {
-              children: [(0, vp.jsx)(Ip.e, {
+            children: vY.policyRows.map((YY => (0, AY.jsxs)("li", {
+              children: [(0, AY.jsx)(pY.e, {
                 name: "x"
-              }), (0, vp.jsx)("span", {
-                children: Tp(pp)
+              }), (0, AY.jsx)("span", {
+                children: HY(YY)
               })]
-            }, pp)))
-          }), (0, vp.jsxs)("div", {
-            children: [null !== zp.example && null === Zp.reason && `${Tp(zp.example)} `, Tp(zp.fix)]
+            }, YY)))
+          }), (0, AY.jsxs)("div", {
+            children: [null !== vY.example && null === lY.reason && `${HY(vY.example)} `, HY(vY.fix)]
           })]
         })]
       })
     }
-    var Bo = gp(1531);
+    var VQ = bY(1521);
 
-    function Io(pp) {
-      return null !== pp.preview ? pp.preview : pp.approved ? `${Bo.clientSideServerUrls.s3Url}/${(0,sp.e)(pp.id)}` : null
+    function yQ(YY) {
+      return null !== YY.preview ? YY.preview : YY.approved ? `${VQ.clientSideServerUrls.s3Url}/${(0,cY.d)(YY.id)}` : null
     }
 
-    function bo(pp) {
-      return null !== pp.pendingKey ? {
-        pendingKey: pp.pendingKey
+    function pQ(YY) {
+      return null !== YY.pendingKey ? {
+        pendingKey: YY.pendingKey
       } : {
-        thumbnailId: pp.id
+        thumbnailId: YY.id
       }
     }
 
-    function jo(pp) {
-      var op, gp;
+    function ZQ(YY) {
+      var QY, bY;
       let {
-        schematicData: Op,
-        updateSchematicData: Bp,
-        publishFormEnabled: lp,
-        onClose: bp
-      } = pp;
+        schematicData: qY,
+        updateSchematicData: yY,
+        publishFormEnabled: ZY,
+        onClose: fY
+      } = YY;
       const {
-        t: qp
-      } = (0, Dp.D)(), {
-        userContext: Cp,
-        isUserContextUpdating: ip
-      } = (0, kp.d)(), Up = (0, Lp.d)(), [rp, dp] = (0, Zp.useState)([]), [Sp, Rp] = (0, Zp.useState)([]), [Fp, Ap] = (0, Zp.useState)(!0), [yp, sp] = (0, Zp.useState)(!1), [np, Xp] = (0, Zp.useState)(null !== (op = Op.customThumbnailId) && void 0 !== op ? op : null), [mp, Wp] = (0, Zp.useState)(null), cp = (0, Zp.useRef)(null !== (gp = Op.customThumbnailId) && void 0 !== gp ? gp : null), Gp = (0, Zp.useRef)(0), wp = (0, Zp.useRef)(null), Pp = (0, Zp.useRef)(null), Hp = (0, Zp.useRef)(null), Yp = (0, Zp.useRef)(!1);
+        t: oY
+      } = (0, BY.B)(), {
+        userContext: FY,
+        isUserContextUpdating: xY
+      } = (0, dY.c)(), KY = (0, wY.e)(), [eY, DY] = (0, lY.useState)([]), [LY, mY] = (0, lY.useState)([]), [PY, rY] = (0, lY.useState)(!0), [jY, cY] = (0, lY.useState)(!1), [zY, iY] = (0, lY.useState)(null !== (QY = qY.customThumbnailId) && void 0 !== QY ? QY : null), [uY, OY] = (0, lY.useState)(null), WY = (0, lY.useRef)(null !== (bY = qY.customThumbnailId) && void 0 !== bY ? bY : null), tY = (0, lY.useRef)(0), EY = (0, lY.useRef)(null), UY = (0, lY.useRef)(null), NY = (0, lY.useRef)(null), IY = (0, lY.useRef)(!1);
 
-      function xp(pp, op) {
-        Hp.current && (clearTimeout(Hp.current), Hp.current = null), Wp(pp), null !== pp && op && (Hp.current = setTimeout((() => {
-          Wp(null), Hp.current = null
+      function sY(YY, QY) {
+        NY.current && (clearTimeout(NY.current), NY.current = null), OY(YY), null !== YY && QY && (NY.current = setTimeout((() => {
+          OY(null), NY.current = null
         }), 5e3))
-      }(0, Zp.useEffect)((() => () => {
-        clearTimeout(Pp.current), clearTimeout(Hp.current)
+      }(0, lY.useEffect)((() => () => {
+        clearTimeout(UY.current), clearTimeout(NY.current)
       }), []);
-      const Qp = (0, Zp.useCallback)((() => {
-        Ap(!0), Jp.d.getOwnedThumbnails(Cp).then((pp => {
-          const op = [],
-            gp = [];
-          for (const Zp of pp.thumbnails) Zp.rejection ? op.push({
-            thumbnail: Zp,
-            rejection: Zp.rejection
-          }) : gp.push(Zp);
-          op.sort(((pp, op) => op.rejection.at - pp.rejection.at)), gp.sort(((pp, op) => {
-            const gp = pp.approved ? 1 : 0,
-              Zp = (op.approved ? 1 : 0) - gp;
-            return 0 !== Zp ? Zp : op.lastUpdatedAt - pp.lastUpdatedAt
-          })), Rp(op), dp(gp)
-        })).catch((pp => {
-          console.error("Failed to fetch thumbnails:", pp)
+      const nY = (0, lY.useCallback)((() => {
+        rY(!0), hY.c.getOwnedThumbnails(FY).then((YY => {
+          const QY = [],
+            bY = [];
+          for (const lY of YY.thumbnails) lY.rejection ? QY.push({
+            thumbnail: lY,
+            rejection: lY.rejection
+          }) : bY.push(lY);
+          QY.sort(((YY, QY) => QY.rejection.at - YY.rejection.at)), bY.sort(((YY, QY) => {
+            const bY = YY.approved ? 1 : 0,
+              lY = (QY.approved ? 1 : 0) - bY;
+            return 0 !== lY ? lY : QY.lastUpdatedAt - YY.lastUpdatedAt
+          })), mY(QY), DY(bY)
+        })).catch((YY => {
+          console.error("Failed to fetch thumbnails:", YY)
         })).finally((() => {
-          Ap(!1)
+          rY(!1)
         }))
-      }), [Cp]);
-      async function Ep(pp, op, gp) {
-        return Jp.d.uploadSchematicThumbnail(Cp, pp, op, gp).then((() => {
-          xp({
-            text: qp("thumbnail:uploadedAwaitingModeration"),
+      }), [FY]);
+      async function MY(YY, QY, bY) {
+        return hY.c.uploadSchematicThumbnail(FY, YY, QY, bY).then((() => {
+          sY({
+            text: oY("thumbnail:uploadedAwaitingModeration"),
             type: "success"
-          }, !0), Qp()
+          }, !0), nY()
         }))
       }
 
-      function hp() {
-        Gp.current = Date.now(), Pp.current = null;
-        const pp = wp.current;
-        wp.current = null, xp({
-          text: qp("thumbnail:settingThumbnail"),
+      function aY() {
+        tY.current = Date.now(), UY.current = null;
+        const YY = EY.current;
+        EY.current = null, sY({
+          text: oY("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Jp.d.setSchematicThumbnail(Cp, Op.schematicId, pp).then((() => {
-          Up.current && (xp({
-            text: qp("thumbnail:thumbnailUpdated"),
+        }, !1), hY.c.setSchematicThumbnail(FY, qY.schematicId, YY).then((() => {
+          KY.current && (sY({
+            text: oY("thumbnail:thumbnailUpdated"),
             type: "success"
-          }, !0), cp.current = pp, Bp("customThumbnailId", pp), Bp("customThumbnailBlurhash", void 0), Bp("customThumbnailVariants", void 0))
-        })).catch((pp => {
-          Up.current && (xp({
-            text: pp.errorMessageForUser ? qp(pp.errorMessageForUser, pp.errorMessageTranslationParams) : qp("thumbnail:failedToSetThumbnail"),
+          }, !0), WY.current = YY, yY("customThumbnailId", YY), yY("customThumbnailBlurhash", void 0), yY("customThumbnailVariants", void 0))
+        })).catch((YY => {
+          KY.current && (sY({
+            text: YY.errorMessageForUser ? oY(YY.errorMessageForUser, YY.errorMessageTranslationParams) : oY("thumbnail:failedToSetThumbnail"),
             type: "error"
-          }, !0), Xp(cp.current))
+          }, !0), iY(WY.current))
         }))
       }
 
-      function tp(pp) {
-        Xp(pp), wp.current = pp;
-        const op = Date.now() - Gp.current;
-        op >= 1e3 ? hp() : (xp({
-          text: qp("thumbnail:settingThumbnail"),
+      function XY(YY) {
+        iY(YY), EY.current = YY;
+        const QY = Date.now() - tY.current;
+        QY >= 1e3 ? aY() : (sY({
+          text: oY("thumbnail:settingThumbnail"),
           type: "info"
-        }, !1), Pp.current || (Pp.current = setTimeout((() => {
-          hp()
-        }), 1e3 - op)))
+        }, !1), UY.current || (UY.current = setTimeout((() => {
+          aY()
+        }), 1e3 - QY)))
       }
-      return (0, Zp.useEffect)((() => {
-        !1 === ip && Qp()
-      }), [ip, Qp]), (0, vp.jsxs)("div", {
+      return (0, lY.useEffect)((() => {
+        !1 === xY && nY()
+      }), [xY, nY]), (0, AY.jsxs)("div", {
         className: "BloxdForm ThumbnailSection",
-        children: [(0, vp.jsxs)("div", {
+        children: [(0, AY.jsxs)("div", {
           className: "SectionTitle",
-          children: [qp("thumbnail:gameThumbnail"), mp && (0, vp.jsx)("span", {
-            className: jp()("ThumbnailActionMsg", `ThumbnailActionMsg--${mp.type}`),
-            children: mp.text
+          children: [oY("thumbnail:gameThumbnail"), uY && (0, AY.jsx)("span", {
+            className: CY()("ThumbnailActionMsg", `ThumbnailActionMsg--${uY.type}`),
+            children: uY.text
           })]
-        }), (0, vp.jsxs)(Vp.b, {
+        }), (0, AY.jsxs)(GY.c, {
           level: 2,
           className: "SectionBody",
-          children: [Sp.length > 0 && (0, vp.jsx)(Do, {
-            rejectedThumbnails: Sp,
-            isAcknowledging: yp,
+          children: [LY.length > 0 && (0, AY.jsx)(qQ, {
+            rejectedThumbnails: LY,
+            isAcknowledging: jY,
             onAcknowledge: async function() {
-              sp(!0);
-              const pp = await Promise.allSettled(Sp.map((pp => {
+              cY(!0);
+              const YY = await Promise.allSettled(LY.map((YY => {
                 let {
-                  thumbnail: op
-                } = pp;
-                return Jp.d.deleteSchematicThumbnail(Cp, bo(op))
+                  thumbnail: QY
+                } = YY;
+                return hY.c.deleteSchematicThumbnail(FY, pQ(QY))
               })));
-              if (!Up.current) return;
-              sp(!1);
-              const op = pp.filter((pp => "rejected" === pp.status));
-              op.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", op), xp({
-                text: qp("thumbnail:failedToHideRejections"),
+              if (!KY.current) return;
+              cY(!1);
+              const QY = YY.filter((YY => "rejected" === YY.status));
+              QY.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", QY), sY({
+                text: oY("thumbnail:failedToHideRejections"),
                 type: "error"
-              }, !0)), Qp()
+              }, !0)), nY()
             }
-          }), (0, vp.jsxs)("div", {
+          }), (0, AY.jsxs)("div", {
             className: "ThumbnailGrid",
-            children: [(0, vp.jsxs)(Vp.b, {
+            children: [(0, AY.jsxs)(GY.c, {
               level: 3,
               surface: "raised",
-              className: jp()("ThumbnailGridItem ThumbnailGridItemDefault", {
-                ThumbnailGridItemSelected: null === np
+              className: CY()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === zY
               }),
-              onClick: () => tp(null),
-              children: [(0, vp.jsx)(Mp.e, {
+              onClick: () => XY(null),
+              children: [(0, AY.jsx)(gY.c, {
                 game: {
-                  schematicId: Op.schematicId,
-                  imageBlurhash: Op.imageBlurhash
+                  schematicId: qY.schematicId,
+                  imageBlurhash: qY.imageBlurhash
                 }
-              }), (0, vp.jsx)("div", {
+              }), (0, AY.jsx)("div", {
                 className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
-                children: qp("general:default")
+                children: oY("general:default")
               })]
-            }), Fp && (0, vp.jsx)(ap.d, {}), rp.map((pp => {
-              var op;
-              const gp = Io(pp);
-              return (0, vp.jsxs)(Vp.b, {
+            }), PY && (0, AY.jsx)(VY.d, {}), eY.map((YY => {
+              var QY;
+              const bY = yQ(YY);
+              return (0, AY.jsxs)(GY.c, {
                 level: 3,
                 surface: "raised",
-                className: jp()("ThumbnailGridItem", {
-                  ThumbnailGridItemSelected: pp.approved && np === pp.id,
-                  ThumbnailGridItemPending: !pp.approved
+                className: CY()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: YY.approved && zY === YY.id,
+                  ThumbnailGridItemPending: !YY.approved
                 }),
                 onClick: () => {
-                  pp.approved && tp(pp.id)
+                  YY.approved && XY(YY.id)
                 },
-                children: [null !== gp && (0, vp.jsx)("img", {
-                  src: gp,
-                  alt: pp.name
-                }), (0, vp.jsx)(zp.T, {
+                children: [null !== bY && (0, AY.jsx)("img", {
+                  src: bY,
+                  alt: YY.name
+                }), (0, AY.jsx)(vY.R, {
                   className: "ThumbnailDeleteButton",
-                  onClick: op => async function(pp, op) {
-                    pp.stopPropagation();
-                    const gp = await Tp.NotificationProvider.showCustomPopup({
-                        body: pp => (0, vp.jsx)(Zo, {
-                          imageUrl: Io(op),
-                          thumbnailName: op.name,
-                          onClose: op => {
-                            op && (Yp.current = !0), pp()
+                  onClick: QY => async function(YY, QY) {
+                    YY.stopPropagation();
+                    const bY = await HY.NotificationProvider.showCustomPopup({
+                        body: YY => (0, AY.jsx)(bQ, {
+                          imageUrl: yQ(QY),
+                          thumbnailName: QY.name,
+                          onClose: QY => {
+                            QY && (IY.current = !0), YY()
                           }
                         }),
                         middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
-                        onClose: bp
+                        onClose: fY
                       }).getResult(),
-                      Zp = Yp.current;
-                    Yp.current = !1, Zp && !0 === gp && (Up.current && xp({
-                      text: qp("thumbnail:deletingThumbnail"),
+                      lY = IY.current;
+                    IY.current = !1, lY && !0 === bY && (KY.current && sY({
+                      text: oY("thumbnail:deletingThumbnail"),
                       type: "info"
-                    }, !1), Jp.d.deleteSchematicThumbnail(Cp, bo(op)).then((() => {
-                      Up.current && (xp({
-                        text: qp("thumbnail:thumbnailDeleted"),
+                    }, !1), hY.c.deleteSchematicThumbnail(FY, pQ(QY)).then((() => {
+                      KY.current && (sY({
+                        text: oY("thumbnail:thumbnailDeleted"),
                         type: "success"
-                      }, !0), null !== op.id && cp.current === op.id && tp(null), Qp())
-                    })).catch((pp => {
-                      Up.current && xp({
-                        text: pp.errorMessageForUser ? qp(pp.errorMessageForUser, pp.errorMessageTranslationParams) : qp("thumbnail:failedToDeleteThumbnail"),
+                      }, !0), null !== QY.id && WY.current === QY.id && XY(null), nY())
+                    })).catch((YY => {
+                      KY.current && sY({
+                        text: YY.errorMessageForUser ? oY(YY.errorMessageForUser, YY.errorMessageTranslationParams) : oY("thumbnail:failedToDeleteThumbnail"),
                         type: "error"
                       }, !0)
                     })))
-                  }(op, pp),
-                  children: (0, vp.jsx)(Ip.e, {
+                  }(QY, YY),
+                  children: (0, AY.jsx)(pY.e, {
                     name: "trash-can"
                   })
-                }), pp.approved && (0, vp.jsx)("div", {
+                }), YY.approved && (0, AY.jsx)("div", {
                   className: "ThumbnailGridItemLabel",
-                  children: pp.name
-                }), !pp.approved && (0, vp.jsx)("div", {
+                  children: YY.name
+                }), !YY.approved && (0, AY.jsx)("div", {
                   className: "ThumbnailUnapprovedIcon",
-                  children: (0, vp.jsx)(Ip.e, {
+                  children: (0, AY.jsx)(pY.e, {
                     name: "hourglass-clock"
                   })
-                }), !pp.approved && (0, vp.jsxs)("div", {
+                }), !YY.approved && (0, AY.jsxs)("div", {
                   className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
-                  children: [pp.name, (0, vp.jsx)("br", {}), qp("thumbnail:pendingApproval")]
+                  children: [YY.name, (0, AY.jsx)("br", {}), oY("thumbnail:pendingApproval")]
                 })]
-              }, null !== (op = pp.id) && void 0 !== op ? op : pp.pendingKey)
-            })), (0, vp.jsxs)("div", {
-              className: jp()("ThumbnailGridItem ThumbnailUploadTile", {
-                ThumbnailUploadTileDisabled: !lp
+              }, null !== (QY = YY.id) && void 0 !== QY ? QY : YY.pendingKey)
+            })), (0, AY.jsxs)("div", {
+              className: CY()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !ZY
               }),
               onClick: () => {
-                lp && function(pp) {
+                ZY && function(YY) {
                   let {
-                    schematicId: op,
-                    ownedThumbnailCount: gp,
-                    onThumbnailReady: Zp,
-                    onClose: zp
-                  } = pp;
-                  Tp.NotificationProvider.showCustomPopup({
-                    body: pp => (0, vp.jsx)(go, {
-                      schematicId: op,
-                      ownedThumbnailCount: gp,
-                      onClose: pp,
-                      onThumbnailReady: Zp
+                    schematicId: QY,
+                    ownedThumbnailCount: bY,
+                    onThumbnailReady: lY,
+                    onClose: vY
+                  } = YY;
+                  HY.NotificationProvider.showCustomPopup({
+                    body: YY => (0, AY.jsx)(QQ, {
+                      schematicId: QY,
+                      ownedThumbnailCount: bY,
+                      onClose: YY,
+                      onThumbnailReady: lY
                     }),
                     middleScreenPopupClassName: "SchematicThumbnailPopup",
-                    onClose: zp,
+                    onClose: vY,
                     unlockPointerKey: "schematicThumbnailUploaderPopup"
                   })
                 }({
-                  schematicId: Op.schematicId,
-                  ownedThumbnailCount: rp.length,
-                  onThumbnailReady: Ep,
-                  onClose: bp
+                  schematicId: qY.schematicId,
+                  ownedThumbnailCount: eY.length,
+                  onThumbnailReady: MY,
+                  onClose: fY
                 })
               },
-              children: [(0, vp.jsx)(Ip.e, {
+              children: [(0, AY.jsx)(pY.e, {
                 name: "plus"
-              }), (0, vp.jsx)("div", {
+              }), (0, AY.jsx)("div", {
                 className: "ThumbnailGridItemLabel",
-                children: qp("thumbnail:uploadThumbnail")
+                children: oY("thumbnail:uploadThumbnail")
               })]
             })]
           })]
         })]
       })
     }
-    var qo = gp(2994),
-      Co = gp(7621),
-      io = gp(7625),
-      Uo = gp(7631);
+    var fQ = bY(2900),
+      CQ = bY(7657),
+      oQ = bY(7660),
+      FQ = bY(7664);
 
-    function ro(pp) {
+    function xQ(YY) {
       let {
-        schematicData: op,
-        setTexturePack: gp,
-        initializeTexturePack: Tp,
-        publishFormEnabled: zp
-      } = pp;
+        schematicData: QY,
+        setTexturePack: bY,
+        initializeTexturePack: HY,
+        publishFormEnabled: vY
+      } = YY;
       const {
-        t: Op
-      } = (0, Dp.D)(), [ap, Bp] = (0, Zp.useState)(null), [Ip, lp] = (0, Zp.useState)(null), [bp, qp] = (0, Zp.useState)(!1), Cp = (0, Lp.d)(), ip = zp && !bp, Up = op.customTexturePackKey;
+        t: qY
+      } = (0, BY.B)(), [VY, yY] = (0, lY.useState)(null), [pY, ZY] = (0, lY.useState)(null), [fY, oY] = (0, lY.useState)(!1), FY = (0, wY.e)(), xY = vY && !fY, KY = QY.customTexturePackKey;
 
-      function rp(pp) {
-        var op;
-        Bp(pp.metaData.id), lp(null !== (op = pp.metaData.fromFolderName) && void 0 !== op ? op : null), (pp.metaData.id !== qo.o.CUSTOM || pp.metaData.fromFolderName) && gp(pp)
+      function eY(YY) {
+        var QY;
+        yY(YY.metaData.id), ZY(null !== (QY = YY.metaData.fromFolderName) && void 0 !== QY ? QY : null), (YY.metaData.id !== fQ.n.CUSTOM || YY.metaData.fromFolderName) && bY(YY)
       }
-      return (0, Zp.useEffect)((() => {
-        Up && (qp(!0), (0, Co.b)(Up).then((pp => {
-          var op;
-          Cp.current && (pp ? (Bp(pp.metaData.id), lp(null !== (op = pp.metaData.fromFolderName) && void 0 !== op ? op : null), Tp(pp)) : console.error(`No texture pack at ${Up}`))
-        })).catch((pp => {
-          console.error("Error fetching texture pack: ", pp)
+      return (0, lY.useEffect)((() => {
+        KY && (oY(!0), (0, CQ.d)(KY).then((YY => {
+          var QY;
+          FY.current && (YY ? (yY(YY.metaData.id), ZY(null !== (QY = YY.metaData.fromFolderName) && void 0 !== QY ? QY : null), HY(YY)) : console.error(`No texture pack at ${KY}`))
+        })).catch((YY => {
+          console.error("Error fetching texture pack: ", YY)
         })).finally((() => {
-          qp(!1)
+          oY(!1)
         })))
-      }), [Up, Tp, Cp]), (0, vp.jsxs)("div", {
+      }), [KY, HY, FY]), (0, AY.jsxs)("div", {
         className: "BloxdForm TexturePackSection",
-        children: [(0, vp.jsx)("div", {
+        children: [(0, AY.jsx)("div", {
           className: "SectionTitle",
-          children: Op("customTexturePack:customTexturePack")
-        }), (0, vp.jsxs)("div", {
+          children: qY("customTexturePack:customTexturePack")
+        }), (0, AY.jsxs)("div", {
           className: "TexturePackList",
-          children: [(0, vp.jsx)(Vp.b, {
+          children: [(0, AY.jsx)(GY.c, {
             level: 3,
-            className: jp()("TexturePack", {
-              Selected: null === ap && !bp,
-              Disabled: !ip
+            className: CY()("TexturePack", {
+              Selected: null === VY && !fY,
+              Disabled: !xY
             }),
             onClick: () => {
-              ip && (Bp(null), gp(null), lp(null))
+              xY && (yY(null), bY(null), ZY(null))
             },
-            children: (0, vp.jsx)("div", {
+            children: (0, AY.jsx)("div", {
               className: "TexturePackName",
               children: "No Override"
             })
-          }), Object.values(qo.o).map((pp => (0, vp.jsx)(io.f, {
-            id: pp,
-            isSelected: pp === ap,
-            setSelected: rp,
-            disabled: !ip
-          }, pp)))]
-        }), ap === qo.o.CUSTOM && (0, vp.jsx)(Uo.d, {
-          folderName: Ip,
-          onTexturePackUpdated: rp,
-          disabled: !ip,
+          }), Object.values(fQ.n).map((YY => (0, AY.jsx)(oQ.e, {
+            id: YY,
+            isSelected: YY === VY,
+            setSelected: eY,
+            disabled: !xY
+          }, YY)))]
+        }), VY === fQ.n.CUSTOM && (0, AY.jsx)(FQ.b, {
+          folderName: pY,
+          onTexturePackUpdated: eY,
+          disabled: !xY,
           maxFileSizeMb: 25,
           packOwner: "customGame"
         })]
       })
     }
-    var Vo = gp(7656);
+    var KQ = bY(7687);
 
-    function vo(pp) {
-      var op;
+    function eQ(YY) {
+      var QY;
       let {
-        gameCategory: gp,
-        setGameCategory: Zp,
-        disabled: Tp
-      } = pp;
-      const Op = null !== (op = (0, qp.jb)(gp)) && void 0 !== op ? op : "other";
-      return (0, vp.jsxs)("div", {
+        gameCategory: bY,
+        setGameCategory: lY,
+        disabled: HY
+      } = YY;
+      const qY = null !== (QY = (0, oY.sb)(bY)) && void 0 !== QY ? QY : "other";
+      return (0, AY.jsxs)("div", {
         className: "GameCategoryPicker",
-        children: [(0, vp.jsx)(Up.i, {
+        children: [(0, AY.jsx)(KY.g, {
           label: "worldBuilder:gameCategoryGroup",
           className: "GameCategoryGroup",
-          disabled: Tp,
-          children: (0, vp.jsx)(rp.d, {
-            options: qp.Y.map((pp => ({
-              value: pp,
-              label: qp.W[pp]
+          disabled: HY,
+          children: (0, AY.jsx)(eY.d, {
+            options: oY.fb.map((YY => ({
+              value: YY,
+              label: oY.cb[YY]
             }))),
-            value: Op,
-            onChange: pp => {
-              pp.value !== Op && Zp(qp.U[pp.value][0])
+            value: qY,
+            onChange: YY => {
+              YY.value !== qY && lY(oY.$[YY.value][0])
             }
           })
-        }), (0, vp.jsx)(Up.i, {
+        }), (0, AY.jsx)(KY.g, {
           label: "worldBuilder:gameCategory",
           className: "GameCategory",
-          disabled: Tp,
-          children: (0, vp.jsx)(Vp.b, {
+          disabled: HY,
+          children: (0, AY.jsx)(GY.c, {
             level: 2,
             surface: "panel",
             className: "GameCategoryOptions",
-            children: qp.U[Op].map((pp => (0, vp.jsx)(zp.Y, {
-              active: pp === gp,
+            children: oY.$[qY].map((YY => (0, AY.jsx)(vY.Y, {
+              active: YY === bY,
               onClick: () => {
-                Zp(pp)
+                lY(YY)
               },
-              children: (0, qp.fb)(pp)
-            }, pp)))
+              children: (0, oY.ob)(YY)
+            }, YY)))
           })
         })]
       })
     }
-    var So = gp(7579);
+    var DQ = bY(7611);
 
-    function Ro(pp) {
+    function GQ(YY) {
       let {
-        editor: op,
-        onClose: gp
-      } = pp;
+        editor: QY,
+        onClose: bY
+      } = YY;
       const {
-        t: Zp
-      } = (0, Dp.D)(), {
-        schematicData: Tp,
-        updateSchematicData: zp,
-        publishFormEnabled: ap,
-        formEnabled: Bp
-      } = op;
-      return (0, vp.jsxs)(vp.Fragment, {
-        children: [(0, vp.jsxs)(Sp, {
+        t: lY
+      } = (0, BY.B)(), {
+        schematicData: HY,
+        updateSchematicData: vY,
+        publishFormEnabled: VY,
+        formEnabled: yY
+      } = QY;
+      return (0, AY.jsxs)(AY.Fragment, {
+        children: [(0, AY.jsxs)(LY, {
           icon: "pen-to-square",
-          title: Zp("worldBuilder:basicsSection"),
-          disabled: !Bp,
-          children: [(0, vp.jsx)(Rp, {
-            label: Zp("general:name"),
-            caption: Zp("worldBuilder:schematicNameTagsHint"),
-            children: (0, vp.jsx)(Op.b, {
+          title: lY("worldBuilder:basicsSection"),
+          disabled: !yY,
+          children: [(0, AY.jsx)(mY, {
+            label: lY("general:name"),
+            caption: lY("worldBuilder:schematicNameTagsHint"),
+            children: (0, AY.jsx)(qY.b, {
               className: "SchematicPageName",
-              defaultValue: Tp.name,
-              onValueChange: pp => zp("name", pp),
-              placeholderText: Zp("worldBuilder:schematicNamePlaceholder"),
-              maxLength: lp.cb
+              defaultValue: HY.name,
+              onValueChange: YY => vY("name", YY),
+              placeholderText: lY("worldBuilder:schematicNamePlaceholder"),
+              maxLength: ZY.gb
             })
-          }), (0, vp.jsx)(Rp, {
-            label: Zp("general:description"),
-            children: (0, vp.jsx)(Op.b, {
+          }), (0, AY.jsx)(mY, {
+            label: lY("general:description"),
+            children: (0, AY.jsx)(qY.b, {
               className: "SchematicPageDescription",
               useTextarea: !0,
-              defaultValue: Tp.description,
-              onValueChange: pp => zp("description", pp),
-              placeholderText: Zp("worldBuilder:schematicDescriptionPlaceholder"),
-              maxLength: lp.$
+              defaultValue: HY.description,
+              onValueChange: YY => vY("description", YY),
+              placeholderText: lY("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: ZY.fb
             })
-          }), (0, vp.jsx)(vo, {
-            gameCategory: Tp.gameCategory,
-            setGameCategory: pp => zp("gameCategory", pp),
-            disabled: !ap
-          }), !0 === Tp.gamePublished && (0, vp.jsx)(jo, {
-            schematicData: Tp,
-            updateSchematicData: zp,
-            publishFormEnabled: ap,
+          }), (0, AY.jsx)(eQ, {
+            gameCategory: HY.gameCategory,
+            setGameCategory: YY => vY("gameCategory", YY),
+            disabled: !VY
+          }), !0 === HY.gamePublished && (0, AY.jsx)(ZQ, {
+            schematicData: HY,
+            updateSchematicData: vY,
+            publishFormEnabled: VY,
             onClose: function() {
-              null === gp || void 0 === gp || gp()
+              null === bY || void 0 === bY || bY()
             }
-          }), (0, vp.jsx)(So.f, {})]
-        }), (0, vp.jsx)(Ap, {
-          schematicData: Tp,
-          updateSchematicData: zp,
-          publishFormEnabled: ap,
-          formEnabled: Bp
-        }), !0 === Tp.gamePublished && (0, vp.jsx)(Sp, {
+          }), (0, AY.jsx)(DQ.d, {})]
+        }), (0, AY.jsx)(rY, {
+          schematicData: HY,
+          updateSchematicData: vY,
+          publishFormEnabled: VY,
+          formEnabled: yY
+        }), !0 === HY.gamePublished && (0, AY.jsx)(LY, {
           icon: "palette",
-          title: Zp("worldBuilder:texturePackSection"),
-          disabled: !Bp,
-          children: (0, vp.jsx)(ro, {
-            schematicData: Tp,
-            setTexturePack: op.setTexturePack,
-            initializeTexturePack: op.initializeTexturePack,
-            publishFormEnabled: ap
+          title: lY("worldBuilder:texturePackSection"),
+          disabled: !yY,
+          children: (0, AY.jsx)(xQ, {
+            schematicData: HY,
+            setTexturePack: QY.setTexturePack,
+            initializeTexturePack: QY.initializeTexturePack,
+            publishFormEnabled: VY
           })
         })]
       })
     }
 
-    function Fo(pp) {
+    function AQ(YY) {
       let {
-        editor: op
-      } = pp;
+        editor: QY
+      } = YY;
       const {
-        t: gp
-      } = (0, Dp.D)(), {
-        schematicData: Zp,
-        formEnabled: Tp,
-        hasUnsavedChanges: Op,
-        publishSuspendedUntil: lp
-      } = op, bp = (0, Wp.g)(), jp = !0 === Zp.gamePublished ? lp : null, qp = Tp && Op && null === jp;
-      return (0, vp.jsxs)("footer", {
+        t: bY
+      } = (0, BY.B)(), {
+        schematicData: lY,
+        formEnabled: HY,
+        hasUnsavedChanges: qY,
+        publishSuspendedUntil: ZY
+      } = QY, fY = (0, OY.f)(), CY = !0 === lY.gamePublished ? ZY : null, oY = HY && qY && null === CY;
+      return (0, AY.jsxs)("footer", {
         className: "SchematicPageFooter",
-        children: [null !== jp && (0, vp.jsx)("div", {
+        children: [null !== CY && (0, AY.jsx)("div", {
           className: "SchematicPageFooterNotice",
-          children: bp(jp)
-        }), Tp && Op && null === jp && (0, vp.jsxs)("div", {
+          children: fY(CY)
+        }), HY && qY && null === CY && (0, AY.jsxs)("div", {
           className: "SchematicPageFooterStatus",
-          children: [(0, vp.jsx)("span", {
+          children: [(0, AY.jsx)("span", {
             className: "SchematicPageFooterStatusDot"
-          }), gp("worldBuilder:unsavedChanges")]
-        }), (0, vp.jsx)(Bp.d, {
-          tooltipInner: (0, vp.jsx)("div", {
+          }), bY("worldBuilder:unsavedChanges")]
+        }), (0, AY.jsx)(yY.g, {
+          tooltipInner: (0, AY.jsx)("div", {
             className: "SaveButtonTooltip",
-            children: gp(Tp && !Op ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+            children: bY(HY && !qY ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
           }),
-          children: (0, vp.jsxs)(zp.d, {
+          children: (0, AY.jsxs)(vY.e, {
             className: "SaveChangesButton",
-            onClick: () => op.saveSchematic(Zp.gamePublished),
-            disabled: !qp,
-            children: [(0, vp.jsxs)("span", {
-              className: Tp ? "" : "SaveChangesButtonBodyHidden",
-              children: [(0, vp.jsx)(Ip.e, {
+            onClick: () => QY.saveSchematic(lY.gamePublished),
+            disabled: !oY,
+            children: [(0, AY.jsxs)("span", {
+              className: HY ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, AY.jsx)(pY.e, {
                 name: "wrench"
-              }), " ", gp("worldBuilder:saveChanges")]
-            }), !Tp && (0, vp.jsx)(ap.d, {})]
+              }), " ", bY("worldBuilder:saveChanges")]
+            }), !HY && (0, AY.jsx)(VY.d, {})]
           })
         })]
       })
     }
 
-    function Ao(pp) {
+    function LQ(YY) {
       let {
-        schematic: op,
-        onSchematicUpdate: gp,
-        onClose: Tp,
-        inSourceWorld: Op,
-        presetGameCategory: ap
-      } = pp;
+        schematic: QY,
+        onSchematicUpdate: bY,
+        onClose: HY,
+        inSourceWorld: qY,
+        presetGameCategory: VY
+      } = YY;
       const {
-        t: Bp
-      } = (0, Dp.D)();
+        t: yY
+      } = (0, BY.B)();
 
-      function Ip() {
-        null === Tp || void 0 === Tp || Tp()
+      function pY() {
+        null === HY || void 0 === HY || HY()
       }
-      const lp = (0, Vo.d)(op, {
-        onNavigateAway: Ip,
-        inSourceWorld: Op,
-        presetGameCategory: ap
+      const ZY = (0, KQ.b)(QY, {
+        onNavigateAway: pY,
+        inSourceWorld: qY,
+        presetGameCategory: VY
       });
-      return (0, Zp.useEffect)((() => {
-        null === gp || void 0 === gp || gp(lp.schematicData)
-      }), [lp.schematicData, gp]), (0, vp.jsxs)("div", {
+      return (0, lY.useEffect)((() => {
+        null === bY || void 0 === bY || bY(ZY.schematicData)
+      }), [ZY.schematicData, bY]), (0, AY.jsxs)("div", {
         className: "SchematicPage SchematicPagePopupVariant",
-        children: [(0, vp.jsxs)("div", {
+        children: [(0, AY.jsxs)("div", {
           className: "SchematicPageBody",
-          children: [(0, vp.jsx)(zp.b, {
-            onClick: Ip,
-            children: Bp("worldBuilder:back")
-          }), (0, vp.jsx)(Sp, {
+          children: [(0, AY.jsx)(vY.c, {
+            onClick: pY,
+            children: yY("worldBuilder:back")
+          }), (0, AY.jsx)(LY, {
             icon: "rocket-launch",
-            title: Bp("worldBuilder:actionsSection"),
-            disabled: !lp.formEnabled,
-            children: (0, vp.jsx)(yp.e, {
-              editor: lp
+            title: yY("worldBuilder:actionsSection"),
+            disabled: !ZY.formEnabled,
+            children: (0, AY.jsx)(jY.c, {
+              editor: ZY
             })
-          }), (0, vp.jsx)(Ro, {
-            editor: lp,
-            onClose: Ip
+          }), (0, AY.jsx)(GQ, {
+            editor: ZY,
+            onClose: pY
           })]
-        }), (0, vp.jsx)(Fo, {
-          editor: lp
+        }), (0, AY.jsx)(AQ, {
+          editor: ZY
         })]
       })
     }
 
-    function yo(pp) {
+    function mQ(YY) {
       let {
-        schematic: op,
-        onSchematicUpdate: gp,
-        onClose: Zp,
-        inSourceWorld: zp,
-        presetGameCategory: Op
-      } = pp;
-      Tp.NotificationProvider.showCustomPopup({
-        body: pp => (0, vp.jsx)(Ao, {
-          schematic: op,
-          onSchematicUpdate: gp,
-          onClose: pp,
-          inSourceWorld: zp,
-          presetGameCategory: Op
+        schematic: QY,
+        onSchematicUpdate: bY,
+        onClose: lY,
+        inSourceWorld: vY,
+        presetGameCategory: qY
+      } = YY;
+      HY.NotificationProvider.showCustomPopup({
+        body: YY => (0, AY.jsx)(LQ, {
+          schematic: QY,
+          onSchematicUpdate: bY,
+          onClose: YY,
+          inSourceWorld: vY,
+          presetGameCategory: qY
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: Zp,
+        onClose: lY,
         unlockPointerKey: "schematicPagePopup"
       })
     }
   },
-  7577: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ip
+  7609: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => xY
     });
-    var Zp = gp(64),
-      Tp = gp(79),
-      zp = gp(1396),
-      Op = gp.n(zp),
-      Dp = gp(1521),
-      ap = gp(1875),
-      Bp = gp(1954),
-      Ip = gp(1847),
-      lp = gp(1962),
-      bp = gp(7579),
-      jp = gp(1844),
-      qp = gp(7590),
-      Cp = gp(1620);
+    var lY = bY(64),
+      HY = bY(84),
+      vY = bY(1391),
+      qY = bY.n(vY),
+      BY = bY(1517),
+      VY = bY(1813),
+      yY = bY(1900),
+      pY = bY(1792),
+      ZY = bY(1914),
+      fY = bY(7611),
+      CY = bY(1785),
+      oY = bY(7621),
+      FY = bY(1418);
 
-    function ip(pp) {
+    function xY(YY) {
       let {
-        editor: op,
-        className: gp,
-        publishRefusal: zp = null
-      } = pp;
+        editor: QY,
+        className: bY,
+        publishRefusal: vY = null
+      } = YY;
       const {
-        t: ip
-      } = (0, Dp.D)(), {
-        schematicData: Up,
-        formEnabled: rp,
-        publishFormEnabled: dp,
-        publishSuspendedUntil: Vp
-      } = op, vp = !rp || !dp, Sp = (0, qp.g)(), [Rp, Fp] = (0, Zp.useState)(!1), Ap = () => {
-        Fp(!1)
+        t: xY
+      } = (0, BY.B)(), {
+        schematicData: KY,
+        formEnabled: eY,
+        publishFormEnabled: DY,
+        publishSuspendedUntil: GY
+      } = QY, AY = !eY || !DY, LY = (0, oY.f)(), [mY, PY] = (0, lY.useState)(!1), rY = () => {
+        PY(!1)
       };
-      return (0, Cp.jsxs)("div", {
-        className: Op()("PublishButtonContainer", gp),
-        children: [op.canEditSourceWorld && (0, Cp.jsxs)(Bp.d, {
-          onClick: op.editSourceWorld,
-          disabled: !rp,
-          children: [(0, Cp.jsx)(ap.e, {
+      return (0, FY.jsxs)("div", {
+        className: qY()("PublishButtonContainer", bY),
+        children: [QY.canEditSourceWorld && (0, FY.jsxs)(yY.e, {
+          onClick: QY.editSourceWorld,
+          disabled: !eY,
+          children: [(0, FY.jsx)(VY.e, {
             name: "edit"
-          }), " ", ip("worldBuilder:editSourceWorld")]
-        }), !Up.gamePublished && (0, Cp.jsx)(Ip.d, {
-          tooltipInner: (0, Cp.jsx)("div", {
+          }), " ", xY("worldBuilder:editSourceWorld")]
+        }), !KY.gamePublished && (0, FY.jsx)(pY.g, {
+          tooltipInner: (0, FY.jsx)("div", {
             className: "PublishButtonTooltip",
-            children: null !== zp && void 0 !== zp ? zp : ip("worldBuilder:publishAsGameDescription")
+            children: null !== vY && void 0 !== vY ? vY : xY("worldBuilder:publishAsGameDescription")
           }),
-          children: (0, Cp.jsxs)(Bp.m, {
+          children: (0, FY.jsxs)(yY.n, {
             onClick: () => {
-              if (!0 !== Up.isStarterAutoExport) return op.saveSchematic(!0);
-              Fp(!0)
+              if (!0 !== KY.isStarterAutoExport) return QY.saveSchematic(!0);
+              PY(!0)
             },
-            disabled: vp || null !== zp || null !== Vp,
-            children: [(0, Cp.jsx)(ap.e, {
+            disabled: AY || null !== vY || null !== GY,
+            children: [(0, FY.jsx)(VY.e, {
               name: "rocket-launch"
-            }), " ", ip("worldBuilder:publishAsGame"), " ", (0, Cp.jsx)(ap.e, {
+            }), " ", xY("worldBuilder:publishAsGame"), " ", (0, FY.jsx)(VY.e, {
               name: "info-circle"
             })]
           })
-        }), !0 === Up.gamePublished && (0, Cp.jsxs)(Cp.Fragment, {
-          children: [(0, Cp.jsx)(Ip.d, {
-            tooltipInner: (0, Cp.jsx)("div", {
+        }), !0 === KY.gamePublished && (0, FY.jsxs)(FY.Fragment, {
+          children: [(0, FY.jsx)(pY.g, {
+            tooltipInner: (0, FY.jsx)("div", {
               className: "PublishButtonTooltip",
-              children: ip("worldBuilder:unpublishAsGameDescription")
+              children: xY("worldBuilder:unpublishAsGameDescription")
             }),
-            children: (0, Cp.jsxs)(Bp.T, {
-              onClick: op.unpublishSchematic,
-              disabled: vp,
-              children: [(0, Cp.jsx)(ap.e, {
+            children: (0, FY.jsxs)(yY.R, {
+              onClick: QY.unpublishSchematic,
+              disabled: AY,
+              children: [(0, FY.jsx)(VY.e, {
                 name: "rocket-launch"
-              }), " ", ip("worldBuilder:unpublishAsGame"), " ", (0, Cp.jsx)(ap.e, {
+              }), " ", xY("worldBuilder:unpublishAsGame"), " ", (0, FY.jsx)(VY.e, {
                 name: "info-circle"
               })]
             })
-          }), (0, Cp.jsxs)(Bp.d, {
-            onClick: op.playGame,
-            disabled: vp,
-            children: [(0, Cp.jsx)(ap.e, {
+          }), (0, FY.jsxs)(yY.e, {
+            onClick: QY.playGame,
+            disabled: AY,
+            children: [(0, FY.jsx)(VY.e, {
               name: "joystick"
-            }), " ", ip("general:playGame")]
+            }), " ", xY("general:playGame")]
           })]
-        }), !rp && (0, Cp.jsx)(lp.d, {
+        }), !eY && (0, FY.jsx)(ZY.d, {
           loaderType: "Secondary"
-        }), !Up.gamePublished && null !== Vp && (0, Cp.jsx)("div", {
+        }), !KY.gamePublished && null !== GY && (0, FY.jsx)("div", {
           className: "PublishSuspendedNotice",
-          children: Sp(Vp)
-        }), op.askingPublishingPolicy && (0, Cp.jsx)(bp.c, {
-          onAnswer: op.answerPublishingPolicy
-        }), Rp && (0, Tp.createPortal)((0, Cp.jsx)(jp.c, {
-          close: Ap,
+          children: LY(GY)
+        }), QY.askingPublishingPolicy && (0, FY.jsx)(fY.b, {
+          onAnswer: QY.answerPublishingPolicy
+        }), mY && (0, HY.createPortal)((0, FY.jsx)(CY.d, {
+          close: rY,
           disableExitButton: !0,
-          body: (0, Cp.jsx)(jp.i, {
+          body: (0, FY.jsx)(CY.h, {
             title: "worldBuilder:exportBeforePublish",
             confirm: {
               text: "general:ok",
-              onClick: Ap
+              onClick: rY
             }
           })
         }), document.body)]
       })
     }
   },
-  7621: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op,
-      d: () => zp
+  7657: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => qY,
+      h: () => vY
     });
-    var Zp = gp(1531),
-      Tp = gp(2011);
-    async function zp(pp, op) {
+    var lY = bY(1521),
+      HY = bY(1956);
+    async function vY(YY, QY) {
       try {
-        return await Tp.d.getGame(pp, op, !0)
-      } catch (gp) {
-        if ((0, Tp.f)(gp)) throw gp;
-        return console.error("Failed to get game, asking again", gp), await Tp.d.getGame(pp, op, !0)
+        return await HY.c.getGame(YY, QY, !0)
+      } catch (bY) {
+        if ((0, HY.d)(bY)) throw bY;
+        return console.error("Failed to get game, asking again", bY), await HY.c.getGame(YY, QY, !0)
       }
     }
-    async function Op(pp) {
-      const op = await fetch(`${Zp.clientSideServerUrls.s3Url}/${pp}`, {
+    async function qY(YY) {
+      const QY = await fetch(`${lY.clientSideServerUrls.s3Url}/${YY}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === op.status || 403 === op.status) return null;
-      if (!op.ok) throw new Error(`Failed to download the texture pack (${op.status})`);
-      return await op.json()
+      if (404 === QY.status || 403 === QY.status) return null;
+      if (!QY.ok) throw new Error(`Failed to download the texture pack (${QY.status})`);
+      return await QY.json()
     }
   },
-  7590: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Dp,
-      f: () => ap,
-      g: () => Bp
+  7621: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      d: () => VY,
+      f: () => yY
     });
-    var Zp = gp(64),
-      Tp = gp(2011),
-      zp = gp(1521),
-      Op = gp(1437);
+    var lY = bY(64),
+      HY = bY(1956),
+      vY = bY(1517),
+      qY = bY(1440);
 
-    function Dp() {
-      let pp = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+    function BY() {
+      let YY = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
       const {
-        userContext: op
-      } = (0, Op.d)(), [gp, zp] = (0, Zp.useState)((() => ({
-        loading: pp && op.isLoggedIn(),
+        userContext: QY
+      } = (0, qY.c)(), [bY, vY] = (0, lY.useState)((() => ({
+        loading: YY && QY.isLoggedIn(),
         eligibility: null
       })));
-      if ((0, Zp.useEffect)((() => {
-          if (!pp || !op.isLoggedIn()) return void zp({
+      if ((0, lY.useEffect)((() => {
+          if (!YY || !QY.isLoggedIn()) return void vY({
             loading: !1,
             eligibility: null
           });
-          let gp = !1;
-          return Tp.d.getCreatorEligibility(op).then((pp => {
-            gp || zp({
+          let bY = !1;
+          return HY.c.getCreatorEligibility(QY).then((YY => {
+            bY || vY({
               loading: !1,
-              eligibility: pp
+              eligibility: YY
             })
-          })).catch((pp => {
-            console.warn("Failed to load creator eligibility", pp), gp || zp({
+          })).catch((YY => {
+            console.warn("Failed to load creator eligibility", YY), bY || vY({
               loading: !1,
               eligibility: null
             })
           })), () => {
-            gp = !0
+            bY = !0
           }
-        }), [op, pp]), null === gp.eligibility) return gp;
-      const Dp = Date.now(),
+        }), [QY, YY]), null === bY.eligibility) return bY;
+      const BY = Date.now(),
         {
-          thumbnailUploadWait: ap,
-          publishSuspendedUntil: Bp
-        } = gp.eligibility;
+          thumbnailUploadWait: VY,
+          publishSuspendedUntil: yY
+        } = bY.eligibility;
       return {
-        loading: gp.loading,
+        loading: bY.loading,
         eligibility: {
-          thumbnailUploadWait: null !== ap && ap.until > Dp ? ap : null,
-          publishSuspendedUntil: null !== Bp && Bp > Dp ? Bp : null
+          thumbnailUploadWait: null !== VY && VY.until > BY ? VY : null,
+          publishSuspendedUntil: null !== yY && yY > BY ? yY : null
         }
       }
     }
 
-    function ap() {
+    function VY() {
       const {
-        t: pp,
-        selectedLanguage: op
-      } = (0, zp.D)();
-      return (gp, Zp) => pp(gp, {
-        date: (0, zp.f)(op.code, gp, Zp, {
+        t: YY,
+        selectedLanguage: QY
+      } = (0, vY.B)();
+      return (bY, lY) => YY(bY, {
+        date: (0, vY.e)(QY.code, bY, lY, {
           dateStyle: "medium",
           timeStyle: "short"
         })
       })
     }
 
-    function Bp() {
+    function yY() {
       const {
-        t: pp,
-        selectedLanguage: op
-      } = (0, zp.D)();
-      return gp => {
-        const Zp = "worldBuilder:publishSuspended";
-        return pp(Zp, {
-          date: (0, zp.f)(op.code, Zp, gp, {
+        t: YY,
+        selectedLanguage: QY
+      } = (0, vY.B)();
+      return bY => {
+        const lY = "worldBuilder:publishSuspended";
+        return YY(lY, {
+          date: (0, vY.e)(QY.code, lY, bY, {
             dateStyle: "medium",
             timeStyle: "short",
             timeZone: "UTC"
@@ -1960,122 +1960,122 @@ export const modules = {
       }
     }
   },
-  7656: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => dp
+  7687: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => DY
     });
-    var Zp = gp(64),
-      Tp = gp(127),
-      zp = gp(792),
-      Op = gp(762),
-      Dp = gp(3957),
-      ap = gp(2056),
-      Bp = gp(18),
-      Ip = gp(2611),
-      lp = gp(2011),
-      bp = gp(3033),
-      jp = gp(1840),
-      qp = gp(2167),
-      Cp = gp(1437),
-      ip = gp(2023),
-      Up = gp(7590);
+    var lY = bY(64),
+      HY = bY(124),
+      vY = bY(753),
+      qY = bY(720),
+      BY = bY(3857),
+      VY = bY(1993),
+      yY = bY(16),
+      pY = bY(2547),
+      ZY = bY(1956),
+      fY = bY(2953),
+      CY = bY(1776),
+      oY = bY(2116),
+      FY = bY(1440),
+      xY = bY(1968),
+      KY = bY(7621);
 
-    function rp(pp, op) {
+    function eY(YY, QY) {
       return {
-        schematicId: pp.schematicId,
-        name: pp.name,
-        description: pp.description,
-        gamePublished: op,
-        gameCategory: pp.gameCategory,
-        defaultGamemode: pp.defaultGamemode,
-        voidDeathHeight: pp.voidDeathHeight,
-        disableKeepInventory: pp.disableKeepInventory,
-        disableTpRequests: pp.disableTpRequests,
-        disableLobbySpawn: pp.disableLobbySpawn,
-        disableMobs: pp.disableMobs,
-        disableSpawnProtection: pp.disableSpawnProtection,
-        disableFallDamage: pp.disableFallDamage,
-        worldBorder: pp.worldBorder,
-        hideLobbyCode: pp.hideLobbyCode,
-        enableSmpMarketplace: pp.enableSmpMarketplace,
-        enableSurvivalGuns: pp.enableSurvivalGuns,
-        enableSpawnReset: pp.enableSpawnReset,
-        enableDayNight: pp.enableDayNight,
-        persistWorld: pp.persistWorld,
-        persistInventory: pp.persistInventory
+        schematicId: YY.schematicId,
+        name: YY.name,
+        description: YY.description,
+        gamePublished: QY,
+        gameCategory: YY.gameCategory,
+        defaultGamemode: YY.defaultGamemode,
+        voidDeathHeight: YY.voidDeathHeight,
+        disableKeepInventory: YY.disableKeepInventory,
+        disableTpRequests: YY.disableTpRequests,
+        disableLobbySpawn: YY.disableLobbySpawn,
+        disableMobs: YY.disableMobs,
+        disableSpawnProtection: YY.disableSpawnProtection,
+        disableFallDamage: YY.disableFallDamage,
+        worldBorder: YY.worldBorder,
+        hideLobbyCode: YY.hideLobbyCode,
+        enableSmpMarketplace: YY.enableSmpMarketplace,
+        enableSurvivalGuns: YY.enableSurvivalGuns,
+        enableSpawnReset: YY.enableSpawnReset,
+        enableDayNight: YY.enableDayNight,
+        persistWorld: YY.persistWorld,
+        persistInventory: YY.persistInventory
       }
     }
 
-    function dp(pp) {
-      var op, gp;
+    function DY(YY) {
+      var QY, bY;
       let {
-        onNavigateAway: dp,
-        inSourceWorld: Vp = !1,
-        canManage: vp = !0,
-        presetGameCategory: Sp = null
+        onNavigateAway: DY,
+        inSourceWorld: GY = !1,
+        canManage: AY = !0,
+        presetGameCategory: LY = null
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
       const {
-        userContext: Rp
-      } = (0, Cp.d)(), Fp = (0, ip.useNavigatePreserveSearch)(), [Ap, yp] = (0, Zp.useState)({
-        ...pp,
-        gameCategory: null !== Sp && void 0 !== Sp ? Sp : pp.gameCategory
-      }), [sp, Jp] = (0, Zp.useState)("Enter"), [Lp, kp] = (0, Zp.useState)(void 0), [Mp, np] = (0, Zp.useState)(!1), Xp = (0, Zp.useRef)(rp(pp, pp.gamePublished)), mp = (0, Zp.useRef)(void 0), Wp = "Enter" === sp, cp = null !== (op = null === (gp = (0, Up.e)(vp).eligibility) || void 0 === gp ? void 0 : gp.publishSuspendedUntil) && void 0 !== op ? op : null, Gp = Rp.playerHasRank("developer") || Rp.playerHasRank("admin") || "Enter" === sp && !1 !== Ap.schematicContainsSpawnBlock, wp = void 0 !== Lp && Lp !== mp.current || JSON.stringify(rp(Ap, Ap.gamePublished)) !== JSON.stringify(Xp.current);
+        userContext: mY
+      } = (0, FY.c)(), PY = (0, xY.useNavigatePreserveSearch)(), [rY, jY] = (0, lY.useState)({
+        ...YY,
+        gameCategory: null !== LY && void 0 !== LY ? LY : YY.gameCategory
+      }), [cY, hY] = (0, lY.useState)("Enter"), [wY, dY] = (0, lY.useState)(void 0), [gY, zY] = (0, lY.useState)(!1), iY = (0, lY.useRef)(eY(YY, YY.gamePublished)), uY = (0, lY.useRef)(void 0), OY = "Enter" === cY, WY = null !== (QY = null === (bY = (0, KY.c)(AY).eligibility) || void 0 === bY ? void 0 : bY.publishSuspendedUntil) && void 0 !== QY ? QY : null, tY = mY.playerHasRank("developer") || mY.playerHasRank("admin") || "Enter" === cY && !1 !== rY.schematicContainsSpawnBlock, EY = void 0 !== wY && wY !== uY.current || JSON.stringify(eY(rY, rY.gamePublished)) !== JSON.stringify(iY.current);
 
-      function Pp(pp, op) {
-        yp((gp => ({
-          ...gp,
-          [pp]: op
+      function UY(YY, QY) {
+        jY((bY => ({
+          ...bY,
+          [YY]: QY
         })))
       }
-      const Hp = (0, Zp.useCallback)((pp => {
-        mp.current = pp, kp(pp)
+      const NY = (0, lY.useCallback)((YY => {
+        uY.current = YY, dY(YY)
       }), []);
 
-      function Yp() {
-        return (0, ap.y)((0, zp.B)(Ap.schematicId), Ap)
+      function IY() {
+        return (0, VY.r)((0, vY.F)(rY.schematicId), rY)
       }
 
-      function xp(pp, op) {
-        Jp("Loading");
-        const gp = rp(Ap, pp),
-          Zp = Lp !== mp.current ? Lp : void 0;
-        lp.d.updateSchematic(Rp, gp, Zp, op).then((op => {
+      function sY(YY, QY) {
+        hY("Loading");
+        const bY = eY(rY, YY),
+          lY = wY !== uY.current ? wY : void 0;
+        ZY.c.updateSchematic(mY, bY, lY, QY).then((QY => {
           let {
-            customTexturePackKey: Zp
-          } = op;
-          Jp("Success"), Pp("customTexturePackKey", Zp), Xp.current = gp, mp.current = void 0, kp(void 0), !pp || Ap.gamePublished || dp || qp.i.showGamePublished(Ap.name, Yp()), setTimeout((() => {
-            Pp("gamePublished", pp), Jp("Enter")
+            customTexturePackKey: lY
+          } = QY;
+          hY("Success"), UY("customTexturePackKey", lY), iY.current = bY, uY.current = void 0, dY(void 0), !YY || rY.gamePublished || DY || oY.j.showGamePublished(rY.name, IY()), setTimeout((() => {
+            UY("gamePublished", YY), hY("Enter")
           }), 1e3)
-        })).catch((pp => {
-          if (pp instanceof Op.b && pp.errorMessageForUser === Dp.I && void 0 === op) return Jp("Enter"), void np(!0);
-          var gp;
-          (console.error("Failed to save schematic:", pp), Jp("Error"), pp instanceof Op.b && pp.errorMessageForUser) && jp.NotificationProvider.showAlertPopup({
+        })).catch((YY => {
+          if (YY instanceof qY.d && YY.errorMessageForUser === BY.G && void 0 === QY) return hY("Enter"), void zY(!0);
+          var bY;
+          (console.error("Failed to save schematic:", YY), hY("Error"), YY instanceof qY.d && YY.errorMessageForUser) && CY.NotificationProvider.showAlertPopup({
             title: "worldBuilder:changesNotSaved",
-            subtitle: pp.errorMessageForUser,
+            subtitle: YY.errorMessageForUser,
             textOpts: {
-              subtitle: null !== (gp = pp.errorMessageTranslationParams) && void 0 !== gp ? gp : void 0
+              subtitle: null !== (bY = YY.errorMessageTranslationParams) && void 0 !== bY ? bY : void 0
             },
             confirmText: "general:ok"
           });
           setTimeout((() => {
-            Jp("Enter")
+            hY("Enter")
           }), 1e3)
         }))
       }
       return {
-        schematicData: Ap,
-        updateSchematicData: Pp,
-        setTexturePack: kp,
-        initializeTexturePack: Hp,
-        updateState: sp,
-        formEnabled: Wp,
-        publishFormEnabled: Gp,
-        hasUnsavedChanges: wp,
-        publishSuspendedUntil: cp,
-        canEditSourceWorld: !Vp,
-        saveSchematic: xp,
+        schematicData: rY,
+        updateSchematicData: UY,
+        setTexturePack: dY,
+        initializeTexturePack: NY,
+        updateState: cY,
+        formEnabled: OY,
+        publishFormEnabled: tY,
+        hasUnsavedChanges: EY,
+        publishSuspendedUntil: WY,
+        canEditSourceWorld: !GY,
+        saveSchematic: sY,
         unpublishSchematic: function() {
-          jp.NotificationProvider.showPromptPopup({
+          CY.NotificationProvider.showPromptPopup({
             icon: "rocket-launch",
             title: "worldBuilder:unpublishAsGameConfirmTitle",
             subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
@@ -2083,34 +2083,34 @@ export const modules = {
             cancelText: "general:cancel",
             destructive: !0,
             unlockPointerKey: "unpublishGamePrompt"
-          }).getResult().then((pp => {
-            !0 === pp && xp(!1)
+          }).getResult().then((YY => {
+            !0 === YY && sY(!1)
           }))
         },
-        askingPublishingPolicy: Mp,
-        answerPublishingPolicy: function(pp) {
-          np(!1), pp && xp(!0, Dp.M)
+        askingPublishingPolicy: gY,
+        answerPublishingPolicy: function(YY) {
+          zY(!1), YY && sY(!0, BY.H)
         },
         editSourceWorld: function() {
-          Jp("Loading"), bp.e.getSourceWorld(Ap.schematicId).then((pp => {
-            Ip.gameBridge.send("leaveGame", {
+          hY("Loading"), fY.e.getSourceWorld(rY.schematicId).then((YY => {
+            pY.gameBridge.send("leaveGame", {
               reloadPath: "/"
-            }), (0, Bp.j)("other"), Fp((0, Tp.c)("classic", pp)), null === dp || void 0 === dp || dp()
-          })).catch((pp => {
-            console.error("Failed to get source world:", pp), Jp("Error"), setTimeout((() => {
-              Jp("Enter")
+            }), (0, yY.l)("other"), PY((0, HY.b)("classic", YY)), null === DY || void 0 === DY || DY()
+          })).catch((YY => {
+            console.error("Failed to get source world:", YY), hY("Error"), setTimeout((() => {
+              hY("Enter")
             }), 1e3)
           }))
         },
         playGame: function() {
-          Ip.gameBridge.send("leaveGame", {
+          pY.gameBridge.send("leaveGame", {
             reloadPath: "/"
-          }), Fp(Yp()), null === dp || void 0 === dp || dp()
+          }), PY(IY()), null === DY || void 0 === DY || DY()
         }
       }
     }
   },
-  7569: () => {}
+  7600: () => {}
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

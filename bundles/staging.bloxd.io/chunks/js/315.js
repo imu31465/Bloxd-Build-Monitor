@@ -1,44 +1,44 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  41894: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Bp
+  42165: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => yY
     });
-    var Zp = gp(6937);
-    const Tp = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var lY = bY(6987);
+    const HY = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function zp(pp) {
-      return new Promise(((op, gp) => {
-        pp.onsuccess = () => {
-          op(pp.result)
-        }, pp.onerror = () => {
-          gp(pp.error)
+    function vY(YY) {
+      return new Promise(((QY, bY) => {
+        YY.onsuccess = () => {
+          QY(YY.result)
+        }, YY.onerror = () => {
+          bY(YY.error)
         }
       }))
     }
 
-    function Op(pp) {
-      return new Promise(((op, gp) => {
-        pp.oncomplete = () => {
-          op()
-        }, pp.onerror = () => {
-          gp(pp.error)
-        }, pp.onabort = () => {
-          var op;
-          gp(null !== (op = pp.error) && void 0 !== op ? op : new Error("IndexedDB transaction aborted"))
+    function qY(YY) {
+      return new Promise(((QY, bY) => {
+        YY.oncomplete = () => {
+          QY()
+        }, YY.onerror = () => {
+          bY(YY.error)
+        }, YY.onabort = () => {
+          var QY;
+          bY(null !== (QY = YY.error) && void 0 !== QY ? QY : new Error("IndexedDB transaction aborted"))
         }
       }))
     }
 
-    function Dp(pp) {
-      return IDBKeyRange.bound([pp], [pp, []])
+    function BY(YY) {
+      return IDBKeyRange.bound([YY], [YY, []])
     }
 
-    function ap(pp, op) {
-      return IDBKeyRange.bound([pp, op], [pp, op, []])
+    function VY(YY, QY) {
+      return IDBKeyRange.bound([YY, QY], [YY, QY, []])
     }
-    class Bp {
+    class yY {
       constructor() {
         this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
@@ -52,419 +52,419 @@ export const modules = {
           return !1
         }
       }
-      putRecording(pp) {
-        this.write(["recordings"], (op => {
-          op.objectStore("recordings").put(pp)
+      putRecording(YY) {
+        this.write(["recordings"], (QY => {
+          QY.objectStore("recordings").put(YY)
         }))
       }
-      putVideoSequence(pp, op, gp) {
-        this.write(["recordings", "videoSequences"], (Zp => {
-          Zp.objectStore("recordings").put(pp), Zp.objectStore("videoSequences").put({
-            recordingId: pp.recordingId,
-            segmentId: op,
-            sequence: gp
+      putVideoSequence(YY, QY, bY) {
+        this.write(["recordings", "videoSequences"], (lY => {
+          lY.objectStore("recordings").put(YY), lY.objectStore("videoSequences").put({
+            recordingId: YY.recordingId,
+            segmentId: QY,
+            sequence: bY
           })
         }))
       }
-      appendVideo(pp, op) {
-        this.write(["videoHeaders", "videoChunks"], (gp => {
-          gp.objectStore("videoHeaders").put(pp);
-          const Zp = gp.objectStore("videoChunks");
-          for (const pp of op) Zp.put(pp)
+      appendVideo(YY, QY) {
+        this.write(["videoHeaders", "videoChunks"], (bY => {
+          bY.objectStore("videoHeaders").put(YY);
+          const lY = bY.objectStore("videoChunks");
+          for (const YY of QY) lY.put(YY)
         }))
       }
-      putVideoProgress(pp, op) {
-        this.write(["videoProgress", "videoChunks"], (gp => {
-          if (gp.objectStore("videoProgress").put(pp), op > 0) {
+      putVideoProgress(YY, QY) {
+        this.write(["videoProgress", "videoChunks"], (bY => {
+          if (bY.objectStore("videoProgress").put(YY), QY > 0) {
             const {
-              recordingId: Zp,
-              segmentId: Tp
-            } = pp;
-            gp.objectStore("videoChunks").delete(IDBKeyRange.bound([Zp, Tp, 0], [Zp, Tp, op], !1, !0))
+              recordingId: lY,
+              segmentId: HY
+            } = YY;
+            bY.objectStore("videoChunks").delete(IDBKeyRange.bound([lY, HY, 0], [lY, HY, QY], !1, !0))
           }
         }))
       }
-      removeVideoChunks(pp, op) {
-        this.write(["videoChunks"], (gp => {
-          gp.objectStore("videoChunks").delete(ap(pp, op))
+      removeVideoChunks(YY, QY) {
+        this.write(["videoChunks"], (bY => {
+          bY.objectStore("videoChunks").delete(VY(YY, QY))
         }))
       }
-      removeVideo(pp, op) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (gp => {
-          gp.objectStore("videoHeaders").delete([pp, op]), gp.objectStore("videoChunks").delete(ap(pp, op)), gp.objectStore("videoSequences").delete([pp, op]), gp.objectStore("videoProgress").delete([pp, op])
+      removeVideo(YY, QY) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (bY => {
+          bY.objectStore("videoHeaders").delete([YY, QY]), bY.objectStore("videoChunks").delete(VY(YY, QY)), bY.objectStore("videoSequences").delete([YY, QY]), bY.objectStore("videoProgress").delete([YY, QY])
         }))
       }
-      putTelemetry(pp) {
-        this.write(["telemetry"], (op => {
-          op.objectStore("telemetry").put(pp)
+      putTelemetry(YY) {
+        this.write(["telemetry"], (QY => {
+          QY.objectStore("telemetry").put(YY)
         }))
       }
-      removeTelemetry(pp, op) {
-        this.write(["telemetry"], (gp => {
-          gp.objectStore("telemetry").delete([pp, op])
+      removeTelemetry(YY, QY) {
+        this.write(["telemetry"], (bY => {
+          bY.objectStore("telemetry").delete([YY, QY])
         }))
       }
-      putDom(pp) {
-        this.write(["dom"], (op => {
-          op.objectStore("dom").put(pp)
+      putDom(YY) {
+        this.write(["dom"], (QY => {
+          QY.objectStore("dom").put(YY)
         }))
       }
-      queueDom(pp, op, gp) {
-        this.write(["recordings", "dom", "domTail"], (Zp => {
-          Zp.objectStore("recordings").put(pp), Zp.objectStore("dom").put(op), Zp.objectStore("domTail").delete(ap(op.recordingId, gp))
-        }), (Zp => {
-          console.warn(`Session replay couldn't journal page recording chunk ${op.sequence}; a closing tab may lose it.`, Zp), this.write(["recordings", "domTail"], (Zp => {
-            Zp.objectStore("recordings").put(pp), Zp.objectStore("domTail").delete(ap(op.recordingId, gp))
+      queueDom(YY, QY, bY) {
+        this.write(["recordings", "dom", "domTail"], (lY => {
+          lY.objectStore("recordings").put(YY), lY.objectStore("dom").put(QY), lY.objectStore("domTail").delete(VY(QY.recordingId, bY))
+        }), (lY => {
+          console.warn(`Session replay couldn't journal page recording chunk ${QY.sequence}; a closing tab may lose it.`, lY), this.write(["recordings", "domTail"], (lY => {
+            lY.objectStore("recordings").put(YY), lY.objectStore("domTail").delete(VY(QY.recordingId, bY))
           }))
         }))
       }
-      putDomTail(pp) {
-        this.tailRecordings.add(pp.recordingId), this.write(["domTail"], (op => {
-          op.objectStore("domTail").put(pp)
+      putDomTail(YY) {
+        this.tailRecordings.add(YY.recordingId), this.write(["domTail"], (QY => {
+          QY.objectStore("domTail").put(YY)
         }))
       }
-      removeDomTail(pp, op) {
-        this.write(["domTail"], (gp => {
-          gp.objectStore("domTail").delete(ap(pp, op))
+      removeDomTail(YY, QY) {
+        this.write(["domTail"], (bY => {
+          bY.objectStore("domTail").delete(VY(YY, QY))
         }))
       }
-      removeDom(pp, op) {
-        this.write(["dom"], (gp => {
-          gp.objectStore("dom").delete([pp, op])
+      removeDom(YY, QY) {
+        this.write(["dom"], (bY => {
+          bY.objectStore("dom").delete([YY, QY])
         }))
       }
-      putTimeline(pp) {
-        this.write(["timeline"], (op => {
-          op.objectStore("timeline").put(pp)
+      putTimeline(YY) {
+        this.write(["timeline"], (QY => {
+          QY.objectStore("timeline").put(YY)
         }))
       }
-      removeTimeline(pp, op) {
-        0 !== op.length && this.write(["timeline"], (gp => {
-          const Zp = gp.objectStore("timeline");
-          for (const Tp of op) Zp.delete([pp, Tp])
+      removeTimeline(YY, QY) {
+        0 !== QY.length && this.write(["timeline"], (bY => {
+          const lY = bY.objectStore("timeline");
+          for (const HY of QY) lY.delete([YY, HY])
         }))
       }
       async listRecordings() {
-        const pp = await this.open();
-        return await zp(pp.transaction("recordings", "readonly").objectStore("recordings").getAll())
+        const YY = await this.open();
+        return await vY(YY.transaction("recordings", "readonly").objectStore("recordings").getAll())
       }
-      async read(pp) {
-        const op = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          gp = Dp(pp.recordingId),
-          Zp = pp => zp(op.objectStore(pp).getAll(gp)),
-          [Tp, Op, ap, Bp, Ip, lp, bp, jp] = await Promise.all([Zp("videoHeaders"), Zp("videoChunks"), Zp("videoSequences"), Zp("videoProgress"), Zp("telemetry"), Zp("dom"), Zp("domTail"), Zp("timeline")]);
+      async read(YY) {
+        const QY = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          bY = BY(YY.recordingId),
+          lY = YY => vY(QY.objectStore(YY).getAll(bY)),
+          [HY, qY, VY, yY, pY, ZY, fY, CY] = await Promise.all([lY("videoHeaders"), lY("videoChunks"), lY("videoSequences"), lY("videoProgress"), lY("telemetry"), lY("dom"), lY("domTail"), lY("timeline")]);
         return {
-          recording: pp,
-          telemetry: Ip,
-          dom: lp,
-          domTails: bp,
-          timeline: jp,
-          video: Tp.map((pp => {
-            var op, gp, Zp;
+          recording: YY,
+          telemetry: pY,
+          dom: ZY,
+          domTails: fY,
+          timeline: CY,
+          video: HY.map((YY => {
+            var QY, bY, lY;
             return {
-              header: pp,
-              sequence: null !== (op = null === (gp = ap.find((op => op.segmentId === pp.segmentId))) || void 0 === gp ? void 0 : gp.sequence) && void 0 !== op ? op : null,
-              progress: null !== (Zp = Bp.find((op => op.segmentId === pp.segmentId))) && void 0 !== Zp ? Zp : null,
-              chunks: Op.filter((op => op.segmentId === pp.segmentId))
+              header: YY,
+              sequence: null !== (QY = null === (bY = VY.find((QY => QY.segmentId === YY.segmentId))) || void 0 === bY ? void 0 : bY.sequence) && void 0 !== QY ? QY : null,
+              progress: null !== (lY = yY.find((QY => QY.segmentId === YY.segmentId))) && void 0 !== lY ? lY : null,
+              chunks: qY.filter((QY => QY.segmentId === YY.segmentId))
             }
           }))
         }
       }
-      async deleteRecording(pp) {
-        const op = (await this.open()).transaction([...Tp], "readwrite");
-        op.objectStore("recordings").delete(pp);
-        for (const gp of Tp.slice(1)) op.objectStore(gp).delete(Dp(pp));
-        await Op(op)
+      async deleteRecording(YY) {
+        const QY = (await this.open()).transaction([...HY], "readwrite");
+        QY.objectStore("recordings").delete(YY);
+        for (const bY of HY.slice(1)) QY.objectStore(bY).delete(BY(YY));
+        await qY(QY)
       }
-      async forgetSent(pp, op) {
-        const gp = (await this.open()).transaction([...Tp], "readwrite"),
+      async forgetSent(YY, QY) {
+        const bY = (await this.open()).transaction([...HY], "readwrite"),
           {
-            recordingId: Zp
-          } = pp;
-        gp.objectStore("recordings").put(pp);
-        for (const Tp of op.videoSegmentIds) gp.objectStore("videoHeaders").delete([Zp, Tp]), gp.objectStore("videoChunks").delete(ap(Zp, Tp)), gp.objectStore("videoSequences").delete([Zp, Tp]), gp.objectStore("videoProgress").delete([Zp, Tp]);
-        for (const Tp of op.telemetrySequences) gp.objectStore("telemetry").delete([Zp, Tp]);
-        for (const Tp of op.domSequences) gp.objectStore("dom").delete([Zp, Tp]);
-        for (const Tp of op.domTailChunks) gp.objectStore("domTail").delete(ap(Zp, Tp));
-        for (const Tp of op.timelineUuids) gp.objectStore("timeline").delete([Zp, Tp]);
-        await Op(gp)
+            recordingId: lY
+          } = YY;
+        bY.objectStore("recordings").put(YY);
+        for (const HY of QY.videoSegmentIds) bY.objectStore("videoHeaders").delete([lY, HY]), bY.objectStore("videoChunks").delete(VY(lY, HY)), bY.objectStore("videoSequences").delete([lY, HY]), bY.objectStore("videoProgress").delete([lY, HY]);
+        for (const HY of QY.telemetrySequences) bY.objectStore("telemetry").delete([lY, HY]);
+        for (const HY of QY.domSequences) bY.objectStore("dom").delete([lY, HY]);
+        for (const HY of QY.domTailChunks) bY.objectStore("domTail").delete(VY(lY, HY));
+        for (const HY of QY.timelineUuids) bY.objectStore("timeline").delete([lY, HY]);
+        await qY(bY)
       }
-      write(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pp => {
-          this.fail(pp)
+      write(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : YY => {
+          this.fail(YY)
         };
         if (this.failed) return;
-        const Zp = Zp => {
+        const lY = lY => {
           try {
-            var Tp;
-            const zp = Zp.transaction(pp, "readwrite");
-            op(zp), null === (Tp = zp.commit) || void 0 === Tp || Tp.call(zp), Op(zp).catch(gp)
-          } catch (zp) {
-            gp(zp)
+            var HY;
+            const vY = lY.transaction(YY, "readwrite");
+            QY(vY), null === (HY = vY.commit) || void 0 === HY || HY.call(vY), qY(vY).catch(bY)
+          } catch (vY) {
+            bY(vY)
           }
         };
-        null === this.db ? this.open().then(Zp, (pp => {
-          this.fail(pp)
-        })) : Zp(this.db)
+        null === this.db ? this.open().then(lY, (YY => {
+          this.fail(YY)
+        })) : lY(this.db)
       }
-      fail(pp) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", pp), this.dropTails())
+      fail(YY) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", YY), this.dropTails())
       }
       dropTails() {
         if (null === this.db || 0 === this.tailRecordings.size) return;
-        const pp = pp => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", pp)
+        const YY = YY => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", YY)
         };
         try {
-          const op = this.db.transaction(["domTail"], "readwrite");
-          for (const pp of this.tailRecordings) op.objectStore("domTail").delete(Dp(pp));
-          Op(op).catch(pp)
-        } catch (op) {
-          pp(op)
+          const QY = this.db.transaction(["domTail"], "readwrite");
+          for (const YY of this.tailRecordings) QY.objectStore("domTail").delete(BY(YY));
+          qY(QY).catch(YY)
+        } catch (QY) {
+          YY(QY)
         }
       }
       open() {
-        return this.opening ??= new Promise(((pp, op) => {
-          const gp = indexedDB.open(Zp.g, 5);
-          gp.onupgradeneeded = pp => {
-            const op = gp.result;
-            pp.oldVersion < 1 && (op.createObjectStore("recordings", {
+        return this.opening ??= new Promise(((YY, QY) => {
+          const bY = indexedDB.open(lY.i, 5);
+          bY.onupgradeneeded = YY => {
+            const QY = bY.result;
+            YY.oldVersion < 1 && (QY.createObjectStore("recordings", {
               keyPath: "recordingId"
-            }), op.createObjectStore("videoHeaders", {
+            }), QY.createObjectStore("videoHeaders", {
               keyPath: ["recordingId", "segmentId"]
-            }), op.createObjectStore("videoChunks", {
+            }), QY.createObjectStore("videoChunks", {
               keyPath: ["recordingId", "segmentId", "index"]
-            }), op.createObjectStore("videoSequences", {
+            }), QY.createObjectStore("videoSequences", {
               keyPath: ["recordingId", "segmentId"]
-            }), op.createObjectStore("telemetry", {
+            }), QY.createObjectStore("telemetry", {
               keyPath: ["recordingId", "sequence"]
-            })), pp.oldVersion < 2 && op.createObjectStore("videoProgress", {
+            })), YY.oldVersion < 2 && QY.createObjectStore("videoProgress", {
               keyPath: ["recordingId", "segmentId"]
-            }), pp.oldVersion < 3 && op.createObjectStore("dom", {
+            }), YY.oldVersion < 3 && QY.createObjectStore("dom", {
               keyPath: ["recordingId", "sequence"]
-            }), pp.oldVersion < 4 && op.createObjectStore("domTail", {
+            }), YY.oldVersion < 4 && QY.createObjectStore("domTail", {
               keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), op.createObjectStore("timeline", {
+            }), QY.createObjectStore("timeline", {
               keyPath: ["recordingId", "uuid"]
             })
           };
-          let Tp = !1;
-          gp.onblocked = () => {
-            Tp = !0, op(new Error("An older tab holds the upload journal at an earlier version"))
-          }, gp.onsuccess = () => {
-            Tp ? gp.result.close() : (this.db = gp.result, this.db.onversionchange = () => {
-              var pp;
-              this.dropTails(), null === (pp = this.db) || void 0 === pp || pp.close(), this.db = null, this.opening = null
-            }, pp(gp.result))
-          }, gp.onerror = () => {
-            op(gp.error)
+          let HY = !1;
+          bY.onblocked = () => {
+            HY = !0, QY(new Error("An older tab holds the upload journal at an earlier version"))
+          }, bY.onsuccess = () => {
+            HY ? bY.result.close() : (this.db = bY.result, this.db.onversionchange = () => {
+              var YY;
+              this.dropTails(), null === (YY = this.db) || void 0 === YY || YY.close(), this.db = null, this.opening = null
+            }, YY(bY.result))
+          }, bY.onerror = () => {
+            QY(bY.error)
           }
         })), this.opening
       }
     }
   },
-  41859: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => ap,
-      f: () => zp,
-      i: () => Dp
+  42130: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => VY,
+      g: () => vY,
+      j: () => BY
     });
-    var Zp = gp(41849);
-    const Tp = new TextEncoder;
+    var lY = bY(42116);
+    const HY = new TextEncoder;
 
-    function zp(pp, op) {
-      return new Blob([Tp.encode(`${JSON.stringify(pp)}\n`), op], {
+    function vY(YY, QY) {
+      return new Blob([HY.encode(`${JSON.stringify(YY)}\n`), QY], {
         type: "text/plain"
       })
     }
-    class Op {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = pp, this.relay = op, this.nowMs = gp, this.refused = !1, this.skipUntilMs = 0
+    class qY {
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = YY, this.relay = QY, this.nowMs = bY, this.refused = !1, this.skipUntilMs = 0
       }
-      async send(pp, op, gp, Tp, Op) {
-        if (this.goesDirect(op, gp)) return null;
-        const Dp = zp({
+      async send(YY, QY, bY, HY, qY) {
+        if (this.goesDirect(QY, bY)) return null;
+        const BY = vY({
             token: this.token,
-            contentType: gp,
-            target: pp
-          }, op),
-          ap = {
+            contentType: bY,
+            target: YY
+          }, QY),
+          VY = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: Dp,
-            signal: Tp
+            body: BY,
+            signal: HY
           };
-        let Bp;
+        let yY;
         try {
-          const pp = op.byteLength <= Zp.b ? await Zp.f.fetch(this.relay.url, ap, Dp.size, gp) : await fetch(this.relay.url, ap);
-          if (!pp.ok) throw new Error(`HTTP ${pp.status}`);
-          if (Bp = await pp.json(), "refused" !== Bp.outcome && ("forwarded" !== Bp.outcome || !Number.isInteger(Bp.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(Bp)}`)
-        } catch (Ip) {
-          if (!0 === (null === Op || void 0 === Op ? void 0 : Op.aborted)) throw Ip;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Ip), this.skipUntilMs = this.nowMs() + 12e4, null
+          const YY = QY.byteLength <= lY.d ? await lY.f.fetch(this.relay.url, VY, BY.size, bY) : await fetch(this.relay.url, VY);
+          if (!YY.ok) throw new Error(`HTTP ${YY.status}`);
+          if (yY = await YY.json(), "refused" !== yY.outcome && ("forwarded" !== yY.outcome || !Number.isInteger(yY.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(yY)}`)
+        } catch (pY) {
+          if (!0 === (null === qY || void 0 === qY ? void 0 : qY.aborted)) throw pY;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", pY), this.skipUntilMs = this.nowMs() + 12e4, null
         }
-        return "refused" === Bp.outcome ? (console.info(`Session replay's part joiner refused to relay (${Bp.reason}); uploading straight to storage.`), this.refused = !0, null) : Bp.status
+        return "refused" === yY.outcome ? (console.info(`Session replay's part joiner refused to relay (${yY.reason}); uploading straight to storage.`), this.refused = !0, null) : yY.status
       }
-      beacon(pp, op, gp, Zp) {
-        if (this.goesDirect(op, gp)) return null;
-        const Tp = zp({
+      beacon(YY, QY, bY, lY) {
+        if (this.goesDirect(QY, bY)) return null;
+        const HY = vY({
           token: this.token,
-          contentType: gp,
-          target: pp
-        }, op);
-        return Zp.sendUploadBeacon(this.relay.url, Tp, Tp.size)
+          contentType: bY,
+          target: YY
+        }, QY);
+        return lY.sendUploadBeacon(this.relay.url, HY, HY.size)
       }
-      goesDirect(pp, op) {
-        return this.refused || this.nowMs() < this.skipUntilMs || pp.byteLength > this.relay.maxBytes || "video/mp4" === op
+      goesDirect(YY, QY) {
+        return this.refused || this.nowMs() < this.skipUntilMs || YY.byteLength > this.relay.maxBytes || "video/mp4" === QY
       }
     }
 
-    function Dp(pp) {
-      return void 0 === (null === pp || void 0 === pp ? void 0 : pp.relay) ? null : new Op(pp.token, pp.relay)
+    function BY(YY) {
+      return void 0 === (null === YY || void 0 === YY ? void 0 : YY.relay) ? null : new qY(YY.token, YY.relay)
     }
-    class ap {
+    class VY {
       constructor() {
         this.relays = new Map
       }
-      for (pp) {
-        let op = this.relays.get(pp.recordingId);
-        return void 0 === op && (op = Dp(pp.partJoiner), this.relays.set(pp.recordingId, op)), op
+      for (YY) {
+        let QY = this.relays.get(YY.recordingId);
+        return void 0 === QY && (QY = BY(YY.partJoiner), this.relays.set(YY.recordingId, QY)), QY
       }
     }
   },
-  41867: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => qp,
-      i: () => jp,
-      j: () => ap
+  42146: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => oY,
+      i: () => CY,
+      j: () => VY
     });
-    var Zp = gp(41849),
-      Tp = gp(1549),
-      zp = gp(41861);
-    const Op = 1024;
+    var lY = bY(42116),
+      HY = bY(1538),
+      vY = bY(42137);
+    const qY = 1024;
 
-    function Dp(pp) {
-      return 6e4 + Math.ceil(pp / 16384 * 1e3)
+    function BY(YY) {
+      return 6e4 + Math.ceil(YY / 16384 * 1e3)
     }
 
-    function ap(pp, op, gp) {
-      const Tp = new FormData;
-      let zp = op.byteLength + Op;
-      for (const [Op, Dp] of Object.entries(pp.fields)) Tp.append(Op, Dp), zp += (0, Zp.g)(Op) + (0, Zp.g)(Dp);
-      return Tp.append("file", new Blob([op], {
-        type: gp
+    function VY(YY, QY, bY) {
+      const HY = new FormData;
+      let vY = QY.byteLength + qY;
+      for (const [qY, BY] of Object.entries(YY.fields)) HY.append(qY, BY), vY += (0, lY.g)(qY) + (0, lY.g)(BY);
+      return HY.append("file", new Blob([QY], {
+        type: bY
       })), {
-        form: Tp,
-        byteLength: zp
+        form: HY,
+        byteLength: vY
       }
     }
 
-    function Bp(pp, op, gp) {
-      return new zp.d(`Segment ${pp} failed with ${op}${null===gp?"":` (${gp})`}`, op, gp)
+    function yY(YY, QY, bY) {
+      return new vY.e(`Segment ${YY} failed with ${QY}${null===bY?"":` (${bY})`}`, QY, bY)
     }
 
-    function Ip(pp) {
-      if (pp < 200 || pp > 299) throw Bp("POST", pp, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function pY(YY) {
+      if (YY < 200 || YY > 299) throw yY("POST", YY, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function lp(pp, op) {
-      if ((pp < 200 || pp > 299) && (!op || 412 !== pp)) throw Bp("PUT", pp, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function ZY(YY, QY) {
+      if ((YY < 200 || YY > 299) && (!QY || 412 !== YY)) throw yY("PUT", YY, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     }
-    async function bp(pp) {
-      var op, gp;
-      if (pp.ok) return null;
-      let Zp;
+    async function fY(YY) {
+      var QY, bY;
+      if (YY.ok) return null;
+      let lY;
       try {
-        Zp = await pp.text()
-      } catch (Tp) {
-        return console.warn("Session replay couldn't read storage's error answer", Tp), null
+        lY = await YY.text()
+      } catch (HY) {
+        return console.warn("Session replay couldn't read storage's error answer", HY), null
       }
-      return null !== (op = null === (gp = /<Code>([^<]+)<\/Code>/.exec(Zp)) || void 0 === gp ? void 0 : gp[1]) && void 0 !== op ? op : null
+      return null !== (QY = null === (bY = /<Code>([^<]+)<\/Code>/.exec(lY)) || void 0 === bY ? void 0 : bY[1]) && void 0 !== QY ? QY : null
     }
-    class jp {
-      constructor(pp) {
-        var op;
-        let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = pp, this.deadline = void 0, this.relay = void 0, this.deadline = gp.deadline, this.relay = null !== (op = gp.relay) && void 0 !== op ? op : null
+    class CY {
+      constructor(YY) {
+        var QY;
+        let bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = YY, this.deadline = void 0, this.relay = void 0, this.deadline = bY.deadline, this.relay = null !== (QY = bY.relay) && void 0 !== QY ? QY : null
       }
-      requestPutUrl(pp) {
-        return this.presign(pp)
+      requestPutUrl(YY) {
+        return this.presign(YY)
       }
-      requestPostTargets(pp) {
-        return this.presign(pp)
+      requestPostTargets(YY) {
+        return this.presign(YY)
       }
-      async presign(pp) {
-        const op = await fetch(this.segmentUploadUrl, {
+      async presign(YY) {
+        const QY = await fetch(this.segmentUploadUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
           },
-          body: JSON.stringify(pp),
+          body: JSON.stringify(YY),
           signal: this.signal(6e4)
         });
-        if (!op.ok) throw new zp.d(`Segment presign failed with ${op.status}`, op.status);
-        return await op.json()
+        if (!QY.ok) throw new vY.e(`Segment presign failed with ${QY.status}`, QY.status);
+        return await QY.json()
       }
-      async put(pp, op, gp, Tp) {
-        const zp = await this.sendThroughRelay({
+      async put(YY, QY, bY, HY) {
+        const vY = await this.sendThroughRelay({
           method: "PUT",
-          url: pp,
-          ifNoneMatch: Tp
-        }, op, gp);
-        if (null !== zp) return void lp(zp, Tp);
-        const Op = {
+          url: YY,
+          ifNoneMatch: HY
+        }, QY, bY);
+        if (null !== vY) return void ZY(vY, HY);
+        const qY = {
             method: "PUT",
             headers: {
-              "Content-Type": gp,
-              ...Tp ? {
+              "Content-Type": bY,
+              ...HY ? {
                 "If-None-Match": "*"
               } : {}
             },
-            body: op,
-            signal: this.signal(Dp(op.byteLength))
+            body: QY,
+            signal: this.signal(BY(QY.byteLength))
           },
-          ap = op.byteLength <= Zp.b ? await Zp.f.fetch(pp, Op, op.byteLength, gp) : await fetch(pp, Op);
-        lp(ap.status, Tp, await bp(ap))
+          VY = QY.byteLength <= lY.d ? await lY.f.fetch(YY, qY, QY.byteLength, bY) : await fetch(YY, qY);
+        ZY(VY.status, HY, await fY(VY))
       }
-      async post(pp, op, gp) {
-        const Tp = await this.sendThroughRelay({
+      async post(YY, QY, bY) {
+        const HY = await this.sendThroughRelay({
           method: "POST",
-          url: pp.url,
-          fields: pp.fields
-        }, op, gp);
-        if (null !== Tp) return void Ip(Tp);
+          url: YY.url,
+          fields: YY.fields
+        }, QY, bY);
+        if (null !== HY) return void pY(HY);
         const {
-          form: zp,
-          byteLength: Op
-        } = ap(pp, op, gp), Bp = {
+          form: vY,
+          byteLength: qY
+        } = VY(YY, QY, bY), yY = {
           method: "POST",
-          body: zp,
-          signal: this.signal(Dp(Op))
-        }, lp = Op <= Zp.b ? await Zp.f.fetch(pp.url, Bp, Op, gp) : await fetch(pp.url, Bp);
-        Ip(lp.status, await bp(lp))
+          body: vY,
+          signal: this.signal(BY(qY))
+        }, ZY = qY <= lY.d ? await lY.f.fetch(YY.url, yY, qY, bY) : await fetch(YY.url, yY);
+        pY(ZY.status, await fY(ZY))
       }
-      async sendThroughRelay(pp, op, gp) {
-        return null === this.relay ? null : await this.relay.send(pp, op, gp, this.signal(Dp(op.byteLength)), this.deadline)
+      async sendThroughRelay(YY, QY, bY) {
+        return null === this.relay ? null : await this.relay.send(YY, QY, bY, this.signal(BY(QY.byteLength)), this.deadline)
       }
-      signal(pp) {
-        const op = (0, Tp.u)(pp);
-        return void 0 === this.deadline ? op : (0, Tp.o)([this.deadline, op])
+      signal(YY) {
+        const QY = (0, HY.q)(YY);
+        return void 0 === this.deadline ? QY : (0, HY.i)([this.deadline, QY])
       }
     }
-    class qp {
-      async requestPutUrl(pp) {
+    class oY {
+      async requestPutUrl(YY) {
         return {
           uploadUrl: "",
           ifNoneMatch: !1
         }
       }
-      async requestPostTargets(pp) {
+      async requestPostTargets(YY) {
         return {
           targets: Array.from({
-            length: pp.parts.count
+            length: YY.parts.count
           }, (() => ({
             url: "",
             fields: {}
@@ -480,36 +480,36 @@ export const modules = {
       }
     }
   },
-  41820: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Op
+  42080: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY
     });
-    var Zp = gp(40553),
-      Tp = gp.n(Zp);
+    var lY = bY(40798),
+      HY = bY.n(lY);
 
-    function zp() {
-      return Tp()('(()=>{var pp={14:(pp,op,gp)=>{function Zp(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function Tp(pp){return pp instanceof Uint8Array&&(!Zp()||!Buffer.isBuffer(pp))}function zp(pp){return pp instanceof ArrayBuffer}function Op(pp){return!!Zp()&&Buffer.isBuffer(pp)}var Dp=gp(21).c,ap=gp(26).e,Bp="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";op.d=function(pp){if(!Tp(pp)&&!zp(pp)&&!Op(pp))throw new TypeError(Bp);var op=!1,gp=!1;Tp(pp)?op=!0:zp(pp)&&(gp=!0,pp=new Uint8Array(pp));var Zp,Dp,Ip,lp=new ap(pp),bp=lp.maxCompressedLength();if(op?(Zp=new Uint8Array(bp),Ip=lp.compressToBuffer(Zp)):gp?(Zp=new ArrayBuffer(bp),Dp=new Uint8Array(Zp),Ip=lp.compressToBuffer(Dp)):(Zp=Buffer.alloc(bp),Ip=lp.compressToBuffer(Zp)),!Zp.slice){var jp=new Uint8Array(Array.prototype.slice.call(Zp,0,Ip));if(op)return jp;if(gp)return jp.buffer;throw new Error("Not implemented")}return Zp.slice(0,Ip)}},26:(pp,op)=>{var gp=new Array(15);function Zp(pp,op){return 506832829*pp>>>op}function Tp(pp,op){return pp[op]+(pp[op+1]<<8)+(pp[op+2]<<16)+(pp[op+3]<<24)}function zp(pp,op,gp){return pp[op]===pp[gp]&&pp[op+1]===pp[gp+1]&&pp[op+2]===pp[gp+2]&&pp[op+3]===pp[gp+3]}function Op(pp,op,gp,Zp,Tp){return gp<=60?(Zp[Tp]=gp-1<<2,Tp+=1):gp<256?(Zp[Tp]=240,Zp[Tp+1]=gp-1,Tp+=2):(Zp[Tp]=244,Zp[Tp+1]=gp-1&255,Zp[Tp+2]=gp-1>>>8,Tp+=3),function(pp,op,gp,Zp,Tp){var zp;for(zp=0;zp<Tp;zp++)gp[Zp+zp]=pp[op+zp]}(pp,op,Zp,Tp,gp),Tp+gp}function Dp(pp,op,gp,Zp){return Zp<12&&gp<2048?(pp[op]=1+(Zp-4<<2)+(gp>>>8<<5),pp[op+1]=255&gp,op+2):(pp[op]=2+(Zp-1<<2),pp[op+1]=255&gp,pp[op+2]=gp>>>8,op+3)}function ap(pp,op,gp,Zp){for(;Zp>=68;)op=Dp(pp,op,gp,64),Zp-=64;return Zp>64&&(op=Dp(pp,op,gp,60),Zp-=60),Dp(pp,op,gp,Zp)}function Bp(pp,op,Dp,Bp,Ip){for(var lp=1;1<<lp<=Dp&&lp<=14;)lp+=1;var bp=32-(lp-=1);"undefined"===typeof gp[lp]&&(gp[lp]=new Uint16Array(1<<lp));var jp,qp=gp[lp];for(jp=0;jp<qp.length;jp++)qp[jp]=0;var Cp,ip,Up,rp,dp,Vp,vp,Sp,Rp,Fp,Ap=op+Dp,yp=op,sp=op,Jp=!0;if(Dp>=15)for(Cp=Ap-15,Up=Zp(Tp(pp,op+=1),bp);Jp;){Vp=32,rp=op;do{if(ip=Up,vp=Vp>>>5,Vp+=1,rp=(op=rp)+vp,op>Cp){Jp=!1;break}Up=Zp(Tp(pp,rp),bp),dp=yp+qp[ip],qp[ip]=op-yp}while(!zp(pp,op,dp));if(!Jp)break;Ip=Op(pp,sp,op-sp,Bp,Ip);do{for(Sp=op,Rp=4;op+Rp<Ap&&pp[op+Rp]===pp[dp+Rp];)Rp+=1;if(op+=Rp,Ip=ap(Bp,Ip,Sp-dp,Rp),sp=op,op>=Cp){Jp=!1;break}qp[Zp(Tp(pp,op-1),bp)]=op-1-yp,dp=yp+qp[Fp=Zp(Tp(pp,op),bp)],qp[Fp]=op-yp}while(zp(pp,op,dp));if(!Jp)break;Up=Zp(Tp(pp,op+=1),bp)}return sp<Ap&&(Ip=Op(pp,sp,Ap-sp,Bp,Ip)),Ip}function Ip(pp){this.array=pp}Ip.prototype.maxCompressedLength=function(){var pp=this.array.length;return 32+pp+Math.floor(pp/6)},Ip.prototype.compressToBuffer=function(pp){var op,gp=this.array,Zp=gp.length,Tp=0,zp=0;for(zp=function(pp,op,gp){do{op[gp]=127&pp,(pp>>>=7)>0&&(op[gp]+=128),gp+=1}while(pp>0);return gp}(Zp,pp,zp);Tp<Zp;)zp=Bp(gp,Tp,op=Math.min(Zp-Tp,65536),pp,zp),Tp+=op;return zp},op.e=Ip},21:(pp,op)=>{var gp=[0,255,65535,16777215,4294967295];function Zp(pp,op,gp,Zp,Tp){var zp;for(zp=0;zp<Tp;zp++)gp[Zp+zp]=pp[op+zp]}function Tp(pp,op,gp,Zp){var Tp;for(Tp=0;Tp<Zp;Tp++)pp[op+Tp]=pp[op-gp+Tp]}function zp(pp){this.array=pp,this.pos=0}zp.prototype.readUncompressedLength=function(){for(var pp,op,gp=0,Zp=0;Zp<32&&this.pos<this.array.length;){if(pp=this.array[this.pos],this.pos+=1,(op=127&pp)<<Zp>>>Zp!==op)return-1;if(gp|=op<<Zp,pp<128)return gp;Zp+=7}return-1},zp.prototype.uncompressToBuffer=function(pp){for(var op,zp,Op,Dp,ap=this.array,Bp=ap.length,Ip=this.pos,lp=0;Ip<ap.length;)if(op=ap[Ip],Ip+=1,0===(3&op)){if((zp=1+(op>>>2))>60){if(Ip+3>=Bp)return!1;Op=zp-60,zp=1+((zp=ap[Ip]+(ap[Ip+1]<<8)+(ap[Ip+2]<<16)+(ap[Ip+3]<<24))&gp[Op]),Ip+=Op}if(Ip+zp>Bp)return!1;Zp(ap,Ip,pp,lp,zp),Ip+=zp,lp+=zp}else{switch(3&op){case 1:zp=4+(op>>>2&7),Dp=ap[Ip]+(op>>>5<<8),Ip+=1;break;case 2:if(Ip+1>=Bp)return!1;zp=1+(op>>>2),Dp=ap[Ip]+(ap[Ip+1]<<8),Ip+=2;break;case 3:if(Ip+3>=Bp)return!1;zp=1+(op>>>2),Dp=ap[Ip]+(ap[Ip+1]<<8)+(ap[Ip+2]<<16)+(ap[Ip+3]<<24),Ip+=4}if(0===Dp||Dp>lp)return!1;Tp(pp,lp,Dp,zp),lp+=zp}return!0},op.c=zp}},op={};var gp=function gp(Zp){var Tp=op[Zp];if(void 0!==Tp)return Tp.exports;var zp=op[Zp]={exports:{}};return pp[Zp](zp,zp.exports,gp),zp.exports}(14);function Zp(pp){const op=(new TextEncoder).encode(pp);return{bytes:(0,gp.d)(op),inflatedBytes:op.byteLength}}const Tp=self;self.onmessage=pp=>{const{id:op,text:gp}=pp.data,zp={id:op,...Zp(gp)};Tp.postMessage(zp,[zp.bytes.buffer])}})();', "Worker", void 0, gp.p + "replayDomChunk.worker.6981fd91.worker.js")
+    function vY() {
+      return HY()('(()=>{var YY={4:(YY,QY,bY)=>{function lY(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function HY(YY){return YY instanceof Uint8Array&&(!lY()||!Buffer.isBuffer(YY))}function vY(YY){return YY instanceof ArrayBuffer}function qY(YY){return!!lY()&&Buffer.isBuffer(YY)}var BY=bY(6).b,VY=bY(13).c,yY="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";QY.c=function(YY){if(!HY(YY)&&!vY(YY)&&!qY(YY))throw new TypeError(yY);var QY=!1,bY=!1;HY(YY)?QY=!0:vY(YY)&&(bY=!0,YY=new Uint8Array(YY));var lY,BY,pY,ZY=new VY(YY),fY=ZY.maxCompressedLength();if(QY?(lY=new Uint8Array(fY),pY=ZY.compressToBuffer(lY)):bY?(lY=new ArrayBuffer(fY),BY=new Uint8Array(lY),pY=ZY.compressToBuffer(BY)):(lY=Buffer.alloc(fY),pY=ZY.compressToBuffer(lY)),!lY.slice){var CY=new Uint8Array(Array.prototype.slice.call(lY,0,pY));if(QY)return CY;if(bY)return CY.buffer;throw new Error("Not implemented")}return lY.slice(0,pY)}},13:(YY,QY)=>{var bY=new Array(15);function lY(YY,QY){return 506832829*YY>>>QY}function HY(YY,QY){return YY[QY]+(YY[QY+1]<<8)+(YY[QY+2]<<16)+(YY[QY+3]<<24)}function vY(YY,QY,bY){return YY[QY]===YY[bY]&&YY[QY+1]===YY[bY+1]&&YY[QY+2]===YY[bY+2]&&YY[QY+3]===YY[bY+3]}function qY(YY,QY,bY,lY,HY){return bY<=60?(lY[HY]=bY-1<<2,HY+=1):bY<256?(lY[HY]=240,lY[HY+1]=bY-1,HY+=2):(lY[HY]=244,lY[HY+1]=bY-1&255,lY[HY+2]=bY-1>>>8,HY+=3),function(YY,QY,bY,lY,HY){var vY;for(vY=0;vY<HY;vY++)bY[lY+vY]=YY[QY+vY]}(YY,QY,lY,HY,bY),HY+bY}function BY(YY,QY,bY,lY){return lY<12&&bY<2048?(YY[QY]=1+(lY-4<<2)+(bY>>>8<<5),YY[QY+1]=255&bY,QY+2):(YY[QY]=2+(lY-1<<2),YY[QY+1]=255&bY,YY[QY+2]=bY>>>8,QY+3)}function VY(YY,QY,bY,lY){for(;lY>=68;)QY=BY(YY,QY,bY,64),lY-=64;return lY>64&&(QY=BY(YY,QY,bY,60),lY-=60),BY(YY,QY,bY,lY)}function yY(YY,QY,BY,yY,pY){for(var ZY=1;1<<ZY<=BY&&ZY<=14;)ZY+=1;var fY=32-(ZY-=1);"undefined"===typeof bY[ZY]&&(bY[ZY]=new Uint16Array(1<<ZY));var CY,oY=bY[ZY];for(CY=0;CY<oY.length;CY++)oY[CY]=0;var FY,xY,KY,eY,DY,GY,AY,LY,mY,PY,rY=QY+BY,jY=QY,cY=QY,hY=!0;if(BY>=15)for(FY=rY-15,KY=lY(HY(YY,QY+=1),fY);hY;){GY=32,eY=QY;do{if(xY=KY,AY=GY>>>5,GY+=1,eY=(QY=eY)+AY,QY>FY){hY=!1;break}KY=lY(HY(YY,eY),fY),DY=jY+oY[xY],oY[xY]=QY-jY}while(!vY(YY,QY,DY));if(!hY)break;pY=qY(YY,cY,QY-cY,yY,pY);do{for(LY=QY,mY=4;QY+mY<rY&&YY[QY+mY]===YY[DY+mY];)mY+=1;if(QY+=mY,pY=VY(yY,pY,LY-DY,mY),cY=QY,QY>=FY){hY=!1;break}oY[lY(HY(YY,QY-1),fY)]=QY-1-jY,DY=jY+oY[PY=lY(HY(YY,QY),fY)],oY[PY]=QY-jY}while(vY(YY,QY,DY));if(!hY)break;KY=lY(HY(YY,QY+=1),fY)}return cY<rY&&(pY=qY(YY,cY,rY-cY,yY,pY)),pY}function pY(YY){this.array=YY}pY.prototype.maxCompressedLength=function(){var YY=this.array.length;return 32+YY+Math.floor(YY/6)},pY.prototype.compressToBuffer=function(YY){var QY,bY=this.array,lY=bY.length,HY=0,vY=0;for(vY=function(YY,QY,bY){do{QY[bY]=127&YY,(YY>>>=7)>0&&(QY[bY]+=128),bY+=1}while(YY>0);return bY}(lY,YY,vY);HY<lY;)vY=yY(bY,HY,QY=Math.min(lY-HY,65536),YY,vY),HY+=QY;return vY},QY.c=pY},6:(YY,QY)=>{var bY=[0,255,65535,16777215,4294967295];function lY(YY,QY,bY,lY,HY){var vY;for(vY=0;vY<HY;vY++)bY[lY+vY]=YY[QY+vY]}function HY(YY,QY,bY,lY){var HY;for(HY=0;HY<lY;HY++)YY[QY+HY]=YY[QY-bY+HY]}function vY(YY){this.array=YY,this.pos=0}vY.prototype.readUncompressedLength=function(){for(var YY,QY,bY=0,lY=0;lY<32&&this.pos<this.array.length;){if(YY=this.array[this.pos],this.pos+=1,(QY=127&YY)<<lY>>>lY!==QY)return-1;if(bY|=QY<<lY,YY<128)return bY;lY+=7}return-1},vY.prototype.uncompressToBuffer=function(YY){for(var QY,vY,qY,BY,VY=this.array,yY=VY.length,pY=this.pos,ZY=0;pY<VY.length;)if(QY=VY[pY],pY+=1,0===(3&QY)){if((vY=1+(QY>>>2))>60){if(pY+3>=yY)return!1;qY=vY-60,vY=1+((vY=VY[pY]+(VY[pY+1]<<8)+(VY[pY+2]<<16)+(VY[pY+3]<<24))&bY[qY]),pY+=qY}if(pY+vY>yY)return!1;lY(VY,pY,YY,ZY,vY),pY+=vY,ZY+=vY}else{switch(3&QY){case 1:vY=4+(QY>>>2&7),BY=VY[pY]+(QY>>>5<<8),pY+=1;break;case 2:if(pY+1>=yY)return!1;vY=1+(QY>>>2),BY=VY[pY]+(VY[pY+1]<<8),pY+=2;break;case 3:if(pY+3>=yY)return!1;vY=1+(QY>>>2),BY=VY[pY]+(VY[pY+1]<<8)+(VY[pY+2]<<16)+(VY[pY+3]<<24),pY+=4}if(0===BY||BY>ZY)return!1;HY(YY,ZY,BY,vY),ZY+=vY}return!0},QY.b=vY}},QY={};var bY=function bY(lY){var HY=QY[lY];if(void 0!==HY)return HY.exports;var vY=QY[lY]={exports:{}};return YY[lY](vY,vY.exports,bY),vY.exports}(4);function lY(YY){const QY=(new TextEncoder).encode(YY);return{bytes:(0,bY.c)(QY),inflatedBytes:QY.byteLength}}const HY=self;self.onmessage=YY=>{const{id:QY,text:bY}=YY.data,vY={id:QY,...lY(bY)};HY.postMessage(vY,[vY.bytes.buffer])}})();', "Worker", void 0, bY.p + "replayDomChunk.worker.f5d6d9c5.worker.js")
     }
-    class Op {
+    class qY {
       constructor() {
-        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = pp, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = YY, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      pack(pp) {
-        return new Promise(((op, gp) => {
-          var Zp;
-          const Tp = null !== (Zp = this.worker) && void 0 !== Zp ? Zp : this.start();
-          if (null === Tp) return void gp(this.failure);
-          const zp = this.nextId++;
-          this.waiting.set(zp, {
-            resolve: op,
-            reject: gp
+      pack(YY) {
+        return new Promise(((QY, bY) => {
+          var lY;
+          const HY = null !== (lY = this.worker) && void 0 !== lY ? lY : this.start();
+          if (null === HY) return void bY(this.failure);
+          const vY = this.nextId++;
+          this.waiting.set(vY, {
+            resolve: QY,
+            reject: bY
           });
-          const Op = {
-            id: zp,
-            text: pp
+          const qY = {
+            id: vY,
+            text: YY
           };
-          Tp.postMessage(Op), this.watchdog ??= this.startWatchdog()
+          HY.postMessage(qY), this.watchdog ??= this.startWatchdog()
         }))
       }
       forgetWaiting() {
@@ -521,305 +521,305 @@ export const modules = {
       start() {
         if (null !== this.failure) return null;
         try {
-          this.worker = new zp
-        } catch (pp) {
-          return this.broke(`didn't start: ${String(pp)}`), null
+          this.worker = new vY
+        } catch (YY) {
+          return this.broke(`didn't start: ${String(YY)}`), null
         }
-        return this.worker.onmessage = pp => {
+        return this.worker.onmessage = YY => {
           const {
-            id: op,
-            bytes: gp,
-            inflatedBytes: Zp
-          } = pp.data, Tp = this.waiting.get(op);
-          this.waiting.delete(op), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === Tp || void 0 === Tp || Tp.resolve({
-            bytes: gp,
-            inflatedBytes: Zp
+            id: QY,
+            bytes: bY,
+            inflatedBytes: lY
+          } = YY.data, HY = this.waiting.get(QY);
+          this.waiting.delete(QY), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === HY || void 0 === HY || HY.resolve({
+            bytes: bY,
+            inflatedBytes: lY
           })
-        }, this.worker.onerror = pp => {
-          this.broke(pp.message || "it didn't load")
+        }, this.worker.onerror = YY => {
+          this.broke(YY.message || "it didn't load")
         }, this.worker.onmessageerror = () => {
           this.broke("a reply couldn't be read")
         }, this.worker
       }
       startWatchdog() {
-        const pp = performance.now();
+        const YY = performance.now();
         return setTimeout((() => {
-          if (!this.rearmed && performance.now() - pp > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          if (!this.rearmed && performance.now() - YY > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
           this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
         }), this.quietMs)
       }
       stopWatchdog() {
         this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
       }
-      broke(pp) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${pp}`), this.fail(new Error(`page recording worker failed: ${pp}`))
+      broke(YY) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${YY}`), this.fail(new Error(`page recording worker failed: ${YY}`))
       }
-      fail(pp) {
-        var op;
-        this.failure ??= pp, this.stopWatchdog(), null === (op = this.worker) || void 0 === op || op.terminate(), this.worker = null;
+      fail(YY) {
+        var QY;
+        this.failure ??= YY, this.stopWatchdog(), null === (QY = this.worker) || void 0 === QY || QY.terminate(), this.worker = null;
         for (const {
-            reject: gp
+            reject: bY
           }
-          of this.waiting.values()) gp(pp);
+          of this.waiting.values()) bY(YY);
         this.waiting.clear()
       }
     }
   },
-  41799: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp
+  42059: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => HY
     });
-    var Zp = gp(41808);
+    var lY = bY(42065);
 
-    function Tp(pp) {
-      const op = (new TextEncoder).encode(pp);
+    function HY(YY) {
+      const QY = (new TextEncoder).encode(YY);
       return {
-        bytes: (0, Zp.b)(op),
-        inflatedBytes: op.byteLength
+        bytes: (0, lY.d)(QY),
+        inflatedBytes: QY.byteLength
       }
     }
   },
-  41825: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => zp
+  42085: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => vY
     });
-    const Zp = 20;
-    let Tp = Date.now() - performance.now();
+    const lY = 20;
+    let HY = Date.now() - performance.now();
 
-    function zp() {
-      const pp = performance.now(),
-        op = Date.now();
-      return Math.abs(op - (pp + Tp)) > Zp && (Tp = op - pp), pp + Tp
+    function vY() {
+      const YY = performance.now(),
+        QY = Date.now();
+      return Math.abs(QY - (YY + HY)) > lY && (HY = QY - YY), YY + HY
     }
   },
-  41833: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Op
+  42094: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => qY
     });
-    var Zp = gp(41837),
-      Tp = gp(41845),
-      zp = gp(1531);
+    var lY = bY(42102),
+      HY = bY(42107),
+      vY = bY(1521);
 
-    function Op() {
+    function qY() {
       return {
-        segmentUploadUrl: `${zp.clientSideServerUrls.indexUrl}${Zp.m}`,
-        manifestUrl: `${zp.clientSideServerUrls.indexUrl}${Zp.i}`,
+        segmentUploadUrl: `${vY.clientSideServerUrls.indexUrl}${lY.i}`,
+        manifestUrl: `${vY.clientSideServerUrls.indexUrl}${lY.g}`,
         timeline: {
-          url: `${zp.clientSideServerUrls.indexUrl}${Tp.q}`,
-          maxEvents: Tp.g,
-          maxBodyBytes: Tp.c
+          url: `${vY.clientSideServerUrls.indexUrl}${HY.m}`,
+          maxEvents: HY.g,
+          maxBodyBytes: HY.c
         }
       }
     }
   },
-  41849: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Tp,
-      f: () => Op,
-      g: () => zp
+  42116: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => HY,
+      f: () => qY,
+      g: () => vY
     });
-    var Zp = gp(2225);
-    const Tp = 32768;
+    var lY = bY(2174);
+    const HY = 32768;
 
-    function zp(pp) {
-      return (new TextEncoder).encode(pp).byteLength
+    function vY(YY) {
+      return (new TextEncoder).encode(YY).byteLength
     }
-    const Op = new class {
+    const qY = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(pp, op, gp, Tp, zp) {
-        if (this.inFlightBytes + gp > 49152) return await fetch(pp, op);
-        this.inFlightBytes += gp, this.countLabel(Tp, 1), null === zp || void 0 === zp || zp(!0);
-        const Op = () => {
-          this.inFlightBytes -= gp, this.countLabel(Tp, -1)
+      async fetch(YY, QY, bY, HY, vY) {
+        if (this.inFlightBytes + bY > 49152) return await fetch(YY, QY);
+        this.inFlightBytes += bY, this.countLabel(HY, 1), null === vY || void 0 === vY || vY(!0);
+        const qY = () => {
+          this.inFlightBytes -= bY, this.countLabel(HY, -1)
         };
-        let Dp;
+        let BY;
         try {
-          Dp = await fetch(pp, {
-            ...op,
+          BY = await fetch(YY, {
+            ...QY,
             keepalive: !0
           })
-        } catch (Bp) {
-          var ap;
-          if (Op(), null !== (ap = op.signal) && void 0 !== ap && ap.aborted || (0, Zp.b)()) throw Bp;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", Bp), null === zp || void 0 === zp || zp(!1), await fetch(pp, op)
+        } catch (yY) {
+          var VY;
+          if (qY(), null !== (VY = QY.signal) && void 0 !== VY && VY.aborted || (0, lY.e)()) throw yY;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", yY), null === vY || void 0 === vY || vY(!1), await fetch(YY, QY)
         }
-        return Op(), Dp
+        return qY(), BY
       }
-      isInFlight(pp) {
-        var op;
-        return (null !== (op = this.inFlightLabels.get(pp)) && void 0 !== op ? op : 0) > 0
+      isInFlight(YY) {
+        var QY;
+        return (null !== (QY = this.inFlightLabels.get(YY)) && void 0 !== QY ? QY : 0) > 0
       }
-      sendBeacon(pp, op) {
-        const gp = zp(op);
-        return !(this.inFlightBytes + gp > 57344) && this.beaconSent(navigator.sendBeacon(pp, new Blob([op], {
+      sendBeacon(YY, QY) {
+        const bY = vY(QY);
+        return !(this.inFlightBytes + bY > 57344) && this.beaconSent(navigator.sendBeacon(YY, new Blob([QY], {
           type: "text/plain"
-        })), gp)
+        })), bY)
       }
-      sendUploadBeacon(pp, op, gp) {
-        return !(this.inFlightBytes + gp > 40960) && this.beaconSent(navigator.sendBeacon(pp, op), gp)
+      sendUploadBeacon(YY, QY, bY) {
+        return !(this.inFlightBytes + bY > 40960) && this.beaconSent(navigator.sendBeacon(YY, QY), bY)
       }
-      countLabel(pp, op) {
-        var gp;
-        void 0 !== pp && this.inFlightLabels.set(pp, (null !== (gp = this.inFlightLabels.get(pp)) && void 0 !== gp ? gp : 0) + op)
+      countLabel(YY, QY) {
+        var bY;
+        void 0 !== YY && this.inFlightLabels.set(YY, (null !== (bY = this.inFlightLabels.get(YY)) && void 0 !== bY ? bY : 0) + QY)
       }
-      beaconSent(pp, op) {
-        return pp && (this.inFlightBytes += op, setTimeout((() => {
-          this.inFlightBytes -= op
-        }), 1e4)), pp
+      beaconSent(YY, QY) {
+        return YY && (this.inFlightBytes += QY, setTimeout((() => {
+          this.inFlightBytes -= QY
+        }), 1e4)), YY
       }
     }
   },
-  41851: (pp, op, gp) => {
-    gp.d(op, {
-      e: () => Op
+  42120: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => qY
     });
-    var Zp = gp(41849),
-      Tp = gp(1549);
-    const zp = 6e4;
-    async function Op(pp, op) {
-      const gp = JSON.stringify(op);
+    var lY = bY(42116),
+      HY = bY(1538);
+    const vY = 6e4;
+    async function qY(YY, QY) {
+      const bY = JSON.stringify(QY);
       try {
-        const op = await Zp.f.fetch(pp, {
+        const QY = await lY.f.fetch(YY, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: gp,
-          signal: (0, Tp.u)(zp)
-        }, (0, Zp.g)(gp));
-        return await async function(pp) {
-          if (!pp.ok) return 413 === pp.status ? "refused" : "retryLater";
-          const op = await pp.json();
-          return "rejected" in op ? (console.warn(`Session replay manifest refused: ${op.reason}`), op.retryable ? "retryLater" : "refused") : "uploaded"
-        }(op)
-      } catch (Op) {
-        return console.warn("Session replay manifest upload failed.", Op), "retryLater"
+          body: bY,
+          signal: (0, HY.q)(vY)
+        }, (0, lY.g)(bY));
+        return await async function(YY) {
+          if (!YY.ok) return 413 === YY.status ? "refused" : "retryLater";
+          const QY = await YY.json();
+          return "rejected" in QY ? (console.warn(`Session replay manifest refused: ${QY.reason}`), QY.retryable ? "retryLater" : "refused") : "uploaded"
+        }(QY)
+      } catch (qY) {
+        return console.warn("Session replay manifest upload failed.", qY), "retryLater"
       }
     }
   },
-  41854: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      c: () => ap
+  42125: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      g: () => VY
     });
-    var Zp = gp(41849);
-    const Tp = 16384,
-      zp = 100,
-      Op = (0, Zp.g)(',"domSegments":[]');
+    var lY = bY(42116);
+    const HY = 16384,
+      vY = 100,
+      qY = (0, lY.g)(',"domSegments":[]');
 
-    function Dp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Tp;
+    function BY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HY;
       const {
-        domSegments: Dp,
-        ...ap
-      } = pp.manifest, Bp = () => ({
-        ...pp,
+        domSegments: BY,
+        ...VY
+      } = YY.manifest, yY = () => ({
+        ...YY,
         manifest: {
-          ...ap,
+          ...VY,
           videoSegments: [],
           telemetrySegments: [],
           games: []
         },
         creatorGrants: []
-      }), Ip = (0, Zp.g)(JSON.stringify(Bp())), lp = [];
-      let bp = {
-          request: Bp(),
+      }), pY = (0, lY.g)(JSON.stringify(yY())), ZY = [];
+      let fY = {
+          request: yY(),
           items: []
         },
-        jp = Ip;
-      const qp = (pp, op) => {
-          var gp;
-          return "domSegments" === op ? null !== (gp = pp.manifest.domSegments) && void 0 !== gp ? gp : [] : "creatorGrants" === op ? pp.creatorGrants : pp.manifest[op]
+        CY = pY;
+      const oY = (YY, QY) => {
+          var bY;
+          return "domSegments" === QY ? null !== (bY = YY.manifest.domSegments) && void 0 !== bY ? bY : [] : "creatorGrants" === QY ? YY.creatorGrants : YY.manifest[QY]
         },
-        Cp = (pp, op, gp) => gp + (pp.length > 0 ? 1 : "domSegments" === op.list ? Op : 0);
-      for (const Tp of op) {
-        const pp = (0, Zp.g)(JSON.stringify(Tp.value));
-        let op = qp(bp.request, Tp.list);
-        bp.items.length > 0 && (jp + Cp(op, Tp, pp) > gp || op.length >= zp) && (lp.push(bp), bp = {
-          request: Bp(),
+        FY = (YY, QY, bY) => bY + (YY.length > 0 ? 1 : "domSegments" === QY.list ? qY : 0);
+      for (const HY of QY) {
+        const YY = (0, lY.g)(JSON.stringify(HY.value));
+        let QY = oY(fY.request, HY.list);
+        fY.items.length > 0 && (CY + FY(QY, HY, YY) > bY || QY.length >= vY) && (ZY.push(fY), fY = {
+          request: yY(),
           items: []
-        }, jp = Ip, op = qp(bp.request, Tp.list)), jp += Cp(op, Tp, pp), "domSegments" === Tp.list && (bp.request.manifest.domSegments = op), op.push(Tp.value), bp.items.push(Tp)
+        }, CY = pY, QY = oY(fY.request, HY.list)), CY += FY(QY, HY, YY), "domSegments" === HY.list && (fY.request.manifest.domSegments = QY), QY.push(HY.value), fY.items.push(HY)
       }
-      return lp.push(bp), lp
+      return ZY.push(fY), ZY
     }
 
-    function ap(pp) {
-      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp;
-      return Dp(pp, function(pp) {
-        var op;
-        return [...pp.creatorGrants.map((pp => ({
+    function VY(YY) {
+      let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HY;
+      return BY(YY, function(YY) {
+        var QY;
+        return [...YY.creatorGrants.map((YY => ({
           list: "creatorGrants",
-          value: pp
-        }))), ...pp.manifest.games.map((pp => ({
+          value: YY
+        }))), ...YY.manifest.games.map((YY => ({
           list: "games",
-          value: pp
-        }))), ...pp.manifest.videoSegments.map((pp => ({
+          value: YY
+        }))), ...YY.manifest.videoSegments.map((YY => ({
           list: "videoSegments",
-          value: pp
-        }))), ...pp.manifest.telemetrySegments.map((pp => ({
+          value: YY
+        }))), ...YY.manifest.telemetrySegments.map((YY => ({
           list: "telemetrySegments",
-          value: pp
-        }))), ...(null !== (op = pp.manifest.domSegments) && void 0 !== op ? op : []).map((pp => ({
+          value: YY
+        }))), ...(null !== (QY = YY.manifest.domSegments) && void 0 !== QY ? QY : []).map((YY => ({
           list: "domSegments",
-          value: pp
+          value: YY
         })))]
-      }(pp), op).map((pp => {
+      }(YY), QY).map((YY => {
         let {
-          request: op
-        } = pp;
-        return op
+          request: QY
+        } = YY;
+        return QY
       }))
     }
   },
-  41861: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Zp
+  42137: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => lY
     });
-    class Zp extends Error {
-      constructor(pp, op) {
-        let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(pp), this.status = op, this.storageCode = gp
+    class lY extends Error {
+      constructor(YY, QY) {
+        let bY = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(YY), this.status = QY, this.storageCode = bY
       }
     }
   },
-  41845: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Tp,
-      g: () => zp,
-      k: () => Op,
-      m: () => Dp,
-      q: () => Zp
+  42107: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => HY,
+      g: () => vY,
+      i: () => qY,
+      l: () => BY,
+      m: () => lY
     });
-    const Zp = "/index/replay/timeline",
-      Tp = 102400,
-      zp = 100,
-      Op = 64,
-      Dp = 32768
+    const lY = "/index/replay/timeline",
+      HY = 102400,
+      vY = 100,
+      qY = 64,
+      BY = 32768
   },
-  41837: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Dp,
-      f: () => ap,
-      i: () => Tp,
-      k: () => zp,
-      m: () => Zp,
-      p: () => Op
+  42102: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => BY,
+      c: () => VY,
+      g: () => HY,
+      h: () => vY,
+      i: () => lY,
+      l: () => qY
     });
-    const Zp = "/index/replay/segment-upload-url",
-      Tp = "/index/replay/manifest";
-    const zp = 65536;
+    const lY = "/index/replay/segment-upload-url",
+      HY = "/index/replay/manifest";
+    const vY = 65536;
 
-    function Op(pp) {
+    function qY(YY) {
       return {
-        count: Math.ceil(pp.segmentDurationMs / pp.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * pp.bitrate / 8 * (pp.partDurationMs / 1e3)) + 32768
+        count: Math.ceil(YY.segmentDurationMs / YY.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * YY.bitrate / 8 * (YY.partDurationMs / 1e3)) + 32768
       }
     }
-    const Dp = 24576,
-      ap = (Math.ceil(Dp / 3), 432e5)
+    const BY = 24576,
+      VY = (Math.ceil(BY / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

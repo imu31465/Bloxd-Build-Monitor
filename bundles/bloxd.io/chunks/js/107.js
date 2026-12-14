@@ -1,25 +1,25 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  7306: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Dp,
-      c: () => ap,
-      g: () => bp,
-      h: () => Op,
-      l: () => jp,
-      p: () => qp
+  7360: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => BY,
+      f: () => VY,
+      j: () => fY,
+      k: () => qY,
+      o: () => CY,
+      r: () => oY
     });
-    var Zp = gp(1817),
-      Tp = gp(7312);
-    const zp = "skyblock_hub";
+    var lY = bY(1765),
+      HY = bY(7366);
+    const vY = "skyblock_hub";
 
-    function Op() {
-      var pp;
-      const op = (0, Zp.b)();
-      return op.gameNameWithVariation !== zp || null === op.websocketUrl ? null : `${op.websocketUrl} ${null!==(pp=op.lobbyName)&&void 0!==pp?pp:""}`
+    function qY() {
+      var YY;
+      const QY = (0, lY.e)();
+      return QY.gameNameWithVariation !== vY || null === QY.websocketUrl ? null : `${QY.websocketUrl} ${null!==(YY=QY.lobbyName)&&void 0!==YY?YY:""}`
     }
-    const Dp = new Map([
+    const BY = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      ap = "other",
-      Bp = new Map;
-    let Ip = null,
-      lp = new Map;
+      VY = "other",
+      yY = new Map;
+    let pY = null,
+      ZY = new Map;
 
-    function bp() {
-      Bp.clear(), Ip = null
+    function fY() {
+      yY.clear(), pY = null
     }
 
-    function jp(pp, op, gp, Zp) {
-      var zp, bp;
-      const jp = Op();
-      if (null === jp) return;
-      jp !== Ip && (Bp.clear(), Ip = jp);
-      const qp = (0, Tp.k)(pp, {}),
-        Cp = "string" === typeof qp.opts ? qp.opts : null,
-        ip = "string" === typeof qp.top ? qp.top : null,
-        Up = JSON.stringify(null !== (zp = qp.around) && void 0 !== zp ? zp : null),
-        rp = function(pp) {
-          var op;
-          const gp = null === (op = (0, Tp.k)(pp, null)) || void 0 === op ? void 0 : op.leaderboard;
-          return "string" === typeof gp ? gp : ""
-        }(Cp),
-        dp = null !== (bp = Dp.get(rp)) && void 0 !== bp ? bp : ap;
-      let Vp = lp.get(dp);
-      void 0 === Vp && (Vp = {
+    function CY(YY, QY, bY, lY) {
+      var vY, fY;
+      const CY = qY();
+      if (null === CY) return;
+      CY !== pY && (yY.clear(), pY = CY);
+      const oY = (0, HY.l)(YY, {}),
+        FY = "string" === typeof oY.opts ? oY.opts : null,
+        xY = "string" === typeof oY.top ? oY.top : null,
+        KY = JSON.stringify(null !== (vY = oY.around) && void 0 !== vY ? vY : null),
+        eY = function(YY) {
+          var QY;
+          const bY = null === (QY = (0, HY.l)(YY, null)) || void 0 === QY ? void 0 : QY.leaderboard;
+          return "string" === typeof bY ? bY : ""
+        }(FY),
+        DY = null !== (fY = BY.get(eY)) && void 0 !== fY ? fY : VY;
+      let GY = ZY.get(DY);
+      void 0 === GY && (GY = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,253 +61,253 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, lp.set(dp, Vp)), Vp.rasters++, Vp.pixels += op * gp, Vp.ms += Zp;
-      const vp = Bp.get(rp);
-      void 0 === vp ? Vp.first++ : vp.text === pp ? Vp.same++ : vp.top !== ip ? Vp.top++ : vp.around !== Up ? Vp.around++ : Vp.opts++, Bp.set(rp, {
-        text: pp,
-        top: ip,
-        around: Up
+      }, ZY.set(DY, GY)), GY.rasters++, GY.pixels += QY * bY, GY.ms += lY;
+      const AY = yY.get(eY);
+      void 0 === AY ? GY.first++ : AY.text === YY ? GY.same++ : AY.top !== xY ? GY.top++ : AY.around !== KY ? GY.around++ : GY.opts++, yY.set(eY, {
+        text: YY,
+        top: xY,
+        around: KY
       })
     }
 
-    function qp() {
-      const pp = lp;
-      return lp = new Map, pp
+    function oY() {
+      const YY = ZY;
+      return ZY = new Map, YY
     }
   },
-  7312: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => Cp,
-      e: () => qp,
-      i: () => bp,
-      k: () => Ip,
-      m: () => lp
+  7366: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => FY,
+      g: () => oY,
+      i: () => fY,
+      l: () => pY,
+      o: () => ZY
     });
-    var Zp = gp(3944),
-      Tp = gp(441);
-    const zp = 1024,
-      Op = 1536,
-      Dp = 2 * Zp.j + 1,
-      ap = new Intl.NumberFormat("en", {
+    var lY = bY(3848),
+      HY = bY(446);
+    const vY = 1024,
+      qY = 1536,
+      BY = 2 * lY.l + 1,
+      VY = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Bp = 1.5;
+      yY = 1.5;
 
-    function Ip(pp, op, gp) {
-      if ("string" !== typeof pp) return op;
+    function pY(YY, QY, bY) {
+      if ("string" !== typeof YY) return QY;
       try {
-        const gp = JSON.parse(pp);
-        return gp && "object" === typeof gp ? gp : op
-      } catch (Zp) {
-        return void 0 !== gp && console.error(`Couldn't parse ${gp}`, Zp), op
+        const bY = JSON.parse(YY);
+        return bY && "object" === typeof bY ? bY : QY
+      } catch (lY) {
+        return void 0 !== bY && console.error(`Couldn't parse ${bY}`, lY), QY
       }
     }
 
-    function lp(pp) {
-      return Ip(pp, null, "a leaderboard's rows")
+    function ZY(YY) {
+      return pY(YY, null, "a leaderboard's rows")
     }
 
-    function bp(pp, op) {
-      var gp, Zp;
-      return null !== op && void 0 !== op ? op : {
-        status: null !== (gp = pp.status) && void 0 !== gp ? gp : "loading",
-        entries: null !== (Zp = pp.entries) && void 0 !== Zp ? Zp : []
+    function fY(YY, QY) {
+      var bY, lY;
+      return null !== QY && void 0 !== QY ? QY : {
+        status: null !== (bY = YY.status) && void 0 !== bY ? bY : "loading",
+        entries: null !== (lY = YY.entries) && void 0 !== lY ? lY : []
       }
     }
 
-    function jp(pp, op) {
-      return "number" === typeof pp && Number.isFinite(pp) && pp > 0 ? pp : op
+    function CY(YY, QY) {
+      return "number" === typeof YY && Number.isFinite(YY) && YY > 0 ? YY : QY
     }
 
-    function qp(pp, op) {
-      const gp = jp(pp.size, 1);
-      let Zp = jp(pp.width, jp(2.5 * gp, 2.5)),
-        Tp = jp(pp.height, jp(3.75 * gp, 3.75));
-      Number.isFinite(zp * Tp / Zp) && Number.isFinite(Op * Zp / Tp) || (Zp = 2.5, Tp = 3.75);
-      const Dp = Tp / Zp,
-        ap = Math.max(1, Math.min(zp, op / Dp));
+    function oY(YY, QY) {
+      const bY = CY(YY.size, 1);
+      let lY = CY(YY.width, CY(2.5 * bY, 2.5)),
+        HY = CY(YY.height, CY(3.75 * bY, 3.75));
+      Number.isFinite(vY * HY / lY) && Number.isFinite(qY * lY / HY) || (lY = 2.5, HY = 3.75);
+      const BY = HY / lY,
+        VY = Math.max(1, Math.min(vY, QY / BY));
       return {
-        width: Zp,
-        height: Tp,
-        layoutWidth: Math.max(zp, Op / Dp),
-        layoutHeight: Math.max(Op, zp * Dp),
-        pixelWidth: Math.round(ap),
-        pixelHeight: Math.round(Math.max(1, Math.min(op, ap * Dp)))
+        width: lY,
+        height: HY,
+        layoutWidth: Math.max(vY, qY / BY),
+        layoutHeight: Math.max(qY, vY * BY),
+        pixelWidth: Math.round(VY),
+        pixelHeight: Math.round(Math.max(1, Math.min(QY, VY * BY)))
       }
     }
 
-    function Cp(pp, op, gp, Op, Ip, lp) {
-      pp.setTransform(1, 0, 0, 1, 0, 0), pp.fillStyle = Tp.E.defaultNameTagBackground, pp.fillRect(0, 0, op, gp), pp.scale(op / Op.layoutWidth, gp / Op.layoutHeight), pp.translate((Op.layoutWidth - zp) / 2, 0),
-        function(pp, op, gp, zp) {
-          var Op, Ip, lp, bp;
+    function FY(YY, QY, bY, qY, pY, ZY) {
+      YY.setTransform(1, 0, 0, 1, 0, 0), YY.fillStyle = HY.C.defaultNameTagBackground, YY.fillRect(0, 0, QY, bY), YY.scale(QY / qY.layoutWidth, bY / qY.layoutHeight), YY.translate((qY.layoutWidth - vY) / 2, 0),
+        function(YY, QY, bY, vY) {
+          var qY, pY, ZY, fY;
           const {
-            top: jp,
-            around: qp,
-            showPlayerText: Cp,
-            localPlayerDbId: rp
-          } = gp, {
-            whiteUiText: dp,
-            grayUiText: Vp,
-            yellowUiText: vp
-          } = Tp.E;
-          pp.textBaseline = "middle";
-          const Sp = function(op, gp, Zp, Tp, zp, Op) {
-              let Dp = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              pp.font = `bold ${Tp}px 'Jetbrains Mono', monospace`, pp.fillStyle = zp, pp.textAlign = Dp;
-              let ap = op.replace(/[\r\n\t]/g, " ");
-              if (pp.measureText(ap).width > Op) {
-                for (; ap.length > 0 && pp.measureText(`${ap}\u2026`).width > Op;) ap = ap.slice(0, -1);
-                ap += "\u2026"
+            top: CY,
+            around: oY,
+            showPlayerText: FY,
+            localPlayerDbId: eY
+          } = bY, {
+            whiteUiText: DY,
+            grayUiText: GY,
+            yellowUiText: AY
+          } = HY.C;
+          YY.textBaseline = "middle";
+          const LY = function(QY, bY, lY, HY, vY, qY) {
+              let BY = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              YY.font = `bold ${HY}px 'Jetbrains Mono', monospace`, YY.fillStyle = vY, YY.textAlign = BY;
+              let VY = QY.replace(/[\r\n\t]/g, " ");
+              if (YY.measureText(VY).width > qY) {
+                for (; VY.length > 0 && YY.measureText(`${VY}\u2026`).width > qY;) VY = VY.slice(0, -1);
+                VY += "\u2026"
               }
-              pp.fillText(ap, gp, Zp)
+              YY.fillText(VY, bY, lY)
             },
-            Rp = op => {
-              pp.fillStyle = dp, pp.globalAlpha = .15, pp.fillRect(24, op, 976, 2), pp.globalAlpha = 1
+            mY = QY => {
+              YY.fillStyle = DY, YY.globalAlpha = .15, YY.fillRect(24, QY, 976, 2), YY.globalAlpha = 1
             },
-            Fp = null === rp ? null : (0, Tp.sc)(rp),
-            Ap = pp => null !== Fp && pp.playerHash === Fp,
-            yp = ip(jp.entries, Zp.m),
-            sp = "ready" === jp.status && yp.length > 0,
-            Jp = null === qp ? [] : ip(qp.entries, Dp),
-            Lp = yp.some(Ap),
-            kp = null === qp ? null : function(pp) {
-              const op = pp;
-              if (!op || !Number.isFinite(op.rank) || !Number.isFinite(op.tied) || !Number.isFinite(op.total)) return null;
-              return op
-            }(qp.standing),
-            Mp = Jp.find(Ap),
-            np = yp.find(Ap),
-            Xp = null === kp || void 0 === Mp ? null : {
-              value: Mp.value,
-              rank: kp.rank
+            PY = null === eY ? null : (0, HY.tc)(eY),
+            rY = YY => null !== PY && YY.playerHash === PY,
+            jY = xY(CY.entries, lY.m),
+            cY = "ready" === CY.status && jY.length > 0,
+            hY = null === oY ? [] : xY(oY.entries, BY),
+            wY = jY.some(rY),
+            dY = null === oY ? null : function(YY) {
+              const QY = YY;
+              if (!QY || !Number.isFinite(QY.rank) || !Number.isFinite(QY.tied) || !Number.isFinite(QY.total)) return null;
+              return QY
+            }(oY.standing),
+            gY = hY.find(rY),
+            zY = jY.find(rY),
+            iY = null === dY || void 0 === gY ? null : {
+              value: gY.value,
+              rank: dY.rank
             },
-            mp = Up(yp, void 0 === np || np.value === (null === Xp || void 0 === Xp ? void 0 : Xp.value) ? Xp : null),
-            Wp = Up(Jp, Xp),
-            cp = (pp, op) => {
-              const gp = pp.findIndex(Ap);
-              return gp >= 0 ? op[gp] : null
+            uY = KY(jY, void 0 === zY || zY.value === (null === iY || void 0 === iY ? void 0 : iY.value) ? iY : null),
+            OY = KY(hY, iY),
+            WY = (YY, QY) => {
+              const bY = YY.findIndex(rY);
+              return bY >= 0 ? QY[bY] : null
             },
-            Gp = null !== (Op = null !== (Ip = null === kp || void 0 === kp ? void 0 : kp.rank) && void 0 !== Ip ? Ip : cp(Jp, Wp)) && void 0 !== Op ? Op : cp(yp, mp);
-          pp.font = "bold 34px 'Jetbrains Mono', monospace";
-          const wp = [...sp ? mp : [], ...Lp ? [] : Wp],
-            Pp = Math.min(280, Math.max(0, ...wp.map((op => pp.measureText(ap.format(op)).width)))),
-            Hp = Pp <= 80,
-            Yp = Hp ? 80 : 32 + Pp,
-            xp = Hp ? 148 : Yp + 28,
-            Qp = 660 - xp;
-          Sp(`TOP ${Zp.m}  /  ALL TIME`, 24, 52, 28, Vp, 976), Sp(Cp ? String(null !== (lp = op.title) && void 0 !== lp ? lp : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, dp, 976), Sp("RANK", 32, 174, 28, Vp, xp - 40), Sp("PLAYER", xp, 174, 28, Vp, Qp), Sp(Cp ? String(null !== (bp = op.scoreLabel) && void 0 !== bp ? bp : "Score").slice(0, 24) : "Score", 992, 174, 28, Vp, 304, "right"), Rp(202);
-          const Ep = (zp - 232) / (Zp.m + Bp + Dp),
-            hp = 208 + Zp.m * Ep,
-            tp = hp + Bp * Ep,
-            ep = (op, gp, Zp, Tp) => {
-              const zp = Ap(op);
-              pp.fillStyle = zp ? vp : dp, pp.globalAlpha = zp ? .15 : Tp ? .035 : 0, pp.fillRect(24, Zp - Ep / 2 + 1, 976, Ep - 2), pp.globalAlpha = 1;
-              const Op = zp ? vp : dp;
-              Sp(ap.format(gp), Yp, Zp, 34, Op, Hp ? 80 : Pp, Hp ? "center" : "right"), Sp(Cp ? String(op.name).slice(0, 64) : "Player", xp, Zp, 34, Op, Qp);
-              const Dp = ap.format(op.value);
-              Sp(pp.measureText(Dp).width > 304 ? op.value.toExponential(6) : Dp, 992, Zp, 34, Op, 304, "right")
+            tY = null !== (qY = null !== (pY = null === dY || void 0 === dY ? void 0 : dY.rank) && void 0 !== pY ? pY : WY(hY, OY)) && void 0 !== qY ? qY : WY(jY, uY);
+          YY.font = "bold 34px 'Jetbrains Mono', monospace";
+          const EY = [...cY ? uY : [], ...wY ? [] : OY],
+            UY = Math.min(280, Math.max(0, ...EY.map((QY => YY.measureText(VY.format(QY)).width)))),
+            NY = UY <= 80,
+            IY = NY ? 80 : 32 + UY,
+            sY = NY ? 148 : IY + 28,
+            nY = 660 - sY;
+          LY(`TOP ${lY.m}  /  ALL TIME`, 24, 52, 28, GY, 976), LY(FY ? String(null !== (ZY = QY.title) && void 0 !== ZY ? ZY : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, DY, 976), LY("RANK", 32, 174, 28, GY, sY - 40), LY("PLAYER", sY, 174, 28, GY, nY), LY(FY ? String(null !== (fY = QY.scoreLabel) && void 0 !== fY ? fY : "Score").slice(0, 24) : "Score", 992, 174, 28, GY, 304, "right"), mY(202);
+          const MY = (vY - 232) / (lY.m + yY + BY),
+            aY = 208 + lY.m * MY,
+            XY = aY + yY * MY,
+            TY = (QY, bY, lY, HY) => {
+              const vY = rY(QY);
+              YY.fillStyle = vY ? AY : DY, YY.globalAlpha = vY ? .15 : HY ? .035 : 0, YY.fillRect(24, lY - MY / 2 + 1, 976, MY - 2), YY.globalAlpha = 1;
+              const qY = vY ? AY : DY;
+              LY(VY.format(bY), IY, lY, 34, qY, NY ? 80 : UY, NY ? "center" : "right"), LY(FY ? String(QY.name).slice(0, 64) : "Player", sY, lY, 34, qY, nY);
+              const BY = VY.format(QY.value);
+              LY(YY.measureText(BY).width > 304 ? QY.value.toExponential(6) : BY, 992, lY, 34, qY, 304, "right")
             };
-          if (sp)
-            for (const [Zp, Tp] of yp.entries()) ep(Tp, mp[Zp], 208 + (Zp + .5) * Ep, Zp % 2 === 0);
+          if (cY)
+            for (const [lY, HY] of jY.entries()) TY(HY, uY[lY], 208 + (lY + .5) * MY, lY % 2 === 0);
           else {
-            const pp = "error" === jp.status,
-              op = pp ? "Couldn't load leaderboard" : "ready" === jp.status ? "No scores yet" : "Loading leaderboard\u2026",
-              gp = pp ? "Trying again shortly" : "ready" === jp.status ? "Be the first on the board!" : "Fetching the top players",
-              Zp = (208 + hp) / 2;
-            Sp(op, 512, Zp - 28, 40, pp ? Tp.E.redUiText : dp, 960, "center"), Sp(gp, 512, Zp + 27, 30, Vp, 960, "center")
+            const YY = "error" === CY.status,
+              QY = YY ? "Couldn't load leaderboard" : "ready" === CY.status ? "No scores yet" : "Loading leaderboard\u2026",
+              bY = YY ? "Trying again shortly" : "ready" === CY.status ? "Be the first on the board!" : "Fetching the top players",
+              lY = (208 + aY) / 2;
+            LY(QY, 512, lY - 28, 40, YY ? HY.C.redUiText : DY, 960, "center"), LY(bY, 512, lY + 27, 30, GY, 960, "center")
           }
-          const fp = hp + Bp * Ep / 2;
-          if (null === Gp) Rp(fp);
+          const RY = aY + yY * MY / 2;
+          if (null === tY) mY(RY);
           else {
-            const op = null === kp ? 0 : kp.tied - 1,
-              gp = `YOUR RANK #${ap.format(Gp)}${null===kp?"":` of ${ap.format(kp.total)}`}`;
-            pp.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Zp = Math.max(20, Math.min(36, Math.floor(34560 / pp.measureText(gp).width)));
-            Sp(gp, 512, fp - (op > 0 ? 15 : 0), Zp, vp, 960, "center"), op > 0 && Sp(`Tied with ${ap.format(op)} other${1===op?"":"s"}`, 512, fp + 24, 24, Vp, 960, "center")
+            const QY = null === dY ? 0 : dY.tied - 1,
+              bY = `YOUR RANK #${VY.format(tY)}${null===dY?"":` of ${VY.format(dY.total)}`}`;
+            YY.font = "bold 36px 'Jetbrains Mono', monospace";
+            const lY = Math.max(20, Math.min(36, Math.floor(34560 / YY.measureText(bY).width)));
+            LY(bY, 512, RY - (QY > 0 ? 15 : 0), lY, AY, 960, "center"), QY > 0 && LY(`Tied with ${VY.format(QY)} other${1===QY?"":"s"}`, 512, RY + 24, 24, GY, 960, "center")
           }
-          if (null === qp) return;
-          const Kp = tp + Dp * Ep / 2;
-          if (Lp) Sp(`You're in the top ${Zp.m}!`, 512, Kp, 40, vp, 960, "center");
-          else if (0 === Jp.length) Sp("You're not on this board yet", 512, Kp, 34, Vp, 960, "center");
+          if (null === oY) return;
+          const SY = XY + BY * MY / 2;
+          if (wY) LY(`You're in the top ${lY.m}!`, 512, SY, 40, AY, 960, "center");
+          else if (0 === hY.length) LY("You're not on this board yet", 512, SY, 34, GY, 960, "center");
           else
-            for (const [Zp, Tp] of Jp.entries()) ep(Tp, Wp[Zp], tp + (Zp + .5) * Ep, Zp % 2 === 0)
-        }(pp, Ip, lp, Op.layoutHeight)
+            for (const [lY, HY] of hY.entries()) TY(HY, OY[lY], XY + (lY + .5) * MY, lY % 2 === 0)
+        }(YY, pY, ZY, qY.layoutHeight)
     }
 
-    function ip(pp, op) {
-      return Array.isArray(pp) ? pp.slice(0, op).filter((pp => pp && Number.isFinite(pp.rank) && Number.isFinite(pp.value))) : []
+    function xY(YY, QY) {
+      return Array.isArray(YY) ? YY.slice(0, QY).filter((YY => YY && Number.isFinite(YY.rank) && Number.isFinite(YY.value))) : []
     }
 
-    function Up(pp, op) {
-      const gp = [];
-      let Zp = !1;
-      return pp.forEach(((Tp, zp) => {
-        if (null !== op && Tp.value === op.value) return void gp.push(op.rank);
-        const Op = zp > 0 && Tp.value === pp[zp - 1].value;
-        Op || (Zp = 0 === zp && 1 !== Tp.rank), gp.push(Op && !Zp ? gp[zp - 1] : Tp.rank)
-      })), gp
+    function KY(YY, QY) {
+      const bY = [];
+      let lY = !1;
+      return YY.forEach(((HY, vY) => {
+        if (null !== QY && HY.value === QY.value) return void bY.push(QY.rank);
+        const qY = vY > 0 && HY.value === YY[vY - 1].value;
+        qY || (lY = 0 === vY && 1 !== HY.rank), bY.push(qY && !lY ? bY[vY - 1] : HY.rank)
+      })), bY
     }
   },
-  40636: (pp, op, gp) => {
-    gp.d(op, {
-      c: () => Zp
+  40873: (YY, QY, bY) => {
+    bY.d(QY, {
+      d: () => lY
     });
-    const Zp = {
+    const lY = {
       Nametag: 1,
       MultilineText: 2,
       Board: 3,
       Leaderboard: 4
     }
   },
-  40642: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => fp,
-      d: () => Gp,
-      e: () => Hp
+  40878: (YY, QY, bY) => {
+    bY.d(QY, {
+      b: () => RY,
+      c: () => tY,
+      f: () => NY
     });
-    var Zp = gp(40725),
-      Tp = gp(7306),
-      zp = gp(1735),
-      Op = gp(40646);
-    const Dp = 32;
+    var lY = bY(40946),
+      HY = bY(7360),
+      vY = bY(1688),
+      qY = bY(40885);
+    const BY = 32;
 
-    function ap(pp) {
-      return Array.from(pp).length
+    function VY(YY) {
+      return Array.from(YY).length
     }
 
-    function Bp(pp) {
-      const op = [""];
-      let gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Zp = "";
-      const Tp = () => {
-        op.push(""), gp = 0, Zp = ""
+    function yY(YY) {
+      const QY = [""];
+      let bY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        lY = "";
+      const HY = () => {
+        QY.push(""), bY = 0, lY = ""
       };
-      for (const zp of pp.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(zp)) Tp();
-        else if (/^\s+$/.test(zp)) Zp += zp;
-      else if (zp.length > 0) {
-        const pp = Array.from(zp);
-        gp > 0 && gp + Zp.length + pp.length > Dp && Tp(), op[op.length - 1] += Zp, gp += Zp.length, Zp = "";
-        for (const Zp of pp) gp >= Dp && Tp(), op[op.length - 1] += Zp, gp++
+      for (const vY of YY.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(vY)) HY();
+        else if (/^\s+$/.test(vY)) lY += vY;
+      else if (vY.length > 0) {
+        const YY = Array.from(vY);
+        bY > 0 && bY + lY.length + YY.length > BY && HY(), QY[QY.length - 1] += lY, bY += lY.length, lY = "";
+        for (const lY of YY) bY >= BY && HY(), QY[QY.length - 1] += lY, bY++
       }
-      return op[op.length - 1] += Zp, op
+      return QY[QY.length - 1] += lY, QY
     }
-    var Ip = gp(40653);
+    var pY = bY(40892);
 
-    function lp(pp, op, gp) {
-      const Zp = "object" === typeof pp && null !== pp ? pp : {},
-        Tp = function(pp, op, gp) {
-          if (!Array.isArray(pp) || 0 === pp.length) return [];
-          const Zp = [{
+    function ZY(YY, QY, bY) {
+      const lY = "object" === typeof YY && null !== YY ? YY : {},
+        HY = function(YY, QY, bY) {
+          if (!Array.isArray(YY) || 0 === YY.length) return [];
+          const lY = [{
             width: 0,
             height: 0,
             y: 0,
             items: []
           }];
-          for (const zp of (0, Ip.j)(pp, Ip.b.DEFAULT_FONT_SIZE, gp)) {
-            if ("text" !== zp.kind) {
-              Zp[Zp.length - 1].items.push({
-                content: zp,
+          for (const vY of (0, pY.g)(YY, pY.d.DEFAULT_FONT_SIZE, bY)) {
+            if ("text" !== vY.kind) {
+              lY[lY.length - 1].items.push({
+                content: vY,
                 chars: 1,
                 size: {
                   x: 0,
@@ -316,20 +316,20 @@ export const modules = {
               });
               continue
             }
-            if (0 === zp.text.length) continue;
-            const pp = Zp[Zp.length - 1].items.reduce(((pp, op) => pp + ("text" === op.content.kind ? ap(op.content.text) : op.chars)), 0);
-            Bp(zp.text, pp).forEach(((pp, op) => {
-              op > 0 && Zp.push({
+            if (0 === vY.text.length) continue;
+            const YY = lY[lY.length - 1].items.reduce(((YY, QY) => YY + ("text" === QY.content.kind ? VY(QY.content.text) : QY.chars)), 0);
+            yY(vY.text, YY).forEach(((YY, QY) => {
+              QY > 0 && lY.push({
                 width: 0,
                 height: 0,
                 y: 0,
                 items: []
-              }), pp.length > 0 && Zp[Zp.length - 1].items.push({
+              }), YY.length > 0 && lY[lY.length - 1].items.push({
                 content: {
-                  ...zp,
-                  text: pp
+                  ...vY,
+                  text: YY
                 },
-                chars: pp.length,
+                chars: YY.length,
                 size: {
                   x: 0,
                   width: 0
@@ -337,64 +337,64 @@ export const modules = {
               })
             }))
           }
-          let Tp = Ip.b.VERTICAL_PADDING / 2;
-          for (const zp of Zp) {
-            if (0 === zp.items.length) continue;
+          let HY = pY.d.VERTICAL_PADDING / 2;
+          for (const vY of lY) {
+            if (0 === vY.items.length) continue;
             const {
-              width: pp,
-              height: Zp,
-              sizes: Op
-            } = (0, Ip.f)(zp.items.map((pp => pp.content)), op, gp);
-            zp.items.forEach(((pp, op) => {
-              pp.size = Op[op]
-            })), zp.width = pp, zp.height = Zp, zp.y = Tp, Tp += Zp + Ip.b.LINE_SPACING
+              width: YY,
+              height: lY,
+              sizes: qY
+            } = (0, pY.e)(vY.items.map((YY => YY.content)), QY, bY);
+            vY.items.forEach(((YY, QY) => {
+              YY.size = qY[QY]
+            })), vY.width = YY, vY.height = lY, vY.y = HY, HY += lY + pY.d.LINE_SPACING
           }
-          return Zp
-        }(Zp.content, op, gp);
-      let zp = 0,
-        Op = Ip.b.VERTICAL_PADDING,
-        Dp = 0;
-      for (const ap of Tp) {
-        zp = Math.max(zp, ap.width + 2 * Ip.b.HORIZONTAL_PADDING), Op += ap.height + Ip.b.LINE_SPACING;
-        for (const pp of ap.items) Dp += pp.chars
+          return lY
+        }(lY.content, QY, bY);
+      let vY = 0,
+        qY = pY.d.VERTICAL_PADDING,
+        BY = 0;
+      for (const VY of HY) {
+        vY = Math.max(vY, VY.width + 2 * pY.d.HORIZONTAL_PADDING), qY += VY.height + pY.d.LINE_SPACING;
+        for (const YY of VY.items) BY += YY.chars
       }
-      const lp = "string" === typeof Zp.backgroundColor ? Zp.backgroundColor : "#22283b";
+      const ZY = "string" === typeof lY.backgroundColor ? lY.backgroundColor : "#22283b";
       return {
-        width: zp,
-        height: Op,
-        chars: Dp,
-        draw: (pp, op) => {
-          const Zp = [];
-          if (pp.fillStyle = lp, pp.fillRect(0, 0, zp, Op), null === op)
-            for (const zp of Tp) zp.items.length > 0 && (0, Ip.o)(zp.items.map((pp => pp.content)), 0, zp.y, zp.height, pp, gp, Zp);
+        width: vY,
+        height: qY,
+        chars: BY,
+        draw: (YY, QY) => {
+          const lY = [];
+          if (YY.fillStyle = ZY, YY.fillRect(0, 0, vY, qY), null === QY)
+            for (const vY of HY) vY.items.length > 0 && (0, pY.l)(vY.items.map((YY => YY.content)), 0, vY.y, vY.height, YY, bY, lY);
           else {
-            let zp = 0;
-            for (const Op of Tp)
-              for (const Tp of Op.items) {
-                if (zp >= op) break;
-                const Dp = "text" === Tp.content.kind ? {
-                  ...Tp.content,
-                  text: Tp.content.text.substring(0, op - zp)
-                } : Tp.content;
-                (0, Ip.n)(Dp, Tp.size.x, Op.y, Op.height, pp, gp, Zp, Tp.size.width), zp += Tp.chars
+            let vY = 0;
+            for (const qY of HY)
+              for (const HY of qY.items) {
+                if (vY >= QY) break;
+                const BY = "text" === HY.content.kind ? {
+                  ...HY.content,
+                  text: HY.content.text.substring(0, QY - vY)
+                } : HY.content;
+                (0, pY.j)(BY, HY.size.x, qY.y, qY.height, YY, bY, lY, HY.size.width), vY += HY.chars
               }
-          }(0, Ip.m)(Zp, pp)
+          }(0, pY.i)(lY, YY)
         }
       }
     }
-    var bp = gp(40668),
-      jp = gp(421);
+    var fY = bY(40898),
+      CY = bY(425);
 
-    function qp(pp) {
-      const op = /(\d*\.?\d+)px/.exec(pp);
-      return op ? Number(op[1]) : null
+    function oY(YY) {
+      const QY = /(\d*\.?\d+)px/.exec(YY);
+      return QY ? Number(QY[1]) : null
     }
 
-    function Cp(pp) {
-      return pp.split(/[\s,]+/).pop()
+    function FY(YY) {
+      return YY.split(/[\s,]+/).pop()
     }
-    let ip = !1;
-    const Up = {
+    let xY = !1;
+    const KY = {
         debug: !1,
         align: "center",
         vAlign: "middle",
@@ -405,369 +405,369 @@ export const modules = {
         font: "Arial",
         lineHeight: null,
         justify: !1,
-        drawText: function(pp, op, Zp, Tp, zp, Op) {
-          if (zp <= 0 || Op <= 0 || this.fontSize <= 0) return {
+        drawText: function(YY, QY, lY, HY, vY, qY) {
+          if (vY <= 0 || qY <= 0 || this.fontSize <= 0) return {
             height: 0
           };
           const {
-            fontStyle: Dp,
-            fontVariant: ap,
-            fontWeight: Bp,
-            fontSize: Ip,
-            font: lp
-          } = this, bp = [Dp, ap, Bp, `${Ip}px`, lp].filter(Boolean).join(" "), jp = [
-            [Bp, `${Ip}px`, Cp(lp)].filter(Boolean).join(" "), `${Ip}px sans-serif`
-          ], Up = pp.font, rp = function(pp, op, gp) {
-            for (const Zp of op) {
-              pp.font = Zp;
-              const op = qp(pp.font),
-                Tp = Cp(Zp);
-              if (null !== op && Math.abs(op - gp) <= .5 && pp.font.toLowerCase().includes(Tp.toLowerCase())) return Zp
+            fontStyle: BY,
+            fontVariant: VY,
+            fontWeight: yY,
+            fontSize: pY,
+            font: ZY
+          } = this, fY = [BY, VY, yY, `${pY}px`, ZY].filter(Boolean).join(" "), CY = [
+            [yY, `${pY}px`, FY(ZY)].filter(Boolean).join(" "), `${pY}px sans-serif`
+          ], KY = YY.font, eY = function(YY, QY, bY) {
+            for (const lY of QY) {
+              YY.font = lY;
+              const QY = oY(YY.font),
+                HY = FY(lY);
+              if (null !== QY && Math.abs(QY - bY) <= .5 && YY.font.toLowerCase().includes(HY.toLowerCase())) return lY
             }
             return null
-          }(pp, [bp, ...jp], Ip);
-          rp !== bp && function(pp, op, Zp) {
-            ip || (ip = !0, Promise.resolve().then((() => gp(1682))).then((gp => {
+          }(YY, [fY, ...CY], pY);
+          eY !== fY && function(YY, QY, lY) {
+            xY || (xY = !0, Promise.resolve().then((() => bY(1644))).then((bY => {
               let {
-                YV: Tp
-              } = gp;
-              Tp(new Error("A canvas didn't take canvasTxt's font"), {
-                font: pp,
-                Ol: op,
-                drawnWith: null !== Zp && void 0 !== Zp ? Zp : "the kept font, scaled"
+                bD: HY
+              } = bY;
+              HY(new Error("A canvas didn't take canvasTxt's font"), {
+                font: YY,
+                kp: QY,
+                drawnWith: null !== lY && void 0 !== lY ? lY : "the kept font, scaled"
               })
             })).catch((() => {})))
-          }(bp, Up, rp);
-          const dp = qp(pp.font);
-          if (null === rp && null !== dp && dp > 0) {
-            const gp = Ip / dp;
-            pp.save();
+          }(fY, KY, eY);
+          const DY = oY(YY.font);
+          if (null === eY && null !== DY && DY > 0) {
+            const bY = pY / DY;
+            YY.save();
             try {
-              return pp.scale(gp, gp), {
-                height: this.drawLines(pp, op, Zp / gp, Tp / gp, zp / gp, Op / gp, dp).height * gp
+              return YY.scale(bY, bY), {
+                height: this.drawLines(YY, QY, lY / bY, HY / bY, vY / bY, qY / bY, DY).height * bY
               }
             } finally {
-              pp.restore()
+              YY.restore()
             }
           }
-          return this.drawLines(pp, op, Zp, Tp, zp, Op, Ip)
+          return this.drawLines(YY, QY, lY, HY, vY, qY, pY)
         },
-        drawLines: function(pp, op, gp, Zp, Tp, zp, Op) {
-          const Dp = gp + Tp,
-            ap = Zp + zp;
-          let Bp, Ip = Zp + zp / 2 + Op / 2;
-          "right" === this.align ? (Bp = Dp, pp.textAlign = "right") : "left" === this.align ? (Bp = gp, pp.textAlign = "left") : (Bp = gp + Tp / 2, pp.textAlign = "center");
-          for (const jp of op) {
-            pp.measureText(jp).width >= Tp && (op = op.replace(jp, ""))
+        drawLines: function(YY, QY, bY, lY, HY, vY, qY) {
+          const BY = bY + HY,
+            VY = lY + vY;
+          let yY, pY = lY + vY / 2 + qY / 2;
+          "right" === this.align ? (yY = BY, YY.textAlign = "right") : "left" === this.align ? (yY = bY, YY.textAlign = "left") : (yY = bY + HY / 2, YY.textAlign = "center");
+          for (const CY of QY) {
+            YY.measureText(CY).width >= HY && (QY = QY.replace(CY, ""))
           }
-          op = (0, jp.J)(op);
-          const lp = [],
-            bp = op.split("\n"),
-            qp = this.justify ? pp.measureText("\u200a").width : 0;
-          bp.forEach((op => {
-            let gp = pp.measureText(op).width;
-            if (gp <= Tp) lp.push(op);
+          QY = (0, CY.M)(QY);
+          const ZY = [],
+            fY = QY.split("\n"),
+            oY = this.justify ? YY.measureText("\u200a").width : 0;
+          fY.forEach((QY => {
+            let bY = YY.measureText(QY).width;
+            if (bY <= HY) ZY.push(QY);
             else {
-              let Zp = op;
-              const zp = Tp;
-              let Op, Dp, ap;
-              for (gp = pp.measureText(Zp).width; gp > zp;) {
-                for (Op = 0, Dp = 0, ap = ""; Dp < zp;) Op++, ap = Zp.substr(0, Op), Dp = pp.measureText(ap).width;
-                Op--, ap = ap.substr(0, Op);
-                const op = Op;
-                if (" " !== Zp.substr(Op, 1)) {
+              let lY = QY;
+              const vY = HY;
+              let qY, BY, VY;
+              for (bY = YY.measureText(lY).width; bY > vY;) {
+                for (qY = 0, BY = 0, VY = ""; BY < vY;) qY++, VY = lY.substr(0, qY), BY = YY.measureText(VY).width;
+                qY--, VY = VY.substr(0, qY);
+                const QY = qY;
+                if (" " !== lY.substr(qY, 1)) {
                   for (;
-                    " " !== Zp.substr(Op, 1) && 0 !== Op;) Op--;
-                  0 === Op && (Op = op), ap = Zp.substr(0, Op)
+                    " " !== lY.substr(qY, 1) && 0 !== qY;) qY--;
+                  0 === qY && (qY = QY), VY = lY.substr(0, qY)
                 }
-                ap = this.justify ? this.justifyLine(pp, ap, qp, "\u200a", Tp) : ap, Zp = Zp.substr(Op), gp = pp.measureText(Zp).width, lp.push(ap)
+                VY = this.justify ? this.justifyLine(YY, VY, oY, "\u200a", HY) : VY, lY = lY.substr(qY), bY = YY.measureText(lY).width, ZY.push(VY)
               }
-              gp > 0 && lp.push(Zp)
+              bY > 0 && ZY.push(lY)
             }
           }));
-          const Cp = this.lineHeight ? this.lineHeight : this.getTextHeight(pp, op),
-            ip = Cp * (lp.length - 1),
-            Up = ip / 2;
-          let rp = Zp;
-          "top" === this.vAlign ? Ip = Zp + Op : "bottom" === this.vAlign ? (Ip = ap - ip, rp = ap) : (rp = Zp + zp / 2, Ip -= Up), lp.forEach((op => {
-            op = op.trim(), pp.fillText(op, Bp, Ip), Ip += Cp
-          })), this.debug && (pp.lineWidth = 3, pp.strokeStyle = "#00909e", pp.strokeRect(gp, Zp, Tp, zp), pp.lineWidth = 2, pp.strokeStyle = "#f6d743", pp.beginPath(), pp.moveTo(Bp, Zp), pp.lineTo(Bp, ap), pp.stroke(), pp.strokeStyle = "#ff6363", pp.beginPath(), pp.moveTo(gp, rp), pp.lineTo(Dp, rp), pp.stroke());
+          const FY = this.lineHeight ? this.lineHeight : this.getTextHeight(YY, QY),
+            xY = FY * (ZY.length - 1),
+            KY = xY / 2;
+          let eY = lY;
+          "top" === this.vAlign ? pY = lY + qY : "bottom" === this.vAlign ? (pY = VY - xY, eY = VY) : (eY = lY + vY / 2, pY -= KY), ZY.forEach((QY => {
+            QY = QY.trim(), YY.fillText(QY, yY, pY), pY += FY
+          })), this.debug && (YY.lineWidth = 3, YY.strokeStyle = "#00909e", YY.strokeRect(bY, lY, HY, vY), YY.lineWidth = 2, YY.strokeStyle = "#f6d743", YY.beginPath(), YY.moveTo(yY, lY), YY.lineTo(yY, VY), YY.stroke(), YY.strokeStyle = "#ff6363", YY.beginPath(), YY.moveTo(bY, eY), YY.lineTo(BY, eY), YY.stroke());
           return {
-            height: ip + Cp
+            height: xY + FY
           }
         },
-        getTextHeight: function(pp, op) {
-          const gp = pp.textBaseline;
-          pp.textBaseline = "bottom";
+        getTextHeight: function(YY, QY) {
+          const bY = YY.textBaseline;
+          YY.textBaseline = "bottom";
           const {
-            actualBoundingBoxAscent: Zp
-          } = pp.measureText(op);
-          return pp.textBaseline = gp, Zp
+            actualBoundingBoxAscent: lY
+          } = YY.measureText(QY);
+          return YY.textBaseline = bY, lY
         },
-        justifyLine: function(pp, op, gp, Zp, Tp) {
-          const zp = op.trim(),
-            Op = pp.measureText(zp).width,
-            Dp = zp.split(/\s+/).length - 1,
-            ap = Math.floor((Tp - Op) / gp);
-          if (Dp <= 0 || ap <= 0) return zp;
-          const Bp = Math.floor(ap / Dp);
-          let Ip = ap - Dp * Bp,
-            lp = [];
-          for (let bp = 0; bp < Bp; bp++) lp.push(Zp);
-          lp = lp.join("");
-          return zp.replace(/\s+/g, (pp => {
-            const op = Ip > 0 ? lp + Zp : lp;
-            return Ip--, pp + op
+        justifyLine: function(YY, QY, bY, lY, HY) {
+          const vY = QY.trim(),
+            qY = YY.measureText(vY).width,
+            BY = vY.split(/\s+/).length - 1,
+            VY = Math.floor((HY - qY) / bY);
+          if (BY <= 0 || VY <= 0) return vY;
+          const yY = Math.floor(VY / BY);
+          let pY = VY - BY * yY,
+            ZY = [];
+          for (let fY = 0; fY < yY; fY++) ZY.push(lY);
+          ZY = ZY.join("");
+          return vY.replace(/\s+/g, (YY => {
+            const QY = pY > 0 ? ZY + lY : ZY;
+            return pY--, YY + QY
           }))
         }
       },
-      rp = 256,
-      dp = 1024,
-      Vp = {
+      eY = 256,
+      DY = 1024,
+      GY = {
         width: 1,
         height: 7 / 8
       };
-    var vp = gp(7312);
-    const Sp = {
+    var AY = bY(7366);
+    const LY = {
       leaderboard: ""
     };
-    var Rp = gp(40728),
-      Fp = gp(40636);
-    const Ap = 2048,
-      yp = 256,
-      sp = 10,
-      Jp = 4,
-      Lp = 65536,
-      kp = new TextDecoder;
-    let Mp = Rp.o,
-      np = -1;
-    const Xp = new Map,
-      mp = new Map;
-    let Wp = 0;
-    const cp = new TextEncoder;
+    var mY = bY(40951),
+      PY = bY(40873);
+    const rY = 2048,
+      jY = 256,
+      cY = 10,
+      hY = 4,
+      wY = 65536,
+      dY = new TextDecoder;
+    let gY = mY.o,
+      zY = -1;
+    const iY = new Map,
+      uY = new Map;
+    let OY = 0;
+    const WY = new TextEncoder;
 
-    function Gp(pp, op) {
-      const gp = cp.encode(JSON.stringify(op)),
-        Zp = new Uint8Array(gp.length + 1);
-      return Zp[0] = pp, Zp.set(gp, 1), Zp
+    function tY(YY, QY) {
+      const bY = WY.encode(JSON.stringify(QY)),
+        lY = new Uint8Array(bY.length + 1);
+      return lY[0] = YY, lY.set(bY, 1), lY
     }
-    const wp = {
+    const EY = {
         name: "Ag",
         info: null,
         colour: "default",
         ranks: [],
         effects: [],
         health: .5,
-        Wa: null,
+        GV: null,
         hideNameSeed: null
       },
-      Pp = [Gp(Fp.c.Nametag, wp), Gp(Fp.c.Nametag, {
-        ...wp,
+      UY = [tY(PY.d.Nametag, EY), tY(PY.d.Nametag, {
+        ...EY,
         info: {
           content: [{
             str: "Ag"
           }],
           subtitle: ["Ag"]
         }
-      }), Gp(Fp.c.MultilineText, {
+      }), tY(PY.d.MultilineText, {
         box: {
           content: ["Ag"]
         },
         shown: null
-      }), ...Zp.c.map(((pp, op) => Gp(Fp.c.Board, {
+      }), ...lY.b.map(((YY, QY) => tY(PY.d.Board, {
         shared: {
           text: "Ag",
-          textSize: op
+          textSize: QY
         },
         w: 0,
         h: 0
       })))];
 
-    function Hp(pp) {
-      Rp.j.load().then((() => {
-        if (pp()) return;
-        const op = "undefined" === typeof document ? (0, Op.d)(1, 1, {
+    function NY(YY) {
+      mY.j.load().then((() => {
+        if (YY()) return;
+        const QY = "undefined" === typeof document ? (0, qY.e)(1, 1, {
           willReadFrequently: !0
         }) : document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
         });
-        var gp;
-        op && (gp = op.canvas, Pp.map((pp => fp(pp, gp))))
+        var bY;
+        QY && (bY = QY.canvas, UY.map((YY => RY(YY, bY))))
       }))
     }
-    let Yp = Rp.r;
+    let IY = mY.s;
 
-    function xp() {
-      Xp.clear(), mp.clear()
+    function sY() {
+      iY.clear(), uY.clear()
     }
 
-    function Qp(pp, op) {
-      const gp = pp.get(op);
-      return void 0 !== gp && (pp.delete(op), pp.set(op, gp)), gp
+    function nY(YY, QY) {
+      const bY = YY.get(QY);
+      return void 0 !== bY && (YY.delete(QY), YY.set(QY, bY)), bY
     }
 
-    function Ep(pp, op, gp) {
-      pp.set(op, gp), pp.size > yp && pp.delete(pp.keys().next().value)
+    function MY(YY, QY, bY) {
+      YY.set(QY, bY), YY.size > jY && YY.delete(YY.keys().next().value)
     }
 
-    function hp(pp, op, gp) {
-      if (pp === Fp.c.Nametag) {
-        let pp = Qp(Xp, op);
-        return void 0 === pp && (pp = (0, bp.c)(JSON.parse(op), gp, Mp), Ep(Xp, op, pp)), pp
+    function aY(YY, QY, bY) {
+      if (YY === PY.d.Nametag) {
+        let YY = nY(iY, QY);
+        return void 0 === YY && (YY = (0, fY.d)(JSON.parse(QY), bY, gY), MY(iY, QY, YY)), YY
       }
-      if (pp === Fp.c.MultilineText) {
-        var Tp;
-        const pp = JSON.parse(op),
-          Zp = JSON.stringify(null !== (Tp = pp.box) && void 0 !== Tp ? Tp : null),
-          zp = "number" === typeof pp.shown ? pp.shown : null;
-        let Op = Qp(mp, Zp);
-        void 0 === Op && (Op = lp(pp.box, gp, Mp), Ep(mp, Zp, Op));
-        const Dp = null === zp ? null : Math.min(Math.max(0, Math.floor(zp)), Op.chars),
-          ap = Op;
+      if (YY === PY.d.MultilineText) {
+        var HY;
+        const YY = JSON.parse(QY),
+          lY = JSON.stringify(null !== (HY = YY.box) && void 0 !== HY ? HY : null),
+          vY = "number" === typeof YY.shown ? YY.shown : null;
+        let qY = nY(uY, lY);
+        void 0 === qY && (qY = ZY(YY.box, bY, gY), MY(uY, lY, qY));
+        const BY = null === vY ? null : Math.min(Math.max(0, Math.floor(vY)), qY.chars),
+          VY = qY;
         return {
-          width: ap.width,
-          height: ap.height,
-          draw: pp => {
-            ap.draw(pp, Dp)
+          width: VY.width,
+          height: VY.height,
+          draw: YY => {
+            VY.draw(YY, BY)
           }
         }
       }
-      if (pp === Fp.c.Board) return function(pp, op) {
-        var gp;
-        if (!op.canSeePlayerWrittenText) return null;
+      if (YY === PY.d.Board) return function(YY, QY) {
+        var bY;
+        if (!QY.canSeePlayerWrittenText) return null;
         const {
-          shared: Tp,
-          w: zp = 0,
-          h: Op = 0
-        } = pp, Dp = !zp;
-        let ap;
-        if (Dp) {
-          var Bp, Ip;
-          ap = null !== (Bp = null === Tp || void 0 === Tp || null === (Ip = Tp.text) || void 0 === Ip ? void 0 : Ip.toString()) && void 0 !== Bp ? Bp : ""
+          shared: HY,
+          w: vY = 0,
+          h: qY = 0
+        } = YY, BY = !vY;
+        let VY;
+        if (BY) {
+          var yY, pY;
+          VY = null !== (yY = null === HY || void 0 === HY || null === (pY = HY.text) || void 0 === pY ? void 0 : pY.toString()) && void 0 !== yY ? yY : ""
         } else {
-          if ("string" !== typeof(null === Tp || void 0 === Tp ? void 0 : Tp.text)) return null;
-          ap = Tp.text
+          if ("string" !== typeof(null === HY || void 0 === HY ? void 0 : HY.text)) return null;
+          VY = HY.text
         }
-        if ("" === ap.trim()) return null;
-        const lp = null !== (gp = null === Tp || void 0 === Tp ? void 0 : Tp.textSize) && void 0 !== gp ? gp : 0,
-          bp = Zp.c[lp].ingameFontSize;
-        let jp = Vp,
-          qp = rp;
-        Dp || (ap = (0, Zp.i)(ap, lp, zp, Op), jp = (0, Zp.o)(zp, Op), qp = Math.min(rp, dp / Math.max(jp.width, jp.height)));
-        const Cp = Math.round(qp * jp.width),
-          ip = Math.round(qp * jp.height),
-          vp = qp / rp;
+        if ("" === VY.trim()) return null;
+        const ZY = null !== (bY = null === HY || void 0 === HY ? void 0 : HY.textSize) && void 0 !== bY ? bY : 0,
+          fY = lY.b[ZY].ingameFontSize;
+        let CY = GY,
+          oY = eY;
+        BY || (VY = (0, lY.n)(VY, ZY, vY, qY), CY = (0, lY.u)(vY, qY), oY = Math.min(eY, DY / Math.max(CY.width, CY.height)));
+        const FY = Math.round(oY * CY.width),
+          xY = Math.round(oY * CY.height),
+          AY = oY / eY;
         return {
-          width: Cp,
-          height: ip,
-          draw: pp => {
-            Up.fontSize = bp * vp, Up.fontWeight = "bold", Up.font = "'Jetbrains Mono', monospace", Up.drawText(pp, ap, 0, (-10 - 7 * lp) * vp, Cp, ip)
+          width: FY,
+          height: xY,
+          draw: YY => {
+            KY.fontSize = fY * AY, KY.fontWeight = "bold", KY.font = "'Jetbrains Mono', monospace", KY.drawText(YY, VY, 0, (-10 - 7 * ZY) * AY, FY, xY)
           }
         }
-      }(JSON.parse(op), Mp);
-      if (pp === Fp.c.Leaderboard) return function(pp, op, gp) {
-        var Zp;
-        const Tp = (0, vp.k)(pp.opts, Sp),
-          zp = (0, vp.e)(Tp, gp),
-          Op = {
-            top: (0, vp.i)(Tp, (0, vp.m)(pp.top)),
-            around: null !== (Zp = pp.around) && void 0 !== Zp ? Zp : null,
-            showPlayerText: op.canSeePlayerWrittenText,
-            localPlayerDbId: op.localPlayerDbId
+      }(JSON.parse(QY), gY);
+      if (YY === PY.d.Leaderboard) return function(YY, QY, bY) {
+        var lY;
+        const HY = (0, AY.l)(YY.opts, LY),
+          vY = (0, AY.g)(HY, bY),
+          qY = {
+            top: (0, AY.i)(HY, (0, AY.o)(YY.top)),
+            around: null !== (lY = YY.around) && void 0 !== lY ? lY : null,
+            showPlayerText: QY.canSeePlayerWrittenText,
+            localPlayerDbId: QY.localPlayerDbId
           };
         return {
-          width: zp.pixelWidth,
-          height: zp.pixelHeight,
-          draw: pp => {
+          width: vY.pixelWidth,
+          height: vY.pixelHeight,
+          draw: YY => {
             const {
-              a: op,
-              d: gp
-            } = pp.getTransform();
-            (0, vp.b)(pp, Math.round(zp.pixelWidth * op), Math.round(zp.pixelHeight * gp), zp, Tp, Op)
+              a: QY,
+              d: bY
+            } = YY.getTransform();
+            (0, AY.c)(YY, Math.round(vY.pixelWidth * QY), Math.round(vY.pixelHeight * bY), vY, HY, qY)
           }
         }
-      }(JSON.parse(op), Mp, Ap);
-      throw new Error(`unknown text plane kind ${pp}`)
+      }(JSON.parse(QY), gY, rY);
+      throw new Error(`unknown text plane kind ${YY}`)
     }
 
-    function tp(pp, op) {
-      Wp < sp && (Wp++, console.warn(`[bloxd-wasm-client] ${pp}`, op))
+    function XY(YY, QY) {
+      OY < cY && (OY++, console.warn(`[bloxd-wasm-client] ${YY}`, QY))
     }
-    const ep = 2 ** Math.floor(Math.log2(Ap));
+    const TY = 2 ** Math.floor(Math.log2(rY));
 
-    function fp(pp, op) {
-      let gp = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Zp = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+    function RY(YY, QY) {
+      let bY = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        lY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
       try {
-        if (pp.length < 2) return [0, 0];
-        const ap = (0, Op.b)(op);
-        if (!ap) return [0, 0];
-        const Bp = Yp();
-        Bp !== np && (np = Bp, xp());
-        const [Ip] = pp, lp = kp.decode(pp.subarray(1));
-        Ip !== Fp.c.Board && Ip !== Fp.c.Leaderboard || (Mp.boardDrawn(lp, Ip === Fp.c.Leaderboard), Mp.canSeePlayerWrittenText && Mp.glyphsShown(lp));
-        const bp = Ip === Fp.c.Leaderboard && (0, zp.o)("boards") ? performance.now() : null;
-        let jp;
-        ap.save();
+        if (YY.length < 2) return [0, 0];
+        const VY = (0, qY.b)(QY);
+        if (!VY) return [0, 0];
+        const yY = IY();
+        yY !== zY && (zY = yY, sY());
+        const [pY] = YY, ZY = dY.decode(YY.subarray(1));
+        pY !== PY.d.Board && pY !== PY.d.Leaderboard || (gY.boardDrawn(ZY, pY === PY.d.Leaderboard), gY.canSeePlayerWrittenText && gY.glyphsShown(ZY));
+        const fY = pY === PY.d.Leaderboard && (0, vY.p)("boards") ? performance.now() : null;
+        let CY;
+        VY.save();
         try {
-          jp = hp(Ip, lp, ap)
+          CY = aY(pY, ZY, VY)
         } finally {
-          ap.restore()
+          VY.restore()
         }
-        if (null === jp || !(jp.width > 0 && jp.height > 0)) return [0, 0];
-        const qp = Math.min(1, Ap / jp.width, Ap / jp.height),
-          Cp = pp => Zp ? function(pp) {
-            const op = 2 ** Math.ceil(Math.log2(pp));
-            return Math.min(ep, op - pp > pp - op / 2 ? op / 2 : op)
-          }(pp) : Math.min(Ap, Math.ceil(pp * qp)),
-          [ip, Up] = [Cp(jp.width), Cp(jp.height)];
-        ! function(pp, op, gp, Zp, Tp) {
-          const zp = Math.max(pp.width, gp),
-            Op = Math.max(pp.height, Zp),
-            Dp = Tp || zp * Op > Math.max(Jp * gp * Zp, Lp),
-            [ap, Bp] = Dp ? [gp, Zp] : [zp, Op];
-          ap === pp.width && Bp === pp.height ? op.clearRect(0, 0, ap, Bp) : (pp.width = ap, pp.height = Bp)
-        }(op, ap, ip, Up, gp), ap.save();
+        if (null === CY || !(CY.width > 0 && CY.height > 0)) return [0, 0];
+        const oY = Math.min(1, rY / CY.width, rY / CY.height),
+          FY = YY => lY ? function(YY) {
+            const QY = 2 ** Math.ceil(Math.log2(YY));
+            return Math.min(TY, QY - YY > YY - QY / 2 ? QY / 2 : QY)
+          }(YY) : Math.min(rY, Math.ceil(YY * oY)),
+          [xY, KY] = [FY(CY.width), FY(CY.height)];
+        ! function(YY, QY, bY, lY, HY) {
+          const vY = Math.max(YY.width, bY),
+            qY = Math.max(YY.height, lY),
+            BY = HY || vY * qY > Math.max(hY * bY * lY, wY),
+            [VY, yY] = BY ? [bY, lY] : [vY, qY];
+          VY === YY.width && yY === YY.height ? QY.clearRect(0, 0, VY, yY) : (YY.width = VY, YY.height = yY)
+        }(QY, VY, xY, KY, bY), VY.save();
         try {
-          const [pp, op] = Zp ? [ip / jp.width, Up / jp.height] : [qp, qp];
-          1 === pp && 1 === op || ap.scale(pp, op), jp.draw(ap)
+          const [YY, QY] = lY ? [xY / CY.width, KY / CY.height] : [oY, oY];
+          1 === YY && 1 === QY || VY.scale(YY, QY), CY.draw(VY)
         } finally {
-          ap.restore()
+          VY.restore()
         }
-        if (null !== bp) try {
-          (0, Tp.l)(lp, ip, Up, performance.now() - bp)
-        } catch (Dp) {
-          tp("could not count a leaderboard raster", Dp)
+        if (null !== fY) try {
+          (0, HY.o)(ZY, xY, KY, performance.now() - fY)
+        } catch (BY) {
+          XY("could not count a leaderboard raster", BY)
         }
-        return [ip, Up]
-      } catch (Dp) {
-        tp("could not raster a text plane", Dp);
+        return [xY, KY]
+      } catch (BY) {
+        XY("could not raster a text plane", BY);
         try {
-          op.width = 1
+          QY.width = 1
         } catch {}
         return [0, 0]
       }
     }
   },
-  40725: (pp, op, gp) => {
-    gp.d(op, {
-      B: () => vp,
-      c: () => Tp,
-      d: () => qp,
-      e: () => Op,
-      f: () => Cp,
-      h: () => Vp,
-      i: () => bp,
-      k: () => Sp,
-      l: () => zp,
-      o: () => Ip,
-      s: () => lp,
-      t: () => dp,
-      w: () => Up,
-      z: () => rp
+  40946: (YY, QY, bY) => {
+    bY.d(QY, {
+      D: () => KY,
+      E: () => eY,
+      H: () => AY,
+      b: () => HY,
+      c: () => oY,
+      e: () => qY,
+      f: () => FY,
+      j: () => GY,
+      n: () => fY,
+      p: () => LY,
+      q: () => vY,
+      u: () => pY,
+      w: () => ZY,
+      z: () => DY
     });
-    var Zp = gp(2550);
-    const Tp = [{
+    var lY = bY(2494);
+    const HY = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -784,78 +784,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function zp(pp) {
-      return (0, Zp.j)(pp.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function vY(YY) {
+      return (0, lY.o)(YY.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Op(pp, op) {
+    function qY(YY, QY) {
       const {
-        numLines: gp,
-        charsPerLine: Zp
-      } = Tp[op];
-      return Rp(pp, gp, Zp, !1)
+        numLines: bY,
+        charsPerLine: lY
+      } = HY[QY];
+      return mY(YY, bY, lY, !1)
     }
-    const Dp = 7 / 8,
-      ap = .25,
-      Bp = 8;
+    const BY = 7 / 8,
+      VY = .25,
+      yY = 8;
 
-    function Ip(pp, op) {
+    function pY(YY, QY) {
       return {
-        width: Math.min(pp, Bp) - 2 * ap,
-        height: Math.min(op, Bp) - 2 * ap
+        width: Math.min(YY, yY) - 2 * VY,
+        height: Math.min(QY, yY) - 2 * VY
       }
     }
 
-    function lp(pp, op, gp) {
-      const Zp = Ip(pp, op),
+    function ZY(YY, QY, bY) {
+      const lY = pY(YY, QY),
         {
-          numLines: zp,
-          charsPerLine: Op
-        } = Tp[gp];
+          numLines: vY,
+          charsPerLine: qY
+        } = HY[bY];
       return {
-        numLines: Math.max(1, Math.floor(zp / Dp * Zp.height)),
-        charsPerLine: Math.max(1, Math.floor(Op * Zp.width))
+        numLines: Math.max(1, Math.floor(vY / BY * lY.height)),
+        charsPerLine: Math.max(1, Math.floor(qY * lY.width))
       }
     }
 
-    function bp(pp, op, gp, Zp) {
+    function fY(YY, QY, bY, lY) {
       const {
-        numLines: Tp,
-        charsPerLine: zp
-      } = lp(gp, Zp, op);
-      return Rp(pp, Tp, zp, !1)
+        numLines: HY,
+        charsPerLine: vY
+      } = ZY(bY, lY, QY);
+      return mY(YY, HY, vY, !1)
     }
-    const jp = Math.max(...Tp.map(((pp, op) => {
+    const CY = Math.max(...HY.map(((YY, QY) => {
         const {
-          numLines: gp,
-          charsPerLine: Zp
-        } = lp(Bp, Bp, op);
-        return gp * (3 * Zp + 1)
+          numLines: bY,
+          charsPerLine: lY
+        } = ZY(yY, yY, QY);
+        return bY * (3 * lY + 1)
       }))),
-      qp = (Math.max(17e3, jp + 1e3), 32e3);
+      oY = (Math.max(17e3, CY + 1e3), 32e3);
 
-    function Cp(pp) {
-      return pp.slice(0, qp)
+    function FY(YY) {
+      return YY.slice(0, oY)
     }
-    const ip = 512e3,
-      Up = 64,
-      rp = ip;
+    const xY = 512e3,
+      KY = 64,
+      eY = xY;
 
-    function dp(pp) {
-      const op = Math.max(0, rp - pp);
-      return Math.min(ip, op)
+    function DY(YY) {
+      const QY = Math.max(0, eY - YY);
+      return Math.min(xY, QY)
     }
 
-    function Vp(pp, op) {
-      return pp.slice(0, dp(op))
+    function GY(YY, QY) {
+      return YY.slice(0, DY(QY))
     }
-    const vp = {
+    const AY = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      gB: {
+      NV: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -867,25 +867,25 @@ export const modules = {
       }
     };
 
-    function Sp(pp, op) {
+    function LY(YY, QY) {
       const {
-        numLines: gp,
-        charsPerLine: Zp
-      } = vp[op];
-      return Rp(pp, gp, Zp, !1)
+        numLines: bY,
+        charsPerLine: lY
+      } = AY[QY];
+      return mY(YY, bY, lY, !1)
     }
 
-    function Rp(pp, op, gp, Zp, Tp) {
-      (Tp || Zp) && (pp = pp.slice(0, null !== Tp && void 0 !== Tp ? Tp : op * gp));
-      const zp = pp.split("\n");
-      if (zp.length > op && zp.splice(op, zp.length - op), !Zp)
-        for (let Op = 0; Op < zp.length; Op++) {
-          const pp = zp[Op];
-          pp.length > gp && (zp[Op] = pp.substring(0, gp), zp.length < op && zp.splice(Op + 1, 0, pp.substring(gp)))
+    function mY(YY, QY, bY, lY, HY) {
+      (HY || lY) && (YY = YY.slice(0, null !== HY && void 0 !== HY ? HY : QY * bY));
+      const vY = YY.split("\n");
+      if (vY.length > QY && vY.splice(QY, vY.length - QY), !lY)
+        for (let qY = 0; qY < vY.length; qY++) {
+          const YY = vY[qY];
+          YY.length > bY && (vY[qY] = YY.substring(0, bY), vY.length < QY && vY.splice(qY + 1, 0, YY.substring(bY)))
         }
-      return zp.join("\n")
+      return vY.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);

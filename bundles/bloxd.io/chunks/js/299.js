@@ -1,264 +1,264 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  40831: (pp, op, gp) => {
-    gp.d(op, {
-      d: () => Lp,
-      g: () => tp,
-      j: () => hp,
-      m: () => Ep,
-      p: () => Gp,
-      t: () => Qp,
-      v: () => Yp
+  41041: (YY, QY, bY) => {
+    bY.d(QY, {
+      c: () => wY,
+      g: () => XY,
+      j: () => aY,
+      l: () => MY,
+      n: () => tY,
+      o: () => nY,
+      s: () => IY
     });
-    var Zp = gp(937),
-      Tp = gp(106),
-      zp = gp(848),
-      Op = gp(1008),
-      Dp = gp(5778),
-      ap = gp(6543),
-      Bp = gp(1259),
-      Ip = gp(1697),
-      lp = gp(6546),
-      bp = gp(3084),
-      jp = gp(6558),
-      qp = gp(40835),
-      Cp = gp(40839),
-      ip = gp(40843);
-    const Up = 1048576,
-      rp = 1024 * Up,
-      dp = 400 * Up,
-      Vp = 147456,
-      vp = .5,
-      Sp = 2048,
-      Rp = 1.5 * rp,
-      Fp = 768 * Up,
-      Ap = 560 * Up;
+    var lY = bY(912),
+      HY = bY(105),
+      vY = bY(802),
+      qY = bY(991),
+      BY = bY(5674),
+      VY = bY(6531),
+      yY = bY(1254),
+      pY = bY(1651),
+      ZY = bY(6534),
+      fY = bY(2993),
+      CY = bY(6546),
+      oY = bY(41043),
+      FY = bY(41045),
+      xY = bY(41053);
+    const KY = 1048576,
+      eY = 1024 * KY,
+      DY = 400 * KY,
+      GY = 147456,
+      AY = .5,
+      LY = 2048,
+      mY = 1.5 * eY,
+      PY = 768 * KY,
+      rY = 560 * KY;
 
-    function yp(pp, op) {
+    function jY(YY, QY) {
       const {
-        os: gp,
-        deviceMemory: Zp
-      } = pp;
-      if (pp.oldIosLowMem) return {
-        footprintBytes: Ap,
+        os: bY,
+        deviceMemory: lY
+      } = YY;
+      if (YY.oldIosLowMem) return {
+        footprintBytes: rY,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === gp) switch ((0, Op.f)(pp)) {
+      if ("ios" === bY) switch ((0, qY.d)(YY)) {
         case "ipad_m":
           return {
-            footprintBytes: Jp(qp.e, op), basis: "ipad-m", namesLimit: !1
+            footprintBytes: hY(oY.c, QY), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: Fp, basis: "ipad", namesLimit: !0
+            footprintBytes: PY, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: Rp, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: mY, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: Fp, basis: "iphone", namesLimit: !0
+            footprintBytes: PY, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof Zp && Number.isFinite(Zp) && Zp > 0 ? {
-        footprintBytes: Zp * rp * vp,
-        basis: `memory-${Zp}`,
+      return "number" === typeof lY && Number.isFinite(lY) && lY > 0 ? {
+        footprintBytes: lY * eY * AY,
+        basis: `memory-${lY}`,
         namesLimit: !0
-      } : "android" === gp ? {
-        footprintBytes: Fp,
+      } : "android" === bY ? {
+        footprintBytes: PY,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: Jp(qp.h, op),
+        footprintBytes: hY(oY.m, QY),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function sp(pp) {
-      var op;
-      return dp + (0, Cp.h)(null !== (op = pp.jsFloor) && void 0 !== op ? op : null) - Cp.d
+    function cY(YY) {
+      var QY;
+      return DY + (0, FY.h)(null !== (QY = YY.jsFloor) && void 0 !== QY ? QY : null) - FY.f
     }
 
-    function Jp(pp) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dp) + pp * Vp
+    function hY(YY) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DY) + YY * GY
     }
 
-    function Lp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Wp(),
-        op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : zp.siteUsed;
-      if ("android" !== pp.os || "mobileAndroid" === op) return !0;
+    function wY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : OY(),
+        QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vY.siteUsed;
+      if ("android" !== YY.os || "mobileAndroid" === QY) return !0;
       const {
-        footprintBytes: gp,
-        basis: Zp
-      } = yp(pp, sp(pp));
-      return "android" === Zp || gp > 2 * rp
+        footprintBytes: bY,
+        basis: lY
+      } = jY(YY, cY(YY));
+      return "android" === lY || bY > 2 * eY
     }
 
-    function kp(pp, op) {
-      const gp = Math.min(pp, Jp(qp.e, op));
-      return op + Math.max(0, gp - op) / 2
+    function dY(YY, QY) {
+      const bY = Math.min(YY, hY(oY.c, QY));
+      return QY + Math.max(0, bY - QY) / 2
     }
 
-    function Mp(pp, op, gp) {
-      var Tp, zp, Op, ap, Bp;
-      let Ip = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const bp = sp(pp);
+    function gY(YY, QY, bY) {
+      var HY, vY, qY, VY, yY;
+      let pY = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const fY = cY(YY);
       let {
-        footprintBytes: Cp,
-        basis: ip,
-        namesLimit: Up
-      } = yp(pp, bp);
-      gp && (Cp = kp(Cp, bp), ip += "+killed", Up = !0), null !== op && Jp(op, bp) < Cp && (Cp = Jp(op, bp), ip += "+learned", Up = !0), ip += (0, jp.A)(null !== (Tp = pp.x32) && void 0 !== Tp ? Tp : null) + (0, lp.m)(null !== (zp = pp.lowRam) && void 0 !== zp ? zp : null) + (0, Dp.e)(null !== (Op = pp.jsFloor) && void 0 !== Op ? Op : null), "fix" === pp.x32 && Jp(Sp, bp) < Cp && (Cp = Jp(Sp, bp), Up = !0), Ip && (Cp = kp(Cp, bp), ip += "+refused", Up = !0);
-      const rp = function(pp) {
-          let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dp;
-          const gp = Math.floor((pp - op) / Vp);
-          return Math.min(qp.e, Math.max(qp.g, gp))
-        }(Cp, bp),
-        vp = Up && rp < qp.e ? Math.min(rp, qp.f) : rp,
-        Rp = (0, qp.m)(vp);
+        footprintBytes: FY,
+        basis: xY,
+        namesLimit: KY
+      } = jY(YY, fY);
+      bY && (FY = dY(FY, fY), xY += "+killed", KY = !0), null !== QY && hY(QY, fY) < FY && (FY = hY(QY, fY), xY += "+learned", KY = !0), xY += (0, CY.F)(null !== (HY = YY.x32) && void 0 !== HY ? HY : null) + (0, ZY.g)(null !== (vY = YY.lowRam) && void 0 !== vY ? vY : null) + (0, BY.h)(null !== (qY = YY.jsFloor) && void 0 !== qY ? qY : null), "fix" === YY.x32 && hY(LY, fY) < FY && (FY = hY(LY, fY), KY = !0), pY && (FY = dY(FY, fY), xY += "+refused", KY = !0);
+      const eY = function(YY) {
+          let QY = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DY;
+          const bY = Math.floor((YY - QY) / GY);
+          return Math.min(oY.c, Math.max(oY.k, bY))
+        }(FY, fY),
+        AY = KY && eY < oY.c ? Math.min(eY, oY.g) : eY,
+        mY = (0, oY.o)(AY);
       return {
-        footprintBytes: Cp,
-        shedFootprintBytes: Up ? Math.max(Cp, Jp(vp, bp)) : null,
-        chunkCap: vp,
-        maxHorizDistance: null !== (ap = null === Rp || void 0 === Rp ? void 0 : Rp.horizontal) && void 0 !== ap ? ap : Zp.e.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (Bp = null === Rp || void 0 === Rp ? void 0 : Rp.vertical) && void 0 !== Bp ? Bp : Zp.e.maxChunkVertAddDistance,
-        basis: ip
+        footprintBytes: FY,
+        shedFootprintBytes: KY ? Math.max(FY, hY(AY, fY)) : null,
+        chunkCap: AY,
+        maxHorizDistance: null !== (VY = null === mY || void 0 === mY ? void 0 : mY.horizontal) && void 0 !== VY ? VY : lY.f.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (yY = null === mY || void 0 === mY ? void 0 : mY.vertical) && void 0 !== yY ? yY : lY.f.maxChunkVertAddDistance,
+        basis: xY
       }
     }
-    let np = null,
-      Xp = null,
-      mp = null;
+    let zY = null,
+      iY = null,
+      uY = null;
 
-    function Wp() {
-      var pp, op, gp;
-      return np ??= {
-        os: (0, Tp.getOperatingSystem)(),
+    function OY() {
+      var YY, QY, bY;
+      return zY ??= {
+        os: (0, HY.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, Op.j)(),
-        oldIosLowMem: (0, bp.i)()
+        ...(0, qY.h)(),
+        oldIosLowMem: (0, fY.h)()
       }, {
-        ...np,
-        x32: null !== (pp = (0, jp.z)()) && void 0 !== pp ? pp : void 0,
-        lowRam: null !== (op = (0, lp.i)()) && void 0 !== op ? op : void 0,
-        jsFloor: null !== (gp = (0, Dp.c)()) && void 0 !== gp ? gp : void 0
+        ...zY,
+        x32: null !== (YY = (0, CY.C)()) && void 0 !== YY ? YY : void 0,
+        lowRam: null !== (QY = (0, ZY.f)()) && void 0 !== QY ? QY : void 0,
+        jsFloor: null !== (bY = (0, BY.e)()) && void 0 !== bY ? bY : void 0
       }
     }
 
-    function cp() {
-      return Mp(Wp(), (0, ap.g)(), (0, Bp.V)("wasm").length > 0, Yp())
+    function WY() {
+      return gY(OY(), (0, VY.c)(), (0, yY.W)("wasm").length > 0, IY())
     }
 
-    function Gp() {
-      return mp ??= (0, ip.n)(Mp(Wp(), null, !1, Yp()).chunkCap), mp
+    function tY() {
+      return uY ??= (0, xY.h)(gY(OY(), null, !1, IY()).chunkCap), uY
     }
-    const wp = "wasmMemoryRecord",
-      Pp = {
+    const EY = "wasmMemoryRecord",
+      UY = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function Hp() {
-      let pp = null;
+    function NY() {
+      let YY = null;
       try {
-        var op;
-        pp = JSON.parse(null !== (op = (0, Ip.k)((0, Ip.p)(), wp)) && void 0 !== op ? op : "null")
+        var QY;
+        YY = JSON.parse(null !== (QY = (0, pY.n)((0, pY.y)(), EY)) && void 0 !== QY ? QY : "null")
       } catch {
-        return Pp
+        return UY
       }
-      if ("object" !== typeof pp || null === pp) return Pp;
+      if ("object" !== typeof YY || null === YY) return UY;
       const {
-        halvedAt: gp,
-        reloadSpent: Zp
-      } = pp;
+        halvedAt: bY,
+        reloadSpent: lY
+      } = YY;
       return {
-        halvedAt: "number" === typeof gp && Number.isFinite(gp) ? gp : null,
-        reloadSpent: !0 === Zp
+        halvedAt: "number" === typeof bY && Number.isFinite(bY) ? bY : null,
+        reloadSpent: !0 === lY
       }
     }
 
-    function Yp() {
-      return null !== Hp().halvedAt
+    function IY() {
+      return null !== NY().halvedAt
     }
 
-    function xp(pp) {
-      const op = (0, Ip.p)(),
-        gp = JSON.stringify(pp);
+    function sY(YY) {
+      const QY = (0, pY.y)(),
+        bY = JSON.stringify(YY);
       try {
-        null === op || void 0 === op || op.setItem(wp, gp)
+        null === QY || void 0 === QY || QY.setItem(EY, bY)
       } catch {
         return !1
       }
-      return (0, Ip.k)(op, wp) === gp
+      return (0, pY.n)(QY, EY) === bY
     }
 
-    function Qp() {
-      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        op = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const gp = Hp();
-      return null === gp.halvedAt ? xp({
-        halvedAt: pp,
-        reloadSpent: op
-      }) ? (mp = null, Xp = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : gp.reloadSpent ? "spent" : xp({
-        ...gp,
+    function nY() {
+      let YY = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        QY = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const bY = NY();
+      return null === bY.halvedAt ? sY({
+        halvedAt: YY,
+        reloadSpent: QY
+      }) ? (uY = null, iY = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : bY.reloadSpent ? "spent" : sY({
+        ...bY,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function Ep() {
-      return Xp ??= cp(), Xp
+    function MY() {
+      return iY ??= WY(), iY
     }
 
-    function hp() {
-      var pp;
-      return (null !== (pp = Xp) && void 0 !== pp ? pp : cp()).basis
+    function aY() {
+      var YY;
+      return (null !== (YY = iY) && void 0 !== YY ? YY : WY()).basis
     }
 
-    function tp(pp, op) {
-      return pp.setChunkCap(op.chunkCap)
+    function XY(YY, QY) {
+      return YY.setChunkCap(QY.chunkCap)
     }
   },
-  40839: (pp, op, gp) => {
-    gp.d(op, {
-      b: () => lp,
-      d: () => Op,
-      h: () => Ip,
-      j: () => Bp
+  41045: (YY, QY, bY) => {
+    bY.d(QY, {
+      e: () => ZY,
+      f: () => qY,
+      h: () => pY,
+      l: () => yY
     });
-    var Zp = gp(40561);
-    const Tp = 216 * Zp.f,
-      zp = 92 * Zp.c,
-      Op = 64 * Zp.f,
-      Dp = 136 * Zp.f,
-      ap = 16 * Zp.f;
+    var lY = bY(40804);
+    const HY = 216 * lY.e,
+      vY = 92 * lY.c,
+      qY = 64 * lY.e,
+      BY = 136 * lY.e,
+      VY = 16 * lY.e;
 
-    function Bp() {
-      var pp, op;
-      return null !== (pp = null === (op = performance.memory) || void 0 === op ? void 0 : op.cV) && void 0 !== pp ? pp : null
+    function yY() {
+      var YY, QY;
+      return null !== (YY = null === (QY = performance.memory) || void 0 === QY ? void 0 : QY.NK) && void 0 !== YY ? YY : null
     }
 
-    function Ip(pp) {
-      return "floor" === pp ? Dp : Op
+    function pY(YY) {
+      return "floor" === YY ? BY : qY
     }
-    class lp {
-      constructor(pp, op) {
-        this.budgetBytes = pp, this.reads = op, this.estimate = null, this.shedAt = null
+    class ZY {
+      constructor(YY, QY) {
+        this.budgetBytes = YY, this.reads = QY, this.estimate = null, this.shedAt = null
       }
-      read(pp) {
-        var op;
-        const gp = this.reads.storedChunks(),
-          Zp = this.reads.gpuBytes(),
-          Op = Math.max(null !== (op = this.reads.jsHeapBytes()) && void 0 !== op ? op : 0, this.reads.jsHeapFloorBytes),
-          Dp = Tp + pp + Op + Zp + gp * zp;
+      read(YY) {
+        var QY;
+        const bY = this.reads.storedChunks(),
+          lY = this.reads.gpuBytes(),
+          qY = Math.max(null !== (QY = this.reads.jsHeapBytes()) && void 0 !== QY ? QY : 0, this.reads.jsHeapFloorBytes),
+          BY = HY + YY + qY + lY + bY * vY;
         this.estimate = {
-          wasmBytes: pp,
-          jsHeapBytes: Op,
-          gpuBytes: Zp,
-          storedChunks: gp,
-          totalBytes: Dp
+          wasmBytes: YY,
+          jsHeapBytes: qY,
+          gpuBytes: lY,
+          storedChunks: bY,
+          totalBytes: BY
         }
       }
       last() {
@@ -266,36 +266,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: pp,
-          budgetBytes: op,
-          shedAt: gp
+          estimate: YY,
+          budgetBytes: QY,
+          shedAt: bY
         } = this;
-        return !(null === pp || null === op || pp.totalBytes < op || null !== gp && pp.totalBytes < gp + ap) && (this.shedAt = pp.totalBytes, !0)
+        return !(null === YY || null === QY || YY.totalBytes < QY || null !== bY && YY.totalBytes < bY + VY) && (this.shedAt = YY.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: pp,
-          budgetBytes: op
+          estimate: YY,
+          budgetBytes: QY
         } = this;
-        return null === pp ? null : `estimate ${(0,Zp.j)(pp.totalBytes)} MiB of budget ${null===op?"none":(0,Zp.j)(op)}: wasm ${(0,Zp.j)(pp.wasmBytes)} js ${(0,Zp.j)(pp.jsHeapBytes)} gpu ${(0,Zp.j)(pp.gpuBytes)} chunks ${pp.storedChunks}`
+        return null === YY ? null : `estimate ${(0,lY.f)(YY.totalBytes)} MiB of budget ${null===QY?"none":(0,lY.f)(QY)}: wasm ${(0,lY.f)(YY.wasmBytes)} js ${(0,lY.f)(YY.jsHeapBytes)} gpu ${(0,lY.f)(YY.gpuBytes)} chunks ${YY.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: pp,
-          budgetBytes: op
+          estimate: YY,
+          budgetBytes: QY
         } = this;
         return {
-          ...null === pp ? {} : {
-            footprintMiB: Number((0, Zp.j)(pp.totalBytes)),
-            footprintJsMiB: Number((0, Zp.j)(pp.jsHeapBytes)),
-            gpuMiB: Number((0, Zp.j)(pp.gpuBytes)),
-            storedChunks: pp.storedChunks
+          ...null === YY ? {} : {
+            footprintMiB: Number((0, lY.f)(YY.totalBytes)),
+            footprintJsMiB: Number((0, lY.f)(YY.jsHeapBytes)),
+            gpuMiB: Number((0, lY.f)(YY.gpuBytes)),
+            storedChunks: YY.storedChunks
           },
-          footprintBudgetMiB: null === op ? -1 : Number((0, Zp.j)(op))
+          footprintBudgetMiB: null === QY ? -1 : Number((0, lY.f)(QY))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const pp in modules) Object.freeze(modules[pp]);
+for (const YY in modules) Object.freeze(modules[YY]);
