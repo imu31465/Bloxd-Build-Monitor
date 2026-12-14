@@ -1,462 +1,685 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  37614: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => yT,
-      d: () => rT
+  41138: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => zo
     });
-    var dT = NT(5802);
+    var Zp = gp(64);
+    const Tp = "newPlayerDeal",
+      zp = 36e5,
+      Op = [4, 12, 20, 20, 30];
+    const Dp = 12 * zp;
 
-    function yT() {
-      if ("undefined" === typeof BroadcastChannel) return null;
-      const TT = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      try {
-        const wT = new BroadcastChannel(dT.k);
-        wT.postMessage({
-          stored: TT
-        }), wT.close()
-      } catch {
-        return null
-      }
-      return TT
+    function ap(pp) {
+      return pp - Dp
     }
 
-    function rT(TT) {
-      const wT = "object" === typeof TT && null !== TT ? TT.stored : null;
-      return "string" === typeof wT ? wT : null
+    function Bp(pp, op, gp) {
+      const Zp = ap(gp);
+      return op >= Zp && op < gp && (null === pp.lastShownAt || pp.lastShownAt < Zp)
     }
-  },
-  37605: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => xT,
-      f: () => yT,
-      i: () => rT
-    });
-    var dT = NT(5802);
-    async function yT(TT, wT, NT) {
-      let yT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const rT = xT(await TT.getItem(dT.e, wT));
-      if (null === rT || yT()) return null;
-      const YT = await TT.getItem(dT.i, wT);
-      return yT() ? null : (await async function(TT) {
-        await Promise.all([TT.removeItem(dT.e), TT.removeItem(dT.i)])
-      }(TT).catch(NT), {
-        pack: rT,
-        source: "string" === typeof YT ? YT : null
+
+    function Ip(pp, op) {
+      const {
+        arrival: gp,
+        now: Zp,
+        endsAt: Tp,
+        playedOnDevice: Dp
+      } = op;
+      return !(Zp >= Tp || !Dp) && (!(!Bp(pp, Zp, Tp) && 0 !== pp.shownCount && null !== pp.lastShownAt) || "open" === gp && Zp - pp.lastShownAt >= (ap = pp.shownCount, Op[Math.min(Math.max(ap, 1), Op.length) - 1] * zp));
+      var ap
+    }
+    var lp = gp(432),
+      bp = gp(1981),
+      jp = gp(18),
+      qp = gp(2147),
+      Cp = gp(2707),
+      ip = gp(4613),
+      Up = gp(4615),
+      rp = gp(2629),
+      dp = gp(1531),
+      Vp = gp(1446);
+    var vp = gp(1840),
+      Sp = gp(33),
+      Rp = gp(1265),
+      Fp = gp(4459),
+      Ap = gp(1844),
+      yp = gp(4462),
+      sp = gp(3170),
+      Jp = gp(1437),
+      Lp = gp(6455),
+      kp = gp(4515),
+      Mp = gp(4521),
+      np = gp(1521),
+      Xp = gp(1954),
+      mp = gp(1655),
+      Wp = gp(4897),
+      cp = gp(38427),
+      Gp = gp(4524),
+      wp = gp(38439),
+      Pp = gp(1620);
+
+    function Hp(pp) {
+      let {
+        shownView: op,
+        close: gp,
+        shownAt: Tp
+      } = pp;
+      const {
+        t: zp
+      } = (0, np.D)(), Op = (0, kp.T)(), {
+        purchaseUnderWay: Dp,
+        notice: ap,
+        needsLogin: Bp,
+        buyPack: Ip
+      } = (0, wp.e)("popup", (() => {
+        gp(!1)
+      })), lp = null === Op;
+      (0, Zp.useEffect)((() => {
+        lp && gp(!1)
+      }), [lp, gp]);
+      const bp = null !== Op && void 0 !== Op ? Op : op;
+      (0, Zp.useLayoutEffect)((() => {
+        Tp.current = performance.now()
+      }), [Tp]);
+      const jp = pp => {
+        (0, Gp.j)(Tp.current, performance.now()) || pp()
+      };
+      return (0, Pp.jsxs)("div", {
+        className: "NewPlayerDealPopup",
+        children: [(0, Pp.jsx)(mp.b, {
+          children: zp("newPlayerDeal:title")
+        }), (0, Pp.jsx)("div", {
+          className: "NewPlayerDealPopupSub",
+          children: zp("newPlayerDeal:samePrice")
+        }), (0, Pp.jsx)(cp.c, {
+          className: "NewPlayerDealClockBig",
+          endsAt: bp.endsAt,
+          children: (0, Pp.jsx)("span", {
+            className: "NewPlayerDealClockLimit",
+            children: zp("newPlayerDeal:limit")
+          })
+        }), (0, Pp.jsx)(cp.e, {
+          view: bp,
+          needsLogin: Bp,
+          busy: Dp,
+          highlight: null,
+          lit: !0,
+          limitBelow: !1,
+          onBuy: pp => {
+            jp((() => {
+              Ip(bp, pp)
+            }))
+          }
+        }), (0, Pp.jsx)(Wp.f, {
+          notice: ap,
+          className: "SmallTextBold NewPlayerDealNotice",
+          boxed: !0
+        }), (0, Pp.jsx)(Xp.f, {
+          className: "NewPlayerDealNoThanks",
+          padDestructive: !0,
+          onClick: () => {
+            jp((() => {
+              gp(!0)
+            }))
+          },
+          children: zp("newPlayerDeal:noThanks")
+        })]
       })
     }
 
-    function rT(TT) {
-      return (0, dT.q)() ? Promise.resolve(null) : yT(TT, !1, (TT => {
-        console.error("Error removing temporary texture pack: ", TT)
-      }), dT.q)
+    function Yp(pp) {
+      let {
+        arm: op,
+        children: gp
+      } = pp;
+      return (0, Zp.useEffect)((() => {
+        (0, kp.L)(!0)
+      }), []), (0, kp.X)(op, "popup"), gp
     }
 
-    function xT(TT) {
-      if ("object" !== typeof TT || null === TT) return null;
-      const wT = TT.metaData;
-      return "object" !== typeof wT || null === wT || "string" !== typeof wT.id ? null : TT
-    }
-  },
-  54399: (TT, wT, NT) => {
-    function dT(TT) {
-      return null === TT.gameSource ? "player" : "customGame"
-    }
-    NT.d(wT, {
-      b: () => rT,
-      e: () => FT,
-      g: () => BT,
-      h: () => dT
-    });
-    const yT = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
-
-    function rT(TT) {
-      return "" === TT || "string" === typeof TT && yT.test(TT)
-    }
-
-    function xT(TT) {
-      return "object" === typeof TT && null !== TT && ("earth" === TT.type || Object.entries(TT).every((TT => {
-        let [wT, NT] = TT;
-        return "type" === wT || rT(NT)
-      })))
-    }
-    const YT = /(?:src|image|image-set|cross-fade)\(/i,
-      GT = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      oT = /url\(/gi,
-      VT = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      hT = new Set([...VT.map((TT => new URL(TT).origin)), "https://fonts.gstatic.com"]),
-      mT = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
-
-    function WT(TT) {
-      var wT, NT;
-      if (TT.includes("\\") || YT.test(TT)) return !0;
-      const dT = [...TT.matchAll(GT)];
-      return dT.length !== (null !== (wT = null === (NT = TT.match(oT)) || void 0 === NT ? void 0 : NT.length) && void 0 !== wT ? wT : 0) || !dT.every((TT => {
-        var wT, NT, dT;
-        let {
-          groups: yT
-        } = TT;
-        return function(TT) {
-          try {
-            return VT.every((wT => {
-              const NT = new URL(TT, wT);
-              return "data:" === NT.protocol || hT.has(NT.origin) || mT.has(NT.href)
-            }))
-          } catch {
-            return !1
-          }
-        }(null !== (wT = null !== (NT = null !== (dT = null === yT || void 0 === yT ? void 0 : yT.doubleQuoted) && void 0 !== dT ? dT : null === yT || void 0 === yT ? void 0 : yT.singleQuoted) && void 0 !== NT ? NT : null === yT || void 0 === yT ? void 0 : yT.unquoted) && void 0 !== wT ? wT : "")
+    function xp(pp) {
+      let op = null;
+      const gp = {
+        current: 1 / 0
+      };
+      let Zp = () => {};
+      vp.NotificationProvider.showCustomPopup({
+        body: Tp => (Zp = Tp, (0, Pp.jsx)(Yp, {
+          arm: pp.arm,
+          children: (0, Pp.jsx)(Hp, {
+            shownView: pp,
+            close: pp => {
+              op ??= pp, Tp()
+            },
+            shownAt: gp
+          })
+        })),
+        middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
+        middleScreenPopupClassName: "NewPlayerDealPopupPanel",
+        dismiss: () => {
+          (0, Gp.j)(gp.current, performance.now()) || Zp()
+        },
+        unlockPointerKey: "NewPlayerDealPopup"
+      }).getResult().then((gp => {
+        (0, kp.L)(!1), !1 !== op && "notificationTornDown" !== gp && (0, kp.H)("new_player_deal.close", (0, Gp.e)(pp.arm, "popup"))
       }))
     }
+    const Qp = 2500,
+      Ep = 6e4;
+    const hp = 500,
+      tp = 6e4;
 
-    function BT(TT) {
-      var wT, NT, dT, yT, YT, GT, oT;
-      const VT = [...Object.values(null !== (wT = TT.textureOverrides) && void 0 !== wT ? wT : {}), ...Object.values(null !== (NT = TT.modelOverrides) && void 0 !== NT ? NT : {})],
-        hT = [...Object.values(null !== (dT = null === (yT = TT.customCss) || void 0 === yT ? void 0 : yT.fontFaces) && void 0 !== dT ? dT : {}), ...Object.values(null !== (YT = null === (GT = TT.customCss) || void 0 === GT ? void 0 : GT.classStyles) && void 0 !== YT ? YT : {})].flatMap((TT => Object.values(null !== TT && void 0 !== TT ? TT : {})));
-      return !VT.every(rT) || !Object.values(null !== (oT = TT.skyBoxes) && void 0 !== oT ? oT : {}).every(xT) || hT.some((TT => "string" === typeof TT && WT(TT)))
+    function ep(pp) {
+      const op = Date.now() + tp;
+      return new Promise((gp => {
+        const Zp = () => {
+          pp() ? (0, yp.g)() || vp.NotificationProvider.hasPopup() || (0, Ap.k)() || (0, kp.u)() || (0, qp.v)() ? Date.now() > op ? gp(!1) : setTimeout(Zp, hp) : gp(!0) : gp(!1)
+        };
+        Zp()
+      }))
+    }
+    const fp = "newPlayerDealPointerDeferred_";
+    let Kp = !1,
+      Np = null;
+
+    function po(pp, op) {
+      var gp;
+      return (null === (gp = Np) || void 0 === gp ? void 0 : gp.accountId) === op && Np.shownCount === pp.shownCount
     }
 
-    function FT(TT, wT) {
-      if (null === TT || "player" === wT || !BT(TT)) return TT;
-      const NT = {
-        ...TT
-      };
-      return TT.textureOverrides && (NT.textureOverrides = ST(TT.textureOverrides, rT, "texture")), TT.modelOverrides && (NT.modelOverrides = ST(TT.modelOverrides, rT, "model")), TT.skyBoxes && (NT.skyBoxes = ST(TT.skyBoxes, xT, "sky")), TT.customCss && (NT.customCss = function(TT) {
-        const wT = TT => ST(TT, (TT => "string" === typeof TT && !WT(TT)), "CSS"),
-          {
-            fontFaces: NT,
-            classStyles: dT
-          } = RT(TT) ? TT : {},
-          yT = {};
-        for (const [rT, xT] of Object.entries(RT(dT) ? dT : {})) yT[rT] = wT(xT);
-        return {
-          fontFaces: (Array.isArray(NT) ? NT : []).map(wT),
-          classStyles: yT
-        }
-      }(TT.customCss)), NT
+    function oo(pp, op, gp) {
+      return !!po(op, gp) && (Np = null, (0, kp.A)(gp), xp(pp), !0)
     }
-
-    function RT(TT) {
-      return "object" === typeof TT && null !== TT && !Array.isArray(TT)
-    }
-
-    function ST(TT, wT, NT) {
-      const dT = Object.entries(RT(TT) ? TT : {}),
-        yT = dT.filter((TT => {
-          let [, NT] = TT;
-          return !wT(NT)
-        }));
-      if (yT.length > 0) {
-        const TT = yT.map((TT => {
-          let [wT] = TT;
-          return wT
-        }));
-        console.warn(`Ignoring a custom game texture pack's ${NT} files that name another site: ${TT.join(", ")}`)
+    async function go(pp, op, gp, Zp) {
+      if (Kp) return !1;
+      let Tp;
+      Kp = !0;
+      try {
+        Tp = await async function(pp) {
+          const {
+            newPlayerDeal: op,
+            counted: gp
+          } = await (0, Vp.postJsonWithMetricsCookiesAndJsonResponse)(`${dp.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: pp
+          }, {
+            retries: 1
+          });
+          return {
+            newPlayerDeal: op,
+            counted: !0 === gp
+          }
+        }(op.shownCount)
+      } catch (zp) {
+        return console.error("New player deal: counting a showing of its popup failed", zp), !1
+      } finally {
+        Kp = !1
       }
-      return Object.fromEntries(dT.filter((TT => {
-        let [, NT] = TT;
-        return wT(NT)
-      })))
+      return (0, kp.P)(gp, Tp.newPlayerDeal), Tp.counted && null !== Tp.newPlayerDeal && (Np = {
+        accountId: Zp,
+        shownCount: Tp.newPlayerDeal.shownCount
+      }, "landingPage" === jp.b.get("gameState") && oo(pp, Tp.newPlayerDeal, Zp)), !0
+    }
+    let Zo = null;
+
+    function To(pp, op, gp, Tp, zp) {
+      var Op;
+      const {
+        gameState: Dp
+      } = (0, jp.m)(["gameState"]), bp = "landingPage" === Dp, {
+        pointing: qp
+      } = (0, Fp.l)(), Cp = (0, Zp.useRef)(qp);
+      Cp.current = qp;
+      const ip = (0, Zp.useRef)(pp);
+      ip.current = pp;
+      const Up = (0, Zp.useRef)(op);
+      Up.current = op;
+      const dp = (0, Zp.useRef)(gp);
+      dp.current = gp;
+      const [Vp, vp] = (0, Zp.useState)(null), Ap = (0, Zp.useRef)(0), yp = (0, Zp.useRef)(0), sp = (0, Zp.useRef)(!1), Jp = (0, Zp.useCallback)((pp => {
+        "open" === function(pp) {
+          const op = pp ? (0, Rp.getVisitSessionId)() : (0, Rp.peekVisitSessionId)(),
+            gp = null !== op && op === Zo ? "return" : "open";
+          return Zo = op, gp
+        }(pp) && (sp.current = !0), Ap.current++, vp({
+          seq: Ap.current,
+          kind: sp.current ? "open" : "return"
+        })
+      }), []);
+      (0, Zp.useEffect)((() => {
+        if (!bp) return void vp(null);
+        Jp(!0);
+        const pp = () => {
+          "visible" === document.visibilityState && Jp(!0)
+        };
+        return document.addEventListener("visibilitychange", pp), () => {
+          document.removeEventListener("visibilitychange", pp)
+        }
+      }), [bp, Jp]);
+      const Lp = null !== (Op = null === pp || void 0 === pp ? void 0 : pp.endsAt) && void 0 !== Op ? Op : null;
+      (0, Zp.useEffect)((() => {
+        if (!bp || null === Lp) return;
+        const pp = ap(Lp) - Date.now();
+        if (pp <= 0 || pp > rp.d) return;
+        const op = setTimeout((() => {
+          Jp(!1)
+        }), pp);
+        return () => {
+          clearTimeout(op)
+        }
+      }), [bp, Lp, Jp]);
+      const kp = null !== pp && null !== Tp && null === zp;
+      (0, Zp.useEffect)((() => {
+        if (null === Vp || !kp || yp.current >= Vp.seq) return;
+        const pp = () => Ap.current === Vp.seq && "landingPage" === jp.b.get("gameState"),
+          op = setTimeout((() => {
+            const op = ip.current,
+              gp = Up.current;
+            if (null === op || null === gp || !pp()) return;
+            yp.current = Vp.seq;
+            const Zp = Date.now(),
+              zp = po(gp, Tp);
+            if (!(zp || Ip(gp, {
+                arrival: Vp.kind,
+                now: Zp,
+                endsAt: op.endsAt,
+                playedOnDevice: Sp.j.getItem(lp.Hb) > 0
+              }))) return void(sp.current = !1);
+            const Op = Bp(gp, Zp, op.endsAt);
+            ep(pp).then((async pp => {
+              const op = ip.current;
+              pp && null !== op && Up.current === gp && (!Cp.current || Op || function(pp, op) {
+                return Sp.j.getItem(fp + pp) === op
+              }(Tp, gp.shownCount) ? zp ? oo(op, gp, Tp) && (sp.current = !1) : await go(op, gp, dp.current, Tp) && (sp.current = !1) : function(pp, op) {
+                Sp.j.setItem(fp + pp, op)
+              }(Tp, gp.shownCount))
+            }))
+          }), Qp);
+        return () => {
+          clearTimeout(op)
+        }
+      }), [Vp, kp, Tp])
+    }
+
+    function zo() {
+      const {
+        userContext: pp
+      } = (0, Jp.d)(), op = (0, Cp.usePurchasesAllowed)(), [gp, zp] = (0, Zp.useState)(Mp.k);
+      (0, Zp.useEffect)((() => (zp((0, Mp.k)()), (0, Mp.m)(zp))), []);
+      const Op = (0, kp.c)(pp);
+      ! function(pp, op, gp) {
+        const [zp, Op] = (0, Zp.useState)(0);
+        (0, Zp.useEffect)((() => {
+          if (!op || null === pp) return;
+          if (null !== gp) return void(0, kp.J)(pp, (0, Mp.g)());
+          if (null !== (0, kp.g)(pp)) return;
+          let Zp, zp = !1;
+          return (0, Up.getBillingClient)().getOfferings(Tp).then((op => {
+            let {
+              offering: gp
+            } = op;
+            (0, kp.J)(pp, null === gp ? [] : gp.packages.filter(ip.isPricedPackage))
+          }), (pp => {
+            console.error("New player deal: loading its prices failed", pp), zp || (Zp = setTimeout((() => {
+              Op((pp => pp + 1))
+            }), Ep))
+          })), () => {
+            zp = !0, clearTimeout(Zp)
+          }
+        }), [pp, op, gp, zp])
+      }(Op, null !== (0, kp.k)(pp) && (op || null !== gp), gp);
+      const Dp = (0, kp.T)();
+      return To(Dp, (0, kp.k)(pp), pp, Op, gp),
+        function() {
+          const {
+            userContext: pp
+          } = (0, Jp.d)(), {
+            gameState: op
+          } = (0, jp.m)(["gameState"]);
+          (0, Zp.useEffect)((() => {
+            if ("landingPage" !== op || !pp.isLoggedIn()) return;
+            const gp = (0, kp.f)(pp),
+              Zp = (0, sp.v)((pp => gp.includes(pp.item)));
+            null !== Zp && ((0, bp.reportAnalyticsClick)({
+              id: "store.login_resume",
+              value: Zp.item
+            }), (0, sp.l)({
+              mode: "self",
+              source: "loginResume",
+              highlight: Zp.item
+            }))
+          }), [pp, op])
+        }(),
+        function(pp, op, gp) {
+          const Tp = (0, Zp.useRef)(null);
+          (0, Zp.useEffect)((() => {
+            if (null === gp || null === pp || null === op || Tp.current === gp) return;
+            Tp.current = gp;
+            const Zp = pp.packs[0].pack;
+            switch (gp.show) {
+              case "popup":
+                (0, kp.A)(op), xp(pp);
+                break;
+              case "store":
+                (0, sp.l)({
+                  mode: "self",
+                  source: "newPlayerDeal"
+                });
+                break;
+              case "resume":
+                (0, sp.l)({
+                  mode: "self",
+                  source: "loginResume",
+                  highlight: Zp.packageId
+                });
+                break;
+              case "bought":
+                (0, sp.l)({
+                  mode: "self",
+                  source: "newPlayerDeal"
+                }), (0, kp.y)(op), (0, wp.c)(Zp.gems);
+                break;
+              case "gift":
+                (0, sp.l)({
+                  mode: "gift",
+                  source: "newPlayerDeal",
+                  giftRecipientName: "Friend"
+                });
+                break;
+              case "notNew":
+                (0, Lp.g)()
+            }
+          }), [gp, pp, op])
+        }(Dp, Op, gp), null
     }
   },
-  54408: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => BT,
-      e: () => DT,
-      h: () => AT
+  38427: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Cp,
+      e: () => Up
     });
-    var dT = NT(741),
-      yT = NT(2859),
-      rT = NT(5785),
-      xT = NT(5802),
-      YT = NT(37614),
-      GT = NT(37605),
-      oT = NT(54399),
-      VT = NT(42141),
-      hT = NT(42130),
-      mT = NT(7473);
-    const WT = {
-      pack: null,
-      gameSource: null
-    };
-    class BT {
-      constructor(TT) {
-        this.host = TT, this.ready = void 0, this.state = WT, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.kW = !1, (0, xT.o)(), this.ready = this.readStored()
-      }
-      readyWithin(TT) {
-        return Promise.race([this.ready, new Promise((wT => {
-          setTimeout(wT, TT)
-        }))])
-      }
-      current() {
-        return this.state
-      }
-      playerState() {
-        return {
-          pack: this.playerPack,
-          gameSource: null
-        }
-      }
-      onPlayerPackChange(TT) {
-        return this.ownListeners.add(TT), () => {
-          this.ownListeners.delete(TT)
-        }
-      }
-      isUsingCustomGameTexturePack(TT) {
-        return (0, hT.h)(this.state, TT)
-      }
-      setGamePackConfirm(TT) {
-        this.confirmGamePack = TT
-      }
-      subscribe(TT) {
-        return this.listeners.set(TT, null), this.ready.then((() => {
-          this.deliver(TT)
-        })), () => {
-          this.listeners.delete(TT)
-        }
-      }
-      async setPlayerPack(TT) {
-        const wT = RT(TT) ? null : TT;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(wT), this.change({
-          pack: wT,
-          gameSource: null
-        }, !1);
-        const NT = await this.storePlayerPack(wT);
-        return NT && this.announce(), NT
-      }
-      async packForGame(TT, wT, NT) {
-        let yT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== NT && void 0 !== NT ? NT : performance.now() + VT.d) - performance.now()));
-        const rT = ++this.picks,
-          xT = () => this.kW || this.picks !== rT || !yT(),
-          YT = () => {
-            this.kW || this.picks !== rT || yT() || this.usePlayerPack()
-          },
-          GT = (0, dT.l)(TT) ? (0, dT.s)(TT) : null;
-        if (null === GT) return void this.usePlayerPack();
-        let hT = null,
-          WT = null;
-        const BT = function(TT) {
-          let wT;
-          const NT = new Promise(((NT, dT) => {
-            wT = setTimeout((() => {
-              dT(new Error(`no answer in ${TT} ms`))
-            }), TT)
-          }));
-          return NT.catch((() => {})), {
-            passed: NT,
-            clear: () => {
-              clearTimeout(wT)
-            }
-          }
-        }(2e4);
-        try {
-          const TT = await Promise.race([wT.packKey(GT), BT.passed]);
-          if (null !== TT && this.onGamePack && this.state.gameSource === TT) return void YT();
-          if (null !== TT && TT === this.skippedKey) return void(this.kW || this.picks !== rT || this.usePlayerPack());
-          hT = null === TT ? null : await Promise.race([FT(GT, TT, wT), BT.passed])
-        } catch (AT) {
-          const TT = !this.kW && this.picks === rT && this.holdsOtherGamePack(GT);
-          this.host.warn(`the texture pack of ${GT} didn't load: ${TT?"the player's own shows":"the pack in play stays"}`, AT), TT && this.usePlayerPack(), YT(), WT = {
-            error: AT
-          }
-        } finally {
-          BT.clear()
-        }
-        if (null !== WT) return void(xT() || this.isUsingCustomGameTexturePack(GT) || !await this.retryAfterFailure(GT, WT.error) || xT() || await this.packForGame(TT, wT, void 0, yT));
-        if (xT()) return void YT();
-        null !== hT && (0, oT.g)(hT.pack) && (this.host.warn(`the texture pack of ${GT} names files on other sites: the player's own shows`, null), hT = null);
-        const RT = null !== hT && null !== this.playerPack && (0, mT.d)(hT.pack, this.playerPack),
-          ST = null === hT || RT || await this.confirmed(hT.pack, GT) ? null : hT.key;
-        xT() ? YT() : (null !== ST && (this.skippedKey = ST, hT = null), null === hT ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: hT.pack,
-          gameSource: hT.key
-        }, !0)))
-      }
-      endGamePack() {
-        this.picks++, this.usePlayerPack()
-      }
-      holdsOtherGamePack(TT) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(TT)
-      }
-      async confirmed(TT, wT) {
-        const NT = this.confirmGamePack;
-        if (null === NT) return !0;
-        try {
-          return await NT(TT, wT)
-        } catch (dT) {
-          return this.host.warn(`the texture pack prompt of ${wT} failed: the pack is skipped`, dT), !1
-        }
-      }
-      async retryAfterFailure(TT, wT) {
-        var NT;
-        const dT = null === (NT = this.confirmGamePack) || void 0 === NT ? void 0 : NT.failed;
-        if (void 0 === dT) return !1;
-        try {
-          return await dT(TT, wT)
-        } catch (wT) {
-          return this.host.warn(`the texture pack failure prompt of ${TT} failed: the pack is skipped`, wT), !1
-        }
-      }
-      async readPlayerPack() {
-        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== TT && this.ownAnnouncements.delete(TT)) return;
-        await this.ready;
-        const wT = this.ownChanges;
-        let NT;
-        try {
-          NT = await this.host.store.getItem(xT.b, !0)
-        } catch (yT) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", yT)
-        }
-        if (this.kW || this.ownChanges !== wT) return;
-        const dT = ST(NT);
-        (0, mT.g)(dT, this.playerPack) || (this.ownChanges++, this.setOwn(dT), this.onGamePack || this.change({
-          pack: dT,
-          gameSource: null
-        }, !1))
-      }
-      joinedWithout() {
-        this.picks++
-      }
-      dispose() {
-        this.kW = !0, this.listeners.clear()
-      }
-      async readStored() {
-        const {
-          store: TT,
-          warn: wT
-        } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, GT.f)(TT, !0, (TT => {
-          wT("the custom game's texture pack wasn't removed from storage", TT)
-        })).then((TT => {
-          this.takeOneShot(TT)
-        }), (TT => {
-          wT("the custom game's texture pack didn't read: the player's own shows", TT)
-        })), TT.getItem(xT.b, !0).then((TT => {
-          this.takeStoredOwn(TT)
-        }), (TT => {
-          wT("the stored texture pack didn't read: the default pack shows", TT), this.takeStoredOwn(null)
-        }))]), this.update()
-      }
-      takeOneShot(TT) {
-        var wT;
-        null === TT || this.kW || this.changes > 0 || this.picks > 0 || ((0, oT.g)(TT.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: TT.pack,
-          gameSource: null !== (wT = TT.source) && void 0 !== wT ? wT : ""
-        }))
-      }
-      takeStoredOwn(TT) {
-        if (this.playerPicked || this.kW) return;
-        if (this.ownChanges++, this.setOwn(ST(TT)), this.onGamePack) return;
-        const wT = {
-          pack: this.playerPack,
-          gameSource: null
-        };
-        0 === this.changes ? this.state = wT : this.change(wT, !1)
-      }
-      async update() {
-        const TT = this.playerPack,
-          wT = null === TT || void 0 === TT ? void 0 : TT.metaData.id;
-        if (!TT || !wT || !this.host.fetchLatest || wT === yT.d || wT === yT.m.CUSTOM) return;
-        const NT = yT.p[wT];
-        if (void 0 === NT || TT.metaData.version >= NT) return;
-        let dT;
-        try {
-          dT = ST(await this.host.fetchLatest(wT))
-        } catch (rT) {
-          return void this.host.warn(`texture pack ${wT} didn't update to version ${NT}`, rT)
-        }
-        null === dT || this.kW || this.playerPack !== TT || (this.ownChanges++, this.setOwn(dT), this.onGamePack || this.change({
-          pack: dT,
-          gameSource: null
-        }, !1), await this.storePlayerPack(dT) && this.announce())
-      }
-      announce() {
-        const TT = (0, YT.b)();
-        null !== TT && this.ownAnnouncements.add(TT)
-      }
-      setOwn(TT) {
-        this.playerPack = TT;
-        for (const NT of [...this.ownListeners]) try {
-          NT()
-        } catch (wT) {
-          this.host.warn("a texture pack listener threw", wT)
-        }
-      }
-      usePlayerPack() {
-        this.onGamePack && this.change({
-          pack: this.playerPack,
-          gameSource: null
-        }, !1)
-      }
-      async storePlayerPack(TT) {
-        try {
-          return null === TT ? (await this.host.store.removeItem(xT.b), !0) : await this.host.store.setItem(xT.b, TT)
-        } catch (wT) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", wT), !1
-        }
-      }
-      change(TT, wT) {
-        if (!this.kW) {
-          this.changes++, this.onGamePack = wT, this.state = TT;
-          for (const TT of [...this.listeners.keys()]) this.deliver(TT)
-        }
-      }
-      deliver(TT) {
-        if (!this.kW && this.listeners.has(TT) && this.listeners.get(TT) !== this.state) {
-          this.listeners.set(TT, this.state);
-          try {
-            TT(this.state)
-          } catch (wT) {
-            this.host.warn("a texture pack listener threw", wT)
-          }
-        }
-      }
-    }
-    async function FT(TT, wT, NT) {
-      const dT = (0, GT.d)(await NT.fetchPack(wT));
-      if (null !== dT) return {
-        pack: dT,
-        key: wT
-      };
-      const yT = await NT.packKey(TT);
-      if (null === yT) return null;
-      const rT = (0, GT.d)(await NT.fetchPack(yT));
-      if (null === rT) throw new Error(`no texture pack at ${yT}`);
-      return {
-        pack: rT,
-        key: yT
-      }
-    }
+    gp(38435);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(1521),
+      Dp = gp(1607),
+      ap = gp(1954),
+      Bp = gp(4537),
+      Ip = gp(1875),
+      lp = gp(4208),
+      bp = gp(4876),
+      jp = gp(3176),
+      qp = gp(1620);
 
-    function RT(TT) {
-      return null === TT || TT.metaData.id === yT.d
-    }
-
-    function ST(TT) {
-      const wT = (0, GT.d)(TT);
-      return RT(wT) ? null : wT
-    }
-    async function AT(TT) {
-      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rT.e;
-      if (null === TT.pack) return null;
-      const {
-        packAssets: dT
-      } = await Promise.all([NT.e(280), NT.e(59)]).then((() => NT(64965)));
-      return dT(TT, wT)
-    }
-
-    function DT(TT) {
-      const wT = (0, xT.r)();
-      return null === wT ? () => {} : (wT.onmessage = wT => {
-        TT.readPlayerPack((0, YT.d)(wT.data))
-      }, () => {
-        wT.close()
+    function Cp(pp) {
+      let {
+        endsAt: op,
+        className: gp,
+        children: Zp
+      } = pp;
+      return (0, qp.jsxs)(Dp.b, {
+        level: 2,
+        as: "span",
+        className: zp()("NewPlayerDealClock", gp),
+        children: [(0, qp.jsx)(Ip.e, {
+          name: "hourglass"
+        }), (0, qp.jsx)(Bp.f, {
+          toTime: op
+        }), Zp]
       })
     }
-  }
+
+    function ip(pp) {
+      let {
+        offered: op,
+        needsLogin: gp,
+        busy: Zp,
+        highlight: Tp,
+        lit: Bp,
+        onBuy: Ip
+      } = pp;
+      const {
+        t: Cp
+      } = (0, Op.D)(), {
+        pack: ip
+      } = op, Up = (0, bp.h)(op.package), rp = Cp("newPlayerDeal:split", {
+        usual: ip.usualGems.toLocaleString(),
+        bonus: (ip.gems - ip.usualGems).toLocaleString()
+      });
+      return (0, qp.jsxs)(Dp.b, {
+        level: 2,
+        className: zp()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: Tp
+        }),
+        children: [(0, qp.jsxs)("div", {
+          className: "NewPlayerDealPackArt",
+          children: [Bp && (0, qp.jsxs)("span", {
+            className: "NewPlayerDealPackLight",
+            "aria-hidden": !0,
+            children: [(0, qp.jsx)("span", {
+              className: "NewPlayerDealPackRays"
+            }), (0, qp.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, qp.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            }), (0, qp.jsx)("i", {
+              className: "NewPlayerDealPackSparkle"
+            })]
+          }), (0, qp.jsx)("img", {
+            src: jp.c[op.tier],
+            alt: "",
+            draggable: !1
+          }), (0, qp.jsx)(Dp.b, {
+            level: 3,
+            as: "span",
+            className: "NewPlayerDealTag",
+            children: Cp("newPlayerDeal:tag")
+          })]
+        }), (0, qp.jsxs)("div", {
+          className: "NewPlayerDealPackText",
+          children: [(0, qp.jsx)(lp.b, {
+            className: "NewPlayerDealPackAmount",
+            amount: ip.gems
+          }), Bp && (0, qp.jsx)(Dp.b, {
+            level: 2,
+            as: "span",
+            className: "NewPlayerDealSplit",
+            children: rp
+          }), !Bp && (0, qp.jsx)("span", {
+            className: "NewPlayerDealSplit",
+            children: rp
+          })]
+        }), (0, qp.jsx)(ap.m, {
+          className: "NewPlayerDealBuy",
+          loading: Zp,
+          onClick: Ip,
+          ariaLabel: Cp("newPlayerDeal:buyLabel", {
+            amount: ip.gems.toLocaleString(),
+            price: Up
+          }),
+          children: Cp(gp ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: Up
+          })
+        })]
+      })
+    }
+
+    function Up(pp) {
+      let {
+        view: op,
+        needsLogin: gp,
+        busy: Tp,
+        highlight: ap,
+        lit: Bp = !1,
+        limitBelow: Ip = !0,
+        onBuy: lp
+      } = pp;
+      const {
+        t: bp
+      } = (0, Op.D)();
+      return (0, qp.jsxs)("div", {
+        className: zp()("NewPlayerDealPacks", op.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [op.packs.map(((pp, op) => (0, qp.jsxs)(Zp.Fragment, {
+          children: [op > 0 && (0, qp.jsx)("div", {
+            className: "NewPlayerDealDivider",
+            "aria-hidden": !0,
+            children: (0, qp.jsx)("i", {})
+          }), (0, qp.jsx)(ip, {
+            offered: pp,
+            needsLogin: gp,
+            busy: Tp,
+            highlight: ap === pp.pack.packageId,
+            lit: Bp,
+            onBuy: () => {
+              lp(pp)
+            }
+          })]
+        }, pp.pack.packageId))), Ip && (0, qp.jsx)("div", {
+          className: "NewPlayerDealUnder",
+          children: (0, qp.jsx)(Dp.b, {
+            level: 2,
+            as: "span",
+            className: "NewPlayerDealLimit",
+            children: bp("newPlayerDeal:limit")
+          })
+        })]
+      })
+    }
+  },
+  38439: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Rp,
+      e: () => Ap
+    });
+    gp(38435);
+    var Zp = gp(4596),
+      Tp = gp(1981),
+      zp = gp(4585),
+      Op = gp(4636),
+      Dp = gp(4681),
+      ap = gp(4615),
+      Bp = gp(1521),
+      Ip = gp(1840),
+      lp = gp(1437),
+      bp = gp(1954),
+      jp = gp(1875),
+      qp = gp(4208),
+      Cp = gp(4544),
+      ip = gp(4652),
+      Up = gp(4515),
+      rp = gp(4521),
+      dp = gp(4524),
+      Vp = gp(1620);
+    const vp = new Dp.e(ap.getBillingClient, ap.addPurchaseRecordListener);
+
+    function Sp(pp, op) {
+      return (null === pp || !(0, Up.r)(pp)) && ((0, Tp.reportAnalyticsClick)({
+        id: "store.purchase_done",
+        value: `self:${op.pack.packageId}`
+      }), null !== pp && (0, Up.y)(pp), (0, ip.u)() || Rp(op.pack.gems), !0)
+    }
+
+    function Rp(pp) {
+      Ip.NotificationProvider.showCustomPopup({
+        body: op => (0, Vp.jsx)(Fp, {
+          gems: pp,
+          close: op
+        }),
+        middleScreenPopupClassName: "NewPlayerDealAddedPopup",
+        disableExitButton: !0
+      })
+    }
+
+    function Fp(pp) {
+      let {
+        gems: op,
+        close: gp
+      } = pp;
+      const {
+        t: Zp
+      } = (0, Bp.D)();
+      return (0, Vp.jsxs)("div", {
+        className: "NewPlayerDealAdded",
+        children: [(0, Vp.jsxs)("div", {
+          className: "NewPlayerDealAddedHead",
+          children: [(0, Vp.jsx)(jp.e, {
+            name: "circle-check"
+          }), (0, Vp.jsx)(qp.b, {
+            amount: op
+          }), (0, Vp.jsx)("span", {
+            children: Zp("newPlayerDeal:added")
+          })]
+        }), (0, Vp.jsx)(bp.m, {
+          className: "NewPlayerDealAddedOk",
+          onClick: gp,
+          children: Zp("general:ok")
+        })]
+      })
+    }
+
+    function Ap(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+      const {
+        userContext: gp
+      } = (0, lp.d)(), Tp = (pp, gp) => {
+        op(), (0, zp.d)(pp, gp, {
+          newPlayerDeal: !0
+        })
+      }, {
+        purchaseUnderWay: Dp,
+        notice: Bp,
+        buy: Ip
+      } = (0, Op.e)(Tp), bp = (0, ap.usePageBillingEligible)(gp), jp = (0, rp.k)(), qp = null === jp ? !bp : jp.guest && !gp.isLoggedIn();
+      return {
+        purchaseUnderWay: Dp,
+        notice: Bp,
+        needsLogin: qp,
+        buyPack: function(op, zp) {
+          (0, Up.H)("new_player_deal.buy", (0, dp.e)(op.arm, pp, zp.pack.packageId)), null === jp ? Ip(function(pp) {
+            return {
+              sku: pp.pack.packageId,
+              tier: pp.tier,
+              amount: pp.pack.gems,
+              bonusPercent: 0,
+              package: pp.package
+            }
+          }(zp), null, "newPlayerDeal", {
+            followPending: !1
+          }).then((pp => {
+            ! function(pp, op, gp) {
+              const Tp = (0, Up.c)(op);
+              switch (pp.kind) {
+                case "completed":
+                  Sp(Tp, gp);
+                  break;
+                case "pending":
+                case "blocked":
+                  vp.followForPage(pp.intentId, (() => {
+                    Cp.premiumCurrencyWalletStore.refresh(), Sp(Tp, gp)
+                  }));
+                  break;
+                case "unknownPackage":
+                  (0, Up.P)(op, null);
+                  break;
+                case "failed":
+                  pp.errorKey === Zp.d.newPlayerDealUnavailable && (0, Up.P)(op, null)
+              }
+            }(pp, gp, zp)
+          })) : qp ? Tp(zp.pack.packageId, null) : Sp((0, Up.c)(gp), zp) && (0, ip.u)() && (0, ip.D)({
+            amount: zp.pack.gems,
+            bonus: 0,
+            bonusTrack: null,
+            tier: zp.tier,
+            key: null,
+            heldInWallet: 0
+          })
+        }
+      }
+    }
+  },
+  38435: () => {}
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

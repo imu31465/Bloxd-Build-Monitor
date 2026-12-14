@@ -1,23 +1,23 @@
 export const id = 86;
 export const ids = [86];
 export const modules = {
-  40767: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      InGameUi: () => yT.d,
-      JoinWaitPrewarm: () => rT.d,
-      LobbyLeaderboard: () => xT.b,
-      loadCharacterCustomisationUI: () => dT.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => dT.loadCharacterPreview,
-      loadGameAheadOfCode: () => dT.loadGameAheadOfCode,
-      matchmakeAndPlay: () => dT.matchmakeAndPlay,
-      matchmakeForAhead: () => dT.matchmakeForAhead,
-      setUpGame: () => dT.setUpGame
+  41793: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      InGameUi: () => Tp.d,
+      JoinWaitPrewarm: () => zp.d,
+      LobbyLeaderboard: () => Op.b,
+      loadCharacterCustomisationUI: () => Zp.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => Zp.loadCharacterPreview,
+      loadGameAheadOfCode: () => Zp.loadGameAheadOfCode,
+      matchmakeAndPlay: () => Zp.matchmakeAndPlay,
+      matchmakeForAhead: () => Zp.matchmakeForAhead,
+      setUpGame: () => Zp.setUpGame
     });
-    var dT = NT(40199),
-      yT = NT(40255),
-      rT = NT(40765),
-      xT = NT(40760)
+    var Zp = gp(41224),
+      Tp = gp(41281),
+      zp = gp(41789),
+      Op = gp(41776)
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

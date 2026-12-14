@@ -1,565 +1,565 @@
 export const id = 72;
 export const ids = [72];
 export const modules = {
-  40936: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      recoverReplayTails: () => jT
+  41926: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      recoverReplayTails: () => Wp
     });
-    var dT = NT(40826),
-      yT = NT(46),
-      rT = NT(40809),
-      xT = NT(40784),
-      YT = NT(40824),
-      GT = NT(1444);
-    const oT = 35e3;
-    async function VT(TT, wT, NT) {
-      const dT = {
-          token: TT.token,
-          sequence: wT
+    var Zp = gp(41837),
+      Tp = gp(33),
+      zp = gp(41820),
+      Op = gp(41799),
+      Dp = gp(41833),
+      ap = gp(1549);
+    const Bp = 35e3;
+    async function Ip(pp, op, gp) {
+      const Zp = {
+          token: pp.token,
+          sequence: op
         },
-        yT = (0, GT.t)(oT),
-        rT = void 0 === NT ? yT : (0, GT.j)([NT, yT]);
-      let xT = !1;
+        Tp = (0, ap.u)(Bp),
+        zp = void 0 === gp ? Tp : (0, ap.o)([gp, Tp]);
+      let Op = !1;
       try {
-        const wT = await fetch(TT.releaseUrl, {
+        const op = await fetch(pp.releaseUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: JSON.stringify(dT),
-          signal: rT
+          body: JSON.stringify(Zp),
+          signal: zp
         });
-        if (503 === wT.status) {
+        if (503 === op.status) {
           const {
-            reason: TT
-          } = await wT.json();
-          xT = "release_retrying" === TT || "shutting_down" === TT
+            reason: pp
+          } = await op.json();
+          Op = "release_retrying" === pp || "shutting_down" === pp
         }
-        if (!wT.ok) throw new Error(`HTTP ${wT.status}`);
-        const NT = await wT.json();
-        return "stored" === NT.outcome ? NT.stored : null
-      } catch (YT) {
-        if (rT.aborted || xT) throw YT;
-        return console.warn(`Session replay couldn't ask the part joiner about video segment ${wT}; uploading it from the journal.`, YT), null
+        if (!op.ok) throw new Error(`HTTP ${op.status}`);
+        const gp = await op.json();
+        return "stored" === gp.outcome ? gp.stored : null
+      } catch (Dp) {
+        if (zp.aborted || Op) throw Dp;
+        return console.warn(`Session replay couldn't ask the part joiner about video segment ${op}; uploading it from the journal.`, Dp), null
       }
     }
-    var hT = NT(40843),
-      mT = NT(40896),
-      WT = NT(6783),
-      BT = NT(40933);
-    var FT = NT(40852);
-    async function RT(TT, wT, NT) {
-      if (!TT.mayStartUpload()) return "retryLater";
+    var lp = gp(41851),
+      bp = gp(41894),
+      jp = gp(6937),
+      qp = gp(41917);
+    var Cp = gp(41854);
+    async function ip(pp, op, gp) {
+      if (!pp.mayStartUpload()) return "retryLater";
       const {
-        kind: dT,
-        sequence: yT,
-        contentType: rT
-      } = NT;
-      let xT;
+        kind: Zp,
+        sequence: Tp,
+        contentType: zp
+      } = gp;
+      let Op;
       try {
-        xT = await NT.bytes()
-      } catch (YT) {
-        return console.warn(`Session replay couldn't mux late ${dT} segment ${yT}; skipping it.`, YT), "refused"
+        Op = await gp.bytes()
+      } catch (Dp) {
+        return console.warn(`Session replay couldn't mux late ${Zp} segment ${Tp}; skipping it.`, Dp), "refused"
       }
       try {
-        const NT = TT.transportFor(wT),
-          YT = await NT.requestPutUrl({
-            uploadToken: wT.uploadToken,
-            kind: dT,
-            sequence: yT,
-            contentType: rT,
-            byteLength: xT.byteLength,
+        const gp = pp.transportFor(op),
+          Dp = await gp.requestPutUrl({
+            uploadToken: op.uploadToken,
+            kind: Zp,
+            sequence: Tp,
+            contentType: zp,
+            byteLength: Op.byteLength,
             late: !0
           });
-        return "rejected" in YT ? (console.warn(`Session replay late ${dT} segment ${yT} refused: ${YT.reason}`), YT.retryable ? "retryLater" : "refused") : (await NT.put(YT.uploadUrl, xT, rT, YT.ifNoneMatch), "uploaded")
-      } catch (YT) {
-        return console.warn(`Session replay late ${dT} segment ${yT} upload failed; trying again later.`, YT), "retryLater"
+        return "rejected" in Dp ? (console.warn(`Session replay late ${Zp} segment ${Tp} refused: ${Dp.reason}`), Dp.retryable ? "retryLater" : "refused") : (await gp.put(Dp.uploadUrl, Op, zp, Dp.ifNoneMatch), "uploaded")
+      } catch (Dp) {
+        return console.warn(`Session replay late ${Zp} segment ${Tp} upload failed; trying again later.`, Dp), "retryLater"
       }
     }
-    async function ST(TT, wT, NT) {
-      var dT;
-      const yT = TT.nowMs(),
-        rT = (null !== (dT = NT.domSegments) && void 0 !== dT ? dT : []).filter((TT => TT.endMs <= yT));
-      for (const xT of [...NT.videoSegments, ...NT.telemetrySegments, ...rT]) NT.endedAtMs = Math.max(NT.endedAtMs, xT.endMs);
-      for (const xT of (0, FT.e)({
-          uploadToken: wT.uploadToken,
-          manifest: NT,
+    async function Up(pp, op, gp) {
+      var Zp;
+      const Tp = pp.nowMs(),
+        zp = (null !== (Zp = gp.domSegments) && void 0 !== Zp ? Zp : []).filter((pp => pp.endMs <= Tp));
+      for (const Op of [...gp.videoSegments, ...gp.telemetrySegments, ...zp]) gp.endedAtMs = Math.max(gp.endedAtMs, Op.endMs);
+      for (const Op of (0, Cp.c)({
+          uploadToken: op.uploadToken,
+          manifest: gp,
           creatorGrants: [],
           late: !0
         })) {
-        const NT = await TT.postManifest(wT, xT);
-        if ("uploaded" !== NT) return NT
+        const gp = await pp.postManifest(op, Op);
+        if ("uploaded" !== gp) return gp
       }
       return "uploaded"
     }
-    var AT = NT(40944),
-      DT = NT(40956),
-      MT = NT(41014),
-      uT = NT(41040),
-      fT = NT(41021);
-    class kT {
-      constructor(TT, wT, NT, dT, yT) {
-        this.frameDurationS = NT, this.onFragment = yT, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = wT, this.lastTimestampUs = wT;
-        const rT = TT => {
-          this.boxes.push(TT)
+    var rp = gp(41930),
+      dp = gp(41947),
+      Vp = gp(42015),
+      vp = gp(42044),
+      Sp = gp(42027);
+    class Rp {
+      constructor(pp, op, gp, Zp, Tp) {
+        this.frameDurationS = gp, this.onFragment = Tp, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = op, this.lastTimestampUs = op;
+        const zp = pp => {
+          this.boxes.push(pp)
         };
-        this.output = new AT.b({
-          format: new DT.k({
+        this.output = new rp.b({
+          format: new dp.j({
             fastStart: "fragmented",
-            minimumFragmentDuration: dT,
-            onFtyp: rT,
-            onMoov: rT,
-            onMoof: rT,
-            onMdat: TT => {
-              rT(TT), this.fragmentDone()
+            minimumFragmentDuration: Zp,
+            onFtyp: zp,
+            onMoov: zp,
+            onMoof: zp,
+            onMdat: pp => {
+              zp(pp), this.fragmentDone()
             }
           }),
-          target: new MT.h
-        }), this.source = new uT.k(TT), this.output.addVideoTrack(this.source), this.pending = this.output.start()
+          target: new Vp.f
+        }), this.source = new vp.k(pp), this.output.addVideoTrack(this.source), this.pending = this.output.start()
       }
       get durationUs() {
         return this.lastTimestampUs - this.firstTimestampUs
       }
-      add(TT, wT) {
-        const NT = new Uint8Array(TT.byteLength);
-        TT.copyTo(NT), this.addData(NT, TT.type, TT.timestamp, wT)
+      add(pp, op) {
+        const gp = new Uint8Array(pp.byteLength);
+        pp.copyTo(gp), this.addData(gp, pp.type, pp.timestamp, op)
       }
-      addData(TT, wT, NT, dT) {
-        const yT = new fT.e(TT, wT, (NT - this.firstTimestampUs) / 1e6, this.frameDurationS),
-          rT = 0 === this.chunkCount++;
-        this.lastTimestampUs = Math.max(this.lastTimestampUs, NT), this.pending = this.pending.then((() => (this.addingTimestampUs = NT, this.source.add(yT, rT ? {
-          decoderConfig: dT
+      addData(pp, op, gp, Zp) {
+        const Tp = new Sp.b(pp, op, (gp - this.firstTimestampUs) / 1e6, this.frameDurationS),
+          zp = 0 === this.chunkCount++;
+        this.lastTimestampUs = Math.max(this.lastTimestampUs, gp), this.pending = this.pending.then((() => (this.addingTimestampUs = gp, this.source.add(Tp, zp ? {
+          decoderConfig: Zp
         } : void 0))))
       }
       async finish() {
         await this.pending, this.addingTimestampUs = null, await this.output.finalize()
       }
       fragmentDone() {
-        var TT;
-        const wT = XT(this.boxes);
+        var pp;
+        const op = Fp(this.boxes);
         this.boxes = [], this.onFragment({
-          bytes: wT,
-          endUs: null !== (TT = this.addingTimestampUs) && void 0 !== TT ? TT : this.lastTimestampUs + 1e6 * this.frameDurationS
+          bytes: op,
+          endUs: null !== (pp = this.addingTimestampUs) && void 0 !== pp ? pp : this.lastTimestampUs + 1e6 * this.frameDurationS
         })
       }
     }
 
-    function XT(TT) {
-      const wT = new Uint8Array(TT.reduce(((TT, wT) => TT + wT.byteLength), 0));
-      let NT = 0;
-      for (const dT of TT) wT.set(dT, NT), NT += dT.byteLength;
-      return wT
+    function Fp(pp) {
+      const op = new Uint8Array(pp.reduce(((pp, op) => pp + op.byteLength), 0));
+      let gp = 0;
+      for (const Zp of pp) op.set(Zp, gp), gp += Zp.byteLength;
+      return op
     }
-    NT(40817);
+    gp(41825);
 
-    function UT(TT, wT, NT, dT) {
-      const yT = TT / 1e3 + NT;
+    function Ap(pp, op, gp, Zp) {
+      const Tp = pp / 1e3 + gp;
       return {
-        startMs: yT,
-        endMs: yT + wT / 1e3 + 1e3 / dT
+        startMs: Tp,
+        endMs: Tp + op / 1e3 + 1e3 / Zp
       }
     }
-    const lT = 2,
-      bT = 18e5;
+    const yp = 2,
+      sp = 18e5;
 
-    function gT(TT, wT) {
-      const NT = wT[wT.length - 1].timestampUs - TT.firstTimestampUs,
+    function Jp(pp, op) {
+      const gp = op[op.length - 1].timestampUs - pp.firstTimestampUs,
         {
-          startMs: dT,
-          endMs: yT
-        } = UT(TT.firstTimestampUs, NT, TT.epochOffsetMs, TT.fps);
+          startMs: Zp,
+          endMs: Tp
+        } = Ap(pp.firstTimestampUs, gp, pp.epochOffsetMs, pp.fps);
       return {
-        startMs: Math.round(dT),
-        endMs: Math.round(yT),
-        width: TT.width,
-        height: TT.height,
-        codec: TT.codec
+        startMs: Math.round(Zp),
+        endMs: Math.round(Tp),
+        width: pp.width,
+        height: pp.height,
+        codec: pp.codec
       }
     }
-    async function eT(TT, wT) {
-      const NT = [],
-        dT = new kT(TT.containerCodec, TT.firstTimestampUs, 1 / TT.fps, lT, (TT => {
+    async function Lp(pp, op) {
+      const gp = [],
+        Zp = new Rp(pp.containerCodec, pp.firstTimestampUs, 1 / pp.fps, yp, (pp => {
           let {
-            bytes: wT
-          } = TT;
-          NT.push(wT)
+            bytes: op
+          } = pp;
+          gp.push(op)
         }));
-      for (const yT of wT) dT.addData(yT.data, yT.key ? "key" : "delta", yT.timestampUs, TT.decoderConfig);
-      return await dT.finish(), XT(NT).buffer
+      for (const Tp of op) Zp.addData(Tp.data, Tp.key ? "key" : "delta", Tp.timestampUs, pp.decoderConfig);
+      return await Zp.finish(), Fp(gp).buffer
     }
 
-    function LT(TT, wT, NT) {
-      var dT;
-      const yT = null === (dT = TT.videoProgress) || void 0 === dT ? void 0 : dT.find((TT => TT.segmentId === wT));
-      return void 0 !== yT && (null === NT || yT.partsLanded > NT.partsLanded) ? yT : NT
+    function kp(pp, op, gp) {
+      var Zp;
+      const Tp = null === (Zp = pp.videoProgress) || void 0 === Zp ? void 0 : Zp.find((pp => pp.segmentId === op));
+      return void 0 !== Tp && (null === gp || Tp.partsLanded > gp.partsLanded) ? Tp : gp
     }
-    const ET = 6e5;
-    async function iT(TT, wT) {
-      const NT = {
-        recordingId: wT.recordingId,
+    const Mp = 6e5;
+    async function np(pp, op) {
+      const gp = {
+        recordingId: op.recordingId,
         outcome: "nothing",
         videoSegments: 0,
         telemetrySegments: 0,
         domSegments: 0,
         timelineEvents: 0
       };
-      if (TT.nowMs() > TT.lateUploadUntilMs(wT) - ET) return {
-        ...NT,
+      if (pp.nowMs() > pp.lateUploadUntilMs(op) - Mp) return {
+        ...gp,
         outcome: "expired"
       };
-      const dT = new Set;
-      let yT;
+      const Zp = new Set;
+      let Tp;
       try {
-        yT = await async function(TT, wT, NT, dT) {
+        Tp = await async function(pp, op, gp, Zp) {
           const {
-            partJoiner: yT
-          } = wT;
-          if (void 0 === yT) return NT;
-          const rT = TT.nowMs() > wT.manifest.endedAtMs + bT,
-            xT = new Map;
+            partJoiner: Tp
+          } = op;
+          if (void 0 === Tp) return gp;
+          const zp = pp.nowMs() > op.manifest.endedAtMs + sp,
+            Op = new Map;
           for (const {
-              header: GT,
-              sequence: oT,
-              progress: VT
+              header: ap,
+              sequence: Bp,
+              progress: Ip
             }
-            of NT.video)
-            if (null !== oT && null === LT(wT, GT.segmentId, VT)) {
-              let wT;
+            of gp.video)
+            if (null !== Bp && null === kp(op, ap.segmentId, Ip)) {
+              let op;
               try {
-                wT = await TT.releaseJoined(yT, oT)
-              } catch (YT) {
-                if (!rT) {
-                  dT.add(GT.segmentId);
+                op = await pp.releaseJoined(Tp, Bp)
+              } catch (Dp) {
+                if (!zp) {
+                  Zp.add(ap.segmentId);
                   continue
                 }
-                console.warn(`Session replay's part joiner didn't answer about video segment ${oT} in time; uploading it from the journal.`, YT), wT = null
+                console.warn(`Session replay's part joiner didn't answer about video segment ${Bp} in time; uploading it from the journal.`, Dp), op = null
               }
-              null !== wT && xT.set(GT.segmentId, wT)
+              null !== op && Op.set(ap.segmentId, op)
             } return {
-            ...NT,
-            joined: xT
+            ...gp,
+            joined: Op
           }
-        }(TT, wT, await TT.store.read(wT), dT)
-      } catch (uT) {
-        return console.warn(`Session replay couldn't read what an earlier page load left of ${wT.recordingId}; trying again later.`, uT), {
-          ...NT,
+        }(pp, op, await pp.store.read(op), Zp)
+      } catch (vp) {
+        return console.warn(`Session replay couldn't read what an earlier page load left of ${op.recordingId}; trying again later.`, vp), {
+          ...gp,
           outcome: "retryLater"
         }
       }
-      const rT = [],
-        xT = {
-          ...wT.manifest,
+      const zp = [],
+        Op = {
+          ...op.manifest,
           videoSegments: [],
           telemetrySegments: [],
-          ...yT.dom.length + yT.domTails.length > 0 ? {
-            domSegments: rT
+          ...Tp.dom.length + Tp.domTails.length > 0 ? {
+            domSegments: zp
           } : {}
         },
-        YT = () => xT.videoSegments.length + xT.telemetrySegments.length + rT.length > 0,
-        GT = function(TT, wT) {
-          let NT = TT.video.reduce(((TT, wT) => {
+        Dp = () => Op.videoSegments.length + Op.telemetrySegments.length + zp.length > 0,
+        ap = function(pp, op) {
+          let gp = pp.video.reduce(((pp, op) => {
             let {
-              sequence: NT
-            } = wT;
-            return null === NT ? TT : Math.max(TT, NT + 1)
-          }), wT.nextVideoSequence);
+              sequence: gp
+            } = op;
+            return null === gp ? pp : Math.max(pp, gp + 1)
+          }), op.nextVideoSequence);
           return {
-            segments: [...TT.video].sort(((TT, wT) => TT.header.segmentId - wT.header.segmentId)).map((dT => {
-              var yT, rT, xT;
+            segments: [...pp.video].sort(((pp, op) => pp.header.segmentId - op.header.segmentId)).map((Zp => {
+              var Tp, zp, Op;
               let {
-                header: YT,
-                sequence: GT,
-                progress: oT,
-                chunks: VT
-              } = dT;
-              const hT = LT(wT, YT.segmentId, oT),
-                mT = null === (yT = TT.joined) || void 0 === yT ? void 0 : yT.get(YT.segmentId),
-                WT = null !== GT && void 0 !== mT ? {
-                  sequence: GT,
-                  ...mT.meta
-                } : null !== GT && null !== hT ? {
-                  sequence: GT,
-                  ...hT.meta,
-                  startMs: Math.round(hT.meta.startMs),
-                  endMs: Math.round(hT.meta.endMs),
-                  parts: hT.partsLanded
+                header: Dp,
+                sequence: ap,
+                progress: Bp,
+                chunks: Ip
+              } = Zp;
+              const lp = kp(op, Dp.segmentId, Bp),
+                bp = null === (Tp = pp.joined) || void 0 === Tp ? void 0 : Tp.get(Dp.segmentId),
+                jp = null !== ap && void 0 !== bp ? {
+                  sequence: ap,
+                  ...bp.meta
+                } : null !== ap && null !== lp ? {
+                  sequence: ap,
+                  ...lp.meta,
+                  startMs: Math.round(lp.meta.startMs),
+                  endMs: Math.round(lp.meta.endMs),
+                  parts: lp.partsLanded
                 } : null,
-                BT = null !== (rT = null !== (xT = null === mT || void 0 === mT ? void 0 : mT.completeUntilUs) && void 0 !== xT ? xT : null === hT || void 0 === hT ? void 0 : hT.completeUntilUs) && void 0 !== rT ? rT : null,
-                FT = function(TT) {
-                  const wT = [...TT].sort(((TT, wT) => TT.index - wT.index)),
-                    NT = [];
-                  for (const dT of wT) {
-                    if (0 === NT.length ? !dT.key : dT.index !== NT[0].index + NT.length) break;
-                    NT.push(dT)
+                qp = null !== (zp = null !== (Op = null === bp || void 0 === bp ? void 0 : bp.completeUntilUs) && void 0 !== Op ? Op : null === lp || void 0 === lp ? void 0 : lp.completeUntilUs) && void 0 !== zp ? zp : null,
+                Cp = function(pp) {
+                  const op = [...pp].sort(((pp, op) => pp.index - op.index)),
+                    gp = [];
+                  for (const Zp of op) {
+                    if (0 === gp.length ? !Zp.key : Zp.index !== gp[0].index + gp.length) break;
+                    gp.push(Zp)
                   }
-                  return NT
-                }(null === BT ? VT : VT.filter((TT => TT.timestampUs >= BT))),
-                RT = 0 === FT.length ? null : {
-                  sequence: NT++,
+                  return gp
+                }(null === qp ? Ip : Ip.filter((pp => pp.timestampUs >= qp))),
+                ip = 0 === Cp.length ? null : {
+                  sequence: gp++,
                   header: {
-                    ...YT,
-                    firstTimestampUs: FT[0].timestampUs
+                    ...Dp,
+                    firstTimestampUs: Cp[0].timestampUs
                   },
-                  chunks: FT
+                  chunks: Cp
                 };
               return {
-                segmentId: YT.segmentId,
-                landed: WT,
-                tail: RT
+                segmentId: Dp.segmentId,
+                landed: jp,
+                tail: ip
               }
             })),
-            nextSequence: NT
+            nextSequence: gp
           }
-        }(yT, wT),
-        oT = function(TT, wT) {
-          var NT;
-          let dT = TT.dom.reduce(((TT, wT) => {
+        }(Tp, op),
+        Bp = function(pp, op) {
+          var gp;
+          let Zp = pp.dom.reduce(((pp, op) => {
             let {
-              sequence: NT
-            } = wT;
-            return Math.max(TT, NT + 1)
-          }), null !== (NT = wT.nextDomSequence) && void 0 !== NT ? NT : 0);
-          const yT = [...TT.domTails].sort(((TT, wT) => TT.chunkIndex - wT.chunkIndex || TT.fromChar - wT.fromChar)),
-            rT = [];
-          for (const xT of yT) {
-            const TT = rT[rT.length - 1],
-              wT = (null === TT || void 0 === TT ? void 0 : TT.chunkIndex) === xT.chunkIndex;
-            xT.fromChar === (wT ? TT.text.length : 0) && (wT ? (TT.text += xT.text, TT.last = xT) : rT.push({
-              chunkIndex: xT.chunkIndex,
-              sequence: dT++,
-              text: xT.text,
-              last: xT
+              sequence: gp
+            } = op;
+            return Math.max(pp, gp + 1)
+          }), null !== (gp = op.nextDomSequence) && void 0 !== gp ? gp : 0);
+          const Tp = [...pp.domTails].sort(((pp, op) => pp.chunkIndex - op.chunkIndex || pp.fromChar - op.fromChar)),
+            zp = [];
+          for (const Op of Tp) {
+            const pp = zp[zp.length - 1],
+              op = (null === pp || void 0 === pp ? void 0 : pp.chunkIndex) === Op.chunkIndex;
+            Op.fromChar === (op ? pp.text.length : 0) && (op ? (pp.text += Op.text, pp.last = Op) : zp.push({
+              chunkIndex: Op.chunkIndex,
+              sequence: Zp++,
+              text: Op.text,
+              last: Op
             }))
           }
           return {
-            tails: rT,
-            nextSequence: dT
+            tails: zp,
+            nextSequence: Zp
           }
-        }(yT, wT),
-        VT = {
+        }(Tp, op),
+        Ip = {
           videoSegmentIds: [],
           telemetrySequences: [],
           domSequences: [],
           domTailChunks: [],
           timelineUuids: []
         };
-      let hT = !1;
-      const mT = async () => {
-        if (0 !== VT.timelineUuids.length) try {
-          await TT.store.forgetSent(wT, {
+      let lp = !1;
+      const bp = async () => {
+        if (0 !== Ip.timelineUuids.length) try {
+          await pp.store.forgetSent(op, {
             videoSegmentIds: [],
             telemetrySequences: [],
             domSequences: [],
             domTailChunks: [],
             timelineUuids: [],
-            timelineUuids: VT.timelineUuids
+            timelineUuids: Ip.timelineUuids
           })
-        } catch (uT) {
-          console.warn(`Session replay couldn't drop the timeline events it sent of ${wT.recordingId} from its journal.`, uT)
+        } catch (vp) {
+          console.warn(`Session replay couldn't drop the timeline events it sent of ${op.recordingId} from its journal.`, vp)
         }
-      }, WT = async yT => {
-        let rT = !1;
-        if (YT()) {
-          const YT = await ST(TT, wT, xT);
-          if ("retryLater" === yT && "uploaded" === YT) {
-            rT = !0;
+      }, jp = async Tp => {
+        let zp = !1;
+        if (Dp()) {
+          const Dp = await Up(pp, op, Op);
+          if ("retryLater" === Tp && "uploaded" === Dp) {
+            zp = !0;
             try {
-              var hT;
-              const NT = oT.tails.find((TT => {
+              var lp;
+              const gp = Bp.tails.find((pp => {
                   let {
-                    chunkIndex: wT
-                  } = TT;
-                  return !VT.domTailChunks.includes(wT)
+                    chunkIndex: op
+                  } = pp;
+                  return !Ip.domTailChunks.includes(op)
                 })),
-                dT = null !== (hT = null === NT || void 0 === NT ? void 0 : NT.sequence) && void 0 !== hT ? hT : oT.nextSequence;
-              await TT.store.forgetSent({
-                ...wT,
-                nextVideoSequence: GT.nextSequence,
-                nextDomSequence: dT
-              }, VT)
-            } catch (uT) {
-              console.warn(`Session replay couldn't drop what it sent of ${wT.recordingId} from its journal.`, uT)
+                Zp = null !== (lp = null === gp || void 0 === gp ? void 0 : gp.sequence) && void 0 !== lp ? lp : Bp.nextSequence;
+              await pp.store.forgetSent({
+                ...op,
+                nextVideoSequence: ap.nextSequence,
+                nextDomSequence: Zp
+              }, Ip)
+            } catch (vp) {
+              console.warn(`Session replay couldn't drop what it sent of ${op.recordingId} from its journal.`, vp)
             }
           }
-          if ("refused" === YT && dT.size > 0) return {
-            ...NT,
+          if ("refused" === Dp && Zp.size > 0) return {
+            ...gp,
             outcome: "refused"
           }
         }
-        return "retryLater" !== yT || rT || await mT(), {
-          ...NT,
-          outcome: yT
+        return "retryLater" !== Tp || zp || await bp(), {
+          ...gp,
+          outcome: Tp
         }
       };
       for (const {
-          segmentId: BT,
-          landed: ST,
-          tail: fT
+          segmentId: qp,
+          landed: Up,
+          tail: Sp
         }
-        of GT.segments)
-        if (!dT.has(BT)) {
-          if (null !== ST && xT.videoSegments.push(ST), null !== fT) {
-            const dT = await RT(TT, wT, {
+        of ap.segments)
+        if (!Zp.has(qp)) {
+          if (null !== Up && Op.videoSegments.push(Up), null !== Sp) {
+            const Zp = await ip(pp, op, {
               kind: "video",
-              sequence: fT.sequence,
+              sequence: Sp.sequence,
               contentType: "video/mp4",
-              bytes: () => TT.mux(fT.header, fT.chunks)
+              bytes: () => pp.mux(Sp.header, Sp.chunks)
             });
-            if ("retryLater" === dT) return await WT(dT);
-            "refused" === dT ? hT = !0 : (xT.videoSegments.push({
-              sequence: fT.sequence,
-              ...gT(fT.header, fT.chunks)
-            }), NT.videoSegments++)
+            if ("retryLater" === Zp) return await jp(Zp);
+            "refused" === Zp ? lp = !0 : (Op.videoSegments.push({
+              sequence: Sp.sequence,
+              ...Jp(Sp.header, Sp.chunks)
+            }), gp.videoSegments++)
           }
-          VT.videoSegmentIds.push(BT)
-        } const FT = [...yT.telemetry].sort(((TT, wT) => TT.sequence - wT.sequence));
-      for (const BT of FT) {
-        const dT = BT.landed ? "uploaded" : await RT(TT, wT, {
+          Ip.videoSegmentIds.push(qp)
+        } const Cp = [...Tp.telemetry].sort(((pp, op) => pp.sequence - op.sequence));
+      for (const qp of Cp) {
+        const Zp = qp.landed ? "uploaded" : await ip(pp, op, {
           kind: "telemetry",
-          sequence: BT.sequence,
+          sequence: qp.sequence,
           contentType: "application/octet-stream",
-          bytes: async () => BT.bytes
+          bytes: async () => qp.bytes
         });
-        if ("retryLater" === dT) return await WT(dT);
-        VT.telemetrySequences.push(BT.sequence), "refused" !== dT ? (xT.telemetrySegments.push({
-          sequence: BT.sequence,
-          startMs: Math.round(BT.startMs),
-          endMs: Math.round(BT.endMs)
-        }), NT.telemetrySegments++) : hT = !0
+        if ("retryLater" === Zp) return await jp(Zp);
+        Ip.telemetrySequences.push(qp.sequence), "refused" !== Zp ? (Op.telemetrySegments.push({
+          sequence: qp.sequence,
+          startMs: Math.round(qp.startMs),
+          endMs: Math.round(qp.endMs)
+        }), gp.telemetrySegments++) : lp = !0
       }
-      const AT = [...yT.dom].sort(((TT, wT) => TT.sequence - wT.sequence));
+      const rp = [...Tp.dom].sort(((pp, op) => pp.sequence - op.sequence));
       for (const {
-          sequence: BT,
-          chunk: ST,
-          bytes: fT
+          sequence: qp,
+          chunk: Up,
+          bytes: Sp
         }
-        of AT) {
-        const dT = null === fT ? "uploaded" : await RT(TT, wT, {
+        of rp) {
+        const Zp = null === Sp ? "uploaded" : await ip(pp, op, {
           kind: "dom",
-          sequence: BT,
+          sequence: qp,
           contentType: "application/octet-stream",
-          bytes: async () => fT
+          bytes: async () => Sp
         });
-        if ("retryLater" === dT) return await WT(dT);
-        VT.domSequences.push(BT), rT.push({
-          sequence: BT,
-          ...ST
-        }), "uploaded" === dT && NT.domSegments++
+        if ("retryLater" === Zp) return await jp(Zp);
+        Ip.domSequences.push(qp), zp.push({
+          sequence: qp,
+          ...Up
+        }), "uploaded" === Zp && gp.domSegments++
       }
       for (const {
-          chunkIndex: BT,
-          sequence: ST,
-          text: fT,
-          last: kT
+          chunkIndex: qp,
+          sequence: Up,
+          text: Sp,
+          last: Rp
         }
-        of oT.tails) {
-        let dT;
-        const yT = await RT(TT, wT, {
+        of Bp.tails) {
+        let Zp;
+        const Tp = await ip(pp, op, {
           kind: "dom",
-          sequence: ST,
+          sequence: Up,
           contentType: "application/octet-stream",
-          bytes: async () => (dT = await TT.packDom(fT), dT.bytes.buffer)
+          bytes: async () => (Zp = await pp.packDom(Sp), Zp.bytes.buffer)
         });
-        if ("retryLater" === yT) return await WT(yT);
-        if (VT.domTailChunks.push(BT), "refused" === yT) {
-          hT = !0;
+        if ("retryLater" === Tp) return await jp(Tp);
+        if (Ip.domTailChunks.push(qp), "refused" === Tp) {
+          lp = !0;
           continue
         }
         const {
-          bytes: xT,
-          inflatedBytes: YT
-        } = dT, {
-          startMs: GT,
-          endMs: oT,
-          summary: mT
-        } = kT;
-        rT.push({
-          sequence: ST,
-          startMs: GT,
-          endMs: oT,
-          byteLength: xT.byteLength,
+          bytes: Op,
+          inflatedBytes: Dp
+        } = Zp, {
+          startMs: ap,
+          endMs: Bp,
+          summary: bp
+        } = Rp;
+        zp.push({
+          sequence: Up,
+          startMs: ap,
+          endMs: Bp,
+          byteLength: Op.byteLength,
           summary: {
-            ...mT,
-            size: YT
+            ...bp,
+            size: Dp
           }
-        }), NT.domSegments++
+        }), gp.domSegments++
       }
-      const DT = await async function(TT, wT, NT, dT) {
-        var yT;
-        const rT = null === (yT = wT.endpoints) || void 0 === yT ? void 0 : yT.timeline;
-        let xT = 0;
-        if (void 0 === rT || 0 === NT.timeline.length) return {
+      const dp = await async function(pp, op, gp, Zp) {
+        var Tp;
+        const zp = null === (Tp = op.endpoints) || void 0 === Tp ? void 0 : Tp.timeline;
+        let Op = 0;
+        if (void 0 === zp || 0 === gp.timeline.length) return {
           outcome: "done",
-          sentEvents: xT
+          sentEvents: Op
         };
-        const YT = [...NT.timeline].sort(((TT, wT) => TT.event.timestampMs - wT.event.timestampMs)).map((TT => {
+        const Dp = [...gp.timeline].sort(((pp, op) => pp.event.timestampMs - op.event.timestampMs)).map((pp => {
             let {
-              event: wT
-            } = TT;
-            return wT
+              event: op
+            } = pp;
+            return op
           })),
-          GT = (0, BT.l)(wT.uploadToken, YT, rT, TT.nowMs());
-        for (const [oT, VT] of GT.entries()) {
-          if (!TT.mayStartUpload()) return {
+          ap = (0, qp.j)(op.uploadToken, Dp, zp, pp.nowMs());
+        for (const [Bp, Ip] of ap.entries()) {
+          if (!pp.mayStartUpload()) return {
             outcome: "retryLater",
-            sentEvents: xT
+            sentEvents: Op
           };
-          const wT = await TT.postTimeline(rT.url, {
-            ...VT,
-            sentAtMs: TT.nowMs()
+          const op = await pp.postTimeline(zp.url, {
+            ...Ip,
+            sentAtMs: pp.nowMs()
           });
-          if ("retryLater" === wT) return {
-            outcome: wT,
-            sentEvents: xT
+          if ("retryLater" === op) return {
+            outcome: op,
+            sentEvents: Op
           };
-          if ("refused" === wT) {
+          if ("refused" === op) {
             for (const {
-                uuid: TT
+                uuid: pp
               }
-              of GT.slice(oT).flatMap((TT => TT.events))) dT.timelineUuids.push(TT);
+              of ap.slice(Bp).flatMap((pp => pp.events))) Zp.timelineUuids.push(pp);
             return {
               outcome: "done",
-              sentEvents: xT
+              sentEvents: Op
             }
           }
           for (const {
-              uuid: TT
+              uuid: pp
             }
-            of VT.events) dT.timelineUuids.push(TT);
-          "uploaded" === wT && (xT += VT.events.length)
+            of Ip.events) Zp.timelineUuids.push(pp);
+          "uploaded" === op && (Op += Ip.events.length)
         }
         return {
           outcome: "done",
-          sentEvents: xT
+          sentEvents: Op
         }
-      }(TT, wT, yT, VT);
-      if (NT.timelineEvents = DT.sentEvents, dT.size > 0 || "retryLater" === DT.outcome) return await WT("retryLater");
-      if (!YT()) return hT ? {
-        ...NT,
+      }(pp, op, Tp, Ip);
+      if (gp.timelineEvents = dp.sentEvents, Zp.size > 0 || "retryLater" === dp.outcome) return await jp("retryLater");
+      if (!Dp()) return lp ? {
+        ...gp,
         outcome: "refused"
-      } : DT.sentEvents > 0 ? {
-        ...NT,
+      } : dp.sentEvents > 0 ? {
+        ...gp,
         outcome: "uploaded"
-      } : NT;
-      const MT = await ST(TT, wT, xT);
-      return "retryLater" === MT && await mT(), {
-        ...NT,
-        outcome: MT
+      } : gp;
+      const Vp = await Up(pp, op, Op);
+      return "retryLater" === Vp && await bp(), {
+        ...gp,
+        outcome: Vp
       }
     }
-    var cT = NT(40858),
-      KT = NT(40870);
-    async function jT() {
-      const TT = "undefined" === typeof navigator ? void 0 : navigator.locks;
-      if (!mT.c.supported || void 0 === TT) return;
-      const wT = new mT.c,
-        NT = new cT.b,
-        GT = new rT.d,
-        oT = await async function(TT) {
-          const wT = [];
-          for (const dT of await TT.store.listRecordings()) {
-            let yT = {
-              recordingId: dT.recordingId,
+    var Xp = gp(41859),
+      mp = gp(41867);
+    async function Wp() {
+      const pp = "undefined" === typeof navigator ? void 0 : navigator.locks;
+      if (!bp.d.supported || void 0 === pp) return;
+      const op = new bp.d,
+        gp = new Xp.e,
+        ap = new zp.b,
+        Bp = await async function(pp) {
+          const op = [];
+          for (const Zp of await pp.store.listRecordings()) {
+            let Tp = {
+              recordingId: Zp.recordingId,
               outcome: "live",
               videoSegments: 0,
               telemetrySegments: 0,
@@ -567,137 +567,137 @@ export const modules = {
               timelineEvents: 0
             };
             try {
-              await TT.withLock(dT.recordingId, (async () => {
-                const wT = (await TT.store.listRecordings()).find((TT => {
+              await pp.withLock(Zp.recordingId, (async () => {
+                const op = (await pp.store.listRecordings()).find((pp => {
                   let {
-                    recordingId: wT
-                  } = TT;
-                  return wT === dT.recordingId
+                    recordingId: op
+                  } = pp;
+                  return op === Zp.recordingId
                 }));
-                if (void 0 !== wT) {
+                if (void 0 !== op) {
                   try {
-                    yT = await iT(TT, wT)
-                  } catch (NT) {
-                    console.warn(`Session replay couldn't recover what an earlier page load left of ${dT.recordingId}; forgetting it.`, NT), yT = {
-                      ...yT,
+                    Tp = await np(pp, op)
+                  } catch (gp) {
+                    console.warn(`Session replay couldn't recover what an earlier page load left of ${Zp.recordingId}; forgetting it.`, gp), Tp = {
+                      ...Tp,
                       outcome: "failed"
                     }
                   }
-                  "retryLater" !== yT.outcome && await TT.store.deleteRecording(dT.recordingId)
-                } else yT = {
-                  ...yT,
+                  "retryLater" !== Tp.outcome && await pp.store.deleteRecording(Zp.recordingId)
+                } else Tp = {
+                  ...Tp,
                   outcome: "nothing"
                 }
               }))
-            } catch (NT) {
-              console.warn(`Session replay couldn't forget ${dT.recordingId}'s journal.`, NT)
+            } catch (gp) {
+              console.warn(`Session replay couldn't forget ${Zp.recordingId}'s journal.`, gp)
             }
-            wT.push(yT)
+            op.push(Tp)
           }
-          return wT
+          return op
         }({
-          store: wT,
-          transportFor: TT => {
-            var wT;
-            return new KT.e((null !== (wT = TT.endpoints) && void 0 !== wT ? wT : (0, YT.e)()).segmentUploadUrl, {
-              relay: NT.for(TT)
+          store: op,
+          transportFor: pp => {
+            var op;
+            return new mp.i((null !== (op = pp.endpoints) && void 0 !== op ? op : (0, Dp.d)()).segmentUploadUrl, {
+              relay: gp.for(pp)
             })
           },
-          postManifest: (TT, wT) => {
-            var NT;
-            return (0, hT.e)((null !== (NT = TT.endpoints) && void 0 !== NT ? NT : (0, YT.e)()).manifestUrl, wT)
+          postManifest: (pp, op) => {
+            var gp;
+            return (0, lp.e)((null !== (gp = pp.endpoints) && void 0 !== gp ? gp : (0, Dp.d)()).manifestUrl, op)
           },
-          withLock: async (wT, NT) => {
-            await TT.request((0, WT.y)(wT), {
+          withLock: async (op, gp) => {
+            await pp.request((0, jp.n)(op), {
               ifAvailable: !0
-            }, (async TT => {
-              null !== TT && await NT()
+            }, (async pp => {
+              null !== pp && await gp()
             }))
           },
-          postTimeline: BT.e,
-          mux: eT,
-          packDom: TT => GT.pack(TT).catch((() => (0, xT.c)(TT))),
-          releaseJoined: VT,
+          postTimeline: qp.b,
+          mux: Lp,
+          packDom: pp => ap.pack(pp).catch((() => (0, Op.b)(pp))),
+          releaseJoined: Ip,
           nowMs: Date.now,
-          lateUploadUntilMs: TT => {
-            var wT;
-            return null !== (wT = TT.lateUploadUntilMs) && void 0 !== wT ? wT : TT.expiresAtMs + dT.d
+          lateUploadUntilMs: pp => {
+            var op;
+            return null !== (op = pp.lateUploadUntilMs) && void 0 !== op ? op : pp.expiresAtMs + Zp.f
           },
           mayStartUpload: () => !0
         }).finally((() => {
-          GT.close()
+          ap.close()
         }));
-      for (const dT of oT) "live" !== dT.outcome && console.info(`Session replay: ${dT.outcome} what an earlier page load left of ${dT.recordingId} (${dT.videoSegments} video, ${dT.telemetrySegments} telemetry, ${dT.domSegments} page recording, ${dT.timelineEvents} timeline events).`);
-      0 === (await wT.listRecordings()).length && yT.i.removeItem(WT.n)
+      for (const Zp of Bp) "live" !== Zp.outcome && console.info(`Session replay: ${Zp.outcome} what an earlier page load left of ${Zp.recordingId} (${Zp.videoSegments} video, ${Zp.telemetrySegments} telemetry, ${Zp.domSegments} page recording, ${Zp.timelineEvents} timeline events).`);
+      0 === (await op.listRecordings()).length && Tp.j.removeItem(jp.i)
     }
   },
-  40933: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => GT,
-      i: () => YT,
-      l: () => xT
+  41917: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => ap,
+      f: () => Dp,
+      j: () => Op
     });
-    var dT = NT(40841),
-      yT = NT(1444);
-    const rT = 3e4;
+    var Zp = gp(41849),
+      Tp = gp(1549);
+    const zp = 3e4;
 
-    function xT(TT, wT, NT, yT) {
-      const rT = (0, dT.k)(JSON.stringify({
-          uploadToken: TT,
-          sentAtMs: yT,
+    function Op(pp, op, gp, Tp) {
+      const zp = (0, Zp.g)(JSON.stringify({
+          uploadToken: pp,
+          sentAtMs: Tp,
           events: []
         })),
-        xT = [];
-      let YT = [],
-        GT = rT;
-      for (const oT of wT) {
-        const wT = (0, dT.k)(JSON.stringify(oT)) + 1;
-        YT.length > 0 && (YT.length >= NT.maxEvents || GT + wT > NT.maxBodyBytes) && (xT.push({
-          uploadToken: TT,
-          sentAtMs: yT,
-          events: YT
-        }), YT = [], GT = rT), YT.push(oT), GT += wT
+        Op = [];
+      let Dp = [],
+        ap = zp;
+      for (const Bp of op) {
+        const op = (0, Zp.g)(JSON.stringify(Bp)) + 1;
+        Dp.length > 0 && (Dp.length >= gp.maxEvents || ap + op > gp.maxBodyBytes) && (Op.push({
+          uploadToken: pp,
+          sentAtMs: Tp,
+          events: Dp
+        }), Dp = [], ap = zp), Dp.push(Bp), ap += op
       }
-      return YT.length > 0 && xT.push({
-        uploadToken: TT,
-        sentAtMs: yT,
-        events: YT
-      }), xT
+      return Dp.length > 0 && Op.push({
+        uploadToken: pp,
+        sentAtMs: Tp,
+        events: Dp
+      }), Op
     }
-    async function YT(TT) {
-      if (!TT.ok) return {
-        outcome: 408 === TT.status || 429 === TT.status || TT.status >= 500 ? "retryLater" : "dropped"
+    async function Dp(pp) {
+      if (!pp.ok) return {
+        outcome: 408 === pp.status || 429 === pp.status || pp.status >= 500 ? "retryLater" : "dropped"
       };
-      const wT = await TT.json();
-      return "rejected" in wT ? {
-        outcome: wT.retryable ? "retryLater" : "refused",
-        reason: wT.reason
+      const op = await pp.json();
+      return "rejected" in op ? {
+        outcome: op.retryable ? "retryLater" : "refused",
+        reason: op.reason
       } : {
         outcome: "sent"
       }
     }
-    async function GT(TT, wT, NT) {
-      const dT = (0, yT.t)(rT);
+    async function ap(pp, op, gp) {
+      const Zp = (0, Tp.u)(zp);
       try {
-        const rT = await fetch(TT, {
+        const zp = await fetch(pp, {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: JSON.stringify(wT),
-            signal: void 0 === NT ? dT : (0, yT.j)([dT, NT])
+            body: JSON.stringify(op),
+            signal: void 0 === gp ? Zp : (0, Tp.o)([Zp, gp])
           }),
           {
-            outcome: xT,
-            reason: GT
-          } = await YT(rT);
-        return "refused" === xT || "dropped" === xT ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==GT&&void 0!==GT?GT:rT.status}`), xT) : "sent" === xT ? "uploaded" : "retryLater"
-      } catch (xT) {
-        return console.warn("Session replay: sending an earlier page load's timeline events failed.", xT), "retryLater"
+            outcome: Op,
+            reason: ap
+          } = await Dp(zp);
+        return "refused" === Op || "dropped" === Op ? (console.warn(`Session replay: an earlier page load's timeline events were refused: ${null!==ap&&void 0!==ap?ap:zp.status}`), Op) : "sent" === Op ? "uploaded" : "retryLater"
+      } catch (Op) {
+        return console.warn("Session replay: sending an earlier page load's timeline events failed.", Op), "retryLater"
       }
     }
   },
-  41016: () => {}
+  42018: () => {}
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

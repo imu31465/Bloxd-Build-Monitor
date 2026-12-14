@@ -1,147 +1,147 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  40474: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => RT,
-      g: () => AT,
-      k: () => WT,
-      m: () => MT,
-      o: () => mT,
-      r: () => DT,
-      t: () => ST
+  41491: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => ip,
+      f: () => rp,
+      h: () => jp,
+      k: () => Vp,
+      m: () => bp,
+      n: () => dp,
+      q: () => Up
     });
-    var dT = NT(37346),
-      yT = NT(4103),
-      rT = NT(4105),
-      xT = NT(11384),
-      YT = NT(1826),
-      GT = NT(40089),
-      oT = NT(78),
-      VT = NT(93),
-      hT = NT(1513);
+    var Zp = gp(38201),
+      Tp = gp(4273),
+      zp = gp(4281),
+      Op = gp(11654),
+      Dp = gp(1946),
+      ap = gp(41109),
+      Bp = gp(64),
+      Ip = gp(79),
+      lp = gp(1620);
 
-    function mT() {
-      var TT;
-      return (0, YT.j)(yT.h, (0, yT.D)()), (0, hT.jsx)(hT.Fragment, {
-        children: null === (TT = (0, yT.D)()) || void 0 === TT ? void 0 : TT.content
+    function bp() {
+      var pp;
+      return (0, Dp.h)(Tp.c, (0, Tp.C)()), (0, lp.jsx)(lp.Fragment, {
+        children: null === (pp = (0, Tp.C)()) || void 0 === pp ? void 0 : pp.content
       })
     }
 
-    function WT(TT) {
-      var wT;
+    function jp(pp) {
+      var op;
       let {
-        show: NT
-      } = TT;
-      (0, YT.j)(yT.h, (0, yT.D)());
-      const GT = null === (wT = (0, yT.D)()) || void 0 === wT ? void 0 : wT.menu;
-      return (0, oT.useEffect)((() => {
-        var TT;
-        NT || (null === GT || void 0 === GT || null === (TT = GT.onClose) || void 0 === TT || TT.call(GT), (0, rT.o)())
-      }), [NT, GT]), (0, oT.useEffect)((() => NT ? (0, xT.f)(rT.u, rT.f) : void 0), [NT]), (0, hT.jsx)(dT.e, {
-        showing: NT,
+        show: gp
+      } = pp;
+      (0, Dp.h)(Tp.c, (0, Tp.C)());
+      const ap = null === (op = (0, Tp.C)()) || void 0 === op ? void 0 : op.menu;
+      return (0, Bp.useEffect)((() => {
+        var pp;
+        gp || (null === ap || void 0 === ap || null === (pp = ap.onClose) || void 0 === pp || pp.call(ap), (0, zp.p)())
+      }), [gp, ap]), (0, Bp.useEffect)((() => gp ? (0, Op.d)(zp.y, zp.g) : void 0), [gp]), (0, lp.jsx)(Zp.e, {
+        showing: gp,
         globallyUniqueKey: "clientGameMenu",
-        children: null === GT || void 0 === GT ? void 0 : GT.content
+        children: null === ap || void 0 === ap ? void 0 : ap.content
       })
     }
-    const BT = new Map;
+    const qp = new Map;
 
-    function FT(TT) {
-      let wT = BT.get(TT);
-      return wT || (wT = new GT.e, BT.set(TT, wT)), wT
+    function Cp(pp) {
+      let op = qp.get(pp);
+      return op || (op = new ap.d, qp.set(pp, op)), op
     }
 
-    function RT(TT) {
+    function ip(pp) {
       let {
-        placement: wT = "bottom"
-      } = TT;
-      const NT = (0, oT.useRef)(null);
-      return (0, oT.useLayoutEffect)((() => FT(wT).claim(NT.current)), [wT]), (0, hT.jsx)("div", {
-        ref: NT,
-        id: `clientGameHud-${wT}`,
+        placement: op = "bottom"
+      } = pp;
+      const gp = (0, Bp.useRef)(null);
+      return (0, Bp.useLayoutEffect)((() => Cp(op).claim(gp.current)), [op]), (0, lp.jsx)("div", {
+        ref: gp,
+        id: `clientGameHud-${op}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function ST(TT) {
-      return (0, GT.h)(FT(TT))
+    function Up(pp) {
+      return (0, ap.e)(Cp(pp))
     }
 
-    function AT(TT) {
+    function rp(pp) {
       let {
-        children: wT,
-        placement: NT = "bottom"
-      } = TT;
-      const dT = ST(NT);
-      return dT ? (0, VT.createPortal)(wT, dT) : null
+        children: op,
+        placement: gp = "bottom"
+      } = pp;
+      const Zp = Up(gp);
+      return Zp ? (0, Ip.createPortal)(op, Zp) : null
     }
-    const DT = new GT.e;
+    const dp = new ap.d;
 
-    function MT() {
-      const TT = (0, GT.h)(DT);
-      return (0, hT.jsx)("div", {
+    function Vp() {
+      const pp = (0, ap.e)(dp);
+      return (0, lp.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === TT ? void 0 : {
-          "--top-hud-floor": `${TT}px`
+        style: null === pp ? void 0 : {
+          "--top-hud-floor": `${pp}px`
         },
-        children: (0, hT.jsx)(RT, {
+        children: (0, lp.jsx)(ip, {
           placement: "topCentre"
         })
       })
     }
   },
-  40498: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT,
-      e: () => yT,
-      i: () => rT
+  41516: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op,
+      e: () => Tp,
+      i: () => zp
     });
-    var dT = NT(78);
+    var Zp = gp(64);
 
-    function yT(TT) {
-      return YT(TT, GT)
+    function Tp(pp) {
+      return Dp(pp, ap)
     }
 
-    function rT(TT) {
-      return YT(TT, oT)
+    function zp(pp) {
+      return Dp(pp, Bp)
     }
 
-    function xT(TT) {
-      return `${Math.floor(TT/60)}:${String(TT%60).padStart(2,"0")}`
+    function Op(pp) {
+      return `${Math.floor(pp/60)}:${String(pp%60).padStart(2,"0")}`
     }
 
-    function YT(TT, wT) {
-      const [, NT] = (0, dT.useState)(null);
-      return (0, dT.useEffect)((() => {
-        if (0 === TT) return;
-        const dT = window.setInterval((() => {
-          const dT = wT(TT);
-          NT((wT => (null === wT || void 0 === wT ? void 0 : wT.endsAt) === TT && wT.value === dT ? wT : {
-            endsAt: TT,
-            value: dT
+    function Dp(pp, op) {
+      const [, gp] = (0, Zp.useState)(null);
+      return (0, Zp.useEffect)((() => {
+        if (0 === pp) return;
+        const Zp = window.setInterval((() => {
+          const Zp = op(pp);
+          gp((op => (null === op || void 0 === op ? void 0 : op.endsAt) === pp && op.value === Zp ? op : {
+            endsAt: pp,
+            value: Zp
           }))
         }), 250);
         return () => {
-          window.clearInterval(dT)
+          window.clearInterval(Zp)
         }
-      }), [TT, wT]), wT(TT)
+      }), [pp, op]), op(pp)
     }
 
-    function GT(TT) {
-      return (TT - performance.now()) / 1e3
+    function ap(pp) {
+      return (pp - performance.now()) / 1e3
     }
 
-    function oT(TT) {
-      return Math.max(0, Math.ceil(GT(TT)))
+    function Bp(pp) {
+      return Math.max(0, Math.ceil(ap(pp)))
     }
   },
-  40530: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => yT
+  41550: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Tp
     });
-    const dT = [{
+    const Zp = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -158,152 +158,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function yT(TT, wT, NT) {
-      const yT = Math.abs(TT - wT),
-        rT = Date.now() - NT;
-      for (const xT of dT)
-        if (TT < xT.maxDist) return yT >= xT.hardUpdateDist || rT > xT.timeBetweenSoftChecks && yT >= xT.softUpdateDist;
+    function Tp(pp, op, gp) {
+      const Tp = Math.abs(pp - op),
+        zp = Date.now() - gp;
+      for (const Op of Zp)
+        if (pp < Op.maxDist) return Tp >= Op.hardUpdateDist || zp > Op.timeBetweenSoftChecks && Tp >= Op.softUpdateDist;
       return !1
     }
   },
-  11384: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => rT,
-      f: () => yT
+  11654: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => zp,
+      d: () => Tp
     });
-    let dT = null;
-    const yT = function(TT) {
-        const wT = {
-          cycle: TT,
+    let Zp = null;
+    const Tp = function(pp) {
+        const op = {
+          cycle: pp,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return dT = wT, () => {
-          dT === wT && (dT = null)
+        return Zp = op, () => {
+          Zp === op && (Zp = null)
         }
       },
-      rT = () => {
-        var TT;
-        return null !== (TT = dT) && void 0 !== TT && TT.canCycle() ? dT.cycle : null
+      zp = () => {
+        var pp;
+        return null !== (pp = Zp) && void 0 !== pp && pp.canCycle() ? Zp.cycle : null
       }
   },
-  64488: (TT, wT, NT) => {
-    function dT(TT, wT, NT) {
-      var dT;
+  65671: (pp, op, gp) => {
+    function Zp(pp, op, gp) {
+      var Zp;
       const {
-        width: yT,
-        height: rT
-      } = NT, xT = null !== (dT = TT.text) && void 0 !== dT ? dT : TT, YT = (xT.x / 100 - .5) * yT, GT = (xT.y / 100 - .5) * rT, oT = yT / 2 - wT.x;
-      if (null !== TT.text && Math.abs(YT) <= oT && GT >= wT.top - rT / 2 && GT <= rT / 2 - wT.bottom) return {
-        x: xT.x,
-        y: xT.y
+        width: Tp,
+        height: zp
+      } = gp, Op = null !== (Zp = pp.text) && void 0 !== Zp ? Zp : pp, Dp = (Op.x / 100 - .5) * Tp, ap = (Op.y / 100 - .5) * zp, Bp = Tp / 2 - op.x;
+      if (null !== pp.text && Math.abs(Dp) <= Bp && ap >= op.top - zp / 2 && ap <= zp / 2 - op.bottom) return {
+        x: Op.x,
+        y: Op.y
       };
-      const VT = Math.min(0 === YT ? 1 / 0 : oT / Math.abs(YT), GT > 0 ? (rT / 2 - wT.bottom) / GT : GT < 0 ? (wT.top - rT / 2) / GT : 1 / 0);
-      return !Number.isFinite(VT) || VT < 0 ? {
+      const Ip = Math.min(0 === Dp ? 1 / 0 : Bp / Math.abs(Dp), ap > 0 ? (zp / 2 - op.bottom) / ap : ap < 0 ? (op.top - zp / 2) / ap : 1 / 0);
+      return !Number.isFinite(Ip) || Ip < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + YT * VT / yT * 100,
-        y: 50 + GT * VT / rT * 100
+        x: 50 + Dp * Ip / Tp * 100,
+        y: 50 + ap * Ip / zp * 100
       }
     }
-    NT.d(wT, {
-      c: () => dT
+    gp.d(op, {
+      b: () => Zp
     })
   },
-  64163: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => yT
+  65367: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Tp
     });
-    const dT = 1e3;
+    const Zp = 1e3;
 
-    function yT(TT, wT) {
-      const NT = performance.now() + TT;
-      return 0 !== wT && Math.abs(NT - wT) < dT ? wT : NT
+    function Tp(pp, op) {
+      const gp = performance.now() + pp;
+      return 0 !== op && Math.abs(gp - op) < Zp ? op : gp
     }
   },
-  64486: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => GT
+  65666: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => ap
     });
-    var dT = NT(40530),
-      yT = NT(1414),
-      rT = NT(1475),
-      xT = NT(64257),
-      YT = NT(64488);
-    class GT {
-      constructor(TT, wT) {
-        var NT;
-        this.classes = TT, this.distanceKey = wT, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var Zp = gp(41550),
+      Tp = gp(1521),
+      zp = gp(1574),
+      Op = gp(65455),
+      Dp = gp(65671);
+    class ap {
+      constructor(pp, op) {
+        var gp;
+        this.classes = pp, this.distanceKey = op, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.kW = !1, this.lD = () => {
+        }, this.render = null, this.Eb = !1, this.rV = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.lD), null === (NT = window.visualViewport) || void 0 === NT || NT.addEventListener("resize", this.lD)
+        }, window.addEventListener("resize", this.rV), null === (gp = window.visualViewport) || void 0 === gp || gp.addEventListener("resize", this.rV)
       }
-      bindMarker(TT) {
-        const wT = this.refs.get(TT);
-        if (wT) return wT;
-        const NT = wT => {
-          var dT;
-          null === (dT = this.markers.get(TT)) || void 0 === dT || dT.stopObserving(), this.markers.delete(TT), wT && !this.kW ? (this.markers.set(TT, this.mount(wT)), this.refs.set(TT, NT)) : this.refs.delete(TT)
+      bindMarker(pp) {
+        const op = this.refs.get(pp);
+        if (op) return op;
+        const gp = op => {
+          var Zp;
+          null === (Zp = this.markers.get(pp)) || void 0 === Zp || Zp.stopObserving(), this.markers.delete(pp), op && !this.Eb ? (this.markers.set(pp, this.mount(op)), this.refs.set(pp, gp)) : this.refs.delete(pp)
         };
-        return this.refs.set(TT, NT), NT
+        return this.refs.set(pp, gp), gp
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(TT) {
-        this.render = TT
+      setRender(pp) {
+        this.render = pp
       }
-      update(TT, wT, NT, dT, yT) {
-        const rT = this.markers.get(TT);
-        rT && (rT.target ??= [0, 0, 0], rT.target[0] = wT, rT.target[1] = NT, rT.target[2] = dT, this.place(rT), this.Md(rT, yT && Math.hypot(wT - yT[0], NT - yT[1], dT - yT[2])))
+      update(pp, op, gp, Zp, Tp) {
+        const zp = this.markers.get(pp);
+        zp && (zp.target ??= [0, 0, 0], zp.target[0] = op, zp.target[1] = gp, zp.target[2] = Zp, this.place(zp), this.qp(zp, Tp && Math.hypot(op - Tp[0], gp - Tp[1], Zp - Tp[2])))
       }
-      toggleClass(TT, wT, NT) {
-        var dT;
-        null === (dT = this.markers.get(TT)) || void 0 === dT || dT.root.classList.toggle(wT, NT)
+      toggleClass(pp, op, gp) {
+        var Zp;
+        null === (Zp = this.markers.get(pp)) || void 0 === Zp || Zp.root.classList.toggle(op, gp)
       }
       dispose() {
-        var TT;
-        this.kW = !0, window.removeEventListener("resize", this.lD), null === (TT = window.visualViewport) || void 0 === TT || TT.removeEventListener("resize", this.lD);
-        for (const wT of this.markers.values()) wT.stopObserving();
+        var pp;
+        this.Eb = !0, window.removeEventListener("resize", this.rV), null === (pp = window.visualViewport) || void 0 === pp || pp.removeEventListener("resize", this.rV);
+        for (const op of this.markers.values()) op.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(TT) {
+      place(pp) {
         const {
-          render: wT,
-          viewport: NT
+          render: op,
+          viewport: gp
         } = this;
-        if (!wT || !TT.target) return;
-        const dT = (50 - wT.screenBandPct.y) / 100 * NT.height,
-          yT = {
-            x: TT.halfSize.width + 8,
-            top: TT.halfSize.height + 8,
-            bottom: TT.halfSize.height + TT.labelsBelow + dT
+        if (!op || !pp.target) return;
+        const Zp = (50 - op.screenBandPct.y) / 100 * gp.height,
+          Tp = {
+            x: pp.halfSize.width + 8,
+            top: pp.halfSize.height + 8,
+            bottom: pp.halfSize.height + pp.labelsBelow + Zp
           },
-          rT = wT.projectWorldPosToViewport(TT.target),
-          GT = null !== rT && void 0 !== rT ? rT : wT.projectWorldPosToScreenPos(TT.target),
-          oT = (0, YT.c)({
-            x: GT.x,
-            y: GT.y,
-            text: rT
-          }, yT, NT);
-        (0, xT.d)(TT.root, Math.round(100 * oT.x) / 100, Math.round(100 * oT.y) / 100)
+          zp = op.projectWorldPosToViewport(pp.target),
+          ap = null !== zp && void 0 !== zp ? zp : op.projectWorldPosToScreenPos(pp.target),
+          Bp = (0, Dp.b)({
+            x: ap.x,
+            y: ap.y,
+            text: zp
+          }, Tp, gp);
+        (0, Op.c)(pp.root, Math.round(100 * Bp.x) / 100, Math.round(100 * Bp.y) / 100)
       }
-      Md(TT, wT) {
-        if (null === wT) return void(null !== TT.metres && (TT.metres = null, TT.distance.textContent = ""));
-        const NT = Date.now();
-        (null === TT.metres || (0, dT.c)(wT, TT.metres, TT.metresShownAt)) && (TT.metres = Math.round(wT), TT.metresShownAt = NT, TT.distance.textContent = (0, yT.A)(rT.f.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(TT.metres)
+      qp(pp, op) {
+        if (null === op) return void(null !== pp.metres && (pp.metres = null, pp.distance.textContent = ""));
+        const gp = Date.now();
+        (null === pp.metres || (0, Zp.b)(op, pp.metres, pp.metresShownAt)) && (pp.metres = Math.round(op), pp.metresShownAt = gp, pp.distance.textContent = (0, Tp.y)(zp.f.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(pp.metres)
         }))
       }
-      mount(TT) {
-        const wT = {
-            root: TT,
-            distance: TT.querySelector(`.${this.classes.distance}`),
+      mount(pp) {
+        const op = {
+            root: pp,
+            distance: pp.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -314,36 +314,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          NT = TT.querySelector(`.${this.classes.labels}`),
-          dT = new ResizeObserver((() => {
-            wT.halfSize = {
-              width: Math.max(TT.offsetWidth, NT.offsetWidth) / 2,
-              height: TT.offsetHeight / 2
-            }, wT.labelsBelow = NT.offsetTop + NT.offsetHeight - TT.offsetHeight, this.place(wT)
+          gp = pp.querySelector(`.${this.classes.labels}`),
+          Zp = new ResizeObserver((() => {
+            op.halfSize = {
+              width: Math.max(pp.offsetWidth, gp.offsetWidth) / 2,
+              height: pp.offsetHeight / 2
+            }, op.labelsBelow = gp.offsetTop + gp.offsetHeight - pp.offsetHeight, this.place(op)
           }));
-        return dT.observe(TT, {
+        return Zp.observe(pp, {
           box: "border-box"
-        }), dT.observe(NT, {
+        }), Zp.observe(gp, {
           box: "border-box"
-        }), wT.stopObserving = () => {
-          dT.disconnect()
-        }, wT
+        }), op.stopObserving = () => {
+          Zp.disconnect()
+        }, op
       }
     }
   },
-  64472: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      default: () => ow
+  65651: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => Io
     });
-    const dT = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var yT = NT(78),
-      rT = NT(4103),
-      xT = NT(64475),
-      YT = NT(41050),
-      GT = NT(40507),
-      oT = NT(2230),
-      VT = NT(32);
-    const hT = {
+    const Zp = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var Tp = gp(64),
+      zp = gp(4273),
+      Op = gp(65659),
+      Dp = gp(42061),
+      ap = gp(41531),
+      Bp = gp(2348),
+      Ip = gp(20);
+    const lp = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -369,187 +369,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const mT = 32;
+    const bp = 32;
 
-    function WT(TT, wT, NT, dT) {
+    function jp(pp, op, gp, Zp) {
       return {
         tag: "line",
         attrs: {
-          x1: TT,
-          y1: wT,
-          x2: NT,
-          y2: dT,
+          x1: pp,
+          y1: op,
+          x2: gp,
+          y2: Zp,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function BT(TT) {
+    function qp(pp) {
       return {
         tag: "circle",
         attrs: {
-          cx: mT,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mT,
-          r: TT,
+          cx: bp,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bp,
+          r: pp,
           class: "Fill"
         }
       }
     }
 
-    function FT(TT, wT) {
+    function Cp(pp, op) {
       return {
         tag: "path",
         attrs: {
-          d: TT,
-          "stroke-width": wT
+          d: pp,
+          "stroke-width": op
         }
       }
     }
 
-    function RT(TT, wT, NT) {
+    function ip(pp, op, gp) {
       return {
         tag: "circle",
         attrs: {
-          cx: mT,
-          cy: mT,
-          r: TT,
-          "stroke-width": wT,
-          class: NT
+          cx: bp,
+          cy: bp,
+          r: pp,
+          "stroke-width": op,
+          class: gp
         }
       }
     }
 
-    function ST(TT, wT, NT) {
+    function Up(pp, op, gp) {
       return {
         tag: "text",
         attrs: {
-          x: TT,
-          y: wT,
+          x: pp,
+          y: op,
           class: "Fill Label"
         },
-        text: NT
+        text: gp
       }
     }
-    const AT = {
-      pistol: TT => [WT(mT, mT - TT - 5, mT, mT - TT), WT(mT - TT - 5, mT, mT - TT, mT), WT(mT + TT, mT, mT + TT + 5, mT), BT(1.4)],
-      rifle: TT => [WT(mT, mT - TT - 8, mT, mT - TT), WT(mT, mT + TT, mT, mT + TT + 8), WT(mT - TT - 8, mT, mT - TT, mT), WT(mT + TT, mT, mT + TT + 8, mT), BT(1)],
-      smg: TT => {
-        const wT = Math.PI / 2,
-          NT = [];
-        for (let xT = 0; xT < 4; xT++) NT.push((yT = xT * wT + .35, rT = (xT + 1) * wT - .35, FT(`M${mT+(dT=6+TT)*Math.cos(yT)} ${mT+dT*Math.sin(yT)} A${dT} ${dT} 0 0 1 ${mT+dT*Math.cos(rT)} ${mT+dT*Math.sin(rT)}`, 2)));
-        var dT, yT, rT;
-        return [...NT, BT(1.4)]
+    const rp = {
+      pistol: pp => [jp(bp, bp - pp - 5, bp, bp - pp), jp(bp - pp - 5, bp, bp - pp, bp), jp(bp + pp, bp, bp + pp + 5, bp), qp(1.4)],
+      rifle: pp => [jp(bp, bp - pp - 8, bp, bp - pp), jp(bp, bp + pp, bp, bp + pp + 8), jp(bp - pp - 8, bp, bp - pp, bp), jp(bp + pp, bp, bp + pp + 8, bp), qp(1)],
+      smg: pp => {
+        const op = Math.PI / 2,
+          gp = [];
+        for (let Op = 0; Op < 4; Op++) gp.push((Tp = Op * op + .35, zp = (Op + 1) * op - .35, Cp(`M${bp+(Zp=6+pp)*Math.cos(Tp)} ${bp+Zp*Math.sin(Tp)} A${Zp} ${Zp} 0 0 1 ${bp+Zp*Math.cos(zp)} ${bp+Zp*Math.sin(zp)}`, 2)));
+        var Zp, Tp, zp;
+        return [...gp, qp(1.4)]
       },
-      shotgun: TT => [RT(TT, 3, "Ring Outline"), RT(TT, 1.5, "Ring")],
-      marksman: TT => [FT(`M${26-TT/2} ${39+TT/2} L32 33 L${38+TT/2} ${39+TT/2}`, 2), WT(14 - TT, mT, 24 - TT, mT, 1.5), WT(40 + TT, mT, 50 + TT, mT, 1.5), WT(14 - TT, 30, 14 - TT, 34, 1.5), WT(50 + TT, 30, 50 + TT, 34, 1.5)],
-      machineGun: TT => {
-        const wT = 10 + TT,
-          NT = [];
-        for (const [dT, yT] of [
+      shotgun: pp => [ip(pp, 3, "Ring Outline"), ip(pp, 1.5, "Ring")],
+      marksman: pp => [Cp(`M${26-pp/2} ${39+pp/2} L32 33 L${38+pp/2} ${39+pp/2}`, 2), jp(14 - pp, bp, 24 - pp, bp, 1.5), jp(40 + pp, bp, 50 + pp, bp, 1.5), jp(14 - pp, 30, 14 - pp, 34, 1.5), jp(50 + pp, 30, 50 + pp, 34, 1.5)],
+      machineGun: pp => {
+        const op = 10 + pp,
+          gp = [];
+        for (const [Zp, Tp] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) NT.push(FT(`M${mT+dT*wT} ${mT+yT*(wT-5)} L${mT+dT*wT} ${mT+yT*wT} L${mT+dT*(wT-5)} ${mT+yT*wT}`, 2));
-        return [...NT, WT(mT, 28, mT, 36, 1.5), WT(28, mT, 36, mT, 1.5)]
+          ]) gp.push(Cp(`M${bp+Zp*op} ${bp+Tp*(op-5)} L${bp+Zp*op} ${bp+Tp*op} L${bp+Zp*(op-5)} ${bp+Tp*op}`, 2));
+        return [...gp, jp(bp, 28, bp, 36, 1.5), jp(28, bp, 36, bp, 1.5)]
       },
-      launcher: () => [WT(14, 30, 50, 30, 1.5), WT(mT, 24, mT, 52, 1.5), WT(28, 38, 36, 38, 1.5), WT(29, 44, 35, 44, 1.5), WT(30, 50, 34, 50, 1.5), ST(38, 40, "100"), ST(37, 46, "200"), BT(1.4, 30)],
-      melee: () => [FT("M32 26 L38 32 L32 38 L26 32 Z", 1.5), BT(1.2)],
-      throwable: () => [BT(1.6)]
+      launcher: () => [jp(14, 30, 50, 30, 1.5), jp(bp, 24, bp, 52, 1.5), jp(28, 38, 36, 38, 1.5), jp(29, 44, 35, 44, 1.5), jp(30, 50, 34, 50, 1.5), Up(38, 40, "100"), Up(37, 46, "200"), qp(1.4, 30)],
+      melee: () => [Cp("M32 26 L38 32 L32 38 L26 32 Z", 1.5), qp(1.2)],
+      throwable: () => [qp(1.6)]
     };
 
-    function DT(TT) {
+    function dp(pp) {
       let {
-        tag: wT,
-        attrs: NT,
-        text: dT
-      } = TT, yT = `<${wT}`;
-      for (const [rT, xT] of Object.entries(NT)) yT += ` ${rT}="${xT}"`;
-      return void 0 === dT ? `${yT}/>` : `${yT}>${dT}</${wT}>`
+        tag: op,
+        attrs: gp,
+        text: Zp
+      } = pp, Tp = `<${op}`;
+      for (const [zp, Op] of Object.entries(gp)) Tp += ` ${zp}="${Op}"`;
+      return void 0 === Zp ? `${Tp}/>` : `${Tp}>${Zp}</${op}>`
     }
-    class MT {
-      constructor(TT, wT) {
-        this.api = TT, this.localPlayerId = wT, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = TT => {
-          this.element = TT, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, TT && !this.enabled && (TT.style.display = "none")
+    class Vp {
+      constructor(pp, op) {
+        this.api = pp, this.localPlayerId = op, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = pp => {
+          this.element = pp, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, pp && !this.enabled && (pp.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, oT.getRemInPx)()))
-        }, this.tokens = [VT.h.subscribe("aimingOverlay", (TT => {
-          this.sniperOverlay = "sniper" === TT
-        })), VT.h.subscribe("mouseState", (TT => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, Bp.getRemInPx)()))
+        }, this.tokens = [Ip.e.subscribe("aimingOverlay", (pp => {
+          this.sniperOverlay = "sniper" === pp
+        })), Ip.e.subscribe("mouseState", (pp => {
           let {
-            isDown: wT
-          } = TT;
-          this.mouseDown = wT
+            isDown: op
+          } = pp;
+          this.mouseDown = op
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      PU(TT) {
-        TT !== this.enabled && (this.enabled = TT, this.drawnVisible = null, TT || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      dF(pp) {
+        pp !== this.enabled && (this.enabled = pp, this.drawnVisible = null, pp || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(TT, wT) {
-        var NT, dT;
+      frame(pp, op) {
+        var gp, Zp;
         if (!this.enabled) return;
         const {
-          api: yT
-        } = this, rT = yT.isAlive(this.localPlayerId) && null !== (NT = null === (dT = yT.nH(this.localPlayerId)) || void 0 === dT ? void 0 : dT.name) && void 0 !== NT ? NT : null, xT = (YT = rT) && hT[YT] || null;
-        var YT;
-        if (this.setOwnsCrosshair(null !== xT), !this.element) return;
-        const GT = yT.getHeldGunInaccuracy(),
-          oT = null !== GT,
-          VT = null !== xT && !this.sniperOverlay && yT.isCrosshairShown();
-        if (VT !== this.drawnVisible && (this.drawnVisible = VT, this.element.style.display = VT ? "block" : "none"), !VT) return;
-        const mT = oT ? function(TT) {
-            return "launcher" === TT || "melee" === TT || "throwable" === TT ? "none" : "shotgun" === TT ? "cone" : "offset"
-          }(xT) : "none",
-          WT = null !== GT && void 0 !== GT ? GT : 0;
-        "cone" === mT ? this.drawCone(xT, this.coneRadiusVh(WT, wT) * this.gapPerVh, TT) : (this.coneDrawn = !1, this.draw(xT, "none" === mT ? 2 : this.offsetGap(WT)));
-        const BT = !oT && this.mouseDown;
-        BT !== this.drawnPressed && (this.drawnPressed = BT, this.element.classList.toggle("Pressed", BT))
+          api: Tp
+        } = this, zp = Tp.isAlive(this.localPlayerId) && null !== (gp = null === (Zp = Tp.xG(this.localPlayerId)) || void 0 === Zp ? void 0 : Zp.name) && void 0 !== gp ? gp : null, Op = (Dp = zp) && lp[Dp] || null;
+        var Dp;
+        if (this.setOwnsCrosshair(null !== Op), !this.element) return;
+        const ap = Tp.getHeldGunInaccuracy(),
+          Bp = null !== ap,
+          Ip = null !== Op && !this.sniperOverlay && Tp.isCrosshairShown();
+        if (Ip !== this.drawnVisible && (this.drawnVisible = Ip, this.element.style.display = Ip ? "block" : "none"), !Ip) return;
+        const bp = Bp ? function(pp) {
+            return "launcher" === pp || "melee" === pp || "throwable" === pp ? "none" : "shotgun" === pp ? "cone" : "offset"
+          }(Op) : "none",
+          jp = null !== ap && void 0 !== ap ? ap : 0;
+        "cone" === bp ? this.drawCone(Op, this.coneRadiusVh(jp, op) * this.gapPerVh, pp) : (this.coneDrawn = !1, this.draw(Op, "none" === bp ? 2 : this.offsetGap(jp)));
+        const qp = !Bp && this.mouseDown;
+        qp !== this.drawnPressed && (this.drawnPressed = qp, this.element.classList.toggle("Pressed", qp))
       }
       dispose() {
-        for (const TT of this.tokens) VT.h.unsubscribe(TT);
+        for (const pp of this.tokens) Ip.e.unsubscribe(pp);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(TT, wT) {
-        var NT, dT;
-        TT !== this.drawnFamily ? (this.drawnFamily = TT, this.drawnGap = wT, this.element.innerHTML = function(TT, wT) {
-          return `<svg viewBox="0 0 64 64">${AT[TT](wT).map(DT).join("")}</svg>`
-        }(TT, wT), this.shapes = Array.from(null !== (NT = null === (dT = this.element.firstElementChild) || void 0 === dT ? void 0 : dT.children) && void 0 !== NT ? NT : [])) : wT !== this.drawnGap && (this.drawnGap = wT, function(TT, wT, NT) {
-          const dT = AT[wT](NT);
-          for (let yT = 0; yT < dT.length; yT++)
-            for (const [wT, NT] of Object.entries(dT[yT].attrs)) {
-              const dT = String(NT);
-              TT[yT].getAttribute(wT) !== dT && TT[yT].setAttribute(wT, dT)
+      draw(pp, op) {
+        var gp, Zp;
+        pp !== this.drawnFamily ? (this.drawnFamily = pp, this.drawnGap = op, this.element.innerHTML = function(pp, op) {
+          return `<svg viewBox="0 0 64 64">${rp[pp](op).map(dp).join("")}</svg>`
+        }(pp, op), this.shapes = Array.from(null !== (gp = null === (Zp = this.element.firstElementChild) || void 0 === Zp ? void 0 : Zp.children) && void 0 !== gp ? gp : [])) : op !== this.drawnGap && (this.drawnGap = op, function(pp, op, gp) {
+          const Zp = rp[op](gp);
+          for (let Tp = 0; Tp < Zp.length; Tp++)
+            for (const [op, gp] of Object.entries(Zp[Tp].attrs)) {
+              const Zp = String(gp);
+              pp[Tp].getAttribute(op) !== Zp && pp[Tp].setAttribute(op, Zp)
             }
-        }(this.shapes, TT, wT))
+        }(this.shapes, pp, op))
       }
-      drawCone(TT, wT, NT) {
-        TT === this.drawnFamily && this.coneDrawn ? this.shownRadius += (wT - this.shownRadius) * (1 - Math.exp(-NT / 80)) : this.shownRadius = wT, this.coneDrawn = !0, this.draw(TT, Math.round(4 * this.shownRadius) / 4)
+      drawCone(pp, op, gp) {
+        pp === this.drawnFamily && this.coneDrawn ? this.shownRadius += (op - this.shownRadius) * (1 - Math.exp(-gp / 80)) : this.shownRadius = op, this.coneDrawn = !0, this.draw(pp, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(TT, wT) {
-        if (!(wT > 0)) return 1;
-        const NT = TT * YT.h / 2;
-        return Math.max(50 * Math.tan(NT) / wT, 1)
+      coneRadiusVh(pp, op) {
+        if (!(op > 0)) return 1;
+        const gp = pp * Dp.e / 2;
+        return Math.max(50 * Math.tan(gp) / op, 1)
       }
-      offsetGap(TT) {
-        const wT = 2 + ((0, GT.g)(TT) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * wT) / 2)
+      offsetGap(pp) {
+        const op = 2 + ((0, ap.h)(pp) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * op) / 2)
       }
-      setOwnsCrosshair(TT) {
-        TT !== this.ownsCrosshair && (this.ownsCrosshair = TT, document.body.classList.toggle("FrontlineCustomCrosshair", TT))
+      setOwnsCrosshair(pp) {
+        pp !== this.ownsCrosshair && (this.ownsCrosshair = pp, document.body.classList.toggle("FrontlineCustomCrosshair", pp))
       }
     }
-    var uT = NT(1318),
-      fT = NT.n(uT),
-      kT = NT(40474),
-      XT = NT(37589),
-      UT = NT(1414),
-      lT = NT(1826),
-      bT = NT(40498),
-      gT = NT(64483),
-      eT = NT(64163);
-    const LT = "frontlineHudChanged",
-      ET = "frontlineScoreboardChanged";
-    class iT {
+    var vp = gp(1396),
+      Sp = gp.n(vp),
+      Rp = gp(41491),
+      Fp = gp(38592),
+      Ap = gp(1521),
+      yp = gp(1946),
+      sp = gp(41516),
+      Jp = gp(65661),
+      Lp = gp(65367);
+    const kp = "frontlineHudChanged",
+      Mp = "frontlineScoreboardChanged";
+    class np {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -562,85 +562,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      Qh(TT) {
-        this.wire = TT, VT.h.Xh(LT, TT, !0)
+      yl(pp) {
+        this.wire = pp, Ip.e.Zl(kp, pp, !0)
       }
-      receiveScoreboard(TT) {
-        const wT = "scoreboard" === TT[0] ? (0, eT.c)(TT[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(pp) {
+        const op = "scoreboard" === pp[0] ? (0, Lp.c)(pp[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: TT,
-          endsAt: wT
-        }, VT.h.Xh(ET, this.scoreboard, !0)
+          wire: pp,
+          endsAt: op
+        }, Ip.e.Zl(Mp, this.scoreboard, !0)
       }
     }
-    var cT = NT(1513);
-    const KT = {
+    var Xp = gp(1620);
+    const mp = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function jT(TT) {
+    function Wp(pp) {
       let {
-        className: wT,
-        point: NT
-      } = TT;
-      const [dT, yT, rT, xT, YT, GT] = NT;
-      return (0, cT.jsxs)("div", {
-        className: fT()(wT, `Owner-${yT||"None"}`, `Leader-${xT||"None"}`, {
-          Contested: YT,
-          Here: GT
+        className: op,
+        point: gp
+      } = pp;
+      const [Zp, Tp, zp, Op, Dp, ap] = gp;
+      return (0, Xp.jsxs)("div", {
+        className: Sp()(op, `Owner-${Tp||"None"}`, `Leader-${Op||"None"}`, {
+          Contested: Dp,
+          Here: ap
         }),
-        children: [(0, cT.jsx)("span", {
+        children: [(0, Xp.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: dT
-        }), (0, cT.jsx)("i", {
+          children: Zp
+        }), (0, Xp.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${rT}%`
+            width: `${zp}%`
           }
         })]
       })
     }
-    const PT = (0, yT.memo)((function(TT) {
+    const cp = (0, Tp.memo)((function(pp) {
         let {
-          points: wT,
-          markers: NT
-        } = TT;
+          points: op,
+          markers: gp
+        } = pp;
         const {
-          t: dT
-        } = (0, UT.G)();
-        return wT ? (0, cT.jsx)("div", {
+          t: Zp
+        } = (0, Ap.D)();
+        return op ? (0, Xp.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: wT.map((TT => {
-            const [wT, , , , , , , yT] = TT;
-            return (0, cT.jsxs)("div", {
-              ref: NT.points.bindMarker(wT),
+          children: op.map((pp => {
+            const [op, , , , , , , Tp] = pp;
+            return (0, Xp.jsxs)("div", {
+              ref: gp.points.bindMarker(op),
               className: "FrontlinePointMarker",
-              children: [(0, cT.jsx)(jT, {
+              children: [(0, Xp.jsx)(Wp, {
                 className: "FrontlinePointMarkerTile",
-                point: TT
-              }), (0, cT.jsxs)("div", {
+                point: pp
+              }), (0, Xp.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [yT && (0, cT.jsx)("span", {
-                  className: fT()("FrontlinePointMarkerHomeTurf", `Team-${yT}`),
-                  children: dT("frontlineHud:homeTurf", {
-                    team: dT(KT[yT])
+                children: [Tp && (0, Xp.jsx)("span", {
+                  className: Sp()("FrontlinePointMarkerHomeTurf", `Team-${Tp}`),
+                  children: Zp("frontlineHud:homeTurf", {
+                    team: Zp(mp[Tp])
                   })
-                }), (0, cT.jsx)("span", {
+                }), (0, Xp.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, wT)
+            }, op)
           }))
         }) : null
       })),
-      qT = {
+      Gp = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      zT = {
+      wp = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -648,252 +648,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function sT(TT) {
+    function Pp(pp) {
       let {
-        hud: wT,
-        crosshair: NT,
-        damage: dT,
-        markers: yT
-      } = TT;
-      const rT = (0, lT.j)(LT, wT.getWire()),
-        xT = (0, lT.j)(ET, wT.getScoreboard());
-      return (0, cT.jsxs)(cT.Fragment, {
-        children: [(0, cT.jsx)(gT.d, {
-          controller: dT
-        }), (0, cT.jsx)(PT, {
-          points: "scoreboard" === xT.wire[0] ? xT.wire[6] : null,
-          markers: yT
-        }), (0, cT.jsx)(pT, {
-          view: xT
-        }), (0, cT.jsx)("div", {
+        hud: op,
+        crosshair: gp,
+        damage: Zp,
+        markers: Tp
+      } = pp;
+      const zp = (0, yp.h)(kp, op.getWire()),
+        Op = (0, yp.h)(Mp, op.getScoreboard());
+      return (0, Xp.jsxs)(Xp.Fragment, {
+        children: [(0, Xp.jsx)(Jp.c, {
+          controller: Zp
+        }), (0, Xp.jsx)(cp, {
+          points: "scoreboard" === Op.wire[0] ? Op.wire[6] : null,
+          markers: Tp
+        }), (0, Xp.jsx)(Yp, {
+          view: Op
+        }), (0, Xp.jsx)("div", {
           className: "FrontlineReticle",
-          ref: NT.bindElement
-        }), (0, cT.jsx)(kT.g, {
-          children: (0, cT.jsx)(aT, {
-            wire: rT
+          ref: gp.bindElement
+        }), (0, Xp.jsx)(Rp.f, {
+          children: (0, Xp.jsx)(Hp, {
+            wire: zp
           })
         })]
       })
     }
-    const aT = (0, yT.memo)((function(TT) {
+    const Hp = (0, Tp.memo)((function(pp) {
         let {
-          wire: wT
-        } = TT;
+          wire: op
+        } = pp;
         const {
-          t: NT
-        } = (0, UT.G)();
-        if ("capture" === wT[0]) {
-          const [, TT, dT, yT, rT, xT, YT] = wT, GT = Math.round(yT / 100 * 24);
-          return (0, cT.jsxs)("div", {
-            className: fT()("FrontlinePlate", `Status-${dT}`, `Leader-${rT||"None"}`),
-            children: [(0, cT.jsx)(OT, {}), (0, cT.jsxs)("div", {
+          t: gp
+        } = (0, Ap.D)();
+        if ("capture" === op[0]) {
+          const [, pp, Zp, Tp, zp, Op, Dp] = op, ap = Math.round(Tp / 100 * 24);
+          return (0, Xp.jsxs)("div", {
+            className: Sp()("FrontlinePlate", `Status-${Zp}`, `Leader-${zp||"None"}`),
+            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, cT.jsx)("span", {
+              children: [(0, Xp.jsx)("span", {
                 className: "FrontlineObjective",
-                children: TT
-              }), (0, cT.jsxs)("div", {
+                children: pp
+              }), (0, Xp.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, cT.jsx)("div", {
+                children: [(0, Xp.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: NT("frontlineHud:objective", {
-                    point: TT,
-                    friendly: xT,
-                    enemy: YT
+                  children: gp("frontlineHud:objective", {
+                    point: pp,
+                    friendly: Op,
+                    enemy: Dp
                   })
-                }), (0, cT.jsx)("div", {
+                }), (0, Xp.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: NT(qT[dT])
+                  children: gp(Gp[Zp])
                 })]
-              }), (0, cT.jsxs)("span", {
+              }), (0, Xp.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(yT).padStart(3, "0"), (0, cT.jsx)("small", {
+                children: [String(Tp).padStart(3, "0"), (0, Xp.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, cT.jsx)(vT, {
+            }), (0, Xp.jsx)(Qp, {
               segments: 24,
-              lit: GT
+              lit: ap
             })]
           })
         }
-        if ("alert" === wT[0]) {
-          const [, TT, dT, yT] = wT;
-          return (0, cT.jsxs)("div", {
-            className: fT()("FrontlinePlate", "FrontlineAlert", `Tone-${yT}`),
-            children: [(0, cT.jsx)(OT, {}), (0, cT.jsx)("div", {
+        if ("alert" === op[0]) {
+          const [, pp, Zp, Tp] = op;
+          return (0, Xp.jsxs)("div", {
+            className: Sp()("FrontlinePlate", "FrontlineAlert", `Tone-${Tp}`),
+            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: NT(zT[TT])
-            }), (0, cT.jsx)("div", {
+              children: gp(wp[pp])
+            }), (0, Xp.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: dT
+              children: Zp
             })]
           })
         }
         return null
       })),
-      pT = (0, yT.memo)((function(TT) {
+      Yp = (0, Tp.memo)((function(pp) {
         let {
-          view: wT
-        } = TT;
+          view: op
+        } = pp;
         const {
-          t: NT
-        } = (0, UT.G)(), dT = (0, yT.useRef)(null), rT = function(TT, wT) {
-          const [NT, dT] = (0, yT.useState)(!1);
-          return (0, yT.useLayoutEffect)((() => {
-            const wT = TT.current;
-            if (!wT) return;
-            const NT = document.querySelector(`.${XT.n}`),
-              yT = document.querySelector(`.${XT.r}`),
-              rT = () => {
-                var TT;
-                const rT = wT.querySelector(".FrontlineTeamTrack"),
-                  xT = (0, oT.getRemInPx)(),
-                  YT = wT.getBoundingClientRect().width - 2 * (null !== (TT = null === rT || void 0 === rT ? void 0 : rT.getBoundingClientRect().width) && void 0 !== TT ? TT : 0),
-                  GT = window.innerWidth / 2,
-                  VT = NT ? NT.getBoundingClientRect().right : 0,
-                  hT = yT ? yT.getBoundingClientRect().left : window.innerWidth,
-                  mT = Math.min(GT - VT, hT - GT) - XT.m - YT / 2,
-                  WT = mT < 6 * xT,
-                  BT = WT ? (window.innerWidth - YT) / 2 - XT.m : mT;
-                wT.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(BT,14*xT)))}px`), dT(WT)
+          t: gp
+        } = (0, Ap.D)(), Zp = (0, Tp.useRef)(null), zp = function(pp, op) {
+          const [gp, Zp] = (0, Tp.useState)(!1);
+          return (0, Tp.useLayoutEffect)((() => {
+            const op = pp.current;
+            if (!op) return;
+            const gp = document.querySelector(`.${Fp.o}`),
+              Tp = document.querySelector(`.${Fp.q}`),
+              zp = () => {
+                var pp;
+                const zp = op.querySelector(".FrontlineTeamTrack"),
+                  Op = (0, Bp.getRemInPx)(),
+                  Dp = op.getBoundingClientRect().width - 2 * (null !== (pp = null === zp || void 0 === zp ? void 0 : zp.getBoundingClientRect().width) && void 0 !== pp ? pp : 0),
+                  ap = window.innerWidth / 2,
+                  Ip = gp ? gp.getBoundingClientRect().right : 0,
+                  lp = Tp ? Tp.getBoundingClientRect().left : window.innerWidth,
+                  bp = Math.min(ap - Ip, lp - ap) - Fp.n - Dp / 2,
+                  jp = bp < 6 * Op,
+                  qp = jp ? (window.innerWidth - Dp) / 2 - Fp.n : bp;
+                op.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(qp,14*Op)))}px`), Zp(jp)
               };
-            rT();
-            const xT = new ResizeObserver(rT);
-            for (const TT of [wT, NT, yT]) TT && xT.observe(TT);
-            return window.addEventListener("resize", rT), () => {
-              xT.disconnect(), window.removeEventListener("resize", rT)
+            zp();
+            const Op = new ResizeObserver(zp);
+            for (const pp of [op, gp, Tp]) pp && Op.observe(pp);
+            return window.addEventListener("resize", zp), () => {
+              Op.disconnect(), window.removeEventListener("resize", zp)
             }
-          }), [TT, wT]), NT
-        }(dT, "scoreboard" === wT.wire[0]);
-        if ("scoreboard" !== wT.wire[0]) return null;
-        const [, xT, YT, GT, VT, , hT] = wT.wire, mT = "Red" === xT ? "Blue" : "Red";
-        return (0, cT.jsxs)("div", {
-          className: fT()("FrontlineScoreboardContainer", {
-            Below: rT
+          }), [pp, op]), gp
+        }(Zp, "scoreboard" === op.wire[0]);
+        if ("scoreboard" !== op.wire[0]) return null;
+        const [, Op, Dp, ap, Ip, , lp] = op.wire, bp = "Red" === Op ? "Blue" : "Red";
+        return (0, Xp.jsxs)("div", {
+          className: Sp()("FrontlineScoreboardContainer", {
+            Below: zp
           }),
-          children: [(0, cT.jsxs)("div", {
-            ref: dT,
+          children: [(0, Xp.jsxs)("div", {
+            ref: Zp,
             className: "FrontlineScoreboard",
-            children: [(0, cT.jsx)(OT, {}), (0, cT.jsx)(nT, {
-              team: xT,
-              tickets: YT,
-              goal: VT,
+            children: [(0, Xp.jsx)(hp, {}), (0, Xp.jsx)(xp, {
+              team: Op,
+              tickets: Dp,
+              goal: Ip,
               side: "Friendly"
-            }), (0, cT.jsx)("div", {
+            }), (0, Xp.jsx)("div", {
               className: "FrontlinePoints",
-              children: hT.map((TT => (0, cT.jsx)(jT, {
+              children: lp.map((pp => (0, Xp.jsx)(Wp, {
                 className: "FrontlinePoint",
-                point: TT
-              }, TT[0])))
-            }), (0, cT.jsx)(nT, {
-              team: mT,
-              tickets: GT,
-              goal: VT,
+                point: pp
+              }, pp[0])))
+            }), (0, Xp.jsx)(xp, {
+              team: bp,
+              tickets: ap,
+              goal: Ip,
               side: "Enemy"
             })]
-          }), (0, cT.jsxs)("div", {
+          }), (0, Xp.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, cT.jsx)(JT, {
-              endsAt: wT.endsAt
-            }), (0, cT.jsx)("div", {
+            children: [(0, Xp.jsx)(Ep, {
+              endsAt: op.endsAt
+            }), (0, Xp.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: NT("frontlineHud:ticketGoal", {
-                goal: VT
+              children: gp("frontlineHud:ticketGoal", {
+                goal: Ip
               })
             })]
           })]
         })
       }));
 
-    function nT(TT) {
+    function xp(pp) {
       let {
-        team: wT,
-        tickets: NT,
-        goal: dT,
-        side: yT
-      } = TT;
+        team: op,
+        tickets: gp,
+        goal: Zp,
+        side: Tp
+      } = pp;
       const {
-        t: rT
-      } = (0, UT.G)(), xT = String(NT).padStart(3, "0"), YT = xT.search(/[1-9]/), GT = -1 === YT ? xT : xT.slice(0, YT), oT = Math.min(20, Math.floor(NT / dT * 20));
-      return (0, cT.jsxs)("div", {
-        className: fT()("FrontlineTeamScore", yT, `Team-${wT}`),
-        children: [(0, cT.jsxs)("div", {
+        t: zp
+      } = (0, Ap.D)(), Op = String(gp).padStart(3, "0"), Dp = Op.search(/[1-9]/), ap = -1 === Dp ? Op : Op.slice(0, Dp), Bp = Math.min(20, Math.floor(gp / Zp * 20));
+      return (0, Xp.jsxs)("div", {
+        className: Sp()("FrontlineTeamScore", Tp, `Team-${op}`),
+        children: [(0, Xp.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, cT.jsx)("span", {
+          children: [(0, Xp.jsx)("span", {
             className: "Lead",
-            children: GT
-          }), -1 !== YT && xT.slice(YT)]
-        }), (0, cT.jsxs)("div", {
+            children: ap
+          }), -1 !== Dp && Op.slice(Dp)]
+        }), (0, Xp.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, cT.jsx)("div", {
+          children: [(0, Xp.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: rT(KT[wT])
-          }), (0, cT.jsx)(vT, {
+            children: zp(mp[op])
+          }), (0, Xp.jsx)(Qp, {
             segments: 20,
-            lit: oT
+            lit: Bp
           })]
         })]
       })
     }
 
-    function vT(TT) {
+    function Qp(pp) {
       let {
-        segments: wT,
-        lit: NT
-      } = TT;
-      return (0, cT.jsx)("div", {
+        segments: op,
+        lit: gp
+      } = pp;
+      return (0, Xp.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: wT
-        }, ((TT, wT) => (0, cT.jsx)("i", {
-          className: fT()({
-            Lit: wT < NT
+          length: op
+        }, ((pp, op) => (0, Xp.jsx)("i", {
+          className: Sp()({
+            Lit: op < gp
           })
-        }, wT)))
+        }, op)))
       })
     }
 
-    function JT(TT) {
+    function Ep(pp) {
       let {
-        endsAt: wT
-      } = TT;
-      const NT = (0, bT.i)(wT);
-      return (0, cT.jsx)("div", {
-        className: fT()("FrontlineClock", {
-          Urgent: NT <= 60
+        endsAt: op
+      } = pp;
+      const gp = (0, sp.i)(op);
+      return (0, Xp.jsx)("div", {
+        className: Sp()("FrontlineClock", {
+          Urgent: gp <= 60
         }),
-        children: (0, bT.b)(NT)
+        children: (0, sp.d)(gp)
       })
     }
 
-    function OT() {
-      return (0, cT.jsxs)(cT.Fragment, {
-        children: [(0, cT.jsx)("i", {
+    function hp() {
+      return (0, Xp.jsxs)(Xp.Fragment, {
+        children: [(0, Xp.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, cT.jsx)("i", {
+        }), (0, Xp.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var CT = NT(64486);
-    class ZT {
-      constructor(TT) {
-        this.hud = TT, this.points = new CT.b({
+    var tp = gp(65666);
+    class ep {
+      constructor(pp) {
+        this.hud = pp, this.points = new tp.b({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(TT, wT) {
-        this.points.setRender(TT);
-        const NT = this.hud.getScoreboard().wire;
-        if ("scoreboard" === NT[0] && this.points.hasMarkers())
-          for (const [dT, , , , , , yT] of NT[6]) yT && this.points.update(dT, yT[0], yT[1] + 2.5, yT[2], wT)
+      frame(pp, op) {
+        this.points.setRender(pp);
+        const gp = this.hud.getScoreboard().wire;
+        if ("scoreboard" === gp[0] && this.points.hasMarkers())
+          for (const [Zp, , , , , , Tp] of gp[6]) Tp && this.points.update(Zp, Tp[0], Tp[1] + 2.5, Tp[2], op)
       }
     }
-    var IT = NT(8791),
-      tT = NT(4635);
-    const QT = "frontlineRoundEndChanged";
-    class HT {
+    var fp = gp(9044),
+      Kp = gp(4773);
+    const Np = "frontlineRoundEndChanged";
+    class po {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -904,286 +904,286 @@ export const modules = {
       getView() {
         return this.view
       }
-      Qh(TT) {
-        const wT = "roundEnd" === TT[0] ? performance.now() + TT[5] : 0;
+      yl(pp) {
+        const op = "roundEnd" === pp[0] ? performance.now() + pp[5] : 0;
         this.view = {
-          wire: TT,
+          wire: pp,
           key: this.view.key + 1,
-          endsAt: wT
-        }, VT.h.Xh(QT, this.view, !0)
+          endsAt: op
+        }, Ip.e.Zl(Np, this.view, !0)
       }
     }
-    var Tw = NT(3837);
-    const ww = (0, yT.lazy)((() => (0, tT.c)(Promise.all([NT.e(301), NT.e(268)]).then((() => NT(66670))), (TT => TT.FrontlineMvpLineup)))),
-      Nw = [4800, 4e3, 3200],
-      dw = [1, 0, 2],
-      yw = {
+    var oo = gp(4015);
+    const go = (0, Tp.lazy)((() => (0, Kp.d)(Promise.all([gp.e(308), gp.e(275)]).then((() => gp(67830))), (pp => pp.FrontlineMvpLineup)))),
+      Zo = [4800, 4e3, 3200],
+      To = [1, 0, 2],
+      zo = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      rw = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      Oo = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function xw(TT) {
+    function Do(pp) {
       let {
-        controller: wT
-      } = TT;
-      const NT = (0, lT.j)(QT, wT.getView()),
-        dT = (0, bT.e)(NT.endsAt);
-      return "roundEnd" !== NT.wire[0] || 1e3 * dT < -2e3 ? null : (0, cT.jsx)(Yw, {
-        wire: NT.wire,
-        secondsLeft: Math.max(0, Math.ceil(dT))
-      }, NT.key)
+        controller: op
+      } = pp;
+      const gp = (0, yp.h)(Np, op.getView()),
+        Zp = (0, sp.e)(gp.endsAt);
+      return "roundEnd" !== gp.wire[0] || 1e3 * Zp < -2e3 ? null : (0, Xp.jsx)(ao, {
+        wire: gp.wire,
+        secondsLeft: Math.max(0, Math.ceil(Zp))
+      }, gp.key)
     }
-    const Yw = (0, yT.memo)((function(TT) {
+    const ao = (0, Tp.memo)((function(pp) {
       let {
-        wire: wT,
-        secondsLeft: NT
-      } = TT;
+        wire: op,
+        secondsLeft: gp
+      } = pp;
       const {
-        t: rT
-      } = (0, UT.G)();
-      (0, yT.useEffect)((() => (0, Tw.f)()), []);
-      const [, xT, YT, GT, oT, , VT, hT] = wT, mT = (0, yT.useMemo)((() => dw.filter((TT => TT < hT.length))), [hT]), WT = (0, yT.useMemo)((() => mT.map((TT => {
-        const [, , , , , wT, NT] = hT[TT];
+        t: zp
+      } = (0, Ap.D)();
+      (0, Tp.useEffect)((() => (0, oo.f)()), []);
+      const [, Op, Dp, ap, Bp, , Ip, lp] = op, bp = (0, Tp.useMemo)((() => To.filter((pp => pp < lp.length))), [lp]), jp = (0, Tp.useMemo)((() => bp.map((pp => {
+        const [, , , , , op, gp] = lp[pp];
         return {
-          cosmetics: dT.map(((TT, NT) => [TT, wT[NT]])),
-          size: 0 === TT ? 1.15 : .85,
+          cosmetics: Zp.map(((pp, gp) => [pp, op[gp]])),
+          size: 0 === pp ? 1.15 : .85,
           heldGun: {
-            name: NT,
-            aimed: 0 === TT
+            name: gp,
+            aimed: 0 === pp
           },
-          showAfterMs: Nw[TT]
+          showAfterMs: Zo[pp]
         }
-      }))), [hT, mT]);
-      return (0, cT.jsxs)("div", {
-        className: fT()("FrontlineRoundEnd", `Result-${xT}`),
+      }))), [lp, bp]);
+      return (0, Xp.jsxs)("div", {
+        className: Sp()("FrontlineRoundEnd", `Result-${Op}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, cT.jsx)("div", {
+        children: [(0, Xp.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, cT.jsxs)("div", {
+        }), (0, Xp.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, cT.jsxs)("div", {
+          children: [(0, Xp.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, cT.jsx)("i", {
+            children: [(0, Xp.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, cT.jsx)("i", {
+            }), (0, Xp.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (BT = rT(yw[xT]), /\p{Script=Arabic}/u.test(BT) ? [BT] : (0, IT.d)(BT)).map(((TT, wT) => (0, cT.jsx)("span", {
+            }), (qp = zp(zo[Op]), /\p{Script=Arabic}/u.test(qp) ? [qp] : (0, fp.d)(qp)).map(((pp, op) => (0, Xp.jsx)("span", {
               style: {
-                "--letter": wT
+                "--letter": op
               },
-              children: TT
-            }, wT)))]
-          }), (0, cT.jsxs)("div", {
+              children: pp
+            }, op)))]
+          }), (0, Xp.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [YT && "victory" === xT && (0, cT.jsx)("span", {
+            children: [Dp && "victory" === Op && (0, Xp.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: rT("frontlineRoundEnd:comeback")
-            }), (0, cT.jsxs)("span", {
+              children: zp("frontlineRoundEnd:comeback")
+            }), (0, Xp.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, cT.jsx)("b", {
+              children: [(0, Xp.jsx)("b", {
                 className: "Friendly",
-                children: GT
-              }), " \u2013 ", (0, cT.jsx)("b", {
+                children: ap
+              }), " \u2013 ", (0, Xp.jsx)("b", {
                 className: "Enemy",
-                children: oT
+                children: Bp
               })]
             })]
           })]
-        }), mT.length > 0 && (0, cT.jsxs)("div", {
+        }), bp.length > 0 && (0, Xp.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": mT.length
+            "--columns": bp.length
           },
-          children: [(0, cT.jsx)(yT.Suspense, {
+          children: [(0, Xp.jsx)(Tp.Suspense, {
             fallback: null,
-            children: (0, cT.jsx)(ww, {
+            children: (0, Xp.jsx)(go, {
               className: "FrontlineRoundEndLineup",
-              players: WT
+              players: jp
             })
-          }), mT.map((TT => (0, cT.jsx)(Gw, {
-            mvp: hT[TT],
-            place: TT
-          }, TT)))]
-        }), (0, cT.jsx)("div", {
+          }), bp.map((pp => (0, Xp.jsx)(Bo, {
+            mvp: lp[pp],
+            place: pp
+          }, pp)))]
+        }), (0, Xp.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: rT("frontlineRoundEnd:nextFront", {
-            map: VT,
-            seconds: String(NT)
+          children: zp("frontlineRoundEnd:nextFront", {
+            map: Ip,
+            seconds: String(gp)
           })
         })]
       });
-      var BT
+      var qp
     }));
 
-    function Gw(TT) {
+    function Bo(pp) {
       let {
-        mvp: wT,
-        place: NT
-      } = TT;
+        mvp: op,
+        place: gp
+      } = pp;
       const {
-        t: dT
-      } = (0, UT.G)(), [yT, rT, xT, YT, GT] = wT, [oT, VT] = dT(function(TT, wT) {
-        return 1 === wT && "damage" !== TT ? `frontlineRoundEnd:${TT}One` : `frontlineRoundEnd:${TT}`
-      }(xT, YT), {
+        t: Zp
+      } = (0, Ap.D)(), [Tp, zp, Op, Dp, ap] = op, [Bp, Ip] = Zp(function(pp, op) {
+        return 1 === op && "damage" !== pp ? `frontlineRoundEnd:${pp}One` : `frontlineRoundEnd:${pp}`
+      }(Op, Dp), {
         name: "\0",
-        count: YT.toLocaleString()
+        count: Dp.toLocaleString()
       }).split("\0");
-      return (0, cT.jsxs)("div", {
-        className: fT()("FrontlineMvpCard", `Place-${NT+1}`, `Team-${rT}`),
+      return (0, Xp.jsxs)("div", {
+        className: Sp()("FrontlineMvpCard", `Place-${gp+1}`, `Team-${zp}`),
         style: {
-          "--revealMs": `${Nw[NT]}ms`
+          "--revealMs": `${Zo[gp]}ms`
         },
-        children: [(0, cT.jsx)("i", {
+        children: [(0, Xp.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, cT.jsx)("i", {
+        }), (0, Xp.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, cT.jsx)("div", {
+        }), (0, Xp.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: dT(rw[NT])
-        }), (0, cT.jsxs)("div", {
+          children: Zp(Oo[gp])
+        }), (0, Xp.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [oT, (0, cT.jsx)("span", {
+          children: [Bp, (0, Xp.jsx)("span", {
             className: "FrontlineMvpName",
-            children: yT
-          }), VT]
-        }), (0, cT.jsx)("div", {
+            children: Tp
+          }), Ip]
+        }), (0, Xp.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: GT
+          children: ap
         })]
       })
     }
-    const ow = function(TT, wT, NT, dT) {
+    const Io = function(pp, op, gp, Zp) {
       let {
-        localPlayerId: YT
-      } = dT;
-      const GT = new iT,
-        oT = new HT;
-      let VT = null,
-        hT = null,
-        mT = null,
-        WT = null,
-        BT = null,
-        FT = [!1, !1];
-      const RT = () => {
-        var TT, wT;
-        const [NT, dT] = FT;
-        null === (TT = hT) || void 0 === TT || TT.PU(!NT), null === (wT = mT) || void 0 === wT || wT.PU(!dT)
+        localPlayerId: Dp
+      } = Zp;
+      const ap = new np,
+        Bp = new po;
+      let Ip = null,
+        lp = null,
+        bp = null,
+        jp = null,
+        qp = null,
+        Cp = [!1, !1];
+      const ip = () => {
+        var pp, op;
+        const [gp, Zp] = Cp;
+        null === (pp = lp) || void 0 === pp || pp.dF(!gp), null === (op = bp) || void 0 === op || op.dF(!Zp)
       };
       return {
-        onCreate: TT => {
-          VT = TT, hT = new MT(TT, YT), mT = new xT.b(TT, YT), WT = new ZT(GT), RT(), BT = (0, rT.W)((0, yT.createElement)(yT.Fragment, null, (0, yT.createElement)(sT, {
-            hud: GT,
-            crosshair: hT,
-            damage: mT,
-            markers: WT
-          }), (0, yT.createElement)(xw, {
-            controller: oT
+        onCreate: pp => {
+          Ip = pp, lp = new Vp(pp, Dp), bp = new Op.c(pp, Dp), jp = new ep(ap), ip(), qp = (0, zp.Q)((0, Tp.createElement)(Tp.Fragment, null, (0, Tp.createElement)(Pp, {
+            hud: ap,
+            crosshair: lp,
+            damage: bp,
+            markers: jp
+          }), (0, Tp.createElement)(Do, {
+            controller: Bp
           })))
         },
         onClose: () => {
-          var TT, wT, NT, dT;
-          null === (TT = BT) || void 0 === TT || TT(), null === (wT = hT) || void 0 === wT || wT.dispose(), hT = null, null === (NT = mT) || void 0 === NT || NT.dispose(), mT = null, null === (dT = WT) || void 0 === dT || dT.points.dispose(), WT = null, VT = null
+          var pp, op, gp, Zp;
+          null === (pp = qp) || void 0 === pp || pp(), null === (op = lp) || void 0 === op || op.dispose(), lp = null, null === (gp = bp) || void 0 === gp || gp.dispose(), bp = null, null === (Zp = jp) || void 0 === Zp || Zp.points.dispose(), jp = null, Ip = null
         },
-        onAfterRender: (TT, wT) => {
-          var NT, dT, yT, rT, xT;
-          null === (NT = hT) || void 0 === NT || NT.frame(TT, wT.tanHalfFovY), null === (dT = mT) || void 0 === dT || dT.frame(wT.cameraHeading), null === (yT = WT) || void 0 === yT || yT.frame(wT, null !== (rT = null === (xT = VT) || void 0 === xT ? void 0 : xT.getPositionView(YT)) && void 0 !== rT ? rT : null)
+        onAfterRender: (pp, op) => {
+          var gp, Zp, Tp, zp, Op;
+          null === (gp = lp) || void 0 === gp || gp.frame(pp, op.tanHalfFovY), null === (Zp = bp) || void 0 === Zp || Zp.frame(op.cameraHeading), null === (Tp = jp) || void 0 === Tp || Tp.frame(op, null !== (zp = null === (Op = Ip) || void 0 === Op ? void 0 : Op.getPositionView(Dp)) && void 0 !== zp ? zp : null)
         },
-        onReceivedMessageFromServer: (TT, wT) => {
-          "frontlineHud" === TT ? GT.Qh(wT) : "frontlineScoreboard" === TT ? GT.receiveScoreboard(wT) : "frontlineRoundEnd" === TT ? oT.Qh(wT) : "frontlinePrefs" === TT && (FT = wT, RT())
+        onReceivedMessageFromServer: (pp, op) => {
+          "frontlineHud" === pp ? ap.yl(op) : "frontlineScoreboard" === pp ? ap.receiveScoreboard(op) : "frontlineRoundEnd" === pp ? Bp.yl(op) : "frontlinePrefs" === pp && (Cp = op, ip())
         }
       }
     }
   },
-  40089: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => yT,
-      h: () => rT
+  41109: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp,
+      e: () => zp
     });
-    var dT = NT(78);
-    class yT {
+    var Zp = gp(64);
+    class Tp {
       constructor() {
         this.value = null, this.listeners = new Set
       }
-      set(TT) {
-        if (TT !== this.value) {
-          this.value = TT;
-          for (const TT of this.listeners) TT()
+      set(pp) {
+        if (pp !== this.value) {
+          this.value = pp;
+          for (const pp of this.listeners) pp()
         }
       }
-      claim(TT) {
-        return this.set(TT), () => {
-          this.value === TT && this.set(null)
+      claim(pp) {
+        return this.set(pp), () => {
+          this.value === pp && this.set(null)
         }
       }
       get() {
         return this.value
       }
-      subscribe(TT) {
-        return this.listeners.add(TT), () => {
-          this.listeners.delete(TT)
+      subscribe(pp) {
+        return this.listeners.add(pp), () => {
+          this.listeners.delete(pp)
         }
       }
     }
 
-    function rT(TT) {
-      const [wT, NT] = (0, dT.useState)((() => TT.get()));
-      return (0, dT.useEffect)((() => (NT(TT.get()), TT.subscribe((() => {
-        NT(TT.get())
-      })))), [TT]), wT
+    function zp(pp) {
+      const [op, gp] = (0, Zp.useState)((() => pp.get()));
+      return (0, Zp.useEffect)((() => (gp(pp.get()), pp.subscribe((() => {
+        gp(pp.get())
+      })))), [pp]), op
     }
   },
-  8791: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => yT
+  9044: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp
     });
-    const dT = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const Zp = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function yT(TT) {
-      return null === dT ? Array.from(TT) : Array.from(dT.segment(TT), (TT => {
+    function Tp(pp) {
+      return null === Zp ? Array.from(pp) : Array.from(Zp.segment(pp), (pp => {
         let {
-          segment: wT
-        } = TT;
-        return wT
+          segment: op
+        } = pp;
+        return op
       }))
     }
   },
-  64257: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => xT,
-      e: () => rT
+  65455: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op,
+      d: () => zp
     });
-    const dT = new WeakMap;
+    const Zp = new WeakMap;
 
-    function yT(TT) {
-      let wT = dT.get(TT);
-      return wT || (wT = {
-        hidden: TT.hidden,
+    function Tp(pp) {
+      let op = Zp.get(pp);
+      return op || (op = {
+        hidden: pp.hidden,
         x: NaN,
         y: NaN
-      }, dT.set(TT, wT)), wT
+      }, Zp.set(pp, op)), op
     }
 
-    function rT(TT, wT) {
-      const NT = yT(TT);
-      NT.hidden !== wT && (NT.hidden = wT, TT.hidden = wT)
+    function zp(pp, op) {
+      const gp = Tp(pp);
+      gp.hidden !== op && (gp.hidden = op, pp.hidden = op)
     }
 
-    function xT(TT, wT, NT) {
-      const dT = yT(TT);
-      dT.x === wT && dT.y === NT || (dT.x = wT, dT.y = NT, TT.style.translate = `${wT}vw ${NT}vh`)
+    function Op(pp, op, gp) {
+      const Zp = Tp(pp);
+      Zp.x === op && Zp.y === gp || (Zp.x = op, Zp.y = gp, pp.style.translate = `${op}vw ${gp}vh`)
     }
   },
-  41081: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => dT
+  42087: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Zp
     });
-    const dT = {
+    const Zp = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1345,4 +1345,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

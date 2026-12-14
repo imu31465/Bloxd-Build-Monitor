@@ -1,22 +1,22 @@
 export const id = 85;
 export const ids = [85];
 export const modules = {
-  40247: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      evaluateInGameUi: () => yT
+  41270: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      evaluateInGameUi: () => Tp
     });
-    const dT = [() => NT(40252)];
-    async function yT(TT) {
-      for (const NT of dT) await TT(), NT();
-      await TT();
-      const wT = NT(40255).d;
-      return await TT(), {
-        InGameUi: wT,
-        LobbyLeaderboard: NT(40760).b,
-        JoinWaitPrewarm: NT(40765).d
+    const Zp = [() => gp(41279)];
+    async function Tp(pp) {
+      for (const gp of Zp) await pp(), gp();
+      await pp();
+      const op = gp(41281).d;
+      return await pp(), {
+        InGameUi: op,
+        LobbyLeaderboard: gp(41776).b,
+        JoinWaitPrewarm: gp(41789).d
       }
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

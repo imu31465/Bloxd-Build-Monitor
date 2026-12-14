@@ -1,46 +1,107 @@
 export const id = 211;
 export const ids = [211];
 export const modules = {
-  11750: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      pageBody: () => dT
+  12e3: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      h: () => Dp
     });
-    const dT = {
-      whatIs: ["Protect your bed, destroy theirs. That's the whole idea of Bedwars, the team PvP strategy mode that's free to play online. Every team starts on its own floating island with a bed to protect. Collect resources, buy gear and team upgrades, then bridge across to the other islands and destroy their beds. Once a team's bed is gone they can't respawn. The last team standing wins. Want every item to come from a Lucky Block instead of the shop? Try Lucky Bedwars."],
-      howToPlay: ["Play Bedwars Solos, Duos, Trios, 4v4, 4v4v4v4 or 1v1. Generators on your island drop Coal, Iron Bars and Diamond. Spend them at the Item Shop on blocks, weapons, armour and tools, or at the Upgrades shopkeeper on team upgrades like Protection, Damage, Feather Falling, Health Regeneration and an Alarm. The generators in the centre of the map drop Diamond and Moonstone for the most powerful items.", "As the match goes on, bed defences are unfortified, the Diamond and Moonstone generators level up, and eventually every bed is destroyed. Then the arena shrinks until only one team is left."],
-      features: ["Solos, Duos, Trios, 4v4v4v4 and 4v4", "Ranked Bedwars Lobby", "Team Upgrades: Protection, Damage, Feather Falling, Health Regeneration and Alarm", "Match Modifiers like Lucky Chaos, Weapon Roulette, Treasure Guardians and Specialists", "Dozens of Maps", "Leaderboards"],
-      tips: ["Rush other teams' beds before they can upgrade their defences", "Split up attack and defence with your team", "Upgrade your gear in the shop before leaving your island", "Bridging backwards is faster than ez bridging", "Fight for the centre generators, because Diamond and Moonstone buy the best gear", "Buy an Alarm so you know when enemies reach your base"],
-      similarGames: ["luckyBedwars", "skywars", "luckyTowers"],
-      faq: [{
-        question: "What is Bedwars?",
-        answer: "Bedwars is a team PvP strategy game where you protect your bed and destroy everyone else's. Bloxd's version adds team upgrades, match modifiers and a Ranked lobby."
-      }, {
-        question: "How do you win Bedwars?",
-        answer: "Be the last team standing. Destroy the other teams' beds so they can't respawn, then eliminate them before the arena shrinks."
-      }, {
-        question: "What happens after your bed is destroyed?",
-        answer: "You can't respawn. If you die after your bed is gone, you become a spectator."
-      }, {
-        question: "What do the Bedwars generators do?",
-        answer: "Your island's generators drop Coal, Iron Bars and Diamond for items and upgrades. The generators in the centre drop Diamond and Moonstone for the most powerful items."
-      }, {
-        question: "What modes can I play in Bloxd Bedwars?",
-        answer: "Solos, Duos, Trios, 4v4, 4v4v4v4 and 1v1. There's also a Ranked Bedwars lobby if you want to climb the leaderboards."
-      }, {
-        question: "What are match modifiers?",
-        answer: "Some matches add a twist. In Supercharged, every generator starts at Level 2. In Boom, explosives are half price. Weapon Roulette gives you a new random weapon every respawn, and in Specialists you pick a role with special perks."
-      }, {
-        question: "Can I attack my teammates?",
-        answer: "No, you can't attack players on your own team."
-      }, {
-        question: "How many Bedwars maps are there?",
-        answer: "Dozens, including Scary Hollow, Wood Factory, Ahoy!, Colosseum and Rooftops."
-      }, {
-        question: "What's the difference between Bedwars and Lucky Bedwars?",
-        answer: "In Bedwars you collect Coal, Iron Bars, Diamond and Moonstone from generators and choose what to buy. Lucky Bedwars hands out gear through Lucky Blocks instead, so no two matches play out the same."
-      }]
+    var Zp = gp(923),
+      Tp = gp(2233);
+    class zp {
+      constructor() {
+        this.marks = new Map, this.asks = new Map, this.fromTap = !1
+      }
+      mark(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(pp) || this.marks.set(pp, op)
+      }
+      markAnswer(pp, op) {
+        this.mark("ahead" === pp ? "phase_ahead_answered" : "phase_own_answered", op.at);
+        const gp = "ahead" === pp ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === op.askedAt || this.asks.has(gp) || this.asks.set(gp, {
+          sentAtMs: op.askedAt,
+          readAtMs: op.at
+        })
+      }
+      arrivals() {
+        return Zp.Z.flatMap((pp => {
+          const op = this.asks.get(pp),
+            gp = void 0 === op ? void 0 : (0, Tp.i)(op.sentAtMs, op.readAtMs);
+          return void 0 === gp ? [] : [
+            [pp, gp]
+          ]
+        }))
+      }
+      marked() {
+        return Zp.Z.flatMap((pp => {
+          var op;
+          const gp = null !== (op = this.marks.get(pp)) && void 0 !== op ? op : Op.marks.get(pp);
+          return void 0 === gp ? [] : [
+            [pp, gp]
+          ]
+        }))
+      }
+    }
+    const Op = new zp;
+
+    function Dp(pp) {
+      Op.mark(pp)
+    }
+  },
+  11992: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      importClientLoad: () => lp,
+      loadWasmPlay: () => qp,
+      loadWasmPlayAhead: () => Cp,
+      loadWasmPreviews: () => ip
+    });
+    var Zp = gp(5932),
+      Tp = gp(3207),
+      zp = gp(2977),
+      Op = gp(6863),
+      Dp = gp(5043),
+      ap = gp(6898),
+      Bp = gp(12e3);
+    let Ip = null;
+
+    function lp() {
+      return Promise.all([gp.e(104), gp.e(119), gp.e(292), gp.e(158), gp.e(179), gp.e(299), gp.e(271), gp.e(178), gp.e(297), gp.e(81)]).then((() => gp(42975)))
+    }
+
+    function bp() {
+      return Promise.all([gp.e(100), gp.e(104), gp.e(119), gp.e(292), gp.e(158), gp.e(179), gp.e(270), gp.e(299), gp.e(271), gp.e(178), gp.e(103), gp.e(295), gp.e(304), gp.e(297), gp.e(123), gp.e(331), gp.e(88)]).then((() => gp(43034)))
+    }
+
+    function jp() {
+      Promise.all([gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(119), gp.e(329), gp.e(330), gp.e(118), gp.e(311), gp.e(300), gp.e(123), gp.e(61)]).then((() => gp(43213))).catch((() => {}))
+    }
+
+    function qp() {
+      return Op.c.cancelDownloadForJoin(), (0, Dp.b)(), (0, Tp.e)(), (0, ap.g)(), (0, zp.g)(), jp(), lp().then((pp => {
+        let {
+          startJoinLoad: op
+        } = pp;
+        op()
+      }), (() => {})), Ip ??= bp().then((pp => ((0, Bp.h)("phase_chunk"), pp.startWasmPlay(), (0, Bp.h)("phase_start"), pp.followPageUiPack((pp => {
+        Zp.c.showGamePack(pp)
+      })), pp)), (pp => {
+        throw Ip = null, pp
+      })), Ip
+    }
+
+    function Cp() {
+      return jp(), gp.e(151).then((() => gp(43279))).catch((() => {})), bp().then((() => {
+        (0, Bp.h)("phase_chunk")
+      }))
+    }
+
+    function ip() {
+      return bp().then((pp => {
+        pp.startWasmPreviews(), pp.prefetchWasmPreviews()
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

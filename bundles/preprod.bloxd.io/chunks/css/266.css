@@ -1,0 +1,6459 @@
+.ShopBody.ShopBodyBedwars {
+  align-self: auto !important;
+  aspect-ratio: auto !important;
+  contain: layout style paint !important;
+  display: flex !important;
+  flex: 1 0 1rem !important;
+  flex-direction: row !important;
+  height: auto !important;
+  isolation: isolate !important;
+  margin: 0 !important;
+  max-height: none !important;
+  max-width: none !important;
+  min-height: auto !important;
+  min-width: auto !important;
+  order: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  position: static !important;
+  rotate: none !important;
+  scale: none !important;
+  transform: none !important;
+  translate: none !important;
+  width: 100% !important
+}
+
+.ShopBody {
+  contain: layout style paint;
+  display: flex;
+  flex: 1 0 1rem;
+  flex-direction: row;
+  font-size: 1.2rem;
+  isolation: isolate;
+  margin-right: 0;
+  overflow: hidden;
+  width: 100%
+}
+
+.ShopBody.Menu .MenuSideBar {
+  padding-top: calc(4rem + var(--notchTop));
+  width: 13rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody.Menu .MenuSideBar {
+    width: 11rem
+  }
+}
+
+.ShopBody .ShopResumeButton {
+  font-size: 1.5rem;
+  margin: .8rem;
+  padding: 1.1rem
+}
+
+.ShopBody .ShopCurrencyDiv {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.8rem;
+  padding: .5rem
+}
+
+.ShopBody .ShopCurrencyDiv .ShopCurrencyDetails {
+  display: flex;
+  flex-direction: row;
+  font-size: 1.8rem
+}
+
+.ShopBody .ShopCurrencyDiv .ShopCurrencyDetails .ShopCurrencyAmtIcon {
+  height: 2.5rem;
+  width: 2.5rem
+}
+
+.ShopBody .ShopCurrencyDiv .ShopCurrencySubtext {
+  font-size: .85rem;
+  opacity: .8
+}
+
+.ShopBody .ShopCurrencyDiv.SmallText .ShopCurrencyAmtIcon {
+  height: 2rem;
+  width: 2rem
+}
+
+.ShopBody .ShopCurrencyDiv.SmallText .ShopCurrencyDetails {
+  font-size: 1.4rem
+}
+
+.ShopBody .ShopCurrencyDiv.SmallText .ShopCurrencySubtext {
+  margin-top: -.2em
+}
+
+.ShopBody .ShopOnBoughtInfo {
+  background-color: #1dd06d;
+  bottom: 0;
+  box-sizing: border-box;
+  font-size: 1.5rem;
+  font-weight: 700;
+  height: -moz-fit-content;
+  height: fit-content;
+  left: 0;
+  opacity: 0;
+  padding: .5rem;
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  transition: opacity .2s;
+  width: 100%;
+  z-index: 12
+}
+
+.ShopBody .ShopOnBoughtInfo.ShopOnBoughtInfoShow {
+  opacity: 1
+}
+
+.ShopBody .ShopMenuBody .ShopItemsWrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: relative;
+  width: 100%
+}
+
+.ShopBody .ShopMenuBody .ShopItemsWrapper .ShopItemsInner {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding: calc(5.5rem + var(--notchTop)) 0 1rem;
+  width: 100%
+}
+
+.ShopBody .ShopCategoryDescription {
+  box-sizing: border-box;
+  margin: 1rem 1rem 0;
+  padding: .5rem .75rem
+}
+
+.ShopBody .ShopItems {
+  grid-gap: 1rem;
+  display: grid;
+  grid-template-columns: calc(50% - .5rem) calc(50% - .5rem);
+  grid-template-rows: auto;
+  max-width: 62rem;
+  padding: 1rem;
+  position: relative;
+  width: 100%;
+  z-index: 0
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems {
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr)
+  }
+}
+
+.ShopBody .ShopItems .ShopItem {
+  --boxBackground: #394980;
+  align-items: center;
+  animation-delay: .2s;
+  display: flex;
+  gap: 1.2rem;
+  padding: 1rem;
+  position: relative
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem {
+    flex-wrap: wrap
+  }
+}
+
+.ShopBody .ShopItems .ShopItem:first-child {
+  animation-delay: .02s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(2) {
+  animation-delay: .04s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(3) {
+  animation-delay: .06s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(4) {
+  animation-delay: .08s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(5) {
+  animation-delay: .1s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(6) {
+  animation-delay: .12s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(7) {
+  animation-delay: .14s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(8) {
+  animation-delay: .16s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(9) {
+  animation-delay: .18s
+}
+
+.ShopBody .ShopItems .ShopItem:nth-child(10) {
+  animation-delay: .2s
+}
+
+.ShopBody .ShopItems .ShopItem.ShopItemNoInput {
+  --boxBackground: #838383;
+  cursor: default
+}
+
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputCanBuy {
+  --boxBackground: #2e80ee;
+  cursor: pointer;
+  transition: --boxOffset .1s, background-color .1s
+}
+
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputSelected {
+  --boxEdgeColour: #ffb914;
+  --boxBackground: #2e80ee
+}
+
+.ShopBody .ShopItems .ShopItem.ShopItemNoInputSelected .ShopItemNoInputCost .BuyItemCostAndIcon {
+  background-color: #ffb914
+}
+
+.ShopBody .ShopItems .ShopItem.ShopItemEnchant {
+  cursor: pointer
+}
+
+.ShopBody .ShopItems .ShopItem .BuyItemCostAndIcon {
+  align-items: center;
+  display: flex;
+  gap: .2rem;
+  justify-content: center;
+  transition: background-color .1s
+}
+
+.ShopBody .ShopItems .ShopItem .BuyItemCostAndIcon .BuyItemIcon {
+  align-items: center;
+  display: flex;
+  height: 2.5rem;
+  justify-content: center;
+  width: 2.5rem
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemLeft {
+  align-items: center;
+  display: flex;
+  font-size: 4rem;
+  justify-content: center;
+  line-height: 0;
+  text-align: center
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem .ShopItemRight {
+    flex: 1 1 8rem;
+    min-width: 0;
+    overflow-wrap: anywhere
+  }
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemHeader {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: flex-start;
+  text-align: start
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemHeader .ShopItemHeaderTitle {
+  font-size: 1.4rem
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemHeader .ShopItemHeaderDescription {
+  color: #d2d2d2;
+  font-size: 1.1rem
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  justify-content: flex-start
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput {
+    min-width: 0
+  }
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
+  font-size: 1em;
+  padding: .4rem 0
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputText {
+    box-sizing: border-box;
+    max-width: 100%
+  }
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputDropdown {
+  position: relative
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ShopItemUserInput .ShopItemUserInputColor {
+  display: flex;
+  justify-content: center
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemRight .ShopItemInputsContainer .ItemCostButton {
+  align-items: center;
+  display: flex;
+  font-size: 1.2rem;
+  justify-content: center
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemNoInputCost {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 0;
+  font-size: 1.4rem;
+  justify-content: flex-end
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemNoInputCost .BuyItemCostAndIcon {
+  background-color: hsla(0, 0%, 64%, .4);
+  padding: .2rem .5rem
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemEnchantInfo {
+  color: #f6f6f6;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.2rem;
+  left: 0;
+  max-width: 100%;
+  padding: .4rem;
+  pointer-events: none;
+  position: absolute;
+  text-align: start;
+  top: calc(100% + .4rem);
+  width: max-content;
+  z-index: 16
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemEnchantInfo .ShopItemEnchantInfoDescription {
+  color: #d2d2d2;
+  font-size: .8rem;
+  white-space: pre-line
+}
+
+.ShopBody .ShopItems .ShopItem .ShopItemEnchantInfo .ShopItemEnchantInfoDescription .TextFromServerIngameItem {
+  position: relative;
+  top: .3rem
+}
+
+.ShopBlock {
+  align-items: center;
+  display: flex;
+  font-size: 5rem;
+  line-height: normal;
+  position: relative
+}
+
+.ShopPixelImage {
+  -ms-interpolation-mode: nearest-neighbor;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast
+}
+
+.ShopSchematic .SchematicImageContainer {
+  height: 100%;
+  width: 100%
+}
+
+.ShopSchematic .SchematicImageContainer .LogoLoaderOuter {
+  border-color: #a4a4a4 #f6f6f6 #f6f6f6
+}
+
+.ShopSchematic .SchematicImageContainer .SchematicImage {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+  width: 100%
+}
+
+.ShopSchematic .SchematicImageContainer .SchematicImageError {
+  color: #d2d2d2;
+  opacity: .4
+}
+
+.ShopBadgeContainer {
+  --tag-size: 2.75rem;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  left: calc(var(--tag-size)/5*-1);
+  position: absolute;
+  top: calc(var(--tag-size)/5*-1);
+  z-index: 3
+}
+
+.ShopBadgeContainer .ShopBadgeMain {
+  align-items: center;
+  box-shadow: 2.4px 2.4px 3.2px rgba(0, 0, 0, .15);
+  display: flex;
+  font-size: 1.1rem;
+  font-weight: 700;
+  justify-content: center;
+  min-height: calc(var(--tag-size)*.6);
+  overflow: hidden;
+  padding-left: calc(var(--tag-size)/5);
+  padding-right: calc(var(--tag-size)/4);
+  white-space: nowrap
+}
+
+.ShopBadgeContainer .ShopBadgeMain.lucky {
+  background: linear-gradient(125deg, #b3820e, #ffb914)
+}
+
+.ShopBadgeContainer .ShopBadgeMain.new {
+  background: linear-gradient(125deg, #14924c, #1dd06d)
+}
+
+.ShopBadgeContainer .ShopBadgeMain .IndividualText {
+  display: block
+}
+
+.ShopHyperOffer {
+  align-items: center;
+  background-image: linear-gradient(100deg, #312998, #463bd9 45%, #2e80ee);
+  border-width: 2px;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  font-size: 1rem;
+  gap: 1em;
+  grid-column: 1/-1;
+  min-height: 44px;
+  padding: .9em 1em;
+  transition: transform .1s
+}
+
+@media(hover:hover) {
+  .ShopHyperOffer:hover {
+    transform: scale(1.01)
+  }
+}
+
+.ShopHyperOffer.pad-focused {
+  transform: scale(1.01)
+}
+
+@media(hover:none) {
+  .ShopHyperOffer:active {
+    transform: scale(1.01)
+  }
+}
+
+.ShopHyperOffer .ShopHyperOfferLogo {
+  filter: brightness(0) invert(1);
+  flex-shrink: 0;
+  height: 2.6em;
+  width: 2.6em
+}
+
+.ShopHyperOffer .ShopHyperOfferTitle {
+  flex-grow: 1;
+  font-size: 1.4em;
+  font-weight: 800;
+  min-width: 0;
+  text-align: start
+}
+
+.ShopHyperOffer .ShopHyperOfferButton {
+  background-color: #f6f6f6;
+  color: #312998;
+  flex-shrink: 0;
+  font-size: 1.1em;
+  font-weight: 800;
+  padding: .5em 1em;
+  white-space: nowrap
+}
+
+.ShopHyperOffer.Compact {
+  border-width: 1px;
+  font-size: .85em;
+  gap: .4em;
+  min-height: 0;
+  padding: .2em .6em .2em .4em
+}
+
+.ShopHyperOffer.Compact .ShopHyperOfferLogo {
+  height: 1.3em;
+  width: 1.3em
+}
+
+.ShopHyperOffer.Compact .ShopHyperOfferTitle {
+  font-size: 1em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.AccountSettings {
+  color: #fff;
+  display: flex;
+  flex-direction: column
+}
+
+.AccountSettings .AccountSettingsLockable {
+  display: contents
+}
+
+.AccountSettings .AccountSettingsLockable.AccountSettingsLocked>* {
+  filter: brightness(.5);
+  pointer-events: none
+}
+
+.AccountSettings .AccountSettingsInGameWarning {
+  --boxBackground: #ffb914;
+  align-items: center;
+  color: #000;
+  display: flex;
+  font-size: 1rem;
+  font-weight: 700;
+  justify-content: center;
+  padding: .5rem;
+  text-align: center
+}
+
+.AccountSettings .AccountSettingsLabel {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem
+}
+
+.AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between
+}
+
+.AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile {
+  align-items: center;
+  color: #ffb914;
+  display: inline-flex;
+  font-size: 1rem;
+  gap: .3em;
+  text-decoration: none
+}
+
+@media(pointer:coarse) {
+  .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile:hover {
+    color: #ffce5b
+  }
+}
+
+.AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile.pad-focused {
+  color: #ffce5b
+}
+
+@media(hover:none) {
+  .AccountSettings .SetAccountNameDiv .AccountSettingsNameLabel .AccountSettingsViewProfile:active {
+    color: #ffce5b
+  }
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterAccNameInputRow {
+  display: flex;
+  flex: 1000 1 18rem;
+  min-width: 0
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper input {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .ChooseRandomNameButton {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 2rem;
+  justify-content: center
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName {
+  background-color: #394980;
+  box-sizing: border-box;
+  flex-grow: 1;
+  font-size: 2rem;
+  min-width: 0;
+  padding: .5rem
+}
+
+@media(orientation:portrait)and (max-width:450px) {
+  .AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName {
+    font-size: 1.5rem
+  }
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName.NoInput {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .15);
+  display: flex;
+  justify-content: center
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .EnterName::placeholder {
+  color: #d2d2d2;
+  opacity: 1
+}
+
+.AccountSettings .SetAccountNameDiv .EnterAccNameDivWrapper .ChooseNameButton {
+  align-items: center;
+  display: flex;
+  flex: 1 0 10rem;
+  font-size: 1.5rem;
+  justify-content: center
+}
+
+.AccountSettings .SetAccountNameDiv .ChooseAccNameError {
+  color: #f39898;
+  font-size: 1rem;
+  padding: .5rem;
+  text-shadow: 1px 1px 3px #000
+}
+
+.AccountSettings .AccountSettingsSocialLinks .PlayerProfileSocialLinksList {
+  max-width: none
+}
+
+.AccountSettings .AccountSettingsLoginDivider {
+  background-color: #a4a4a4;
+  height: .1rem;
+  margin-bottom: 1rem;
+  margin-left: 12.5%;
+  margin-top: 1rem;
+  width: 75%
+}
+
+.AccountSettings .AccountSettingsSignedInButton {
+  font-size: 1.4rem
+}
+
+.AccountSettings .AccountSettingsSignedInButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: .5rem 0
+}
+
+.AccountSettings .AccountSettingsPaymentHistory .AccountSettingsPaymentHistoryError {
+  color: #f39898;
+  font-size: 1rem
+}
+
+.AccountSettings .AccountSettingsPaymentHistory .PaymentHistoryList {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  list-style: none;
+  margin: 0;
+  max-height: 20rem;
+  overflow-y: auto;
+  padding: 0
+}
+
+.AccountSettings .AccountSettingsPaymentHistory .PaymentHistoryEntry {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  gap: .75rem
+}
+
+.AccountSettings .AccountSettingsPaymentHistory .PaymentHistoryEntry .PaymentEntryIcon {
+  width: 2rem
+}
+
+.AccountSettings .AccountSettingsPaymentHistory .PaymentHistoryEntry .CosmeticPackGrantedIcon {
+  height: 2rem;
+  width: 2rem
+}
+
+.AccountSettings .AccountSettingsPaymentHistory .PaymentHistoryEntryDate {
+  color: #d2d2d2;
+  font-size: .85rem
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsLabelHyperRank {
+  align-items: center;
+  color: #ffb914;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsLabelHyperRank .AccountSettingsHyperRankTimeLeft {
+  color: #d2d2d2
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankRetired {
+  color: #ffd572;
+  display: block;
+  margin-top: .5rem
+}
+
+.AccountSettings .AccountSettingsHyperRank .RankSubscriptionManage {
+  margin-top: 1rem
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankProlongContainer {
+  align-items: stretch;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1rem;
+  max-width: 100%
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankProlongContainer .AccountSettingsHyperRankProlong {
+  font-size: 1.5rem
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankProlongContainer .AccountSettingsHyperRankProlong .ButtonBody {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  white-space: normal
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankSubscribe .StoreSubscribe {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankSubscribe .StoreCta .NewButton {
+  font-size: 1.5rem;
+  font-weight: 800;
+  width: 100%
+}
+
+@media(pointer:coarse) {
+  .AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankSubscribe .StoreCta .NewButton {
+    box-sizing: border-box;
+    min-height: 44px
+  }
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankSubscribe .StoreSubscribeCta {
+  margin-top: max(.6rem, 12px);
+  position: relative
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankSubscribe .StoreSubscribeSave {
+  background-color: #1dd06d;
+  color: #171d33;
+  font-size: .8rem;
+  font-weight: 800;
+  padding: .1rem .6rem;
+  pointer-events: none;
+  position: absolute;
+  right: .5rem;
+  text-shadow: none;
+  top: 0;
+  transform: translateY(-55%);
+  white-space: nowrap;
+  z-index: 2
+}
+
+.AccountSettings .AccountSettingsHyperRank .AccountSettingsHyperRankProlongError {
+  color: #f39898;
+  margin-top: .5rem
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonTitle {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  justify-content: center;
+  opacity: .7;
+  text-align: center
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer .AccountSettingsDeleteAccountButton {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  height: 2.1rem;
+  justify-content: center;
+  min-width: 7rem
+}
+
+@media(pointer:coarse) {
+  .AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer .AccountSettingsDeleteAccountButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer .AccountSettingsDeleteAccountButton .ButtonBody {
+  overflow: hidden;
+  padding: 0 1rem;
+  position: static
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer .AccountSettingsDeleteAccountButton .DeletingAccountLoader {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .5);
+  display: flex;
+  inset: 0 0 calc(var(--boxStripDepth)*-1);
+  justify-content: center;
+  position: absolute
+}
+
+.AccountSettings .AccountSettingsDeleteAccountGroup .AccountSettingsDeleteAccount .AccountSettingsDeleteAccountButtonContainer .DeleteAccountError {
+  color: #f39898;
+  font-size: 1rem;
+  padding-top: .75rem;
+  text-shadow: 1px 1px 3px #000
+}
+
+.SmpSlot {
+  box-sizing: border-box;
+  display: grid;
+  flex: none;
+  height: 3.1em;
+  place-items: center;
+  position: relative;
+  width: 3.1em
+}
+
+.SmpSlot>* {
+  height: 80%;
+  width: 80%
+}
+
+.SmpSlot.SmpSlot-big {
+  height: 4em;
+  width: 4em
+}
+
+.SmpGold {
+  font-feature-settings: "tnum";
+  align-items: center;
+  display: inline-flex;
+  font-variant-numeric: tabular-nums;
+  gap: .2em;
+  white-space: nowrap
+}
+
+.SmpCoin {
+  display: inline-block;
+  flex: none;
+  height: 1.1em;
+  width: 1.1em
+}
+
+.SmpList {
+  display: flex;
+  flex-direction: column;
+  gap: .35em
+}
+
+.SmpRow {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 4em;
+  align-items: center;
+  background: #394980;
+  border: 2px solid #101010;
+  display: flex;
+  gap: .8em;
+  min-width: 0;
+  padding: .45em .6em
+}
+
+.SmpListingRow {
+  display: grid;
+  grid-template-columns: 3.1em minmax(0, 1fr) 7em 7.5em
+}
+
+.SmpCardGrid {
+  grid-gap: .5em;
+  display: grid;
+  gap: .5em;
+  grid-template-columns: repeat(auto-fill, minmax(10.5em, 1fr))
+}
+
+.SmpListingCard {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 13em;
+  align-items: center;
+  background: #394980;
+  border: 2px solid #101010;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .35em;
+  height: 100%;
+  padding: .7em .6em .6em;
+  text-align: center
+}
+
+.SmpListingCard .SmpRowText {
+  align-items: center;
+  flex: 1 1;
+  width: 100%
+}
+
+.SmpListingCard .SmpRowText b {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  white-space: normal
+}
+
+.SmpListingCard .SmpRowPrice {
+  justify-content: center
+}
+
+.SmpListingCard .SmpBuyButton {
+  min-width: 0;
+  width: 100%
+}
+
+.SmpListingCard.SmpSkeleton b,
+.SmpListingCard.SmpSkeleton small {
+  margin-inline: auto
+}
+
+.SmpListingCard.SmpSkeleton .SmpSkeletonButton {
+  width: 100%
+}
+
+.SmpCardGrid>.LazyLoadedItemWrapper {
+  min-height: 13em
+}
+
+.SmpViewBar {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6em;
+  justify-content: space-between
+}
+
+.SmpViewBar .SmpViewToggle {
+  margin-left: auto
+}
+
+.SmpViewToggle.SmpChoice {
+  flex: none
+}
+
+.SmpViewToggle.SmpChoice .SegmentedToggleOption {
+  min-width: 0;
+  padding-inline: .75em
+}
+
+.SmpColumns {
+  grid-gap: .8em;
+  color: #f6f6f6;
+  display: grid;
+  font-size: .8em;
+  font-weight: 800;
+  gap: .8em;
+  grid-template-columns: 3.1em minmax(0, 1fr) 7em 7.5em;
+  letter-spacing: .08em;
+  padding: 0 calc(.6em + 2px);
+  text-transform: uppercase
+}
+
+.SmpColumns:lang(ar),
+.SmpColumns:lang(hi) {
+  letter-spacing: normal
+}
+
+.SmpColumns span:nth-child(n+3) {
+  text-align: right
+}
+
+.SmpRowText {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: .1em;
+  min-width: 0
+}
+
+.SmpRowText b,
+.SmpRowText small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SmpRowText small {
+  color: #d2d2d2;
+  font-size: .85em
+}
+
+.SmpRowText small>div {
+  display: inline
+}
+
+.SmpRowText small.SmpListingFacts {
+  column-gap: .4em;
+  display: flex;
+  flex-wrap: wrap
+}
+
+.SmpRowText small.SmpListingFacts>span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SmpRowText small.SmpListingFacts>span+span:before {
+  content: "· "
+}
+
+.SmpRowText small.SmpListingFacts div {
+  display: inline
+}
+
+.SmpRowText small.SmpEnchantments {
+  color: inherit;
+  column-gap: .6em;
+  display: flex;
+  flex-wrap: wrap;
+  white-space: normal
+}
+
+.SmpRowText small.SmpEnchantments>span {
+  align-items: center;
+  display: inline-flex;
+  gap: .2em;
+  max-width: 100%
+}
+
+.SmpListingCard .SmpRowText small.SmpEnchantments {
+  justify-content: center
+}
+
+.SmpListingCard .SmpRowText small.SmpEnchantments>span {
+  display: block;
+  text-align: center
+}
+
+.SmpListingCard .SmpRowText small.SmpEnchantments>span>div {
+  display: inline-block;
+  margin-right: .2em;
+  vertical-align: middle
+}
+
+.SmpListingCard .SmpRowText small.SmpListingFacts {
+  align-items: center;
+  align-self: stretch;
+  flex-direction: column;
+  white-space: nowrap
+}
+
+.SmpListingCard .SmpRowText small.SmpListingFacts>span {
+  max-width: 100%
+}
+
+.SmpListingCard .SmpRowText small.SmpListingFacts>span+span:before {
+  content: none
+}
+
+.SmpRowPrice {
+  align-items: baseline;
+  display: flex;
+  gap: .3em;
+  justify-content: flex-end
+}
+
+.SmpRowPrice small {
+  color: #adadad;
+  font-size: .8em
+}
+
+.SmpRowNote {
+  font-size: .9em
+}
+
+.SmpBuyButton {
+  min-width: 7.5em
+}
+
+.SmpProgress {
+  background: #171d33;
+  border: 1px solid #101010;
+  display: block;
+  height: .45em;
+  margin-top: .25em;
+  max-width: 14em;
+  overflow: hidden
+}
+
+.SmpProgress i {
+  background: #1dd06d;
+  display: block;
+  height: 100%
+}
+
+.SmpSkeleton .SmpSkeletonButton,
+.SmpSkeleton .SmpSlot,
+.SmpSkeleton b,
+.SmpSkeleton small {
+  background-color: rgba(23, 29, 51, .3);
+  border: 0;
+  overflow: hidden;
+  position: relative
+}
+
+.SmpSkeleton .SmpSkeletonButton:after,
+.SmpSkeleton .SmpSlot:after,
+.SmpSkeleton b:after,
+.SmpSkeleton small:after {
+  animation: loadingShimmer 1.8s ease-in-out infinite;
+  background-image: linear-gradient(100deg, transparent 35%, hsla(0, 0%, 100%, .07) 50%, transparent 65%);
+  content: "";
+  height: 100%;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 300%
+}
+
+.SmpSkeleton .SmpSkeletonButton[data-off-screen]:after,
+.SmpSkeleton .SmpSlot[data-off-screen]:after,
+.SmpSkeleton b[data-off-screen]:after,
+.SmpSkeleton small[data-off-screen]:after,
+html[data-app-covered] .WholeAppWrapper .SmpSkeleton .SmpSkeletonButton:after,
+html[data-app-covered] .WholeAppWrapper .SmpSkeleton .SmpSlot:after,
+html[data-app-covered] .WholeAppWrapper .SmpSkeleton b:after,
+html[data-app-covered] .WholeAppWrapper .SmpSkeleton small:after {
+  animation-play-state: paused
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .SmpSkeleton .SmpSkeletonButton,
+  .SmpSkeleton .SmpSlot,
+  .SmpSkeleton b,
+  .SmpSkeleton small {
+    background-image: linear-gradient(100deg, transparent 35%, hsla(0, 0%, 100%, .07) 50%, transparent 65%);
+    background-repeat: no-repeat;
+    background-size: 300% 100%
+  }
+
+  .SmpSkeleton .SmpSkeletonButton:after,
+  .SmpSkeleton .SmpSlot:after,
+  .SmpSkeleton b:after,
+  .SmpSkeleton small:after {
+    display: none
+  }
+}
+
+.SmpSkeleton b {
+  display: block;
+  height: 1em;
+  width: 55%
+}
+
+.SmpSkeleton small {
+  display: block;
+  height: .8em;
+  width: 35%
+}
+
+.SmpSkeleton .SmpSkeletonButton {
+  height: 2.4em;
+  width: 7.5em
+}
+
+.SmpChoice {
+  flex-shrink: 1;
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-width: 0
+}
+
+.SmpChoice .SegmentedToggleOption {
+  min-width: 2.6em;
+  padding-inline: .7em;
+  white-space: nowrap
+}
+
+@media(pointer:coarse) {
+  .SmpChoice .SegmentedToggleOption {
+    min-height: 44px
+  }
+
+  .SmpChoice .SegmentedToggleOption:before {
+    content: none
+  }
+}
+
+.SmpLoader {
+  display: inline-flex;
+  flex: none;
+  font-size: 1.1em
+}
+
+.SmpStepper {
+  align-items: stretch;
+  background: #2e3a66;
+  border: 1px solid #101010;
+  display: flex;
+  min-height: max(2.8em, 44px)
+}
+
+.SmpStepButton {
+  background: #3c4b68;
+  border: 0;
+  cursor: pointer;
+  flex: none;
+  font-size: 1.3em;
+  line-height: 1;
+  touch-action: manipulation;
+  width: max(2.8em, 44px)
+}
+
+@media(hover:hover) {
+  .SmpStepButton:hover {
+    background: color-mix(in Oklab, #3c4b68 85%, #fff)
+  }
+}
+
+.SmpStepButton.pad-focused {
+  background: color-mix(in Oklab, #3c4b68 85%, #fff)
+}
+
+@media(hover:none) {
+  .SmpStepButton:active {
+    background: color-mix(in Oklab, #3c4b68 85%, #fff)
+  }
+}
+
+.SmpStepButton:disabled {
+  color: #949494;
+  cursor: default
+}
+
+.SmpStepperInput.TextInput {
+  font-feature-settings: "tnum";
+  border: 0;
+  flex: 1 1;
+  font-size: 1.1em;
+  font-variant-numeric: tabular-nums;
+  min-width: 3.5em;
+  text-align: center;
+  width: 6em
+}
+
+.SmpIconButton {
+  background: #3c4b68;
+  border: 1px solid #101010;
+  cursor: pointer;
+  height: 2em;
+  line-height: 1;
+  padding: 0;
+  position: relative;
+  width: 2em
+}
+
+@media(hover:hover) {
+  .SmpIconButton:hover {
+    background: color-mix(in Oklab, #3c4b68 85%, #fff)
+  }
+}
+
+.SmpIconButton.pad-focused {
+  background: color-mix(in Oklab, #3c4b68 85%, #fff)
+}
+
+@media(hover:none) {
+  .SmpIconButton:active {
+    background: color-mix(in Oklab, #3c4b68 85%, #fff)
+  }
+}
+
+@media(pointer:coarse) {
+  .SmpIconButton:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.SmpStatus {
+  align-items: center;
+  background: #171d33;
+  border: 0;
+  border-top: 1px solid #101010;
+  cursor: default;
+  display: flex;
+  gap: 1em;
+  grid-area: status;
+  min-height: 2.5em;
+  padding: .4em 1.3em;
+  position: relative;
+  text-align: left;
+  transition: background-color .4s
+}
+
+.SmpStatus.SmpStatusHasHistory {
+  cursor: pointer
+}
+
+.SmpStatus small {
+  color: #adadad;
+  white-space: nowrap
+}
+
+.SmpStatus.SmpStatusWaiting {
+  box-shadow: inset .3em 0 0 #ffb914;
+  color: #d2d2d2;
+  cursor: progress
+}
+
+.SmpStatus.SmpStatusFresh {
+  background: #1dd06d;
+  font-weight: 700;
+  transition: none
+}
+
+.SmpStatus.SmpStatusFresh small {
+  color: #fff
+}
+
+.SmpStatusText {
+  align-items: center;
+  animation: SmpStatusIn .2s ease-out;
+  display: flex;
+  flex: 1 1;
+  gap: .5em;
+  min-width: 0
+}
+
+@keyframes SmpStatusIn {
+  0% {
+    opacity: 0;
+    transform: translateY(.3em)
+  }
+}
+
+.SmpStatusHistory {
+  bottom: 3.2em;
+  display: flex;
+  flex-direction: column;
+  gap: .3em;
+  left: 1em;
+  max-height: 50%;
+  overflow-y: auto;
+  padding: .6em;
+  position: absolute;
+  right: 1em;
+  z-index: 3
+}
+
+.RankSubscriptionManage {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.4rem;
+  gap: .6rem
+}
+
+.RankSubscriptionManage .RankSubscriptionManageStatus {
+  color: #fff
+}
+
+.RankSubscriptionManage .RankSubscriptionManageWarning {
+  color: #ffd572
+}
+
+.RankSubscriptionManage .RankSubscriptionManageActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem
+}
+
+.RankSubscriptionManage .RankSubscriptionManageError,
+.RankSubscriptionManage.RankSubscriptionManageError {
+  color: #f39898
+}
+
+.SmpItemHeader {
+  align-items: center;
+  display: flex;
+  flex: 1 1;
+  gap: .8em;
+  min-width: 0
+}
+
+.SmpItemHeader .SmpViewToggle {
+  margin-left: auto
+}
+
+.SmpBackButton {
+  flex: none
+}
+
+.SmpItemHeaderText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.SmpItemHeaderText b {
+  font-size: 1.25em
+}
+
+.SmpItemHeaderText small {
+  color: #d2d2d2
+}
+
+.SmpCatalogueSection h4 {
+  align-items: baseline;
+  color: #f6f6f6;
+  display: flex;
+  font-size: .8em;
+  font-weight: 800;
+  gap: 1em;
+  letter-spacing: .08em;
+  margin: .3em 0 .4em;
+  text-transform: uppercase
+}
+
+.SmpCatalogueSection h4:lang(ar),
+.SmpCatalogueSection h4:lang(hi) {
+  letter-spacing: normal
+}
+
+.SmpCatalogueGrid {
+  grid-gap: .4em;
+  display: grid;
+  gap: .4em;
+  grid-template-columns: repeat(auto-fill, minmax(6.5em, 1fr))
+}
+
+.SmpCatalogueTile {
+  align-items: center;
+  background: rgba(57, 73, 128, .4);
+  border: 1px solid #101010;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: .25em;
+  height: 100%;
+  min-width: 0;
+  padding: .5em .25em;
+  width: 100%
+}
+
+@media(hover:hover) {
+  .SmpCatalogueTile:hover {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.SmpCatalogueTile.pad-focused {
+  background: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .SmpCatalogueTile:active {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.SmpCatalogueTile {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 6.5em
+}
+
+.SmpCatalogueTile span {
+  font-size: .8em;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SmpCatalogueGrid>.LazyLoadedItemWrapper {
+  min-height: 6.6em;
+  min-width: 0
+}
+
+.SmpList>.LazyLoadedItemWrapper {
+  min-height: 4em
+}
+
+.SmpTradeForm {
+  display: flex;
+  flex-direction: column;
+  gap: .7em;
+  padding: .9em
+}
+
+.SmpTradeFormHead {
+  align-items: center;
+  display: flex;
+  justify-content: space-between
+}
+
+.SmpTradeFormHead b {
+  font-size: 1.15em
+}
+
+.SmpPicker {
+  display: flex;
+  gap: .3em;
+  overflow-x: auto;
+  overscroll-behavior: contain;
+  padding-bottom: .3em
+}
+
+.SmpPickerSlot {
+  background: rgba(57, 73, 128, .4);
+  border: 1px solid #101010;
+  cursor: pointer;
+  flex: none;
+  padding: .15em
+}
+
+@media(hover:hover) {
+  .SmpPickerSlot:hover {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.SmpPickerSlot.pad-focused {
+  background: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .SmpPickerSlot:active {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.SmpPickerSlot.SmpPickerSlotOn {
+  background: #2e80ee;
+  outline: 1px solid #fff;
+  outline-offset: -1px
+}
+
+.SmpItemSearch {
+  display: flex;
+  flex-direction: column;
+  gap: .5em
+}
+
+.SmpPickedName {
+  align-items: center;
+  display: flex;
+  font-size: 1.1em;
+  gap: .5em
+}
+
+.SmpFormGrid {
+  grid-gap: .9em;
+  display: grid;
+  gap: .9em;
+  grid-template-columns: 1fr 1fr
+}
+
+.SmpField {
+  display: flex;
+  flex-direction: column;
+  gap: .4em;
+  min-width: 0
+}
+
+.SmpField .SmpChoice {
+  align-self: flex-start
+}
+
+.SmpField>span {
+  align-items: baseline;
+  color: #d2d2d2;
+  display: flex;
+  font-size: .9em;
+  gap: .6em
+}
+
+.SmpTradeSummary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3em 1em;
+  justify-content: space-between
+}
+
+.SmpTradeSummary small {
+  color: #adadad
+}
+
+.SmpSubmit {
+  align-self: stretch
+}
+
+.SmpInventoryGrid {
+  grid-gap: .35em;
+  display: grid;
+  gap: .35em;
+  grid-template-columns: repeat(auto-fill, minmax(4.4em, 1fr))
+}
+
+.SmpInventorySlot {
+  align-items: center;
+  background: rgba(57, 73, 128, .4);
+  border: 1px solid #101010;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font-size: .85em;
+  gap: .15em;
+  padding: .3em 0 .35em
+}
+
+@media(hover:hover) {
+  .SmpInventorySlot:hover {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.SmpInventorySlot.pad-focused {
+  background: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .SmpInventorySlot:active {
+    background: rgba(57, 73, 128, .6)
+  }
+}
+
+.SmpInventorySlot.SmpInventorySlotOn {
+  background: #2e80ee;
+  outline: 1px solid #fff;
+  outline-offset: -1px
+}
+
+.SmpInventorySlot .SmpSlot {
+  height: 3.7em;
+  width: 3.7em
+}
+
+.SmpSellBar {
+  align-items: center;
+  bottom: -1.5em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .7em;
+  padding: .7em;
+  position: sticky
+}
+
+.SmpSellBar.SmpSellBarIdle {
+  justify-content: center
+}
+
+.PlayerProfile.PlayerProfilePortrait .PlayerProfileSocialLinksList {
+  grid-template-columns: 1fr
+}
+
+.PlayerProfileSocialLinks {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLinksList {
+  grid-gap: .6rem;
+  display: grid;
+  gap: .6rem;
+  grid-template-columns: repeat(auto-fill, minmax(max(min(100%, 18rem), (100% - .6rem)/2), 1fr));
+  max-width: 50rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  gap: .85rem;
+  min-height: 3.9rem;
+  padding: 0 .85rem;
+  position: relative;
+  text-align: left;
+  transition: --boxOffset .1s, background-color .2s
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkMain {
+  align-items: center;
+  color: inherit;
+  display: flex;
+  flex: 1 1;
+  gap: .85rem;
+  min-width: 0;
+  padding: .7rem 0;
+  text-decoration: none
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  height: 2.5rem;
+  justify-content: center;
+  overflow: hidden;
+  width: 2.5rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon svg:not(.YoutubeIcon) {
+  height: 100%;
+  width: 100%
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkIcon.PlayerProfileSocialLinkIconYoutube {
+  min-width: 2.5rem;
+  overflow: visible;
+  width: auto
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-width: 0
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText .PlayerProfileSocialLinkName {
+  font-weight: 800;
+  word-break: break-word
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkText .PlayerProfileSocialLinkCount {
+  font-size: .85rem
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkArrow {
+  flex-shrink: 0;
+  font-size: .9rem;
+  opacity: .7
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton {
+  --boxBackground: rgba(0, 0, 0, .2);
+  align-items: center;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font-size: .95rem;
+  height: 2rem;
+  justify-content: center;
+  padding: 0;
+  transition: background-color .2s;
+  width: 2rem
+}
+
+@media(hover:hover) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton:hover {
+    --boxBackground: rgba(57, 73, 128, .6)
+  }
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton.pad-focused {
+  --boxBackground: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLink .PlayerProfileSocialLinkEditButton:active {
+    --boxBackground: rgba(57, 73, 128, .6)
+  }
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked {
+  cursor: pointer;
+  opacity: .85
+}
+
+@media(hover:hover) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:hover {
+    opacity: 1
+  }
+}
+
+.PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked.pad-focused {
+  opacity: 1
+}
+
+@media(hover:none) {
+  .PlayerProfileSocialLinks .PlayerProfileSocialLinkUnlinked:active {
+    opacity: 1
+  }
+}
+
+.SmpShopHost {
+  container: smpshop/inline-size;
+  font-size: max(1.2rem, 11px)
+}
+
+.SmpShop,
+.SmpShopHost {
+  height: 100%;
+  position: relative;
+  width: 100%
+}
+
+.SmpShop {
+  color: #fff;
+  display: grid;
+  grid-template: "head" auto "body" 1fr "status" auto/1fr;
+  min-height: 0
+}
+
+.SmpShop button {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit
+}
+
+.SmpShop b {
+  font-weight: 700
+}
+
+.SmpHeader {
+  background: rgba(46, 58, 102, .9);
+  border-bottom: 1px solid #101010;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  grid-area: head;
+  justify-content: center;
+  min-height: calc(4rem + max(1rem, 14px) + var(--notchTop));
+  min-width: 0;
+  padding: calc(.8em + var(--notchTop)) max(7rem + 1em, max(1.3em, (100% - 48em)/2 + 1.3em)) .8em max(1.3em, (100% - 48em)/2 + 1.3em)
+}
+
+@media(max-width:600px) {
+  .SmpHeader {
+    min-height: calc(max(4rem, 48px) + max(1rem, 14px) + var(--notchTop))
+  }
+}
+
+.SmpHeaderTitle {
+  min-width: 0
+}
+
+.SmpHeaderTitle h2 {
+  align-items: center;
+  color: #ffb914;
+  display: flex;
+  font-size: 1.5em;
+  gap: .4em;
+  margin: 0;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.SmpHeaderTitle h2 .svg-inline--fa,
+.SmpHeaderTitle h2.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SmpHeaderTitle h2 .svg-inline--fa path:only-of-type,
+.SmpHeaderTitle h2.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SmpHeaderTitle p {
+  color: #d2d2d2;
+  font-size: .9em;
+  margin: .15em 0 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SmpStatus {
+  padding-inline: max(1.3em, (100% - 48em)/2 + 1.3em)
+}
+
+.SmpStatusHistory {
+  left: max(1em, (100% - 48em)/2);
+  right: max(1em, (100% - 48em)/2)
+}
+
+.SmpBody {
+  contain: layout style paint;
+  grid-area: body;
+  isolation: isolate;
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y
+}
+
+.SmpScreen {
+  border: 0;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font-size: 1em;
+  gap: .7em;
+  margin-inline: auto;
+  max-width: 48em;
+  padding: 1em 1.3em 1.5em;
+  white-space: normal;
+  width: 100%
+}
+
+.SmpTopBar {
+  align-items: stretch;
+  display: flex;
+  gap: .6em
+}
+
+.SmpTopBar .NewButton {
+  flex: none
+}
+
+.SmpSearch {
+  flex: 1 1;
+  min-width: 0
+}
+
+.SmpSearchInput.TextInput {
+  box-sizing: border-box;
+  font-size: 1.05em;
+  height: 100%;
+  min-height: 2.6em;
+  padding: .4em .8em;
+  width: 100%
+}
+
+.SmpSectionTitle {
+  color: #f6f6f6;
+  font-size: .8em;
+  font-weight: 800;
+  letter-spacing: .08em;
+  margin: .5em 0 0;
+  text-transform: uppercase
+}
+
+.SmpSectionTitle:lang(ar),
+.SmpSectionTitle:lang(hi) {
+  letter-spacing: normal
+}
+
+.SmpListingsTitle {
+  align-items: center;
+  column-gap: .8em;
+  display: flex;
+  flex-wrap: wrap
+}
+
+.SmpLink.SmpHyperLimit {
+  align-items: center;
+  background-color: rgba(46, 128, 238, .25);
+  border: 1px solid rgba(88, 153, 241, .6);
+  display: inline-flex;
+  font: inherit;
+  font-size: max(1em, 13px);
+  gap: .3em;
+  padding: .3em .7em;
+  position: relative
+}
+
+@media(pointer:coarse) {
+  .SmpLink.SmpHyperLimit:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.SmpLink.SmpHyperLimit .HyperRankLogo {
+  height: 1.2em
+}
+
+.SmpMuted {
+  color: #adadad
+}
+
+.SmpLink {
+  background: none;
+  border: 0;
+  color: #82b3f5;
+  cursor: pointer;
+  letter-spacing: 0;
+  padding: 0;
+  text-transform: none
+}
+
+@media(hover:hover) {
+  .SmpLink:hover {
+    color: #f6f6f6
+  }
+}
+
+.SmpLink.pad-focused {
+  color: #f6f6f6
+}
+
+@media(hover:none) {
+  .SmpLink:active {
+    color: #f6f6f6
+  }
+}
+
+.SmpEmpty {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  flex-direction: column;
+  gap: .2em;
+  padding: 1.6em 1em;
+  text-align: center
+}
+
+.SmpEmpty b {
+  color: #fff
+}
+
+@container smpshop (max-width: 36em) {
+  .SmpHeader {
+    padding: calc(.6em + var(--notchTop)) calc(7rem + .5em) .6em .9em
+  }
+
+  .SmpHeaderTitle h2 {
+    font-size: 1.2em
+  }
+
+  .SmpHeaderTitle p {
+    display: none
+  }
+
+  .SmpScreen {
+    padding: .7em .7em 1.2em
+  }
+
+  .SmpListingRow {
+    grid-template: "slot text text" auto "slot price buy" auto/3.1em minmax(0, 1fr) auto;
+    row-gap: .3em
+  }
+
+  .SmpListingRow .SmpSlot {
+    grid-area: slot
+  }
+
+  .SmpListingRow .SmpRowText {
+    grid-area: text
+  }
+
+  .SmpListingRow .SmpRowPrice {
+    grid-area: price;
+    justify-content: flex-start
+  }
+
+  .SmpListingRow .SmpBuyButton {
+    grid-area: buy;
+    min-width: 0
+  }
+
+  .SmpRowText b,
+  .SmpRowText small {
+    overflow-wrap: anywhere;
+    white-space: normal
+  }
+
+  .SmpColumns {
+    display: none
+  }
+
+  .SmpItemHeader {
+    gap: .5em
+  }
+
+  .SmpItemHeader .SmpSlot-big {
+    height: 3.1em;
+    width: 3.1em
+  }
+
+  .SmpItemHeaderText b {
+    font-size: 1.1em
+  }
+
+  .SmpRowText small.SmpListingFacts {
+    flex-direction: column
+  }
+
+  .SmpRowText small.SmpListingFacts>span+span:before {
+    content: none
+  }
+
+  .SmpCardGrid {
+    gap: .4em;
+    grid-template-columns: repeat(auto-fill, minmax(8em, 1fr))
+  }
+
+  .SmpRow {
+    flex-wrap: wrap
+  }
+
+  .SmpOrderRow .SmpChoice {
+    flex: 1 1
+  }
+
+  .SmpFormGrid {
+    grid-template-columns: 1fr
+  }
+}
+
+@media(max-height:500px)and (orientation:landscape) {
+  .SmpHeaderTitle p {
+    display: none
+  }
+
+  .SmpHeader {
+    padding: calc(.4em + var(--notchTop)) max(7rem + .5em, max(1em, (100% - 48em)/2 + 1em)) .4em max(1em, (100% - 48em)/2 + 1em)
+  }
+
+  .SmpHeaderTitle h2 {
+    font-size: 1.25em
+  }
+
+  .SmpScreen {
+    padding: .7em .8em 1em
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .SmpShop * {
+    animation: none !important;
+    transition: none !important
+  }
+}
+
+.DeleteAccountSubtitle .DeleteAccountSubtitleNote {
+  padding-top: 1rem
+}
+
+.DeleteAccountSubtitle .DeleteAccountSubtitleLinks {
+  margin: .75rem auto 0;
+  max-width: 100%;
+  text-align: left;
+  width: 24rem
+}
+
+.LoadoutShopHost {
+  container: loadoutshop/inline-size;
+  font-size: max(1.2rem, 11px);
+  height: 100%;
+  position: relative;
+  width: 100%
+}
+
+.LoadoutShop {
+  color: #fff;
+  display: grid;
+  grid-template: "head head" auto "slots picker" 1fr/14em 1fr;
+  height: 100%;
+  min-height: 0;
+  width: 100%
+}
+
+.LoadoutShop button {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit
+}
+
+.LoadoutShop .LoadoutHeader {
+  align-content: center;
+  align-items: baseline;
+  background: rgba(46, 58, 102, .9);
+  border-bottom: 1px solid #101010;
+  box-sizing: border-box;
+  column-gap: .8em;
+  display: flex;
+  flex-wrap: wrap;
+  grid-area: head;
+  min-height: calc(4rem + max(1rem, 14px) + var(--notchTop));
+  padding: calc(.8em + var(--notchTop)) calc(7rem + 1em) .6em 1.2em
+}
+
+@media(max-width:600px) {
+  .LoadoutShop .LoadoutHeader {
+    min-height: calc(max(4rem, 48px) + max(1rem, 14px) + var(--notchTop))
+  }
+}
+
+.LoadoutShop .LoadoutHeader h2 {
+  color: #ffb914;
+  font-size: 1.5em;
+  margin: 0;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.LoadoutShop .LoadoutHeader h2 .svg-inline--fa,
+.LoadoutShop .LoadoutHeader h2.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LoadoutShop .LoadoutHeader h2 .svg-inline--fa path:only-of-type,
+.LoadoutShop .LoadoutHeader h2.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LoadoutShop .LoadoutHeader p {
+  color: #d2d2d2;
+  font-size: .9em;
+  margin: 0
+}
+
+@media(max-width:600px) {
+  .LoadoutShop .LoadoutHeader {
+    padding-right: calc(5.5rem + 1em)
+  }
+}
+
+.LoadoutShop .LoadoutSlots {
+  background: rgba(46, 58, 102, .9);
+  border-right: 1px solid #101010;
+  display: flex;
+  flex-direction: column;
+  grid-area: slots;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 1.2em;
+  scrollbar-color: #3c4b68 #2e3a66;
+  scrollbar-width: thin
+}
+
+.LoadoutShop .LoadoutSlots::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.LoadoutShop .LoadoutSlots::-webkit-scrollbar-track {
+  background-color: #2e3a66
+}
+
+.LoadoutShop .LoadoutSlots::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.LoadoutShop .LoadoutSlot {
+  align-items: center;
+  background: none;
+  background: #394980;
+  border: 2px solid #101010;
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  gap: .7em;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 3.6em;
+  padding: .45em .6em .45em .45em;
+  position: relative;
+  text-align: inherit;
+  text-align: left;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .LoadoutShop .LoadoutSlot {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .LoadoutShop .LoadoutSlot:hover {
+    background: #425595
+  }
+}
+
+.LoadoutShop .LoadoutSlot.pad-focused {
+  background: #425595
+}
+
+@media(hover:none) {
+  .LoadoutShop .LoadoutSlot:active {
+    background: #425595
+  }
+}
+
+.LoadoutShop .LoadoutSlot.LoadoutSlotSelected {
+  background: #2e80ee;
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.LoadoutShop .LoadoutSlot.LoadoutSlotEmpty .LoadoutSlotText b {
+  color: #d2d2d2
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotArt {
+  background: #171d33;
+  display: grid;
+  flex: none;
+  font-size: 1.1em;
+  height: 2.7em;
+  place-items: center;
+  width: 2.7em
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotArt>* {
+  height: 85%;
+  width: 85%
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotArt .svg-inline--fa {
+  height: 1.2em;
+  width: auto
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotText small {
+  color: #77e3a7;
+  font-size: .7em;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotText small:lang(ar),
+.LoadoutShop .LoadoutSlot .LoadoutSlotText small:lang(hi) {
+  letter-spacing: normal
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotText b {
+  font-size: 1.05em;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
+  white-space: nowrap
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotText b .svg-inline--fa,
+.LoadoutShop .LoadoutSlot .LoadoutSlotText b.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LoadoutShop .LoadoutSlot .LoadoutSlotText b .svg-inline--fa path:only-of-type,
+.LoadoutShop .LoadoutSlot .LoadoutSlotText b.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LoadoutShop .LoadoutStep {
+  align-items: center;
+  color: #d2d2d2;
+  display: flex;
+  font-size: .85em;
+  gap: .5em;
+  padding: .3em 0 .3em 1.1em
+}
+
+.LoadoutShop .LoadoutStep .LoadoutStepArrow {
+  color: #adadad;
+  rotate: 90deg
+}
+
+.LoadoutShop .LoadoutStep span {
+  align-items: center;
+  display: inline-flex;
+  font-weight: 800;
+  gap: .3em;
+  white-space: nowrap
+}
+
+.LoadoutShop .LoadoutStep.LoadoutStepReached,
+.LoadoutShop .LoadoutStep.LoadoutStepReached .LoadoutStepArrow {
+  color: #1dd06d
+}
+
+.LoadoutShop .LoadoutPicker {
+  box-sizing: border-box;
+  grid-area: picker;
+  min-height: 0;
+  min-width: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1.2em 1.2em 1.5em;
+  scrollbar-color: #3c4b68 #2e3a66;
+  scrollbar-width: thin;
+  touch-action: pan-y
+}
+
+.LoadoutShop .LoadoutPicker::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.LoadoutShop .LoadoutPicker::-webkit-scrollbar-track {
+  background-color: #2e3a66
+}
+
+.LoadoutShop .LoadoutPicker::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.LoadoutShop .LoadoutPicker {
+  contain: layout style paint;
+  isolation: isolate
+}
+
+.LoadoutShop .LoadoutPickerNote {
+  color: #d2d2d2;
+  font-size: .9em;
+  margin: 0 0 .7em
+}
+
+.LoadoutShop .LoadoutPickerNote .LoadoutGold {
+  color: #ffb914
+}
+
+@container loadoutshop (max-width: 44em) {
+  .LoadoutShop {
+    grid-template: "head" auto "slots" auto "picker" 1fr/1fr
+  }
+
+  .LoadoutShop .LoadoutSlots {
+    align-items: stretch;
+    border-bottom: 1px solid #101010;
+    border-right: 0;
+    flex-direction: row;
+    overflow: visible;
+    padding: .6em 1.2em
+  }
+
+  .LoadoutShop .LoadoutSlot {
+    flex: 1 1;
+    min-width: 0
+  }
+
+  .LoadoutShop .LoadoutStep {
+    flex-direction: column;
+    gap: .1em;
+    justify-content: center;
+    padding: 0 .35em
+  }
+
+  .LoadoutShop .LoadoutStep .LoadoutStepArrow {
+    rotate: none
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .LoadoutShop {
+    grid-template: "head" auto "slots" auto "picker" 1fr/minmax(0, 1fr)
+  }
+
+  .LoadoutShop .LoadoutSlots {
+    flex-direction: column;
+    max-height: 15em;
+    overflow-y: auto
+  }
+
+  .LoadoutShop .LoadoutSlot {
+    flex: none
+  }
+
+  .LoadoutShop .LoadoutStep {
+    flex-direction: row;
+    gap: .5em;
+    justify-content: flex-start;
+    padding: .3em 0 .3em 1.1em
+  }
+
+  .LoadoutShop .LoadoutStep .LoadoutStepArrow {
+    rotate: 90deg
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .LoadoutShop .LoadoutSlot {
+    min-height: 3em;
+    padding-block: .3em
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px)and (pointer:coarse) {
+  .LoadoutShop .LoadoutSlot {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .LoadoutShop .LoadoutStep {
+    padding-block: .15em
+  }
+}
+
+.BlockedAndIgnoredPlayers .BlockedAndIgnoredPlayersError {
+  align-items: center;
+  color: #f39898;
+  display: flex;
+  font-size: 1rem;
+  gap: .75rem
+}
+
+.BlockedAndIgnoredPlayers .BlockedAndIgnoredPlayersEmpty {
+  color: #d2d2d2;
+  font-size: 1rem
+}
+
+.BlockedAndIgnoredPlayers .BlockedAndIgnoredPlayersList {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  max-height: 20rem;
+  overflow-y: auto;
+  padding: 0
+}
+
+.BlockedAndIgnoredPlayers .BlockedAndIgnoredPlayersList .BlockedAndIgnoredPlayer {
+  align-items: center;
+  display: flex;
+  font-size: 1rem;
+  gap: .75rem
+}
+
+.BlockedAndIgnoredPlayers .BlockedAndIgnoredPlayersList .BlockedAndIgnoredPlayer .BlockedAndIgnoredPlayerName {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis
+}
+
+.BlockedAndIgnoredPlayers .BlockedAndIgnoredPlayersList .BlockedAndIgnoredPlayer .DarkBlueButton {
+  margin-left: auto
+}
+
+.LoadoutShop .LoadoutGunGrid {
+  grid-gap: .7em;
+  display: grid;
+  gap: .7em;
+  grid-template-columns: repeat(auto-fill, minmax(12.5em, 1fr))
+}
+
+.LoadoutShop .LoadoutPerkGrid {
+  grid-gap: .7em;
+  display: grid;
+  gap: .7em;
+  grid-template-columns: repeat(auto-fill, minmax(15em, 1fr))
+}
+
+.LoadoutShop .LoadoutCard {
+  background: #394980;
+  border: 2px solid #101010;
+  display: flex;
+  flex-direction: column;
+  gap: .5em;
+  padding: .6em;
+  position: relative
+}
+
+.LoadoutShop .LoadoutCard.LoadoutCardEquipped {
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.LoadoutShop .LoadoutCard .LoadoutCardLock {
+  color: #d2d2d2;
+  position: absolute;
+  right: .5em;
+  top: .5em
+}
+
+.LoadoutShop .LoadoutCard .LoadoutCardTitle {
+  display: flex;
+  flex-direction: column;
+  min-width: 0
+}
+
+.LoadoutShop .LoadoutCard .LoadoutCardTitle b {
+  font-size: 1.1em;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.LoadoutShop .LoadoutCard .LoadoutCardTitle b .svg-inline--fa,
+.LoadoutShop .LoadoutCard .LoadoutCardTitle b.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.LoadoutShop .LoadoutCard .LoadoutCardTitle b .svg-inline--fa path:only-of-type,
+.LoadoutShop .LoadoutCard .LoadoutCardTitle b.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.LoadoutShop .LoadoutCard .LoadoutCardTitle small {
+  color: #d2d2d2;
+  font-size: .8em
+}
+
+.LoadoutShop .LoadoutGunArt {
+  background: #171d33;
+  height: 4em
+}
+
+.LoadoutShop .LoadoutGunArt .GunItem {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: contain;
+  height: 3em;
+  padding-bottom: 0;
+  width: 6em
+}
+
+.LoadoutShop .LoadoutStats {
+  grid-column-gap: .6em;
+  grid-row-gap: .3em;
+  align-items: center;
+  column-gap: .6em;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  row-gap: .3em
+}
+
+.LoadoutShop .LoadoutStats .LoadoutStat {
+  display: contents
+}
+
+.LoadoutShop .LoadoutStats .LoadoutStat span {
+  color: #f6f6f6;
+  font-size: .65em;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase
+}
+
+.LoadoutShop .LoadoutStats .LoadoutStat span:lang(ar),
+.LoadoutShop .LoadoutStats .LoadoutStat span:lang(hi) {
+  letter-spacing: normal
+}
+
+.LoadoutShop .LoadoutStats .LoadoutBar {
+  background: #171d33;
+  height: .45em
+}
+
+.LoadoutShop .LoadoutStats .LoadoutBar i {
+  background: #fff;
+  display: block;
+  height: 100%
+}
+
+.LoadoutShop .LoadoutStats .LoadoutBar i.LoadoutBarBetter {
+  background: #1dd06d
+}
+
+.LoadoutShop .LoadoutStats .LoadoutBar i.LoadoutBarWorse {
+  background: #ee6f6f
+}
+
+.LoadoutShop .LoadoutPerkCard {
+  grid-column-gap: .7em;
+  column-gap: .7em;
+  display: grid;
+  grid-template: "icon title" auto "foot foot" auto/auto 1fr
+}
+
+.LoadoutShop .LoadoutPerkCard .LoadoutPerkIcon {
+  background: #171d33;
+  display: grid;
+  font-size: 1.1em;
+  grid-area: icon;
+  height: 2.8em;
+  place-items: center;
+  width: 2.8em
+}
+
+.LoadoutShop .LoadoutPerkCard .LoadoutCardTitle {
+  grid-area: title;
+  padding-right: 1.2em
+}
+
+.LoadoutShop .LoadoutPerkCard .LoadoutCardFoot {
+  grid-area: foot
+}
+
+.LoadoutShop .LoadoutCardFoot {
+  align-items: center;
+  display: flex;
+  gap: .5em;
+  justify-content: space-between;
+  margin-top: auto;
+  min-height: 2.4em
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutCardState {
+  color: #f6f6f6;
+  font-size: .75em;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutCardState:lang(ar),
+.LoadoutShop .LoadoutCardFoot .LoadoutCardState:lang(hi) {
+  letter-spacing: normal
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutCardState {
+  align-items: center;
+  display: inline-flex;
+  gap: .35em
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutCardState.LoadoutCardStateEquipped {
+  color: #ffb914
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutPrice {
+  align-items: center;
+  background: #171d33;
+  color: #ffb914;
+  display: inline-flex;
+  font-size: 1.05em;
+  font-weight: 800;
+  gap: .3em;
+  padding: .15em .45em;
+  white-space: nowrap
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutPrice.LoadoutPriceShort {
+  color: #f39898
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutPrice .LoadoutPriceIcon {
+  display: inline-grid;
+  height: 1.1em;
+  place-items: center;
+  width: 1.1em
+}
+
+.LoadoutShop .LoadoutCardFoot .LoadoutCardButton {
+  font-size: .9em;
+  min-height: 2.2em;
+  padding: 0 .9em
+}
+
+@media(pointer:coarse) {
+  .LoadoutShop .LoadoutCardFoot .LoadoutCardButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .LoadoutShop .LoadoutCard {
+    gap: .35em;
+    padding: .45em
+  }
+
+  .LoadoutShop .LoadoutGunArt {
+    height: 2.8em
+  }
+
+  .LoadoutShop .LoadoutGunArt .GunItem {
+    height: 2.2em;
+    width: 4.4em
+  }
+
+  .LoadoutShop .LoadoutPerkCard .LoadoutPerkIcon {
+    height: 2.4em;
+    width: 2.4em
+  }
+}
+
+.SettingsMenuInviteHeader,
+.SettingsMenuLanguageLabel {
+  margin-bottom: .5rem
+}
+
+.SettingsMenuLanguageOption {
+  align-items: center;
+  display: flex;
+  gap: 1rem
+}
+
+.SettingsMenuLanguageOption img {
+  -ms-interpolation-mode: nearest-neighbor;
+  height: 1.2rem;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  width: 1.8rem
+}
+
+.SettingsMenuLanguageOptionCode {
+  color: #949494
+}
+
+.BedwarsShopHost {
+  container-type: size;
+  contain-intrinsic-size: 90vw 60vh;
+  --bwBar: 14px;
+  align-items: center;
+  align-self: stretch;
+  color: #fff;
+  display: flex;
+  flex: 1 1;
+  font-size: max(1.2rem, 12px);
+  min-width: 0;
+  position: relative
+}
+
+.BedwarsShopHost.BedwarsShopTouch {
+  --bwBar: 24px
+}
+
+.BedwarsShopHost.BedwarsShopScrolls .BedwarsShop {
+  --bwBarSpace: calc(var(--bwBar) + var(--bwGap))
+}
+
+.BedwarsShopHost.BedwarsShopFullTiles .BedwarsShop {
+  --bwTileH: max(64px, var(--bwTileFullH))
+}
+
+.BedwarsShopHost:not(.BedwarsShopScrolls) .BedwarsShopRows {
+  padding-right: calc(var(--bwBar) + var(--bwGap))
+}
+
+.BedwarsShopHost button {
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit
+}
+
+.BedwarsShopHost .BedwarsShop {
+  --bwGap: max(0.4em, 5px);
+  --bwPad: max(0.55em, 6px);
+  --bwTab: max(3.4em, 44px);
+  --bwMargin: max(0.5em, 6px);
+  --bwBarSpace: 0px;
+  --bwTileCap: 10.5em;
+  --bwChipH: max(1.3em, 16px);
+  --bwCloseW: 7rem;
+  --bwCloseH: 4rem;
+  --bwTop: var(--notchTop);
+  --bwRight: calc(var(--bwCloseW) + max(1rem, 14px));
+  --bwLeft: calc(var(--bwCloseW) + max(1rem, 14px) + var(--notchLeft));
+  --bwChromeW: calc(var(--bwPad)*2 + var(--bwBarSpace) + (var(--bwCols) + 1)*var(--bwGap) + 4px);
+  --bwTileW: max(var(--bwTileMinW), min(var(--bwTileCap), (100cqw - var(--bwLeft) - var(--bwRight) - var(--bwChromeW))/var(--bwCols)));
+  --bwPanelW: calc(var(--bwCols)*var(--bwTileW) + var(--bwChromeW));
+  --bwRowH: calc((100cqh - var(--bwTop) - var(--bwMargin)*2 - var(--bwPad)*3 - var(--bwTab) - (var(--bwRows) + 1)*var(--bwGap) - 3px - 0.25rem)/var(--bwRows));
+  --bwTileFullH: max(var(--bwTileW) * 1.1, 8em);
+  --bwTileH: max(64px, min(var(--bwRowH), var(--bwTileFullH)));
+  grid-gap: var(--bwPad);
+  box-sizing: border-box;
+  display: grid;
+  gap: var(--bwPad);
+  grid-template-rows: auto minmax(0, 1fr);
+  margin: var(--bwTop) 0 0 clamp(var(--bwLeft), (100cqw + var(--notchLeft) - var(--bwPanelW))/2, 100cqw - var(--bwPanelW) - var(--bwRight));
+  max-height: calc(100cqh - var(--bwTop) - var(--bwMargin)*2);
+  padding: var(--bwPad);
+  position: relative
+}
+
+@container (max-width: 1000px) {
+  .BedwarsShopHost .BedwarsShop {
+    --bwTileCap: 8.5em;
+    --bwLeft: calc(var(--bwMargin) + var(--notchLeft))
+  }
+}
+
+@media(max-width:600px) {
+  .BedwarsShopHost .BedwarsShop {
+    --bwCloseW: 5.5rem;
+    --bwCloseH: max(4rem, 48px)
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .BedwarsShopHost .BedwarsShop {
+    --bwTop: calc(var(--notchTop) + var(--bwCloseH) + var(--bwGap));
+    --bwRight: var(--bwMargin)
+  }
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopClose {
+  left: calc(100% + 1px);
+  position: absolute;
+  top: -1px
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .BedwarsShopHost .BedwarsShop .BedwarsShopClose {
+    bottom: calc(100% + 1px + var(--bwGap));
+    left: auto;
+    right: -1px;
+    top: auto
+  }
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead {
+  align-items: center;
+  contain: inline-size;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bwPad);
+  justify-content: space-between;
+  min-height: var(--bwTab)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bwGap)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs.BedwarsShopTabsNamed {
+  display: grid;
+  flex: 1 1 auto;
+  grid-auto-columns: minmax(max-content, 1fr);
+  grid-auto-flow: column;
+  max-width: max-content;
+  width: min-content
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs.BedwarsShopTabsNamed .BedwarsShopTab .svg-inline--fa {
+  font-size: calc(var(--bwTab)*.36)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab {
+  align-items: center;
+  border-width: 2px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: .15em;
+  height: var(--bwTab);
+  justify-content: center;
+  min-width: var(--bwTab);
+  padding: 0 .5em;
+  position: relative
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab .svg-inline--fa {
+  font-size: calc(var(--bwTab)*.45);
+  width: auto
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab .Dot {
+  height: max(.55em, 8px);
+  width: max(.55em, 8px)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab .BedwarsShopTabName {
+  font-size: max(.7em, 11px);
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap
+}
+
+@media(hover:hover) {
+  .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab:hover {
+    --boxBackground: #425595
+  }
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.pad-focused {
+  --boxBackground: #425595
+}
+
+@media(hover:none) {
+  .BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab:active {
+    --boxBackground: #425595
+  }
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab.BedwarsShopTabSelected {
+  --boxBackground: #ffb914;
+  color: #171d33
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopTabs .BedwarsShopTab:disabled {
+  --boxBackground: #171d33;
+  color: #949494;
+  cursor: default
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bwGap);
+  justify-content: flex-end;
+  margin-left: auto
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  font-size: 1.05em;
+  gap: .3em;
+  height: max(2.2em, 28px);
+  isolation: isolate;
+  padding: 0 .5em;
+  position: relative
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip.BedwarsShopChipEmpty b {
+  color: #949494
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopChipIcon {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  height: 1.4em;
+  justify-content: center;
+  width: 1.4em
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopChipIcon>* {
+  height: 100%;
+  width: 100%
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopSpend {
+  animation: bwSpend .9s forwards;
+  color: #f39898;
+  font-style: normal;
+  font-weight: 800;
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
+  top: 100%
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopSpend .svg-inline--fa,
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopSpend.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopSpend .svg-inline--fa path:only-of-type,
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopSpend.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopHead .BedwarsShopWallet .BedwarsShopChip .BedwarsShopChipPulse {
+  animation: bwChipPulse .7s forwards;
+  background: #e94646;
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain {
+  display: flex;
+  gap: var(--bwGap);
+  padding: var(--bwGap);
+  position: relative
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell {
+  height: calc(var(--bwRows)*var(--bwTileH) + (var(--bwRows) - 1)*var(--bwGap));
+  max-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  width: calc(var(--bwCols)*var(--bwTileW) + (var(--bwCols) - 1)*var(--bwGap))
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell::-webkit-scrollbar {
+  display: none
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopRows .ShopItems {
+  box-sizing: border-box;
+  max-width: none;
+  padding: 0
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner .BedwarsShopBoard,
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner .BedwarsShopGrid {
+  grid-gap: var(--bwGap);
+  display: grid;
+  gap: var(--bwGap);
+  grid-auto-rows: var(--bwTileH)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner .BedwarsShopBoard {
+  grid-template-columns: repeat(var(--bwStats), 1fr);
+  margin-bottom: var(--bwGap)
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner.BedwarsShopWellChipIn .BedwarsShopBoard,
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner.BedwarsShopWellChipIn .BedwarsShopGrid {
+  grid-auto-rows: calc(var(--bwTileH) + var(--bwChipH))
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner .BedwarsShopGrid {
+  grid-template-columns: repeat(var(--bwCols), var(--bwTileW))
+}
+
+.BedwarsShopHost .BedwarsShop .BedwarsShopMain .BedwarsShopWell .BedwarsShopWellInner .BedwarsShopGrid.BedwarsShopGridTransposed {
+  grid-auto-flow: column;
+  grid-template-rows: repeat(var(--bwGridRows), var(--bwTileH))
+}
+
+.BedwarsShopHost .BedwarsShopTip {
+  box-sizing: border-box;
+  color: #d2d2d2;
+  font-size: max(.85em, 12px);
+  left: clamp(min(18em, 60vw)/2 + 4px, var(--bwTipX), 100vw - min(18em, 60vw)/2 - 4px);
+  max-width: min(18em, 60vw);
+  padding: .4em .6em;
+  pointer-events: none;
+  position: fixed;
+  transform: translate(-50%, calc(-100% - 6px));
+  z-index: 16
+}
+
+.BedwarsShopHost .BedwarsShopTip b {
+  color: #fff;
+  display: block;
+  font-size: 1.1em
+}
+
+.BedwarsShopHost .BedwarsShopTip.BedwarsShopTipBelow {
+  transform: translate(-50%, 6px)
+}
+
+.BedwarsShopHost .BedwarsShopFlyer {
+  animation: bwFly .6s cubic-bezier(.4, 0, .6, 1) forwards;
+  pointer-events: none;
+  position: fixed;
+  z-index: 16
+}
+
+.BedwarsShopHost .BedwarsShopFlyer>* {
+  height: 100%;
+  width: 100%
+}
+
+.BedwarsShopHost .BedwarsShopFlyer>.ShopPixelImage {
+  display: block;
+  height: 50%;
+  margin: 25%;
+  object-fit: contain;
+  width: 50%
+}
+
+@keyframes bwSpend {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -.4em)
+  }
+
+  to {
+    opacity: 0;
+    transform: translate(-50%, 1.2em)
+  }
+}
+
+@keyframes bwChipPulse {
+
+  0%,
+  50% {
+    opacity: .9
+  }
+
+  25%,
+  to {
+    opacity: 0
+  }
+}
+
+@keyframes bwFly {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1)
+  }
+
+  35% {
+    opacity: 1;
+    transform: translateY(-1.5em) scale(1.1)
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(var(--bwDrop)) scale(.6)
+  }
+}
+
+.CrosshairStage {
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+.CrosshairStage .CrosshairStageHold {
+  inset: 0;
+  position: absolute
+}
+
+.CrosshairBackdrops {
+  display: flex;
+  flex-wrap: wrap;
+  gap: max(.4rem, 5px)
+}
+
+.CrosshairBackdropSwatch {
+  border: 2px solid hsla(0, 0%, 100%, .35);
+  cursor: pointer;
+  padding: 0
+}
+
+.CrosshairBackdropSwatch.Selected {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px #ffb914
+}
+
+.CrosshairBackdropSwatch {
+  height: max(1.9rem, 28px);
+  width: max(1.9rem, 28px)
+}
+
+.CrosshairPresets {
+  grid-gap: .5rem;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr))
+}
+
+.CrosshairPreset {
+  border: 2px solid hsla(0, 0%, 100%, .35);
+  cursor: pointer;
+  padding: 0
+}
+
+.CrosshairPreset.Selected {
+  border-color: #fff;
+  box-shadow: 0 0 0 2px #ffb914
+}
+
+.CrosshairPreset {
+  background: #171d33;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  overflow: hidden
+}
+
+.CrosshairPreset .CrosshairPresetStage {
+  height: 4.5rem;
+  overflow: hidden;
+  pointer-events: none;
+  position: relative
+}
+
+.CrosshairPreset .CrosshairPresetName {
+  font-size: .95rem;
+  padding: .25rem
+}
+
+.CrosshairShare {
+  display: flex;
+  flex-direction: column;
+  gap: .6rem
+}
+
+.CrosshairShare .CrosshairShareRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem
+}
+
+.CrosshairShare .CrosshairPaste {
+  align-self: stretch;
+  flex: 1 1 12rem;
+  min-width: 0
+}
+
+.CrosshairShare .CrosshairCode {
+  background: #171d33;
+  border: 1px solid hsla(0, 0%, 96%, .1);
+  color: #fff;
+  font-family: monospace;
+  font-size: 1.1rem;
+  padding: .45rem .6rem
+}
+
+.CrosshairShare>[aria-live]:empty {
+  margin-top: -.6rem
+}
+
+.CrosshairShare .CrosshairShareNote {
+  color: #1dd06d;
+  font-size: 1rem
+}
+
+.CrosshairShare .CrosshairShareNote.Error {
+  color: #ffb914
+}
+
+.CrosshairCategory .CrosshairPreviewSticky {
+  position: sticky;
+  top: 0;
+  z-index: 2
+}
+
+.CrosshairCategory .CrosshairPreviewStage {
+  height: clamp(8rem, 24vh, 13rem)
+}
+
+.CrosshairCategory .CrosshairPreviewBar {
+  align-items: center;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .5));
+  bottom: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  justify-content: space-between;
+  left: 0;
+  padding: .5rem;
+  position: absolute;
+  right: 0
+}
+
+.CrosshairCategory .CrosshairPreviewBar .CrosshairFullScreenButton {
+  background-color: rgba(0, 0, 0, .55)
+}
+
+.CrosshairBackdropSwatch.CrosshairGameSwatch {
+  align-items: center;
+  background: rgba(0, 0, 0, .55);
+  color: #fff;
+  display: flex;
+  font-size: 1rem;
+  justify-content: center
+}
+
+.CrosshairFullScreen {
+  color: #fff;
+  inset: 0;
+  pointer-events: all;
+  position: fixed;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  z-index: 21
+}
+
+.CrosshairFullScreen .CrosshairFullScreenPanel {
+  --boxBackground: rgba(34, 44, 77, .95);
+  bottom: max(var(--notchBottom), 1rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: absolute;
+  right: max(var(--notchRight), 1rem);
+  top: max(var(--notchTop), 1rem);
+  width: min(26rem, 40vw)
+}
+
+.CrosshairFullScreen .CrosshairFullScreenPanel.Collapsed {
+  bottom: auto
+}
+
+.CrosshairFullScreen .CrosshairFullScreenBar {
+  align-items: flex-start;
+  display: flex;
+  gap: .5rem;
+  padding: .6rem
+}
+
+.CrosshairFullScreen .CrosshairFullScreenBar .CrosshairBackdrops {
+  flex: 1 1;
+  min-width: 0
+}
+
+.CrosshairFullScreen .CrosshairFullScreenBar .CrosshairBackdropSwatch,
+.CrosshairFullScreen .CrosshairFullScreenBar .CrosshairFullScreenDone,
+.CrosshairFullScreen .CrosshairFullScreenBar .CrosshairPanelToggle {
+  flex: none
+}
+
+.CrosshairFullScreen .CrosshairFullScreenFields {
+  display: flex;
+  flex-direction: column;
+  font-size: 1.1rem;
+  gap: .5rem;
+  overflow-y: auto;
+  padding: 0 .6rem .6rem;
+  touch-action: pan-y
+}
+
+.CrosshairFullScreen .CrosshairFullScreenFields .SettingBox {
+  background-color: #2e3a66;
+  border: 1px solid #101010;
+  padding: .75rem
+}
+
+.CrosshairFullScreen .CrosshairFullScreenFields .SettingBoxGroup {
+  display: flex;
+  flex-direction: column
+}
+
+.CrosshairFullScreen .CrosshairFullScreenFields .SettingBoxGroup>.SettingBox:not(:first-of-type) {
+  border-top: none;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0
+}
+
+.CrosshairFullScreen .CrosshairFullScreenFields .SettingBoxGroup>.SettingBox:not(:last-of-type) {
+  border-bottom: none;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0
+}
+
+@media(orientation:portrait) {
+  .CrosshairFullScreen .CrosshairFullScreenPanel {
+    bottom: max(var(--notchBottom), .5rem);
+    left: max(var(--notchLeft), .5rem);
+    max-height: 42vh;
+    right: max(var(--notchRight), .5rem);
+    top: auto;
+    width: auto
+  }
+}
+
+.BedwarsShopHost.BedwarsShopTouch .BedwarsEditRemove:before {
+  content: "";
+  height: 44px;
+  position: absolute;
+  right: 50%;
+  top: 50%;
+  transform: translate(50%, -50%);
+  width: 44px
+}
+
+.BedwarsShopHost .BedwarsShopEditing .BedwarsShopMain {
+  outline: 2px dashed #ffb914;
+  outline-offset: 2px
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bwGap);
+  justify-content: flex-end;
+  margin-left: auto
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditLabel {
+  color: #ffb914;
+  font-weight: 800
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditCount {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  font-weight: 800;
+  gap: .3em;
+  height: max(2.2em, 28px);
+  padding: 0 .5em
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditCount.BedwarsQuickBuyEditCountFull {
+  color: #f39898
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton {
+  align-items: center;
+  border-width: 2px;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  font-weight: 800;
+  gap: .3em;
+  height: var(--bwTab);
+  justify-content: center;
+  min-width: var(--bwTab);
+  padding: 0 .7em
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton:disabled {
+  color: #949494;
+  cursor: default
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditResetArmed {
+  --boxBackground: #e94646
+}
+
+.BedwarsShopHost .BedwarsQuickBuyEditBar .BedwarsQuickBuyEditButton.BedwarsQuickBuyEditDone {
+  --boxBackground: #ffb914;
+  color: #171d33
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTilePinned,
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileSelected {
+  outline: 3px solid #ffb914;
+  outline-offset: -3px
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTilePinned .BedwarsTilePrice {
+  background: #ffb914;
+  color: #171d33;
+  text-shadow: none
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileOff .BedwarsTileArt {
+  filter: saturate(.35) brightness(.7)
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileOff .BedwarsTilePrice {
+  background: #171d33;
+  color: #d2d2d2
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileMovable {
+  cursor: grab;
+  touch-action: none
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileLocked .TierPips,
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileMovable .TierPips {
+  display: none
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileDragging {
+  outline: 2px dashed #ffb914;
+  outline-offset: -2px
+}
+
+.BedwarsShopHost .BedwarsEditTile.BedwarsEditTileDragging>* {
+  visibility: hidden
+}
+
+.BedwarsShopHost .BedwarsEditTile .BedwarsTileCorner>.svg-inline--fa {
+  color: #d2d2d2;
+  margin: .35em 0 0 .35em
+}
+
+.BedwarsShopHost .BedwarsEditTile .BedwarsEditLock,
+.BedwarsShopHost .BedwarsEditTile .BedwarsEditRemove {
+  display: grid;
+  height: max(1.7em, 24px);
+  place-items: center;
+  position: absolute;
+  right: -2px;
+  top: -2px;
+  width: max(1.7em, 24px);
+  z-index: 1
+}
+
+.BedwarsShopHost .BedwarsEditTile .BedwarsEditRemove {
+  --boxBackground: #e94646
+}
+
+.BedwarsShopHost .BedwarsEditTile .BedwarsEditLock {
+  color: #d2d2d2
+}
+
+.BedwarsShopHost .BedwarsEditFree {
+  border: 2px dashed hsla(0, 0%, 96%, .1);
+  color: #949494;
+  display: grid;
+  font-size: 1.4em;
+  place-items: center
+}
+
+.BedwarsShopHost .BedwarsEditGhost {
+  aspect-ratio: 1;
+  pointer-events: none;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  width: calc(var(--bwTileW)*.6);
+  z-index: 16
+}
+
+.BedwarsShopHost .BedwarsEditGhost>* {
+  height: 100%;
+  width: 100%
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryRecordingRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryRecordingIndicator {
+  font-size: 1.1rem;
+  margin: 0
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryHint {
+  color: #d2d2d2;
+  font-size: .95rem;
+  line-height: 1.35;
+  margin-top: .75rem
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryTutorialTitle {
+  font-size: 1.1rem;
+  margin-bottom: .75rem
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryTutorial {
+  aspect-ratio: 16/9;
+  border: none;
+  display: block;
+  max-width: 40rem;
+  width: 100%
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryButton {
+  min-width: 12rem
+}
+
+.ReplayViewerCategory .ReplayViewerCategoryButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: .75rem;
+  justify-content: center;
+  padding: 1rem
+}
+
+.BedwarsTile {
+  -webkit-touch-callout: none;
+  align-items: center;
+  background: none;
+  background: #394980;
+  background: #3c4b68;
+  border: 2px solid #101010;
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 0;
+  min-width: 0;
+  padding: .15em 0 0;
+  position: relative;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit;
+  -webkit-user-select: none;
+  user-select: none
+}
+
+@media(hover:hover) {
+  .BedwarsTile:hover {
+    background: #47597b
+  }
+}
+
+.BedwarsTile.pad-focused {
+  background: #47597b
+}
+
+@media(hover:none) {
+  .BedwarsTile:active {
+    background: #47597b
+  }
+}
+
+.BedwarsTile .BedwarsTileCorner {
+  align-items: flex-start;
+  display: flex;
+  gap: 2px;
+  left: -2px;
+  pointer-events: none;
+  position: absolute;
+  top: -2px;
+  z-index: 1
+}
+
+.BedwarsTile .BedwarsTileCorner .KeyboardButtonRepresentation {
+  font-size: max(.75em, 12px);
+  margin: .3em 0 0 .3em;
+  min-width: 1.6em;
+  padding: .05em .3em
+}
+
+.BedwarsTile .BedwarsTileCorner .BedwarsTileInfo {
+  color: #fff;
+  display: grid;
+  height: max(1.6em, 22px);
+  place-items: center;
+  pointer-events: auto;
+  width: max(1.6em, 22px)
+}
+
+.BedwarsTile .BedwarsTileCorner .BedwarsTileInfo .svg-inline--fa {
+  height: .9em
+}
+
+.BedwarsTile .BedwarsTileCorner .BedwarsTileBadge {
+  background: #ffb914;
+  color: #171d33;
+  font-size: max(.7em, 12px);
+  font-weight: 800;
+  padding: .05em .35em
+}
+
+.BedwarsTile .TierPips {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 2px;
+  pointer-events: none;
+  position: absolute;
+  right: .35em;
+  top: .35em
+}
+
+.BedwarsTile .TierPips .TierPip {
+  background: #171d33;
+  border: 1px solid #101010;
+  height: max(.4em, 5px);
+  width: max(.8em, 10px)
+}
+
+.BedwarsTile .TierPips .TierPip.Filled {
+  background: #ffb914
+}
+
+.BedwarsTile .BedwarsTileArt {
+  container-type: size;
+  align-items: center;
+  align-self: stretch;
+  display: flex;
+  flex: 1 1;
+  justify-content: center;
+  min-height: 0
+}
+
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox {
+  aspect-ratio: 1;
+  position: relative;
+  width: min(70cqw, 100cqh)
+}
+
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox>:not(.BedwarsTileAmount) {
+  height: 100%;
+  width: 100%
+}
+
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox>.ShopPixelImage {
+  height: 50%;
+  left: 25%;
+  object-fit: contain;
+  position: absolute;
+  top: 25%;
+  width: 50%
+}
+
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox .BedwarsTileAmount {
+  bottom: 0;
+  font-size: .95em;
+  position: absolute;
+  right: -.3em;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox .BedwarsTileAmount .svg-inline--fa,
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox .BedwarsTileAmount.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox .BedwarsTileAmount .svg-inline--fa path:only-of-type,
+.BedwarsTile .BedwarsTileArt .BedwarsTileArtBox .BedwarsTileAmount.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.BedwarsTile .BedwarsTileName {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  box-sizing: border-box;
+  display: -webkit-box;
+  font-size: max(.85em, 12px);
+  font-weight: 800;
+  line-height: 1.15;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  padding: .1em .25em .2em;
+  text-align: center;
+  text-overflow: ellipsis;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
+  white-space: nowrap;
+  white-space: normal;
+  width: 100%
+}
+
+.BedwarsTile .BedwarsTileName .svg-inline--fa,
+.BedwarsTile .BedwarsTileName.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsTile .BedwarsTileName .svg-inline--fa path:only-of-type,
+.BedwarsTile .BedwarsTileName.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.BedwarsTile .BedwarsTileText {
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  box-sizing: border-box;
+  color: #d2d2d2;
+  display: -webkit-box;
+  font-size: max(.75em, 12px);
+  line-height: 1.2;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  padding: 0 .4em .3em;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  white-space: normal;
+  width: 100%
+}
+
+@container (max-height: 420px) {
+  .BedwarsTile .BedwarsTileText {
+    -webkit-line-clamp: 1
+  }
+}
+
+.BedwarsTile .BedwarsTileChipIn {
+  align-items: center;
+  align-self: stretch;
+  background: #171d33;
+  display: flex;
+  flex: none;
+  height: var(--bwChipH);
+  justify-content: center;
+  position: relative
+}
+
+.BedwarsTile .BedwarsTileChipIn .BedwarsTileChipInFill {
+  background: #14924c;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  top: 0
+}
+
+.BedwarsTile .BedwarsTileChipIn b {
+  font-size: max(.75em, 12px);
+  line-height: 1;
+  position: relative;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.BedwarsTile .BedwarsTileChipIn b .svg-inline--fa,
+.BedwarsTile .BedwarsTileChipIn b.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsTile .BedwarsTileChipIn b .svg-inline--fa path:only-of-type,
+.BedwarsTile .BedwarsTileChipIn b.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.BedwarsTile .BedwarsTilePrice {
+  align-items: center;
+  align-self: stretch;
+  background: #2e80ee;
+  display: flex;
+  flex: none;
+  font-size: max(.95em, 13px);
+  font-weight: 800;
+  gap: .25em;
+  height: max(1.75em, 22px);
+  justify-content: center;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.BedwarsTile .BedwarsTilePrice .svg-inline--fa,
+.BedwarsTile .BedwarsTilePrice.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.BedwarsTile .BedwarsTilePrice .svg-inline--fa path:only-of-type,
+.BedwarsTile .BedwarsTilePrice.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.BedwarsTile .BedwarsTilePrice .BedwarsTilePriceIcon {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  height: 1.2em;
+  justify-content: center;
+  width: 1.2em
+}
+
+.BedwarsTile .BedwarsTilePrice .BedwarsTilePriceIcon>* {
+  height: 100%;
+  width: 100%
+}
+
+.BedwarsTile .BedwarsTilePrice .svg-inline--fa {
+  height: .85em
+}
+
+.BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging) {
+  background: #793d3d
+}
+
+@media(hover:hover) {
+  .BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging):hover {
+    background: #8d4747
+  }
+}
+
+.BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging).pad-focused {
+  background: #8d4747
+}
+
+@media(hover:none) {
+  .BedwarsTile.BedwarsTile-short:not(.BedwarsEditTileDragging):active {
+    background: #8d4747
+  }
+}
+
+.BedwarsTile.BedwarsTile-short .BedwarsTileArt {
+  filter: saturate(.35) brightness(.7)
+}
+
+.BedwarsTile.BedwarsTile-short .BedwarsTilePrice {
+  background: #171d33;
+  color: #f39898
+}
+
+.BedwarsTile.BedwarsTile-done .BedwarsTilePrice {
+  background: #171d33;
+  color: #1dd06d
+}
+
+.BedwarsTile.BedwarsTile-lost .BedwarsTileArt {
+  filter: grayscale(1) brightness(.6)
+}
+
+.BedwarsTile.BedwarsTile-lost .BedwarsTilePrice {
+  background: #171d33;
+  color: #d2d2d2
+}
+
+.BedwarsTile.BedwarsTileHolding:after {
+  animation: bwHoldRing var(--bwRepeat) linear infinite;
+  border: 3px solid #ffb914;
+  content: "";
+  inset: -2px;
+  pointer-events: none;
+  position: absolute
+}
+
+@keyframes bwHoldRing {
+  0% {
+    clip-path: polygon(50% 50%, 50% -10%, 50% -10%, 50% -10%, 50% -10%, 50% -10%)
+  }
+
+  25% {
+    clip-path: polygon(50% 50%, 50% -10%, 110% -10%, 110% -10%, 110% -10%, 110% -10%)
+  }
+
+  50% {
+    clip-path: polygon(50% 50%, 50% -10%, 110% -10%, 110% 110%, 110% 110%, 110% 110%)
+  }
+
+  75% {
+    clip-path: polygon(50% 50%, 50% -10%, 110% -10%, 110% 110%, -10% 110%, -10% 110%)
+  }
+
+  to {
+    clip-path: polygon(50% 50%, 50% -10%, 110% -10%, 110% 110%, -10% 110%, -10% -10%)
+  }
+}
+
+.PlayerFeedbackForm {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  text-align: left;
+  width: 100%
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFieldset {
+  border: none;
+  margin: 0;
+  min-width: 0;
+  padding: 0
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow {
+  align-items: center;
+  display: flex;
+  gap: 1rem
+}
+
+@media(pointer:coarse) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow {
+    min-height: 44px
+  }
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow {
+    align-items: stretch;
+    flex-direction: column;
+    gap: .25rem
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .PlayerFeedbackLabel {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  width: 6rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .PlayerFeedbackLabel {
+    width: auto
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .Dropdown-root,
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .SegmentedToggle,
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .SegmentedToggle .SegmentedToggleOption {
+  flex: 1 1;
+  min-width: 0
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .Dropdown-root .BloxdDropdownControl {
+  padding-right: 2.5em
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .Dropdown-root .Dropdown-placeholder {
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: auto
+}
+
+@media(pointer:coarse) {
+
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .Dropdown-root .BloxdDropdownControl,
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .Dropdown-root .Dropdown-option {
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+    min-height: 44px
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .PlayerFeedbackGame {
+  flex: 1 1;
+  font-size: inherit;
+  min-width: 0;
+  padding: .5rem;
+  text-align: left
+}
+
+@media(pointer:coarse) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackRow .PlayerFeedbackGame {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackText {
+  box-sizing: border-box;
+  font-size: inherit;
+  height: calc(9em + 1rem + 2px);
+  line-height: 1.5;
+  padding: .5rem;
+  resize: none;
+  text-align: left;
+  width: 100%
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackText {
+    height: calc(4.5em + 1rem + 2px)
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackHint {
+  color: #d2d2d2
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackUnderText {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-top: -.5rem
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackUnderText .PlayerFeedbackCount {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: .85em
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackAttachRow {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackAttachRow .PlayerFeedbackAttachButton {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.1rem;
+  justify-content: center
+}
+
+@media(pointer:coarse) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackAttachRow .PlayerFeedbackAttachButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile {
+  align-items: center;
+  display: flex;
+  font-size: .85em;
+  gap: .5rem;
+  max-width: 100%;
+  padding-left: .5rem
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileName {
+  max-width: 12rem;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileSize {
+  color: #d2d2d2;
+  flex-shrink: 0
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileRemove {
+  align-items: center;
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  font: inherit;
+  justify-content: center;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 2em;
+  min-width: 2em;
+  padding: 0;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileRemove {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileRemove:hover {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileRemove.pad-focused {
+  background-color: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFiles .PlayerFeedbackFile .PlayerFeedbackFileRemove:active {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.PlayerFeedbackForm .PlayerFeedbackFields .PlayerFeedbackAttachments .PlayerFeedbackFileRefusal {
+  color: #f39898
+}
+
+.PlayerFeedbackForm .PlayerFeedbackError {
+  color: #f39898;
+  text-align: center
+}
+
+.PlayerFeedbackForm .PlayerFeedbackActions {
+  display: flex;
+  justify-content: flex-end
+}
+
+.PlayerFeedbackForm .PlayerFeedbackActions .PlayerFeedbackSend {
+  min-width: 8rem
+}
+
+.BedwarsShopScrollbar {
+  background: #1d2540;
+  flex: none;
+  position: relative;
+  touch-action: none;
+  width: var(--bwBar)
+}
+
+.BedwarsShopHost:not(.BedwarsShopScrolls) .BedwarsShopScrollbar {
+  background: none;
+  bottom: var(--bwGap);
+  pointer-events: none;
+  position: absolute;
+  right: var(--bwGap);
+  top: var(--bwGap)
+}
+
+.BedwarsShopHost:not(.BedwarsShopScrolls) .BedwarsShopScrollbar .BedwarsShopScrollbarThumb {
+  pointer-events: auto
+}
+
+.BedwarsShopScrollbar .BedwarsShopScrollbarThumb {
+  cursor: grab;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0
+}
+
+.BedwarsShopScrollbar.BedwarsShopScrollbarIdle {
+  background: none
+}
+
+.BedwarsShopScrollbar.BedwarsShopScrollbarIdle .BedwarsShopScrollbarThumb {
+  display: none
+}
+
+@keyframes newBadgeBounce {
+
+  0%,
+  to {
+    transform: translateY(0) scale(1)
+  }
+
+  50% {
+    transform: translateY(-.15rem) scale(1.1)
+  }
+}
+
+.NewBadge {
+  -webkit-text-fill-color: #fff;
+  animation: newBadgeBounce 2s ease-in-out infinite;
+  background-color: #e94646;
+  color: #fff;
+  font-size: .8rem;
+  font-weight: 800;
+  line-height: 1;
+  padding: .2rem .35rem;
+  text-shadow: -1px -1px 0 #2e3a66, -1px 0 0 #2e3a66, -1px 1px 0 #2e3a66, 0 -1px 0 #2e3a66, 0 0 0 #2e3a66, 0 1px 0 #2e3a66, 1px -1px 0 #2e3a66, 1px 0 0 #2e3a66, 1px 1px 0 #2e3a66
+}
+
+.NewBadge .svg-inline--fa,
+.NewBadge.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewBadge .svg-inline--fa path:only-of-type,
+.NewBadge.svg-inline--fa path:only-of-type {
+  stroke: #2e3a66;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.PremiumCurrencyBundles.StoreSuperGems {
+  flex-shrink: 0;
+  gap: .5rem
+}
+
+.PremiumCurrencyBundles.StoreSuperGems .PremiumCurrencyBundleGrid {
+  gap: var(--storeGap)
+}
+
+.StoreSectionDivider {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  font-size: inherit;
+  gap: 1rem;
+  margin: .6rem 0 0
+}
+
+.StoreSectionDivider:after,
+.StoreSectionDivider:before {
+  background: linear-gradient(90deg, transparent, rgba(255, 185, 20, .65));
+  content: "";
+  flex: 1 1;
+  height: .2rem
+}
+
+.StoreSectionDivider:after {
+  background: linear-gradient(90deg, rgba(255, 185, 20, .65), transparent)
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  font-size: 1.8rem;
+  font-weight: 900;
+  gap: .8rem;
+  letter-spacing: .08em;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33;
+  text-transform: uppercase
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle .svg-inline--fa,
+.StoreSectionDivider .StoreSectionDividerTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle .svg-inline--fa path:only-of-type,
+.StoreSectionDivider .StoreSectionDividerTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.StoreSectionDivider .StoreSectionDividerTitle:after,
+.StoreSectionDivider .StoreSectionDividerTitle:before {
+  background-color: #ffb914;
+  content: "";
+  height: .6rem;
+  transform: rotate(45deg);
+  width: .6rem
+}
+
+.StoreCompact .StoreSectionDivider {
+  margin-top: .2rem
+}
+
+.StoreCompact .StoreSectionDivider .StoreSectionDividerTitle {
+  font-size: 1.4rem
+}
+
+.StoreFeaturedBand {
+  container-type: inline-size;
+  flex-shrink: 0
+}
+
+.StoreFeaturedBandGrid {
+  grid-gap: var(--storeGap);
+  display: grid;
+  gap: var(--storeGap);
+  grid-template-columns: minmax(0, 1fr)
+}
+
+.StoreFeaturedBandGrid .StoreCharacterGrid {
+  grid-template-columns: repeat(var(--featuredCount), minmax(0, 1fr))
+}
+
+@container (min-width: 70rem) {
+  .Store:not(.StorePortrait) .StoreFeaturedBandGrid.StoreFeaturedBandWithRank {
+    grid-template-columns: minmax(22rem, 1fr) minmax(calc(var(--featuredCount)*var(--storeCardMin) + var(--storeGap)*2), 1fr)
+  }
+}
+
+.StorePortrait .StoreFeaturedBandGrid .StoreCharacterGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.StoreSuperRankTile.StoreHyperRankTile {
+  --boxArt: radial-gradient(circle at 78% 42%, #2e80ee, transparent 50%), linear-gradient(135deg, #171d33, #312998 58%, #2973d6);
+  --boxArtOrigin: padding-box, padding-box;
+  --boxArtPosition: 0 0, 0 0;
+  --boxArtSize: auto, auto;
+  --boxArtRepeat: repeat, repeat;
+  --boxEdgeColour: #101010;
+  align-items: stretch;
+  flex-direction: row;
+  height: 22rem;
+  justify-content: space-between
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTileContent {
+  flex: 1 1;
+  max-width: none
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTileContent .StoreTileTitle {
+  flex-shrink: 0
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankTitle {
+  color: #fff;
+  text-shadow: -2px -2px 0 #171d33, -2px -1px 0 #171d33, -2px 0 0 #171d33, -2px 1px 0 #171d33, -2px 2px 0 #171d33, -1px -2px 0 #171d33, -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, -1px 2px 0 #171d33, 0 -2px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 0 2px 0 #171d33, 1px -2px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33, 1px 2px 0 #171d33, 2px -2px 0 #171d33, 2px -1px 0 #171d33, 2px 0 0 #171d33, 2px 1px 0 #171d33, 2px 2px 0 #171d33
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankTitle .svg-inline--fa,
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankTitle .svg-inline--fa path:only-of-type,
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTilePitch {
+  color: #82b3f5
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreHyperRankTileStage {
+  flex: none;
+  order: 1;
+  padding-bottom: 1rem;
+  width: 34%
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankDaysLeft {
+  color: #fff
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreSuperRankMeter i {
+  background: linear-gradient(90deg, #3fd2f2, #2e80ee)
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks {
+  font-size: 1.4rem
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreCta .NewButton {
+  font-size: 1.85rem
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreCta .NewButton .ButtonBody {
+  padding: .75rem 1.6rem
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreCta:not(.StoreSubscribeCta) .NewButton .ButtonBody {
+  height: calc(1.3em + 1.5rem)
+}
+
+.StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody {
+  padding: .5rem 1.6rem
+}
+
+.StoreCompact .StoreSuperRankTile.StoreHyperRankTile {
+  height: 19rem
+}
+
+.StoreCompact .StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreCta .NewButton {
+  font-size: 1.6rem
+}
+
+.StoreCompact .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks {
+  font-size: 1.25rem
+}
+
+@media(orientation:portrait) {
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile {
+    container-type: inline-size
+  }
+
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks {
+    font-size: min(1.4rem, 1.85vw);
+    font-size: min(1.4rem, 2cqi);
+    gap: .25em 1.15em
+  }
+
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks li {
+    gap: .36em
+  }
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile {
+  container-type: inline-size;
+  height: 27rem
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreCta:not(.StoreSubscribeCta) .NewButton {
+  font-size: min(1.85rem, 3.7vw);
+  font-size: min(1.85rem, 4cqi)
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreTileActions .StoreCta:not(.StoreSubscribeCta) .NewButton .ButtonBody {
+  padding-inline: .6em
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreTileGift .StoreTileActions .StoreCta:not(.StoreSubscribeCta) .NewButton {
+  font-size: min(1.85rem, 3.2vw);
+  font-size: min(1.85rem, 3.5cqi)
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .HyperRankTilePerks {
+  font-size: min(1.25rem, 3.4vw);
+  font-size: min(1.25rem, 3.7cqi);
+  gap: .2rem;
+  grid-template-columns: max-content;
+  margin-bottom: 0;
+  margin-top: auto
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreSubscribe .StoreSubscribeCta {
+  max-width: calc(94vw - 2rem);
+  max-width: calc(100cqi - 2rem);
+  min-width: 100%;
+  width: max-content
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreHyperRankTileStage {
+  padding-bottom: .4rem
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile .StoreHyperRankTileStage .HyperRankStageLive {
+  left: -50%
+}
+
+.StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf {
+  height: auto;
+  min-height: var(--storeCardRow)
+}
+
+.StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileContent {
+  justify-content: space-between
+}
+
+.StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .HyperRankTilePerks {
+  margin: 0
+}
+
+.StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions {
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: .6rem
+}
+
+.Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileContent {
+  padding-bottom: .8rem
+}
+
+.Store.StoreCompact:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileContent {
+  padding-block: .4rem
+}
+
+@media(orientation:portrait) {
+  .Store:not(.StorePortrait) .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .HyperRankTilePerks {
+    font-size: 1.4rem
+  }
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf {
+  min-height: 23rem
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileContent {
+  justify-content: flex-start
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .HyperRankTilePerks {
+  margin-top: .8rem
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions {
+  align-items: stretch;
+  flex-direction: column;
+  margin-top: auto
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreHyperRankTileStage .HyperRankStageLive {
+  left: 0
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreSubscribe .StoreSubscribeCta {
+  max-width: 100%;
+  min-width: 0;
+  width: 100%
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton {
+  font-size: min(1.85rem, 4.7vw);
+  font-size: min(1.85rem, 5cqi)
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody,
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .StoreSubscribeLabel .StoreCtaLabel {
+  text-wrap: balance;
+  white-space: normal
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .StoreSubscribePrice {
+  white-space: nowrap
+}
+
+.StorePortrait .StoreSuperRankTile.StoreHyperRankTile.StoreHyperRankTileHalf .StoreTileActions .StoreSubscribeCta .NewButton .ButtonBody {
+  padding-inline: .8rem
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail {
+  background: radial-gradient(circle at 78% 42%, #2e80ee, transparent 50%), linear-gradient(135deg, #171d33, #312998 58%, #2973d6)
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankTitle {
+  color: #fff;
+  text-shadow: -2px -2px 0 #171d33, -2px -1px 0 #171d33, -2px 0 0 #171d33, -2px 1px 0 #171d33, -2px 2px 0 #171d33, -1px -2px 0 #171d33, -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, -1px 2px 0 #171d33, 0 -2px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 0 2px 0 #171d33, 1px -2px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33, 1px 2px 0 #171d33, 2px -2px 0 #171d33, 2px -1px 0 #171d33, 2px 0 0 #171d33, 2px 1px 0 #171d33, 2px 2px 0 #171d33
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankTitle .svg-inline--fa,
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankTitle .svg-inline--fa path:only-of-type,
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankDetailBody {
+  gap: 1.6rem;
+  padding: 1.2rem 1.6rem
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankDetailSide {
+  align-items: stretch;
+  flex: 3 1;
+  gap: .9rem;
+  justify-content: flex-start;
+  margin: -.6rem;
+  max-width: 64rem;
+  overflow-y: auto;
+  padding: .6rem
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankDetailSide>:first-child {
+  margin-top: auto
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankDetailSide>:last-child {
+  margin-bottom: auto
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreTileActions {
+  align-items: flex-start;
+  align-self: stretch;
+  background-color: #171d33;
+  bottom: -.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem 1.2rem;
+  margin-left: -.6rem;
+  margin-right: -.6rem;
+  padding: .6rem;
+  position: sticky;
+  z-index: 1
+}
+
+.StoreSuperRankDetail.StoreHyperRankDetail .StoreDetailNote {
+  display: block;
+  width: 100%
+}
+
+.StorePortrait .StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankDetailBody {
+  gap: 1.2rem;
+  padding: 1rem
+}
+
+.StorePortrait .StoreSuperRankDetail.StoreHyperRankDetail .StoreSuperRankDetailSide {
+  flex: none;
+  margin: 0;
+  max-width: none;
+  overflow-y: visible;
+  padding: 0
+}
+
+.StorePortrait .StoreSuperRankDetail.StoreHyperRankDetail .StoreTileActions {
+  bottom: -1rem;
+  justify-content: center;
+  text-align: center
+}
+
+.HyperRankStage.HyperRankShowcase {
+  flex: 2 1;
+  max-width: 42rem;
+  min-height: 18rem;
+  min-width: 0
+}
+
+.StorePortrait .HyperRankStage.HyperRankShowcase {
+  flex: none;
+  height: 20rem;
+  max-width: none;
+  width: 100%
+}
+
+.Store {
+  --storeCardMin: 14rem;
+  --storeCardRow: 21rem
+}
+
+.StoreCompact {
+  --storeCardMin: 12rem;
+  --storeCardRow: 18rem
+}
+
+.StorePortrait {
+  --storeCardRow: 19rem
+}
+
+.StoreCharacterGrid {
+  grid-gap: var(--storeGap);
+  display: grid;
+  flex-shrink: 0;
+  gap: var(--storeGap);
+  grid-auto-rows: var(--storeCardRow);
+  grid-template-columns: repeat(auto-fill, minmax(var(--storeCardMin), 1fr))
+}
+
+.StoreCharacterCard {
+  --haloColour: hsla(0, 0%, 100%, .3);
+  --floorColour: rgba(23, 29, 51, .5);
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,206,91%29%27 stop-opacity=%270.32%27/><stop offset=%271%27 stop-color=%27rgb%28255,206,91%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #394980, #1d2540);
+  --boxStripColour: #0b0f1a;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+  position: relative
+}
+
+.StoreCharacterCard .StoreCharacterBackdrop {
+  background: var(--backdrop);
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 0
+}
+
+.StoreCharacterCard .StoreCharacterRays {
+  pointer-events: none;
+  z-index: 0
+}
+
+@keyframes spinningRays {
+  to {
+    rotate: 1turn
+  }
+}
+
+.StoreCharacterCard .StoreCharacterRays {
+  aspect-ratio: 1;
+  background: var(--spinningRays) center/100% 100%;
+  left: 50%;
+  position: absolute;
+  top: 40%;
+  translate: -50% -50%;
+  width: 170%
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  .StoreCharacterCard .StoreCharacterRays {
+    animation-duration: 40s;
+    animation-iteration-count: infinite;
+    animation-name: spinningRays;
+    animation-timing-function: linear
+  }
+}
+
+.StoreCharacterCard .StoreCharacterLink {
+  color: inherit;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-height: 0;
+  text-decoration: none
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage {
+  flex: 1 1;
+  min-height: 0;
+  position: relative
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterHalo {
+  background: radial-gradient(42% 8% at 50% 93%, var(--floorColour), transparent), radial-gradient(48% 48% at 50% 52%, var(--haloColour), transparent);
+  inset: 0 0 -1rem;
+  pointer-events: none;
+  position: absolute;
+  z-index: 0
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterFigure,
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterLive {
+  inset: -10% 0 -14%;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterFigure {
+  -ms-interpolation-mode: nearest-neighbor;
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: auto 72%;
+  filter: drop-shadow(0 .3rem .3rem rgba(0, 0, 0, .35));
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast;
+  transition: translate .15s
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterFigure.StoreCharacterFigureCovered {
+  opacity: 0;
+  transition: translate .15s, opacity .25s
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterLive {
+  inset: -19.4% 0 -.6%;
+  visibility: hidden
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterLive.StoreCharacterLiveDrawn {
+  visibility: visible
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterLive .CharCustomisationPreview,
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterStage .StoreCharacterLive .CharCustomisationPreviewCanvas {
+  height: 100%;
+  outline: none;
+  width: 100%
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterName {
+  font-size: 1.9rem;
+  font-weight: 900;
+  line-height: 1.1;
+  overflow: hidden;
+  padding: 0 .5rem;
+  position: relative;
+  text-align: center;
+  text-overflow: ellipsis;
+  text-shadow: -2px -2px 0 #1d2540, -2px -1px 0 #1d2540, -2px 0 0 #1d2540, -2px 1px 0 #1d2540, -2px 2px 0 #1d2540, -1px -2px 0 #1d2540, -1px -1px 0 #1d2540, -1px 0 0 #1d2540, -1px 1px 0 #1d2540, -1px 2px 0 #1d2540, 0 -2px 0 #1d2540, 0 -1px 0 #1d2540, 0 0 0 #1d2540, 0 1px 0 #1d2540, 0 2px 0 #1d2540, 1px -2px 0 #1d2540, 1px -1px 0 #1d2540, 1px 0 0 #1d2540, 1px 1px 0 #1d2540, 1px 2px 0 #1d2540, 2px -2px 0 #1d2540, 2px -1px 0 #1d2540, 2px 0 0 #1d2540, 2px 1px 0 #1d2540, 2px 2px 0 #1d2540;
+  white-space: nowrap;
+  z-index: 3
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterName .svg-inline--fa,
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterName.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterName .svg-inline--fa path:only-of-type,
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterName.svg-inline--fa path:only-of-type {
+  stroke: #1d2540;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterTierLine {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .6rem;
+  justify-content: center;
+  margin-top: .2rem;
+  position: relative;
+  z-index: 3
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterTierLine .StoreCharacterAnimated {
+  align-items: center;
+  color: #fff;
+  display: inline-flex;
+  gap: .3rem
+}
+
+.StoreCharacterCard .StoreCharacterLink .StoreCharacterTierLine .StoreCharacterInSeasonPass {
+  text-wrap: balance;
+  color: #ffce5b;
+  text-align: center;
+  white-space: normal
+}
+
+@media(hover:hover) {
+  .StoreCharacterCard .StoreCharacterLink:hover .StoreCharacterStage .StoreCharacterFigure {
+    translate: 0 -.4rem
+  }
+}
+
+.StoreCharacterCard .StoreCharacterLink.pad-focused .StoreCharacterStage .StoreCharacterFigure {
+  translate: 0 -.4rem
+}
+
+.StoreCharacterCard .StoreCharacterScrim {
+  background: linear-gradient(transparent, rgba(29, 37, 64, .92) 70%);
+  inset: 55% 0 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 2
+}
+
+.StoreCharacterCard .StoreCharacterNew {
+  left: .5rem;
+  pointer-events: none;
+  position: absolute;
+  top: .5rem;
+  z-index: 3
+}
+
+.StoreCharacterCard .StoreCharacterNew .NewBadge {
+  display: block;
+  font-size: 1.1rem
+}
+
+.StoreCharacterCard .StoreCharacterOwned {
+  align-items: center;
+  background-color: #1dd06d;
+  color: #171d33;
+  display: flex;
+  font-size: 1.3rem;
+  height: 2.4rem;
+  justify-content: center;
+  position: absolute;
+  right: .4rem;
+  top: .4rem;
+  width: 2.4rem;
+  z-index: 3
+}
+
+.StoreCharacterCard .StoreCharacterPlate {
+  padding: .4rem .5rem .5rem;
+  position: relative;
+  z-index: 3
+}
+
+.StoreCharacterCard .StoreCharacterPlate .StoreCta .NewButton {
+  width: 100%
+}
+
+.StoreCharacterCard.StoreCharacterCardItem .StoreCharacterLink .StoreCharacterStage .StoreCharacterFigure {
+  background-size: contain;
+  inset: .8rem .4rem .6rem
+}
+
+.StoreCharacterCard.StoreCharacterCardUncommon {
+  --haloColour: rgba(74, 217, 138, .35);
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #14924c, #1d2540)
+}
+
+.StoreCharacterCard.StoreCharacterCardRare {
+  --haloColour: rgba(130, 179, 245, .35);
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #2973d6, #1d2540)
+}
+
+.StoreCharacterCard.StoreCharacterCardEpic {
+  --haloColour: rgba(205, 156, 234, .45);
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #6d2895, #1d2540)
+}
+
+.StoreCharacterCard.StoreCharacterCardLegendary,
+.StoreCharacterCard.StoreCharacterCardMythic,
+.StoreCharacterCard.StoreCharacterCardUltra {
+  --haloColour: rgba(255, 206, 91, .55);
+  --floorColour: rgba(255, 185, 20, .45);
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #b3820e, #171d33)
+}
+
+.StoreCharacterCard.StoreCharacterCardLegendary .StoreCharacterLink .StoreCharacterName,
+.StoreCharacterCard.StoreCharacterCardMythic .StoreCharacterLink .StoreCharacterName,
+.StoreCharacterCard.StoreCharacterCardUltra .StoreCharacterLink .StoreCharacterName {
+  color: #ffce5b
+}
+
+.StoreCharacterCard.StoreCharacterCardMythic {
+  --haloColour: rgba(243, 138, 182, .55);
+  --floorColour: rgba(194, 110, 146, .45);
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28243,138,182%29%27 stop-opacity=%270.32%27/><stop offset=%271%27 stop-color=%27rgb%28243,138,182%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #aa617f, #171d33)
+}
+
+.StoreCharacterCard.StoreCharacterCardMythic .StoreCharacterLink .StoreCharacterName {
+  color: #f38ab6
+}
+
+.StoreCharacterCard.StoreCharacterCardUltra {
+  --haloColour: rgba(255, 213, 114, .6);
+  --floorColour: rgba(233, 70, 70, .45);
+  --spinningRays: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%27-100 -100 200 200%27><defs><radialGradient id=%27f1%27 gradientUnits=%27userSpaceOnUse%27 cx=%270%27 cy=%270%27 r=%27100%27><stop offset=%270.15%27 stop-color=%27rgb%28255,213,114%29%27 stop-opacity=%270.36%27/><stop offset=%271%27 stop-color=%27rgb%28255,213,114%29%27 stop-opacity=%270%27/></radialGradient><g id=%27w%27><path fill=%27url%28%23f1%29%27 d=%27M0 0L0 -100.31L15.69 -99.07Z%27/></g></defs><use href=%27%23w%27/><use href=%27%23w%27 transform=%27rotate%2830%29%27/><use href=%27%23w%27 transform=%27rotate%2860%29%27/><use href=%27%23w%27 transform=%27rotate%2890%29%27/><use href=%27%23w%27 transform=%27rotate%28120%29%27/><use href=%27%23w%27 transform=%27rotate%28150%29%27/><use href=%27%23w%27 transform=%27rotate%28180%29%27/><use href=%27%23w%27 transform=%27rotate%28210%29%27/><use href=%27%23w%27 transform=%27rotate%28240%29%27/><use href=%27%23w%27 transform=%27rotate%28270%29%27/><use href=%27%23w%27 transform=%27rotate%28300%29%27/><use href=%27%23w%27 transform=%27rotate%28330%29%27/></svg>");
+  --backdrop: radial-gradient(70% 60% at 50% 40%, #e73131, #6d2895 60%, #171d33)
+}
+
+.StoreCharacterCard.StoreCharacterCardUltra .StoreCharacterLink .StoreCharacterName {
+  -webkit-text-fill-color: transparent;
+  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d);
+  background-clip: text;
+  -webkit-background-clip: text;
+  filter: drop-shadow(0 0 .1rem #171d33);
+  text-shadow: none
+}
+
+.StoreCharacterCard.StoreCharacterCardGift {
+  --boxEdgeColour: rgba(243, 138, 182, .6)
+}
+
+.StoreCharacterCard.StoreCharacterCardOwned .StoreCharacterBackdrop,
+.StoreCharacterCard.StoreCharacterCardOwned .StoreCharacterLink .StoreCharacterStage,
+.StoreCharacterCard.StoreCharacterCardOwned .StoreCharacterRays {
+  filter: saturate(.45) brightness(.7)
+}
+
+.StoreCharacterCard[data-off-screen] .NewBadge,
+.StoreCharacterCard[data-off-screen] .StoreCharacterRays,
+.StoreCharacterCard[data-off-screen]:after,
+.StoreCharacterCard[data-off-screen]:before,
+html[data-app-covered] .WholeAppWrapper .StoreCharacterCard .NewBadge,
+html[data-app-covered] .WholeAppWrapper .StoreCharacterCard .StoreCharacterRays,
+html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:after,
+html[data-app-covered] .WholeAppWrapper .StoreCharacterCard:before {
+  animation-play-state: paused
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .StoreCharacterCard .NewBadge,
+  .StoreCharacterCard:after,
+  .StoreCharacterCard:before {
+    animation: none
+  }
+}
+
+.StoreCompact .StoreCharacterCard .StoreCharacterLink .StoreCharacterName {
+  font-size: 1.6rem
+}
+
+.StorePortrait .StoreCharacterGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.StorePortrait .StoreCharacterCard .StoreCharacterLink .StoreCharacterName {
+  font-size: 1.6rem
+}
+
+.DailyDropTile {
+  --boxArt: radial-gradient(circle at 50% 52%, #7a590a, #28335a 55%, #171d33);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  isolation: isolate;
+  overflow: hidden;
+  padding: .8rem .6rem .6rem;
+  position: relative;
+  text-align: center
+}
+
+.DailyDropTile .DailyDropTileArt,
+.DailyDropTile .DailyDropTileOpen,
+.DailyDropTile .DailyDropTileTitle,
+.DailyDropTile .DailyDropTileWait {
+  position: relative;
+  z-index: 3
+}
+
+.DailyDropTile .Dot {
+  z-index: 3
+}
+
+.DailyDropTile .DailyDropTileTitle {
+  align-self: stretch;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 900;
+  line-height: 1.15;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.DailyDropTile .DailyDropTileTitle .svg-inline--fa,
+.DailyDropTile .DailyDropTileTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.DailyDropTile .DailyDropTileTitle .svg-inline--fa path:only-of-type,
+.DailyDropTile .DailyDropTileTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.DailyDropTile .DailyDropTileArt {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 8rem;
+  width: 100%
+}
+
+.DailyDropTile .DailyDropTileArt .DailyDropTileBlock {
+  filter: drop-shadow(0 0 .06em #171d33) drop-shadow(0 .04em .02em #171d33);
+  flex: 1 1;
+  font-size: 3.6rem;
+  min-height: 0
+}
+
+.DailyDropTile .DailyDropTileArt .DailyDropTileInfo {
+  color: #f6f6f6;
+  font-size: .8rem;
+  line-height: 1.15
+}
+
+.DailyDropTile .DailyDropTileArt .DailyDropTileInfo span {
+  white-space: nowrap
+}
+
+.DailyDropTile .DailyDropTileOpen {
+  align-self: stretch;
+  font-size: 1.1rem;
+  font-weight: 800
+}
+
+.DailyDropTile .DailyDropTileWait {
+  align-self: stretch;
+  background-color: rgba(57, 73, 128, .4);
+  color: #f6f6f6;
+  font-size: 1.1rem;
+  padding: .3rem 0
+}
+
+.DailyDropTile:not(.DailyDropTileReady) .DailyDropTileBlock {
+  filter: saturate(.3) brightness(.6)
+}
+
+.DailyDropTile.DailyDropTileReady .DailyDropTileTitle {
+  padding-right: calc(15px + .2rem)
+}
+
+.DailyDropTile.DailyDropTileReady {
+  --boxEdgeColour: #ffb914
+}
+
+.DailyDropTile.DailyDropTileReady:after,
+.DailyDropTile.DailyDropTileReady:before {
+  content: "";
+  pointer-events: none;
+  position: absolute
+}
+
+.DailyDropTile.DailyDropTileReady:before {
+  animation: dailyDropTileGlow 3s ease-in-out infinite alternate;
+  background: radial-gradient(circle at 50% 48%, rgba(255, 185, 20, .45), transparent 60%);
+  inset: 0;
+  z-index: 0
+}
+
+.DailyDropTile.DailyDropTileReady:after {
+  animation: dailyDropTileShine 5s ease-in-out infinite;
+  background: linear-gradient(105deg, transparent 30%, rgba(255, 213, 114, .35) 50%, transparent 70%);
+  height: 100%;
+  left: 0;
+  top: 0;
+  transform: translateX(-100%);
+  width: 100%;
+  z-index: 1
+}
+
+.DailyDropTile.DailyDropTileReady[data-off-screen]:after,
+.DailyDropTile.DailyDropTileReady[data-off-screen]:before,
+html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:after,
+html[data-app-covered] .WholeAppWrapper .DailyDropTile.DailyDropTileReady:before {
+  animation-play-state: paused
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .DailyDropTile.DailyDropTileReady:before {
+    animation: none
+  }
+
+  .DailyDropTile.DailyDropTileReady:after {
+    display: none
+  }
+}
+
+.StoreDailyDropOnly .DailyDropTile {
+  gap: 1rem;
+  padding: 1.2rem 1rem 1rem
+}
+
+.StoreDailyDropOnly .DailyDropTile .DailyDropTileTitle {
+  font-size: 1.6rem
+}
+
+.StoreDailyDropOnly .DailyDropTile .DailyDropTileArt {
+  height: min(14rem, 40vh)
+}
+
+.StoreDailyDropOnly .DailyDropTile .DailyDropTileArt .DailyDropTileBlock {
+  font-size: min(5.5rem, 16vh)
+}
+
+.StoreDailyDropOnly .DailyDropTile .DailyDropTileArt .DailyDropTileInfo {
+  font-size: 1rem
+}
+
+.StoreDailyDropOnly .DailyDropTile .DailyDropTileOpen,
+.StoreDailyDropOnly .DailyDropTile .DailyDropTileWait {
+  font-size: 1.5rem
+}
+
+@keyframes dailyDropTileGlow {
+  0% {
+    opacity: .5
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes dailyDropTileShine {
+  0% {
+    transform: translateX(-100%)
+  }
+
+  35%,
+  to {
+    transform: translateX(100%)
+  }
+}
+
+.Menu.CharCustomisation {
+  align-content: normal !important;
+  align-items: stretch !important;
+  align-self: auto !important;
+  aspect-ratio: auto !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex: 1 0 1rem !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  height: auto !important;
+  margin: 0 !important;
+  max-height: none !important;
+  max-width: none !important;
+  min-height: auto !important;
+  min-width: auto !important;
+  order: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  position: static !important;
+  rotate: none !important;
+  scale: none !important;
+  transform: none !important;
+  translate: none !important;
+  width: 100% !important
+}
+
+.CharCustomisation {
+  color: #fff;
+  font-size: 1.5rem
+}
+
+.CharCustomisation .CharCustomisationMain {
+  flex-grow: 1;
+  min-width: 0;
+  position: relative
+}
+
+.CharCustomisation .CharCustomisationMain .CharCustomisPartSelectorWrapper {
+  max-width: 60%;
+  padding-top: var(--tabbedMenuCornerClear)
+}
+
+.CharCustomisation .CharCustomisationMain .CharCustomisationPreviewColumn {
+  box-sizing: border-box;
+  padding-top: var(--tabbedMenuCornerClear)
+}
+
+.CharCustomisation .CharCustomisationMain .CharacterCustomisationLoading {
+  align-items: center;
+  display: flex;
+  font-size: 4rem;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.GameBackgroundScreen.DailyDropRevealScreen {
+  background-color: #1d2540
+}
+
+.DailyDropReveal {
+  align-items: center;
+  box-sizing: border-box;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 92vw;
+  padding: 1.5rem;
+  position: relative;
+  text-align: center;
+  width: min(32rem, 92vw)
+}
+
+.DailyDropReveal .DailyDropRevealStage {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  width: 100%
+}
+
+.DailyDropReveal .DailyDropRevealStage .DailyDropRevealStageFigures {
+  opacity: 0;
+  transition: opacity .3s
+}
+
+.DailyDropReveal .DailyDropRevealStage .DailyDropRevealBlock {
+  font-size: 6rem;
+  pointer-events: none;
+  position: absolute
+}
+
+.DailyDropReveal .DailyDropRevealStage .DailyDropRevealPiece {
+  align-items: center;
+  animation: dailyDropRevealPieceIn .35s ease-out;
+  background: radial-gradient(closest-side, rgba(255, 185, 20, .5), transparent);
+  display: flex;
+  height: 11rem;
+  justify-content: center;
+  pointer-events: none;
+  position: absolute;
+  width: 11rem
+}
+
+.DailyDropReveal .DailyDropRevealStage .DailyDropRevealPiece img {
+  max-height: 80%;
+  max-width: 80%;
+  object-fit: contain
+}
+
+.DailyDropReveal.DailyDropRevealFiguresShown .DailyDropRevealStage .DailyDropRevealStageFigures {
+  opacity: 1
+}
+
+.DailyDropReveal.DailyDropRevealShrinking .DailyDropRevealStage .DailyDropRevealPiece {
+  animation: dailyDropRevealPieceShrink .6s ease-in forwards
+}
+
+.DailyDropReveal .DailyDropRevealFigures {
+  align-items: center;
+  display: flex;
+  gap: 1rem
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt {
+  align-items: center;
+  display: flex;
+  height: calc(min(11rem, 30vw)*1.4);
+  justify-content: center;
+  position: relative;
+  width: min(11rem, 30vw)
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealBeforeStill {
+  height: 100%;
+  object-fit: contain;
+  width: 100%
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealTurn {
+  inset: 0;
+  position: absolute
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealHead {
+  font-size: calc(min(11rem, 30vw)/2)
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealLive {
+  inset: 0;
+  position: absolute;
+  visibility: hidden
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealLive.DailyDropRevealLiveDrawn {
+  visibility: visible
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealLive .CharCustomisationPreview,
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureArt .DailyDropRevealLive .CharCustomisationPreviewCanvas {
+  height: 100%;
+  outline: none;
+  width: 100%
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure .DailyDropRevealFigureLabel {
+  font-size: 1.1rem
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealFigure.DailyDropRevealAfter .DailyDropRevealFigureArt {
+  --boxEdgeColour: #ffb914
+}
+
+.DailyDropReveal .DailyDropRevealFigures.DailyDropRevealFiguresTurnable .DailyDropRevealFigureArt {
+  cursor: grab;
+  touch-action: none
+}
+
+.DailyDropReveal .DailyDropRevealFigures.DailyDropRevealFiguresTurnable .DailyDropRevealFigureArt:active {
+  cursor: grabbing
+}
+
+.DailyDropReveal .DailyDropRevealFigures .DailyDropRevealArrow {
+  color: #ffb914;
+  font-size: 2rem;
+  width: 2.5rem
+}
+
+.DailyDropReveal .DailyDropRevealCaption {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  min-height: 4.5rem
+}
+
+.DailyDropReveal .DailyDropRevealCaption .DailyDropRevealTitle {
+  font-size: 1.6rem
+}
+
+.DailyDropReveal .DailyDropRevealCaption .DailyDropRevealHint {
+  color: #d2d2d2;
+  font-size: 1.1rem
+}
+
+.DailyDropReveal .DailyDropRevealTap {
+  background: none;
+  border: none;
+  box-sizing: content-box;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  inset: 0;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+.DailyDropReveal .DailyDropRevealEquip {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  width: 100%
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealKind {
+  color: #d2d2d2;
+  font-size: 1.1rem
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealQuestion {
+  font-size: 1.6rem
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealButtons {
+  grid-gap: 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 1fr;
+  width: min(22rem, 100%)
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealButtons .DailyDropRevealButton {
+  font-size: 1.4rem
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealError {
+  color: #f39898;
+  font-size: 1.1rem
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealCustomiseArrow {
+  font-size: .9em
+}
+
+.DailyDropReveal .DailyDropRevealEquip .DailyDropRevealProgress {
+  color: #d2d2d2;
+  font-size: 1rem
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .DailyDropReveal .DailyDropRevealStage .DailyDropRevealPiece {
+    animation: dailyDropRevealFadeIn .2s linear
+  }
+
+  .DailyDropReveal.DailyDropRevealShrinking .DailyDropRevealStage .DailyDropRevealPiece {
+    animation: dailyDropRevealFadeOut .3s linear forwards
+  }
+}
+
+@keyframes dailyDropRevealPieceIn {
+  0% {
+    opacity: 0;
+    transform: scale(.4)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes dailyDropRevealPieceShrink {
+  to {
+    opacity: 0;
+    transform: translateX(calc(min(11rem, 30vw)/2 + 2.25rem)) scale(.25)
+  }
+}
+
+@keyframes dailyDropRevealFadeIn {
+  0% {
+    opacity: 0
+  }
+}
+
+@keyframes dailyDropRevealFadeOut {
+  to {
+    opacity: 0
+  }
+}
+
+@keyframes loginResumeHighlight {
+
+  0%,
+  to {
+    filter: none;
+    transform: scale(1)
+  }
+
+  50% {
+    filter: drop-shadow(0 0 .8rem rgba(255, 206, 91, .9));
+    transform: scale(1.08)
+  }
+}
+
+.NewPlayerDealClock {
+  --boxBackground: #171d33;
+  align-items: center;
+  color: #fff;
+  display: inline-flex;
+  font-size: 1rem;
+  font-weight: 900;
+  gap: .4rem;
+  padding: .15rem .6rem;
+  white-space: nowrap
+}
+
+.NewPlayerDealClock svg {
+  color: #ffb914;
+  height: .95em;
+  width: .95em
+}
+
+.NewPlayerDealClock.NewPlayerDealClockBig {
+  font-size: 1.2rem
+}
+
+.NewPlayerDealPacks {
+  grid-row-gap: .8rem;
+  align-items: stretch;
+  display: grid;
+  min-width: 0;
+  row-gap: .8rem
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack {
+  align-items: center;
+  background: radial-gradient(circle at 50% 52%, #6b62e1, #463bd9 45%, #312998);
+  display: flex;
+  gap: 1rem;
+  min-width: 0;
+  padding: .4rem .8rem
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+  align-items: center;
+  display: flex;
+  flex: 0 0 7rem;
+  height: 5.2rem;
+  justify-content: center;
+  position: relative
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+  --boxBackground: #ffb914;
+  color: #171d33;
+  font-size: 1rem;
+  font-weight: 900;
+  left: -.6rem;
+  letter-spacing: .02em;
+  line-height: 1.15;
+  padding: .1rem .55rem;
+  position: absolute;
+  rotate: -7deg;
+  text-shadow: none;
+  text-transform: uppercase;
+  top: -.5rem;
+  white-space: nowrap
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15rem;
+  min-width: 0
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 900;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount .svg-inline--fa,
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount .svg-inline--fa path:only-of-type,
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealSplit {
+  align-self: center;
+  background-color: #1dd06d;
+  color: #171d33;
+  font-size: max(.8rem, 10px);
+  font-weight: 900;
+  padding: .05rem .4rem;
+  text-align: center;
+  text-shadow: none
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+  font-size: 1.15rem;
+  font-weight: 800
+}
+
+@media(pointer:coarse) {
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy .ButtonBody {
+  white-space: normal
+}
+
+.NewPlayerDealPacks .NewPlayerDealPack.NewPlayerDealPackHighlight {
+  animation: loginResumeHighlight .8s ease-in-out 3;
+  outline: 3px solid #fff;
+  outline-offset: -3px
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks .NewPlayerDealPack {
+    gap: .5rem;
+    padding: .35rem .5rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt {
+    flex-basis: 4.6rem;
+    height: 3.8rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackArt .NewPlayerDealTag {
+    font-size: .8rem;
+    left: -.4rem;
+    padding: .02rem .3rem;
+    top: -.35rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealPackText .NewPlayerDealPackAmount {
+    font-size: 1.35rem
+  }
+
+  .NewPlayerDealPacks .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: .9rem
+  }
+}
+
+.NewPlayerDealPacks .NewPlayerDealDivider {
+  display: flex;
+  justify-content: center;
+  padding: 0 1.1rem
+}
+
+.NewPlayerDealPacks .NewPlayerDealDivider i {
+  background-color: #ffb914;
+  display: block;
+  width: 4px
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks .NewPlayerDealDivider {
+    padding: 0 .5rem
+  }
+}
+
+.NewPlayerDealPacks .NewPlayerDealUnder {
+  display: flex;
+  grid-column: 1/-1;
+  justify-content: center
+}
+
+.NewPlayerDealPacks .NewPlayerDealUnder .NewPlayerDealLimit {
+  --boxBackground: #ffb914;
+  color: #171d33;
+  font-size: .95rem;
+  font-weight: 900;
+  letter-spacing: .02em;
+  padding: .1rem .7rem;
+  text-shadow: none;
+  white-space: nowrap
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksOne {
+  grid-template-columns: 1fr
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+  flex: 0 1000 auto;
+  min-width: 11rem
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealBuy {
+    min-width: 7.6rem
+  }
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo {
+  grid-template-columns: 1fr auto 1fr
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack {
+  flex-direction: column;
+  gap: .4rem;
+  padding: .6rem
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+  flex: 0 0 auto;
+  height: 6.5rem;
+  width: 9rem
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackText {
+  align-items: center
+}
+
+.NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+  align-self: stretch;
+  flex: 0 0 auto
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack {
+    gap: .3rem;
+    padding: .4rem
+  }
+
+  .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealPackArt {
+    height: 4rem;
+    width: 5.5rem
+  }
+
+  .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+    font-size: .8rem
+  }
+}
+
+.NewPlayerDealNotice {
+  --boxBackground: #171d33;
+  font-size: 1rem;
+  padding: .15rem .6rem;
+  text-align: center
+}
+
+.NewPlayerDealBanner {
+  grid-gap: .6rem 1.4rem;
+  --boxArt: radial-gradient(circle at 50% 52%, #6b62e1, #463bd9 45%, #312998);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  --boxEdgeColour: #ffb914;
+  align-items: center;
+  box-shadow: 0 0 1rem rgba(255, 185, 20, .45), inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
+  box-sizing: border-box;
+  color: #fff;
+  display: grid;
+  gap: .6rem 1.4rem;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  grid-template-rows: 1fr;
+  padding: .7rem 1.2rem 1rem;
+  width: 100%
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: .35rem
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle {
+  font-size: 1.8rem;
+  font-weight: 900;
+  line-height: 1.1;
+  text-shadow: -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle .svg-inline--fa,
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle .svg-inline--fa path:only-of-type,
+.NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks .NewPlayerDealPack {
+  background: rgba(57, 73, 128, .4)
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks {
+  align-self: stretch;
+  grid-template-rows: 1fr auto
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksTwo .NewPlayerDealPack .NewPlayerDealBuy {
+  font-size: 1.05rem
+}
+
+.NewPlayerDealBanner .NewPlayerDealNotice {
+  grid-column: 1/-1;
+  justify-self: center
+}
+
+.NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+  align-items: center;
+  align-items: safe center
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  .NewPlayerDealBanner {
+    gap: .5rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding: .6rem .6rem .9rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .3rem .6rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle {
+    font-size: 1.35rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealClock {
+    font-size: .85rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: normal
+  }
+}
+
+@container dealBannerSlot (max-width: 44rem) {
+  .NewPlayerDealBanner {
+    gap: .5rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    padding: .6rem .6rem .9rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: .3rem .6rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealBannerTitle {
+    font-size: 1.35rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealBannerHead .NewPlayerDealClock {
+    font-size: .85rem
+  }
+
+  .NewPlayerDealBanner .NewPlayerDealPacks.NewPlayerDealPacksOne .NewPlayerDealPack .NewPlayerDealPackText {
+    align-items: normal
+  }
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealAddedPopup {
+  white-space: normal
+}
+
+.NewPlayerDealAdded {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
+}
+
+.NewPlayerDealAdded .NewPlayerDealAddedHead {
+  align-items: center;
+  display: flex;
+  font-size: 1.5rem;
+  font-weight: 900;
+  gap: .5rem
+}
+
+.NewPlayerDealAdded .NewPlayerDealAddedHead svg {
+  color: #1dd06d
+}
+
+.NewPlayerDealAdded .NewPlayerDealAddedOk {
+  width: 12rem
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.NewPlayerDealGiftNoticePopup {
+  white-space: normal
+}
+
+.NewPlayerDealGiftNotice {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+  min-width: 18rem
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeRows {
+  grid-gap: .4rem 1.2rem;
+  align-items: center;
+  display: grid;
+  font-size: 1.2rem;
+  font-weight: 800;
+  gap: .4rem 1.2rem;
+  grid-template-columns: auto auto;
+  text-align: left
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeRows .PremiumCurrencyAmount {
+  justify-self: end
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeWhy {
+  color: #f6f6f6;
+  font-size: 1rem
+}
+
+.NewPlayerDealGiftNotice .NewPlayerDealGiftNoticeOk {
+  width: 12rem
+}
+
+.SeasonPassClaimAllButton {
+  flex-shrink: 0;
+  font-size: 1rem;
+  white-space: nowrap
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.SeasonGifting .SeasonGiftingExplainer {
+  gap: .9rem
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerTitleRow {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerTitleRow .SeasonGiftingExplainerInfo {
+  flex-shrink: 0;
+  font-size: 1.2rem
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerText {
+  color: #d2d2d2;
+  font-size: .9rem;
+  line-height: 1.4;
+  margin: .4rem 0 0
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrizes {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerDivider {
+  background-color: hsla(0, 0%, 96%, .1);
+  border: none;
+  height: 2px;
+  margin: .3rem 0;
+  width: 100%
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize {
+  align-items: center;
+  background: none;
+  background-color: #3c4b68;
+  border: 2px solid transparent;
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  font: inherit;
+  gap: .6rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 2.75rem;
+  padding: .25rem .6rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(hover:hover) {
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize:hover {
+    background-color: #394980
+  }
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize.pad-focused {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize:active {
+    background-color: #394980
+  }
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize.SeasonGiftingExplainerPrizeUltra {
+  border-color: #f18383
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerThumb {
+  align-items: center;
+  background-color: #171d33;
+  color: #ffb914;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.3rem;
+  height: 2.2rem;
+  justify-content: center;
+  overflow: hidden;
+  width: 2.2rem
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerThumb img {
+  image-rendering: pixelated;
+  max-height: 100%;
+  max-width: 100%
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerPrizeName {
+  flex: 1 1;
+  font-size: .9rem;
+  font-weight: 800;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerEarnedBy {
+  flex-shrink: 0;
+  font-size: .85rem;
+  font-weight: 800
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerCta {
+  font-size: 1rem;
+  margin-top: auto;
+  min-height: 2.75rem
+}
+
+.SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerCta.SeasonGiftingExplainerTierGift {
+  margin-top: 0
+}
+
+@media(max-width:900px) {
+  .SeasonGifting .SeasonGiftingExplainer {
+    gap: .6rem
+  }
+
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrizes {
+    grid-gap: .4rem;
+    display: grid;
+    gap: .4rem;
+    grid-auto-columns: minmax(0, 1fr);
+    grid-auto-flow: column
+  }
+
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerDivider {
+    display: none
+  }
+
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize {
+    flex-direction: column;
+    gap: .2rem;
+    padding: .35rem .2rem
+  }
+
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerThumb {
+    height: 2.6rem;
+    width: 2.6rem
+  }
+
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerPrizeName {
+    display: none
+  }
+
+  .SeasonGifting .SeasonGiftingExplainer .SeasonGiftingExplainerPrize .SeasonGiftingExplainerEarnedBy {
+    font-size: .75rem
+  }
+}

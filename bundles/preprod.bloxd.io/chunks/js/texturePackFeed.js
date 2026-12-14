@@ -1,30 +1,30 @@
 export const id = 76;
 export const ids = [76];
 export const modules = {
-  54418: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      startPageTexturePackFeed: () => xT
+  55614: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      startPageTexturePackFeed: () => Op
     });
-    var dT = NT(1424),
-      yT = NT(46),
-      rT = NT(54408);
+    var Zp = gp(1531),
+      Tp = gp(33),
+      zp = gp(55603);
 
-    function xT(TT, wT) {
-      const NT = new rT.b({
-        store: yT.e,
-        warn: TT,
-        oneShot: wT,
-        fetchLatest: async TT => {
-          const wT = await fetch(`${dT.clientSideServerUrls.texturePackUrl}/${TT}.json`, {
+    function Op(pp, op) {
+      const gp = new zp.c({
+        store: Tp.h,
+        warn: pp,
+        oneShot: op,
+        fetchLatest: async pp => {
+          const op = await fetch(`${Zp.clientSideServerUrls.texturePackUrl}/${pp}.json`, {
             cache: "reload"
           });
-          if (!wT.ok) throw new Error(`fetching texture pack ${TT} answered HTTP ${wT.status}`);
-          return await wT.json()
+          if (!op.ok) throw new Error(`fetching texture pack ${pp} answered HTTP ${op.status}`);
+          return await op.json()
         }
       });
-      return (0, rT.e)(NT), NT
+      return (0, zp.e)(gp), gp
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

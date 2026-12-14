@@ -1,150 +1,427 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  54116: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => xT
+  54764: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => Sp
     });
-    var dT = NT(41167);
-    const yT = "clipPlaneFragment",
-      rT = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fClipDistance6>0.0)\n{discard;}\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
+    var Zp = gp(64),
+      Tp = gp(7369),
+      zp = gp(2279),
+      Op = gp(1396),
+      Dp = gp.n(Op),
+      ap = gp(1954),
+      Bp = gp(1521),
+      Ip = gp(7337),
+      lp = gp(7354),
+      bp = gp(7360),
+      jp = gp(1620);
+
+    function qp(pp) {
+      return pp.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
-  },
-  54102: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "clipPlaneFragmentDeclaration",
-      rT = "#ifdef CLIPPLANE\nvarying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nvarying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nvarying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nvarying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nvarying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nvarying float fClipDistance6;\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
+    Ip.d.registerLanguage("javascript", lp.e), Ip.d.registerLanguage("typescript", bp.b);
+
+    function Cp(pp, op) {
+      const gp = qp(pp).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${op}" title="${gp}" aria-label="${gp}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
     }
-  },
-  54131: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "fogFragment",
-      rT = "#ifdef FOG\nfloat fog=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor.rgb=mix(vFogColor,color.rgb,fog);\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
+
+    function ip(pp, op) {
+      const gp = [],
+        Zp = pp.toLowerCase(),
+        Tp = op.toLowerCase();
+      let zp = 0;
+      for (; zp < pp.length;) {
+        const Op = Zp.indexOf(Tp, zp);
+        if (-1 === Op) {
+          gp.push(pp.slice(zp));
+          break
+        }
+        Op > zp && gp.push(pp.slice(zp, Op)), gp.push((0, jp.jsx)("mark", {
+          className: "DocsHighlight",
+          children: pp.slice(Op, Op + op.length)
+        }, Op)), zp = Op + op.length
+      }
+      return gp
     }
-  },
-  54109: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "fogFragmentDeclaration",
-      rT = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\n#define E 2.71828\nuniform vec4 vFogInfos;uniform vec3 vFogColor;varying vec3 vFogDistance;float CalcFogFactor()\n{float fogCoeff=1.0;float fogStart=vFogInfos.y;float fogEnd=vFogInfos.z;float fogDensity=vFogInfos.w;float fogDistance=length(vFogDistance);if (FOGMODE_LINEAR==vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  53997: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "helperFunctions",
-      rT = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  54094: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "imageProcessingDeclaration",
-      rT = "#ifdef EXPOSURE\nuniform float exposureLinear;\n#endif\n#ifdef CONTRAST\nuniform float contrast;\n#endif\n#ifdef WHITEBALANCE\nuniform mat3 whiteBalanceMatrix;\n#endif\n#if defined(VIGNETTE) || defined(DITHER)\nuniform vec2 vInverseScreenSize;\n#endif\n#ifdef VIGNETTE\nuniform vec4 vignetteSettings1;uniform vec4 vignetteSettings2;\n#endif\n#ifdef COLORCURVES\nuniform vec4 vCameraColorCurveNegative;uniform vec4 vCameraColorCurveNeutral;uniform vec4 vCameraColorCurvePositive;\n#endif\n#ifdef COLORGRADING\n#ifdef COLORGRADING3D\nuniform highp sampler3D txColorTransform;\n#else\nuniform sampler2D txColorTransform;\n#endif\nuniform vec4 colorTransformSettings;\n#endif\n#ifdef DITHER\nuniform float ditherIntensity;\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  54098: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "imageProcessingFunctions",
-      rT = "#if defined(COLORGRADING) && !defined(COLORGRADING3D)\n/** \n* Polyfill for SAMPLE_TEXTURE_3D,which is unsupported in WebGL.\n* sampler3dSetting.x=textureOffset (0.5/textureSize).\n* sampler3dSetting.y=textureSize.\n*/\n#define inline\nvec3 sampleTexture3D(sampler2D colorTransform,vec3 color,vec2 sampler3dSetting)\n{float sliceSize=2.0*sampler3dSetting.x; \n#ifdef SAMPLER3DGREENDEPTH\nfloat sliceContinuous=(color.g-sampler3dSetting.x)*sampler3dSetting.y;\n#else\nfloat sliceContinuous=(color.b-sampler3dSetting.x)*sampler3dSetting.y;\n#endif\nfloat sliceInteger=floor(sliceContinuous);float sliceFraction=sliceContinuous-sliceInteger;\n#ifdef SAMPLER3DGREENDEPTH\nvec2 sliceUV=color.rb;\n#else\nvec2 sliceUV=color.rg;\n#endif\nsliceUV.x*=sliceSize;sliceUV.x+=sliceInteger*sliceSize;sliceUV=saturate(sliceUV);vec4 slice0Color=texture2D(colorTransform,sliceUV);sliceUV.x+=sliceSize;sliceUV=saturate(sliceUV);vec4 slice1Color=texture2D(colorTransform,sliceUV);vec3 result=mix(slice0Color.rgb,slice1Color.rgb,sliceFraction);\n#ifdef SAMPLER3DBGRMAP\ncolor.rgb=result.rgb;\n#else\ncolor.rgb=result.bgr;\n#endif\nreturn color;}\n#endif\n#if TONEMAPPING==3\nconst float PBRNeutralStartCompression=0.8-0.04;const float PBRNeutralDesaturation=0.15;vec3 PBRNeutralToneMapping( vec3 color ) {float x=min(color.r,min(color.g,color.b));float offset=x<0.08 ? x-6.25*x*x : 0.04;color-=offset;float peak=max(color.r,max(color.g,color.b));if (peak<PBRNeutralStartCompression) return color;float d=1.-PBRNeutralStartCompression;float newPeak=1.-d*d/(peak+d-PBRNeutralStartCompression);color*=newPeak/peak;float g=1.-1./(PBRNeutralDesaturation*(peak-newPeak)+1.);return mix(color,newPeak*vec3(1,1,1),g);}\n#endif\n#if TONEMAPPING==2\nconst mat3 ACESInputMat=mat3(\nvec3(0.59719,0.07600,0.02840),\nvec3(0.35458,0.90834,0.13383),\nvec3(0.04823,0.01566,0.83777)\n);const mat3 ACESOutputMat=mat3(\nvec3( 1.60475,-0.10208,-0.00327),\nvec3(-0.53108, 1.10813,-0.07276),\nvec3(-0.07367,-0.00605, 1.07602)\n);vec3 RRTAndODTFit(vec3 v)\n{vec3 a=v*(v+0.0245786)-0.000090537;vec3 b=v*(0.983729*v+0.4329510)+0.238081;return a/b;}\nvec3 ACESFitted(vec3 color)\n{color=ACESInputMat*color;color=RRTAndODTFit(color);color=ACESOutputMat*color;color=saturate(color);return color;}\n#endif\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_DEFINITIONS\nvec4 applyImageProcessing(vec4 result) {\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_UPDATERESULT_ATSTART\n#ifdef WHITEBALANCE\nresult.rgb=whiteBalanceMatrix*result.rgb;result.rgb=max(result.rgb,0.0);\n#endif\n#ifdef EXPOSURE\nresult.rgb*=exposureLinear;\n#endif\n#ifdef VIGNETTE\nvec2 viewportXY=gl_FragCoord.xy*vInverseScreenSize;viewportXY=viewportXY*2.0-1.0;vec3 vignetteXY1=vec3(viewportXY*vignetteSettings1.xy+vignetteSettings1.zw,1.0);float vignetteTerm=dot(vignetteXY1,vignetteXY1);float vignette=pow(vignetteTerm,vignetteSettings2.w);vec3 vignetteColor=vignetteSettings2.rgb;\n#ifdef VIGNETTEBLENDMODEMULTIPLY\nvec3 vignetteColorMultiplier=mix(vignetteColor,vec3(1,1,1),vignette);result.rgb*=vignetteColorMultiplier;\n#endif\n#ifdef VIGNETTEBLENDMODEOPAQUE\nresult.rgb=mix(vignetteColor,result.rgb,vignette);\n#endif\n#endif\n#if TONEMAPPING==3\nresult.rgb=PBRNeutralToneMapping(result.rgb);\n#elif TONEMAPPING==2\nresult.rgb=ACESFitted(result.rgb);\n#elif TONEMAPPING==1\nconst float tonemappingCalibration=1.590579;result.rgb=1.0-exp2(-tonemappingCalibration*result.rgb);\n#endif\nresult.rgb=toGammaSpace(result.rgb);result.rgb=saturate(result.rgb);\n#ifdef CONTRAST\nvec3 resultHighContrast=result.rgb*result.rgb*(3.0-2.0*result.rgb);if (contrast<1.0) {result.rgb=mix(vec3(0.5,0.5,0.5),result.rgb,contrast);} else {result.rgb=mix(result.rgb,resultHighContrast,contrast-1.0);}\nresult.rgb=max(result.rgb,0.);\n#endif\n#ifdef COLORGRADING\nvec3 colorTransformInput=result.rgb*colorTransformSettings.xxx+colorTransformSettings.yyy;\n#ifdef COLORGRADING3D\nvec3 colorTransformOutput=texture(txColorTransform,colorTransformInput).rgb;\n#else\nvec3 colorTransformOutput=sampleTexture3D(txColorTransform,colorTransformInput,colorTransformSettings.yz).rgb;\n#endif\nresult.rgb=mix(result.rgb,colorTransformOutput,colorTransformSettings.www);\n#endif\n#ifdef COLORCURVES\nfloat luma=getLuminance(result.rgb);vec2 curveMix=clamp(vec2(luma*3.0-1.5,luma*-3.0+1.5),vec2(0.0),vec2(1.0));vec4 colorCurve=vCameraColorCurveNeutral+curveMix.x*vCameraColorCurvePositive-curveMix.y*vCameraColorCurveNegative;result.rgb*=colorCurve.rgb;result.rgb=mix(vec3(luma),result.rgb,colorCurve.a);\n#endif\n#ifdef DITHER\nfloat rand=getRand(gl_FragCoord.xy*vInverseScreenSize);float dither=mix(-ditherIntensity,ditherIntensity,rand);result.rgb=saturate(result.rgb+vec3(dither));\n#endif\n#define CUSTOM_IMAGEPROCESSINGFUNCTIONS_UPDATERESULT_ATEND\nreturn result;}";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  54031: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "logDepthDeclaration",
-      rT = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  54124: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "logDepthFragment",
-      rT = "#ifdef LOGARITHMICDEPTH\ngl_FragDepthEXT=log2(vFragmentDepth)*logarithmicDepthConstant*0.5;\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  54079: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => xT
-    });
-    var dT = NT(41167);
-    const yT = "objectIdFunctions",
-      rT = "highp vec4 encodeObjectId(highp float objectId) {\n#ifdef PREPASS_OBJECT_ID_R8\nreturn vec4(objectId/255.0,0.0,0.0,1.0);\n#else\nhighp float id=floor(objectId);highp vec3 encodedId=vec3(\nfloor(mod(id,16777216.0)/65536.0),\nfloor(mod(id,65536.0)/256.0),\nmod(id,256.0)\n)/255.0;return vec4(encodedId,step(0.5,id));\n#endif\n}\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
-  },
-  54085: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => xT
-    });
-    var dT = NT(41167);
-    NT(54079);
-    const yT = "prePassDeclaration",
-      rT = "#ifdef PREPASS\n#extension GL_EXT_draw_buffers : require\n#ifdef PREPASS_MESH_BLEND_TAG\n#if {X}>0\n#if PREPASS_MESH_BLEND_TAG_INDEX==0\nlayout(location=0) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=0) out highp vec4 glFragData0;\n#endif\n#endif\n#if {X}>1\n#if PREPASS_MESH_BLEND_TAG_INDEX==1\nlayout(location=1) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=1) out highp vec4 glFragData1;\n#endif\n#endif\n#if {X}>2\n#if PREPASS_MESH_BLEND_TAG_INDEX==2\nlayout(location=2) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=2) out highp vec4 glFragData2;\n#endif\n#endif\n#if {X}>3\n#if PREPASS_MESH_BLEND_TAG_INDEX==3\nlayout(location=3) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=3) out highp vec4 glFragData3;\n#endif\n#endif\n#if {X}>4\n#if PREPASS_MESH_BLEND_TAG_INDEX==4\nlayout(location=4) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=4) out highp vec4 glFragData4;\n#endif\n#endif\n#if {X}>5\n#if PREPASS_MESH_BLEND_TAG_INDEX==5\nlayout(location=5) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=5) out highp vec4 glFragData5;\n#endif\n#endif\n#if {X}>6\n#if PREPASS_MESH_BLEND_TAG_INDEX==6\nlayout(location=6) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=6) out highp vec4 glFragData6;\n#endif\n#endif\n#if {X}>7\n#if PREPASS_MESH_BLEND_TAG_INDEX==7\nlayout(location=7) out highp uvec4 meshBlendTagOutput;\n#else\nlayout(location=7) out highp vec4 glFragData7;\n#endif\n#endif\nvoid writeGeometryFragmentOutput(highp int index,highp vec4 value) {\n#if {X}>0 && PREPASS_MESH_BLEND_TAG_INDEX != 0\nif (index==0) { glFragData0=value; }\n#endif\n#if {X}>1 && PREPASS_MESH_BLEND_TAG_INDEX != 1\nif (index==1) { glFragData1=value; }\n#endif\n#if {X}>2 && PREPASS_MESH_BLEND_TAG_INDEX != 2\nif (index==2) { glFragData2=value; }\n#endif\n#if {X}>3 && PREPASS_MESH_BLEND_TAG_INDEX != 3\nif (index==3) { glFragData3=value; }\n#endif\n#if {X}>4 && PREPASS_MESH_BLEND_TAG_INDEX != 4\nif (index==4) { glFragData4=value; }\n#endif\n#if {X}>5 && PREPASS_MESH_BLEND_TAG_INDEX != 5\nif (index==5) { glFragData5=value; }\n#endif\n#if {X}>6 && PREPASS_MESH_BLEND_TAG_INDEX != 6\nif (index==6) { glFragData6=value; }\n#endif\n#if {X}>7 && PREPASS_MESH_BLEND_TAG_INDEX != 7\nif (index==7) { glFragData7=value; }\n#endif\n}\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) writeGeometryFragmentOutput(INDEX,VALUE)\n#else\nlayout(location=0) out highp vec4 glFragData[{X}];\n#define WRITE_GEOMETRY_FRAGMENT_OUTPUT(INDEX,VALUE) gl_FragData[INDEX]=VALUE\n#endif\nhighp vec4 gl_FragColor;\n#ifndef PREPASS_CUSTOM_VARYINGS\n#ifdef PREPASS_LOCAL_POSITION\nvarying highp vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying highp vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying highp float vNormViewDepth;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(PREPASS_VELOCITY_ZERO)\nvarying highp vec4 vCurrentPosition;varying highp vec4 vPreviousPosition;\n#endif\n#endif\n#ifdef PREPASS_OBJECT_ID\nuniform highp float objectId;\n#include<objectIdFunctions>\n#endif\n#ifdef PREPASS_MESH_BLEND_TAG\nuniform highp int meshBlendTag;\n#endif\n#endif\n";
-    dT.e.IncludesShadersStore[yT] || (dT.e.IncludesShadersStore[yT] = rT);
-    const xT = {
-      name: yT,
-      shader: rT
-    }
+    var Up = gp(1875),
+      rp = gp(1847),
+      dp = gp(37784),
+      Vp = gp(37793);
+    const vp = {
+        clientOptions: {
+          tabStep: "docsClientOptionsTab",
+          tabText: "codeEditor:tutorialClientOptionsTab",
+          pageStep: "docsClientOptions",
+          pageText: "codeEditor:tutorialClientOptions"
+        },
+        apiReference: {
+          tabStep: "docsApiReferenceTab",
+          tabText: "codeEditor:tutorialApiReferenceTab",
+          pageStep: "docsApiReference",
+          pageText: "codeEditor:tutorialApiReference"
+        },
+        callbacks: {
+          tabStep: "docsCallbacksTab",
+          tabText: "codeEditor:tutorialCallbacksTab",
+          pageStep: "docsCallbacks",
+          pageText: "codeEditor:tutorialCallbacks"
+        }
+      },
+      Sp = (0, Zp.memo)((function(pp) {
+        var op, gp, Op, lp, bp, Sp, Rp;
+        let {
+          popOutDocs: Fp,
+          hideDocs: Ap,
+          tutorialEnabled: yp
+        } = pp;
+        const [sp, Jp] = (0, Zp.useState)(Tp.b[0].id), Lp = (0, Zp.useRef)(null), kp = (0, Zp.useRef)(null), [Mp, np] = (0, Zp.useState)(""), [Xp, mp] = (0, Zp.useState)(0), [Wp, cp] = (0, Zp.useState)(null), [Gp, wp] = (0, Zp.useState)(!1), [Pp, Hp] = (0, Zp.useState)(160), Yp = (0, Zp.useRef)(!1), xp = (0, Zp.useRef)(null), Qp = (0, dp.i)("docsOverview"), [Ep, hp] = (0, Zp.useState)(0), tp = Object.values(vp).some((pp => (null === pp || void 0 === pp ? void 0 : pp.tabStep) === Qp));
+        (0, Zp.useEffect)((() => {
+          tp && Mp.length > 0 && (np(""), hp((pp => pp + 1)))
+        }), [tp, Mp]);
+        const ep = Mp.length > 0,
+          fp = (0, Zp.useMemo)((() => function(pp) {
+            if (!pp) return [];
+            const op = pp.toLowerCase(),
+              gp = [];
+            for (const Zp of Tp.b) {
+              const pp = Zp.content.toLowerCase();
+              let Tp = 0,
+                zp = -1,
+                Op = 0,
+                Dp = pp.indexOf(op, Op);
+              for (; - 1 !== Dp;) - 1 === zp && (zp = Dp), Tp++, Op = Dp + op.length, Dp = pp.indexOf(op, Op);
+              if (0 === Tp) continue;
+              const ap = Math.max(0, zp - 40),
+                Bp = Math.min(Zp.content.length, zp + op.length + 40),
+                Ip = (ap > 0 ? "..." : "") + Zp.content.slice(ap, Bp).replace(/\n/g, " ") + (Bp < Zp.content.length ? "..." : "");
+              gp.push({
+                doc: Zp,
+                matchCount: Tp,
+                snippet: Ip
+              })
+            }
+            return gp.sort(((pp, op) => op.matchCount - pp.matchCount)), gp
+          }(Mp)), [Mp]),
+          Kp = ep ? null !== (op = null !== (gp = null === (Op = fp.find((pp => pp.doc.id === sp))) || void 0 === Op ? void 0 : Op.doc) && void 0 !== gp ? gp : null === (lp = fp[0]) || void 0 === lp ? void 0 : lp.doc) && void 0 !== op ? op : null : null !== (bp = Tp.b.find((pp => pp.id === sp))) && void 0 !== bp ? bp : Tp.b[0],
+          {
+            t: Np
+          } = (0, Bp.D)(),
+          po = Np("codeEditor:copySnippet"),
+          oo = (0, Zp.useMemo)((() => Kp ? function(pp, op, gp, Zp) {
+            let Tp = op;
+            Tp = Tp.replace(/\r\n/g, "\n");
+            const zp = [];
+            Tp = Tp.replace(/```(\w*)\n([\s\S]*?)```/g, ((pp, op, Zp) => {
+              const Tp = zp.length;
+              let Op = qp(Zp);
+              try {
+                Op = Ip.d.highlight(Zp.trimEnd(), {
+                  language: op
+                }).value
+              } catch (Dp) {
+                console.warn("Could not highlight documentation code block", Dp)
+              }
+              return zp.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${op}"><code>${Op}</code></pre>${Cp(gp,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${Tp}\0`
+            })), Tp = Tp.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((op, Zp, Tp) => {
+              const Op = zp.length,
+                Dp = 2 === Zp.length ? Tp.replace(/^ (.*) $/, "$1") : Tp;
+              let ap = qp(Dp);
+              try {
+                "apiReference" !== pp && "callbacks" !== pp || (ap = Ip.d.highlight(Dp.trimEnd().replaceAll("\\|", "|"), {
+                  language: "typescript"
+                }).value)
+              } catch (Bp) {
+                console.warn("Could not highlight documentation snippet", Bp)
+              }
+              return zp.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${ap}</code>${Cp(gp,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${Op}\0`
+            })), Tp = qp(Tp), Tp = Tp.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), Tp = Tp.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), Tp = Tp.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), Tp = Tp.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), Tp = Tp.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), Tp = Tp.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((pp, op, gp) => gp.startsWith("#") ? `<a class="DocsAnchor" data-id="${gp}">${op}</a>` : `<a href="${gp}" target="_blank" rel="noopener noreferrer">${op}</a>`)), Tp = Tp.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((pp, op, gp, Zp) => `<table class="DocsTable"><thead><tr>${op.split("|").slice(1,-1).map((pp=>`<th>${pp.trim()}</th>`)).join("")}</tr></thead><tbody>${Zp.trim().split("\n").map((pp=>`<tr>${pp.split("|").slice(1,-1).map((pp=>`<td>${pp.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), Tp = Tp.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((pp, op) => function(pp, op) {
+              const gp = "*" === op,
+                Zp = [];
+              for (const Dp of pp.split("\n")) {
+                const pp = Dp.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
+                pp && Zp.push({
+                  indent: pp[1].replace(/\t/g, "  ").length,
+                  content: pp[2]
+                })
+              }
+              let Tp = "";
+              const zp = [],
+                Op = gp ? "ol" : "ul";
+              for (const {
+                  indent: Dp,
+                  content: ap
+                }
+                of Zp) {
+                for (; zp.length > 0 && Dp < zp[zp.length - 1];) Tp += `</${Op}></li>`, zp.pop();
+                (0 === zp.length || Dp > zp[zp.length - 1]) && (zp.length > 0 && (Tp = Tp.replace(/<\/li>$/, "")), Tp += `<${Op} class="DocsList">`, zp.push(Dp)), Tp += `<li class="DocsListItem">${ap}</li>`
+              }
+              for (; zp.length > 0;) Tp += `</${Op}>`, zp.pop(), zp.length > 0 && (Tp += "</li>");
+              return Tp
+            }(pp, op))), Tp = Tp.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let Op = 0; Op < zp.length; Op++) Tp = Tp.replace(`\0PLACEHOLDER_${Op}\0`, zp[Op]);
+            if (Zp) {
+              const pp = qp(Zp).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                op = new RegExp(pp, "gi");
+              Tp = Tp.replace(/([^<>]+)(?=<|$)/g, (pp => pp.replace(op, (pp => `<mark class="DocsHighlight">${pp}</mark>`))))
+            }
+            return Tp
+          }(Kp.id, Kp.content, po, ep ? Mp : void 0) : ""), [Kp, po, ep, Mp]);
+        (0, Zp.useEffect)((() => {
+          const pp = kp.current;
+          if (!pp) return;
+          const op = pp => {
+            var op, gp, Zp, Tp, zp;
+            const Op = null === (op = (gp = pp.target).closest) || void 0 === op ? void 0 : op.call(gp, ".DocsCopyButton");
+            if (!Op) return;
+            pp.preventDefault(), pp.stopPropagation();
+            const Dp = null !== (Zp = null === (Tp = Op.parentElement) || void 0 === Tp || null === (zp = Tp.querySelector("code")) || void 0 === zp ? void 0 : zp.textContent) && void 0 !== Zp ? Zp : "";
+            navigator.clipboard.writeText(Dp.trimEnd()).then((() => {
+              Op.classList.add("Copied"), setTimeout((() => {
+                Op.classList.remove("Copied")
+              }), 1500)
+            })).catch((pp => {
+              console.warn("Could not copy documentation code", pp)
+            }))
+          };
+          return pp.addEventListener("click", op, !0), () => {
+            pp.removeEventListener("click", op, !0)
+          }
+        }), []);
+        const [go, Zo] = (0, Zp.useState)(0);
+        (0, Zp.useEffect)((() => {
+          if (!ep || !kp.current) return void Zo(0);
+          const pp = kp.current.querySelectorAll(".DocsHighlight").length;
+          Zo(pp)
+        }), [ep, oo]), (0, Zp.useEffect)((() => {
+          if (null === Wp || !kp.current) return;
+          cp(null);
+          const pp = kp.current.querySelectorAll(".DocsHighlight");
+          if (0 === pp.length) return;
+          const op = Math.min(Wp, pp.length - 1);
+          mp(op), pp.forEach((pp => {
+            pp.classList.remove("DocsHighlightActive")
+          })), pp[op].classList.add("DocsHighlightActive"), pp[op].scrollIntoView({
+            block: "center",
+            behavior: "smooth"
+          })
+        }), [Wp, oo]);
+        const To = (0, Zp.useCallback)((pp => {
+            if (!kp.current) return;
+            const op = kp.current.querySelectorAll(".DocsHighlight");
+            if (0 === op.length) return;
+            const gp = (Xp + pp + op.length) % op.length;
+            mp(gp), cp(gp)
+          }), [Xp]),
+          zo = (0, Zp.useCallback)((pp => {
+            var op;
+            const gp = null === (op = vp[pp]) || void 0 === op ? void 0 : op.tabStep;
+            gp && gp === Qp && (0, Vp.e)(gp), pp !== sp ? (wp(!0), Jp(pp), mp(0), kp.current && (kp.current.scrollTop = 0), ep && cp(0)) : wp(!Gp)
+          }), [ep, sp, Gp, Qp]),
+          Oo = (0, Zp.useCallback)((pp => {
+            var op;
+            const gp = Array.from((null === (op = kp.current) || void 0 === op ? void 0 : op.querySelectorAll(".DocsH2, .DocsH3")) || []).find((op => {
+              var gp;
+              return null === (gp = op.textContent) || void 0 === gp ? void 0 : gp.includes(pp)
+            }));
+            gp && gp.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }), [kp]),
+          Do = (0, Zp.useCallback)((pp => {
+            var op, gp;
+            const Zp = null !== (op = null === (gp = Lp.current) || void 0 === gp ? void 0 : gp.clientWidth) && void 0 !== op ? op : window.innerWidth,
+              Tp = Math.max(120, Zp - 200);
+            return Math.min(Math.max(pp, 120), Tp)
+          }), []),
+          ao = (0, Zp.useCallback)((() => {
+            var pp;
+            Yp.current && (Yp.current = !1, null === (pp = Lp.current) || void 0 === pp || pp.classList.remove("DocsSidebarResizing"))
+          }), []),
+          Bo = (0, Zp.useCallback)((pp => {
+            var op;
+            pp.preventDefault(), Yp.current = !0, null === (op = Lp.current) || void 0 === op || op.classList.add("DocsSidebarResizing")
+          }), []);
+        (0, Zp.useEffect)((() => {
+          const pp = Lp.current,
+            op = pp => {
+              if (!Yp.current || !Lp.current) return;
+              const op = Lp.current.getBoundingClientRect().left;
+              Hp(Do(pp.clientX - op))
+            };
+          return window.addEventListener("mousemove", op), window.addEventListener("mouseup", ao), () => {
+            window.removeEventListener("mousemove", op), window.removeEventListener("mouseup", ao), null === pp || void 0 === pp || pp.classList.remove("DocsSidebarResizing")
+          }
+        }), [Do, ao]);
+        const Io = (0, Zp.useCallback)((pp => {
+          if (pp) {
+            const [op, gp] = pp.slice(1).split("-");
+            gp && (xp.current = {
+              docId: op,
+              subsection: gp
+            }), op && zo(op)
+          }
+        }), [zo]);
+        (0, Zp.useEffect)((() => {
+          const pp = xp.current;
+          pp && sp === pp.docId && (setTimeout((() => {
+            Oo(pp.subsection)
+          }), 0), xp.current = null)
+        })), (0, Zp.useEffect)((() => {
+          if (!kp.current) return;
+          kp.current.querySelectorAll("a.DocsAnchor").forEach((pp => {
+            pp.addEventListener("click", (op => {
+              op.preventDefault(), Io(pp.dataset.id)
+            }))
+          }))
+        }), [sp, Io]);
+        const bo = Object.values(vp).find((pp => (null === pp || void 0 === pp ? void 0 : pp.pageStep) === Qp));
+        return (0, jp.jsx)(dp.h, {
+          tutorial: "docsOverview",
+          step: null !== (Sp = null === bo || void 0 === bo ? void 0 : bo.pageStep) && void 0 !== Sp ? Sp : "docsPanel",
+          text: Np(null !== (Rp = null === bo || void 0 === bo ? void 0 : bo.pageText) && void 0 !== Rp ? Rp : "codeEditor:tutorialDocsPanel"),
+          enabled: yp,
+          placement: "left",
+          onPrevious: bo ? void 0 : Ap,
+          children: (0, jp.jsxs)("div", {
+            className: "DocsPanel",
+            ref: Lp,
+            children: [(0, jp.jsx)("div", {
+              className: "DocsPanelHeader",
+              "data-panel-drag": !0,
+              children: (0, jp.jsx)("span", {
+                className: "DocsPanelTitle",
+                children: Np("general:docs")
+              })
+            }), (0, jp.jsxs)("div", {
+              className: "DocsPanelBody",
+              children: [(0, jp.jsxs)("div", {
+                className: "DocsSidebar",
+                style: {
+                  width: Pp,
+                  minWidth: Pp,
+                  maxWidth: Pp
+                },
+                children: [(0, jp.jsx)(zp.b, {
+                  className: "DocsSearch",
+                  placeholderText: "\ud83d\udd0e Search docs...",
+                  onValueChange: pp => {
+                    np(pp), mp(0), cp(0)
+                  }
+                }, Ep), (0, jp.jsx)("div", {
+                  className: "DocsNavList",
+                  children: ep ? fp.map((pp => (0, jp.jsxs)("div", {
+                    className: Dp()("DocsNavItem", "SearchResult", {
+                      Active: pp.doc.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id)
+                    }),
+                    "data-pad-focusable": !0,
+                    onClick: () => {
+                      zo(pp.doc.id)
+                    },
+                    children: [(0, jp.jsxs)("div", {
+                      className: "SearchResultTitle",
+                      children: [pp.doc.title, (0, jp.jsx)("span", {
+                        className: "SearchResultCount",
+                        children: pp.matchCount
+                      })]
+                    }), (0, jp.jsx)("div", {
+                      className: "SearchResultSnippet",
+                      children: ip(pp.snippet, Mp)
+                    })]
+                  }, pp.doc.id))) : Tp.b.map((pp => {
+                    const op = (0, jp.jsxs)("div", {
+                        className: Dp()("DocsNavItem", {
+                          Active: pp.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id)
+                        }),
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          zo(pp.id)
+                        },
+                        children: [(0, jp.jsx)("span", {
+                          className: "DocsNavItemTitle",
+                          children: pp.title
+                        }), pp.subsections && pp.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id) && Gp && (0, jp.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, jp.jsx)(Up.e, {
+                            name: "angle-down"
+                          })
+                        }), pp.subsections && (pp.id !== (null === Kp || void 0 === Kp ? void 0 : Kp.id) || !Gp) && (0, jp.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, jp.jsx)(Up.e, {
+                            name: "angle-up"
+                          })
+                        })]
+                      }),
+                      gp = vp[pp.id];
+                    return (0, jp.jsxs)(Zp.Fragment, {
+                      children: [gp && (0, jp.jsx)(dp.h, {
+                        tutorial: "docsOverview",
+                        step: gp.tabStep,
+                        text: Np(gp.tabText),
+                        enabled: yp,
+                        placement: "left",
+                        waitForClick: !0,
+                        children: op
+                      }), !gp && op, Gp && pp.subsections && pp.id === (null === Kp || void 0 === Kp ? void 0 : Kp.id) && pp.subsections.map((pp => (0, jp.jsx)("div", {
+                        className: "DocsNavItem DocsSubsection",
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          Oo(pp)
+                        },
+                        children: pp
+                      }, pp)))]
+                    }, pp.id)
+                  }))
+                }), (0, jp.jsx)("div", {
+                  className: "DocsSidebarButtonContainer",
+                  children: (0, jp.jsx)(rp.d, {
+                    tooltipInner: Np("codeEditor:popOutDocsTooltip"),
+                    placement: "top",
+                    children: (0, jp.jsx)(ap.d, {
+                      className: "DocsSidebarButton",
+                      onClick: Fp,
+                      children: Np("codeEditor:popOutDocs")
+                    })
+                  })
+                })]
+              }), (0, jp.jsx)("div", {
+                className: "DocsSidebarResizeHandle",
+                onMouseDown: Bo
+              }), (0, jp.jsxs)("div", {
+                className: "DocsContentWrapper",
+                children: [ep && go > 0 && (0, jp.jsxs)("div", {
+                  className: "DocsMatchNav",
+                  children: [(0, jp.jsxs)("span", {
+                    className: "DocsMatchNavLabel",
+                    children: [Xp + 1, " / ", go]
+                  }), (0, jp.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      To(-1)
+                    },
+                    children: "\u25b2"
+                  }), (0, jp.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      To(1)
+                    },
+                    children: "\u25bc"
+                  })]
+                }), (0, jp.jsx)("div", {
+                  className: "DocsContent",
+                  ref: kp,
+                  dangerouslySetInnerHTML: {
+                    __html: oo
+                  }
+                })]
+              })]
+            })]
+          })
+        })
+      }))
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

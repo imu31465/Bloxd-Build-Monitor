@@ -2236,16 +2236,18 @@ html {
 }
 
 html.InGameScale {
-  --in-game-scale-width-units: 74;
   font-size: calc(var(--root-font-size)*var(--ui-size, 1))
 }
 
 html.InGameScale:not(.InGameScaleTouch) {
-  font-size: min(var(--root-font-size)*var(--ui-size, 1), max(var(--root-font-size), 100vw/var(--in-game-scale-width-units)))
+  font-size: min(var(--root-font-size)*var(--ui-size, 1), max(var(--root-font-size), 1.3513513514vw))
 }
 
-html.InGameScale.InGameScaleTouch {
-  --in-game-scale-width-units: 80
+@media(orientation:landscape)and (min-height:441px) {
+  html.InGameScale {
+    --in-game-scale-height: calc(var(--hud-viewport-height)*var(--in-game-zoom, 1));
+    --root-font-size: max(7px, min(100vw/80, var(--in-game-scale-height)/48, max(min(4px + var(--in-game-scale-height)/72, 11.5px + var(--in-game-scale-height)/144), 5.5px + var(--in-game-scale-height)/90)))
+  }
 }
 
 @media(orientation:portrait) {
@@ -2725,91 +2727,6 @@ a {
   padding-top: 4rem
 }
 
-.Menu .MenuSideBar .MenuSideBarBody {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  gap: 1rem
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarSection {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarSection .MenuSideBarSectionTitle {
-  color: #949494;
-  font-size: .85em;
-  font-weight: 800;
-  padding: 0 1rem;
-  text-transform: uppercase
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab {
-  border-right: .3rem solid #d2d2d2;
-  cursor: pointer;
-  display: flex;
-  font-weight: 600;
-  gap: .5rem;
-  padding: .2rem 1rem
-}
-
-@media(pointer:coarse) {
-  .Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab {
-    align-items: center;
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-@media(hover:hover) {
-  .Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab:hover {
-    background-color: #3c4b68;
-    border-right: .3rem solid #b3820e
-  }
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab.pad-focused {
-  background-color: #3c4b68;
-  border-right: .3rem solid #b3820e
-}
-
-@media(hover:none) {
-  .Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab:active {
-    background-color: #3c4b68;
-    border-right: .3rem solid #b3820e
-  }
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab:focus-visible {
-  outline: 2px solid #ffb914;
-  outline-offset: -2px
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab.ActiveMenuSideBarBodyTab {
-  background-color: rgba(255, 185, 20, .15);
-  border-right: .3rem solid #ffb914;
-  color: #ffb914
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab .MenuSideBarBodyTabIcon .svg-inline--fa {
-  font-size: .95em;
-  opacity: .5
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab.MenuSideBarLink {
-  align-items: center
-}
-
-.Menu .MenuSideBar .MenuSideBarBody .MenuSideBarBodyTab.MenuSideBarLink .MenuSideBarLinkArrow {
-  color: #d2d2d2;
-  font-size: .8em;
-  margin-left: auto
-}
-
 .Menu .MenuBody {
   flex-grow: 1;
   min-width: 0;
@@ -2959,6 +2876,7 @@ a {
 }
 
 .RainbowButton.NewButton .ButtonClip {
+  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/200% 100%;
   inset: 0 0 calc(var(--boxStripDepth)*-1 - var(--boxOffset)*-1)
 }
 
@@ -4166,8 +4084,7 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .TopRightIconsContainer .TopRightIcons.TouchInGame {
-  --row-icon-box: max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1));
-  align-items: center;
+  --row-icon-box: max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1));
   font-size: calc(var(--row-icon-box)*.66);
   gap: 4px
 }
@@ -4181,10 +4098,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 @media(pointer:coarse) {
-  .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCameraIcon>.UiItemIcon {
+  .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightIcon>.UiItemIcon {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
+  }
+}
+
+.TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) {
+  --row-icon-box: max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1));
+  align-items: center
+}
+
+@media(pointer:coarse) {
+  .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightIcon:where(:not(.TopRightCameraIcon))>.UiItemIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
   }
 }
 
@@ -4242,9 +4172,9 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   flex-direction: column;
   pointer-events: none;
   position: absolute;
-  right: calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem);
+  right: calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem);
   top: calc(var(--InGameHeaderRowsHeight, 2.5rem) + .5rem);
-  width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
+  width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
 }
 
 .TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.UiRequests:not(:empty) {
@@ -4256,10 +4186,23 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts .NotificationToast {
-  max-width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
+  max-width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
 }
 
 .TopRightElements:has(.TopRightIcons.Column) .TopRightAlerts>.NotificationToasts .NotificationToast:not(.NotificationToastMessage) {
+  min-width: min(300px + 1.5rem + 2px, calc(100vw - 1rem - calc(max(5rem, max(28px, max(44px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight))))
+}
+
+.TopRightElements:has(.TopRightIcons.Column.LegacyTouchRow) .TopRightAlerts {
+  right: calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem);
+  width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
+}
+
+.TopRightElements:has(.TopRightIcons.Column.LegacyTouchRow) .TopRightAlerts>.NotificationToasts .NotificationToast {
+  max-width: calc(100vw - 1rem - calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight)))
+}
+
+.TopRightElements:has(.TopRightIcons.Column.LegacyTouchRow) .TopRightAlerts>.NotificationToasts .NotificationToast:not(.NotificationToastMessage) {
   min-width: min(300px + 1.5rem + 2px, calc(100vw - 1rem - calc(max(5rem, max(28px, max(36px, 3rem) * var(--hud-menu-scale, 1))) + .75rem) - var(--hud-safe-left, var(--notchLeft)) - var(--hud-safe-right, var(--notchRight))))
 }
 
@@ -4277,9 +4220,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightEmotesIcon {
-  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-emotes-scale, 1));
   height: var(--row-icon-box);
   width: var(--row-icon-box)
+}
+
+@media(pointer:coarse) {
+  .HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightEmotesIcon {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightEmotesIcon {
+  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-emotes-scale, 1))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -4362,6 +4316,14 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 .HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightEmotesIcon>.UiItemIcon[data-pressing] .ScaleOnHover {
   color: inherit;
   transform: none
+}
+
+@media(pointer:coarse) {
+  .HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightEmotesIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
+  }
 }
 
 .TouchKeysRound.HudMove-emotes .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightEmotesIcon>.UiItemIcon {
@@ -4488,9 +4450,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .HudMove-scoreboard .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightScoreboardIcon {
-  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-scoreboard-scale, 1));
   height: var(--row-icon-box);
   width: var(--row-icon-box)
+}
+
+@media(pointer:coarse) {
+  .HudMove-scoreboard .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightScoreboardIcon {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.HudMove-scoreboard .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightScoreboardIcon {
+  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-scoreboard-scale, 1))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -4575,6 +4548,14 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   transform: none
 }
 
+@media(pointer:coarse) {
+  .HudMove-scoreboard .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightScoreboardIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
+  }
+}
+
 .TouchKeysRound.HudMove-scoreboard .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightScoreboardIcon>.UiItemIcon {
   border-radius: 50%
 }
@@ -4588,9 +4569,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .HudMove-tasks .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightTasksIcon {
-  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-tasks-scale, 1));
   height: var(--row-icon-box);
   width: var(--row-icon-box)
+}
+
+@media(pointer:coarse) {
+  .HudMove-tasks .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightTasksIcon {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.HudMove-tasks .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightTasksIcon {
+  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-tasks-scale, 1))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -4675,6 +4667,14 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   transform: none
 }
 
+@media(pointer:coarse) {
+  .HudMove-tasks .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightTasksIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
+  }
+}
+
 .TouchKeysRound.HudMove-tasks .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightTasksIcon>.UiItemIcon {
   border-radius: 50%
 }
@@ -4688,9 +4688,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .HudMove-cosmetics .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCosmeticsIcon {
-  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-cosmetics-scale, 1));
   height: var(--row-icon-box);
   width: var(--row-icon-box)
+}
+
+@media(pointer:coarse) {
+  .HudMove-cosmetics .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCosmeticsIcon {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.HudMove-cosmetics .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCosmeticsIcon {
+  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-cosmetics-scale, 1))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -4775,6 +4786,14 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   transform: none
 }
 
+@media(pointer:coarse) {
+  .HudMove-cosmetics .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightCosmeticsIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
+  }
+}
+
 .TouchKeysRound.HudMove-cosmetics .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightCosmeticsIcon>.UiItemIcon {
   border-radius: 50%
 }
@@ -4788,9 +4807,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .HudMove-invite .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightInviteIcon {
-  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-invite-scale, 1));
   height: var(--row-icon-box);
   width: var(--row-icon-box)
+}
+
+@media(pointer:coarse) {
+  .HudMove-invite .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightInviteIcon {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.HudMove-invite .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightInviteIcon {
+  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-invite-scale, 1))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -4875,6 +4905,14 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
   transform: none
 }
 
+@media(pointer:coarse) {
+  .HudMove-invite .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightInviteIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
+  }
+}
+
 .TouchKeysRound.HudMove-invite .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightInviteIcon>.UiItemIcon {
   border-radius: 50%
 }
@@ -4888,9 +4926,20 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 }
 
 .HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightSettingsIcon {
-  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-settings-scale, 1));
   height: var(--row-icon-box);
   width: var(--row-icon-box)
+}
+
+@media(pointer:coarse) {
+  .HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightSettingsIcon {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightSettingsIcon {
+  --row-icon-key: calc(var(--touch-key-size, calc(5 * clamp(1rem, 1.45vw, 1.5rem))) * var(--hud-settings-scale, 1))
 }
 
 @media(orientation:portrait)and (max-width:600px) {
@@ -4973,6 +5022,14 @@ html[data-app-covered] .WholeAppWrapper .LogoLoader:not(.LogoLoaderIsProgressBar
 .HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightSettingsIcon>.UiItemIcon[data-pressing] .ScaleOnHover {
   color: inherit;
   transform: none
+}
+
+@media(pointer:coarse) {
+  .HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame:where(.LegacyTouchRow) .TopRightSettingsIcon {
+    box-sizing: content-box;
+    min-height: auto;
+    min-width: auto
+  }
 }
 
 .TouchKeysRound.HudMove-settings .TopRightIconsContainer .TopRightIcons.TouchInGame .TopRightSettingsIcon>.UiItemIcon {
@@ -9175,27 +9232,27 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
 .Store {
   --storeGap: 1rem;
   --storePad: 1.2rem;
+  align-items: center
+}
+
+.Store.StoreGift {
+  background: radial-gradient(circle at 100% 0, rgba(243, 138, 182, .16), transparent 45%)
+}
+
+.Store .StoreScroller {
   box-sizing: border-box;
-  color: #fff;
   contain: size;
   display: flex;
   flex: 1 1;
   flex-direction: column;
   gap: var(--storeGap);
-  height: 100%;
   max-width: 130rem;
   min-height: 0;
   overflow-x: hidden;
   overflow-y: auto;
   padding: var(--storePad) calc(var(--storePad)*1.5);
-  padding-left: max(var(--storePad)*1.5, var(--notchLeft));
-  padding-right: max(var(--storePad)*1.5, var(--notchRight));
   position: relative;
   width: 100%
-}
-
-.Store.StoreGift {
-  background: radial-gradient(circle at 100% 0, rgba(243, 138, 182, .16), transparent 45%)
 }
 
 .Store .StoreSubscribe {
@@ -9235,14 +9292,19 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   z-index: 1
 }
 
-.StoreTopRow {
+.StoreBarControls {
   align-items: center;
   display: flex;
-  flex-shrink: 0;
-  gap: var(--storeGap)
+  flex: 1 1;
+  min-width: 0
 }
 
-.StoreTopRow .StoreRecipientStrip {
+.StoreBarControls .StoreRecipientStrip,
+.StoreBarControls.StoreCompact .StoreRecipientStrip {
+  --stripPad: 0rem;
+  --stripBorder: 0rem;
+  --stripHeight: 4rem;
+  background-color: transparent;
   flex: 1 1;
   min-width: 0
 }
@@ -9562,12 +9624,12 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   border: .2rem solid #e94646
 }
 
-.Store.StoreDailyDropOnly {
+.Store .StoreScroller.StoreDailyDropOnly {
   justify-content: center;
   padding: var(--storePad)
 }
 
-.Store.StoreDailyDropOnly .StoreDailyDropOnlyTile {
+.Store .StoreScroller.StoreDailyDropOnly .StoreDailyDropOnlyTile {
   align-self: center;
   display: flex;
   flex-direction: column;
@@ -9575,7 +9637,7 @@ html[data-app-covered] .WholeAppWrapper .DailyDropBubble .DailyDropBubbleBlock {
   width: min(26rem, 100%)
 }
 
-.Store.StoreDailyDropOnly .StoreAppUpdateLine {
+.Store .StoreScroller.StoreDailyDropOnly .StoreAppUpdateLine {
   align-self: center;
   color: #d2d2d2;
   margin-top: .8rem;
@@ -10044,11 +10106,6 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
   filter: saturate(.45) brightness(.7)
 }
 
-.StoreDetailView {
-  max-width: none;
-  padding: 0
-}
-
 .StoreDetailView.StoreGift .StoreSuperRankDetail .StoreDetailHeader {
   background: linear-gradient(90deg, rgba(243, 138, 182, .6), rgba(243, 138, 182, .2));
   border-bottom: .2rem solid #f38ab6
@@ -10290,15 +10347,6 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 .StorePortrait {
   --storeGap: 0.8rem;
   --storePad: 0.8rem
-}
-
-.StorePortrait .StoreTopRow {
-  flex-wrap: wrap;
-  justify-content: flex-end
-}
-
-.StorePortrait .StoreTopRow .StoreRecipientStrip {
-  flex-basis: 100%
 }
 
 .StorePortrait .StoreRecipientStrip {
@@ -10947,15 +10995,8 @@ html[data-app-covered] .WholeAppWrapper .StoreCta .StoreCtaLabelPending:after {
 
 .CosmeticShopContainer {
   align-items: center;
-  color: #fff;
-  display: flex;
-  flex: 1 0 1rem;
-  flex-direction: column;
   gap: 1rem;
-  height: 100%;
-  justify-content: center;
-  overflow: hidden;
-  width: 100%
+  justify-content: center
 }
 
 .CosmeticPackPrice {
@@ -14463,6 +14504,30 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
   padding-bottom: 0
 }
 
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPartySection {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  width: 100%
+}
+
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPartySection .PartyBar {
+  padding: 0 .5rem
+}
+
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPartySection:has(.PartyInformation) {
+  background-color: rgba(155, 57, 213, .1);
+  border-left: .2rem solid #9b39d5
+}
+
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPartySection:has(.PartyInformation) .SocialSectionTitle {
+  color: #cd9cea
+}
+
+.SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPartySection:has(.PartyInformation) .PartyInformationMembers {
+  max-height: none
+}
+
 .SocialBarContainer.Docked .SocialBarOuter .SocialBar .SocialBarInner .SocialBarPlayWithFriends {
   padding-inline: .5rem
 }
@@ -15015,12 +15080,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 
 .PlayWithFriendsButton .PlayWithFriendsButtonCount {
   color: #d2d2d2
-}
-
-.PlayWithFriendsButton.PlayWithFriendsButtonIconOnly {
-  justify-content: center;
-  padding-inline: 0;
-  width: 44px
 }
 
 .PlayWithFriendsButton.PlayWithFriendsButtonWide {
@@ -16369,6 +16428,22 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundle:before {
 .SocialSectionTitle .SocialSectionTitleMeta .SocialSectionTitleLimit {
   color: #ffce5b;
   margin-left: .4rem
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionCount {
+  background-color: var(--SocialSectionAccent, #adadad);
+  box-sizing: border-box;
+  color: #171d33;
+  display: inline-block;
+  letter-spacing: 0;
+  min-width: 1.7em;
+  padding: .1em .45em;
+  text-align: center
+}
+
+.SocialSectionTitle .SocialSectionTitleMeta .SocialSectionCount.SocialSectionCountNone {
+  background-color: #171d33;
+  color: #adadad
 }
 
 .PartyQrScan {
@@ -22105,6 +22180,132 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   justify-content: flex-start;
   position: relative;
   width: 100%
+}
+
+@keyframes crownPulse {
+  0% {
+    transform: translateY(0) translateX(-50%)
+  }
+
+  50% {
+    transform: translateY(-10%) translateX(-50%)
+  }
+
+  to {
+    transform: translateY(0) translateX(-50%)
+  }
+}
+
+.CenteredDivMiddle.PartyHomeOldLocked .CgFirstPlayHero,
+.CenteredDivMiddle.PartyHomeOldLocked .CreateCustomGameCTA,
+.CenteredDivMiddle.PartyHomeOldLocked .MyWorldButton {
+  filter: brightness(50%)
+}
+
+.WaitingForPartyLeaderContainer {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  height: 100%;
+  justify-content: flex-start;
+  padding-top: 8rem;
+  position: absolute;
+  width: 100%;
+  z-index: 3
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown {
+  height: 4rem;
+  position: relative;
+  width: 100%
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .EasterEggCrown,
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .WaitingForPartyLeaderCrownInner {
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  left: 50%;
+  position: absolute;
+  transform: translateY(0) translateX(-50%);
+  transition: transform .2s
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .EasterEggCrown .svg-inline--fa,
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .WaitingForPartyLeaderCrownInner .svg-inline--fa {
+  font-size: 4rem;
+  transition: transform .1s
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .EasterEggCrown.CrownEasterEggGold .svg-inline--fa,
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .WaitingForPartyLeaderCrownInner.CrownEasterEggGold .svg-inline--fa {
+  color: #ffb914
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .EasterEggCrown.CrownEasterEggPurple .svg-inline--fa,
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .WaitingForPartyLeaderCrownInner.CrownEasterEggPurple .svg-inline--fa {
+  color: #9b39d5
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .WaitingForPartyLeaderCrownInner.CrownAnimate {
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-name: crownPulse
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderCrown .EasterEggCrown {
+  pointer-events: none
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderText {
+  -webkit-backdrop-filter: blur(.5rem);
+  backdrop-filter: blur(.5rem);
+  background-color: rgba(40, 51, 90, .85);
+  border: 1px solid #101010;
+  font-size: 2rem;
+  padding: 1rem 3rem
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderActions {
+  display: flex;
+  font-size: 1.4rem;
+  gap: 1rem
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderActions .PartyJoinLocation {
+  align-items: stretch;
+  border: 1px solid #101010;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderActions .PartyJoinLocation .PartyJoinLocationText {
+  align-items: center;
+  background-color: rgba(40, 51, 90, .85);
+  border-right: none;
+  display: flex;
+  overflow-x: hidden;
+  padding: .4rem .8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderActions .PartyJoinLocation .PartyJoinLocationButton {
+  align-items: center;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  justify-content: center
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderActions .PartyJoinLocation .PartyJoinLocationButton .ButtonBody {
+  padding: 0 1rem
+}
+
+.WaitingForPartyLeaderContainer .WaitingForPartyLeaderActions .PartyJoinLocation.InGame .PartyJoinLocationText {
+  color: #1dd06d
 }
 
 .Carousel {

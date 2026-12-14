@@ -1,26 +1,26 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  7326: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      default: () => MT
+  7517: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => Vp
     });
-    var dT = NT(1901),
-      yT = NT(78),
-      rT = NT(1414),
-      xT = NT(1337),
-      YT = NT(1332),
-      GT = NT(2718),
-      oT = NT(1891),
-      VT = NT(1842),
-      hT = NT(1327),
-      mT = NT(26),
-      WT = NT(1828),
-      BT = NT(1763),
-      FT = NT(4999),
-      RT = NT(1920),
-      ST = NT(1513);
-    const AT = [{
+    var Zp = gp(2030),
+      Tp = gp(64),
+      zp = gp(1521),
+      Op = gp(1437),
+      Dp = gp(1432),
+      ap = gp(2838),
+      Bp = gp(2023),
+      Ip = gp(1962),
+      lp = gp(1427),
+      bp = gp(1401),
+      jp = gp(1954),
+      qp = gp(1875),
+      Cp = gp(5190),
+      ip = gp(2050),
+      Up = gp(1620);
+    const rp = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,77 +33,76 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      DT = {
+      dp = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function MT() {
+    function Vp() {
       const {
-        t: TT
-      } = (0, rT.G)(), wT = (0, oT.useNavigatePreserveSearch)(), NT = (0, dT.z)(), {
-        isUserContextUpdating: MT
-      } = (0, xT.b)(), uT = (0, GT.g)("studio"), fT = (0, YT.l)(), kT = (XT = NT.pathname).startsWith(RT.n) ? null : XT.startsWith(DT.docs) ? "docs" : XT.startsWith(DT.leaderboard) ? "leaderboard" : "myGames";
-      var XT;
-      const UT = function(TT) {
-        return TT.startsWith(RT.n) ? {
+        t: pp
+      } = (0, zp.D)(), op = (0, Bp.useNavigatePreserveSearch)(), gp = (0, Zp.r)(), {
+        isUserContextUpdating: Vp
+      } = (0, Op.d)(), vp = (0, ap.j)("studio"), Sp = (0, Dp.i)(), Rp = (Fp = gp.pathname).startsWith(ip.u) ? null : Fp.startsWith(dp.docs) ? "docs" : Fp.startsWith(dp.leaderboard) ? "leaderboard" : "myGames";
+      var Fp;
+      const Ap = function(pp) {
+        return pp.startsWith(ip.u) ? {
           title: "studio:backToStudio",
           icon: "arrow-left",
-          to: DT.myGames
+          to: dp.myGames
         } : {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         }
-      }(NT.pathname);
-      return (0, yT.useEffect)((() => {
-        mT.b.set({
-          gameState: "studio",
-          openEverythingMenuName: null
+      }(gp.pathname);
+      return (0, Tp.useEffect)((() => {
+        bp.b.close({
+          gameState: "studio"
         })
-      }), []), (0, ST.jsxs)("div", {
+      }), []), (0, Up.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [uT && (0, ST.jsx)("aside", {
+        children: [vp && (0, Up.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, ST.jsx)(FT.d, {})
-        }), (0, ST.jsxs)("div", {
+          children: (0, Up.jsx)(Cp.b, {})
+        }), (0, Up.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, ST.jsxs)("div", {
+          children: [(0, Up.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, ST.jsx)(hT.c, {
+            children: [(0, Up.jsx)(lp.e, {
               show: !0,
-              socialBarIsDocked: uT
-            }), (0, ST.jsxs)("nav", {
+              socialBarIsDocked: vp
+            }), (0, Up.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, ST.jsx)(WT.e, {
-                icon: UT.icon,
+              children: [(0, Up.jsx)(jp.b, {
+                icon: Ap.icon,
                 onClick: () => {
-                  wT(UT.to)
+                  op(Ap.to)
                 },
-                children: TT(UT.title)
-              }), (0, ST.jsx)("div", {
+                children: pp(Ap.title)
+              }), (0, Up.jsx)("div", {
                 className: "StudioNavTabs",
-                children: AT.map((NT => (0, ST.jsxs)(WT.W, {
-                  active: kT === NT.id,
-                  href: DT[NT.id],
+                children: rp.map((gp => (0, Up.jsxs)(jp.Y, {
+                  active: Rp === gp.id,
+                  href: dp[gp.id],
                   onClick: () => {
-                    wT(DT[NT.id])
+                    op(dp[gp.id])
                   },
-                  children: [(0, ST.jsx)(BT.d, {
-                    name: NT.icon
-                  }), !fT && TT(NT.title)]
-                }, NT.id)))
+                  children: [(0, Up.jsx)(qp.e, {
+                    name: gp.icon
+                  }), !Sp && pp(gp.title)]
+                }, gp.id)))
               })]
             })]
-          }), (0, ST.jsxs)("main", {
+          }), (0, Up.jsxs)("main", {
             className: "StudioBottom",
-            children: [MT && (0, ST.jsx)("div", {
+            children: [Vp && (0, Up.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, ST.jsx)(VT.b, {})
-            }), !MT && (0, ST.jsx)("div", {
+              children: (0, Up.jsx)(Ip.d, {})
+            }), !Vp && (0, Up.jsx)("div", {
               className: "StudioContent",
-              children: (0, ST.jsx)(dT.i, {})
+              children: (0, Up.jsx)(Zp.e, {})
             })]
           })]
         })]
@@ -112,4 +111,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

@@ -1,1239 +1,917 @@
 export const id = 335;
 export const ids = [335];
 export const modules = {
-  53356: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      default: () => Iw
+  43326: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Np
     });
-    var dT = NT(53364),
-      yT = NT(53405),
-      rT = NT(53411),
-      xT = NT(78),
-      YT = NT(93),
-      GT = NT(53427),
-      oT = NT(53431),
-      VT = NT(7214),
-      hT = NT(53436),
-      mT = NT(2445),
-      WT = NT(53440),
-      BT = NT(53460),
-      FT = NT.n(BT),
-      RT = NT(53415),
-      ST = NT(53423),
-      AT = NT(1842),
-      DT = NT(40629),
-      MT = NT(757),
-      uT = NT(4075),
-      fT = NT(39686),
-      kT = NT(1826),
-      XT = NT(727),
-      UT = NT(1466),
-      lT = NT(53510),
-      bT = NT(53370),
-      gT = NT(53377),
-      eT = NT(2496),
-      LT = NT(3301),
-      ET = NT(32),
-      iT = NT(1345);
-    const cT = 1e4,
-      KT = 250,
-      jT = 250;
-    var PT = NT(53384);
-    const qT = 50,
-      zT = 100;
-    const sT = 2e3,
-      aT = bT.B.define(),
-      pT = bT.B.define(),
-      nT = bT.B.define();
-    class vT extends gT.n {
-      constructor(TT, wT, NT) {
-        super(), this.colour = TT, this.playerName = wT, this.showName = NT
-      }
-      toDOM() {
-        const TT = document.createElement("span");
-        TT.className = "cm-remote-cursor-wrapper", TT.style.borderLeftColor = this.colour;
-        const wT = document.createElement("span");
-        if (wT.className = "cm-remote-cursor", wT.style.borderLeftColor = this.colour, TT.appendChild(wT), this.showName) {
-          const wT = document.createElement("span");
-          wT.className = "cm-remote-cursor-name", wT.style.backgroundColor = this.colour, wT.textContent = this.playerName, TT.appendChild(wT)
-        }
-        return TT
-      }
-      eq(TT) {
-        return this.colour === TT.colour && this.playerName === TT.playerName && this.showName === TT.showName
-      }
-      get estimatedHeight() {
-        return -1
-      }
-      ignoreEvent() {
-        return !0
-      }
-    }
+    var Zp = gp(64),
+      Tp = gp(79),
+      zp = gp(1396),
+      Op = gp.n(zp),
+      Dp = gp(4406),
+      ap = gp(41080),
+      Bp = gp(1521),
+      Ip = gp(37855),
+      lp = gp(6706),
+      bp = gp(43332),
+      jp = gp(43339),
+      qp = gp(1954),
+      Cp = gp(1847),
+      ip = gp(1875),
+      Up = gp(43348),
+      rp = gp(43356),
+      dp = gp(43363),
+      Vp = gp(41056),
+      vp = gp(43374),
+      Sp = gp(43381),
+      Rp = gp(43388),
+      Fp = gp(43396),
+      Ap = gp(41077),
+      yp = gp(1607),
+      sp = gp(1620);
 
-    function JT(TT, wT) {
-      const NT = [],
-        dT = [];
-      for (const [, xT] of TT) {
-        const TT = wT - xT.lastMoved < sT;
-        if (NT.push({
-            pos: xT.head,
-            decoration: gT.c.widget({
-              widget: new vT(xT.colour, xT.playerName, TT),
-              side: 1
-            })
-          }), xT.anchor !== xT.head) {
-          const TT = Math.min(xT.anchor, xT.head),
-            wT = Math.max(xT.anchor, xT.head);
-          dT.push({
-            from: TT,
-            to: wT,
-            decoration: gT.c.mark({
-              class: "cm-remote-selection",
-              attributes: {
-                style: `background-color: ${xT.colour}33`
-              }
-            })
-          })
-        }
-      }
-      const yT = new bT.u,
-        rT = [];
-      for (const xT of NT) rT.push({
-        bias: 1,
-        deco: xT.decoration,
-        from: xT.pos,
-        to: xT.pos
-      });
-      for (const xT of dT) rT.push({
-        bias: 0,
-        deco: xT.decoration,
-        from: xT.from,
-        to: xT.to
-      });
-      rT.sort(((TT, wT) => TT.from - wT.from || TT.deco.startSide - wT.deco.startSide || TT.bias - wT.bias));
-      for (const xT of rT) yT.add(xT.from, xT.to, xT.deco);
-      return yT.finish()
-    }
-    const OT = bT.E.define({
-      create: () => ({
-        cursors: new Map,
-        sd: gT.c.none
-      }),
-      update(TT, wT) {
-        let NT = TT.cursors,
-          dT = !1;
-        if (wT.docChanged) {
-          const TT = new Map;
-          for (const [dT, yT] of NT) TT.set(dT, {
-            ...yT,
-            anchor: wT.changes.mapPos(yT.anchor, 1),
-            head: wT.changes.mapPos(yT.head, 1)
-          });
-          NT = TT, dT = !0
-        }
-        for (const yT of wT.effects)
-          if (yT.is(aT)) {
-            if (!Number.isInteger(yT.value.anchor) || !Number.isInteger(yT.value.head)) {
-              console.warn(`Code Editor: ignored player ${yT.value.playerId}'s cursor at ${yT.value.anchor}-${yT.value.head}`);
-              continue
-            }
-            const rT = wT.state.doc.length,
-              xT = {
-                ...yT.value,
-                anchor: Math.min(yT.value.anchor, rT),
-                head: Math.min(yT.value.head, rT)
-              };
-            NT === TT.cursors && (NT = new Map(NT)), NT.set(xT.playerId, xT), dT = !0
-          } else yT.is(pT) ? NT.has(yT.value) && (NT === TT.cursors && (NT = new Map(NT)), NT.delete(yT.value), dT = !0) : yT.is(nT) && (dT = !0);
-        return dT ? {
-          cursors: NT,
-          sd: JT(NT, Date.now())
-        } : TT
-      },
-      provide: TT => gT.i.sd.from(TT, (TT => TT.sd))
-    });
-    const CT = bT.B.define(),
-      ZT = gT.c.mark({
-        class: "CodeInsertFlash"
-      }),
-      IT = bT.E.define({
-        create: () => gT.c.none,
-        update(TT, wT) {
-          let NT = TT.map(wT.changes);
-          for (const dT of wT.effects) dT.is(CT) && (NT = dT.value ? gT.c.set(ZT.range(dT.value.from, dT.value.to)) : gT.c.none);
-          return NT
-        },
-        provide: TT => gT.i.sd.from(TT)
-      }),
-      tT = bT.E.define({
-        create: () => !1,
-        update: (TT, wT) => TT || void 0 !== wT.annotation(bT.L.userEvent) && !wT.annotation(bT.L.remote)
-      }),
-      QT = [IT, tT];
-
-    function HT(TT) {
-      return TT.field(tT)
-    }
-    const Tw = 3e4;
-
-    function ww(TT, wT) {
-      const NT = (0, xT.useRef)(null);
-      (0, xT.useEffect)((() => {
-        var TT;
-        (null === (TT = NT.current) || void 0 === TT ? void 0 : TT.path) !== wT && (NT.current = null)
-      }), [wT]);
-      const dT = TT => {
-        var dT;
-        const yT = NT.current;
-        if (null === TT || void 0 === TT || !TT.dom.isConnected || !yT || yT.path !== wT) return;
-        NT.current = null;
-        const {
-          gh: xT
-        } = yT;
-        if (xT && null !== xT.text && performance.now() - xT.at < Tw) {
-          const wT = function(TT, wT) {
-            if (TT === wT) return null;
-            const NT = Math.min(TT.length, wT.length);
-            let dT = 0;
-            for (; dT < NT && TT[dT] === wT[dT];) dT++;
-            let yT = 0;
-            for (; yT < NT - dT && TT[TT.length - 1 - yT] === wT[wT.length - 1 - yT];) yT++;
-            return {
-              from: dT,
-              to: TT.length - yT,
-              insert: wT.slice(dT, wT.length - yT)
-            }
-          }(TT.state.doc.toString(), xT.text);
-          null !== wT && TT.dispatch({
-            changes: wT,
-            userEvent: xT.placed ? "input" : void 0
-          })
-        }
-        const {
-          doc: YT
-        } = TT.state, GT = YT.line(Math.min(Math.max(yT.line, 1), YT.lines)), oT = GT.from + Math.min(null !== (dT = yT.column) && void 0 !== dT ? dT : 0, GT.length);
-        TT.dispatch({
-          selection: {
-            anchor: oT
-          },
-          effects: rT.e.scrollIntoView(oT, {
-            y: "center"
-          }),
-          userEvent: null !== xT && void 0 !== xT && xT.placed ? "select" : void 0
-        }), !1 !== (null === xT || void 0 === xT ? void 0 : xT.focused) && TT.focus()
-      };
-      return (0, kT.i)("CodeEditorGoToLine", (wT => {
-        NT.current = wT, dT(TT.current)
-      })), (0, kT.i)("CodeEditorKeepEdits", (() => {
-        const dT = TT.current;
-        if (null === dT || !dT.dom.isConnected || null === wT) return;
-        const {
-          doc: yT,
-          selection: rT
-        } = dT.state, {
-          head: xT
-        } = rT.main, YT = yT.lineAt(xT), GT = {
-          text: (0, lT.l)(dT.state).length > 0 ? yT.toString() : null,
-          at: performance.now(),
-          focused: dT.hasFocus,
-          placed: HT(dT.state)
-        };
-        NT.current = {
-          path: wT,
-          line: YT.number,
-          column: xT - YT.from,
-          gh: GT
-        }
-      })), TT => {
-        var yT;
-        const rT = NT.current;
-        !1 === (null === rT || void 0 === rT || null === (yT = rT.gh) || void 0 === yT ? void 0 : yT.focused) && rT.path === wT || TT.focus(), dT(TT)
-      }
-    }
-    var Nw = NT(5037),
-      dw = NT(1414);
-
-    function yw(TT, wT) {
-      const {
-        t: NT
-      } = (0, dw.G)();
-      (0, kT.i)("CodeEditorInsertText", (dT => {
-        let {
-          text: yT,
-          focus: rT
-        } = dT;
-        const xT = TT.current,
-          YT = null !== xT && void 0 !== xT && xT.dom.isConnected ? function(TT, wT) {
-            if (!HT(TT)) return null;
-            const {
-              from: NT,
-              to: dT
-            } = TT.selection.main, yT = NT + wT.length;
-            return {
-              changes: {
-                from: NT,
-                to: dT,
-                insert: wT
-              },
-              selection: {
-                anchor: yT
-              },
-              effects: [gT.i.scrollIntoView(yT, {
-                y: "center"
-              }), CT.of({
-                from: NT,
-                to: yT
-              })],
-              userEvent: "input"
-            }
-          }(xT.state, yT) : null;
-        null !== xT && null !== YT ? (xT.dispatch(YT), rT && xT.focus(), setTimeout((() => {
-          xT.dom.isConnected && xT.dispatch({
-            effects: CT.of(null)
-          })
-        }), 1500)) : (0, Nw.g)(yT).then((() => {
-          wT({
-            message: NT("codeEditorWorld:pickCopied", {
-              coords: yT
-            }),
-            type: "success"
-          })
-        }), (TT => {
-          console.error("Pick could not copy the coordinates", TT), wT({
-            message: NT("codeEditorWorld:pickPlaceCursor", {
-              coords: yT
-            }),
-            type: "warning"
-          })
-        }))
-      }))
-    }
-    var rw = NT(53396);
-    const xw = "#e45649",
-      Yw = "#383a42",
-      Gw = "#696c77",
-      ow = "#986801",
-      Vw = "#e5e5e6",
-      hw = "#fafafa",
-      mw = "#eaeaeb",
-      Ww = "#526fff",
-      Bw = gT.i.theme({
-        "&": {
-          color: Yw,
-          backgroundColor: hw
-        },
-        ".cm-content": {
-          caretColor: Ww
-        },
-        ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Ww
-        },
-        "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
-          backgroundColor: "#d7d8de"
-        },
-        ".cm-panels": {
-          backgroundColor: "#f0f0f1",
-          color: Yw
-        },
-        ".cm-panels.cm-panels-top": {
-          borderBottom: "2px solid #d4d4d6"
-        },
-        ".cm-panels.cm-panels-bottom": {
-          borderTop: "2px solid #d4d4d6"
-        },
-        ".cm-searchMatch": {
-          backgroundColor: "#72a1ff40",
-          outline: "1px solid #457dff"
-        },
-        ".cm-searchMatch.cm-searchMatch-selected": {
-          backgroundColor: "#6199ff2f"
-        },
-        ".cm-activeLine": {
-          backgroundColor: "#383a420a"
-        },
-        ".cm-selectionMatch": {
-          backgroundColor: "#50a14f26"
-        },
-        "&.cm-focused .cm-matchingBracket, &.cm-focused .cm-nonmatchingBracket": {
-          backgroundColor: "#4078f233"
-        },
-        ".cm-gutters": {
-          backgroundColor: hw,
-          color: Gw,
-          border: "none"
-        },
-        ".cm-activeLineGutter": {
-          backgroundColor: Vw
-        },
-        ".cm-foldPlaceholder": {
-          backgroundColor: "transparent",
-          border: "none",
-          color: "#555"
-        },
-        ".cm-tooltip": {
-          border: "none",
-          backgroundColor: mw
-        },
-        ".cm-tooltip .cm-tooltip-arrow:before": {
-          borderTopColor: "transparent",
-          borderBottomColor: "transparent"
-        },
-        ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: mw,
-          borderBottomColor: mw
-        },
-        ".cm-tooltip-autocomplete": {
-          "& > ul > li[aria-selected]": {
-            backgroundColor: Vw,
-            color: Yw
-          }
-        }
-      }, {
-        dark: !1
-      }),
-      Fw = PT.e.define([{
-        tag: rw.k.keyword,
-        color: "#a626a4"
-      }, {
-        tag: [rw.k.name, rw.k.deleted, rw.k.character, rw.k.propertyName, rw.k.macroName],
-        color: xw
-      }, {
-        tag: [rw.k.function(rw.k.variableName), rw.k.labelName],
-        color: "#4078f2"
-      }, {
-        tag: [rw.k.color, rw.k.constant(rw.k.name), rw.k.standard(rw.k.name)],
-        color: ow
-      }, {
-        tag: [rw.k.definition(rw.k.name), rw.k.separator],
-        color: Yw
-      }, {
-        tag: [rw.k.typeName, rw.k.className, rw.k.number, rw.k.changed, rw.k.annotation, rw.k.modifier, rw.k.self, rw.k.namespace],
-        color: "#c18401"
-      }, {
-        tag: [rw.k.operator, rw.k.operatorKeyword, rw.k.url, rw.k.escape, rw.k.regexp, rw.k.link, rw.k.special(rw.k.string)],
-        color: "#0184bc"
-      }, {
-        tag: [rw.k.meta, rw.k.comment],
-        color: Gw
-      }, {
-        tag: rw.k.strong,
-        fontWeight: "bold"
-      }, {
-        tag: rw.k.emphasis,
-        fontStyle: "italic"
-      }, {
-        tag: rw.k.strikethrough,
-        textDecoration: "line-through"
-      }, {
-        tag: rw.k.link,
-        color: Gw,
-        textDecoration: "underline"
-      }, {
-        tag: rw.k.heading,
-        fontWeight: "bold",
-        color: xw
-      }, {
-        tag: [rw.k.atom, rw.k.bool, rw.k.special(rw.k.variableName)],
-        color: ow
-      }, {
-        tag: [rw.k.processingInstruction, rw.k.string, rw.k.inserted],
-        color: "#50a14f"
-      }, {
-        tag: rw.k.invalid,
-        color: "#000000"
-      }]),
-      Rw = [Bw, (0, PT.pb)(Fw)];
-    var Sw = NT(40709),
-      Aw = NT(53514);
-    const Dw = rT.m.define(),
-      Mw = rT.q.define({
-        create: () => !1,
-        update(TT, wT) {
-          for (const NT of wT.effects) NT.is(Dw) && (TT = NT.value);
-          return TT
-        }
-      }),
-      uw = [{
-        action: "explain",
-        label: "Explain this"
-      }, {
-        action: "fix",
-        label: "Fix this"
-      }, {
-        action: "change",
-        label: "Change this\u2026"
-      }];
-
-    function fw(TT, wT) {
-      return [Mw, rT.t.fromClass(class {
-        constructor(TT) {
-          this.view = TT, this.onDown = TT => {
-            const wT = TT.target instanceof Element && null !== TT.target.closest(".cm-tooltip");
-            0 !== TT.button || wT || this.view.state.field(Mw) || this.view.dispatch({
-              effects: Dw.of(!0)
-            })
-          }, this.onUp = () => {
-            this.view.state.field(Mw) && this.view.dispatch({
-              effects: Dw.of(!1)
-            })
-          }, TT.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
-        }
-        destroy() {
-          this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
-        }
-      }), rT.A.compute(["selection", Mw], (NT => function(TT, wT, NT) {
-        const dT = TT.selection.main;
-        return dT.empty || TT.field(Mw) || TT.sliceDoc(dT.from, dT.to).trim().length < 2 ? null : {
-          pos: dT.from,
-          above: !0,
-          create: TT => {
-            const dT = document.createElement("div");
-            dT.className = "CodeSelectionActions", dT.setAttribute("role", "toolbar"), dT.setAttribute("aria-label", "AI Helper: picked code");
-            for (const {
-                action: yT,
-                label: rT
-              }
-              of uw) {
-              if (!NT && "explain" !== yT) continue;
-              const xT = document.createElement("button");
-              xT.type = "button", xT.textContent = rT, "change" !== yT && (xT.title = Aw.c, xT.dataset.asksAi = "true"), xT.addEventListener("mousedown", (TT => {
-                TT.preventDefault()
-              })), xT.addEventListener("click", (() => {
-                const NT = TT.state.selection.main;
-                if (NT.empty) return;
-                const dT = {
-                  action: yT,
-                  path: wT,
-                  fromLine: TT.state.doc.lineAt(NT.from).number,
-                  toLine: TT.state.doc.lineAt(NT.to > NT.from && TT.state.doc.lineAt(NT.to).from === NT.to ? NT.to - 1 : NT.to).number,
-                  text: TT.state.sliceDoc(NT.from, NT.to)
-                };
-                ET.h.Xh("WorldCodeAiSelection", dT), TT.dispatch({
-                  selection: {
-                    anchor: NT.to
-                  }
-                })
-              })), dT.appendChild(xT)
-            }
-            return {
-              dom: dT
-            }
-          }
-        }
-      }(NT, TT, wT)))]
-    }
-
-    function kw(TT, wT, NT) {
-      const dT = NT || "\n",
-        yT = TT.getSourceFile(wT);
-      (null === yT || void 0 === yT ? void 0 : yT.text) !== dT && (yT && TT.deleteFile(wT), TT.createFile(wT, dT))
-    }
-    const Xw = new WeakMap;
-
-    function Uw(TT, wT) {
-      let NT;
-      const dT = new Map;
-      return yT => {
-        var rT, xT, YT;
-        null === (rT = NT) || void 0 === rT || rT.disconnect(), NT = new bw;
-        const GT = NT.whenVisible,
-          oT = TT.languageService.getCompletionsAtPosition(wT, yT.pos, {}),
-          VT = TT.getSourceFile(wT);
-        if (!oT) return {
-          from: yT.pos,
-          options: []
-        };
-        let hT = null !== (xT = null === (YT = oT.optionalReplacementSpan) || void 0 === YT ? void 0 : YT.start) && void 0 !== xT ? xT : yT.pos;
-        if (!oT.optionalReplacementSpan) {
-          const TT = yT.state.doc.sliceString(0, yT.pos);
-          for (; hT > 0 && /[\w$]/.test(TT[hT - 1]);) hT--
-        }
-        const mT = oT.entries.filter((TT => TT.kind !== FT().ScriptElementKind.warning));
-        return {
-          from: hT,
-          options: mT.map((NT => {
-            var rT, xT, YT, oT;
-            const mT = null !== (rT = null === (xT = NT.replacementSpan) || void 0 === xT ? void 0 : xT.start) && void 0 !== rT ? rT : hT,
-              WT = NT.replacementSpan ? NT.replacementSpan.start + NT.replacementSpan.length : yT.pos,
-              BT = null !== (YT = NT.insertText) && void 0 !== YT ? YT : NT.name;
-            let RT;
-            const ST = () => (RT || TT.getSourceFile(wT) !== VT || (RT = TT.languageService.getCompletionEntryDetails(wT, yT.pos, NT.name, {}, NT.source, {}, NT.data)), RT),
-              AT = {
-                label: NT.name,
-                info: () => {
-                  var TT;
-                  const wT = FT().displayPartsToString(null === (TT = ST()) || void 0 === TT ? void 0 : TT.documentation);
-                  return wT ? document.createTextNode(wT) : null
-                },
-                apply: TT => {
-                  TT.dispatch({
-                    changes: {
-                      from: mT,
-                      to: WT,
-                      insert: BT
-                    },
-                    selection: {
-                      anchor: mT + BT.length
-                    }
-                  })
-                }
-              };
-            return Xw.set(AT, {
-              details: ST,
-              whenVisible: GT,
-              knownType: dT,
-              typeKey: `${NT.name}\0${null!==(oT=NT.source)&&void 0!==oT?oT:""}`
-            }), AT
-          }))
-        }
-      }
-    }
-    const lw = {
-      position: 80,
-      render(TT) {
-        const wT = Xw.get(TT);
-        if (!wT) return null;
-        const NT = document.createElement("span");
-        return NT.className = "cm-completionDetail", NT.textContent = wT.knownType.get(wT.typeKey) || "\xa0", wT.whenVisible(NT, (() => {
-          const TT = wT.details();
-          if (TT) {
-            const dT = FT().displayPartsToString(TT.displayParts);
-            wT.knownType.set(wT.typeKey, dT), NT.textContent = dT || "\xa0"
-          }
-        })), NT
-      }
-    };
-    class bw {
-      constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((TT => {
-          for (const dT of TT) {
-            var wT, NT;
-            if (dT.isIntersecting) null === (wT = this.observer) || void 0 === wT || wT.unobserve(dT.target), null === (NT = this.callbacks.get(dT.target)) || void 0 === NT || NT()
-          }
-        })), this.whenVisible = (TT, wT) => {
-          this.observer ? (this.callbacks.set(TT, wT), this.observer.observe(TT)) : wT()
-        }
-      }
-      disconnect() {
-        var TT;
-        null === (TT = this.observer) || void 0 === TT || TT.disconnect()
-      }
-    }
-    var gw = NT(1513);
-    const ew = new Set(["(", "{", "[", "<"]),
-      Lw = new Set([")", "}", "]", ">"]),
-      Ew = {
-        text: "var(--codeTooltipText, white)",
-        parameterName: "var(--codeTooltipParameterName, orange)",
-        parameter: "var(--codeTooltipParameter, cyan)",
-        suffix: "var(--codeTooltipSuffix, pink)",
-        docs: "var(--codeTooltipDocs, gray)"
-      };
-
-    function iw(TT) {
-      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-
-      function NT(TT, wT) {
-        let NT = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const dT = [];
-        for (const yT of TT) {
-          let TT;
-          TT = "punctuation" === yT.kind ? Ew.text : "parameterName" === yT.kind ? Ew.parameterName : wT, dT.push({
-            str: yT.text,
-            style: {
-              color: TT,
-              opacity: NT ? .5 : void 0
-            }
-          })
-        }
-        return dT
-      }
-      const dT = [];
-      if (dT.push(...NT(TT.prefixDisplayParts, Ew.text)), TT.parameters.length > 0) {
-        dT.push("\n");
-        for (let yT = 0; yT < TT.parameters.length; yT++) {
-          const rT = TT.parameters[yT];
-          dT.push("\t"), dT.push(...NT(rT.displayParts, Ew.parameter, null !== wT && yT !== wT)), dT.push("\n")
-        }
-      }
-      return dT.push(...NT(TT.suffixDisplayParts, Ew.suffix)), TT.documentation && (dT.push("\n\n"), dT.push(...NT(TT.documentation, Ew.docs))), dT
-    }
-    var Kw = function(TT) {
-      return TT[TT.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", TT[TT.DuplicateIdentifier = 2300] = "DuplicateIdentifier", TT
-    }(Kw || {});
-    const jw = new Set([Kw.DuplicateIdentifier]),
-      Pw = new Set([Kw.VariableDefinedElsewhere]),
-      qw = new Set([]),
-      zw = "/index.js";
-
-    function sw(TT) {
-      return "/" + TT
-    }
-
-    function aw(TT) {
-      return !!TT && ((0, uT.q)(TT) || (0, uT.m)(TT))
-    }
-
-    function pw(TT, wT, NT) {
-      return () => {
-        let dT = [...wT.languageService.getSemanticDiagnostics(NT), ...wT.languageService.getSyntacticDiagnostics(NT)];
-        return dT = dT.filter((TT => !(0, XT.s)(TT.start) && !(0, XT.s)(TT.length) && !jw.has(TT.code))), TT || (dT = dT.filter((TT => !Pw.has(TT.code)))), dT.map((TT => ({
-          from: TT.start,
-          to: TT.start + TT.length,
-          message: "string" === typeof TT.messageText ? TT.messageText : TT.messageText.messageText,
-          severity: qw.has(TT.code) ? "warning" : "error"
-        })))
-      }
-    }
-
-    function nw(TT) {
-      return wT => {
-        const NT = document.createElement("div");
-        NT.className = "CodeEditorTooltip";
-        let dT = !1;
-        return queueMicrotask((() => {
-          dT || (YT.render((0, gw.jsx)(mT.d, {
-            text: TT
-          }), NT), wT.requestMeasure())
-        })), {
-          dom: NT,
-          destroy() {
-            dT = !0, queueMicrotask((() => {
-              YT.unmountComponentAtNode(NT)
-            }))
-          }
-        }
-      }
-    }
-
-    function vw(TT, wT, NT) {
-      return dT => {
-        var yT;
-        if (!wT) return [];
-        const rT = null === (yT = dT.selection.Am[0]) || void 0 === yT ? void 0 : yT.head;
-        if (void 0 === rT) return [];
-        const xT = TT.languageService.getSignatureHelpItems(NT, rT, {});
-        if (!xT || !xT.items.length) return [];
-        const YT = xT.applicableSpan.start - xT.items[0].prefixDisplayParts.map((TT => TT.text)).join("").length,
-          GT = xT.applicableSpan.start,
-          oT = dT.doc.lineAt(rT),
-          VT = oT.from,
-          hT = Math.min(oT.to, rT);
-        let mT, WT;
-        return YT < VT ? (mT = VT, WT = hT) : (mT = YT, WT = GT), [{
-          pos: mT,
-          end: WT,
-          above: !1,
-          create: nw(iw(xT.items[0], xT.argumentIndex))
-        }]
-      }
-    }
-
-    function Jw(TT, wT) {
-      return (NT, dT, yT) => {
-        const rT = TT.languageService.getQuickInfoAtPosition(wT, dT);
-        if (!rT) return [];
-        const xT = rT.textSpan.start,
-          YT = rT.textSpan.start + rT.textSpan.length;
-        if (dT < xT || dT >= YT) return [];
-        if (rT.kind === FT().ScriptElementKind.memberFunctionElement || rT.kind === FT().ScriptElementKind.variableElement && "declare" === rT.kindModifiers) {
-          const TT = rT.displayParts.findIndex((TT => "space" === TT.kind)); - 1 !== TT && (rT.displayParts = rT.displayParts.slice(TT));
-          const wT = {
-              prefixDisplayParts: [],
-              parameters: [],
-              suffixDisplayParts: [],
-              documentation: []
-            },
-            NT = rT.displayParts.findIndex((TT => "punctuation" === TT.kind && "(" === TT.text)); - 1 !== NT && (wT.prefixDisplayParts = rT.displayParts.slice(0, NT + 1), rT.displayParts = rT.displayParts.slice(NT + 1));
-          const dT = rT.displayParts.findLastIndex((TT => "punctuation" === TT.kind && ")" === TT.text)); - 1 !== dT && (wT.suffixDisplayParts = rT.displayParts.slice(dT), rT.displayParts = rT.displayParts.slice(0, dT));
-          let yT = 0,
-            GT = [];
-          for (const xT of rT.displayParts)
-            if (ew.has(xT.text) ? yT++ : Lw.has(xT.text) && yT--, "lineBreak" !== xT.kind) {
-              if ("space" === xT.kind) {
-                if (0 === GT.length) continue;
-                GT.push({
-                  kind: "space",
-                  text: " "
-                })
-              } else GT.push(xT);
-              0 === yT && "," === xT.text && (wT.parameters.push({
-                displayParts: GT
-              }), GT = [])
-            } return GT.length > 0 && wT.parameters.push({
-            displayParts: GT
-          }), wT.documentation = rT.documentation, [{
-            pos: xT,
-            end: YT,
-            above: !0,
-            create: nw(iw(wT))
-          }]
-        }
-        const GT = [];
-        for (const TT of rT.displayParts) GT.push({
-          str: TT.text,
-          style: {
-            color: Ew.text
-          }
-        });
-        if (rT.documentation) {
-          GT.push("\n\n");
-          for (const TT of rT.documentation) GT.push({
-            str: TT.text,
-            style: {
-              color: Ew.docs
-            }
-          })
-        }
-        return [{
-          pos: xT,
-          end: YT,
-          above: !0,
-          create: nw(GT)
-        }]
-      }
-    }
-    const Ow = {
-      indentSize: 4,
-      tabSize: 4,
-      newLineCharacter: "\n",
-      convertTabsToSpaces: !0,
-      insertSpaceAfterCommaDelimiter: !0,
-      insertSpaceAfterSemicolonInForStatements: !0,
-      insertSpaceBeforeAndAfterBinaryOperators: !0,
-      insertSpaceAfterKeywordsInControlFlowStatements: !0,
-      insertSpaceAfterFunctionKeywordForAnonymousFunctions: !0,
-      insertSpaceBeforeFunctionParenthesis: !1,
-      insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis: !1,
-      insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets: !1,
-      insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces: !0,
-      insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces: !1,
-      insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces: !1,
-      insertSpaceAfterTypeAssertion: !1,
-      placeOpenBraceOnNewLineForFunctions: !1,
-      placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: FT().SemicolonPreference.Insert
-    };
-    const Cw = rT.m.define(),
-      Zw = {
-        lineNumbers: !0,
-        tabSize: 4
-      };
-
-    function Iw(TT) {
+    function Jp(pp) {
       let {
-        isLobbyCode: wT,
-        code: NT,
-        onChange: YT,
-        canEditCode: mT,
-        setTemporaryMessage: BT,
-        onEscape: XT,
-        showTooltips: vT,
-        lightMode: JT,
-        collabState: CT,
-        onRemoteDocChange: ZT,
-        files: IT,
-        activePath: tT,
-        pluginName: HT,
-        pluginFile: Tw,
-        pluginSource: Nw,
-        setActiveDocReplacer: dw,
-        showAiHints: rw,
-        canAiChangeCode: xw = mT
-      } = TT;
-      const [Yw, Gw] = (0, xT.useState)(null), ow = null === CT || void 0 === CT ? void 0 : CT.version, Vw = null === CT || void 0 === CT ? void 0 : CT.clientID, hw = (0, xT.useRef)({
-        isLobbyCode: wT,
-        files: IT,
-        code: NT,
-        activePath: tT
-      }), mw = (0, xT.useRef)(ZT);
-      mw.current = ZT;
-      const Ww = (0, xT.useRef)(null),
-        Bw = (0, xT.useRef)(CT);
-      Bw.current = CT;
-      const Fw = (0, xT.useRef)(null),
-        Aw = (0, xT.useRef)(null),
-        Dw = (0, xT.useRef)(null),
-        Mw = (0, xT.useRef)(XT);
-      Mw.current = XT;
-      const uw = (0, xT.useRef)(NT);
-      uw.current = NT;
-      const Xw = (0, xT.useRef)(Nw);
-      Xw.current = Nw;
-      const bw = function(TT, wT, NT, dT) {
-        return NT ? `/plugin-preview/${NT}/${null!==dT&&void 0!==dT?dT:"index.ts"}` : TT ? sw(null !== wT && void 0 !== wT ? wT : MT.f) : zw
-      }(wT, tT, HT, Tw);
-      (0, xT.useEffect)((() => {
-        !async function() {
-          const {
-            isLobbyCode: TT,
-            files: wT,
-            code: NT,
-            activePath: dT
-          } = hw.current, yT = {
-            allowJs: !0,
-            checkJs: !1,
-            noLib: !0,
-            strict: !1,
-            module: FT().ModuleKind.ESNext,
-            moduleResolution: FT().ModuleResolutionKind.Bundler,
-            target: FT().ScriptTarget.ES2015,
-            paths: {
-              "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(DT.g).map((TT => [TT.specifier, [TT.typesVfsPath]])))
-            }
-          }, rT = new Map, xT = [];
-          if (TT) {
-            const TT = null !== wT && void 0 !== wT ? wT : {
-              [MT.f]: NT || "\n"
-            };
-            for (const [wT, NT] of Object.entries(TT)) {
-              const TT = sw(wT);
-              rT.set(TT, NT || "\n"), xT.push(TT)
-            }
-            const yT = sw(null !== dT && void 0 !== dT ? dT : MT.f);
-            rT.has(yT) ? rT.set(yT, NT || "\n") : (rT.set(yT, NT || "\n"), xT.push(yT)), rT.set("/node_modules/@bloxd/index.d.ts", VT.default), xT.push("/node_modules/@bloxd/index.d.ts");
-            for (const wT of Object.values(DT.g)) {
-              rT.set(wT.typesVfsPath, wT.types), xT.push(wT.typesVfsPath);
-              for (const [TT, NT] of Object.entries(wT.files)) {
-                const dT = `/plugin-preview/${wT.name}/${TT}`;
-                rT.set(dT, NT || "\n"), xT.push(dT)
-              }
-            }
-          } else rT.set(zw, NT || "\n"), xT.push(zw);
-          rT.set("/globals.d.ts", TT ? oT.b : GT.b), rT.set("/lib.d.ts", hT.e), xT.push("/globals.d.ts", "/lib.d.ts");
-          const YT = WT.b(rT),
-            mT = WT.d(YT, xT, FT(), yT);
-          Gw({
-            Oh: mT,
-            fsMap: rT
+        badge: op,
+        snapshot: gp,
+        context: Tp,
+        shownKey: zp,
+        onShowTier: Dp,
+        onClose: ap,
+        nowMs: Ip
+      } = pp;
+      const {
+        t: bp,
+        selectedLanguage: Cp
+      } = (0, Bp.D)(), Sp = (0, jp.w)(op, zp), Rp = (0, jp.r)(op, Sp), Jp = null === Sp.unlockedAt, Xp = (0, Ap.l)(bp, Sp), mp = Jp ? Sp : op.next, Wp = null === mp || null === mp.countsIn || mp.hidden ? null : (0, Ap.j)(bp, mp.countsIn, mp.scope, mp.countsInMaxPerMinute), cp = Tp.rarities.get(Sp.key), Gp = Jp || Sp.toClaim ? (0, Ap.L)(bp, Cp.code, Sp.xp) : null, wp = (0, vp.h)(bp, Cp.code, Sp, Ip), Pp = (0, Zp.useRef)(null), Hp = (0, Zp.useRef)(null), {
+        after: Yp
+      } = (0, lp.e)(Pp, "y", Sp.key), xp = (0, Zp.useRef)(!0);
+      return (0, Zp.useEffect)((() => {
+        var pp;
+        null === zp || xp.current || (null === (pp = Hp.current) || void 0 === pp || pp.focus());
+        xp.current = !1
+      }), [zp]), (0, sp.jsxs)(yp.b, {
+        level: 3,
+        size: "medium",
+        surface: "panel",
+        ref: Pp,
+        className: Op()("AchievementCabinetDetail", (0, rp.h)(Sp.difficulty), {
+          MoreBelow: Yp
+        }),
+        children: [(0, sp.jsx)(qp.T, {
+          className: "AchievementCabinetDetailClose",
+          ariaLabel: bp("notifications:close"),
+          onClick: ap,
+          children: (0, sp.jsx)(ip.e, {
+            name: "xmark"
           })
-        }()
-      }), []), (0, xT.useEffect)((() => {
-        var TT, dT;
-        if (!Yw || !wT) return;
-        const {
-          Oh: yT,
-          fsMap: rT
-        } = Yw;
-        if (function(TT, wT, NT) {
-            const dT = new Set;
-            for (const [yT, rT] of Object.entries(NT)) {
-              const NT = sw(yT);
-              dT.add(NT);
-              const xT = rT || "\n";
-              wT.get(NT) !== xT && (wT.set(NT, xT), kw(TT, NT, xT))
-            }
-            for (const yT of [...wT.keys()]) "/globals.d.ts" === yT || "/lib.d.ts" === yT || yT.startsWith("/node_modules/") || yT.startsWith("/plugin-preview/") || dT.has(yT) || (wT.delete(yT), TT.getSourceFile(yT) && TT.deleteFile(yT))
-          }(yT, rT, null !== IT && void 0 !== IT ? IT : {
-            [MT.f]: NT || "\n"
-          }), HT) return void kw(yT, bw, Nw || "\n");
-        const xT = null !== (TT = null === (dT = Ww.current) || void 0 === dT ? void 0 : dT.state.doc.toString()) && void 0 !== TT ? TT : NT;
-        kw(yT, bw, xT || "\n")
-      }), [IT, tT, Yw, HT, Nw, bw, NT, wT]), (0, xT.useEffect)((() => {
-        if (!Yw) return;
-        const {
-          Oh: TT
-        } = Yw;
-        kw(TT, bw, (HT ? Nw : NT) || "\n")
-      }), [NT, HT, Nw, bw, Yw]), (0, xT.useEffect)((() => () => {
-        Aw.current && (Aw.current(), Aw.current = null)
-      }), []), (0, xT.useEffect)((() => (dw(((TT, wT) => {
-        if (HT) return !1;
-        const NT = Ww.current,
-          dT = Bw.current,
-          yT = dT ? (0, uT.v)(dT.docKey) : null;
-        if (!NT || !dT || Fw.current !== dT.clientID || TT !== yT) return !1;
-        const rT = NT.state.doc.toString();
-        return rT !== wT && NT.dispatch({
-          changes: {
-            from: 0,
-            to: rT.length,
-            insert: wT
-          }
-        }), !0
-      })), () => {
-        Ww.current = null, Fw.current = null, dw(null)
-      })), [dw, HT]);
-      const ew = wT ? HT ? null : null !== tT && void 0 !== tT ? tT : MT.f : Sw.c,
-        Lw = ww(Ww, ew);
-      yw(Ww, BT), (0, kT.i)("FormatCode", (() => {
-        if (!Yw || !Ww.current || HT) return;
-        const {
-          Oh: TT,
-          fsMap: NT
-        } = Yw, dT = TT.getSourceFile(bw).getFullText();
-        let yT = 0;
-        if (wT && IT)
-          for (const [wT, YT] of Object.entries(IT)) wT !== (null !== tT && void 0 !== tT ? tT : MT.f) && (yT += YT.length);
-        const rT = function(TT, wT, NT, dT, yT) {
-          const rT = TT.languageService.getFormattingEditsForDocument(dT, Ow);
-          if (!rT.length) return UT.c.error("Code is already formatted.");
-          rT.sort(((TT, wT) => wT.span.start - TT.span.start));
-          let xT = TT.getSourceFile(dT).getFullText();
-          for (const YT of rT) xT = xT.slice(0, YT.span.start) + YT.wh + xT.slice(YT.span.start + YT.span.length);
-          return xT !== (NT ? (0, fT.n)(xT, yT) : (0, fT.l)(xT)) ? UT.c.error("Formatting the code will go beyond the character limit.") : UT.c.value(xT)
-        }(TT, 0, wT, bw, yT);
-        if (rT.isError()) return void BT({
-          message: rT.asError().message,
-          type: "warning"
-        });
-        const xT = rT.getValue();
-        xT && (Ww.current.dispatch({
-          changes: {
-            from: 0,
-            to: dT.length,
-            insert: xT
-          },
-          selection: {
-            anchor: xT.length
-          }
-        }), kw(TT, bw, xT), YT(xT))
-      }));
-      const Ew = (0, xT.useMemo)((() => {
-        if (!Yw) return [];
-        const {
-          Oh: TT,
-          fsMap: NT
-        } = Yw;
-        ! function(TT, wT, NT, dT) {
-          if (TT.getSourceFile(NT)) return;
-          const yT = dT || "\n";
-          wT.set(NT, yT), TT.createFile(NT, yT)
-        }(TT, NT, bw, (HT ? Xw.current : uw.current) || "\n");
-        const xT = wT && aw(HT ? null !== Tw && void 0 !== Tw ? Tw : "index.ts" : tT),
-          YT = [(0, yT.b)({
-            jsx: !1,
-            typescript: xT
-          }), rT.i.highest(rT.e.domEventHandlers({
-            keydown: TT => (TT.stopPropagation(), !1)
-          })), rT.i.lowest(rT.e.domEventHandlers({
-            keydown: TT => "Escape" === TT.key && (Mw.current(), !0)
-          })), (0, dT.c)({
-            override: [Uw(TT, bw)],
-            addToOptions: [lw]
-          }), gT.m.fromClass(class {
-            constructor(TT) {
-              this.view = TT, this.timeout = null, this.scheduleParse()
-            }
-            update(TT) {
-              (TT.docChanged || TT.viewportChanged) && this.scheduleParse()
-            }
-            destroy() {
-              null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
-            }
-            scheduleParse() {
-              null === this.timeout && (this.timeout = setTimeout((() => {
-                this.timeout = null;
-                const TT = this.view.viewport.to;
-                (0, PT.tb)(this.view.state, TT) || (0, PT.T)(this.view, TT, qT) || this.scheduleParse()
-              }), zT))
-            }
-          }), ...QT, rT.e.lineWrapping, rT.q.define({
-            create: vw(TT, vT, bw),
-            update(wT, NT) {
-              const dT = NT.effects.some((TT => TT.is(Cw)));
-              return NT.docChanged || NT.selection || dT ? (kw(TT, bw, NT.state.doc.toString()), vw(TT, vT, bw)(NT.state)) : wT
+        }), (0, sp.jsxs)("div", {
+          ref: Hp,
+          className: "AchievementCabinetDetailHead",
+          tabIndex: -1,
+          children: [(0, sp.jsx)(Vp.b, {
+            className: "AchievementCabinetDetailIcon",
+            scope: Sp.scope,
+            id: Sp.id,
+            locked: Jp,
+            hidden: Sp.hidden
+          }), (0, sp.jsxs)("div", {
+            className: "AchievementCabinetDetailHeading",
+            children: [(0, sp.jsx)("span", {
+              className: "AchievementCabinetDetailTitle",
+              children: (0, Ap.C)(bp, Sp)
+            }), (0, sp.jsxs)("span", {
+              className: "AchievementCabinetDetailSub",
+              children: [(0, sp.jsx)("span", {
+                children: (0, Ap.v)(bp, Sp.scope)
+              }), Sp.tier && (0, sp.jsx)("span", {
+                children: (0, Ap.z)(bp, Sp.tier)
+              }), (0, sp.jsx)(rp.e, {
+                difficulty: Sp.difficulty
+              }), null !== Gp && (0, sp.jsx)("span", {
+                children: Gp
+              }), Sp.toClaim && (0, sp.jsx)("span", {
+                className: "AchievementCabinetDetailClaimTag",
+                children: bp("achievements:toClaimTag")
+              }), null !== wp && (0, sp.jsx)("span", {
+                children: wp
+              })]
+            })]
+          })]
+        }), (Xp || null !== Wp) && (0, sp.jsxs)("p", {
+          className: "AchievementCabinetDetailDescription",
+          children: [Xp, null !== Wp && (0, sp.jsx)(Mp, {
+            text: Wp
+          })]
+        }), (0, sp.jsx)(Lp, {
+          view: Sp
+        }), cp && (0, sp.jsx)(Fp.c, {
+          rarity: cp
+        }), null !== Sp.companion && (0, sp.jsxs)("span", {
+          className: "AchievementCabinetDetailCompanion",
+          children: [(0, sp.jsx)(ip.e, {
+            name: "user-group"
+          }), bp("achievements:earnedWith", {
+            name: Sp.companion
+          })]
+        }), Tp.friends && (0, sp.jsx)(dp.d, {
+          friends: Tp.friends,
+          achievementKey: Sp.key,
+          companion: Sp.companion
+        }), (Tp.claims || Tp.saveShowcase) && (0, sp.jsxs)("div", {
+          className: Op()("AchievementCabinetDetailActions", {
+            Hidden: Jp
+          }),
+          children: [Tp.claims && (0, sp.jsx)(Up.d, {
+            badge: op,
+            claims: Tp.claims,
+            className: "AchievementCabinetDetailAction",
+            failedClassName: "AchievementCabinetDetailActionFailed"
+          }), null !== op.face.unlockedAt && Tp.saveShowcase && (0, sp.jsx)(np, {
+            badge: op,
+            snapshot: gp,
+            save: Tp.saveShowcase
+          })]
+        }), Rp.length > 0 && (0, sp.jsx)("ol", {
+          className: "AchievementCabinetTiers",
+          children: Rp.map((pp => (0, sp.jsx)("li", {
+            children: (0, sp.jsx)(kp, {
+              view: pp,
+              next: pp === op.next,
+              onPick: () => {
+                Dp(pp.key)
+              }
+            })
+          }, pp.key)))
+        })]
+      })
+    }
+
+    function Lp(pp) {
+      let {
+        view: op
+      } = pp;
+      const {
+        t: gp,
+        selectedLanguage: Zp
+      } = (0, Bp.D)();
+      return null !== op.unlockedAt ? (0, sp.jsx)("span", {
+        className: "AchievementCabinetDetailDate",
+        children: op.undated ? gp("achievements:earned") : gp("achievements:unlockedOn", {
+          date: (0, Ap.d)(Zp.code, op.unlockedAt)
+        })
+      }) : op.hidden ? (0, sp.jsx)("span", {
+        className: "AchievementCabinetDetailSecret",
+        children: gp("achievements:secretProgress")
+      }) : op.progress && (0, sp.jsx)(Rp.c, {
+        value: op.progress.value,
+        target: op.progress.target
+      })
+    }
+
+    function kp(pp) {
+      let {
+        view: op,
+        next: gp,
+        onPick: Zp
+      } = pp;
+      const {
+        t: Tp,
+        selectedLanguage: zp
+      } = (0, Bp.D)(), Dp = null === op.unlockedAt, ap = Dp ? (0, Ap.L)(Tp, zp.code, op.xp) : op.undated ? Tp("achievements:earned") : (0, Ap.d)(zp.code, op.unlockedAt);
+      return (0, sp.jsxs)("button", {
+        type: "button",
+        className: Op()("AchievementCabinetTier", (0, rp.h)(op.difficulty), {
+          Locked: Dp,
+          Next: gp
+        }),
+        onClick: Zp,
+        children: [(0, sp.jsx)(Vp.b, {
+          scope: op.scope,
+          id: op.id,
+          locked: Dp,
+          hidden: op.hidden,
+          lockBadge: !1
+        }), (0, sp.jsxs)("span", {
+          className: "AchievementCabinetTierBody",
+          children: [(0, sp.jsxs)("span", {
+            className: "AchievementCabinetTierTitle",
+            children: [(0, sp.jsx)("span", {
+              children: (0, Ap.C)(Tp, op)
+            }), (0, sp.jsxs)("span", {
+              className: "AchievementCabinetTierMeta",
+              children: [(0, sp.jsx)(rp.e, {
+                difficulty: op.difficulty
+              }), null !== ap && (0, sp.jsxs)("span", {
+                children: [ap, op.toClaim && (0, sp.jsxs)(sp.Fragment, {
+                  children: [" \xb7 ", (0, sp.jsx)("span", {
+                    className: "AchievementCabinetTierClaim",
+                    children: Tp("achievements:toClaimTag")
+                  })]
+                })]
+              })]
+            })]
+          }), (0, sp.jsx)("span", {
+            className: "AchievementCabinetTierDescription",
+            children: (0, Ap.l)(Tp, op)
+          }), gp && (0, sp.jsx)(Lp, {
+            view: op
+          })]
+        })]
+      })
+    }
+
+    function Mp(pp) {
+      let {
+        text: op
+      } = pp;
+      return (0, sp.jsx)(Cp.d, {
+        delayShow: 0,
+        tapToggles: !0,
+        edgeGap: 8,
+        tooltipInner: (0, sp.jsx)("div", {
+          className: "CircleInfoTooltip",
+          children: op
+        }),
+        children: (0, sp.jsx)("button", {
+          type: "button",
+          className: "AchievementCabinetDetailCountsIn",
+          "aria-label": op,
+          children: (0, sp.jsx)(ip.e, {
+            name: "circle-question"
+          })
+        })
+      })
+    }
+
+    function np(pp) {
+      let {
+        badge: op,
+        snapshot: gp,
+        save: Tp
+      } = pp;
+      const {
+        t: zp
+      } = (0, Bp.D)(), [Op, Dp] = (0, Zp.useState)(!1), Ip = (0, Sp.f)(), [lp, bp] = (0, Zp.useState)(null), Up = pp => (0, jp.b)(op, pp), rp = gp.showcase.some(Up), dp = !rp && gp.showcase.length >= ap.h;
+      return (0, sp.jsxs)(sp.Fragment, {
+        children: [(0, sp.jsx)(Cp.d, {
+          tooltipInner: zp("achievements:showcaseFull"),
+          hideTooltip: !dp,
+          children: (0, sp.jsxs)(qp.Y, {
+            className: "AchievementCabinetDetailAction",
+            active: rp,
+            disabled: dp || Op || Ip,
+            onClick: () => {
+              const pp = op.face.key;
+              Dp(!0), bp(null), Tp(rp ? gp.showcase.filter((pp => !Up(pp))) : [...gp.showcase, pp]).catch((op => {
+                console.warn("Couldn't save the achievement showcase", op), bp(pp)
+              })).finally((() => {
+                Dp(!1)
+              }))
             },
-            provide: TT => rT.A.computeN([TT], (wT => wT.field(TT)))
-          }), (0, rT.x)(Jw(TT, bw)), (0, ST.e)(pw(wT, TT, bw)), rT.t.fromClass(class {
-            constructor(TT) {
-              this.view = TT, this.searchPanel = null
-            }
-            update(TT) {
-              const wT = TT.view.dom.querySelector(".cm-search");
-              if (wT !== this.searchPanel) {
-                if (this.searchPanel = wT, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (TT => {
-                  "Escape" === TT.key && (0, RT.e)(this.view), TT.stopPropagation()
-                }))
-              }
-            }
-          })];
-        rw && !HT && YT.push(fw(wT ? null !== tT && void 0 !== tT ? tT : MT.f : Sw.c, xw));
-        const GT = Bw.current;
-        if (GT && !HT) {
-          YT.push(... function(TT, wT, NT, dT, yT) {
-            let rT = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const xT = (0, uT.v)(NT),
-              YT = gT.m.fromClass(class {
-                constructor(TT) {
-                  this.view = TT, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.subToken = ET.h.subscribe("codeCollab", (TT => {
-                    TT.docKey === xT && TT.type === uT.f.Updates && (TT.updates ? this.applyUpdates(TT.updates) : this.pull())
-                  })), this.pull()
-                }
-                applyUpdates(TT) {
-                  const wT = JSON.parse(TT).map((TT => ({
-                    clientID: TT.clientID,
-                    changes: bT.ChangeSet.fromJSON(TT.changes)
-                  })));
-                  wT.length > 0 && (this.view.dispatch((0, lT.j)(this.view.state, wT)), yT && yT(this.view.state.doc.toString())), this.clearPushState(), this.push()
-                }
-                clearPushState() {
-                  this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
-                }
-                update(TT) {
-                  rT && (TT.docChanged && this.push(), this.sendCursor())
-                }
-                push() {
-                  const TT = (0, lT.l)(this.view.state);
-                  if (this.pushing || !TT.length) return;
-                  const wT = Date.now() - this.lastPushTime;
-                  if (wT < jT) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
-                    this.pushDelayTimeout = null, this.push()
-                  }), jT - wT)));
-                  this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
-                    this.clearPushState(), this.push()
-                  }), cT);
-                  const NT = (0, lT.f)(this.view.state),
-                    yT = TT.map((TT => ({
-                      clientID: TT.clientID,
-                      changes: TT.changes.toJSON()
-                    }))),
-                    rT = JSON.stringify(yT);
-                  rT.length <= uT.h ? eT.gameBridge.send("sendCodeCollab", {
-                    CT: uT.e.Push,
-                    ZT: xT,
-                    IT: NT,
-                    HT: rT
-                  }) : (0, iT.postJsonWithMetricsCookiesAndJsonResponse)(`${dT.gsUrl}/code/collab-push`, LT.k["collab-push"].toBuffer({
-                    gameNameWithVariation: dT.gameNameWithVariation,
-                    lobbyName: dT.lobbyName,
-                    docKey: xT,
-                    version: NT,
-                    updates: rT
-                  }), {
-                    retries: 0
-                  }).catch((TT => {
-                    console.error("[CodeCollab] HTTP push failed", TT)
-                  }))
-                }
-                pull() {
-                  if (this.destroyed) return;
-                  if (this.pulling) return void(this.pullPending = !0);
-                  this.pulling = !0, this.pullPending = !1;
-                  const TT = (0, lT.f)(this.view.state);
-                  (0, iT.postJsonWithMetricsCookiesAndJsonResponse)(`${dT.gsUrl}/code/collab-pull`, LT.k["collab-pull"].toBuffer({
-                    gameNameWithVariation: dT.gameNameWithVariation,
-                    lobbyName: dT.lobbyName,
-                    docKey: xT,
-                    fromVersion: TT
-                  }), {
-                    retries: 1
-                  }).then((TT => {
-                    this.destroyed || (TT.fullDoc ? ET.h.Xh("codeCollabRejoin", {
-                      docKey: xT,
-                      doc: TT.fullDoc,
-                      version: TT.version
-                    }) : this.applyUpdates(TT.updates))
-                  })).catch((TT => {
-                    console.error("[CodeCollab] Pull failed", TT)
-                  })).finally((() => {
-                    this.pulling = !1, this.pullPending && this.pull()
-                  }))
-                }
-                sendCursor() {
-                  const TT = Date.now();
-                  if (TT - this.lastCursorSent < KT) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
-                    this.cursorTimeout = null, this.sendCursor()
-                  }), KT)));
-                  this.lastCursorSent = TT;
-                  const wT = this.view.state.selection.main;
-                  eT.gameBridge.send("sendCodeCollab", {
-                    CT: uT.e.Cursor,
-                    ZT: xT,
-                    dw: wT.anchor,
-                    yw: wT.head
-                  })
-                }
-                destroy() {
-                  this.destroyed = !0, ET.h.unsubscribe(this.subToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
-                }
-              });
-            return [(0, lT.d)({
-              startVersion: TT,
-              clientID: wT
-            }), YT]
-          }(ow, Vw, GT.docKey, GT.httpConfig, (TT => {
-            var wT;
-            null === (wT = mw.current) || void 0 === wT || wT.call(mw, TT)
-          }), mT));
-          const TT = function(TT, wT) {
-            const NT = (0, uT.v)(TT);
-            return {
-              extensions: [OT],
-              connect(TT) {
-                if (wT) {
-                  const NT = wT.map((TT => aT.of({
-                    playerId: TT.playerId,
-                    playerName: TT.playerName,
-                    colour: TT.colour,
-                    anchor: TT.anchor,
-                    head: TT.head,
-                    lastMoved: Date.now()
-                  })));
-                  NT.length > 0 && TT.dispatch({
-                    effects: NT
-                  })
-                }
-                const dT = ET.h.subscribe("codeCollab", (wT => {
-                    if (wT.docKey === NT)
-                      if (wT.type === uT.f.RemoteCursor) TT.dispatch({
-                        effects: aT.of({
-                          playerId: wT.playerId,
-                          playerName: wT.playerName,
-                          colour: wT.colour,
-                          anchor: wT.anchor,
-                          head: wT.head,
-                          lastMoved: Date.now()
-                        })
-                      });
-                      else if (wT.type === uT.f.Presence) {
-                      const NT = JSON.parse(wT.peers),
-                        dT = new Set(NT.map((TT => TT.playerId))),
-                        yT = TT.state.field(OT),
-                        rT = [];
-                      for (const [TT] of yT.cursors) dT.has(TT) || rT.push(pT.of(TT));
-                      rT.length > 0 && TT.dispatch({
-                        effects: rT
-                      })
-                    }
-                  })),
-                  yT = setInterval((() => {
-                    TT.dom.isConnected ? TT.dispatch({
-                      effects: nT.of(Date.now())
-                    }) : clearInterval(yT)
-                  }), sT);
-                return () => {
-                  ET.h.unsubscribe(dT), clearInterval(yT)
-                }
-              }
-            }
-          }(GT.docKey, GT.existingCursors);
-          YT.push(...TT.extensions), Dw.current = TT.connect
-        } else Dw.current = null;
-        return YT
-      }), [wT, Yw, vT, ow, Vw, bw, tT, HT, Tw, mT, rw, xw]);
-      if (!Yw || !CT && !HT) return (0, gw.jsx)("div", {
-        className: "CodeEditorContent",
-        children: (0, gw.jsx)(AT.b, {})
+            children: [(0, sp.jsx)(ip.e, {
+              name: "star"
+            }), zp(rp ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+          })
+        }), lp === op.face.key && (0, sp.jsx)("span", {
+          className: "AchievementCabinetDetailActionFailed",
+          children: zp("achievements:showcaseFailed")
+        })]
+      })
+    }
+    var Xp = gp(441);
+    const mp = (0, Zp.memo)((function(pp) {
+      let {
+        badge: op,
+        rarities: gp,
+        picked: Zp,
+        onPick: Tp,
+        dragProps: zp,
+        endsIn: Dp = null,
+        caption: ap = null
+      } = pp;
+      const {
+        t: Ip,
+        selectedLanguage: lp
+      } = (0, Bp.D)(), {
+        face: bp
+      } = op, qp = op.tiers.length > 1, Cp = gp.get(bp.key), ip = (0, jp.i)(op), Up = null !== ip, rp = [(0, Ap.C)(Ip, bp), ...Cp ? [(0, Ap.t)(Ip, lp.code, Cp)] : [], ...Up ? [Ip("achievements:toClaimTag")] : [], ...Dp ? [(0, Ap.p)(Ip, lp.code, Dp)] : [], ...null !== ap ? [ap] : []].join(" \xb7 ");
+      return (0, sp.jsxs)("button", {
+        ...zp,
+        type: "button",
+        className: Op()("AchievementCabinetBadge", {
+          Picked: Zp,
+          ToClaim: Up
+        }),
+        "aria-pressed": Zp,
+        title: rp,
+        onClick: pp => {
+          Tp(op.key, pp.currentTarget)
+        },
+        children: [(0, sp.jsxs)("span", {
+          className: "AchievementCabinetBadgeTile",
+          children: [(0, sp.jsx)(Vp.b, {
+            scope: bp.scope,
+            id: bp.id,
+            locked: null === bp.unlockedAt,
+            hidden: bp.hidden,
+            lockBadge: !1
+          }), ip && (0, sp.jsx)("span", {
+            className: Op()("AchievementCabinetBadgeClaim", {
+              Here: ip.here
+            })
+          }), Dp && (0, sp.jsx)("span", {
+            className: "AchievementCabinetBadgeEndsIn",
+            children: (0, Ap.A)(Ip, lp.code, Dp)
+          }), qp && (0, sp.jsx)("span", {
+            className: "AchievementCabinetBadgeTiers",
+            children: op.tiers.map((pp => (0, sp.jsx)("span", {
+              className: Op()("AchievementCabinetBadgeTier", {
+                Earned: null !== pp.unlockedAt,
+                ToClaim: pp.toClaim
+              })
+            }, pp.key)))
+          })]
+        }), null !== ap && (0, sp.jsx)("span", {
+          className: "AchievementCabinetBadgeCaption",
+          children: ap
+        })]
+      })
+    }), Wp);
+
+    function Wp(pp, op) {
+      let {
+        endsIn: gp = null,
+        ...Zp
+      } = pp, {
+        endsIn: Tp = null,
+        ...zp
+      } = op;
+      return (0, Xp.wd)(Zp, zp) && (0, Xp.wd)(gp, Tp)
+    }
+    var cp = gp(43343);
+
+    function Gp(pp) {
+      let {
+        snapshot: op,
+        set: gp,
+        badges: Zp,
+        summary: Tp,
+        retiresAtMs: zp,
+        nowMs: Dp,
+        rarities: ap,
+        picked: Ip,
+        onPick: lp,
+        dragProps: bp,
+        sectionRef: jp
+      } = pp;
+      const {
+        t: qp,
+        selectedLanguage: Cp
+      } = (0, Bp.D)(), Up = Cp.code, rp = (0, cp.u)(op, gp.scope), dp = null === zp || Tp.mastered ? null : (0, vp.b)(zp, Dp), Vp = qp("achievements:toClaim", {
+        count: Tp.toClaim.toLocaleString(Up)
       });
-      const iw = HT ? `plugin-${HT}-${null!==Tw&&void 0!==Tw?Tw:"index.ts"}` : CT ? `collab-${CT.clientID}` : `local-${wT}`;
-      return (0, gw.jsx)(rT.v, {
-        value: HT ? null !== Nw && void 0 !== Nw ? Nw : "" : NT,
-        onChange: YT,
-        extensions: Ew,
-        className: "CodeEditorContent",
-        theme: JT ? Rw : "dark",
-        editable: mT && !HT,
-        basicSetup: Zw,
-        onCreateEditor: TT => {
-          var wT;
-          Ww.current = TT, Fw.current = null !== (wT = null === CT || void 0 === CT ? void 0 : CT.clientID) && void 0 !== wT ? wT : null, Lw(TT), Aw.current && Aw.current(), Dw.current && (Aw.current = Dw.current(TT))
+      return (0, sp.jsxs)("section", {
+        ref: jp,
+        className: "AchievementCabinetShelf",
+        children: [(0, sp.jsxs)("div", {
+          className: "AchievementCabinetShelfLabel",
+          children: [Tp.mastered && (0, sp.jsx)(ip.e, {
+            name: "crown"
+          }), (0, sp.jsx)("span", {
+            children: (0, Ap.v)(qp, gp.scope)
+          }), rp > 0 && (0, sp.jsx)("span", {
+            className: "AchievementCabinetShelfSecrets",
+            children: 1 === rp ? qp("achievements:secretsEarnedOne") : qp("achievements:secretsEarnedMany", {
+              count: rp.toLocaleString(Up)
+            })
+          }), dp && (0, sp.jsx)("span", {
+            className: "AchievementCabinetShelfEndsIn",
+            children: (0, Ap.p)(qp, Up, dp)
+          }), (0, sp.jsx)("span", {
+            className: Op()("AchievementCabinetShelfCount", {
+              Mastered: Tp.mastered
+            }),
+            children: qp("achievements:unlockedCount", {
+              unlocked: Tp.unlocked,
+              total: Tp.total
+            })
+          }), Tp.toClaim > 0 && (0, sp.jsx)("span", {
+            className: "AchievementCabinetShelfClaim",
+            title: Vp,
+            "aria-label": Vp,
+            children: Tp.toClaim.toLocaleString(Up)
+          })]
+        }), (0, sp.jsx)(yp.b, {
+          level: 3,
+          surface: "panel",
+          className: "AchievementCabinetShelfItems",
+          children: Zp.map((pp => {
+            const op = (0, vp.c)(pp, Dp);
+            return (0, sp.jsx)(mp, {
+              badge: pp,
+              rarities: ap,
+              picked: pp === Ip,
+              onPick: lp,
+              dragProps: bp(pp),
+              endsIn: null === op || op === zp ? null : (0, vp.b)(op, Dp)
+            }, pp.key)
+          }))
+        })]
+      })
+    }
+
+    function wp(pp) {
+      let {
+        groups: op,
+        rarities: gp,
+        picked: Zp,
+        onPick: Tp,
+        dragProps: zp
+      } = pp;
+      const {
+        t: Op,
+        selectedLanguage: Dp
+      } = (0, Bp.D)();
+      return (0, sp.jsxs)("section", {
+        className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
+        children: [(0, sp.jsx)("div", {
+          className: "AchievementCabinetShelfLabel",
+          children: (0, sp.jsx)("span", {
+            children: Op("achievements:limitedTime")
+          })
+        }), op.map((pp => {
+          var op;
+          let {
+            set: ap,
+            badges: Bp
+          } = pp;
+          return (0, sp.jsxs)("div", {
+            className: "AchievementCabinetLimitedTimeGroup",
+            children: [ap && (0, sp.jsx)("span", {
+              className: "AchievementCabinetLimitedTimeGame",
+              children: (0, Ap.v)(Op, ap.scope)
+            }), (0, sp.jsx)(yp.b, {
+              level: 3,
+              surface: "panel",
+              className: "AchievementCabinetShelfItems",
+              children: Bp.map((pp => {
+                const op = (0, vp.i)(pp.face.definition);
+                return (0, sp.jsx)(mp, {
+                  badge: pp,
+                  rarities: gp,
+                  picked: pp === Zp,
+                  onPick: Tp,
+                  dragProps: zp(pp),
+                  caption: null === op ? null : (0, Ap.g)(Dp.code, op)
+                }, pp.key)
+              }))
+            })]
+          }, null !== (op = null === ap || void 0 === ap ? void 0 : ap.scope) && void 0 !== op ? op : "")
+        }))]
+      })
+    }
+    var Pp = gp(43401),
+      Hp = gp(37864);
+
+    function Yp(pp) {
+      let {
+        tabs: op,
+        onPick: gp
+      } = pp;
+      const Tp = (0, Zp.useRef)(null),
+        zp = op.map((pp => pp.value)).join(),
+        {
+          before: Dp,
+          after: ap
+        } = (0, lp.e)(Tp, "x", zp),
+        Bp = (pp, op) => {
+          const gp = Tp.current,
+            Zp = pp * gp.clientWidth * .75,
+            zp = (0, lp.c)(gp, "x", gp.scrollLeft + Zp),
+            Op = pp < 0 ? gp.firstElementChild : gp.lastElementChild;
+          (pp < 0 ? !zp.before : !zp.after) && Op instanceof HTMLElement && document.activeElement === op && op.matches(":focus-visible") && Op.focus({
+            preventScroll: !0
+          }), gp.scrollBy({
+            left: Zp,
+            behavior: "smooth"
+          })
+        };
+      return (0, sp.jsxs)("div", {
+        className: "AchievementSetPickerFrame",
+        children: [Dp && (0, sp.jsx)(xp, {
+          direction: -1,
+          onClick: Bp
+        }), (0, sp.jsx)("div", {
+          ref: Tp,
+          className: Op()("AchievementSetPicker", {
+            FadeBefore: Dp,
+            FadeAfter: ap
+          }),
+          children: op.map((pp => (0, sp.jsxs)("button", {
+            type: "button",
+            className: "AchievementSetPickerChip",
+            onMouseDown: qp.db,
+            onClick: () => {
+              gp(pp.value)
+            },
+            children: [(0, sp.jsx)(Hp.c, {
+              icon: pp.icon
+            }), pp.label]
+          }, pp.value)))
+        }), ap && (0, sp.jsx)(xp, {
+          direction: 1,
+          onClick: Bp
+        })]
+      })
+    }
+
+    function xp(pp) {
+      let {
+        direction: op,
+        onClick: gp
+      } = pp;
+      const {
+        t: Zp
+      } = (0, Bp.D)();
+      return (0, sp.jsx)("button", {
+        type: "button",
+        className: Op()("AchievementSetPickerArrow", op < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": Zp(op < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        "data-pad-ignore": !0,
+        onClick: pp => {
+          gp(op, pp.currentTarget)
+        },
+        children: (0, sp.jsx)(ip.e, {
+          name: op < 0 ? "caret-left" : "caret-right"
+        })
+      })
+    }
+    var Qp = gp(43411),
+      Ep = gp(43420);
+    const hp = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      tp = .6,
+      ep = 120,
+      fp = "creatorGames";
+
+    function Kp(pp, op) {
+      return op.offsetHeight + (parseFloat(getComputedStyle(pp).rowGap) || 0)
+    }
+
+    function Np(pp) {
+      let {
+        snapshot: op,
+        context: gp,
+        openOnKey: zp = null,
+        tabsInMenuBar: qp
+      } = pp;
+      const {
+        t: Cp
+      } = (0, Bp.D)(), [ip, Up] = (0, Zp.useState)(null), rp = (0, Zp.useRef)(null), dp = (0, Zp.useRef)(null), Rp = (0, Zp.useRef)(null), Fp = (0, Zp.useRef)(null), yp = (0, Zp.useRef)(null), Lp = (0, Zp.useRef)(null), kp = (0, vp.n)(op.shown.sets), Mp = (0, Zp.useMemo)((() => (0, jp.k)(op, kp)), [op, kp]), np = Mp.map((pp => pp.scope)).join(), Xp = void 0 === op.otherPlayer || null !== gp.saveShowcase, mp = function(pp, op) {
+        const [gp, Tp] = (0, Zp.useState)(null), zp = op && !1 !== gp, {
+          cabinet: Op,
+          column: Dp,
+          showcase: ap,
+          shelves: Bp
+        } = pp;
+        (0, Zp.useLayoutEffect)((() => {
+          const pp = Op.current,
+            op = Dp.current,
+            gp = ap.current;
+          if (null === pp || null === op || null === gp) return;
+          const Zp = () => {
+            const Zp = window.matchMedia(hp).matches ? pp.clientHeight * tp : 0;
+            Tp(op.clientHeight - Zp - Kp(op, gp) >= ep)
+          };
+          Zp();
+          const zp = new ResizeObserver(Zp);
+          return zp.observe(op), zp.observe(gp), () => {
+            zp.disconnect()
+          }
+        }), [Op, Dp, ap, zp]);
+        const Ip = (0, Zp.useRef)(null);
+        return (0, Zp.useLayoutEffect)((() => {
+          if (null === gp) return;
+          const pp = Ip.current;
+          if (Ip.current = zp, !1 !== pp || !zp) return;
+          const op = Dp.current,
+            Zp = ap.current,
+            Tp = Bp.current,
+            Op = null === Tp || void 0 === Tp ? void 0 : Tp.querySelector(".AchievementCabinetBadge.Picked");
+          if (op && Zp && Tp && Op) {
+            const pp = Op.getBoundingClientRect(),
+              gp = Tp.getBoundingClientRect().top - pp.top;
+            gp > 0 && gp < Kp(op, Zp) + pp.height && (Tp.scrollTop -= gp)
+          }
+        }), [Dp, ap, Bp, zp, gp]), zp
+      }({
+        cabinet: yp,
+        column: Rp,
+        showcase: Fp,
+        shelves: rp
+      }, Xp && op.showcase.length > 0), Wp = (0, Zp.useMemo)((() => (0, vp.g)(op, kp)), [op, kp]), {
+        after: Hp
+      } = (0, lp.e)(rp, "y", `${np}|${mp}|${Wp.length>0}`), {
+        saveShowcase: xp
+      } = gp, Np = (0, Sp.f)(), po = (0, Ep.e)(op.showcase, xp && !Np ? pp => {
+        xp(pp).catch((pp => {
+          console.warn("Couldn't save the achievement showcase", pp)
+        }))
+      } : null, rp), oo = (0, Zp.useMemo)((() => Mp.map((pp => ({
+        set: pp,
+        badges: (0, jp.s)(op, pp, kp),
+        summary: (0, cp.y)(op, pp, kp),
+        retiresAtMs: (0, vp.l)(pp)
+      })))), [op, Mp, kp]), go = (0, Zp.useMemo)((() => [...oo, ...Wp].flatMap((pp => pp.badges))), [oo, Wp]), [Zo] = (0, Zp.useState)((() => null !== zp && (0, jp.f)(go, zp) ? zp : null)), [To, zo] = (0, Zp.useState)((() => {
+        const pp = null === Zo ? null : (0, jp.f)(go, Zo);
+        return null === Zo || null === pp || pp.face.key === Zo ? null : {
+          badgeKey: pp.key,
+          tierKey: Zo
         }
-      }, iw)
+      })), [Oo, Do] = (0, Zp.useState)(null !== Zo), [ao, Bo] = (0, Zp.useState)((() => ({
+        withRecord: op.hasRecord,
+        key: null !== Zo && void 0 !== Zo ? Zo : (0, jp.o)(op, oo[0].badges)
+      })));
+      !ao.withRecord && op.hasRecord && Bo({
+        withRecord: !0,
+        key: null !== Zo && void 0 !== Zo ? Zo : (0, jp.o)(op, oo[0].badges)
+      }), (0, Zp.useEffect)((() => {
+        if (null === Zo) return;
+        const pp = requestAnimationFrame((() => {
+          var pp;
+          const op = null === (pp = rp.current) || void 0 === pp ? void 0 : pp.querySelector(".AchievementCabinetBadge.Picked");
+          null === op || void 0 === op || op.scrollIntoView({
+            block: window.matchMedia(hp).matches ? "start" : "nearest"
+          })
+        }));
+        return () => {
+          cancelAnimationFrame(pp)
+        }
+      }), []);
+      const Io = null !== ip && void 0 !== ip ? ip : ao.key,
+        bo = null === Io ? null : (0, jp.f)(go, Io),
+        jo = (0, Zp.useCallback)(((pp, op) => {
+          Up(pp), zo(null), Do(!0), null !== op && window.matchMedia(hp).matches && requestAnimationFrame((() => {
+            op.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }))
+        }), []),
+        qo = oo.map((pp => {
+          let {
+            set: op,
+            summary: gp
+          } = pp;
+          return {
+            value: op.scope,
+            icon: gp.mastered ? "crown" : op.scope === Dp.kb ? "user" : "gamepad",
+            label: (0, Ap.v)(Cp, op.scope)
+          }
+        }));
+      (0, Qp.d)(op).length > 0 && qo.push({
+        value: fp,
+        icon: "hammer",
+        label: Cp("achievements:creatorGames")
+      });
+      const Co = (0, bp.b)({
+          pages: qo.map((pp => pp.value)),
+          bodyRef: rp,
+          innerRef: dp,
+          tabsRef: Lp,
+          mountedCount: qo.length,
+          lastMounted: null
+        }),
+        io = pp => {
+          if (pp !== fp) {
+            var op, gp;
+            const Zp = oo.find((op => op.set.scope === pp)).badges,
+              Tp = null !== (op = (0, jp.l)(Zp)) && void 0 !== op ? op : null === (gp = Zp[0]) || void 0 === gp ? void 0 : gp.key;
+            Tp && (Up(Tp), zo(null))
+          }(0, Tp.flushSync)((() => {
+            Do(!1)
+          })), Co.jumpTo(pp)
+        },
+        Uo = Xp && (0, sp.jsxs)("div", {
+          ...po.row(),
+          ref: Fp,
+          className: "AchievementCabinetShowcase",
+          children: [Array.from({
+            length: ap.h
+          }, ((pp, gp) => {
+            const Zp = gp < op.showcase.length ? (0, cp.j)(op, op.showcase[gp]) : null,
+              Tp = po.slot(gp, null !== Zp),
+              zp = {
+                ...Tp.props,
+                className: Op()("AchievementCabinetShowcaseSlot", {
+                  Dragged: Tp.dragged,
+                  DropTarget: Tp.target,
+                  DropOver: Tp.over
+                })
+              };
+            return Zp ? (0, sp.jsx)("button", {
+              ...zp,
+              type: "button",
+              onClick: pp => {
+                jo(Zp.key, mp ? null : pp.currentTarget)
+              },
+              children: (0, sp.jsx)(Vp.b, {
+                scope: Zp.scope,
+                id: Zp.id,
+                locked: !1
+              })
+            }, gp) : (0, sp.jsx)("span", {
+              ...zp
+            }, gp)
+          })), (0, sp.jsx)("span", {
+            className: "AchievementCabinetShowcaseLabel",
+            children: Cp("achievements:showcaseLabel")
+          })]
+        });
+      return (0, sp.jsxs)("div", {
+        ref: yp,
+        className: Op()("AchievementCabinetView", {
+          SheetOpen: Oo && null !== bo
+        }),
+        children: [!qp && (0, sp.jsx)(Yp, {
+          tabs: qo,
+          onPick: io
+        }), (0, sp.jsxs)("div", {
+          className: "AchievementCabinetPanes",
+          children: [(0, sp.jsxs)("div", {
+            ...po.off(),
+            ref: Rp,
+            className: "AchievementCabinetShelvesColumn",
+            children: [mp && Uo, (0, sp.jsx)("div", {
+              ...Co.scrollerProps,
+              ref: rp,
+              className: Op()("AchievementCabinetShelves", {
+                MoreBelow: Hp
+              }),
+              children: (0, sp.jsxs)("div", {
+                ref: dp,
+                className: "AchievementCabinetShelvesInner",
+                children: [qp && (0, sp.jsx)(Ip.b, {
+                  tabs: qo,
+                  value: Co.lit,
+                  ariaLabel: Cp("achievements:tab"),
+                  reselectable: !0,
+                  onChange: io,
+                  rowRef: Lp
+                }), !mp && Uo, oo.map((pp => {
+                  let {
+                    set: Zp,
+                    badges: Tp,
+                    summary: zp,
+                    retiresAtMs: Op
+                  } = pp;
+                  return (0, sp.jsx)(Gp, {
+                    snapshot: op,
+                    set: Zp,
+                    badges: Tp,
+                    summary: zp,
+                    retiresAtMs: Op,
+                    nowMs: kp,
+                    rarities: gp.rarities,
+                    picked: bo,
+                    onPick: jo,
+                    dragProps: po.shelfBadge,
+                    sectionRef: Co.sectionRef(Zp.scope)
+                  }, Zp.scope)
+                })), Wp.length > 0 && (0, sp.jsx)(wp, {
+                  groups: Wp,
+                  rarities: gp.rarities,
+                  picked: bo,
+                  onPick: jo,
+                  dragProps: po.shelfBadge
+                }), (0, sp.jsx)("div", {
+                  ref: Co.sectionRef(fp),
+                  children: (0, sp.jsx)(Pp.b, {
+                    snapshot: op
+                  })
+                }), (0, sp.jsx)("div", {
+                  className: "AchievementCabinetSheetSpace"
+                })]
+              })
+            })]
+          }), bo && (0, sp.jsx)(Jp, {
+            badge: bo,
+            snapshot: op,
+            context: gp,
+            shownKey: (null === To || void 0 === To ? void 0 : To.badgeKey) === bo.key ? To.tierKey : null,
+            onShowTier: pp => {
+              zo({
+                badgeKey: bo.key,
+                tierKey: pp
+              })
+            },
+            onClose: () => {
+              Do(!1)
+            },
+            nowMs: kp
+          }, bo.key)]
+        })]
+      })
+    }
+  },
+  43332: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Tp
+    });
+    var Zp = gp(64);
+
+    function Tp(pp) {
+      let {
+        pages: op,
+        bodyRef: gp,
+        innerRef: Tp,
+        tabsRef: zp,
+        mountedCount: Op,
+        lastMounted: Dp,
+        placeFocused: ap
+      } = pp;
+      const Bp = (0, Zp.useRef)(new Map),
+        [Ip, lp] = (0, Zp.useState)(null),
+        bp = (0, Zp.useRef)(Ip),
+        jp = (0, Zp.useRef)(0),
+        [qp, Cp] = (0, Zp.useState)(op[0]),
+        ip = null !== Ip && void 0 !== Ip ? Ip : op.includes(qp) ? qp : op[0],
+        Up = (0, Zp.useRef)(ap);
+      Up.current = ap;
+      const rp = pp => {
+          bp.current = pp, lp(pp)
+        },
+        dp = pp => {
+          var op;
+          const Zp = gp.current,
+            Tp = Bp.current.get(pp);
+          void 0 !== Tp && (!0 !== (null === (op = Up.current) || void 0 === op ? void 0 : op.call(Up, Tp)) && (null === Tp.previousElementSibling ? Zp.scrollTop = 0 : Tp.scrollIntoView({
+            block: "start"
+          })), jp.current = Zp.scrollTop)
+        },
+        Vp = () => {
+          null !== bp.current && dp(bp.current)
+        },
+        vp = () => {
+          const pp = gp.current,
+            Zp = pp.getBoundingClientRect().top,
+            Tp = op.map((pp => {
+              var op, gp;
+              return (null !== (op = null === (gp = Bp.current.get(pp)) || void 0 === gp ? void 0 : gp.getBoundingClientRect().top) && void 0 !== op ? op : 1 / 0) - Zp
+            })),
+            zp = null === Dp && pp.scrollTop + pp.clientHeight >= pp.scrollHeight - 1;
+          Cp(op[function(pp, op) {
+            if (op) return pp.length - 1;
+            const gp = pp.findLastIndex((pp => pp <= 1));
+            return Math.max(0, gp)
+          }(Tp, zp)])
+        },
+        Sp = () => {
+          null !== bp.current && (rp(null), vp())
+        };
+      (0, Zp.useLayoutEffect)((() => {
+        null === bp.current || op.includes(bp.current) || Sp()
+      })), (0, Zp.useLayoutEffect)((() => {
+        const pp = bp.current;
+        null !== pp && (null === Dp || op.indexOf(Dp) < op.indexOf(pp)) && dp(pp)
+      }), [Op]), (0, Zp.useEffect)((() => {
+        const pp = new ResizeObserver(Vp);
+        return pp.observe(gp.current), pp.observe(Tp.current), () => {
+          pp.disconnect()
+        }
+      }), []);
+      const Rp = (0, Zp.useRef)(new Map);
+      return {
+        lit: ip,
+        held: Ip,
+        jumpTo: pp => {
+          rp(pp), dp(pp)
+        },
+        placeHeld: Vp,
+        sectionRef: pp => {
+          let op = Rp.current.get(pp);
+          return void 0 === op && (op = op => {
+            op ? Bp.current.set(pp, op) : Bp.current.delete(pp)
+          }, Rp.current.set(pp, op)), op
+        },
+        scrollerProps: {
+          onScroll: () => {
+            null === bp.current ? vp() : Math.abs(gp.current.scrollTop - jp.current) > 1 && Sp()
+          },
+          onClick: pp => {
+            var op;
+            null !== (op = zp.current) && void 0 !== op && op.contains(pp.target) || Sp()
+          },
+          onFocus: pp => {
+            var op;
+            const gp = null === bp.current ? null : Bp.current.get(bp.current);
+            !gp || gp.contains(pp.target) || null !== (op = zp.current) && void 0 !== op && op.contains(pp.target) || Sp()
+          }
+        }
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

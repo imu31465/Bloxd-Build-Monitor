@@ -1,163 +1,163 @@
 export const id = 62;
 export const ids = [62];
 export const modules = {
-  54376: (TT, wT, NT) => {
-    NT.d(wT, {
-      startPlayerCountDebug: () => YT
+  55579: (pp, op, gp) => {
+    gp.d(op, {
+      startPlayerCountDebug: () => Dp
     });
-    var dT = NT(42177),
-      yT = NT(1608);
-    let rT = 0,
-      xT = !1;
+    var Zp = gp(43219),
+      Tp = gp(1735);
+    let zp = 0,
+      Op = !1;
 
-    function YT() {
-      xT || (xT = !0, (0, dT.e)((TT => {
-        "reset" !== TT.kind || TT.resume || (rT = 0), GT()
-      })), GT())
+    function Dp() {
+      Op || (Op = !0, (0, Zp.d)((pp => {
+        "reset" !== pp.kind || pp.resume || (zp = 0), ap()
+      })), ap())
     }
 
-    function GT() {
-      const TT = dT.g.ids().length;
-      0 !== TT && TT !== rT && (rT = TT, (0, yT.h)("playercount", `players ${TT}`))
+    function ap() {
+      const pp = Zp.h.ids().length;
+      0 !== pp && pp !== zp && (zp = pp, (0, Tp.l)("playercount", `players ${pp}`))
     }
   },
-  42177: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => mT,
-      g: () => GT,
-      j: () => VT
+  43219: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => bp,
+      h: () => ap,
+      k: () => Ip
     });
-    var dT = NT(2499),
-      yT = NT(1544),
-      rT = NT(41860),
-      xT = NT(41867),
-      YT = NT(41879);
-    const GT = new class {
+    var Zp = gp(2616),
+      Tp = gp(1670),
+      zp = gp(42912),
+      Op = gp(42921),
+      Dp = gp(42936);
+    const ap = new class {
       constructor() {
         this.members = new Map
       }
-      apply(TT) {
-        const wT = {
+      apply(pp) {
+        const op = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const dT of TT.Zw) {
-          let TT = this.members.get(dT.Iw);
-          if (TT || (TT = {
+        for (const Zp of pp.Vp) {
+          let pp = this.members.get(Zp.vp);
+          if (pp || (pp = {
               name: null,
               settings: {}
-            }, this.members.set(dT.Iw, TT), wT.added.push(dT.Iw)), null !== dT.tw && (TT.name = dT.tw), null !== dT.Qw || dT.Hw.length > 0) {
-            const NT = null === dT.Qw ? {} : JSON.parse(dT.Qw);
-            Object.assign(TT.settings, NT);
-            for (const wT of dT.Hw) delete TT.settings[wT], NT[wT] = void 0;
-            wT.settingChanges.push({
-              playerId: dT.Iw,
-              settings: NT
+            }, this.members.set(Zp.vp, pp), op.added.push(Zp.vp)), null !== Zp.Sp && (pp.name = Zp.Sp), null !== Zp.Rp || Zp.Fp.length > 0) {
+            const gp = null === Zp.Rp ? {} : JSON.parse(Zp.Rp);
+            Object.assign(pp.settings, gp);
+            for (const op of Zp.Fp) delete pp.settings[op], gp[op] = void 0;
+            op.settingChanges.push({
+              playerId: Zp.vp,
+              settings: gp
             })
           }
         }
-        for (const dT of TT.TN) {
-          const TT = this.members.get(dT);
-          var NT;
-          if (TT) this.members.delete(dT), wT.removed.push({
-            playerId: dT,
-            name: null !== (NT = TT.name) && void 0 !== NT ? NT : void 0
+        for (const Zp of pp.Ap) {
+          const pp = this.members.get(Zp);
+          var gp;
+          if (pp) this.members.delete(Zp), op.removed.push({
+            playerId: Zp,
+            name: null !== (gp = pp.name) && void 0 !== gp ? gp : void 0
           })
         }
-        return wT
+        return op
       }
-      has(TT) {
-        return this.members.has(TT)
+      has(pp) {
+        return this.members.has(pp)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(TT) {
-        var wT, NT;
-        return null !== (wT = null === (NT = this.members.get(TT)) || void 0 === NT ? void 0 : NT.name) && void 0 !== wT ? wT : void 0
+      getName(pp) {
+        var op, gp;
+        return null !== (op = null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.name) && void 0 !== op ? op : void 0
       }
-      getSettings(TT) {
-        var wT;
-        return null === (wT = this.members.get(TT)) || void 0 === wT ? void 0 : wT.settings
+      getSettings(pp) {
+        var op;
+        return null === (op = this.members.get(pp)) || void 0 === op ? void 0 : op.settings
       }
-      getSetting(TT, wT) {
-        var NT;
-        return null === (NT = this.members.get(TT)) || void 0 === NT ? void 0 : NT.settings[wT]
+      getSetting(pp, op) {
+        var gp;
+        return null === (gp = this.members.get(pp)) || void 0 === gp ? void 0 : gp.settings[op]
       }
       clear() {
         this.members.clear()
       }
     };
-    let oT = {};
+    let Bp = {};
 
-    function VT(TT) {
-      return oT[TT]
+    function Ip(pp) {
+      return Bp[pp]
     }
-    const hT = new yT.b;
+    const lp = new Tp.b;
 
-    function mT(TT) {
-      return hT.add(TT)
+    function bp(pp) {
+      return lp.add(pp)
     }
 
-    function WT(TT) {
-      hT.callEach(TT, "a roster listener")
-    }(0, YT.l)(rT.X, (TT => {
-      const wT = (0, xT.d)(rT.X, TT);
-      if (void 0 === wT) return;
-      const NT = wT.Zw.some((TT => {
+    function jp(pp) {
+      lp.callEach(pp, "a roster listener")
+    }(0, Dp.l)(zp.V, (pp => {
+      const op = (0, Op.f)(zp.V, pp);
+      if (void 0 === op) return;
+      const gp = op.Vp.some((pp => {
           let {
-            Iw: wT,
-            tw: NT
-          } = TT;
-          return null !== NT && GT.has(wT) && GT.getName(wT) !== NT
+            vp: op,
+            Sp: gp
+          } = pp;
+          return null !== gp && ap.has(op) && ap.getName(op) !== gp
         })),
         {
-          added: yT,
-          removed: YT,
-          settingChanges: oT
-        } = GT.apply(wT),
-        VT = new Set;
-      for (const dT of oT)
-        for (const TT in dT.settings) VT.add(TT);
-      const hT = NT || yT.length > 0 || YT.length > 0;
-      (hT || VT.has("hideNameSeed")) && function() {
-        const TT = new Map;
-        for (const wT of GT.ids()) {
-          const NT = GT.getName(wT),
-            dT = GT.getSetting(wT, "hideNameSeed");
-          void 0 !== NT && void 0 !== dT && null !== dT && TT.set(NT, dT)
+          added: Tp,
+          removed: Dp,
+          settingChanges: Bp
+        } = ap.apply(op),
+        Ip = new Set;
+      for (const Zp of Bp)
+        for (const pp in Zp.settings) Ip.add(pp);
+      const lp = gp || Tp.length > 0 || Dp.length > 0;
+      (lp || Ip.has("hideNameSeed")) && function() {
+        const pp = new Map;
+        for (const op of ap.ids()) {
+          const gp = ap.getName(op),
+            Zp = ap.getSetting(op, "hideNameSeed");
+          void 0 !== gp && void 0 !== Zp && null !== Zp && pp.set(gp, Zp)
         }
-        dT.c.replaceAll(TT)
-      }(), WT({
+        Zp.b.replaceAll(pp)
+      }(), jp({
         kind: "roster",
-        members: hT,
-        settings: VT
+        members: lp,
+        settings: Ip
       })
-    })), (0, YT.l)(rT.K, (TT => {
-      const wT = (0, xT.d)(rT.K, TT);
-      if (void 0 !== wT) {
+    })), (0, Dp.l)(zp.L, (pp => {
+      const op = (0, Op.f)(zp.L, pp);
+      if (void 0 !== op) {
         for (const {
-            MN: TT,
-            uN: NT,
-            fN: dT
+            lZ: pp,
+            bZ: gp,
+            jZ: Zp
           }
-          of wT) oT[TT] = {
-          ...oT[TT],
-          [NT]: dT
+          of op) Bp[pp] = {
+          ...Bp[pp],
+          [gp]: Zp
         };
-        WT({
+        jp({
           kind: "cosmetics",
-          updates: wT
+          updates: op
         })
       }
-    })), (0, YT.g)((() => {
-      GT.clear(), oT = {}, dT.c.clear(), WT({
+    })), (0, Dp.f)((() => {
+      ap.clear(), Bp = {}, Zp.b.clear(), jp({
         kind: "reset",
         resume: !1
       })
-    })), (0, YT.h)((() => {
-      GT.clear(), WT({
+    })), (0, Dp.h)((() => {
+      ap.clear(), jp({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

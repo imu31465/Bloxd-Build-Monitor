@@ -1,0 +1,2598 @@
+.EverythingMenuContainer {
+  align-items: center;
+  display: flex;
+  height: 100vh;
+  height: 100dvh;
+  justify-content: space-between;
+  position: fixed;
+  width: 100vw;
+  z-index: 16
+}
+
+.EverythingMenuContainer.EverythingMenuOverLoadingScreen {
+  z-index: 19
+}
+
+.EverythingMenuContainer {
+  contain: layout style paint;
+  isolation: isolate
+}
+
+.EverythingMenuContainer .EverythingMenu {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  justify-content: center;
+  width: 100vw
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList {
+  align-items: stretch;
+  background-color: #1d2540;
+  box-sizing: border-box;
+  display: flex;
+  font-size: 1.6rem;
+  gap: 1rem;
+  height: calc(4rem + var(--notchTop));
+  justify-content: space-between;
+  padding-left: var(--notchLeft);
+  padding-right: var(--notchRight);
+  padding-top: var(--notchTop);
+  width: 100%
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer {
+  display: flex;
+  flex: 1 0;
+  gap: 1rem
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer.EverythingMenuTabListButtonContainerEnd {
+  justify-content: flex-end
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuBackButton {
+  background-color: rgba(233, 70, 70, .5);
+  width: 13rem
+}
+
+@media(pointer:coarse) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuBackButton {
+    padding-inline: max(0px, 10px - var(--notchLeft))
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuWallet {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  padding: 0 1rem
+}
+
+@media(hover:hover) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuWallet:hover {
+    background-color: #394980
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuWallet.pad-focused {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuWallet:active {
+    background-color: #394980
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuWallet[data-pressing] {
+  background-color: #3c4b68;
+  transition: none
+}
+
+@media(pointer:coarse) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuWallet:first-child {
+    padding-left: max(1rem, 18px - var(--notchLeft))
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .PlayWithFriendsButton {
+  min-height: 0
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .NewButton {
+  align-items: stretch;
+  display: flex;
+  font-size: 1.6rem;
+  justify-content: center
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .NewButton .ButtonBody {
+  padding: .4rem
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner {
+  align-items: stretch;
+  display: flex;
+  font-size: 1.3rem;
+  gap: 1rem;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab {
+  align-items: center;
+  border-bottom: .2rem solid #d2d2d2;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  gap: .4rem;
+  justify-content: center;
+  min-width: 6rem;
+  padding: 0 .5rem;
+  white-space: nowrap
+}
+
+@media(hover:hover) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab:hover {
+    background-color: #394980;
+    border-bottom-color: #b3820e
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.pad-focused {
+  background-color: #394980;
+  border-bottom-color: #b3820e
+}
+
+@media(hover:none) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab:active {
+    background-color: #394980;
+    border-bottom-color: #b3820e
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabActive {
+  background-color: #3c4b68;
+  border-bottom-color: #ffb914;
+  color: #ffb914
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab[data-pressing] {
+  background-color: #2d384e;
+  border-bottom-color: #ffb914;
+  color: #ffb914;
+  transition: none
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab .EverythingMenuTabKey {
+  font-size: .7em;
+  margin-bottom: 0
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop {
+  gap: .4rem;
+  position: relative
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop .EverythingMenuTabCosmeticShopText {
+  -webkit-text-fill-color: transparent;
+  font-weight: 800
+}
+
+@supports(-webkit-mask-clip:text) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop .EverythingMenuTabCosmeticShopText {
+    -webkit-mask-clip: text;
+    -webkit-mask-image: linear-gradient(#000, #000);
+    min-width: min-content;
+    overflow: hidden;
+    position: relative
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop .EverythingMenuTabCosmeticShopText:before {
+    animation: rainbowShimmer 6s linear infinite;
+    background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/22.22222% 100%;
+    bottom: 0;
+    content: "";
+    left: -800%;
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    width: 900%
+  }
+}
+
+@supports not (-webkit-mask-clip:text) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop .EverythingMenuTabCosmeticShopText {
+    animation: rainbowShimmerPosition 1.5s linear infinite;
+    background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop .EverythingMenuTabStoreDot {
+  background-color: #e94646;
+  flex-shrink: 0;
+  height: .7rem;
+  width: .7rem
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab.EverythingMenuTabCosmeticShop .NewBadge {
+  flex-shrink: 0
+}
+
+@media(max-width:600px), (orientation:portrait)and (max-width:1200px) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList {
+    column-gap: .4rem;
+    flex-wrap: wrap;
+    height: auto;
+    row-gap: 0
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer {
+    gap: .4rem;
+    height: max(4rem, 48px)
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer .EverythingMenuBackButton {
+    min-width: 9rem;
+    width: min-content
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer.EverythingMenuTabListButtonContainerStart:has(>.PlayWithFriendsButton) {
+    display: contents
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListButtonContainer.EverythingMenuTabListButtonContainerStart:has(>.PlayWithFriendsButton) .PlayWithFriendsButton {
+    height: 4rem;
+    order: 2
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList:has(.PlayWithFriendsButton) .EverythingMenuTabListInner {
+    flex-basis: calc(100% - 44px - 0.4rem)
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner {
+    flex: 1 0 100%;
+    gap: .3rem;
+    height: 4rem;
+    min-width: 0;
+    order: 1
+  }
+
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuTabListInner .EverythingMenuTab {
+    flex: 1 1 auto;
+    font-size: 1.2rem;
+    min-width: 0;
+    overflow: hidden;
+    padding: 0 .2rem;
+    white-space: nowrap
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone {
+  cursor: pointer;
+  display: flex;
+  height: 4rem;
+  padding: max(1rem, 14px) max(1rem, 14px) 0 0;
+  position: absolute;
+  right: var(--notchRight);
+  top: var(--notchTop);
+  width: 7rem;
+  z-index: 3
+}
+
+@media(pointer:coarse) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2) min(0px, (100% - 44px)/2);
+    position: absolute
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone .EverythingMenuCloseButton {
+  flex-grow: 1;
+  font-size: 2.4rem;
+  min-height: 0;
+  min-width: 0
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone.EverythingMenuCloseButtonInSlot {
+  padding: 0;
+  position: relative;
+  right: 0;
+  top: 0
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuCloseButtonClickZone {
+  height: 100%;
+  padding-top: 0;
+  position: relative;
+  right: 0;
+  top: 0
+}
+
+@media(pointer:coarse) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuTabList .EverythingMenuCloseButtonClickZone {
+    padding-right: max(max(1rem, 14px), 40px - var(--notchRight))
+  }
+}
+
+@media(max-width:600px) {
+  .EverythingMenuContainer .EverythingMenu .EverythingMenuCloseButtonClickZone {
+    height: max(4rem, 48px);
+    width: 5.5rem
+  }
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuBody {
+  align-items: center;
+  background-color: rgba(34, 44, 77, var(--everythingMenuBodyBackgroundOpacity));
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+  padding-right: var(--notchRight);
+  width: 100vw
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuBannerDiv {
+  align-items: center;
+  background-color: #1d2540;
+  contain: paint;
+  display: flex;
+  flex-shrink: 0;
+  height: min(15vh, 250px);
+  justify-content: center;
+  pointer-events: none;
+  width: 100%
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuBannerDiv.EverythingMenuBannerDivShop {
+  background-color: rgba(34, 44, 77, var(--everythingMenuBodyBackgroundOpacity));
+  justify-content: flex-end
+}
+
+.EverythingMenuContainer .EverythingMenu .EverythingMenuBannerDiv.EverythingMenuBannerDivShop .AdBannerContainer {
+  margin-right: max(0px, min(max(.5rem, var(--notchRight)), 100% - var(--ad-slot-width, 100%)*var(--ad-banner-scale, 1)))
+}
+
+.EverythingMenuContainer .EverythingMenu:has(.ShopBodyBedwars) .EverythingMenuBannerDivShop {
+  pointer-events: auto
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 1rem
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarSection {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarSection .MenuSideBarSectionTitle {
+  color: #949494;
+  font-size: .85em;
+  font-weight: 800;
+  padding: 0 1rem;
+  text-transform: uppercase
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab {
+  border-right: .3rem solid #d2d2d2;
+  cursor: pointer;
+  display: flex;
+  font-weight: 600;
+  gap: .5rem;
+  padding: .2rem 1rem
+}
+
+@media(pointer:coarse) {
+  .Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab {
+    align-items: center;
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab:hover {
+    background-color: #3c4b68;
+    border-right: .3rem solid #b3820e
+  }
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab.pad-focused {
+  background-color: #3c4b68;
+  border-right: .3rem solid #b3820e
+}
+
+@media(hover:none) {
+  .Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab:active {
+    background-color: #3c4b68;
+    border-right: .3rem solid #b3820e
+  }
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: -2px
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab.ActiveMenuSideBarBodyTab {
+  background-color: rgba(255, 185, 20, .15);
+  border-right: .3rem solid #ffb914;
+  color: #ffb914
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab .MenuSideBarBodyTabIcon .svg-inline--fa {
+  font-size: .95em;
+  opacity: .5
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab.MenuSideBarLink {
+  align-items: center
+}
+
+.Menu .MenuSideBar .LegacyMenuSideBarBody .MenuSideBarBodyTab.MenuSideBarLink .MenuSideBarLinkArrow {
+  color: #d2d2d2;
+  font-size: .8em;
+  margin-left: auto
+}
+
+.PlayWithFriendsButton.PlayWithFriendsButtonIconOnly {
+  justify-content: center;
+  padding-inline: 0;
+  width: 44px
+}
+
+.LegacySettingsMenu {
+  color: #fff;
+  display: flex;
+  flex: 1 0 1rem;
+  overflow: hidden;
+  pointer-events: all;
+  position: relative;
+  width: 100%;
+  z-index: 2
+}
+
+.LegacySettingsMenu .SettingsMenuRight {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.25rem;
+  overflow-y: scroll
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: .5rem;
+  max-width: 60rem;
+  padding: 2rem;
+  width: 100%
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox {
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
+  --boxSink: min(0.15rem, var(--boxStripDepth));
+  --boxEdgeColour: #101010;
+  --boxRimColour: hsla(0, 0%, 96%, .12);
+  --boxStripColour: #1d2540;
+  --boxOffset: 0px;
+  --boxArt: none;
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  background-color: #2e3a66;
+  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
+  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
+  background-position: left 0 bottom calc(var(--boxOffset) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
+  background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
+  border: var(--boxEdgeWidth) solid transparent;
+  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
+  opacity: 1;
+  padding: 1rem
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox.SettingBoxFeatured,
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox.SettingBoxWarning {
+  --boxEdgeColour: #ffb914
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBox.SettingBoxDisabled {
+  opacity: .5;
+  pointer-events: none
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox {
+  box-shadow: inset .15rem 0 0 0 hsla(0, 0%, 96%, .12), inset -.15rem 0 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:first-of-type {
+  box-shadow: inset .15rem 0 0 0 hsla(0, 0%, 96%, .12), inset -.15rem 0 0 0 hsla(0, 0%, 96%, .12), inset 0 .15rem 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:last-of-type {
+  box-shadow: inset .15rem 0 0 0 hsla(0, 0%, 96%, .12), inset -.15rem 0 0 0 hsla(0, 0%, 96%, .12), inset 0 -.15rem 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:only-of-type {
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:not(:last-of-type) {
+  border-bottom: none
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingBoxGroup>.SettingBox:not(:first-of-type) {
+  border-top: none
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .VerticalChunkLoadSlider .rangeslider {
+  width: 35%
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .SettingsBoxWarning {
+  background-color: #ffb914;
+  border: 1px solid #ffb914;
+  color: #000;
+  font-size: 1rem;
+  padding: .4rem .5rem;
+  text-shadow: 0 0 0 #000
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightFooter {
+  border-top: 2px solid hsla(0, 0%, 96%, .1);
+  box-sizing: border-box;
+  display: flex;
+  justify-content: flex-end;
+  padding: .5rem 1rem;
+  width: 100%
+}
+
+.LegacySettingsMenu .CheckboxContainer .CheckboxInputAndText .CheckboxClickableLabel {
+  display: block
+}
+
+.LegacySettingsMenu .AlternativeDomainsTitle {
+  font-size: 1.4rem
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn {
+  overflow: hidden;
+  padding-bottom: 0;
+  padding-top: 0;
+  position: relative
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll {
+  flex: 1 1;
+  gap: 0;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-padding-block: 2rem
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll:after,
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll:before {
+  content: "";
+  flex: 0 0 4rem
+}
+
+@media(pointer:fine) {
+
+  .Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll:after,
+  .Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll:before {
+    flex-shrink: 1
+  }
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll>.LegacyMenuSideBarBody {
+  flex-shrink: 0
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll.MenuSidebarScrollMoreAbove {
+  mask-image: linear-gradient(180deg, transparent 0, #000 2rem, #000 100%, transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 2rem, #000 100%, transparent)
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll.MenuSidebarScrollMoreBelow {
+  mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 2rem), transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 0, #000 calc(100% - 2rem), transparent)
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarScroll.MenuSidebarScrollMoreAbove.MenuSidebarScrollMoreBelow {
+  mask-image: linear-gradient(180deg, transparent 0, #000 2rem, #000 calc(100% - 2rem), transparent);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 2rem, #000 calc(100% - 2rem), transparent)
+}
+
+.Menu .MenuSideBar.MenuSidebarScrollColumn .MenuSidebarMoreBelowCue {
+  bottom: 0;
+  color: #d2d2d2;
+  display: flex;
+  font-size: 1.2rem;
+  justify-content: center;
+  left: calc(var(--notchLeft) + 1rem);
+  line-height: 1;
+  pointer-events: none;
+  position: absolute;
+  width: 1.4rem
+}
+
+.DeveloperToolsCategory {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.DeveloperToolsCategory .ButtonBody {
+  align-items: center;
+  display: flex;
+  font-size: 1.2rem;
+  justify-content: center;
+  padding: .5rem 1rem
+}
+
+.DeveloperToolsCategory .SettingBox {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem
+}
+
+.DeveloperToolsCategory .SettingBox .SliderDiv {
+  width: 100%
+}
+
+.DeveloperToolsCategory .WarningBorder {
+  border: 1px solid #ffb914
+}
+
+.DeveloperToolsCategory .DeveloperToolsCategoryScreenshotSettings {
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0 1rem
+}
+
+.DeveloperToolsCategory .DeveloperToolsCategoryScreenshotSettings .SettingLabel {
+  font-size: 1.2rem;
+  width: 100%
+}
+
+.DeveloperToolsCategory .DeveloperToolsCategoryScreenshotSettings input {
+  box-shadow: none;
+  width: 10rem
+}
+
+.DeveloperToolsCategory .DeveloperToolsCategoryExportButtons {
+  display: flex;
+  gap: 1rem
+}
+
+.DeveloperToolsCategory .DeveloperToolsCategoryExportButtons .NewButton {
+  flex-grow: 1
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .PushNotificationSettings {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .PushNotificationSettingsTargets,
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .PushNotificationSettingsText {
+  color: #d2d2d2
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .PushNotificationSettingsTargets {
+  margin: 0;
+  padding-left: 1.25rem
+}
+
+.LegacySettingsMenu .SettingsMenuRight .SettingsMenuRightInner .DailyDropSettingFailed .SettingNote {
+  color: #f39898
+}
+
+.NotificationSettingLevelsInfo {
+  text-align: left
+}
+
+.Menu.LegacyCharCustomisation {
+  align-content: normal !important;
+  align-items: stretch !important;
+  align-self: auto !important;
+  aspect-ratio: auto !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex: 1 0 1rem !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  height: auto !important;
+  margin: 0 !important;
+  max-height: none !important;
+  max-width: none !important;
+  min-height: auto !important;
+  min-width: auto !important;
+  order: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  position: static !important;
+  rotate: none !important;
+  scale: none !important;
+  transform: none !important;
+  translate: none !important;
+  width: 100% !important
+}
+
+.LegacyCharCustomisation {
+  color: #fff;
+  font-size: 1.5rem
+}
+
+.LegacyCharCustomisation .CharCustomisationResumeButton {
+  font-size: 1.5rem;
+  margin: .8rem;
+  padding: 1.1rem
+}
+
+.LegacyCharCustomisation .MenuBody .CharacterCustomisationLoading {
+  align-items: center;
+  display: flex;
+  font-size: 4rem;
+  height: 100%;
+  justify-content: center;
+  width: 100%
+}
+
+.EverythingMenuBody>.PadLobbyShortcuts {
+  padding: 1.5rem 1rem 0
+}
+
+.Store.LegacyStore {
+  align-items: normal;
+  box-sizing: border-box;
+  color: #fff;
+  contain: size;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: var(--storeGap);
+  height: 100%;
+  max-width: 130rem;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: var(--storePad) calc(var(--storePad)*1.5);
+  padding-left: max(var(--storePad)*1.5, var(--notchLeft));
+  padding-right: max(var(--storePad)*1.5, var(--notchRight));
+  position: relative;
+  width: 100%
+}
+
+.Store.LegacyStore .StoreTopRow {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: var(--storeGap)
+}
+
+.Store.LegacyStore .StoreTopRow .StoreRecipientStrip {
+  flex: 1 1;
+  min-width: 0
+}
+
+.Store.LegacyStore.StorePortrait .StoreTopRow {
+  flex-wrap: wrap;
+  justify-content: flex-end
+}
+
+.Store.LegacyStore.StorePortrait .StoreTopRow .StoreRecipientStrip {
+  flex-basis: 100%
+}
+
+.Store.LegacyStore.StoreDailyDropOnly {
+  justify-content: center;
+  padding: var(--storePad)
+}
+
+.Store.LegacyStore.StoreDailyDropOnly .StoreDailyDropOnlyTile {
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: min(26rem, 100%)
+}
+
+.Store.LegacyStore.StoreDailyDropOnly .StoreAppUpdateLine {
+  align-self: center;
+  color: #d2d2d2;
+  margin-top: .8rem;
+  text-align: center
+}
+
+.Store.LegacyStore.StoreDetailView {
+  max-width: none;
+  padding: 0
+}
+
+.CosmeticShopContainer.LegacyCosmeticShopContainer {
+  color: #fff;
+  display: flex;
+  flex: 1 0 1rem;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  width: 100%
+}
+
+.SocialMenu {
+  color: #fff;
+  display: flex;
+  flex: 1 0 1rem;
+  justify-content: center;
+  min-height: 0;
+  overflow-y: auto;
+  pointer-events: all;
+  width: 100%;
+  z-index: 2
+}
+
+.SocialMenu .SocialMenuInner {
+  align-items: stretch;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 50rem;
+  padding: 2rem 2rem calc(2rem + var(--notchBottom)) 2rem;
+  width: 100%
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuColumn {
+  display: contents
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuParty {
+  order: -1
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuBox {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: .6rem;
+  padding: 1rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuBox .SocialMenuEmpty {
+  color: #949494;
+  font-size: 1.2rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuBox .SocialMenuLoading {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  padding: 1rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuSameNetwork .PlayerRows {
+  max-height: 12rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-right: .4rem;
+  scrollbar-color: #3c4b68 #2e3a66;
+  scrollbar-width: thin
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuSameNetwork .PlayerRows::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuSameNetwork .PlayerRows::-webkit-scrollbar-track {
+  background-color: #2e3a66
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuSameNetwork .PlayerRows::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuHiddenLocationWarning {
+  align-items: stretch;
+  background-color: rgba(255, 185, 20, .4);
+  display: flex;
+  max-width: 100%
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuHiddenLocationWarning .SocialMenuHiddenLocationWarningIcon {
+  align-items: center;
+  background-color: rgba(255, 185, 20, .4);
+  display: flex;
+  justify-content: center;
+  padding: .5rem 1rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuHiddenLocationWarning .SocialMenuHiddenLocationWarningText {
+  min-width: 0;
+  padding: .3rem .5rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuParty:has(.PartyInformation) {
+  --boxBackground: #393a71;
+  --boxEdgeColour: #9b39d5;
+  --boxEdgeWidth: 0.2rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuParty:has(.PartyInformation) .SocialSectionTitle {
+  color: #cd9cea
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuInvites .SocialMenuInvite {
+  align-items: center;
+  display: flex;
+  gap: .8rem;
+  min-width: 0
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteIcon {
+  flex: 0 0 auto;
+  font-size: 1.6rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteText {
+  flex: 1 1 auto;
+  font-size: 1.2rem;
+  min-width: 0;
+  overflow-wrap: anywhere
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteDecline,
+.SocialMenu .SocialMenuInner .SocialMenuInvites .SocialMenuInvite .SocialMenuInviteJoin {
+  flex: 0 0 auto;
+  font-size: 1.1rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody {
+  align-items: center;
+  display: flex;
+  font-size: 1.2rem;
+  position: relative
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .75);
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  text-align: center;
+  top: 0;
+  transition: opacity .2s;
+  width: 100%;
+  z-index: 3
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayEnter {
+  opacity: 0;
+  pointer-events: none
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayLoading {
+  font-size: 2rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlaySuccess {
+  color: #1dd06d;
+  font-size: 2rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends,
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  background-color: rgba(0, 0, 0, .92);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 0 .5rem
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends {
+  color: #1dd06d
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  color: #f39898
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch {
+  align-items: stretch;
+  display: flex;
+  flex-grow: 1;
+  min-width: 0
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  flex: 1 1 auto;
+  font-size: 1.2rem;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
+  background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
+  background-repeat: no-repeat;
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton):focus {
+  --inputSlabEdge: #ffb914;
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
+  border-right-width: 0
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInputButton {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  display: flex;
+  flex: 0 1 auto;
+  height: 2.4rem;
+  justify-content: center;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInputButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .AddFriendBody .PlayerSearch .PlayerSearchInputButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  overflow-x: hidden;
+  padding: 0 .8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.SocialMenu .SocialMenuInner .SocialMenuAddFriend .CopyFriendLink {
+  margin-top: .5rem
+}
+
+@media(min-width:600px)and (orientation:landscape) {
+  .SocialMenu .SocialMenuInner {
+    align-self: flex-start;
+    flex-direction: row;
+    gap: .8rem;
+    max-width: 70rem;
+    min-height: 100%;
+    padding: 1.2rem 1.2rem calc(1.2rem + var(--notchBottom)) 1.2rem
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuColumn {
+    align-items: stretch;
+    display: flex;
+    flex: 1 1;
+    flex-direction: column;
+    gap: .8rem;
+    min-width: 0
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuBox {
+    padding: .8rem
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests {
+    flex: 1 1;
+    min-height: 8rem
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends.SocialMenuBoxEmpty,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers.SocialMenuBoxEmpty,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests.SocialMenuBoxEmpty {
+    flex: 0 0 auto;
+    min-height: 0
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends.SocialMenuFriends,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers.SocialMenuFriends,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests.SocialMenuFriends {
+    min-height: 14rem
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends .PlayerRows,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers .PlayerRows,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests .PlayerRows {
+    flex: 1 1;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-right: .4rem;
+    scrollbar-color: #3c4b68 #2e3a66;
+    scrollbar-width: thin
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends .PlayerRows::-webkit-scrollbar,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers .PlayerRows::-webkit-scrollbar,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests .PlayerRows::-webkit-scrollbar {
+    height: 6px;
+    width: 6px
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends .PlayerRows::-webkit-scrollbar-track,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers .PlayerRows::-webkit-scrollbar-track,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests .PlayerRows::-webkit-scrollbar-track {
+    background-color: #2e3a66
+  }
+
+  .SocialMenu .SocialMenuInner .SocialMenuFriends .PlayerRows::-webkit-scrollbar-thumb,
+  .SocialMenu .SocialMenuInner .SocialMenuRecentPlayers .PlayerRows::-webkit-scrollbar-thumb,
+  .SocialMenu .SocialMenuInner .SocialMenuRequests .PlayerRows::-webkit-scrollbar-thumb {
+    background-color: #3c4b68;
+    border-radius: 0
+  }
+
+  .SocialMenu .SocialMenuInner.SocialMenuFriendsOwnColumn .SocialMenuRecentPlayers,
+  .SocialMenu .SocialMenuInner.SocialMenuFriendsOwnColumn .SocialMenuRequests {
+    flex: 0 0 auto
+  }
+
+  .SocialMenu .SocialMenuInner.SocialMenuFriendsOwnColumn .SocialMenuRecentPlayers .PlayerRows,
+  .SocialMenu .SocialMenuInner.SocialMenuFriendsOwnColumn .SocialMenuRequests .PlayerRows {
+    flex: 0 0 auto;
+    overflow: visible
+  }
+}
+
+.SeasonPassScreen {
+  align-items: center;
+  color: #fff;
+  display: flex;
+  flex: 1 0 1rem;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+  pointer-events: all;
+  position: relative;
+  width: 100%;
+  z-index: 2
+}
+
+.SeasonPassScreen .SeasonPassScreenNotice {
+  align-items: center;
+  background-color: #2e3a66;
+  border: 1px solid #101010;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 24rem;
+  padding: 1.5rem 2rem;
+  text-align: center
+}
+
+.SeasonPassScreen .SeasonPassScreenNotice .SeasonPassScreenMessage {
+  margin: 0
+}
+
+.SeasonPassScreen .SeasonPassScreenMessage {
+  font-size: 1.1rem;
+  font-weight: 800
+}
+
+.SeasonPassScreen .SeasonPassScreenLoaded {
+  background-color: #1d2540;
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  padding-bottom: var(--notchBottom, 0);
+  width: 100%
+}
+
+.SeasonPassScreen .SeasonPassScreenLoaded>* {
+  flex-shrink: 0
+}
+
+.SeasonPassScreen .SeasonPassScreenLoaded>.SeasonGifting {
+  flex-grow: 1
+}
+
+.SeasonPassScreen .SeasonPassScreenLoaded.SeasonPassScreenPlaceholder .SeasonPassHyperUpsell {
+  visibility: hidden
+}
+
+.SeasonPassScreen .SeasonPassScreenLoaded>.SeasonPassScreenNotice {
+  margin: 2rem auto
+}
+
+.SeasonPassScreen .SeasonPassScreenLoaded.SeasonPassScreenLoadedGifting {
+  background-color: transparent
+}
+
+.SeasonPassScreen .SeasonPassScreenActions {
+  display: none
+}
+
+@media(max-width:700px) {
+  .SeasonPassScreen .SeasonPassScreenActions {
+    background-color: #2e3a66;
+    border-top: 1px solid #101010;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    padding: .6rem 1rem
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions:empty {
+    display: none
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions>* {
+    flex: 1 1;
+    min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions>.SeasonPassHyperUpsellWithTierGift {
+    flex-basis: 100%
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassClaimAllButton,
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsellButton {
+    width: 100%
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell {
+    gap: 12px
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftText,
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellText {
+    display: none
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellGift {
+    box-sizing: border-box;
+    font-size: 16px;
+    height: 34px;
+    padding: 0;
+    width: 34px
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
+    box-sizing: border-box;
+    font-size: 13px;
+    height: 34px;
+    padding: 0 8px
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift {
+    flex-wrap: wrap
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellButtonWrapper {
+    flex-basis: 100%
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGifts {
+    flex: 1 1 100%;
+    min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGift {
+    flex: 2 1;
+    font-size: 14px;
+    min-width: 0;
+    padding: 0 8px;
+    width: auto
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGiftTextFull {
+    display: inline
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellTierGift {
+    flex: 1 1;
+    font-size: 12px;
+    min-width: 0
+  }
+}
+
+@media(max-width:700px)and (orientation:landscape) {
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellButtonWrapper {
+    flex-basis: auto
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGift,
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellGifts,
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift .SeasonPassHyperUpsellTierGift {
+    flex: 0 0 auto
+  }
+}
+
+@media(max-width:700px) {
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift>.SeasonPassHyperUpsellButton {
+    flex: 1 1;
+    min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell.SeasonPassHyperUpsellWithTierGift>.SeasonPassHyperUpsellButtonTierGift {
+    box-sizing: border-box;
+    font-size: 12px;
+    height: 34px;
+    padding: 0 10px
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonWrapper {
+    flex: 1 1;
+    min-width: 0
+  }
+
+  .SeasonPassScreen .SeasonPassScreenActions .SeasonPassHyperUpsell .SeasonPassHyperUpsellButton .ButtonBody {
+    white-space: normal
+  }
+}
+
+@media(max-width:700px)and (orientation:portrait) {
+  .SeasonPassScreen .SeasonPassScreenLoaded {
+    overflow-y: hidden
+  }
+
+  .SeasonPassScreen .SeasonPassScreenLoaded>.SeasonPassTrack {
+    flex-shrink: 1
+  }
+
+  .SeasonPassScreen .SeasonPassScreenLoaded>.SeasonGifting {
+    flex: 1 1;
+    min-height: 0;
+    overflow-y: auto
+  }
+}
+
+@media(pointer:coarse) {
+
+  .SeasonPassScreen .SeasonPassClaimAllButton,
+  .SeasonPassScreen .SeasonPassHyperUpsellButton,
+  .SeasonPassScreen .SeasonPassScreenRetry {
+    min-height: 40px
+  }
+}
+
+.SeasonPassHeader {
+  grid-gap: .75rem 0;
+  align-items: center;
+  background-color: #1d2540;
+  border-bottom: 1px solid #101010;
+  display: grid;
+  gap: .75rem 0;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  padding: 1rem 5.5rem 1rem 1.5rem
+}
+
+.SeasonPassHeader.SeasonPassHeaderWithTabs {
+  padding-bottom: 0
+}
+
+.SeasonPassHeader .SeasonPassHeaderTitleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderTitleBlock .SeasonPassHeaderTitleRow {
+  align-items: center;
+  display: flex;
+  gap: .6rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderTitle {
+  font-size: 1.9rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 0;
+  text-shadow: -1px -1px 0 #101010, -1px 0 0 #101010, -1px 1px 0 #101010, 0 -1px 0 #101010, 0 0 0 #101010, 0 1px 0 #101010, 1px -1px 0 #101010, 1px 0 0 #101010, 1px 1px 0 #101010
+}
+
+.SeasonPassHeader .SeasonPassHeaderTitle .svg-inline--fa,
+.SeasonPassHeader .SeasonPassHeaderTitle.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SeasonPassHeader .SeasonPassHeaderTitle .svg-inline--fa path:only-of-type,
+.SeasonPassHeader .SeasonPassHeaderTitle.svg-inline--fa path:only-of-type {
+  stroke: #101010;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SeasonPassHeader .SeasonPassHeaderInfo {
+  flex-shrink: 0;
+  font-size: 1.4rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderProgress {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  margin-left: 2rem;
+  min-width: 0
+}
+
+.SeasonPassHeader .SeasonPassHeaderTimeLeft {
+  color: #d2d2d2;
+  font-size: .85rem;
+  font-weight: 800
+}
+
+.SeasonPassHeader .SeasonPassClaimAllButton {
+  font-size: 1.1rem;
+  margin-left: 2rem;
+  min-height: 3.25rem;
+  padding: 0 1.4rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderProgressRow {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderNextTier,
+.SeasonPassHeader .SeasonPassHeaderTierBadge {
+  align-items: center;
+  border: 1px solid #101010;
+  box-sizing: border-box;
+  display: flex;
+  flex-shrink: 0;
+  font-weight: 900;
+  justify-content: center
+}
+
+.SeasonPassHeader .SeasonPassHeaderTierBadge {
+  background-color: #ffb914;
+  box-shadow: inset 0 .2rem 0 #ffce5b, inset 0 -.25rem 0 #b3820e;
+  font-size: 1.6rem;
+  height: 3.25rem;
+  text-shadow: -2px -2px 0 #171d33, -2px -1px 0 #171d33, -2px 0 0 #171d33, -2px 1px 0 #171d33, -2px 2px 0 #171d33, -1px -2px 0 #171d33, -1px -1px 0 #171d33, -1px 0 0 #171d33, -1px 1px 0 #171d33, -1px 2px 0 #171d33, 0 -2px 0 #171d33, 0 -1px 0 #171d33, 0 0 0 #171d33, 0 1px 0 #171d33, 0 2px 0 #171d33, 1px -2px 0 #171d33, 1px -1px 0 #171d33, 1px 0 0 #171d33, 1px 1px 0 #171d33, 1px 2px 0 #171d33, 2px -2px 0 #171d33, 2px -1px 0 #171d33, 2px 0 0 #171d33, 2px 1px 0 #171d33, 2px 2px 0 #171d33;
+  width: 3.25rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderTierBadge .svg-inline--fa,
+.SeasonPassHeader .SeasonPassHeaderTierBadge.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SeasonPassHeader .SeasonPassHeaderTierBadge .svg-inline--fa path:only-of-type,
+.SeasonPassHeader .SeasonPassHeaderTierBadge.svg-inline--fa path:only-of-type {
+  stroke: #171d33;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 4px;
+  stroke-linejoin: round
+}
+
+.SeasonPassHeader .SeasonPassHeaderNextTier {
+  background-color: #171d33;
+  color: #d2d2d2;
+  font-size: 1.25rem;
+  height: 2.75rem;
+  width: 2.75rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderNextArrow {
+  color: #d2d2d2;
+  flex-shrink: 0;
+  font-size: 1.1rem
+}
+
+.SeasonPassHeader .SeasonPassHeaderBar {
+  background-color: #171d33;
+  border: 1px solid #101010;
+  flex: 1 1;
+  height: 1.9rem;
+  min-width: 0;
+  position: relative
+}
+
+.SeasonPassHeader .SeasonPassHeaderBar .SeasonPassHeaderBarFill {
+  background-color: #ffb914;
+  box-shadow: inset 0 .2rem 0 #ffce5b;
+  height: 100%
+}
+
+.SeasonPassHeader .SeasonPassHeaderBar .SeasonPassHeaderBarText {
+  align-items: center;
+  display: flex;
+  font-size: .95rem;
+  inset: 0;
+  justify-content: center;
+  position: absolute;
+  white-space: nowrap
+}
+
+.SeasonPassHeader .SeasonPassHeaderFootnotes {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .8rem;
+  font-weight: 800;
+  gap: .25rem 1rem;
+  justify-content: center
+}
+
+.SeasonPassHeader .SeasonPassHeaderFootnotes:empty {
+  display: none
+}
+
+.SeasonPassHeader .SeasonPassHeaderBoost {
+  color: #1dd06d;
+  font-weight: 800
+}
+
+.SeasonPassHeader .SeasonPassHeaderGuest {
+  color: #82b3f5
+}
+
+.SeasonPassHeader .SeasonPassHeaderHint {
+  color: #d2d2d2
+}
+
+.SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle {
+  --boxBackground: transparent;
+  --boxEdgeWidth: 0px;
+  --boxRimWidth: 0px;
+  --boxStripDepth: 0px;
+  gap: .3rem;
+  grid-column: 1/-1;
+  justify-self: flex-start
+}
+
+.SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption {
+  border-bottom: .2rem solid #d2d2d2;
+  border-left: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.05rem;
+  font-weight: 800;
+  min-width: 9rem;
+  padding: .55em 1.6em
+}
+
+@media(hover:hover) {
+  .SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption:hover {
+    background-color: #394980;
+    border-bottom-color: #b3820e
+  }
+}
+
+.SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption.pad-focused {
+  background-color: #394980;
+  border-bottom-color: #b3820e
+}
+
+@media(hover:none) {
+  .SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption:active {
+    background-color: #394980;
+    border-bottom-color: #b3820e
+  }
+}
+
+.SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption.SegmentedToggleOptionSelected {
+  background-color: #3c4b68;
+  border-bottom-color: #ffb914;
+  color: #ffb914
+}
+
+.SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption[data-pressing] {
+  background-color: #2d384e;
+  border-bottom-color: #ffb914;
+  color: #ffb914;
+  transition: none
+}
+
+@media(max-height:500px) {
+  .SeasonPassHeader {
+    padding-bottom: .5rem;
+    padding-top: .5rem;
+    row-gap: .4rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTitle {
+    font-size: 1.2rem
+  }
+
+  .SeasonPassHeader .SeasonPassClaimAllButton {
+    font-size: .95rem;
+    min-height: 2.5rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTierBadge {
+    font-size: 1.2rem;
+    height: 2.4rem;
+    width: 2.4rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderNextTier {
+    height: 2.1rem;
+    width: 2.1rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderBar {
+    height: 1.4rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderHint {
+    display: none
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption {
+    font-size: .9rem;
+    padding: .35em 1.4em
+  }
+}
+
+@media(max-width:700px) {
+  .SeasonPassHeader {
+    gap: .6rem;
+    grid-template-columns: minmax(0, 1fr);
+    padding: .75rem 1rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderProgress {
+    margin-left: 0
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTitleBlock {
+    padding-right: 3.5rem
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTitle {
+    font-size: 1.35rem
+  }
+
+  .SeasonPassHeader .SeasonPassClaimAllButton {
+    display: none
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle {
+    justify-self: stretch
+  }
+
+  .SeasonPassHeader .SeasonPassHeaderTabs.SegmentedToggle .SegmentedToggleOption {
+    flex: 1 1;
+    min-width: 0
+  }
+}
+
+.SeasonPassInfoTooltip {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  margin: 0;
+  max-width: 22rem;
+  padding: 0 0 0 1.1rem;
+  text-align: left
+}
+
+.SeasonPassTrack {
+  --seasonPassColumnWidth: 10.75rem;
+  --seasonPassRoadHeight: 3.75rem;
+  --seasonPassRailMinHeight: 10rem;
+  --seasonPassRailHeight: clamp(var(--seasonPassRailMinHeight), calc((100cqh - var(--seasonPassRoadHeight))/2), 16rem);
+  --seasonPassHyperRail: #2e80ee;
+  --seasonPassFreeRail: #28335a;
+  --seasonPassBurstMinSize: 20rem;
+  container-type: size;
+  align-items: stretch;
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 0
+}
+
+.SeasonPassTrack .SeasonPassTrackLabels {
+  background-color: var(--seasonPassFreeRail);
+  border-right: 1px solid #101010;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 13.5rem
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+  justify-content: center;
+  padding: 1.25rem 1.1rem
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelFree,
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper {
+  flex: 1 1;
+  min-height: 0
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel .SeasonPassTicket {
+  align-self: center;
+  font-size: .88rem;
+  width: 11.4em
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper {
+  background: radial-gradient(ellipse at center, #5899f1, transparent), var(--seasonPassHyperRail);
+  gap: 1.75rem;
+  overflow: hidden;
+  position: relative
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper:before {
+  animation: SeasonPassHyperBurst 72s linear infinite;
+  aspect-ratio: 1;
+  background: repeating-conic-gradient(rgba(130, 179, 245, .35) 0 7deg, transparent 7deg 18deg);
+  content: "";
+  height: max(170%, var(--seasonPassBurstMinSize));
+  left: 50%;
+  -webkit-mask: radial-gradient(circle closest-side, #000 20%, rgba(0, 0, 0, .4));
+  mask: radial-gradient(circle closest-side, #000 20%, rgba(0, 0, 0, .4));
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%)
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper:before {
+    animation: none
+  }
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper[data-off-screen]:before,
+html[data-app-covered] .WholeAppWrapper .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper:before {
+  animation-play-state: paused
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper.SeasonPassTrackLabelWithUpsell:before {
+  top: 40%
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper>* {
+  position: relative
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell {
+  align-items: stretch;
+  flex-direction: column;
+  gap: .9rem
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell .SeasonPassHyperUpsellText {
+  color: #fff;
+  font-size: .875rem;
+  max-width: none;
+  text-align: left
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell .SeasonPassHyperUpsellButton {
+  font-size: .95rem;
+  min-height: 2.75rem;
+  width: 100%
+}
+
+.SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
+  align-self: center;
+  flex-wrap: wrap;
+  justify-content: center
+}
+
+@media(pointer:coarse) {
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell {
+    gap: max(.9rem, 16px)
+  }
+}
+
+.SeasonPassTrack .SeasonPassTrackScroller {
+  background: linear-gradient(var(--seasonPassHyperRail) 50%, var(--seasonPassFreeRail) 50%);
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none
+}
+
+.SeasonPassTrack .SeasonPassTrackRow {
+  display: flex;
+  margin: auto 0;
+  padding: 0 1.5rem;
+  width: max-content
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  height: calc(var(--seasonPassRailHeight)*2 + var(--seasonPassRoadHeight));
+  width: var(--seasonPassColumnWidth)
+}
+
+.SeasonPassTrack .SeasonPassTrackSlot {
+  box-sizing: border-box;
+  display: flex
+}
+
+.SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile {
+  flex: 1 1 auto
+}
+
+.SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-free,
+.SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper {
+  flex: 1 1;
+  min-height: 0
+}
+
+.SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper {
+  padding: 1.25rem .8rem .9rem
+}
+
+.SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-free {
+  padding: .9rem .8rem 1.25rem
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad {
+  --seasonPassRoadBadgeHalf: 1.375rem;
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  height: var(--seasonPassRoadHeight);
+  justify-content: center;
+  position: relative
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadHalf {
+  background-color: #171d33;
+  height: .5rem;
+  margin-top: -.25rem;
+  position: absolute;
+  top: 50%;
+  width: 50%
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadHalf.SeasonPassTrackRoadFilled {
+  background-color: #ffb914
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadLeft {
+  left: 0
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadRight {
+  right: 0
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadProgress {
+  --seasonPassRoadProgress: calc(var(--seasonPassRoadFill)*(100% - var(--seasonPassRoadBadgeHalf)));
+  background-color: #ffb914;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: var(--seasonPassRoadProgress)
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadRight .SeasonPassTrackRoadProgress {
+  --seasonPassRoadProgress: calc(var(--seasonPassRoadBadgeHalf) + var(--seasonPassRoadFill)*(100% - var(--seasonPassRoadBadgeHalf)))
+}
+
+.SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTierNode {
+  z-index: 3
+}
+
+@media(max-height:760px) {
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellText {
+    display: none
+  }
+}
+
+@media(max-height:380px) {
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGifts {
+    display: none
+  }
+}
+
+@media(max-height:500px) {
+  .SeasonPassTrack {
+    --seasonPassColumnWidth: 8rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabels {
+    width: 10rem
+  }
+
+  .SeasonPassTrack {
+    --seasonPassRoadHeight: 2.75rem;
+    --seasonPassRailMinHeight: 7rem;
+    --seasonPassBurstMinSize: 15rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel {
+    gap: .4rem;
+    padding: .5rem .75rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper {
+    gap: 1.4rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassTicket {
+    font-size: .6rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellButtonTierGift,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftTextFull,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellText,
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellTierGift {
+    display: none
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsell .SeasonPassHyperUpsellGiftTextShort {
+    display: inline
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassHyperUpsellButton .ButtonBody {
+    white-space: normal
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper {
+    padding: .75rem .55rem .6rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-free {
+    padding: .6rem .55rem 1.2rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile .SeasonPassRewardIcon {
+    font-size: 2.25rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile .SeasonPassRewardTileName {
+    font-size: .75rem;
+    height: 2.4rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile.SeasonPassRewardTile-claimable .SeasonPassRewardTileNameText {
+    visibility: hidden
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile.SeasonPassRewardTile-claimable.SeasonPassRewardTile-superGemBonus .SeasonPassRewardTileName {
+    height: 2.4rem
+  }
+}
+
+@media(max-width:700px) {
+  .SeasonPassTrack {
+    --seasonPassColumnWidth: 7.5rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabels {
+    display: none
+  }
+}
+
+@media(max-width:700px)and (orientation:portrait) {
+  .SeasonPassTrack {
+    --seasonPassRoadHeight: 3.5rem;
+    --seasonPassBurstMinSize: calc(100vw - 2rem);
+    flex-direction: column
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabels {
+    background: linear-gradient(to right, var(--seasonPassHyperRail) 50%, var(--seasonPassFreeRail) 50%);
+    border-bottom: 1px solid #101010;
+    border-right: none;
+    display: grid;
+    grid-template-areas: "hyper . free";
+    grid-template-columns: minmax(0, 1fr) var(--seasonPassRoadHeight) minmax(0, 1fr);
+    width: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel {
+    align-items: center;
+    padding: .5rem 0
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel .SeasonPassTicket {
+    align-self: center;
+    font-size: .6rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelFree,
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper {
+    height: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper {
+    background: none;
+    border: none;
+    grid-area: hyper
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper .SeasonPassHyperUpsell {
+    display: none
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelHyper.SeasonPassTrackLabelWithUpsell:before {
+    top: 50%
+  }
+
+  .SeasonPassTrack .SeasonPassTrackLabel.SeasonPassTrackLabelFree {
+    grid-area: free;
+    margin: 0
+  }
+
+  .SeasonPassTrack .SeasonPassTrackScroller {
+    background: linear-gradient(to right, var(--seasonPassHyperRail) 50%, var(--seasonPassFreeRail) 50%);
+    display: block;
+    flex: 1 1;
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackRow {
+    flex-direction: column;
+    padding: .25rem 0 1rem;
+    width: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn {
+    display: grid;
+    grid-template-areas: "hyper road free";
+    grid-template-columns: minmax(0, 1fr) var(--seasonPassRoadHeight) minmax(0, 1fr);
+    height: 8.25rem;
+    width: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-free,
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper {
+    height: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-free {
+    grid-area: free;
+    padding: .5rem .75rem .9rem .25rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-free .SeasonPassRewardTileStateMark {
+    right: .25rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper {
+    grid-area: hyper;
+    padding: .5rem .25rem .9rem .75rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper .SeasonPassRewardTilePadlock {
+    left: -.6rem;
+    right: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile {
+    flex-direction: row;
+    gap: .5rem;
+    justify-content: flex-start;
+    padding: .5rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile .SeasonPassRewardIcon {
+    container-type: normal;
+    align-self: center;
+    background: none;
+    flex: none;
+    font-size: 2rem;
+    padding: 0
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile .SeasonPassRewardIcon .SeasonPassRewardIconPreview {
+    height: 1.8em;
+    width: 1.8em
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile .SeasonPassRewardTileName {
+    background: none;
+    border: none;
+    flex: 1 1 auto;
+    height: auto;
+    justify-content: flex-start;
+    min-width: 0;
+    padding: 0;
+    text-align: left
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile.SeasonPassRewardTile-claimable .SeasonPassRewardTileName {
+    align-items: center;
+    padding: 0
+  }
+
+  .SeasonPassTrack .SeasonPassTrackSlot .SeasonPassRewardTile.SeasonPassRewardTile-claimable.SeasonPassRewardTile-superGemBonus .SeasonPassRewardTileName {
+    height: auto;
+    padding: 0
+  }
+
+  .SeasonPassTrack .SeasonPassTrackRoad {
+    align-self: stretch;
+    grid-area: road;
+    height: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadHalf {
+    height: 50%;
+    left: 50%;
+    margin: 0 0 0 -.25rem;
+    top: auto;
+    width: .5rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadLeft {
+    top: 0
+  }
+
+  .SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadRight {
+    bottom: 0;
+    right: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadProgress {
+    bottom: auto;
+    height: var(--seasonPassRoadProgress);
+    right: 0;
+    width: auto
+  }
+}
+
+@keyframes SeasonPassHyperBurst {
+  0% {
+    transform: translate(-50%, -50%)
+  }
+
+  to {
+    transform: translate(-50%, -50%) rotate(1turn)
+  }
+}
+
+@keyframes rainbowShimmer {
+  0% {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(88.88889%)
+  }
+}
+
+@keyframes rainbowShimmerPosition {
+  to {
+    background-position: -200% 0
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0
+  }
+
+  to {
+    opacity: 1
+  }
+}
+
+@keyframes fadeInScaleUp {
+  0% {
+    opacity: 0;
+    transform: scale(.6)
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes fadeInScaleUpNoOversize {
+  0% {
+    opacity: 0;
+    transform: scale(.8)
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1)
+  }
+}
+
+@keyframes shake {
+  0% {
+    rotate: 3deg
+  }
+
+  5% {
+    rotate: -2deg
+  }
+
+  10% {
+    rotate: 2deg
+  }
+
+  15% {
+    rotate: -3deg
+  }
+
+  20% {
+    rotate: 0deg
+  }
+}
+
+@keyframes loadingShimmer {
+  0% {
+    transform: translateX(-66.6666666667%)
+  }
+
+  to {
+    transform: none
+  }
+}
+
+@keyframes topRightStackIn {
+  0% {
+    opacity: 0;
+    transform: translateX(1.5rem)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0)
+  }
+}
+
+.SeasonPassTrack {
+  --seasonPassFinalColumnWidth: calc(var(--seasonPassColumnWidth)*1.35 + 1.5rem)
+}
+
+.SeasonPassTrack .SeasonPassTrackScroller {
+  scroll-padding-right: var(--seasonPassFinalColumnWidth)
+}
+
+@media(max-width:700px)and (orientation:portrait) {
+  .SeasonPassTrack .SeasonPassTrackScroller {
+    scroll-padding-bottom: 11rem;
+    scroll-padding-right: 0
+  }
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal {
+  pointer-events: none;
+  position: sticky;
+  right: 0;
+  width: var(--seasonPassFinalColumnWidth);
+  z-index: 4
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile,
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTierNode {
+  pointer-events: auto
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal:before {
+  background: linear-gradient(var(--seasonPassHyperRail) 50%, var(--seasonPassFreeRail) 50%);
+  content: "";
+  inset: 0;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 1.5rem);
+  mask: linear-gradient(90deg, transparent, #000 1.5rem);
+  pointer-events: none;
+  position: absolute;
+  z-index: -1
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackSlot {
+  isolation: isolate;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  position: relative
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackSlot:before {
+  aspect-ratio: 1;
+  background: repeating-conic-gradient(rgba(255, 206, 91, .3) 0 9deg, transparent 9deg 22deg);
+  content: "";
+  left: 50%;
+  -webkit-mask: radial-gradient(circle closest-side, #000 25%, transparent);
+  mask: radial-gradient(circle closest-side, #000 25%, transparent);
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 110%;
+  z-index: -1
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large {
+  --tileFrame: inset 0 0.4rem 0 hsla(0, 0%, 96%, .1);
+  --boxEdgeColour: #ffce5b
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large:not(.SeasonPassRewardTile-claimable, .SeasonPassRewardTile-needsHyper) {
+  --tileRing: 0 0 0 3px #ffb914, 0 0 0 5px #101010, 0 0 2rem 0.5rem rgba(255, 185, 20, .4)
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked {
+  --boxArt: linear-gradient(165deg, #3c4b68, #171d33);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked .SeasonPassRewardTileName {
+  color: #fff
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-hyper {
+  --boxArt: linear-gradient(165deg, #6b62e1, #312998 55%, #171d33);
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardIcon {
+  background: radial-gradient(circle closest-side, #b3820e, transparent);
+  font-size: 4rem
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardIcon>* {
+  filter: none
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackRoadRight {
+  display: none
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackRoad {
+  --seasonPassRoadBadgeHalf: 1.7rem
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTierNode.SeasonPassTierNodeLarge {
+  --tier-node-size: 3.4rem;
+  --tier-node-font-size: 1.5rem;
+  --tier-node-ring: 0 0 0 3px #ffb914, 0 0 0 5px #101010;
+  box-shadow: var(--tier-node-ring)
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTierNode.SeasonPassTierNodeLarge.SeasonPassTierNodeReached {
+  box-shadow: var(--tier-node-ring), inset 0 .2rem 0 #ffce5b, inset 0 -.25rem 0 #b3820e
+}
+
+.SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackFinalRibbon {
+  align-self: stretch;
+  background-color: #ffb914;
+  border-bottom: 1px solid #101010;
+  box-shadow: inset 0 -.2rem 0 #b3820e;
+  box-sizing: border-box;
+  color: #171d33;
+  flex: none;
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .08em;
+  order: -1;
+  overflow: hidden;
+  padding: .3rem 1.6rem;
+  pointer-events: none;
+  text-align: center;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap
+}
+
+@media(max-height:500px) {
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackSlot {
+    padding-left: 1.2rem;
+    padding-right: 1.2rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardIcon {
+    font-size: 2.5rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackRoad {
+    --seasonPassRoadBadgeHalf: 1.25rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTierNode.SeasonPassTierNodeLarge {
+    --tier-node-size: 2.5rem;
+    --tier-node-font-size: 1.1rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackFinalRibbon {
+    font-size: .6rem;
+    letter-spacing: .04em;
+    padding-left: 1.1rem;
+    padding-right: 1.1rem
+  }
+}
+
+@media(max-width:700px)and (orientation:portrait) {
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal {
+    bottom: 0;
+    height: 11rem;
+    right: auto;
+    width: auto
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal:before {
+    background: linear-gradient(to right, var(--seasonPassFreeRail) 50%, var(--seasonPassHyperRail) 50%);
+    -webkit-mask: linear-gradient(transparent, #000 1.5rem);
+    mask: linear-gradient(transparent, #000 1.5rem)
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackSlot:before {
+    width: 100%
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackSlot.SeasonPassTrackSlot-free {
+    padding: .5rem .25rem .9rem .75rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackSlot.SeasonPassTrackSlot-hyper {
+    padding: .5rem .75rem .9rem .25rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large {
+    align-content: flex-start;
+    flex-wrap: wrap
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardIcon {
+    font-size: 2.5rem
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileName {
+    flex: 1 1
+  }
+
+  .SeasonPassTrack .SeasonPassTrackColumn.SeasonPassTrackColumnFinal .SeasonPassTrackFinalRibbon {
+    flex-basis: calc(100% + 1rem);
+    font-size: .65rem;
+    margin: -.5rem -.5rem 0
+  }
+}
+
+.SeasonPassTrack.SeasonPassTrackHyperLocked {
+  --seasonPassHyperRail: #1f447c
+}
+
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackColumn.SeasonPassTrackColumnFinal:before,
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackScroller {
+  background: repeating-linear-gradient(-45deg, rgba(23, 29, 51, .35) 0 1.1rem, transparent 1.1rem 2.2rem) top/100% 50% no-repeat, linear-gradient(var(--seasonPassHyperRail) 50%, var(--seasonPassFreeRail) 50%)
+}
+
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackLabelHyper {
+  background: radial-gradient(ellipse at center, #2973d6, transparent), var(--seasonPassHyperRail)
+}
+
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackLabelHyper:before {
+  background: repeating-conic-gradient(rgba(130, 179, 245, .12) 0 7deg, transparent 7deg 18deg)
+}
+
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackLabelHyper .SeasonPassTicketBody,
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackLabelHyper .SeasonPassTicketStub {
+  filter: saturate(.55) brightness(.8)
+}
+
+.SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTicketLock {
+  align-items: center;
+  background-color: #ffb914;
+  border: 1px solid #101010;
+  box-shadow: inset 0 -.25em 0 #b3820e;
+  color: #171d33;
+  display: flex;
+  font-size: 1em;
+  height: 2.3em;
+  justify-content: center;
+  position: absolute;
+  right: -.7em;
+  rotate: calc(var(--ticketTilt)*-1);
+  top: -.7em;
+  width: 2.3em
+}
+
+@media(max-width:700px)and (orientation:portrait) {
+
+  .SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackColumn.SeasonPassTrackColumnFinal:before,
+  .SeasonPassTrack.SeasonPassTrackHyperLocked .SeasonPassTrackScroller {
+    background: repeating-linear-gradient(-45deg, rgba(23, 29, 51, .35) 0 1.1rem, transparent 1.1rem 2.2rem) 100%/50% 100% no-repeat, linear-gradient(to right, var(--seasonPassFreeRail) 50%, var(--seasonPassHyperRail) 50%)
+  }
+}
+
+.SeasonPassTrack .SeasonPassTrackRow .SeasonPassTrackUnlockAll {
+  align-items: center;
+  display: flex;
+  flex: none;
+  padding-left: 1rem
+}
+
+.SeasonPassTrack .SeasonPassTrackRow .SeasonPassTrackUnlockAll .SeasonPassTrackUnlockAllLabel {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  white-space: nowrap
+}
+
+@media(max-width:700px)and (orientation:portrait) {
+  .SeasonPassTrack .SeasonPassTrackRow .SeasonPassTrackUnlockAll {
+    justify-content: center;
+    padding: 1rem 0 0
+  }
+}

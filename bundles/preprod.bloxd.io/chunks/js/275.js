@@ -1,270 +1,374 @@
 export const id = 275;
-export const ids = [272, 275];
+export const ids = [275];
 export const modules = {
-  53017: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      GameAchievementsPanel: () => LT,
-      default: () => eT
+  41209: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => zp
     });
-    NT(40036);
-    var dT = NT(78),
-      yT = NT(1318),
-      rT = NT.n(yT),
-      xT = NT(1290),
-      YT = NT(40043),
-      GT = NT(42268),
-      oT = NT(1414),
-      VT = NT(42263),
-      hT = NT(1501),
-      mT = NT(1828),
-      WT = NT(1763),
-      BT = NT(42285),
-      FT = NT(42333),
-      RT = (NT(42354), NT(4260)),
-      ST = NT(40041),
-      AT = NT(42315),
-      DT = NT(42323),
-      MT = NT(42341),
-      uT = NT(40056),
-      fT = NT(1513);
+    var Zp = gp(64),
+      Tp = gp(5545);
 
-    function kT(TT) {
-      let {
-        view: wT,
-        className: NT
-      } = TT;
-      const {
-        t: dT
-      } = (0, oT.G)(), yT = (0, uT.q)(dT, wT);
-      return null !== yT && (0, fT.jsx)("span", {
-        className: rT()("AchievementProgressNote", NT),
-        title: dT("achievements:progressLimitDetail"),
-        children: yT
-      })
-    }
-    var XT = NT(42303);
-
-    function UT(TT) {
-      let {
-        view: wT,
-        context: NT
-      } = TT;
-      const {
-        t: dT,
-        selectedLanguage: yT
-      } = (0, oT.G)(), xT = null === wT.unlockedAt, YT = (0, uT.i)(dT, wT), GT = xT || wT.toClaim ? (0, uT.N)(dT, yT.code, wT.xp) : null, VT = NT.rarities.get(wT.key), mT = (0, DT.l)(dT, yT.code, wT, Date.now()), BT = null === NT.claims && wT.scope !== RT.cb ? dT("achievements:claimIn", {
-        game: (0, uT.u)(dT, wT.scope)
-      }) : dT("achievements:toClaimTag");
-      return (0, fT.jsxs)(hT.d, {
-        level: 2,
-        surface: xT ? "panel" : "card",
-        className: rT()("AchievementRow", (0, AT.h)(wT.difficulty), {
-          Locked: xT
-        }),
-        children: [(0, fT.jsx)(ST.d, {
-          className: "AchievementRowIcon",
-          scope: wT.scope,
-          id: wT.id,
-          locked: xT,
-          hidden: wT.hidden
-        }), (0, fT.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, fT.jsxs)("div", {
-            className: "AchievementRowHeading",
-            children: [(0, fT.jsxs)("span", {
-              className: "AchievementRowTitle",
-              children: [(0, uT.B)(dT, wT), wT.tier && (0, fT.jsx)("span", {
-                className: "AchievementRowTier",
-                title: (0, uT.y)(dT, wT.tier),
-                children: `${(0,XT.w)(wT.tier.index)}/${(0,XT.w)(wT.tier.count)}`
-              })]
-            }), null !== GT && (0, fT.jsx)("span", {
-              className: "AchievementRowXp",
-              children: GT
-            }), (0, fT.jsx)(AT.e, {
-              difficulty: wT.difficulty
-            })]
-          }), YT && (0, fT.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: YT
-          }), (0, fT.jsx)(kT, {
-            view: wT
-          }), (0, fT.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [wT.progress && (0, fT.jsx)(FT.e, {
-              value: wT.progress.value,
-              target: wT.progress.target
-            }), !xT && (0, fT.jsx)("span", {
-              children: dT("achievements:unlockedOn", {
-                date: (0, uT.c)(yT.code, wT.unlockedAt)
-              })
-            }), wT.toClaim && (0, fT.jsx)("span", {
-              className: "AchievementRowToClaim",
-              children: BT
-            }), null !== mT && (0, fT.jsx)("span", {
-              children: mT
-            }), VT && (0, fT.jsx)(MT.e, {
-              rarity: VT
-            }), null !== wT.companion && (0, fT.jsxs)("span", {
-              className: "AchievementRowCompanion",
-              children: [(0, fT.jsx)(WT.d, {
-                name: "user-group"
-              }), dT("achievements:earnedWith", {
-                name: wT.companion
-              })]
-            })]
-          })]
-        })]
-      })
-    }
-
-    function lT(TT) {
-      let {
-        secrets: wT
-      } = TT;
-      const {
-        t: NT,
-        selectedLanguage: dT
-      } = (0, oT.G)();
-      return (0, fT.jsxs)(hT.d, {
-        level: 2,
-        surface: "panel",
-        className: "AchievementRow Locked AchievementSecretsRow",
-        children: [(0, fT.jsx)(ST.d, {
-          className: "AchievementRowIcon",
-          scope: wT[0].scope,
-          id: wT[0].id,
-          locked: !0,
-          hidden: !0
-        }), (0, fT.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, fT.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: 1 === wT.length ? NT("achievements:secretCountOne") : NT("achievements:secretCountMany", {
-              count: wT.length.toLocaleString(dT.code)
-            })
-          }), (0, XT.j)(wT).map((TT => {
-            let [wT, yT] = TT;
-            return (0, fT.jsx)("span", {
-              className: "AchievementRowDescription",
-              children: 1 === yT ? NT("achievements:secretHint", {
-                hint: wT
-              }) : NT("achievements:secretHintShared", {
-                hint: wT,
-                count: yT.toLocaleString(dT.code)
-              })
-            }, wT)
-          }))]
-        })]
-      })
-    }
-    var bT = NT(40071);
-    const gT = 6;
-
-    function eT(TT) {
-      var wT;
-      let {
-        gameNameWithVariation: NT,
-        inEventPanel: dT
-      } = TT;
-      const yT = function(TT) {
-          var wT;
-          return null !== (wT = YT.f.getAchievementSetsForGame((0, xT.e)(TT, !0))[0]) && void 0 !== wT ? wT : null
-        }(NT),
-        rT = (0, bT.f)(yT && {
-          achScope: yT.scope
-        }),
-        oT = "loaded" === rT.status ? rT.response : null;
-      return yT && null !== (null === oT || void 0 === oT ? void 0 : oT.achView) && (0, GT.j)(null !== (wT = null === oT || void 0 === oT ? void 0 : oT.achReleasedScopes) && void 0 !== wT ? wT : GT.d.releasedSets, yT.scope) ? (0, fT.jsx)(LT, {
-        set: yT,
-        response: oT,
-        inEventPanel: dT
-      }) : null
-    }
-
-    function LT(TT) {
-      let {
-        set: wT,
-        response: NT,
-        inEventPanel: yT
-      } = TT;
-      const {
-        t: xT,
-        selectedLanguage: YT
-      } = (0, oT.G)(), [RT, ST] = (0, dT.useState)(!1), AT = (0, dT.useMemo)((() => function(TT) {
-        var wT, NT, dT, yT, rT, xT, YT, oT;
-        return (0, VT.c)({
-          hasRecord: null !== TT,
-          releasedScopes: null !== (wT = null === TT || void 0 === TT ? void 0 : TT.achReleasedScopes) && void 0 !== wT ? wT : GT.d.releasedSets,
-          scopes: [],
-          rewardScopes: [],
-          unlocks: null !== (NT = null === TT || void 0 === TT || null === (dT = TT.achOwnSet) || void 0 === dT ? void 0 : dT.achUnlocks) && void 0 !== NT ? NT : {},
-          claims: null !== (yT = null === TT || void 0 === TT || null === (rT = TT.achOwnSet) || void 0 === rT ? void 0 : rT.achClaims) && void 0 !== yT ? yT : {},
-          counters: null !== (xT = null === TT || void 0 === TT || null === (YT = TT.achOwnSet) || void 0 === YT ? void 0 : YT.achCounters) && void 0 !== xT ? xT : {},
-          showcase: null !== (oT = null === TT || void 0 === TT ? void 0 : TT.achView.achShowcase) && void 0 !== oT ? oT : [],
-          creatorGames: [],
-          creatorSet: null,
-          companions: {}
-        })
-      }(NT)), [NT]), DT = (0, XT.n)(AT, wT), MT = DT.filter((TT => !TT.hidden)), uT = DT.filter((TT => TT.hidden)), kT = (0, XT.v)(AT, wT), bT = {
-        claims: null,
-        saveShowcase: null,
-        rarities: (0, BT.b)(),
-        friends: null
-      }, eT = MT.length > gT || uT.length > 0;
-      return 0 === DT.length ? null : (0, fT.jsx)("section", {
-        className: rT()("GameAchievementsPanel", {
-          InEventPanel: yT
-        }),
-        children: (0, fT.jsxs)(hT.d, {
-          level: 3,
-          size: "medium",
-          surface: "panel",
-          className: "GameAchievementsPanelCard",
-          children: [(0, fT.jsxs)("div", {
-            className: "GameAchievementsPanelHeader",
-            children: [(0, fT.jsxs)("h2", {
-              className: "GameAchievementsPanelTitle",
-              children: [(0, fT.jsx)(WT.d, {
-                name: "trophy"
-              }), xT("achievements:tab")]
-            }), null !== NT && kT.total > 0 && (0, fT.jsx)(FT.e, {
-              value: kT.unlocked,
-              target: kT.total,
-              compact: !0
-            }), null === NT && kT.total > 0 && (0, fT.jsx)("span", {
-              className: "GameAchievementsPanelCount",
-              children: xT("achievements:gameToEarn", {
-                count: kT.total.toLocaleString(YT.code)
-              })
-            })]
-          }), (0, fT.jsxs)("div", {
-            className: "GameAchievementsPanelList",
-            children: [(RT ? MT : MT.slice(0, gT)).map((TT => (0, fT.jsx)(UT, {
-              view: TT,
-              context: bT
-            }, TT.key))), RT && uT.length > 0 && (0, fT.jsx)(lT, {
-              secrets: uT
-            })]
-          }), eT && (0, fT.jsx)(mT.W, {
-            className: "GameAchievementsPanelMore SmallTextLight",
-            onClick: () => {
-              ST(!RT)
-            },
-            children: RT ? xT("achievements:showLess") : xT("achievements:showAll", {
-              count: DT.length.toLocaleString(YT.code)
-            })
-          })]
-        })
-      })
+    function zp(pp, op, gp) {
+      const zp = (0, Zp.useRef)(null),
+        {
+          width: Op,
+          height: Dp
+        } = (0, Tp.c)(pp);
+      (0, Zp.useEffect)((() => {
+        const gp = op(pp.current);
+        return zp.current = gp, () => {
+          gp.close(), zp.current = null
+        }
+      }), [pp, op]), (0, Zp.useEffect)((() => {
+        Op <= 0 || Dp <= 0 || zp.current.resize(Op, Dp)
+      }), [Op, Dp]), (0, Zp.useEffect)((() => {
+        zp.current.show(gp)
+      }), [gp])
     }
   },
-  37467: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => dT
+  41184: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => bp,
+      e: () => lp,
+      i: () => ap
     });
-    const dT = 10
+    var Zp = gp(41198),
+      Tp = gp(41189);
+
+    function zp(pp, op) {
+      let [gp, Zp, Tp] = pp;
+      return [0, .5, 1].map((pp => ({
+        timeFraction: pp,
+        rotation: {
+          oO: "catmull-rom-spline",
+          point: [gp, Zp, Tp + (.5 === pp ? op : 0)]
+        }
+      })))
+    }
+
+    function Op(pp, op, gp) {
+      return {
+        ez: 3200,
+        loop: !0,
+        Kz: {
+          Root: {
+            timeline: [0, .5, 1].map((pp => ({
+              timeFraction: pp,
+              position: {
+                oO: "catmull-rom-spline",
+                point: [0, .5 === pp ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((pp => ({
+              timeFraction: pp,
+              rotation: {
+                oO: "catmull-rom-spline",
+                point: [0, .25 === pp ? .12 : .75 === pp ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: zp(pp, gp)
+          },
+          ArmRightMesh: {
+            timeline: zp(op, -gp)
+          }
+        }
+      }
+    }
+    const Dp = Op([0, 0, 0], [0, 0, 0], .07),
+      ap = (0, Tp.d)((0, Zp.h)(Dp), "mobIdle"),
+      Bp = Op([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Ip = Op([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      lp = (0, Tp.d)((0, Zp.h)(Bp), "gunReady"),
+      bp = (0, Tp.d)((0, Zp.h)(Ip), "gunAimed")
+  },
+  38399: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => zp
+    });
+    const Zp = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      Tp = {
+        ...Zp,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      zp = {
+        player: Zp,
+        store: Tp,
+        showcase: {
+          ...Tp,
+          target: [0, 1.9, 0]
+        }
+      }
+  },
+  41189: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp,
+      h: () => zp
+    });
+    const Zp = new WeakMap;
+
+    function Tp(pp, op) {
+      return Zp.set(pp, op), pp
+    }
+
+    function zp(pp) {
+      var op;
+      return null !== (op = Zp.get(pp)) && void 0 !== op ? op : null
+    }
+  },
+  38390: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      f: () => Bp
+    });
+    var Zp = gp(2073),
+      Tp = gp(38399);
+
+    function zp(pp) {
+      var op;
+      return {
+        ...Tp.c.store,
+        yaw: Tp.c.store.yaw + (null !== (op = Zp.d[pp].previewYaw) && void 0 !== op ? op : 0)
+      }
+    }
+
+    function Op(pp, op) {
+      pp instanceof Promise ? pp.then(op).catch((pp => {
+        console.error("Couldn't open the preview", pp)
+      })) : op(pp)
+    }
+    class Dp {
+      constructor(pp) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Op(pp, (pp => {
+          this.closed ? pp.close() : (this.opened = pp, null !== this.size && pp.resize(this.size.width, this.size.height), null !== this.view && pp.show(this.view))
+        }))
+      }
+      show(pp) {
+        var op;
+        this.view = pp, null === (op = this.opened) || void 0 === op || op.show(pp)
+      }
+      resize(pp, op) {
+        var gp;
+        this.size = {
+          width: pp,
+          height: op
+        }, null === (gp = this.opened) || void 0 === gp || gp.resize(pp, op)
+      }
+      close() {
+        var pp;
+        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+      }
+    }
+    class ap {
+      constructor(pp) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(pp).then((pp => pp.ready)), Op(pp, (pp => {
+          if (this.closed) pp.close();
+          else {
+            this.opened = pp, null !== this.size && pp.resize(...this.size);
+            for (const [op, gp] of this.cosmetics) pp.setCosmetic(op, gp);
+            null !== this.armour && pp.setArmour(this.armour), this.still && pp.setStill(!0), this.parked && pp.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var pp, op;
+        return null !== (pp = null === (op = this.opened) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
+      }
+      setCosmetic(pp, op) {
+        var gp;
+        this.cosmetics.set(pp, op), null === (gp = this.opened) || void 0 === gp || gp.setCosmetic(pp, op)
+      }
+      setNametag(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.setNametag(pp)
+      }
+      playEmote(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.playEmote(pp)
+      }
+      setArmour(pp) {
+        var op;
+        this.armour = pp, null === (op = this.opened) || void 0 === op || op.setArmour(pp)
+      }
+      setParked(pp) {
+        var op;
+        this.parked = pp, null === (op = this.opened) || void 0 === op || op.setParked(pp)
+      }
+      setStill(pp) {
+        var op;
+        this.still = pp, null === (op = this.opened) || void 0 === op || op.setStill(pp)
+      }
+      setOrbit(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.setOrbit(pp)
+      }
+      resetCamera() {
+        var pp;
+        null === (pp = this.opened) || void 0 === pp || pp.resetCamera()
+      }
+      setZoom(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.setZoom(pp)
+      }
+      async untilDrawn(pp) {
+        var op;
+        await this.ready, await (null === (op = this.opened) || void 0 === op ? void 0 : op.untilDrawn(pp))
+      }
+      resize() {
+        for (var pp, op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
+        this.size = gp, null === (pp = this.opened) || void 0 === pp || pp.resize(...gp)
+      }
+      close() {
+        var pp;
+        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+      }
+    }
+    const Bp = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(pp) {
+        this.host = pp
+      }
+      setDefaultHost(pp) {
+        this.makeDefault = pp
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(pp) {
+        return new Dp(this.current().openMob(pp))
+      }
+      openPet(pp) {
+        return new Dp(this.current().openPet(pp))
+      }
+      openMobLineup(pp) {
+        return new Dp(this.current().openMobLineup(pp))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(pp, op) {
+        return new ap(this.current().openCharacter(pp, op))
+      }
+    }
+  },
+  38382: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp.d,
+      f: () => Op,
+      j: () => Zp.f
+    });
+    var Zp = gp(38390);
+    class Tp {
+      constructor(pp) {
+        this.load = pp, this.loaded = null, this.loading = null
+      }
+      run(pp) {
+        return null !== this.loaded ? pp(this.loaded) : (this.loading ??= this.load().then((pp => (this.loaded = pp, pp)), (pp => {
+          throw this.loading = null, pp
+        })), this.loading.then(pp))
+      }
+    }
+    class zp {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(130), gp.e(308), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(298)]).then((() => gp(43549))))), this.characterScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(199), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(308), gp.e(125), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(206)]).then((() => gp(44543)))))
+      }
+      openMob(pp) {
+        return this.mobScene.run((op => op.openMobPreview(pp)))
+      }
+      openPet(pp) {
+        return this.mobScene.run((op => op.openPetPreview(pp)))
+      }
+      openMobLineup(pp) {
+        return this.mobScene.run((op => op.openMobLineupPreview(pp)))
+      }
+      openCharacter(pp, op) {
+        return this.characterScene.run((gp => gp.openCharacterPreview(pp, op)))
+      }
+    }
+
+    function Op(pp) {
+      return Zp.f.openMobLineup(pp)
+    }
+    Zp.f.setDefaultHost((() => new zp))
+  },
+  67830: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      FrontlineMvpLineup: () => Ip
+    });
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(38382),
+      Dp = gp(41184),
+      ap = gp(41209),
+      Bp = gp(1620);
+    const Ip = (0, Zp.memo)((function(pp) {
+      let {
+        players: op,
+        className: gp
+      } = pp;
+      const Tp = (0, Zp.useRef)(null),
+        Ip = (0, Zp.useMemo)((() => op.map((pp => {
+          let {
+            cosmetics: op,
+            size: gp,
+            heldGun: Zp
+          } = pp;
+          return {
+            cosmetics: op,
+            size: gp,
+            Fy: Zp.name,
+            animation: Zp.aimed ? Dp.c : Dp.e
+          }
+        }))), [op]),
+        lp = function(pp) {
+          const [op, gp] = (0, Zp.useState)([]);
+          return (0, Zp.useEffect)((() => {
+            gp(pp.map((() => !1)));
+            const op = pp.map(((pp, op) => {
+              let {
+                showAfterMs: Zp
+              } = pp;
+              return window.setTimeout((() => {
+                gp((pp => pp.map(((pp, gp) => pp || gp === op))))
+              }), Zp)
+            }));
+            return () => {
+              for (const pp of op) window.clearTimeout(pp)
+            }
+          }), [pp]), op
+        }(op),
+        bp = (0, Zp.useMemo)((() => ({
+          figures: Ip,
+          shown: lp
+        })), [Ip, lp]);
+      return (0, ap.e)(Tp, Op.f, bp), (0, Bp.jsx)("div", {
+        className: zp()("MobPreview", gp),
+        ref: Tp
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

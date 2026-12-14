@@ -1,25 +1,25 @@
 export const id = 68;
 export const ids = [68];
 export const modules = {
-  7094: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      MAX_LINES: () => YT,
-      MAX_SETTLE_MS: () => xT,
-      SETTLE_MS: () => rT,
-      ScrollDebugLog: () => MT,
-      changeText: () => RT,
-      elementText: () => AT,
-      fullStateText: () => FT,
-      startScrollDebug: () => uT,
-      touchedText: () => DT
+  7259: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      MAX_LINES: () => Dp,
+      MAX_SETTLE_MS: () => Op,
+      SETTLE_MS: () => zp,
+      ScrollDebugLog: () => Vp,
+      changeText: () => ip,
+      elementText: () => rp,
+      fullStateText: () => Cp,
+      startScrollDebug: () => vp,
+      touchedText: () => dp
     });
-    var dT = NT(26),
-      yT = NT(1608);
-    const rT = 300,
-      xT = 2e3,
-      YT = 40,
-      GT = 2,
-      oT = {
+    var Zp = gp(18),
+      Tp = gp(1735);
+    const zp = 300,
+      Op = 2e3,
+      Dp = 40,
+      ap = 2,
+      Bp = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,142 +31,142 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      VT = Object.keys(oT),
-      hT = new Set(["scrollHeight", "innerHeight"]);
+      Ip = Object.keys(Bp),
+      lp = new Set(["scrollHeight", "innerHeight"]);
 
-    function mT(TT, wT) {
-      const NT = 10 ** wT;
-      return Math.round(TT * NT) / NT
+    function bp(pp, op) {
+      const gp = 10 ** op;
+      return Math.round(pp * gp) / gp
     }
 
-    function WT() {
-      const TT = window.visualViewport;
+    function jp() {
+      const pp = window.visualViewport;
       return {
-        vvOffsetTop: mT(TT.offsetTop, 1),
-        vvOffsetLeft: mT(TT.offsetLeft, 1),
-        vvPageTop: mT(TT.pageTop, 1),
-        vvPageLeft: mT(TT.pageLeft, 1),
-        vvHeight: mT(TT.height, 1),
-        vvScale: mT(TT.scale, 3),
-        scrollX: mT(window.scrollX, 1),
-        scrollY: mT(window.scrollY, 1),
+        vvOffsetTop: bp(pp.offsetTop, 1),
+        vvOffsetLeft: bp(pp.offsetLeft, 1),
+        vvPageTop: bp(pp.pageTop, 1),
+        vvPageLeft: bp(pp.pageLeft, 1),
+        vvHeight: bp(pp.height, 1),
+        vvScale: bp(pp.scale, 3),
+        scrollX: bp(window.scrollX, 1),
+        scrollY: bp(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function BT(TT, wT) {
-      return `${oT[TT]} ${wT}`
+    function qp(pp, op) {
+      return `${Bp[pp]} ${op}`
     }
 
-    function FT(TT) {
-      return VT.map((wT => BT(wT, String(TT[wT])))).join(", ")
+    function Cp(pp) {
+      return Ip.map((op => qp(op, String(pp[op])))).join(", ")
     }
 
-    function RT(TT, wT, NT, dT) {
-      return VT.flatMap((yT => {
-        const rT = TT[yT] !== wT[yT],
-          xT = NT[yT] < Math.min(TT[yT], wT[yT]) || dT[yT] > Math.max(TT[yT], wT[yT]);
-        if (!rT && !xT && !hT.has(yT)) return [];
-        return [BT(yT, `${rT?`${TT[yT]} -> ${wT[yT]}`:String(wT[yT])}${xT?` (via ${NT[yT]}..${dT[yT]})`:""}`)]
+    function ip(pp, op, gp, Zp) {
+      return Ip.flatMap((Tp => {
+        const zp = pp[Tp] !== op[Tp],
+          Op = gp[Tp] < Math.min(pp[Tp], op[Tp]) || Zp[Tp] > Math.max(pp[Tp], op[Tp]);
+        if (!zp && !Op && !lp.has(Tp)) return [];
+        return [qp(Tp, `${zp?`${pp[Tp]} -> ${op[Tp]}`:String(op[Tp])}${Op?` (via ${gp[Tp]}..${Zp[Tp]})`:""}`)]
       })).join(", ")
     }
 
-    function ST(TT, wT, NT) {
-      return Object.fromEntries(VT.map((dT => [dT, NT(TT[dT], wT[dT])])))
+    function Up(pp, op, gp) {
+      return Object.fromEntries(Ip.map((Zp => [Zp, gp(pp[Zp], op[Zp])])))
     }
 
-    function AT(TT) {
-      var wT;
-      const NT = (null !== (wT = TT.getAttribute("class")) && void 0 !== wT ? wT : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${TT.tagName.toLowerCase()}${NT?`.${NT}`:""}`
+    function rp(pp) {
+      var op;
+      const gp = (null !== (op = pp.getAttribute("class")) && void 0 !== op ? op : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${pp.tagName.toLowerCase()}${gp?`.${gp}`:""}`
     }
 
-    function DT(TT, wT) {
-      const NT = [];
-      for (let dT = TT.parentElement; null !== dT && NT.length < GT; dT = dT.parentElement) {
-        const TT = wT(dT);
-        "auto" !== TT && NT.push(`${TT} on ${AT(dT)}`)
+    function dp(pp, op) {
+      const gp = [];
+      for (let Zp = pp.parentElement; null !== Zp && gp.length < ap; Zp = Zp.parentElement) {
+        const pp = op(Zp);
+        "auto" !== pp && gp.push(`${pp} on ${rp(Zp)}`)
       }
-      return `${AT(TT)} touch-action ${wT(TT)}${NT.length>0?` (${NT.join(", ")})`:""}`
+      return `${rp(pp)} touch-action ${op(pp)}${gp.length>0?` (${gp.join(", ")})`:""}`
     }
-    class MT {
-      constructor(TT) {
-        this.deps = TT, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
-          const TT = this.deps.now(),
-            wT = TT - this.lastEventMs;
-          if (wT < rT && TT - this.burstStartMs < xT) return void(this.timer = setTimeout(this.settle, rT - wT));
+    class Vp {
+      constructor(pp) {
+        this.deps = pp, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
+          const pp = this.deps.now(),
+            op = pp - this.lastEventMs;
+          if (op < zp && pp - this.burstStartMs < Op) return void(this.timer = setTimeout(this.settle, zp - op));
           this.timer = null;
-          const NT = this.deps.read(),
+          const gp = this.deps.read(),
             {
-              last: dT,
-              innerScrolled: yT,
-              burstTouch: GT
+              last: Zp,
+              innerScrolled: Tp,
+              burstTouch: ap
             } = this,
-            oT = ST(this.low, NT, Math.min),
-            hT = ST(this.high, NT, Math.max);
-          if (this.last = NT, this.low = NT, this.high = NT, this.innerScrolled = null, WT = oT, BT = hT, VT.every((TT => WT[TT] === BT[TT])) || !this.burstInGame || !this.deps.inGame()) return;
-          var WT, BT;
-          if (this.lines === YT) return this.capped = !0, void this.deps.log(`further changes unlogged: ${YT} lines logged`);
+            Bp = Up(this.low, gp, Math.min),
+            lp = Up(this.high, gp, Math.max);
+          if (this.last = gp, this.low = gp, this.high = gp, this.innerScrolled = null, jp = Bp, qp = lp, Ip.every((pp => jp[pp] === qp[pp])) || !this.burstInGame || !this.deps.inGame()) return;
+          var jp, qp;
+          if (this.lines === Dp) return this.capped = !0, void this.deps.log(`further changes unlogged: ${Dp} lines logged`);
           this.lines++;
-          const FT = null === GT ? "no touch yet" : `touch on ${GT.text}, ${Math.round(this.burstStartMs-GT.atMs)} ms before`,
-            DT = null === yT ? "" : `; inner scroll ${AT(yT)} scrollTop ${mT(yT.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(TT-this.burstStartMs)} ms; ${FT}${DT}: ${RT(dT,NT,oT,hT)}`)
-        }, this.last = TT.read(), this.low = this.last, this.high = this.last, TT.log(`start: ${FT(this.last)}`)
+          const Cp = null === ap ? "no touch yet" : `touch on ${ap.text}, ${Math.round(this.burstStartMs-ap.atMs)} ms before`,
+            dp = null === Tp ? "" : `; inner scroll ${rp(Tp)} scrollTop ${bp(Tp.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(pp-this.burstStartMs)} ms; ${Cp}${dp}: ${ip(Zp,gp,Bp,lp)}`)
+        }, this.last = pp.read(), this.low = this.last, this.high = this.last, pp.log(`start: ${Cp(this.last)}`)
       }
       moved() {
-        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const wT = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== TT && (null === wT || !TT.contains(wT.target))) return;
-        const NT = this.deps.now();
-        this.lastEventMs = NT, null === this.timer && (this.burstStartMs = NT, this.burstInGame = this.deps.inGame(), this.burstTouch = wT, this.timer = setTimeout(this.settle, rT));
-        const dT = this.deps.read();
-        this.low = ST(this.low, dT, Math.min), this.high = ST(this.high, dT, Math.max), this.innerScrolled = null !== TT && void 0 !== TT ? TT : this.innerScrolled
+        const op = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== pp && (null === op || !pp.contains(op.target))) return;
+        const gp = this.deps.now();
+        this.lastEventMs = gp, null === this.timer && (this.burstStartMs = gp, this.burstInGame = this.deps.inGame(), this.burstTouch = op, this.timer = setTimeout(this.settle, zp));
+        const Zp = this.deps.read();
+        this.low = Up(this.low, Zp, Math.min), this.high = Up(this.high, Zp, Math.max), this.innerScrolled = null !== pp && void 0 !== pp ? pp : this.innerScrolled
       }
     }
 
-    function uT() {
-      let TT = null;
-      const wT = new MT({
-        read: WT,
-        inGame: () => "inGame" === dT.b.get("gameState"),
-        lastTouch: () => TT,
-        log: TT => {
-          (0, yT.h)("scroll", TT)
+    function vp() {
+      let pp = null;
+      const op = new Vp({
+        read: jp,
+        inGame: () => "inGame" === Zp.b.get("gameState"),
+        lastTouch: () => pp,
+        log: pp => {
+          (0, Tp.l)("scroll", pp)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (wT => {
-        if (wT.target instanceof Element) {
-          const NT = DT(wT.target, (TT => getComputedStyle(TT).touchAction));
-          TT = {
-            target: wT.target,
-            text: NT,
+      document.addEventListener("touchstart", (op => {
+        if (op.target instanceof Element) {
+          const gp = dp(op.target, (pp => getComputedStyle(pp).touchAction));
+          pp = {
+            target: op.target,
+            text: gp,
             atMs: performance.now()
           }
         }
       }), {
         capture: !0,
         passive: !0
-      }), document.addEventListener("scroll", (TT => {
-        wT.moved(TT.target instanceof Element ? TT.target : null)
+      }), document.addEventListener("scroll", (pp => {
+        op.moved(pp.target instanceof Element ? pp.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const NT = () => {
-        wT.moved()
+      const gp = () => {
+        op.moved()
       };
-      window.addEventListener("resize", NT, {
+      window.addEventListener("resize", gp, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", NT, {
+      }), window.visualViewport.addEventListener("scroll", gp, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", NT, {
+      }), window.visualViewport.addEventListener("resize", gp, {
         passive: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

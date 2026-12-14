@@ -1,99 +1,99 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  7171: TT => {
-    function wT(TT) {
-      return TT instanceof Map ? TT.clear = TT.delete = TT.set = function() {
+  7346: pp => {
+    function op(pp) {
+      return pp instanceof Map ? pp.clear = pp.delete = pp.set = function() {
         throw new Error("map is read-only")
-      } : TT instanceof Set && (TT.add = TT.clear = TT.delete = function() {
+      } : pp instanceof Set && (pp.add = pp.clear = pp.delete = function() {
         throw new Error("set is read-only")
-      }), Object.freeze(TT), Object.getOwnPropertyNames(TT).forEach((NT => {
-        const dT = TT[NT],
-          yT = typeof dT;
-        "object" !== yT && "function" !== yT || Object.isFrozen(dT) || wT(dT)
-      })), TT
+      }), Object.freeze(pp), Object.getOwnPropertyNames(pp).forEach((gp => {
+        const Zp = pp[gp],
+          Tp = typeof Zp;
+        "object" !== Tp && "function" !== Tp || Object.isFrozen(Zp) || op(Zp)
+      })), pp
     }
-    class NT {
-      constructor(TT) {
-        void 0 === TT.data && (TT.data = {}), this.data = TT.data, this.isMatchIgnored = !1
+    class gp {
+      constructor(pp) {
+        void 0 === pp.data && (pp.data = {}), this.data = pp.data, this.isMatchIgnored = !1
       }
       ignoreMatch() {
         this.isMatchIgnored = !0
       }
     }
 
-    function dT(TT) {
-      return TT.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
+    function Zp(pp) {
+      return pp.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#x27;")
     }
 
-    function yT(TT) {
-      const wT = Object.create(null);
-      for (const rT in TT) wT[rT] = TT[rT];
-      for (var NT = arguments.length, dT = new Array(NT > 1 ? NT - 1 : 0), yT = 1; yT < NT; yT++) dT[yT - 1] = arguments[yT];
-      return dT.forEach((function(TT) {
-        for (const NT in TT) wT[NT] = TT[NT]
-      })), wT
+    function Tp(pp) {
+      const op = Object.create(null);
+      for (const zp in pp) op[zp] = pp[zp];
+      for (var gp = arguments.length, Zp = new Array(gp > 1 ? gp - 1 : 0), Tp = 1; Tp < gp; Tp++) Zp[Tp - 1] = arguments[Tp];
+      return Zp.forEach((function(pp) {
+        for (const gp in pp) op[gp] = pp[gp]
+      })), op
     }
-    const rT = TT => !!TT.scope;
-    class xT {
-      constructor(TT, wT) {
-        this.buffer = "", this.classPrefix = wT.classPrefix, TT.walk(this)
+    const zp = pp => !!pp.scope;
+    class Op {
+      constructor(pp, op) {
+        this.buffer = "", this.classPrefix = op.classPrefix, pp.walk(this)
       }
-      addText(TT) {
-        this.buffer += dT(TT)
+      addText(pp) {
+        this.buffer += Zp(pp)
       }
-      openNode(TT) {
-        if (!rT(TT)) return;
-        const wT = ((TT, wT) => {
+      openNode(pp) {
+        if (!zp(pp)) return;
+        const op = ((pp, op) => {
           let {
-            prefix: NT
-          } = wT;
-          if (TT.startsWith("language:")) return TT.replace("language:", "language-");
-          if (TT.includes(".")) {
-            const wT = TT.split(".");
-            return [`${NT}${wT.shift()}`, ...wT.map(((TT, wT) => `${TT}${"_".repeat(wT+1)}`))].join(" ")
+            prefix: gp
+          } = op;
+          if (pp.startsWith("language:")) return pp.replace("language:", "language-");
+          if (pp.includes(".")) {
+            const op = pp.split(".");
+            return [`${gp}${op.shift()}`, ...op.map(((pp, op) => `${pp}${"_".repeat(op+1)}`))].join(" ")
           }
-          return `${NT}${TT}`
-        })(TT.scope, {
+          return `${gp}${pp}`
+        })(pp.scope, {
           prefix: this.classPrefix
         });
-        this.span(wT)
+        this.span(op)
       }
-      closeNode(TT) {
-        rT(TT) && (this.buffer += "</span>")
+      closeNode(pp) {
+        zp(pp) && (this.buffer += "</span>")
       }
       value() {
         return this.buffer
       }
-      span(TT) {
-        this.buffer += `<span class="${TT}">`
+      span(pp) {
+        this.buffer += `<span class="${pp}">`
       }
     }
-    const YT = function() {
-      let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const wT = {
+    const Dp = function() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const op = {
         children: []
       };
-      return Object.assign(wT, TT), wT
+      return Object.assign(op, pp), op
     };
-    class GT {
+    class ap {
       constructor() {
-        this.YM = YT(), this.stack = [this.YM]
+        this.bS = Dp(), this.stack = [this.bS]
       }
       get top() {
         return this.stack[this.stack.length - 1]
       }
       get root() {
-        return this.YM
+        return this.bS
       }
-      add(TT) {
-        this.top.children.push(TT)
+      add(pp) {
+        this.top.children.push(pp)
       }
-      openNode(TT) {
-        const wT = YT({
-          scope: TT
+      openNode(pp) {
+        const op = Dp({
+          scope: pp
         });
-        this.add(wT), this.stack.push(wT)
+        this.add(op), this.stack.push(op)
       }
       closeNode() {
         if (this.stack.length > 1) return this.stack.pop()
@@ -102,391 +102,391 @@ export const modules = {
         for (; this.closeNode(););
       }
       toJSON() {
-        return JSON.stringify(this.YM, null, 4)
+        return JSON.stringify(this.bS, null, 4)
       }
-      walk(TT) {
-        return this.constructor._walk(TT, this.YM)
+      walk(pp) {
+        return this.constructor._walk(pp, this.bS)
       }
-      static _walk(TT, wT) {
-        return "string" === typeof wT ? TT.addText(wT) : wT.children && (TT.openNode(wT), wT.children.forEach((wT => this._walk(TT, wT))), TT.closeNode(wT)), TT
+      static _walk(pp, op) {
+        return "string" === typeof op ? pp.addText(op) : op.children && (pp.openNode(op), op.children.forEach((op => this._walk(pp, op))), pp.closeNode(op)), pp
       }
-      static _collapse(TT) {
-        "string" !== typeof TT && TT.children && (TT.children.every((TT => "string" === typeof TT)) ? TT.children = [TT.children.join("")] : TT.children.forEach((TT => {
-          GT._collapse(TT)
+      static _collapse(pp) {
+        "string" !== typeof pp && pp.children && (pp.children.every((pp => "string" === typeof pp)) ? pp.children = [pp.children.join("")] : pp.children.forEach((pp => {
+          ap._collapse(pp)
         })))
       }
     }
-    class oT extends GT {
-      constructor(TT) {
-        super(), this.options = TT
+    class Bp extends ap {
+      constructor(pp) {
+        super(), this.options = pp
       }
-      addText(TT) {
-        "" !== TT && this.add(TT)
+      addText(pp) {
+        "" !== pp && this.add(pp)
       }
-      startScope(TT) {
-        this.openNode(TT)
+      startScope(pp) {
+        this.openNode(pp)
       }
       endScope() {
         this.closeNode()
       }
-      __addSublanguage(TT, wT) {
-        const NT = TT.root;
-        wT && (NT.scope = `language:${wT}`), this.add(NT)
+      __addSublanguage(pp, op) {
+        const gp = pp.root;
+        op && (gp.scope = `language:${op}`), this.add(gp)
       }
       toHTML() {
-        return new xT(this, this.options).value()
+        return new Op(this, this.options).value()
       }
       finalize() {
         return this.closeAllNodes(), !0
       }
     }
 
-    function VT(TT) {
-      return TT ? "string" === typeof TT ? TT : TT.source : null
+    function Ip(pp) {
+      return pp ? "string" === typeof pp ? pp : pp.source : null
     }
 
-    function hT(TT) {
-      return BT("(?=", TT, ")")
+    function lp(pp) {
+      return qp("(?=", pp, ")")
     }
 
-    function mT(TT) {
-      return BT("(?:", TT, ")*")
+    function bp(pp) {
+      return qp("(?:", pp, ")*")
     }
 
-    function WT(TT) {
-      return BT("(?:", TT, ")?")
+    function jp(pp) {
+      return qp("(?:", pp, ")?")
     }
 
-    function BT() {
-      for (var TT = arguments.length, wT = new Array(TT), NT = 0; NT < TT; NT++) wT[NT] = arguments[NT];
-      return wT.map((TT => VT(TT))).join("")
+    function qp() {
+      for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
+      return op.map((pp => Ip(pp))).join("")
     }
 
-    function FT() {
-      for (var TT = arguments.length, wT = new Array(TT), NT = 0; NT < TT; NT++) wT[NT] = arguments[NT];
-      const dT = function(TT) {
-        const wT = TT[TT.length - 1];
-        return "object" === typeof wT && wT.constructor === Object ? (TT.splice(TT.length - 1, 1), wT) : {}
-      }(wT);
-      return "(" + (dT.capture ? "" : "?:") + wT.map((TT => VT(TT))).join("|") + ")"
+    function Cp() {
+      for (var pp = arguments.length, op = new Array(pp), gp = 0; gp < pp; gp++) op[gp] = arguments[gp];
+      const Zp = function(pp) {
+        const op = pp[pp.length - 1];
+        return "object" === typeof op && op.constructor === Object ? (pp.splice(pp.length - 1, 1), op) : {}
+      }(op);
+      return "(" + (Zp.capture ? "" : "?:") + op.map((pp => Ip(pp))).join("|") + ")"
     }
 
-    function RT(TT) {
-      return new RegExp(TT.toString() + "|").exec("").length - 1
+    function ip(pp) {
+      return new RegExp(pp.toString() + "|").exec("").length - 1
     }
-    const ST = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
+    const Up = /\[(?:[^\\\]]|\\.)*\]|\(\??|\\([1-9][0-9]*)|\\./;
 
-    function AT(TT, wT) {
+    function rp(pp, op) {
       let {
-        joinWith: NT
-      } = wT, dT = 0;
-      return TT.map((TT => {
-        dT += 1;
-        const wT = dT;
-        let NT = VT(TT),
-          yT = "";
-        for (; NT.length > 0;) {
-          const TT = ST.exec(NT);
-          if (!TT) {
-            yT += NT;
+        joinWith: gp
+      } = op, Zp = 0;
+      return pp.map((pp => {
+        Zp += 1;
+        const op = Zp;
+        let gp = Ip(pp),
+          Tp = "";
+        for (; gp.length > 0;) {
+          const pp = Up.exec(gp);
+          if (!pp) {
+            Tp += gp;
             break
           }
-          yT += NT.substring(0, TT.index), NT = NT.substring(TT.index + TT[0].length), "\\" === TT[0][0] && TT[1] ? yT += "\\" + String(Number(TT[1]) + wT) : (yT += TT[0], "(" === TT[0] && dT++)
+          Tp += gp.substring(0, pp.index), gp = gp.substring(pp.index + pp[0].length), "\\" === pp[0][0] && pp[1] ? Tp += "\\" + String(Number(pp[1]) + op) : (Tp += pp[0], "(" === pp[0] && Zp++)
         }
-        return yT
-      })).map((TT => `(${TT})`)).join(NT)
+        return Tp
+      })).map((pp => `(${pp})`)).join(gp)
     }
-    const DT = "[a-zA-Z]\\w*",
-      MT = "[a-zA-Z_]\\w*",
-      uT = "\\b\\d+(\\.\\d+)?",
-      fT = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
-      kT = "\\b(0b[01]+)",
-      XT = {
-        Jh: "\\\\[\\s\\S]",
+    const dp = "[a-zA-Z]\\w*",
+      Vp = "[a-zA-Z_]\\w*",
+      vp = "\\b\\d+(\\.\\d+)?",
+      Sp = "(-?)(\\b0[xX][a-fA-F0-9]+|(\\b\\d+(\\.\\d*)?|\\.\\d+)([eE][-+]?\\d+)?)",
+      Rp = "\\b(0b[01]+)",
+      Fp = {
+        vl: "\\\\[\\s\\S]",
         relevance: 0
       },
-      UT = {
+      Ap = {
         scope: "string",
-        Jh: "'",
+        vl: "'",
         end: "'",
         illegal: "\\n",
-        contains: [XT]
+        contains: [Fp]
       },
-      lT = {
+      yp = {
         scope: "string",
-        Jh: '"',
+        vl: '"',
         end: '"',
         illegal: "\\n",
-        contains: [XT]
+        contains: [Fp]
       },
-      bT = function(TT, wT) {
-        const NT = yT({
+      sp = function(pp, op) {
+        const gp = Tp({
           scope: "comment",
-          Jh: TT,
-          end: wT,
+          vl: pp,
+          end: op,
           contains: []
         }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {});
-        NT.contains.push({
+        gp.contains.push({
           scope: "doctag",
-          Jh: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
+          vl: "[ ]*(?=(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):)",
           end: /(TODO|FIXME|NOTE|BUG|OPTIMIZE|HACK|XXX):/,
           excludeBegin: !0,
           relevance: 0
         });
-        const dT = FT("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
-        return NT.contains.push({
-          Jh: BT(/[ ]+/, "(", dT, /[.]?[:]?([.][ ]|[ ])/, "){3}")
-        }), NT
+        const Zp = Cp("I", "a", "is", "so", "us", "to", "at", "if", "in", "it", "on", /[A-Za-z]+['](d|ve|re|ll|t|s|n)/, /[A-Za-z]+[-][a-z]+/, /[A-Za-z][a-z]{2,}/);
+        return gp.contains.push({
+          vl: qp(/[ ]+/, "(", Zp, /[.]?[:]?([.][ ]|[ ])/, "){3}")
+        }), gp
       },
-      gT = bT("//", "$"),
-      eT = bT("/\\*", "\\*/"),
-      LT = bT("#", "$"),
-      ET = {
+      Jp = sp("//", "$"),
+      Lp = sp("/\\*", "\\*/"),
+      kp = sp("#", "$"),
+      Mp = {
         scope: "number",
-        Jh: uT,
+        vl: vp,
         relevance: 0
       },
-      iT = {
+      np = {
         scope: "number",
-        Jh: fT,
+        vl: Sp,
         relevance: 0
       },
-      cT = {
+      Xp = {
         scope: "number",
-        Jh: kT,
+        vl: Rp,
         relevance: 0
       },
-      KT = {
+      mp = {
         scope: "regexp",
-        Jh: /\/(?=[^/\n]*\/)/,
+        vl: /\/(?=[^/\n]*\/)/,
         end: /\/[gimuy]*/,
-        contains: [XT, {
-          Jh: /\[/,
+        contains: [Fp, {
+          vl: /\[/,
           end: /\]/,
           relevance: 0,
-          contains: [XT]
+          contains: [Fp]
         }]
       },
-      jT = {
+      Wp = {
         scope: "title",
-        Jh: DT,
+        vl: dp,
         relevance: 0
       },
-      PT = {
+      cp = {
         scope: "title",
-        Jh: MT,
+        vl: Vp,
         relevance: 0
       },
-      qT = {
-        Jh: "\\.\\s*" + MT,
+      Gp = {
+        vl: "\\.\\s*" + Vp,
         relevance: 0
       };
-    var zT = Object.freeze({
+    var wp = Object.freeze({
       __proto__: null,
-      APOS_STRING_MODE: UT,
-      BACKSLASH_ESCAPE: XT,
-      BINARY_NUMBER_MODE: cT,
-      BINARY_NUMBER_RE: kT,
-      COMMENT: bT,
-      C_BLOCK_COMMENT_MODE: eT,
-      C_LINE_COMMENT_MODE: gT,
-      C_NUMBER_MODE: iT,
-      C_NUMBER_RE: fT,
-      END_SAME_AS_BEGIN: function(TT) {
-        return Object.assign(TT, {
-          "on:begin": (TT, wT) => {
-            wT.data._beginMatch = TT[1]
+      APOS_STRING_MODE: Ap,
+      BACKSLASH_ESCAPE: Fp,
+      BINARY_NUMBER_MODE: Xp,
+      BINARY_NUMBER_RE: Rp,
+      COMMENT: sp,
+      C_BLOCK_COMMENT_MODE: Lp,
+      C_LINE_COMMENT_MODE: Jp,
+      C_NUMBER_MODE: np,
+      C_NUMBER_RE: Sp,
+      END_SAME_AS_BEGIN: function(pp) {
+        return Object.assign(pp, {
+          "on:begin": (pp, op) => {
+            op.data._beginMatch = pp[1]
           },
-          "on:end": (TT, wT) => {
-            wT.data._beginMatch !== TT[1] && wT.ignoreMatch()
+          "on:end": (pp, op) => {
+            op.data._beginMatch !== pp[1] && op.ignoreMatch()
           }
         })
       },
-      HASH_COMMENT_MODE: LT,
-      IDENT_RE: DT,
+      HASH_COMMENT_MODE: kp,
+      IDENT_RE: dp,
       MATCH_NOTHING_RE: /\b\B/,
-      METHOD_GUARD: qT,
-      NUMBER_MODE: ET,
-      NUMBER_RE: uT,
+      METHOD_GUARD: Gp,
+      NUMBER_MODE: Mp,
+      NUMBER_RE: vp,
       PHRASAL_WORDS_MODE: {
-        Jh: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
+        vl: /\b(a|an|the|are|I'm|isn't|don't|doesn't|won't|but|just|should|pretty|simply|enough|gonna|going|wtf|so|such|will|you|your|they|like|more)\b/
       },
-      QUOTE_STRING_MODE: lT,
-      REGEXP_MODE: KT,
+      QUOTE_STRING_MODE: yp,
+      REGEXP_MODE: mp,
       RE_STARTERS_RE: "!|!=|!==|%|%=|&|&&|&=|\\*|\\*=|\\+|\\+=|,|-|-=|/=|/|:|;|<<|<<=|<=|<|===|==|=|>>>=|>>=|>=|>>>|>>|>|\\?|\\[|\\{|\\(|\\^|\\^=|\\||\\|=|\\|\\||~",
       SHEBANG: function() {
-        let TT = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        const wT = /^#![ ]*\//;
-        return TT.binary && (TT.Jh = BT(wT, /.*\b/, TT.binary, /\b.*/)), yT({
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        const op = /^#![ ]*\//;
+        return pp.binary && (pp.vl = qp(op, /.*\b/, pp.binary, /\b.*/)), Tp({
           scope: "meta",
-          Jh: wT,
+          vl: op,
           end: /$/,
           relevance: 0,
-          "on:begin": (TT, wT) => {
-            0 !== TT.index && wT.ignoreMatch()
+          "on:begin": (pp, op) => {
+            0 !== pp.index && op.ignoreMatch()
           }
-        }, TT)
+        }, pp)
       },
-      TITLE_MODE: jT,
-      UNDERSCORE_IDENT_RE: MT,
-      UNDERSCORE_TITLE_MODE: PT
+      TITLE_MODE: Wp,
+      UNDERSCORE_IDENT_RE: Vp,
+      UNDERSCORE_TITLE_MODE: cp
     });
 
-    function sT(TT, wT) {
-      "." === TT.input[TT.index - 1] && wT.ignoreMatch()
+    function Pp(pp, op) {
+      "." === pp.input[pp.index - 1] && op.ignoreMatch()
     }
 
-    function aT(TT, wT) {
-      void 0 !== TT.className && (TT.scope = TT.className, delete TT.className)
+    function Hp(pp, op) {
+      void 0 !== pp.className && (pp.scope = pp.className, delete pp.className)
     }
 
-    function pT(TT, wT) {
-      wT && TT.beginKeywords && (TT.Jh = "\\b(" + TT.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", TT.__beforeBegin = sT, TT.keywords = TT.keywords || TT.beginKeywords, delete TT.beginKeywords, void 0 === TT.relevance && (TT.relevance = 0))
+    function Yp(pp, op) {
+      op && pp.beginKeywords && (pp.vl = "\\b(" + pp.beginKeywords.split(" ").join("|") + ")(?!\\.)(?=\\b|\\s)", pp.__beforeBegin = Pp, pp.keywords = pp.keywords || pp.beginKeywords, delete pp.beginKeywords, void 0 === pp.relevance && (pp.relevance = 0))
     }
 
-    function nT(TT, wT) {
-      Array.isArray(TT.illegal) && (TT.illegal = FT(...TT.illegal))
+    function xp(pp, op) {
+      Array.isArray(pp.illegal) && (pp.illegal = Cp(...pp.illegal))
     }
 
-    function vT(TT, wT) {
-      if (TT.match) {
-        if (TT.Jh || TT.end) throw new Error("begin & end are not supported with match");
-        TT.Jh = TT.match, delete TT.match
+    function Qp(pp, op) {
+      if (pp.match) {
+        if (pp.vl || pp.end) throw new Error("begin & end are not supported with match");
+        pp.vl = pp.match, delete pp.match
       }
     }
 
-    function JT(TT, wT) {
-      void 0 === TT.relevance && (TT.relevance = 1)
+    function Ep(pp, op) {
+      void 0 === pp.relevance && (pp.relevance = 1)
     }
-    const OT = (TT, wT) => {
-        if (!TT.beforeMatch) return;
-        if (TT.starts) throw new Error("beforeMatch cannot be used with starts");
-        const NT = Object.assign({}, TT);
-        Object.keys(TT).forEach((wT => {
-          delete TT[wT]
-        })), TT.keywords = NT.keywords, TT.Jh = BT(NT.beforeMatch, hT(NT.Jh)), TT.starts = {
+    const hp = (pp, op) => {
+        if (!pp.beforeMatch) return;
+        if (pp.starts) throw new Error("beforeMatch cannot be used with starts");
+        const gp = Object.assign({}, pp);
+        Object.keys(pp).forEach((op => {
+          delete pp[op]
+        })), pp.keywords = gp.keywords, pp.vl = qp(gp.beforeMatch, lp(gp.vl)), pp.starts = {
           relevance: 0,
-          contains: [Object.assign(NT, {
+          contains: [Object.assign(gp, {
             endsParent: !0
           })]
-        }, TT.relevance = 0, delete NT.beforeMatch
+        }, pp.relevance = 0, delete gp.beforeMatch
       },
-      CT = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
+      tp = ["of", "and", "for", "in", "not", "or", "if", "then", "parent", "list", "value"];
 
-    function ZT(TT, wT) {
-      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
-      const dT = Object.create(null);
-      return "string" === typeof TT ? yT(NT, TT.split(" ")) : Array.isArray(TT) ? yT(NT, TT) : Object.keys(TT).forEach((function(NT) {
-        Object.assign(dT, ZT(TT[NT], wT, NT))
-      })), dT;
+    function ep(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "keyword";
+      const Zp = Object.create(null);
+      return "string" === typeof pp ? Tp(gp, pp.split(" ")) : Array.isArray(pp) ? Tp(gp, pp) : Object.keys(pp).forEach((function(gp) {
+        Object.assign(Zp, ep(pp[gp], op, gp))
+      })), Zp;
 
-      function yT(TT, NT) {
-        wT && (NT = NT.map((TT => TT.toLowerCase()))), NT.forEach((function(wT) {
-          const NT = wT.split("|");
-          dT[NT[0]] = [TT, IT(NT[0], NT[1])]
+      function Tp(pp, gp) {
+        op && (gp = gp.map((pp => pp.toLowerCase()))), gp.forEach((function(op) {
+          const gp = op.split("|");
+          Zp[gp[0]] = [pp, fp(gp[0], gp[1])]
         }))
       }
     }
 
-    function IT(TT, wT) {
-      return wT ? Number(wT) : function(TT) {
-        return CT.includes(TT.toLowerCase())
-      }(TT) ? 0 : 1
+    function fp(pp, op) {
+      return op ? Number(op) : function(pp) {
+        return tp.includes(pp.toLowerCase())
+      }(pp) ? 0 : 1
     }
-    const tT = {},
-      QT = TT => {
-        console.error(TT)
+    const Kp = {},
+      Np = pp => {
+        console.error(pp)
       },
-      HT = function(TT) {
-        for (var wT = arguments.length, NT = new Array(wT > 1 ? wT - 1 : 0), dT = 1; dT < wT; dT++) NT[dT - 1] = arguments[dT];
-        console.log(`WARN: ${TT}`, ...NT)
+      po = function(pp) {
+        for (var op = arguments.length, gp = new Array(op > 1 ? op - 1 : 0), Zp = 1; Zp < op; Zp++) gp[Zp - 1] = arguments[Zp];
+        console.log(`WARN: ${pp}`, ...gp)
       },
-      Tw = (TT, wT) => {
-        tT[`${TT}/${wT}`] || (console.log(`Deprecated as of ${TT}. ${wT}`), tT[`${TT}/${wT}`] = !0)
+      oo = (pp, op) => {
+        Kp[`${pp}/${op}`] || (console.log(`Deprecated as of ${pp}. ${op}`), Kp[`${pp}/${op}`] = !0)
       },
-      ww = new Error;
+      go = new Error;
 
-    function Nw(TT, wT, NT) {
+    function Zo(pp, op, gp) {
       let {
-        key: dT
-      } = NT, yT = 0;
-      const rT = TT[dT],
-        xT = {},
-        YT = {};
-      for (let GT = 1; GT <= wT.length; GT++) YT[GT + yT] = rT[GT], xT[GT + yT] = !0, yT += RT(wT[GT - 1]);
-      TT[dT] = YT, TT[dT]._emit = xT, TT[dT]._multi = !0
+        key: Zp
+      } = gp, Tp = 0;
+      const zp = pp[Zp],
+        Op = {},
+        Dp = {};
+      for (let ap = 1; ap <= op.length; ap++) Dp[ap + Tp] = zp[ap], Op[ap + Tp] = !0, Tp += ip(op[ap - 1]);
+      pp[Zp] = Dp, pp[Zp]._emit = Op, pp[Zp]._multi = !0
     }
 
-    function dw(TT) {
-      ! function(TT) {
-        TT.scope && "object" === typeof TT.scope && null !== TT.scope && (TT.beginScope = TT.scope, delete TT.scope)
-      }(TT), "string" === typeof TT.beginScope && (TT.beginScope = {
-          _wrap: TT.beginScope
-        }), "string" === typeof TT.endScope && (TT.endScope = {
-          _wrap: TT.endScope
+    function To(pp) {
+      ! function(pp) {
+        pp.scope && "object" === typeof pp.scope && null !== pp.scope && (pp.beginScope = pp.scope, delete pp.scope)
+      }(pp), "string" === typeof pp.beginScope && (pp.beginScope = {
+          _wrap: pp.beginScope
+        }), "string" === typeof pp.endScope && (pp.endScope = {
+          _wrap: pp.endScope
         }),
-        function(TT) {
-          if (Array.isArray(TT.Jh)) {
-            if (TT.skip || TT.excludeBegin || TT.returnBegin) throw QT("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), ww;
-            if ("object" !== typeof TT.beginScope || null === TT.beginScope) throw QT("beginScope must be object"), ww;
-            Nw(TT, TT.Jh, {
+        function(pp) {
+          if (Array.isArray(pp.vl)) {
+            if (pp.skip || pp.excludeBegin || pp.returnBegin) throw Np("skip, excludeBegin, returnBegin not compatible with beginScope: {}"), go;
+            if ("object" !== typeof pp.beginScope || null === pp.beginScope) throw Np("beginScope must be object"), go;
+            Zo(pp, pp.vl, {
               key: "beginScope"
-            }), TT.Jh = AT(TT.Jh, {
+            }), pp.vl = rp(pp.vl, {
               joinWith: ""
             })
           }
-        }(TT),
-        function(TT) {
-          if (Array.isArray(TT.end)) {
-            if (TT.skip || TT.excludeEnd || TT.returnEnd) throw QT("skip, excludeEnd, returnEnd not compatible with endScope: {}"), ww;
-            if ("object" !== typeof TT.endScope || null === TT.endScope) throw QT("endScope must be object"), ww;
-            Nw(TT, TT.end, {
+        }(pp),
+        function(pp) {
+          if (Array.isArray(pp.end)) {
+            if (pp.skip || pp.excludeEnd || pp.returnEnd) throw Np("skip, excludeEnd, returnEnd not compatible with endScope: {}"), go;
+            if ("object" !== typeof pp.endScope || null === pp.endScope) throw Np("endScope must be object"), go;
+            Zo(pp, pp.end, {
               key: "endScope"
-            }), TT.end = AT(TT.end, {
+            }), pp.end = rp(pp.end, {
               joinWith: ""
             })
           }
-        }(TT)
+        }(pp)
     }
 
-    function yw(TT) {
-      function wT(wT, NT) {
-        return new RegExp(VT(wT), "m" + (TT.case_insensitive ? "i" : "") + (TT.unicodeRegex ? "u" : "") + (NT ? "g" : ""))
+    function zo(pp) {
+      function op(op, gp) {
+        return new RegExp(Ip(op), "m" + (pp.case_insensitive ? "i" : "") + (pp.unicodeRegex ? "u" : "") + (gp ? "g" : ""))
       }
-      class NT {
+      class gp {
         constructor() {
           this.matchIndexes = {}, this.regexes = [], this.matchAt = 1, this.position = 0
         }
-        addRule(TT, wT) {
-          wT.position = this.position++, this.matchIndexes[this.matchAt] = wT, this.regexes.push([wT, TT]), this.matchAt += RT(TT) + 1
+        addRule(pp, op) {
+          op.position = this.position++, this.matchIndexes[this.matchAt] = op, this.regexes.push([op, pp]), this.matchAt += ip(pp) + 1
         }
         compile() {
           0 === this.regexes.length && (this.exec = () => null);
-          const TT = this.regexes.map((TT => TT[1]));
-          this.matcherRe = wT(AT(TT, {
+          const pp = this.regexes.map((pp => pp[1]));
+          this.matcherRe = op(rp(pp, {
             joinWith: "|"
           }), !0), this.lastIndex = 0
         }
-        exec(TT) {
+        exec(pp) {
           this.matcherRe.lastIndex = this.lastIndex;
-          const wT = this.matcherRe.exec(TT);
-          if (!wT) return null;
-          const NT = wT.findIndex(((TT, wT) => wT > 0 && void 0 !== TT)),
-            dT = this.matchIndexes[NT];
-          return wT.splice(0, NT), Object.assign(wT, dT)
+          const op = this.matcherRe.exec(pp);
+          if (!op) return null;
+          const gp = op.findIndex(((pp, op) => op > 0 && void 0 !== pp)),
+            Zp = this.matchIndexes[gp];
+          return op.splice(0, gp), Object.assign(op, Zp)
         }
       }
-      class dT {
+      class Zp {
         constructor() {
           this.rules = [], this.multiRegexes = [], this.count = 0, this.lastIndex = 0, this.regexIndex = 0
         }
-        getMatcher(TT) {
-          if (this.multiRegexes[TT]) return this.multiRegexes[TT];
-          const wT = new NT;
-          return this.rules.slice(TT).forEach((TT => {
-            let [NT, dT] = TT;
-            return wT.addRule(NT, dT)
-          })), wT.compile(), this.multiRegexes[TT] = wT, wT
+        getMatcher(pp) {
+          if (this.multiRegexes[pp]) return this.multiRegexes[pp];
+          const op = new gp;
+          return this.rules.slice(pp).forEach((pp => {
+            let [gp, Zp] = pp;
+            return op.addRule(gp, Zp)
+          })), op.compile(), this.multiRegexes[pp] = op, op
         }
         resumingScanAtSamePosition() {
           return 0 !== this.regexIndex
@@ -494,81 +494,81 @@ export const modules = {
         considerAll() {
           this.regexIndex = 0
         }
-        addRule(TT, wT) {
-          this.rules.push([TT, wT]), "Jh" === wT.type && this.count++
+        addRule(pp, op) {
+          this.rules.push([pp, op]), "vl" === op.type && this.count++
         }
-        exec(TT) {
-          const wT = this.getMatcher(this.regexIndex);
-          wT.lastIndex = this.lastIndex;
-          let NT = wT.exec(TT);
+        exec(pp) {
+          const op = this.getMatcher(this.regexIndex);
+          op.lastIndex = this.lastIndex;
+          let gp = op.exec(pp);
           if (this.resumingScanAtSamePosition())
-            if (NT && NT.index === this.lastIndex);
+            if (gp && gp.index === this.lastIndex);
             else {
-              const wT = this.getMatcher(0);
-              wT.lastIndex = this.lastIndex + 1, NT = wT.exec(TT)
-            } return NT && (this.regexIndex += NT.position + 1, this.regexIndex === this.count && this.considerAll()), NT
+              const op = this.getMatcher(0);
+              op.lastIndex = this.lastIndex + 1, gp = op.exec(pp)
+            } return gp && (this.regexIndex += gp.position + 1, this.regexIndex === this.count && this.considerAll()), gp
         }
       }
-      if (TT.compilerExtensions || (TT.compilerExtensions = []), TT.contains && TT.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
-      return TT.classNameAliases = yT(TT.classNameAliases || {}),
-        function NT(rT, xT) {
-          const YT = rT;
-          if (rT.isCompiled) return YT;
-          [aT, vT, dw, OT].forEach((TT => TT(rT, xT))), TT.compilerExtensions.forEach((TT => TT(rT, xT))), rT.__beforeBegin = null, [pT, nT, JT].forEach((TT => TT(rT, xT))), rT.isCompiled = !0;
-          let GT = null;
-          return "object" === typeof rT.keywords && rT.keywords.$pattern && (rT.keywords = Object.assign({}, rT.keywords), GT = rT.keywords.$pattern, delete rT.keywords.$pattern), GT = GT || /\w+/, rT.keywords && (rT.keywords = ZT(rT.keywords, TT.case_insensitive)), YT.keywordPatternRe = wT(GT, !0), xT && (rT.Jh || (rT.Jh = /\B|\b/), YT.beginRe = wT(YT.Jh), rT.end || rT.endsWithParent || (rT.end = /\B|\b/), rT.end && (YT.endRe = wT(YT.end)), YT.terminatorEnd = VT(YT.end) || "", rT.endsWithParent && xT.terminatorEnd && (YT.terminatorEnd += (rT.end ? "|" : "") + xT.terminatorEnd)), rT.illegal && (YT.illegalRe = wT(rT.illegal)), rT.contains || (rT.contains = []), rT.contains = [].concat(...rT.contains.map((function(TT) {
-            return function(TT) {
-              TT.variants && !TT.cachedVariants && (TT.cachedVariants = TT.variants.map((function(wT) {
-                return yT(TT, {
+      if (pp.compilerExtensions || (pp.compilerExtensions = []), pp.contains && pp.contains.includes("self")) throw new Error("ERR: contains `self` is not supported at the top-level of a language.  See documentation.");
+      return pp.classNameAliases = Tp(pp.classNameAliases || {}),
+        function gp(zp, Op) {
+          const Dp = zp;
+          if (zp.isCompiled) return Dp;
+          [Hp, Qp, To, hp].forEach((pp => pp(zp, Op))), pp.compilerExtensions.forEach((pp => pp(zp, Op))), zp.__beforeBegin = null, [Yp, xp, Ep].forEach((pp => pp(zp, Op))), zp.isCompiled = !0;
+          let ap = null;
+          return "object" === typeof zp.keywords && zp.keywords.$pattern && (zp.keywords = Object.assign({}, zp.keywords), ap = zp.keywords.$pattern, delete zp.keywords.$pattern), ap = ap || /\w+/, zp.keywords && (zp.keywords = ep(zp.keywords, pp.case_insensitive)), Dp.keywordPatternRe = op(ap, !0), Op && (zp.vl || (zp.vl = /\B|\b/), Dp.beginRe = op(Dp.vl), zp.end || zp.endsWithParent || (zp.end = /\B|\b/), zp.end && (Dp.endRe = op(Dp.end)), Dp.terminatorEnd = Ip(Dp.end) || "", zp.endsWithParent && Op.terminatorEnd && (Dp.terminatorEnd += (zp.end ? "|" : "") + Op.terminatorEnd)), zp.illegal && (Dp.illegalRe = op(zp.illegal)), zp.contains || (zp.contains = []), zp.contains = [].concat(...zp.contains.map((function(pp) {
+            return function(pp) {
+              pp.variants && !pp.cachedVariants && (pp.cachedVariants = pp.variants.map((function(op) {
+                return Tp(pp, {
                   variants: null
-                }, wT)
+                }, op)
               })));
-              if (TT.cachedVariants) return TT.cachedVariants;
-              if (rw(TT)) return yT(TT, {
-                starts: TT.starts ? yT(TT.starts) : null
+              if (pp.cachedVariants) return pp.cachedVariants;
+              if (Oo(pp)) return Tp(pp, {
+                starts: pp.starts ? Tp(pp.starts) : null
               });
-              if (Object.isFrozen(TT)) return yT(TT);
-              return TT
-            }("self" === TT ? rT : TT)
-          }))), rT.contains.forEach((function(TT) {
-            NT(TT, YT)
-          })), rT.starts && NT(rT.starts, xT), YT.matcher = function(TT) {
-            const wT = new dT;
-            return TT.contains.forEach((TT => wT.addRule(TT.Jh, {
-              rule: TT,
-              type: "Jh"
-            }))), TT.terminatorEnd && wT.addRule(TT.terminatorEnd, {
+              if (Object.isFrozen(pp)) return Tp(pp);
+              return pp
+            }("self" === pp ? zp : pp)
+          }))), zp.contains.forEach((function(pp) {
+            gp(pp, Dp)
+          })), zp.starts && gp(zp.starts, Op), Dp.matcher = function(pp) {
+            const op = new Zp;
+            return pp.contains.forEach((pp => op.addRule(pp.vl, {
+              rule: pp,
+              type: "vl"
+            }))), pp.terminatorEnd && op.addRule(pp.terminatorEnd, {
               type: "end"
-            }), TT.illegal && wT.addRule(TT.illegal, {
+            }), pp.illegal && op.addRule(pp.illegal, {
               type: "illegal"
-            }), wT
-          }(YT), YT
-        }(TT)
+            }), op
+          }(Dp), Dp
+        }(pp)
     }
 
-    function rw(TT) {
-      return !!TT && (TT.endsWithParent || rw(TT.starts))
+    function Oo(pp) {
+      return !!pp && (pp.endsWithParent || Oo(pp.starts))
     }
-    class xw extends Error {
-      constructor(TT, wT) {
-        super(TT), this.name = "HTMLInjectionError", this.html = wT
+    class Do extends Error {
+      constructor(pp, op) {
+        super(pp), this.name = "HTMLInjectionError", this.html = op
       }
     }
-    const Yw = dT,
-      Gw = yT,
-      ow = Symbol("nomatch"),
-      Vw = function(TT) {
-        const dT = Object.create(null),
-          yT = Object.create(null),
-          rT = [];
-        let xT = !0;
-        const YT = "Could not find the language '{}', did you forget to load/include a language module?",
-          GT = {
+    const ao = Zp,
+      Bo = Tp,
+      Io = Symbol("nomatch"),
+      bo = function(pp) {
+        const Zp = Object.create(null),
+          Tp = Object.create(null),
+          zp = [];
+        let Op = !0;
+        const Dp = "Could not find the language '{}', did you forget to load/include a language module?",
+          ap = {
             disableAutodetect: !0,
             name: "Plain text",
             contains: []
           };
-        let VT = {
+        let Ip = {
           ignoreUnescapedHTML: !1,
           throwUnescapedHTML: !1,
           noHighlightRe: /^(no-?highlight)$/i,
@@ -576,575 +576,575 @@ export const modules = {
           classPrefix: "hljs-",
           cssSelector: "pre code",
           languages: null,
-          __emitter: oT
+          __emitter: Bp
         };
 
-        function RT(TT) {
-          return VT.noHighlightRe.test(TT)
+        function ip(pp) {
+          return Ip.noHighlightRe.test(pp)
         }
 
-        function ST(TT, wT, NT) {
-          let dT = "",
-            yT = "";
-          "object" === typeof wT ? (dT = TT, NT = wT.ignoreIllegals, yT = wT.language) : (Tw("10.7.0", "highlight(lang, code, ...args) has been deprecated."), Tw("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), yT = TT, dT = wT), void 0 === NT && (NT = !0);
-          const rT = {
-            code: dT,
-            language: yT
+        function Up(pp, op, gp) {
+          let Zp = "",
+            Tp = "";
+          "object" === typeof op ? (Zp = pp, gp = op.ignoreIllegals, Tp = op.language) : (oo("10.7.0", "highlight(lang, code, ...args) has been deprecated."), oo("10.7.0", "Please use highlight(code, options) instead.\nhttps://github.com/highlightjs/highlight.js/issues/2277"), Tp = pp, Zp = op), void 0 === gp && (gp = !0);
+          const zp = {
+            code: Zp,
+            language: Tp
           };
-          lT("before:highlight", rT);
-          const xT = rT.result ? rT.result : AT(rT.language, rT.code, NT);
-          return xT.code = rT.code, lT("after:highlight", xT), xT
+          yp("before:highlight", zp);
+          const Op = zp.result ? zp.result : rp(zp.language, zp.code, gp);
+          return Op.code = zp.code, yp("after:highlight", Op), Op
         }
 
-        function AT(TT, wT, yT, rT) {
-          const GT = Object.create(null);
+        function rp(pp, op, Tp, zp) {
+          const ap = Object.create(null);
 
-          function oT() {
-            if (!lT.keywords) return void gT.addText(eT);
-            let TT = 0;
-            lT.keywordPatternRe.lastIndex = 0;
-            let wT = lT.keywordPatternRe.exec(eT),
-              NT = "";
-            for (; wT;) {
-              NT += eT.substring(TT, wT.index);
-              const yT = fT.case_insensitive ? wT[0].toLowerCase() : wT[0],
-                rT = (dT = yT, lT.keywords[dT]);
-              if (rT) {
-                const [TT, dT] = rT;
-                if (gT.addText(NT), NT = "", GT[yT] = (GT[yT] || 0) + 1, GT[yT] <= 7 && (LT += dT), TT.startsWith("_")) NT += wT[0];
+          function Bp() {
+            if (!yp.keywords) return void Jp.addText(Lp);
+            let pp = 0;
+            yp.keywordPatternRe.lastIndex = 0;
+            let op = yp.keywordPatternRe.exec(Lp),
+              gp = "";
+            for (; op;) {
+              gp += Lp.substring(pp, op.index);
+              const Tp = Sp.case_insensitive ? op[0].toLowerCase() : op[0],
+                zp = (Zp = Tp, yp.keywords[Zp]);
+              if (zp) {
+                const [pp, Zp] = zp;
+                if (Jp.addText(gp), gp = "", ap[Tp] = (ap[Tp] || 0) + 1, ap[Tp] <= 7 && (kp += Zp), pp.startsWith("_")) gp += op[0];
                 else {
-                  const NT = fT.classNameAliases[TT] || TT;
-                  mT(wT[0], NT)
+                  const gp = Sp.classNameAliases[pp] || pp;
+                  bp(op[0], gp)
                 }
-              } else NT += wT[0];
-              TT = lT.keywordPatternRe.lastIndex, wT = lT.keywordPatternRe.exec(eT)
+              } else gp += op[0];
+              pp = yp.keywordPatternRe.lastIndex, op = yp.keywordPatternRe.exec(Lp)
             }
-            var dT;
-            NT += eT.substring(TT), gT.addText(NT)
+            var Zp;
+            gp += Lp.substring(pp), Jp.addText(gp)
           }
 
-          function hT() {
-            null != lT.subLanguage ? function() {
-              if ("" === eT) return;
-              let TT = null;
-              if ("string" === typeof lT.subLanguage) {
-                if (!dT[lT.subLanguage]) return void gT.addText(eT);
-                TT = AT(lT.subLanguage, eT, !0, bT[lT.subLanguage]), bT[lT.subLanguage] = TT._top
-              } else TT = DT(eT, lT.subLanguage.length ? lT.subLanguage : null);
-              lT.relevance > 0 && (LT += TT.relevance), gT.__addSublanguage(TT._emitter, TT.language)
-            }() : oT(), eT = ""
+          function lp() {
+            null != yp.subLanguage ? function() {
+              if ("" === Lp) return;
+              let pp = null;
+              if ("string" === typeof yp.subLanguage) {
+                if (!Zp[yp.subLanguage]) return void Jp.addText(Lp);
+                pp = rp(yp.subLanguage, Lp, !0, sp[yp.subLanguage]), sp[yp.subLanguage] = pp._top
+              } else pp = dp(Lp, yp.subLanguage.length ? yp.subLanguage : null);
+              yp.relevance > 0 && (kp += pp.relevance), Jp.__addSublanguage(pp._emitter, pp.language)
+            }() : Bp(), Lp = ""
           }
 
-          function mT(TT, wT) {
-            "" !== TT && (gT.startScope(wT), gT.addText(TT), gT.endScope())
+          function bp(pp, op) {
+            "" !== pp && (Jp.startScope(op), Jp.addText(pp), Jp.endScope())
           }
 
-          function WT(TT, wT) {
-            let NT = 1;
-            const dT = wT.length - 1;
-            for (; NT <= dT;) {
-              if (!TT._emit[NT]) {
-                NT++;
+          function jp(pp, op) {
+            let gp = 1;
+            const Zp = op.length - 1;
+            for (; gp <= Zp;) {
+              if (!pp._emit[gp]) {
+                gp++;
                 continue
               }
-              const dT = fT.classNameAliases[TT[NT]] || TT[NT],
-                yT = wT[NT];
-              dT ? mT(yT, dT) : (eT = yT, oT(), eT = ""), NT++
+              const Zp = Sp.classNameAliases[pp[gp]] || pp[gp],
+                Tp = op[gp];
+              Zp ? bp(Tp, Zp) : (Lp = Tp, Bp(), Lp = ""), gp++
             }
           }
 
-          function BT(TT, wT) {
-            return TT.scope && "string" === typeof TT.scope && gT.openNode(fT.classNameAliases[TT.scope] || TT.scope), TT.beginScope && (TT.beginScope._wrap ? (mT(eT, fT.classNameAliases[TT.beginScope._wrap] || TT.beginScope._wrap), eT = "") : TT.beginScope._multi && (WT(TT.beginScope, wT), eT = "")), lT = Object.create(TT, {
+          function qp(pp, op) {
+            return pp.scope && "string" === typeof pp.scope && Jp.openNode(Sp.classNameAliases[pp.scope] || pp.scope), pp.beginScope && (pp.beginScope._wrap ? (bp(Lp, Sp.classNameAliases[pp.beginScope._wrap] || pp.beginScope._wrap), Lp = "") : pp.beginScope._multi && (jp(pp.beginScope, op), Lp = "")), yp = Object.create(pp, {
               parent: {
-                value: lT
+                value: yp
               }
-            }), lT
+            }), yp
           }
 
-          function FT(TT, wT, dT) {
-            let yT = function(TT, wT) {
-              const NT = TT && TT.exec(wT);
-              return NT && 0 === NT.index
-            }(TT.endRe, dT);
-            if (yT) {
-              if (TT["on:end"]) {
-                const dT = new NT(TT);
-                TT["on:end"](wT, dT), dT.isMatchIgnored && (yT = !1)
+          function Cp(pp, op, Zp) {
+            let Tp = function(pp, op) {
+              const gp = pp && pp.exec(op);
+              return gp && 0 === gp.index
+            }(pp.endRe, Zp);
+            if (Tp) {
+              if (pp["on:end"]) {
+                const Zp = new gp(pp);
+                pp["on:end"](op, Zp), Zp.isMatchIgnored && (Tp = !1)
               }
-              if (yT) {
-                for (; TT.endsParent && TT.parent;) TT = TT.parent;
-                return TT
+              if (Tp) {
+                for (; pp.endsParent && pp.parent;) pp = pp.parent;
+                return pp
               }
             }
-            if (TT.endsWithParent) return FT(TT.parent, wT, dT)
+            if (pp.endsWithParent) return Cp(pp.parent, op, Zp)
           }
 
-          function RT(TT) {
-            return 0 === lT.matcher.regexIndex ? (eT += TT[0], 1) : (cT = !0, 0)
+          function ip(pp) {
+            return 0 === yp.matcher.regexIndex ? (Lp += pp[0], 1) : (Xp = !0, 0)
           }
 
-          function ST(TT) {
-            const NT = TT[0],
-              dT = wT.substring(TT.index),
-              yT = FT(lT, TT, dT);
-            if (!yT) return ow;
-            const rT = lT;
-            lT.endScope && lT.endScope._wrap ? (hT(), mT(NT, lT.endScope._wrap)) : lT.endScope && lT.endScope._multi ? (hT(), WT(lT.endScope, TT)) : rT.skip ? eT += NT : (rT.returnEnd || rT.excludeEnd || (eT += NT), hT(), rT.excludeEnd && (eT = NT));
+          function Up(pp) {
+            const gp = pp[0],
+              Zp = op.substring(pp.index),
+              Tp = Cp(yp, pp, Zp);
+            if (!Tp) return Io;
+            const zp = yp;
+            yp.endScope && yp.endScope._wrap ? (lp(), bp(gp, yp.endScope._wrap)) : yp.endScope && yp.endScope._multi ? (lp(), jp(yp.endScope, pp)) : zp.skip ? Lp += gp : (zp.returnEnd || zp.excludeEnd || (Lp += gp), lp(), zp.excludeEnd && (Lp = gp));
             do {
-              lT.scope && gT.closeNode(), lT.skip || lT.subLanguage || (LT += lT.relevance), lT = lT.parent
-            } while (lT !== yT.parent);
-            return yT.starts && BT(yT.starts, TT), rT.returnEnd ? 0 : NT.length
+              yp.scope && Jp.closeNode(), yp.skip || yp.subLanguage || (kp += yp.relevance), yp = yp.parent
+            } while (yp !== Tp.parent);
+            return Tp.starts && qp(Tp.starts, pp), zp.returnEnd ? 0 : gp.length
           }
-          let MT = {};
+          let Vp = {};
 
-          function uT(dT, rT) {
-            const YT = rT && rT[0];
-            if (eT += dT, null == YT) return hT(), 0;
-            if ("Jh" === MT.type && "end" === rT.type && MT.index === rT.index && "" === YT) {
-              if (eT += wT.slice(rT.index, rT.index + 1), !xT) {
-                const wT = new Error(`0 width match regex (${TT})`);
-                throw wT.languageName = TT, wT.badRule = MT.rule, wT
+          function vp(Zp, zp) {
+            const Dp = zp && zp[0];
+            if (Lp += Zp, null == Dp) return lp(), 0;
+            if ("vl" === Vp.type && "end" === zp.type && Vp.index === zp.index && "" === Dp) {
+              if (Lp += op.slice(zp.index, zp.index + 1), !Op) {
+                const op = new Error(`0 width match regex (${pp})`);
+                throw op.languageName = pp, op.badRule = Vp.rule, op
               }
               return 1
             }
-            if (MT = rT, "Jh" === rT.type) return function(TT) {
-              const wT = TT[0],
-                dT = TT.rule,
-                yT = new NT(dT),
-                rT = [dT.__beforeBegin, dT["on:begin"]];
-              for (const NT of rT)
-                if (NT && (NT(TT, yT), yT.isMatchIgnored)) return RT(wT);
-              return dT.skip ? eT += wT : (dT.excludeBegin && (eT += wT), hT(), dT.returnBegin || dT.excludeBegin || (eT = wT)), BT(dT, TT), dT.returnBegin ? 0 : wT.length
-            }(rT);
-            if ("illegal" === rT.type && !yT) {
-              const TT = new Error('Illegal lexeme "' + YT + '" for mode "' + (lT.scope || "<unnamed>") + '"');
-              throw TT.mode = lT, TT
+            if (Vp = zp, "vl" === zp.type) return function(pp) {
+              const op = pp[0],
+                Zp = pp.rule,
+                Tp = new gp(Zp),
+                zp = [Zp.__beforeBegin, Zp["on:begin"]];
+              for (const gp of zp)
+                if (gp && (gp(pp, Tp), Tp.isMatchIgnored)) return ip(op);
+              return Zp.skip ? Lp += op : (Zp.excludeBegin && (Lp += op), lp(), Zp.returnBegin || Zp.excludeBegin || (Lp = op)), qp(Zp, pp), Zp.returnBegin ? 0 : op.length
+            }(zp);
+            if ("illegal" === zp.type && !Tp) {
+              const pp = new Error('Illegal lexeme "' + Dp + '" for mode "' + (yp.scope || "<unnamed>") + '"');
+              throw pp.mode = yp, pp
             }
-            if ("end" === rT.type) {
-              const TT = ST(rT);
-              if (TT !== ow) return TT
+            if ("end" === zp.type) {
+              const pp = Up(zp);
+              if (pp !== Io) return pp
             }
-            if ("illegal" === rT.type && "" === YT) return eT += "\n", 1;
-            if (iT > 1e5 && iT > 3 * rT.index) {
+            if ("illegal" === zp.type && "" === Dp) return Lp += "\n", 1;
+            if (np > 1e5 && np > 3 * zp.index) {
               throw new Error("potential infinite loop, way more iterations than matches")
             }
-            return eT += YT, YT.length
+            return Lp += Dp, Dp.length
           }
-          const fT = kT(TT);
-          if (!fT) throw QT(YT.replace("{}", TT)), new Error('Unknown language: "' + TT + '"');
-          const XT = yw(fT);
-          let UT = "",
-            lT = rT || XT;
-          const bT = {},
-            gT = new VT.__emitter(VT);
+          const Sp = Rp(pp);
+          if (!Sp) throw Np(Dp.replace("{}", pp)), new Error('Unknown language: "' + pp + '"');
+          const Fp = zo(Sp);
+          let Ap = "",
+            yp = zp || Fp;
+          const sp = {},
+            Jp = new Ip.__emitter(Ip);
           ! function() {
-            const TT = [];
-            for (let wT = lT; wT !== fT; wT = wT.parent) wT.scope && TT.unshift(wT.scope);
-            TT.forEach((TT => gT.openNode(TT)))
+            const pp = [];
+            for (let op = yp; op !== Sp; op = op.parent) op.scope && pp.unshift(op.scope);
+            pp.forEach((pp => Jp.openNode(pp)))
           }();
-          let eT = "",
-            LT = 0,
-            ET = 0,
-            iT = 0,
-            cT = !1;
+          let Lp = "",
+            kp = 0,
+            Mp = 0,
+            np = 0,
+            Xp = !1;
           try {
-            if (fT.__emitTokens) fT.__emitTokens(wT, gT);
+            if (Sp.__emitTokens) Sp.__emitTokens(op, Jp);
             else {
-              for (lT.matcher.considerAll();;) {
-                iT++, cT ? cT = !1 : lT.matcher.considerAll(), lT.matcher.lastIndex = ET;
-                const TT = lT.matcher.exec(wT);
-                if (!TT) break;
-                const NT = uT(wT.substring(ET, TT.index), TT);
-                ET = TT.index + NT
+              for (yp.matcher.considerAll();;) {
+                np++, Xp ? Xp = !1 : yp.matcher.considerAll(), yp.matcher.lastIndex = Mp;
+                const pp = yp.matcher.exec(op);
+                if (!pp) break;
+                const gp = vp(op.substring(Mp, pp.index), pp);
+                Mp = pp.index + gp
               }
-              uT(wT.substring(ET))
+              vp(op.substring(Mp))
             }
-            return gT.finalize(), UT = gT.toHTML(), {
-              language: TT,
-              value: UT,
-              relevance: LT,
+            return Jp.finalize(), Ap = Jp.toHTML(), {
+              language: pp,
+              value: Ap,
+              relevance: kp,
               illegal: !1,
-              _emitter: gT,
-              _top: lT
+              _emitter: Jp,
+              _top: yp
             }
-          } catch (KT) {
-            if (KT.message && KT.message.includes("Illegal")) return {
-              language: TT,
-              value: Yw(wT),
+          } catch (mp) {
+            if (mp.message && mp.message.includes("Illegal")) return {
+              language: pp,
+              value: ao(op),
               illegal: !0,
               relevance: 0,
               _illegalBy: {
-                message: KT.message,
-                index: ET,
-                context: wT.slice(ET - 100, ET + 100),
-                mode: KT.mode,
-                resultSoFar: UT
+                message: mp.message,
+                index: Mp,
+                context: op.slice(Mp - 100, Mp + 100),
+                mode: mp.mode,
+                resultSoFar: Ap
               },
-              _emitter: gT
+              _emitter: Jp
             };
-            if (xT) return {
-              language: TT,
-              value: Yw(wT),
+            if (Op) return {
+              language: pp,
+              value: ao(op),
               illegal: !1,
               relevance: 0,
-              errorRaised: KT,
-              _emitter: gT,
-              _top: lT
+              errorRaised: mp,
+              _emitter: Jp,
+              _top: yp
             };
-            throw KT
+            throw mp
           }
         }
 
-        function DT(TT, wT) {
-          wT = wT || VT.languages || Object.keys(dT);
-          const NT = function(TT) {
-              const wT = {
-                value: Yw(TT),
+        function dp(pp, op) {
+          op = op || Ip.languages || Object.keys(Zp);
+          const gp = function(pp) {
+              const op = {
+                value: ao(pp),
                 illegal: !1,
                 relevance: 0,
-                _top: GT,
-                _emitter: new VT.__emitter(VT)
+                _top: ap,
+                _emitter: new Ip.__emitter(Ip)
               };
-              return wT._emitter.addText(TT), wT
-            }(TT),
-            yT = wT.filter(kT).filter(UT).map((wT => AT(wT, TT, !1)));
-          yT.unshift(NT);
-          const rT = yT.sort(((TT, wT) => {
-              if (TT.relevance !== wT.relevance) return wT.relevance - TT.relevance;
-              if (TT.language && wT.language) {
-                if (kT(TT.language).supersetOf === wT.language) return 1;
-                if (kT(wT.language).supersetOf === TT.language) return -1
+              return op._emitter.addText(pp), op
+            }(pp),
+            Tp = op.filter(Rp).filter(Ap).map((op => rp(op, pp, !1)));
+          Tp.unshift(gp);
+          const zp = Tp.sort(((pp, op) => {
+              if (pp.relevance !== op.relevance) return op.relevance - pp.relevance;
+              if (pp.language && op.language) {
+                if (Rp(pp.language).supersetOf === op.language) return 1;
+                if (Rp(op.language).supersetOf === pp.language) return -1
               }
               return 0
             })),
-            [xT, YT] = rT,
-            oT = xT;
-          return oT.secondBest = YT, oT
+            [Op, Dp] = zp,
+            Bp = Op;
+          return Bp.secondBest = Dp, Bp
         }
 
-        function MT(TT) {
-          let wT = null;
-          const NT = function(TT) {
-            let wT = TT.className + " ";
-            wT += TT.parentNode ? TT.parentNode.className : "";
-            const NT = VT.languageDetectRe.exec(wT);
-            if (NT) {
-              const wT = kT(NT[1]);
-              return wT || (HT(YT.replace("{}", NT[1])), HT("Falling back to no-highlight mode for this block.", TT)), wT ? NT[1] : "no-highlight"
+        function Vp(pp) {
+          let op = null;
+          const gp = function(pp) {
+            let op = pp.className + " ";
+            op += pp.parentNode ? pp.parentNode.className : "";
+            const gp = Ip.languageDetectRe.exec(op);
+            if (gp) {
+              const op = Rp(gp[1]);
+              return op || (po(Dp.replace("{}", gp[1])), po("Falling back to no-highlight mode for this block.", pp)), op ? gp[1] : "no-highlight"
             }
-            return wT.split(/\s+/).find((TT => RT(TT) || kT(TT)))
-          }(TT);
-          if (RT(NT)) return;
-          if (lT("before:highlightElement", {
-              el: TT,
-              language: NT
-            }), TT.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", TT);
-          if (TT.children.length > 0 && (VT.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(TT)), VT.throwUnescapedHTML)) {
-            throw new xw("One of your code blocks includes unescaped HTML.", TT.innerHTML)
+            return op.split(/\s+/).find((pp => ip(pp) || Rp(pp)))
+          }(pp);
+          if (ip(gp)) return;
+          if (yp("before:highlightElement", {
+              el: pp,
+              language: gp
+            }), pp.dataset.highlighted) return void console.log("Element previously highlighted. To highlight again, first unset `dataset.highlighted`.", pp);
+          if (pp.children.length > 0 && (Ip.ignoreUnescapedHTML || (console.warn("One of your code blocks includes unescaped HTML. This is a potentially serious security risk."), console.warn("https://github.com/highlightjs/highlight.js/wiki/security"), console.warn("The element with unescaped HTML:"), console.warn(pp)), Ip.throwUnescapedHTML)) {
+            throw new Do("One of your code blocks includes unescaped HTML.", pp.innerHTML)
           }
-          wT = TT;
-          const dT = wT.textContent,
-            rT = NT ? ST(dT, {
-              language: NT,
+          op = pp;
+          const Zp = op.textContent,
+            zp = gp ? Up(Zp, {
+              language: gp,
               ignoreIllegals: !0
-            }) : DT(dT);
-          TT.innerHTML = rT.value, TT.dataset.highlighted = "yes",
-            function(TT, wT, NT) {
-              const dT = wT && yT[wT] || NT;
-              TT.classList.add("hljs"), TT.classList.add(`language-${dT}`)
-            }(TT, NT, rT.language), TT.result = {
-              language: rT.language,
-              re: rT.relevance,
-              relevance: rT.relevance
-            }, rT.secondBest && (TT.secondBest = {
-              language: rT.secondBest.language,
-              relevance: rT.secondBest.relevance
-            }), lT("after:highlightElement", {
-              el: TT,
-              result: rT,
-              text: dT
+            }) : dp(Zp);
+          pp.innerHTML = zp.value, pp.dataset.highlighted = "yes",
+            function(pp, op, gp) {
+              const Zp = op && Tp[op] || gp;
+              pp.classList.add("hljs"), pp.classList.add(`language-${Zp}`)
+            }(pp, gp, zp.language), pp.result = {
+              language: zp.language,
+              re: zp.relevance,
+              relevance: zp.relevance
+            }, zp.secondBest && (pp.secondBest = {
+              language: zp.secondBest.language,
+              relevance: zp.secondBest.relevance
+            }), yp("after:highlightElement", {
+              el: pp,
+              result: zp,
+              text: Zp
             })
         }
-        let uT = !1;
+        let vp = !1;
 
-        function fT() {
-          if ("loading" === document.readyState) return uT || window.addEventListener("DOMContentLoaded", (function() {
-            fT()
-          }), !1), void(uT = !0);
-          document.querySelectorAll(VT.cssSelector).forEach(MT)
+        function Sp() {
+          if ("loading" === document.readyState) return vp || window.addEventListener("DOMContentLoaded", (function() {
+            Sp()
+          }), !1), void(vp = !0);
+          document.querySelectorAll(Ip.cssSelector).forEach(Vp)
         }
 
-        function kT(TT) {
-          return TT = (TT || "").toLowerCase(), dT[TT] || dT[yT[TT]]
+        function Rp(pp) {
+          return pp = (pp || "").toLowerCase(), Zp[pp] || Zp[Tp[pp]]
         }
 
-        function XT(TT, wT) {
+        function Fp(pp, op) {
           let {
-            languageName: NT
-          } = wT;
-          "string" === typeof TT && (TT = [TT]), TT.forEach((TT => {
-            yT[TT.toLowerCase()] = NT
+            languageName: gp
+          } = op;
+          "string" === typeof pp && (pp = [pp]), pp.forEach((pp => {
+            Tp[pp.toLowerCase()] = gp
           }))
         }
 
-        function UT(TT) {
-          const wT = kT(TT);
-          return wT && !wT.disableAutodetect
+        function Ap(pp) {
+          const op = Rp(pp);
+          return op && !op.disableAutodetect
         }
 
-        function lT(TT, wT) {
-          const NT = TT;
-          rT.forEach((function(TT) {
-            TT[NT] && TT[NT](wT)
+        function yp(pp, op) {
+          const gp = pp;
+          zp.forEach((function(pp) {
+            pp[gp] && pp[gp](op)
           }))
         }
-        Object.assign(TT, {
-          highlight: ST,
-          highlightAuto: DT,
-          highlightAll: fT,
-          highlightElement: MT,
-          highlightBlock: function(TT) {
-            return Tw("10.7.0", "highlightBlock will be removed entirely in v12.0"), Tw("10.7.0", "Please use highlightElement now."), MT(TT)
+        Object.assign(pp, {
+          highlight: Up,
+          highlightAuto: dp,
+          highlightAll: Sp,
+          highlightElement: Vp,
+          highlightBlock: function(pp) {
+            return oo("10.7.0", "highlightBlock will be removed entirely in v12.0"), oo("10.7.0", "Please use highlightElement now."), Vp(pp)
           },
-          configure: function(TT) {
-            VT = Gw(VT, TT)
+          configure: function(pp) {
+            Ip = Bo(Ip, pp)
           },
           initHighlighting: () => {
-            fT(), Tw("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
+            Sp(), oo("10.6.0", "initHighlighting() deprecated.  Use highlightAll() now.")
           },
           initHighlightingOnLoad: function() {
-            fT(), Tw("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
+            Sp(), oo("10.6.0", "initHighlightingOnLoad() deprecated.  Use highlightAll() now.")
           },
-          registerLanguage: function(wT, NT) {
-            let yT = null;
+          registerLanguage: function(op, gp) {
+            let Tp = null;
             try {
-              yT = NT(TT)
-            } catch (rT) {
-              if (QT("Language definition for '{}' could not be registered.".replace("{}", wT)), !xT) throw rT;
-              QT(rT), yT = GT
+              Tp = gp(pp)
+            } catch (zp) {
+              if (Np("Language definition for '{}' could not be registered.".replace("{}", op)), !Op) throw zp;
+              Np(zp), Tp = ap
             }
-            yT.name || (yT.name = wT), dT[wT] = yT, yT.rawDefinition = NT.bind(null, TT), yT.aliases && XT(yT.aliases, {
-              languageName: wT
+            Tp.name || (Tp.name = op), Zp[op] = Tp, Tp.rawDefinition = gp.bind(null, pp), Tp.aliases && Fp(Tp.aliases, {
+              languageName: op
             })
           },
-          unregisterLanguage: function(TT) {
-            delete dT[TT];
-            for (const wT of Object.keys(yT)) yT[wT] === TT && delete yT[wT]
+          unregisterLanguage: function(pp) {
+            delete Zp[pp];
+            for (const op of Object.keys(Tp)) Tp[op] === pp && delete Tp[op]
           },
           listLanguages: function() {
-            return Object.keys(dT)
+            return Object.keys(Zp)
           },
-          getLanguage: kT,
-          registerAliases: XT,
-          autoDetection: UT,
-          inherit: Gw,
-          addPlugin: function(TT) {
-            ! function(TT) {
-              TT["before:highlightBlock"] && !TT["before:highlightElement"] && (TT["before:highlightElement"] = wT => {
-                TT["before:highlightBlock"](Object.assign({
-                  block: wT.el
-                }, wT))
-              }), TT["after:highlightBlock"] && !TT["after:highlightElement"] && (TT["after:highlightElement"] = wT => {
-                TT["after:highlightBlock"](Object.assign({
-                  block: wT.el
-                }, wT))
+          getLanguage: Rp,
+          registerAliases: Fp,
+          autoDetection: Ap,
+          inherit: Bo,
+          addPlugin: function(pp) {
+            ! function(pp) {
+              pp["before:highlightBlock"] && !pp["before:highlightElement"] && (pp["before:highlightElement"] = op => {
+                pp["before:highlightBlock"](Object.assign({
+                  block: op.el
+                }, op))
+              }), pp["after:highlightBlock"] && !pp["after:highlightElement"] && (pp["after:highlightElement"] = op => {
+                pp["after:highlightBlock"](Object.assign({
+                  block: op.el
+                }, op))
               })
-            }(TT), rT.push(TT)
+            }(pp), zp.push(pp)
           },
-          removePlugin: function(TT) {
-            const wT = rT.indexOf(TT); - 1 !== wT && rT.splice(wT, 1)
+          removePlugin: function(pp) {
+            const op = zp.indexOf(pp); - 1 !== op && zp.splice(op, 1)
           }
-        }), TT.debugMode = function() {
-          xT = !1
-        }, TT.safeMode = function() {
-          xT = !0
-        }, TT.versionString = "11.11.1", TT.regex = {
-          concat: BT,
-          lookahead: hT,
-          either: FT,
-          optional: WT,
-          anyNumberOfTimes: mT
+        }), pp.debugMode = function() {
+          Op = !1
+        }, pp.safeMode = function() {
+          Op = !0
+        }, pp.versionString = "11.11.1", pp.regex = {
+          concat: qp,
+          lookahead: lp,
+          either: Cp,
+          optional: jp,
+          anyNumberOfTimes: bp
         };
-        for (const NT in zT) "object" === typeof zT[NT] && wT(zT[NT]);
-        return Object.assign(TT, zT), TT
+        for (const gp in wp) "object" === typeof wp[gp] && op(wp[gp]);
+        return Object.assign(pp, wp), pp
       },
-      hw = Vw({});
-    hw.newInstance = () => Vw({}), TT.exports = hw, hw.HighlightJS = hw, hw.default = hw
+      jo = bo({});
+    jo.newInstance = () => bo({}), pp.exports = jo, jo.HighlightJS = jo, jo.default = jo
   },
-  7164: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => dT
+  7337: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Zp
     });
-    const dT = NT(7171)
+    const Zp = gp(7346)
   },
-  7177: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => hT
+  7354: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => lp
     });
-    const dT = "[A-Za-z$_][0-9A-Za-z$_]*",
-      yT = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      rT = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      xT = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      YT = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      GT = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      oT = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      VT = [].concat(GT, xT, YT);
+    const Zp = "[A-Za-z$_][0-9A-Za-z$_]*",
+      Tp = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      zp = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Op = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      Dp = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      ap = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      Bp = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Ip = [].concat(ap, Op, Dp);
 
-    function hT(TT) {
-      const wT = TT.regex,
-        NT = dT,
-        hT = "<>",
-        mT = "</>",
-        WT = {
-          Jh: /<[A-Za-z0-9\\._:-]+/,
+    function lp(pp) {
+      const op = pp.regex,
+        gp = Zp,
+        lp = "<>",
+        bp = "</>",
+        jp = {
+          vl: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (TT, wT) => {
-            const NT = TT[0].length + TT.index,
-              dT = TT.input[NT];
-            if ("<" === dT || "," === dT) return void wT.ignoreMatch();
-            let yT;
-            ">" === dT && (((TT, wT) => {
+          isTrulyOpeningTag: (pp, op) => {
+            const gp = pp[0].length + pp.index,
+              Zp = pp.input[gp];
+            if ("<" === Zp || "," === Zp) return void op.ignoreMatch();
+            let Tp;
+            ">" === Zp && (((pp, op) => {
               let {
-                after: NT
-              } = wT;
-              const dT = "</" + TT[0].slice(1);
-              return -1 !== TT.input.indexOf(dT, NT)
-            })(TT, {
-              after: NT
-            }) || wT.ignoreMatch());
-            const rT = TT.input.substring(NT);
-            ((yT = rT.match(/^\s*=/)) || (yT = rT.match(/^\s+extends\s+/)) && 0 === yT.index) && wT.ignoreMatch()
+                after: gp
+              } = op;
+              const Zp = "</" + pp[0].slice(1);
+              return -1 !== pp.input.indexOf(Zp, gp)
+            })(pp, {
+              after: gp
+            }) || op.ignoreMatch());
+            const zp = pp.input.substring(gp);
+            ((Tp = zp.match(/^\s*=/)) || (Tp = zp.match(/^\s+extends\s+/)) && 0 === Tp.index) && op.ignoreMatch()
           }
         },
-        BT = {
-          $pattern: dT,
-          keyword: yT,
-          literal: rT,
-          built_in: VT,
-          "variable.language": oT
+        qp = {
+          $pattern: Zp,
+          keyword: Tp,
+          literal: zp,
+          built_in: Ip,
+          "variable.language": Bp
         },
-        FT = "[0-9](_?[0-9])*",
-        RT = `\\.(${FT})`,
-        ST = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        AT = {
+        Cp = "[0-9](_?[0-9])*",
+        ip = `\\.(${Cp})`,
+        Up = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        rp = {
           className: "number",
           variants: [{
-            Jh: `(\\b(${ST})((${RT})|\\.)?|(${RT}))[eE][+-]?(${FT})\\b`
+            vl: `(\\b(${Up})((${ip})|\\.)?|(${ip}))[eE][+-]?(${Cp})\\b`
           }, {
-            Jh: `\\b(${ST})\\b((${RT})\\b|\\.)?|(${RT})\\b`
+            vl: `\\b(${Up})\\b((${ip})\\b|\\.)?|(${ip})\\b`
           }, {
-            Jh: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            vl: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            Jh: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            vl: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            Jh: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            vl: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            Jh: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            vl: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            Jh: "\\b0[0-7]+n?\\b"
+            vl: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        DT = {
+        dp = {
           className: "subst",
-          Jh: "\\$\\{",
+          vl: "\\$\\{",
           end: "\\}",
-          keywords: BT,
+          keywords: qp,
           contains: []
         },
-        MT = {
-          Jh: ".?html`",
+        Vp = {
+          vl: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [TT.BACKSLASH_ESCAPE, DT],
+            contains: [pp.BACKSLASH_ESCAPE, dp],
             subLanguage: "xml"
           }
         },
-        uT = {
-          Jh: ".?css`",
+        vp = {
+          vl: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [TT.BACKSLASH_ESCAPE, DT],
+            contains: [pp.BACKSLASH_ESCAPE, dp],
             subLanguage: "css"
           }
         },
-        fT = {
-          Jh: ".?gql`",
+        Sp = {
+          vl: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [TT.BACKSLASH_ESCAPE, DT],
+            contains: [pp.BACKSLASH_ESCAPE, dp],
             subLanguage: "graphql"
           }
         },
-        kT = {
+        Rp = {
           className: "string",
-          Jh: "`",
+          vl: "`",
           end: "`",
-          contains: [TT.BACKSLASH_ESCAPE, DT]
+          contains: [pp.BACKSLASH_ESCAPE, dp]
         },
-        XT = {
+        Fp = {
           className: "comment",
-          variants: [TT.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [pp.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              Jh: "(?=@[A-Za-z]+)",
+              vl: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                Jh: "@[A-Za-z]+"
+                vl: "@[A-Za-z]+"
               }, {
                 className: "type",
-                Jh: "\\{",
+                vl: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                Jh: NT + "(?=\\s*(-)|$)",
+                vl: gp + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                Jh: /(?=[^\n])\s/,
+                vl: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), TT.C_BLOCK_COMMENT_MODE, TT.C_LINE_COMMENT_MODE]
+          }), pp.C_BLOCK_COMMENT_MODE, pp.C_LINE_COMMENT_MODE]
         },
-        UT = [TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, {
+        Ap = [pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, {
           match: /\$\d+/
-        }, AT];
-      DT.contains = UT.concat({
-        Jh: /\{/,
+        }, rp];
+      dp.contains = Ap.concat({
+        vl: /\{/,
         end: /\}/,
-        keywords: BT,
-        contains: ["self"].concat(UT)
+        keywords: qp,
+        contains: ["self"].concat(Ap)
       });
-      const lT = [].concat(XT, DT.contains),
-        bT = lT.concat([{
-          Jh: /(\s*)\(/,
+      const yp = [].concat(Fp, dp.contains),
+        sp = yp.concat([{
+          vl: /(\s*)\(/,
           end: /\)/,
-          keywords: BT,
-          contains: ["self"].concat(lT)
+          keywords: qp,
+          contains: ["self"].concat(yp)
         }]),
-        gT = {
+        Jp = {
           className: "params",
-          Jh: /(\s*)\(/,
+          vl: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: BT,
-          contains: bT
+          keywords: qp,
+          contains: sp
         },
-        eT = {
+        Lp = {
           variants: [{
-            match: [/class/, /\s+/, NT, /\s+/, /extends/, /\s+/, wT.concat(NT, "(", wT.concat(/\./, NT), ")*")],
+            match: [/class/, /\s+/, gp, /\s+/, /extends/, /\s+/, op.concat(gp, "(", op.concat(/\./, gp), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1152,24 +1152,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, NT],
+            match: [/class/, /\s+/, gp],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        LT = {
+        kp = {
           relevance: 0,
-          match: wT.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: op.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...xT, ...YT]
+            _: [...Op, ...Dp]
           }
         },
-        ET = {
+        Mp = {
           variants: [{
-            match: [/function/, /\s+/, NT, /(?=\s*\()/]
+            match: [/function/, /\s+/, gp, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1178,53 +1178,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [gT],
+          contains: [Jp],
           illegal: /%/
         };
-      const iT = {
-        match: wT.concat(/\b/, (cT = [...GT, "super", "import"].map((TT => `${TT}\\s*\\(`)), wT.concat("(?!", cT.join("|"), ")")), NT, wT.lookahead(/\s*\(/)),
+      const np = {
+        match: op.concat(/\b/, (Xp = [...ap, "super", "import"].map((pp => `${pp}\\s*\\(`)), op.concat("(?!", Xp.join("|"), ")")), gp, op.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var cT;
-      const KT = {
-          Jh: wT.concat(/\./, wT.lookahead(wT.concat(NT, /(?![0-9A-Za-z$_(])/))),
-          end: NT,
+      var Xp;
+      const mp = {
+          vl: op.concat(/\./, op.lookahead(op.concat(gp, /(?![0-9A-Za-z$_(])/))),
+          end: gp,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        jT = {
-          match: [/get|set/, /\s+/, NT, /(?=\()/],
+        Wp = {
+          match: [/get|set/, /\s+/, gp, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            Jh: /\(\)/
-          }, gT]
+            vl: /\(\)/
+          }, Jp]
         },
-        PT = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + TT.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        qT = {
-          match: [/const|var|let/, /\s+/, NT, /\s*/, /=\s*/, /(async\s*)?/, wT.lookahead(PT)],
+        cp = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + pp.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        Gp = {
+          match: [/const|var|let/, /\s+/, gp, /\s*/, /=\s*/, /(async\s*)?/, op.lookahead(cp)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [gT]
+          contains: [Jp]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: BT,
+        keywords: qp,
         exports: {
-          PARAMS_CONTAINS: bT,
-          CLASS_REFERENCE: LT
+          PARAMS_CONTAINS: sp,
+          CLASS_REFERENCE: kp
         },
         illegal: /#(?![$_A-z])/,
-        contains: [TT.SHEBANG({
+        contains: [pp.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1232,265 +1232,265 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          Jh: /^\s*['"]use (strict|asm)['"]/
-        }, TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, XT, {
+          vl: /^\s*['"]use (strict|asm)['"]/
+        }, pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, Fp, {
           match: /\$\d+/
-        }, AT, LT, {
+        }, rp, kp, {
           scope: "attr",
-          match: NT + wT.lookahead(":"),
+          match: gp + op.lookahead(":"),
           relevance: 0
-        }, qT, {
-          Jh: "(" + TT.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, Gp, {
+          vl: "(" + pp.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [XT, TT.REGEXP_MODE, {
+          contains: [Fp, pp.REGEXP_MODE, {
             className: "function",
-            Jh: PT,
+            vl: cp,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                Jh: TT.UNDERSCORE_IDENT_RE,
+                vl: pp.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                Jh: /\(\s*\)/,
+                vl: /\(\s*\)/,
                 skip: !0
               }, {
-                Jh: /(\s*)\(/,
+                vl: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: BT,
-                contains: bT
+                keywords: qp,
+                contains: sp
               }]
             }]
           }, {
-            Jh: /,/,
+            vl: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              Jh: hT,
-              end: mT
+              vl: lp,
+              end: bp
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              Jh: WT.Jh,
-              "on:begin": WT.isTrulyOpeningTag,
-              end: WT.end
+              vl: jp.vl,
+              "on:begin": jp.isTrulyOpeningTag,
+              end: jp.end
             }],
             subLanguage: "xml",
             contains: [{
-              Jh: WT.Jh,
-              end: WT.end,
+              vl: jp.vl,
+              end: jp.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, ET, {
+        }, Mp, {
           beginKeywords: "while if switch catch for"
         }, {
-          Jh: "\\b(?!function)" + TT.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          vl: "\\b(?!function)" + pp.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [gT, TT.inherit(TT.TITLE_MODE, {
-            Jh: NT,
+          contains: [Jp, pp.inherit(pp.TITLE_MODE, {
+            vl: gp,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, KT, {
-          match: "\\$" + NT,
+        }, mp, {
+          match: "\\$" + gp,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [gT]
-        }, iT, {
+          contains: [Jp]
+        }, np, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, eT, jT, {
+        }, Lp, Wp, {
           match: /\$[(.]/
         }]
       }
     }
   },
-  7185: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => mT
+  7360: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => bp
     });
-    const dT = "[A-Za-z$_][0-9A-Za-z$_]*",
-      yT = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
-      rT = ["true", "false", "null", "undefined", "NaN", "Infinity"],
-      xT = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
-      YT = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
-      GT = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
-      oT = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
-      VT = [].concat(GT, xT, YT);
+    const Zp = "[A-Za-z$_][0-9A-Za-z$_]*",
+      Tp = ["as", "in", "of", "if", "for", "while", "finally", "var", "new", "function", "do", "return", "void", "else", "break", "catch", "instanceof", "with", "throw", "case", "default", "try", "switch", "continue", "typeof", "delete", "let", "yield", "const", "class", "debugger", "async", "await", "static", "import", "from", "export", "extends", "using"],
+      zp = ["true", "false", "null", "undefined", "NaN", "Infinity"],
+      Op = ["Object", "Function", "Boolean", "Symbol", "Math", "Date", "Number", "BigInt", "String", "RegExp", "Array", "Float32Array", "Float64Array", "Int8Array", "Uint8Array", "Uint8ClampedArray", "Int16Array", "Int32Array", "Uint16Array", "Uint32Array", "BigInt64Array", "BigUint64Array", "Set", "Map", "WeakSet", "WeakMap", "ArrayBuffer", "SharedArrayBuffer", "Atomics", "DataView", "JSON", "Promise", "Generator", "GeneratorFunction", "AsyncFunction", "Reflect", "Proxy", "Intl", "WebAssembly"],
+      Dp = ["Error", "EvalError", "InternalError", "RangeError", "ReferenceError", "SyntaxError", "TypeError", "URIError"],
+      ap = ["setInterval", "setTimeout", "clearInterval", "clearTimeout", "require", "exports", "eval", "isFinite", "isNaN", "parseFloat", "parseInt", "decodeURI", "decodeURIComponent", "encodeURI", "encodeURIComponent", "escape", "unescape"],
+      Bp = ["arguments", "this", "super", "console", "window", "document", "localStorage", "sessionStorage", "module", "global"],
+      Ip = [].concat(ap, Op, Dp);
 
-    function hT(TT) {
-      const wT = TT.regex,
-        NT = dT,
-        hT = "<>",
-        mT = "</>",
-        WT = {
-          Jh: /<[A-Za-z0-9\\._:-]+/,
+    function lp(pp) {
+      const op = pp.regex,
+        gp = Zp,
+        lp = "<>",
+        bp = "</>",
+        jp = {
+          vl: /<[A-Za-z0-9\\._:-]+/,
           end: /\/[A-Za-z0-9\\._:-]+>|\/>/,
-          isTrulyOpeningTag: (TT, wT) => {
-            const NT = TT[0].length + TT.index,
-              dT = TT.input[NT];
-            if ("<" === dT || "," === dT) return void wT.ignoreMatch();
-            let yT;
-            ">" === dT && (((TT, wT) => {
+          isTrulyOpeningTag: (pp, op) => {
+            const gp = pp[0].length + pp.index,
+              Zp = pp.input[gp];
+            if ("<" === Zp || "," === Zp) return void op.ignoreMatch();
+            let Tp;
+            ">" === Zp && (((pp, op) => {
               let {
-                after: NT
-              } = wT;
-              const dT = "</" + TT[0].slice(1);
-              return -1 !== TT.input.indexOf(dT, NT)
-            })(TT, {
-              after: NT
-            }) || wT.ignoreMatch());
-            const rT = TT.input.substring(NT);
-            ((yT = rT.match(/^\s*=/)) || (yT = rT.match(/^\s+extends\s+/)) && 0 === yT.index) && wT.ignoreMatch()
+                after: gp
+              } = op;
+              const Zp = "</" + pp[0].slice(1);
+              return -1 !== pp.input.indexOf(Zp, gp)
+            })(pp, {
+              after: gp
+            }) || op.ignoreMatch());
+            const zp = pp.input.substring(gp);
+            ((Tp = zp.match(/^\s*=/)) || (Tp = zp.match(/^\s+extends\s+/)) && 0 === Tp.index) && op.ignoreMatch()
           }
         },
-        BT = {
-          $pattern: dT,
-          keyword: yT,
-          literal: rT,
-          built_in: VT,
-          "variable.language": oT
+        qp = {
+          $pattern: Zp,
+          keyword: Tp,
+          literal: zp,
+          built_in: Ip,
+          "variable.language": Bp
         },
-        FT = "[0-9](_?[0-9])*",
-        RT = `\\.(${FT})`,
-        ST = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
-        AT = {
+        Cp = "[0-9](_?[0-9])*",
+        ip = `\\.(${Cp})`,
+        Up = "0|[1-9](_?[0-9])*|0[0-7]*[89][0-9]*",
+        rp = {
           className: "number",
           variants: [{
-            Jh: `(\\b(${ST})((${RT})|\\.)?|(${RT}))[eE][+-]?(${FT})\\b`
+            vl: `(\\b(${Up})((${ip})|\\.)?|(${ip}))[eE][+-]?(${Cp})\\b`
           }, {
-            Jh: `\\b(${ST})\\b((${RT})\\b|\\.)?|(${RT})\\b`
+            vl: `\\b(${Up})\\b((${ip})\\b|\\.)?|(${ip})\\b`
           }, {
-            Jh: "\\b(0|[1-9](_?[0-9])*)n\\b"
+            vl: "\\b(0|[1-9](_?[0-9])*)n\\b"
           }, {
-            Jh: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
+            vl: "\\b0[xX][0-9a-fA-F](_?[0-9a-fA-F])*n?\\b"
           }, {
-            Jh: "\\b0[bB][0-1](_?[0-1])*n?\\b"
+            vl: "\\b0[bB][0-1](_?[0-1])*n?\\b"
           }, {
-            Jh: "\\b0[oO][0-7](_?[0-7])*n?\\b"
+            vl: "\\b0[oO][0-7](_?[0-7])*n?\\b"
           }, {
-            Jh: "\\b0[0-7]+n?\\b"
+            vl: "\\b0[0-7]+n?\\b"
           }],
           relevance: 0
         },
-        DT = {
+        dp = {
           className: "subst",
-          Jh: "\\$\\{",
+          vl: "\\$\\{",
           end: "\\}",
-          keywords: BT,
+          keywords: qp,
           contains: []
         },
-        MT = {
-          Jh: ".?html`",
+        Vp = {
+          vl: ".?html`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [TT.BACKSLASH_ESCAPE, DT],
+            contains: [pp.BACKSLASH_ESCAPE, dp],
             subLanguage: "xml"
           }
         },
-        uT = {
-          Jh: ".?css`",
+        vp = {
+          vl: ".?css`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [TT.BACKSLASH_ESCAPE, DT],
+            contains: [pp.BACKSLASH_ESCAPE, dp],
             subLanguage: "css"
           }
         },
-        fT = {
-          Jh: ".?gql`",
+        Sp = {
+          vl: ".?gql`",
           end: "",
           starts: {
             end: "`",
             returnEnd: !1,
-            contains: [TT.BACKSLASH_ESCAPE, DT],
+            contains: [pp.BACKSLASH_ESCAPE, dp],
             subLanguage: "graphql"
           }
         },
-        kT = {
+        Rp = {
           className: "string",
-          Jh: "`",
+          vl: "`",
           end: "`",
-          contains: [TT.BACKSLASH_ESCAPE, DT]
+          contains: [pp.BACKSLASH_ESCAPE, dp]
         },
-        XT = {
+        Fp = {
           className: "comment",
-          variants: [TT.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
+          variants: [pp.COMMENT(/\/\*\*(?!\/)/, "\\*/", {
             relevance: 0,
             contains: [{
-              Jh: "(?=@[A-Za-z]+)",
+              vl: "(?=@[A-Za-z]+)",
               relevance: 0,
               contains: [{
                 className: "doctag",
-                Jh: "@[A-Za-z]+"
+                vl: "@[A-Za-z]+"
               }, {
                 className: "type",
-                Jh: "\\{",
+                vl: "\\{",
                 end: "\\}",
                 excludeEnd: !0,
                 excludeBegin: !0,
                 relevance: 0
               }, {
                 className: "variable",
-                Jh: NT + "(?=\\s*(-)|$)",
+                vl: gp + "(?=\\s*(-)|$)",
                 endsParent: !0,
                 relevance: 0
               }, {
-                Jh: /(?=[^\n])\s/,
+                vl: /(?=[^\n])\s/,
                 relevance: 0
               }]
             }]
-          }), TT.C_BLOCK_COMMENT_MODE, TT.C_LINE_COMMENT_MODE]
+          }), pp.C_BLOCK_COMMENT_MODE, pp.C_LINE_COMMENT_MODE]
         },
-        UT = [TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, {
+        Ap = [pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, {
           match: /\$\d+/
-        }, AT];
-      DT.contains = UT.concat({
-        Jh: /\{/,
+        }, rp];
+      dp.contains = Ap.concat({
+        vl: /\{/,
         end: /\}/,
-        keywords: BT,
-        contains: ["self"].concat(UT)
+        keywords: qp,
+        contains: ["self"].concat(Ap)
       });
-      const lT = [].concat(XT, DT.contains),
-        bT = lT.concat([{
-          Jh: /(\s*)\(/,
+      const yp = [].concat(Fp, dp.contains),
+        sp = yp.concat([{
+          vl: /(\s*)\(/,
           end: /\)/,
-          keywords: BT,
-          contains: ["self"].concat(lT)
+          keywords: qp,
+          contains: ["self"].concat(yp)
         }]),
-        gT = {
+        Jp = {
           className: "params",
-          Jh: /(\s*)\(/,
+          vl: /(\s*)\(/,
           end: /\)/,
           excludeBegin: !0,
           excludeEnd: !0,
-          keywords: BT,
-          contains: bT
+          keywords: qp,
+          contains: sp
         },
-        eT = {
+        Lp = {
           variants: [{
-            match: [/class/, /\s+/, NT, /\s+/, /extends/, /\s+/, wT.concat(NT, "(", wT.concat(/\./, NT), ")*")],
+            match: [/class/, /\s+/, gp, /\s+/, /extends/, /\s+/, op.concat(gp, "(", op.concat(/\./, gp), ")*")],
             scope: {
               1: "keyword",
               3: "title.class",
@@ -1498,24 +1498,24 @@ export const modules = {
               7: "title.class.inherited"
             }
           }, {
-            match: [/class/, /\s+/, NT],
+            match: [/class/, /\s+/, gp],
             scope: {
               1: "keyword",
               3: "title.class"
             }
           }]
         },
-        LT = {
+        kp = {
           relevance: 0,
-          match: wT.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
+          match: op.either(/\bJSON/, /\b[A-Z][a-z]+([A-Z][a-z]*|\d)*/, /\b[A-Z]{2,}([A-Z][a-z]+|\d)+([A-Z][a-z]*)*/, /\b[A-Z]{2,}[a-z]+([A-Z][a-z]+|\d)*([A-Z][a-z]*)*/),
           className: "title.class",
           keywords: {
-            _: [...xT, ...YT]
+            _: [...Op, ...Dp]
           }
         },
-        ET = {
+        Mp = {
           variants: [{
-            match: [/function/, /\s+/, NT, /(?=\s*\()/]
+            match: [/function/, /\s+/, gp, /(?=\s*\()/]
           }, {
             match: [/function/, /\s*(?=\()/]
           }],
@@ -1524,53 +1524,53 @@ export const modules = {
             3: "title.function"
           },
           label: "func.def",
-          contains: [gT],
+          contains: [Jp],
           illegal: /%/
         };
-      const iT = {
-        match: wT.concat(/\b/, (cT = [...GT, "super", "import"].map((TT => `${TT}\\s*\\(`)), wT.concat("(?!", cT.join("|"), ")")), NT, wT.lookahead(/\s*\(/)),
+      const np = {
+        match: op.concat(/\b/, (Xp = [...ap, "super", "import"].map((pp => `${pp}\\s*\\(`)), op.concat("(?!", Xp.join("|"), ")")), gp, op.lookahead(/\s*\(/)),
         className: "title.function",
         relevance: 0
       };
-      var cT;
-      const KT = {
-          Jh: wT.concat(/\./, wT.lookahead(wT.concat(NT, /(?![0-9A-Za-z$_(])/))),
-          end: NT,
+      var Xp;
+      const mp = {
+          vl: op.concat(/\./, op.lookahead(op.concat(gp, /(?![0-9A-Za-z$_(])/))),
+          end: gp,
           excludeBegin: !0,
           keywords: "prototype",
           className: "property",
           relevance: 0
         },
-        jT = {
-          match: [/get|set/, /\s+/, NT, /(?=\()/],
+        Wp = {
+          match: [/get|set/, /\s+/, gp, /(?=\()/],
           className: {
             1: "keyword",
             3: "title.function"
           },
           contains: [{
-            Jh: /\(\)/
-          }, gT]
+            vl: /\(\)/
+          }, Jp]
         },
-        PT = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + TT.UNDERSCORE_IDENT_RE + ")\\s*=>",
-        qT = {
-          match: [/const|var|let/, /\s+/, NT, /\s*/, /=\s*/, /(async\s*)?/, wT.lookahead(PT)],
+        cp = "(\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)|" + pp.UNDERSCORE_IDENT_RE + ")\\s*=>",
+        Gp = {
+          match: [/const|var|let/, /\s+/, gp, /\s*/, /=\s*/, /(async\s*)?/, op.lookahead(cp)],
           keywords: "async",
           className: {
             1: "keyword",
             3: "title.function"
           },
-          contains: [gT]
+          contains: [Jp]
         };
       return {
         name: "JavaScript",
         aliases: ["js", "jsx", "mjs", "cjs"],
-        keywords: BT,
+        keywords: qp,
         exports: {
-          PARAMS_CONTAINS: bT,
-          CLASS_REFERENCE: LT
+          PARAMS_CONTAINS: sp,
+          CLASS_REFERENCE: kp
         },
         illegal: /#(?![$_A-z])/,
-        contains: [TT.SHEBANG({
+        contains: [pp.SHEBANG({
           label: "shebang",
           binary: "node",
           relevance: 5
@@ -1578,151 +1578,151 @@ export const modules = {
           label: "use_strict",
           className: "meta",
           relevance: 10,
-          Jh: /^\s*['"]use (strict|asm)['"]/
-        }, TT.APOS_STRING_MODE, TT.QUOTE_STRING_MODE, MT, uT, fT, kT, XT, {
+          vl: /^\s*['"]use (strict|asm)['"]/
+        }, pp.APOS_STRING_MODE, pp.QUOTE_STRING_MODE, Vp, vp, Sp, Rp, Fp, {
           match: /\$\d+/
-        }, AT, LT, {
+        }, rp, kp, {
           scope: "attr",
-          match: NT + wT.lookahead(":"),
+          match: gp + op.lookahead(":"),
           relevance: 0
-        }, qT, {
-          Jh: "(" + TT.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
+        }, Gp, {
+          vl: "(" + pp.RE_STARTERS_RE + "|\\b(case|return|throw)\\b)\\s*",
           keywords: "return throw case",
           relevance: 0,
-          contains: [XT, TT.REGEXP_MODE, {
+          contains: [Fp, pp.REGEXP_MODE, {
             className: "function",
-            Jh: PT,
+            vl: cp,
             returnBegin: !0,
             end: "\\s*=>",
             contains: [{
               className: "params",
               variants: [{
-                Jh: TT.UNDERSCORE_IDENT_RE,
+                vl: pp.UNDERSCORE_IDENT_RE,
                 relevance: 0
               }, {
                 className: null,
-                Jh: /\(\s*\)/,
+                vl: /\(\s*\)/,
                 skip: !0
               }, {
-                Jh: /(\s*)\(/,
+                vl: /(\s*)\(/,
                 end: /\)/,
                 excludeBegin: !0,
                 excludeEnd: !0,
-                keywords: BT,
-                contains: bT
+                keywords: qp,
+                contains: sp
               }]
             }]
           }, {
-            Jh: /,/,
+            vl: /,/,
             relevance: 0
           }, {
             match: /\s+/,
             relevance: 0
           }, {
             variants: [{
-              Jh: hT,
-              end: mT
+              vl: lp,
+              end: bp
             }, {
               match: /<[A-Za-z0-9\\._:-]+\s*\/>/
             }, {
-              Jh: WT.Jh,
-              "on:begin": WT.isTrulyOpeningTag,
-              end: WT.end
+              vl: jp.vl,
+              "on:begin": jp.isTrulyOpeningTag,
+              end: jp.end
             }],
             subLanguage: "xml",
             contains: [{
-              Jh: WT.Jh,
-              end: WT.end,
+              vl: jp.vl,
+              end: jp.end,
               skip: !0,
               contains: ["self"]
             }]
           }]
-        }, ET, {
+        }, Mp, {
           beginKeywords: "while if switch catch for"
         }, {
-          Jh: "\\b(?!function)" + TT.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
+          vl: "\\b(?!function)" + pp.UNDERSCORE_IDENT_RE + "\\([^()]*(\\([^()]*(\\([^()]*\\)[^()]*)*\\)[^()]*)*\\)\\s*\\{",
           returnBegin: !0,
           label: "func.def",
-          contains: [gT, TT.inherit(TT.TITLE_MODE, {
-            Jh: NT,
+          contains: [Jp, pp.inherit(pp.TITLE_MODE, {
+            vl: gp,
             className: "title.function"
           })]
         }, {
           match: /\.\.\./,
           relevance: 0
-        }, KT, {
-          match: "\\$" + NT,
+        }, mp, {
+          match: "\\$" + gp,
           relevance: 0
         }, {
           match: [/\bconstructor(?=\s*\()/],
           className: {
             1: "title.function"
           },
-          contains: [gT]
-        }, iT, {
+          contains: [Jp]
+        }, np, {
           relevance: 0,
           match: /\b[A-Z][A-Z_0-9]+\b/,
           className: "variable.constant"
-        }, eT, jT, {
+        }, Lp, Wp, {
           match: /\$[(.]/
         }]
       }
     }
 
-    function mT(TT) {
-      const wT = TT.regex,
-        NT = hT(TT),
-        xT = dT,
-        YT = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
-        GT = {
-          Jh: [/namespace/, /\s+/, TT.IDENT_RE],
+    function bp(pp) {
+      const op = pp.regex,
+        gp = lp(pp),
+        Op = Zp,
+        Dp = ["any", "void", "number", "boolean", "string", "object", "never", "symbol", "bigint", "unknown"],
+        ap = {
+          vl: [/namespace/, /\s+/, pp.IDENT_RE],
           beginScope: {
             1: "keyword",
             3: "title.class"
           }
         },
-        mT = {
+        bp = {
           beginKeywords: "interface",
           end: /\{/,
           excludeEnd: !0,
           keywords: {
             keyword: "interface extends",
-            built_in: YT
+            built_in: Dp
           },
-          contains: [NT.exports.CLASS_REFERENCE]
+          contains: [gp.exports.CLASS_REFERENCE]
         },
-        WT = {
-          $pattern: dT,
-          keyword: yT.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
-          literal: rT,
-          built_in: VT.concat(YT),
-          "variable.language": oT
+        jp = {
+          $pattern: Zp,
+          keyword: Tp.concat(["type", "interface", "public", "private", "protected", "implements", "declare", "abstract", "readonly", "enum", "override", "satisfies"]),
+          literal: zp,
+          built_in: Ip.concat(Dp),
+          "variable.language": Bp
         },
-        BT = {
+        qp = {
           className: "meta",
-          Jh: "@" + xT
+          vl: "@" + Op
         },
-        FT = (TT, wT, NT) => {
-          const dT = TT.contains.findIndex((TT => TT.label === wT));
-          if (-1 === dT) throw new Error("can not find mode to replace");
-          TT.contains.splice(dT, 1, NT)
+        Cp = (pp, op, gp) => {
+          const Zp = pp.contains.findIndex((pp => pp.label === op));
+          if (-1 === Zp) throw new Error("can not find mode to replace");
+          pp.contains.splice(Zp, 1, gp)
         };
-      Object.assign(NT.keywords, WT), NT.exports.PARAMS_CONTAINS.push(BT);
-      const RT = NT.contains.find((TT => "attr" === TT.scope)),
-        ST = Object.assign({}, RT, {
-          match: wT.concat(xT, wT.lookahead(/\s*\?:/))
+      Object.assign(gp.keywords, jp), gp.exports.PARAMS_CONTAINS.push(qp);
+      const ip = gp.contains.find((pp => "attr" === pp.scope)),
+        Up = Object.assign({}, ip, {
+          match: op.concat(Op, op.lookahead(/\s*\?:/))
         });
-      NT.exports.PARAMS_CONTAINS.push([NT.exports.CLASS_REFERENCE, RT, ST]), NT.contains = NT.contains.concat([BT, GT, mT, ST]), FT(NT, "shebang", TT.SHEBANG()), FT(NT, "use_strict", {
+      gp.exports.PARAMS_CONTAINS.push([gp.exports.CLASS_REFERENCE, ip, Up]), gp.contains = gp.contains.concat([qp, ap, bp, Up]), Cp(gp, "shebang", pp.SHEBANG()), Cp(gp, "use_strict", {
         className: "meta",
         relevance: 10,
-        Jh: /^\s*['"]use strict['"]/
+        vl: /^\s*['"]use strict['"]/
       });
-      return NT.contains.find((TT => "func.def" === TT.label)).relevance = 0, Object.assign(NT, {
+      return gp.contains.find((pp => "func.def" === pp.label)).relevance = 0, Object.assign(gp, {
         name: "TypeScript",
         aliases: ["ts", "tsx", "mts", "cts"]
-      }), NT
+      }), gp
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

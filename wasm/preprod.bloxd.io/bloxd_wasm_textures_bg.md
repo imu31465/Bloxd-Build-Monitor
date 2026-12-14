@@ -1,19 +1,13 @@
 # WASM module: `bloxd_wasm_textures_bg`
 
-> environment **preprod.bloxd.io** · build `li2brt.08939313` · analyzed 2026-12-14T23:24:00+09:00
-> source: https://preprod.bloxd.io/static/media/bloxd_wasm_textures_bg.110d5606734d8261f6d4.wasm
-> 227,990 bytes (222.6 KB) · sha256 `feba85286ed92c17…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **preprod.bloxd.io** · build `wzxp2c.0107583b` · analyzed 2026-12-15T01:35:32+09:00
+> source: https://preprod.bloxd.io/static/media/bloxd_wasm_textures_bg.0f8cde1fc8bfab6693ed.wasm
+> 227,990 bytes (222.6 KB) · sha256 `cf1858202e8af463…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 226,106 → 227,990 bytes (+1,884)
-- defined functions 295 → 296
-- code bytes 203,923 → 205,356
-- data bytes 20,352 → 20,775
-- name-section module id `e592476e991d496a.1150` → `d911d41f8fd90f4f.1152`
+- name-section module id `d911d41f8fd90f4f.1152` → `b347686782ed5150.1152` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/39 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `chest_double_front_lochest_frontchest_double_front_hichest_d`; `internal error: entered unreachable code<`; `no sourcethe blocks end mid-entrydata:,mid > len`
-- removed embedded strings: `' should have been caught in start_chunk`; `internal error: entered unreachable code=`; `no sourcethe blocks end mid-entrydata:,mid > lens`
 
 ## Overview
 
@@ -27,7 +21,7 @@
 | Data segments / bytes | 23 / 20,775 |
 | Element segments / entries | 1 / 113 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `d911d41f8fd90f4f.1152` |
+| name-section module id | `b347686782ed5150.1152` |
 | Sections | 12 |
 
 ## Sections
@@ -57,9 +51,9 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `OAQE.Qvm9` | func | `(i32 i32) -> ()` |
-| 1 | `OAQE.IYh6` | func | `(i32 i32) -> ()` |
-| 2 | `OAQE.GeBW` | func | `(i32 i32) -> (i32)` |
+| 0 | `Avxj.D8Fi` | func | `(i32 i32) -> ()` |
+| 1 | `Avxj.v9qq` | func | `(i32 i32) -> ()` |
+| 2 | `Avxj.TUA5` | func | `(i32 i32) -> (i32)` |
 
 ## Exports
 
@@ -67,45 +61,45 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `wDLu` | func | 130 | `(i32 i32) -> (i32)` |
-| `zTyP` | func | 158 | `(i32) -> (i32)` |
+| `hvU2` | func | 220 | `(i32 i32 i32 i32 i32) -> (i32 i32)` |
+| `Sfjw` | func | 239 | `(i32) -> (i32 i32)` |
+| `sYPa` | func | 96 | `(i32) -> ()` |
+| `x29N` | func | 236 | `(i32) -> (i32 i32)` |
+| `PUPa` | func | 294 | `() -> ()` |
+| `aTxj` | func | 294 | `() -> ()` |
+| `JLG6` | func | 168 | `(i32) -> (i32)` |
+| `fO8X` | func | 234 | `(i32) -> (i32 i32)` |
+| `sp2J` | func | 137 | `(i32 i32) -> ()` |
+| `ursy` | func | 199 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
+| `PYBH` | func | 186 | `(i32) -> (i32)` |
+| `UqPq` | func | 153 | `(i32) -> (i32)` |
+| `ppcS` | func | 238 | `(i32) -> (i32 i32)` |
+| `o0Yf` | func | 237 | `(i32) -> (i32 i32)` |
+| `ipw1` | func | 229 | `(i32 i32) -> (i32 i32)` |
+| `n0WS` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `HoWY` | func | 212 | `(i32 i32 i32 i32) -> (i32)` |
+| `dVtR` | global | 2 | `` |
+| `cUCu` | func | 231 | `(i32) -> (i32 i32)` |
+| `r8SG` | func | 216 | `(i32 i32) -> (i32 i32 i32 i32)` |
+| `KQR8` | func | 185 | `(i32) -> (i32)` |
+| `Eyvm` | func | 232 | `(i32) -> (i32 i32)` |
+| `Juvm` | func | 183 | `(i32) -> (i32)` |
+| `IMDV` | func | 240 | `(i32) -> (i32 i32)` |
+| `oIYh` | func | 255 | `(i32 i32 i32) -> ()` |
+| `ctY5` | func | 130 | `(i32 i32) -> (i32)` |
+| `outm` | func | 235 | `(i32) -> (i32 i32)` |
+| `dWbV` | func | 158 | `(i32) -> (i32)` |
+| `tBrT` | func | 169 | `(i32) -> (i32)` |
+| `ILxc` | func | 160 | `(i32) -> (i32)` |
+| `nLur` | func | 111 | `(i32) -> ()` |
+| `jk8W` | func | 227 | `(i32 i32 i32) -> (i32 i32)` |
+| `CSgI` | global | 1 | `` |
+| `lMGL` | func | 233 | `(i32) -> (i32 i32)` |
 | `memory` | memory | 0 | `` |
-| `YtQP` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
-| `tjkF` | func | 233 | `(i32) -> (i32 i32)` |
-| `LID0` | func | 184 | `(i32) -> (i32)` |
-| `QbsK` | func | 238 | `(i32) -> (i32 i32)` |
-| `HtnH` | func | 160 | `(i32) -> (i32)` |
-| `q85u` | func | 209 | `(i32 i32) -> (i32)` |
-| `K29l` | func | 96 | `(i32) -> ()` |
-| `ATEQ` | func | 235 | `(i32) -> (i32 i32)` |
-| `SEmk` | func | 169 | `(i32) -> (i32)` |
-| `E9N0` | global | 2 | `` |
-| `U0K0` | func | 236 | `(i32) -> (i32 i32)` |
-| `IoJY` | func | 137 | `(i32 i32) -> ()` |
-| `N7qB` | func | 294 | `() -> ()` |
-| `wJmN` | func | 153 | `(i32) -> (i32)` |
-| `ukMm` | func | 237 | `(i32) -> (i32 i32)` |
-| `GTdD` | func | 220 | `(i32 i32 i32 i32 i32) -> (i32 i32)` |
-| `Giij` | func | 231 | `(i32) -> (i32 i32)` |
-| `PA0L` | func | 183 | `(i32) -> (i32)` |
-| `jomM` | func | 129 | `(i32 i32 i32) -> (i32)` |
-| `vIYF` | func | 111 | `(i32) -> ()` |
-| `dVy1` | global | 1 | `` |
-| `URk2` | func | 239 | `(i32) -> (i32 i32)` |
-| `xHiu` | func | 185 | `(i32) -> (i32)` |
-| `FbEq` | func | 212 | `(i32 i32 i32 i32) -> (i32)` |
-| `nUfP` | func | 234 | `(i32) -> (i32 i32)` |
-| `NTA6` | func | 255 | `(i32 i32 i32) -> ()` |
-| `wy8m` | func | 199 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32)` |
-| `Pwxu` | func | 168 | `(i32) -> (i32)` |
-| `N2ks` | func | 186 | `(i32) -> (i32)` |
-| `jFgC` | func | 240 | `(i32) -> (i32 i32)` |
-| `Y9zd` | func | 232 | `(i32) -> (i32 i32)` |
-| `fdkP` | func | 227 | `(i32 i32 i32) -> (i32 i32)` |
-| `aHRy` | func | 216 | `(i32 i32) -> (i32 i32 i32 i32)` |
-| `QPpW` | func | 294 | `() -> ()` |
-| `gCB2` | func | 131 | `(i32 i32) -> (i32)` |
-| `hNkV` | func | 229 | `(i32 i32) -> (i32 i32)` |
+| `of4s` | func | 131 | `(i32 i32) -> (i32)` |
+| `zH5B` | func | 129 | `(i32 i32 i32) -> (i32)` |
+| `cGPO` | func | 184 | `(i32) -> (i32)` |
+| `X9Mw` | func | 209 | `(i32 i32) -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

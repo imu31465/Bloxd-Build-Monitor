@@ -1,28 +1,28 @@
 export const id = 96;
 export const ids = [96];
 export const modules = {
-  39611: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => yT
+  40621: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp
     });
-    const dT = {
-      wait: function(TT) {
-        return new Promise((wT => {
-          setTimeout(wT, TT)
+    const Zp = {
+      wait: function(pp) {
+        return new Promise((op => {
+          setTimeout(op, pp)
         }))
       },
       stallMs: 2e4
     };
-    class yT {
-      constructor(TT) {
-        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dT;
-        this.url = TT, this.options = wT, this.timing = NT, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = TT
+    class Tp {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zp;
+        this.url = pp, this.options = op, this.timing = gp, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = pp
       }
       ready() {
         if (null === this.fetched) {
-          const TT = new AbortController;
-          this.fetchAbort = TT, this.fetched = this.fetchWithRetries(TT.signal).then((wT => (this.fetchAbort === TT && (this.fetchAbort = null), wT)))
+          const pp = new AbortController;
+          this.fetchAbort = pp, this.fetched = this.fetchWithRetries(pp.signal).then((op => (this.fetchAbort === pp && (this.fetchAbort = null), op)))
         }
         return this.fetched
       }
@@ -38,86 +38,86 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(TT) {
-        for (let wT = 0;; wT++) {
-          const NT = new URL(this.url);
-          if (wT > 0 && NT.searchParams.set("cache-bust", `${Date.now()}-${wT}`), await this.fetchWhole(NT, TT)) return this.scriptUrl = NT, !0;
-          if (wT >= 3 || TT.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** wT), TT.aborted) return !1
+      async fetchWithRetries(pp) {
+        for (let op = 0;; op++) {
+          const gp = new URL(this.url);
+          if (op > 0 && gp.searchParams.set("cache-bust", `${Date.now()}-${op}`), await this.fetchWhole(gp, pp)) return this.scriptUrl = gp, !0;
+          if (op >= 3 || pp.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** op), pp.aborted) return !1
         }
       }
-      async fetchWhole(TT, wT) {
-        const NT = new AbortController;
-        let dT;
-        const yT = () => {
-            clearTimeout(dT), dT = setTimeout((() => {
-              NT.abort()
+      async fetchWhole(pp, op) {
+        const gp = new AbortController;
+        let Zp;
+        const Tp = () => {
+            clearTimeout(Zp), Zp = setTimeout((() => {
+              gp.abort()
             }), this.timing.stallMs)
           },
-          rT = () => {
-            NT.abort()
+          zp = () => {
+            gp.abort()
           };
-        wT.addEventListener("abort", rT, {
+        op.addEventListener("abort", zp, {
           once: !0
-        }), yT();
+        }), Tp();
         try {
-          var xT;
-          const wT = await fetch(TT, {
-            signal: NT.signal
+          var Op;
+          const op = await fetch(pp, {
+            signal: gp.signal
           });
-          if (!wT.ok) return !1;
-          const dT = null === (xT = wT.body) || void 0 === xT ? void 0 : xT.getReader();
-          if (!dT) return !1;
+          if (!op.ok) return !1;
+          const Zp = null === (Op = op.body) || void 0 === Op ? void 0 : Op.getReader();
+          if (!Zp) return !1;
           for (;;) {
             const {
-              done: TT
-            } = await dT.read();
-            if (TT) return !0;
-            yT()
+              done: pp
+            } = await Zp.read();
+            if (pp) return !0;
+            Tp()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(dT), wT.removeEventListener("abort", rT)
+          clearTimeout(Zp), op.removeEventListener("abort", zp)
         }
       }
     }
   },
-  54422: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      createWorldgenWorker: () => VT,
-      prefetchWorldgenWorker: () => YT,
-      stopWorldgenWorkerPrefetch: () => GT,
-      worldgenWorkerReady: () => xT,
-      worldgenWorkerScriptUrl: () => oT
+  55616: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      createWorldgenWorker: () => Ip,
+      prefetchWorldgenWorker: () => Dp,
+      stopWorldgenWorkerPrefetch: () => ap,
+      worldgenWorkerReady: () => Op,
+      worldgenWorkerScriptUrl: () => Bp
     });
-    const dT = new(NT(39611).d)(new URL(NT.p + NT.u(95), NT.b), {
+    const Zp = new(gp(40621).d)(new URL(gp.p + gp.u(95), gp.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let yT = !1,
-      rT = !1;
+    let Tp = !1,
+      zp = !1;
 
-    function xT() {
-      return yT = !0, dT.ready()
+    function Op() {
+      return Tp = !0, Zp.ready()
     }
 
-    function YT() {
-      dT.ready()
+    function Dp() {
+      Zp.ready()
     }
 
-    function GT() {
-      yT || rT || (rT = !0, dT.cancel())
+    function ap() {
+      Tp || zp || (zp = !0, Zp.cancel())
     }
 
-    function oT() {
-      return dT.href
+    function Bp() {
+      return Zp.href
     }
 
-    function VT() {
-      return dT.start()
+    function Ip() {
+      return Zp.start()
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

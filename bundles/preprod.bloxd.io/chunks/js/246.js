@@ -1,2902 +1,4325 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  37016: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      getLatestPublishedUpdateLog: () => YT,
-      updateLogsData: () => xT
+  38600: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      LegacyEverythingMenu: () => rO
     });
-    var dT = NT(198),
-      yT = NT(425);
-    const rT = "\xa0\xa0\xa0\xa0",
-      xT = [{
-        author: ["Xander", "pegasys"],
-        date: new Date("2026-12-11T15:00:00Z"),
-        title: "Snowball Forts \u2744\ufe0f",
-        description: "Team Ice vs Team Snow! Freeze the other team with snowballs to push the line, build ice and snow walls and thaw your friends.\n\n\ud83c\udf81 Win 10 rounds before 4pm (UK time) on 26 December to earn the Christmas Trousers + Shoes\n\ud83c\udf84 They go with the Christmas Jumper from Secret Santa\n\nYour progress shows in the lobby, and the outfit is yours to keep once you've earned it.",
-        image: "snowball_forts_jolly_jim.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "snowballForts"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "snowballForts"
-          }
-        },
-        mobileNotification: {
-          title: "Snowball Forts \u2744\ufe0f",
-          body: "Win 10 rounds of Snowball Forts to earn the Christmas Trousers + Shoes!"
-        }
-      }, {
-        author: ["AnxietreeDev", "Harry", "Oliver"],
-        date: new Date("2026-12-04T17:00:00Z"),
-        title: "\u27289 new characters in the Store!\u2728",
-        description: "Nine new characters have just landed in the Store!\n\n\ud83d\ude08 Infernal: a Mythic character with animated bat wings, glowing eyes and the Rising Embers aura\n\ud83e\udd95 Bubbles: a two-tone dino suit\n\u2744\ufe0f Yeti and C Snorkleson\n\u2b50 Edgar, Sable, Camilla, Ron and Robin",
-        image: "new_characters_december.jpg",
-        onClickImage: {
-          type: "openMenu",
-          menu: yT.i.COSMETIC_SHOP
-        },
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Store!",
-          action: {
-            type: "openMenu",
-            menu: yT.i.COSMETIC_SHOP
-          }
-        }
-      }, {
-        author: ["Oliver", "Harry", "AnxietreeDev"],
-        date: new Date("2026-12-04T11:00:00Z"),
-        title: "Gifting leaderboard \ud83c\udf81",
-        image: "season_gifting_leaderboard_top10.jpg",
-        onClickImage: {
-          type: "custom",
-          id: "seasonGifting"
-        },
-        description: "Spend money or SuperGems on gifts for anyone this Christmas and climb the new gifting leaderboard!\n\n\ud83c\udf81 Unlock Holly at 2,000, the Nutcracker at 5,000 and the Spectral Reindeer at 10,000 SuperGems gifted\n\ud83c\udfc6 The top 10 gifters win the Gift Cape, and the top 3 the Gift Bot too, when the season ends\n\ud83d\udc51 The top gifter gets their own Ultra character, made just for them",
-        callToAction: {
-          color: "gold",
-          label: "View leaderboard",
-          action: {
-            type: "custom",
-            id: "seasonGifting"
-          }
-        }
-      }, {
-        author: "Slushie",
-        date: new Date("2026-12-02T15:00:00Z"),
-        title: "Achievements are here!\ud83c\udfc6",
-        description: "Earn achievements as you play games on Bloxd. Claim Block Pass XP for them depending on difficulty and display the cool icons on your profile! More achievements are coming soon, and there are secret achievements to unlock too. Can you get them all?",
-        image: "achievements.jpg"
-      }, {
-        author: ["pegasys", "AnxietreeDev", "Oliver"],
-        date: new Date("2026-12-02T14:00:00Z"),
-        title: "Win a Christmas Jumper \ud83c\udf84",
-        description: "Finish top 3 in 10 games of Secret Santa before 4pm (UK time) on 26 December to earn the Christmas Jumper!\n\n\ud83c\udf81 Find your giftee in the busy Christmas market and give them a present before your own Secret Santa finds you\n\ud83c\udfc6 Climb the event leaderboard on the Secret Santa page\n\nThe jumper is yours to keep once you've earned it.",
-        image: "christmas_jumper_event_top3.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "secretSanta"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "secretSanta"
-          }
-        },
-        mobileNotification: {
-          title: "Win a Christmas Jumper \ud83c\udf84",
-          body: "Finish top 3 in 10 games of Secret Santa to earn the Christmas Jumper!"
-        }
-      }, {
-        author: ["Stan", "Oliver", "Harry", "Arthur", "AnxietreeDev", "Xander", "pegasys"],
-        date: new Date("2026-12-01T10:00:00Z"),
-        title: "HyperRank & Christmas\u2603\ufe0f",
-        description: "HyperRank unlocks more homes, protectors, plots, SMP Market listings and extra map vote power (+ many more perks!)\n\n\ud83c\udf84 Block Pass: Christmas - play any game to earn XP and unlock festive rewards. Build Jolly piece by piece on the free track, and with HyperRank unlock Chill Bill, Skis, the Aurora Borealis profile effect and a Reindeer pet!\n\n\ud83c\udf81 Secret Santa - a new limited-time game!",
-        image: "hyper_rank_christmas.jpg",
-        callToAction: {
-          color: "hyper",
-          label: "Get HyperRank",
-          action: {
-            type: "custom",
-            id: "superRankPitch"
-          }
-        }
-      }, {
-        author: ["ellie", "Harry"],
-        date: new Date("2026-11-27T16:00:00Z"),
-        title: "Greenville: The City Grows!",
-        description: "Greenville has been rebuilt from the ground up!\n\n\ud83d\uddfa\ufe0f Explore a completely new map with addresses and a minimap\n\u26cf\ufe0f Take jobs at the reworked Quarry, Farm, Lumber Mill, Market Street and Demolition Yard!\n\ud83d\ude97 Save up for your own car at Wheeler's Wheels\n\ud83d\udc40 Find new secrets and treasures, and meet lots of new characters!",
-        image: "greenville_v2.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "greenville"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "greenville"
-          }
-        }
-      }, {
-        author: ["Oliver", "Harry"],
-        date: new Date("2026-11-17T16:00:00Z"),
-        title: "\u2728Characters are back in the Store!\u2728",
-        description: "Every character from the Y2K, Spring and Astro packs is back, and you can now buy each one on its own!\n\n\ud83d\udcbf Y2K: Alice, Roy, Ela and Tilly\n\ud83c\udf37 Spring: Hazel, Gnorman, Poppy and Daisy\n\ud83d\ude80 Astro: Zara, Nova, Rex and Vex\n\nAlready own one of these packs? Its characters are already yours.",
-        image: "CosmeticPacks.jpg",
-        onClickImage: {
-          type: "openMenu",
-          menu: yT.i.COSMETIC_SHOP
-        },
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Store!",
-          action: {
-            type: "openMenu",
-            menu: yT.i.COSMETIC_SHOP
-          }
-        }
-      }, {
-        author: ["pegasys", "Harry"],
-        date: new Date("2026-11-12T14:00:00Z"),
-        title: "Build a Factory 2: Nuclear Expansion \u2622\ufe0f",
-        description: "Power your Core into the Atomic tiers and build a Nuclear Reactor!\n\n Keep it cool with Cryo from the Coolant Mixer, smash particles in the Collider, catch Isotope comets and suit up in Nova gear with a Jetpack. Then head down to the Wilds and test an Atomic Bomb!",
-        image: "build_a_factory_2_nuclear.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "buildAFactory2"
-        },
-        mobileNotification: {
-          title: "Build a Factory 2: Nuclear Expansion \u2622\ufe0f",
-          body: "Build a Nuclear Reactor, fly with a Jetpack and test an Atomic Bomb!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Go nuclear",
-          action: {
-            type: "playGame",
-            game: "buildAFactory2"
-          }
-        }
-      }, {
-        author: "Tom",
-        date: new Date("2026-11-11T10:00:00Z"),
-        title: "New Shader Packs Page! \ud83c\udfa8",
-        description: "Players using WebGPU can browse and share shaders!",
-        image: "shader_packs.jpg",
-        onClickImage: {
-          type: "navigate",
-          to: "/shader-packs"
-        },
-        callToAction: {
-          color: "blue",
-          label: "shaderPackListing:browse",
-          action: {
-            type: "navigate",
-            to: "/shader-packs"
-          }
-        }
-      }, {
-        author: ["pegasys", "AnxietreeDev"],
-        date: new Date("2026-11-04T12:00:00Z"),
-        title: "New Lucky Bedwars Map: Snowdrift! \u2744\ufe0f",
-        description: "Battle across frozen islands and icy towers in Snowdrift - play now in Lucky Bedwars!",
-        image: "lucky_bedwars_snowdrift.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "New Lucky Bedwars Map: Snowdrift! \u2744\ufe0f",
-          body: "Play the new Lucky Bedwars map - Snowdrift!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: "ellie",
-        date: dT.h,
-        title: "Skyblock: Wild Infernos! \ud83d\udd25",
-        description: "A fire mage has vanished into the Wild Infernos, and Emberwatch Outpost needs your help!\n\n Climb the Tower of Doom, escape the Shuffling Crypt and earn the Magmaward, the only armour that survives the volcano. Finish Lorenzo's combat lessons in the Hub and he'll show you the way.",
-        image: "skyblock_wild_infernos.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "skyblock"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Brave the Infernos",
-          action: {
-            type: "playGame",
-            game: "skyblock"
-          }
-        }
-      }, {
-        author: ["pegasys", "Oliver", "Xander"],
-        date: new Date("2026-10-28T12:00:00Z"),
-        title: "New Game: Trick or Treat \ud83c\udf83",
-        description: "Race around a haunted town grabbing glowing jack o'lanterns!\n\n Knock on doors for treats, throw tricks at your rivals, hunt down the Great Pumpkin and run from the crones. Whoever holds the most treats at midnight wins!\n\n The event has ended. Everyone who won 3 games or collected 2,000 treats keeps the Halloween profile effect!",
-        image: "trick_or_treat.jpg",
-        mobileNotification: {
-          title: "New Game: Trick or Treat \ud83c\udf83",
-          body: "Race a haunted town for treats and earn the new Halloween profile effect!"
-        }
-      }, {
-        author: ["januaryboy", "Oliver"],
-        date: new Date("2026-10-27T12:00:00Z"),
-        title: "New Texture Pack: January 16x16 \ud83c\udfa8",
-        description: "A brand new 16x16 texture pack by januaryboy, giving every block, crop and model a fresh, crisp look!\n\n Pick it in Settings > Texture Pack.",
-        image: "january_16x16_texture_pack.jpg",
-        onClickImage: {
-          type: "openSettings",
-          category: "texturePack"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "openSettings",
-            category: "texturePack"
-          }
-        }
-      }, {
-        author: "pegasys",
-        date: new Date("2026-10-22T12:00:00Z"),
-        title: "New Game: Build a Factory 2 \ud83c\udfed",
-        description: "Your own floating island, your own factory!\n\n Mine ore in the Wilds below, automate it with machines and conveyor belts, and power up your Core to unlock new tech.",
-        image: "build_a_factory_2.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "buildAFactory2"
-        },
-        mobileNotification: {
-          title: "New Game: Build a Factory 2 \ud83c\udfed",
-          body: "Build machines on your own floating island and watch them work!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Start building",
-          action: {
-            type: "playGame",
-            game: "buildAFactory2"
-          }
-        }
-      }, {
-        date: new Date("2026-10-21T13:00:00Z"),
-        title: "Skyblock Official Trailer",
-        description: "We have released the official trailer for Bloxd Skyblock!",
-        youtubeVideoId: "A2LktM6_YFM",
-        callToAction: {
-          color: "blue",
-          label: "Watch on YouTube",
-          action: {
-            type: "openUrl",
-            url: "https://www.youtube.com/watch?v=A2LktM6_YFM"
-          }
-        }
-      }, {
-        author: ["Dirty Flea Sack", "ellie", "Harry"],
-        date: dT.d,
-        title: "Skyblock: Cragrock Mines! \u26cf\ufe0f",
-        description: "A meteor has struck Cragrock Mines, and the dwarves need your help!\n\n Ride a cannon over a lava lake, drive a gold-mining drill and earn the trust of the wary Elder Crag. Finish Ruby's mining lessons in the Hub and she'll show you the way.",
-        image: "skyblock_cragrock_mines.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "skyblock"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Explore the mines",
-          action: {
-            type: "playGame",
-            game: "skyblock"
-          }
-        }
-      }, {
-        author: "Oliver",
-        date: new Date("2026-10-14T12:00:00Z"),
-        title: "Invite Your Friends! \ud83d\udce8",
-        description: "Invite a friend to your game or party from their profile, and they'll get a notification to join you.\n\n Missed one? Your invites wait in the Social menu until they expire.",
-        callToAction: {
-          color: "blue",
-          label: "Open Social",
-          action: {
-            type: "openMenu",
-            menu: yT.i.SOCIAL
-          }
-        },
-        showPopupOnLoad: !1
-      }, {
-        author: ["JBL", "AnxietreeDev"],
-        date: new Date("2026-10-13T13:45:00Z"),
-        title: "New Horror Hotel Rooms!",
-        description: "Just when you thought you'd completed it...\n Decide if you want to find out the meaning of life!",
-        image: "horror_hotel_more_rooms.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "horrorHotel"
-        },
-        mobileNotification: {
-          title: "New Horror Hotel Rooms!",
-          body: "Just when you thought you'd completed it...\n Decide if you want to find out the meaning of life!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "horrorHotel"
-          }
-        }
-      }, {
-        author: "pegasys",
-        date: new Date("2026-10-09T12:00:00Z"),
-        title: "Lucky Bedwars: New Armour & Weapons! \u2694\ufe0f",
-        description: "Open Super Armour and Super Weapon lucky blocks to loot powerful new gear sets, each with its own special ability:\n \u2022 Spectral Armour - stand still to turn invisible.\n \u2022 Astral Armour - jump higher.\n \u2022 Magmasteel Weapons - set the ground under your enemies on fire.\n \u2022 Sanguine Weapons - heal as you hit.\n\n Plus more to discover - wear more armour pieces for a stronger effect!",
-        image: "lucky_bedwars_gear_sets.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "Lucky Bedwars: New Armour & Weapons! \u2694\ufe0f",
-          body: "Loot new armour and weapon sets with special abilities - turn invisible, set enemies on fire and more!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: ["Dirty Flea Sack", "ellie", "Harry", "AnxietreeDev"],
-        date: new Date("2026-10-07T08:00:00Z"),
-        title: "New Game: Skyblock!",
-        description: "Your Skyblock adventure begins! Complete quests, explore new islands and conquer dungeons in our new questing RPG!",
-        image: "skyblock_thumbnail_large.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "skyblock"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Start your adventure",
-          action: {
-            type: "playGame",
-            game: "skyblock"
-          }
-        }
-      }, {
-        author: "AnxietreeDev",
-        date: new Date("2026-10-02T12:00:00Z"),
-        title: "New Lucky Bedwars Map: Turtles! \ud83d\udc22",
-        description: "Turtles have come to the table to serve up chaos - play now in Lucky Bedwars!",
-        image: "lucky_bedwars_turtles.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "New Lucky Bedwars Map: Turtles! \ud83d\udc22",
-          body: "Play the new Lucky Bedwars map - Turtles!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: "pegasys",
-        date: new Date("2026-09-30T12:00:00Z"),
-        title: "New Game: Lucky Bedwars \ud83c\udf40",
-        description: "Open lucky blocks, upgrade your gear and break enemy beds.\nLast team standing wins!",
-        image: "lucky_bedwars.jpg",
-        onClickImage: {
-          type: "playGame",
-          game: "luckyBedwars"
-        },
-        mobileNotification: {
-          title: "New Game: Lucky Bedwars \ud83c\udf40",
-          body: "Open lucky blocks, upgrade your gear and break enemy beds. Last team standing wins!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyBedwars"
-          }
-        }
-      }, {
-        author: "Slushie",
-        date: new Date("2026-09-29T12:00:00Z"),
-        title: "Stairs!!!",
-        description: "At long last, stairs are finally here!\nThey have collision, just like stairs should do!\nDid you know, slabs also have half-block collision?\nUse them in your builds!",
-        image: "stairs.jpg"
-      }, {
-        author: ["JBL", "AnxietreeDev"],
-        date: new Date("2026-09-24T16:00:00Z"),
-        title: "New Game: Horror Hotel",
-        description: "An infinite series of rooms?\n Check out the new game, but beware... you might not be the only one checking in at the Horror Hotel",
-        image: "horror_hotel.jpg",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "horrorHotel"
-          }
-        }
-      }, {
-        date: new Date("2026-09-23T12:00:00Z"),
-        title: "Parkour Place!",
-        description: "Discover a hand-picked collection of parkour games in Parkour Place!",
-        image: "parkour_place.jpg",
-        onClickImage: {
-          type: "navigate",
-          to: "/place/parkourPlace"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Go to Parkour Place",
-          action: {
-            type: "navigate",
-            to: "/place/parkourPlace"
-          }
-        }
-      }, {
-        date: new Date("2026-09-22T12:00:00Z"),
-        title: "Oasis Biome",
-        image: "oasis_biome.jpg",
-        author: "Slushie",
-        description: "Discover a new oasis biome in Sandbox, with big palm trees, and lakes surrounded by lush grass!\n \u2022 Hop across lily pads that you can stand on!\n \u2022 Tame and saddle a camel, then bring a friend along for the ride! Two people can ride on a camel.\n \u2022 Build your camel friendship to unlock Dates, and the new camel painting.\n \u2022 Craft Date Pudding from Dates for a Healing Pulse that heals you and everyone nearby.\n \u2022 Go fishing! Craft a rod and cast into the water, and try out different rods for better or faster catches.\n \u2022 Fish in oasis waters for exclusive catches. Most fish are edible and heal you or give you status effects!",
-        callToAction: {
-          color: "blue",
-          label: "Explore Survival",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2026-09-18T12:00:00Z"),
-        title: "New Bedwars Map: Pine! \ud83c\udf32",
-        description: "Play now in Solos and Duos",
-        image: "bedwars_pine.jpg",
-        author: "Harry",
-        mobileNotification: {
-          title: "New Bedwars Map: Pine! \ud83c\udf32",
-          body: "Play the new Bedwars map - Pine!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_duo"
-          }
-        }
-      }, {
-        date: new Date("2026-09-10T12:00:00Z"),
-        title: "New Bedwars Map: Blossom! \ud83c\udf38",
-        description: "Redesigned, revamped and rebalanced! Back from its brief spotlight as a permanent addition - play now in Squads and Trios!",
-        image: "bedwars_blossom.jpg",
-        author: "AnxietreeDev",
-        mobileNotification: {
-          title: "New Bedwars Map: Blossom! \ud83c\udf38",
-          body: "Redesigned, revamped and rebalanced - play the new Bedwars map, Blossom!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-09-09T12:00:00Z"),
-        title: "Featured Game: The Dark!",
-        description: "We are featuring The Dark as a really cool custom game we like! Play it to see what all the hype is about!",
-        image: "the_dark.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "classic_playerSchematic|BJF_uwRKR8FMGAS5xRGy6"
-          }
-        }
-      }, {
-        date: new Date("2026-09-04T12:00:00Z"),
-        title: "Bedwars Arena Collapse! \ud83d\udd25",
-        description: "No more late game stalling - towards the end of the match the arena will now start collapsing from the edges inwards until only the void is left.\n \u2022 Beds, generators and shops caught by the collapse are destroyed\n \u2022 Watch the countdown and stay inside the glowing edge!",
-        image: "bedwars_arena_collapse.jpg",
-        author: "pegasys",
-        mobileNotification: {
-          title: "Bedwars Arena Collapse! \ud83d\udd25",
-          body: "Late game, the arena now collapses from the edges - no more stalling!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-27T12:00:00Z"),
-        title: "New Bedwars Map: Enchanted! \u2728",
-        description: "Play now in Squads and Trios",
-        image: "bedwars_enchanted.jpg",
-        author: "Harry",
-        mobileNotification: {
-          title: "New Bedwars Map: Enchanted! \u2728",
-          body: "Play the new Bedwars map - Enchanted!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-21T12:00:00Z"),
-        title: "Bedwars Mutations! \ud83e\uddec",
-        description: "Four new Bedwars mutations, picked on the map vote:\n \u2022 Treasure Guardians - Guardians protect the Diamond and Moonstone generators.\n \u2022 Weapon Roulette - every respawn rolls you a new random weapon.\n \u2022 Specialists - your chosen role grants real perks.\n \u2022 Miner\u2019s Delight - Ores respawn twice as fast, and have a 50% chance of dropping double.\n\n Vote for one and see how differently the match plays.",
-        image: "bedwars_mutations.jpg",
-        author: "pegasys",
-        mobileNotification: {
-          title: "Bedwars Mutations! \ud83e\uddec",
-          body: "Four new mutations - Guardians, random weapons, role perks and faster ores!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-14T12:00:00Z"),
-        title: "Miner's Delight! \u26cf\ufe0f \n Bedwars",
-        description: "A new Bedwars mutation!\n\n Ores respawn twice as fast, and have a 50% chance of dropping double.\n\n Look for it on the map vote.",
-        image: "bedwars_miners_delight.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-08-11T12:00:00Z"),
-        title: "Bloxd Mobile Trailer",
-        description: "We have released the mobile trailer for Bloxd!",
-        youtubeVideoId: "icITize2H3g",
-        callToAction: {
-          color: "blue",
-          label: "Watch on YouTube",
-          action: {
-            type: "openUrl",
-            url: "https://www.youtube.com/shorts/icITize2H3g"
-          }
-        }
-      }, {
-        date: new Date("2026-07-28T12:00:00Z"),
-        title: "Bloxd Official Trailer",
-        description: "We have released the official trailer for Bloxd!",
-        youtubeVideoId: "2N4m-PXYZqM",
-        callToAction: {
-          color: "blue",
-          label: "Watch on YouTube",
-          action: {
-            type: "openUrl",
-            url: "https://www.youtube.com/watch?v=2N4m-PXYZqM"
-          }
-        }
-      }, {
-        date: new Date("2026-07-21T13:00:00Z"),
-        title: "Frontline - Missile Silo! \ud83d\ude80",
-        image: "missile_silo_map.jpg",
-        description: "The front has a second battlefield - a hidden mountain missile facility!\n \u2022 Maps now rotate every round: Shipment and Missile Silo back to back\n \u2022 Play with your friends in parties or solo\n \u2022 Earn brand new kits, like the Demon Ripper and Warden",
-        author: ["Harry", "ellie"],
-        mobileNotification: {
-          title: "The new Missile Silo map for Frontline is here!",
-          body: "Fight it out on a brand new map!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Storm the frontline!",
-          action: {
-            type: "playGame",
-            game: "frontline"
-          }
-        }
-      }, {
-        date: new Date("2026-07-20T13:00:00Z"),
-        title: "Slimes and Night are in Survival! \ud83c\udf19",
-        image: "day_night_slime.jpg",
-        description: "Will tamed slimes help you survive the night?\n \u2022 Day & Night is now enabled by default in survival\n \u2022 New rare slime mobs with bright slime trails\n \u2022 New mob settings for custom game devs",
-        author: ["Harry", "Tom"],
-        mobileNotification: {
-          title: "Slimes and Day & Night in Survival!",
-          body: "Survival is bigger than ever!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2026-07-15T09:00:00Z"),
-        title: "Containment Breach - New Anomalies! \ud83e\uddea",
-        image: "containmentBreachBroodfather.jpg",
-        description: 'Two new anomalies just breached containment:\n \u2022 ANOM-0808 "Broodfather" \ud83e\udddf - spawns zombies faster than you can kill them, and the corpses explode. Don\'t stand near the bodies!\n \u2022 ANOM-1033 "Deadlock" \ud83d\udca3 - the room is rigged before the fight even starts. Keep moving or she\'ll find you\n\nAlso in this update:\n \u2022 Loadouts fully reworked - guns, throwables, armour and perks (old kits refunded!)\n \u2022 Bosses now drop parts you can spend on weapon upgrades \ud83d\udd29',
-        author: "ellie",
-        mobileNotification: {
-          title: "Containment Breach update \ud83e\uddea",
-          body: "Face the Broodfather & Deadlock, and build your perfect loadout!"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Fight the new anomalies!",
-          action: {
-            type: "playGame",
-            game: "containmentBreach"
-          }
-        }
-      }, {
-        date: new Date("2026-07-08T09:00:00Z"),
-        title: "Bedwars ranked 1v1 and new 4v4 map",
-        image: "4v4_interchange.jpg",
-        description: "New ranked Bedwars mode for 1v1! \u2694\ufe0f\nSmaller map and faster pace, no teammates to blame now.\n\nAnd try out the new 4v4 map, Interchange! \ud83d\ude97\n\nAlso includes quality of life changes:\n \u2022 Win streak system\n \u2022 MVP system\n \u2022 Fireworks and confetti for winners",
-        author: ["Harry", "jasninus", "pixelbaker"],
-        mobileNotification: {
-          title: "Play 1v1 Bedwars now!",
-          body: "Also try out new 4v4 Map: Interchange! \u2694\ufe0f"
-        },
-        callToAction: {
-          color: "blue",
-          label: "Play 1v1 now!",
-          action: {
-            type: "playGame",
-            game: "bedwars_1v1"
-          }
-        }
-      }, {
-        date: new Date("2026-07-06T09:00:00Z"),
-        title: "Frontline \u2694\ufe0f vs Containment Breach \ud83e\uddea",
-        image: "FrontlineVContainmentBreach.png",
-        description: "Two new games are here, with two completely different fights. Which one's your favorite?\nFrontline \u2694\ufe0f :\n \u2022 Classic all-out warfare on a massive scale\n \u2022 Grab a vehicle, capture points for your team, and earn new powerful kits!\nContainment Breach \ud83e\uddea :\n\u2022 An abandoned lab houses an unknown powerful anomaly\n\u2022 Grab a kit with your squad, brave the infested hallways, and contain the beast at its heart!",
-        author: ["ellie", "Harry"],
-        mobileNotification: {
-          title: "Two new squad shooters \u2694\ufe0f\ud83e\uddea",
-          body: "Frontline 12v12 war or co-op Containment Breach - pick your fight!"
-        }
-      }, {
-        date: new Date("2026-07-01T09:00:00Z"),
-        title: "New Pirates map \ud83c\udff4\u200d\u2620\ufe0f",
-        description: "Play the new Pirates map - Dynasty Docks!",
-        image: "dynasty_docks.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Play Pirates!",
-          action: {
-            type: "playGame",
-            game: "pirates"
-          }
-        },
-        mobileNotification: {
-          title: "New Pirates map \ud83c\udff4\u200d\u2620\ufe0f",
-          body: "Play the new Pirates map - Dynasty Docks!"
-        }
-      }, {
-        date: new Date("2026-06-23T12:00:00Z"),
-        title: "\ud83d\udfe8Backrooms Update!\ud83d\udfe8",
-        description: "Backrooms just got deadlier - escaping isn't always as simple as finding the blue room.\n\u2022 Meet the Crone: a new hostile mob that charges at you and hits hard \ud83d\udc80\n\u2022 Floor exits can now be locked - search the level for keys before you can escape \ud83d\udd11\n\u2022 Find the keys, unlock the exit, and don't get caught on the way out!",
-        image: "backrooms_crone_keys.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Play Backrooms!",
-          action: {
-            type: "playGame",
-            game: "backrooms"
-          }
-        },
-        mobileNotification: {
-          title: "\ud83d\udfe8New Mob in the Backrooms!\ud83d\udfe8",
-          body: "the Crone now walks the endless halls, and some exits now have keys! \ud83d\udc80\ud83d\udd11"
-        }
-      }, {
-        date: new Date("2026-06-23T11:00:00Z"),
-        title: "One Block new skill and rotating trader!",
-        description: "Try out the Farming skill in One Block! \ud83c\udf3e\nWhile farming, you now sometimes get gold crops \ud83e\ude99\nActivate the skill to grow and harvest everything around you \ud83e\uddd1\u200d\ud83c\udf3e\nOther skills have also been reworked slightly.\n\nGo visit Wren the Travelling Trader in the hub.\nTheir stock rotates daily with rare items \ud83d\udd04\ufe0f\nThey will also buy one type of item every day.",
-        image: "one_block_skills_rework.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2026-06-22T13:00:00Z"),
-        title: "New Lighting Items! \ud83d\udd26",
-        description: "\n\u2022 Added Mining Helmet and Flashlight\n\u2022 Added Wood Clock and Gold Clock to Day & Night\n\u2022 Added an alternate (easier) torch recipe\n\u2022 Rare Draugr Warper mob spawns at night\n\u2022 Lots of lighting and material fixes\n\u2022 More Day & Night and lighting configuration for worlds and custom games \ud83d\udd27",
-        image: "flashlight_mining_helmet.jpg",
-        author: ["Harry", "Tom"],
-        callToAction: {
-          color: "blue",
-          label: "Try now in Day & Night!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalDayNight"
-          }
-        }
-      }, {
-        date: new Date("2026-06-22T12:00:00Z"),
-        title: "\u2694\ufe0f New Weapons in PvP Civilisation! \u2694\ufe0f",
-        description: "Pick your loadout at the Weaponmaster in the safe zone!\n\u2022 Sword: Balanced reach and speed - the all-rounder\n\u2022 Axe: Slow swing, heavy hits\n\u2022 Spear: Long reach plus a dash - difficult to master but rewarding\n\u2022 Dagger: Fast combos and backstabs, but short reach",
-        image: "pvp_civ_weapons.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "pvpCiv"
-          }
-        }
-      }, {
-        date: new Date("2026-06-12T14:00:00Z"),
-        title: "Go to the moon! \ud83d\ude80\ud83c\udf15",
-        description: "You can now go to the moon in Build a Factory \ud83c\udfed\nFind the new Lunite ore on the moon and use it to build Tier 2 machines \u26cf\ufe0f\nTier 2 machines work faster and can produce duplicate items \u26a1",
-        image: "survival_factory_update_5.jpg",
-        author: ["jasninus", "Harry", "Dirty Flea Sack"],
-        callToAction: {
-          color: "blue",
-          label: "Lift off now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactoryPersistent"
-          }
-        },
-        mobileNotification: {
-          title: "Go to the moon! \ud83d\ude80\ud83c\udf15",
-          body: "You can now go to the moon in Build a Factory \ud83c\udfed"
-        }
-      }, {
-        date: new Date("2026-06-11T14:00:00Z"),
-        title: "Chunklock Protectors!\ud83d\udd10",
-        description: "Chunklock now has Protectors! Place a Protector block to protect your chunk from attackers\ud83d\udee1\ufe0f\nBut you need to fuel your Protectors to keep them protected from attackers\ud83d\udd25\nAttackers can raid your Protectors if they are willing to double your fuel!\ud83d\udcb0",
-        image: "chunklock_thumbnail.jpg",
-        author: ["pixelbaker", "jasninus"]
-      }, {
-        date: new Date("2026-06-10T13:00:00Z"),
-        title: "Chunklock is here!\ud83d\udd13",
-        description: "In Chunklock, you have to unlock every chunk first!\nMine, gather, and pay to crack open each chunk and claim the next.",
-        image: "chunklock_thumbnail.jpg",
-        author: ["pixelbaker", "jasninus"],
-        mobileNotification: {
-          title: "New Game: Chunklock \ud83d\udd13",
-          body: "In Chunklock, you have to unlock every chunk first! Mine, gather, and pay to crack open each chunk and claim the next."
-        }
-      }, {
-        date: new Date("2026-06-10T12:00:00Z"),
-        title: "\ud83d\udfe8Backrooms Update!\ud83d\udfe8",
-        description: "Three new floors with unique themes and layouts have been added to Backrooms!\n\u2022 The Poolrooms \ud83c\udfca\n\u2022 Hotel \ud83c\udfe8\n\u2022 Offices \ud83c\udfe2\nPlus some map generation improvements and bug fixes too",
-        image: "backrooms_new_floors.png",
-        author: "pegasys",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "backrooms"
-          }
-        }
-      }, {
-        date: new Date("2026-06-08T12:00:00Z"),
-        title: "Backrooms VS PvP Civilisation!",
-        description: "Two new limited time game modes are here for you to try:\n\n\ud83d\udfe8\ud83d\udfe8Backrooms\ud83d\udfe8\ud83d\udfe8:\n \u2022 Navigate endless yellow halls with your squad and find the blue room to escape \ud83d\udfe6\n \u2022 Watch out for the Stalker - stay quiet, loot chests, and don't get caught.\n\n\u2694\ufe0f\u2694\ufe0fPvP Civilisation\u2694\ufe0f\u2694\ufe0f:\n \u2022 Climb the tier ladder from Scrub to Pro by taking down other players \u2694\ufe0f\n \u2022 Mine ores, craft better gear, and challenge the PVP God when you reach the top \ud83d\udc51",
-        image: "backrooms_vs_pvp_civ.jpg",
-        author: ["pegasys", "Harry"]
-      }, {
-        date: new Date("2026-06-05T11:00:00Z"),
-        title: "Build a Factory classic mode cheaper recipes!",
-        description: "Made all factory recipes in the Build a Factory classic mode considerably cheaper \ud83d\udd27\ud83d\udcb8\nGo try it out if you want to build a factory even faster! \u26a1\ud83c\udfed",
-        image: "survival_factory_update_4.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Automate now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactory"
-          }
-        }
-      }, {
-        date: new Date("2026-06-05T10:59:00Z"),
-        title: "The Bloxd SMP - Season 2!",
-        description: "The Bloxd SMP has been updated with a new season!\n\u2022 Earn lottery tickets to redeem for rare uncraftable items\n\u2022 Sell enchanted items at the marketplace\n\u2022 Economy and worlds have been reset",
-        image: "bloxd_smp2_update.jpg",
-        author: ["Stan"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_smp2"
-          }
-        }
-      }, {
-        date: new Date("2026-06-04T12:00:00Z"),
-        title: "Eat to Grow vs Break Lucky Blocks for Aura !",
-        description: "Two brand new games just dropped - go check them out!\n\nEat to Grow:\n Eat the map and grow to crazy sizes! \ud83c\udfd9\ufe0f\n Can you become the biggest in the lobby?\n\nBreak Lucky Blocks for Aura:\nMine lucky blocks, roll auras, and increase your luck! \u2728\nCan you have the most aura of all your friends?",
-        image: "aura-vs-eat.jpg",
-        author: ["ellie"]
-      }, {
-        date: new Date("2026-06-03T13:00:00Z"),
-        title: "Day & Night Update! \ud83c\udf1e",
-        description: "Sleeping, sun damage, stats, and more!\n\u2022 You can skip the night when players are sleeping\n\u2022 Hostile mobs take damage from sunlight\n\u2022 Number of days survived is now tracked\n\u2022 Better sunset and difficulty balancing",
-        image: "day_night_sunlight.jpg",
-        author: ["Tom"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalDayNight"
-          }
-        }
-      }, {
-        date: new Date("2026-06-03T12:00:00Z"),
-        title: "Build a Factory Auto Harvester!",
-        description: "\u2022 The Auto Harvester will automatically harvest and replant crops around it \ud83c\udf3e\n\u2022 Did some FPS and server optimizations yesterday and today \ud83d\ude80\n\u2022 Also allowed special pipes to connect directly to other special pipes \ud83d\udd17\n\u2022 And got some cool new textures and item thumbnails to replace Solar Panel and Wire \ud83c\udfa8",
-        image: "survival_factory_update_3.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactoryPersistent"
-          }
-        }
-      }, {
-        date: new Date("2026-05-29T12:00:00Z"),
-        title: "Build a Factory persistent mode!",
-        description: "Tired of the world getting reset every 6 hours?\nYou can now build for as long as you'd like in the persistent mode! \ud83c\udfed\nLimitations on how many machines you can build per chunk do exist though.\nAlso added Merger Pipes",
-        image: "survival_factory_persistent.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactoryPersistent"
-          }
-        }
-      }, {
-        date: new Date("2026-05-28T12:00:00Z"),
-        title: "Solar panels and new pipes!",
-        description: "Try out the new blocks in Build a Factory! \ud83c\udfed\n\u2022 Connect an Auto Miner to a Solar Panel using Wire to power it for free! \u2600\ufe0f\n\u2022 Use Splitter Pipes to split items into multiple outputs! \u2b05\ufe0f\u27a1\ufe0f\n\u2022 Use Filter Pipes to control where specific items go and sort them! \ud83c\udfaf",
-        image: "survival_factory_update_1.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactory"
-          }
-        }
-      }, {
-        date: new Date("2026-05-26T13:00:00Z"),
-        title: "Day & Night Survival! \ud83c\udf19",
-        description: "Fight for survival with a day-night cycle. Make the most of the day by getting geared and storing your loot somewhere safe. Use torches to protect your base from the monsters that thrive at night!",
-        image: "day_night_survival.jpg",
-        author: ["Tom"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalDayNight"
-          }
-        }
-      }, {
-        date: new Date("2026-05-26T12:00:00Z"),
-        title: "Try out Build a Factory!",
-        description: "Automate mining and crafting in this new survival mode \ud83c\udfed\nBuild a rocket to win \ud83d\ude80 Who can do it the fastest? \ud83c\udfc6\n\nUse the new blocks: Auto Miner, Auto Crafter and Pipes!",
-        image: "survival_factory.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Automate now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalFactory"
-          }
-        }
-      }, {
-        date: new Date("2026-05-22T13:53:00Z"),
-        title: "\u2747\ufe0f New Cave Blocks! \u2747\ufe0f",
-        description: "New blocks can be found in caves! While lighting would normally make caves dark, these new light sources will glow, helping you discover underground treasures. \ud83c\udf44",
-        image: "cave_decorations.jpg",
-        author: ["Harry", "Tom"]
-      }, {
-        date: new Date("2026-05-20T12:50:00Z"),
-        title: "\ud83c\udfdc\ufe0f Core Defenders Desert Map! \ud83c\udfdc\ufe0f",
-        description: "Core Defenders gets a brand new map and a huge gear expansion!\n\n\ud83c\udfdc\ufe0f Explore the treacherous Desert Map with new terrain and bosses!\n\u2694\ufe0f Unleash devastating damage with all-new swords, bow, and arrow upgrades!\n\u2728 Upgrade your armour to Enchanted and Mythic tiers to withstand the toughest beasts!",
-        image: "core-defenders-desert.jpg",
-        author: ["Harry", "ellie"],
-        callToAction: {
-          color: "blue",
-          label: "Fight in the Sand!",
-          action: {
-            type: "playGame",
-            game: "coreDefenders"
-          }
-        }
-      }, {
-        date: new Date("2026-05-19T13:00:00Z"),
-        title: "\ud83d\udc1d33% off the Bee Pack for World Bee Day!\ud83d\udc1d",
-        description: "To celebrate World Bee Day, the Bee Pack is 33% off until end of day on May 20th!\n\nBees pollinate the food we eat and sustain the ecosystems we depend on, let's celebrate them this World Bee Day!",
-        image: "beePackSale.jpg",
-        author: "Oliver",
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: yT.i.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-05-14T13:00:00Z"),
-        title: "\u2728New Cosmetic Packs!\u2728",
-        description: "The Cosmetic Shop has been refreshed, check out our 3 brand new packs!\n\n\ud83c\udfa9 High Society: Suit up with top hats, monocles and aristocratic flair.\n\ud83d\udc1d Bee: Buzz around as a bee, with a bee keeper and a gardener.\n\u269c\ufe0f Medieval: Knight, king, queen and jester in our premium royal pack.",
-        image: "cosmetics2.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: yT.i.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-05-13T14:30:00Z"),
-        title: "Core Defenders - Brave the Night",
-        description: "How far can you get in Core Defenders?!\nBrave infinite waves, giant boss mobs, and wild beasts.\nUpgrade your core for more health, buffs, and to unlock new tower slots!\nTry out the new bomb turrets, which target the highest-health enemies in their range.",
-        image: "core-defenders-brave-the-night.jpg",
-        author: ["ellie"],
-        callToAction: {
-          color: "blue",
-          label: "Brave the Night!",
-          action: {
-            type: "playGame",
-            game: "coreDefenders"
-          }
-        }
-      }, {
-        date: new Date("2026-05-13T12:00:00Z"),
-        title: "\ud83d\udd2b\ud83d\udc08 Pets pack heat in Survival with Guns!",
-        description: "Tame a mob and they'll fight by your side, armed with their own gun.\n\n Each pet type can have a range of different guns so try and get the strongest! \ud83d\udcaa",
-        image: "pets_with_guns.png",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalGuns"
-          }
-        }
-      }, {
-        date: new Date("2026-05-12T13:00:00Z"),
-        title: "Emotes are here! \ud83d\udc4b",
-        description: "Hold Z, middle mouse click, or press the Emote button to open the emote wheel.\n\nWave at a friend, cheer on a teammate, or sit down and admire your build!",
-        image: "emotes.jpg",
-        author: ["Oliver", "Harry"]
-      }, {
-        date: new Date("2026-05-11T12:00:00Z"),
-        title: "New game: Survival with Guns!",
-        description: "A brand new twist on Survival has arrived! \ud83d\udd2b\n\u2022 Craft a variety of guns from materials like wood, stone, iron, gold, diamond and moonstone\n\u2022 Watch out for armed mobs. Zombies, Skeletons, Golems and even Draugr Knights now pack heat!\n\u2022 All your favourite Survival features are still here - mining, building, taming and more... Except this time there's guns \ud83d\ude0e",
-        image: "survival_guns.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "classic_survivalGuns"
-          }
-        }
-      }, {
-        date: new Date("2026-05-08T13:00:00Z"),
-        title: "Sky Islands perks and diamond bounty",
-        description: "Sky Islands now has perks, buy them from the perks NPC in the lobby!\nThere are also added diamond bounties on the diamond spawner island \ud83d\udc8e\nThe diamond spawner on the spiky ice island will now spawn more diamonds, but staying too long puts a marker on you! \ud83c\udfaf\nAlso added lifetime stats for tracking total wins and top 3 finishes \ud83c\udfc6",
-        image: "sky_islands_perks.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-05-07T13:00:00Z"),
-        title: "\ud83d\udea8Cosmetic Shop Refresh!",
-        description: "The Cosmetic Shop is being refreshed on May 14th, and the current packs are leaving, this is your last chance to grab them!\n\nHere's a sneak peek of what's coming \ud83d\udc40\n\n\u203c\ufe0f The Y2K, Spring and Astro packs will disappear, so pick them up now before they're gone!",
-        image: "newCosmetics.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: yT.i.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-05-07T12:00:00Z"),
-        title: "Heroes vs Brainrots & Core Defenders are here!",
-        description: "Two brand new games just dropped - go check them out!\n\nHeroes vs Brainrots:\nSuit up as a hero or unleash chaos as a brainrot in this all - out PvP showdown \ud83e\uddb8\nMaster your powers, rack up the kills, and prove who really runs this city \ud83d\udca5\n\nCore Defenders:\nTeam up to defend the glowing core from waves of monsters \ud83d\udee1\ufe0f\nMine ores and gear up by day, build powerful towers, then survive the night together \u26cf\ufe0f",
-        image: "heroes_vs_core.jpg",
-        author: ["ellie", "Harry"]
-      }, {
-        date: new Date("2026-05-05T12:00:00Z"),
-        title: "5 More New Guns in Cube Warfare!",
-        description: "5 brand new guns are now available in Cube Warfare! Unlock them from the shop and take them into Teams or Free-For-All, or try them all out in Gun Game:\n\u2022 SKAR: Hard hitting automatic assault rifle\n\u2022 Mini Izu: Rapid-fire machine pistol\n\u2022 DMR: Scoped marksman rifle for precision picks\n\u2022 Block-19: 4 round burst sidearm\n\u2022 GPMG: Heavy LMG with a huge 75 round magazine",
-        image: "new_guns_2.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try them out",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2026-05-01T12:00:00Z"),
-        title: "New Sky Islands islands and guns!",
-        description: "4 brand new islands have been added to Sky Islands!\n\u2022 Parkour: Are you up for the challenge? \ud83e\udd14\n\u2022 Golden Temple: Filled with gold \ud83e\ude99\n\u2022 Skyscraper: An overrun skyscraper \ud83c\udf07\n\u2022 Cabin: A cozy wooden cabin with a chest \ud83d\uddbc\ufe0f\nDMR, SKAR, Block-19, Mini Izu and GPMG have also been added \ud83d\udd2b",
-        image: "sky_islands_update_3.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-04-30T12:00:00Z"),
-        title: "New Pet Lucky Block!",
-        description: "A brand new lucky block has been added to Lucky Block Battlegrounds!\n\u2022 Break a Pet Lucky Block to instantly tame a random pet \ud83d\udc3e\n\u2022 Pets also will no longer disappear when entering spawn areas\n\u2022 Already at your pet limit? One of your pets gets caught into an item so you keep them",
-        image: "lucky_battlegrounds_pet_luckyblock.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Play now!",
-          action: {
-            type: "playGame",
-            game: "luckyBattlegrounds"
-          }
-        }
-      }, {
-        date: new Date("2026-04-29T12:00:00Z"),
-        title: "5 More New Guns!",
-        description: "5 brand new guns have been added to Clutch! They are available to buy and upgrade from the armoury.\n\u2022 SKAR: Hard hitting automatic assault rifle\n\u2022 Mini Izu: Rapid-fire machine pistol\n\u2022 DMR: Scoped marksman rifle for precision picks\n\u2022 Block-19: 4 round burst sidearm\n\u2022 GPMG: Heavy LMG with a huge 100 round magazine",
-        image: "new_guns_2.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try them out!",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-27T13:00:00Z"),
-        title: "Goal Rush rework!",
-        description: "We're trying something new with Goal Rush, to hopefully make it more fun.\n\u2022 The pitch has been made much smaller, which should make every kick more impactful\n\u2022 You can now take possession of the ball while it's on the ground, and it will follow you\n\u2022 Charged kicks have been removed, there is now instead a short cooldown on kicks\n\u2022 When a goal is scored, players won't get fully reset, just the ball, keeping the action going\n\u2022 Other quality of life: Lifetime stats, roles and crowd NPCs",
-        image: "goal_rush_rework.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Score now!",
-          action: {
-            type: "playGame",
-            game: "goalRush"
-          }
-        }
-      }, {
-        date: new Date("2026-04-24T09:00:00Z"),
-        title: "Sky Islands PvE mode",
-        description: "\n\u2022 PvE mode: Try out a more peaceful version of Sky Islands where players can't damage each other \u262e\ufe0f\n\u2022 Also added coal to islands, so you can actually smelt the iron and gold you find \ud83d\udd25",
-        image: "sky_islands_update_2.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-04-23T12:00:00Z"),
-        title: "New Guns in Cube Warfare!",
-        description: "The 4 new guns are now available in Cube Warfare! Unlock them from the shop and take them into Teams or Free-For-All:\n\u2022 FMR: Reliable burst fire rifle\n\u2022 Deagle: Classic handgun with a high damage output\n\u2022 Striker-12: Lethal fully automatic shotgun\n\u2022 VSR: Precision automatic scoped dmr",
-        image: "new_guns_1.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try them out",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2026-04-22T12:00:00Z"),
-        title: "New Clutch Map: Station!",
-        description: "\ud83d\ude89 The new Station map has been added to Clutch.\n\nOutplay your opponents in this brand new train station arena!",
-        image: "clutch_station_map.jpg",
-        author: ["pegasys", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-22T11:59:00Z"),
-        title: "Sky Islands update - Blitz mode and new islands",
-        description: "\n\u2022 Blitz mode: Fast-paced version of Sky Islands keeping you on your toes while you rush through the phases \u26a1\n\u2022 New islands: Snowy Mountain, Flowers and Pyramid \ud83d\uddfb\ud83c\udf38",
-        image: "skyislands_update_1.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skyIslands"
-          }
-        }
-      }, {
-        date: new Date("2026-04-21T13:00:00Z"),
-        title: "New games - Sky Islands and Goal Rush!",
-        description: "Go check out the new games!\nSky Islands: Explore and play around in a sandbox of islands.\nFind loot and secrets, power up and compete for kills and diamonds \u2694\ufe0f\n\nGoal Rush: Become the best soccer player!\nUse dashes and powerups to make every kick count \u26bd",
-        image: "skyislands_vs_goalrush.jpg",
-        author: ["jasninus", "Harry"]
-      }, {
-        date: new Date("2026-04-17T12:00:00Z"),
-        title: "New Guns!",
-        description: "4 brand new guns have been added to the game! They are available to buy and upgrade from the armoury in Clutch.\n\u2022 FMR: Reliable burst fire rifle\n\u2022 Deagle: Classic handgun with a high damage output\n\u2022 Striker-12: Lethal fully automatic shotgun\n\u2022 VSR: Precision automatic scoped dmr",
-        image: "new_guns_1.jpg",
-        author: ["pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Give them a try!",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-15T12:00:00Z"),
-        title: "Nuketown has been reworked",
-        description: "The Nuketown map has been completely remade from the ground up.\n\nTry it out now in Clutch and let us know what you think!",
-        image: "nuketown_rework.jpg",
-        author: ["Harry", "pegasys"],
-        callToAction: {
-          color: "blue",
-          label: "Try it out",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-04-10T15:02:00Z"),
-        title: "\u2728Cosmetic Shop!\u2728",
-        description: "The Cosmetic Shop has just opened! Three packs are available:\n\xa0\xa0\xa0\xa0Y2K: retro-futuristic streetwear vibes\n\xa0\xa0\xa0\xa0Spring: floral hats, animal suits and pastel looks\n\xa0\xa0\xa0\xa0Astro: spacesuits, alien skins and cosmic gear\n\n\u203c\ufe0fFor a limited time, get 30 days of \u26a1SuperRank\u26a1 with any cosmetic pack purchase!",
-        image: "CosmeticPacks.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "rainbow",
-          label: "Go to Shop!",
-          action: {
-            type: "openMenu",
-            menu: yT.i.COSMETIC_SHOP
-          }
-        }
-      }, {
-        date: new Date("2026-04-10T11:00:00Z"),
-        title: "The Frozen Wastes arrive in DimensionZ!",
-        description: "Check out the new Frozen Wastes Dimension!\nExplore new locations, from frigid lakes to an abandoned lab complex, fight new bosses for rare and legendary loot, and hunt down the Collector, a mysterious tradesman with special loot for sale!\n\nA new training grounds dimension has also arrived. Learn the ropes without fear of being attacked by other players, and earn loot to beat your opponents in other dimensions!",
-        image: "DimensionZ_FrozenWastes.jpg",
-        author: ["ellie"],
-        callToAction: {
-          color: "blue",
-          label: "Brave the cold!",
-          action: {
-            type: "playGame",
-            game: "extraction"
-          }
-        }
-      }, {
-        date: new Date("2026-04-07T13:00:00Z"),
-        title: "Lighting has been added to Graphics Settings!",
-        description: "This new graphics setting makes the world look more dynamic and realistic, and is now available for everyone! While we are still optimising it, it will make the world generate a little slower, so try it out and let us know what you think!\n\nWe've also added 17 invisible light source blocks for builders to use, like Invisible Sky Light, Invisible Purple Light, and more!",
-        image: "lighting_setting_cave.jpg",
-        author: ["Tom", "Arthur"]
-      }, {
-        date: new Date("2026-04-07T10:00:00Z"),
-        title: "One Block shops and quests!",
-        description: "Check out the guild shops in the newly opened town hall!\nThese shops can be upgraded to unlock even more items.\n\nThere are also new daily and weekly quests!\nExplore the Hub as well for hidden chests\nThese mostly contain coins, but also something else...\n\nAlso updated island permissions, so you can have visitors, miners and builders!\nThese will also stick around when logging off now\n\nCheck out the physical leaderboard in the bank as well, and Fred's found his pigs!\nLastly, mining your One Block on a slow connection should now be more responsive",
-        image: "one_block_guilds.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Start mining!",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2026-04-07T09:00:00Z"),
-        title: "Custom Games & Worlds - Code Editor and more!",
-        description: "A bunch of new updates have been added to creating Custom Games & Worlds!\n\u2022 Code Editor: A new and improved code editor with syntax highlighting and autocomplete\n\u2022 Mesh entities: You can now spawn custom Mesh Entities and Throwables\n\u2022 Lobby Code: Lobby Code character limit increased! You can now hide your lobby code from players!\n\nCheck out the Code API Github Page for more information!",
-        image: "code_editor.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2026-04-02T11:00:00Z"),
-        title: "The Bloxd SMP - Duels!",
-        description: "Lots of improvements to the Bloxd SMP!\n\u2022 1v1 Duels are now available from the spawn hub\n\u2022 You can now cancel your market listings at any time\n\u2022 Increased max number of listings (20 \u2192 50) per player",
-        image: "smp_update_duels.jpg",
-        author: "Stan"
-      }, {
-        date: new Date("2026-03-31T13:00:00Z"),
-        title: "Dress Up VS DimensionZ!",
-        description: "Two new game modes are here for you to try:\n\u2022 DRESS UP: Express yourself! Match the theme, strut the catwalk and get voted on by other players \ud83d\udc57\n\u2022 DIMENSIONZ: Deploy into intense PvPvE matches and loot valuable gear - but if you die, you lose it all! \ud83d\udc80",
-        image: "dressUpVdimensionZ.jpg",
-        author: "ellie"
-      }, {
-        date: new Date("2026-03-30T12:00:00Z"),
-        title: "New Pirates Map - Scorched Sails!",
-        description: "Play the new 2-ship Pirates map - Scorched Sails!",
-        image: "pirates_scorched_sails.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "pirates"
-          }
-        }
-      }, {
-        date: new Date("2026-03-26T12:00:00Z"),
-        title: "New Clutch Map: Construction!",
-        description: "\ud83c\udfd7\ufe0f The new Construction map has been added to Clutch.\n\nOutplay your opponents in on this multi level arena!",
-        image: "clutch_construction_map.jpg",
-        author: ["pegasys", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "clutch"
-          }
-        }
-      }, {
-        date: new Date("2026-03-24T11:00:00Z"),
-        title: "Tsunami Gauntlet!",
-        description: '\u26a0\ufe0fGet ready to test your skills in the Gauntlet!\u26a0\ufe0f\n\u2022 Complete courses with parkour and mobs while still avoiding the waves \ud83c\udf0a\n\u2022 Are you bold enough to try Nightmare difficulty? \ud83d\udc80\n\u2022 Earn diamonds for completing Gauntlets to buy special upgrades! \ud83d\udc8e\n\nAlso check out daily quests! Each will give you an extra Lucky Wheel spin! \ud83c\udf40\nAnd there\'s a new "Boss" in town \ud83d\udc40',
-        image: "tsunami_gauntlet.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-23T12:00:00Z"),
-        title: "Knockout VS Clutch!",
-        description: "Two new game modes are here for you to try:\n\u2022 KNOCKOUT: Bonk your way to victory in this chaotic boat brawl \ud83d\udea3\n\u2022 CLUTCH: Pick your loadout, buy upgrades, and outplay your opponents in fast paced shooting combat \ud83d\udd2b",
-        image: "knockout_vs_clutch.jpg",
-        author: ["pegasys"]
-      }, {
-        date: new Date("2026-03-19T16:00:00Z"),
-        title: "Torch and Neon blocks!",
-        description: "New blocks have been added!\n\u2022 Normal torches are crafted using planks and coal\n\u2022 Colourful torches are crafted at artisan benches using torches and flowers\n\u2022 Colourful neon blocks are crafted at artisan benches using colourful torches and glass, or colourful glass and torches",
-        image: "torch_and_neon.jpg",
-        author: ["Tom", "Harry"]
-      }, {
-        date: new Date("2026-03-18T16:00:00Z"),
-        title: "Fishing: Fire & Ice!",
-        description: "Two new islands have arrived in Fishing!\n\u2022 Explore Embertide Island, a volcanic land with lava fishing and fiery new species \ud83c\udf0b\n\u2022 Brave the frozen waters of Frostfell Island for rare ice-dwelling fish \ud83e\uddca\n\u2022 46 new fish species to catch across both islands!\n\u2022 Brand new characters to find!",
-        image: "fishing-fire-ice-update.jpg",
-        author: ["ellie", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "fishing"
-          }
-        }
-      }, {
-        date: new Date("2026-03-18T11:00:00Z"),
-        title: "Alien Invasion in Tsunami!",
-        description: "Check out the new Alien Invasion event in Tsunami!\n\u2022 UFOs are abducting brainrots to ENHANCE them. Be careful not to get abducted yourself \ud83d\udef8\n\u2022 Use the vote menu to pick the next Ultimate Event \ud83d\uddf3\ufe0f\n\u2022 Also go check out the jump waves if you haven't yet \ud83e\udd98\n\u2022 And buy Wave Shields in the consumable shop \ud83d\udee1\ufe0f",
-        image: "tsunami_alien_invasion.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-17T09:00:00Z"),
-        title: "Simon Says VS The Bloxd SMP",
-        description: "Check out the new Simon Says and The Bloxd SMP games!\n\u2022 Simon Says: Carefully follow Simon's bizarre instructions to complete a series of competitive tasks! \ud83e\udd14\n\u2022 The Bloxd SMP: Trade, Sell and Buy to become the wealthiest player in all of Bloxd! \ud83d\udcb0",
-        image: "update_simon_says_vs_the_bloxd_smp.jpg",
-        author: ["Stan"]
-      }, {
-        date: new Date("2026-03-11T09:00:00Z"),
-        title: "Base skins and more brainrots!",
-        description: "Lots of new stuff in Tsunami Steal Brainrots!\n\u2022 Show off your wealth and customize your base with new skins! \u2728\n\u2022 Look out for the new brainrots, who can get one of each first? \ud83d\udd0d\n\u2022 Spawn cannon upgrade which lets you skip some of those boring first sections! \ud83d\ude80\n\u2022 Several new rarities! Omega is more than 200x better than Glitch! \ud83d\udcb0\n\u2022 Now also has support for displaying up to novemdecillions (NoD)\n\u2022 Added a lucky wheel with rewards such as rarity upgrades, wave shields and more \ud83c\udf40",
-        image: "tsunami_update_3.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-05T11:00:00Z"),
-        title: "Brainrot merging and Signal Hunt in Tsunami!",
-        description: "Check out the new stuff in Tsunami Steal Brainrots!\n\u2022 Got some bad brainrots? Merge them to get a better one! \ud83d\udd00\n\u2022 Look out for the new Signal Hunt ultimate event! Use radars to find hidden brainrots \ud83d\udce1\n\u2022 Gold Rush events will spawn gold coins all over the map, grab for instant gold! \ud83e\ude99\n\u2022 Ultra Lucky Blocks have been added to Lucky Spree! \u2618\ufe0f\n\u2022 And Secret is no longer the best rarity you can find normally...",
-        image: "tsunami_update_2.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-03-03T11:00:00Z"),
-        title: "Tsunami Steal Brainrots update!",
-        description: "Check out the new additions to Tsunami Steal Brainrots!\n\u2022 Complete collections of brainrots to earn income bonuses! \ud83d\udcb0\n\u2022 Watch out for the Ultimate Events: Lucky Spree and Evolution! \ud83c\udf40\ud83e\udd5a\n\u2022 Upgrade your carry capacity and base capacity! \ud83d\udcaa\n\u2022 Be careful of new zig-zag waves! \ud83c\udf0a",
-        image: "tsunami_update_1.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "tsunami"
-          }
-        }
-      }, {
-        date: new Date("2026-02-24T12:00:00Z"),
-        title: "Work at a Restaurant VS Tsunami Steal Brainrots",
-        description: "Check out the Work at the Restaurant and Tsunami Steal Brainrots games!\n\u2022 Grab the best brainrots in Tsunami Steal Brainrots and become the richest! \ud83d\udcb0\ud83d\udcb0\ud83d\udcb0\n\u2022 Start cooking up dishes for customers in Work at a Restaurant! \ud83e\uddd1\u200d\ud83c\udf73\ud83c\udf73",
-        image: "tsunami_vs_cooking.jpg",
-        author: ["jasninus", "Harry"]
-      }, {
-        date: new Date("2026-02-09T08:00:00Z"),
-        title: "New Bedwars Squads Map!!",
-        description: "You can now play Bedwars on Camp!",
-        image: "bedwars_camp.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-02-04T12:00:00Z"),
-        title: "New Skywars Map!!",
-        description: "You can now play Skywars in Warehouse!",
-        image: "skywars_warehouse.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2026-02-04T11:00:00Z"),
-        title: "4v4 RANKED BEDWARS!",
-        description: "A new Bedwars mode is here! Play ranked 4v4 battles and compete for the highest rank!",
-        image: "ranked_bedwars.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4"
-          }
-        }
-      }, {
-        date: new Date("2026-02-03T13:00:00Z"),
-        title: "99 Nights - Frozen Forest!",
-        description: "A massive 99 Nights update has just dropped! Venture into the Frozen Forest to fight new boss mobs, open the portal to save the lost kids, and enter inferno mode for an ultra hardcore experience... \ud83d\udd25",
-        image: "99_nights_frozen_forest.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2026-02-03T12:00:00Z"),
-        title: "New Dive minigame!",
-        description: "Try out the new Dive minigame!\nLand in the pool to score points \ud83c\udfaf",
-        image: "dive_minigame_update.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "arcadeMode"
-          }
-        }
-      }, {
-        date: new Date("2026-02-02T14:00:00Z"),
-        title: "Bed Fight is here!",
-        description: "Another 1v1 Fight!!! This time with beds (but they're not for sleeping)\nDestroy your opponent's bed and eliminate them to win!",
-        image: "ranked_pvp.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "1v1 someone now!",
-          action: {
-            type: "playGame",
-            game: "duels_bed"
-          }
-        }
-      }, {
-        date: new Date("2026-01-29T13:00:00Z"),
-        title: "Bridge Battle more Prestige!",
-        description: "\u2022 You can now fully reset your rank to gain Prestige Upgrades! \ud83d\udc51\n\u2022 Upgrades include decreased RPG cooldown, longer block placement range and more \u26a1\n\u2022 Also added charges to RPGs and improved the aim accuracy \ud83c\udfaf\n\u2022 Towers have been added, so you can better shoot from the base roofs \ud83c\udfe0\n\u2022 Check out the leaderboard for even more stats! \ud83c\udfc6",
-        image: "bridge_battle_prestige_trophy.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "bridgeBattle"
-          }
-        }
-      }, {
-        date: new Date("2026-01-28T14:00:00Z"),
-        title: "1v1 Fights Update!",
-        description: `1v1 Fights (previously known as Ranked PvP) has been updated!\n\t${rT}\u2022\tRANKS! What rank will you be?\n\t${rT}\u2022\tNew Mode: Build Fight! Use spikes and nets to win in a whole different way!\n\t${rT}\u2022\tDuels has become Sword Fight! How much can you do with just a sword?\n\t${rT}\u2022\tNew flat map for Sword Fight and Build Fight!\n\t${rT}\u2022\tBridge Fight is now 1v1! Can you score without any extra help?`,
-        image: "ranked_pvp.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Fight someone!",
-          action: {
-            type: "goToGamePage",
-            gamemode: "ranked"
-          }
-        }
-      }, {
-        date: new Date("2026-01-26T09:00:00Z"),
-        title: "Bridge Battle Prestige and 4-team battles!",
-        description: "\u2022 Show off who's the best bridger with the new Prestige Ranks! \ud83d\udc51\n\u2022 And try out the new 4-team battles for even more chaos \ud83d\udca5\n\u2022 Shop cooldowns, so you don't get blown up by Super RPGs *all* the time \u23f0\n\u2022 Background tunes to get you in the right bridging mood \ud83c\udfb6",
-        image: "bridge_battle_prestige.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now!",
-          action: {
-            type: "playGame",
-            game: "bridgeBattle"
-          }
-        }
-      }, {
-        date: new Date("2026-01-22T14:00:00Z"),
-        title: "Ranked PvP is here!",
-        description: `Ranked PvP is here!\n\t${rT}\u2022\tPlay 1v1 Duels or 2v2 Bridge to test your skills!\n\t${rT}\u2022\tPlay your placement games to get an MMR value!\n\t${rT}\u2022\tCan you get a higher MMR than Arthur? (he's cracked)`,
-        image: "ranked_pvp.jpg",
-        author: ["Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Grind now!",
-          action: {
-            type: "goToGamePage",
-            gamemode: "ranked"
-          }
-        }
-      }, {
-        date: new Date("2026-01-20T15:00:00Z"),
-        title: "Minigames VS Bridge Battle!",
-        description: "New gamemodes are here!\nMinigames: Rapid-fire games to test all your skills!\ud83c\udfc6\nBridge Battle: Build your team's bridge the fastest and shoot the other team with RPGs!\ud83d\udca5",
-        image: "bridge_vs_minigames.jpg",
-        author: ["jasninus"]
-      }, {
-        date: new Date("2026-01-20T14:00:00Z"),
-        title: "Show off your stats and get lucky in Fishing!",
-        description: "Flex your progress with new nametags and completion stats, get lucky with randomized events, and scour the oceans for every last fish! \ud83d\udc1f",
-        image: "fishingRanks.jpg",
-        author: ["ellie", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Show off all your fish!",
-          action: {
-            type: "playGame",
-            game: "fishing"
-          }
-        }
-      }, {
-        date: new Date("2026-01-09T14:00:00Z"),
-        title: "New secrets await in Fishing!",
-        description: "A whole host of new creatures have landed in Fishing, alongside a bunch of improvements!\n\nGrab your trusty fishing rod, cast out the line, and discover new leviathans, shiny fish and more!",
-        image: "fishing_content_drop_1.jpg",
-        author: ["ellie", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Catch them now!",
-          action: {
-            type: "playGame",
-            game: "fishing"
-          }
-        }
-      }, {
-        date: new Date("2025-12-19T14:00:00Z"),
-        title: "Mobs have come to One Block!",
-        description: "Mobs will now spawn when you mine your One Block!\nKill them immediately for loot or tame them to have a pet!\nYou can also enable hostile mobs in the shop for an extra challenge.\nVisit Farmer Fred in the hub to spend your coins on more mobs.",
-        image: "one_block_mobs.jpg",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-19T13:59:00Z"),
-        title: "Fishing vs Capture the Flag!",
-        description: "Check out our new Limited-Time Games! Play Capture the Flag for some high-intensity action, or relax and explore a mysterious string of islands in Fishing!.",
-        image: "ctf.png",
-        author: ["ellie", "Harry"]
-      }, {
-        date: new Date("2025-12-19T12:00:00Z"),
-        title: "Maverick has moved!",
-        description: "But where did he go?\nPlay now and jump through your portal to find Maverick\nExplore around, and who knows what you might find...",
-        image: "maverickq.png",
-        author: ["jasninus", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Teleport now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-18T12:00:00Z"),
-        title: "99 Nights Radar! \ud83d\udce1",
-        description: "Use the new Radar Dish in 99 Nights to discover cabins, graveyards and even fortresses! Give it a go - it's pretty satisfying \ud83d\ude06",
-        image: "99_nights_radar.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-12-16T11:15:00Z"),
-        title: "One Block Cross-Lobby Islands & Portal Skins!",
-        description: `Bunch of new stuff for One Block for you!\n\t\u2022\tCross-Lobby Islands!\n\t${rT}\u2022\tYou can now migrate your island to any lobby you want!\n\t${rT}\u2022\tYou can also freely switch between your different islands at any time.\n\t${rT}\u2022\tUse the Island Manager category in the shop to manage your saved islands.\n\t\u2022\tPortal Skins!\n\t${rT}\u2022\tYou can now change what your portal looks like.\n\t${rT}\u2022\tSelect from a variety of unlockable skins in the shop.\nIs there more to come? Maybe... stay tuned!`,
-        image: "ob_portal_skins.jpg",
-        author: ["Slushie", "jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-12T14:00:00Z"),
-        title: "The Warper has Risen",
-        description: "A new monster has risen in 99 Nights - the Warper! Feel safe around the campfire at night? Well, that won't last much longer...",
-        image: "99_nights_warper.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-12-10T14:00:00Z"),
-        title: "Lucky Block Battlegrounds Wins!",
-        description: "We've done a small rework to the map, as well as adding a bunch of fun new things for the lucky blocks to do!\n\nThere is a thread for feedback and suggestions on the discord.",
-        image: "lucky_battlegrounds_ltm_win.jpg",
-        author: ["pegasys", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Give it a try",
-          action: {
-            type: "playGame",
-            game: "luckyBattlegrounds"
-          }
-        }
-      }, {
-        date: new Date("2025-12-05T14:00:00Z"),
-        title: "99 Nights Quests and Landmarks!",
-        description: "The Travelling Trader has arrived in 99 Nights! He'll give you a compass to help you discover landmarks, and if you bring him what he wants, he'll be sure to reward you with epic loot...\nStay tuned for more advanced quests and improved base building next week!",
-        image: "99_nights_quests.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-12-04T13:00:00Z"),
-        title: "New blocks in One Block!",
-        description: "\nWe've redesigned the phases in One Block!\nThe chests have also been changed (you have to make your own slabs now :P)",
-        image: "ob_phases.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-12-01T14:00:00Z"),
-        title: "Lucky Block Battlegrounds vs Pet Simulator!",
-        description: "Check out our new Limited-Time Games! Play Lucky Block Battlegrounds for some chaos, or smash crates and get rich with some pets.",
-        image: "lucky_vs_pets.jpg",
-        author: ["pegasys", "Harry"]
-      }, {
-        date: new Date("2025-11-28T15:00:00Z"),
-        title: "99 Nights Random Map!",
-        description: "99 Nights now has a randomized map and new structures! Next week we'll add merchant trading, base upgrades and more! Let us know what you think in our Discord server.",
-        image: "99_nights_winner.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-11-25T10:00:00Z"),
-        title: "One Block update season!",
-        description: "A few of you have been asking for some One Block updates for a little while :P\nSo we are now kicking off a series of updates for One Block!\nToday's updates are mostly quality of life improvements:\n\t\u2022\tClose your portal if you don't want people to visit your island\n\t\u2022\tAdded nametags to hub portals and the One Block for more clarity\n\t\u2022\tNew \"vein\" system while mining to better reward switching tools",
-        image: "ob1.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "oneBlock"
-          }
-        }
-      }, {
-        date: new Date("2025-11-21T14:00:00Z"),
-        title: "99 Nights Revives and Map Expansion!",
-        description: "99 Nights is here to stay, and we've added a bunch of stuff to it!\n\t\u2022\tRevive your downed allies\n\t\u2022\tExplore a bigger map\n\t\u2022\tCraft guns and ammo with the new campfire level\n\nNext week we'll be working on a randomized map and adding merchant trading. Stay tuned!",
-        image: "99_week1.jpg",
-        author: ["Dirty Flea Sack", "Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "ninetyNineNights"
-          }
-        }
-      }, {
-        date: new Date("2025-11-14T12:00:00Z"),
-        title: "99 Nights vs SkyGrid!",
-        description: "Check out our new Limited-Time Games! Play SkyGrid for our classic sandbox experience with a novel twist, or survive 99 nights in a brutal haunted forest...",
-        image: "99_vs_skygrid.jpg",
-        author: ["Dirty Flea Sack", "Harry"]
-      }, {
-        date: new Date("2025-11-13T11:00:00Z"),
-        title: "Cube Warfare new mutations!",
-        description: "\t\u2022\tAdded map mutations for TDM and FFA\n\t\u2022\tCollect Diamonds!: Players drop all diamonds on death, hold enough to win\n\t\u2022\tExplosives: Players keep getting explosives! Kill to get more\n\t\u2022\tAlso added diamonds around all maps to shoot for extra points!",
-        image: "cw_mutations.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2025-11-11T09:00:00Z"),
-        title: "Cube Warfare new mode and map!",
-        description: "\t\u2022\tAdded a new queue for the Gungame mode in Cube Warfare!\n\t\u2022\tIn Gungame, you progress through weapons by getting kills, get kills with the sword to win!\n\t\u2022\tCheck out the new Cabins map! You can either go through the caves or build your way to the top\n\t\u2022\tAlso includes quality of life improvements to respawn invincibility, map voting and more",
-        image: "cw_cabins.jpg",
-        author: ["jasninus", "Harry"]
-      }, {
-        date: new Date("2025-11-10T09:00:00Z"),
-        title: "Pet Friendship and Feeding!",
-        description: "\t\u2022\tYou can now feed your pets regularly and build up a friendship with them!\n\t\u2022\tLevelling up your friendship with your pets will give bonuses for both you and your pets.\n\t\u2022\tThese can range from special foods with cool effects, stat boosts, paintings and more!\n\t\u2022\tYou can also tame Cows, Pigs, Sheep and Deer to add to your pet family!\n\t\u2022\tOh, and also pets can poop now. Do what you will with that information.",
-        image: "mob_feeding.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-10-29T11:00:00Z"),
-        title: "Spirit Mobs!",
-        description: "\t\u2022\tFind Spirit Mobs in ruin loot chests!\n\t\u2022\tThey only appear in legendary chests, so watch out for chests that glow gold.\n\t\u2022\tYou can also find Spirit Saddles in loot chests - use them to ride Spirit Bears, Stags and Gorillas!\n\t\u2022\tEnchanted gear will now appear in loot chests too.",
-        image: "spirit_mobs.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-10-24T13:00:00Z"),
-        title: "New Cube Warfare map!",
-        description: "\tTry out the new Sienna map!",
-        image: "sienna.jpg",
-        author: ["Harry"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2025-10-23T11:00:00Z"),
-        title: "Underground Ruins!",
-        description: "\t\u2022\tRuinous dungeons have appeared in caves!\n\t\u2022\tWatch out for Draugr Huntresses and Magma Golems guarding precious loot.\n\t\u2022\tIf you're quick, grab unique Draugr Banners on your way out!\n\t\u2022\tMore special and unique loot coming soon...",
-        image: "underground_ruins.jpg",
-        author: ["Dirty Flea Sack", "Harry"]
-      }, {
-        date: new Date("2025-10-21T12:00:00Z"),
-        title: "Skywars variations!",
-        description: "Try out the new Skywars variations! Includes:\t\n\u2022\tOverpowered: Chests start with refilled loot\t\n\u2022\tGolem Gauntlet: Loot golems spawn around the map\t\n\u2022\tExplosives Frenzy: Explosives in all chests!\nAnd more! As well as some quality of life improvements.",
-        image: "skywars_variations.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-10-20T13:00:00Z"),
-        title: "Banners!",
-        description: "Mark your territory with coloured banners! Place them on the floor for upright banners, or place them on walls and ceilings for hanging banners. More designs coming soon!!!",
-        image: "banners.jpg",
-        author: ["Dirty Flea Sack", "Harry"]
-      }, {
-        date: new Date("2025-10-15T10:00:00Z"),
-        title: "New Skywars map and updates!",
-        description: "\t\n\u2022\tNew Aqueduct map for Skywars. \t\n\u2022\tBalance changes. \t\n\u2022\tFixes, especially for spawn perks.",
-        image: "aqueduct.jpg",
-        author: ["Harry", "jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-10-07T10:00:00Z"),
-        title: "Skywars kits and perks update!",
-        description: "\t\n\u2022\tIntroducing a killstreak system for perks.\t\n\u2022\tSelect a perk for each of three killstreak tiers.\t\n\u2022\tReworked kits to be more balanced.\t\n\u2022\tQuality of life improvements.",
-        image: "skywars_update2.jpg",
-        author: ["jasninus"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-10-03T12:00:00Z"),
-        title: "Character Customization Improvements",
-        description: "\t\u2022\tMore eye styles and colors\t\n\u2022\tMore hair styles\t\n\u2022\tMore top styles and colors",
-        image: "personalisationUpdate.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "openMenu",
-            menu: yT.i.CUSTOMISATION
-          }
-        }
-      }, {
-        date: new Date("2025-10-02T09:00:00Z"),
-        title: "Funky Foods!",
-        description: "\t\u2022\tCarrots give you X-RAY VISION!\t\n\u2022\tCook Raw Potatoes for a tasty Baked Potato.\t\n\u2022\tBeetroot gives you extra Mining Yield.\t\n\u2022\tYou already know what Rotten Brains give you...\t\n\u2022\tZombies drop Carrots, Raw Potatoes and Rotten Brains.\t\n\u2022\tFind Carrots, Raw Potatoes and Beetroot in Ruin loot.",
-        image: "funky_foods.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-10-01T09:00:00Z"),
-        title: "\u2728New Character Customization!\u2728",
-        description: "We\u2019ve revamped how you can personalize your character, giving you more ways than ever to stand out and express yourself!\n\t\n\u2022\tNew player model design\t\n\u2022\tNew hair, skin, and clothing cosmetics\t\n\u2022\tNew colours to choose from\t\n\u2022\tNew armour design",
-        image: "personalisation.jpg",
-        author: ["Harry", "Oliver"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "openMenu",
-            menu: yT.i.CUSTOMISATION
-          }
-        }
-      }, {
-        date: new Date("2025-09-24T12:00:00Z"),
-        title: "Skywars updates!",
-        description: "\t\tXP, updated maps and improved chest refill system!\t\n\u2022\tXP and enchanting tables have been added to Skywars! Watch out for loot that gives XP and enchant your gear\t\n\u2022\tMaps have been updated to be more balanced and consistent with smoother bridging\t\n\u2022\tThe chest refill system has been overhauled to be clearer\t\n\u2022\tSpawn chests will provide up to iron gear, middle up to gold and refilled middle chests up to diamond!\t\n\u2022\tOther minor improvements such as new items and chests glinting if they have new loot",
-        image: "skywars2_1.jpg",
-        author: "jasninus",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-09-18T09:00:00Z"),
-        title: "New Bedwars Trios/Squads map!",
-        description: "Play the new Bedwars map - Shard!",
-        image: "bw_shard.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-09-10T12:00:00Z"),
-        title: "Natural Disaster - Prison map and level 4 disasters!",
-        description: "\t\tNew level 4 disasters with disastrous new effects!\t\n\u2022\tPlague: New disaster which infects people and causes blindness at level 4!\t\n\u2022\tLava flood: Permanently melts blocks into burning-hot magma.\t\n\u2022\tTornado: Now spawns two tornadoes, making it more difficult to escape.\t\n\u2022\tZombie outbreak: Skeletons join the fray, now nowhere is truly safe.\t\n\u2022\tEarthquake: Permanently splits the map in half.\t\n\u2022\tMeteor shower: Cryometeors will now rain down and freeze you.",
-        image: "PrisonMap.jpg",
-        author: "jasninus",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "naturalDisaster"
-          }
-        }
-      }, {
-        date: new Date("2025-08-29T13:00:00Z"),
-        title: "New Pirates Map - Cannon Storm!",
-        description: "Play the new 2-ship Pirates map - Cannon Storm!",
-        image: "pirates_cannon_storm.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "pirates"
-          }
-        }
-      }, {
-        date: new Date("2025-08-28T14:00:00Z"),
-        title: "More Board Shops",
-        description: "You can now use boards to automatically equip armour, and buy or sell 'all' of an item from your inventory! Let us know in Discord what other special boards you'd like to see.",
-        image: "more_boards.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-28T08:00:00Z"),
-        title: "Pet Renaming!",
-        description: "You can now rename your pets using a Name Tag! This also works if you rename a pet you caught with a Mob Catcher.",
-        image: "rename_pets.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-21T15:00:00Z"),
-        title: "Mob Catchers!",
-        description: "Tired of having your annoying pets follow you around everywhere? Now you can catch them in a Mob Catcher! Use a Mob Catcher on your pet to store it in your inventory, and use it again to get your pet back.",
-        image: "mob_catcher.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-21T10:00:00Z"),
-        title: "New Bedwars Maps!",
-        description: "Play the new Solos/Duos map - Shire, or the new Squads/Trios map - Aztec!",
-        image: "bedwars_shire_aztec.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-08-20T13:00:00Z"),
-        title: "Iron Chests!",
-        description: "Ever wanted to lock your chests? Now you can! Set a passkey for your iron chests to keep your items safe from thieves.",
-        image: "iron_chests.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-20T12:00:00Z"),
-        title: "New WorldBuilder Commands!",
-        description: "Turn your world upside-down... literally! New WorldBuilder commands have been added! Use //help in chat to view all of them!",
-        image: "worldbuilder_update.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-08-18T13:30:00Z"),
-        title: "Natural Disaster and Battle Box",
-        description: "Two new gamemodes!!\n\t\n\tNatural Disaster\u2604\ufe0f\t\n\u2022\tSurvive through waves of disasters and be the last player standing.\t\n\u2022\tNow with tornadoes and zombie outbreaks!\n\t\n\tBattle Box\u2694\ufe0f\t\n\u2022\tTeam up and battle other teams in rounds to get as many wins as possible!\t\n\u2022\tPick your favourite kit and build the best team composition",
-        image: "BattleBoxVSNaturalDisaster.jpg",
-        author: "jasninus"
-      }, {
-        date: new Date("2025-08-14T15:00:00Z"),
-        title: "New Skywars Map!!",
-        description: "You can now play Skywars on Mushroom Land!",
-        image: "skywars_mushroomland.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "skywars"
-          }
-        }
-      }, {
-        date: new Date("2025-08-13T15:00:00Z"),
-        title: "Account Linking",
-        description: "You can link/unlink multiple authentication providers to your Bloxd account and login using any one of them.",
-        image: "account_linking.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-08-13T14:00:00Z"),
-        title: "Firecracker Pebbles and Autumn Aspen Trees",
-        description: "\u2022\tYou can now combine Firecrackers and Pebbles into the ultimate weapon of mass destruction - The Firecracker Pebble!\t\n\u2022\tAutumn Aspens and Autumn Ferns now spawn in Autumn forests.",
-        image: "firecracker_pebbles_and_autumn_aspens.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-08-08T14:00:00Z"),
-        title: "Firecrackers and Glider Boosting!",
-        description: "Firecrackers can turn the sky pretty colours, or they can boost your Glider!\t\n\u2022\tCraft them using Coal, Sand and Wood Planks.\t\n\u2022\tColour them using flowers in the Artisan Bench.\t\n\u2022\tRight click your Glider to use Firecrackers for a boost!",
-        image: "firecrackers.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "gold",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-08-04T14:00:00Z"),
-        title: "Horses!",
-        description: "You can now find Horses in Plains and Autumn Forest Biomes!\t\n\u2022\tTame them with Apples or Wheat.\t\n\u2022\tRide them with Saddles.\t\n\u2022\tCraft Saddles using Leather.\t\n\u2022\tGet Leather from Cows.",
-        image: "horses.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "gold",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-07-29T11:00:00Z"),
-        title: "Last Stand 2.0!",
-        description: "Last Stand 2.0 is out!\t\n\u2022\tPick one of 6 kits.\t\n\u2022\tBrand new set of randomized upgrades.\t\n\u2022\tSpeedy Draugr Huntress and the Fireball throwing Magma Golem!\t\n\u2022\t3 new maps - Castle, Garden and Roads.",
-        image: "LastStand2.jpg",
-        author: "jasninus",
-        callToAction: {
-          color: "gold",
-          label: "Play now",
-          action: {
-            type: "playGame",
-            game: "lastStand"
-          }
-        }
-      }, {
-        date: new Date("2025-07-29T10:00:00Z"),
-        title: "Fruity Leaves!",
-        description: "Fruity Trees now have Fruity Leaves! No more guessing which Maple leaf has an Apple, or which Palm leaf has a Coconut - you can just pluck the fruit you want! And they make for pretty cool building blocks, too.",
-        image: "fruity_leaves.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-07-24T14:00:00Z"),
-        title: "Custom Lobby Roles!",
-        description: "You can now promote (and demote) players in your custom lobbies! Co-Owners can use World Builder, edit Code Blocks and manage other world settings. Moderators can kick, ban and unban players. More custom-lobby upgrades coming soon!",
-        image: "world_roles.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-07-16T14:48:00Z"),
-        title: "Solos/Duos Bedwars Map!",
-        description: "Try the new Bedwars map: Siege!",
-        image: "bedwars_siege.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_duo"
-          }
-        }
-      }, {
-        date: new Date("2025-07-14T11:00:00Z"),
-        title: "Rocket Obby Map!",
-        description: "New rocket obby map! It's a bit harder than the original map, try it out now!",
-        image: "rocket_parkour_january.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketParkour_january"
-          }
-        }
-      }, {
-        date: new Date("2025-07-14T10:00:00Z"),
-        title: "\ud83d\udcf2 iOS Mobile App",
-        description: "Bloxd.io has landed on the Apple App Store! Download it by clicking the button below or searching bloxd.io on the Apple App Store! Please leave us a review if you enjoy playing bloxd!",
-        image: "AppleAppQRCode.jpg",
-        onClickImage: {
-          type: "openUrl",
-          url: "https://apps.apple.com/gb/app/bloxd-io/id6720761703"
-        },
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Get in on the Apple App Store",
-          action: {
-            type: "openUrl",
-            url: "https://apps.apple.com/gb/app/bloxd-io/id6720761703"
-          }
-        }
-      }, {
-        date: new Date("2025-07-03T13:00:00Z"),
-        title: "Jungle Update!",
-        description: "Jungle biomes can now be found in Bloxd! Explore the dense foliage to find jungle ruins, mango trees, wildcats and gorillas! You can tame wildcats with meat, and they'll get the zoomies if you feed them a very special plant... The gorillas may look friendly, but don't underestimate them! They're pretty strong, they'll throw mangoes your way if you get too close, and if defeated, they'll drop bananas. But what do bananas do? Well, you'll have to find out for yourself! (Hint: they give Gorillas a special power no other mobs have...)",
-        image: "jungle.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-06-20T12:00:00Z"),
-        title: "Sleeping \ud83d\udca4",
-        description: "You can now sleep on beds! Curl up on a Leaf Bed, Wool Bed, or Strong Bed to get some rest. When you wake pick a perk; the sturdier the bed, the longer that perk sticks around!",
-        image: "sleeping.jpg",
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-06-16T11:00:00Z"),
-        title: "New Bedwars Maps!",
-        description: "Two new Bedwars Trios/Squads maps - Rooftops and Tavern. Thanks to those who participated in the beta test, your feedback was super helpful! More Solos/Duos maps coming soon!",
-        image: "bedwars_tavern_rooftops.jpg",
-        author: "Harry",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-06-02T12:00:00Z"),
-        title: "Chalk Blocks!",
-        description: "An update for the builders out there. This update adds a decorative chalk block (find it at the bottom of rivers). Colour it for some juicy pastel colours, and craft it for some bricks! Complete with equivalent slabs.",
-        image: "ChalkAndColouredChalk-compressed.png",
-        author: "Arthur"
-      }, {
-        date: new Date("2025-06-02T11:59:00Z"),
-        title: "\ud83d\udcf2 Android App Update (v1.1)",
-        description: "Bloxd.io has been updated on the Play Store! Make sure to get the update if you have already downloaded the app!\n\n- Added Google sign-in\n- Fixed issue where navigation bar wouldn't disappear\n- Fixed issue where hotbar was appearing too far up the screen\n- Fixed issue affecting performance",
-        image: "AndroidAppQRCode.jpg",
-        onClickImage: {
-          type: "openUrl",
-          url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
-        },
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Get in on Play Store",
-          action: {
-            type: "openUrl",
-            url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
-          }
-        }
-      }, {
-        date: new Date("2025-05-30T12:00:00Z"),
-        title: "Knight Sword, Golem Pickaxe and Fur Armour!",
-        description: "A bunch of new items have dropped in Bloxd! Draugr Knights now carry a new sword - it's more powerful than a Diamond Sword, and it has knockback too! Golems now drop Golem Eyes, which can be used to craft a Golem Pickaxe. This special pickaxe has a chance to drop Moonstone Fragments when mining ores. Fur can now be used to craft Spiked Boots that do stomp damage when falling on enemies, and a Fur Chestplate that reduces knockback. And there's more to come! What unique items would you like us to add next? Let us know!",
-        image: "unique_tools_and_armour.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-05-30T11:00:00Z"),
-        title: "Salvaging Table",
-        description: "Salvage your unwanted tools and armour to convert them back into resources. Salvage your minerals into Aura Fragments if you don't need them anymore.",
-        image: "salvaging_table.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-05-23T12:00:00Z"),
-        title: "Enchanting Update!",
-        description: "An Enchanting Update is here! You can now enchant tools, bows and... sticks?? Also, Aura XP Orbs and Potions have also been added to the game. Find orbs randomly when grinding for Aura and use them to craft these new potions! They can also be found in the creative menu.",
-        image: "enchanting_p2.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-05-16T13:00:00Z"),
-        title: "Wildlife Update!",
-        description: "Wolves, Bears, Deer and Stags have all appeared in the new and improved Pine Forests! You can tame Wolves using Bones, and they'll defend you loyally to the death. They'll also persist between play sessions, so no need to worry about losing your pets while you're offline. Bears and Stags may seem cute, but careful - they're pretty territorial! Pine trees also have a new look, and you can find new flora on the forest floor. We've also heard rumours of a mythical beast that roams these forests, but we haven't seen one yet... Maybe you can find them? Send us a screenshot if you do!",
-        image: "wildlife_update.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-05-15T13:00:00Z"),
-        title: "Enchanting is FINALLY here!",
-        description: 'Enchanting has finally arrived! You can collect "Aura XP" by mining and smelting ores, killing mobs and farming in order to enchant your items at the new Enchanting Tables! Upgrade your sword and armour to make them more powerful!',
-        image: "enchanting.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-05-15T12:00:00Z"),
-        title: "\ud83d\udcf2 Android Mobile App",
-        description: "Bloxd.io has landed on the Play Store! Download it by clicking the button below or searching bloxd.io on the Play Store! Please leave us a review if you enjoy playing bloxd!\n\nWe will be releasing on the Apple App Store soon!",
-        image: "AndroidAppQRCode.jpg",
-        onClickImage: {
-          type: "openUrl",
-          url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
-        },
-        author: "Oliver",
-        callToAction: {
-          color: "blue",
-          label: "Get in on Play Store",
-          action: {
-            type: "openUrl",
-            url: "https://play.google.com/store/apps/details?id=io.bloxd.play"
-          }
-        }
-      }, {
-        date: new Date("2025-05-02T12:00:00Z"),
-        title: "Frozen Badlands!",
-        description: "Hostile mobs have made their way to the surface... and they've brought a new biome with them - the Frozen Badlands! Explore this new biome to find a new tree type, new blocks, and new mobs. Pay special attention for the Draugr Knight, which will now spawn deep in caves too. Knights are the apex predator of Bloxd - they're fast, agile and carry a Diamond Sword. They're absolutely vicious, but if you manage to conquer them in combat, you'll get a Diamond Fragment for your troubles. Good luck! (You'll need it...)",
-        image: "frozen_badlands.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-05-01T12:00:00Z"),
-        title: "Publish Your Own Game!",
-        description: "We've added the ability for any player to publish their own games! You can explore games made by player by clicking the button bellow!",
-        image: "customGameList.jpg",
-        author: ["Slushie", "Oliver"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "navigate",
-            to: "/custom-games"
-          }
-        }
-      }, {
-        date: new Date("2025-04-24T12:00:00Z"),
-        title: "Spawner Blocks in Ruins!",
-        description: "Mob Spawners have been added to Ruins! They've been carefully placed to induce maximum rage, so prepare yourself to get shot off tall ledges by Draugr Skeletons at least 10 times... (Hopefully the loot will make it worthwhile!)",
-        image: "spawner_blocks_in_ruins.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-04-17T12:00:00Z"),
-        title: "Mob Spawner Blocks!",
-        description: "Fed up of using Code Blocks to spawn mobs? Now you can use Mob Spawner Blocks! These blocks will spawn mobs of your choice when placed. They haven't made their way into the Mysterious Ruins yet, but dont' worry, they'll be there soon!",
-        image: "mob_spawner_blocks.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_creative"
-          }
-        }
-      }, {
-        date: new Date("2025-04-11T12:00:00Z"),
-        title: "Draugr Skeletons!",
-        description: "Uh oh - Draugr Skeletons are here to cause more chaos in caves! They drop Bones, which can be used to craft Bone Meal - use this to grow your crops faster. Approach them with caution though, since they almost never miss! (If they accidentally hit a Cave Golem or Draugr Zombie, expect a crazy brawl to break out...)",
-        image: "draugr_skeletons.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-04-04T13:00:00Z"),
-        title: "Draugr Zombies!",
-        description: "Draugr Zombies have risen from the dead! They've joined forces with Cave Golems to patrol caves for trespassers, and drop Rotten Flesh, Iron Fragments and Gold Fragments on death. Luckily for you, they haven't found their way to the surface. (For now...)",
-        image: "draugr_zombies.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2025-04-03T11:00:00Z"),
-        title: "Game Competition Winners",
-        description: "We held a competition for which player could make the best game (on our discord server). The winners are out - Mines Simulator, Lava Shootout, Tower of Difficulty, and Mushroom Parkour.",
-        image: "lava_shootout.jpg",
-        author: ["Slushie", "Arthur"]
-      }, {
-        date: new Date("2025-03-25T11:00:00Z"),
-        title: "More Custom Maps!",
-        description: "You can now create custom maps for Cube Warfare, Bridge, Rocket Spleef and Rocket Obby! Use the Custom Lobby Block in the creative menu to create your own map. (So many gamemodes omg!)",
-        image: "custom_maps.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-21T14:00:00Z"),
-        title: "Custom Skywars Maps",
-        description: "You can now create your own Custom Skywars Maps and use them in Custom Lobbies! Use the Custom Lobby Block in the creative menu to create your own map. (Already? Bedwars only came out yesterday! The devs always cook!)",
-        image: "custom_skywars_maps.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-20T14:00:00Z"),
-        title: "Custom Bedwars Maps!",
-        description: "You can now create your own Custom Bedwars Maps and use them in Custom Lobbies! Use the Custom Lobby Block in the creative menu to create your own map. (You can now stop asking us for a new Duos map...)",
-        image: "custom_bedwars_maps.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-20T13:00:00Z"),
-        title: "Flat & One Block Wide Worlds!",
-        description: 'You can now create flat and one block wide worlds! Choose them in the "Map Type" dropdown when creating a world.',
-        image: "world_variations.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-18T13:00:00Z"),
-        title: "New Create Lobby UI",
-        description: "The Create Lobby UI has been redesigned! Easily set up your lobby right from the get-go however you want. Also, you can now create a World with a custom schematic to automatically build it for you!",
-        image: "create_lobby_ui.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-03-18T12:59:00Z"),
-        title: "WorldBuilder and Schematics are available in worlds!",
-        description: "World owners can now use WorldBuilder and Schematics in their worlds! Use //help in chat to see the available commands.",
-        image: "worldbuilder.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-03-07T13:00:00Z"),
-        title: "Cave Golems!",
-        description: "Hostile mobs are here! You can find Cave Golems underground, trying to protect their precious ores. They're pretty tough, but they drop Moonstone Fragments when defeated. Be warned, though, dark times are ahead...",
-        image: "cave_golems.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-02-25T10:00:00Z"),
-        title: "New Defusal Map: Luna Borough",
-        description: "A new map has been added to Defusal! Play in the streets of Luna Borough.",
-        image: "defusal_lunaborough.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-02-24T11:00:00Z"),
-        title: "Bedwars Update - The Lucky Rebalance!",
-        description: "Fall damage has been added to bedwars! Also, a bunch of rebalancing, quality of life updates and new lucky items have been added!",
-        image: "bedwars_2.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2025-02-24T10:59:00Z"),
-        title: "Code Blocks!",
-        description: "Code blocks, along with press to code boards, let world owners write code that makes things happen in-game. We've just added setBlock and more stuff is coming soon. Visit the code channels in discord for more information or to leave feedback and feature requests!",
-        image: "code_block.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "More Info",
-          action: {
-            type: "openUrl",
-            url: "https://github.com/Bloxdy/code-api"
-          }
-        }
-      }, {
-        date: new Date("2025-02-20T12:00:00Z"),
-        title: "Smarter Mobs \ud83e\udde0",
-        description: "The IQ of mobs has just gone up! Mobs have learnt to walk more gracefully, and will run away when you attack them. They'll also look in the direction they're about to move. Rumour has it that they're preparing for something scary that's about to arrive...",
-        image: "smarter_mobs.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-02-20T09:00:00Z"),
-        title: "Toggle fall damage in worlds!",
-        description: "Worlds owners can now enable fall damage for all players. Let us know in Discord if fall damage should be in other games.",
-        image: "fall_damage.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-02-13T11:00:00Z"),
-        title: "Chili Peppers!",
-        description: "Chili Pepper Plants are now in Desert biomes! Harvest them for Chili Peppers, which give you Heat Resistance when you eat them. Chili Peppers can also be brewed into Heat Resistance Potions. So, next time you feel like snorkeling in Lava on the hunt for Magma Blocks, make sure to pack a lunchbox filled with spicy Chili Peppers! (Just be careful not to run out during your sizzling-hot scuba dive...)",
-        image: "chili_peppers.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-02-10T09:55:00Z"),
-        title: "Bouncy mushrooms!",
-        description: "You can find these mushrooms as a rare spawn in forest biomes, or in the creative menu. Bounce away on them - and see what happens when you bunnyhop on one! This update also brings a particle effect for standard bunnyhops.",
-        image: "mushroom-compressed.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2025-02-07T09:55:00Z"),
-        title: "Super Rank - Gifting and CrazyGames!",
-        description: "Super rank can now be gifted to any player, and can be purchased on crazygames or bloxd.io. Give your friends the ability to wear capes and fancy name tags!",
-        image: "gifting.jpg",
-        author: "Tom"
-      }, {
-        date: new Date("2025-02-06T17:00:00Z"),
-        title: "New Game Popup",
-        description: "The Game Popup has been redesigned! Also Custom Lobbies are now displayed in their respective Game Popups instead of being grouped in the Worlds Popup (which has been retired, rest in peace).",
-        image: "new_game_popup.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-01-31T15:00:00Z"),
-        title: "Lava!",
-        description: "Lava pits now spawn in all biomes! You can fill buckets with Lava and use it to create Magma, or pour Water on it to create Obsidian. Be careful though, Lava is pretty hot to touch! You'll need to craft an Obsidian Boat to withstand the heat...",
-        image: "lava.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2025-01-29T11:00:00Z"),
-        title: "Fog! \ud83c\udf2b\ufe0f",
-        description: "A mysterious fog has descended upon Bloxd, adding some atmosphere and taking the edge off chunks loading in the distance. It's disabled by default but you can enable it in 'Graphics' settings.",
-        image: "fog.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2025-01-22T10:00:00Z"),
-        title: "Bedwars Trios & Lucky Items Update!",
-        description: "Bedwars Trios is now available! Play with two friends to take down the enemy teams. Also, lucky items have been rotated!",
-        image: "bedwars_trios.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_trio"
-          }
-        }
-      }, {
-        date: new Date("2025-01-16T15:00:00Z"),
-        title: "New Limited-Time Game: Defusal",
-        description: "Defuse the spike before it explodes! Work with your team to plant the spike, or defend the spike sites from the attackers.",
-        image: "defusal.jpg",
-        author: "Slushie"
-      }, {
-        date: new Date("2025-01-14T15:00:00Z"),
-        title: "New Capes!\u26a1",
-        description: "Super Rank just leveled up! Flaunt your style with vibrant colored name tags and brand-new capes. Don\u2019t ask how we squashed mobs into cape form, some things are better left unseen...",
-        image: "new_capes.jpg",
-        author: "Oliver",
-        callToAction: {
-          color: "gold",
-          label: "Get Super Rank",
-          action: {
-            type: "custom",
-            id: "superRankPitch"
-          }
-        }
-      }, {
-        date: new Date("2025-01-03T15:00:00Z"),
-        title: "Moonstone Axe!",
-        description: "Ever wanted to chop down an entire forest in Bloxd? Now you can with a Moonstone Axe! This powerful tool can chop down entire trees in one swing. It works on anything wooden, so you can use it to utterly demolish your friend's wood shack in seconds. (With their permission, of course!)",
-        image: "moonstone_axe_update.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_survival"
-          }
-        }
-      }, {
-        date: new Date("2024-12-20T15:00:00Z"),
-        title: "Sheep!",
-        description: "Sheep have joined Cows and Pigs to complete the farmyard trio! They can be farmed for mutton, or sheared for wool. That's not the last you'll see of the mobs though... Next year we'll be working on improving mob AI, making them persist in the world, as well as introducing some enemies for you to fight. Stay tuned!",
-        image: "sheep.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-12-19T15:00:00Z"),
-        title: "Cow Variations!",
-        description: "A new breed of cows has arrived in Bloxd! They've come with news that some of their friends will be arriving soon... Is this good or baaa'd news? Let us know what you think!",
-        image: "mob_variations.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-12-18T15:00:00Z"),
-        title: "New Cube Warfare Map: Snowbase",
-        description: "A new map has been added to Cube Warfare! Battle it out in this wintery map.",
-        image: "cube_warfare_snowbase.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_ffa"
-          }
-        }
-      }, {
-        date: new Date("2024-12-12T14:00:00Z"),
-        title: "Mob Spawn Orbs!",
-        description: "Mob Spawn Orbs have been added to Creative and Plots! Throw them to summon mobs of your choice. Wanna make an awesome farm and fill it full of cows? Now you can! Wanna annoy your friends by swarming them with pigs? You can do that too!",
-        image: "mob_spawn_orbs.jpg",
-        author: "Dirty Flea Sack",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "classic_creative"
-          }
-        }
-      }, {
-        date: new Date("2024-12-11T15:00:00Z"),
-        title: "Bedwars Update: Map Variations, Sturdier Beds & New Lucky Items!",
-        description: "Variations have been added to Bedwars Maps, which will add unique twists to each game. Beds have become studier and Iron beds have been introduced. Lucky Items have also been rotated!",
-        image: "bedwars_variations.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-12-09T16:00:00Z"),
-        title: "World Customisation Update",
-        description: "More board shop options have been added to worlds! Items from Lucky Towers have also been added, which can be found in the creative menu. Also, a /worldborder command has been added, which can be used to restrict your world to a certain size.",
-        image: "boards_lucky_items.jpg",
-        author: ["Arthur", "Slushie"]
-      }, {
-        date: new Date("2024-12-03T18:00:00Z"),
-        title: "Cube Warfare New Teams Mode",
-        description: "Cube Warfare now has a new Teams mode! Join your friends to take down the enemy team. Guns have also been improved too! Most guns have a higher fire rate and easier recoil control.",
-        image: "cube_warfare_teams.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "shooting_tdm"
-          }
-        }
-      }, {
-        date: new Date("2024-12-02T16:30:00Z"),
-        title: "Paintball Kits",
-        description: "Paintball kits have been added! Choose from a variety of weapons and brand new explosives to suit your playstyle.",
-        image: "paintball_kits.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "paintball"
-          }
-        }
-      }, {
-        date: new Date("2024-11-29T13:00:00Z"),
-        title: "Cows!",
-        description: "Cows have come to Bloxd to keep the pigs company! Farm them for tasty steak, or milk them with an empty bottle for cleansing milk potions.",
-        image: "cows.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-11-27T10:00:00Z"),
-        title: "New Bedwars Map: Ahoy & Lucky Item Rotation",
-        description: "Arrr! A new map has been added to Bedwars Squads! Lucky Items have also been rotated!",
-        image: "bedwars_ahoy.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-11-21T11:00:00Z"),
-        title: "New Limited-Time Game: Paintball",
-        description: "Added a new limited time game: Paintball!",
-        image: "paintball.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "paintball"
-          }
-        }
-      }, {
-        date: new Date("2024-11-20T11:00:00Z"),
-        title: "Pigs!",
-        description: "Mobs are finally here! Be on the lookout for Pigs in grassy biomes. Maybe they'll be joined by Cows and Sheep soon? Or, perhaps there's something a little less friendly on the horizon... Let us know what you'd like to see!",
-        image: "pigs.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-11-13T15:00:00Z"),
-        title: "New Pre-Game Lobby",
-        description: "The pre-game lobby for multiple game modes has been improved for a faster, smoother experience.",
-        image: "pre_game_lobby.jpg",
-        author: ["pixelbaker", "Slushie"]
-      }, {
-        date: new Date("2024-11-13T14:00:00Z"),
-        title: "Lucky Items in Bedwars!",
-        description: "Lucky Items have been added to Bedwars! These limited-time items will rotate every few weeks!",
-        image: "lucky_items.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-10-29T11:00:00Z"),
-        title: "New Bedwars Map: Pagoda",
-        description: "A new map has been added to Bedwars Squads! Enjoy the beloved scenery of these beautiful buildings. This update also includes a series of performance improvements and quality of life changes across all Bedwars modes.",
-        image: "bedwars_pagoda.jpg",
-        author: ["pixelbaker", "Slushie"],
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-10-25T12:00:00Z"),
-        title: "Parties\ud83d\udd7a",
-        description: "Join a Party with friends to play together! Parties can be created in the Social Bar next to your friends list.",
-        image: "parties.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2024-10-25T11:00:00Z"),
-        title: "New Bedwars Update!",
-        description: "Tiered upgrades, optimised shop, and rebalanced resources for smoother, competitive gameplay.",
-        image: "bedwars_update.jpg",
-        author: "pixelbaker",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_4v4v4v4"
-          }
-        }
-      }, {
-        date: new Date("2024-10-23T12:00:00Z"),
-        title: "Corn!",
-        description: "Corn plants can now be found in meadow biomes! Eat corn to gain a shield buff, or brew corn using a potion table to get shield potions.",
-        image: "corn.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-10-21T15:00:00Z"),
-        title: "Lootable Ruins",
-        description: "More ruins have appeared, and now they have treasure! Find them in open-world games for a chance to get rare items.",
-        image: "lootable_ruins.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-10-21T12:00:00Z"),
-        title: "Spikes to trap your enemies!",
-        description: "Spikes have been added to the game! Tiers range from wood to diamond. Special kill spikes are available in worlds lobbies for instakill setups ;)",
-        image: "spikes-compressed.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2024-10-18T08:00:00Z"),
-        title: "Bedwars Solos is back!",
-        description: "Bedwars Solos is back! A true test of your PvP skills - can you win without a team to back you up?",
-        image: "bedwars_solos.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bedwars_solo"
-          }
-        }
-      }, {
-        date: new Date("2024-10-16T14:00:00Z"),
-        title: "Lucky Towers Major Update",
-        description: "Lucky Towers has received a huge update! Lots of new maps, alongside brand new events and even more special items!",
-        image: "lucky_towers_update.jpg",
-        author: "Slushie",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "luckyTowers"
-          }
-        }
-      }, {
-        date: new Date("2024-10-11T14:00:00Z"),
-        title: "Bunny Hop Counter",
-        description: "A bunny hop counter has been added to track your bunny hops. Go parkour with greater certainty!",
-        image: "bhopimage.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2024-10-04T14:00:00Z"),
-        title: "Mysterious Ruins",
-        description: "Small ruins have started appearing in plains and forest biomes. Who built them? What are they for? No one knows...",
-        image: "small_ruins.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-10-03T14:00:00Z"),
-        title: "Meadows",
-        description: "Seek out these rare biomes for the abundance of flowers, tall grass and great maple trees!",
-        image: "meadows.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-09-24T14:00:00Z"),
-        title: "Limited-Time Game: Rocket Obby",
-        description: "Use rocket jumps to beat a new category of challenging maps",
-        image: "rocket_parkour.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketParkour"
-          }
-        }
-      }, {
-        date: new Date("2024-09-19T16:00:00Z"),
-        title: "Great Maples",
-        description: "Keep an eye out for the rare Great Maple Tree in plains and forest biomes!",
-        image: "great_maples.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-09-19T15:00:00Z"),
-        title: "Friends!",
-        description: "You can now become friends with your fellow Bloxd players! On the right of the Home Page you will see your list of requests and friends, and if a friend online you can quickly join their lobby!",
-        image: "friends.jpg",
-        author: "Oliver"
-      }, {
-        date: new Date("2024-09-18T15:00:00Z"),
-        title: "Doodle Cube Update and Duos Mode!",
-        description: "Doodle Cube has been updated with new features and a new duos mode!",
-        image: "doodleUpdate.jpg",
-        author: "stardue",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "doodle_solo"
-          }
-        }
-      }, {
-        date: new Date("2024-09-17T12:00:00Z"),
-        title: "Guns in Worlds",
-        description: "Guns are now available in worlds lobbies! Access them in the creative menu, or create board shops to give them out :)",
-        image: "GunsInWorlds.jpg",
-        author: "Arthur"
-      }, {
-        date: new Date("2024-09-16T12:00:00Z"),
-        title: "Cherry Blossom Forests",
-        description: "Cherry Blossom Forests can now be found in open-world games! Find these rare biomes for cherries, new wood types, and beautiful scenery.",
-        image: "cherry_blossom_biome.jpg",
-        author: "Dirty Flea Sack"
-      }, {
-        date: new Date("2024-09-04T12:00:00Z"),
-        title: "Limited-Time Game: Solo Bingo",
-        description: "Bingo is back! Play it solo and try to get a bingo before time runs out.",
-        image: "bingoSoloRelease.jpg",
-        author: "pixelbaker",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "bingo"
-          }
-        }
-      }, {
-        date: new Date("2024-08-30T15:00:00Z"),
-        title: "Rocket Spleef Major Update",
-        description: "Added more kits, more items, more TNT, and a new map!",
-        image: "rocket_spleef_burger.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketSpleef"
-          }
-        }
-      }, {
-        date: new Date("2024-08-19T16:30:00Z"),
-        title: "New Limited-Time Game: Rush Racing",
-        description: "Added a new limited time game: Rush Racing!",
-        image: "rush_racing.jpg",
-        author: "stardue"
-      }, {
-        date: new Date("2024-08-19T16:29:00Z"),
-        title: "Rocket Spleef Returns",
-        description: "The limited time mode Rocket Spleef is back! Tell us in discord what features you want to add or change.",
-        image: "rocket_spleef.jpg",
-        author: "Tom",
-        callToAction: {
-          color: "blue",
-          label: "Try it now",
-          action: {
-            type: "playGame",
-            game: "rocketSpleef"
-          }
-        }
-      }, {
-        date: new Date("2024-08-14T17:07:00Z"),
-        title: "Colored Concrete Slabs",
-        description: "Colored concrete slabs have been added to the game! You can make them by crafting two colored concrete blocks together.",
-        image: "colored_concrete_slabs.jpg",
-        author: "stardue"
-      }, {
-        date: new Date("2024-08-14T17:00:00Z"),
-        title: "Started Update Log"
-      }];
+    var Zp = gp(64),
+      Tp = gp(79),
+      zp = gp(18),
+      Op = gp(1954),
+      Dp = gp(1614),
+      ap = gp(1977),
+      Bp = gp(38201),
+      Ip = gp(6654),
+      lp = gp(1521),
+      bp = gp(848),
+      jp = gp(1803),
+      qp = gp(6177),
+      Cp = gp(432),
+      ip = gp(6254),
+      Up = gp(38207),
+      rp = gp(1396),
+      dp = gp.n(rp),
+      Vp = gp(1875),
+      vp = gp(2823),
+      Sp = gp(1432),
+      Rp = gp(1620);
 
-    function YT(TT) {
-      const wT = Date.now();
-      let NT = null;
-      for (const dT of xT) dT.date.getTime() > wT || TT && !TT(dT) || (!NT || dT.date.getTime() > NT.date.getTime()) && (NT = dT);
-      return NT
+    function Fp(pp) {
+      return !!pp.iconElement || !!pp.faIcon
+    }
+
+    function Ap(pp) {
+      let {
+        items: op,
+        link: gp,
+        onClick: Zp,
+        selectedItemId: Tp,
+        className: zp,
+        padStartsOnTab: Dp = !0
+      } = pp;
+      const {
+        t: ap
+      } = (0, lp.D)(), Bp = (0, Sp.i)(), Ip = [];
+      for (const Op of op) {
+        var bp;
+        const pp = Ip[Ip.length - 1];
+        var jp;
+        if (pp && pp.title === (null !== (bp = Op.section) && void 0 !== bp ? bp : null)) pp.items.push(Op);
+        else Ip.push({
+          title: null !== (jp = Op.section) && void 0 !== jp ? jp : null,
+          items: [Op]
+        })
+      }
+      const qp = Bp && op.every(Fp);
+      return (0, Rp.jsxs)("div", {
+        className: dp()("LegacyMenuSideBarBody", zp),
+        "data-pad-tabs": "2",
+        children: [Ip.map(((pp, op) => {
+          var gp;
+          return (0, Rp.jsxs)("div", {
+            className: "MenuSideBarSection",
+            children: [pp.title && (0, Rp.jsx)("div", {
+              className: "MenuSideBarSectionTitle",
+              children: ap(pp.title)
+            }), pp.items.map((pp => {
+              var op;
+              const gp = Fp(pp);
+              return (0, Rp.jsxs)("div", {
+                "data-pad-tab": !0,
+                "data-menu-tab": pp.id,
+                "data-pad-selected": Tp === pp.id ? "true" : void 0,
+                "data-pad-default-focus": Dp && Tp === pp.id || void 0,
+                className: dp()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: Tp === pp.id
+                }),
+                onClick: () => {
+                  Zp(pp.id)
+                },
+                children: [gp && (0, Rp.jsx)("div", {
+                  className: "MenuSideBarBodyTabIcon",
+                  children: null !== (op = pp.iconElement) && void 0 !== op ? op : (0, Rp.jsx)(Vp.e, {
+                    name: pp.faIcon
+                  })
+                }), (!Bp || !gp) && (0, Rp.jsx)("div", {
+                  children: ap(pp.title)
+                }), pp.redDot && (0, Rp.jsx)(vp.e, {
+                  top: "-0.2rem",
+                  right: "-1rem"
+                })]
+              }, pp.id)
+            }))]
+          }, null !== (gp = pp.title) && void 0 !== gp ? gp : op)
+        })), gp && (0, Rp.jsxs)("div", {
+          ...(0, Op.fb)(),
+          "data-pad-destructive": !0,
+          className: "MenuSideBarBodyTab MenuSideBarLink",
+          "aria-label": qp ? ap(gp.title) : void 0,
+          title: qp ? ap(gp.title) : void 0,
+          onClick: gp.onClick,
+          children: [(0, Rp.jsx)("div", {
+            className: "MenuSideBarBodyTabIcon",
+            children: (0, Rp.jsx)(Vp.e, {
+              name: gp.faIcon
+            })
+          }), !qp && (0, Rp.jsx)("div", {
+            children: ap(gp.title)
+          }), !qp && (0, Rp.jsx)(Vp.e, {
+            name: "arrow-right",
+            className: "MenuSideBarLinkArrow"
+          })]
+        })]
+      })
+    }
+    var yp = gp(38299),
+      sp = gp(3170),
+      Jp = gp(4540),
+      Lp = gp(2561),
+      kp = gp(1894),
+      Mp = gp(11817),
+      np = gp(11587),
+      Xp = gp(2707),
+      mp = gp(5540),
+      Wp = gp(106),
+      cp = gp(1437),
+      Gp = gp(3056),
+      wp = gp(5204),
+      Pp = gp(5201),
+      Hp = gp(5331);
+
+    function Yp() {
+      const {
+        t: pp
+      } = (0, lp.D)(), {
+        partyInformation: op
+      } = (0, Gp.l)();
+      return (0, Rp.jsx)(Op.J, {
+        className: "PlayWithFriendsButton SmallTextLight PlayWithFriendsButtonIconOnly",
+        showPress: !0,
+        ariaLabel: pp("socialBar:playWithFriends"),
+        title: pp("socialBar:playWithFriends"),
+        analyticsClick: (0, Pp.l)("in_game_menu", null !== op),
+        onClick: () => {
+          (0, wp.b)()
+        },
+        children: (0, Rp.jsx)(Vp.e, {
+          name: "user-group"
+        })
+      })
+    }
+
+    function xp() {
+      const {
+        gameState: pp
+      } = (0, zp.m)(["gameState"]);
+      return "inGame" !== pp || !Wp.featureFlags.useSocialFeatures || (0, Hp.c)() ? null : (0, Rp.jsx)(Yp, {})
+    }
+    var Qp = gp(4452),
+      Ep = gp(1981),
+      hp = gp(4976),
+      tp = gp(38335),
+      ep = gp(38261),
+      fp = gp(4130),
+      Kp = gp(4467),
+      Np = gp(38522),
+      po = gp(5773),
+      oo = gp(38531),
+      go = gp(4415),
+      Zo = gp(5181),
+      To = gp(1401),
+      zo = gp(1415),
+      Oo = gp(1662),
+      Do = gp(6706);
+
+    function ao(pp) {
+      let {
+        columnRef: op,
+        shown: gp = !0,
+        ...Tp
+      } = pp;
+      const zp = (0, Zp.useRef)(null),
+        {
+          before: Op,
+          after: Dp
+        } = (0, Do.e)(zp, "y");
+      return (0, Zp.useLayoutEffect)((() => {
+        const pp = zp.current,
+          op = pp.querySelector(".ActiveMenuSideBarBodyTab");
+        if (!op || 0 === pp.clientHeight) return;
+        const gp = parseFloat(getComputedStyle(pp).scrollPaddingTop) || 0,
+          Zp = pp.getBoundingClientRect(),
+          Tp = op.getBoundingClientRect();
+        Tp.top < Zp.top + gp ? pp.scrollTop -= Zp.top + gp - Tp.top : Tp.bottom > Zp.bottom - gp && (pp.scrollTop += Tp.bottom - (Zp.bottom - gp))
+      }), [Tp.selectedItemId, gp]), (0, Rp.jsxs)("div", {
+        ref: op,
+        className: "MenuSideBar MenuSidebarScrollColumn",
+        children: [(0, Rp.jsx)("div", {
+          ref: zp,
+          className: dp()("LegacyMenuSideBarBody MenuSidebarScroll", {
+            MenuSidebarScrollMoreAbove: Op,
+            MenuSidebarScrollMoreBelow: Dp
+          }),
+          children: (0, Rp.jsx)(Ap, {
+            ...Tp
+          })
+        }), Dp && (0, Rp.jsx)("div", {
+          className: "MenuSidebarMoreBelowCue",
+          "aria-hidden": "true",
+          children: (0, Rp.jsx)(Vp.e, {
+            name: "angle-down"
+          })
+        })]
+      })
+    }
+    var Bo = gp(3970),
+      Io = gp(1233),
+      bo = gp(4239),
+      jo = gp(4870),
+      qo = gp(2611),
+      Co = gp(4142),
+      io = gp(4145),
+      Uo = gp(2279),
+      ro = gp(1962),
+      Vo = gp(9338),
+      vo = gp(37887),
+      So = gp(4432);
+
+    function Ro(pp) {
+      let {
+        setApplySettingsCallback: op
+      } = pp;
+      const {
+        clientEscMenuOptions: gp
+      } = (0, zp.m)(["clientEscMenuOptions"]), [Tp, Dp] = (0, Zp.useState)(!1), [ap, Bp] = (0, Zp.useState)(!1), [Ip, lp] = (0, Zp.useState)(6400), [bp, jp] = (0, Zp.useState)(3600), [qp, Cp] = (0, Zp.useState)(!1), [ip, Up] = (0, Zp.useState)(!1);
+
+      function rp(pp) {
+        const op = "screenshot" === pp ? Bp : Dp;
+        op(!0);
+        const gp = qp ? "normals" : ip ? "depth" : null;
+        vo.devTools.downloadScene(pp, {
+          width: Ip,
+          height: bp,
+          colouring: gp
+        }).catch((pp => {
+          console.error("Couldn't download the scene", pp)
+        })).finally((() => {
+          op(!1)
+        }))
+      }
+      return (0, Rp.jsxs)("div", {
+        className: "DeveloperToolsCategory",
+        children: [(0, Rp.jsxs)("div", {
+          className: "SettingBox",
+          children: [(0, Rp.jsx)("div", {
+            className: "SettingLabel",
+            children: "Console logs"
+          }), (0, Rp.jsx)(Op.d, {
+            onClick: So.h,
+            children: "Open Console"
+          })]
+        }), (0, Rp.jsx)(Vo.d, {
+          label: "Disable Ambient Occlusion",
+          checked: gp.disableAmbientOcclusion,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              disableAmbientOcclusion: pp
+            }), op((() => Vo.m))
+          },
+          circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
+        }), vo.devTools.supports("ambientLight") && (0, Rp.jsx)(Vo.i, {
+          name: "Ambient Lighting Intensity",
+          min: 0,
+          max: 1,
+          step: .01,
+          initValue: gp.ambientLightIntensity,
+          onChange: pp => {
+            vo.devTools.setAmbientLightIntensity(pp).then((() => {
+              zp.b.setClientEscMenuOptions({
+                ambientLightIntensity: pp
+              })
+            })).catch((pp => {
+              console.error("Couldn't set the ambient light", pp)
+            }))
+          },
+          circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
+        }), vo.devTools.supports("weaponRaycasts") && (0, Rp.jsx)(Vo.d, {
+          label: "Show Weapon Raycasts",
+          checked: gp.showWeaponRaycasts,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              showWeaponRaycasts: pp
+            })
+          },
+          circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
+        }), (0, Rp.jsx)(Vo.d, {
+          label: "Hide Nametags",
+          checked: gp.hideNametags,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              hideNametags: pp
+            })
+          },
+          circleInfoText: "Hides nametags and the text boxes over entities, as the Hide UI key does with Hide UI Toggle on, whatever the replay viewer's Nametags box says. Stays on, across reloads, until unticked."
+        }), vo.devTools.supports("sceneDownload") && (0, Rp.jsxs)("div", {
+          className: "SettingBoxGroup",
+          children: [(0, Rp.jsxs)("div", {
+            className: "SettingBox WarningBorder",
+            children: [(0, Rp.jsx)(Vo.d, {
+              label: "Apply normal-based coloring",
+              checked: qp,
+              onClick: pp => {
+                Cp(pp), pp && Up(!1)
+              },
+              circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
+            }), (0, Rp.jsx)(Vo.d, {
+              label: "Apply depth-based coloring",
+              checked: ip,
+              onClick: pp => {
+                Up(pp), pp && Cp(!1)
+              },
+              circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
+            }), (0, Rp.jsxs)("div", {
+              className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
+              children: [(0, Rp.jsx)("div", {
+                className: "SettingLabel",
+                children: "Screenshot size in pixels (width x height)"
+              }), (0, Rp.jsx)(Uo.b, {
+                className: "SettingsTextInput SmallTextLight",
+                onValueChange: (pp, op) => {
+                  const gp = parseInt(pp) || 6400;
+                  lp(gp)
+                },
+                placeholderText: "width",
+                maxLength: 10,
+                defaultValue: Ip.toString()
+              }), (0, Rp.jsx)("span", {
+                children: "X"
+              }), (0, Rp.jsx)(Uo.b, {
+                className: "SettingsTextInput SmallTextLight",
+                onValueChange: (pp, op) => {
+                  const gp = parseInt(pp) || 3600;
+                  jp(gp)
+                },
+                placeholderText: "height",
+                maxLength: 10,
+                defaultValue: bp.toString()
+              })]
+            }), (0, Rp.jsxs)("div", {
+              className: "DeveloperToolsCategoryExportButtons",
+              children: [(0, Rp.jsxs)(Op.d, {
+                onClick: () => {
+                  rp("screenshot")
+                },
+                disabled: ap,
+                children: [ap && (0, Rp.jsx)(ro.d, {}), "Download Screenshot"]
+              }), (0, Rp.jsxs)(Op.d, {
+                onClick: () => {
+                  rp("glb")
+                },
+                disabled: Tp,
+                children: [Tp && (0, Rp.jsx)(ro.d, {}), "Download GLB"]
+              })]
+            })]
+          }), (0, Rp.jsx)("div", {
+            className: "SettingBox SettingsBoxWarning",
+            children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
+          })]
+        })]
+      })
+    }
+    gp(37898);
+    var Fo = gp(5547),
+      Ao = gp(1446),
+      yo = gp(6889),
+      so = gp(37906),
+      Jo = gp(4733),
+      Lo = gp(4755),
+      ko = gp(2023),
+      Mo = gp(1597),
+      no = gp(804),
+      Xo = gp(2792),
+      mo = gp(2907),
+      Wo = gp(2011),
+      co = gp(441),
+      Go = gp(738),
+      wo = gp(4149),
+      Po = gp(2735),
+      Ho = gp(6478),
+      uo = gp(37912),
+      Yo = gp(37921),
+      xo = gp(6378),
+      Qo = gp(4739),
+      Eo = gp(37923),
+      ho = gp(4570),
+      to = gp(37945),
+      eo = gp(37953),
+      fo = gp(1607),
+      Ko = gp(1556),
+      No = gp(37959),
+      pg = gp(5478),
+      og = gp(4547),
+      gg = gp(4199);
+
+    function Zg(pp) {
+      let {
+        showing: op
+      } = pp;
+      const {
+        t: gp
+      } = (0, lp.D)(), {
+        data: Zp,
+        failed: Tp
+      } = (0, og.l)(pg.f, op);
+      return 0 === (null === Zp || void 0 === Zp ? void 0 : Zp.length) || null === Zp && !Tp ? null : (0, Rp.jsxs)("div", {
+        className: "SettingBox AccountSettingsPaymentHistory",
+        children: [(0, Rp.jsx)("div", {
+          className: "AccountSettingsLabel",
+          children: gp("paymentHistory:title")
+        }), null === Zp && Tp && (0, Rp.jsx)("div", {
+          className: "AccountSettingsPaymentHistoryError",
+          children: gp("paymentHistory:loadFailed")
+        }), null !== Zp && (0, Rp.jsx)("ul", {
+          className: "PaymentHistoryList",
+          children: Zp.map((pp => (0, Rp.jsxs)("li", {
+            className: "PaymentHistoryEntry",
+            children: [(0, Rp.jsx)(gg.d, {
+              entry: pp
+            }), (0, Rp.jsxs)("div", {
+              className: "PaymentHistoryEntryText",
+              children: [(0, Rp.jsx)("div", {
+                children: (0, gg.g)(gp, pp)
+              }), (0, Rp.jsxs)("div", {
+                className: "PaymentHistoryEntryDate",
+                children: [new Date(pp.at).toLocaleDateString(), "number" === typeof pp.orderId && ` \xb7 ${gp("paymentHistory:order",{orderId:pp.orderId})}`]
+              })]
+            })]
+          }, (0, pg.b)(pp))))
+        })]
+      })
+    }
+    var Tg = gp(5136),
+      zg = gp(1571),
+      Og = gp(1840),
+      Dg = gp(1190),
+      ag = gp(1531),
+      Bg = gp(37930),
+      Ig = gp(37961),
+      lg = gp(6917);
+
+    function bg(pp) {
+      let {
+        showing: op
+      } = pp;
+      const {
+        userContext: gp,
+        isUserContextUpdating: Tp
+      } = (0, cp.d)(), {
+        t: Dp
+      } = (0, lp.D)(), [ap, Bp] = (0, Zp.useState)(!1), [Ip, qp] = (0, Zp.useState)(null), [Cp, ip] = (0, Zp.useState)(null), Up = (0, Zp.useRef)(op);
+      (0, Zp.useEffect)((() => (Up.current = op, () => {
+        Up.current = !1
+      })), [op]);
+      const rp = Tp || ap,
+        dp = ap || Tp && (null === Cp || void 0 === Cp ? void 0 : Cp.account) === gp.whamm;
+      return (0, Rp.jsxs)("div", {
+        className: "AccountSettingsDeleteAccountButtonContainer",
+        children: [(0, Rp.jsxs)(Op.T, {
+          onClick: async function() {
+            if (!ap) {
+              Bp(!0);
+              try {
+                const pp = await async function() {
+                  const [pp, op] = await Promise.all([(0, Bg.d)(), qg(gp)]);
+                  if (!Up.current) return zg.b.ok();
+                  const Zp = (0, Mo.d)(gp.getPlayerName(), !Wp.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await Og.NotificationProvider.showPromptPopup({
+                      title: "auth:deleteAccountPopupTitleNamed",
+                      textOpts: {
+                        title: {
+                          playerName: Zp
+                        }
+                      },
+                      subtitle: (0, Rp.jsx)(Ig.f, {
+                        warning: jg(gp.hasLogin(), op),
+                        subscriptions: pp
+                      }),
+                      confirmText: "auth:deleteAccount",
+                      destructive: !0,
+                      typedConfirm: op ? Dp("auth:deleteAccountTypedConfirm", {
+                        playerName: Zp
+                      }) : void 0,
+                      confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
+                      cancelText: "general:cancel",
+                      cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
+                    }).getResult()) return zg.b.ok();
+                  const Tp = await (0, Ao.postJsonWithMetricsCookiesAndJsonResponse)(`${ag.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: zp.b.get("gameState")
+                  }, {
+                    retries: 3
+                  }, gp.getMetricsCookies());
+                  if (Tp.error) return zg.b.error(Tp.error);
+                  const {
+                    deletion: Op
+                  } = Tp;
+                  await Og.NotificationProvider.showAlertPopup({
+                    title: "auth:accountDeletionTitle",
+                    subtitle: (0, Rp.jsx)(Ig.b, {
+                      deletion: Op
+                    }),
+                    confirmText: "general:ok"
+                  }).getResult(), (0, bp.isDiscordClient)() && (await jp.bloxdSdkManager.discordActivity()).exit("User deleted their account");
+                  return lg.b.stopRecordingHere("the player deleted their account", {
+                    forget: !0
+                  }), ip({
+                    account: gp.whamm
+                  }), (0, yo.i)(gp.whamm, {
+                    keepStoredGuest: !0
+                  }), zg.b.ok()
+                }(), op = pp.isError() ? pp.asError().message : null;
+                qp(op)
+              } catch (pp) {
+                console.error("Failed to delete account:", pp), qp(Dp("auth:genericDeleteAccountError"))
+              }
+              Bp(!1)
+            }
+          },
+          className: "AccountSettingsDeleteAccountButton",
+          disabled: rp,
+          children: [dp && (0, Rp.jsx)("div", {
+            className: "DeletingAccountLoader",
+            children: (0, Rp.jsx)(ro.d, {})
+          }), Dp("auth:deleteAccount")]
+        }), Ip && (0, Rp.jsx)("div", {
+          className: "DeleteAccountError",
+          children: Ip
+        })]
+      })
+    }
+
+    function jg(pp, op) {
+      return (0, bp.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : pp ? "auth:deleteAccountLossWarning" : op ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    }
+    async function qg(pp) {
+      try {
+        const {
+          accountCreatedAt: op
+        } = await (0, Dg.m)(Wo.d.getPlayerProfile(pp, {
+          lowerCaseName: pp.getPlayerName().toLowerCase()
+        }), 5e3, "The player's profile got no answer in 5 s");
+        return null !== op && Date.now() - op >= 7 * co.l
+      } catch (op) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", op), !0
+      }
+    }
+    gp(37967);
+    var Cg = gp(5230),
+      ig = gp(6346),
+      Ug = gp(6339);
+
+    function rg(pp) {
+      let {
+        showing: op
+      } = pp;
+      const {
+        t: gp
+      } = (0, lp.D)(), {
+        data: Zp,
+        failed: Tp
+      } = (0, og.l)(Cg.e, op), zp = null === Zp ? null : (0, Cg.g)(Zp);
+      return (0, Rp.jsxs)("div", {
+        className: "SettingBox BlockedAndIgnoredPlayers",
+        children: [(0, Rp.jsx)("div", {
+          className: "AccountSettingsLabel",
+          children: gp("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === zp && !Tp && (0, Rp.jsx)(ro.d, {}), null === zp && Tp && (0, Rp.jsxs)("div", {
+          className: "BlockedAndIgnoredPlayersError",
+          children: [gp("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, Rp.jsx)(Op.d, {
+            className: "SmallTextLight",
+            onClick: () => {
+              Cg.e.refresh()
+            },
+            children: gp("general:tryAgain")
+          })]
+        }), 0 === (null === zp || void 0 === zp ? void 0 : zp.length) && (0, Rp.jsx)("div", {
+          className: "BlockedAndIgnoredPlayersEmpty",
+          children: gp("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== zp && zp.length > 0 && (0, Rp.jsx)("ul", {
+          className: "BlockedAndIgnoredPlayersList",
+          children: zp.map((pp => {
+            let {
+              name: op,
+              exclusion: Zp
+            } = pp;
+            const Tp = Ug.h[Zp];
+            return (0, Rp.jsxs)("li", {
+              className: "BlockedAndIgnoredPlayer",
+              children: [(0, Rp.jsx)("div", {
+                className: "BlockedAndIgnoredPlayerName",
+                children: op
+              }), (0, Rp.jsx)(Op.f, {
+                className: "SmallTextLight",
+                onClick: () => {
+                  (0, ig.i)(Tp, op, {
+                    chatMessage: null
+                  })
+                },
+                children: gp(Ug.k[Tp].text)
+              })]
+            }, op)
+          }))
+        })]
+      })
+    }
+    const dg = (0, Zp.memo)((function(pp) {
+      var op, gp;
+      let {
+        showing: Tp,
+        inGame: Dp
+      } = pp;
+      const {
+        t: ap,
+        selectedLanguage: Bp
+      } = (0, lp.D)(), {
+        hideSocialLocationFrom: Ip
+      } = (0, zp.m)(["hideSocialLocationFrom"]), jp = (0, Xp.usePurchasesAllowed)(), qp = (0, Tg.i)();
+      (0, Qo.f)();
+      const Cp = (0, Bo.d)(),
+        {
+          userContext: ip,
+          isUserContextUpdating: Up
+        } = (0, cp.d)(),
+        [rp, vp] = (0, Zp.useState)(null !== (op = ip.getPlayerName()) && void 0 !== op ? op : ""),
+        [Sp, Fp] = (0, Zp.useState)(null),
+        Ap = (0, co.mc)((0, lp.o)(Bp.code, "general:timeLeft"), ip.superRankInfo),
+        yp = null === (gp = (0, to.b)(Tp)) || void 0 === gp ? void 0 : gp.text,
+        Jp = Date.now(),
+        Lp = (0, Po.i)(Jp),
+        kp = (0, wo.u)(Jp),
+        Mp = (0, Po.e)(Jp),
+        np = (0, wo.n)(Lp.id),
+        {
+          purchasing: mp,
+          error: Gp,
+          purchase: wp
+        } = (0, Jo.d)(Lo.c),
+        Pp = Mp && (0, Rp.jsxs)(Op.m, {
+          className: "AccountSettingsHyperRankProlong",
+          onClick: () => {
+            (0, ho.c)({
+              productId: kp.id,
+              start: "ask",
+              source: "accountSettings"
+            })
+          },
+          children: [(0, Rp.jsx)(wo.h, {}), ap(np.giftKey)]
+        }),
+        Hp = (0, wo.l)(ip.getPlayerRanks(), Jp),
+        Yp = (0, wo.r)(ip.superRankInfo, Jp),
+        xp = (0, Yo.d)(),
+        Qp = (0, xo.d)(null !== Yp && void 0 !== Yp ? Yp : Jp, "superRankEnds:settingsLine"),
+        hp = Lp.id !== Go.t.id || (0, co.Dc)(ip.superRankInfo),
+        tp = hp && !Hp && (0, co.Dc)(ip.superRankInfo) ? ip.superRankInfo : null,
+        ep = Ap ? ap("general:timeLeft", {
+          time: Ap
+        }) : !(hp && jp) && yp,
+        [fp, Kp] = (0, Zp.useState)(!1),
+        [Np, po] = (0, Zp.useState)(!1),
+        oo = (0, Zp.useRef)(null),
+        go = (0, Zp.useRef)(null);
+      (0, Fo.b)(go, Dp);
+      const Zo = (0, Zp.useRef)(null),
+        zo = (0, Xo.e)({
+          showProgressUpdateMessage: !0,
+          enabled: !0
+        }),
+        Oo = ip !== Ao.NULL_USER_CONTEXT && !ip.isLoggedIn(),
+        Do = Oo && 0 !== (null === zo || void 0 === zo ? void 0 : zo.length),
+        ao = Oo && !ip.hasLogin(),
+        [Io, bo] = (0, Zp.useState)([]),
+        [jo, qo] = (0, Zp.useState)(!1),
+        Co = ip.playerHasRank("youtuber"),
+        io = (0, Zp.useCallback)((() => Wo.d.getPlayerProfile(ip, {
+          lowerCaseName: ip.getPlayerName().toLowerCase()
+        }).then((pp => {
+          bo(pp.socialLinks)
+        })).catch((pp => {
+          console.error("Failed to refresh social links", pp)
+        }))), [ip]);
+
+      function vo(pp) {
+        pp !== rp && ((0, Mo.l)(pp) ? (pp = (0, Mo.m)(pp), Fp(ap("homePage:nameCharacters"))) : Fp(null), oo.current && (oo.current.value = pp), vp(pp))
+      }
+      return (0, Zp.useEffect)((() => (!0 === Tp ? (clearInterval(Zo.current), Zo.current = setInterval(Cp, 1e3)) : clearInterval(Zo.current), () => {
+        clearInterval(Zo.current)
+      })), [Tp, Cp]), (0, Zp.useEffect)((() => {
+        var pp;
+        vp(null !== (pp = ip.getPlayerName()) && void 0 !== pp ? pp : "")
+      }), [ip]), (0, Zp.useEffect)((() => {
+        if (!Tp || !Co || Up) return;
+        let pp = !1;
+        return qo(!0), bo([]), Wo.d.getPlayerProfile(ip, {
+          lowerCaseName: ip.getPlayerName().toLowerCase()
+        }).then((op => {
+          pp || bo(op.socialLinks)
+        })).catch((pp => {
+          console.error("Failed to load social links", pp)
+        })).finally((() => {
+          pp || qo(!1)
+        })), () => {
+          pp = !0
+        }
+      }), [Tp, Co, Up, ip]), (0, Rp.jsxs)("div", {
+        className: "SettingsMenuRightInner AccountSettings",
+        children: [Dp && (0, Rp.jsx)(fo.b, {
+          level: 3,
+          className: "AccountSettingsInGameWarning",
+          children: ap("settingsMenu:accountSettingsInGameWarning")
+        }), (0, Rp.jsxs)("div", {
+          ref: go,
+          className: dp()("AccountSettingsLockable", {
+            AccountSettingsLocked: Dp
+          }),
+          "data-pad-ignore": Dp || void 0,
+          children: [(0, Rp.jsxs)("div", {
+            className: "SettingBox SetAccountNameDiv SmallTextLight",
+            children: [(0, Rp.jsxs)("div", {
+              className: "AccountSettingsLabel AccountSettingsNameLabel",
+              children: [ap("homePage:discordNamePopupTitle"), (0, Rp.jsxs)(ko.LinkPreserveSearch, {
+                className: "AccountSettingsViewProfile",
+                to: (0, no.i)({
+                  name: ip.getPlayerName()
+                }),
+                onClick: () => {
+                  To.b.close()
+                },
+                children: [(0, Rp.jsx)(Vp.e, {
+                  name: "arrow-up-right-from-square"
+                }), " ", ap("profileCard:viewProfile")]
+              })]
+            }), (0, Rp.jsxs)("div", {
+              className: "EnterAccNameDivWrapper",
+              "data-pad-initial-area": !0,
+              children: [(0, Rp.jsxs)("div", {
+                className: "EnterAccNameInputRow",
+                children: [Wp.featureFlags.canChangeName && (0, Rp.jsx)(Uo.b, {
+                  className: "EnterName",
+                  placeholderText: ap("homePage:enterName"),
+                  maxLength: Mo.i,
+                  defaultValue: rp,
+                  onValueChange: pp => {
+                    vo(pp)
+                  },
+                  forcedText: fp || !Wp.featureFlags.canChangeName ? rp : null,
+                  blurOnEnter: !0,
+                  domRef: oo
+                }), (0, Rp.jsx)(Op.d, {
+                  className: "ChooseRandomNameButton",
+                  onClick: () => {
+                    vo((0, Mo.h)())
+                  },
+                  children: (0, Rp.jsx)(Vp.e, {
+                    name: "dice",
+                    className: "ChooseRandomNameIcon"
+                  })
+                }), !Wp.featureFlags.canChangeName && (0, Rp.jsx)("div", {
+                  className: "EnterName NoInput",
+                  children: (0, Mo.d)(rp, !Wp.featureFlags.canSeeRealPlayerNames)
+                })]
+              }), (0, Rp.jsx)(Op.d, {
+                className: "ChooseNameButton",
+                disabled: fp || rp === ip.getPlayerName(),
+                onClick: () => {
+                  rp.length < Mo.k ? Fp(ap("homePage:changeNameMinLengthError", {
+                    length: Mo.k
+                  })) : rp.length > Mo.i ? Fp(ap("homePage:changeNameMaxLengthError", {
+                    length: Mo.i
+                  })) : (Kp(!0), Fp(null), (0, so.h)(ip, rp).then((pp => {
+                    Kp(!1), "taken" === pp.outcome ? Fp(ap("homePage:nameTaken")) : "refused" === pp.outcome ? Fp(pp.message) : "failed" === pp.outcome && Fp(ap((0, so.g)(pp.failure)))
+                  })))
+                },
+                children: ap("general:choose")
+              })]
+            }), Sp && (0, Rp.jsx)("div", {
+              className: "ChooseAccNameError",
+              children: Sp
+            })]
+          }), (0, Rp.jsx)(Vo.d, {
+            label: (() => {
+              if ((0, Ko.n)(Ip)) {
+                const pp = (0, lp.o)(Bp.code, "general:timeLeft"),
+                  op = (0, co.bb)(pp, Date.now(), Ip + Ko.l);
+                return `${ap("settingsMenu:hideSocialLocation")} (${ap("general:timeLeft",{time:op})})`
+              }
+              return ap("settingsMenu:hideSocialLocation")
+            })(),
+            onClick: () => {
+              const pp = !(0, Ko.n)(Ip);
+              (0, Ep.reportAnalyticsClick)({
+                id: "social.hide_location",
+                value: pp ? "on" : "off"
+              }), po(!0), Wo.d.setHideSocialLocation(ip, pp).then((() => {
+                zp.b.set({
+                  hideSocialLocationFrom: pp ? Date.now() : null
+                })
+              })).finally((() => {
+                po(!1)
+              }))
+            },
+            checked: (0, Ko.n)(Ip),
+            disabled: Np
+          }), Co && (0, Rp.jsxs)("div", {
+            className: "SettingBox AccountSettingsSocialLinks",
+            children: [(0, Rp.jsx)("div", {
+              className: "AccountSettingsLabel",
+              children: ap("settingsMenu:socialLinks")
+            }), jo && (0, Rp.jsx)(ro.d, {}), !jo && (0, Rp.jsx)(No.e, {
+              socialLinks: Io,
+              editable: !0,
+              userContext: ip,
+              onLinksUpdated: io
+            })]
+          }), (0, Rp.jsxs)("div", {
+            className: "SettingBox",
+            children: [(0, Rp.jsx)("div", {
+              className: "AccountSettingsLabel",
+              children: ap(Do ? "auth:loginOrSwitchAccount" : "auth:login")
+            }), (0, Rp.jsx)(mo.d, {
+              showProgressUpdateMessage: !0,
+              screenLocksInGame: !0,
+              withLostAccountLink: !0
+            }), Wp.featureFlags.useLogin && (null !== ip.loggedInInfo || ip.isLoggedIn()) && (0, Rp.jsxs)(Rp.Fragment, {
+              children: [(0, Rp.jsx)("div", {
+                className: "AccountSettingsLoginDivider"
+              }), (0, Rp.jsxs)(Op.T, {
+                onClick: () => {
+                  (0, yo.i)(ip.whamm)
+                },
+                analyticsClick: {
+                  id: "auth.sign_out",
+                  value: ip.type
+                },
+                className: "AccountSettingsSignedInButton",
+                children: [(0, Rp.jsx)(Vp.e, {
+                  name: "right-from-bracket"
+                }), ap("auth:signOut")]
+              })]
+            })]
+          }), null !== tp && (0, Rp.jsxs)("div", {
+            className: "SettingBox AccountSettingsHyperRank",
+            children: [(0, Rp.jsx)("div", {
+              className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
+              children: (0, Rp.jsx)(wo.g, {
+                tierId: tp.tier
+              })
+            }), (0, Rp.jsx)(Eo.d, {
+              showing: Tp
+            })]
+          }), !Hp && jp && (0, Rp.jsxs)("div", {
+            className: "SettingBox AccountSettingsHyperRank",
+            children: [(0, Rp.jsx)("div", {
+              className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
+              children: (0, Rp.jsx)(wo.g, {
+                tierId: Lp.id
+              })
+            }), null !== Yp && (0, Rp.jsx)(Ho.c, {
+              className: "AccountSettingsHyperRankRetired SmallTextBold",
+              until: Yp,
+              timeLeft: xp ? Qp : void 0
+            }), (0, Rp.jsxs)("div", {
+              className: "AccountSettingsHyperRankProlongContainer",
+              children: [(0, Rp.jsxs)(Op.m, {
+                className: "AccountSettingsHyperRankProlong",
+                onClick: () => {
+                  (0, sp.l)({
+                    mode: "self",
+                    source: "accountSettings",
+                    openItem: "superRank"
+                  })
+                },
+                children: [(0, Rp.jsx)(wo.h, {}), ap(null !== Yp ? "store:upgradeToHyperRank" : np.getKey)]
+              }), null !== Yp && (0, Rp.jsx)(uo.b, {
+                className: "AccountSettingsHyperRankProlong"
+              }), Pp]
+            }), (0, Rp.jsx)(Tg.c, {
+              ...qp
+            })]
+          }), Hp && (0, Rp.jsxs)("div", {
+            className: "SettingBox AccountSettingsHyperRank",
+            children: [(0, Rp.jsxs)("div", {
+              className: "AccountSettingsLabel AccountSettingsLabelHyperRank",
+              children: [(0, Rp.jsx)(wo.g, {
+                tierId: Lp.id
+              }), ep && (0, Rp.jsxs)("div", {
+                className: "AccountSettingsHyperRankTimeLeft",
+                children: ["(", ep, ")"]
+              })]
+            }), hp && (0, Rp.jsx)(Eo.d, {
+              showing: Tp
+            }), jp && Mp && (0, Rp.jsxs)("div", {
+              className: "AccountSettingsHyperRankProlongContainer",
+              children: [!(0, co.Dc)(ip.superRankInfo) && (0, Rp.jsx)(eo.d, {
+                subscribable: Lp.id === Go.g.id,
+                days: kp.product.days,
+                price: kp.price,
+                buying: mp,
+                onBuyDays: () => {
+                  wp(kp.id, "accountSettings")
+                }
+              }), Pp]
+            }), Gp && (0, Rp.jsx)("div", {
+              className: "AccountSettingsHyperRankProlongError SmallTextBold",
+              children: ap(Gp)
+            }), (0, Rp.jsx)(Tg.c, {
+              ...qp
+            })]
+          }), (0, Rp.jsx)(Zg, {
+            showing: Tp
+          }), Wp.featureFlags.useSocialFeatures && (0, Rp.jsx)(rg, {
+            showing: Tp
+          }), (0, Rp.jsxs)("div", {
+            className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
+            children: [(0, Rp.jsxs)("div", {
+              className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
+              children: [(0, Rp.jsx)("div", {
+                className: "AccountSettingsDeleteAccountButtonTitle",
+                children: ap(Vg(ao, Do))
+              }), (0, bp.isDiscordClient)() && (0, Rp.jsx)("div", {
+                className: "AccountSettingsDeleteAccountButtonTitle",
+                children: ap("auth:discordActivityKickWarning")
+              }), (0, Rp.jsx)(bg, {
+                showing: Tp
+              })]
+            }), (0, Rp.jsx)("div", {
+              className: "SettingBox SettingsBoxWarning",
+              children: ap(ao ? "auth:deleteGuestAccountSettingsWarning" : "auth:deleteAccountSettingsWarning")
+            })]
+          })]
+        })]
+      })
+    }));
+
+    function Vg(pp, op) {
+      return pp ? op ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountNoLoginButtonTitle" : "auth:deleteAccountButtonTitle"
+    }
+    gp(37973);
+    var vg = gp(37975),
+      Sg = gp(5319),
+      Rg = gp(1574),
+      Fg = gp(1941),
+      Ag = gp(37991),
+      yg = gp(38010);
+    const sg = [.8, .9, 1, 1.1, 1.25],
+      Jg = (0, Zp.memo)((function(pp) {
+        let {
+          inGame: op
+        } = pp;
+        const {
+          t: gp,
+          selectedLanguage: Zp
+        } = (0, lp.D)(), {
+          clientEscMenuOptions: Tp,
+          showDebugOverlay: Op,
+          isTouchScreen: Dp
+        } = (0, zp.m)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), ap = (0, bo.h)("hideCoordinates");
+        let Bp = "settingsMenu:showCoordinates",
+          Ip = "settingsMenu:showChunkCoordinates";
+
+        function bp(pp) {
+          const op = new Intl.DisplayNames([pp], {
+            type: "language"
+          }).of(pp);
+          return op.charAt(0).toUpperCase() + op.slice(1)
+        }
+        return ap && (Bp = "settingsMenu:showCoordinatesHidden", Ip = "settingsMenu:showChunkCoordinatesHidden"), (0, Rp.jsxs)("div", {
+          className: "SettingsMenuRightInner",
+          children: [op && Wp.featureFlags.canUseInviteLinks && (0, Rp.jsxs)("div", {
+            className: "SettingBox",
+            children: [(0, Rp.jsx)("div", {
+              className: "SettingsMenuInviteHeader",
+              children: gp("settingsMenu:inviteLink")
+            }), (0, Rp.jsx)(vg.h, {})]
+          }), (0, Rp.jsxs)("div", {
+            className: "SettingBox",
+            children: [(0, Rp.jsx)("div", {
+              className: "SliderText",
+              style: {
+                marginBottom: "10px"
+              },
+              children: gp("settingsMenu:language")
+            }), (0, Rp.jsx)(Sg.d, {
+              options: Object.entries(lp.j).map((pp => {
+                let [op, gp] = pp;
+                return {
+                  label: (0, Rp.jsxs)("div", {
+                    className: "SettingsMenuLanguageOption",
+                    children: [(0, Rp.jsx)("img", {
+                      src: gp.flagImg,
+                      alt: "flag"
+                    }), (0, Rp.jsxs)("span", {
+                      children: [bp(op), " ", (0, Rp.jsxs)("span", {
+                        className: "SettingsMenuLanguageOptionCode",
+                        children: ["(", op, ")"]
+                      })]
+                    })]
+                  }),
+                  value: op
+                }
+              })),
+              value: Zp.code,
+              onChange: pp => {
+                Rg.f.get().setCurrentLanguage(pp.value)
+              }
+            })]
+          }), (0, Rp.jsx)(Vo.f, {
+            label: gp("settingsMenu:uiSize"),
+            options: sg.map((pp => ({
+              value: String(pp),
+              label: `${Math.round(100*pp)}%`
+            }))),
+            value: String(Tp.uiSize),
+            onChange: pp => {
+              zp.b.setClientEscMenuOptions({
+                uiSize: Number(pp)
+              })
+            },
+            circleInfoText: gp("settingsMenu:uiSizeInfo")
+          }), op && Dp && (0, yg.c)() && (0, Rp.jsx)(Ag.c, {}), !(0, Wp.isMobileApp)() && (0, Fg.h)() && Wp.featureFlags.useForceRotateForceFullscreenOverlay && (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:disableFullscreenMode"),
+            checked: Tp.disableFullscreen,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                disableFullscreen: pp
+              })
+            }
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp(Bp),
+            checked: Tp.showCoordinates,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showCoordinates: pp
+              })
+            },
+            disabled: ap
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp(Ip),
+            checked: Tp.showChunkCoordinates,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showChunkCoordinates: pp
+              })
+            },
+            disabled: ap
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:showFps"),
+            checked: Tp.showFPS,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showFPS: pp
+              })
+            }
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:disableBunnyHopping"),
+            checked: Tp.disableBunnyHopping,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                disableBunnyHopping: pp
+              })
+            }
+          }), (0, jp.y)() && (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:showChat"),
+            checked: Tp.showChat,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showChat: pp
+              })
+            }
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:showDebugOverlay"),
+            checked: Op,
+            onClick: pp => {
+              zp.b.set({
+                showDebugOverlay: pp
+              })
+            }
+          }), Wp.featureFlags.useSocialFeatures && (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:showFriendOnlineToasts"),
+            checked: Tp.showFriendOnlineToasts,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showFriendOnlineToasts: pp
+              })
+            }
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:showNewItemIndicator"),
+            checked: Tp.showNewItemIndicator,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showNewItemIndicator: pp
+              })
+            }
+          }), (0, Rp.jsx)(Vo.d, {
+            label: gp("settingsMenu:showTeamSymbols"),
+            checked: Tp.showTeamSymbols,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showTeamSymbols: pp
+              })
+            },
+            circleInfoText: gp("settingsMenu:showTeamSymbolsInfo")
+          })]
+        })
+      })),
+      Lg = (0, Zp.memo)((function() {
+        const {
+          t: pp
+        } = (0, lp.D)(), {
+          soundVolume: op,
+          musicVolume: gp,
+          clientEscMenuOptions: Zp
+        } = (0, zp.m)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, Rp.jsxs)("div", {
+          className: "SettingsMenuRightInner",
+          children: [(0, Rp.jsx)(Vo.i, {
+            name: pp("settingsMenu:musicVolume"),
+            min: 0,
+            max: 1,
+            step: .01,
+            initValue: gp,
+            onChange: pp => {
+              zp.b.set({
+                musicVolume: Math.round(100 * pp) / 100
+              })
+            },
+            format: pp => pp.toFixed(2)
+          }), (0, Rp.jsx)(Vo.i, {
+            name: pp("settingsMenu:soundEffectsVolume"),
+            min: 0,
+            max: 1,
+            step: .01,
+            initValue: op,
+            onChange: pp => {
+              zp.b.set({
+                soundVolume: Math.round(100 * pp) / 100
+              })
+            },
+            format: pp => pp.toFixed(2)
+          }), (0, Rp.jsx)(Vo.d, {
+            label: pp("settingsMenu:showSoundDirections"),
+            checked: Zp.showSoundDirections,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showSoundDirections: pp
+              })
+            },
+            circleInfoText: pp("settingsMenu:showSoundDirectionsInfo")
+          })]
+        })
+      }));
+    var kg = gp(1164),
+      Mg = gp(38012),
+      ng = gp(2958),
+      Xg = gp(38017),
+      mg = gp(3123);
+    const Wg = {
+        toastAndTray: {
+          label: "notificationSettings:friendRequestsAll",
+          info: "notificationSettings:friendRequestsAllInfo"
+        },
+        trayOnly: {
+          label: "notificationSettings:friendRequestsQuiet",
+          info: "notificationSettings:friendRequestsQuietInfo"
+        },
+        off: {
+          label: "notificationSettings:friendRequestsOff",
+          info: "notificationSettings:friendRequestsOffInfo"
+        }
+      },
+      cg = {
+        remindersOn: {
+          label: "dailyDrop:settingReminders",
+          reportAs: "reminders"
+        },
+        hidden: {
+          label: "dailyDrop:settingHide",
+          reportAs: "hidden"
+        }
+      };
+
+    function Gg(pp) {
+      let {
+        setting: op,
+        value: gp
+      } = pp;
+      const {
+        t: Tp
+      } = (0, lp.D)(), zp = (0, ng.d)(), [Op, Dp] = (0, Zp.useState)(null), [ap, Bp] = (0, Zp.useState)(!1), [Ip, bp] = (0, Zp.useState)(null);
+      return (0, Zp.useEffect)((() => {
+        "remindersOn" === op && (0, mg.f)().then((pp => {
+          zp.current && bp((() => pp))
+        }), (pp => {
+          console.error("Couldn't tell whether this device can take push notifications:", pp)
+        }))
+      }), [op, zp]), (0, Rp.jsx)(Vo.d, {
+        className: dp()({
+          DailyDropSettingFailed: ap
+        }),
+        label: Tp(cg[op].label),
+        checked: null !== Op && void 0 !== Op ? Op : gp,
+        note: ap ? Tp("dailyDrop:settingFailed") : void 0,
+        onClick: pp => {
+          null === Op && (Dp(pp), Bp(!1), pp && null !== Ip && Ip().catch((pp => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", pp)
+          })), (0, Kp.n)("daily_drop.setting", `${cg[op].reportAs}_${pp?"on":"off"}`), "remindersOn" === op && (0, Xg.h)(), (0, Kp.r)("hidden" === op ? {
+            hidden: pp
+          } : {
+            remindersOn: pp
+          }).catch((pp => {
+            console.error(`Failed to save the Lucky Skin Block's ${op} setting:`, pp), zp.current && Bp(!0)
+          })).finally((() => {
+            zp.current && Dp(null)
+          })))
+        }
+      })
+    }
+    const wg = (0, Zp.memo)((function() {
+      const {
+        t: pp
+      } = (0, lp.D)(), {
+        clientEscMenuOptions: op
+      } = (0, zp.m)(["clientEscMenuOptions"]), {
+        userContext: gp
+      } = (0, cp.d)(), Zp = gp.dailyDrop;
+      return (0, Rp.jsxs)("div", {
+        className: "SettingsMenuRightInner",
+        children: [Wp.featureFlags.useSocialFeatures && (0, Rp.jsx)(Vo.f, {
+          label: pp("notificationSettings:friendRequests"),
+          options: kg.b.map((op => ({
+            value: op,
+            label: pp(Wg[op].label)
+          }))),
+          value: op.friendRequestNotifications,
+          onChange: pp => {
+            zp.b.setClientEscMenuOptions({
+              friendRequestNotifications: pp
+            })
+          },
+          circleInfoText: (0, Rp.jsx)("div", {
+            className: "NotificationSettingLevelsInfo",
+            children: kg.b.map((op => (0, Rp.jsxs)("div", {
+              children: [(0, Rp.jsx)("b", {
+                children: pp(Wg[op].label)
+              }), ": ", pp(Wg[op].info)]
+            }, op)))
+          })
+        }), null !== Zp && (0, Rp.jsxs)(Rp.Fragment, {
+          children: [(0, Rp.jsx)(Gg, {
+            setting: "remindersOn",
+            value: Zp.remindersOn
+          }), (0, Rp.jsx)(Gg, {
+            setting: "hidden",
+            value: Zp.hidden
+          })]
+        }), (0, Rp.jsx)(Mg.d, {})]
+      })
+    }));
+    var Pg = gp(37808),
+      Hg = gp(937),
+      ug = gp(1064),
+      Yg = gp(1125),
+      xg = gp(5617),
+      Qg = gp(5614),
+      Eg = gp(776),
+      hg = gp(20),
+      tg = gp(38024),
+      eg = gp(38027),
+      fg = gp(37802),
+      Kg = gp(38041),
+      Ng = gp(6613),
+      pZ = gp(38057),
+      oZ = gp(38066),
+      gZ = gp(38069),
+      ZZ = gp(33);
+
+    function TZ(pp) {
+      var op, Tp, Op;
+      let {
+        minChunkAddDist: Dp,
+        getValue: ap,
+        onChange: Bp,
+        setApplySettingsCallback: Ip
+      } = pp;
+      const {
+        t: bp
+      } = (0, lp.D)(), {
+        clientEscMenuOptions: jp
+      } = (0, zp.m)(["clientEscMenuOptions", "showDistantNametags"]), qp = (0, Zp.useRef)(jp.antiAliasing), ip = (0, Zp.useRef)(jp.useWebGpu), [Up, rp] = (0, Zp.useState)(null), [Vp, vp] = (0, Zp.useState)(!1), [Sp, Fp] = (0, Zp.useState)((() => (0, Qg.d)(Wp.featureFlags.settings.canUseShaderPacks))), [Ap] = (0, Zp.useState)((() => zp.b.isWebGpuDefaultOff())), [yp] = (0, Zp.useState)(ug.m), [sp] = (0, Zp.useState)(Yg.h), [Jp] = (0, Zp.useState)((() => !0 === ZZ.j.getItem(Cp.mc)));
+      (0, Zp.useEffect)((() => {
+        let pp = !1;
+        return (0, Wp.hasUsableWebGpuAdapter)().then((async op => {
+          const gp = !op && await (0, gZ.d)();
+          pp || (rp(op || gp), vp(gp))
+        })), (0, Qg.j)(Wp.featureFlags.settings.canUseShaderPacks) && (0, xg.c)().then((async op => {
+          const Zp = null !== op && await async function(pp) {
+            const [{
+              isShaderPackActive: op
+            }, {
+              loadPageShaderPackCompiler: Zp
+            }] = await Promise.all([gp.e(183).then((() => gp(9314))), Promise.all([gp.e(104), gp.e(176)]).then((() => gp(9287)))]);
+            return op(pp, await Zp())
+          }(op);
+          pp || Fp(Zp)
+        })), () => {
+          pp = !0
+        }
+      }), []);
+      const Lp = (!(Sp && !Jp) || !Vp) && Up,
+        kp = (0, eg.e)(jp.useWebGpu, Lp, Sp, Ap, yp, sp),
+        Mp = (0, bo.h)("lightingOverride"),
+        np = !(0, Eg.G)(Mp);
+      let Xp = "settingsMenu:enableLighting";
+      np && (Xp = Mp ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const mp = pp => {
+          var op, gp;
+          const Zp = null !== (op = pp.antiAliasing) && void 0 !== op ? op : jp.antiAliasing,
+            Tp = null !== (gp = pp.useWebGpu) && void 0 !== gp ? gp : jp.useWebGpu,
+            zp = Zp !== qp.current || Tp !== ip.current;
+          Ip(zp ? () => Vo.m : null)
+        },
+        cp = (0, bo.h)("fogChunkDistanceOverride"),
+        Gp = (0, bo.h)("fogBlockDistanceOverride"),
+        wp = !(0, Eg.G)(cp) || !(0, Eg.G)(Gp),
+        Pp = wp ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [Hp, Yp] = (0, Pg.b)(Dp),
+        [xp, Qp] = (0, oZ.d)(Dp),
+        Ep = bp("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        hp = Math.min(null !== (op = ap("chunkHorizAddDist")) && void 0 !== op ? op : Dp[0], xp),
+        [tp] = (0, Zp.useState)((() => (0, fg.i)("chunkHorizAddDist"))),
+        [ep] = (0, Zp.useState)((() => (0, fg.i)("chunkVertAddDist"))),
+        fp = !wp && (0, fg.d)(jp, hp);
+      return (0, Rp.jsxs)("div", {
+        className: "SettingsMenuRightInner",
+        children: [(0, Rp.jsx)(Vo.i, {
+          name: bp("settingsMenu:horizontalChunkLoadDistance"),
+          min: Dp[0],
+          max: Hp,
+          selectableMax: xp,
+          cappedNote: Ep,
+          cappedNoteOnPush: !0,
+          formatLabel: (0, fg.h)(xp, tp, Dp),
+          step: 1,
+          initValue: hp,
+          onChange: pp => {
+            !0 === ap("showFog") && pp < ap("fogChunkDistance") && Bp("fogChunkDistance", pp), Bp("chunkHorizAddDist", pp, tp.toSave(pp, xp, Dp)), hg.e.Zl("updatedChunkLoadDist")
+          },
+          circleInfoText: bp("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, Rp.jsx)(Vo.i, {
+          name: bp("settingsMenu:verticalChunkLoadDistance"),
+          min: Dp[1],
+          max: Yp,
+          selectableMax: Qp,
+          cappedNote: Ep,
+          cappedNoteOnPush: !0,
+          formatLabel: (0, fg.h)(Qp, ep, Dp),
+          step: 1,
+          initValue: Math.min(null !== (Tp = ap("chunkVertAddDist")) && void 0 !== Tp ? Tp : Dp[1], Qp),
+          onChange: pp => {
+            Bp("chunkVertAddDist", pp, ep.toSave(pp, Qp, Dp)), hg.e.Zl("updatedChunkLoadDist")
+          },
+          circleInfoText: bp("settingsMenu:chunkLoadDistanceInfo"),
+          className: "VerticalChunkLoadSlider"
+        }), (0, Rp.jsx)(Vo.d, {
+          label: bp("settingsMenu:chunkFadeIn"),
+          checked: jp.chunkFadeIn,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              chunkFadeIn: pp
+            })
+          },
+          circleInfoText: bp("settingsMenu:chunkFadeInInfo")
+        }), vo.devTools.supports("chunkBorders") && (0, Rp.jsx)(Vo.d, {
+          label: bp("settingsMenu:showChunkBorders"),
+          checked: jp.showChunkBorders,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              showChunkBorders: pp
+            })
+          },
+          circleInfoText: bp("settingsMenu:showChunkBordersInfo")
+        }), (0, Rp.jsx)(Vo.d, {
+          label: bp(Xp),
+          checked: jp.enableLighting,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              enableLighting: pp
+            })
+          },
+          disabled: np
+        }), (0, Rp.jsxs)("div", {
+          className: "SettingBoxGroup",
+          children: [(0, Rp.jsx)(Vo.d, {
+            label: bp(Pp),
+            checked: jp.showFog,
+            onClick: pp => {
+              zp.b.setClientEscMenuOptions({
+                showFog: pp
+              })
+            },
+            disabled: wp,
+            className: dp()({
+              SettingBoxWarning: fp
+            })
+          }), (0, Rp.jsx)(Vo.i, {
+            name: bp("settingsMenu:fogChunkDistance"),
+            min: Dp[0],
+            max: Hg.e.maxChunkHorizAddDistance,
+            step: 1,
+            initValue: null !== (Op = jp.fogChunkDistance) && void 0 !== Op ? Op : Dp[0],
+            onChange: pp => {
+              zp.b.setClientEscMenuOptions({
+                fogChunkDistance: pp
+              }), hg.e.Zl("fogChunkDistanceChanged", pp)
+            },
+            circleInfoText: bp("settingsMenu:fogChunkDistanceInfo"),
+            disabled: wp || !1 === ap("showFog"),
+            className: dp()({
+              SettingBoxWarning: fp
+            })
+          }), fp && (0, Rp.jsx)("div", {
+            className: "SettingBox SettingsBoxWarning",
+            children: bp("settingsMenu:fogChunkDistanceInfo")
+          })]
+        }), (0, Rp.jsx)(tg.e, {}), (0, Rp.jsx)(Vo.d, {
+          label: bp("settingsMenu:disableViewBobbing"),
+          checked: jp.disableBobbing,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              disableBobbing: pp
+            })
+          },
+          circleInfoText: bp("settingsMenu:disableViewBobbingInfo")
+        }), (0, Rp.jsx)(Vo.d, {
+          label: bp("settingsMenu:antiAliasing"),
+          checked: jp.antiAliasing,
+          onClick: pp => {
+            mp({
+              antiAliasing: pp
+            }), (0, Ng.g)("antiAliasing"), zp.b.setClientEscMenuOptions({
+              antiAliasing: pp
+            })
+          },
+          circleInfoText: bp("settingsMenu:antiAliasingInfo")
+        }), (0, Rp.jsx)(Kg.e, {}), (0, Rp.jsx)(Vo.d, {
+          label: bp("settingsMenu:pixelSmoothing"),
+          checked: jp.pixelSmoothing,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              pixelSmoothing: pp
+            })
+          },
+          circleInfoText: bp("settingsMenu:pixelSmoothingInfo")
+        }), (0, Rp.jsx)(Vo.d, {
+          label: bp("settingsMenu:distantNametags"),
+          checked: (0, pZ.d)(),
+          onClick: pp => {
+            zp.b.set({
+              showDistantNametags: pp
+            })
+          },
+          circleInfoText: bp("settingsMenu:distantNametagsInfo")
+        }), (0, Rp.jsx)(Vo.d, {
+          label: bp(kp.translationKey),
+          checked: kp.checked,
+          onClick: pp => {
+            mp({
+              useWebGpu: pp
+            }), zp.b.setWebGpuSettingByToggle(pp)
+          },
+          circleInfoText: bp("settingsMenu:newWebGpuInfo"),
+          disabled: kp.disabled
+        })]
+      })
+    }
+    var zZ = gp(6611),
+      OZ = (gp(11842), gp(2573)),
+      DZ = gp(2581),
+      aZ = gp(828),
+      BZ = gp(988),
+      IZ = gp(2586),
+      lZ = gp(2595),
+      bZ = gp(11847),
+      jZ = gp(11849),
+      qZ = gp(11858),
+      CZ = gp(11863),
+      iZ = gp(11873),
+      UZ = gp(11888),
+      rZ = gp(12344);
+
+    function dZ() {
+      var pp, op, gp, Zp;
+      const Tp = (0, rZ.h)(),
+        zp = (0, rZ.b)();
+      return (0, Rp.jsx)(UZ.i, {
+        legacyRow: {
+          rowIcons: Tp,
+          pinnedIcons: {
+            rightOfCamera: null !== (pp = null === (op = zp.rightOfCamera) || void 0 === op ? void 0 : op.icon) && void 0 !== pp ? pp : null,
+            leftEnd: null !== (gp = null === (Zp = zp.leftEnd) || void 0 === Zp ? void 0 : Zp.icon) && void 0 !== gp ? gp : null
+          }
+        }
+      })
+    }
+    const VZ = [function() {
+      return (0, Rp.jsx)(UZ.e, {
+        Editor: dZ
+      })
+    }, CZ.e, qZ.e, function() {
+      return (0, Rp.jsx)(jZ.c, {})
+    }, iZ.b];
+
+    function vZ() {
+      return (0, Rp.jsx)(Rp.Fragment, {
+        children: VZ.map(((pp, op) => (0, Rp.jsx)(pp, {}, op)))
+      })
+    }
+    var SZ = gp(11960),
+      RZ = gp(6506);
+
+    function FZ() {
+      const {
+        t: pp
+      } = (0, lp.D)(), {
+        isTouchScreen: op,
+        clientEscMenuOptions: gp,
+        gameState: Tp
+      } = (0, zp.m)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), Dp = (0, bo.h)("ezBridging"), ap = (0, bo.h)("ezTowering"), Bp = "inGame" !== Tp || !0 === Dp, Ip = (0, BZ.e)(), bp = null !== Ip && ("inGame" !== Tp || !0 === ap), [, jp] = (0, Zp.useReducer)((pp => pp + 1), 0), qp = (0, bZ.e)(), [Cp, ip] = (0, Zp.useState)(RZ.d);
+      return (0, Rp.jsxs)("div", {
+        className: "SettingsMenuRightInner",
+        children: [qp && (0, Rp.jsxs)("div", {
+          className: "SettingBox SettingBoxWithButton",
+          children: [(0, Rp.jsx)("div", {
+            children: pp("controller:settingsControlsNote")
+          }), (0, Rp.jsx)(Op.Y, {
+            onClick: () => {
+              zp.b.set({
+                openSettingsCategory: "controller"
+              })
+            },
+            children: pp("controller:settingsOpenController")
+          })]
+        }), (0, Wp.isTouchscreen)() && !(0, Wp.isMobile)() ? (0, Rp.jsx)(Rp.Fragment, {
+          children: (0, Rp.jsx)(Vo.d, {
+            label: pp("settingsMenu:useTouchControls"),
+            checked: Cp,
+            onClick: pp => {
+              (0, RZ.b)(pp), ip(pp)
+            }
+          })
+        }) : null, op && (0, Rp.jsx)(vZ, {}), (op || qp) && (0, Rp.jsx)(SZ.c, {}), Bp && (0, Rp.jsx)(Vo.d, {
+          label: pp("settingsMenu:ezBridging"),
+          checked: gp.ezBridging,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              ezBridging: pp
+            })
+          },
+          circleInfoText: pp("settingsMenu:ezBridgingInfo")
+        }), bp && (0, Rp.jsx)(Vo.d, {
+          label: pp("settingsMenu:ezTowering"),
+          checked: gp.ezTowering,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              ezTowering: pp
+            })
+          },
+          circleInfoText: pp("jump" === Ip ? "ezTowering:jumpInfo" : "settingsMenu:ezToweringInfo")
+        }), (0, Rp.jsx)(Vo.d, {
+          label: pp("settingsMenu:crouchToggle"),
+          checked: gp.crouchIsToggle,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              crouchIsToggle: pp
+            })
+          },
+          circleInfoText: pp("settingsMenu:crouchToggleInfo")
+        }), (0, Rp.jsx)(Vo.d, {
+          label: pp("settingsMenu:hideUiToggle"),
+          checked: gp.hideUiIsToggle,
+          onClick: pp => {
+            zp.b.setClientEscMenuOptions({
+              hideUiIsToggle: pp
+            })
+          },
+          circleInfoText: pp("settingsMenu:hideUiToggleInfo")
+        }), "mouseOnly" !== (0, aZ.e)() && (0, Rp.jsx)(Vo.i, {
+          name: pp("settingsMenu:touchscreenSensitivity"),
+          min: 1,
+          max: 900,
+          step: 1,
+          initValue: gp.touchscreenSensitivity,
+          onChange: pp => {
+            zp.b.setClientEscMenuOptions({
+              touchscreenSensitivity: pp
+            })
+          }
+        }), !(0, Wp.isMobile)() && (0, Rp.jsx)(Vo.i, {
+          name: pp("settingsMenu:mouseSensitivity"),
+          min: 1,
+          max: 200,
+          step: 1,
+          initValue: gp.mouseSensitivity,
+          onChange: pp => {
+            zp.b.setClientEscMenuOptions({
+              mouseSensitivity: pp
+            })
+          }
+        }), !(0, Wp.isMobile)() && (0, Rp.jsxs)("div", {
+          className: "ControlsContainer",
+          children: [(0, Rp.jsx)("div", {
+            className: "SliderText",
+            children: pp("settingsMenu:keyBindings")
+          }), OZ.d.map((op => (0, Rp.jsx)(AZ, {
+            title: pp(op.name.translationKey, op.name.params),
+            defaultOpen: OZ.f.has(op.id),
+            children: op.actions.map((pp => (0, Rp.jsx)(yZ, {
+              noaAction: pp,
+              forceUpdate: jp,
+              clashesWith: op.clashesWith,
+              showPadGlyph: qp
+            }, pp)))
+          }, op.name.translationKey))), (0, Rp.jsx)(Op.T, {
+            className: "ResetBindingsButton",
+            onClick: () => {
+              (0, OZ.H)(), jp()
+            },
+            children: pp("controls:resetBindings")
+          })]
+        })]
+      })
+    }
+
+    function AZ(pp) {
+      let {
+        title: op,
+        defaultOpen: gp,
+        children: Tp
+      } = pp;
+      const [zp, Op] = (0, Zp.useState)(gp);
+      return (0, Rp.jsxs)("div", {
+        className: dp()("ControlsSection", {
+          Collapsed: !zp
+        }),
+        children: [(0, Rp.jsxs)("div", {
+          className: "ControlsSectionHeader",
+          "data-pad-focusable": !0,
+          onClick: () => {
+            Op(!zp)
+          },
+          children: [(0, Rp.jsx)("div", {
+            className: "ControlsSectionTitle",
+            children: op
+          }), (0, Rp.jsx)("div", {
+            className: "ControlsSectionChevron",
+            children: "\u25be"
+          })]
+        }), zp && (0, Rp.jsx)("div", {
+          className: "ControlsSectionRows",
+          children: Tp
+        })]
+      })
+    }
+
+    function yZ(pp) {
+      let {
+        noaAction: op,
+        forceUpdate: gp,
+        clashesWith: Tp,
+        showPadGlyph: zp
+      } = pp;
+      const {
+        t: Dp
+      } = (0, lp.D)(), ap = (0, lZ.c)(op), [Bp, Ip] = (0, Zp.useState)(!1), [bp, jp] = (0, Zp.useState)("controls:clickToEnterNewBinding"), [qp, Cp] = (0, Zp.useState)(null), [ip, Up] = (0, Zp.useState)(null), rp = (0, Zp.useRef)(null);
+      (0, Zp.useEffect)((() => {
+        Bp && rp.current && rp.current.focus()
+      }), [Bp]);
+      const Vp = OZ.x[op].filter((pp => DZ.g[pp]));
+      let vp = null;
+      const Sp = [],
+        Fp = Tp.flatMap((pp => {
+          var op, gp;
+          return null !== (op = null === (gp = OZ.d.find((op => op.id === pp))) || void 0 === gp ? void 0 : gp.actions) && void 0 !== op ? op : []
+        }));
+      for (const Zp of Fp) {
+        if (Zp === op) continue;
+        const pp = OZ.x[Zp];
+        for (const op of pp) Vp.includes(op) && Sp.push(Dp(OZ.A[Zp].translationKey, OZ.A[Zp].params))
+      }
+      Sp.length > 0 && (vp = Dp("controls:sharedBindingsWarning") + " ", vp += Sp.join(", "));
+      const Ap = () => {
+          Ip(!1), Cp(null), jp("controls:clickToEnterNewBinding"), Up(null)
+        },
+        yp = () => "BindingInput_" + op;
+      return (0, Rp.jsxs)(fo.b, {
+        level: 3,
+        surface: "panel",
+        className: dp()("ControlRow", {
+          WarningBorder: null !== vp
+        }),
+        children: [(0, Rp.jsxs)("div", {
+          className: "ControlRowInner",
+          children: [(0, Rp.jsxs)("div", {
+            className: "ControlName",
+            children: [Dp(OZ.A[op].translationKey, OZ.A[op].params), zp && ap && (0, Rp.jsx)(IZ.b, {
+              glyph: ap,
+              className: "ControlPadGlyph"
+            })]
+          }), (0, Rp.jsxs)("div", {
+            className: "ControlBindingsContainer",
+            children: [(0, Rp.jsxs)("div", {
+              className: "ControlBindingsList",
+              children: [Vp.map((pp => (0, Rp.jsxs)("div", {
+                className: "ControlBinding",
+                children: [(0, Rp.jsx)("div", {
+                  children: (0, OZ.k)(pp)
+                }), (0, Rp.jsx)("div", {
+                  className: "ControlBindingRemoveIcon",
+                  "data-pad-focusable": !0,
+                  onClick: () => {
+                    const Zp = (0, OZ.D)(op, pp);
+                    Zp.isError() ? Up(Zp.asError().message) : Up(null), gp()
+                  },
+                  children: "\xd7"
+                })]
+              }, pp))), !Bp && (0, Rp.jsx)("div", {
+                className: "ControlBinding ControlBindingAdd",
+                onClick: () => {
+                  Ip(!0), Up(null)
+                },
+                children: (0, Rp.jsx)("div", {
+                  className: "ControlBindingAddIcon",
+                  children: "+"
+                })
+              })]
+            }), Bp && (0, Rp.jsxs)("div", {
+              className: "ControlBindingAddInput",
+              children: [(0, Rp.jsxs)("div", {
+                className: "InputContainer",
+                children: [(0, Rp.jsx)("div", {
+                  className: "InputOverlay",
+                  children: qp ? (0, OZ.k)(qp) : (0, Rp.jsx)("div", {
+                    className: "InputOverlayPlaceholder",
+                    children: Dp(bp)
+                  })
+                }), (0, Rp.jsx)("input", {
+                  ref: rp,
+                  id: yp(),
+                  "data-pad-no-osk": !0,
+                  defaultValue: "",
+                  onKeyDown: pp => {
+                    if ("Escape" === pp.code) return Ap(), pp.preventDefault(), void pp.stopPropagation();
+                    const op = pp.code;
+                    DZ.c.includes(op) ? (Up(null), Cp(op)) : (Up("controls:keyIsReserved"), Cp(null)), pp.preventDefault(), pp.stopPropagation()
+                  },
+                  onMouseDown: pp => {
+                    const op = "Mouse" + (pp.button + 1);
+                    document.activeElement && document.activeElement.id === yp() ? DZ.c.includes(op) ? (Up(null), Cp(op)) : (Up("controls:keyIsReserved"), Cp(null)) : jp("controls:enterNewBinding"), pp.stopPropagation()
+                  },
+                  onBlur: () => {
+                    jp("controls:clickToEnterNewBinding")
+                  }
+                })]
+              }), (0, Rp.jsx)(Op.d, {
+                onPointerDown: pp => {
+                  pp.preventDefault()
+                },
+                onClick: () => {
+                  (0, OZ.c)(op, qp), gp(), Ap()
+                },
+                className: "ControlBindingAddButton",
+                disabled: null === qp,
+                children: Dp("general:add")
+              }), (0, Rp.jsx)("div", {
+                className: "ControlBindingAddCancel",
+                onClick: () => {
+                  Ap()
+                },
+                children: "\xd7"
+              })]
+            }), ip && (0, Rp.jsx)("div", {
+              className: "ControlBindingError",
+              children: Dp(ip)
+            })]
+          })]
+        }), vp && (0, Rp.jsx)("div", {
+          className: "ControlRowWarning",
+          children: vp
+        })]
+      })
+    }
+    gp(38071);
+    var sZ = gp(38078),
+      JZ = gp(38084),
+      LZ = gp(38096),
+      kZ = gp(38108),
+      MZ = gp(38121),
+      nZ = gp(38127),
+      XZ = gp(38140);
+    let mZ = "sky";
+
+    function WZ(pp) {
+      let {
+        showing: op
+      } = pp;
+      const {
+        t: gp
+      } = (0, lp.D)(), {
+        isTouchScreen: Tp,
+        gameState: Dp,
+        clientEscMenuOptions: ap
+      } = (0, zp.m)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), Bp = (0, XZ.h)(), [Ip, bp] = (0, Zp.useState)(mZ), jp = pp => {
+        mZ = pp, bp(pp)
+      }, [qp, Cp] = (0, Zp.useState)(!1);
+      return (0, Zp.useEffect)((() => {
+        op || Cp(!1)
+      }), [op]), (0, Rp.jsxs)("div", {
+        className: "SettingsMenuRightInner CrosshairCategory",
+        children: [(0, Rp.jsx)("div", {
+          className: "CrosshairPreviewSticky",
+          children: (0, Rp.jsx)(MZ.d, {
+            className: "CrosshairPreviewStage",
+            settings: Bp,
+            touch: Tp,
+            backdrop: Ip,
+            label: gp("crosshairSettings:preview"),
+            children: (0, Rp.jsxs)("div", {
+              className: "CrosshairPreviewBar CrosshairStageControls",
+              children: [(0, Rp.jsx)(kZ.c, {
+                backdrop: Ip,
+                onChange: jp
+              }), (0, Rp.jsxs)(Op.Y, {
+                className: "CrosshairFullScreenButton",
+                onClick: () => {
+                  Cp(!0)
+                },
+                children: [(0, Rp.jsx)(Vp.e, {
+                  name: "expand"
+                }), " ", gp("crosshairSettings:fullScreen")]
+              })]
+            })
+          })
+        }), (0, Rp.jsx)("div", {
+          className: "SettingBox",
+          children: (0, Rp.jsx)(kZ.f, {
+            settings: Bp,
+            touch: Tp,
+            backdrop: Ip,
+            onChange: XZ.c
+          })
+        }), (0, Rp.jsx)(nZ.e, {
+          settings: Bp,
+          onChange: XZ.c
+        }), Tp && (0, Rp.jsx)(jZ.c, {
+          note: (0, sZ.g)(Tp, ap.touchActionButtons) ? gp("crosshairSettings:touchNote") : void 0
+        }), (0, Rp.jsx)(JZ.d, {
+          settings: Bp,
+          onChange: XZ.c
+        }), qp && (0, Rp.jsx)(LZ.b, {
+          settings: Bp,
+          touch: Tp,
+          backdrop: Ip,
+          onBackdrop: jp,
+          inGame: "inGame" === Dp,
+          onChange: XZ.c,
+          onClose: () => {
+            Cp(!1)
+          }
+        })]
+      })
+    }
+    var cZ = gp(1903),
+      GZ = gp(7625),
+      wZ = gp(38147),
+      PZ = gp(1946),
+      HZ = gp(2550);
+    const uZ = {
+      account: {
+        icon: "fa-solid fa-user",
+        displayName: "homePage:account"
+      },
+      general: {
+        icon: "fa-solid fa-gear",
+        displayName: "settingsMenu:general"
+      },
+      audio: {
+        icon: "fa-solid fa-volume",
+        displayName: "settingsMenu:audio"
+      },
+      notifications: {
+        icon: "fa-solid fa-bell",
+        displayName: "notificationSettings:notifications"
+      },
+      graphics: {
+        icon: "fa-solid fa-cube",
+        displayName: "settingsMenu:graphics"
+      },
+      controls: {
+        icon: gp(4970).e,
+        displayName: "settingsMenu:controls"
+      },
+      crosshair: {
+        icon: "fa-solid fa-crosshairs",
+        displayName: "crosshairSettings:tab"
+      },
+      controller: {
+        icon: "fa-solid fa-gamepad",
+        displayName: "gamepadSettings:tab"
+      },
+      texturePack: {
+        icon: "fa-solid fa-folder-image",
+        displayName: "settingsMenu:texturePack"
+      },
+      jb: {
+        icon: "fa-solid fa-sparkle",
+        displayName: "settingsMenu:shaderPack"
+      },
+      updateLog: {
+        icon: "fa-solid fa-clock-rotate-left",
+        displayName: "homePage:updateLog"
+      },
+      information: {
+        icon: "fa-solid fa-circle-info",
+        displayName: "homePage:info"
+      },
+      alternativeDomains: {
+        icon: "fa-solid fa-globe",
+        displayName: "settingsMenu:unblockedDomains"
+      },
+      replayViewer: {
+        icon: "fa-solid fa-video",
+        displayName: "Replay Mode"
+      },
+      developerTools: {
+        icon: "fa-solid fa-terminal",
+        displayName: "Developer Tools"
+      },
+      feedback: {
+        icon: "fa-solid fa-bug",
+        displayName: "feedback:entry"
+      }
+    };
+
+    function YZ() {
+      return Promise.all([gp.e(104), gp.e(176), gp.e(175), gp.e(171), gp.e(346)]).then((() => gp(44598))).then((pp => ({
+        default: pp.LegacyShaderPackCategory
+      })), (pp => (console.error("Failed to load the shader pack settings", pp), {
+        default: xZ
+      })))
+    }
+
+    function xZ() {
+      const {
+        t: pp
+      } = (0, lp.D)();
+      return (0, Rp.jsx)("div", {
+        className: "SettingsMenuRightInner",
+        children: pp("shaderPack:tabLoadFailed")
+      })
+    }
+    var QZ = gp(923);
+    const EZ = /party\s*voice/i;
+    let hZ = !1;
+
+    function tZ(pp) {
+      return Object.keys(pp).some((pp => pp.startsWith("__reactFiber$")))
+    }
+    const eZ = ".LegacyMenuSideBarBody, .MenuSideBarSection";
+
+    function fZ(pp) {
+      var op;
+      return (null !== (op = pp.textContent) && void 0 !== op ? op : "").replace(/\s+/g, " ").trim()
+    }
+
+    function KZ(pp) {
+      for (const op of function(pp) {
+          const op = new Set;
+          for (const gp of pp.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) op.add(gp);
+          for (const gp of [pp, ...pp.querySelectorAll(eZ)])
+            for (const pp of gp.children) op.add(pp);
+          return [...op]
+        }(pp))
+        if (!tZ(op) || !op.matches(eZ) && EZ.test(fZ(op))) return op;
+      return null
+    }
+
+    function NZ(pp) {
+      return pp.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    }
+    const pT = new Set(["STYLE", "SCRIPT", "TITLE"]);
+
+    function oT(pp) {
+      const op = document.createTreeWalker(pp, NodeFilter.SHOW_TEXT, {
+        acceptNode: pp => {
+          var op, gp;
+          return pT.has(null !== (op = null === (gp = pp.parentElement) || void 0 === gp ? void 0 : gp.tagName.toUpperCase()) && void 0 !== op ? op : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+        }
+      });
+      for (let zp = op.nextNode(); null !== zp; zp = op.nextNode()) {
+        var gp;
+        const pp = (null !== (gp = zp.textContent) && void 0 !== gp ? gp : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== pp) {
+          var Zp, Tp;
+          return (null !== (Zp = null === (Tp = pp.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === Tp ? void 0 : Tp[0]) && void 0 !== Zp ? Zp : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+        }
+      }
+      return ""
+    }
+
+    function gT(pp, op) {
+      const gp = NZ(op).slice(0, 40) || "blank";
+      return `${(NZ(pp.toLowerCase())||"none").slice(0,Math.max(23,QZ.ob-1-gp.length))}:${gp}`.slice(0, QZ.ob)
+    }
+    var ZT = gp(37829),
+      TT = (gp(38161), gp(37822)),
+      zT = gp(2167),
+      OT = gp(4904),
+      DT = gp(38166),
+      aT = gp(38172),
+      BT = gp(38176),
+      IT = gp(38185);
+
+    function lT(pp, op, gp) {
+      return pp.attachmentsRefused && op > 0 ? "feedback:sentWithoutAttachments" : pp.attachmentsFailed > 0 ? "feedback:sentAttachmentFailed" : aT.w[gp]
+    }
+
+    function bT(pp) {
+      let {
+        shown: op,
+        onSent: gp
+      } = pp;
+      const {
+        t: Tp
+      } = (0, lp.D)(), {
+        gameState: Dp
+      } = (0, zp.m)(["gameState"]), ap = (0, TT.l)(), [Bp] = (0, Zp.useState)(DT.l), {
+        opened: Ip
+      } = Bp, [bp, jp] = (0, Zp.useState)(Ip.kind), [qp, Cp] = (0, Zp.useState)(Ip.categories), [ip, Up] = (0, Zp.useState)(Ip.severities), [rp, dp] = (0, Zp.useState)(Ip.text), [Vp, vp] = (0, Zp.useState)(Ip.game), [Sp, Fp] = (0, Zp.useState)([]), [Ap, yp] = (0, Zp.useState)(!1), [sp, Jp] = (0, Zp.useState)(null), [Lp, kp] = (0, Zp.useState)(0), Mp = (0, Zp.useRef)(!0), np = (0, Zp.useRef)(op);
+      np.current = op;
+      const Xp = (0, Zp.useRef)(!1),
+        mp = (0, Zp.useRef)(Ip);
+      mp.current = {
+        kind: bp,
+        categories: qp,
+        severities: ip,
+        text: rp,
+        game: Vp
+      }, (0, Zp.useEffect)((() => () => {
+        Mp.current = !1, Xp.current || (0, DT.p)(mp.current, Bp)
+      }), [Bp]);
+      const Wp = "bug" === bp,
+        cp = qp[bp],
+        Gp = ip[bp],
+        wp = rp.trim(),
+        Pp = wp.length >= ap.minTextLength,
+        Hp = null !== cp && Pp && !Ap,
+        Yp = "inGame" !== Dp,
+        xp = (0, BT.d)(),
+        Qp = (0, aT.s)(ap),
+        Ep = async () => {
+          if (null === cp || !Hp) return;
+          yp(!0), Jp(null);
+          const pp = Vp.trim(),
+            op = {
+              kind: bp,
+              category: cp,
+              ...null === Gp ? {} : {
+                severity: Gp
+              },
+              text: wp,
+              files: Sp,
+              ...Yp && "" !== pp ? {
+                game: pp
+              } : {}
+            },
+            Zp = mp.current;
+          let Tp;
+          Xp.current = !0, (0, DT.s)(Zp, Bp.owner);
+          try {
+            Tp = await (0, TT.q)(op)
+          } catch (Op) {
+            console.warn("The feedback form's report threw", Op), Tp = {
+              ok: !1,
+              reason: "failed"
+            }
+          }
+          if (!0 === Tp.ok) return (0, DT.e)(Zp), zT.i.showMessage({
+            translationKey: lT(Tp, Sp.length, bp)
+          }), void gp();
+          if (!Mp.current || !np.current) {
+            const pp = "disabled" === Tp.reason ? "feedback:disabled" : (0, DT.h)(Zp) ? "feedback:failedKept" : "feedback:failed";
+            zT.i.showMessage({
+              translationKey: pp
+            })
+          }
+          if (!Mp.current) return;
+          const zp = function(pp, op) {
+            switch (pp.reason) {
+              case "rateLimited":
+                return "feedback:rateLimited";
+              case "disabled":
+                return "feedback:disabled";
+              case "refused":
+                return (0, aT.u)(pp.refusal, op);
+              default:
+                return "feedback:failed"
+            }
+          }(Tp, ap);
+          Xp.current = !1, yp(!1), Jp(zp)
+        }, hp = Wp ? TT.f.map((pp => ({
+          value: pp,
+          label: Tp(aT.f[pp])
+        }))) : TT.i.map((pp => ({
+          value: pp,
+          label: Tp(aT.k[pp])
+        })));
+      return (0, Rp.jsxs)("div", {
+        className: "PlayerFeedbackForm",
+        children: [(0, Rp.jsx)("fieldset", {
+          className: "PlayerFeedbackFieldset",
+          disabled: Ap,
+          children: (0, Rp.jsxs)("div", {
+            className: "PlayerFeedbackFields",
+            children: [(0, Rp.jsx)("div", {
+              className: "PlayerFeedbackRow",
+              children: (0, Rp.jsx)(OT.d, {
+                className: "PlayerFeedbackKind",
+                ariaLabel: Tp("feedback:title"),
+                options: TT.j.map((pp => ({
+                  value: pp,
+                  label: Tp(aT.o[pp])
+                }))),
+                value: bp,
+                onChange: jp
+              })
+            }), (0, Rp.jsxs)("div", {
+              className: "PlayerFeedbackRow",
+              children: [(0, Rp.jsx)("div", {
+                className: "PlayerFeedbackLabel",
+                children: Tp("feedback:type")
+              }), (0, Rp.jsx)(Sg.d, {
+                options: hp,
+                value: null !== cp && void 0 !== cp ? cp : "",
+                placeholder: Tp("feedback:chooseType"),
+                disabled: Ap,
+                revealOnOpen: !0,
+                keyboard: !0,
+                onChange: pp => {
+                  if (Wp && "social" === pp.value) return kp(Lp + 1), void(0, IT.e)(Dp);
+                  Cp(Wp ? {
+                    ...qp,
+                    bug: pp.value
+                  } : {
+                    ...qp,
+                    feedback: pp.value
+                  })
+                }
+              }, `${bp}-${Lp}`)]
+            }), (0, Rp.jsxs)("div", {
+              className: "PlayerFeedbackRow",
+              children: [(0, Rp.jsx)("div", {
+                className: "PlayerFeedbackLabel",
+                children: Tp(aT.B[bp])
+              }), (0, Rp.jsx)(OT.d, {
+                className: "PlayerFeedbackSeverity",
+                ariaLabel: Tp(aT.B[bp]),
+                options: TT.n.map((pp => ({
+                  value: pp,
+                  label: Tp(aT.y[bp][pp])
+                }))),
+                value: Gp,
+                onChange: pp => {
+                  Up({
+                    ...ip,
+                    [bp]: pp
+                  })
+                }
+              })]
+            }), Yp && (0, Rp.jsxs)("div", {
+              className: "PlayerFeedbackRow",
+              children: [(0, Rp.jsx)("div", {
+                className: "PlayerFeedbackLabel",
+                children: Tp("general:game")
+              }), (0, Rp.jsx)(Uo.b, {
+                className: "PlayerFeedbackGame",
+                maxLength: 40,
+                defaultValue: Ip.game,
+                placeholderText: Tp("feedback:gamePlaceholder"),
+                ariaLabel: Tp("feedback:gamePlaceholder"),
+                onValueChange: vp
+              })]
+            }), (0, Rp.jsx)(Uo.b, {
+              className: "PlayerFeedbackText",
+              useTextarea: !0,
+              maxLength: ap.maxTextLength,
+              defaultValue: Ip.text,
+              placeholderText: Tp(aT.i[bp]),
+              ariaLabel: Tp(aT.i[bp]),
+              onValueChange: dp
+            }), (0, Rp.jsxs)("div", {
+              className: "PlayerFeedbackUnderText",
+              children: [(0, Rp.jsxs)("div", {
+                className: "PlayerFeedbackHint",
+                children: [!Pp && Tp("feedback:tooShort", Qp), Pp && null === cp && Tp("feedback:chooseTypeToSend")]
+              }), (0, Rp.jsx)("div", {
+                className: "PlayerFeedbackCount",
+                children: `${rp.length} / ${ap.maxTextLength}`
+              })]
+            }), xp && (0, Rp.jsx)(BT.c, {
+              files: Sp,
+              onChange: Fp,
+              limits: ap,
+              disabled: Ap
+            }), Wp && (0, Rp.jsx)("div", {
+              className: "PlayerFeedbackHint",
+              children: Tp("feedback:playerReportNote")
+            })]
+          })
+        }), null !== sp && (0, Rp.jsx)("div", {
+          className: "PlayerFeedbackError",
+          role: "alert",
+          children: Tp(sp, Qp)
+        }), (0, Rp.jsx)("div", {
+          className: "PlayerFeedbackActions",
+          children: (0, Rp.jsx)(Op.d, {
+            className: "PlayerFeedbackSend",
+            onClick: () => {
+              Ep()
+            },
+            disabled: !Hp,
+            loading: Ap,
+            children: Tp("feedback:send")
+          })
+        })]
+      })
+    }
+
+    function jT(pp) {
+      let {
+        showing: op
+      } = pp;
+      const [gp, Tp] = (0, Zp.useState)(0);
+      return (0, Zp.useEffect)((() => {
+        op && (0, ZT.b)()
+      }), [op]), (0, Rp.jsx)("div", {
+        className: "SettingsMenuRightInner",
+        children: (0, Rp.jsx)(bT, {
+          shown: op,
+          onSent: () => {
+            Tp((pp => pp + 1))
+          }
+        }, gp)
+      })
+    }
+    var qT = gp(37813);
+    const CT = (0, Zp.lazy)((() => gp.e(339).then((() => gp(43445))).then((pp => ({
+        default: pp.BloxdInformation
+      }))))),
+      iT = (0, Zp.lazy)(YZ);
+
+    function UT(pp) {
+      return pp ? "general" : "account"
+    }
+    const rT = new Map,
+      dT = (0, Zp.memo)((function(pp) {
+        let {
+          show: op,
+          setBeforeResumeCallback: gp
+        } = pp;
+        (0, jo.c)();
+        const {
+          gameState: Tp,
+          openSettingsCategory: Dp
+        } = (0, zp.m)(["gameState", "openSettingsCategory"]), {
+          userContext: ap
+        } = (0, cp.d)(), {
+          t: Bp
+        } = (0, lp.D)(), Ip = (0, Bo.d)(), jp = (0, qT.e)(), qp = (0, bo.h)("minChunkAddDist"), ip = "inGame" === Tp, [Up, rp] = (0, Zp.useState)(UT(ip)), [dp, vp] = (0, Zp.useState)(null), [Sp, Fp] = (0, Zp.useState)([]), Ap = (0, Zp.useRef)(function() {
+          const pp = new Date,
+            op = 6 * (pp.getMonth() + pp.getDate()) % Cp.E.length;
+          return [...Cp.E, ...Cp.E].slice(op, op + 6)
+        }()), yp = (0, Zp.useRef)(null), sp = (0, Zp.useRef)(null), Jp = (0, PZ.h)(cZ.j, (0, cZ.c)()), Lp = Object.keys(uZ).filter((pp => {
+          switch (pp) {
+            case "replayViewer":
+              return ip;
+            case "developerTools":
+              return (0, Io.f)(ap);
+            case "texturePack":
+              return Wp.featureFlags.settings.canChangeTexturePack;
+            case "jb":
+              return Wp.featureFlags.settings.canUseShaderPacks;
+            case "notifications":
+              return Wp.featureFlags.useSocialFeatures || null !== ap.dailyDrop;
+            case "alternativeDomains":
+              return "crazygames" !== bp.siteUsed;
+            case "controller":
+              return Wp.featureFlags.useControllerSupport && (Jp || "controller" === Up);
+            case "feedback":
+              return jp;
+            default:
+              return !0
+          }
+        }));
+        (0, PZ.f)("toggleFullCoordinateOverlay", (() => {
+          const pp = (0, fg.g)("showCoordinates") && (0, fg.g)("showChunkCoordinates") && (0, fg.g)("showFPS");
+          (0, fg.j)("showCoordinates", !pp), (0, fg.j)("showChunkCoordinates", !pp), (0, fg.j)("showFPS", !pp), Ip()
+        })), (0, PZ.f)("updatedChunkLoadDist", (() => {
+          Ip()
+        })), (0, Zp.useEffect)((() => {
+          if (vp(null), null === zp.b.get("openSettingsCategory")) {
+            const pp = (0, kp.j)() ? rT.get(ip) : void 0;
+            rp(pp && Lp.includes(pp) ? pp : UT(ip))
+          }
+        }), [op]), (0, Zp.useEffect)((() => {
+          if (op && sp.current) return function(pp) {
+            if (hZ) return () => {};
+            let op = null,
+              gp = null;
+            const Zp = () => {
+                var pp;
+                null !== gp && (clearTimeout(gp), gp = null), null === (pp = op) || void 0 === pp || pp.disconnect(), op = null
+              },
+              Tp = () => {
+                const op = KZ(pp);
+                null !== op && (hZ = !0, Zp(), (0, Ep.reportAnalyticsClick)({
+                  id: "settings.unknown_tab_seen",
+                  value: gT(window.location.hostname, oT(op))
+                }))
+              };
+            return gp = setTimeout((() => {
+              gp = null, Tp(), hZ || (op = new MutationObserver(Tp), op.observe(pp, {
+                childList: !0,
+                subtree: !0
+              }))
+            }), 2e3), Zp
+          }(sp.current)
+        }), [op]), (0, Zp.useEffect)((() => {
+          null !== Dp && (rp(Dp), rT.set(ip, Dp), zp.b.set({
+            openSettingsCategory: null
+          }))
+        }), [Dp, ip]), (0, Zp.useLayoutEffect)((() => {
+          yp.current && (yp.current.scrollTop = 0)
+        }), [Up, op]), (0, Zp.useEffect)((() => {
+          "updateLog" === Up && (0, io.e)().then(Fp)
+        }), [Up]), (0, Zp.useEffect)((() => {
+          if ((0, Eg.G)(qp)) return;
+          const [pp, op] = (0, zZ.f)(), [gp, Zp] = (0, Pg.b)(qp), Tp = (0, HZ.c)(qp[0], pp, gp), zp = (0, HZ.c)(qp[1], op, Zp);
+          qo.gameBridge.send("setChunkAddDistance", {
+            horizontal: Tp,
+            vertical: zp
+          })
+        }), [qp]);
+        const Mp = (0, Zp.useCallback)((async () => {
+          dp && (await dp(), vp(null))
+        }), [dp]);
+
+        function np() {
+          To.b.close()
+        }
+        return (0, Zp.useEffect)((() => {
+          gp((() => Mp))
+        }), [Mp, gp]), (0, Rp.jsxs)("div", {
+          className: "LegacySettingsMenu Menu",
+          style: op ? {} : {
+            display: "none"
+          },
+          children: [(0, Rp.jsx)(ao, {
+            columnRef: sp,
+            shown: op,
+            items: Lp.map((pp => {
+              const op = uZ[pp].icon;
+              return {
+                id: pp,
+                faIcon: "string" === typeof op ? op : void 0,
+                iconElement: "string" === typeof op ? void 0 : (0, Rp.jsx)(op, {}),
+                title: Bp(uZ[pp].displayName),
+                redDot: !1
+              }
+            })),
+            selectedItemId: Up,
+            onClick: pp => {
+              !async function(pp) {
+                await Mp(), rp(pp), rT.set(ip, pp)
+              }(pp)
+            }
+          }), (0, Rp.jsxs)("div", {
+            ref: yp,
+            className: "MenuBody SettingsMenuRight",
+            children: ["account" === Up && (0, Rp.jsx)(dg, {
+              showing: op,
+              inGame: ip
+            }), "general" === Up && (0, Rp.jsx)(Jg, {
+              inGame: ip
+            }), "audio" === Up && (0, Rp.jsx)(Lg, {}), "notifications" === Up && (0, Rp.jsx)(wg, {}), "graphics" === Up && (0, Rp.jsx)(TZ, {
+              minChunkAddDist: null !== qp && void 0 !== qp ? qp : [2, 2],
+              getValue: fg.g,
+              onChange: fg.j,
+              setApplySettingsCallback: vp
+            }), "controls" === Up && (0, Rp.jsx)(FZ, {}), "crosshair" === Up && (0, Rp.jsx)(WZ, {
+              showing: op
+            }), "controller" === Up && Wp.featureFlags.useControllerSupport && (0, Rp.jsx)(bZ.b, {}), Wp.featureFlags.settings.canChangeTexturePack && "texturePack" === Up && (0, Rp.jsx)(GZ.c, {}), Wp.featureFlags.settings.canUseShaderPacks && "jb" === Up && (0, Rp.jsx)(Zp.Suspense, {
+              fallback: null,
+              children: (0, Rp.jsx)(iT, {
+                setApplySettingsCallback: vp
+              })
+            }), "updateLog" === Up && (0, Rp.jsx)("div", {
+              className: "SettingsMenuRightInner",
+              children: (0, Rp.jsx)("div", {
+                className: "UpdateLogsContainer",
+                children: Sp.map(((pp, op) => (0, Rp.jsx)(Co.c, {
+                  updateLog: pp,
+                  index: op,
+                  close: np
+                }, op)))
+              })
+            }), "information" === Up && (0, Rp.jsx)("div", {
+              className: "SettingsMenuRightInner",
+              children: (0, Rp.jsx)(Zp.Suspense, {
+                fallback: null,
+                children: (0, Rp.jsx)(CT, {})
+              })
+            }), "alternativeDomains" === Up && (0, Rp.jsxs)("div", {
+              className: "SettingsMenuRightInner",
+              children: [(0, Rp.jsx)("div", {
+                className: "AlternativeDomainsTitle",
+                children: Bp("settingsMenu:unblockedDomainsDescription")
+              }), (0, Rp.jsx)("div", {
+                className: "AlternativeDomainsList",
+                children: Ap.current.map((pp => (0, Rp.jsxs)(Op.d, {
+                  onClick: () => {
+                    window.open(`https://${pp}`)
+                  },
+                  children: [(0, Rp.jsx)(Vp.e, {
+                    name: "arrow-up-right-from-square"
+                  }), " ", pp]
+                }, pp)))
+              })]
+            }), "replayViewer" === Up && (0, Rp.jsx)(wZ.b, {}), "developerTools" === Up && (0, Rp.jsx)("div", {
+              className: "SettingsMenuRightInner",
+              children: (0, Rp.jsx)(Ro, {
+                setApplySettingsCallback: vp
+              })
+            }), "feedback" === Up && (0, Rp.jsx)(jT, {
+              showing: op
+            }), null !== dp && (0, Rp.jsx)("div", {
+              className: "SettingsMenuRightFooter",
+              children: (0, Rp.jsx)(Op.d, {
+                className: "SettingsMenuRightFooterButton",
+                onClick: Mp,
+                children: Bp("general:apply")
+              })
+            })]
+          })]
+        })
+      }));
+    var VT = gp(4768),
+      vT = gp(3254);
+    const ST = (0, Zp.lazy)((() => (0, VT.b)((pp => pp.loadCharacterCustomisationUI()), (pp => pp.CharacterCustomisationUI))));
+
+    function RT(pp) {
+      var op, gp, Tp;
+      let {
+        show: zp
+      } = pp;
+      const {
+        userContext: Op
+      } = (0, cp.d)(), Dp = (0, Xp.usePurchasesAllowed)(), ap = (0, Zp.useRef)(null);
+      var Bp, Ip;
+      Op !== Ao.NULL_USER_CONTEXT && (null === (op = ap.current) || void 0 === op ? void 0 : op.whamm) !== Op.whamm && (ap.current = {
+        whamm: Op.whamm,
+        mountKey: (null !== (Bp = null === (Ip = ap.current) || void 0 === Ip ? void 0 : Ip.mountKey) && void 0 !== Bp ? Bp : -1) + 1
+      });
+      const [lp, bp] = (0, Zp.useState)("characters"), [jp, qp] = (0, Zp.useState)({
+        tab: "characters",
+        seq: 0
+      }), ip = pp => {
+        qp((op => ({
+          tab: pp,
+          seq: op.seq + 1
+        })))
+      };
+      (0, PZ.f)("openCustomisationTab", ip);
+      const Up = null !== (0, Zo.g)(),
+        rp = Op.getOwnedCosmeticPacks(),
+        dp = Cp.Pb.filter((pp => "pet" === pp || "aura" === pp || "hands" === pp || "walk" === pp ? Up || (0, vT.t)(pp).some((op => op !== `${pp}_none` && (0, vT.K)(pp, op, rp))) : "cape" !== pp && "nameColour" !== pp || ((0, Go.e)(Op.getPlayerRanks()) || Dp || "cape" === pp && (0, vT.t)(pp).some((op => !(0, vT.z)(pp, op) && (0, vT.K)(pp, op, rp)))))).join(),
+        Vp = (0, Zp.useMemo)((() => dp.split(",")), [dp]);
+      if (!zp) return null;
+      const vp = Vp.map((pp => ({
+        id: pp,
+        faIcon: Cp.L[pp],
+        title: Cp.M[pp],
+        redDot: !1
+      })));
+      return (0, Rp.jsxs)("div", {
+        className: "Menu LegacyCharCustomisation",
+        children: [(0, Rp.jsx)(ao, {
+          items: vp,
+          selectedItemId: lp,
+          onClick: pp => {
+            ip(pp)
+          }
+        }), (0, Rp.jsx)("div", {
+          className: "MenuBody",
+          children: (0, Rp.jsx)(Zp.Suspense, {
+            fallback: (0, Rp.jsx)("div", {
+              className: "CharacterCustomisationLoading",
+              children: (0, Rp.jsx)(ro.d, {})
+            }),
+            children: (0, Rp.jsx)(ST, {
+              sections: Vp,
+              jump: jp,
+              onSectionShown: bp
+            }, null !== (gp = null === (Tp = ap.current) || void 0 === Tp ? void 0 : Tp.mountKey) && void 0 !== gp ? gp : 0)
+          })
+        })]
+      })
+    }
+    var FT = gp(38307),
+      AT = gp(4253);
+    const yT = (0, Zp.lazy)((() => Promise.resolve().then((() => gp(6892))).then((pp => pp.inGameUiLoaded().then((() => gp.e(141).then((() => gp(44602))).then((pp => ({
+        default: pp.LegacyLobbyLeaderboard
+      }))))))))),
+      sT = (0, Zp.lazy)((() => Promise.all([gp.e(312), gp.e(342), gp.e(347)]).then((() => gp(44611))).then((pp => ({
+        default: pp.LegacyLobbyManageView
+      })))));
+
+    function JT(pp) {
+      let {
+        show: op
+      } = pp;
+      return op ? (0, Rp.jsx)(LT, {}) : null
+    }
+
+    function LT() {
+      const pp = (0, AT.e)();
+      return (0, Rp.jsxs)(Rp.Fragment, {
+        children: [(0, Rp.jsx)(FT.d, {}), (0, Rp.jsxs)(Zp.Suspense, {
+          fallback: (0, Rp.jsx)("div", {
+            className: "CharacterCustomisationLoading",
+            children: (0, Rp.jsx)(ro.d, {})
+          }),
+          children: [pp && (0, Rp.jsx)(sT, {
+            leaderboard: (0, Rp.jsx)(yT, {})
+          }), !pp && (0, Rp.jsx)(yT, {})]
+        })]
+      })
+    }
+    gp(4572), gp(38338);
+    var kT = gp(2067),
+      MT = gp(4157),
+      nT = gp(4596),
+      XT = gp(4613),
+      mT = gp(4544),
+      WT = gp(1958),
+      cT = gp(4728),
+      GT = gp(4604),
+      wT = gp(4910),
+      PT = gp(3279),
+      HT = gp(5099),
+      uT = gp(3273),
+      YT = gp(38342),
+      xT = gp(3176),
+      QT = gp(5085),
+      ET = gp(5112),
+      hT = gp(5056),
+      tT = gp(38345),
+      eT = gp(38407),
+      fT = gp(4747),
+      KT = gp(38412),
+      NT = gp(4515),
+      pz = gp(38423),
+      oz = gp(38447);
+    const gz = {
+        kind: "board"
+      },
+      Zz = {
+        display: "none"
+      };
+    let Tz = !1;
+    (0, sp.q)(XT.prefetchBillingOfferings);
+    const zz = (0, Zp.memo)((function(pp) {
+      var op;
+      let {
+        show: gp
+      } = pp;
+      const {
+        t: Tp
+      } = (0, lp.D)(), {
+        userContext: Op
+      } = (0, cp.d)(), Dp = (0, Xp.usePurchasesAllowed)(), ap = Op !== Ao.NULL_USER_CONTEXT, Bp = (0, HT.m)(Op, gp), [Ip, bp] = (0, jo.c)(), {
+        page: jp,
+        urlMode: qp,
+        goTo: Cp
+      } = (0, uT.h)(), ip = function(pp) {
+        return "superRank" === pp.kind ? "superRank" : "pack" === pp.kind ? pp.pack : null
+      }(jp), {
+        gameState: Up
+      } = (0, zp.m)(["gameState"]), rp = null !== (0, zo.t)((0, To.h)()), Vp = "landingPage" === Up;
+      (0, YT.d)(gp && rp && Vp, "pack" === jp.kind), (0, Qo.f)(gp), (0, Zp.useEffect)((() => {
+        rp && (0, XT.prefetchBillingOfferings)()
+      }), [rp]), (0, Zp.useEffect)((() => {
+        rp && !gp && Vp && (0, xT.y)()
+      }), [rp, gp, Vp]);
+      const [vp, Sp] = (0, Zp.useState)(0), [Fp, Ap] = (0, Zp.useState)(null), [yp, Jp] = (0, Zp.useState)(null), [Lp, kp] = (0, Zp.useState)(null), [Mp, np] = (0, Zp.useState)(null), [mp, Wp] = (0, Zp.useState)(0), Gp = (0, Zp.useRef)(null), wp = (0, Zp.useRef)(null), [Pp, Hp] = (0, Zp.useState)(!1), Yp = (0, Zp.useRef)(null), xp = (0, Zp.useRef)(null), Qp = (0, Zp.useRef)(null), hp = (0, Zp.useRef)(!1), tp = (0, sp.C)(), ep = (0, Zp.useRef)(0);
+
+      function fp() {
+        Sp((pp => pp + 1))
+      }(0, Zp.useEffect)((() => {
+        if (gp) {
+          if (Tz = !0, (0, sp.k)(), tp && tp.seq !== ep.current) {
+            var pp;
+            ep.current = tp.seq, "loginResume" !== tp.source && (0, sp.v)();
+            const op = (0, sp.c)(tp);
+            qp || Cp(op), np(null !== (pp = tp.highlight) && void 0 !== pp ? pp : null);
+            const gp = "newPlayerDeal" === tp.source || "loginResume" === tp.source && void 0 !== tp.highlight && (0, NT.f)(Op).includes(tp.highlight);
+            Wp((pp => gp ? pp + 1 : 0)), Jp(null), "gift" === tp.mode && tp.giftRecipientName ? Bp.choose(tp.giftRecipientName, "prefilled") : Bp.clear(), "gift" !== tp.mode || tp.giftRecipientName || fp()
+          }
+        } else Wp(0)
+      }), [gp, tp]), (0, sp.z)(gp, tp, (pp => {
+        (0, Ep.reportAnalyticsClick)({
+          id: "store.open",
+          value: pp
+        })
+      }));
+      const Kp = (0, NT.T)(),
+        Np = null !== Mp && null === Kp && null === (0, NT.g)((0, NT.c)(Op)) && (0, NT.f)(Op).includes(Mp);
+      (0, Zp.useEffect)((() => {
+        if (!Mp) return;
+        const pp = setTimeout((() => {
+          np(null)
+        }), Np ? 15e3 : 4e3);
+        return () => {
+          clearTimeout(pp)
+        }
+      }), [Mp, Np]), (0, Zp.useLayoutEffect)((() => {
+        if (!gp) return xp.current = null, void(Qp.current = null);
+        var pp, op;
+        if (ip) return xp.current = ip, void(null === (pp = wp.current) || void 0 === pp || null === (op = pp.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === op || op.focus());
+        const Zp = Gp.current;
+        if (Zp && xp.current) {
+          const pp = Qp.current;
+          null !== pp && (Zp.scrollTop = pp);
+          const op = Zp.querySelector(`[data-store-item="${xp.current}"]`);
+          if (op) {
+            const gp = op.getBoundingClientRect(),
+              Tp = Zp.getBoundingClientRect();
+            op.focus({
+              preventScroll: null !== pp && gp.bottom > Tp.top && gp.top < Tp.bottom
+            })
+          }
+          xp.current = null
+        }
+      }), [ip, gp]), (0, Zp.useEffect)((() => {
+        Jp(null)
+      }), [Bp.query, ip]), (0, Zp.useEffect)((() => {
+        if (!Lp) return;
+        const pp = setTimeout((() => {
+          kp(null)
+        }), 8e3);
+        return () => {
+          clearTimeout(pp)
+        }
+      }), [Lp]);
+      const po = Op.superRankInfo,
+        oo = Op.getOwnedCosmeticPacks(),
+        go = (0, PT.o)(Bp.query),
+        Zo = (0, PT.g)({
+          mode: go,
+          playerKnown: ap,
+          superRankInfo: po,
+          soldTierId: (0, wo.u)(Date.now()).product.tierId,
+          now: Date.now(),
+          ownedPacks: oo,
+          packs: kT.v,
+          recipient: Bp.recipient
+        }),
+        Oo = Op.isLoggedIn();
+      (0, Zp.useEffect)((() => {
+        if (!Oo || !gp) return;
+        const pp = (0, NT.f)(Op),
+          op = (0, sp.v)((op => !0 !== op.newPlayerDeal && !pp.includes(op.item))),
+          Zp = op && (0, PT.k)(op, kT.v);
+        op && Zp && ((0, Ep.reportAnalyticsClick)({
+          id: "store.login_resume",
+          value: op.item
+        }), (0, sp.l)(Zp))
+      }), [Oo, gp]);
+      const Do = gp && "gift" === go,
+        ao = (0, Zp.useRef)(Do);
+      ao.current = Do;
+      const Bo = "none" !== Bp.recipient.status,
+        Io = (0, Zp.useRef)(!1);
+      (0, Zp.useEffect)((() => {
+        Do ? Bo && !Io.current && (Io.current = !0, (0, oz.d)((() => ao.current))) : Io.current = !1
+      }), [Do, Bo]);
+      const bo = (0, PT.s)({
+        superRankDaysLeft: Zo.superRankDaysLeft,
+        openedThisSession: Tz || gp,
+        seenNewItems: (0, sp.j)()
+      });
+      (0, Zp.useEffect)((() => {
+        (0, sp.r)(bo)
+      }), [bo]);
+      const qo = "self" === go,
+        Co = (0, KT.d)(gp, gp && qo && "board" === jp.kind);
+      if (!gp || !Dp) return Pp && Hp(!1), null;
+      const io = bp > Ip && Ip <= 700,
+        Uo = !io && bp <= 420,
+        ro = "gift" === go ? (0, PT.j)(Bp.recipient) : null,
+        Vo = null !== Fp,
+        vo = "gift" === go ? {
+          name: ro,
+          cosmetics: Bp.recipientCosmetics,
+          gift: !0
+        } : {
+          name: ap && Op.getPlayerName() || null,
+          cosmetics: Op.getPlayerCosmetics(),
+          gift: !1
+        };
+
+      function So(pp, op) {
+        (0, Ep.reportAnalyticsClick)({
+          id: "store.purchase_done",
+          value: `${op?"gift":"self"}:${pp}`
+        }), op && (Bp.recordGift(op.name, pp), Ro(op))
+      }
+
+      function Ro(pp) {
+        (0, HT.i)({
+          name: pp.name,
+          cosmetics: pp.cosmetics
+        }), Cp(gz), kp((op => {
+          var gp;
+          return {
+            name: pp.name,
+            seq: (null !== (gp = null === op || void 0 === op ? void 0 : op.seq) && void 0 !== gp ? gp : 0) + 1
+          }
+        }))
+      }
+      async function Fo(pp) {
+        var op, gp;
+        if (hp.current) return;
+        Jp(null), np(null);
+        const Zp = "gift" === go ? {
+          name: (0, PT.j)(Bp.recipient),
+          cosmetics: Bp.recipientCosmetics
+        } : null;
+        if (Zp && !Zp.name) return void fp();
+        const Tp = "superRank" === pp ? (0, wo.u)(Date.now()).id : (0, MT.c)(pp),
+          zp = (0, sp.i)();
+        hp.current = !0;
+        const Op = await (0, GT.h)(Tp, null !== (op = null === Zp || void 0 === Zp ? void 0 : Zp.name) && void 0 !== op ? op : null, Lo.g, zp);
+        if (hp.current = !1, !Op) return;
+        Ap(pp);
+        const Dp = await mT.premiumCurrencyWalletStore.purchase(Tp, null !== (gp = null === Zp || void 0 === Zp ? void 0 : Zp.name) && void 0 !== gp ? gp : null, Op, zp);
+        if (Ap(null), Dp) return Dp === nT.d.rankTierNotSold && (0, Qo.c)(Tp), void Jp(Dp);
+        So(pp, Zp), Zp ? (0, wT.g)(Op) : (0, fT.b)(Tp)
+      }
+      const yo = dp()("Store LegacyStore", {
+        StoreGift: "gift" === go,
+        StorePortrait: io,
+        StoreCompact: Uo
+      });
+      let so = null;
+      if ("pack" === jp.kind) {
+        const pp = jp.pack,
+          op = Zo.packs.find((op => op.pack === pp)),
+          gp = "error" === Bp.recipient.status ? Bp.recipient.error : null,
+          Zp = null !== yp && void 0 !== yp ? yp : gp;
+        so = (0, Rp.jsx)("div", {
+          ref: wp,
+          className: "CosmeticShopContainer LegacyCosmeticShopContainer",
+          children: (0, Rp.jsx)(cT.d, {
+            pack: pp,
+            onBack: () => {
+              Cp(gz)
+            },
+            onPurchased: () => {
+              So(pp, null)
+            },
+            giftCta: op && (0, Rp.jsx)(hT.f, {
+              state: "gift" === go ? op.state : "needsRecipient",
+              item: pp,
+              price: (Jo = pp, "superRank" === Jo ? (0, wo.u)(Date.now()).price : (0, MT.g)(Jo)),
+              busy: Vo,
+              onAct: () => {
+                Fo(pp)
+              },
+              onNeedRecipient: () => {
+                Yp.current ? Yp.current.focus() : (Cp(gz), fp())
+              },
+              highlight: Mp === pp
+            }),
+            giftNote: Zp && Tp(Zp),
+            recipientInput: (0, Rp.jsx)(ET.e, {
+              className: "CosmeticShopGiftRecipientInput",
+              placeholderText: Tp("socialBar:enterPlayerName"),
+              giftRecipient: Bp,
+              inputRef: Yp,
+              text: Bp.query
+            }),
+            onBuyForYourself: Bp.clear,
+            ownedPacks: oo,
+            startAsGift: "gift" === go,
+            highlightCta: Mp === pp
+          }, pp)
+        })
+      }
+      var Jo;
+      "superRank" === jp.kind && null !== Zo.superRank && (so = (0, Rp.jsx)("div", {
+        ref: wp,
+        className: dp()(yo, "StoreDetailView"),
+        children: (0, Rp.jsx)(eT.b, {
+          state: Zo.superRank.state,
+          daysLeft: Zo.superRankDaysLeft,
+          wearer: vo,
+          mode: go,
+          giftName: ro,
+          busy: Vo,
+          highlight: "superRank" === Mp,
+          purchaseError: yp,
+          onBack: () => {
+            Cp(gz)
+          },
+          onChooseRecipient: () => {
+            Cp(gz), fp()
+          },
+          onAct: () => {
+            Fo("superRank")
+          }
+        })
+      }));
+      const ko = null === so;
+      return ko && !Pp && Hp(!0), ko || Pp ? (0, Rp.jsxs)(Rp.Fragment, {
+        children: [so, (0, Rp.jsxs)("div", {
+          ref: Gp,
+          className: yo,
+          style: ko ? void 0 : Zz,
+          onScroll: pp => {
+            ko && (Qp.current = pp.currentTarget.scrollTop)
+          },
+          children: [(0, Rp.jsx)("div", {
+            className: "StoreTopRow",
+            children: (0, Rp.jsx)(QT.b, {
+              selfName: ap ? Op.getPlayerName() : "",
+              giftRecipient: Bp,
+              suggestionsVersion: null !== (op = null === Lp || void 0 === Lp ? void 0 : Lp.seq) && void 0 !== op ? op : 0,
+              pulseSignal: ko ? vp : 0,
+              disabled: Vo || !ap
+            })
+          }), Lp && (0, Rp.jsxs)(fo.b, {
+            level: 3,
+            className: "StoreNotice StoreNoticeGiftSent",
+            onClick: () => {
+              kp(null)
+            },
+            children: [(0, Rp.jsx)(WT.d, {
+              showSignal: Lp.seq
+            }), PT.c, " ", Tp("store:giftSent", {
+              name: Lp.name
+            })]
+          }, Lp.seq), !Lp && yp && (0, Rp.jsx)("div", {
+            className: "StoreNotice StoreNoticeError",
+            children: Tp(yp)
+          }), qo && Co.claimFailed, (0, Rp.jsx)(tT.d, {
+            layout: Zo,
+            hidden: !ko,
+            mountAtOnce: null !== xp.current,
+            bundleGift: "gift" === go ? {
+              recipientName: ro,
+              lookingUp: "pending" === Bp.recipient.status,
+              busy: Vo,
+              onNeedRecipient: fp,
+              onSent: pp => {
+                (0, Ep.reportAnalyticsClick)({
+                  id: "store.purchase_done",
+                  value: "gift:superGems"
+                }), Ro({
+                  name: pp,
+                  cosmetics: Bp.recipientCosmetics
+                })
+              }
+            } : null,
+            superRankTotalDays: (0, PT.t)(po),
+            busy: Vo,
+            highlightItem: Mp,
+            onOpen: function(pp) {
+              (0, Ep.reportAnalyticsClick)({
+                id: "store.item_open",
+                value: pp
+              }), Cp((0, sp.g)(pp))
+            },
+            onAct: Fo,
+            onNeedRecipient: fp,
+            dailyDropTile: qo && Co.tile,
+            rankWearer: vo,
+            portrait: io,
+            dealBanner: "self" === go && null !== Kp && (0, Rp.jsx)(pz.b, {
+              view: Kp,
+              highlight: Mp,
+              scrollSignal: mp,
+              onScrolledIntoView: () => {
+                Wp(0)
+              }
+            })
+          }), Co.reveal]
+        })]
+      }) : so
+    }));
+    var Oz = gp(38416);
+
+    function Dz(pp) {
+      let {
+        show: op
+      } = pp;
+      const gp = (0, KT.d)(op, op);
+      return (0, sp.z)(op && gp.shown, (0, sp.C)(), (pp => {
+        (0, Kp.n)("daily_drop.store_only_open", pp)
+      })), op && gp.shown ? (0, Rp.jsxs)("div", {
+        className: "Store LegacyStore StoreDailyDropOnly",
+        children: [gp.claimFailed, gp.tile && (0, Rp.jsxs)("div", {
+          className: "StoreDailyDropOnlyTile",
+          children: [gp.tile, (0, Rp.jsx)(Oz.c, {})]
+        }), gp.reveal]
+      }) : null
+    }
+    var az = gp(2153),
+      Bz = gp(1847),
+      Iz = gp(5213),
+      lz = gp(5359),
+      bz = gp(5219),
+      jz = gp(5383),
+      qz = gp(5366),
+      Cz = gp(5412),
+      iz = gp(5237),
+      Uz = gp(5364),
+      rz = gp(5474);
+
+    function dz() {
+      const {
+        t: pp
+      } = (0, lp.D)(), {
+        state: op
+      } = (0, iz.n)(), gp = (0, Cz.m)("loaded" === op.status ? op.recentPlayers : []), Zp = (0, Cz.p)(), Tp = "loaded" === op.status && 0 === gp.length;
+      return (0, Rp.jsxs)(rz.b, {
+        className: dp()("SocialMenuBox SocialMenuRecentPlayers", {
+          SocialMenuBoxEmpty: Tp
+        }),
+        children: [(0, Rp.jsx)(qz.f, {
+          label: pp("recentPlayers:title"),
+          meta: "loaded" === op.status ? gp.length : void 0
+        }), "loading" === op.status && (0, Rp.jsx)("div", {
+          className: "SocialMenuLoading",
+          children: (0, Rp.jsx)(ro.d, {})
+        }), "error" === op.status && (0, Rp.jsx)("div", {
+          className: "SocialMenuEmpty",
+          children: pp("recentPlayers:loadFailed")
+        }), Tp && (0, Rp.jsx)("div", {
+          className: "SocialMenuEmpty",
+          children: pp("recentPlayers:empty")
+        }), gp.length > 0 && (0, Rp.jsx)("div", {
+          className: "PlayerRows",
+          children: (0, Rp.jsx)(Uz.d, {
+            lazyLoadedClassName: "SocialMenuRecentPlayersLazy",
+            observerUpdateDeps: [gp],
+            children: gp.map(((pp, op) => (0, Rp.jsx)(Cz.f, {
+              recentPlayer: pp,
+              now: Zp,
+              zIndex: gp.length - op,
+              source: "recently_played"
+            }, pp.preview.name)))
+          })
+        })]
+      })
+    }
+    var Vz = gp(4181),
+      vz = gp(3007),
+      Sz = gp(3103),
+      Rz = gp(2678),
+      Fz = gp(5342),
+      Az = gp(5336),
+      yz = gp(3154),
+      sz = gp(1321),
+      Jz = gp(1209);
+
+    function Lz(pp) {
+      let {
+        friends: op,
+        loading: gp,
+        followsLeader: Zp,
+        showHiddenLocationWarning: Tp
+      } = pp;
+      const {
+        t: zp
+      } = (0, lp.D)(), {
+        userContext: Op
+      } = (0, cp.d)();
+      return (0, Rp.jsxs)(rz.b, {
+        className: "SocialMenuBox SocialMenuFriends",
+        children: [Tp && (0, Rp.jsxs)("div", {
+          className: "SocialMenuHiddenLocationWarning",
+          children: [(0, Rp.jsx)("div", {
+            className: "SocialMenuHiddenLocationWarningIcon",
+            children: (0, Rp.jsx)(Vp.e, {
+              name: "info-circle"
+            })
+          }), (0, Rp.jsx)("div", {
+            className: "SocialMenuHiddenLocationWarningText",
+            children: zp("socialBar:locationIsHidden")
+          })]
+        }), (0, Rp.jsx)(qz.f, {
+          label: (0, Rp.jsxs)(Rp.Fragment, {
+            children: [(0, Rp.jsx)(Vp.e, {
+              name: Rz.b
+            }), " ", zp("socialBar:friends")]
+          }),
+          meta: (0, Rp.jsxs)(Rp.Fragment, {
+            children: [op.length, op.length >= (0, Ko.b)(Op.getPlayerRanks()) && (0, Rp.jsx)("span", {
+              className: "SocialSectionTitleLimit",
+              children: zp("socialBar:limitReached")
+            })]
+          })
+        }), gp && (0, Rp.jsx)("div", {
+          className: "SocialMenuLoading",
+          children: (0, Rp.jsx)(ro.d, {})
+        }), !gp && 0 === op.length && (0, Rp.jsx)("div", {
+          className: "SocialMenuEmpty",
+          children: zp("socialBar:noFriends")
+        }), !gp && op.length > 0 && (0, Rp.jsx)("div", {
+          className: "PlayerRows",
+          children: (0, Rp.jsx)(Uz.d, {
+            lazyLoadedClassName: "SocialMenuFriendsLazy",
+            observerUpdateDeps: [op],
+            children: op.map(((pp, gp) => (0, Rp.jsx)(bz.i, {
+              playerSocialPreview: pp,
+              isFriend: !0,
+              hideFriendBadge: !0,
+              onFriendRemoved: pp => {
+                az.e.removeFriendFromState(pp)
+              },
+              zIndex: op.length - gp,
+              children: (0, Rp.jsx)(bz.e, {
+                friend: pp,
+                followsLeader: Zp,
+                analyticsSurface: "social_menu"
+              })
+            }, `${pp.name}_${pp.isError}`)))
+          })
+        })]
+      })
+    }
+
+    function kz(pp) {
+      let {
+        show: op
+      } = pp;
+      return op ? (0, Rp.jsx)(Mz, {}) : null
+    }
+
+    function Mz() {
+      const {
+        t: pp
+      } = (0, lp.D)(), {
+        followsLeader: op,
+        partyInformation: gp
+      } = (0, Gp.l)(), {
+        loading: Tp,
+        friends: Dp,
+        requests: ap,
+        invites: Bp,
+        sameNetwork: Ip
+      } = (0, az.m)(), {
+        hideSocialLocationFrom: bp
+      } = (0, zp.m)(["hideSocialLocationFrom"]), jp = sz.k && (0, Ko.n)(bp), [qp, Cp] = (0, Zp.useState)(yz.j);
+      (0, Zp.useEffect)((() => {
+        (0, yz.c)()
+      }), []);
+      const ip = ap.map((pp => pp.name)),
+        {
+          state: Up,
+          recentRequesters: rp
+        } = (0, iz.n)(),
+        vp = new Map([...("loaded" === Up.status ? Up.recentPlayers : []).map((pp => [pp.preview.name, pp])), ...rp.map((pp => [pp.name, pp]))]),
+        Fp = (0, Jz.h)("(min-width: 600px) and (orientation: landscape)") && (0, Sp.e)() && !(0, Hp.c)(),
+        Ap = (0, Rp.jsxs)(Rp.Fragment, {
+          children: [(0, Rp.jsxs)(rz.b, {
+            className: "SocialMenuBox SocialMenuParty",
+            children: [(0, Rp.jsx)(qz.f, {
+              label: pp("socialBar:party")
+            }), (0, Rp.jsx)(Iz.c, {}), !(0, Hp.c)() && (0, Rp.jsx)(lz.b, {
+              title: pp("socialBar:inviteFriendsToParty"),
+              players: (0, lz.e)(Dp, gp),
+              areFriends: !0,
+              surface: "party_box",
+              shownBeforeMore: 3
+            })]
+          }), sz.k && !Tp && Ip.length > 0 && (0, Rp.jsxs)(rz.b, {
+            className: "SocialMenuBox SocialMenuSameNetwork",
+            children: [(0, Rp.jsx)(qz.f, {
+              label: (0, Rp.jsxs)(Rp.Fragment, {
+                children: [(0, Rp.jsx)(Vp.e, {
+                  name: "wifi"
+                }), " ", pp("socialBar:sameNetwork")]
+              }),
+              meta: Ip.length
+            }), (0, Rp.jsx)(jz.d, {
+              players: Ip,
+              friends: Dp,
+              followsLeader: op
+            })]
+          })]
+        }),
+        yp = (0, Rp.jsx)(Lz, {
+          friends: Dp,
+          loading: Tp,
+          followsLeader: op,
+          showHiddenLocationWarning: jp
+        });
+      return (0, Rp.jsx)("div", {
+        className: "SocialMenu",
+        children: (0, Rp.jsxs)("div", {
+          className: dp()("SocialMenuInner", {
+            SocialMenuFriendsOwnColumn: Fp
+          }),
+          children: [Fp && (0, Rp.jsx)("div", {
+            className: "SocialMenuColumn",
+            children: yp
+          }), (0, Rp.jsxs)("div", {
+            className: "SocialMenuColumn",
+            children: [Fp && Ap, (0, Rp.jsxs)(rz.b, {
+              className: "SocialMenuBox SocialMenuAddFriend",
+              children: [(0, Rp.jsx)(qz.f, {
+                label: pp("socialBar:addFriend")
+              }), (0, Rp.jsx)(Az.c, {
+                analyticsValue: "social_menu"
+              }), (0, Rp.jsx)(Fz.e, {
+                surface: "social_menu",
+                prefetchOnMount: !0
+              })]
+            }), Bp.length > 0 && (0, Rp.jsxs)(rz.b, {
+              className: "SocialMenuBox SocialMenuInvites",
+              children: [(0, Rp.jsx)(qz.f, {
+                label: pp("socialBar:invites"),
+                meta: Bp.length
+              }), Bp.map((op => (0, Rp.jsxs)("div", {
+                className: "SocialMenuInvite",
+                children: [(0, Rp.jsx)("div", {
+                  className: "SocialMenuInviteIcon",
+                  children: (0, Rp.jsx)(Vz.e, {
+                    invite: op
+                  })
+                }), (0, Rp.jsx)("div", {
+                  className: "SocialMenuInviteText",
+                  children: (0, Rp.jsx)(Vz.i, {
+                    invite: op
+                  })
+                }), (0, Rp.jsx)(Op.m, {
+                  className: "SocialMenuInviteJoin SmallTextLight",
+                  onClick: () => {
+                    (0, vz.i)(op)
+                  },
+                  analyticsClick: (0, vz.m)(op, !0, "social_menu"),
+                  children: "playRequest" === op.destination.kind ? pp("general:accept") : pp("general:join")
+                }), (0, Rp.jsx)(Bz.d, {
+                  tooltipInner: (0, Rp.jsx)(Rp.Fragment, {
+                    children: pp("general:decline")
+                  }),
+                  delayShow: 0,
+                  children: (0, Rp.jsx)(Op.f, {
+                    className: "SocialMenuInviteDecline",
+                    padDefaultFocus: "invite" === (null === qp || void 0 === qp ? void 0 : qp.kind) && qp.inviteId === op.id,
+                    onClick: () => {
+                      az.e.declineInvite(op.id)
+                    },
+                    analyticsClick: (0, vz.m)(op, !1, "social_menu"),
+                    children: (0, Rp.jsx)(Vp.e, {
+                      name: "xmark"
+                    })
+                  })
+                })]
+              }, op.id)))]
+            }), (0, Rp.jsxs)(rz.b, {
+              className: dp()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !Tp && 0 === ap.length
+              }),
+              children: [(0, Rp.jsx)(qz.f, {
+                label: (0, Rp.jsxs)(Rp.Fragment, {
+                  children: [(0, Rp.jsx)(Vp.e, {
+                    name: Rz.f
+                  }), " ", pp("socialBar:requests")]
+                }),
+                meta: (0, Rp.jsxs)(Rp.Fragment, {
+                  children: [ap.length, ap.length === Ko.s && (0, Rp.jsx)("span", {
+                    className: "SocialSectionTitleLimit",
+                    children: pp("socialBar:limitReached")
+                  })]
+                })
+              }), Tp && (0, Rp.jsx)("div", {
+                className: "SocialMenuLoading",
+                children: (0, Rp.jsx)(ro.d, {})
+              }), !Tp && 0 === ap.length && (0, Rp.jsx)("div", {
+                className: "SocialMenuEmpty",
+                children: pp("socialBar:noFriendRequests")
+              }), !Tp && ap.length > 0 && (0, Rp.jsx)("div", {
+                className: "PlayerRows",
+                children: (0, Rp.jsx)(Uz.d, {
+                  lazyLoadedClassName: "SocialMenuRequestsLazy",
+                  observerUpdateDeps: [ap],
+                  children: ap.map(((op, gp) => {
+                    const Zp = vp.get(op.name);
+                    return (0, Rp.jsxs)(bz.i, {
+                      playerSocialPreview: op,
+                      zIndex: ap.length - gp,
+                      padDefaultFocus: (0, yz.f)(qp, op.name, gp),
+                      status: Zp && (0, Rp.jsx)(Cz.b, {
+                        gameNameWithVariation: Zp.gameNameWithVariation,
+                        isPrivateLobby: Zp.isPrivateLobby
+                      }),
+                      children: [(0, Rp.jsx)(Bz.d, {
+                        tooltipInner: (0, Rp.jsx)(Rp.Fragment, {
+                          children: pp("general:accept")
+                        }),
+                        delayShow: 0,
+                        children: (0, Rp.jsx)(Op.d, {
+                          className: "FriendRequestButton",
+                          onClick: () => {
+                            Cp((0, yz.d)(ip, gp)), (0, Sz.e)(op.name, !0, {
+                              source: "social_menu",
+                              announceFriend: !1
+                            })
+                          },
+                          analyticsClick: {
+                            id: "social.accept_friend_request",
+                            value: "social_menu"
+                          },
+                          children: (0, Rp.jsx)(Vp.e, {
+                            name: "check"
+                          })
+                        })
+                      }), (0, Rp.jsx)(Bz.d, {
+                        tooltipInner: (0, Rp.jsx)(Rp.Fragment, {
+                          children: pp("general:decline")
+                        }),
+                        delayShow: 0,
+                        children: (0, Rp.jsx)(Op.f, {
+                          className: "FriendRequestButton",
+                          onClick: () => {
+                            Cp((0, yz.d)(ip, gp)), (0, Sz.e)(op.name, !1, {
+                              source: "social_menu"
+                            })
+                          },
+                          analyticsClick: {
+                            id: "social.decline_friend_request",
+                            value: "social_menu"
+                          },
+                          children: (0, Rp.jsx)(Vp.e, {
+                            name: "xmark"
+                          })
+                        })
+                      })]
+                    }, `${op.name}_${op.isError}`)
+                  }))
+                })
+              })]
+            }), (0, Rp.jsx)(dz, {})]
+          }), !Fp && (0, Rp.jsxs)("div", {
+            className: "SocialMenuColumn",
+            children: [Ap, yp]
+          })]
+        })
+      })
+    }
+    var nz = gp(5013),
+      Xz = gp(3158),
+      mz = gp(5160),
+      Wz = gp(38449),
+      cz = gp(38460),
+      Gz = gp(1235),
+      wz = gp(4981),
+      Pz = gp(38451);
+
+    function Hz(pp) {
+      let {
+        view: op,
+        claiming: gp,
+        tabs: Zp
+      } = pp;
+      const {
+        t: Tp
+      } = (0, lp.D)(), {
+        userContext: zp
+      } = (0, cp.d)(), {
+        config: Op,
+        state: Dp,
+        tier: ap,
+        xpIntoTier: Bp,
+        xpForNextTier: Ip,
+        placeholder: bp
+      } = op, jp = Date.now(), qp = (0, mz.o)(op, jp), Cp = ap >= Op.tierCount, ip = !bp && qp && !Cp && Ip > 0, Up = Ip > 0 && !Cp ? Math.min(100, Bp / Ip * 100) : 100, rp = (0, mz.g)(op, jp);
+      return (0, Rp.jsxs)("header", {
+        className: dp()("SeasonPassHeader", {
+          SeasonPassHeaderWithTabs: null !== Zp
+        }),
+        children: [(0, Rp.jsxs)("div", {
+          className: "SeasonPassHeaderTitleBlock",
+          children: [(0, Rp.jsxs)("div", {
+            className: "SeasonPassHeaderTitleRow",
+            children: [(0, Rp.jsx)("h1", {
+              className: "SeasonPassHeaderTitle",
+              children: Tp("seasonPass:titleSeason", {
+                season: (0, hp.F)(Tp, Dp.seasonId)
+              })
+            }), (0, Rp.jsx)(Bz.c, {
+              className: "SeasonPassHeaderInfo",
+              icon: "circle-question",
+              hoverInfo: (0, Rp.jsxs)("ul", {
+                className: "SeasonPassInfoTooltip",
+                children: [(0, Rp.jsx)("li", {
+                  children: Tp("seasonPass:infoEarnXp", {
+                    xp: cz.c
+                  })
+                }), (0, Rp.jsx)("li", {
+                  children: Tp("seasonPass:infoTiers", {
+                    xp: Op.xpPerTier,
+                    tiers: Op.tierCount
+                  })
+                }), (0, Rp.jsx)("li", {
+                  children: Tp("seasonPass:infoTracks")
+                }), (0, Rp.jsx)("li", {
+                  children: Tp("seasonPass:infoHyperLater")
+                })]
+              })
+            })]
+          }), (0, Rp.jsxs)("span", {
+            className: "SeasonPassHeaderTimeLeft",
+            children: [(0, Rp.jsx)(Vp.e, {
+              name: "hourglass"
+            }), " ", qp ? Tp("seasonPass:endsIn", {
+              time: (0, wz.c)((op.endsAtMs - jp) / 6e4)
+            }) : (0, hp.d)(op.claimEndsAtMs, Tp, jp)]
+          })]
+        }), (0, Rp.jsxs)("div", {
+          className: "SeasonPassHeaderProgress",
+          children: [(0, Rp.jsxs)("div", {
+            className: "SeasonPassHeaderProgressRow",
+            children: [(0, Rp.jsx)("span", {
+              className: "SeasonPassHeaderTierBadge",
+              title: Tp("seasonPass:tier"),
+              "aria-label": bp ? void 0 : `${Tp("seasonPass:tier")} ${ap}`,
+              children: !bp && ap
+            }), (0, Rp.jsxs)("div", {
+              className: "SeasonPassHeaderBar",
+              role: "progressbar",
+              "aria-valuemin": 0,
+              "aria-valuemax": 100,
+              "aria-valuenow": bp ? void 0 : Math.round(Up),
+              "aria-busy": bp,
+              children: [(0, Rp.jsx)("div", {
+                className: "SeasonPassHeaderBarFill",
+                style: {
+                  width: `${Up}%`
+                }
+              }), (0, Rp.jsxs)("span", {
+                className: "SeasonPassHeaderBarText SmallTextBold",
+                children: [!bp && Cp && Tp("seasonPass:passComplete"), ip && Tp("seasonPass:xpProgress", {
+                  xp: Bp,
+                  xpForNextTier: Ip
+                })]
+              })]
+            }), ip && (0, Rp.jsxs)(Rp.Fragment, {
+              children: [(0, Rp.jsx)(Vp.e, {
+                className: "SeasonPassHeaderNextArrow",
+                name: "caret-right"
+              }), (0, Rp.jsx)("span", {
+                className: "SeasonPassHeaderNextTier",
+                children: ap + 1
+              })]
+            })]
+          }), (0, Rp.jsxs)("div", {
+            className: "SeasonPassHeaderFootnotes",
+            children: [qp && !Cp && rp && (0, Rp.jsxs)("span", {
+              className: "SeasonPassHeaderBoost",
+              children: [(0, Rp.jsx)(Vp.e, {
+                name: "angles-up"
+              }), " ", Tp("seasonPass:xpBoostActive", {
+                multiplier: rp.multiplier,
+                time: (0, wz.c)(Math.ceil((rp.endsAtMs - jp) / 6e4))
+              })]
+            }), qp && !Cp && !rp && (0, Rp.jsx)("span", {
+              className: "SeasonPassHeaderHint",
+              children: Tp("seasonPass:playToEarn")
+            }), zp.type === Gz.d.ANONYMOUS && (0, Rp.jsx)("span", {
+              className: "SeasonPassHeaderGuest",
+              children: Tp("seasonPass:logInToKeep")
+            })]
+          })]
+        }), (0, Rp.jsx)(Pz.d, {
+          count: op.claimable.length,
+          claiming: gp
+        }), null !== Zp && (0, Rp.jsx)(OT.d, {
+          className: "SeasonPassHeaderTabs",
+          ariaLabel: Tp("seasonPass:title"),
+          options: [{
+            value: "pass",
+            label: Tp("seasonPass:passTab")
+          }, {
+            value: "gifting",
+            label: `\ud83c\udf81 ${Tp("seasonPass:giftingTab")}`
+          }],
+          value: Zp.value,
+          onChange: Zp.onChange,
+          padTabs: "2"
+        })]
+      })
+    }
+    var uz = gp(5030),
+      Yz = gp(4888),
+      xz = gp(38462),
+      Qz = gp(38476),
+      Ez = gp(4208),
+      hz = gp(38472);
+
+    function tz(pp) {
+      let {
+        view: op
+      } = pp;
+      const {
+        t: gp,
+        selectedLanguage: Tp
+      } = (0, lp.D)(), {
+        config: zp,
+        state: Dp
+      } = op, ap = zp.tierCount, Bp = (0, mz.o)(op) ? (0, nz.f)(zp, Dp.xp, ap) : null, [Ip, bp] = (0, Zp.useState)(null), jp = (0, Zp.useRef)(!0);
+      if ((0, Zp.useEffect)((() => (jp.current = !0, () => {
+          jp.current = !1
+        })), []), null === Bp && null === Ip) return null;
+      return (0, Rp.jsx)("div", {
+        className: "SeasonPassTrackUnlockAll",
+        children: (0, Rp.jsx)(Bz.d, {
+          tooltipInner: (0, Rp.jsx)("div", {
+            className: "CircleInfoTooltip",
+            children: gp(Dp.hasHyperRank ? "seasonPass:unlockAllTooltipHyper" : "seasonPass:unlockAllTooltip")
+          }),
+          placement: "top",
+          children: (0, Rp.jsx)(Op.m, {
+            loading: null !== Ip,
+            onClick: () => {
+              null !== Bp && null === Ip && (async pp => {
+                const op = (0, nz.e)(zp, {
+                  tier: ap,
+                  track: Dp.hasHyperRank ? "hyper" : "free"
+                });
+                if (!await (0, hz.d)(gp, Tp.code, op, ap, pp)) return;
+                bp(pp);
+                const Zp = await (0, hz.e)(ap, pp);
+                jp.current && bp(null), null !== Zp && zT.i.showMessage({
+                  translationKey: Zp
+                })
+              })(Bp)
+            },
+            analyticsClick: {
+              id: "season_pass.skip",
+              value: `${ap}:${Bp}`
+            },
+            children: (0, Rp.jsxs)("span", {
+              className: "SeasonPassTrackUnlockAllLabel",
+              children: [gp("seasonPass:unlockAll"), (0, Rp.jsx)("span", {
+                children: "\xb7"
+              }), (0, Rp.jsx)(Ez.b, {
+                amount: null !== Bp && void 0 !== Bp ? Bp : Ip
+              })]
+            })
+          })
+        })
+      })
+    }
+    var ez = gp(38481),
+      fz = gp(1966),
+      Kz = gp(6818),
+      Nz = gp(38487),
+      pO = gp(38492);
+
+    function oO(pp) {
+      var op, gp;
+      let {
+        view: Tp,
+        claimingKeys: zp,
+        hyperWaitingCount: Op,
+        onClaim: Dp,
+        hidden: ap = !1
+      } = pp;
+      const {
+        t: Bp
+      } = (0, lp.D)(), Ip = (0, Zp.useRef)(null), bp = (0, Zp.useRef)(null);
+      (0, fz.e)(bp);
+      const {
+        config: jp,
+        tier: qp,
+        xpIntoTier: Cp,
+        xpForNextTier: ip,
+        state: Up
+      } = Tp, rp = (0, cp.d)().userContext.getOwnedCosmeticPacks(), Vp = (0, mz.o)(Tp), vp = (0, Qz.h)(Up.hasHyperRank, Vp), Sp = (0, Zp.useRef)(!1);
+      (0, Zp.useLayoutEffect)((() => {
+        Tp.placeholder || (Sp.current = !1)
+      }), [Tp.placeholder]);
+      const Fp = null !== (op = null === (gp = Tp.claimable[0]) || void 0 === gp ? void 0 : gp.tier) && void 0 !== op ? op : Math.min(qp + 1, jp.tierCount),
+        {
+          drawn: Ap,
+          allDrawn: yp,
+          show: sp,
+          showAll: Jp
+        } = (0, Kz.i)(jp.tierCount, gO, ap),
+        Lp = (0, Zp.useRef)(null);
+      (0, Zp.useLayoutEffect)((() => {
+        const pp = Ip.current;
+        if (!Sp.current) {
+          const op = pp.querySelector(`[data-tier="${Fp}"]`).getBoundingClientRect(),
+            gp = pp.getBoundingClientRect();
+          pp.scrollLeft += op.left - gp.left - .3 * pp.clientWidth, pp.scrollTop += op.top - gp.top - .3 * pp.clientHeight, Lp.current = {
+            left: pp.scrollLeft,
+            top: pp.scrollTop
+          }
+        }
+        yp || sp((0, Kz.e)(pp, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+      }), [Fp, Tp.placeholder]), (0, Zp.useLayoutEffect)((() => {
+        if (yp) return;
+        const pp = Ip.current;
+        return (0, Kz.h)(pp, (() => {
+          sp((0, Kz.e)(pp, ".SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal)"))
+        }))
+      }), [yp, sp]), (0, Zp.useEffect)((() => {
+        const pp = Ip.current;
+
+        function op(op) {
+          Sp.current = !0, Math.abs(op.deltaY) <= Math.abs(op.deltaX) || pp.scrollWidth <= pp.clientWidth || (op.preventDefault(), pp.scrollLeft += op.deltaY)
+        }
+        return pp.addEventListener("wheel", op, {
+          passive: !1
+        }), () => {
+          pp.removeEventListener("wheel", op)
+        }
+      }), []);
+      const kp = ip > 0 ? Cp / ip : 1;
+      return (0, Rp.jsxs)("div", {
+        className: dp()("SeasonPassTrack", {
+          SeasonPassTrackHyperLocked: !Up.hasHyperRank
+        }),
+        style: ap ? Nz.b : void 0,
+        children: [(0, Rp.jsxs)("div", {
+          className: "SeasonPassTrackLabels",
+          children: [(0, Rp.jsxs)("div", {
+            className: dp()("SeasonPassTrackLabel SeasonPassTrackLabelHyper", {
+              SeasonPassTrackLabelWithUpsell: !Up.hasHyperRank || vp
+            }),
+            ref: bp,
+            children: [(0, Rp.jsx)(Yz.b, {
+              track: "hyper",
+              name: Bp("seasonPass:hyperTrack"),
+              locked: !Up.hasHyperRank
+            }), (0, Rp.jsx)(Qz.e, {
+              waitingCount: Op,
+              hasHyperRank: Up.hasHyperRank,
+              accruing: Vp
+            })]
+          }), (0, Rp.jsx)("div", {
+            className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
+            children: (0, Rp.jsx)(Yz.b, {
+              track: "free",
+              name: Bp("seasonPass:freeTrack")
+            })
+          })]
+        }), (0, Rp.jsx)("div", {
+          className: "SeasonPassTrackScroller",
+          ref: Ip,
+          onPointerDown: () => {
+            Sp.current = !0
+          },
+          onScroll: pp => {
+            const op = Lp.current,
+              {
+                scrollLeft: gp,
+                scrollTop: Zp
+              } = pp.currentTarget;
+            yp || (null === op || void 0 === op ? void 0 : op.left) === gp && op.top === Zp || Jp()
+          },
+          children: (0, Rp.jsxs)("div", {
+            className: "SeasonPassTrackRow",
+            children: [jp.tiers.map((pp => {
+              const op = pp.tier,
+                gp = function(pp, op, gp) {
+                  if (pp <= op) return "reached";
+                  return gp && pp === op + 1 ? "earning" : "locked"
+                }(op, qp, Vp),
+                Zp = "earning" === gp,
+                Op = op === jp.tierCount,
+                ap = (0, pO.c)(op, qp, jp.tierCount, Vp, kp);
+              return (0, Rp.jsx)(ZO, {
+                tierRewards: pp,
+                final: Op,
+                drawTiles: Op || op >= Ap.from && op <= Ap.to,
+                nodeState: gp,
+                roadFillLeft: ap.left,
+                roadFillRight: ap.right,
+                progress: Zp ? kp : 0,
+                freeState: Tp.tileState({
+                  tier: op,
+                  track: "free"
+                }),
+                hyperState: Tp.tileState({
+                  tier: op,
+                  track: "hyper"
+                }),
+                freeClaiming: zp.has((0, mz.u)({
+                  tier: op,
+                  track: "free"
+                })),
+                hyperClaiming: zp.has((0, mz.u)({
+                  tier: op,
+                  track: "hyper"
+                })),
+                freeOwnedSuperGems: (0, hp.f)(jp, {
+                  tier: op,
+                  track: "free"
+                }, rp),
+                hyperOwnedSuperGems: (0, hp.f)(jp, {
+                  tier: op,
+                  track: "hyper"
+                }, rp),
+                hasHyperRank: Up.hasHyperRank,
+                onClaim: Dp
+              }, op)
+            })), !Tp.placeholder && (0, Rp.jsx)(tz, {
+              view: Tp
+            })]
+          })
+        })]
+      })
+    }
+    const gO = 2;
+    const ZO = (0, Zp.memo)((function(pp) {
+      let {
+        tierRewards: op,
+        final: gp,
+        drawTiles: Zp,
+        nodeState: Tp,
+        roadFillLeft: zp,
+        roadFillRight: Op,
+        progress: Dp,
+        freeState: ap,
+        hyperState: Bp,
+        freeClaiming: Ip,
+        hyperClaiming: lp,
+        freeOwnedSuperGems: bp,
+        hyperOwnedSuperGems: jp,
+        hasHyperRank: qp,
+        onClaim: Cp
+      } = pp;
+      const {
+        tier: ip
+      } = op;
+      return (0, Rp.jsxs)("div", {
+        className: dp()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnFinal: gp
+        }),
+        "data-tier": ip,
+        children: [(0, Rp.jsx)(OO, {
+          tier: ip,
+          track: "hyper",
+          reward: Zp ? op.hyper : null,
+          tileState: Bp,
+          claiming: lp,
+          ownedSuperGems: jp,
+          hyperMark: zO(qp, Bp),
+          final: gp,
+          onClaim: Cp
+        }), (0, Rp.jsxs)("div", {
+          className: "SeasonPassTrackRoad",
+          children: [(0, Rp.jsx)(TO, {
+            side: "left",
+            fill: zp
+          }), (0, Rp.jsx)(TO, {
+            side: "right",
+            fill: Op
+          }), (0, Rp.jsx)(ez.b, {
+            tier: ip,
+            state: Tp,
+            progress: Dp
+          })]
+        }), (0, Rp.jsx)(OO, {
+          tier: ip,
+          track: "free",
+          reward: Zp ? op.free : null,
+          tileState: ap,
+          claiming: Ip,
+          ownedSuperGems: bp,
+          hyperMark: null,
+          final: gp,
+          onClaim: Cp
+        })]
+      })
+    }));
+
+    function TO(pp) {
+      let {
+        side: op,
+        fill: gp
+      } = pp;
+      return (0, Rp.jsx)("span", {
+        className: dp()("SeasonPassTrackRoadHalf", {
+          SeasonPassTrackRoadLeft: "left" === op,
+          SeasonPassTrackRoadRight: "right" === op,
+          SeasonPassTrackRoadFilled: gp >= 1
+        }),
+        children: gp > 0 && gp < 1 && (0, Rp.jsx)("span", {
+          className: "SeasonPassTrackRoadProgress",
+          style: {
+            "--seasonPassRoadFill": gp
+          }
+        })
+      })
+    }
+
+    function zO(pp, op) {
+      return pp ? null : "claimed" === op ? "bolt" : "padlock"
+    }
+
+    function OO(pp) {
+      let {
+        tier: op,
+        track: gp,
+        reward: Zp,
+        tileState: Tp,
+        claiming: zp,
+        ownedSuperGems: Op,
+        hyperMark: Dp,
+        final: ap,
+        onClaim: Bp
+      } = pp;
+      const {
+        t: Ip
+      } = (0, lp.D)();
+      return Zp ? (0, Rp.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${gp}`,
+        children: (0, Rp.jsx)(uz.g, {
+          reward: Zp,
+          tileState: Tp,
+          track: gp,
+          size: "large",
+          onClaim: () => {
+            Bp({
+              tier: op,
+              track: gp
+            })
+          },
+          claiming: zp,
+          hyperMark: Dp,
+          ownedSuperGems: Op,
+          onPreview: () => {
+            (0, xz.m)(Zp, {
+              tier: op,
+              track: gp
+            })
+          },
+          children: ap && (0, Rp.jsx)("span", {
+            className: "SeasonPassTrackFinalRibbon",
+            children: Ip("seasonPass:finalReward")
+          })
+        })
+      }) : (0, Rp.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${gp}`
+      })
+    }
+    var DO = gp(5173),
+      aO = gp(38495),
+      BO = gp(38516);
+
+    function IO(pp) {
+      let {
+        show: op
+      } = pp;
+      const {
+        keys: gp,
+        shownKey: Zp
+      } = (0, Nz.d)(op);
+      return (0, Rp.jsx)(Rp.Fragment, {
+        children: gp.map((pp => (0, Rp.jsx)(lO, {
+          show: pp === Zp
+        }, pp)))
+      })
+    }
+
+    function lO(pp) {
+      let {
+        show: op
+      } = pp;
+      const {
+        t: gp
+      } = (0, lp.D)(), Tp = (0, Zo.d)();
+      (0, Zp.useEffect)((() => op ? xz.g : void 0), [op]);
+      const [zp, Op] = (0, Xz.f)((pp => {
+        (0, Ep.reportAnalyticsClick)({
+          id: "season_pass.open",
+          value: pp
+        })
+      })), {
+        userContext: Dp
+      } = (0, cp.d)(), ap = "loaded" === Tp.status ? Tp.view : "noSeason" === Tp.status ? null : (0, Wz.e)(Dp.getPlayerRanks().includes("hyper"));
+      return (0, Rp.jsxs)("div", {
+        className: "SeasonPassScreen",
+        style: op ? void 0 : Nz.b,
+        children: [null === ap && "loading" === Tp.status && (0, Rp.jsx)(ro.d, {}), null === ap && "error" === Tp.status && (0, Rp.jsx)(bO, {}), "noSeason" === Tp.status && (0, Rp.jsx)("div", {
+          className: "SeasonPassScreenNotice",
+          children: (0, Rp.jsx)("p", {
+            className: "SeasonPassScreenMessage",
+            children: (0, hp.e)(gp)
+          })
+        }), null !== ap && (0, Rp.jsx)(qO, {
+          show: op,
+          view: ap,
+          claimingKeys: "loaded" === Tp.status ? Tp.claimingKeys : jO,
+          loadFailed: "error" === Tp.status,
+          tab: zp,
+          onTabChange: Op
+        })]
+      })
+    }
+
+    function bO() {
+      const {
+        t: pp
+      } = (0, lp.D)();
+      return (0, Rp.jsx)(BO.d, {
+        message: pp("seasonPass:errorLoad"),
+        onRetry: () => {
+          Zo.b.retry()
+        }
+      })
+    }
+    const jO = new Set;
+
+    function qO(pp) {
+      let {
+        show: op,
+        view: gp,
+        claimingKeys: Tp,
+        loadFailed: zp,
+        tab: Op,
+        onTabChange: Dp
+      } = pp;
+      const ap = gp.config.gifting,
+        Bp = null !== ap && "gifting" === Op,
+        Ip = gp.config.tiers.filter((pp => "needsHyper" === gp.tileState({
+          tier: pp.tier,
+          track: "hyper"
+        }))).length,
+        lp = Tp.size > 0,
+        bp = (0, DO.D)(),
+        jp = (0, Zp.useRef)({
+          view: gp,
+          itemsEnabled: bp
+        });
+      jp.current = {
+        view: gp,
+        itemsEnabled: bp
+      };
+      const qp = (0, Zp.useCallback)((pp => {
+          const {
+            view: op,
+            itemsEnabled: gp
+          } = jp.current, Zp = (0, nz.e)(op.config, pp);
+          null !== Zp && (0, mz.s)(Zp, op, gp) ? (0, xz.m)(Zp, pp) : function(pp) {
+            Zo.b.claim(pp).catch((pp => {
+              console.error("Failed to claim season pass reward", pp)
+            }))
+          }(pp)
+        }), []),
+        {
+          keys: Cp,
+          shownKey: ip
+        } = (0, Nz.d)(!Bp && !zp);
+      return (0, Rp.jsxs)("div", {
+        className: dp()("SeasonPassScreenLoaded", {
+          SeasonPassScreenLoadedGifting: Bp,
+          SeasonPassScreenPlaceholder: gp.placeholder
+        }),
+        children: [(0, Rp.jsx)(Hz, {
+          view: gp,
+          claiming: lp,
+          tabs: null !== ap ? {
+            value: Op,
+            onChange: Dp
+          } : null
+        }), Bp && (0, Rp.jsx)(aO.c, {
+          seasonId: gp.state.seasonId,
+          config: ap,
+          accruing: (0, mz.o)(gp)
+        }, gp.state.seasonId), !Bp && zp && (0, Rp.jsx)(bO, {}), Cp.map((pp => {
+          const zp = !op || pp !== ip;
+          return (0, Rp.jsxs)(Zp.Fragment, {
+            children: [(0, Rp.jsx)(oO, {
+              view: gp,
+              claimingKeys: Tp,
+              hyperWaitingCount: Ip,
+              onClaim: qp,
+              hidden: zp
+            }), (0, Rp.jsxs)("div", {
+              className: "SeasonPassScreenActions",
+              style: zp ? Nz.b : void 0,
+              children: [(0, Rp.jsx)(Pz.d, {
+                count: gp.claimable.length,
+                claiming: lp
+              }), (0, Rp.jsx)(Qz.e, {
+                waitingCount: Ip,
+                hasHyperRank: gp.state.hasHyperRank,
+                accruing: (0, mz.o)(gp)
+              })]
+            })]
+          }, pp)
+        }))]
+      })
+    }
+    const CO = () => Promise.all([gp.e(303), gp.e(334), gp.e(302), gp.e(314), gp.e(337), gp.e(345), gp.e(338)]).then((() => gp(44586))),
+      iO = (0, go.c)() ? {
+        Label: (0, Zp.lazy)((() => CO().then((pp => ({
+          default: pp.LegacyAchievementsTabLabel
+        }))))),
+        Shown: (0, Zp.lazy)((() => CO().then((pp => ({
+          default: pp.LegacyAchievementsTabShown
+        }))))),
+        Body: (0, Zp.lazy)(CO)
+      } : null,
+      UO = pp => {
+        let {
+          action: op,
+          padAction: gp
+        } = pp;
+        const {
+          isTouchScreen: Zp
+        } = (0, zp.m)(["isTouchScreen"]), Tp = (0, kp.w)();
+        return Zp && !Tp ? null : (0, Rp.jsx)(Lp.c, {
+          className: "EverythingMenuTabKey",
+          noaAction: op,
+          padHidesKey: !0,
+          padMenuShortcut: gp
+        })
+      },
+      rO = (0, Zp.memo)((function() {
+        const {
+          t: pp
+        } = (0, lp.D)(), {
+          gameState: op,
+          crosshairGameView: gp,
+          everythingMenuOverLoadingScreen: rp
+        } = (0, zp.m)(["gameState", "crosshairGameView", "everythingMenuOverLoadingScreen"]), Vp = (0, zo.t)((0, To.h)()), {
+          userContext: vp
+        } = (0, cp.d)(), Sp = (0, Zo.g)(), Fp = (0, Xp.usePurchasesAllowed)(), Lp = (0, sp.D)(), {
+          view: kp
+        } = (0, Kp.t)(), Gp = "dot" === Lp || null === Lp && "ready" === (null === kp || void 0 === kp ? void 0 : kp.kind), wp = (pp, op) => (0, Rp.jsx)(UO, {
+          action: pp,
+          padAction: op
+        }), [Pp, Hp] = (0, Zp.useState)(null), [Yp, go] = (0, Zp.useState)(null), Do = (0, Zp.useRef)(null), ao = (0, Zp.useRef)(null);
+        (0, Zp.useEffect)((() => {
+          var pp;
+          const op = null === (pp = ao.current) || void 0 === pp ? void 0 : pp.querySelector(".EverythingMenuTabActive");
+          null === op || void 0 === op || op.scrollIntoView({
+            block: "nearest",
+            inline: "nearest"
+          })
+        }), [Vp]);
+        const Bo = {
+            ..."inGame" === op ? {} : (0, Op.fb)({
+              focusOnClick: !1
+            }),
+            ...Dp.e
+          },
+          Io = pp => {
+            const op = (0, ap.h)((op => {
+              (0, Op.bb)(op.currentTarget), To.b.openPage(pp)
+            }), "pointerup");
+            return {
+              ...Bo,
+              onPointerDown: pp => {
+                Bo.onPointerDown(pp), op.onPointerDown(pp)
+              },
+              onPointerUp: pp => {
+                Bo.onPointerUp(pp), op.onPointerUp(pp)
+              },
+              onClick: op.onClick
+            }
+          },
+          bo = iO && (0, Rp.jsx)("div", {
+            ...Io(Cp.D),
+            "data-pad-tab": !0,
+            "data-pad-selected": Vp === Cp.D ? "true" : void 0,
+            className: dp()("EverythingMenuTab EverythingMenuTabAchievements", {
+              EverythingMenuTabActive: Vp === Cp.D
+            }),
+            children: (0, Rp.jsx)(Zp.Suspense, {
+              fallback: null,
+              children: (0, Rp.jsx)(iO.Label, {})
+            })
+          }),
+          jo = null !== Vp;
+        (0, Zp.useEffect)((() => {
+          Vp === Cp.t.CUSTOMISATION ? (0, Ep.reportAnalyticsClick)({
+            id: "customise.open",
+            value: (0, fp.h)()
+          }) : null === Vp && zp.b.get("everythingMenuOverLoadingScreen") && zp.b.set({
+            everythingMenuOverLoadingScreen: !1
+          })
+        }), [Vp]);
+        const qo = Vp !== Cp.t.COSMETIC_SHOP && !gp,
+          Co = Vp === Cp.t.SHOP;
+        async function io() {
+          await async function() {
+            if (!Pp) return;
+            await Pp(), Hp(null)
+          }(), To.b.close()
+        }
+        const Uo = (0, Zp.useRef)(null),
+          ro = (0, Zp.useCallback)((() => null !== Uo.current && (0, np.h)(Uo.current)), []);
+
+        function Vo() {
+          To.b.back()
+        }(0, Zp.useEffect)((() => To.b.registerStepBack((() => !!ro() || !!Pp && (io(), !0)))), [ro, Pp]);
+        const vo = (0, Zp.useMemo)((() => "inGame" === op ? {
+            text: pp("settingsMenu:exitGame"),
+            onClick: () => {
+              (0, Mp.e)()
+            }
+          } : (0, bp.isDiscordClient)() ? {
+            text: pp("settingsMenu:exitGame"),
+            onClick: () => {
+              (0, jp.q)()
+            }
+          } : null), [op, pp]),
+          So = jo && !gp,
+          Ro = "inGame" !== op,
+          Fo = So && Ro,
+          Ao = Ro || Vp === Cp.D;
+        (0, Zp.useLayoutEffect)((() => {
+          if (Fo) return zp.b.set({
+            menuCoversPage: !0
+          }), () => {
+            zp.b.set({
+              menuCoversPage: !1
+            })
+          }
+        }), [Fo]);
+        const yo = (0, Zp.useRef)(null),
+          so = So && !(0, zo.g)(Vp) && "inGame" === op;
+        (0, Np.f)(yo, so, ".EverythingMenuBackButton", "leave"), (0, Np.f)(yo, so, ".EverythingMenuBody", "menu");
+        const Jo = (0, Rp.jsx)("div", {
+          className: dp()("EverythingMenuCloseButtonClickZone", {
+            EverythingMenuCloseButtonInSlot: null !== Yp
+          }),
+          onClick: Vo,
+          children: (0, Rp.jsx)(Op.i, {
+            className: "EverythingMenuCloseButton"
+          })
+        });
+        return (0, Rp.jsx)(Bp.e, {
+          showing: jo,
+          globallyUniqueKey: Oo.c,
+          alwaysMountChildren: !0,
+          keepsMovement: Co,
+          doGameplayStartStopOnShow: "inGame" === op,
+          children: (0, Rp.jsx)(qp.e, {
+            className: dp()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: rp
+            }),
+            show: So,
+            children: (0, Rp.jsx)(Ip.c, {
+              close: Vo,
+              togglePointerLock: !1,
+              closeClassnameList: null !== Yp ? yp.c : void 0,
+              closeOnPressBackground: yp.g,
+              children: (0, Rp.jsxs)("div", {
+                className: "EverythingMenu",
+                ref: yo,
+                style: {
+                  "--everythingMenuBodyBackgroundOpacity": Ao ? "1" : "0.85"
+                },
+                children: [!(0, zo.g)(Vp) && (0, Rp.jsxs)("div", {
+                  className: "EverythingMenuTabList",
+                  children: [(0, Rp.jsxs)("div", {
+                    className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
+                    children: [vo && (0, Rp.jsx)(Op.b, {
+                      className: "EverythingMenuBackButton",
+                      padDestructive: !0,
+                      onClick: vo.onClick,
+                      children: vo.text
+                    }), (0, Rp.jsx)(xp, {}), jo && Fp && (0, Rp.jsx)("div", {
+                      ...Bo,
+                      className: "EverythingMenuWallet",
+                      title: pp("homePage:getPremiumCurrency"),
+                      onClick: () => {
+                        (0, sp.l)({
+                          mode: "self",
+                          source: "menuWallet"
+                        })
+                      },
+                      children: (0, Rp.jsx)(Jp.c, {})
+                    })]
+                  }), (0, Rp.jsxs)("div", {
+                    className: "EverythingMenuTabListInner",
+                    ref: ao,
+                    "data-pad-tabs": "1",
+                    children: [(0, Rp.jsxs)("div", {
+                      ...Io(Cp.t.SETTINGS),
+                      "data-pad-tab": !0,
+                      "data-pad-selected": Vp === Cp.t.SETTINGS ? "true" : void 0,
+                      className: dp()("EverythingMenuTab EverythingMenuTabSettings", {
+                        EverythingMenuTabActive: Vp === Cp.t.SETTINGS
+                      }),
+                      children: [pp("general:settings"), wp("OpenSettings", "pause")]
+                    }), (0, Rp.jsxs)("div", {
+                      ...Io(Cp.t.CUSTOMISATION),
+                      "data-pad-tab": !0,
+                      "data-pad-selected": Vp === Cp.t.CUSTOMISATION ? "true" : void 0,
+                      className: dp()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Vp === Cp.t.CUSTOMISATION
+                      }),
+                      children: [pp("general:player"), wp("OpenCharacterCustomization")]
+                    }), Wp.featureFlags.useSocialFeatures && (0, Rp.jsxs)("div", {
+                      ...Io(Cp.t.SOCIAL),
+                      "data-pad-tab": !0,
+                      "data-pad-selected": Vp === Cp.t.SOCIAL ? "true" : void 0,
+                      className: dp()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Vp === Cp.t.SOCIAL
+                      }),
+                      ...(0, Ep.getAnalyticsClickAttributes)({
+                        id: "social.open_menu",
+                        value: "menu_tab"
+                      }, Vp === Cp.t.SOCIAL),
+                      children: [pp("socialBar:social"), (0, Rp.jsx)(Qp.c, {})]
+                    }), Sp && (0, Rp.jsx)("div", {
+                      ...Io(Cp.t.SEASON_PASS),
+                      "data-pad-tab": !0,
+                      "data-pad-selected": Vp === Cp.t.SEASON_PASS ? "true" : void 0,
+                      className: dp()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Vp === Cp.t.SEASON_PASS
+                      }),
+                      children: (0, hp.F)(pp, Sp.seasonId)
+                    }), bo && iO && (0, Rp.jsx)(Zp.Suspense, {
+                      fallback: bo,
+                      children: (0, Rp.jsx)(iO.Shown, {
+                        children: bo
+                      })
+                    }), (0, Kp.m)(kp) && (0, Rp.jsxs)("div", {
+                      ...Io(Cp.t.COSMETIC_SHOP),
+                      "data-pad-tab": !0,
+                      "data-pad-selected": Vp === Cp.t.COSMETIC_SHOP ? "true" : void 0,
+                      className: dp()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: Vp === Cp.t.COSMETIC_SHOP
+                      }),
+                      children: [(0, Rp.jsx)("span", {
+                        className: "EverythingMenuTabCosmeticShopText",
+                        children: pp("store:title")
+                      }), "new" === Lp && (0, Rp.jsx)(tp.b, {}), Gp && (0, Rp.jsx)("span", {
+                        className: "EverythingMenuTabStoreDot"
+                      })]
+                    }), "inGame" === op && (0, Rp.jsxs)("div", {
+                      ...Io(Cp.t.LOBBY_LEADERBOARD),
+                      "data-pad-tab": !0,
+                      "data-pad-selected": Vp === Cp.t.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: dp()("EverythingMenuTab", {
+                        EverythingMenuTabActive: Vp === Cp.t.LOBBY_LEADERBOARD
+                      }),
+                      children: [pp("general:lobby"), wp("OpenLobbyLeaderboard", "leaderboard")]
+                    })]
+                  }), (0, Rp.jsx)("div", {
+                    className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
+                    children: Jo
+                  })]
+                }), (0, zo.g)(Vp) && null === Yp && Jo, (0, zo.g)(Vp) && null !== Yp && (0, Tp.createPortal)(Jo, Yp), (0, Rp.jsxs)("div", {
+                  ref: Uo,
+                  className: "EverythingMenuBody",
+                  "data-pad-initial-area": !0,
+                  children: [(0, Rp.jsx)(dT, {
+                    show: Vp === Cp.t.SETTINGS,
+                    setBeforeResumeCallback: Hp
+                  }), (0, Rp.jsx)(RT, {
+                    show: Vp === Cp.t.CUSTOMISATION
+                  }), (0, Rp.jsx)(ep.d.Provider, {
+                    value: go,
+                    children: (0, Rp.jsx)(Zp.Suspense, {
+                      fallback: null,
+                      children: (0, Rp.jsx)(Up.d, {
+                        show: Vp === Cp.t.SHOP,
+                        LegacySidebar: Ap
+                      })
+                    })
+                  }), (0, Rp.jsx)(JT, {
+                    show: Vp === Cp.t.LOBBY_LEADERBOARD
+                  }), Fp && (0, Rp.jsx)(zz, {
+                    show: Vp === Cp.t.COSMETIC_SHOP
+                  }), !Fp && (0, Rp.jsx)(Dz, {
+                    show: Vp === Cp.t.COSMETIC_SHOP
+                  }), (0, Rp.jsx)(kz, {
+                    show: Vp === Cp.t.SOCIAL
+                  }), (0, Rp.jsx)(IO, {
+                    show: Vp === Cp.t.SEASON_PASS
+                  }), iO && Vp === Cp.D && (0, Rp.jsx)(Zp.Suspense, {
+                    fallback: null,
+                    children: (0, Rp.jsx)(iO.Body, {})
+                  })]
+                }), (0, Rp.jsx)(Zp.Suspense, {
+                  fallback: null,
+                  children: (0, Rp.jsx)(oo.g, {})
+                }), !(0, Wp.isMobileApp)() && (0, po.k)() && (0, ip.h)(vp.getPlayerRanks()) && (0, Rp.jsx)(qp.e, {
+                  ref: Do,
+                  className: dp()("EverythingMenuBannerDiv", {
+                    EverythingMenuBannerDivShop: Co
+                  }),
+                  show: qo,
+                  "data-pad-hint-bar-avoid": !0,
+                  "data-pad-no-step-in": !0,
+                  children: (0, Rp.jsx)(mp.b, {
+                    info: {
+                      adId: 2,
+                      adType: "leaderboard",
+                      adAlias: "banner_shop"
+                    },
+                    sizeInfo: {
+                      parentRef: Do
+                    },
+                    showing: jo && qo,
+                    verticalAlign: "center",
+                    horizontalAlign: Co ? "end" : "center",
+                    noFillShowBloxdAdProbability: 1
+                  })
+                })]
+              })
+            })
+          })
+        })
+      }))
+  },
+  12344: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Sp,
+      d: () => Vp,
+      h: () => vp
+    });
+    var Zp = gp(2611),
+      Tp = gp(2670),
+      zp = gp(4286),
+      Op = gp(4232),
+      Dp = gp(4291),
+      ap = gp(4338),
+      Bp = gp(4227),
+      Ip = gp(4253),
+      lp = gp(4239),
+      bp = gp(4289);
+    const jp = {
+        ...Bp.t,
+        hudId: "tasks"
+      },
+      qp = {
+        ...Bp.f,
+        hudId: "cosmetics"
+      },
+      Cp = {
+        ...Bp.n,
+        hudId: "scoreboard"
+      },
+      ip = {
+        ...Bp.h,
+        hudId: "emotes"
+      },
+      Up = {
+        ...Bp.k,
+        hudId: "invite"
+      },
+      rp = {
+        ...Bp.C,
+        hudId: "invite"
+      },
+      dp = {
+        id: "CodeEditor",
+        icon: "code",
+        noaAction: null,
+        open: () => {
+          (0, Op.m)(Zp.gameBridge.lookup("localPos", null), "touch_button")
+        }
+      };
+
+    function Vp() {
+      return function(pp, op) {
+        const gp = [...pp, ...op];
+        return (0, ap.N)(Dp.E).flatMap((pp => gp.filter((op => op.hudId === pp))))
+      }(function() {
+        const pp = !!(0, lp.h)("canCustomiseChar"),
+          op = [];
+        return (0, Bp.y)() && op.push(jp), pp && op.push(qp), op.push(Cp, ip), op
+      }(), function() {
+        const pp = (0, Tp.h)("connectedGame", bp.b);
+        return (0, zp.b)() ? [Up] : pp ? [rp] : []
+      }())
+    }
+
+    function vp() {
+      const pp = Vp();
+      return Dp.E.filter((op => !ap.s.has(op) || pp.some((pp => pp.hudId === op))))
+    }
+
+    function Sp() {
+      return {
+        rightOfCamera: (0, Ip.e)() ? Bp.q : null,
+        leftEnd: null === (0, Bp.x)() ? null : dp
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

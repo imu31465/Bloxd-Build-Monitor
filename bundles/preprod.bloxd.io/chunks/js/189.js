@@ -1,214 +1,185 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  9174: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      BloxdMsnAccountSdk: () => hT,
-      MsnSdkAdaptor: () => FT
+  9408: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Op,
+      f: () => Dp
     });
-    var dT = NT(1698),
-      yT = NT(1398),
-      rT = NT(6024),
-      xT = NT(727),
-      YT = NT(2213);
-    const GT = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let oT = null;
+    var Zp = gp(106);
+    const Tp = "AW-16469618203",
+      zp = !(0, Zp.isMobileApp)();
 
-    function VT() {
-      return oT ??= async function() {
-        await (0, yT.d)(GT, {}, !1);
-        for (let TT = 0; TT < 50 && !window.$msstart; TT++) await (0, xT.w)(100)
-      }(), oT
+    function Op() {
+      zp && window.gtag("config", Tp)
     }
-    class hT {
+
+    function Dp() {
+      zp && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${Tp}/ipUBCJKWoJUZEJvcqa09`
+      }) : console.error("window.gtag not defined"))
+    }
+  },
+  9406: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      BloxdFirebaseSdk: () => jp
+    });
+    var Zp = gp(1235),
+      Tp = gp(5724),
+      zp = gp(9408),
+      Op = gp(120),
+      Dp = gp(106),
+      ap = gp(2287),
+      Bp = gp(2799);
+    const Ip = {
+      apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
+      authDomain: "bloxd-ee1aa.firebaseapp.com",
+      projectId: "bloxd-ee1aa",
+      storageBucket: "bloxd-ee1aa.appspot.com",
+      messagingSenderId: "758847442742",
+      appId: "1:758847442742:web:7bb74eb261641e30f02d97"
+    };
+    var lp = gp(2397),
+      bp = gp(2310);
+    class jp {
       constructor() {}
       static async setup() {
-        if (null !== (0, YT.b)()) return new hT;
         try {
-          await Promise.race([VT(), (0, xT.w)(1e4).then((() => {
-            throw new Error("Not loaded after 10000ms")
-          }))])
-        } catch (TT) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", TT), null
-        }
-        return window.$msstart ? new hT : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
-      }
-      async getSignedInUser() {
-        const TT = (0, YT.b)();
-        if (null !== TT) return TT;
-        try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, xT.w)(1e4).then((() => {
-            throw new Error("No answer after 10000ms")
-          }))])
-        } catch (wT) {
-          return "USER_NOT_CONSENTED" !== (null === wT || void 0 === wT ? void 0 : wT.code) && console.error("Failed to get the signed-in MSN Play player:", wT), null
+          return await jp.setupInternal()
+        } catch (pp) {
+          return console.error("Failed to setup Firebase SDK:", pp), null
         }
       }
-      async signIn() {
-        var TT;
-        return null !== (TT = (0, YT.b)()) && void 0 !== TT ? TT : await window.$msstart.signInAsync()
-      }
-    }
-    const mT = 20,
-      WT = {
-        top: [{
-          width: 970,
-          height: 250
-        }, {
-          width: 728,
-          height: 90
-        }, {
-          width: 320,
-          height: 50
-        }],
-        right: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }],
-        left: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }]
-      },
-      BT = {
-        leaderboard: {
-          1: ["right", "left"],
-          5: ["top", "left"]
-        },
-        square: {
-          1: []
-        },
-        skyscraper: {
-          2: []
-        }
-      };
-    class FT extends dT.e {
-      constructor() {
-        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-      }
-      static async setup() {
-        return await VT(), new FT
-      }
-      playVideoAd(TT, wT) {
-        this.playVideoOrRewarded("video", TT, TT)
-      }
-      playRewarded(TT, wT) {
-        this.playVideoOrRewarded("rewarded", TT, wT)
-      }
-      canShowBloxdAd(TT) {
-        for (const wT in BT)
-          if (TT.adId in BT[wT]) return !1;
-        return !0
-      }
-      async renderBanner(TT) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,rT.e)(TT)}: msn placement is already showing so not requesting`);
-        const wT = BT[TT.adType][TT.adId];
-        if ((0, xT.s)(wT)) return void console.warn(`AD ${(0,rT.e)(TT)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const NT = [];
-        for (const dT of wT)
-          for (const TT of WT[dT])
-            if (TT.width <= window.innerWidth - 40 && TT.height <= window.innerHeight - 40) {
-              const wT = {
-                placement: dT,
-                width: TT.width,
-                height: TT.height
-              };
-              if (!NT.some((TT => ST(wT, TT)))) {
-                NT.push(wT);
-                break
-              }
-            } if (NT.length > 0) {
-          console.log(`AD ${(0,rT.e)(TT)}: Attempting to show msn units: `, NT);
-          const wT = NT.map((TT => `${TT.placement}:${TT.width}x${TT.height}`));
-          this.currentlyShowingBannerPlacement = {
-            placementId: (0, rT.e)(TT),
-            renderPromise: window.$msstart.showDisplayAdsAsync(wT).then((() => {
-              console.log(`AD ${(0,rT.e)(TT)}: Successfully request msn banner ad`)
-            })).catch((wT => {
-              console.log(`AD ${(0,rT.e)(TT)}: Error while requesting msn banner ad`, wT)
-            }))
-          }
-        } else console.warn(`AD ${(0,rT.e)(TT)}: couldn't find an msn unit that fit screen size`)
-      }
-      async clearBanner(TT) {
-        null !== this.currentlyShowingBannerPlacement && (0, rT.e)(TT) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,rT.e)(TT)}: Attempting to clear msn banner ads for banner`, TT), await this.clearAllBannerAds())
-      }
-      async clearAllBannerAds() {
-        try {
-          if (this.isCurrentlyClearingAllBanners) return;
-          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (TT) {
-          console.log("AD: Error while clearing all msn banner ads", TT)
-        } finally {
-          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-        }
-      }
-      playVideoOrRewarded(TT, wT, NT) {
-        const dT = wT => {
-          console.error(`AD: Error while playing MSN ${TT} ad: `, wT), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), NT()
-        };
-        if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${TT} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const NT = async () => {
-            try {
-              const NT = await window.$msstart.loadAdsAsync("rewarded" === TT),
-                dT = await window.$msstart.showAdsAsync(NT.instanceId);
-              this.clearAllBannerAds(), await dT.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${TT} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), wT()
-            } catch (NT) {
-              dT(NT)
-            }
+      static async setupInternal() {
+        const pp = await Promise.all([gp.e(325), gp.e(324)]).then((() => gp(42833))),
+          op = await Promise.all([gp.e(325), gp.e(326)]).then((() => gp(42857))),
+          qp = await Promise.all([gp.e(325), gp.e(327)]).then((() => gp(42859))),
+          Cp = pp.initializeApp({
+            ...Ip,
+            measurementId: Tp.bloxdGa4MeasurementId
+          });
+        (0, Tp.setUpGtag)(), window.gtag("config", Tp.bloxdGa4MeasurementId), (0, Tp.markBloxdGa4Configured)(), (0, zp.c)();
+        const ip = op.getAnalytics(Cp),
+          Up = {
+            portal: Op.currentUrl.getSearchParam("portal") || "root",
+            loggedIn: !1
           };
-          window.adStartSoPause(null, {
-            preventMovement: !0
-          }), NT()
-        } else dT(`AD: Can't play MSN ${TT} ad because sdk is not loaded`)
+        op.setUserProperties(ip, Up);
+        const rp = qp.initializeAuth(Cp, {
+          persistence: [qp.indexedDBLocalPersistence, qp.browserLocalPersistence, qp.browserSessionPersistence],
+          popupRedirectResolver: (0, Dp.isMobileApp)() ? void 0 : qp.browserPopupRedirectResolver
+        });
+        qp.useDeviceLanguage(rp);
+        const dp = new qp.GoogleAuthProvider;
+        dp.setCustomParameters({
+          prompt: "select_account"
+        });
+        const Vp = new qp.OAuthProvider(Zp.k[Zp.d.APPLE]),
+          vp = new qp.OAuthProvider(Zp.k[Zp.d.MICROSOFT]);
+        vp.setCustomParameters({
+          prompt: "select_account",
+          tenant: "consumers"
+        });
+        const Sp = {
+          [Zp.d.GOOGLE]: dp,
+          [Zp.d.APPLE]: Vp,
+          [Zp.d.MICROSOFT]: vp
+        };
+        window.gtag("set", {
+          cookie_flags: "SameSite=None;Secure"
+        }), await new Promise((pp => {
+          const op = qp.onIdTokenChanged(rp, (gp => {
+            op(), pp()
+          }))
+        }));
+        const Rp = async pp => {
+          const op = rp.currentUser;
+          return null !== op && (await op.getIdTokenResult(!1)).signInProvider === Zp.k[pp] ? op : null
+        }, Fp = async pp => {
+          var op;
+          const gp = await Rp(pp);
+          if (null === gp) return null;
+          const Tp = gp.providerData.find((op => op.providerId === Zp.k[pp]));
+          return null !== (op = null === Tp || void 0 === Tp ? void 0 : Tp.email) && void 0 !== op ? op : gp.email
+        };
+        class Ap extends jp {
+          setUserProperties(pp) {
+            op.setUserProperties(ip, pp)
+          }
+          onIdTokenChanged(pp) {
+            qp.onIdTokenChanged(rp, pp)
+          }
+          canSignIn() {
+            return !0
+          }
+          async signInWithPopup(pp) {
+            var op;
+            const gp = await qp.signInWithPopup(rp, Sp[pp]);
+            return null !== (op = null === gp || void 0 === gp ? void 0 : gp.user) && void 0 !== op ? op : null
+          }
+          async getCurrentUser(pp) {
+            return await Rp(pp)
+          }
+          async getCurrentUserEmail(pp) {
+            return await Fp(pp)
+          }
+          async signOut(pp) {
+            null !== await this.getCurrentUser(pp) && await qp.signOut(rp)
+          }
+        }
+        async function yp(pp, op) {
+          const gp = await ap.appBridge.request(`${pp}.${op}`, {});
+          if (null === gp) return null;
+          const Zp = "google" === pp ? qp.GoogleAuthProvider.credential(gp.idToken) : Vp.credential({
+            idToken: gp.idToken
+          });
+          return (await qp.signInWithCredential(rp, Zp)).user
+        }
+        class sp extends jp {
+          setUserProperties(pp) {
+            op.setUserProperties(ip, pp)
+          }
+          onIdTokenChanged(pp) {
+            qp.onIdTokenChanged(rp, pp)
+          }
+          canSignIn(pp) {
+            return null !== (0, Bp.c)(pp)
+          }
+          async signInWithPopup(pp) {
+            const op = (0, Bp.c)(pp);
+            if (null === op) return console.warn(`The app can't sign in with ${pp}; check canSignIn first`), null;
+            try {
+              return await yp(op, "signIn")
+            } catch (gp) {
+              if (gp instanceof bp.d && "timeout" === gp.code) return null;
+              throw (0, lp.reportClientError)("login_failed", gp, `app_${op}`), gp
+            }
+          }
+          async getCurrentUser(pp) {
+            const op = await Rp(pp);
+            if (null !== op) return op;
+            const gp = (0, Bp.c)(pp);
+            if (null === gp) return null;
+            try {
+              return await yp(gp, "getCurrentUser")
+            } catch (Zp) {
+              return console.error(`Failed to get the current ${pp} user from the app:`, Zp), null
+            }
+          }
+          async getCurrentUserEmail(pp) {
+            return await Fp(pp)
+          }
+          async signOut(pp) {
+            const op = (0, Bp.c)(pp);
+            null !== op && ap.appBridge.request(`${op}.signOut`, {}).catch((op => {
+              console.error(`Failed to sign out of ${pp} in the app:`, op)
+            })), null !== await Rp(pp) && await qp.signOut(rp)
+          }
+        }
+        return (0, Dp.isMobileApp)() ? (await ap.appBridge.ready, new sp) : new Ap
       }
-    }
-
-    function RT(TT) {
-      let wT, NT;
-      switch (TT.placement) {
-        case "top":
-          wT = (window.innerWidth - TT.width) / 2, NT = mT;
-          break;
-        case "right":
-          wT = window.innerWidth - TT.width - mT, NT = window.innerHeight / 2 - TT.height / 2 - 10;
-          break;
-        case "left":
-          wT = mT, NT = window.innerHeight / 2 - TT.height / 2 - 10
-      }
-      return {
-        x1: wT,
-        y1: NT,
-        x2: wT + TT.width,
-        y2: NT + TT.height
-      }
-    }
-
-    function ST(TT, wT) {
-      const NT = RT(TT),
-        dT = RT(wT);
-      return !(NT.x2 <= dT.x1 || dT.x2 <= NT.x1 || NT.y2 <= dT.y1 || dT.y2 <= NT.y1)
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

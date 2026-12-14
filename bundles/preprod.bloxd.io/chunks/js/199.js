@@ -1,595 +1,285 @@
 export const id = 199;
 export const ids = [199];
 export const modules = {
-  40474: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => RT,
-      g: () => AT,
-      k: () => WT,
-      m: () => MT,
-      o: () => mT,
-      r: () => DT,
-      t: () => ST
-    });
-    var dT = NT(37346),
-      yT = NT(4103),
-      rT = NT(4105),
-      xT = NT(11384),
-      YT = NT(1826),
-      GT = NT(40089),
-      oT = NT(78),
-      VT = NT(93),
-      hT = NT(1513);
-
-    function mT() {
-      var TT;
-      return (0, YT.j)(yT.h, (0, yT.D)()), (0, hT.jsx)(hT.Fragment, {
-        children: null === (TT = (0, yT.D)()) || void 0 === TT ? void 0 : TT.content
-      })
-    }
-
-    function WT(TT) {
-      var wT;
-      let {
-        show: NT
-      } = TT;
-      (0, YT.j)(yT.h, (0, yT.D)());
-      const GT = null === (wT = (0, yT.D)()) || void 0 === wT ? void 0 : wT.menu;
-      return (0, oT.useEffect)((() => {
-        var TT;
-        NT || (null === GT || void 0 === GT || null === (TT = GT.onClose) || void 0 === TT || TT.call(GT), (0, rT.o)())
-      }), [NT, GT]), (0, oT.useEffect)((() => NT ? (0, xT.f)(rT.u, rT.f) : void 0), [NT]), (0, hT.jsx)(dT.e, {
-        showing: NT,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === GT || void 0 === GT ? void 0 : GT.content
-      })
-    }
-    const BT = new Map;
-
-    function FT(TT) {
-      let wT = BT.get(TT);
-      return wT || (wT = new GT.e, BT.set(TT, wT)), wT
-    }
-
-    function RT(TT) {
-      let {
-        placement: wT = "bottom"
-      } = TT;
-      const NT = (0, oT.useRef)(null);
-      return (0, oT.useLayoutEffect)((() => FT(wT).claim(NT.current)), [wT]), (0, hT.jsx)("div", {
-        ref: NT,
-        id: `clientGameHud-${wT}`,
-        style: {
-          display: "contents"
-        }
-      })
-    }
-
-    function ST(TT) {
-      return (0, GT.h)(FT(TT))
-    }
-
-    function AT(TT) {
-      let {
-        children: wT,
-        placement: NT = "bottom"
-      } = TT;
-      const dT = ST(NT);
-      return dT ? (0, VT.createPortal)(wT, dT) : null
-    }
-    const DT = new GT.e;
-
-    function MT() {
-      const TT = (0, GT.h)(DT);
-      return (0, hT.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === TT ? void 0 : {
-          "--top-hud-floor": `${TT}px`
-        },
-        children: (0, hT.jsx)(RT, {
-          placement: "topCentre"
-        })
-      })
-    }
+  11054: (pp, op) => {
+    var gp = "youtube",
+      Zp = [61802],
+      Tp = "f167",
+      zp = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
+    op.d = {
+      prefix: "fab",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.g = op.d
   },
-  37346: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => rT
-    });
-    var dT = NT(6498),
-      yT = NT(6485);
-
-    function rT(TT) {
-      let {
-        children: wT,
-        showing: NT,
-        globallyUniqueKey: rT,
-        alwaysMountChildren: xT = !1,
-        doGameplayStartStopOnShow: YT = !0,
-        keepsMovement: GT = !1
-      } = TT;
-      return (0, yT.b)(!0, NT, rT, GT), (0, dT.e)(YT, NT), NT || xT ? wT : null
-    }
+  40681: (pp, op) => {
+    var gp = "anchor",
+      Zp = [9875],
+      Tp = "f13d",
+      zp = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    op.d = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.h = op.d
   },
-  37589: (TT, wT, NT) => {
-    NT.d(wT, {
-      A: () => MT,
-      B: () => uT,
-      E: () => mT,
-      F: () => UT,
-      c: () => AT,
-      e: () => ST,
-      g: () => FT,
-      i: () => RT,
-      m: () => GT,
-      n: () => oT,
-      r: () => VT,
-      u: () => hT,
-      w: () => DT
+  9667: (pp, op) => {
+    Object.defineProperty(op, "__esModule", {
+      value: !0
     });
-    var dT = NT(78),
-      yT = NT(4720),
-      rT = NT(4203),
-      xT = NT(32),
-      YT = NT(6174);
-    const GT = 8,
-      oT = "InGameHeaderContainer",
-      VT = "TopRightElements",
-      hT = "TopRightAlerts";
-
-    function mT(TT) {
-      const [wT] = (0, yT.e)(), [NT, rT] = (0, dT.useState)(!1);
-      return (0, dT.useLayoutEffect)((() => {
-        if (!TT) return;
-        const wT = document.querySelector(`.${oT}`),
-          NT = document.querySelector(`.${VT}`),
-          dT = () => {
-            const dT = TT.getBoundingClientRect(),
-              yT = wT ? wT.getBoundingClientRect().right : 0,
-              xT = NT ? NT.getBoundingClientRect().left : window.innerWidth,
-              YT = dT.left < yT + GT,
-              oT = dT.right > xT - GT;
-            rT(YT || oT)
-          };
-        dT();
-        const yT = new ResizeObserver(dT);
-        return yT.observe(TT), wT && yT.observe(wT), NT && yT.observe(NT), () => {
-          yT.disconnect()
-        }
-      }), [TT, wT]), NT
-    }
-    const WT = `.InGameUi .${oT}`,
-      BT = [WT, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      FT = `.InGameUi .${VT}`,
-      RT = `${FT} .${YT.c}`,
-      ST = "cornerPushed",
-      AT = 1e3;
-
-    function DT(TT, wT, NT) {
-      for (const dT of NT) wT.includes(dT) || TT.observe(dT);
-      for (const dT of wT) NT.includes(dT) || TT.unobserve(dT);
-      return NT
-    }
-
-    function MT(TT, wT) {
-      return fT(TT).some((TT => kT(TT, wT)))
-    }
-
-    function uT(TT, wT) {
-      return fT(TT).some((TT => {
-        var NT;
-        return TT.getBoundingClientRect().bottom > wT.top && 0 !== (null === (NT = TT.closest(`.${YT.h}-exit`)) || void 0 === NT ? void 0 : NT.getBoundingClientRect().height) && kT(TT, wT)
-      }))
-    }
-
-    function fT(TT) {
-      return Array.from(TT.querySelectorAll(`:scope > .${YT.h} .NotificationToast`))
-    }
-
-    function kT(TT, wT) {
-      const NT = TT.getBoundingClientRect(),
-        dT = new DOMMatrixReadOnly(getComputedStyle(TT).transform).m41;
-      return NT.width > 0 && wT.left < NT.right - dT + GT && wT.right > NT.left - dT - GT
-    }
-    const XT = {
-      top: null,
-      bottom: null,
-      belowToasts: null
-    };
-
-    function UT(TT) {
-      let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TT,
-        NT = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        yT = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [YT, oT] = (0, dT.useState)(XT), VT = (0, dT.useRef)(null);
-      return (0, dT.useLayoutEffect)((() => {
-        if (!TT) return;
-        const dT = new ResizeObserver((() => {
-          fT()
-        }));
-        dT.observe(TT), wT && wT !== TT && dT.observe(wT);
-        let YT = [],
-          mT = null;
-
-        function ST(TT, wT, NT) {
-          oT((dT => dT.top === TT && dT.bottom === wT && dT.belowToasts === NT ? dT : {
-            top: TT,
-            bottom: wT,
-            belowToasts: NT
-          }))
-        }
-
-        function uT(TT) {
-          var NT, dT;
-          const yT = null !== (NT = null === wT || void 0 === wT || null === (dT = wT.offsetParent) || void 0 === dT ? void 0 : dT.getBoundingClientRect().top) && void 0 !== NT ? NT : 0;
-          return Math.ceil(TT + GT / 2) - Math.round(yT)
-        }
-
-        function fT() {
-          var wT;
-          const rT = TT.getBoundingClientRect(),
-            xT = Math.ceil(rT.bottom),
-            oT = function() {
-              var TT, wT;
-              const NT = BT.map((TT => document.querySelector(TT))).filter((TT => null !== TT));
-              mT = yT ? document.querySelector(RT) : null;
-              const rT = null === (TT = mT) || void 0 === TT ? void 0 : TT.closest(FT),
-                xT = null === (wT = mT) || void 0 === wT ? void 0 : wT.closest(`.${hT}`);
-              return YT = DT(dT, YT, mT && rT && xT ? [...NT, mT, rT, xT] : NT), NT
-            }(),
-            VT = function(TT) {
-              if (!mT) return null;
-              const wT = mT.getBoundingClientRect();
-              return wT.height <= 0 ? null : MT(mT, TT) ? uT(wT.bottom) : null
-            }(rT),
-            AT = oT.filter((TT => {
-              const wT = TT.getBoundingClientRect();
-              return wT.width > 0 && wT.height > 0 && rT.left < wT.right + GT && rT.right > wT.left - GT
-            }));
-          if (0 === AT.length && !NT) return void ST(null, xT, VT);
-          const fT = oT.find((TT => TT.matches(WT)));
-          ST(uT(Math.max(null !== (wT = null === fT || void 0 === fT ? void 0 : fT.getBoundingClientRect().bottom) && void 0 !== wT ? wT : 0, ...AT.map((TT => TT.getBoundingClientRect().bottom)))), xT, VT)
-        }
-        VT.current = fT;
-        const kT = setInterval(fT, AT);
-        fT(), window.addEventListener("resize", fT);
-        const XT = (0, xT.i)(rT.f, fT);
-        return () => {
-          VT.current = null, dT.disconnect(), clearInterval(kT), window.removeEventListener("resize", fT), XT()
-        }
-      }), [TT, wT, NT, yT]), (0, dT.useLayoutEffect)((() => {
-        var TT;
-        null === (TT = VT.current) || void 0 === TT || TT.call(VT)
-      }), [YT.top, YT.belowToasts]), YT
-    }
+    var gp = "bolt",
+      Zp = [9889, "zap"],
+      Tp = "f0e7",
+      zp = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    op.definition = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [448, 512, Zp, Tp, zp]
+    }, op.faBolt = op.definition, op.prefix = "fas", op.iconName = gp, op.width = 448, op.height = 512, op.ligatures = Zp, op.unicode = Tp, op.svgPathData = zp, op.aliases = Zp
   },
-  40498: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT,
-      e: () => yT,
-      i: () => rT
-    });
-    var dT = NT(78);
-
-    function yT(TT) {
-      return YT(TT, GT)
-    }
-
-    function rT(TT) {
-      return YT(TT, oT)
-    }
-
-    function xT(TT) {
-      return `${Math.floor(TT/60)}:${String(TT%60).padStart(2,"0")}`
-    }
-
-    function YT(TT, wT) {
-      const [, NT] = (0, dT.useState)(null);
-      return (0, dT.useEffect)((() => {
-        if (0 === TT) return;
-        const dT = window.setInterval((() => {
-          const dT = wT(TT);
-          NT((wT => (null === wT || void 0 === wT ? void 0 : wT.endsAt) === TT && wT.value === dT ? wT : {
-            endsAt: TT,
-            value: dT
-          }))
-        }), 250);
-        return () => {
-          window.clearInterval(dT)
-        }
-      }), [TT, wT]), wT(TT)
-    }
-
-    function GT(TT) {
-      return (TT - performance.now()) / 1e3
-    }
-
-    function oT(TT) {
-      return Math.max(0, Math.ceil(GT(TT)))
-    }
+  9765: (pp, op) => {
+    var gp = "circle",
+      Zp = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      Tp = "f111",
+      zp = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    op.c = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.e = op.c
   },
-  11384: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => rT,
-      f: () => yT
-    });
-    let dT = null;
-    const yT = function(TT) {
-        const wT = {
-          cycle: TT,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return dT = wT, () => {
-          dT === wT && (dT = null)
-        }
-      },
-      rT = () => {
-        var TT;
-        return null !== (TT = dT) && void 0 !== TT && TT.canCycle() ? dT.cycle : null
-      }
+  40686: (pp, op) => {
+    var gp = "cloud",
+      Zp = [9729],
+      Tp = "f0c2",
+      zp = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    op.d = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.h = op.d
   },
-  64083: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => dT,
-      e: () => rT
-    });
-    const dT = 1 / .6,
-      yT = {
-        kind: "smokePuff"
-      };
-    class rT {
-      constructor(TT, wT, NT) {
-        this.style = TT, this.capacity = wT, this.half = NT, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
-      }
-      emit(TT, wT, NT) {
-        var dT;
-        let yT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (NT === this.lastFrame) return !1;
-        if (this.lastFrame = NT, this.hidden) return !0;
-        this.particles && !this.particles.isLive() && this.dispose();
-        const rT = null !== (dT = this.particles) && void 0 !== dT ? dT : this.make(TT, wT, NT);
-        return rT && (rT.moveTo(wT, this.half), rT.emit(yT)), !0
-      }
-      make(TT, wT, NT) {
-        if (NT - this.failedFrame < this.retryFrames && NT >= this.failedFrame) return null;
-        const rT = TT.createParticles(function(TT, wT) {
-          var NT;
-          const [
-            [rT, xT, YT],
-            [GT, oT, VT]
-          ] = TT.colours, [hT, mT] = "number" === typeof TT.alpha ? [TT.alpha, TT.alpha] : TT.alpha, WT = {
-            minColor: [rT, xT, YT, hT],
-            maxColor: [GT, oT, VT, mT]
-          }, BT = [{
-            timeFraction: 0,
-            ...WT
-          }];
-          return TT.hold && BT.push({
-            timeFraction: TT.hold,
-            ...WT
-          }), BT.push({
-            timeFraction: 1,
-            minColor: [rT, xT, YT, 0],
-            maxColor: [GT, oT, VT, 0]
-          }), {
-            texture: null !== (NT = TT.texture) && void 0 !== NT ? NT : TT.soft ? yT : "square_particle",
-            capacity: wT,
-            minLifeTime: TT.life[0] / dT,
-            maxLifeTime: TT.life[1] / dT,
-            minEmitPower: TT.power[0] * dT,
-            maxEmitPower: TT.power[1] * dT,
-            minSize: TT.size[0],
-            maxSize: TT.size[1],
-            emitRate: 0,
-            gravity: [0, TT.lift * dT * dT, 0],
-            dir1: [-TT.spread, 1, -TT.spread],
-            dir2: [TT.spread, 1, TT.spread],
-            colorGradients: BT,
-            blendMode: TT.blendMode
-          }
-        }(this.style, this.capacity), {
-          pos: wT,
-          half: this.half
-        });
-        return rT.isLive() ? (this.retryFrames = 0, this.particles = rT, rT) : (rT.dispose(), this.failedFrame = NT, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
-      }
-      hide() {
-        this.hidden = !0, this.dispose()
-      }
-      dispose() {
-        var TT;
-        null === (TT = this.particles) || void 0 === TT || TT.stop(), this.particles = null, this.retryFrames = 0
-      }
-    }
+  40692: (pp, op) => {
+    var gp = "club",
+      Zp = [9827],
+      Tp = "f327",
+      zp = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    op.e = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.g = op.e
   },
-  64583: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => yT
-    });
-    var dT = NT(120);
-    class yT {
-      constructor(TT, wT) {
-        this.api = TT, this.style = wT, this.tier = void 0, this.boxHalfExtents = void 0, this.system = null, this.at = [0, 0, 0], this.last = [0, 0, 0], this.budget = 0, this.lastMs = 0, this.roofed = !1, this.nextRoofCheckMs = 0, this.tier = (0, dT.isMobile)() ? wT.touch : wT.desktop;
-        const {
-          half: NT,
-          low: yT,
-          high: rT
-        } = wT.box;
-        this.boxHalfExtents = [NT, (rT - yT) / 2, NT]
-      }
-      onAfterRender(TT) {
-        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const NT = performance.now(),
-          dT = 0 === this.lastMs ? 0 : Math.min(NT - this.lastMs, 250) / 1e3;
-        this.lastMs = NT;
-        const {
-          half: yT,
-          low: rT,
-          high: xT
-        } = this.style.box, YT = Math.hypot(TT[0] - this.last[0], TT[1] - this.last[1], TT[2] - this.last[2]) > yT;
-        if (this.last[0] = TT[0], this.last[1] = TT[1], this.last[2] = TT[2], YT && this.dispose(), (YT || NT >= this.nextRoofCheckMs) && (this.nextRoofCheckMs = NT + 250, this.roofed = this.hasRoof(TT)), !this.api.particlesEnabled()) return void this.dispose();
-        const GT = this.tier.perS * wT;
-        if (this.roofed || GT <= 0) return void(this.budget = 0);
-        const oT = this.at;
-        let VT;
-        oT[0] = TT[0], oT[1] = TT[1] + (rT + xT) / 2, oT[2] = TT[2], this.system ? (this.budget = Math.min(this.budget + GT * dT, GT / 4), VT = Math.floor(this.budget), this.budget -= VT) : (this.system = this.api.createParticles({
-          ...this.style.particles,
-          capacity: this.tier.capacity,
-          emitRate: 0
-        }, {
-          pos: oT,
-          half: this.boxHalfExtents
-        }), VT = this.style.prefill ? Math.floor(this.tier.capacity / 2) : 0), VT > 0 && (this.system.moveTo(oT, this.boxHalfExtents), this.system.emit(VT))
-      }
-      isRoofed() {
-        return this.roofed
-      }
-      dispose() {
-        var TT;
-        null === (TT = this.system) || void 0 === TT || TT.dispose(), this.system = null
-      }
-      hasRoof(TT) {
-        let [wT, NT, dT] = TT;
-        const yT = Math.floor(wT),
-          rT = Math.floor(dT);
-        let xT = 0;
-        for (let YT = Math.floor(NT) + 1; YT <= Math.floor(NT) + this.style.box.high; YT++)
-          if (xT = this.api.isSolidToPlayerBlockId(this.api.getBlockId(yT, YT, rT)) ? xT + 1 : 0, xT >= this.style.roofThickness) return !0;
-        return !1
-      }
-    }
+  40699: (pp, op) => {
+    var gp = "diamond",
+      Zp = [9830],
+      Tp = "f219",
+      zp = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    op.c = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.f = op.c
   },
-  64588: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => hT,
-      f: () => GT
-    });
-    var dT = NT(3777),
-      yT = NT(64083);
-
-    function rT(TT, wT, NT, dT) {
-      let [yT, rT, xT] = TT;
-      return [{
-        timeFraction: 0,
-        minColor: [yT, rT, xT, 0]
-      }, {
-        timeFraction: NT,
-        minColor: [yT, rT, xT, wT]
-      }, {
-        timeFraction: dT,
-        minColor: [yT, rT, xT, wT]
-      }, {
-        timeFraction: 1,
-        minColor: [yT, rT, xT, 0]
-      }]
-    }
-    const xT = [8, 12],
-      YT = .3,
-      GT = {
-        box: {
-          half: 20,
-          low: -2,
-          high: 16
-        },
-        desktop: {
-          capacity: 900,
-          perS: 80
-        },
-        touch: {
-          capacity: 360,
-          perS: 34
-        },
-        particles: {
-          texture: {
-            kind: "smokePuff"
-          },
-          minLifeTime: xT[0] / yT.c,
-          maxLifeTime: xT[1] / yT.c,
-          minEmitPower: 1.1 * yT.c * .8,
-          maxEmitPower: 1.1 * yT.c * 1.2,
-          minSize: .05,
-          maxSize: .13,
-          gravity: [0, 0, 0],
-          dir1: [-.3, -1, -.3],
-          dir2: [YT, -1, YT],
-          colorGradients: rT([245, 250, 255], .9, .12, .85),
-          blendMode: dT.g.Standard
-        },
-        prefill: !0,
-        roofThickness: 4
-      },
-      oT = [.9, 1.2],
-      VT = [.04, .1],
-      hT = {
-        box: {
-          half: 16,
-          low: -2,
-          high: 14
-        },
-        desktop: {
-          capacity: 1200,
-          perS: 900
-        },
-        touch: {
-          capacity: 480,
-          perS: 360
-        },
-        particles: {
-          texture: "square_particle",
-          minLifeTime: oT[0] / yT.c,
-          maxLifeTime: oT[1] / yT.c,
-          minEmitPower: 14 * yT.c * .9,
-          maxEmitPower: 14 * yT.c * 1.1,
-          minSize: .04,
-          maxSize: .07,
-          gravity: [0, 0, 0],
-          dir1: [VT[0], -1, VT[0]],
-          dir2: [VT[1], -1, VT[1]],
-          colorGradients: rT([190, 210, 235], .6, .08, .9),
-          blendMode: dT.g.Standard
-        },
-        prefill: !1,
-        roofThickness: 1
-      }
+  10086: (pp, op) => {
+    var gp = "flag",
+      Zp = [127988, 61725],
+      Tp = "f024",
+      zp = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    op.e = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [448, 512, Zp, Tp, zp]
+    }, op.g = op.e
   },
-  40089: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => yT,
-      h: () => rT
+  10214: (pp, op) => {
+    var gp = "heart",
+      Zp = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      Tp = "f004",
+      zp = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    op.b = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.c = op.b
+  },
+  40705: (pp, op) => {
+    var gp = "hexagon",
+      Zp = [11043],
+      Tp = "f312",
+      zp = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    op.c = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.d = op.c
+  },
+  10413: (pp, op) => {
+    var gp = "moon",
+      Zp = [127769, 9214],
+      Tp = "f186",
+      zp = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    op.b = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.d = op.b
+  },
+  10484: (pp, op) => {
+    var gp = "person-military-pointing",
+      Zp = [],
+      Tp = "e54a",
+      zp = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
+    op.d = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.g = op.d
+  },
+  9503: (pp, op) => {
+    Object.defineProperty(op, "__esModule", {
+      value: !0
     });
-    var dT = NT(78);
-    class yT {
-      constructor() {
-        this.value = null, this.listeners = new Set
-      }
-      set(TT) {
-        if (TT !== this.value) {
-          this.value = TT;
-          for (const TT of this.listeners) TT()
-        }
-      }
-      claim(TT) {
-        return this.set(TT), () => {
-          this.value === TT && this.set(null)
-        }
-      }
-      get() {
-        return this.value
-      }
-      subscribe(TT) {
-        return this.listeners.add(TT), () => {
-          this.listeners.delete(TT)
-        }
-      }
-    }
-
-    function rT(TT) {
-      const [wT, NT] = (0, dT.useState)((() => TT.get()));
-      return (0, dT.useEffect)((() => (NT(TT.get()), TT.subscribe((() => {
-        NT(TT.get())
-      })))), [TT]), wT
-    }
+    var gp = "plus",
+      Zp = [10133, 61543, "add"],
+      Tp = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    op.definition = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [448, 512, Zp, "2b", Tp]
+    }, op.faPlus = op.definition, op.prefix = "fas", op.iconName = gp, op.width = 448, op.height = 512, op.ligatures = Zp, op.unicode = "2b", op.svgPathData = Tp, op.aliases = Zp
+  },
+  10651: (pp, op) => {
+    var gp = "snowflake",
+      Zp = [10052, 10054],
+      Tp = "f2dc",
+      zp = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    op.b = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.d = op.b
+  },
+  40709: (pp, op) => {
+    var gp = "spade",
+      Zp = [9824],
+      Tp = "f2f4",
+      zp = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    op.c = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.g = op.c
+  },
+  10657: (pp, op) => {
+    var gp = "sparkle",
+      Zp = [],
+      Tp = "e5d6",
+      zp = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
+    op.b = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.c = op.b
+  },
+  40714: (pp, op) => {
+    var gp = "square",
+      Zp = [9632, 9723, 9724, 61590],
+      Tp = "f0c8",
+      zp = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    op.c = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [448, 512, Zp, Tp, zp]
+    }, op.f = op.c
+  },
+  10670: (pp, op) => {
+    var gp = "star",
+      Zp = [11088, 61446],
+      Tp = "f005",
+      zp = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    op.d = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.g = op.d
+  },
+  40719: (pp, op) => {
+    var gp = [9728],
+      Zp = "f185",
+      Tp = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    op.d = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, gp, Zp, Tp]
+    }, op.h = op.d
+  },
+  40721: (pp, op) => {
+    var gp = "triangle",
+      Zp = [9650],
+      Tp = "f2ec",
+      zp = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    op.d = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.e = op.d
+  },
+  10737: (pp, op) => {
+    var gp = "trophy",
+      Zp = [127942],
+      Tp = "f091",
+      zp = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    op.c = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [512, 512, Zp, Tp, zp]
+    }, op.d = op.c
+  },
+  10759: (pp, op) => {
+    var gp = "user",
+      Zp = [128100, 62144, 62470, "user-alt", "user-large"],
+      Tp = "f007",
+      zp = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
+    op.d = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [448, 512, Zp, Tp, zp]
+    }, op.h = op.d
+  },
+  10890: (pp, op) => {
+    Object.defineProperty(op, "__esModule", {
+      value: !0
+    });
+    var gp = "wifi",
+      Zp = ["wifi-3", "wifi-strong"],
+      Tp = "f1eb",
+      zp = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
+    op.definition = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.faWifi = op.definition, op.prefix = "fas", op.iconName = gp, op.width = 576, op.height = 512, op.ligatures = Zp, op.unicode = Tp, op.svgPathData = zp, op.aliases = Zp
+  },
+  10907: (pp, op) => {
+    var gp = "wrench",
+      Zp = [128295],
+      Tp = "f0ad",
+      zp = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
+    op.e = {
+      prefix: "fas",
+      iconName: gp,
+      icon: [576, 512, Zp, Tp, zp]
+    }, op.h = op.e
+  },
+  10923: (pp, op, gp) => {
+    var Zp = gp(9667);
+    op.e = {
+      prefix: Zp.prefix,
+      iconName: Zp.iconName,
+      icon: [Zp.width, Zp.height, Zp.aliases, Zp.unicode, Zp.svgPathData]
+    }, op.g = op.e, Zp.prefix, Zp.iconName, Zp.width, Zp.height, Zp.aliases, Zp.unicode, Zp.svgPathData, Zp.aliases
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

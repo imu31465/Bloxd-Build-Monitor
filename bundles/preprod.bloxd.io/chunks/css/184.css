@@ -283,7 +283,7 @@
   box-shadow: 0 6px 10px rgba(23, 29, 51, .6);
   padding: .75rem;
   position: sticky;
-  top: 0;
+  top: calc(var(--tabbedMenuCornerClear, 0px)*-1);
   z-index: 1
 }
 

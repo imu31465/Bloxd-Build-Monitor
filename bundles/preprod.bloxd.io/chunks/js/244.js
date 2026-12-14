@@ -1,382 +1,363 @@
 export const id = 244;
 export const ids = [244];
 export const modules = {
-  41107: (TT, wT, NT) => {
-    var dT = NT(41114);
-
-    function yT(TT) {
-      for (var wT, NT, yT = 0, rT = TT.length, xT = 0; xT < TT.length;) {
-        for (wT = TT[xT], NT = 0; xT < rT && TT[xT] === wT;) ++xT, ++NT;
-        yT += dT.log2(NT) / 7 | 0, yT += dT.log2(wT >>> 0) / 7 | 0, yT += 2
-      }
-      return yT
-    }
-    wT.size = yT, wT.encode = function(TT, wT) {
-      wT || (wT = new Uint8Array(yT(TT)));
-      for (var NT, dT, rT = 0, xT = wT.length, YT = 0; YT < TT.length;) {
-        for (NT = TT[YT], dT = 0; YT < TT.length && TT[YT] === NT;) ++YT, ++dT;
-        for (; rT < xT && dT >= 128;) wT[rT++] = 128 + (127 & dT), dT >>>= 7;
-        if (rT >= xT) throw new Error("RLE buffer overflow");
-        for (wT[rT++] = dT, NT >>>= 0; rT < xT && NT >= 128;) wT[rT++] = 128 + (127 & NT), NT >>>= 7;
-        if (rT >= xT) throw new Error("RLE buffer overflow");
-        wT[rT++] = NT
-      }
-      return wT
-    }, wT.decode = function(TT, wT) {
-      for (var NT, dT, yT, rT, xT = wT.length, YT = TT.length, GT = 0, oT = 0; oT < YT;) {
-        for (NT = 0, dT = 0; oT < YT && TT[oT] >= 128;) NT += (127 & TT[oT++]) << dT, dT += 7;
-        if (NT += TT[oT++] << dT, oT >= YT) throw new Error("RLE buffer underrun");
-        if (GT + NT > xT) throw new Error("Chunk buffer overflow");
-        for (yT = 0, dT = 0; oT < YT && TT[oT] >= 128;) yT += (127 & TT[oT++]) << dT, dT += 7;
-        if (oT >= YT) throw new Error("RLE buffer underrun");
-        for (yT += TT[oT++] << dT, rT = 0; rT < NT; ++rT) wT[GT++] = yT
-      }
-      return wT
-    }
-  },
-  41114: (TT, wT) => {
-    function NT(TT) {
-      var wT = 32;
-      return (TT &= -TT) && wT--, 65535 & TT && (wT -= 16), 16711935 & TT && (wT -= 8), 252645135 & TT && (wT -= 4), 858993459 & TT && (wT -= 2), 1431655765 & TT && (wT -= 1), wT
-    }
-    wT.INT_BITS = 32, wT.INT_MAX = 2147483647, wT.INT_MIN = -1 << 31, wT.sign = function(TT) {
-      return (TT > 0) - (TT < 0)
-    }, wT.abs = function(TT) {
-      var wT = TT >> 31;
-      return (TT ^ wT) - wT
-    }, wT.min = function(TT, wT) {
-      return wT ^ (TT ^ wT) & -(TT < wT)
-    }, wT.max = function(TT, wT) {
-      return TT ^ (TT ^ wT) & -(TT < wT)
-    }, wT.isPow2 = function(TT) {
-      return !(TT & TT - 1) && !!TT
-    }, wT.log2 = function(TT) {
-      var wT, NT;
-      return wT = (TT > 65535) << 4, wT |= NT = ((TT >>>= wT) > 255) << 3, wT |= NT = ((TT >>>= NT) > 15) << 2, (wT |= NT = ((TT >>>= NT) > 3) << 1) | (TT >>>= NT) >> 1
-    }, wT.log10 = function(TT) {
-      return TT >= 1e9 ? 9 : TT >= 1e8 ? 8 : TT >= 1e7 ? 7 : TT >= 1e6 ? 6 : TT >= 1e5 ? 5 : TT >= 1e4 ? 4 : TT >= 1e3 ? 3 : TT >= 100 ? 2 : TT >= 10 ? 1 : 0
-    }, wT.popCount = function(TT) {
-      return 16843009 * ((TT = (858993459 & (TT -= TT >>> 1 & 1431655765)) + (TT >>> 2 & 858993459)) + (TT >>> 4) & 252645135) >>> 24
-    }, wT.countTrailingZeros = NT, wT.nextPow2 = function(TT) {
-      return TT += 0 === TT, --TT, TT |= TT >>> 1, TT |= TT >>> 2, TT |= TT >>> 4, TT |= TT >>> 8, (TT |= TT >>> 16) + 1
-    }, wT.prevPow2 = function(TT) {
-      return TT |= TT >>> 1, TT |= TT >>> 2, TT |= TT >>> 4, TT |= TT >>> 8, (TT |= TT >>> 16) - (TT >>> 1)
-    }, wT.parity = function(TT) {
-      return TT ^= TT >>> 16, TT ^= TT >>> 8, TT ^= TT >>> 4, 27030 >>> (TT &= 15) & 1
-    };
-    var dT = new Array(256);
-    ! function(TT) {
-      for (var wT = 0; wT < 256; ++wT) {
-        var NT = wT,
-          dT = wT,
-          yT = 7;
-        for (NT >>>= 1; NT; NT >>>= 1) dT <<= 1, dT |= 1 & NT, --yT;
-        TT[wT] = dT << yT & 255
-      }
-    }(dT), wT.reverse = function(TT) {
-      return dT[255 & TT] << 24 | dT[TT >>> 8 & 255] << 16 | dT[TT >>> 16 & 255] << 8 | dT[TT >>> 24 & 255]
-    }, wT.interleave2 = function(TT, wT) {
-      return (TT = 1431655765 & ((TT = 858993459 & ((TT = 252645135 & ((TT = 16711935 & ((TT &= 65535) | TT << 8)) | TT << 4)) | TT << 2)) | TT << 1)) | (wT = 1431655765 & ((wT = 858993459 & ((wT = 252645135 & ((wT = 16711935 & ((wT &= 65535) | wT << 8)) | wT << 4)) | wT << 2)) | wT << 1)) << 1
-    }, wT.deinterleave2 = function(TT, wT) {
-      return (TT = 65535 & ((TT = 16711935 & ((TT = 252645135 & ((TT = 858993459 & ((TT = TT >>> wT & 1431655765) | TT >>> 1)) | TT >>> 2)) | TT >>> 4)) | TT >>> 16)) << 16 >> 16
-    }, wT.interleave3 = function(TT, wT, NT) {
-      return TT = 1227133513 & ((TT = 3272356035 & ((TT = 251719695 & ((TT = 4278190335 & ((TT &= 1023) | TT << 16)) | TT << 8)) | TT << 4)) | TT << 2), (TT |= (wT = 1227133513 & ((wT = 3272356035 & ((wT = 251719695 & ((wT = 4278190335 & ((wT &= 1023) | wT << 16)) | wT << 8)) | wT << 4)) | wT << 2)) << 1) | (NT = 1227133513 & ((NT = 3272356035 & ((NT = 251719695 & ((NT = 4278190335 & ((NT &= 1023) | NT << 16)) | NT << 8)) | NT << 4)) | NT << 2)) << 2
-    }, wT.deinterleave3 = function(TT, wT) {
-      return (TT = 1023 & ((TT = 4278190335 & ((TT = 251719695 & ((TT = 3272356035 & ((TT = TT >>> wT & 1227133513) | TT >>> 2)) | TT >>> 4)) | TT >>> 8)) | TT >>> 16)) << 22 >> 22
-    }, wT.nextCombination = function(TT) {
-      var wT = TT | TT - 1;
-      return wT + 1 | (~wT & -~wT) - 1 >>> NT(TT) + 1
-    }
-  },
-  41103: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      emptyColumnHeight: () => DT,
-      loadHeatmapSchematic: () => MT,
-      readSchematicBlocks: () => uT
+  41323: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Ip,
+      g: () => ap
     });
-    var dT = NT(3307),
-      yT = NT.n(dT),
-      rT = NT(3263),
-      xT = NT(41107),
-      YT = NT(884),
-      GT = NT(12068),
-      oT = NT(41119);
-    const VT = [{
-        name: "x",
-        type: "int"
-      }, {
-        name: "y",
-        type: "int"
-      }, {
-        name: "z",
-        type: "int"
-      }],
-      hT = [{
-        name: "name",
-        type: "string"
-      }, {
-        name: "startOffset",
-        type: {
-          type: "record",
-          fields: VT
-        }
-      }, {
-        name: "dimensions",
-        type: {
-          type: "record",
-          fields: VT
-        }
-      }, {
-        name: "chunkData",
-        type: {
-          type: "array",
-          items: {
-            type: "record",
-            fields: [...VT, {
-              name: "rle",
-              type: "bytes"
-            }]
-          }
-        }
-      }],
-      mT = yT().Type.forSchema({
-        type: "record",
-        fields: hT
-      }),
-      WT = yT().Type.forSchema({
-        type: "record",
-        fields: [...hT, {
-          name: "blockData",
-          type: {
-            type: "array",
-            items: {
-              type: "record",
-              fields: [...VT, {
-                name: "data",
-                type: "bytes"
-              }]
-            }
-          }
-        }, {
-          name: "pasteOffset",
-          type: {
-            type: "record",
-            fields: VT
-          }
-        }]
-      }),
-      BT = 2,
-      FT = 6,
-      RT = 16,
-      ST = 4096,
-      AT = YT.e.ph,
-      DT = -2147483648;
-    async function MT(TT) {
-      const wT = await (0, oT.b)(),
-        NT = await uT(new Uint8Array(await TT.arrayBuffer()), (TT => wT.get(TT)));
-      return {
-        surface: NT.surface,
-        topDown: kT(NT.columnTops)
-      }
-    }
-    async function uT(TT, wT) {
-      var NT;
-      if (TT.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const dT = new DataView(TT.buffer, TT.byteOffset, TT.byteLength).getUint32(0, !0);
-      if (dT > FT) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const yT = (dT >= BT ? WT : mT).decode(rT.Uh.from(TT.subarray(4)), 0).value;
-      if (!yT) throw new Error("The file isn't a schematic.");
-      if (0 === yT.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const YT = null !== (NT = yT.pasteOffset) && void 0 !== NT ? NT : {
-          x: 0,
-          y: 0,
-          z: 0
-        },
-        GT = [YT.x, YT.y, YT.z].map((TT => Math.floor(TT / AT))),
-        oT = yT.chunkData.map((TT => ({
-          x: TT.x + GT[0],
-          y: TT.y + GT[1],
-          z: TT.z + GT[2],
-          rle: TT.rle
-        }))),
-        VT = new Map;
-      for (const [rT, mT] of oT.entries()) {
-        const TT = new Uint16Array(AT ** 3);
-        xT.decode(mT.rle, TT), VT.set(`${mT.x},${mT.y},${mT.z}`, TT), rT % RT === RT - 1 && await XT()
-      }
-      const hT = (TT, wT, NT) => TT * AT * AT + wT * AT + NT,
-        ST = (TT, wT, NT) => {
-          var dT, yT;
-          const rT = Math.floor(TT / AT),
-            xT = Math.floor(wT / AT),
-            YT = Math.floor(NT / AT);
-          return null !== (dT = null === (yT = VT.get(`${rT},${xT},${YT}`)) || void 0 === yT ? void 0 : yT[hT(TT - rT * AT, wT - xT * AT, NT - YT * AT)]) && void 0 !== dT ? dT : 0
-        },
-        MT = new Map,
-        uT = [],
-        kT = [];
-      for (const [rT, xT] of oT.entries()) {
-        const TT = VT.get(`${xT.x},${xT.y},${xT.z}`),
-          NT = [xT.x * AT, xT.y * AT, xT.z * AT],
-          dT = (wT, dT, yT) => wT < 0 || dT < 0 || yT < 0 || wT >= AT || dT >= AT || yT >= AT ? ST(NT[0] + wT, NT[1] + dT, NT[2] + yT) : TT[hT(wT, dT, yT)],
-          yT = `${xT.x},${xT.z}`;
-        let YT = MT.get(yT);
-        void 0 === YT && (YT = {
-          chunkX: xT.x,
-          chunkZ: xT.z,
-          heights: new Int32Array(AT * AT).fill(DT),
-          colours: new Uint8Array(AT * AT * 3)
-        }, MT.set(yT, YT));
-        for (let rT = 0; rT < AT; rT++)
-          for (let yT = 0; yT < AT; yT++)
-            for (let xT = 0; xT < AT; xT++) {
-              const GT = TT[hT(rT, yT, xT)];
-              if (0 === GT) continue;
-              const oT = NT[0] + rT,
-                VT = NT[1] + yT,
-                mT = NT[2] + xT,
-                WT = wT(GT);
-              if (null === WT) continue;
-              const BT = xT * AT + rT;
-              VT > YT.heights[BT] && (YT.heights[BT] = VT, YT.colours.set(WT, 3 * BT));
-              !fT(GT) && (fT(dT(rT + 1, yT, xT)) || fT(dT(rT - 1, yT, xT)) || fT(dT(rT, yT + 1, xT)) || fT(dT(rT, yT - 1, xT)) || fT(dT(rT, yT, xT + 1)) || fT(dT(rT, yT, xT - 1))) && (uT.push(oT, VT, mT), kT.push(WT[0], WT[1], WT[2]))
-            }
-        rT % RT === RT - 1 && await XT()
-      }
-      if (0 === uT.length) throw new Error("The schematic has no blocks in it.");
-      return {
-        name: yT.name,
-        surface: {
-          positions: Int32Array.from(uT),
-          colours: Uint8Array.from(kT),
-          count: uT.length / 3
-        },
-        columnTops: [...MT.values()]
-      }
-    }
+    var Zp = gp(1981),
+      Tp = gp(2637),
+      zp = gp(2611);
+    const Op = 1e4;
+    let Dp = 0;
 
-    function fT(TT) {
-      if (0 === TT) return !0;
-      const wT = GT.i[TT];
-      return void 0 === wT || wT.Rm || wT.transTex || !1 === wT.solid
-    }
-
-    function kT(TT) {
-      let wT = 1 / 0,
-        NT = -1 / 0,
-        dT = 1 / 0,
-        yT = -1 / 0;
-      for (const {
-          chunkX: BT,
-          chunkZ: FT,
-          heights: RT
-        }
-        of TT) RT.forEach(((TT, rT) => {
-        if (TT === DT) return;
-        const xT = BT * AT + rT % AT,
-          YT = FT * AT + Math.floor(rT / AT);
-        wT = Math.min(wT, xT), NT = Math.max(NT, xT), dT = Math.min(dT, YT), yT = Math.max(yT, YT)
-      }));
-      const rT = NT - wT + 1,
-        xT = yT - dT + 1,
-        YT = Math.max(1, Math.ceil(rT / ST), Math.ceil(xT / ST)),
-        GT = Math.ceil(rT / YT),
-        oT = Math.ceil(xT / YT),
-        VT = document.createElement("canvas");
-      VT.width = GT, VT.height = oT;
-      const hT = VT.getContext("2d");
-      if (!hT) throw new Error("Couldn't draw the schematic from above.");
-      const mT = hT.createImageData(GT, oT),
-        WT = new Int32Array(GT * oT).fill(DT);
-      for (const {
-          chunkX: BT,
-          chunkZ: FT,
-          heights: RT,
-          colours: ST
-        }
-        of TT) RT.forEach(((TT, wT) => {
-        const yT = BT * AT + wT % AT,
-          rT = FT * AT + Math.floor(wT / AT),
-          xT = Math.floor((rT - dT) / YT) * GT + Math.floor((NT - yT) / YT);
-        TT === DT || TT <= WT[xT] || (WT[xT] = TT, mT.data.set(ST.subarray(3 * wT, 3 * wT + 3), 4 * xT), mT.data[4 * xT + 3] = 255)
-      }));
-      return hT.putImageData(mT, 0, 0), {
-        maxX: NT,
-        minZ: dT,
-        width: GT * YT,
-        depth: oT * YT,
-        canvas: VT
-      }
-    }
-
-    function XT() {
-      return new Promise((TT => {
-        setTimeout(TT, 0)
+    function ap(pp) {
+      const op = ++Dp;
+      return new Promise((gp => {
+        const Dp = op => {
+            ap(), clearTimeout(Bp), !1 === (null === op || void 0 === op ? void 0 : op.ok) && (0, Zp.reportAnalyticsClick)({
+              id: "lobby_manage.refused",
+              value: pp.type
+            }), gp(op)
+          },
+          ap = Tp.d.subscribe("lobbyManage", (pp => {
+            const gp = function(pp, op) {
+              var gp;
+              return null !== (gp = null === pp || void 0 === pp ? void 0 : pp.results.find((pp => pp.requestId === op))) && void 0 !== gp ? gp : null
+            }(pp, op);
+            null !== gp && Dp(gp)
+          })),
+          Bp = setTimeout((() => {
+            Dp(null)
+          }), Op);
+        zp.gameBridge.send("lobbyManage", {
+          ...pp,
+          requestId: op
+        })
       }))
     }
+    const Bp = [{
+      translationKey: "lobbyManageEntry:noAnswer"
+    }];
+    class Ip {
+      constructor(pp) {
+        let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ap;
+        this.onChange = pp, this.sendAction = op, this.pending = new Map, this.statuses = new Map
+      }
+      send(pp, op, gp) {
+        var Zp;
+        return this.statuses.delete(op), this.pending.set(op, (null !== (Zp = this.pending.get(op)) && void 0 !== Zp ? Zp : 0) + 1), this.sendAction(pp).then((pp => {
+          var Zp;
+          const Tp = null !== pp && void 0 !== pp ? pp : {
+              requestId: -1,
+              ok: !1,
+              message: Bp
+            },
+            zp = (null !== (Zp = this.pending.get(op)) && void 0 !== Zp ? Zp : 1) - 1;
+          zp > 0 ? this.pending.set(op, zp) : this.pending.delete(op);
+          const Op = !Tp.ok || Tp.message.length > 0 ? Tp.message : null === gp ? null : [gp];
+          return null !== Op && this.statuses.set(op, {
+            ok: Tp.ok,
+            text: Op,
+            until: Date.now() + 4e3
+          }), this.onChange(), Tp
+        }))
+      }
+      show(pp, op) {
+        this.statuses.set(pp, {
+          ...op,
+          until: Date.now() + 4e3
+        }), this.onChange()
+      }
+      expire(pp) {
+        for (const [op, gp] of this.statuses) gp.until <= pp && this.statuses.delete(op)
+      }
+      nextDeadline() {
+        let pp = null;
+        for (const gp of this.statuses.values()) {
+          var op;
+          pp = Math.min(null !== (op = pp) && void 0 !== op ? op : 1 / 0, gp.until)
+        }
+        return pp
+      }
+      statusOf(pp, op) {
+        const gp = this.statuses.get(pp);
+        return !gp || gp.until <= op ? null : {
+          ok: gp.ok,
+          text: gp.text
+        }
+      }
+      isPending(pp) {
+        return this.pending.has(pp)
+      }
+    }
   },
-  41119: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => yT
+  41327: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp,
+      i: () => lp,
+      j: () => Ip,
+      k: () => Bp,
+      o: () => Op,
+      p: () => Zp,
+      t: () => zp
     });
-    var dT = NT(41124);
-    async function yT() {
+    const Zp = 2;
+
+    function Tp(pp, op, gp) {
+      const Zp = pp.filter((pp => pp.name !== op)),
+        Tp = Zp.filter((pp => "none" === pp.role)).sort(((pp, op) => op.at - pp.at)),
+        zp = Zp.filter((pp => "none" !== pp.role)).sort(((pp, op) => gp.indexOf(pp.role) - gp.indexOf(op.role) || op.at - pp.at));
+      return [...pp.some((pp => pp.name === op)) && null !== op ? [op] : [], ...[...Tp, ...zp].map((pp => pp.name))]
+    }
+
+    function zp(pp, op) {
+      const gp = pp.banned.map((pp => pp.name)),
+        Zp = new Set(gp);
+      return {
+        here: Tp(pp.here, op, pp.roles.map((pp => pp.role))),
+        away: pp.away.filter((pp => !Zp.has(pp.name))).map((pp => pp.name)),
+        banned: gp
+      }
+    }
+
+    function Op(pp, op, gp) {
+      const Zp = new Set([...pp.here, ...pp.away, ...pp.banned]),
+        Tp = zp(op, gp),
+        Op = op => {
+          const gp = Tp[op].filter((pp => !Zp.has(pp)));
+          for (const pp of gp) Zp.add(pp);
+          return [...pp[op], ...gp]
+        };
+      return {
+        here: Op("here"),
+        away: Op("away"),
+        banned: Op("banned")
+      }
+    }
+
+    function Dp(pp, op) {
+      const gp = pp.here.find((pp => pp.name === op));
+      if (gp) return {
+        section: "here",
+        player: gp
+      };
+      const Zp = pp.banned.find((pp => pp.name === op));
+      if (Zp) return {
+        section: "banned",
+        bannedAt: Zp.at
+      };
+      const Tp = pp.away.find((pp => pp.name === op));
+      return Tp ? {
+        section: "away",
+        player: Tp
+      } : {
+        section: "gone"
+      }
+    }
+    const ap = {
+      gamemode: !1,
+      roles: [],
+      fixedRole: null,
+      kick: !1,
+      ban: !1,
+      unban: !1
+    };
+
+    function Bp(pp) {
+      const op = pp.can.roles.filter((op => "none" !== op || "none" !== pp.role));
+      return op.some((op => op !== pp.role)) ? op : []
+    }
+
+    function Ip(pp, op) {
+      if ("banned" === pp.section) return {
+        ...ap,
+        unban: !0
+      };
+      if ("gone" === pp.section) return ap;
       const {
-        averageColors: TT
-      } = await NT.e(10).then((() => NT(37636)));
-      return new dT.b(TT)
-    }
-  },
-  41124: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => YT,
-      e: () => xT
-    });
-    var dT = NT(12068);
-    const yT = {
-        Water: [63, 118, 228],
-        Lava: [232, 110, 30]
-      },
-      rT = [150, 150, 150],
-      xT = -2147483648;
-    class YT {
-      constructor(TT) {
-        this.averages = TT, this.byId = new Map
-      }
-      get(TT) {
-        var wT, NT, xT, YT, GT;
-        const oT = this.byId.get(TT);
-        if (void 0 !== oT) return oT;
-        const VT = null !== (wT = null === (NT = dT.i[TT]) || void 0 === NT ? void 0 : NT.name) && void 0 !== wT ? wT : "",
-          hT = VT.split("|")[0],
-          mT = null !== (xT = this.averages[VT]) && void 0 !== xT ? xT : this.averages[hT],
-          WT = null !== (YT = null !== (GT = null === mT || void 0 === mT ? void 0 : mT[0]) && void 0 !== GT ? GT : yT[hT]) && void 0 !== YT ? YT : 0 === (null === mT || void 0 === mT ? void 0 : mT.length) ? null : rT;
-        return this.byId.set(TT, WT), WT
-      }
-      getDrawnIds() {
-        const TT = new Uint8Array(65536);
-        for (let wT = 1; wT < 65536; wT++) void 0 !== dT.i[wT] && null !== this.get(wT) && (TT[wT] = 1);
-        return TT
-      }
-      drawPixel(TT, wT, NT, dT, yT, rT) {
-        const YT = function(TT, wT, NT) {
-            const dT = TT - wT + (TT - NT);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * dT))
-          }(dT, yT === xT ? dT : yT, rT === xT ? dT : rT),
-          GT = this.get(NT);
-        TT[wT] = GT[0] * YT, TT[wT + 1] = GT[1] * YT, TT[wT + 2] = GT[2] * YT, TT[wT + 3] = 255
+        player: gp
+      } = pp, Zp = "here" === pp.section, Tp = Bp(gp), zp = Zp && op && null !== gp.gamemode && gp.can.gamemode;
+      return {
+        gamemode: zp,
+        roles: Tp,
+        fixedRole: 0 !== Tp.length || "none" === gp.role && !zp ? null : gp.role,
+        kick: Zp && gp.can.kick,
+        ban: gp.can.ban,
+        unban: !1
       }
     }
+
+    function lp(pp, op) {
+      return pp.here.filter((pp => pp.name !== op && "none" === pp.role && pp.can.kick)).length
+    }
   },
-  12192: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => yT,
-      f: () => rT
+  41652: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => jp,
+      f: () => bp,
+      j: () => Ip,
+      m: () => lp
     });
-    var dT = NT(12105);
-    const yT = "Air",
-      rT = Object.freeze(new dT.f(yT, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    const Zp = "Plugin|SeasonPass|RewardsCredited",
+      Tp = 40;
+    var zp = gp(12337),
+      Op = gp(41660),
+      Dp = gp(4415),
+      ap = gp(20);
+    let Bp = null;
+
+    function Ip(pp) {
+      Bp = pp
+    }
+
+    function lp() {
+      const pp = Bp;
+      return Bp = null, pp
+    }
+
+    function bp(pp) {
+      return "refetchCode" === pp || "devDownloadJson" === pp || pp.startsWith("Plugin")
+    }
+
+    function jp(pp, op) {
+      if ("refetchCode" !== pp)
+        if ("Plugin|WorldBuilder|WorldLinked" !== pp)
+          if ("Plugin|MobAiPlugin|ShowPetUi" !== pp)
+            if (pp !== Op.f)
+              if (pp !== Zp)
+                if (pp !== zp.i) Promise.all([gp.e(145), gp.e(142), gp.e(137)]).then((() => gp(54967))).then((gp => {
+                  let {
+                    runClientGameMessage: Zp
+                  } = gp;
+                  Zp(pp, op)
+                })).catch((op => {
+                  console.error(`Game message ${pp} failed`, op)
+                }));
+                else {
+                  const Zp = (0, zp.e)(op);
+                  if (null === Zp) return;
+                  gp.e(243).then((() => gp(12332))).then((pp => {
+                    let {
+                      openRankBenefitPopup: op
+                    } = pp;
+                    op(Zp)
+                  })).catch((op => {
+                    console.error(`Game message ${pp} failed`, op)
+                  }))
+                }
+      else {
+        const Zp = function(pp) {
+          if (!Array.isArray(pp)) return null;
+          const op = pp.filter((pp => "string" === typeof(null === pp || void 0 === pp ? void 0 : pp.name) && "number" === typeof(null === pp || void 0 === pp ? void 0 : pp.amount))).slice(0, Tp).map((pp => {
+            let {
+              name: op,
+              amount: gp
+            } = pp;
+            return {
+              name: op,
+              amount: gp
+            }
+          }));
+          return op.length > 0 ? op : null
+        }(op);
+        if (null === Zp) return;
+        gp.e(358).then((() => gp(54964))).then((pp => {
+          let {
+            openSeasonPassRewardsCreditedPopup: op
+          } = pp;
+          op(Zp)
+        })).catch((op => {
+          console.error(`Game message ${pp} failed`, op)
+        }))
+      } else(0, Dp.c)() && Promise.all([gp.e(303), gp.e(334), gp.e(279)]).then((() => gp(43290))).then((pp => {
+        let {
+          achievementClientState: gp
+        } = pp;
+        gp.applyServerMessage(op)
+      })).catch((pp => {
+        console.error("Achievements message failed", pp)
+      }));
+      else ap.e.Zl("showPetUi", op);
+      else ap.e.Zl("WorldLinkedSchematic", op);
+      else ap.e.Zl("refetchCode")
+    }
+  },
+  41660: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp,
+      f: () => Zp,
+      i: () => Dp
+    });
+    const Zp = "Plugin|Achievements",
+      Tp = 8,
+      zp = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+
+    function Op(pp) {
+      return "object" === typeof pp && null !== pp && !Array.isArray(pp)
+    }
+
+    function Dp(pp) {
+      return Op(pp) && zp.includes(pp.achKind) ? pp : (console.warn("Ignored a malformed achievements message"), null)
+    }
+  },
+  12337: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => ap,
+      f: () => Op,
+      i: () => Zp
+    });
+    const Zp = "Plugin|RankBenefits|Popup",
+      Tp = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      zp = 32,
+      Op = 4e3,
+      Dp = 200;
+
+    function ap(pp) {
+      if ("object" !== typeof pp || null === pp) return null;
+      const {
+        benefit: op,
+        titleKey: gp,
+        textKey: Zp,
+        params: Op,
+        lapsed: ap,
+        textKeyNoPurchase: Bp,
+        details: Ip,
+        noteKey: lp,
+        onlyWhereSold: bp,
+        limitLine: jp
+      } = pp;
+      if (qp = op, !Tp.includes(qp) || "string" !== typeof gp || "string" !== typeof Zp || "boolean" !== typeof ap) return null;
+      var qp;
+      const Cp = {};
+      if ("object" === typeof Op && null !== Op)
+        for (const [Tp, zp] of Object.entries(Op)) "string" !== typeof zp && "number" !== typeof zp || (Cp[Tp] = zp);
+      const ip = Array.isArray(Ip) ? Ip.filter((pp => "string" === typeof pp)).slice(0, zp) : [];
+      return {
+        benefit: op,
+        titleKey: gp,
+        textKey: Zp,
+        params: Cp,
+        lapsed: ap,
+        ..."string" === typeof Bp ? {
+          textKeyNoPurchase: Bp
+        } : {},
+        ...ip.length > 0 ? {
+          details: ip
+        } : {},
+        ..."string" === typeof lp ? {
+          noteKey: lp
+        } : {},
+        ...!0 === bp ? {
+          onlyWhereSold: bp
+        } : {},
+        ..."string" === typeof jp && "" !== jp ? {
+          limitLine: jp.slice(0, Dp)
+        } : {}
+      }
+    }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

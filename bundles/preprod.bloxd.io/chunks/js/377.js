@@ -1,69 +1,105 @@
 export const id = 377;
 export const ids = [377];
 export const modules = {
-  64066: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      installImageBitmapTextureLoader: () => oT
+  55301: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Op
     });
-    var dT = NT(41186),
-      yT = NT(41358);
-    (0, yT.p)();
-    var rT = NT(5755);
-
-    function xT(TT, wT) {
-      if ("string" === typeof TT) {
-        const NT = (0, rT.n)(TT);
-        return NT ? new Blob([(0, rT.c)(NT.base64)], {
-          type: NT.mimeType || wT
-        }) : null
-      }
-      return TT instanceof Blob ? TT : new Blob([TT], {
-        type: wT
-      })
+    var Zp = gp(42170);
+    const Tp = "clipPlaneVertex",
+      zp = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
+    Zp.d.IncludesShadersStore[Tp] || (Zp.d.IncludesShadersStore[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
     }
-    const YT = function(TT, wT, NT, dT) {
-      let rT, YT = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
-        GT = arguments.length > 5 ? arguments[5] : void 0,
-        oT = arguments.length > 6 ? arguments[6] : void 0;
-      try {
-        rT = xT(TT, YT)
-      } catch {
-        rT = null
-      }
-      return rT ? (createImageBitmap(rT, {
-        premultiplyAlpha: "none",
-        colorSpaceConversion: "none",
-        ...GT
-      }).then((TT => {
-        wT(TT)
-      }), (() => {
-        (0, yT.k)(TT, wT, NT, dT, YT, GT, oT)
-      })), null) : (0, yT.k)(TT, wT, NT, dT, YT, GT, oT)
-    };
-    let GT = "idle";
-
-    function oT() {
-      "idle" === GT && "function" === typeof createImageBitmap && (GT = "pending", async function() {
-        const TT = document.createElement("canvas");
-        TT.width = 1, TT.height = 2;
-        const wT = TT.getContext("2d");
-        if (!wT) throw new Error("2d context unavailable");
-        wT.fillStyle = "#f00", wT.fillRect(0, 0, 1, 1), wT.fillStyle = "#0f0", wT.fillRect(0, 1, 1, 1);
-        const NT = xT(TT.toDataURL(), "");
-        if (!NT) throw new Error("toDataURL did not produce a base64 data URL");
-        const dT = await createImageBitmap(NT, {
-          premultiplyAlpha: "none",
-          colorSpaceConversion: "none",
-          imageOrientation: "flipY"
-        });
-        wT.drawImage(dT, 0, 0);
-        const yT = wT.getImageData(0, 0, 1, 1).data;
-        return yT[1] > yT[0]
-      }().catch((() => (GT = "idle", !1))).then((TT => {
-        "pending" === GT && (GT = "concluded"), TT && (dT.e.loadImage = YT)
-      })))
+  },
+  55260: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "clipPlaneVertexDeclaration",
+      zp = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
+    Zp.d.IncludesShadersStore[Tp] || (Zp.d.IncludesShadersStore[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55304: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "fogVertex",
+      zp = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
+    Zp.d.IncludesShadersStore[Tp] || (Zp.d.IncludesShadersStore[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55263: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "fogVertexDeclaration",
+      zp = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
+    Zp.d.IncludesShadersStore[Tp] || (Zp.d.IncludesShadersStore[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55272: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "logDepthDeclaration",
+      zp = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
+    Zp.d.IncludesShadersStore[Tp] || (Zp.d.IncludesShadersStore[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  55317: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Op
+    });
+    var Zp = gp(42170);
+    const Tp = "logDepthVertex",
+      zp = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
+    Zp.d.IncludesShadersStore[Tp] || (Zp.d.IncludesShadersStore[Tp] = zp);
+    const Op = {
+      name: Tp,
+      shader: zp
+    }
+  },
+  67808: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      skyVertexShader: () => jp
+    });
+    var Zp = gp(42170),
+      Tp = gp(55272),
+      zp = gp(55260),
+      Op = gp(55263),
+      Dp = gp(55301),
+      ap = gp(55317),
+      Bp = gp(55304);
+    const Ip = "skyVertexShader",
+      lp = "precision highp float;attribute vec3 position;\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\nuniform mat4 world;uniform mat4 view;uniform mat4 viewProjection;\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\nvarying vec3 vPositionW;\n#ifdef VERTEXCOLOR\nvarying vec4 vColor;\n#endif\n#include<logDepthDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\ngl_Position=viewProjection*world*vec4(position,1.0);vec4 worldPos=world*vec4(position,1.0);vPositionW=vec3(worldPos);\n#include<clipPlaneVertex>\n#include<logDepthVertex>\n#include<fogVertex>\n#ifdef VERTEXCOLOR\nvColor=color;\n#endif\n#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    Zp.d.ShadersStore[Ip] || (Zp.d.ShadersStore[Ip] = lp);
+    const bp = [Tp.b, zp.b, Op.e, Dp.d, ap.b, Bp.b];
+    for (const qp of bp) Zp.d.IncludesShadersStore[qp.name] || (Zp.d.IncludesShadersStore[qp.name] = qp.shader);
+    const jp = {
+      name: Ip,
+      shader: lp
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

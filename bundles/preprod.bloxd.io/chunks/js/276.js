@@ -1,575 +1,335 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  37487: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => MT,
-      e: () => uT,
-      f: () => DT
+  67839: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      MobPreview: () => lp
     });
-    var dT = NT(1318),
-      yT = NT.n(dT),
-      rT = NT(1947),
-      xT = NT(695),
-      YT = NT(3995),
-      GT = NT(1414),
-      oT = NT(2581),
-      VT = NT(1828),
-      hT = NT(2646),
-      mT = NT(3040),
-      WT = NT(3146),
-      BT = NT(4428),
-      FT = NT(3799),
-      RT = NT(4603),
-      ST = NT(4961),
-      AT = NT(1513);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(41209),
+      Dp = gp(38382),
+      ap = gp(41184),
+      Bp = gp(1620);
 
-    function DT(TT, wT) {
-      (0, oT.usePurchasesAllowed)(), (0, RT.j)();
-      const NT = wT && (0, rT.e)(xT.c.id, Date.now());
-      return (0, FT.k)() && (!TT || NT)
+    function Ip(pp) {
+      return Dp.j.openMob(pp)
     }
-
-    function MT(TT) {
+    const lp = (0, Zp.memo)((function(pp) {
       let {
-        waitingCount: wT,
-        hasHyperRank: NT,
-        accruing: dT
-      } = TT;
-      const {
-        t: oT
-      } = (0, GT.G)(), mT = DT(NT, dT), FT = dT && (0, rT.e)(xT.c.id, Date.now()), RT = (0, ST.f)(mT && FT);
-      if (!mT) return null;
-      const MT = () => {
-          (0, BT.e)({
-            productId: YT.g.id,
-            start: "ask",
-            source: "seasonPassGift"
-          })
-        },
-        fT = yT()("SeasonPassHyperUpsell", {
-          SeasonPassHyperUpsellWithTierGift: RT
-        });
-      return NT ? (0, AT.jsxs)("div", {
-        className: fT,
-        children: [(0, AT.jsxs)(VT.s, {
-          className: "SeasonPassHyperUpsellButton",
-          onClick: MT,
-          children: [WT.c, " ", oT("homePage:giftHyperRank")]
-        }), RT && (0, AT.jsx)(ST.c, {
-          className: "SeasonPassHyperUpsellButtonTierGift",
-          source: "seasonPassTierGift"
-        })]
-      }) : (0, AT.jsxs)("div", {
-        className: fT,
-        children: [wT > 0 && (0, AT.jsx)("span", {
-          className: "SeasonPassHyperUpsellText",
-          children: 1 === wT ? oT("seasonPass:hyperRewardWaiting") : oT("seasonPass:hyperRewardsWaiting", {
-            count: wT
-          })
-        }), (0, AT.jsxs)("span", {
-          className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, AT.jsxs)(VT.s, {
-            className: "SeasonPassHyperUpsellButton",
-            onClick: () => {
-              uT("seasonPass")
-            },
-            children: [(0, AT.jsx)(hT.c, {}), " ", oT("homePage:getHyperRank")]
-          }), wT > 0 && (0, AT.jsx)("span", {
-            className: "SeasonPassHyperUpsellCount",
-            children: wT
-          })]
-        }), FT && (0, AT.jsxs)("span", {
-          className: "SeasonPassHyperUpsellGifts",
-          children: [(0, AT.jsxs)(VT.W, {
-            className: "SeasonPassHyperUpsellGift",
-            ariaLabel: oT("homePage:giftHyperRank"),
-            onClick: MT,
-            children: [WT.c, RT ? (0, AT.jsxs)(AT.Fragment, {
-              children: [(0, AT.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextFull",
-                children: [" ", oT("homePage:giftHyperRank")]
-              }), (0, AT.jsxs)("span", {
-                className: "SeasonPassHyperUpsellGiftText SeasonPassHyperUpsellGiftTextShort",
-                children: [" ", oT("general:gift")]
-              })]
-            }) : (0, AT.jsxs)("span", {
-              className: "SeasonPassHyperUpsellGiftText",
-              children: [" ", oT("general:gift")]
-            })]
-          }), RT && (0, AT.jsx)(ST.c, {
-            className: "SeasonPassHyperUpsellTierGift",
-            source: "seasonPassTierGift"
-          })]
-        })]
+        mobType: op,
+        variation: gp = null,
+        animation: Tp = ap.i,
+        className: Dp
+      } = pp;
+      const lp = (0, Zp.useRef)(null),
+        bp = (0, Zp.useMemo)((() => ({
+          mobType: op,
+          variation: gp,
+          animation: Tp
+        })), [op, gp, Tp]);
+      return (0, Op.e)(lp, Ip, bp), (0, Bp.jsx)("div", {
+        className: zp()("MobPreview", Dp),
+        ref: lp
       })
-    }
+    }))
+  },
+  41209: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => zp
+    });
+    var Zp = gp(64),
+      Tp = gp(5545);
 
-    function uT(TT) {
-      (0, rT.e)(xT.c.id, Date.now()) ? (0, BT.e)({
-        productId: YT.g.id,
-        start: "me",
-        source: TT
-      }) : (0, mT.j)({
-        mode: "self",
-        source: TT,
-        openItem: "superRank"
-      })
+    function zp(pp, op, gp) {
+      const zp = (0, Zp.useRef)(null),
+        {
+          width: Op,
+          height: Dp
+        } = (0, Tp.c)(pp);
+      (0, Zp.useEffect)((() => {
+        const gp = op(pp.current);
+        return zp.current = gp, () => {
+          gp.close(), zp.current = null
+        }
+      }), [pp, op]), (0, Zp.useEffect)((() => {
+        Op <= 0 || Dp <= 0 || zp.current.resize(Op, Dp)
+      }), [Op, Dp]), (0, Zp.useEffect)((() => {
+        zp.current.show(gp)
+      }), [gp])
     }
   },
-  37470: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => tT,
-      f: () => JT,
-      j: () => vT,
-      m: () => nT
+  41184: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => bp,
+      e: () => lp,
+      i: () => ap
     });
-    var dT = NT(78),
-      yT = NT(1318),
-      rT = NT.n(yT),
-      xT = NT(4848),
-      YT = NT(37431),
-      GT = NT(706);
-    var oT = NT(1414),
-      VT = NT(1720),
-      hT = NT(4814),
-      mT = NT(4979),
-      WT = NT(4994),
-      BT = NT(4863),
-      FT = NT(1763),
-      RT = NT(1535),
-      ST = NT(4619),
-      AT = NT(1842),
-      DT = NT(4640),
-      MT = NT(1337),
-      uT = NT(4687),
-      fT = NT(2646),
-      kT = NT(4861),
-      XT = NT(2581),
-      UT = NT(2051),
-      lT = NT(4044),
-      bT = NT(1828),
-      gT = NT(2779),
-      eT = NT(6188),
-      LT = NT(37475),
-      ET = NT(4314),
-      iT = NT(4318),
-      cT = NT(3792),
-      KT = NT(1513);
+    var Zp = gp(41198),
+      Tp = gp(41189);
 
-    function jT(TT) {
-      let {
-        reward: wT
-      } = TT;
-      const {
-        t: NT
-      } = (0, oT.G)(), {
-        userContext: dT
-      } = (0, MT.b)(), yT = (0, cT.c)(), rT = dT.getOwnedCosmeticPacks(), xT = (0, hT.u)(wT);
-      if ("cosmetic" !== wT.kind || null === wT.pack || !rT.includes(wT.pack) || null === xT) return null;
-      const YT = function(TT, wT, NT) {
-        if (0 === Object.keys(NT.cosmetics).length) return null === NT.emote ? null : (0, ET.s)(TT).includes(NT.emote) ? [] : [
-          ["emote", (0, ET.m)(TT, NT.emote)]
-        ];
-        const dT = (0, iT.c)(TT.dailyDrop, wT);
-        return (0, ET.q)(NT.cosmetics, TT.getPlayerCosmetics(), wT, ((TT, wT) => (0, iT.g)(dT, TT, wT)))
-      }(dT, rT, xT);
-      if (null === YT) return null;
-      const GT = 0 === YT.length;
-      return (0, KT.jsxs)(bT.f, {
-        className: "SeasonPassRewardPreviewEquip",
-        disabled: GT,
-        onClick: () => {
-          (0, LT.b)(dT, YT), yT()
-        },
-        children: [GT && (0, KT.jsx)(FT.d, {
-          name: "check"
-        }), NT(GT ? "seasonPass:equipped" : "seasonPass:equip")]
-      })
+    function zp(pp, op) {
+      let [gp, Zp, Tp] = pp;
+      return [0, .5, 1].map((pp => ({
+        timeFraction: pp,
+        rotation: {
+          oO: "catmull-rom-spline",
+          point: [gp, Zp, Tp + (.5 === pp ? op : 0)]
+        }
+      })))
     }
-    var PT = NT(37479),
-      qT = NT(37487);
 
-    function zT(TT) {
-      let {
-        reward: wT,
-        rewardKey: NT,
-        tileState: yT,
-        claiming: rT,
-        hasHyperRank: xT,
-        skipPrice: YT,
-        confirmedSkipPrice: GT,
-        boostChoice: VT,
-        onClaim: hT,
-        closePreview: mT,
-        reopenPreview: WT
-      } = TT;
-      const {
-        t: BT,
-        selectedLanguage: RT
-      } = (0, oT.G)(), ST = (0, XT.usePurchasesAllowed)(), [AT, DT] = (0, dT.useState)(!1), [MT, uT] = (0, dT.useState)(null), kT = (0, dT.useRef)(!1), LT = (0, dT.useRef)(!0), ET = (0, dT.useRef)(NT);
-      ET.current = NT;
-      const {
-        tier: iT
-      } = NT;
-      (0, dT.useEffect)((() => (LT.current = !0, () => {
-        LT.current = !1
-      })), []), (0, dT.useEffect)((() => {
-        null === GT || kT.current || (kT.current = !0, DT(!0), (0, PT.e)(iT, GT).then((TT => {
-          LT.current ? (DT(!1), uT(TT)) : null !== TT && UT.f.showMessage({
-            translationKey: TT
-          })
-        })))
-      }), [GT, iT]);
-      return (0, KT.jsxs)(KT.Fragment, {
-        children: [(0, KT.jsxs)("div", {
-          className: "SeasonPassRewardPreviewActions",
-          children: ["claimed" === yT && (0, KT.jsx)(jT, {
-            reward: wT
-          }), "claimable" === yT && (0, KT.jsx)(bT.m, {
-            loading: rT,
-            padDefaultFocus: !0,
-            onClick: () => {
-              hT(VT ? "use" : void 0)
-            },
-            children: BT(VT ? "seasonPass:useNow" : "seasonPass:claimShort")
-          }), (null !== YT || AT) && (0, KT.jsx)(bT.m, {
-            className: "SeasonPassRewardPreviewSkip",
-            loading: AT,
-            padDefaultFocus: !0,
-            onClick: () => {
-              null !== YT && (async TT => {
-                mT();
-                const NT = await (0, PT.d)(BT, RT.code, wT, iT, TT);
-                WT(NT ? TT : null)
-              })(YT)
-            },
-            analyticsClick: {
-              id: "season_pass.skip",
-              value: `${iT}:${YT}`
-            },
-            children: (0, KT.jsxs)("span", {
-              className: "SeasonPassRewardPreviewSkipLabel",
-              children: [BT("seasonPass:skipToTier", {
-                tier: iT
-              }), (0, KT.jsx)("span", {
-                children: "\xb7"
-              }), (0, KT.jsx)(lT.d, {
-                amount: null !== YT && void 0 !== YT ? YT : GT
-              })]
-            })
-          }), !xT && ST && (0, KT.jsxs)(bT.s, {
-            className: "SeasonPassRewardPreviewHyper",
-            onClick: () => {
-              mT(), (0, qT.e)("seasonPassLocked")
-            },
-            analyticsClick: {
-              id: "season_pass.get_hyper",
-              value: "cosmetic" === wT.kind ? wT.id : wT.kind
-            },
-            children: [(0, KT.jsx)(fT.c, {}), " ", BT("homePage:getHyperRank")]
-          })]
-        }), "claimable" === yT && VT && (0, KT.jsxs)(gT.b, {
-          className: "SeasonPassRewardPreviewSaveForLater",
-          disabled: rT,
-          onClick: () => {
-            const TT = NT;
-            hT("save").then((wT => {
-              const NT = ET.current;
-              wT && LT.current && NT.tier === TT.tier && NT.track === TT.track && mT()
-            }))
+    function Op(pp, op, gp) {
+      return {
+        ez: 3200,
+        loop: !0,
+        Kz: {
+          Root: {
+            timeline: [0, .5, 1].map((pp => ({
+              timeFraction: pp,
+              position: {
+                oO: "catmull-rom-spline",
+                point: [0, .5 === pp ? .18 : 0, 0]
+              }
+            })))
           },
-          children: [(0, KT.jsx)(eT.c, {}), BT("seasonPass:saveForLater")]
-        }), null !== MT && (0, KT.jsxs)("div", {
-          className: "SeasonPassRewardPreviewError SmallTextBold",
-          children: [(0, KT.jsx)(FT.d, {
-            name: "triangle-exclamation"
-          }), " ", BT(MT)]
-        })]
-      })
-    }
-    var sT = NT(4991),
-      aT = NT(4583);
-    let pT = null;
-
-    function nT(TT, wT) {
-      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      vT((0, KT.jsx)(CT, {
-        reward: TT,
-        rewardKey: wT,
-        confirmedSkipPrice: NT
-      }))
-    }
-
-    function vT(TT) {
-      const wT = VT.NotificationProvider.showCustomPopup({
-        body: TT
-      });
-      pT = wT, wT.getResult().finally((() => {
-        pT === wT && (pT = null)
-      }))
-    }
-
-    function JT() {
-      var TT;
-      null === (TT = pT) || void 0 === TT || TT.tearDownNotification()
-    }
-    const OT = {
-      held: "gift",
-      claimed: "check",
-      claimable: "gift",
-      needsHyper: "lock",
-      locked: "lock"
-    };
-
-    function CT(TT) {
-      var wT;
-      let {
-        reward: NT,
-        rewardKey: yT,
-        confirmedSkipPrice: YT
-      } = TT;
-      const {
-        t: GT,
-        selectedLanguage: VT
-      } = (0, oT.G)(), {
-        userContext: ST
-      } = (0, MT.b)(), AT = (0, WT.d)("listen"), uT = "loaded" === AT.status ? AT.view : null, XT = (0, hT.C)(NT), UT = (0, dT.useMemo)((() => null === XT ? (0, hT.u)(NT) : null), [NT, XT]), {
-        tier: lT,
-        track: bT
-      } = yT, gT = null !== uT && lT === uT.config.tierCount, eT = null !== (wT = null === uT || void 0 === uT ? void 0 : uT.tileState(yT)) && void 0 !== wT ? wT : null, LT = (0, BT.f)((0, hT.o)(NT)), ET = (0, sT.v)(), iT = "superGemBonus" === NT.kind && "claimed" === eT ? NT.bundleSku : null, {
-        bonuses: cT,
-        loading: jT
-      } = (0, aT.b)(null !== iT), PT = null === iT ? void 0 : cT.get(iT), qT = (null === PT || void 0 === PT ? void 0 : PT.track) === bT ? "held" : eT;
-      return (0, KT.jsxs)("div", {
-        className: rT()("PromptGenericPopup SeasonPassRewardPreview", `SeasonPassRewardPreview-${bT}`, {
-          SeasonPassRewardPreviewFinal: gT
-        }),
-        children: [(0, KT.jsx)(RT.b, {
-          children: (0, hT.m)(NT, GT, VT.code)
-        }), (0, KT.jsxs)("div", {
-          className: "SeasonPassRewardPreviewHeader",
-          children: [(0, KT.jsx)("span", {
-            className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: GT("seasonPass:previewTier", {
-              tier: lT
-            })
-          }), (0, KT.jsxs)("span", {
-            className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: ["hyper" === bT ? (0, KT.jsx)(fT.c, {}) : (0, KT.jsx)(FT.d, {
-              name: "star"
-            }), GT("hyper" === bT ? "seasonPass:hyperTrack" : "seasonPass:freeTrack")]
-          }), gT && (0, KT.jsx)("span", {
-            className: "SeasonPassRewardPreviewFinalTag SmallTextBold",
-            children: GT("seasonPass:finalReward")
-          })]
-        }), (0, KT.jsxs)("div", {
-          className: rT()("SeasonPassRewardPreviewStage", {
-            SeasonPassRewardPreviewStageGameArt: null !== LT.src
-          }),
-          style: null !== LT.src ? {
-            "--previewGameArt": `url("${LT.src}")`
-          } : void 0,
-          children: [null !== XT && (0, KT.jsx)("div", {
-            className: "SeasonPassRewardPreviewProfileEffect",
-            children: (0, KT.jsx)(DT.d, {
-              profileEffect: XT,
-              name: ST.getPlayerName(),
-              cosmetics: ST.getPlayerCosmetics()
-            })
-          }), null !== UT && (0, KT.jsx)(tT, {
-            outfit: UT
-          }), null === XT && null === UT && (0, KT.jsx)("div", {
-            className: "SeasonPassRewardPreviewIcon",
-            children: (0, KT.jsx)(kT.d, {
-              reward: NT
-            })
-          })]
-        }), null !== uT && null !== eT && "empty" !== eT && (0, KT.jsxs)(KT.Fragment, {
-          children: [!jT && null !== qT && "empty" !== qT && (0, KT.jsxs)("div", {
-            className: rT()("SeasonPassRewardPreviewState SmallTextBold", `SeasonPassRewardPreviewState-${qT}`),
-            children: [(0, KT.jsx)(FT.d, {
-              name: OT[qT]
-            }), ZT(GT, uT, yT, qT, NT)]
-          }), (0, KT.jsx)(zT, {
-            reward: NT,
-            rewardKey: yT,
-            tileState: eT,
-            claiming: "loaded" === AT.status && AT.claimingKeys.has((0, mT.u)(yT)),
-            hasHyperRank: uT.state.hasHyperRank,
-            skipPrice: (0, mT.p)(uT) && ("free" === bT || uT.state.hasHyperRank) ? (0, xT.g)(uT.config, uT.state.xp, lT) : null,
-            confirmedSkipPrice: YT,
-            boostChoice: (0, mT.s)(NT, uT, ET),
-            onClaim: TT => WT.b.claim(yT, TT),
-            closePreview: JT,
-            reopenPreview: TT => {
-              nT(NT, yT, TT)
-            }
-          })]
-        })]
-      })
-    }
-
-    function ZT(TT, wT, NT, dT, yT) {
-      let {
-        tier: rT,
-        track: xT
-      } = NT;
-      const YT = "hyper" === xT && !wT.state.hasHyperRank;
-      switch (dT) {
-        case "held":
-          return "superGemBonus" === yT.kind ? TT("superGemBonuses:previewHeld", {
-            bonus: yT.bonusGems.toLocaleString()
-          }) : TT("seasonPass:claimed");
-        case "claimed":
-          return TT("seasonPass:claimed");
-        case "claimable":
-          return "superGemBonus" === yT.kind ? TT("superGemBonuses:previewClaimable") : TT("seasonPass:previewClaimable");
-        case "needsHyper":
-          return TT("seasonPass:previewNeedsHyper");
-        default:
-          return (0, mT.p)(wT) ? TT(YT ? "seasonPass:previewLockedHyper" : "seasonPass:previewLocked", {
-            tier: rT
-          }) : TT("seasonPass:seasonOver")
-      }
-    }
-
-    function IT(TT) {
-      return void 0 !== TT && !((wT = TT).endsWith("_none") || wT === GT.f);
-      var wT
-    }
-
-    function tT(TT) {
-      let {
-        outfit: wT,
-        fallback: NT
-      } = TT;
-      const {
-        userContext: yT
-      } = (0, MT.b)(), rT = (0, dT.useRef)(null), {
-        previewEmote: xT,
-        playEmote: GT
-      } = (0, uT.h)(), [oT, VT] = (0, dT.useState)(!1), hT = wT.emote;
-      return oT && void 0 !== NT ? NT : (0, KT.jsx)("div", {
-        className: "SeasonPassRewardPreviewCharacter",
-        children: (0, KT.jsx)(dT.Suspense, {
-          fallback: null !== NT && void 0 !== NT ? NT : (0, KT.jsx)(AT.b, {}),
-          children: (0, KT.jsx)(ST.d, {
-            ref: rT,
-            framing: "showcase",
-            forcedCosmetics: wT.cosmetics,
-            turntableFromYaw: IT(wT.cosmetics.cape) || IT(wT.cosmetics.back) ? YT.c.showcase.yaw : null,
-            wY: xT.id,
-            emotePlaySeq: xT.seq,
-            onReady: () => {
-              var TT, wT;
-              null === (TT = rT.current) || void 0 === TT || TT.resetCamera(), null === (wT = rT.current) || void 0 === wT || wT.setAllCosmetics(yT.getPlayerCosmetics())
-            },
-            onDrawn: () => {
-              null !== hT && GT(hT)
-            },
-            onSetupFailed: () => {
-              VT(!0)
-            }
-          })
-        })
-      })
-    }
-  },
-  37479: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => VT,
-      e: () => hT
-    });
-    NT(4970);
-    var dT = NT(1860),
-      yT = NT(4393),
-      rT = NT(4814),
-      xT = NT(4994),
-      YT = NT(4474),
-      GT = NT(4861),
-      oT = NT(1513);
-
-    function VT(TT, wT, NT, dT, yT) {
-      const xT = (0, oT.jsxs)(oT.Fragment, {
-        children: [(0, oT.jsx)("div", {
-          className: "PremiumCurrencyPurchaseIcon SeasonPassSkipCardIcon",
-          children: (0, oT.jsx)(GT.d, {
-            reward: NT
-          })
-        }), (0, oT.jsxs)("div", {
-          className: "PremiumCurrencyPurchaseCardText",
-          children: [(0, oT.jsx)("b", {
-            children: TT("seasonPass:skipCardTitle", {
-              tier: dT
-            })
-          }), (0, oT.jsx)("span", {
-            children: TT("seasonPass:skipCardDetail", {
-              reward: (0, rT.m)(NT, TT, wT)
-            })
-          })]
-        })]
-      });
-      return (0, YT.g)(TT("seasonPass:skipTitle"), xT, yT, "seasonPassSkip")
-    }
-    async function hT(TT, wT) {
-      const NT = await xT.b.skipToTier(TT, wT);
-      return yT.premiumCurrencyWalletStore.refresh(), null === NT && (0, dT.reportAnalyticsClick)({
-        id: "season_pass.skip_done",
-        value: `${TT}:${wT}`
-      }), NT
-    }
-  },
-  37475: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT
-    });
-    var dT = NT(2496),
-      yT = NT(1876);
-    const rT = new class {
-      constructor() {
-        this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
-      }
-      save(TT, wT) {
-        TT !== this.userContext && this.sendHeld(), this.userContext = TT;
-        for (const [dT, yT] of wT) this.pending.set(dT, yT);
-        if (null !== this.timer) return;
-        const NT = this.lastSentAt + 1100 - Date.now();
-        NT <= 0 ? this.send(TT) : (this.timer = setTimeout((() => {
-          this.sendHeld()
-        }), NT), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
-          "hidden" === document.visibilityState && this.sendHeld()
-        }))))
-      }
-      sendHeld() {
-        null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
-      }
-      send(TT) {
-        const wT = Array.from(this.pending, (TT => {
-          let [wT, NT] = TT;
-          return {
-            uN: wT,
-            fN: NT
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((pp => ({
+              timeFraction: pp,
+              rotation: {
+                oO: "catmull-rom-spline",
+                point: [0, .25 === pp ? .12 : .75 === pp ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: zp(pp, gp)
+          },
+          ArmRightMesh: {
+            timeline: zp(op, -gp)
           }
-        }));
-        this.pending.clear(), this.lastSentAt = Date.now(), yT.e.updateCosmetics(TT, wT).catch((TT => {
-          console.error("Failed to update cosmetics", TT)
+        }
+      }
+    }
+    const Dp = Op([0, 0, 0], [0, 0, 0], .07),
+      ap = (0, Tp.d)((0, Zp.h)(Dp), "mobIdle"),
+      Bp = Op([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Ip = Op([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      lp = (0, Tp.d)((0, Zp.h)(Bp), "gunReady"),
+      bp = (0, Tp.d)((0, Zp.h)(Ip), "gunAimed")
+  },
+  38399: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => zp
+    });
+    const Zp = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      Tp = {
+        ...Zp,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      zp = {
+        player: Zp,
+        store: Tp,
+        showcase: {
+          ...Tp,
+          target: [0, 1.9, 0]
+        }
+      }
+  },
+  38390: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp,
+      f: () => Bp
+    });
+    var Zp = gp(2073),
+      Tp = gp(38399);
+
+    function zp(pp) {
+      var op;
+      return {
+        ...Tp.c.store,
+        yaw: Tp.c.store.yaw + (null !== (op = Zp.d[pp].previewYaw) && void 0 !== op ? op : 0)
+      }
+    }
+
+    function Op(pp, op) {
+      pp instanceof Promise ? pp.then(op).catch((pp => {
+        console.error("Couldn't open the preview", pp)
+      })) : op(pp)
+    }
+    class Dp {
+      constructor(pp) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Op(pp, (pp => {
+          this.closed ? pp.close() : (this.opened = pp, null !== this.size && pp.resize(this.size.width, this.size.height), null !== this.view && pp.show(this.view))
         }))
       }
-    };
-
-    function xT(TT, wT) {
-      for (const [NT, dT] of wT) TT.setPlayerCosmetics(NT, dT);
-      if (null === dT.gameBridge.latest("connectedGame").websocketUrl) rT.save(TT, wT);
-      else
-        for (const [NT, yT] of wT) dT.gameBridge.send("updateMyCosmetic", {
-          uN: NT,
-          fN: yT
-        })
+      show(pp) {
+        var op;
+        this.view = pp, null === (op = this.opened) || void 0 === op || op.show(pp)
+      }
+      resize(pp, op) {
+        var gp;
+        this.size = {
+          width: pp,
+          height: op
+        }, null === (gp = this.opened) || void 0 === gp || gp.resize(pp, op)
+      }
+      close() {
+        var pp;
+        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+      }
+    }
+    class ap {
+      constructor(pp) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(pp).then((pp => pp.ready)), Op(pp, (pp => {
+          if (this.closed) pp.close();
+          else {
+            this.opened = pp, null !== this.size && pp.resize(...this.size);
+            for (const [op, gp] of this.cosmetics) pp.setCosmetic(op, gp);
+            null !== this.armour && pp.setArmour(this.armour), this.still && pp.setStill(!0), this.parked && pp.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var pp, op;
+        return null !== (pp = null === (op = this.opened) || void 0 === op ? void 0 : op.isReady()) && void 0 !== pp && pp
+      }
+      setCosmetic(pp, op) {
+        var gp;
+        this.cosmetics.set(pp, op), null === (gp = this.opened) || void 0 === gp || gp.setCosmetic(pp, op)
+      }
+      setNametag(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.setNametag(pp)
+      }
+      playEmote(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.playEmote(pp)
+      }
+      setArmour(pp) {
+        var op;
+        this.armour = pp, null === (op = this.opened) || void 0 === op || op.setArmour(pp)
+      }
+      setParked(pp) {
+        var op;
+        this.parked = pp, null === (op = this.opened) || void 0 === op || op.setParked(pp)
+      }
+      setStill(pp) {
+        var op;
+        this.still = pp, null === (op = this.opened) || void 0 === op || op.setStill(pp)
+      }
+      setOrbit(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.setOrbit(pp)
+      }
+      resetCamera() {
+        var pp;
+        null === (pp = this.opened) || void 0 === pp || pp.resetCamera()
+      }
+      setZoom(pp) {
+        var op;
+        null === (op = this.opened) || void 0 === op || op.setZoom(pp)
+      }
+      async untilDrawn(pp) {
+        var op;
+        await this.ready, await (null === (op = this.opened) || void 0 === op ? void 0 : op.untilDrawn(pp))
+      }
+      resize() {
+        for (var pp, op = arguments.length, gp = new Array(op), Zp = 0; Zp < op; Zp++) gp[Zp] = arguments[Zp];
+        this.size = gp, null === (pp = this.opened) || void 0 === pp || pp.resize(...gp)
+      }
+      close() {
+        var pp;
+        this.closed = !0, null === (pp = this.opened) || void 0 === pp || pp.close(), this.opened = null
+      }
+    }
+    const Bp = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(pp) {
+        this.host = pp
+      }
+      setDefaultHost(pp) {
+        this.makeDefault = pp
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(pp) {
+        return new Dp(this.current().openMob(pp))
+      }
+      openPet(pp) {
+        return new Dp(this.current().openPet(pp))
+      }
+      openMobLineup(pp) {
+        return new Dp(this.current().openMobLineup(pp))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(pp, op) {
+        return new ap(this.current().openCharacter(pp, op))
+      }
     }
   },
-  37498: () => {},
-  37504: () => {}
+  38382: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Zp.d,
+      f: () => Op,
+      j: () => Zp.f
+    });
+    var Zp = gp(38390);
+    class Tp {
+      constructor(pp) {
+        this.load = pp, this.loaded = null, this.loading = null
+      }
+      run(pp) {
+        return null !== this.loaded ? pp(this.loaded) : (this.loading ??= this.load().then((pp => (this.loaded = pp, pp)), (pp => {
+          throw this.loading = null, pp
+        })), this.loading.then(pp))
+      }
+    }
+    class zp {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(130), gp.e(308), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(298)]).then((() => gp(43549))))), this.characterScene = new Tp((() => Promise.all([gp.e(132), gp.e(97), gp.e(98), gp.e(101), gp.e(100), gp.e(102), gp.e(99), gp.e(199), gp.e(344), gp.e(320), gp.e(319), gp.e(104), gp.e(241), gp.e(273), gp.e(130), gp.e(308), gp.e(125), gp.e(247), gp.e(155), gp.e(208), gp.e(103), gp.e(343), gp.e(121), gp.e(206)]).then((() => gp(44543)))))
+      }
+      openMob(pp) {
+        return this.mobScene.run((op => op.openMobPreview(pp)))
+      }
+      openPet(pp) {
+        return this.mobScene.run((op => op.openPetPreview(pp)))
+      }
+      openMobLineup(pp) {
+        return this.mobScene.run((op => op.openMobLineupPreview(pp)))
+      }
+      openCharacter(pp, op) {
+        return this.characterScene.run((gp => gp.openCharacterPreview(pp, op)))
+      }
+    }
+
+    function Op(pp) {
+      return Zp.f.openMobLineup(pp)
+    }
+    Zp.f.setDefaultHost((() => new zp))
+  }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

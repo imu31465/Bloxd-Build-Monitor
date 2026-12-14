@@ -1,56 +1,56 @@
 export const id = 39;
 export const ids = [39];
 export const modules = {
-  9131: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      clientHintsRead: () => hT,
-      debugDeviceLines: () => WT
+  9383: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      clientHintsRead: () => lp,
+      debugDeviceLines: () => jp
     });
-    var dT = NT(2341),
-      yT = NT(120),
-      rT = NT(792),
-      xT = NT(786),
-      YT = NT(9137),
-      GT = NT(1054),
-      oT = NT(9142);
-    let VT = "pending";
-    const hT = (0, YT.d)().then((TT => {
-      VT = TT
+    var Zp = gp(2453),
+      Tp = gp(106),
+      zp = gp(848),
+      Op = gp(843),
+      Dp = gp(9388),
+      ap = gp(1129),
+      Bp = gp(9394);
+    let Ip = "pending";
+    const lp = (0, Dp.e)().then((pp => {
+      Ip = pp
     }));
 
-    function mT() {
-      const TT = (0, xT.z)(),
-        wT = null !== TT && void 0 !== TT ? TT : (0, xT.q)(),
-        NT = (0, xT.o)();
-      return [wT ? `webgl ${wT.vendor} / ${wT.renderer} (${TT?"the renderer's context":"a probe"})` : "webgl ?", NT ? `webgpu adapter ${NT.vendor||"?"}/${NT.architecture||"?"}` : "webgpu adapter ?"].join("; ")
+    function bp() {
+      const pp = (0, Op.A)(),
+        op = null !== pp && void 0 !== pp ? pp : (0, Op.n)(),
+        gp = (0, Op.m)();
+      return [op ? `webgl ${op.vendor} / ${op.renderer} (${pp?"the renderer's context":"a probe"})` : "webgl ?", gp ? `webgpu adapter ${gp.vendor||"?"}/${gp.architecture||"?"}` : "webgpu adapter ?"].join("; ")
     }
 
-    function WT() {
-      var TT, wT, NT, xT, YT, hT;
-      const WT = (0, yT.getUserAgentDetails)(),
-        BT = (0, yT.getOperatingSystem)(),
-        FT = (0, oT.i)({
-          os: BT,
+    function jp() {
+      var pp, op, gp, Op, Dp, lp;
+      const jp = (0, Tp.getUserAgentDetails)(),
+        qp = (0, Tp.getOperatingSystem)(),
+        Cp = (0, Bp.g)({
+          os: qp,
           userAgent: navigator.userAgent,
-          agent: WT,
-          appIosVersion: GT.k,
-          hintsPlatformVersion: "string" === typeof VT ? void 0 : VT.platformVersion
+          agent: jp,
+          appIosVersion: ap.m,
+          hintsPlatformVersion: "string" === typeof Ip ? void 0 : Ip.platformVersion
         }),
-        RT = (0, dT.v)(navigator.platform, navigator.maxTouchPoints, rT.siteUsed, (0, yT.getWebGpuSupported)());
-      return [`os ${BT} ${FT}; user agent's ${null!==(TT=WT.os.name)&&void 0!==TT?TT:"?"} ${null!==(wT=WT.os.version)&&void 0!==wT?wT:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,yT.getPlatformType)()}`, `browser ${null!==(NT=WT.browser.name)&&void 0!==NT?NT:"?"} ${null!==(xT=WT.browser.version)&&void 0!==xT?xT:"?"}, engine ${null!==(YT=WT.engine.name)&&void 0!==YT?YT:"?"} ${null!==(hT=WT.engine.version)&&void 0!==hT?hT:"?"}`, `client hints ${"string"===typeof VT?VT:(0,oT.f)(VT)}`, `gpu ${mT()}`, `client ${dT.r.client} (${dT.r.reason})`, `surface site ${rT.siteUsed}, subsite ${rT.subsiteUsed}${rT.isIframed?", iframed":""}, device surface ${null!==RT&&void 0!==RT?RT:"none"}`]
+        ip = (0, Zp.n)(navigator.platform, navigator.maxTouchPoints, zp.siteUsed, (0, Tp.getWebGpuSupported)());
+      return [`os ${qp} ${Cp}; user agent's ${null!==(pp=jp.os.name)&&void 0!==pp?pp:"?"} ${null!==(op=jp.os.version)&&void 0!==op?op:"?"}, platform ${navigator.platform}, touch points ${navigator.maxTouchPoints}, ${(0,Tp.getPlatformType)()}`, `browser ${null!==(gp=jp.browser.name)&&void 0!==gp?gp:"?"} ${null!==(Op=jp.browser.version)&&void 0!==Op?Op:"?"}, engine ${null!==(Dp=jp.engine.name)&&void 0!==Dp?Dp:"?"} ${null!==(lp=jp.engine.version)&&void 0!==lp?lp:"?"}`, `client hints ${"string"===typeof Ip?Ip:(0,Bp.f)(Ip)}`, `gpu ${bp()}`, `client ${Zp.l.client} (${Zp.l.reason})`, `surface site ${zp.siteUsed}, subsite ${zp.subsiteUsed}${zp.isIframed?", iframed":""}, device surface ${null!==ip&&void 0!==ip?ip:"none"}`]
     }
   },
-  9142: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => VT,
-      f: () => hT,
-      i: () => YT,
-      j: () => xT,
-      n: () => GT
+  9394: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Ip,
+      f: () => lp,
+      g: () => Dp,
+      j: () => Op,
+      m: () => ap
     });
-    var dT = NT(1041);
-    const yT = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
-      rT = {
+    var Zp = gp(1119);
+    const Tp = new Set(["NT 10.0", "10", "10.15.7", "10.15"]),
+      zp = {
         client_hints: "client hints",
         ios_app: "the iOS app's",
         in_app_browser: "the in-app browser's iOS token",
@@ -59,115 +59,115 @@ export const modules = {
         frozen_user_agent: "user agent, which may be frozen"
       };
 
-    function xT(TT) {
-      if ("ios" === TT.os) return function(TT) {
-        if (null !== TT.appIosVersion) return {
-          version: TT.appIosVersion,
+    function Op(pp) {
+      if ("ios" === pp.os) return function(pp) {
+        if (null !== pp.appIosVersion) return {
+          version: pp.appIosVersion,
           source: "ios_app"
         };
-        const wT = (0, dT.c)(TT.userAgent);
-        if (null !== wT) return {
-          version: wT,
+        const op = (0, Zp.h)(pp.userAgent);
+        if (null !== op) return {
+          version: op,
           source: "in_app_browser"
         };
         const {
-          browser: NT,
-          os: yT
-        } = TT.agent;
-        if ("Safari" === NT.name && NT.version) return {
-          version: NT.version,
+          browser: gp,
+          os: Tp
+        } = pp.agent;
+        if ("Safari" === gp.name && gp.version) return {
+          version: gp.version,
           source: "safari"
         };
-        const rT = yT.version;
-        if ("iOS" !== yT.name || !rT) return {
+        const zp = Tp.version;
+        if ("iOS" !== Tp.name || !zp) return {
           source: "none",
           why: "a desktop user agent"
         };
-        const [xT, YT = 0] = rT.split(".").map(Number);
-        return xT < 18 || 18 === xT && YT < 6 ? {
-          version: rT,
+        const [Op, Dp = 0] = zp.split(".").map(Number);
+        return Op < 18 || 18 === Op && Dp < 6 ? {
+          version: zp,
           source: "user_agent"
         } : {
           source: "none",
-          why: `the user agent says ${rT}, frozen from iOS 26`
+          why: `the user agent says ${zp}, frozen from iOS 26`
         }
-      }(TT);
-      const wT = TT.hintsPlatformVersion;
-      if (wT) return {
-        version: wT,
+      }(pp);
+      const op = pp.hintsPlatformVersion;
+      if (op) return {
+        version: op,
         source: "client_hints"
       };
-      const NT = TT.agent.os.version;
-      return NT ? {
-        version: NT,
-        source: yT.has(NT) ? "frozen_user_agent" : "user_agent"
+      const gp = pp.agent.os.version;
+      return gp ? {
+        version: gp,
+        source: Tp.has(gp) ? "frozen_user_agent" : "user_agent"
       } : {
         source: "none"
       }
     }
 
-    function YT(TT) {
-      const wT = xT(TT);
-      if ("none" === wT.source) return wT.why ? `? (${wT.why})` : "?";
-      const NT = "client_hints" === wT.source && "windows" === TT.os ? `${GT(wT.version)}, ` : "";
-      return `${wT.version} (${NT}${rT[wT.source]})`
+    function Dp(pp) {
+      const op = Op(pp);
+      if ("none" === op.source) return op.why ? `? (${op.why})` : "?";
+      const gp = "client_hints" === op.source && "windows" === pp.os ? `${ap(op.version)}, ` : "";
+      return `${op.version} (${gp}${zp[op.source]})`
     }
 
-    function GT(TT) {
-      const wT = parseInt(TT, 10);
-      return wT >= 13 ? "Windows 11" : wT >= 1 ? "Windows 10" : "Windows 8.1 or older"
+    function ap(pp) {
+      const op = parseInt(pp, 10);
+      return op >= 13 ? "Windows 11" : op >= 1 ? "Windows 10" : "Windows 8.1 or older"
     }
 
-    function oT(TT) {
-      var wT;
-      return (null !== (wT = TT.fullVersionList) && void 0 !== wT ? wT : []).filter((TT => {
+    function Bp(pp) {
+      var op;
+      return (null !== (op = pp.fullVersionList) && void 0 !== op ? op : []).filter((pp => {
         let {
-          brand: wT
-        } = TT;
-        return !/not.a.brand/i.test(wT)
+          brand: op
+        } = pp;
+        return !/not.a.brand/i.test(op)
       }))
     }
 
-    function VT(TT) {
-      var wT;
-      const NT = oT(TT),
-        dT = null !== (wT = NT.find((TT => {
+    function Ip(pp) {
+      var op;
+      const gp = Bp(pp),
+        Zp = null !== (op = gp.find((pp => {
           let {
-            brand: wT
-          } = TT;
-          return "Chromium" !== wT
-        }))) && void 0 !== wT ? wT : NT[0];
-      return null !== dT && void 0 !== dT ? dT : null
+            brand: op
+          } = pp;
+          return "Chromium" !== op
+        }))) && void 0 !== op ? op : gp[0];
+      return null !== Zp && void 0 !== Zp ? Zp : null
     }
 
-    function hT(TT) {
-      const wT = oT(TT).map((TT => {
+    function lp(pp) {
+      const op = Bp(pp).map((pp => {
         let {
-          brand: wT,
-          version: NT
-        } = TT;
-        return `${wT} ${NT}`
+          brand: op,
+          version: gp
+        } = pp;
+        return `${op} ${gp}`
       }));
-      return `${TT.platform} ${TT.platformVersion||"?"}, ${wT.join(", ")||"?"}, ${TT.architecture||"?"} ${TT.bitness||"?"}-bit, model ${TT.model||"?"}, mobile ${TT.mobile}`
+      return `${pp.platform} ${pp.platformVersion||"?"}, ${op.join(", ")||"?"}, ${pp.architecture||"?"} ${pp.bitness||"?"}-bit, model ${pp.model||"?"}, mobile ${pp.mobile}`
     }
   },
-  9137: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => yT
+  9388: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp
     });
-    let dT = null;
+    let Zp = null;
 
-    function yT() {
-      return dT ??= (async () => {
+    function Tp() {
+      return Zp ??= (async () => {
         try {
-          const TT = navigator.userAgentData;
-          return void 0 === TT ? "none (the browser has none)" : await TT.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
-        } catch (TT) {
-          return `failed (${String(TT)})`
+          const pp = navigator.userAgentData;
+          return void 0 === pp ? "none (the browser has none)" : await pp.getHighEntropyValues(["platformVersion", "fullVersionList", "architecture", "bitness", "model"])
+        } catch (pp) {
+          return `failed (${String(pp)})`
         }
-      })(), dT
+      })(), Zp
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

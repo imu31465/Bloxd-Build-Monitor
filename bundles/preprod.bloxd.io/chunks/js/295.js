@@ -1,458 +1,956 @@
 export const id = 295;
 export const ids = [295];
 export const modules = {
-  40041: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => ST
+  43186: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op,
+      f: () => zp
     });
-    var dT = NT(78),
-      yT = NT(1318),
-      rT = NT.n(yT),
-      xT = NT(40043),
-      YT = NT(4253),
-      GT = NT(4260);
-    const oT = new Map([
-      [GT.cb, () => NT.e(334).then((() => NT(53022))).then((TT => TT.default))]
-    ]);
-    var VT = NT(1763),
-      hT = NT(1513);
-    const mT = new Map;
+    var Zp = gp(2994),
+      Tp = gp(792);
 
-    function WT(TT) {
-      var wT;
-      const [NT, yT] = (0, dT.useState)(null);
-      return (0, dT.useEffect)((() => {
-        if (null === TT || mT.has(TT) || ! function(TT) {
-            return oT.has(TT)
-          }(TT)) return;
-        let wT = !0;
-        return async function(TT) {
-          const wT = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oT).get(TT);
-          return wT ? wT().catch((wT => (console.error(`Failed to load achievement art for ${TT}`, wT), null))) : null
-        }(TT).then((NT => {
-          null !== NT && (mT.set(TT, NT), wT && yT({
-            scope: TT,
-            art: NT
-          }))
-        })), () => {
-          wT = !1
-        }
-      }), [TT]), null === TT ? null : (null === NT || void 0 === NT ? void 0 : NT.scope) === TT ? NT.art : null !== (wT = mT.get(TT)) && void 0 !== wT ? wT : null
+    function zp(pp, op) {
+      return null !== pp.gameSource && (0, Zp.m)(op, pp.gameSource)
     }
-    const BT = 128;
-    let FT = 0;
 
-    function RT(TT) {
-      let {
-        src: wT,
-        silhouette: NT
-      } = TT;
-      const [yT] = (0, dT.useState)((() => FT++)), [rT, xT] = (0, dT.useState)(!1);
-      if (rT) return null;
-      const YT = `AchievementArtOutline${yT}${NT?"Silhouette":""}`;
-      return (0, hT.jsxs)("svg", {
-        className: "AchievementIconArt",
-        viewBox: "-8 -8 144 144",
-        children: [(0, hT.jsxs)("filter", {
-          id: YT,
-          colorInterpolationFilters: "sRGB",
-          children: [(0, hT.jsx)("feComponentTransfer", {
-            in: NT ? "SourceAlpha" : "SourceGraphic",
-            result: "art",
-            children: (0, hT.jsx)("feFuncA", {
-              type: "table",
-              tableValues: "0 1 1 1"
-            })
-          }), (0, hT.jsx)("feMorphology", {
-            in: "SourceAlpha",
-            operator: "dilate",
-            radius: 8,
-            result: "outline"
-          }), NT ? (0, hT.jsxs)(hT.Fragment, {
-            children: [(0, hT.jsx)("feComposite", {
-              in: "outline",
-              in2: "art",
-              operator: "out",
-              result: "ring"
-            }), (0, hT.jsx)("feComponentTransfer", {
-              in: "art",
-              children: (0, hT.jsx)("feFuncA", {
-                type: "linear",
-                slope: .55
-              })
-            }), (0, hT.jsx)("feComposite", {
-              in2: "ring",
-              operator: "over"
-            })]
-          }) : (0, hT.jsx)("feComposite", {
-            in: "art",
-            in2: "outline",
-            operator: "over"
-          })]
-        }, YT), (0, hT.jsx)("image", {
-          href: wT,
-          width: BT,
-          height: BT,
-          filter: `url(#${YT})`,
-          onError: () => {
-            xT(!0)
-          }
-        })]
-      })
+    function Op(pp, op) {
+      if (null === pp.gameSource || "" === pp.gameSource || null === op) return !0;
+      const gp = (0, Tp.l)(op) ? (0, Tp.t)(op) : null;
+      return null !== gp && zp(pp, gp)
     }
-    const ST = (0, dT.memo)((function(TT) {
-      let {
-        scope: wT,
-        id: NT,
-        locked: dT,
-        hidden: yT = !1,
-        lockBadge: GT = !0,
-        className: oT
-      } = TT;
-      const mT = WT(yT ? null : wT),
-        BT = mT && Object.hasOwn(mT, NT) ? mT[NT] : null,
-        FT = yT ? null : function(TT, wT) {
-          var NT, dT;
-          return null !== (NT = null === (dT = xT.f.getDefinition((0, YT.f)(TT, wT))) || void 0 === dT ? void 0 : dT.category) && void 0 !== NT ? NT : null
-        }(wT, NT);
-      return (0, hT.jsxs)("span", {
-        className: rT()("AchievementIcon", FT && `AchievementTile-${FT}`, oT, {
-          AchievementIconLocked: dT
-        }),
-        "aria-hidden": "true",
-        children: [(0, hT.jsxs)("span", {
-          className: "AchievementIconFace",
-          children: [yT && (0, hT.jsx)("span", {
-            className: "AchievementIconSecretMark",
-            children: "?"
-          }), null !== BT && (0, hT.jsx)(RT, {
-            src: BT,
-            silhouette: dT
-          }, BT)]
-        }), dT && GT && (0, hT.jsx)("span", {
-          className: "AchievementIconLockBadge",
-          children: (0, hT.jsx)(VT.d, {
-            name: "lock"
-          })
-        })]
-      })
-    }))
   },
-  40056: (TT, wT, NT) => {
-    NT.d(wT, {
-      B: () => FT,
-      F: () => oT,
-      H: () => mT,
-      K: () => WT,
-      N: () => hT,
-      P: () => XT,
-      c: () => MT,
-      d: () => uT,
-      e: () => GT,
-      i: () => ST,
-      l: () => BT,
-      o: () => kT,
-      q: () => AT,
-      r: () => DT,
-      u: () => xT,
-      y: () => RT,
-      z: () => fT
+  43129: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Dp
     });
-    var dT = NT(4260),
-      yT = NT(4253),
-      rT = NT(4835);
-
-    function xT(TT, wT) {
-      return TT(`achievements:set_${wT}`)
+    var Zp = gp(767),
+      Tp = gp(43132),
+      zp = gp(40992);
+    async function Op(pp) {
+      const op = await (0, Tp.h)({
+        Helmet: gp(43141),
+        Chestplate: gp(43143),
+        Gauntlets: gp(43152),
+        Leggings: gp(43161),
+        Boots: gp(43169)
+      } [Zp.d[pp]]);
+      try {
+        return (0, zp.q)(op)
+      } finally {
+        op.close()
+      }
     }
-    const YT = {
-      anyLobby: "achievements:countsInAnyLobby",
-      publicLobbies: "achievements:countsInPublicLobbies",
-      publicGames: "achievements:countsInPublicGames",
-      publicNonCreativeGames: "achievements:countsInPublicNonCreativeGames",
-      publicGameVisits: "achievements:countsInPublicGameVisits",
-      publicGamesPlayed: "achievements:countsInPublicGamesPlayed",
-      everywhere: "achievements:countsEverywhere"
+    const Dp = new class {
+      constructor() {
+        let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Op,
+          op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Tp.m;
+        this.decode = pp, this.register = op, this.decoded = new Map
+      }
+      warm() {
+        for (let pp = 0; pp < Zp.d.length; pp++) this.part(pp).catch((op => {
+          console.warn(`The grayscale armour ${Zp.d[pp]} image didn't decode ahead of use`, op)
+        }))
+      }
+      async load(pp, op) {
+        const {
+          width: gp,
+          height: zp,
+          pixels: Op
+        } = await this.part(pp), Dp = new ImageData(function(pp, op) {
+          const gp = new Uint8ClampedArray(pp.length);
+          for (let Zp = 0; Zp < pp.length; Zp += 4) gp[Zp] = Math.round(pp[Zp] * op[0] / 255), gp[Zp + 1] = Math.round(pp[Zp + 1] * op[1] / 255), gp[Zp + 2] = Math.round(pp[Zp + 2] * op[2] / 255), gp[Zp + 3] = pp[Zp + 3];
+          return gp
+        }(Op, function(pp) {
+          return [pp >>> 16 & 255, pp >>> 8 & 255, 255 & pp]
+        }(op)), gp, zp);
+        let ap;
+        try {
+          ap = await createImageBitmap(Dp, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none"
+          })
+        } catch (Bp) {
+          throw new Tp.d("decode", `grayscale armour ${Zp.d[pp]}`, {
+            cause: Bp
+          })
+        }
+        return {
+          id: this.register(ap),
+          width: gp,
+          height: zp
+        }
+      }
+      part(pp) {
+        const op = this.decoded.get(pp);
+        if (void 0 !== op) return op;
+        const gp = this.decode(pp).catch((op => {
+          throw this.decoded.delete(pp), op instanceof Tp.d ? op : new Tp.d("decode", `grayscale armour ${Zp.d[pp]}`, {
+            cause: op
+          })
+        }));
+        return this.decoded.set(pp, gp), gp
+      }
+    }
+  },
+  43120: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp,
+      g: () => Up,
+      h: () => lp,
+      j: () => bp,
+      n: () => ip
+    });
+    var Zp = gp(40980),
+      Tp = gp(40976),
+      zp = gp(43129),
+      Op = gp(43132);
+    const Dp = 396,
+      ap = 1,
+      Bp = 2,
+      Ip = 3,
+      lp = {
+        Glb: 1,
+        LifeformAtlas: 2,
+        ArmourAtlas: 3,
+        Cape: 4,
+        GroupAtlas: 5,
+        Particle: 6,
+        AttachmentImage: 7,
+        BlockImage: 8,
+        GreyscaleArmour: 9
+      },
+      bp = {
+        File: 0,
+        Item: 1
+      },
+      jp = 0,
+      qp = 1,
+      Cp = 2;
+
+    function ip(pp) {
+      const op = (0, Zp.p)();
+      op.catch((() => {}));
+      let Tp = null;
+      return {
+        glbUrl: pp,
+        lifeformAtlasUrl: async pp => (await op).lifeformAtlasUrl(pp),
+        armourAtlasUrl: async () => (await gp.e(10).then((() => gp(38640)))).armourAtlasUrl,
+        capeUrl: async pp => (await op).capeUrl(pp),
+        attachmentImageUrl: async pp => (await op).attachmentImageUrl(pp),
+        blockImageUrl: async pp => (await op).blockImageUrl(pp),
+        groupAtlasUrl: async pp => (await op).groupAtlasUrl(pp),
+        particleTextureUrl: async pp => (await op).particleTextureUrl(pp),
+        particleItemUrl: async pp => (Tp ??= gp.e(50).then((() => gp(55627))).catch((pp => {
+          throw Tp = null, pp
+        })), (await Tp).particleItemUrl(pp))
+      }
+    }
+    class Up {
+      constructor(pp, op) {
+        var gp, Dp, ap, Bp, Ip;
+        let lp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = pp, this.onFailure = op, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.Eb = !1;
+        const bp = null !== (gp = lp.pace) && void 0 !== gp ? gp : Tp.g,
+          jp = null !== (Dp = lp.load) && void 0 !== Dp ? Dp : (pp, op, gp) => (0, Op.i)(this, pp, lp.fetchImage, op, gp);
+        this.load = (pp, op, gp) => bp((() => jp(pp, op, gp))), this.release = null !== (ap = lp.release) && void 0 !== ap ? ap : pp => {
+          (0, Op.p)(this, pp)
+        }, this.fetchFile = null !== (Bp = lp.fetchFile) && void 0 !== Bp ? Bp : pp => (0, Zp.j)(pp), this.greyscaleArmour = null !== (Ip = lp.greyscaleArmour) && void 0 !== Ip ? Ip : zp.d
+      }
+      get waiting() {
+        return this.ready.length
+      }
+      get inFlight() {
+        return this.loading.size
+      }
+      glbWritten(pp, op) {
+        this.glbWrittenImages.set(pp, Fp(op))
+      }
+      glbTaken(pp, op) {
+        const gp = this.glbWrittenImages.get(pp);
+        this.glbWrittenImages.delete(pp), op && this.setGlbImages(pp, void 0 !== gp && gp.length > 0 ? gp : void 0)
+      }
+      setGlbImages(pp, op) {
+        var gp;
+        this.glbTakenCount.set(pp, (null !== (gp = this.glbTakenCount.get(pp)) && void 0 !== gp ? gp : 0) + 1), void 0 === op ? this.glbImages.delete(pp) : this.glbImages.set(pp, op);
+        const Zp = [];
+        for (const {
+            key: Tp
+          }
+          of this.loading.values()) Tp.kind === lp.Glb && Tp.word === pp && Zp.push(Tp);
+        for (let Tp = this.ready.length - 1; Tp >= 0; Tp--) {
+          const {
+            key: op,
+            id: gp
+          } = this.ready[Tp];
+          op.kind === lp.Glb && op.word === pp && (this.ready.splice(Tp, 1), null !== gp && (this.answered.delete(gp), this.release(gp)), Zp.push(op))
+        }
+        this.loadAgain(Zp)
+      }
+      onEvent(pp) {
+        if (this.Eb) return;
+        const op = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
+        for (let gp = 0; gp + 8 <= pp.byteLength; gp += 8) {
+          const pp = op.getUint8(gp),
+            Zp = op.getUint32(gp + 4, !0);
+          if (pp === Ip) {
+            this.answered.delete(Zp), this.release(Zp);
+            continue
+          }
+          const Tp = {
+            kind: op.getUint8(gp + 1),
+            index: op.getUint8(gp + 2),
+            word: Zp
+          };
+          pp === ap ? this.want(Tp) : pp === Bp && this.loading.delete(rp(Tp))
+        }
+      }
+      reload(pp, op) {
+        const gp = gp => pp.includes(gp.kind) && (void 0 === op || op(gp)),
+          Zp = new Map;
+        for (const Tp of this.answered.values()) gp(Tp) && Zp.set(rp(Tp), Tp);
+        for (const [Tp, {
+            key: zp
+          }] of this.loading) gp(zp) && Zp.set(Tp, zp);
+        this.loadAgain(Zp.values())
+      }
+      loadAgain(pp) {
+        for (const op of pp) this.loading.delete(rp(op)), this.want(op)
+      }
+      drain(pp) {
+        if (null !== pp)
+          for (; this.ready.length > 0;) {
+            if (!pp(Dp, 0, this.ready[0].record)) return;
+            this.ready.shift()
+          }
+      }
+      dispose() {
+        this.Eb = !0, this.loading.clear(), this.ready.length = 0;
+        for (const pp of this.answered.keys()) this.release(pp);
+        this.answered.clear()
+      }
+      want(pp) {
+        const op = rp(pp);
+        if (this.loading.has(op)) return;
+        const gp = {
+          key: pp
+        };
+        this.loading.set(op, gp), this.loadKey(pp).then((Zp => {
+          this.Eb || this.loading.get(op) !== gp ? this.release(Zp.id) : (this.loading.delete(op), this.answered.set(Zp.id, pp), this.ready.push({
+            record: Vp(pp, jp, Zp),
+            key: pp,
+            id: Zp.id
+          }))
+        }), (Zp => {
+          if (this.Eb || this.loading.get(op) !== gp) return;
+          this.loading.delete(op), this.onFailure({
+            key: pp,
+            error: Zp
+          });
+          const Tp = Zp instanceof Op.d && "decode" === Zp.stage ? qp : Cp;
+          this.ready.push({
+            record: Vp(pp, Tp, null),
+            key: pp,
+            id: null
+          })
+        }))
+      }
+      async loadKey(pp) {
+        switch (pp.kind) {
+          case lp.Glb:
+            return this.load(await this.glbImage(pp), "none");
+          case lp.LifeformAtlas:
+            return this.load(dp(await this.sources.lifeformAtlasUrl(pp.word), pp), "none", !0);
+          case lp.ArmourAtlas:
+            return this.load(dp(await this.sources.armourAtlasUrl(), pp), "none");
+          case lp.Cape:
+            return this.load(dp(await this.sources.capeUrl(pp.word), pp), "none");
+          case lp.AttachmentImage:
+            return this.load(dp(await this.sources.attachmentImageUrl(pp.word), pp), "none");
+          case lp.GroupAtlas:
+            return this.load(dp(await this.sources.groupAtlasUrl(pp.word), pp), "none");
+          case lp.BlockImage:
+            return this.load(dp(await this.sources.blockImageUrl(pp.word), pp), "none");
+          case lp.Particle: {
+            const op = await (pp.index === bp.Item ? this.sources.particleItemUrl(pp.word) : this.sources.particleTextureUrl(pp.word));
+            return this.load(dp(op, pp), "flipY")
+          }
+          case lp.GreyscaleArmour:
+            return this.greyscaleArmour.load(pp.index, pp.word);
+          default:
+            throw new Op.d("fetch", `image kind ${pp.kind}`, {
+              cause: null
+            })
+        }
+      }
+      async glbImage(pp) {
+        var op;
+        let gp = this.glbImages.get(pp.word);
+        if (void 0 === gp) {
+          const op = this.glbTakenCount.get(pp.word),
+            Zp = dp(await this.sources.glbUrl(pp.word), pp);
+          try {
+            gp = Fp(await this.fetchFile(Zp))
+          } catch (Tp) {
+            throw new Op.d("fetch", Zp, {
+              cause: Tp
+            })
+          }
+          this.glbTakenCount.get(pp.word) === op && this.glbImages.set(pp.word, gp)
+        }
+        const Zp = null === (op = gp) || void 0 === op ? void 0 : op[pp.index];
+        if (!Zp) throw new Op.d("decode", `image ${pp.index} of file ${2147483647&pp.word}`, {
+          cause: null
+        });
+        return Zp
+      }
+    }
+
+    function rp(pp) {
+      let {
+        kind: op,
+        index: gp,
+        word: Zp
+      } = pp;
+      return `${op}:${gp}:${Zp}`
+    }
+
+    function dp(pp, op) {
+      if (null === pp) throw new Op.d("fetch", `no URL for image ${rp(op)}`, {
+        cause: null
+      });
+      return pp
+    }
+
+    function Vp(pp, op, gp) {
+      var Zp, Tp, zp;
+      const Op = new Uint8Array(16),
+        Dp = new DataView(Op.buffer);
+      return Dp.setUint8(0, pp.kind), Dp.setUint8(1, pp.index), Dp.setUint8(2, op), Dp.setUint32(4, pp.word, !0), Dp.setUint32(8, null !== (Zp = null === gp || void 0 === gp ? void 0 : gp.id) && void 0 !== Zp ? Zp : 0, !0), Dp.setUint16(12, Math.min(null !== (Tp = null === gp || void 0 === gp ? void 0 : gp.width) && void 0 !== Tp ? Tp : 0, 65535), !0), Dp.setUint16(14, Math.min(null !== (zp = null === gp || void 0 === gp ? void 0 : gp.height) && void 0 !== zp ? zp : 0, 65535), !0), Op
+    }
+    const vp = 1179937895,
+      Sp = 1313821514,
+      Rp = 5130562;
+
+    function Fp(pp) {
+      var op;
+      const gp = new DataView(pp.buffer, pp.byteOffset, pp.byteLength);
+      if (pp.byteLength < 20 || gp.getUint32(0, !0) !== vp || gp.getUint32(16, !0) !== Sp) return [];
+      let Zp, Tp = 20 + gp.getUint32(12, !0);
+      try {
+        Zp = JSON.parse((new TextDecoder).decode(pp.subarray(20, Tp)))
+      } catch {
+        return []
+      }
+      for (; Tp + 8 <= pp.byteLength && gp.getUint32(Tp + 4, !0) !== Rp;) Tp += 8 + gp.getUint32(Tp, !0);
+      const zp = null !== (op = Zp.images) && void 0 !== op ? op : [];
+      if (0 === zp.length || Tp + 8 > pp.byteLength) return zp.map((() => null));
+      const Op = pp.subarray(Tp + 8, Math.min(pp.byteLength, Tp + 8 + gp.getUint32(Tp, !0)));
+      return zp.map((pp => {
+        var op, gp, Tp;
+        const zp = void 0 === pp.bufferView || null === (op = Zp.bufferViews) || void 0 === op ? void 0 : op[pp.bufferView];
+        if (!zp || 0 !== (null !== (gp = zp.buffer) && void 0 !== gp ? gp : 0) || void 0 === zp.byteLength) return null;
+        const Dp = null !== (Tp = zp.byteOffset) && void 0 !== Tp ? Tp : 0,
+          ap = Dp + zp.byteLength;
+        return ap <= Op.byteLength ? Op.slice(Dp, ap) : null
+      }))
+    }
+  },
+  43176: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Ip,
+      e: () => zp,
+      f: () => lp,
+      j: () => Op
+    });
+    var Zp = gp(43120),
+      Tp = gp(40980);
+    const zp = new class {
+      constructor() {
+        this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
+      }
+      get current() {
+        return void 0 === this.session ? this.page : this.session
+      }
+      setPageFiles(pp) {
+        this.change((() => {
+          this.page = pp
+        }))
+      }
+      setSessionFiles(pp) {
+        const op = void 0 !== this.session && void 0 === pp;
+        if (this.change((() => {
+            this.session = pp
+          })), op)
+          for (const gp of [...this.pageListeners]) gp()
+      }
+      showsPage() {
+        return void 0 === this.session
+      }
+      onPageShown(pp) {
+        return this.pageListeners.add(pp), () => {
+          this.pageListeners.delete(pp)
+        }
+      }
+      setFollower(pp) {
+        this.follower = pp, this.startFollower()
+      }
+      wanted() {
+        this.isWanted = !0;
+        for (const pp of [...this.wantedListeners]) pp();
+        this.startFollower()
+      }
+      onWanted(pp) {
+        return this.wantedListeners.add(pp), () => {
+          this.wantedListeners.delete(pp)
+        }
+      }
+      onChange(pp) {
+        return this.listeners.add(pp), () => {
+          this.listeners.delete(pp)
+        }
+      }
+      startFollower() {
+        const pp = this.follower;
+        this.isWanted && null !== pp && (this.follower = null, pp((() => {
+          this.follower = pp
+        })))
+      }
+      change(pp) {
+        const op = this.current;
+        if (pp(), this.current !== op)
+          for (const gp of this.listeners) gp()
+      }
     };
 
-    function GT(TT, wT, NT) {
-      let yT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const rT = TT(YT[wT], {
-        game: xT(TT, NT),
-        minutes: dT.n
-      });
-      return null === yT ? rT : TT("achievements:countsInWithMaxPerMinute", {
-        where: rT,
-        max: yT
-      })
+    function Op(pp, op) {
+      return {
+        ...pp,
+        armourAtlasUrl: () => {
+          var gp, Zp;
+          return null !== (gp = null === (Zp = op()) || void 0 === Zp ? void 0 : Zp.armourAtlasUrl()) && void 0 !== gp ? gp : pp.armourAtlasUrl()
+        },
+        lifeformAtlasUrl: gp => ap(op(), (pp => pp.LIFEFORM_ATLAS_PATHS[gp]), (() => pp.lifeformAtlasUrl(gp))),
+        groupAtlasUrl: gp => ap(op(), (pp => pp.GROUP_ATLAS_PATHS[gp]), (() => pp.groupAtlasUrl(gp))),
+        particleItemUrl: Zp => Bp(op(), (async () => {
+          const pp = await gp.e(50).then((() => gp(55627))).catch((() => null));
+          return (null === pp || void 0 === pp ? void 0 : pp.particleItemSprite(Zp)) || null
+        }), (() => pp.particleItemUrl(Zp))),
+        blockImageUrl: gp => Bp(op(), (async () => {
+          var pp, op;
+          return null !== (pp = null === (op = await Dp()) || void 0 === op ? void 0 : op.blockImageName(gp)) && void 0 !== pp ? pp : null
+        }), (() => pp.blockImageUrl(gp)))
+      }
     }
 
-    function oT(TT, wT, NT, rT) {
-      const YT = rT.filter((TT => {
-        var wT;
-        return (null === (wT = (0, yT.l)(TT)) || void 0 === wT ? void 0 : wT.scope) === NT
-      })).length;
-      if (NT === dT.cb) return 1 === YT ? TT("achievements:toastBackfillAccountOne") : TT("achievements:toastBackfillAccountMany", {
-        count: YT.toLocaleString(wT)
-      });
-      const GT = xT(TT, NT);
-      return 1 === YT ? TT("achievements:toastBackfillOne", {
-        game: GT
-      }) : TT("achievements:toastBackfillMany", {
-        count: YT.toLocaleString(wT),
-        game: GT
-      })
+    function Dp() {
+      return (0, Tp.p)().catch((() => null))
     }
 
-    function VT(TT, wT, NT) {
-      const dT = NT.amount.toLocaleString(wT);
-      return 1 === NT.amount ? TT(`achievements:reward_${NT.currency}_one`, {
-        count: dT
-      }) : TT(`achievements:reward_${NT.currency}_many`, {
-        count: dT
-      })
+    function ap(pp, op, gp) {
+      return Bp(pp, (async () => {
+        var pp;
+        const gp = await Dp(),
+          Zp = null === gp ? null : op(gp),
+          Tp = null !== (pp = null === Zp || void 0 === Zp ? void 0 : Zp.slice(Zp.lastIndexOf("/") + 1)) && void 0 !== pp ? pp : null;
+        return "Player_Atlas" === Tp ? null : Tp
+      }), gp)
     }
-
-    function hT(TT, wT, NT) {
-      let dT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Date.now();
-      return NT <= 0 || null === (0, rT.e)(dT) ? null : TT("achievements:seasonPassXp", {
-        xp: NT.toLocaleString(wT)
-      })
+    async function Bp(pp, op, gp) {
+      if (null !== pp) {
+        const gp = await op(),
+          Zp = null === gp ? null : pp.textureUrl(gp);
+        if (null !== Zp) return Zp
+      }
+      return gp()
     }
+    const Ip = 0;
 
-    function mT(TT, wT, NT, dT) {
-      const yT = hT(TT, wT, NT),
-        rT = null === yT ? [] : [yT];
-      for (const xT of dT) rT.push(VT(TT, wT, xT));
-      return rT
-    }
-
-    function WT(TT, wT, NT, dT, yT) {
-      const rT = mT(TT, wT, NT, dT);
-      if (0 === rT.length) return null;
-      const YT = 1 === rT.length ? rT[0] : TT("achievements:claimAnd", {
-        first: rT.slice(0, -1).join(", "),
-        last: rT.at(-1)
-      });
-      return null === yT ? YT : TT("achievements:toastClaimIn", {
-        what: YT,
-        game: xT(TT, yT)
-      })
-    }
-
-    function BT(TT, wT) {
-      return TT(`achievements:difficulty_${wT}`)
-    }
-
-    function FT(TT, wT) {
-      return wT.hidden ? TT("achievements:secretTitle") : wT.definition.title
-    }
-
-    function RT(TT, wT) {
-      return TT("achievements:tier", {
-        tier: `${wT.index}/${wT.count}`
-      })
-    }
-
-    function ST(TT, wT) {
-      return wT.hidden ? wT.definition.hint ? TT("achievements:secretHint", {
-        hint: wT.definition.hint
-      }) : "" : wT.definition.description
-    }
-
-    function AT(TT, wT) {
-      return null !== wT.unlockedAt || wT.hidden || null === wT.progressLimit ? null : TT(`achievements:progressLimit_${wT.progressLimit}`)
-    }
-
-    function DT(TT, wT, NT) {
-      const dT = TT(`achievements:rarity_${NT.tier}`);
-      if (NT.percent > 0 && NT.percent < .1) return TT("achievements:rarityUnderTenth", {
-        tier: dT
-      });
-      const yT = NT.percent < 1 ? 1 : 0;
-      return TT("achievements:rarityLine", {
-        tier: dT,
-        percent: (Math.floor(NT.percent * 10 ** yT) / 10 ** yT).toLocaleString(wT, {
-          maximumFractionDigits: yT
-        })
-      })
-    }
-
-    function MT(TT, wT) {
-      return new Date(1e3 * wT).toLocaleDateString(TT, {
-        day: "numeric",
-        month: "short",
-        year: "numeric"
-      })
-    }
-
-    function uT(TT, wT) {
-      return new Date(wT).toLocaleDateString(TT, {
-        month: "short",
-        year: "numeric",
-        timeZone: "UTC"
-      })
-    }
-
-    function fT(TT, wT, NT) {
-      return TT(`achievements:timeLeft_${NT.unit}`, {
-        count: NT.count.toLocaleString(wT)
-      })
-    }
-
-    function kT(TT, wT, NT) {
-      return TT("achievements:endsIn", {
-        time: fT(TT, wT, NT)
-      })
-    }
-
-    function XT(TT, wT, NT) {
-      return TT("achievements:levelProgress", {
-        value: NT.xpIntoLevel.toLocaleString(wT),
-        target: NT.xpForNextLevel.toLocaleString(wT),
-        next: (NT.level + 1).toLocaleString(wT)
-      })
+    function lp(pp) {
+      const op = [Zp.h.ArmourAtlas, Zp.h.LifeformAtlas, Zp.h.GroupAtlas, Zp.h.BlockImage, Zp.h.Particle];
+      pp.reload(op, (pp => {
+        switch (pp.kind) {
+          case Zp.h.Particle:
+            return pp.index === Zp.j.Item;
+          case Zp.h.LifeformAtlas:
+            return pp.word !== Ip;
+          default:
+            return !0
+        }
+      }))
     }
   },
-  40036: (TT, wT, NT) => {
-    const dT = JSON.parse('{"achievements":{"tab":"Achievements","accountLevel":"Account Level {{level}}","levelProgress":"{{value}}/{{target}} XP to Account Level {{next}}","xp":"{{xp}} XP","seasonPassXp":"+{{xp}} Block Pass XP","reward_coins_one":"{{count}} coin","reward_coins_many":"{{count}} coins","reward_diamonds_one":"{{count}} diamond","reward_diamonds_many":"{{count}} diamonds","claim":"Claim","claimIn":"Claim in {{game}}","claimAll":"Claim all ({{count}})","claimAnd":"{{first}} and {{last}}","claimFailed":"Couldn\'t claim. Try again.","toClaim":"{{count}} to claim","toClaimTag":"To claim","profileClaimOne":"Claim 1 achievement","profileClaimMany":"Claim {{count}} achievements","profileClaimInGame":"Claim {{count}} in {{game}}.","profileClaimMoreInGame":"Claim {{count}} more in {{game}}.","profileClaimInGames":"Claim {{count}} in their games.","profileClaimMoreInGames":"Claim {{count}} more in their games.","progress":"{{value}}/{{target}}","unlockedCount":"{{unlocked}}/{{total}}","difficulty_easy":"Easy","difficulty_medium":"Medium","difficulty_hard":"Hard","tier":"Tier {{tier}}","rarity_common":"Common","rarity_uncommon":"Uncommon","rarity_rare":"Rare","rarity_epic":"Epic","rarity_legendary":"Legendary","rarityLine":"{{tier}}: {{percent}}% of players","rarityUnderTenth":"{{tier}}: under 0.1% of players","secretTitle":"Secret achievement","secretCountOne":"1 secret achievement","secretCountMany":"{{count}} secret achievements","secretHint":"Hint: {{hint}}","secretHintShared":"Hint: {{hint}} (\xd7{{count}})","secretProgress":"Progress: ???","progressLimit_publicGames":"Public lobbies only","progressLimit_publicGamesNotCreative":"Public lobbies only, not creative","progressLimitDetail":"Counts in public lobbies of Bloxd\'s own games, not in private lobbies, your own worlds or custom games","countsInAnyLobby":"Any {{game}} lobby","countsInPublicLobbies":"Public {{game}} lobbies only","countsInPublicGames":"Public lobbies only, no custom games","countsInPublicNonCreativeGames":"Public lobbies only, no Creative, Plots, Doodle or custom games","countsInPublicGameVisits":"Public lobbies only, no custom games. A game counts after a match or {{minutes}} active minutes","countsInPublicGamesPlayed":"Public lobbies only, no custom games. Each match, or {{minutes}} active minutes in games without matches","countsEverywhere":"Everywhere","countsInWithMaxPerMinute":"{{where}}, up to {{max}} a minute","unlockedOn":"Unlocked {{date}}","showcaseLabel":"Your profile showcase","showcaseAdd":"Show on profile","showcaseRemove":"Remove from profile","showcaseFull":"Remove one from your profile to show this","showcaseFailed":"Couldn\'t save your profile. Try again.","readOnly":"Join a game to claim achievements.","noRecordYet":"Play a game to start earning achievements.","showcaseHint":"Pick badges to show here from See all achievements.","loadFailed":"Couldn\'t load achievements.","latest":"Latest","moreGames":"+{{count}} more","gameToEarn":"{{count}} to earn","showAll":"Show all {{count}}","showLess":"Show less","toastUnlocked":"Achievement unlocked","toastUnlockedWith":"Achievement unlocked with {{name}}","toastMoreUnlocked":"{{count}} more achievements unlocked","toastCreator":"Creator achievement","toastBackfillOne":"You already earned 1 achievement in {{game}}","toastBackfillMany":"You already earned {{count}} achievements in {{game}}","toastBackfillAccountOne":"You already earned 1 account achievement","toastBackfillAccountMany":"You already earned {{count}} account achievements","toastClaimIn":"Claim {{what}} in {{game}}","toastToClaim":"{{what}} to claim","toastShow":"Show","toastClaimedOne":"Achievement claimed","toastClaimedMany":"{{count}} achievements claimed","earnedWith":"with {{name}}","earned":"Earned","secretsEarnedOne":"+1 secret earned","secretsEarnedMany":"+{{count}} secrets earned","endsIn":"Ends in {{time}}","timeLeft_days":"{{count}}d","timeLeft_hours":"{{count}}h","timeLeft_minutes":"{{count}}m","limitedTime":"Limited time","limitedTimeOn":"Limited time, {{date}}","friendsHaveOne":"1 friend has this","friendsHaveMany":"{{count}} friends have this","otherFriendsHaveOne":"1 other friend has this","otherFriendsHaveMany":"{{count}} other friends have this","friendsMore":"+{{count}} more","friendsMoreFailed":"Couldn\'t load the rest of your friends. Try again in a moment.","seeAll":"See all achievements","playerAchievements":"{{name}}\'s achievements","creatorGames":"Creator games","setsBack":"Earlier games","setsMore":"More games","creatorGamesNotice":"Made by each game\'s creator. They aren\'t reviewed yet and give no XP.","creatorGamesEmpty":"Play custom games to earn achievements their creators made.","creatorUnlockedCount":"{{count}} unlocked","unverified":"Unverified","unverifiedHint":"Made by the game\'s creator and not reviewed yet","set_account":"Account"}}');
-    (0, NT(1414).d)(dT)
-  },
-  40071: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => uT,
-      e: () => FT,
-      f: () => fT
+  43065: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Zp,
+      f: () => Dp,
+      j: () => Tp,
+      m: () => zp
     });
-    var dT = NT(78),
-      yT = NT(2075),
-      rT = NT.n(yT),
-      xT = NT(714),
-      YT = NT(727),
-      GT = NT(2279),
-      oT = NT(1876),
-      VT = NT(2093),
-      hT = NT(2086),
-      mT = NT(1337);
-    const WT = new(rT())({
-        ttl: 6e4,
-        max: 100
-      }),
-      BT = new Set;
+    const Zp = 1e3;
 
-    function FT() {
-      WT.clear();
-      for (const TT of BT) TT()
+    function Tp() {
+      ap((() => {
+        window.location.reload()
+      }))
     }
 
-    function RT(TT) {
-      var wT, NT, dT;
-      return `${null!==(wT=TT.playerUrlId)&&void 0!==wT?wT:""}|${null!==(NT=TT.playerLowerCaseName)&&void 0!==NT?NT:""}|${null!==(dT=TT.achScope)&&void 0!==dT?dT:""}|${!0===TT.achAll}`
+    function zp() {
+      return new Promise((() => {}))
     }
-    const ST = new Set([420, 435]),
-      AT = new WeakSet;
-    const DT = 1500;
 
-    function MT(TT, wT) {
-      const NT = RT(wT),
-        dT = WT.get(NT);
-      if ((null === dT || void 0 === dT ? void 0 : dT.userContext) === TT) return dT.response;
-      const yT = async function(TT, wT) {
+    function Op(pp) {
+      ap((() => {
+        window.location.replace(pp(window.location.href))
+      }))
+    }
+
+    function Dp(pp) {
+      Promise.resolve().then((() => gp(120))).then((op => {
+        let {
+          currentUrl: gp
+        } = op;
+        Op((() => gp.mergeSearchParamsInto(pp)))
+      }), (() => {
+        Op((() => pp))
+      }))
+    }
+
+    function ap(pp) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => gp(2348))).then((op => {
+        let {
+          prepareForUnloadWithoutConfirmation: gp
+        } = op;
         try {
-          return await TT()
-        } catch (dT) {
-          var NT;
-          if (!(dT instanceof xT.e) || 429 !== dT.httpCode) throw dT;
-          if (await (0, YT.w)((0, VT.m)(Math.max(DT, null !== (NT = dT.retryAfterMs) && void 0 !== NT ? NT : 0))), !wT()) throw AT.add(dT), dT;
-          return TT()
+          gp()
+        } catch (Zp) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Zp), window.onbeforeunload = null
         }
-      }((() => oT.e.makeSocialApiRequest("/social/get-player-achievements", TT, wT)), (() => {
-        var TT;
-        return (null === (TT = WT.get(NT)) || void 0 === TT ? void 0 : TT.response) === yT
-      })).then((TT => function(TT) {
-        var wT, NT;
-        return null === TT.achView ? TT : {
-          ...TT,
-          achReleasedScopes: null !== (wT = TT.achReleasedScopes) && void 0 !== wT ? wT : [],
-          achOwnAll: null !== (NT = TT.achOwnAll) && void 0 !== NT ? NT : null
-        }
-      }(TT)));
-      return WT.set(NT, {
-        userContext: TT,
-        response: yT
-      }), yT.catch((TT => {
-        var wT;
-        ! function(TT) {
-          TT instanceof xT.e && ST.has(TT.httpCode) || TT instanceof Error && AT.has(TT) || (0, GT.reportClientError)("uncaught", TT, `achievements_${(0,hT.j)(TT)}`)
-        }(TT), (null === (wT = WT.get(NT)) || void 0 === wT ? void 0 : wT.response) === yT && WT.delete(NT)
-      })), yT
+        pp()
+      }), (() => {
+        window.onbeforeunload = null, pp()
+      })) : pp()
     }
+  },
+  40600: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => dp,
+      e: () => bp,
+      i: () => ip,
+      l: () => qp,
+      n: () => jp,
+      q: () => Vp,
+      r: () => Up,
+      t: () => rp,
+      v: () => Cp
+    });
+    var Zp = gp(6827);
+    const Tp = 30,
+      zp = 4;
+    let Op = 0,
+      Dp = [],
+      ap = !1,
+      Bp = !1,
+      Ip = Number.NEGATIVE_INFINITY,
+      lp = [];
 
-    function uT(TT) {
-      return TT.urlId ? {
-        playerUrlId: TT.urlId
-      } : {
-        playerLowerCaseName: TT.name.toLowerCase()
+    function bp() {
+      0 === Op && (ap = !1, Bp = !1), Op++;
+      let pp = !1;
+      return () => {
+        pp || (pp = !0, Op--)
       }
     }
 
-    function fT(TT) {
-      const {
-        userContext: wT,
-        isUserContextUpdating: NT
-      } = (0, mT.b)(), yT = null === TT || void 0 === TT ? void 0 : TT.playerUrlId, rT = null === TT || void 0 === TT ? void 0 : TT.playerLowerCaseName, xT = null === TT || void 0 === TT ? void 0 : TT.achScope, YT = null === TT || void 0 === TT ? void 0 : TT.achAll, GT = TT && RT(TT), [oT, VT] = (0, dT.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [hT, WT] = (0, dT.useState)(0);
-      return (0, dT.useEffect)((() => {
-        const TT = () => {
-          WT((TT => TT + 1))
-        };
-        return BT.add(TT), () => {
-          BT.delete(TT)
-        }
-      }), []), (0, dT.useEffect)((() => {
-        if (null === GT || NT) return;
-        let TT = !0;
-        return VT((TT => TT.key === GT && TT.userContext === wT && "loaded" === TT.state.status ? TT : {
-          key: GT,
-          userContext: wT,
-          state: {
-            status: "loading"
+    function jp() {
+      let pp = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Tp;
+      Op + Dp.length === 0 && (ap = !1);
+      const op = {
+        fps: pp
+      };
+      return Dp.push(op), () => {
+        const pp = Dp.indexOf(op);
+        pp >= 0 && Dp.splice(pp, 1)
+      }
+    }
+
+    function qp(pp) {
+      pp && (Bp = !0)
+    }
+
+    function Cp() {
+      return Bp
+    }
+
+    function ip(pp) {
+      ap = pp
+    }
+
+    function Up() {
+      return Op > 0
+    }
+
+    function rp(pp) {
+      return (0, Zp.e)(pp), !(Op + Dp.length > 0 && (ap || pp - Ip < 1e3 / Math.min(Op > 0 ? Tp : 1 / 0, ...Dp.map((pp => pp.fps))) - zp)) && (Ip = pp, !0)
+    }
+
+    function dp(pp) {
+      return lp.push(pp), () => {
+        lp = lp.filter((op => op !== pp))
+      }
+    }
+
+    function Vp() {
+      if (0 === lp.length) return;
+      const pp = lp;
+      lp = [];
+      for (const gp of pp) try {
+        gp()
+      } catch (op) {
+        console.warn("[bloxd-previews] an after-draw callback threw", op)
+      }
+    }
+  },
+  43072: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Sp,
+      d: () => bp,
+      f: () => dp,
+      h: () => vp,
+      j: () => Vp,
+      n: () => Rp
+    });
+    var Zp = gp(897),
+      Tp = gp(18),
+      zp = gp(20),
+      Op = gp(5707),
+      Dp = gp(1678),
+      ap = gp(38046),
+      Bp = gp(1017),
+      Ip = gp(106),
+      lp = gp(890);
+
+    function bp() {
+      var pp;
+      const op = (0, Op.F)(),
+        gp = function(pp, op) {
+          return {
+            sampleCount: pp.antiAliasing ? 4 : 1,
+            n: (0, Op.s)(pp.pixelScale, op),
+            pixelated: (0, Op.r)(pp.pixelSmoothing)
           }
-        })), MT(wT, {
-          playerUrlId: yT,
-          playerLowerCaseName: rT,
-          achScope: xT,
-          achAll: YT
-        }).then((NT => {
-          TT && VT({
-            key: GT,
-            userContext: wT,
-            state: {
-              status: "loaded",
-              response: NT
-            }
-          })
-        })).catch((NT => {
-          console.error("Failed to load player achievements", NT), TT && VT({
-            key: GT,
-            userContext: wT,
-            state: {
-              status: "failed"
-            }
-          })
-        })), () => {
-          TT = !1
-        }
-      }), [GT, NT, wT, hT]), oT.key === GT ? oT.state : {
-        status: "loading"
+        }(Tp.b.get("clientEscMenuOptions"), op);
+      return gp.sampleCount > 1 && (0, ap.d)() && (gp.sampleCount = 1), gp.n = null !== (pp = (0, ap.p)()) && void 0 !== pp ? pp : gp.n, Zp.i.includes((0, Ip.getSoftwareRenderer)()) && (gp.sampleCount = 1, gp.n = Math.max(gp.n, (0, Op.s)(lp.s.pixelScale, op))), gp
+    }
+    let jp = null,
+      qp = null;
+    const Cp = new Set;
+    let ip = null;
+
+    function Up() {
+      for (const pp of Cp) pp()
+    }
+
+    function rp() {
+      if (null === jp) {
+        const pp = document.createElement("div");
+        pp.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", pp.setAttribute("aria-hidden", "true"), document.body.append(pp), qp = pp, jp = new Op.e(pp, Up)
       }
+      return jp
+    }
+
+    function dp(pp) {
+      const op = (0, Op.k)(),
+        [gp, Zp] = rp().size(op);
+      return (0, Op.j)(gp, Zp, op, pp.n)
+    }
+
+    function Vp(pp) {
+      var op, gp, Zp, Tp;
+      const zp = (0, Op.k)(),
+        [ap, Bp] = rp().size(zp);
+      if (ap <= 0 || Bp <= 0) return null;
+      const Ip = (0, Op.j)(ap, Bp, zp, bp().n);
+      return (0, Op.i)(pp, Ip), pp.style.left = `${null!==(op=null===(gp=ip)||void 0===gp?void 0:gp.rect.left)&&void 0!==op?op:0}px`, pp.style.top = `${null!==(Zp=null===(Tp=ip)||void 0===Tp?void 0:Tp.rect.top)&&void 0!==Zp?Zp:0}px`, (0, Dp._)(pp.style, ip), Ip
+    }
+
+    function vp(pp) {
+      ip = pp, rp(), (0, Dp.Q)(qp.style, pp, ""), Up()
+    }
+
+    function Sp(pp, op) {
+      pp.style.imageRendering = (0, Op.G)(op.pixelated)
+    }
+
+    function Rp(pp, op) {
+      const gp = (0, zp.f)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Sp(pp, bp()), op()
+        })),
+        Zp = (0, ap.C)(op),
+        Tp = (0, Bp.s)(op);
+      return rp(), Cp.add(op), () => {
+        gp(), Zp(), Tp(), Cp.delete(op)
+      }
+    }
+  },
+  43180: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => zp
+    });
+    var Zp = gp(43186),
+      Tp = gp(43176);
+    const zp = new class {
+      constructor(pp) {
+        this.pack = pp, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, pp.onWanted((() => {
+          this.release()
+        }))
+      }
+      setGame(pp) {
+        if (void 0 === pp && null !== this.hold) return void(this.endedWhileHeld = !0);
+        this.hold = null, this.endedWhileHeld = !1;
+        const op = this.inGame();
+        if (this.game = pp, this.update(), this.inGame() !== op)
+          for (const gp of this.gameListeners) gp()
+      }
+      inGame() {
+        return void 0 !== this.game
+      }
+      onGameChange(pp) {
+        return this.gameListeners.add(pp), () => {
+          this.gameListeners.delete(pp)
+        }
+      }
+      unwantedLeave(pp) {
+        pp && void 0 !== this.game ? this.hold = {
+          game: this.game
+        } : this.release()
+      }
+      rejoinHold() {
+        return this.hold
+      }
+      releaseHold(pp) {
+        null !== pp && pp === this.hold && this.release()
+      }
+      release() {
+        if (null === this.hold) return;
+        const pp = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, pp && this.setGame(void 0)
+      }
+      setSettled(pp) {
+        this.settle = pp, this.update()
+      }
+      update() {
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Zp.e)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+      }
+    }(Tp.e)
+  },
+  43132: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Bp,
+      e: () => Sp,
+      h: () => Ip,
+      i: () => Lp,
+      j: () => jp,
+      m: () => Jp,
+      n: () => sp,
+      p: () => Mp,
+      t: () => np,
+      w: () => yp
+    });
+    var Zp = gp(3341),
+      Tp = gp(5657);
+    const zp = 8388608,
+      Op = 65536;
+    const Dp = 1e3,
+      ap = 3e4;
+    class Bp extends Error {
+      constructor(pp, op, gp) {
+        super(`${"fetch"===pp?"fetching":"decoding"} ${op} failed`, gp), this.stage = pp, this.source = op, this.name = "ShellImageError"
+      }
+    }
+    async function Ip(pp) {
+      let op = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zp.E,
+        gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return qp(await lp(pp, op), "string" === typeof pp ? pp : null, gp)
+    }
+    async function lp(pp, op) {
+      if ("string" !== typeof pp) return pp;
+      try {
+        return await op(pp)
+      } catch (gp) {
+        throw new Bp("fetch", pp, {
+          cause: gp
+        })
+      }
+    }
+    let bp = null;
+
+    function jp(pp) {
+      bp = pp
+    }
+    async function qp(pp, op, gp) {
+      const Zp = bp,
+        Tp = null === Zp ? 0 : performance.now();
+      let zp, Op = 0;
+      try {
+        const op = new Blob([pp.slice()], {
+            type: "image/png"
+          }),
+          Tp = createImageBitmap(op, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            imageOrientation: gp
+          });
+        Op = null === Zp ? 0 : performance.now(), zp = await Tp
+      } catch (Dp) {
+        throw new Bp("decode", null !== op && void 0 !== op ? op : `${pp.byteLength} bytes`, {
+          cause: Dp
+        })
+      }
+      if (null !== Zp) try {
+        Zp({
+          url: op,
+          bytes: pp.byteLength,
+          width: zp.width,
+          height: zp.height,
+          startMs: Tp,
+          returnedMs: Op,
+          resolvedMs: performance.now()
+        })
+      } catch (ap) {
+        console.warn("an image decode listener threw", ap)
+      }
+      return zp
+    }
+    let Cp = null;
+    const ip = new Map;
+    let Up = 1;
+    const rp = new Map,
+      dp = new Map,
+      Vp = new Map;
+    let vp = null;
+
+    function Sp(pp) {
+      var op;
+      if (Cp = pp, null !== pp) {
+        null === (op = pp.f4) || void 0 === op || op.call(pp, Ap);
+        for (const [op, gp] of ip) Rp(pp, op, gp);
+        ip.clear()
+      }
+    }
+
+    function Rp(pp, op, gp) {
+      rp.has(op) && void 0 !== pp.N7 ? pp.N7(op, gp) : pp.K4(op, gp)
+    }
+
+    function Fp(pp, op) {
+      Cp ? Rp(Cp, pp, op) : ip.set(pp, op)
+    }
+
+    function Ap(pp) {
+      const op = rp.get(pp);
+      void 0 === op || op.decoding || (op.decoding = !0, qp(op.bytes, op.url, op.orientation).then((gp => {
+        op.decoding = !1, rp.get(pp) === op ? (op.failures = 0, Fp(pp, gp)) : gp.close()
+      }), (gp => {
+        op.decoding = !1, op.failures++, 1 === op.failures && console.warn(`shellImages: decoding image ${pp} again failed; trying again until it decodes`, gp), setTimeout((() => {
+          Ap(pp)
+        }), Math.min(Dp * 2 ** (op.failures - 1), ap))
+      })))
+    }
+
+    function yp() {
+      var pp;
+      return "function" === typeof(null === (pp = Cp) || void 0 === pp ? void 0 : pp.aop)
+    }
+
+    function sp(pp, op, gp) {
+      const Zp = Cp;
+      if (void 0 === (null === Zp || void 0 === Zp ? void 0 : Zp.aop)) return null;
+      const Tp = Up++;
+      return Zp.aop(Tp, op, gp, pp), Tp
+    }
+
+    function Jp(pp) {
+      const op = Up++;
+      return Fp(op, pp), op
+    }
+    async function Lp(pp, op) {
+      let gp = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zp.E,
+        Tp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        zp = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (zp && "string" === typeof op && function() {
+          if (null === vp) {
+            if ("undefined" === typeof window) return !1;
+            let pp = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === pp) try {
+              pp = window.localStorage.getItem("labAtlasReuse")
+            } catch {}
+            vp = "off" !== pp
+          }
+          return vp
+        }()) {
+        const Zp = function(pp, op, gp, Zp) {
+          const Tp = `${gp} ${pp}`,
+            zp = dp.get(Tp);
+          if (void 0 === zp) {
+            const zp = {
+              key: Tp,
+              holders: new Set([Zp]),
+              loaded: kp(pp, op, gp, !0)
+            };
+            return dp.set(Tp, zp), zp.loaded.then((pp => {
+              Vp.set(pp.id, zp)
+            }), (() => {
+              dp.get(Tp) === zp && dp.delete(Tp)
+            })), zp.loaded
+          }
+          if (zp.holders.has(Zp)) return null;
+          return zp.holders.add(Zp), zp.loaded.catch((() => kp(pp, op, gp, !0)))
+        }(op, gp, Tp, pp);
+        if (null !== Zp) return Zp
+      }
+      return kp(op, gp, Tp, zp)
+    }
+    async function kp(pp, op, gp, Zp) {
+      const Dp = "string" === typeof pp ? pp : null,
+        ap = await lp(pp, op),
+        Bp = await qp(ap, Dp, gp),
+        {
+          width: Ip,
+          height: bp
+        } = Bp,
+        jp = Up++;
+      return Zp && Ip * bp * 4 >= ((0, Tp.k)() ? Op : zp) && rp.set(jp, {
+        bytes: ap.slice(),
+        url: Dp,
+        orientation: gp,
+        decoding: !1,
+        failures: 0
+      }), Fp(jp, Bp), {
+        id: jp,
+        width: Ip,
+        height: bp
+      }
+    }
+
+    function Mp(pp, op) {
+      const gp = Vp.get(op);
+      void 0 !== gp && (!gp.holders.delete(pp) || gp.holders.size > 0) || Xp(op)
+    }
+
+    function np(pp) {
+      const op = Vp.get(pp);
+      void 0 !== op && op.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${pp} is shared: releaseHeldImage releases it once its last holder does`) : Xp(pp)
+    }
+
+    function Xp(pp) {
+      var op;
+      const gp = Vp.get(pp);
+      void 0 !== gp && (Vp.delete(pp), dp.get(gp.key) === gp && dp.delete(gp.key)), rp.delete(pp);
+      const Zp = ip.get(pp);
+      if (Zp) return Zp.close(), void ip.delete(pp);
+      null === (op = Cp) || void 0 === op || op.p_(pp)
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

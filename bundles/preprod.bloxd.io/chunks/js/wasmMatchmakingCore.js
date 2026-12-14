@@ -1,46 +1,46 @@
 export const id = 87;
 export const ids = [87];
 export const modules = {
-  40228: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => YT,
-      f: () => xT,
-      g: () => GT,
-      i: () => oT
+  41246: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp,
+      f: () => Op,
+      h: () => ap,
+      k: () => Bp
     });
-    let dT = 0;
-    const yT = new Set;
+    let Zp = 0;
+    const Tp = new Set;
 
-    function rT() {
-      for (const TT of [...yT]) TT()
+    function zp() {
+      for (const pp of [...Tp]) pp()
     }
 
-    function xT(TT) {
-      let wT = !0;
-      dT++, 1 === dT && rT();
-      const NT = () => {
-        wT && (wT = !1, null === TT || void 0 === TT || TT.removeEventListener("abort", NT), dT--, 0 === dT && rT())
+    function Op(pp) {
+      let op = !0;
+      Zp++, 1 === Zp && zp();
+      const gp = () => {
+        op && (op = !1, null === pp || void 0 === pp || pp.removeEventListener("abort", gp), Zp--, 0 === Zp && zp())
       };
-      return null !== TT && void 0 !== TT && TT.aborted ? NT() : null === TT || void 0 === TT || TT.addEventListener("abort", NT, {
+      return null !== pp && void 0 !== pp && pp.aborted ? gp() : null === pp || void 0 === pp || pp.addEventListener("abort", gp, {
         once: !0
-      }), NT
+      }), gp
     }
 
-    function YT(TT, wT) {
-      const NT = xT(wT);
-      return TT.then(NT, NT), TT
+    function Dp(pp, op) {
+      const gp = Op(op);
+      return pp.then(gp, gp), pp
     }
 
-    function GT() {
-      return dT > 0
+    function ap() {
+      return Zp > 0
     }
 
-    function oT(TT) {
-      return yT.add(TT), () => {
-        yT.delete(TT)
+    function Bp(pp) {
+      return Tp.add(pp), () => {
+        Tp.delete(pp)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

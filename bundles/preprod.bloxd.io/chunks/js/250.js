@@ -1,1452 +1,680 @@
 export const id = 250;
-export const ids = [249, 250];
+export const ids = [250];
 export const modules = {
-  40124: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      GiftOpening: () => xw
+  65699: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
     });
-    var dT = NT(78),
-      yT = NT(1318),
-      rT = NT.n(yT),
-      xT = NT(1414),
-      YT = NT(26),
-      GT = NT(1860),
-      oT = NT(37431),
-      VT = NT(6490),
-      hT = NT(1828),
-      mT = NT(1763),
-      WT = NT(4044),
-      BT = NT(4619),
-      FT = NT(4026),
-      RT = NT(1337),
-      ST = NT(5661),
-      AT = NT(1513);
-    const DT = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
-    };
+    var Zp = gp(65705),
+      Tp = gp(1620);
+    const zp = 1.5;
 
-    function MT(TT) {
+    function Op(pp) {
       let {
-        wrap: wT,
-        className: NT,
-        rootRef: dT,
-        bodyRef: yT,
-        lidRef: xT,
-        seamRef: YT
-      } = TT;
-      const GT = DT[wT];
-      return (0, AT.jsxs)("div", {
-        className: rT()("GiftBox", `GiftBoxWrap_${wT}`, NT),
-        ref: dT,
-        children: [(0, AT.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, AT.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: yT,
-          children: [(0, AT.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, AT.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [GT && (0, AT.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: GT
-              }), "blocks" === wT && (0, AT.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, AT.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, AT.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, AT.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, AT.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, AT.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: xT,
-              children: [(0, AT.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, AT.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, AT.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, AT.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, AT.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, AT.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, AT.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
-            })]
-          }), (0, AT.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: YT
-          })]
-        })]
-      })
-    }
-    var uT = NT(6293),
-      fT = NT(4784),
-      kT = NT(3867);
-
-    function XT(TT, wT) {
-      const [NT] = wT.cosmeticPacks;
-      return void 0 !== NT ? (0, kT.e)(NT) : wT.superDays > 0 ? TT("paymentHistory:superRankDays", {
-        count: wT.superDays
-      }) : wT.hyperDays > 0 ? TT("paymentHistory:hyperRankDays", {
-        count: wT.hyperDays
-      }) : void 0 !== wT.seasonPassLevel ? TT("paymentHistory:seasonPassLevel", {
-        level: wT.seasonPassLevel
-      }) : TT("paymentHistory:premiumCurrency", {
-        count: wT.premiumCurrency
-      })
-    }
-
-    function UT(TT) {
-      var wT, NT;
-      const {
-        t: dT
-      } = (0, xT.G)(), yT = (0, fT.g)(null !== (wT = TT.message) && void 0 !== wT ? wT : "");
-      return null === yT ? null : dT(yT.key, {
-        name: TT.recipientName,
-        tier: null !== (NT = TT.tierLabel) && void 0 !== NT ? NT : ""
-      })
-    }
-
-    function lT(TT) {
-      let {
-        gift: wT,
-        shown: NT
-      } = TT;
-      const {
-        t: dT
-      } = (0, xT.G)(), yT = UT(wT);
-      return (0, AT.jsxs)("div", {
-        className: rT()("GiftOpeningCard", {
-          GiftOpeningCardShown: NT
-        }),
-        children: [(0, AT.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: XT(dT, wT.items)
-        }), null !== yT && (0, AT.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: yT
-        }), (0, AT.jsx)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: wT.senderName
-        })]
-      })
-    }
-
-    function bT(TT) {
-      let {
-        gift: wT
-      } = TT;
-      const NT = UT(wT);
-      return null === NT ? null : (0, AT.jsx)("div", {
-        className: "GiftOpeningIntroMessage SmallTextLight",
-        children: `"${NT}"`
-      })
-    }
-
-    function gT(TT) {
-      let {
-        gift: wT,
-        preview: NT,
-        analyticsValue: dT,
-        onReplay: yT,
-        onClose: rT
-      } = TT;
-      const {
-        t: oT
-      } = (0, xT.G)(), {
-        gameState: VT
-      } = (0, YT.i)(["gameState"]), WT = !NT && wT.items.cosmeticPacks.length > 0 && !(0, YT.d)(VT);
-      return (0, AT.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [NT && (0, AT.jsxs)(hT.f, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: yT,
-          children: [(0, AT.jsx)(mT.d, {
-            name: "rotate-right"
-          }), " ", oT("giftOpening:replay")]
-        }), WT && (0, AT.jsx)(hT.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
+        zoom: op,
+        zoomInLabel: gp,
+        zoomOutLabel: Op
+      } = pp;
+      return (0, Tp.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, Tp.jsx)("button", {
+          type: "button",
+          "aria-label": gp,
+          disabled: op.view.zoom >= Zp.e,
           onClick: () => {
-            (0, GT.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: dT
-            }), (0, kT.l)(), rT()
+            op.zoomBy(zp)
           },
-          children: oT("general:customize")
-        }), (0, AT.jsx)(hT.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !WT,
-          touchPressOn: "pointerup",
-          onClick: rT,
-          children: oT(NT ? "giftOpening:back" : "giftOpening:done")
+          children: "+"
+        }), (0, Tp.jsx)("button", {
+          type: "button",
+          "aria-label": Op,
+          disabled: op.view.zoom <= 1,
+          onClick: () => {
+            op.zoomBy(1 / zp)
+          },
+          children: "\u2212"
         })]
       })
     }
-    var eT = NT(37034);
-    const LT = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      ET = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      iT = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
-      };
-
-    function cT(TT, wT) {
-      return "sting" === TT ? LT[wT] : ET[TT]
-    }
-
-    function KT(TT, wT) {
-      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        eT.soundManager.play(cT(TT, wT), iT[TT]).rate(Math.pow(2, 2 * NT / 12))
-      } catch (dT) {
-        console.warn("[gift-opening] a sound failed to play", dT)
-      }
-    }
-    const jT = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class PT {
-      constructor(TT, wT) {
-        this.parts = TT, this.options = wT, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(TT) {
-        this.phase = TT, this.options.onPhase(TT)
-      }
-      at(TT, wT) {
-        this.timers.push(setTimeout(wT, TT))
-      }
-      animate(TT, wT, NT) {
-        this.animations.push(TT.animate(wT, {
-          fill: "forwards",
-          ...NT
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: TT,
-          reducedMotion: wT
-        } = this.options, NT = wT ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, NT, {
-          duration: wT ? 200 : TT.arriveMs,
-          fill: "none"
-        }), this.at(wT ? 200 : TT.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
-        }
-      }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), KT("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
-      }
-      charge() {
-        const {
-          timeline: TT,
-          tier: wT,
-          fx: NT
-        } = this.options;
-        this.setPhase("charge");
-        const dT = TT.wobbles,
-          yT = TT.burstAt,
-          rT = (TT.chargeMs - 80) / dT.length,
-          xT = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / yT
-          }];
-        dT.forEach(((TT, NT) => {
-          const dT = 80 + NT * rT;
-          xT.push({
-            transform: `rotate(${TT}deg) translateX(${.3*TT}px)`,
-            offset: (dT + .3 * rT) / yT
-          }), xT.push({
-            transform: `rotate(${-TT}deg) translateX(${.3*-TT}px)`,
-            offset: (dT + .75 * rT) / yT
-          }), this.at(dT, (() => {
-            KT("wobble", wT, NT)
-          }))
-        })), xT.push({
-          transform: "rotate(0deg)",
-          offset: TT.chargeMs / yT
-        }), xT.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (TT.chargeMs + 40) / yT
-        }), xT.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, xT, {
-          duration: yT
-        });
-        const YT = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        dT.forEach(((TT, wT) => {
-          const NT = (wT + 1) / (dT.length + .5);
-          YT.push({
-            opacity: NT,
-            transform: `translate(-50%, -50%) scale(${.7+.5*NT})`,
-            offset: (80 + (wT + 1) * rT) / yT
-          })
-        })), YT.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, YT, {
-          duration: yT,
-          easing: "linear"
-        });
-        const GT = this.parts.box.querySelector(".GiftBoxCracks");
-        GT && this.animate(GT, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: yT,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: oT,
-          y: VT
-        } = this.boxCentre();
-        null === NT || void 0 === NT || NT.charge(oT, VT, TT.chargeMs), this.at(yT, (() => {
-          this.burst(yT)
-        }))
-      }
-      boxCentre() {
-        const TT = this.parts.box.getBoundingClientRect();
-        return {
-          x: TT.left + TT.width / 2,
-          y: TT.top + .45 * TT.height,
-          floorY: TT.bottom
-        }
-      }
-      burst(TT) {
-        const {
-          timeline: wT,
-          tier: NT,
-          fx: dT
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const yT = wT => Math.max(0, wT - TT),
-          rT = {
-            duration: 620,
-            easing: jT
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], rT);
-        for (const oT of this.parts.lid.querySelectorAll(":scope > *")) this.animate(oT, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], rT);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: jT
-          }), wT.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: wT.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: jT
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: jT
-          }), wT.kickPx > 0) {
-          const TT = wT.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${TT}px, ${-TT}px)`
-          }, {
-            transform: `translate(${.7*-TT}px, ${.5*TT}px)`
-          }, {
-            transform: `translate(${.4*TT}px, ${.3*TT}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
-          })
-        }
-        KT("pop", NT), KT("sparkle", NT, 2);
-        const {
-          x: xT,
-          y: YT,
-          floorY: GT
-        } = this.boxCentre();
-        null === dT || void 0 === dT || dT.burst(xT, YT, wT.burstParticles, GT), this.at(yT(wT.revealAt), (() => {
-          this.reveal()
-        })), this.at(yT(wT.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(yT(wT.buttonsAt), (() => {
-          this.setPhase("done")
-        }))
-      }
-      reveal() {
-        const {
-          timeline: TT,
-          tier: wT,
-          fx: NT
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: jT
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), KT("sting", wT), null === NT || void 0 === NT || NT.linger(this.boxCentre().x, TT.buttonsAt - TT.revealAt + 1500, TT.rain)
-      }
-      skip() {
-        var TT;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (TT = this.options.fx) || void 0 === TT || TT.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const TT of this.animations) TT.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const TT of this.timers) clearTimeout(TT);
-        this.timers = []
-      }
-      dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
-      }
-    }
-    var qT = NT(4787);
-    const zT = {
-      2: 500,
-      3: 1200
-    };
-    const sT = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
-
-    function aT(TT) {
-      const wT = sT[TT];
-      return {
-        ...wT,
-        burstAt: wT.chargeMs + wT.hitStopMs
-      }
-    }
-    const pT = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function nT(TT, wT, NT) {
-      const dT = document.createElement("canvas"),
-        yT = Math.ceil(TT * wT);
-      dT.width = yT, dT.height = yT;
-      const rT = dT.getContext("2d");
-      return rT && NT(rT, yT), {
-        image: dT
-      }
-    }
-
-    function vT(TT, wT) {
-      return nT(16, wT, ((wT, NT) => {
-        wT.fillStyle = TT, wT.fillRect(.3 * NT, 0, .4 * NT, NT)
-      }))
-    }
-
-    function JT(TT, wT, NT) {
-      return nT(14, NT, ((NT, dT) => {
-        NT.fillStyle = wT, NT.fillRect(0, 0, dT, dT), NT.fillStyle = TT, NT.fillRect(0, 0, dT, .35 * dT)
-      }))
-    }
-
-    function OT(TT, wT) {
-      return nT(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, wT, ((wT, NT) => {
-        const dT = NT / 2;
-        wT.fillStyle = TT, wT.beginPath();
-        for (let TT = 0; TT < 10; TT++) {
-          const NT = TT % 2 === 0 ? dT : .45 * dT,
-            yT = -Math.PI / 2 + TT * Math.PI / 5;
-          wT.lineTo(dT + Math.cos(yT) * NT, dT + Math.sin(yT) * NT)
-        }
-        wT.closePath(), wT.fill()
-      }))
-    }
-
-    function CT(TT, wT) {
-      return nT(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, wT, ((wT, NT) => {
-        const dT = wT.createRadialGradient(NT / 2, NT / 2, 0, NT / 2, NT / 2, NT / 2);
-        dT.addColorStop(0, "rgba(255,255,255,1)"), dT.addColorStop(.25, TT), dT.addColorStop(1, "rgba(0,0,0,0)"), wT.fillStyle = dT, wT.fillRect(0, 0, NT, NT)
-      }))
-    }
-    const ZT = {
-      classic: TT => [vT("#e63946", TT), vT("#ffffff", TT), vT("#ffd166", TT), vT("#2a9d8f", TT), OT("#ffd166", TT, 14)],
-      blocks: TT => [JT("#6abe30", "#8a5a33", TT), JT("#8a5a33", "#6d4426", TT), JT("#9da3a6", "#7b8083", TT), JT("#7ff3f0", "#3fb7c0", TT)],
-      sweater: TT => [CT("#ffffff", TT, 18), CT("#dff3ff", TT, 12), OT("#ffffff", TT, 12)],
-      festive: TT => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((wT => function(TT, wT) {
-        return nT(26, wT, ((wT, NT) => {
-          wT.font = `${Math.round(.8*NT)}px sans-serif`, wT.textAlign = "center", wT.textBaseline = "middle", wT.fillText(TT, NT / 2, NT / 2 + .05 * NT)
-        }))
-      }(wT, TT)))
-    };
-    const IT = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
-      }
-    };
-
-    function tT(TT) {
-      let [wT, NT] = TT;
-      return wT + Math.random() * (NT - wT)
-    }
-
-    function QT(TT) {
-      return TT[Math.floor(Math.random() * TT.length)]
-    }
-    class HT {
-      constructor(TT, wT) {
-        var NT, dT, yT;
-        this.canvas = TT, this.options = wT, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.wm = TT => {
-          const wT = Math.min(TT - this.lastAt, 50);
-          this.lastAt = TT, this.spawnLingering(wT), this.step(wT), this.draw();
-          const NT = TT < this.embersUntil || TT < this.rainUntil;
-          this.frame = this.particles.length > 0 || NT ? requestAnimationFrame(this.wm) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = TT.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, wT.phone ? 1.5 : 2), this.sprites = (NT = wT.wrap, dT = pT[wT.tier], yT = this.scale, {
-          burst: ZT[NT](yT),
-          spark: CT(dT, yT),
-          rain: [OT("#ffc83d", yT, 16), vT("#ffc83d", yT), vT("#fff1b8", yT)]
-        }), this.resize()
-      }
-      resize() {
-        const {
-          clientWidth: TT,
-          clientHeight: wT
-        } = this.canvas;
-        this.canvas.width = Math.round(TT * this.scale), this.canvas.height = Math.round(wT * this.scale)
-      }
-      count(TT) {
-        return Math.round(this.options.phone ? TT / 2 : TT)
-      }
-      add(TT) {
-        this.particles.push({
-          motion: "fall",
-          vx: 0,
-          vy: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: TT.x,
-          fromY: TT.y,
-          toX: TT.x,
-          toY: TT.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...TT,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(TT, wT, NT) {
-        for (let dT = 0; dT < this.count(18 + 8 * this.options.tier); dT++) {
-          const dT = Math.random() * Math.PI * 2,
-            yT = tT([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: TT,
-            y: wT,
-            fromX: TT + Math.cos(dT) * yT,
-            fromY: wT + Math.sin(dT) * yT,
-            size: tT([.5, 1]),
-            lifeMs: NT * tT([.55, 1]),
-            additive: !0
-          })
-        }
-      }
-      burst(TT, wT, NT, dT) {
-        const yT = IT[this.options.wrap];
-        for (let rT = 0; rT < this.count(NT); rT++) {
-          const NT = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            rT = tT(yT.speed);
-          this.add({
-            sprite: QT(this.sprites.burst),
-            x: TT + 30 * (Math.random() - .5),
-            y: wT,
-            vx: Math.cos(NT) * rT,
-            vy: Math.sin(NT) * rT,
-            gravity: yT.gravity,
-            drag: yT.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: yT.flutter ? tT([8, 16]) : 0,
-            size: tT([.7, 1.15]),
-            lifeMs: tT(yT.lifeMs),
-            floorY: yT.bounce ? dT : 1 / 0
-          })
-        }
-        for (let rT = 0; rT < this.count(16 + 8 * this.options.tier); rT++) {
-          const NT = Math.random() * Math.PI * 2,
-            dT = tT([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: TT,
-            y: wT,
-            vx: Math.cos(NT) * dT,
-            vy: Math.sin(NT) * dT,
-            gravity: 200,
-            drag: .05,
-            size: tT([.4, .9]),
-            lifeMs: tT([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(TT, wT, NT) {
-        const dT = performance.now();
-        this.embersX = TT, this.embersUntil = dT + wT, this.rainUntil = NT ? dT + Math.min(wT, 1800) : 0, this.wake()
-      }
-      spawnLingering(TT) {
-        const {
-          clientWidth: wT,
-          clientHeight: NT
-        } = this.canvas, dT = performance.now(), yT = (dT < this.embersUntil ? this.count(14) : 0) + (dT < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += yT * TT / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, dT < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: QT(this.sprites.rain),
-          x: Math.random() * wT,
-          y: -20,
-          vx: 60 * (Math.random() - .5),
-          vy: tT([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: tT([6, 12]),
-          size: tT([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(wT, 420),
-          y: NT * tT([.55, .8]),
-          vx: 20 * (Math.random() - .5),
-          vy: -tT([30, 70]),
-          drag: .6,
-          size: tT([.3, .6]),
-          lifeMs: tT([1200, 2e3]),
-          additive: !0
-        })
-      }
-      clear() {
-        var TT;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (TT = this.context) || void 0 === TT || TT.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.wm), this.canvas.style.visibility = "visible")
-      }
-      step(TT) {
-        const wT = TT / 1e3;
-        let NT = 0;
-        for (const dT of this.particles)
-          if (dT.ageMs += TT, !(dT.ageMs >= dT.lifeMs)) {
-            if ("converge" === dT.motion) {
-              const TT = dT.ageMs / dT.lifeMs,
-                wT = TT * TT * TT;
-              dT.x = dT.fromX + (dT.toX - dT.fromX) * wT, dT.y = dT.fromY + (dT.toY - dT.fromY) * wT
-            } else {
-              const TT = Math.pow(1 - dT.drag, wT);
-              dT.vx *= TT, dT.vy = dT.vy * TT + dT.gravity * wT, dT.x += dT.vx * wT, dT.y += dT.vy * wT, dT.y > dT.floorY && dT.vy > 0 && (dT.y = dT.floorY, dT.vy *= -.35, dT.vx *= .6, dT.floorY = 1 / 0)
-            }
-            dT.rotation += dT.spin * wT, dT.flutter += dT.flutterSpeed * wT, this.particles[NT++] = dT
-          } this.particles.length = NT
-      }
-      draw() {
-        const TT = this.context;
-        if (TT) {
-          TT.setTransform(1, 0, 0, 1, 0, 0), TT.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const wT of this.particles) {
-            const NT = wT.ageMs / wT.lifeMs,
-              dT = "converge" === wT.motion ? .35 + .65 * NT : Math.min(1, 4 * (1 - NT)),
-              yT = wT.size,
-              rT = Math.cos(wT.rotation) * yT,
-              xT = Math.sin(wT.rotation) * yT,
-              YT = 0 === wT.flutterSpeed ? 1 : Math.cos(wT.flutter);
-            TT.globalAlpha = dT, TT.globalCompositeOperation = wT.additive ? "lighter" : "source-over", TT.setTransform(rT * YT, xT * YT, -xT, rT, wT.x * this.scale, wT.y * this.scale);
-            const {
-              image: GT
-            } = wT.sprite;
-            TT.drawImage(GT, -GT.width / 2, -GT.height / 2)
-          }
-          TT.globalAlpha = 1, TT.globalCompositeOperation = "source-over"
-        }
-      }
-    }
-    var Tw = NT(3998),
-      ww = NT(1938),
-      Nw = NT(1944),
-      dw = NT(3122);
-    var yw = NT(4536);
-    const rw = 5e3;
-
-    function xw(TT) {
-      let {
-        request: wT
-      } = TT;
+  },
+  65671: (pp, op, gp) => {
+    function Zp(pp, op, gp) {
+      var Zp;
       const {
-        t: NT
-      } = (0, xT.G)(), {
-        userContext: yT
-      } = (0, RT.b)(), {
-        gift: DT,
-        preview: fT
-      } = wT, {
-        isTouchScreen: kT
-      } = (0, YT.i)(["isTouchScreen"]), XT = function(TT) {
-        var wT;
-        const NT = qT.g.find((wT => wT.id === TT));
-        return null !== (wT = null === NT || void 0 === NT ? void 0 : NT.id) && void 0 !== wT ? wT : "classic"
-      }(DT.wrap), UT = (LT = DT.gems) >= zT[3] ? 3 : LT >= zT[2] ? 2 : 1;
-      var LT;
-      const ET = `${XT}:t${UT}`,
-        [iT] = (0, dT.useState)((() => function(TT, wT) {
-          const [NT] = TT.cosmeticPacks;
-          let dT = null;
-          if ((0, Tw.e)(TT) ? dT = "rank" : void 0 === NT && TT.premiumCurrency > 0 && (dT = "gems"), void 0 === NT) return {
-            cosmetics: wT,
-            badge: dT
-          };
-          const yT = (0, ww.c)(NT),
-            rT = void 0 === yT ? void 0 : Nw.c[yT];
-          if (void 0 !== rT) return {
-            cosmetics: rT.cosmetics,
-            badge: dT
-          };
-          const xT = {
-              ...wT
-            },
-            YT = new Set;
-          for (const GT of (0, dw.g)(NT)) {
-            const [TT, wT] = GT.split("|");
-            YT.has(TT) || (YT.add(TT), xT[TT] = wT)
-          }
-          return {
-            cosmetics: xT,
-            badge: dT
-          }
-        }(DT.items, {
-          ...yT.getPlayerCosmetics()
-        }))),
-        [KT, jT] = (0, dT.useState)("arrive"),
-        [sT, nT] = (0, dT.useState)(0),
-        [vT, JT] = (0, dT.useState)(!1),
-        [OT, CT] = (0, dT.useState)(!1),
-        ZT = (0, dT.useRef)(null),
-        IT = (0, dT.useRef)(null),
-        tT = {
-          box: (0, dT.useRef)(null),
-          body: (0, dT.useRef)(null),
-          lid: (0, dT.useRef)(null),
-          seam: (0, dT.useRef)(null),
-          character: (0, dT.useRef)(null),
-          ring: (0, dT.useRef)(null),
-          beam: (0, dT.useRef)(null),
-          flash: (0, dT.useRef)(null),
-          shake: (0, dT.useRef)(null),
-          canvas: (0, dT.useRef)(null)
-        };
-      (0, ST.g)("paused"), (0, dT.useEffect)((() => {
-        const TT = setTimeout((() => {
-          CT(!0)
-        }), rw);
-        return () => {
-          clearTimeout(TT)
-        }
-      }), []), (0, dT.useEffect)((() => {
-        const TT = (0, yw.c)(),
-          NT = tT.canvas.current,
-          dT = NT && !TT ? new HT(NT, {
-            wrap: XT,
-            tier: UT,
-            phone: kT
-          }) : null,
-          yT = () => {
-            null === dT || void 0 === dT || dT.resize()
-          };
-        window.addEventListener("resize", yT),
-          function(TT) {
-            for (const wT of ["wobble", "pop", "sparkle", "sting"]) eT.soundManager.preload(cT(wT, TT))
-          }(UT), jT("arrive");
-        const rT = new PT({
-          box: tT.box.current,
-          body: tT.body.current,
-          lid: tT.lid.current,
-          seam: tT.seam.current,
-          character: tT.character.current,
-          ring: tT.ring.current,
-          beam: tT.beam.current,
-          flash: tT.flash.current,
-          shake: tT.shake.current
-        }, {
-          tier: UT,
-          timeline: aT(UT),
-          reducedMotion: TT,
-          fx: dT,
-          onPhase: jT,
-          onOpened: () => {
-            var TT;
-            fT || ((0, GT.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: ET
-            }), null === (TT = wT.onOpened) || void 0 === TT || TT.call(wT))
-          }
-        });
-        return IT.current = rT, rT.arrive(), () => {
-          window.removeEventListener("resize", yT), rT.dispose(), dT && (! function(TT) {
-            if (TT.frameMs.length < 10) return;
-            const wT = [...TT.frameMs].sort(((TT, wT) => TT - wT)),
-              NT = {
-                frames: wT.length,
-                medianFps: Math.round(1e3 / Math.max(wT[Math.floor(wT.length / 2)], 1)),
-                p95FrameMs: Math.round(wT[Math.floor(.95 * wT.length)])
-              };
-            window.giftOpeningFrames = NT, console.info("[gift-opening] frames", NT)
-          }(dT), dT.stop())
-        }
-      }), [sT]);
-      const QT = () => {
-          (0, uT.d)(wT)
-        },
-        xw = () => {
-          var TT;
-          fT || (0, GT.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${ET}:${KT}`
-          }), null === (TT = IT.current) || void 0 === TT || TT.skip()
-        },
-        Yw = vT || OT,
-        Gw = "arrive" === KT || "wait" === KT || "charge" === KT,
-        ow = "charge" === KT || "reveal" === KT || "card" === KT || "wait" === KT && Yw,
-        Vw = {
-          "--gift-tier": pT[UT]
-        };
-      return (0, AT.jsx)(VT.e, {
-        className: "GiftOpeningScreen",
-        close: "done" === KT ? QT : ow ? xw : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, AT.jsxs)("div", {
-          className: rT()("GiftOpening", `GiftOpeningTier${UT}`, `GiftOpeningPhase_${KT}`, {
-            GiftOpeningDrawn: vT
-          }),
-          style: Vw,
-          ref: tT.shake,
-          children: [(0, AT.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, AT.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, AT.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, AT.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: tT.beam
-            }), (0, AT.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: tT.character,
-              children: [(0, AT.jsx)(dT.Suspense, {
-                fallback: null,
-                children: (0, AT.jsx)(BT.d, {
-                  ref: ZT,
-                  framing: "store",
-                  owner: "other",
-                  turntableFromYaw: Gw ? null : oT.c.store.yaw,
-                  onReady: () => {
-                    var TT, wT;
-                    null === (TT = ZT.current) || void 0 === TT || TT.resetCamera(), null === (wT = ZT.current) || void 0 === wT || wT.setAllCosmetics(iT.cosmetics)
-                  },
-                  onDrawn: () => {
-                    JT(!0)
-                  }
-                })
-              }), !Gw && !vT && (0, AT.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, AT.jsx)(FT.d, {
-                  cosmetics: iT.cosmetics
-                })
-              }), iT.badge && (0, AT.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === iT.badge ? (0, AT.jsx)(WT.e, {}) : (0, AT.jsx)(mT.d, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, AT.jsx)(MT, {
-              wrap: XT,
-              className: rT()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === KT
-              }),
-              rootRef: tT.box,
-              bodyRef: tT.body,
-              lidRef: tT.lid,
-              seamRef: tT.seam
-            }), (0, AT.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: tT.ring
-            })]
-          }), (0, AT.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: tT.canvas
-          }), (0, AT.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: tT.flash
-          }), Gw && (0, AT.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, AT.jsx)("div", {
-              className: "SmallTextBold",
-              children: NT("giftOpening:sentYou", {
-                name: DT.senderName
-              })
-            }), (0, AT.jsx)(bT, {
-              gift: DT
-            })]
-          }), "wait" === KT && Yw && (0, AT.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: NT("giftOpening:tapToOpen")
-          }), (0, AT.jsx)(lT, {
-            gift: DT,
-            shown: "card" === KT || "done" === KT
-          }), "done" !== KT && (0, AT.jsx)("button", {
-            type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": NT("giftOpening:tapToOpen"),
-            onClick: () => {
-              var TT;
-              ("wait" !== KT || Yw) && (null === (TT = IT.current) || void 0 === TT || TT.tap())
-            }
-          }), ow && (0, AT.jsxs)(hT.j, {
-            className: "GiftOpeningSkip",
-            onClick: xw,
-            children: [NT("giftOpening:skip"), " ", (0, AT.jsx)(mT.d, {
-              name: "arrow-right"
-            })]
-          }), "done" === KT && (0, AT.jsx)(gT, {
-            gift: DT,
-            preview: fT,
-            analyticsValue: ET,
-            onReplay: () => {
-              nT(sT + 1)
-            },
-            onClose: QT
-          })]
-        })
+        width: Tp,
+        height: zp
+      } = gp, Op = null !== (Zp = pp.text) && void 0 !== Zp ? Zp : pp, Dp = (Op.x / 100 - .5) * Tp, ap = (Op.y / 100 - .5) * zp, Bp = Tp / 2 - op.x;
+      if (null !== pp.text && Math.abs(Dp) <= Bp && ap >= op.top - zp / 2 && ap <= zp / 2 - op.bottom) return {
+        x: Op.x,
+        y: Op.y
+      };
+      const Ip = Math.min(0 === Dp ? 1 / 0 : Bp / Math.abs(Dp), ap > 0 ? (zp / 2 - op.bottom) / ap : ap < 0 ? (op.top - zp / 2) / ap : 1 / 0);
+      return !Number.isFinite(Ip) || Ip < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + Dp * Ip / Tp * 100,
+        y: 50 + ap * Ip / zp * 100
+      }
+    }
+    gp.d(op, {
+      b: () => Zp
+    })
+  },
+  65705: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Tp,
+      g: () => Zp,
+      h: () => ap,
+      i: () => Ip,
+      k: () => bp,
+      n: () => lp
+    });
+    const Zp = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      Tp = 12,
+      zp = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      Op = .45;
+
+    function Dp(pp, op, gp) {
+      return Math.min(gp, Math.max(op, pp))
+    }
+
+    function ap(pp, op, gp) {
+      const Zp = Math.min(1, gp * op / pp),
+        Tp = Math.min(1, pp / (gp * op));
+      return {
+        x0: (1 - Zp) / 2,
+        y0: (1 - Tp) / 2,
+        x1: (1 + Zp) / 2,
+        y1: (1 + Tp) / 2
+      }
+    }
+
+    function Bp(pp, op, gp, Zp) {
+      const Tp = op * (Zp - gp);
+      if (Tp <= 1) return .5 - op * (gp + Zp) / 2;
+      const zp = Op * Math.min(1, Tp - 1);
+      return Dp(pp, 1 - op * Zp - zp, zp - op * gp)
+    }
+
+    function Ip(pp, op) {
+      const gp = Dp(pp.zoom, 1, Tp);
+      return {
+        zoom: gp,
+        x: Bp(pp.x, gp, op.x0, op.x1),
+        y: Bp(pp.y, gp, op.y0, op.y1)
+      }
+    }
+
+    function lp(pp, op, gp, Zp) {
+      let Op = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zp;
+      const ap = Dp(pp.zoom * op, 1, Tp),
+        Bp = ap / pp.zoom;
+      return Ip({
+        zoom: ap,
+        x: gp - (gp - pp.x) * Bp,
+        y: Zp - (Zp - pp.y) * Bp
+      }, Op)
+    }
+
+    function bp(pp, op, gp) {
+      let Zp = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zp;
+      return Ip({
+        zoom: pp.zoom,
+        x: pp.x + op,
+        y: pp.y + gp
+      }, Zp)
+    }
+  },
+  65729: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op
+    });
+    var Zp = gp(64),
+      Tp = gp(65732),
+      zp = gp(1620);
+
+    function Op(pp) {
+      let {
+        icon: op
+      } = pp;
+      const gp = (0, Zp.useCallback)((pp => {
+        null === pp || void 0 === pp || pp.replaceChildren((0, Tp.c)(op))
+      }), [op]);
+      return (0, zp.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: gp
       })
     }
   },
-  37431: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => rT
+  65732: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Rp,
+      e: () => Sp
     });
-    const dT = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      yT = {
-        ...dT,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      rT = {
-        player: dT,
-        store: yT,
-        showcase: {
-          ...yT,
-          target: [0, 1.9, 0]
-        }
-      }
-  },
-  37048: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => yT
-    });
-    var dT = NT(3200);
-
-    function yT(TT) {
-      return TT === (0, dT.e)().ZC ? (0, dT.e)().wZ : TT
-    }
-  },
-  37034: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      soundManager: () => bT,
-      soundVolumes: () => XT
-    });
-    var dT = NT(12045),
-      yT = NT(884),
-      rT = NT(7311),
-      xT = NT(12043),
-      YT = NT(37039),
-      GT = NT(37087),
-      oT = NT(37048),
-      VT = NT(443),
-      hT = NT.n(VT),
-      mT = NT(3200),
-      WT = NT(37079),
-      BT = NT(32),
-      FT = NT(26),
-      RT = NT(37052),
-      ST = NT(37054),
-      AT = NT(37056),
-      DT = NT(37058),
-      MT = NT(37073),
-      uT = NT(37075),
-      fT = NT(37077);
-    const kT = new Set(["note"]),
-      XT = {
-        gunHeadshot: .96,
-        bulletShellBounce: .18,
-        firstPersonReload: .24,
-        thirdPersonReload: .08,
-        gunShot: .4
-      };
-    const UT = {
-      stop: () => UT,
-      fade: () => UT,
-      rate: () => UT,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => UT,
-      setPannerAttr: () => UT,
-      setPosition: () => UT,
-      setMuffle: () => UT
+    const Zp = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      Tp = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      zp = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var Op = gp(65735);
+    const Dp = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var ap = gp(65739);
+    var Bp = gp(65636);
+    var Ip = gp(65742);
+    const lp = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    gp(64);
+    const bp = gp.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const jp = gp.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      qp = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var Cp = gp(21471),
+      ip = gp(23538),
+      Up = gp(25923),
+      rp = gp(27540),
+      dp = gp(29193);
+    const Vp = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: Cp,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: ip,
+      cow: Dp,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: gp(29208),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: Zp,
+      fishing_1: Zp,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: Tp,
+      guardian_iron: zp,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: Up,
+      mines: rp,
+      mining_1: rp,
+      npc: Op,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: Dp,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: Tp,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: zp,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: ap,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: Bp,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: Ip,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: bp,
+      quest_talk: jp,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: qp,
+      watermelon: dp
     };
-    class lT {
-      constructor(TT, wT) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new GT.h, this._volumeMultiplier.setMultiplierType("globalVolume", wT), this._howl = (0, YT.countDecodesAs)(new rT.Howl({
-          src: [...(0, dT.q)(TT).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let TT = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const wT = this._howl.play(xT.b);
-        TT && this._howl.loop(!0, wT);
-        let NT = 1;
-        (0, xT.f)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), wT);
-        const dT = {
-          stop: () => {
-            var TT;
-            return null === (TT = this.liveHowl()) || void 0 === TT || TT.stop(wT), dT
-          },
-          fade: (TT, NT, yT) => {
-            var rT;
-            return null === (rT = this.liveHowl()) || void 0 === rT || rT.fade(TT, NT, yT, wT), dT
-          },
-          rate: TT => {
-            var NT;
-            return null === (NT = this.liveHowl()) || void 0 === NT || NT.rate(TT, wT), dT
-          },
-          stopsAtOnce: () => this._howl.playing(wT) && !this._howl._playLock,
-          isAlive: () => {
-            const TT = this._howl._soundById(wT);
-            return !this._loadFailed && !!TT && !TT._ended
-          },
-          getDurationMs: () => this._howl._soundById(wT) ? 1e3 * this._howl.duration(wT) / this._howl.rate(wT) : 0,
-          getVolume: () => NT * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => NT,
-          setRelativeVolume: TT => {
-            if (TT > 1) throw new Error("Volume should be <= 1");
-            NT = FT.b.get("soundOnFromAd") ? TT : 0;
-            const yT = this.liveHowl();
-            return yT && (0, xT.f)(yT, Math.min(1, NT * this._volumeMultiplier.getTotalMultipliedVal()), wT), dT
-          },
-          setPannerAttr: TT => {
-            let {
-              coneInnerAngle: NT,
-              coneOuterAngle: yT = 360,
-              coneOuterGain: rT,
-              distanceModel: xT,
-              maxDistance: YT,
-              panningModel: GT,
-              refDistance: oT,
-              rolloffFactor: VT
-            } = TT;
-            return this._setPannerAttr({
-              id: wT,
-              coneInnerAngle: NT,
-              coneOuterAngle: yT,
-              coneOuterGain: rT,
-              distanceModel: xT,
-              maxDistance: YT,
-              panningModel: GT,
-              refDistance: oT,
-              rolloffFactor: VT
-            }), dT
-          },
-          setPosition: TT => {
-            var NT;
-            return null === (NT = this.liveHowl()) || void 0 === NT || NT.pos(TT[2], TT[1], TT[0], wT), dT
-          },
-          setMuffle: TT => {
-            const NT = this.liveHowl();
-            return NT && (0, fT.d)(NT, wT, TT), dT
-          }
-        };
-        return dT
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, xT.h)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(TT) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", TT), this._howl.volume(TT)
-      }
-      _setPannerAttr(TT) {
-        let {
-          id: wT,
-          coneInnerAngle: NT = 360,
-          coneOuterAngle: dT = 360,
-          coneOuterGain: yT = 0,
-          distanceModel: rT = "inverse",
-          maxDistance: xT = 1e3,
-          panningModel: YT = "HRTF",
-          refDistance: GT = WT.d,
-          rolloffFactor: oT = 1
-        } = TT;
-        const VT = this.liveHowl();
-        if (null === VT) return;
-        VT.pannerAttr({
-          coneOuterAngle: dT
-        }, wT);
-        const hT = {
-          coneInnerAngle: NT,
-          coneOuterAngle: dT,
-          coneOuterGain: yT,
-          distanceModel: rT,
-          maxDistance: xT,
-          panningModel: YT,
-          refDistance: GT,
-          rolloffFactor: oT
-        };
-        VT.pannerAttr(hT, wT)
-      }
+
+    function vp(pp, op) {
+      const gp = document.createElement("img");
+      return gp.className = op, gp.src = pp, gp.alt = "", gp.draggable = !1, gp
     }
-    const bT = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new RT.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, BT.h.subscribe("appManagerUpdated|soundVolume", (TT => {
-          const wT = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const NT of wT) NT.setGlobalVolume(TT)
-        }))
-      }
-      play(TT, wT) {
-        var NT;
-        let rT, xT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (NT = (0, mT.e)()) || void 0 === NT ? void 0 : NT.wZ,
-          YT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : WT.c,
-          GT = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : WT.d,
-          VT = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var BT;
-        (0, mT.e)() ? rT = !!Array.isArray(xT) || (0, oT.b)(xT) !== (null === (BT = (0, mT.e)()) || void 0 === BT ? void 0 : BT.wZ): rT = !1;
-        const FT = (0, dT.k)(TT),
-          ST = this.loadSound(rT ? this.spatialSounds : this.stereoSounds, TT);
-        if (!rT) {
-          const TT = ST.play(VT);
-          return TT.setRelativeVolume(wT), TT
-        }
-        const AT = (0, mT.e)(),
-          DT = Array.isArray(xT) ? xT : AT.lK.XM(xT),
-          MT = AT.lK.XM(AT.wZ);
-        if (!DT || hT().sqrDist(DT, MT) > YT * YT) return UT;
-        let fT;
-        if (!VT) {
-          if (!this.spatialVoices.admit({
-              group: kT.has(FT) ? null : (0, RT.m)(TT),
-              loudness: (0, RT.i)(wT, hT().gx(DT, MT), GT),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var TT, wT;
-                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.getDurationMs()) && void 0 !== TT ? TT : 0
-              },
-              isAlive: () => {
-                var TT, wT;
-                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.isAlive()) && void 0 !== TT && TT
-              },
-              canStop: () => {
-                var TT, wT;
-                return null !== (TT = null === (wT = fT) || void 0 === wT ? void 0 : wT.stopsAtOnce()) && void 0 !== TT && TT
-              },
-              stop: () => {
-                var TT;
-                null === (TT = fT) || void 0 === TT || TT.stop()
-              }
-            })) return UT
-        }
-        return fT = ST.play(VT), fT.setRelativeVolume(wT), fT.setPannerAttr({
-          refDistance: GT
-        }), fT.setPosition([DT[0], DT[1] + yT.e.FW * yT.e.playerEyeToHeightRatio, DT[2]]), !VT && (0, uT.i)() && (0, uT.f)(FT, TT, DT[0] - MT[0], DT[2] - MT[2]), fT
-      }
-      preload(TT) {
-        const wT = (0, dT.n)(TT) ? [TT] : (0, dT.r)(TT);
-        if (0 === wT.length) throw new Error(`Invalid sound name ${TT} (no sound has it or starts with it)`);
-        for (const NT of wT) this.loadSound(this.stereoSounds, NT)
-      }
-      preloadAtIdle(TT) {
-        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DT.c;
-        const NT = TT.filter((TT => !this.idlePreloads.has(TT)));
-        for (const yT of NT) this.idlePreloads.add(yT);
-        const dT = this.idlePreloadGeneration;
-        (0, AT.b)(NT, {
-          ...wT,
-          Vd: () => dT !== this.idlePreloadGeneration,
-          fetchFile: TT => {
-            this.idlePreloads.delete(TT);
-            try {
-              return this.preload(TT), Promise.resolve()
-            } catch (wT) {
-              return Promise.reject(wT)
+
+    function Sp(pp) {
+      return Object.hasOwn(Vp, pp) || pp.startsWith("npc_")
+    }
+
+    function Rp(pp) {
+      var op;
+      const gp = null !== (op = Vp[pp]) && void 0 !== op ? op : pp.startsWith("npc_") ? Op : qp;
+      if ("portal" !== pp) return vp(gp, "SkyblockMapIcon");
+      const Zp = document.createElement("span");
+      Zp.className = "SkyblockMapIcon Portal";
+      const Tp = document.createElement("span");
+      return Tp.className = "SkyblockMapIconTint", Tp.style.maskImage = Tp.style.webkitMaskImage = `url("${lp}")`, Zp.append(vp(gp, "SkyblockMapIconLayer"), Tp, vp(lp, "SkyblockMapIconLayer SkyblockMapIconShade")), Zp
+    }
+  },
+  65757: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => zp
+    });
+    var Zp = gp(5531),
+      Tp = gp(1521);
+
+    function zp(pp, op, gp) {
+      const {
+        t: zp
+      } = (0, Tp.D)();
+      (0, Zp.d)(15e3, gp);
+      const Op = Math.ceil((op - Date.now()) / 6e4);
+      return Op <= 0 ? zp(pp.rotatesSoon) : Op < 60 ? zp(pp.rotatesMinutes, {
+        minutes: String(Op)
+      }) : zp(pp.rotatesHours, {
+        hours: String(Math.floor(Op / 60)),
+        minutes: String(Op % 60)
+      })
+    }
+  },
+  65691: (pp, op, gp) => {
+    gp.d(op, {
+      c: () => Tp
+    });
+    var Zp = gp(12324);
+
+    function Tp(pp, op) {
+      pp.playSound(op, (0, Zp.g)("rpgHandleSmallLeather"), 1, 1), pp.playSound(op, "chestOpen", .6, 1)
+    }
+  },
+  65714: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Dp
+    });
+    var Zp = gp(64),
+      Tp = gp(65705);
+    const zp = 4,
+      Op = .0015;
+
+    function Dp(pp, op, gp, Dp) {
+      const [ap, Bp] = (0, Zp.useState)(Tp.g);
+      (0, Zp.useEffect)((() => {
+        Bp(Tp.g)
+      }), [gp]), (0, Zp.useEffect)((() => {
+        const gp = pp.current;
+        if (!op || !gp) return;
+        const Zp = () => (0, Tp.h)(gp.clientWidth, gp.clientHeight, Dp),
+          ap = pp => {
+            const op = gp.getBoundingClientRect();
+            return {
+              x: (pp.clientX - op.left) / op.width,
+              y: (pp.clientY - op.top) / op.height
             }
-          }
-        })
-      }
-      loadSound(TT, wT) {
-        const NT = TT[wT];
-        if (NT) return NT;
-        const yT = this.makeSound(TT, wT);
-        for (const xT of null !== (rT = (0, dT.o)(wT)) && void 0 !== rT ? rT : []) {
-          var rT;
-          TT[xT] || this.makeSound(TT, xT)
+          },
+          Ip = new Map;
+        let lp = {
+            x: 0,
+            y: 0
+          },
+          bp = !1,
+          jp = 0;
+        const qp = pp => {
+            pp.preventDefault();
+            const op = pp.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * pp.deltaY : pp.deltaY,
+              gp = ap(pp);
+            Bp((pp => (0, Tp.n)(pp, Math.exp(-op * Op), gp.x, gp.y, Zp())))
+          },
+          Cp = pp => {
+            "mouse" === pp.pointerType && 0 !== pp.button || (Ip.set(pp.pointerId, ap(pp)), 1 === Ip.size && (lp = {
+              x: pp.clientX,
+              y: pp.clientY
+            }, bp = !1), jp = 0)
+          },
+          ip = pp => {
+            const op = Ip.get(pp.pointerId);
+            if (!op) return;
+            const Op = ap(pp);
+            if (Ip.set(pp.pointerId, Op), 2 === Ip.size) {
+              const [pp, op] = [...Ip.values()], gp = Math.hypot(pp.x - op.x, pp.y - op.y);
+              if (jp > 0) {
+                const zp = gp / jp;
+                Bp((gp => (0, Tp.n)(gp, zp, (pp.x + op.x) / 2, (pp.y + op.y) / 2, Zp())))
+              }
+              return jp = gp, void(bp = !0)
+            }!bp && Math.hypot(pp.clientX - lp.x, pp.clientY - lp.y) < zp || (bp || (bp = !0, gp.setPointerCapture(pp.pointerId)), Bp((pp => (0, Tp.k)(pp, Op.x - op.x, Op.y - op.y, Zp()))))
+          },
+          Up = pp => {
+            Ip.delete(pp.pointerId), jp = 0
+          },
+          rp = pp => {
+            bp && (pp.stopPropagation(), pp.preventDefault(), bp = !1)
+          },
+          dp = new ResizeObserver((() => {
+            Bp((pp => (0, Tp.i)(pp, Zp())))
+          }));
+        return dp.observe(gp), gp.addEventListener("wheel", qp, {
+          passive: !1
+        }), gp.addEventListener("pointerdown", Cp), gp.addEventListener("pointermove", ip), gp.addEventListener("pointerup", Up), gp.addEventListener("pointercancel", Up), gp.addEventListener("click", rp, !0), () => {
+          dp.disconnect(), gp.removeEventListener("wheel", qp), gp.removeEventListener("pointerdown", Cp), gp.removeEventListener("pointermove", ip), gp.removeEventListener("pointerup", Up), gp.removeEventListener("pointercancel", Up), gp.removeEventListener("click", rp, !0)
         }
-        return yT
-      }
-      makeSound(TT, wT) {
-        (0, DT.f)(wT);
-        const NT = new lT(wT, FT.b.get("soundVolume"));
-        return TT[wT] = NT, NT
-      }
-      freeSoundsAfterGame() {
-        (0, MT.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const TT of [this.stereoSounds, this.spatialSounds])
-          for (const [wT, NT] of Object.entries(TT)) !ST.b.has((0, dT.k)(wT)) && NT.loaded() && (NT.unloadOnceIdle(), delete TT[wT])
+      }), [pp, op, gp, Dp]);
+      return {
+        view: ap,
+        zoomBy: op => {
+          const gp = pp.current;
+          gp && Bp((pp => (0, Tp.n)(pp, op, .5, .5, (0, Tp.h)(gp.clientWidth, gp.clientHeight, Dp))))
+        }
       }
     }
+  },
+  38292: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Tp,
+      g: () => Op
+    });
+    const Zp = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
+
+    function Tp(pp) {
+      let op, gp = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof pp) {
+        if (!Number.isFinite(pp)) return "0";
+        if (Math.abs(pp) < 100) {
+          const op = pp < 0 ? "-" : "",
+            gp = Math.abs(pp);
+          return gp >= 10 ? `${op}${gp.toFixed(1).replace(/\.0$/,"")}` : `${op}${gp.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        op = BigInt(Math.floor(pp))
+      } else op = pp;
+      const Tp = op < 0n ? -op : op,
+        zp = op < 0n ? "-" : "",
+        Op = Tp.toString();
+      if (Op.length <= gp) return `${zp}${Op}`;
+      const Dp = 3 * Math.floor((Op.length - 1) / 3);
+      if (Dp < 3) return `${zp}${Op}`;
+      if (Dp > 3 * Zp.length) {
+        const pp = Op[0],
+          op = Op.slice(1, 3).replace(/0+$/, "");
+        return `${zp}${op?`${pp}.${op}`:pp}e${Op.length-1}`
+      }
+      const {
+        threshold: ap,
+        suffix: Bp
+      } = Zp[Zp.length - Dp / 3], Ip = Tp / ap, lp = Number(1000n * (Tp % ap) / ap), bp = Number(Ip) + lp / 1e3;
+      let jp;
+      return jp = bp >= 100 ? Math.floor(bp).toString() : bp >= 10 ? bp.toFixed(1).replace(/\.0$/, "") : bp.toFixed(2).replace(/\.?0+$/, ""), `${zp}${jp}${Bp}`
+    }
+    const zp = Zp.map((pp => {
+      let {
+        threshold: op,
+        suffix: gp
+      } = pp;
+      return {
+        threshold: Number(op),
+        suffix: gp
+      }
+    })).filter((pp => {
+      let {
+        threshold: op
+      } = pp;
+      return Number.isFinite(op)
+    }));
+
+    function Op(pp) {
+      const op = Math.abs(pp),
+        gp = pp < 0 ? "-" : "";
+      for (const {
+          threshold: Zp,
+          suffix: Tp
+        }
+        of zp)
+        if (op >= Zp) {
+          const pp = op / Zp;
+          if (pp >= 1e3) return `${gp}${op.toExponential(2).replace("e+","e")}`;
+          let zp;
+          return zp = pp >= 100 ? Math.floor(pp).toString() : pp >= 10 ? pp.toFixed(1).replace(/\.0$/, "") : pp.toFixed(2).replace(/\.?0+$/, ""), `${gp}${zp}${Tp}`
+        } return `${gp}${op}`
+    }
+  },
+  21471: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
+  },
+  23538: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  },
+  25923: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  },
+  27540: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  29193: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  29208: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  65735: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  65739: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  65636: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  65742: pp => {
+    pp.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

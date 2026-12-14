@@ -1,394 +1,524 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  40169: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => YT,
-      f: () => xT,
-      i: () => yT
+  41031: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => sp
     });
-    const dT = 1024,
-      yT = 16,
-      rT = 36e4;
-    class xT {
-      constructor(TT) {
-        this.boneCount = TT, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * TT), this.position = new Float64Array(3 * TT), this.scale = new Float64Array(3 * TT).fill(1), this.touched = new Uint8Array(TT)
-      }
-      clampToLimits() {
-        for (let TT = 0; TT < this.boneCount; TT++)
-          if (0 !== this.touched[TT])
-            for (let wT = 3 * TT; wT < 3 * TT + 3; wT++) {
-              const TT = this.rotation[wT],
-                NT = this.position[wT],
-                xT = this.scale[wT];
-              TT >= -36e4 && TT <= rT || (this.rotation[wT] = GT(TT, rT)), NT >= -1024 && NT <= dT || (this.position[wT] = GT(NT, dT)), xT >= -yT && xT <= yT || (this.scale[wT] = GT(xT, yT, 1))
-            }
-      }
-      reset() {
-        for (let TT = 0; TT < this.boneCount; TT++)
-          if (0 !== this.touched[TT]) {
-            this.touched[TT] = 0;
-            for (let wT = 3 * TT; wT < 3 * TT + 3; wT++) this.rotation[wT] = 0, this.position[wT] = 0, this.scale[wT] = 1
-          }
-      }
-    }
-    class YT {
-      constructor(TT) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * TT), this.position = new Float64Array(3 * TT), this.scaleDelta = new Float64Array(3 * TT), this.boneWeight = new Float64Array(TT), this.touched = new Uint8Array(TT), this.overrides = new Uint8Array(TT), this.touchedBones = new Int32Array(TT)
-      }
-      touch(TT, wT, NT) {
-        0 === this.touched[TT] && (this.touched[TT] = 1, this.touchedBones[this.touchedCount++] = TT), this.boneWeight[TT] += wT, NT && (this.overrides[TT] = 1)
-      }
-      applyTo(TT, wT, NT) {
-        let dT = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let yT = 0; yT < this.touchedCount; yT++) {
-          const rT = this.touchedBones[yT],
-            xT = this.boneWeight[rT];
-          if (NT || 1 === this.overrides[rT]) {
-            const NT = wT * Math.min(1, xT);
-            for (let wT = 3 * rT; wT < 3 * rT + 3; wT++) TT.rotation[wT] += (this.rotation[wT] / xT - TT.rotation[wT]) * NT, TT.position[wT] += (this.position[wT] / xT - TT.position[wT]) * NT, TT.scale[wT] += (1 + this.scaleDelta[wT] / xT - TT.scale[wT]) * NT
-          } else {
-            const NT = dT && xT > 1 ? wT / xT : wT;
-            for (let wT = 3 * rT; wT < 3 * rT + 3; wT++) TT.rotation[wT] += this.rotation[wT] * NT, TT.position[wT] += this.position[wT] * NT, TT.scale[wT] *= 1 + this.scaleDelta[wT] * NT
-          }
-          TT.touched[rT] = 1
-        }
-      }
-      clear() {
-        for (let TT = 0; TT < this.touchedCount; TT++) {
-          const wT = this.touchedBones[TT];
-          this.touched[wT] = 0, this.overrides[wT] = 0, this.boneWeight[wT] = 0;
-          for (let TT = 3 * wT; TT < 3 * wT + 3; TT++) this.rotation[TT] = 0, this.position[TT] = 0, this.scaleDelta[TT] = 0
-        }
-        this.touchedCount = 0
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(64),
+      Op = gp(2030),
+      Dp = gp(1381),
+      ap = gp(129),
+      Bp = gp(1521),
+      Ip = gp(2629),
+      lp = gp(1954),
+      bp = gp(2023),
+      jp = gp(6317),
+      qp = gp(1875),
+      Cp = gp(6261),
+      ip = gp(1620);
+    const Up = 2;
+
+    function rp(pp) {
+      return "firstPartyGame" === pp.type ? {
+        type: "game",
+        gameNameWithVariation: pp.gameNameWithVariation
+      } : {
+        type: "preview",
+        preview: pp.preview
       }
     }
 
-    function GT(TT, wT) {
-      let NT = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(TT) ? NT : Math.min(wT, Math.max(-wT, TT))
+    function dp(pp) {
+      let {
+        game: op,
+        showPlaceholder: gp
+      } = pp;
+      return null !== op ? (0, ip.jsx)(Cp.e, {
+        source: rp(op),
+        gameWidth: "100%",
+        useLongRatio: !0,
+        entrySource: "customGamePlace"
+      }) : gp ? (0, ip.jsx)(Cp.d, {
+        gameWidth: "100%",
+        useLongRatio: !0
+      }) : null
+    }
+
+    function Vp(pp) {
+      var op;
+      let {
+        category: gp,
+        title: Zp,
+        tintColour: Tp,
+        layout: zp,
+        gameCount: Op,
+        games: Dp,
+        landscape: ap = !1
+      } = pp;
+      const Bp = null !== (op = null === Dp || void 0 === Dp ? void 0 : Dp.slice(0, Op)) && void 0 !== op ? op : [],
+        Ip = {
+          "--custom-game-place-tint": Tp
+        },
+        lp = zp.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        jp = zp.bigTiles ? 1 : Up;
+      return (0, ip.jsxs)("div", {
+        className: "CustomGamePlacePanel AnimFadeIn",
+        style: Ip,
+        children: [(0, ip.jsx)("h2", {
+          className: "CustomGamePlacePanelHeading",
+          children: (0, ip.jsxs)(bp.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(gp)}`,
+            className: "CustomGamePlacePanelTitle SmallTextBold",
+            children: [(0, ip.jsx)("span", {
+              children: Zp
+            }), (0, ip.jsx)(qp.e, {
+              name: "arrow-up"
+            })]
+          })
+        }), (0, ip.jsx)("div", {
+          className: "CustomGamePlacePanelGames",
+          style: {
+            gridTemplateColumns: `repeat(${ap?zp.columnCount:jp}, ${ap?lp:"minmax(0, 1fr)"})`,
+            rowGap: ap && zp.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+          },
+          children: Array.from({
+            length: Op
+          }, ((pp, op) => {
+            var gp;
+            return (0, ip.jsx)(dp, {
+              game: null !== (gp = Bp[op]) && void 0 !== gp ? gp : null,
+              showPlaceholder: !Dp
+            }, op)
+          }))
+        })]
+      })
+    }
+    const vp = {
+      parkourPlace: pp => (0, ip.jsxs)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
+        children: [(0, ip.jsxs)("div", {
+          className: "CustomGamePlaceUpper",
+          children: [(0, ip.jsxs)("div", {
+            className: "CustomGamePlaceMain",
+            children: [(0, ip.jsxs)("div", {
+              className: "CustomGamePlaceRow",
+              children: [pp(0), pp(2)]
+            }), pp(1)]
+          }), pp(4)]
+        }), (0, ip.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [pp(3), pp(5)]
+        })]
+      }),
+      holidayPlace: pp => (0, ip.jsx)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
+        children: (0, ip.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [pp(0), pp(1)]
+        })
+      })
+    };
+
+    function Sp(pp) {
+      let {
+        place: op,
+        categories: gp
+      } = pp;
+      return vp[op]((pp => {
+        const op = gp[pp];
+        return (0, ip.jsx)(Vp, {
+          ...op,
+          landscape: !0
+        }, op.id)
+      }))
+    }
+    const Rp = {
+      parkourPlace: [{
+        columnCount: 2
+      }, {
+        columnCount: 6
+      }, {
+        columnCount: 4
+      }, {
+        columnCount: 3
+      }, {
+        columnCount: 1
+      }, {
+        columnCount: 4
+      }],
+      holidayPlace: [{
+        columnCount: 1,
+        bigTiles: !0
+      }, {
+        columnCount: 5
+      }]
+    };
+    var Fp = gp(1432),
+      Ap = gp(41018);
+    const yp = !1;
+
+    function sp() {
+      var pp;
+      const {
+        t: op
+      } = (0, Bp.D)(), gp = (0, Op.x)(), Zp = (0, Fp.i)(), qp = (0, jp.c)({
+        refresh: !0
+      }), Cp = function(pp) {
+        const [op, gp] = (0, zp.useState)((() => Date.now())), Zp = (0, Dp.w)(pp) ? (0, Dp.k)(pp, op) : null;
+        return (0, zp.useEffect)((() => {
+          if (null === Zp) return;
+          const pp = setTimeout((() => {
+            gp(Date.now())
+          }), Math.min(Zp, Ip.d));
+          return () => {
+            clearTimeout(pp)
+          }
+        }), [Zp]), yp && (0, Dp.w)(pp) ? (0, Dp.t)(pp, op) : null
+      }(gp.customGamePlace), Up = gp.customGamePlace;
+      if (!(0, Dp.w)(Up)) return (0, ip.jsx)(bp.NavigatePreserveSearch, {
+        to: "/"
+      });
+      const rp = ap.e[Up],
+        dp = Dp.e[Up],
+        vp = null !== (pp = null === qp || void 0 === qp ? void 0 : qp[Up]) && void 0 !== pp ? pp : null,
+        sp = Rp[Up],
+        Jp = dp.map(((pp, gp) => {
+          var Zp;
+          return {
+            id: pp.id,
+            category: pp.category,
+            title: op(pp.displayTranslationKey),
+            tintColour: pp.tintColour,
+            layout: sp[gp],
+            gameCount: pp.maxGames,
+            games: null !== (Zp = null === vp || void 0 === vp ? void 0 : vp[pp.id]) && void 0 !== Zp ? Zp : null
+          }
+        }));
+      return (0, ip.jsxs)("div", {
+        className: Tp()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === Up
+        }),
+        children: [(0, ip.jsx)("div", {
+          className: "BackgroundImage",
+          style: {
+            backgroundImage: `url(/textures/games/${Up}/${rp.largePicture}.png)`
+          }
+        }), (0, ip.jsx)("h1", {
+          className: "VisuallyHidden",
+          children: op(rp.title)
+        }), (0, ip.jsx)("div", {
+          className: "CustomGamePlaceHeaderContainer",
+          children: (0, ip.jsx)(lp.b, {
+            onClick: () => (0, bp.navigatePreserveSearch)("/"),
+            children: op("homePage:backToGames")
+          })
+        }), !Zp && (0, ip.jsx)(Sp, {
+          place: Up,
+          categories: Jp
+        }), Zp && (0, ip.jsx)("div", {
+          className: Tp()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: Jp.map((pp => (0, ip.jsx)(Vp, {
+            ...pp
+          }, pp.id)))
+        }), null !== Cp && (0, ip.jsx)(Ap.d, {
+          eventName: Cp,
+          inPlace: !0
+        })]
+      })
     }
   },
-  40161: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => GT,
-      e: () => YT
+  41018: (pp, op, gp) => {
+    gp.d(op, {
+      d: () => Vp
     });
-    var dT = NT(40173),
-      yT = NT(433),
-      rT = NT(2443),
-      xT = NT(40169);
+    var Zp = gp(1607),
+      Tp = gp(1390),
+      zp = gp(1396),
+      Op = gp.n(zp),
+      Dp = gp(64),
+      ap = gp(2011),
+      Bp = gp(4861),
+      Ip = gp(1521),
+      lp = gp(4036),
+      bp = gp(1962),
+      jp = gp(4782),
+      qp = gp(4537),
+      Cp = gp(4904),
+      ip = gp(1437),
+      Up = gp(1620);
+    const rp = 15e3,
+      dp = 2500;
 
-    function YT(TT) {
-      if ("iy" in TT) return UT.createAnimationScript(TT);
-      return new VT(TT).createAnimationScript()
-    }
-
-    function GT(TT, wT, NT, yT) {
-      const rT = TT.iy <= 0 ? 1 : wT + NT * Math.max(0, yT) / TT.iy;
-      return TT.Ky === dT.o.LoopOnLastFrame ? rT % 1 : TT.Ky === dT.o.NoLoop && rT >= 1 ? null : Math.min(1, rT)
-    }
-    class oT {
-      createAnimationScript(TT) {
+    function Vp(pp) {
+      var op;
+      let {
+        eventName: gp,
+        inPlace: zp = !1,
+        children: Vp
+      } = pp;
+      const {
+        t: Sp
+      } = (0, Ip.D)(), Rp = Tp.h[gp], [Fp, Ap] = (0, Dp.useState)((() => Date.now() >= Rp.endsAt.getTime())), [yp, sp] = (0, Dp.useState)("overall"), Jp = function(pp, op) {
         const {
-          iy: wT,
-          loop: NT,
-          jy: dT
-        } = TT;
-        return {
-          iy: Math.round(wT),
-          Ky: this.createLoopMode(null !== NT && void 0 !== NT && NT),
-          jy: this.createNodeSkeletonAnimationScript(null !== dT && void 0 !== dT ? dT : null)
-        }
-      }
-      createLoopMode(TT) {
-        switch (TT) {
-          case !1:
-            return dT.o.NoLoop;
-          case !0:
-            return dT.o.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return dT.o.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${TT}`)
-      }
-      createNodeSkeletonAnimationScript(TT) {
-        if (null === TT) return null;
-        const wT = {};
-        for (const NT in TT) {
-          const dT = TT[NT];
-          wT[NT] = this.createNodeAnimationScript(dT)
-        }
-        return wT
-      }
-      createNodeAnimationScript(TT) {
-        const {
-          timeline: wT
-        } = TT, NT = wT.filter((TT => Number.isFinite(TT.timeFraction)));
-        return NT.sort(((TT, wT) => TT.timeFraction - wT.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(NT, "rotation", WT),
-          position: this.createTimelineFromKeyframes(NT, "position", FT),
-          scale: this.createTimelineFromKeyframes(NT, "scale", FT, ST)
-        }
-      }
-      createTimelineFromKeyframes(TT, wT, NT) {
-        let dT = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : TT => TT;
-        const yT = [];
-        for (const oT of TT) {
-          const TT = oT[wT];
-          if (TT) {
-            const wT = this.createAnimationFrameWithoutPrecomputes(oT.timeFraction, TT, dT);
-            hT(wT) && yT.push(wT)
+          userContext: gp,
+          isUserContextUpdating: Zp
+        } = (0, ip.d)(), Tp = `${pp}:${op}`, [zp, Op] = (0, Dp.useState)({
+          requestKey: Tp,
+          leaderboard: {
+            status: "loading"
           }
-        }
-        const rT = [];
-        for (let oT = 0; oT < yT.length; oT++) {
-          var xT, YT, GT;
-          const TT = yT[oT],
-            wT = null !== (xT = yT[oT - 1]) && void 0 !== xT ? xT : TT,
-            dT = null !== (YT = yT[oT + 1]) && void 0 !== YT ? YT : TT,
-            VT = null !== (GT = yT[oT + 2]) && void 0 !== GT ? GT : dT;
-          rT.push({
-            ...TT,
-            ...NT(wT.post, wT.timeFraction, TT.post, TT.timeFraction, dT.pre, dT.timeFraction, VT.pre, VT.timeFraction)
-          })
-        }
-        return rT
-      }
-      createAnimationFrameWithoutPrecomputes(TT, wT, NT) {
-        let dT, yT, rT = null;
-        var xT;
-        if ("object" === typeof wT && "point" in wT) rT = null !== (xT = wT.zy) && void 0 !== xT ? xT : null, dT = wT.point, yT = wT.point;
-        else if ("object" === typeof wT && "pre" in wT) {
-          var YT;
-          rT = null !== (YT = wT.zy) && void 0 !== YT ? YT : null, dT = wT.pre, yT = wT.post
-        } else dT = wT, yT = wT;
-        return {
-          timeFraction: TT,
-          zy: this.createLerpMode(rT),
-          pre: NT(dT),
-          post: NT(yT)
-        }
-      }
-      createLerpMode(TT) {
-        return null === TT ? dT.k.Linear : oT.LERP_MODE_SCHEMA_MAPPING[TT]
-      }
-    }
-    oT.LERP_MODE_SCHEMA_MAPPING = {
-      linear: dT.k.Linear,
-      "catmull-rom-spline": dT.k.CatmullRomSpline
-    };
-    class VT {
-      constructor(TT) {
-        this.animationSchema = TT
-      }
-      createAnimationScript() {
-        const {
-          animation_length: TT,
-          loop: wT,
-          bones: NT
-        } = this.animationSchema;
-        return {
-          iy: Math.round(1e3 * TT),
-          Ky: this.createLoopMode(null !== wT && void 0 !== wT && wT),
-          jy: this.createNodeSkeletonAnimationScript(null !== NT && void 0 !== NT ? NT : null)
-        }
-      }
-      createLoopMode(TT) {
-        switch (TT) {
-          case !1:
-            return dT.o.NoLoop;
-          case !0:
-            return dT.o.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return dT.o.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${TT}`)
-      }
-      createNodeSkeletonAnimationScript(TT) {
-        if (null === TT) return null;
-        const wT = {};
-        for (const NT in TT) {
-          const dT = TT[NT];
-          wT[NT] = this.createNodeAnimationScript(dT)
-        }
-        return wT
-      }
-      createNodeAnimationScript(TT) {
-        const {
-          rotation: wT,
-          position: NT,
-          scale: dT
-        } = TT;
-        return {
-          rotation: this.createAnimationTimeline(null !== wT && void 0 !== wT ? wT : null, DT, WT, !0),
-          position: this.createAnimationTimeline(null !== NT && void 0 !== NT ? NT : null, uT, FT, !1),
-          scale: this.createAnimationTimeline(null !== dT && void 0 !== dT ? dT : null, RT, FT, !1)
-        }
-      }
-      createAnimationTimeline(TT, wT, NT, dT) {
-        if (null === TT) return [];
-        (Array.isArray(TT) || "number" === typeof TT) && (TT = {
-          "0.0": TT
         });
-        const yT = Object.entries(TT).map((TT => {
-          let [NT, dT] = TT;
-          const yT = Number(NT) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(yT, dT, wT)
-        })).filter(hT);
-        yT.sort(((TT, wT) => TT.timeFraction - wT.timeFraction)), dT && function(TT) {
-          for (let wT = 1; wT < TT.length; wT++) {
-            const NT = TT[wT - 1].post,
-              dT = TT[wT],
-              yT = fT(dT.pre),
-              rT = fT(dT.post),
-              xT = XT(NT, dT.pre);
-            XT(NT, yT) < xT && (TT[wT] = {
-              ...dT,
-              pre: yT,
-              post: rT
+        return (0, Dp.useEffect)((() => {
+          if (Zp) return;
+          let zp, Dp = !1;
+          const Bp = async () => {
+            if ("visible" === document.visibilityState) try {
+              const Zp = await ap.d.getGameEventLeaderboard(gp, {
+                event: pp,
+                scope: op
+              });
+              Dp || Op({
+                requestKey: Tp,
+                leaderboard: {
+                  status: "loaded",
+                  leaderboard: Zp
+                }
+              })
+            } catch {
+              Dp || Op((pp => pp.requestKey === Tp && "loaded" === pp.leaderboard.status ? pp : {
+                requestKey: Tp,
+                leaderboard: {
+                  status: "unavailable"
+                }
+              }))
+            }
+            Dp || (zp = setTimeout(Bp, rp))
+          };
+          return Bp(), () => {
+            Dp = !0, clearTimeout(zp)
+          }
+        }), [pp, op, Tp, gp, Zp]), zp.requestKey === Tp ? zp.leaderboard : {
+          status: "loading"
+        }
+      }(gp, yp), Lp = function(pp) {
+        const op = (0, Dp.useRef)(null),
+          gp = (0, Dp.useRef)(0),
+          Zp = (0, Dp.useRef)(),
+          [Tp, zp] = (0, Dp.useState)({});
+        return (0, Dp.useEffect)((() => {
+          const Tp = null === pp || void 0 === pp ? void 0 : pp.entries;
+          if (!Tp) return;
+          const Op = new Map(Tp.map((pp => [pp.player.name, pp.value]))),
+            Dp = op.current;
+          if (op.current = Op, null === Dp) return;
+          const ap = {};
+          for (const [pp, op] of Op) {
+            const Zp = Dp.get(pp);
+            void 0 !== Zp && op > Zp && (ap[pp] = {
+              amount: op - Zp,
+              key: gp.current++
             })
           }
-        }(yT);
-        const rT = [];
-        for (let oT = 0; oT < yT.length; oT++) {
-          var xT, YT, GT;
-          const TT = yT[oT],
-            wT = null !== (xT = yT[oT - 1]) && void 0 !== xT ? xT : TT,
-            dT = null !== (YT = yT[oT + 1]) && void 0 !== YT ? YT : TT,
-            VT = null !== (GT = yT[oT + 2]) && void 0 !== GT ? GT : dT;
-          rT.push({
-            ...TT,
-            ...NT(wT.post, wT.timeFraction, TT.post, TT.timeFraction, dT.pre, dT.timeFraction, VT.pre, VT.timeFraction)
-          })
-        }
-        return rT
-      }
-      createAnimationFrameWithoutPrecomputes(TT, wT, NT) {
-        let dT, yT, rT = null;
-        if ("object" === typeof wT && "post" in wT) {
-          var xT;
-          rT = null !== (xT = wT.lerp_mode) && void 0 !== xT ? xT : null, yT = NT(wT.post), dT = void 0 !== wT.pre ? NT(wT.pre) : yT
-        } else {
-          const TT = NT(wT);
-          yT = TT, dT = TT
-        }
-        return {
-          timeFraction: TT,
-          zy: this.createLerpMode(rT),
-          pre: dT,
-          post: yT
-        }
-      }
-      createLerpMode(TT) {
-        return null === TT ? dT.k.Linear : VT.LERP_MODE_SCHEMA_MAPPING[TT]
-      }
+          0 !== Object.keys(ap).length && (zp(ap), clearTimeout(Zp.current), Zp.current = setTimeout((() => {
+            zp({})
+          }), dp))
+        }), [pp]), (0, Dp.useEffect)((() => () => {
+          clearTimeout(Zp.current)
+        }), []), Tp
+      }("loaded" === Jp.status ? Jp.leaderboard : null), kp = function(pp) {
+        const [op, gp] = (0, Dp.useState)(null), Zp = "loaded" === pp.status ? pp.leaderboard.goalProgress : void 0;
+        return (0, Dp.useEffect)((() => {
+          Zp && gp(Zp)
+        }), [Zp]), op
+      }(Jp), Mp = lp.d[`profileEffect_${Rp.prizePack}`], np = Mp ? null : (0, Bp.e)(Rp.prizePack);
+      if (Fp) return null;
+      const Xp = "loaded" === Jp.status ? Jp.leaderboard : null,
+        mp = null !== (op = null === Xp || void 0 === Xp ? void 0 : Xp.entries) && void 0 !== op ? op : null,
+        Wp = null !== Xp && void 0 !== Xp && Xp.own && null !== mp && !mp.some((pp => pp.isOwn)) ? Xp.own : null;
+      return (0, Up.jsx)("section", {
+        className: Op()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: zp
+        }),
+        children: (0, Up.jsxs)(Zp.b, {
+          level: 3,
+          size: "medium",
+          className: "GameEventPanelCard",
+          children: [(0, Up.jsxs)("div", {
+            className: "GameEventPanelInfo",
+            children: [(0, Up.jsxs)("div", {
+              className: "GameEventPanelStatus",
+              children: [(0, Up.jsxs)("span", {
+                className: "GameEventPanelLive",
+                children: [(0, Up.jsx)("span", {
+                  className: "GameEventPanelLiveDot"
+                }), Sp("gameEvents:live")]
+              }), (0, Up.jsxs)("span", {
+                className: "GameEventPanelEndsIn",
+                children: [Sp("gameEvents:endsIn"), (0, Up.jsx)(qp.e, {
+                  toTime: Rp.endsAt,
+                  onReachEndOfCountdown: () => {
+                    Ap(!0)
+                  }
+                })]
+              })]
+            }), (0, Up.jsx)("h2", {
+              className: "GameEventPanelTitle",
+              children: Sp(Rp.titleKey)
+            }), Rp.descriptionKey && (0, Up.jsx)("p", {
+              className: "GameEventPanelDescription",
+              children: Sp(Rp.descriptionKey)
+            }), (0, Up.jsxs)("div", {
+              className: "GameEventPanelPrize",
+              children: [(0, Up.jsxs)("div", {
+                className: "GameEventPanelPrizeSummary",
+                children: [(Mp || np) && (0, Up.jsxs)("div", {
+                  className: "GameEventPanelPrizePreview",
+                  children: [Mp && (0, Up.jsx)(Mp, {}), np && (0, Up.jsx)("img", {
+                    className: "GameEventPanelPrizeImage",
+                    src: np,
+                    alt: ""
+                  })]
+                }), (0, Up.jsxs)("div", {
+                  className: "GameEventPanelPrizeText",
+                  children: [(0, Up.jsx)("div", {
+                    className: "GameEventPanelPrizeLabel",
+                    children: Sp("gameEvents:prize")
+                  }), (0, Up.jsx)("div", {
+                    className: "GameEventPanelPrizeName",
+                    children: Sp(Rp.prizeNameKey)
+                  })]
+                })]
+              }), (0, Up.jsx)(vp, {
+                event: Rp,
+                progress: kp
+              })]
+            })]
+          }), (0, Up.jsxs)("div", {
+            className: "GameEventPanelLeaderboard",
+            children: [(0, Up.jsxs)("div", {
+              className: "GameEventPanelLeaderboardHeader",
+              children: [(0, Up.jsx)("h3", {
+                className: "GameEventPanelLeaderboardTitle",
+                children: Sp(Rp.leaderboard.titleKey)
+              }), (0, Up.jsx)(Cp.d, {
+                ariaLabel: Sp("gameEvents:leaderboardScope"),
+                options: Tp.e.map((pp => ({
+                  value: pp,
+                  label: Sp(`gameEvents:${pp}Scope`)
+                }))),
+                value: yp,
+                onChange: sp
+              })]
+            }), "loading" === Jp.status && (0, Up.jsx)("div", {
+              className: "GameEventPanelLeaderboardLoader AnimFadeIn",
+              children: (0, Up.jsx)(bp.d, {})
+            }), ("unavailable" === Jp.status || "loaded" === Jp.status && null === mp) && (0, Up.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: Sp("gameEvents:leaderboardUnavailable")
+            }), null !== mp && 0 === mp.length && (0, Up.jsx)("div", {
+              className: "GameEventPanelLeaderboardMessage",
+              children: Sp("friends" === yp ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== mp && mp.length > 0 && (0, Up.jsx)("ol", {
+              className: "GameEventPanelRows",
+              children: mp.map((pp => {
+                const op = Lp[pp.player.name];
+                return (0, Up.jsxs)("li", {
+                  className: Op()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: pp.isOwn,
+                    GameEventPanelRowTop: pp.rank <= 3
+                  }),
+                  children: [(0, Up.jsxs)("span", {
+                    className: "GameEventPanelRank",
+                    children: ["#", pp.rank]
+                  }), (0, Up.jsx)("div", {
+                    className: "GameEventPanelPlayer",
+                    children: (0, Up.jsx)(jp.g, {
+                      playerSocialPreview: {
+                        ...pp.player,
+                        location: {
+                          status: "offline"
+                        }
+                      },
+                      showLocation: !1
+                    })
+                  }), void 0 !== op && (0, Up.jsxs)("span", {
+                    className: "GameEventPanelGain",
+                    children: ["+", op.amount.toLocaleString()]
+                  }, op.key), (0, Up.jsx)("span", {
+                    className: "GameEventPanelScore",
+                    children: pp.value.toLocaleString()
+                  })]
+                }, pp.player.name)
+              }))
+            }), Wp && (0, Up.jsxs)("div", {
+              className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
+              children: [(0, Up.jsxs)("span", {
+                className: "GameEventPanelRank",
+                children: ["#", Wp.rank.toLocaleString()]
+              }), (0, Up.jsx)("span", {
+                className: "GameEventPanelPlayer",
+                children: Sp("gameEvents:yourPlace")
+              }), (0, Up.jsx)("span", {
+                className: "GameEventPanelScore",
+                children: Wp.value.toLocaleString()
+              })]
+            })]
+          }), Vp]
+        })
+      })
     }
 
-    function hT(TT) {
-      return Number.isFinite(TT.timeFraction) && mT(TT.pre) && mT(TT.post)
+    function vp(pp) {
+      let {
+        event: op,
+        progress: gp
+      } = pp;
+      const {
+        t: Zp
+      } = (0, Ip.D)(), Tp = null !== gp && op.prizeGoals.some(((pp, op) => gp[op] >= pp.target));
+      let zp = 1 === op.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return Tp && (zp = "gameEvents:prizeEarned"), (0, Up.jsxs)("div", {
+        className: "GameEventPanelGoals",
+        children: [(0, Up.jsx)("div", {
+          className: "GameEventPanelGoalsHeading",
+          children: Zp(zp)
+        }), (0, Up.jsx)("div", {
+          className: "GameEventPanelGoalRow",
+          children: op.prizeGoals.map(((pp, op) => {
+            const Tp = null === gp ? null : Math.min(gp[op], pp.target);
+            return (0, Up.jsxs)(Dp.Fragment, {
+              children: [op > 0 && (0, Up.jsx)("div", {
+                className: "GameEventPanelGoalsOr",
+                children: Zp("gameEvents:goalsOr")
+              }), (0, Up.jsxs)("div", {
+                className: Op()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: Tp === pp.target
+                }),
+                children: [(0, Up.jsx)("span", {
+                  className: "GameEventPanelGoalLabel",
+                  children: Zp(pp.labelKey)
+                }), (0, Up.jsxs)("div", {
+                  className: "GameEventPanelGoalBar",
+                  children: [(0, Up.jsx)("div", {
+                    className: "GameEventPanelGoalBarFill",
+                    style: {
+                      width: (null !== Tp && void 0 !== Tp ? Tp : 0) / pp.target * 100 + "%"
+                    }
+                  }), null !== Tp && (0, Up.jsxs)("span", {
+                    className: "GameEventPanelGoalCount",
+                    children: [Tp.toLocaleString(), " / ", pp.target.toLocaleString()]
+                  })]
+                })]
+              })]
+            }, pp.board)
+          }))
+        })]
+      })
     }
-
-    function mT(TT) {
-      return Number.isFinite(TT[0]) && Number.isFinite(TT[1]) && Number.isFinite(TT[2])
-    }
-
-    function WT(TT, wT, NT, dT, yT, rT, xT, YT) {
-      const GT = rT - wT,
-        oT = rT - dT,
-        VT = YT - dT,
-        hT = [null, null, null];
-      for (let mT = 0; mT < hT.length; mT++) hT[mT] = BT(TT[mT], NT[mT], yT[mT], xT[mT], GT, VT);
-      return {
-        py: oT,
-        ny: hT
-      }
-    }
-
-    function BT(TT, wT, NT, dT, rT, xT) {
-      return {
-        Jy: yT.d.computeShortestRotation(TT, NT) / rT,
-        Oy: yT.d.computeShortestRotation(wT, dT) / xT,
-        delta: yT.d.computeShortestRotation(wT, NT)
-      }
-    }
-
-    function FT(TT, wT, NT, dT, yT, rT, xT, YT) {
-      const GT = rT - wT,
-        oT = rT - dT,
-        VT = YT - dT,
-        hT = [null, null, null];
-      for (let mT = 0; mT < hT.length; mT++) hT[mT] = {
-        Jy: (yT[mT] - TT[mT]) / GT,
-        Oy: (xT[mT] - NT[mT]) / VT,
-        delta: yT[mT] - NT[mT]
-      };
-      return {
-        py: oT,
-        ny: hT
-      }
-    }
-
-    function RT(TT) {
-      return ST("number" === typeof TT ? [TT, TT, TT] : TT)
-    }
-
-    function ST(TT) {
-      return [AT(TT[0]), AT(TT[1]), AT(TT[2])]
-    }
-
-    function AT(TT) {
-      return Number.isFinite(TT) ? Math.min(xT.i, Math.max(-xT.i, TT)) : TT
-    }
-
-    function DT(TT) {
-      const [wT, NT, dT] = TT, xT = -(0, rT.n)(wT), YT = -(0, rT.n)(NT), GT = (0, rT.n)(dT), oT = yT.d.quaternionFromEulerZYX(xT, YT, GT);
-      return yT.d.eulerYXZFromQuaternion(oT)
-    }
-    VT.LERP_MODE_SCHEMA_MAPPING = {
-      linear: dT.k.Linear,
-      catmullrom: dT.k.CatmullRomSpline
-    };
-    const MT = 1 / 16;
-
-    function uT(TT) {
-      return [-TT[0] * MT, TT[1] * MT, TT[2] * MT]
-    }
-
-    function fT(TT) {
-      const [wT, NT, dT] = TT;
-      return [wT >= 0 ? Math.PI - wT : -Math.PI - wT, kT(NT + Math.PI), kT(dT + Math.PI)]
-    }
-
-    function kT(TT) {
-      return yT.d.mod(TT + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function XT(TT, wT) {
-      return Math.abs(yT.d.computeShortestRotation(TT[0], wT[0])) + Math.abs(yT.d.computeShortestRotation(TT[1], wT[1])) + Math.abs(yT.d.computeShortestRotation(TT[2], wT[2]))
-    }
-    const UT = new oT
-  },
-  40173: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => xT,
-      i: () => rT,
-      k: () => dT,
-      o: () => yT
-    });
-    let dT = function(TT) {
-        return TT[TT.Linear = 0] = "Linear", TT[TT.CatmullRomSpline = 1] = "CatmullRomSpline", TT
-      }({}),
-      yT = function(TT) {
-        return TT[TT.NoLoop = 0] = "NoLoop", TT[TT.LoopOnLastFrame = 1] = "LoopOnLastFrame", TT[TT.HoldOnLastFrame = 2] = "HoldOnLastFrame", TT
-      }({}),
-      rT = function(TT) {
-        return TT[TT.Movement = 0] = "Movement", TT[TT.Action = 1] = "Action", TT[TT.Emote = 2] = "Emote", TT[TT.Custom = 3] = "Custom", TT
-      }({}),
-      xT = function(TT) {
-        return TT[TT.Start = 0] = "Start", TT[TT.Stop = 1] = "Stop", TT
-      }({})
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

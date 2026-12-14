@@ -1,433 +1,209 @@
 export const id = 346;
 export const ids = [346];
 export const modules = {
-  53916: (TT, wT, NT) => {
-    NT.d(wT, {
-      c: () => oT
+  44598: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      LegacyShaderPackCategory: () => Lp
     });
-    var dT = NT(41278),
-      yT = NT(41297),
-      rT = NT(41272),
-      xT = NT(41284),
-      YT = NT(41349);
-    class GT {
-      constructor(TT, wT, NT, dT) {
-        this.name = TT, this.worldAxisForNormal = wT, this.worldAxisForFileX = NT, this.worldAxisForFileY = dT
-      }
-    }
-    class oT {
-      static _NearestPow2Floor(TT) {
-        return TT <= 1 ? 1 : 1 << Math.floor(Math.log2(TT))
-      }
-      static ConvertCubeMapTextureToSphericalPolynomial(TT) {
-        if (!TT.isCube) return null;
-        TT.dTT()?.bS().flushFramebuffer();
-        const wT = TT.getSize().width,
-          NT = TT._sphericalPolynomialTargetSize,
-          dT = NT > 0 ? this._NearestPow2Floor(NT) : 0,
-          yT = !TT.noMipmap && !0 === TT._texture?.generateMipMaps,
-          rT = dT > 0 && dT < wT && yT,
-          xT = rT ? Math.max(0, Math.round(Math.log2(wT / dT))) : 0,
-          YT = rT ? Math.max(1, Math.floor(wT / Math.pow(2, xT))) : wT,
-          GT = TT.readPixels(0, xT, void 0, !1),
-          oT = TT.readPixels(1, xT, void 0, !1);
-        let VT, hT;
-        TT.isRenderTarget ? (VT = TT.readPixels(3, xT, void 0, !1), hT = TT.readPixels(2, xT, void 0, !1)) : (VT = TT.readPixels(2, xT, void 0, !1), hT = TT.readPixels(3, xT, void 0, !1));
-        const mT = TT.readPixels(4, xT, void 0, !1),
-          WT = TT.readPixels(5, xT, void 0, !1),
-          BT = TT.gammaSpace,
-          FT = dT > 0 && dT < wT && !rT;
-        return new Promise((TT => {
-          Promise.all([oT, GT, VT, hT, mT, WT]).then((NT => {
-            let [yT, rT, xT, GT, oT, VT] = NT, hT = YT;
-            if (FT) {
-              const TT = 4;
-              yT = this._DownsampleFace(yT, wT, dT, TT), rT = this._DownsampleFace(rT, wT, dT, TT), xT = this._DownsampleFace(xT, wT, dT, TT), GT = this._DownsampleFace(GT, wT, dT, TT), oT = this._DownsampleFace(oT, wT, dT, TT), VT = this._DownsampleFace(VT, wT, dT, TT), hT = dT
-            }
-            const mT = {
-              size: hT,
-              right: rT,
-              left: yT,
-              up: xT,
-              down: GT,
-              front: oT,
-              back: VT,
-              format: 5,
-              type: yT instanceof Float32Array ? 1 : 0,
-              gammaSpace: BT
-            };
-            TT(this.ConvertCubeMapToSphericalPolynomial(mT))
-          }))
-        }))
-      }
-      static _AreaElement(TT, wT) {
-        return Math.atan2(TT * wT, Math.sqrt(TT * TT + wT * wT + 1))
-      }
-      static _DownsampleFace(TT, wT, NT, dT) {
-        const yT = TT instanceof Float32Array ? TT : Float32Array.from(TT),
-          rT = NT * NT * dT,
-          xT = new Float32Array(rT),
-          YT = wT / NT,
-          GT = 1 / (YT * YT);
-        for (let VT = 0; VT < NT; VT++) {
-          const TT = Math.floor(VT * YT),
-            rT = Math.floor((VT + 1) * YT);
-          for (let oT = 0; oT < NT; oT++) {
-            const hT = Math.floor(oT * YT),
-              mT = Math.floor((oT + 1) * YT),
-              WT = (VT * NT + oT) * dT;
-            for (let NT = 0; NT < dT; NT++) {
-              let YT = 0;
-              for (let xT = TT; xT < rT; xT++)
-                for (let TT = hT; TT < mT; TT++) YT += yT[(xT * wT + TT) * dT + NT];
-              xT[WT + NT] = YT * GT
-            }
-          }
-        }
-        if (TT instanceof Float32Array) return xT;
-        const oT = new(0, TT.constructor)(rT);
-        for (let VT = 0; VT < rT; VT++) oT[VT] = xT[VT] + .5 | 0;
-        return oT
-      }
-      static ConvertCubeMapToSphericalPolynomial(TT) {
-        let wT = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const NT = wT > 0 ? this._NearestPow2Floor(wT) : 0;
-        if (NT > 0 && TT.size > NT) {
-          const wT = 5 === TT.format ? 4 : 3,
-            dT = ["right", "left", "up", "down", "front", "back"],
-            yT = {};
-          for (const rT of dT) yT[rT] = this._DownsampleFace(TT[rT], TT.size, NT, wT);
-          TT = {
-            ...TT,
-            ...yT,
-            size: NT
-          }
-        }
-        const dT = new rT.c;
-        let GT = 0;
-        const oT = 2 / TT.size,
-          VT = oT,
-          hT = .5 * oT,
-          mT = hT - 1;
-        for (let rT = 0; rT < 6; rT++) {
-          const wT = this._FileFaces[rT],
-            NT = TT[wT.name];
-          let WT = mT;
-          const BT = 5 === TT.format ? 4 : 3;
-          for (let rT = 0; rT < TT.size; rT++) {
-            let FT = mT;
-            for (let VT = 0; VT < TT.size; VT++) {
-              const mT = wT.worldAxisForFileX.scale(FT).add(wT.worldAxisForFileY.scale(WT)).add(wT.worldAxisForNormal);
-              mT.normalize();
-              const RT = this._AreaElement(FT - hT, WT - hT) - this._AreaElement(FT - hT, WT + hT) - this._AreaElement(FT + hT, WT - hT) + this._AreaElement(FT + hT, WT + hT);
-              let ST = NT[rT * TT.size * BT + VT * BT + 0],
-                AT = NT[rT * TT.size * BT + VT * BT + 1],
-                DT = NT[rT * TT.size * BT + VT * BT + 2];
-              isNaN(ST) && (ST = 0), isNaN(AT) && (AT = 0), isNaN(DT) && (DT = 0), 0 === TT.type && (ST /= 255, AT /= 255, DT /= 255), TT.gammaSpace && (ST = Math.pow((0, yT.d)(ST), xT.g), AT = Math.pow((0, yT.d)(AT), xT.g), DT = Math.pow((0, yT.d)(DT), xT.g));
-              const MT = this.MAX_HDRI_VALUE;
-              if (this.PRESERVE_CLAMPED_COLORS) {
-                const TT = Math.max(ST, AT, DT);
-                if (TT > MT) {
-                  const wT = MT / TT;
-                  ST *= wT, AT *= wT, DT *= wT
-                }
-              } else ST = (0, yT.d)(ST, 0, MT), AT = (0, yT.d)(AT, 0, MT), DT = (0, yT.d)(DT, 0, MT);
-              const uT = new YT.d(ST, AT, DT);
-              dT.addLight(mT, uT, RT), GT += RT, FT += oT
-            }
-            WT += VT
-          }
-        }
-        const WT = 6 * (4 * Math.PI) / 6 / GT;
-        return dT.scaleInPlace(WT), dT.convertIncidentRadianceToIrradiance(), dT.convertIrradianceToLambertianRadiance(), rT.f.FromHarmonics(dT)
-      }
-    }
-    oT._FileFaces = [new GT("right", new dT.p(1, 0, 0), new dT.p(0, 0, -1), new dT.p(0, -1, 0)), new GT("left", new dT.p(-1, 0, 0), new dT.p(0, 0, 1), new dT.p(0, -1, 0)), new GT("up", new dT.p(0, 1, 0), new dT.p(1, 0, 0), new dT.p(0, 0, 1)), new GT("down", new dT.p(0, -1, 0), new dT.p(1, 0, 0), new dT.p(0, 0, -1)), new GT("front", new dT.p(0, 0, 1), new dT.p(1, 0, 0), new dT.p(0, -1, 0)), new GT("back", new dT.p(0, 0, -1), new dT.p(-1, 0, 0), new dT.p(0, -1, 0))], oT.MAX_HDRI_VALUE = 4096, oT.PRESERVE_CLAMPED_COLORS = !1
-  },
-  53908: (TT, wT, NT) => {
-    NT.d(wT, {
-      DDSTools: () => BT
-    });
-    var dT = NT(41297),
-      yT = NT(41165),
-      rT = NT(53916),
-      xT = NT(41383);
-    const YT = 131072,
-      GT = 131072;
+    var Zp = gp(64),
+      Tp = gp(1954),
+      zp = gp(1521),
+      Op = gp(106),
+      Dp = gp(9287),
+      ap = gp(1064),
+      Bp = gp(5604),
+      Ip = gp(9314),
+      lp = gp(9303),
+      bp = gp(5617),
+      jp = gp(9309),
+      qp = gp(5626),
+      Cp = gp(9224),
+      ip = gp(9338),
+      Up = gp(43462),
+      rp = gp(9278),
+      dp = gp(43477),
+      Vp = gp(43469),
+      vp = gp(43481),
+      Sp = gp(1981),
+      Rp = gp(1144),
+      Fp = gp(43483),
+      Ap = gp(38069),
+      yp = gp(1620);
+    const sp = {
+      none: "settings.shader_pack_preset.none",
+      low: "settings.shader_pack_preset.low",
+      high: "settings.shader_pack_preset.high",
+      ultra: "settings.shader_pack_preset.ultra",
+      custom: "settings.shader_pack_preset.custom"
+    };
 
-    function oT(TT) {
-      return TT.charCodeAt(0) + (TT.charCodeAt(1) << 8) + (TT.charCodeAt(2) << 16) + (TT.charCodeAt(3) << 24)
+    function Jp(pp) {
+      return null !== pp && void 0 === pp.preset ? pp : null
     }
-    const VT = oT("DXT1"),
-      hT = oT("DXT3"),
-      mT = oT("DXT5"),
-      WT = oT("DX10");
-    class BT {
-      static GetDDSInfo(TT) {
-        const wT = new Int32Array(TT.buffer, TT.byteOffset, 31),
-          NT = new Int32Array(TT.buffer, TT.byteOffset, 35);
-        let dT = 1;
-        wT[2] & YT && (dT = Math.max(1, wT[7]));
-        const yT = wT[21],
-          rT = yT === WT ? NT[32] : 0;
-        let xT = 0;
-        switch (yT) {
-          case 113:
-            xT = 2;
-            break;
-          case 116:
-            xT = 1;
-            break;
-          case WT:
-            if (10 === rT) {
-              xT = 2;
-              break
-            }
-            if (2 === rT) {
-              xT = 1;
-              break
-            }
+
+    function Lp(pp) {
+      var op;
+      let {
+        setApplySettingsCallback: gp
+      } = pp;
+      const {
+        t: Lp
+      } = (0, zp.D)(), kp = (0, dp.c)(), [Mp, np] = (0, Zp.useState)(null), [Xp, mp] = (0, Zp.useState)(null), [Wp, cp] = (0, Zp.useState)(null), [Gp, wp] = (0, Zp.useState)(null), [Pp] = (0, Zp.useState)(ap.m), [Hp, Yp] = (0, Zp.useState)(!1), [xp, Qp] = (0, Zp.useState)(!0), [Ep, hp] = (0, Zp.useState)(!1), tp = (0, Rp.c)(), [ep, fp] = (0, Zp.useState)(null), {
+        loading: Kp,
+        error: Np,
+        setError: po,
+        onFiles: oo
+      } = (0, rp.f)((async pp => {
+        const op = await (0, Dp.loadPageShaderPackCompiler)();
+        if (!op) return void po(Lp("shaderPack:compilerUnavailable"));
+        cp(op);
+        const gp = (0, Ip.toStoredShaderPack)(pp, await (0, lp.f)(op, pp.files));
+        (0, qp.noteShaderPackChosen)(), await (0, Ip.saveShaderPack)(gp, op) ? (mp(null), np(gp), go(Mp, gp, op)) : po(Lp("shaderPack:saveFailed"))
+      }));
+
+      function go(pp, op, Zp) {
+        (0, Vp.h)(pp, op, (0, Bp.e)(), Zp) && ((0, Bp.g)(), gp((() => ip.m)))
+      }
+      async function Zo(pp, op) {
+        Qp(!0), fp(pp), po(null), (0, qp.noteShaderPackChosen)();
+        try {
+          await op()
+        } catch (gp) {
+          console.error("Failed to change the shader pack", gp), po(Lp("shaderPack:unexpectedError"))
+        } finally {
+          Qp(!1), fp(null)
         }
-        return {
-          width: wT[4],
-          height: wT[3],
-          mipmapCount: dT,
-          isFourCC: 4 === (4 & wT[20]),
-          isRGB: 64 === (64 & wT[20]),
-          isLuminance: (wT[20] & GT) === GT,
-          isCube: 512 === (512 & wT[28]),
-          isCompressed: yT === VT || yT === hT || yT === mT,
-          dxgiFormat: rT,
-          textureType: xT
+      }(0, Zp.useEffect)((() => {
+        let pp = !1;
+        return async function() {
+          const op = (0, Op.hasUsableWebGpuAdapter)(),
+            [gp, Zp] = await Promise.all([(0, bp.c)(), (0, Ip.loadOwnShaderPack)()]);
+          if (pp) return;
+          np(gp), mp(Zp), hp(!0), Qp(!1);
+          const Tp = null !== gp ? (0, Dp.loadPageShaderPackCompiler)() : null,
+            zp = await op;
+          if (pp) return;
+          wp(zp), zp || (0, Ap.d)().then((op => {
+            pp || Yp(op)
+          }));
+          const ap = await Tp;
+          if (pp) return;
+          if (cp(ap), null === gp || null === ap) return;
+          const Bp = await (0, jp.withCurrentPreset)(gp, ap),
+            qp = zp && !(0, Rp.c)() && (0, Ip.shaderPackNeedsCheck)(Bp, ap) ? await (0, lp.e)(Bp, ap) : Bp;
+          pp || qp === gp || np((pp => pp === gp ? qp : pp))
+        }().catch((op => {
+          console.error("Failed to load the stored shader pack", op), pp || po(Lp("shaderPack:unexpectedError"))
+        })).finally((() => {
+          pp || (Qp(!1), hp(!1))
+        })), () => {
+          pp = !0
         }
-      }
-      static _GetHalfFloatAsFloatRGBAArrayBuffer(TT, wT, NT, dT, yT, rT) {
-        const YT = new Float32Array(dT),
-          GT = new Uint16Array(yT, NT);
-        let oT = 0;
-        for (let VT = 0; VT < wT; VT++)
-          for (let wT = 0; wT < TT; wT++) {
-            const NT = 4 * (wT + VT * TT);
-            YT[oT] = (0, xT.e)(GT[NT]), YT[oT + 1] = (0, xT.e)(GT[NT + 1]), YT[oT + 2] = (0, xT.e)(GT[NT + 2]), BT.StoreLODInAlphaChannel ? YT[oT + 3] = rT : YT[oT + 3] = (0, xT.e)(GT[NT + 3]), oT += 4
-          }
-        return YT
-      }
-      static _GetHalfFloatRGBAArrayBuffer(TT, wT, NT, dT, yT, rT) {
-        if (BT.StoreLODInAlphaChannel) {
-          const YT = new Uint16Array(dT),
-            GT = new Uint16Array(yT, NT);
-          let oT = 0;
-          for (let NT = 0; NT < wT; NT++)
-            for (let wT = 0; wT < TT; wT++) {
-              const dT = 4 * (wT + NT * TT);
-              YT[oT] = GT[dT], YT[oT + 1] = GT[dT + 1], YT[oT + 2] = GT[dT + 2], YT[oT + 3] = (0, xT.j)(rT), oT += 4
-            }
-          return YT
-        }
-        return new Uint16Array(yT, NT, dT)
-      }
-      static _GetFloatRGBAArrayBuffer(TT, wT, NT, dT, yT, rT) {
-        if (BT.StoreLODInAlphaChannel) {
-          const xT = new Float32Array(dT),
-            YT = new Float32Array(yT, NT);
-          let GT = 0;
-          for (let NT = 0; NT < wT; NT++)
-            for (let wT = 0; wT < TT; wT++) {
-              const dT = 4 * (wT + NT * TT);
-              xT[GT] = YT[dT], xT[GT + 1] = YT[dT + 1], xT[GT + 2] = YT[dT + 2], xT[GT + 3] = rT, GT += 4
-            }
-          return xT
-        }
-        return new Float32Array(yT, NT, dT)
-      }
-      static _GetFloatAsHalfFloatRGBAArrayBuffer(TT, wT, NT, dT, yT, rT) {
-        const YT = new Uint16Array(dT),
-          GT = new Float32Array(yT, NT);
-        let oT = 0;
-        for (let VT = 0; VT < wT; VT++)
-          for (let wT = 0; wT < TT; wT++) YT[oT] = (0, xT.j)(GT[oT]), YT[oT + 1] = (0, xT.j)(GT[oT + 1]), YT[oT + 2] = (0, xT.j)(GT[oT + 2]), BT.StoreLODInAlphaChannel ? YT[oT + 3] = (0, xT.j)(rT) : YT[oT + 3] = (0, xT.j)(GT[oT + 3]), oT += 4;
-        return YT
-      }
-      static _GetFloatAsUIntRGBAArrayBuffer(TT, wT, NT, yT, rT, xT) {
-        const YT = new Uint8Array(yT),
-          GT = new Float32Array(rT, NT);
-        let oT = 0;
-        for (let VT = 0; VT < wT; VT++)
-          for (let wT = 0; wT < TT; wT++) {
-            const NT = 4 * (wT + VT * TT);
-            YT[oT] = 255 * (0, dT.d)(GT[NT]), YT[oT + 1] = 255 * (0, dT.d)(GT[NT + 1]), YT[oT + 2] = 255 * (0, dT.d)(GT[NT + 2]), BT.StoreLODInAlphaChannel ? YT[oT + 3] = xT : YT[oT + 3] = 255 * (0, dT.d)(GT[NT + 3]), oT += 4
-          }
-        return YT
-      }
-      static _GetHalfFloatAsUIntRGBAArrayBuffer(TT, wT, NT, yT, rT, YT) {
-        const GT = new Uint8Array(yT),
-          oT = new Uint16Array(rT, NT);
-        let VT = 0;
-        for (let hT = 0; hT < wT; hT++)
-          for (let wT = 0; wT < TT; wT++) {
-            const NT = 4 * (wT + hT * TT);
-            GT[VT] = 255 * (0, dT.d)((0, xT.e)(oT[NT])), GT[VT + 1] = 255 * (0, dT.d)((0, xT.e)(oT[NT + 1])), GT[VT + 2] = 255 * (0, dT.d)((0, xT.e)(oT[NT + 2])), BT.StoreLODInAlphaChannel ? GT[VT + 3] = YT : GT[VT + 3] = 255 * (0, dT.d)((0, xT.e)(oT[NT + 3])), VT += 4
-          }
-        return GT
-      }
-      static _GetRGBAArrayBuffer(TT, wT, NT, dT, yT, rT, xT, YT, GT) {
-        const oT = new Uint8Array(dT),
-          VT = new Uint8Array(yT, NT);
-        let hT = 0;
-        for (let mT = 0; mT < wT; mT++)
-          for (let wT = 0; wT < TT; wT++) {
-            const NT = 4 * (wT + mT * TT);
-            oT[hT] = VT[NT + rT], oT[hT + 1] = VT[NT + xT], oT[hT + 2] = VT[NT + YT], oT[hT + 3] = VT[NT + GT], hT += 4
-          }
-        return oT
-      }
-      static _ExtractLongWordOrder(TT) {
-        return 0 === TT || 255 === TT || -16777216 === TT ? 0 : 1 + BT._ExtractLongWordOrder(TT >> 8)
-      }
-      static _GetRGBArrayBuffer(TT, wT, NT, dT, yT, rT, xT, YT) {
-        const GT = new Uint8Array(dT),
-          oT = new Uint8Array(yT, NT);
-        let VT = 0;
-        for (let hT = 0; hT < wT; hT++)
-          for (let wT = 0; wT < TT; wT++) {
-            const NT = 3 * (wT + hT * TT);
-            GT[VT] = oT[NT + rT], GT[VT + 1] = oT[NT + xT], GT[VT + 2] = oT[NT + YT], VT += 3
-          }
-        return GT
-      }
-      static _GetLuminanceArrayBuffer(TT, wT, NT, dT, yT) {
-        const rT = new Uint8Array(dT),
-          xT = new Uint8Array(yT, NT);
-        let YT = 0;
-        for (let GT = 0; GT < wT; GT++)
-          for (let wT = 0; wT < TT; wT++) {
-            const NT = wT + GT * TT;
-            rT[YT] = xT[NT], YT++
-          }
-        return rT
-      }
-      static UploadDDSLevels(TT, wT, NT, dT, xT, GT) {
-        let oT = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
-          FT = arguments.length > 7 ? arguments[7] : void 0,
-          RT = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          ST = null;
-        dT.sphericalPolynomial && (ST = []);
-        const AT = !!TT.getCaps().s3tc;
-        wT.generateMipMaps = xT;
-        const DT = new Int32Array(NT.buffer, NT.byteOffset, 31);
-        let MT, uT, fT, kT, XT, UT, lT, bT = 0,
-          gT = 0,
-          eT = 1;
-        if (542327876 !== DT[0]) return void yT.b.Error("Invalid magic number in DDS header");
-        if (!dT.isFourCC && !dT.isRGB && !dT.isLuminance) return void yT.b.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
-        if (dT.isCompressed && !AT) return void yT.b.Error("Compressed textures are not supported on this platform.");
-        let LT = DT[22];
-        kT = DT[1] + 4;
-        let ET = !1;
-        if (dT.isFourCC) switch (MT = DT[21], MT) {
-          case VT:
-            eT = 8, gT = 33777;
-            break;
-          case hT:
-            eT = 16, gT = 33778;
-            break;
-          case mT:
-            eT = 16, gT = 33779;
-            break;
-          case 113:
-            ET = !0, LT = 64;
-            break;
-          case 116:
-            ET = !0, LT = 128;
-            break;
-          case WT: {
-            kT += 20;
-            let TT = !1;
-            switch (dT.dxgiFormat) {
-              case 10:
-                ET = !0, LT = 64, TT = !0;
-                break;
-              case 2:
-                ET = !0, LT = 128, TT = !0;
-                break;
-              case 88:
-                dT.isRGB = !0, dT.isFourCC = !1, LT = 32, TT = !0
-            }
-            if (TT) break
-          }
-          default:
-            return void yT.b.Error(["Unsupported FourCC code:", (iT = MT, String.fromCharCode(255 & iT, iT >> 8 & 255, iT >> 16 & 255, iT >> 24 & 255))])
-        }
-        var iT;
-        const cT = BT._ExtractLongWordOrder(DT[23]),
-          KT = BT._ExtractLongWordOrder(DT[24]),
-          jT = BT._ExtractLongWordOrder(DT[25]),
-          PT = BT._ExtractLongWordOrder(DT[26]);
-        ET && (gT = TT._getRGBABufferInternalSizedFormat(dT.textureType)), UT = 1, DT[2] & YT && !1 !== xT && (UT = Math.max(1, DT[7]));
-        const qT = FT || 0,
-          zT = TT.getCaps();
-        for (let yT = qT; yT < GT; yT++) {
-          for (uT = DT[4], fT = DT[3], lT = 0; lT < UT; ++lT) {
-            if (-1 === oT || oT === lT) {
-              const rT = -1 === oT ? lT : 0;
-              if (!dT.isCompressed && dT.isFourCC) {
-                wT.format = 5, bT = uT * fT * 4;
-                let dT = null;
-                if (TT._badOS || TT._badDesktopOS || !zT.textureHalfFloat && !zT.textureFloat) 128 === LT ? (dT = BT._GetFloatAsUIntRGBAArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer, rT), ST && 0 == rT && ST.push(BT._GetFloatRGBAArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer, rT))) : 64 === LT && (dT = BT._GetHalfFloatAsUIntRGBAArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer, rT), ST && 0 == rT && ST.push(BT._GetHalfFloatAsFloatRGBAArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer, rT))), wT.type = 0;
-                else {
-                  const TT = zT.textureFloat && (RT && zT.textureFloatLinearFiltering || !RT),
-                    yT = zT.textureHalfFloat && (RT && zT.textureHalfFloatLinearFiltering || !RT),
-                    xT = (128 === LT || 64 === LT && !yT) && TT ? 1 : (64 === LT || 128 === LT && !TT) && yT ? 2 : 0;
-                  let YT, GT = null;
-                  if (128 === LT) switch (xT) {
-                    case 1:
-                      YT = BT._GetFloatRGBAArrayBuffer, GT = null;
-                      break;
-                    case 2:
-                      YT = BT._GetFloatAsHalfFloatRGBAArrayBuffer, GT = BT._GetFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      YT = BT._GetFloatAsUIntRGBAArrayBuffer, GT = BT._GetFloatRGBAArrayBuffer
-                  } else switch (xT) {
-                    case 1:
-                      YT = BT._GetHalfFloatAsFloatRGBAArrayBuffer, GT = null;
-                      break;
-                    case 2:
-                      YT = BT._GetHalfFloatRGBAArrayBuffer, GT = BT._GetHalfFloatAsFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      YT = BT._GetHalfFloatAsUIntRGBAArrayBuffer, GT = BT._GetHalfFloatAsFloatRGBAArrayBuffer
-                  }
-                  wT.type = xT, dT = YT(uT, fT, NT.byteOffset + kT, bT, NT.buffer, rT), ST && 0 == rT && ST.push(GT ? GT(uT, fT, NT.byteOffset + kT, bT, NT.buffer, rT) : dT)
+      }), []);
+      const To = null !== ep && void 0 !== ep ? ep : xp ? null : (0, Vp.j)(Mp),
+        zo = Jp(Mp),
+        Oo = null !== zo && void 0 !== zo ? zo : Xp,
+        Do = {
+          checking: Ep,
+          webGpuUsable: Gp,
+          changePending: (0, Bp.e)(),
+          compiler: Wp,
+          t: Lp
+        };
+      return (0, yp.jsxs)("div", {
+        className: "ShaderPackCategory SettingsMenuRightInner",
+        children: [(0, yp.jsx)("div", {
+          className: "ShaderPackIntro",
+          children: Lp("shaderPack:intro")
+        }), (0, yp.jsx)(Up.d, {
+          value: To,
+          onChange: function(pp) {
+            const op = (0, Vp.j)(Mp);
+            pp !== op && ("custom" === pp && null === Xp || (0, Sp.reportAnalyticsClick)({
+              id: sp[pp],
+              value: op
+            }), "custom" !== pp ? function(pp) {
+              Zo(pp, (async () => {
+                let op = Wp,
+                  gp = null;
+                if ("none" !== pp) {
+                  if (op = await (0, Dp.loadPageShaderPackCompiler)(), !op) return void po(Lp("shaderPack:compilerUnavailable"));
+                  cp(op);
+                  const Zp = await (0, jp.loadShaderPackPreset)(pp);
+                  gp = (0, jp.toStoredPreset)(Zp, await (0, lp.f)(op, Zp.files, pp), pp)
                 }
-                dT && TT._uploadDataToTextureDirectly(wT, dT, yT, rT)
-              } else if (dT.isRGB) wT.type = 0, 24 === LT ? (wT.format = 4, bT = uT * fT * 3, XT = BT._GetRGBArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer, cT, KT, jT), TT._uploadDataToTextureDirectly(wT, XT, yT, rT)) : (wT.format = 5, bT = uT * fT * 4, XT = BT._GetRGBAArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer, cT, KT, jT, PT), TT._uploadDataToTextureDirectly(wT, XT, yT, rT));
-              else if (dT.isLuminance) {
-                const dT = TT._getUnpackAlignement(),
-                  xT = uT;
-                bT = Math.floor((uT + dT - 1) / dT) * dT * (fT - 1) + xT, XT = BT._GetLuminanceArrayBuffer(uT, fT, NT.byteOffset + kT, bT, NT.buffer), wT.format = 1, wT.type = 0, TT._uploadDataToTextureDirectly(wT, XT, yT, rT)
-              } else bT = Math.max(4, uT) / 4 * Math.max(4, fT) / 4 * eT, XT = new Uint8Array(NT.buffer, NT.byteOffset + kT, bT), wT.type = 0, TT._uploadCompressedDataToTextureDirectly(wT, gT, uT, fT, XT, yT, rT)
-            }
-            kT += LT ? uT * fT * (LT / 8) : bT, uT *= .5, fT *= .5, uT = Math.max(1, uT), fT = Math.max(1, fT)
-          }
-          if (void 0 !== FT) break
-        }
-        ST && ST.length > 0 ? dT.sphericalPolynomial = rT.c.ConvertCubeMapToSphericalPolynomial({
-          size: DT[4],
-          right: ST[0],
-          left: ST[1],
-          up: ST[2],
-          down: ST[3],
-          front: ST[4],
-          back: ST[5],
-          format: 5,
-          type: 1,
-          gammaSpace: !1
-        }) : dT.sphericalPolynomial = void 0
-      }
+                if (!await (0, Ip.switchShaderPack)(gp, op)) return void po(Lp("shaderPack:saveFailed"));
+                "low" === pp && (0, qp.noteLowPresetChosen)();
+                const Zp = Jp(Mp);
+                null !== Zp && mp(Zp), np(gp), go(tp ? null : Mp, gp, op)
+              }))
+            }(pp) : null !== Xp ? Zo("custom", (async () => {
+              const pp = null !== Wp && void 0 !== Wp ? Wp : await (0, Dp.loadPageShaderPackCompiler)();
+              cp(pp);
+              const op = await (0, Ip.restoreOwnShaderPack)(pp);
+              if (null !== op) {
+                if (mp(null), np(op), go(Mp, op, pp), Gp && null !== pp && (0, Ip.shaderPackNeedsCheck)(op, pp)) {
+                  hp(!0);
+                  try {
+                    const gp = await (0, lp.e)(op, pp);
+                    np((pp => pp === op ? gp : pp))
+                  } finally {
+                    hp(!1)
+                  }
+                }
+              } else po(Lp("shaderPack:saveFailed"))
+            })) : kp(Cp.Q))
+          },
+          busy: xp || Kp,
+          presetsDisabled: Ep || !0 !== Gp,
+          onlyNone: tp,
+          ownPackName: null !== (op = null === Oo || void 0 === Oo ? void 0 : Oo.manifest.name) && void 0 !== op ? op : null,
+          t: Lp
+        }), tp ? (0, yp.jsx)("div", {
+          className: "SettingsBoxWarning",
+          children: Lp(null !== Mp ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === Gp && (0, yp.jsx)("div", {
+          className: "SettingsBoxWarning",
+          children: Lp(Pp ? "shaderPack:needsWebGpuDisabledUntilRestart" : Hp ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== Np && (0, yp.jsxs)("div", {
+          className: "ShaderPackCategoryError",
+          children: [Lp("general:error"), ": ", Np]
+        }), (0, jp.isShaderPackPreset)(To) && !tp && (0, yp.jsx)("div", {
+          className: "SettingBox ShaderPackSummary",
+          children: (null === Mp || void 0 === Mp ? void 0 : Mp.preset) === To && null === ep ? (0, yp.jsx)(vp.b, {
+            stored: Mp,
+            ...Do
+          }) : (0, yp.jsx)("div", {
+            className: "ShaderPackStatus",
+            children: Lp("shaderPack:statusChecking")
+          })
+        }), (0, yp.jsx)(dp.b, {
+          to: Cp.Q,
+          className: "ShaderPackBrowseLink",
+          children: (0, yp.jsx)(Tp.m, {
+            className: "ShaderPackBrowseButton",
+            children: Lp("shaderPackListing:browse")
+          })
+        }), Oo && (0, yp.jsx)(Fp.b, {
+          pack: Oo,
+          keptAside: null === zo,
+          removeDisabled: xp || Kp,
+          BX: function() {
+            return Zo(null, (async () => {
+              if (null === Jp(Mp)) return await (0, Ip.forgetOwnShaderPack)(), void mp(null);
+              await (0, Ip.removeShaderPack)(), np(null), go(tp ? null : Mp, null, Wp)
+            }))
+          },
+          paused: tp,
+          ...Do
+        }), (0, yp.jsx)(rp.d, {
+          busy: xp || Kp || Ep,
+          disabled: xp || Kp || Ep || !0 !== Gp || tp,
+          onFiles: oo
+        })]
+      })
     }
-    BT.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);

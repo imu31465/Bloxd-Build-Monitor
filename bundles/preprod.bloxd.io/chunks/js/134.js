@@ -1,117 +1,117 @@
 export const id = 134;
 export const ids = [134];
 export const modules = {
-  7349: (TT, wT, NT) => {
-    NT.d(wT, {
-      e: () => mT
+  7537: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => bp
     });
-    var dT = NT(1318),
-      yT = NT.n(dT),
-      rT = NT(1763),
-      xT = NT(1842),
-      YT = NT(4863),
-      GT = NT(792),
-      oT = NT(4825),
-      VT = NT(6070),
-      hT = NT(1513);
+    var Zp = gp(1396),
+      Tp = gp.n(Zp),
+      zp = gp(1875),
+      Op = gp(1962),
+      Dp = gp(5043),
+      ap = gp(848),
+      Bp = gp(4986),
+      Ip = gp(6288),
+      lp = gp(1620);
 
-    function mT(TT) {
+    function bp(pp) {
       let {
-        game: wT
-      } = TT;
-      const NT = (0, GT.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        dT = (0, oT.e)(wT, NT),
-        mT = (0, YT.f)(dT),
-        WT = void 0 !== mT.blurhash;
-      return (0, hT.jsxs)("div", {
+        game: op
+      } = pp;
+      const gp = (0, ap.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Zp = (0, Bp.f)(op, gp),
+        bp = (0, Dp.c)(Zp),
+        jp = void 0 !== bp.blurhash;
+      return (0, lp.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [mT.isLoading && !WT && (0, hT.jsx)(xT.b, {
+        children: [bp.isLoading && !jp && (0, lp.jsx)(Op.d, {
           loaderType: "Secondary"
-        }), !mT.failed && (null !== mT.src || WT) && (0, hT.jsx)("div", {
-          className: yT()("SchematicImage", VT.h, {
-            SchematicImageFadeIn: mT.fadeIn && !WT
+        }), !bp.failed && (null !== bp.src || jp) && (0, lp.jsx)("div", {
+          className: Tp()("SchematicImage", Ip.j, {
+            SchematicImageFadeIn: bp.fadeIn && !jp
           }),
-          style: (0, VT.e)(mT),
-          children: (0, hT.jsx)(VT.c, {
-            image: mT
+          style: (0, Ip.f)(bp),
+          children: (0, lp.jsx)(Ip.c, {
+            image: bp
           })
-        }), mT.failed && (0, hT.jsx)("div", {
+        }), bp.failed && (0, lp.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, hT.jsx)(rT.d, {
+          children: (0, lp.jsx)(zp.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7333: (TT, wT, NT) => {
-    NT.r(wT), NT.d(wT, {
-      default: () => UT
+  7523: (pp, op, gp) => {
+    gp.r(op), gp.d(op, {
+      default: () => Ap
     });
-    NT(7340);
-    var dT = NT(78),
-      yT = NT(1318),
-      rT = NT.n(yT),
-      xT = NT(425),
-      YT = NT(1290),
-      GT = NT(414),
-      oT = NT(1414),
-      VT = NT(1337),
-      hT = NT(1876),
-      mT = NT(7349),
-      WT = NT(1828),
-      BT = NT(7354),
-      FT = NT(1842),
-      RT = NT(1891),
-      ST = NT(2913),
-      AT = NT(1763),
-      DT = NT(1286),
-      MT = NT(4280),
-      uT = NT(7362),
-      fT = NT(1920),
-      kT = NT(1513);
+    gp(7529);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(432),
+      Dp = gp(1362),
+      ap = gp(421),
+      Bp = gp(1521),
+      Ip = gp(1437),
+      lp = gp(2011),
+      bp = gp(7537),
+      jp = gp(1954),
+      qp = gp(7539),
+      Cp = gp(1962),
+      ip = gp(2023),
+      Up = gp(3030),
+      rp = gp(1875),
+      dp = gp(1355),
+      Vp = gp(4429),
+      vp = gp(7541),
+      Sp = gp(2050),
+      Rp = gp(1620);
 
-    function XT() {
+    function Fp() {
       const {
-        t: TT
-      } = (0, oT.G)(), wT = (0, RT.useNavigatePreserveSearch)(), NT = (0, MT.j)(), yT = (0, dT.useMemo)((() => [...DT.b].sort(((wT, dT) => {
-        var yT, rT;
-        const xT = (null !== (yT = (0, MT.c)(dT, NT)) && void 0 !== yT ? yT : 0) - (null !== (rT = (0, MT.c)(wT, NT)) && void 0 !== rT ? rT : 0);
-        return 0 !== xT ? xT : (0, fT.k)(wT, TT).localeCompare((0, fT.k)(dT, TT))
-      }))), [NT, TT]);
-      return (0, kT.jsxs)(kT.Fragment, {
-        children: [(0, kT.jsx)("div", {
+        t: pp
+      } = (0, Bp.D)(), op = (0, ip.useNavigatePreserveSearch)(), gp = (0, Vp.u)(), Tp = (0, Zp.useMemo)((() => [...dp.d].sort(((op, Zp) => {
+        var Tp, zp;
+        const Op = (null !== (Tp = (0, Vp.e)(Zp, gp)) && void 0 !== Tp ? Tp : 0) - (null !== (zp = (0, Vp.e)(op, gp)) && void 0 !== zp ? zp : 0);
+        return 0 !== Op ? Op : (0, Sp.p)(op, pp).localeCompare((0, Sp.p)(Zp, pp))
+      }))), [gp, pp]);
+      return (0, Rp.jsxs)(Rp.Fragment, {
+        children: [(0, Rp.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, kT.jsx)("h1", {
+          children: (0, Rp.jsx)("h1", {
             className: "StudioPageTitle",
-            children: TT("studio:firstPartyGames")
+            children: pp("studio:firstPartyGames")
           })
-        }), (0, kT.jsx)(BT.d, {
+        }), (0, Rp.jsx)(qp.b, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: TT("general:game")
+            header: pp("general:game")
           }, {
             key: "ccu",
-            header: TT("studio:metricCcu")
+            header: pp("studio:metricCcu")
           }],
-          rows: yT,
-          getRowKey: TT => TT,
-          renderRow: dT => {
-            var yT;
-            return (0, kT.jsxs)("tr", {
+          rows: Tp,
+          getRowKey: pp => pp,
+          renderRow: Zp => {
+            var Tp;
+            return (0, Rp.jsxs)("tr", {
               onClick: () => {
-                wT((0, fT.m)((0, YT.e)(dT, !0)))
+                op((0, Sp.q)((0, Dp.e)(Zp, !0)))
               },
-              children: [(0, kT.jsx)("td", {
-                children: (0, kT.jsx)(uT.d, {
-                  thumbnail: (0, kT.jsx)(uT.b, {
-                    game: dT
+              children: [(0, Rp.jsx)("td", {
+                children: (0, Rp.jsx)(vp.h, {
+                  thumbnail: (0, Rp.jsx)(vp.e, {
+                    game: Zp
                   }),
-                  name: (0, fT.k)(dT, TT)
+                  name: (0, Sp.p)(Zp, pp)
                 })
-              }), (0, kT.jsx)("td", {
-                children: (0, GT.G)(null !== (yT = (0, MT.c)(dT, NT)) && void 0 !== yT ? yT : 0)
+              }), (0, Rp.jsx)("td", {
+                children: (0, ap.H)(null !== (Tp = (0, Vp.e)(Zp, gp)) && void 0 !== Tp ? Tp : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function UT() {
+    function Ap() {
       const {
-        t: TT
-      } = (0, oT.G)(), wT = (0, RT.useNavigatePreserveSearch)(), {
-        userContext: NT,
-        isUserContextUpdating: yT
-      } = (0, VT.b)(), {
-        isCreating: DT,
-        create: MT
-      } = (0, ST.g)(), [UT, lT] = (0, dT.useState)(null), [bT, gT] = (0, dT.useState)(null), [eT, LT] = (0, dT.useState)(!1);
-      (0, dT.useEffect)((() => {
-        yT || (LT(!1), hT.e.getPublishedGamePreviews(NT, {
+        t: pp
+      } = (0, Bp.D)(), op = (0, ip.useNavigatePreserveSearch)(), {
+        userContext: gp,
+        isUserContextUpdating: Tp
+      } = (0, Ip.d)(), {
+        isCreating: dp,
+        create: Vp
+      } = (0, Up.l)(), [Ap, yp] = (0, Zp.useState)(null), [sp, Jp] = (0, Zp.useState)(null), [Lp, kp] = (0, Zp.useState)(!1);
+      (0, Zp.useEffect)((() => {
+        Tp || (kp(!1), lp.d.getPublishedGamePreviews(gp, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -140,168 +140,168 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((TT => {
-          lT({
-            ...TT,
-            results: (0, xT.U)(TT.results)
+        }).then((pp => {
+          yp({
+            ...pp,
+            results: (0, Op.ab)(pp.results)
           })
-        })).catch((TT => {
-          console.error("Failed to get owned published games", TT), LT(!0)
-        })), hT.e.getOwnedUnpublishedGames(NT).then((TT => {
-          gT(TT)
-        })).catch((TT => {
-          console.error("Failed to get owned unpublished games", TT), LT(!0)
+        })).catch((pp => {
+          console.error("Failed to get owned published games", pp), kp(!0)
+        })), lp.d.getOwnedUnpublishedGames(gp).then((pp => {
+          Jp(pp)
+        })).catch((pp => {
+          console.error("Failed to get owned unpublished games", pp), kp(!0)
         })))
-      }), [yT, NT]);
-      const ET = null !== UT && null !== bT ? [...UT.results, ...bT] : [],
-        iT = !eT && (null === UT || null === bT),
-        cT = !iT && !eT && 0 === ET.length,
-        KT = !yT && NT.playerHasRank("developer");
-      return (0, kT.jsxs)("div", {
+      }), [Tp, gp]);
+      const Mp = null !== Ap && null !== sp ? [...Ap.results, ...sp] : [],
+        np = !Lp && (null === Ap || null === sp),
+        Xp = !np && !Lp && 0 === Mp.length,
+        mp = !Tp && gp.playerHasRank("developer");
+      return (0, Rp.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, kT.jsxs)("div", {
+        children: [(0, Rp.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, kT.jsx)("h1", {
+          children: [(0, Rp.jsx)("h1", {
             className: "StudioPageTitle",
-            children: TT("studio:myGames")
-          }), (0, kT.jsxs)(WT.m, {
-            onClick: MT,
-            loading: DT,
-            children: [(0, kT.jsx)(AT.d, {
+            children: pp("studio:myGames")
+          }), (0, Rp.jsxs)(jp.m, {
+            onClick: Vp,
+            loading: dp,
+            children: [(0, Rp.jsx)(rp.e, {
               name: "plus"
-            }), " ", TT("homePage:createCustomGame")]
+            }), " ", pp("homePage:createCustomGame")]
           })]
-        }), iT && (0, kT.jsx)("div", {
+        }), np && (0, Rp.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, kT.jsx)(FT.b, {})
-        }), eT && (0, kT.jsx)("div", {
+          children: (0, Rp.jsx)(Cp.d, {})
+        }), Lp && (0, Rp.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: TT("studio:failedToLoadGames")
-        }), cT && (0, kT.jsx)("div", {
+          children: pp("studio:failedToLoadGames")
+        }), Xp && (0, Rp.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: TT("studio:noGamesYet")
-        }), !iT && !eT && !cT && (0, kT.jsx)(BT.d, {
+          children: pp("studio:noGamesYet")
+        }), !np && !Lp && !Xp && (0, Rp.jsx)(qp.b, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: TT("general:game")
+            header: pp("general:game")
           }, {
             key: "status",
-            header: TT("general:status")
+            header: pp("general:status")
           }, {
             key: "ccu",
-            header: TT("studio:metricCcu")
+            header: pp("studio:metricCcu")
           }, {
             key: "favourites",
-            header: TT("general:favourites")
+            header: pp("general:favourites")
           }],
-          rows: ET,
-          getRowKey: TT => TT.schematicId,
-          renderRow: NT => {
-            const dT = function(TT) {
-              return (0, fT.d)(TT.gamePublished, "takenDown" in TT && TT.takenDown)
-            }(NT);
-            return (0, kT.jsxs)("tr", {
+          rows: Mp,
+          getRowKey: pp => pp.schematicId,
+          renderRow: gp => {
+            const Zp = function(pp) {
+              return (0, Sp.f)(pp.gamePublished, "takenDown" in pp && pp.takenDown)
+            }(gp);
+            return (0, Rp.jsxs)("tr", {
               onClick: () => {
-                var TT;
-                TT = NT.schematicId, wT((0, fT.m)((0, YT.d)(TT)))
+                var pp;
+                pp = gp.schematicId, op((0, Sp.q)((0, Dp.c)(pp)))
               },
-              children: [(0, kT.jsx)("td", {
-                children: (0, kT.jsx)(uT.d, {
-                  thumbnail: (0, kT.jsx)(mT.e, {
-                    game: NT
+              children: [(0, Rp.jsx)("td", {
+                children: (0, Rp.jsx)(vp.h, {
+                  thumbnail: (0, Rp.jsx)(bp.e, {
+                    game: gp
                   }),
-                  name: NT.name
+                  name: gp.name
                 })
-              }), (0, kT.jsx)("td", {
-                children: (0, kT.jsx)("span", {
-                  className: rT()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === dT,
-                    StudioGameListStatusChipTakenDown: "takenDown" === dT
+              }), (0, Rp.jsx)("td", {
+                children: (0, Rp.jsx)("span", {
+                  className: zp()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === Zp,
+                    StudioGameListStatusChipTakenDown: "takenDown" === Zp
                   }),
-                  children: (0, fT.c)(TT, dT)
+                  children: (0, Sp.e)(pp, Zp)
                 })
-              }), (0, kT.jsx)("td", {
-                children: (0, GT.G)(NT.ccu)
-              }), (0, kT.jsx)("td", {
-                children: (0, GT.G)(NT.favourites)
+              }), (0, Rp.jsx)("td", {
+                children: (0, ap.H)(gp.ccu)
+              }), (0, Rp.jsx)("td", {
+                children: (0, ap.H)(gp.favourites)
               })]
             })
           }
-        }), KT && (0, kT.jsx)(XT, {})]
+        }), mp && (0, Rp.jsx)(Fp, {})]
       })
     }
   },
-  7362: (TT, wT, NT) => {
-    NT.d(wT, {
-      b: () => xT,
-      d: () => rT
+  7541: (pp, op, gp) => {
+    gp.d(op, {
+      e: () => Op,
+      h: () => zp
     });
-    var dT = NT(1920),
-      yT = NT(1513);
+    var Zp = gp(2050),
+      Tp = gp(1620);
 
-    function rT(TT) {
+    function zp(pp) {
       let {
-        thumbnail: wT,
-        name: NT
-      } = TT;
-      return (0, yT.jsxs)("div", {
+        thumbnail: op,
+        name: gp
+      } = pp;
+      return (0, Tp.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, yT.jsx)("div", {
+        children: [(0, Tp.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: wT
-        }), (0, yT.jsx)("span", {
+          children: op
+        }), (0, Tp.jsx)("span", {
           className: "StudioTableGameName",
-          children: NT
+          children: gp
         })]
       })
     }
 
-    function xT(TT) {
+    function Op(pp) {
       let {
-        game: wT
-      } = TT;
-      return (0, yT.jsx)("img", {
+        game: op
+      } = pp;
+      return (0, Tp.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, dT.j)(wT),
+        src: (0, Zp.o)(op),
         alt: ""
       })
     }
   },
-  7354: (TT, wT, NT) => {
-    NT.d(wT, {
-      d: () => YT
+  7539: (pp, op, gp) => {
+    gp.d(op, {
+      b: () => Dp
     });
-    var dT = NT(78),
-      yT = NT(1318),
-      rT = NT.n(yT),
-      xT = NT(1513);
+    var Zp = gp(64),
+      Tp = gp(1396),
+      zp = gp.n(Tp),
+      Op = gp(1620);
 
-    function YT(TT) {
+    function Dp(pp) {
       let {
-        columns: wT,
-        rows: NT,
-        getRowKey: yT,
-        renderRow: YT,
-        className: GT
-      } = TT;
-      return (0, xT.jsxs)("table", {
-        className: rT()("Table", GT),
-        children: [(0, xT.jsx)("thead", {
-          children: (0, xT.jsx)("tr", {
-            children: wT.map((TT => (0, xT.jsx)("th", {
-              children: TT.header
-            }, TT.key)))
+        columns: op,
+        rows: gp,
+        getRowKey: Tp,
+        renderRow: Dp,
+        className: ap
+      } = pp;
+      return (0, Op.jsxs)("table", {
+        className: zp()("Table", ap),
+        children: [(0, Op.jsx)("thead", {
+          children: (0, Op.jsx)("tr", {
+            children: op.map((pp => (0, Op.jsx)("th", {
+              children: pp.header
+            }, pp.key)))
           })
-        }), (0, xT.jsx)("tbody", {
-          children: NT.map(((TT, wT) => (0, xT.jsx)(dT.Fragment, {
-            children: YT(TT, wT)
-          }, yT(TT))))
+        }), (0, Op.jsx)("tbody", {
+          children: gp.map(((pp, op) => (0, Op.jsx)(Zp.Fragment, {
+            children: Dp(pp, op)
+          }, Tp(pp))))
         })]
       })
     }
   },
-  7340: () => {}
+  7529: () => {}
 };
 Object.freeze(modules);
-for (const TT in modules) Object.freeze(modules[TT]);
+for (const pp in modules) Object.freeze(modules[pp]);
